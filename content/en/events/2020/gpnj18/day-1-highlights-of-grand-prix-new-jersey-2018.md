@@ -95,7 +95,7 @@ Nelson's next advice came from individual cards. “It's important to trust you 
 
 So as the last remaining Midrange deck continues gaining traction and clout, then begins warping to beat up other versions of itself, and all the other decks warp to beat Golgari.
 
-![](http://media.wizards.com/2018/events/gpnj18/corey_brad.jpg)
+![](https://i.ormos.uk/f8/5f/f85fca3c14c4ba07d462994aa3e743de409d4bd7ffe05168a03b77de5398aa91.jpg)
 
 “That's the ‘Second Metagame'" Nelson said. “That's the (first) turning point in the format. You have a bunch of inbred Midrange decks trying to beat each other up, and a bunch of inbred linear decks trying to beat up the Midrange."
 
@@ -131,7 +131,7 @@ So how does someone approach these ever-shifting sands? We can't all just pick u
 
 “Especially in a fundamentally five-guild metagame, you can see the trends," Nelson said of the current Standard. “You have to find them, then make the change that solves it, which is really difficult, but that's where you can tweak your build to still play your deck despite the changing tides."
 
-![](http://media.wizards.com/2018/events/gpnj18/corey_brad2.jpg)
+![](https://i.ormos.uk/84/e4/84e44d037f8dee81f7f335bbbd678b784841e06709ec150534517b85b5cab8eb.jpg)
 
 “And you have to be willing to throw previous card evaluations out the window," Baumeister added to strong agreement from Nelson.
 
@@ -143,7 +143,7 @@ When Standard is wide open, pick a lane, but only to learn how that lane operate
 
 # The Decks
 
-![](http://media.wizards.com/2018/events/gpnj18/njmg.jpg)
+![](https://i.ormos.uk/c0/f4/c0f41c0262529a97bc0d848bc09f6a022d0f71664d9d4db12a3631459a934911.jpg)
 
 *These were the 37 decks that made up the three-bye players*
 
@@ -155,14 +155,14 @@ It's easy to see the appeal of the deck, as Oliver Tiu expounded in his Oli tone
 
 But it's not quite that simple. The deck is a whole bunch of slow card-advantage engines, and though they're value-laden, the deck doesn't have any truly spectacular matches. And as Golgari decks are building for the mirror now, they get worse against the rest of the field that are looking to tackle them to the ground.
 
-![](http://media.wizards.com/2018/events/gpnj18/sigrist.JPG)  
+![](https://i.ormos.uk/a9/61/a9617193817d28db7456fd7a4db9ad732bc0856f5d90be170fd36f46375d47d5.jpg)\
 *“It's fine," says Sigrist*
 
 “Yeah, it's fine," former Player of the Year Mike Sigrist said of the deck. He was coming off a loss at the time, and would get another in the subsequent round. This was slightly surprising coming from the man who'd written a detailed card-by-card analyses on the deck less than a week ago. There's a cornucopia of powerful cards for each slot in the deck, so there's a lot of little choices that can strongly change performance in the field, and Sigrist had all-but optimized it. But although the deck is good, Sigrist already seemed to be moving on.
 
 AJ Kerrigan and Jon Sukenik found an interesting solution. Representing the homestate Comic Book Store card shop, they came up with an elegant fix: Just play one of everything. The two best friends, mired in the real world which limited their true testing time, just decided to split every baby in the deck and aggregated it all into a giant colloid. Their 75 is reminiscent of the old “Average Decks” Frank Karsten would build—just look at all the decks and average them together.
 
-![](http://media.wizards.com/2018/events/gpnj18/kerrigan_sukenik.JPG)
+![](https://i.ormos.uk/ec/69/ec69f20cca875af08a2db580ddfec3c9fa762bbabebbe438f52468ca062b5eee.jpg)
 
 “We have eight different one-ofs," Kerrigan said, taking the old all-but–defunct theory of "[threat diversity](https://web.archive.org/web/20210503132356/https://magic.wizards.com/en/articles/archive/event-coverage/2005-05-06)" back into the limelight. Whatever their theory, it worked like gangbusters on the first day. They were both 7-0 going into the last round, and Sukenik converted to an undefeated Day 1 record. (For the record, their favorite one-of after today was [Vraska's Contempt](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt).)
 
@@ -186,7 +186,7 @@ These were a squadron of players talking about their biggest [Maximize Velocity]
 
 The new hotness on the block that everyone is talking about is the Izzet deck—filled to the brim with things mad scientists love to do. Even the Grand Prix–rare Jon Finkel was on the Drake Train this weekend (who just clawed his way into Day 2 after dropping his first two rounds).
 
-![](http://media.wizards.com/2018/events/gpnj18/finkel.jpg)
+![](https://i.ormos.uk/76/f4/76f40b9ba5ca802c03037230b4546f914ac57d8302c6eba3ef969f6a2ec1f990.jpg)
 
 I sat down with Pro Tour *Ixalan* finalist Pascal Maynard and talked a bit about why the deck is so enticing and how he got on the deck.
 
@@ -263,7 +263,7 @@ Here's an example of the deck, from *Magic Online*:
 
 He continued, “But the second part is if you don't have it. Then you use [Shock](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), [Lava Coil](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Coil), and [Lightning Strike](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) to survive—you might bring back an [Arclight Phoenix](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arclight+Phoenix) to block for a bit—then cast Drake. if it lives, you win, if it doesn't, keep going until you do."
 
-![](http://media.wizards.com/2018/events/gpnj18/pascal.jpg)
+![](https://i.ormos.uk/34/06/3406c980a99f5225aabc1d0a30ca96df36039f132ab71d9f7619d342516e9079.jpg)
 
 He added that Maximum Velocity with the [Crackling Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Drake) can feel like [Splinter Twin](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin)—a sentiment Eduardo Sajgalik repeated independently later.
 
@@ -277,7 +277,7 @@ Responding to why he played the Selesnya Tokens deck, three-time Pro Tour Top 8e
 
 “It beats everyone," Black said about the little tokens that could. Kiefer was able to explicate a little more than the Madisonian did.
 
-![](http://media.wizards.com/2018/events/gpnj18/kiefer2.jpg)
+![](https://i.ormos.uk/dd/c0/ddc0e8af16b882c70f799134ff055a937fed2abfd71c24899ed1718b7c198edf.jpg)
 
 Against Red, the gameplan is pretty straight forward. Clog up the board, and gain life. There are plenty of mechanisms to gain life in the deck, either passively through lifelink,
 
@@ -289,7 +289,7 @@ First, Kiefer said it's good against Golgari, as “you set up with [Path of Dis
 
 Once [The Immortal Sun](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Immortal+Sun) is buffing all the little tokens you have out already, sometimes in conjunction with a [Trostani Discordant](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trostani+Discordant) or the like, winning becomes pretty elementary.
 
-![](http://media.wizards.com/2018/events/gpnj18/kiefer.jpg)
+![](https://i.ormos.uk/7e/e1/7ee1278d206fec023d5725244b3fd2c9fc23dfe85fac50a2a4b7a80ec08c82cf.jpg)
 
 Admittedly, the deck has trouble with Izzet Phoenix deck—“Drakes are good, and they attack for a lot of damage," his said in his trademark Jack stoicism—but he has gameplans. “Just gain life until you can set up your board and win."
 
@@ -331,27 +331,27 @@ There were ten players at 8-0 (and poor Gabriel Joglar was 7-0-1); here's a quic
 
 ## Eli Kassis
 
-![](http://media.wizards.com/2018/events/gpnj18/kassis.jpg)
+![](https://i.ormos.uk/a6/64/a664c83a3879c23bde45cc4599e1e0d40fd48a2f96b39c6a372acfe5eb9831e6.jpg)
 
 Eli Kassis is getting to be a regular around these parts with five GP Top 8s so far. He played Jeskai Control and only lost one game. I asked "to what?" and he said, "Flood". He felt strong about his choice with three main deck answers to [Carnage Tyrant](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant), including a [Star of Extinction](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Star+of+Extinction).
 
 ## Benjamin Laufer
 
-![](http://media.wizards.com/2018/events/gpnj18/laufer2.jpg)
+![](https://i.ormos.uk/1d/f3/1df3806b35f07f98c85e46d6dac79c969a7d378ca3cb1a86b7db641f03d5fa4b.jpg)
 
 Benjamin Laufer beat William Jensen in Round 8 to get here. He hails from Roxbury Connecticut, and returned to the game after a hiatus in high school, though he started playing at 10 years old. It's his first time touching the Standard cards, and is really glad he sleeved up Izzet Phoenix — a singleton [Thud](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thud) has proven its worth well. His brother actually won a trial, but wasn't able to make Day 2.
 
-![](http://media.wizards.com/2018/events/gpnj18/laufer.jpg)
+![](https://i.ormos.uk/3e/e0/3ee09bdfe91cc0eea79135e3da3a24251e36ddebb086be5304f1d050ccb1ce73.jpg)
 
 ## Thomas Yarbrough
 
-![](http://media.wizards.com/2018/events/gpnj18/yarborough.jpg)
+![](https://i.ormos.uk/8d/73/8d735eb4c854082b15aab1961c0d552f398b03c9b7e4e947597187f0dc49789c.jpg)
 
 Thomas Yarbrough hails from Tulsa Oklahoma, and this is his best GP result to date—his first Day 2! He's been playing since 2009, and brought Jeskai Control with [Crackling Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Drake)s. He's been casting Explosion with Drakes in play all day, hitting for the full 20 in one swoop.
 
 ## Matt Nass
 
-![](http://media.wizards.com/2018/events/gpnj18/nass.jpg)
+![](https://i.ormos.uk/58/d5/58d5b971a5bab76f0e84f0f81a2223322bd48b34f173d591100f988492429f8c.jpg)
 
 Matt Nass keeps being very good at Magic: The Gathering. He has ten Grand Prix Top 8s, and two wins in just this year! He was in Brazil for Paulo Vitor Damo da Rosa's wedding just a week or so ago, but the 19 hours flights haven't slowed his game apparently.
 
@@ -359,7 +359,7 @@ He played Golgari because “It plays good games; it's a good deck." But he deli
 
 ## Jonathan Sukenik
 
-![](http://media.wizards.com/2018/events/gpnj18/sukenik.jpg)
+![](https://i.ormos.uk/f4/f9/f4f993e61ff630147f320f5ba58924883e9b74a2e8682a8fbf9905aa6654b4e2.jpg)
 
 Jonathan Sukenik has been representing his "I-Can't-Choose Golgari" deck fantastically. He and best friend AJ Kerrigan couldn't decide on card inclusions for the build, so they played all of them—they have eight one-ofs in the deck. He's 8-0; Kerrigan's 7-1.
 
@@ -367,25 +367,25 @@ As discussed in the Golgari Midrange section, [Vraska's Contempt](https://web.ar
 
 ## Mitchell Garrant
 
-![](http://media.wizards.com/2018/events/gpnj18/garrant.jpg)
+![](https://i.ormos.uk/eb/52/eb528e6968fe7886e350dc217740e9cf1de239633f5a8cf5fe0eb797a1f5d1f0.jpg)
 
 Mitchell Garrant is coming from Manchester, New Hampshire. He's brought a Jeskai Midrange deck trying to beat the other Midrange players. He changed into after he found Boros Angels lacking. So far, his Jeskai isn't.
 
 ## Orlando Lucas
 
-![](http://media.wizards.com/2018/events/gpnj18/lucas.jpg)
+![](https://i.ormos.uk/0b/3b/0b3bc9884cf30f292cda4d043a4a3927d3e99c000a11626e556c0b3c92da98d1.jpg)
 
 Orlando Lucas is 16 years old and from Virginia. Since discovering the control archetype he can't stop playing it. “Why would I stop saying ‘No'?" He asked rhetorically. So he played Esper Control this weekend, despite discovering too late he had no maindeck answers to [Carnage Tyrant](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant). Didn't phase him in the least.
 
 ## Andrew Tenjum
 
-![](http://media.wizards.com/2018/events/gpnj18/tenjum.jpg)
+![](https://i.ormos.uk/13/5b/135baa93197895b52ac2f94c9aa7ae13f181ab841d424878951dc7d2910f8056.jpg)
 
 Andrew Tenjum is on a bit of a roll isn't he? Fresh off his win at Grand Prix Denver, he's still rattling off the wins here. The Madisonian brought a Boros deck to the party, and doesn't plan on stopping the music today.
 
 ## Nizar Sarhan
 
-![](http://media.wizards.com/2018/events/gpnj18/sarhan.jpg)
+![](https://i.ormos.uk/a6/a0/a6a08ae03c97e0efcb9dfd998d4eaa92ab040c56057ffa6927ecabc6e7ae525e.jpg)
 
 Nizar Sarhan is the local player from Paterson, NJ. His homebrew Boros Mentor deck he designed to beat Izzet has been working like gangbusters. Round 8 Game 3 was especially satisfying, as the [Bounty Agent](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounty+Agent) he added because he was soft to Lyra did exactly as it was supposed to.
 
@@ -393,7 +393,7 @@ When his deck curves right, it seems unbeatable.
 
 ## Tariq Patel
 
-![](http://media.wizards.com/2018/events/gpnj18/patel.jpg)
+![](https://i.ormos.uk/90/46/90466d8b8ffbc6544a83784ac6011a00500fa0989abbc7d365a6f9c2756878de.jpg)
 
 Tariq Patel is a Canadian living in Morristown, NJ and wanted to thank game store Bearded Dragon for being amazing. He's happy with having brought Golgari Midrange, but took people's advice playing [Vraska, Golgari Queen](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%2C+Golgari+Queen) which he's now calling "very suspicious" — he was trying very hard to find a nice way to describe that he hates it in the deck. But either way, he wanted to make sure I shouted out to the squad back home—he was quite adamant, even though they were the ones who potentially gave him the suspect Golgari Queen.
 

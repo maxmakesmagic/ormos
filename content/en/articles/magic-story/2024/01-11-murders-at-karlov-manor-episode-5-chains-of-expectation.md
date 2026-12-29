@@ -170,7 +170,7 @@ Disappear into a city that thought she was a murderer, that would stop at nothin
 
 It wasn't a "fight" so much as an assault: Proft was on the ground, a figure dressed in red and black crouching over him, a knife in either hand. He had his arms up to protect his face and throat, and he was already bleeding from several shallow cuts by the time Etrata barreled into the figure and knocked them away, sending them several feet down the dimly lit hall.
 
-![](https://media.wizards.com/2024/images/daily/C7HZAnSvpSoS.png)
+![](https://i.ormos.uk/b9/11/b911cdfb5857acc3768a626f2c21a6917023640affc3a2789919c164ccaf471e.png)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20240111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lie%20Setiawan%22])
 
@@ -336,7 +336,7 @@ He stopped next to the wolf, setting a hand on Voja's shoulder.
 
 Kaya bowed her head respectfully. "Tolsimir," she said.
 
-![](https://media.wizards.com/2024/images/daily/l4D2yqt02qb5.png)
+![](https://i.ormos.uk/48/38/4838636d492561bae2e76a7f116c0f46d501b00c026daaa3558f0f9e7b4113ad.png)
 
 Art by: [Uriah Voth](https://web.archive.org/web/20240111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Uriah%20Voth%22])
 
@@ -382,7 +382,7 @@ That seemed to be their dismissal: without another word, Tolsimir turned to leav
 
 "She's still adjusting to the new shape of Vitu-Ghazi," said Tolsimir. "The wind is different so low to the ground. There's much to get used to. Do you only need the original Guildpact?"
 
-![](https://media.wizards.com/2024/images/daily/PNf5zMcjrsB6.png)
+![](https://i.ormos.uk/95/e9/95e90bc8a4249ab20de9cb4097bbb966ecf98f44a90c49c6ddf062fcbc363e6b.png)
 
 Art by: [Ben Hill](https://web.archive.org/web/20240111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ben%20Hill%22])
 

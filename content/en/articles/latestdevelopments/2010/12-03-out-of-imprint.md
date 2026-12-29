@@ -85,7 +85,7 @@ As of *Scars of Mirrodin*, there are only eighteen imprint cards in **Magic**. T
 
 Why is it so hard? The first reason is text length. Each imprint card requires a line of text explaining how a card gets exiled, then a second line of text that references it in some way. That's two sentences, each of which may take two or three lines in the text box. That doesn't leave much room for the cards to do anything else. As it happens, the only two imprint cards that have any text other than those two sentences are Equipment, and the only other text is the equip ability. Because of this, imprint cards must be pretty simple in terms of their basic idea to fit inside an actual **Magic** text box.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld119_prototype.jpg)  
+![](https://i.ormos.uk/ee/8c/ee8cd69e32c71f4c2ac7becbe77ca836f25925608535a8a316fd36f4f3f63462.jpg)
 
 The other challenge is referencing the exiled card. *Mirrodin* established that imprint cards must reference the characteristics of the card in some way, and there are a limited number of ways to do that in a way that makes sense. The fact that there is also only room for seven or so lines of text between the two required abilities also removes some possibilities.
 

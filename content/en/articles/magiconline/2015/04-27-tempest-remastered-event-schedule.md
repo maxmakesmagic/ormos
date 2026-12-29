@@ -79,7 +79,7 @@ Don't think we've forgotten you either, Constructed fans. While *Tempest Remaste
 
 Can't wait for *Tempest Remastered*? Take a look at the full [card image gallery](/en/articles/card-image-gallery/2015/03-30-tempest-remastered-card-image-gallery) as well as an [interview](/en/articles/magiconline/2015/03-30-adam-prosak-and-ian-duke-tempest-remastered-interview) with the lead designers while you count down the days until release. If you missed it, head over to the original [announcement article](/en/articles/magiconline/2015/02-23-announcing-tempest-remastered) to read up on the full details and credits for the set.
 
-![](http://media.wizards.com/2015/mtgo/4-27-2015_angelic_blessing.jpg)
+![](https://i.ormos.uk/cd/93/cd93320f9e242b35174620fb7ddc146ee267d372a9b5e7a8db69dd130285c3ce.jpg)
 
 [Angelic Blessing](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Blessing) | Art by [Mark Zug](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Mark%20Zug%22])
 
@@ -107,7 +107,7 @@ Can't wait for *Tempest Remastered*? Take a look at the full [card image gallery
 Participate in the event below to earn a Bottle Gnomes avatar:  
 [*Tempest Remastered* Sealed](#TPRSealed)
 
-![](http://media.wizards.com/2015/mtgo/avatar_rathi_dragon.png)  
+![](https://i.ormos.uk/04/39/04390f0e68eec0c0b37642624d21ffcd0a1347235bebcac9bd898eb4dddc0d02.png)\
  Rathi Dragon
 
 Participate in any of the events below to earn a Rathi Dragon avatar:  

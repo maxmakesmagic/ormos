@@ -104,7 +104,7 @@ Now that [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>Artifact: 610 points</td>&#10;    <td>Pro Tour Player</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Evolving Wilds" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Evolving%20Wilds&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Kai Budde" src="http://media.wizards.com/images/magic/daily/arcana/972_kaibudde.jpg" title="Kai Budde">&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>Artifact: 610 points</td>&#10;    <td>Pro Tour Player</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Evolving Wilds" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Evolving%20Wilds&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Kai Budde" src="https://i.ormos.uk/9f/cb/9fcb2574da3581b59f2d9667b065c13ae9e5e41ca307b273dc3f1b0bf9c2f615.jpg" title="Kai Budde">&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 

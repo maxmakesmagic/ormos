@@ -118,7 +118,7 @@ render_recovery:
 ---
 I have been podcasting about **Magic** with Mike Flores for the better of a decade and throughout that time he has backed me into the corner of defending all the green cards. There was a time when Mike liked green cards. He built a green-white deck that Brian Kibler took to the Top 8 of US Nationals. You probably have not heard about the time he won a PTQ with Gnarled Mass but I can assure that it happened. Yet somehow he has continually pushed himself further and further away from all things green. He won't draft green. Won't build green decks. I don't even think he recycles. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/jdhdy6gzzzxs2_tw01.png) 
+![](https://i.ormos.uk/c1/fc/c1fcf3f7175a1de6c079ddb3f63d3d678536b7e2a3b279fd07d59c52e08d45a8.png)
 
   
 
@@ -166,7 +166,7 @@ Can we also stop for a moment and think about paying the kicker on Rite of Repli
 
 Abusing the Game Warden is not limited to the Bant wedge of the color pie by any stretch of the imagination. While this is not going to be your primary reanimation target in a black deck, that does not preclude you from zombifying this back into play any number of ways. Rescue from the Underworld and Whip of Erabos are Standard- and Block-legal ways to bring this back from beyond—and we know that Golgari is good at filling its yard with targets and Nessian Game Warden provides a way to keep the momentum for your deck moving forward if you play enough Forests. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/jdhdy6gzzzxs2_tw02.jpg) 
+![](https://i.ormos.uk/32/50/32504c6f5a3892a5f866d5caf60c657bea508d1c1ad19d60d59749e9a493d347.jpg)
 
 Nessian Game Warden | Art by [Vincent Proce](https://web.archive.org/web/20140418000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22vincent%20proce%22])
 
@@ -180,12 +180,12 @@ This is going to be a fun card to abuse in Commander and I am eager to see if it
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx) 
+[![](https://i.ormos.uk/6a/f1/6af19438b6c5df794d0b76c75d7e0fb8c7a72b1fb5e2f21fa46accdedd2309df.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/7e/2f/7e2f721e833e1906529e9b9d08416c9486ed6137113a27497b7036ba8362f12b.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

@@ -66,7 +66,7 @@ The early game played out around Smith's in-hand [Macabre Waltz](https://web.arc
 
 Opting not cast his [Totem-Guide Hartebeest](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Totem-Guide+Hartebeest) on the fifth turn, Nakamura instead dealt with Smith's board, using a [Suppression Bonds](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds) to lock down the hound. Undeterred, Smith quickly reloaded with [Firefiend Elemental](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefiend+Elemental), catching Nakamura without blockers and turning his elemental renowned.
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_sf-smith-1.jpg)  
+![](https://i.ormos.uk/2c/72/2c72fb4c2669eef70cf54412adc736467c04412d25951c2e2980cf00c8a84d93.jpg)\
 *Nathaniel Smith*
 
 While the 4/3 is a fearsome attacker in *Magic Origins,* it can't quite punch through [Totem-Guide Hartebeest](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Totem-Guide+Hartebeest), and when Nakamura cast it and searched up another [Suppression Bonds](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds), Smith found his offense stagnated. While he put up his own defenses with a [Returned Centaur](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Centaur), it wasn't strong enough to match up against Nakamura's [Rhox Maulers](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Maulers), and a triple-block from Smith on the next turn left his board significantly reduced after [Enshrouding Mist](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enshrouding+Mist) saved the Maulers from damage.
@@ -81,7 +81,7 @@ A mulligan to six presented a risky decision for Smith: keep a powerful hand tha
 
 After some deliberation, Smith opted for the former. He didn't find his second land until three turns in, at which point he put up maybe the best defense he could hope for: [Hangarback Walker](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker). Nakamura, not having had a fast start himself, needed an answer for the artifact before it took over the game.
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_sf-nakamura.jpg)  
+![](https://i.ormos.uk/84/78/8478b33d32e501908b4be72e0747accf5a9781486c1bf980ed60a97eb398439c.jpg)\
 *Shuhei Nakamura*
 
 The hall of famer had exactly that, casting a [Suppression Bonds](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds) on the Walker and sending himself into the finals at the same time when Smith failed to find another land.

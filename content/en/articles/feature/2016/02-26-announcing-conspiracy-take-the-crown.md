@@ -69,9 +69,9 @@ archive_source:
   sha256: f79b9ff2349f1fe62928a93d50ba7ea6afdf1a0817fd3e8101e6bd7ecfff7da1
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/en_CEMpz1LSO4.png)
+![](https://i.ormos.uk/6b/38/6b38d03d5abc11af3d47b00ede76e85691d355c938edb689dec2fbd9488d45b0.png)
 
-![](http://media.wizards.com/2016/images/daily/cQeQnITDyd.png)
+![](https://i.ormos.uk/73/9f/739fdd85b3a84db1e0a37cd06168a1a6824b80f649f0e57684a849454460a58a.png)
 
 # You Stab My Back and I'll Stab Yours
 
@@ -131,4 +131,4 @@ English, Japanese, Chinese Simplified
 
 **$3.99**
 
-![](http://media.wizards.com/2016/images/daily/6DP6eTkZf7.jpg)
+![](https://i.ormos.uk/0c/26/0c264c9c1a55861666669c214efe7e056b09052b36300472e00e68b6787c5f8a.jpg)

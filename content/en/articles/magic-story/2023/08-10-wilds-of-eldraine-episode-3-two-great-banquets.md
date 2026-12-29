@@ -117,6 +117,6 @@ As she nears the castle she sees more and more of the Wicked Slumber's violet sw
 
 Yet Rowan does not take great care.
 
-![](https://media.wizards.com/2023/images/daily/RXUdCZejGU.jpg)
+![](https://i.ormos.uk/e5/75/e57532bc4cb81b8dc1bb0548dfd1777b7c1de8a73bb62a9665b34b621d401cc7.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20230810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Magali%20Villeneuve%22])

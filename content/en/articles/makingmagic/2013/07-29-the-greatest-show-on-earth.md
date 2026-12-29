@@ -99,7 +99,7 @@ render_recovery:
 
 You should trust [Arna Kennerüd](https://web.archive.org/web/20130729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&flavor=+%5bArna%5d+%5bKenner%u00fcd%5d). She's been around. She's even sighted the B.F.M., so when she tells you that Worlds Week here on DailyMTG.com is going to be huge, she's not kidding, and neither is your friendly neighborhood coverage team. You know, it's just possible, if everything runs incredibly quickly and smoothly, and every Top 8 matchup finishes in a clean sweep, that we might only be bringing you *forty hours* of live **Magic** from Amsterdam. Realistically, it's going to be closer to fifty hours. That's fifty hours of LIVE **Magic** broadcasting making its way to your PC, Mac, tablet, phone, or experimental device-of-the-future, on [Twitch.tv](http://www.twitch.tv/magic) and in Japanese on [Nico Nico](http://www.nicovideo.jp/). How on Earth are we going to fill up all those broadcast hours? 
 
-![](http://media.wizards.com/images/magic/daily/features/feat258a_worldchampionship.jpg) 
+![](https://i.ormos.uk/be/55/be554a82a329c69aaa608c366f64ce25a5b9b65b6aa888af154015f741728567.jpg)
 
   
 
@@ -137,7 +137,7 @@ Yeah, thought so. They're all absolute box office. How many times will we get pa
 
 Of course, it's not just about the game play. Before we even get to Round 1, we'll be bringing you not one, but two live drafts of the format R&D described as the Best. Draft. Ever.
 
-![](http://media.wizards.com/images/magic/daily/features/feat258a_mma.jpg) 
+![](https://i.ormos.uk/9f/dd/9fdd0f7a5eb4825a866e5da1f9c47fee0b8dd8b1ea0d612860259eb36c3e6435.jpg)
 
   
 
@@ -149,7 +149,7 @@ You'd think we'd take a few moments and let you catch your breath after the firs
 
 Standard turns out to be number two of a mere *seven* formats being showcased during Worlds Week. You all remember Standard, right? That's the Constructed format with cards from the last two years. So you get access to this lot:
 
-![](http://media.wizards.com/images/magic/daily/features/feat258a_standard.jpg) 
+![](https://i.ormos.uk/bb/34/bb349d5113e53009cbccaaa2838044397d8294ee95d7088ac9e426a38e00cccb.jpg)
 
   
 
@@ -159,7 +159,7 @@ For those of you who just can't bear to click on a link, the gist is that you ca
 
 Ah, but wait. That's the Standard you could have been playing *before* something came along to shake things up a bit: 
 
-![](http://media.wizards.com/images/magic/daily/features/feat258a_m14.jpg) 
+![](https://i.ormos.uk/62/67/6267461ac8fe72f2218d2f07728544af8fdcb172943404ec8de880133b39cf0a.jpg)
 
   
 
@@ -181,7 +181,7 @@ Sooo....
 
 We've played twelve rounds, featuring sixteen amazing players, covering Standard, *Modern Masters*, M14, and Modern. We're well on the way to twenty hours of live video coverage. Surely we're almost done? Turns out, we're just getting started... 
 
-![](http://media.wizards.com/images/magic/daily/features/feat258a_worldmagiccup.jpg) 
+![](https://i.ormos.uk/a2/44/a244e45592e927e851135022a5cf7b9b9ffb04bee1e25a471f99b392765aee12.jpg)
 
   
 
@@ -217,7 +217,7 @@ Nothing comes close.
 
 ### Sunday: All the Everything You Ever Wanted
 
-![](http://media.wizards.com/images/magic/daily/features/feat258a_wedding.jpg)
+![](https://i.ormos.uk/cd/fc/cdfc4ae5cfb559247a3c95fd8542a550f3e9aed703b83d749a501af3d914b9fb.jpg)
 
 > ***Him:** Honey, you know the wedding?  
 > **Her:** The one you made me move from Saturday because Rich said you had to?  
@@ -266,7 +266,7 @@ Here are the webcast start times for each day. A complete replay of each day wil
 
 Sunday's webcast begins with World **Magic** Cup Top 8 coverage through to the finals, then concludes with the Top 4 of the World Championship.
 
-![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Top.jpg) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button01_Static.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button02_Static.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup) 
+![](https://i.ormos.uk/e6/b5/e6b5f8a65ddf59698e97f8158591ca737034b7dd54fcd613888f38b683c07a9d.jpg) [![](https://i.ormos.uk/2b/e9/2be9efb4c4292ad02bf95954eaea74d29f2dbb6f2c90ef297c427bbb50819784.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](https://i.ormos.uk/72/b6/72b6a50614471baa0760c2810dc97b6f0e4e18d84f48041704f4433527041a2f.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup)
 
   
   
@@ -274,7 +274,7 @@ Sunday's webcast begins with World **Magic** Cup Top 8 coverage through to the f
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

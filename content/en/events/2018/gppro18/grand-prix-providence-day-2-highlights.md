@@ -65,7 +65,7 @@ Players battling in Day 2 at Grand Prix Providence continued that narrative.
 
 <table><tbody><tr><td>Archetype</td>&#10;			<td>Count</td>&#10;			<td>Meta %</td>&#10;		</tr><tr><td>Red-Black Aggro</td>&#10;			<td>43</td>&#10;			<td>27.90%</td>&#10;		</tr><tr><td>Mono-Red Wizards</td>&#10;			<td>18</td>&#10;			<td>11.70%</td>&#10;		</tr><tr><td>Mono-Red Aggro</td>&#10;			<td>13</td>&#10;			<td>8.40%</td>&#10;		</tr><tr><td>Blue-Black Midrange</td>&#10;			<td>12</td>&#10;			<td>7.80%</td>&#10;		</tr><tr><td>Other</td>&#10;			<td>12</td>&#10;			<td>7.80%</td>&#10;		</tr><tr><td>Grixis Midrange</td>&#10;			<td>11</td>&#10;			<td>7.10%</td>&#10;		</tr><tr><td>Esper Control</td>&#10;			<td>10</td>&#10;			<td>6.50%</td>&#10;		</tr><tr><td>Stompy</td>&#10;			<td>9</td>&#10;			<td>5.80%</td>&#10;		</tr><tr><td>White-Blue Control</td>&#10;			<td>7</td>&#10;			<td>4.50%</td>&#10;		</tr><tr><td>Turbo Fog</td>&#10;			<td>7</td>&#10;			<td>4.50%</td>&#10;		</tr><tr><td>Storm</td>&#10;			<td>4</td>&#10;			<td>2.60%</td>&#10;		</tr><tr><td>God-Pharaoh's Gift</td>&#10;			<td>4</td>&#10;			<td>2.60%</td>&#10;		</tr><tr><td>Benalia</td>&#10;			<td>4</td>&#10;			<td>2.60%</td>&#10;		</tr><tr><td>TOTAL</td>&#10;			<td>154</td>&#10;			<td>100.00%</td>&#10;		</tr></tbody></table>
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-meta.jpg)
+![](https://i.ormos.uk/88/97/88977ca4251250b903beb42d02ac3418006c95bb34b97ad0df03809663b4ae95.jpg)
 
 The key takeaways are obvious:
 
@@ -79,7 +79,7 @@ Outside of aggressive red decks there was little consensus on what to play—exc
 
 Taking on a field of red decks falls into two camps: Bring one of the red decks, or take a deck that can beat them. Eduardo Sajgalik took notes from the Top 8 in Brussels last weekend to bring his take on Standard tech to Providence: Sultai God-Pharaoh's Gift.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-eduardo-sajgalik.jpg)  
+![](https://i.ormos.uk/bc/87/bc87bda35c23c1b94d82860ce6178950b748a9bfa9e07f7431888f2775e1475e.jpg)\
 *Eduardo Sajgalik*
 
 "This list came from Brussels. Nils Gutierrez Von Porat made Top 8 with it, and he worked on it with Ivan De Castro. They figured out God-Pharaoh's Gift strategies were powerful in the format, but weak to the green Stompy builds. They added [Hostage Taker](https://web.archive.org/web/20180820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostage+Taker) which powered up the list and answered the weak matchup."
@@ -159,10 +159,10 @@ Despite the plan and favorable metagme, Sajgalik ended with a 12-4 finish—a pr
 
 Entering Day 1, both Reid Duke and Seth Manfield were ready to stake a claim for being 2018 Player of the Year. Starting Day 2 saw just Manfield remaining in contention at Grand Prix Providence.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-reid-duke-day2.jpg)  
+![](https://i.ormos.uk/3c/a9/3ca9941b82b713209c03aca7c3b6d710d2ae89f5269e5f2dae612f3a50b9a321.jpg)\
 *Reid Duke*
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-seth-manfield-day2.jpg)  
+![](https://i.ormos.uk/1b/1b/1b1b41cebf2311a31f15116cd1c67146f62527f603aa492f3d9cba4e9a1d0b56.jpg)\
 *Seth Manfield*
 
 But then Manfield too hit a string of narrow losses—falling completely out of Top 8 contention by the end of Swiss. Battling back, he finished just outside Top 16 but didn't add to his lead. Across the country, Luis Salvatto had his clear shot to leapfrog Duke and Manfield both if he could earn at least 3 points. It wouldn't be until after the end of the show in Providence whether either player would find any change in the leaderboard, but it's safe to say this race is far from finished.
@@ -171,7 +171,7 @@ But then Manfield too hit a string of narrow losses—falling completely out of 
 
 "I wasn't even going to go to the GP until my friend was like I could play this deck." Daniel Duffee admitted. "I played a few Leagues \[on *Magic Online*\] but it was pretty minimal."
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-daniel-duffee.jpg)  
+![](https://i.ormos.uk/bc/af/bcafd6c862e44e6bbb61a10336bd051aa9d7901d2f8ee6a35276a3ac349e82da.jpg)\
 *Daniel Duffee*
 
 But Duffee did make it to the trophy. In fact, he went undefeated from Day 1—a perfect 8-0 record—and took that fast start to burn his way into the Top 8 this weekend. While Red-Black Aggro decks were being tuned to beat other Red-Black Aggro decks, and midrange and control were getting ready for Red-Black Aggro too, Duffee's Mono-Red Wizards deck did something the other decks couldn't: Present the fastest clock in the room.
@@ -180,12 +180,12 @@ With plenty of burn to close out games, more early drops than Red-Black Aggro de
 
 "The matchups went as I expected." Duffee said. Reflecting on his finals showdown against Olivier Tiu, he added "It's important to dodge [Settle the Wreckage](https://web.archive.org/web/20180820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Settle+the+Wreckage) but still apply enough pressure so you don't lose to a resolved [Lyra Dawnbringer](https://web.archive.org/web/20180820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyra+Dawnbringer)."
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-settle-the-wreckage.jpg)
+![](https://i.ormos.uk/77/9f/779f9de2c4009c0ed49cfecf112e96d4d0f700392b405eb8271aad64f109f259.jpg)
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-aggro.jpg)
+![](https://i.ormos.uk/ed/c1/edc1ac8faa6be37ddd07b61a3dd1944f82af4c45b09c91685ec752ef613ec82b.jpg)
 
 "Given my matchups for the semifinals and finals, [Ahn-Crop Crasher](https://web.archive.org/web/20180820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ahn-Crop+Crasher) representing three damage was important as well. It buys you a turn against Lyra and gets through blockers." Playing around [Settle the Wreckage](https://web.archive.org/web/20180820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Settle+the+Wreckage) all weekend paid off as Duffee was more than prepared for the finals against Tiu—playing a full four copies of it in White-Blue Control.
 
 Having a plan, and knowing how to stick to it, can pay off. For Duffee, it's now a trophy and Pro Tour invitation—all from picking up his friend's deck on the fly. Congratulations again to Daniel Duffee!
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-winner-social.jpg)
+![](https://i.ormos.uk/0c/59/0c59ff3f76488284906a8b4c402c8a5a00d4d86a87e9d5f6a79fe3dd675d9880.jpg)

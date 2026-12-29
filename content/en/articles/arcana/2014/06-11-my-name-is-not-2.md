@@ -86,7 +86,7 @@ Now that we have that cleared up, let's check out the art! It's a bit hard to te
 
 We have a fun sketch with this one, so click through to see the sketch, the sketch overlaying the art for comparison, then the final art. Enjoy!
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1513_sketch.jpg)
+![](https://i.ormos.uk/f1/cf/f1cfc049ac0b7df0a548a83f39f40c39ea1212b4d54ae35e8d83fd17a90471ac.jpg)
 
 Provoke | Art by [Kev Walker](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev%20walker%22])
 
@@ -96,7 +96,7 @@ Provoke | Art by [Kev Walker](https://web.archive.org/web/20140611000000/http://
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

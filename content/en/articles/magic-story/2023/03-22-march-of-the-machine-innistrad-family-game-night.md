@@ -104,7 +104,7 @@ Gisa brightened. Perhaps her brother was taking her up on the offer of a game af
 
 But the figures strode, rather than shambling, and as she watched, one of them drew a sword that gleamed with some sort of glistening, oil-like substance, slicing one of her sweet, innocent ghouls cleanly in two.
 
-![](https://media.wizards.com/2023/images/daily/4QklyQAm2h8r.png)
+![](https://i.ormos.uk/72/bc/72bc67e8d0ceed0d4334ade355534181a259ce01dd9c87b3ea60b02db092913d.png)
 
 Art by: [Denis Zhbankov](https://web.archive.org/web/20230322000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Denis%20Zhbankov%22])
 
@@ -198,7 +198,7 @@ More ordinary ghouls pulled themselves from the muck and shambled toward the Phy
 
 Let's see Geralf top *that*.
 
-![](https://media.wizards.com/2023/images/daily/rPzR1zVSBwUN.png)
+![](https://i.ormos.uk/d4/48/d4487cfdf5382b5d97731b705b9b9938f16b7345e77d12756be720073edf52a9.png)
 
 Art by: [Alexey Kruglov](https://web.archive.org/web/20230322000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alexey%20Kruglov%22])
 
@@ -296,7 +296,7 @@ Gisa.
 
 Geralf didn't bother to reply before setting his skaabs to recovering the bodies of both monsters. They dragged them over the wall, crushing several houses, and along the streets to a square generally used for marketplaces and civic gatherings.
 
-![](https://media.wizards.com/2023/images/daily/lp9udstROEk0.png)
+![](https://i.ormos.uk/59/e8/59e8ccd19e392f95569fb09bd8d662cd7d7072e8dcd5b9dfee6dad8b8f9d45be.png)
 
 Art by: [Igor Kieryluk](https://web.archive.org/web/20230322000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Igor%20Kieryluk%22])
 

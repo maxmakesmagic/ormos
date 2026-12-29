@@ -85,7 +85,7 @@ Play in an FNM this July, and this could be you! Wait, yours, not you. (Wizards 
 
 ![](https://i.ormos.uk/23/7f/237ffb1b84a6b0be355e8516723c8ccdd9b88674789db2756c84db2fb3792daa.png)
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_idfSc4kUN4.jpg)
+![](https://i.ormos.uk/52/84/528473f60fed8f368a122c481122f58b9844f45663429fcba6b901144e9962c3.jpg)
 
 [Spatial Contortion](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spatial+Contortion) Promo | Art by [Joseph Meehan](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 
@@ -95,7 +95,7 @@ As if you need another reason to side with the Eldrazi. Last month was [Spatial 
 
 ![](http://media.wizards.com/2016/images/daily/QBLLRzefys.png)
 
-![](http://media.wizards.com/2016/images/daily/QBLLRzefys.jpg)
+![](https://i.ormos.uk/db/ab/dbab7942536b6c2dac7ae2ae34d8b199432019d9979e59ba81c2fa2048efd04c.jpg)
 
 [Crumbling Vestige](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Vestige) Promo | Art by [Jonas De Ro](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -105,6 +105,6 @@ The Eldrazi hits just keep on coming. Didn't the Gatewatch win? Yet here we are 
 
 ![](http://media.wizards.com/2016/images/daily/Js93NbVCHp.png)
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_Js93NbVCHp.jpg)
+![](https://i.ormos.uk/34/7a/347ad4b34c0a299ec4144cdcf35b0e0aa3a03f8bf6c1de211813b3aff2b8544d.jpg)
 
 [Flaying Tendrils](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils) Promo | Art by [Svetlin Velinov](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)

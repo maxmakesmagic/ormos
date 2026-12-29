@@ -58,7 +58,7 @@ How would you react to this billboard if you saw it? Under normal circumstances,
 
 Of course, Keigo Osumi and Yohei Osumi aren't snake oil salesmen. This is simply a humorous marketing technique to advertise their massage services right here at Grand Prix Tokyo!
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_MassageBrothers1.jpg)  
+![](https://i.ormos.uk/b0/cf/b0cf7d9eeda928f495d409154780036851d91e334061494a66f49fde6e4a5b03.jpg)\
 *Keigo Osumi (left) and Yohei Osumi (right)*
 
 Keigo is the younger of the two brothers, and is currently a Level 2 judge who is very active within the Japanese community. He also happens to be the Side Events Manager at Grand Prix Tokyo, which means that he definitely has no time for a squeeze since he'll be handling the the endless wave of tournaments this weekend.
@@ -67,7 +67,7 @@ The story of how "Player's Haven" came about at a Grand Prix is a rather interes
 
 Keigo shares, "this is not the first time that we've had massage services at a Grand Prix. In the past, I've had my older brother, Yohei, offer free massages to the judges and staff members. Everyone puts in a lot of effort and physical labor to ensure that the players have the best tournament we can provide for them. Providing a quite massage is just one of the ways we give back to the local community, for all their hard work at every single event. Even until today, we've specifically set aside all Fridays for this purpose, since everyone is going to be supremely busy on Saturday and Sunday."
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_MassageBrothers2.jpg)
+![](https://i.ormos.uk/92/27/9227be41631271d2fac6ddd8d9951e1016342626366619b881cc08251f52f6fa.jpg)
 
 Today, Yohei is the owner of a successful spa and massage business and also happens to be the mentor at his establishment. Over the years, he has trained several apprentices, imparting them his skills on a daily basis. This weekend, he is here at Big Sight with his team of 5 to provide relaxing sessions for Grand Prix-goers.
 
@@ -75,7 +75,7 @@ Keigo and Yohei were able to secure a booth to offer these services to the gener
 
 For just 1000 yen ($9), you could enjoy a twenty-minute rejuvenating massage from an apprentice. If you'd like the service of the mentor himself, the price is 2000 yen ($18) for fifteen minutes, and every additional fifteen-minute extension is an additional 1000 yen ($9). The booth is open on Saturday and Sunday, from 12 pm to 8pm.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_MassageChapmanSim.jpg)  
+![](https://i.ormos.uk/69/64/696451b8f9df6f85a5961d83b9d1a0ffcb2071e8bae69388783e455044febc45.jpg)\
 *Personally testing out the services solely for "journalism" purposes.*
 
 How has the general public reacted to this unique facility at their local Grand Prix? It's only been a couple of hours since "Player's Haven" opened for business today, but they've already had more than 30 customers. Yohei is expecting at least 50 – 75 customers per day, up to 150 for the weekend. Assuming that there are around 3,000 players this week, that's 5% "market penetration"!
@@ -84,4 +84,4 @@ How has the general public reacted to this unique facility at their local Grand 
 
 While we're not going to actually tabulate the win-rate of all their customers to ascertain their claim, one thing is for sure. I had a great time and I invite everyone to visit Player's Haven and celebrate being Alive & Well!
 
-![](http://media.wizards.com/2016/events/gptok16/Alive-and-Well.png)
+![](https://i.ormos.uk/3c/e3/3ce3c53735e71c784593b5b1001273d56e64d8530d4b6a5119fe59565041c95e.png)

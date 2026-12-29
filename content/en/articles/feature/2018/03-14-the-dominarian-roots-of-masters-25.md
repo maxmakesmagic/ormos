@@ -65,7 +65,7 @@ render_recovery: []
 
 To me, one of the most exciting aspects of *Masters 25* is how the set takes us back to Dominaria in some new and exciting ways. If you're hungry for a fresh look at the plane that started it all, you don't have to wait until *Dominaria* comes out. Dominaria—the plane, that is—is beautifully represented in *Masters 25*. In fact, let's spend a few moments looking at the most interesting and flavorful *Masters 25* cards with deep Dominarian roots.
 
-![Coalition Relic](https://media.wizards.com/2018/images/daily/cardart_A25_Coalition-Relic.jpg)
+![Coalition Relic](https://i.ormos.uk/3c/c8/3cc867ce9521873f06e280c7b78a9ec6824fcdff3733e7177314046d1ef2f310.jpg)
 
 [Coalition Relic](https://web.archive.org/web/20180314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic) | Art by [Jason Felix](https://web.archive.org/web/20180314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Felix%22%5D)
 
@@ -147,7 +147,7 @@ Let's finish up with a couple of white cards that hint at current state of the S
 
 In *Masters 25*, [Renewed Faith](https://web.archive.org/web/20180314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith) features a similar stained-glass pattern to the one that we saw on [New Benalia](https://web.archive.org/web/20180314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Benalia) back in *Future Sight*. [Disenchant](https://web.archive.org/web/20180314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) gives a new verse in the "Song of All," the thousand-canto song featuring all of Serra's wisdom that appeared most prominently on flavor text in *Urza's Saga*. Finally, the *Masters 25* version of [Angelic Page](https://web.archive.org/web/20180314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Page) showcases a place that appears similar to but distinct from Serra's Realm—note the New Benalia–style stained glass on the windows here as well.
 
-![Angelic Page](https://media.wizards.com/2018/images/daily/cardart_A25_Angelic-Page.jpg)
+![Angelic Page](https://i.ormos.uk/47/86/4786212e1588b0d7054a7037335c1d41f9775294ac24d3b23d4b46f4f7186f03.jpg)
 
 [Angelic Page](https://web.archive.org/web/20180314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Page) | Art by [Chris Rahn](https://web.archive.org/web/20180314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 

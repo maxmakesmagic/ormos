@@ -64,7 +64,7 @@ With the release of [*Wilds of Eldraine*](https://web.archive.org/web/2023082100
 
 You can find cards from *The List* when opening Set Boosters. They appear about 25% of the time in the final card slot, and all rarities are represented, from common all the way up to mythic rare. You'll know these cards by the Planeswalker symbol located in the lower-left corner:
 
-![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://media.wizards.com/2023/images/daily/list_symbol.png) 
+![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://i.ormos.uk/c2/4d/c24d387c194f18ec73b74c0938ca803642afdf83ad93270a46ee01e0a39f3456.png)
 
 Cards from *The List* will be legal in any formats they were already legal in, same as the cards from *Wilds of Eldraine*'s [Enchanting Tales](/en/articles/announcements/2023/07-28-a-first-look-at-wilds-of-eldraine#enchantingtales).
 

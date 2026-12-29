@@ -91,7 +91,7 @@ render_recovery:
 ---
 Welcome to the long-delayed, completely back-burnered, and ideally anticipated results for the Pick-a-Word Build-Around Contest! The raw details: I held a contest a little over month ago for a deck based flavorfully around a word, any word. The results: below!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_water2.jpg)  
+![](https://i.ormos.uk/6b/8d/6b8d1c3e0ba5ce384bd42e945ec1c4ab1ee1d324cfafac0ef697e4db1b849aa1.jpg)
 
 Out of 107 emails, I eliminated 66 on the first pass, 11 on the second, and finally a heart-wrenching 12 more to wind up with 18 decks, to be spread out between a couple articles. Thanks to all who submitted a deck; I absolutely enjoyed absorbing them, even if you didn't make the articles.
 

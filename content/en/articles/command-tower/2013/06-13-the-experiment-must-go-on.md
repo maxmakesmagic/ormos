@@ -194,7 +194,7 @@ That's what we were faced with [two weeks ago](/en/articles/command-tower/2013/0
 
 It's a Melek deck that elicited mixed reactions, exactly as I had hoped. We asked ourselves a straightforward question: What simple changes would you make to this deck to improve it? (Alternatively, what's wrong with this deck and what would you do differently?) Some of you answered that you would wouldn't change much, and that you loved the deck.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct251_melek.jpg)  
+![](https://i.ormos.uk/a9/93/a993d7fa076e4e0189728fa188eaf8083099f81b0d59560edb50fc46c294f4d3.jpg)
 
 Great. Stop here and skip to this week's prompt at the bottom, unless seeing how others *did* change perfection is something that still interests you. 
 
@@ -299,7 +299,7 @@ While some of these have already been swapped to lands, it's always up to you to
 > 
 > [Pact of the Titan](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+the+Titan) + [Djinn Illuminatus](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus) + [Nivmagus Elemental](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nivmagus+Elemental) means infinite counters of the Elemental (also add [Fervor](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervor) for additional wins). Besides that, I think extra turns should be a theme in the deck and drawing should be maximized as much as possible. The only additional change I'd make would be to add some nonbasic lands.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct251_nivmaguscombo.jpg)  
+![](https://i.ormos.uk/30/0d/300de12e26446cbbc81b4d8ecf9b7a732474d74e42af48e55d6a95a4caed7d68.jpg)
 
 > I'm almost out of words, so see ya! And great article.
 
@@ -510,15 +510,15 @@ But first, we have to get started. See you next week!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg)
+![](https://i.ormos.uk/a4/f1/a4f1b2b86150f4bf9ca0a6142651d8af005d45065cd7bb1c8052d7a68c504ef9.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130613000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130613000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig)
-
-  
-  
+[![](https://i.ormos.uk/6e/dd/6edd38371e3216ac3023cc466ac9432e06761a412d3c8295d10e70e72c775982.jpg)](https://web.archive.org/web/20130613000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)[![](https://i.ormos.uk/02/29/0229f009344fe596819e7b5a03ebcd7b7cc4454fd8059f60f1bf8eb6eb23a274.jpg)](https://web.archive.org/web/20130613000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+  
+
+  
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
 ![Adam Styborski](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_adamstyborski.jpg)**Adam Styborski**  
 [@the\_stybs](https://twitter.com/the_stybs)  

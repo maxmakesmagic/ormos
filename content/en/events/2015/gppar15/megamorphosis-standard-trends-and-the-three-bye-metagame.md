@@ -58,7 +58,7 @@ Last week in São Paulo, I described [the evolution of the Standard format](/en/
 
 To get a feel for the trends in Standard, I looked over the metagames of the key events in the last couple of weeks and drew up the following graph. As you can see, the popularity of the top seven Standard archetypes is shifting from week to week, and various developments become apparent.
 
-![](http://media.wizards.com/2015/events/gppar15/GPPAR15_megamorphosis.jpg)
+![](https://i.ormos.uk/71/46/7146a2c7991a3de4af1e7333f30c64f230ddf34fffa64e4d2794a57f75df4462.jpg)
 
 The first thing to notice is that Red Aggro and Dragon control decks (mostly of the Esper variety) have remained on top throughout. After good performances at the Pro Tour, they rose at Grand Prix Kraków, but last week, they took a bit of a hit as players started to learn how to beat those decks.
 

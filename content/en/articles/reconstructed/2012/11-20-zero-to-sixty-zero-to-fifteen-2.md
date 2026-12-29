@@ -122,7 +122,7 @@ Since this column began, I have had more requests for one particular topic than 
 
 While many players don't even really think about their sideboard, leaving it as the last piece of the deck they want to build, it is actually just as important as your main deck. Consider this: You will end up playing more games in a tournament post-sideboard than you will play games pre-sideboard. (Well, unless you win every single game you play... in which case you'll merely end up playing the *same number* of pre- and post-sideboard games.) The best decks often have some of the best sideboards.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc222_detention_sphere.jpg) 
+![](https://i.ormos.uk/a1/38/a13846ad04f68e1c07c3de12ce1ae9057c312a9377adbde09cca15c6a962c32e.jpg)
 
 Detention Sphere | Art by [Kev Walker](https://web.archive.org/web/20121120000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev%20walker%22])
 
@@ -269,7 +269,7 @@ In the above example, perhaps that means you start bringing in Annex as well to 
 
 Niche sideboard cards can go a long way if you know what your opponent's plan is going to be ahead of time. If some crazy deck plans to sideboard in four Blightsteel Colossus to beat you in the control mirror, you could even use something like Splinter to fight them off. There are usually good options—provided you have enough advance notice to prepare your sideboard. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc222_rest_in_peace.jpg) 
+![](https://i.ormos.uk/d8/86/d88629765f7e3b23f4b43f5833b6421d49bb930ecc90daf77aa69a2860658aa6.jpg)
 
 Rest in Peace | Art by [Terese Nielsen](https://web.archive.org/web/20121120000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22terese%20nielsen%22])
 
@@ -311,6 +311,6 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

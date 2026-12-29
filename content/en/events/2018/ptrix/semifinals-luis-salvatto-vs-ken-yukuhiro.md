@@ -71,7 +71,7 @@ I asked Yukuhiro about it, and all he did was to give me a sad (but cute) pouty 
 
 Let's find out if the matchup was as genuinely lopsided as he had implied.
 
-![](http://media.wizards.com/2018/events/ptrix/sf_salvatto_yukuhiro.jpg)  
+![](https://i.ormos.uk/fb/d6/fbd69825999df33bb7608e4c9460abb74adcb1ab0645631a3be32bf6adeed65c.jpg)\
 *Luis Salvatto and Ken Yukuhiro squared off in what both players expected to be a somewhat lopsided semifinal match.*
 
 # The Games
@@ -84,7 +84,7 @@ He did assemble an army consisting [Flamewake Phoenix](https://web.archive.org/w
 
 In Game 2, Yukuhiro summoned [Flameblade Adept](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameblade+Adept), then used [Faithless Looting](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) to discard [Flamewake Phoenix](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamewake+Phoenix) and [Gurmag Angler](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler). Not finding a second land, Yukuhiro could only attack for 3 and pass.
 
-![](http://media.wizards.com/2018/events/ptrix/sf_yukuhiro.jpg)  
+![](https://i.ormos.uk/27/f5/27f5d4cab22d330fea9c0f348744ec6bceab3e5fb6b2958265b3c5d63430f864.jpg)\
 *Yukuhiro is one of Japan's least reserved players at the Pro Tour, and cards like [Burning Inquiry](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Inquiry) play well into the bubbly atmosphere he brings to his matches.*
 
 Meanwhile, Salvatto got busy sculpting his hand with [Ancient Stirrings](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Stirrings) and two [Mishra's Bauble](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Bauble)s, followed by [Inquisition of Kozilek](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) (taking [Goblin Lore](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lore)) and [Lantern of Insight](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight). The dreaded [Ensnaring Bridge](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) ensued, and Yukuhiro verified with Salvatto that he had three cards in hand. The next turn, Salvatto offloaded the cards in his hand, stabilizing at 8 life.
@@ -109,7 +109,7 @@ Yukuhiro's only path to victory at that point was direct damage.
 
 Four activations from [Grim Lavamancer](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) would suffice, but he only had three cards in his graveyard. Or, if he could find [Lightning Bolt](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) or [Collective Brutality](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Brutality), that would make things so much easier.
 
-![](http://media.wizards.com/2018/events/ptrix/sf_salvatto.jpg)  
+![](https://i.ormos.uk/7c/18/7c18060a29a6834fe12fb0f61c886c6dbcbc5c82d4e915d71731f4617bbe63fa.jpg)\
 *Salvatto had plenty of experience with Lantern Control, knowing how much time was necessary in each game to assemble his lock.*
 
 This caused a little bit of tension, because Salvatto had Codex Shedder on his side, but could not use it on Yukuhiro without bringing him closer to death.

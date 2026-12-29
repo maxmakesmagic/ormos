@@ -64,13 +64,13 @@ Welcome to the triumphant return of *Legendary Cube*! I'm Jules Robins, the late
 
 Whether you have been anxiously awaiting its return, never got to play the first iteration of *Legendary Cube*, or are looking for a new twist to try, the time has come! *Legendary Cube* will be available on *Magic Online* from March 30 to April 6.
 
-[![](http://media.wizards.com/2016/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20160323000000/http://magic.wizards.com/content/download)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20160323000000/http://magic.wizards.com/content/download)
 
 # Legendary What Now?
 
 Okay, great. The guy writing this article sounds really excited, but what's he talking about? My dear reader, I'm very sorry to hear that you haven't had the chance to play *Legendary Cube* yet, but not to worry! Here's what you need to know: *Legendary Cube* is an opportunity to draft *Magic*'s most epic spells and creatures and use them to smash face.
 
-![](http://media.wizards.com/2016/images/daily/cardart_PC2_Maelstrom-Wanderer.jpg)
+![](https://i.ormos.uk/02/4b/024beeb109e0c6145b3522808368f8d17c2dcc331ecdce76646d1ad0c88f5713.jpg)
 
 [Maelstrom Wanderer](https://web.archive.org/web/20160323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Wanderer) | Art by [Thomas M. Baxa](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Thomas+M.+Baxa%22%5d)
 
@@ -84,7 +84,7 @@ If you've already played *Legendary Cube*, you knew all that. So what's new this
 
 *Magic* has a very strong tool for creating varied gameplay in the color pie. Different colors can do different things, so a white-black deck feels different from a red-green one, and white-blue is another thing entirely. In the original *Legendary Cube*, most decks were four or five colors, which meant there was less pressure for players to fill out their decks with different cards and more pressure to just take the strongest card offered by every pack.
 
-![](http://media.wizards.com/2016/images/daily/cardart_DTK_Radiant-Purge.jpg)
+![](https://i.ormos.uk/57/ae/57aed952acc20bd2e1773f699f6b638a557c797c36695b285b20f98eeb108163.jpg)
 
 [Radiant Purge](https://web.archive.org/web/20160323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Purge) | Art by [Igor Kieryluk](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -94,7 +94,7 @@ This new version cuts down a lot on color fixing, from both artifacts and lands.
 
 Another big change is that we've loosened the all-legendary restriction. The original cube completely eschewed nonlegendary creatures. That helped drafting feel thematic, but it also contributed to the decks' homogeneity. The issue is that there really aren't very many legendary creatures in *Magic*, and in trying to get enough creatures into the cube, we had to include some that were too weak for you to want in your decks. That meant that certain cards showed up in more decks and therefore made those decks more similar to one another.
 
-![](http://media.wizards.com/2016/images/daily/cardart_MRD_Platinum-Angel.jpg)
+![](https://i.ormos.uk/5c/9e/5c9e06fe80fe60ca3a4f74c0e615435404e9d336cd561129b5747b52d4fca2f0.jpg)
 
 [Platinum Angel](https://web.archive.org/web/20160323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) | Art by [Brom](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Brom%22%5d)
 

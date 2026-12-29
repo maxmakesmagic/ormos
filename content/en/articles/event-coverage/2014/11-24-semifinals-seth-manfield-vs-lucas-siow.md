@@ -56,7 +56,7 @@ Both players built boards with the early turns of the game. Little trading went 
 
 Siow got off to a quick start and started trading blows with Manfield. Siow was far ahead on the board and soon had a [Woolly Loxodon](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Loxodon) headed into the red zone.
 
-![](http://media.wizards.com/2014/events/gpott14/semiManfield.JPG)
+![](https://i.ormos.uk/83/79/8379a759d9189c847ce63bdb3206b5af43a6c3c6ea5e57eee7ccdcc60300db3d.jpg)
 
 *Seth Manfield*
 

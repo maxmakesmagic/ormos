@@ -60,7 +60,7 @@ On turn four Graves went for [Kiki-Jiki, Mirror Breaker](https://web.archive.org
 
 In his upkeep Ganz put his Pact and [Lotus Bloom](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) triggers on the stack before casting an [Angel's Grace](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel%27s+Grace) to avoid paying for the Pact.
 
-![](http://media.wizards.com/2016/events/gpcha16/Andreas-Ganz-Semifinals.jpg)  
+![](https://i.ormos.uk/b0/78/b0786eb572b6c9b505ac4c853d8a8230d01ad955a67d103631e5c98bdd453089.jpg)\
 *Andreas Ganz* 
 
 The danger of losing the game out of the way, Ganz proceeded to cast [Spoils of the Vault](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spoils+of+the+Vault) naming [Ad Nauseam](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam). The spell resolved and he began revealing cards from the top of his library.
@@ -77,7 +77,7 @@ Ganz chuckled and shook his head. "It just makes the deck look bad" he lamented.
 
 "No, I know it's pretty unlikely," Graves told him.
 
-![](http://media.wizards.com/2016/events/gpcha16/Robert-Graves-Semifinals.jpg)  
+![](https://i.ormos.uk/74/07/740738c7de29adc81417772be545e4ba261915b305ccf1fcb1a0146dbe835ca1.jpg)\
 *Robert Graves* 
 
 Game two began with Ganz again taking a mulligan, but quickly keeping his six-card hand.

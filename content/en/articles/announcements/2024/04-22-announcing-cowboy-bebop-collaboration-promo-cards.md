@@ -105,7 +105,7 @@ We hope you'll enjoy this special collaboration!
 
 ## What Is *Cowboy Bebop*?
 
-![Cowboy Bebop key art](https://media.wizards.com/2024/images/daily/cbp_keyart_vsxw18xlaoxm.webp) 
+![Cowboy Bebop key art](https://i.ormos.uk/1a/fe/1afeb471360ee61dc100a9454221ab28e44c7a913f6e6b9f801da270272abb53.webp)
 
 *Cowboy Bebop* is a space-jazz action story about a group of four bounty hunters and a dog.
 

@@ -70,13 +70,13 @@ Want to know whose comments you're reading? Click below.
 
 ![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL** – Del Laugel, lead editor
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF** – Ethan Fleischer, lead vision designer, lead set designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg)**EEF** – Ethan Fleischer, lead vision designer, lead set designer
 
-![](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg)**ALLI** – Alli Medwin, digital liaison
+![](https://i.ormos.uk/af/ad/afad134c39a8069844fd333432659cc60d7d6b9581524321fb4ae35e443bbc9e.jpg)**ALLI** – Alli Medwin, digital liaison
 
-![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg)**ABRO** – Andrew Brown, play designer
+![](https://i.ormos.uk/ae/44/ae44f5efd1b347b79dac49271ca1bb3fe5f3043d0369f06e99b86aa894d36fc6.jpg)**ABRO** – Andrew Brown, play designer
 
-![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, play designer
+![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg)**MDT** – Melissa DeTora, play designer
 
 ![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**SPS** – Sam Stoddard, set designer
 
@@ -84,23 +84,23 @@ Want to know whose comments you're reading? Click below.
 
 ![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, Play Design lead
 
-![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_jamessooy.jpg)**ROSEJ** – James Rose, *Magic: The Gathering Arena* designer
+![](https://i.ormos.uk/7f/82/7f82c12d21888d98f4b1bacce004711c832de13227d4c1fa72a03be980e9664f.jpg)**ROSEJ** – James Rose, *Magic: The Gathering Arena* designer
 
-![](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg)**DSJ** – Donald Smith, Jr., play designer
+![](https://i.ormos.uk/39/86/3986c2b117d52443524155fb683f803dfed074d3c8a6a7b491c36c132f752b92.jpg)**DSJ** – Donald Smith, Jr., play designer
 
-![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR** – Jules Robins, designer
+![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg)**JDR** – Jules Robins, designer
 
-![](https://media.wizards.com/2017/images/daily/authorpic_peteingram.jpg)**PI** – Pete Ingram, former play designer
+![](https://i.ormos.uk/60/a8/60a81e81e91ef2acf42ca5339fe5ba2a92e1bddc09c029fc0c4943ee62560990.jpg)**PI** – Pete Ingram, former play designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS** – Yoni Skolnik, designer
+![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg)**YS** – Yoni Skolnik, designer
 
-![](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg)**GJ** – Glenn Jones, designer
+![](https://i.ormos.uk/5c/bf/5cbfaea6502ae9342b6d573f9edd9b8ccac53be3a0cd16066f3c4780e4e7397c.jpg)**GJ** – Glenn Jones, designer
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, play designer
 
 ![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)**AF** – Aaron Forsythe, senior director of R&D
 
-![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**ELI** – Eli Shiffrin, rules manager
+![](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg)**ELI** – Eli Shiffrin, rules manager
 
 ![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG** – Mark Globus, director of product design
 

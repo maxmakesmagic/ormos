@@ -76,23 +76,23 @@ Things began with an incredibly cool moment. The packs used for this event were 
 
 Everyone gathered around to see it in all its glory before settling back in to build their Sealed decks, for most in the room their first time putting hands on the actual physical cards of *Battle for Zendikar.* There were some other great moments from the build portion of the event. Melissa DeTora opened one of two copies of Ulamog, the Ceaseless Hunger, in the room.
 
-![](http://media.wizards.com/2015/events/cc15/Sealed-4.jpg)
+![](https://i.ormos.uk/98/52/9852fe16ca4fe3cb2c58b37fafc063d0b592ac526035fd9970053582803d70e7.jpg)
 
 Alli Medwin opened not only her own sweet foil land...
 
-![](http://media.wizards.com/2015/events/cc15/Sealed-5.jpg)
+![](https://i.ormos.uk/a9/55/a955439358c100bffb8940f19962e97e93881ff18637d40a2b12b9016dcd3e18.jpg)
 
 But one of the two copies of Gideon, Ally of Zendikar, in the room!
 
-![](http://media.wizards.com/2015/events/cc15/Sealed-3.jpg)
+![](https://i.ormos.uk/a8/58/a858bb76c98ed922e4be77d5fbaac3627a1352cd44de6dffa58cf41d0d199a1e.jpg)
 
 The other ended up in the hands of man of the people, commander of men, Jimmy Wong.
 
-![](http://media.wizards.com/2015/events/cc15/Sealed-1.jpg)
+![](https://i.ormos.uk/a0/94/a094d020b6cd5021646b8b85bdfcba6ccb8e6ad2b83f7633b4e33359d38ab808.jpg)
 
 And Magic: The Amateuring's Maria Bartholdi opened a pair of Emeria Shepherds!
 
-![](http://media.wizards.com/2015/events/cc15/Sealed-6.jpg)
+![](https://i.ormos.uk/0e/47/0e471f7b6377677a745ce674db239b5995cbc6f23d4adbb289c02c02f3694e90.jpg)
 
 As the matches began, a clear trend emerged. Just as the allies had to come together to turn the tide against the waves of murderous Eldrazi, so did the Wizards team begin to come together to overcome the deficit they faced.
 

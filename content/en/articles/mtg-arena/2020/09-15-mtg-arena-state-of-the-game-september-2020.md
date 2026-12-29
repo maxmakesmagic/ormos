@@ -120,7 +120,7 @@ render_recovery: []
 
 Get ready to Roil! In just a few short days, *Zendikar Rising* will be making its digital debut on *MTG Arena* alongside our September game update.
 
-![Love Hedron](https://media.wizards.com/2020/images/daily/love_hedron.gif)
+![Love Hedron](https://i.ormos.uk/03/d5/03d56b34a520c3c20c0b9d6844d9f3fe7618b697724e54e2791292ddc5a6b80b.gif)
 
 # *Zendikar Rising*
 
@@ -134,19 +134,19 @@ As for those beautiful full-art basic lands, you'll be able to add them to your 
 
 \*Previously, this only mentioned "draft" and has been edited for clairifaction. More information can be found, [here](https://forums.mtgarena.com/forums/threads/68784). 
 
-![Lands](https://media.wizards.com/2020/images/daily/znr_lands_768.png)
+![Lands](https://i.ormos.uk/ba/22/ba222eda1937bf4e89584f17f72015c16fc24e66d305a126b106c6f8af912dfc.png)
 
 Spelunk your way over to this thread to discover all the details.
 
 ## Express Yourself
 
-![Angry Hedron](https://media.wizards.com/2020/images/daily/angry_hedron.gif)
+![Angry Hedron](https://i.ormos.uk/e1/e8/e1e8c323a287e24d3a8fd44777000d5edeee7cbde099a5533d74ca7a3844ded2.gif)
 
 One of the fun little features we're adding to *Zendikar Rising* is the ability to customize your in-game emote options. In addition to the default options, players will be able to unlock additional emotes from the *Zendikar Rising* Mastery Pass as well as certain in-game events.
 
 Once they've been added to your collection, you'll be able to edit your available emotes through your Profile page, right next to Avatar and Pet select. And don't worry about being selective—there is no maximum to your choices! If you select all available emotes, you'll be able to scroll through all of them while in-game by using the arrow buttons by the emote selection.
 
-![Emote Options](https://media.wizards.com/2020/images/daily/znr_emotes.png)
+![Emote Options](https://i.ormos.uk/c9/9e/c99eaba45a797908a84fb8ef1b1fcbc57c39237aedb708ecb63a9b489fa48785.png)
 
 ## Mechanics
 
@@ -179,7 +179,7 @@ Having previously appeared in Dominaria, kicker returns to Standard to give your
 
 # Rotation 2020 and Renewal
 
-![Rotation](https://media.wizards.com/2020/images/daily/Arena_Rotation-Graphic-Standard_2021_768.png)
+![Rotation](https://i.ormos.uk/34/5d/345d1c0d027196cf3557e7b1c0b7c45571f655f9fe3e9bf8912fbe67b3f7e014.png)
 
 Adventure isn't the only thing awaiting in *Zendikar Rising*! Standard rotation will also be arriving on September 17, and while *Core Set 2020*, *Guilds of Ravnica*, *Ravnica Allegiance*, and *War of the Spark* will continue the party in Historic formats, it's time for a new Standard meta to rise. To kick things off, in addition to the Renewal Gift players will receive when they login after September 17, we'll also be adding additional rewards to the *Zendikar Rising* set mastery—no mastery pass required!
 
@@ -215,7 +215,7 @@ As part of our *Zendikar Debut* moment, we also revealed the upcoming sets for *
 
 # Developer Roadmap
 
-![Developer Roadmap](https://media.wizards.com/2020/images/daily/dev_roadmap_768.png)
+![Developer Roadmap](https://i.ormos.uk/70/13/7013d7141d3ea89d5313764b8ee7aca72efbad5e7e04273e5a40e3cbdefea203.png)
 
 ## In Development
 
@@ -249,6 +249,6 @@ As noted above, we've shifted *Pioneer Masters* back to the concepting so we can
 
 Can't wait? Tune into our Early Access event on Wednesday, September 16, where some of your favorite streamers and content creators will be showing off the new set and the new meta all day long.
 
-![ZNR Early Access](https://media.wizards.com/2020/images/daily/Arena_ZNR_Early-Access_768.png)
+![ZNR Early Access](https://i.ormos.uk/02/2d/022d98ab46265ec533b4b7b6a52b5265e49bfcec84c32d4c03fbe6d85c2ba5aa.png)
 
 P.S. Don't forget to pre-order!

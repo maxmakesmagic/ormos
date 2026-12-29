@@ -103,7 +103,7 @@ Celebrate the season of frosty pumpkins and other chilling things by picking up 
 
 Happy Halloween!
 
-![](https://media.wizards.com/2021/images/daily/mtga_halloween_bundle.jpg)
+![](https://i.ormos.uk/0c/5b/0c5ba1d60a0e12cfb03cffad2ad6ab117447d09289cdea341b991cdf648fc368.jpg)
 
 # *Jump In!* Happening Now
 
@@ -113,7 +113,7 @@ New players, *Jump In!* is a fun next step as you build your play experience, ca
 
 Plan your packet picking: [check out the *Innistrad: Midnight Hunt Jump In!* packet lists](/en/articles/uncategorised/2021/11-10-innistrad-crimson-vow-jump-in-event-details-and-packets) to see what you can get.
 
-![](https://media.wizards.com/2021/images/daily/qwZv6RmmJ8Qa.jpg)
+![](https://i.ormos.uk/12/c9/12c9a5203698f17a9217bd2970ec80d47bd0aae15fecca42f2ea5d43a3fe67b3.jpg)
 
 Play as many matches as you like and resign when you're done. Want to try more packets and add more cards to your collection? Pay the entry and rejoin *Jump In!* to pick fresh packets for a totally different experience!
 

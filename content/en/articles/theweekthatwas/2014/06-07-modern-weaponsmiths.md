@@ -540,7 +540,7 @@ I did a deck tech with Michael Hetrick at Pro Tour *Born of the Gods* for his [L
 
 Perhaps you are in the market for something even more off the beaten path. Ladies and gentlemen, allow me to present to you the off-road stylings of one Conley Woods.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk22_302_conleywoods.png)
+![](https://i.ormos.uk/24/86/2486e5515bbbe28e1d8873d66ce1ffd612013d8f302b46faa6ec4be5714b64aa.png)
 
 *Conley Woods* 
 

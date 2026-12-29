@@ -136,7 +136,7 @@ For *Zendikar Rising*, this means that every MDFC lets you choose between playin
 
 In any zone other than the stack or the battlefield, the card is considered to be on Side A. That is signified by the symbol in the upper left-hand corner with a single triangle. Two triangles indicate it's Side B.
 
-![side a and side b](https://media.wizards.com/2020/images/daily/9djpQSpHCP.png)
+![side a and side b](https://i.ormos.uk/9a/da/9adaa6a62f70d319b048daddfb9c69173c0786c488661838a336888117b8b6d6.png)
 
 For example, let's say you have Umara Wizard or Umara Skyfalls.
 
@@ -148,7 +148,7 @@ On the stack or the battlefield, the card is whatever it was cast or played as. 
 
 You will notice that at the bottom left of the card, it will give you a mana cost (if there is one) and a small amount of information about the other side.
 
-![bottom left of a modal double-faced card](https://media.wizards.com/2020/images/daily/5DhF1qSaTi.png)
+![bottom left of a modal double-faced card](https://i.ormos.uk/6d/b9/6db98f899ffaa4df56f18a30aa9aefd4ae7811aa0cf6a4a6e87da059938cb6d7.png)
 
 I've been wanting to make MDFCs for a long time, so I'm excited to see you all finally get to play with them.
 

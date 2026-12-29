@@ -105,10 +105,10 @@ The streets grow restless in New Capenna. Tensions between the families are reac
 
 The following showcase card styles can be earned in this event. Each is equally likely, and you will always receive styles you don't own yet until you collect them all:
 
-![Skybridge Towers card style](https://media.wizards.com/2022/images/daily/card_style_skybridge_towers.png)![Racer 's Ring card style](https://media.wizards.com/2022/images/daily/card_style_racers_ring.png)![Jetmir 's Garden card style](https://media.wizards.com/2022/images/daily/card_style_jetmirs_garden.png)
+![Skybridge Towers card style](https://i.ormos.uk/e6/01/e6010ebfc72df34adec27b900c4c4b6b281090d14fd75c9c06684af4ac11e164.png)![Racer 's Ring card style](https://i.ormos.uk/b0/d3/b0d3bad4fc8f6c6683f0a83fa2d26e98f9f357e593977bcc2204689f40790c4e.png)![Jetmir 's Garden card style](https://i.ormos.uk/90/1c/901cf73e122400c6378f811a19100b879fddc87075a2306357f4400f594c5707.png)
 
-![Botanical Plaza card style](https://media.wizards.com/2022/images/daily/card_style_botanical_plaza.png)![Ziatora 's Proving Ground card style](https://media.wizards.com/2022/images/daily/card_style_ziatoras_proving_ground.png)![Xander 's Lounge card style](https://media.wizards.com/2022/images/daily/card_style_xanders_lounge.png)
+![Botanical Plaza card style](https://i.ormos.uk/ac/85/ac85b5ea018e9afff0fa58355324ce0a43b0d514a8200ae87128230950f05048.png)![Ziatora 's Proving Ground card style](https://i.ormos.uk/23/de/23deb74be89ac15c266f67481cec1493de0f1f564c2dce8897f379f63f839de0.png)![Xander 's Lounge card style](https://i.ormos.uk/bf/e2/bfe23c3e9e92f47c202c572851f3d5087c3d8d67dba5c98a6f4e115ff20aa4f8.png)
 
-![Tramway Station card style](https://media.wizards.com/2022/images/daily/card_style_tramway_station.png)![Rafine 's Tower card style](https://media.wizards.com/2022/images/daily/card_style_raffines_tower.png)
+![Tramway Station card style](https://i.ormos.uk/64/a0/64a05e897cbc242e132583acff06c61d2cce081204099537e85181130e41d2d1.png)![Rafine 's Tower card style](https://i.ormos.uk/8f/57/8f57d2300666e5c2141d0e5257faa5ebdf95aa23737141907537854dc7f665e7.png)
 
-![Waterfront District card style](https://media.wizards.com/2022/images/daily/card_style_waterfront_district.png)![Spara 's Headquarters card style](https://media.wizards.com/2022/images/daily/card_style_sparas_headquarters.png)
+![Waterfront District card style](https://i.ormos.uk/9b/53/9b53340d91487b3ffb5328f2ddf9fffcede0f7a3057e724308d1d66ab8037334.png)![Spara 's Headquarters card style](https://i.ormos.uk/5a/75/5a75c7e60ea97f7bd17c8e208b9141d6641473e210cdb55a2c829780403680db.png)

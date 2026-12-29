@@ -84,7 +84,7 @@ One of my favorite kinds of cards in our wildly vast game are the ones that turn
 
 You'd probably do it too. I mean, imagine your opponent's creatures were this:
 
-![](http://media.wizards.com/2015/images/daily/RC20150310_cards.jpg)
+![](https://i.ormos.uk/91/aa/91aa98eaf528a0e6e2178c87a6706f7a87823223088b416a002d23088adbde76.jpg)
 
 You're far ahead. You're in a secure position. You attack all out, letting your opponent's Walls soak up some damage. You're good to win next turn. *You have this game in the bag.*
 
@@ -267,7 +267,7 @@ This is just a starting point for a Doran deck—you could easily go more aggres
 
 But either way, this deck is a great time to play. The first time you play Assault Formation in Modern your opponent is going to start wracking his or her brain for what kind of toughness-pumping you could have—and I bet even then your opponent will never see [Tower Defense](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Defense) coming. Have fun with this one!
 
-![](http://media.wizards.com/2015/images/daily/cardart_9ZZqilFZx6.jpg)
+![](https://i.ormos.uk/f8/c0/f8c013499ad424fea807b9d18f65c91b6da4ce049e423f5a90d8a06feda71360.jpg)
 
 Assault Formation | Art by [Kieran Yanner](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Kieran+Yanner%22%5D)
 

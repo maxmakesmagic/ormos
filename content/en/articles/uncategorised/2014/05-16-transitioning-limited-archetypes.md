@@ -66,7 +66,7 @@ And it makes sense. R&D builds a Limited format as a stable environment full of 
 
 While word on the street is that *Theros* Block Constructed has less Limited crossover appeal than previous blocks, there is no doubt that many of this weekend's strategies are rising from the ranks of Limited. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/uw_lim.jpg)
+![](https://i.ormos.uk/9b/72/9b726c13a9be422195bc7a09099a14a9ed420bce2f8c7e6d89a469826ad02bba.jpg)
 
 *The White-Blue Heroic strategies in Limited set the standard for what the archetype looks like in Block Constructed.* 
 
@@ -86,7 +86,7 @@ In Constructed, players paired white with every color except greento form the ba
 
 But Heroic isn't the only strategy to make the Limited leap. It's not even the only aggressive strategy. Aggressive red decks, like the red-green deck seen here during the early rounds, are a staple of the draft format:
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/rg_lim.jpg)
+![](https://i.ormos.uk/8a/81/8a81730feaa684daafdd430c3736882aea72068e1477aa0c72403bea97ce57d4.jpg)
 
 *Red-Green Limited strategies share similar strategies in Block Constructed, although the cards are a little more powerful in the latter.* 
 
@@ -94,7 +94,7 @@ But Heroic isn't the only strategy to make the Limited leap. It's not even the o
 
 Moving up the ladder, black-green graveyard based decks are among the top five most played Constructed decks this weekend, and are perfectly viable in Limited as well, as you can see below.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/bg_lim.jpg)
+![](https://i.ormos.uk/b4/20/b420a1f8d031e94f2b8839fb81d0fdf7fd6cac30b52be2d11b59f1b6dd357ce3.jpg)
 
 *The Black-Green graveyard-based archetype has also made the leap into Block Constructed based on our initial scouring through the Constructed decks.* 
 
@@ -108,7 +108,7 @@ Now, blue-red isn't the most popular Constructed archetype, but the clear line d
 
 In fact, a multitude of archetypes have their roots in Limited. The Mono Black aggressive decks take some of their cues from the aggressive black decks that like to finish with [Mogis's Marauder](https://web.archive.org/web/20140516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogis%27s+Marauder)s in Limited; the Constellation decks might entirely revolve around [Eidolon of Blossoms](https://web.archive.org/web/20140516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms), but there's little doubt players at least tested the best Constellation cards from limited; and even the constructed version of white-blue control with its [Omenspeaker](https://web.archive.org/web/20140516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker)s and parade of 1/3s takes its cues from what that archetype looked like in Limited. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/con_lim.jpg)
+![](https://i.ormos.uk/b3/8a/b38a0db5080cdf4bb3b5d32b34fcb2b4adc3fd0acc445ecdca7bded3881b2b3a.jpg)
 
 *Constellation is not a thing to be ignored in either format being played this weekend.* 
 

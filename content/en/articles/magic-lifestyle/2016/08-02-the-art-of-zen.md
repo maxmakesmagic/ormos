@@ -76,7 +76,7 @@ Recently Takahashi worked with fellow MTGMintCard team member and Pro Tour mains
 
 "Lee's just so good at Modern," said Takahashi. "He just understands the format. I think the main thing about Lee and Modern is that because of the diversity in Modern on any given week—and the thing about Modern is that it's really diverse, but the hate is really narrow—on any given week there should be an unfair deck that is less hated on than it should be. And he's really good at predicting that."
 
-![Zen Takahashi](http://media.wizards.com/2016/images/daily/ML20160802_Zen.jpg)
+![Zen Takahashi](https://i.ormos.uk/5b/3d/5b3daf5b8281af27c072894b68c69e7d4888c5a4ea4299b6ba7269b3e80a3c77.jpg)
 
 *Zen Takahashi flashes a smile at Grand Prix Sydney.*
 

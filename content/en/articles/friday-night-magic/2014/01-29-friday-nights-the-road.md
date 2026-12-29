@@ -85,4 +85,4 @@ Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/wa
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/d9/de/d9dee39340c1dc658c44fc61577d474844a91b5dde7e5c35b47ae251695e364d.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](https://i.ormos.uk/c7/28/c728dcc2b8b938d3c2486c7d9fdfe8b3ad02f9f69fd4e61ab041f724a5ed8bac.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)

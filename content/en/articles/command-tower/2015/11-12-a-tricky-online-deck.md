@@ -79,7 +79,7 @@ Building a Commander deck is a constant challenge for me. I love variety and try
 *   Use only one copy of any card across all decks. This means only one deck gets [Sol Ring](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring), or [Damnation](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), or [Solemn Simulacrum](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum). Powerful cards fit into almost any deck, but using a wider variety of options leaves room for less-used alternatives and wackier choices.
 *   Kill my darlings. The more successful and powerful a deck feels, the more likely I am to take it apart to repurpose some of its pieces. Good decks are still the goal, but once a deck gets "solved," it's time for a new puzzle to sort through.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Roilmages-Trick.jpg)
+![](https://i.ormos.uk/c6/bc/c6bc9763234a2271ca3548ba8d879a418917e0424ed32617f15a92de94892f51.jpg)
 
 [Roilmage's Trick](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roilmage%27s+Trick) | Art by [Johann Bodin](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Johann+Bodin%22%5D)
 

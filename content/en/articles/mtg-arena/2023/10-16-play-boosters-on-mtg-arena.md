@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *For more information on the upcoming changes to* Magic: The Gathering *booster products, please refer to the full announcement, "[What Are Play Boosters?](/en/articles/makingmagic/2023/10-16-what-are-play-boosters)"*
 
-![](https://media.wizards.com/2023/images/daily/en_QfQxBy2NA3lj.jpg) 
+![](https://i.ormos.uk/f1/cf/f1cf53273279bd4d76f59411ad9ef62f9d7e22da73b6144a99eb8839d9cb4bae.jpg)
 
 Today, we announced that our tabletop products will be combining Set and Draft Boosters into a unified Play Booster experience. While Mark Rosewater outlined the reasoning behind this change for our physical boosters, on the digital side of things, our primary concern was … well, the same thing that always concerns us: ensuring *Magic: The Gathering Arena* provides players an authentic way to experience *Magic* in a fast, fun, digital environment.
 

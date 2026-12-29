@@ -107,7 +107,7 @@ After *Strixhaven: School of Mages* launches tomorrow, your sideboard in Best-of
 
 The deck builder will clearly identify which cards in the sideboard can be used in each type of match, as shown here:
 
-![](https://media.wizards.com/2021/images/daily/Kwuejfse_Sideboard.png)
+![](https://i.ormos.uk/e5/00/e5008505033b5434a8cb08f64cf634d67b303b115de10ee00e89d26611ebeeff.png)
 
 If you have existing Best-of-One decks that use the sideboard, check to make sure the desired 7-card sideboard is in place before playing.
 
@@ -134,7 +134,7 @@ Those Mystical Archive cards banned in Historic (specifically: [Counterspell](ht
 
 New bundles will be available tomorrow, April 15, including stickers, sleeves, and a cute little pup. There are borderless planeswalkers, borderless Elder Dragons, and even *Strixhaven: School of Mages* stickers featuring Will, Rowan, and the inscrutable Professor Onyx.
 
-![Prof Onyx](https://media.wizards.com/2021/images/daily/hsseyyb_onyx.gif)![Rowan](https://media.wizards.com/2021/images/daily/JuYdhh_rowan.gif)![Will](https://media.wizards.com/2021/images/daily/s7w37Hseh_will.gif)
+![Prof Onyx](https://i.ormos.uk/1a/ea/1aea6029277204a5abab86416a636b226749e3cdf382f9a569392a58207fa6fe.gif)![Rowan](https://i.ormos.uk/93/24/93242e20217a30585eb89f55107c7a1e5582e39f1537679937cd6d0fa6639be0.gif)![Will](https://i.ormos.uk/4b/11/4b117980550848d8feb2a75bf711e4384b3c98bcb836fd0707778cf7423b751e.gif)
 
 The Japanese alternate-art Mystical Archive Card Style bundles will also be available, as well as the Forbidden Volumes bundle featuring the card styles for Mystical Archive cards that will be banned in Historic.
 

@@ -83,7 +83,7 @@ render_recovery:
 ---
 I hope you went ahead and earned yourself some Planeswalker Points over the past season—[somewhere between 50 and 300 depending on where you live](https://web.archive.org/web/20120330000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/event/worldmagiccup/qualifiers#countries)—because you have basically the rest of this weekend to get whatever points you might be missing to qualify to play in your 2012 World **Magic** Cup Qualifiers. Events start on April 14, and there will be three in each country eligible to run qualifiers. You can read all about the events in [this article by Helene Bergeot](/en/articles/feature/2012/03-27-getting-ready-for-world-magic-cup-qualifiers). All of this is, as the event title would imply, feeding the rosters of the World **Magic** Cup teams, and I can't recall being this excited for a new event since the announcement of the Masters Series more than a decade ago.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw188_photo4.jpg)
+![](https://i.ormos.uk/04/9a/049a2f6a9812b32372e38bb61753549d2f68d085bbc9411a633f5d7e3abe7e04.jpg)
 
 Allan Christensen, Elias Watsfeldt, David Ochoa, and Willy Edel
 
@@ -91,7 +91,7 @@ Each team will be made up of four players, with three members coming from the qu
 
 The list goes on and on, with the likes of Italy's Samuele Estratti, Czech Republic's Martin Juza, Great Britain's Richard Bland, France's Raphael Levy, and Denmark's Allan Christensen all leading their country's standings with 30 or more Pro Points.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw188_al.jpg)
+![](https://i.ormos.uk/73/e5/73e57e227a3939226e3d741d9e7bef702986ed2bf3651f101de74bdf805a9871.jpg)
 
 Allan Christensen with Janus Kofoed and Aik Petersen, Worlds 2012.
 
@@ -125,7 +125,7 @@ With just three events between now and the end of the 2012–13 season, Christen
 
 In Sweden, the new qualification threshold has worked well at incentivizing players to play in order to secure an invite for the three events. Kenny Öberg is in a five-horse race for the title of National Champion with Joel Larsson, Martin Berlin, Denniz Rachid, and Elias Watsfeldt, all within 5 points of his lead.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw188_el.jpg)
+![](https://i.ormos.uk/da/39/da399586d815918b6461b40bcfc3046b0f2f48e4f44c90e20cc37d6b023ef27c.jpg)
 
 Elias Watsfeldt vs. Benjamin Leitner, Grand Prix Lille 2012.
 
@@ -155,7 +155,7 @@ While the all-star nature of the team's captain should ensure a higher quality o
 
 One player who knows a thing or two about Team competition is Pro Tour Charleston finalist Willy Edel, who trails his teammate from that event, Paulo Vitor Damo da Rosa, by an insurmountable 35 points for the lead in Brazil.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw188_wi.jpg)
+![](https://i.ormos.uk/bc/34/bc34c94b3ca216bc2e894c123b023ba8e8594fd8b4b43b9b5dd3ed98030db2e3.jpg)
 
 Willy Edel, GP Lincoln 2012.
 

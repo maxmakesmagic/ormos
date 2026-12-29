@@ -102,7 +102,7 @@ render_recovery: []
 ---
 Greetings, *Magic* players! It's been a while since I wrote an article, so please allow me to introduce myself. I am Melissa DeTora, a game designer at Wizards of the Coast working on *Magic*'s Play Design team. My team primarily works on our competitive formats like Standard and Limited, but our main goal is to make *Magic* fun. Working at Wizards is a blast, and I am utterly grateful and honored that I turned my lifelong hobby and passion into a career.
 
-![Strategic Planning](https://media.wizards.com/2020/images/daily/c4rd4r7_yEc35Lu1Ji.jpg)
+![Strategic Planning](https://i.ormos.uk/45/ef/45ef41a3a9edb6c4d8c69a08df38b668455a35bdf8348fd1930f51331d195bab.jpg)
 
 Strategic Planning | Art by: [Donato Giancola](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Donato%20Giancola%22%5D)
 
@@ -144,7 +144,7 @@ Usher of the Fallen also plays an important role in *Kaldheim*'s Limited format.
 
 Red-white's second Limited theme is Equipment. Being a Norse-themed set, *Kaldheim* is not short on swords and axes for your Warriors to wield. Equipment is often mana inefficient, especially at the common level in Limited. But combining Equipment with a one-mana creature with an ability that pumps out more creatures to put your Equipment on, this mana investment is often worth it.
 
-![Usher of the Fallen](https://media.wizards.com/2020/images/daily/c4rd4r7_WeIJPaZWQR.jpg)
+![Usher of the Fallen](https://i.ormos.uk/ac/a6/aca6dfe6ce3b15f650aafa4d062ef72cf4562d6a91c7de24852dd0bd08aa7965.jpg)
 
 Usher of the Fallen | Art by: [Anastasia Ovchinnikova](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anastasia%20Ovchinnikova%22%5D)
 

@@ -66,7 +66,7 @@ Did I scare you just now? It's okay if I didn't—I'm sitting at my computer wea
 
 Luckily, *Magic* has a lot of frightening creatures that I can learn from. The Eldrazi are all terrifying, I've had nightmares about the Phyrexians for years, and you can't throw an eyeball on Innistrad without hitting a spooky monster. *Magic* and horror go together like Zombies and brains, so it'd be a shame to ignore my favorite game while I plan for one of my favorite holidays.
 
-![](http://media.wizards.com/2015/images/daily/Eyeball-Toss.jpg)
+![](https://i.ormos.uk/c3/89/c3891a75ae4cdc0b8d26635a1405448eeb6033115de9fb38553afa5e7f383dec.jpg)
 
 *James was a shoe-in for the Innistrad Plane Fair eyeball toss competition.*
 
@@ -109,7 +109,7 @@ Anyway, let's get to the cards:
 *   [Brain Maggot](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) might be the grossest card in *Magic*. I've picked worse cards over [Brain Maggot](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) in *Theros* Block drafts simply because I didn't want to spend my evening staring at this card in my hand. The worm, the blood, the ear... It's awful.
 *   Most of *Magic*'s horror is fairly unreal, but [Brain Maggot](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) looks just enough like a real maggot for me to feel a visceral reaction to it. What if there's a [Brain Maggot](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) inside of me right now?
 
-![](http://media.wizards.com/2015/images/daily/cardart_JOU_Brain-Maggot.jpg)
+![](https://i.ormos.uk/34/d1/34d126d737abc6b81d652ead6557cb0cc29ac1c01013d6fd7f205ee428514745.jpg)
 
 [Brain Maggot](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) | Art by [Min Yum](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Min+Yum%22%5D)
 
@@ -154,7 +154,7 @@ Anyway, let's get to the cards:
 *   Elesh Norn's lack of eyes terrifies me. The only thing worse than too many eyes is no eyes at all.
 *   Look at that flavor text! The Phyrexians have heard whisperings of other worlds, and they're actively searching them out. What if she finds a way to get here? What if she's already arrived?
 
-![](http://media.wizards.com/2015/images/daily/cardart_NPH_Elesh-Norn-Grand-Cenobite.jpg)
+![](https://i.ormos.uk/d1/3b/d13bb886d1c203df9c486874243b24a9bde41e4dfad39b03ff1c76cf3843b3f5.jpg)
 
 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite) | Art by [Igor Kieryluk](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor+Kieryluk%22%5D)
 

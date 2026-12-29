@@ -75,15 +75,15 @@ Check out the [*Wilds of Eldraine* Card Image Gallery](https://web.archive.org/w
 
 *MTG Arena* brings to the table enchanting cosmetics to paint the perfect cover on your deck. From the flair of full-art storybook basic lands ...
 
-![](https://media.wizards.com/2023/images/daily/woe_fullart_basiclands.jpg) 
+![](https://i.ormos.uk/ef/4d/ef4dbe9f6ef455481c63bb9f8e1845ac32a626d1ef014951fbcbc9bc640991ef.jpg)
 
 to special borderless treatments of your favorite characters and Planeswalkers ...
 
-![](https://media.wizards.com/2023/images/daily/woe_fullart_talion.png) ![](https://media.wizards.com/2023/images/daily/woe_fullart_planeswalker_ashiok.jpg) 
+![](https://media.wizards.com/2023/images/daily/woe_fullart_talion.png) ![](https://i.ormos.uk/0f/45/0f456a211a8af0fe462b63126d90272f7dfe57aa11196e146d57db206e4146d6.jpg)
 
 *Wilds of Eldraine* is taking over *MTG Arena* faster than the Wicked Slumber. And we would never be able to tell our digital stories without the storybook adventures:
 
-![](https://media.wizards.com/2023/images/daily/woe_fullart_storybook_kellan.jpg) ![](https://media.wizards.com/2023/images/daily/woe_showcaseadventure_elusiveotter.jpg) 
+![](https://i.ormos.uk/35/7e/357e03e702641264afe4f3671798e939b993ae777bab7f739cd3de7edad76143.jpg) ![](https://i.ormos.uk/a9/83/a983ecdea000a5f610ac1dd705ba4ee50f50e370056acfffff36b2d1e13a48ce.jpg)
 
 Make sure to give your cards the storybook ending they deserve!
 
@@ -94,7 +94,7 @@ Enchanting Tales are 63 returning fan-favorite enchantments that feature new sto
 *   If you open one in your sealed pool, you can play with it in the event!
 *   Similarly, if you draft one in an event, you can also play with it!
 
-![](https://media.wizards.com/2023/images/daily/woe_draft_wot.jpg) 
+![](https://i.ormos.uk/1e/12/1e12ded63f864a103c18e0df1a7fd36a0a74c91698215287ee5c516214bb373a.jpg)
 
 As we introduced with *March of the Machine*, these bonus sheet cards will appear in packs already featuring their beautiful and enchanting treatment.
 
@@ -123,7 +123,7 @@ Be a hero. Or be wicked. Or royal. Or a monster. This is your tale to tell, afte
 
 Any time a creature has more than one Role controlled by the same player attached to it, the creature keeps the newest Role and all the others controlled by that player are put into the graveyard (and then cease to exist because they're tokens).
 
-![Role image](https://media.wizards.com/2023/images/daily/woe_role_1.jpg) ![Role image 2](https://media.wizards.com/2023/images/daily/woe_role_2.jpg) 
+![Role image](https://i.ormos.uk/3b/8b/3b8b017ad96c465e371aaba2b5b2ddde3100a1410c26fbb47edcca10914182a3.jpg) ![Role image 2](https://i.ormos.uk/09/b8/09b87cefd1d171046185969e41debaf896cb833ff86755da14b74aca08edf314.jpg)
 
 When a creature is assigned a Role on *MTG Arena*, you'll see the aforementioned Aura token beneath the card, and the enchanted creature will be updated to reflect the bonuses—or, in the case of Cursed\[nbsp\]… the curse—they've received.
 
@@ -131,7 +131,7 @@ When a creature is assigned a Role on *MTG Arena*, you'll see the aforementioned
 
 Bargain is a new ability that allows you to sacrifice an artifact, enchantment, or token as an additional cost to cast a spell.
 
-![Bargain image](https://media.wizards.com/2023/images/daily/woe_bargain.jpg) 
+![Bargain image](https://i.ormos.uk/21/6f/216f9da0564b9cf770dc6e67dde1a213365be0c4f0df0910c35a2ec457e0d478.jpg)
 
 Bargain appears as an optional cost when casting a card on *MTG Arena*, and you always choose whether to strike a bargain or not. Though the cost is always the same, the effect is not, so be sure to read each effect so you know exactly what you bargained for!
 
@@ -139,7 +139,7 @@ Bargain appears as an optional cost when casting a card on *MTG Arena*, and you 
 
 Sure, High King Kenrith is dead, countless others remain trapped in the Wicked Slumber, but the Phyrexians are gone! Surely that's something to celebrate!
 
-![Celebrate image](https://media.wizards.com/2023/images/daily/woe_celebrate.jpg) 
+![Celebrate image](https://i.ormos.uk/3b/81/3b815d6f160785836388a177c86e8fc0c0aabc41ce338525006c37e8a350ca9b.jpg)
 
 Celebrate is a new ability word that highlights abilities that care if two or more nonland permanents entered the battlefield under your control during the turn. The two nonland permanents don't need to have entered at the same time. It also doesn't matter what happened to the permanents after they entered. They may no longer be on the battlefield, they may be under someone else's control, or they may somehow have turned into lands. As long as they were nonland permanents when they entered, they entered under your control, and there were at least two of them, celebration abilities will be happy.
 
@@ -149,11 +149,11 @@ But there's more to celebrate with this release than the arrival of *Wilds of El
 
 When using Advanced Filters while deck building, the **Format** selection is now much more prominent, and sets are then filtered based on format legality. For example, if you set your deck format to Standard, under **Format Legal** it will list all the sets that are legal for Standard play.
 
-![](https://media.wizards.com/2023/images/daily/woe_standard_filter.jpg) 
+![](https://i.ormos.uk/c0/a7/c0a787517943734ea0d5a90c0009fe773a254451b816bd05a08bde58ee0e2e3d.jpg)
 
 Conversely, swapping the deck format to Explorer will expand the list of format-legal sets to include all Explorer-legal sets, plus Explorer Anthologies. Alchemy will only show the sets legal in Alchemy, and so on and so forth.
 
-![](https://media.wizards.com/2023/images/daily/woe_explorer_filter.jpg) 
+![](https://i.ormos.uk/67/01/67019ac65455fe71538a5136e826cd9e68c36ee27064062c185d4398d1f25ff9.jpg)
 
 There are a few additional layout and feature improvements we're looking to implement (such as filtering collected/not collected a bit more "top level"), so you can look forward to more tweaks and improvements to support many more years of *Magic* on *MTG Arena*.
 
@@ -178,13 +178,13 @@ We might have to do that again. You know, for science. Or something. Okay, this 
 
 ## Rotation and Renewal
 
-![Set rotation schedule](https://media.wizards.com/2023/images/daily/67ljephudutr.jpg) 
+![Set rotation schedule](https://i.ormos.uk/71/bf/71bf06100128ca7c60c2344ee86bff0094223ce85719146bfd13ff29ac16c99e.jpg)
 
 It's almost time! There are big changes coming to Standard rotation, the biggest of which is … no Standard rotation this year!
 
 If this is news to you, then first thing's first: you should check out our [Revitalizing Standard](/en/articles/announcements/2023/05-07-revitalizing-standard) article. Next, head over to our [Renewal 2023 guide](/en/articles/mtg-arena/2023/07-17-renewal-for-mtg-arenas-2023-standard-rotation), because while Standard is not rotating this year, Alchemy is! And since Alchemy is rotating, and Standard will still rotate but on a longer three-year cycle, we will continue to help players kick off their collection with exciting Renewal rewards they can earn, including additional *Wilds of Eldraine* packs, individual card rewards (ICRs), and an awesome Ashiok card sleeve as part of the set mastery—no purchase required!
 
-![Ashiok sleeve](https://media.wizards.com/2023/images/daily/woe_renewal_sleeve.png) 
+![Ashiok sleeve](https://i.ormos.uk/ac/ae/acaeb2d9b78662ff77a0ff9c3be4d6c981996dc5b4949d007c016a6a3e6dc030.png)
 
 To receive Renewal rewards, be sure to log into *MTG Arena* before the release of *Wilds of Eldraine*!
 

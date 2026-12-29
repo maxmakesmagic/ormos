@@ -86,7 +86,7 @@ Gen Con was this past weekend, and some cool news came out of the *Magic* panel 
 
 ### *Khans of Tarkir* Coming in Late 2023
 
-![Monastery Swiftspear from Khans of Tarkir](https://media.wizards.com/2023/images/daily/cardart_ktk_monastery_swiftspear.jpg)
+![Monastery Swiftspear from Khans of Tarkir](https://i.ormos.uk/3e/ee/3eee697db83d8a8471478bec6df81bf278a53b52ad9f838c6894cd526fdb1fcb.jpg)
 
 Monastery Swiftspear | Art by [Steve Argyle](https://web.archive.org/web/20230807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Steve%20Argyle%22%5d)
 
@@ -116,7 +116,7 @@ As *Magic* grows, we're always excited to give you a look ahead. For those who c
 
 ## Renewal and Rotation Coming September 5
 
-![Graphical representation of sets that will be rotating in Standard and Alchemy](https://media.wizards.com/2023/images/daily/67ljephudutr.jpg) 
+![Graphical representation of sets that will be rotating in Standard and Alchemy](https://i.ormos.uk/71/bf/71bf06100128ca7c60c2344ee86bff0094223ce85719146bfd13ff29ac16c99e.jpg)
 
 Just over one month from now, on September 5, the yearly Renewal arrives in *MTG Arena*. This includes the rotation of sets, and the hatching of the Renewal Egg with all the goodies it grants you as the new *Magic* year kicks off—log in before rotation to make sure you get your Renewal Egg!
 
@@ -128,7 +128,7 @@ Get [full details on Renewal and rotation in *MTG Arena*](/en/articles/mtg-arena
 
 ## Just One Week Left for Summer Sale!
 
-![MTG Arena Summer Sale and the Summer Pool Party bundle featuring Thassa in shades on a beach](https://media.wizards.com/2023/images/daily/summersale.png) 
+![MTG Arena Summer Sale and the Summer Pool Party bundle featuring Thassa in shades on a beach](https://i.ormos.uk/63/e5/63e5138e13f1963ccd6a1333afb627c26daac87beb45f70d33167e47ec78fb6a.png)
 
 There's just a week left in our huge *MTG Arena* Summer Sale. Have you *seen* all the stuff you can only get for a limited time?
 
@@ -147,7 +147,7 @@ And that's just the tip of the rapidly melting iceberg. Visit the *MTG Arena* St
 
 ## How to Squeeze into the August Qualifier Weekend
 
-![Qualifier Play-In Best-of-Three in Explorer format on August 11](https://media.wizards.com/2023/images/daily/playin_2023_aug11.jpg) 
+![Qualifier Play-In Best-of-Three in Explorer format on August 11](https://i.ormos.uk/c1/5d/c15dbec024694d0e9e08989ca28c7c73a7b0aeab80af724dfa6e045f917f7e36.jpg)
 
 Coming up is the big weekend that can rocket you into competitive *Magic* play on *MTG Arena* leading all the way to [Arena Championship 4](https://www.magic.gg/events/arena-championship-4)!
 
@@ -157,7 +157,7 @@ Why get into the Qualifier Weekend? Because this is your ticket to the big time�
 
 Qualifier Weekend Path to *Magic* Renown
 
-[![Qualifier Play-In logo](https://media.wizards.com/2023/images/daily/logo_play-in_212x220.png)](https://www.magic.gg/events/qualifier-play-in)
+[![Qualifier Play-In logo](https://i.ormos.uk/5c/09/5c09d6df37b0977fe4df4d01e3a58f110d4bb1b8b7f14598b94adcfa80f9877e.png)](https://www.magic.gg/events/qualifier-play-in)
 
 ### Qualifier Play-In
 
@@ -165,9 +165,9 @@ Qualifier Weekend Path to *Magic* Renown
  Best-of-Three  
  August 11** 
 
-![](https://media.wizards.com/2023/images/daily/arrow_right_2.png) 
+![](https://i.ormos.uk/0c/7e/0c7ecd25c6ca30f7fd229e0a5e644edf579c5b5d612e9ca188f62d5c758cd823.png)
 
-[![Qualifier Weekend logo](https://media.wizards.com/2023/images/daily/logo_qualifier_weekend_212x220.png)](https://www.magic.gg/events/qualifier-weekend)
+[![Qualifier Weekend logo](https://i.ormos.uk/de/e9/dee92688875db9a1c138a2d65b495fc784c7dc3e59619aa365a1c55c935ae24c.png)](https://www.magic.gg/events/qualifier-weekend)
 
 ### Qualifier Weekend
 
@@ -175,7 +175,7 @@ Qualifier Weekend Path to *Magic* Renown
 Best-of-Three  
  August 12–13**
 
-![](https://media.wizards.com/2023/images/daily/arrow_right_2.png) 
+![](https://i.ormos.uk/0c/7e/0c7ecd25c6ca30f7fd229e0a5e644edf579c5b5d612e9ca188f62d5c758cd823.png)
 
 [![Arena Championship logo](https://images.ctfassets.net/ryplwhabvmmk/3HgdVfITnfLwNIcCqEA0QG/751ddbea953a151d2442ff391538a352/700x629-Arena-Championship-Logo.png?w=500&h=320&q=70&fm=webp)](https://www.magic.gg/events/arena-championship-4)
 
@@ -189,7 +189,7 @@ Is this your time to step out of the shadows into the *Magic* spotlight? Find ou
 
 ## ICYMI: Devs Invite You Behind the *MTG Arena* Scenes
 
-![Emrakul artwork](https://media.wizards.com/2023/images/daily/vih2q22roswi.jpg) 
+![Emrakul artwork](https://i.ormos.uk/ca/f9/caf951fc69a917a831f0e5cd518c0789eecbdfad4ab5af08d5b911b0f9c4dff7.jpg)
 
 We've gotten behind-the-scenes tours of several aspects of *MTG Arena* over the past few months, hosted by the developers themselves. In case you missed any of these, here's a recap so you can catch up!
 
@@ -294,9 +294,9 @@ The August 2023 Ranked Season begins July 31 at 12:05 p.m. PT and ends on August
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 
-![Reprieve card style](https://media.wizards.com/2023/images/daily/cardstyle_84718_reprieve.png) 
+![Reprieve card style](https://i.ormos.uk/d2/f7/d2f73ef2f1ceba083e946508bcf9bea1bc211dac2b2a0b8dee4881cf544175fb.png)
 
-![Display of Power card style](https://media.wizards.com/2023/images/daily/cardstyle_84811_displayofpower.png) 
+![Display of Power card style](https://i.ormos.uk/5d/b8/5db8e32fed1de374a934aa8bafd24d8aa38dd8b595249d742d94fd0b0862e1f2.png)
 
 * * *
 

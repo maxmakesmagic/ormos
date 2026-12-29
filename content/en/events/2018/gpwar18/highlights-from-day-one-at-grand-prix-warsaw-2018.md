@@ -65,12 +65,12 @@ Some ghosts of Pro Tour past could also be seen roaming the halls, like 2004 Wor
 > 
 > — Matej Zatlkaj (@Matej\_Zatlkaj) [November 13, 2018](https://twitter.com/Matej_Zatlkaj/status/1062433058161389569?ref_src=twsrc%5Etfw)
 
-![](http://media.wizards.com/2018/events/gpwar18/matej.JPG)  
+![](https://i.ormos.uk/64/77/6477fa6c01cccc3a0d2a37ce3516efc097ae81ac875f4c6fe3590afbefba9a4e.jpg)\
 *Matej Zatlkaj has not been seen at either the tables or in the coverage booth lately, but his friendly face can lighten up any event.*
 
 No less than FOUR previous Grand Prix Warsaw winners were also in attendance. I've already mentioned Jean-Emmanuel Depraz, who is the reigning Warsaw champion after his win in 2017. The two previous winners Gabrielius Kaklauskas and Fabrizio Anteri both registered to play. The 2013 champion Wenzel Krautmann however had other plans, as he also runs a card store and was here selling cards, but still enjoyed the tournament atmosphere.
 
-![](http://media.wizards.com/2018/events/gpwar18/krautmann.JPG)  
+![](https://i.ormos.uk/09/44/094481559322f90ea27c747aadead8a253ea64d193ec0f05b6213fdb7cf7710d.jpg)\
 *Former Grand Prix Warsaw champion Wenzell Krautmann said he doesn't have as much time to play Magic anymore and is content with running a card store.*
 
 Swedish former champion, Rickard Österberg was sadly nowhere to be seen.
@@ -79,7 +79,7 @@ Swedish former champion, Rickard Österberg was sadly nowhere to be seen.
 
 Thirteen kids, two teachers and a prodigy making it bigger than anyone could ever anticipate. Sounds like something out of a Harry Potter Novel? No no no, this is the story of the Danish school UNGSlagelse, that had both teachers and students compete at the Grand Prix this weekend.
 
-![](http://media.wizards.com/2018/events/gpwar18/danishhs.JPG)  
+![](https://i.ormos.uk/4d/99/4d99ca49ffdad4b7096bd6ea06d8a7125a64656aece72404d0216dd3bab58654.jpg)\
 *A Danish school that teaches math and strategy by playing Magic had arranged to travel to Warsaw together.*
 
 It all started 10 years ago when teacher Olaf Johansen was looking for a way to get the young Danes interested in games as a way of learning both math and strategy.
@@ -96,7 +96,7 @@ It all started 10 years ago when teacher Olaf Johansen was looking for a way to 
   
  Oh, and the prodigy that the school has produced? Simon Nielsen of course, who once was a student at UNGSlagelse, and one of the first to join the school's Magic program. He turned out to be a pretty good player and how has both a World Magic Cup trophy and a Grand Prix win on his resume.
 
-![](http://media.wizards.com/2018/events/gpwar18/nielsen.JPG)  
+![](https://i.ormos.uk/bb/87/bb87fc613e6c40f365233272bd8b1f77059c4c85cda3261eeae26186aa5d6884.jpg)\
 *Danish Magic Pro Simon Nielsen is one of the former students at the UNGSlagese school.*
 
 How did they do then? When I sat down with Olaf Johansen at the end of round 7 one of his students was still in contention for Day Two. His own record? 3-3-1, sadly not good enough to make it. And he humbly admitted that several of his students had put up better finishes than himself.
@@ -131,14 +131,14 @@ Surely no Round at a Grand Prix is more exciting than Round 15. After that thoug
 
 It turned out the two players are good friends and wanted to be able to see if their friend could win their match without having to leave the table. Naturally, we granted their request.
 
-![](http://media.wizards.com/2018/events/gpwar18/meguccitakahashi.JPG)  
+![](https://i.ormos.uk/3e/53/3e53ecf6ee2c2ae1f1e8b8b912877e9099623bde6673fd7890716894d46a2036.jpg)\
 *Zen Takahashi and Andrea Mengucci (both on the right) and their opponents Jean-Philippe Lacour and Gabriel Sarfis in their win and in-matches in Round 8.*
 
 Matej Zatlkaj was the first to finish his match as his aggressive Izzet deck swept his opponent in a mere fifteen minutes with the help of [Goblin Banneret](https://web.archive.org/web/20181124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Banneret) and [Legion Warboss](https://web.archive.org/web/20181124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legion+Warboss). The Slovak beamed a smile of relief after his win, proving that he still belongs in the high level competition of the game he loves.
 
 “Now I get to draft on Day Two!", he said, almost surprised.
 
-![](http://media.wizards.com/2018/events/gpwar18/happymatej.JPG)  
+![](https://i.ormos.uk/32/33/323387bc9fe8e7c85d7d62a1780e600a1d89a8a55f22f1752d5de832d40896dc.jpg)\
 *Matej Zatlkaj, relieved to make Day Two.*
 
 What about the Takahashi - Mengucci double feature then? Well, Andrea Mengucci was almost as fast as Zatlkaj to win his match. But for Zen Takahashi it came down to a gruelling three game match. In the end he fell to Jean-Philippe Lacour's Izzet Army in a hard fought battle. His friend Andrea Mengucci was quick with words of comfort.

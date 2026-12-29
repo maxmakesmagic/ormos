@@ -69,7 +69,7 @@ Elspeth picked up her pace to match Koth's, both moving as quickly as the debris
 
 The hole in the pristine sky above them was still visible, a jagged wound in the porcelain perfection of this place, boiling with every color of Phyrexia. They hurried through a war, and while no one could have called them untouched by its horrors, for the moment, they were too small to attract attention.
 
-![](https://media.wizards.com/2022/images/daily/Xt8JPsRTChGo.jpg)
+![](https://i.ormos.uk/a2/9e/a29e65344631910b340ed322781df1a890b2dd0ad83ddf6c5c22e83215fc8988.jpg)
 
 Art by: [Marc Simonetti](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marc%20Simonetti%22])
 
@@ -173,7 +173,7 @@ The doors of the altar gaped open before them, the terrible maw of an impossible
 
 "I feel very much as if we're walking into a trap right now," said Tyvar, voice hushed less out of respect for the space than out of a very realistic desire not to attract attention. Frozen Phyrexians studded the walls: Elesh Norn's most beloved subjects.
 
-![](https://media.wizards.com/2022/images/daily/HQBVfTF7U1h6.jpg)
+![](https://i.ormos.uk/4b/52/4b52ca9de231bcd3a19bd22adcc34998d422f4149839dcada0af40d477f5baee.jpg)
 
 Art by: [Nino Vecia](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nino%20Vecia%22])
 
@@ -211,7 +211,7 @@ The group whipped around to see him clutching his stomach, split skin parting fa
 
 The Planeswalkers looked around the metal-laced landscape, columned in delicate mycosynth, but saw no structures aside from the one to their back.
 
-![](https://media.wizards.com/2022/images/daily/u6taHwg1QFfj.jpg)
+![](https://i.ormos.uk/19/85/19850f1d640401460abb23ef1c2f38c36468875271b19e42a93f9bd1607117ab.jpg)
 
 Art by: [Andrew Mar](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Andrew%20Mar%22])
 
@@ -291,7 +291,7 @@ Tyvar nodded, and—touching the piece of Glimmervoid metal—rippled to metal a
 
 The entryway led into a cavity inside the tree, a great domed room formed from woven roots. Dark passages split off from the chamber, with the large one directly ahead seeming to be the main channel. At the center of the space, atop a low dais, was Karn.
 
-![](https://media.wizards.com/2022/images/daily/TUCB0Co4m85i.jpg)
+![](https://i.ormos.uk/64/93/6493c01e156cb9eb2969a033574266efdf565c6da7b5ec7e2d201c2e3894566e.jpg)
 
 Art by: [Kasia 'Kafis' Zielińska](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kasia+%u2018Kafis%27+Zieli%u0144ska%22%5d)
 
@@ -391,7 +391,7 @@ Beside him, Tibalt was a nightmare of bony plates and protrusions connected by r
 
 "Very well then," said Tyvar, almost formally. "Shall we engage?"
 
-![](https://media.wizards.com/2022/images/daily/nPC3PRpNBley.jpg)
+![](https://i.ormos.uk/29/d9/29d9aaf35e27e553b205c5a610f7fe55a9fe6366e5e7f662feaec614d47d12f5.jpg)
 
 Art by: [Filipe Pagliuso](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Filipe%20Pagliuso%22])
 

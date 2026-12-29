@@ -84,7 +84,7 @@ Suddenly, the music on the wind changes, gone from the warbling calls for late-n
 
 "What about Mazirek?"
 
-![](https://media.wizards.com/2018/images/daily/cardart_C15_Mazirek-Kraul-Death-Priest.jpg)
+![](https://i.ormos.uk/8d/02/8d02bc41bb0b849ff0d0c8ac9d01fb614b2ad3aaf9cdeeaea1a4ebc3e65c911a.jpg)
 
 [Mazirek, Kraul Death Priest](https://web.archive.org/web/20181108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mazirek%2C+Kraul+Death+Priest) | Art by: [Mathias Kollros](https://web.archive.org/web/20181108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mathias%20Kollros%22%5D)
 
@@ -140,7 +140,7 @@ The two elves with us balk, probably unused to finding themselves outnumbered. T
 
 "Bozak," I say, with a strum of my wings.
 
-![](https://media.wizards.com/2018/images/daily/Wl07vL9lF5.png)
+![](https://i.ormos.uk/19/53/19539ac1c8efd17d17bfbdeb399e5de00f47304c66f4768da4d6bf15b7ace74b.png)
 
 Art by: [Wesley Burt](https://web.archive.org/web/20181108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -222,7 +222,7 @@ She lies there, clutching the staff at the entry wound, coughing up blood. My st
 
 With all of the mushrooms safely tucked away in my satchel, all I need to do is get back to the lich before Limin does. I may not be able to fly, but I don't need to when I've got insects on my side. I brush my wings together and hum deeply, imitating the mating call of the deadbridge goliath. The ground thunders, then I see it, a giant beetle running right toward me. He's confused seeing me and not his potential mate, but I grab onto his leg and hold on for dear life and he trudges forward, making up valuable time. I see Limin ahead, and I'm catching up, but then the beast veers and I'm forced to bail. Still, I'm close enough that I'll have a chance.
 
-![](https://media.wizards.com/2018/images/daily/cardart_GK1-Deadbridge-Goliath.jpg)
+![](https://i.ormos.uk/c2/08/c2088f9e71e48ce7079856ecc038a815c275917bec029dcb73dd13eeb0244b29.jpg)
 
 [Deadbridge Goliath](https://web.archive.org/web/20181108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Goliath) | Art by: [Chase Stone](https://web.archive.org/web/20181108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase%20Stone%22%5D)
 
@@ -266,7 +266,7 @@ Benzi obeys, a little trick I'd taught him in our spare time. He slumps over, he
 
 The lich arches a thin, sickly eyebrow. "I've already planted a neutralized specimen on the gown Vraska will be wearing for her address to the Krunstraz this evening at the Hanging Keep. Exhume the bodies from the massacre and analyze the spores. The evidence will show that the attack came from the same plant. Boros will have no choice but to charge Vraska with murder. It will stick this time, I promise you."
 
-![](https://media.wizards.com/2018/images/daily/cardart_GRN_Underrealm-Lich.jpg)
+![](https://i.ormos.uk/b2/23/b223a599e99a383d6061538267c0d9f6f77e1b3801e79b0d6eaa42669faa045c.jpg)
 
 [Underrealm Lich](https://web.archive.org/web/20181108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underrealm+Lich) | Art by: [Anna Steinbauer](https://web.archive.org/web/20181108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Anna%20Steinbauer%22%5D)
 
@@ -300,7 +300,7 @@ I expect them to ask for my credentials, or at least explain why I'm here, but t
 
 The crowd is so thick, I'll never be able to reach her in time. The Boros officers may already be on their way, so whatever I do, I have to do it now. I push my way through the swarm until I reach one of the Keep's windows, a handy shortcut to Vraska. I make the mistake of looking down, dizziness clouding my thoughts. All I need to do is scale seven stories, and I know exactly how I can climb them without a lick of fear.
 
-![](https://media.wizards.com/2018/images/daily/cardart_GRN_Kraul-Harpooner.jpg)
+![](https://i.ormos.uk/e4/37/e437e46b3e83f414c57ee7fb994f1993fc36987a84a748c8c86dce15e70eca2b.jpg)
 
 [Kraul Harpooner](https://web.archive.org/web/20181108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kraul+Harpooner) | Art by: [Kev Walker](https://web.archive.org/web/20181108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kev%20Walker%22%5D)
 
@@ -344,7 +344,7 @@ I move my remaining arm, but it is not the automatic movement I am used to. It's
 
 "Take. Time," comes a voice from beside me. There were a lot more words than that spoken, but I'm only able to understand those. In a coordinated effort, I twist my neck. My muscles slither more than move.
 
-![](https://media.wizards.com/2018/images/daily/cardart_GK1_Forest-Golgari.jpg)
+![](https://i.ormos.uk/1f/2b/1f2bf9428bb42ea4e34a32c1f02f062ccb000ffd1667d487b4a58b8d96dc9b76.jpg)
 
 Art by: [Svetlin Velinov](https://web.archive.org/web/20181108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 

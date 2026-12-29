@@ -69,7 +69,7 @@ Both players were piloting Red Aggro, one of the most successful decks of the to
 
 Not that these players were on identical lists. Larsson's was undoubtedly the more aggressive of the pair, running a full 14 1-drop creatures to apply pressure early. While his [Eidolon of the Great Revel](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel)s were relegated to the sideboard in favor of the explosive-but-risky [Firedrinker Satyr](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firedrinker+Satyr), Neal opted to play them in the main deck alongside [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Fire+of+Kaladesh). With [Thunderbreak Regent](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) and [Outpost Siege](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) in the sideboard, Neal had the ability to go bigger than Larsson, provided he could withstand the early rush.
 
-![](http://media.wizards.com/2015/events/ptori/qf_larsson_neal.jpg)  
+![](https://i.ormos.uk/59/eb/59eb112b90ee13a3254dccc6d360db9636fa3b9bf0a92dac51a7f399348265a0.jpg)\
 *For Neal, this first Pro Tour Top 8 meant a major milestone. For Larsson, this Pro Tour Top 8 was more of a sweat, as he needs a win in this match to secure Platinum in the Pro Tour Players Club for next season.* 
 
 # The Games
@@ -82,7 +82,7 @@ Another turn and burn spell knocked Neal to 4 life, but the advantages were pili
 
 Down to his last card, the Platinum hopeful needed the perfect draw to win the game. Without hesitation, he slammed the top card of his deck over, revealing the [Stoke the Flames](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) he needed to steal away the first game.
 
-![](http://media.wizards.com/2015/events/ptori/qf_neal.jpg)  
+![](https://i.ormos.uk/f6/24/f62423e000004978b645935a5265c5f495739be832a9831c96bb1b7321b9b590.jpg)\
 *Neal sweats an intense first game, where Larsson plays to the top of his deck.* 
 
 It was a dramatic and disappointing way for Neal to drop the first game, and things didn't look any better when he was forced to mulligan in the second game and watched Larsson drop a [Lightning Berserker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Berserker) and then an [Eidolon of the Great Revel](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel). Still, [Searing Blood](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) helped him stabilize the board and clear the way for a follow-up [Abbot of Keral Keep](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep). While the monk missed on giving Neal his third land of the game, it did allow him to trade with one of Larsson's creatures.
@@ -91,7 +91,7 @@ A third land came on the next turn, and it allowed Neal to pull ahead on the bat
 
 Opting to draw first in the final game, Larsson made full use of the extra card, removing Neal's first-turn play and dropping the American to 14 life with [Searing Blood](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) and [Eidolon of the Great Revel](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel).
 
-![](http://media.wizards.com/2015/events/ptori/qf_larsson.jpg)  
+![](https://i.ormos.uk/38/3a/383a8365ff0531f3af479a6c719fd816c1ce55be0ddc5ac5fb5059046254595a.jpg)\
 *Larsson's Platinum hopes all came down to one last game.* 
 
 Fighting to stabilize, Neal removed the Eidolon only to have a second follow immediately after. Rather than take damage to remove the pesky threat, Neal decided to go over the top instead, casting [Thunderbreak Regent](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) and then [Outpost Siege](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) to both dodge the Eidolon trigger and set up card advantage in the long game.

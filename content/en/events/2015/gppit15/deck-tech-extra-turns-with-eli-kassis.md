@@ -73,7 +73,7 @@ How? The answer is slowly, but almost surely. Inspired by a list Gerald Fabiano 
 
 The overall game plan is simple: play cards that either stall the opponent ([Boomerang](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) or [Spreading Seas](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas)) or set up draw engines ([Howling Mine](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) and [Dictate of Kruphix](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+Kruphix)) until you reach five lands. At that point, cast your first [Time Warp](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp) and go crazy. While [Thassa, God of the Sea](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) provides the finishing blow about half the time, it's *Battle for Zendikar* addition [Part the Waterveil](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Part+the+Waterveil) that does the heavy lifting. Another unexpected all-star is [Walk the Aeons](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons), a card that has a pretty drastic drawback but is well worth the cost.
 
-**![](http://media.wizards.com/2015/events/gppit15/gppit15_kassis-01.jpg)**  
+**![](https://i.ormos.uk/1a/0d/1a0d9a3ee98482b740e732bad6a74a2cbaaa84e92efaf7d0f2c69f46bc0e2f15.jpg)**\
 *Eli Kassis is one of a handful of players battling with White-Blue Extra Turns this weekend, using [Howling Mine](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) effects to ensure that he never runs out of turns.*
 
 “[Part the Waterveil](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Part+the+Waterveil) was a big leap for this deck because it allows you to cut win conditions and roll it into your extra turns,” Kassis explained. “Plus I've won games where I didn't even have a [Howling Mine](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine), but they tapped out and I made a 6/6 and attacked for two turns. And [Walk the Aeons](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons) is the best extra turn in the deck because you usually have extra lands to sacrifice and it gives you two or even three turns.”
@@ -84,7 +84,7 @@ He's not the only one who feels that way. Find a powerful-but-unrefined deck in 
 
 “Not a lot of people are prepared to deal with this deck,” Kassis said. “It very rarely fails once you start to go off. Usually, if you can survive until Turn 5, you're going to win the game.”
 
-![](http://media.wizards.com/2015/events/gppit15/gppit15_kassis-02.jpg)
+![](https://i.ormos.uk/1b/57/1b57717333b42a55bcaa14e4818e1344eb7feb029a57c31620c84afa33706f22.jpg)
 
 <section class="archive-deck" data-deck id="eli_kassis__extra_turns">
 <h2>Eli Kassis — Extra Turns</h2>

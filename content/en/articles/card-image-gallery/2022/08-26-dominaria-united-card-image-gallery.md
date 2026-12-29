@@ -104,7 +104,7 @@ Check out the latest cards revealed from [*Dominaria United*](https://web.archiv
 
 *Dominaria United* releases September 9 and will be available at [your local game store](https://web.archive.org/web/20220826000000/https://locator.wizards.com/), [online through Amazon](https://gtly.to/HZV8BGWl_), and everywhere else *Magic* is sold.
 
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/53exFIZCN7_EN_1023x200.jpg)](https://web.archive.org/web/20220826000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/ea/1f/ea1f5fa0dde68e31f03177100b0f68325fd16834d5faf57c966fe4c3f3508515.jpg)](https://web.archive.org/web/20220826000000/https://magic.wizards.com/en/products/dominaria-united)
 
  
 
@@ -962,4 +962,4 @@ Forest
 [WHITE](#) | [BLUE](#) | [BLACK](#) | [RED](#) | [GREEN](#)  
 [MULTICOLORED](#) | [COLORLESS](#) | [ARTIFACT](#) | [LAND](#) | [ALL CARDS](#)
 
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/Gr4PfFVbJo_EN_1023x200.jpg)](https://web.archive.org/web/20220826000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/44/3d/443d3416d4e6915a6dbfd11885dca3a02ee34ca928caf621d63507ec76dc3393.jpg)](https://web.archive.org/web/20220826000000/https://magic.wizards.com/en/products/dominaria-united)

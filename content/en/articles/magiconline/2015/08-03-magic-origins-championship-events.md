@@ -87,7 +87,7 @@ This way, only those with a thirst for glory and the title of *Magic Origins* Ch
 
 Good luck on your journey to the Championship Finals!
 
-![](http://media.wizards.com/2015/mtgo/MTGO_8-3-2015.png)
+![](https://i.ormos.uk/78/8e/788e588b35d0e2c5a2c7ee12788db371555753508b66adb6439a67855fbe4bde.png)
 
 [Sword of the Animist](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist) | Art by [Daniel Ljunggren](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Daniel%20Ljunggren%22%5D)
 

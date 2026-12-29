@@ -83,7 +83,7 @@ render_recovery:
 
 *It's finally time for* Battlebond*!*
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_y4jW87DM88.jpg)
+![](https://i.ormos.uk/26/02/2602cbab14e8d89b833594be48f168f6a71dbac06d5f1841ec6937ccf451baf1.jpg)
 
 Art by: [Suzanne Helmigh](https://web.archive.org/web/20180521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSuzanne%5D+%5BHelmigh%5D)
 
@@ -181,7 +181,7 @@ Like how *Conspiracy* led us to create Fiora, so, too, did *Battlebond* get its 
 
 Kylem is the brand-new plane *Battlebond* takes place on. All of the new cards in *Battlebond* are set on this world, and the vast majority of them really focus on the stadium of Valor's Reach.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_W6NCRI9vkd.jpg)
+![](https://i.ormos.uk/49/6e/496e9e331178bfa794cc02a804b047a67b8ac6ef9c98306eb02ec9c5fbed98bd.jpg)
 
 Art by: [Richard Wright](https://web.archive.org/web/20180521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRichard%5D+%5BWright%5D)
 
@@ -189,13 +189,13 @@ Many different forms of combat take place in Valor's Reach. Beings come from far
 
 Also note, the fighting here is non-lethal. Unlike other worlds where it's often about brutally smashing the opposition, here you want to win with style. Crowds come from all over—it's important to put on a show!
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_OyJEcXFwuJ.jpg)
+![](https://i.ormos.uk/36/ef/36ef4a00582d3beb8a81e0cb3b8bd77bdaf827cd2ba159502b54e956abbf500b.jpg)
 
 Art by: [Sidharth Chaturvedi](https://web.archive.org/web/20180521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSidharth%5D+%5BChaturvedi%5D)
 
 Earlier I mentioned fandom, and *Battlebond* has plenty of it. *Battlebond* plays in a creative space no other set really has. (I know that me and the Creative team had a really fun time sliding all kinds of Easter eggs into the set—and I can't wait to see how many you all catch!) *Battlebond* has a lighter tone than a lot of our sets as well, allowing us to have real fun with our mixed vibe of sports and video games.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_OyDgF4S3jf.jpg)
+![](https://i.ormos.uk/42/ae/42aecfefa06527a749b5231f38ffea8bfe799a6aea8079885a0936399e8e11b3.jpg)
 
 Art by: [Mike Burns](https://web.archive.org/web/20180521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BMike%5D+%5BBurns%5D)
 
@@ -247,7 +247,7 @@ So, we came up with an idea: what if there were cards that were strong enough to
 
 I typed this card into the file:
 
-![](https://media.wizards.com/2018/images/daily/msl58e1SD6.png)
+![](https://i.ormos.uk/5b/4a/5b4a31a3c0fed8df76655af23c9ffcd49addb1e5860bbc64ea5a582af1f1b528.png)
 
 You'll note a few things about this card.
 
@@ -275,7 +275,7 @@ Creating cards like Soaring Show-Off was one way to make sure people's draws wer
 
 In Shawn Main's design process, they had been looking for fun ways to encourage discussion between the two players and to create those great moments of teaming up. They created a mechanic called dramatic entrance. Here are some example cards:
 
-![](https://media.wizards.com/2018/images/daily/DGmHGdhKy8.png)
+![](https://i.ormos.uk/93/98/939863eacb02c510338f361868b819319ff6fa47063e1b571612c82b6f8e96e2.png)
 
 The idea here: it was a kicker cost anybody could pay. In Two-Headed Giant, you could pay it or your teammate could pay it, and in normal one-on-one *Magic*, you could just target yourself and pay the kicker.
 
@@ -333,7 +333,7 @@ First, we learned that searching out of the graveyard was seriously unfun. The r
 
 Here's an example of what the cards looked like after that:
 
-![](https://media.wizards.com/2018/images/daily/QK1eFKjBLs.png)
+![](https://i.ormos.uk/ce/8b/ce8b9c20b2f81948094b2678d05f7a4e5eb42f84b14aa2a59d25a6d75fb335eb.png)
 
 The other problem was that paying the mana to go find the other part of the duo was a bit tacked on and meant that getting them both into play at about the same time happened less. Additionally, it was basically never right to cast them without their duo cost, so the mana costs were a bit of a lie. It meant that sequencing did even more than it had already.
 
@@ -343,7 +343,7 @@ We needed to come up with a solution. After all, having these be commander optio
 
 So, we began to investigate other options. For example, what if we gave the cards a new frame and a color indicator dot to show, in a subtle way, that they were two colors without radically tripping up gameplay? Here's an example our fantastic graphic designer James Arnold whipped up for us:
 
-![](https://media.wizards.com/2018/images/daily/kqKP58ZMsb.png)
+![](https://i.ormos.uk/0f/20/0f20b517d9d21436a99a2003758be1080cf55708cd827c0fc23e0fc9e7e5d58a.png)
 
 We tried many different frames, but none of them had people really enthused about the solution. At the same time, I was trying playtests with Commander players using these cards and kept getting the feedback that they wanted to search the graveyard as well to get their synergy pair again. Without it, the cards were going to be a lot less exciting for Commander. The Commander players really wanted them both as your commander.
 
@@ -415,7 +415,7 @@ It needed to be something that could be in all colors and at a range of sizes. I
 
 That was, of course . . . Beasts!
 
-![](https://media.wizards.com/2018/images/daily/ExnlPkxRb2.png)![](https://media.wizards.com/2018/images/daily/hLUxLr5BVP.png)
+![](https://i.ormos.uk/3f/ec/3fec0ac71093cfb63aa556edf8f18b4cd556e2dd13c37b7d0f27d60f4ae4b729.png)![](https://i.ormos.uk/3c/c0/3cc02a8aeb3fc53984acdb8ce78e267d13d0ddad55b2530e41a261ae2cf06799.png)
 
 Wait. Beasts?
 

@@ -91,7 +91,7 @@ All players who participate in a World *Magic* Cup get an event-exclusive [Abrup
 
 The Top 8 competitors at each World *Magic* Cup Qualifier will get an event-exclusive playmat featuring the key art from *Eldritch Moon*.
 
-![](http://media.wizards.com/2016/images/daily/OP20160519_DZRj5C8mk3.png)
+![](https://i.ormos.uk/91/6e/916ecc81c670d310e4e3d8eda0d92aa15ec74d2a9101ce9a82c29178a4af719f.png)
 
 The winners will receive invitations to compete on their country's team in the 2016 World *Magic* Cup, along with airfare to get to the event. The 2016 World *Magic* Cup takes place in Rotterdam, the Netherlands, November 18–20.
 

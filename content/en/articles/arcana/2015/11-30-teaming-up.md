@@ -65,7 +65,7 @@ This week we're celebrating teams at DailyMTG, and what better way to do so than
 
 # The *Weatherlight* Crew
 
-![](http://media.wizards.com/2015/images/daily/cardart_PS_Skyship-Weatherlight.jpg)
+![](https://i.ormos.uk/39/d8/39d8419a0ce30ba65a2aad3f15254044d3b6833ad95e68d9808d2199ac3ebaac.jpg)
 
 [Skyship Weatherlight](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=26480) | Art by [Mark Tedin](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mark+Tedin%22%5D)
 
@@ -81,7 +81,7 @@ Kamahl and Chainer were friends in the Cabal pit fights on the plane of Dominari
 
 # Elspeth and Ajani
 
-![](http://media.wizards.com/2015/images/daily/cardart_JOU_Solidarity-of-Heroes.jpg)
+![](https://i.ormos.uk/3c/23/3c2391a0d89450737edd7698162d070dc9885cc6be2d8f457e43be800661b35c.jpg)
 
 [Solidarity of Heroes](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solidarity+of+Heroes) | Art by [Eric Deschamps](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric+Deschamps%22%5D)
 
@@ -89,7 +89,7 @@ Elspeth and Ajani had a long friendship that began with their meeting on the fra
 
 # Kytheon and His Irregulars
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Kytheons-Irregulars.jpg)
+![](https://i.ormos.uk/5f/a8/5fa836632be0887c2b4c8b9075d452051e55e54092dbb9f48c4abbe311bd4d7e.jpg)
 
 [Kytheon's Irregulars](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%27s+Irregulars) | Art by [Mark Winters](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mark+Winters%22%5D)
 
@@ -97,7 +97,7 @@ Gideon Jura did not always go by that name. He was born Kytheon Iora on the plan
 
 # Nahiri, Sorin, and Ugin
 
-![](http://media.wizards.com/2014/images/daily/3hnueij4kd_storyshot.jpg)
+![](https://i.ormos.uk/db/49/db49a4df623f27a9004313401c05f83c80ebaf8bce9d0b3ddbd2ac4617b8ac6a.jpg)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Igor%20Kieryluk%22%5D)
 

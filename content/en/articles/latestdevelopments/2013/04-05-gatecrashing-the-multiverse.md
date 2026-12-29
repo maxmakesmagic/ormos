@@ -483,9 +483,9 @@ Unexpected Swarm of Weasels -
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/34/73/347328f66bffbdde1fe683201f4a65da6e30303a4b7bf473827e196b3f6d296e.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130405000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130405000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig) 
+[![](https://i.ormos.uk/64/40/6440694adb8ea0012bb1ec3193d43d43dfaafee8d41ea0b7a14f2563c4638912.jpg)](https://web.archive.org/web/20130405000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](https://i.ormos.uk/ca/3a/ca3a38cfcd067c0c81d2c94852517ce6ef6b833d1fe0abe32a41e9e5e08eb14f.jpg)](https://web.archive.org/web/20130405000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig)
 
   
   
@@ -494,7 +494,7 @@ Unexpected Swarm of Weasels -
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/rakdos_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/fe/defe04bd8e7e7ef679f9c8ba5ee5a83dde5750363ead09f9d8232939746190d7.jpg)
 
  
 

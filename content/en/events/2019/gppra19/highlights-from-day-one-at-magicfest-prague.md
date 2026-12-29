@@ -85,12 +85,12 @@ With 2,500 players in the Grand Prix quite a few boxes of *Ultimate Masters* wer
 
 "We decided to put them up on the prize wall from side events, so instead of collecting say 30 boosters of Guilds of Ravnica, a side event winner can get a box topper and open anything from a [Stirring Wildwood](https://web.archive.org/web/20190112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood) to a [Liliana of the Veil](https://web.archive.org/web/20190112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)"
 
-![](http://media.wizards.com/2019/events/gppra19/Jonas-Drieghe.jpg)  
+![](https://i.ormos.uk/86/62/86622bd47d5f9f7e363925d85eb64eda112ffce60a2bcf6462b250303057727a.jpg)\
 *Winning* Ultimate Masters *box toppers - a rare opportunity for side event players.*
 
 And a lot of them were opened in front of his eyes at the side event prize wall. Just the visual appeal of over a hundred of the small packages made at least this coverage reporter smile and dream of a full art foil [Snapcaster Mage](https://web.archive.org/web/20190112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) or [Cavern of Souls](https://web.archive.org/web/20190112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls).
 
-![](http://media.wizards.com/2019/events/gppra19/Box-toppers.jpg)  
+![](https://i.ormos.uk/c2/eb/c2eb2936b4323e29a8c03a4997d5f0e033967be269bff6c8b3d8b9c8e22d3123.jpg)\
 *There were literally boxes of these highly sought after packs up for grabs.*
 
 # Sweet Combos
@@ -133,7 +133,7 @@ Pascal Maynard, who caused quite a stir when he drafted a copy of foil [Tarmogoy
 
 They came, they gamed and they conquered the sealed deck portion of Grand Prix Prague. Thoralf Severin, Marc Tobiasch, Pascal Vieren, Arne Huschenbeth, Ondrej Smetana, Kazutaka Naide, Alexander Rosdahl, are the players with a perfect 9-0 record.
 
-![](http://media.wizards.com/2019/events/gppra19/Undefeated.jpg)  
+![](https://i.ormos.uk/ff/8c/ff8c0554abea67a705cd5090e2fb051783c0b0c72f28ed885f2d4f94e333a9cd.jpg)\
 *These were the last seven men standing with 9-0 records after Day One.*
 
 And here are their decklists:
@@ -599,5 +599,5 @@ And here are their decklists:
 
 ... someone very special to us in the coverage team had his birthday on the Friday of MagicFest Prague. We might not know for certain what the future of coverage brings, but I sure hope it has a whole lot of Rich Hagon in it. Once again, happy birthday Rich Hagon, and thanks for the awesome work you have put in with the European coverage team over the years!
 
-![](http://media.wizards.com/2019/events/gppra19/Rich-Hagon.jpg)  
+![](https://i.ormos.uk/86/01/86016efdfdd4900aa9aa93a0342998c12f43f7014f591ae7060851abe41605da.jpg)\
 *Rich Hagon, as happy when he is getting ice cream to his fellow co-workers or interviewing a cosplaying Karn, Liberated on camera.*

@@ -55,7 +55,7 @@ render_recovery: []
 After twelve Swiss rounds, the field of 597 has been reduced down to just 8! Who are the Top 8 competitors competing for two World *Magic* Cup slots and the prestigious title of Japan National Champion?
 
   
-**![](https://media.wizards.com/2017/events/2017natjp/t8-yasooka.jpg)Name:** Shota Yasooka
+**![](https://i.ormos.uk/7b/6f/7b6fb872400b2dbb54f0e9fe27f3b9cb63a991131da496f541ddfa8ae4753304.jpg)Name:** Shota Yasooka
 
 **Age:** 33
 
@@ -76,7 +76,7 @@ After twelve Swiss rounds, the field of 597 has been reduced down to just 8! Who
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natjp/t8-kumagai.jpg)Name:** Riku Kumagai
+**![](https://i.ormos.uk/05/6c/056c5140d910f1f49dd4c1d88f9984be342773f51ea712beb1456b17581fe329.jpg)Name:** Riku Kumagai
 
 **Age:** 26
 
@@ -97,7 +97,7 @@ After twelve Swiss rounds, the field of 597 has been reduced down to just 8! Who
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natjp/t8-tamada.jpg)Name:** Ryoichi Tamada
+**![](https://i.ormos.uk/63/fc/63fc872f6d042eda226635cac81b1891ffd279bb97d0ef164d5e4bac773d2c2c.jpg)Name:** Ryoichi Tamada
 
 **Age:** 32
 
@@ -119,7 +119,7 @@ After twelve Swiss rounds, the field of 597 has been reduced down to just 8! Who
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natjp/t8-matsumoto.jpg)Name:** Yuki Matsumoto
+**![](https://i.ormos.uk/74/08/7408c4627723d392f2eaab88cf6e85abed3797d14bf2de600da223c6edb94bd5.jpg)Name:** Yuki Matsumoto
 
 **Age:** 26
 
@@ -140,7 +140,7 @@ After twelve Swiss rounds, the field of 597 has been reduced down to just 8! Who
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natjp/t8-watanabe.jpg)Name:** Yuuya Watanabe
+**![](https://i.ormos.uk/db/04/db04aef7eaadae691c1ec2c04aac5d0ad172090affa990182ccc4178be4c1622.jpg)Name:** Yuuya Watanabe
 
 **Age:** 28
 
@@ -161,7 +161,7 @@ After twelve Swiss rounds, the field of 597 has been reduced down to just 8! Who
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natjp/t8-hattori.jpg)Name:** Takeshi Hattori
+**![](https://i.ormos.uk/dc/55/dc558e0894dc0db88551849069a71b67c6ad51d517c2687f30dd2b8b7d8855ce.jpg)Name:** Takeshi Hattori
 
 **Age:** 31
 
@@ -182,7 +182,7 @@ After twelve Swiss rounds, the field of 597 has been reduced down to just 8! Who
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natjp/t8-harane.jpg)Name:** Kenta Harane
+**![](https://i.ormos.uk/06/68/0668b7fca4dde2f32187d44e1b06073b2ddc95d330a1afdbc3273aa2d8072f3d.jpg)Name:** Kenta Harane
 
 **Age:** 28
 
@@ -203,7 +203,7 @@ After twelve Swiss rounds, the field of 597 has been reduced down to just 8! Who
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natjp/t8-hirosawa.jpg)Name:** Yuuta Hirosawa
+**![](https://i.ormos.uk/fc/c0/fcc0a5759930048237c0ab6824547465c67f083512a20c93dcd43e2626b51986.jpg)Name:** Yuuta Hirosawa
 
 **Age:** 30
 

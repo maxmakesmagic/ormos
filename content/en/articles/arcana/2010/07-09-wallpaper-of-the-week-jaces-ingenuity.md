@@ -74,7 +74,7 @@ This week's wallpaper features Igor Kieryluk's Jace's Ingenuity artwork from *[*
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/50/89/50894bda28be4b344a78e49cf7a9368c31c114f0d3a0e48b5681d98c444a7297.jpg"><img alt="Jace's Ingenuity" src="http://media.wizards.com/images/magic/daily/arcana/490_thumb.jpg" title="Jace's Ingenuity"></a>
+    <a href="https://i.ormos.uk/50/89/50894bda28be4b344a78e49cf7a9368c31c114f0d3a0e48b5681d98c444a7297.jpg"><img alt="Jace's Ingenuity" src="https://i.ormos.uk/dd/25/dd2576eced94576bc3c11d8c3cd428a7e2bb4512093a9b009cd9314410227ef6.jpg" title="Jace's Ingenuity"></a>
     <ul>
       <li><a href="https://i.ormos.uk/ad/f3/adf3a07b153bc59c804c4b2eab930d5799521bcd145124db0b46c4cbecd5226c.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/50/89/50894bda28be4b344a78e49cf7a9368c31c114f0d3a0e48b5681d98c444a7297.jpg">1280x960 pixels</a></li>

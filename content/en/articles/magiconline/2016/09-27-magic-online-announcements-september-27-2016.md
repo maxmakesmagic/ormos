@@ -99,7 +99,7 @@ Check back tomorrow, when R&D’s Alli Medwin discusses the *Kaladesh* release o
 
 If you've never seen a Streamer Showdown before, they come in two eight-player pods that feature some of the best streamers in the community brawling with the latest *Magic Online* sets, Cubes, and Flashback Drafts. If you're trying to improve your game, *Magic Online* streamers are some of the best players out there—and some of the best teachers, too. Even if you're already a *Magic* pro, throw your support behind one of the competitors and cheer them on from their Twitch chat!
 
-![](http://media.wizards.com/2016/mtgo/streamer_showdown_logo_bl.png)
+![](https://i.ormos.uk/49/84/4984ed742cc31444a2fe1890d865710b029c0ce054f7885fdf9c5b8520bb8963.png)
 
 This Streamer Showdown will feature a *Kaladesh* Draft! Check out the streamer lineup below, then stop by your favorite streamer's Twitch channel on Friday, October 7, at 1:00 p.m. PT/8:00 p.m. UTC and 6:00 p.m. PT/1:00 a.m. UTC for the latest Streamer Showdown.
 
@@ -161,7 +161,7 @@ Now that 2016 *Magic Online* Championship Series (MOCS) Qualifier Events are wra
 
 For the 2017 MOCS, we’ll be using a generic Qualifier Point that doesn’t list a particular season on it (like we’ve been using “Season 1” for 2016. Since there is only one Qualifier Point object as of October 5, we’ll be removing “Qualifier Points” as a collection filter with that downtime. The new Qualifier Point object can be found in the “Tickets” filter.
 
-![](http://media.wizards.com/2016/mtgo/MTGO_QP_2016.png)![](http://media.wizards.com/2016/mtgo/MTGO_QP_2017.png)
+![](https://i.ormos.uk/43/6b/436b13cb06784e313f7df0969dbb2705e9dafac13044e08712d38fe1737c9132.png)![](https://i.ormos.uk/ee/9c/ee9c1add66076d05a9765425e769527822ea750b60ab8404749ead9359fb14eb.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>2016 QP</p>&#10;			</td>&#10;			<td>&#10;			<p>2017 QP</p>&#10;			</td>&#10;		</tr></tbody></table>
 

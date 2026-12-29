@@ -78,7 +78,7 @@ This flight, the swing-and-leap in defiance of natural rules, fed one worry and 
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/NEcnN0Yjjs.jpg)
+![](https://i.ormos.uk/e0/7c/e07ced0521c27995f393ffe9d1cc06f2f902451a432b953f24d046f2d8358def.jpg)
 
 Clearwater Pathway | Art by: [Daarken](https://web.archive.org/web/20200904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -114,7 +114,7 @@ Together, Akiri and Zareth flew.
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/zxb5NqDZPH.jpg)
+![](https://i.ormos.uk/cd/15/cd1507d5a46219d0bae9d78c57fdeb315830c5930b6636bcab2c0ac642eba287.jpg)
 
 Akiri, Fearless Voyager | Art by: [Ekaterina Burmak](https://web.archive.org/web/20200904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ekaterina%20Burmak%22%5D)
 
@@ -270,7 +270,7 @@ Akiri gave him a soft smile. "Come on then Zareth," she said. "Let's go home."
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/XjloSp0lBN.jpg)
+![](https://i.ormos.uk/fd/c0/fdc06c0d7d7d05c0c58b165fdebd0598517a8582baa8f54c65252dc87af2f138.jpg)
 
 Umara Skyfalls | Art by: [Jesper Ejsing](https://web.archive.org/web/20200904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jesper%20Ejsing%22%5D)
 

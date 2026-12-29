@@ -61,4 +61,4 @@ archive_source:
   sha256: 6e4a15e77b924ab3b75901813affb46eba09e5c3a358dc8eadae8deb5548e4cc
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/FEAT20160503_PTSOI-Infographic.png)
+![](https://i.ormos.uk/e5/c4/e5c4fceec50827a02f73d70da2e1fe84598f08d53a705220cea8c16cd2c64f80.png)

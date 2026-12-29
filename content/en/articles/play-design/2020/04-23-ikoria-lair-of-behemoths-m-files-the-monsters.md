@@ -60,7 +60,7 @@ archive_source:
   sha256: 43db95329f2008953b6ec95073c523f65e90687199d5696a3bfe922332b05584
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/Mfiles2018.jpg)
+![](https://i.ormos.uk/fa/f7/faf79626a378410ba865c72ccca355ae4ee29d8e8d0c3380b5f181e2b713999e.jpg)
 
 Welcome back to the M-Files! Jadine Klomparens here to bring you a behind-the-scenes look at how the cards in *Ikoria: Lair of Behemoths* came to be. Hope you like monsters, because this trip behind the curtain is going to be full of them.
 
@@ -72,25 +72,25 @@ Click below to meet today's commenters.
 
 **![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg) VERHEYG** – Gavin Verhey, product designer\
 **![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL** – Del Laugel, principal editor\
-**![](https://media.wizards.com/2020/images/daily/authorpic_Corey-Bowen.jpg) CJB** – Corey Bowen, set designer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_donaldsmithjr.jpg) DSJ** – Donald Smith, Jr., play designer  
+**![](https://i.ormos.uk/74/e7/74e78aa20754dd7f6ee3895c2f5ca24e171a8dcc526f4f7b4175d50b0516144b.jpg) CJB** – Corey Bowen, set designer\
+**![](https://i.ormos.uk/39/86/3986c2b117d52443524155fb683f803dfed074d3c8a6a7b491c36c132f752b92.jpg) DSJ** – Donald Smith, Jr., play designer\
 **![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) DGH** – Dave Humphreys, *Ikoria: Lair of Behemoths* Set Design lead\
-**![](https://media.wizards.com/2020/images/daily/authorpic_Eli-Shiffrin.jpg) ELI** – Eli Shiffrin, rules manager  
-**![](https://media.wizards.com/2020/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
-**![](https://media.wizards.com/2020/images/daily/Authorpic_Paul-Cheon.jpg) PC** – Paul Cheon, former play designer (now esports manager)  
+**![](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg) ELI** – Eli Shiffrin, rules manager\
+**![](https://i.ormos.uk/ae/44/ae44f5efd1b347b79dac49271ca1bb3fe5f3043d0369f06e99b86aa894d36fc6.jpg) ABRO** – Andrew Brown, play designer\
+**![](https://i.ormos.uk/38/4d/384d54b425483f8dec5ab2f5eade8939ef8377f5add7bcf7260b1674c5ac7335.jpg) PC** – Paul Cheon, former play designer (now esports manager)\
 **![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg) DOUGB** – Doug Beyer, worldbuilding designer\
-**![](https://media.wizards.com/2020/images/daily/authorpic_ReggieValk_4.jpg) REGV** – Reggie Valk, set designer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_AriNieh.jpg) AN** – Ari Nieh, set designer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_JulesRobbins.jpg) JDR** – Jules Robins, set designer  
-**![](https://media.wizards.com/2020/images/daily/Authorpic_Dan-Musser.jpg) DMUS** – Dan Musser, game designer  
-**![](https://media.wizards.com/2020/images/daily/Authorpic_Michael-Majors.jpg) MMAJ** – Michael Majors, former play designer  
+**![](https://i.ormos.uk/52/53/5253316911deb6ac906b608c86712ea4d9d62be34b92468cb518d63df2ce721a.jpg) REGV** – Reggie Valk, set designer\
+**![](https://i.ormos.uk/9b/59/9b59004ac1e42c8407080b3a1d1dec9b558a9e1d167592086f303e2745301bf5.jpg) AN** – Ari Nieh, set designer\
+**![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg) JDR** – Jules Robins, set designer\
+**![](https://i.ormos.uk/2a/45/2a450732cf06d5b05421bd2363231a4371e41c20108853659c4f70d5fb5b03d0.jpg) DMUS** – Dan Musser, game designer\
+**![](https://i.ormos.uk/44/dc/44dc0a28fb6dea9bc6ea51b9658e59d37a67cdc136d2cbc373593a3451223e50.jpg) MMAJ** – Michael Majors, former play designer\
 **![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP** – Adam Prosak, play designer\
-**![](https://media.wizards.com/2020/images/daily/authorpic_melissa-detora.jpg) MDT** – Melissa DeTora, play designer  
+**![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg) MDT** – Melissa DeTora, play designer\
 **![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg) TABAK** – Matt Tabak, editor\
-**![](https://media.wizards.com/2020/images/daily/authorpic_ethanfleisher.jpg) EEF** – Ethan Fleischer, set designer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_bryanhawley.jpg) BRYAN** – Bryan Hawley, play design manager  
+**![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg) EEF** – Ethan Fleischer, set designer\
+**![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg) BRYAN** – Bryan Hawley, play design manager\
 **![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN** – Ken Nagle, set designer\
-**![](https://media.wizards.com/2020/images/daily/authorpic_YoniSkolnik.jpg) SKOLNIJ** – Yoni Skolnik, set designer  
+**![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg) SKOLNIJ** – Yoni Skolnik, set designer\
 **![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer\
 **![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF** – Aaron Forsythe, vice president of R&D
 
@@ -436,7 +436,7 @@ I wasn't going to let this opportunity slip by. Not every set has a moth, much l
 
 So, how do you redesign a card that doesn't need to be redesigned? You have to make something special. I was hammering away for a week, but I hit a wall. I couldn't think of anything that justified replacing that old, perfectly fine design. I put my thoughts on Twitter:
 
-![](https://media.wizards.com/2020/images/daily/Donald-Twitter-Moths.png)
+![](https://i.ormos.uk/e7/ad/e7adae7dfce1c60f5629db0397d159306662212c55387010f521feb096104b82.png)
 
 "What do moths do?" That is the question. I didn't just ask Twitter, I asked the whole Pit. I went desk by desk and asked my coworkers what they thought moths did. Some answered with a *Magic* card, some gave me a biological definition, others described the lore of Mothra, and one person simply said "lamp." Nothing came to me, so I just admitted that I was trying to redesign this mythic rare moth in *Ikoria* and that I was lost, defeated, and needed help.
 

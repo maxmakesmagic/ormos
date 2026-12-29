@@ -297,11 +297,11 @@ You're on the draw. On your second turn, you each have two lands in play and you
 
 *Your hand:*
 
-![](http://media.wizards.com/2015/images/daily/one_6Card_HandSpread.png)
+![](https://i.ormos.uk/a7/a1/a7a159e2e0b007ea45adcb5798a49ee5aac6da24c8028f91de08c566617e8a0e.png)
 
 *Your opponent's hand:*
 
-![](http://media.wizards.com/2015/images/daily/two_6Card_HandSpread.png)
+![](https://i.ormos.uk/21/1b/211bc7215d8f17fd668f1fabf4c5534d17117347c12efbdc0536151aa6aa2452.png)
 
 Let's use this [Thoughtseize](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) as an exercise in line-up theory. For starters, you know based on the whole deck vs. whole deck line-up that you do not have inevitability, and that it's therefore in your best interest to force the action. You know based on the hand vs. hand line-up that you have [Hero's Downfall](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to answer your opponent's [Ashiok, Nightmare](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare) Weaver and that you have [Disdainful Stroke](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) to answer your opponent's [Jace's Ingenuity](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity). All things considered, you'll want to take away either [Dissolve](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) or [Hero's Downfall](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), since those are the answer cards that are allowing your opponent to line-up properly against your Ashiok.
 

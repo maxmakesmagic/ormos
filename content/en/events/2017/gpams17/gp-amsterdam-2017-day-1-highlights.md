@@ -81,7 +81,7 @@ render_recovery:
 ---
 1,170 players started things off for the Grand Prix Amsterdam main event, and after nine rounds of Standard action, only 376 players remain. Let's dive into Day One in a nutshell.
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Day-1-Opening.jpg)
+![](https://i.ormos.uk/aa/d2/aad2d79cfb5fd57b3cba0329ba4405b0410888b1fa7bd84b21cffc94516caec9.jpg)
 
 **Some 3-bye players ran Marvel; others tried to beat it** 
 
@@ -89,7 +89,7 @@ Of the 1,170 players in attendance here in sunny Amsterdam, 22 were Gold or Plat
 
 So what was the metagame among these 23?
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_3-bye-meta.jpg)
+![](https://i.ormos.uk/f1/44/f144fa733eb37e699f12088b304922f8220e5b9924b42408d019c27290424dda.jpg)
 
 As expected, Temur [Aetherworks Marvel](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) was the most popular choice. But still, the majority of 3-bye players chose another deck, trying to beat Marvel rather than to join’em. And at the end of the day, there were no Marvel decks among the five 9-0 undefeated players. None whatsoever!
 
@@ -97,13 +97,13 @@ One of the most popular approaches to attack Marvel decks was to combine a quick
 
 Beyond that, plenty of sweet brews showed up as well. Every round, I attempted to fill the feature match area with interesting decks, and a lot of awesome games were shown on stream. Your commentators Matej Zatlkaj, Marijn Lybaert, and Riley Knight brought you all the action!
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Commentators.jpg)
+![](https://i.ormos.uk/b2/e3/b2e3fb5809c85006f683dcd99dc753a4e5fad06f56822751936cceb8527ab03a.jpg)
 
 Past broadcasts can be found [here](https://www.twitch.tv/magic/videos/all). To give you a quick indication, I selected one deck, typically one from the main video feature match, as a highlight for every round. 
 
 **Round 1 Deck Spotlight: [New Perspectives](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Perspectives) combo with Cedric Kool** 
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Cedric-Kool.jpg)
+![](https://i.ormos.uk/aa/16/aa161d6130e0e944d7d080a646db6c6f46f872bc39e6608464d7dc7b0a12c00c.jpg)
 
 <section class="archive-deck" data-deck id="cedric_kools_new_perspectives__grand_prix_amsterdam_">
 <h2>Cedric Kool's New Perspectives – Grand Prix Amsterdam 2017</h2>
@@ -186,7 +186,7 @@ Afterwards at another table, we saw how Philip Gillard only needed one attack (w
 
 **Round 2 Deck Spotlight: [Paradox Engine](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Engine) combo with Tom Theijssen** 
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Tom-Theijssen.jpg)
+![](https://i.ormos.uk/b4/31/b431bb08281a30533d21acb754efa6e1d7a3e2a4943204d59d94360c7ca7b7f1.jpg)
 
 <section class="archive-deck" data-deck id="tom_theijssens_paradox_engine_combo_grand_prix_amsterdam_">
 <h2>Tom Theijssen's Paradox Engine Combo– Grand Prix Amsterdam 2017</h2>
@@ -267,7 +267,7 @@ Theijssen felt that he stood a chance against Temur [Aetherworks Marvel](https:/
 
 **Round 3 Deck Spotlight: Red-Green Indomitable Creativity with Mark Knobbe** 
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Mark-Knobbe.jpg)
+![](https://i.ormos.uk/af/a5/afa5fdabb8953fe717120bb3074195d52e84d5a7e1bd3e123317d7ede1742b73.jpg)
 
 <section class="archive-deck" data-deck id="mark_knobbes_green-red_creativity__grand_prix_amsterdam_">
 <h2>Mark Knobbe's Green-Red Creativity – Grand Prix Amsterdam 2017</h2>
@@ -359,7 +359,7 @@ So far, he had beaten Marvel decks multiple times, mostly thanks to the Eldrazi 
 
 **Round 4 Deck Spotlight: Blue-Red Control with Guillaume Wafo-Tapa** 
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Guillaume-Wafo-Tapa.jpg)
+![](https://i.ormos.uk/c5/00/c500e7a1ed46f00c920938534539ab7c1e1aa7aa3c514a69f2c510ea7894d4e2.jpg)
 
 Hall of Famer Guillaume Wafo-Tapa is renowned as a control master, but we didn't see him at many events in recent years, largely because he was studying to be a teacher. But he started playing Standard again one month ago. "I started teaching this year, and now I have some more free time and holidays. I wanted to do a Grand Prix since it's been a long time, and I hope to play the next Pro Tour."
 
@@ -431,7 +431,7 @@ No one was surprised that he took a control deck, but why exactly blue-red? "The
 
 **Round 5 Deck Spotlight: Simon Nielsen with Jeskai Vehicles** 
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Simon-Nielsen.jpg)
+![](https://i.ormos.uk/e0/d0/e0d0e03fe18582b7f154833b0ff3d4e30ea57798d924d70710f33b16af848cd7.jpg)
 
 <section class="archive-deck" data-deck id="simon_nielsens_jeskai_vehicles__grand_prix_amsterdam_">
 <h2>Simon Nielsen's Jeskai Vehicles – Grand Prix Amsterdam 2017</h2>
@@ -518,7 +518,7 @@ As a brief interlude that really has nothing to do with Nielsen at all, we bring
 
 **Round 6 Deck Spotlight: Lars Rosengren with Anointed Procession** 
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Lars-Rosengren.jpg)
+![](https://i.ormos.uk/c1/48/c14842602b031624a28626f6fc165c2927f8036f37ea23184a0bd94f377e4e73.jpg)
 
 <section class="archive-deck" data-deck id="lars_rosengrens_abzan_stockpile__grand_prix_amsterdam_">
 <h2>Lars Rosengren's Abzan Stockpile – Grand Prix Amsterdam 2017</h2>
@@ -614,7 +614,7 @@ His deck surely was a blast to play and an easy crowd favorite. Rosengren, for i
 
 **Round 7 Deck Spotlight: Thomas Hendriks with Black-Green Delirium** 
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Thomas-Hendriks.jpg)
+![](https://i.ormos.uk/89/3a/893ab3c2876eed533021619fc449d482130cef11ddfeaa154dc892561e420631.jpg)
 
 <section class="archive-deck" data-deck id="thomas_hendriks_black-green_delirium__grand_prix_amsterdam_">
 <h2>Thomas Hendriks' Black-Green Delirium – Grand Prix Amsterdam 2017</h2>
@@ -694,7 +694,7 @@ Hendriks finished the day at 9-0!
 
 **Round 8 Deck Spotlight: Jesper Box with Temur Energy** 
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Jesper-Box.jpg)
+![](https://i.ormos.uk/05/88/058848002a2f0c819158fee33859b351aaac128981a35e3963582e6a2b740358.jpg)
 
 <section class="archive-deck" data-deck id="jesper_boxs_temur_energy__grand_prix_amsterdam_">
 <h2>Jesper Box's Temur Energy – Grand Prix Amsterdam 2017</h2>
@@ -771,11 +771,11 @@ Jesper Box, a solid, experienced player from the Netherlands, started 7-0 before
 
 Five players reached the end of Day One with undefeated, pristine 9-0 records.
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Undefeated-group-shot-for-Highlights.jpg)
+![](https://i.ormos.uk/fb/72/fb728865be94a365a89ae35d51304e16364734d5d21f54a0c37d2427a45a7b59.jpg)
 
 They would have a head start going into tomorrow, but hot on their heels were a group of veterans including Shahar Shenhar, Lukas Blohon, and Oliver Tiu at 8-1. To learn a bit more about the five 9-0 players and their decks, check out their profiles below!
 
- **![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_UNDEFEATED_Petr_Sochurek.jpg)PETR SOCHUREK** 
+ **![](https://i.ormos.uk/a2/22/a2224afa49d0a9127b30a6b984d6bc6d70a068baacf20e5de40baac72c61ec05.jpg)PETR SOCHUREK**
 
 **Age**: 23 
 
@@ -863,7 +863,7 @@ They would have a head start going into tomorrow, but hot on their heels were a 
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_UNDEFEATED_Allard_Stellingwerf.jpg)ALLARD STELLINGWERF 
+![](https://i.ormos.uk/bd/b7/bdb72c151ef10f9b896ca8b9efb4b95b649bf95bdf49489cd7bdd9cdb0225248.jpg)ALLARD STELLINGWERF
 
 **Age**: 29 
 
@@ -948,7 +948,7 @@ They would have a head start going into tomorrow, but hot on their heels were a 
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_UNDEFEATED_Michael_Maurici.jpg)MICHAEL MAURICI** 
+ **![](https://i.ormos.uk/06/70/067046a4d582d18d0f66762cec0c8c918a3ff4f9ac5b9bcb2d75f3b59184e619.jpg)MICHAEL MAURICI**
 
 **Age**: 28 
 
@@ -1042,7 +1042,7 @@ They would have a head start going into tomorrow, but hot on their heels were a 
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_UNDEFEATED_Samuel_Vuillot.jpg)SAMUEL VUILLOT** 
+ **![](https://i.ormos.uk/89/e9/89e9ebb50df8913e5a3cef9f6b023fe891040df65f350886bb4d2d198281aa59.jpg)SAMUEL VUILLOT**
 
 **Age**: 27 
 
@@ -1131,7 +1131,7 @@ They would have a head start going into tomorrow, but hot on their heels were a 
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_UNDEFEATED_Thomas_Hendriks.jpg)THOMAS HENDRIKS** 
+ **![](https://i.ormos.uk/45/fa/45faf4564748244cedf66a45f50adbbf835c960be702853e86e6d93aa7bb3392.jpg)THOMAS HENDRIKS**
 
 **Age**: 24 
 

@@ -70,9 +70,9 @@ As part of these efforts, we're partnering with LGBTQ+ individuals and charities
 *   **June 1–30**: Also, in partnership with our partners at Ultra PRO and MTG Pro Shop, you can [get a *Secret Lair* art playmat featuring Bearscape](https://mtgproshop.com/PRIDE/) from Pride Across the Multiverse with proceeds benefiting The Trevor Project.
 *   **June 25**: We'll be participating in the Seattle Pride Parade with Wizards of the Coast goodies for parade attendees!
 
-[![Magic: The Gathering 2023 Pride t-shirt](https://media.wizards.com/2023/images/daily/2023-pride-MTG-Tee-mens.png)](https://mtgproshop.com/PRIDE/) 
+[![Magic: The Gathering 2023 Pride t-shirt](https://i.ormos.uk/2f/d1/2fd1a9b66b63736337574db130697f429825ba295c5d6ddf7aac2017cbc9f1ba.png)](https://mtgproshop.com/PRIDE/)
 
-[![Magic: The Gathering 2023 Pride pullover](https://media.wizards.com/2023/images/daily/2023-pride-MTG-Pullover.png)](https://mtgproshop.com/PRIDE/) 
+[![Magic: The Gathering 2023 Pride pullover](https://i.ormos.uk/c8/6b/c86b2ec53a7c63526f8fd0b0f7a8b63b2c9d47d88ab3ad6f0434339357d4f55e.png)](https://mtgproshop.com/PRIDE/)
 
 Our commitment goes beyond June and Pride month, so watch for updates throughout the rest of the year about more of our involvement with LGBTQ+ causes!
 

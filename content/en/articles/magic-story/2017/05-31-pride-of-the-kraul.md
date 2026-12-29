@@ -74,7 +74,7 @@ render_recovery: []
 
 * * *
 
-![Golgori Guildgate](http://media.wizards.com/2017/images/daily/cardart_DGM_Golgari-Guildgate.jpg)
+![Golgori Guildgate](https://i.ormos.uk/b5/78/b578acf3748891dbb5a0f62ddeccdae40574494a4b51fe6703d6d60862171430.jpg)
 
 [Golgari Guildgate](https://web.archive.org/web/20170531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Guildgate) | Art by [Eytan Zana](https://web.archive.org/web/20170531000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bEytan%5d+%5bZana%5d)
 
@@ -134,7 +134,7 @@ Where Mazirek wanted him to go rested far beyond that.
 
 Once assembled, Sobeslav and the small collection of Golgari guards began their trek and descent.
 
-![Golgari Thug](http://media.wizards.com/2017/images/daily/cardart_DDJ_Golgari-Thug.jpg)
+![Golgari Thug](https://i.ormos.uk/a2/ba/a2ba5a6aa5e6ba763c730618e6055247f56240c7605842ac64740ea1f9271426.jpg)
 
 [Golgari Thug](https://web.archive.org/web/20170531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Thug) | Art by [Johan Bodin](https://web.archive.org/web/20170531000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJohan%5d+%5bBodin%5d)
 
@@ -192,7 +192,7 @@ There, clinging to the ceiling, waiting for their arrival, were the kraul.
 
 There was a brief disruption in the rows and rows of insects. A buzz of wings. A massive form dropped from the ceiling and landed to the floor of the tavern with a slime-coated squish of impact. And when it stood, a pair of compound eyes looked straight at Sobeslav with utter disdain.
 
-![Mazirek, Kraul Death Priest](http://media.wizards.com/2017/images/daily/cardart_C15_Mazirek-Kraul-Death-Priest.jpg)
+![Mazirek, Kraul Death Priest](https://i.ormos.uk/8d/02/8d02bc41bb0b849ff0d0c8ac9d01fb614b2ad3aaf9cdeeaea1a4ebc3e65c911a.jpg)
 
 [Mazirek, Kraul Death Priest](https://web.archive.org/web/20170531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mazirek%2C+Kraul+Death+Priest) | Art by [Mathias Kollros](https://web.archive.org/web/20170531000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bMathias%5d+%5bKollros%5d)
 

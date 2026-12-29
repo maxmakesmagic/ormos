@@ -60,7 +60,7 @@ render_recovery:
 ---
 It takes a lot to change Modern, as any new set is competing with what is now eleven years of *Magic* cards. Some sets add as little as one card, and some don't even get quite that far. *Khans of Tarkir* may be poised to add more than that, although it has a somewhat [fetching](https://web.archive.org/web/20140919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+[%22Land%22]&text=+[search]+[your]+[library]&set=%7C[%22Khans%20of%20Tarkir%22]) advantage to begin with. 
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_en_ktk_fetchlands.jpg)
+![](https://i.ormos.uk/54/b7/54b7d4cbaa5b0132300d622b1bba34a5977f7f68b3ae3dcbed643595ea6ad527.jpg)
 
   
 

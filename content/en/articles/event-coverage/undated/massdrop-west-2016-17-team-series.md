@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/massdrop_west.jpg)
+![](https://i.ormos.uk/39/cd/39cd3663aa35c5a52ed70ef793fcdafa3ba0b73db4d4a6b4ac887c793d960100.jpg)
 
 Another part of the former East West Bowl, Massdrop West features two Pro Tour Champions alongside many members of the former testing team that had phenomenal 2015–16 seasons.
 

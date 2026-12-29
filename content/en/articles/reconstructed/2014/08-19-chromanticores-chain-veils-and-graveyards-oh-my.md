@@ -61,7 +61,7 @@ incomplete_deck_download_links:
 ---
 Interested in some [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Chain+Veil) shenanigans? Some graveyard tricks? Or how about attacking with a [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore)!? If any of that sounds like it's up your alley, read on.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_thechainveil.jpg)
+![](https://i.ormos.uk/e3/8e/e38e25fb3c9ca788a6ef133a8edd7ab147d0e7b428a5c0eb38d1720bd680e4ac.jpg)
 
 [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Chain+Veil) | Art by [Volkan Baga](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Volkan%20Baga%22])
 

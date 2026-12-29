@@ -74,7 +74,7 @@ As the only two players left undefeated, Swede Mikael Magnusson and Timothée Si
 
 Timothée Simonot has a few more marks in his belt as he won Grand Prix London last year and also took down the World *Magic* Cup with Team France last summer. He is currently sitting on 18 Pro Points, looking desperately for two more this weekend to gain Silver Status and qualify for at least one Pro Tour next season.
 
-![](http://media.wizards.com/2014/events/gpmil14/FM11_Simonot.jpg)
+![](https://i.ormos.uk/f6/90/f6905c8d12f05d1477c78bd05ac61ff5d369cf3d13db83be00710b2270c4429f.jpg)
 
 *Timothée Simonot*
 

@@ -80,15 +80,15 @@ This factionalization is so powerful. And, unlike our other worlds, we've been t
 
 Enter: Guild Kits.
 
-![](https://media.wizards.com/2018/images/daily/LEcBRkU2Sk.png)
+![](https://i.ormos.uk/b4/02/b4021f9ec6fbc61d9de8db3c6b7d521e01f715e2cf2581f77e7d9927f261eab3.png)
 
 Let's dive into all the goodness you get in these things. Let's say you're me, and you pick up the Dimir one. Not only do you get an awesome 60-card deck full of cards from every Ravnica block, but a bunch of sweet accessories too. There's a pin, a sticker, a spindown die (with your guild symbol where the 20 would be), a deck box, a letter from your guildmaster . . . well, actually, how about I just show you:
 
-![](https://media.wizards.com/2018/images/daily/mK1DhkUSXT.png)
+![](https://i.ormos.uk/c7/ce/c7ce5c0fed04d206a7b08b6445b24e69b605a04e9e7c66dd56dfd2d98e662885.png)
 
 I *especially* love those pins. They're really good quality enamel pins and hold up incredibly well. Put them on your bag, hat, or, if you're like me, accessorize with them at your next dinner party—here's a test spin I took of the Dimir pin recently. Nobody suspected a thing!
 
-![alt text](https://media.wizards.com/2018/images/daily/FEAT20181101_Verhey.jpg)
+![alt text](https://i.ormos.uk/0c/d4/0cd4de4b9407a536c9aee1fbacc137f37f78628d50e8be567d6997f52c6da9fb.jpg)
 
 *I've been framed!*
 

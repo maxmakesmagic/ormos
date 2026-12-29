@@ -194,7 +194,7 @@ Most of the jokes in the set don't require much prior knowledge to understand, b
 
 **35\. Shiny Jokes**
 
-![](http://media.wizards.com/2017/images/daily/ypP7RP77xv.png)
+![](https://i.ormos.uk/b3/26/b3266096cbd24fd5c923e576d5d36908b37bd444e955159436ef7610d8307b82.png)
 
 One of the goals of *Unhinged* was to cram in as many jokes as we could possibly fit. It dawned on me one day that perhaps we could even fit jokes into the premium treatment. Here are the four cards I remember having a foil-only joke:
 

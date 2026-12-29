@@ -71,8 +71,8 @@ How to Use the Basic Land Filter
 
 Players have the ability to choose your basic land illustration during deck building. When viewing your Collection or using the deck builder, you’re able to select the "Basic Land" filter option to view all the available basic land illustrations in game—and yes, this includes deck building during Draft and Sealed events! This option also works alongside the other advanced filters, so you'll be able to filter by set and color identity to make your search for the perfect illustration easier. Playing in a War of the Spark Sealed event and you want your lands to match? Sure thing!
 
-![Basic Land Sealed](https://media.wizards.com/2019/images/daily/pPoL6DEn7J.jpg)
+![Basic Land Sealed](https://i.ormos.uk/c9/3a/c93a9455ae4fc7050d73c7dbe48a4d909eca61bcef58c644f26211bd1f9765de.jpg)
 
 Please keep in mind that for now, basic lands will only be viewable if you have the Basic Land filter selected on the Advanced Filters page. If you try searching for "Swamp" or "Island" without selecting the basic lands filter first, you won't get any results. And according to our Lawmages, basic lands are treated as their own rarity, which separates them from other land-type cards in the game (this is also why the filter is up by the other card rarities). Selecting the other "Land" filter option will continue to work as it previously has, limiting the results to nonbasic lands and the five default basic land options.
 
-![Basic Land Filter](https://media.wizards.com/2019/images/daily/ROyKXRYk6r.jpg)
+![Basic Land Filter](https://i.ormos.uk/49/8d/498d0970d1fcb7cb396a89c9e4f95bbd7fc22ad3b4f5cc73b3a0c81b926eadf9.jpg)

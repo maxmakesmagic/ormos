@@ -79,7 +79,7 @@ It's time to meet the GDS3 Top 8, in their own words.
 
 # Alex Werner
 
-![](https://media.wizards.com/2018/images/daily/GDS3_Werner_sm.png)
+![](https://i.ormos.uk/65/f6/65f6f6241571fde0cfd02f33b42172c0002892391cedb6f8bace975b34b6b9a4.png)
 
 *In 1995, after graduating from college, I reunited with a high school friend, and he taught me a new game, the most confusing I'd ever played. (Have you tried reading the rules from back then? Batches, damage prevention windows, and interrupts, oh my!)*
 
@@ -93,7 +93,7 @@ It's time to meet the GDS3 Top 8, in their own words.
 
 # Ari Nieh
 
-![](https://media.wizards.com/2018/images/daily/GDS3_Nieh_sm.png)
+![](https://i.ormos.uk/90/12/90123e99cc100356abdac23dbf4dc4baba7717a8608a43bafa5f986eb7450d3a.png)
 
 *Good morrow, gentles. Ari is my name,*
 
@@ -127,7 +127,7 @@ It's time to meet the GDS3 Top 8, in their own words.
 
 # Chris Mooney
 
-![](https://media.wizards.com/2018/images/daily/GDS3_Mooney_sm.png)
+![](https://i.ormos.uk/a1/db/a1dbdb456f4a8c21abe530ac6189c88328c911f385863954b7c08430cfd5da0e.png)
 
 *Hey everyone, I'm Chris Mooney! Since I've got limited space and another essay about myself below, here are a few quick points about me as a* Magic *player.*
 
@@ -146,7 +146,7 @@ It's time to meet the GDS3 Top 8, in their own words.
 
 # Jay Treat
 
-![](https://media.wizards.com/2018/images/daily/GDS3_Treat_sm.png)
+![](https://i.ormos.uk/ec/eb/eceb05f29f79d3cce2000b5f40e1173c455642e9737db79c6109a76eb0b20620.png)
 
 *You might know me from GDS2, Goblin Artisans, or one of my board games.*
 
@@ -162,7 +162,7 @@ It's time to meet the GDS3 Top 8, in their own words.
 
 # Jeremy Geist
 
-![](https://media.wizards.com/2018/images/daily/GDS3_Geist_sm.png)
+![](https://i.ormos.uk/f4/e2/f4e26e40ba008adbcef2ee5f683329adbe0f3c3cee6c587bce60bd25340835f5.png)
 
 *Here's everything you need to know about me, in list format!*
 
@@ -191,7 +191,7 @@ It's time to meet the GDS3 Top 8, in their own words.
 
 # Linus Ulysses Hamilton
 
-![](https://media.wizards.com/2018/images/daily/GDS3_Hamilton_sm.png)
+![](https://i.ormos.uk/61/bd/61bdd6ea5b0810523197699baf0781efa86eb90089b38196cf75d8feb75fac14.png)
 
 *I've been a hobbyist game designer for longer than I've played* Magic*, but both of those numbers pale in comparison to the average amount of time I spend per shower. Ever since I hid my family's Christmas presents and made them go on a treasure hunt to find them, I've always loved creating experiences for other people. Before GDS3, I thought I would fulfill this need by creating video games in my free time. I'm crazy honored to have this bizarre chance to work in game design as a real job—I'm still having a hard time processing that I made it this far.*
 
@@ -199,7 +199,7 @@ It's time to meet the GDS3 Top 8, in their own words.
 
 # Ryan Siegel-Stechler
 
-![](https://media.wizards.com/2018/images/daily/GDS3_Siegel-Stechler_sm.png)
+![](https://i.ormos.uk/97/45/9745cd59f4c9161ca1d7db7bc2b447b2398ea2593c216ac6a7926e38a2379d43.png)
 
 *Hi gang! My name is Ryan. I live in Baltimore, with my wife and dog. My favorite foods are . . . that's not what you're here for, is it?*
 
@@ -209,7 +209,7 @@ It's time to meet the GDS3 Top 8, in their own words.
 
 # Scott Wilson
 
-![](https://media.wizards.com/2018/images/daily/GDS3_Wilson_sm.png)
+![](https://i.ormos.uk/e8/05/e805631c6089a74795381b272994e9cfbf78eddd6296bd09fa10dd762616b822.png)
 
 *Hey everyone! My name is Scott Wilson, and I'm a Japanese translator, ready to translate some sweet ideas into* Magic *cards. I've been playing* Magic *for eighteen of my 30 years on this planet, ever since* Mercadian Masques *seduced me away from other TCGs because I thought [Wishmonger](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wishmonger) was the coolest card ever.*
 
@@ -225,19 +225,19 @@ Now that we've met the contestants, it's time to meet the judges. For GDS3, we'r
 
 Let's meet the regular judges now (we'll introduce the guest judges when they stop in).
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 I am Erik Lauer, the game design architect who heads final design. I have led the development of the more *Magic* sets of than any other developer. Those sets include *Magic 2010*, *Innistrad*, and *Khans of Tarkir*. When I look at *Magic* cards for this competition, I will put them through their paces the same way I would if it were in a normal *Magic* set. I look at how novel the card is, and what it inspires. Would this card lead to fun gameplay, and does iterating on the card lead to cards with great gameplay? In short, I am looking for fruitful initial designs, something that leads to a novel working *Magic* card. How much work would it take to make this a great *Magic* card? My comments will always appear in a blue box.
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 My name is Melissa DeTora and I am the Play Design rep on the judge panel for GDS3. I'm the newest member of R&D on this panel, and while I don't have the years of card design experience that my colleagues have, I do have a lot of experience playing *Magic* in high-level settings. I've been playing *Magic* since 1997 and have been playing on the Pro Tour since 2003. I started at Wizards as a development contractor in 2015 and then got hired on the Play Design team once that team came into fruition. I've been on several development teams and set design teams since I've been at Wizards, including *Eldritch Moon*, *Kaladesh*, *Hour of Devastation*, *Ixalan*, and *Rivals of Ixalan*. I also write the [Play Design column](https://web.archive.org/web/20211209053647/https://magic.wizards.com/en/articles/archive/378191) on DailyMTG. Since I'm the Play Design rep, I'll be judging your submissions on things like power level, play pattern, fun, and how well it fits the rarity. I'll mostly be judging your submissions on a card-by-card basis. I'll always be appearing in red.
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Hello, viewers at home and members of our studio audience, and congratulations to our Top 8 finalists! I'm Eli Shiffrin, the *Magic* rules manager, and I'll be standing over here in the shadows during this portion of the competition. My comments will be in purple. I've been on a few design teams, but I'm not here to critique the contestants' design skills. I'll only be weighing in on designs that have a particularly distinctive rules or templating quirk. Good designers should sometimes test the boundaries of the rules, and part of my job is providing a safety net; if you push those boundaries too hard, I'll be there to make sure you're fully informed about what you're doing and, in some cases, warn you that your design just won't work without overhauling a ton of game rules.
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Hello, it's time to officially introduce myself as a judge. I'm Mark Rosewater. I've been making *Magic* sets as a member of R&D since 1995 and have been *Magic*'s head designer since 2003. I've lead or co-lead the design for over 25 sets (with my highlights being *Tempest*, *Ravnica*, *Zendikar, Innistrad*, and the *Un*\- sets). I write a Monday column called "[Making Magic](/en/articles/columns/undated/making-magic)." I do a weekly podcast called "[Drive to Work](/en/articles/media/undated/podcasts-media-articles)." And I have a blog called "[Blogatog](http://markrosewater.tumblr.com/)" where I answer questions every day. I plan to focus my judging on the overall appeal and execution of the card. Does it look fun? Is it flavorful? Would it excite players? Does it follow the color pie? Does it match the constraints for its card type and rarity? Is it aesthetic? Is it well crafted? I'll be examining the cards with my more vision design–focused eye. I'll also be the one officially eliminating contestants from the GDS3. I'm very impressed with the quality of our Top 8, but every week someone must go. When judging, I'll always appear in green.
 

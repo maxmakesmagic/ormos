@@ -75,7 +75,7 @@ render_recovery: []
 
 # *Innistrad: Midnight Hunt* Mastery Pass
 
-![Innistrad: Midnight Hunt Set Mastery promo image](https://media.wizards.com/2021/images/daily/CY3WTYzIE6zb.png)
+![Innistrad: Midnight Hunt Set Mastery promo image](https://i.ormos.uk/81/4b/814bb7f91010d6dac79f7a3f8ee8994728106d67ca6d7037ec34fce8fc31ba02.png)
 
 ## Avatar
 

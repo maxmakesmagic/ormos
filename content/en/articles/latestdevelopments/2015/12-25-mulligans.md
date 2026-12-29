@@ -71,7 +71,7 @@ Mana problems are the bane of many players' experience with *Magic*. At the same
 
 This is one of the core questions in all *Magic* formats. That being said, I believe the highest levels of frustration come from the pregame procedures, and when it feels like you never really have an opportunity to get started, due to either not drawing enough land, drawing too many lands, or drawing lands of the wrong colors. The goal of improving our mulligan procedures is not to make it much easier to play greedy mana bases, but to increase the chances that decks that have made reasonable deck-building decisions are able to play a real game of *Magic* every time they shuffle up.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Cosis-Trickster.jpg)
+![](https://i.ormos.uk/23/3e/233ec33ff2dc0b72a87fd0656e145af55b540a554128dfcaae6fb877bc693450.jpg)
 
 [Cosi's Trickster](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cosi%27s+Trickster) | Art by [Igor Kieryluk](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -89,7 +89,7 @@ A second goal that you might not think about is to keep tournaments going at a r
 
 The most obvious change to the current mulligan rule, and the one we hear suggested the most often, is "shuffle any number of cards back once, draw that many cards." While this would probably greatly reduce the number of games that come down to one player stumbling, it would do so at the cost of warping formats and how *Magic* decks are built. While I believe this would greatly improve the experience for many kitchen table players, it would quickly be broken at the top levels of competition.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DST_Serum-Powder.jpg)
+![](https://i.ormos.uk/34/e1/34e1edf4165a49cffdf95fe0418199fad0af839db8f367b8a96525907229dbcf.jpg)
 
 [Serum Powder](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder) | Art by [Matt Thompson](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Thompson%22%5d)
 

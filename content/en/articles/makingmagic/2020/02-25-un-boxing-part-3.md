@@ -92,7 +92,7 @@ For starters, rather than being locked into a word (or a series of words in the 
 
 The next interesting thing about the card was what the player had to do to signify that they've caught the player saying the word. I was never super happy with the swatting of the goblin. What if the player had a bell? Like one you'd see in a hotel or a store, what's known as a call bell. I thought that was a pretty cool idea.
 
-![Call Bell](https://media.wizards.com/2020/images/daily/hkOXihos8w.jpg)
+![Call Bell](https://i.ormos.uk/e9/b3/e9b39c719e02059d9da4426712b43a35ed7c19bfa91f02ead45c2ffb96eb6cef.jpg)
 
 It's a silver-bordered card, so I thought it might be okay if the card suggested you use a bell, but I knew I had to have an answer if you didn't. I wanted it to be something clear and, ideally, humorous, so I said to imitate a bell if you didn't have one. The original text made you say, "Ding!" As we played around with the rules text, we ended up just telling you to imitate a bell but used the flavor text to reinforce that a bell dings.
 

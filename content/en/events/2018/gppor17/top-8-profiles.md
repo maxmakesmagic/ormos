@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Get to know the players that made the Top 8 of Grand Prix Portland 2017!
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Top-8.jpg)
+![](https://i.ormos.uk/13/f1/13f1182b71875467218847241e62ad4a9f8616605c02ca5d1778dd0c101e3f3d.jpg)
 
 * * *
 
@@ -134,7 +134,7 @@ Everything. It has been my biggest goal throughout my life.
 
 ### Christoffer Larsen
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Top-8-Larsen.jpg)
+![](https://i.ormos.uk/4c/74/4c741047c591ece57826157f9c5cee2abf094a7a55aa23942c06ef78826aa507.jpg)
 
 **Hometown:** Copenhagen, Denmark
 
@@ -204,7 +204,7 @@ A late drive home
 
 ### James Eero Stevenson
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Top-8-Stevenson.jpg)
+![](https://i.ormos.uk/79/0e/790eb8b171105bc5e8e8eca25bbf6bc998c27c7bedbb1b8148eaa674c5acbba3.jpg)
 
 **Twitter Handle:** @Jeds1993
 
@@ -246,7 +246,7 @@ Friend said he would give me his Dragon Ball playmat if I made the Top 8, so I d
 
 ### Shahar Shenhar
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Top-8-Shenhar.jpg)
+![](https://i.ormos.uk/57/70/577054661e143d47861af29ebb7f0d284ebdb966f60b5d27014c63ebd13d48db.jpg)
 
 **Twitter Handle:** @ShaharShenhar
 
@@ -282,7 +282,7 @@ Pro points! And a great start to the season.
 
 ### Michael Bernat
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Top-8-Bernat.jpg)
+![](https://i.ormos.uk/ab/ca/abca37ffa85d19b5e750bd40252b254dba199d5c99f3d801d3e423504de76b0a.jpg)
 
 **Hometown:** San Jose, CA
 
@@ -316,7 +316,7 @@ I would probably play more GPs
 
 ### Stephen Barnett
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Top-8-Barnett.jpg)
+![](https://i.ormos.uk/2c/6d/2c6d769232d799a60f514aa9eeb3f851dfde950c19392478e2fae59ae943745c.jpg)
 
 **Hometown:** Vancouver, BC
 

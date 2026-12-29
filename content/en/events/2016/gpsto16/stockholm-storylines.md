@@ -66,7 +66,7 @@ On any ordinary world, the moon might influence the tides and the stray lycanthr
 
 There were new synergies to find and to exploit, new mechanics, and new strategies. Certain color combinations may have gained in power, others may have weakened. The tribes of Vampires, Humans, Spirits, and Werewolves got new tools, and new Eldrazi monsters have emerged.
 
-![](http://media.wizards.com/2016/events/gpsto16/gpsto_storylines.jpg)  
+![](https://i.ormos.uk/c8/c6/c8c6cd4dfe98c7bdf70d6d073e6bb5e7fb2483b8eda47f07900fdad1e157e328.jpg)
 
 How would that translate to actual game play? Stay tuned to find out!
 

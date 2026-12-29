@@ -64,7 +64,7 @@ This last weekend was the [*Magic Online* Community Cup](https://web.archive.org
 
 But one really cool part of the weekend came after the event itself was finished. The Community Team (who won, by the way) got to do a *Khans of Tarkir* pre-Prerelease Sealed Deck event on *Magic Online*! And I got to commentate the whole thing, including the deck-building portion. While it may have been a bit hectic covering a format I've never played before, with cards I had barely seen, I made sure to take the opportunity to take notes on your behalf.
 
-![](http://media.wizards.com/2014/images/daily/cardart_wardenoftheeye.jpg)
+![](https://i.ormos.uk/0e/5f/0e5f479e9a0ec0f8e191ba8c09ed757dc1ffea86456d9db1b836abf3659fb5df.jpg)
 
 Warden of the Eye | Art by [Howard Lyon](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Howard%20Lyon%22%5D)
 
@@ -84,13 +84,13 @@ First things first: mana fixing.
 
 *Khans of Tarkir* is a set based around groupings of three colors, called "wedges" (or clans, if you live on Tarkir itself). Since Limited decks are usually two colors, special consideration needs to be made to facilitate a three-color deck. As it turns out, Wizards R&D has given us plenty of tools to fix our mana; it's just up to us to figure out the best way to implement it.
 
-![](http://media.wizards.com/2014/images/daily/ktkwedge.gif)
+![](https://i.ormos.uk/94/db/94db4cffa8d289e12bf024bdcd8ce7301c1ca1a18c62b37441692857f253314b.gif)
 
 Here are the main sources of mana fixing in *Khans of Tarkir*:
 
 **The Banners**
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_en_banners.jpg)
+![](https://i.ormos.uk/91/e3/91e3c1775dd6fe11542ffca226bcf43abb34e5b3f1b5c725fa3c20a9c3a25e4c.jpg)
 
 *Abzan Banner, Jeskai Banner, Sultai Banner, Mardu Banner, Temur Banner* 
 
@@ -116,7 +116,7 @@ I would play essentially as many of these as I opened, provided they were on-col
 
 **The Tri-Lands**
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_en_ktk_trilands.jpg)  
+![](https://i.ormos.uk/ac/97/ac97513188ad929345ccdb46d7f7cdecec7aa300c9a53683f2639afd41ab3106.jpg)\
 *Sandsteppe Citadel, Mystic Monastery, Opulent Palace, Nomad Outpost, Frontier Bivouac* 
 
 These are also similar to another cycle, [printed in *Shards of Alara*](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=%5B%22Shards%20of%20Alara%22%5D&type=%5B%22land%22%5D&text=%5Badd%5D+%5Benters%5D), and they are just important here as they were there. Lands that produce a full three colors of mana are hard to come by and carry a lot of value. You should play all of the on-clan tri-lands you open. They are uncommon, unlike the previous two examples, so you won't see them quite as often.

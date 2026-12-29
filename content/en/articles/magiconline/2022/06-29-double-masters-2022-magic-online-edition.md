@@ -73,7 +73,7 @@ render_recovery: []
 
 Hello, *Magic Online* enthusiasts—my name is Tony Mayer, and I am the new product manager for *Magic Online* at Daybreak Games. I am thrilled to be taking the reins from David McDarby in providing you the latest information about our game through articles, weekly blog updates, and [Twitter posts](https://twitter.com/magiconline)!
 
-![Tony Mayer](https://media.wizards.com/2022/images/daily/daybreaktony.jpg)
+![Tony Mayer](https://i.ormos.uk/49/b1/49b1fc879932fe6c58be8496870b7245bc33345181207f590ff7fa2b8dce8788.jpg)
 
 A little about me: I was a high-level judge in the Seattle area during the mid-2000s, helping to grow the local community at Premier events and large Prereleases, certifying new judges, working Nationals and Pro Tours around the world, and putting on my own series of [Draft](/en/articles/limitedinformation/2006/12-19-draft-extravagance-part-1) [Extravaganzas](/en/articles/feature/2009/07-20-let-the-good-times-draft). In 2014, I took on the moniker of DEC\_Squid, both live inside the game and in customer support tickets. In addition, I spent the past year as digital tournament manager for *Magic*'s Set Championships and World Championship XXVII.
 
@@ -95,11 +95,11 @@ Here's how Cryptic Spires will work in *Magic Online*:
 
 When you add Cryptic Spires to your deck for the first time, you will be prompted to select the two colors using this dialog box:
 
-![Cryptic Spires Color Selection](https://media.wizards.com/2022/images/daily/spirescolorselect.jpg)
+![Cryptic Spires Color Selection](https://i.ormos.uk/9a/81/9a8108b5e9138505eafbd398ca20b98c5f194d9c368c66bd3d14527bbe3af12e.jpg)
 
 Once you have set Cryptic Spires's colors, it looks like this:
 
-![UR Cryptic Spires](https://media.wizards.com/2022/images/daily/urcrypticspires.jpg)
+![UR Cryptic Spires](https://i.ormos.uk/7e/57/7e57d1bffdbf2413d4aa31af1fabb38fd79e14bf202dc8218a48b1a8012e050b.jpg)
 
 Don't worry—if you make a mistake or otherwise want to change an individual Cryptic Spires's colors during deck building, just right-click on the Cryptic Spires and choose **Change Color Selections** to switch to a different color pair.
 
@@ -157,7 +157,7 @@ We are introducing a bonus round of prestige avatars to celebrate *Double Master
 
 As a reminder, you get five points for each Competitive trophy you earn in Leagues and one for each Friendly trophy. At the end of the season, you'll earn every avatar for which you qualify:
 
-![Dockside Extortionist prestige avatar](https://media.wizards.com/2022/images/daily/docksideextortionistavatar.png)![Animar, Soul of Elements prestige avatar](https://media.wizards.com/2022/images/daily/animaravatar.png)![Lilliana, the Last Hope prestige avatar](https://media.wizards.com/2022/images/daily/lillianaavatar.png)
+![Dockside Extortionist prestige avatar](https://i.ormos.uk/b2/08/b208e546ddceff56a8fc734c62416a3f0825318760d7071bffc8b48ae4d0f6f6.png)![Animar, Soul of Elements prestige avatar](https://i.ormos.uk/b9/70/b9701eb2d717bbdaa65a77e3a3e3d872a2a8cc1011c39b329172400d4b511813.png)![Lilliana, the Last Hope prestige avatar](https://i.ormos.uk/9a/10/9a105034fcb0387195cb1b9ba0279c9e4cb317031a32497a9cacce456dffeb20.png)
 
 Earning at least five points gets you the uncommon Dockside Extortionist prestige avatar.
 
@@ -179,9 +179,9 @@ Also, here are the Treasure Chest avatars available from *Double Masters 2022*:
 *   Summer Bloom
 *   Thought Scour
 
-![Anger of the Gods avatar](https://media.wizards.com/2022/images/daily/angeravatar.png)![Blood Artist avatar](https://media.wizards.com/2022/images/daily/bloodavatar.png)![Emiel the Blessed avatar](https://media.wizards.com/2022/images/daily/blessedavatar.png)
+![Anger of the Gods avatar](https://i.ormos.uk/fe/9c/fe9c5f5dbc69f1e6cadbdfb82357179049e8976461d9ebd276308ecf6738e95f.png)![Blood Artist avatar](https://i.ormos.uk/8e/a6/8ea6192e7a2755994621062eb7df7c22687d032c74d09f173e9ad9fd6d9df63c.png)![Emiel the Blessed avatar](https://i.ormos.uk/09/7c/097c1e49a82bd9f328f33c47a20f6e7f374e433f752c725d6ee6ce320b643610.png)
 
-![Summer Bloom avatar](https://media.wizards.com/2022/images/daily/summerbloomavatar.png)![Thought Scour avatar](https://media.wizards.com/2022/images/daily/scouravatar.png)
+![Summer Bloom avatar](https://i.ormos.uk/af/4b/af4b2a57a59357c62089951534de9a6c9e519e33be822e5497a7f783785d94bb.png)![Thought Scour avatar](https://i.ormos.uk/87/01/87018b2d3d3ebe39046cbe21801df1052875d2ad3cbf879d09dad06015c59455.png)
 
 You can [view updates to the Treasure Chest collation](/en/articles/magiconline/2020/07-27-magic-online-treasure-chest-information). The next scheduled update to Treasure Chests will be with *Dominaria United*.
 

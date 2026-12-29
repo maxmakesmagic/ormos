@@ -54,7 +54,7 @@ render_recovery: []
 ---
 I had an opportunity to watch local player, Yifan Wei, draft for the second draft of Day 2. Wei reached 36th place at Pro Tour *Journey Into Nyx*, and was was 3rd place at GP Auckland at end of Round 12.
 
-![](http://media.wizards.com/2015/events/gpauc15/R13_Wei_Drafts.jpg)  
+![](https://i.ormos.uk/23/5e/235e2af5b8c2a864817b1036d1a7bdb9c21c649be84b9717ba81523056722f82.jpg)\
 *Yifan Wei drafts in Round 13 of GP Auckland.* 
 
 Wei started off the draft with a Pack 1, Pick 1 [Crux of Fate](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate). The draft continued with a [Bloodfell Caves](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfell+Caves), [Wild Slash](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash), then [Reach of Shadows](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows). Wei's Black cards shored up with a [Ghastly Conscription](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Conscription) and a couple of [Hooded Assassin](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Assassin)s before falling away.
@@ -65,7 +65,7 @@ In Pack 2 Wei kicked off with an [Arc Lightning](https://web.archive.org/web/201
 
 "Anafenza was a huge thing. In Pack One I passed a lot of Green to my left, but in Pack Two I saw a lot of good Abzan, so I moved in." Wei said.
 
-![](http://media.wizards.com/2015/events/gpauc15/R13_Wei_DeckReview.jpg)  
+![](https://i.ormos.uk/9b/76/9b76dda8d215523f77474ae505e0f139aac8d750ec15e32520ef1f9c148652c7.jpg)\
 *Wei reviews his deck between packs.* 
 
 Wei was faced with pick between a powerful common and uncommon in Pack 3, [Debilitating Injury](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury) versus [Feat of Resistance](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feat+of+Resistance). Wei eventually chose the [Debilitating Injury](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury), followed by an [Abzan Falconer](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer), [Suspension Field](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field) and a second [Debilitating Injury](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury). He rounded out the deck with a [Bitter Revelation](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation) and a twelth pick [Jungle Hollow](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Hollow). Wei proceeded on to deckbuilding.
@@ -84,7 +84,7 @@ Jason Chung vs Yifan Wei - Game 1
 
 Yifan was on the play, and both planeswalkers kept their grip of seven cards. Chung found land easily and summoned morphs, while Yifan struggled on three lands. The two traded creatures and cards, Chung losing a [Snowhorn Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) to Yifan's [Suspension Field](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field), Yifan losing a [Hooded Assassin](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Assassin) to Chung's [Awaken the Bear](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear).
 
-![](http://media.wizards.com/2015/events/gpauc15/R13_Chung.jpg)  
+![](https://i.ormos.uk/8e/46/8e46dcbe4033ee762caf3eb958d99d1e5b0d4369070d7261878dd1ed4b802324.jpg)\
 *Jason Chung works his way through the combat maths.* 
 
 Soon the game slowed down. Eventually Chung found an opening and swing a morph into Yifan's team. Yifan blocked with a bare [Abzan Falconer](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer) and a [Krumar Bond-Kin](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krumar+Bond-Kin), enough to take down a Woolly Loxodon if necessary. Chung flipped the morph to reveal a [Ainok Tracker](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Tracker), killing the [Krumar Bond-Kin](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krumar+Bond-Kin) and surviving the [Abzan Falconer](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer).
@@ -101,7 +101,7 @@ In Game 2 Yifan again struggled to keep up, mulliganing to six, and then again u
 
 At this point Chung was firmly in control. He swung his team of two manifest creatures, a morph and a [Sultai Flayer](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Flayer) at Yifan's [Chief of the Scale](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Scale). Yifan used his [Utter End](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End) to vanquish the [Sultai Flayer](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Flayer) and successfully blocked a morph, but still dropped terribly low on life. Chung's follow up play of Sage-Eye punished Yifan's inability to find lands even further.
 
-![](http://media.wizards.com/2015/events/gpauc15/R13_Wei.jpg)  
+![](https://i.ormos.uk/e8/3d/e83d83b1a38b0f74341ee1d3c77c1be424d3c43ad409a93bae03ef1cc1d78495.jpg)\
 *When all you have left is a death stare, you may as well use it.* 
 
 "No black mana, no black mana." whispered Chung, nervous that [Crux of Fate](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) would make a second appearance. But it was not to be, and Chung's Djinn once again took down the game.

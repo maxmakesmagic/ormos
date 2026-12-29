@@ -56,12 +56,12 @@ The Eldrazi seemed relatively harmless during the Battle for Zendikar, running a
 
 Jiachen Tao triumphed in Atlanta with a Blue-Red Eldrazi build that seemed almost perfectly tuned to take down the predominantly Colourless Eldrazi builds many others in the Top 8 were playing, but given the Eldrazi’s propensity for ingesting anything in their path, they’ve surely evolved past that somewhere between Atlanta and Melbourne. I approached some of the better known players in Australia and New Zealand to get a feel for where the Eldrazi were at now.
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_D1_Evol_01.jpg)  
+![](https://i.ormos.uk/47/92/47927a105b3a50626941d6d0bdb9f47e4a03425bd811d6c684994ec3267029a2.jpg)\
 *Zen Takahashi, Paul Jackson, and Anthony Lee weigh in on the Eldrazi menace.*
 
 New Zealand’s Zen Takahashi worked alongside Perth’s Paul Jackson and Anthony Lee on refining the deck, and definitely agreed that White-Blue was the correct colour combination to build around. While Jackson felt that they were as close to on optimal build as they were going to get, both Takahashi and Lee disagreed. “I know White-Blue is the best colour combination for Eldrazi,” Takahashi explained, “but I’m not convinced we’ve found the best build of it yet. There’s a lot of variation in what you can play white for in the sideboard, so it’s difficult to know what an optimal build looks like.
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_D1_Evol_02.jpg)  
+![](https://i.ormos.uk/61/70/6170b705e770708f7ae6d05432d49f0d4af67674e7fec238a84bb7723623bc4f.jpg)\
 *Wilfy Horig, Maitland Cameron, and Patty Robertson welcome our new Eldrazi overlords.*
 
 From Melbourne, Patty Robertson, Wilfy Horig, and first name Maitland last name Cameron had also settled on White-Blue Eldrazi as the ideal build, stating that it had the best sideboard cards and the best spells with no drawbacks. Cameron had been playing Eldrazi before Oath of the Gatewatch and was happy to keep playing it. “I figured I’d keep going until we found something that could beat it, but we just didn’t find anything that could beat it consistently.”

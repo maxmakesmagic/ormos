@@ -71,7 +71,7 @@ Congratulations to GP Seattle champions Daniel Duterte and Gan Yan, and thank yo
 
 The Top 8 players of the Standard Grand Prix were Matthew Dimaggio, Grayson Roberts, Jeremy Frye, Gerry Thompson, Charles Wong, Gan Yan, Slater Claudel, and Andrew Shain. Their decks included Blue-Red God-Pharaoh’s Gift, Black-Red Aggro, Mardu Vehicles, Sultai Constrictor, and Mono-Red Aggro.
 
-*![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_t8article.jpg)*
+*![](https://i.ormos.uk/d3/20/d32012cd0321b0c81c063ac48634b646da8083698b24aae9db40f2c4d608f825.jpg)*
 
 The finals of GP Seattle came down to Gan Yan, who was so far undefeated in the tournament, and fifteen-year-old Grayson Roberts. Yan was on the streamlined Mono-Red Aggro deck with four copies of [Rekindling Phoenix](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix). Roberts played Blue-Red [God-Pharaoh's Gift](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift), the breakout deck of the tournament, with three copies in the Top 8. Roberts was thrilled with his deck choice for the tournament, stating that there were no turn four kills in Standard until this build came along.
 
@@ -81,7 +81,7 @@ In game two, Yan kept a hand that was light on threats, but had lots of interact
 
 In game three, Yan again kept a hand that had late game power and early interaction, this time in the form of [Abrade](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade). He removed Roberts’s first [Gate to the Afterlife](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Afterlife), but Roberts had a second, but only five creatures in his yard. Yan attacked again and again in the air, keeping Roberts off the six creatures he needed to crack his [Gate to the Afterlife](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Afterlife) by denying him trades on the ground. A [Scavenger Grounds](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenger+Grounds) on Yan’s side locked up his victory, and Yan became the GP Seattle Standard Champion. His friends and teammates swarmed around him, pulling him into a hug before lifting him into the air.
 
-*![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_trophyhead.jpg)*
+*![](https://i.ormos.uk/8c/40/8c40bea707136db7ecdc66eaa7a4e46b5d18d7eabae4719525dc3e1630215483.jpg)*
 
 # Day 3 Coverage Highlights
 
@@ -182,7 +182,7 @@ In Round 10, Maria Bartholdi, piloting a Standard version of her favorite Modern
 
 In Round 12, the feature match played host to one of the most surprising decks of the weekend, sitting, at the time, at 9-2. Andrew Tolson’s Blue-Red [Indomitable Creativity](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Creativity) build walked a line between combo and control, using counterspells and removal to keep the board clear, and then finishing his opponents off with [Indomitable Creativity](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Creativity) on his own Treasure tokens to put powerful creatures like [Nezahal, Primal Tide](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezahal%2C+Primal+Tide), [The Locust God](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Locust+God), or [Torrential Gearhulk](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) into play.
 
-*![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_tolsonhand.jpg)*
+*![](https://i.ormos.uk/aa/01/aa012948690026542d373bf8c6730903d50a0c0685fd95c8b4f293cd60bda04c.jpg)*
 
 *Those Treasure tokens came from some surprising sources, including cards like [Depths of Desire](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Depths+of+Desire) and [Spell Swindle](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Swindle).*
 
@@ -267,13 +267,13 @@ It seems like at every *Magic* Grand Prix, the cosplay reaches new stellar heigh
 
 For April King (best known as [@CubeApril](https://twitter.com/CubeApril)), a new card in the upcoming trip to Dominaria meant an opportunity to cosplay one of the most important cards in *Magic*’s history.
 
-*![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_jayafull.jpg)*
+*![](https://i.ormos.uk/47/71/47714072084e68ca52a62924375617cb46d310dfb857dac2c50f1b789da30c7a.jpg)*
 
 “When I was 14, Jaya Ballard's flavor text changed Magic from a fun card game into a game that I loved," April tweeted when Jaya Ballard’s new Planeswalker was previewed. “In my late 20s, her Time Spiral card brought me back to Magic. Without Jaya Ballard, I wouldn't be here today. Seeing her grow into a powerful old woman is a dream come true."
 
 Cosplayer MJ Scott had a unique opportunity at GP Seattle – she was able to cosplay a card that, up until Friday morning, no one else knew about yet. Her cosplay for Tetsuko Umezawa was made possible in part by the fact that Scott wrote the flavor text on the card.
 
-*![](http://media.wizards.com/2018/events/gpsea18-legacy/d1h_umezawa.jpg)*
+*![](https://i.ormos.uk/70/ee/70ee048a3a3e0aa7e07b6e2e0b3cd9afb4c11c5ac76118537a43e83d6794091d.jpg)*
 
 “I was really excited about this card because the Umezawa clan is so important in *Magic*’s history. Tetsuko’s ancestor one time took down Nicol Bolas. Basically the entire Gatewatch just failed at that," Scott said of Tetsuko. “I think that’s a pretty awesome legacy, so it was basically taking a new spin on it, on having a woman representing the clan. We wanted her to be cool, we wanted her to be representative, and I think that, for me, as an Asian-American woman, it meant a lot to me, because she’s a really cool Asian character. And, you know, [Umezawa's Jitte](https://web.archive.org/web/20180409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) is a really powerful card, and so it was really cool that they rebooted this and made it a fresh character."
 
@@ -285,6 +285,6 @@ Duterte and Dezani played two of the defining decks of the Legacy format, featur
 
 Ultimately, Duterte defeated Dezani in two games to zero, pressuring Dezani with creatures he couldn't find the answers for fast enough.
 
-*![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_winner.jpg)*
+*![](https://i.ormos.uk/20/de/20de5e2608f861ff40235d148e955083ef3f158904262af72740d662c2bad4c7.jpg)*
 
 Congratulations to Daniel Duterte, GP Seattle Legacy Champion!

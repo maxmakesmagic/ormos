@@ -272,14 +272,14 @@ It's time for Part 2 of my look at *Future Sight* design, and as a special surpr
 *   [**Episode 30**](https://media.ormos.uk/0e/d7/0ed7c635aab3ebac5d8dd51f2d9465c986253522acd833edab01fba0483a0713.mp3): *Lessons I've Learned, Part 1* (9.49 MB)
 *   [**Episode 29**](https://media.ormos.uk/0f/1c/0f1c0ca3b18207b8824b375c19f7fde402b1883bc5d34a59ec9a4a2b3943de4d.mp3): *Creatures* (9.57)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_leftOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Button_Static.jpg)](https://web.archive.org/web/20130513000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_RightOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Bottom_Static.jpg)](https://web.archive.org/web/20130513000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
+![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg)![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg)[![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](https://web.archive.org/web/20130513000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg)[![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20130513000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
 
 ![Mark Rosewater](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_markrosewater.jpg)**Mark Rosewater**  
 [@maro254](https://twitter.com/maro254)  

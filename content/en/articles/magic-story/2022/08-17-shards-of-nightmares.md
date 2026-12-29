@@ -88,7 +88,7 @@ Shanna Sisay pressed her hand against the wall of her cabin and felt the *Weathe
 
 "Without all this Phyrexian garbage, we'd have been shot down five times already. The Coalition needs us, and this disguise lets us fly right over Sheoldred's territory."
 
-![](https://media.wizards.com/2022/images/daily/2qgw3tuk4kp.jpg)
+![](https://i.ormos.uk/44/66/4466fff78ff8dda1186f5838ad6691a157bb6d82ffa54be73e95a908fbaf23c8.jpg)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20220817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Piotr%20Dura%22])
 
@@ -112,7 +112,7 @@ She pointed to a creature that looked less like a dragon than an assembly of bon
 
 "My pleasure, Captain!"
 
-![](https://media.wizards.com/2022/images/daily/6kqxk24yt8r.jpg)
+![](https://i.ormos.uk/29/09/290918a93bdb9b2f9ce89120a4ec2f2dcdc989ce3c577b4c9bb0c95df3e01668.jpg)
 
 Art by: [Svetlin Velinov](https://web.archive.org/web/20220817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Svetlin%20Velinov%22])
 
@@ -184,7 +184,7 @@ Shanna spun to face him. "Then for all our sakes, you'd better be right. What ha
 
 Nestled amid the low hills, where nature howled and skittered and a cool breeze carried no trace of Phyrexian invaders, a cloudy dome of oily black smoke crackled and roiled. Raff raised one finger and sniffed the air, while Shanna threw a rock at it. The rock slammed hard and fell to the ground with singe marks where it had hit.
 
-![](https://media.wizards.com/2022/images/daily/3pe9bb25afv.jpg)
+![](https://i.ormos.uk/57/29/572989941aebd81bc6f26c532e165d9102121346fe31ea7e5a9ac91b1c6cc012.jpg)
 
 Art by: [Drew Tucker](https://web.archive.org/web/20220817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Drew%20Tucker%22])
 

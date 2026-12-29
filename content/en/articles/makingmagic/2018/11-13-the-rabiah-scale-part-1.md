@@ -139,7 +139,7 @@ With all that covered, let's start talking worlds. I'm going to be going in alph
 
 # Alara
 
-![](https://media.wizards.com/2018/images/daily/cardart_PCA_Naya.jpg)
+![](https://i.ormos.uk/34/d2/34d214fa5c21c6f1faa2fdaf0e6fca0323f9e11518da089dfc83d9d254b69654.jpg)
 
 [Naya](https://web.archive.org/web/20181113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naya) | Art by: [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20181113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&special=true&artist=%5b%22Zoltan+Boros+&+Gabor+Szikszai%22%5d)
 
@@ -171,7 +171,7 @@ Alara is a world with a lot of issues for a return. It has a strong mechanical i
 
 # Amonkhet
 
-![](https://media.wizards.com/2018/images/daily/bookart_AKH.jpg)
+![](https://i.ormos.uk/dc/58/dc58d437046f67f4534fe767e2b8e93d96a65d06701056363395caa4b8c22440.jpg)
 
 Art by: [Titus Lunter](https://web.archive.org/web/20181113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 
@@ -203,7 +203,7 @@ On the plus side, players generally liked the world and it has a lot of mechanic
 
 # Dominaria
 
-![](https://media.wizards.com/2018/images/daily/bookart_DAR.jpg)
+![](https://i.ormos.uk/f2/31/f2312c8820d68fbe72ce6aab7c8063020cdd18f622649b1f14cedbe11022595e.jpg)
 
 Art by: [Tyler Jacobson](https://web.archive.org/web/20181113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -235,7 +235,7 @@ There are few sure things in *Magic*, but I'd say an eventual return to Dominari
 
 # Fiora
 
-![](https://media.wizards.com/2018/images/daily/cardart_CN2_Illusionary-Informant.jpg)
+![](https://i.ormos.uk/73/09/730979ab5931d8abe8429ce8c45601f00c65dd02f0908ce301091b869ca27a5c.jpg)
 
 [Illusionary Informant](https://web.archive.org/web/20181113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Informant) | Art by: [Tomasz Jedruszek](https://web.archive.org/web/20181113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Tomasz+Jedruszek%22%5d)
 
@@ -267,7 +267,7 @@ Fiora is a cool world, but it has a lot of challenges, especially mechanically, 
 
 # Innistrad
 
-![](https://media.wizards.com/2018/images/daily/bookart_SOI.jpg)
+![](https://i.ormos.uk/fd/65/fd65eae0ef9d96d569958427adea7823c4496164780295f47e72256db3683227.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20181113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -299,7 +299,7 @@ The players love the world. It has a very tight mechanical and creative identity
 
 # Ixalan
 
-![](https://media.wizards.com/2018/images/daily/bookart_XLN.jpg)
+![](https://i.ormos.uk/83/4c/834c99306e6cf7d12a79bebe9c76b86922b2386c63dd44caaf08716aaa35976f.jpg)
 
 Art by: [Tyler Jacobson](https://web.archive.org/web/20181113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -331,7 +331,7 @@ Ixalan is an example of a good world hurt a bit by suboptimal mechanical executi
 
 # Kaladesh
 
-![](https://media.wizards.com/2018/images/daily/bookart_KLD.jpg)
+![](https://i.ormos.uk/09/a5/09a56a5afc99de281b4690b82a0a3bd4731c3a5b89e5ae2609ac2bf1a3028de9.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20181113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -363,7 +363,7 @@ A return has numerous mechanical and creative challenges to deal with, but the w
 
 # Kamigawa
 
-![](https://media.wizards.com/2018/images/daily/cardart_PCA_Takenuma.jpg)
+![](https://i.ormos.uk/b2/8a/b28a032e038682c9679083edf214438f48ef5a2b989d7998ef08438bda3cc055.jpg)
 
 [Takenuma](https://web.archive.org/web/20181113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma) | Art by: [Cliff Childs](https://web.archive.org/web/20181113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&special=true&artist=%5b%22Cliff+Childs%22%5d)
 
@@ -395,7 +395,7 @@ As I've explained numerous times on social media, this return is a tough sell fo
 
 # Lorwyn/Shadowmoor
 
-![](https://media.wizards.com/2018/images/daily/cardart_ORI_The-Great-Aurora.jpg)
+![](https://i.ormos.uk/01/b1/01b1c8092bb61a77a9f756555059814240d206c0a745f863ff5a3fae3b050d4c.jpg)
 
 [The Great Aurora](https://web.archive.org/web/20181113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora) | Art by: [Sam Burley](https://web.archive.org/web/20181113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sam+Burley%22%5d)
 

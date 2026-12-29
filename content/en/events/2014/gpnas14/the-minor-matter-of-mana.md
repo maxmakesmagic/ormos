@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Throughout premier play with *Khans of Tarkir* one story rises every time: Mana really matters. In Sealed, the ability to play your most powerful cards without sacrificing consistency ensures a potent deck. In Draft, the ability to play spells as early and often as possible is a powerful tool alongside the choice to play as many dual lands as possible – reaching four or five different colors of mana and the strongest cards picked along the way. 
 
-![](http://media.wizards.com/2014/events/gpnas14/oath_team.jpg)
+![](https://i.ormos.uk/7b/4d/7b4d82c00d2220233eec9ed9a5692bb451c0f25fb4720e7f35bdf56cc45ab3c5.jpg)
 
 *Owen Turtenwald – William Jensen – Reid Duke* 
 
@@ -78,7 +78,7 @@ If many of the things we've learned in non-team Draft and Sealed hold up, what's
 
 Is it really as straightforward as that? One team that cosigned to mana matters first was that of Matthew Severa, 13th-ranked Sam Black, and Gaudenis Vidugiris.
 
-![](http://media.wizards.com/2014/events/gpnas14/severa_team.jpg)
+![](https://i.ormos.uk/c0/5f/c05fe7b038a7b6a3a5c2c3607138e86a5517e39a00d38e866e66a309198cbda7.jpg)
 
 *Matthew Severa – Sam Black – Gaudenis Vidugiris* 
 

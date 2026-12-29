@@ -245,7 +245,7 @@ render_recovery:
 ---
 The Modern PTQ season is in full swing on **Magic Online**. Today, I'd like to look at the two most recent **Magic Online** Modern PTQs. By analyzing the best-performing decks in these events, we can have a better understanding of the format as a whole and give ourselves a fighting chance in the shark tank. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr231_melira_sylvok_outcast.jpg) 
+![](https://i.ormos.uk/ce/ed/ceed9dd21943d265f4708c74f38e0453f3cb3096f7bb5c0586ea7cc4db19ba62.jpg)
 
 Melira, Sylvok Outcast | Art by [Min Yum](https://web.archive.org/web/20130124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22min%20yum%22])
 
@@ -425,7 +425,7 @@ Red-White-Blue Tempo has quickly established itself as a tier one deck in Modern
 
 Melira Pod was probably the best Modern deck last season. We've seen the deck reestablishing itself as tier one over the last few weeks and there's no doubt at this point that players have recognized its power in the current metagame. The deck wins by combining Melira, Sylvok Outcast with Viscera Seer and Murderous Redcap (for infinite damage) or Kitchen Finks (for infinite life). Persist creatures return to play without -1/-1 counters thanks to Melira, and they can be sacrificed repeatedly through Viscera Seer. The deck functions similarly to a midrange watered-down version of Jund through the early turns, but the constant threat of winning out of nowhere makes the deck difficult to tap out against after the fourth turn. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr231_combo01_2.jpg) 
+![](https://i.ormos.uk/85/9e/859e07ef7653cca3e9ecdfccf73f04a5c5c54d213cf418befc09b12e2cf9d8aa.jpg)
 
  *Melira, Sylvok Outcast; Viscera Seer; Murderous Redcap; Kitchen Finks* 
 
@@ -757,7 +757,7 @@ Spirit Jund has been the deck to beat in Modern since [Grand Prix Chicago](/en/e
 
 Splinter Twin combo has been the combo deck to beat in Modern since the beginning of the season. The deck wins by using Splinter Twin or Kiki-Jiki, Mirror Breaker with Pestermite or Deceiver Exarch to create an arbitrarily large number of creatures and attack for thousands of damage. The deck performs reasonably well against Jund and its latest incarnations are well positioned against most control variants as well. The deck suffers against the latest red-white-blue tempo decks, despite the presence of Spellskite, but there really isn't a good way for the deck to combat efficient countermagic other than its own cheap countermagic. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr231_combo02.jpg) 
+![](https://i.ormos.uk/96/12/9612a4efbbf83393ea69f7e35305e10ffc5e229a3489a83266095ab8fc27fbd8.jpg)
 
  *Splinter Twin; Kiki-Jiki, Mirror Breaker; Pestermite; Deceiver Exarch* 
 
@@ -1560,6 +1560,6 @@ Knowledge is Power!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg) 
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130702103833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130712110942/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg) [![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130702103833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg) ![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg) ![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg) [![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130712110942/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

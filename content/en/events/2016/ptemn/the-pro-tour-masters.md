@@ -66,7 +66,7 @@ The race for Pro Tour Draft Master was incredibly tight. Going into the last dra
 
 After Pro Tour Hall of Fame exemplars No. 18-ranked Jon Finkel and No. 4-ranked Shota Yasooka fell by the wayside, it became a two-man race. It was between Portugal's Márcio Carvalho and the United States' Christian Calcano. But with Carvalho 3 points ahead (thanks to a single Ben Rubin­­–induced draw) Calcano needed to go 3-0 with Carvalho at 2-1 to even tie it up.
 
-![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160805-041.jpg)
+![](https://i.ormos.uk/43/f9/43f9f7b451a83292a4fe374f2c29f2fbcc6e113305058eb17c50d41fb3074059.jpg)
 
 But in the second-to-last round, Calcano lost—trying a gutsy 24-point [Mercurial Geists](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mercurial+Geists) against Brock Parker that went sideways. And Carvalho won again. It was all over. The Portuguese didn't even need to win the last round—although he did anyway—and Carvalho was going to the World Championships.
 
@@ -76,7 +76,7 @@ But in the second-to-last round, Calcano lost—trying a gutsy 24-point [Mercuri
 
 Edel looked me in the eyes, gesticulated wildly as he usually does, and said, "He is by far the best Limited player I have ever seen. Ever. And it's not close." Edel, like most team members, had been repeated schooled by Carvalho during the DEX testing sessions over multiple Pro Tours.
 
-![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160804-717.jpg)
+![](https://i.ormos.uk/d6/bf/d6bf1a6a876c9558f00c66ac49872e6f06973a14bd5a31a01dba328e8a48dd57.jpg)
 
 "It takes most people a week, or maybe ten drafts to learn what he just knows from his first draft," Edel waxed. "When Luis Salvatto Top 8ed the Pro Tour, he went 6-0 in Limited, he gave all the thanks to Márcio. Last week, Santiago de Paoli Top 8s a Limited Grand Prix for the first time and he gives all the thanks to Márcio." He concluded, "I mean, I didn't learn from him, obviously; but I tried!"
 
@@ -86,7 +86,7 @@ Teammate and [Pro Tour *Return to Ravnica*](https://web.archive.org/web/20160806
 
 "I draft *a lot* on *Magic Online*," Márcio also said. He was famous for having 287 [Clutch of Currents](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clutch+of+Currents) in his *Magic Online* trade binder. 287! That's truly insane. Not only does he have natural aptitude for Draft, he also puts the work in.
 
-![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160805-658.jpg)
+![](https://i.ormos.uk/15/9e/159e63b47f3c935478ef610e6bc23512a5584851d737b82080be6ccd47cc5354.jpg)
 
 "Sometimes I don't play *Magic* for three of four days, but then I play, like, eight to ten drafts in a day."
 
@@ -96,7 +96,7 @@ He finished, "These are my friends. I don't talk to my college friends anymore, 
 
 Now Márcio Carvalho will be celebrating with his friends on his World Championship invitation.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160804-427.jpg)  
+![](https://i.ormos.uk/c6/a8/c6a80c01c132d0bb708fa2bf8ccc32fd27fe6d431f6537a536c2427be053bfeb.jpg)\
 *2015–16 Draft Master Márcio Carvalho*
 
 # Constructed Master
@@ -117,7 +117,7 @@ However, if you know his history, it becomes a bit less surprising—and all the
 
 "Since I start playing," Tiu said, "I tried to watch all \[Owen's\] matches." He continued, "Ever since 2011, when he Top 8ed like a million GPs, I was like, '\[*Wow!*\], this guy is *good*'...even after, his performance is consistently at such a high level, year after year after year."
 
-![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160805-437.jpg)
+![](https://i.ormos.uk/79/39/7939f62a8bc263e2a82638b27cd409c549ed5bd3b2b4f3ed22bbfdccbb5d04eb.jpg)
 
 Just like Turtenwald advocated, Tiu [studied his tape](http://www.channelfireball.com/articles/study-the-tape/). He has tried to emulate what he believes makes the newly Hall of Fame–elect so good.
 
@@ -135,7 +135,7 @@ But that was Tiu's past. That was what got him to the table. Now what he's doing
 
 When I asked how that made he feel, he thought about it and said, "Yeah, it does feel pretty good."
 
-![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160806-078.jpg)
+![](https://i.ormos.uk/0f/78/0f789f2f7a5356c8c1e204adc4be4643fb846b5daaf680c30d8dfa4866dacc91.jpg)
 
 About this time I started talking to Thien Nguyen, who sat down alongside me and Oliver and began telling stories of how Oliver was crushing him seven years ago, as an 11-year-old.
 
@@ -151,7 +151,7 @@ Oliver Tiu has locked Rookie of the Year, Platinum pro status, and a slot at the
 
 The young Constructed Master wasn't exactly sure what to do in this situation, but there are worse things than emulating Owen here—just own it.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160804-080.jpg)  
+![](https://i.ormos.uk/4e/af/4eaf09b66dad6bf09dc56816b5d67512075d475493229c026c0e37ab67e198e0.jpg)\
 *2015–16 Constructed Master Oliver Tiu*
 
 There you have it. Two more races have come to a close—and two more players, Márcio Carvalho and Oliver Tiu—are heading to the World Championship!

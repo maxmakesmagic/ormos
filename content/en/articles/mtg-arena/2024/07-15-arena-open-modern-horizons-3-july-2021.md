@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Arena Open returns July 20–21 for another tournament with the exciting *Modern Horizons 3* set. Over two days, put your Limited format skills to the test against some of the best players in *MTG Arena* as you trek your way toward the final showdown with top prize of $2,000 and an invitation to the next Qualifier Weekend.
 
-![Arena Open Modern Horizons 3 July 20–21](https://media.wizards.com/2024/images/daily/splash_arenaopen_mh3_july.webp) 
+![Arena Open Modern Horizons 3 July 20–21](https://i.ormos.uk/fb/d7/fbd7a21f1a0d78c9abb2ae150bc47ed25f8b7c7d30e383b65497d7e97f3af168.webp)
 
 First, let's cover a few of the important details for players:
 
@@ -96,7 +96,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 *   **Rewards**:
     *   Blade Splicer sleeve (art by Greg Staples)
 
-![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://media.wizards.com/2024/images/daily/sleeve_blade_splicer_greg_staples_09xxoz05hmop.webp) 
+![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://i.ormos.uk/86/26/86263224081de3ec939193b22d430304b3fbb7180ca41966c213952c77f9447c.webp)
 
 Day 1  
 *Modern Horizons 3* Sealed  

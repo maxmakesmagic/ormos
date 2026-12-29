@@ -98,7 +98,7 @@ Gideon sighed, and she glared at him.
 
 As the *Weatherlight* flew inland, the light gradually failed. The sky was dark with ash clouds from the volcanoes, and Jhoira turned the ship's running lights down to bare sparks. Gideon managed to spot the heavy shapes of monolithic Thran structures, but most of the ruins had the spiky organic look of Phyrexian remnants.
 
-![Swamp](https://media.wizards.com/2018/images/daily/cardart_DAR_Swamp-2.jpg)
+![Swamp](https://i.ormos.uk/88/10/88108fee6cb8ad790a32b1f9a2af6c254e131e7134a2bab8d743a89a6cabbaaa.jpg)
 
 [Swamp](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443147) | Art by [Titus Lunter](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 
@@ -122,7 +122,7 @@ Jhoira lifted a brow, but was clearly too used to Liliana by now to take offense
 
 Jhoira's ironic expression showed she knew that wasn't a joke. She added, "Most don't care for the Cabal any more than we do, and they have to defend themselves against the nightmares created by the Cabal's dementia magic—and other threats." She leaned forward, peering into the mist and darkness. "My owl's coming back." Her expression went still as she communicated with her familiar. "And the resistance has agreed to meet with us."
 
-![Jhoira's Familiar](https://media.wizards.com/2018/images/daily/c4rd4r7_n0YOznqJXR.jpg)
+![Jhoira's Familiar](https://i.ormos.uk/4c/20/4c209330fd7c2af9fdefdc56e9967533d2d46a6c4f8b60d4145946c3ad21e416.jpg)
 
 [Jhoira's Familiar](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhoira%27s+Familiar) | Art by [Kev Walker](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kev%20Walker%22%5D)
 
@@ -146,7 +146,7 @@ Sayrah tilted her head, and said with a touch of irony, "When we heard that Jhoi
 
 Jhoira didn't waste time. "We've come here to attack the Stronghold."
 
-![Cabal Stronghold](https://media.wizards.com/2018/images/daily/cardart_DAR_Cabal-Stronghold.jpg)
+![Cabal Stronghold](https://i.ormos.uk/3c/f1/3cf153087186c581a2740a2b2a69610a21f086212c78aee02bf21f76fe51a0d0.jpg)
 
 [Cabal Stronghold](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Stronghold) | Art by [Dimitar Marinski](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dimitar%20Marinski%22%5D)
 
@@ -184,7 +184,7 @@ Iyrgth said, *There is Yavimaya here, woven into the ground, from long ago. It c
 
 *The demon, the demon*, the voices whispered to each other, passing the word along. *Fight the demon*.
 
-![Fungal Plots](https://media.wizards.com/2018/images/daily/cardart_DAR_Fungal-Plots.jpg)
+![Fungal Plots](https://i.ormos.uk/43/1d/431d28d912bc700c2a5e22a216367cea11311d54680dd690ccca9b2fdad9f93a.jpg)
 
 [Fungal Plots](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal+Plots) | Art by [Even Amundsen](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Even%20Amundsen%22%5D)
 
@@ -228,7 +228,7 @@ Liliana's expression was ironic. "One way or another."
 
 They climbed the stairs to the open deck, and a view of Urborg by dawn light.
 
-![Fungal Plots](https://media.wizards.com/2018/images/daily/cardart_DAR_Swamp1.jpg)
+![Fungal Plots](https://i.ormos.uk/38/7d/387d65d43fc6134614b01cb81a3d25c8fd48aafea72fca10c47206cb75560ecf.jpg)
 
 [Swamp](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443146) | Art by [Jonas De Ro](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -272,7 +272,7 @@ As they wove their way through scattered ruins, Gideon thought the landscape see
 
 After they had been walking some time, the ground dipped into a grotto and they spotted several of the spirit creatures gathered there, apparently having a meeting. With a gesture Teferi slowed time around the spirits, holding the group all but frozen until Gideon and the others were through the grotto and out of sight again. Jhoira had said the spirits didn't support the Cabal, but they had decided not to take chances. Little, glowing, flitting things, bigger than insects, followed them for a time, but nothing attacked.
 
-![Fungal Plots](https://media.wizards.com/2018/images/daily/cardart_DAR_Swamp3.jpg)
+![Fungal Plots](https://i.ormos.uk/7f/5f/7f5fda0f0109578e23e12efc0dc90e49968530096c0678e6c6d76485c8a9db06.jpg)
 
 [Swamp](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443148) | Art by [Dimitar Marinski](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dimitar%20Marinski%22%5D)
 
@@ -320,7 +320,7 @@ Karn was silent for a time, as he made a path for them through some thick brush.
 
 Chandra wiped sweat off her forehead. "He did terrible things on Amonkhet. I don't want to see that happen again anywhere. We've got to stop him."
 
-![Damnation](https://media.wizards.com/2018/images/daily/cardart_INV_Damnation.jpg)
+![Damnation](https://i.ormos.uk/06/8d/068d0c7ed0fd10155187df4d8e59df7711608a3a214e6fd52304b0efdcc36e06.jpg)
 
 [Damnation](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430674) | Art by [Zack Stella](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -368,7 +368,7 @@ Gideon wasn't sure what would happen if they tried to push it open. Better not t
 
 Careful to stay close together, they climbed the gate, the broad crosspieces making a good ladder. It was awkward, but Gideon reminded himself it would have been much harder with the Cabal grimnants shooting poison-tipped arrows at them. On the far side, they edged around the still forms of the guards and a scatter of floating dark orbs, the manifestation of a spell to trap intruders. "This could take longer than we thought," Chandra said grimly, as they carefully picked their way across two trapdoors covered with metal spikes. "I hope Teferi gave us enough time. Ugh, I didn't mean to make a pun."
 
-![Stronghold Confessor](https://media.wizards.com/2018/images/daily/cardart_DAR_Stronghold-Confessor.jpg)
+![Stronghold Confessor](https://i.ormos.uk/dc/12/dc1284cb52631a996c5a1de2c8d95eddd02e62bbc998956f47d79242339bbd85.jpg)
 
 [Stronghold Confessor](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stronghold+Confessor) | Art by [Igor Kieryluk](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Igor%20Kieryluk%22%5D)
 
@@ -402,7 +402,7 @@ As they finally walked through the open doors to the first hall, Chandra said in
 
 "I wish I'd thought of it quicker," Chandra admitted as they stopped to get their bearings. The hall was huge and shadowy, the pillars supporting the ceiling curved inward so it was like walking into a giant's ribcage. Red banners had been hung from the ceiling and Cabal cultists slumped on the floor in huddled groups. A haze of smoke from incense burners hung unmoving in the air with the floating torches that inadequately lit the space. It was still easy to tell this huge chamber was alien, something created by the Phyrexians and repurposed by the Cabal. Chandra added, "We'd better get out of sight. Teferi's spell can't last for much longer."
 
-![Cabal Ritual](https://media.wizards.com/2018/images/daily/cardart_V16_Cabal-Ritual.jpg)
+![Cabal Ritual](https://i.ormos.uk/2f/18/2f18652faf552672b0e3705c7c61c3f88a2dbce929c8fce094dd3d2a74ead6c3.jpg)
 
 [Cabal Ritual](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Ritual) | Art by [Kieran Yanner](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -458,7 +458,7 @@ The panther liches had leaned down to whisper to Liliana again. She translated, 
 
 Liliana grimaced. "No. It's what killed all of them."
 
-![Yargle, Glutton of Urborg](https://media.wizards.com/2018/images/daily/cardart_DAR_Yargle-Glutton-of-Urborg.jpg)
+![Yargle, Glutton of Urborg](https://i.ormos.uk/cb/e1/cbe14b540b679164e8ac6d0c6f7adc654e87a58ad17589096a674e4568de3fdb.jpg)
 
 [Yargle, Glutton of Urborg](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yargle%2C+Glutton+of+Urborg) | Art by [Jehan Choo](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jehan%20Choo%22%5D)
 
@@ -486,7 +486,7 @@ A red-robed cleric swept in as the crowd parted for her. Cultists dropped to the
 
 Gideon swore under his breath. The chanting intensified and huge doors rumbled at the far end of the arena. The torches flared, and out of the shadows appeared a massive demonic shape. Belzenlok. He spread his wings and basked in the chants and screams of the cultists, the firelight glinting off his pale skin. His body was strong and muscular, his head heavy with curving horns. He strode forward and sat on the throne-like stone structure at the end of the arena. He gestured and Whisper bowed deeply to him. As she straightened up, she shouted, "Into the pit, for the glory of Belzenlok!"
 
-![Whisper, Blood Liturgist](https://media.wizards.com/2018/images/daily/cardart_DAR_Whisper-Blood-Liturgist.jpg)
+![Whisper, Blood Liturgist](https://i.ormos.uk/13/8c/138c98413dac8183c224be83d7acd000d29cae11b6e5cb5a293110ab0510987e.jpg)
 
 [Whisper, Blood Liturgist](https://web.archive.org/web/20180523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisper%2C+Blood+Liturgist) | Art by [Kieran Yanner](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 

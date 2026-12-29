@@ -82,7 +82,7 @@ render_recovery:
 ---
 Over the past several years, as the columnist behind first Swimming with Sharks, and now Top Decks, I have had the privilege of previewing some of the finest, most exciting tournament cards in essentially every set. I have gotten to share [Cryptic Command](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) and [Lightning Helix](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix); two-drops like [Lotus Cobra](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) and [Fauna Shaman](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) and big 'walkers like [Koth of the Hammer](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer). And especially as the guy who got to spoil that four-mana red planeswalker, it is without reservation that I say that Chandra, the Firebrand is one of the most spectacularly interesting and wheels-turning four-mana *possibilities* I have ever had the opportunity to preview.
 
-![](http://media.wizards.com/images/magic/daily/td/rtyyfghjkfsiodjfgsiyujfhjioljkwer.jpg)
+![](https://i.ormos.uk/7d/b3/7db357870c3cf9201bdeaeb1b31ee268a25d2f72da31ddf8749266c5f6afb46b.jpg)
 
 How can we celebrate her impending majesty?
 
@@ -102,7 +102,7 @@ The fact is, with one glaring exception (that happens to be the one and only thr
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ajani+Vengeant"></a></div></div></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Agent+of+Bolas"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tezzeret%2C+Agent+of+Bolas"></a></div></div></td>&#10;		</tr></tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/td/jytrdfghuksdjnfgiysgbjklkasd.jpg)
+![](https://i.ormos.uk/ca/6e/ca6ef079c399d986eebb35672aac837f4dd5e988a304b98989ac9b78f9ca9ea1.jpg)
 
 The fact is, Chandra, the Firebrand is simply priced *right*.
 
@@ -117,7 +117,7 @@ Back in the day, Dan Paskins and his Red Deck Wins cohorts used to play a "Kill 
 
 Herself ever a fan of red decks and having a good time, Chandra, the Firebrand is ready-built to help you win your next game of "Kill Elf":
 
-![](http://media.wizards.com/images/magic/daily/td/mnbvtedfghsdfdsdsf.jpg)
+![](https://i.ormos.uk/eb/92/eb92422872307440d0cb3d9d804f94b0af9c8c8b68d40fe40ba8d44a762e3a94.jpg)
 
 You'll notice that this ability is exactly the same as the +1 ability on the classic [Chandra Nalaar](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar)... but instead of just scratching your opponent, you can *also* murder all manner of [Arbor Elves](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf), [Llanowar Elves](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), and so on to pad your Elf-killing record.
 
@@ -127,7 +127,7 @@ Other, non-Elf creatures should also beware, including [Lotus Cobra](https://web
 
 In case you haven't seen it yet, Chandra has a new rare creature under her proverbial (flaming) wing in M12, Chandra's Phoenix:
 
-![](http://media.wizards.com/images/magic/daily/td/td149_phoenixCard.jpg)
+![](https://i.ormos.uk/c9/55/c9557365442e315a9d11799edf6603ef507bb9b2b33dc4c52139f4b0cf130f46.jpg)
 
 Pretty cool, right?
 
@@ -153,7 +153,7 @@ That +1 ability gives you more than one way to pick up free card advantage!
 
 The only thing middling about Chandra's second ability is, well, its position on the card:
 
-![](http://media.wizards.com/images/magic/daily/td/jhfetrycfghjfsdoifhsiufndssd.jpg)
+![](https://i.ormos.uk/9f/0a/9f0a090ef8a9cea9a790b116bbf3584e9722591bdaa403931365b56f07d734a2.jpg)
 
 You are going to have some impulse ideas about how you can use this ability.
 
@@ -180,7 +180,7 @@ Might be good, might not be... But stuff like that is *possible* with this card.
 
 *   5\. The Upgrade
 
-![](http://media.wizards.com/images/magic/daily/td/gf5etrtdfghciosjdoufhsdyfgslkdfgdgd.jpg)
+![](https://i.ormos.uk/47/c7/47c745e431360ce5f103c99c3c0879090d84f4f0b04d4d1669dcadd1f12ea511.jpg)
 
 Let's compare this a moment to [Chandra Nalaar](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar) and her Ultimate ability...
 
@@ -198,7 +198,7 @@ Now here is the real question! This might sound heretical in light of last week'
 
 You will see that Chandra has no such limitations. Her cost is easier on a mana base than [Ajani Vengeant](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant)'s, and that Ajani spent good time not only in Naya beatdown decks but in plenty of control-style decks, and even helped Osyp Lebedowicz win an Extended PTQ out of the [Astral Slide](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) sideboard!
 
-![](http://media.wizards.com/images/magic/daily/td/bvtyyfguhdfshdfdfd.jpg)
+![](https://i.ormos.uk/13/2a/132a7216a43b46eead0ae01f25d11b8d480f2640b5b6da52447702b472eb435e.jpg)
 
 There is no question that there will be some competition between the two cards; they are both red planeswalkers and both cost four mana. Koth is intense, best suited to a mono-red deck, and has the word "[Mountain](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s" tattooed all over him.
 
@@ -210,7 +210,7 @@ You want to have your mind completely blown?
 
 Turn four [Koth of the Hammer](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer), add ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) with Koth's second ability: Chandra, the Firebrand.
 
-![](http://media.wizards.com/images/magic/daily/td/td149_destructiveForce.jpg)
+![](https://i.ormos.uk/5a/c4/5ac4411a7dc341999533ce8c8396a2a0c1b23bee32819e6d336f6f539552b5aa.jpg)
 
 Remember what I said before about getting back to double [Destructive Force](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Force)? How crazy are the possibilities with a deck that could do that *and* help ramp up to Karn, Liberated?
 
@@ -244,7 +244,7 @@ What made [Jace, the Mind Sculptor](https://web.archive.org/web/20110630000000/h
 
 Have you ever asked yourself that question, or just resigned yourself to a submission to his being better than all?
 
-![](http://media.wizards.com/images/magic/daily/td/td149_jace.jpg)
+![](https://i.ormos.uk/1b/40/1b404a64a015ae5c4dc9ebb3e52cbfb1bc03500ed597edd03b09101ce53cdaff.jpg)
 
 Jace wasn't unfair in the [Narcomoeba](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) sense; he was very good, but never actually prevented you from playing **Magic**. In fact, he challenged you to play better **Magic**, and various successful players chose different routes to solving his riddles (which, admittedly, often included just playing a different, or different look at, Jace).
 
@@ -262,7 +262,7 @@ Ultimate – Rare that anyone would come back.
 
 Chandra, the Firebrand has many of the Mind Sculptor's same qualities. Her +1 is obviously not as specialized as any of Jace's first three abilities, but she mixes together defense, potential mana advantage, and grinding victory condition all in that first ability. As someone who spent most of his Jace loyalty over the last term bouncing [Birds of Paradise](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and [Lotus Cobra](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra), I have a deep appreciation for the Firebrand's improved ping. Even if it will be rare to get all 20 in, 1 point at a time, the first ability makes every other red card so good, it will often end up an accelerated version at the same.
 
-![](http://media.wizards.com/images/magic/daily/td/jhfd5ertyfghjckosidhfgutsfghsdf.jpg)
+![](https://i.ormos.uk/7e/cf/7ecf70611b07357d0210d5457bbfe66b3d92f49b95f4c37b8d670e1e2dff6afa.jpg)
 
 Chandra, the Firebrand | Illustration by [D. Alexander Gregory](https://web.archive.org/web/20110630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22D.+Alexander+Gregory%22%5D)
 

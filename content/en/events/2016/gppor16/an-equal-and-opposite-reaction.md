@@ -62,7 +62,7 @@ Andrew Brown, who made the top eight in Sydney with Temur Emerge, swapped sides 
 
 Brown wasn't content to merely rob his opponents of delirium, however. His deck also brings in [Elder Deep-Fiend](https://web.archive.org/web/20160813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend)s from the sideboard. Against Emrakul decks, the Deep-Fiend can tap down much-needed lands. Brown also brings the card in against other Bant decks, where it serves a similar purpose to [Subjugator Angel](https://web.archive.org/web/20160813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Subjugator+Angel), tapping down creatures during giant board stalls.
 
-![](http://media.wizards.com/2016/events/gppor16/Andrew-Brown-2.jpg)  
+![](https://i.ormos.uk/ff/e8/ffe8adabd27f1f516e62eda1266f6e837863adca542b63fffd9245c294939cc2.jpg)\
 *Andrew Brown* 
 
 "I kind of have a love affair with that card, Brown said. "It's excellent."
@@ -85,7 +85,7 @@ He agrees that the best card against delirium this weekend is [Day's Undoing](ht
 
 "If I draw a fresh seven there's a good chance I'm going to have a Vessel or a Grapple or something to get delirium again off those seven cards. It certainly puts me back a little bit, but I don't think it's the end of the world," he said while piloting a deck with the Promised End in it.
 
-![](http://media.wizards.com/2016/events/gppor16/Gerry-Thompson2.jpg)  
+![](https://i.ormos.uk/18/bd/18bd530e0ba755973b69a27cc5e3cf7f150ae9c91e61c4b3780762c036386034.jpg)\
 *Gerry Thompson* 
 
 Mark Jacobson, also piloting Black-Green Delirium, agrees. "I'm not that worried," he said. "The deck does have a lot of proactive cards that don't even rely on delirium. A lot of times post-board you have a discard package as well, so you can play around their spell entirely, or take it with a [Duress](https://web.archive.org/web/20160813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) or [Transgress the Mind](https://web.archive.org/web/20160813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind)."

@@ -86,7 +86,7 @@ Splashing is always so tempting—and it's important to know when to go for it o
 
 So then, shall we take a look at the art of the splash today?
 
-![Bounty of the Luxa](http://media.wizards.com/2017/images/daily/c4rd4r7_4V2ztLZBeH.jpg)
+![Bounty of the Luxa](https://i.ormos.uk/69/fc/69fce01ae4b063cccf9dd6cb1b29009ccde35f11a0a980448fcb4b1b586d86af.jpg)
 
 [Bounty of the Luxa](https://web.archive.org/web/20170426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounty+of+the+Luxa) | Art by [Jonas De Ro](https://web.archive.org/web/20170426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 

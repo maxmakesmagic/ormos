@@ -87,7 +87,7 @@ Step three: Decide Game.
 
 This might sound like too much of a perfect scenario, but with all the support in the deck, he can create this set-up more often than not. Still, the deck wouldn't be where it's currently at if it weren't for the sideboard. It helps van den Bogaard against every deck (with the above-mentioned Zoo being the sole exception).
 
-![](http://media.wizards.com/2014/events/gpmad14/sideboard-plan.jpg)
+![](https://i.ormos.uk/82/26/822639a0460baeaa2ed36510bfa641c35ab0eac01eeb39eade828bbaf5ffc5fb.jpg)
 
 *Van den Bogaard prepared a sideboard plan for almost every match-up!* 
 

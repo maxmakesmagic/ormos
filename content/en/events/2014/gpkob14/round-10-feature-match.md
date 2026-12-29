@@ -86,7 +86,7 @@ It wasn't until Yasooka's fourth turn that he made a meaningful play in the form
 
 [Duress](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) revealed what Sato was up to--he was ready to go off on the following turn with a hand of Angel's Grace and Ad Nauseum. Yasooka took the Ad Nauseum and put Sato on the back foot. 
 
-![](http://media.wizards.com/2014/events/gpkob14/r10_sato.jpg)
+![](https://i.ormos.uk/d3/28/d3282adf0a3f8c3740dfa7f292f1d8eff0effb59d712cde283865a97e8feaa8f.jpg)
 
 *Kazumasa Sato* 
 

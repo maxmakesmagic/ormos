@@ -68,7 +68,7 @@ Jimmy couldn't remember they had ever even met.
 
 "The doctors would ask him to repeat the words, and within a minute he had no idea they had ever told him anything," Jimmy's father, Jim, explained. "His ability to form short-term memories was completely taken away by the accident."
 
-![](http://media.wizards.com/2016/images/daily/ML20160517_Jimmy.jpg)
+![](https://i.ormos.uk/26/f9/26f95b64d774971e128b874ad95b5896f947fa073c888f06ca7450c39af80fdd.jpg)
 
 *Jimmy Bucknell* 
 
@@ -120,6 +120,6 @@ It was no miracle that gave him back his life.
 
 It was *Magic*.
 
-![](http://media.wizards.com/2016/images/daily/ML20160517_Fam.jpg)
+![](https://i.ormos.uk/7b/2d/7b2d5e42ba04fc9b9e229220e8173116538af0ea13148e07c035bc8ac39065ee.jpg)
 
 *Jimmy (right) with his parents*

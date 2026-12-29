@@ -76,7 +76,7 @@ As usual at the Pro Tour, there'll be three days of action to determine the Cham
 
 The Team Series was a huge success when we launched it [in Dublin, Ireland](/en/articles/event-coverage/undated/pro-tour-aether-revolt), earlier this year, and with so much on the line, we're expanding our teams coverage in Nashville. Spearheading our insatiable quest for all the news that matters is the man with the inside track on all the players, Brian David-Marshall. He'll be visiting two of the top teams ahead of the Pro Tour, and then expect him to be everywhere at once (at least, that's what it seems like) as he brings you the most important stories each round, moments after the matches that count are done.
 
-![Trueheart Twins](http://media.wizards.com/2017/images/daily/cardart_AKH_Trueheart-Twins.jpg)
+![Trueheart Twins](https://i.ormos.uk/09/82/0982359fbff4aa68e59ee0a0e5ad77732a2b56795545a06d32977e1e95c05b5d.jpg)
 
 [Trueheart Twins](https://web.archive.org/web/20170508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trueheart+Twins) | Art by [Matt Stewart](https://web.archive.org/web/20170508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bMatt%5d+%5bStewart%5d)
 
@@ -109,7 +109,7 @@ Okay, so that's the what, but at Pro Tours it's every bit as much about the who.
 
 32 teams set out on the Team Series journey, but it's fair to say that not all 32 are still in contention for one very important reason: plenty of teams don't have all their players coming to the Pro Tour! We always knew this was going to be part of Team Series play; the only rule was that the players had to be qualified to play at Pro Tour *Aether Revolt* in Dublin. For several teams, not everyone did well enough to come back in Nashville—some teams have only one or two players left standing! So, here's the state of play for the top dozen teams, plus a few others to keep an eye on:
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_MMC.png)
+![](https://i.ormos.uk/8c/87/8c8795bf968acc2626f8463bcf7938494442e7584463e9807e20b9604a25f81d.png)
 
 **MTG Mint Card**—1st Place, 49 Points  
 *Lee Shi Tian, Jason Chung, Huang Hao-Shan, Kelvin Chew, Eduardo Sajgalik, and Nam Sung Wook*
@@ -118,7 +118,7 @@ On a team of Asia-Pacific all-stars, there's something weirdly appropriate about
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_MU.png)
+![](https://i.ormos.uk/fe/83/fe830a744e8ff4e37258878718b5cd2542d108b350711f6f534d945c033c411f.png)
 
 **Musashi**—2nd Place, 49 Points  
 *Kentaro Yamamoto, Yuuya Watanabe, Ken Yukuhiro, Yuuki Ichikawa, Teruya Kakumae, and Shota Yasooka*
@@ -127,7 +127,7 @@ The next team sees us sticking with the Asia-Pacific region and the traditional 
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_FF.png)
+![](https://i.ormos.uk/17/3d/173dddfa0f926f26245a694b5cadf3c5e355092127712363508cba5760799839.png)
 
 **Face to Face Games**—3rd Place, 44 Points  
 *Alexander Hayne, Samuel Pardee, Steve Rubin, Jacob Wilson, Ivan Floch, and Oliver Tiu*
@@ -136,7 +136,7 @@ Although there was a clean cut to the Top 8 in Dublin, it was Ivan Floch of Face
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_DA.png)
+![](https://i.ormos.uk/2e/d0/2ed01f422c3e61245be2cbd52ed1c99c433fb097dc1cddcc6772036a3c255f82.png)
 
 **DEXThird**—4th Place, 43 Points  
 *Felipe Valdivia, Patrick Fernandes, Cristian Cespedes, Jose Luis Echeverria, João Lucas Caparroz, and Lucas Esper Berthoud*
@@ -145,7 +145,7 @@ Hmm. Okay, no easy way to say this—DEXThird got *hammered* in Dublin. First, t
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170508_LS.png)
+![](https://i.ormos.uk/50/74/5074102e8557f317a565ac046955be646e9063a5bfd0ba520f0ec88c6a0b5381.png)
 
 **Lingering Souls**—5th Place, 40 Points  
 *Shaheen Soorani, Chris Fennell, Travis Woo, Andreas Ganz, Ashraf Abou Omar, and Donald Smith*
@@ -154,7 +154,7 @@ If there are superteams, it stands to reason that there must be, you know, just,
 
 * * *
 
-![](http://media.wizards.com/2017/images/ptlogos/dex_logo.png)
+![](https://i.ormos.uk/bf/e9/bfe9e5b5c3b33af11af1700f719a19fce370605dd964ce91bd12fbfba5a4c02a.png)
 
 **DEX Army**—6th Place, 39 Points  
 *Willy Edel, Márcio Carvalho, Carlos Romão, Thiago Saporito, Luis Salvatto, and Antonio Del Moral Leon*
@@ -163,7 +163,7 @@ To the nearest thousand, how many times do you think the members of DEX Army hav
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170508_CS.png)
+![](https://i.ormos.uk/c4/18/c4187ed054485b379aa204a7f14a3de7eaea76b0b760ab360b31708c595ba8ed.png)
 
 **Magic Corsairs Crew**—7th Place, 39 Points  
 *Eliott Boussaud, Maxime Martin, Julien Stihle, Samuel Vuillot, Pierre Sommen, and Martin Hrycej*
@@ -172,7 +172,7 @@ The classic underdog story. Unless you've read my worldwide bestseller, "Little-
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_CFI.png)
+![](https://i.ormos.uk/f0/bc/f0bc4930dd625c3927b0d277d3518f33a6d9cd1a26918173d43f6671ff7c6c94.png)
 
 **ChannelFireball Ice**—8th Place, 37 Points  
 *Paulo Vitor Damo da Rosa, Mike Sigrist, Joel Larsson, Ben Stark, Ondřej Stráský, and Eric Froehlich*
@@ -181,7 +181,7 @@ The classic underdog story. Sorry, cut and paste error. Yep, it's one of the tea
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170508_CFG.png)
+![](https://i.ormos.uk/f2/fd/f2fd7f5a77803543d51ec5ad4e88f556af5304be002fb22029e18188d59169cf.png)
 
 **Conflagreece**—9th Place, 36 Points  
 *Panagiotis Papadopoulos, Bill Chronopoulos, Dimitris Triantafillou, Petros Tziotis, Makis Matsoukas, and Nikolaos Kaponis*
@@ -190,7 +190,7 @@ Continuing to bring anguish to website editors (and joy to just about everyone e
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_PQ.png)
+![](https://i.ormos.uk/2c/51/2c51d9a32a49a17dfa64a8eeaae75407ae602420e5f57308c1be83a9ac55f688.png)
 
 **Puzzle Quest**—10th Place, 36 Points  
 *Reid Duke, Owen Turtenwald, William Jensen, Jon Finkel, Andrew Cuneo, and Paul Rietzl*
@@ -199,7 +199,7 @@ Turtenwald and Jensen both went 11-5 in Dublin, with Finkel and Rietzl at 10-6. 
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_G.png)
+![](https://i.ormos.uk/d0/0f/d00f3f5324b0602f3db9e053a38479153650b3c92753b318defca177e85bf31e.png)
 
 **Genesis**—11th Place, 35 Points  
 *Brad Nelson, Lukas Blohon, Seth Manfield, Michael Majors, Martin Dang, and Martin Müller*
@@ -208,7 +208,7 @@ Nelson, Blohon, Manfield, and Majors (a fine name for a firm of attorneys) all m
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_ME.png)
+![](https://i.ormos.uk/73/a8/73a8f4632937f9d6f229e0572c1b012087f45933ee1944a8bd06cd43c085af7e.png)
 
 **Massdrop East**—12th Place, 32 Points  
 *Pascal Maynard, Jarvis Yu, Ricky Chin, Timothy Wu, Eric Severson, and Jon Stern*
@@ -217,17 +217,17 @@ There was a case to be made that the Team Series might not be good for the Artis
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_CFF.png)
+![](https://i.ormos.uk/5a/ca/5acaaac3d66a72b1fd3251f77bb553e0452ed4ad3b43b9a9c1944cbce75d7a0e.png)
 
 **ChannelFireball Fire**—14th Place, 30 Points  
 *Patrick Cox, Matthew Nass, Martin Jůza, Josh Utter-Leyton, Corey Burkhart, and Paul Cheon*
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_DG.png)
+![](https://i.ormos.uk/c9/e5/c9e5d0b21c6add71ef667b3e450354ff0f71824ccc1347ca41cb566c7bae275b.png)
 
 **D3 Go!**—15th Place, 29 Points  
 *Ben Rubin, Tom Martell, Matthew Costa, Jelger Wiegersma, Shahar Shenhar, and Brock Parker*
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_H.png)
+![](https://i.ormos.uk/dd/1c/dd1c5656a16a083be123d899a499bd05652111ec9af2308a96e80ab3daabdcee.png)
 
 **Hareruya**—16th Place, 28 Points  
 *Tomoharu Saito, Shuhei Nakamura, Yuta Takahashi, Jeremy Dezani, Oliver Polak-Rottmann, and Petr Sochůrek*
@@ -236,17 +236,17 @@ Sitting within a couple of Points of each other are three squads with incredible
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_TL.png)
+![](https://i.ormos.uk/f1/1e/f11e2255be002d1fdcf88720244cd6cf1a0eb0e2092b1cfbbfb80194527e2bb6.png)
 
 **Top Level**—25th Place, 22 Points  
 *Craig Wescoe, Raphaël Lévy, Patrick Chapin, Brian Braun-Duin, Mike Hron, and Dan Lanthier*
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_LS.png)
+![](https://i.ormos.uk/d1/cd/d1cd7d803ee1152586ce81606de3922d4da24b130f5ff768e1bdd95f29198ce5.png)
 
 **Last Samurai**—28th Place, 19 Points  
 *Kenji Tsumura, Tsuyoshi Fujita, Masashi Oiso, Makihito Mihara, Kazuyuki Takimura, and Ryoichi Tamada*
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_MY.png)
+![](https://i.ormos.uk/23/d8/23d8b5bc6da06f8d6b2aca4788d3d4b8e719e50638eec2f7544d5683cf50dc3d.png)
 
 **Mutiny**—29th Place, 19 Points  
  David Ochoa, Joshua Cho, Gerry Thompson, Justin Cohen, Matthew Severa, and Samuel Black
@@ -259,7 +259,7 @@ With teams featuring so prominently, it's easy to forget that we're closing in o
 
 **Player of the Year**:
 
-![Márcio Carvalho (left) and Shota Yasooka](http://media.wizards.com/2017/images/daily/OP20170508_POY.png)
+![Márcio Carvalho (left) and Shota Yasooka](https://i.ormos.uk/78/5b/785b6b9d56eb696b1219c17f466a02da02101db7c75ea294842f3af0d5f39f09.png)
 
 *Márcio Carvalho (left) and Shota Yasooka*
 

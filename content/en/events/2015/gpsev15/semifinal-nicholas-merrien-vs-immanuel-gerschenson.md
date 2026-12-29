@@ -60,7 +60,7 @@ Gerschenson came equipped with Blue/Black Control, a deck that had gained a lot 
 
 Merrien went to work fast and furious, with [Thoughtseize](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) taking [Silence the Believers](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers) followed by a turn-three [Tasigur, the Golden Fang](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) off of two fetchlands, all while Gerschenson had only played to taplands and was unable to do anything about it.
 
-![](http://media.wizards.com/2015/events/gpsev15/sf2_merrien.jpg)
+![](https://i.ormos.uk/dc/98/dc98ac8c0093c706e4f1cb64d52cfcba1f4764a1d7af11b09e86ffcc170ec4f5.jpg)
 
 This early advantage didn't carry over into the later stages of the game, though, as Gerschenson caught up with [Jace's Ingenuity](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) and [Crux of Fate](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate). This, however, left an opening for Merrien to summon [Fleecemane Lion](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and play an eighth land … which unfortunately entered the battlefield tapped. When the Lion finally attempted to go all monstrous on Gerschenson, he had the [Bile Blight](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) to stop it (dead in its tracks, that is).
 
@@ -76,7 +76,7 @@ And things only got worse for him, as he proceeded to draw four straight lands f
 
 Subsequently, [Perilous Vault](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault) was lost to [Utter End](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End), [Siege Rhino](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) was lost to [Hero's Downfall](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), and when Merrien cast another [Thoughtseize](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) a couple of turns later, Gerschenson was still holding [Ugin, the Spirit Dragon](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) as his only nonland.
 
-![](http://media.wizards.com/2015/events/gpsev15/sf2_gerschenson.jpg)
+![](https://i.ormos.uk/ad/65/ad6540b2b629fcdff05a9d962f7d466bfeebc1eb77cbaf63b9f1e9454deba97f.jpg)
 
 In theory, both players being severely flooded by lands should favor the blue-black deck. When they'd finally draw into the business end of their decks, as Gerschenson would potentially be able to chain one card-draw spell into another. However, in yet another unlikely turn of events it was Merrien who got to do that, casting a pair of [Abzan Charm](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm)s on the search for threats.
 

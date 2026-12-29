@@ -75,22 +75,22 @@ render_recovery:
 
 There's plenty for you to discover in *Outlaws of Thunder Junction*, including more card sets and expansion symbols than usual.
 
-![Outlaws of Thunder Junction set logo](https://media.wizards.com/2024/images/daily/en_logo_otj_ub26hik88xxb.png)
+![Outlaws of Thunder Junction set logo](https://i.ormos.uk/d7/33/d733746eebef85f56721c5adb238cbcb8cc9e0aa2056c03b193e5874bc0c8843.png)
 
-![Outlaws of Thunder Junction expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_otj_jvhoktpueano.png)
+![Outlaws of Thunder Junction expansion symbol](https://i.ormos.uk/03/10/03109e33ce122d068b62baa4c5c57fd72b120984302fba46cb32349801a9f183.png)
 
 OTJ Expansion Symbol
 
-![Outlaws of Thunder Junction Commander expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_otc_5hnuda8pvqus.png)  
+![Outlaws of Thunder Junction Commander expansion symbol](https://i.ormos.uk/33/88/33887ad2deae70cc3d1201720b65ec24b643d8cd821865b5ec2ddb5e3e92e4e8.png)\
  OTC Expansion Symbol
 
-![Outlaws of Thunder Junction Breaking News expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_otp_xwm0dbdca3yd.png)  
+![Outlaws of Thunder Junction Breaking News expansion symbol](https://i.ormos.uk/79/72/797299a0c953843ec46fe77ea1e37143500fe052c125c8c552bbef626a8acb73.png)\
  OTP Expansion Symbol
 
-![Outlaws of Thunder Junction The Big Score expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_big_em8rssuuuv8d.png)  
+![Outlaws of Thunder Junction The Big Score expansion symbol](https://i.ormos.uk/54/83/5483ef5dfea8651541a3a314aef5dd3a167986c439365488cc9b4b9101c99ec3.png)\
  BIG Expansion Symbol
 
-![Special Guests expansion symbol](https://media.wizards.com/2023/images/daily/mfXfUbpcYYQ.png)  
+![Special Guests expansion symbol](https://i.ormos.uk/f6/50/f65068babc2abaf06607a95f0b4e082b0bd0eebd0fb2488e3973543297348899.png)\
  SPG Expansion Symbol
 
 [***Outlaws of Thunder Junction*** **Set Code**: OTJ](https://web.archive.org/web/20240326000000/https://magic.wizards.com/en/products/outlaws-of-thunder-junction/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products&cigset=OTJ)
@@ -113,7 +113,7 @@ OTJ Expansion Symbol
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240326000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/Q0IT0FBOU) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240326000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/Q0IT0FBOU)
 
 ## Card Set Info
 
@@ -177,15 +177,15 @@ The 30 mythic rares from The Big Score also have a special Booster Fun treatment
 
 This treatment is exclusive to Collector Boosters, where it can be found in both traditional foil and non-foil. Of the vault frame cards, 5 also appear in [raised foil](https://web.archive.org/web/20240326000000/https://magic.wizards.com/en/products/outlaws-of-thunder-junction/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products&cigtreatment=raised-foil) with a special elevated golden stamp embedded in the frame to commemorate the shiniest loot from Oko's heist. Raised foils are also exclusive to Collector Boosters.
 
-![Outlaws of Thunder Junction Booster Fun Breakdown](https://media.wizards.com/2024/images/daily/en_DQzlOuRKR8_where.jpg)
+![Outlaws of Thunder Junction Booster Fun Breakdown](https://i.ormos.uk/94/57/9457c43f465eb8297ac4bea657e0e66f05908442b67719f6ac5fb9653fcdb630.jpg)
 
 ## Play Boosters
 
-![Outlaws of Thunder Junction Play Booster display](https://media.wizards.com/2024/images/daily/en_immfozjk36yn.png)
+![Outlaws of Thunder Junction Play Booster display](https://i.ormos.uk/27/3d/273deb915bd8606c901143dd3e0f7060eb0e711cbabfe9d1d5049954ce0bd474.png)
 
 *Outlaws of Thunder Junction* Play Booster Display
 
-![Outlaws of Thunder Junction Play Booster Breakdown](https://media.wizards.com/2024/images/daily/en_DQzlOuRKR8_play.jpg)
+![Outlaws of Thunder Junction Play Booster Breakdown](https://i.ormos.uk/b8/8d/b88da2fa6414baa8606d4b9b9d739af35eca2be71c566748053b68b23f9e7b1d.jpg)
 
 Each *Outlaws of Thunder Junction* Play Booster contains 14 cards and a token/ad card or an art card. You can open the following:
 
@@ -216,11 +216,11 @@ Each *Outlaws of Thunder Junction* Play Booster contains 14 cards and a token/ad
 
 ## Collector Boosters
 
-![Outlaws of Thunder Junction Collector Booster display](https://media.wizards.com/2024/images/daily/en_d246onezcgrt.png)
+![Outlaws of Thunder Junction Collector Booster display](https://i.ormos.uk/6e/e5/6ee54d0abac752bfa00ccd774b1a7a09a1d3d9db9569b12a912eb1e5c32208bd.png)
 
 *Outlaws of Thunder Junction* Collector Booster Display
 
-![Outlaws of Thunder Junction Collector Booster Breakdown](https://media.wizards.com/2024/images/daily/en_DQzlOuRKR8_collector.jpg)
+![Outlaws of Thunder Junction Collector Booster Breakdown](https://i.ormos.uk/21/a0/21a0abb9f488a45b44216b95120075e212c41350d32a403f4c4a74a397d2abb5.jpg)
 
 Each *Outlaws of Thunder Junction* Collector Booster contains 15 cards and a traditional foil double-sided token. Each Collector Booster contains the following:
 
@@ -253,19 +253,19 @@ Each *Outlaws of Thunder Junction* Collector Booster contains 15 cards and a tra
 
 ## Commander Decks
 
-![Quick Draw (Blue-Red)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_01_02.png)
+![Quick Draw (Blue-Red)](https://i.ormos.uk/d0/b9/d0b9b67be908c448c156991f1cc537971101c4e88c656c7c3378b993545f5714.png)
 
 Quick Draw (Blue-Red)
 
-![Desert Bloom (Red-Green-White)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_02_02.png)
+![Desert Bloom (Red-Green-White)](https://i.ormos.uk/ec/7c/ec7cf9ee944b6713d3d274eea9668da30972623e114005c05d595e9d4d9b5efe.png)
 
 Desert Bloom (Red-Green-White) 
 
-![Grand Larceny (Black-Green-Blue)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_03_02.png)
+![Grand Larceny (Black-Green-Blue)](https://i.ormos.uk/bc/c5/bcc511204fc0d2faeec92bec4f9152025686984511bdaf3952ea6e35d787b68e.png)
 
 Grand Larceny (Black-Green-Blue) 
 
-![Most Wanted (Red-White-Black)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_04_02.png)
+![Most Wanted (Red-White-Black)](https://i.ormos.uk/f6/3a/f63a7349af3c260ab52233bc7f4ed8e0fb341cb502bff6d1f358ed1c58fc2b6f.png)
 
 Most Wanted (Red-White-Black) 
 
@@ -287,7 +287,7 @@ Each Commander deck also contains the following:
 
 ## Bundles
 
-![Outlaws of Thunder Junction Bundle](https://media.wizards.com/2024/images/daily/en_koueip4zr6xd.png)
+![Outlaws of Thunder Junction Bundle](https://i.ormos.uk/4b/3e/4b3e377027334a044f9ec6484873348a9230d0e4cc45ddadc7362433c8f5a534.png)
 
 *Outlaws of Thunder Junction* Bundle
 
@@ -302,7 +302,7 @@ Each Bundle contains the following:
 
 ## Prerelease Packs
 
-![Outlaws of Thunder Junction Prerelease Pack](https://media.wizards.com/2024/images/daily/en_ea8vrtr4nl71.png)
+![Outlaws of Thunder Junction Prerelease Pack](https://i.ormos.uk/79/31/793160d4edd93ba3c0696f61fe6c06b46d017d686a269ab85e68cabc09839702.png)
 
 *Outlaws of Thunder Junction* Prerelease Pack
 

@@ -62,13 +62,13 @@ render_recovery: []
 ---
 Twelve months, three Pro Tours, a World *Magic* Cup, a World Championship, and a multitude of Grand Prix have lead us all to this weekend: the fourth and final Pro Tour of the 2014–15 Premier Play Season.
 
-![](http://media.wizards.com/2015/images/daily/OP20150731_PT-Origins.png)
+![](https://i.ormos.uk/75/e9/75e932cbbefb684974372a4160e41e2399310c7a2169b25b891750a1c67fbd25.png)
 
 Pro Tour *Magic Origins* is the culmination of a year of tournament *Magic*, and will be a weekend that defines the shape of the next year of Premier Play for the world's top players. Pro Tour Players Club statuses will be decided. National champions for the 2015 World *Magic* Cup will determined. The [24 competitors in the 2015 *Magic* World Championship](https://web.archive.org/web/20150731000000/http://magic.wizards.com/en/protour/2015WC/players) will be known.
 
 Oh, and I suppose we'll even have a Pro Tour winner by the end of Sunday too!
 
-![](http://media.wizards.com/2015/images/daily/Last3PTWinners.jpg)
+![](https://i.ormos.uk/5c/68/5c6820092d86e9737af27459747c8bae9cdff0c48762a3b8f8d5cf74feac619b.jpg)
 
 * * *
 

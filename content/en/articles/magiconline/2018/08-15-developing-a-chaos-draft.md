@@ -75,7 +75,7 @@ Next, we had to create the new Chaos boosters in the digital object catalog data
 
 Then we linked the new boosters to our pack-opening collation engine, but instead of opening cards, it opened a real card set booster! We use this approach already for Treasure Chests, and it works the same for Chaos boosters. Essentially, the content of a Chaos booster is just another booster selected randomly.
 
-![Chaos Boosters](https://media.wizards.com/2018/images/daily/Xgw18KgjqC.png)
+![Chaos Boosters](https://i.ormos.uk/81/00/81007e65199690731276ba66d813ebf314ad14307dff8c37ade49ca5b79e0a5e.png)
 
 But not *entirely* randomly. One of the requirements stated that a booster from a particular card set should not be duplicated in a Draft pod or Sealed pool, so if you open an *Apocalypse* booster, you can be sure that nobody else opened one. This ensures that you'll always be drafting cards from 24 different sets and is a lot like dealing cards from a shuffled deck. Of course, that's pretty much bread and butter around here. MTGO already knows how to do this for Cube drafts, and we were able to reuse that cube-draft feature for Chaos without changing a line of code.
 

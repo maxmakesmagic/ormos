@@ -69,7 +69,7 @@ render_recovery:
   - 'Magic Duels: Origins'
   occurrences: 1
 ---
-![](http://media.wizards.com/2015/images/daily/header_MFiles.jpg)
+![](https://i.ormos.uk/92/5a/925a436a3c4ff3b9c0bcbbc9dd3e76efc6b8f3e59a02c65d1e6138b8c316ba86.jpg)
 
 Welcome back to the M Files on *Magic Origins*! We left off last time in the section of black cards, so it's time to get to red.
 
@@ -91,7 +91,7 @@ But first, our cast of characters:
 
 **![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg) TJA**: Tim Aten, editor
 
-**![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg) BrH**: Bryan Hawley, developer
+**![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg) BrH**: Bryan Hawley, developer
 
 **![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN**: Ken Nagle, designer
 

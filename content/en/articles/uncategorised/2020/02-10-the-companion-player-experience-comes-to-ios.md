@@ -66,15 +66,15 @@ In December, we released a new feature for *Magic: The Gathering Companion* code
 
 When you load *Companion*, you'll now see this screen:
 
-![Host/Join Event Screen](https://media.wizards.com/2020/images/daily/wB2pj86Jbl.png)
+![Host/Join Event Screen](https://i.ormos.uk/e8/c6/e8c6825351eb62bea645719a2d1e1f85fc062c97539967090f578d622860a2a4.png)
 
 From that screen, you simply select whether you're joining an event or hosting an event. Joining the event your friend is hosting enables you to follow along from your phone by receiving your pairings, standings, and inputting your match results directly through your phone. To join an event, you'll see this screen:
 
-![Join Event](https://media.wizards.com/2020/images/daily/8YHUDLaHE8.png)
+![Join Event](https://i.ormos.uk/a8/3f/a83f040be3c620654a1974a677abd66f456f26701442c182a1e3c78a156c85c0.png)
 
 Simply input the code from your friend's event and follow the prompts to join their tournament! Event codes look like this:
 
-![Event Code](https://media.wizards.com/2020/images/daily/8IcyJhGCpF.png)
+![Event Code](https://i.ormos.uk/77/97/7797f04fd8509fbb8e189ec3b684f5479776eb1a5eb496a560dbcfdc129f4a89.png)
 
 Hosting events mostly works the same as it did before with the exception that you now can give players an event code they can use to add themselves to your event. That reduces the amount of work you need to do to get players into your event!
 

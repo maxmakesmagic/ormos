@@ -56,7 +56,7 @@ Robert Greene entered the finals of the 2015 Vintage Championship ready to prove
 
 It was clear that wouldn’t be easy.
 
-![](http://media.wizards.com/2015/events/vintagechamp15/finals_group.jpg)  
+![](https://i.ormos.uk/5c/34/5c34c8e4d2cdc6e3148ba398c4e965625e17bf82b46a9b4baddc648887b45a0d.jpg)\
 *Both Brian Kelly and Robert Greene wanted nothing more than to go home with the Vintage Championship’s greatest prizes.*
 
 Brian Kelly was a longtime Vintage player that had influenced the format. With an array of options at his disposal, Kelly settled on a unique twist of [Oath of Druids](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) to bring to arguably the most important Vintage tournament of the year. Surrounded and supported by friends that had declared midday he’d become the Vintage Champion, Kelly was in pace to make good on his followers’ called shot.
@@ -83,7 +83,7 @@ It was an impressive start to say the least.
 
 Kelly went digging with [Ponder](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) as Greene went to work with fateseal from Jace: If he could build up to the ultimate ability that would be the end for Kelly. Sensei’s Divining Top helped Kelly look for the tools to get out from the impending Jace. They skirmished over [Dack Fayden](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dack+Fayden) first (Kelly got to resolve it) before Greene tried to [Snapcaster Mage](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) (Kelly [Force of Will](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)ed that away).
 
-![](http://media.wizards.com/2015/events/vintagechamp15/finals_greene.jpg)  
+![](https://i.ormos.uk/f0/c3/f0c36f7daa5b33c190d84d74c125c9c073a50e0b466516fb35480640aa63311c.jpg)\
 *Robert Greene worked hard to keep the pace his opponent set.*
 
 Kelly dug down to find his own [Jace, the Mind Sculptor](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) to begin massaging his hand as well, so [Oath of Druids](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) into [Griselbrand](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) wasn’t far behind. Falling to 2 life, Kelly drew down into his deck off [Griselbrand](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand). [Time Walk](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) appeared, and Kelly defended it with [Flusterstorm](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flusterstorm).
@@ -94,7 +94,7 @@ The second game started as a slower affair: neither player had action in the ear
 
 At the end of it all Greene’s hand was depleted. He had spent everything to try and force his way through the door.
 
-![](http://media.wizards.com/2015/events/vintagechamp15/finals_kelly.jpg)  
+![](https://i.ormos.uk/ab/cc/abccd04e203480dd801ad5b377ee7506ecd8deddb5ef3c7a17a05327170e2a33.jpg)\
  After Greene emptied has hand out, Brian Kelly took a Gitaxian peek to see what was going on.
 
 “How many cards?” Kelly asked

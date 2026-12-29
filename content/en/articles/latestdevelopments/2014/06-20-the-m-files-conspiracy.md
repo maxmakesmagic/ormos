@@ -82,7 +82,7 @@ But first, our cast of characters:
 
 ![](https://i.ormos.uk/bc/df/bcdf4b16b64014da6e91f4589e9d89fc4a883b0d88977709b0ce75e68e8ef0a3.jpg)**TML:** [Tom LaPille](https://web.archive.org/web/20140508201555/http://www.wizards.com/magic/magazine/archive.aspx?author=Tom%20LaPille)—*Magic* developer
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_aethersearcher.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C3%86ther%20Searcher)
+![](https://i.ormos.uk/fb/3a/fb3abce2e8e3bfa235e807d2c5b9279dfeb2cf0dbde1751e6460518205b78637.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C3%86ther%20Searcher)
 
 > SM 7/14/12: Riffing off DH's suggestion for a creature that uses a random pick as a cost. Now provides a big, evasive body, but also cares about what you randomly picked.  
 >  DH 8/21: Name fixed. Noting for printing purposes.  

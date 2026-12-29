@@ -56,30 +56,30 @@ When a new set comes out, players always rank the cards in rough order of what t
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptbfz/qq_mowshowitz.jpg)  
+![](https://i.ormos.uk/78/5b/785b0abf9ef841d5502cceb02359764def9b4950cf87bad9784a7b4f834f8e57.jpg)\
 **Hall of Famer Zvi Mowshowitz:** "[Kalastria Healer](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Healer). It's not just an efficient guy in the Allies deck. It's also great for all the life gain cards as well. It's a two-drop that matters later, which is exactly what you want."
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptbfz/qq_parke.jpg)  
+![](https://i.ormos.uk/f5/92/f5923a553c63418feb1b952b4f806d18807e06766795722669fc4caff904bd2f.jpg)\
 **Jamie Parke:** "I think I was most surprised that the Eldrazi were not as playable as I had thought they would be. The format isn't quite slow enough, and the more efficient guys are usually just better."
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptbfz/qq_rubin.jpg)  
+![](https://i.ormos.uk/b5/e0/b5e0efab6d9c529b6a1866d5c57ffb02fef35d11b78bc0e2f0a1230444653b08.jpg)\
 **Steve Rubin:** [Tajuru Beastmaster](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Beastmaster) is better than I had thought. It's a very impactful common, and it goes around late. It's a [Glorious Anthem](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) that is also a 5/5.
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptbfz/qq_lax.jpg)  
+![](https://i.ormos.uk/7f/14/7f142e20a6ff2ee0ba16381cc35671dd0bfbb5d690536684f3ea31bae144b457.jpg)\
 **Ari Lax:** [Turn Against](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+Against) isn't as good as I thought it would be. I remember [Blind with Anger](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+with+Anger) and [Act of Aggression](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Aggression) were unbeatable, but with the way the power and toughness line up in this format, [Turn Against](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+Against) just isn't that good. It's five mana and it usually just acts as a conditional removal spell.
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptbfz/qq_wescoe.jpg)  
+![](https://i.ormos.uk/8f/e0/8fe063b8758a1eb8bcf3344262bc04ad8ad664d0bb4beaa689b30129817163e0.jpg)\
 **Craig Wescoe:** [Kalastria Healer](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Healer) has moved up. Yesterday I got it on the 13th pick, twice. It's the best card in the white-black lifegain deck, and one of the best commons in the color.
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptbfz/qq_levy.jpg)  
+![](https://i.ormos.uk/bc/08/bc08025b884da28c68d49497302035e97e16d76b267e0c3ad88f8a5ddbf4f0fb.jpg)\
 **Hall of Famer Raphaël Lévy:** [Swarm Surge](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+Surge) is better than I thought. It's the kind of card that closes games, and it's a common that's better than a lot of rares at doing that. In the right deck, when you play it, you just win.

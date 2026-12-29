@@ -62,7 +62,7 @@ Hampton had a smirk as they were shuffling before the match, "This is my second 
 
 Wilson looked at me with assurance. "He seriously doesn't know what the cards do. He's probably gonna get blown out."
 
-![](http://media.wizards.com/2015/events/ptfrf/r9_hampton_wilson.jpg)  
+![](https://i.ormos.uk/01/4f/014f8bbaac595bc961cf5fe17443a481cf83e386ffd02a46271bd55a2b6dca3d.jpg)\
 *The two friends and Grand Prix Nashville champions got their first match of the day started.* 
 
 Hampton isn't just some guy off the street, though. We're talking about one of the greatest examples of raw talent in the game. Hampton could be drafting blindfolded and still make it work. He has incredible instincts and exploits card advantage angles in every Limited format.
@@ -77,7 +77,7 @@ Hampton was able to trade [Sultai Scavenger](https://web.archive.org/web/2015020
 
 Wilson kept the hits coming. [Witness of the Ages](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witness+of+the+Ages) came down and [Reach of Shadows](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows) dealt with the [Meandering Towershell](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meandering+Towershell) that Hampton tried to turtle up with. Hampton was doing a good job of playing defense, but [Ojutai, Soul of Winter](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%2C+Soul+of+Winter) soon followed for Wilson and Hampton found himself without an answer to the legendary dragon.
 
-![](http://media.wizards.com/2015/events/ptfrf/r9_wilson.jpg)  
+![](https://i.ormos.uk/c1/5c/c15c883923f7f09a69ece4c166a1197ea1ea714f457254541d1faa3bba902209.jpg)\
 *Wilson's primarily Mardu deck had a very powerful off-color dragon as his ally.* 
 
 It wasn't long before [Ojutai, Soul of Winter](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%2C+Soul+of+Winter) flew over for victory.
@@ -92,7 +92,7 @@ Neither player had a play for the first few turns of the game.
 
 They started to get on the table at an even pace, but Hampton used [Rakshasa's Secret](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa%27s+Secret) and [Bitter Revelation](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation) and soon the board looked even while Hampton had five cards in hand to Wilson's zero.
 
-![](http://media.wizards.com/2015/events/ptfrf/r9_hampton.jpg)  
+![](https://i.ormos.uk/aa/e8/aae8a52dcd12289d587041c0fb9feff103886fbe06f4e17203019f0b0a6ef59a.jpg)\
  *Hampton may be unfamiliar with the draft format, but his fundamentals in *Magic* were still strong.* 
 
 Wilson tried to stabilize with [Herald of Anafenza](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Anafenza) when he drew it, but Hampton already had Hooting Mandrils alongside other attacking bodies and the game was too far out of reach. [Armament Corps](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armament+Corps) sped up the clock by pumping up Hooting Mandrils and Wilson would be forced to play a third game.

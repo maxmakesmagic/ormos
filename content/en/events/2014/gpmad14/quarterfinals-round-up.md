@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Eight players sat down in the feature match area for this first of the three elimination rounds. We have four matches to cover, so let's get right to it!"
 
-![](http://media.wizards.com/2014/events/gpmad14/qf1.jpg)
+![](https://i.ormos.uk/73/cf/73cf1a0807c57568256eb69b57cfd2ab8d013cb09729d82f8b98a9ef99df4626.jpg)
 
  *Steffen van de Veen ([Martyr of Sands](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands)) vs. Ricardo van den Bogaard ([Through the Breach](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach))* 
 
@@ -64,7 +64,7 @@ In the first quarterfinal to finish, Steffen van de Veen's creature removal and 
 
 **Steffen van de Veen 0-2 Ricardo van den Bogaard** 
 
-![](http://media.wizards.com/2014/events/gpmad14/qf2.jpg)
+![](https://i.ormos.uk/1f/3f/1f3fdc911d2b10429e016f7dd781fecfeb2cf5fff879a630e156653f3b870580.jpg)
 
  *Till Riffert ([Scapeshift](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)) vs. Marcio Carvalho (Abzan)* 
 
@@ -74,7 +74,7 @@ The second quarterfinal saw some more back and forth, as Marcio Carvalho's Abzan
 
 **Till Riffert 2-0 Marcio Carvalho** 
 
-![](http://media.wizards.com/2014/events/gpmad14/qf3.jpg)
+![](https://i.ormos.uk/25/f1/25f1357bf47a1c0a5241f9aeb7aea62ba2565a019cccbb076ab2894d7043b490.jpg)
 
  *Immanuel Gerschenson (Temur Delver) vs. Kevin Grove ([Birthing Pod](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod))* 
 
@@ -84,7 +84,7 @@ Kevin Grove wasn't able to resolve a [Birthing Pod](https://web.archive.org/web/
 
 **Immanuel Gerschenson 2-1 Kevin Grove** 
 
-![](http://media.wizards.com/2014/events/gpmad14/qf4.jpg)
+![](https://i.ormos.uk/36/c1/36c131aa54dac4bc4b486dfd5cc5bb8a729e293fd02590859cdee9d37862f360.jpg)
 
  *Andrew Devine ([Birthing Pod](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod)) vs. José Rodriguez ([Birthing Pod](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod))* 
 

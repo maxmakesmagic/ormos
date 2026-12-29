@@ -79,7 +79,7 @@ render_recovery: []
 ---
 **WARNING**: If you don't want to know about this Kamigawa story from nearly 20 years ago, this is your last chance to avoid reading about it now!
 
-![Toshiro Umezawa](https://media.wizards.com/2022/images/daily/DUjxiq7aP6.jpg)
+![Toshiro Umezawa](https://i.ormos.uk/b5/dd/b5dd09d2cb2be3b6d0457bb7747687f270b89063f6b4427aa8d561188095a54a.jpg)
 
 [Toshiro Umezawa](https://web.archive.org/web/20220112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toshiro+Umezawa) | Art by: [Christopher Moeller](https://web.archive.org/web/20220112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Christopher%20Moeller%22%5D)
 
@@ -87,7 +87,7 @@ First and foremost, Toshiro was an outlaw.
 
 The life of Toshiro Umezawa was a difficult one. His disinterested attitude and personal greed made him unliked and untrusted by those he met. Everywhere he went, he was confronted with life-threatening situations, which might explain why he had developed the strict philosophy of putting himself first.
 
-![Umezawa's Charm](https://media.wizards.com/2022/images/daily/ZQKF3Vvi8Q.jpg)
+![Umezawa's Charm](https://i.ormos.uk/64/05/64055296ac8b5d5e84f9f14b44f91204551c077572aaab8d2240e4990154602d.jpg)
 
 [Umezawa's Charm](https://web.archive.org/web/20220112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Charm) | Art by: [Eric Deschamps](https://web.archive.org/web/20220112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 
@@ -95,7 +95,7 @@ If there wasn't a prize or benefit for him, he wasn't interested. And when he di
 
 On one notable occasion, his curiosity and greed led him to the Sokenzan mountains, where he encountered the demon-worshipping ogre Hidetsugu. He convinced Hidetsugu to join forces with him, thus founding the group that would come to be known as the Hyozan Reckoners. Core among the Reckoners' tenets was the belief that if one were to cause harm to any member, it would be the responsibility of the others to avenge them. To enforce the bond, the members swore an unbreakable blood pact.
 
-![Heartless Hidetsugu](https://media.wizards.com/2022/images/daily/ngKHFTb9da.jpg)
+![Heartless Hidetsugu](https://i.ormos.uk/f5/71/f571af1cc261a82e91d31c082e2344660dba9e40e89a82050e7f4ed8f7718899.jpg)
 
 [Heartless Hidetsugu](https://web.archive.org/web/20220112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Hidetsugu) | Art by: [Carl Critchlow](https://web.archive.org/web/20220112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Carl%20Critchlow%22%5D)
 
@@ -103,7 +103,7 @@ True to his character, Toshiro eventually found a way to wriggle out of the bloo
 
 Toshiro gained his strongest ally by becoming an acolyte of Myojin of Night's Reach, a powerful kami with control over darkness, granting him access to her abilities, including the power to travel through the shadows of Kamigawa.
 
-![Myojin of Night's Reach](https://media.wizards.com/2022/images/daily/5FkIzL5S1k.jpg)
+![Myojin of Night's Reach](https://i.ormos.uk/88/3e/883ece27827d5768b164af9b081fe093c02131b66a85f1fd9fc6cfe85e74ef50.jpg)
 
 [Myojin of Night's Reach](https://web.archive.org/web/20220112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Night%27s+Reach) | Art by: [Kev Walker](https://web.archive.org/web/20220112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kev%20Walker%22%5D)
 
@@ -129,6 +129,6 @@ This plane-saving adventure was not a rewarding one for Toshiro, however. To sav
 
 While over a thousand years have passed on Kamigawa, there are still those touched by the tales of Toshiro's adventures. Perhaps some familiar faces still reside on the plane, remembering him after all this time. . .or even carrying on his family name.
 
-![Life of Toshiro Umezawa](https://media.wizards.com/2022/images/daily/y8DO8YM1Yp.jpg)
+![Life of Toshiro Umezawa](https://i.ormos.uk/de/ea/deea8aa127338b211acf6851ccb4db2d15005036bfb3cdc4b89328709ecfe4cb.jpg)
 
 Life of Toshiro Umezawa | Art by: [Sidharth Chaturvedi](https://web.archive.org/web/20220112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sidharth%20Chaturvedi%22%5D)

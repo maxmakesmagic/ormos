@@ -48,7 +48,7 @@ Both players have clocked up two losses and are now battling to remain in conten
 
 The first game ended quickly as Ayato's crucial [Lash of the Whip](https://web.archive.org/web/20140125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+of+the+Whip) Hopes were Stymied by Kelvin. This allowed [Fleecemane Lion](https://web.archive.org/web/20140125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) to gain indestructible and hexproof, and the Lion bestowed with [Nylea's Emissary](https://web.archive.org/web/20140125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Emissary) ended the game in short order. Ayato also took quite a bit of early damage as his only creature for the first five turns was [Vaporkin](https://web.archive.org/web/20140125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r11_kelvin.jpg)
+![](https://i.ormos.uk/f7/89/f78905d6547b0108780e56aa35225fd78e6c754922f8e15ec87bcdfb42e63785.jpg)
 
 *Kelvin's offensive after Stymieing Lash of the Whip*
 
@@ -58,7 +58,7 @@ After Kelvin summoned [Vulpine Goliath](https://web.archive.org/web/201401250000
 
 This mistake cost Ayato dearly, for Kelvin was then able to bestow [Hopeful Eidolon](https://web.archive.org/web/20140125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) on the Lion for his own 7/7 flying, lifelink, hexproof and indestructible creature and attack with Lion and Fox to turn the race in his favour with life totals at 15-6.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r11_ayato.jpg)
+![](https://i.ormos.uk/f4/74/f474daf26be07bd99536932fc07b171aa9ba47a83b3fe3811c72bc686d03c6cd.jpg)
 
 *Ayato trying to find an out against a 7/7 lifelink flying hexproof Lion*
 

@@ -85,7 +85,7 @@ With two heavy-control decks such as these paired against each other, this match
 
 This Caryatid let Scott-Vargas power into the big guns, including [Kiora, the Crashing Wave](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave), on turn three, and [Prognostic Sphinx](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) soon after. Wijaya had an Ashiok to keep himself even in the Planeswalker race, but Scott-Vargas had a Hero's Downfall to deal with it. The Sphinx just kept fighting, and Wijaya never drew a way to deal with it, conceding just a few minutes into the game. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r6_lsv.jpg)
+![](https://i.ormos.uk/cd/7f/cd7f0df9b304896b0c261b355ac03a7afa1077b757a5e1b4b5227d55adfeb2b0.jpg)
 
  *Scott-Vargas's deck shows off just how powerful a second-turn [Sylvan Caryatid](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) can be.* 
 
@@ -97,7 +97,7 @@ It was almost like the final game of the match wanted to make up for the fact th
 
 Both players managed an early Ashiok, each losing it to a Hero's Downfall after a few short activations. Scott-Vargas, meanwhile, had managed to get a [Courser of Kruphix](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Prognostic Sphinx](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) in play to the double [Prognostic Sphinx](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) of Wijaya. The second Sphinx was crucial, as it prevented Scott-Vargas from attacking with his Sphinx to abuse the interaction with the Courser. Wijaya, meanwhile, found his own card-advantage engine in [Pain Seer](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain+Seer)/[Springleaf Drum](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum). This allowed him to find and cast a replacement Ashiok a couple of turns before Scott-Vargas. It also allowed him to find a key third Sphinx. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r6_wijaya.jpg)
+![](https://i.ormos.uk/f5/0b/f50b380d25caa4ac1e0969e47a17dd5b119d9d07277959e63425ad76f5e2383a.jpg)
 
 *Wijaya's Blue-Black Inspire deck has plenty of interesting tricks.* 
 

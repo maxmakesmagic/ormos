@@ -82,7 +82,7 @@ Salvatto is living the life he never dreamed of, and he's going to hold onto eve
 
 "Look, I could lose every match in the MPL and it wouldn't matter to me," he explained matter-of-factly. "I'm super happy with how things are going, and I'm excited to be a part of it."
 
-![alt text](https://media.wizards.com/2019/images/daily/CG20190315_Salvatto.jpg)
+![alt text](https://i.ormos.uk/c0/91/c09132c40a7bbc3709344dfb5c084766d9ef8246d51884c6d89d8399d578c861.jpg)
 
 *Salvatto's rise through the ranks has been nothing short of meteoric, and he is still adjusting to the opportunities he's been given.*
 

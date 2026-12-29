@@ -65,7 +65,7 @@ render_recovery: []
 
 Both these match-ups were streamed with Randy Buehler and Marshall Sutcliffe announcing. If you head over to the archives, you can check out all the action in video format!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/sf_all.jpg)
+![](https://i.ormos.uk/cf/f3/cff3543c95cb798452fb006e4aa385d637683d6d44b5a40ee7660f01b4652106.jpg)
 
   
 *Semifinalists* 
@@ -80,7 +80,7 @@ That was a mouthful of a sentence, sure, but that's exactly how Robdrup must hav
 
 "I've never seen [Death Cloud](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) be such a big blowout before," Robdrup said as he shuffled for game two.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/sf_robdrup.jpg)
+![](https://i.ormos.uk/e0/e9/e0e9b95fa578c6c909fc8c07079bc1d91ce6f711f603ab0d61fcfa0e103a2c3d.jpg)
 
   
 *Andrew Robdrup* 
@@ -93,7 +93,7 @@ On about the fifth turn of the second game, with a Perilous Research on the stac
 
 Owen might have been behind on life, but that was the only area of the game he was behind. With three more land than his opponent and a [Death Cloud](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) on deck, Owen was awaiting the moment to strip is opponent off all his land and his hand. Or he could just win by less dramatic means (although that's less fun for me, really),
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/sf_owen.jpg)
+![](https://i.ormos.uk/97/89/9789c7b4a30c4c625ba0a6efe674e4795c938825d21adb4185dae6baafef3226.jpg)
 
   
 *(12) Owen Turtenwald* 
@@ -114,7 +114,7 @@ It wasn't until [Thundercloud Shaman](https://web.archive.org/web/20140209000000
 
 And then he cast [Sporoloth Ancient](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sporoloth+Ancient), for the first time leading the creature-power total on the board.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/sf_mihara.jpg)
+![](https://i.ormos.uk/ce/81/ce81e5fab9a0516058ca6119b613112912d856dbd79cbbcffe337524ad76204c.jpg)
 
   
 *(13) Makihito Mihara* 
@@ -131,7 +131,7 @@ Every turn, Grüber was resigned to remove the second-to-last suspend counter fr
 
 He slumped again. Again he cast nothing.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/sf_gruber.jpg)
+![](https://i.ormos.uk/6a/93/6a934c7e808e26079eb074eb54dc369a0773b072fb116cd2cc620ba19cd5c681.jpg)
 
   
 *Klaas Grüber* 

@@ -58,7 +58,7 @@ Chiappa’s largest claim to fame came from this weekend. He was the last remain
 
 But Chiappa might have a challenge on his hands. Navarro was playing the Mardu Dragons deck that converted a lot of people to Day 2 finishes, and once the [Crackling Doom](https://web.archive.org/web/20150628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom)s and other removal take out Chiappa’s Abzan Aggro offense, the big red dragons can do all of Navarro’s dirty work. Or at least, that’s what Navarro hopes.
 
-![](http://media.wizards.com/2015/events/gpbue15/qf_santos.jpg)  
+![](https://i.ormos.uk/85/ec/85ecf21c8abd5a7b822254c6817c2e12fa31c6765324f78ec6da2299edcb8c0c.jpg)\
 *Thales Santos Navarro*
 
 **The Games**
@@ -73,7 +73,7 @@ Navarro made the life totals a little more even thanks to the 2/2 goblin—8-11 
 
 Beginning the last game, it looked like Navarro was a lost cause. He mulliganed multiple times, and just had to hope his cards were good enough. Murmurs in the large crowd began to fester, and Chiappa fans began pumping their fists.
 
-![](http://media.wizards.com/2015/events/gpbue15/qf_chiappa.jpg)  
+![](https://i.ormos.uk/4e/0b/4e0bd2378da6591d14635b554cfc702de3bfd6f2f0923c21433159f010980c2d.jpg)\
 *Renzo Chiappa*
 
 But the celebration was early. Despite being down multiple cards, Chiappa stalled on two land, and Navarro had three, *three* [Goblin Rabblemaster](https://web.archive.org/web/20150628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). Though the Argentine kept dispatching them, it was taking his whole turn to do so and that wasn’t going to cut it.

@@ -104,7 +104,7 @@ A century ago, during his travels, Squee had come across a nearly disbanded gobl
 
 Squee's throne sat on the mountain's highest platform, overlooking the bustle below. He sat with an old memento in his left hand: an oddly shaped sphere with intricate red patterns painted across its pristine ivory surface. It was his only memento of his time on *Weatherlight*. He'd gone to great lengths (and many deaths) to retrieve it, and sometimes he could swear it still felt warm. He needed its luck today more than ever.
 
-![](https://media.wizards.com/2022/images/daily/yxc44eh5swe.jpg)
+![](https://i.ormos.uk/bb/02/bb028251f417ac17b737d16927998e98bbe3efd3b14294ef80db3f471a4c806a.jpg)
 
 Art by: [Zoltan Boros](https://web.archive.org/web/20220816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Zoltan%20Boros%22])
 
@@ -310,7 +310,7 @@ When Squee's eyes opened, he felt more alert than he'd been in years. Fatigue as
 
 Everything was as he remembered it, but all the things that had worried him suddenly seemed small now. He saw his people moving about the mountain, some looking like goblins and others looking like a beautiful symphony of flesh and metal. Ertai appeared in a teleportation circle before him, attending to the sound.
 
-![](https://media.wizards.com/2022/images/daily/mjz6wh9en74.jpg)
+![](https://i.ormos.uk/c1/d3/c1d37e8c256e10ea2a46e47b8d31e419a3740ea5b162d1ed7629e84cfc6532df.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20220816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Pancoast%22])
 

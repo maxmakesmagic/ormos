@@ -207,7 +207,7 @@ A good "mana curve" of creatures is crucial to a successful sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 
@@ -267,7 +267,7 @@ One card, Hidetsugu, Devouring Chaos, has a special neon ink treatment and can a
 
 ![Blue Hidetsugu](https://media.wizards.com/2021/neo/en_nmXyVTevoI.png)![Yellow Hidetsugu](https://media.wizards.com/2021/neo/en_AVwXXRpYrV.png)
 
-![](https://media.wizards.com/2021/images/daily/DJ2dnywe23.gif)
+![](https://i.ormos.uk/de/69/de698d8e6bf688a05eeb7d7e2bd8f52cf8129c7d32ef2b953e64783f85bfd8f2.gif)
 
 On top of that, we of course have borderless planeswalkers:
 

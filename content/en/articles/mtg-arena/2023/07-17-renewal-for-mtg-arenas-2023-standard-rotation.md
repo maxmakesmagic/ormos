@@ -70,7 +70,7 @@ To help break rotation and Renewal all down, we've assembled everything you need
 
 ## What Is Rotation?
 
-![Graphic displaying icons of sets that are rotating into and out of Standard and Alchemy for the new Magic year beginning in September with the release of Wilds of Eldraine](https://media.wizards.com/2023/images/daily/67ljephudutr.jpg) 
+![Graphic displaying icons of sets that are rotating into and out of Standard and Alchemy for the new Magic year beginning in September with the release of Wilds of Eldraine](https://i.ormos.uk/71/bf/71bf06100128ca7c60c2344ee86bff0094223ce85719146bfd13ff29ac16c99e.jpg)
 
 This September, [the sets from the 2022 *Magic* year will be rotating out of Alchemy](#rotation). They will remain legal in *MTG Arena*'s non-rotating game modes, Historic and Explorer, and any formats that utilize the same card pools as those formats, like Historic Brawl.
 

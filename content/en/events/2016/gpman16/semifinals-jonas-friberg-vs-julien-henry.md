@@ -62,7 +62,7 @@ Both players summoned a double-sided creature on turn two: Henry had [Duskwatch 
 
 On turn four, Henry cast a second [Duskwatch Recruiter](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter) and passed with two lands untapped, while Friberg recast his [Jace, Vryn's Prodigy](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) and also passed with two lands untapped. Henry attacked; Friberg pointed [Fiery Temper](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) at [Duskwatch Recruiter](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter); Henry used [Dromoka's Command](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) to put a +1/+1 counter on his creature and kill Jace.
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_sf-2_henry.jpg)  
+![](https://i.ormos.uk/c4/98/c498f85c4748d346efda43d0d3d2a0feba1e822c9a2cccf5b2381601d72e9ed8.jpg)\
 *Julien Henry*
 
 "Did you just draw that [Dromoka's Command](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command)? Why didn't you play it during my turn?" Friberg asked much later, after the match was finished. "I figured if you had it you would cast it at the end of my turn."
@@ -75,7 +75,7 @@ Back to the game: A combination of [Ruinous Path](https://web.archive.org/web/20
 
 In a sudden turn of events, however, he ripped [Grasp of Darkness](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) to kill [Eldrazi Displacer](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) and recast it with [Goblin Dark-Dwellers](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers) to kill one of the [Reflector Mage](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage)s too!
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_sf-2_friberg.jpg)  
+![](https://i.ormos.uk/e4/2a/e42ad4f731072617e8037d86ccc74377205484be27feb210cbfadddeb7066f3a.jpg)\
 *Jonas Friberg*
 
 Friberg was back in the game and, over the next couple, actually looked to be winning. At one point, he even controlled three creatures (Goblin Dark-Dwellerrs, [Dragonlord Silumgar](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar), plus a stolen [Reflector Mage](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage)) to Henry's zero!

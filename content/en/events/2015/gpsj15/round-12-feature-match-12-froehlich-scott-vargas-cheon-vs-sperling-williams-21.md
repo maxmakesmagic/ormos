@@ -70,7 +70,7 @@ The second game featured an aggressive start by Rietzl’s Jeskai deck: [Sandste
 
 It didn’t take long for Rietzl to earn the first point of the match.
 
-![](http://media.wizards.com/2015/events/gpsj15/GPSJ-d2-cheon-team.jpg)  
+![](https://i.ormos.uk/2e/06/2e06b728634408b72ba3c6920603f8eda11b00e2b33cc77734437829a8cbccad.jpg)\
 *Paul Cheon was under pressure throughout his battle against Paul Rietzl. Scott-Vargas and Eric Froehlich fared better.*
 
 In the center seats, [Savage Knuckleblade](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) and Mardu scout led the way for Williams, piling in early damage against Scott-Vargas’ empty battlefield. It was hardly a contest before Williams bowled the Hall of Fame player over for the first game. In the second game Williams asked Rietzl if he should keep a one land opening hand on the draw with plenty of two-drops.
@@ -91,7 +91,7 @@ The second game ramped into a flurry of creatures dying. [Orc Sureshot](https://
 
 [Marang River Prowler](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marang+River+Prowler)s were Sperling primary offense, and he used [Treasure Cruise](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) to pick up even more to work with. Using [Death Frenzy](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Frenzy) to keep the life totals in his favor, Froehlich didn’t mind trading pin pricks of damage for the huge chunks his creatures were dishing out. Sperling finally fell to an oversized [Feral Krushok](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Krushok) as he couldn’t get ahead of the damage race in time.
 
-![](http://media.wizards.com/2015/events/gpsj15/GPSJ-d2-rietzl-team.jpg)  
+![](https://i.ormos.uk/f5/23/f523278a5acaa51ef5cffdc2e9bdcb7577554d4cd7a6e9d1f8cc9358aff705f5.jpg)\
 *Matt Sperling (left) was focused on finding ways to win against Eric Froehlich. Teammate David Williams (center) was less successful, but Paul Rietzl found his way to a win.*
 
 The entire showdown hinged on the third game between Froehlich and Sperling. Froehlich led with [Ainok Guide](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Guide) into a Forest.

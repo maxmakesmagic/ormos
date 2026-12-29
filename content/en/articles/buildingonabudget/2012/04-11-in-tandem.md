@@ -121,7 +121,7 @@ Tandem Lookout is one of the most interesting Ophidians I've ever seen. It's cle
 
 Traditionally, Ophidians are cast by more controlling decks that plan to fill their hand with removal and counterspells. These decks wouldn't want to waste valuable slots on additional creatures. Tandem Lookout wouldn't work in this type of strategy; it requires you to play a lot of creatures.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab190_x8glb0rzw1.jpg) 
+![](https://i.ormos.uk/7a/c7/7ac766720649250203877fad85bb67bc82ee547af65c5e20c6e346b5e58040af.jpg)
 
 Tandem Lookout | Art by [Kev Walker](https://web.archive.org/web/20120411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Kev+Walker%22])
 
@@ -209,7 +209,7 @@ Here's how the deck looks when I put it all together.
 
 This deck should play well against anything in the current Standard format. It isn't going to "crush" anything, but you should always feel like you have a fighting chance. The deck above is also extremely easy to acquire.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab190_sto.jpg) 
+![](https://i.ormos.uk/25/fb/25fbc2174e9c6e2ec28ffb031c105c859a4d1ddd9ff3750db8bcb9d3792206ad.jpg)
 
 Stormbound Geist | Art by [Dan Scott](https://web.archive.org/web/20120411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Dan+Scott%22])
 

@@ -104,7 +104,7 @@ There are a few things we must keep in mind as we leave the triple-*Theros* land
 
 Before the details, let's take a look at the new cards!
 
-![](http://media.wizards.com/images/magic/daily/li/2014/wfdxyomebm_li_wk02_5cards_newcards_en.jpg) 
+![](https://i.ormos.uk/c4/12/c4128fb0cc25dbc5c3e712910f33bd6f4dd1157310887bb3aa45ba264cdbfbea.jpg)
 
  *God-Favored General, Aerie Worshippers, Forlorn Pseudamma, Satyr Nyx-Smith, Pheres-Band Raiders* 
 
@@ -122,7 +122,7 @@ Second, it lets us take a natural course where we learn the basics about the car
 
 While these creatures with inspired are a cycle of cards from each color, they differ significantly from card to card. The first thing we'll note is the [Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test). Each of these scores differently on the test. We'll go into that individually in the next section, but for now let's focus on the part that is similar about each of these: the triggered ability, inspired. 
 
-![](http://media.wizards.com/images/magic/daily/li/2014/wfdxyomebm_li_wk02_cutaway1_inspired_en.jpg) 
+![](https://i.ormos.uk/99/23/9923ec5301b6f3beae492957f1ee277bb2feaccefb06e92bac92be6a584fc890.jpg)
 
   
 
@@ -245,7 +245,7 @@ More previews next week!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140424103615/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) 
+[![](https://i.ormos.uk/d9/de/d9dee39340c1dc658c44fc61577d474844a91b5dde7e5c35b47ae251695e364d.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/c7/28/c728dcc2b8b938d3c2486c7d9fdfe8b3ad02f9f69fd4e61ab041f724a5ed8bac.png)](https://web.archive.org/web/20140424103615/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
 
@@ -253,9 +253,9 @@ More previews next week!
 
   
 
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) 
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg) 
+![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

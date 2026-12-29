@@ -61,7 +61,7 @@ render_recovery:
 ---
 [Death's Shadow](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) decks have been around Modern for some time now. The deck existed in a cloud of obscurity, with drastically different lists occasionally putting up OK results at smaller events. At Pro Tour Oath of the Gatewatch, Team EUreka brought an exciting new take on the strategy that seemed like it had what it took to compete at the highest level. Unfortunately for Team EUreka, Eldrazi decks decided to show up and completely destroy the competition. Again, [Death's Shadow](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) Zoo faded into obscurity.
 
-![](http://media.wizards.com/2016/events/gpcha16/GPCharlotte_16Cohen.jpg)  
+![](https://i.ormos.uk/3c/a8/3ca8f66fdc245d4761bf35860ac4f6b08f65626bc6ef2e185209eb27ca94cbc0.jpg)\
 *Justin Cohen*
 
 Last weekend, at The Magic Online Championship, defending champ Magnus Lantto brought his take on the EUreka version of [Death's Shadow](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) to battle and it caught the eye of (12) Sam Black. Black was intrigued by the deck and became legitimately interested in it after he watched Lantto win nine matches in a row on Magic Online later that evening. Black returned to Wisconsin with this newfound knowledge and shared the information with his roommate Justin Cohen.

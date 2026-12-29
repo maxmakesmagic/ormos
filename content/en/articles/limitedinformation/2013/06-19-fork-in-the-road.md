@@ -137,7 +137,7 @@ I have covered the basics of what the Draft archetypes look like in this column 
 
 The average power level of a card in *Modern Masters* is high. Sealed is already a fairly bomb-dependent format, and I don't think that *Modern Masters* is the exception. If anything, it might be even more bomb-driven than any set we have seen in recent memory. One of the interesting things about *Modern Masters* is that the bombs often dip down into the uncommon slot. Take a look at a few of the powerful uncommons from *Modern Masters*: 
 
-![](http://media.wizards.com/images/magic/daily/li/li252_6cards.jpg) 
+![](https://i.ormos.uk/30/ac/30ac312e58b29079acabc705ca6e53e01ddad91a36e794c67abbea6bdda16b79.jpg)
 
   
 
@@ -147,13 +147,13 @@ The mythic rares are also impressive. With the full cycle of legendary [Kamigawa
 
 Cards like Elspeth, Knight-Errant; Vedalken Shackles; and the aforementioned Swords round out what is sure to be a focal point during the Sealed Deck portion of the tournament. 
 
-![](http://media.wizards.com/images/magic/daily/li/li252_4cards.jpg) 
+![](https://i.ormos.uk/82/ac/82ac8b4f86aa739795307a086061af0a766638a74bf5b0cd5faf65c3c16bee6a.jpg)
 
   
 
 There is another cycle at Uncommon that I would be remiss to not mention:
 
-![](http://media.wizards.com/images/magic/daily/li/li252_5cards.jpg) 
+![](https://i.ormos.uk/4a/b7/4ab7008cf1ffcaf1202235cb43a86db77bf859bcf5484dcf0666774eaa96490c.jpg)
 
   
 
@@ -227,9 +227,9 @@ I hope to see many of you at Grand Prix Las Vegas, either in person or on the co
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/a4/f1/a4f1b2b86150f4bf9ca0a6142651d8af005d45065cd7bb1c8052d7a68c504ef9.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130619000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130619000000/http://staging.wizards.com/magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig) 
+[![](https://i.ormos.uk/6e/dd/6edd38371e3216ac3023cc466ac9432e06761a412d3c8295d10e70e72c775982.jpg)](https://web.archive.org/web/20130619000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](https://i.ormos.uk/02/29/0229f009344fe596819e7b5a03ebcd7b7cc4454fd8059f60f1bf8eb6eb23a274.jpg)](https://web.archive.org/web/20130619000000/http://staging.wizards.com/magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig)
 
   
   
@@ -237,7 +237,7 @@ I hope to see many of you at Grand Prix Las Vegas, either in person or on the co
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

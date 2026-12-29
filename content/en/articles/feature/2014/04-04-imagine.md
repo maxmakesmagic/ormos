@@ -67,13 +67,13 @@ Imagination is one of those nebulous things that is hard to pin down in art. Oft
 
  
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1465_art.jpg)
+![](https://i.ormos.uk/a3/3d/a33d0d785b59e6a91915e4faf8fb499a5177b964af49301edd0c05d6683e24fc.jpg)
 
 [Archetype of Imagination](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archetype+of+Imagination) | Art by [Robbie Trevino](https://web.archive.org/web/20140404000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22robbie%20trevino%22%5D)
 
 Here's a look at one of his early sketches of Archetype:
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1465_sketch.jpg)
+![](https://i.ormos.uk/d5/07/d507ed1f99c8ad70e36780e58e1921afc6473725a5d852e99bde6fd94752f218.jpg)
 
 [Archetype of Imagination](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archetype+of+Imagination) (Sketch) | Art by [Robbie Trevino](https://web.archive.org/web/20140404000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22robbie%20trevino%22%5D)
 

@@ -172,7 +172,7 @@ And with an excellent excuse to use all five weapons in their own ways, I presen
 
 I love "Pauper" **Magic**—playing with all common cards. Maybe it's the creative restrictions of excluding rarer cards, or the general sense that attacking with creatures will be happening a lot, but working with the most frequently encountered cards is something I enjoy.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf133_flayer.jpg) 
+![](https://i.ormos.uk/0a/eb/0aeb3648692465c2d9e84fa86de9215b019de9d42fc0a699f87ec6ed6ee8d051.jpg)
 
   
 
@@ -237,7 +237,7 @@ Ultimately, Somber Hoverguard or Myr Enforcer drops in and starts to really poun
 
 One of my favorite creature types, among the many available, is Spider. Spiders, in **Magic** terms, often eat things with flying. Whether it's little guys like Grappler Spider or massive beaters like Goliath Spider, I love 'em. There aren't too many Commander decks where I don't have a Spider of some sort handy.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf133_deadly.jpg) 
+![](https://i.ormos.uk/7c/a8/7ca83dee88e80572b2486c257bf165fe77750139108ee9c5fc2fa776a688cd5d.jpg)
 
   
 
@@ -304,7 +304,7 @@ Strandwalker is little piece to the puzzle that makes everything fit: it turns s
 
 Kresh the Bloodbraided was one of [the first Commander decks](/en/articles/seriousfun/2009/11-10-journey-to-somewhere-3) I showed to you. What I liked about my deck the most was the kick I got out of just throwing my creatures away. Kresh would get bigger, libraries would get smaller, cards would be drawn, and so much more.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf133_kresh.jpg) 
+![](https://i.ormos.uk/43/19/431946fc27dc6927f4b602f0eb89bfff00785de2ee6cc02a95c4f0ec2f0ec88c.jpg)
 
   
 
@@ -367,7 +367,7 @@ Drawing cards, making additional Mortarpod fodder, or dealing even *more* damage
 
 Last year was the year of the Eldrazi, the otherworldly creatures once imprisoned on Zendikar. When they broke loose I shared with you [Godzilla](/en/articles/seriousfun/2010/04-27-go-go-eldrazi-2), a way to play with massive creatures and points for deck building.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf133_terastodon.jpg) 
+![](https://i.ormos.uk/0c/27/0c2792b7cc9146a8e07f8bcfb86a8adb20f124f08df75c28601f73a66f348473.jpg)
 
   
 
@@ -446,7 +446,7 @@ Even better, Genesis Wave will dump it onto the battlefield for us, effectively 
 
 Lhurgoyf was one of the early classic critters and is still loved today; getting as big as the piles of bodies lying all around can be quite the handy thing after all. While I have a few friends who have (or currently still are) tinkering with their own versions, here's a take on stomping with the graveyard in full swing.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf133_goyf.jpg) 
+![](https://i.ormos.uk/4c/4d/4c4de328bb1319ddafc6b114a907c062a2e513196d9404f7b6ea865da5f93063.jpg)
 
   
 

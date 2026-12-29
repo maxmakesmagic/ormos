@@ -90,13 +90,13 @@ render_recovery:
 ---
 If you have been following Jon Finkel's triumphant return to the Pro Tour scene (and if you haven't, shame on you; you are missing one of the all-time greats playing some amazing **Magic**) you have likely heard that he is donating a portion of all his winnings—a not-insubstantial amount of money after back-to-back Top 8s—to a charity called Gamers Helping Gamers. The charity, which he co-founded along with Chris Pikula, Bob Maher, Tim McKenna, and [a handful of other successful NY-area gamers](http://gamershelpinggamers.org/about.html), offers need-based scholarships to **Magic** players.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw203_tome.jpg)
+![](https://i.ormos.uk/8a/c0/8ac01234ceda9fe21c194a0844a53247e193e44adf25b5137e5b4f66fd3ce07e.jpg)
 
 [Jayemdae Tome](https://web.archive.org/web/20120713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jayemdae+Tome) | Art by [Donato Giancola](https://web.archive.org/web/20120713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Donato%20Giancola%22%5D)
 
 I am excited to announce the first two recipients of the scholarships in this column. I had a chance to talk to them as well as organization president Tim McKenna about what motivated the formation of [gamershelpinggamers.org](http://gamershelpinggamers.org/). McKenna described the profile of those who might get scholarships from their organization as players who reveal themselves to be intelligent through their game play, even if it might not be completely evident in their school transcripts.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw203_mckenna.jpg)
+![](https://i.ormos.uk/2a/1d/2a1d6cc57327945fd341720c911c467c8392f9b7c00ea3fc581a5a53c60771bf.jpg)
 
 "**Magic** players as a group weren't usually challenged in school—we may be projecting a little," laughed the organization's founder and president. "Often when we see grades or a resume, we may be looking at somebody who might not be doing as well because they weren't engaged in the material and may even be struggling in school somewhat. That certainly fits the profile of all of us."
 
@@ -108,7 +108,7 @@ McKenna has been playing **Magic** since 1993, when Beta packs were still availa
 
 He explained the motivation for creating the organization came from his interactions with younger **Magic** players who were obviously not able to take the right steps to pursue higher education.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw203_civilized.jpg)
+![](https://i.ormos.uk/43/99/4399c4878f7d4e500212cbd1ab24aae960aab27f2a8ce979876363afe57e26ae.jpg)
 
 [Civilized Scholar](https://web.archive.org/web/20120713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civilized+Scholar) | Art by [Michael C. Hayes](https://web.archive.org/web/20120713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael%20C.%20Hayes%22%5D)
 
@@ -126,7 +126,7 @@ The scholarships are working out to be around $5,000 a year for the recipients a
 
 Let's meet the first two recipients of the scholarships.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw203_fay.jpg)
+![](https://i.ormos.uk/6a/0a/6a0acc3272838b31e905455347dc4b4c67e531d334e3b22b295c03f5c52a641b.jpg)
 
 *Dylan Fay, Scholarship Recipient*
 
@@ -138,7 +138,7 @@ His first taste of a big **Magic** event came at the **Magic** Weekends in Atlan
 
 "My favorite part of **Magic** is seeing people, and most of my best friends I have were made through **Magic**. The people I don't live near anymore in Orlando and Tampa—I only get to see them at big events. That means a lot when I get to travel and see them."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw203_jace.jpg)
+![](https://i.ormos.uk/41/94/419472828ca2b8d3aaceb037a0ab723352727c87426d0922e1692c1590cb21f3.jpg)
 
 [Jace, the Mind Sculptor](https://web.archive.org/web/20120713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) | Art by [Jason Chan](https://web.archive.org/web/20120713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason%20Chan%22%5D)
 
@@ -160,7 +160,7 @@ The scholarship could not have come at a better time for Fay than right when it 
 
 "Florida is having a little bit of a rough time educationally," Fay explained. "They have been cutting aid dramatically and raising costs substantially. UF has had a 15% tuition hike each year that I have been here. Aid keeps getting cut back each year as well. I remember one of my friends who plays **Magic** got a National Merit Scholarship to go to UF, a couple of years before I went, and his was $5,000 a semester and mine is $500. That is just one example of how things are cut back."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw203_johnson.jpg)
+![](https://i.ormos.uk/d7/8b/d78b87b48cf43c70a75cf812c90f5515c543d60602725a64bd3bd937a28c229e.jpg)
 
 *Douglas Johnson and [Glissa](https://web.archive.org/web/20120713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa%2C+the+Traitor)*
 

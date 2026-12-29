@@ -67,7 +67,7 @@ But Wildes isn't playing an ordinary deck. He's playing something rarely seen in
 
 Four-Color Aggro. And when a player like Jon Stern with six Grand Prix Top 8 appearances to his name can't guess what you're doing in the Day 2 Feature Match area, you must be doing something right.
 
-![](http://media.wizards.com/2016/events/gppro16/GP_PVD16_Wilde_1a.jpg)
+![](https://i.ormos.uk/dd/ea/ddeabbcf25cae5721517b23016f13ad58a2865ef99d6790e2965c4a2c0730c5c.jpg)
 
 "I looked at the lists from the Pro Tour last week, and I knew I wanted to find something with energy and [Longtusk Cub](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) because I liked the mechanic," Wildes explained. "I saw that Yuuya Watanabe had played Tamiyo in his [Aetherworks Marvel](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) deck, and while I was playing it online I realized that Tamiyo just wasn't very good without more creatures around. So I took out the Marvels and started adding creatures and ended up where I am.
 
@@ -145,7 +145,7 @@ Four-Color Aggro. And when a player like Jon Stern with six Grand Prix Top 8 app
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gppro16/GP_pvd16_Wilde_2a.jpg)
+![](https://i.ormos.uk/95/9c/959cf70a3deae778313c5e9ee9cc2d6c4737b5451d09fb576d62c7a2d754a33d.jpg)
 
 No one can argue about the power of the cards in Wildes' deck. Most of the cards he's playing have been powerhouses in the respective Standard decks over the past six months. But never have they all been played in the same deck. And never have [Whirler Virtuoso](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) and [Woodland Wanderer](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Wanderer) centerpieced a top Standard deck.
 
@@ -157,4 +157,4 @@ Once the mana flows freely, Wildes' deck applies pressure very quickly. The Braw
 
 "People just don't understand the cards in the deck," Wildes said. "The surprise factor has been very good, and people have definitely walked right into [Spell Queller](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller). But even when people know what's going on it's been very hard to stop, and I believe the deck will still be good after this weekend."
 
-![](http://media.wizards.com/2016/events/gppro16/GP_PVD16_Wilde_3a.jpg)
+![](https://i.ormos.uk/c6/31/c63133f5f319ef816cb383ffdd0f762cb3af94bda99c3141c79f89605736ccab.jpg)

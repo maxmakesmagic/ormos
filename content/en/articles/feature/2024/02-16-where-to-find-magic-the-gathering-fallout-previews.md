@@ -65,7 +65,7 @@ You don't have to eat bloatfly meat to access our schedule for [*Magic: The Gath
 
 On February 20, 2024, beginning at 9 a.m. PT (12 p.m. ET), debut for *Magic: The Gathering® – Fallout®* kicks off on the [official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) and [twitch.tv/Magic](https://www.twitch.tv/magic), where you'll get a rad look at the mechanics, artwork, and designs from this new set.
 
-![Magic: The Gathering® – Fallout® Power Armor Art](https://media.wizards.com/2023/images/daily/en_ahIIzrTM37kZ.jpg)
+![Magic: The Gathering® – Fallout® Power Armor Art](https://i.ormos.uk/1a/04/1a04844f11b62364aa54359c17ac455b94c1f589af34afbf75a3a88eccdc5b73.jpg)
 
 This page includes dates and outlets for card previews from the set, acting as a day-to-day guide to preview season. It will help you find the previews you're looking for and avoid engaging with previews if you choose.
 
@@ -77,7 +77,7 @@ For the most up-to-date list of preview outlets, bookmark this page and check ba
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240216000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/J9HZDuT4X) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240216000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/J9HZDuT4X)
 
 * * *
 

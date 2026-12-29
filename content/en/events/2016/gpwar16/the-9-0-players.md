@@ -58,7 +58,7 @@ render_recovery: []
 
 "Raphaël Levy! I've been using his Pro Player card for tokens all day," said Dezani.
 
-![](http://media.wizards.com/2016/events/gpwar16/Jeremy_Dezani.jpg)
+![](https://i.ormos.uk/90/c8/90c8a4a1055acf6f03bb4dd8869442caaf40b0dea23ebc18bad809f84e07a8ea.jpg)
 
 Sam Rolph might not be a known face on the Pro Tour nor the Grand Prix scene, but the 19-year old Englishman is sharing an apartment with some other of Britain's best *Magic* players. His deck this weekend, Green-Black delirium took him to a 9-0 start after an exciting match in the last round against Wojciech Grabowski.
 
@@ -66,15 +66,15 @@ Sam Rolph might not be a known face on the Pro Tour nor the Grand Prix scene, bu
 
 He was also extra happy to be 9-0 after posting an 8-0-1 record at Grand Prix London a few weeks ago, nearly missing the prestigious pristine Day One record.
 
-![](http://media.wizards.com/2016/events/gpwar16/Sam_Rolph.jpg)
+![](https://i.ormos.uk/f2/2c/f22cf8bd78137a7e81b989435c41e700246900936d07dee7c6dfc1055c2a14d1.jpg)
 
 Bart van Etten took a Mardu Vehicles deck to the sweet 9-0 record, his second in his career. He also has a Grand Prix Top 8 from Brussels 2015 to his name, and is hoping for a repeat this weekend. The secret to his success?  
  "[Skysovereign, Consul Flagship](https://web.archive.org/web/20161029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skysovereign%2C+Consul+Flagship), it's insane. It's really good against White-Blue and it crushes the mirror match," he said, before congratulating countryman Thomas Hendriks on also going undefeated, although with a not as sweet 6-0-3 record.
 
-![](http://media.wizards.com/2016/events/gpwar16/Bart_van_Etten.jpg)
+![](https://i.ormos.uk/eb/2d/eb2d9f0708766dbf1974d20556b43bb70b367c869b1601bdc6db0fe257f35c00.jpg)
 
 The last of the undefeated is all smiles Ukrainian Oleksii Riabokon, who took an aggressive approach of Green-Black delirium to the tournament. With both [Servant of the Conduit](https://web.archive.org/web/20161029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) and [Verdurous Gearhulk](https://web.archive.org/web/20161029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk), the 28-year old could quickly dispatch his opponents.
 
 "Gearhulk is the best card in the deck, it's just too strong. [Servant of the Conduit](https://web.archive.org/web/20161029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) is not that great in the late game, but it enables turn four [Verdurous Gearhulk](https://web.archive.org/web/20161029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk)," he explained his way to victory.
 
-![](http://media.wizards.com/2016/events/gpwar16/Oleksii_Riabokon.jpg)
+![](https://i.ormos.uk/56/bf/56bfbfda468722e788f68545d7dd19d413f20c7cc9c5dd4c4bb4156ac2a41514.jpg)

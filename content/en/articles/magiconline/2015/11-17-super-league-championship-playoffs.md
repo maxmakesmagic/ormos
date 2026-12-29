@@ -65,11 +65,11 @@ It all comes down to this—tonight we crown a winner of the Super League Champi
 
 The Group Stage finale was full of drama, including a pair of three-way ties for playoff spots. Once all the dust settled in was a pair of Hall of Fame members on the right side of those tiebreakers: Paul Rietzl was in thanks to a 2-0 win, and Eric Froehlich won his third and fourth games in a row while facing elimination to grab the last playoff spot.
 
-![](http://media.wizards.com/2015/mtgo/SLC_FinalStandings_WTiebreaks.jpg)
+![](https://i.ormos.uk/1c/7c/1c7c2f1aa0494540aa50de00bc4184dc844dbff462e0a02842b2f46398fe1ca9.jpg)
 
 No tiebreakers were required to sort out which two group winners would receive first round byes in the playoffs. Lee Shi Tian didn’t even drop a game on his way to 3-0 and Standard Super League champion Gaby Spartz won her 8th consecutive Super League match to once again 3-0 her group and take a spot in the semifinals.
 
-![](http://media.wizards.com/2015/mtgo/PlayoffBracket_ForSocMed2.jpg)
+![](https://i.ormos.uk/48/89/488980d7063ef209fb0b29aeeb77544fdb2f261359788863e4e36916bded99a8.jpg)
 
 Check out the first round Feature Match that will determine Gaby’s opponent! Paul and Eric are both among the Top 4 ranked players in the world right now, and are both in the Pro Tour Hall of Fame as well. Don’t be late tonight because this one should make for quite a showdown.
 

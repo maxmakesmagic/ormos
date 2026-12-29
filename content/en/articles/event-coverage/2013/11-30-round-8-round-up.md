@@ -52,7 +52,7 @@ On the other table featured longtime competitor Gerard Fabiano up against Grand 
 
 The first game was as uneventful as it could be, with Epstein failing to draw a third land while Black beat him down with an early [Nessian Asp](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r8_black.jpg)
+![](https://i.ormos.uk/78/03/7803371c156fec8b99dc7129d78c79d939b57a30053d44255b25ec964c31abb8.jpg)
 
 *No. 7 Ranked Player Samuel Black* 
 
@@ -60,7 +60,7 @@ In the second game, Black went to six, but had a saucy curve that involved secon
 
 Nonetheless, the [Vaporkin](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) was continuing its assault, and Black followed with [Nessian Asp](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp). "I was afraid of that," Black said when a second [Time to Feed](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed) cleared away the Asp, making Epstein's [Staunch-Hearted Warrior](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staunch-Hearted+Warrior) a 6/6 before it swung in. [Artisan's Sorrow](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan%27s+Sorrow) stopped Black from drawing further cards on the next turn when it disposed of the [Bident of Thassa](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r8_epstein.jpg)
+![](https://i.ormos.uk/fa/07/fa0785c4d70315e69d8311f18c0d507cefb29aab6e49ef58266a592b7a4a4e32.jpg)
 
 *Jonathan Johnson-Epstein* 
 
@@ -74,7 +74,7 @@ Manfield followed up Fabiano's first play, [Artisan of Forms](https://web.archiv
 
 When Fabiano sent both his [Artisan of Forms](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Forms) and Skullcleaver in, Manfield blocked with [Nimbus Naiad](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad). This prompted [Titan's Strength](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength), and the Artisan became a copy of the Naiad before smashing the flying creature out of the sky. It attacked in again on the next turn and was joined by [Arena Athlete](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena+Athlete), which stared down Manfield's Hunter with the Skullcleaver. The two creatures both blocked the 3/3 [Reverent Hunter](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverent+Hunter) when Manfield sent it in, prompting Fabiano to use [Triton Tactics](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r8_manfield.jpg)
+![](https://i.ormos.uk/52/4c/524c4104de21d9063c94c9fd8b9fcd0f518f2a5fc7152be92c4a887c97dc6976.jpg)
 
 *Seth Manfield* 
 
@@ -84,7 +84,7 @@ Manfield quickly untapped and cast [Prognostic Sphinx](https://web.archive.org/w
 
 In the second game, Manfield had the first creature of the game with a [Nessian Courser](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser). Fabiano cast [Spearpoint Oread](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread), while Manfield added [Karametra's Acolyte](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%27s+Acolyte) to his board. Fabiano went for [Ordeal of Purphoros](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Purphoros) on the first striking creature, and used [Magma Jet](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) to finish off the Acolyte when it blocked, but [Artisan's Sorrow](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan%27s+Sorrow) quickly disposed of the creature, leaving Fabiano with his back against the wall. A bestowed [Nimbus Naiad](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) on [Nessian Courser](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser) also gave Manfield a way to race above the [Sealock Monster](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealock+Monster).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r8_fabiano.jpg)
+![](https://i.ormos.uk/78/8f/788f97baf1d4d1e90b7fba50fe6d33fd0632cccdabe943e41bc4481b462558e1.jpg)
 
 *Gerard Fabiano* 
 

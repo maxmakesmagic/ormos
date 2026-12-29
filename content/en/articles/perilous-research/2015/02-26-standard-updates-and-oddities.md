@@ -69,7 +69,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG's exclusive *Magic Online* column. For the last few weeks, we've explored the new Standard format. One might expect Standard to have settled into an established metagame after multiple Grand Prix events and countless *Magic Online* results. However, it seems the pantheon of expected archetypes just continues to grow as the results pile up. Most major archetypes have undergone some structural improvements over the last week as new decks continue to push their way onto the stage. Today, we'll be discussing the new face of established archetypes and exploring some of the weirder decks that have gone undefeated in recent daily events.
 
-![](http://media.wizards.com/2015/images/daily/cardart_StormbreathDragon.jpg)
+![](https://i.ormos.uk/69/e2/69e24a3eee818a5d8982b52e3509e4f52f6415730f5751f1f04f29e453e91f07.jpg)
 
 [Stormbreath Dragon](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) | Art by [Slawomir Maniak](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=+%5B%22Slawomir%20Maniak%22%5D)
 

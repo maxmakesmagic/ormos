@@ -62,19 +62,19 @@ render_recovery: []
 ---
 *Bloomburrow* introduces a new plane to *Magic* players on August 2, featuring the animalfolk of Valley and the dangers they face from the powerful and elemental Calamity Beasts that stalk the land. Four new Commander decks arrive on August 2!
 
-![Animated Army (Red-Green)](https://media.wizards.com/2024/images/daily/en_1evbxdebdnag_01.png)
+![Animated Army (Red-Green)](https://i.ormos.uk/e4/8c/e48c792d113d0d57727d1524eb870f06ba565d36c3194679898c7bcb71cc2aeb.png)
 
 Animated Army (Red-Green)
 
-![Family Matters (Blue-Red-White)](https://media.wizards.com/2024/images/daily/en_1evbxdebdnag_02.png)
+![Family Matters (Blue-Red-White)](https://i.ormos.uk/36/56/36567ace0c1af6181579d95b15d4e048ddb2a1db2e182d044fb7f702600a5b18.png)
 
 Family Matters (Blue-Red-White)
 
-![Peace Offering (Green-White-Blue)](https://media.wizards.com/2024/images/daily/en_1evbxdebdnag_03.png)
+![Peace Offering (Green-White-Blue)](https://i.ormos.uk/2e/7a/2e7a2d04698e70c2762841325d18399683a22379bcf10e2e4b6174d724ee021d.png)
 
 Peace Offering (Green-White-Blue)
 
-![Squirreled Away (Black-Green)](https://media.wizards.com/2024/images/daily/en_1evbxdebdnag_04.png)
+![Squirreled Away (Black-Green)](https://i.ormos.uk/57/e3/57e38104f2e60c9307c783219085c51758cf46a4d6e72f3b428d09a240dfddba.png)
 
 Squirreled Away (Black-Green)
 
@@ -96,6 +96,6 @@ The four *Bloomburrow* Commander decks each include the following:
 
 *Bloomburrow* Commander decks are available now for preorder from your [local game store](https://web.archive.org/web/20240628000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/4grc4IiEu), and elsewhere *Magic* products are sold!
 
-[![](https://media.wizards.com/2024/images/daily/button_new_en_yourlocalgamestore_2.webp)](https://web.archive.org/web/20240628000000/https://locator.wizards.com/) [![](https://media.wizards.com/2024/images/daily/button_new_amazon_2.webp)](https://gtly.to/4grc4IiEu) 
+[![](https://i.ormos.uk/54/92/54929ebf782be07b9b827c44c64b7fb4525fc09791370242435e7aee725574b8.webp)](https://web.archive.org/web/20240628000000/https://locator.wizards.com/) [![](https://i.ormos.uk/14/eb/14ebf6bef50b0bad2fbc84de14f9f43a9a0a5e7e6ce4c67f5542cecdbc9b5bcf.webp)](https://gtly.to/4grc4IiEu)
 
 Be sure to bookmark this page and check back for the full *Bloomburrow* Commander decklists after they have been previewed. Until then, visit the [*Bloomburrow* Card Image Gallery](https://web.archive.org/web/20240628000000/https://magic.wizards.com/en/products/bloomburrow/card-image-gallery) to see the cards previewed so far!

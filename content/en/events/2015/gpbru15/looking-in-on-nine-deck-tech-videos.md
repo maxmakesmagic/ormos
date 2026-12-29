@@ -61,7 +61,7 @@ render_recovery:
 ---
 On Saturday morning, several well-known players were kind enough to lay out their Standard decks for the video coverage team and talk about their choices on camera. You may have seen these pre-recorded deck tech pieces if you tuned in to the live stream on [twitch.tv/magic](http://www.twitch.tv/magic) over the weekend. Below, you can find their deck lists along with some quick words on unique card choices. The players are sorted alphabetically by their last name, still you shouldn't miss out on Pieter Vieren's crazy deck at the very end. 
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_video_dezani.jpg)  
+![](https://i.ormos.uk/78/8b/788ba1d88f2566f3cdaaa1db1f3e4f53f5f6a8b0adf093d9c2d2b12542ad82c0.jpg)\
 *Jérémy Dezani* 
 
 2014 Player of the Year Jérémy Dezani chose Eldrazi Ramp for this event. "I like to play a deck that can come back from behind and that has a decent matchup against Jeskai," he explained.
@@ -136,7 +136,7 @@ The distinguishing feature of his list was the inclusion of black sweepers: two 
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_video_hatto.jpg)  
+![](https://i.ormos.uk/7d/54/7d54d602c240bd95fa47a852661951d8fc3db43f70b91839124b29acce1708c0.jpg)\
 *Steve Hatto* 
 
 Steve Hatto, who finished second at Grand Prix Copenhagen earlier this year, opted for Green/White Megamorph with two [Archangel of Tithes](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Tithes) and one [Secure the Wastes](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) in the main deck, along with [Knight of the White Orchid](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid) to ramp into them and additional copies of those cards in the sideboard.
@@ -217,7 +217,7 @@ So it was reminiscent of the list that Autumn Burchett piloted to a 9-1 record i
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_video_larsson.jpg)  
+![](https://i.ormos.uk/99/0a/990ab86c92007a4a192465d597525ef7fc52b2fd6851b5374d210aa29969af22.jpg)\
 *Joel Larsson* 
 
 Pro Tour *Magic Origins* champion Joel Larsson opted for Esper Control in the spirit of Reid Duke and Patrick Chapin. However, Larsson's version had a few interesting card choices in [Fathom Feeder](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Feeder) and [Surge of Righteousness](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surge+of+Righteousness). 
@@ -305,7 +305,7 @@ Why [Surge of Righteousness](https://web.archive.org/web/20151115000000/http://g
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_video_levy.jpg)  
+![](https://i.ormos.uk/54/6e/546ecf07e3546d470be7e983d57e48363b62673e7424041b5a4f1377ba6635ab.jpg)\
 *Raphaël Lévy* 
 
 Hall of Famer Raphaël Lévy chose Abzan, but with [Skyrider Elf](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyrider+Elf) instead of [Hangarback Walker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker). "I don't like paying two mana for a 1/1 in an aggro deck. A 2/2 flier is a better threat on turn two, and it has the upside of filling every part of the curve. When you get to turn four, you get a 4/4 flier which can block [Mantis Rider](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) or effectively attack [Gideon, Ally of Zendikar](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar)."
@@ -381,7 +381,7 @@ Another interesting choice was [Woodland Wanderer](https://web.archive.org/web/2
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_video_mengucci.jpg)  
+![](https://i.ormos.uk/4f/92/4f925290fa227a65f310b1518d06513c9e61af9be03a12abb7deb73e0854ac38.jpg)\
 *Andrea Mengucci* 
 
 Pro Tour *Journey into Nyx* Top 8 competitor Andrea Mengucci won his World Magic Cup Qualifier several months ago with Abzan, and he stuck with the same colors after the rotation. His list featured a few small tweaks compared to Kazuyuki Takimura's Pro Tour winning staple list. First of all, Mengucci had a second [Murderous Cut](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) over the fourth [Dromoka's Command](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command). "Command is a bit worse than before because there is no more [Stoke the Flames](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) or [Courser of Kruphix](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) in Standard right now." 
@@ -459,7 +459,7 @@ A more important change was that he included two [Heir of the Wilds](https://web
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_video_muller.jpg)  
+![](https://i.ormos.uk/83/ed/83eda73267a9df6c2875780a7968401626a6570de344d7597d04b84f0dd9b4a3.jpg)\
 *Martin Müller* 
 
 No. 22 Martin Müller registered Four-Color [Rally the Ancestors](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors), a deck that was originally designed by Matt Nass for the Pro Tour. "I played the deck a lot and I think it's great against Jeskai, Esper, and G/W Megamorph," Müller said.
@@ -512,7 +512,7 @@ The main innovation in Müller's list was [Abzan Ascendancy](https://web.archive
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_video_neirynck.jpg)  
+![](https://i.ormos.uk/9b/30/9b3012065f5b8d3ff80694c6e6f76241fb9f261fa7e663dc0bd0e6cd8b547875.jpg)\
 *Branco Neirynck* 
 
 Branco Neirynck, who made Top 8 at three different Grand Prix events in the last six months, registered Esper Tokens. "It's not great against Eldrazi Ramp, but I like the matchup against Jeskai, and it has game against every other deck. Sideboarding correctly is important with this deck; for instance, I always board out [Knight of the White Orchid](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid) on the play but keep it on the draw."
@@ -600,7 +600,7 @@ Neirynck's list featured [Stasis Snare](https://web.archive.org/web/201511150000
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_video_polak-rottmann.jpg)  
+![](https://i.ormos.uk/a6/54/a654d88b11ac3cfde013c216344bef0584c8dca01c9fde05b80134938498b28a.jpg)\
 *Oliver Polak-Rottmann* 
 
 Oliver Polak-Rottmann, who made Top 8 at Grand Prix Quebec City just a few weeks ago, sleeved up Dark Jeskai once again. "The deck has a lot of card advantage, lots of card selection, and mana-efficient spells. It can easily out-value opponents, and I really like that."
@@ -682,7 +682,7 @@ The deck featured a few tweaks compared to the one that he had played in Quebec 
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_video_vieren.jpg)  
+![](https://i.ormos.uk/4b/a7/4ba7f7f0bcf4716e1bf8f0ae7705251bf3e941f6babb8dd45994e09fa8d07e9a.jpg)\
 *Peter Vieren* 
 
 Going into the weekend, Peter Vieren was already up to 18 pro points this season after a fourteenth-place finish at the Pro Tour. He has a tendency to brew up unusual Constructed decks. And his half-ramp, half-control deck doesn't disappoint. "Originally it was a dedicated [Demonic Pact](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact)/[The Great Aurora](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora) deck, but I eventually cut those cards down to two copies and added four [Dark Petition](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Petition)s. This way, I can play a control game with removal and card advantage, but I still have the option to go over the top with [The Great Aurora](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora) when the situation calls for it."

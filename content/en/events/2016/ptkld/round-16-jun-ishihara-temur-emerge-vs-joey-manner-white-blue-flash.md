@@ -65,7 +65,7 @@ And if even the grizzled veterans are nervous, you can bet that Jun Ishihara and
 
 And yet the winner here would do just that.
 
-![](http://media.wizards.com/2016/events/ptkld/r16_ishihara_manner.jpg)  
+![](https://i.ormos.uk/f3/bf/f3bf8cd748803d033ed612c52b90f75364d1fa96a21face9eea0c26a9769c40a.jpg)\
 *Jun Ishihara and Joey Manner fought back nerves as they played for a shot at their first Pro Tour Top 8.* 
 
 # The Decks
@@ -82,7 +82,7 @@ Ishihara wanted to lean on the [Kozilek's Return](https://web.archive.org/web/20
 
 With his back against the wall to Manner's army, Ishihara started putting up the best defense possible: spiders. A pair of [Ishkanah, Grafwidow](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow) arrived to provide him with some blocks that let him trade with two Copters, but Manner responded in kind with two [Gideon, Ally of Zendikar](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) emblems to grow his team. As a third Copter arrived for Manner and helped the American knock Ishihara down to 3 life, [Traverse the Ulvenwald](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) for [Elder Deep-Fiend](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) bought one more turn for the Japanese player.
 
-![](http://media.wizards.com/2016/events/ptkld/r16_ishihara.jpg)  
+![](https://i.ormos.uk/79/f2/79f207e623b0ecc0ab8b1f7c25221b652d54971b87c08deb3337c388e1908167.jpg)\
  Back against the wall, Ishihara fought back to buy any time he could get. 
 
 That turn yielded a third Ishkanah, as he also went back up to 7 life with a pair of [Filigree Familiar](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filigree+Familiar)s. It was enough to stabilize, but [Stasis Snare](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare) from Manner took down the big legendary. Ishihara fell to 2 life from the next attack, and when the top card of his deck didn't yield and answer, he picked up his cards to move to the next one.
@@ -93,7 +93,7 @@ The second game looked nearly exactly like the first, as Manner had [Thraben Ins
 
 He may have been down, but Ishihara was now finally up to six land and ready to interact. [Elder Deep-Fiend](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) bought him a turn of no attacks, but it did mean that Manner got to pass with [Negate](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Spell Queller](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller), and [Archangel Avacyn](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) up.
 
-![](http://media.wizards.com/2016/events/ptkld/r16_manner.jpg)  
+![](https://i.ormos.uk/92/4f/924fe3b7ddd32d2466618dc6e4e8aecd6432cb8e9e9aca575f4b401070224e11.jpg)\
 *With all sorts of flash creatures and instants at his disposal, Manner felt no pressure to make a move until his opponent did.* 
 
 Ishihara's plan for getting back into the game was clear. He planned to curve [Pilgrim's Eye](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye) into [Tireless Tracker](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) and a land drop to have two mana ready to sacrifice the clue and grow the Tracker. What he didn't count on was that [Pilgrim's Eye](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye) meeting a [Spell Queller](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller). This meant that the only land he had to go with the [Tireless Tracker](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) was an [Evolving Wilds](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), a development that turned out to be crucial, as the Tracker was forced to trade with a [Reflector Mage](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) on the ensuing attack while he fell to 3 life.

@@ -86,7 +86,7 @@ I like to start my design articles by first introducing the people that did the 
 
 **Shawn Main (lead)**
 
-![](http://media.wizards.com/2015/images/daily/MM2150622_D3ngTm_SMain.png)
+![](https://i.ormos.uk/3a/ad/3aad57245eef18c2c09e05880f82e034ff31fd08d9a86acc7f34fc04458ccf9a.png)
 
 There comes a time, metaphorically, when you have to toss the designer in a pool and hope that the swimming lessons have done their job. *Magic Origins* was Shawn's first time leading a large set. He had led *Conspiracy* but it was neither as big as *Magic Origins* nor as central to the game, being a Standard-legal set. To make matters much more complicated, the identity of the set was in constant flux and went through a major metamorphosis in the middle of design. (More on this below.) Through it all, Shawn proved that he had paid attention during all his swimming lessons and turned in an amazing design.
 
@@ -98,7 +98,7 @@ Flash forward to *Magic Origins* design. R&D had started a new process called ad
 
 **Mark Gottlieb**
 
-![](http://media.wizards.com/2015/images/daily/MM2150622_D3ngTm_MGottlieb.png)
+![](https://i.ormos.uk/34/1e/341ec52f29ae74d1c25d95c4e776ba839f8a224fac3f3d18d31ee3cd35f83380.png)
 
 My relationship with Mark is a strange one. We went from archnemeses (when he was the rules manager and I was head designer—the rules manager is trying to do things the way they've always been done, and the head designer is trying to stretch into new territory) to co-conspirators when he became the manager for the design team. Mark both creates and solves puzzles in his spare time, which makes him very good at design as—at its core—it's a lot of puzzle solving. I'm glad Shawn had Mark on his team because if ever there was a set that needed puzzle-solving skills, this was it. (Once again, more on this in a moment.)
 
@@ -106,7 +106,7 @@ My relationship with Mark is a strange one. We went from archnemeses (when he wa
 
 **Ari Levitch**
 
-![](http://media.wizards.com/2015/images/daily/MM2150622_D3ngTm_ALevitch.png)
+![](https://i.ormos.uk/29/38/293815b8458f54a200349cf7d8f7bc32cd36e5440f77e2ba0d1a1abf9a511d2c.png)
 
 Ari was the creative team representative on the set. Normally, that's important. On this set it was vital, because this set was all about the creative. Shawn and his team had to figure out how to take a set that was about five different stories and make it into one cohesive whole. A big part of accomplishing the task was working very closely with Ari, because the execution of the creative wasn't additive but formative. It was a big task, but one Ari stepped up and performed wonderfully. As you get the chance to start looking through the set, don't just read the rules text. The art, the names, the flavor text are just as important to being able to appreciate what the set is about.
 
@@ -114,7 +114,7 @@ Ari was the creative team representative on the set. Normally, that's important.
 
 **Nik Davidson**
 
-![](http://media.wizards.com/2015/images/daily/MM2150622_D3ngTm_NDavidson.png)
+![](https://i.ormos.uk/96/50/96500a46ed54e00ed9e7159acc35a812d267d47fe7b28b5ccc8d6811c28c76f4.png)
 
 Nik is the equivalent of Erik Lauer and myself, but for the digital team in R&D. There are a lot of questions about how different digital offerings have to work and its Nik's job to have the big picture view. He was on this team because *Magic Origins* was integrally tied to *Magic Duels* (the new version of the product formerly known as *Duels of the Planeswalkers*). *Magic Duels* is an important part of the new evolution of *Magic*, and so it was vital that Nik be in the thick of things to make sure that everything was lining up between the two products. As with the rest of the team, Nik did an amazing job. (And by the way, if you haven't checked out *Magic Duels*, [click here](https://web.archive.org/web/20150622000000/http://magic.wizards.com/en/game-info/products/duels-of-the-planeswalkers) and learn all about it.)
 
@@ -122,7 +122,7 @@ Nik is the equivalent of Erik Lauer and myself, but for the digital team in R&D.
 
 **Ian Duke**
 
-![](http://media.wizards.com/2015/images/daily/MM2150622_D3ngTm_IDuke.png)
+![](https://i.ormos.uk/bc/31/bc31e301c772b2e234617bccd867b8f67bbd73f69c0c3bc6017839057c34cba3.png)
 
 Ian was both the development representative on the design team as well as the overlap between the design and development teams. (We always have an overlap to make sure that there's someone on the development team able to speak up for the design vision.) Many of you might know Ian from his commentary on the Pro Tours. Ian is a pleasure to work with and does an amazing job of always asking the right questions. He has a wonderful insight and is able to aim the spotlight of discussion on the topics that most need it. I always enjoy having him on design teams and I know Shawn feels the same way.
 
@@ -136,7 +136,7 @@ When design for *Magic Origins* started, it was slated to be *Magic 2016*—just
 
 For half of their design, Shawn and company were making the villain-themed core set. There were a few wrinkles. The Planeswalkers want to be color balanced and the villains tend to push toward certain colors and away from others. They toyed with the idea of having a cycle of two-colored Planeswalkers but realized that there wasn't a white-blue one, which they needed to finish their cycle. Venser, the only one we'd printed, had died and he wasn't even a villain. *Khans of Tarkir* block was talking about creating a white-blue Planeswalker (who would eventually become Narset). Perhaps that character could be a villain and then they could use her in the set. Other issues included how a mechanic felt villainous and what reprints best played into the theme.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_7xebjafca3.png)
+![](https://i.ormos.uk/80/f5/80f5a3f4cf8e72f4ac0f531b4c77af3ae7d38305efc779217e649f9ab6242cb4.png)
 
 [Narset Transcendent](https://web.archive.org/web/20150622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset+Transcendent) | Art by [Mageli Villeneuve](https://web.archive.org/web/20150622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -162,7 +162,7 @@ Shawn presented the idea of ten worlds—the five home planes and the five plane
 
 Equally pressing was the challenge of figuring out how to represent the spark. You see, Planeswalkers aren't born with the ability to planeswalk. They are born with the potential to planeswalk. At some point during their life, during a time of great stress, their spark ignites, which is an involuntary planeswalk. This jumpstarts their ability to walk between worlds. Remember that up until that point, odds are they have no knowledge of the Multiverse. As far as they know, their world is the only world, so planeswalking for the first time is a scary and mind-blowing event.
 
-![](http://media.wizards.com/2015/images/daily/MM215622_k3y_aw9gh90w.png)
+![](https://i.ormos.uk/d0/30/d030539d64d0308f4ee85dac139b53a6721a3a2a3a4f4bfd64472269fb21e612.png)
 
 Art by [Chase Stone](https://web.archive.org/web/20150622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 

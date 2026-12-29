@@ -56,14 +56,14 @@ The two formats that all 24 of our competitors will be competing in today have r
 
 When Modern was introduced in 2011, it was embraced with open arms. That led to the introduction of the inaugural Modern Pro Tour in Philadelphia, a tournament which Samuele Estratti won.
 
-**![](http://media.wizards.com/2015/events/2015wc/estratti_pt.jpg)**  
+**![](https://i.ormos.uk/04/3a/043a7393a2e68106314eee5d374517d27b72a3b6451df4ed85bc1e1af93edd73.jpg)**\
 *Samuele Estratti, Pro Tour Philadelphia 2011 Champion*
 
 Lee Shi Tian wasn't qualified for that one, but he did make the Top 8 of the next three, solidifying him as the best Modern player in the entire world in terms of Pro Tour results. Considering that only four Modern Pro Tours have taken place to date, this puts Lee at an astounding 75% Top 8 rate at Modern Pro Tours, or a 100% Top 8 rate in Modern Pro Tours he has played in, depending on how you want to look at it.
 
 To crown him the Modern Master was hardly an understatement.
 
-**![](http://media.wizards.com/2015/events/2015wc/lee_worlds.jpg)**  
+**![](https://i.ormos.uk/3d/8e/3d8eb3975f6355e88354ce72cd9540da68af97a22c2d6faae496e4bcd784cd4b.jpg)**\
 *Lee Shi Tian, the Modern Master*
 
 "I'm generally better at high-powered Constructed formats," he said. "I'm a combo player at heart and this is why my win rate for Standard is terrible! There are more combo decks in Modern than in Standard. If not for Jeskai Ascendency, I don't think I will even have a fourth Pro Tour Top 8," Lee humbly professes.

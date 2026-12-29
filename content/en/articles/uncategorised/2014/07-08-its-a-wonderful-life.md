@@ -64,7 +64,7 @@ What are we going to look at today? Well, it's time to take a peek at an archety
 
 Some ideas of what this deck with a few missing pieces may pop into your head. Slivers? Goblins? Planeswalker control?
 
-![](http://media.wizards.com/2014/images/cardart/cardart_ajanispridemate.jpg)
+![](https://i.ormos.uk/f8/98/f898501f170d02a677fb7ba3cfcc6861c4475f80dd5e202396d27570f2600d1a.jpg)
 
 [Ajani's Pridemate](https://web.archive.org/web/20140708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%27s+Pridemate) | Art by [Svetlin Velinov](https://web.archive.org/web/20140708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Svetlin%20Velinov%22])
 

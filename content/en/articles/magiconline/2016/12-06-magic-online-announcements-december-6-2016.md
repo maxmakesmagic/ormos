@@ -151,7 +151,7 @@ Have you ever been building deck in your Kaladesh Sealed Deck league and wondere
 
 After the December 7 update, however, you can set filters for your card pool and then apply those filters to your deck. This lets you display subsets of cards in your deck without having to return them to the card pool so you can get a better understanding of your deck composition. To use this new feature, just click the "Apply Filters" check box in the deck’s information bar and any filters or search terms you’ve applied to your card pool will also apply to your deck.
 
-![](http://media.wizards.com/2016/mtgo/20161206_Filters.jpg)
+![](https://i.ormos.uk/fa/35/fa35705c20263a039f26893cdf0ea982210b1d7e24a7b07fa94d7f7186584cfb.jpg)
 
 [Top](#top)
 

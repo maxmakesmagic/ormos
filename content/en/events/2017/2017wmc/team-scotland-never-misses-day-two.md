@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Scotland always does well at the World *Magic* Cup, having never missed Day Two at this event. What's more, they play with pride, they play with passion, and they play in kilts. This year was no different. In fact, they are now the only country to have retained a pristine 100% Day Two conversion rate at the World *Magic* Cup since its inception in 2012.
 
-![](http://media.wizards.com/2017/events/2017wmc/2017wmc_Scotland2017.jpg)  
+![](https://i.ormos.uk/76/4d/764d64c8f52f5aeee1f62056fe0fafa9987135a7cffa1039a41d484d277beed9.jpg)\
 *Team Scotland 2017: Duncan Tang, Bradley Barclay, and Stephen Murray*
 
 This year's Scottish team featured two long-serving members in team captain Bradley Barclay and National champion Stephen Murray. Over the last five years, the Scottish team has always included at least one of them.
@@ -67,7 +67,7 @@ This morning, after they faced disaster in the first stage of pool play, I sat d
 
 # The 2012 World *Magic* Cup
 
-![](http://media.wizards.com/2017/events/2017wmc/2017wmc_Scotland2012.jpg)  
+![](https://i.ormos.uk/6e/ba/6ebaea20f63544181847abc652acf4bd47f790952a5f0214622b46325ec1f586.jpg)\
 *Team Scotland 2012: Chris Davie, Andrew Morrison, Bradley Barclay, and Stephen Murray*
 
 "The first one we obviously Top 8'd, which was amazing," Bradley Barclay reminisced. "All the shops and all of Facebook were buzzing about Scotland succeeding and doing really well."
@@ -76,7 +76,7 @@ What stands out in the team photo is Stephen Murray's kilt. "This is the same on
 
 # The 2013 World *Magic* Cup
 
-![](http://media.wizards.com/2017/events/2017wmc/2017wmc_Scotland2013.jpg)  
+![](https://i.ormos.uk/9b/25/9b259cc8d78ad0799d937594739a38d3ebcd72f02cd1a6af3e477958daa77df0.jpg)\
 *Team Scotland 2013: Jamie Ross, Bradley Barclay, Stephen Murray, Alan Hutton*
 
 In 2013, Barclay and Murray again made it on the team, but they didn't advance further than the Top 32. Tang, who was watching coverage from home that year, had one particular memory from this event.
@@ -85,7 +85,7 @@ In 2013, Barclay and Murray again made it on the team, but they didn't advance f
 
 # The 2014 World *Magic* Cup
 
-![](http://media.wizards.com/2017/events/2017wmc/2017wmc_Scotland2014.jpg)  
+![](https://i.ormos.uk/da/12/da128a354890e265c64f636722cc3256bbdd8a98d756ce90ab6c69fec97e5f9e.jpg)\
 *Team Scotland 2014: Liam Friel, Bradley Barclay, Stuart Ravenshear, Thomas Robinson*
 
 In 2014, the World *Magic* Cup was held in Nice, in exactly the same venue as the players were in right now. Just like today, however, the Scots didn't advance further than the Top 32.
@@ -96,7 +96,7 @@ Tang chipped in: "That's one of the best things about the Scottish *Magic* commu
 
 # The 2015 World *Magic* Cup
 
-![](http://media.wizards.com/2017/events/2017wmc/2017wmc_Scotland2015.jpg)  
+![](https://i.ormos.uk/1c/f0/1cf08b39bd40f2b1bdeb912b64b12f65dc8e47678349dcf6f1b62982ee3cbb52.jpg)\
 *Team Scotland 2015: Grant Hislop, Ray Doyle, Stephen Murray, and Martin Clement*
 
 In 2015, the Scots wore traditional kilts as a team and made it back to the Top 8. "The win-and-in match against Greece was a nail-biting one," Murray remembered. "Martin Clement suggested at a particular turn to manifest pre-combat in case it's a [Mantis Rider](https://web.archive.org/web/20171202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), and that got us to the Top 8." Naturally, a signed [Mantis Rider](https://web.archive.org/web/20171202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) could be found at Spellbound Games after the event.
@@ -105,7 +105,7 @@ In 2015, the Scots wore traditional kilts as a team and made it back to the Top 
 
 # The 2016 World *Magic* Cup
 
-![](http://media.wizards.com/2017/events/2017wmc/2017wmc_Scotland2016.jpg)  
+![](https://i.ormos.uk/05/e4/05e4549618f2a594ee70448b86be78d36505ec44b336a06a72c38c58ed3d06a4.jpg)\
 *Team Scotland 2016: Marc Ferguson, Brandon Balfour, Stephen Murray, Kevin Pass*
 
 Last year, Team Scotland made Day Two again. Although they lost their elimination match on Saturday right away, it still counted as a Day Two. And for the Scots, the mere opportunity to compete on Saturday held a lot of value. As Murray said, " I would trade the capability of going to solo Pro Tours for going World *Magic* Cups because it's such an excellent tournament."

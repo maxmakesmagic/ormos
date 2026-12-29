@@ -98,7 +98,7 @@ Coverage of Day Two of the 2015 World Championship starts on Friday, August 28, 
 
 Coverage of the Top 4 of the 2015 World Championship will begin right after the *Battle for Zendikar* Preview Show rerun, which starts at 11 a.m. PT/2 p.m. ET/6 p.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/MTG_World-Champs-Orange.png)
+![](https://i.ormos.uk/5c/69/5c699b27c421b86a48fcc086bb6aea5cd86d18e1240eae784d7f0e5a5c8d5bf5.png)
 
 # Where Else Can I Experience the Coverage?
 

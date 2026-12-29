@@ -65,7 +65,7 @@ Going into Pro Tour *Magic Origins*, Sweden's Joel Larsson had his sights set on
 
 Fast forward to the end of that weekend: Joel Larsson not only locked up Gold, but also Platinum, which ensured that he was getting flights, hotels, and an appearance fee for going to every Pro Tour next season. On top of that, he also won the whole thing, ensuring that he was taking home $40,000, a trophy, and a sudden need to clear end-of-August plans so that he can compete in the World Championship in Seattle.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_larsson.jpg)  
+![](https://i.ormos.uk/bf/08/bf088da8b935cedbc2b20beb8b172fb0cd3da24220e747d4abb3aac1169941e2.jpg)\
 *2015 World Championship Competitor Joel Larsson*
 
 Pro Tour *Magic Origins* marked twenty-three-year-old Larsson's second lifetime Pro Tour Top 8, as the Swede continues to build upon an already impressive resume. Amazingly enough, Larsson has accomplished a lot in a very short amount of time.

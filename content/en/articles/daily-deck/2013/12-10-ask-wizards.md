@@ -91,7 +91,7 @@ This is a fun question to answer because delving into Multiverse—our internal 
 
 Bridge from Below
 
-![](http://media.wizards.com/images/magic/daily/activity/da1382_bridgefrombelow.jpg)
+![](https://i.ormos.uk/df/cd/dfcdea55f740539abbc71a798ff245c75ac8c34807fe774f38e80f2039d6c255.jpg)
 
 [Bridge from Below](https://web.archive.org/web/20131210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bridge+from+Below) | Art by [Daarken](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Daarken%22%5D)
 
@@ -103,7 +103,7 @@ Color: Black-mana spell
 
 Counterbalance
 
-![](http://media.wizards.com/images/magic/daily/activity/da1382_counterbalance.jpg)
+![](https://i.ormos.uk/0f/1e/0f1ebe5263d49bd015deebf7b203f4f83f56c0ef72375aa8fc52319339b101ce.jpg)
 
 [Counterbalance](https://web.archive.org/web/20131210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) | Art by [John Zeleznik](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22John+Zeleznik%22%5D)
 

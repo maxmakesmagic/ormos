@@ -67,7 +67,7 @@ render_recovery:
 ---
 Be not afraid, Commander players! [*Secret Lair* has a brand-new Commander deck dropping with *Angels: They're Just Like Us but Cooler and with Wings*](https://web.archive.org/web/20230807000000/https://secretlair.wizards.com/us?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=angels-2023#angels-they-re-just-like-us-but-cooler-and-with-wings). Get ready for more Angels, more artwork, and more Commander!
 
-![](https://media.wizards.com/2023/images/daily/fhJCuVJeLE.jpg)
+![](https://i.ormos.uk/ab/41/ab417977aedef4cc48d354d4d1edba054d3f2881cc60cd293caed16f5dd83b49.jpg)
 
 Gisela, the Broken Blade | Art by: [Scott M. Fishcer](https://web.archive.org/web/20230807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Scott+M.+Fischer%22%5d)
 
@@ -248,7 +248,7 @@ Here is a list of all the cards you'll find in the *Secret Lair Angels: They're 
 
 You can identify reprints by looking for the Planeswalker symbol in the lower-left corner of the card, like *Mystery Booster* cards and cards on *The List*:
 
-![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://media.wizards.com/2023/images/daily/list_symbol.png) 
+![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://i.ormos.uk/c2/4d/c24d387c194f18ec73b74c0938ca803642afdf83ad93270a46ee01e0a39f3456.png)
 
 In addition to the 5 traditional foil cards with new *Secret Lair* art, there are 6 traditional foil nonland cards, 30 traditional foil basic lands, and 59 non-foil reprints. Below is a list of all the non-foil reprints.
 

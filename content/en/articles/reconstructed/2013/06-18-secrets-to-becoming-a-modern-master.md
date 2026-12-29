@@ -125,7 +125,7 @@ Modern is my favorite Constructed format right now.
 
 I've always had a penchant for Modern. (Which makes sense, considering I was one of the driving forces behind creating another non-rotating format.) And after having my ear to the ground on the format since its conception, seeing every deck that has come in and out, and poring through hundreds upon hundreds of decklists for my Modern challenges, the format continues to surprise and delight me.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc252_scapeshift.jpg) 
+![](https://i.ormos.uk/34/c2/34c23d59d9865f49c403b0dd17125fe5b776a503b45c33d241c9deffd399014b.jpg)
 
   
 
@@ -157,7 +157,7 @@ The easiest way to prepare for all of these different things? Have a proactive s
 
 Does this mean there's no space for a control deck in Modern? Not at all! As Sammy evidenced with his red-white-blue powerhouse that he took all the way to the finals, there's still room to innovate. I think it's only a matter of time until somebody breaks the optimal Modern control deck wide open. These aren't hard and fast rules. These are just signs you have to think about while deck building—and I see signs as suggestions more than actual orders. (You know, like "dry clean only.")
 
-![](http://media.wizards.com/images/magic/daily/rc/rc252_drycleanonly.jpg) 
+![](https://i.ormos.uk/ac/a8/aca8ec9d443e0bb7956740885f735bf9bb72c1a07f4c9858b768142e488ad3b7.jpg)
 
   
 
@@ -195,7 +195,7 @@ The mother of my first girlfriend told me that once when we were about to go dri
 
 In Modern, you *definitely* need to be prepared. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc252_dangerous.jpg) 
+![](https://i.ormos.uk/b2/0f/b20f70be0f284b702eb43ea7d65fda72ef02b344c87080880863be035aa30b8e.jpg)
 
   
 
@@ -296,9 +296,9 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/a4/f1/a4f1b2b86150f4bf9ca0a6142651d8af005d45065cd7bb1c8052d7a68c504ef9.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130618000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130618000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig) 
+[![](https://i.ormos.uk/6e/dd/6edd38371e3216ac3023cc466ac9432e06761a412d3c8295d10e70e72c775982.jpg)](https://web.archive.org/web/20130618000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](https://i.ormos.uk/02/29/0229f009344fe596819e7b5a03ebcd7b7cc4454fd8059f60f1bf8eb6eb23a274.jpg)](https://web.archive.org/web/20130618000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig)
 
   
   
@@ -306,7 +306,7 @@ Gavin
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
  
 

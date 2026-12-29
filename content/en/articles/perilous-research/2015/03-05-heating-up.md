@@ -69,7 +69,7 @@ render_recovery:
 ---
 Welcome to the first week of *Dragons of Tarkir* previews here on DailyMTG. Recent sets have helped Standard find itself in one of the most interesting and diverse environments ever. *Dragons of Tarkir* promises to enrich our experience by introducing fascinating new tools. Standard has oscillated to a place where midrange and control strategies seem to have a leg up on the competition. The most aggressive strategies need a bit more power before they can push their way into the upper tier of the metagame. Luckily, a bit more power is exactly what they're going to get. Today, we'll be taking a look at one of the most exciting aggressive red creatures in recent memory.
 
-![](http://media.wizards.com/2015/images/daily/cardart_o1YWHz3080.jpg)
+![](https://i.ormos.uk/4e/ef/4eef6b4aaa1ce2147be7e5967778bf78760b555dfb3e8306bca3a78f9b831d28.jpg)
 
 Art by [Jason Rainville](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Rainville%22%5d)
 

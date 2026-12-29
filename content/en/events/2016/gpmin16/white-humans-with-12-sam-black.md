@@ -65,7 +65,7 @@ Twelfth-ranked player Sam Black is known for building unique and innovative deck
 
 “I played White Weenie in a bunch of leagues and I went 5-0, 4-1, 4-1, 4-1. I went 17-3 in leagues, so my theory was right. The list I played in the leagues was the same list that did well before the PT; I didn’t change a card, it’s all the normal things you’d expect.” Sam’s deck is what you would call a stock list, and in fact he chose to go for “as stock a list as possible.” There are only eighteen lands and mostly one-drops. The deck’s early-game plan is to play a one-drop turn one and two one-drops turn two and just start applying pressure as early as possible. Most decks in Standard are not well-equipped to defeat this strategy.
 
-![](http://media.wizards.com/2016/events/gpmin16/gpminn16_samblack.jpg)  
+![](https://i.ormos.uk/f7/44/f744e6b86e8602896ee529a6ac1c1f170247d36c1301f10c35f35adcfd9e6fe4.jpg)\
 *Sam Black*
 
 The one piece of innovative tech that Sam is playing is his three copies of [Needle Spires](https://web.archive.org/web/20160528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Spires) in the sideboard. “Westvale Abbey, Gideon, and [Secure the Wastes](https://web.archive.org/web/20160528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) was the plan before the PT,” explained Sam about how to beat slower decks. “I didn’t like [Westvale Abbey](https://web.archive.org/web/20160528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey). Colorless mana is useless and it’s a ton of mana to activate. It’s pretty rare that you are ever in a situation to use it. However you do need to side in lands when you’re bringing in Gideon. Gideon is how you beat sweepers.”

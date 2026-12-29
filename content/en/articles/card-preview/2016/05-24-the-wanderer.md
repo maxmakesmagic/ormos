@@ -93,11 +93,11 @@ But now my inspiration to build a [Maelstrom Wanderer](https://web.archive.org/w
 
 It is all because of that gazelle in the lower right of the card...
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_FjNzl9Ekzn_Z1.jpg)
+![](https://i.ormos.uk/36/cd/36cd198ca45cc7249037a90c7cebec026a847beeca15e8893b0e7496a1a90f5e.jpg)
 
 There he is...
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_FjNzl9Ekzn_Z2.jpg)
+![](https://i.ormos.uk/88/1c/881c65677681932f80b68ff9b68a14054b4f98e40a9d91e611284b21a5b779c1.jpg)
 
 With that animal, you can see clearly how large and monstrous the [Maelstrom Wanderer](https://web.archive.org/web/20160524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Wanderer) is. It towers over the gazelle. The Wanderer doesn't even notice the animal as it threatens to trample it.
 

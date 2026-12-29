@@ -72,7 +72,7 @@ We have been friends for years since we're playing together in the same "club".
 
 **Phillip:** A "club" is basically like a synonym for "store" in Russia. It means that you're only using a small amount of your floor space to sell items whereas you're using the vast majority to provide space for customers to play or do something else that's not directly affecting sales. So rather than "hobby store" or "gaming store", we tend to refer to our stores as "clubs".
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/business-catching-up.jpg)
+![](https://i.ormos.uk/74/0b/740b2aa4c4d6273b10205cf1fc05083578192cf7a8d0c7b70f98bf5d9c7e3e62.jpg)
 
 *Business was going well all morning for Artem and Phillip!* 
 
@@ -92,7 +92,7 @@ The only problem can be the visa situation, but we're on top of that and we can 
 
 **Artem:** The Russian cards are - together with the Korean cards - the rarest cards on the market. That often makes them very popular with collectors and whenever we leave the country and attend an event in the rest of Europe, people are all over our binders, wanting to trade their cards for Russian versions.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/team-club-portal.jpg)
+![](https://i.ormos.uk/a0/f9/a0f93d258a7d85be6107f663565463a2cdbec6e515f200438d272dc450f73ad9.jpg)
 
 *The team of Club Portal even created a T-Shirt for the event!* 
 

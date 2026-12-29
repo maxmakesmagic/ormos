@@ -66,7 +66,7 @@ We want Golden Packs, as well as individual card rewards (ICRs), for Daily Wins 
 
 The one exception to this is that Golden Packs will still contain standalone Alchemy sets (such as *The Lord of the Rings: Tales of Middle-earth*), though to a lesser degree when they are not the most recent set.
 
-![Golden Pack](https://media.wizards.com/2022/images/daily/GoldenPack_475x265.png) 
+![Golden Pack](https://i.ormos.uk/5b/79/5b79cf92959580dd6bc578025818509fd420e5f91d35db5b88350cdb94269026.png)
 
 This means that with the *Wilds of Eldraine* release, Golden Packs will contain:
 

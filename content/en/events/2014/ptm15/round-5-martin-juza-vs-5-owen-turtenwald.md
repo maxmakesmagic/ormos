@@ -56,7 +56,7 @@ Owen Turtenwald is a titan of the current scene. Currently the No. 5-ranked play
 
 His opponent, Martin Juza, has suffered an unusually rough year, especially considering how consistently strong he's been in the past. Juza has a staggering eighteen Grand Prix Top 8s and two Pro Tour Top 8s to boot. He's been in the top 10 for the Player of the Year race five times in the last ten years. Juza brought an interesting aggressive Green/-White Aggro deck to war this weekend. Aggressive green-white strategies had fallen out of favor, despite being very powerful, because of a very weak match-up against Blue Devotion. This weekend, Juza and his teammates made the assumption that Blue Devotion wouldn't be very popular. They were right. The Blue Devotion deck is less than 10% of the field and Green-White Aggro seems like it could be a great choice. 
 
-![](http://media.wizards.com/2014/events/ptm15/r5_juza_turtenwald.jpg)
+![](https://i.ormos.uk/3c/aa/3caaa1c45739f44b341d9dd5bce22017125c8852beb279c26cc3256c2f19d0d6.jpg)
 
 *While No. 5 Ranked Player Owen Turtenwald is looking to lock in a World Championship seat, Martin Juza is fighting for Pro Player Club status.* 
 
@@ -66,7 +66,7 @@ His opponent, Martin Juza, has suffered an unusually rough year, especially cons
 
 Turtenwald won the roll and both players kept their opening hands. Turtenwald had a turn two [Pack Rat](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) to get things started in the first game. [Voice of Resurgence](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence), one of the best cards against Black Devotion strategies, came down. Juza's [Voice of Resurgence](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) got in for damage and was joined by a [Fleecemane Lion](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), but Turtenwald was un-phased by the goings-on from the other end of the table and decisively went all-in on his [Pack Rat](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), making a token on Juza's end step and another during combat to go with his [Mutavault](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) activation. [Banishing Light](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) dealt with one of the Rat tokens, but there were more where that came from and another [Mutavault](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) from Turtenwald was enough to put Juza down to 2 life. 
 
-![](http://media.wizards.com/2014/events/ptm15/r5_turtenwald.jpg)
+![](https://i.ormos.uk/b0/98/b09891eb76c6455c9fb622cf3b143773cdc1f2b5123f227b7fc2b9aa7ec71fea.jpg)
 
  *No. 5 Ranked Player Owen Turtenwald is not unaccustomed to the power of a second-turn [Pack Rat](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat).* 
 

@@ -69,7 +69,7 @@ Fun fact: Mark Zug had only ever painted one Goblin before in his illustrious *M
 
 ![](http://media.wizards.com/2016/images/daily/mXgXDp2e0D.png)
 
-![Goblin Warchief Promo](http://media.wizards.com/2016/images/daily/c4rd4r7_mXgXDp2e0D.jpg)
+![Goblin Warchief Promo](https://i.ormos.uk/dd/d1/ddd1d1ef224e84c7b951b6c39f2e6e150e4ad275b6b199b82e656194bcc68607.jpg)
 
 [Goblin Warchief](https://web.archive.org/web/20160426000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief) Promo | Art by [Mark Zug](https://web.archive.org/web/20160426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mark+Zug%22%5d)
 
@@ -79,7 +79,7 @@ Looking for something? Well, if that something is a land (that's right, *any* la
 
 ![](http://media.wizards.com/2016/images/daily/gI3A0sa68F.png)
 
-![Sylvan Scrying Promo](http://media.wizards.com/2016/images/daily/c4rdar7_gI3A0sa68F.jpg)
+![Sylvan Scrying Promo](https://i.ormos.uk/eb/05/eb0528e2aec2b4faf4e35b182b17a087571f586da3ad486a968656f400221548.jpg)
 
 [Sylvan Scrying](https://web.archive.org/web/20160426000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Scrying) Promo | Art by [Christine Choi](https://web.archive.org/web/20160426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Christine%20Choi%22%5d)
 
@@ -89,6 +89,6 @@ Play in an FNM this July, and this could be you! Wait, *yours*, not you. (Wizard
 
 ![](https://i.ormos.uk/23/7f/237ffb1b84a6b0be355e8516723c8ccdd9b88674789db2756c84db2fb3792daa.png)
 
-![Spatial Contortion Promo](http://media.wizards.com/2016/images/daily/c4rd4r7_idfSc4kUN4.jpg)
+![Spatial Contortion Promo](https://i.ormos.uk/52/84/528473f60fed8f368a122c481122f58b9844f45663429fcba6b901144e9962c3.jpg)
 
 [Spatial Contortion](https://web.archive.org/web/20160426000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spatial+Contortion) Promo | Art by [Joseph Meehan](https://web.archive.org/web/20160426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)

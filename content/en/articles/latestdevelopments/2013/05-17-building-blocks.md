@@ -90,7 +90,7 @@ render_recovery:
 ---
 Later today, players from across the world will meet at the San Diego Concourse to test their skills at full-block *Return to Ravnica* Constructed and Draft at [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information). I am excited to see how the pros enjoy the Draft and Constructed formats, and to see how close our evaluations of card strength are to theirs. I've got my predictions for what kinds of decks will reach the Top 8 of the Pro Tour, but I am prepared to be surprised. 
 
-![](http://media.wizards.com/images/magic/daily/ld/ld247_fransteinsmonster.jpg) 
+![](https://i.ormos.uk/82/db/82db440101ff529128594f6261d9c6aa3b116bea9a62abb4f6fe91daf9de3489.jpg)
 
 Frankenstein's Monster | Art by [Anson Maddocks](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22anson%20maddocks%22])
 
@@ -128,7 +128,7 @@ As we reach the end of the *Return to Ravnica* block, we are looking closely at 
 
 Sam
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_RightOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Bottom_Static.jpg)](https://web.archive.org/web/20140425110727/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) 
+![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg) ![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg) [![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg) [![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20140425110727/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
@@ -136,7 +136,7 @@ Sam
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/rakdos_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/fe/defe04bd8e7e7ef679f9c8ba5ee5a83dde5750363ead09f9d8232939746190d7.jpg)
 
  
 

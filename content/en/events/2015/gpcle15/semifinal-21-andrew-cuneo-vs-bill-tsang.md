@@ -68,14 +68,14 @@ Cuneo’s deck was using similar colors and aggression but leaned on a longer ga
 
 Cuneo led off with a morph on turn three, which Tsang wasted no time clearing with Bathe in Dragonfire. [Summit Prowler](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summit+Prowler) and [Hordeling Outburst](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) gave Tsang a larger presence against Cuneo’s long morph that followed, but with five mana up on Cuneo’s side Tsang used [Singing Bell Strike](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singing+Bell+Strike) to clear the way.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-SF-tsang.jpg)  
+![](https://i.ormos.uk/bb/e5/bbe5fae63cd3e349e42742a30b2e9c82d1dfd3581c5819f6553d81b7003ce4be.jpg)\
 *Bill Tsang raced against Andrew Cuneo, and used Falter-effects to get the job done.*
 
 Mastery of the Unseed gave Cuneo a way to make a blocker anyway, and one Goblin token was eaten. On his next turn, Tsang unleashed the full fury of this deck with [Act of Treason](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) into [Icy Blast](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Blast) that left Cuneo without any ways to block. Tsang overran the first game from there.
 
 The second game was a similar race, with [Valley Dasher](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valley+Dasher) punching in against Cuneo’s Wandering Champion. Creatures traded back and forth after that, but Cuneo’s Watcher of Roost looked to tip the race in his favor.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-SF-cuneo.jpg)  
+![](https://i.ormos.uk/94/5a/945ab8b1179a91fa41b4853c3300013173db37c672bc1ab6632b908c7a7fc203.jpg)\
 *Andrew Cuneo could prepare for Icy Blast, but multiple [Act of Treason](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) was an act from Bill Tsang that couldn’t be followed.*
 
 At least it looked favorable until back-to-back copies of [Act of Treason](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) with a [Collateral Damage](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collateral+Damage) in between handily took the game away for Tsang.

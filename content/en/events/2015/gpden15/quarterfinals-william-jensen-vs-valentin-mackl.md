@@ -58,14 +58,14 @@ His opponent is a new-comer, but his short career is already quite impressive. V
 
 The first game was an attrition war where neither player could seem to get any footing as every threat traded with a removal spell. Mackl's [Sorin, Solemn Visitor](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) presented a unique threat, though, and Jensen would need to find an answer quickly. [Wingmate Roc](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) came down for Jensen, but Mackl quickly trumped it with a [Wingmate Roc](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) with the raid trigger. Jensen had fallen too far behind and, with nothing relevant left in his hand, he was forced to move on to the second game. 
 
-![](http://media.wizards.com/2014/events/gpden15/QFJensen.JPG)  
+![](https://i.ormos.uk/76/cd/76cdae55369edb070fdb06b394d09cd1cd6b6260126972a1d15c92d63cb91b1c.jpg)\
 *William Jensen* 
 
 **Mackl 1 - 0 Jensen** 
 
 The second game started similarly to the first. Jensen was able to contain Mackl's early aggression and he found himself ahead on board with [Rakshasa Deathdealer](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) as the only nonland permanent on the battlefield. Mackl started aggressively making flyers with his [Sorin, Solemn Visitor](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor), but it wasn't ideal with his defensive posture. Jensen continued applying pressure with [Siege Rhino](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), but he was drawing a lot of land while Mackl found [Wingmate Roc](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) and quickly reestablished control of the game. Again, Jensen couldn't find and answer to Mackl's pair of 3/4s and he was dead in the air after two attacks. 
 
-![](http://media.wizards.com/2014/events/gpden15/QFMackl.JPG)  
+![](https://i.ormos.uk/f5/8d/f58d95801f6c9de5f6412dac30f2a13cd93c2d8a746ea70b47b4a738793ac9e1.jpg)\
 *Valentin Mackl* 
 
 **Mackl 2 - 0 Jensen** 

@@ -83,7 +83,7 @@ render_recovery:
 ---
 If you have not already [read the text coverage](/en/events/2012/gpaus12/levys-tempo-delivers-the-beats-in-austin) and [seen the video commentary](http://www.youtube.com/watch?v=Z8PKYWD73NM) that I, Rich Hagon, and Nate Price did, then you missed out on a pretty sweet event to kick off the 2012 schedule. Grand Prix Austin was attended by more than a thousand competitors looking to get in one of the last triple-*Innistrad* Limited events before *Dark Ascension* Prerelease weekend shakes things up in just two weeks.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw177_levy1.jpg)
+![](https://i.ormos.uk/72/af/72af6b2414daebc349723cb8101a51e519abd46044f6aec1065baa64f2723312.jpg)
 
 When the dust settled from nine rounds of Sealed Deck and another nine rounds of Booster Draft, only Hall of Famer Raphael Levy remained standing. We had a chance to sit down in the coverage booth with a beaming Levy just after his win. Despite playing the game across three different decades, Levy made it clear his passion to win—and his appreciation for when he does—was every bit as strong as it was back in 1998, when he first made his professional mark with a win at Grand Prix Lyon.
 
@@ -95,7 +95,7 @@ If you look at Raphael's early picks—and you can, thanks to a hard working jud
 
 To that point in the draft, Raphael did not have a strong commitment to blue despite first-picking [Invisible Stalker](https://web.archive.org/web/20120113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) to kick of the draft. As he opened the second pack of *Innistrad*, which was now changing direction so he was passing to Austin Bursavich instead of David Howden, he could have easily made a move into white-black with the fearsome [Bloodgift Demon](https://web.archive.org/web/20120113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodgift+Demon) that is both a source of card advantage and flying fattitude. I remember when you would windmill slam an [Air Elemental](https://web.archive.org/web/20120113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental) in a draft and this guy is all kinds of better than that card. There was also a [Kruin Outlaw](https://web.archive.org/web/20120113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruin+Outlaw) in the pack and Raph could have "declared" he was going into red for that powerful card.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw177_dread.jpg)
+![](https://i.ormos.uk/3b/c1/3bc1688fc58332e9c71fa5d21877b6a1fd19f1d4fc4ff38ee2d6d9c279a039ae.jpg)
 
 [Feeling of Dread](https://web.archive.org/web/20120113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) | Art by [John Stanko](https://web.archive.org/web/20120113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22John+Stanko%22%5D)
 

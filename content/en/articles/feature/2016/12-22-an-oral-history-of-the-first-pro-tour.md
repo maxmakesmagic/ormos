@@ -120,7 +120,7 @@ render_recovery: []
 
 **Richard**: Obviously *Magic* was super-successful, but it was still in this turbulent non-stabilized state. I very much believed in this idea that if you took a game seriously that would help all levels of the game. The example that was used was that of basketball. The existence of the NBA didn't make it so that everybody's games are all super serious and exclude people who didn't participate in the NBA.
 
-![](http://media.wizards.com/2016/images/daily/cardart_4E_Balance.jpg)
+![](https://i.ormos.uk/45/12/451250141043dff1405161e62bffb007ce05cb901ba903d6307904153db424ee.jpg)
 
 [Balance](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) | Art by [Mark Poole](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Poole%22%5d)
 
@@ -154,7 +154,7 @@ I remember a board meeting in those days with people talking about how to get in
 
 **Michael**: I remember all my friends trying to get in. I remember that I got through once and then the person on the other end hung up on me. And then it was busy...busy...busy. And then somehow—God bless—I got through on the phone lines. The rest is history I guess. Literally. It's amazing that that's how they did the first one.
 
-![](http://media.wizards.com/2016/images/daily/cardart_HOM_Apocalypse-Chime.jpg)
+![](https://i.ormos.uk/3b/89/3b89532298cd43be8d5dbc40435b9ae26bd612f1239d8a3011b29443aec83439.jpg)
 
 [Apocalypse Chime](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apocalypse+Chime) | Art by [Mark Poole](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Poole%22%5d)
 
@@ -188,7 +188,7 @@ I remember a board meeting in those days with people talking about how to get in
 
 **Skaff**: Honestly that makes me feel so good. That is exactly what we wanted to happen. We were all nerds growing up and we felt bad that people with hand-eye coordination and muscles could get scholarships. There are just not the amount of academic scholarships that there are for sports. We really wanted people to be able to take their hobby—which is essentially what you do with baseball or basketball—and have that equivalent for intellectual sports. We wanted more respect for intellectual pursuits.
 
-![](http://media.wizards.com/2016/images/daily/cardart_HOM_Merchant-Scroll.jpg)
+![](https://i.ormos.uk/ff/03/ff03f450ac738df359f76b4cc14244f3e4e8dcd81d1116b03fdae1b53c6b87f0.jpg)
 
 [Merchant Scroll](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll) | Art by [Liz Danforth](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Liz+Danforth%22%5d)
 
@@ -224,7 +224,7 @@ In the beginning, the way I imagined *Magic* being played was with people buying
 
 **Skaff**: We had these sports marketing people from the beginning telling us we were crazy if we didn't make it all single-elimination, but we were confident that we wanted Swiss for two reasons. One, it is more skill-testing. It gives people more play. You don't want to drive six hours in that snowstorm and lose in the first round. So we knew we wanted Swiss, but you have this strong pressure of wanting single-elimination. Single-elimination is very easy for people to understand. It is crystal clear and every game is exciting and nail-biting. We wanted a combo of those two...so we just did it. We are sort of proud of that format. It has become the standard for *Magic* stuff, but you see it in other places too now.
 
-![](http://media.wizards.com/2016/images/daily/cardart_IA_Necropotence.jpg)
+![](https://i.ormos.uk/3a/1f/3a1fb57ed8b053279451edf9eb7cc8f147e60264eab79e34d4ae933fc83a6fe8.jpg)
 
 [Necropotence](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) | Art by [Mark Tedin](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Tedin%22%5d)
 
@@ -266,7 +266,7 @@ And then after it was all said and done and I'm standing there with him, he was 
 
 **Elaine**: Later that night, we went back to the hotel and we were watching Letterman. It was hilarious because nobody could get in or out of the city and Letterman taped in front of a live audience. He has the camera guy turn around to show the audience and there were like five people in the audience for Letterman. Then they went to check out the standby line and there were like twelve people on the standby line. He lets them all in and they don't even fill up the first row. Kierin and I just looked at each other and said "Holy crap! We should've gone to Letterman!"
 
-![](http://media.wizards.com/2016/images/daily/cardart_IA_Stormbind.jpg)
+![](https://i.ormos.uk/fe/6b/fe6b0da5fdce211c446590e950f7d856436cc8f8f8dcaa0bac5b92226a53e39e.jpg)
 
 [Stormbind](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind) | Art by [NéNé Thomas & Phillip Mosness](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22N%C3%A9N%C3%A9%20Thomas%20&%20Phillip%20Mosness%22%5D)
 
@@ -292,7 +292,7 @@ I do remember judges laughing when I played [Demonic Consultation](https://web.a
 
 **Jon**: I won my next five rounds and then I was playing against Ross Sclafani; the winner was going to be in the Top 8. The tiebreaker was game win percentage and I suggested to Ross that we should say whoever wins won the match 2-0. He called the judge and the judge said we couldn't do that. Now, of course, you know that now—but then? You had no idea. I ended up losing, but I made the Top 8 anyway and lost in the quarters.
 
-![](http://media.wizards.com/2016/images/daily/cardart_IA_Demonic-Consulation.jpg)
+![](https://i.ormos.uk/37/26/3726cb5ef92e2f54f7b992a6fa2a3827702e9a7242e50a43cdc71a0636cdacac.jpg)
 
 [Demonic Consultation](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Consultation) | Art by [Rob Alexander](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Rob+Alexander%22%5d)
 
@@ -320,7 +320,7 @@ I remember at the end it was gonna be a best-of-seven match for the finals and t
 
 We ended up becoming really good friends after that; he was a real character. He was like Shawn "Hammer" Regnier. He would always dig and say stuff and try to get inside your head, but after I won we really hit it off. We would always hang out after a Pro Tour. I remember asking him for his autograph. He wrote, "\[Expletive deleted\] Swords!" and then he signed it "Bertrand." I still have that. That, I'll never get rid of.
 
-![](http://media.wizards.com/2016/images/daily/cardart_IA_Swords-to-Plowshares.jpg)
+![](https://i.ormos.uk/8f/2b/8f2ba2ef45b6690d7f0c86e4d5a6ae47fc33424543c2f31f190980aecfb810be.jpg)
 
 [Swords to Plowshares](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) | Art by [Kaja Foglio](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kaja+Foglio%22%5d)
 
@@ -354,6 +354,6 @@ We ended up becoming really good friends after that; he was a real character. He
 
 **Michael**: Years and years later, somebody came up to me and told me I was in a magazine again. They showed me and I was like "Wow." I showed my mom and she ended up calling out to Wizards asking them if they still had the cover painting \[of me and Bertrand\]. Wizards was super cool and they put it in a frame and sent it out to her. It is hanging next to the uncut sheet of my deck.
 
-![](http://media.wizards.com/2016/images/daily/FEAT20160202_Trophy-Wall.jpg)
+![](https://i.ormos.uk/c9/b7/c9b759a26a10eeabbb33b1f8605108198becee74eddff507e2091364905677e1.jpg)
 
 **Mark**: There are also some stories I could tell you that probably shouldn't be printed, so if you want to shut that recorder off—

@@ -104,7 +104,7 @@ M**agic** developers spend a lot of time thinking about what makes Constructed *
 
 One of the things that we all agree on is that **Magic** is more fun when there are more options in deck building. This conclusion has plenty of consequences; one of them, for example, is that the best cards should all be balanced against one another so that no one deck dominates competitive play. Another is that there should be enough strong multicolor lands in a format to support multicolor decks of many different color combinations. If the multicolor lands are so weak that only monocolored decks have stable enough mana bases, the inability to make functional multicolor decks will make the space of reasonable decks much smaller. 
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_wastes.jpg) 
+![](https://i.ormos.uk/5f/e0/5fe010800429f321f892c17205595ef75081f59c0ab36cb5404462db88d85d1a.jpg)
 
   
 
@@ -112,19 +112,19 @@ It is worth noting that we have nothing against single-color decks. If there's n
 
 We've felt this way about multicolor lands for a long time, and Standard has quite a storied history of them. For many years, the gold standard in Standard for multicolor lands was the cycle of pain lands from *Ice Age*.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_5Cards1.jpg) 
+![](https://i.ormos.uk/bc/98/bc984fe9c54813463dd65d41875c7a1b325fa905c3cc14113e8c9da983863759.jpg)
 
   
 
 In *Ninth Edition* and *Tenth Edition*, these were joined by the enemy color cycle of pain lands from *Apocalypse*.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_5Cards2.jpg) 
+![](https://i.ormos.uk/21/31/2131b7db7771b62b284a6ded8127a7a1cc2f9a1d4062751144a671fe5b6f3205.jpg)
 
   
 
 All ten of these cards were heavily adopted, both on their release and upon their addition to the core set. During their entire run in Standard, they were constants, always available to you if you wanted to play a two- or three-color deck that was functional. They were so well known as staples that I and other competitive **Magic** players considered it a sort of badge of honor to own a play set of all forty of them. 
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_coast.jpg) 
+![](https://i.ormos.uk/eb/19/eb19f74f5ecb93ca3ac602feb2f23de2f18effe9b58fff8cb7c4ca0e7b832963.jpg)
 
   
 
@@ -134,61 +134,61 @@ Unfortunately, as much as competitive players adopted them, more casual players 
 
 ### Shadowmoor
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_shadowmoorArt.jpg) 
+![](https://i.ormos.uk/fa/5a/fa5ab2ab837ba96736936b6a78a0243672a6816afb7c60eb8c0c714ca6598645.jpg)
 
   
 
 *Shadowmoor* was based around hybrid, so it was natural to extend *Future Sight*'s Graven Cairns into a cycle. These lands are frankly pretty spectacular at letting you play multicolored cards. With just one Fire-Lit Thicket in your mostly red deck, you get access to a whole two green mana, something that few other lands can claim to do. However, they don't help with colors on turn one, and they require another land that makes colored mana to start production before they can help. Both of those things push these lands toward decks that have more lands and decks that don't need to make plays on turn one. For aggressive decks, this is hardly ideal.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_5Cards3.jpg) 
+![](https://i.ormos.uk/91/39/913990572ed4e3dc0bdbc9662a54d1f4ce60c206fa2261f94efec8012d5a52ea.jpg)
 
   
 
 ### Shards of Alara
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_alaraArt.jpg) 
+![](https://i.ormos.uk/ad/2a/ad2a7de4ae06a528e95375b73a53be14e64c03f83e920c77925f9c96074cde44.jpg)
 
   
 
 Shards of Alara's triple color lands were exactly what the doctor ordered for three-color decks. However, there is no "out clause" to the entering the battlefield tapped on these, and supporting three colors in a highly aggressive Standard deck is a tall order. That's just not something we see much. I am very pleased with the effect that these lands have had; it's just that they aren't ideal for some categories of decks.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_5Cards4.jpg) 
+![](https://i.ormos.uk/f3/1b/f31baf23879ef50cfe8ac743f6082ae56c3530b274605a36c3ba78e2c6cd277c.jpg)
 
   
 
 ### Magic 2010
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_2010Art.jpg) 
+![](https://i.ormos.uk/78/76/787671f613e6f08cfa1acee8a0eed4aebcbdaae7c051fa27d971abd883b22ff9.jpg)
 
   
 
 I've written before about the genesis for these lands. We wanted them to be as simple as possible, appealing to all levels of player, and strong. These, more than any of the other lands here, have the ability to work in decks that want to start casting spells on the first turn. For that to work, you'll want to have one main color and one secondary color, put your turn one plays in your main color, and include plenty of basic lands of that main color. Unfortunately, these lands themselves won't help you on turn one; they just work cleanly in later turns. You can get away with these in two-color, aggressive decks, but they aren't ideal—and they are much worse in fast decks that are split more evenly across two colors.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_5Cards5.jpg) 
+![](https://i.ormos.uk/db/67/db67f859cc0a190d24406ce56a1137be6d2dba12931bf303becdd2a7c407e2b4.jpg)
 
   
 
 ### Zendikar
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_zenArt.jpg) 
+![](https://i.ormos.uk/b2/77/b2774c1dede9b8b75f2af80fd5bb22725e8d93014eeef463f9b8ca1bbe6b4629.jpg)
 
   
 
 Once again, we have a cycle of lands that always enters the battlefield tapped. Even worse for fast decks, the marginal benefit is gaining 1 life—something that doesn't matter for a deck that intends to win the game by turn five or six. These have seen some play in slower decks, but not a ton.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_5Cards6.jpg) 
+![](https://i.ormos.uk/5e/9b/5e9b83382109ff6524da8a3b308e373fdc41cc53a51d26e6e94a4010f83cdf38.jpg)
 
   
 
 ### Worldwake
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_wwkArt.jpg) 
+![](https://i.ormos.uk/fa/ff/faff2004ed9025301c44ba76b02027fdfb7521961ed481e343614d1c831640e0.jpg)
 
   
 
 *Worldwake* is a set about lands coming alive, and its cycle of lands does exactly that. These are very strong cards. They have seen occasional play in Legacy, and they made regular appearances at Pro Tour–Amsterdam in the new Extended. A big part of their power is that they give you things to do when you draw what would otherwise have been too many lands. Are you out of spells to cast? At least you get to attack with a Creeping Tar Pit. That benefit exists for everyone who plays any of these lands, whether their deck is fast or slow. This pushes players to include more lands in decks, though, which favors slower decks that can leverage the greater amount of mana that this gives them. I've played many an aggressive deck with these lands, but these aggressive decks still aren't as active on the first turn as I often want them to be.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld108_5Cards7.jpg) 
+![](https://i.ormos.uk/99/3f/993f08e8152843c0869505ed926232a4d3396807f91b5a65a9a3702de44c4aca.jpg)
 
   
 
@@ -196,7 +196,7 @@ The common thread among all of these lands is that they can't cast colored spell
 
 By now, it shouldn't be a surprise to you that *Scars of Mirrodin* would have a cycle of dual lands too. It does. Here's one of them.
 
-![](http://media.wizards.com/images/magic/daily/ld/nbrtexdcfgybunmsdf.jpg) 
+![](https://i.ormos.uk/fc/25/fc25be1f58b85a4b64598218e07cb7312b9338721c2a9b53b4e4f6574878d9a8.jpg)
 
   
  
@@ -209,7 +209,7 @@ I think of these lands as the evil twin to ***Magic** 2010*'s cycle. Glacial For
 
 As a developer, I'm very pleased with this cycle of lands. I was initially concerned that the enters-the-battlefield condition read a little bit too strangely, but most people understand it. Once I got over that, it was easy to see that these lands were doing exactly what they were supposed to do. They were enabling two-color aggressive decks in powerful ways that no lands since the *Ice Age* painlands have. They were still seeing play in control decks, but later in the game those decks often stumbled on them while the aggressive decks rarely did. Finally, they didn't induce any fidgety life total changes as the cost of enabling turn one plays. It's the best of all worlds.
 
-![](http://media.wizards.com/images/magic/daily/ld/kjhfrytyvbnmgsdgd.jpg) 
+![](https://i.ormos.uk/88/92/8892b6ce1df9f917d66397df4dd8e312bdace611eeed77b6cf79ae2030daea37.jpg)
 
   
 

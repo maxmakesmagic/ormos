@@ -65,7 +65,7 @@ On March 20, we'll be revealing the full contents of *Duel Decks: Mind vs. Might
 
 Here's what I'll give you this week. First, this is what the packaging looks like:
 
-![](http://media.wizards.com/2017/images/daily/TLwNbTyqLI.png)
+![](https://i.ormos.uk/c6/1d/c61d1a7f809de799204f08eb0a974dfc5254d1ef0fa56878080174f74205531c.png)
 
 Those two face cards? Well, rather than squinting and enhancing, how about I just show them to you?
 
@@ -73,6 +73,6 @@ Those two face cards? Well, rather than squinting and enhancing, how about I jus
 
 And, when you pick up the latest incarnation of *Duel Decks*, you'll also get these cool deck boxes to store the decks after mightily tearing through the packaging.
 
-![](http://media.wizards.com/2017/images/daily/511EQAinaH.png)
+![](https://i.ormos.uk/73/bc/73bc6e45405cc82b72d52b20105a134b706dde7e8c62aa8930a8285817fac689.png)
 
 [*Duel Decks: Mind vs. Might*](https://web.archive.org/web/20170310000000/http://magic.wizards.com/en/products/duel-decks-mind-might) releases March 31, 2017.

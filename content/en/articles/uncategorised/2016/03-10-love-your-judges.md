@@ -80,7 +80,7 @@ Level 5 judge Toby Elliott also became a judge thanks to a PTQ, though in his ca
 
 Like it does for Riki, *Magic* and its community provides Toby with the motivation to keep judging. "I judge because I think *Magic* is a fantastic game and I want everyone to experience it at its best," he says. "I judge because I've gotten so much out of the *Magic* community over the years and want to help that to continue for the next generation. I judge because I can take pride in doing something well that makes people happy."
 
-![](http://media.wizards.com/2016/images/daily/cardart_FRF_Sages-Reverie.jpg)
+![](https://i.ormos.uk/d5/4a/d54a69126357f5e9a560953affb97351dc32edf681d09f5d551fdd5c8f66de9f.jpg)
 
 [Sage's Reverie](https://web.archive.org/web/20160310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Reverie) | Art by [Jason Rainville](https://web.archive.org/web/20160310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Rainville%22%5d)
 

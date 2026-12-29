@@ -60,7 +60,7 @@ After mulliganing down to five cards in Game 1, presumptive Rookie of the Year J
 
 Boettcher set out developing his board in Game 2 with a pair of [Noble Hierarch](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch)s. Once Godon had five lands in play he attempted to wipe away most of the Pod player's creatures with [Consume the Meek](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+the+Meek), but a timely [Negate](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) kept the board in its current state. With the coast clear, Boettcher went off. He activated [Birthing Pod](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) to fetch a [Deceiver Exarch](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), untapping the Pod, which went right back into action. He sacrificed a [Murderous Redcap](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) to retrieve [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker), which, when combined with the Exarch, made a whole bunch of hasty Clerics to swing in for lethal.
 
-![](http://media.wizards.com/2014/events/gpbos14/boettcher.jpg)
+![](https://i.ormos.uk/8d/a8/8da83446566a3c007c0b3269cc4ba0f4544725806f19e45e8a911bca09244279.jpg)
 
 *Jared Boettcher*
 
@@ -72,7 +72,7 @@ In Game 3, Boettcher managed to resolve a [Birthing Pod](https://web.archive.org
 
 At table 714 Pierre Dagen, the runner-up at last year's Pro Tour *Theros*, faced down Nicholas Heal, packing Mono-Red Burn. In both games an early [Inquisition of Kozilek](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) provided a painless way for Dagen to chisel away at Heal's reservoir of burn spells, and in both games Dagen followed the discard spell with a good-sized [Tarmogoyf](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). A combination of [Lingering Souls](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) and [Treetop Village](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)s piled on to help end the games quickly, and Dagen walked away victorious, relieved to have won a match-up that he said could be problematic for his midrange Junk deck.
 
-![](http://media.wizards.com/2014/events/gpbos14/dagen.jpg)
+![](https://i.ormos.uk/56/8a/568a60f611e166a78ff7551736dcf31da2b7dfd188ea577a95d7cc5d61d9bb72.jpg)
 
 *Pierre Dagen*
 
@@ -84,7 +84,7 @@ After winning Game 1, Sebastian Villenueve set about filling his graveyard with 
 
 With four untapped lands, he cast the 3-mana Violent Burst to cascade into [Living End](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End). Tobiasch had two untapped lands himself and cast [Remand](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), seeking to return the suspend spell to Villeneuve's hand. But it was a trap. Since Tobiasch had cast a blue spell this turn—two in fact—Villeneuve was able to pay 1 mana for [Ricochet Trap](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ricochet+Trap), enabling his [Living End](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) to resolve. He exiled a [Simian Spirit Guide](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) to cycle one last card for good measure, and returned seven beefy creatures to the battlefield, winning Game 2 and the match in short order.
 
-![](http://media.wizards.com/2014/events/gpbos14/villeneuve.jpg)
+![](https://i.ormos.uk/a8/5a/a85abb60ae5f934c1f0c24585f8913649a956518a0181c076bac4ff46c61bfdd.jpg)
 
 *Sebastian Villenueve*
 

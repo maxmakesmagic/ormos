@@ -106,7 +106,7 @@ Silence. The voices stopped. If birds had been calling, they quieted at the soun
 
 "Don't talk to me about the void," she said. "Now where in this cursed world am I?"
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cx0a8jdbgh_ur20140705_art1.jpg)
+![](https://i.ormos.uk/2c/70/2c70f4ca64a36d4920cf70829aa53376c52af295a53ee79a687026c9c4574d07.jpg)
 
 [Liliana Vess](https://web.archive.org/web/20140702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) | Art by [Aleksi Briclot](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi+Briclot%22%5D)
 
@@ -138,7 +138,7 @@ She had barely given a thought to killing it. A single spell had wrapped it in s
 
 And then Garruk had hunted her across the worlds, as far as Innistrad, to force her to lift the curse—or to claim his revenge. She had bested him there, just as she had bested him in their first encounter here on Shandalar.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cx0a8jdbgh_ur20140705_art2.jpg)
+![](https://i.ormos.uk/84/74/8474c87d3eb8d9208422d2d41614398c1b9f9a5c3aad5718daedd40721fe3d55.jpg)
 
 Garruk, Apex Predator | Art by [Tyler Jacobson](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Tyler+Jacobson%22%5D)
 
@@ -154,7 +154,7 @@ A light shone inside that was not there before, golden and pure, and Liliana kne
 
 She stopped in the doorway. The angel hovered in the alcove directly opposite, where once an Onakke skeleton had stood with a different metal veil draped over its tusks. Except, instead of an alcove, it was a tunnel's gaping mouth, choked with rubble. Liliana wondered how long the angel had been there, and who or what she was waiting for—Liliana, or some other intruder into this ancient place?
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cx0a8jdbgh_ur20140705_art3.jpg)
+![](https://i.ormos.uk/b4/b5/b4b5e404604aa598f47adfbcfeb9cde1998a10b5cbdacf8ae10cbd813d61326a.jpg)
 
 [Guardian Seraph](https://web.archive.org/web/20140702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardian+Seraph) | Art by [Paul Bonner](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Paul+Bonner%22%5D)
 
@@ -178,7 +178,7 @@ Purely out of spite, Liliana took three more steps in, making sure the angel cou
 
 She punctuated her words with a killing wave of raw necromantic power that flayed flesh from the angel's bones and raised squawks and bellows from animals dying in the forest behind her.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cx0a8jdbgh_ur20140705_art4.jpg)
+![](https://i.ormos.uk/30/d8/30d80862121f6b915b216036470dfebca42fec097d21a49c5931a93bfa8d5fe7.jpg)
 
 [Killing Wave](https://web.archive.org/web/20140702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Killing+Wave) | Art by [Steve Argyle](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve+Argyle%22%5D)
 
@@ -220,7 +220,7 @@ The running ogre fell on his face, but his body sloshed forward as if melted, tu
 
 And every ogre it touched suffered the same deliquescent fate.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cx0a8jdbgh_ur20140705_art5.jpg)
+![](https://i.ormos.uk/1a/a7/1aa705383587f5ae9536c6f91ef37cce3ea8d0938a792e2719caf1652bad6690.jpg)
 
 [Damnation](https://web.archive.org/web/20140702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) | Art by [Kev Walker](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kev+Walker%22%5D)
 
@@ -264,7 +264,7 @@ She moved to stand next to the altar and hesitated, staring down at the veil in 
 
 She laid the Chain Veil on the altar, but kept hold of one edge.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cx0a8jdbgh_ur20140705_art6.jpg)
+![](https://i.ormos.uk/c7/cd/c7cd8a41039f77dd602ab4e2c20c0e265c75aa2e956cddf5b6008e452cae23b5.jpg)
 
 [Carnage Altar](https://web.archive.org/web/20140702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Altar) | Art by [James Paick](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Paick%22%5D)
 
@@ -314,7 +314,7 @@ She fell to her knees and clutched her hands to her ears, trying in vain to sile
 
 She looked up and saw another Onakke skeleton towering over her. Even as she looked, though, it changed—sinews wrapped the bones and tied them together, muscle and organs, blood vessels and finally skin clothed the skeleton until a whole ogre stood above her.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cx0a8jdbgh_ur20140705_art7.jpg)
+![](https://i.ormos.uk/f5/26/f526f8a97a9c08909cc459b7225a29947460cd97eba96b370d46f4d124d2324c.jpg)
 
 Kurkesh, Onakke Ancient | Art by [Slawomir Maniak](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir+Maniak%22%5D)
 
@@ -394,7 +394,7 @@ Aside from her voice, the tomb was still. Silent. She looked around, half expect
 
 As she walked into the Blind Eternities, she wondered if she had taken into herself the one thing she had spent her whole life trying to avoid.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cx0a8jdbgh_ur20140705_art.jpg)
+![](https://i.ormos.uk/c4/ab/c4ab830ac427f67cfd002ffe057a804d2522eae26ab67fe4a7030d21519d4d9c.jpg)
 
 The Chain Veil | Art by [Volkan Baga](https://web.archive.org/web/20140702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan+Baga%22%5D)
 

@@ -72,7 +72,7 @@ Both players kept their opening hands and Game 1 was underway.
 
 **The Games**
 
-**![](http://media.wizards.com/2016/events/gpvan16/r13_Paquette-GPVan.jpg)**
+**![](https://i.ormos.uk/aa/fe/aafee0bc5ac4a3c095f87ac2d1d4d3fdc38abf9654ffde18d13b315f245c8413.jpg)**
 
 Paquette's deck was a White-Black Ally deck that was heavily focused on cohort. His deck was very defensive and his main win condition was the slow burn of [Zulaport Chainmage](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Chainmage). Koch was on a green-white go wide strategy with [Retreat to Emeria](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Emeria) and lots of ways to give +1/+1 counters to his creatures.
 
@@ -88,7 +88,7 @@ The players sideboarded and shuffled up for Game 2 and continued with the friend
 
 “I was starstruck when I met Kai twelve years ago.”
 
-![](http://media.wizards.com/2016/events/gpvan16/r13_Koch-GPVan.jpg)
+![](https://i.ormos.uk/ec/92/ec9240994ec69e78ab291c3972066df078524af5fcd5dfa3617ca903bd5482d2.jpg)
 
 Koch elected to play and began with [Evolving Wilds](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds). Paquette noted that Koch must have taken the [Evolving Wilds](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) pretty early. “Yes, and I almost first picked one,” Koch said. The players agreed that [Evolving Wilds](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds)' value in draft went way up since Oath of the Gatewatch.
 

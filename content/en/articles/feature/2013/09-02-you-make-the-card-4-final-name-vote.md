@@ -69,7 +69,7 @@ archive_source:
   sha256: 59c064e41f9bf842ea0966d4e2a5b33a973c1e7923b95863357ff5e45fa8a6c0
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/features/feat262a_ymtc_card.jpg) 
+![](https://i.ormos.uk/db/d5/dbd5e09becadcf59663114ad5b1b7e5dad92c7350877fffa2328bd9697db1718.jpg)
 
   
 

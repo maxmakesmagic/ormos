@@ -60,7 +60,7 @@ It's a delicate dance that requires not just strong technical knowledge but also
 
 It's a lesson the powerhouse team of ninth-ranked Ari Lax, Cedric Phillips and (fresh off his 10th-place finish at Pro Tour *Magic Origins)* Tommy Ashton know well, and when Lax found himself looking for a team for Grand Prix Detroit and Phillips and Ashton needed a third, the trio was happy to team up for the event. The result was a team with a bulletproof resume, and they were generous enough to allow me to sit with them as they built their decks for the event.
 
-**![](http://media.wizards.com/2015/events/gpdet15/gpdet15_lpa-team.jpg)**  
+**![](https://i.ormos.uk/b4/5f/b45f97e7ecc85edd976d52ac9bfa6d0e9a8ed0bbbdf65a51b090583546c51cfe.jpg)**\
 *Cedric Phillips, Ari Lax, and Tommy Ashton*
 
 **The Build**
@@ -77,7 +77,7 @@ Thus began the dance, with the team looking through nearly every combination: bl
 
 “What is this deck missing?” That was the constant question they asked each other as they built. With so many options at their disposal the point wasn't to simply build powerful decks, it was to build well-rounded decks by using one color to supplement the shortcomings of another.
 
-**![](http://media.wizards.com/2015/events/gpdet15/gpdet15_lpa-building.jpg)**
+**![](https://i.ormos.uk/29/ed/29ed250ab76fcdbbf930588e65fb2728a32db3578e893ac7b6da3634bd2aba9f.jpg)**
 
 With most of the permutations having been seen, the next step was to begin making some hard decisions. That turned into one black-red deck and one blue-red one, and after nearly completing both of those, the team circled back to the final deck: green-white.
 
@@ -85,7 +85,7 @@ That's where things went off the rails. The deck wasn't bad, but it wasn't consi
 
 One of the most difficult things to do when building decks in a pressured-packed team environment with a deadline looming is to know when it's time to go back to the drawing board. As the team stared down two strong decks and one poor one, they decided there was a better way, and as the clock ticked down they dismantled everything they had built in the last 10 minutes
 
-**![](http://media.wizards.com/2015/events/gpdet15/gpdet15_lpa-building-2.jpg)**
+**![](https://i.ormos.uk/ea/62/ea62dc12cd6a89c4e0b70fad627d407d45464c089d51efd50ecd159eb0e5ec46.jpg)**
 
 This time, they started with the white deck, finding that the best way to make use of a trio of two-drop renown creatures was to add some of [Fiery Impulse](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) in their pool. More burn spells and aggressive red creatures filled out the curve, and this time the white deck had both power and a plan.
 

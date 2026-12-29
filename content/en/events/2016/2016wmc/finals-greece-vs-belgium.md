@@ -123,7 +123,7 @@ Ever.
 
 Thankfully for Greece, Chronopoulos's Dredge deck was capable of truly amazing things, and he very quickly assembled a board of multiple [Narcomoeba](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s, [Prized Amalgam](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam)s, and [Bloodghast](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast)s. Reducing Bastogne down to 4 life, Chronopoulos fired off a [Conflagrate](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) for 9 damage and attacked with his 10 total power of creatures on board. Even a 15-point [Nourishing Shoal](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nourishing+Shoal) was not enough to keep Bastogne alive. Very quickly, the Greece National Champion took Game 1 for his team.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161120-2583.jpg)  
+![](https://i.ormos.uk/82/4a/824a5d073e3851453791e0758e61a72df24d7ef7baedb359ed0cb1ebc41abffa.jpg)\
 *Greece National Champion Bill Chronopoulos surveyed his impressive board state.*
 
 Since Papadopoulos had already won the Infect mirror against Vieren, the tournament would be over if Bastogne lost this game. Both decks relied heavily on the graveyard, so a myriad of graveyard hate cards were brought in from both sideboards.
@@ -132,7 +132,7 @@ In Game 2, as Bastogne sculpted his hand with [Faithless Looting](https://web.ar
 
 However, Chronopoulos still had tricks of his own. Dredging back [Life from the Loam](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) to retrieve [Bojuka Bog](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bojuka+Bog) enabled him to clear out Bastogne's graveyard. That effectively gave him more time to rebuild his army. He also found a replacement [Prized Amalgam](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam), which entered the battlefield together with [Bloodghast](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast). Hoping to stop the madness, Bastogne pitched [Simian Spirit Guide](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) for mana to cast Leyline from the Void.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161120-2587.jpg)  
+![](https://i.ormos.uk/32/5e/325e7ccfeecd7815a06ef3c1255daf8efb747cb2d7bf93f11eaa7f4dba0c2e3c.jpg)\
 *Would [Leyline of the Void](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) be enough to protect Jerome Bastogne (left)?*
 
 Leyline from the Void stopped future cards from being put into the graveyard, but didn't prevent Chronopoulos from utilizing whatever was already in there. Because of that, Chronopoulos was confident that he already had all he needed to win. Using [Life from the Loam](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) to retrieve three lands and playing one of them, he unearthed [Scourge Devil](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+Devil) and sent it into the red zone along with [Prized Amalgam](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam) and [Bloodghast](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast). This attack reduced Bastogne from 17 to 6. The Belgians were at the end of their line and used [Anger of the Gods](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) as a last-ditch effort to stay alive. The only way to *not* lose this game was for Chronopoulos to forget [Conflagrate](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) was in the graveyard.
@@ -155,7 +155,7 @@ Together, through thick and thin.
 
 This was a story of blood, sweat, and toil, as well as second chances and redemption, especially for Bill Chronopoulos, who had the title wrested from him two years ago. Congratulations to Nikolaos Kaponis, Panagiotis Papadopoulos, and Petros Tziotis as well, and congratulations to Greece, your 2016 World *Magic* Cup Champions!
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161120-2611.jpg)
+![](https://i.ormos.uk/a9/87/a987329af7d69f1d4694205c74c786ddc7c18c778a61ab21b451a5f95d44a9f1.jpg)
 
 <section class="archive-deck" data-deck id="belgium_seat_a_-_jerome_bastogne_goryos_vengeance">
 <h2>Belgium, Seat A - Jerome Bastogne, Goryo's Vengeance</h2>

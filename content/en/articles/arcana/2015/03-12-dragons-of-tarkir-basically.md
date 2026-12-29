@@ -83,30 +83,30 @@ First, here are the fifteen basic lands in card form:
 
 All very fun to look at (and, soon, to play with), but I also want to call out a few specific pieces of art. This Plains, for example, showcases just how common Dragons are in the world—they're often just seen casually flying around Ojutai temples.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CumkoG8JTp.jpg)
+![](https://i.ormos.uk/ca/ba/caba72d1484a6ec6419a1a9110740ef1b1ba284e98a9ef36bf7b19f0491928b8.jpg)
 
 Plains | Art by [Florian de Gesincourt](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Florian%20de%20Gesincourt%22%5d)
 
 Likewise, in this Island, you can see half a dozen Dragons circling while a storm rages around them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_0qCKjH3pVR.jpg)
+![](https://i.ormos.uk/30/5c/305cb1905ecd70303c08d68f239697537c94c24c72c22fc2ae3c32974885ff00.jpg)
 
 Island | Art by [Florian de Gesincourt](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Florian%20de%20Gesincourt%22%5d)
 
 You can also spot a Dragon in the clouds of this Swamp if you look carefully, but I'm more in love with the moody coloring and the deep purple in the center of the frame.
 
-![](http://media.wizards.com/2015/images/daily/cardart_wZ4lLV5WkC.jpg)
+![](https://i.ormos.uk/a2/75/a2759c04e28f6018072279151fad4149e0a4743c47dd4c351317785b701b4a87.jpg)
 
 Swamp | Art by [Noah Bradley](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Noah%20Bradley%22%5d)
 
 You might have actually seen this Mountain art earlier, with the lava flowing out from its many crags.
 
-![](http://media.wizards.com/2015/images/daily/cardart_fcn1bqaz5R.jpg)
+![](https://i.ormos.uk/6a/1a/6a1a64cd6a4a80eccbce3ed02953e42dd2bb30587f87a63b266ac3e81cdc6e48.jpg)
 
 Mountain | Art by [Titus Lunter](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Titus%20Lunter%22%5D)
 
 Last, but not least, is an imposing fortress of the Dromoka clan on one of the Forests.
 
-![](http://media.wizards.com/2015/images/daily/cardart_hCjsmnTftg.jpg)
+![](https://i.ormos.uk/f8/6e/f86e249e4f15dcd901b1a8d150bf48f8ae4e450511496db36d253b6f588e1fe8.jpg)
 
 Forest | Art by [Sam Burley](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Sam%20Burley%22%5D)

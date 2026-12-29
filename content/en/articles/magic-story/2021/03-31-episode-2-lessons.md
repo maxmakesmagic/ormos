@@ -132,7 +132,7 @@ The lair was surrounded by dark-leaved trees leaning over the divot in the earth
 
 She was looking through her fifth sphere when the sound of wings brought her attention to the sky. Liliana took a deep breath and remembered to adjust her professor's uniform as the shadow of Beledros Witherbloom passed over her.
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_Hsyyd62sDs.jpg)
+![](https://i.ormos.uk/72/98/7298aa642aba3c1635ceefbcd753c5300cb7d0c7a88592e786810313e0700ce0.jpg)
 
 Art by: [Raymond Swanland](https://web.archive.org/web/20210331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raymond%20Swanland%22%5D)
 
@@ -176,7 +176,7 @@ Liliana looked back, but the dragon was still curled up in the side of the crate
 
 Lukka stumbled as he moved across a stony ledge, minding his step along the edge of a sheer cliff. Far below, short grass and scrawny trees held on bitterly to life. His hunger had only gotten worse, tightening his stomach more and more with each shaky step. What little food he'd managed to hunt down was long gone, and he'd run out of water hours ago.
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_bhsyySTts3.jpg)
+![](https://i.ormos.uk/97/34/9734dcfa934727d5aa4de5d2e42c1d5d23e0b63a1f6928a478b48ef71a609845.jpg)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20210331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -202,7 +202,7 @@ Lukka started to raise a hand but stopped himself. He stared at her, the silence
 
 The warm brush of fur caressed his mind as the link between them settled. It had been a while since he used this gentler magic—not for a servant, but a partner. He hadn't even realized how much he'd missed it.
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_suw66sdDSs.jpg)
+![](https://i.ormos.uk/0a/db/0adb1ef022be369689c899809cca470b2c94297a3cb41503514b53fbafd39def.jpg)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20210331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 

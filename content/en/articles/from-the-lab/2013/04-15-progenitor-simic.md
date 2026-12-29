@@ -120,7 +120,7 @@ This is From the Lab, however. Why would we want to settle for an army of our op
 
 The first things that came to mind were the various tribal lords. Creatures like Lord of Atlantis and Lord of the Undead give a bonus to all other creatures of the same type. Although a single Lord of the Undead is a 2/2, a pair of them become 3/3s, three are 4/4s, and so on. The more you have, the bigger they are. After sorting through a number of tribes, including Merfolk, Shapeshifters, and artifacts (with Master of Etherium), the one I went with was Elves. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl243_1_h553p7m9kn.jpg) 
+![](https://i.ormos.uk/65/13/65138c57ad7b6a5d1267ec246daf4498edead7b35b6377b3bde4416e5f71ba52.jpg)
 
 Progenitor Mimic | Art by [Daarken](https://web.archive.org/web/20130415000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daarken%22])
 
@@ -317,9 +317,9 @@ The Elves cast their own Progenitor Mimic and attacked for 6 with the Liege, get
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/16/41/1641f3f98c6da2be2e32e1b04d7e39adff57ec73722ee180b181ff2a26df3889.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130624062833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130706183705/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze) 
+![](https://i.ormos.uk/05/a4/05a4b5c2cfe475afae2de0e1d22b360733b1e08aa0afda7020999bbf8d42722f.jpg) [![](https://i.ormos.uk/99/47/994775f1ec44cbe04bc44b97fd079e1ec6153d8324f19a76d3432a71d93a8eb4.jpg)](https://web.archive.org/web/20130624062833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](https://i.ormos.uk/02/eb/02ebd3da920bc595e5368f17ae8581fd831c4e0d6ab2bd6480093a9cd7a3475b.jpg) ![](https://i.ormos.uk/5e/31/5e31bfa92d39d4025272993aaf7b8de3a7eafdd352c66cababb6a547c82e5bbd.jpg) ![](https://i.ormos.uk/07/0a/070a5f0d4ed8d9d6105147759b2603fd5f21b61c24d546e75ac8537e440eba07.jpg) [![](https://i.ormos.uk/e1/44/e14402933482e8f03181bc2bdd5103e0d3b5cd753b6464e1e0bd9e80c1d28681.jpg)](https://web.archive.org/web/20130706183705/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze)
 
   
   
@@ -329,7 +329,7 @@ The Elves cast their own Progenitor Mimic and attacked for 6 with the Liege, get
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

@@ -85,7 +85,7 @@ Question: how do you split a pile of [Elspeth, Sun's Champion](https://web.archi
 
 Urban decided that splitting the powerful land and counterspell away from the planeswalker was the only solution. Damo da Rosa now had a choice: which pile would he take? 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/pv_r7.jpg)
+![](https://i.ormos.uk/02/b1/02b168c4912918fcc5f4cb8474c71a80859dd9fd9d999c0517c9d849fb48b117.jpg)
 
 *Paulo Vitor Damo da Rosa* 
 

@@ -85,7 +85,7 @@ Of the known planeswalkers, three stand out as having the most of that valuable 
 
 So that leaves the others—the merely mortal, with years rather than millennia of experience walking the planes. They've all got their virtues and their flaws, but if I have to pick one, I'm going to go with Elspeth Tirel.
 
-[![](http://media.wizards.com/images/magic/daily/activity/da641_comic.jpg)](https://web.archive.org/web/20110214185637/http://www.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/124a) 
+[![](https://i.ormos.uk/cf/d5/cfd5388a9e3427a0b7ac44bc479b9b91cb9e73234dd0a269d3a8bd8bb9345116.jpg)](https://web.archive.org/web/20110214185637/http://www.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/124a)
 
   
 

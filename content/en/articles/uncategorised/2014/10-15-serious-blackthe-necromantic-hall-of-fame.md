@@ -104,7 +104,7 @@ Many of black's best creatures appear to do the same thing, but beneath the surf
 
 [Havoc Demon](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havoc+Demon) also has the benefit of eliminating or weakening many of your opponents' death triggers. Have you ever wanted to sweep the board, but couldn't because your opponent controlled a couple of [Wurmcoil Engine](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine)s, and you didn't want to die to those tokens? Just drop [Havoc Demon](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havoc+Demon) before you sweep, and the -5/-5 ability will trigger after your opponents have spawned their tokens, leaving the board all clean and shiny.
 
-![](http://media.wizards.com/2014/images/daily/inline_mphof20141015.jpg)
+![](https://i.ormos.uk/31/fa/31fa1b43deac1f53d4571195b4ed87a9d12aa4a664ddcea141746245ad420260.jpg)
 
 Of course, the way APNAP (active player—non-active player) timing rules work, this won't work if your opponent casts the sweeper on his or her turn. But it is a useful trick nonetheless, and it highlights [Havoc Demon](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havoc+Demon)'s unique capabilities.
 

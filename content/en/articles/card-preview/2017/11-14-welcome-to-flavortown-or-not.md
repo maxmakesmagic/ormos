@@ -62,7 +62,7 @@ render_recovery: []
 ---
 It's not a secret that I love fun. Not just the fun of cracking a booster pack for Sealed or seeing a sweet new card preview, but the fun of playing Commander a bit too late into the night, running a Pauper cube that's been copied and remixed by dozens of enthusiasts, writing a column (right here!) literally titled "Serious Fun" for years—the more different and wild and *un*usual the *Magic* fun, the better I like what's happening.
 
-![Hammerfest Boomtacular](https://media.wizards.com/2017/images/daily/c4rd4r7_UEXVOPR8Ij.jpg)
+![Hammerfest Boomtacular](https://i.ormos.uk/c3/4c/c34c99ac29971a403e3e134067a1bb520447a778ef53542644249b23438dd76f.jpg)
 
 Hammerfest Boomtacular | Art by [Dave Allsop](https://web.archive.org/web/20171114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dave+Allsop%22%5d)
 
@@ -114,7 +114,7 @@ Maybe. We need more numbers.
 
 In *Unstable* Draft, you'll find seven green creature cards with flavor text and eleven without. Across the entire set, it's 48 with flavor text and 56 without. If you're drafting Ineffable Blessing early and can plan accordingly, it isn't tough to swing one way or the other. This is pretty typical of a build-around kind of Draft card, though finding it in the third pack will definitely feel disappointing if you wanted to visit Flavortown.
 
-![](https://media.wizards.com/2017/images/daily/ceTXcoj6pF.png)
+![](https://i.ormos.uk/6f/2d/6f2df59548e8c75612b5b2e4901875540e414702a93dcb8dd2eda543952bead9.png)
 
 But the best part of *Un*\- sets is what you do with the cards afterward. In a format like Commander, many powerful and splashy legendary creatures *don't* have flavor text. Your commander, if you plan to play it repeatedly—see [Rhys the Redeemed](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) or [Derevi, Empyrial Tactician](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Derevi%2C+Empyrial+Tactician)—can be an excellent source of card draw. That said, looking across a lot of decks on [EDHRec.com](https://edhrec.com/) and pulling out all the top creatures yields a mix that's closer to even.
 

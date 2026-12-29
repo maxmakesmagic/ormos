@@ -68,7 +68,7 @@ While today's main event is of course a Sealed Grand Prix, I still decided to qu
 
 "People buy nice shiny cards and some stuff where I really wonder why they are buying it. It's somewhat typical for Limited events; they buy a few Commander cards, they buy a few foils and that's mostly it."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/01-unusual-choices.JPG)
+![](https://i.ormos.uk/9e/ec/9eec78959374ad3bcd5c56c4a5c793cd713d90ff737c78c276ea556976a520a4.jpg)
 
 *This customer seemed to prove what Mick was saying.*
 
@@ -76,7 +76,7 @@ While today's main event is of course a Sealed Grand Prix, I still decided to qu
 
 "We are able to buy a lot of cards, which also makes this worthwhile. Especially after the first few rounds when people start dropping and they then want to get rid of the rares from their Sealed Decks."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/03-jk-entertainment.JPG)
+![](https://i.ormos.uk/8a/b3/8ab3b09cb551cd7687f6fb854d7b3b068edefd029aca6fc133f20608af63662c.jpg)
 
 *Olli from JK Entertainment filled us in.*
 
@@ -84,13 +84,13 @@ While today's main event is of course a Sealed Grand Prix, I still decided to qu
 
 "Fortunately for us, we also have a couple of Legacy cards and those tend to sell well."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/04-mtg-madness.JPG)
+![](https://i.ormos.uk/cf/d8/cfd83c11e67a77f1e915a56a6d32eab40fa1b2aad563057f2cc9dfa34bfc1fb7.jpg)
 
 *Tinus from MTG Madness was busy buying cards.*
 
 "Mostly, we're selling alterations and foil cards this weekend. And we do a lot of buying cards as well, which is all very typical for a Limited event. So nothing out of the ordinary here.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/05-cartapapa.JPG)
+![](https://i.ormos.uk/36/16/36169eb653eadda7a725d38a46dcf610faf4f3a79f90a2542061db7003b78414.jpg)
 
 *Nicolas and Sami from Cartapapa were having a good time.*
 
@@ -100,7 +100,7 @@ While today's main event is of course a Sealed Grand Prix, I still decided to qu
 
 "We also brought plenty of commons which is why we attract a lot of regular customers that are familiar with our great variety. So no, for us, business hasn't been going too slow, my business partner Sami and I are quite happy with our sales so far."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/06-game-keeper-online.JPG)
+![](https://i.ormos.uk/e2/96/e29642e588136f4e61b0ef5a64583ba2de06b9fb0cf06f05e63cf38c25ee46c4.jpg)
 
 *The staff of Game Keeper Online wouldn't mind buying a few more cards.*
 

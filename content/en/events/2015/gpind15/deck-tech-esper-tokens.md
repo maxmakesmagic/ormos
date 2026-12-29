@@ -75,7 +75,7 @@ So what exactly is the deck, and why has it emerged so recently in a field full 
 
 It gets the “tokens” moniker from [Secure the Wastes](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) alongside both [Gideon, Ally of Zendikar](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and [Sorin, Solemn Visitor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor). Alongside a bevy of removal and additional token-makers in [Hangarback Walker](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and [Wingmate Roc](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), the deck can continuously create a board presence while controlling the opponent’s board with a diverse core of removal spells.
 
-**![](http://media.wizards.com/2015/events/gpind15/GP_INDY_15_Perez.jpg)**  
+**![](https://i.ormos.uk/23/a7/23a7f2c86802bae737eeea9cf0f663cce74242dc6151ad95d6bd77fc25e85960.jpg)**\
 *Raymond Perez, Jr. put in weeks of work to tune his Esper Tokens decklist, and it’s paid off with a deep run at Grand Prix Indianapolis.*
 
 The deck has a lot of variety in how it plays out, enabling Perez to take an aggressive or defensive route depending on what’s needed. [Knight of the White Orchid](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid) not only “steals the play” from opponents when on the draw, but it serves as a solid attacker or defender. Similarly, [Secure the Wastes](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) can be fired off early for blockers against the aggressive decks, or held as as instant-speed alpha strike force against a control opponent.
@@ -92,7 +92,7 @@ Given its name, one would guess that [Virulent Plague](https://web.archive.org/w
 
 “I think this deck is really well-positioned. It does things people don’t expect, and it turns the corner extremely quickly. It’s one of the best decks in the format right now.”
 
-**![](http://media.wizards.com/2015/events/gpind15/GP_INDY_15_Perez2.jpg)**  
+**![](https://i.ormos.uk/a8/c9/a8c9eda85eb32326d42a943418771e278ac9890c973bd2471ea14c58525cf1e0.jpg)**\
 *The 2013-14 Rookie of the Year leaned on the power of his token-producing planeswalkers to win his Round 10 feature match against Brandon Burton.*
 
 <section class="archive-deck" data-deck id="esper_tokens__ray_perez">

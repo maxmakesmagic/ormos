@@ -82,7 +82,7 @@ render_recovery: []
 
 *Reasonably* accurately.
 
-![Torens, Fist of the Angels](https://media.wizards.com/2021/images/daily/TPNK99Pm95.jpg)
+![Torens, Fist of the Angels](https://i.ormos.uk/d7/cc/d7ccc60c5d42135d499952a5ad4cfe9d1a6d34e8a3679c19d6451ed47773ff85.jpg)
 
 Torens, Fist of the Angels | Art by: [Justine Cruz](https://web.archive.org/web/20211112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Justine%20Cruz%22%5D)
 
@@ -352,7 +352,7 @@ Answering him were a series of snarls and hisses that seemed to come from everyw
 
 "Torens of Hanweir," said a woman's voice from behind him. He swung around with mace and sword ready to strike, only to be faced with something—someone—completely unexpected. Pushed into the corner of the room was a decrepit bed and, on it, a woman in her bedclothes, the covers bunched up around her as she huddled against the stone wall. Had she been there the whole time?
 
-![Eruth, Tormented Prophet](https://media.wizards.com/2021/images/daily/a82hmsqLPe.jpg)
+![Eruth, Tormented Prophet](https://i.ormos.uk/ef/32/ef32423050539065054a04cc8001142c4ed457605e26978397c1c1b35df83795.jpg)
 
 Eruth, Tormented Prophet | Art by: [Ekaterina Burmak](https://web.archive.org/web/20211112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ekaterina%20Burmak%22%5D)
 
@@ -492,7 +492,7 @@ Smoke rose from the shards curling around Aleksandar's shuddering body. With his
 
 "She is correct," said the gravelly, impossibly low voice escaping Aleksandar's lips. Torens had heard of entities that could possess bodies and minds—demons for sure, but certain spirits of the long dead as well. "You may call me Umbris." It took a step backward and motioned to the floor where a small, raised ring of metal etched with runes encircled its feet. Torens was no wizard, but he could hazard a guess as to what kind of magic was at play: a binding circle of cold iron preventing escape.
 
-![Parasitic Grasp](https://media.wizards.com/2021/images/daily/PNQ1bRkYlD.jpg)
+![Parasitic Grasp](https://i.ormos.uk/ad/99/ad994ef247efb573517bc8a09aabbdf382b5bafea4d9659361bea014d5a0d32b.jpg)
 
 Parasitic Grasp | Art by: [Rovina Cai](https://web.archive.org/web/20211112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Rovina%20Cai%22%5D)
 
@@ -616,7 +616,7 @@ Climbing the hill toward them was Umbris in Aleksandar's body, a wide smile on h
 
 "It is time," said Umbris. "There is so much of this land I yearn to see."
 
-![Umbris, Fear Manifest](https://media.wizards.com/2021/images/daily/BM9Vs7cMG8.jpg)
+![Umbris, Fear Manifest](https://i.ormos.uk/70/8c/708cc61b8d824efc6f1c953382ace54d239d034d12e38426c124d5f0604e295d.jpg)
 
 Umbris, Fear Manifest | Art by: [Daarken](https://web.archive.org/web/20211112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 

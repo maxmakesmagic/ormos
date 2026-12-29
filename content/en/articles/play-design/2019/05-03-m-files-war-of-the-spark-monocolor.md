@@ -60,7 +60,7 @@ archive_source:
   sha256: df0dc7aa30329e43c548c62911bac0b0689b66583606da32abdec319879df79a
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/Mfiles2018.jpg)
+![](https://i.ormos.uk/fa/f7/faf79626a378410ba865c72ccca355ae4ee29d8e8d0c3380b5f181e2b713999e.jpg)
 
 Greetings, fellow development enthusiasts. Our latest and greatest expansion set, *War of the Spark*, is finally out, and I am here to give you a look behind the mysterious Chain Veil of design, development, and whatever other fun dev words you've heard before!
 
@@ -74,51 +74,51 @@ Speaking of commentary, let's meet our cast of Wizards who have graced these car
 
 ![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)**DGH** – Dave Humpherys, lead set designer
 
-![](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg)**DSJ** – Donald Smith, Jr., play designer
+![](https://i.ormos.uk/39/86/3986c2b117d52443524155fb683f803dfed074d3c8a6a7b491c36c132f752b92.jpg)**DSJ** – Donald Smith, Jr., play designer
 
-![](https://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg)**TOMR** – Tom Ross, former play designer
+![](https://i.ormos.uk/82/03/8203e54721fc4f012b32f121c1bbfb3c79d07e591c5e1d71d45433029e629cc1.jpg)**TOMR** – Tom Ross, former play designer
 
-![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**ELI** – Eli Shiffrin, rules manager
+![](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg)**ELI** – Eli Shiffrin, rules manager
 
-![](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg)**ALLI** – Allison Medwin, digital product manager
+![](https://i.ormos.uk/af/ad/afad134c39a8069844fd333432659cc60d7d6b9581524321fb4ae35e443bbc9e.jpg)**ALLI** – Allison Medwin, digital product manager
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK** – Matt Tabak, senior editor
 
-![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, play designer
+![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg)**MDT** – Melissa DeTora, play designer
 
 ![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)**AF** – Aaron Forsythe, senior director of R&D
 
 ![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, lead play designer
 
-![](http://media.wizards.com/2019/images/daily/authorpic_peterlee.jpg)**PTL** – Pete Lee, former lead exploratory designer
+![](https://i.ormos.uk/4f/3a/4f3aa2e2a1e19b915eadfaf9bc9ed852d08c638ae80c921d9519889c1006bfce.jpg)**PTL** – Pete Lee, former lead exploratory designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF** – Ethan Fleischer, designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg)**EEF** – Ethan Fleischer, designer
 
 ![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG** – Mark Globus, former director of product design
 
 ![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg)**DOUGB**: Doug Beyer, lead writer
 
-![](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg)**GJ** – Glenn Jones, editor
+![](https://i.ormos.uk/5c/bf/5cbfaea6502ae9342b6d573f9edd9b8ccac53be3a0cd16066f3c4780e4e7397c.jpg)**GJ** – Glenn Jones, editor
 
-![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg)**ABRO** – Andrew Brown, play designer
+![](https://i.ormos.uk/ae/44/ae44f5efd1b347b79dac49271ca1bb3fe5f3043d0369f06e99b86aa894d36fc6.jpg)**ABRO** – Andrew Brown, play designer
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, play designer
 
-![](http://media.wizards.com/2019/images/daily/Authorpic_Paul-Cheon.jpg)**PC** – Paul Cheon, play designer
+![](https://i.ormos.uk/38/4d/384d54b425483f8dec5ab2f5eade8939ef8377f5add7bcf7260b1674c5ac7335.jpg)**PC** – Paul Cheon, play designer
 
 ![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)**ERIK**: Erik Lauer, set designer
 
 ![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV** – Gavin Verhey, product designer
 
-![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg)**NKM**: Nat Moes, former editor
+![](https://i.ormos.uk/58/18/58182c8f04c91d292b0c044d72c2c3a5c48f40a95f28905aeed0ac4f507059d4.jpg)**NKM**: Nat Moes, former editor
 
 ![](https://i.ormos.uk/4d/df/4ddf17870927d1fa29f7c99e3b74f59ad7b39456776c837fd321939967d75c7b.jpg)**MT** – Mike Turian, principal product designer
 
-![](https://media.wizards.com/2019/images/daily/authorpic_Dan-Burdick.jpg)**DBURD** – Dan Burdick, former play design manager
+![](https://i.ormos.uk/bb/51/bb512a638f0021d8fe3b4f1ad049759a64ce62ed693cc19982d1e841c5f95c9b.jpg)**DBURD** – Dan Burdick, former play design manager
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ** – Mons Johnson, Duel Masters lead developer
 
-![](https://media.wizards.com/2018/images/daily/authorpicM_Dan-Musser.jpg)**DMUS** – Dan Musser, play designer
+![](https://i.ormos.uk/85/af/85af9384b993c201d89b83c6d7a339df4e96bd1ec5030b95718b98f9c41dab33.png)**DMUS** – Dan Musser, play designer
 
 * * *
 

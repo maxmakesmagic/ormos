@@ -301,7 +301,7 @@ This deck also does a particularly good job of not caring about [Crux of Fate](h
 
 Another entry in the "resilient threat" category is this particular combo:
 
-![](http://media.wizards.com/2015/images/daily/DeathmistRaptor+DenProtector.png)
+![](https://i.ormos.uk/30/64/30644f8cdb4223be9dae62ad08b7a7f2a3a4ef058085c550c85ffb7afd5cd78c.png)
 
 Current Esper builds have very few ways to deal with a [Deathmist Raptor](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) permanently, and recurring Raptors is a legitimate way to fight Esper as a result (as a side note, this is part of the reason I like 1 [Perilous Vault](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault) in the sideboard of Esper). Esper can't really ignore 3/3 Deathtouch attackers, and Raptor attacks into Dragons without fear. Once a Raptor or two has died, morphing and flipping a [Den Protector](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) leads to untold amounts of value, and I've even seen two [Den Protector](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector)s loop to continue getting back Raptors.
 

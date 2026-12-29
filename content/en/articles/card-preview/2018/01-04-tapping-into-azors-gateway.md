@@ -447,7 +447,7 @@ With all the extra life, having time to transform the Gateway is easy. Once you 
 
 Plus there's got to be room to fit Azor, the Lawbringer into this [Oloro, Ageless Ascetic](https://web.archive.org/web/20180104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oloro%2C+Ageless+Ascetic) deck. They're going to be BFFs for sure.
 
-![](https://media.wizards.com/2017/images/daily/zelWXsznoj.png)
+![](https://i.ormos.uk/2f/81/2f81d7799addec356093d7e22419e37fa87e40c3606ff1f23a72bc8d95361b7f.png)
 
 Ultimately, long-game payoffs and filtering cards will always lend themselves to more controlling decks, even in a slower format like Commander. If you have a friend who likes to use these kinds of effects—or you need a new way to up the ante in your own deck—then Azor's Gateway demands your attention.
 

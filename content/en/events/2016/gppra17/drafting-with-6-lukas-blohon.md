@@ -61,7 +61,7 @@ render_recovery:
 ---
 Pro Tour *Eldritch Moon* Champion Lukas Blohon, currently ranked 6th in the Top 25 rankings, is widely considered to be one of the best players in Europe. Yesterday, he went 8-1 in the Sealed portion, putting him in a good position to add another Grand Prix Top 8 to his résumé if he could navigate the draft tables just as well. 
 
-![](http://media.wizards.com/2017/events/gppra17/%286%29-Lukas-Blohon-drafting-at-the-feature-table.jpg)  
+![](https://i.ormos.uk/d6/de/d6deec74742a8babead754ac2de27d5e785e29ebdd37695a9594ec482ca20e3e.jpg)\
 *(6) Lukas Blohon drafting at the feature table.* 
 
 # Pack 1
@@ -92,7 +92,7 @@ Indeed, after the second pack, Blohon had a good amount of playables, a reasonab
 
 The commons and uncommons that Blohon saw in the *Kaladesh* booster were of terrible quality. It was somewhat salvaged by the [Smuggler's Copter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) that he opened and the other 2-drops that he picked up, but it wasn't great. "I'm playing nineteen cards from *Aether Revolt* and six cards from *Kaladesh*," Blohon mentioned after he handed in his decklist. 
 
-![](http://media.wizards.com/2017/events/gppra17/%286%29-Lukas-Blohon-building-the-deck.jpg)  
+![](https://i.ormos.uk/1c/96/1c96f1289f1732ac629a8aa985c3c935d950956e55b7957c92f50701f98eccf5.jpg)\
 *(6) Lukas Blohon building the deck.* 
 
 Blohon registered the following 40 cards.
@@ -159,7 +159,7 @@ With that final remark, Blohon touched on a general theme I've seen so far in th
 
 And as Blohon showed, 15 lands is an option as well. You need a lot of Implements and non-land mana sources, but it can sometimes be the correct amount.
 
-![](http://media.wizards.com/2017/events/gppra17/When-asked-for-a-face-and-a-thumb-to-describe-his-deck,-Blohon-expressed-happiness.jpg)  
+![](https://i.ormos.uk/07/33/073310dd9db12941c24492b0f2943cfe07d768c955668532ac4b42a1d6f8cc79.jpg)\
 *When asked for a face and a thumb to describe his deck, Blohon expressed happiness.* 
 
 The rounds were not kind to Blohon as he hoped, however. He had to settle for an 0-3 record and found himself out of Top 8 contention.

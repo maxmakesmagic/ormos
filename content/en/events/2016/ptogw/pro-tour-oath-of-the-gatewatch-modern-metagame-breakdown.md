@@ -55,12 +55,12 @@ render_recovery: []
 Pro Tour *Oath of the Gatewatch* reintroduces a revitalized Modern format. Modern has undergone some huge changes with the banning of [Summer Bloom](https://web.archive.org/web/20160205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom) and [Splinter Twin](https://web.archive.org/web/20160205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin). There's huge opportunity for innovation with the format's two most popular combo strategies out of the mix. Let's see what decks the best players in the world brought to battle with on the game's biggest stage!  
   
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_breakdown_deckstyle.png)
+![](https://i.ormos.uk/43/9f/439f6ac008b3fc40a2d31e2a6b3e435e1714d80cbb44333c51f7c0f82fd0670a.png)
 
 If we count Burn and Eldrazi as aggro decks, then the aggressively bent strategies account for nearly half of the Modern metagame here at Pro Tour *Oath of the Gatewatch*. Combo strategies in a wide variety of forms account for about a third of the field. Once dominant midrange and control decks have encountered difficulty in pinpointing what their opponents would look like and have, expectedly, showed up in much smaller numbers than they might have at previous Modern Pro Tours.  
   
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_breakdown_deckbreakdown.png)
+![](https://i.ormos.uk/86/65/8665585580d2bf90d77e12f2c11055daf3e7026da90bca72e2b2d7fcc14feaa5.png)
 
 Affinity and Burn were the most played decks by a very wide margin, with 51 players apiece.
 

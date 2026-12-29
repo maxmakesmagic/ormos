@@ -102,7 +102,7 @@ render_recovery:
 ---
 For an excellent Pro Tour, you will need the following ingredients:
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_protourrecipe.jpg) 
+![](https://i.ormos.uk/c3/fa/c3faa573cea0ef13bddf31928e4e8b8120749e6c66a15038b7731892f826d51d.jpg)
 
   
   
@@ -127,7 +127,7 @@ If you make it to the very top of the game in any given season of play, you get 
 
 Heading the list right now is the 2012–2013 Player of the Year Josh Utter-Leyton, who took the title by 10 clear points from 2nd-place finisher Tom Martell, also of the United States. As you work your way down the list of Platinums, you're really dealing with the cream of the recent crop.
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_jul.png) 
+![](https://i.ormos.uk/7d/5a/7d5a1698e090fdcc39a1171bbc71c7fe4203332c4e4656d6b93711887bbb335e.png)
 
 *2012-2013 Player of the Year, Josh Utter-Leyton* 
 
@@ -135,7 +135,7 @@ Heading the list right now is the 2012–2013 Player of the Year Josh Utter-Leyt
 
 There are former Players of the Year here, like 2011 winner Owen Turtenwald, 2009 and 2012 champion Yuuya Watanabe, and another Japanese great—Shuhei Nakamura—winner of Player of the Year in 2008. Half of the sixteen Platinums have the highest level of silverware decorating their mantelpiece, as Pro Tour or World Champions: Stanislav Cifka, Brian Kibler, Tom Martell, Makihito Mihara, Luis Scott-Vargas, Shahar Shenhar, Ben Stark, and Craig Wescoe. That leaves the likes of Willy Edel of Brazil; Martin Juza of the Czech Republic; plus Reid Duke, David Ochoa, and Eric Froehlich of the USA with their stacked career highlights of Grand Prix titles and Pro Tour Top 8s.
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_turtenwaldwatanabenakamura.jpg) 
+![](https://i.ormos.uk/48/bd/48bd7abb92834824e33535f07c3744f329a3d92dbe2c4aee3f339006a6fb59ae.jpg)
 
 *Turtenwald, Watanabe, Nakamura* 
 
@@ -149,11 +149,11 @@ One of the emerging storylines in Dublin will be whether the reigning Player of 
 
 They may not have had the perfect 2012–13 season, but the Gold members of the Pro Players Club can boast a wealth of experience and a bulging trophy cabinet. The group is headlined by five champions: Shouta Yasooka, the 2006 Player of the Year; David Sharfman, [Pro Tour Nagoya](/en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya) winner in 2011; Alexander Hayne, the Canadian who famously took his "miracles" deck to victory at [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) in 2012; Samuele Estratti, the extravagant Italian who took home the first Modern Pro Tour title in [Philadelphia in 2011](/en/events/2011/ptphi11/estratti-starts-modern-revolution-in-philly); and Paul Rietzl, who piloted a hyper-aggressive deck to victory in [Pro Tour Amsterdam 2010](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam). 
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_yasookasharfmanhayne.jpg) 
+![](https://i.ormos.uk/be/62/be62854b409a8ddd1549f751ed3a208d1cf9b85980750f915aa9d995eb9c8aae.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_estrattitietsl.jpg) 
+![](https://i.ormos.uk/73/d2/73d2b3ce1022e148ff8b781c42b77516b6529872b4260f7d829360c81b8bc5f2.jpg)
 
 *Yasooka, Sharfman, Hayne  
 Estratti, Rietzl* 
@@ -174,7 +174,7 @@ All across the world, thousands of players have been competing in Grand Prix tou
 
 ### Hundreds of Pro Tour Qualifier winners
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_ptqs.jpg)
+![](https://i.ormos.uk/dd/bb/ddbb2844f721b8a9e4a9c9ab7116d0a6e9307b48e48342668c95c32d6c682ccd.jpg)
 
 For most of us, the dream of playing on the Pro Tour is most likely to come true by winning our local Pro Tour Qualifier. While "local" may mean hundreds of miles and crossing into neighboring countries, we travel week in, week out, in our thousands, to battle for the fabled "blue envelope" that signifies our invitation to the party. Wherever you are in the world, winning a PTQ is an incredible feeling, not least because it's tough to accomplish. Nobody ever won a PTQ by accident, and a quick trawl through a list of winners makes me feel very sorry for some of the people who had to play in the finals. Somebody couldn't get past [Pro Tour San Diego 2007](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego) winner Jacob van Lunen. [Team World Champion](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) Nico Bohny ended somebody's run at the final hurdle. Someone found former Platinum Pro Thomas Holzinger of Austria in the way—and that PTQ was in Italy! 
 
@@ -186,7 +186,7 @@ Last time around, they came close. As you'd expect, many of the Top 25 from [Pro
 
 ### **Magic Online** Championship Series Players
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_mtgo.jpg)
+![](https://i.ormos.uk/3a/a6/3aa68983f5f813c93c9e582d4f755c06ea7135f66db761b9f92315aa602b31f4.jpg)
 
 Looking to turn point-and-click into shuffle-and-deal with equal success, there are some terrific technical players among the MOCS brigade. Watch out for [MOCS Champion](/en/events/2013/mocs12/butakov-tramples-his-way-past-the-opposition) Dmitriy Butakov of the Russian Federation; Canada's David Caplan; [Grand Prix Portland](/en/events/2013/gppor13/its-pardee-time) winner Sam Pardee; Hannes Kerem of Estonia; and another [Grand Prix winner](/en/events/2013/gpkc13/manfield-is-the-rite-man-for-kansas-city) this year, Seth Manfield. 
 
@@ -212,7 +212,7 @@ Ben Stark.
 
 Luis Scott-Vargas.
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_jensenstarklsv.jpg) 
+![](https://i.ormos.uk/b4/c2/b4c216736cd3780a895f13d5f8725ce18d9604c169dc3a67948df10039490734.jpg)
 
 *Jensen, Stark, LSV* 
 
@@ -228,7 +228,7 @@ Speaking of Sunday, every Pro Tour is a three-day affair—we just can't squeeze
 
 Every Pro Tour has its own special charm, but it's been quite a while since I've heard so much excitement among the players for visiting a city as for Dublin this week. It's not surprising—Dublin's great, not least because the people are so welcoming. If you watched the Irish in action during the [World **Magic** Cup](/en/events/2013/wmc13/levy-du-soleil-en-france) from Amsterdam earlier this year, you know what I'm talking about. It's going to be some seriously good times. 
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_dublinfromtheliffey.jpg) 
+![](https://i.ormos.uk/66/1e/661e89faaffae0746186d64336ef5aa5187ae51ddf73ec0de2b36187dc38acba.jpg)
 
 *View of beautiful Dublin, from the River Liffey (courtesy Bonnie Bruenderman)* 
 
@@ -250,7 +250,7 @@ Whatever way you slice it, Standard is going to be tremendous.
 
 On Friday and Saturday morning, we'll open our coverage with three rounds of *Theros* Booster Draft. You'll get to see a player make all his or her picks live, and go through a full table of information with the website Draft Viewer. Although the majority of the rounds are Constructed, it's almost impossible to make the Top 8 on Sunday without at least an even 3–3 record in the two drafts. And remember, on Friday morning at every draft table, somebody's going to finish 0–3 and be that close to elimination... 
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_boosters.jpg) 
+![](https://i.ormos.uk/d8/18/d8184a9fb24526cff5a4d98fa2c4cd643d72857a7614261ef0c14da5609e31c3.jpg)
 
   
 
@@ -300,14 +300,14 @@ See you all later this week, either on the webcast, or live in the hall. And, as
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_PTPre_Details_Static.png)](/en/events/2013/theros13/pro-tour-theros-event-information) 
+[![](https://i.ormos.uk/a2/62/a262cbd00ba6b4b1110837c9ce311f8c8ee2076427edd36e13a124c251c3b534.png)](/en/events/2013/theros13/pro-tour-theros-event-information)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

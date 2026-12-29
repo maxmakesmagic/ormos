@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The *Arena Cube* returns December 13, 2022, until January 1, 2023 with a refreshed card list!
 
-![The Arena Cube Draft, December 13, 2022–January 1, 2023](https://media.wizards.com/2022/images/daily/h2d9de8kk7g.jpg) 
+![The Arena Cube Draft, December 13, 2022–January 1, 2023](https://i.ormos.uk/29/e7/29e78ada64ecbdc9f9cfa60f66e61f5869402de0cf81b9cf0e8e296cc233554a.jpg)
 
 In the *Arena Cube*, you open and pass around packs like a typical draft, but the card pool isn't from a single *Magic* set, but rather a selection of some of the best cards available in *MTG Arena*. You can view the complete card list below to plan your strategies.
 

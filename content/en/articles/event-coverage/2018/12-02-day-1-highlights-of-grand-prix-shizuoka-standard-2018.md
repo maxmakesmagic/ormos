@@ -46,11 +46,11 @@ render_recovery: []
 ---
 This weekend, a whooping 1960 players took part in the Standard Grand Prix. After eight rounds of Standard Constructed, the field was whittled away to just a fraction of that. With the [Legacy Grand Prix in the books](/en/articles/event-coverage/2018/12-01-top-stories-of-grand-prix-shizuoka-legacy-2018), let's take a quick tour of the other half of the room!
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day1_Opening.jpg)
+![](https://i.ormos.uk/f9/a1/f9a1b5a56109ff54ea7e9ed95111405629f9d0414dfe04c90252081799504ffb.jpg)
 
 # Glory For Your Guild
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day1_GuildMission1.jpg)
+![](https://i.ormos.uk/ae/c6/aec6b6520476f0f986f6292ad97e946ea502f65e9518f40c03c6edeff148574e.jpg)
 
 This weekend, Grand Prix goers were entertained with a thematic event which gave them a greater sense of identity on the plane of Ravnica. Big Magic, the tournament organizers, came up with a four-day event which encouraged players to join one of the five guilds in Guilds of Ravnica and fight for the glory of their guild.
 
@@ -64,7 +64,7 @@ To participate, all you needed to do was to register for the event by paying a m
 > 
 > — ???????????????????????????????????? ???????????? #GP静岡 #GPShizuoka (@goberthicks) [November 29, 2018](https://twitter.com/goberthicks/status/1067989249440522241?ref_src=twsrc%5Etfw)
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day1_GuildMission2.jpg)
+![](https://i.ormos.uk/4a/2d/4a2dfc3ca2fb04921aaf37886285cdacb45cab7ff9be7216b209ed2fa7c8b6e9.jpg)
 
 > 【MTG】You are a Planeswalker that visiting Ravnica. We will join each guild at reception and give you a can badge when joining.(first 200 players in each guild). Clear 10 quests,and lead your guild to victory all together!（2/4）[#gpshizuoka](https://twitter.com/hashtag/gpshizuoka?src=hash&ref_src=twsrc%5Etfw) [#GUILDMISSION](https://twitter.com/hashtag/GUILDMISSION?src=hash&ref_src=twsrc%5Etfw)[https://t.co/DGQ9DU7PFE](https://t.co/DGQ9DU7PFE) [pic.twitter.com/UVoMvKMdPd](https://t.co/UVoMvKMdPd)
 > 
@@ -77,7 +77,7 @@ To participate, all you needed to do was to register for the event by paying a m
 
 As a newly-recruited minion, what do you need to do to help your guild "win the day”? Well, it turns out there're a total of ten missions you need to fulfill and you'll gain points for your guild as you unlock these challenges one by one.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day1_GuildMission3.jpg)
+![](https://i.ormos.uk/4b/19/4b19ce930464f0ef8c85b671758fa7ee55278ae874818c55e0c1a1335fd2e66f.jpg)
 
 Interestingly, the mighty Selesnya Conclave won on both Thursday and Friday, and I was even told that Selesnya consisted of the fewest members on Friday! Trostani must be so proud!
 
@@ -87,16 +87,16 @@ Interestingly, the mighty Selesnya Conclave won on both Thursday and Friday, and
 
 It's been a while since this question was that hard to answer. With so many different viable archetypes in the healthiest metagame in years, players were spoiled with choice when it came to their deck choice. Sometimes, it only boiled down to which cards you like the most, or which colors you liked the most. We sought out two Pro Tour Champions in the room for their opinions.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day1_GregoryOrange.jpg)  
+![](https://i.ormos.uk/fe/9c/fe9c439f032281a20345c9f7b3994579f415a5f01dd90046029350b25b4bf648.jpg)\
 *Pro Tour 25th Anniversary Champion, Gregory Orange.*
 
 For Pro Tour 25th Anniversary Champion and Platinum Pro, Gregory Orange, he did not try to conceal his love for [Teferi, Hero of Dominaria](https://web.archive.org/web/20181202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Hero+of+Dominaria). "I'm playing Jeskai Control today, because of, well, Teferi," he declared as-a-matter-of-factly, "I have been playing Jeskai Control since the beginning of the season and it's a great deck."
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day1_Jeskai.jpg)
+![](https://i.ormos.uk/5d/bf/5dbfe1954174a507e9c3d4eb0f3be3eaf733d66d41c41f437ecc98c45c9932de.jpg)
 
 On the other side of the spectrum, Pro Tour Battle for Zendikar Champion Kazuyuki Takimura had different thoughts. Not wanting to play even a single white card, blue card, or red card, he opted for Black-Green Explore this weekend.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day1_KazuyukiTakimura.jpg)  
+![](https://i.ormos.uk/a7/8f/a78f8b143f2447a6cc488c49ce59643e3051403b02b88e900abce1ddf70c9d8b.jpg)\
 *Pro Tour* Battle for Zendikar *Champion, Kazuyuki Takimura.*
 
 "The deck is probably the best deck in the format. It has a strong early game, and it also has a strong late game. It's good early, and it's good late, so the flexibility and power is there." When asked what his best and worst matchups were, he pondered for a bit before replying "White Weenie” and "Mono-Blue Aggro".
@@ -105,7 +105,7 @@ On the other side of the spectrum, Pro Tour Battle for Zendikar Champion Kazuyuk
 
 It's interesting that two Pro Tour Champions have such a different opinion on what the best deck in the format is. In addition to Jeskai Control and Black-Green variants, there was also Boros Angels, Izzet Drakes, Mono-Red Aggro (oooh, don't you love [Experimental Frenzy](https://web.archive.org/web/20181202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experimental+Frenzy)?), Selesnya Tokens, and even Esper Control!
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day1_Esper.jpg)
+![](https://i.ormos.uk/92/f8/92f88db5d42ba561a7b61c31a7451bf2e3db367772a4e251af3d8098a0cf6c06.jpg)
 
 Both Pro Tour Champions were 6-1 going into the final round of the day, meaning that they were locked up for Day 2, and were well-poised to make the Top 8. What decks will make it through to Day 2 and what will the metagame look like tomorrow? We'll have to wait and see!
 
@@ -115,7 +115,7 @@ Day 1 of Grand Prix Shizuoka (Standard) 2018 is done! A whopping 1960 hopefuls c
 
 The thirteen players with unblemished records were Kosuke Nakamoto, Toshiki Okai, Liu Xuan, Kazuhiro Noine, Masayasu Tanahashi, Ryosuke Urase, Uta Suzuki, Nobuaki Azuma, Taiga Tsujikawa, Syuusuke Yamada, Hiroaki Nuruki, Shimazu Yoshiko, and Takuya Natsume!
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day1_UndefeatedBIG.jpg)
+![](https://i.ormos.uk/0f/f4/0ff499ad18d02a94d3051875315bcfdc78a5c070b66495dc07fad2d1d08afd71.jpg)
 
 Close behind were Grand Prix Chiba 2016 Champion Kentaro Yamamoto, Pro Tour 25th Anniversary Champion Gregory Orange, reigning China National Champion Liu Yuchen, former Philippines National Champion Richmond Tan, former Japan National Champion Kenta Harane, as well as Pro Tour Hall of Famer Yuuya Watanabe, all at impressive 7-1 records!
 

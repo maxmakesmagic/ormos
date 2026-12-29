@@ -76,7 +76,7 @@ Oops.
 
 He blocks. You have a [Titanic Growth](https://web.archive.org/web/20161223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) in your hand that you just drew. What do you do?
 
-![](http://media.wizards.com/2016/images/daily/BB20160901_Growth.png)
+![](https://i.ormos.uk/9c/1e/9c1e5a981cac720dc531e0dec2d486f071478faf70a04629cd804ec1e3daf0e7.png)
 
 What's your answer? Hold that thought.
 
@@ -134,7 +134,7 @@ In the first example, if you evaluate the board state snapshot in that moment, i
 
 Here's a scenario for you to look at:
 
-![](http://media.wizards.com/2016/images/daily/BB20160901_Baloth.png)
+![](https://i.ormos.uk/0e/13/0e13c43956e500bfa093798d8a92a5f5d9f8c2f5c875274320b908393be077d9.png)
 
 Regardless of why this happened, it did. You attacked and then immediately realized you made a mistake. You're about to lose your [Enormous Baloth](https://web.archive.org/web/20161223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth) to that [Typhoid Rats](https://web.archive.org/web/20161223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats)!
 

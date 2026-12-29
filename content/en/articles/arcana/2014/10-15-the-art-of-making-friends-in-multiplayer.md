@@ -64,7 +64,7 @@ What we *didn't* do was look at art descriptions, so here are some from a variet
 
 # Crackling Doom
 
-![](http://media.wizards.com/2014/images/daily/cardart_cracklingdoom.jpg)
+![](https://i.ormos.uk/8f/e5/8fe5bb607776cfad4f9e2025c5a7b2a058b55f8706b42d4e660c4eeb6d204059.jpg)
 
 [Crackling Doom](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) | Art by [Yohann Schepacz](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Yohann%20Schepacz%22])
 
@@ -77,7 +77,7 @@ Clan: Mardu
 
 # Duneblast
 
-![](http://media.wizards.com/2014/images/daily/cardart_duneblast.jpg)
+![](https://i.ormos.uk/33/3a/333afcb179d774f02b5996c665e1cf861c2d543abf09f26cecf095f2f67b579d.jpg)
 
 [Duneblast](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Ryan%20Alexander%20Lee%22])
 
@@ -92,7 +92,7 @@ Clan: Abzan
 
 # Siege Dragon
 
-![](http://media.wizards.com/2014/images/daily/cardart_siegedragon.jpg)
+![](https://i.ormos.uk/20/76/2076bd5e0fe261eb065f278701dd10989acca253327de15e80be0aa2723f7a51.jpg)
 
 [Siege Dragon](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Dragon) | Art by [Karl Kopinski](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Karl%20Kopinski%22])
 
@@ -106,7 +106,7 @@ NOT PART OF ANY SPECIFIC SETTING
 
 # Siren of the Silent Song
 
-![](http://media.wizards.com/2014/images/daily/cardart_sirenofthesilentsong.jpg)
+![](https://i.ormos.uk/67/20/6720fae6b3e74480aef926907dfae912e69ecee38422625bf303e91cd7915bda.jpg)
 
 [Siren of the Silent Song](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+of+the+Silent+Song) | Art by [Anthony Palumbo](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Anthony%20Palumbo%22])
 

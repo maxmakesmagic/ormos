@@ -50,7 +50,7 @@ The lightning-strike amateur Mark Lovin with defensive Blue-White against the jo
 
 Lovin was a competitive amateur back in the early 2000s, but heeded the call of Grad School in 2006. His last event was Grand Prix Toronto in that year, his first Grand Prix Day 2 that lead to a Top 4 finish. He's made his second Day 2, and is looking to make this a repeat performance.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r11_lovin.jpg)
+![](https://i.ormos.uk/ac/06/ac0680e143a574519e794fa1eefb0d443b909728dacc656135d73782be8d9e0d.jpg)
 
 *Mark Lovin*
 
@@ -64,7 +64,7 @@ Manfield 1 - Lovin 0
 
 Game two looked like it was more in Lovin's favor, despite a mulligan to six. He played out a wall of [Yoked Ox](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yoked+Ox), [Omenspeaker](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker) and Travelling Philosophers, forcing Manfield's army of 2/1's to stay home. Next came a bestowed [Nimbus Naiad](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) on the Philosophers, giving Lovin a flying 4/4 to take chunks out of Manfield's life total. [Insatiable Harpy](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Harpy) from Manfield was met by a [Coastline Chimera](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastline+Chimera), and now it seemed that Manfield's only route to victory was his [Tymaret, the Murder King](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tymaret%2C+the+Murder+King).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r11_manfield.jpg)
+![](https://i.ormos.uk/5e/76/5e76114313444227c3f2ef0bce8444acd7db5f9478f4a66783f6e089d0937202.jpg)
 
 *Seth Manfield*
 

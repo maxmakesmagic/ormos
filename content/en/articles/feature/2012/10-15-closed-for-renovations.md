@@ -85,8 +85,8 @@ You can always email me your feedback by using the link below, or reach out to m
 *Editor-in-Chief of DailyMTG.com*  
 [@TrickMTG](https://twitter.com/trickmtg)
 
-![](http://media.wizards.com/images/magic/daily/footers/PRE_PT_RTR_ArticleFooter_TopLeft.jpg) [![](http://media.wizards.com/images/magic/daily/footers/PRE_PT_RTR_ArticleFooter_Button01_Static.jpg)](/en/events/2012/returntoravnica12/pro-tour-return-to-ravnica-event-information) ![](http://media.wizards.com/images/magic/daily/footers/PRE_PT_RTR_ArticleFooter_BottomLeft.jpg) 
+![](https://i.ormos.uk/6f/04/6f04e2aab7a7818d440a2c5adc42e479fc7f2cfa9423dfef971cc7771f40f3db.jpg) [![](https://i.ormos.uk/65/d0/65d068587f578426e91b79a177144e4915714bd5145c7ff4363b03569076e46b.jpg)](/en/events/2012/returntoravnica12/pro-tour-return-to-ravnica-event-information) ![](https://i.ormos.uk/dc/2b/dc2b9f3b87a5c81c8a97d20ad852717a1f576d773a56dc9060298a680242d9e2.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/PRE_PT_RTR_ArticleFooter_Middle.jpg)
+![](https://i.ormos.uk/64/c8/64c885d57e697b33f1669c370a8220ba6d15825503dff4bd4a4553ae8e5edbd5.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/PRE_PT_RTR_ArticleFooter_TopRight.jpg) [![](http://media.wizards.com/images/magic/daily/footers/PRE_PT_RTR_ArticleFooter_Button02_Static.jpg)](https://apps.facebook.com/magicfantasyprotour/)
+![](https://i.ormos.uk/28/25/2825999f7b4e6f30d08e52e08407d393679adb4188c267f88e8c117eaae1ab44.jpg) [![](https://i.ormos.uk/76/f0/76f0120b985e67beb3990c061715afaaa4c754b8088e692852bf0211f48fc40b.jpg)](https://apps.facebook.com/magicfantasyprotour/)

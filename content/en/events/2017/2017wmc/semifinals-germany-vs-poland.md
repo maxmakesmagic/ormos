@@ -65,7 +65,7 @@ None of them did so with the ease of Germany, who thanks to some innovative deck
 
 But Poland was no slouch, a team that a few months ago most prognosticators wouldn't have given a second thought, to their detriment. Led by Grzegorz Kowalski, he is joined by Piotr Glogowski—who is fresh off his first Pro Tour Top 8 appearance in just his fourth PT appearance at Pro Tour *Ixalan—*and Radek Kaczmarczyk. The Polish trio have been solid competitors at high levels for a while. All three have win rates above 60% at Grand Prix, typically a very high mark.
 
-![](https://media.wizards.com/2017/events/2017wmc/sf_germany_poland.jpg)  
+![](https://i.ormos.uk/06/90/069099ab11db30cb74929d3a0091b76f3b98702605159568aec47149c8aaf6ee.jpg)\
 *Germany has been the team to beat all weekend, and Poland has been the only one to put a scratch on them in the second stage of Day Two's pool play. Would Poland be able to repeat in the semifinals?*
 
 Still, they were most certainly the underdogs as this battle for the finals began.
@@ -80,14 +80,14 @@ That sent things to the middle table, where Tobiasch was locked in the Energy mi
 
 But Germany struck back quickly, with Krieger dispatching Glogowski to put his team up a match win and in need of just one more to end things. When Templin found his all-important [Sand Strangler](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sand+Strangler)s to win Game 2, suddenly Germany stood on the brink of clinching the match for the Germans.
 
-![](https://media.wizards.com/2017/events/2017wmc/sf_germany.jpg)  
+![](https://i.ormos.uk/80/5a/805acfef4cc5470c095d56b155edf5d6cdc2a16900cd913d788c73e002fdbcaf.jpg)\
 *Led by captain Marc Tobiasch, Germany entered Sunday at the top of the standings and with an unconventional team line-up that included aggro decks that competed for card options.*
 
 Templin's hand for the third game was removal and [Hazoret the Fervent](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent), a very powerful opener. He took some damage, but he ripped through Kaczmarczyk's creatures and even sniped a [Bomat Courier](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) while Kaczmarczyk was tapped out. When Hazoret arrived on turn five and Templin passed with two cards in hand and a Mountain open for a possible removal spell, things looked like they might be ready to end, and Poland took a long time to huddle up and discuss whether or not to attack with the team.
 
 In the end, they went for it. And it paid off, as Templin was revealed to have just two lands in hand, meaning Hazoret was unable to block. The attack took him down to 2 life, and when the next draw step failed to yield an answer, things were back to Table B for what would be a deciding third and final game.
 
-![](https://media.wizards.com/2017/events/2017wmc/sf_poland.jpg)  
+![](https://i.ormos.uk/ad/61/ad610a29d8a61883113e3bac8cf4db78c569005e71a61924b84ec7c50684c535.jpg)\
 *Featuring three solid players including captain Grzegorz Kowalski, Team Poland had the trophies in their sights.*
 
 As Kowalski drew his opening hand, he could barely hide his happiness with the draw. And as the first few turns played out, it was all Tobiasch could do to even survive, as [Servant of the Conduit](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) was followed by [Whirler Virtuoso](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) and then [Bristling Hydra](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra) and then a pair of [Longtusk Cub](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub). Tobiasch stalled as best he could with [Vraska's Contempt](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt) and was able to trade [Torrential Gearhulk](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) for the giant Hydra, giving him a possible path back into the game even as his life dwindled.

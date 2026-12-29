@@ -131,7 +131,7 @@ There had already been a lot of buzz surrounding Eldrazi in Modern, but most pla
 
 Wilson explained that being colorless also gives the deck access to a lot of creature lands and [Ghost Quarter](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter). [Blinkmoth Nexus](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) is great against Infect and Affinity, while [Ghost Quarter](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) is great in those match-ups while also helping against [Valakut, the Molten Pinnacle](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) and Urzatron lands like [Urza's Tower](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower).
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_eldrazi_wilson.jpg)  
+![](https://i.ormos.uk/f2/1c/f21cddd28d5261c080e0ab08fe82bcd79ef55540fbe72866176c9d1d15303be5.jpg)\
 *Face-to-Face Game team member Jacob Wilson was one of the Eldrazi pilots this weekend.*
 
 Wilson knew that [Living End](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) and Affinity were the deck's worst match-ups and added [Chalice of the Void](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) to swing the tides in their favor. The deck punishes the combo decks that would be faster than it with [Chalice of the Void](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void), which can be played for one to shut out decks like Storm or Infect. What's even more impressive is that [Simian Spirit Guide](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) enables the deck to play Chalice for one on the first turn of the game to functionally win on the spot against a lot of the Modern field. Wilson knew that most Modern decks play 12 to 28 cards that cost 1 mana, and this seemed like the perfect opportunity to bring [Chalice of the Void](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) into the mix.
@@ -204,7 +204,7 @@ Jacob Wilson and Samuel Pardee led two of the best teams in *Magic* to one of th
 
 I spoke to Andrew Brown about the deck and how it functions differently than the other versions of Eldrazi we've been seeing.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_eldrazi_brown.jpg)  
+![](https://i.ormos.uk/42/f1/42f1338db62b9ca774d1a5faed570af8827d2ef114e47e0287dcb414ec9969a9.jpg)\
 *Andrew Brown and the other three members of Team East West Bowl that sleeved up Blue-Red Eldrazi have seen great success with their choice at the Pro Tour.*
 
 The first thing that Brown pointed out was the number of 3-mana creatures and how that allows the deck to have explosive games with [Eye of Ugin](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin). The first 3-mana creature hits play on turn two, but a pair of three mana creatures can come down on turn three.

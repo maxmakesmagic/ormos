@@ -81,7 +81,7 @@ Another burn spell put him to three. [Mutavault](https://web.archive.org/web/201
 
 **Kwiatkowski 1 - 0 Rubin** 
 
-![](http://media.wizards.com/2014/events/gpchi14/r10_rubin.jpg)
+![](https://i.ormos.uk/d4/fe/d4fe476b71d835e2ef5ae430bf9833e0406d5e4533053ac232b239052fc1dd37.jpg)
 
 *Steven Rubin* 
 

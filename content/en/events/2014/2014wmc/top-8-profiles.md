@@ -54,7 +54,7 @@ render_recovery: []
 ---
 # Brazil
 
-![](http://media.wizards.com/2014/events/2014WMC/WC-20141206-3103.jpg)
+![](https://i.ormos.uk/d0/fb/d0fb3128f3c10e300fd9f8e4f1da271870f273dae93e71feb6ee849119d4bf67.jpg)
 
 Will the mighty Willy Edel leading them, the Brazilian team came in to the tournament with great expectations and unparalleled leadership. Edel is known throughout Brazil as a community stalwart and a strong organizer. Now on the team himself, and flanked by new and upcoming talent throughout the team—including Thiago Saporito, who has a Pro Tour Top 8—Brazil seemed poised to make the leap. And leap they did.
 
@@ -144,7 +144,7 @@ The fulfillment of a dream.
 
 # Denmark
 
-![](http://media.wizards.com/2014/events/2014WMC/WC-20141206-3106.jpg)
+![](https://i.ormos.uk/50/95/509531c3620251c115816c211b9e53f95a3a69463e78186751598b4a97e1d6b1.jpg)
 
 Captained by Martin Müller, one of last season's Rookie of the Year contenders, Team Denmark's primary goal was getting to Day Two, which they succeeded in accomplishing, as one of the 4-3 teams to squeak in on tiebreakers. However, after back-to-back wins on Saturday, the team rallied and didn't look back, locking up the Top 8 slot after winning the second match in the stage two of team pool play.
 
@@ -232,7 +232,7 @@ Standard, Mardu Midrange
 
 # England
 
-![](http://media.wizards.com/2014/events/2014WMC/WC-20141206-3110.jpg)
+![](https://i.ormos.uk/a0/e1/a0e165e880621d711070feb4017072b931c68a7f665d347f6f1e3c5ba3070215.jpg)
 
 England came in to Worlds Week with high hopes, but less experience than many of the other teams they'll be facing in Sunday. Captain Fabrizio Anteri is the most seasoned veteran with six Pro Tours under his belt and four Grand Prix Top 8s, but the rest of his crew are relative newcomers to the Pro Tour. But with a fervent fan base back home and strong play this weekend, there's no reason to think they can't tackle the super teams in their way.
 
@@ -322,7 +322,7 @@ For me, it would be a lifetime achievement. It's a great honor to play for Engla
 
 # Greece
 
-![](http://media.wizards.com/2014/events/2014WMC/WC-20141206-3117.jpg)
+![](https://i.ormos.uk/24/de/24de0a3fc754f28e74051252b6c5491d01fbcbc7d539fa783e8272bcd410d001.jpg)
 
 This is a Top 8 filled with underdogs, and Greece certainly fits that bill. Exactly 32 teams made it into Day Two, and Greece was at the bottom of that list, just barely edging out Japan and Germany on tiebreakers. The Greeks made the most of their opportunity, making an incredible run to the Top 8.
 
@@ -388,7 +388,7 @@ This is a Top 8 filled with underdogs, and Greece certainly fits that bill. Exac
 
 # Serbia
 
-![](http://media.wizards.com/2014/events/2014WMC/WC-20141206-3104.jpg)
+![](https://i.ormos.uk/2e/0a/2e0af8cb4abfb0b53ea5a3d3f7fddcc78dfa739a7561d856f0cf10ca5281ed35.jpg)
 
 Serbia set itself up for success with strong eighth-place finish on Day One. They continued that run through Team Sealed on Saturday and then saw their Top 8 hopes come down to a final match against the Netherlands, one which Serbia narrowly pulled out to punch its ticket to Sunday.
 
@@ -454,7 +454,7 @@ Serbia set itself up for success with strong eighth-place finish on Day One. The
 
 # Slovak Republic
 
-![](http://media.wizards.com/2014/events/2014WMC/WC-20141206-3100.jpg)
+![](https://i.ormos.uk/29/53/29533dee664056a9d4f774bb3103b8d928dc314213063f01bc2f3bce188dc564.jpg)
 
 The 2010 Team World Championship in Chiba wasn't just a fluke, according to every member of the deep team from the Slovak Republic. Pro Tour *Magic* 2015 winner Ivan Floch, himself a member of that team, was joined by two-time Pro Tour Top 8 player and winner of Grand Prix Stockholm Mataj Zatlkaj and the 2006 World Championship Top 8 contender Jan Tomcani. The skill and depth of team Slovak Republic made them one of the teams to watch over the weekend, and they've delivered for their countryman at home. Adding a second team title would indisputably confirm to everyone else what they already attested themselves.
 
@@ -544,7 +544,7 @@ It would be nice.
 
 # South Korea
 
-![](http://media.wizards.com/2014/events/2014WMC/WC-20141206-3111.jpg)
+![](https://i.ormos.uk/9b/3e/9b3ead985fad91c7575fd087c42f4786cdcaf7a59b86049ec69d76bfcd3bf79c.jpg)
 
 With a World Championship competitor at the helm, the team from South Korea has heralded the age of the Korean player. Nam Sung Wook, team captain, played to victory at Grand Prix Melbourne and a finalist finish at Pro Tour *Journey into Nyx* with the help of a pan-Asian team of similarly successful Pro Tour players. Taking both what he learned from a larger testing group and the support of team Hong Hong home to his teammates in South Korea, the team demonstrated just what they were now capable of after two days of play: South Korea is now at the top of the list of dangerous and powerful World *Magic* Cup teams.
 
@@ -634,7 +634,7 @@ A new age of Korean *Magic*, and the possibility for Grand Prix Seoul.
 
 # United States
 
-![](http://media.wizards.com/2014/events/2014WMC/WC-20141206-3113.jpg)
+![](https://i.ormos.uk/4a/46/4a4613f0d2809344439d4096ff349476f8a4791177b437fdce8aa036bdbe67b3.jpg)
 
 There are very truly favorites at the World *Magic* Cup, but the United States is one of them. With No. 1 Ranked Player Owen Turtenwald leading the way, the Americans are a force to be reckoned with in this Top 8.
 

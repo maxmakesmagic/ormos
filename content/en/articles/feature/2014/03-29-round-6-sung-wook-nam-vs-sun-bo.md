@@ -79,7 +79,7 @@ Regardless, double [Pack Rat](https://web.archive.org/web/20140329000000/https:/
 
 [Supreme Verdict](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) cleared the board and it looked like Sun was in firm control having protected his Jace for upwards of five turns. Sun fired off the first [Sphinx's Revelation](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), and then another. Soon [Ætherling](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) reared it's ugly head and even [Underworld Connections](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) from Nam could not bother Sun as he proceeded to close the game in three attack steps. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r6_sun.JPG)
+![](https://i.ormos.uk/cd/2a/cd2a421a32607efeb228780d5ada04a89b90fbf6588b18e7797402a072f641a5.jpg)
 
  *Sun Bo adeptly survives Nam's [Duress](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and [Pack Rat](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s.* 
 
@@ -99,7 +99,7 @@ Despite drawing the [Detention Sphere](https://web.archive.org/web/2014032900000
 
 Eventually, using [Duress](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) to clear the way, he resolved [Desecration Demon](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) and finished Sun off in two quick punches, plus a lethal [Gray Merchant of Asphodel](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r6_nam.JPG)
+![](https://i.ormos.uk/3f/86/3f86ff01cb5824adcde395ed6e7f7459129274907d6a4ded2a926402ecdb22fc.jpg)
 
  *[Erebos, God of the Dead](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%2C+God+of+the+Dead) ensured that Nam would win the second game.* 
 

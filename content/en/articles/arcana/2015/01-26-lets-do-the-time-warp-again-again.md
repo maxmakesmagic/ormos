@@ -95,7 +95,7 @@ Write down your answers to each question, then scroll down to the bottom for the
 
 **Answers below:**
 
-![](http://media.wizards.com/2015/images/daily/cardart_TimeWarp_TMP.jpg)
+![](https://i.ormos.uk/c3/5a/c35af5d387e66f635c6a0c12ec53a0af6a919583b80a95ece0a59fac80b367dc.jpg)
 
 [Time Warp](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp) | Art by [Pete Venters](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Pete+Venters%22%5D)
 

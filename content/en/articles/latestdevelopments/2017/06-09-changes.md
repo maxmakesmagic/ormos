@@ -77,7 +77,7 @@ The last revision to the legend rule in 2013, for example, came together because
 
 The reasons we make changes to the rules in *Magic* is because, over time, we realize that a part of the game has some issues and we decide that there are opportunities to improve it. Changes comes with costs, so we try not to just make change for change's sake, but instead for it to improve the quality of the game—both for paper and digital.
 
-![Phantasmal Image](http://media.wizards.com/2017/images/daily/cardart_M12_Phantasmal-Image.jpg)
+![Phantasmal Image](https://i.ormos.uk/3b/0d/3b0dfc4cb01eee5a9f221b479423eac0edea30781a351491fd3805a454e7b107.jpg)
 
 [Phantasmal Image](https://web.archive.org/web/20170609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) | Art by [Nils Hamm](https://web.archive.org/web/20170609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 

@@ -350,7 +350,7 @@ This is the most incredible collection of cards I've ever seen make Top 16 at a 
 
 The first is to cast [Ensnaring Bridge](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) and empty its hand. This prevents all non-zero powered creatures from attacking, which by itself defeats a fair cross-section of Modern decks. Even when that alone isn't enough, the deck has plenty of other ways to protect Bridge, namely the combo for which the deck is named.
 
-![](http://media.wizards.com/2015/images/daily/TD20150619_CardCombo.png)
+![](https://i.ormos.uk/f3/8e/f38e6d968c3120f47f2865bd803a45170bad9c1252ccfc16ff9b1490b2eaab3f.png)
 
 After you've read all those cards, allow me to explain. With [Lantern of Insight](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) in play, both the Bell and the Shredder let you have a lot of control over the opponent's draw step. You can tap to mill their top card at will, and the only way they draw a good one is if they draw multiple relevant cards in a row. The more Bells and Shredders you have, the less likely that becomes, and it eventually becomes impossible (especially when you factor in cards like [Pithing Needle](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) and [Surgical Extraction](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction) making their deck worse).
 

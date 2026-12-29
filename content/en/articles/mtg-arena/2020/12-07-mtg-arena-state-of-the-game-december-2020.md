@@ -111,7 +111,7 @@ Changes to token creation, Arena Open details, and events to get you into the ho
 
 Listen here, you little buggers. . .
 
-![](https://media.wizards.com/2020/images/daily/scute_art_768.png)
+![](https://i.ormos.uk/cd/c3/cdc3ac90a82704910fccb576ee99f7e28a5487d51d97bbece10bf661f7638c2e.png)
 
 While it's technically *possible* to create up to 2,147,483,647 creature tokens, some of you decided to take survival rule 782 as a challenge. Yes, there are *always* more scute bugs, at least until the game state becomes so infested that the only solution is to just burn it all down (also known as an unexpected match complete).
 
@@ -137,7 +137,7 @@ Speaking of competitive play, but before we continue. . .
 *   Receiving monetary rewards requires having or creating Wizards, DCI, and i-Payout accounts.
 *   Refer to the official Terms and Conditions for complete details.
 
-![Arena Open](https://media.wizards.com/2020/images/daily/arena_open_asset_resize.jpg)
+![Arena Open](https://i.ormos.uk/73/36/733607c0134d471529a8801bd5f60c8805971f29abd14267f4289c964a4d35a3.jpg)
 
 With the next Arena Open less than a week away, it's time to lay out all the fine details. If you missed our previous announcement in November, the format this time will be Historic, and we will once again be offering Day 1 in both Best-of-One or Best-of-Three varieties:
 
@@ -175,7 +175,7 @@ With the next Arena Open less than a week away, it's time to lay out all the fin
 
 A cold wind is blowing across the brutal battlefields. . .
 
-![Promo Sleeve](https://media.wizards.com/2020/images/daily/khm_promo_Sleeve_sized.png)
+![Promo Sleeve](https://i.ormos.uk/02/18/02181bb282a6bb31c12af9dc2279d712b5be448407a4a467cf0a4400aa96e07c.png)
 
 . . .and it's going to be *metal*. All players who join Day 1 will receive a promotional *Kaldheim* card sleeve featuring artwork from the upcoming set!
 
@@ -189,7 +189,7 @@ And on that chilling note, let's talk about what else is happening in December! 
 
 Cube draft will be returning, not once—but twice! And not just as Best-of-One but also Best-of-Three! As with the Arena Open and the *Kaladesh Remastered* Traditional Draft, we're continuing to explore ways to keep our Best-of-Three players from feeling left out in the cold. Both the *Arena Cube* and *Tinkerer's Cube* will be available in traditional Best-of-Three formats at the same time and at the same entry price as their Best-of-One counterpart, though will follow the three matches (regardless of win/loss record) structure as our other Traditional Drafts. 
 
-![Cube Draft](https://media.wizards.com/2020/images/daily/trad_cube_draft_768.png)
+![Cube Draft](https://i.ormos.uk/84/7e/847e2a906d6644b683e30e40bf1b691b45c993bd090d45d7166f66000b1b38be.png)
 
 *Arena Cube* will be available starting on December 12 until December 20, and the *Tinkerer's Cube* will be available January 15 until January 28.
 
@@ -213,4 +213,4 @@ One final reminder before we wrap this up—the three Euro Land bundles will be 
 
 The December game update is scheduled for this Thursday, December 10, so keep an eye on our status page for the latest information on maintenance times! We're setting some bug-induced boundaries for token creation during matches and patching up more traditional bugs elsewhere in the game (key bug fixes include no more giant/disappearing text and symbols and games remaining count should display correctly in Best-of-Three events). We'll end the year with a variety of events to keep the holiday spirit strong, as we look forward to 2021 and the frozen battlefields of *Kaldheim*.
 
-![Food Golem Sleeve](https://media.wizards.com/2020/images/daily/food_golem_sized.png)
+![Food Golem Sleeve](https://i.ormos.uk/52/ff/52ff4f540241d733e10a342a7cb422e2b98a7ab88e56ccc90429408e31393fc1.png)

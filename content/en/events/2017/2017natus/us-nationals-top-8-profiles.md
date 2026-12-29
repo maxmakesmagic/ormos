@@ -55,7 +55,7 @@ render_recovery: []
 After six rounds of Standard and six rounds of *Ixalan* Draft, the Top 8 at U.S. Nationals has been set. All eight of these players are excited for the opportunity to represent their country at the World *Magic* Cup - here's what those competitors had to say.
 
   
-**![](https://media.wizards.com/2017/events/2017natus/t8-drew.jpg)Name:** Drew Bates
+**![](https://i.ormos.uk/41/21/4121e6f76ce7bd83037a85c319d6285abebb35ec473881dbc7f59e7d511f8551.jpg)Name:** Drew Bates
 
 **Hometown:** St. Charles, Mo.
 
@@ -74,7 +74,7 @@ After six rounds of Standard and six rounds of *Ixalan* Draft, the Top 8 at U.S.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natus/t8-rinauto.jpg)Name:** Ben Rinauto
+**![](https://i.ormos.uk/3d/55/3d55302832a524c9535f8aeccbdbbe9ac935309d49cd8714b758f5e954273df0.jpg)Name:** Ben Rinauto
 
 **Hometown:** Buffalo, NY
 
@@ -93,7 +93,7 @@ After six rounds of Standard and six rounds of *Ixalan* Draft, the Top 8 at U.S.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natus/t8-peter.jpg)Name:** Peter Villarrubia
+**![](https://i.ormos.uk/a4/ff/a4ffbaed6908fa76c95028fe793ccfcb515f62b8b2798f668ef7894f9445a8d8.jpg)Name:** Peter Villarrubia
 
 **Hometown:** Poolesville, MD
 
@@ -112,7 +112,7 @@ After six rounds of Standard and six rounds of *Ixalan* Draft, the Top 8 at U.S.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natus/t8-neal.jpg)Name:** Stephen Neal
+**![](https://i.ormos.uk/a1/c3/a1c3ff3ecbf86c478489984bb78230ce202ba7a389de0117c54968b04ce1e73f.jpg)Name:** Stephen Neal
 
 **Twitter Handle:** @Bistromathmagic
 
@@ -133,7 +133,7 @@ After six rounds of Standard and six rounds of *Ixalan* Draft, the Top 8 at U.S.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natus/t8-thompson.jpg)Name:** Gerry Thompson
+**![](https://i.ormos.uk/ec/bc/ecbc2e70f0586046e338dd1588943ce877e8d46622c6d6dd26beb17950e8e7a4.jpg)Name:** Gerry Thompson
 
 **Twitter Handle:** @G3RRYT
 
@@ -164,7 +164,7 @@ Finally forcing dreamboat Reid Duke into teaming with me
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natus/t8-manfield.jpg)Name:** Seth Manfield
+**![](https://i.ormos.uk/b4/72/b4722417852162afe6af315e0f38ac77a40057d2c377d6d48cdcae98ae6e427e.jpg)Name:** Seth Manfield
 
 **Twitter Handle:** @SethManfield
 
@@ -195,7 +195,7 @@ I would get to play with Reid Duke! And I have always wanted to play in the Worl
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natus/t8-sager.jpg)Name:** Jeremy Sager
+**![](https://i.ormos.uk/23/e3/23e3c797e9a2a3960706714bc35329efa2f1a5c9c9e12079c169ac9055268314.jpg)Name:** Jeremy Sager
 
 **Hometown:** Madison, WI
 
@@ -224,7 +224,7 @@ Trip to France sounds nice!
 * * *
 
   
-**![](https://media.wizards.com/2017/events/2017natus/t8-oliver.jpg)Name:** Oliver Tomajko
+**![](https://i.ormos.uk/45/8e/458ebc116c01a7252c6927c4d21d9362fb71331cdb86c35b9d4f26640bc16852.jpg)Name:** Oliver Tomajko
 
 **Twitter Handle:** @OliverTomajko
 

@@ -66,7 +66,7 @@ Except there's another type of top competitor that makes Pro Tours full of fears
 
 Both players served as the challenge, looking to force the other to stay off the course correction they were making. Nobody wants to pick up their second loss early at a Pro Tour.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_r5_mihara_turtenwald.jpg)  
+![](https://i.ormos.uk/4c/c6/4cc664a72f2b6fffe0df7bdf023af8fea5c318cb7370b430c8cc1d657eea0c94.jpg)\
 *Hall of Famer Makihito Mihara faced off against 2015 World Championship finalist Owen Turtenwald in the early rounds of Standard Constructed.*
 
 # The Decks
@@ -83,7 +83,7 @@ Jace looted, then transformed and for the second turn in a row Turtenwald didn't
 
 [Tasigur, the Golden Fang](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) was Turtenwald's answer, protecting it from [Abzan Charm](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) with Dispel—at least until Jace let Mihara flash the exile removal back.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_r5_mihara.jpg)  
+![](https://i.ormos.uk/01/ef/01ef730419a17b51e1a984d85a76143b47b92f967fc09d68e872d708af48c9e5.jpg)\
 *Mihara's Abzan creatures are backed up by some potent blue cards.*
 
 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) stuck in for Turtenwald next but a 3/3 [Hangarback Walker](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) was the bigger problem: Turtenwald was down to just 7 life. Without another removal spell on the following turn, Mihara's next attack was lethal.
@@ -98,7 +98,7 @@ Turtenwald activated Tasigur, getting back Fiery Impluse that immediately killed
 
 The third game started a step slower. Neither player had a play on the second turn, with Mihara's [Nissa, Vastwood Seer](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) being the opening move on the third. Turtenwald's follow up with both [Jace, Vryn's Prodigy](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) and [Dragonmaster Outcast](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonmaster+Outcast). This meant that the longer the game went, the better it would be for him, and when [Siege Rhino](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) didn't appear for Mihara, things looked up for the fifth-ranked player.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_r5_turtenwald.jpg)  
+![](https://i.ormos.uk/d7/22/d72282f0b57a96ac43871a64dcb9fb49010d299de8e8bd3f78349e6566e93ea5.jpg)\
 *Turtenwald continues to be one of the Pro Tour's most consistent competitors.*
 
 Turtenwald looted and transformed Jace before casting [Tasigur, the Golden Fang](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang), but was unable to stop Mihara's [Abzan Charm](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) at the end of the turn. A morph—[Den Protector](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector)—came down for Mihara, but Turtenwald repaid the end-of-turn favor with [Kolaghan's Command](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command).

@@ -67,7 +67,7 @@ Fujimura's [Thoughtseize](https://web.archive.org/web/20150517000000/https://gat
 
 Lin's [Courser of Kruphix](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) quickly found him a number of lands, and, while Fujimura had a [Den Protector](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) to buy back [Thoughtseize](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), Lin drew a second copy of his dragonlord.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_Day2FM11Lin.jpg)  
+![](https://i.ormos.uk/4e/10/4e10c9bdc170378384a5edb6294ca76caa58fe58dfc7b9f037dbd7b853fbb23e.jpg)\
 *Lin Yang* 
 
 It didn't take long for Lin to cast [Dragonlord Atarka](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). When he did, he wiped Fujimura's board. Not having an answer to the 8/8, Fujimura conceded one turn later.
@@ -80,7 +80,7 @@ Fujimura punished Lin's decision on the first turn by casting [Thoughtseize](htt
 
 Without access to another mana source, Fujumura had free reign over Lin. He began with a [Courser of Kruphix](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and quickly cast a pair of [Siege Rhino](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_Day2FM11Fujimura.jpg)  
+![](https://i.ormos.uk/44/48/44486b4258acf67caac7837d4e1982152b3d51b7162bf2cf9e8fec9feb0ba232.jpg)\
 *Kazuaki Fujimura* 
 
 When Lin was unable to find a third land, Fujimura's army of rhinos quickly sent the match to a third game.

@@ -56,7 +56,7 @@ render_recovery: []
 
 In a tight, close-fought game the South narrowly squeaked out a 11-3 victory. Who am I kidding, they bloody thrashed us. By us, I mean those lily-livered Northerners. I live somewhere between Birmingham and Wales, which is the South as everyone knows.
 
-![](http://media.wizards.com/2015/events/gpliv15/Football.jpg)
+![](https://i.ormos.uk/d7/a7/d7a78db422e41d5e5d6fdfa7dbb8e9ad64381bed3570b10180ef43a4faccd198.jpg)
 
 (At least until the North wins the rematch later in the year at which point I'll reassign to the North).
 

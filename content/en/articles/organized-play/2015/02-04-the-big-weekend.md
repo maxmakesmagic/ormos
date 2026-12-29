@@ -64,7 +64,7 @@ Six rounds of Booster Draft using a pack of *Fate Reforged* and two packs *Khans
 
 It's Pro Tour week, and that means you know full well what you should be tuned in to starting this Friday!
 
-![](http://media.wizards.com/2015/images/daily/LOGO_ProTour_FRF.png)
+![](https://i.ormos.uk/1b/47/1b47670fe7666cb606e16fe51287042dc7cc493bc6e61f3e5ce20eddd42b7048.png)
 
 # The Coverage Basics
 
@@ -90,7 +90,7 @@ There's a lot going on, so let's go over some cliff-notes:
 
 Last week featured two different flavors of Limited. One was our first look into the *Fate Reforged*/*Khans of Tarkir* Limited format, and the other was the ever-popular Team Limited format featuring some powerful teams and one utterly incredibly Cinderella story.
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-MexicoCity-Black.png)
+![](https://i.ormos.uk/87/6d/876d1ef4fe21ea8595ea0705c2bd7e822e1587579b906d6f704085ad17048ca1.png)
 
 Mexico City played host to 626 players, ranging from Mexico's best and brightest to some globetrotters who stopped in for a little Limited testing prior to the Pro Tour, and the Top 8 reflected that diversity with some solid local pros plus four competitors that were more than a few miles from home. While globetrotters Martin Juza, Chapman Sim, and Eduardo Dos Santos Vieira put up a fight, it was Canadian Pascal Maynard who ultimately claimed the trophy.
 
@@ -100,13 +100,13 @@ The full coverage can be found [here](/en/articles/event-coverage/undated/grand-
 
 [Eyes on the Super Sunday Series](/en/events/2015/gpmex15/eyes-on-the-super-sunday-series): Reporter Josh Bennett talks to two of the GP Mexico City competitors who got a chance to compete in something far different the weekend prior: the Super Sunday Series.
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-SanJose-Black.png)
+![](https://i.ormos.uk/24/6f/246f97884e532c51d73fa6bd9a086409ae0bc3096641f36e77e7d045a71d5802.png)
 
 Meanwhile, some absolutely stacked teams competed against each other in the power-driven, *heavily* skill-intensive Team Limited format in an effort to claim the three trophies and shared glory.
 
 While the former GP San Jose champion team of Paul Rietzl, Matthew Sperling, and David Williams looked like they would be doubling their San Jose success stories, it was not to be. Instead, the trophies and the glory went to the three that formed an oath. A very special oath. An oath of the delicious kind.
 
-![](http://media.wizards.com/2015/events/gpsj15/efro-cheon-lsv-team.jpg)
+![](https://i.ormos.uk/72/29/7229f96c9e1eaa49df19ee9c4d70d7951b687755016a445c41e3a025af751a84.jpg)
 
 *The Pork Bun Oath.*
 

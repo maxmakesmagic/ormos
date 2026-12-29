@@ -65,7 +65,7 @@ His opponent, newcomer Frank Lepore, has a lot more on the line. Lepore is a wel
 
 The two discussed the possibility of drawing into Top 16, but the conversation didn't last long. Lepore let out a deep breath and held his hands together. "Let's just play, I guess," Lepore said. "What's one more round of *Magic*?"
 
-![](http://media.wizards.com/2016/events/ptogw/r16_lepore_lewandowski.jpg)  
+![](https://i.ormos.uk/f2/f8/f2f8a429484920e7ff5f78f167091df974f931dd60d1b5695972a5fb7cfda902.jpg)\
 *Frank Lepore and Bart Lewandowski were down to one round in the Swiss. A win for Lepore was likely a lock. A win for Lewandowski was a hope. Whose dream would remain alive?*
 
 # The Games
@@ -92,7 +92,7 @@ Lepore smiled. "Of course you can!" he said.
 
 Another [Kitchen Finks](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) meant that Lepore was still under a lot of pressure, and he needed to find a way to turn the tides. He was still trying to operate without [Eye of Ugin](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) or [Eldrazi Temple](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple) and his draw hadn't given him the ability to accelerate as he would've liked to. Worse, he was forced to leave mana open to activate the targeted ability on his [Scrabbling Claws](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrabbling+Claws) in case Lewandowski had [Chord of Calling](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) to search up a sacrifice outlet to combo off.
 
-![](http://media.wizards.com/2016/events/ptogw/r16_lewandowski.jpg)  
+![](https://i.ormos.uk/96/e8/96e8708eed6157958441a914b16118a2d84cb716101e6b28dc66db53c86c236d.jpg)\
 *Lewandowski has impressed many in his relatively short career.*
 
 Lewandowski did have [Chord of Calling](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling), and he used it for two after declaring a block with [Voice of Resurgence](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) on Lepore's [Wasteland Strangler](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland+Strangler).
@@ -113,7 +113,7 @@ Both players kept their opening hands to start the third game, and Lewandowski g
 
 Lepore had [Eldrazi Mimic](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic), and Lewandowski completely whiffed on a [Collected Company](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), which is extremely rare for this Abzan deck that's built around the card. Lepore used [Surgical Extraction](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction) targeting [Collected Company](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), and Lewandowski revealed that he had a second copy in his hand. Now, Lepore only needed to battle his way through a pair of [Voice of Resurgence](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) and the cards that came off the top of Lewandowski's deck.
 
-![](http://media.wizards.com/2016/events/ptogw/r16_lepore.jpg)  
+![](https://i.ormos.uk/2b/4a/2b4a78636a03a27bfb854573279796672e0164fa226195c7bbbfa5c0fffbd3b7.jpg)\
 *Lepore has made the most of his first Pro Tour appearance.*
 
 [Wasteland Strangler](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland+Strangler) took [Birds of Paradise](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) off the table and traded with [Voice of Resurgence](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) on the following turn, while also pumping up [Eldrazi Mimic](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic) to be sent into combat. Lepore cast [Thought-Knot Seer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) and continued attacking with the [Eldrazi Mimic](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic) that he had played on the second turn. [Matter Reshaper](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper) was next, and Lewandowski could only cast [Fulminator Mage](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage) before attacking.

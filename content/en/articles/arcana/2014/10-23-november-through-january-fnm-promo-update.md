@@ -71,7 +71,7 @@ Seriously, how gross is this [Brain Maggot](https://web.archive.org/web/20141023
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_sqh95x8zuu.png)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_brainmaggot_prm.jpg)
+![](https://i.ormos.uk/6e/46/6e462e58a65282334de7ae62bac9281bbfcb3ddb0512df77f96b9f94e1a591f3.jpg)
 
 [Brain Maggot](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) Promo | Art by [Dave Kendall](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dave%20Kendall%22%5D)
 
@@ -81,7 +81,7 @@ December might be winter for the northern hemisphere, but [Stoke the Flames](htt
 
 ![](http://media.wizards.com/2014/images/daily/en_o2krxq81x0.png)
 
-![](http://media.wizards.com/2014/images/daily/cardart_stoketheflames_promo.jpg)
+![](https://i.ormos.uk/9f/c9/9fc9cc135425588941e35f054803f07aa2dd8cb0e3705dfb0dec746a75e7532f.jpg)
 
 [Stoke the Flames](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) Promo | Art by [Mathias Kollros](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mathias%20Kollros%22%5D)
 

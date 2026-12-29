@@ -98,7 +98,7 @@ Pro Tour *Theros* is in the illuminated manuscripts and [it was a tournament for
 
 Set against a backdrop of heroic mythology, it was only fitting that the only players without a Top 8 coming into Sunday's action were the last two players standing, as Jérémy Dezani and Pierre Dagen dispatched their more-experienced opponents to face each other in the finals. It began with a handshake and ended in a hug as we all learned that Team Revolution was a force to be reckoned with and that Champion Dezani's outstanding win rate in Standard coming into the weekend was no fluke.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_finals.jpg)
+![](https://i.ormos.uk/28/94/2894b968e7736cde1442a090574215b8b9e6f725ba1ed913ee5db09c18c01479.jpg)
 
  *Dagen (left) amp; Dezani at Pro Tour* Theros *finals.* 
 
@@ -106,7 +106,7 @@ Set against a backdrop of heroic mythology, it was only fitting that the only pl
 
 But you can find out all about that on [the Sunday coverage](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome#Sunday). What I wanted to do this week was look at the heroic efforts of our 9th through 16th players who came within just a hair of the Top 8. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_chapin_protour.jpg)
+![](https://i.ormos.uk/a3/03/a303e2b5fa73c34e5519c2a85326f2214e2671fc48980789a7a591c4093979c5.jpg)
 
 *#9 – Patrick Chapin*
 
@@ -114,7 +114,7 @@ But you can find out all about that on [the Sunday coverage](https://web.archive
 
 Patrick Chapin is a Pro Tour Hall of Famer who played against DailyMTG.com's own [Jake Van Lunen](https://web.archive.org/web/20131018000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen) in the last round of Swiss to pull up just shy of the fifth Pro Tour Top 8 of his long and illustrious career. Chapin played the white-black control deck that also propelled teammate Paul Rietzl into the Top 8. He was attracted to the deck due to the strength of the trio of [Thoughtseize](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), [Doom Blade](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), and [Hero's Downfall](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw_blackcards.jpg)  
+![](https://i.ormos.uk/e9/20/e920541787a2d74a167e9da3cbc6def3c30437bcc1785cb2f6e1bf9036a89331.jpg)
 
 Chapin prepared for the event surrounded by fellow Hall of Famers and some of the best young players in the game, and the Top 50 of the event was riddled with teammates.
 
@@ -146,7 +146,7 @@ Sharfman—who posted the same 5–1/7–3 split as Chapin—played a three-colo
 
 "My deck was great against the known decks, but was too slow against the new Nykthos decks that came out at the Pro Tour," said Sharfman, who is taking off this coming weekend in Louisville but plans to attend many more Grand Prix with this strong finish under his belt. "Overall I was happy to get seven wins with my deck. I feel like I would remove white from the deck altogether and play something closer to Brad Nelson's red-green deck moving forward. He only has to play two colors and his creatures are better than mine—which is the main selling factor to include white in the first place."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez.jpg)
+![](https://i.ormos.uk/48/fe/48fef92bf041cb768e756192fa84a841c377e05172330cf43a88febd6a988da0.jpg)
 
 *#11 – Raymond Perez, Jr*
 
@@ -154,7 +154,7 @@ Sharfman—who posted the same 5–1/7–3 split as Chapin—played a three-colo
 
 Perhaps the most compelling story from the Top 16 is Raymond Perez, Jr., who was playing in his first-ever Pro Tour and was the most successful of the first timers in the field. Look for a more in-depth conversation with him at the bottom of this column.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_jaklovsky.png)
+![](https://i.ormos.uk/03/a3/03a3f918fd28abe347a59ff68f4b8ece50f852385042afb96e144e950cd807ef.png)
 
 *#12 – Lukas Jaklovsky*
 
@@ -162,7 +162,7 @@ Perhaps the most compelling story from the Top 16 is Raymond Perez, Jr., who was
 
 Lukas Jaklovsky was not happy with his deck and seemed pretty dismissive of it during the deck tech we did about it but he still managed a 7–2–1 record with Demons and Dragons—a deck that was able to demoralize an opponent with hand destruction and creature removal while mopping up with [Desecration Demon](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon)s and [Stormbreath Dragon](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon)s. You can [see the deck tech](/en/events/2013/ptths13/video-deck-tech-demons-and-dragons-with-lukas-jaklovsky) with the player from the Czech Republic who has one Top 8 to his resume. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_calcano_protour.jpg)
+![](https://i.ormos.uk/88/3e/883e0f3f8727db45b55b0df5cace5d2b8d9b052e21d23e0cfe214c82048eb57c.jpg)
 
 *#13 – Christian Calcano*
 
@@ -196,7 +196,7 @@ With a Top 25 finish to start the season that guarantees him a trip to Valencia 
 
 "I should be attending Louisville this weekend and I hope before the end of the year to at least get the necessary 2 points I need to lock up Silver again, and thus guarantee a qualification for PT \[*Journey into Nyx* in\] Atlanta, which is local for me and does not require me to buy a plane ticket." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_matejzatlkaj.jpg)
+![](https://i.ormos.uk/e0/22/e022758cfc4368403a588b08d1da2d5a2c18720c5e11c62cd83bbcd4dffe31bc.jpg)
 
 *#15 – Matej Zatlkaj*
 
@@ -226,56 +226,56 @@ During the webcast of Pro Tour *Theros*, I was keeping my eye on a handful of Pr
 
 The twenty-three-year old environmental service tech was already home in Michigan working into the wee hours of the morning when I caught up with him for an interview about his experience.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw267_bdm.jpg)
+![](https://i.ormos.uk/39/ca/39cadc27e7054ee69fc31e943857fe37f6413cd1470fa189b0b8dbcafc9c31d1.jpg)
 
 **BDM: How long have you been playing **Magic** and how did you get started? What made you jump into the world of competitive **Magic**?**
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez_tiny.jpg)**Perez:** I have been playing **Magic** for the last thirteen years on and off. I was pretty competitive while playing *Pokémon* and the guys from my local shop were always pushing me to try out **Magic**. One day I won a local *Pokémon* tournament and chose to get all my product in **Magic** packs instead. This is what started my addiction to the game. I started out pretty competitive out of the gates as I was able to play with local guys who had done well on the GP circuit at the time (Jeremy Pinter used my [Anurid Brushhopper](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Brushhopper)s when he Top 4ed GP Cleveland in 2002). I took a long break in the game after my collection was stolen at a regional Prerelease and ended up finding myself interested again when I broke my ankle at nineteen. After I was recovered from my broken ankle, I decided to play **Magic** for fun and eventually went to my first PTQ when I was twenty. There is nothing like playing **Magic** for high stakes and PTQs became what I looked forward to for that fix. You only get so much from winning an FNM. Eventually you want to see where you stand among the ranks of the best. 
+![](https://i.ormos.uk/ea/19/ea19f28fea8e468ac40ef120794aef3f187cf3380f997abdacac81fa164f135a.jpg)**Perez:** I have been playing **Magic** for the last thirteen years on and off. I was pretty competitive while playing *Pokémon* and the guys from my local shop were always pushing me to try out **Magic**. One day I won a local *Pokémon* tournament and chose to get all my product in **Magic** packs instead. This is what started my addiction to the game. I started out pretty competitive out of the gates as I was able to play with local guys who had done well on the GP circuit at the time (Jeremy Pinter used my [Anurid Brushhopper](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Brushhopper)s when he Top 4ed GP Cleveland in 2002). I took a long break in the game after my collection was stolen at a regional Prerelease and ended up finding myself interested again when I broke my ankle at nineteen. After I was recovered from my broken ankle, I decided to play **Magic** for fun and eventually went to my first PTQ when I was twenty. There is nothing like playing **Magic** for high stakes and PTQs became what I looked forward to for that fix. You only get so much from winning an FNM. Eventually you want to see where you stand among the ranks of the best.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw267_bdm.jpg)
+![](https://i.ormos.uk/39/ca/39cadc27e7054ee69fc31e943857fe37f6413cd1470fa189b0b8dbcafc9c31d1.jpg)
 
 **BDM: How long were you trying to Q for the PT before qualifying for PT *Theros*?**
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez_tiny.jpg)**Perez:** I grinded PTQs for close to three years before I was able to win the one that qualified me for PT *Theros*. Many Top 8s to my name before the win and definitely was happy when I was able to actually close the deal on the second-to-last PTQ I could attend that season. 
+![](https://i.ormos.uk/ea/19/ea19f28fea8e468ac40ef120794aef3f187cf3380f997abdacac81fa164f135a.jpg)**Perez:** I grinded PTQs for close to three years before I was able to win the one that qualified me for PT *Theros*. Many Top 8s to my name before the win and definitely was happy when I was able to actually close the deal on the second-to-last PTQ I could attend that season.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw267_bdm.jpg)
+![](https://i.ormos.uk/39/ca/39cadc27e7054ee69fc31e943857fe37f6413cd1470fa189b0b8dbcafc9c31d1.jpg)
 
 **BDM: You wrote a very useful piece for PT first timers on [Brainstorm Brewery](http://brainstormbrewery.com/ray-perez-my-first-pro-tour-experience/). If you could go back and prepare for this Pro Tour all over again what would you do differently?**
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez_tiny.jpg)**Perez:** The first would be to schedule more time in the country. It's not the best feeling knowing you had the chance to go to a different country and couldn't enjoy all that country had to offer. The second thing I would have done would be to pack my own alarm clock. The place I was staying in didn't have the usual wakeup call system as we have here in the States, which led to a sleepless night before Day Two of PT *Theros*.  
+![](https://i.ormos.uk/ea/19/ea19f28fea8e468ac40ef120794aef3f187cf3380f997abdacac81fa164f135a.jpg)**Perez:** The first would be to schedule more time in the country. It's not the best feeling knowing you had the chance to go to a different country and couldn't enjoy all that country had to offer. The second thing I would have done would be to pack my own alarm clock. The place I was staying in didn't have the usual wakeup call system as we have here in the States, which led to a sleepless night before Day Two of PT *Theros*.
 
 I was too worried about not waking up on time, on top of being nervous and excited for Day Two; I felt quite tired all day and that hurt my performance in later rounds. Last thing I would have done differently would have been to get a phone I could use overseas. My mother is a huge part of my support system and not being able to be in contact with her on demand while being in a different country for the first time was nerve racking on both of our sides. Not to mention making plans with my friends there over wifi was quite the nuisance. I think I prepared as much as I could have with my deck selection, information I gathered on the Standard format, and drafting that these underlying issues, had they been remedied, would have made for a better PT experience on my end.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw267_bdm.jpg)
+![](https://i.ormos.uk/39/ca/39cadc27e7054ee69fc31e943857fe37f6413cd1470fa189b0b8dbcafc9c31d1.jpg)
 
 **BDM: What were the highlights of this past weekend for you?**
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez_tiny.jpg)**Perez:** One of the highlights that stood out to me this weekend was that I started my first PT off with a bye. That alone made me feel like I was going to be doing just fine as a first timer. Another was hearing that people were talking about me and my success. It was a pretty surreal feeling when Kai Budde told me, "Oh, you're the guy everyone is talking about." during one of my matches on Day Two. Another standout was my feature match. While I wasn't on camera, just being in the feature match area was quite the experience. I have had feature matches before at SCG opens but none meant as much as the one this past weekend. I just need to work on winning my next one I get at a GP or PT. 
+![](https://i.ormos.uk/ea/19/ea19f28fea8e468ac40ef120794aef3f187cf3380f997abdacac81fa164f135a.jpg)**Perez:** One of the highlights that stood out to me this weekend was that I started my first PT off with a bye. That alone made me feel like I was going to be doing just fine as a first timer. Another was hearing that people were talking about me and my success. It was a pretty surreal feeling when Kai Budde told me, "Oh, you're the guy everyone is talking about." during one of my matches on Day Two. Another standout was my feature match. While I wasn't on camera, just being in the feature match area was quite the experience. I have had feature matches before at SCG opens but none meant as much as the one this past weekend. I just need to work on winning my next one I get at a GP or PT.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw267_bdm.jpg)
+![](https://i.ormos.uk/39/ca/39cadc27e7054ee69fc31e943857fe37f6413cd1470fa189b0b8dbcafc9c31d1.jpg)
 
 **BDM: Can you share the decklist you played in the Standard leg?**
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez_tiny.jpg)**Perez:** Sure can. My Esper deck is as follows: 
+![](https://i.ormos.uk/ea/19/ea19f28fea8e468ac40ef120794aef3f187cf3380f997abdacac81fa164f135a.jpg)**Perez:** Sure can. My Esper deck is as follows:
 
   
   
@@ -360,36 +360,36 @@ I was too worried about not waking up on time, on top of being nervous and excit
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw267_bdm.jpg)
+![](https://i.ormos.uk/39/ca/39cadc27e7054ee69fc31e943857fe37f6413cd1470fa189b0b8dbcafc9c31d1.jpg)
 
 **BDM: What was your record in the two different formats and do you have any strong feelings about how you performed in either one?**
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez_tiny.jpg)**Perez:** My record in Draft was 6–0 and my record in Constructed was 5–4–1. I felt like my Constructed record was lackluster due to the unknown decks I ended up facing. I never playtested against any devotion decks in preparation for the PT and lost two rounds because of this. I wasn't aware of the cards I should have been fighting over due to no knowledge of a basic shell. After playing against this deck as well as seeing the lists after this weekend, I feel like if I were able to go back in time, I would have done better in those matches. I also felt that I overperformed in the Draft portion. I did many drafts on **Magic Online** the last day before taking off for the PT and found a strategy I enjoyed playing and could win with. The guys I defeated in the Draft portion were not individuals to be taken lightly. With that being said, I felt that I was able to play some good **Magic** against them and hope that they felt the same when they were playing against me. 
+![](https://i.ormos.uk/ea/19/ea19f28fea8e468ac40ef120794aef3f187cf3380f997abdacac81fa164f135a.jpg)**Perez:** My record in Draft was 6–0 and my record in Constructed was 5–4–1. I felt like my Constructed record was lackluster due to the unknown decks I ended up facing. I never playtested against any devotion decks in preparation for the PT and lost two rounds because of this. I wasn't aware of the cards I should have been fighting over due to no knowledge of a basic shell. After playing against this deck as well as seeing the lists after this weekend, I feel like if I were able to go back in time, I would have done better in those matches. I also felt that I overperformed in the Draft portion. I did many drafts on **Magic Online** the last day before taking off for the PT and found a strategy I enjoyed playing and could win with. The guys I defeated in the Draft portion were not individuals to be taken lightly. With that being said, I felt that I was able to play some good **Magic** against them and hope that they felt the same when they were playing against me.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw267_bdm.jpg)
+![](https://i.ormos.uk/39/ca/39cadc27e7054ee69fc31e943857fe37f6413cd1470fa189b0b8dbcafc9c31d1.jpg)
 
 **BDM: What changes would you make to your Standard list moving forward?**
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez_tiny.jpg)**Perez:** Going forward, I would add [Thoughtseize](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s main deck as Mr. Wafo-Tapa had in his list. There are so many haymakers that people are playing that [Thoughtseize](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) is a good way of being able to interact with them early on. The mono-black devotion deck has taken off recently on **Magic Online** so a good game plan against them is also needed. Ashiok was a great main-deck threat against the mono-blue devotion decks where Jace was kind of lackluster as a four-of. Many times during the matches, I would be stuck with too many of Jace and not enough time to play them. On the other hand, having too many Ashiok was fine as they need to deal with the Planeswalker or it will take over the game. In that scenario, multiples are great since you just want to make sure you have one in play. [Gainsay](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) also deserves a spot in the sideboard since it is a great answer to anything the blue devotion decks play as well as still useful in the control mirrors. Not sure how many [Detention Sphere](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere)s should be in the main deck vs. the sideboard but three is the sweet spot for them in the seventy-five. [Hero's Downfall](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) is another card I always wanted to see so going to four is an easy change as well. [Sin Collector](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) may also work its way back into my sideboard but I have been disappointed with it in the past. When the control master himself plays a card, though, I have to at least give it a second look. Control decks are meant to be tuned week by week so everything varies, but these are the changes I have in store for my Esper deck for the near future. If something comes along and shakes things up again, back to the drawing board and playing with the numbers! 
+![](https://i.ormos.uk/ea/19/ea19f28fea8e468ac40ef120794aef3f187cf3380f997abdacac81fa164f135a.jpg)**Perez:** Going forward, I would add [Thoughtseize](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s main deck as Mr. Wafo-Tapa had in his list. There are so many haymakers that people are playing that [Thoughtseize](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) is a good way of being able to interact with them early on. The mono-black devotion deck has taken off recently on **Magic Online** so a good game plan against them is also needed. Ashiok was a great main-deck threat against the mono-blue devotion decks where Jace was kind of lackluster as a four-of. Many times during the matches, I would be stuck with too many of Jace and not enough time to play them. On the other hand, having too many Ashiok was fine as they need to deal with the Planeswalker or it will take over the game. In that scenario, multiples are great since you just want to make sure you have one in play. [Gainsay](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) also deserves a spot in the sideboard since it is a great answer to anything the blue devotion decks play as well as still useful in the control mirrors. Not sure how many [Detention Sphere](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere)s should be in the main deck vs. the sideboard but three is the sweet spot for them in the seventy-five. [Hero's Downfall](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) is another card I always wanted to see so going to four is an easy change as well. [Sin Collector](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) may also work its way back into my sideboard but I have been disappointed with it in the past. When the control master himself plays a card, though, I have to at least give it a second look. Control decks are meant to be tuned week by week so everything varies, but these are the changes I have in store for my Esper deck for the near future. If something comes along and shakes things up again, back to the drawing board and playing with the numbers!
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw267_bdm.jpg)
+![](https://i.ormos.uk/39/ca/39cadc27e7054ee69fc31e943857fe37f6413cd1470fa189b0b8dbcafc9c31d1.jpg)
 
 **BDM: What does the next chunk of the season look like for you between now and Pro Tour *Born of the Gods*?**
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez_tiny.jpg)**Perez:** Before the PT, I had plans of going to only one or two GPs in my area as well as the SCG Invitational and the TCGPlayer Championship. After my finish and the Pro Points I was able to earn, I now plan to attend GP Louisville, GP DC, and GP Toronto on top of the other tournaments before the year's end. I also have my sights set on trying to make it to a few GPs after the new year before I head to Spain. I have a good shot at attempting to be Rookie of the Year now and plan to give it my all. Lots of **Magic** to be played and no signs of letting up anytime soon! 
+![](https://i.ormos.uk/ea/19/ea19f28fea8e468ac40ef120794aef3f187cf3380f997abdacac81fa164f135a.jpg)**Perez:** Before the PT, I had plans of going to only one or two GPs in my area as well as the SCG Invitational and the TCGPlayer Championship. After my finish and the Pro Points I was able to earn, I now plan to attend GP Louisville, GP DC, and GP Toronto on top of the other tournaments before the year's end. I also have my sights set on trying to make it to a few GPs after the new year before I head to Spain. I have a good shot at attempting to be Rookie of the Year now and plan to give it my all. Lots of **Magic** to be played and no signs of letting up anytime soon!
 
   
   
@@ -406,12 +406,12 @@ If you missed all the action, here are some enduring images from the Pro Tour ta
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Details_Static.png)](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20131018000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/e8/5a/e85a04a52dabdd2c13e5a5919ccb3b11880324a513df66bfad8e216af38c3818.png)](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)[![](https://i.ormos.uk/03/d6/03d678a0d349e09c644f64de2cb937d532431dc9723b50a2d6f3e0936c74d81b.png)](https://web.archive.org/web/20131018000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Brian David-Marshall](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_briandavid-marshall.jpg)**Brian David-Marshall**  
 [@Top8Games](https://twitter.com/top8games)  

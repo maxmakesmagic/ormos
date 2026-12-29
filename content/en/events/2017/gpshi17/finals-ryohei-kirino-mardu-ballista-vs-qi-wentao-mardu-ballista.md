@@ -63,11 +63,11 @@ It all came down to this. The original field of 2,719 players had been cut down 
 
 # The Players
 
-![](http://media.wizards.com/2017/events/gpshi17/FN_kirino_big.jpg)
+![](https://i.ormos.uk/aa/e4/aae42963709ac7a151f1c4acbab610a6ab68e9f07f809d6fe044b887dc9d1466.jpg)
 
 On one side of the table sat Ryohei Kirino, a 27-year-old player from Okayama, Japan. This event marked not just his first Grand Prix Top 8...it was his first Grand Prix! He had only started playing the game with Eldritch Moon, and the tournament so far couldn't have gone better for him.
 
-![](http://media.wizards.com/2017/events/gpshi17/FN_qi_big.jpg)
+![](https://i.ormos.uk/98/8e/988e4e0e75f87da782250cd972d60af091ac4524934be6262860a3ac79b953f1.jpg)
 
 His opponent was Qi Wentao, a 29-year-old player from Beijing, China. He was no newcomer to Grand Prix success, as he had finished in eight place at Grand Prix Beijing 2015 (Team Sealed).
 
@@ -229,7 +229,7 @@ Qi's list was similarâ€”like Kirino, he had [Walking Ballista](https://web.archi
 
 The players shook hands in mutual respect, and then the match got underway.
 
-![](http://media.wizards.com/2017/events/gpshi17/FN_kirinoVSqi_big.jpg)
+![](https://i.ormos.uk/e0/cf/e0cff65b06bddaa2430cee5396f821c9fec0d16c555dcd9abcb4f8d57b9d8bc7.jpg)
 
 # Game 1
 
@@ -243,7 +243,7 @@ Afterwards, Qi just attacked for one as he didn't have an artifact for [Toolcraf
 
 Several turns later, after Kirino added more [Scrapheap Scrounger](https://web.archive.org/web/20170319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger)s to his board, he attacked for the win.
 
-![](http://media.wizards.com/2017/events/gpshi17/FN_g1_kirino.jpg)
+![](https://i.ormos.uk/f0/e8/f0e83ab3a9c21ffa771f2e391e3121ea66607dfd9ae56f91bcec5a349fed8f06.jpg)
 
 Ryohei Kirino 1 - Qi Wentao 0
 
@@ -261,7 +261,7 @@ So at that point, if we're keeping score in terms of Gideons, it was Kirino 1 â€
 
 Qi added [Ob Nixilis Reignited](https://web.archive.org/web/20170319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) and [Chandra, Torch of Defiance](https://web.archive.org/web/20170319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) to the board, and Kirino was unable to deal with them. After several turns of plusing his planeswalkers, Qi's victory was academic. Eventually Gideon joined in, and although he wasn't necessary at that point anymore, he still showed that he's one of the best ways to close out a game with ease.
 
-![](http://media.wizards.com/2017/events/gpshi17/FN_g2_qi.jpg)
+![](https://i.ormos.uk/2f/80/2f80465e4e63f9381e18a1fe562614740ab3030c775459058c999f24ccf40afd.jpg)
 
 Ryohei Kirino 1 - Qi Wentao 1
 
@@ -277,7 +277,7 @@ Because of the board and tempo advantage created by the turn-three [Manic Vandal
 
 Qi tried to come back, but after his early artifact was eaten by a hungry Gremlin, he was unable to achieve board superiority. Without the ability to pressure the planeswalkers, he eventually succumbed to repeated Gideon and Nahiri activations and extended his hand in defeat.
 
-![](http://media.wizards.com/2017/events/gpshi17/FN_last.jpg)
+![](https://i.ormos.uk/38/25/3825e5f1c6644535b8987d479f7f1f24ab6049907e3ad6233c2525ce4728c4c3.jpg)
 
 Ryohei Kirino 2 - Qi Wentao 1
 
@@ -285,4 +285,4 @@ I was going to write that it must feel incredible to win your first Grand Prix, 
 
 Congratulations to Ryohei Kirino, champion of Grand Prix Shizuoka 2017!
 
-![](http://media.wizards.com/2017/events/gpshi17/FN_Trophy.jpg)
+![](https://i.ormos.uk/f6/58/f6584e8aac3e0c883a59075a30083460200b7ab57f3d3af9bc7467253bcaa501.jpg)

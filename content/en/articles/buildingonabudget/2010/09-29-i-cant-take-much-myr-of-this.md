@@ -111,7 +111,7 @@ I spent the majority of my weekend playing *Scars of Mirrodin* Sealed. The new s
 
 We have no decks to work with. We don't know what our opponents will be playing. We have to make assumptions about which cards will or will not find their way to the top tables. There are a lot of things that seem obvious to me. I think it would be best if we started with those.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab110_titan.jpg) 
+![](https://i.ormos.uk/c9/d4/c9d4a6dd7fb7cfd6cc33152625bea71a1b7614c04f7eb271b7a9d1f65e09e893.jpg)
 
   
 
@@ -123,7 +123,7 @@ When deck building, I like to punish opponents for falling into deck constructio
 
 So how do we punish people for not playing removal? If you recall, I [mentioned a combo](/en/articles/buildingonabudget/2010/09-15-get-myrked) that was sent to me by a reader in my preview column for Myrsmith. Lester Hawkes built an interesting combo deck that used Myr Galvanizer with Splinter Twin. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab110_twin.jpg) 
+![](https://i.ormos.uk/72/1d/721d4a02c6626ca1be441c46cc075d16696d13d81b7ac8d531ac592f7f2e6a29.jpg)
 
   
 
@@ -131,7 +131,7 @@ Here's how the combo works. You need Myr Galvanizer, Splinter Twin, and any mana
 
 The most important thing when you're playing a combo deck is putting your combo together. I want to play a lot of card manipulation. Modern Standard gives us a number of fair ways to do this. Long gone are the days of Vampiric Tutor, but cards like Preordain are worth their weight in gold when you're attempting to assemble a combo like this. Other cards that I would consider playing are Riddlesmith and Foresee. Riddlesmith is one of those cards that almost scares me. I feel like any deck that heavily relies on inexpensive artifacts will very easily be able to construct one or more combos in a single turn. My good friend and vintage master, Ashok Chitturi, is already brewing up a number of vintage decks that abuse the power of this card. I could see this card getting really big. It's strange, though. I don't really know how many artifacts I have to play to make it worthwhile. I feel like I'd want at least twenty, if I could have more that would be awesome. We'll see how the rest of the numbers work out before we go ahead and include the Riddlesmith. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab110_riddle.jpg) 
+![](https://i.ormos.uk/d2/9e/d29ead5b724eb6df90be8c62df07e47ddf5e78a903539033a12190881e9cb90e.jpg)
 
   
 

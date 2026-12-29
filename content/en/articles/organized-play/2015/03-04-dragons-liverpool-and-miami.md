@@ -160,13 +160,13 @@ Narrowing our vision to what's coming up now, rather than what's coming in a few
 
 # Liverpool
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Liverpool-Black%202.png)
+![](https://i.ormos.uk/d3/2e/d32e0d9f8dab6b3ba0cea80380f7dfb7415364f28854d7e059ee04ceadfd8517.png)
 
 First up is [Grand Prix Liverpool](https://web.archive.org/web/20150304000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-liverpool-2015), the first European Grand Prix run by tournament organizer [ChannelFireball](http://www.channelfireball.com/). At the time of me writing this, there are just over 150 seats left in the *Fate Reforged* /*Khans of Tarkir* Limited main event. If you've been procrastinating on preregistration, then there may even be a chance that you're too late to get your main event seat!
 
 However, if it's *not* the case, then signing up for the main event guarantees you one of these bad boys:
 
-![](http://media.wizards.com/2015/images/daily/playmat_H0x5DySoM2.png)
+![](https://i.ormos.uk/ad/0e/ad0e65d8470aeb19c1eaf5551568680a712066c3b000cbb39afdedae4e2a5626.png)
 
 That's right. Everyone who signs up for the Grand Prix Liverpool main event received an event-exclusive playmat featuring the art of green Limited staple [Whisperer of the Wilds](https://web.archive.org/web/20150304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds). On top of that, players will also receive this Grand Prix Griselbrand promo, and some ChannelFireball swag to boot.
 
@@ -174,13 +174,13 @@ Unable to make it? Don't worry. We'll be bringing you live video coverage of thi
 
 # Miami
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Miami-Black%202.png)
+![](https://i.ormos.uk/9f/38/9f388cc4b695cf1f27db1b75ff6d1182b9521aee3d4857306551b528d3c7025e.png)
 
 While Liverpool competitors battle it out in Sealed Deck and Booster Draft, Standard fans will be traveling to [Grand Prix Miami](https://web.archive.org/web/20150304000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-miami-2015) to show off what they've got. [StarCityGames](http://www.starcitygames.com/) returns to Miami, home of beautiful beaches, Reid Duke championship titles, and [big moments in Grand Prix finals](http://youtu.be/IU8ipv6hKpg).
 
 For players who are competing in the main event, this memorable Miami souvenir will await them…
 
-![](http://media.wizards.com/2015/images/daily/playmat_ifWgJbC2bY.png)
+![](https://i.ormos.uk/1f/c3/1fc390a70010fcfc9550a7115a867cc3ae7c82765d01cc65ac0277a1d6e06276.png)
 
 All players in the main event will receive an event-exclusive playmat featuring [Mardu Scout](https://web.archive.org/web/20150304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Scout), Tarkir's very own sand surfer. All main event participants will receive some StarCityGames goodies and the foil Grand Prix Griselbrand promo as well!
 

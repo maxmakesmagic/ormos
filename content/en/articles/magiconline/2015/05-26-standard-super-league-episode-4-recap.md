@@ -63,13 +63,13 @@ render_recovery: []
 ---
 In honor of [Modern Masters Weekend](https://web.archive.org/web/20150526000000/http://magic.wizards.com/en/game-info/products/card-set-archive/modern-masters-2015-edition), the Standard Super League is actually going to play Modern for one week. Tonight’s show should be interesting as we see what decks these guys have been looking for an excuse to try out!
 
-![](http://media.wizards.com/2015/mtgo/5-26-2015_SSL_img1.jpg)
+![](https://i.ormos.uk/a6/c2/a6c2da708750ca3797c83fe919a97fa8f587311ebb8df447fbcf8df3744ea53c.jpg)
 
 Last week Owen Turtenwald became our first two-time weekly winner and took a fairly large lead in the overall standings. Abzan Control was his deck of choice and, more specifically, he started with the list that Yuuki Ichikawa used to win [Grand Prix Shanghai](/en/articles/event-coverage/undated/grand-prix-shanghai-2015) two days earlier and made only one change (cutting one copy of [Tasigur, the Golden Fang](https://web.archive.org/web/20150526000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) to trim the list down to 60 cards from the 61-card version that Ichikawa won with).
 
-![](http://media.wizards.com/2015/mtgo/5-26-2015_SSL_img2.jpg)
+![](https://i.ormos.uk/62/ff/62ffae46806e29b16577905aee2a735316df57afcbe6b5e31a01a47a207a9025.jpg)
 
-![](http://media.wizards.com/2015/mtgo/5-26-2015_SSL_img3.jpg)
+![](https://i.ormos.uk/51/55/51559e05dd1ab2f739cb82de5e5d07e1f1ac452fa7f85e7789716f4899e0e2c3.jpg)
 
 * * *
 

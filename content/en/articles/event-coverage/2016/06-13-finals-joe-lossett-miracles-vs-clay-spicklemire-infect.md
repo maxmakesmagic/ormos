@@ -90,7 +90,7 @@ He started getting in for two poison at a time with his [Blighted Agent](https:/
 
 [Terminus](https://web.archive.org/web/20160613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) was miracled and Spicklemire tried to save his board with [Force of Will](https://web.archive.org/web/20160613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). Lossett had [Flusterstorm](https://web.archive.org/web/20160613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flusterstorm) and was able to establish the control he needed.
 
-![](http://media.wizards.com/2016/events/gpcol16/finals_GPCOLUMBUS_16LOSSETTfinals.jpg)  
+![](https://i.ormos.uk/e1/4c/e14c7851a6f7084049612842a03aab6a9222274b0ebb24628382970fe620453a.jpg)\
 *Joe Lossett*
 
 Spicklemire started drawing pump spells now that he didn't have a threat while Lossett spent the free time sculpting his hand.
@@ -141,7 +141,7 @@ Spicklemire played [Tropical Island](https://web.archive.org/web/20160613000000/
 
 “No,” Spicklemire's eyes pointed at Losset and his neck straightened upward.
 
-![](http://media.wizards.com/2016/events/gpcol16/finals_GPCOLUMBUS_16SPICKLEMIREfinals.jpg)  
+![](https://i.ormos.uk/12/04/12046f6afdaea83acf4506f628fc7452ad57279c336d1ab8a87adb1236cb08df.jpg)\
 *Clay Spicklemire*
 
 “Before damage,” Spicklemire took a deep breathe, “[Invigorate](https://web.archive.org/web/20160613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorate).”

@@ -229,7 +229,7 @@ Black-Green Constrictor. I liked the matchup against Mardu and other Black-Green
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gputr17/t8_ttruong.jpg)THUAN TRUONG** 
+**![](https://i.ormos.uk/20/79/2079a60445c1687ac713284d64e6ef2f249c0b288556b57af55a9111ee118eec.jpg)THUAN TRUONG**
 
 **Age**: 34
 

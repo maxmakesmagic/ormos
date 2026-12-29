@@ -69,17 +69,17 @@ In case you missed it last Sunday, the [@wizards\_magic](https://twitter.com/wiz
 
 You might have noticed in there the second wave of [Funko Pop! Planeswalkers](http://funko.com/collections/magic-the-gathering) figures. Perhaps you'd like to see more pictures of them? Up close? With their packaging? Great! Here you go:
 
-![](http://media.wizards.com/2015/images/daily/Products-POP-Gideon.png)
+![](https://i.ormos.uk/cc/ab/ccab6c8276ff0cc31fcd48127da78e218dca44798840c28846e65e3f9001ffa5.png)
 
-![](http://media.wizards.com/2015/images/daily/Products-POP-Elspeth.png)
+![](https://i.ormos.uk/22/e6/22e6f42000fe2918923e1b313a95e71dc72c821c0544515b55d82f6655b9f80f.png)
 
-![](http://media.wizards.com/2015/images/daily/Products-POP-Tezzeret.png)
+![](https://i.ormos.uk/fb/19/fb192a7fbd36ffc5717b3bf99758f4c0667f147e967da9f63c63935d8f24e43e.png)
 
-![](http://media.wizards.com/2015/images/daily/Products-POP-Kiora.png)
+![](https://i.ormos.uk/8e/32/8e3297fb956a6a2bd277f4c683b02b2a7d86466a82b0f45dd60b09f3522aa2c7.png)
 
-![](http://media.wizards.com/2015/images/daily/Products-POP-Sarkhan.png)
+![](https://i.ormos.uk/dd/ca/ddca42b1f0088398cb8400c84096e457cbac85d0e2890430d9acb42c7e9f0fa6.png)
 
-![](http://media.wizards.com/2015/images/daily/Products-POP-NicolBolas.png)
+![](https://i.ormos.uk/e8/00/e80006bcf28b3cf844339c0a9264c3aa22836d6c0572513b1382943f258d3c13.png)
 
 And just in case you missed the rest of the #WeekendatSorins tweets, here they are for your enjoyment:
 

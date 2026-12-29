@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## Overview
 
-![](http://media.wizards.com/2018/events/teamseries/Cardhoarder_Team.jpg)
+![](https://i.ormos.uk/72/54/72545aaece3f3ce6d07500c91f5287b4e46eff032dad66f51dc52996944a94dc.jpg)
 
 Cardhoarder is back for the 2017–18 season, headlined by four-time Grand Prix Top 8 competitor and Gold-level pro Noah Walker. They are joined by many of last season's faces, along with fifteen-year-old Jack Kiefer and Silver-level pro and resident Esper expert Shaheen Soorani.
 

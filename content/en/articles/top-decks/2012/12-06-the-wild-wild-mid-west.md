@@ -211,7 +211,7 @@ render_recovery:
 ---
 The TCGPlayer.com MaxPoint Championship was held in Indianapolis, Indiana, last week. The invitational event was the culmination of TCGPlayer's series for the year and attracted strong players packing many different Standard strategies. This is how the MaxPoint Championship Top 8 shook out:
 
-![](http://media.wizards.com/images/magic/daily/td/td224_chart_4.jpg) 
+![](https://i.ormos.uk/0f/03/0f036e9f64e07a74c116d2ba2bed05e42e01c1674bcc4f42f6221ccf1ce1b34f.jpg)
 
 ### The Red-White-Blue Decks
 
@@ -294,7 +294,7 @@ The TCGPlayer.com MaxPoint Championship was held in Indianapolis, Indiana, last 
 
 The winning deck from the event does multiple things well. It features one of the most hard-to-handle threats in the format (Geist of Saint Traft) with one of its most no-nonsense big bruisers (Thundermaw Hellkite). Hipp's deck shows us a mix of different kinds of interactive cards, from bomb-topdecks like Bonfire of the Damned and a very different kind of X-spell in Sphinx's Revelation to four different kinds of main-deck permission spells across Dissipate, Essence Scatter, Izzet Charm, and Syncopate. 
 
-![](http://media.wizards.com/images/magic/daily/td/td224_interactive.jpg) 
+![](https://i.ormos.uk/7b/b8/7bb8d0d05cc7ba2d051b09f3a0034ac7273bab59df7e3f42ac355f1a251102b8.jpg)
 
   
 
@@ -806,7 +806,7 @@ Petrilli's deck plays a fair number of the same cards, but has a unique sub-them
 
 Bloodthrone Vampire and Blood Artist are bloody best buds in this deck. Between Bloodthrone Vampire and Falkenrath Aristocrat, we see many ways to set up both Blood Artist and Geralf's Messenger; for that matter, Tragic Slip must be near its -unlucky/-unlucky best (with Petrilli setting up the morbid sequences himself). 
 
-![](http://media.wizards.com/images/magic/daily/td/td224_shiny.jpg) 
+![](https://i.ormos.uk/ce/a5/cea5b46e1549ec5eedb87400ce563ce55b11770c269d82dc98c0c62e64e50883.jpg)
 
   
 
@@ -923,6 +923,6 @@ Which one do you plan to send to [Friday Night **Magic**](/en/articles/event-cov
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

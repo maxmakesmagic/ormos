@@ -83,7 +83,7 @@ First example is the new Dragon Egg from ***Magic** 2014*. Dragons are large cre
 
 "We see a reptile's leathery egg laying in a nest of gold coins, gems, bits of broken armor and weapons, and charred bones. The egg, which is at least 8 feet long, is ready to hatch..."
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1282_dragonegg.jpg) 
+![](https://i.ormos.uk/3b/cd/3bcdf22f47ab868f01042180af88ff307f25bb5a5556239e85617b9fe32c9b57.jpg)
 
 Dragon Egg | Art by [Jack Wang](https://web.archive.org/web/20130723000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jack%20wang%22])
 
@@ -93,14 +93,14 @@ Our next example of scale is from Magic 2014's Millstone artwork. Done by Yeong-
 
 "Maybe it is an enormous millstone that sits flat on its side on top of a huge, sculpted head... it has slowly, magically turned for years so that the stone head is worn down, the millstone now sits at its eye level."
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1282_millstone.jpg) 
+![](https://i.ormos.uk/a3/9d/a39dd174695e1b90c2309ad1cb26a5dcc1164be59f403b6a1b723c736b0e9cce.jpg)
 
 Millstone | Art by [Yeong-Hao Han](https://web.archive.org/web/20130723000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22yeong-hao%20han%22])
 
 Looking at the above art you easily can tell that it's a large millstone, but only when you look closely are you able to realize that there are tiny people standing atop the central axle of the Millstone.
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

@@ -79,7 +79,7 @@ Wrath effects have been a staple of casual play since four players got together 
 
 Just a few weeks ago, my friends and I had a battlefield that looked a little something like this:
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk12_292_boardstate.jpg)
+![](https://i.ormos.uk/84/52/84529ca39bb80d0c73c0b4f96bf4df86fa6e250878d634f2c0497587f2b74eed.jpg)
 
  
 

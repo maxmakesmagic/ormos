@@ -54,7 +54,7 @@ render_recovery: []
 ---
 More than 800 players came to Omaha to compete in Standard, but after the dust settled it was these eight players who stood at the top and advanced to the playoff rounds to determine a champion.
 
-**![](http://media.wizards.com/2017/events/gpoma17/t8-ioanis.jpg)  
+**![](https://i.ormos.uk/61/8e/618ea9ba9cd7283e8bf5b01bb8af9d0527c925998f411c51096d653258261c46.jpg)\
  Name:** Dillon Ioanis
 
 **Age:** 24
@@ -75,7 +75,7 @@ More than 800 players came to Omaha to compete in Standard, but after the dust s
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpoma17/t8-craddock.jpg)  
+**![](https://i.ormos.uk/d6/73/d67363ddbeb5028eaa5cbdc39f3e5430803ef660e894409661d36f576bb15d8c.jpg)\
  Name:** Will Craddock
 
 **Age:** 30
@@ -96,7 +96,7 @@ More than 800 players came to Omaha to compete in Standard, but after the dust s
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpoma17/t8-ziggas.jpg)  
+**![](https://i.ormos.uk/e6/63/e66388613b0bce04c2ee72905702bac71c50e3b14014c68606096cdbec5e6901.jpg)\
  Name:** Andrew Ziggas
 
 **Age:** 21
@@ -117,7 +117,7 @@ More than 800 players came to Omaha to compete in Standard, but after the dust s
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpoma17/t8-schroeder.jpg)  
+**![](https://i.ormos.uk/a4/a8/a4a8618ec925920f7896cdab7ee92db11e9e8643950dc1c4375df6f8fbb226ff.jpg)\
  Name:** Tyler Schroeder
 
 **Age:** 26
@@ -138,7 +138,7 @@ More than 800 players came to Omaha to compete in Standard, but after the dust s
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpoma17/t8-cochran.jpg)  
+**![](https://i.ormos.uk/09/d4/09d4f19ac7953d2fbb813b60f99a4a762da82937bafd7d7e4bb00f65c934610f.jpg)\
  Name:** Hunter Cochran
 
 **Age:** 25
@@ -159,7 +159,7 @@ More than 800 players came to Omaha to compete in Standard, but after the dust s
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpoma17/t8-dean.jpg)  
+**![](https://i.ormos.uk/59/96/5996eea639dc1978179e80f61da786157e55fecbdde20c641d7b635f7a83c265.jpg)\
  Name:** Paul Dean
 
 **Age:** 28
@@ -201,7 +201,7 @@ More than 800 players came to Omaha to compete in Standard, but after the dust s
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpoma17/t8-nelson.jpg)  
+**![](https://i.ormos.uk/fd/56/fd56dbe942e9f6956851315eecd3d9b524dad4c795f7bc5e949887e56892e3fe.jpg)\
  Name:** Brad Nelson
 
 **Age:** 31

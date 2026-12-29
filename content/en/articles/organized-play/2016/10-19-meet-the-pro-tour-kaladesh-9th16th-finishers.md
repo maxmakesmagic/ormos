@@ -75,7 +75,7 @@ The Top 8 saw a fascinating array of decks and levels of Pro Tour experience. Th
 
 **9th Place: Matteo Moure**
 
-![Matteo Moure](http://media.wizards.com/2016/events/gpsto16/f_moure.jpg)
+![Matteo Moure](https://i.ormos.uk/1e/b2/1eb24d7e7f36c13c20e2f201e9a2627fe098956d8ef72f19482a58a9e3727595.jpg)
 
 *Matteo Moure battles in the finals of Grand Prix Stockholm 2016.*
 
@@ -165,7 +165,7 @@ Moure has been playing *Magic* since he was 12 years old, but has only recently 
 
 **10th Place: Reid Duke**
 
-![Reid Duke](http://media.wizards.com/2016/images/daily/OP20161019_Duke.jpg)
+![Reid Duke](https://i.ormos.uk/1a/47/1a473d15d20d5301c4995a863d076237ec8bd51b660b389623a3d232d29ecd9f.jpg)
 
 *Reid Duke calmly faces down Black-Green Delirium during Pro Tour* Kaladesh.
 
@@ -250,7 +250,7 @@ In addition to two Pro Tour Top 8s, this was the second Top 16 finish of Duke's 
 
 **11th Place: Davide Miani**
 
-![](http://media.wizards.com/2016/images/daily/No_Photo_Available.png)
+![](https://i.ormos.uk/bc/23/bc2364d5151de599d997dae991989463bb3712b4cb19627b397fd14565ac9f77.png)
 
 It was a great tournament for first-time Pro Tour competitors. In addition to Hull and Matsoukas making their first Top 8 in their debut event, Italy's Davide Miani finished one match win off their result. To give you some perspective, that is a better debut finish than most members of the Pro Tour Hall of Fame, including the two most recent inductees.
 
@@ -333,7 +333,7 @@ Miani will get to play in Dublin, Ireland, at Pro Tour *Aether Revolt*, and is l
 
 **12th Place: Travis Woo** 
 
-![Travis Woo](http://media.wizards.com/2016/events/gppor16/SF---Woo.jpg)
+![Travis Woo](https://i.ormos.uk/db/a6/dba6466597fd7e04dff4449d8767be57f7be92500b3526c1135ee7427da6f5ae.jpg)
 
 *Travis Woo stares down his competition in the semifinals of Grand Prix Portland 2016.*
 
@@ -425,7 +425,7 @@ Woo played a Jeskai Control deck in Standard to a 6-4 record, but knows that he 
 
 **13th Place: Jason Smyth**
 
-![](http://media.wizards.com/2016/images/daily/No_Photo_Available.png)
+![](https://i.ormos.uk/bc/23/bc2364d5151de599d997dae991989463bb3712b4cb19627b397fd14565ac9f77.png)
 
 I was not able to track down Jason Smyth for this interview, but he was the highest finishing Black-Green Delirium player in the tournament. He took one of the breakout decks from the last Pro Tour and went 7-3 in Constructed and 5-1 at the Draft tables.
 
@@ -610,7 +610,7 @@ It also turns out that Emrakul players were less eager to do their thing when sh
 
 **15th place: Luis Salvatto**
 
-![Luis Salvatto](http://media.wizards.com/2016/images/daily/OP20161019_Salvatto.jpg)
+![Luis Salvatto](https://i.ormos.uk/0e/2a/0e2aeb6cd0458055cffb1553bd54a5cfb7d204548f792232922473075ce15bfa.jpg)
 
 *Luis Salvatto considers a play in the quarterfinals of Pro Tour* Shadows over Innistrad.
 
@@ -715,7 +715,7 @@ Salvatto has his eyes on Gold for this season and will be heading to Rotterdam t
 
 **16th Place: Rich Hoaen**
 
-![Rich Hoaen](http://media.wizards.com/2016/images/daily/OP20161019_Hoaen.jpg)
+![Rich Hoaen](https://i.ormos.uk/11/c8/11c803b92969c4e3e60dbb23be474f408875b68e0f5b959cb373f4c65b4874f3.jpg)
 
 *Rich Hoaen considers his options in the feature match area of Pro Tour* Kaladesh.
 

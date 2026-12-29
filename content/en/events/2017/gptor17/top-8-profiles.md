@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Toronto's Top 8 competitors—including who they are, what they've done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2017/events/gptor17/t8_potter.jpg)Name:** Doug Potter
+**![](https://i.ormos.uk/48/5b/485b75396675b63fd774b237efef97663199e212711e04786ee7a173c39a7ee7.jpg)Name:** Doug Potter
 
 **Age:** 30
 
@@ -75,7 +75,7 @@ Learn more about Grand Prix Toronto's Top 8 competitors—including who they are
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gptor17/t8_rashid.jpg)Name:** Taimur Rashid
+**![](https://i.ormos.uk/2e/b3/2eb38001ad4ed84243a50885dae569616c8b57c40c9c265906673f57ce60435d.jpg)Name:** Taimur Rashid
 
 **Age:** 21
 
@@ -95,7 +95,7 @@ Learn more about Grand Prix Toronto's Top 8 competitors—including who they are
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gptor17/t8_nickolai.jpg)Name:** Matthew Nickolai
+**![](https://i.ormos.uk/1b/e3/1be327e9e3feadeb93001d27833c03608a8ac1c10b0f0bf4e589167103fa65d0.jpg)Name:** Matthew Nickolai
 
 **Age:** 25
 
@@ -115,7 +115,7 @@ Learn more about Grand Prix Toronto's Top 8 competitors—including who they are
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gptor17/t8_an.jpg)Name:** You Cheng An
+**![](https://i.ormos.uk/a5/b7/a5b78c5c403f8b64022a367b7254b76787a866de4ee4ecc5314e3b74595ff46e.jpg)Name:** You Cheng An
 
 **Age:** 30
 
@@ -135,7 +135,7 @@ Learn more about Grand Prix Toronto's Top 8 competitors—including who they are
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gptor17/t8_cuneo.jpg)Name:** Andrew Cuneo
+**![](https://i.ormos.uk/22/44/224417983de8d1ac0ef76dfc31f8aba8e9e39b27007a87d453b7b5fd10baf8ae.jpg)Name:** Andrew Cuneo
 
 **Age:** 42
 
@@ -155,7 +155,7 @@ Learn more about Grand Prix Toronto's Top 8 competitors—including who they are
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gptor17/t8_sun.jpg)Name:** Allen Sun
+**![](https://i.ormos.uk/ea/99/ea99e91a28543b989f2a79840dfb42ad480b88e399faad6de6911b7374234697.jpg)Name:** Allen Sun
 
 **Age:** 39
 
@@ -175,7 +175,7 @@ Learn more about Grand Prix Toronto's Top 8 competitors—including who they are
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gptor17/t8_anderson.jpg)Name:** Robert Anderson
+**![](https://i.ormos.uk/66/cc/66cc6f838a1ce96e09edf1bc6cbff81202bdc91b5eef482aa462fed113e5e300.jpg)Name:** Robert Anderson
 
 **Age:** 32
 
@@ -195,7 +195,7 @@ Learn more about Grand Prix Toronto's Top 8 competitors—including who they are
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gptor17/t8_weitz.jpg)Name:** Benjamin Weitz
+**![](https://i.ormos.uk/ad/2a/ad2aef9c09b3687f958083de9d8d34d18b44be3bd306f0819cd5a3e809e29d33.jpg)Name:** Benjamin Weitz
 
 **Age:** 27
 

@@ -46,25 +46,25 @@ render_recovery: []
 ---
 Today's King of the Hill started with the player who most deserved the initial title, the winner of Pro Tour *Born of the Gods*, Shaun McLaren. McLaren was the last and ultimate King of the Hill at the Pro Tour, where the tradition started. Coming into this event, he hadn't played in any premier-level events, so it is fitting that a Modern tournament would draw him back out into the open before the Pro Tour next weekend. While he opted for a deck of the same colors to his Pro Tour-winning UWR Control deck, he decided against control in favor of UWR Splinter Twin, citing the lack of Zoo in the field as impetus for the switch. His first test of the weekend came in Round 4, as he faced Sean Ryder and the mirror match. After his run in with the deck in the Quarterfinals of Pro Tour *Born of the Gods*, McLaren was well-versed in the many nuances the deck has at its disposal, and they helped him assemble a lethal army of [Restoration Angel](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel)s to dispatch his first opponent.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/kothr4.jpg)
+![](https://i.ormos.uk/00/f6/00f6a08870391571129703cedba8b9da9296bfd3f4de4691f504207537890091.jpg)
 
 *Pro Tour *Born of the Gods* champion and King of the Hill Shaun McLaren faces off against Sean Ryder in Round 4.* 
 
 For the next round, McLaren would meet his match, and an early demise. Though his Twin deck had the tools to stop early rushes from most decks, Ricardo Sanchez's flying robot army proved too much, as [Cranial Plating](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) ensured that McLaren would retain his crown no longer.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/kothr5.jpg)
+![](https://i.ormos.uk/08/23/08236189c70efd3a4963f1fabdf9d461088bfc163bfe4a786669e4d888d2ec56.jpg)
 
 *Shaun McLaren is unable to stop Ricardo Sanchez's Robot army.* 
 
 With the crown now firmly affixed on his head, Sanchez began his reign as the new King of the Hill. He opened with an impressive match against China's Tan Gao, playing Pyromancer's Ascension. It was an impressive match, but Gao's deck proved just a touch too slow to prevent Sanchez from overrunning him with creatures, all enhanced thanks to a [Steel Overseer](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/kothr6.jpg)
+![](https://i.ormos.uk/f4/55/f4553e4c2c7b0005f52b53e3849adf58d70b66343bd408e938dd0ff1f784dd79.jpg)
 
 *Gao Tan fails to ascend over Ricardo Sanchez's mechanical horde.* 
 
 After defending his position from an ascendant assault, Sanchez turned his attention to the seas, where Tyler Novak's amphibious Merfolk attempted to dethrone him. It was another very close match, but Sanchez's aggression was once again able to narrowly eke out a victory, making it three in a row.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/kothr7.jpg)
+![](https://i.ormos.uk/6c/b8/6cb849f2bdd5bd8f235855b6ff544370c26c72768a20c67d6134900a8a8b405d.jpg)
 
 *Tyler Novak's Merfolk attempted, and failed, to rust Ricardo Sanchez's machines.* 
 
@@ -72,7 +72,7 @@ Unfortunately, his magical run would end there. Playing against Jeremy Barbeau's
 
 "This was a lot of fun," Sanchez said after the match. "I've never had a Feature Match at a Grand Prix before, so it was very cool to be sitting here at this table for most of the day. I really had fun."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/kothr8.jpg)
+![](https://i.ormos.uk/4b/07/4b07b1d5286ac82c0755d904f2d5b629371e78c9b15a3626b226680b4b13e24e.jpg)
 
 *Jeremy Barbeau's [Birthing Pod](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) proves that it is the superior artifact against Ricardo Sanchez in Round 8.* 
 
@@ -80,6 +80,6 @@ With only one more round left in the day, Barbeau found himself just a short two
 
 "This is great," he told me. "I don't get many chances to get out of my store and play, but this is near my birthday and I found some friends to go with me, and this has been well worth the trip. I've been playing Tron for a long time now, and I got to play against a bunch of great matchups. I played against Twin Round 3, and it was the only time I lost a game. From there, I got to play against Jund and Pod all day, and I'm 9-0 as a result. It's good to be the King."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/kothr9.jpg)
+![](https://i.ormos.uk/d1/1b/d11b4f1415bca81f0a4f7102b202f615feed653b609cab57c3ba2697e60f84d1.jpg)
 
 *The undefeated King of the Hill at the end of Day 1, Barry Smith!*

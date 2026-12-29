@@ -98,7 +98,7 @@ I double the amount of scat, and the mixture finally takes on some color. I conj
 
 The sun sets, shadows stretch across this expanse of reclaimed nature, and suddenly I'm feeling less like the hunter and more like the hunted. Out in the wild, cold and all alone, is the last place a viashino like me wants to get caught, so I desperately add more scat to the mix until finally the ink brightens. My reservations about tampering with the recipe melt away as swirls of yellow-green marble across the surface. Perfect. I put the lid on the bowl, wrap it up in leather straps, and ignore the howls of the wild as I rush back to the warfront.
 
-![](https://media.wizards.com/2019/images/daily/f1TB9GPT04.png)
+![](https://i.ormos.uk/e9/cd/e9cd2b53c9d5a99ed268600008c2ee29160cc890a44c9e36172f66941dc512e3.png)
 
 Art by: [Wesley Burt](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -142,7 +142,7 @@ I've never heard my brother speak ill of Ruric and Thar, but there are those who
 
 I know he's right. Jiri is the reason I've got this job, instead of off starving in the wilds of the Rubblebelt, clanless. The runt of our litter, I was never in any shape to fight. My skin is a pallid yellow-green, the color of maaka bile, and my spikes never erupted, leaving me smooth from my head to the tip of my tail. But I became decent with a needle and ink, and as my siblings returned from war, I marked their skin with detailed maps of the territories they'd destroyed. I lived vicariously through the battlefields I tattooed onto their skin, while my own adventures consisted of nothing more than scavenging materials for my ink. The pride I held for my siblings showed in my work, though, and soon they were bringing their friends to me, and their friends' friends, and so on until I received an invitation to ink up the clan chieftains themselves.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_n5WevZZJ96.jpg)
+![](https://i.ormos.uk/a2/a4/a2a44073c3423a271960d3b405a4e5c1b69842c6a01dcf69f920505d9c3e28d7.jpg)
 
 Art by: [Craig J Spearing](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Craig%20J%20Spearing%22%5D)
 
@@ -184,7 +184,7 @@ Dryzek lifts a thick, skeptical brow. "I'm eight hundred and thirty-something ye
 
 No. Not Dryzek. How could that be? But before I get a chance to question him about it, Jiri's pulling me away. Soon the ink is flowing, the drinks are pouring, and merriment starts outweighing the tension. That is until Dryzek makes a move toward Ruric and Thar. The crowd parts around him as he nears our clan leaders. The drinking stops. The music stops. The breathing stops. Jiri was right. The legend *does* plan to challenge for chieftain. Just when the tension can't get any thicker, Dryzek lowers his head and kneels as his human servants place the glazed drake at Ruric and Thar's feet. "A token, my chieftain, of my loyalty to Ghor Clan. May your Rage ever guide us toward destruction."
 
-![](https://media.wizards.com/2019/images/daily/cardart_GDM_Ruric-Thar-the-Unbowed.jpg)
+![](https://i.ormos.uk/ad/84/ad84d4958047ba40ac432054730a5beefe95f7633dc57b3e0b80d78fb95867d3.jpg)
 
 [Ruric Thar, the Unbowed](https://web.archive.org/web/20190131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruric+Thar%2C+the+Unbowed) | Art by: [Tyler Jacobson](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -230,7 +230,7 @@ Jiri laughs. "Didn't you notice? We're at war. Ruric and Thar don't have time to
 
 He bares his teeth and flexes his skin spikes. "Go, Arrus. Don't come back here."
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_uHgy8VdfXe.jpg)
+![](https://i.ormos.uk/ff/a3/ffa36572882905339c1554d5685facc58b2b64f4be727fadfcb6f670a49735c3.jpg)
 
 Art by: [Deruchenko Alexander](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Deruchenko%20Alexander%22%5D)
 
@@ -268,7 +268,7 @@ I keep low to the ground, far enough behind her that she won't notice me, and if
 
 And I know exactly what the ogre is after: hydra eggs.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_xYMudHkNjU.jpg)
+![](https://i.ormos.uk/64/1d/641dd11de40e2177bb3c7d0eda2b7a71eacc0bc489378c1aaefea2e8f55fd10b.jpg)
 
 Art by: [James Paick](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22James%20Paick%22%5D)
 
@@ -292,7 +292,7 @@ She raises a brow, then starts walking, putting some distance between us and the
 
 Baas doesn't seem like the talkative type, but maybe if I get on her good side, she'll let me tag along while she collects the rest of her ink ingredients and I could hear some of her amazing battle stories as well. "The colossal fissure you put in the Transguild Promenade? Was it as deep as they say? That you couldn't even see the bottom?"
 
-![](https://media.wizards.com/2019/images/daily/cardart_Transguild-Promenade.jpg)
+![](https://i.ormos.uk/e4/c9/e4c92eea7d9c54f0d9587b547514bbf163fc199513aa4aace3bfec9a59c23c9c.jpg)
 
 [Transguild Promenade](https://web.archive.org/web/20190131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transguild+Promenade) | Art by: [Noah Bradley](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Noah%20Bradley%22%5D)
 
@@ -346,7 +346,7 @@ I do. I absolutely do.
 
 So we trek into the forest in search of pine bark. The trees here are majestic, tall specimens reaching toward the sky, but something eerie pokes in the back of my mind. There's a pattern to the trees—oak, twelve steps, pine, eight steps, pine, fifteen steps, willow, then another oak. Over and over and over again.
 
-![](https://media.wizards.com/2019/images/daily/cardart_GRN_Selesnya-Guildgate-b.jpg)
+![](https://i.ormos.uk/6f/92/6f9264b552ac59cd849a938429be4373df92b4100858469c137e1f134983126f.jpg)
 
 [Selesnya Guildgate](https://web.archive.org/web/20190131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=453006) | Art by: [Dimitar Miranski](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dimitar%20Marinski%22%5D)
 
@@ -384,7 +384,7 @@ We cut through the perfectly spaced trees, noticing how even the detritus upon t
 
 On a whim, I put my sticky fingers to good use and climb up to the top of a tree. From this vantage, the forest looks less like a forest and more like a giant fence dividing the Rubblebelt wilds from a stretch of Selesnyan territory.
 
-![](https://media.wizards.com/2019/images/daily/cardart_GRN_Grappling-Sundew_crop.jpg)
+![](https://i.ormos.uk/b4/7c/b47c3b9cf942bf9b30196d533b50805a21f167a2386902127342ba4c3bdde672.jpg)
 
 Art by: [Sung Choi](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sung%20Choi%22%5D)
 
@@ -426,7 +426,7 @@ I force myself back up onto my feet. Ruric and Thar are already knuckles deep in
 
 "I challenge for the position of clan chieftain," I say for the third time. Ruric and Thar start to get up again, but something in my eyes must spook them, because they sit back down and press hard against the back of their throne. "Listen to what I'm saying. The Rubblebelt is *dying*. The plants are decaying, the animals are sickly, and it won't stop there if we don't do something about it. The Selesnyan Conclave is behind it. They're sucking the magic from our land to grow their own. We can't waste a day longer, a minute longer ignoring the problem, or there will be nothing wild left for us to fight for."
 
-![](https://media.wizards.com/2019/images/daily/cardart_GK1_Privileged-Position.jpg)
+![](https://i.ormos.uk/f1/d9/f1d9a9e233bc20ea2a211dff0035291b4bee3d917d69c835e590df9b557ad255.jpg)
 
 [Privileged Position](https://web.archive.org/web/20190131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Privileged+Position) | Art by: [Wayne England](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wayne%20England%22%5D)
 
@@ -442,7 +442,7 @@ Baas puts her hand on my other shoulder. She catches the flames, too. "I stand w
 
 "If Selesnya wants a war, we'll give them a war," Ruric and Thar say, walking up to me. Ruric reaches out, places his open palm upon my head. Red flames wick up his arm, then set our leaders fully alight. "Stories will be told of this war for generations, and your name, my fierce warrior, will be at the center of them."
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_4IUTeRfWdL.jpg)
+![](https://i.ormos.uk/a7/f0/a7f0a82154179e293dcf1e6a50a8769c4808b4a7bbbda6d9358d1473861e129e.jpg)
 
 Art by: [Tyler Walpole](https://web.archive.org/web/20190131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Walpole%22%5D)
 

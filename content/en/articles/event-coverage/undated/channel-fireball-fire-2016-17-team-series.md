@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/channel_fireball.jpg)
+![](https://i.ormos.uk/29/e9/29e9e02c83088d14a3901bb43fe55513eb7da116f712009e21180abf24208a9d.jpg)
 
 Channel Fireball Fire features a mixture of Pro Tour Top 8 veterans and up-and-coming players who have begun to shine on the Pro Tour stage.
 

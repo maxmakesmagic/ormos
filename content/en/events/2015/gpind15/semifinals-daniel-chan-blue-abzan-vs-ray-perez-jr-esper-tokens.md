@@ -60,7 +60,7 @@ As the two competitors perused each others’ decklists—neither list being a w
 
 Both players had to deduce their game plans in the matchup, but they had to do it on the fly, right before they were going to camera. The match-up could get grindy, for sure. If the Blue Abzan could get its card advantage online, and stay safe from [Gideon, Ally of Zendikar](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and [Secure the Wastes](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes), it could Rhino its way across the finish line. But if the removal of Esper is too much to handle, the big end game of Perez’s deck to sail to victory.  
   
-![](http://media.wizards.com/2015/events/gpind15/SF---Chan.jpg)
+![](https://i.ormos.uk/08/c5/08c5b7f93f4b6a1ad14338a74326ca81a8407c0597341b16cfd9edf3f2a2456d.jpg)
 
 **The Games**
 
@@ -76,7 +76,7 @@ The match seemed to be going Perez’s way, until Chan got his card advantage wi
 
 If the match had stayed this way—with Perez slowly leaking cards—it would have been all Chan. But there was a planeswalker that came to Perez’s aide that evened things out. [Gideon, Ally of Zendikar](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) single-handedly made the match a lot more difficult for Chan. Then it got real grindy, real quick.
 
-![](http://media.wizards.com/2015/events/gpind15/SF---Perez,-Jr.jpg)
+![](https://i.ormos.uk/3b/48/3b48971da66e5b9c1b09df365a43e30543be548db6518e6e88b10ebe221e4612.jpg)
 
 Chan tried to fight through the advantage of the ‘walker, but Perez seemed to get the better end of every deal. An Ally token bagged a removal spell, and creature Gideon ate chump blockers. Chan thought carefully through his plays, and each turn became slightly longer as the grind was setting in.
 
@@ -98,6 +98,6 @@ When Perez started attacking with the *second* [Shambling Vent](https://web.arch
 
 Though Ray Perez, Jr. had looked down and out, he came back and broke Chan’s serve to win the match 2-1.
 
-![](http://media.wizards.com/2015/events/gpind15/SF---Chan-and-Perez.jpg)
+![](https://i.ormos.uk/23/ef/23effe4922a3ba73cad3315d11d847a4357d710b139572c84da6ec84cefe216d.jpg)
 
 **Ray Perez, Jr. advances to the finals!**

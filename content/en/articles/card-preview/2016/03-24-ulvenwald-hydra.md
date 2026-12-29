@@ -298,7 +298,7 @@ And in case you were worried, reach is an awesome addition to Ulvenwald Hydra*. 
 
 So I've written this whole article and haven't addressed the Titan in the room: this isn't as good as [Primeval Titan](https://web.archive.org/web/20160324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). There, I said it. They cost the same to cast, but [Primetime](https://web.archive.org/web/20160324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397688) had trample, which most would say is better than Ulvenwald Hydra's reach. Primetime was a 6/6 all the time. Ulvenwald Hydra might be more, or might be less. Without trample, the Hydra is going to get chumped by 1/1 Scions[\[1\]](#_ftn1 "") all day, no matter how big it is. Primetime found two lands when it entered the battlefield. Ulvenwald Hydra only gets one. Primetime found two lands every time it attacked. Ulvenwald Hydra...not so much.
 
-![](http://media.wizards.com/2016/images/daily/FP20160324_Hydra.jpg)
+![](https://i.ormos.uk/1b/7d/1b7dc0e09d46aebf3b3800091f761b602dc825d525763f336441a7241c2e9a6f.jpg)
 
 [\[1\]](#_ftnref1 "") When you realize that Ulvenwald Hydra is usually going to be six times bigger than a car driven by human-sized hamsters, you realize just how big the Hydra really is! 
 

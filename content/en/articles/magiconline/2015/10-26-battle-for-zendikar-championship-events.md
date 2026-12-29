@@ -79,7 +79,7 @@ But if it's the sweet taste of victory you're after, the Championship Finals are
 
 Good luck in your battle for the *Battle for Zendikar* Championship title!
 
-![](http://media.wizards.com/2015/mtgo/MTGO_10-26-2015.jpg)
+![](https://i.ormos.uk/65/f0/65f0fa85a2ee9159b381bd018c5ea486ad7e05ae5b1e877feb67c1ca9a1eca2b.jpg)
 
  
 

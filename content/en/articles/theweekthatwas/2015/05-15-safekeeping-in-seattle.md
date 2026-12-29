@@ -78,7 +78,7 @@ One of the players who will be participating is someone who has been playing the
 
 I will always remember Olle Råde as a small child when he piloted his Spider-themed *Ice Age-Alliances* Block Constructed deck to the title at Pro Tour Columbus. Råde is quick to point out that he was older than he looked at the time. He was all of 17 years old but recalls feeling older and wiser than his years at the time.
 
-![](http://media.wizards.com/2015/images/daily/player_photo_OlleRade.jpg)
+![](https://i.ormos.uk/d1/36/d1360fd97669a965209bb6c5cc6b1a47865b8112deea0c9de28fdf4c4145ead2.jpg)
 
 *Hall of Fame Pro Olle Råde*
 
@@ -104,7 +104,7 @@ Olle Råde knows he has a tough road ahead of him with fifteen of *Magic Online*
 
 Olle Råde is not the only Pro Tour Champion playing in the *Magic Online* Championship this weekend. There are two others and both of their wins came during the current season of the Pro Tour, which is very significant for a handful of Platinum Pros watching from home this weekend. Pro Tour Fate Reforged Champion Antonio Del Moral León and Pro Tour Dragons of Tarkir Champion Martin Dang are competing this weekend at the *Magic Online* Champs. By virtue of their PT wins both are already qualified for the World Championship which means that if either of them win this weekend they would create an extra At-Large berth for the World Championship.
 
-![](http://media.wizards.com/2015/images/daily/player_photo_AntonioDelMoralLeon.jpg) ![](http://media.wizards.com/2015/images/daily/player_photo_MartinDang.jpg)
+![](https://i.ormos.uk/f7/04/f704d2a3b9a9d7cf14cd988148c34d4678443ee8fbc2ac11e269fe70bb3b21a8.jpg) ![](https://i.ormos.uk/17/53/175344515a46dfb87abc32c1785edb06ad8226e7212df60f8a43bcc8b316be71.jpg)
 
 *Antonio Del Moral León | Martin Dang*
 

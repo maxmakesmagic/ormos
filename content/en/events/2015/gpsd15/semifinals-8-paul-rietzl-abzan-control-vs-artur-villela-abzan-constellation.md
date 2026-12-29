@@ -62,7 +62,7 @@ This match-up would be all about attrition. And after two long days of *Magic*, 
 
 Whoever had more tenacity in the final push would be the victor.
 
-![](http://media.wizards.com/2015/events/gpsd15/SF2---Paul-Rietzl.jpg)  
+![](https://i.ormos.uk/0d/74/0d7474fff9c9a7c052194187019b31c0e7386cd6b52150bfc9788c7e18b3626b.jpg)\
 *Paul Rietzl*
 
 **The Games**
@@ -83,7 +83,7 @@ As the two sideboarded, looking at each others’ lists, Rietzl exclaimed, “[I
 
 In the second game, Villela led with a first-turn [Thoughtseize](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), following with a [Brain Maggot](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot). This set Rietzl back severely, as his hand was only [Elspeth, Sun's Champion](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion), [Languish](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), and a bunch of lands.
 
-![](http://media.wizards.com/2015/events/gpsd15/SF2---Villela.jpg)  
+![](https://i.ormos.uk/81/b1/81b1650de079ba0c480fa1616fefa018712bffb6ac048e9adf2fdd12cf14f9ed.jpg)\
 *Artur Villela*
 
 “I gotta cast the spells in my deck,” Rietzl said.
@@ -102,7 +102,7 @@ Nope. Nope. Nope. All those cards Villela had been drawing paid off in spades. T
 
 It only took a few swings to go to the third game.
 
-![](http://media.wizards.com/2015/events/gpsd15/SF2---Rietzl-2.jpg)
+![](https://i.ormos.uk/cd/6a/cd6a3cdcb6c4ee0cc465b8deae35a3fa871a4fbc9162453d88cc112034a6604e.jpg)
 
 In the rubber match, it was Rietzl who led with a [Thoughtseize](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)—revealing two [Courser of Kruphix](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) [Starfield of Nyx](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starfield+of+Nyx), [Hero's Downfall](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) and some land.
 

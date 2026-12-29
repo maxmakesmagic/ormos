@@ -74,7 +74,7 @@ Just a few weeks back, stores all around the world ran Prerelease events to the 
 
 Check out all the creative stuff they had to offer:
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150804_Vortex1.jpg)
+![](https://i.ormos.uk/0c/18/0c183702fb05370e692c8840954861628592b1ef6bb337a3fdc366292c800580.jpg)
 
 # #MYSPARK
 
@@ -88,7 +88,7 @@ A lucky few participants won seats to Vortex's sold-out Prerelease events.
 
 During Prerelease weekend, Vortex created a festival atmosphere with a variety of games and side activities.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150804_wheel.jpg)
+![](https://i.ormos.uk/32/3e/323e468162c8cc8329e1fc46009c8fd2a68aef4b00e7d6d6a4c3519f91616621.jpg)
 
 One of the most creative games was dubbed "PictioMagic."
 
@@ -98,13 +98,13 @@ The Top 8 from all Prerelease events throughout the weekend got to compete in pa
 
 *"This has probably been our most popular side activity to date!"*
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150804_psychatog.jpg)
+![](https://i.ormos.uk/ee/ea/eeeab7bfdfe48a3c911ff6720546e4cfd85a34f440a2562e26d7151083d7a652.jpg)
 
 # "Spark Packs" for New Players
 
 For new players, Vortex offered a special "Spark Pack." The packs contained boosters from older *Magic* sets, sleeves, and deck boxes.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150804_sparkpacks.jpg)
+![](https://i.ormos.uk/a1/89/a189b6265b0d54b1fbe5ee0815a031ba33bf0d79edaa04d3d18a9fae3d2c8384.jpg)
 
 Everyone who brought in a new player also received a "Mentor Treat" as a thank you.
 

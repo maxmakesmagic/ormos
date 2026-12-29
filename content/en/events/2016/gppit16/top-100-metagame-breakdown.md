@@ -56,7 +56,7 @@ render_recovery: []
 
 Green-White Tokens dominated the top tables Saturday at Grand Prix Pittsburgh, and the deck that third-ranked Steve Rubin won Pro Tour Shadows Over Innistrad with has become the premier choice in the format. The combination of resilient token producers and flexible cards like [Dromoka's Command](https://web.archive.org/web/20160626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) mean that a walk through the top tables Sunday morning revealed no shortage of green-white players. In all, the deck made up 31 percent of the top 100 decks entering Round 10, with two of those players opting for Raphael Levy's Grand Prix Manchester-winning build with [Chandra, Flamecaller](https://web.archive.org/web/20160626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller).
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt_16_meta_rubin.jpg)
+![](https://i.ormos.uk/b7/35/b735c84f7998af121e95a6ae4511656ab4e4ca7170b97a02a631bd80ff222dfb.jpg)
 
 *Steve Rubin broke Green-White tokens to win Pro Tour Shadows Over Innistrad, and the deck has since become the undisputed top deck in Standard.*
 
@@ -70,7 +70,7 @@ Those seven decks account for 86 percent of the field, while a dozen other decks
 
 The full breakdown:
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt_16_meta_chart.jpg)
+![](https://i.ormos.uk/f0/24/f0249a337e4a335553d9fbf64fb7857f025dfd2a7d7121664cb2f6a784993724.jpg)
 
 | Archetype | # |
 | --- | --- |

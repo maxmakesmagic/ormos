@@ -54,7 +54,7 @@ render_recovery: []
 ---
 For many players this weekend, Orlando is a short drive away. Or at least a short flight. Not so for our two players battling it out here in round four. Belgium's Marijn Lybaert is combining the Grand Prix with vacation time with his wife Kelly. Lybaert divides his *Magic* time between playing in as many Grand Prix as possible, and being part of the European Event Coverage video team, where he uses his expertise to share his love of the game, a love that has taken him to four Pro Tour Top 8s. For the Czech Republic's Stanislav Cifka, Orlando is a natural precursor to the Pro Tour in Honolulu next week. Already a Pro Tour Champion from Pro Tour *Return to Ravnica* in 2012 in Seattle, Cifka has established a reputation as one of the most formidable Pros on the circuit, and a player with a fearsome work ethic when it comes to deckbuilding.
 
-![](http://media.wizards.com/2014/events/gporl14/Marijn%20Lybaert.JPG)
+![](https://i.ormos.uk/8b/34/8b340b0e3bdafbf5000265b075e5b24b6918e43996e072185784759c7471352f.jpg)
 
   
 
@@ -78,7 +78,7 @@ The key moment came when Cifka attempted to use [Force Away](https://web.archive
 
 With an early [Wooded Foothills](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills), Cifka revealed what we had long suspected – that game one had seen him one color short. Now with red, green, and blue online, perhaps he could put up more of a fight. This game two was categorized by big monsters. Having used [Smite the Monstrous](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous) to kill off an early [Alpine Grizzly](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly), Lybaert might have been disappointed to see a better target in [Tusked Colossodon](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tusked+Colossodon). He wasn't concerned, though, as he appeared to have drawn all his removal – [Savage Punch](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) and [Bring Low](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low) kept Cifka's board empty, while, as Lybaert himself said, 'It's turtle time' – the new official code for [Meandering Towershell](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meandering+Towershell).
 
-![](http://media.wizards.com/2014/events/gporl14/Turtle%20Time.JPG)
+![](https://i.ormos.uk/19/4d/194d1a99072a2ff52cb6850c49c8df0d969fd9ecdaf3a81c7cc31c016bd4c986.jpg)
 
   
 

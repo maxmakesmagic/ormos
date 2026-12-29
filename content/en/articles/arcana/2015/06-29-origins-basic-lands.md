@@ -69,7 +69,7 @@ Every set's basic lands feature images that show off the setting, contain a few 
 
 Take, for example, Forest #272 from *Origins*. You can see its art here:
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_tqwe740pxq.jpg)
+![](https://i.ormos.uk/0b/5e/0b5e4ec6d496253baa33a727197ec6ce15bdbb4593333add8777f08618a3a059.jpg)
 
 Forest | Art by [Vincent Proce](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Vincent%20Proce%22%5d)
 
@@ -81,7 +81,7 @@ Appropriately, Nissa's from Zendikar.
 
 But we've also got some new worlds depicted on basic lands. For example, this basic Island by Jung Park is from Vryn, Jace's home world.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_6hponuxagy.jpg)
+![](https://i.ormos.uk/61/9d/619d5883beb1e8dcbfd0dd8f2ceb2b2092307f6ce8af38620ef48729e6ddc7ed.jpg)
 
 Island | Art by [Jung Park](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5b%22Jung%20Park%22%5d)
 

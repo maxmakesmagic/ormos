@@ -73,7 +73,7 @@ On the other side of the battle is a dragon you're all quite familiar with, but 
 
 And now we can show you the full packaging with the cards revealed as well!
 
-![](http://media.wizards.com/2015/images/daily/EN_nsg9dqfyy5_29.png)
+![](https://i.ormos.uk/35/6c/356cc4d1b49f7c108bc9e6e2476d88a127c7370bfa4962043d61710b7be1f8ca.png)
 
 We're going to string this out juuuuust a bit longer and show you the full decklists for the Clash Pack next week, after more *Origins* cards have been previewed. But to whet your appetite for what's coming, check out one of the alternate art cards you'll be able to pick up inside the Clash Pack.
 

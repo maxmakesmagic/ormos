@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Two players will be shopping for suits and getting measured for rings prior to their induction into the Pro Tour Hall of Fame at Pro Tour *Kaladesh* this October. Both players made it into the Hall during their first year of eligibility, having both debuted on the Pro Tour during the 2007 season. Congratulations to both Yuuya Watanabe of Japan and Owen Turtenwald of the United States, as they will be entering the Hall while still at the height of their powers. As this is being typed, both players were being seated in the first draft pod to start Day Two of Pro Tour *Eldritch Moon*.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160804-152.jpg)  
+![](https://i.ormos.uk/0b/96/0b96c18894c87464831002c6fbbee88c49c57c49591d6be0732634e6516a5783.jpg)\
 *2005–16 Hall of Fame-elect Yuuya Watanabe*
 
 Yuuya Watanabe was the leading vote-getter, appearing on more than 90% of the ballots cast for this year's class. He debuted in 2007 at Pro Tour Yokohama, which featured *Time Spiral* Block Constructed. He played a Mystical Teachings–based control deck to a 4-4 finish on Day One, which was not enough to advance to Day Two at the time. He knew as soon as he experienced that level of play that he wanted nothing more than to get back to the Pro Tour.
@@ -63,7 +63,7 @@ Boosted by a Grand Prix win that same season, Watanabe would go on to win the Ro
 
 Yuuya wished to thank all the players who helped him along the way, and had especially warm wishes for the Japanese *Magic* fans who have cheered him on throughout his career. Yuuya explained that with his election into the Hall of Fame, he has accomplished almost all of his career goals that he laid out for himself upon winning the Rookie of the year title. He has won Player of the Year, become a World Champion, and is now destined to be enshrined among the game's all-time greats. Despite all those accomplishments, Yuuya will not have crossed everything off his to-do list until he wins a Pro Tour.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160804-065.jpg)  
+![](https://i.ormos.uk/5c/82/5c82a6164cc3971f58430dba6ce31dd0f7749c730026c29ba03f045f299476f0.jpg)\
 *2015–16 Hall of Fame-elect Owen Turtenwald*
 
 Owen Turtenwald finished second at Grand Prix Columbus in 2007 and found himself qualified for a Pro Tour across the Atlantic in Valencia, Spain.

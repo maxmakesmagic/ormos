@@ -212,49 +212,49 @@ Between signing cards at events I attend and ones mailed to me at work (always a
 
 **8)** [**Various Jaces**](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5bJace%5d&type=+%5b%22Planeswalker%22%5d)
 
-![](http://media.wizards.com/2014/images/daily/signedcard8_mm20141124.jpg)
+![](https://i.ormos.uk/46/18/461824f491fab662bdf481eda02def0310c10c2a9248e644f9d8c855d09bbb49.jpg)
 
 Players enjoy having me sign their Planeswalkers, with Jace being the most frequent request.
 
 **7) Mindslaver**
 
-![](http://media.wizards.com/2014/images/daily/signedcard7_mm20141124.jpg)
+![](https://i.ormos.uk/7c/e3/7ce3755ffb82642dcd7d6e0009da0e73de577aa49993cc627092f809afb57465.jpg)
 
 Whenever I'm asked my favorite card design, I tend to pick one of two. This is one of them, so players often ask me to sign it.
 
 **6) Doubling Season**
 
-![](http://media.wizards.com/2014/images/daily/signedcard6_mm20141124.jpg)
+![](https://i.ormos.uk/81/bf/81bf17d050a75381e0c83bf5d45e11002ef8e1963bd4d5f2afd55bc65b653ada.jpg)
 
 This is the other. I usually sign Doubling Season twice.
 
 **5)** [**Other "Maros"**](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5bmaro%5d&text=+%5b%22equal%22%5d&type=%5b%22creature%22%5d) **(Multani, Molimo, Adamaro, Soramaro, etc.)**
 
-![](http://media.wizards.com/2014/images/daily/signedcard5_mm20141124.jpg)
+![](https://i.ormos.uk/f4/e6/f4e6ef1754787259ae9de74d365050d96b9a01d77cb125c619c6f673b1773c3d.jpg)
 
 Between a few legendary 'maros and the cycle in *Saviors of Kamigawa*, I am often asked to sign various [Maro](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro)s.
 
 **4)** [**Basic lands**](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&type=%5b%22Basic%22%5d&name=+!%5b%22Snow%22%5d)
 
-![](http://media.wizards.com/2014/images/daily/signedcard4_mm20141124.jpg)
+![](https://i.ormos.uk/5a/a2/5aa252b417248aac15b21c1ee864165c03cda7cdc30f10edbf7621e6d5865f23.jpg)
 
 This seems to be the go-to when players just don't know what to have me sign. I guess basic lands are good because the cards can go in many decks.
 
 **3) Hornet Sting**
 
-![](http://media.wizards.com/2014/images/daily/signedcard3_mm20141124.jpg)
+![](https://i.ormos.uk/ba/b9/bab933bee1ce76f5b012ed8ec58197d8fe0f02fdb29746698dc7204356032fc9.jpg)
 
 [Hornet Sting](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Sting) has become my personal poster boy for "out of color pie" cards. Many players seem to think it's a hoot to have me sign my least-favorite card. Often when I sign one, I write a derogatory comment about it.
 
 **2) Look At Me, I'm the DCI**
 
-![](http://media.wizards.com/2014/images/daily/signedcard2_mm20141124.jpg)
+![](https://i.ormos.uk/a6/fe/a6fe400dfcfbdaf30ec078198d7d7fac85749b03cb3dcde735ac2bc8cd488827.jpg)
 
 This card comes in at number two because I'm the artist (if we use that word real liberally). Whenever I sign one of these, I always put eyes on the blindfolded guy.
 
 **1) Maro**
 
-![](http://media.wizards.com/2014/images/daily/signedcard1_mm20141124.jpg)
+![](https://i.ormos.uk/1f/fd/1ffd57b93a2dd48e53be63d96809f2e09bdff7222acca5b2109ab1a17df0ecca.jpg)
 
 This card is named after me (it's the first two letters of my first name and first two letters of my last name, if you were unaware). Whenever I sign a [Maro](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro), I always draw a picture on the face. I have all sorts of different items I like drawing on the [Maro](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) face so there are many variations.
 
@@ -420,7 +420,7 @@ A weekly column and podcasts. A daily blog and comic. Lots and lots of player in
 
 **8) *Khans of Tarkir***
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_en_ascendancies.jpg)
+![](https://i.ormos.uk/65/7e/657e9c0a7fbca37269f2d8b552a76e655bd00c8001d4591af394dfd4fe6d7705.jpg)
 
 In the beginning, the set had four factions, not five, and the set wasn't about wedges at all.
 

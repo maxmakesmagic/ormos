@@ -82,17 +82,17 @@ So tune in starting Friday, because you won't want to miss this one!
 
 Next up…
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Shanghai-Black%202.png)![](http://media.wizards.com/2014/images/daily/GP-City-Only-Florence-Black%202.png)
+![](https://i.ormos.uk/38/35/383557f3d98f68e3bfaa4a271181c0969e8795284445130a78d5292b3dc399f4.png)![](https://i.ormos.uk/41/3d/413d699f396ab31b7e94edff3cbe62a25d264a6585e9ac4298845d61216fa04d.png)
 
 Also going on during this weekend is [Grand Prix Shanghai](https://web.archive.org/web/20150513000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-shanghai-2015), which continues our week-to-week look into Standard, along with [Grand Prix Florence](https://web.archive.org/web/20150513000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-florence-2015), this season's Team Limited GP. Team Limited is always a treat to watch, as powerhouse trios team up to tackle the skill-intensive Team Sealed format for a shot at the Top 4 Team Booster Drafts.
 
 Team Limited Grand Prix are also a good excuse for busting out the exclusive playmats, and each team of three players get one each of the following:
 
-![](http://media.wizards.com/2015/images/daily/EN_GrandPrixFAQ_Florence_Mat_V1.png)
+![](https://i.ormos.uk/6c/3e/6c3e4859bda823b498743846c223b5e39ce833ff9a13dcb9993ad820fbd13a0e.png)
 
-![](http://media.wizards.com/2015/images/daily/EN_GrandPrixFAQ_Florence_Mat_V2.png)
+![](https://i.ormos.uk/9f/3b/9f3b68686d5792c00ebc098806fb4d317db66e205211a3850faa4c45f23d434b.png)
 
-![](http://media.wizards.com/2015/images/daily/EN_GrandPrixFAQ_Florence_Mat_V3.png)
+![](https://i.ormos.uk/98/47/98477c4151c0b6b84f5848e13e46e4b4b94c45c16d9e112a5f848757cdab1942.png)
 
 It's up to the team to divvy those up, but not the hardest decision that the team will undergo as they bust into their Team Sealed pools on Saturday.
 
@@ -102,7 +102,7 @@ While Shanghai will have text coverage from reporters Chapman Sim and Ben Swartz
 
 And then, after a week off, you get…
 
-![](http://media.wizards.com/2015/images/daily/LI20150506_MM2.png)
+![](https://i.ormos.uk/d2/8c/d28c88cf4bbe2ad315c59cdc99239533d159660155397a3de70e782e968bea98.png)
 
 You may have heard about this weekend, especially if you've been following my Wednesday column for the last few weeks, seeing as how I mention *Modern Masters* Weekend literally every week. Well there's a reason for that, and the reason is because *Modern Masters* Weekend is going to be one to remember.
 
@@ -126,7 +126,7 @@ Be part of something spectacular and help us make *Magic* history.
 
 Last weekend highlighted two different formats across two continents.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Paris-Black%202.png)
+![](https://i.ormos.uk/a2/48/a2487f0bc07a7ccf8557f8749f63350910593227d52d63822ad702354ef8d846.png)
 
 First up is Grand Prix Paris, which featured Standard once again. Antonio Del Moral León, Pro Tour *Fate Reforged* champion and competitor in this weekend's *Magic Online* Championship, earned his first Grand Prix Top 8, but he fell short of a victory in the semifinals.
 
@@ -160,7 +160,7 @@ Instead, the weekend went to Belgian Amand Dosimont and his stylish hat, who too
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-AtlanticCity-Black%202.png)
+![](https://i.ormos.uk/21/9f/219f558943020a5996ba1e363941ed835e85007399051f6944807835a2f98528.png)
 
 Meanwhile, across the Atlantic, Grand Prix Atlantic City was highlighting *Dragons of Tarkir* Limited for the first time at a GP, and the Top 8 showcased many of the game's best, including Hall of Famer Luis Scott-Vargas, young superstar Jacob Wilson, four-time Grand Prix champion Alexander Hayne, and globetrotting Gold-level pro Christian Calcano.
 

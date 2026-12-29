@@ -74,7 +74,7 @@ Regardless, this can only mean a couple of things. Either the game has had a rea
 
 To put things in perspective, Shenhar is around the same age as any white-bordered Black Lotus is, while Del Moral León is just about as old as any Volcanic Island you encounter.
 
-**![](http://media.wizards.com/2015/events/2015wc/delmoralleon_young.jpg)**  
+**![](https://i.ormos.uk/13/df/13dfcb27f6c60b8f4a772818d24b7d6f7b1f721b07ff64c2a49ab1bc48a1ec20.jpg)**\
 *Antonio Del Moral León is one of the field's younger players, younger than the game itself.*
 
 And yet, both players have already accomplished more than anyone in their age group, or most *Magic* players for the matter. Shenhar's a two-time World Champion gunning for a three-peat, while Del Moral León has won a Pro Tour with only six Pro Tour appearances to date.

@@ -80,7 +80,7 @@ The story of Rath block (*Tempest*, *Stronghold*, and *Exodus*) immerses us in a
 
 To me, Rath cycle will always be the original *Magic* story. The characters were a part of my childhood as much as the superheroes in my comics or the players on my favorite sports teams.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GerardsBattlecry.jpg)
+![](https://i.ormos.uk/5f/f3/5ff37b0622b12a2d7287e3f015477050e2bf6a41e5bcb9cc662057e32389b3a0.jpg)
 
 [Gerrard's Battle Cry](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Battle+Cry) | Art by [Val Mayerik](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Val%20Mayerik%22%5d)
 

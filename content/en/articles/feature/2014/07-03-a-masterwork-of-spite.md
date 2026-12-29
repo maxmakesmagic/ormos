@@ -78,7 +78,7 @@ render_recovery:
 ---
 Welcome to the second week of [*Magic 2015* previews](https://web.archive.org/web/20140703000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info) here on Perilous Research. [Last week](/en/articles/feature/2014/06-26-perilous), we discussed Perilous Vault, the heir to [Nevinyrral's Disk](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk) and [Oblivion Stone](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone). Today, we'll be discussing the newest top-end threat for decks that like taking big chunks out of opponents' life totals.
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/d9ci0hikrr_cardart1.jpg)
+![](https://i.ormos.uk/83/f0/83f0c533cdcdac728f9ec0a4636f261cfb02131490ea21c6b8e8195c4e7461b7.jpg)
 
 Scuttling Doom Engine | Art by Filip Burburan
 

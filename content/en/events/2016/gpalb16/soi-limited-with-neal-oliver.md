@@ -58,7 +58,7 @@ Card evaluation is important, but new formats offer up new challenges; Some card
 
 I found Neal Oliver, one of the best Limited minds in the world, (US National Team Member, multiple Grand Prix Top 8s \[including a win at the staggeringly massive Grand Prix Las Vegas\]) and tried to pick his brain in hopes of learning more about Shadows Over Innistrad Limited.
 
-![](http://media.wizards.com/2016/events/gpalb16/Neal-Oliver.jpg)
+![](https://i.ormos.uk/fe/9f/fe9f1edc5c2d97330c756a247e6a9937428d0e1088c7383a09e2c744709c5dbe.jpg)
 
 I started by asking about archetypes that have been working well.
 

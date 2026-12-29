@@ -67,7 +67,7 @@ This matchup is a taste of two flavors of Pod, one Kiki-Jiki, one Melira. The de
 
 Wijaya opened the match with a mulligan to six, keeping a hand that allowed him a first-turn [Birds of Paradise](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and a second-turn [Kitchen Finks](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks). Khare matched with a [Wall of Roots](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots). Wijaya attacked with his [Kitchen Finks](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), and Khare opted to block the 3/2 with his [Wall of Roots](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots), allowing Wijaya to finish it off with [Murderous Redcap](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap). His next attack was enhanced by a [Gavony Township](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township), and he knocked Khare down to 11.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/r12wijaya.jpg)
+![](https://i.ormos.uk/97/9f/979f27009d18fb01ab3257c4ee5c9283eaea50e5d42ad2273dd350086977e432.jpg)
 
 *Vidianto Wijaya*
 
@@ -81,7 +81,7 @@ Wijaya agreed.
 
 Both players mulliganned their opening draws in the second game of the match, but kept their next six. Wijaya started with another [Birds of Paradise](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) into [Kitchen Finks](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), but Khare was ready with the incredibly important [Scavenging Ooze](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) on his second turn. The Ooze would allow him to remove any persist creatures before they became persistent, preventing the many loops that enable Melira Pod to go off. The deck is still more than capable of simply winning through
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/r12khare.jpg)
+![](https://i.ormos.uk/f6/f7/f6f77a69d4ed668dbf789e953e291b7af0a58c5c330813f4d3f6903788596792.jpg)
 
 *Anand Khare*
 

@@ -96,7 +96,7 @@ If you want to watch *Magic* in the next few days, you have a *ton* of options. 
 
 # GP Stockholm
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Stockholm-Black.jpg)
+![](https://i.ormos.uk/55/c5/55c564baec227320646ce5a64249c88bbf996b9e16b48bb64fd31fab8c7adabd.jpg)
 
 Grand Prix Stockholm continues our trek into the new Standard format. [Pro Tour *Khans of Tarkir*](/en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events) was all about Jeskai and Abzan, and last weekend in [Los Angeles](/en/articles/event-coverage/undated/grand-prix-los-angeles-2014-coverage-events) it was Red-Green Monsters against Mono-Red Aggro in the final match, along with a variety of archetypes and big players who narrowly missed the Top 8. Where will the format go this weekend in Stockholm, Sweden?
 
@@ -104,7 +104,7 @@ Join Rich Hagon, Tim Willoughby, Marijn Lybaert, Simon Görtzen, and Steven Leem
 
 # Eternal Weekend
 
-![](http://media.wizards.com/2014/images/daily/EternalWeekend_blk.jpg)
+![](https://i.ormos.uk/52/54/5254321e0bc36edac999ec4a4677f1107acb718d282741d6bfc19b1b8fe3d86e.jpg)
 
 If you're looking to check out some Legacy and Vintage action then Eternal Weekend, hosted by Top Deck Games, is what you're looking for! Join hosts Brian David-Marshall, Randy Buehler, Bob Maher, and Chris Pikula as they bring you live video coverage of both major events going on during Eternal Weekend.
 
@@ -114,7 +114,7 @@ Coverage of the Vintage Championship begins on the same channel Sunday at 8 a.m.
 
 # Vintage Super League
 
-![](http://media.wizards.com/2014/images/daily/week9preview_vg20141023.jpg)
+![](https://i.ormos.uk/00/b5/00b5b5cb84ab5ab19efc6c029da987a46155e4fbab0dc3660409019ed23e6222.jpg)
 
 We've reached the sprint to the finish—and the Top 4 cut—in the [Vintage Super League](http://vintagesuperleague.com/), and right now everyone still has a shot at making it in! While Luis Scott-Vargas and Steven Menendian have their spots locked, the results could still allow anyone else to make it through the cut.
 
@@ -124,7 +124,7 @@ Tune in with host Randy Buehler as well as the other league competitors on the [
 
 # TCGPlayer Championship
 
-![](http://media.wizards.com/2014/images/daily/champ_logo.jpg)
+![](https://i.ormos.uk/f9/ba/f9bad57febe62a486809266db163b2cbfd78984ed5c36469fc32259e71728b1b.jpg)
 
 The TCGPlayer Maxpoint Series Championship also takes place this weekend, featuring three days of Standard Constructed. The players will battle for their share of a $50,000 prize purse. What sorts of decks and strategies will the qualified players bring to Indianapolis for their shot at the 1st-place prize?
 
@@ -132,7 +132,7 @@ You can find out starting today! Join hosts Frank Lepore and Marshall Sutcliffe 
 
 # SCG Open Series
 
-![](http://media.wizards.com/2014/images/daily/vg20140926_openseries.jpg)
+![](https://i.ormos.uk/2f/dd/2fdd6a5d16be1d67b66cb6c8b3e59b5dd5a63967f300c45ef173b0d028617b14.jpg)
 
 The StarCityGames.com Open Series continues into its current season, with a stop this weekend in Minneapolis, MN. Saturday features the Standard Open, while on Sunday you'll get plenty of old-school action with the Legacy Open!
 

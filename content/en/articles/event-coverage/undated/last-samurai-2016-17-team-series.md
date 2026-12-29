@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/last_samurai.jpg)
+![](https://i.ormos.uk/aa/7d/aa7d99e4fe067e974e2d098872f1073591a81a50593237d00f48416cefc79358.jpg)
 
 This powerhouse Japanese team sports four Pro Tour Hall of Famers, a Pro Tour Champion, and a Pro Tour finalist, and is one of the teams to watch out for this season.
 

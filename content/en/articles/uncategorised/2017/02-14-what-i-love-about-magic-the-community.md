@@ -98,7 +98,7 @@ I truly believe the *Magic* community is the best gaming has to offer, and I thi
 
 *It's a trick question. There is no difference*. *Every story you ever write is about people. The subject matter is irrelevant—the story is the people involved.*
 
-![Airdrop Aeronauts](http://media.wizards.com/2017/images/daily/cardart_AER_Airdrop-Aeronauts.jpg)
+![Airdrop Aeronauts](https://i.ormos.uk/99/65/9965674dc4112f70884450c870f95f97315f1916687368312de820cf74ecf7cc.jpg)
 
 [Airdrop Aeronauts](https://web.archive.org/web/20170214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Airdrop+Aeronauts) | Art by [Greg Opalinski](https://web.archive.org/web/20170214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Opalinski%22%5d)
 

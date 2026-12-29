@@ -66,22 +66,22 @@ Let's start with Ms. Meren and work our way through the other four.
 
 **Plunder the Graves**
 
-![](http://media.wizards.com/2015/images/daily/gXIDc4SJMY_EN.png)
+![](https://i.ormos.uk/29/5d/295de78fc354d4930f1052703db0be8ff166d910ba7e82e5aa52641c0fcb8955.png)
 
 **Call the Spirits**
 
-![](http://media.wizards.com/2015/images/daily/PZt1kwkhWE_EN.png)
+![](https://i.ormos.uk/02/3a/023affdee1419fd9b3540b88b66aefd6fe49d9e773093440dd549d2a65ef08fc.png)
 
 **Wade into Battle**
 
-![](http://media.wizards.com/2015/images/daily/SgeLh6dJLy_EN.png)
+![](https://i.ormos.uk/2b/de/2bde9dd60328439f729d9c596687dbaf81b83c4514b2d853dc1cfdcda31a7e3c.png)
 
 **Seize Control**
 
-![](http://media.wizards.com/2015/images/daily/ocsRuEOemF_EN.png)
+![](https://i.ormos.uk/52/bf/52bf325655228e17ee0720a8fcd66ab0bf0b31422821ab2f13dcb61a0ac2dcac.png)
 
 **Swell the Host**
 
-![](http://media.wizards.com/2015/images/daily/0qBxhtRF47_EN.png)
+![](https://i.ormos.uk/50/22/5022ad509b0d7b5fe7209dba798096d3a4b301cc3a7b746debd01e45c0014638.png)
 
 You can get all five of these decks in stores all over starting next week, as *Commander (2015 Edition)* releases November 13!

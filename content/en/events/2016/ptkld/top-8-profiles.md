@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Pro Tour *Kaladesh's* Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2016/events/ptkld/t8hull.jpg)Name:** Ben Hull
+**![](https://i.ormos.uk/13/04/1304a5487ec15baa0d8bb60f506b7d9b0b4fa8895af22ad406ac2da8bfabe03e.jpg)Name:** Ben Hull
 
 **Age:** 33
 
@@ -296,7 +296,7 @@ I'm really not sure now. I've lost one semifinal and three quarterfinals before.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/ptkld/t8_nass.jpg)Name:** Matthew Nass
+**![](https://i.ormos.uk/d3/8e/d38ee4347966660846841758f1a3311e3d822a06884a5a6902757bbc618770df.jpg)Name:** Matthew Nass
 
 **Age:** 24
 

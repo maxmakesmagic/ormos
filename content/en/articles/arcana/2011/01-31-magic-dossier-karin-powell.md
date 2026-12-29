@@ -125,7 +125,7 @@ render_recovery:
   - Squee
   occurrences: 1
 ---
-![](http://media.wizards.com/images/magic/daily/arcana/636_dossier.jpg)
+![](https://i.ormos.uk/a5/4c/a54cd57cf5e584b287a4bebc584284d14918ab5f1ba1810093e62926321d59d6.jpg)
 
 **Name:** Karin Powell
 
@@ -153,7 +153,7 @@ render_recovery:
 
 **Least favorite part of your job:** Shiny foily goodness costs money and darkly humored people require a lot of attention.
 
-![](http://media.wizards.com/images/magic/daily/arcana/636_relics.jpg)
+![](https://i.ormos.uk/c7/6a/c76ac65c97faf6499ce0e02cd27223965f8da1b647d9c92d8f63aa9a937096e2.jpg)
 
 **Thing you've worked on that you're most proud of:** All of them really but if I had to narrow it down ... *Shards of Alara* Block, *From the Vault* series, *Duel Decks*, and M11
 
@@ -165,4 +165,4 @@ render_recovery:
 
 **Something the readers don't know about you:** I am Swiss citizen, from the birthplace of graphic design, the best pocket knife ever, and the Helvetica typeface ... AND I'm a US Citizen as well, from the birthplace of ... well, you fill in the blank there ....
 
-![](http://media.wizards.com/images/magic/daily/arcana/636_alam11.jpg)
+![](https://i.ormos.uk/1e/c3/1ec3609c22ebe94cd894c14646644ed3019e5771e2cf93bd4fb2dfa49a9bd3a9.jpg)

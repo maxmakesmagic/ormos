@@ -67,7 +67,7 @@ It was the perfect Bomat Courter into [Scrapheap Scrounger](https://web.archive.
 
 That's exactly what followed, and all Dominguez could do was shrug as the Angel crashed in for 6 damage to pull Shenhar back from the brink. With no [Abrade](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) in sight and a second Angel joining the fray, Dominguez scooped up his cards on the spot, a testament to the pure power of Shenhar's "combo" deck.
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-semi1.jpg)  
+![](https://i.ormos.uk/a7/03/a703a972b5eedd1c29a975121f2c444fbadf4ccdafc04c541fb39bfb0b73d398.jpg)\
 *Shahar Shenhar (right) and Javier Dominguez look over their notes as they prepare for the next game.*
 
 Game 2 started much differently for Dominguez, who traded the raw aggression of the first game for a second-turn [Heart of Kiran](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) instead, which applied pressure as Shenhar dug into his deck with a pair of [Strategic Planning](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strategic+Planning)s—though neither dumped [God-Pharaoh's Gift](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) into the graveyard. As [Goblin Chainwhirler](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) joined the team and Dominguez knocked Shenhar down to 8 life, all the Israeli could manage was a [Sunscourge Champion](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscourge+Champion) from his hand that provided a small buffer.
@@ -90,7 +90,7 @@ The most timely [Duress](https://web.archive.org/web/20180923000000/https://gath
 
 [Baffling End](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baffling+End) removed one creature and gave Shenhar a chance—but [Goblin Chainwhirler](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) came for Dominguez and did what it did best. It pinged Shenhar down to 7, then crewed the [Heart of Kiran](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), which swung in with [Scrapheap Scrounger](https://web.archive.org/web/20180923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) to end the game and give Dominguez his shot at the World Championship title.
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-semi2.jpg)  
+![](https://i.ormos.uk/90/83/908347e04113908ac63d28eec9bab92a472bd16d985fcd4656a375883bf46a0b.jpg)\
 *Javier Dominguez (left) shakes hands with Shahar Shenhar after securing his place in the finals.*
 
 **Javier Dominguez defeated Shahar Shenhar 3-2 to advance to the finals of the 2018 World Championship!**

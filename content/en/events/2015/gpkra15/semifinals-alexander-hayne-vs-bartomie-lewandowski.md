@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Bartłomie Lewandowski, the 26 year old from Warsaw, Poland, and his Jeskai Token deck had just beat Blue/Black Control in the quarterfinals and were now up against a similar deck again: Esper Dragons piloted by Alexander Hayne. The Canadian was the same age but, whereas this was Lewandowski's first Top 8, Hayne could look back on six previous Grand Prix Top 8s including three wins. Obviously, he wanted to make this, his seventh, another victory.
 
-**![](http://media.wizards.com/2015/events/gpkra15/gpkra15_sf1_lewandowski.jpg)**  
+**![](https://i.ormos.uk/d8/cd/d8cda90d5523035dedcdfa26989f3319ce6c3bf80d4a83267888ead354d834b1.jpg)**\
 *Bartłomie Lewandowski*
 
 **The Games**
@@ -67,7 +67,7 @@ Naturally, the 1/1 tokens on Lewandowski's side abandoned the ship quickly and H
 
 **Alexander Hayne 1-0 Bartłomie Lewandowski**
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_sf1_hayne.jpg)  
+![](https://i.ormos.uk/f0/7e/f07ed8daa2367c875c73c464ba92ba6869b010592f5484da7d16abfd0f719cac.jpg)\
 *Alexander Hayne*
 
 Lewandowski boarded a couple of counterspells, [Negate](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) and [Disdainful Stroke](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke), but this only meant he would now be trying to beat Hayne's deck at its own game. This time, Lewandowski got even less of an offense going. By about turn seven, Hayne was sitting very comfortably at 22 life with five cards in hand.

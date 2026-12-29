@@ -555,7 +555,7 @@ I mean, who is going to block a [Mirran Crusader](https://web.archive.org/web/20
 
 For that matter, who is going to block [Phyrexian Obliterator](https://web.archive.org/web/20110526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Obliterator)? Ever?
 
-![](http://media.wizards.com/images/magic/daily/td/td144_force.jpg)
+![](https://i.ormos.uk/99/b6/99b69a331cedc6ab816660215aea5030704d83c2179337d04d2fc6a71140a1a9.jpg)
 
 [Force of Will](https://web.archive.org/web/20110526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) | Illustration by [Terese Nielsen](https://web.archive.org/web/20110526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Terese+Nielsen%22%5D)
 
@@ -935,7 +935,7 @@ Check out Nick's most recent list. Three [Force of Will](https://web.archive.org
 
 In one sense, Affinity in Legacy 2011 is weaker than the deck as it appeared in *Mirrodin* Block (no [Skullclamp](https://web.archive.org/web/20110526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp))... but the addition of [Galvanic Blast](https://web.archive.org/web/20110526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) is nothing less than perfect for the onetime boogeyman.
 
-![](http://media.wizards.com/images/magic/daily/td/td144_blast.jpg)
+![](https://i.ormos.uk/9b/bd/9bbd9c7b9aa3b0b824f3e82fb90a8f6db09097d368500652f6fb2785712babfe.jpg)
 
 [Galvanic Blast](https://web.archive.org/web/20110526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) | Illustration by [Marc Simonetti](https://web.archive.org/web/20110526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Marc+Simonetti%22%5D)
 

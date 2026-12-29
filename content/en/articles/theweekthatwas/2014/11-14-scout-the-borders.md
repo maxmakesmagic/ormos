@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The World *Magic* Cup has quickly become one of the events I look forward to each Pro Tour season. There is an intensity to the event that is unmatched by any other tournament—even by the 200 proof field of the World Championships distilled over the course of the season—that stems from national pride. The Pro Points are nice, the money is sweet, but you need only look at the painted faces, the camaraderie, and coordinated wardrobes to realize this is not your average high-level *Magic* event. There is, ultimately, something at stake that no Expected Value calculations can measure. One unnamed team captain did say he was in it for the Pro Points but trust me, he is very much the outlier.
 
-![](http://media.wizards.com/2014/images/daily/inline_wmc_twtw20141114.jpg)
+![](https://i.ormos.uk/ae/9e/ae9e4fe70b24b865b407836178928cd9ac83d3d4cd528efd17fe075fa63d3cc1.jpg)
 
 *National Pride on Display!*
 
@@ -70,7 +70,7 @@ Each of the more than 70 teams at the tournament will he captained by the Nation
 
 One of the strongest teams on paper is Canada with a pair of Pro Tour Champions in National Champion Shaun McLaren and WMCQ winner Alexander Hayne, Grand Prix Montreal semifinalist Daniel Fournier, and Open Series Top 8 competitor David Goldfarb. Canada has been a country on the rise in *Magic* for several years now with Hayne and McLaren leading the surge, but in a team event there is more to calculate than just the sum of the player's resumes. The biggest X-factor for me is how the notoriously solitary McLaren will function in the structure of a team event.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortrait_McLaren.jpg)
+![](https://i.ormos.uk/98/30/9830159cc13b8f729cb563a4d051e0c5f82788ea9a6be9fd29bf77f5cbefa6ae.jpg)
 
 *Pro Tour* Born of the Gods *Champion Shaun McLaren*
 
@@ -86,7 +86,7 @@ McLaren was excited about his teammates and was looking forward to doing well an
 
 One of the features of the World *Magic* Cup is the opportunity for players who do not have standing reservations at the Pro Tour Feature Match tables to get an opportunity to put their country on the *Magic*al map. Australia has come close to the prize in World Team Competition, but returning National Champion Justin Cheung is hoping he can lead his team to uncharted territory. Back in 2007 Cheung was a member of the Australian team that went as far as the finals of Team Worlds before losing to the US team. Joining him on his quest to go one spot better will be WMCQ winners Justin Robb, James Young, and James Fazzolari.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortrait_Cheung.jpg)
+![](https://i.ormos.uk/b2/34/b23491045a8ad56260bd5bd1498c29f48252b5197473fb2222799775f5192145.jpg)
 
 *Returning Australian National Champion Justin Cheung*
 
@@ -102,7 +102,7 @@ Cheung would obviously love to one-up his best finish, but his motivation was fi
 
 Facing a Team Unified Standard event is there someone you would want deciphering that format more than Pro Tour Hall of Famer Frank Karsten? The Dutch National Champion for this year's World *Magic* Cup team is eager for the task.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortrait_Karsten.jpg)
+![](https://i.ormos.uk/c4/59/c45901366cd4fc3ceac730830f29189cb14ab1830935824176139ebdefc44d18.jpg)
 
 *Pro Tour Hall of Famer Frank Karsten*
 
@@ -124,7 +124,7 @@ Do you remember reading about the English-Venezuelan alliance in history class? 
 
 Enter one Fabrizio Anteri, who is a Venezuelan living in England and thriving on the Grand Prix circuit in Europe. Anteri actually knows more members from the team on his home country—which includes two of his close friends—than the one he will be playing with: David Inglis, Francesco Giorgio, and Riccardo Reale.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits_anteri.jpg)
+![](https://i.ormos.uk/55/87/55874138f07d30ddefd4f20aa6c13ab17cc1e188bc3a97ebd18b2e2bb5be5c10.jpg)
 
 *GP Manchester Winner Fabrizio Anteri*
 
@@ -136,7 +136,7 @@ Anteri hopes he can give Rich Hagon the one item on his Christmas list this year
 
 While Rich is rooting for Anteri and company, I will be throwing my national rooting interests behind frequent TWTW interview subject Owen Turtenwald and WMCQ winners Isaac Sears, Andrew Baeckstrom, and Neal Oliver.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits-Turtenwald.jpg)
+![](https://i.ormos.uk/b2/6d/b26d9b59660d32069daebf3dfb683a54154e2acedfec3964d70ff5caab0adad3.jpg)
 
 *Owen Turtenwald*
 
@@ -146,7 +146,7 @@ I want to hear about who you will be rooting for during the World *Magic* Cup an
 
 # October Player of the Month ([#MTGPoM](https://twitter.com/search?q=%23mtgpom)): Ari Lax
 
-![](http://media.wizards.com/2014/images/daily/potm_lax_october.png)
+![](https://i.ormos.uk/60/a4/60a4a65176cc3f7601126b2899ea34c5f2f37d748a844b5a61d1ab1b06b50a43.png)
 
 *Pro Tour* Khans of Tarkir *Champion Ari Lax*
 

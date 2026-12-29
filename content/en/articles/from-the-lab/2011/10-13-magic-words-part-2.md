@@ -252,7 +252,7 @@ render_recovery:
 ---
 Welcome back to the Lab! This week, as promised, I shall deliver the rest of the results for the Pick-a-Word Build-Around Contest! Confused parties should [consult Part 1](/en/articles/from-the-lab/2011/09-29-magic-words-part-1), or any recent Lab article with a plug about this contest. Excited parties (you're out there, right?) should finish reading this sentence.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_water2.jpg) 
+![](https://i.ormos.uk/6b/8d/6b8d1c3e0ba5ce384bd42e945ec1c4ab1ee1d324cfafac0ef697e4db1b849aa1.jpg)
 
   
 
@@ -264,7 +264,7 @@ Mahdi Fozi wrote in with a cool Spies deck, along with the only line of explanat
 
 > Basically you win by gathering information on your opponent while drawing tons of cards and dealing damage with your unblockable creatures.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl164_spyNetwork.jpg) 
+![](https://i.ormos.uk/5c/b1/5cb1de87dbbeb97bbdebe1a5a4838e1cd7f462a93b41491fe0fc6c3287834f9c.jpg)
 
   
 
@@ -330,7 +330,7 @@ Matt Higgs, who made Part 1 with his Blitz deck, built an equally awesome Piety 
 
 > Honor, servitude and temperance. These are qualities of all clergy, both grand and meek. Whatever higher light they serve, clerics and monks adhere to a series of penitent axioms that dictate their every action. Discipline, fervor, and purity surround them like a clear mist; not a moment goes by without a liturgical thought or a holy deed.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl164_iona.jpg) 
+![](https://i.ormos.uk/82/2b/822b2047ae1e089d2895cdf75496cbbbcbced006977a6c567fddac4fcfa5ea11.jpg)
 
   
 
@@ -424,7 +424,7 @@ I enjoyed thinking about the Æther deck submitted by Brian Thomas:
 
 > Æther (according to Wikipedia) is the material that fills the region of the universe above the terrestrial sphere. What is that? Some people call it Dark Matter, some call it Void, some call it the Fifth Element; it basically boils down to being that "stuff" between worlds.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl164_aetherVial.jpg) 
+![](https://i.ormos.uk/fe/e3/fee365674756cde194c07d1fcf8bff7667119783f1389fbd94b58794ca0776aa.jpg)
 
   
 
@@ -485,7 +485,7 @@ Courtesy of one Brown Biggers, there is now a Bacon theme deck in **Magic**. But
 
 > I chose BACON, because few simple words incite such a reaction amongst the nerd community. It's salty, savory, and despite being bad for you will flip you out of bed faster than anything - which leads me to the mechanic.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl164_bacon.jpg) 
+![](https://i.ormos.uk/5f/14/5f14126f7e05b1f1aef8c749496fbb5c2550ea5b3312c2111bd4df870107c718.jpg)
 
   
 
@@ -571,7 +571,7 @@ In decklist form, that gives us:
 
 Steven Black went with Smoke as his chosen word:
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl164_soot.jpg) 
+![](https://i.ormos.uk/90/05/9005ac17e33a88739ad1073a75fc3f0ddeb5b33f721d8280d0645552365aebfd.jpg)
 
   
 
@@ -642,7 +642,7 @@ Steven Black went with Smoke as his chosen word:
 
 Kirby served up a flavorful Feast of a deck, saying only: "I just want to create a bunch of tokens with this deck, and then spend them on devour creatures."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl164_skullmulcher.jpg) 
+![](https://i.ormos.uk/8e/f9/8ef931328c52b91e1529576818e5045b13f9932e7f217cb4c086f1dedfe75581.jpg)
 
   
 
@@ -835,7 +835,7 @@ This is a word, folks. And Andrew Lawson chose it for this contest. Daring, but 
 
 > The word I chose was SYZYGY. In case you or your readers haven't heard of the word, the Wiktionary definition of syzygy is: A kind of unity, namely an alignment of three celestial bodies (for example, the Sun, Earth, and Moon) such that one body is directly between the other two, such as occurs at an eclipse.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl164_greenSun.jpg) 
+![](https://i.ormos.uk/3d/ec/3decc79c778e7a6ee6aeabe1a2a5e2cf3f0cd0381dc528d35ebdc0bc5369e391.jpg)
 
   
 

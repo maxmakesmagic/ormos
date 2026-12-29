@@ -64,7 +64,7 @@ Tan tried to build a board presence with a [Seeker of the Way](https://web.archi
 
 Tan, on the play, kept his starting seven, while Penafuerte decided to mulligan to six cards. The first play was a Rabblemaster from Tan, which proceeded to go unanswered for two turns until it met a Hero's Downfall.
 
-![](http://media.wizards.com/2014/events/gpman15/FM7-Jan-Penafuerte.jpg)  
+![](https://i.ormos.uk/af/aa/afaa6a37fe024d61cfb5c0d536951416a3731cf38518ae3e120d4106e3b06fbf.jpg)\
 *Jan Penafuerte considers his options.* 
 
 Tan flashed in a [Hushwing Gryf](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryf) continue his assault. Desperate, Penafuerte played out a Sorin and made a vampire, only to see the token [Chained to the Rocks](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) forever and Sorin's loyalty erased by goblins. Tan's second Rabblemaster was the nail in the coffin. Penafuerte [Read the Bones](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones) but received no answer, and the two moved on the decider.
@@ -75,7 +75,7 @@ Tan flashed in a [Hushwing Gryf](https://web.archive.org/web/20150103000000/http
 
 Positions were reversed when Tan was forced to mulligan to five cards on the play. Penafuerte, however, had kept a fairly slow hand, using [Abzan Charm](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) to draw into a Turn 4 Seige Rhino.The Rhino was joined by Sorin, who granted the fearsome beast lifelink. Tan responded with a [Crackling Doom](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom), killing the Rhino and hitting Sorin in the process.
 
-![](http://media.wizards.com/2014/events/gpman15/FM7-Raymond-Tan.jpg)  
+![](https://i.ormos.uk/a9/da/a9da30e49fddad0cf970e4f2322c4356492e299991e7e5206eb51f8703130db8.jpg)\
 *Raymond Tan mulligans to five in Game 3.* 
 
 Tan cast a [Butcher of the Horde](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde), while Penafuerte used Sorin to create a Vampire token, [Read the Bones](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones) for an [Abzan Charm](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm), then exiled the Butcher. Tan used a second Crackling Room to kill the two Vampires, token and planeswalker. Penafuerte responded with his second [Siege Rhino](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), but Tan had a third [Crackling Doom](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) and the board remained clear.

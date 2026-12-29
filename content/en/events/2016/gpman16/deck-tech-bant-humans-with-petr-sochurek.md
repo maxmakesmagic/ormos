@@ -63,7 +63,7 @@ After Yuuya Watanabe unveiled [Bant Humans at Grand Prix Tokyo](/en/events/2016/
 
 # The Player
 
-![](http://media.wizards.com/2016/events/gpman16/GPMan16_PetrSochurek.jpg)  
+![](https://i.ormos.uk/7d/19/7d196827dcbf44fa6d832dee734fd3b940878e2428d68a2450666aacd2b97723.jpg)\
 *Petr Sochůrek*
 
 Petr Sochůrek is a 22-year old Japanology student from Prague, Czech Republic. After an excellent season, featuring a win at Grand Prix Paris and a sixth-worst Grand Prix finish worth 2 pro points, he has already amassed 45 pro points.
@@ -157,7 +157,7 @@ So what are the good and bad matchups for the deck? "It's one of those 50-50 dec
 
 To provide the context for why this deck was his choice for the weekend, Sochůrek took me back to Pro Tour *Shadows over Innistrad*: "At the Pro Tour, everyone tried to find a deck that was good against Bant Company and Mono-White Humans, which meant that Bant Company wasn't a great choice. Everyone was prepared for it. But now that there are a bunch of different decks in the metagame, that's no longer true. And if it doesn't have a target on its head, then this deck is great. I'm not yet 100% convinced that the Human build is better than regular Bant Company with [Bounding Krasis](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis) and [Sylvan Advocate](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), but it's certainly pretty close, and I have been satisfied with [Thalia's Lieutenant](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) so far."
 
-![](http://media.wizards.com/2016/events/gpman16/GPMan16_SochurekDeck.jpg)
+![](https://i.ormos.uk/f3/c5/f3c53e78e05d224ec65edf84bb8bb05f7dc03737d6b189b88cf3dac38c6c7b54.jpg)
 
 In the sideboard, he has tools for every matchup. "Against control decks, [Dromoka's Command](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command), [Thalia's Lieutenant](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant), an [Lambholt Pacifist](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Pacifist) are weak, so I want to cut some of those cards. Since I need [Collected Company](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) to remain good, I have five grindy creatures in the sideboard to bring in. Together with [Negate](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) and [Declaration in Stone](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone), I can transform into a value deck with answers to the cards I fear."
 

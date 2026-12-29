@@ -90,7 +90,7 @@ The exercise goes as follows. First, I presented all three packs to each player 
 
 Alone, this information is nothing more than a brief insight into the power levels of a few cards in the set. The real wrinkle came when I would present them the exact same packs with a different order. This resulted in some similarities, but a surprising number of differences when compared to their evaluations of the packs the first time through. When compared across the other players that were presented with the same information (or slight variants) there was a large variety of picks and opinions. Considering how straightforward some of these decisions appeared to most of the players, yet resulting in distinct differences, this just goes to illustrate how varied the card evaluations in this set can be, and how they can change in context.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/threepicksin1.jpg)
+![](https://i.ormos.uk/18/b4/18b4a8ba444bc9cbf42865571c2426f627b6cdc896f3539929030952fac4b6d3.jpg)
 
   
 *Coverage reporter Nate Price presents his pack exercise to some of the competitors at Pro Tour *Theros* to get their thoughts on which cards they would pick.* 

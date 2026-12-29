@@ -92,7 +92,7 @@ As soon as the door shut behind them, Jace's smile dropped, and he sat down on t
 
 "I would never perjure myself, even at your order," said his bailiff, Lavinia—rather archly, he thought.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EizdEEZTUQ.png)
+![](https://i.ormos.uk/89/bb/89bbad48316552529f3e06632d56c9aab1459649f3adea23f009d4e20cebe207.png)
 
 [Jace, Telepath Unbound](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) | Art by [Jaime Jones](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -118,7 +118,7 @@ He turned to leave.
 
 "Guildpact," said Lavinia. He turned. "Get some rest."
 
-![](http://media.wizards.com/2015/images/daily/cardart_LaviniaoftheTenth.jpg)
+![](https://i.ormos.uk/74/e3/74e3842ea9761cc2c4e9d5b322e0a1d0f986c003d47af3cfee252061d6dd400d.jpg)
 
 [Lavinia of the Tenth](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavinia+of+the+Tenth) | Art by [Willian Murai](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian+Murai%22%5d)
 
@@ -130,7 +130,7 @@ Down several twisting corridors, Jace ducked through a secret hallway to his per
 
 His apartments were a mess of diagrams, projects in progress, and half-eaten meals. An illusionary depiction of a Zendikar hedron hovered, its runes tauntingly undeciphered. Globes and maps of various planes were marked with pins showing locations of import. The horn of an Onakke ogre rested on a draft copy of some dull piece of Azorius legislation.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JaceSanctum.jpg)
+![](https://i.ormos.uk/b1/8c/b18c125440414c3dc1dec0d2fb9f5b773a0e6b37d464ccb47b98663003a2950a.jpg)
 
 [Jace's Sanctum](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Sanctum) | Art by [Adam Paquette](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -148,7 +148,7 @@ He pulled his hood up around his face, gathered mana, and carefully approached t
 
 All of this paranoid preparation was probably unnecessary. It was probably just some confused citizen knocking on the wrong door down in the Seventh. At worst, it might be—
 
-![](http://media.wizards.com/2015/images/daily/cardart_LilianaDefiantDecromancer.png)
+![](https://i.ormos.uk/ca/91/ca91b49d0531c38ee65f77e61cd781114e365c877dba7560e095348bacafc5d4.png)
 
 [Liliana, Defiant Necromancer](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Defiant+Necromancer) | Art by [Karla Ortiz](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla+Ortiz%22%5d)
 
@@ -208,7 +208,7 @@ He had thought he'd read her mind when they first met, but she'd spoofed his tel
 
 She said nothing, but reached out, slowly, toward his face. Part of him wanted to flinch from her touch. Part of him wanted to do very much the opposite. He settled for holding still. But she did not touch him, only took the edge of his hood between two fingers and pushed it back. She appraised him for a moment.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JaceArchitectofThought.jpg)
+![](https://i.ormos.uk/b2/72/b272b6bd90798af9c7f5a651ec5ce9e1c6839987715cd2ab70aae03f2afd21f7.jpg)
 
 [Jace, Architect of Thought](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) | Art by [Jaime Jones](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -250,7 +250,7 @@ They were still standing, slightly too close to each other, in his messy front r
 
 "Not just yet," he said. "What did you do to Garruk Wildspeaker?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_InGarruksWake.jpg)
+![](https://i.ormos.uk/a1/2a/a12ab3c21ad15094548c08f15c89bfa9da3a15699f34ed852d9ae15d5cbd5d56.jpg)
 
 [In Garruk's Wake](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Garruk%27s+Wake) | Art by [Chase Stone](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -294,7 +294,7 @@ In fact he already knew a great deal about the Chain Veil, its properties, and L
 
 "Yes, thank you," she said, rolling her eyes. "One of my demonic creditors sent me after it, as part of my servitude. I decided to use it to earn my freedom. The hard way."
 
-![](http://media.wizards.com/2015/images/daily/cardart_KothophedSoulHoarder.jpg)
+![](https://i.ormos.uk/9c/7b/9c7ba55453a6c37236daf24572ffbf63ef4680cc3fb8b491db7015b5550726cf.jpg)
 
 [Kothophed, Soul Hoarder](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kothophed%2C+Soul+Hoarder) | Art by [Jakub Kasper](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jakub+Kasper%22%5d)
 
@@ -368,7 +368,7 @@ She lifted her head. Her eyes held his.
 
 "Starting over is the first trick I learned," he said, forcing a smile. He lifted one hand and set it glowing, like it often did when he worked his mind magic. When he erased memories. "Just say the word . . ."
 
-![](http://media.wizards.com/2015/images/daily/cardart_JacetheLivingGuildpact.png)
+![](https://i.ormos.uk/5e/24/5e245e91bbcbd0eee068a3529ae10b7104c9124a183c069ec288c3df16bd2d31.png)
 
 [Jace, the Living Guildpact](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Living+Guildpact) | Art by [Chase Stone](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -418,7 +418,7 @@ The pair strolled through Ravnica's fashionable Second District arm in arm. It w
 
 "Exhausting," said Jace. "Everyone wants a piece of you. You're pulled in ten different directions, all the time."
 
-![](http://media.wizards.com/2015/images/daily/cardart_137427.jpg)
+![](https://i.ormos.uk/1d/30/1d30c7f7ad56ff5735bf12e9f2c4fcd65e9da5bc102f593ccdae8f0faab0ffd9.jpg)
 
 Art by [Dave Kendall](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dave+Kendall%22%5d)
 
@@ -494,7 +494,7 @@ She took a sip, then set her glass down quickly.
 
 Anger clouded her face. She reached into the folds of skirt at her hip, and Jace spent a panicked half-second preparing a counterspell before he saw what she was doing.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TheChainVeil.jpg)
+![](https://i.ormos.uk/fa/3d/fa3df555e2713a252689b497305cf535670485d0a2d352f29e0b698a0132585c.jpg)
 
 [The Chain Veil](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Chain+Veil) | Art by [Volkan Baga](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -542,7 +542,7 @@ He flashed a Boros insignia, pushed past the flustered maître d', and walked up
 
 The man matched the description of a Planeswalker Jace had heard about, one who was planeswalking on and off of Ravnica with unusual regularity.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GideonChampionofJustice.png)
+![](https://i.ormos.uk/de/2c/de2c25b16ec4d3147f31a639ed94271a8a96e72c17a84afee347e6c1dcdf3716.png)
 
 [Gideon, Champion of Justice](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Champion+of+Justice) | Art by [David Rapoza](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Rapoza%22%5d)
 
@@ -596,7 +596,7 @@ Gideon's eyes narrowed.
 
 "Their archives were lost," said Gideon. "That's why I came to find you. They were close to some kind of breakthrough with the hedrons, something that could fight the Eldrazi. And you have a reputation for solving puzzles."
 
-![](http://media.wizards.com/2015/images/daily/cardart_TalentoftheTelepath.jpg)
+![](https://i.ormos.uk/fd/48/fd48d82a9f194a94be2aea1c300c5c6f82833b9f5cf3e1bbbe8e237c119b01f1.jpg)
 
 [Talent of the Telepath](https://web.archive.org/web/20150722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talent+of+the+Telepath) | Art by [Peter Mohrbacher](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter+Mohrbacher%22%5d)
 
@@ -662,7 +662,7 @@ Jace bent to pick up the withered flower as Gideon's heavy footfalls approached 
 
 Jace turned, ready to snap at him, but Gideon's face was so earnest, and so haggard, that Jace couldn't muster the anger. Liliana was bad news anyway. He knew better.
 
-![](http://media.wizards.com/2015/images/daily/cardart_137431.jpg)
+![](https://i.ormos.uk/68/23/682396e25106ea991742cf307b0a62253ad778d78eaf37b75a3232582bb73760.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 

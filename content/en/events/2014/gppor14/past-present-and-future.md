@@ -60,7 +60,7 @@ I'm talking about the team featuring some of the core ChannelFireball team membe
 
 I got a chance to talk to each of these players to find out how their last season or few years of *Magic* have been, and what their plans are going forward.
 
-![](http://media.wizards.com/2014/events/gppor14/cheon_team.jpg)
+![](https://i.ormos.uk/b1/21/b12122be0e92ac6892fe654bbe1e0d9600dfda152c82b7f62342b92df391a199.jpg)
 
 *Paul Cheon*
 
@@ -76,7 +76,7 @@ While Cheon continues to stream, it goes without much surprise that Cheon would 
 
 "Or I can just win this Grand Prix!" he exclaimed.
 
-![](http://media.wizards.com/2014/events/gppor14/lsv_team.jpg)
+![](https://i.ormos.uk/1f/34/1f34eebce8be6f976eb1cf15f50dc42a66156e4b2486b854fa89358957477f49.jpg)
 
 *Hall of Famer Luis Scott-Vargas*
 

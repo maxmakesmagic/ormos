@@ -82,7 +82,7 @@ And there are plenty more fun cards in *Fate Reforged* where that came from.
 
 It's crazy to think about, but the set I worked on designing a year and a half ago is in preview season. It turns out that here in *Magic* R&D, it's not just Sarkhan who's a time traveler. I am—and soon, you will be too!
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/oijnlwdsg3_cardart1.jpg)
+![](https://i.ormos.uk/40/89/4089f12153285f87398b2bfa4d154c5f468b6b186e087829b1abce81c16e1ef1.jpg)
 
 Soulfire Grand Master | Art by [Johannes Voss](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22johannes%20voss%22%5d)
 

@@ -102,7 +102,7 @@ Coming into [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-l
 
 The biggest mover on the Top 25 Magic Pro Rankings was Owen Turtenwald, who posted a 15th-place finish at the Pro Tour and leapt nine spots into No. 3 in the rankings. Turtenwald has been one of the hottest players in the game in the span between Pro Tours, with two Grand Prix victories and multiple Top 8s. Talking to his esteemed teammates this past weekend, they felt that Turtenwald was playing the best Magic in the game right now. He will be playing at the Team Grand Prix in Barcelona this weekend with two of those teammates—Reid Duke and Hall of Famer William Jensen—and there is an excellent chance that Turtenwald could continue his climb to the summit when the rankings are updated on Wednesday. Already the owner of a Player of the Year trophy, Turtenwald is just 2 points off the lead for a second one, tied with Sam Black at 44 points for the current season.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk08_288_owen_sam.jpg)
+![](https://i.ormos.uk/2a/af/2aaf850de2d9dd6fd03aa07ca72f39fad4d56f2f5cc9b01ef0b655aa16e29296.jpg)
 
 *No. 3-ranked Owen Turtenwald, Grand Prix Albuquerque winner; Sam Black, frequent Top 8 finisher* 
 
@@ -114,7 +114,7 @@ Rounding out the Top 5 for the Player of the Year race we have Ben Stark (2) and
 
 Let's peek in on another race that saw some new names crop up near the front of the pack. Rookie of the Year frontrunner Neal Oliver picked up the minimum number of Pro Points in Spain and was just passed for the top spot by Sweden's Rasmus Björklund and his 5 Pro Points for placing 70th—and winning $1,000 as well. The biggest leap to the top of the standings came from American Jared Boettcher, who landed in 9th place at the Pro Tour and pulled himself into a tie for 3rd place in the rookie race with Raymond Perez, Jr. [World Magic Cup](/en/events/2013/wmc13/levy-du-soleil-en-france) champion Yann Guthmann also walked away from Valencia with the minimum number of Pro Points and rounds out the Top 5 in the Rookie of the Year race.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk08_288_newfaces.jpg)
+![](https://i.ormos.uk/6b/89/6b897b1b1e314f7312e17751fcc4347b891904b7b43b7cdd8ec0674cb178b2ce.jpg)
 
 *Neal Oliver, Rasmus Björklund, Jared Boettcher, Yann Guthmann* 
 
@@ -154,7 +154,7 @@ Slovakia's Matej Zatlkaj has been on fire. In his last three Pro Tours he has fi
 
 I know I will be accused of jingoism but I would be remiss if I did not highlight the race to be the United States National Champion as the best right now. You have seven players all within 10 points of each other, with Sam Black and Owen Turtenwald tied for the lead with 44 points. Reid Duke and Ben Stark are right behind them with 42 and 40 points respectively. Josh McClain has been a terrific player at the Grand Prix level and when you couple that with his Top 16 finish this weekend, he has an under-the-radar 38 points for the season. Behind him are a pair of players tied at 34 points in Hall of Famer William Jensen and Tom Martell. Pretty crazy when you think about it: of the seven players on top of the US standings, six of them are from The Pantheon.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk08_288_duke_mcclain.jpg)
+![](https://i.ormos.uk/43/39/4339102e80db40a538a5827ed6ee4cf7cc13ac2b07fa9b9645a232c100e46ca5.jpg)
 
 *Reid Duke, Grand Prix Miami champion; Josh McClain, Grand Prix Detroit champion* 
 
@@ -166,4 +166,4 @@ We get to do this all again in just a couple of months when Pro Tour *Journey in
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_GameDay_Details_Static.png)](https://web.archive.org/web/20140228000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20140228000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/d5/57/d557cc2b5cadc517660b083467501413b8754d7172664b023562f9176a7a7d17.png)](https://web.archive.org/web/20140228000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts) [![](https://i.ormos.uk/4e/e6/4ee677a8de2c7aa2e842a659c1cf74ef62ba349e298d9e1e7f4176fddce57162.png)](https://web.archive.org/web/20140228000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)

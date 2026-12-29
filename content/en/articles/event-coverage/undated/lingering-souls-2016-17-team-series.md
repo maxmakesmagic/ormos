@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/lingering_souls.jpg)
+![](https://i.ormos.uk/74/a5/74a528f656c893c3915ec65c4a294207cb387fb88400ef0c79c89f4a8e2a7050.jpg)
 
 Lingering Souls brings together an assortment of players from North America as well as Europe to form a new team that pays homage to one of the most infamous flashback cards to come out of Innistrad block.
 

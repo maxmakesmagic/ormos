@@ -86,7 +86,7 @@ I don't speak Italian.
 *Allegro*  
 *Vivacissimo*
 
-![](http://media.wizards.com/2014/images/daily/cardart_citanulflute.jpg)
+![](https://i.ormos.uk/28/a2/28a29d763ef09cebdcaf38cef76a084a3bcd45fc40a90ce120b443e77c469d5e.jpg)
 
 [Citanul Flute](https://web.archive.org/web/20140922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citanul+Flute) | Art by [Greg Hildebrandt](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Greg%20Hildebrandt%22%5D)
 
@@ -180,7 +180,7 @@ Traditional measures of card advantage go out the window when one player loses t
 
 Note that these are perfect circumstances for a bounce spell to be effective for three specific reasons. First, you're ahead on tempo already and are using [Force Away](https://web.archive.org/web/20140922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) to push your advantage (you realize an advantage in the form of life total by leveraging your tempo advantage). Second, you're bouncing a six-mana creature, forcing your opponent to spend far more mana to replay [Abzan Guide](https://web.archive.org/web/20140922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) than you spent on [Force Away](https://web.archive.org/web/20140922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) (you might even cast another creature this turn to further your tempo advantage). Third, your opponent has a hand full of other cards he or she is waiting to play and is therefore *bottlenecked* on mana (he or she has more things to do with mana than has mana available).
 
-![](http://media.wizards.com/2014/images/daily/cardart_forceaway.jpg)
+![](https://i.ormos.uk/43/7e/437ed07ab138522464b7bc8217774eda86e68c402ced2d306b9b8a3910037f3b.jpg)
 
 [Force Away](https://web.archive.org/web/20140922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) | Art by [Mark Winters](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mark%20Winters%22%5D)
 

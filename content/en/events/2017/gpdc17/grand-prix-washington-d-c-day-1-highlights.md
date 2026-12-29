@@ -82,7 +82,7 @@ Speaking of control, nothing this weekend has made a bigger impact on the archet
 
 Like Temur Energy, a powerful deck that thanks to [Servant of the Conduit](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) and [Aether Hub](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Hub) can fairly painlessly splash black. Whether it’s ramping out an early [The Scarab God](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) or slamming one in the late game to steal a creature (or just be a recursive threat), [The Scarab God](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) has proved well worth the splash.
 
-**![](http://media.wizards.com/2017/events/gpdc17/GP_DC17_SGod1.jpg)**
+**![](https://i.ormos.uk/78/80/78802ef2409ab05de85f36f0a757312e9e39e4de4b2ddeb3e16a38b44ed500bb.jpg)**
 
 So good, in fact, that it’s even begun to knock off the God-Pharaoh himself. Blue-Red Control has been a force in the metagame for months, and the deck began to dip into black for [Nicol Bolas, God-Pharaoh](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+God-Pharaoh) after the release of *Hour of Devastation.* But with Ramunap Red already such a difficult matchup, going so far over the top with Bolas wasn’t always a great option.
 
@@ -90,7 +90,7 @@ Enter [The Scarab God](https://web.archive.org/web/20170902000000/https://gather
 
 “It’s just not a fair *Magic* card," said Ari Lax, who started off 6-0 with the deck. “You play your normal game, then look down at your nine mana and cast [The Scarab God](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God). Your opponent picks up your graveyard and sees a [Torrential Gearhulk](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) in there, and they usually just scoop because they know they aren’t beating that."
 
-**![](http://media.wizards.com/2017/events/gpdc17/GP_DC17_SGod2.jpg)**
+**![](https://i.ormos.uk/fc/44/fc443590abdf3a511eca799f00db447b633214084e4ed9cca2db8d786a3bd053.jpg)**
 
 [The Scarab God](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) is more than just a way to get value from a fallen creature. It also serves as main deck graveyard hate for the God-Pharaoh’s Gift decks that were popular in Denver. The full package comes together to create a card that we’re going to see in Standard for a long time to come.
 
@@ -100,7 +100,7 @@ He’s not a newcomer to pro *Magic,* but Corey Baumeister has in many ways expl
 
 But another thing has remained consistent – his praise for Baumeister’s *Magic* skills.
 
-**![](http://media.wizards.com/2017/events/gpdc17/GP_DC17_Baumeister1.jpg)**
+**![](https://i.ormos.uk/d6/62/d6621cbb6567cf4de9c3ed845cb2f208304c339e812f4f1408c6e3655caa316e.jpg)**
 
 Now, the rest of the *Magic* world is finding out. Baumeister’s first Grand Prix Top 8 came in 2015 in Miami, but it’s his incredible 2017 run that has truly set him apart. It began with a March victory at Grand Prix New Jersey, and things have snowballed from there. He made the Top 8 of Grand Prix Minneapolis a month ago alongside his brother, and then made history by advancing to the Top 4 of Denver playing the same 75 Temur Energy cards as Nelson and Brian Braun-Duin.
 
@@ -114,4 +114,4 @@ In the end, the six who emerged undefeated were Corey Baumeister, Sarah Zyla, Do
 
 We’ll return on Sunday with six more rounds, as we march toward the Top 8 here in D.C.!
 
-**![](http://media.wizards.com/2017/events/gpdc17/GP_DC17_Close2.jpg)**
+**![](https://i.ormos.uk/6c/a0/6ca014d20c4b1c799eb7c1aa1ab343b367fea4f80b571c34ef5865c830f4e503.jpg)**

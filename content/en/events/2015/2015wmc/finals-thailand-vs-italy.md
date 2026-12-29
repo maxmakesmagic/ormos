@@ -61,7 +61,7 @@ Italy, often mentioned as one of the favorites going into this event, had a star
  
 
   
-*![](http://media.wizards.com/2015/events/2015wmc/f_thailand_italy.jpg)  
+*![](https://i.ormos.uk/6f/93/6f93d8eeb210e4906153eb3b710be1587f05c0b3466955a4271a06b7c316e212.jpg)\
  Two teams remained. Only one would win the 2015 World Magic Cup*
 
  
@@ -77,7 +77,7 @@ In Game 1, Sirilertvorakul started with [Zurgo Bellstriker](https://web.archive.
  
 
   
-*![](http://media.wizards.com/2015/events/2015wmc/f_sirilertvorakul.jpg)  
+*![](https://i.ormos.uk/13/a2/13a2585f842649387954a0870016a375d86ac2ce1241f3e310f7c387f5b5266e.jpg)\
  Veerapat Sirilertvorakul faced off against Italy's two-headed duo, William Pizzi and Francesco Bifero*
 
  
@@ -95,7 +95,7 @@ The start of Game 2 was delayed for a bit because Marco Cammilluzzi had a rules 
  
 
   
-*![](http://media.wizards.com/2015/events/2015wmc/f_chom.jpg)  
+*![](https://i.ormos.uk/2b/3c/2b3c59fd474405be7890a79689bea307349f20b5d925b2e0569f594f1ef3b284.jpg)\
  Chom Pasidparchya fought back against Marco Cammilluzzi's aggression, bringing their match to a third game*
 
  
@@ -112,10 +112,10 @@ Game 3 was a grindy affair in which it seemed like there was a removal spell for
 
 Suttipong Popitukgul 1 - Andrea Mengucci 2  
   
-![](http://media.wizards.com/2015/events/2015wmc/f_italywins.jpg)  
+![](https://i.ormos.uk/ae/42/ae42cc87ab87cbee4198d12113601a17e77eaa161961e827419378a47bf37383.jpg)\
 *Team Italy burst out in emotions as soon as the match concluded*
 
 The Italians could not contain their excitement. They burst out in song, jubilantly hoisted the trophy while singing "Campioni del mondo!" and celebrated their win with a passion that the Italian fans at home could feel be proud of.
 
-**![](http://media.wizards.com/2015/events/2015wmc/f_winners.jpg)  
+**![](https://i.ormos.uk/c4/db/c4dbc14478155756e7b1b6ce7b31f1d3d912d2acfc6bcd7864e950183ed8a1a6.jpg)\
  Congratulations to team Italy, your 2015 World *Magic* Cup champions!**

@@ -61,7 +61,7 @@ archive_source:
   sha256: 1cd9d5b3bc6f20f94657710474ea7e84361786926f7c7d575eecdd1a9e5e4192
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/T84yELGgsT_logo.png)
+![](https://i.ormos.uk/5e/f3/5ef35098ac16f6784d42afa6ff4101d86155a3b7684a351bf04eb9903d78dc0f.png)
 
 *Drawing on the powerful mana that surges through the roiling land, Zendikar's forces have joined together to defend their plane.*
 
@@ -69,7 +69,7 @@ render_recovery: []
 
 *Can Zendikar resist this onslaught? Or will the Eldrazi triumph?*
 
-![](http://media.wizards.com/2015/images/daily/CebtWKa1km_common.png)
+![](https://i.ormos.uk/9f/20/9f20e7e2f538e584f029199dd96ce5e4a973511085bb4bd5f3bd778d816b15d6.png)
 
 **Deck Design and Deck Development:** Chris Millar and Sam Stoddard
 

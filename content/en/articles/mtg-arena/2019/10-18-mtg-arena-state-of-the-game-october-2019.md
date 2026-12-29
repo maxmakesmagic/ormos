@@ -123,7 +123,7 @@ For those of you looking forward to this, we apologize for the delay. Everything
 
 Okay, so now for the exciting things.
 
-![](https://media.wizards.com/2019/images/daily/BrawlLaunch_Social_horizontal.jpg)
+![](https://i.ormos.uk/94/41/944153c748c9b64dc6f6da7bc6bee01076fbecec5a5f47cfcc70d8c0fec1d2df.jpg)
 
 With the October 24 game update, we're officially adding Constructed Brawl to *MTG Arena*. We will be celebrating with a special week-long Brawl event, where you can win a copy of five rare cards and their respective card styles. These cards were previously only available in *MTG Arena* through Wildcard redemption, as these cards were built for brawling and are not found in booster or Limited packs.
 
@@ -133,11 +133,11 @@ These rewards can only be earned once, but don't worry—you can continue playin
 
 For those of you who enjoyed our Courtside Brawl event back in September, it's the same format (play a deck built around a specific legendary creature or planeswalker from the Standard card pool), but now *you* get to choose the legendary creature or planeswalker to build your deck around!
 
-![](https://media.wizards.com/2019/images/daily/brawl_deck.png)
+![](https://i.ormos.uk/f9/86/f986cf8bf69fb500014933d821428090e6649eaf8b542fdcf86fbcdb525829c7.png)
 
 When building a Brawl deck, the first thing you should do is decide which card shall be your commander, as their color identity will determine the color identity of the 59 *other* cards in your deck. Once you've chosen your commander, the deck builder will automatically filter based on their color identity—no need to add any additional filters—and enforce the singleton (one copy of any card) deck-building requirement (except basic lands, of course):
 
-![](https://media.wizards.com/2019/images/daily/brawl_done.png)
+![](https://i.ormos.uk/6b/e6/6be64a5986bafdc71a1f7dbf18f8efc3094aa15e19d104b4aca2aae353da4b9c.png)
 
 And for those of you interested in sharing your deck ideas, [here](https://media.ormos.uk/9f/a3/9fa3ac65bdb87a4ec0666c5cdd16ffcac5057105ffcab9dff8b04f9bb0403820.txt) is an example output of the what a Brawl deck exported from *MTG Arena* will look like.
 
@@ -151,7 +151,7 @@ If you need more Brawl in your life, it will also be available all the time thro
 
 And for those of you who have been wondering when the *Throne of Eldraine* showcase cards will be in *Magic: The Gathering Arena*, the answer is\[nbsp\] . . .\[/nbsp\] soon! Starting in November, we'll be hosting the Festival of the Fae event series, where you can earn some of those whimsical card styles for your collection.
 
-![](https://media.wizards.com/2019/images/daily/fest_artisan.png)
+![](https://i.ormos.uk/ca/c9/cac9fec9f3c5dc96689745d3b7a6f8e0f77c7fd4a3191be127dc74e985b9adbc.png)
 
 Each event will have a 2,500 gold or 500 gem entry fee and will feature the following formats:
 
@@ -162,7 +162,7 @@ Each event will have a 2,500 gold or 500 gem entry fee and will feature the foll
 
 To learn more about these formats, you can check out our [event details page](/en/articles/mtg-arena/2019/10-18-mtg-arena-formats). Mark your calendars, because the festivities begin on November 3 with Artisan! For those who've done the math, three events with five card styles leaves more room for Adventures, and you'll find the remaining showcase cards available for purchase through the in-game store.
 
-![](https://media.wizards.com/2019/images/daily/bundle.png)
+![](https://i.ormos.uk/6c/ab/6cab592161a8cfd25b4ee32863d9b7e13ffbe0c3f23e391f3e6c125967d137a8.png)
 
 These Adventure bundles will only be available until our November game update, though, you will be able to buy each showcase card style separately at a later date.
 

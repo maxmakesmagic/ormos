@@ -73,9 +73,9 @@ We shared what the next year—and beyond—looks like with [*Magic Showcase 202
 
 ***Innistrad: Double Feature* Releases January 28—Attend the Preview Event on January 21**
 
-![Double Feature logo](https://media.wizards.com/2021/images/daily/m8LkRSekdQ.png)
+![Double Feature logo](https://i.ormos.uk/40/d6/40d6e4be8204531b0c1eab126df4f53e8e866ae6af7e5f17794966a83633215c.png)
 
-![Double Feature booster box](https://media.wizards.com/2021/images/daily/ncQdwhWMa0.png)
+![Double Feature booster box](https://i.ormos.uk/20/f3/20f3ee661a9c3e080bcff4be4a7b456dfb0fe7c1c9da7797d07fbb69e4e7bae8.png)
 
 *Innistrad: Double Feature* arrives at WPN stores on January 28, 2022! *Innistrad: Double Feature* includes both [*Innistrad: Midnight Hunt*](https://web.archive.org/web/20210928000000/https://magic.wizards.com/en/products/midnight-hunt) and [*Innistrad: Crimson Vow*](https://web.archive.org/web/20210928000000/https://magic.wizards.com/en/products/crimson-vow) cards with an eye-catching black-and-white treatment, echoing beloved horror films of the past.
 
@@ -93,11 +93,11 @@ Fans can look forward to a weekend of play as Commander Parties now take place J
 
 ***Commander Collection: Black* Releases January 28**
 
-![CC2 logo](https://media.wizards.com/2021/images/daily/JJn2FyNoc9.jpg)
+![CC2 logo](https://i.ormos.uk/9f/c6/9fc6f3ee9c26f0b85fdccc044ee47dbe2477a4f27fc148cbe72e7109f7a4b8f8.jpg)
 
-![CC2 set symbol](https://media.wizards.com/2021/images/daily/t7SZjNuYBJ.png)
+![CC2 set symbol](https://i.ormos.uk/f6/47/f64777453ea337649ad80d7b583d61e09b7cd06552cc1bd0ed15ef2acd445379.png)
 
-![CC2 display](https://media.wizards.com/2021/images/daily/88SJbUIk3y.png)
+![CC2 display](https://i.ormos.uk/55/30/5530d4ae5813e43fff067ad399ec71a12d6b744e32c831879e53ea6f55b462d7.png)
 
 Featuring powerful cards such as Toxic Deluge and Phyrexian Arena in both non-foil and WPN Premium store exclusive traditional foil, [*Commander Collection: Black*](/en/articles/announcements/2021/08-24-commander-collection-black-packaging-and-contents) can supercharge your favorite Commander deck loaded with Swamps—just in time for Commander Parties.
 

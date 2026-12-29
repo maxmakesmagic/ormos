@@ -85,7 +85,7 @@ render_recovery:
 ---
 [Last week](/en/articles/makingmagic/2019/11-12-throne-of-eldraine-vision-design-handoff-part-1), I began showing you the vision design handoff document I made when I handed over the *Throne of Eldraine* set from the Vision Design team to the Set Design team. I got through the first half about the Camelot part of the design. Today, I'll be talking about the fairy-tale portion. As with last week, I'll be showing you the actual document with notes from me giving extra context. I would recommend first reading last week's column if you haven't already.
 
-![](https://media.wizards.com/2019/images/daily/CardArt_CrystalSlipper.jpg)
+![](https://i.ormos.uk/31/0b/310ba560ca814826e7f2ff80d7910ad3a74333836a8fe1305a481cb9783acd0a.jpg)
 
 [Crystal Slipper](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Slipper) | Art by: [Howard Lyon](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Howard%20Lyon%22%5D)
 
@@ -129,7 +129,7 @@ Due to the nature of the needs for both Camelot and fairy tales, this set is goi
 
 The non-Human tribal cards appear in red and green. Again, every color will have non-Human creatures, allowing flexibility for how decks are built.
 
-![](https://media.wizards.com/2019/images/daily/CardArt_TheMagicMirror.jpg)
+![](https://i.ormos.uk/78/11/78110445cabba531db6a979d78cf923bc604edeebe29d75fdbed2e7025bd601a.jpg)
 
 [The Magic Mirror](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Magic+Mirror) | Art by: [Anastasia Ovchinnikova](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anastasia%20Ovchinnikova%22%5D)
 
@@ -477,7 +477,7 @@ At the time I handed off the vision design, the plan was to have two sets based 
 
 4\. Just doing fairy tales at all worried some people, and I wanted us to make sure we hit a homerun with our first visit. I knew if the set was a success, we'd be allowed to go back and make more sets later.
 
-![](https://media.wizards.com/2019/images/daily/CardArt_HappilyEverAfter.jpg)
+![](https://i.ormos.uk/c9/d5/c9d5013f9a9a13b60c2df96cacc34662d6182840881d3dd17013b839d4386a8e.jpg)
 
 [Happily Ever After](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Happily+Ever+After) | Art by: [Matt Stewart](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Matt%20Stewart%22%5D)
 

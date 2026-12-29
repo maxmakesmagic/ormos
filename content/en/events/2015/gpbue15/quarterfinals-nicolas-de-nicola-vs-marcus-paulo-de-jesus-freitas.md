@@ -58,7 +58,7 @@ His opponent, Marcus Paulo De Jesus Freitas hails from Brazil. Though he has mul
 
 If Freitas can keep ahead of De Nicola’s Esper Dragons, he can aggro him out. But if the Argentine can keep the board clear in the early turns, and rip apart Freitas’s hand, there’s not much the Brazilian can do.
 
-![](http://media.wizards.com/2015/events/gpbue15/qf_dejesus.jpg)  
+![](https://i.ormos.uk/29/70/2970234c57a531313f6a797b109210771cd6f8b631a66598d9e85fd7bb79c685.jpg)\
 *Marcus Paulo De Jesus Freitas*
 
 **The Games**
@@ -71,7 +71,7 @@ But it was too late for De Nicola anyway. The extra damage the Argentine would t
 
 They were even at one a piece.
 
-![](http://media.wizards.com/2015/events/gpbue15/qf_denicola.jpg)  
+![](https://i.ormos.uk/da/3b/da3bac34be7808a64f6c66ba1fb4462f6b6f7214eec03e64a0cf8ed1688f80b7.jpg)\
 *Nicolas De Nicola*
 
 In the final confrontation, Freitas had mana dorks for days, so even with an [Ultimate Price](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) on his [Elvish Mystic](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), he still had a [Sylvan Caryatid](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) for the ramp. De Nicola had counterspells and kills spells, and got to seven mana relatively unscathed, but with [Genesis Hydra](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra), [Genesis Hydra](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra), [Arbor Colossus](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus) in Freitas’ hand, it was still going to be a battle.

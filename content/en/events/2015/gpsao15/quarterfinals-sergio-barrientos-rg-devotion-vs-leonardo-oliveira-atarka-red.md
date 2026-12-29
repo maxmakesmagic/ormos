@@ -64,7 +64,7 @@ For Sergio Barrientos, it was the opposite. His near Mono-Green Devotion deck to
 Oliveira opened with [Foundry Street Denizen](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen) and [Monastery Swiftspear](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and got in for some quick punches. But not quite quick enough. By the time he managed Hordeling Outburst, Barrientos was ready to defend with [Courser of Kruphix](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and Polukranos, World Eater. [Whisperwood Elemental](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) also started to populated the board with 2/2s and it seemed like Oliveria's hopes of mounting a successful attack were over.
 
   
-**![](http://media.wizards.com/2015/events/gpsao15/qf1_Board.jpg)**  
+**![](https://i.ormos.uk/5a/9b/5a9b7b3ac6136dc321c4cee3f48575b46c8f559383aed8aceb1b269e641f52e5.jpg)**\
 *Dragonlord Atarka leads the charge!*
 
 Not too long later, [Dragonlord Atarka](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) made its grand appearance for Barrientos, paving the way for the lethal attack. Seventeen damage in one fell swoop!
@@ -78,7 +78,7 @@ Oliveira amassed an army with double Dragon Fodder. That allowed him to cast [St
 [Polukranos, World Eater](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) met with Roast, and it looked like Barrientos was in trouble. Facing [Monastery Swiftspear](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and four Goblin tokens, he had no defense whatsoever.
 
   
-**![](http://media.wizards.com/2015/events/gpsao15/qf1_Leonardo-Oliveria.jpg)**  
+**![](https://i.ormos.uk/21/d6/21d65bdfaeaae8e6dee81955b135257b76dbb03c4969767ae8729260d069f73f.jpg)**\
 *Leonardo Oliveria equalizes the score with Goblin Heelcutter's heelcutting.*
 
 [Nylea's Disciple](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple) gained him two life, but the life boost was quickly undone. Goblin Hellcutter prevented it from blocking, and Barrientos took 8 from that attack, going down to 2 life.
@@ -94,7 +94,7 @@ Barrientos was first to play this time and he opened with Sylvan Caryatid, which
 He tapped out on Turn 3 for Polukranos, World Eater, only to have it Roasted alive. He replaced it with a second copy. Seeing no immediate way to win the game, Oliveira decided to cast Goblin Hellcutter and hope for the best.
 
   
-**![](http://media.wizards.com/2015/events/gpsao15/qf1_Sergio-Barrientos.jpg)**  
+**![](https://i.ormos.uk/ed/d1/edd16e7bb9ca97883104303dd2196c31d7ebfa2d39b267a5acfbddfbd9fec54b.jpg)**\
 *Sergio Barrientos powers out Dragonlord Atarka on Turn 5.*
 
 The best was not to be, as Barrientos recruited Nylea's Disciple, gaining five life in the process. Using Nykthos, Shrine to Nyx, Barrientos powered out Dragonlord Atarka, wisely choosing to distribute 3 damage to [Goblin Heelcutter](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) and 2 to Frenzied Goblin, effectively playing around Atarka's Command.

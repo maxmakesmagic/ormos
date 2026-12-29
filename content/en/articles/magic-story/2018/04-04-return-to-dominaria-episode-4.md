@@ -79,7 +79,7 @@ Then everything started to go downhill.
 Lyra Dawnbringer stepped forward, as beautiful as the sunrise, her dark bronze skin glowing in the light and her mane of dark hair flowing over the icy perfection of her wings. She said, "You are Tiana, and you have been born in answer to the prayers of mortals, for a purpose."  
  
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_Tqf4CAnRks.jpg)
+![](https://i.ormos.uk/1e/c0/1ec0c45c183c24164f0db9e6f6a78b4fc91a508de95305c678b7d7089f248e5b.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -106,7 +106,7 @@ Lyra's smile warmed her, and the other angels raised their weapons in approval. 
 The other angels took Tiana out of the cathedral, and they flew up into an achingly blue sky dotted with white clouds. Buildings floated in midair, all with round turreted roofs and elegant high arches, the brilliant colors of the window glass glowing in the sunlight. Below were rolling green hills and stands of tall trees, and Tiana heard distant birdsong. The wind was cool and sweet. Tiana knew not all the world was beautiful, but on this first morning of her life it seemed as if it were.  
  
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_4JnwR08uKa.jpg)
+![](https://i.ormos.uk/2d/3b/2d3bf6b14dd924e14cda7f49c14fbaa3166e4884843441e9a6af4a0a38e34a2b.jpg)
 
 Art by [Dimitar](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dimitar%22%5D)
 
@@ -155,7 +155,7 @@ So the forces of darkness had come to the place Tiana had been born to watch ove
 Tiana had to fold her wings in tightly to climb out from under the engine shield. "Tell Tien she wasn't wrong. It was a bad connector with a blockage in one of the mana flow controllers."  
  
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_WhcAXOqyAA.jpg)
+![](https://i.ormos.uk/64/6f/646ff044e2787e024cb4f0377decf6f4679d2c9d8cd5587b97a12574b7b775fe.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 
@@ -230,7 +230,7 @@ Arvad had to pause to think. "It was on the night of the full moon, two months a
 That was confirmation for Tiana's theory. That had been the day Jhoira had brought the *Weatherlight* up, the day her prayer had stirred its Powerstone back to life. "I think I have an idea of what might be causing that."  
  
 
-![Worn Powerstone](https://media.wizards.com/2018/images/daily/cardart_C17_Worn-Powersone.jpg)
+![Worn Powerstone](https://i.ormos.uk/0a/b8/0ab8284e8a06fbb0b47c12da643095a38eca23d712126e7b57425c3c7396417b.jpg)
 
 [Worn Powerstone](https://web.archive.org/web/20180404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worn+Powerstone) | Art by [Henry G. Higginbotham](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=%7C%5B%22Henry%20G.%20Higgenbotham%22%5D%7C%5B%22Henry%20G.%20Higginbotham%22%5D)
 
@@ -277,7 +277,7 @@ Tiana nodded, and went to tell Arvad.
 He seemed surprised not to be told to leave immediately. He said, "That's very generous. I agree."  
  
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_sy3y4sprGk.jpg)
+![](https://i.ormos.uk/03/1b/031ba63bfec7b4385729090b9440a34828fd3676bb3beaf26b2828abd6a0ee1a.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lius%20Lasahido%22%5D)
 
@@ -340,7 +340,7 @@ Then one afternoon she was up on deck with Hadi talking about the final engine t
 "No. No, it's worse." Tiana raised her voice and sang the alarm. "Everyone, run! Take cover in the rocks!"  
  
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_iwJ2hJvSRF.jpg)
+![](https://i.ormos.uk/06/19/0619bebf37861e49d8d8277524a57082e41bf21a19a2df02f1c2cef612e4afd5.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 

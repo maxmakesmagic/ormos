@@ -69,7 +69,7 @@ Dominguez broke parity by landing [Chandra, Torch of Defiance](https://web.archi
 
 Dominguez led with an aggressive Game 2 start, but the wheels fell off quickly as Kowalski used [Abrade](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) and [Goblin Chainwhirler](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) to clear out [Kari Zev, Skyship Raider](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider) and [Bomat Courier](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier). [Chandra, Torch of Defiance](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) followed to make mana to power out Kowalski's own Kari Zev, and like that he had a commanding position in the second game.
 
-![](http://media.wizards.com/2018/events/2018wc/finals-1.jpg)  
+![](https://i.ormos.uk/d4/dc/d4dcb5237db9477fc92795012e54ec1f09804ec2b01c47ff151c79e19d6c3258.jpg)\
 *Javier Dominguez (left) saw his quick start fizzle in Game 2 against Grzegorz Kowalski (right).*
 
 All Dominguez could do was add [Rekindling Phoenix](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix), a strong play but one that allowed Kowalski to untap with the powerful planeswalker. [Cut // Ribbons](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cut+%2F%2F+Ribbons) along with a Chandra activation took care of the Phoenix, but a second one followed for Dominguez, who hoped to grind Kowalski out of the game with his recursive flier. But Kowalski had a flier of his own in the Thopter token from [Pia Nalaar](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar), and that meant a key blocker to protect Chandra for another turn.
@@ -96,5 +96,5 @@ The tension was palpable as the game got underway, with a third-turn [Doomfall](
 
 It ended in a flash; Dominguez cast several cards in a row to unlock his [Hazoret the Fervent](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent), and one huge attack step later Kowalski extended his hand and congratulated his teammate on completing his quest for redemption and becoming the 2018 *Magic* World Champion!
 
-![](http://media.wizards.com/2018/events/2018wc/finals-2.jpg)  
+![](https://i.ormos.uk/98/8a/988a56185e3643b2d29bb6aa8b4e50a0df4e7373c8751c256986a2c1749709ed.jpg)\
 *Javier Dominguez celebrates his victory with friends Sebastian Pozzo (left) and Luis Salvatto (rear).*

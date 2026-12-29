@@ -72,7 +72,7 @@ Even though I had a preview card last week, it feels like forever since I last w
 
 I had a couple of opportunities to play *Magic* over the break, including my first ever PPTQ, which saw me pick up one loss too many to make the Top 8…but was fun nonetheless. Someone who had more fun at their PPTQ was a player who has participated in just about every possible type of tournament, ranging from my old pre-Pro Tour events in New York to multiple Pro Tour Top 8s to winning the Invitational and creating the [Meddling Mage](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage). I am talking, of course, about Chris Pikula.
 
-![](http://media.wizards.com/2015/images/daily/twtw20150109_pikula.jpg)
+![](https://i.ormos.uk/4e/56/4e56f3e1f8f606f7a78eeeb5bdfe881fa42e684b608f9dc798055a2ab5a952ca.jpg)
 
 *Chris Pikula*
 
@@ -171,7 +171,7 @@ As he forges ahead into the New Year, there may not be as many opportunities to 
 
 While the PPTQs are ramping up some *Magic* players, as Pikula alluded to earlier, are taking advantage of the remaining classic PTQs to earn spots. Brian Braun-Duin has been one of those players. While he lost on the weekend that Pikula was trying to reach him, Braun-Duin managed to take down another PTQ this past weekend. The Open Series star and two-time Grand Prix Champion (one of which involved besting 4002 other players) has Gold in his eyes for the New Year. And, despite being qualified for the upcoming Pro Tour, he was looking to ensure Pro Tours all the way through into next season.
 
-![](http://media.wizards.com/2015/images/daily/twtw20150109_braun-duin.jpg)
+![](https://i.ormos.uk/77/0f/770f927f4116f5819d25c456438fd9ca78df5741ed98c0e336c3b0d76156fbcb.jpg)
 
 *Brian Braun-Duin*
 
@@ -274,7 +274,7 @@ Gold is the goal for Braun-Duin in 2015, as he looks to replicate the tremendous
 
 Just this past weekend, we had two Grand Prix which both churned a conveyor belt worth of players onto the Pro Tour for Brussels. It doesn't require the all-or-nothing mentality of a PPTQ or PTQ, but the scale is a little different. The field for GPs is regularly in excess of 1,000 players and there is little margin for error. World Team Champion Paul Cheon has recently returned to *Magic* and played in Pro Tour *Khans of Tarkir* but found himself on the outside looking in as the calendar turned to 2015.
 
-![](http://media.wizards.com/2015/images/daily/twtw20150109_cheon.jpg)
+![](https://i.ormos.uk/15/93/15932bf62b481e245d0309bdeea47498ffefae11a4bc5aeba2d7255dc8d6d189.jpg)
 
 *Paul Cheon*
 
@@ -304,12 +304,12 @@ Lost in the shuffle of Worlds Week and the break over the New Year were a pair o
 
 In the meanwhile, our November Player of the Month is someone already interviewed in this column. Winning a 4,003-person Legacy Grand Prix will boost you a little higher than the competition, who waded through fields of less than half that size in some cases. Congratulations to GP Champion, PTQ winner, and the newest member of Team Revolution, Brian Braun-Duin.
 
-![](http://media.wizards.com/2015/images/daily/potm_twtw20150109_braun-duin.jpg)
+![](https://i.ormos.uk/98/96/9896ab23c32b497622156be5514961493629439c748fc321384ccb39c2d65ea3.png)
 
 *November Player of the Month Brian Braun-Duin*
 
 As for December, there could be no doubt about Shahar Shenhar winning the Player of the Month honors. He became the first player to win two individual [World Championship](/en/events/2014/legacy-daily-2014-11-22/legacy-daily) trophies and he did it in back to back years. It was an amazing showing from the Israeli National Champion, who by virtue of his [World *Magic* Cup](/en/articles/event-coverage/undated/2014-world-magic-cup) showing may have played more high-pressure *Magic* than anyone else that whole week in Nice, France. Shenhar is the player I am most excited to watch this coming year on the Pro Tour. Despite a couple of close calls and two World Championship titles, he still hasn't achieved a Sunday appearance on the Pro Tour. Nobody who plays *Magic* with Shenhar expects that to remain true for very much longer.
 
-![](http://media.wizards.com/2015/images/daily/twtw20150109_shahar.jpg)
+![](https://i.ormos.uk/32/29/3229fc298a308e88ac2525d8b785f8c8b2caed45e67193c8c2220e3c16983bef.jpg)
 
 *December Player of the Month Shahar Shenhar*

@@ -52,4 +52,4 @@ archive_source:
   sha256: 50bb3d2f5b4c8ec87d32b7b858e7d4bdf3235e8ad9fe326383bc06a36ba9aad5
 render_recovery: []
 ---
-[![](http://media.wizards.com/images/magic/daily/ads/FNM2014/EN_FNM_M14_Banner_March.jpg)](https://web.archive.org/web/20081001000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=events/magic/fnm)
+[![](https://i.ormos.uk/74/85/74856856929a2b1638f2fbc6077e548484e6c8759ff249599a80fc258cbb8cfa.jpg)](https://web.archive.org/web/20081001000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=events/magic/fnm)

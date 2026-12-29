@@ -120,13 +120,13 @@ The best tutor ever printed is called [Demonic Tutor](https://web.archive.org/we
 
 [Demonic Tutor](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) will cost you 4 of your 10 points. Maybe you'd like a [Vampiric Tutor](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) as well? That's 3 points. Throw in a [Sol Ring](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) for fast mana (4 points), and you're at 11, over the limit of 10 total points.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160517_Points.png)
+![](https://i.ormos.uk/fb/16/fb1623190789dbbfc59a482d04b368cddaf3b5aec4feece640c97ac3dc7db275.png)
 
 You'll have to trim one of these cards and replace it with something a little less potent in order to keep your points at 10 or fewer.
 
 Remember: not every card has points assigned to it. Only the most insanely powerful cards get points.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160517_No-Points.png)
+![](https://i.ormos.uk/8f/6c/8f6c32b93a3976aaa19f21c621566c88315cfa441cd6797375ab903cf950754d.png)
 
 As an example, [Jace, the Mind Sculptor](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) doesn't have any points assigned to it. [Counterspell](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) (yes, *Counterspell* [Counterspell](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)) is 0 points as well. Same with [Lightning Bolt](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), [Deathrite Shaman](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), [Necropotence](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), [Swords to Plowshares](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares), and most every other card ever printed.
 
@@ -181,7 +181,7 @@ Cube Constructed. That's exactly how it feels when you play it. If you've ever h
 
 And this really hits on something that I love about the format. When I think back to cards that I have loved from the past, there are many. Some I drafted a bunch, or built decks around, or played in Standard when they were legal.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160517_Nostalgia.png)
+![](https://i.ormos.uk/aa/ac/aaac843de98084dd320fbfca3a685f17e7c6880f68d90b1d09c526f6ff625014.png)
 
 Cards like [Preordain](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain), [Jace, the Mind Sculptor](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), [Awakening Zone](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone), [Ajani Vengeant](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant), [Pack Rat](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), [Mulldrifter](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), and [Coiling Oracle](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle) are cards I've loved for a long time. But where can I play them now?
 
@@ -193,7 +193,7 @@ If I want to play [Preordain](https://web.archive.org/web/20160517000000/https:/
 
 I love that I've found a home for all of these cards to live together in harmony. That's right, I get to mix all of these old favorites and new additions together in one deck! Let me tell you, [Snapcaster Mage](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) targeting [Mana Drain](https://web.archive.org/web/20160517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain) is pretty nice. Ten out of ten, would target again.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160517_Snap.png)
+![](https://i.ormos.uk/e9/51/e95148ec3e73d713f965447f8867b25121265c78515fe764d4643bd194edfca9.png)
 
 Tyler Woolley described the format like this: "A format where the metagame never stops evolving, so the brewing never stops."
 

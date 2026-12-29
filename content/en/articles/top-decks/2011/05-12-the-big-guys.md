@@ -88,7 +88,7 @@ Everyone loves big spells, and big guys.
 
 That is, everyone at least *starts out* liking big, gigantic, guys. I can remember my very first deck I ever made with my very own cards, back in the summertime of 1994; it involved [Llanowar Elves](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) powering out [Lord of the Pit](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit). Truth is, I never once attacked anyone with [Lord of the Pit](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit) in that deck... which I suppose is part of the problem.
 
-![](http://media.wizards.com/images/magic/daily/td/td142_lord.jpg)
+![](https://i.ormos.uk/a9/e8/a9e8cc3e35d06cf29f1f076d47f0523075d2f2e44d698751e3490b045964292f.jpg)
 
 I think that, at least at the beginning, it is just that big guys are *big*. Most of us don't associate size as a universal good... Biggest house on the block? Magic Fateball says "signs point to yes" ... Biggest mailbox? Who gives a fifteenth-pick common? I don't know anyone in this day and age that any miser wants to be the dude with the biggest mobile phone (though when Razors and Blades came out, Dave Williams did once pretend to gobble my little one up with his clamshell proto-smartphone, animatronic jaws-style). And yet, especially when we are young, we marvel at the size and scale of certain fantastic creatures.
 
@@ -102,7 +102,7 @@ Well... there isn't anything strictly wrong with seven as a number, other than i
 
 Just for kicks, let's compare two players, each with five lands in play and one card, a fatty for each. One player has White Praetor [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite) in hand, whereas the opposite number has the more conventional [Sun Titan](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan). For the time being let's not wonder why we are at this point, but instead admit that we have all been, in some game or another, the one with five lands on the battlefield and a creature we can't cast.
 
-![](http://media.wizards.com/images/magic/daily/td/td142_cardTops1.jpg)
+![](https://i.ormos.uk/17/57/17576667a01544d08dadd2c3aac1892955e2664b7453c63073af86166f299530.jpg)
 
 Given the way these things go, either player probably has a sub-50% chance of hitting a sixth land on the next pull, meaning our [Sun Titan](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) player has an awesome 6/6 less than half the time, and our Grand Cenobite player, never (at least the next turn).
 
@@ -126,15 +126,15 @@ In a real game, your mana development is often 0 + 2 + 2 + 3 + 3 + 4 + 5 + 6 + 7
 
 Laying out mana in a practical sense gives us all kinds of hints as to why people play certain cards, and even certain colors. [Preordain](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)? There was a time that there was a debate over playing this card, remember? ...*I know!* If nothing else, [Preordain](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) can fill mana holes (for example turn one). Blue is great because it has cards like [Preordain](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) (that can draw you into your lands), and green is great because it is much, much better at hitting large amounts of mana, quickly.
 
-![](http://media.wizards.com/images/magic/daily/td/td142_3Cards1.jpg)
+![](https://i.ormos.uk/bb/1e/bb1e75c75fa8affea0c4fe54285ad6e9a83540806eb5aaee08040b66ca35fe6c.jpg)
 
 For example, a draw of [Joraga Treespeaker](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker) into [Lotus Cobra](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) into [Verdant Catacombs](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Catacombs) gives you six mana on turn three, exploding into a [Primeval Titan](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) on the third turn. And after that... who's counting?
 
-![](http://media.wizards.com/images/magic/daily/td/td142_turnThree.jpg)
+![](https://i.ormos.uk/f1/fc/f1fc3db329e41f0fc886d711a4beb6c92960b2fe1db40fce49ff0c775b7f5ea1.jpg)
 
 Long story short, big guys aren't, for the most part, as great as they seem to us when we first encounter the game... but some of them are still pretty great. The rest of this article is about five big guys, and will discuss, respectfully, the possibility of playing some of those big guys in competitive Constructed.
 
-![](http://media.wizards.com/images/magic/daily/td/td142_card01a.jpg)![](http://media.wizards.com/images/magic/daily/td/td142_card01b.jpg)
+![](https://i.ormos.uk/a9/06/a9061c64376588eedd29a4e2260af7f1d896e5687784ded7db188d82c371e116.jpg)![](https://i.ormos.uk/60/f9/60f92478de858d302511003b7a31f799f1641e3b0047d36fc88dbd9fe6e37426.jpg)
 
 One of these abilities is more important than the other two, and I'm guessing you know which one.
 
@@ -142,7 +142,7 @@ One of these abilities is more important than the other two, and I'm guessing yo
 
 A cool idea to do with Elesh Norn is to run it in Legacy Dredge. You can kill all your opponent's little Goblins, simultaneously defend via vigilance, and even build up the size of your Zombie tokens to make for a faster race.
 
-![](http://media.wizards.com/images/magic/daily/td/td142_card02a.jpg)![](http://media.wizards.com/images/magic/daily/td/td142_card02b.jpg)
+![](https://i.ormos.uk/fc/33/fc3345bb16e5ece693e985cbd000e53c4c2f67470447e5daa497bcbded4423d5.jpg)![](https://i.ormos.uk/6c/14/6c145fb9627bbd6d7ff7803185f7ece6cac401dc2d6ec179ed75833ea1007122.jpg)
 
 On the Crazy Talk podcast, Patrick Chapin recently commented that [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur) is one of the five best creatures you can have on turn one.
 
@@ -164,7 +164,7 @@ If you have but five lands on the battlefield, you can tap them all with [Sword 
 
 Ten mana is a huge amount, but I would consider playing [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur), paying retail. There are just some decks that can get to ten, and a bullet Jin-Gitaxias, can allow you to play your big guy while the opponent is tapped... and you know what is going to happen next.
 
-![](http://media.wizards.com/images/magic/daily/td/td142_card03a.jpg)![](http://media.wizards.com/images/magic/daily/td/td142_card03b.jpg)
+![](https://i.ormos.uk/16/50/16500314308667c29c52e0df4f669e7e560565f8ded06be64395c77609d1533c.jpg)![](https://i.ormos.uk/25/d3/25d3f5490313843883987cc1587e54381455dc9dc746ac4b30d92afd220067f8.jpg)
 
 Of the five Praetors, I think that [Sheoldred, Whispering One](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sheoldred%2C+Whispering+One) is going to be the most likely to hit in Constructed for what it is, at what it costs. Jin-Gitaxias might make a reanimation target, and there are probably Caw-Blade players out there who might try their hands at the combat-step ten. But those are tricky plays, cheating and/or tantamount to cheating.
 
@@ -178,7 +178,7 @@ Sheoldred costs one more than [Visara the Dreadful](https://web.archive.org/web/
 
 Players talk all the time about making Mono-Black Control decks. With [Sheoldred, Whispering One](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sheoldred%2C+Whispering+One) as a finisher, maybe they'll finally make one worth playing.
 
-![](http://media.wizards.com/images/magic/daily/td/td142_card04a.jpg)![](http://media.wizards.com/images/magic/daily/td/td142_card04b.jpg)
+![](https://i.ormos.uk/55/90/5590d1eba7a773c00658922ac4a21c4402b72d523a61cb7f78096a42df10791d.jpg)![](https://i.ormos.uk/1f/97/1f970e65967c808ef9cace8a9017ad40045d3a2135cb169f9e7e9993e4408cf8.jpg)
 
 [Urabrask the Hidden](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urabrask+the+Hidden) has a lot going for it. All the other Praetors are seven mana—or even ten mana—but Urabrask isn't even pushing up against that six mana reasonable upper limit. It's a mere five!
 
@@ -192,7 +192,7 @@ But when you lead on [Urabrask the Hidden](https://web.archive.org/web/201105120
 
 *Sigh.* "No blocks."
 
-![](http://media.wizards.com/images/magic/daily/td/td142_card05a.jpg)![](http://media.wizards.com/images/magic/daily/td/td142_card05b.jpg)
+![](https://i.ormos.uk/5e/18/5e18be1ab0889fce2351c2202f94c906192a05e4d98f48cad8b200dcd15c4844.jpg)![](https://i.ormos.uk/41/16/41160b3dc7cca8d806bc3053b7a37f68d9af49b0877e3b0d9298fd890a8c8a92.jpg)
 
 In terms of gauging Praetors for competitive Constructed play, I am least bullish about Vorinclex's chances. What's the problem? It comes back to opportunity cost. Green is the color of having awesome fatties. Eight mana for Vorinclex is a lot to ask when you can just pay six for [Primeval Titan](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan).
 

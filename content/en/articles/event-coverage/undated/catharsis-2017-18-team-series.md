@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Catharsis_Team.jpg)
+![](https://i.ormos.uk/f6/25/f6257470043b8f567fb6102dbcc77ced3b3d7f0401ad5366287fad1f0ab122d4.jpg)
 
 Catharsis is another European-based roster, with talent representing six different countries. They are headlined by two-time Pro Tour Top 8 competitor Pierre Dagen, but all six competitors have claims to fame, making this team one to keep an eye on.
 

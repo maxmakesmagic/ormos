@@ -213,7 +213,7 @@ If you think your opponent might have a counterspell, casting instants on your t
 
 Let's say your blue opponent is tapped out of mana. Well, now might be the right time to cast that instant. You could wait, but what are the advantages? It varies situation to situation. But every time, you have to ask yourself the question, "What if they have a counterspell?"
 
-![Cancel](http://media.wizards.com/2017/images/daily/cardart_AKH_Cancel.jpg)
+![Cancel](https://i.ormos.uk/a2/b5/a2b57dad66f4aec1247d0f4c71edf3327e94968e9fccb1ad4de3757998c03edc.jpg)
 
 [Cancel](https://web.archive.org/web/20170608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) | Art by [Mathias Kollros](https://web.archive.org/web/20170608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bMathias%5d+%5bKollros%5d)
 

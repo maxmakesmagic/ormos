@@ -71,7 +71,7 @@ render_recovery: []
 ---
 The Eldrazi are coming . . . for the holidays. And they're bringing a present!
 
-![](http://media.wizards.com/2015/images/daily/2qMQFTWEqT.png)
+![](https://i.ormos.uk/c1/0a/c10a53db8f8fc6afb16bb3fbf9daaeefad13147c0a0c419e67b00ce66e1f9b7e.png)
 
 Intimidated yet? Gideon doesn't look like he is, but maybe he should be.
 

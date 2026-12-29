@@ -98,7 +98,7 @@ Play *Magic* in the TwitchCon Tabletop Area!
 
 If you're attending TwitchCon, be sure to pick up the official TwitchCon swag bag to receive a special code card with *MTG Arena* codes for you and three friends! What does that code get you? This delicious card sleeve!
 
-![](https://media.wizards.com/2019/images/daily/oCa6ZZvWzu.png)
+![](https://i.ormos.uk/c9/97/c9972889c464a0ee9f9e620acfb5b3ccac82ee0aa5034c754b20da3054993b29.png)
 
 # See you there!
 

@@ -62,7 +62,7 @@ Given that, it’s easy to understand why some of the pros in Detroit have spent
 
 **(21) Alexander Hayne**  
 
-**![](http://media.wizards.com/2015/events/2015wc/2015wc_hayne.jpg)**  
+**![](https://i.ormos.uk/c3/ae/c3ae2934930056b8864d4b07f964215150547e3ea574e72f1404fc101a25c358.jpg)**\
 *Alexander Hayne*
 
 “I’ve taken a little time to relax after the Pro Tour, but this week (11th-ranked and also qualified for Worlds) Jacob Wilson is coming to my house and we’re going to test in-person and collaborate with some others online, doing some *Modern Masters 2015* drafts and working on Standard and Modern. Modern is a little unexplored because people haven’t really had the chance to test the new cards for it. Standard is about metagaming. There’s 24 people, and if you can find a good metagame deck, it’s really, really big, even if it’s not a good deck in a vacuum.
@@ -71,7 +71,7 @@ Given that, it’s easy to understand why some of the pros in Detroit have spent
 
 **(6) Seth Manfield**
 
-**![](http://media.wizards.com/2015/events/2015wc/2015wc_manfield.jpg)**  
+**![](https://i.ormos.uk/9a/72/9a72cba1566e84c5eff1d6968d8fa53458a6d8efec90ba8322a0d1f4d18a3608.jpg)**\
 *Seth Manfield*
 
 “I feel good about *Modern Masters 2015* draft. I’ve done a good amount of drafts and I’ve been playing the *Magic Origins* Limited format so I feel good about that. The last Pro Tour was Standard format, so I’ve really been focusing on Modern. I don’t know what everyone is going to play, but for the most part I think people will be playing normal decks — if you consider Goryo’s Vengeance normal — so I want to be prepared for that.
@@ -80,7 +80,7 @@ Given that, it’s easy to understand why some of the pros in Detroit have spent
 
 **(9) Ari Lax**
 
-**![](http://media.wizards.com/2015/events/2015wc/2015wc_lax.jpg)**  
+**![](https://i.ormos.uk/37/e3/37e3986cae54323c7417f4e8cf3fcf4af1bdae3e2a82beffa4c6cf73cc90f43b.jpg)**\
 *Ari Lax*
 
 “I’m doing a lot of drafting to get ready. I’m skipping the World *Magic* Cup qualifier to lock myself in a room with (seventh-ranked and also-qualified) Brad Nelson next week to prepare and go hard.

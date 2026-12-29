@@ -143,7 +143,7 @@ Let's dig into exactly what *Rivals of Ixalan* offers.
 
 More than anything, Merfolk needed an identity. With *Ixalan*, Merfolk was split between being a pure aggro deck and being a deck that wanted to [go wide](/en/articles/top-decks/2017/07-25-what-to-expect-at-pro-tour-hour-of-devastation#go-wide) and get tricky with +1/+1 counters. For instance, did we want to go in on [River Sneak](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Sneak) and try to just zero out opponents immediately, or did we want to set up an overwhelming board with [Deeproot Waters](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deeproot+Waters)? Both had their advantages, of course, but their weaknesses as well—the aggressive build struggled with removal while the slower build had a hard time competing with the midrange decks of the world.
 
-![Seafloor Oracle](https://media.wizards.com/2018/images/daily/cardart_RIX_Seafloor-Oracle.jpg)
+![Seafloor Oracle](https://i.ormos.uk/f9/f0/f9f00204e085c57246ed8c1feaa844c779fa7d0663567fb9170a2f9d074f89d6.jpg)
 
 [Seafloor Oracle](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seafloor+Oracle) | Art by [Simon Dominic](https://web.archive.org/web/20180123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Simon+Dominic%22%5d)
 

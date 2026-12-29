@@ -181,7 +181,7 @@ The solution: with careful design, we can release pieces that allow players to b
 
 Inside their *Commander* deck, of course you'll always choose Cat, Dragon, Vampire, or Wizard as appropriate, but their flexibility allows you to add them into your Goblin, Angel, Construct, Spider, or whatever other deck you want to build. We expect these cards to not only be popular in Commander, but in all casual formats as a way to help build your favorite tribal deck.
 
-![Kindred Discovery](http://media.wizards.com/2017/images/daily/cardart_C17_Kindred-Discovery.jpg)
+![Kindred Discovery](https://i.ormos.uk/30/c6/30c663628284c946bf43de7bd60bb6dc66dc38ad7a8737755dbd38a466d4c7cf.jpg)
 
 [Kindred Discovery](https://web.archive.org/web/20170823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindred+Discovery) | Art by [Lake Hurwitz](https://web.archive.org/web/20170823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 
@@ -245,7 +245,7 @@ A passive ability like this that works from the command zone has only ever shown
 
 However, this plays very different from Oloro. The key difference is this: Oloro works in any deck from the command zone, and provides something that increments a number in an uninteractive way rather than affecting cards you play. Coach, on the other hand, affects cards you cast—meaning you can interact with them—and forces you to build a deck that works with it instead of working in any deck. These are major differences that make coach play very differently from Oloro.
 
-![Edgar Markov](http://media.wizards.com/2017/images/daily/cardart_C17_Edgar-Markov.jpg)
+![Edgar Markov](https://i.ormos.uk/81/72/8172477cb1c8c73a0fbaa7e9bd6876815f1832d5f248ba4419c89bf47d341bbc.jpg)
 
 [Edgar Markov](https://web.archive.org/web/20170823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edgar+Markov) | Art by [Volkan Baga](https://web.archive.org/web/20170823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -338,7 +338,7 @@ These vary in length but provide the foremost thoughts about the person who owne
 
 Let's get started with Cats!
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170823_Cats.jpg)
+![](https://i.ormos.uk/9d/5a/9d5a878e07a4509b31b233662094be877b7be90623902e78c9836a4a8b774726.jpg)
 
 ## Cats – Mark Gottlieb
 
@@ -401,7 +401,7 @@ Cats aren't a go-wide deck. But there are multiple token-makers among existing C
 
 The Cat deck is weak at card draw and weak at flying defense. It can sometimes have a hard time breaking through a ground stall (particularly if its one big creature is chumped by tokens), but this hasn't often manifested in our games.
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170823_Dragons.jpg)
+![](https://i.ormos.uk/d0/b5/d0b5ac8d0ba5125caeef5ce66626a5726eb6e1e7930658a8a1ad421536735c65.jpg)
 
 ## Dragons – Ben Hayes and Bryan Hawley
 
@@ -440,7 +440,7 @@ I think it's important to include some defensive elements in this deck in additi
 
 **This deck should be highly effective in the mid to late game but should not consistently outclass the Wizards deck in the late game.**
 
-**![](http://media.wizards.com/2017/images/daily/FEAT20170823_Vampires.jpg)**
+**![](https://i.ormos.uk/f1/98/f198c547b0dbde2063bb2e5d9b212700c39ef0f793ad022eb7193b9f82a9746f.jpg)**
 
 ## Vampires – Gavin Verhey
 
@@ -480,7 +480,7 @@ At one point, the Vampire deck had three goad cards. Bryan did a great job of ke
 *   **The Vampire deck can run out of gas.** Because it does focus more on the midgame, occasionally Vampires can become empty-handed when the game goes long. Ensuring it has some card-draw engines like [Underworld Connections](https://web.archive.org/web/20170823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) or [Skeletal Scrying](https://web.archive.org/web/20170823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Scrying) is important to make sure it can push through damage and be relevant late game. This is one of the deck's biggest weaknesses.
 *   **The Vampire deck should not be overly complex.** This should be a deck that you can play pretty straightforwardly. That's not to say the deck can't have complex interactions to learn, but when you pick it up out of the box, most of what's going on should make sense to you.
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170823_Wizards.jpg)
+![](https://i.ormos.uk/51/67/5167728d67cee7478d61e8dd743ba92e3dd66552827a218c37242bdc111fba78.jpg)
 
 ## Wizards – Jules Robins
 

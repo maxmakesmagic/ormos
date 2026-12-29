@@ -64,7 +64,7 @@ Peters was able to keep his life total high with his blockers, but they eventual
 
 That is, until a [Murderous Redcap](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap), [Orzhov Pontiff](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Pontiff), and some [Darkblast](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) shenanigans started taking out any and all one- and two-drops from Berrios with relative ease.  Peters hadn’t found a [Birthing Pod](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) yet, but he was compensating well with the insane value creatures that the deck plays.
 
-![](http://media.wizards.com/2015/events/gpoma15/QF_berrios.jpg)
+![](https://i.ormos.uk/76/77/76779dd6ae5d81c14cc90bb40697c48e301646f0f850fa46c5c95c19fb063710.jpg)
 
 As control of the game slipped away from Berrios, he started to struggle with his lines of play.  After thinking about a certain play he said, “That’s not playing to win the game; How can I win?”  The board was much too clear for his liking, especially since Peters was still at 12.  And Berrios’s straits soon became dire.
 
@@ -72,7 +72,7 @@ When Peters killed Blue-Red Delver’s very last creature—in a long line of cr
 
 Erik Peters 1 – 0 Stephen Berrios
 
-![](http://media.wizards.com/2015/events/gpoma15/QF_peters.jpg)
+![](https://i.ormos.uk/7f/c9/7fc9889410c8d7e221a0b9f1a2dbb0f39c59f3d5c4d1612c56b3f49f6fc5a474.jpg)
 
 In the second game, a [Delver of Secrets](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) flipped early for Berrios, which threatened Peters right quick.  But he had a handful of cards ready and waiting for his opponent.  Peters started off with a [Birds of Paradise](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and went right into a [Chalice of the Void](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) with one charge counter.  If it resolved, this could mean death for Berrios.
 

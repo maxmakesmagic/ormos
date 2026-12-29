@@ -82,14 +82,14 @@ Facing only a pair of 1/4s, [Gearseeker Serpent](https://web.archive.org/web/201
 
 Brent Vos, like Bas Melis, was also playing in his very first Grand Prix Top 8. However, that didn't stop him and his teammates from beating international superstars *(14) Ondřej Stráský, (10) Paulo Vitor Damo da Rosa, and Shahar Shenhar.* Vos was waiting for his time to shine and this was his chance to steal the show. Since Melis had already lost his match, the pressure was on both him and Karsten to cause the upset.
 
-**![](http://media.wizards.com/2016/events/gprot16/gpRotterdam_T8_FinalsVos.JPG)**  
+**![](https://i.ormos.uk/f1/3c/f13cd12b37569aa34f3f9df26c7b8008e460ec3993fb0a1130242fee91fff54d.jpg)**\
 *The pressure is on Brent Vos to win his match.*
 
 However, things weren't about to get any easier for him, because seated opposite him was (12) Márcio Carvalho. The last time Carvalho played a Limited Grand Prix, it was in London a month ago and he went home the Champion. Naturally, the reigning Limited Master and World Championship finalist had high hopes at this point and anything less than a victory might just be very disappointing.
 
 “If I do end up winning this one, it means that I'm two-out-of-two in *Kaladesh* Limited. It will make me happy beyond words that I achieved it with Javier and Luis.” 
 
-![](http://media.wizards.com/2016/events/gprot16/gpRotterdam_T8_FinalsCarvalho.JPG)  
+![](https://i.ormos.uk/16/c6/16c651d4d1f56c1633c51240c5d2e53a5e42d88bd3c3cd1e5cbad5777bbb70df.jpg)\
 *Márcio Carvalho is not happy with his deck and tries his best to stay in the game.*
 
 His Blue-Green deck, however, looked far from satisfactory. Not even close. Aside from [Rashmi, Eternities Crafter](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter), there wasn't really any business going on. His two and three drops were lackluster and unexciting and he had a lack of removal or good combat tricks. Double [Wild Wanderer](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Wanderer) could accelerate him into...
@@ -124,7 +124,7 @@ Frank Karsten once shared that “he would like to win a Grand Prix at least onc
 
 Despite the Hall of Famer's decorated career and reputation, it was difficult to imagine that he had yet to capture a title. In recent times, Karsten had become a steady fixture on the coverage team, which meant that he had less opportunities to compete. After a respite of over a decade, Karsten found himself his 7th lifetime Top 8. Naturally, a lot of spectators and fans were rooting for him to secure a long-awaited victory. However, Karsten admitted that his Black-Red deck wasn't fantastic.
 
-**![](http://media.wizards.com/2016/events/gprot16/gpRotterdam_T8_FinalsKarsten.JPG)**  
+**![](https://i.ormos.uk/d4/27/d42781f0bd83290a488e739208757777f082f9681f9904d10fbfe452b7b0b9ad.jpg)**\
 *Frank Karsten tries very hard to beat the Black-Red mirror.*
 
 “My deck is definitely not great but it is pretty similar to what I've been playing all weekend. You know, a bunch of random creatures with some removal and tricks. I just need to be careful and make sure to optimize the combat step for the best chance of winning. Anyway, my goal was to get them (Brent and Bas) to the Top 4 and qualify them for the Pro Tour. No matter what happens, I'm happy to be able to go with them.”
@@ -145,7 +145,7 @@ The Black-Red mirror was more about attrition and having durable creatures. With
 
 However, Dominguez recruited [Foundry Inspector](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Inspector) to enable a four-mana [Ballista Charger](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ballista+Charger) the next turn. The ability to ping away small creatures while being a large beatstick was crucial in this matchup. When Karsten added [Wayward Giant](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayward+Giant) to the board, Dominguez was happy to crew the Vehicle and force the trade, reducing Karsten's side to a single Thopter token.
 
-**![](http://media.wizards.com/2016/events/gprot16/gpRotterdam_T8_FinalsDominguez.JPG)**  
+**![](https://i.ormos.uk/cc/95/cc95d810e1eeffbf248176cca441dd9648c0eb436c327237d0c536e9a40f855c.jpg)**\
 *Salvatto assisted Dominguez in assessing the complicated board state.*
 
 Dominguez reloaded with [Thriving Grubs](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thriving+Grubs), [Aethertorch Renegade](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethertorch+Renegade) and [Spireside Infiltrator](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spireside+Infiltrator) and Karsten tried to hold the fort with a 5/4 [Ambitious Aetherborn](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambitious+Aetherborn). When Karsten added [Weldfast Monitor](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weldfast+Monitor) to the board, Dominguez destroy it with [Ruinous Gremlin](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Gremlin). Thereafter, he crashed in with a 4/3 Thriving Grub and [Spireside Infiltrator](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spireside+Infiltrator), which Karsten traded away with his entire board. A replacement 5/4 [Ambitious Aetherborn](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambitious+Aetherborn) took down [Foundry Inspector](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Inspector), but an activation from [Aethertorch Renegade](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethertorch+Renegade) finished things off.
@@ -158,5 +158,5 @@ The flurry of exchanges in Red-Black was incessant, until it was Dominguez's [Th
 
 [Multiform Wonder](https://web.archive.org/web/20161113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Multiform+Wonder) made its grand appearance once more and Dominguez swung with his entire team. Carvalho and Salvatto watched Karsten's face in suspense and only heaved a sigh of relief when he extended his hand. With that, trio of Dominguez, Salvatto and Carvalho erupted from their seats and exchanged congratulatory hugs.
 
-**![](http://media.wizards.com/2016/events/gprot16/gpRotterdam_T8_Winners.JPG)**  
+**![](https://i.ormos.uk/4c/50/4c50cb9ee88670391036ef4961e1c5c2284302aaf2af397c5db07b56ec6b4bcb.jpg)**\
 *Congratulations to Javier Dominguez, Márcio Carvalho, and Luis Salvatto, the winners of Grand Prix Rotterdam 2016!*

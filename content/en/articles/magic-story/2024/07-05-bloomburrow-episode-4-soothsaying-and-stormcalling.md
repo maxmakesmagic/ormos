@@ -318,7 +318,7 @@ True to his assertion, dark clouds massed above. Instead of rolling in like a pl
 
 A giant creature hovered in the air, purple lightning crackling across its body. It resembled the Sun Hawk in that both were birdlike. This monster, however, had four wings instead of two, the ends webbed like a batfolk's, a crest on its head like some she'd seen on lizardfolk. The feathers on its back were mud-colored, as were its coverts, but the primaries and secondaries were white, the tail striped. Its sharp talons looked large enough to carry off even Hugs with little difficulty.
 
-![Bloomburrow art by Victor Adame Minguez](https://media.wizards.com/2024/images/daily/z0xv4t02bpoo.webp) 
+![Bloomburrow art by Victor Adame Minguez](https://i.ormos.uk/b8/c7/b8c7bc23700f954cd8bcbcb7c5e4aa9ebb4927ebf91372654dc90e9ac4fb5d2e.webp)
 
 Art by: [Victor Adame Minguez](https://web.archive.org/web/20240705000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Victor%20Adame%20Minguez%22]) 
 
@@ -360,7 +360,7 @@ Another pass, and this time Zoraline vocalized a haunting glissando that seemed 
 
 Ral's blue-gray eyes crackled with power that rippled along the length of his black fur, collecting in his bracer. Up in the whirling clouds, a flash of light was chased by an ominous rumble.
 
-![Bloomburrow art by Chris Seaman](https://media.wizards.com/2024/images/daily/cjwmjhd05m3h.webp) 
+![Bloomburrow art by Chris Seaman](https://i.ormos.uk/aa/01/aa01506cb3e5238cd360a8223f1b0b66cb4b38c00bb6a5874dff18dba804804e.webp)
 
 Art by: [Chris Seaman](https://web.archive.org/web/20240705000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Seaman%22]) 
 

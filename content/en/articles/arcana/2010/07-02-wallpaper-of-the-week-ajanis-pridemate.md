@@ -67,7 +67,7 @@ This week's wallpaper features Svetlin Velinov's Ajani's Pridemate artwork from 
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/b0/fb/b0fb9effcacd151087b01428e8ec6299e23f2beda5fc4884674ccfa6521eeb7e.jpg"><img alt="Ajani's Pridemate" src="http://media.wizards.com/images/magic/daily/arcana/485_thumb.jpg" title="Ajani's Pridemate"></a>
+    <a href="https://i.ormos.uk/b0/fb/b0fb9effcacd151087b01428e8ec6299e23f2beda5fc4884674ccfa6521eeb7e.jpg"><img alt="Ajani's Pridemate" src="https://i.ormos.uk/5f/15/5f15a4c9b7ebc712761563df142813d33a14bdee867a0d8f950f58a034a48338.jpg" title="Ajani's Pridemate"></a>
     <ul>
       <li><a href="https://i.ormos.uk/fb/2c/fb2c3ab25b3b5eebe23ac6b82ac772d4848a4824f4c4596fea241451bc87a9ac.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/b0/fb/b0fb9effcacd151087b01428e8ec6299e23f2beda5fc4884674ccfa6521eeb7e.jpg">1280x960 pixels</a></li>

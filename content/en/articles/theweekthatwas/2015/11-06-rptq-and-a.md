@@ -82,7 +82,7 @@ Coming into the tournament, both Chin and Auger would have gladly signed up for 
 
 "I knew that the tournament would be really hard, so my morale wasn't affected by the two losses," said Chin. "It might have even helped me, because at that point, I was focused only on my next match and all the goals I had set were out the window already. I wasn't even looking at my overall score. I didn't feel any stress or pressure the entire tournament."
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151106_Chin.jpg)
+![](https://i.ormos.uk/47/19/47192aebfd340194e07fe486b60e30c0e2608993bde77d5c161be939a8f264d5.jpg)
 
 *Ricky Chin plays in a feature match at Pro Tour* Battle for Zendikar.
 
@@ -114,7 +114,7 @@ Ben Moir has been playing *Magic* since *Darksteel*, and believed this was the s
 
 "Out of the about 60 people there, the most recognizable player was Lucas Siow, the one person I would prefer not to have to play. I've been somewhat out of the loop concerning Modern, so a friend of mine who's already qualified for Atlanta gave me his [Splinter Twin](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) list. The deck looked great, and performed great, except when all four Twins got clogged in my hand—I lost a lot of Game 1s."
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151106_Moir.jpg)
+![](https://i.ormos.uk/3b/64/3b640f46348d6c1a84b792fc35720246d368c7ae2b59ec4f105456f86991be42.jpg)
 
 *Ben Moir*
 

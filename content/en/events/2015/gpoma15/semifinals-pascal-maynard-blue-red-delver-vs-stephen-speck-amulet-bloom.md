@@ -72,7 +72,7 @@ Stephen Speck powered through the first game on the back of Titans and a strong 
 
 Stephen Speck 1 – 0 Pascal Maynard
 
-![](http://media.wizards.com/2015/events/gpoma15/SF_speck.jpg)
+![](https://i.ormos.uk/20/46/204662637f887fde5a048c49ff959872949f437a0545fa705cb084fc4eceaab7.jpg)
 
 Maynard began the second game with his favorite start—turn-one [Goblin Guide](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide).  If he wanted to kick the legs out from under this Amulet deck, he would also have to apply steady pressure up top.  [Goblin Guide](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) helped that immensely.
 
@@ -86,7 +86,7 @@ Thought that would have taken awhile, thanks to some other creature friends, May
 
 Stephen Speck 1 – 1 Pascal Maynard
 
-![](http://media.wizards.com/2015/events/gpoma15/SF_maynard.jpg)
+![](https://i.ormos.uk/fc/1f/fc1ffddfc5ab6c39c7e48c52f4cc62661479f0247b15ba30c919a4dc35a0d289.jpg)
 
 Maynard was riding high off his last win, and went even higher after the third game started.  “Trusty, trusty Delvers,” Maynard said as he revealed a [Lightning Bolt](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) going into his second turn.
 

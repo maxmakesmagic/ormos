@@ -83,7 +83,7 @@ New cards entered the format, most notably [Arclight Phoenix](https://web.archiv
 
 If you want to dive much deeper into Modern Grand Prix results, I refer you to my coverage colleague [Tobi Henke](https://www.channelfireball.com/author/tobi-henke/). Over the last few months, he has collected and analyzed a ton of Modern metagame and matchup data. One infographic I particularly enjoyed is this Day One metagame evolution over five Grands Prix.
 
-![alt text](https://media.wizards.com/2019/images/daily/CG20190423_CFB-Meta.jpg)
+![alt text](https://i.ormos.uk/7d/a6/7da61bb2800079e21c35cdfb1ac62b6d7aeaad61eec0ecb8943f9f38122cd4e7.jpg)
 
 *Source:* [*ChannelFireball*](https://www.channelfireball.com/articles/modern-developments-from-port-to-bay/) *and Tobi Henke*
 

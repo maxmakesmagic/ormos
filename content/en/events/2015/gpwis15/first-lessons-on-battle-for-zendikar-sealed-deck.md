@@ -60,7 +60,7 @@ Rich Hagon, longtime competitor but more often coverage staff for Grand Prix and
 
 “There are three ways for me to be super efficient about playing Sealed Deck,” Hagon explained. “Phase one is where I’m spellslinging for Chimera in Beeston, Nottingham. I played against 40 different Sealed decks. Players in the store would just come and play against me with every sort of power and pace and style of deck. People don’t know what’s going on day one but you get to see them all in action. No one’s been told you can’t play with this card. You really see it all.”
 
-![](http://media.wizards.com/2015/events/gpwis15/gpmadison15_HagonSealed_sm.jpg)  
+![](https://i.ormos.uk/4a/83/4a830ed4169b9b4aacc1aaecd300cdacf8261041c9d7dca32edfd67d98f793d0.jpg)\
 *Commentator Rich Hagon spent hours preparing with Battle for Zendikar Sealed Deck, bringing dozens of pools and decks with him to Grand Prix Madison.*
 
 “Phase two is simple: Magic: The Gathering cards are purchasable,” Hagon said. “By buying packs and building decks over and over and over you are start seeing patters in colors, seeing the same cards that don’t make the cut, the automatic inclusions, cards that would work if they cost one mana less. Gradually what you develop is almost like a flow chart since you’re going to go through the fundamentals every time by sheer brute force.”

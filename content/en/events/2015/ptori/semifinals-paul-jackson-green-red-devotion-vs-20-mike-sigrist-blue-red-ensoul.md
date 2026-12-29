@@ -70,7 +70,7 @@ Chung cheered on Jackson, while the kiwi sported his "I \[heart\] Taylor Swift" 
 
 The match-up, both players agreed, was in the Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) deck's favor. But that didn't stop Paul Jackson and his Green-red Devotion deck from taking down Stephen Berrios in the quarterfinals. All it took was some solid plays, and some decent draws.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_sf_jackson_sigrist.jpg)  
+![](https://i.ormos.uk/62/5a/625abcc5973179fb0fe1d87a8768a2c522166f642b782f27e22450eaa533f33d.jpg)\
 *Both players had big things ahead of them with a win. For Paul Jackson, it was Platinum in the Pro Tour Players Club. For Mike Sigrist, it was the 2014-15 Player of the Year title.* 
 
 After they shuffled the cards up, Sigrist made one last appeal to Jackson. "C'mon now, who do you want to win? Me or EFro?" They two smiled, and were soon down to playing.
@@ -85,7 +85,7 @@ Jackson started with his regular mana producers—passing his second turn with t
 
 But as always, Jackson had more ways to get mana. Both [Nissa, Vastwood Seer](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) and [Courser of Kruphix](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) pushed things forward for Jackson, albeit slightly slower than usual. He was staving off Sigrist's assaults, until the American's draws gave him the power he was looking for.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_sf_jackson.jpg)  
+![](https://i.ormos.uk/68/df/68dfbd025a4905f9e7ec8eeb75999b128ee344e4328121bf7b612e0c795f3c0b.jpg)\
 *Jackson powers out whatever mana he can, as his only game-plan in this match-up is to cast his big spells as soon as possible.* 
 
 Though the [Hangarback Walker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) died early, its two progeny and the Revoker were trading around two freshly drawn [Ghostfire Blade](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade)s, attacking Jackson at his weakest angle: the air. He started taking giant chunks out of Jackson's life total. And with the Australian comparatively strapped for mana, there wasn't much he could do in return.
@@ -98,7 +98,7 @@ But Sigrist worried, and rightfully so, that Jackson might drop a [Nykthos, Shri
 
 The next turns took almost as long has the rest of the game. Each player ruthlessly calculated potential damage and potential mana. It was mesmerizing; Sigrist kept moving his hands off and on cards, picking them up and putting them down, touching in front of them and behind them, and almost laying his last card onto the table before picking it back up. You were almost able to actually see his brain working through everything.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_sf_sigrist.jpg)  
+![](https://i.ormos.uk/36/55/36555ffccbf3342f04408eb4af5650038dec368b28d8f7dc356723bfaeee9ce5.jpg)\
 *Sigrist's deck provides a relentless air assault.* 
 
 In the end the game came down to damage. Sigirst had it in the air, and Jackson had no way to stop him.

@@ -99,7 +99,7 @@ You want it even easier? Picture this board situation for a minute: One of your 
 
 *As a public service announcement, I do want to note a couple of things about Chandra's ultimate. The first 6 damage comes from her. If one of your opponents has a way to avoid taking the 6 damage (i.e. protection from red), they don't get an emblem. This can really sour your plans, so take care. The second thing is that it is the emblem doing the damage on upkeep, and that is a colorless source. All that protection does your opponents no good if you can give them the emblem.* 
 
-![](http://media.wizards.com/2015/images/daily/SF20150804_ThanksB.png)
+![](https://i.ormos.uk/09/1f/091f7d77e9e6618256dd864117af5cb065a6c6a54685304669509eaeb6ee8b0f.png)
 
 *Thanks.*
 

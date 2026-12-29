@@ -53,7 +53,7 @@ render_recovery: []
 ---
 The past two weeks of Command Tower have been an exception for the series. It has been my voice and my perspective [explaining the format](/en/articles/command-tower/2014/11-06-welcome-to-level-one-hundred) and how [decks in it can be built](/en/articles/command-tower/2014/11-13-level-one-hundred-building-decks).
 
-![](http://media.wizards.com/2014/images/daily/cardart_misdirection_cns1.jpg)
+![](https://i.ormos.uk/55/81/55817245cad064ad8cba3c8a86c26ce8ffab31ed9c1d8c2d492e2f95cffec212.jpg)
 
 [Misdirection](https://web.archive.org/web/20141120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misdirection) | Art by [Matthias Kollros](https://web.archive.org/web/20141120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Matthias%20Kollros%22])
 

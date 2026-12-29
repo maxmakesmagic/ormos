@@ -73,4 +73,4 @@ Rich Hagon and Brian David-Marshall take a look back at the big stories from [Pr
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Left_Button_02_Static.png)](https://web.archive.org/web/20131102150611/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Right_Button_03_Static.png)](https://web.archive.org/web/20131022051752/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)
+[![](https://i.ormos.uk/7a/93/7a935cf42e3294704f74d05e319512e455356aa1d9edfc6b0431b6db4de24590.png)](https://web.archive.org/web/20131102150611/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo) [![](https://i.ormos.uk/f4/78/f4781f917a6a30b39a3f22aa5b85a3cb819f19cd9d06698398950f3542f2da8e.png)](https://web.archive.org/web/20131022051752/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)

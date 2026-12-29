@@ -97,13 +97,13 @@ Welcome to the second part of the Planeswalker's Guide to Kaldheim. If you misse
 
 # AXGARD
 
-![Strip Mine on Fire](https://media.wizards.com/2020/images/daily/L4gE1RHc3O.jpg)
+![Strip Mine on Fire](https://i.ormos.uk/c8/cf/c8cfb7a636d1d6c44b7a192d72bd40521b1f43da30e288d2092dcdd3871c985a.jpg)
 
 Axgard is marked by three distinct mountain ranges, separated by rocky flatland where hardy golden grasses grow in the warm season. There are few trees, and from the surface, there is little evidence that anyone lives there save the mountain lions, goats, and raptors that make their homes on the barren slopes. But in some places, the sounds of industry can be heard ringing through the air, and on closer inspection, explorers might see a flash of metal, a glimpse of one of eight golden doors built into the mountainsides.
 
 The fabled dwarven City of Eight Doors can be accessed only through these golden doors, and the doors are opened to the surface only in cases of dire emergency. No invaders from this realm or any other have ever breached the city; it is widely considered impregnable. Would-be raiders would have to cross miles of rugged mountains to even reach one of the entrances, and the doors are heavily warded against both magical and physical damage.
 
-![Axgard Armory](https://media.wizards.com/2020/images/daily/realmart_axgard_28Ysd2UdSs.jpg)
+![Axgard Armory](https://i.ormos.uk/e3/69/e369b18fbbd0dcb7a0fe8d7df0fc5c3ff80051b542ca12177edefde915414af6.jpg)
 
 Axgard Armory | Art by: [Cliff Childs](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cliff%20Childs%22%5D)
 
@@ -115,7 +115,7 @@ The sculpted pillars and walls of the dwarven halls are inlaid with gold that gl
 
 ## The Dwarves of Axgard
 
-![Dwarf Berserker Token](https://media.wizards.com/2020/images/daily/c4rd4r7_cZhTlIT5Hb.jpg)
+![Dwarf Berserker Token](https://i.ormos.uk/33/a2/33a204618c42c2f68b1301098b3239f7466ecb3194d5413bf2b4424261a59a9a.jpg)
 
 Dwarf Berserker | Art by: [Olivier Bernard](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Olivier%20Bernard%22%5D)
 
@@ -149,7 +149,7 @@ An unfinished saga foretells the near destruction of the City of Eight Doors by 
 
 # GNOTTVOLD
 
-![Stone Pillars in Forest Golden Hour](https://media.wizards.com/2020/images/daily/gXY8VMjPTu.jpg)
+![Stone Pillars in Forest Golden Hour](https://i.ormos.uk/af/fb/affbc68bf0dbe40ebe366587aebdb1cafbef3ee237b736f620e98581bfcfc6ab.jpg)
 
 The unspoiled wilds of Gnottvold are marked only by the overgrown ruins of the ancient giants and occasional crude wooden shelters built by trolls. The Hamundar Forest is a dense, primordial wood made up of towering trees and lush undergrowth. In one sacred site deep in the forest, called Karo Glade, a cluster of weathered standing stones is encircled by a ring of the largest, oldest trees in the realm. These stones are believed to predate even the giants' long-lost civilization.
 
@@ -161,7 +161,7 @@ The ancient ruins of Gnottvold provide some degree of shelter to two distinct va
 
 ## Hagi Trolls
 
-![2 trolls concept](https://media.wizards.com/2020/images/daily/5HWm0tZ91f.jpg)
+![2 trolls concept](https://i.ormos.uk/af/1c/af1c6a41dd903243b73bb061e4974a4eceda295cc748e8086122d5a8661c7253.jpg)
 
 Hagi trolls are both smaller and meaner than the Torga, although some Hagi can grow to impressive sizes. They aren't particularly intelligent, and their motivations are basic and primal: get the most food, have the best lair, find the best stuff. To that end, they travel in loose packs and sleep in crowded warrens, but their foul tempers mean that squabbles and feuds are common.
 
@@ -171,7 +171,7 @@ Mostly, the Hagi fight hand-to-hand or with pieces of ancient weapons. If they n
 
 ## Torga Trolls
 
-![1 troll with boardwalk](https://media.wizards.com/2020/images/daily/1F2VFoUNs4.jpg)
+![1 troll with boardwalk](https://i.ormos.uk/d4/c5/d4c5f9caeffda51dd3273ada92f25141ef11424deb722ebbecf716a8ed366509.jpg)
 
 The Torga make their homes in overgrown ruins, particularly in the dense Hamundar Forest. They tend to stay in small family groups, clashing regularly with other groups over territory and food sources. Unlike the Hagi, they are shamanistic and deeply connected to the natural world, many of them skilled with nature and healing magic. Because of this connection to nature, the Torga are incredibly strong and resilient with remarkable regenerative abilities. They are highly protective of the Hamundar Forest and will attack Hagi who venture into it. Repelling outsiders is one of the only things that can motivate different family groups to work together.
 
@@ -181,7 +181,7 @@ Eventually, plants grow over them until it's hard to tell where the Torga ends a
 
 # IMMERSTURM
 
-![Stormy coast w/ vignette](https://media.wizards.com/2020/images/daily/HwaHxhNI6Y.jpg)
+![Stormy coast w/ vignette](https://i.ormos.uk/50/47/504774e917a348597c7589014ec67ad8312010e5bba85367d7e31f6b77987ef3.jpg)
 
 Immersturm is a land of fire, demons, and constant warfare. As lightning crashes in the sky, demonic raiders sail flaming ships across burning seas, scouring the realm for routes into other realms they can pillage. The gods have placed powerful runic wards around Immersturm to keep the demons trapped and prevent them from causing havoc elsewhere, but the wards aren't perfect, and it's only a matter of time until the demons find another way out.
 
@@ -195,7 +195,7 @@ When demon raiders have managed to plunder other realms, they deposited their sp
 
 ## Demons
 
-![Demon Concept](https://media.wizards.com/2020/images/daily/F8PplhA8u0.jpg)
+![Demon Concept](https://i.ormos.uk/ae/29/ae29972b3e269eb96d19e1ab19f89fd099949ab7fa0bcc2f4f75d7298051e963.jpg)
 
 Immersturm's demons are vicious Viking raiders with an unrivaled thirst for destruction. Since the gods laid down the runes that trapped them in the realm, rival demon jarls and their savage legions have been battling constantly, furiously, on the Fields of Elskul. When they're not busy tearing each other apart, the demons search hungrily for any opportunity to raid other realms. Demon society is divided into legions, each led by a powerful leader known as a Slaughtermaster. Black-aligned demons are conquerors who want to spread fear and terror as they claim other realms for themselves. Red-aligned demons are hellbent on destruction and pain and want to burn everything to the ground and slaughter everyone they find.
 
@@ -203,7 +203,7 @@ The Einir (the gods who birthed the elven race) sealed the demons into Immerstur
 
 # ISTFELL
 
-![Blue green world tree roots](https://media.wizards.com/2020/images/daily/GlbAHzRJ7Q.jpg)
+![Blue green world tree roots](https://i.ormos.uk/f4/ad/f4adce008c7210af796c95e6f9ccc051b00965648a17655fb7b4c25049ba1f58.jpg)
 
 Istfell is the mist-shrouded realm at the base of the World Tree, a vast plain ringed by a fastmoving river and a towering stone wall. The plain is dotted with bottomless wells and white-stone cairns whose origin and significance are lost to the ages. Looming overhead is the unfathomably huge bulk of the World Tree, whose dangling roots plunge into the realm. Occasional aurora light from the Cosmos breaks through the ever-present gloom and dances across the sky, but its brilliance is muted by the unending fog, which grows thicker and thicker toward the center of Istfell. The spirits of animals, monsters, and most people come to Istfell when they die and spend eternity in aimless imitation of mortal life.
 
@@ -211,7 +211,7 @@ The plains of Istfell are encircled by the bone-chilling waters of the Vangir Ri
 
 ## Spirits
 
-![Usher of the Fallen](https://media.wizards.com/2020/images/daily/c4rd4r7_okvp5isZMT.jpg)
+![Usher of the Fallen](https://i.ormos.uk/8b/20/8b203ee716e0b09fe29b0ceb40e7b43c2d16ebe38899a28b79a8a3a1a2a7f053.jpg)
 
 Usher of the Fallen | Art by: [Anastasia Ovchinnikova](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anastasia%20Ovchinnikova%22%5D)
 
@@ -223,7 +223,7 @@ Many spirits retain the memories of their lives, but they have lost all passion 
 
 ## The Gods' Hall
 
-![building on ice angled](https://media.wizards.com/2020/images/daily/OBOqE3QBaz.jpg)
+![building on ice angled](https://i.ormos.uk/9e/a0/9ea011801c920b51294c102f0e8aa10492705f635bc91f8d2cd5c8aa9d64122f.jpg)
 
 The only other structure in Istfell is the magnificent Gods' Hall, which is a new addition to the realm. How it got there is a saga unto itself.
 
@@ -239,7 +239,7 @@ The gods keep saying they should move it back to the Gods' Realm, but some sort 
 
 # KARFELL
 
-![Frozen sea palisade](https://media.wizards.com/2020/images/daily/Fg3je8i0pF.jpg)
+![Frozen sea palisade](https://i.ormos.uk/d2/28/d228ba4f8b465cad54e7365b077eee02b4085e15e024aa7036ba597d1f074668.jpg)
 
 Frigid seas lash against glacier-covered shores in the harsh realm of Karfell. Long ago, this realm was ruled by dynasties of High Kings and Queens in a contorted web of alliances, vassal states, and mighty fortresses, but only the shadows of those glory days remain. Now, the fortresses are crumbling and half-buried in snow, and almost all the realm's current inhabitants are undead. These zombies, known as draugr, retain the intelligence and memories they had in life, and they give their allegiance to Narfi, the Last High King of Karfell.
 
@@ -255,13 +255,13 @@ The inland heights of the Skybreen Mountains are a brutal habitat for Karfell's 
 
 ## Brinebarrow
 
-![interior architecture silhouetted in teal light](https://media.wizards.com/2020/images/daily/L0Rip8vbqO.jpg)
+![interior architecture silhouetted in teal light](https://i.ormos.uk/38/b1/38b1b3a2420572baa033d7ac67cfb969998235eaa989bfc846a4cc6a94958ae0.jpg)
 
 The treasure vaults of ancient Brinebarrow are said to be so fabulous, they have become a byword for great wealth throughout the realms. Yet, curiously, no raider has ever returned with more than a few coins from this hoard. Most who seek Brinebarrow don't return at all. The rest come home with tales of incredible treasure hoards, but they might describe the jeweled goblets they stole and then display nothing more than tarnished old cups.
 
 ## Draugr
 
-![Grim Draugr](https://media.wizards.com/2020/images/daily/c4rd4r7_k4Vt3v1hdJ.jpg)
+![Grim Draugr](https://i.ormos.uk/2f/60/2f606322875c3b3f23c36a52b0a4e37ba5185ec3f5df0f5da3a41ab28994815b.jpg)
 
 Grim Draugr | Art by: [Grzegorz Rutkowski](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Grzegorz%20Rutkowski%22%5D)
 
@@ -273,7 +273,7 @@ The draugr maintain the noble houses and strict class hierarchy that was establi
 
 # LITTJARA
 
-![Windows Pipes Trees](https://media.wizards.com/2020/images/daily/b5oM2IdWQu.jpg)
+![Windows Pipes Trees](https://i.ormos.uk/73/9f/739f4e284e5614836787faf7092d4cbc114874ced3759486e09c58122c72ba10.jpg)
 
 Littjara is a mysterious realm of lakes and pine forests where reality seems as mutable as the shapeshifters who dwell there. Trunks of trees change direction abruptly, the surface of a lake curves upward into a bowl, aquatic plants grow naturally into unexpected patterns. Visitors might see the smoke of a campfire wafting into the air but arrive at the spot only to find a fawn lying in the grass with no campsite to be seen.
 
@@ -283,7 +283,7 @@ The barriers that divide the realm from the Cosmos are far thinner than they are
 
 ## Pentafjord Lake
 
-![Pipes Trees and Mossy Stream Bank](https://media.wizards.com/2020/images/daily/KzCbcG443V.jpg)
+![Pipes Trees and Mossy Stream Bank](https://i.ormos.uk/39/d4/39d4b6a724c9815594aa08596894bf90be4669ff0bc71ac184fa405147c9e074.jpg)
 
 When the Einir, the ancient elven gods, created the realm that would become Littjara, their interference marked the land indelibly. An enormous depression—miles wide, shaped like a hand, and full of fresh, clear water—is one of the few parts of Littjara that always remains the same. Faint prismatic lights, echoes of the Cosmos aurora, dance beneath the water's surface.
 
@@ -291,7 +291,7 @@ At the end of their lives, all shapeshifters are drawn to return to Littjara, wh
 
 ## Shapeshifters
 
-![Realmwalker](https://media.wizards.com/2020/images/daily/cardart_KHM_Realmwalker.jpg)
+![Realmwalker](https://i.ormos.uk/d9/02/d902d6a30721c8701ca6978cba6000512fdf2c5e7e31f5cb70bc1cd2dcb9d639.jpg)
 
 Realmwalker | Art by: [Zack Stella](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -321,7 +321,7 @@ The people who settled in this new land took on its shifting characteristics; ov
 
 # SKEMFAR
 
-![hollow log with shed snakeskin and tiny faerie](https://media.wizards.com/2020/images/daily/x6dYYa0kLP.jpg)
+![hollow log with shed snakeskin and tiny faerie](https://i.ormos.uk/ea/d5/ead5b37b02258618fb87e69e2c222ef2c2f10d478a15572fae3f029eec76491a.jpg)
 
 Skemfar is a shadowy realm where towering trees block any view of the sky and vast peat bogs hide the remnants of ancient battles among the gods. Seven massive trees hold the losers of those battles forever bound, and their ancient halls now provide homes for their distant descendants, the elves. Tunnels bored by the great Cosmos Serpent wind through the ground. The air is redolent with the smells of life and decay, and the weight of uncounted ages hangs heavy.
 
@@ -331,7 +331,7 @@ The largest elf settlement is Jormund, an ancient city built when the elves were
 
 ## Jaspera Trees
 
-![big tree with fuschia and purple leaves](https://media.wizards.com/2020/images/daily/PEMtfwAI7h.jpg)
+![big tree with fuschia and purple leaves](https://i.ormos.uk/a2/e2/a2e2ddcccbed105e80bbe4473ca18be5c98af2503ea24c45af47dfe54783c627.jpg)
 
 Seven towering trees scattered across Skemfar's wide forests are said to be prisons where the Skoti imprisoned the surviving leaders of the Einir, setting them as a warning of what happens to those who challenge their divine authority. The entombed Einir are now one with the trees that bind them, and the elves revere the trees as if they were their ancient leaders. Each of the trees has unique magical properties based on the god imprisoned within: one produces fruit that can heal any illness and close any wound, another produces wood that can't be cut or broken (except when the god inside decides to give a branch to a worthy supplicant). Harald, king of the elves, claims to have received a vision of a united elf dynasty when he ate the fruit of a Jaspera tree and slept beneath its boughs.
 
@@ -341,7 +341,7 @@ The elves revere Koma, the Cosmos Serpent. In ancient times, they say, the serpe
 
 ## Elves
 
-![Elderleaf Mentor](https://media.wizards.com/2020/images/daily/c4rd4r7_xGat7MNMoA.jpg)
+![Elderleaf Mentor](https://i.ormos.uk/1e/d6/1ed67d36ab1232565119296395b06bf5df455c7aec472f51cbffcd854a0c5ce7.jpg)
 
 Elderleaf Mentor | Art by: [Zoltan Boros](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zoltan%20Boros%22%5D)
 
@@ -355,7 +355,7 @@ When the Einir were defeated, Alrund took their seven surviving leaders and impr
 
 ## The Elf-King
 
-![Harald, King of Skemfar](https://media.wizards.com/2020/images/daily/c4rd4r7_fEmD36XasG.jpg)
+![Harald, King of Skemfar](https://i.ormos.uk/1b/7b/1b7b218f71c2679e85f856728a89c0952263090c930e2380dac85611e44b5a40.jpg)
 
 Harald, King of Skemfar | Art by: [Grzegorz Rutkowski](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Grzegorz%20Rutkowski%22%5D)
 
@@ -365,13 +365,13 @@ Under Harald's leadership, the elves are held together by a shared desire to rec
 
 # STARNHEIM
 
-![Docks of Starnheim](https://media.wizards.com/2020/images/daily/myr0a7Qc1k.jpg)
+![Docks of Starnheim](https://i.ormos.uk/68/b1/68b186955d8813e52c976a1cab5eee556445cc98df9c172b1ff9937f03d5bcfb.jpg)
 
 The lofty realm at the top of the World Tree is Starnheim, home of the Valkyries and the honored dead. Carved longships drift silently across a glassy black lake until they reach the central structure: the cavernous Hall of the Valkyries, woven from the living branches of the World Tree. A mystical glyph, the Light of Starnheim, shines overhead like the sun at its zenith and sends its light cascading down the World Tree to every realm.
 
 ## Hall of the Valkyries
 
-![Glowing Rafters of Starnheim](https://media.wizards.com/2020/images/daily/V5RThX8Hxh.jpg)
+![Glowing Rafters of Starnheim](https://i.ormos.uk/3d/dd/3ddd155fa2ca7e04d6e328dfab73f65de9438e5ee78b61a29988adbc11714cd3.jpg)
 
 Ancient, elaborate, and pulsing with magic, the longhall at the heart of Starnheim is awe-inspiring. Woven from the uppermost branches of the World Tree where they rise from the lake, the hall seems to float on the surface. Inside, roiling clouds form the ceiling, changing from white to gray to thunderous black depending on the amount of conflict in the lower realms. The vast hall is expansive enough for every worthy person who ever lived to sit at the long table and partake in the eternal feast; however many new souls arrive, the building never feels full and the mead never runs dry.
 
@@ -381,7 +381,7 @@ Everyone who is welcomed into the Hall of the Valkyries is granted the gift of s
 
 ## Valkmir and the Yetta Docks
 
-![Angel of the Docks](https://media.wizards.com/2020/images/daily/fmdHR0ntGu.jpg)
+![Angel of the Docks](https://i.ormos.uk/cb/2d/cb2d5e8f9ea6964358a6f30a60e80d30f09a659fea8c7b45a4f0481a85c99ac7.jpg)
 
 The smooth, flat surface of the realm appears to be a glassy black lake, but in fact, the "water" is not water at all. The First Saga calls it Valkmir, the blood of the first Valkyrie who died during the creation of the world. From this lake, all Valkyries were birthed. Depending on who wields it, the powerful magic of Valkmir can heal or destroy.
 
@@ -389,7 +389,7 @@ A network of wooden docks surrounds the Hall of the Valkyries, decorated with ca
 
 ## Valkyries
 
-![Eradicator Valkyrie](https://media.wizards.com/2020/images/daily/c4rd4r7_pa6oVGmwDB.jpg)
+![Eradicator Valkyrie](https://i.ormos.uk/85/95/8595627dbc8b603f87cb62a49baa4b80d6616c312c3452d7045ff3a5e2e8db2f.jpg)
 
 Eradicator Valkyrie | Art by: [Tyler Jacobson](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -413,7 +413,7 @@ On the other hand, Valkyries readily fly to battle against demons. Demons are ab
 
 # SURTLAND
 
-![Ice and lava](https://media.wizards.com/2020/images/daily/ImNP1ZvgU0.jpg)
+![Ice and lava](https://i.ormos.uk/77/61/776115e4f1e84b8ea2f9b216d5a802e2e9f6a55e3b08e67a5d744a3f843d3067.jpg)
 
 Wintry Surtland is a realm of constant turmoil. Volcanoes burst through snow and ice to form new mountains as the bitter cold freezes steaming geysers into sprays of ice shards. Earthquakes and eruptions reshape the landscape almost daily. Avalanches of snow and broken rock tumble down mountainsides and change the course of half-frozen rivers. The ice palaces of the frost giants dot the high mountain peaks and glacier fields. The crude shelters of the fire giants lie in the lowlands where deep lava fissures carve paths through wide fields of snow.
 
@@ -431,7 +431,7 @@ On very rare occasions, if Surtland is threatened by invaders or a rampaging Cos
 
 ## Frost Giants
 
-![Cyclone Summoner](https://media.wizards.com/2020/images/daily/c4rd4r7_Kb5mjgwQ0f.jpg)
+![Cyclone Summoner](https://i.ormos.uk/18/d2/18d2750bf244ece763b706311a466b6b2cdb5f88aaa2de4214dcd3fab8ac002d.jpg)
 
 Cyclone Summoner | Art by: [Andrey Kuzinskiy](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andrey%20Kuzinskiy%22%5D)
 

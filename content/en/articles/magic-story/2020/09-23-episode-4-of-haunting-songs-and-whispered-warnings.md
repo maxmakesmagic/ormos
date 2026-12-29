@@ -68,7 +68,7 @@ archive_source:
   sha256: 6f33b090c5cbd6cfbc671299aba76c0c110f0bbcec0fc46b48fbd2e18dbbcb40
 render_recovery: []
 ---
-![Akiri falling from Trailer](https://media.wizards.com/2020/images/daily/Akiri_Trailer1.jpg)
+![Akiri falling from Trailer](https://i.ormos.uk/88/c9/88c95dc657a13a20f9cffc7bb8b92bf0002444bc91d4ea02355975eafac5acee.jpg)
 
 Akiri knew the sensation of falling as intimately as the strength of her own hands. She didn't fear the rush of air on her face or the way her stomach leapt to her throat. She was the best line-slinger on Zendikar, and she learned long ago that sometimes, in order to climb, you had to fall.
 
@@ -100,7 +100,7 @@ Akiri looked up again, squinting from the sun, and above her, she could just mak
 
 "What?" she whispered again.
 
-![Forest](https://media.wizards.com/2020/images/daily/ZNRForest1_cardart.jpg)
+![Forest](https://i.ormos.uk/4c/a7/4ca7148ee9988dd312fcf34149e171910a1af7e184747e0fcedeff87e286ada5.jpg)
 
 Forest | Art by: [Tianhua X](https://web.archive.org/web/20200923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tianhua%20X%22%5D)
 
@@ -382,7 +382,7 @@ He struggled to focus, grabbed onto the thought. *Not. Go. Mad.*
 
 It was risky, untried, but Jace was desperate. He let go of his ears and attempted a spell, one that he'd been meaning to test out, but hadn't yet. A spell that was delicate and dangerous. A spell that blocked out any sound entering his ears.
 
-![Maddening Cacophony](https://media.wizards.com/2020/images/daily/maddening-cacophony_cardart.jpg)
+![Maddening Cacophony](https://i.ormos.uk/60/17/6017012aed8b7676b03ea52a4e762f49c1a50b8a97daf99b7603c4e5dbd9720a.jpg)
 
 Maddening Cacophony | Art by: [Magali Villeneuve](https://web.archive.org/web/20200923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -486,7 +486,7 @@ Something was wrong. The feeling grew the closer they came to the ruined buildin
 
 "I don't *make* them do anything," Nissa replied. "I help them, and they help me. I'm Zendikar's guardian, and they are the living embodiments of this plane." Behind her, a giant elemental appeared. Its limbs were formed of roots and leaves, and its head had massive antlers that looked like swept-back wings. "Isn't that right, Ashaya?"
 
-![Ashaya, Soul of the Wild](https://media.wizards.com/2020/images/daily/ashaya-soul-of-the-wild_cardart.jpg)
+![Ashaya, Soul of the Wild](https://i.ormos.uk/58/54/585420862f1bc5c60632645a860b2ac0e45ee6e7ac5c7880f0e777e83febfdd1.jpg)
 
 Ashaya, Soul of the Wild | Art by: [Chase Stone](https://web.archive.org/web/20200923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 

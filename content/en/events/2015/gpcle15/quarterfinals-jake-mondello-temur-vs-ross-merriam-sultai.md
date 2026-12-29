@@ -60,7 +60,7 @@ Merriam is playing a controlling Sultai strategy with a lot of late game power a
 
 In the first game, Mondello curved [Highland Game](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highland+Game) into [Tuskguard Captain](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tuskguard+Captain).
 
-![](http://media.wizards.com/2015/events/gpcle15/QFMondello.jpg)
+![](https://i.ormos.uk/f3/7c/f37c52ace19348e253676cf98f19463ee438bac60252099d83730df75c77008a.jpg)
 
 Merriam tried to keep up and was eventually able to stall the ground, but Mondello had found [Cloudform](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudform) and continued pecking away at Merriam’s life total.
 
@@ -78,7 +78,7 @@ From here, Merriam’s superior card selection allowed him to grind out the game
 
 **Mondello 1 - 1 Merriam**
 
-![](http://media.wizards.com/2015/events/gpcle15/QFMerriam.jpg)
+![](https://i.ormos.uk/51/c6/51c6d2cd6c73aaaa38074ba4ac36abb9ecd870bd40b2d8139c7c8bda3fbb64d7.jpg)
 
 The game started slow as creatures traded with removal spells.
 

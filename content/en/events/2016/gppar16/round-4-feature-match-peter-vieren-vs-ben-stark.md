@@ -62,7 +62,7 @@ So yes, Vieren was the clear underdog here with regards to past results. The res
 
 Nominally, Vieren's was the more aggressive deck, but the early game was all Stark's. He led with [Jace, Vryn's Prodigy](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy), killed Vieren's [Stormchaser Mage](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage) with [Crackling Doom](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom), summoned [Mantis Rider](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), and even managed to transform Jace.
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_r4fm_vieren.jpg)  
+![](https://i.ormos.uk/a0/0b/a00be32c868f40175a136f28032c2332538c00797e5dc3b11a65290882f591b0.jpg)\
 *Peter Vieren*
 
 Vieren fought back with another [Stormchaser Mage](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage) and [Abbot of Keral Keep](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep), but [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) rose from its coffin to put the final nail into Vieren's. Impervious to most burn spells, the lifelink creature was poised to take over the game.
@@ -79,7 +79,7 @@ The Traitor of Ghet was now free from the [Grip of the Roil](https://web.archive
 
 Things changed somewhat for the second game, especially for Stark who brought in additional cheap interactive spells from the sideboard. Still, and despite Vieren missing his land drop on turn three, it wasn't enough.
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_r4fm_stark.jpg)  
+![](https://i.ormos.uk/73/59/7359a6610c27f9e9437f725f3e4ad861002a4b59a9615b72a32dedd3e15a1b1b.jpg)\
 *Ben Stark*
 
 After both players had traded various burn spells versus creatures, Vieren was able to mount a lethal attack with two [Stormchaser Mage](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage)s, [Elusive Spellfist](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elusive+Spellfist), and [Abbot of Keral Keep](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep). Stark tried to avert his impending doom via [Crackling Doom](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom), but Vieren had [Dispel](https://web.archive.org/web/20160319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) and evened the score.

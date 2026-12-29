@@ -65,7 +65,7 @@ Just another round at Pro Tour *Khans of Tarkir*.
 
 Surprising no one, Jensen showed up the tournament with a classic take on control, with just a pair of [Pearl Lake Ancient](https://web.archive.org/web/20141011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Lake+Ancient) to finish out the game after using his complete suite of removal and counterspells to run his opponent out of threats. It's an archetype new to this Standard format, but one that is well-represented around the room today. He entered the round 5-2 overall, while Shenhar was 6-1 heading into the match. 
 
-![](http://media.wizards.com/2014/events/ptktk/r8_jensen_shenhar.jpg)
+![](https://i.ormos.uk/18/07/18074fa6a3b96a096bf61a60cef395627036a06f3c12bae4b0df56f95dfe6bce.jpg)
 
 *Two titans representing different eras of the Pro Tour fought to secure a better position going into the second day of competition.* 
 
@@ -85,7 +85,7 @@ Those are unexpected and exciting, the kind of cards that draw spectators around
 
 Facing off in the first game, the contest proceeded exactly as two games between two decks with stockpiles of non-creature spells typically do: slowly. Shenhar would draw a card, play a land, and pass the turn. Jensen would do the same, and at the end of the turn Shenhar would point a burn spell at him. Twice, Shenhar tried to attack with a creature, and twice Jensen killed it. 
 
-![](http://media.wizards.com/2014/events/ptktk/r8_shenhar.jpg)
+![](https://i.ormos.uk/b7/93/b793e0749ee4a7778230b9bc6c979e679870dced277e7e7a5d7adc000b61dedd.jpg)
 
 *Shenhar's Jeskai Aggro deck suits his style, and in this match, it suited his ability to slowly tear down his opponent.* 
 
@@ -95,7 +95,7 @@ After a few minutes of this both players had plenty of lands, Jensen had discard
 
 Then came [Radiant Fountain](https://web.archive.org/web/20141011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Fountain). Along with [Dismal Backwater](https://web.archive.org/web/20141011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismal+Backwater), the innocuous *Magic* 2015 land was crucial to Jensen's survival. It bought him another turn to find the counterspells to stop a pair of lethal burn spells from Shenhar, and it wasn't done yet. 
 
-![](http://media.wizards.com/2014/events/ptktk/r8_jensen.jpg)
+![](https://i.ormos.uk/e5/02/e50237950ee8ff0f7ffebcffe4a28da4d8bcdb56421977568067e57049805f07.jpg)
 
 *Jensen, representing the opposite end of the speed spectrum in his match against a deck full of burn.* 
 

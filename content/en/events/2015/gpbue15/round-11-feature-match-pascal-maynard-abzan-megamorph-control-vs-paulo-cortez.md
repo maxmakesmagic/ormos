@@ -68,7 +68,7 @@ His opponent Paulo Cortez is no stranger to the spotlight either. In 2009, he pl
 
 And “very soon” could be now, if he can beat down Maynard's Abzan Megamorph Control with his Esper Dragons.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_r11fm-cortez-maynard.jpg)  
+![](https://i.ormos.uk/99/7b/997bd3899ec458150632c02280e99243971f48231f710f860cf9d8226d8ab71f.jpg)\
 *Paulo Cortez and Pascal Maynard*
 
 **The Games**
@@ -79,7 +79,7 @@ He also established the first flag on the battlefield with a [Satyr Wayfinder](h
 
 Maynard killed a resolved [Dragonlord Ojutai](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) with an Elspeth; then killed Cortez's return Elspeth with a [Hero's Downfall](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). Each time, he kept track of the cards left in hand—[Silence the Believers](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers) and [Go for the Throat](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat) were still hidden from his sight.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_r11fm-maynard.jpg)  
+![](https://i.ormos.uk/40/de/40de86600e37967b58f79a58d3db7afcbd82a74f584e70ef474f3484f6dd8ffb.jpg)\
 *Pascal Maynard*
 
 Eventually the black removal spells rotted in Cortez's hand, as they were all-but blank against the Soldier tokens of Elspeth. Cortez needed a [Bile Blight](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), but just couldn't find it. The white 1/1s kept multiplying, and Cortez had no choice but to resign the fight.
@@ -92,7 +92,7 @@ But Maynard had been attacking with a [Satyr Wayfinder](https://web.archive.org/
 
 Maynard had Cortez at 11 life before a [Dragonlord Ojutai](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) from the Brazilian threaten to stabilize the board. But again Maynard had the answer and the biggest threat rolled into one card—[Elspeth, Sun's Champion](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). It took down the Ojutai and grossly tipped the scales in Maynard's favor. If Cortez couldn't find an answer quickly, this six-mana ‘walker would end this game just like it had the last.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_r11fm-cortez.jpg)  
+![](https://i.ormos.uk/de/5c/de5ceeb16bbd852db76322d9328da535c074ca91388518a8ed698a83f7adf512.jpg)\
 *Paulo Cortez*
 
 Cortez sunk down to 6 life, then lower. He needed desperately to find a [Crux of Fate](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) or some kind of mass removal spell. He cast a mainphase [Dig Through Time](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) to find it.

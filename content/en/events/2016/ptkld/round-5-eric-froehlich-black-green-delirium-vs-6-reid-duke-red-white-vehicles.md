@@ -66,7 +66,7 @@ Both were among the household names in *Magic*. Duke, former *Magic Online* cham
 
 Both entered the round undefeated thus far, but one was going to have to walk away with a loss, and the first bump on the path to potential Top 8.
 
-![](http://media.wizards.com/2016/events/ptkld/r5_duke_froehlich.jpg)  
+![](https://i.ormos.uk/80/90/8090c94a9bbad01b0b353bf0d17e570130f42c18f796ae9c508698015240219a.jpg)\
 *Both Reid Duke and Eric Froehlich had amazing resumes, and both were looking to maintain their undefeated streak in the first day.*
 
 # The Decks
@@ -95,7 +95,7 @@ Someone was going to steal away a victory in the skies.
 
 Another [Catacomb Sifter](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter) joined the fray for Froehlich, pushing Duke down to 11 life in their race. Duke slowed down slightly, and only had a lonesome Copter to attack with before adding [Pia Nalaar](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) to his side.
 
-![](http://media.wizards.com/2016/events/ptkld/r5_duke.jpg)  
+![](https://i.ormos.uk/c6/29/c6294fefbb269cf543b15889b2d3421a6d0a51c7fa8d47ce977f55e7ffab228a.jpg)\
 *Duke surveys his position.*
 
 Froehlich was undeterred, sending in both copies of [Catacomb Sifter](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter) alongside his [Smuggler's Copter](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter). Duke's untapped Copter lifted off to stop a Sifter, but still fell to 6 life despite blocking. After scrying and using [Evolving Wilds](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), Froehlich cast [Ishkanah, Grafwidow](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow) with delirium to fill the battlefield with Spider tokens.

@@ -146,7 +146,7 @@ For [Gisela, Blade of Goldnight](https://web.archive.org/web/20161104000000/http
 
 Identifying the specific ways other effects will help your commander gives you clarity when looking over cards. Commander allows practically every card you can think of (and many more we've probably never seen), so knowing the types of things you need before you head off to grab them streamlines things.
 
-![Zombie Fanboy](http://media.wizards.com/2016/images/daily/cardart_UNH_Zombie-Fanboy.png)
+![Zombie Fanboy](https://i.ormos.uk/8b/3b/8b3bd69eb7499fca5ede76d5f371bd79b0ce886559f9fa55decd014b5a552e1e.png)
 
 [Zombie Fanboy](https://web.archive.org/web/20161104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Fanboy) | Art by [Matt “I'm Your Boy” Cavotta](https://web.archive.org/web/20161104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Cavotta%22%5d)
 

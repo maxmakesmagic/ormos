@@ -63,7 +63,7 @@ With only seven lifetime Pro Points and less than 20 Grand Prix attendances betw
 
 On the other side of the table was Team Finland, which boasts more experience. However, what they had in common with their opponents was that this was also their very first World *Magic* Cup! In the Modern portion, Ricardo Sasso of the Dominican Republic and Tuomas Tuominen of Finland would serve as coaches while their teammates would try to win their respective matches.
 
-![](http://media.wizards.com/2016/events/2016wc/dominican_finland.jpg)  
+![](https://i.ormos.uk/be/2e/be2eb1b5764ee0e4c3ebe81018603489cf4c6e5d10be63df655f5ddb278bc391.jpg)\
 *Team Domican Republic and Team Finland both played well to get to their 4-1 records today, and their performance brought them in front of the feature match cameras for Round 6.*
 
 # SEAT B: CAUPOLICAN LOPEZ YAPOR (INFECT) VS. MATTI KUISMA (DREDGE)
@@ -100,7 +100,7 @@ Balbuena was certainly taken aback when those words left Lahonen's lips. Surely,
 
 Balbuena was clearly in shock and awe from the perfect sequence. A fabled turn two kill against an unprepared opponent equalized the score between the players in Seat C.
 
-![](http://media.wizards.com/2016/events/2016wc/r6_lahonen.jpg)  
+![](https://i.ormos.uk/91/0e/910e8069fe42974c275179d358b0944519442509490fe878a329250860b311ea.jpg)\
 *Leo Lahonen pulled off the rare second-turn kill in his match against Jairo Balbuena.*
 
 In Game 3, however, Balbuena was more than prepared. Lahonen's slow draw was punished by a turn-three [Thought-Knot Seer](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), made possible with the help of [Eldrazi Temple](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple), forcing Lahonen to kill it with a pair of [Lightning Bolt](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s. This ran him dangerously low on resources while Balbuena continued to churn out "value threats" such as [Matter Reshaper](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper), [Reality Smasher](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) and [Drowner of Hope](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope). Still holding [Blessed Alliance](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Alliance) as backup, there was no way that Balbuena could lose the match.
@@ -113,7 +113,7 @@ With the scores equalized for both nations, the pressure was on both players at 
 
 In the final match, Fabio Portes of the Dominican Republic was piloting Naya Burn. Lauri Pispa of Finland would try to keep things in check with Lantern Control, a deck designed to abuse [Lantern of Insight](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) and [Codex Shredder](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder), manipulating an opponent's draws. [Glint-Nest Crane](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Nest+Crane) and [Inventors' Fair](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventors%27+Fair) are great additions to the solid choice and either can assist in finding relevant artifacts such as [Ensnaring Bridge](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) and [Witchbane Orb](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchbane+Orb) to lock an opponent out.
 
-![](http://media.wizards.com/2016/events/2016wc/r6_seata2.jpg)  
+![](https://i.ormos.uk/c4/59/c459bee2508c64ce7f801c348a2b053ea65e62f9ad428bd6422b4ec3ba2b20fa.jpg)\
 *Dominican Republic competitor Fabio Portes receives some coaching from his teammate Ricardo Sasso.*
 
 In Game 1, Pispa had to mulligan to six, but it turned out to be favorable. He quickly assembled the combo of [Lantern of Insight](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) and [Ghoulcaller's Bell](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulcaller%27s+Bell) to begin manipulating Portes's draw steps. Within a span of two turns, he was under assault by [Goblin Guide](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) and double [Wild Nacatl](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl), but he put a stop to the onslaught with [Ensnaring Bridge](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge). Because of his mulligan and his ability to dump his entire hand onto the table, that was able to keep all of Portes's creatures at home.
@@ -128,7 +128,7 @@ In Game 2, Portes opened with [Goblin Guide](https://web.archive.org/web/2016111
 
 In Game 3, the decider, Pispa used [Inquisition of Kozilek](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) to remove [Lightning Bolt](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), but Portes was able to scorch Pispa down to 8 life with another [Lightning Bolt](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and three copies of [Rift Bolt](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt). When Portes drew into [Monastery Swiftspear](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear), the pressure was big enough to convince Pispa in pointing [Abrupt Decay](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) at it. Thereafter, Pispa tapped out for [Witchbane Orb](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchbane+Orb), putting an end to all targeted burn spells.
 
-![](http://media.wizards.com/2016/events/2016wc/r6_seata.jpg)  
+![](https://i.ormos.uk/bf/67/bf67c8b8b654b9d1fd455ccd2d821638dbf97692f038b22d53722ce8712f12ac.jpg)\
 *Fighting to the edge, Lauri Pispa looks for the pieces that will help his deck stabilize.*
 
 He thought he had stabilized, but it was not to be.

@@ -73,4 +73,4 @@ As Mark said on Monday, during design we are more interested in finding out whet
 
 You're getting pretty low on paragraphs now, but I guess you still can ...
 
-[![](http://media.wizards.com/images/magic/daily/ld/ld104_mulliganButton.jpg)](/en/articles/latestdevelopments/2010/08-20-triple-mulligan-6)
+[![](https://i.ormos.uk/1e/83/1e831d388baeed21a046e5a1fd32659d3e58c8df3f4442ed212108b7fdc42dd2.jpg)](/en/articles/latestdevelopments/2010/08-20-triple-mulligan-6)

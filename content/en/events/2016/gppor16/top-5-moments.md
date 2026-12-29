@@ -56,7 +56,7 @@ render_recovery: []
 
 ### 5\. Max Mick Cements Magic's Next Generation
 
-### **![](http://media.wizards.com/2016/events/gppor16/m_SF---Mick.jpg)**
+### **![](https://i.ormos.uk/cc/20/cc20574eb3a4b9e454c526b192c3000bae32ff3ba1e8acb78c9cb13691e37c46.jpg)**
 
 Though there were two people younger than sixteen years old in the Top 8 this weekend, semifinalist Max Mick had a name that might have rung familiar. If it did, it's because he's the son of one of the founding playtesters, designers, and developers of *Magic*, Joel Mick.
 
@@ -67,7 +67,7 @@ As *Magic* nears its 25th anniversary, we much more frequently see families go t
 
 ### 4\. Planeswalker Summit
 
-### **![](http://media.wizards.com/2016/events/gppor16/m_Planeswalker-Summit-1.jpg)**
+### **![](https://i.ormos.uk/aa/5e/aa5eeac77ba6f29adc6c3d2a89d8af169eb4d526648c108e61b38859fe82fd24.jpg)**
 
 This weekend marked the first-ever Planeswalker Summit. As players converged on Portland, eager to prove themselves in the Grand Prix, cosplayers converged on the city as well, intent on celebrating and sharing their love of their craft. Kiora chatted with [Ral Zarek](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ral+Zarek) while Nahiri eyed Sorin, sword in hand. Friends or enemies, they all congregated for photos that displayed the awesome power of *Magic*'s most powerful mages and the cosplayers who bring them to life.  
   
@@ -89,7 +89,7 @@ But just as swiftly as they recurred, they were destined to recede again. The tw
 
 ### 2\. Grixis Cat Pact Melts Both Our Hearts and Our Minds
 
-### **![](http://media.wizards.com/2016/events/gppor16/m_gpportland16_Botehlo.jpg)**
+### **![](https://i.ormos.uk/55/28/552836166e717ec519a21c200e2a1d3c35f9298840aa662a24b25e9689c5422b.jpg)**
 
 Starting in the second day, a deck made its way to the top tables and moved to the front of everyone's mind. Chris Botelho—from a short trip away in Vancouver, Washington (“Vancouver, not BC; Washington, not DC,” he said)—was on an unstoppable march to the Top 8, becoming the first person to make the elimination rounds of a Grand Prix with [Harmless Offering](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harmless+Offering), the card with the most “adorbs” art in the world.
 
@@ -106,6 +106,6 @@ Though Botelho's quest ended in the quarterfinals, his story will not. He will p
 
 ### 1\. Winner
 
-### **![](http://media.wizards.com/2016/events/gppor16/m_GP-Portland-Trophy-2.jpg)**
+### **![](https://i.ormos.uk/99/b9/99b9f387458adc628b5536c13ff6aa822f473a764f41c30e61bcef2655d9ae88.jpg)**
 
 Robert Santana trusted in [Distended Mindbender](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distended+Mindbender), and [Distended Mindbender](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distended+Mindbender) delivered, with, of course, a little help from [Emrakul, the Promised End](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End). Mindbender played a key role in both games of the finals, nabbing two key cards from opponent Travis Woo's hand in Game 1, and triggering a [Kozilek's Return](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) in Game 2. Emrakul herself, however, brought about the end of the tournament. Santana pulled apart Woo's game plan as he controlled his turn, leaving Woo vulnerable to lethal attacks from the Eldrazi titan. Congrtulations to Robert Santana, the winner of Grand Prix Portland!

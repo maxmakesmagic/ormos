@@ -77,7 +77,7 @@ His answer? "I don't know."
 
 Perez qualified by winning a Pro Tour Qualifier. "Finally! I tried getting on the Pro Tour for two years," he said. During that time he ended up in the Top 8 a number of times but always fell short of the Pr Tour invite, until this year. Talking about his amazing run, he said, "I wanted to show that I actually deserve to be here. I told myself, now that I got here, I want to stay here. I also started my first Pro Tour with a bye. Pretty lucky, right? But then I immediately had to play against Thomas Holzinger and Matthias Hunt. Basically, I've been playing against pros all weekend. Usually, I don't get intimidated because I've played in lots of Grand Prix Day Twos and other events, but this is different. Everyone is good around here."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/fabian.jpg)
+![](https://i.ormos.uk/68/89/6889049ee29812c468be88e67f0816df743e573bc9831b6a00984e63733c29e8.jpg)
 
   
 *Fabian Görzgen*
@@ -90,7 +90,7 @@ Görzgen has some experience in that regard; he qualified for the event by makin
 
 No stranger to fierce competition, Görzgen was still impressed with one match in particular. Görzgen said, "Yesterday I played against William Jensen and that Mono-Blue Devotion deck. He utterly destroyed me, like, really crushed me. But I guess losing against a Hall of Famer with a brilliant new deck is kind of forgiveable."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/christoph.jpg)
+![](https://i.ormos.uk/d4/7c/d47c084dcaf20d7b77701cd315a76df7f81c81f94d4baf4849be72ec3745e700.jpg)
 
   
 *Christoph Aukenthaler*
@@ -103,7 +103,7 @@ Among the world's **Magic** elite, Aukenthaler managed about an even record so
 
 If he were to give advice to someone preparing for his or her first Pro Tour, it would be the following: "Exchanging ideas with other qualified players is really important. Maybe not as much when preparing for Modern, but especially after a Standard rotation. When you have to build decks for a brand-new format, networking is key."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/carlos.jpg)
+![](https://i.ormos.uk/da/c1/dac1b88b0f109587bf3884d87325396f29cc5bb4127df38ea415c43f130201de.jpg)
 
   
 *Carlos Duarte*

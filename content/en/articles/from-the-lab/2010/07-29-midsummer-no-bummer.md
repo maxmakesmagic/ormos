@@ -154,7 +154,7 @@ Seriously though, stick around for some wacky decks, wacky banter ... and a slig
 
 The other neat quirk is with planeswalkers. As flavorful equivalents to players, I wanted to get them in on the action as well. The concept of loyalty means they are loyal to the player who pulled them from the Blind Eternities. For the purposes of this format, I'm going to say they intricately know which mind cast them, not which deck. In shorter words, if you control planeswalkers, they follow your mind around; they, like you, go to the next battlefield. So to sum up both rules, if you control a Liliana Vess, and activate her +1 ability, you could choose to switch minds with the targeted player (instead of having him or her discard) and Liliana would follow you."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_gideon.jpg) 
+![](https://i.ormos.uk/a5/28/a528326659e27ffd61037b5fc6455a96103addc9a1a274adb6003435dac09c19.jpg)
 
   
 
@@ -174,7 +174,7 @@ Now, let's get to some decks, ***Magic** 2011* style!
 
 In the penetrating line of black fatties that demand multiple sacrifices (a line which includes such horrors as Lord of the Pit, Delraich, and Salvage Titan), Demon of Death's Gate is arguably the most terrifying. Demanding life, blood, and time, three of the most precious resources of all, the Demon of Death's Gate is both ferocious and terrifying.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_demon.jpg) 
+![](https://i.ormos.uk/27/e2/27e21c2d875192820326a05f706d2656f426a8ec57cf94702d437bdc05fbc3d7.jpg)
 
   
 
@@ -247,7 +247,7 @@ This is simply a fun, straightforward, death-focused black deck built with Stand
 
 Of all the five tribal lords in ***Magic** 2011*, I saw all but the white one coming. Merfolk, Elves, Goblins, and Vampires. Of these four, only the captivating Captivating Vampire was a new printing, and it's quite good.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_knight.jpg) 
+![](https://i.ormos.uk/ca/c5/cac580f7e69ae88babbc8d3f35d3703d2714b2cb9add20faecab8c1de5821c8f.jpg)
 
   
 
@@ -315,7 +315,7 @@ Again, simply another straightforward deck, this time a Knight-oriented take on 
 
 Time for some wacky. Let's take a long look at Stormtide Leviathan. At first glance, it's the ultimate islandwalker, so much so that it shuns all other types of attackers (except flyers). What's really cool about the big goliath, though, is its "every land is an Island" text. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_stormtide.jpg) 
+![](https://i.ormos.uk/f0/8f/f08feb2720a34fa08cfb8fc6a1caceaab6923adbfa64487eebbd8e3bcd83ee93.jpg)
 
   
 
@@ -327,7 +327,7 @@ Like I said with Demon of Death's Gate, every cool fatty ultimately wins by swin
 
 Here's my wacky idea, though. I want to take advantage of the amount of Islands on the board. I could unleash a Boil or Boiling Seas or Tsunami, but that's just no fun. I could use Mystic Decree (as previewer Adam Styborski [suggested](/en/articles/seriousfun/2010/07-06-the-counter-before-the-storm)) but that would even lock up my big behemoth.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_3Cards1.jpg) 
+![](https://i.ormos.uk/c7/1c/c71cb0477a25f59719f0f58d1480573c7d1fdf562607e79d5021aa590e019d2a.jpg)
 
   
 
@@ -386,19 +386,19 @@ Once you've Choked out your opponent, pick a storm. Whichever one you choose, Hu
 
 I've got three ideas for a contest, but I want you all to decide which one makes the column. The first one is a simple build-around-this-card contest. (The cards in question are: Dragon Appeasement, Kazuul, Tyrant of the Cliffs, or Wild Evocation.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_3Cards2.jpg) 
+![](https://i.ormos.uk/7a/83/7a8367e75733420f6177f5964bfd81d4370323126aca0fa0da31cc789069dadd.jpg)
 
   
 
 The second and third are wackier. The second is: Pick a word, between 3-5 letters long. Build a deck about that word, using only cards beginning with one of the word's letters. (So, if my word is WATER, I can only use cards whose title begins with W, A, T, E, or R.) Basic lands CAN still be used. (So I could still use Islands.) All letters must be represented.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_water2.jpg) 
+![](https://i.ormos.uk/6b/8d/6b8d1c3e0ba5ce384bd42e945ec1c4ab1ee1d324cfafac0ef697e4db1b849aa1.jpg)
 
   
 
 The third is: Pick two collector numbers. (The collector numbers can be found near the bottom of each **Magic** card.) Build a deck using only those two collector numbers. For special notice, use only one collector number.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_number.jpg) 
+![](https://i.ormos.uk/4f/c6/4fc60ad34b94672bada583c7d9e949708fd9dad3ccf4542f5571d10893bd6c5d.jpg)
 
   
 

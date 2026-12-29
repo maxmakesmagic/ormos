@@ -74,7 +74,7 @@ render_recovery: []
 
 ## *The Lord of the Rings: Tales of Middle-earth™* Is Here!
 
-![Play The Lord of the Rings: Tales of Middle-earth now on MTG Arena](https://media.wizards.com/2023/images/daily/LTR-NPA_AN_1920x1080_01.jpg) 
+![Play The Lord of the Rings: Tales of Middle-earth now on MTG Arena](https://i.ormos.uk/31/6f/316f1d8735a2184de451939e9e611c62c18ea769936dc1a1e1ec58fd3032a5c4.jpg)
 
 The epic set of heroes and adventures is now on *MTG Arena*! You'll find packs, avatars, card style bundles, a full-art map lands bundle, and [more to collect](https://web.archive.org/web/20230626000000/https://stage.magic.wizards.com/en/news/mtg-arena/collecting-the-lord-of-the-rings-tales-of-middle-earth-on-mtg-arena) in the Store—and don't forget to check your in-game mail for three packs to get your started.
 
@@ -92,7 +92,7 @@ Ready to build your own decks? Take a [look at all the cards in the set](/en/art
 
 ## June 30–July 11: *The Lord of the Rings: Tales of Middle-earth* Quick Draft
 
-![Shortcut to Mushrooms card art showing Hobbits eating mushrooms](https://media.wizards.com/2023/images/daily/10nitethadas.jpg) 
+![Shortcut to Mushrooms card art showing Hobbits eating mushrooms](https://i.ormos.uk/7e/f6/7ef656830f74358c0c38fa80cef4d8a722bb2c060025c8c4e23e72311a9d8da0.jpg)
 
 Have fun, build your collection, and earn prizes in Quick Drafts. Join the first *The Lord of the Rings: Tales of Middle-earth* Quick Draft beginning this Friday, June 30.
 
@@ -102,22 +102,22 @@ Check out more events in [the Event Schedule below](#schedule).
 
 ## Arena Open This Weekend
 
-[![Aragorn holding his magic sword with the phrase, reforge your position, across from him](https://media.wizards.com/2023/images/daily/zatiqoz03rlz.jpg)](/en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12) 
+[![Aragorn holding his magic sword with the phrase, reforge your position, across from him](https://i.ormos.uk/98/09/98096103c5ed299cee5a997dd5932c935d114289dfcbf84677c106f621a26832.jpg)](/en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12)
 
 Take step toward the big leagues of *Magic* competitive play in [the next Arena Open happening this weekend, July 1–2](/en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12). Face players in Sealed Deck and Draft matches to win your way to an August Qualifier Weekend invitation and up to $2,000!
 
 Plus, everyone who enters gets this Dragon Hoard sleeve!
 
-![Dragon Hoard sleeve](https://media.wizards.com/2023/images/daily/sleeve_dragon_hoard.png) 
+![Dragon Hoard sleeve](https://i.ormos.uk/9d/c3/9dc3760c67aa41be0863ee85f3d1181b02fb050ccb034bbb12adce5e0523ed55.png)
 
 ## July 7–9 Celebrate *Magic* at Your Local WPN Store
 
-![Gandalf with his fireworks at the Shire celebration](https://media.wizards.com/2023/images/daily/0a0res1uyitr.jpg) 
+![Gandalf with his fireworks at the Shire celebration](https://i.ormos.uk/0c/e4/0ce4cb871234662841c01f88512e87ef791ba7e0a5df21725b77f36d46699442.jpg)
 
 Join us for the *Magic* Celebration event at [participating WPN and WPN Premium stores worldwide](https://web.archive.org/web/20230626000000/https://locator.wizards.com/) July 7–9! It takes just three easy steps:
 
 1.  Register and play *Jumpstart*! Purchase two *Jumpstart* packets and play three casual rounds at your store. The first 30 players to register and play *Jumpstart* at the *Magic* Celebration event will receive a limited-edition, collectible dice set that includes three six-sided (d6) dice and a burgundy bag with a golden Planeswalker symbol!
-     ![Example set of green dice and burgundy dice bag with gold Planeswalker symbol](https://media.wizards.com/2023/wpn/w19/iy2clann68.jpg)
+     ![Example set of green dice and burgundy dice bag with gold Planeswalker symbol](https://i.ormos.uk/37/82/37825de751f6b463b0f862f79cd683e6d867c7fbdbc85e7d8a5c2857663578c4.jpg)
 2.  Form your Fellowship! Bring up to eight friends, and you'll all get a special Thought Vessel promo card!
 3.  Claim a Precious! Use your registered *MTG Arena* [Wizards account](https://web.archive.org/web/20230626000000/https://myaccounts.wizards.com/) in the [*Magic* Companion app](https://web.archive.org/web/20230626000000/https://magic.wizards.com/en/products/companion-app) to get a special, ready-to-play deck in your *MTG Arena* inbox, beginning July 23—just be sure to log in with the account you use to play *MTG Arena*! (This promotion only applies in select regions where *MTG Arena* codes are valid.)
 
@@ -197,11 +197,11 @@ The June 2023 Ranked Season begins May 31 at 12:05 p.m. PT and ends on June 30 a
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Council's Deliberation + Orcish Bowmasters card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Council's Deliberation + Orcish Bowmasters card style
 
-![Council's Deliberation card style](https://media.wizards.com/2023/images/daily/cardstyle_councils_deliberation.png) 
+![Council's Deliberation card style](https://i.ormos.uk/e0/15/e015b5f6645b8a043e1f2fe9a9a7e3a21e1946e7c03903a5ce67aadcec01f074.png)
 
  
 
-![Orcish Bowmasters card style](https://media.wizards.com/2023/images/daily/cardstyle_orcish_bowmasters.png) 
+![Orcish Bowmasters card style](https://i.ormos.uk/1a/f0/1af0042daaa7eb1a5cbec071a74f339ffaa03bc60c87f1b6ba1e7481570cc0c2.png)
 
 ## July 2023 Ranked Season
 
@@ -214,11 +214,11 @@ The June 2023 Ranked Season begins June 30 at 12:05 p.m. PT and ends on July 31 
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth*packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth*packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 
-![Shadow Summoning card style card style](https://media.wizards.com/2023/images/daily/cardstyle_84918_ShadowSummoning.png) 
+![Shadow Summoning card style card style](https://i.ormos.uk/97/4a/974a4378a628be8112117857a82e9552adee80d1b7bc54ae81e4b598d04d1fec.png)
 
  
 
-![Press the Enemy card style](https://media.wizards.com/2023/images/daily/cardstyle_84757_PressTheEnemy.png) 
+![Press the Enemy card style](https://i.ormos.uk/78/e5/78e5671a6fc8ec1ebb7b7bbbddae524a707ee9bf7964829ccab98d85efd0feea.png)
 
 * * *
 

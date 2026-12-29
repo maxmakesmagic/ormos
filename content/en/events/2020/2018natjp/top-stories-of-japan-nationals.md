@@ -58,14 +58,14 @@ Before this tournament, there were many mysteries unsolved. Who was the top Pro 
 
 Thankfully, we have answers to all those questions now. Let's have a quick recap of the weekend, shall we?
 
-*![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018_Top8_Group.jpg)  
+*![](https://i.ormos.uk/45/cc/45cc423455db1e3583e3d88aa0fb17405d30c21ae64d9f1e6117934e548f1190.jpg)\
  The Top 8 of Japan Nationals 2018!*
 
 # Saying Goodbye To The Reigning National Champion
 
 Kenta Harane considered himself to be a player from the "new generation". After learning how to play *Magic* for just a few months, he finished in 3rd place at Grand Prix Kyoto 2015. He made the Top 4 at Grand Prix Kyoto 2016 just a year later, and then the Top 8 at Grand Prix Singapore 2017.
 
-*![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018_Day2_KentaHarane1.jpg)  
+*![](https://i.ormos.uk/69/b7/69b740dc9f22c558f5f8c8b824cef45b69bd1130f2d0924a0349021e31917fd7.jpg)\
  Kenta Harane, the reigning National Champion, will be stepping down this weekend as we crown a new Champion.*
 
 These strong showings, coupled with a 12th place finish at Pro Tour *Hour of Devastation*, earned him enough Pro Points to hit Gold level, allowing him to fulfill his dreams of playing *Magic* professionally. Keeping up with his winning streak, he took down last year's Japan Nationals by dispatching Pro Tour Hall of Famer Shota Yasooka in the finals.
@@ -78,7 +78,7 @@ How did a relative-unknown manage this unlikely ascension?
 
 Harane attributed his success to hard work and good friends. He feels that there is a lot of talent within the Japanese community and many of them are much better players than he was. By practicing as much as he could with as many people as he could gather, Harane learned a lot about *Magic* at an accelerated pace.
 
-*![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018_Day2_KentaHarane2.jpg)  
+*![](https://i.ormos.uk/d4/97/d497318db99149130d279466dedab386847153f6292924b77272e2851c456cde.jpg)\
  Harane always has a keen sense and firm grasp of concepts and is never afraid to ask and learn.*
 
 "I was about 25 years old then. While I don't consider myself a young boy, I am certainly a young *Magic* player, with lots to learn. I feel that to increase the standard of the Japanese *Magic* scene, the entry of new blood is essential. As with many other things in life, the older generation will move on to pursue other things in life, creating new opportunities for new players to rise to the top. I certainly hope to see more young players around, to ensure the prosperity of the future Japanese generations."
@@ -93,7 +93,7 @@ Allaying fears that (19) Yuuya Watanabe might make the National Team and win Gra
 
 Not only did he make the Top 8, but he also dispatched Watanabe in the semifinals to secure captaincy. With this quarterfinal victory, Yukuhiro was guaranteed a trip to the World *Magic* Cup, whether or not Watanabe won Grand Prix Hong Kong next week. The single Pro Point which Yukuhiro gained put Watanabe entirely out of reach.
 
-*![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018_Day2_KenYukuhiro.jpg)  
+*![](https://i.ormos.uk/0f/0f/0f0fb6b641e9d5fa4793e7cf48697e51087771f53781940a47da048215deaad2.jpg)\
  Ken Yukuhiro cemented his spot at the World *Magic* Cup with his stellar performance all year.*
 
 Going 8-0 in Day 1, he was one of three undefeated players. Then, after winning his first two rounds in Day 2, he was the only 10-0 player left standing. After navigating past the next few rounds, he found himself locked for the Top 8. Needing to win only one Pro Point this weekend to secure his captaincy spot, that was exactly what he did.
@@ -112,7 +112,7 @@ After sixteen rounds of intense competition, it was Masahide Moriyama who remain
 
 The two will be accompanied by Japan's top Pro Point earner, 11th-ranked Ken Yukuhiro. Yukuhiro dominated the tournament by going 10-0 and swooping into the Top 8. In the quarterfinals, he even had to defeat Yuuya Watanabe to advance to secure the captaincy slot with absolute certainty.
 
-*![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018_Top8_TeamJapan_Nanba_Yukuhiro_Masahide.jpg)  
+*![](https://i.ormos.uk/c8/f6/c8f6837fbc0a5ef4e32367aba2b4dd7ed0e1364ebcac1972b6a549af5bc13ba2.jpg)\
  (From left) Naoya Nanba, Ken Yukuhiro, and Masahide Moriyama*
 
 *   Top Pro Point earner of Japan: Ken Yukuhiro
@@ -121,5 +121,5 @@ The two will be accompanied by Japan's top Pro Point earner, 11th-ranked Ken Yuk
 
 While it is impossible to better their previous record - after all, they did win World *Magic* Cup 2017 - we believe that this team, with the weight on their shoulders, will strive to do its very best to do Japan proud.
 
-*![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018_Day2_Top8_TrophyShotSmall.JPG)  
+*![](https://i.ormos.uk/fe/2a/fe2a2a6fa0f92956afbb97bc518143698a4abe947fd75ac3f272fef99083c126.jpg)\
  Masahide Moriya, the 2018 Japan National Champion*

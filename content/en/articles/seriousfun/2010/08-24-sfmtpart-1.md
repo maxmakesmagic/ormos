@@ -88,7 +88,7 @@ Of course, minor differences existed for my trip. I flew instead of driving. I d
 
 Call me sentimental, but the feeling of being surrounded by others who are passionate about **Magic** creates an electric, almost euphoric, heady atmosphere. Whether it was Draft or Constructed, through *Duels of the Planeswalkers* or against members of **Magic**'s Ramp;D team, or vying for the top slots and right to represent the United States in Chiba, Japan later this year, it didn't matter.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_Sorin_Markov.jpg)  
+![](https://i.ormos.uk/a1/36/a136d269d4c5c57c3d8309bbe568de9c04f16fe2d0c17d75dbac1059301da76c.jpg)
 
 The love of **Magic** was pervasive.
 
@@ -179,33 +179,33 @@ Brian was my first opponent. He shared that he didn't like his pool but seemed s
 
 Brian started by finding lots of great creatures with flying, like [Wild Griffin](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Griffin) and [Air Elemental](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental), but my removal was making things hard for him. Soon, the board was a gridlock of critters of all shapes and sizes.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_01.jpg)  
+![](https://i.ormos.uk/5e/bd/5ebd793e4e91a203dd054213ef255ba380361583e2e09111c2f8f30d56bb8016.jpg)
 
 Eventually Brian made his move by sending his army in and trading much of it away with mine.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_02.jpg)  
+![](https://i.ormos.uk/47/aa/47aa9b838c787c42a2c02986d7187d7ce125fc9424c179459327f069fa6e154a.jpg)
 
 However we were stopped up at another impasse. Attrition was building up as Brian used a [Foresee](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee) to dig deeper. He was down to four cards left in his library when he ripped what he had been digging for all along: [Overwhelming Stampede](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Stampede).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_04.jpg)  
+![](https://i.ormos.uk/d8/45/d845307395b7438c27d0adfbf89e11147ff22cc099e2ce68421eabe6efbb6413.jpg)
 
 13 damage and my side was decimated. After thirty-five minutes of dueling it only took a few seconds to deal enough unrecoverable damage.
 
 Game 2 was a pretty similar slow affair, but I was off to a promising start.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_05.jpg)  
+![](https://i.ormos.uk/5d/01/5d01b026334d7f1d2cd813d556f537307a15c5b3782c5091e6024af3712a5aa1.jpg)
 
 But in true **Magic** fashion, luck played its role and he had an early [Overwhelming Stampede](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Stampede) after taking my [Canyon Minotaur](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) with [Mind Control](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_06.jpg)  
+![](https://i.ormos.uk/ab/89/ab892b942aedd13cc29dcad1fcee74bf30e1c9b98273e2dbf3b01eb66ffb00b6.jpg)
 
 It dealt some damage but didn't knock me out. I landed my bombastic [Royal Assassin](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin) and deployed a few friends to try and take the dominant position on the battlefield.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_07.jpg)  
+![](https://i.ormos.uk/55/84/558433d33f8c166e97dfc5254c41324f77abb1e8fa681d120f15a48ddd5a743a.jpg)
 
 But he played a well-timed [Redirect](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Redirect) on my [Chandra's Outrage](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_08.jpg)  
+![](https://i.ormos.uk/5a/fe/5afe5980a75c2fbc8cb1dd21b7a25d417593ebb0be2b5f81dd2e6b9749a2950e.jpg)
 
 Ouch. Without my star defender, [Royal Assassin](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin), he pushed in the last few points of damage.
 
@@ -213,44 +213,44 @@ Round 2—Hunter
 
 Hunter was my next opponent.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_09.jpg)  
+![](https://i.ormos.uk/f0/bf/f0bfc3309be0ee328d16bd0f73819dcff1597107bff67c3a16d554e143c590da.jpg)
 
 In our first game he had a lot of flying with a healthy touch of blue. But let me tell you that it was his black that had me scratching my head.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_10.jpg)  
+![](https://i.ormos.uk/29/69/2969e8485646d978d26d79b9facaa1b5337e9557ae89a2c499b0eba2c24b5a53.jpg)
 
 With two [Gavedigger](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavedigger)s and some [Liliana's Specter](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Specter)s he managed to make me throw something away three times in the first game. The real treat came when he showed off his metallic bomb: [Platinum Angel](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel). But my [Rise from the Grave](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) had a handy [Manic Vandal](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manic+Vandal) waiting for me in my graveyard.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_11.jpg)  
+![](https://i.ormos.uk/8e/da/8eda59e1b4fdd73332f103f6e5dd17cd1e528c974ab7a37043fa76fb221861d3.jpg)
 
 We played more creatures and our battlefield got very full.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_12.jpg)  
+![](https://i.ormos.uk/3c/4d/3c4dee6391e6b8fe0b85c320ae4979366867f7cf32b513fd86fcae5cddfd3f1a.jpg)
 
 I was trying to figure out how to break though when Hunter showed me a pretty good way: [Sleep](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_13.jpg)  
+![](https://i.ormos.uk/55/fc/55fcfa0c79f87b6540726b7bfca35bfbf4dd68d7bb6812c1d044b48181976c92.jpg)
 
 Our second game was a bit of reversal of fortunes and I managed to get some solid creatures onto the battlefield.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_14.jpg)  
+![](https://i.ormos.uk/33/37/3337137a429a5f4f9541c44de7c8275c877944051715e6fdb15f89b952b4f5f2.jpg)
 
 Then my [Royal Assassin](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_15.jpg)  
+![](https://i.ormos.uk/54/8a/548a467fdf085649c6546c93a6e8fc75b54892cec145ec89d9a6459862dbd3e7.jpg)
 
 I managed to kill *his*[Royal Assassin](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin) and use [Rise from the Grave](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) to add his to my own.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_16.jpg)  
+![](https://i.ormos.uk/b6/12/b612e3fbfe2161b9cf7a5041ad223e99860db1bbcef536363d0e94b9edbb69f1.jpg)
 
 While the game wasn't over right at that point I did manage to push through to my first win.
 
 Our third game was a similar but even more drawn out affair. Trading [Liliana's Specter](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Specter)s and creatures galore we ended up going to time at the end of the round.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_20.jpg)  
-![](http://media.wizards.com/images/magic/daily/sf/sf105_21.jpg)  
-![](http://media.wizards.com/images/magic/daily/sf/sf105_22.jpg)  
-![](http://media.wizards.com/images/magic/daily/sf/sf105_23.jpg)  
+![](https://i.ormos.uk/72/94/729477f91f31be1eb336db538c2b9faff19e6dc0e939eee3a20e7dbafec350f1.jpg)\
+![](https://i.ormos.uk/d3/e4/d3e45f7014e737b9365be47ea49c2303d8a524d7795bb382ae4ceadef5952d9d.jpg)\
+![](https://i.ormos.uk/b9/3b/b93bb33348b4b6ac4075a15580b345b28bfaa7fd2da7dfc7df043b3964168552.jpg)\
+![](https://i.ormos.uk/a8/64/a8640880ad54f709207f24abd2a090c672dba8721c7dce7961f82ea98d6188c3.jpg)
 
 Rather than get into the "Whose deck should and would beat whose?" discussion I conceded so Hunter could get the win, and discovered that he, too, was going to do just that. And I don't regret beating him to the punch: he ended up winning his next two rounds as well!
 
@@ -258,12 +258,12 @@ Round 3—Matt
 
 Matt was the next opponent I faced. He was pretty excited that I was going to do a little write up after playing him.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_24.jpg)  
+![](https://i.ormos.uk/71/95/7195416d04897ad82c67357354a152e82ae459acf2b3885bd1294301e88ba618.jpg)
 
 Unfortunately, my deck wasn't going to be as kind to him as I fired on all cylinders, finding [Royal Assassin](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin), [Howling Banshee](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Banshee), and [Juggernaut](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) early—though his [Ice Cage](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Cage) was a nice solution to the troublesome killer.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_25.jpg)  
-![](http://media.wizards.com/images/magic/daily/sf/sf105_26.jpg)  
+![](https://i.ormos.uk/4d/3b/4d3b6c48504c1dbfeb902afe52e650d02d05acc0ba56d9db57c737b189c7f58b.jpg)\
+![](https://i.ormos.uk/20/80/20803806bff490e05f8b3a4c4b5be8405408780784ea5cd7c71478971b27d678.jpg)
 
 That Banshee did the trick, however. Despite the quick game he held high spirits. I asked him what he liked about his deck.
 
@@ -273,19 +273,19 @@ That Banshee did the trick, however. Despite the quick game he held high spirits
 
 "Yeah. Maybe." was all Matt offered as we started up again—oddly similarly. I found an early [Juggernaut](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) that ate through several blockers, as well as a few more friends to join in the fun.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_27.jpg)  
+![](https://i.ormos.uk/15/7e/157ec8ae4c2f5c1228f9b60c49fee857d41e6769c756bd4ce0792fdcc96d95ee.jpg)
 
 And my creature killing spells were appearing beautifully, giving me a well-needed [Chandra's Outrage](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage) for an [Azure Drake](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake). But Matt got his wish
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_28.jpg)  
+![](https://i.ormos.uk/ce/ec/ceeca8ea7a90c4318519a8b2ad358a1b6a49c002b3ccb170eeb4bd9da075f258.jpg)
 
 And then some.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_29.jpg)  
+![](https://i.ormos.uk/fd/ed/fded695b1d9171d5d52ec3b468a84aa0a12a430f9324684da0dcf2e1f5a92582.jpg)
 
 I had exactly one chance to handle the slayer of demons and dragons: my draw step.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_30.jpg)  
+![](https://i.ormos.uk/4e/60/4e602339266ada3517fc79b183831bfbcb9a36ead3bcf0b3058d73e8fb32d00e.jpg)
 
 Indeed, I found my [Doom Blade](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) waiting for me on top.
 
@@ -299,11 +299,11 @@ Adjacent to Matt and I there was a different match going on. At one point I hear
 
 After our matches ended, I asked if I could talk to her briefly.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_31.jpg)  
+![](https://i.ormos.uk/e6/ee/e6eeb50c5f6a31f766b98fb3e3cb059b39cc54732244dd6504b4bc1eb841e5fc.jpg)
 
 Nicole got her fairly recent start thanks to the passion of her husband, Raymond, who himself started back during *Invasion* block.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_32.jpg)  
+![](https://i.ormos.uk/5b/89/5b8934c5acf98da049863b1714880de803cdcc6ab2f9e0daaa942e737fbdc6dc.jpg)
 
 She liked board games and role-playing games already, and moving into **Magic** was smooth. She didn't like that sometimes other players treated her differently (So hey, let's knock that off!) but was more than willing to hold her own: she had tried to earn her way into playing in the Nationals competition and did very well in a few of the Last Chance Qualification tournaments.
 
@@ -315,37 +315,37 @@ Round 4—Craig
 
 Craig is a funny guy—I really enjoyed our banter as he shared how he felt about his deck and what he liked about things. Despite being unsure about his deck, he felt confident he could deliver for me.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_33.jpg)  
+![](https://i.ormos.uk/d3/08/d30866a201877df116077e2c36d2911ca5a8fe790d40bc2c90d770dfe9c866d4.jpg)
 
 He didn't lead on, however, that he was packing some serious bombs. More on this right now:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_35.jpg)  
+![](https://i.ormos.uk/89/90/89903e8b107f85b0738463d7c24cc2d9eb10706b7644cfa32eab77beb7ae37ec.jpg)
 
 Our first game he had a foil [Chandra Nalaar](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar) that wasted no time in tearing up my best attacker: [Juggernaut](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut). It took my immediate follow up [Rise from the Grave](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) for the [Juggernaut](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) to get him to drop Chandra to 0 loyalty. However, it wasn't long until he revealed that he had another trick up his sleeve.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_36.jpg)  
+![](https://i.ormos.uk/73/e3/73e35d44922e405dd47ce7fdfcc00206e1b512f593592b3cacf0c8cd7021ce97.jpg)
 
 [Overwhelming Stampede](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Stampede) was mitigated, but the cost of life is always dear. Finally he found another bomb, [Magma Phoenix](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Phoenix).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_37.jpg)  
+![](https://i.ormos.uk/98/f2/98f243778c7964547a28b6ad6d16e1544950c9d18b9fe9d2e265b03e1b39856f.jpg)
 
 The obligatory sequel game was another reversal of fortunes. Craig didn't find much action as my [Barony Vampire](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire) and [Howling Banshee](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Banshee) did their thing.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_38.jpg)  
+![](https://i.ormos.uk/67/69/6769657b124e784e50022d6b0ffc72d59f2787fc105151e98d0774778d3916e5.jpg)
 
 Which was hitting Craig's life total. It worked out okay for me once he suited a [Runeclaw Bear](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) up with [Volcanic Strength](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Strength) and I had a [Chandra's Outrage](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage) ready to go.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_39.jpg)  
+![](https://i.ormos.uk/ed/a9/eda9b4bfe8c89cf1d6ebda9d5e0e628633e8045176056a8f49010c5f9f82eff5.jpg)
 
 I won that game!
 
 Finally, it came down to Game 3: guts and glory, or at least a pack or two of ***Magic****2011*, were on the line. Unfortunately my nemesis of the round, [Chandra Nalaar](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), made her second appearance and brought some friends.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_40.jpg)  
+![](https://i.ormos.uk/92/d7/92d7da7b804b1f36fe23024ffd1bc4d381f74b41aa3ac37fe9a78f9d73fef6c3.jpg)
 
 While I worked as best as I could to get my deck going, my slow start was making it tough. Eventually, a [Runeclaw Bear](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) suited up with a [Volcanic Strength](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Strength) was the end for me.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf105_41.jpg)  
+![](https://i.ormos.uk/84/6b/846b8ed09c64802d8da1982a8a7fae980349563fc4550cf2bb50fc6455471086.jpg)
 
 All said, I was still pretty pleased about how everything went.
 

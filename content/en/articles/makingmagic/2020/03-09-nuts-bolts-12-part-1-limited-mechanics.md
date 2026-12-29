@@ -164,7 +164,7 @@ A set having the ability to be played in Limited is a giant advantage for playte
 
 So, what do you need to do to make a set play well in Limited? There are two major things to look at—your mechanics and your themes. Today, I'll be looking at how mechanics shape Limited and thus how you structure your set. Next week, I'll be looking at themes.
 
-![](https://media.wizards.com/2020/images/daily/6isMYUeXPI.jpg)
+![](https://i.ormos.uk/74/91/74916235b4d832596d125257685c65925aebab37a03fc59e9deaa58aaee8405c.jpg)
 
 [Thassa, Deep-Dwelling](https://web.archive.org/web/20200309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+Deep-Dwelling) | Art by: [Jason A. Engle](https://web.archive.org/web/20200309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20A.%20Engle%22%5D)
 
@@ -202,7 +202,7 @@ This is asking about the size of your mechanic. How many cards is it going to re
 
 **Escape** – There are 23 cards with this mechanic in *Theros Beyond Death*, in all five colors, on all different card types, in all four rarities (nine commons, six uncommons, three rares, and five mythic rares). The mechanic is pretty open-ended as it works on any card type and most effects. Its size was more dictated by what the set needed of it than what it needed of the set.
 
-![](https://media.wizards.com/2020/images/daily/e5LmG8FvWm.jpg)
+![](https://i.ormos.uk/5d/c4/5dc4d24b6610df55326a157f9a5ac003fc2a7a0a50577cbe4dc5734a3cff694f.jpg)
 
 [Mire's Grasp](https://web.archive.org/web/20200309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire%27s+Grasp) | Art by: [Chris Rallis](https://web.archive.org/web/20200309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 

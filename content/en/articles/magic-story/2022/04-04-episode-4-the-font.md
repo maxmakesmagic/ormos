@@ -142,7 +142,7 @@ Movement ended his musings.
 
 Xander turned to face the living shadows at the far end of the hall. Into that gloom, he asked, "Have you finally come to kill me, Adversary?"
 
-![](https://media.wizards.com/2022/images/daily/oKhwG9t7bC.jpg)
+![](https://i.ormos.uk/f5/e7/f5e78e98bbb009e12b37e72dd1f1d3b51837a01df240976d93f72ee63eff4283.jpg)
 
 Art by: [Matt Stewart](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Matt%20Stewart%22%5D)
 
@@ -152,7 +152,7 @@ Elspeth stood on the dance floor of the Vantoleone with a platter in hand. Jinni
 
 As a part of the floor team, Elspeth was well positioned to see and hear everything. Moreover, she could move unbothered. No one paid any of the uniformed staff any mind. They were as unimportant as the pennons hung against the pillars or the overgrown flowerpots at the base of each one.
 
-![](https://media.wizards.com/2022/images/daily/nLOlaRnzjd.jpg)
+![](https://i.ormos.uk/c3/85/c3857de0a7f42d38aa103ff0d7ec7b427b7d88141e10f1c19ae9c8f55a57544a.jpg)
 
 Art by: [Kasia 'Kafis' Zelińska](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kasia%22%5D)
 
@@ -270,7 +270,7 @@ Xander never saw the Adversary lift his other hand to point at him.
 
 The *bang* of magic reverberated through Park Heights. But the last thing Xander heard as he staggered away was the clattering of his trusted sword, the tool of his infamy, slipping from his fingers for the last time. His foot met open air, and he plummeted into the clouds below.
 
-![](https://media.wizards.com/2022/images/daily/LryU6MAGrl.jpg)
+![](https://i.ormos.uk/89/76/8976919aa56f4b6cf6e6d7d805d1f3a67290a8c5c95a6c4f76d9e8e7c9d154be.jpg)
 
 Art by: [Yongjae Choi](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -312,7 +312,7 @@ Giada grunted as she pushed open a heavy backstage door. Elspeth put her shoulde
 
 The goons at the far end caught sight of them before they'd taken more than two steps, no doubt alerted to their presence by the noise of the hinges. Elspeth cursed their luck. Had they still been facing the other way, she might have managed to get the drop on them.
 
-![](https://media.wizards.com/2022/images/daily/kUxoZDqsK8.jpg)
+![](https://i.ormos.uk/f3/70/f3709fa7176d331c86715d00f35fbe927480e975c730db6bce6d5fd27b383c07.jpg)
 
 Art by: [Bud Cook](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bud%20Cook%22%5D)
 
@@ -332,7 +332,7 @@ Elspeth could tell by their smirks that these guards underestimated her. "I'd li
 
 Without warning, a flash of green blazed through the air from somewhere behind them. Charged with magic and cool green flame, the arrow exploded with a howl into a ghostly viridian wolf. It landed on the back of one of their first would-be attackers, driving him to the ground. The man yelled an obscenity, trying to twist away, but the spectral wolf sunk in its claws.
 
-![](https://media.wizards.com/2022/images/daily/h9Emuph1CO.jpg)
+![](https://i.ormos.uk/18/e3/18e352c1bd86a631e19e33bd1a97603b8e90396a1186671a86ac5e7801c29faa.jpg)
 
 Art by: [Olena Richards](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Olena%20Richards%22%5D)
 
@@ -428,7 +428,7 @@ Ob Nixilis cracked his knuckles and rolled his head. "I want the families' heads
 
 The city was on fire. The families were at war.
 
-![](https://media.wizards.com/2022/images/daily/pdT0MMFfK2.jpg)
+![](https://i.ormos.uk/a1/b4/a1b46c2b06498100299a0cc79e7516b5d6722ba60342d7e474dc605615293a3f.jpg)
 
 Art by: [Nestor Ossandon Leal](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Nestor%20Ossandon%20Leal%22%5D)
 
@@ -492,7 +492,7 @@ The way those men talked made her sound like an easy target.
 
 She was going to prove them all wrong.
 
-![](https://media.wizards.com/2022/images/daily/UcnChTtNRX.jpg)
+![](https://i.ormos.uk/93/bd/93bdc612aed6b1999d6ff7a5d88f153ebe60624c5a023b5ad91a4630d84e244b.jpg)
 
 Art by: [Rémi Jacquot](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22R%C3%A9mi%20Jacquot%22%5D)
 

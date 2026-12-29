@@ -68,7 +68,7 @@ The two presented the decks and began the match.
 
 Just as Brown wasn't hoping, Matt Sperling opened with a [Thoughtseize](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). Brown had [Bile Blight](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), [Thoughtseize](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), [Dig Through Time](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), and lands to show, and Sperling took the [Dig Through Time](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), betting that his awareness of the black cards would be enough to play around them.
 
-![](http://media.wizards.com/2014/events/gpden15/Finals%20-%20Sperling.jpg)  
+![](https://i.ormos.uk/fe/82/fe82f3f3338b7d14b0b2d01cdeee031bfd6a16baef664422874cd3f829630e6f.jpg)\
 *Matt Sperling*
 
 Sperling got up early with a [Rakshasa Deathdealer](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer). Having an low-cost permanent to deal damage was crucial for the Abzan Aggro deck to start taking down the control-y beast. Sperling got Brown all the way down to 11, but he had a problem—he couldn't draw land. It was turn eight before he hit his fourth. Cards like [Heir of the Wilds](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) and [Anafenza, the Foremost](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) allowed Sperling to keep pressure on, but he was going to need something soon, and by soon, I mean, like, yesterday.
@@ -83,7 +83,7 @@ In the second game, Brown tried to stabilize early with an [Ashiok, Nightmare We
 
 This defense grid from Brown was not as solid this time, and he sunk much lower in life than he did in the first game. He was able to clean up the first wave of creatures with a [Perilous Vault](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault)—despite the Lion being hexproof and indestructible—but Sperling still had some gas in the tank.
 
-![](http://media.wizards.com/2014/events/gpden15/Finals%20-%20Brown.jpg)  
+![](https://i.ormos.uk/43/3b/433b484bf63815b66188e62f2ca66712b42c812a1607da28789a216ae21be7db.jpg)\
 *Andrew Brown*
 
 He tried to get something going before the Blue-Black monster completely crushed his spirit. Sperling wanted this to be his time to take home the Grand Prix trophy.

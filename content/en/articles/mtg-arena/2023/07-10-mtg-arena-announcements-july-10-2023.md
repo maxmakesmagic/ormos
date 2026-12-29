@@ -71,7 +71,7 @@ render_recovery: []
 
 ## Historic Anthology 7 and Explorer Anthology 3 Arrive July 18!
 
-[![](https://media.wizards.com/2023/images/daily/switrlvevut2.jpg)](/en/articles/card-image-gallery/2023/06-30-historic-anthology-7-comes-to-mtg-arena) [![](https://media.wizards.com/2023/images/daily/klc91tro1ren.jpg)](/en/articles/card-image-gallery/2023/06-30-explorer-anthology-3-arrives-on-mtg-arena) 
+[![](https://i.ormos.uk/ef/50/ef50dc04e6b6a8dc02375f59dc17a07cb69e635287dd41ca91c4347470eeece3.jpg)](/en/articles/card-image-gallery/2023/06-30-historic-anthology-7-comes-to-mtg-arena) [![](https://i.ormos.uk/0d/a0/0da078484038028ad34d6718812b8e1334f4b1e6755703013601d1179b3e28ff.jpg)](/en/articles/card-image-gallery/2023/06-30-explorer-anthology-3-arrives-on-mtg-arena)
 
 Two new anthologies arrive on July 18, introducing a total of 50 *Magic* cards to digital play! Historic gets an injection of 25 cards with [Historic Anthology 7](/en/articles/card-image-gallery/2023/06-30-historic-anthology-7-comes-to-mtg-arena) that deepens the format even further.
 
@@ -91,7 +91,7 @@ Play, win *Core Set 2021* showcase basic lands, and change decks as much as you 
 
 ## July Best-of-Three Qualifier Play-In and Qualifier Weekend
 
-[![](https://media.wizards.com/2023/images/daily/thl4rasl9r6dr.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![](https://i.ormos.uk/87/7b/877bc55fc04b31642e06fc37abb28b74a37fe37626b1a4b553e5a0f072302a29.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 This weekend has two back-to-back events that can get you into the competitive *Magic* track fast—a track that could lead the very best players to the Arena Championship 4 later this year and the MagicCon Pro Tour to be held in Chicago in February 2024!
 
@@ -171,11 +171,11 @@ The June 2023 Ranked Season begins June 30 at 12:05 p.m. PT and ends on July 31 
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 
-![Shadow Summoning card style card style](https://media.wizards.com/2023/images/daily/cardstyle_84918_ShadowSummoning.png) 
+![Shadow Summoning card style card style](https://i.ormos.uk/97/4a/974a4378a628be8112117857a82e9552adee80d1b7bc54ae81e4b598d04d1fec.png)
 
  
 
-![Press the Enemy card style](https://media.wizards.com/2023/images/daily/cardstyle_84757_PressTheEnemy.png) 
+![Press the Enemy card style](https://i.ormos.uk/78/e5/78e5671a6fc8ec1ebb7b7bbbddae524a707ee9bf7964829ccab98d85efd0feea.png)
 
 * * *
 

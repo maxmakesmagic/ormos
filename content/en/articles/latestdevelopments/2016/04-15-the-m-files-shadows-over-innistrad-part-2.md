@@ -87,13 +87,13 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 **SPS**—Sam Stoddard, that's-a me!
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF**—Ethan Fleisher, designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg)**EEF**—Ethan Fleisher, designer
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BrH**—Bryan Hawley, developer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)**BrH**—Bryan Hawley, developer
 
 ![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)**EVL**—Erik Lauer, head developer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS**—Yoni Skolnik, developer
+![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg)**YS**—Yoni Skolnik, developer
 
 ![](https://i.ormos.uk/95/14/951499aa2166025f23f1dadec10c5b834d7d69f4f919392cdf310c9250e80713.jpg)**DOH**—Dan Helland, administrator
 

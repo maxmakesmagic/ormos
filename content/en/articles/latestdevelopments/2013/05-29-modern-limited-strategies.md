@@ -145,11 +145,11 @@ I hope you all get a chance to play Limited with *Modern Masters*, be it at your
 
 Sam
 
-![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Top_01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Left_Button_02_Static.jpg)](https://web.archive.org/web/20130529000000/http://magic.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Right_Button_03_Static.jpg)](https://web.archive.org/web/20130529000000/http://magic.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)  
+![](https://i.ormos.uk/07/13/07132f8d9ea691fde05e8fa3086df1a0249f6d72ccc05bbed41a6ea557e9117b.jpg)[![](https://i.ormos.uk/0a/4e/0a4e62213e24c5563cfb36f845cf4d5b0738c7460b18312ca92cc8de66b2fdd7.jpg)](https://web.archive.org/web/20130529000000/http://magic.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)[![](https://i.ormos.uk/ec/cd/eccdde9a97eacb1c17f844e2505b51517d54e05ce8525c96accc375059021fb1.jpg)](https://web.archive.org/web/20130529000000/http://magic.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/rakdos_02.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/de/fe/defe04bd8e7e7ef679f9c8ba5ee5a83dde5750363ead09f9d8232939746190d7.jpg)
 
 ![Sam Stoddard](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**Sam Stoddard**  
 [@SamStod](https://twitter.com/SamStod)  

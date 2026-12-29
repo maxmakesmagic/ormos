@@ -81,13 +81,13 @@ While winning a Pro Tour is the "easy" way to secure a berth at the World Champi
 
 Spain's Javier Dominguez finished with a 12-4 record—the same as Ryoichi Tamada and Paul Dean—but his tiebreakers left him decimal points behind Canada's Paul Dean and watching from the sidelines on Sunday. I have coined the term "virtual Top 8" to describe finishes like this, and there were three players in Milwaukee who came up just a little bit short in the tiebreaker category. Dominguez had two losses in each format and played an Atarka Red deck that included a main-deck [Yasova Dragonclaw](https://web.archive.org/web/20151023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yasova+Dragonclaw). Dominguez, along with countryman and PT Champion Antonio del Moral León, prepared for the tournament with the Willy Edel–led DEX Army team and promises more great things from Spain in the coming season.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151023_Dominguez.jpg)
+![](https://i.ormos.uk/e2/41/e241b141859b9f5add7356ddc9b78308ae8d4a58527bafec2f10ac0c9f653b53.jpg)
 
 *Javier Dominguez*
 
 Chinese Taipei's Hao-Shan Huang is going to be preparing his National team for the World *Magic* Cup knowing that he posted a virtual Top 8 in Milwaukee with two losses in each of the formats in the Pro Tour. His 8-2 record with an Ob Nixilis­–fueled black-red Dragons deck flew under the radar at the tournament, and his is one of two decks I am eager to play with on *Magic Online* this weekend.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151023_Huang.jpg)
+![](https://i.ormos.uk/18/52/1852e54eaf25bc41abadde54e4584e6a279488f6ef5aad9ede927d365b9b5bbe.jpg)
 
 *Hao-Shan Huang*
 
@@ -171,13 +171,13 @@ England's Autumn Burchett was the last of the virtual Top 8 competitors, and I c
 
 Canada's Samuel Tharmaratnam finished Day One of the Pro Tour with a perfect record in Limited and a 3-1-1 record in Standard. A 2-1 record in the second draft of the weekend and another 3-1-1 record in Standard left him as the first of a couple of players to finish with 35 points courtesy of a couple of draws. Canadian *Magic* has never looked stronger. The continued success of the Face to Face Games guys is augmented by the Top 8 finish of Ricky Chin, playing in his first PT, and the ascendant Tharmaratnam, who played Jeskai for this tournament.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151023_Tharmaratnam.jpg)
+![](https://i.ormos.uk/58/31/58312cd38c03437fee8fa713f4f8053fad2109c028c43a6ad276a6bf42b877ad.jpg)
 
 *Samuel Tharmaratnam*
 
 In lockstep with Tharmaratnam for most of the tournament with a 6-2-2 record in Standard was Pro Tour Hall of Famer Patrick Chapin, who also went 5-1 in the Draft portion of the tournament. Chapin is well known for his love of control decks, and I could not wait to see his first pass at what the new control deck would look like. He played Esper with just four [Jace, Vryn Prodigy](https://web.archive.org/web/20151023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn+Prodigy)s as his actual creatures. [Gideon, Ally of Zendikar](https://web.archive.org/web/20151023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) was more than capable of churning out all the critters his deck would need, though.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151023_Chapin.jpg)
+![](https://i.ormos.uk/0f/c4/0fc4b4826a812857195bb5a154ad3b552135e2537a0444ae0faf4678825ad7e1.jpg)
 
 *Patrick Chapin*
 
@@ -268,13 +268,13 @@ In lockstep with Tharmaratnam for most of the tournament with a 6-2-2 record in 
 
 Belgium's Peter Vieren is a two-time Grand Prix Top 8 competitor coming off a second-place finish at Grand Prix Prague earlier this year. Vieren played Blue-Black Control at the Grand Prix, but switched it up for the Pro Tour and played Esper Dragons to a 6-3-1 record. Heartbreakingly, Vieren took an intentional draw in the last round of the tournament, thinking he was unable to make the Top 8—but had he won his match, things may have turned out differently, and I might have been talking about Paul Dean in this segment in place of Vieren.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151023_Vieren.jpg)
+![](https://i.ormos.uk/d3/6d/d36d71851d88306fd3b2acbdacdf91e97f50b92664e92843af63af2d55a55e41.jpg)
 
 *Peter Vieren*
 
 There were a couple of new berths at the World Championship that were announced last week. One of them is the Limited Master invite, which will go to the player with the best record across 24 Pro Tour Swiss matches this season. The United States' Will Erker was one of four players to go 6-0 at Pro Tour *Battle for Zendikar*, and he will be jockeying for that title with Brandon Burton, Paulo Vitor Damo da Rosa, and Don van Ravenzwaaij for the precious invite to compete in that elite tournament over the coming Pro Tours.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151023_Yasooka.jpg)
+![](https://i.ormos.uk/a7/9c/a79c50382501f8e6300e98bdb3984a32019f9deb8882d3142f35b289a082eba6.jpg)
 
 *Shota Yasooka*
 

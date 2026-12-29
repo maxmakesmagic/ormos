@@ -89,7 +89,7 @@ The MTGDad hashtag is awash with *Magic* players describing the joys and anxious
 
 My #MTGDad story is a little different than most. My wife, Yolanda, and I were married ten years ago. She already had three children, so I became a dad to three (ages seven, ten, and thirteen) all at once.
 
-![](http://media.wizards.com/2015/images/daily/SF20150616_0081.jpg)
+![](https://i.ormos.uk/f6/93/f6937f3cb85c374c4967fc45c358c1b0a3bfd848b77f736342238c6e3671d204.jpg)
 
 Being a stepdad, or stepchild, isn’t easy. You are stepping into an existing dynamic and changing things. There isn’t really a set of rules, either. Every stepparent faces a different situation than those who have gone before. I was very lucky to have three children who accepted me into their lives pretty quickly. I wanted to build a relationship with each one and as an #MTGDad, *Magic* was one way to make that happen.
 
@@ -187,7 +187,7 @@ Spencer’s interest in *Magic* right now is at a lull. His new friends prefer v
 
 Maybe this will spark a new interest in *Magic*. Whether he plays or not, Spencer and I share a bond through *Magic*. The game has given us ten years of special moments that might not have happened otherwise.
 
-![](http://media.wizards.com/2015/images/daily/SF20150616_IMG0877.jpg)
+![](https://i.ormos.uk/35/72/3572f027ff48d94a564ef885f330bdb46e229f737753fa5624bd63d1527d9be2.jpg)
 
 I’m an #MTGDad, and I love it.
 

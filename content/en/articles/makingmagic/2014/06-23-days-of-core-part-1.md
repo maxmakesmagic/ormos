@@ -83,7 +83,7 @@ Design Up Ahead
 
 Let me begin today by introducing the design team that assembled *Magic 2015*.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/7hdtdgfasx_mm20140623_forsythe.jpg)
+![](https://i.ormos.uk/35/44/354481fc68bbcc3961e57deeebe4c906bf346177fd32bf5e724e849303cb17a1.jpg)
 
 **Aaron Forsythe (lead designer)**
 
@@ -93,25 +93,25 @@ For those unfamiliar with Aaron's history at Wizards, he was originally hired to
 
 While Aaron does a great job as the director, I miss the days of getting to work with him more as a designer. I'm happy, though, that he still gets the occasional product like *Magic 2015* to stretch his muscles and, as the product shows, he hasn't lost his touch.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/7hdtdgfasx_mm20140623_mccall.jpg)
+![](https://i.ormos.uk/7d/7e/7d7e5919b47e072a79271dbd1b973c6aa4842a259c430ecf709eeb8aeb172a9f.jpg)
 
 **Max McCall**
 
 To me, Max's claim to fame will always be that he was the one person of more than 2,000 applicants over two Great Designer Searches to have a perfect score on the multiple-choice test. Max spent a number of years working for the *Magic* digital department on projects like *Duels of the Planeswalkers* and *Magic Online*. Like most of the digital department, Max enjoyed getting the chance to work on the occasional analog project (i.e., "paper") and was very excited to work on *Magic 2015*. Max has a very keen insight into what makes the game click and brought the same attention he used on the digital side to *Magic 2015*'s design. Max has since left Wizards to work on some other games and he is missed.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/7hdtdgfasx_mm20140623_main.jpg)
+![](https://i.ormos.uk/3b/0f/3b0f7ea6ef88240243aab690345a2bb4b1207834e14615f81e20065e6ea6bcbd.jpg)
 
 **Shawn Main**
 
 Shawn was the one core designer working on the *Magic 2015* design team. Shawn just passed his three-year anniversary working at Wizards and it's clear from watching things like *Conspiracy* that he's clearly hit his stride. I believed strongly when Shawn came in 2nd in the second [Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2) that he had a lot of potential, and watching the potential come to fruition has been a joy. There's so much cool stuff Shawn has done that's in the future for all of you that I know I'm going to have a lot more bios to write. *Magic 2015* is another point in the line of his rising star, and as always he did an excellent job.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/7hdtdgfasx_mm20140623_helland.jpg)
+![](https://i.ormos.uk/95/e1/95e12efb8072019d6d2964028dedf1d21bacb2d8dcbdc08c2f38ec2b3d1a9628.jpg)
 
 **Jenna Helland**
 
 Every bio about Jenna, I always talk about how she came on as the creative team representative and then went on to kick ass as an excellent design team member. This story, though, only works for so long before everyone catches onto the fact that Jenna is just a great addition to any design team. She obviously brings a strong knowledge of the creative elements but she also has the talent to design cards that really resonate, which is particularly useful for a core set that has a little less overall story and a little more card-by-card resonance. So, this time, I'm just going to say that Jenna did her normal, expected, wonderful work as a member of the design team.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/7hdtdgfasx_mm20140623_gills.jpg)
+![](https://i.ormos.uk/53/7b/537b559a5c332fd59a664ce022f3e7f1feb6a1213d6390b0ba32988cc43f1d90.jpg)
 
 **Mike Gills**
 
@@ -131,7 +131,7 @@ Selesnya was also the better choice because the mechanic was all about rewarding
 
 Convoke also ended up filling multiple roles. It could allow you to play a cheap surprise spell when you were tapped out, it let you get a giant creature onto the battlefield much sooner than normal, and it even allowed you to commit all your creatures to play a giant spell.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/7hdtdgfasx_en_mm20140623_3cards.jpg)
+![](https://i.ormos.uk/2a/82/2a8232c07a3922144357e062404da3a6b0624ee4d1a48065ddba0f4606f280d0.jpg)
 
 In fact, convoke worked so well during *Ravnica* design that I knew it would be back one day. It's clean, not too texty, plays well, and does something unique in that it turns creatures essentially into mana. The big question was just which environment would we bring back convoke for?
 
@@ -161,7 +161,7 @@ So *Magic 2015* would make new cards like *Magic 2010* and bring back a popular 
 
 That is when Aaron came up with an interesting idea.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/7hdtdgfasx_en_mm20140623_cardart1.jpg)
+![](https://i.ormos.uk/6f/d5/6fd5b93039021b854dc49baa085e413c23e8d2a66902f71b3dae347d36e52578.jpg)
 
 Art by [Lars Grant-West](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lars%20Grant-West%22%5D)
 

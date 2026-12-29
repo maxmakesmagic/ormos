@@ -64,31 +64,31 @@ Hello and welcome to another week of Latest Developments . . . Okay, no, I don't
 
 # The Development Team
 
-![](https://media.wizards.com/2017/images/daily/CP20170912_DES_Lauer.png)
+![](https://i.ormos.uk/a4/b8/a4b8fb9eed7433701091a2c5ef1bdeed10057838a7075c1e57a198c2157dbe97.png)
 
 **Erik Lauer** – Erik co-led the early development of *Ixalan* before moving on to work on other projects. Erik is the most experienced developer within R&D, having led nine booster sets. He was invaluable for vetting ideas I had and making sure the set was making the right amount of progress to be successful.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/CP20170912_DES_Humphreys.png)
+![](https://i.ormos.uk/25/0d/250d2c58de55092fc7d5d978dd2e0e6b25c6778636038a5c58a466f14c447b64.png)
 
 **David Humpherys** – Speaking of experienced developers, Dave is the second most experienced developer within R&D, having led seven booster sets, and was immensely helpful in making sure the set was living up to its expectations. Dave is also excellent at giving incredibly constructive feedback and knowing what steps a set needs to take next to be successful.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/CP20170912_DES_Fleischer.png)
+![](https://i.ormos.uk/73/48/73486bc0f44bbd531db2b2abea5bdfd18469e612f6555fd2baadcd19e2efbe0a.png)
 
 **Ethan Fleisher** – Ethan was the design team representative for most of the development of *Ixalan*, and since he was also intended to lead the development of *Core 2019*, he was here to learn more about the process of developing sets. Ethan brought his design sensibilities to the set and made sure that even when we were fitting tribes into colors they had never been, they would match the tribal-identity and color-pie needs.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/CP20170912_DES_Skolnik.png)
+![](https://i.ormos.uk/6d/8e/6d8ebbdd0492a545879151668647903614d244e7c1e5cf5e0ef89097fd96e641.png)
 
 **Yoni Skolnik** – Yoni may not be as well known as some of the other people on this list, but he is a great developer in his own right. One of the newer members of the team at the time we started *Ixalan*, he had a great ability to figure out solutions to problems and to ensure conversations that needed to happen did.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/CP20170912_DES_Wyatt.png)
+![](https://i.ormos.uk/bd/08/bd081f027033cdbf5704ffbbfc27010372750a0229c378aab4bc755dc150fa9a.png)
 
 **James Wyatt** – James Wyatt was the story lead on this set and someone who I had worked with before on *Shadows over Innistrad*. James is amazing at crafting stories and was able to answer all kinds of questions we had about how the story would play out and how the tribes were supposed to feel.
 
@@ -96,13 +96,13 @@ Hello and welcome to another week of Latest Developments . . . Okay, no, I don't
 
 During the latter half of development, we added on two people from the Play Design team to the set to ensure that it would be able to succeed in Constructed while remaining balanced for Limited.
 
-![](https://media.wizards.com/2017/images/daily/CP20170912_DES_De-Tora.png)
+![](https://i.ormos.uk/dd/a2/dda2f35e659d8c4590441e95fb9ecc0d556ab0d3218fa7b61ede1fbcdef1770d.png)
 
 **Melissa DeTora** – Melissa, who now writes the Play Design column, has a ton of experience playing at the top levels of the game, including a Pro Tour Top 8. On this set, she was the most helpful with Limited, where she gave tons of awesome feedback in terms of how strong cards were and what kind of effects would improve the environment.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/CP20170912_DES_Ingram.png)
+![](https://i.ormos.uk/3f/a2/3fa242b6285e55dc89041ae153267a2ae1fea23aa7194fd012a1483bbf9e8352.png)
 
 **Pete Ingram** – At the time he was put on the team, Pete was pretty new at the company, and he had the most in-depth knowledge of the real-world Standard. Beyond that, Pete was also frequently the most skeptical about what would work and what wouldn't, which helped me to push cards to the point they needed to be for Standard.
 
@@ -110,13 +110,13 @@ During the latter half of development, we added on two people from the Play Desi
 
 Late in the process of making of *Ixalan*, after the meetings had actually stopped, we decided to make some changes to our philosophies around Standard and set complexity. Rather than just hope that the work we had completed met close enough with the changing needs of the sets around it, we decided to reopen the file and incorporate some of the changes that we knew we were making.
 
-![](https://media.wizards.com/2017/images/daily/CP20170912_DES_Prosak.png)
+![](https://i.ormos.uk/dd/db/dddbd51bda2271a008ecf2cfaa1fb779e9a999ebb5c669680613a8953d4f0f0b.png)
 
 **Adam Prosak** – Adam is a good friend of mine, even before he came to Wizards. One of the things I most appreciate about Adam is that he is always looking to improve the sets he's working on and knows when to not mince words when it comes to cutting through problems. Considering we only had a few weeks to implement some big changes, this was very appreciated.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/CP20170912_DES_Brown.png)
+![](https://i.ormos.uk/90/02/9002d4a5e5038c19136fb9e3f3fe60bb72154c94f1726b1c7a73f3ddf16f58ff.png)
 
 **Andrew Brown** – When Andrew joined the team, he was the newest member of R&D. As someone with a background in game design and recent Top 8s in the Pro Tour, he helped to push the coolest cards to being fun in Constructed and had a ton of great thoughts on how to quickly make changes to the set to line it up with the new rotation plan.
 

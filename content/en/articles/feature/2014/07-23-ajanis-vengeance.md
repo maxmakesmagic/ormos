@@ -139,7 +139,7 @@ A moment after he finished eating, a young female leonin with gray fur entered t
 
 "Good morning," Seza said brightly.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_oreskosswiftclaw.jpg)
+![](https://i.ormos.uk/90/03/9003a6af09cf92450336a8315bb656f485fda1b1ad22fa14fe8cff63a688b087.jpg)
 
 [Oreskos Swiftclaw](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Swiftclaw) | Art by [James Ryman](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Ryman%22%5D)
 
@@ -163,7 +163,7 @@ They left the tent, and she led him through the burgeoning city for a few minute
 
 The gymnasium itself was somewhat less grand than Ajani was expecting. The humans here often built huge freestanding building complexes in which to exercise. This gymnasium was little more than a curtained-off area that contained wagons of weights and racks of weapons, but it was still more than he would have been able to find in Naya. And at the center of it all was Brimaz, standing tall and strong with his scar-crossed chest bare in the morning light. He was not wearing his crown, but his bearing and the berth that the other leonin gave him made his position clear.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_brimazkingoforeskos.jpg)
+![](https://i.ormos.uk/20/2f/202f657dd5186a6d23f925f037078614e7c030c0345e7405928c0869baeb4864.jpg)
 
 [Brimaz, King of Oreskos](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) | Art by [Peter Mohrbacher](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Peter+Mohrbacher%22%5D)
 
@@ -245,7 +245,7 @@ The journey was long, and it was a relief to see Meletis's gleaming walls and bu
 
 "I seek Heliod's temple," he said quietly to the guards when he arrived at the gate. One of them seemed suspicious, but the other was happy to provide him with directions, although he still spoke to Ajani as one might speak to one's pet cat. After twenty minutes of navigating the Meletian streets and the stares of their human occupants, Ajani found himself at the base of the stairs outside the largest temple to Heliod in all of *Theros*.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_templeofenlightenment.jpg)
+![](https://i.ormos.uk/c6/5f/c65f7f4a225d6644345de267834292d6323b2a5ad699e3ca74d0fdaea1385dcc.jpg)
 
 [Temple of Enlightenment](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Enlightenment) | Art by [Svetlin Velinov](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Svetlin+Velinov%22%5D)
 
@@ -323,7 +323,7 @@ Ajani smiled, and shook his head. "I did not before."
 
 He stayed in the city for several days, sharing his message, subsisting only on the kindness and sympathy of those who found his words inspiring. He often slept in the homes of those who listened to him. Twice he slept on the streets, but each time Elspeth's cloak was enough to keep him warm through the night. He found many who rejected his ideas, but a few more each day seemed sympathetic, and perhaps those few returned to their lives with new ideas about the divine forces that live in the skies of *Theros*.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_travelingphilosopher.jpg)
+![](https://i.ormos.uk/69/2b/692b9d280eb9b7cd5f371e605ce17867ff8fc3d2845fdcec30f2a51e218efcef.jpg)
 
 [Traveling Philosopher](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveling+Philosopher) | Art by [James Ryman](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Ryman%22%5D)
 
@@ -345,7 +345,7 @@ Brimaz spoke. "It is good to see you again."
 
 Ajani stepped forward. "I am ready to tell my story."
 
-![](http://media.wizards.com/2014/images/cardart/cardart_ajanisteadfast.jpg)
+![](https://i.ormos.uk/1d/c0/1dc0d2cd0169876b450c597b8e1e76f31b3b4b48af9960cce146195d0beb695c.jpg)
 
 [Ajani Steadfast](https://web.archive.org/web/20140723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Steadfast) | Art by [Chris Rahn](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D)
 

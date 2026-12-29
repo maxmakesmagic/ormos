@@ -141,7 +141,7 @@ First, Severin has 1 [Sagu Mauler](https://web.archive.org/web/20141025000000/ht
 
 Second, Severin has 4 [Drown in Sorrow](https://web.archive.org/web/20141025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) in the sideboard. When asked about why he included the sweeper, he said that he expected more mono-red this weekend and needed a way to beat it. 
 
-![](http://media.wizards.com/2014/events/gpsto14/Thoralf-Severin.jpg)
+![](https://i.ormos.uk/d4/11/d411e3c59f101b3daa1ad67bc0c1773c79f611a8d6ff55a4d11792f45c9f04a7.jpg)
 
 *Thoralf Severin* 
 

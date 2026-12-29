@@ -68,7 +68,7 @@ In *Theros* block, thus far, he has given us both Xenagoses... Xenagi... (This i
 > 
 > Mood: A gregarious trickster with a dark ambition.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_xenagoscrop.jpg)
+![](https://i.ormos.uk/d7/de/d7debd190ff29bba8c13e947fd41e4b36ab45a72e1779c5193b024f335c8e7e3.jpg)
 
 *Click to switch between views*
 
@@ -92,7 +92,7 @@ In *Theros* block, thus far, he has given us both Xenagoses... Xenagi... (This i
 > 
 > Notes: He has successfully catapulted himself into godhood, and that's how darkly pleased with himself he should seem.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_xenagodcrop.jpg)
+![](https://i.ormos.uk/c6/c2/c6c2332155f4462edbe9bdc27583c803b85bb704d942bd74bed93b4b4e5bcbf9.jpg)
 
 *Click to switch between views*
 
@@ -100,18 +100,18 @@ In addition, we have three other pieces from Chan. We saw [one of them last week
 
 ### Arena Athlete
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_arenacrop.jpg)
+![](https://i.ormos.uk/17/36/17366bac3e828e73df042fd7703c4b824b57d18f97a42bdae1084c3f718efcc4.jpg)
 
 *Click to switch between views*
 
 ### Thassa, God of the Sea
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_thassacrop.jpg)
+![](https://i.ormos.uk/bd/5f/bd5ff273aec2445f66af80ff9ffbc0ef27dc14896d3f415bd40898476edaefd8.jpg)
 
 *Click to switch between views*
 
 ### Spirit of the Labyrinth
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_spiritcrop.jpg)
+![](https://i.ormos.uk/c0/51/c0516cbd9d1a2b651569b265225c76548d86880518110d1681622c14b489ff78.jpg)
 
 *Click to switch between views*

@@ -77,7 +77,7 @@ When he got to Hayne's eventual deck color, Red, Calcano had to do a more thorou
 
 He rebuilt the Green and White and was ready to tune. "Man, I love [Restock](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restock). And I love [Titanic Growth](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth)." Usually in Sealed, pump spells are worse than in Draft. But Calcano believes that because most of Black's removal is expensive ("Well, you can't play around [Ulcerate](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulcerate) anyway; it's one mana"), and there's very little bounce because Blue's not worth it ("Except for [Peel from Reality](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality), but that's not even that good"), [Titanic Growth](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) constantly gets in for the damage and blows people out. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Calcano%20Building.jpg)
+![](https://i.ormos.uk/64/85/6485b204a6925e209d01cb2ae32a7ed60049d7cca0e4b2640db1f35075ab73b1.jpg)
 
   
 
@@ -154,7 +154,7 @@ Around this time, bow-tie-aficionado, Roberto Gonzales, walked by and snuck a pe
 
 Gonzales argued his case. "You're only going to draw that Cathar in your opening hand in, what, 5% of your games? Drawing [Restock](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restock) on turn five will win you the game more often than drawing [Selfless Cathar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Cathar) on turn five." 
 
-![](http://media.wizards.com/2014/events/gpslc14/Calcano%20&%20Gonzales.jpg)
+![](https://i.ormos.uk/bd/ae/bdae35c8266588e8d7800abcd7c05a83d9e73b62a4995747494f2fc16f41d8d8.jpg)
 
   
 

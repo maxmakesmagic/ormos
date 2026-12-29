@@ -86,7 +86,7 @@ Before going much further, it's important to lay down the most crucial note in t
 
 A team is incredibly useful because you can work together with other people on new decks and ideas—and thanks to the robust powers of the internet, it's easier than ever to share thoughts and stay in touch. And if you want a group of people to work with to prepare, sometimes you need to be proactive.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Secure-the-Wastes.jpg)
+![](https://i.ormos.uk/26/51/2651f0443d376b4720eb3476e7dc75312f6eee7a48322043b034a1822be5285e.jpg)
 
 [Secure the Wastes](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) | Art by [Scott Murphy](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Scott+Murphy%22%5D)
 
@@ -114,7 +114,7 @@ If your goal is to be successful (and hopefully it is), then you're going to wan
 
 For example, if I send you a message about my aforementioned [Zada, Hedron Grinder](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zada%2C+Hedron+Grinder) deck, a response of "Zada isn't good in Constructed, sorry" isn't very useful or constructive. Sure, maybe Zada isn't good in Constructed *yet—*but the idea is at least worth entertaining just in case. [Pack Rat](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) also wasn't a card that people called "good in Constructed"—until suddenly, people started playing it and it was. Think about how the deck might actually play out without limiting yourself to what the popular opinion about the card might be.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_mp9vR4xNwb.jpg)
+![](https://i.ormos.uk/bb/11/bb1129e773ceeae680c1f3418f0526f36ee231a8edea556115699f43dff9cda0.jpg)
 
 [Zada, Hedron Grinder](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zada%2C+Hedron+Grinder) | Art by [Chris Rallis](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rallis%22%5D)
 
@@ -157,7 +157,7 @@ A few aspects to look at are things like:
 
 There's a lot you can learn from the games outside of just what the numbers tell you. If you played ten games and just recorded the above data for all of them, you would end up with a ton of good information about how to improve your deck and its gameplay.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FRF_Scroll-of-the-Masters.jpg)
+![](https://i.ormos.uk/0f/f4/0ff4179ba5cf88e858b9b42d32bd1b9a697a2a325cef58d16491163d51339eb7.jpg)
 
 [Scroll of the Masters](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+of+the+Masters) | Art by [Lake Hurwitz](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lake+Hurwitz%22%5D)
 

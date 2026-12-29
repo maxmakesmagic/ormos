@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After fifteen rounds of Standard, nearly 750 players were eliminated, leaving only eight players behind. Let's get to know them a little more!
 
-![](http://media.wizards.com/2017/events/gpman17/gpman17_TOP8_GroupPhoto.jpg)
+![](https://i.ormos.uk/4a/e2/4ae2dfface5a28a473f9fc65d8728fa5fb4bf97bf38c4444c79a7ea9e3d3c298.jpg)
 
 * * *
 

@@ -95,7 +95,7 @@ Though Sun was developing his board fine—[Rummaging Goblin](https://web.archiv
 
 Sun's start looked stronger this game with a [Child of Night](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Night), [Necrogen Scudder](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogen+Scudder), [Borderland Marauder](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Marauder) and an [Inferno Fist](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Fist) on the lifelinker. It was 12-22 in Sun's favor going into his fifth turn. Yeah, that's a bit stronger. 
 
-![](http://media.wizards.com/2014/events/gpslc14/McLaren,%20dismayed.jpg)
+![](https://i.ormos.uk/55/0e/550e52cf00ffb5e0a3d660227741bd881797050e4e712c0bdb026041e4db0856.jpg)
 
   
 
@@ -111,7 +111,7 @@ McLaren was on the play this game, which would be an extra half-turn to develop 
 
 The next turns saw Sun aggressively trading with McLaren's early team—[Stoke the Flames](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) on [Razorfoot Griffin](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razorfoot+Griffin), and marauder for the gargoyle—hoping to stem any expensive convoke cards in the process. The plan worked for a few turns and the totals became 13-24 for Sun. McLaren found his fifth land (on turn six) and cast [Master of Predicaments](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Predicaments) to put a kink in the whole "attacking" thing Sun had going on. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Allen%20Sun.jpg)
+![](https://i.ormos.uk/0d/b5/0db5f4f9950173db4888c46120c9f263b25c912e127401030e53bb52da8c2303.jpg)
 
   
 

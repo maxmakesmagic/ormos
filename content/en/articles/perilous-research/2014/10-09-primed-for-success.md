@@ -103,7 +103,7 @@ What new cards have the potential to be big players in the new Standard environm
 
 The new Charms are all exceptionally powerful. [Temur Charm](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Charm) combos with [Hornet Nest](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest), which is one of the better cards for the new Standard. [Jeskai Charm](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) kills Planeswalkers, creatures, and sometimes players. [Abzan Charm](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) and [Mardu Charm](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm) are Swiss army knives that will always be great draw steps at any point in a game. Even [Sultai Charm](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Charm) may see play in some capacity as a two-of.
 
-![](http://media.wizards.com/2014/images/cycles/cardcycle_en_ktk_charms.jpg)
+![](https://i.ormos.uk/3b/aa/3baadc5d14a0b08ba7fae59264b9792246df01c260595a9f54fc652cb46f1a05.jpg)
 
 *Khans of Tarkir* sure has a lot of goodies, but the new cards and the rotation are sure to change which existing cards are best for the new Standard environment. What existing legal cards are best positioned to take advantage of the new format's weaknesses?
 

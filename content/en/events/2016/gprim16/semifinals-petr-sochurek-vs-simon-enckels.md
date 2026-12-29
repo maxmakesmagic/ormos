@@ -64,7 +64,7 @@ Sochůrek cast two more [Dromoka's Command](https://web.archive.org/web/20160814
 
 [Thermo-Alchemist](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) and [Stormchaser Mage](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage) took the game.
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_semi_sochurek.jpg)  
+![](https://i.ormos.uk/b4/91/b49133f418d1414542ea84167d2289c0475a1e7da3ada7a9347435eeb4a9ff76.jpg)\
 *Petr Sochůrek*
 
 The players were shuffling in silence. The whole proceeding had an air of dead seriousness to it. Sochůrek decided to lighten the mood.
@@ -81,7 +81,7 @@ So it would come to a third game. This time, both players took a mulligan, and a
 
 Specifically, Enckels was unable to find a fourth land, a real problem considering that he didn't use one of his lands to have [Dispel](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) mana available. Nevertheless, he made some headway with [Thermo-Alchemist](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) and [Stormchaser Mage](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage). When his [Thermo-Alchemist](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) blocked Sochůrek's [Duskwatch Recruiter](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter), the latter finally knew for certain that there was a [Dispel](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) in Enckel's hand and didn't cast [Dromoka's Command](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command). He would get a better trade out of it later.
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_semi_enckels.jpg)  
+![](https://i.ormos.uk/a6/9c/a69c26d41b4ddac59ce103f0c2f58a2598f2e5359e7947f95c3b4bbd9756701b.jpg)\
 *Simon Enckels*
 
 Eventually, Enckels tapped all of his lands for [Collective Defiance](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Defiance) after all, taking Sochůrek to 9, when the latter was tapped out. However, on his turn, Sochůrek used his [Dromoka's Command](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) to kill [Thermo-Alchemist](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) and cast [Ojutai's Command](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%27s+Command) to get back [Selfless Spirit](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit) and go back to 12.

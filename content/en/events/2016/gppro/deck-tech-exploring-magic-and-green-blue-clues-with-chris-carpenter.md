@@ -67,7 +67,7 @@ His lands give away his experience. Carpenter came armed with *Revised* lands, t
 
 "Honestly, I was terrified to come here," he said. "I've never played in a big tournament, and I don't even win all that much at FNM. But I heard this was a few hours away, and I thought I would give it a shot."
 
- **![](http://media.wizards.com/2016/events/gppro16/GP_PVD16_Chris_1.jpg)**  
+ **![](https://i.ormos.uk/7a/f5/7af5132bda38bbe19e61cafb378d93ade5a4a49fcc6ea4f2c21f8cf6a9926b32.jpg)**\
 *Chris Carpenter is a player recently returned to Magic who made the step of attending his first Grand Prix.* 
 
 For Carpenter, the trip to his first Grand Prix is a long time in the making. His most vivid memories of his early *Magic* career come from casting *Homelands* and *Ice Age* cards in his younger days. It didn't take long for him to become hooked on the game, though a career and children took him away from the game for an extended period. 
@@ -84,13 +84,13 @@ Carpenter's deck definitely qualifies as "fun". Taking advantage of previously f
 
 It also allows him to create board states like this.
 
- **![](http://media.wizards.com/2016/events/gppro16/GP_PVD16_Chris_2.jpg)** 
+ **![](https://i.ormos.uk/13/85/13853995239b53d86e2abd19369fa6bf10c2c15eb2997b15b2b67af9ba62c82b.jpg)**
 
 Using [Jace's Scrutiny](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Scrutiny) on your own creature just to create tokens, then using double [Confront the Unknown](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confront+the+Unknown) for lethal? Not bad for a homebrew. It may not be a perfect list, but Carpenter is happy that he's found some success at his first big tournament, and ecstatic that he's done it while displaying the creativity (he calls his deck "Tamiyo's Patrol") that brought him back to *Magic* in the first place. 
 
 From the kitchen table to Friday Night *Magic* to a hot start at Grand Prix Providence, Carpenter is, as he puts it, living the dream of casual *Magic* players everywhere. 
 
- **![](http://media.wizards.com/2016/events/gppro16/GP_PVD16_Chris_3.jpg)** 
+ **![](https://i.ormos.uk/e9/d2/e9d23f5b30694e1de41f16ea87699d74243bf2d977999dbef37f958adba8fa6e.jpg)**
 
 <section class="archive-deck" data-deck id="chris_carpenters_green-blue_clues">
 <h2>Chris Carpenter's Green-Blue Clues</h2>

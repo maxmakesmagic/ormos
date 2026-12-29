@@ -142,7 +142,7 @@ We're still adapting to a blockless world. Having a year where every set occurs 
 
 # *Throne of Eldraine*
 
-![Throne of Eldraine Key Art](https://media.wizards.com/2020/images/daily/ELD_keyart.jpg)
+![Throne of Eldraine Key Art](https://i.ormos.uk/53/71/5371ae733bb04fa6ad050c1ed570728168a30bb1e685bd426896b1cd9312af0d.jpg)
 
 ## Highlights
 
@@ -174,7 +174,7 @@ Another common complaint I got was that the Limited format could get a bit slugg
 
 # *Theros Beyond Death*
 
-![Theros Beyond Death Key Art](https://media.wizards.com/2020/images/daily/THB_keyart.jpg)
+![Theros Beyond Death Key Art](https://i.ormos.uk/cb/75/cb7579c22cc34b2b91c344200e8580052eb2c0c441793f10e6811bdb90525c48.jpg)
 
 ## Highlights
 
@@ -206,7 +206,7 @@ When we announced that we were returning to Theros, there were a number of playe
 
 # *Ikoria: Lair of Behemoths*
 
-![Ikoria: Lair of Behemoths Key Art](https://media.wizards.com/2020/images/daily/IKO_keyart.jpg)
+![Ikoria: Lair of Behemoths Key Art](https://i.ormos.uk/7e/4b/7e4b64d5ade8a6c8f02fd46b1171b67e92a1bff001ca61ea813e4ec4f3675f2d.jpg)
 
 ## Highlights
 
@@ -242,7 +242,7 @@ Another common complaint I got was that the cards and the book contradicted one 
 
 # *Core Set 2021*
 
-![Core Set 2021 Key Art](https://media.wizards.com/2020/images/daily/M21_keyart.jpg)
+![Core Set 2021 Key Art](https://i.ormos.uk/5b/4b/5b4b9a314f5553f469867e18502dc9d3160ac0a9d2160b608fed7e53271557d3.jpg)
 
 ## Highlights
 
@@ -274,7 +274,7 @@ Teferi has one planeswalker card (albeit with a lot of different variants), a cy
 
 # *Jumpstart*
 
-![Jumpstart Key Art](https://media.wizards.com/2020/images/daily/JMP_keyart.jpg)
+![Jumpstart Key Art](https://i.ormos.uk/f9/3f/f93f6da596f734fe2f1acd823ec66267ce322b5b43abc627fb6258d4d052065a.jpg)
 
 ## Highlights
 

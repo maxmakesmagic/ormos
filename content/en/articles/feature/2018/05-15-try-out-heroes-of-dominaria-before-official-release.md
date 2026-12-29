@@ -86,12 +86,12 @@ Still not enough? You want some never-before-seen images of the game? Well aren'
 
 *(Note: Game images not final.)*
 
-![](http://media.wizards.com/2018/images/daily/vHwA6mmcZo.jpg)
+![](https://i.ormos.uk/47/67/476775c94e813741b8c1e559e01bba1e60ca1b428eea84cb09ff4143057c0db8.jpg)
 
-![](http://media.wizards.com/2018/images/daily/KaeSuRDVnL.png)
+![](https://i.ormos.uk/b3/02/b3023dede9ec24745d6bb6e091096f2ef927d0e33dde8f34808c6d920f688c4e.png)
 
-![](http://media.wizards.com/2018/images/daily/kBM6P1a4Lg.png)
+![](https://i.ormos.uk/f7/eb/f7ebf1ee9ffb929ef4f4b0aa05c1c7c643017a13e7f4b27ffd260d6503ca776f.png)
 
-![](http://media.wizards.com/2018/images/daily/2IxolmHhK5.png)
+![](https://i.ormos.uk/4d/72/4d722c1b9d1c5883ffa83dab79601ea8491866f861d621c0e6a2c6977c262360.png)
 
-![](http://media.wizards.com/2018/images/daily/23leJ5BmDB.png)
+![](https://i.ormos.uk/ca/f2/caf27b4052ba76071b65e4a6f74c43c774330abc6b3079a5f2a1bf85d031832e.png)

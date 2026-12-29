@@ -121,7 +121,7 @@ For more info on MTGO Supreme Draft Events, click [here](/en/articles/magiconlin
 
 All paid accounts on file as of last week's downtime have been given a Vintage Point—good for a free entry into the *Vintage Cube* Draft League during this three-week run.
 
-![Vintage Cube Entry](https://media.wizards.com/2021/images/daily/img_vintagecubeentry.png)
+![Vintage Cube Entry](https://i.ormos.uk/7c/e9/7ce9048fd34a1925924c0681b88520377119caa3ca3260f434a787d4ea7eba39.png)
 
 * * *
 

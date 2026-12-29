@@ -79,7 +79,7 @@ render_recovery: []
 ---
 On October 4, the universes of *Magic: The Gathering* and AMC's *The Walking Dead* will collide in a one-of-a-kind *Secret Lair* crossover!
 
-![Coming Soon!](https://media.wizards.com/2020/images/daily/k5jKEtmqPU.jpg)
+![Coming Soon!](https://i.ormos.uk/ff/9a/ff9a325e64cb8f66a01d2b94b4be9e51e121d3f656d07c69c13d08530210e744.jpg)
 
 *Secret Lair X The Walking Dead* will be available for preorder October 4–12, with the cards to be printed and shipped after the preorder concludes. That means if you want them, you're guaranteed to be able to order the drop—but they won't stick around forever! The cards included in this very special *Secret Lair* drop will be completely new to *Magic*, depicting the iconic characters of the long-running and critically acclaimed TV series. These are mechanically unique cards that will be legal in Eternal formats. Commander players especially should look forward to bringing their favorite characters from *The Walking Dead* to life on the tabletop!
 

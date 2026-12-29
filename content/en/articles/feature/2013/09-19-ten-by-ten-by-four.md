@@ -92,7 +92,7 @@ As I said last week, this will be the final edition of Top Decks. If we had gone
 
 /mic drop
 
-![](http://media.wizards.com/images/magic/daily/td/td256_micdrop.jpg)
+![](https://i.ormos.uk/d1/6a/d16a7ec1083909f38f8b074ab3b14b36bb1207f05d73dbfb129071a302104286.jpg)
 
   
   
@@ -113,7 +113,7 @@ Anyway, this sorta goodbye will be a retrospective of ten big things you could h
 
 2\. Quick quiz... Top 8; seven Goblins decks and one Psychatog. What archetype is likely to win the tournament? The answer might surprise you. [Dan Paskins's Worst Nightmare](/en/articles/swimmingwithsharks/2005/03-24-dan-paskinss-worst-nightmare).
 
-![](http://media.wizards.com/images/magic/daily/td/td256_psychatog.jpg)
+![](https://i.ormos.uk/83/5e/835e3f14ec2b6114497b86d9e1d9731f3adbc208996cb770933abc8a6116208b.jpg)
 
   
   
@@ -203,7 +203,7 @@ You may have noticed, but I love thinking about **Magic** as much as I love play
 
 Speaking of which, "How to Think About **Magic**" is the most explicit "thinking" article I did working on Top Decks—also a lot of fun to both read and write. If there is a \*\*\*\*\* article on this page, I think "How to Think About **Magic**" is one. "You Asked Because I Asked" may have been the most fun to write, but "How to Think About **Magic**" is my pick for the actual best by me of the last nine years.
 
-![](http://media.wizards.com/images/magic/daily/td/td256_thinkaboutmagic.jpg)
+![](https://i.ormos.uk/20/2f/202ff84ae47965377925885e7ede9b8a3bf4baa794527744d7592b30233724a4.jpg)
 
   
   

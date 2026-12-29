@@ -84,7 +84,7 @@ And what's the first thing you're going to do upon opening each booster?
 
 Well, if you're like many, many other *Magic* players, you're going to head to the back of the pack and look at your rare!
 
-![](http://media.wizards.com/2017/images/daily/BB20170706_Booster_Gold.png)
+![](https://i.ormos.uk/ab/2b/ab2bcae57581f8d98c41bc781f7c31717b41c786f99370993b9bd0cce1a23c54.png)
 
 This is something we all start doing from the beginning of our booster-cracking experiences. We all want to know: "What is the awesome goodie I opened up?"
 
@@ -116,7 +116,7 @@ Now, here's the problem: it might not be right to play either of those two color
 
 Ryan takes a different tactic here.
 
-![Seasoned Tactician](http://media.wizards.com/2017/images/daily/cardart_AL_Seasoned-Tactician.jpg)
+![Seasoned Tactician](https://i.ormos.uk/45/6b/456b4916554ebcdea997c763f761c8007acf7e72bbd2a154cebe39a8137a163b.jpg)
 
 [Seasoned Tactician](https://web.archive.org/web/20170706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3215) | Art by [Dan Frazier](https://web.archive.org/web/20170706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Frazier%22%5d)
 
@@ -144,7 +144,7 @@ Sometimes you end up with great Sealed pools, and that's awesome. But a whole br
 
 And that's where building toward your rares really can appropriately come into play.
 
-![The Locust God](http://media.wizards.com/2017/images/daily/c4rd4r7_P1QacuvoDg.jpg)
+![The Locust God](https://i.ormos.uk/96/00/9600d93a552edd4f8b19b2da09bff1e6b8a86056f610390b734f800acea56944.jpg)
 
 [The Locust God](https://web.archive.org/web/20170706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Locust+God) | Art by [Lius Lasahido](https://web.archive.org/web/20170706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 

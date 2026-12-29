@@ -83,7 +83,7 @@ render_recovery: []
 ---
 The artisans of Kamigawa chose to commemorate the Era of Enlightenment by weaving a wall tapestry of embroidered silk.
 
-![Era of Enlightenment](https://media.wizards.com/2022/images/daily/J27sdyyesd.jpg)
+![Era of Enlightenment](https://i.ormos.uk/78/77/7877c9da4bb232158e881c111ac17ddc1c4c3822ce59af9e39d5060286c97997.jpg)
 
 Era of Enlightenment | Art by: [AMAYAGIDO](https://web.archive.org/web/20220119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22AMAYAGIDO%22%5D)
 

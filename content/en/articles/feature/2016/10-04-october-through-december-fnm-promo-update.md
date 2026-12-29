@@ -69,7 +69,7 @@ It can't be all Eldrazi all the time—at some point the heroes of the story wer
 
 ![](http://media.wizards.com/2016/images/daily/90zJv3mTob.png)
 
-![Rise from the Tides](http://media.wizards.com/2016/images/daily/c4rd4r7_90zJv3mTob.jpg)
+![Rise from the Tides](https://i.ormos.uk/35/24/352446d5d42f9252431ab6222b43ff563a12235035fecea8749cf88e0e07c3cd.jpg)
 
 [Rise from the Tides](https://web.archive.org/web/20161004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Tides) Promo | Art by [Lucas Graciano](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lucas+Graciano%22%5d)
 
@@ -81,7 +81,7 @@ Well that's just—just horrifying. I know *Eldritch Moon* and *Shadows over Inn
 
 ![](http://media.wizards.com/2016/images/daily/t3Stzolbsl.png)
 
-![Fiery Temper](http://media.wizards.com/2016/images/daily/c4rd4r7_t3Stzolbsl.jpg)
+![Fiery Temper](https://i.ormos.uk/9b/a8/9ba8c9ed17aa0aff53692ed7b33954fc1366121f6a06a97a006fa9019ba19c46.jpg)
 
 [Fiery Temper](https://web.archive.org/web/20161004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) Promo | Art by [Eric Deschamps](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -91,6 +91,6 @@ If you happened to pick up one of those terrifying Fiery Tempers, this is a pret
 
 ![](http://media.wizards.com/2016/images/daily/3gU2ll5zKi.png)
 
-![Call the Bloodline promo](http://media.wizards.com/2016/images/daily/c4rd4r7_3gU2ll5zKi.jpg)
+![Call the Bloodline promo](https://i.ormos.uk/17/2d/172d55bfb747955cee4783a0b5d053c88bf7edd2b7f37e642cc3576e293204b4.jpg)
 
 [Call the Bloodline](https://web.archive.org/web/20161004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Bloodline) Promo | Art by [Magali Villeneuve](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)

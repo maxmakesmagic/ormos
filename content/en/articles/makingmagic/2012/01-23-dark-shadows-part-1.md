@@ -121,7 +121,7 @@ There were numerous ways for us to show that the humans were in trouble. Here's 
 
 I know this is a very subtle thing, especially because many of the humans on double-faced cards in *Innistrad* transform into monsters, but I'm a big believer that a key element of getting something to "feel right" is to hit the same theme at every element of the design. The audience might not consciously notice all the choices made but the subconscious picks up that everything fits together.
 
-![](https://i.ormos.uk/00/76/00763cef88bd75e0b10275ea12a2a326286647e3fefae74905cb508e0f1030e6.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card01b.jpg)
+![](https://i.ormos.uk/00/76/00763cef88bd75e0b10275ea12a2a326286647e3fefae74905cb508e0f1030e6.jpg)![](https://i.ormos.uk/97/e0/97e0eac3f766aaeebdc58d68872213c383709844bb4bd6b551c8885e447ca3b1.jpg)
 
 One of the most interesting things about an article like this is I get to go back and look at how cards changed through design and development. This card either changed very little or changed a great deal, depending on how you look at it. Let's go back to see how the card got created and I will walk you through how it changed.
 
@@ -144,7 +144,7 @@ Then two things happened. First, the card changed from an instant to a sorcery. 
 When the dust settled, the only difference between the design version and the printed version is the change of flying to unblockability and the change from instant to sorcery. It's easy to see that as practically the card that was designed, but in other ways, it's completely different. Design and development isn't always about big changes. Often it's tiny incremental changes that make a huge difference.
 
   
-![](https://i.ormos.uk/6c/89/6c89d53f5736fe48a5061667d8cd04a8eb0230a414cfd942f4031f1a7b17e70a.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card02b.jpg)
+![](https://i.ormos.uk/6c/89/6c89d53f5736fe48a5061667d8cd04a8eb0230a414cfd942f4031f1a7b17e70a.jpg)![](https://i.ormos.uk/28/b0/28b06f72ca20be328514abfcc0a8386de7ebb19eae1cc6007b65679035043e91.jpg)
 
 Black Cat was one of the first cards ever designed for *Innistrad*. It was created top down from the concept of a black cat. The whole design team was a big fan. How then did it end up in *Dark Ascension*? It was just in the wrong place at the wrong time.
 
@@ -158,12 +158,12 @@ This happened late in development, so most of the common cards were playing an i
 For *Innistrad*, I drew a line that all double-faced cards (save the one exception—the mythic rare planeswalker, [Garruk Relentless](https://web.archive.org/web/20120123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Relentless)) were creatures that transformed into other creatures. For *Dark Ascension*, the restrictions were loosened. Now, double-faced cards were allowed to be any permanent type and could turn into any permanent type. One of the options that seemed very natural was an artifact that transformed into an artifact. The team designed a number of artifact-transforming-into-artifact cards but this was the one the team liked best.
 
   
-![](https://i.ormos.uk/5d/d8/5dd8a0ffd4e252ec278fc23a989e7006141a2ca9e025e3d5c5c5ea713621131a.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card04b.jpg)
+![](https://i.ormos.uk/5d/d8/5dd8a0ffd4e252ec278fc23a989e7006141a2ca9e025e3d5c5c5ea713621131a.jpg)![](https://i.ormos.uk/8d/bd/8dbd14c36b03193032a8b4a9fb138800e8b3e96e8c5417c500bfdf193e8cbc96.jpg)
 
 Before *Dark Ascension* was known, a lot of players asked me if the "13 matters" theme was going to continue in the set. My answer was always, "But, of course." Why wouldn't we continue such an awesome theme?
 
   
-![](https://i.ormos.uk/dc/11/dc117d839ee7f694577b0fcea17454841e90093a4001c60ed27d22d3b7fbeb42.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card05b.jpg)
+![](https://i.ormos.uk/dc/11/dc117d839ee7f694577b0fcea17454841e90093a4001c60ed27d22d3b7fbeb42.jpg)![](https://i.ormos.uk/db/fa/dbfac9275974a66de9698d9c8024a5ad2ba85cf8c328e9453e6f07a9697933cf.jpg)
 
 One of Tom LaPille's pet peeves is what I'll call a "Being Mean to Creative" card. Crushing Vines is an example of this kind of card. A "Being Mean to Creative" card is one that makes perfect sense mechanically but makes no flavor sense whatsoever. For example, having a modal card that can destroy one of two things has a mechanical sensibility to it, especially since both types of destruction are in green's color pie. "Okay, I have a choice of which one of two things I, as a green mage, want to destroy."
 
@@ -172,7 +172,7 @@ But when you take a step back, exactly what type of spell can destroy either a f
 Tom believes strongly that we shouldn't make cards in this category. If a card doesn't have a clear concept creatively, he believes, then that is a sign we shouldn't make it. My counter is that although I agree we should not make too many, I believe that often this subset makes cards that play very well and can be appreciated on a level other than a creative one. Just as we occasionally make Vorthos happy at Melvin's expense, so too should we at times make Melvin happy at Vorthos's expense. Ideally, of course, we make cards that make them both happy.
 
   
-![](https://i.ormos.uk/5d/fa/5dfaf963b2fab008a9c3e99a730142aa3b61e802999e50894e419cfac1a592d2.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card06b.jpg)
+![](https://i.ormos.uk/5d/fa/5dfaf963b2fab008a9c3e99a730142aa3b61e802999e50894e419cfac1a592d2.jpg)![](https://i.ormos.uk/97/1c/971c8f0f9a488db317f91f336079d5ae124b7ff18e5c363a86055917289dd9f6.jpg)
 
 I often talk in my column about the times where the plan comes together perfectly. Sometimes, though, the plan doesn't quite work out. In *Innistrad*, I wanted white to feel separated from the other colors, to capture the sense that good has been isolated and is slowly being worn down by evil. (Note that I don't believe white is always supposed to be "good," as I believe the colors transcend "good" and "evil" labels, but the "good" label worked so well for what we were trying to do with a horror-themed block.)
 
@@ -183,7 +183,7 @@ Curse of Exhaustion was then put into white in *Dark Ascension* to show the shif
 The real lesson of this story is the importance of communicating your ideas in design. It's not enough to execute on them, you have to make sure everyone else involved in the process knows what you're doing. Creating **Magic** cards is a group effort and that means communicating what you are doing is essential to having what's in your head make it to print. You can't just have great ideas. You have to share them.
 
   
-![](https://i.ormos.uk/ee/4c/ee4cb3232f9cb7375de9b424c1fa99b3237a4d28cf75aa577bcf909e1429a26b.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card07b.jpg)
+![](https://i.ormos.uk/ee/4c/ee4cb3232f9cb7375de9b424c1fa99b3237a4d28cf75aa577bcf909e1429a26b.jpg)![](https://i.ormos.uk/46/0d/460dab6aabb45efaceedf7df6bddd6593b9f78dd4254ea10d3e8538053dbcbfa.jpg)
 
 One of the rules about subtypes is that we can't use them solely for decoration. If we use them, at least one card has to care about the subtype mechanically. This is why, for example, traps had a subtype in *Zendikar* and quests did not. This card was tagged in design as the "curse matters" card. In the end, it was designed by someone on neither the *Innistrad* or *Dark Ascension* design teams: Ken Nagle. Ken loved the idea of a card that made you want to build a curse deck. I agreed and the card went in the file. The goal of this card's design, by the way, is that it makes you want to build a curse deck with as many different types of curses as possible.
 
@@ -213,7 +213,7 @@ One of my favorite things about designing the double-faced cards was having desi
 Another interesting thing about this card is that we do something we seldom ever do in normal expert expansions—we made a card with an ability that only makes sense in a multiplayer game. Normally, we tend to make text meant for multiplayer mean something in a traditional two-player duel, but for once we decided to just do it the cool way and not worry about it.
 
   
-![](https://i.ormos.uk/c6/ef/c6ef856be4693a981bebb088a40f3f7d7096971162ff795dc6f712c80d4fbf7c.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card11b.jpg)
+![](https://i.ormos.uk/c6/ef/c6ef856be4693a981bebb088a40f3f7d7096971162ff795dc6f712c80d4fbf7c.jpg)![](https://i.ormos.uk/2b/88/2b884746eea431ed7a73d17358a58823cbf29cd2cdda8f050340c21b56ffb791.jpg)
 
 So, one of the essay questions for *The Great Designer Search 2* (the first part of entering) was this:
 
@@ -226,7 +226,7 @@ Let me start by saying that what excited us wasn't moving looting out of blue bu
 We also spent some time coming up with the ways the two colors were going to use looting differently, but that happened after this card got sent to print, so we'll save that discussion for another day. I will hint that under our new paradigm for how red uses looting, this card would be printed slightly different from its current wording.
 
   
-![](https://i.ormos.uk/d5/8b/d58bc969f179f4d0550e6ebbed3bffbe5065547e6314898bd9f19787e580cbfb.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card12b.jpg)
+![](https://i.ormos.uk/d5/8b/d58bc969f179f4d0550e6ebbed3bffbe5065547e6314898bd9f19787e580cbfb.jpg)![](https://i.ormos.uk/a7/d1/a7d147eb4d446e422134029ea1d272b881877d1a6100052a0b22c1472cfe87c4.jpg)
 
 One of the questions I often get about token-making cards is why in this day of race-and-class creature subtypes do most of them make a token with a single subtype. The answer is threefold:
 
@@ -237,14 +237,14 @@ One of the questions I often get about token-making cards is why in this day of 
 Because of these reasons, unless a block strongly needs race and class (as *Lorwyn* block did, since race and class both mattered strongly), we only use one creature subtype on our token-making cards. Human was the part that mattered in *Innistrad* block, so Gather the Townsfolk makes Human tokens.
 
   
-![](https://i.ormos.uk/df/bc/dfbc58346c7cb3bab1fd492b5b4b5e2c04fa40ca5c41507e6313e7629ae24646.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card13b.jpg)
+![](https://i.ormos.uk/df/bc/dfbc58346c7cb3bab1fd492b5b4b5e2c04fa40ca5c41507e6313e7629ae24646.jpg)![](https://i.ormos.uk/0b/87/0b87cea4f24dab3a861cb5f0c4705d9ae0083b55c820e54ced204a708d0ce19f.jpg)
 
 The number one question I get about this card is: "Why couldn't it be a 13/13?" The answer is that we used the number 13 wherever it made sense but we didn't push it. This card was designed as a 10/10 and that felt right, so we kept it as is.
 
 The other question I get about this card is: "Hey, I thought the plants beat the zombies?" My answer is, not in Innistrad!
 
   
-![](https://i.ormos.uk/c4/70/c470033b3057c71ee22eb5d8b1e70026de0c29f59fcbbfd08cc78e1db9b4dee7.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card14b.jpg)
+![](https://i.ormos.uk/c4/70/c470033b3057c71ee22eb5d8b1e70026de0c29f59fcbbfd08cc78e1db9b4dee7.jpg)![](https://i.ormos.uk/3b/2e/3b2e293e9723b3369d7a693e779251c208e7e4249534f1e6b884de887c97d2cf.jpg)
 
 I've said numerous times that I'm a big fan of zombies. Because of that, I packed *Innistrad* with as much zombie goodness as my team and I could create. It turns out, I packed *Innistrad* with a little too much zombie goodness and Gravecrawler got pushed back from *Innistrad* to *Dark Ascension* during development. Once I realized that Gravecrawler was pushed back, I decided that one of the subthemes we'd play up for zombies in *Dark Ascension* was the ability to get zombies out of the graveyard and back into play. The theme was there in *Innistrad* but it's notched up a bit in *Dark Ascension*.
 
@@ -254,7 +254,7 @@ I've said numerous times that I'm a big fan of zombies. Because of that, I packe
 Most cycles are five cards and most cycles all show up in the same set, but not always. Grim Backwoods and Vault of the Archangel are two cards of a ten-card cycle. You've seen five of them in *Innistrad* and obviously three of them are yet to come (cough, cough, *Avacyn Restored*).
 
   
-![](https://i.ormos.uk/da/50/da50e7e87b8fd0be349d13e7e6f71e450903acb4cff19a5b40950180806b6383.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card16b.jpg)
+![](https://i.ormos.uk/da/50/da50e7e87b8fd0be349d13e7e6f71e450903acb4cff19a5b40950180806b6383.jpg)![](https://i.ormos.uk/da/4f/da4f17504993ccebd1dec4c87f5039ad0a46327c21cf11199e59bed548ca18a5.jpg)
 
 Let's end part one on a very important story card. Do you know what the Helvault is? If you don't, [check out the article where Doug explains it to you](/en/articles/savortheflavor/2012/01-18-the-prison-of-silver). If you care one iota about story or even just what *Avacyn Restored* is going to be about, I suggest you pay attention to the Helvault. The only hint I'll give you is that the design was top down from what the Helvault does. Trust me, this is going to be important.
 

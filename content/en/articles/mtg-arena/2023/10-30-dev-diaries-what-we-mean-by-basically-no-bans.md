@@ -60,7 +60,7 @@ archive_source:
   sha256: 868fa71eb1d6c6360cf81b34f8caa2d23ca1d815a2e510e79a6b3be90aaa6500
 render_recovery: []
 ---
-![Ragavan, Nimble Pilferer is not banned in Historic All-Access, Basically No Bans event](https://media.wizards.com/2023/images/daily/historic_event_ragavan_nimble_pilferer.jpg) 
+![Ragavan, Nimble Pilferer is not banned in Historic All-Access, Basically No Bans event](https://i.ormos.uk/ab/fd/abfdae7511009c1fa2226c49a1e1517044a7dc3331575a80c1c82794defb9d3d.jpg)
 
 We are thrilled with the response we have seen to our Historic No Banned List event. Therefore, we are excited to highlight another iteration on this event type with Historic All Access, Basically No Bans coming on November 2–14. This will be another All-Access event, meaning players don't need cards in their collection to play with them in the event.
 
@@ -123,7 +123,7 @@ The blue-green decks are also worth calling out, driven by Uro, Titan of Nature'
 
 I want to take the opportunity to talk a little more about each of the cards we are banning for the event. Banning cards for a no-bans event goes against the very goals we had for this event. However, we believe that three cards have proven to be too much and re-banning them can lead to more fun in this open field.
 
-![Channel card banned in Historic All-Access, Basically No Bans event](https://media.wizards.com/2023/images/daily/devdiaries_channel.png) 
+![Channel card banned in Historic All-Access, Basically No Bans event](https://i.ormos.uk/25/b0/25b0690c4daf6097ed04891ffebc92d5695909636cab1342151d1f588f2f0889.png)
 
 Casting a turn-two giant Eldrazi is exciting and powerful. This combination caused Channel to be cast more than any other card in the event and proved to be overpowering. It is clear why the card is restricted in Vintage and banned in every other format. We believe banning Channel in this event will create more space for deck diversity and allow for more experimentation and net fun.
 

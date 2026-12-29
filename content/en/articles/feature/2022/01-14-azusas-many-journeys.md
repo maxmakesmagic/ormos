@@ -81,7 +81,7 @@ render_recovery: []
 ---
 Azusa was a traveling monk who belonged to the sacred order of Jukai Forest. She had always had a restless nature, but in the wake of The Kami War, her wanderings took on a more purposeful nature. As she traveled, she began to document lives and stories of those affected by The Kami War, as well as changes in how the mortal and spirit realms interacted with each other. Over the course of Azusa's life, she filled dozens of diaries, which became pivotal documents in helping preserve a record of Kamigawa after The Kami War.
 
-![Azusa's Many Journeys](https://media.wizards.com/2022/images/daily/Hw72edsywe.jpg)
+![Azusa's Many Journeys](https://i.ormos.uk/73/90/7390c5df8edd191eed0a07ddd002b2a21c2cb7a7cb87c89e2daf3bb4f032f2e7.jpg)
 
 Azusa's Many Journeys | Art by: [Lindsey Look](https://web.archive.org/web/20220114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lindsey%20Look%22%5D)
 

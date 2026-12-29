@@ -70,7 +70,7 @@ Years ago, R&D didn't work with digital much at all. They just made their sets a
 
 [Whims of the Fates](https://web.archive.org/web/20171215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whims+of+the+Fates) did something that no *Magic* card had ever done before it: separate cards into three piles. Two piles had been done plenty of times, but *Magic Online* had never had a card that split cards into three piles. When the dev team started coding the set at their normal start time, this one card caused a ton of extra work. After the set was released on MTGO, R&D received feedback from the dev team about [Whims of the Fates](https://web.archive.org/web/20171215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whims+of+the+Fates) and the issues it caused. The funny thing about it was that [Whims of the Fates](https://web.archive.org/web/20171215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whims+of+the+Fates) was nothing more than a casual card, not aimed at competitive play and not a strong Limited card. Its effect could have easily been changed to something else.
 
-![Whims of the Fates](https://media.wizards.com/2016/images/daily/cardart_BNG_Whims-of-the-Fates.jpg)
+![Whims of the Fates](https://i.ormos.uk/31/2c/312ceee7240b2a9c796c299ab8e39643139098d7eb5e66792864e4523ac20a80.jpg)
 
 [Whims of the Fates](https://web.archive.org/web/20171215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whims+of+the+Fates) | Art by [Seb McKinnon](https://web.archive.org/web/20171215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 
@@ -120,7 +120,7 @@ While we consider the things I described above and much more, gameplay is more i
 
 If we were making this card again, the digital teams may have recommended that we remove "you may" from it. However, that makes gameplay with this card functionally different. With a forced target, if you cast this on an empty board, the [Battle-Rattle Shaman](https://web.archive.org/web/20171215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle-Rattle+Shaman) will automatically become a 4/2 in combat. This opens it up to be killed by spells like [Reprisal](https://web.archive.org/web/20171215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reprisal) or [Smite the Monstrous](https://web.archive.org/web/20171215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous). If these cards were in the same Limited format together, it would mean that if you wanted to cast this on an empty board and your opponent had untapped mana, it would be correct to move past your combat step and cast this on your second main phase.
 
-![Battle-Rattle Shaman](https://media.wizards.com/2017/images/daily/cardart_IMA_Battle-Rattle-Shaman.jpg)
+![Battle-Rattle Shaman](https://i.ormos.uk/c6/1a/c61ac6e735935c62cdd62aa17c50599b67eb79604be785e33aa6e4af8512203a.jpg)
 
 [Battle-Rattle Shaman](https://web.archive.org/web/20171215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle-Rattle+Shaman) | Art by [Warren Mahy](https://web.archive.org/web/20171215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Warren+Mahy%22%5d)
 

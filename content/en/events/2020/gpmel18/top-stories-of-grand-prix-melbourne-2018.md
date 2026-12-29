@@ -86,19 +86,19 @@ Izzet continued to implode through the second draft. Of the 10 decks that ended 
 
 But the political disputes of Ravnica weren't the only thing happened at Grand Prix Melbourne this weekend, far from it! Side events were firing all around the room as people were coming together to enjoy *Magic* with friends old and new. Others were queuing to get their favourite cards signed by some of *Magic*'s most popular artists.
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_D2_RKPost.jpg)  
+![](https://i.ormos.uk/ee/76/ee762a7c4a41b9652292348f929bceacf5da51798e6842addc86973f9ddd504a.jpg)\
 *The ever-friendly RK Post is willing to autograph almost anything.*
 
 Given the vast size of Australia, its human population is comparatively small, but what people it has tend to gather in communities across the country. One of Australian *Magic*'s oldest is the 7 Point Highlander community, who collectively celebrated a bit of a milestone this weekend with their largest tournament to date. 98 players rocked up on Friday to compete, eclipsing previous turnouts by at good 25 players or so, and was won by Mimi Arthur.
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_D2_MimiArthur.jpg)  
+![](https://i.ormos.uk/ab/69/ab69fbff3de8aaaa4dfdd53b63035330c275cabdbf5286f9caa12673bb4bd7f3.jpg)\
 *Mimi Arthur and her trusty foil [Jace, the Mind Sculptor](https://web.archive.org/web/20181118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) won the largest 7 Point Highland Tournament Australia has seen to date.*
 
 # The Quiet Over-Achiever
 
 Zen Takahashi achieved his fifth Grand Prix Top 8 here this weekend at the tender age of 21, which is saying something given Australia and New Zealand have never had more than two Grand Prix events in any given year. Takahashi has long been a vocal supporter of the New Zealand *Magic* community. If you ever ask him how he prepared for any event, he's quick to shout out his friends as the real reasons behind his success. But it's Takahashi who keeps appearing in our Top 8's again and again, and he is now reasonably confident he has more than anyone else in the region. Perhaps we're witnessing the rise of a new star in the Australasian *Magic* scene?
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_D2_Takahashi.jpg)  
+![](https://i.ormos.uk/37/b8/37b8b25eb3350b776e0472c2d90ed819298b9401f19d91ee8e7966186c5a8586.jpg)\
 *Zen Takahashi is quietly becoming one of Australia and New Zealand's more consistent players.*
 
 # The Top 8
@@ -113,15 +113,15 @@ The two remaining 9-0'ers were Taiga Tsujikawa and Calvin Liu. Tsujikawa had alr
 
 Liu pressured Tsujikawa early with a Healer's Hawk that also helped keep Liu out of Tsujikawa's reach. Tsujikawa was forced to try and defend against Liu's assault with a [Wojek Bodyguard](https://web.archive.org/web/20181118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wojek+Bodyguard) and a... oh would you look at that? Liu had a [Command the Storm](https://web.archive.org/web/20181118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Command+the+Storm) the other would-be blocker was but a smoking hole in the ground, giving Liu the first game.
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_Finals_Liu.jpg)  
+![](https://i.ormos.uk/58/21/5821e8690584489e218cc57907f7e9a24e6b98a7f0626aa392b4b096a4cadc9c.jpg)\
 *Calvin Liu pressures Taiga Tsujikawa in the Boros mirror.*
 
 Tsujikawa was again on the receiving end of Liu's forces in Game 2 and had to go into an [Experimental Frenzy](https://web.archive.org/web/20181118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experimental+Frenzy) to try and dig up some semblance of a defence. But defence he did find, peeling creatures and land off the top of his deck repeatedly, while Liu continued to try and pressure Tsujikawa in the air by mentoring onto a Healer's Hawk. Tsujikawa finally pounced, ending his own Experiment and ambushing Liu's Hawk with a [Sure Strike](https://web.archive.org/web/20181118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sure+Strike) on a Healer's Hawk of his own. Liu tried to prevent it with his [Goblin Cratermaker](https://web.archive.org/web/20181118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cratermaker), but Tsujikawa saved it with a [Take Heart](https://web.archive.org/web/20181118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Take+Heart), flipping the skies back into his favour and refilling his life total. Liu could only frown as the abundance of additional resources Tsujikawa had accumulated came to collect, and they were eventually shuffling up for the third and final game.
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_Finals_Tsujikawa.jpg)  
+![](https://i.ormos.uk/87/b7/87b706bf7ac91089c296eb2bb4f4eb32f64aa1992962f86d4b68d1de2d72348a.jpg)\
 *Taiga Tsujikawa going into an [Experimental Frenzy](https://web.archive.org/web/20181118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experimental+Frenzy).*
 
 Liu bravely kept an ambitious hand in the deciding game, and was punished as his deck hiccupped awkwardly, delaying a few of his land-drops. Tsujikawa wasted no time deploying a couple of his four (yes, four!) [Hammer Dropper](https://web.archive.org/web/20181118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+Dropper)s on Liu, bringing Tsujikawa the reverse sweep and making him the Grand Prix Melbourne 2018 Champion!
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_Winner.jpg)  
+![](https://i.ormos.uk/e7/44/e74402a34948188bd49b3ef4dae37e583a1497b6c409cb0e9cacf5e4c96b0ea3.jpg)\
 *Taiga Tsujikawa is the Grand Prix Melbourne 2018 Champion!*

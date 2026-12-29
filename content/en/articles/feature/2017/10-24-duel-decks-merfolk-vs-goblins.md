@@ -80,7 +80,7 @@ By contrast, Merfolk are tricky and slippery, and reside primarily in blue (alth
 
 I'm a Gruul mage at heart, so I decided to pilot the mono-red Goblin deck first. Community manager Michelle took up the Merfolk. I was happy to be on the play, and while I was less happy not to have anything to play on turn one (which is like seventeen turns in Goblin time), a turn-two [Krenko's Command](https://web.archive.org/web/20171024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%27s+Command) made me feel much better. Then I felt *really* good when I followed that up with [Goblin Rabblemaster](https://web.archive.org/web/20171024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) and [Goblin Chieftain](https://web.archive.org/web/20171024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chieftain) on turns three and four, leading to this turn-four attack:
 
-![](https://media.wizards.com/2017/images/daily/NEWS20171024_Attack.jpg)
+![](https://i.ormos.uk/3b/05/3b0578534aec3d3de40865f62dbb814202fb01e42e7b8c37c37e78e85501d497.jpg)
 
 Yep, that's 18 points of screaming Goblin damage in total, and I was cackling maniacally (sorry, co-workers!) in anticipation of my crushing victory. However, Michelle is a crafty sea witch, and I maybe should have noticed all the untapped blue mana. My Rabblemaster was swallowed by a [Tidal Wave](https://web.archive.org/web/20171024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidal+Wave), a well-timed [Triton Tactics](https://web.archive.org/web/20171024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) locked down two of my tokens, and I awkwardly stopped cackling.
 
@@ -98,7 +98,7 @@ But Merfolk Nation and I got our revenge in the next game! The key? Double [Root
 
 Finally, [Master of Waves](https://web.archive.org/web/20171024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) hit the battlefield with my devotion to blue at an all-time high, and I rode the resulting wave of Elementals to victory.
 
-![](https://media.wizards.com/2017/images/daily/NEWS20171024_Waves.jpg)
+![](https://i.ormos.uk/07/33/0733ec2b9340c89b6e464fa4307d2a58a84e73a9daa628a753a98d0337e9be41.jpg)
 
 So, what did I learn from this delightfully educational experience? Well, not to get on my co-workers' bad sides, for one thing! But more importantly, momentum is important. Both these decks have multiple ways to win, and both can build up extensive synergistic board states capable of taking over the game. If you start to gain an advantage, press it. Of course, the details of that strategy will look pretty different for each deck, but when in doubt, keep the pressure on.
 

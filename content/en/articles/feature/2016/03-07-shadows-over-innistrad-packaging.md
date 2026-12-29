@@ -69,46 +69,46 @@ Let's start with the first packaging you're likely to hold: the Prerelease kit (
 
 There are two parts to the kit, one of which is the exterior sleeve, featuring a face you should get pretty familiar with for this article: Jace, shadowy figure.
 
-![](http://media.wizards.com/2016/images/daily/LKwxxHkkYx.png)
+![](https://i.ormos.uk/cc/7b/cc7b994de229f4ff8890c5f02044ca6ea042a23ce05e55bffe7354d76c931c61.png)
 
 But when you pull the sleeve off, you'll be greeted by this cool packaging to hold your cards.
 
-![](http://media.wizards.com/2016/images/daily/EUYSr5pzTS.png)
+![](https://i.ormos.uk/b6/32/b632748a52bffc2f4efc7ca6cf76a2dd43f7cb22e413ba25fee4ed6696b13d09.png)
 
 And if you do well at the Prerelease, you could win some packs! And those packs look a little like these. First up, a Vampire of some ill repute, no doubt.
 
-![](http://media.wizards.com/2016/images/daily/mDN355.png)
+![](https://i.ormos.uk/3a/dc/3adc44866e8aaa0392ecefd26a89a83ef94ac13c5a81a5b78d3093dce24ecc94.png)
 
 Next, what I'm sure is a run-of-the-mill Werewolf. Probably nothing special about it that would place it on the packaging.
 
-![](http://media.wizards.com/2016/images/daily/GGxrPrVWmch15.png)
+![](https://i.ormos.uk/46/1d/461d53b8fd25d40bcb49a54f6c938082fb35ebe67e67d346bf1dd6a60b9fdbf7.png)
 
 Next up is the mad Avacyn, the Purifier, the flipped side of Archangel Avacyn.
 
-![](http://media.wizards.com/2016/images/daily/UvsEEnthiS.png)
+![](https://i.ormos.uk/f4/0d/f40d513b20e8ebbabb789e2700dfdb965b2cd3d68f46cc17c721d27dbc759b86.png)
 
 And it wouldn't be an Innistrad set if we didn't get a glimpse of Sorin. But what kind of glimpse will we receive? And when?
 
-![](http://media.wizards.com/2016/images/daily/MthrShPpuNS317.png)
+![](https://i.ormos.uk/00/f6/00f6defd4f88e39680223b00bb88c9a24e909b9cfebcd752dd94be2e45d5e7ea.png)
 
 This is Jace. You've met.
 
-![](http://media.wizards.com/2016/images/daily/NoHINt4U.png)
+![](https://i.ormos.uk/20/5f/205f91a22c92ad39e75621e0ce8b41964f81a25f06b46779e5f99ff0834ab979.png)
 
 *Shadows over Innistrad* will also come in Fat Pack form, and it'll look a little something like this:
 
-![](http://media.wizards.com/2016/images/daily/BVtB35UiGM.png)
+![](https://i.ormos.uk/e7/8b/e78bbb01f24b15dc74a484bb7d106df56605c608744c591f30f857e8f872efa3.png)
 
 Which looks quite a bit like the Deck Builder's Toolkit:
 
-![](http://media.wizards.com/2016/images/daily/sQHJvYiT79.png)
+![](https://i.ormos.uk/cd/80/cd8057876d625ccc691307f3391e11798716b174c7f950fcac338794a08233f4.png)
 
 And, in case you haven't seen enough spooky Jace with a popped collar, well...
 
-![](http://media.wizards.com/2016/images/daily/dnd4dhkkXg.png)
+![](https://i.ormos.uk/04/d3/04d30b3e30a75cd1030b6bb1601cd4acb4e8afd0e4f47b51f665e25740773314.png)
 
 All of these will be available April 8 when *Shadows over Innistrad* goes on sale.
 
-![](http://media.wizards.com/2016/images/daily/MMTEXAA5Ux.png)
+![](https://i.ormos.uk/2e/65/2e652c61c6a6672ea4ced59a97eadd07ba46181126301aab2ce895bf25eb218d.png)
 
 Check in next week when we finish off the packaging brigade with the Intro Packs!

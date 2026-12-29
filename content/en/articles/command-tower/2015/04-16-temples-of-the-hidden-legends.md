@@ -76,7 +76,7 @@ render_recovery:
 ---
 Commander has a name for one reason: It's all about the commander.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CrownofConvergence.jpg)
+![](https://i.ormos.uk/9a/b8/9ab8c1bfd824669aa99c9250d6d574a3356ec4da9bf3c8adbcded9bb560a9408.jpg)
 
 [Crown of Convergence](https://web.archive.org/web/20150416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Convergence) | Art by [Jen Page](https://web.archive.org/web/20150416000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jen%20Page%22%5d)
 

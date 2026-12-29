@@ -56,7 +56,7 @@ Antonio Del Moral León burst onto the scene last weekend by becoming the first 
 
 I had the opportunity to sit down with him to discuss his *Magic* origins, his relationship with the game, and his plans for the future. 
 
-![](http://media.wizards.com/2015/events/gpsev15/Antonio-Del-Moral-Leon.jpg)  
+![](https://i.ormos.uk/fc/db/fcdba458f3b56f823ad1323dcdaa0f72dcc174ab17ec5486cbd234f91ed12c51.jpg)\
 *Antonio Del Moral León* 
 
  **Frank Karsten: Congratulations on your Pro Tour victory, Antonio. But let me take you back to the beginning. When did you start playing *Magic* and when did you start playing competitively?** 

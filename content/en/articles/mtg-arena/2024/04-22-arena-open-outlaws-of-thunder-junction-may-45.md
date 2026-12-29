@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Outlaws and other dangers prowl the frontier of Thunder Junction, but great rewards abound for those with the spurs to charge in and take them. For the next Arena Open, the frontier can be yours with prizes up to $2,000 and an invitation to the Qualifier Weekend—if you've got the sand to claim them!
 
-![Arena Open, May 4–5, with card art for Gitrog, Ravenous Ride](https://media.wizards.com/2024/images/daily/hero_otj_arenaopen.webp) 
+![Arena Open, May 4–5, with card art for Gitrog, Ravenous Ride](https://i.ormos.uk/f2/d7/f2d78d346e39db54e3e1664e316610c55c74b9a9779b17ac80a365e1503f26ab.webp)
 
 Before we corral the details for this Arena Open, let's lasso a few important details you need to know first:
 

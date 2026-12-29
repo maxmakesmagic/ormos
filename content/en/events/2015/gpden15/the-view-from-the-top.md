@@ -71,18 +71,18 @@ Here's a breakdown of the undefeated decks after round seven.
 
 The most interesting thing about the top tables is the diversity we're seeing therein. A lot of very good players brought aggressive Abzan strategies to battle this weekend, so it's no surprise that those decks are doing particularly well. What might be surprising is the general lack of decks that take advantage of [Sidisi, Brood Tyrant](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant). One of the most exciting things we're seeing is the success of Jeskai strategies that have generally fallen off the radar as of late. 
 
-![](http://media.wizards.com/2014/events/gpden15/IMG_0936.JPG)
+![](https://i.ormos.uk/07/61/076130f4443fb91c36f94ad94bd6d7c091d0eeba6a3e707d2a7173a6665973c9.jpg)
 
-![](http://media.wizards.com/2014/events/gpden15/IMG_0933.JPG)
+![](https://i.ormos.uk/ab/01/ab0108088b62edac5764341a573a6f39e6bf4f1d06fe53e01d7ccb9128f2fb73.jpg)
 
   
   
 
 The diversity of the top tables speaks volumes about the *Khans of Tarkir* Standard format. It's been a very long time since we've seen a Standard format with this many unique and viable archetypes clawing their way to the top tables. 
 
-![](http://media.wizards.com/2014/events/gpden15/IMG_0944.JPG)
+![](https://i.ormos.uk/06/fc/06fcb4a3330c093fcf69da9485d202c83a4d4cc20b87a2a77b72c04630c3a5a5.jpg)
 
-![](http://media.wizards.com/2014/events/gpden15/IMG_0947.JPG)
+![](https://i.ormos.uk/1a/b9/1ab93f7412cdef20da200a8e8d36b13e29553d61adb354436f8c4f87bd09018c.jpg)
 
   
   

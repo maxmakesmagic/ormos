@@ -56,7 +56,7 @@ The tournament, like every Grand Prix, had been full of memorable stories, of ex
 
 ### 5\. Swedish Kibler Becomes Dragon Master
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_t5moments-5.jpg)  
+![](https://i.ormos.uk/f8/21/f8210c1efb4f9e0e9d84658b8e22502c8647cfe29af6d3234535a1e2a2bd01bf.jpg)\
 *Joel Larsson*
 
 We can't tell you how and why Pro Tour *Magic Origins* champion Joel Larsson first got the nickname "Swedish Kibler." He doesn't look like Hall of Famer Brian Kibler in either our or his own opinion. But it's surprisingly hard to get rid of a nickname, and Larsson didn't really help his case this weekend.
@@ -70,7 +70,7 @@ And so did Joel Larsson, currently ranked 11th in the Top 25, this weekend. Play
 
 ### 4\. Martin Müller Does Great with Jace's Sanctum
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_t5moments-4.jpg)  
+![](https://i.ormos.uk/1f/ed/1fed105ba6d2b27c3b0ce3a3a54acba4b0290b91d80ac469f47e5926848427a6.jpg)\
 *Martin Müller*
 
 After weeks of Standard being played at the Pro Tour and Grand Prix level, we didn't expect to see a brand new deck with a previously unexplored engine pop up at this Grand Prix. We certainly didn't expect such a deck to come close to the Top 8!
@@ -84,7 +84,7 @@ He went 12-3 and told us he might have avoided at least one of those losses. He 
 
 ### 3\. Petr Sochůrek Reaches Platinum
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_t5moments-3.jpg)  
+![](https://i.ormos.uk/56/2d/562db787050c9fecdd4405e39388d814c8e7e6412c036bd7fcc7773efd0c72b4.jpg)\
 *Petr Sochůrek*
 
 Petr Sochůrek had had an excellent season so far. He had won Grand Prix Paris, had made deep runs at Pro Tours, and had already managed to amass 45 Pro Points.
@@ -98,7 +98,7 @@ And here in Manchester, he got there! With Yuuya Watanabe's [Bant Humans deck](/
 
 ### 2\. Dromoka's Command Commands Respect, or Doesn't
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_t5moments-2.jpg)  
+![](https://i.ormos.uk/00/26/002612dba45a6156c93c0b4acc146a121f254e3b7c82837a855071f4df3a3280.jpg)\
 *Julien Henry*
 
 [In the semifinals](/en/events/2016/gpman16/semifinals-jonas-friberg-vs-julien-henry) between Julien Henry and Jonas Friberg, a very interesting game play situation developed. Both players had just cast a 2-drop on their fourth turn and passed with two lands untapped. First was Henry with [Duskwatch Recruiter](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter), then came Friberg with [Jace, Vryn's Prodigy](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy).
@@ -112,7 +112,7 @@ One could argue about it for quite some time, and the players did so, after the 
 
 ### 1\. Raphaël Lévy Takes His Sixth Grand Prix Trophy
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_t5moments-1.jpg)  
+![](https://i.ormos.uk/68/57/6857da6b5dca4d9441760766721b7ed2da0c633993127b03ea84a328c48ece45.jpg)\
 *Raphaël Lévy*
 
 Hall of Famer Raphaël Lévy reached the 21st Grand Prix Top 8 of his career this weekend. So far only five people in the history of the game managed to get to the GP playoffs more often. Then he won it all and hoisted his sixth trophy. Only three people could lay claim to more, and only barely so with seven wins each.

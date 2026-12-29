@@ -82,7 +82,7 @@ render_recovery: []
 
 Most people take one look at someone like Perrie and think "head basher," but Perrie's rise through the Brokers has given him more interesting assignments, and more complex fights, than just basic bashing heads. It's their poor imagination that stops them from seeing the mind in that enormous head on those cable-thick neck muscles.
 
-![](https://media.wizards.com/2022/images/daily/h9uchHcWIl.jpg)
+![](https://i.ormos.uk/fb/5f/fb5feeb052b52a6b513ef1195433cbbdeef8e73abb034895232cebeec475d438.jpg)
 
 Art by: [Joshua Raphael](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Joshua%20Raphael%22%5D)
 
@@ -208,7 +208,7 @@ Perrie steps forward. The glow of Halo casts dappled swirls of light around the 
 
 "Just get this over with," Perrie says, and a flash of white light envelops them as Rigo teleports them off to their headquarters.
 
-![](https://media.wizards.com/2022/images/daily/kYGQHDVy23.jpg)
+![](https://i.ormos.uk/f3/ad/f3ada1b7d245b61ac71592ecd714db5aa992a6ad360bd8fc78962b86638445c6.jpg)
 
 Art by: [Robin Olausson](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Robin%20Olausson%22%5D)
 
@@ -222,7 +222,7 @@ Falco stands by the doors to the balcony where the wind tussles his feathers sli
 
 Falco steps heavily past winged metal patterns on the room's wall that glint with the light from the many upwardly aimed sconces.
 
-![](https://media.wizards.com/2022/images/daily/xQ9B3QTpZz.jpg)
+![](https://i.ormos.uk/9c/1a/9c1a10613b97d24c1ab0a451eaa43a8610ff049c59742ed2e400bf4942be3b87.jpg)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -262,7 +262,7 @@ Legions of people, waiting to be activated, and most don't even know it.
 
 A faint rustle in the air behind Perrie tells him Kros has slipped into the room. Every Broker is a solicitor, all equal before the law. But Falco rules the family, and there are various other roles that need filled. Perrie enforces contracts, and Kros styles himself as a ranger straight out of Old Capenna, exploring the city's nooks and crannies. He finds the remains of forgotten places the family can use to set up aviaries that solicitors use as hideouts when needed. He started out as a middleman, though. A defense contractor who liked well-tailored clothes and receptions on balcony's high above the city where big deals could be made on a handshake and a smile. Kros's probably standing in a shadowy part of the room, hoping to step out at the right moment in a faint haze of blue to startle Perrie. He loves the flash and drama of it all.
 
-![](https://media.wizards.com/2022/images/daily/Fw8qWgKK92.jpg)
+![](https://i.ormos.uk/fb/fa/fbfad2cd3b30a891f5afad405a7015d012c61b0cc28c9ce6d64fa660f8ed9848.jpg)
 
 Art by: [Katerina Ladon](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Katerina%20Ladon%22%5D)
 
@@ -298,7 +298,7 @@ He watches people in fedoras slouch down the street and wonders about their live
 
 The driver takes them down a ramp, deeper into the bowels of New Capenna, where Broker power fades further into the shadows. No gleaming corner offices down here. It's the industrial heart of the city, the foundry on which New Capenna sits that breathes for the city. The streets and lights above them now are where respectable families scheme and shake their hands on pacts made in their Park Height aeries. But down here, the city's bellows labor day and night, groaning under the weight of the structures above.
 
-![](https://media.wizards.com/2022/images/daily/WrmEQus3UL.jpg)
+![](https://i.ormos.uk/6d/b8/6db8bad22f15a8cdaed0865233666f16d37cb5d7ac1e735ce9357131782d2c6d.jpg)
 
 Art by: [Julian Kok Joon Wen](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Julian%20Kok%20Joon%20Wen%22%5D)
 
@@ -350,7 +350,7 @@ They crouch on a ledge near the bulk of a city girder. A rusted set of ladder st
 
 Kros starts climbing down, and Perrie eyes the steps warily, not sure if they'll hold the weight of a full-grown rhox enforcer.
 
-![](https://media.wizards.com/2022/images/daily/mSgflZpR45.jpg)
+![](https://i.ormos.uk/55/78/5578e191648817b87fbe2be4cdf4738f2caea26eb8cbf4acd122d4806d771637.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -484,7 +484,7 @@ Perrie tightens his grip, his eyes narrow as he turns, his ears flicking with ea
 
 The Riveteer in the debris and dust has gauntleted, jeweled metal fists that glow. Perrie catches the first punch, feels it shatter bones in his hand, and swings the hammer up. Jolene dodges, tries to grab at the hammer, and hits him in the forearm with a magically charged punch that chatters his teeth.
 
-![](https://media.wizards.com/2022/images/daily/d3LRsihasl.jpg)
+![](https://i.ormos.uk/7a/66/7a66b219f69acdb7246a50daf6311518986cd820c6dec02c79d72aeede156675.jpg)
 
 Art by: [Caroline Gariba](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Caroline%20Gariba%22%5D)
 
@@ -596,7 +596,7 @@ Kros looks at the ground. "You're risking your life. You understand that, right?
 
 Perrie still has a wobble in his step and the afterimage of Rigo's transportation magic in his eyes when he's shoved into Falco's office. The corridors here brim with Brokers getting ready for a war. Everyone's packing magical heat, and they're all jumpy.
 
-![](https://media.wizards.com/2022/images/daily/dNxIaTyyX2.jpg)
+![](https://i.ormos.uk/a3/61/a361304e3fcf450d92ba9746a393ab87b7e9216cd4fc2141f8ad4d8238cac684.jpg)
 
 Art by: [Keiran Yanner](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Keiran%20Yanner%22%5D)
 
@@ -634,7 +634,7 @@ Perrie's not sure what to say to that. Is he being threatened? Is he about to jo
 
 Falco leans against the railing and waves his hand at all New Capenna. He looks, Perrie thinks for the first time, tired. Ancient.
 
-![](https://media.wizards.com/2022/images/daily/tnwRN36pfo.jpg)
+![](https://i.ormos.uk/af/db/afdb716b9801813b9bd2cb5edefdb69feb709b928c5d6307651072e5ac130d9c.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 

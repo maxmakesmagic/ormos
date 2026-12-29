@@ -116,14 +116,14 @@ Additionally, stores can hold events on Ravnica Weekend that are more competitiv
 
 If you're still with us, how about one more bit of info. The packaging!
 
-![Booster display](https://media.wizards.com/2018/images/daily/NB58X8ksjO.png)
+![Booster display](https://i.ormos.uk/eb/a9/eba973aa98359920a7f5ab7dc9104a1f9cdafa7bed01110d6a169cab69a4a863.png)
 
-![Pack 1](https://media.wizards.com/2018/images/daily/qpRrZqqSRh.png)![Pack 2](https://media.wizards.com/2018/images/daily/kO6YaJhMLX.png)![Pack 3](https://media.wizards.com/2018/images/daily/U8C8vtEwCy.png)
+![Pack 1](https://i.ormos.uk/c7/8c/c78cdf87816ef2de3c0270db112421acd0d0f6f7314aa0e88c7241a581cfcd80.png)![Pack 2](https://i.ormos.uk/4a/59/4a59cedf613481b646a8fe5ac7f242ff868343488c3f14e13d48584e937bcb15.png)![Pack 3](https://i.ormos.uk/1a/a7/1aa7e154bcde8a35a1595526230f4d63ab4bcb53dda0adfea63857dddf1aab1a.png)
 
-![Pack 4](https://media.wizards.com/2018/images/daily/fx7iYm4CI5.png)![Pack 5](https://media.wizards.com/2018/images/daily/xTKJsGYXRA.png)
+![Pack 4](https://i.ormos.uk/ea/14/ea140a46207d41135c924b6097b7cc78606369be1dc0edecab8d8ec1275cd1e5.png)![Pack 5](https://i.ormos.uk/22/fd/22fd55341523d1ce7b38baff24a318f0d2f1315cb6eb5999cf6c054c9743b0c8.png)
 
-![Dovin Planeswalker Deck](https://media.wizards.com/2018/images/daily/xjLLiK5amp.png)![Domri Planeswalker Deck](https://media.wizards.com/2018/images/daily/V7u4IXrWms.png)
+![Dovin Planeswalker Deck](https://i.ormos.uk/a4/96/a4969efb7a43e10cfa766db171466af36ec54b665894e7a6174122cab318d2e6.png)![Domri Planeswalker Deck](https://i.ormos.uk/80/5b/805b93015ac49f6567bc0be7b003ab282199a5153190525db1c8cfcc4f8422b6.png)
 
-![Bundle](https://media.wizards.com/2018/images/daily/brTJzbJL5D.png)
+![Bundle](https://i.ormos.uk/ec/3e/ec3eaf309ca9b9ea2f4bf3796b9c39e22296633f40c7edde755b17d8efaa9983.png)
 
-![Deck Builder's Toolkit](https://media.wizards.com/2018/images/daily/qVI7CeYyFx.png)
+![Deck Builder's Toolkit](https://i.ormos.uk/ef/8c/ef8c05fb8af0559e326862ccb428532a52ee5e12effea13e1e11efa79a2516e7.png)

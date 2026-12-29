@@ -62,7 +62,7 @@ The two met in Madison, after the Grand Prix concludes the pair of Team Face to 
 
 It may be a little more complicated than just getting together with a few friends and drafting at home, but the process has clearly been successful for the team, and both Stern and Oliver were still competing late into Day 2 at Grand Prix Madison.
 
-**![](http://media.wizards.com/2015/events/gpwis15/GP_MADISON_15_OLIVER.jpg)**  
+**![](https://i.ormos.uk/34/5d/345dfa5034726e28bea6c9b5713e11e2c36fc931c8fa901f85de76563114eb84.jpg)**\
 *Neil Oliver bootcamped across the country from his teammates to prepare for this weekend, and he and the rest of Team Face to Face will carry that knowledge into next week’s Pro Tour.*
 
 For those who don’t have a team of the game’s best players from across the world to work with — Face to Face also lists hall of famers Shuhei Nakamura and Paulo Vitor Damo da Rosa on its roster — how do the rest of us learn the secrets of *Battle for Zendikar?*
@@ -73,7 +73,7 @@ The answer lies in how Team Face to Face and others approach the problem. Teams 
 
 “It’s also good to discuss the format with people you trust. Even if you’ve done 30 drafts you’re not going to have played with every rare in the format, so it’s important to discuss it with those who have had a different experience than you.”
 
-**![](http://media.wizards.com/2015/events/gpwis15/GP_MADISON_15_STERN.jpg)**  
+**![](https://i.ormos.uk/9e/1d/9e1d2b5d06e7432e4e0871529b9d19ab9046ff6e9e9042c2195222d2705b5237.jpg)**\
 *Jon Stern put his Battle for Zendikar draft skills to work on Sunday, and entered the second draft with a shot at a high finish.*
 
 *Battle for Zendikar* in particular is a complex draft format with many layers of depth, and even in two decks of the same colors the builds could look very different, Stern said.

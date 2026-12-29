@@ -126,7 +126,7 @@ I would love to bring the trophy back to Brazil and share this honor with the co
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptaer/t8_liu.jpg)Name:** Liu Yuchen 
+**![](https://i.ormos.uk/ab/46/ab46795a6961238a779511a775aece3167994ea080f4e0834eae5487cb9f3521.jpg)Name:** Liu Yuchen
 
 **Age:** 25 
 

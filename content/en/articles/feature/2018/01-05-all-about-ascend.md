@@ -82,7 +82,7 @@ The next chapter of *Ixalan* is beginning.
 
 There's only one question left: Will you be the one who ascends and receives the city's blessing?
 
-![City's Blessing](https://media.wizards.com/2017/images/daily/c4rd4r7_9GBXq2vMRF.jpg)
+![City's Blessing](https://i.ormos.uk/fe/d1/fed1e52e52c3d0482eb3657658b615dc41a1758141f3d790cf3d30b00fc63fac.jpg)
 
 City's Blessing | Art by [Yeong-Hao Han](https://web.archive.org/web/20180105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d)
 

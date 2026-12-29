@@ -97,55 +97,55 @@ I bring up this story because I think it's important to understand that we almos
 
 **Ethan Fleischer (co-lead)**
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Fleischer.png)
+![](https://i.ormos.uk/1a/bc/1abca9a9d0771f7d0d44789322cbfd014429f66a482b3ac3a1fff5c914e11ca6.png)
 
 Ethan got his job at Wizards by winning the second *Great Designer Search*. Ethan has been on numerous design teams and exploratory design teams, many of which he led (*Journey into Nyx*, *Commander (2014 Edition)*, *Oath of the Gatewatch*, and *Commander (2016 Edition)*). He was realizing all the potential we saw when he won the *GDS*, and it was time for him to try a bigger challenge, so we gave him *Amonkhet* (which he co-led with me, more on why below). Ethan was up for the challenge and, along with his team, designed a pretty cool top-down Egyptian set (and also a top-down Nicol Bolas set—more on that below).
 
 **Kimberly Kreines**
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Kreines.png)
+![](https://i.ormos.uk/51/ec/51ecf3b79a11ffb171e134c1cbb5d55514e693cfd66efa4d7e957e530300e164.png)
 
 Kimberly was our creative representative. It was her job to make sure the design matched the story and world. This was the first time I had worked closely with Kimberly, and she was awesome. She was so excited every meeting and had endless suggestions about how we could better link mechanics with creative. The strong link between the mechanics and creative is due much to Kimberly's hard work.
 
 **Jackie Lee**
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Lee.png)
+![](https://i.ormos.uk/c5/92/c5922db84727dcbf8358ed5150ab491fbc4b89c95584b384e74654a297d69c32.png)
 
 This was also Jackie's first time on one of my design teams. Jackie's *Magic* background is from the competitive world of the Pro Tour, but her outlook on the game and its design is unlike most former pros. Jackie always approached the design from a different vantage point, and that fresh perspective helped the team often look at our work in a new light.
 
 **James Hata**
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Hata.png)
+![](https://i.ormos.uk/68/19/681914ccbd535d44e0cdb5ca8d57641b612801b1400d70fefc52aabebb4a7b63.png)
 
 James was borrowed from the *Duel Masters* team. *Duel Masters* is a trading card game we make primarily for the Japanese market. (If you want to hear more about it, I did a "Drive to Work" podcast about the creation of its original design [last month](https://media.ormos.uk/a5/a0/a5a07838766308df10fe9dcfeda914eb44793e1668c7437706d78e96ff8721dc.m4a).) It's always cool to bring in a designer from a different game to get some cross-pollination. James is an excellent designer and made a lot of cards you all are going to get to enjoy. He is also a lot of fun to tease.
 
 **Shawn Main**
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Main.png)
+![](https://i.ormos.uk/78/43/7843df26df82412ca08774544a11661c55e7595a91261fd2661838b14fa83f24.png)
 
 Shawn Main was the runner-up from the second *Great Designer Search*. Like Ethan, he's been on a lot of design teams and led *Conspiracy* (which was also his brainchild), *Magic* *Origins*, *Conspiracy: Take the Crown*, and *Kaladesh* (which he co-led with me). Shawn was the lead designer for *Hour of Devastation*, so he joined halfway through the *Amonkhet* design to acquaint himself with the world and mechanics that he was going to follow up. Shawn is excellent at finding new ways to shape designs and was a welcome addition. For those counting, this was a large design team. Shawn's addition made it seven people, the largest design team we've ever run (with everyone in the room at one time—we've had design teams where more people were involved during the duration of the design).
 
 **Sam Stoddard**
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Stoddard.png)
+![](https://i.ormos.uk/15/ab/15ab9813c1ccb3e89077ac29aaf7f962f2352f6ae940d891297d0a24c7fb94e8.png)
 
 Sam was the development representative. His job was to cost the cards and make sure we weren't signing development up for something that couldn't be properly balanced. He also did a bunch of cool designs. Sam led the development for *Magic* *Origins*, *Eldritch Moon*, and this year's fall set (spring for the Southern Hemisphere). After a month and a half, Sam's skills were needed elsewhere, and he transferred to a different team.
 
 **Ben Hayes**
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Hayes.png)
+![](https://i.ormos.uk/53/6f/536f0277edb6790a365d28329e44459025ed85f35a3bb99b5b5cdacad66c2e84.png)
 
 Which is when we got Ben as our new development representative. Ben had led the development for *Commander (2015 Edition)*, *Conspiracy: Take the Crown*, *Commander (2016 Edition)*, and *Aether Revolt*. Ben has proven to have both strong design and development skills and was a great addition to the team. That is, until Ben too was needed elsewhere and was transferred off the design team after two and a half months.
 
 **Yoni Skolnik**
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Skolnik.png)
+![](https://i.ormos.uk/8b/53/8b53e7cb0c0d78ca9491ea30f1eb4097c9c1ebf65c96dbba3709da61e2fb1e35.png)
 
 Which brings us to Yoni, our third development representative. At this point we were a little burned by all the rejection we'd received from our former development representatives and didn't want to get emotionally attached so when he joined the team, we just referred to him as "DR3" (as he was the third development representative). Yoni eventually earned his name because he a) did great work and b) didn't abandon us. This was the first time I'd worked with Yoni on a design team, and I hope to have the opportunity many more times. Design often asks a lot from the development representatives, because we're asking them to solve problems for things that they often have zero previous experience with. Yoni was always insightful and made an excellent development representative.
 
 **Mark Rosewater (co-lead)**
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Rosewater.png)
+![](https://i.ormos.uk/b8/3e/b83e4abc350f8984d494419cbb6efdb19962aa1c136b1ca356d6122285c61d9b.png)
 
 I haven't talked a lot about the impacts of the new two-block model (I have an article scheduled for later this year where I go into detail), but one of the biggest new hurdles was I needed a way to help set vision for each of the large sets. As there were now two per year, the system I came up with was to lead the first half of each of the large sets and then hand it off to another designer for the second half. As both Ethan and Shawn hadn't designed an "expert-level" large set before (Shawn had done *Magic* *Origins*), this also allowed me to ease them into their first large set design.
 
@@ -173,7 +173,7 @@ The challenge of designing Gods was we'd done them once before in *Theros* block
 
 We started by looking at the *Theros* Gods.
 
-![Theros Gods](http://media.wizards.com/2017/images/daily/MM20170403_Gods.png)
+![Theros Gods](https://i.ormos.uk/26/cb/26cb4f713c2865f6072b3a9ecca67524d0597d8afb52954393b800f2e20a6e2f.png)
 
 *These are the five monocolor* Theros *Gods, but we looked at all fifteen.*
 
@@ -256,7 +256,7 @@ Note that we purposefully overlapped quite a bit to give us some flexibility for
 
 The next thing we wrote up on the board was "mummies" because, really, how are you going to do an Egyptian-inspired set without mummies? To the best of my knowledge, these are the four mummies previously extant in *Magic*:
 
-![](http://media.wizards.com/2017/images/daily/MM20170403_Mummies.png)
+![](https://i.ormos.uk/e8/29/e829104e877973028e076eac69ee2f8f1d8fa9b7bcaea28a8593c2d4548ab10b.png)
 
 [Cyclopean Mummy](https://web.archive.org/web/20170403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=202550) is from *Legends* (1994), [Shambling Swarm](https://web.archive.org/web/20170403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=31822) is from *Torment* (2002), [Working Stiff](https://web.archive.org/web/20170403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74241) is from *Unhinged* (2004), and [Vengeful Pharaoh](https://web.archive.org/web/20170403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Pharaoh) is from *Magic 2012* (2011—confusing, I know). The [Grand Creature Update](/en/articles/feature/2007/09-26-the-grand-creature-type-update) that happened after the first three were printed removed Mummy as a creature type and turned it into Zombie. ([Shambling Swarm](https://web.archive.org/web/20170403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=31822) was a Horror originally.) That's convenient, as *Amonkhet* will be in Standard with *Shadows over Innistrad* block, which has a Zombie tribal theme.
 

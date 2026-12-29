@@ -56,7 +56,7 @@ After fifteen rounds of Modern, with a total of 1,421 others eliminated, only ei
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsao18/t8-magalhaes.jpg)
+![](https://i.ormos.uk/bd/06/bd06c65055df7f041e4819f152d64841f7b73ed12beff2843655440d2b5d25e6.jpg)
 
 **Name:** Breno Magalhães
 
@@ -224,7 +224,7 @@ Abzan Traverse, I worked on it for a while and I like the playstyle.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsao18/t8-gonzalez.jpg)
+![](https://i.ormos.uk/c0/be/c0be427bd59d084b3ba75eb8f97852d332cc892593b31de9dfe809b42dc143a6.jpg)
 
 **Name:** Fernando Gonzalez
 

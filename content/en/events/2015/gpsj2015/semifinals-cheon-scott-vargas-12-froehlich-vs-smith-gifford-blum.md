@@ -74,7 +74,7 @@ At least, that worked until Froehlich’s graveyard had non-removal options agai
 
 [Duneblast](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) and [Savage Knuckleblade](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) changed all that. With some tricks and pumps, the Knuckleblade demolished a pair of creaturs from Smith, leaving [Abomination of Gudul](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul) free to attack in the air. [Abzan Guide](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) followed, and with [Pyrotechnics](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrotechnics) for a finishing flourish Froehlich evened the score to force a third game
 
-![](http://media.wizards.com/2015/events/gpsj15/semi-lsv-team.jpg)  
+![](https://i.ormos.uk/48/3a/483a555f3e3684aa45c608cbcfaab2a52b4ce1a38be85c989bc6056fc3566de1.jpg)\
 *Eric Froehlich (left) fought long games as Luis Scott-Vargas (center) and  Paul Cheon (right) pressed their opponents quickly.*
 
 The other matches at the table worked out differently.
@@ -89,7 +89,7 @@ That first seat was where Cheon and Blum faced off. Cheon’s Ghostfireblade was
 
 As Blum’s army grew, Cheon struggled to apply pressure. [Ghostfire Blade](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) made a few attacks possible, but the morph it was attached to didn’t flip right away. [Ainok Tracker](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Tracker) finally turned up to eat a blocker, helping to put Cheon back in command. [Brutal Hordechief](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brutal+Hordechief) looked like a way to secure it, and Blum folded shortly thereafter.
 
-![](http://media.wizards.com/2015/events/gpsj15/semi-blum-team.jpg)  
+![](https://i.ormos.uk/3a/41/3a412e6b2a74f0e6bd15902515a2dd43a3aa3741426fedab0a159be5e83587a3.jpg)\
 *Tyler Blum (left) and Sean Gifford (center) were under constant pressure, and Robert Smith (right) remained tied up against Eric Froehlich throughout.*
 
 The second game was a similar affair, though missing the early [Ghostfire Blade](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) for Cheon. The fast army pushed aggressively at Blum. Thanks to his larger creatures, Blum stabilized and began to strike back. [Abomination of Gudul](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul) hit through the air, and Sage Eye Avengers made blocking a nightmare against Blum.

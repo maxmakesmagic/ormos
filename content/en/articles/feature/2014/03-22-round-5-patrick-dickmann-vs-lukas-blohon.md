@@ -69,7 +69,7 @@ Dickmann seemingly had the better start with a [Traveler's Amulet](https://web.a
 
 After the Amulet improved Dickmann's mana base, he opted to trade creatures, blocking [Oreskos Sun Guide](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide) with [Deepwater Hypnotist](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepwater+Hypnotist). Blohon then took the initiative with [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclops+of+One-Eyed+Pass) who seemed more than capable of dominating this game.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/01-cyclops.jpg)
+![](https://i.ormos.uk/65/74/6574d694c4ddb599d12b6a1243cb5ab4a667e91cf1df14a2a1c0b281863a23bf.jpg)
 
 *BloLukas Blohon had the right tools to clear the path for his [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclops+of+One-Eyed+Pass)!*
 
@@ -85,7 +85,7 @@ Blohon on the other hand found a [Ghostblade Eidolon](https://web.archive.org/we
 
 [Spirit of the Labyrinth](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Labyrinth) came down, but it wouldn't dare going up against the [Polis Crusher](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polis+Crusher) who now started to put in some work for Dickmann. A [Snake of the Golden Grove](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+of+the+Golden+Grove) made matters worse for Blohon who was now busy looking for answers.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/02-spirit-labyrinth.JPG)
+![](https://i.ormos.uk/36/1b/361bf633646d05992239075cb89cc3186c2eb6ddccb7e2fdc7996a2893eb4f1a.jpg)
 
 *Blohon tried to gain the other hand with an enchanted [Spirit of the Labyrinth](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Labyrinth).*
 
@@ -107,13 +107,13 @@ Dickmann started to take control with the game, getting rid of [Ghostblade Eidol
 
 Blohon did find [Oreskos Sun Guide](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide) after, but he failed to drop another land. That's when Dickmann started to turn things around completely, casting [Satyr Wayfinder](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) and adding a Temple to his hand. An [Agent of Horizons](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons) made matters worse for Blohon.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/04-block.JPG)
+![](https://i.ormos.uk/3a/49/3a49d81fed441b47d859a668c3463df7fe00dbe43cd6c1b1a9ee2dcc30cea1af.jpg)
 
 *Dickmann used his [Satyr Wayfinder](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) to deal with [Spirit of the Labyrinth](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Labyrinth).*
 
 After Blohon's [Oreskos Sun Guide](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide) connected and [Spirit of the Labyrinth](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Labyrinth) dealt with [Satyr Wayfinder](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder), [Hopeful Eidolon](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) enchanted [Oreskos Sun Guide](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/05-scorpion.JPG)
+![](https://i.ormos.uk/65/11/6511bb2d8b0212c5d491f0fe96c69028345c6cea2fbc05b4a5a5092c53a17cdf.jpg)
 
 *[Bident of Thassa](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) allowed Dickmann to draw cards!*
 
@@ -123,7 +123,7 @@ The following turns, Dickmann drew more cards thank to his [Bident of Thassa](ht
 
 Blohon was now staring down a huge field of four creatures. He attacked with [Oreskos Sun Guide](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide) and [Coastline Chimera](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastline+Chimera) blocked. [Ill-Tempered Cyclops](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Cyclops) came down, but Blohon looked like he thought this was over already.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/attack-chimera.jpg)
+![](https://i.ormos.uk/ad/81/ad81e7415e302c23606eedb3af36210e7297be8610c48f8f20134c3c0db33ee3.jpg)
 
 *Dickmann was so far ahead, it didn't seem like Blohon could ever turn this around.*
 

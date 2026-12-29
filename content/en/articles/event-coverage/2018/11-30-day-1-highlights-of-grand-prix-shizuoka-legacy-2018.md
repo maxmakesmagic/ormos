@@ -55,11 +55,11 @@ This weekend, the Twin Messe in Shizuoka played host to Japan's first double Gra
 
 For now, let’s take a quick look at the main highlights of Friday!
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Venue.jpg)
+![](https://i.ormos.uk/47/fe/47feae3e7c8c4038f11c7b1b0de1fa107940b98c81adac410c042f7720706b97.jpg)
 
 # Ultimate Masters “Prerelease”?
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_UltimateMasters.jpg)
+![](https://i.ormos.uk/5f/cc/5fccaebf10c2ec3ff661e4dea7459369b32306cae22f3b07846d56bb51320ee1.jpg)
 
 Ultimate Masters doesn’t release until next week, but the tournament organisers at Grand Prix Shizuoka had a promotional event. Despite not being exactly a Prerelease, a total of three hundred players in Shizuoka will get their chance to crack open Ultimate Masters packs earlier than anyone.
 
@@ -81,7 +81,7 @@ What a great way to celebrate this double Grand Prix weekend as well as the high
 
 # Kentaro Yamamoto And His Favorite Battlebond Addition
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Kentaro_Yamamoto1.JPG)  
+![](https://i.ormos.uk/22/1e/221e200cf6cf5cf4ea17cefe53233475cc4cb42f11f82ade65735fc361f0b747.jpg)\
 *Grand Prix Chiba 2016 Champion, Kentaro Yamamoto*
 
 It’s been two years since the previous Legacy Grand Prix in Japan and so this weekend’s defending champion is none other than three-time Pro Tour Top 8 competitor, Kentaro Yamamoto. In addition to winning Grand Prix Chiba 2016, he also won Grand Prix Nagoya alongside teammates Ken Yukuhiro and Rei Sato. Since he won Chiba with Sneak and Show, it made sense to return with his trusty deck, but he made sure to update his deck.
@@ -102,12 +102,12 @@ Yamamoto said that [Arcane Artisan](https://web.archive.org/web/20181130000000/h
 
 For example, an opponent playing Death & Taxes would usually sideboard out [Swords to Plowshares](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares), since it isn’t exactly useful against [Emrakul, the Aeons Torn](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) or [Griselbrand](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand), but now he or she has to consider the existence of [Arcane Artisan](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Artisan). He or she may leave in one or two copies of [Swords to Plowshares](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares), but that isn’t without a cost. It could end up a potential dead card, and nobody truly wants to draw dead cards.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Kentaro_Yamamoto2.jpg)  
+![](https://i.ormos.uk/85/41/85415dadabbdc76d569c1fa618d07adc6a414ddf28ba21b5686c475f7301b04e.jpg)\
 *Kentaro Yamamoto, back to sneaking and showing.*
 
 If you remember, Yamamoto took home his first Grand Prix trophy and title by summoning a first-turn Emrakul in [the finals](/en/events/2016/gpchi16/top-5-moments-of-grand-prix-chiba-2016), and he did so in today in his very first match of Magic. Basically, in the last two sanctioned matches of a Legacy Grand Prix (despite a two-year gap in between), Yamamoto managed a first-turn Emrakul!
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Kentaro_Yamamoto3.jpg)  
+![](https://i.ormos.uk/ae/db/aedbcaca06fff0576ae245abdd65088291672086e2f7131cc9a5ed8ac1fe90b6.jpg)\
 *A flashback from Grand Prix Chiba 2016, Yamamoto’s opening hand in the finals.*
 
 However, Yamamoto lost that game because his opponent calmly drew his card and dropped [Karakas](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karakas) on the table, sending home the king of all Eldrazi.
@@ -191,7 +191,7 @@ Unfortunately for him, he picked up his third loss in Round 7 and dropped from t
 
 # Eldrazi Running Amok Again
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_EldraziArt.jpg)
+![](https://i.ormos.uk/e6/2f/e62ff40503135a285c8a9489b177b099e2ed4f569fce8712c4943f7d9dc071c2.jpg)
 
 On the topic of [Emrakul, the Aeons Torn](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn), the most popular tribe in Legacy has got to be Eldrazi.
 
@@ -218,7 +218,7 @@ Eldrazi Post is the evolution but sacrifices raw speed and brute force in the ea
 
 Instead of loading up the deck with cheap Eldrazi, the deck opted for [Endbringer](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endbringer), [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger), [Emrakul, the Promised End](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End), as well as [Karn, Scion of Urza](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Scion+of+Urza) and All is Dust, all of which can also be cast with [Grim Monolith](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith). You have to watch out for [Blood Moon](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) though.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Eldrazi.jpg)
+![](https://i.ormos.uk/52/50/52500e28e39d5183e4e26661d6279494d2155c90c05953a77e6021d57254cbb6.jpg)
 
 As for the combo deck built around [Emrakul, the Aeons Torn](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn), its existence could be traced back to 2012 and at one point also took the form of OmniTell. Remember? The deck was so busted with [Dig Through Time](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), and it was almost inevitable that its sheer power was why it got banned!
 
@@ -237,7 +237,7 @@ If you were to pick one of these three decks with Eldrazi in it, which would you
 
 Grixis Delver has been a force to be reckoned with for a long time. According to online statistics, it accounts for about 5% of the metagame, which makes it one of the top five most popular decks in Legacy. Today, two-time Pro Tour Top 8 competitor and four-time Grand Prix Champion Yuuki Ichikawa showed up with his very own fine-tuned version. In particular, he singled out [Thought Scour](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour) as the most impactful decision.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Yuuki_Ichikawa1.jpg)  
+![](https://i.ormos.uk/bd/90/bd904fca15799f86418de1bdb589e4abe83842d85ffe2da0f5960daa4e5cb447.jpg)\
 *Four-time Grand Prix Champion, Yuuki Ichikawa.*
 
 While [Thought Scour](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour) isn’t new tech - Ben Friedman won an SCG Legacy Classic in Baltimore in 2016 - Ichikawa explained that things had changed a little since. First things first, [Thought Scour](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour) enables a second turn [Gurmag Angler](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler), which is the primary reason it’s better than [Preordain](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain).
@@ -254,25 +254,25 @@ Secondly, two years later, the format has shifted significantly with the banning
 
 “It’s great against Miracles. If you suspect that your opponent has [Terminus](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) on (or near) the top of his deck, you can [Thought Scour](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour) him, and then cast your [Gurmag Angler](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler). White-Blue Miracles always popular so it is nice to have a little edge against them. I have to be careful against their [Brainstorm](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s, and make sure that they don’t [Brainstorm](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) in response to my [Thought Scour](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour)."
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Yuuki_Ichikawa2.jpg)  
+![](https://i.ormos.uk/16/02/1602dda0f3da4fef58e2e051633d33f30a9695aa0202a975fd0d9f516dc2c1c0.jpg)\
 *Ichikawa enjoyed playing Grixis Delver greatly, as you can see from his wide smile!*
 
 One last thing, if your opponent is on the draw and he or she mulligans and leaves a card on top, you can lay your first land and [Thought Scour](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour) that card away. This is something that [Preordain](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) can’t do! Also, if you have [Surgical Extraction](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction), you can even pick out something out of your opponent’s deck before your opponent even draws his or her first card!
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Yuuki_Ichikawa3.JPG)  
+![](https://i.ormos.uk/05/4b/054b2eb9d0f11d029bddfd00890012af4fad0f51a533284b5f92cc3605fc5719.jpg)\
 *Yuta Takahashi (left) and Ken Yukuhiro (second from left) watching one of Ichikawa’s matches intently*
 
 We wish Ichikawa the best of luck as he attempts to go for his tenth Grand Prix Top 8 this weekend! Making the Day 2 cut at a 6-2 record, he’ll need to win out tomorrow!
 
 # The 8-0 Players
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Highlights_Legacy.jpg)
+![](https://i.ormos.uk/f6/60/f6606bc5f3d77d8d69a4269bec0d58699586790a088172e5986b19eb7e8ed3a3.jpg)
 
 Day 1 of Grand Prix Shizuoka (Legacy) 2018 has concluded! Out of 1429 competitors, only 253 made the Day 2 cut. Eight players achieved the perfect record, including former Player of the Year and Pro Tour Hall of Famer Kenji Tsumura who sat in the top spot!
 
 The other seven 8-0 players were Yuuta Hirosawa, Huang Ta Chi, Teruya Kakumae, Daichi Akimoto, Takahiro Ishikawa, Shogo Watanabe, and Shunya Fujita! While we can’t spill the beans right now, we’ll make sure to post all 8-0 decklists tomorrow when the Top 8 begins.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day1_Highlights_Legacy8-0Players.jpeg)  
+![](https://i.ormos.uk/dd/5b/dd5bd57237a34fecfd17967af6d5785c0d5c1a24019c6acf4a0974e747783a4e.jpg)\
 *Top left to right: Kenji Tsumura,Yuuta Hirosawa, Huang Ta Chi, Teruya Kakumae  
  Bottom left to right:Daichi Akimoto, Takahiro Ishikawa, Shogo Watanabe, and Shunya Fujita*
 

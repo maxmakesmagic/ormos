@@ -92,7 +92,7 @@ However, each of the three iterations prior to *Magic 2014* had something in par
 
 Until now.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/k07dijdy87s_cardart1.jpg)
+![](https://i.ormos.uk/b9/db/b9db85e385091761719e4b4e79b789dfbf33b64a943a20874182404bef11fd1a.jpg)
 
 Art by [Aleksi Briclot](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi%20Briclot%22%5D)
 

@@ -72,7 +72,7 @@ Follow along with me. At first glance, To the Slaughter is a pretty dark card—
 
 The next thing you notice is—holy mackerel, is that a giant hand coming down on top of that innocent little critter!? We're mostly seeing the underside of its hand—the part that isn't being hit by the light—so it doesn't pull focus away from the lamb. Choi highlights each claw just enough, though, defining their sharpness and reinforcing their visual perspective. The hand isn't just over the lamb's body, it's in front of it, about to reach down and pull it toward—
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_dWoR0p9ecE.jpg)
+![](https://i.ormos.uk/c1/32/c132eb49d4b9bceab4b9235464aa31b111fcf2163e9ae7bb8f311994a3093dde.jpg)
 
 To the Slaughter | Art by [Christine Choi](https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 
@@ -84,7 +84,7 @@ My love for this particular piece doesn't stop there, however. It's also worth t
 
 This piece also plays a little with expectations we might have developed based on our experiences with previous cards. We've seen this sort of white and green streaming sunlight, pastoral forest composition before—on one of Christine Choi's previous pieces, [Opaline Unicorn](https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn). If you played during *Theros* block, you might have fond memories of that card. While To the Slaughter isn't a direct reference to [Opaline Unicorn](https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn), the composition and style are similar enough that your feelings about that card (I loved it!) might cause your heart to melt a little more at the sight of the lamb about to be swept away.
 
-![](http://media.wizards.com/2016/images/daily/cardart_THS_Opaline-Unicorn.jpg)
+![](https://i.ormos.uk/4b/a3/4ba325de76b1383d4ca16357b8cbe22fbb7eedabedda9c48a74f4e685c6f815a.jpg)
 
 [Opaline Unicorn](https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn) | Art by [Christine Choi](https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 

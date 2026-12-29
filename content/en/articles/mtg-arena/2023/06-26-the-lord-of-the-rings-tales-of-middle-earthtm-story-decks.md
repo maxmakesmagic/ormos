@@ -69,13 +69,13 @@ It's a dangerous business, going out your door. You step onto the road, and if y
 
 Jump into the story with six 60-card decks containing only *The Lord of the Rings: Tales of Middle-earth* cards usable in Alchemy and Historic and one Historic Brawl deck comprised of both *The Lord of the Rings: Tales of Middle-earth* and historic cards that synergize with Tom Bombadil as your Commander.
 
-![The Lord of the Rings: Tales of Middle-earth hero image with Frodo and Gollum struggling over the Ring in Mount Doom](https://media.wizards.com/2023/images/daily/LTR-NPA_AN_1920x1080_01.jpg) 
+![The Lord of the Rings: Tales of Middle-earth hero image with Frodo and Gollum struggling over the Ring in Mount Doom](https://i.ormos.uk/31/6f/316f1d8735a2184de451939e9e611c62c18ea769936dc1a1e1ec58fd3032a5c4.jpg)
 
 ## Galadriel's Elves
 
 (Alchemy *The Lord of the Rings: Tales of Middle-earth*)
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)   ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)   ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 Simic
 
@@ -126,7 +126,7 @@ This is a themed deck based around *The Lord of the Rings: Tales of Middle-earth
 
 (Alchemy *The Lord of the Rings: Tales of Middle-earth*)
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)   ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)   ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)   ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)   ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Abzan
 
@@ -179,7 +179,7 @@ This deck spans the entire journey of Frodo and Samwise, from their beginning in
 
 (Alchemy *The Lord of the Rings: Tales of Middle-earth*)
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)   ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)   ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)   ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)   ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 Temur
 
@@ -187,7 +187,7 @@ This is a deck encompassing the friendship and rivalry of Legolas and Gimli. It 
 
 **Notable cards:**
 
-![Doors of Durin](https://media.wizards.com/2023/images/daily/84891_Printed_DoorsofDurin.png) ![Friendly Rivalry](https://media.wizards.com/2023/images/daily/84896_Printed_FriendlyRivalry.png) ![Gimli, Mournful Avenger](https://media.wizards.com/2023/images/daily/84901_Printed_GimliMournfulAvenger.png) 
+![Doors of Durin](https://media.wizards.com/2023/images/daily/84891_Printed_DoorsofDurin.png) ![Friendly Rivalry](https://media.wizards.com/2023/images/daily/84896_Printed_FriendlyRivalry.png) ![Gimli, Mournful Avenger](https://i.ormos.uk/6e/d9/6ed9d4c8a3534383bf5d414ab9645c9b65fcbe689aa78c98111f54f286e264cc.png)
 
 <section class="archive-deck" data-deck>
 <h2>Rivalry</h2>
@@ -227,7 +227,7 @@ This is a deck encompassing the friendship and rivalry of Legolas and Gimli. It 
 
 (Alchemy *The Lord of the Rings: Tales of Middle-earth*)
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)   ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)   ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)   ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)   ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 Esper
 
@@ -274,7 +274,7 @@ This deck follows the arc of Saruman from his meeting with Gandalf, where he fir
 
 (Alchemy *The Lord of the Rings: Tales of Middle-earth*)
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)   ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)   ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)   ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)   ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 Grixis
 
@@ -323,7 +323,7 @@ This themed deck is based on the evil forces of Sauron. It contains the many gen
 
 (Alchemy *The Lord of the Rings: Tales of Middle-earth*)
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)   ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)   ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)   ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)   ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 Bant
 
@@ -369,7 +369,7 @@ This deck focuses on the romantic story between Aragorn and Arwen. Cards show th
 
 (Historic Brawl)
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)   ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)   ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)   ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)   ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) 
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)   ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)   ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)   ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)   ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 This is a Saga-based deck that focuses on Tom Bombadil's love of stories and songs. It uses proliferate and historic synergies to help speed up and trigger Saga enchantments. This deck contains *Kamigawa: Neon Dynasty* Saga cards that transform into creatures and *March of the Machine* Praetor cards that transform into Sagas. It also contains every Saga from *The Lord of the Rings: Tales of Middle-earth*.
 

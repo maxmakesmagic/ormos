@@ -71,7 +71,7 @@ Starting at Table 1 and wandering around, a few things became clear. First, Mono
 
 One of the biggest decks in the room, especially at the top tables, is Esper Control. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/esper.jpg)
+![](https://i.ormos.uk/83/23/83233c13de15f153455a699fe84b4b9cbfd788e77959be6a8faa1328c88681b6.jpg)
 
  *Scenes like this are fairly common around the room. Well, maybe not quite like this...* 
 
@@ -91,7 +91,7 @@ Right behind Esper appears to be RG Monsters. This is another deck that has been
 
 While there are a few players around the room who opted to just leave [Domri Rade](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) and Xenagos to their own devices, far more appear to have opted to add the hilariously aggressively-costed [Reaper of the Wilds](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds) and a few more black cards in the newest incarnation of Standard Jund. This is clearly the more popular version of the deck in the field here in Buenos Aires, even if it hasn't really put up particularly impressive numbers on **Magic Online** recently. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/jund.jpg)
+![](https://i.ormos.uk/24/a6/24a6d46a6881a55342af63156131c42a7dae3ec7a2878d1118996eefadb83f49.jpg)
 
  *[Courser of Kruphix](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Reaper of the Wilds](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds) are sure to be staples of Standard moving forward.* 
 

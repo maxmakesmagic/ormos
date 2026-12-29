@@ -78,7 +78,7 @@ Duke tried to [Traverse the Ulvenwald](https://web.archive.org/web/2016080700000
 
 Duke played [Ulvenwald Hydra](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Hydra), but Scott-Vargas showed him a second [Reflector Mage](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) and they were off to Game 2.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_lsv.jpg)  
+![](https://i.ormos.uk/61/39/6139d739bae91dd4032d70d6e692c0880328ab6957168e212207a77403944a54.jpg)\
 *Luis Scott-Vargas is here to make puns and Bant people, and he's all out of puns.*
 
 As they waited to start Game 2, Duke reflected on Game 1. "Thinking about that hand, knowing you had Recruiter I wonder if it would have been better to play the Vessel on turn two instead of turn one, but I guess if you'd had [Sylvan Advocate](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) I would rather have played it the way I did."
@@ -95,7 +95,7 @@ Both players now had access to their sideboards, so they tucked in to tailor the
 
 In Game 3, Scott Vargas played an early [Sylvan Advocate](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) and a [Duskwatch Recruiter](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter), but this time Duke met them with a [Tireless Tracker](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) of his own. Duke followed up with a land to get a Clue, and a [Hedron Archive](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive), which allowed him to both develop mana *and* cash in his Clue. Scott-Vargas simply passed through his turn, allowing his Recruiter to transform.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_table.jpg)  
+![](https://i.ormos.uk/3c/72/3c72d890688334f7beb7aad76603a21e1d6ca625bc8bdde036fea7d5d704c51f.jpg)\
 *Okay, what I said about Scott-Vargas being out of puns is clearly a lie.*
 
 Duke played his fifth land to give himself seven mana, and played [Ishkanah, Grafwidow](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow). Scott-Vargas tapped his four lands to counter the Spider with a [Clash of Wills](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) for three. Duke then played [Traverse the Ulvenwald](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) for [Emrakul, the Promised End](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End). At this point, he had five different card types in his graveyard.
@@ -110,7 +110,7 @@ Emrakul descended upon the battlefield. Scott-Vargas's eyes glazed over as he fa
 
 Scott-Vargas shook his head as if trying to dislodge a fly and untapped for a turn of his own. He played the [Reflector Mage](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) on Emrakul and attacked for 6, dropping Duke to 4 before passing back the turn with three mana open and a [Spell Queller](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) openly in hand.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_duke.jpg)  
+![](https://i.ormos.uk/0d/60/0d60dd9de9cf44c6f6c5ad04447a30b18dc29d9e28d45306b123055ed9d0a6d7.jpg)\
 *Reid Duke puts on a brave face as he gets Banted.*
 
 Duke considered his turn carefully. He cracked his Clue and replayed his [Tireless Tracker](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker). Scott-Vargas accepted the bait and Quelled the Spell. Duke played [Fiery Impulse](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) on the Queller to get back his Tracker, but it appeared the writing was on the wall.

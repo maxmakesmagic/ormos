@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/mtg_mint_card.jpg)
+![](https://i.ormos.uk/77/6f/776f225b2ab6f3bf3f133968777aff23d97d8545d6ce3743222e36274d18b6a5.jpg)
 
 Known as the super-team out of the Asia Pacific, MTG Mint Card has expanded its roster and alliances into parts of Europe and North America over the years.
 

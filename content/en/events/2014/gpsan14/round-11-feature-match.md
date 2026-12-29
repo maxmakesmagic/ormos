@@ -64,7 +64,7 @@ Aldunate had relied on the Jeskai Clan to propel him to his excellent record. Th
 
 There was plenty of information for de Nicola early, via a turn two [Thoughtseize](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). Double [Seeker of the Way](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), [Lightning Strike](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), and [Brimaz, King of Oreskos](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) left him options, and a clear understanding of Aldunate's game plan. He needed the help, too, having opened on a mulligan to six. [Boon Satyr](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) was never going to trade with [Seeker of the Way](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), but at least the [Lightning Strike](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) was gone from Aldunate's hand. Although de Nicola looked to have stabilized with [Siege Rhino](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), [Stormbreath Dragon](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) can change things in a hurry. A *second* [Siege Rhino](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), on the other hand, meant advantage de Nicola, even though his [Hornet Queen](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) looked a long way off, sitting as he was on just four mana.
 
-![](http://media.wizards.com/2014/events/gpsan14/The-Battlefield.jpg)
+![](https://i.ormos.uk/80/0a/800af23967e87fdc5ae269a831a4c09dd7d94f2cc512861a8d927d0453f8da4e.jpg)
 
 *The Battlefield*
 
@@ -76,7 +76,7 @@ Mana was also a problem for Aldunate – he had far too much of it. With a life 
 
 Given the double [Siege Rhino](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) of game one, it won't have been lost on Aldunate that he really wanted to be the beatdown. That isn't easily accomplished by back to back [Mystic Monastery](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Monastery) and a [Temple of Epiphany](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Epiphany). [Mantis Rider](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) arrived a 'turn late' on turn four, and you had to wonder what had prompted Aldunate to keep his opening seven.
 
-![](http://media.wizards.com/2014/events/gpsan14/Agustin-Aldunate.jpg)
+![](https://i.ormos.uk/4e/26/4e26e4dbce40966f83f182b3389c59b02e2a16e15235d7976f9cb8c393349efe.jpg)
 
 *Agustin Aldunate*
 

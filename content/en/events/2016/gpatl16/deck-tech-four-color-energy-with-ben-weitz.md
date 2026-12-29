@@ -68,7 +68,7 @@ His first foray into a third color was for the uncommon [Whirler Virtuoso](https
 
 When Weitz picked up a pair of late [Prophetic Prism](https://web.archive.org/web/20161009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism)s, his new draft plan began to coalesce.
 
-![](http://media.wizards.com/2016/events/gpatl16/gpatl16_deck_weitz.jpg)
+![](https://i.ormos.uk/77/49/7749ef3a4ea9dafbca6d0a3c481fe07022bb16525078b6fe38d5776461fa558e.jpg)
 
 “The more [Prophetic Prism](https://web.archive.org/web/20161009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism)s I got, the more gold cards I wanted to take. I think I third-picked [Attune with Aether](https://web.archive.org/web/20161009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) because I knew that I was going to need to play it.”
 
@@ -98,4 +98,4 @@ Of course, an ambitious four-color draft deck isn't without its risks.
 
 So whether it's a plan from Pack 1 or a final call during deck construction, there's room in *Kaladesh* draft for the ambitious drafter to wrangle three, four, or even five colors into their deck.
 
-![](http://media.wizards.com/2016/events/gpatl16/gpatl16_deck_weitz2.jpg)
+![](https://i.ormos.uk/73/1a/731a1285a47c2bc4934b8aadcdcc475ef50c9537b6c07a0dc2aae88897d735b7.jpg)

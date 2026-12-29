@@ -136,7 +136,7 @@ While they were sorting that out—with almost comic difficulty—I heard a loud
 
 "Guildmaster," he rumbled through his helm, "I am Bilagru, chief enforcer for the Church Militant. I was told you might require my services."
 
-![](https://media.wizards.com/2019/images/daily/cardart_WAR_Tithebearer-Giant.jpg)
+![](https://i.ormos.uk/ef/16/ef16e45fcd4f0ee5725f9601672b5ab2151c1ef45b88425588097c4994cd7050.jpg)
 
 [Tithebearer Giant](https://web.archive.org/web/20190522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tithebearer+Giant) | Art by: [Wisnu Tan](https://web.archive.org/web/20190522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wisnu%20Tan%22%5D)
 
@@ -180,7 +180,7 @@ Things weren't much better with the other guilds either.
 
 The Azorius Senate guildmaster, the already infamous Dovin Baan, had—like Mistress Vraska—been working with Bolas. He wasn't attending the summit, even in his own seat of power. Miss Lavinia and a few old-school Azorius *were* here, having formally disavowed Baan and his leadership. But they had no real authority over their guild. The bylaws of the Senate still listed Baan as guildmaster, and the Azorius do love their bylaws.
 
-![](https://media.wizards.com/2019/images/daily/cardart_WAR_Dovin-Hand-of-Control.jpg)
+![](https://i.ormos.uk/fb/47/fb471adb3e84213292c05a76c79bc2488a17d160cecb367a77d7bdbe38f88a88.jpg)
 
 [Dovin, Hand of Control](https://web.archive.org/web/20190522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin%2C+Hand+of+Control) | Art by: [Kieran Yanner](https://web.archive.org/web/20190522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -246,7 +246,7 @@ Mister Beleren smiled again, looking simultaneously boyish and old. He was lean,
 
 Watching him go, Mister Jura straightened his back and then turned to scan the crowd, which was short on guild representation—but heavy on Planeswalkers, including himself and Mister Beleren, Master Zarek, Mistress Kaya, Teyo, and many, many more—many whose names I hadn't yet caught. One of the Planeswalkers had even brought his dog, who had two tails and the *softest* fur.
 
-![](https://media.wizards.com/2019/images/daily/cardart_WAR_Mowu-Loyal-Companion.jpg)
+![](https://i.ormos.uk/75/6b/756bbd0654ecd0ba82b1ca93d829d363b96fdb354ed468607412d1d8e6970c68.jpg)
 
 [Mowu, Loyal Companion](https://web.archive.org/web/20190522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mowu%2C+Loyal+Companion) | Art by: [Kimonas Theodossiou](https://web.archive.org/web/20190522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kimonas%20Theodossiou%22%5D)
 
@@ -286,7 +286,7 @@ From across the room, Miss Huatli countered, "As you did by coming here?"
 
 The minotaur snorted again—but said nothing more. I decided I liked Miss Huatli quite a bit.
 
-![](https://media.wizards.com/2019/images/daily/cardart_WAR_Huatli-the-Suns-Heart.jpg)
+![](https://i.ormos.uk/1d/3b/1d3bcd7df01b69cd5ad930890c29a6bd220e6353f6d678b60cf2c28286944488.jpg)
 
 [Huatli, the Sun's Heart](https://web.archive.org/web/20190522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huatli%2C+the+Sun%27s+Heart) | Art by: [Lius Lasahido](https://web.archive.org/web/20190522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lius%20Lasahido%22%5D)
 

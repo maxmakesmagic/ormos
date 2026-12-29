@@ -62,7 +62,7 @@ For Nathan Holiday, it was just the next step up to make.
 
 "I got Platinum at the last Pro Tour," Holiday said. "I got Gold at the last Grand Prix but then I got Top 16 at the last Pro Tour. I was trying to lock up Gold all season and kind of got Platinum on accident. I wasn't expecting it."
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_platinum_holiday.jpg)  
+![](https://i.ormos.uk/55/92/55927ddd2dd201f78deeadaa45a3d7a8eb41c1d8573f88e0f1cbaeb23e4f9d8a.jpg)\
 *Nathan Holiday wasn't expecting Platinum status. He just happened upon it while going for Gold.*
 
 Holiday was a competitor first, and worked hard to make it onto the Pro Tour at every opportunity. "Before I made Platinum I qualified for this Pro Tour by making Top 4 of a Regional Pro Tour Qualifier before the Grand Prix where I made Gold," Holiday said with a grin. "I think I'm the only Platinum that also played in the Regional PTQ. It's pretty funny on my badge."
@@ -85,7 +85,7 @@ Like Holiday, constant competition and strong teammates made the difference. "I 
 
 The teammates he referred to included Gerry Thompson, Chris Fennell, Brian Braun-Duin, eighth-ranked Brad Nelson, and freshly minted 2015 World Champion Seth Manfield.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_platinum_rubin.jpg)  
+![](https://i.ormos.uk/ab/35/ab355fa806ca0581ba575b9a960283e7a78570e46a771daf223af21ef592f65a.jpg)\
 *Platinum Player Steve Rubin just kept focusing last weekend, and as a result, he just kept winning.*
 
 Was it finding camaraderie with those greats that was the turning point for Rubin? "There wasn't a turning point; I just enjoy playing *Magic* and I assume that's the case for everyone here—judges, staff, coverage," Rubin said. "Once I went to tournaments and sustained myself, it was great. The way the system is now, once you start doing well, you don't ease up. You want to keep going for points: Silver, Gold, Platinum, Worlds—there's something for anyone in my position to chase after."
@@ -98,7 +98,7 @@ Halfway around the world from both Rubin and Holiday came another fresh Platinum
 
 If that wasn't an impressive enough run, it was a hair's breadth from being better. "I just missed the World Championship because Kentaro Yamamoto made Top 8 in Vancouver as well," Chung said.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_platinum_chung.jpg)  
+![](https://i.ormos.uk/44/fb/44fbadbd47b3653a86bc29eba61530d9dfcfbf6812dddcf5ba53bcb14933dbfd.jpg)\
 *A qualification for Pro Tour* Fate Reforged *turned into far more than that for Jason Chung, who got a Top 8 at the Pro Tour following that one and some solid Grand Prix finishes after that to lock Platinum.*
 
 "Last year, I always played any competitive event I could," he continues. "Because I wasn't qualified for anything overseas, I didn't put that much into *Magic*. When I was just short of Platinum, I just went for it. Now that I'm qualified for all the Pro Tours I'm taking things more seriously. I've taken a sponsorship with MTG Mint Card and I'm writing articles now as well."

@@ -117,7 +117,7 @@ But then there's the risk. If they draw something that your Rallier can't attack
 
 Then there's the other side of the coin.
 
-![Game of Chaos](http://media.wizards.com/2017/images/daily/cardart_IA_Game-of-Chaos.jpg)
+![Game of Chaos](https://i.ormos.uk/6e/4f/6e4f031bf54c21d62b637d9ec6db9d34c3a026d4dc383df1c394881d90344cae.jpg)
 
 [Game of Chaos](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=2622) | Art by [Drew Tucker](https://web.archive.org/web/20170120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Drew+Tucker%22%5d)
 
@@ -129,7 +129,7 @@ Worse yet, your life total is low, too—so if your opponent draws a threat, you
 
 In any situation like this, try to weigh the risk and reward of your options. What brings you closest to winning the game?
 
-![Fork in the Road](http://media.wizards.com/2017/images/daily/cardart_SOI_Fork-in-the-Road.jpg)
+![Fork in the Road](https://i.ormos.uk/b9/c0/b9c0fbd4af6af9778207accab1db908bf5e600335b743a9766e4a94cc443768a.jpg)
 
 [Fork in the Road](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork+in+the+Road) | Art by [Jung Park](https://web.archive.org/web/20170120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jung+Park%22%5d)
 
@@ -143,7 +143,7 @@ To make an informed decision here, you should think about what you know of your 
 
 Take a moment. Trawl through your graveyard. Think about what you have—and what you have left.
 
-![Contemplation](http://media.wizards.com/2017/images/daily/cardart_STR_Contemplation.jpg)
+![Contemplation](https://i.ormos.uk/16/e3/16e36ccb0f2609f83683a1c8d530ec141741b8fed5f078d7a2b95ec62043c493.jpg)
 
 [Contemplation](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=5125) | Art by [Brom](https://web.archive.org/web/20170120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22brom%22%5d)
 
@@ -171,7 +171,7 @@ What do you know about what they could have? This is where I tend to look back i
 
 Do they have some kind of inevitability in their deck that's going to make you just lose if they draw it? If you know they have planeswalkers like Sorin, for instance, then the onus is on you try to end the game quickly by attacking. (As opposed to the opposite, where you'd be okay making the game take more turns.)
 
-![Sorin, Grim Nemesis](http://media.wizards.com/2017/images/daily/cardart_SOI_Sorin-Grim-Nemesis.jpg)
+![Sorin, Grim Nemesis](https://i.ormos.uk/61/8d/618d78a4a7f65bd3ab53f2afd02426e1122d91b88f40b5162887aebb963735f7.jpg)
 
 [Sorin, Grim Nemesis](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Grim+Nemesis) | Art by [Eric Deschamps](https://web.archive.org/web/20170120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22eric+deschamps%22%5d)
 

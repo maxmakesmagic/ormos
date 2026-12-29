@@ -107,18 +107,18 @@ Check in weekly for the latest updates!
 
 *   New accounts will receive the Planeswalking to Kaldheim avatar
 
-![Planeswalking to Kaldheim Avatar](https://media.wizards.com/2020/images/daily/Planeswalking%20to%20Kaldheim.jpg)
+![Planeswalking to Kaldheim Avatar](https://i.ormos.uk/d9/f1/d9f121c14a28cd89a08519b825c09b7a47564780d1c54f87e13677194cd8f70a.jpg)
 
 *   There is a 1% chance in each Treasure Chest to open the Infernal Pet avatar.
 
-![Infernal Pet Avatar](https://media.wizards.com/2020/images/daily/Infernal%20Pet%20Avatar.jpg)
+![Infernal Pet Avatar](https://i.ormos.uk/08/ee/08eedd81b311cc07a31b0e8ccf772da83ed52ba8874cf376aabd79b6d21d5fa9.jpg)
 
 *   Prestige Avatars will be granted at the end of *Kaldheim* season using the same system as in previous seasons: each Competitive Trophy earned counts as five points, and each Friendly Trophy earned counts as one point.
     *   Players with 5 points or more will get the Tyvar Kell Prestige Avatar.
     *   Players with 20 points or more will also get the Niko Aris Prestige Avatar.
     *   Players with 40 points or more will also get the Kaya the Inexorable Prestige Avatar.
 
-![Tyvar Kell Prestige Avatar](https://media.wizards.com/2020/images/daily/Tyvar%20Kell%20Prestige%20Avatar.jpg)![Niko Aris Prestige Avatar](https://media.wizards.com/2020/images/daily/Niko%20Aris%20Prestige%20Avatar.jpg)![Kaya the Inexorable Prestige Avatar](https://media.wizards.com/2020/images/daily/Kaya%20the%20Inexorable%20Prestige%20Avatar.jpg)
+![Tyvar Kell Prestige Avatar](https://i.ormos.uk/28/33/2833cbbe994ed91def8c79f9369c7ec7d1ce51ea7146fe172e01e42fc519eaee.jpg)![Niko Aris Prestige Avatar](https://i.ormos.uk/a6/e4/a6e46d1db6cd17e3792ca3c732c31f4f5ae038e57868936e9be4be07968fc133.jpg)![Kaya the Inexorable Prestige Avatar](https://i.ormos.uk/c7/43/c743412b1f9faec7730680134f39550ab3d06e981cfedf2456c2296b72b2614b.jpg)
 
 * * *
 

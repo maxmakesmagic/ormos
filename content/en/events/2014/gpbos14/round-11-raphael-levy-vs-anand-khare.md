@@ -70,7 +70,7 @@ Another [Kitchen Finks](https://web.archive.org/web/20140727000000/https://gathe
 
 **Khare 1 – Levy 0**
 
-![](http://media.wizards.com/2014/events/gpbos14/r11_khare.jpg)
+![](https://i.ormos.uk/be/08/be08cfb702afeda03c5cd12001d7bdf8e68b30dc3af872c97e8b017e151d099e.jpg)
 
 *Anand Khare*
 

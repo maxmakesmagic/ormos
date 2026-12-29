@@ -80,7 +80,7 @@ A water-testing [Lifebane Zombie](https://web.archive.org/web/20140821000000/htt
 
 With the board empty, Nakamura switched to an aggressive gear and started swinging with a pair of [Mutavault](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s. Wang summoned his own Erebos but had nothing to stop the incoming lands. Nakamura held off attacking for a turn to summon a [Pack Rat](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s and a [Gray Merchant of Asphodel](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). In response to the Merchant's triggered ability, Wang had a pair of [Dark Betrayal](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal)s on both his creatures to keep the devotion damage to a single digit from Nakamura's Erebos. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r14_nakamura.jpg)
+![](https://i.ormos.uk/8e/5f/8e5f5bfd35bd21c801982e5b3d33472d5df46e0379a0e169c72dcef789bae1d9.jpg)
 
 *Nakamura shifts gears and begins a land assault.* 
 
@@ -92,7 +92,7 @@ Wang attacked with his Erebos (powered off a pair of [Underworld Connections](ht
 
 Nakamura opened with his third straight [Thoughtseize](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), drawing a groan of laughter from Wang. He saw a potent hand of Erebos, [Pack Rat](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s, [Hero's Downfall](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) and a [Thoughtseize](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). He elected to knock out the discard spell, keeping his own hand safe from meddling. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r14_wang.jpg)
+![](https://i.ormos.uk/d6/32/d632b59517810b7e63d683c8e8d44c1677488924f7432424eff07cc963458a5f.jpg)
 
 *Wang works through the [Pack Rat](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) math.* 
 
@@ -102,7 +102,7 @@ Both players summoned a [Pack Rat](https://web.archive.org/web/20140821000000/ht
 
 Wang once again passed with mana open. This time, on Nakamura's attack, Wang visibly hesitated before assigning no blockers. Nakamura went to create another token and, again, after a pause, Wang let the 6 damage through, falling to 10. At the end of Nakamura's turn Wang created his own [Pack Rat](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) token before untapping and passing. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r14_both.jpg)
+![](https://i.ormos.uk/0e/bc/0ebcffb61d9493d42b8e7e8023658c1c958a9ede71467e0ceda12351636cb3c7.jpg)
 
 *The players stopped mid-game for a quick round of Euchre, Wang leading with a strong off-trump. Or they could be [Pack Rat](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s.* 
 

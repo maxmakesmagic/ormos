@@ -83,7 +83,7 @@ render_recovery:
 ---
 Whenever we get a new set, the flashy new cards and mechanics take most of our attention. This is normal, as exciting new cards are what keep us playing **Magic**. We talked about the inspired mechanic [last week](/en/articles/limitedinformation/2014/02-05-born-of-the-gods-early-spotlights), and how it can be tricky to get online. We also touched on an interesting way to evaluate the tribute mechanic as we get a feel for it. But what may be the most important mechanic in *Born of the Gods* for us Limited players is still bestow. 
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk06_286_cardarc_flitterstepeidolon.jpg)
+![](https://i.ormos.uk/87/0f/870fbf0fc1956685534f93bf8153389583c36d68b4ac7054c237cdccb3f118a7.jpg)
 
 [Flitterstep Eidolon](https://web.archive.org/web/20140212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flitterstep+Eidolon) | Art by [Chase Stone](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Chase%20Stone%22%5D)
 
@@ -123,7 +123,7 @@ Changes to Devotion
 
 In *Theros*, the devotion mechanic only came on permanents. This drew us into how it worked by setting the hook with some bait. When we first saw [Gray Merchant of Asphodel](https://web.archive.org/web/20140212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel), we knew that we would at least get a drain life for two out of the deal. When we saw [Nylea's Disciple](https://web.archive.org/web/20140212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple), we knew we would be gaining 2 life with the chance to gain a bunch more. 
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk06_286_cardart_aspectofhydra.jpg)
+![](https://i.ormos.uk/0c/e6/0ce690956a8455d6b59a6923527f894142242e8cf0bf7d9c277c0631d8740f6c.jpg)
 
 [Aspect of Hydra](https://web.archive.org/web/20140212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspect+of+Hydra) | Art by [Mark Winters](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Mark%20Winters%22%5D)
 
@@ -167,10 +167,10 @@ Until next week!
 
 [@Marshall\_LR](https://twitter.com/@Marshall_LR)
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_MTGOPre_Details_Static.png)](https://web.archive.org/web/20140212000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)
+[![](https://i.ormos.uk/e2/27/e2278b96846b78a5f6f31cd81513c7427852f86af249285626dd07cc6a327eab.png)](https://web.archive.org/web/20140212000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  

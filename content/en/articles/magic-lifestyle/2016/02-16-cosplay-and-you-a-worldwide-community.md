@@ -70,7 +70,7 @@ Residing in the Philippines, Kuya Joe started cosplaying on a whim. He first dis
 
 "We competed and won first runner-up as a group. The rest is history."
 
-![](http://media.wizards.com/2016/images/daily/ML20160216_LARO.jpg)
+![](https://i.ormos.uk/1b/03/1b03f5ee145d8820a4dffa0d3d294c3aa8546aab628482c35ba7bd4daf8ff12c.jpg)
 
 *Kuya Joe was invited to LARO 2013, a Philippine game convention where he taught players about* Magic *and posed for plenty of photos.  
  (Photo courtesy of Kuya Joe.)*
@@ -83,7 +83,7 @@ Residing in the Philippines, Kuya Joe started cosplaying on a whim. He first dis
 
 [Christine Sprankle](https://twitter.com/cspranklerun) is, of course, among the most famous of cosplayers. If you forgot about [Grand Prix Las Vegas](/en/articles/event-coverage/undated/grand-prix-las-vegas-2015-main-event-1) last year, this epic photo should jog your memory.
 
-![](http://media.wizards.com/2016/images/daily/ML20160216_Avacyn.jpg)
+![](https://i.ormos.uk/eb/9a/eb9a6bc082a7b41d7f65445f864e4b41994e058668f3dfffe939eb834a5f6df2.jpg)
 
 As a leader in the community, Christine is often the beacon that aspiring cosplayers are drawn to. "My number one advice for anybody trying to get into cosplay is to pick a character or design they really have a connection with. When you really care about the character or the design, you really put the extra effort into it, and that passion will show in your costume and its details," she explained. "Also, there is no wrong way to cosplay! Buy a costume, handmake a costume, go to the thrift store and throw one together. As long as you are dressed up and having fun, you are doing it right."
 
@@ -105,7 +105,7 @@ As a leader in the community, Christine is often the beacon that aspiring cospla
 
 [A. E. Marling](https://twitter.com/aemarling) knows that moment all too well. His popular [Stitcher Geralf](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher+Geralf) cosplay delights players wherever he takes it.
 
-![](http://media.wizards.com/2016/images/daily/ML20160216_Marling.jpg)
+![](https://i.ormos.uk/5d/7c/5d7c02aa278156d877f6ab0e973946e75608e3ed8ce5c659a2737fdbff63861c.jpg)
 
 *A. E. Marling helped a young* Magic *fan make a grisly discovery about how some Zombies are made.*
 

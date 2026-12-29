@@ -97,25 +97,25 @@ render_recovery:
 ---
 [*The Lord of the Rings: Tales of Middle-earth™*](https://web.archive.org/web/20230608000000/https://magic.wizards.com/en/products/the-lord-of-the-rings-tales-of-middle-earth) hits stores worldwide on June 23, and for Commander fans, we have four new Commander decks, each with awesome legends, reprints, and 10 double-faced tokens.
 
-![Riders of Rohan (Blue-Red-White) Commander Deck](https://media.wizards.com/2023/images/daily/en_BjzAh1eXFvXF.png)
+![Riders of Rohan (Blue-Red-White) Commander Deck](https://i.ormos.uk/cb/6e/cb6e65218e8515475c9f0d0fb1537461fb717cc045cbf7467abb0f30bf9f185c.png)
 
 Riders of Rohan (Blue-Red-White)
 
-![Food and Fellowship (White-Black-Green) Commander Deck](https://media.wizards.com/2023/images/daily/en_OdahDw6XOh3U.png)
+![Food and Fellowship (White-Black-Green) Commander Deck](https://i.ormos.uk/bd/48/bd4858617be10eea6ca2218f5c29cddc52eef071ab9f90b2724d2bb9c621603b.png)
 
 Food and Fellowship (White-Black-Green)
 
-![Elven Council (Green-Blue) Commander Deck](https://media.wizards.com/2023/images/daily/en_scILR5uHfvG9.png)
+![Elven Council (Green-Blue) Commander Deck](https://i.ormos.uk/a4/05/a40507f3fab579acd335b55fc73c4cab504deadf864a5dbccb5b188f42f1fa67.png)
 
 Elven Council (Green-Blue)
 
-![The Hosts of Mordor (Blue-Black-Red) Commander Deck](https://media.wizards.com/2023/images/daily/en_M6KHjkWjfIMn.png)
+![The Hosts of Mordor (Blue-Black-Red) Commander Deck](https://i.ormos.uk/0b/68/0b68617ef1d555ddf21ea2d500e8ff0486105e293cc0ae555153a391d46da76e.png)
 
 The Hosts of Mordor (Blue-Black-Red)
 
 ## Preorder Now!
 
-[![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/qAVeR4fOV) [![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230608000000/https://locator.wizards.com/) 
+[![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/qAVeR4fOV) [![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230608000000/https://locator.wizards.com/)
 
 You can check out the cards from these Commander decks in [*The Lord of the Rings: Tales of Middle-earth* Commander Card Image Gallery](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-commander-card-image-gallery) and see the rest of the cards from the set in [*The Lord of the Rings: Tales of Middle-earth* Card Image Gallery](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-card-image-gallery) and [Variant Card Image Gallery](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-variant-card-image-gallery).
 

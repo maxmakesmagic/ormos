@@ -111,7 +111,7 @@ Mana curve refers to how expensive each of the spells in your deck are. If you t
 
 Most Standard *Magic* decks have many spells that cost two, three, and four mana, and fewer spells that cost one or less and five or more. The graph would look something like a bell curve, which is where the term "mana curve" comes from. Generally, aggressive decks want to have most of their spells costing one, two, and three mana, with only a handful costing four and five. Here's our deck's mana curve.
 
-![](http://media.wizards.com/2016/images/daily/HB20160202_curve.png)
+![](https://i.ormos.uk/2e/61/2e61ccffcbd80baf985c27d2a441ed2d9f2a06bd8be554af8bf0efc088cb92c7.png)
 
 Mana curve is the most important aspect of deck building. Playing spells "on curve" (playing a one-mana spell on turn one, a two-mana spell on turn two, and so on) will greatly increase the tempo—or speed—at which your deck operates. For example, let's say you play all of your spells on curve, but your opponent plays nothing on turn one, a two-mana spell on turn two, a two-mana spell on turn three, a two-mana spell on turn four, and so on. By the time it is turn six, you will have played much more powerful spells than your opponent and are likely further ahead in the game. You play your best *Magic* when you use all of your mana every turn.
 

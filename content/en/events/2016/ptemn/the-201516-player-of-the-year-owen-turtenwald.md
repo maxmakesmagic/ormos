@@ -60,7 +60,7 @@ Since Turtenwald first won Player of the Year in 2011, he has basically only gon
 
 Jensen relayed the story right after Round 16. "There's so much going on at this tournament—\[Owen\] was hoping to get into the Hall of Fame, he was hoping to do well in the Pro Tour. In fact, after he locked Top 8, he walked over and everyone was congratulating him on his Top 8 and what not. And someone was like 'Oh, and you won Player of the Year!' And he was like, 'Oh yeah, I totally forgot!'"
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_poy_owen-3.jpg)  
+![](https://i.ormos.uk/c4/b4/c4b4992f8137cbbc89d1b68d2b6847b43235c165f8730916dfd01ae3a68cfda6.jpg)\
 *An ecstatic Owen Turtenwald is congratulated by Huey Jensen after winning his Round 16 match.*
 
 "And that doesn't mean he didn't care," Jensen qualified. "He did care, *a lot*. He talked about it a lot. There's just so much stuff happening." And it's all great stuff.
@@ -71,7 +71,7 @@ Owen Turtenwald has built his entire *Magic* career off trying to be the best in
 
 "I think when people whom you respect are telling you that you're the best player, or they think you're the best player, and then all of a sudden someone else—whether it's Seth in this case, or another great player—just blows it up for a year, and people say, 'Well maybe you're not the best player...." Jensen said, "I think *that*, when you're super competitive...that can light a fire under you. Like, 'No, that's not true. I wanna prove that *I'm* the best player.'"
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_poy_owen-2.jpg)  
+![](https://i.ormos.uk/b9/37/b9371cbe6826c45507dc50b7e8749d155204b8ae9c04c83ebb1585999e169741.jpg)\
 *Turtenwald has battled through many complicated board states at Pro Tour* Eldritch Moon *and throughout his career.*
 
 And he did; Owen did.
@@ -88,5 +88,5 @@ Owen Turtenwald's drive to be the best at all things *Magic* has once again prov
 
 Congratulations, Owen.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_poy_owen-1.jpg)  
+![](https://i.ormos.uk/82/d0/82d0a3fd480515f84369073ec6b622012d97d67b4ec14c0e673128e9654b5ac2.jpg)\
 *2015–16 Player of the Year Owen Turtenwald*

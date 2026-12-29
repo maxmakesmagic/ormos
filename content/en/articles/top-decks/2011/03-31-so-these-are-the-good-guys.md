@@ -392,7 +392,7 @@ Though he was eventually taken out by StarCityGames.com Open Series hero Gerry T
 
 This is a remarkably inventive and surprisingly effective weapon of choice.
 
-![](http://media.wizards.com/images/magic/daily/td/td136_phyCrusader.jpg) 
+![](https://i.ormos.uk/54/26/5426d26272ab8c1f2d0153a19b91bfed304fca6531d04622f84edb39d13a608b.jpg)
 
   
 
@@ -408,7 +408,7 @@ Even if you get past the superb positioning of Phyrexian Crusader, infect's uniq
 
 In this deck, a single scratch from an Inkmoth Nexus can eventually fester into a lethal case of poisoning, given sufficient time. (Like I said before... *this* is the modern-day good guy?) But Contagion Clasp does a ton of other awesome stuff, too.
 
-![](http://media.wizards.com/images/magic/daily/td/td136_tumble.jpg) 
+![](https://i.ormos.uk/fc/09/fc09d1ff4481166954409222ce133936ec767fb9e7a96da5d50cfdd56e36e3de.jpg)
 
   
 
@@ -422,7 +422,7 @@ The power of Tumble Magnet in this format almost can't be exaggerated. Tumble Ma
 
 The StarCityGames.com Open Series may have given us some very interesting new decks to consider, but there was [a Grand Prix](/en/events/2011/gpbar11/scheinin-beats-them-black-and-blue) going on last week, too! Innovation was going on everywhere, and even though the Grand Prix decks might identify closely with Caw-Blade or Valakut, they represent some pretty amazing changes.
 
-![](http://media.wizards.com/images/magic/daily/td/td136_chartNEW.jpg) 
+![](https://i.ormos.uk/57/95/57950d7d92d6ed13728f05067717b1e4a4ddcd9f36371310392055d69a71722e.jpg)
 
   
 
@@ -508,7 +508,7 @@ Martin went with a classic-ish Blue-Black Control deck with a full set of Tecton
 
 Somewhat unusual for Blue-Black Control (especially with four Tectonic Edges) is a reduction of Spreading Seas from four to only two main deck, but that two-of is kind of counterbalanced by a pair of awesome Tumble Magnets. In a deck like Martin's—even without the proliferate mechanic—the Magnet can set up the opponent's creatures for Black Sun's Zenith card advantage.
 
-![](http://media.wizards.com/images/magic/daily/td/td136_blackSun.jpg) 
+![](https://i.ormos.uk/35/b9/35b9da1f8a7db89d820daef77216723e31640cdc186bfea22000e67964dee03e.jpg)
 
   
 
@@ -593,7 +593,7 @@ Wafo-Tapa's shell consisted of largely the same cards that Marin played, but ins
 
 Blue-Red-Green remains one of the most popular decks in the Standard metagame. Though it is one of the (seemingly) few decks that lacks second turn Stoneforge Mystic and Squadron Hawks, Blue-Red-Green still has the mighty Lotus Cobra, that explosive Dark Ritual with legs (well, figuratively).
 
-![](http://media.wizards.com/images/magic/daily/td/td136_cobra.jpg) 
+![](https://i.ormos.uk/ec/10/ec1075b8e71c679ae8b52e6ed4ec2b9d76efad75c7770c553618ad08ab657acd.jpg)
 
   
 
@@ -739,7 +739,7 @@ Bland can spread threats and answers all over the table: one big Avenger of Zend
 
 Valakut is back... but Valakut is different.
 
-![](http://media.wizards.com/images/magic/daily/td/td136_valalkut.jpg) 
+![](https://i.ormos.uk/54/f3/54f399a33ca4b5b78fcd678a999ef940027e013938162b906b6a3870a04a0311.jpg)
 
   
 
@@ -1041,7 +1041,7 @@ We're going to wind down this week's look at the newest in Standard innovation w
 
 Bertiou hybridized not two, but three, distinct strategies that we have talked about in this column over the course of the last several months:
 
-![](http://media.wizards.com/images/magic/daily/td/td136_3Cards2.jpg) 
+![](https://i.ormos.uk/96/2e/962e02495b4ee194d35e65ba43d6935d9acee3df680db5df90b42e23ee4e108b.jpg)
 
   
 

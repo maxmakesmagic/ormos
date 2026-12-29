@@ -90,11 +90,11 @@ render_recovery:
 
 Glistener Elf—quiet right now amidst the hubbub of Karn Liberated and the wow factor of Phyrexian mana—is going to be an important tournament staple.
 
-![](http://media.wizards.com/images/magic/daily/td/td140_elfCard.jpg)  
+![](https://i.ormos.uk/dd/7e/dd7e14c2889577940420bbb0ba2b80d63581f295527030bca9115c4ec1534220.jpg)
 
 Glistener Elf—an Elf that *doesn't even tap for mana*—is going to be a deadly little package wrapped in the most attractive package a threat possibly can be: that of a one-mana cost.
 
-![](http://media.wizards.com/images/magic/daily/td/td140_elf.jpg)  
+![](https://i.ormos.uk/68/c3/68c31df8a84ce9525f97cdf6e7c50ee7b83aeb901a587b7e385685c00016492e.jpg)
 
 What's so great about a one-mana spell?
 
@@ -172,7 +172,7 @@ A big part of what made this deck so good was how cheap its threats were. Rietzl
 
 Okay... One-mana threat spells are pretty good. What's so great about *this* one-mana threat?
 
-![](http://media.wizards.com/images/magic/daily/td/td140_houndOverElf.jpg)  
+![](https://i.ormos.uk/bd/de/bdde3a5965caf98f726efc64330244a04b985f313df43bdc5afd0fb52588dfe6.jpg)
 
 A few years ago I remember hanging out with Mike Turian at a Pro Tour, just after Mike was promoted to **Magic** Ramp;D full-time. Mike is of course a **Magic** Pro Tour Hall of Famer and considered to be one of the greatest beatdown players in the history of the game (in particular, Mike was a master of attacking into a superior creature with a crappy 1/2 or something... and never getting "called" on it).
 
@@ -186,7 +186,7 @@ It might *look* like a 1/1, but infect is basically twice as vicious as regular 
 
 I have been fooling around with "splashing" [Inkmoth Nexus](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) in Sword decks recently, especially with new good buddy [Contagion Clasp](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp). Often the right play is to run out a first-turn [Inkmoth Nexus](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) and swing with it on the second turn, even when you can make a more battlefield-developing move like an [Everflowing Chalice](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) or one of the format's wonderful offensive two-drops ([Stoneforge Mystic](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) or [Squadron Hawk](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) especially).
 
-![](http://media.wizards.com/images/magic/daily/td/td140_3Cards1.jpg)  
+![](https://i.ormos.uk/0c/87/0c879681ef7e1bc86c1dc95a1edea3ce04994b0dd56b2018b3a017a60e80ff4a.jpg)
 
 Why?
 
@@ -262,7 +262,7 @@ I can totally imagine a spot where some opponents have no defense against the on
 
 2\. That Awesome Play Becker Made in 2001
 
-![](http://media.wizards.com/images/magic/daily/td/td140_becker.jpg)
+![](https://i.ormos.uk/04/47/04471b4512a57b3daa08023861c3f89cfc08cc37474d56d193088f4ac5f53f1c.jpg)
 
 Longtime readers have probably bookmarked an old favorite by YT entitled [The Ten Greatest Battles of All Time](/en/articles/event-coverage/2002/04-22-the-ten-greatest-battles-of-all-time). Among the most memorable was a seemingly small Regionals move made by Jon Becker with his own strategic one drop.
 
@@ -298,11 +298,11 @@ And you know what's the only thing cooler than making a tricky play, like intent
 
 Doing the exact same thing... for free.
 
-![](http://media.wizards.com/images/magic/daily/td/td140_growthCard.jpg)  
+![](https://i.ormos.uk/39/ba/39bacbd2305a966c7cbddf64c77b13a21e3ee7cc58c58266d3b6f500faebe5ee.jpg)
 
 I mean, how insane is Mutagenic Growth in your opening hand? You can actually play for the advantage of a *first-turn* Glistener Elf... but with the potential defensive backup of the just-discussed off-curve Glistener Elf.
 
-![](http://media.wizards.com/images/magic/daily/td/td140_growth.jpg)  
+![](https://i.ormos.uk/54/6a/546a70d44087312b1cdb3cf9d7fc6136d1d7d5ba1f729ccda0235abad1f4f273.jpg)
 
 And let's be honest... Mutagenic Growth is quite a bit better than the already-being-played [Mirran Mettle](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Mettle).
 
@@ -314,13 +314,13 @@ You know what is *even cooler* than a one-mana / zero-mana Phyrexian [Giant Grow
 
 I haven't pored over the entirety of the *New Phyrexia*[Card Image Gallery](https://web.archive.org/web/20110428000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/newphyrexia/spoiler) 100% yet (which you should), but I am pretty sure this is going to end up my favorite card in the set:
 
-![](http://media.wizards.com/images/magic/daily/td/td140_probeCard.jpg)  
+![](https://i.ormos.uk/3c/2f/3c2f490f524e3af388cc702f9ba1192513f26945d620c04a360e333effe8726b.jpg)
 
 It might not be obvious to you why this card is so unbelievable.
 
 In Standard... it's [Ponder](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder). That is, the rotation of [Ponder](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) has made my favorite deck to play (Jacob Van Lunen's baby, [Pyromancer Ascension](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension)) somewhat less consistent. Sure, you still have [Preordain](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain), but what made the deck so unbeatable at its height was the combination of the two different one-mana blue card-drawing spells.
 
-![](http://media.wizards.com/images/magic/daily/td/td140_probe.jpg)  
+![](https://i.ormos.uk/86/ce/86ce604d825f093b19f07af89b615343aee0ea7842121bd7fc9e9800805d3179.jpg)
 
 It's not just that you can play the card regular-like (and I probably would consider playing any one-mana blue dig spell, sorcery or instant), but Gitaxian Probe can help you constrict time. For example with a two- or three-Gitaxian Probe hand, you can really jumpstart a [Pyromancer Ascension](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), while making everything smoother.
 
@@ -416,17 +416,17 @@ Cephalid Breakfast might be the fastest deck in the Legacy format that actually 
 
 And even better? You don't actually have to be blue to play this card (or green to play the [Giant Growth](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) equivalent). *New Phyrexia* gives us a whole new palette of options, and all of a sudden your mono-green decks will have free countermagic, your red decks will be paying 2 life to execute [Kor Firewalker](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Firewalker), and [Morphling](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) only knows what other kinds of (wonderful) color chaos.
 
-![](http://media.wizards.com/images/magic/daily/td/td140_2Cards1.jpg)  
+![](https://i.ormos.uk/1b/ee/1beefca2a2ef0c2d11e7c8cf261b53882acd8b6ef0ee0b6b21307a18325f849f.jpg)
 
 5\. *One* More
 
 Will Hex Parasite finally contain the rampaging boogeyman that is [Jace, the Mind Sculptor](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)?
 
-![](http://media.wizards.com/images/magic/daily/td/td140_hexCard.jpg)  
+![](https://i.ormos.uk/1d/21/1d216b7c87d043ac3501872e59eef0b0fe72c5b4238c5493caef79b05ac8159e.jpg)
 
 This card seems awfully good, can be used by any deck, and is quite discoverable by cross-format superstar [Trinket Mage](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage).
 
-![](http://media.wizards.com/images/magic/daily/td/td140_hex.jpg)  
+![](https://i.ormos.uk/56/9e/569e1bd6b109b156ee950c73b1e4239a4e56ae34f677775bccdc04e4e53abda8.jpg)
 
 Jace isn't the only tier one threat that has to worry. [Tumble Magnet](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet), the aforementioned [Pyromancer Ascension](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), and such mundane utility cards as [Everflowing Chalice](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) have all got to worry. Infect creatures? You guys also have to worry (sorry, original topic Glistener Elf)... Hex Parasite can gobble up your -1/-1 counters and turn them into positive power.
 

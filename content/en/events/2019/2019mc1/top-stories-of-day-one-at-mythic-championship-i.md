@@ -82,7 +82,7 @@ But Pisano was unfazed, and rode his Teferi to victory in the final round.
 > 
 > — Rob Pisano (@Rob\_Pisano) [February 23, 2019](https://twitter.com/Rob_Pisano/status/1099110873531105280?ref_src=twsrc%5Etfw)
 
-![](http://media.wizards.com/2019/events/2019MC1/MC_Cleveland19_Pisano.jpg)  
+![](https://i.ormos.uk/2d/6e/2d6e8a68021e37124993c298043dd508f352be60ce3a5e45683cadd95ca9faa3.jpg)\
 *Rob Pasano*
 
 Joining him at the top is Bonde, a Danish pro who won Grand Prix Lyon last year and has posted a pair of 17th-place finishes at previous top-level events. His final round came against Autumn Burchett, the defending two-time English National Champion. Their Mono-Blue Tempo deck was a tricky matchup for Bonde, but he navigated it perfectly to lock in his spot at the top of the standings.
@@ -93,7 +93,7 @@ And he's not done yet.
 > 
 > — Michael Bonde (@Lampalot) [February 23, 2019](https://twitter.com/Lampalot/status/1099118799259947010?ref_src=twsrc%5Etfw)
 
-![](http://media.wizards.com/2019/events/2019MC1/MC_Cleveland19_Bonde.jpg)  
+![](https://i.ormos.uk/80/b9/80b95b1ecda0607cd13099b92621d63fb57369285a0947efbc1f50afe007fb5b.jpg)\
 *Michael Bonde*
 
 # Raph Makes it 100

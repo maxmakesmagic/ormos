@@ -62,7 +62,7 @@ Boettcher won the roll and both players kept their opening hands. Turtenwald and
 
 In the first game, Turtenwald cast [Coral Barrier](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Barrier) on his second turn thanks to a turn one [Elvish Mystic](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) while Boettcher found himself stuck on two lands with only a [Generator Servant](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Generator+Servant) to advance his board state. [Amphin Pathmage](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amphin+Pathmage) came down and Turtenwald's board was getting out of hand quickly. When Seige Wurm joined the party on the fourth turn, things looked particularly grim for Boettcher. Boettcher managed to find a third land, but he still didn't have another play. Boettcher conceded when Turtenwald cast more threats and sent his massive team into the red zone on the following turn.
 
-![](http://media.wizards.com/2014/events/ptm15/r2_turtenwald.jpg)
+![](https://i.ormos.uk/c8/c7/c8c7e8bb05c1ea817c7b65355ddcf80569beee75f656b0c9fc5c21fc78259fad.jpg)
 
 *No. 5 Ranked Player Owen Turtenwald is more than capable of capitalizing on an early advantage.*
 

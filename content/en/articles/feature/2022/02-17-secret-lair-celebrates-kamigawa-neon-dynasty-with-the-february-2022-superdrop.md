@@ -85,7 +85,7 @@ Additionally, starting with this superdrop, Brazilian customers will be able to 
 
 * * *
 
-[![Rakuten Logo](https://media.wizards.com/2022/images/daily/Rt83k91nrQ7N_logo_290.png)](https://books.rakuten.co.jp/event/game/mtg/?scid=we_mtg_special_game_non_en-us_20220218)
+[![Rakuten Logo](https://i.ormos.uk/65/ac/65ac92b24335afc2c8e811744d201ccc3e3fc26c275b0e5cd4e49127ab037d07.png)](https://books.rakuten.co.jp/event/game/mtg/?scid=we_mtg_special_game_non_en-us_20220218)
 
 We're excited to share that this superdrop will also be available via a special one-off popup event on the Japanese marketplace Rakuten! [Customers can purchase these drops from the Rakuten website](https://books.rakuten.co.jp/event/game/mtg/?scid=we_mtg_special_game_non_en-us_20220218), and Rakuten will then ship the order. These shipping costs will be based on Rakuten shipping policy.
 
@@ -93,11 +93,11 @@ We're excited to share that this superdrop will also be available via a special 
 
 *Secret Lair* has a full itinerary for your visit to Kamigawa, so plan a stopover at [secretlair.wizards.com between 9 a.m. PT February 18 and 9 a.m. PT March 18 to book your preorder](https://web.archive.org/web/20220217000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=february-superdrop-2022)!
 
-![Feb 2022 Superdrop hero](https://media.wizards.com/2022/images/daily/35jqwhndu8zxj2.jpg)
+![Feb 2022 Superdrop hero](https://i.ormos.uk/e0/d2/e0d21b00abe4c0ba3d071871ef1c5b89e2ff0d44a7eca158d11850159a637800.jpg)
 
 # *Secret Lair x Street Fighter*
 
-![Secret Lair x Street Fighter](https://media.wizards.com/2022/images/daily/9jj5gv4mcrdbnf.png)
+![Secret Lair x Street Fighter](https://i.ormos.uk/59/93/5993ed93c0d44410e4aa9f3db9c3056276c5fce6acbbcec07b3306f47c8cd545.png)
 
 ![E. Honda, Sumo Champion](https://media.wizards.com/2022/images/daily/yu4zrqpw44mert.png)![Ryu, World Warrior](https://media.wizards.com/2022/images/daily/h6daf95g6c72ad.png)![Ken, Burning Brawler](https://media.wizards.com/2022/images/daily/pf39dtargmhyau.png)
 
@@ -126,7 +126,7 @@ We're excited to share that this superdrop will also be available via a special 
 
 Here comes a new challenger! The legendary World Warriors of Street Fighter are ready to battle in *Magic: The Gathering*. Up the competition with cards for each of the eight playable characters featured in the original release of Street Fighter II. With these fighters in your deck or collection, Shadaloo doesn't stand a chance.
 
-![Li'l Walkers](https://media.wizards.com/2022/images/daily/82vwtt9acxfb8n.png)
+![Li'l Walkers](https://i.ormos.uk/73/0d/730d559b5ad14d1f56a8ce5c9abbb7f73c1770efdb039644302845273a761a58.png)
 
 ![Tamiyo, the Moon Sage](https://media.wizards.com/2022/images/daily/z8ewe78f8dafej.png)![Ajani, Mentor of Heroes](https://media.wizards.com/2022/images/daily/t4j8yb2gd7wm2j.png)![Angrath, the Flame-Chained](https://media.wizards.com/2022/images/daily/y7cddvfvxxe545.png)
 
@@ -152,7 +152,7 @@ These chibi cuties are here to prove their loyalty. Look at 'em! Big heads, big 
 
 # *Introducing: Kaito Shizuki*
 
-![Introducing: Kaito Shizuki](https://media.wizards.com/2022/images/daily/8w94jnr8vyanwz.png)
+![Introducing: Kaito Shizuki](https://i.ormos.uk/33/9d/339dfe8d21136a8ed71255eb714d907b8d80d19d90d828527c13d68f0492ba09.png)
 
 ![Brain Freeze](https://media.wizards.com/2022/images/daily/ggwuucx76ftn7f.png)![Bribery](https://media.wizards.com/2022/images/daily/8acq379jf2r975.png)![Snap](https://media.wizards.com/2022/images/daily/9mfbpshgwffn9w.png)
 
@@ -178,7 +178,7 @@ Get to know *Magic*'s newest Planeswalker, the high-tech ninja Kaito Shizuki. Ar
 
 # *Special Guest: Yuko Shimizu*
 
-![Special Guest: Yuko Shimizu](https://media.wizards.com/2022/images/daily/wqdx79j67guwn3.png)
+![Special Guest: Yuko Shimizu](https://i.ormos.uk/66/75/66752e59a634b917e34910c3bcb56496894f7b9c87e975636a5b0861e98f0756.png)
 
 ![Hokori, Dust Drinker](https://media.wizards.com/2022/images/daily/ufm9gmg5y52vcm.png)![Kira, Great Glass-Spinner](https://media.wizards.com/2022/images/daily/395ms77y9phxj9.png)
 
@@ -203,7 +203,7 @@ Yuko Shimizu is an award-winning Japanese illustrator based out of New York City
 
 # *Showcase: Neon Dynasty*
 
-![Showcase: Neon Dynasty](https://media.wizards.com/2022/images/daily/zdgnjy6pc2pv8p.png)
+![Showcase: Neon Dynasty](https://i.ormos.uk/6e/68/6e68c70f0a28ca1fe3c4c6765a016ea94e2b4365fae6a565cc162e7ef844aefc.png)
 
 ![Ghostly Prison](https://media.wizards.com/2022/images/daily/tw28x9t5r38gma.png)![Freed from the Real](https://media.wizards.com/2022/images/daily/5pgfgtp2q4rken.png)
 
@@ -225,7 +225,7 @@ Celebrate the release of *Kamigawa: Neon Dynasty* with a bonus release of striki
 
 # *Shades Not Included*
 
-![Shades Not Included](https://media.wizards.com/2022/images/daily/5nsdx2h2wmwtqu.png)
+![Shades Not Included](https://i.ormos.uk/99/9e/999ec7ef3a5ed337dd2b8dd2799bb2e403de519eead38a9ae04ba8c965ce254d.png)
 
 ![Plains](https://media.wizards.com/2022/images/daily/rnwdq397kmc5gt.png)![Island](https://media.wizards.com/2022/images/daily/b4rd5dv8yfw3vr.png)![Swamp](https://media.wizards.com/2022/images/daily/66svshh457fs7h.png)
 
@@ -253,7 +253,7 @@ No matter how fast you drive, you'll never be able to outrun these undeniably ra
 
 # *Pictures of the Floating World*
 
-![Pictures of the Floating World](https://media.wizards.com/2022/images/daily/8q6b2aar45teec.png)
+![Pictures of the Floating World](https://i.ormos.uk/61/d7/61d7e4332b24950986a7fa440bac76bab0139268b847869a48096d9c368878b5.png)
 
 ![Windbrisk Heights](https://media.wizards.com/2022/images/daily/7fnt2eca7sq93f.png)![Shelldock Isle](https://media.wizards.com/2022/images/daily/vdsjuczew2d599.png)![Howltooth Hollow](https://media.wizards.com/2022/images/daily/t2xnq43rtqadv6.png)
 
@@ -279,7 +279,7 @@ Ukiyo-e, a popular style of Japanese art from the 1600s–1800s, roughly transla
 
 # *Kamigawa: The Manga: The Cards*
 
-![Kamigawa: The Manga: The Cards](https://media.wizards.com/2022/images/daily/8wgc26272vkjav.png)
+![Kamigawa: The Manga: The Cards](https://i.ormos.uk/2d/df/2ddf0cc3bd77d38665a2adc018c79391c1ae5e5c43a0ea822052c54fb17a18c0.png)
 
 ![Idyllic Tutor](https://media.wizards.com/2022/images/daily/vx32fd362e42b4.png)![Swords to Plowshares](https://media.wizards.com/2022/images/daily/tx2rmpk5axgewe.png)![Solve the Equation](https://media.wizards.com/2022/images/daily/zt43z52xqkwgtx.png)
 
@@ -307,7 +307,7 @@ Haven't read the manga? Check it out right [here](https://web.archive.org/web/20
 
 # *NON-STOP, NON-FOIL BUNDLE*
 
-![Non-Stop, Non-Foil Bundle](https://media.wizards.com/2022/images/daily/xnfzz3hf3hjm.png)
+![Non-Stop, Non-Foil Bundle](https://i.ormos.uk/df/51/df5100cc15bea0423a3e4cc7512e45ddbe1d06188084e00e387c6268f9fab5de.png)
 
 **Contents**:
 
@@ -328,7 +328,7 @@ Seven drops are promised to the purchaser of this bundle. Seven drops they shall
 
 # *FULL-OF-FOILS BUNDLE*
 
-![Full-of-Foils Bundle](https://media.wizards.com/2022/images/daily/qn84pj3v6337.png)
+![Full-of-Foils Bundle](https://i.ormos.uk/16/d1/16d1211141d7e4074ac791048aa54b7c2810661936beb12c02d598c213b57184.png)
 
 **Contents**:
 
@@ -350,7 +350,7 @@ Foil fanciers, rejoice! This bundle contains all eight foil drops from the Febru
 
 # *THE BUNDLE BUNDLE*
 
-![THE BUNDLE BUNDLE](https://media.wizards.com/2022/images/daily/tr98wztmnpap.png)
+![THE BUNDLE BUNDLE](https://i.ormos.uk/4b/6a/4b6a9a8b2b53df55946535f9e1023626ba5ace209780e745f48e6a1aa1dccf1e.png)
 
 **Contents**:
 
@@ -370,7 +370,7 @@ Looking to match your playmat or shirt for *Secret Lair x Street Fighter*? Want 
 
 ## Ultra Pro Playmats
 
-![Ultra Pro Playmat](https://media.wizards.com/2022/images/daily/2sQuY769m89eRX.jpg)
+![Ultra Pro Playmat](https://i.ormos.uk/10/0e/100edaf608b02c14bb4e1178199d9731f8129f8f3b536d595d9f9e7c92393d8f.jpg)
 
 Ultra Pro has ten limited-edition playmats featuring *Secret Lair x Street Fighter* and *Li'l Walkers* artwork! Lightning Kick your way to victory with four *Secret Lair x Street Fighter* playmats or melt your opponents' hearts with six adorable *Li'l Walkers* playmats—including a special ensemble version with all five Lil' Walkers using the new Holofoil️™ stitched-edge playmats.
 
@@ -378,13 +378,13 @@ These playmats will be [available from the Ultra Pro store beginning at 9 a.m. P
 
 ## Pinfinity AR Pins
 
-![Pin Set](https://media.wizards.com/2022/images/daily/kU34fD8b3XzS.jpg)
+![Pin Set](https://i.ormos.uk/56/66/5666fe9d2a2f7adfd17d69d2a5ad25d6cbc15babde9ac56a93fb1f7d3d849a54.jpg)
 
 Peek into another plane with beautiful and collectible *Li'l Walkers* and *Secret Lair x Street Fighter* pins enhanced with augmented reality! [Get them before they're gone when these launch at 9 a.m. February 18](https://www.pins.ar/secretlair).
 
 ## Heroes & Villains Shirts
 
-![Heroes and Villains Shirts](https://media.wizards.com/2022/images/daily/7hC4Rd9nA2f.jpg)
+![Heroes and Villains Shirts](https://i.ormos.uk/42/98/42981ef9797ea865230a21d60bce8540ad92e7d8e28328bb87b2164f8296777d.jpg)
 
 Heroes & Villains joins in the fun of *Secret Lair x Street Fighter* with a shirt collection featuring fan-favorite characters! [Find your Street Fighter style when these sweet shirts launch at 9 a.m. PT on February 18](https://heroesvillains.com/collections/magic-the-gathering-x-streetfighter).
 

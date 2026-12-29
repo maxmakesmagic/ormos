@@ -87,7 +87,7 @@ This particular set of Monuments are named after the five new (very old?) Elder 
 
 As you can see, there is even more text in the rules box, and it's quite important:
 
-![](http://media.wizards.com/2015/images/daily/cardtext_5umkOkxHXA.jpg)
+![](https://i.ormos.uk/ea/3d/ea3d2e9727d36d2459c7ca40a3f033e48bb39953a67319b34a72931cf257a8c2.jpg)
 
 If you make it all the way to six lands plus a Monument, you can temporarily turn the Monument into a rusty, creaky, version of its former Dragon self. They are all the same in this way: they become 4/4 flying artifact Dragons until end of turn. This looks pretty expensive on paper (because it is) but the result can be profound.
 
@@ -107,7 +107,7 @@ You are using a concept we have talked about before called "threat of activation
 
 Fourth (and this won't come up often), you *can* use the mana from the Monument to activate itself. This is the kind of thing that pops up in weird scenarios where your opponent has a spell that makes you sacrifice a creature, but you don't want to sacrifice any of your actual creatures. If you have five mana and the Monument, you can tap all of them, activate the Monument (yes, it's tapped) and then sacrifice it. Again, not a common thing, but something you'll be glad you are aware of when it does come up.
 
-![](http://media.wizards.com/2015/images/daily/cardart_nHlsKZ1nkm.jpg)
+![](https://i.ormos.uk/ee/41/ee41949e10617ed03da870561f04b71c5caade5ec3e3e037fe7188359604789b.jpg)
 
 Silumgar Monument | Art by [Daniel Ljunggren](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Daniel+Ljunggren%22%5D)
 
@@ -135,7 +135,7 @@ One trick you can use to ease the pain associated with losing tempo is to play a
 
 The time you'll really feel the pain is when you are on the draw. If your opponent has a two-drop, three-drop, four-drop curve and your only play is a turn-three Monument, you could be in serious trouble.
 
-![](http://media.wizards.com/2015/images/daily/cardart_257ZCbRVdE.jpg)
+![](https://i.ormos.uk/27/cd/27cdd1d7ff21f39de529de8cab5998d0ac00a72f0bdecf4acb42f1e9f5b1c521.jpg)
 
 Ojutai Monument | Art by [Daniel Ljunggren](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Daniel+Ljunggren%22%5D)
 

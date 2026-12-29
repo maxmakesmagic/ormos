@@ -73,15 +73,15 @@ render_recovery:
   - standardshowdown@wizards.com
   occurrences: 1
 ---
-![](http://media.wizards.com/2016/images/daily/FEAT20161201_01.jpg)
+![](https://i.ormos.uk/8d/53/8d53385749173d9ae04a3f463c0e2bfcd4afc25a63f32f9716063717cd2f8c3b.jpg)
 
-![](http://media.wizards.com/2016/images/daily/FEAT20161201_02.jpg)
+![](https://i.ormos.uk/83/a6/83a630649c0a2e527da44ccb494c863b142f9af90603600f9c40ce0ce2fee2bc.jpg)
 
-![](http://media.wizards.com/2016/images/daily/FEAT20161201_03.jpg)
+![](https://i.ormos.uk/7a/dc/7adc72c627114ff0f8d3e1b9f08fe548378da18b17ac2cf647d7ff205b5cfab4.jpg)
 
-![](http://media.wizards.com/2016/images/daily/FEAT20161201_04.jpg)
+![](https://i.ormos.uk/45/2c/452c5554a1757598f4f242e6adc9ffe625893db420011d5b9b6afc5548967454.jpg)
 
-![](http://media.wizards.com/2016/images/daily/FEAT20161201_05.jpg)
+![](https://i.ormos.uk/92/12/92127d4cd1e4a05984fddcf6e9e7320a07ba0e2674667e019939aecfa5c01db6.jpg)
 
 * * *
 

@@ -69,7 +69,7 @@ Put on your Mardu hats ladies and gentlemen, because it's time to brawl!
 
 Welcome to Mardu Week here on ReConstructed! Last week, [I took a look at Soldier tribal](/en/articles/reconstructed/2014/11-11-the-winter-soldiers)—and this week it's time to bookend that piece with a look at the other side of battle: Warriors!
 
-![](http://media.wizards.com/2014/images/daily/cardart_mardublazebringer.jpg)
+![](https://i.ormos.uk/fa/95/fa955d89c3adb1a13f9d7d9f396b37541cbf4610ead479490f6f0edf2e6e26c9.jpg)
 
 Mardu Blazebringer | Art by [Peter Mohrbacher](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Peter%20Mohrbacher%22])
 

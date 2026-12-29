@@ -102,7 +102,7 @@ I kept asking this question until the development team finally gave me an answer
 
 My idea was pretty bold. What if we made every rare creature legendary? I also advocated making some uncommon legendary creatures. If we were going to do it, we had to strongly embrace our theme. This idea proved to be a disaster.
 
-![Zo-Zu the Punisher](http://media.wizards.com/2016/images/daily/cardart_CHK_Zo-Zu-the-Punisher.jpg)
+![Zo-Zu the Punisher](https://i.ormos.uk/4c/a2/4ca2fa46572c450cd1236c891f301716b9c32d51ab5d6c28d5577a6f9f54c47a.jpg)
 
 [Zo-Zu the Punisher](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80274) | Art by [Matt Cavotta](https://web.archive.org/web/20160509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Cavotta%22%5d)
 
@@ -138,7 +138,7 @@ The tribal theme in *Onslaught* was bigger than any tribal theme before it, but 
 
 I didn't realize my mistake until the Employee Prerelease for *Morningtide*. I was sitting across from an employee who was far less experienced, and the intricate web of tribal interactions was mind-melting to them. The Goblin Warrior could be affected by Goblin tribal and Warrior tribal, but the Goblin Wizard was affected by Goblin tribal and Wizard tribal. And then there was the Human Wizard. Goblin tribal would affect the first two but not the third, while Wizard tribal would affect the last two but not the first. Now add in ten more creatures and the board was impossible to digest for most of the players. For the first time, we saw people leaving the Prerelease after only one match.
 
-![Noggin Whack](http://media.wizards.com/2016/images/daily/cardart_MOR_Noggin-Whack.jpg)
+![Noggin Whack](https://i.ormos.uk/8e/31/8e316fcc00c9e242c4b808f9f5a0b864062e64a376684c7077ad291df5a67062.jpg)
 
 [Noggin Whack](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noggin+Whack) | Art by [Allan Pollack](https://web.archive.org/web/20160509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Alan+Pollack%22%5D)
 
@@ -166,7 +166,7 @@ Original *Zendikar* was very popular, as was *Worldwake*, the small set that fol
 
 We chose to return to Zendikar because the original set was so popular, but instead of embracing what made it popular, I embraced the very aspect that we knew was the least popular part about it. Even worse, to make room for the battle between the Eldrazi and Zendikari, I had to exclude all the adventure world tropes—the very stuff that I now believe was what made the first set so lovable.
 
-![Adverse Conditions](http://media.wizards.com/2016/images/daily/cardart_BFZ_Adverse-Conditions.jpg)
+![Adverse Conditions](https://i.ormos.uk/33/7f/337f3d63ebadc621d222da89c8ccac267519abd1645ae52ceeb97bd72aa3263f.jpg)
 
 [Adverse Conditions](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adverse+Conditions) | Art by [Jason Rainville](https://web.archive.org/web/20160509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Rainville%22%5D)
 

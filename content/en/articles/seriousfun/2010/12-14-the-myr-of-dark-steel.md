@@ -112,7 +112,7 @@ Last week, Mark Rosewater [continued his adventure](/en/articles/makingmagic/201
 
 But what if we flipped the dynamic? Instead of using [Liquimetal Coating](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquimetal+Coating) to create weakness what if we used it to forge a new strength? Enter [Darksteel Forge](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Forge).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf121_forge.jpg)  
+![](https://i.ormos.uk/d6/7b/d67bfbc4d434f90778325593beff7178eb15b7ce6f2444a6b1e2d5593bd76ef1.jpg)
 
 The Forge is something I've seen tossed into nearly every artifact-heavy deck (like my [Karn, Silver Golem](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem)[Commander deck](/en/articles/seriousfun/2010/10-19-full-metal-deck-list)) and generally feels pretty uninteresting.
 
@@ -299,13 +299,13 @@ I Walk the Line
 
 Those two decks are just the sorts of things that are possible when working with the toughest material in the multiverse. And fortunately there are a few more ways to stretch the unbreakable a little further.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf121_card01a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf121_card01b.jpg)
+![](https://i.ormos.uk/93/31/9331c07768928b9e85439399d9442cc514c09c6d25c7ccb63eae6d0147c1158b.jpg)![](https://i.ormos.uk/08/1b/081b4a7aedfac77ae4e654a7a68dd2fc34d1b9a86a66fd9e015f0bc03e66bbd1.jpg)
 
 It's also not the most original of ideas—to say it's been hashed before is to insult chopped potatoes and corned beef—but one that's always hilariously random to bring out from time to time. Take one part [March of the Machines](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) and mix thoroughly with lots of non-creature artifacts, especially those forged from darksteel, and stir well. *Voila!* You have an instant and mostly indestructible army.
 
 [Darksteel Forge](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Forge) and [Master of Etherium](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) are often co-conspirators in these decks. [Trigon of Thought](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trigon+of+Thought) is a new card to try since it will draw a few cards for you then become a 5/5 combatant. Nice.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf121_card02a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf121_card03b.jpg)
+![](https://i.ormos.uk/f4/2d/f42de058be323c8a02ef1c7827304b6324c92a818fe67fb1b8e86cba863ec3de.jpg)![](https://i.ormos.uk/d5/c0/d5c0b3add73093cda9eff59021f48ae34c60d587c27c928bda660fe6a9c82700.jpg)
 
 [Darksteel Ingot](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot) isn't a piece of combo machinery. It isn't particularly exciting or interesting. All it does is make mana in any color you need and avoid just about any average way it would fall down.
 
@@ -313,7 +313,7 @@ And that's precisely why I mention it here.
 
 The Ingot is a sure-fire way to get what you want because it gives you access to any color on demand *and* doesn't need to be tended after or worried about. While it's a simple, mundane purpose served by an artifact, being able to do whatever-it-is-you-want without having mana issues to complicate things is always a reassuring bonus.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf121_card03a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf121_card03b.jpg)
+![](https://i.ormos.uk/4f/fc/4ffc7cd67c80acdd9fa9d9d259e2e2e3032d0dc352dd5220743b0bd5968b3dd5.jpg)![](https://i.ormos.uk/d5/c0/d5c0b3add73093cda9eff59021f48ae34c60d587c27c928bda660fe6a9c82700.jpg)
 
 If [March of the Machines](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) is how it was done in the past, [Darksteel Juggernaut](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Juggernaut) is how it's being done today. While [Master of Etherium](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) makes all your artifact creatures a little stronger and at the same time becoming ginormous itself, [Darksteel Juggernaut](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Juggernaut) is even more direct.
 
@@ -321,7 +321,7 @@ If [March of the Machines](https://web.archive.org/web/20101214000000/https://ga
 
 That should make it easy to shout "Clobbering Time!"
 
-![](http://media.wizards.com/images/magic/daily/sf/sf121_card04a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf121_card04b.jpg)
+![](https://i.ormos.uk/1a/ca/1acaaaabf2b177989142a3fbd0fb54b19ca09ecd11f0d4a310452c16065cdb0f.jpg)![](https://i.ormos.uk/7b/cf/7bcf69ab0b1f81ce5b280b295242bf1f772a32beffa1bc4357b53aeb1be192a9.jpg)
 
 When ***Magic** 2010* came out I was surprised, yet pleased, to see [Planar Cleansing](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Cleansing) staring back at me from packs. It had "replaced" [Wrath of God](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) in the Core Set but in reality it was so much more than that venerable classic.
 

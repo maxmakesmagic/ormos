@@ -79,7 +79,7 @@ Welcome to Gideon Week! I've always liked the idea of a Planeswalker who gets in
 
 I've tried to make him work in various decks, but when it comes to bringing Gideon into combat, it just hasn't ever worked out like I hoped. In my games, Gideon tends to get into play and then get run over, or he just doesn't do enough. Too often it feels like I should have just played another creature. Will [Kytheon, Hero of Akros](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%2C+Hero+of+Akros) be the difference maker? If Gideon starts out as a creature naturally, will that make him better?
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Kytheon-Hero-of-Akros.jpg)
+![](https://i.ormos.uk/ad/61/ad618c2150f2202303e3deb73517b8137fb049b4848c851dde016b1c64752447.jpg)
 
 [Kytheon, Hero of Akros](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%2C+Hero+of+Akros) | Art by [Willian Murai](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Willian+Murai%22%5D)
 
@@ -95,7 +95,7 @@ Considering the abilities on the card, it seems like it is best suited for contr
 
 When deciding where Kytheon should go in multiplayer decks, I was left pondering the bigger question of the viability of White Weenie decks in multiplayer games. White Weenie decks, like Red Burn decks, tend to use up resources as quickly as possible to try and overwhelm the opponent. You want to run effectively costed creatures that pile up the damage before an opponent can mount any kind of defense. By itself, this doesn't even work in one-on-one games, since the opponent tends to stabilize before you can come in for the win. The solution tends to be mass removal spells. The idea is to wipe the battlefield of creatures, then quickly play out new creatures and overwhelm your opponent for the last point of damage. Most decks also take advantage of ways to surprise your opponents in combat and pump up your creatures—or just the creature that gets through—to do enough damage to win games.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Grasp-of-the-Hieromancer.jpg)
+![](https://i.ormos.uk/77/7f/777fb4eb46737d85dd6cd8cfd573bb339cb9be0e3983c9786ce3ef6958b9b4dc.jpg)
 
 [Grasp of the Hieromancer](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+the+Hieromancer) | Art by [Igor Kieryluk](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Igor+Kieryluk%22%5D)
 
@@ -117,7 +117,7 @@ My personal favorite method lies with token creatures. In particular, I'm lookin
 
 Personally, I love the *Mirage* rare [Sacred Mesa](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Mesa). It isn't going to win any power competitions among token-producing cards, but the ability to dump any extra mana you have each turn into it is great. It was one of the first cards I found that made it possible to overwhelm my opponents with creatures, and I happened to get three of them just by opening packs. While I wouldn't recommend this card for a dedicated White Weenie deck (it really does require at least five mana just to get started), it is wonderful in plenty of black-white decks that are looking for cards that give you a benefit when you sacrifice creatures (I'm looking at you, [Twilight Drover](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twilight+Drover)).
 
-![](http://media.wizards.com/2015/images/daily/SF20150714_SD+TD.png)
+![](https://i.ormos.uk/b7/12/b712885a2cf1ce534c5aacdb6550f0bf409bc0f0761c44ddabd723286a204ce6.png)
 
 * * *
 

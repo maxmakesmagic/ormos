@@ -96,19 +96,19 @@ Here are a few caveats before we get to the revamped color pie:
 
 That said, let's explore the color pie.
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_Wheel.png)
+![](https://i.ormos.uk/cb/5c/cb5cc89f2867c405070825580f75bb608ee64ee7c38c17588869a44b61958586.png)
 
 To begin, we need to start by laying down some terminology:
 
-![](http://media.wizards.com/2017/images/daily/WUBRG_A.png)
+![](https://i.ormos.uk/3b/60/3b60a5da9f396cf058f1c69de4cb1bbe19fd401014205787411808ee5b6dcd86.png)
 
 *   **Primary** – This is the color (or colors) the ability is seen in most. That means it shows up in the highest volume and usually at the lowest rarity that the type of effects get used at. The primary color will almost always get this effect in a set if it's an ability we do every set. It also tends to be the color that most often pushes the power level, if it's an effect we push the power level on. There's a wide range on what primary means, because different types of effects exist at different levels. A card secondary in flying can show up way more than a card primary in taking extra turns, for instance, because we have so many more flying cards than extra-turn cards.
 
-![](http://media.wizards.com/2017/images/daily/WUBRG_B.png)
+![](https://i.ormos.uk/15/5d/155d55aedc17994f955cc49714c90e27c6d0ba9bfacaad45ae127a05f756ca2c.png)
 
 *   **Secondary** – This is the color (or colors) that an ability shows up in on a somewhat regular basis, but not as often as the primary and not always in as low of rarity as the primary. If the effect is something we do a lot of, the secondary color will usually get the ability in most sets. Sometimes a secondary color will have restrictions. For instance, red is secondary in flying, but only on Dragons and Phoenixes.
 
-![](http://media.wizards.com/2017/images/daily/WUBRG_C.png)
+![](https://i.ormos.uk/ad/9a/ad9ac155c05848013e62b65fc16be086c7df6aa4969a61632d653b9c3f09137c.png)
 
 *   **Tertiary** – This is the color (or colors) that gets the ability occasionally. It's not every set. For some abilities, we could go years without seeing a tertiary color using it. Tertiary colors can often come with rules, meaning it's a very narrow subset that makes use of the mechanic. For example, black is tertiary in first strike and gets it primarily on Knights, most often when paired against a mirrored white Knight.
 
@@ -127,7 +127,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## White—Primary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Wa.png)
+![](https://i.ormos.uk/44/33/4433b1726da410b8d9ec28ecf893f651c6d252ad0fe2113e6d67951d2ff4ab5d.png)
 
 *   +1/+1 counter (creation and caring)
 *   Animating Enchantments (Target/all non-aura enchantment(s) you control becomes an enchantment creature.)
@@ -192,7 +192,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## White—Secondary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Wb.png)
+![](https://i.ormos.uk/50/a8/50a8c3f552676911eed86d2d3c13cffd68b65bc1d1615441660d589735532ca9.png)
 
 *   Artifact destruction
 *   Flash
@@ -220,7 +220,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## White—Tertiary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Wc.png)
+![](https://i.ormos.uk/a4/24/a42461cc8042f05717e066e384fa834a1214fc9931d0423b3491e0d4180f2b90.png)
 
 *   Animating lands (Target land becomes an N/N creature until end of turn.)
 *   Basic land counting (Doing an effect equal to the number of basic lands of a certain type you control.)
@@ -247,7 +247,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Blue—Primary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Ua.png)
+![](https://i.ormos.uk/89/cc/89ccb8fe4ddcd87ae631ea7e85060e5ac47b8911e0811b4725555e95a9b9d4aa.png)
 
 *   Animating Artifacts (Target/all non-creature artifact(s) you control becomes an artifact creature.)
 *   Can't be blocked
@@ -309,7 +309,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Blue—Secondary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Ub.png)
+![](https://i.ormos.uk/30/f4/30f4d23d9e1576e9e5856b1862a28d0b8440aeab55174fca24f5eb6e8c26efd9.png)
 
 *   Animating Enchantments (Target/all non-aura enchantment(s) you control becomes an enchantment creature.)
 *   Can't be countered
@@ -334,7 +334,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Blue—Tertiary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Uc.png)
+![](https://i.ormos.uk/ff/79/ff791baf3ad2a64affb0e230a8f103d90cafbe7cf2cbaedf99add90b032dfc0a.png)
 
 *   +1/+1 counter (creation and caring)
 *   Animating lands (Target land becomes an N/N creature until end of turn.)
@@ -358,7 +358,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Black—Primary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Ba.png)
+![](https://i.ormos.uk/ed/d0/edd0166fea0ab96c12440dd4fd46daa47c6d3a8d2b36465a5dcfcf391ad8b21d.png)
 
 *   Can't block
 *   Can't win the game and opponents can't lose
@@ -408,7 +408,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Black—Secondary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Bb.png)
+![](https://i.ormos.uk/bc/90/bc9079b7497008f84541c3960a248a77cb16752debe14069da210860c1853dfe.png)
 
 *   +1/+1 counter (creation and caring)
 *   Basic land counting (Doing an effect equal to the number of basic lands of a certain type you control.)
@@ -449,7 +449,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Black—Tertiary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Bc.png)
+![](https://i.ormos.uk/89/b9/89b93bdeaae78690e09e0b23945feafa461843957a7f0d3b1a4c6c63dae070d7.png)
 
 *   Animating lands (Target land becomes an N/N creature until end of turn.)
 *   Color changing (Target/this creature becomes the color(s) of your choice until end of turn.)
@@ -469,7 +469,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Red—Primary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Ra.png)
+![](https://i.ormos.uk/96/9e/969e19ba7db9f3aa11d257eb7ae80ed48aeb4efa42bf3c7bfc4c419601400e08.png)
 
 *   Artifact distruction
 *   Basic land counting (Doing an effect equal to the number of basic lands of a certain type you control.)
@@ -520,7 +520,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Red—Secondary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Rb.png)
+![](https://i.ormos.uk/12/5b/125bfe90738551e9a4fc3a83b9e2d63869330c3ab2432282d85037ae6b17dc6c.png)
 
 *   Animating lands (Target land becomes an N/N creature until end of turn.)
 *   "Bite" (Target creature deals damage to equal to its power to another target creature.)
@@ -558,7 +558,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Red—Tertiary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Rc.png)
+![](https://i.ormos.uk/b7/e8/b7e8c9922767102ab6dd9321dfa2fc21290724b1d1e7047dcf1f03f732b21563.png)
 
 *   +1/+1 counter (creation and caring)
 *   -N/-N (on spells)
@@ -577,7 +577,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Green—Primary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Ga.png)
+![](https://i.ormos.uk/c5/b3/c5b341a9d68d984ee21244528b3a70ddeb06f6fdcb708c057bdb0ad739062529.png)
 
 *   +1/+1 counter (creation and caring)
 *   Animating lands (Target land becomes an N/N creature until end of turn.)
@@ -627,7 +627,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Green—Secondary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Gb.png)
+![](https://i.ormos.uk/97/91/979133fef82c19a754279fd41c8a4cfa19d3c7f030430a4328108e6c38b666c5.png)
 
 *   Animating Artifacts (Target/all non-creature artifact(s) you control becomes an artifact creature.)
 *   Basic land counting (Doing an effect equal to the number of basic lands of a certain type you control.)
@@ -660,7 +660,7 @@ To make this easier to navigate, I've split each list into its own dropdown sect
 
 ## Green—Tertiary
 
-![](http://media.wizards.com/2017/images/daily/MM20170605_Gc.png)
+![](https://i.ormos.uk/05/8f/058ff6b82774ea9377053f1ad31fbf4f28e7ec5769749e855d5b3498e24964ad.png)
 
 *   +N/+0 (on Auras)
 *   -N/-N (on spells)

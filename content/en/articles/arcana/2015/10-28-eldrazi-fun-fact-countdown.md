@@ -125,7 +125,7 @@ Okay, so [Endless One](https://web.archive.org/web/20151028000000/http://gathere
 
 0\. Scions and Spawn
 
-![](http://media.wizards.com/2015/images/daily/ARC20151028_Eldrazi-Babies.png)
+![](https://i.ormos.uk/2d/77/2d77ade4401575e6a0b8fcf55e875d53c1e548f847690e1e6b831d86ea2f75a1.png)
 
 The Eldrazi Scions and Spawn tokens are not only annoying (and in the case of the Scions, potentially deadly), they also showcase each of the titans' brood lineages. Can you identify which Spawn and Scions came from which titan?
 

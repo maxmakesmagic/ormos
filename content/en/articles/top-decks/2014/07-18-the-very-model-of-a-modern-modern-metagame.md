@@ -73,7 +73,7 @@ The Big Four
 
 First off, let's look at the four decks I think are best at this moment. These are the decks that make up the first tier, and all are decks I'd expect to see be pretty well represented at any Modern tournament.
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td20140718_decks.jpg)
+![](https://i.ormos.uk/36/6e/366e11eee737725ff131fb17261eed043f0dc98baa1c69726d4966980182286d.jpg)
 
 *The best Modern decks tend to feature one of these all-stars.* 
 
@@ -333,7 +333,7 @@ Affinity remains the best beatdown deck of the format, although it plays more li
 
 Affinity is one of the most powerful decks in the format, but also the most vulnerable. Against unprepared opponents, it probably has the highest natural win % you will find, but it folds harder to sideboard cards than anything else because of how linear it is. If you walk into a room and the average player has four dedicated anti-Affinity cards in his or her sideboard, things are not going to go well. Cards Affinity does not want to see:
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td20140718_affinityhate.jpg)
+![](https://i.ormos.uk/48/ed/48ed9601c0680c1d1a0bdecb0122d0bd5c7e8ff7f0ef564b1918ff4929ec6131.jpg)
 
 *[Ancient Grudge](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge), [Stony Silence](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence), [Shatterstorm](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm), [Creeping Corrosion](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Corrosion)* 
 

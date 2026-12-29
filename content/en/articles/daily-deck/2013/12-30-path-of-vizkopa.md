@@ -182,7 +182,7 @@ The sideboard is mostly aimed toward beating control decks, since I’m hoping t
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
 ![Sam Black](https://i.ormos.uk/28/87/2887c0b92783c3612819fc1a3f7bd8d8d1b91d982c845f1f9298d8080fa3b81f.jpg)**Sam Black**  
 [@SamuelHBlack](https://twitter.com/SamuelHBlack)  

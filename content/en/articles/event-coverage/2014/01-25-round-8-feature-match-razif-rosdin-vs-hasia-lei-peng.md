@@ -48,7 +48,7 @@ The announcement of these two players' impending battle drew a wave of enthusias
 
 Rosdin blasted out of the gates with a [Favored Hoplite](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) and an [Ordeal of Nylea](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea), while Peng summoned a [Vaporkin](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin). Unable to block the ultra-aggressive 1-drop, the [Vaporkin](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) swung back through the air to keep Peng racing. The Ordeal popped early thanks to the Hoplite's heroic ability, letting Rosdin accelerate his land drops at a brutal pace.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r8_peng.jpg)
+![](https://i.ormos.uk/b5/1a/b51ae65dce310ea5b6c2bdec4790ee51ac1c40cdc60766c55ae7e78d1a430912.jpg)
 
 *Peng studies his options* 
 
@@ -58,7 +58,7 @@ He took full advantage of his extra lands by summoning a [Centaur Battlemaster](
 
 Rosdin started with a [Voyaging Satyr](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), while Peng had a [Vaporkin](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) and a [Burnished Hart](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burnished+Hart). Rosdin summoned a second [Voyaging Satyr](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), leaving this coverage guy downcast there weren't any pun-worthy situations on the board. Because double Satyr action is disappointing to have to pass up.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r8_rosdin.jpg)
+![](https://i.ormos.uk/05/e4/05e4ca44c62fafb0701381a416f0cb8631b49c4b3ca578149e083ac2a80851fc.jpg)
 
 *Rosdin: 100% Battlemaster. 0% Satyr pun.* 
 

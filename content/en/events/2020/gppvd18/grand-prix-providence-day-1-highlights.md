@@ -67,7 +67,7 @@ If you haven't been to the Friday of the Grand Prix recently you may be in for a
 
 Like Charlie Rinehart-Jones, who picked up an early bus to be at Providence in time to play it out.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-charlie-rinehart-jones-day1.jpg)
+![](https://i.ormos.uk/57/fe/57fe970f235cdf1ce9495d709403affe0ff6734aabe8f4d2e249a29e95b8840e.jpg)
 
 “I used to play a lot." Rinehart-Jones said. A self-described “grinder” in years past, he made pushes to break through but narrowly missed. “I lost three win-and-ins in a row at GP Mexico City. I also don't have a ton of time to play anymore, and when I went to GP Minneapolis this year I didn't have byes. So I've been coming to events early to play in Trials on Fridays."
 
@@ -156,7 +156,7 @@ And his playmats from each one will tell the story.
 > 
 > — Paul Jordan (@magicPJ) [March 10, 2017](https://twitter.com/magicPJ/status/840004679710973953?ref_src=twsrc%5Etfw)
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-paul-jordan-rd1.jpg)
+![](https://i.ormos.uk/92/13/9213fe19569bde80a7dd51bdd9dc6907f249035c4649e802c9d342f63a0bcc49.jpg)
 
 “The first one was a gift from my wife. I dropped hints when there was a Grand Prix coming up," Jordan explained. “Every round people comment on it and think it's awesome—because it is. It helps me focus since I don't play a lot. I get nervous, even in the first round. It's a also conversation starter."
 
@@ -176,7 +176,7 @@ It's a three-way heat for the 2018 Player of the Year title. As it stands going 
 
 Everyone is looking to the last few events before the finish line of the 2018 World Championship. It's not the first run for Manfield either.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-seth-manfield-day1.jpg)
+![](https://i.ormos.uk/42/05/4205661815f800cfdb4200b8bf76a9129e1af5022df01653955df3f365ad6431.jpg)
 
 “Last time, it was 2015 and started out by winning the World Championship." he said. “I started in the lead for Player of the Year with that. Then I won some Grand Prix back-to-back and Top 4'd a Pro Tour. Going into the last Pro Tour there was only one person who could catch me: Owen Turtenwald. I'd have to do poorly *and* he'd have to Top 8."
 
@@ -188,7 +188,7 @@ Of course, that Pro Tour was Turtenwald's fourth Pro Tour Top 8—and best finis
 
 Pushing for every success is both how a player can achieve the title of Player of the Year and how Reid Duke carved out his incredible *Magic* career. He, too, is familiar with the chase to be among the game's greatest.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-reid-duke-day1.jpg)
+![](https://i.ormos.uk/35/d2/35d2b032072d059caddd5892f8b68e86ef9ed6fb8c7b321d208841b6dafea21f.jpg)
 
 “This is the second time I was in the lead after the third Pro Tour. Last year I was in second after the third Pro Tour as well." Duke explained. “Player of the Year is a really important title—one of the most prestigious titles in the game. I've never won Pro Tour or World Championship so having that as a capstone in my career would be meaningful: I was the best at this one thing at one time."
 
@@ -202,34 +202,34 @@ With a solid finish on the road soon, Duke may have his chance to share that Pla
 
 With Standard in a stable spot, players came prepared knowing what to expect. To go undefeated meant having what looked like the best plan—or a plan for that plan.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day1-undefeated-matches.jpg)
+![](https://i.ormos.uk/6f/57/6f5788c69fdd3b913e1baddda8f9850ba341ce45f87bab317c001e2fdecbcc31.jpg)
 
 There were a total of 13 players vying to be 8-0 after Day 1, and while the paired-down player didn't win we did end with six victories across the other matches.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day1-daniel-duffee.jpg)
+![](https://i.ormos.uk/e6/3d/e63df43270988d03695d273d4574770fcd75ce93b354835c9ad47f2dafc05c99.jpg)
 
 Daniel Duffee brought Mono-Red Wizards to bear, but for a reason that makes total sense to players around the world: “It's what my friend had!" Borrowing a deck and going undefeated with it still counts, fortunately.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day1-edgar-magalhaes.jpg)
+![](https://i.ormos.uk/58/71/58718eaf06af8b7e6c131366317e3cd75db3258ddb4502c344662ad2884577b0.jpg)
 
 Edgar Magalhaes knew Red-Black Aggro was one of the best decks but still went in a new direction. “I was tired of playing the Red-Black mirror." His Blue-Black Midrange deck was working out just fine.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day1-case-johnson.jpg)
+![](https://i.ormos.uk/a0/26/a0266aac5a78d412a801e0505fa2e211db450a712d9eb1e988299f132fbd47a8.jpg)
 
 Case Johnson couldn't hid his grin after a hard-earned win against 1st-ranked Seth Manfield. While the World Champion would continue to chase his Player of the Year chances on Sunday, Johnson came out ahead in the Red-Black Aggro showdown. “I've been playing it for a long time and know all the matchups inside and out." he said. “I felt it was the best deck." So far, that looked true for him.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day1-jonathan-sukenik.jpg)
+![](https://i.ormos.uk/58/85/58853b48b5746ab209a397db93935e62f614b9db709e1fbae2c5cc20b279bba4.jpg)
 
 Jonathan Sukenik was also rocking Red-Black Aggro, going undefeated and feeling the same way: “It's the best deck in the format."
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day1-nicholas-mohammed.jpg)
+![](https://i.ormos.uk/ff/0c/ff0c7a5d4db7affad4c09a11800307e59259e613dd4c11d76b19ef7fbb07eb09.jpg)
 
 Nicholas Mohammed, too, was playing Red-Black Aggro. For him, it was an obvious choice after competing in Pro Tour *Dominaria*. “It's the same deck I played in the Pro Tour in June, so I wanted to play it again." he said. “I did look things up to make changes, and decided to play a lot of two-ofs in the deck—except for [Goblin Chainwhirler](https://web.archive.org/web/20180818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) and [Hazoret the Fervent](https://web.archive.org/web/20180818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) of course!"
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day1-lucas-muxi-li.jpg)
+![](https://i.ormos.uk/8d/49/8d492435a250e81a8a55bb8da09a2e9bd9a89815367cc72d850c3a99059eedca.jpg)
 
 Finally, Lucas Muxi Li brought something a little further off the radar than the others: White-Black Benalia. “My friends brewed the deck together," he explained, “and felt like it had a decent matchup against the metagame." Going undefeated is a pretty good way to start making that argument.
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day1-undefeated.jpg)
+![](https://i.ormos.uk/19/f9/19f987b9e99f040dd5e2cd383bde8ed2ea2d7182065a1d5bddad78605d734622.jpg)
 
 Congratulations to the Day 1 undefeated players at Grand Prix Providence!

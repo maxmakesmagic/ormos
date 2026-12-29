@@ -67,7 +67,7 @@ What his deck could also do is resist the core of Majors's plan: [Counterspell](
 
 The Blue-Red Tutelage deck went under the radar at Pro Tour *Magic Origins*, slipping into the spotlight from an early feature match with Andrew Cuneo. Without other decks on hand to compete, Majors brought the unusual approach to San Diego off the recommendation of Magic Online testing from fellow competitor Seth Manfield. Using [Sphinx's Tutelage](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Tutelage) and a bevvy of ways to draw cards, Majors looked to force his opponents to draw from an empty library.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd-sf-majors-semi.jpg)  
+![](https://i.ormos.uk/67/45/67451897d3009f850121415a929245bd3d86df8a99c4e0e1726c56a43966a248.jpg)\
 *Michael Majors's choice of last resort had propelled him all the way to the semifinals of Grand Prix San Diego.*
 
 Mill was rarely seen as a deck in competitive play, yet Majors went undefeated on Day 1 and was the first to secure a Top 8 slot based on points from the Swiss rounds. He even took it through his quarterfinal opponent in two quick games.
@@ -84,7 +84,7 @@ Hitting mana to cast [Dragonlord Ojutai](https://web.archive.org/web/20150809000
 
 The second game started with Yeem's [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) that ate away at Majors's library, growing ever larger all the while. [Alhammarret's Archive](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alhammarret%27s+Archive) was a rarely-seen play from Majors's deck, but Yeem transformed [Jace, Vryn's Prodigy](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) into [Jace, Telepath Unbound](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) and continued to push Ashiok up.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd-sf-yeem-semis.jpg)  
+![](https://i.ormos.uk/bc/fe/bcfed93f6be8637fde56788b05502eefb5a8e31d20b4e9b3cdfce7d663a09ad5.jpg)\
 *Paul Yeem took command in the second game, putting [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) to work throughout.*
 
 Yeem used the ultimate ability of Ashiok to undo Majors's “draw four” from [Tormenting Voice](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice), leaving Majors to play just the cards off the top of his deck. In firm control, Yeem inched Ashiok back up alongside Jace. [Dissolve](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) countered a hard cast [Treasure Cruise](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), and it wasn't long after that Majors was locked out completely.
@@ -93,7 +93,7 @@ In the third game Majors was able to find an early [Sphinx's Tutelage](https://w
 
 Yeem found [Perilous Vault](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault) to promise one way to break [Sphinx's Tutelage](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Tutelage), but Majors used his next turn to turn half of Yeem's remaining deck into the graveyard. Yeem popped the Vault but Majors just replaced his enchantment.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd-sf-semi-graveyard.jpg)  
+![](https://i.ormos.uk/b5/93/b593ac9bf305d52f498b3e17b2551a5e12fc57315fc8b6fd1babb203c45e3355.jpg)\
 *Yeem's graveyard had filled quickly in the third game, and forced him to act faster against Majors.*
 
 Yeem went digging for another answer with [Dig Through Time](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time). When Majors added [Monastery Siege](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Siege) set to Khans on his next turn, Yeem needed to find a way out fast. Digging again with [Dig Through Time](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), this time pulling up another [Perilous Vault](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault) and [Dig Through Time](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) but was short the mana to cast as protect it.

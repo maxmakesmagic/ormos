@@ -93,7 +93,7 @@ Martell started pulling ahead when he found a second Prophetic Sphinx to trump T
 
 But Turtenwald wasn't letting up. His own scrying yielded a [Reaper of the Wilds](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds), a threat just as resilient and just a touch more deadly than Martell's flying squad. He was behind on the board, but he had the tools to make the game interesting. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r13_martell.jpg)
+![](https://i.ormos.uk/ca/5a/ca5ae5911c4ffdc15809bb4692374c544fa858789223586c9cd6eca7a7c868ef.jpg)
 
  *Martell pushed an advantage with an extra [Prognostic Sphinx](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx).* 
 
@@ -123,7 +123,7 @@ After that bit of excitement, we were right back to mana base development, playi
 
 The [Dissolve](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), however, meant Turtenwald got the better of the [Psychic Intrusion](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Intrusion)s perched in both players' hands. With his choice of [Reaper of the Wilds](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds), [Kiora, the Crashing Wave](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave), [Psychic Intrusion](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Intrusion), and [Hero's Downfall](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), Turtenwald stole the [Reap](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap)er and prepared to ride it to victory. Or at least some kind of advantage. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r13_turtenwald.jpg)
+![](https://i.ormos.uk/93/91/93917cf509591b145003e912007d8b9b13969e7f9df64be45aa10c5bfb620df6.jpg)
 
 *Turtenwald intrudes on his opponent's parade.* 
 

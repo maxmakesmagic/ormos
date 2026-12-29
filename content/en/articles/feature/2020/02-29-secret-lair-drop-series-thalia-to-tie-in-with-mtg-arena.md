@@ -134,9 +134,9 @@ They look a little something like this:
 
 ![](https://media.wizards.com/2020/sl2/en_kZZf0Vs6Yy.png)![](https://media.wizards.com/2020/sl2/en_5dU8NON7gs.png)
 
-![](https://media.wizards.com/2020/images/daily/PmdTkBUOmF.png)
+![](https://i.ormos.uk/63/fa/63fae453a336c2ea9b8c3762a3becd754e75103e53af2879b429cd7ae36fbd41.png)
 
-![](https://media.wizards.com/2020/images/daily/tHHZY3SAsF.jpg)
+![](https://i.ormos.uk/3a/20/3a206194cb5fcf5e35da38ad8e3e2a95a7d5bbb8be42b3de32729aa01093ec77.jpg)
 
 When you purchase the Thalia: Beyond the Helvault drop, you'll get a follow-up email that will confirm your purchase. Your code will be made available once your item is on hand and ready to begin its shipping process.
 

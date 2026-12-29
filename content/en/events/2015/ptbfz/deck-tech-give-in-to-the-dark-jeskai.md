@@ -69,7 +69,7 @@ What made it something of a not surprise for the weekend? "It's almost the deck 
 
 What changed? It was less what Jeskai picked up and more what every other deck lost. "After Pro Tour \[*Magic Origins*\] the Jeskai decks really broke out. With rotation, Jeskai lost nothing, so it was obvious that Jeskai would be a good deck."
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_dt_severson.jpg)  
+![](https://i.ormos.uk/df/0c/df0c56baa8aecea7bd770b891a4e65e9bd736de42c765fb8f807e3cfe3e36622.jpg)\
 *Eric Severson's undefeated record on Day One was fueled thanks to his draft prowess as well as his Dark Jeskai deck.*
 
 So what did Jeskai gain? It's the reason the "Dark" is running in front of Jeskai these days. "Jeskai doesn't want black," Severson said. "It's really a function of the mana base with *Battle for Zendikar* lands. If you were playing an allied shard, you could just play allied fetches and lands and be set. It turns out that [Flooded Strand](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) can't access red mana. You need to play these off-color lands like [Sunken Hollow](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunken+Hollow) and you get the black for free."

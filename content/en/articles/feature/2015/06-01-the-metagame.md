@@ -73,7 +73,7 @@ Your tournament performance will be determined by more than just your skill in d
 
 The *metagame* (the game outside the game) are all of the decisions, resources, and information that, while not explicitly part of the game, are nonetheless important to *Magic.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_SightBeyondSight.jpg)
+![](https://i.ormos.uk/c4/95/c49514776fb26cc6618343702284a56152ae5c79b0b0981569e7c5f52349bfa1.jpg)
 
 [Sight Beyond Sight](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sight+Beyond+Sight) | Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anastasia%20Ovchinnikova%22%5d)
 
@@ -91,7 +91,7 @@ For large tournaments, it's impossible to predict the metagame with the same lev
 
 There's always a lot of uncertainty in predicting the metagame for a *Magic* tournament. However, it is absolutely possible to make a broad prediction like, "between ten percent and twenty percent of players will be playing Esper Control." Educated predictions like this are tremendously helpful.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Anticipate.jpg)
+![](https://i.ormos.uk/85/78/8578769102656720f7daea498b18969537f9ddc02bd00ff0b0a487cec8019f17.jpg)
 
 [Anticipate](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate) | Art by [Lake Hurwitz](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake%20Hurwitz%22%5d)
 
@@ -109,7 +109,7 @@ Then he would average out the data and assign each archetype a percentage. These
 
 The "winner's circle metagame" is as good a method as any. What decks people have played in the past few weeks is a great indicator of what decks they're going to play this weekend. Moreover, the decks that people see doing well when they look at tournament results are also the ones they're likely to pick up for their next event.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EnduringVictory.jpg)
+![](https://i.ormos.uk/f4/e6/f4e66a118b08594a92ba58c34b2f233a7037e26fa10ae23f54dcd07e3d98e652.jpg)
 
 [Enduring Victory](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Victory) | Art by [Mike Sass](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mike%20Sass%22%5d)
 
@@ -147,7 +147,7 @@ The bottom line is that a variety of factors will influence the breakdown of arc
 
 In addition to not being an exact science, predicting the metagame is also a complicated issue with many, many factors to consider. I find it helpful to discuss it with my friends before a tournament. Where my own predictions often fall wide of the mark, a compilation of several educated guesses usually does pretty well. Moreover, I've found predicting the metagame to be a skill that one can cultivate through practice and experience.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FiremindsForesight.jpg)
+![](https://i.ormos.uk/07/9c/079ce77d751672a757c916d0d471ea7935b092f54c41ad04ddaba3c2afc4ad30.jpg)
 
 [Firemind's Foresight](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemind%27s+Foresight) | Art by [Dan Scott](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan%20Scott%22%5d)
 
@@ -175,7 +175,7 @@ The opposite can also be true. I believe that great archetypes and strategies of
 
 It's easy to see with a quick look at tournament coverage which decks are making Top 8s. It's typically not easy to see which decks have strong or weak win rates, and which ones have untapped potential.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MysticoftheHiddenWay.jpg)
+![](https://i.ormos.uk/cd/14/cd149b768710a33f4b86ca18ad5ae0bda4c853340f89f68f5e52a32daae8543c.jpg)
 
 [Mystic of the Hidden Way](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan%20Alexander%20Lee%22%5d)
 

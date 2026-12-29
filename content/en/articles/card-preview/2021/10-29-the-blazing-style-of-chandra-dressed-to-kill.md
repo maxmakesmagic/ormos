@@ -117,7 +117,7 @@ Senior Art Director Cynthia Sheppard and artist Ekaterina Burmak headed up the b
 
 "Spoiler, she does."
 
-![Booster Fun alternate art of Chandra in her fancy gown among gawping vampires](https://media.wizards.com/2021/images/daily/Lk6f39Nb1y_600.jpg)
+![Booster Fun alternate art of Chandra in her fancy gown among gawping vampires](https://i.ormos.uk/27/3f/273f5c86696184ba02bb50601b43d10ba1c23206564e6ae4cadd61b350663698.jpg)
 
 Not every detail was planned in this wedding, said Doug. "One last thing I absolutely love about this piece is the intertwining of the burning embers from Chandra's dress and the blood petals trailing down from the estate's rafters. That wasn't anything that we wrote in, just some lovely work by the artist to help add in some dynamic movement to this piece. Just stunning."
 

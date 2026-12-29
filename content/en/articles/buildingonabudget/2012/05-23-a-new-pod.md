@@ -126,13 +126,13 @@ render_recovery:
   - Wurmcoil Engine
   occurrences: 208
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/boab/boab196_spagnolo.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nick Spagnolo</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1a/55/1a55c6b6cf42dc704643932031b4b9fbd0be14d735985d7909e115a0c4f3f2d8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nick Spagnolo</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The Standard metagame was turned on its head this past weekend. The first two weekends of Standard with *Avacyn Restored* foretold of a format dominated by Red-Green Aggro and Wolf Run Ramp strategies. This week, Brad Nelson and Lewis Laskin showed up at two different high-profile tournaments playing a [mono-blue Grand Architect deck](/en/articles/daily-deck/2012/05-22-architect) designed by Nick Spagnolo, one of the best deck builders in the world.
 
 Lewis made it all the way to the semifinals of the StarCityGames.com Standard Open in Orlando, where his opponent, John Cuvelier, was able to win with some exceptional draws and even more exceptional play. Brad found himself in the finals of [Grand Prix Minneapolis](/en/events/2012/gpmin12/calcano-triumphant-with-aberrant-delver-deck), where he lost to Christian Calcano's innovative Blue-Red Delver deck.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab196_brad.jpg) 
+![](https://i.ormos.uk/e6/05/e605c5a1b3366484b2e15f41066a797fc0f2d393267565925be71003378b62a5.jpg)
 
 *Brad Nelson and Lewis Laskin* 
 
@@ -205,7 +205,7 @@ Today, I'd like to look at Chris Schafer's deck from Grand Prix Minneapolis. I h
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/boab/boab196_schafer.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Chris Schafer</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/9c/b5/9cb529c870021c10c54f9e8bad3dd82e65d211438ef844d8ccee3bd66845a387.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Chris Schafer</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This deck is a great starting point for someone looking to build a highly competitive Standard deck on a budget. Birthing Pod has never been more easily acquired. You shouldn't have trouble trading a rare land or two for a play set.
 
@@ -213,7 +213,7 @@ Gravecrawler and Geralf's Messenger are still in medium demand. However, both ca
 
 The deck reminds me of a Boggart Shenanigans deck Sam Black used to win a car at [Worlds in 2007](/en/events/2007/worlds07/sam-black-crosses-the-finish-line). The deck is incredibly aggressive; it has the ability to win a lot of its games simply by casting 2-power creatures for one mana and attacking before the opponent has time to establish a board presence. Usually, players piloting creature-based decks are forced to stabilize with slightly bigger creatures and a clogged board state. Eventually, the bigger creatures will have enough of an edge that the player will begin attacking and eventually win the game. However, that strategy doesn't work very well when the hyper-aggressive deck has four copies of Blood Artist and Birthing Pod. Schafer's Zombie deck can aggressively trade and whittle away his opponents' life totals long after they establish superior board presence.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab196_ger.jpg) 
+![](https://i.ormos.uk/f8/a0/f8a00a00b56bba5256e19396d96e8645eb81c7b7cbcd64b24705bd84087805f0.jpg)
 
 Geralf's Messenger | Art by [Kev Walker](https://web.archive.org/web/20120523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Kev+Walker%22])
 

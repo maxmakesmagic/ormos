@@ -119,7 +119,7 @@ A quick aside on art. *Magic* design happens before art gets assigned. Half of d
 
 Many years earlier, we had tried to help this problem by starting a process called "devign" that happened during the last two months of design (for large sets). In devign, the lead developer would give notes to the lead designer to allow them a chance to try and fix the problems in a way that was consistent with the design. Over time, the developers started getting involved earlier in the design, with some even choosing to be part of the design team to let them help influence how things were being shaped.
 
-![Shapers of Nature](https://media.wizards.com/2017/images/daily/cardart_XLN_Shapers-of-Nature.jpg)
+![Shapers of Nature](https://i.ormos.uk/a5/87/a587e1557957574a864b1f85d6b70389241eedd37da7d37e3e109b23bdfc0591.jpg)
 
 [Shapers of Nature](https://web.archive.org/web/20171023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapers+of+Nature) | Art by [Chris Seaman](https://web.archive.org/web/20171023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Seaman%22%5d)
 
@@ -153,7 +153,7 @@ The second part would be called Set Design and would be led by Erik Lauer. Set D
 
 The first set to have distinct Vision Design and Set Design teams was *Dominaria*. *Rivals of Ixalan* had a combined team that did both Vision and Set Design.
 
-![Pillar of Origins](https://media.wizards.com/2017/images/daily/cardart_XLN_Pillar-of-Origins.jpg)
+![Pillar of Origins](https://i.ormos.uk/d0/af/d0af87339f3a9c35788ad58d508d94213f3e00f71bad7b3601658e1305075d19.jpg)
 
 [Pillar of Origins](https://web.archive.org/web/20171023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Origins) | Art by [Dimitar](https://web.archive.org/web/20171023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dimitar%22%5d)
 

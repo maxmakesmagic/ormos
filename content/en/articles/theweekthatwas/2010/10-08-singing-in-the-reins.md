@@ -675,7 +675,7 @@ render_recovery:
 ---
 I always enjoy playing in high-level Sealed Deck events just after a set is released. The cards are still new and their power levels are still unproven. These events have always treated me well—the bulk of my Limited Pro Tour Qualifier Top 8s have come in the opening weeks of a new set—and I made a point of setting this past Sunday aside to play in the $5K event that I wrote about [last week](/en/articles/theweekthatwas/2010/10-01-scars-standard-and-sealed-for-5k). 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw111_somLogo.jpg) 
+![](https://i.ormos.uk/79/61/7961edaa0013670f9df0ee93a01e3a7b85844d435ffa5a11944cde32515091e7.jpg)
 
   
 
@@ -685,7 +685,7 @@ I got to the tournament site around 9:30 and am happy to report that I did not c
 
 The turnout for the weekend was a little disappointing. After 170 players battled for $5,000 in Saturday's Standard tournament there were only 182 on Sunday for *Scars* Sealed. That is actually a significantly smaller turnout than Tri-State area PTQs get on a regular basis. There were going to be eight rounds of play but, with a handful of players winning byes in Trials the day before, it was right on the cusp of a nine round event. It was highly unlikely that anyone with two losses would make the Top 8. Multiple PTQ veterans ran the numbers and thought it was possible that not everyone with a 6-1-1 record would be able to make it to the draft table. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw111_checklist.jpg) 
+![](https://i.ormos.uk/df/92/df92bb2560a204d46f3a018dfec9fcb0fa99a48490e63cb858fc771ee9083eed.jpg)
 
   
 
@@ -821,7 +821,7 @@ I have to admit that I was pretty disappointed as I gave the card pool a first p
 
 My blue cards illustrate one of the idiosyncrasies of this *Scars* Limited format. I would ultimately end up playing only a small handful of blue cards but still be able to support two cards that cost ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif). Because you get to play with so many artifacts—I had twenty-five ticked off as playable on my first pass—it is rare that you will find a bomb stranded in a shallow color. If you have a Sunblast Angel or a Hoard-Smelter Dragon there is almost no scenario where you will not be able to play those cards. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw111_reins.jpg) 
+![](https://i.ormos.uk/8e/63/8e63a3a4be6deea3ed64f58b21e1e34150bb38224d5dc13455e4b871f6a3b47e.jpg)
 
   
 
@@ -845,7 +845,7 @@ My deck was not nearly as aggressive as I thought it looked on paper and I sided
 
 From there I turned my attention to the artifacts. I was happy to see six mana Myr—including two Silver Myr—waiting for me there. The mana Myr were the foundation for Limited's previous trip to Mirrodin and this trip is going to be no different. I knew I wanted to play fewer lands than I would normally play in Sealed Deck. I usually play eighteen lands but with Myr you can see people go as low as fourteen or fifteen lands. I was not comfortable doing that and did not even feel that safe with sixteen lands but that is where I ended up along with four of the mana makers. Which four it would ultimately be depended, of course, on my other color/colors. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw111_2Cards1.jpg) 
+![](https://i.ormos.uk/92/46/9246cf2721f98845b3dcb4532f746009cf83a140e3eba4a182aa125f1e87e0ce.jpg)
 
   
 
@@ -869,7 +869,7 @@ Tumble Magnet is a card I have loved in Limited that plays well with proliferate
 
 I was on the fence about Mimic Vat but it was my most valuable card of the day. It was simply absurd. Highlights include imprinting Lumengrid Drake, Precursor Golem, and Oxidda Scrapmelter. The lowlight was imprinting Perilous Myr and using it incorrectly for several turns. The token creature does not go to the graveyard when it expires, instead it is removed from the game. It would have worked with a sacrifice outlet or by blocking and having the Myr token die, but just letting it sit around until the beginning of the next end step was ultimately unexciting. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw111_myrCards.jpg) 
+![](https://i.ormos.uk/be/c4/bec49ca05f30de36133f928e4a715e127103099eedc0a7749d62ab0f2dca0eb9.jpg)
 
   
 
@@ -963,7 +963,7 @@ Like I said earlier, it is a brave new format that had me playing nine cards wit
 
 I was not sure how good the deck was when I was done building but it played out perfectly for me through the first six rounds before I was able to intentionally draw twice to ensure a seat in the Top 8. Volition Reins was the all-star of the deck, stealing me Molten-Tail Masticore, Hoard-Smelter Dragon (and potentially a Mountain on the next turn if my opponent had not scooped), and Argentum Armor. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw111_precursor.jpg) 
+![](https://i.ormos.uk/41/7b/417baae11ca00d660f7c162fae0e30420ee6f12cac9d917232a88aa0796b3ab5.jpg)
 
   
 

@@ -267,4 +267,4 @@ Until then, may you know the joy of pointing your card at a creature or player.
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)
+[![](https://i.ormos.uk/4d/42/4d42c62e98b687daf7d2b09d094dc9e7becc6741d88f6b018642e20c06ea724d.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](https://i.ormos.uk/af/fa/affae849dbcaae34f9c347dc2986b25f4b52a5f29b2ca76aa831a100be51823c.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

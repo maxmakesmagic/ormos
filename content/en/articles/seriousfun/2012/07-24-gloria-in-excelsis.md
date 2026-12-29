@@ -86,7 +86,7 @@ I'm a kid of the 90s. This can mean a lot of things depending upon how you slice
 
 The overarching, and often blunt, message of environmental contentiousness aside, the biggest takeaway I had wasn't about teamwork. It was the same point I found *Might Morphin' Power Rangers* and *Voltron: Defender of the Universe* leaving me with: if you pile up everyone's power you can *always* win.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf205_cap.jpg)*"Hey kids, lend me +1/+1!"*
+![](https://i.ormos.uk/89/98/89986723f383e297c1e683ef335d712685255a589327262aac9d9c777b47c228.jpg)*"Hey kids, lend me +1/+1!"*
 
 And I don't mean teamwork.
 
@@ -98,7 +98,7 @@ By Your Powers Combined, I Am Freaking Huge!
 
 Exalted is a pretty sweet mechanic for dueling in **Magic**. You send just one guy into the fray, collecting the bonus of those left behind, and usually force an opponent to take lots of damage while leaving your own turf defended or to throw away a creature in the face of overwhelming power. I'm more than certain others will be sharing how to make that happen.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf205_hound.jpg)
+![](https://i.ormos.uk/01/40/0140ca45a4105e46a34c06d2a0a30c7b82c0f683abbdd7cb677bb87395531fac.jpg)
 
 [Hound of Griselbrand](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hound+of+Griselbrand) | Art by [Svetlin Velinov](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Svetlin+Velinov%22%5D)
 
@@ -130,7 +130,7 @@ So it should be easy to just pile everything else and build an exalted deck, rig
 
 Every color in **Magic** plays nice with exalted, assuming we grab the right pieces. Let's go shopping.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf205_poison.jpg)  
+![](https://i.ormos.uk/cb/a7/cba7dec551a757738b24ce97881fd546a58c4360da0e043507c69d1199cde71b.jpg)
 
 Poison in multiplayer is a touchy topic. The potency of killing anyone, at any time, with only 10 "damage" is appealing. In turn, those you intend to infect tend to fend against you pretty hard. I've seen some hurt feelings by abruptly ending the game by 10 poison in the face, but some groups are more than willing to make Phyrexian dealings.
 
@@ -149,7 +149,7 @@ At the very least, we are.
 
 Again, poison is mostly black but it's spread across every color in some way. These are the tools to turn a single attack into a one-hit knock out.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf205_doublestrike.jpg)  
+![](https://i.ormos.uk/56/5c/565c2e50eefd1af06a1abf33fbb10e19e37b2b95b19b9847f61bfb63ab188203.jpg)
 
 Double strike is impressive and powerful, but it's certainly a little less scary than poison. Of course, there's nothing more terrifying than double strike *with* poison, but that's not the point here. What's important is that connecting directly with opposing players using double strike is another way to reduce the power you need to come up with in an attack.
 
@@ -165,11 +165,11 @@ Don't fear the reaper.
 
 When your plan of attack is to plan to attack, you're on the right track. Double strike is a nice plan of attack.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf205_annihilator.jpg)  
+![](https://i.ormos.uk/44/40/44408bb0a3b3e07d83cc5541f9dbe5adc48235c80814833ba52440a4926acb92.jpg)
 
 The Eldrazi are the sole carriers of the annihilator keyword. While [Ulamog, the Infinite Gyre](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Infinite+Gyre) and [Emrakul, the Aeons Torn](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) might be the most famous, it's [Eldrazi Conscription](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Conscription), [It That Betrays](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=It+That+Betrays), and [Artisan of Kozilek](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Kozilek) I'm most interested in here. Annihilator isn't prevalent, thankfully, but these provide plenty of power to wield.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf205_combatdamage.jpg)  
+![](https://i.ormos.uk/d4/eb/d4eb69929e89e875ef66a165d9ba8fe61bc150523149b36804a91b2b7bf0125f.jpg)
 
 Getting a bonus when dealing combat damage to a player is awesome. It's quite like icing on the cake in multiplayer. While cake is, ostensibly, the central component to our business, without icing it just doesn't feel the same. I even know a few friends who pick cake specifically for the icing.
 
@@ -188,7 +188,7 @@ I'm not sure where that analogy led to other than hunger.
 
 Sometimes you just want to hit someone. These are all great way to feel good about that.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf205_unblockable.jpg)  
+![](https://i.ormos.uk/5f/8b/5f8bc21cd9f297a41b7e9fe1150db720e4e1786232e81ad725c1ddf60488541a.jpg)
 
 Unblockable is an interesting ability in that it isn't one. It's a characteristic about a creature, sure, but there are creatures which are unblockable without that word helping.
 
@@ -365,7 +365,7 @@ It's just a touch but what a punch it packs. Especially when you pile it all tog
 
 Karona isn't a Commander for the soft at heart. Passing around a potent force for opponents to use too is just asking for trouble. But that's also why I like this type of deck so much. There isn't a theme of fine-tuned efficiency or demanding mana curves: It just wants to sit down and be played.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf205_karona.jpg)
+![](https://i.ormos.uk/fc/cd/fccd21ec6e981f694e984e36f8708462f3e41130bbbb091162fa22192661f0cc.jpg)
 
 [Karona, False God](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karona%2C+False+God) | Art by [Matthew Wilson](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Matthew+Wilson%22%5D)
 
@@ -446,7 +446,7 @@ The End of the Road
 
 The process of diving through cards of one theme, and finding the tools for many others, is not unintentional. It's part of why **Magic** is awesome. Exalted is a tricky customer for the multiplayer table, but I hope these two starting points show you what's possible with a little ingenuity, faith, and exploration.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf205_krenko.jpg)
+![](https://i.ormos.uk/19/c3/19c3fd6d2897121222c54f1bf8e09dfb07ad674124afeb8497d423f2d197ff86.jpg)
 
 [Krenko, Mob Boss](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss) | Art by [Karl Kopinski](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Karl+Kopinski%22%5D)
 

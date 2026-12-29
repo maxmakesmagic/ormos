@@ -63,7 +63,7 @@ You know what's better than surging [Crush of Tentacles](https://web.archive.org
 
 That's exactly what Allen Sun's doing here at Grand Prix Costa Rica. The Alexandria, Virginia native came onto the *Magic* scene going undefeated and Grand Prix Salt Lake City, his second-ever Grand Prix, but sadly lost in the final round of Swiss. He avenged himself by breaking through at Grand Prix Vancouver earlier this year. He's been looking to capitalize again, and this weekend, all roads pointed him to Temur Tentacles.
 
-![](http://media.wizards.com/2016/events/gpcos16/gpcos16_tentacles_sun-1.jpg)  
+![](https://i.ormos.uk/f7/1e/f71e028ad94f01081c2565069f2f84673b281e5db6864c43d6042a671685054a.jpg)\
 *Allen Sun*
 
 The crux of this monstrosity rests on three things: [Crush of Tentacles](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Tentacles), [Den Protector](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector), and ten mana. With those three aligned, you've got the loop. First, cast Crush and bounce everything. Next turn, cast and unmorph [Den Protector](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) to return Crush, which is now surge-enabled. Cast it and bounce everything again—including your [Den Protector](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector). But this time, you get an 8/8 Octopus. Next turn, swing with your 8/8 and do the whole thing over again.
@@ -72,7 +72,7 @@ Once the suction-cup grip is locked in, Sun squeezes the live out of his opponen
 
 What's going on under the hood of this Octopus-shaped Camaro? Currently, it's streamlined to find your lock pieces, and survive long enough to cast them.
 
-![](http://media.wizards.com/2016/events/gpcos16/gpcos16_tentacles_sun-2.jpg)  
+![](https://i.ormos.uk/fc/dd/fcdde537402f2599b8b713f9312fa77932b7e700b6a1b7e6ec52d6ce8a10f427.jpg)\
 *He probably just cast a [Crush of Tentacles](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Tentacles)*
 
 Cards to find what you need include [Oath of Nissa](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa), [Elvish Visionary](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary), and [Sight Beyond Sight](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sight+Beyond+Sight). “Everyone has to look up [Sight Beyond Sight](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sight+Beyond+Sight),” Sun laughed. “But it's the best way to enable a turn-five [Crush of Tentacles](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Tentacles).” A turn-five *kicked* [Crush of Tentacles](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Tentacles), mind you. Off the rebound, you cast Sight on your fifth upkeep, so you've got surge already locked and loaded for your main phase. “And, it gets you four cards deeper to finding your Crush.” So you can also cast it speculatively on the fourth turn and just “get there” next turn.
@@ -81,7 +81,7 @@ On the “survive-long-enough-to-get-ten-mana” end, besides the [Crush of Tent
 
 Sun took his inspiration from a deck on the Star City Games circuit, but he added a third color to help shore up the match-up against aggressive decks, and also changed some other things around to optimize. Adding Red gave him access to [Radiant Flames](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Flames) out of the board and to big daddy Atarka in the main deck. “I have more than enough two-drops in the deck to delay until Atarka,” Sun said.
 
-![](http://media.wizards.com/2016/events/gpcos16/gpcos16_tentacles_sun-3.jpg)  
+![](https://i.ormos.uk/4e/2b/4e2b10db8e074f1853f5627bd98b4ac8ba8a72557d792830aebefa407a49ba7e.jpg)\
 *The Deck's Heart and Soul*
 
 Additionally, because the lock can be so devastating, Sun definition of “surviving” can be stretched to include “on the brink of destruction.” “Looping [Pulse of Murasa](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+Murasa) with [Den Protector](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) usually gets there too.” Though not a full “loop” once you add in a [Den Protector](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) chump block, you're there. Grab it from the graveyard with Pulse, the re-cast the creature and return the Pulse. Sun can be oscillating between 7 life and 1 life, and then just close out the game with a huge splash.

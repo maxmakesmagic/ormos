@@ -74,7 +74,7 @@ Ruel dropped [Counterbalance](https://web.archive.org/web/20150705000000/http://
 
 Would this be one of those crazy Infect games where the Infect player had to fall back on normal damage dished out by [Noble Hierarch](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch)s?
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_sf2_sanchez.jpg)  
+![](https://i.ormos.uk/b8/e6/b8e64cb65ee3a380f85b6843116fc980fc6517996166e787a9d168eecfeda479.jpg)\
 *Ricardo Sánchez*
 
 It seemed unlikely. [Dig Through Time](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) from Ruel found [Sensei's Divining Top](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) to establish the soft lock. Now it was all over bar the win condition. Sánchez clung on with [Force of Will](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) and [Daze](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) to keep a [Jace, the Mind Sculptor](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) off the table.
@@ -91,7 +91,7 @@ The game again started to drift away from Sánchez as Ruel found a replacement [
 
 Who needs library manipulation for [Counterbalance](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)? That got a few chuckles from the crowd and a despairing shrug from Sánchez.
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_sf2_ruel.jpg)  
+![](https://i.ormos.uk/18/b0/18b0820021ffbeb60be5b8c71b460694195fc4730486eddcc3c6e8b0448e9550.jpg)\
 *Olivier Ruel*
 
 Ruel started to turn the screw with a [Vendilion Clique](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique). Sánchez had no time left. He pushed out [Glistener Elf](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf) and [Blighted Agent](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent). His only hope now was to overwhelm the Staticaster in the hope that one of his Elf, Agent, and [Inkmoth Nexus](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) could somehow get through on the next turn. It was a last-ditch effort that relied on Ruel having nothing but blanks.

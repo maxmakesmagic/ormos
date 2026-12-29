@@ -91,7 +91,7 @@ Earlier this morning, No. 15 Ranked Player Luis Scott-Vargas had been inducted i
 
 Clearly, this was a battle of giants, and it also pitted both of the most prominent teams against each other, Luis Scott-Vargas being captain of Team ChannelFireball and Rietzl a member of Team StarCityGames. As befits such an illustrious pairing, both players entered the round with unblemished records of five wins, zero losses. However, only one of them would advance to 6-0...
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r6_lsv_rietzl.jpg)
+![](https://i.ormos.uk/8c/cf/8ccf4d753d8280096e7fe050f72e5b1758c6133006d0b5783f280621f0e3b61b.jpg)
 
   
 *Paul Rietzl, Pro Tour Amsterdam 2010 champion, sat down with a deviation from Team StarCityGames' deck of choice. His opponent, No. 16 Ranked Player and Hall of Famer Luis Scott-Vargas, chose to go with his team's deck of choice.* 
@@ -110,7 +110,7 @@ And indeed, Scott-Vargas started aggressively into the first game with [Ash Zeal
 
 "I could have cast [Precinct Captain](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain) on turn two instead of [Thoughtseize](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) on turn one. Maybe that would have been better," Rietzl wondered. "Well, you would have taken a ton less damage that way," Scott-Vargas offered dubious advice. In the end, both players agreed that against the average draw of the red deck, turn one [Thoughtseize](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) was the better play. "You had a weird hand," Rietzl commented.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r6_lsv.jpg)
+![](https://i.ormos.uk/51/d2/51d2181291f498170cde6ab38178ce48f23103ccadfbba013cb02bf8802141d1.jpg)
 
   
 *Scott-Vargas shows off how his team's Red Devotion strategy can pack a punch.* 
@@ -121,7 +121,7 @@ Game 2 was an entirely different affair, as Rietzl had [Soldier of the Pantheon]
 
 Talking about the match-up between their two decks during shuffling, Scott-Vargas admitted he had not tested a lot against Rietzl's deck. "You probably haven't even seen all the cards in here," Rietzl teased. "I haven't really been surprised by anything so far," Scott-Vargas quipped without missing a beat.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r6_rietzl.jpg)
+![](https://i.ormos.uk/b8/5a/b85ac260cb092c7f79b9fe53072b3cab6e4487399ce16a45d22efbeedc867a64.jpg)
 
   
 *Rietzl's Orzhov deck packs plenty of powerful early creatures and is backed with some efficient removal.* 

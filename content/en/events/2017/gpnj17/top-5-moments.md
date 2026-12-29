@@ -94,7 +94,7 @@ As Moran looked over his Top 8 Player Profile, he had a question.
 
 “What if we don’t have any previous Magic accomplishments?" he asked. He decided on “going 5-4 at the last GP." He made the GP New Jersey Top 8 on the same day he made his first GP Day 2.
 
-![](http://media.wizards.com/2017/events/gpnj17/m_Stark-and-Moran.jpg)
+![](https://i.ormos.uk/1c/03/1c03f908a51f8b748c6c46b55910eb15082aa574f06e0e689ba211b474225b5b.jpg)
 
 When Stark took his seat across from Moran for their quarterfinals match, Moran pulled out his playmat and asked Stark to sign it. It was an all-around thrilling weekend for Moran, a high school senior who said he expected to wake up out of a dream at any moment.
 
@@ -118,7 +118,7 @@ Increasing Dominican representation at GPs was a particular goal of the group, w
 
 Corey Baumeister, usually seen in the company of friend, advisor, brother, and cheerleader Brad Nelson, spent weeks testing with 4-Color Copy Cat. His hard work first paid off last weekend, when he made the Top 4 of an RPTQ in Minneapolis, MN. The deck, practice, and play skill that earned him the RPTQ finish last weekend carried him through the Swiss rounds, into the Top 8, and through the finals against Ben Friedman at GP New Jersey.
 
-![](http://media.wizards.com/2017/events/gpnj17/m_DSC_0123.jpg)
+![](https://i.ormos.uk/1b/ab/1babd1971c65142f1517f52d20b3af2e279292d61b4d5a119491e9ad57dfd577.jpg)
 
 Today’s win represents an important landmark for Baumeister, who locked up Gold, a goal he’s long been pursuing.
 

@@ -137,7 +137,7 @@ Between the nostalgic characters, keywords, and fun mechanical mashups that are 
 
 *Modern Horizons 2* Collector Boosters feature exclusive card treatments and cards only found inside the Collector Booster. The Collector Booster has become the go-to booster for collectors as each is filled with foil cards, extended-art cards, and all the booster fun the set has to offer. Here is a look at the *Modern Horizons 2* Collector Booster contents:
 
-![Collector Booster Contents](https://media.wizards.com/2021/images/daily/en_XOBJEUVfaY.jpg)
+![Collector Booster Contents](https://i.ormos.uk/21/8b/218b4b3b20b137771dbeb2488d45cd233d40ad2bb82a3da1c4c904824b4fbf47.jpg)
 
 Wow! That is a whole lot of goodness. You can learn more about the design and look of each of these treatments in the *[Modern Horizons 2 Booster Fun article](/en/articles/feature/2021/05-21-booster-fun-of-modern-horizons-2)*.
 
@@ -145,7 +145,7 @@ Every *Modern Horizons 2* Collector Booster will include four rare or mythic rar
 
 # Prerelease Pack
 
-![MH2 Prerelease Pack](https://media.wizards.com/2021/images/daily/en_Juweb6EyuF.png)
+![MH2 Prerelease Pack](https://i.ormos.uk/ae/37/ae371ebd4901d391914976a39ebc90841c1b5995744f63b703ba33ea3ce149ae.png)
 
 We knew we wanted to bring all the excitement and play experiences of our Standard sets to the *Modern Horizons 2* experience. The Prerelease has always been a huge part of the joy of a new *Magic* set release. There is something special about being the first people in the world to experience new cards and their possibilities.
 
@@ -161,7 +161,7 @@ The Prerelease Pack represents our foray into expanding Prereleases beyond solel
 
 # Bundles
 
-![MH2 Bundle](https://media.wizards.com/2021/images/daily/en_38DnewuYYd.png)
+![MH2 Bundle](https://i.ormos.uk/ba/27/ba271b2d76877d9839be6c7ba4829a431d4d111da2296074eede8177bb1b1fcf.png)
 
 The last product that we are introducing with *Modern Horizons 2* is the Bundle. Including the Bundle means that we got to create a sweet card-storage box that is stuffed with goodies, such as an insert featuring "Squirrels of the World!"
 

@@ -86,7 +86,7 @@ Dreamhack kicked off its series of 2017 North American stops in Austin, Texas, l
 
 The tournament stage acted as table 1 for various small-scale tournaments throughout Friday and Saturday, as players competed across different four-round tournaments for prize tickets and for their shot at a 4-0 finish. Players who won the various side events on Friday and Saturday were invited to compete in a 64-player invitational $10,000 *Amonkhet* Draft event on Sunday. In the invitational tournament, the winner was awarded $5,000; 2nd place $3,000; and finally, 3rd- and 4th-place finishers each walked home with $1,000.
 
-![Table 1 at Dreamhack](http://media.wizards.com/2017/images/daily/OP20170504_Backstage.jpg)
+![Table 1 at Dreamhack](https://i.ormos.uk/fd/13/fd137dedffb17d401d1ce0a122693b03d6741b4435e00ddc459c9856f478a118.jpg)
 
 *Table 1 looked a bit different at Dreamhack compared to other* Magic *tournaments.*
 
@@ -98,7 +98,7 @@ The $10,000 championship on Sunday featured a local array of players for Dreamha
 
 At the end of Sunday's first draft, eight players remained. Jesus Sanchez, Christian Keeth, Josh Graves, Corbin Hosler, Travis Dempsey, Patrick Wredberg, Rocky Caitung, and Robert Berni sat down for their final draft of the weekend for their share of the $10,000 prize purse.
 
-![](http://media.wizards.com/2017/images/daily/OP20170504_T8.jpg)
+![](https://i.ormos.uk/9f/3b/9f3b3fa3367d98f8f1e11407ca24252197d0f5a7be021d2f387f333f02184fb7.jpg)
 
 After a quick quarterfinals and semifinals, it was just Christian Keeth and Rocky Caitung left in the last match of the tournament. In two quick games, Rocky Caitung emerged as the winner of Dreamhack Austin's *Magic* event, taking home the 1st-place prize.
 

@@ -76,7 +76,7 @@ Already a veteran of eight Grand Prix Top 8s with three wins to his name, he was
 
 That changed on one historic day in Prague, and anything seemed possible for De Rosa—a Pro Tour win, an opportunity to be the face of *Magic,* a place among the all-time greats in the newly created *Magic* Hall of Fame. The Sunday Pro Tour appearance came on the heels of an insane season, a year that saw De Rosa Top 8 three Grand Prix and win two of them, in addition to a second-place finish at the 2005 World Championship.
 
-![](http://media.wizards.com/2016/images/daily/ML20160201_DeRosa.png)  
+![](https://i.ormos.uk/ec/18/ec185365667be747dd0156c9d8dd6e9066ca2f9c45ed098b0a74b1e8e843e3aa.png)\
 *De Rosa's Pro Tour 8 appearance cemented his status as one of the preeminent players in the game.*
 
 The dream faded prematurely, as a land-heavy draw in Game 5 against future Hall of Famer Shuhei Nakamura ended De Rosa's run. Despite the disappointment, it seemed like a missed opportunity but hardly the last. After all, De Rosa was on fire, and a staple of anyone's short list to Top 8 a given tournament. And when he won Grand Prix Toronto the next month, it seemed like it was only a matter of time before De Rosa was holding a Pro Tour trophy and snapping pictures with the big check.
@@ -103,7 +103,7 @@ It may be a young player's game, but it's one that De Rosa is still pretty darn 
 
 "Who knows? Hopefully I'll win the Pro Tour and get in the Hall of Fame. I want to come back and go as far as I can go with the game."
 
-![](http://media.wizards.com/2016/images/daily/ML20160201_DeRosa-Current.jpg)  
+![](https://i.ormos.uk/7c/bf/7cbf10d5b7f916c71307136287942e8bfad2565125195090652745e665bb1b83.jpg)\
 *Antonino De Rosa at Grand Prix Rimini in 2013*
 
 # The Grinder
@@ -142,7 +142,7 @@ Two things eventually rescued Dickman from one of the lowest points of his *Magi
 
 "I realized the Pro Tour is the same way—everyone is good. At the end of the day, you have to be realistic with yourself and your abilities, and that's hard for *Magic* players."
 
-![](http://media.wizards.com/2016/images/daily/ML20160201_Dickman.jpg)  
+![](https://i.ormos.uk/6e/a8/6ea8f3754173274b1aa24c47486440346fc51aa6df55948b003f6bb64d9050a0.jpg)\
 *Dickman relied on his experiences as a classical pianist to find his way back from a crushing Pro Tour loss.*
 
 If the first realization came from within, the second came from something every *Magic* player who has been in a similar situation understands as the reason *Magic* never completely leaves their lives.

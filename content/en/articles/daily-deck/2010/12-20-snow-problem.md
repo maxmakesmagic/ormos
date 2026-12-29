@@ -254,6 +254,6 @@ It's late December, and here in the non-tropical portions of the Northern Hemisp
 
 We'll be back with all-new articles on January 3 and *Mirrodin Besieged* previews soon after that. See you then!
 
-![](http://media.wizards.com/images/magic/daily/dd/dd606_cards.jpg) 
+![](https://i.ormos.uk/5f/a4/5fa4c24163f729d23a860d803430f568bb01b898dec670fea1797eaff255374a.jpg)
 
 *The 2009 and 2010 **Magic** holiday cards.*

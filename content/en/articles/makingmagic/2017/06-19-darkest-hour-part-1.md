@@ -82,43 +82,43 @@ Welcome to the first preview week of *Hour of Devastation*. I'll quickly introdu
 
 **Shawn Main (lead)**
 
-![](http://media.wizards.com/2017/images/daily/2017619_DESDEV_Main.png)
+![](https://i.ormos.uk/45/b8/45b80d16644ba35746e15048294e0d9e74c924e361d929df961df84f8255fd04.png)
 
 Shawn was the runner-up in the second Great Designer Search, he was an instrumental part of discovering the exploratory design process, and has served on a lot of design teams, many of which he's led—*Conspiracy*, *Magic Origins*, *Conspiracy: Take the Crown*, and *Kaladesh* (co-led with me). Shawn was originally going to be leading *Amonkhet* back when it and *Kaladesh* had their positions swapped (the change happened in the middle of exploratory design for the fall 2016 set). Having spent some of his youth growing up in Egypt, Shawn was very knowledgeable of Egyptian mythology and was eager to design an Egyptian-inspired set. Since he didn't get a chance to design *Amonkhet*, the next best thing was giving him the chance to design *Hour of Devastation*, the other expansion set on Amonkhet. As you will see, Shawn did a great job.
 
 **Ken Nagle**
 
-![](http://media.wizards.com/2017/images/daily/2017619_DESDEV_Nagle.png)
+![](https://i.ormos.uk/69/48/6948c6cdeed80ce5716cb6b67726ac2205ba1a04f5f8d4e0e4c2479e31be811a.png)
 
 Ken, interestingly, was also the runner-up in a Great Designer Search, which eventually led to a full-time job as a *Magic* designer. Ken has become one of the veterans of the design team, having led more sets than anyone currently in design save me—*Worldwake*, *New Phyrexia*, *Magic: The Gathering—Commander*, *Return to Ravnica*, *Born of the Gods*, *Fate Reforged*, *Eldritch Moon*, and soon *Ixalan* (co-led with me). Ken is a firehose of design and is a blessing to have on any team.
 
 **Jackie Lee**
 
-![](http://media.wizards.com/2017/images/daily/2017619_DESDEV_Lee.png)
+![](https://i.ormos.uk/aa/73/aa73a0968a087a7c599314c908a15c070c885e03278a7f6a659dbffcb603efbe.png)
 
 Jackie is a former pro player. She was the one person to serve on the design and development teams of both sets in the *Amonkhet* block. Jackie has an interesting blend of designer and developer sensibilities, and we were happy to have her on the *Hour of Devastation* design team.
 
 **Jules Robbins**
 
-![](http://media.wizards.com/2017/images/daily/2017619_DESDEV_Robbins.png)
+![](https://i.ormos.uk/a4/79/a479c2bbe50efa23cbd0db9cfb0b65b3941b13b7c7f69b704065b5c91a5cd157.png)
 
 Jules started as a summer intern, but so impressed us that he was able to transition that into a full-time job as a *Magic* designer. Jules has been a fan of *Magic* design since his youth and spent many years before joining Wizards making his own sets. Like Ken, Jules has proven to be a card-designing machine and was a great addition to the team.
 
 **Sam Stoddard**
 
-![](http://media.wizards.com/2017/images/daily/2017619_DESDEV_Stoddard.png)
+![](https://i.ormos.uk/29/99/299927f4df9ce6ec08dba85c3d98fe2b31619f391328ec50fd5464b455a83714.png)
 
 Most of you probably know Sam best as the author of [Latest Developments](/en/articles/columns/undated/latest-developments). He served as the development representative for both *Amonkhet* and *Hour of Devastation*. Sam has been on numerous design and development teams and lead the design for *Modern Masters 2017 Edition* and the development for *Magic Origins*, *Eldritch Moon*, and this fall's *Ixalan*. Sam is great at keeping an eye out for development concerns during design. He's also pretty good at making *Magic* cards.
 
 **Mel Li**
 
-![](http://media.wizards.com/2017/images/daily/2017619_DESDEV_Li.png)
+![](https://i.ormos.uk/cc/00/cc00b054a42da784ed96eec9efb00815c5c0787809f64dc7e6a87a1e1dcaa31e.png)
 
 Mel was the creative representative for *Hour of Devastation*. As you will see, the integration with the story played a major part in the set's design, so Mel played a big role on the team. This was her first expansion design team, and Mel did wonderfully.
 
 **Mark Rosewater**
 
-![](http://media.wizards.com/2017/images/daily/2017619_DESDEV_Rosewater.png)
+![](https://i.ormos.uk/05/5b/055b3e9977483574b9bee7093d85166c329df9ab1627effe016eaf1df462bc5d.png)
 
 As I hinted at last week, the shift to the Two-Block Model created some issues behind the scenes—and one of them was a time management issue for me, as I now had one additional set to pay attention to. *Hour of Devastation* was during the time where I was spending half time on small set design teams, so while I was technically on this team, all the people listed above did the lion's share of the work.
 

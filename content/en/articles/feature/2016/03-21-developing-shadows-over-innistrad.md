@@ -75,7 +75,7 @@ The Humans, Spirits, Zombies, Vampires, and Werewolves once again play a signifi
 
 Humans and Werewolves behave most similarly to their previous iterations. Equipment once again works well in the hands of Humans. This has been extended to Auras working well with Humans, too. You can also ignore trying to go big with these decorations and simply go wide again with overwhelming numbers of Humans and some key cards paying off this strategy, like Thalia's Lieutenant.
 
-![Card art](http://media.wizards.com/2016/images/daily/c4rd4r7_zEqdFP8cLG.jpg)
+![Card art](https://i.ormos.uk/58/93/589394dd188202508ee2bc0d213d3805124d29d85e2dc5cafe56f72db28554b0.jpg)
 
 Thalia's Lieutenant | Art by [Johannes Voss](https://web.archive.org/web/20160321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Johannes+Voss%22%5D)
 
@@ -101,7 +101,7 @@ We wanted enablers in other colors, with different resiliencies, that could fost
 
 Delirium was a very exciting mechanic to design. In terms of characteristics I'm looking for in a new mechanic, I personally like to see ones that are directional and backward-compatible, and that play well as multiples. On the directional axis, delirium is fascinating. Many new mechanics tell you to do a search through all the artifacts, or all the instants/sorceries, or all the cards that target creatures, or all the cards with multiple colored mana symbols, or all the creatures with power 4 or greater, etc.
 
-![Card art](http://media.wizards.com/2016/images/daily/c4rd4r7_nxlBxzClUs.jpg)
+![Card art](https://i.ormos.uk/81/5b/815be7db55975376e47d73e5ee80a7abf120fb85392cd1a034c09a7ec050f7c5.jpg)
 
 Soul Swallower | Art by [Marco Nelor](https://web.archive.org/web/20160321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Marco+Nelor%22%5D)
 

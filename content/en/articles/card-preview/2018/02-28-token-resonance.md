@@ -64,7 +64,7 @@ render_recovery: []
 
 For starters, *Masters 25* is home to one of the greatest blue four-drops ever created. Not only does it get stronger through [Damnation](https://web.archive.org/web/20180228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) and other [wrath](/en/articles/play-design/2018/02-02-the-m-files-rix-edition-white-blue-and-black#wrath) effects, it strikes a visual chord as you go digging for a die or two to make it clear what you have. On top of it all, as a Commander player, it's such a universal recommendation that I'd put it as one of the easiest cards to slot into just about any deck with the color.
 
-![Art by Dan Scott](https://media.wizards.com/2018/images/daily/c4rd4r7_tCrhJFNrLi.jpg)
+![Art by Dan Scott](https://i.ormos.uk/38/58/38589c4b7b90748f4e9113ce9de9e6e2295c9f08762d294a7b4d3f3635a1a459.jpg)
 
 Art by [Dan Scott](https://web.archive.org/web/20180228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -90,7 +90,7 @@ It's easy to look back at *Magic*'s history of sets that were drafted and stop t
 
 ![](https://media.wizards.com/2018/a25/en_XfZSfByVxv.png)
 
-![](https://media.wizards.com/2018/images/daily/cuPZsL3Fx3.png)
+![](https://i.ormos.uk/1b/33/1b33b466a6948936847ea58d77b48403865aef897aef4ca63469ed94ad51c7f3.png)
 
 # Harmonic Resonance
 
@@ -104,7 +104,7 @@ And, yes, every time [Reef Worm](https://web.archive.org/web/20180228000000/http
 *   Two 3/3 Fish tokens can become three 6/6 Whale creature tokens.
 *   Three 6/6 Whale creature tokens become *four* 9/9 Kraken creature tokens.
 
-![](https://media.wizards.com/2018/images/daily/gXam46jpgT.jpg)
+![](https://i.ormos.uk/73/73/7373a56d637ba719b0f56fe0fd3c8f99a43cf2c22d8760bdc7a773c876c76cac.jpg)
 
 And if you can totally control every time one of the tokens goes to the graveyard and triggers, the value adds up even more.
 

@@ -61,7 +61,7 @@ render_recovery:
 ---
 997 players turned up to play Standard at Grand Prix Orlando. After 8 rounds of play, 7 of them ended the day with perfect 8-0 records. They were Jacob Tilk, Luke Feeney, Patrick Tilsen, Andrew Calderon, Vincent Daniels, and Kyle Cooper. Mountains (and [Goblin Chainwhirler](https://web.archive.org/web/20180812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler)s) continued to be well represented, but we also had some variety in Mono-Blue Storm and Esper Control to round out the undefeated bracket.
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_8-0%20Players.jpg)
+![](https://i.ormos.uk/97/f6/97f677c85583f467f67f08a18524a17d8c0e4c8e08693b44ae275ef1ea12cc5d.jpg)
 
 <section class="archive-deck" data-deck id="jacob_tilks_rb_aggro">
 <h2>Jacob Tilk's RB Aggro</h2>

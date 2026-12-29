@@ -73,7 +73,7 @@ Welcome to Eldraine, Planeswalker! Here, let us show you around. . .
 
 # The Realm
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-IdyllicGrange.jpg)
+![](https://i.ormos.uk/6d/71/6d717fb22960d66761c87e0c530afc022d6f88b4b8dadc840edbc93390f71236.jpg)
 
 [Idyllic Grange](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Idyllic+Grange) | Art by: [Howard Lyon](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Howard%20Lyon%22%5D)
 
@@ -91,7 +91,7 @@ The relics themselves are wondrous, mysterious objects with immense magical powe
 
 **Virtues**
 
-![Heraldry concept art](https://media.wizards.com/2019/images/daily/qaMbGDAVb6.png)
+![Heraldry concept art](https://i.ormos.uk/52/fe/52fea96474dcab4e428e51704f1873d5d03346641d885cfaaab57738a9dd1df5.png)
 
 Life in the realm revolves around five fundamental virtues: loyalty, knowledge, persistence, courage, and strength. All denizens of the realm, be they knights, nobles, or peasants, strive to uphold these virtues in their everyday life. When a person in the realm wishes to compliment or insult another, they will often cite their success or failure to live by one virtue or another.
 
@@ -109,7 +109,7 @@ About once a generation, a mysterious creature called the Questing Beast chooses
 
 # Ardenvale
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-CastleArdenvale.jpg)
+![](https://i.ormos.uk/a0/dd/a0ddd6febd38f33fba88d6d0af2fca7bce11d1e1c96195d2b02b0bd06b964d67.jpg)
 
 [Castle Ardenvale](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Ardenvale) | Art by: [Volkan Baǵa](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Volkan%20Baga%22%5D)
 
@@ -125,7 +125,7 @@ Without the ability to trust and support others with loyalty, there can be no tr
 
 **Knights**
 
-![Ardenvale Knight concept art](https://media.wizards.com/2019/images/daily/uVCn1HlVTH.png)
+![Ardenvale Knight concept art](https://i.ormos.uk/88/d9/88d9e6d119e69bf28308218639b1559052f813f5a6cf50f4ff17c3fdc0c669e6.png)
 
 The knights of Ardenvale are loyal above all else—not just to its rulers, but to each other, and to the entire community that makes up the court. A true knight's loyalty trumps any sense of arrogance or self-importance: victory belongs to the group, not to any individual member, and even a lone knight's glory accrues to Ardenvale as a whole.
 
@@ -135,7 +135,7 @@ Travelers who seek to make a positive difference in the world need look no furth
 
 **The Circle of Loyalty**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-SilverflameRitual.jpg)
+![](https://i.ormos.uk/ce/e6/cee6fe0634f4eb574e57de15b6ffe3cea3c1821ef42766e6a0f807618f42654c.jpg)
 
 [Silverflame Ritual](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverflame+Ritual) | Art by: [Jason Felix](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Felix%22%5D)
 
@@ -143,13 +143,13 @@ At the heart of Castle Ardenvale is a magical ring of eternally burning silver f
 
 The Circle of Loyalty imbues knights and mages of Ardenvale with the power to heal their allies and smite their enemies with holy fire. The magic of loyalty is stronger when cast in groups and forges an unseen bond between knights that innately empowers them to protect one another. Oaths that invoke the Circle are imbued with magical certainty, and any who would dare break such an oath are cast out of Ardenvale at once.
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-WorthyKnight.jpg)
+![](https://i.ormos.uk/ff/63/ff639d61d82c4573dd95ce7a20b3b7715f5bda7035596f5bd3322c406915fa1b.jpg)
 
 [Worthy Knight](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worthy+Knight) | Art by: [Yongjae Choi](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
 **Queen Linden, the Steadfast**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-LindenSteadfastQueen.jpg)
+![](https://i.ormos.uk/8f/a6/8fa6cd1f6118f7e81ad18fff142024a5e7937fb93d29c9dd227cdae516dc9a75.jpg)
 
 [Linden, the Steadfast Queen](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linden%2C+the+Steadfast+Queen) | Art by: [Ryan Pancoast](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -159,7 +159,7 @@ Unflinching in crisis, Queen Linden is revered by her subjects as a responsible 
 
 # Vantress
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-CastleVantress.jpg)
+![](https://i.ormos.uk/06/91/069171be84f20a8d68c7a7a7abfd335700d0757ac863afafe9acbd4b82f03be2.jpg)
 
 [Castle Vantress](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Vantress) | Art by: [John Avon](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22John%20Avon%22%5D)
 
@@ -185,17 +185,17 @@ Vantress wizards (often called loremages, chroniclers, or riddleseekers) seek ou
 
 **The Magic Mirror**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-TheMagicMirror.jpg)
+![](https://i.ormos.uk/a8/10/a81005d2a17e35eaaf23fac857576e85cbccbe6cb83fe4b1f27f857aad43dce3.jpg)
 
 [The Magic Mirror](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Magic+Mirror) | Art by: [Anastasia Ovchinnikova](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anastasia%20Ovchinnikova%22%5D)
 
-![Indrelon concept art](https://media.wizards.com/2019/images/daily/aY3IUFhMcj.jpg)
+![Indrelon concept art](https://i.ormos.uk/3c/17/3c17cd574dd05dad830ef12e09e15349b2e41d4e8298749ce07c8414892f918f.jpg)
 
 Far under Castle Vantress, often submerged in water, is the secret-hoarding Magic Mirror. Its true name is Indrelon, though only those who reside in Vantress call it by that name. As the story goes, in ancient times, the world's most foolish redcap asked a question of the world's wisest sage. The sage reflected on this question for the rest of his life, never finding an answer. After his death, the question magically remained, swirling in on itself, and the Mirror took form. The question is unknown to all but the Mirror itself, but to this day the Mirror sends Vantress loremages and knights out on quests to gather mystical secrets so that one day it might piece together the answer.
 
 The mirror rewards the virtue of knowledge in all who come before it. The granting of knighthood is the most common reward, but even established knights bring new secrets to the Mirror in the hope of winning additional rewards in the form of magical boons and powers. Likewise, merfolk who have no aspirations to join the court of Vantress come before the mirror in hope of learning its secrets. The full extent of the Mirror's power is unknown, but the scope of its knowledge is undeniably vast.
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-GadwicktheWizened.jpg)
+![](https://i.ormos.uk/90/9b/909b6cd94876875796d4240e9132fecfdcf62b77a07c0aafb687019352ba739f.jpg)
 
 [Gadwick, the Wizened](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gadwick%2C+the+Wizened) | Art by: [Colin Boyer](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Colin%20Boyer%22%5D)
 
@@ -203,7 +203,7 @@ Unlike the other courts, Vantress has no official ruler. Instead, the people of 
 
 # Locthwain
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-CastleLocthwain.jpg)
+![](https://i.ormos.uk/63/f2/63f2682ece453dbdc978adc2c997d13acda7b2933fbcdf4d1f5a261c67c2a2b6.jpg)
 
 [Castle Locthwain](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Locthwain) | Art by: [Titus Lunter](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 
@@ -213,7 +213,7 @@ The interior of Locthwain is a labyrinth of narrow passages connecting great hal
 
 **Persistence**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-BelleoftheBrawl.jpg)
+![](https://i.ormos.uk/6a/87/6a87c09eaf37dd47c407c97b4c4695a0988e15fae273cbafc9bde2b09f914d63.jpg)
 
 [Belle of the Brawl](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belle+of+the+Brawl) | Art by: [Magali Villeneuve](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -223,7 +223,7 @@ While they are respected in their own right, the question of why they are not kn
 
 **Knights**
 
-![Locthwain knight concept art](https://media.wizards.com/2019/images/daily/lVI6doyKvx.png)
+![Locthwain knight concept art](https://i.ormos.uk/29/eb/29eb8814c2a3a0c581aa5cafe77a075724333319f084a2c2fa5f7fd1509cbbb5.png)
 
 The knights of Locthwain are haughty, believing themselves superior to other knights by their devotion to the highest virtue. They are pragmatic enough to flee a losing battle, but their persistence ensures that they will find some way to return and defeat their enemies. A word of caution: avoid making an enemy of a Locthwain knight over trivial matters, as they are famous in the realm for holding lifelong grudges.
 
@@ -231,7 +231,7 @@ Even armored, Locthwain's knights always look ready for one of their queen's ela
 
 **The Cauldron of Eternity**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-TheCauldronofEternity.jpg)
+![](https://i.ormos.uk/8c/01/8c0122827175db1d4f50ad31b12f0fe952706c9b97a04adef02e2c1a25538ca3.jpg)
 
 [The Cauldron of Eternity](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Cauldron+of+Eternity) | Art by: [Tomasz Jedruszek](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tomasz%20Jedruszek%22%5D)
 
@@ -241,7 +241,7 @@ When elves ruled the realm, Castle Locthwain sat atop the cave where the Cauldro
 
 **Queen Ayara**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-AyaraFirstofLocthwain.jpg)
+![](https://i.ormos.uk/8e/62/8e62b6cb8d1fdeca117ce5448a90d728cc329f536cdec6637f8a83eb8c794b9f.jpg)
 
 [Ayara, First of Locthwain](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayara%2C+First+of+Locthwain) | Art by: [Ryan Pancoast](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -253,7 +253,7 @@ The people of Locthwain view Ayara as a living embodiment of the virtue of persi
 
 # Embereth
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-CastleEmbereth.jpg)
+![](https://i.ormos.uk/d1/ec/d1ec27ffce36a3d6f488ec63a406df6a917dc879c21f599ee580cbd949a56a03.jpg)
 
 [Castle Embereth](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Embereth) | Art by: [Jaime Jones](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jaime%20Jones%22%5D)
 
@@ -263,7 +263,7 @@ The Burning Yard is a large collection of competition arenas, training rooms, an
 
 **Courage**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-ThrillofPossibility.jpg)
+![](https://i.ormos.uk/1f/64/1f6423e556434fbba361d0247f767894e76bba31a9bbf87492a1df4f74a54c5a.jpg)
 
 [Thrill of Possibility](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrill+of+Possibility) | Art by: [Steve Argyle](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steve%20Argyle%22%5D)
 
@@ -273,7 +273,7 @@ Fear and cowardice are the enemies of valor, so Embereth's knights strive to con
 
 **Knights**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-Burning-YardTrainer.jpg)
+![](https://i.ormos.uk/28/7d/287dff903f47f15d8bb33609a675136497cca15ef2b96f3318377b11b74af1ce.jpg)
 
 [Burning-Yard Trainer](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Yard+Trainer) | Art by: [Yongjae Choi](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -283,9 +283,9 @@ Embereth's knights are intrigued by irrationally dangerous quests, believing tha
 
 **The Irencrag**
 
-![Concept art of the Irencrag](https://media.wizards.com/2019/images/daily/8Hj0QSZkED.png)
+![Concept art of the Irencrag](https://i.ormos.uk/ab/06/ab061aa5c95a912485528c1137e4c9ae23b324c89e8640ec5d82df6eb37dab19.png)
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-IrencragFeat.jpg)
+![](https://i.ormos.uk/34/c8/34c86732deb509dd6ba644f9ee3905249569891730fc908ce1f57b47b7dbf35d.jpg)
 
 [Irencrag Feat](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irencrag+Feat) | Art by: [Yongjae Choi](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -301,7 +301,7 @@ In place of a single ruler, Embereth has a ruling council made up of its knights
 
 # Garenbrig
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-CastleGarenbrig.jpg)
+![](https://i.ormos.uk/22/f8/22f8b716d7640fed9b037ed5f6e413f4db28f2c9804eed2fb777ca38c4232e2f.jpg)
 
 [Castle Garenbrig](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Garenbrig) | Art by: [Adam Paquette](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -311,7 +311,7 @@ The large, central stone of Garenbrig forms the gnomon of a sundial. At certain 
 
 **Strength**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-Outmuscle.jpg)
+![](https://i.ormos.uk/53/99/5399cdecf8ac012ae55ea70b92f2b20526b37482217ee42355d05e6f0b91e5c0.jpg)
 
 [Outmuscle](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outmuscle) | Art by: [Viktor Titov](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 
@@ -321,7 +321,7 @@ Strength is the most external of the virtues, and this shapes the Garenbrig worl
 
 **Knights**
 
-![Garenbrig Knights concept art](https://media.wizards.com/2019/images/daily/C8ke35YXl0.png)
+![Garenbrig Knights concept art](https://i.ormos.uk/26/8d/268d55a3a811818a047ed76610d66bd8092b0c218d823e7df51063f50c9f0c9c.png)
 
 To become a knight of Garenbrig, one must demonstrate a great feat of strength, something beyond the capabilities expected of their size and species. The ruler of the court is the arbiter of whether a feat of strength is worthy of knighthood, and King Yorvo is not easily impressed, so knights are hardly plentiful in Garenbrig.
 
@@ -335,7 +335,7 @@ The Great Henge is a large circle of enormous stone monoliths arranged in a vari
 
 **Yorvo**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-YorvoLordofGarenbrig.jpg)
+![](https://i.ormos.uk/a7/00/a70096cc5b8e6ed31c1928d810e22e2adb629b2ee0f373ba4d95bcc08bd6bf3a.jpg)
 
 [Yorvo, Lord of Garenbrig](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yorvo%2C+Lord+of+Garenbrig) | Art by: [Zack Stella](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -345,7 +345,7 @@ The current king of Garenbrig is a giant named Yorvo, who towers over even other
 
 # The Wilds
 
-![Concept art of a Knight riding into the wilds](https://media.wizards.com/2019/images/daily/4G7LmLvsuI.png)
+![Concept art of a Knight riding into the wilds](https://i.ormos.uk/47/2b/472b73cd32c923d29f283e184240dbc2c9a467ff8517fc134275561e3dd2333c.png)
 
 Travel far enough from the courts and castles of the realm, and you will find the world around you beginning to shift. The woods become dark and dense, as if you're being swallowed by a great beast. Thorny brambles and wildflowers grow unchecked. Small stone piles and mysterious floating lights lure you deeper in. The paths begin to dissolve or double back on themselves, and eventually your sense of direction becomes a distant dream. It is then, travelers, that you have found yourself in the wilds.
 
@@ -359,7 +359,7 @@ Though the wilds seem unpredictable via the logic of the realm, I have personall
 
 **The Fair Folk**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-EmryLurkeroftheLoch.jpg)
+![](https://i.ormos.uk/71/59/715957a8fa4cb452eac106291df1fc911990e32034a16962de8cc7720ec3c50c.jpg)
 
 [Emry, Lurker of the Loch](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emry%2C+Lurker+of+the+Loch) | Art by: [Livia Prima](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Livia%20Prima%22%5D)
 
@@ -371,7 +371,7 @@ Despite their diversity, all fair folk tend to share a common disdain for human 
 
 **Fae**
 
-![Faeries vs Human Concept art](https://media.wizards.com/2019/images/daily/v7HGquI1ON.png)
+![Faeries vs Human Concept art](https://i.ormos.uk/74/50/74508036940a947fbc41c84b54a697922bef9681595fdcccd96c54a74832ad23.png)
 
 The fae of Eldraine are among the most diverse in the multiverse. Though all are winged humanoid creatures, they appear in many different shapes, sizes, and temperaments. The common thread among all fae is their love of messing with humans and their precious virtues, even when compared to other fair folk. On my journeys in the wilds, I have come across three common types of faerie, though there could be many others.
 
@@ -383,13 +383,13 @@ Prankster fae have gray skin and are about the size of a human child, with sulle
 
 **Merfolk**
 
-![Undine concept art](https://media.wizards.com/2019/images/daily/aB3mfbjC8x.png)
+![Undine concept art](https://i.ormos.uk/bb/95/bb950930f980d4859c93a4426c44ec2b4c3dd5aa791176a14444e98fc7609c14.png)
 
 The merfolk of Eldraine are defined by their compulsive curiosity. They are obsessed with learning all they can, occasionally to the brink of madness. To the knights of Vantress, merfolk represent knowledge without virtue. Rather than seeking knowledge in service of others, merfolk hoard secrets and lord them over others. As a result, little is known about merfolk origins, customs, or magic. Their connection to knowledge and secrets leads many to take up residence in Lochmere near the Magic Mirror, which they can visit when it is fully submerged. Any potential ties between the merfolk and the Mirror remain a mystery even to those in Vantress, though they are often seen sulking in the shadows whenever human aspirants descend the spiral stairs.
 
 **Witches**
 
-![Witch concept art](https://media.wizards.com/2019/images/daily/0nQXmwUEGK.png)
+![Witch concept art](https://i.ormos.uk/49/1d/491df7200923a4a67ef1513b939ced766cfe4ad2ba99797fc78a42e9e135488c.png)
 
 Witches are shadowy human warlocks that reside in the wilds, so disconnected from the rest of humanity that most consider them to be fair folk. Witches are considered vile and cruel, taking great joy in their evil deeds. Peasants tell stories of children stolen and baked into pies, poisoned food wiping out entire towns, and once-great knights bewitched into servitude.
 
@@ -397,7 +397,7 @@ Witches place curses on those who wrong them, which can only be broken when the 
 
 **Dwarves**
 
-![](https://media.wizards.com/2019/images/daily/410032_CN.jpg)
+![](https://i.ormos.uk/16/eb/16eb307f6905d14b9ed7849c2777ffd53c1727fc1ab301294e396df2cb27e9a5.jpg)
 
 [Rimrock Knight](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimrock+Knight) | Art by: [Chris Rallis](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -413,7 +413,7 @@ One such dwarf was Torbran, the current Thane of the dwarvish clan of Red Fell. 
 
 **Redcaps**
 
-![Redcaps vs. Human concept art](https://media.wizards.com/2019/images/daily/XNiQsnjnV9.png)
+![Redcaps vs. Human concept art](https://i.ormos.uk/46/5f/465f5bd60e5992cb0bf08c532b3293d2f2b594ae304a2d3d19a4bf739d10d72d.png)
 
 Redcaps (the name given to the goblins of Eldraine) are mischievous agents of chaos, standing about as tall as a barrel, with distorted features and red hair stained with the blood of their enemies. Redcaps fight without any sense of honor or fair play, specializing in sneak attacks and ambushes. They often launch raids into villages near the edges of the wilds. Redcaps are fierce and reckless in battle, reveling in disrupting human order by instilling fear and chaos. In the realm, redcaps are thought to be entirely lacking courage; they rely solely on cowardly tactics like backstabbing and only ever fighting if they outnumber their opponents.
 
@@ -421,7 +421,7 @@ One Vantress knight told me that the best way to deal with a redcap is to wash t
 
 **Giants**
 
-![Giant concept art](https://media.wizards.com/2019/images/daily/d3HMruqpPc.png)
+![Giant concept art](https://i.ormos.uk/76/54/7654e78138ce5cd90448f349902712622443d06ca2603a0e59c53c543ac27b88.png)
 
 Like the fae, giants on Eldraine come in a variety of shapes and sizes. All giants are incredibly large humanoids and possess magical strength that goes beyond even what their great size would suggest. Smaller giants stand around 10 feet tall. These giants often have skin made of bronze and use their immense strength to bully small folk.
 
@@ -431,7 +431,7 @@ Giants live in both the realm and the wilds. Some giants view the humans' quest 
 
 **Elves**
 
-![](https://media.wizards.com/2019/images/daily/cardart-eld-WildbornPreserver.jpg)
+![](https://i.ormos.uk/d0/cc/d0ccf86a1c8761c1e626b164ead944ab36e370ae5696031f4de9dbf42b706256.jpg)
 
 [Wildborn Preserver](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildborn+Preserver) | Art by: [Lius Lasahido](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lius%20Lasahido%22%5D)
 

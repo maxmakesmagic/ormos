@@ -58,7 +58,7 @@ Whatever the tournament, Sigrist has a morning routine. It's not that different 
 
 He video chats with the three most important people in his life: wife Heather and twin one-year-old daughters Anabella and Sofia.
 
-![](http://media.wizards.com/2016/events/2016wc/Sigrists.jpg)  
+![](https://i.ormos.uk/8e/0f/8e0f6747903b7cdc72f0e6fa2a06d0445ae57bcf589b08a0c0e81dd8b55113e3.jpg)\
 *Mike Sigrist and wife Heather welcomed twins shortly after he was crowned the 2015 Player of the Year last summer.*
 
 "Every morning before I play and every night before I go to bed, I Facetime with them," Sigrist said. "When I'm on the road, I'm wishing I was at home with them."
@@ -90,7 +90,7 @@ Anyone who has had a baby in the house knows that's never the case, but while ma
 
 No one is a better example than No. 2-ranked Seth Manfield, your defending World Champion. He spent the week with his family before arriving in Seattle and locking himself in his hotel room, where he estimates he played 150 matches over two days to prepare for the tournament.
 
-![](http://media.wizards.com/2016/events/2016wc/Seth-and-Eve.jpg)  
+![](https://i.ormos.uk/0b/59/0b59268a483a75e875c26b961aa55841ab3dfe016d461c7617e70735993452f6.jpg)\
 *Seth's daughter, Eve, is one year old and loves to mess up any cards her dad tries to organize inside the house.*
 
 "I'm really the trendsetter here," joked Manfield, whose daughter Eve is the oldest of the bunch. "It definitely hasn't been easy, and when I'm gone at tournaments it's hard to be away. But at the same time it's really cool that we're making it work. I've loved playing *Magic* for so long, it's always going to be a part of my life in some way, and it's great that I'm able to be in this position."

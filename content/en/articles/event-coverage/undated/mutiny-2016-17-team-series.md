@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/mutiny.jpg)
+![](https://i.ormos.uk/f2/70/f27090af0bdd41554e020e0fde1136344466a18c06a2916eb757fb2a8b7f2783.jpg)
 
 A cross section of players who have worked together on and off over the years has come together to form Mutiny, a collaboration between pros from California; Roanoke, Virginia; and Madison, Wisconsin.
 

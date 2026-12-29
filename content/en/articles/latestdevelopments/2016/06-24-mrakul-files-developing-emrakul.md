@@ -69,7 +69,7 @@ archive_source:
   sha256: 5a0813318722650143f0892c7f5cac7a2a0323345934ee2f043de842f5c48a90
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/Mrakulfiles2016.jpg)
+![](https://i.ormos.uk/ae/11/ae11317bdd0b7843ad76af39fe3991b3adca162a3895d1d6d65122bfeb79e9fe.jpg)
 
 What's this? Something strange has happened to the M-Files!
 
@@ -91,15 +91,15 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ**—Mons Johnson, *Duel Masters* developer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_shawnmain.jpg)**SM**—Shawn Main, designer
+![](https://i.ormos.uk/35/bc/35bc055f7ac594ea120804b3520e30f14bd19b8cbebe751081d884fb96835d8a.jpg)**SM**—Shawn Main, designer
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BrH**—Bryan Hawley, developer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)**BrH**—Bryan Hawley, developer
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK**—Matt Tabak, rules manager
 
 ![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV**—Gavin Verhey, Beyond the Basics columnist and designer
 
-![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR**—Jules Robins, design intern
+![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg)**JDR**—Jules Robins, design intern
 
 ![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)**TJA**—Tim Aten, *Shadows* lead editor
 

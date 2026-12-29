@@ -87,7 +87,7 @@ I am in no way saying that Grand Prix Charlotte Champion Michael Malone will go 
 
 Middle school seems to be a common element in these interviews for when players discovered the game of *Magic*, and Michael Malone is no exception. I find it remarkable—and a little humbling to the Spike in me—that people will have more than a decade of experience with the game, playing on coffee tables, schoolyard benches, and in local game stores before they pop up at an Open, PTQ, or even a Grand Prix. It is fitting that the next Pro Tour Malone competes in will be PT *Battle for Zendikar* since it will represent something of a competitive homecoming for him.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150626_Malone.jpg)
+![](https://i.ormos.uk/24/3c/243c37b9f4333e213444369ed6bacd4ccdcad78d26e5e5a9ba11b300711b86d4.jpg)
 
 *Grand Prix Charlotte Champion Michael Malone*
 
@@ -189,7 +189,7 @@ He would cruise through the Top 8, dropping only one game along the way, to win 
 
 Alexander Hayne finished seventeenth this past weekend, which was good for three Pro Points toward his Grand Prix Player of the Year leading total. With Pascal Maynard not in attendance for Charlotte, Hayne has pulled ahead to a four-point lead with scant GPs remaining on the schedule. There are just four more weekends—with a total of seven GPs—available for the players to rack up points.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150626_Hayne.jpg)
+![](https://i.ormos.uk/b7/cd/b7cd2c83dbc62a3a8e1a6230dd519aa1290242803d2b538d7ae28de750d7dbf9.jpg)
 
 *Four-time Grand Prix Champion Alexander Hayne*
 
@@ -211,7 +211,7 @@ My friend Dan Tack got to reveal one of the more exciting cards from *Magic Orig
 
 What I always wonder about when I see a powerful, cheap creature is: what impact it will have on the Eternal formats. I pretty much assume that the bar for clearing Vintage is very high, and few creatures will ever make that leap. But what about Legacy and Modern? I turned to Legacy Champion Ari Lax, a long-time player of white creatures in the format with Death and Taxes, to see if Kytheon could be viable—or even Vial-able in Legacy.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150626_Lax.jpg)
+![](https://i.ormos.uk/1c/5f/1c5ff83d60fb25b73e8b743736e1d9cecc6a90058abf2cf2afad0e8f6385baed.jpg)
 
 *Pro Tour* Khans of Tarkir *Champion Ari Lax*
 
@@ -219,7 +219,7 @@ What I always wonder about when I see a powerful, cheap creature is: what impact
 
 For Modern I looked to another player—and another Pro Tour Champion—with an affinity for white creatures in Craig Wescoe. He was more optimistic about Kytheon's chances to see some turn-one play in Modern.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150626_Wescoe.jpg)
+![](https://i.ormos.uk/9a/7f/9a7f3e841f6ce7ea5d627d35251a10e7406ab2db9b621da77b6b4abdb1d02898.jpg)
 
 *Pro Tour* Dragon's Maze *Champion Craig Wescoe*
 

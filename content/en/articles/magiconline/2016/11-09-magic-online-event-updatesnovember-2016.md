@@ -103,7 +103,7 @@ The prestige avatars for the *Kaladesh* season (along with what you'll need to d
 
 Here are the three prestige avatars:
 
-![](http://media.wizards.com/2016/mtgo/SilverPrestigeAvatar.jpg)![](http://media.wizards.com/2016/mtgo/GoldPrestigeAvatar.jpg)![](http://media.wizards.com/2016/mtgo/MythicPrestigeAvatar.jpg)
+![](https://i.ormos.uk/d3/34/d3340d991abf061950614655e997533a7710bd4003767c819d0d2a4f08c3b57d.jpg)![](https://i.ormos.uk/f2/82/f282e6d0a567b1468924d110867f68ab197934ce3eb387cadd567ec02b77603a.jpg)![](https://i.ormos.uk/02/08/02081aab16ee6329596ca1aa1baa66351b467f0478b4200ad0e3da33ae62f10e.jpg)
 
 These prestige avatars can be earned in any of the following ways for *Kaladesh* season:
 

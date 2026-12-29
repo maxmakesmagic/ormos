@@ -153,7 +153,7 @@ Hello, and welcome back to the Lab. This week I'm tackling the fuel behind the e
 
 Snow mana intrigued me, but I was always sort of bothered that the snowflake symbol never made it into actual mana costs. As I've said many a time, I love weird-looking **Magic** cards, and such a card would definitely qualify. Five years later, *New Phyrexia* has come out with a new set of bizarre mana symbols, and this time around they went where snow mana had never been before. As the saying goes, one small step for mana, one giant leap for manakind. (So...in the physics of a **Magic** card, the converted mana cost is the moon to the text box's Earth? And the Phyrexians are Neil Armstrong? And snow mana represents the Russians? Actually, that fits quite nicely.)
 
-![](http://media.wizards.com/images/magic/daily/li/li144_pMana.jpg) 
+![](https://i.ormos.uk/d6/01/d6012f04c0b423082fee8d2018be28560639b98108b5a780c01cc24ce610e406.jpg)
 
   
 
@@ -177,7 +177,7 @@ Playing Soul Conduit in the first place allows me to stuff the deck with fun Phy
 
 While we're on the subject of Phyrexian-mana cards, let's address the new crazy. Phyrexian Metamorph is unreal. It was nice casting you, Clone and Sculpting Steel, but this weird silvery ooze of tentacles has taken both of your places at the same time. The blue Phyrexian symbol only makes the Metamorph more versatile, being both a three-drop and a four-drop.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl144_metamorph.jpg) 
+![](https://i.ormos.uk/9e/8b/9e8b91ba8196564612d7faa52dfdca89767f1c9347b7a5daa34c3761922808e8.jpg)
 
 Phyrexian Metamorph | Illustration by [Jana Schirmer & Johannes Voss](https://web.archive.org/web/20110526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jana+Schirmer%22])
 
@@ -249,7 +249,7 @@ Next, I'll take on the only card that truly begs to be built around with other P
 
 What are other expensive cards that work here? Slash Panther effectively becomes a hasty 9/2 for four mana and 2 life. Thundering Tanadon is a beefy beatstick that comes with an additional 6 points of Rage damage. And Act of Aggression becomes even more aggressive, dealing 5 on its casting.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl144_extractor.jpg) 
+![](https://i.ormos.uk/eb/e1/ebe1e87fb6ed0633007fc0a401ddd8a570486638eb4182bfd6124aad7cbb2532.jpg)
 
 Rage Extractor | Illustration by [Raymond Swanland](https://web.archive.org/web/20110526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Raymond+Swanland%22])
 

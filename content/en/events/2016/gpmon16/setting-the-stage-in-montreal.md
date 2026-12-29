@@ -62,7 +62,7 @@ Here's just a few of the storylines we're tracking in Montreal.
 
 The triple Grand Prix weekend is also a test run for the Pro Tour next week. For the handful of players including Paul Dean who decided to battle in Montreal this weekend rather than travel across the pond early for Grand Prix Sydney, this weekend is an invaluable first look at the set in premier play.
 
-![](http://media.wizards.com/2016/events/gpmon16/GP_mont16_Decks.jpg)  
+![](https://i.ormos.uk/ac/2d/ac2dfa1d52d66a01ffeef43d7499080a675322a8077a1830afe387b57bf59bda.jpg)\
 *Hundreds of players arrived in Montreal to play this weekend, eager to battle with Eldritch Moon.*
 
 **Top players chasing goals**

@@ -99,7 +99,7 @@ You may enter Day 1 events as many times as you like, but winning multiple Day 2
 
 Everyone who enters will receive a special Baldur's Gate Dragon sleeve featuring artwork by Justine Jones:
 
-![Baldur's Gate Dragon card sleeve](https://media.wizards.com/2022/images/daily/7nbmrkurq4n.png)
+![Baldur's Gate Dragon card sleeve](https://i.ormos.uk/fc/0d/fc0ddc359f33e12abc53ee665d07337c0ab723924a930ff768754be002d9677d.png)
 
 ## Day 1 Event Details
 

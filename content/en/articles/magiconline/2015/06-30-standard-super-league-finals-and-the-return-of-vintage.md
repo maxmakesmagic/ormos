@@ -98,7 +98,7 @@ Going into the final week of the regular season, Josh was only barely alive for 
 
 And now it all comes down to tonight: The Brewer versus the Beast for the first-ever Standard Super League title.
 
-![](http://media.wizards.com/2015/mtgo/6-30-2015_img1.jpg)
+![](https://i.ormos.uk/ed/95/ed95e5c7bec4d41dcbca6e47cd0c3f4e566b27866cfc717d689fcab7e6757d89.jpg)
 
 * * *
 
@@ -108,13 +108,13 @@ Before there was a Standard Super League, there were a bunch old-school enthusia
 
 We do still plan to play another full round-robin season (complete with a play-in bracket to determine who our new tenth member should be), but first we're going to kick off the Super League Championship campaign with a double-elimination "mini season."
 
-![](http://media.wizards.com/2015/mtgo/6-30-2015_img2.jpg)
+![](https://i.ormos.uk/50/4f/504f08683d51a790dbbb117855926a07d45015daf7bf7b9c07ca512e091f69db.jpg)
 
 Tune in starting next week to see if [Mishra's Workshop](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) and [Doomsday](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomsday) decks continue to wreck people, or if anyone dares to run [Dredge](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) this time around after the mind-boggling 0-10 mark it posted in Season 2. Tune in as well to see if Vintage aficionado Luis Scott-Vargas can finally close the deal on one of these seasons, after getting knocked out of the playoffs by both eventual winners so far (Stephen Menendian and Eric Froehlich).
 
 Meanwhile, the plan for Super Leagues for the rest of the year is now set as well, and it all culminates in a Super League Championship in the fall that gets fed by the best players from Vintage, Standard, and Modern:
 
-![](http://media.wizards.com/2015/mtgo/6-30-2015_img3.jpg)
+![](https://i.ormos.uk/f6/87/f68799e5e17089f3250c2668705a26841f289f7b213a4c458df5a6f578d9e36a.jpg)
 
 That's a lot of Super Tuesdays. I'll be there, I hope you will be too.
 

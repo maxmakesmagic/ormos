@@ -82,7 +82,7 @@ It's April Fools' Day! What might be up in *MTG Arena* today …?
 
 ## Congratulations to Arena Championship 5 Winner
 
-![Arena Championship 5 shield logo on a red sparks background](https://media.wizards.com/2024/images/daily/logo_arena_championship_red_1920x1080.webp) 
+![Arena Championship 5 shield logo on a red sparks background](https://i.ormos.uk/84/3f/843f2a1cdb3a2eae5816c943df0e7af882ab9ee3895b16149740997c0aff5e82.webp)
 
 This past weekend featured the [Arena Championship 5](https://magic.gg/events/arena-championship-5) event. The field of players was winnowed by the end of the first day, and Sunday hosted the 32 top players that cut to a Top 8 Explorer Constructed playoff.
 
@@ -92,7 +92,7 @@ The showdown is over, and a winner stepped into the champion's spotlight! Congra
 
 ## *Outlaws of Thunder Junction* Preorders on Sale Now
 
-![Outlaws of Thunder Junction logo](https://media.wizards.com/2024/images/daily/en_logo_otj_ub26hik88xxb.png) 
+![Outlaws of Thunder Junction logo](https://i.ormos.uk/d7/33/d733746eebef85f56721c5adb238cbcb8cc9e0aa2056c03b193e5874bc0c8843.png)
 
 Preorder bundles for *Outlaws of Thunder Junction* are on sale right now in the *MTG Arena* Store. Check out what you get with each below, and then put in your preorder—each bundle has something you'll get immediately!
 
@@ -108,7 +108,7 @@ For those looking for specific cards on *MTG Arena*, we've broken down where you
 
 $49.99 USD
 
-![Oko Outlaws of Thunder Junction preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_oko_lie_setiawan_uaufeq123s16.webp) 
+![Oko Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/66/ae/66aebfa6f945194f9ec520578598b4417f8da8ce4a3953c0673bd55dc0b21dd3.webp)
 
 ![Oko, the Ringleader card](https://media.wizards.com/2024/otj/en_0d3e58f0c4.png) 
 
@@ -129,7 +129,7 @@ $49.99 USD
 
 $24.99 USD
 
-![Vraska Outlaws of Thunder Junction preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_vraska_lie_setiawan_ezawa83a3xui.webp) 
+![Vraska Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/61/5e/615e76adf72180b206579eeb5cd4be01dced2434420f40a74ca1d6b454688950.webp)
 
 ![Vraska, the Silencer card](https://media.wizards.com/2024/otj/en_00b909c6b1.png) 
 
@@ -152,7 +152,7 @@ $24.99 USD
 
 $14.99 USD
 
-![Kellan Outlaws of Thunder Junction preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_kellan_lie_setiawan_lwztgsolav55.webp) 
+![Kellan Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/54/d6/54d67f824bcfbb67e4b872c28a306ae08358c46a4ac18696f955755e26f40c9b.webp)
 
 ![Kellan, the Kid card](https://media.wizards.com/2024/otj/en_6f263481ca.png) 
 
@@ -172,7 +172,7 @@ $14.99 USD
 
 ## April 10 Streamer Event for *Outlaws of Thunder Junction*
 
-![A bare-chested Oko in his fedora looks out toward the audience beside the text: Outlaws of Thunder Junction Streamer Event, show up for a showdown, April 10 at 8 a.m. PT](https://media.wizards.com/2024/images/daily/1920x1080_WizLO_2566E_C09_OTJStreamerEventAnnounce_A_V01.webp) 
+![A bare-chested Oko in his fedora looks out toward the audience beside the text: Outlaws of Thunder Junction Streamer Event, show up for a showdown, April 10 at 8 a.m. PT](https://i.ormos.uk/d1/c8/d1c80187ea14ed888d1b1877b02e113185a3c8760d750cb0eb2c9509d8d2f080.webp)
 
 Get your first look at the new set in action live during the *Outlaws of Thunder Junction* Streamer Event beginning next Wednesday, April 10, at 8 a.m. Join your favorite *Magic* streamers as they open packs, discuss cards and mechanics, and play in matches on Twitch and YouTube!
 
@@ -180,7 +180,7 @@ Get your first look at the new set in action live during the *Outlaws of Thunder
 
 ## Announcing Remix Draft: Artifacts!
 
-[![Apples carved to look like skulls with the text, Artifacts across the Multiverse, Remix Draft, April 2–15](https://media.wizards.com/2024/images/daily/Remix%20Draft_1920x1080_Static_EN.webp)](https://web.archive.org/web/20240401000000/https://magic.wizards.com/news/mtg-arena/announcing-remix-draft-artifacts-on-mtg-arena) 
+[![Apples carved to look like skulls with the text, Artifacts across the Multiverse, Remix Draft, April 2–15](https://i.ormos.uk/6b/b5/6bb524793d2b185d766394d76f7e8b5ae0b66e9a82c4f1e1b4b5138dbc133915.webp)](https://web.archive.org/web/20240401000000/https://magic.wizards.com/news/mtg-arena/announcing-remix-draft-artifacts-on-mtg-arena)
 
 *MTG Arena* is introducing a new Draft format for you to try starting tomorrow, April 2, in the new event, Remix Draft: Artifacts. Remix Draft is an experiment built around a central mechanical theme: artifacts across the Multiverse.
 
@@ -188,7 +188,7 @@ Get the all the details on how the format works, the complete card list, and rew
 
 ## Saturday: April Best-of-One Qualifier Play-In
 
-[![Three firey goblins with the text, MKM Qualifier Play-In Best-of-One, Standard format, April 6. Best-of-Three Play-In April 12](https://media.wizards.com/2024/images/daily/PlayIn_1920x1080_Static_EN.webp)](https://magic.gg/events/qualifier-play-in) 
+[![Three firey goblins with the text, MKM Qualifier Play-In Best-of-One, Standard format, April 6. Best-of-Three Play-In April 12](https://i.ormos.uk/6d/84/6d8436a7d05ae86df7c3e7cab6fb17a56b8fa4124474a4ffbe6f3d68888699b2.webp)](https://magic.gg/events/qualifier-play-in)
 
 * * *
 
@@ -268,9 +268,9 @@ The April 2024 Ranked Season begins March 31 at 12:05 p.m. PT (UTC-08:00) and en
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 
-![Binding Negotiation card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_binding_negotiation_prbspc7wf0rz.webp) 
+![Binding Negotiation card style](https://i.ormos.uk/69/b3/69b37dbe114028619d7e2438726da86614800d21d70450993d56ed4a42189baf.webp)
 
-![Aven Interrupter card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_aven_interrupter_bdxrf2mgv6wu.webp) 
+![Aven Interrupter card style](https://i.ormos.uk/74/80/7480bea081bb4374fbdb6b5a7df9a5be7bd1d4eec9434404dca37f7d22c721cb.webp)
 
 * * *
 

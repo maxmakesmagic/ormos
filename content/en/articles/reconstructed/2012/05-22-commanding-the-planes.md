@@ -115,7 +115,7 @@ Looking toward the stained glass windows I glanced around for an alternative exi
 
 There's always a chance there might be a period of calm weather outside... but betting against acid rain is not a gamble many people have had success with.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc196_sec.jpg)
+![](https://i.ormos.uk/39/0d/390d84817505e86b690c154196a09952a141e853fd3a57eee0ce4e7fdc7240a5.jpg)
 
 [Secrets of the Dead](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secrets+of+the+Dead) | Art by [Karl Kopinski](https://web.archive.org/web/20120522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Karl+Kopinski%22%5D)
 
@@ -135,7 +135,7 @@ I tried to summon [Stoneforge Mystic](https://web.archive.org/web/20120522000000
 
 Opening the scroll, I quickly tried to memorize some of its contents. That might be one of my few chances to. Luck was on my side—it was a long list of creatures and spells. Hopefully it would give me some options to fight with.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc196_inf.jpg)
+![](https://i.ormos.uk/e2/3a/e23ae5d16e6a83ff07b1143bf15314ca53e0a7a4d0fb66076b4a1a1b9693c2f1.jpg)
 
 [Inferno Trap](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Trap) | Art by [Philip Straub](https://web.archive.org/web/20120522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Philip+Straub%22%5D)
 
@@ -296,7 +296,7 @@ I supposed I could be kind enough to oblige.
 
 The scroll I had been sent for unsurprisingly contained several powerful spells. Mages don't tend to hire Planeswalkers to find a scroll unless it is worth its weight in dragon's blood. The problem with powerful spells is that I was going to need to form enough mana bonds to cast them—and the long list of spells was woefully short on ways to quickly form additional mana bonds!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc196_rec.jpg)
+![](https://i.ormos.uk/70/ad/70ad4aa52ec764228a150927667368161e8fc1d22b1c33313b7b0588b5c288f2.jpg)
 
 [Recross the Paths](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recross+the+Paths) | Art by [Greg Hildebrandt](https://web.archive.org/web/20120522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Greg+Hildebrandt%22%5D)
 
@@ -306,7 +306,7 @@ Normally, I would reach into my robe and grip my collection of [Ravnica signets]
 
 Speaking of elves, the elves of Zendikar know a thing or two about mana as well. The various [Oracles of Mul Daya](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) are invaluable: their ability to see into the future of your mana bonds and aid you with accessing them not only provides you with more mana, but also clears up the future so you can focus on spellcasting.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc196_ora.jpg)
+![](https://i.ormos.uk/b6/1f/b61f708a794c7b038143ac0880d64c23336f077f6ddeb418dbdacf34427ee214.jpg)
 
 [Oracle of Mul Daya](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) | Art by [Vance Kovacs](https://web.archive.org/web/20120522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Vance+Kovacs%22%5D)
 
@@ -320,7 +320,7 @@ I focused, trying to planeswalk away—and quickly found the Nighthawk on me, it
 
 *Okay, now seriously, it's time to go.* 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc196_vam.jpg)
+![](https://i.ormos.uk/7c/a1/7ca16425aeac5591e3b56cd50ace3f37d3ab3e8ba6b51ed54c3df8acc67ea1bb.jpg)
 
 [Vampire Nighthawk](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk) | Art by [Jason Chan](https://web.archive.org/web/20120522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D)
 
@@ -336,7 +336,7 @@ I appeared, dropping down on my knees from the rough travel. The sound of gallop
 
 No, something about that place seemed familiar... I might have heard stories of the plane in whispers. Stories about an endless war between rival warrior hordes; a place that should be avoided unless you want to take sides in a perpetual fight that has lasted generations. The stories speak of a plane named Mongseng.
 
-![](http://media.wizards.com/images/magic/tcg/products/pc2/gcszz5kdkr_lg.jpg)  
+![](https://i.ormos.uk/8e/54/8e5493e0c61908bff47ce00191450c31a80860876fb8a26c4dd2511d4aca6279.jpg)
 
 Amid the galloping I heard an all-too-familiar sound: the displacement of air that accompanies planeswalking. My dark-cloaked enemy refused to give up pursuit.
 
@@ -346,7 +346,7 @@ That wasn't an option. I took the opportunity to try and learn more about who ex
 
 "I don't protect the scrolls. I protect *the* scroll*,*" my enemy continued, gesturing toward me. He continued, "Not interested in turning it over? Fine."
 
-![](http://media.wizards.com/images/magic/daily/rc/rc196_pe61iplef5.jpg)
+![](https://i.ormos.uk/5f/b6/5fb660f48f97e8c44a9f9897c16f8f1038c18638c20599b450e50d676eed49eb.jpg)
 
 Kharasha Foothills | Art by [Trevor Claxton](https://web.archive.org/web/20120522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Trevor+Claxton%22%5D)
 
@@ -366,7 +366,7 @@ Nails deposited in the ground by roughshod horses scattered as I impacted the ja
 
 I racked my brain for options as [Ryusei](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ryusei) drew closer, its stream of fire burning the clouds in its path. It was time to fight fire with frost—perhaps [Frost Titan](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) would help.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc196_fro.jpg)
+![](https://i.ormos.uk/71/e8/71e851b047ebe868335a7d41a45a8ec5dad1f05d4bccc81a50d94da2470b3121.jpg)
 
 [Frost Titan](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) | Art by [Mike Bierek](https://web.archive.org/web/20120522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Mike+Bierek%22%5D)
 
@@ -384,13 +384,13 @@ The fires raced toward me and I needed to tap into my planeswalking ability once
 
 Reality was being shaped anew.
 
-![](http://media.wizards.com/images/magic/tcg/products/pc2/aye2m5mvjh_lg.jpg)  
+![](https://i.ormos.uk/a0/93/a09365e126beae25c1ac22f8cb98e49398b9238de050059b48463fe459aaf87a.jpg)
 
 I could feel my imagination tapping into the sky, creating something out of nothing.
 
 The flames of the fire tempered at the freshly materialized [Conquering Manticore](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conquering+Manticore)'s wingbeat. The Manticore roared, stealing Kaalia's mind away from my foe. Both of them soared toward the enemy Planeswalker, and Kaalia's staff once again crackled—only this time the lightning summoning was in my favor. The genius [Niv-Mizzet](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+the+Firemind) answered her call, descending right at my enemy.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc196_hzh3japr5d.jpg)
+![](https://i.ormos.uk/68/fc/68fcf5e8eb100952ee8ca63be5bc7cb9cc69e1858beefa7f9fd34c7956c97ac3.jpg)
 
 Reality Shaping | Art by [Dan Scott](https://web.archive.org/web/20120522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Dan+Scott%22%5D)
 
@@ -406,7 +406,7 @@ Planeswalking takes a lot of energy out of you. Earlier, it felt like opening a 
 
 I focused, navigating through the eternities toward my target. It was time to head back to collect my reward at Aretopolis.
 
-![](http://media.wizards.com/images/magic/tcg/products/pc2/54lws2gj6o_lg.jpg)  
+![](https://i.ormos.uk/c9/8c/c98ca1a97dfff5fbca8d8cfd49954ef2ac51016d2867642e73da1ac3e5502627.jpg)
   
 
 Aretopolis—the scholar's refuge of [Kephalai](https://web.archive.org/web/20120522000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/1705). Here, mages gather to study magic in peace... well, *mostly* in peace*.* They certainly aren't above making deals with Planeswalkers from time to time.
@@ -415,7 +415,7 @@ I trod toward my destination and handed off the scroll to my client. No explanat
 
 As for me, I survived. But, like any perfectionist, my mind kept running through how I would improve the spells on that scroll for next time around.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc196_0ed33u3a0a.jpg)
+![](https://i.ormos.uk/b1/c9/b1c9245df5e02cbb4931715a42824c068b2e1eb60378647a9b05c391446f52f4.jpg)
 
 Aretopolis | Art by [Christopher Moeller](https://web.archive.org/web/20120522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Christopher+Moeller%22%5D)
 

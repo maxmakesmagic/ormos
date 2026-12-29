@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *The Lord of the Rings: Tales of Middle-earth™* arrives in *MTG Arena* on June 20, and you'll have a week and a half to [learn the cards](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-card-image-gallery), play with them (try them out in [Midweek *Magic*'s Phantom Sealed event, June 27–29](/en/articles/announcements/2022/03-16-this-week-in-midweek-magic#schedule)), and develop your strategies before the Arena Open: *The Lord of the Rings: Tales of Middle-earth* Limited kicks off! Compete July 1–2 to win up to $2,000 and an invitation to the August Qualifier Weekend!
 
-![Aragorn holding his magic sword with the phrase, reforge your position, across from him](https://media.wizards.com/2023/images/daily/zatiqoz03rlz.jpg) 
+![Aragorn holding his magic sword with the phrase, reforge your position, across from him](https://i.ormos.uk/98/09/98096103c5ed299cee5a997dd5932c935d114289dfcbf84677c106f621a26832.jpg)
 
 Before you embark on your epic journey, here are few important details about the Arena Open we need to cover:
 
@@ -83,7 +83,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 
 Everyone who enters will receive the Dragon Hoard sleeve:
 
-![Dragon Hoard sleeve entry reward in Arena Open](https://media.wizards.com/2023/images/daily/sleeve_dragon_hoard.png) 
+![Dragon Hoard sleeve entry reward in Arena Open](https://i.ormos.uk/9d/c3/9dc3760c67aa41be0863ee85f3d1181b02fb050ccb034bbb12adce5e0523ed55.png)
 
 ### Day 1 Event Details
 

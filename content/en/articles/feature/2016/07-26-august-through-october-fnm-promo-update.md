@@ -69,7 +69,7 @@ As if you need another reason to side with the Eldrazi. July was [Spatial Contor
 
 ![](http://media.wizards.com/2016/images/daily/QBLLRzefys.png)
 
-![Crumbling Vestige](http://media.wizards.com/2016/images/daily/QBLLRzefys.jpg)
+![Crumbling Vestige](https://i.ormos.uk/db/ab/dbab7942536b6c2dac7ae2ae34d8b199432019d9979e59ba81c2fa2048efd04c.jpg)
 
 [Crumbling Vestige](https://web.archive.org/web/20160726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Vestige) Promo | Art by [Jonas De Ro](https://web.archive.org/web/20160726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -79,7 +79,7 @@ The Eldrazi hits just keep on coming. Didn't the Gatewatch win? Yet here we are 
 
 ![](http://media.wizards.com/2016/images/daily/Js93NbVCHp.png)
 
-![Flaying Tendrils](http://media.wizards.com/2016/images/daily/c4rd4r7_Js93NbVCHp.jpg)
+![Flaying Tendrils](https://i.ormos.uk/34/7a/347ad4b34c0a299ec4144cdcf35b0e0aa3a03f8bf6c1de211813b3aff2b8544d.jpg)
 
 [Flaying Tendrils](https://web.archive.org/web/20160726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils) Promo | Art by [Svetlin Velinov](https://web.archive.org/web/20160726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -89,6 +89,6 @@ It can't be all Eldrazi all the time—at some point the heroes of the story wer
 
 ![](http://media.wizards.com/2016/images/daily/90zJv3mTob.png)
 
-![Rise from the Tides](http://media.wizards.com/2016/images/daily/c4rd4r7_90zJv3mTob.jpg)
+![Rise from the Tides](https://i.ormos.uk/35/24/352446d5d42f9252431ab6222b43ff563a12235035fecea8749cf88e0e07c3cd.jpg)
 
 [Rise from the Tides](https://web.archive.org/web/20160726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Tides) Promo | Art by [Lucas Graciano](https://web.archive.org/web/20160726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lucas+Graciano%22%5d)

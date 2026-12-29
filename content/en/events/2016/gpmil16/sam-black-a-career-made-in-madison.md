@@ -56,7 +56,7 @@ Watching Madison staple nineteenth-ranked Sam Black build his draft deck, I was 
 
 The [Rashmi, Eternities Crafter](https://web.archive.org/web/20161211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter) and *six* [Disappearing Act](https://web.archive.org/web/20161211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disappearing+Act) were different, but the shell was quite intact. Gain energy; stall the board while spending the energy; win the game with spent energy. (PS – He only played three of the counterspells. But man, what a great way to (a) trigger Rashmi on your opponents' turn, (b) return [Aether Theorist](https://web.archive.org/web/20161211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Theorist) to your hand for more energy later, and (c) actually hard-countering an opponent's spell to boot.) 
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil16_black_draft.jpg)
+![](https://i.ormos.uk/91/40/91400aeb690a15dd1fc05ddfc3fae3224666a7b758f88fbaa9b024a9090adf39.jpg)
 
 "It's one of the decks I like," Black said. "It's one of the better decks in the format."
 
@@ -68,7 +68,7 @@ This cerebral approach to the game, combined with barely paralleled success, is 
 
 Sam Black's name is synonymous to the world with Madison *Magic*, but it wasn't always that way. Black was a relative late-comer, and had to ingratiate himself to [the original crew](/en/events/2016/gpmil16/matt-severa-three-time-champion-and-madison-mainstay) well before he found his success through currently thirteen Grand Prix Top 8s, multiple Pro Tour Top 8s, and one car. 
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil16_black1.jpg)
+![](https://i.ormos.uk/8a/ec/8aec73624e9c1dc04aa4c93446265570ccfafbfc9174770a109901acdbe7023c.jpg)
 
 "I went to college in a small town between Madison and Chicago—in the middle of nowhere, really." Black continued, "The kind of place where no one ever leaves the campus, you know? So I played a lot of casual multiplayer, but wasn't playing in tournaments very much."
 
@@ -80,7 +80,7 @@ Though that sounds insular, which it admittedly was, from their perspectives, it
 
 Black insists that during the course of a year or so, "I went 33-3" at these spillover drafts. "And I was like, ‘Guys, Come on.'" He shrugged and smirked, while giving that head-tilt side-eye he gives. See for instance:
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil16_black_eye.jpg)
+![](https://i.ormos.uk/88/9d/889d80d64307b36e03c83f83ae510af21e0e2010679f1ed09c2542a37e30630f.jpg)
 
 When reached for comment, Sullivan responded: "I will not comment on what record he might have had during that period." \[Sullivan side-eye\]
 
@@ -96,7 +96,7 @@ After his initial humps, Black endeared himself to the group. Soon the success b
 
 But whatever the causality, not *too* long after that, basically, [Sam Black won a car](/en/articles/event-coverage/undated/sam-black-crosses-the-finish-line). 
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil16_black_car.jpg)
+![](https://i.ormos.uk/48/36/4836546f6bba91f6a582c3e7b158dc00e48afb1f7093c67bab73ba973a60cef7.jpg)
 
 The rest is history.
 
@@ -104,7 +104,7 @@ Yesterday, we looked at the Madisonians in the beginning, then buttressing [Mike
 
 As luck would have it, about this time, Pro Tour *Fate Reforged* Finalist Justin Cohen sauntered up and sat down with us. Though a Madisonian well into the past, he was known for too long as "Sam Black's roommate"—now merely vestigial nomenclature. 
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil16_black_cohen.jpg)
+![](https://i.ormos.uk/78/28/7828d13d1e829ca46b1328b9302d3a95584093e34babbf6d4f0d5ac8ce9987ae.jpg)
 
 The two talked about how recently Madison has become more divided. Now that the East side of town has their store and the West side has theirs, it's more stratified.
 
@@ -114,7 +114,7 @@ But, as we alluded to earlier, the thing that still brings all of Madison togeth
 
 It's ballooned over the years, and if you aren't one of the 40 players to be there when the queues fire at 10 am, well, no one feels bad for you if you have to wait until 1 pm for the next one to fire.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil16_black_severa_cohen.jpg)
+![](https://i.ormos.uk/ab/87/ab8713562407f21cdb00d37b5afa273a5ab721cae493a0bdc6c50b0e5b560489.jpg)
 
 That semiannual event is one of the two big unifiers in the greater Wisconsin community. Cohen mentioned the other: "Jasper."
 
@@ -126,7 +126,7 @@ Jasper Johnson-Epstein is one of the crew who many would describe as past, prese
 
 As far as the future goes, Song, Johnson-Epstein, and Grand Prix Miami winner, Daniel Cecchetti were mentioned names. "And definitely Louis; he's right on the edge," Black mentioned. "Louis Kaplan. he was an Iowa guy, playing with McClain. He got married moved to Madison ... definitely under three years ago." They said he's definitely a player to watch. "He's disciplined, and he wants it."
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil16_black_kaplan.jpg)  
+![](https://i.ormos.uk/97/8f/978feb1ddd2d9f77a4ee887b2d990036b40d92eeec0641b6773b06c0bfd8eb04.jpg)\
 *Louis Kaplan* 
 
 "And don't forget Tenjum," Cohen said. Andrew Tenjum has had great success on the SCG Circuit, and has brewed at least three decks in just the last year or two that completely changed the worldwide metagame. "White-Blue Eldrazi in Modern, Red-White Vehicles in Standard." Black said.
@@ -135,4 +135,4 @@ So even though the community is more split than earlier, it still reflects the d
 
 And if Severa can wait 17 years to see his greatest success at the Pro level, and if Black could take years to get to the practice level he needed to push forward, who's to say what's next for the Madison *Magic* players, both new and old? 
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil16_black_portrait2.jpg)
+![](https://i.ormos.uk/d2/b7/d2b75f0f398eaf84a9a18e3d4ecf3011b9f680dbf14dd3820447c6d74b7925a5.jpg)

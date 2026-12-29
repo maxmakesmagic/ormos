@@ -83,7 +83,7 @@ I’m pretty happy that we haven’t really had to change much of anything since
 
 It did not take long—a few big names did say no along the way, but the first person I asked was Luis Scott-Vargas. I knew about his love for Vintage so I was pretty sure he would jump at the idea, and he did. With him on board it was clear to everyone I asked that the league would be a pretty big deal and lots more people were excited to join.
 
-![](http://media.wizards.com/2015/mtgo/ScottVargas_Luis.jpg)
+![](https://i.ormos.uk/9b/5d/9b5ddecd11c9f8b19238fc3afdb068fafcc6e582a7de5f1d06f5a9c7dc0c0984.jpg)
 
 Honestly, the biggest piece of the groundwork probably came before that. I had the idea, but I didn’t know how to actually execute and handle all the logistics required to make a good show until I hooked up with the folks at [Shotgun Lotus](https://twitter.com/shotgunlotus)—a Seattle-area video production company that was doing a fairly innovative stream for their Vintage Rotisserie Draft series. Those guys—Paul Waite, Steven Birklid, Josh Monks, and Jesse Wilke in particular—handle the graphics and the technical side of the production really well.
 
@@ -137,7 +137,7 @@ Kibler. I asked him about Vintage Super League, but Vintage is just not a format
 
 Who knows what these guys will come up with! For me that’s a lot of the fun. [Pro Tour *Dragons of Tarkir*](/en/articles/event-coverage/undated/pro-tour-dragons-of-tarkir), in Brussels, will certainly define a lot of the metagame for the early weeks, but this Standard looks pretty open and interesting to me so we’ll have to wait and see where it goes from there.
 
-[![](http://media.wizards.com/2015/images/daily/Logo_ProTour_DTK.png)](/en/articles/event-coverage/undated/pro-tour-dragons-of-tarkir)
+[![](https://i.ormos.uk/7f/d7/7fd756ebb45daeb5ef040ef02deff45f3a7b68aa54f9f2513ced442beecad965.png)](/en/articles/event-coverage/undated/pro-tour-dragons-of-tarkir)
 
 * * *
 
@@ -157,6 +157,6 @@ I’m really tempted by Cube (I picture every show starting with a draft), but L
 
 Don’t forget to watch the Vintage Super League playoffs tomorrow! There are actually three Super League shows in the next eight days as the Vintage Super League Semifinals are Tuesday April 21, the Finals are on a special Sunday edition of Vintage Super League on the 26th, and the Standard Super League makes its debut next Tuesday, on the 28th. Should be a fun week!
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep11_img1.jpg)
+![](https://i.ormos.uk/cd/85/cd8563bb09b9d22cd6ce9588944395d3d3fb993e2dc02f6bd9a4fbcea2b2ab3a.jpg)
 
 Thanks to Randy for the interview! Get psyched for the Standard Super League by watching past episodes of the Vintage Super League on [twitch.tv/magic](http://www.twitch.tv/magic/profile).

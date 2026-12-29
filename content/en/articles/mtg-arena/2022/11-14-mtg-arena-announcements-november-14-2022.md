@@ -70,7 +70,7 @@ Why the move to Mondays? It's to better sync up with the new release schedule, w
 
 ## *The Brothers' War* Is Out Tomorrow!
 
-![The Brothers' War logo](https://media.wizards.com/2022/images/daily/logo_bro_850x305.png) 
+![The Brothers' War logo](https://i.ormos.uk/eb/5a/eb5a09557d791631686b77ae800dfdd368e9d7b93bf5497b9fda445dd8ba6cff.png)
 
 The buildup has been intense for the latest set, with [new card reveals](/en/articles/card-image-gallery/2022/11-01-the-brothers-war-card-image-gallery) and the unfolding crisis on Dominaria in [the latest *Magic* stories](https://web.archive.org/web/20221114000000/https://magic.wizards.com/en/story), not to mention the excitement of [the recent *Magic* 30 event](/en/articles/announcements/2022/10-30-what-happened-at-magic-30).
 
@@ -78,7 +78,7 @@ Now, the wait is coming to an end—but is it the end of Dominaria, too? *The Br
 
 ## *MTG Arena* Store Bundles
 
-![Rare and mythic rare wildcards from MTG Arena](https://media.wizards.com/2022/images/daily/wildcard_stacked.png) 
+![Rare and mythic rare wildcards from MTG Arena](https://i.ormos.uk/1e/a1/1ea1570f7f666234c9a52479443dc34a091a801df1c41005f25f3105c5e5d460.png)
 
 Finish those dream decks you've been building with the help of the new Wildcard Bundles coming to the *MTG Arena* Store. As we talked about in [the latest State of the Game article](/en/articles/mtg-arena/2022/11-09-mtg-arena-state-of-the-game-the-brothers-war), you'll find two bundles available, and each can be purchased up to ten times. 
 

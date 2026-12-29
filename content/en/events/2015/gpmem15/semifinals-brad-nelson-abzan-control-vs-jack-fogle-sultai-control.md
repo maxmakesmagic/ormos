@@ -72,7 +72,7 @@ Eventually, Nelson had a third [Siege Rhino](https://web.archive.org/web/2015022
 
 With [Kiora, the Crashing Wave](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave) in play and another [Dig Through Time](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), Fogle was never out of cards as he methodically made Beast tokens to break Nelson down.
 
-![](http://media.wizards.com/2015/events/gpmem15/SF-Nelson.jpg)  
+![](https://i.ormos.uk/ac/03/ac03a9a344c5ef5300882ba05d6cb6fae2a5c8714d7b7d33f176551e8c7c58e5.jpg)\
 *Brad Nelson's sideboard plan carried the day, but Jack Fogle's unexpected Sultai Control deck but the brakes on things.* 
 
 The second game was another careful affair, with Nelson trying to get his mana online early off [Courser of Kruphix](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix). Fogle used [Hero's Downfall](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to slow things down, and Nelson was forced to use [Abzan Charm](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) to draw into his fourth land.
@@ -83,7 +83,7 @@ The next attack drew a [Satyr Wayfinder](https://web.archive.org/web/20150222000
 
 But 3 life was a dangerous total, as Nelson dug in with [Abzan Charm](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) again to find a [Siege Rhino](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) to finish the job against a tapped out Fogle.
 
-![](http://media.wizards.com/2015/events/gpmem15/SF-Fogle.jpg)  
+![](https://i.ormos.uk/63/b6/63b621afb23255c8b8605feb8373bfc1dbb7016b096b6c1545ef9955c15afdde.jpg)\
 *Jack Fogle was never without cards in hand, even if his mana was sometimes unavailable for them.* 
 
 The third game started like the other two with volleys of [Thoughtseize](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) trading off for key cards. Ashiok, [Nightmare](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) Weaver stole one [Siege Rhino](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) from Nelson, but Fogle missed finding his fourth land on time. Going the Rhino route, Fogle cast the dominating creature in lieu of exiling more things with his Planeswalker.

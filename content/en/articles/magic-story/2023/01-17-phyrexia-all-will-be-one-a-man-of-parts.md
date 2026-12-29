@@ -66,7 +66,7 @@ Exempt from these endless cycles were those chosen from the armored legions of t
 
 So it was no surprise to Tezzeret when the twin centurions standing watch over the front gate didn't flinch when the Planar Bridge fractured, then tore open the hallowed space in front of them. He was once again on the accursed plane of New Phyrexia, the charred endoskeleton of Rona in his arms.
 
-![](https://media.wizards.com/2022/images/daily/RT408aUBe2.jpg)
+![](https://i.ormos.uk/64/3d/643d7cfdfcff01f6e040c0ae19876f023dc05155f78ab6d1860fb7b84a3e1d47.jpg)
 
 Art by: [Camille Alquier](https://web.archive.org/web/20230117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Camille%20Alquier%22])
 
@@ -126,7 +126,7 @@ Tezzeret's vision dimmed. He'd gone too long without his treatments in Kuldotha,
 
 The air was cold and wet and smelled of oil. Tezzeret's eyes shot open. Tentacle-like cables were coiled around his legs and arms, locking him into place. Looming over his head was an iridescent orb, pincers of hardened quicksilver jutting out from its sides like the legs of a mechanical spider.
 
-![](https://media.wizards.com/2022/images/daily/Kgq4ndJzWm.jpg)
+![](https://i.ormos.uk/a0/4f/a04f4662056db8f2ef63f06732ff196770f3f09e0a6d9d692dd9646a8bcf459f.jpg)
 
 Art by: [Sarah Finnigan](https://web.archive.org/web/20230117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Sarah%20Finnigan%22])
 
@@ -144,7 +144,7 @@ The door at the far end of the laboratory slid open with an almost imperceptible
 
 A body of darksteel. Cold. Indestructible. Invincible. Something welled in Tezzeret's chest, overcoming even the constant burn of the Planar Bridge against his flesh. Was it hope? Not at all. Such a delusion was fine for simpletons; Tezzeret had no use for it. What he had was *clarity*. There was nothing like desperation to renew one's conviction, to harden one's resolve.
 
-![](https://media.wizards.com/2022/images/daily/I7SkdnM8lx.jpg)
+![](https://i.ormos.uk/c5/23/c52381030210562993bbe03332780c7fcbda6346f63301f9a1458bfeb8c0584b.jpg)
 
 Art by: [Zezhou Chen](https://web.archive.org/web/20230117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Zezhou%20Chen%22])
 
@@ -202,7 +202,7 @@ It had been so long since Tezzeret had initiated contact with a telemin that he 
 
 Beholding Jin-Gitaxias standing over his body through the transparent wall of the scrapchief's prison, Tezzeret aimed a single hit onto the glass with the creature's sharpened upper jaw. He struck it again and again, each time widening the fracture until the tank exploded in a hail of shrapnel.
 
-![](https://media.wizards.com/2022/images/daily/VqrZrRev5t.jpg)
+![](https://i.ormos.uk/ce/c1/cec1a90f6b8bcd196b66a701b931a9558379fce6ded58f667279aba88338c8ef.jpg)
 
 Art by: [Billy Christian](https://web.archive.org/web/20230117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Billy%20Christian%22])
 
@@ -334,7 +334,7 @@ Tezzeret groaned and attempted to planeswalk away. But his mind was too scramble
 
 "Tamiyo," the Nezumi continued. "Tell me where she is." He raised a control rod, using it to command the drone to lower. "Is she . . . dead?" With a click, the cannon chamber loaded with another shot trained on Tezzeret's head. "Tell me now!"
 
-![](https://media.wizards.com/2022/images/daily/HZbRbiG8AP.jpg)
+![](https://i.ormos.uk/f7/d5/f7d5384e1238c3527433281e03624f2147787bb11ced43f1a0d26931a40636da.jpg)
 
 Art by: [Simon Dominic](https://web.archive.org/web/20230117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Simon%20Dominic%22])
 

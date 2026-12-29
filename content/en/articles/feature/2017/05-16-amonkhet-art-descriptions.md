@@ -67,8 +67,8 @@ So let's take a look at some of that art blown up beyond card size and the art d
 
 **Insult // Injury**
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170516_Insult_Lucas_Graciano.jpg)  
-![Insult // Injury](http://media.wizards.com/2017/images/daily/FEAT20170516_Injury_Lucas_Graciano.jpg)
+![](https://i.ormos.uk/ec/62/ec62ab1395d840ca76de0a574be414f7abf6b99a8a661309c233a6a79491b571.jpg)\
+![Insult // Injury](https://i.ormos.uk/4c/2d/4c2df74afe7ac9f087871d5bd9663e52b7137054168b7d1e6fe4a1282b43c6a8.jpg)
 
 [Insult // Injury](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insult+%2F%2F+Injury) | Art by [Lucas Graciano](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Lucas+Graciano%22%5d)
 
@@ -102,7 +102,7 @@ Mood: These words have the power to harm.
 
 **Protection of the Hekma**
 
-![Protection of the Hekma](http://media.wizards.com/2017/images/daily/FEAT20170516_Protection_of_the_Hekma_Ryan_Alexander_Lee.jpg)
+![Protection of the Hekma](https://i.ormos.uk/48/4c/484c67906429fbfeb926586be6dc43b00902870cf5d08c7de0937f23325034a1.jpg)
 
 [Protection of the Hekma](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protection+of+the+Hekma) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -120,7 +120,7 @@ Mood: Contrast of danger outside and safety inside.
 
 **Lay Claim**
 
-![Lay Claim](http://media.wizards.com/2017/images/daily/FEAT20170516_Lay_Claim_Chris_Rallis.jpg)
+![Lay Claim](https://i.ormos.uk/b7/35/b735151f9ccb457634d5c978c865dd77a0b86f5881bb91d1010abf8aa65e9a8d.jpg)
 
 [Lay Claim](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+Claim) | Art by [Chris Rallis](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 
@@ -140,7 +140,7 @@ Mood: What mortals think is huge is mere child's play to a god.
 
 **Divert**
 
-![Divert](http://media.wizards.com/2017/images/daily/FEAT20170516_Divert_Igor_Kieryluk.jpg)
+![Divert](https://i.ormos.uk/1b/74/1b74004d4a601c9702957cc0d8fd7c164fdef37cdf7dbc570589a46d930df030.jpg)
 
 [Divert](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divert) | Art by [Igor Kieryluk](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Igor+Kieryluk%22%5d)
 
@@ -158,7 +158,7 @@ Mood: Awesome power that defies nature.
 
 **Mind Twist**
 
-![Mind Twist](http://media.wizards.com/2017/images/daily/FEAT20170516_Mind_Twist_Igor_Kieryluk.jpg)
+![Mind Twist](https://i.ormos.uk/aa/e2/aae29400ad4348f9f7360a6c959064c88561e3c90c28db5ef652e0198a7a4eb9.jpg)
 
 [Mind Twist](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) | Art by [Igor Kieryluk](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Igor+Kieryluk%22%5d)
 

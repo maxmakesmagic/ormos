@@ -72,7 +72,7 @@ Think about it we did. And we came up with some wild, exciting stuff.
 
 Announcing *Modern Horizons*, the first set designed to skip Standard legality and aim straight for Modern.
 
-![MH1 Logo](https://media.wizards.com/2019/images/daily/sya2Zzvpnb.png)
+![MH1 Logo](https://i.ormos.uk/7f/18/7f1801f7aa18dd798e5fb95ad0151b76210ba01e277d2220a8ca42861be1c2f8.png)
 
 Releasing June 14, *Modern Horizons* contains 249 new-to-Modern cards (254 total), with a mix of reprints not yet legal in Modern, and new cards that celebrate both Modern and *Magic*'s rich history. *Modern Horizons* will release on *Magic Online* June 13.
 

@@ -234,7 +234,7 @@ Day Two begins with a single round of utter carnage. The 48 surviving teams from
 
 That's right—sixteen straight knockout fights to start Day Two. *Morning!*
 
-![](http://media.wizards.com/2016/images/daily/OP_RICH_20161115_Knockout.png)
+![](https://i.ormos.uk/fd/30/fd3066dde64eab1468d05694bf3e413a788dc34a1048fa1483e6990dd04d898a.png)
 
 Once that slugfest is out of the way, there'll be four teams left standing in each group. Next up comes three rounds of group play. The top seed plays the bottom seed, with the middle two playing each other. From then on, it's result-dependent for who goes on to play who. The two winners face off, and the two losers do the same. In the winners' bracket, whichever team gets to 2-0 advances to the next stage of the competition, and has nothing to do in the final round of group play—they're just through. In the losers' bracket, it's back into desperation mode, with the winner staying alive and the loser (now at 0-2) heading for the exit. The two remaining teams in the group (both at 1-1), play each other in the final round of group play, to decide who joins the 2-0 team in the next phase, and who joins the 0-2 team in being shown the door.
 

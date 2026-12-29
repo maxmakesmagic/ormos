@@ -121,17 +121,17 @@ How exactly does this work out? Let me walk you through it.
 
 When you sit down on Prerelease day, you're going to get handed a Prerelease Pack. You'll either get an Urza one:
 
-![Urza Prerelease Pack](https://media.wizards.com/2022/images/daily/en_2iNAomWgHY.png)
+![Urza Prerelease Pack](https://i.ormos.uk/e6/9c/e69cb2496e086568220b313a09e762c485c92500408862194c92f6110792b5a2.png)
 
 Or a Mishra one!
 
-![Mishra Prerelease Pack](https://media.wizards.com/2022/images/daily/en_2iNAomWgGY.png)
+![Mishra Prerelease Pack](https://i.ormos.uk/e9/2e/e92ef318d906a0decc16085d896d20a32b0c24f4fa6333c67ae44a06455e1445.png)
 
 Now, there's no gameplay difference between what you open—no extra themed cards or the like. There are some fun cosmetic ones to keep an eye out for, but don't stress it too much.
 
 While there are many things in here, like a spindown d20 for tracking your life total and a fun little insert with some information and tips, the most important things are going to be these six Draft Boosters:
 
-![The Brothers' War Draft Boosters](https://media.wizards.com/2022/images/daily/en_827DNbwy23.png)
+![The Brothers' War Draft Boosters](https://i.ormos.uk/25/c5/25c5810302cd66fdb06cf861459ed2c73b171bd72448139dc6c2bc40b431f9d4.png)
 
 You're going to open them all and end up with a stack of cards. There will also be a stamped Prerelease card inside you can play, too—make sure to pull that one out. Then you're going to build a deck.
 
@@ -172,7 +172,7 @@ As a general rule for Limited—and this is just a guideline—I'd look to play 
 *   5 Mana 1–3
 *   6+ Mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 Once you have those figured out, go ahead and add in your noncreature spells. You will probably want to play all your removal spells to deal with your opponents' creatures. Beyond that, it's nice to have ways to pump up your creatures at instant speed and ways to draw cards. But you can season to taste depending on what you think might work well in your deck.
 

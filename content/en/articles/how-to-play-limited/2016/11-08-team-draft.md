@@ -86,7 +86,7 @@ Mechanically speaking, team draft is the same as a regular draft, except it's wi
 
 The main difference is that instead of each person playing for themselves, it's a team game. This is very different than what you are used to when you sit down at a regular draft table.
 
-![Maulfist Squad](http://media.wizards.com/2016/images/daily/cardart_KLD_Maulfist-Squad.jpg)
+![Maulfist Squad](https://i.ormos.uk/76/55/7655520708f2c4d738962f9e1402e14a8ffef13f6115e75f23ec3117f1ab3fb9.jpg)
 
 [Maulfist Squad](https://web.archive.org/web/20161108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maulfist+Squad) | Art by [Matt Stewart](https://web.archive.org/web/20161108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Stewart%22%5d)
 
@@ -116,7 +116,7 @@ This is where Team Draft is different. Way different.
 
 In Team Draft, you and your teammates *will* play against each of the other players on the opposing team. That's right: you are *guaranteed* to play against every player on the other team. So that big bomb that you passed? You and your teammates are *much* more likely to play against it—to the extent that it's better to just cut it and not let your opponents have it.
 
-![Minister of Inquiries](http://media.wizards.com/2016/images/daily/cardart_KLD_Minister-of-Inquiries.jpg)
+![Minister of Inquiries](https://i.ormos.uk/3a/8b/3a8bba735644a170ca49f49b7e9676daac89dbc2e56d7b15c15f04f41a8a46a0.jpg)
 
 [Minister of Inquiries](https://web.archive.org/web/20161108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Inquiries) | Art by [Dan Scott](https://web.archive.org/web/20161108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 

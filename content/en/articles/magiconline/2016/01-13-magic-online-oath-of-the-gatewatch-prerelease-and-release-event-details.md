@@ -71,9 +71,9 @@ render_recovery: []
 ---
 *Oath of the Gatewatch* Prerelease Events come to *Magic Online* beginning Friday, January 29!
 
-![](http://media.wizards.com/2015/images/daily/qo6zt8dtty_EN.png)
+![](https://i.ormos.uk/cd/ca/cdca08818da072b66cfadb41ce928fb488c177da63ce3f6b2f2b8bcb0d329df2.png)
 
-![](http://media.wizards.com/2015/images/daily/D5np80NlZx.png)
+![](https://i.ormos.uk/d3/48/d348633f9a812c74b06e0bac5a5124995a72da2bf0d3167466d48633d0680f58.png)
 
 **Prerelease Events—Friday, January 29–Monday, February 1**
 
@@ -92,7 +92,7 @@ render_recovery: []
 
 # *Oath of the Gatewatch* Participation Avatar
 
-![](http://media.wizards.com/2015/mtgo/avatar_kozilek_the_great_distortion.png)  
+![](https://i.ormos.uk/53/33/53332480a3b75cd4716a8043b410dc04c6eaad963fcc0a37535ec2a7b0337d8e.png)\
  Kozilek, the Great Distortion
 
 Participate in any Prerelease or Release Event to earn the avatar above!

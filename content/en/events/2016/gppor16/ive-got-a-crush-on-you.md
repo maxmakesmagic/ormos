@@ -71,7 +71,7 @@ It also has a combo lock available to it in the form of [Crush of Tentacles](htt
 
 If they don't have an instant way to deal with your [Den Protector](https://web.archive.org/web/20160814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) they just lose." 
 
-![](http://media.wizards.com/2016/events/gppor16/Cody-Lingelbach.jpg)  
+![](https://i.ormos.uk/c7/14/c714e2d6cd667ae95165e5e237fff8aea3309027f47a4e4f7d324a0074ff6393.jpg)\
 *Cody Lingelbach* 
 
 The deck is flexible, able to take one of a number of routes to victory, though it can never entirely forget its ramping roots. 

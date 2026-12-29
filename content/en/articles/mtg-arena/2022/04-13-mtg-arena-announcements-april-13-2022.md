@@ -78,7 +78,7 @@ $49.99/€49.99
 
 *   Elspeth Resplendent sleeve (available at purchase)
 
-    ![Elspeth Resplendent sleeve](https://media.wizards.com/2022/images/daily/gu7a6bvd5rc_elspeth_resplendent_sleeve.png)
+    ![Elspeth Resplendent sleeve](https://i.ormos.uk/71/46/7146523b8d84978bf9ddc08f77fd634aa9b47f1dc438b17f43eb039a8803a83f.png)
 
 *   50x *Streets of New Capenna* packs (granted upon set release)
 *   1x Elspeth Resplendent card (granted upon set release)
@@ -90,11 +90,11 @@ $49.99/€49.99
 
 *   Ob Nixilis, the Adversary sleeve (available at purchase)
 
-    ![Ob Nixilis standing proudly over his defeated enemy, Xander](https://media.wizards.com/2022/images/daily/3xudr4w4snx_ob_nixilis_sleeve.png)
+    ![Ob Nixilis standing proudly over his defeated enemy, Xander](https://i.ormos.uk/f8/b9/f8b97c24c822e509460204940987678b46104a68dd05a901b061ae74ffea5ffb.png)
 
 *   Construct pet (available at purchase)
 
-    ![Blue griffon-like construct pet holding a glowing yellow orb](https://media.wizards.com/2022/images/daily/juwtgqsj4fg_construct_pet.jpg)
+    ![Blue griffon-like construct pet holding a glowing yellow orb](https://i.ormos.uk/69/c6/69c609925c57ef02fe8bba6c3fd78392b1f2649b03678d364989421095fb925e.jpg)
 
 *   Set Mastery Pass (granted upon set release)
 *   3x Player Draft Tokens (granted upon set release)
@@ -116,13 +116,13 @@ Express yourself with a full cosmetic outfitting of your decks by associating av
 
 Assign an avatar, pet, and card sleeve to a deck by going to **Decks** and picking your deck. Select **Edit Deck** and look for the bar graph in the upper right. Select it to enter **Deck Details** and you're there!
 
-![Deck Details scene with options to add an avatar, a pet, and a card sleeve to a deck](https://media.wizards.com/2022/images/daily/sp8s47eduhd.jpg)
+![Deck Details scene with options to add an avatar, a pet, and a card sleeve to a deck](https://i.ormos.uk/fa/bc/fabc9b6392d4947ed3f3a4ff9fbaf2bbd703d63821ee825a48c3c3785b76ac77.jpg)
 
 # This Weekend: Arena Open Historic
 
 The next Arena Open kicks off this Saturday, April 16. This two-day event will feature competition in the Historic format, and all participants will receive the Neon Samurai card sleeve:
 
-![](https://media.wizards.com/2022/images/daily/sleeve_neon_samurai.png)
+![](https://i.ormos.uk/66/28/66281170583101e13e819d807b93504b086127bb412dbe6b0d622c35f7ce76fd.png)
 
 Check out the [Arena Open page](/en/articles/feature/2022/03-30-april-2022-arena-open-historic) details!
 

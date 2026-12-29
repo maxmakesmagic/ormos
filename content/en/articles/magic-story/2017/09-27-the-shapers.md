@@ -84,7 +84,7 @@ The beastmasters forget that we were here before them, though they once knew. Th
 
 We are mighty, but we used to be so much more.
 
-![Kopala, Warden of Waves](http://media.wizards.com/2017/images/daily/cardart_XLN_Kopala-Warden-of-the-Waves.jpg)
+![Kopala, Warden of Waves](https://i.ormos.uk/a7/7f/a77f5c570d826862bc91bcb1f10171a1f7f980ea219001b7cdd29b602ed04168.jpg)
 
 [Kopala, Warden of Waves](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kopala%2C+Warden+of+Waves) | Art by [Magali Villeneuve](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bMagali%5d+%5bVilleneuve%5d)
 
@@ -100,7 +100,7 @@ There is no use in "what-ifs." I am a Shaper, and it is the only path I will eve
 
 That is why I am floating here, in the mystical waters of the Primal Wellspring, meditating. Tishana, my mentor, is here with me, guiding me, though her body is sitting in the canopy far above.
 
-![Primal Wellspring](http://media.wizards.com/2017/images/daily/cardart_XLN_Primal-Wellspring.jpg)
+![Primal Wellspring](https://i.ormos.uk/a0/cb/a0cb23306db7d5b92b01fd98d7df991da528d94135191f8086bbe7fbd8a84204.jpg)
 
 [Primal Wellspring](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Wellspring) | Art by [John Avon](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJohn%5d+%5bAvon%5d)
 
@@ -120,7 +120,7 @@ My eyes open, and my body returns to me. I swim down to the river bottom, kick o
 
 Tishana steps down a path of curving branches, which bend to deposit her gently on the bank. Her posture is stooped, her features wizened. She is the eldest of our people, old enough to remember when many of the trees in this glade were saplings.
 
-![Tishana, Voice of Thunder](http://media.wizards.com/2017/images/daily/cardart_XLN_Tishana-Voice-of-Thunder.jpg)
+![Tishana, Voice of Thunder](https://i.ormos.uk/21/e1/21e1d8c6a1304d5206b4612e5840532b23574b4e1d20d85d8974ff15f6d44603.jpg)
 
 [Tishana, Voice of Thunder](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tishana%2C+Voice+of+Thunder) | Art by [Anna Steinbauer](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bAnna%5d+%5bSteinbauer%5d)
 
@@ -152,7 +152,7 @@ Tishana inclines her head. I bow.
 
 "Shaper Kumena," says Tishana. "How fortunate that the Great River has brought you here."
 
-![Overflowing Insight](http://media.wizards.com/2017/images/daily/cardart_XLN_Overflowing-Insight.jpg)
+![Overflowing Insight](https://i.ormos.uk/f4/a5/f4a5fa4573929162d22b6cd040af5aeb4bbdda64cac2c687b1cbdbf7f2aadcd5.jpg)
 
 [Overflowing Insight](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overflowing+Insight) | Art by [Lucas Graciano](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bLucas%5d+%5bGraciano%5d)
 
@@ -204,7 +204,7 @@ Tishana remains calm. She is firm, unafraid, unflinching. Another what-if crosse
 
 "Remind us, Kumena, why outsiders finding Orazca would be our doom."
 
-![Spires of Orazca](http://media.wizards.com/2017/images/daily/cardart_XLN_Spires-of-Orazca.jpg)
+![Spires of Orazca](https://i.ormos.uk/ed/63/ed63e7f412d0df7d5d013ac8ad5840d66bdb32d1853267fd3c121fb53aa84b2e.jpg)
 
 [Spires of Orazca](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spires+of+Orazca) | Art by [Yeong-Hao Han](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bYeong-Hao%5d+%5bHan%5d)
 
@@ -266,7 +266,7 @@ Tishana shakes her head.
 
 "Stay here," says Tishana. "I need you to rally our people and be ready to move. If Kumena takes Orazca—if anyone does—it may take all of us to win it back."
 
-![Shapers' Sanctuary](http://media.wizards.com/2017/images/daily/cardart_XLN_Shapers-Sanctuary.jpg)
+![Shapers' Sanctuary](https://i.ormos.uk/1d/ef/1def05014f5ff7d17f78ac5852615128ff07b58fa6c04cd22b70a8f4db6b72f0.jpg)
 
 [Shapers' Sanctuary](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapers%27+Sanctuary) | Art by [Zezhou Chen](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bZezhou%5d+%5bChen%5d)
 
@@ -314,7 +314,7 @@ In front of me spreads the great expanse of the ocean. It is beautiful, baleful,
 
 I subsume his spell with magic of mine own. My waves pull the enemy ships close, and my rain slaps their sails.
 
-![River's Rebuke](http://media.wizards.com/2017/images/daily/cardart_XLN_Rivers-Rebuke.jpg)
+![River's Rebuke](https://i.ormos.uk/e7/86/e7863b72f8003092f9b4a7ed5d6973e8c6063b6c60ec6ee52bb0fbb262d4840f.jpg)
 
 [River's Rebuke](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River%27s+Rebuke) | Art by [Raymond Swanland](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bRaymond%5d+%5bSwanland%5d)
 

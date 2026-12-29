@@ -67,7 +67,7 @@ But there's another side to the Top 8 of a Pro Tour, and it's one that didn't es
 
 "We're in the Top 4 of a Pro Tour, how can you not be happy?" McLaren replied rhetorically. 
 
-![](http://media.wizards.com/2014/events/ptktk/sf_mclaren_sigrist.jpg)
+![](https://i.ormos.uk/bb/17/bb170a9b0b636756797b6f2177a405acc7d4149d6cf288cdc617657b458a9324.jpg)
 
 *While both players were happy to have come this far, the tournament wasn't over yet and both had their eyes on the trophy.* 
 
@@ -83,7 +83,7 @@ That is, until [Goblin Rabblemaster](https://web.archive.org/web/20141012000000/
 
 But McLaren's final card was one of the defining cards of the weekend, an instant that saw play in a variety of archetypes across the entire spectrum: [Dig Through Time](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time). 
 
-![](http://media.wizards.com/2014/events/ptktk/sf_mclaren.jpg)
+![](https://i.ormos.uk/88/9c/889c5e9cb5d54fef22bdb126c6cd5a3dfd803a915d15c61ed1d0ed90e3ea9586.jpg)
 
 *McLaren's Jeskai deck is capable of digging for the appropriate cards when running low on action.* 
 
@@ -99,7 +99,7 @@ Of course, the Canadian probably didn't expect Sigrist to immediately have a fol
 
 But the beauty of Planeswalkers is that they usually leave something behind when they leave the battlefield, and in this case that was a flying vampire token that began to chip away at McLaren's life total. McLaren had several spells to stall Sigrist's other creatures, but the Vampire kept pinging away two life points at a time.
 
-![](http://media.wizards.com/2014/events/ptktk/sf_sigrist.jpg)
+![](https://i.ormos.uk/54/dc/54dc34238c7340a544fc94c24168ac5f1089e6a1464e441279c36aef2b927a4a.jpg)
 
 *Sigrist take on Abzan takes a dramatically different approach from outlasting the competition.* 
 

@@ -77,7 +77,7 @@ The banter continued from one side of the table, but Saporito was in game-mode a
 
 "I already played him in the Swiss." He elaborated no more than that. But we all know what that means.
 
-![](http://media.wizards.com/2014/events/ptktk/sf_lax_saposito.jpg)
+![](https://i.ormos.uk/1d/19/1d1968757f3a7494a7f280b82ffe1462d3fa1d5499b1462538f641e10cda8d57.jpg)
 
 *Ari Lax, longtime player with his first Pro Tour Top 8, goes up against Thiago "bolov0" Saporito in the Semifinals.* 
 
@@ -93,7 +93,7 @@ In a surprise to no one, the early game was all [Siege Rhino](https://web.archiv
 
 Lax,'s table strategy morphed into narrating the match as it happened. Sometimes he would even anticipate Saporito's plays. "You going to [Hero's Downfall](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) a bird?" "Now you're going to exile my Roc?" Saporito did as Lax foretold with a Downfall and [Abzan Charm](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm). "Now it's 8-17?" After a double-bird attack, it was indeed 8-17. 
 
-![](http://media.wizards.com/2014/events/ptktk/sf_lax.jpg)
+![](https://i.ormos.uk/48/69/486922d11d846a49f2f1ea49419487067e5b7cd8cb5a0f3b49981dad70a42c27.jpg)
 
 *Lax is one of the more animated players in this Pro Tour Top 8.* 
 
@@ -121,7 +121,7 @@ Saporito had just enough disruption to let his 3/3 hexproof go the distance and 
 
 Two early [Thoughtseize](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) rattled Lax slightly—he began tapping his feet beneath the table and exhaling, while fiddling with his deck box. A [Courser of Kruphix](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Siege Rhino](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) hit his yard, and he was left with a [Wingmate Roc](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) and an [Elspeth, Sun's Champion](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) in his grip. Saporito's double Coursers helping his life total amidst the black sorcery. 
 
-![](http://media.wizards.com/2014/events/ptktk/sf_saporito.jpg)
+![](https://i.ormos.uk/ab/6a/ab6a089f1ade0623ab046c66d3be30b600f900871c68f39839faea71c4b8dffd.jpg)
 
 *Saporito, calm and collected, does not anything faze him. His play is as tight as his expressions.* 
 

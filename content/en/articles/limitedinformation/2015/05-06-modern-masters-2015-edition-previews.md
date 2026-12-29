@@ -73,7 +73,7 @@ Maybe when I get married.
 
 *Modern Masters 2015 Edition* is right around the corner, and its goals are aligned with the original. Wizards of the Coast releases products aimed at the different strata of *Magic* players. You'll see products aimed at newer players, Constructed players, Commander players, and so on. *Modern Masters 2015 Edition* is aimed at us.
 
-![](http://media.wizards.com/2015/images/daily/packaging_kO74VyLEv5.png)
+![](https://i.ormos.uk/e7/4a/e74aa2fb90d375bbfa080806e845bd50449dd19c777c400fc77938612851e52f.png)
 
 It's aimed at people that sit in their cubicle, or worksite, or classroom, or conference room, or wherever, thinking about drafting. Agonizing over whether they should have moved into black in pack two last night. Envisioning the perfect three-card open of [Dragonlord Silumgar](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar), [Dragonlord Silumgar](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar), and [Silumgar, the Drifting Death](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death). Wondering if this is the one time it's correct to go to fifteen lands.
 
@@ -105,7 +105,7 @@ Like this one:
 
 Let's start this off in true Limited Information fashion; with a little (French) Vanilla Test. Hikari showed up to this particular test with a sharpened number-two pencil and a good night's sleep. A 4/4 with flying for five mana, with a relevant ability? Yes please. How many of these can I get? As it turns out, more than you used to be able to. More on that in a bit.
 
-![](http://media.wizards.com/2015/images/daily/cardart_cRvtr0kVrp.jpg)
+![](https://i.ormos.uk/d5/2b/d52b01b8d84be0d04df19c80387165eda1cd90bbf2c3b6ac7793f421d31e43d1.jpg)
 
 What we have here is an "[Air Elemental](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)" (the original 4/4 flying creature for five mana) with upside. Let's take a closer look at said upside. Whenever you cast a Spirit or Arcane spell, Hikari gets exiled and then comes back at the beginning of the next end step. Assuming we have a relatively high number of Spirit and Arcane spells in our deck, how does this play out?
 
@@ -117,7 +117,7 @@ There's also the possibility that having a creature (or maybe a Spirit) enter th
 
 I mentioned above that you'll be casting Hikari more often than you did before. Did you see why?
 
-![](http://media.wizards.com/2015/images/daily/cards_qzyMS1XN2O.png)
+![](https://i.ormos.uk/7d/c2/7dc27618027230e5f033a27f740f01769dcf125b3db1fdd7bc7f61e34133fc5e.png)
 
 Rarity shifts! Rarity shifts are when card developers in R&D change the rarity of a card to augment an archetype in a Limited environment. In this case, Hikari used to be a rare in *Champions of Kamigawa*, but is now uncommon. This is a big shift! Getting a rare-quality card (and this is definitely that) at uncommon is as big a boost as you'll see far more of these flying around the tables than you did in *Champions*.
 
@@ -127,7 +127,7 @@ Let's go a bit deeper down this whole white-black Spirits path.
 
 Now here is a Spirit-centric card. First thing to notice is that it is a Spirit itself, so it will satisfy any other "whenever you cast a Spirit or Arcane spell" requirements. So if you get the right build, the counters will be flowing on and off this little guy.
 
-![](http://media.wizards.com/2015/images/daily/cardart_vzkcOpUzDA.jpg)
+![](https://i.ormos.uk/aa/cd/aacdb46ad2ee198fdb30c124ff0b7fbbf754b8815a76241d9d17077dd322db37.jpg)
 
 You'll also notice that it doesn't exactly crush the Vanilla Test. We may be used to casting 2/2s for three mana as of late, but this stat line doesn't hold up well against the current crop of creatures you see in Limited. The good news is that the ability it has turns out to be very strong.
 
@@ -147,7 +147,7 @@ Next up we have a card that kind-of reminds me of a more recent mechanic, extort
 
 First up: [Thief of Hope](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) doesn't have flying. I know, it doesn't say anything about flying on the card, but it's just one of those cards that looks like it *should* have flying based on the artwork. Maybe it's just me.
 
-![](http://media.wizards.com/2015/images/daily/cardart_UqzUfQ0TYj.jpg)
+![](https://i.ormos.uk/56/83/5683233296ef7f8c65834906acb8c6497550bb2ba72e656eb5c546e09ce82bf6.jpg)
 
 Carrying on: remember the extort mechanic from *Gatecrash*? Remember how we had to pay a black or white mana for it, and how that kind-of made curving out awkward? Well [Thief of Hope](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) doesn't make you pay anything at all to get the effect, as long as the spell you're casting is a Spirit or Arcane spell. The effect seems minor, but if history is any indicator, it adds up quickly and is more annoying than it seems.
 
@@ -163,7 +163,7 @@ Speaking of two-mana Spirit cards to get back with soulshift…
 
 [Nameless Inversion](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) is back! It's a weird card if you haven't seen it before. Basically it's a two-mana, instant-speed removal spell in most cases. It can't kill everything, only things with 3 toughness or less, but it's still a solid removal spell you'd play in every black deck.
 
-![](http://media.wizards.com/2015/images/daily/cardart_wSUeWprRzA.jpg)
+![](https://i.ormos.uk/7a/26/7a264e5cadbca03f847aee6aed9fe741d66d0200c68b449b90e9a269eef9b736.jpg)
 
 They put a few twists on it. First: it's not -3/-3 until end of turn, its +3/-3 until end of turn; making it a quasi-pump spell in some scenarios, and adding an extra layer of complexity to the card.
 
@@ -181,7 +181,7 @@ Last on the list for the white-black Spirits deck is a card I've seen Commander 
 
 If you wanted a reason to go for the Spirits deck, [Ghost Council of Orzhova](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova) may just be the card to open. It's a very powerful card (I'll let you browse the text box and piece together just how good it can be) but it does come with a warning: Even in a strictly white and black deck, that mana cost is rough! You won't often have the right mana to cast it on turn four.
 
-![](http://media.wizards.com/2015/images/daily/cardart_vePKTPRnXA.jpg)
+![](https://i.ormos.uk/c4/fc/c4fcd824ba1193d25d587ec9706609aa5810df4863301a5cf9def133db9d50d0.jpg)
 
 The good news is that you don't need to cast it on turn four to make it good. Keep it in mind when building your deck, as WWBB is problematic even in a two-color deck.
 
@@ -201,7 +201,7 @@ First up is a good friend of mine that I'm quite happy to see reprinted:
 
 [Nest Invader](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nest+Invader) was a card I picked a lot in *Rise of the Eldrazi*. Getting a free creature to accompany my 2/2 for two mana is fantastic in so many ways. Especially when that creature makes extra mana down the line for you. Nest Invader is just a cheap, compact card that develops your board directly and indirectly.
 
-![](http://media.wizards.com/2015/images/daily/cardart_qFFRfgvELp.jpg)
+![](https://i.ormos.uk/76/01/76019f7b2a7252e8590de72f6a82405c2979210cd31621ec6233beac34963fe4.jpg)
 
 If you need the mana, just sacrifice the Eldrazi Spawn token and keep moving up the chain. If you don't, you can use it to chump block later, or even pick up some Equipment or other pump abilities. It makes your opponents "edict" effects (effects that force you to choose and sacrifice a creature) much worse.
 
@@ -213,7 +213,7 @@ This next card is an example of that:
 
 Let's get this out of the way right now: [Scion of the Wild](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild) was rarity shifted from rare to *common*. Rare to common! That's a massive shift.
 
-![](http://media.wizards.com/2015/images/daily/cardart_yfoqK8yDQW.jpg)
+![](https://i.ormos.uk/d1/0d/d10d74347c7f045ee0e3cb0ba58237d84420e45ecb39b189994460193dca682b.jpg)
 
 I will say that a card like [Scion of the Wild](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild) would be more likely to see print at uncommon these days, making the full effect of that rarity shift a little less pronounced. But still, this has to be something we pay attention to as we grade the card.
 
@@ -223,7 +223,7 @@ But if you put this thing in a token deck, it gets really big, really fast. Like
 
 Remember that the power and toughness fluctuate as the number of creatures you control fluctuates. I see it every time with cards like this: Someone attacks with their big Scion, it gets blocked but survives. Then they sacrifice a spawn token or something and their Scion shrinks down enough to die. Oops. Don't let that be you.
 
-![](http://media.wizards.com/2015/images/daily/MTGMM2_EN_BstrBx_01_01.png)![](http://media.wizards.com/2015/images/daily/MTGMM2_EN_BstrBx_02_01.png)
+![](https://i.ormos.uk/b4/57/b457cf7f4901f93138dc1e064967e136f5d2d964848656611d5dad27c484c03b.png)![](https://i.ormos.uk/b2/50/b25029250b8c49be39fbbb8837b372253ae35a3162e5bd29f00ce593916c61b7.png)
 
 Instead, be the one to take a rare at common, get a whole bunch of them, and then surround them with as many token-making cards as you can.
 

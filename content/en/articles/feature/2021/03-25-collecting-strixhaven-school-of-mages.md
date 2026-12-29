@@ -83,7 +83,7 @@ My mom used to say that I spent college majoring in *Magic*. I wouldn't have had
 
 I'm Mike Turian, principal product designer for *Magic* and lead architect for *Strixhaven: School of Mages*. In this article, I'll be showing off and talking about where you can find borderless cards, extended-art cards, Mystical Archive cards and their Japanese variants, *MTG Arena* treatments, and more!
 
-![STX Debut Art](https://media.wizards.com/2021/images/daily/wyhsd77sdhf.jpg)
+![STX Debut Art](https://i.ormos.uk/f7/88/f788c722493bb153ef0cdd92f710f7d9c0014725b926fc265b8cf2b35c1afaac.jpg)
 
 # Strixhaven University and the Mystical Archive
 
@@ -127,9 +127,9 @@ For the third Mystical Archive card in the Collector Booster, it will always be 
 
 In approximately 48% of Collector Boosters, you will get a traditional foil Mystical Archive rare or mythic rare card. So, this 48% of Collector Boosters will have 4 of the 15 cards be from the Mystical Archive card pool! Once again, it will be split 50% as to whether this traditional foil rare or mythic rare is the global or Japanese alternate-art version.
 
-![Japanese Set Booster](https://media.wizards.com/2021/images/daily/jp_yshFyejsd4.png)
+![Japanese Set Booster](https://i.ormos.uk/c2/05/c20507a047f6fdc9f0006af2a66bad5169fb84d758bd61fd89ac57cf780b6ddf.png)
 
-![Japanese Draft Booster](https://media.wizards.com/2021/images/daily/jp_9w7376djhe.png)
+![Japanese Draft Booster](https://i.ormos.uk/36/af/36af003b531a5e6cf35af50e37f1bc692b575d18f10b612811587291c25152bc.png)
 
 The above is true for all languages of Collector Boosters, but Set and Draft Boosters work differently in their Japanese release. In Japanese Set and Draft Boosters, each time you get a Mystical Archive card, it is a 50% split of being either the global version (printed in the Japanese language) or the Japanese alternate-art version (which is always exclusively in Japanese language).
 
@@ -171,7 +171,7 @@ Along with the extended-art cards that you can only get in the Collector Booster
 
 ![Buy-a-Box Dragonsguard Elite](https://media.wizards.com/2021/stx/en_4a34k2fZL7.png)
 
-![Collector Booster graphic](https://media.wizards.com/2021/images/daily/en_7Dsu8sdDUd.jpg)
+![Collector Booster graphic](https://i.ormos.uk/e6/fd/e6fd1225c5fc5f181739798e0133dfde6fe57f72802bb29203319e89f96382f3.jpg)
 
 # Collector Booster Contents
 
@@ -225,7 +225,7 @@ Dragonsguard Elite Buy-a-Box promo – For players who purchase the 45-count bun
 
 Pets – *Strixhaven* adds seven pets to *MTG Arena*. If you are like me, I love clicking on my pet continuously. Even though pets don't wear out digitally (although, my mouse seems to wear down from all of this clicking!), it is always good to have the right pet for the right deck. Each of the five colleges of Strixhaven have a pet book (e.g., Silverquill Book) that is available through the Set Mastery feature. In addition to those five pets, Codie the Codex is available as part of a *Strixhaven: School of Mages* preorder option and Mila, Crafty Companion can be acquired as part of a bundle.
 
-![STX MTGA Pet](https://media.wizards.com/2021/images/daily/3Hsyesdywe.png)
+![STX MTGA Pet](https://i.ormos.uk/d3/dc/d3dc6d7962c6a38d679ade2c251bab9349bac060f6407fb7c95c68e928a4b44f.png)
 
 * * *
 

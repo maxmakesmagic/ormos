@@ -84,7 +84,7 @@ The World Championship is a 24-player, invite only, high-level *Magic* slugfest 
 
 As the 2015 *Magic* World Champion, Seth Manfield knew he would be back to defend the title. His opponent in the 2015 final, Owen Turtenwald, is guaranteed at least a shot at a rematch, since he claimed the Mid-Season Master title, er, half a season ago. The most recent addition to the cast list for Worlds is *Magic Online* Champion Niels Noorlander. Those three join the Pro Tour Champions from this season—Kazuyuki Takimura from [Pro Tour *Battle for Zendikar*](/en/articles/event-coverage/undated/pro-tour-battle-for-zendikar), Jiachen Tao from [Pro Tour *Oath of the Gatewatch*](/en/articles/event-coverage/undated/pro-tour-oath-of-the-gatewatch), and Steve Rubin, champion of [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad)*.* Finally, after a season-long battle between Brian Braun-Duin and Tomoharu Saito, it's Brian Braun-Duin who claims the berth allotted to the Grand Prix Master.
 
-![Brian Braun-Duin](http://media.wizards.com/2016/images/daily/OP20160801_BBD.jpg)
+![Brian Braun-Duin](https://i.ormos.uk/f1/c3/f1c3a7375031f88f4c6c4c9400aaf8f85942c5763eb6dade7d937724252f2579.jpg)
 
 *2016 Grand Prix Master Brian Braun-Duin*
 
@@ -94,7 +94,7 @@ Seth Manfield comes into the last Pro Tour of the season as the overwhelming fav
 
 Bottom line: the first time Manfield will be nervous will be when one of the others is at 11-3 or better. While all are more than capable, that's a tall order any time you sit down for Round 1. Manfield is a big favorite.
 
-![Seth Manfield and Owen Turtenwald](http://media.wizards.com/2016/images/daily/OP20160802_Seth-Owen.png)
+![Seth Manfield and Owen Turtenwald](https://i.ormos.uk/6f/7f/6f7f67cb9f336b0de0ddea9441c5c18bb29d197824d910c46e7133e06b97d308.png)
 
 *From left: Seth Manfield and Owen Turtenwald*
 
@@ -150,7 +150,7 @@ Somebody out of the 429 qualified players is going to wind up winning the Pro To
 
 Bottom line: nobody knows.
 
-![Scour the Laboratory](http://media.wizards.com/2016/images/daily/cardart_EMN_Scour-the-Laboratory.jpg)
+![Scour the Laboratory](https://i.ormos.uk/f6/ff/f6ff78e3d292eebcc7300c42a4076d432c6c6a1840bf7568f268f7614c3a99d1.jpg)
 
 [Scour the Laboratory](https://web.archive.org/web/20160802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scour+the+Laboratory) | Art by [Greg Opalinski](https://web.archive.org/web/20160802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Opalinski%22%5d)
 
@@ -204,7 +204,7 @@ Here is another where two terrific players go head to head. Pro Tour Champion Jo
 
 Not for the first time, the Team USA conversation broadly mirrors the Player of the Year race. Seth Manfield leads comfortably over Owen Turtenwald (who has already won the initial WMCQ), with Steven Rubin and Luis Scott-Vargas another distance back. Both Rubin and LSV need to be playing on Sunday to have any hope at all, and even Owen needs a bare minimum of 12-4. Chances are, Seth wraps this up sometime on Saturday, along with Player of the Year.
 
-![Give No Ground](http://media.wizards.com/2016/images/daily/cardart_EMN_Give-No-Ground.jpg)
+![Give No Ground](https://i.ormos.uk/81/ba/81baae6ce1290b28aced4a93c276ebe6e4ec8726e6622caf6b12825909b2e542.jpg)
 
 [Give No Ground](https://web.archive.org/web/20160802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Give+No+Ground) | Art by [Tyler Jacobson](https://web.archive.org/web/20160802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 

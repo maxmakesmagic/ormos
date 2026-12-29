@@ -54,13 +54,13 @@ render_recovery: []
 ---
 Later in the day, you'll get to see the Top 8 player profiles. In the meantime, check out the *cos*player profiles! A lot of people want to transform into *Magic* champions, a few transform into *Magic* characters ... 
 
-![](http://media.wizards.com/2016/events/gpbar16/gpbar16_cosplay-0.jpg)
+![](https://i.ormos.uk/5d/f7/5df7f1ae9a8b871b068cc675d0730fdf17d1aa5b4978e1136ababe0f3c7b17ba.jpg)
 
 After all, there is more to a Grand Prix than just the main event. There are artists; there are casual events; there are card shop booths ... And in recent years, we are seeing more and more cosplayers at *Magic* events as well. For the uninitiated, cosplay is short for costume play, and it is a fun performance act where people dress up as their favorite characters. Since *Magic* has a pantheon of memorable, well-drawn characters, it is ripe for cosplay as a creative outlet. 
 
 * * *
 
- **![](http://media.wizards.com/2016/events/gpbar16/gpbar16_cosplay_fourmy.jpg)Name:** Elise Fourmy ([Garruk Wildspeaker](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)). My cosplay name is Manju. 
+ **![](https://i.ormos.uk/f3/79/f379be5b12ee587ab4a54d2cfbe29e13008e7587fc889806f1d8c285e85f37ac.jpg)Name:** Elise Fourmy ([Garruk Wildspeaker](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)). My cosplay name is Manju.
 
 **Hometown:** Toulouse, France 
 
@@ -84,7 +84,7 @@ Cosplay what you want to cosplay, and have fun. Do not hesitate to ask other cos
 
 * * *
 
- **![](http://media.wizards.com/2016/events/gpbar16/gpbar16_cosplay_grendelmeier.jpg)Name:** Nadine Grendelmeier ([Liliana Vess](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess)) 
+ **![](https://i.ormos.uk/e1/7f/e17fba7970ced1c089cbc03ef89a78777d840b20b5a62c77f282102dfd94908f.jpg)Name:** Nadine Grendelmeier ([Liliana Vess](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess))
 
 **Hometown:** Zizers, Switzerland 
 
@@ -108,7 +108,7 @@ There are a lot of tutorials on YouTube that are really helpful if you have no i
 
 * * *
 
- **![](http://media.wizards.com/2016/events/gpbar16/gpbar16_cosplay_nguyen.jpg)Name:** Anni Nguyen ([Thalia, Guardian of Thraben](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben)) 
+ **![](https://i.ormos.uk/1c/54/1c54bacd9fcb5b2b2b23aa36afc3a312d3aea0f4f8748f8b94f384521110d093.jpg)Name:** Anni Nguyen ([Thalia, Guardian of Thraben](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben))
 
 **Hometown:** Zurich, Switzerland 
 
@@ -134,8 +134,8 @@ Watch Kamui's cosplay videos on YouTube, maybe buy some books, and ask other cos
 
 More photos ...
 
-![](http://media.wizards.com/2016/events/gpbar16/gpbar16_cosplay-1.jpg)
+![](https://i.ormos.uk/a1/0f/a10f8bb31af922924af5ee3fd473e0658373647a28a4330c6f0699848bc49920.jpg)
 
-![](http://media.wizards.com/2016/events/gpbar16/gpbar16_cosplay-2.jpg)
+![](https://i.ormos.uk/84/d6/84d61fba53b98b1e68d1b731f98470f24d6d689ce6de26279683c45abb1b30f0.jpg)
 
-![](http://media.wizards.com/2016/events/gpbar16/gpbar16_cosplay-3.jpg)
+![](https://i.ormos.uk/37/3c/373ca2e9c9dc0a220e9c5f8f71a4a540863cace7fac50d916c0a74c0c6e34e53.jpg)

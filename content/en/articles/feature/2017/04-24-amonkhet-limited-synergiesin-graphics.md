@@ -61,22 +61,22 @@ archive_source:
   sha256: b4eb1dc341faed18ce66aab7aaded5686bcee067af99ed3079f2931e04b551b2
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_WU.jpg)
+![](https://i.ormos.uk/59/20/592026572ee8c6dad8a9e69ed01f705172074a79aa83a2ab8c9e372b638e842b.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_WB.jpg)
+![](https://i.ormos.uk/b2/55/b255507c1fdfa9988ff29e81e2fc9e94e74506f4e751bba1a8a825cf3e976f4a.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_UB.jpg)
+![](https://i.ormos.uk/d0/6c/d06cb3f2ea27c62bf1658211252de5d98655a339fccd9362a00976af30e06a8f.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_UR.jpg)
+![](https://i.ormos.uk/03/41/03417ac414287b3056b0312e2e4e80112129990108992f792be4b8a6e38cc067.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_BR.jpg)
+![](https://i.ormos.uk/b7/0c/b70c9a0029c8f215711456d1915cbb2f31fd384c2c400c857bb402b85a81514b.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_BG.jpg)
+![](https://i.ormos.uk/b4/61/b4618ed62aaa31f6648fc6b888e7d1fd45b295d1959d482de65273848b7cd8bb.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_GR.jpg)
+![](https://i.ormos.uk/7d/8a/7d8a6377d18cd84a256fe005a7c71c36c4a137d1dd7fe6524dfb0450c98dcf3f.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_RW.jpg)
+![](https://i.ormos.uk/d5/c9/d5c95b09db858f2451ba44d023a66ccbf3a12ac3e2643788d044a2b6c13d2bb7.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_GW.jpg)
+![](https://i.ormos.uk/37/69/376958b7244a8f0d24755c23736f32fa6a027337a518cc7dac9d6b220b2e7986.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170424_GU.jpg)
+![](https://i.ormos.uk/23/69/2369309264fe8f2ff647205f40e9481783ea553b9b93119f93503c6901f16ce0.jpg)

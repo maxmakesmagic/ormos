@@ -60,7 +60,7 @@ As the Race for Draft Master nears the finish line, Márcio Carvalho is out in f
 
 Carvalho set the pace of the match with his green-white deck by attacking early with a [Thraben Inspector](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) and a [Lambholt Butcher](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Butcher). Esposito's red-white deck tried to hide behind a [Thermo-Alchemist](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) and a [Nearheath Chaplain](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nearheath+Chaplain), but Carvalho took out the Chaplain with [Angelic Purge](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Purge).
 
-![](http://media.wizards.com/2016/events/ptemn/r10-Esposito.jpg)  
+![](https://i.ormos.uk/ce/4f/ce4f85a681f169c5c2a945d345948f5336453d2c747a22716ea982a2f84e7e80.jpg)\
 *Evan Esposito was forced to rebuild his board after the Purge.*
 
 Esposito struck back with a full-strength [Collective Defiance](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Defiance) on the Butcher and flushed his hand for a better one. Carvalho continued his attack with a [Might Beyond Reason](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+Beyond+Reason) on his [Thraben Inspector](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector), and rebuilt his team with [Geist of the Lonely Vigil](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+the+Lonely+Vigil) and a [Lone Rider](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lone+Rider). When Carvalho flipped the Rider with a [Borrowed Grace](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borrowed+Grace) a few turns later, Esposito could not recover.
@@ -83,7 +83,7 @@ Unfortunately for Esposito, Carvalho only blocked with [It of the Horrid Swarm](
 
 Sure enough, it was not good for Carvalho. Esposito played [Sigarda, Heron's Grace](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%2C+Heron%27s+Grace) and soon overran Carvalho.
 
-![](http://media.wizards.com/2016/events/ptemn/r10-Carvalho.jpg)  
+![](https://i.ormos.uk/5c/99/5c99f61f5d0c3d8db1ba14ec3a909a09f4ea5593453bbce8e17b0480e3165987.jpg)\
 *Márcio Carvalho stares down the competition.*
 
 As they shuffled for Game 3, Christian Calcano's match against Brock Parker behind them concluded with a victory for Parker. Unbeknownst to Carvalho, the race for Draft Master was practically within reach.

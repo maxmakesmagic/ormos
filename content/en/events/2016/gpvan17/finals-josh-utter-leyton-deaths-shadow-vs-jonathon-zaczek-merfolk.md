@@ -62,7 +62,7 @@ Merfolk wasn’t popular this weekend, but we’ve seen it over-perform at Grand
 
 “Me too!" said Zaczek. “It’ll be the first time for one of us!"
 
-![](http://media.wizards.com/2017/events/gpvan17/f_gpVan17_finals.jpg)
+![](https://i.ormos.uk/73/6d/736def2b9849910a0df0baaff62176f16fc1fd06d8621ed7d4f0f7feed6e4cf8.jpg)
 
 ### **The Games**
 
@@ -74,7 +74,7 @@ Utter-Leyton’s game plan involved inflicting large chunks of damage to himself
 
 “Well, there’s a first time for everything."
 
-![](http://media.wizards.com/2017/events/gpvan17/f_gpVan17_Utterleyton.jpg)
+![](https://i.ormos.uk/7c/8a/7c8a4bbc7813ee85b0188acdea1f31ceae80d47a7b51ef1cc81f56e465dfa275.jpg)
 
 Their second game was much more interactive – Utter-Leyton had ample removal for Zaczek’s creatures, and Zaczek was able to start picking away at Utter-Leyton’s graveyard with a [Relic of Progenitus](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus). The Relic had no effect on Death’s Shadow, however, and Utter-Leyton had enough assorted cards in his graveyard that he could tutor for one with [Traverse the Ulvenwald](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald). Utter-Leyton deployed the threat, but a Harbinger of Tides returned it to his hand on his end step.
 
@@ -82,7 +82,7 @@ Zaczek found a [Spreading Seas](https://web.archive.org/web/20170219000000/https
 
 Zaczek was at sixteen, making removal and a [Temur Battle Rage](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) a lethal combination, but Utter-Leyton never found the spell he needed. Instead, he found himself taking massive hits from Zaczek’s Merfolk, and barely stabilized at four after firing off a [Collective Brutality](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Brutality) to drain two life from Zaczek and take out a [Master of the Pearl Trident](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Pearl+Trident). Zaczek top-decked a [Lord of Atlantis](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) and attacked for a lethal four damage. These are the kinds of comebacks only Merfolk can make.
 
-![](http://media.wizards.com/2017/events/gpvan17/f_gpVan17_Zaczek.jpg)
+![](https://i.ormos.uk/99/63/9963a1195006ea5c33ab9f67d4f204f01ea61595c84dcf275d2302996b1cab35.jpg)
 
 Things were looking up for Zaczek, but he found himself on the back foot once again early on in the third game. He’d kept another one-lander, but it seemed promising, with a [Silvergill Adept](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept) to provide an extra draw and an [Æther Vial](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) to help get his creatures onto the battlefield. This time, he didn’t miss a land drop, but his [Silvergill Adept](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept) and [Merrow Reejerey](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey) didn’t quite compare to Utter-Leyton’s [Tarmogoyf](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and Death’s Shadows. “Ergh!" he exclaimed as Utter-Leyton put two 4/4 Shadows onto the battlefield.
 
@@ -90,6 +90,6 @@ On turn four, Utter-Leyton was jamming in with three four-power creatures, and Z
 
 The Merfolk master tried to rebuild on the next turn, deploying another [Silvergill Adept](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept) and a Harbinger of Tides on the next turn, sending the 6/7 [Tarmogoyf](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) back to Utter-Leyton’s hand. Still, he seemed pessimistic: “I see a lot of ways I could lose this," he remarked as Utter-Leyton pushed his Death’s Shadows back into the red zone. He assigned the second Adept as yet another chump-blocker, and Utter-Leyton cycled a [Street Wraith](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Street+Wraith) to lose two life and make the unblocked Death’s Shadow lethal.
 
-![](http://media.wizards.com/2017/events/gpvan17/f_gpVan17_WinnerPhoto.jpg)
+![](https://i.ormos.uk/80/24/8024fa42839de702d0d9a02ac48e357e3c75c7b5f8f5fbb504a9c926d9f7e5c5.jpg)
 
 **Congratulations to Josh Utter-Leyton, winner of Grand Prix Vancouver!**

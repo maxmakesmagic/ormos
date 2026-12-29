@@ -71,7 +71,7 @@ For this Grand Prix, both pros had chosen Bant Company, the most popular deck in
 
 The first interesting situation of the first game came to pass when Yasooka passed his fifth turn with no play, then responded to [Duskwatch Recruiter](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter)'s transform trigger by activating its ability. Mengucci saw the writing on the wall and responded with his [Collected Company](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) before the Recruiter turned into [Krallenhorde Howler](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krallenhorde+Howler). That way, [Collected Company](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) resolved, otherwise it would have been countered by Yasooka's [Spell Queller](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller).
 
-![](http://media.wizards.com/2016/events/gprim16/rim_fm13_mengucci.jpg)  
+![](https://i.ormos.uk/69/27/6927d9859445975430d3b773d8d67acaabff68b263f1a27a99b75eb9e7b80b17.jpg)\
 *Andrea Mengucci*
 
 Still, over the next couple of turns, Yasooka managed to exile a couple of Mengucci's spells with [Spell Queller](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller)s. Yasooka was ruling the skies and his Spirits kept eating away at Mengucci's life total. But then the Italian's own [Spell Queller](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller), together with [Selfless Spirit](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit), managed to take one down in combat. So one of Yasooka's Quellers was gone and another soon followed, thanks to [Reflector Mage](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage).
@@ -88,7 +88,7 @@ If Yasooka had lost any tempo he more than made up for it with being the first t
 
 Nevertheless, soon enough [Jace, Vryn's Prodigy](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) transformed into [Jace, Telepath Unbound](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) and allowed Mengucci to recast his [Declaration in Stone](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone), leaving Yasooka without creatures.
 
-![](http://media.wizards.com/2016/events/gprim16/rim_fm13_yasooka.jpg)  
+![](https://i.ormos.uk/58/1d/581d12c43bc630e9286c6f878cb86db25372f1efc04b46298d4195c98879a725.jpg)\
 *Shota Yasooka*
 
 However, just one turn later, following Yasooka's end-of-turn [Collected Company](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) into two [Reflector Mage](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage)s, Mengucci was the one who found himself with zero creatures on the battlefield. Zero planeswalkers too.

@@ -77,7 +77,7 @@ render_recovery:
 ---
 With each new set, I like to take a look at the cards to see how they function in multiplayer games. I'm looking for that card that gets an extra benefit in games with multiple players. [Sarkhan Unbroken](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Unbroken) is a great card, but it doesn't get better with extra opponents. I want cards that go from good to great, or great to awesome, simply because there are more opponents.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SunscorchRegent.jpg)
+![](https://i.ormos.uk/ba/b9/bab9def0624f91a75798ac003eb42fc4e1eccc520ebe2bbd16ab184a0d4b2e4f.jpg)
 
 [Sunscorch Regent](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscorch+Regent) | Art by [Matt Stewart](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt%20Stewart%22%5d)
 

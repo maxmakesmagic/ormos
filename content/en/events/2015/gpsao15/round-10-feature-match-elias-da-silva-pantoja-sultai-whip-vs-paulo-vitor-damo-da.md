@@ -65,14 +65,14 @@ The empty board gave Damo da Rosa ample time to [Anticipate](https://web.archive
 
 Then, the dragons came out to play.
 
-![](http://media.wizards.com/2015/events/gpsao15/FM10-3-Dragons.jpg)  
+![](https://i.ormos.uk/b5/9f/b59f73389346e8614ee4f8ebe2f1bc9765be5ed10187f4984200e4f89a804137.jpg)\
 *Even with all the Dragons roaming Tarkir, its not very common to find three Dragonlords fighting hand in hand.* 
 
 [Dragonlord Ojutai](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) made its grand appearance, and it did get in for one hit. Pantoja tried to take it down with [Dragonlord Atarka](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), and it saw no resistance from Damo da Rosa. That was because he had the trump of [Dragonlord Silumgar](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) to gain control of it, creating an impressive clock that would undo all the life gain granted by [Whip of Erebos](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos). Damo da Rosa replaced the fallen [Dragonlord Ojutai](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) with another, creating a rather impressive board of three Dragonlords.
 
 That didn't last very long though. Pantoja's next move was to reanimate his own [Dragonlord Silumgar](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) to steal the opposing copy. Thanks to the "legend rule", Pantoja was able to sacrifice Damo da Rosa's copy, regaining control of his [Dragonlord Atarka](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka).
 
-![](http://media.wizards.com/2015/events/gpsao15/FM10-Pantoja.jpg)  
+![](https://i.ormos.uk/c5/04/c504f154c3790380db59609b9ecc48b8742376b0c2b357bc47a6cf6191043bf8.jpg)\
 *Elias da Silva Pantoja wins the attrition war with the help of [Whip of Erebos](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) and [Soul of Innistrad](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Innistrad).* 
 
 Things went downhill from there and Damo da Rosa succumbed to power of [Whip of Erebos](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos). Using it to reanimate [Soul of Innistrad](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Innistrad), Pantoja was able to activate it's ability to pick up three creatures from his graveyard and that provided more than enough resources to overpower Damo da Rosa.
@@ -85,7 +85,7 @@ Pantoja had a pair of [Duress](https://web.archive.org/web/20150503000000/http:/
 
 Pantoja made use of the window to resolve [Whip of Erebos](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) and [Liliana Vess](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess). Damo da Rosa turned up the heat with [Dragonlord Ojutai](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and used [Dragonlord Silumgar](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) to steal the opposing [Liliana Vess](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess).
 
-![](http://media.wizards.com/2015/events/gpsao15/FM10-PV.jpg)  
+![](https://i.ormos.uk/22/68/2268e33b9c5c85fe3838dcf650a2fde5dad598f88c6f5317111b44545a416df0.jpg)\
 *Paulo Vitor Damo da Rosa's Dragonlords serve him well.* 
 
 In conjunction with Tasigur and the pair of Dragonlords, Damo da Rosa was able to win Game Two, forcing the draw.

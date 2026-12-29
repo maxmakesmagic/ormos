@@ -85,7 +85,7 @@ To this, I want to talk about two different combinations. This is Ellen's:
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crystalline%20Sliver)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystalline%20Sliver)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worship)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship)
 
@@ -199,7 +199,7 @@ As you're reading this, you are probably already aware of what the core plan of 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deceiver%20Exarch)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver%20Exarch)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinter%20Twin)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%20Twin)
 
@@ -223,7 +223,7 @@ One of the reasons I played [Manic Vandal](https://web.archive.org/web/201408040
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manic%20Vandal)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manic%20Vandal)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinter%20Twin)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%20Twin)
 
@@ -245,7 +245,7 @@ In multiple cases, I bought the time to find my [Deceiver Exarch](https://web.ar
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pilgrim%27s%20Eye)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s%20Eye)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinter%20Twin)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%20Twin)
 
@@ -257,7 +257,7 @@ One of the odder pairings to [Splinter Twin](https://web.archive.org/web/2014080
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consecrated%20Sphinx)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated%20Sphinx)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinter%20Twin)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%20Twin)
 
@@ -283,7 +283,7 @@ Unless you do this:
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inferno%20Titan)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno%20Titan)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basilisk%20Collar)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk%20Collar)
 
@@ -297,7 +297,7 @@ You might notice there was a one-of/fun-of [Trinket Mage](https://web.archive.or
 
 Have you perchance thought of what might happen if you did this?
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/lo_elixers.jpg)
+![](https://i.ormos.uk/b2/21/b2214087d0fbda676427cf5613ab6dc58c5af46a9a74c7d6fea707aa53ad287e.jpg)
 
 With three or more mana you could get your [Elixir of Immortality](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality) every turn, play it every turn, and use it every turn. Every turn! Not quite "infinite" in the same sense as the above bullet, but a [Trinket Mage](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) wearing [Splinter Twin](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), unopposed, would make you tough to kill and impossible to deck.
 
@@ -307,7 +307,7 @@ The exact opposite of tapping out for [Crystalline Sliver](https://web.archive.o
 
 I never envisioned, ahead of time, that I was going to use [Splinter Twin](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) to prevent my [Consecrated Sphinx](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx) from having to attack, or that I would deck a mage with infinite life using an [Inferno Titan](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) dressed up as a [Vampire Nighthawk](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk). But the games don't always go the way you plan, even when you have a very good plan. And other times, when your plan seems open, taking it might have you end up with your whole library in your hand while you're tapped out.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/lo_genius.jpg)
+![](https://i.ormos.uk/e1/dc/e1dc16188baf8f07904bbf4b5b5fcda2798c92461b47ae8072833349720b92e3.jpg)
 
 So I ended up winning that tournament with the UR deck. The Top 8 was like a Grand Prix Top 8, with Caw-Blade legend Dave Shiels in the quarterfinals, and a Flores mirror match against Caw-Blade master grinder Edgar Flores in the finals. But my Top 4 opponent was the one who impressed me most on the day. He had this brilliant mental game, and a way about playing a hand with nothing in it that could scare off action, turn after turn. He hadn't played in a Pro Tour yet, but I could see that rare glint beneath the bouncy sway of that pretty, pretty hair. I was very lucky to beat him: Reid Duke.
 

@@ -67,7 +67,7 @@ The King of the Hill.
 
 The top name on the standings sheet. It's the most coveted position on the first day of the tournament, as it gives players the best chance of making it through to the Top 8. Over the course of the day, we only had two players earn the title of Goleador. The first took the role at the beginning of Round 4: Fernando Calvo. Calvo's Boros Aggro deck made mincemeat of opponents all day long. It was an unexpected deck archetype to occupy the top spot, but it didn't appear to have many weaknesses. First, Calvo defeated Ezequiel Antal's Monoblack Devotion deck. Then, he made short work of an incredibly cool Naya Control deck piloted by German Vendler. Finally, he came up against Emiliano Esperidioni and his Monoblack Devotion deck. This time, fate was not on Calvo's side, as he fell from his perch atop the standings.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/koth_rd6.jpg)
+![](https://i.ormos.uk/fa/a8/faa877facde61901f1c120d7b545026303061d9ac06af94d89814a46e89ee8be.jpg)
 
 *La Primera Goleador del Torneo, Fernando Calvo vs. Emiliano Esperidioni* 
 

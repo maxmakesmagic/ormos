@@ -55,32 +55,32 @@ render_recovery: []
 ---
 # What colour combination do you prefer to draft in *Fate Reforged*?
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Wilfy_Horig.jpg)  
+![](https://i.ormos.uk/8c/bf/8cbf401029d3946d3138023d3f6cee1adb86ef56341b61687f2d31105837e0a0.jpg)\
 **Wilfy Horig:** Black-X Control.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Hau-Shan_Huang.jpg)  
+![](https://i.ormos.uk/96/9a/969a767493a624c0acb27b6c6aa1ee08720db8a8e015b0294e2981cd9e60b299.jpg)\
 **Huang Hao-shan:** White-Black or Red-White.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Joseph_Sclauzero.jpg)  
+![](https://i.ormos.uk/bc/39/bc39d43ec6934ae3abdd8c783d2fb1913b6822e02acacca9aba737d63beac6e6.jpg)\
 **Joseph Sclauzero:** Blue-Red.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Shuhei_Nakamura.jpg)  
+![](https://i.ormos.uk/f2/ca/f2ca7deef83d9001170fbedb77665c7200a0c50e6fe3b23154d4201c7c2667a3.jpg)\
 **Shuhei Nakamura:** Blue-Red or White-Black.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Jason_Chung.jpg)  
+![](https://i.ormos.uk/9a/d3/9ad349b010f5ea789dfbb537440ac02a11c614f3fdbe80e69b0a9e9bd9bc87f4.jpg)\
 **Jason Chung:** Red-X.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Isaac_Egan.jpg)  
+![](https://i.ormos.uk/0a/bf/0abf830fb7400489baa2171ed864b2bf7f2810aa37415b8603df40500d376e2a.jpg)\
 **Isaac Egan:** All five colours!
 
 * * *

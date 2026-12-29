@@ -59,7 +59,7 @@ Perfect.
 
 Gavin Verhey, your usual ReConstructed specialist here. I told Bruce I was a little under the weather—but here I am! It's time to unfold my master plan.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_pilferedplans.jpg)
+![](https://i.ormos.uk/72/56/7256f0eedc2846f19fb80bea142da2d5316934df815f5db837a9b4c8da0e2549.jpg)
 
  
 
@@ -69,13 +69,13 @@ And how am I going to do that, exactly? By harnessing the power of the Internet.
 
 Of course, I brought my loyal companion and man's best friend along with me. He will no doubt help me sniff out whatever I need to on the Internet. In fact, he has a lot of Internet experience himself! Say hello to my loyal doge, Wuv Muffin!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_doge.jpg)
+![](https://i.ormos.uk/46/fd/46fd116eb9fc7d9e664d02d9a6cad4d7ac17ffb0ce181528f5f4531fe62cbf7f.jpg)
 
  
 
 With Wuv Muffin at my side, I'm sure he can scour out anything we need. And look! He's already off! Away we gooooooooooooooo!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_doge2.jpg)
+![](https://i.ormos.uk/4d/d1/4dd14004c917ca5a251268a6964523956c4f206b7f7d613c5f33ab9b3d8b761c.jpg)
 
 What's that? Timmy fell down the well?
 
@@ -83,13 +83,13 @@ Wait, what else? The key to the Internet is to start by getting to the top of Re
 
 And what other way than via the power of imagination. And... deck building!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_deckbuilding.jpg)
+![](https://i.ormos.uk/ed/5d/ed5d47aeb2acd1480d5f8a6b9f65e5b34b6cc13490299954b12098df6f607d15.jpg)
 
  
 
 Okay, so what are we looking for? Well, a card that upvotes. You want to get as many upvotes as possible and you'll win... hey, I know a card like that! It's [Helix Pinnacle](https://web.archive.org/web/20140331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helix+Pinnacle)!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_theysaid.jpg)
+![](https://i.ormos.uk/a3/3f/a33fd392eaa30b98dc217ab44f89fd1cc27101b25592633941024b618f524471.jpg)
 
  
 
@@ -97,7 +97,7 @@ Okay, well, let's see. What can we do here?
 
 Well, we're definitely going to want to start with [Helix Pinnacle](https://web.archive.org/web/20140331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helix+Pinnacle). Mana ramp is good, and [Heartbeat of Spring](https://web.archive.org/web/20140331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) helps up the ante to get you there even faster as well. But that still is going to take a while—[Helix Pinnacle](https://web.archive.org/web/20140331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helix+Pinnacle) is hard to get working!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_simply.jpg)
+![](https://i.ormos.uk/ac/9c/ac9c8efc771e760a4f377cb26cf11614cfea7ff51d11e052ee460346973045d3.jpg)
 
  
 
@@ -107,7 +107,7 @@ Also, appropriately, the deck can just win with the classic [Squirrel Nest](http
 
 Additionally, I added in some counters to help protect the combo. No, not counters to put on your combo. I mean counters to help aid your combo. No not that kind, I mean... you know, why don't I just let this nice guy explain it to you:
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_dawg.jpg)
+![](https://i.ormos.uk/51/9f/519f7022af6753e9a1076067caf557b127f9b9f3ae09c4b0e869d8c0eb502193.jpg)
 
  
 
@@ -150,7 +150,7 @@ When the deck all comes together, it ends up looking something like this:
 
 Okay, we did it! We officially got upvoted. What do we do now? Tell me, trusty Wuv Muffin!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_doge3.jpg)
+![](https://i.ormos.uk/8f/5b/8f5b91e21237693f134e97947f1ebc556cbb58c2f834ac2e1e21b7b3b468df7b.jpg)
 
  
 
@@ -162,7 +162,7 @@ There aren't any true troll tribal cards... but there are a few unique cards tha
 
 Sometimes trolls work together... but not always. What would a Troll deck be without some of the *Avacyn Restored* loner cards like [Homicidal Seclusion](https://web.archive.org/web/20140331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homicidal+Seclusion)? Some trolls, are well...
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_alone.jpg)
+![](https://i.ormos.uk/98/db/98db5cef8f5f1965c2bf6894223f969f7fb5071b86b84e6d70f9af3a4da75e10.jpg)
 
 <section class="archive-deck" data-deck id="forever_alone">
 <h2>Forever Alone</h2>
@@ -202,7 +202,7 @@ Sometimes trolls work together... but not always. What would a Troll deck be wit
 
 Wait a second! I get that it's a Jund deck, but still... Sarkhan, how did *you* get in here?
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_scumbag.jpg)
+![](https://i.ormos.uk/d0/fd/d0fd6040b53d061717aa5ce096544d5b03b419d52e48821e4ab978e487b7ba71.jpg)
 
  
 
@@ -210,7 +210,7 @@ Okay, so I think that about wraps it up, right? We're at the top of the Internet
 
 You know what? That actually *was* pretty fun! I can see why Bruce does this every week. Maybe I'll let him have his column back for now. I guess that makes me Good Guy Gavin.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_givesitback.jpg)
+![](https://i.ormos.uk/67/59/6759a2ee26c3acb6f02010f2b26cbdc301fc82d0122788862aa5c46c262b4471.jpg)
 
  
 
@@ -220,7 +220,7 @@ For me and Wuv Muffin, that's it for this week. I'll be back next week at my usu
 
 Until then, have fun. And remember:
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_aprilfirst.jpg)
+![](https://i.ormos.uk/b2/2f/b22f702afbf32fd34d0402376ab876db33582eb7f0d80ce9229e9c20664ddbd7.jpg)
 
  
 

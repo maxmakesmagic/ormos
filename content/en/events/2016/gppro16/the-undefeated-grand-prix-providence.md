@@ -54,13 +54,13 @@ render_recovery: []
 ---
 More than 1,100 players showed up to Grand Prix Providence with their sights set on the Top 8, and hopefully an undefeated finish on Day 1 on the way there. But when nine rounds of play concluded in Rhode Island, only five players emerged from the first day of competition without a loss.
 
-**![](http://media.wizards.com/2016/events/gppro16/u_The_Amateurs.jpg)**
+**![](https://i.ormos.uk/fe/19/fe198914bef78b2fe109509069258c61db778fb4cddc99929e1b17794fc1560b.jpg)**
 
 The final round on Saturday featured five pros squaring off against five relatively unknown competitors. And, at least on this day, experience paid off as four of the five picked up Round 9 wins, with just Zach Kiihne pulling off the upset by defeating Jon Stern.
 
 # Zach Kiihne
 
-**![](http://media.wizards.com/2016/events/gppro16/u_Zachary_Kiihne.jpg)**
+**![](https://i.ormos.uk/cc/08/cc0811e27685fb5acc3ec80a19cc123a30957830df1845c07d499e5c7c2ea323.jpg)**
 
 Standing amongst a crowd of pro players well used to taking the undefeated photo, Kiihne was the lone amateur, and he was the one at the very top of the standings.
 
@@ -68,7 +68,7 @@ But Kiihne is no stranger to the top level of competition. The Concord, Massachu
 
 # Seth Manfield
 
-**![](http://media.wizards.com/2016/events/gppro16/u_Seth_Manfield.jpg)**
+**![](https://i.ormos.uk/5d/8a/5d8a5a3c604002e0293030f2baf1839a1004059c6b3ebb300f8af96802ed9cc8.jpg)**
 
 Another Grand Prix, another 9-0 for the 2015 World Champion. Seth Manfield has made a habit of putting up undefeated Day 1s across the past year, and he added another to the bank in Providence, running Black-Green Delirium to a perfect record.
 
@@ -76,7 +76,7 @@ Another Grand Prix, another 9-0 for the 2015 World Champion. Seth Manfield has m
 
 # Craig Wescoe
 
-**![](http://media.wizards.com/2016/events/gppro16/u_Craig_Wescoe.jpg)**
+**![](https://i.ormos.uk/c8/69/c86940d6da429a5b316db09c39738162481bff5c858db35482e7f7f53b731c13.jpg)**
 
 While nearly everyone in the room is playing some form of an established deck, Wescoe went his own way in Rhode Island, piloting White-Black Aggro to an 8-0-1 finish. The singular deck to make use of [Stitcher's Graft](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher%27s+Graft) and vigilance creatures and [Always Watching](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Always+Watching), Wescoe was unafraid to post his list publicly before the tournament. That confidence paid off on Saturday, and the tournament's most prolific caster of white creatures ended the day without a loss.
 
@@ -84,7 +84,7 @@ While nearly everyone in the room is playing some form of an established deck, W
 
 # Andrew Cuneo
 
-**![](http://media.wizards.com/2016/events/gppro16/u_Andrew_Cuneo.jpg)**
+**![](https://i.ormos.uk/b9/3a/b93acc6358c1b09fab9274a44d90df308f393597bba1e96e76a572989968acae.jpg)**
 
 Andrew Cuneo won't claim there's any pressure, but he's got a history with the 9-0 Day 1 run. Four times in his career has Cuneo finished Saturday perfect but missed advancing to the Top 8 on Sunday. After accomplishing the feat in Providence with White-Blue Flash — the deck he said he should have played at the Pro Tour last week — Cuneo will try to finish things off this time around.
 
@@ -92,7 +92,7 @@ Andrew Cuneo won't claim there's any pressure, but he's got a history with the 9
 
 # Ari Lax
 
-**![](http://media.wizards.com/2016/events/gppro16/u_Ari_Lax.jpg)**
+**![](https://i.ormos.uk/ce/74/ce7492b80b4db1bda352888a936099a14e8361bcfafcafe3c47d7036379857f1.jpg)**
 
 Lax spent plenty of time prepping for last week's Pro Tour, testing his deck meticulously before the tournament.
 
@@ -100,4 +100,4 @@ That wasn't the case this weekend.
 
 "Everyone said the deck was good, it looked good so I played it," Lax explained of his choice to play Mardu Vehicles. "My opponents have mulliganned a lot today, so that helps. The deck is powerful and it's been winning a lot, so I just went with it."
 
-![](http://media.wizards.com/2016/events/gppro16/u_The_Group_%28minus_Cuneo%29.jpg)
+![](https://i.ormos.uk/f4/38/f438b5455df62e6093c38cdb5a4c007c4b63005207b9aff0747d1597540987a4.jpg)

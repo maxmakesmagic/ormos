@@ -122,7 +122,7 @@ Blending traditional style with a modern interpretation, the art in the ukiyo-e 
 
 ![Ukiyo-e Forest](https://media.wizards.com/2021/neo/en_E6IpLbwHs9.png)![Ukiyo-e Forest](https://media.wizards.com/2021/neo/en_fB45s3KYIU.png)
 
-![Foil](https://media.wizards.com/2022/images/daily/0j3VvP4zrW.png)
+![Foil](https://i.ormos.uk/4d/f4/4df4340936594381cec13365884565612e7ddf2d781f6cd142709962a4e73b53.png)
 
 "The artist selection for this was very important," said Tom. "You'll see that many of these artists have done work for *Magic* already. This is also a nice nod to the traditional Kamigawa, something that is prevalent throughout the set—albeit neon lit now. We also wanted these to be typeset in Japanese only, adding the authentic quality."
 
@@ -158,7 +158,7 @@ Hidetsugu is the infamous Ogre who merged with the All-Devouring Oni of Chaos, b
 
 ![Blue Hidetsugu](https://media.wizards.com/2021/neo/en_nmXyVTevoI.png)![Yellow Hidetsugu](https://media.wizards.com/2021/neo/en_AVwXXRpYrV.png)
 
-![Neon Ink Foil](https://media.wizards.com/2022/images/daily/TnJmPWUB5n.png)
+![Neon Ink Foil](https://i.ormos.uk/eb/50/eb506dcd5f710469cbf328cfe213c72a83bb31b301b2a4a97e21bccb23e52faa.png)
 
 The years have been kind to Hidetsugu.
 

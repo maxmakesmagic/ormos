@@ -42,7 +42,7 @@ render_recovery:
   occurrences: 3
 - code: broad_content_selector
 ---
-![WHAT IS FRIDAY NIGHT MAGIC?](https://media.wizards.com/2019/images/magic/m20/events/fnm/PTIX_EFG.png)
+![WHAT IS FRIDAY NIGHT MAGIC?](https://i.ormos.uk/0c/78/0c789e83bb434883185c2bad3138d741e79967f7df59f6b90a492a74cc02f660.png)
 
 ### WHAT IS FRIDAY NIGHT MAGIC?
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 More than 200 cards come to *MTG Arena* with the release of *Khans of Tarkir* on Tuesday, December 12, and on December 16–17, you'll have the opportunity to play with this popular set in the Arena Open for big prizes—up to $2,000 and an invitation to the Qualifier Weekend in January!
 
-![Clever Impersonator card art by Slawomir Maniak](https://media.wizards.com/2023/images/daily/hero_arena_open_ktk_1920x1080.jpg) 
+![Clever Impersonator card art by Slawomir Maniak](https://i.ormos.uk/8c/77/8c770c79bd1059b8584c88c40749b9109ebd9d1b26ec584db95430b705196505.jpg)
 
 Before we get into the Arena Open event specifics, we need cover a few important details:
 
@@ -97,7 +97,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 
 *   Entry reward: Jeskai Student sleeve
 
-![Jeskai Student sleeve entry reward for Arena Open](https://media.wizards.com/2023/images/daily/sleeve_jeskai_student.png) 
+![Jeskai Student sleeve entry reward for Arena Open](https://i.ormos.uk/dd/4f/dd4f81fac21d909ed4430202950264cf320f32f87e57bfe2b5f80e06a3a73741.png)
 
 Day 1  
 *Khans of Tarkir* Sealed  

@@ -89,7 +89,7 @@ Or what had once been the forests. The Blight was a blinding pure white and rose
 
 She kicked at the ground absently, and a cloud of white dust obediently wafted up and fell back down in ashen flakes. Like snow without winter, she mused. The blankness filled her vision and her ears with the dull-ringing white noise of senses desperate for purpose. She turned slowly, her keen red eyes scanning the horizon for signs of color, sound, life. The blank cliff faces leered back at her. So the Blight had reached all the way here as well.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4rt_gIjMDtzif3.jpg)
+![](https://i.ormos.uk/6b/95/6b95b9c710680d7a32db53139027b46b7fdcd6ce946b8f7dafcecfbade6b1bd2.jpg)
 
 Art by [Jason Felix](https://web.archive.org/web/20160106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -119,7 +119,7 @@ In place of armor, vine-like markings snaked over both of their arms, messages b
 
 Behind Denn stood a slight, hooded woman clad in leather armor from pauldrons to stirruped boots. Unmarked and solemn, she led her mount behind her. There was no mistaking the sturdy construction and expert workmanship of her armor—a sentry of the Tajuru elf nation.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_B6qVNVfDPC.jpg)
+![](https://i.ormos.uk/a4/75/a4759666825dfad124d9acd15fadc0420dd1457b392c41a33a900cb9b921f964.jpg)
 
 Art by [Victor Adame Minguez](https://web.archive.org/web/20160106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -181,7 +181,7 @@ The ground here was completely unlike the pale nothing of the ravine. In its pla
 
 "What...*is* that?" Mina breathed. From the corner of her eye, she saw Denn shake his head in horrified awe.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_DCBhdxZCRT.jpg)
+![](https://i.ormos.uk/80/05/80053c454218726c4aecbd44f7564904f9b0d4ded4cc488782656b88d1dcb705.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20160106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -215,7 +215,7 @@ Blind panic seized her, and she scrambled backward on all fours like a hunted an
 
 The monster turned toward them, abdomen distended with air, and wailed.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_4XhCrEOW8A.jpg)
+![](https://i.ormos.uk/84/dc/84dc8d15dfd9d0a7326a8e4f3596935eee022565137dd16b196b399e7aebccda.jpg)
 
 Art by [Jason Felix](https://web.archive.org/web/20160106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -275,7 +275,7 @@ In one sound, she spoke of her childhood home in the steaming jungles of the Guu
 
 In the next she told stories she had never known, but that she knew were true. Stories of bravery and sacrifice. She pulled her second knife from its place at her hip. It was warm and smelled of damp leaves. She inhaled deeply and grinned to herself with savage zeal.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_4Vci7ve9Ww.jpg)
+![](https://i.ormos.uk/86/53/8653812a19071a6bf6e017a024da00a46979305ed3017930d3cd082538376800.jpg)
 
 Mina and Denn, Wildborn | Art by [Izzy](https://web.archive.org/web/20160106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 

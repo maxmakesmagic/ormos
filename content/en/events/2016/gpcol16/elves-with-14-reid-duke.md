@@ -63,7 +63,7 @@ Elves has been one of the defining decks in Legacy for years. The deck combines 
 
 (14) Reid Duke knows his way around some Legacy. Duke has been playing Elves off and on for a few years and it's his weapon of choice for this weekend.
 
-![](http://media.wizards.com/2016/events/gpcol16/GPCOLUMBUS_16DUKE.jpg)
+![](https://i.ormos.uk/c1/54/c154501f9d7309e3818d3fff44b16e9723f2ceb56157f15fe96f7f159bd36365.jpg)
 
 So, why Elves?
 

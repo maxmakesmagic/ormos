@@ -96,7 +96,7 @@ Many of our changeling cards are making a nod to an older simple card that we've
 
 Changeling shows up in white and black, with a splash in green, multicolored, and artifact. We also had our concepters come up with a new visual take for the mechanic.
 
-![Style Guide Changelings](https://media.wizards.com/2019/images/daily/yil1X2mZZW.jpg)
+![Style Guide Changelings](https://i.ormos.uk/c3/13/c313b7a0a906c4986af611fe885244895a2f28ad41881ea12be11515b733920e.jpg)
 
 # Slivers
 

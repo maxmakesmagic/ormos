@@ -58,7 +58,7 @@ As such, the World *Magic* Cup had always had teams dress up in their country's 
 
 # Runner-up: England
 
-![](http://media.wizards.com/2016/events/2016wc/WMC-20161117-England-1234.jpg)
+![](https://i.ormos.uk/d6/89/d689cd13fe0af8b99efa135b7aadf28e6334ff6cc96a150b4b6aab75fe9e6f99.jpg)
 
 Lots of teams were tweeting this weekend—see [#MTGWMC](https://twitter.com/hashtag/MTGWMC)—but England was the only one to *tweed*. Decked out in tweed jackets, hats, and other decidedly distinguished attire, they had come up with the idea of arriving dressed as English gentlemen, as team captain Eduardo Sajgalik explained. "Or orphans—because it ended up looking a bit *Oliver Twist* on some."
 
@@ -70,7 +70,7 @@ The logistics still proved tricky, especially for Sajgalik, who had moved to Can
 
 # Runner-up: Guatemala
 
-![](http://media.wizards.com/2016/events/2016wc/WMC-20161117-Guatemala-3214.jpg)
+![](https://i.ormos.uk/c0/13/c01360d57ed41d30da5d66cda6d60ea8999efdba6bca1febf9c3d64d66c5f31b.jpg)
 
 Like many Latin American countries, Guatemala had often put a lot of effort into their team uniform. Fernando Jose Juarez Garcia told me, "We always tried to wear something representative of our country, of our culture. For the past three or four years, we always had jackets. This year we wanted to try something different. So we searched for alternatives—ties, belts, hats.
 
@@ -82,7 +82,7 @@ Their shirts were also specially made for them, and sure enough the cuffs showed
 
 # First Prize: Mexico
 
-![](http://media.wizards.com/2016/events/2016wc/WMC-20161117-Mexico-3421.jpg)
+![](https://i.ormos.uk/df/4b/df4ba2af5536e6c4886bf84211824195c5bfcb37d292072baa6269c70775f8ab.jpg)
 
 The Mexican team had always brought their sombreros, a recognizable and charming but hardly first-prize worthy accessory. But over the past couple of years, they had slowly upped their game, and this time they went all out with their attire.
 

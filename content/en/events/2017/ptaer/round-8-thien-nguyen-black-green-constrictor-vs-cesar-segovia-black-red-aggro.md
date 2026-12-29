@@ -66,7 +66,7 @@ The match here saw two lesser known players trying to make more of a name for th
 
 Nguyen was playing Black-Green Constrictor, one of the most popular decks at this Pro Tour, while César Segovia had brought Black-Red Aggro. Would the latter's smaller threats and burn spells get their damage in before Nguyen's +1/+1 counter machinery took over?
 
-![](http://media.wizards.com/2017/events/ptaer/r8_nguyen_segovia2.jpg)  
+![](https://i.ormos.uk/7c/11/7c11b25be3fee3b3e898c13ccdc919bef675e909733daf95147d641827237d4f.jpg)\
 *Team Fire Squad's Thien Nguyen and Panama player César Segovia face off to see who would be having a very memorable Day One at the Pro Tour.*
 
 # The Games
@@ -75,7 +75,7 @@ Things began with a series of trades of Nguyen's creatures versus Segovia's remo
 
 One Constrictor fell victim to [Hungry Flames](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Flames), another to [Unlicensed Disintegration](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration). Eventually, Nguyen found a third Constrictor and even a third land. However, by that point, Segovia already had a pair of [Scrapheap Scrounger](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger)s and a [Heart of Kiran](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) to put pressure on Nguyen. He also added [Weldfast Engineer](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weldfast+Engineer) to his team, announced combat, waited for Nguyen's response, then tapped [Weldfast Engineer](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weldfast+Engineer) to crew [Heart of Kiran](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran).
 
-![](http://media.wizards.com/2017/events/ptaer/r8_nguyen2.jpg)  
+![](https://i.ormos.uk/9d/8b/9d8b9544e55ced85bb4f7bddca6e844655d9881f402a4245a2d069564918735e.jpg)\
 *Nguyen continued on despite an early stumble.*
 
 This proved a problem which needed assistance by the judge staff. See, by current rules, announcing combat is considered to be proposing a shortcut to skip to attacker declaration. Meaning, no more crewing of Vehicles. Meaning, since Segovia never acknowledged the trigger, [Weldfast Engineer](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weldfast+Engineer)'s ability had been missed as well.
@@ -90,7 +90,7 @@ However, after combat he cast Skysovereign, Consul's Flagship to take down [Aeth
 
 Fatal Pushes took care of Nguyen's next creatures, and it certainly didn't help that Nguyen added another crewless, useless Vehicle in [Aethersphere Harvester](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) to his side of the board.
 
-![](http://media.wizards.com/2017/events/ptaer/r8_segovia2.jpg)  
+![](https://i.ormos.uk/d8/62/d86210ec7a09278398225434a3c6b5c4e62b979137e88f2918bfbe9b17fb665a.jpg)\
 *Segovia aimed one removal spell after another at the creatures facing him down.*
 
 The match ended on something of an anti-climax when Nguyen was unable to find a source of black mana, or at least a fourth land, until the very end. Otherwise, [Rishkar, Peema Renegade](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishkar%2C+Peema+Renegade) might have combined with [Verdurous Gearhulk](https://web.archive.org/web/20170203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk) for some serious defense and, likely, offense.

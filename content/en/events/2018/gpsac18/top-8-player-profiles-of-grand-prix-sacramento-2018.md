@@ -56,7 +56,7 @@ After 15 rounds of *Core Set Magic 2019* Sealed deck and Draft, only eight playe
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsac18/t8_gellis.jpg)
+![](https://i.ormos.uk/02/ed/02ed9896eff4217e8c87d4e10cb19531f6172bf7bc96f9ed3ee94ec00d75366f.jpg)
 
 **Name**: Dylan Gellis
 
@@ -86,7 +86,7 @@ EVERYTHING.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsac18/t8_luong.jpg)
+![](https://i.ormos.uk/7a/5f/7a5f19dafcbb12dff6fdd418dadcfb5eead6895728ac72a36df819ff3e6121a1.jpg)
 
 **Name**: Marcus Luong
 
@@ -116,7 +116,7 @@ It would mean that I'm worth of being Oliver Tomajko's 8th father.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsac18/t8_tan.jpg)
+![](https://i.ormos.uk/a3/99/a399d9b21ed40fc9f5652b2117b4fb302eefb78d5c567717984f75649897ced7.jpg)
 
 **Name**: Richard Tan
 
@@ -148,7 +148,7 @@ That practice pays off. Everyone should be prepared for the day that lady luck v
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsac18/t8_walski.jpg)
+![](https://i.ormos.uk/f2/ac/f2acf556975f60400a14dc12332f8303ae18b25c3c24d01826b4c4e87946fd75.jpg)
 
 **Name**: John Walski
 
@@ -178,7 +178,7 @@ That I got extremely lucky. And that maybe I'm semi-decent at *Magic the Gatheri
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsac18/t8_mick.jpg)
+![](https://i.ormos.uk/fa/c4/fac452a3d301501eb99ce33e51cd3edc493f62093a9ffe429010a8e293f3acb1.jpg)
 
 **Name:** Max Mick
 
@@ -208,7 +208,7 @@ I would reach Silver! Plus I would have endless bragging rights.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsac18/t8_liu.jpg)
+![](https://i.ormos.uk/f1/48/f148133c6b59bed1170192ba5f60c02099648105426d2fb07fd443d67e55619a.jpg)
 
 **Name:** Richard Liu
 
@@ -238,7 +238,7 @@ I've been playing *Magic* off and on for over twenty years. I've had so many nea
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsac18/t8_burgess.jpg)
+![](https://i.ormos.uk/ee/d4/eed4894071457bbbe501aaf7af0684d287c1c9a4ff24c10103047986f7080d46.jpg)
 
 **Name**: Brian Burgess
 
@@ -270,7 +270,7 @@ It would be an excellent way to temporarily retire from playing Grand Prixs, as 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsac18/t8_schwartz.jpg)
+![](https://i.ormos.uk/63/84/6384f93bab0d7aecbc88a8df6088027ad34310e6633906965a213820270e2a5d.jpg)
 
 **Name**: Alexander Schwartz
 

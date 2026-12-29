@@ -60,7 +60,7 @@ Musashi's players had an impressive eight Pro Tour Top 8s between them. They inc
 
 Genesis's team had its own impressive set of stats, as it included Brad Nelson--three-time Pro Tour Top 8 competitor—nineteen-year-old Martin Müller, who put Genesis into contention for today's Team Series Finals with a fourth-place finish at PT *Amonkhet*, and Martin Dang, winner of Pro Tour *Dragons of Tarkir*. 
 
-![](http://media.wizards.com/2017/events/2017WC/ts2_opening.jpg)  
+![](https://i.ormos.uk/49/3e/493e9df0853c1c71e5262000630fedbd1574c2bc521bf5a660e12880881d6baa.jpg)\
 *Now a match down in the full set, Musashi needed a win against Genesis in this match to ensure a tiebreaker in the Team Series Championship.* 
 
 Players seated, decks shuffled, and opening hands drawn, it was time to play the second match of the Team Series Finals.
@@ -73,7 +73,7 @@ Yukuhiro's deck was also Dinosaur-based, but relied on the power of bigger, more
 
 In Game 1, Nelson had an aggressive start, with Kinjali's Caller on turn one leading into a [Frenzied Raptor](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Raptor) on turn two and a [Captain Lannery Storm](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Lannery+Storm) on turn three. Yukuhiro kept a land with three Forests but no red mana, and was forced to throw his first and only creature in front of Nelson's onslaught. No Mountains meant that Yukuhiro was dead on Nelson's next attack.
 
-![](http://media.wizards.com/2017/events/2017WC/ts2_genesis.jpg)  
+![](https://i.ormos.uk/64/ea/64eaebc19e43194b1cbd9496bf0cc310df1b01e9e3b6f862dca0155a36e39df5.jpg)\
 *Genesis had the upper hand going into the match, and was looking to wrap things up to take home the trophies.* 
 
 In Game 2, Nelson again curved one aggressive creature into another, as Kinjali's Caller allowed him to cast back-to-back [Frenzied Raptor](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Raptor)s, followed by a [Pterodon Knight](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pterodon+Knight). Yukuhiro held the ground with a [Raptor Hatchling](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raptor+Hatchling) and [Bonded Horncrest](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Horncrest), and for a time managed to meet all of Nelson's evasive attackers with removal spells, but eventually a [Sky Terror](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Terror) stuck. It looked like Yukuhiro might swing the match when he made an attack for twelve and used a [Sure Strike](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sure+Strike) to turn a trade into a trouncing. But a few key removal spells for Nelson kept him safe, and he put Yukuhiro to one and then played a [Sun-Crowned Hunters](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun-Crowned+Hunters), leaving the red-green based player no way out of taking lethal damage.
@@ -98,7 +98,7 @@ Martin Dang's deck was straight out of *Jurassic Park*. Cue the music, because i
 
 Kentaro Yamamoto, on the other hand, played a much leaner white-black deck focused on Vampire synergies and pumping up 1/1 Vampire tokens or fliers like [Skyblade of the Legion](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyblade+of+the+Legion) and [Skymarch Bloodletter](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skymarch+Bloodletter) with two [Pirate's Cutlass](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pirate%27s+Cutlass) and three [Anointed Deacon](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Deacon).
 
-![](http://media.wizards.com/2017/events/2017WC/ts2_musashi.jpg)  
+![](https://i.ormos.uk/ef/e6/efe61250a93093a6961a0ce2d56c0771049efc925eb929cc006eb069d34d0e17.jpg)\
 *Musashi never let go of the lead in the 2016-17 season, and they weren't about ready to give up the championship.* 
 
 In Game 1, Yamamoto took two mulligans and started with just five cards in hand. Despite that, he was able to hold on to the mid-game and establish a wide board. His creatures, however, were dwarfed by Dang's dinosaurs, and any dent he made in Dang's life total was repaired by [Priest of the Wakening Sun](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+the+Wakening+Sun). By the time Dang played a [Thundering Spineback](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundering+Spineback), Yamamoto was done for.

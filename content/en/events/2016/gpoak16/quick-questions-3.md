@@ -54,7 +54,7 @@ render_recovery: []
 ---
 ### What’s the Most Important Sideboard Card this Weekend?
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---Lax.jpg)
+![](https://i.ormos.uk/ad/5c/ad5c502e629031c61b8ef2ed158c6403b83e8e0e3a748e729abb3bc13b01796b.jpg)
 
 **Ari Lax – “**[Duress](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), although it can be a maindeck card too. People forget how good that card is because it’s been around forever. But it is better than it’s ever been. All the best things are spells!”
 
@@ -62,30 +62,30 @@ When asked about what card feels the best to take with [Duress](https://web.arch
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---Kibler.jpg)
+![](https://i.ormos.uk/3c/20/3c20188bf95004d5cfb5781e34ca35128e878e25fb6723af1486cc510140a9d5.jpg)
 
 **Brian Kibler – “**Planeswalker cards in general, really. [Ob Nixilis Reignited](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited), [Kiora, Master of the Depths](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+Master+of+the+Depths)—those guys. Because decks are all good at exchanging resources and have good removal. It’s important to have efficient, reusable threats that don’t die to most of that stuff. That’s why Ob Nixilis has been good recently.”
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---Chapin.jpg)
+![](https://i.ormos.uk/53/6c/536c6e879887887c07978740c4e5d71ba9e36aa9431c9a57142a6e6b5cd8eeec.jpg)
 
 **(HoF) Patrick Chapin** – “That’s tricky to answer, because I’d be OK with people *not* playing [Duress](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and [Painful Truths](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) in their sideboards, because they have them all in their maindeck.”
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---%2824%29-Wescoe.jpg)
+![](https://i.ormos.uk/3c/00/3c001842aa5881a5e898da1ef9d502f052f453cb7bf343414d491d85661c4dba.jpg)
 
 **(24) Craig Wescoe – “**It’s either [Hallowed Moonlight](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Moonlight) or [Valorous Stance](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) for me. [Hallowed Moonlight](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Moonlight) is how you beat the Rally decks. You can bring them in against other decks too, but its mainly there for Rally. And it does well. And [Valorous Stance](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) is what I need for Abzan. I expected there to be a lot of Abzan here this week.”
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---Sperling.jpg)
+![](https://i.ormos.uk/1b/84/1b84595de1ca80738b8c6eb33f7df9befe927ab04d87ec40e5928de2f779af9a.jpg)
 
 **Matt Sperling – “**You know, you can’t quite maindeck [Duress](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). But it takes [Ugin, the Spirit Dragon](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) out of ramp, it takes [Secure the Wastes](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) and [Gideon, Ally of Zendikar](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) from Esper Tokens, and it takes [Rally the Ancestors](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) too. It just get’s everything.”
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---%289%29-Hayne.jpg)
+![](https://i.ormos.uk/c9/2f/c92fef2ed55828291eb64a9824023c0890db93e33b4baf81381cbfafd2ac1d18.jpg)
 
 **(9) Alex Hayne –** “[Disdainful Stroke](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke). It just works. It’s good against Ramp, Jeskai, Mardu, and Esper. And because of the dual lands, basically any deck gets to play it. People have off-color duals and fetches already.”

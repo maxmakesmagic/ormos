@@ -132,7 +132,7 @@ Helga recovered, embarrassed. "How did you escape?"
 
 "She chased the squirrelfolk, who ran as cowards do. Hugs lifted the monster by its tail and crack! Broke it apart, then threw the pieces away."
 
-![Bloomburrow card art by Steve Prescott](https://media.wizards.com/2024/images/daily/218062aa1c.jpg) 
+![Bloomburrow card art by Steve Prescott](https://i.ormos.uk/3c/65/3c6546859090872bf28a27b718536043a27b916e993b47ab5f13c45e2dc1862a.jpg)
 
 Hugs, Grisly Guardian | Art by: [Steve Prescott](https://web.archive.org/web/20240703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Steve]+[Prescott]) 
 
@@ -232,7 +232,7 @@ Farther away, Finneas leaped into the air and twisted, loosing a pair of arrows 
 
 Gev spun his fire maces in a dance like the one at Mabel's party, flames painting the air. His tail lashed out, tripping one undead mousefolk as he knocked another away. Whirling back to the first, he smashed both maces down on its head with a sickening crunch.
 
-![Bloomburrow card art by Mark Zug](https://media.wizards.com/2024/images/daily/baf4e7af7c.jpg) 
+![Bloomburrow card art by Mark Zug](https://i.ormos.uk/fd/ae/fdae0ac40c123c2eb93abbcf83cd0d03cd6893fffae4ccf37fb8d609f832aedf.jpg)
 
 Art by: [Mark Zug](https://web.archive.org/web/20240703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Mark%20Zug%22]) 
 
@@ -318,7 +318,7 @@ Mabel made no mention of Helga's brief absence, and soon their steps turned nort
 
 A kindly group of otterfolk sighted the party trudging beside the Long River and invited them to board two brightly painted, fish-shaped boats. Mabel and Finneas conversed with the crews, part of a larger family reuniting in Three Trees City for a wedding. Hugs stayed away from the water, a sleeping Zoraline on his back, while Gev's breakfast made an unwelcome reappearance as he moaned in distress. Helga stared forlornly at the frothy wake with a pencil in one hand and her journal in the other.
 
-![Bloomburrow card art by Grady Frederick](https://media.wizards.com/2024/images/daily/83b7jnuv9o72.webp) 
+![Bloomburrow card art by Grady Frederick](https://i.ormos.uk/cb/ed/cbedcff9d1b05d88ec667465e7e042ac3ce73620b22c102806991a77870983a2.webp)
 
 Art by: [Grady Frederick](https://web.archive.org/web/20240703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Grady%20Frederick%22]) 
 
@@ -420,7 +420,7 @@ The river had risen well past the high tide marker on a nearby piling and contin
 
 A sinuous form moved below the water's surface, silver scales glinting in the dappled sunlight. Unlike minnows and guppies, this fish was so long Mabel couldn't see its tail, or even its dorsal fin. Magical markings glowed along its side, their rosy hue warped by the roiling currents. A huge wave lifted the creature so it loomed above the Docklands. Baleful eyes burned with power, and a long mouth gaped to reveal rows of wickedly sharp teeth.
 
-![Bloomburrow card art by Samuele Bandini](https://media.wizards.com/2024/images/daily/m3ggnphok91f.webp) 
+![Bloomburrow card art by Samuele Bandini](https://i.ormos.uk/91/4c/914cad3d2f28e65ac85a488d0c8e3ddbeb97847bc4b99a5ca84970ff2ddbff5b.webp)
 
 Art by: [Samuele Bandini](https://web.archive.org/web/20240703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Samuele%20Bandini%22]) 
 

@@ -65,7 +65,7 @@ This change happened when "we found out about the Liliana/[Sidisi's Faithful](ht
 
 The deck is based around the very powerful combo kill that it can set up. The deck gets out an early army with cheap creatures such as [Kalastria Healer](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Healer) and [Zulaport Cutthroat](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat). It continues to gain board dominance with [Collected Company](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company). Finally, with a stacked graveyard, it uses [Rally the Ancestors](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) to return everything from the graveyard to feed [Nantuko Husk](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk).
 
-![](http://media.wizards.com/2015/events/gpkob15/R10_lee.jpg)  
+![](https://i.ormos.uk/e4/ec/e4ecbb3fa77ee4025544c3e42ab3de2d6d4608aad826a2fa94841e375b10bd07.jpg)\
 *Lee Shi Tian*
 
 "I like complicated decks—\[my MTG Mint Card teammates\] like midrange. I'll never be a midrange guy, I'm a combo or aggro guy." Lee mentioned when I asked him if the other members of MTG Mint Card were playing the deck. "Actually this deck is creature control with many Planeswalkers," Lee continued. "You go Jace into Liliana into [Sidisi's Faithful](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%27s+Faithful) \[and on\] turn 4 you have two Planeswalkers and can empty your opponent's board."
@@ -80,7 +80,7 @@ While the Team EUreka version gave him confidence, his list differs slightly fro
 
 Lee is looking forward to representing Hong Kong at the World *Magic* Cup in a few weeks, "I think we have good players but we still \[have\] not figured out the right approach to unified Standard. I think I'm very strong at team sealed." Lee thinks that the strongest team at the WMC is not Japan or USA but Korea, "Korea has the best 4 Korean players on their team. Canada is really strong \[as well\]."
 
-![](http://media.wizards.com/2015/events/gpkob15/lee_1.jpg)
+![](https://i.ormos.uk/e8/cd/e8cd8bcefe52eec9ec56216a133ab3cf84a0127f51ee66e941e1e8f959544152.jpg)
 
 Finally he wanted to thank his friend Jeffrey Chan from Singapore for testing the deck at the Pro Tour and having the confidence to play it there. With a 9-1 record after the first round of the day 2 Lee Shi Tian seems to be en route to a great performance here in Kobe.
 

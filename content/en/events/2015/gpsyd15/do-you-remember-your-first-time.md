@@ -58,7 +58,7 @@ For example, Leeton is a town in the Riverina region of New South Wales, some 55
 
 "I think we had 12 players at John's birthday," Byron Black exclaimed cheerfully, while his friends nodded, "but we usually only get between 3 to 6 people playing at a time."
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D1_FirstTimers.jpg)  
+![](https://i.ormos.uk/b4/4c/b44c896f3e35ce92f46f85c69d72c3f4e145339679f9fae1da6b94bbcfdd258b.jpg)\
 *Cory Schmidt, Jack Robbie, Byron Black, and Brayden Heffer all travelled from Leeton to enjoy their first ever* Magic *event.*
 
 For such a small community, it was heart-warming to see so many of them here this weekend.

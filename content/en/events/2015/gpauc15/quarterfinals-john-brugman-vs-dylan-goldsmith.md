@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Dylan Goldsmith was off to a rough start with a mulligan to six, then only finding two Forests on the first three Turns. John Brugman pushed ahead, first with a Highland Game, then a [Frontier Mastodon](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frontier+Mastodon), then a Morph.
 
-![](http://media.wizards.com/2015/events/gpauc15/QF_Dylan_Goldsmith.jpg)  
+![](https://i.ormos.uk/84/55/8455531df175b5a7156ae08db1e6e09d311c52fe60539836feddc15aa88d0ae3.jpg)\
 *Dylan Goldsmith’s mulligan isn’t providing much help.* 
 
 On Turn 4 Goldsmith found third land, but as it was a [Rugged Highlands](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rugged+Highlands), it prevented him from playing his three mana creatures. Brugman continued making his land drops, and therefore his creature drops. By the time Goldsmith landed a creature, a [Goblin Heelcutter](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) from Brugman made sure it was too late.
@@ -63,7 +63,7 @@ On Turn 4 Goldsmith found third land, but as it was a [Rugged Highlands](https:/
 
 Goldsmith was off to a worse start in Game 2, as he mulliganed to 5 cards. Brugman was not applying early pressure, however, and Goldsmith ran out three [Embodiment of Spring](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embodiment+of+Spring). Brugman started to build a board presence, first with a morph, then a [Goblin Heelcutter](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) and a [Bear's Companion](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear%27s+Companion).
 
-![](http://media.wizards.com/2015/events/gpauc15/QF_John_Brugman.jpg)  
+![](https://i.ormos.uk/0b/42/0b42f0d1a11bd3a26dcbbcf7e3ef98d7685f4349bafa2950df41c641555a33fd.jpg)\
 *John Brugman has all the mineral resources.* 
 
 Still struggling on three mana, and with his life total dropping fast, Goldsmith cast [Crater's Claws](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) to kill the Heelcutter, and next turn bounced the Bear Token with a [Force Away](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away). With his opponent tapped out, Brugman attacked with the [Snowhorn Rider](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) and [Bear's Companion](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear%27s+Companion). Goldsmith used his final [Embodiment of Spring](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embodiment+of+Spring) to block the [Bear's Companion](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear%27s+Companion). In response Brugman cast [Temur Battle Rage](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) on the [Snowhorn Rider](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) to quickly end the game.

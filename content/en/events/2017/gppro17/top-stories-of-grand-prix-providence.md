@@ -86,7 +86,7 @@ Longtime coverage guru and host Rich Hagon has sat with many cohosts in the boot
 
 You can meet him for yourself.
 
-**![](https://media.wizards.com/2017/events/gppro17/GP_PVD17_EmptySeat.jpg)**
+**![](https://i.ormos.uk/81/2c/812c26edd53a29d36d2b41378c1755e12b1936c9bed12a01493997c685f1ca17.jpg)**
 
 The joke was a viral sensation this weekend, and fans had to meet this new host for themselves. And, of course, get a signature.
 
@@ -94,7 +94,7 @@ The joke was a viral sensation this weekend, and fans had to meet this new host 
 
 There you have it – *Magic* tournaments aren’t just about the high-level competitive (though there’s plenty of that). Sometimes, Grand Prix are just about having a little fun.
 
-**![](https://media.wizards.com/2017/events/gppro17/GP_PVD17_ChairSig-%28002%29.jpg)**
+**![](https://i.ormos.uk/d4/fc/d4fc68b993f373aa949a1eaba621f58140b29f2a1b0bd7caff6e99a03fefe3dc.jpg)**
 
 ### **Osyp Bluffs the Best**
 
@@ -110,14 +110,14 @@ Of course, for the fabled Peach Garden Oathof Duke Turtenwald and Jenson – the
 
 Joining them there, improbably but perhaps no unexpectedly, was the team of Martin Juza, Corey Burkhart and Andrew Baeckstrom. Juza and Burkhart lost to Peach Garden Oathin the finals of the last team Grand Prix in Cleveland earlier this year, with Hall of Famer Shuhei Nakamura as their third. That certainly put the pressure on Baeckstrom, a Pro Tour regular who lacked the resume of Nakamura but boasted a pair of Grand Prix Top 8 appearances himself, most recently at San Antonio earlier this year.
 
-**![](https://media.wizards.com/2017/events/gppro17/GP_PVD17_Top4Wide-%28002%29.jpg)**  
+**![](https://i.ormos.uk/43/8e/438e922bb31cc41efa6c116b9642d15989e857e66f90e60f838e91b6d80f4577.jpg)**\
 *Two matches, four teams – two groups of pros, two of amateurs. A combined 102 Grand Prix Top 8s on one side, a total of exactly one on the other. Truly anything can happen in Magic.*
 
 With half of the Top 4 essentially a repeat, you might expect two other teams of top pros to join them – after all, historically strong teams in Matt Sperling, Paul Rietzl and David Williams plus Jacob Wilson, Matt Nass and Sam Pardee were in attendance, among others. With so many teams of pros in the room, anyone else making the Top 4 would be a shock.
 
 But don’t tell that to the teams of Lucas Muxi Li, Zile Yao and Haoran Ling – with just one Grand Prix Top 8 appearance among them.
 
-**![](https://media.wizards.com/2017/events/gppro17/Team-A.jpg)**
+**![](https://i.ormos.uk/78/1d/781dd95943f6c316b7642d9a56db49307d35479a47e3555a6f28206c73871d4c.jpg)**
 
 Or or Will Sullivan, John Twardowski and Cody Delpozzo, who somehow made the Top 4 with a combined zero previous Grand Prix matches between them.
 
@@ -127,7 +127,7 @@ You read that right – zero. The trio made the trip from Albany, New York to pl
 
 No kidding. Next stop for the trio? Pro Tour *Rivals of Ixalan,* thanks to their incredible run in Providence.
 
-**![](https://media.wizards.com/2017/events/gppro17/Team-B.jpg)**
+**![](https://i.ormos.uk/a9/86/a986a92a8d0dd80af2f769bedc82780dd0b65712cb826b6a85b6527cc923b5e8.jpg)**
 
 ### **A Trophy, at Last**
 
@@ -147,4 +147,4 @@ A nearly overwhelmed Burkhart summed it up rather simply after the match.
 
 Congrats to Martin Juza, Andrew Baeckstrom and Corey Burkhart, the champions of Grand Prix Providence.
 
-**![](https://media.wizards.com/2017/events/gppro17/winner_photo.jpg)**
+**![](https://i.ormos.uk/89/9e/899e91de5d63281fb079e031ad15ac68e58c54ce669aa9b99924984f71e11db0.jpg)**

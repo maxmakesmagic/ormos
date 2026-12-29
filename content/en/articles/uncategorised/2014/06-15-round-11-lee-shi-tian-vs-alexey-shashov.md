@@ -46,7 +46,7 @@ render_recovery: []
 ---
 We invited the former Grand Prix Champion Lee Shi Tian, who is currently ranked 16th in the Top 25, to our feature match table in round 11. He went with Mono-Black Devotion this weekend and so far it's serving him well, leaving him on a 8 - 1 record.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm11-lee-shi-tian.jpg)
+![](https://i.ormos.uk/49/fa/49fae3da4673a554dc52a41da9487a7359734b9e18fdf562058d2412261a1a57.jpg)
 
 *Lee Shi Tian is No. 16 in the World just now!* 
 
@@ -56,7 +56,7 @@ He would now have to go up against Russia's Alexey Shashov who is having quite a
 
 Shashov took a mulligan while Shi Tian thought a little longer before he decided to keep his opening 7.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm11-alexey-shashov.jpg)
+![](https://i.ormos.uk/a6/95/a69581705a4d6fc9e797cd160b018e1efdd1a5c58fa6355d8d41cb6ddef107ea.jpg)
 
 *Alexey Shashov is playing the season of his life!* 
 
@@ -66,7 +66,7 @@ The first game was a furious exchange of blows with Shashov taking the gloves of
 
 Shashov was desperately looking for something to hold it at bay, but he couldn't find a solution while Shi Tian added a second copy after the first connected, exiling a [Loxodon Smiter](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm11-double-nightveil.jpg)
+![](https://i.ormos.uk/ac/b3/acb3fdf3b46efd964ec687613d7a2595ce142ca8a0bdf8f33603af70022b7f99.jpg)
 
 *Nightveil Spectre was putting in serious work for Shi Tian in the first game!* 
 
@@ -78,7 +78,7 @@ Shashov drew, but he failed to find an out. Shi Tian added [Gray Merchant of Asp
 
 The second game started in much slower fashion; both players opted not to make any plays until turn 3, where Shi Tian cast Nightveil Spectre again. [Selesnya Charm](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Charm) got Shashov a token and he added [Fabled Hero](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabled+Hero) the turn after. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm11-fabled-hero.jpg)
+![](https://i.ormos.uk/f3/39/f339aeab13ffe651d95309fa60a0c45dd4e740cd941036832542efc29deadf29.jpg)
 
  *Shashov was on to something, casting [Fabled Hero](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabled+Hero)!* 
 
@@ -88,7 +88,7 @@ When [Ghor-Clan Rampager](https://web.archive.org/web/20140615000000/http://gath
 
 Shi Tian's second attempt to deal with the Hero was much more successful; [Bile Blight](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) made short use of it. Another [Hero's Downfall](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) the turn after left Shashov with no field. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm11-ghor-clan-rampager.jpg)
+![](https://i.ormos.uk/8e/d1/8ed1e5235c10d0574d80da523cb6cfcb3a568b1307c6501ba03632897c8e6598.jpg)
 
  *Shashov rebuilt with [Ghor-Clan Rampager](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager)!* 
 
@@ -104,7 +104,7 @@ Wow; there weren't even 15 minutes off the clock and we had already seen the con
 
 He kicked things off with [Duress](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), sending [Giant Growth](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) to the graveyard. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm11-duress-game-3.jpg)
+![](https://i.ormos.uk/63/dd/63ddc58eeea60c05abf783982b5db535ff2b7eebf01b72a5c27265989a6fd41c.jpg)
 
  *[Duress](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) marked Shi Tian's opening in the deciding game!* 
 
@@ -116,7 +116,7 @@ Shi Tian applied more pressure with Nightveil Spectre and all the Russian could 
 
 Shi Tian tapped his creatures, with Nightveil Spectre connecting for the first time this game. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm11-board-state-game-3.jpg)
+![](https://i.ormos.uk/b2/2a/b22a89f7dfc263727ecab43ed0abf4610216c5dc3d4038939eb7ac194ffc9f6e.jpg)
 
  *Shi Tian was far ahead in the third game!* 
 
@@ -126,6 +126,6 @@ When Shi Tian added [Desecration Demon](https://web.archive.org/web/201406150000
 
 It wasn't enough for the Russian, though; Shi Tian cast [Gray Merchant of Asphodel](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel), he pointed at the many Swamps among the creatures he controlled and that concluded the game! 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm11-gray-merchant-finish.jpg)
+![](https://i.ormos.uk/72/4f/724f6a6eb1f5ec727c8e85e44f4937d7d369e017fb2b603f5a3c09600ced24f2.jpg)
 
  *[Gray Merchant of Asphodel](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) wrapped things up for Lee Shi Tian!*

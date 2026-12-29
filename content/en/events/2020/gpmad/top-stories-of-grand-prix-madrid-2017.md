@@ -69,7 +69,7 @@ In Team Modern, Lantern Control wasn't as common as in single-player Modern, as 
 
 "It does take away a lot of cards," Pro Tour champion Ivan Floch agreed. "But in Modern it's not that big of an issue. You can generally play whatever you like and you can still find two real decks to go along with it. I mean, I've seen people play Four-Color [Death's Shadow](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) or even Five-Color [Death's Shadow](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) and do just fine regardless."
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_topstories1.jpg)  
+![](https://i.ormos.uk/d8/f3/d8f3d437788aa713e74f3a6b07cab1fd553faf4592f2d4555e980dc873eede4d.jpg)\
  T*homas Hendriks, Ivan Floch, Ondřej Stráský*
 
 Which left the original question, whether [Lantern of Insight](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) was a problematic choice considering the time constraints. Ondřej Stráský had taken to Twitter throughout the weekend to keep the world posted on the number of unintentional draws his team got and, of course, to make fun of teammate Ivan Floch.
@@ -241,7 +241,7 @@ Modern just never ceases to amaze.
 
 The final matches of the weekend started off blisteringly fast. The duel between Luis Salvatto's Elves and Cristian Ortiz Ros's Blue-Red Storm was over in record time.
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_topstories2.jpg)  
+![](https://i.ormos.uk/cf/52/cf52884b71735ff1a1d4ed861bff4d2fc70b6d1c6197e8806a4cab501dcbc38d.jpg)\
 *Luis Salvatto and Cristian Ortiz Ros, the A match, pictured in front*
 
 In each of two games, Ortiz Ros fired off a small [Grapeshot](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) to slaughter a bunch of Elves early. Each time, Salvatto never got back into the game and Ortiz Ros had enough time to prepare a definite killing blow.
@@ -250,33 +250,33 @@ Next was the B match between Francisco Sifuentes and Rodrigo Togores, with [Vala
 
 In the second game, Sifuentes was the first to reach six mana and summon [Primeval Titan](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). On the following turn, Togores went to seven lands with the help of [Summoner's Pact](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact)/[Wood Elves](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) and cast [Scapeshift](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). This allowed him to kill the opposing Titan, but left him very much exposed to just about anything otherwise. Sifuentes had a [Summoner's Pact](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) of his own, got another Titan, and took the match.
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_topstories3.jpg)  
+![](https://i.ormos.uk/06/07/0607208df14fb8d133b0b8f131f28e7f35955d0caadf93aa5202258e246eccb0.jpg)\
 *Francisco Sifuentes evened the score*
 
 Now, it all came down to the final match between Pedro De Diego and Adrian Ramiro Cano. Of course, there was Lantern Control involved here, on De Diego's side, while Ramiro Cano was running Abzan Company.
 
 In the first game, De Diego was able to keep Ramiro Cano's creatures at bay with [Ensnaring Bridge](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge), and the combo of [Vizier of Remedies](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) plus [Devoted Druid](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) was disabled too, thanks to [Pithing Needle](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) preventing the Druid from untapping. However, Ramiro Cano was able to assemble the other, the older combination including [Viscera Seer](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer) and [Kitchen Finks](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks). An arbitrarily large life total was irrelevant in this particular matchup, but the ability to scry at will was very relevant indeed.
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_topstories4.jpg)  
+![](https://i.ormos.uk/2a/13/2a13a3c4b5a8c208a41f044fa810316abe7fd9159def1157e84ca85e8943ba6d.jpg)\
 *Adrian Ramiro Cano setting up his win*
 
 The actual process of reducing De Diego's life total to zero was anything but trivial. Eventually, though, attacking [Birds of Paradise](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) boosted by [Noble Hierarch](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) and [Walking Ballista](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) got there.
 
 The second game went much better for De Diego, with an early [Grafdigger's Cage](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafdigger%27s+Cage) stranding both [Collected Company](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) and [Chord of Calling](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) in Ramiro Cano's hand.
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_topstories5.jpg)  
+![](https://i.ormos.uk/fc/f3/fcf33d9bcc10a9f647c23f68af58a314c06ca0aa42e6bfa7f54d6bd4e6e8140e.jpg)\
 *Things were looking up for Pedro De Diego*
 
 De Diego quickly populated the board with [Lantern of Insight](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) and multiple [Codex Shredder](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder)s. The chances of Ramiro Cano getting anything worthwhile from his library were slim and getting slimmer, at least the old fashioned way via the draw step.
 
 However, Ramiro Cano already had a couple of highly relevant cards, including a [Duskwatch Recruiter](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter), and was able to use it to find a replacement [Duskwatch Recruiter](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter) in response to De Diego's [Abrupt Decay](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay). De Diego needed to use [Whir of Invention](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whir+of+Invention) to search up a [Pithing Needle](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) after all. To add insult to injury, now he was missing a Decay/Needle to deal with Ramiro Cano's [Walking Ballista](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista).
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_topstories6.jpg)  
+![](https://i.ormos.uk/02/e2/02e27943883908cb154de4e91ee57896b041a5c7ae4905f733ec897405bc13f6.jpg)\
 *[Birds of Paradise](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) was getting in for damage once again, and [Walking Ballista](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) was a ticking time bomb ...*
 
 Before long, De Diego found himself in the unfortunate position that he needed to use his [Codex Shredder](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder)s to keep his opponent even from drawing an untapped land, lest he'd die to [Walking Ballista](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) on the spot. Then of course, he also needed to tap the Shredders to try and find a more long-term answer to the Ballista. There was a moment of utter suspense as card after card was turned over. All to no avail. A last-ditch sacrifice of [Lantern of Insight](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) to shuffle would have to do it ...
 
 De Diego flipped over the top card of his now unknown library: [Thoughtseize](https://web.archive.org/web/20171210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), literally the worst card at this point, a nice final touch. But De Diego was already extending his hand at this point, becoming the first to congratulate the champions of Grand Prix Madrid 2017:
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_topstories7.jpg)  
+![](https://i.ormos.uk/39/25/3925a3de037b93cdcaae8d23d5f10585ef69c62172ec1c7ef415439f28158c0d.jpg)\
 *Rodrigo Togores, Cristian Ortiz Ros, and Adrian Ramiro Cano*

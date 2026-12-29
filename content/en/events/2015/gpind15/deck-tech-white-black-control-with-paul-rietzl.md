@@ -71,7 +71,7 @@ But that’s exactly how Rietzl described the White-Black Control deck he’s fo
 
 “I tested a lot of two-color combinations, and none of them had great matchups everywhere, but this one is good against Jeskai and the red decks. You still get to play a lot of the cards that make Esper good without running any risk of drawing. And being able to play four [Read the Bones](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones) with four [Seeker of the Way](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) is a huge appeal that Sam Black came up with during Pro Tour testing.”
 
-**![](http://media.wizards.com/2015/events/gpind15/GP_INDY_15_Rietzl.jpg)**  
+**![](https://i.ormos.uk/33/0c/330c9ecf12249934ffabc651d8d29ba04a7722997aec6d92eed033bed3df1529.jpg)**\
 *Third-ranked Paul Rietzl has found success at Grand Prix Indianapolis by going off the beaten path, navigating White-Black Control deep into Day 2.*
 
 Without fetch lands in his deck, Rietzl was also able to squeeze in a few underutilized lands outside of *Battle for Zendikar* draft: [Blighted Steppe](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Steppe) and [Blighted Fen](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Fen).

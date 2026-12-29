@@ -96,7 +96,7 @@ Jeremy Dezani
 
 Jeremy Dezani asked as his opponent entered the feature-match arena, "Hall of Fame this year?". It was a question people had been asking since Friday. The No. 20 ranked player Makihito Mihara has put up stellar results this and last year, adding three Grand Prix and a Pro Tour Top 8 to his already impressive resume, including both a World Championship and a Team World Championship victory. His innovative Colossal Gruul deck, combined with his Top 8 berth, has cemented for many the idea that Mihara is indeed worthy of induction into the Hall of Fame. If he can close out this Pro Tour, he will surely convert even more to the cause. But to do that, he would first have to get through Frenchman Jeremy Dezani. And it wasn't going to be easy.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/sf_dezani_mihara.jpg)
+![](https://i.ormos.uk/f1/ab/f1ab0df9273ed9647f025ff6e122318a7ffc79207fa84d4241ae3d342d9c0fd9.jpg)
 
   
 *While Jeremy Dezani was making a name for himself this weekend, Makihito Mihara was cementing his status as one of the prime pros to consider for the Hall of Fame class of 2014.* 
@@ -111,7 +111,7 @@ There was a lot of talk of Mihara being advantaged post-board, but it was still 
 
 Jeremy Dezani started with [Cloudfin Raptor](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor), Judge's Familiar, [Tidebinder Mage](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) locking up an [Elvish Mystic](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), and the single [Disperse](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse) bouncing his opponent's third-turn Polukranos. Though the disruption didn't cause anything to actually go to the graveyard; it was effective. Dezani just needed to lay the groundwork, dealing early damage in small chunks, to allow the heavy hitters like [Master of Waves](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) to clean up with ease.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/sf_mihara.jpg)
+![](https://i.ormos.uk/e5/29/e529fcf94853940274f5cf43ab740950184d5d3110582bc2dda4f726b009892e.jpg)
 
   
 *Mihara has an uphill battle to face, with his green and red creatures particularly rough against a deck full of [Tidebinder Mage](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage)s.* 
@@ -124,7 +124,7 @@ Makihito Mihara had started with [Elvish Mystic](https://web.archive.org/web/201
 
 But it wasn't meant to be. Though Mihara wanted to begin taking five-damage, world-eater-shaped chunks from Dezani's life total, five Elemental tokens came down when Dezani cast his first [Master of Waves](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), then six more joined with the arrival of the second. Dezani had 37 power worth of creatures on the field. Mihara's board, even with an eater of worlds, looked like pittance in comparison; that was just the heavy pressure Dezani wanted.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/sf_dezani.jpg)
+![](https://i.ormos.uk/f9/e3/f9e392d73d580dc7685752fed44149ad0214f65c67ca5cf11a275a13228458ef.jpg)
 
   
 *Dezani's disruption shines in his match-up against Colossal Gruuls.* 

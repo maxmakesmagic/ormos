@@ -86,7 +86,7 @@ My first question for him was why he picked Utrecht rather than staying for anot
 
 "Still, last season was exceptional. I enjoyed the Block Formats as well as the other formats; it was lots and lots of fun. My highlight of the year was probably the Player's Championship in Amsterdam. We had a great time there, even though I wasn't doing so well. From a competitive perspective, it was the Pro Tour *Journey into Nyx* where I ended up in seventh place."
 
-![](http://media.wizards.com/2014/events/gputr14/cifka-playing.jpg)
+![](https://i.ormos.uk/49/f4/49f4f979ab3b6264b333b1ba912db229ac5574d50510efd4c2616a611a4b38e6.jpg)
 
 *Stanislav Cifka easily attracts a crowd whenever he's playing these days!* 
 

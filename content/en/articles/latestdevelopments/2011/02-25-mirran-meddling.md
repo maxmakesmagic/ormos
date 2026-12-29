@@ -103,7 +103,7 @@ I'm cheating a little bit, as I wasn't picking a side for the same reason. Let's
 
 I've written in passing about my struggles to make infect decks work for me in Limited despite others having success with them, which had already begun during *Scars of Mirrodin* development. I clearly didn't get the Phyrexians, and Mike wanted them anyway, so I got the Mirran cards.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_mirran.jpg) 
+![](https://i.ormos.uk/2c/b3/2cb35553a07bc03d7b56496888a847d130373743f18580a987cd0699eddfefda.jpg)
 
   
 
@@ -145,7 +145,7 @@ I'm very clever, I know. Erik also gave me three goals, which I passed along to 
 
 Erik's secret goal here, which I didn't pass along, was to make the Mirran and Phyrexian cards feel like two separate units that were fighting each other. He gave Mike the same set of three goals, and between the work that Mike and I did, I think Erik more than achieved his secret goal.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_war.jpg) 
+![](https://i.ormos.uk/b5/d8/b5d8dc2511518b260996555c0b73d074a659fc649a1658b46540212b954c9e06.jpg)
 
   
 
@@ -174,14 +174,14 @@ In the second meeting, we finished collecting a few last complaints, then made a
 
 Here's everything we suggested, and what happened to the suggestions. As you'll see, we had quite a dramatic effect on the set for a week-long splinter effort.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > CU03: 3U 1/4 Defender. Metalcraft- CARDNAME gets +2/+2 and can attack as long as you control three or more artifacts.  
 >  \* He should be at war, and "at war" means attacking.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card01a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card01b.jpg)
+![](https://i.ormos.uk/b3/d5/b3d54361ffff12dee0b719cf96ab52ba342cf55ed9785345d084c5a0b08b520c.jpg) ![](https://i.ormos.uk/a4/03/a4031e2bd0df63928ace7dcbe04ae778a682d6780ea653c0ad54b5f4c4d01a62.jpg)
 
 Previously, this card was strictly a defender, which we felt wasn't right. Our hastily chosen numbers were a little lame and didn't fit into the overall blue creature curve, so Erik made up his own numbers instead of using ours. 
 
@@ -189,14 +189,14 @@ Previously, this card was strictly a defender, which we felt wasn't right. Our h
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > UG03: 4G 4/4 CARDNAME can't have counters placed on it.  
 >  \* This directly fights infect.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card02a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card02b.jpg)
+![](https://i.ormos.uk/ba/3c/ba3ca0f022018b77ad82c4317723da04517a5fd4792eda69691267a1585cabae.jpg) ![](https://i.ormos.uk/cb/29/cb29c875c75e091bbfba971c5344a425d7cd77199e1826b0b021c8adb72cf8db.jpg)
 
 Success!
 
@@ -206,14 +206,14 @@ Success!
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > CW01: W 1/1 Metalcraft- +2/+2.  
 >  \* At 0/1, it compares awfully to Steppe Lynx, Hada Freeblade, etc. At 1/1, it is exciting! We think it is printable there....
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card03a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card03b.jpg)
+![](https://i.ormos.uk/6b/79/6b79eb3d7debead8e739e588321999a11b7cf6b91d7b5fb363c7b3660a2b7a1e.jpg) ![](https://i.ormos.uk/88/10/8810da5f51a551a7353efa6542910541bc83a8861f09fb1ee697841e55d7b7a7.jpg)
 
 Before us, this card was exactly the same, except 0/1. As it turned out, we needn't have worried about printability. Ardent Recruit has seen play in Standard Tempered Steel decks like the one Jacob Van Lunen wrote about [this past Wednesday](/en/articles/buildingonabudget/2011/02-23-steeling-the-show), as well as **Magic Online** Pauper Affinity decks, but not many other places. That's a fine result.
 
@@ -221,14 +221,14 @@ Before us, this card was exactly the same, except 0/1. As it turned out, we need
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > UW03: Vigilance. CARDNAME can block an additional creature for each equipment attached to it.  
 >  \* Mirrodin should have equipment-matters things. Vigilance, big, and multiple blocking is awesome together!
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card04a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card04b.jpg)
+![](https://i.ormos.uk/ca/78/ca7802691a80d675e7f0e5e84c02d1a91ac31f0478fb9f0e1a2a44f59d4b850c.jpg) ![](https://i.ormos.uk/19/a4/19a4041c584f2bd0b1e5dc3323b4b225bb18ff8d658de4532eeb00a51f7cb949.jpg)
 
 Art depicting a bunch of leonin warriors had already been commissioned for this card, and the weapons they were described as holding made the Equipment text easy to find. This card continues the fine tradition of big dumb white uncommon creatures like Rockcaster Platoon, Ruham Djinn, and Sentry Oak.
 
@@ -236,14 +236,14 @@ Art depicting a bunch of leonin warriors had already been commissioned for this 
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > UW02: 1WW 2/2 Flying, First Strike, Warring.  
 >  \* We would like a flying warring creature.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card05a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card05b.jpg)
+![](https://i.ormos.uk/93/df/93df4f49c765b775a46d7f5f6da122fd950e1018feb357118b72e862c68bd919.jpg) ![](https://i.ormos.uk/1c/7b/1c7bd6f146ac8e8fc72fb6c8c04a285892df7510f3b9f94be1b79727b30d8968.jpg)
 
 Oh no! We missed on this one, but not entirely. Erik felt nervous about having more than one evasive creature with battle cry, whose placeholder name was "warring." We'll see which card we printed instead in a bit.
 
@@ -251,14 +251,14 @@ Oh no! We missed on this one, but not entirely. Erik felt nervous about having m
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > UW01: 1W 2/1 Oblivion Ring for artifacts.  
 >  \* We like this guy!
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card06a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card06b.jpg)
+![](https://i.ormos.uk/5a/3b/5a3b98a6cd744e5df541db8a7ca31881cfa57a7fd808d6754f37b27f33b68d9e.jpg) ![](https://i.ormos.uk/be/57/be572bc924d23efff4249e4533013e3db45a943fb0995ea2eb50a2ef788f108b.jpg)
 
 Erik liked it too, but he gave it different numbers and let it hit a bonus card type.
 
@@ -268,14 +268,14 @@ Erik liked it too, but he gave it different numbers and let it hit a bonus card 
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > CR09 3RR Sorcery. CARDNAME deals 4 damage to target player. Metalcraft- if you control three or more artifacts, creatures controlled by that player can't block this turn.  
 >  \* More damage felt mopey, and there were too many threes on the red spells.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card07a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card07b.jpg)
+![](https://i.ormos.uk/83/da/83daf76d0fdd4cbfedc4aabf477b356c2f35f5f79b87eb19f3aee548d18e3f8b.jpg) ![](https://i.ormos.uk/ed/e3/ede381a6e9120648ef8446a4f56ce78bbbab8ae57645b7e7bc4d64866999acc1.jpg)
 
 Before this, the card's base damage was 3 and its metalcraft damage was 6. The new version is more swingy, but also more appropriate for a faction at war. The other observation here about threes came from Slagstorm, Burn the Impure, and the next card....
 
@@ -283,14 +283,14 @@ Before this, the card's base damage was 3 and its metalcraft damage was 6. The n
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > UR03 3RR 3/3. When CARDNAME enters the battlefield, you may sacrifice an artifact. If you do, \<ARC LIGHTNING>.  
 >  \* UR03 felt disconnected before. Now it is like throwing an artifact.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card08a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card08b.jpg)
+![](https://i.ormos.uk/43/56/43567eca8fdf25b68463a0cd45d8d9abc9c093fa85df96f3d89dfce30e93252b.jpg) ![](https://i.ormos.uk/f7/cc/f7cc5c7fbde5df0ba61c020e61fe47a556013f0c64efbd6a6034d1985336cb0f.jpg)
 
 ...which we improved the design of, but didn't think to change from 3s to 4s. Erik was there with the save. The previous version of this, as mentioned before, had a similar ability, but you got it for free if you had metalcraft. This felt much more connected to us.
 
@@ -298,14 +298,14 @@ Before this, the card's base damage was 3 and its metalcraft damage was 6. The n
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > UR02 2RR 3/1. Presence- CARDNAME has doublestrike.  
 >  \* Existing card was just lame.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card09a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card09b.jpg)
+![](https://i.ormos.uk/1c/c6/1cc68441bd3e4ddca0d7c6a2a1afe01113aaa4814f098f7f351cdc7dcde7ca05.jpg) ![](https://i.ormos.uk/82/73/8273328179e3a03f91f8f26882d82960822697ec1f6630fa84ae2eb0ce3642f9.jpg)
 
 I don't remember what the previous card was. It was probably just lame.
 
@@ -315,22 +315,22 @@ I don't remember what the previous card was. It was probably just lame.
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > Cut UA05 and UA13.  
 >  \* Need space. Myr Joiner doesn't feel connected to the other myr, and Biomantic Armor makes very poor flavor sense to us.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card10a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card10b.jpg)
+![](https://i.ormos.uk/fe/89/fe89ee1d6694bc3b85141667d543c4e34a16faccebdf360a4648a55b8eb53cb2.jpg) ![](https://i.ormos.uk/fc/99/fc99c589b6d4aa10f10095b8e35fe5ff0e117f22d2e7ef540dd65c83bd1c7743.jpg)
 
 Here's one place where we went off the rails a little bit. As it turned out, Erik liked these cards, and he was the lead developer, so they stayed.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card10_2.jpg) 
+![](https://i.ormos.uk/7a/69/7a69379b834b1475ca861152b5e2ed2c5f4ca5cb0721a802cdc81dbf8ccddeff.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
@@ -338,7 +338,7 @@ Here's one place where we went off the rails a little bit. As it turned out, Eri
 >  \* Move this to uncommon.  
 >  \* Trying to match concept, but the milling felt lame and disconnected. Also wasn't anything about warring or fighting.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card11a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card11b.jpg)
+![](https://i.ormos.uk/63/4e/634e1bb72bbb2b4212734fdf3830cae4c390b314dfdd296b878410956a87289e.jpg) ![](https://i.ormos.uk/f3/2a/f32a4ce6ca4fa1c3a1c0ccf074c58effe0607b8bde097c131dd3eed13c307b80.jpg)
 
 I think it was Kelly who made the connection between a Shriekhorn and a Thundersong Trumpeter. Erik rightly chose not to do this, though, as it's very similar to Tumble Magnet and having a simple charge-counter-related card at common was a good idea. (It was also Kelly who discovered, much later, why it can be a good thing to have a build-around common without much connection to the rest of the set, [when he drafted](/en/articles/limitedinformation/2011/02-15-enough-is-enough) a Shriekhorn deck shortly after the set came out.)
 
@@ -346,29 +346,29 @@ I think it was Kelly who made the connection between a Shriekhorn and a Thunders
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > UA02 Add a mana and "CARDNAME can't be blocked except for creatures with flying." to Signal Monkey.  
 >  \* He is very fragile and would like evasion. He also swings through trees, so there is a second-degree flavor match with Treetop Bracers.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card12ab.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card12b.jpg)
+![](https://i.ormos.uk/ac/57/ac57ca16578c47cde9658cbe3c09b7957d9fddb55674656558d00dfbef7a41e0.jpg) ![](https://i.ormos.uk/93/5a/935a4922a131b193d8ba06c4356239bdce4f34908cdd0d6b8c4796470f42444a.jpg)
 
 Here's the evasive battle cry creature I mentioned earlier. Although the trees I mentioned that showed up in the art concept didn't make it into the booster pack art, they are visible in the promotional version.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card12_2.jpg) 
+![](https://i.ormos.uk/52/88/52883aedf44704a0a7f6a5afe165f9fae60caf7966b59a8c30da65d9da130e89.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > NEW COMMON: Resilient Myr 2 Artifact Creature - Myr 1/1 When CARDNAME goes to the graveyard from the battlefield, put a 1/1 Myr artifact creature token onto the battlefield.  
 >  \* We think this guy is adorable and myr-like.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card13a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card13b.jpg)
+![](https://i.ormos.uk/b0/a1/b0a1256f36b9d8b948beae9fa05937d0329f59706a209457efa880960a5fef80.jpg) ![](https://i.ormos.uk/56/e5/56e59b290eadde0e1c094935e4b95f81bdb3b790b8fa19d0cb71ff6b81df016e.jpg)
 
 Erik did too! But going by design's rules for faction assignment, a "death trigger" is one of the things that makes a card Phyrexian. By designing a loveable Myr with a death trigger, we inadvertantly contributed a common to the other side!
 
@@ -376,14 +376,14 @@ Erik did too! But going by design's rules for faction assignment, a "death trigg
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Header.jpg) 
+![](https://i.ormos.uk/53/4f/534f04f66229bb6879343b149e0a82babf894c36c49c6928c450e10bc8c0d7bc.jpg)
 
   
 
 > NEW UNCOMMON: Myr Overtron 3 Artifact Creature - Myr \*/\* CARDNAME's power and toughness are equal to the number of Myr you control.  
 >  \* We wanted another myr lord creature. We like this simple one.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card14a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld131_XCardArtContainer_Card14b.jpg)
+![](https://i.ormos.uk/9a/59/9a59d8a491910ecaa6507d3c89e120e24fecaef5f1260816b0bea637fdf8afee.jpg) ![](https://i.ormos.uk/ba/7b/ba7b520a7d59ddb8c81f1e2ce3642b2a3d000c243e5cde9684741021df6bdf3d.jpg)
 
 Erik agreed that another Myr-related card would be a good idea, but he didn't want it at uncommon. He pushed back on me to find out if I could make a rare instead, and I got this gem from Mark Purvis that fit the bill perfectly.
 

@@ -51,7 +51,7 @@ Coming into this week, Jeremy Dezani of France has a chokehold on the Player of 
 
 The way that the Pro Points contributions are laid out, with only the top five Grand Prix performances contributing to a player's total, success at the Pro Tour is paramount to any hopes of winning Player of the Year. Still, Grand Prix performances will almost certainly be a major factor in the eventual winner of the race, as well as the fates of players vying for Pro Player Club standing. With each Top 8 awarding at least four points to players, consistent success at the Grand Prix level can account for a significant portion of the points needed to hit Gold (35) or Platinum (45).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/rietzlfroehlich.jpg)
+![](https://i.ormos.uk/fb/e5/fbe58b6c7e66ce77f43a1996231d1f81495c1e102ea932d7d5f481c48c969746.jpg)
 
 Once you've had the taste of the good life, it's hard to go back, and a number of Platinum-level Pro players are here this weekend hunting for crucial points to keep them on the level. One of the players with the easiest run of it is 18th-ranked Paul Rietzl from Team ChannelFireball. Work commitments significantly impact Rietzl's ability to travel to Grand Prix, but he hasn't let that stop him from amassing 33 points coming into this Grand Prix. Combined with the three points he is guaranteed for attending the remaining two Pro Tours, Rietzl only needs six more points to lock up Platinum for next season, as well as put him in position to have a reasonable shot at a spot at the World Championship.
 
@@ -61,7 +61,7 @@ Right next to him was teammate Eric Froehlich, sitting on 24 points himself. His
 
 "A lot of our team decided to come here to chase points," Froehlich said. "We've been testing in Las Vegas for the past week, so we don't really need to head down to Atlanta early and do additional work. There are a lot of us sitting at around 20-30 points, so the points really matter. A bunch of us are staying down in Atlanta after the Pro Tour to play in the Grand Prix, too."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/kiblerpoints.jpg)
+![](https://i.ormos.uk/ca/c1/cac1853e6835cb2267b1e29fc89f202f92cea71c5527f4325ac8912e90e374cb.jpg)
 
 For some players, the goals are a bit on the higher side. Take Brian Kibler, for example. As a Hall of Famer, Kibler doesn't need points to assure himself of qualification for the Pro Tour. He's already got that locked down. Still, the appearance fees that are associated with the Platinum level are an incredibly big reward for players. In addition, qualification for the World Championships only includes the top players in the world, and the spots are incredibly coveted. It is easily the most difficult tournament of the year, but the payoff is spectacular to match. Add to that the prestige of being the World Champion of *Magic* after having defeated the top names in the game, and qualification is a big deal.
 

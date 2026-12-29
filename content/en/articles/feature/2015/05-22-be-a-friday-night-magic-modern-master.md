@@ -65,7 +65,7 @@ render_recovery: []
 
 And on top of that, all next weekend, you will have the chance to make *Magic* history be tuning in to the *Modern Masters* Weekend coverage, all while playing with the brand new set.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EtchedChampion.png)
+![](https://i.ormos.uk/90/e9/90e9a1a0744b781ae76b6b21cf5e12b80b0c450888ecc9d6f19fde98488f49bf.png)
 
 [Etched Champion](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) | Art by [Igor Kieryluk](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor+Kieryluk%22%5D)
 
@@ -79,7 +79,7 @@ To participate, you'll need three *Modern Masters 2015 Edition* booster packs, s
 
 Experience *Modern Masters* like it was intended to be experienced. Grab some packs, some friends, and get drafting!
 
-![](http://media.wizards.com/2015/images/daily/MM2_BoosterPacks_Fanned.png)
+![](https://i.ormos.uk/d1/eb/d1eb9db5628b386dd89a862a74eed868df5bb9705ab294b45bb661c4e4726bb5.png)
 
 * * *
 

@@ -70,7 +70,7 @@ render_recovery: []
 ---
 *The night was young. The air was warm. The sound of children's laughter rang out across the street. "The calm before the storm," I thought to myself, smiling bitterly. "They know nothing of the battle that lies ahead." Armed only with my Mono-White Humans deck, I soldiered onward toward the game store. I steeled myself to the reality that I would soon face a seemingly endless onslaught of Plant tokens, Thopters, and planeswalkers. It was not going to be an easy mission...or an easy matchup. "Take down the most-feared deck in Standard" was my charge. I was not one to turn down a challenge. My [Thraben Inspector](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector)s and I were ready.*
 
-![](http://media.wizards.com/2016/images/daily/WtP20160624_Mead-Hall.png)
+![](https://i.ormos.uk/02/ac/02ac3a45b37c446e81295fd10cb70eeaf481a03358ce61dde32e9edaeccd7964.png)
 
 *Mead Hall Games in Minneapolis, Minnesota*
 
@@ -92,7 +92,7 @@ That's right.
 
 My only matchups were against Green-White Tokens, perhaps better known as "The Best Deck in Standard."
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Nissa.jpg)
+![](https://i.ormos.uk/19/74/1974fe7896b5532a8617cf6fe8c3e0a2fe50355667ee17c1891c76a524fa700e.jpg)
 
 [Oath of Nissa](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) | Art by [Wesley Burt](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -116,7 +116,7 @@ In Game 2, I was determined to fight through the likes of Avacyn, Linvala, and W
 
 One of the reasons why Green-White Tokens is so good is that it can play a couple different ways: by beating down with giant creatures like Avacyn or by dropping planeswalkers and overwhelming you with tokens. Which is exactly what happened to me in this match. I chalked up a match loss. I was 0-1. On to Round 2!
 
-![](http://media.wizards.com/2016/images/daily/WtP20160624_R1.jpg)
+![](https://i.ormos.uk/5c/20/5c20274caa93fd5b64034ff24568bf320b88f58d7c9d80bad3f9bc60fcd07a59.jpg)
 
 *I gathered what was left of my army and looked around the decimated battlefield.*
 
@@ -146,7 +146,7 @@ I wandered over to the table where my Round 1 opponent was playing. If I couldn'
 
 "People here usually know who I am," Grayson said, smiling. "But it's really funny when I go to a new store and play somebody and they're like, 'Oh, easy matchup! I'll crush this kid,' and they start to play casually. Then I completely blow them out."
 
-![](http://media.wizards.com/2016/images/daily/WtP20160624_Grayson.png)
+![](https://i.ormos.uk/17/32/17320dfe8e33ba276580e732a66e61b1d154fa61d121f3d3961008e4cfc4e99c.png)
 
 *The battle I witnessed that night from afar will long be burned into my memory. A field littered with planeswalkers, Thopters, and even [Dragonlord Atarka](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). Despite deploying two planeswalkers in the first battle, Grayson could not secure victory against a series of devastating and well-timed [Dromoka's Command](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command)s. But he fought back in the second fray by using Nahiri to locate Atarka and smashing for lethal in the air. The third battle seemed decided even before the first spell had been cast. "I'm gonna win this game no matter what," Grayson boasted after seeing an [Arlinn Kord](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arlinn+Kord) among his opening ranks. And he did.*
 
@@ -160,13 +160,13 @@ I love it! Trying out a new deck so that you can learn something by playing it i
 
 *I assembled my initial seven warriors. "Whoa," I thought. "This is a really good hand. Excuse me a moment while I document it for history."*
 
-![](http://media.wizards.com/2016/images/daily/WtP20160624_Hand.jpg)
+![](https://i.ormos.uk/4d/45/4d45c0879798a0bfa3589d404581a95a4338eaa4c927ad666cc009ce2f86e5cd.png)
 
 *Sweeeeeeeeet.*
 
 I took Game 1 easily. The only thing my opener was missing was an [Always Watching](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Always+Watching), which I promptly drew. Game 2 went similarly. I was able to stick two [Thalia's Lieutenant](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant)s, as well as a [Gryff's Boon](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gryff%27s+Boon) on a buffed-up [Consul's Lieutenant](https://web.archive.org/web/20160624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consul%27s+Lieutenant), which, if not dealt with, closes out the game very quickly. I was simply too fast and too resilient for Thomas's tokens. That's the thing I love about Mono-White Humans—when the deck comes together, it can be back-breaking for your opponent. Clue, Clue, smash, counters, smash. It's a great feeling.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160624_R3.jpg)
+![](https://i.ormos.uk/3b/3d/3b3dd6f0f1f779a150fbe4d35ed5e5f0166675c77dba1b06e8794f951bd33fef.png)
 
 *When Mono-White Humans comes together, it is a thing of beauty.*
 
@@ -182,13 +182,13 @@ We'll just see about that, won't we, Jacob? We'll just see.
 
 *The final campaign of the night had arrived. Would I return home a victor, welcomed by a parade, adoring fans, and a full glass of mead? Or would I skulk back to my dwelling, licking my wounds? The first fight passed quickly. My team was assaulted by a seemingly ceaseless series of Nissas—one killed, another would reappear, like heads on a hydra. "I cannot handle these Plant tokens!" I cried, as they effortlessly kept my team at bay, buying my opponent enough time to call upon Avacyn. Eventually, I was overcome. Moving on to the second fight, my first wave of fighters seemed unbeatable.*
 
-![](http://media.wizards.com/2016/images/daily/WtP20160624_Hand2.jpg)
+![](https://i.ormos.uk/fa/62/fa6283ae26063c39b0ce4241addc9063bd038935ddb96dc99e122d68d9cf8c23.jpg)
 
 *Another pretty good opener.*
 
 I was so optimistic. "I can't lose!" I thought to myself as I looked at my opening seven. And I might not have lost if the next few turns didn't go as they went. Want to see my next few draws?
 
-![](http://media.wizards.com/2016/images/daily/WtP20160624_Land.jpg)
+![](https://i.ormos.uk/4f/b5/4fb5eafee9053bd67f150d9924721fd96199ec70d3e25433422aead51eef5c2f.jpg)
 
 *Yup.*
 

@@ -113,7 +113,7 @@ But it's also a six mana 4/4 flying Dragon, which would normally meet the thresh
 
 The reason is pretty simple:
 
-![](http://media.wizards.com/2015/images/daily/5Card_UncommonDragons.png)
+![](https://i.ormos.uk/5b/cc/5bcc7cd19b71ad9d816920f9405088cb6f15372da59689183e3c933f2e601b68.png)
 
 Flexibility. This cycle of megamorph Dragons has a potentially higher upside than [Scion of Ugin](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Ugin), but what really separates them is their fantastic mana flexibility. The problem with most Dragons is that they cost a lot of mana. While this puts them in a particularly good place as far as game-ending bombs go, it doesn't make them amenable to a simple curve-out scenario. Or a scenario where you are stumbling a bit on mana.
 

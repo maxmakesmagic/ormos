@@ -63,9 +63,9 @@ render_recovery: []
 ---
 *Magic Origins* Prerelease Events come to *Magic Online* beginning Friday, July 24!
 
-![](http://media.wizards.com/2015/images/daily/EN_ORI_logo.png)
+![](https://i.ormos.uk/7d/9c/7d9c8db496416f8681d7918e44f86e141c197a8a47ccf7afb3a67d06042d67e5.png)
 
-![](http://media.wizards.com/2015/images/daily/ORI_ExpansionSymbol.png)
+![](https://i.ormos.uk/12/b4/12b4de20df6ca7a240a46a01c6cda1bc452818c48ab9d9137766658b5731f80f.png)
 
 **Ignite Your Spark**
 
@@ -83,7 +83,7 @@ If it's Sealed that you're after, head over to the *Magic Online* Store and pick
 
 Each seed booster contains seven cards, including a premium rare or mythic rare and a run of commons and uncommons, all sharing the color of the seed booster.
 
-<table><tbody><tr><td>Origin Item</td>&#10;			<td>Seed Booster</td>&#10;		</tr><tr><td><img src="http://media.wizards.com/2015/mtgo/MTGORI_Gideon_Jura_1_sty_001.png"><br>&#10;			Gideon Jura's Origin</td>&#10;			<td>White Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr><tr><td><img src="http://media.wizards.com/2015/mtgo/MTGORI_Jace_Beleren_1_sty_001.png"><br>&#10;			Jace Beleren's Origin</td>&#10;			<td>Blue Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr><tr><td><img src="http://media.wizards.com/2015/mtgo/MTGORI_Liliana_Vess_1_sty_001.png"><br>&#10;			Liliana, Vess's Origin</td>&#10;			<td>Black Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr><tr><td><img src="http://media.wizards.com/2015/mtgo/MTGORI_Chandra_Nalaar_1_sty_001.png"><br>&#10;			Chandra Nalaar's Origin</td>&#10;			<td>Red Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr><tr><td><img src="http://media.wizards.com/2015/mtgo/MTGORI_Nissa_Revane_1_sty_001.png"><br>&#10;			Nissa Revane's Origin</td>&#10;			<td>Green Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>Origin Item</td>&#10;			<td>Seed Booster</td>&#10;		</tr><tr><td><img src="https://i.ormos.uk/9f/56/9f5671569100c316abf4378dd0f2fd408899012d868935d5f8284ec8ebec76b2.png"><br>&#10;			Gideon Jura's Origin</td>&#10;			<td>White Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr><tr><td><img src="https://i.ormos.uk/67/42/67428e6e68a09579fd9f011dece966b4d0162b1be5cc53741f24c0d3362dc289.png"><br>&#10;			Jace Beleren's Origin</td>&#10;			<td>Blue Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr><tr><td><img src="https://i.ormos.uk/97/a3/97a331534ddffeb5695eabba642d979f6a3014d2d502b9e1d1acf9c5158dd883.png"><br>&#10;			Liliana, Vess's Origin</td>&#10;			<td>Black Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr><tr><td><img src="https://i.ormos.uk/67/2f/672f95109af65750ca285babaa04286a951880a40baad8d6ab4693282a2ef18d.png"><br>&#10;			Chandra Nalaar's Origin</td>&#10;			<td>Red Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr><tr><td><img src="https://i.ormos.uk/79/7a/797a0adc41838c80a7460ae19943d755eb54865532a0f8d3de132da2ca821942.png"><br>&#10;			Nissa Revane's Origin</td>&#10;			<td>Green Seed Booster<br>&#10;			(Contents listed above)</td>&#10;		</tr></tbody></table>
 
 There are two types of Prerelease Sealed Events for aspiring Planeswalkers to take part in: [Competitive](#competitivesealed) and [Friendly](#friendlysealed). The Friendly Sealed Event is for those whose main goal is to check out the new set and start your *Magic Origins* collection. The Prerelease Competitive Sealed Event features a steeper prize curve and QPs for placing highly. Whichever you choose, you'll get a Chandra, Fire of Kaladesh Avatar just for participating! Make sure you get the Jace and Chandra Avatars while you have the chance, because they won't be available after Release Events begin on July 27.
 
@@ -106,33 +106,33 @@ Whether this set marks the beginning of your *Magic* origin story or you're alre
 
 # *Magic Origins* Participation Avatars
 
-![](http://media.wizards.com/2015/mtgo/avatar_ORI_Gideon.jpg)  
+![](https://i.ormos.uk/2c/54/2c54289739680b2e310a34c79fb7bc4e6d291b39970fcfa4d6adad1ac3ff9ca4.jpg)\
  Kytheon, Hero of Akros
 
 Participate in the event below to earn a Kytheon, Hero of Akros avatar:  
 [Release *Magic Origins* Swiss Sealed](#releasesealed)
 
-![](http://media.wizards.com/2015/mtgo/avatar_ORI_Jace.jpg)  
+![](https://i.ormos.uk/e9/72/e97257307023034f7f045ff5fe5413dffa0aff261edc961c6857f07ff80e7706.jpg)\
  Jace, Vryn's Prodigy
 
 Participate in the event below to earn a Jace, Vryn's Prodigy avatar:  
 [Prerelease *Magic Origins* Swiss Draft](#preswissdraft)
 
-![](http://media.wizards.com/2015/mtgo/avatar_ORI_Liliana.jpg)  
+![](https://i.ormos.uk/c7/30/c730405eea0d7de2aa5ad5f2056fd381f9396d537caf73123d15cb25ea578720.jpg)\
  Liliana, Heretical Healer
 
 Participate in any of the events below to earn a Liliana, Heretical Healer avatar:  
 [Release *Magic Origins* 64-Player Single Elimination Draft, with Top 8](#64playerdraft)  
 [Release *Magic Origins* Swiss Sealed, with Top 8](#swisssealed)
 
-![](http://media.wizards.com/2015/mtgo/avatar_ORI_Chandra.jpg)  
+![](https://i.ormos.uk/ca/c8/cac8b5c3c31805b50eaf581293d745cdb6d35de3543868e63fec94daeea99a8a.jpg)\
  Chandra, Fire of Kaladesh
 
 Participate in any of the events below to earn a Chandra, Fire of Kaladesh avatar:  
 [Prerelease *Magic Origins* Friendly Sealed](#prefriendlysealed)  
 [Prerelease *Magic Origins* Competitive Sealed](#precompetitivesealed)
 
-![](http://media.wizards.com/2015/mtgo/avatar_ORI_Nissa.jpg)  
+![](https://i.ormos.uk/9a/22/9a22591d64f44780bd5ed5148dee287dc708f1b861b974a75eb448f019b6b393.jpg)\
  Nissa, Vastwood Seer
 
 Participate in any of the events below to earn a Nissa, Vastwood Seer avatar:  

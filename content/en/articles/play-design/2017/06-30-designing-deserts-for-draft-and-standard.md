@@ -116,7 +116,7 @@ This week we welcomed Michael Majors as our new Play Design contractor. Michael 
 
 Our new favorite game is a *Magic* variant we call "Three-Card *Magic*." Open a booster pack, remove the basic land and two cards of your choice, and make four three-card "decks." You then play a game of *Magic* with those decks. You start at 5 life, have infinite mana, and don't lose to decking. Here we are playing a four-player multiplayer free-for-all game.
 
-![From left: Michael Majors, Jules Robins, Andrew Brown, and Adam Prosak](http://media.wizards.com/2017/images/daily/PD20170630_3-Card.jpg)
+![From left: Michael Majors, Jules Robins, Andrew Brown, and Adam Prosak](https://i.ormos.uk/28/34/283434b6c5a2b37019ecbca0f00ce5956a2996ec675c8b58e6cc682d80d18cce.jpg)
 
 *From left: Michael Majors, Jules Robins, Andrew Brown, and Adam Prosak*
 

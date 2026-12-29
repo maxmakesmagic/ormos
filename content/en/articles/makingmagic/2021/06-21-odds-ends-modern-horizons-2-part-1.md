@@ -101,7 +101,7 @@ One final thing before we get to the questions. Normally, I answer the questions
 
 That said, on with the questions:
 
-![@TheNupary](https://media.wizards.com/2021/images/daily/rQ2IQ672RV.jpg)
+![@TheNupary](https://i.ormos.uk/9f/e4/9fe4a0afba17bb009017220ffe3fed4049b0c9de65c754f9560ea1779c7ffbea.jpg)
 
 I'll let Aaron answer this one.
 
@@ -109,7 +109,7 @@ I'll let Aaron answer this one.
 
 I didn't just want the cards to be fun to look at and read, I wanted them to be fun to play, too, as that's where the long-term enjoyment comes from. I think *Magic* as a whole is "loosening up" recently, which is great, and this set in particular had so much freedom that it was easy to maximize.
 
-![@HairlessThoctar](https://media.wizards.com/2021/images/daily/4iaNPpaM8W.jpg)
+![@HairlessThoctar](https://i.ormos.uk/2e/54/2e542236dd0e4e80ea3ca7e6da43f6043002e0eacae9576a5f96e39a2ef7189b.jpg)
 
 There are three things going on in *Modern Horizons 2* that are different from a normal set.
 
@@ -119,7 +119,7 @@ Two, the set has a strong nostalgia theme, and that comes with a lot of happy em
 
 Three, the overall feel of the set, celebrating *Magic*'s past, is lighter in tone, and we were very willing to add a lot of individually "fun" cards. All that said, yes, the set is a little "funnier" than the average set.
 
-![@Barracius](https://media.wizards.com/2021/images/daily/Rb5rWvhaRE.jpg)
+![@Barracius](https://i.ormos.uk/1d/69/1d6934b86e10b8ed1d99fa718e876b593d67fba0ed1e59501125374a34ee0382.jpg)
 
 I'm also a big fan of the mix-and-match cards that made it into the set. (I should stress I didn't put them there, it's just something I advocate for when I see an opportunity.) As someone who has to keep track of all the mechanics of *Magic*'s past, it's fun to think about how they could combine in interesting ways.
 
@@ -127,7 +127,7 @@ As I talked about in [my second preview column for the set](/en/articles/makingm
 
 **Q: Does the new Squirrel archetype in the set mean you're winning your battle to make Squirrels more apparent in MTG?**
 
-![@EldritchGod711](https://media.wizards.com/2021/images/daily/HrjAWp2nok.jpg)
+![@EldritchGod711](https://i.ormos.uk/46/7a/467ac46f4d85161707e9df0ad4ea268e8f3df6dbcf31be13afd399aad24c8679.jpg)
 
 I think the reason Squirrels left black border many years ago was a belief, at the time, that they tonally didn't match the rest of the game, that they were a little too "silly" for black border. I think numerous things have changed since then. One, I believe we're just more open to *Magic* hitting a wider range of different tones. It's not just okay to have some cards with a lighter feel to them—it's encouraged. We make the pieces, and you make the game, so let's give the audience who enjoys the sillier side more access to that kind of thing.
 
@@ -135,11 +135,11 @@ Two, I think we used to pigeonhole our comedy a little too much. Goblins could b
 
 Three, there were some Squirrel haters at Wizards, and they're basically no longer here. R&D, in general, is very pro-Squirrel. So, I don't think it was so much me winning a battle as much as it was a larger shift in how we in R&D perceive the game occurring. Was I a force helping to push it in that direction? Sure. But it was the result of a lot of people, not just me.
 
-![@21BDP21](https://media.wizards.com/2021/images/daily/HSiqVWzlzS.jpg)
+![@21BDP21](https://i.ormos.uk/30/d3/30d35a7fd78e30a8c407f76148674f9f1cba393cb0c4ab0873000a0bb98d033e.jpg)
 
 Squirrels are primary green and secondary black. *Ikoria* ended up getting a white Squirrel through happenstance, but it's not meant to be a precedence for the creature type. Squirrels aren't a white thing. We're more likely to see Mice than Squirrels on future white cards, for example. The *Modern Horizons 2* team put the Squirrels where they fit, and there was just more space in green than black. Again, it's primarily a green creature type. I do think we'll see other black Squirrels in the future, though.
 
-![@NoahMTG](https://media.wizards.com/2021/images/daily/FhRLkaxuEe.jpg)
+![@NoahMTG](https://i.ormos.uk/17/28/1728efee32df302ab2455bc23e7613663251687c66a8ee3c53e04a72002c28a0.jpg)
 
 This is another question for Aaron to answer.
 
@@ -151,13 +151,13 @@ This is another question for Aaron to answer.
 
 *   **Improve**: Constructed testing. [Hogaak, Arisen Necropolis](https://web.archive.org/web/20210621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hogaak%2C+Arisen+Necropolis) and [Arcum's Astrolabe](https://web.archive.org/web/20210621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcum%27s+Astrolabe) taint the memory of *Modern Horizons* for some people, so we were hoping to avoid any repeats on cards that needed banned and/or made the format less fun. To that end, we brought in some all-time great pro-*Magic* minds to help us out—Sam Black, Brad Nelson, and Brian Braun-Duin. While there's no guarantee we got everything exactly right, we certainly upped our odds of that happening!
 
-![@tetrisGOAT87](https://media.wizards.com/2021/images/daily/Ddg9MolzWB.jpg)
+![@tetrisGOAT87](https://i.ormos.uk/ba/17/ba174a332420106e5909e63261f53abec513d43093d015d8ed2ba9ee6f814877.jpg)
 
 It's actually a bit more complicated. For most premier sets, you find the center of your bullseye ("it's an enemy color factioned set built around spells mattering with a magic school top-down feel"), and it's easy to get everyone working in the same direction. *Modern Horizons* sets require a much lighter touch. You usually start by exploring cool individual card designs and then figure out how to create a larger structure that lets you tie those together.
 
 A lot of set design for *Modern Horizons 2* came from finding the various two-color archetypes and then figuring out how to blend those together to make a cohesive drafting environment. It wasn't an accident that Aaron, one of the most experienced members of R&D, took the reins for the set design.
 
-![@HairlessThoctar](https://media.wizards.com/2021/images/daily/AqW4lZJlz8.jpg)
+![@HairlessThoctar](https://i.ormos.uk/e0/d5/e0d5c9b186386732e17b6543c4bf70be38999a9a60e5df41d648077dce38ceba.jpg)
 
 While there are exceptions, the inclusion of a story character most often comes from fulfilling a need in the set. In a premier set, that need is most often set by story. We're on World X and Character A, B, and C play a role, so we better make cards for those characters.
 
@@ -165,7 +165,7 @@ Also, there are characters associated with that world, and we have a good idea w
 
 Kaldra showed up in *Modern Horizons 2* because we were looking for a cool new card to put living weapon on, and the idea of that being Kaldra was too good to pass up. I know Commander decks often look for characters that meet certain color requirements or deck themes. So, it's not like we have a character and ask "where do we put it?"—more often, the set has a need, and we ask "who could fill that need?"
 
-![@ShadowSais](https://media.wizards.com/2021/images/daily/Qje11sIeWS.jpg)
+![@ShadowSais](https://i.ormos.uk/e1/15/e115f96e41abea6047140f687e6b5b7179f3f6803828bff77f37641778a43289.jpg)
 
 I'll let Aaron answer this one.
 
@@ -177,17 +177,17 @@ Our third Planeswalker initially was a new Koth, as he's a character we haven't 
 
 All three of the set's planeswalkers are black, which could be a problem in a Standard-legal set where we watch planeswalker color balance very closely. But in Modern, with its vast card pool, it's unlikely to be a problem. I'm very happy with our villainous trio!
 
-![@EagleNebula_exe](https://media.wizards.com/2021/images/daily/dH0HXo4cb2.jpg)
+![@EagleNebula_exe](https://i.ormos.uk/a3/83/a383c834fc06dab6c0fd50091ab0f08ccea2bc81c12f8c58848e69f400639693.jpg)
 
 One of the advantages of having a property that's almost 28 years old is there's been a lot of cards and stories made along the way. Whenever we dive into a set wanting some deep-cut nostalgia, we have a collection of old material (novels, comics, etc.) to pore through. We do have a list of old-school characters we can one day make, and it's pretty lengthy. Also, as time advances, we keep making new cards and stories that will inspire other options in the future.
 
-![@HairlessThoctar](https://media.wizards.com/2021/images/daily/LvsGYu3YVR.jpg)
+![@HairlessThoctar](https://i.ormos.uk/8b/15/8b15ecd5a434dbf7acc64bda40d935028c8bdb6d14b3d68160c490b3087ac63a.jpg)
 
 We actually considered making an [Asmoranomardicadaistinaculdacar](https://web.archive.org/web/20210621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asmoranomardicadaistinaculdacar) card years ago and just calling it The Underworld Cook, but it seemed to be avoiding what the players wanted. The reason she stood out all the way back in *Alpha* was the over-the-top craziness of her name.
 
 An important part of card design is understanding why you're making a card. What desire(s) are you fulfilling with its creation? For this card, the players want us to embrace the name. That's what's special about the character, so instead of finding ways around the issue, we faced it head on. The card has to be called [Asmoranomardicadaistinaculdacar](https://web.archive.org/web/20210621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asmoranomardicadaistinaculdacar). How can we make that happen? The answer ended up being losing the mana cost.
 
-![@traduzmtgita](https://media.wizards.com/2021/images/daily/c9SMYMVoXk.jpg)
+![@traduzmtgita](https://i.ormos.uk/bd/9a/bd9a530ec1d16b908067d9eb5ae0cea6ab97df6e0ed78d3a92f78c459ea7bd7f.jpg)
 
 Another question for Aaron.
 

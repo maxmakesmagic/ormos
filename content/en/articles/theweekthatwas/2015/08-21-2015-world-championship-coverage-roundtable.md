@@ -69,7 +69,7 @@ Last week, I wrote about two-time World Champion Shahar Shenhar as he embarks on
 
 Participating in the discussion were Walking the Planes frontman Nate Holt; text coverage writers Adam Styborski and Chapman Sim; Pro Tour Hall of Famer pros and color commentators Randy Buehler and Luis Scott-Vargas; R&D member and color commentator Ian Duke; and fellow play-by-play man Marshall Sutcliffe.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150821_photos.png)
+![](https://i.ormos.uk/8b/f4/8bf4b8883a851c630dfc963cdc4766682da73facebbdded42c4cdc82b2e257b4.png)
 
 *From left to right: Marshall Sutcliffe, Randy Buehler, Ian Duke, Luis Scott-Vargas, Chapman Sim, Nate Holt, Adam Styborski*
 
@@ -89,7 +89,7 @@ Sim: With the format constantly shifting, there is going to be a lot of guesswor
 
 Sutcliffe: I expect the competitors to be relatively conservative. They have to beat a lot of different decks, and unless they have a great read on the format, I think we'll see people try to get as much play as possible from their decks.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Hangarback-Walker.jpg)
+![](https://i.ormos.uk/2c/5c/2c5c2099f6e7f211c9bcef7d69a839dc6cdf8b4c90c344cc54c30b4bf01b4d4d.jpg)
 
 [Hangarback Walker](https://web.archive.org/web/20150821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) | Art by [Daarken](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -125,7 +125,7 @@ Adam: Aggression is still good. [Topan Freeblade](https://web.archive.org/web/20
 
 LSV: As the format has matured, I've realized both how important it is to have two-drops and how the format isn't just fast beatdown. Those do seem contradictory, but it feels like you need twos in order to not get run over while still wanting some bigger cards for when the game goes late.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_TopanFreeblade.jpg)
+![](https://i.ormos.uk/75/9c/759c827fd7eff71827e0233b5ad15e5c97569f3aa9d0972245911dcb470c762a.jpg)
 
 [Topan Freeblade](https://web.archive.org/web/20150821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Topan+Freeblade) | Art by [Johannes Voss](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -171,7 +171,7 @@ Nate: Make no mistake, Shahar isn't the lucky little kid his friends tease him t
 
 LSV: I've been categorically banned by Owen Turtenwald from making any wagers related to Shahar.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BNG_Eater-of-Hope.jpg)
+![](https://i.ormos.uk/66/09/6609c36c484e5166bd5ae8fbfde6ef9439dbac409cd56c4c48cdca2725e95ee0.jpg)
 
 [Eater of Hope](https://web.archive.org/web/20150821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+Hope) | Art by [Peter Mohrbacher](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Peter%20Mohrbacher%22%5D)
 

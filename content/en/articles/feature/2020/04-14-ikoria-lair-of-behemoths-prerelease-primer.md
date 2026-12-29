@@ -131,7 +131,7 @@ Okay. So. Let's say you've ended up with a Prerelease pack in your hands. What c
 
 Your box will look like this:
 
-![Box Image](https://media.wizards.com/2020/images/daily/en_OecUGetvj2.png)
+![Box Image](https://i.ormos.uk/b1/f6/b1f69241990fd25ee02536d1dab636e1225ab1c78ba51ce4f6061e9c5b13f340.png)
 
 Inside, you'll get six *Ikoria: Lair of Behemoths* boosters . . . plus, a random stamped rare or mythic rare card as your Prerelease foil that could be any rare or mythic rare in the set!
 
@@ -139,7 +139,7 @@ Inside, you'll get six *Ikoria: Lair of Behemoths* boosters . . . plus, a random
 
 Then, of course, you'll get a couple other goodies—like a spindown life counter to keep track of your life total. Actually, you know what? Let's just crack one open and take a look!
 
-![Everything Inside](https://media.wizards.com/2020/images/daily/en_oMhKQsWM6V.png)
+![Everything Inside](https://i.ormos.uk/a1/36/a13681e0fef8b6a53387b611e91c7dc29daf2ae0d4a4484b9a11e202f2d57909.png)
 
 Excellent! You will get a ton of goodies here.
 
@@ -185,7 +185,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 In this format in particular, the mutate mechanic makes counting your mana costs a little trickier. In general, I would lay the cards out by their mutate costs as long as they cost four or more mana—you will generally have a creature to mutate on by that point in the game.
 
@@ -251,7 +251,7 @@ If you're at your store to pick up Prerelease packs, you can also buy other thin
 
 Similarly, something new launching with *Ikoria* are the Ikoria Commander decks (C20)! If you've never tried Commander before, it's a great time to get started! It's one of the most popular formats in the world and a great way to play multiplayer *Magic* with nearly any cards you want.
 
-![Ikoria Commander decks](https://media.wizards.com/2020/images/daily/7FSsvuOEYI.png)
+![Ikoria Commander decks](https://i.ormos.uk/50/ba/50ba8418786e0fcf8ed1d3e2bfe27f47102b46e648c4dd17bb68daaa3e926b9f.png)
 
 If you're interested in more on the format or these decks, you can read more about it [here](https://web.archive.org/web/20200414000000/https://magic.wizards.com/en/products/IkoriaLairBehemoths).
 

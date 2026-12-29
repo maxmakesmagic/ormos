@@ -81,7 +81,7 @@ This article is a guide for players who haven't jumped into *MTG Arena* yet. We'
 
 # Getting *Magic* Cards
 
-![](https://media.wizards.com/2019/images/daily/EGS_WOTC_BLOG_IMAGE_1.jpg)
+![](https://i.ormos.uk/b5/25/b525074f2ad15e7f9e533eae47165f59d8bcbfb4df7db932ca14e788a1749b72.jpg)
 
 *MTG Arena* starts you out with a collection to get you going. Open an account, and you'll start with hundreds of cards just for signing up—enough to play around with multiple strategies and upgrade your decks before you ever have to open a card pack. Additionally, read on below for some codes to get up to 18 additional packs, just because we like you.
 
@@ -105,7 +105,7 @@ Let's dive into your pathway to get more cards.
 
 # Learning the Strategies
 
-![](https://media.wizards.com/2019/images/daily/EGS_WOTC_BLOG_IMAGE_2.gif)
+![](https://i.ormos.uk/78/8b/788b6458bb88e73141151ff03994d836787c278febcc7c7365c97acd8c12a5b1.gif)
 
 As you progress further into the game, unlock new decks, and add more powerful cards to your decks, you'll start facing more and more challenging opponents.
 
@@ -118,7 +118,7 @@ There are *a lot* of resources that will teach you the decks and strategies to u
 
 # What Game Modes to Start Playing
 
-![](https://media.wizards.com/2019/images/daily/EGS_WOTC_BLOG_IMAGE_3.png)
+![](https://i.ormos.uk/6d/6c/6d6c7f8a2fb727ac38929db5b056449d63dae7813e320b233b0a3648b7b8c3df.png)
 
 At any given time, there are multiple game modes to play in *MTG Arena*, with different levels of beginner friendliness. Here is the suggested list of the major play modes from easiest to hardest from a new-player standpoint.
 
@@ -130,7 +130,7 @@ At any given time, there are multiple game modes to play in *MTG Arena*, with di
 
 # Challenging Friends
 
-![](https://media.wizards.com/2019/images/daily/EGS_WOTC_BLOG_IMAGE_4.png)
+![](https://i.ormos.uk/6e/6e/6e6e26001e50deb8486c677f3979bf77f173c87afd8aa9ea439b77592019581a.png)
 
 If you have a friend who plays *Magic*, challenge them to a duel in *MTG Arena*! Here are the steps to add and challenge friends in the game.
 
@@ -145,7 +145,7 @@ More features will continue to come to Friends List in 2020 to continue to build
 
 # Wrap Up
 
-![](https://media.wizards.com/2019/images/daily/EGS_WOTC_BLOG_IMAGE_5.jpg)
+![](https://i.ormos.uk/9e/58/9e58140d3d4de3346444ce2cc87c27b8f5cf705e8d78b655d4f64017039a0c10.jpg)
 
 There's a lot to explore in *Magic: The Gathering Arena*. New card sets releasing every few months. New events to check out every week. A whole esports scene to qualify for in-game. Once you've gotten the basics down, you'll find something to fit your style.
 

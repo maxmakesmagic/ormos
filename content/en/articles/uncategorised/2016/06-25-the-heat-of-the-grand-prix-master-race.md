@@ -62,14 +62,14 @@ render_recovery: []
 ---
 Grand Prix Taipei and Grand Prix Pittsburgh are happening this weekend, while Grand Prix São Paulo is up next. After that, *Eldritch Moon* will hit the shelves (\*gasp Emrakul!\*), and a triple Limited Grand Prix will take place the week before Pro Tour *Eldritch Moon*.
 
-![](http://media.wizards.com/2016/events/gptai16/gpTokyo2016_Day1_GPRace.jpg)  
+![](https://i.ormos.uk/cd/c4/cdc48d0cd240b2d8b38af4821dd81c75278450836e2c7ffe6ed8ea913414f3be.jpg)\
 *Current Grand Prix Master Standings*
 
 Taking a look at the Top 5 players, (1) Seth Manfield and (2) Owen Turtenwald are the only two to have sealed their seats at the World Championships. With the 2015 – 2016 Season coming to a close, the [Grand Prix Master Race](https://web.archive.org/web/20160625083609/http://magic.wizards.com/en/events/coverage/top-players/statistics/2015-16-grand-prix-master) is in its final throes. These few remaining Grand Prix are especially crucial to the other three players in question. Tomoharu Saito is here in Taipei, and we should expect Brian Braun-Duin and (16) Reid Duke to be battling it out at Pittsburgh.
 
 "At the beginning for the season, I made the decision to attend every single Grand Prix I can in order to make Gold Level. Mid-season, I achieved it and thus my goal changed. Attending the World Championship for a chance to become the World Champion is an opportunity of a lifetime."
 
-![](http://media.wizards.com/2016/events/gptai16/gpTokyo2016_Day1_TomoharuSaito1.jpg)  
+![](https://i.ormos.uk/68/13/6813005f7307c00ea8d2d1ce918fe2f01ec8c92b5984e316b678be73c7dd2322.jpg)\
 *Endless Dreamer, Eternal Warrior*
 
 Off the top of his head, Saito has lost count of the number of Grand Prix he has attended this season, but is pretty sure that he has "missed no Grand Prix weekends". He also estimates that he has flown almost over 250,000 miles in the last ten months, which is more than the distance from Planet Earth to the Moon.
@@ -88,7 +88,7 @@ Saito is currently sitting at 36 Pro Points, with his point cap packed to the br
 
 "I am at 6, 6, 5, 4, 3, 3. Those are my six best results, and I cannot expect to hit Platinum unless I do very well at Pro Tour *Eldritch Moon* in Sydney. However, with the race (against Braun-Duin and Duke) being so tight, I need to pick up every Pro Point I can. To me, playing *Magic* is about having fun. Winning is important, but being happy throughout the whole process is even more important. A good challenge with great opponents such as Duke and Braun-Duin is very enjoyable."
 
-![](http://media.wizards.com/2016/events/gptai16/gpTokyo2016_Day1_TomoharuSaito2.jpg)  
+![](https://i.ormos.uk/5e/ca/5ecae02fbe86ddc369f6075732a3a11cea04a8132781e7cac1dddf33f65246af.jpg)\
 *Tomoharu Saito at Grand Prix Sydney 2014. Always having a good time!*
 
 At the end of the day, Saito Wayfinder is not just about perfectly-aligned cards. Even a player of his stature is wandering the world in pursuit of unfulfilled aspirations, and hopefully he finds his way into the World Championship this September as the Grand Prix Master.

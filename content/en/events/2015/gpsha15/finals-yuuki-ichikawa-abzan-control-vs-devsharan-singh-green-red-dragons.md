@@ -56,7 +56,7 @@ render_recovery: []
 
 Ichikawa was at 33 Pro Points prior to this weekend. If he wins, the 8 Pro Points he receives would bump him up to 41. Along with the guaranteed 3 Pro Points at Pro Tour *Magic Origins*, that brings him up to 44 and only 2 points away to renew his Platinum status.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_FinalsYuukiIchikawa.jpg)  
+![](https://i.ormos.uk/6b/93/6b93e7461a573314160c9ed5a3741b8d359bb9f76cf5be71e57ccab5935a34a4.jpg)\
 *Yuuki Ichikawa is very close to achieving Platinum status once more.*
 
 Devsharan Singh, like Ichikawa, was also playing for his very first Grand Prix title. But instead of playing for Platinum, he was playing for a shot to become the Malaysia National Champion. With the win, he could instantly surpass the current point leader (reigning Malaysia National Champion Raymond Tan) and possibly earn a seat to the World *Magic* Cup in Barcelona as the new captain!
@@ -79,7 +79,7 @@ When Devsharan swung with both creatures again, Ichikawa had [Abzan Charm](https
 
 Devsharan started with [Elvish Mystic](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) and a facedown [Den Protector](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector), but lacked a fourth mana source. Ichikawa had [Satyr Wayfinder](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder), finding [Llanowar Wastes](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes) to cast [Hero's Downfall](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) on the morph.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_FinalsSinghDevsharan.jpg)  
+![](https://i.ormos.uk/b3/c7/b3c7f98d90ef6baa880de8253377f5000954622baaf1cd84140a28d5354dd10d.jpg)\
 *Devsharan Singh faces mana troubles in the second game.*
 
 When [Satyr Wayfinder](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) charged into the red zone, Devsharan tried to block with [Boon Satyr](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr). The crowd winced when Ichikawa used [Dromoka's Command](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) to  fight the mana elf while forcing Devsharan to sacrifice [Boon Satyr](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr).

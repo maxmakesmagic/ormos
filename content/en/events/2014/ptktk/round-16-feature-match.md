@@ -56,7 +56,7 @@ No. 16 Lee Shi Tian is a name that has been ringing through the halls as of late
 
 An often-reserved Lee was excited. He tried to hide it, but it failed. He had calculated that with a win here, along with a few other alignments of the stars, he would be in the Top 8.
 
-![](http://media.wizards.com/2014/events/ptktk/r16_garnier_lee.jpg)
+![](https://i.ormos.uk/6e/21/6e21501edae3eec1095b6a129c26b0dbe213aa1ff32fccb63629e01c32764a6c.jpg)
 
 *For 16th-ranked Lee Shi Tian, a third Pro Tour Top 8 was just within reach. For Spencer Garnier, his first big finish was just a win away.*
 
@@ -70,7 +70,7 @@ Lee used an early [Tormenting Voice](https://web.archive.org/web/20141012000000/
 
 The next turn the Caryatid came down. Lee didn't have all the pieces yet, but Garnier had to apply some damage. He needed a faster clock, so he tapped out for Elspeth. That was more than enough.
 
-![](http://media.wizards.com/2014/events/ptktk/r16_lee.jpg)
+![](https://i.ormos.uk/b4/9b/b49b1b34dbfab962ebc9f890856394daffd224c0d715a62bd1b4b3af8b53e9f7.jpg)
 
 *Could Lee combo off after a mulligan to four?*
 
@@ -92,7 +92,7 @@ Garnier flipped his cards feverishly in his hands, and each time he passed the t
 
 Garnier exhaled and put his hand of cards on the table. "You have it. I know you have it." He looked up, then sat back in his chair.
 
-![](http://media.wizards.com/2014/events/ptktk/r16_garnier.jpg)
+![](https://i.ormos.uk/92/fe/92fec3808160f44d222a94f81d783e0267255ce603ce1295a978e2afbd2c9f86.jpg)
 
 *Garnier sits back, hoping each turn would not be his last.*
 
@@ -134,7 +134,7 @@ It was in this precise moment, which stretched out for all of us, he knew he wou
 
 Lee literally leapt from his chair, knocking it over in the process, and ran towards his cheering MTGMintCard teammates and throttled into their arms.
 
-![](http://media.wizards.com/2014/events/ptktk/r16_leewin.jpg)
+![](https://i.ormos.uk/05/ec/05ec9983db8f60f229c03594b1ff3dcf375136289d3755a9fca3bfb04305dceb.jpg)
 
 *The embrace of friends and teammates was followed by an explosion of emotion from Lee, who earned his third Pro Tour Top 8 in two years.*
 

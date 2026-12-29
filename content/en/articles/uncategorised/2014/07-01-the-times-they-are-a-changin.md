@@ -72,7 +72,7 @@ If you've been to DailyMTG.com anytime recently like, say, right now as you're r
 
 The first major change you're going to notice next week is the time that we publish DailyMTG.com articles every day. For years, we've published all of our content at 9 p.m. Pacific/12 a.m. Eastern, and much of the *Magic* publishing world has followed suit. However, *Magic* is a global game, and midnight on the East Coast of America is 1 a.m. in Rio de Janeiro, 5 a.m. in London, and 1 p.m. in Japan—not to mention that midnight isn't exactly prime reading time on the East Coast to begin with.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/93864ijdfv_feat20140702_art.jpg)
+![](https://i.ormos.uk/e5/ba/e5ba6a6694ac675cbbd106c7b19d5a800dc5b3fd658b8b0471d488e6e170eec2.jpg)
 
 Chronostutter | Art by [Seb McKinnon](https://web.archive.org/web/20140701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 

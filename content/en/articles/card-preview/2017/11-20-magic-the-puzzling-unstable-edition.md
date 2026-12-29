@@ -70,13 +70,13 @@ X
 
 # Puzzle D5 – Connect the Dots
 
-![](https://media.wizards.com/2017/images/daily/ad4HNIv5GP_OsTi8nerh1.jpg)
+![](https://i.ormos.uk/e4/eb/e4eb610813f5f63b2f11b2bff050b07012a68f3c2e030e918888fb9299789bdc.jpg)
 
 * * *
 
 # Puzzle B4 – Find All the Fruits and Vegetables
 
-![](https://media.wizards.com/2017/images/daily/UFGNXGFfHS.png)
+![](https://i.ormos.uk/ea/35/ea35f409eee14816b8e8be2ec0a2449d81b49d899031377134fec218875f775c.png)
 
 *   Apple
 *   Banana

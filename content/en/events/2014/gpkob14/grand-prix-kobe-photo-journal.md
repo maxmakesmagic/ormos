@@ -61,37 +61,37 @@ At last, Grand Prix Kōbe 2014 has started. Let's make our way to the tournament
 
 The venue is at the Kōbe International Exhibition hall. The Port Liner Monorail's Shimin Hiroba station is nearby. The monorail connects from downtown Kōbe passes through the venue and terminates at Kōbe Airport. 
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou01.jpg)
+![](https://i.ormos.uk/47/c5/47c51c20a8bf710fb92fa44ff917f25d3d654c8a8bac5fce60d526798ab7334a.jpg)
 
 *Once through the ticket gates, let's head to the left.* 
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou02.jpg)
+![](https://i.ormos.uk/a4/0e/a40e4c8feed30d119bb19f84b56cad642a4e734ef8fed22eff876fecaca18ed1.jpg)
 
 *Immediately there is a staircase that will take us down to the venue.* 
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou03.jpg)
+![](https://i.ormos.uk/03/65/03658a3eab0aa145a58e0f81e3d9fa84d1fa50e87ed059d62eb4dd943a0106e2.jpg)
 
 *From here you can see the entrance to the venue.* 
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou04.jpg)
+![](https://i.ormos.uk/1a/a5/1aa5b80159d7e6f647c957d6542f04ec5210474fccec71e875442ddca2efd449.jpg)
 
 *On the left-hand side is the Kōbe Interantional Exhibition Hall's entrance. Quite of few people are trying to enter this morning.* 
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou05.jpg)
+![](https://i.ormos.uk/d0/b9/d0b9f793a8842e3fbe4e1065babf4833733ec3a8133bfa646f970f9eb52298e7.jpg)
 
 *The hall on the first floor houses side events, the artist area, and shops. On the left side there is an escalator that will take us to the second floor, where the main event hall is.* 
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou06.jpg)
+![](https://i.ormos.uk/db/aa/dbaac44ccc0f4c7f928834cfe19bed6fe7b03427ce964bcebe17f48992511330.jpg)
 
 *Let's first check out the first floor. At the registration desk, officials wearing summer kimono will collect signup forms.* 
 
@@ -103,31 +103,31 @@ The venue is at the Kōbe International Exhibition hall. The Port Liner Monorail
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou08.jpg)
+![](https://i.ormos.uk/b7/55/b755861fe0694327fa52be09000157e153119c4d82d2e814336a4fbfdfe5af42.jpg)
 
 *In the middle of the first floor sits the stage, surrounded by festival lanterns. Various fun events will take place here throughout the weekend.* 
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou09.jpg)
+![](https://i.ormos.uk/f4/b2/f4b2571f54db055c5493b0af6b98f72e086be9bf6756f16e83e84c28505c319b.jpg)
 
 *Shops display their wares while players gather around. Business is prospering.* 
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou11.jpg)
+![](https://i.ormos.uk/61/b2/61b2f70666b5fe3f85828264be5404e53756492e06807f0f9f3e609a606a33ba.jpg)
 
  *On the second floor sits Grand Prix Kōbe's main event area. The tournament has been split into two sides--blue and black.* 
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou12.jpg)
+![](https://i.ormos.uk/e3/ae/e3ae4324e1845acb3928c42d479552b84a2253308ecadf96659aeaea9ce02ee0.jpg)
 
  *Here the head judges make their opening announcements. This time the two head judges are Level 5 Riccardo Tessitori (center) and Level 4 Daniel Kitachewsky (right).* 
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou13.jpg)
+![](https://i.ormos.uk/cd/b5/cdb580edcbfb4dd09b438ef17a01352d4b7b2bc781bca32d6e1b137d3ce83bea.jpg)
 
  *Grand Prix Kōbe is being run by BIG MAGIC. Here, Big Magic's Mr. Itou welcomes and thanks all the players for attending. After this round one will begin.* 
 

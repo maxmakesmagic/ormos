@@ -80,7 +80,7 @@ Nico Bohny is the lone Swiss member of the Austri-Germany Alliance. A mainstay o
 
 Just like Bohny, Melissa DeTora is part of an international team in Team Revolution. Losing to eventual winner Tom Martell in the Top 8 of Pro Tour *Gatecrash*, she is currently a Gold pro on the hunt for more Pro Points. Her Modern deck did not serve her well so far, but her White-Black Midrange Draft deck turned out to be unbeatable yesterday. Depending on your color combination, the black cards of *Born of the Gods* and *Theros* can support aggressive and controlling strategies alike. This makes black a challenging color to draft, but DeTora rose to the challenge and reaped the rewards. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r10_bohny_detora.jpg)
+![](https://i.ormos.uk/ae/66/ae66817b6a8238702daadb24228b5079b4e58e7d57af67c1448ccce68eb0ae7c.jpg)
 
  *Both Nico Bohny and Melissa DeTora have put up solid finishes in Limited at this Pro Tour, but only one of these players would remain undefeated in the 40-card rounds of Pro Tour *Born of the Gods*.* 
 
@@ -110,7 +110,7 @@ For Game 2, DeTora started with [Satyr Rambler](https://web.archive.org/web/2014
 
 At this stage, Bohny had the stronger follow-up in a bestowed [Eidolon of Countless Battles](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Countless+Battles), turning [Lagonna-Band Elder](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lagonna-Band+Elder) into a 5/4. [Lash of the Whip](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+of+the+Whip) killed the Elder after one hit, but thanks to Bestow, DeTora still had the Eidolon to worry about. While DeTora was looking for solutions with [Read the Bones](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones), Bohny was happy to play out his creatures and to keep attacking with his Eidolon. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r10_bohny.jpg)
+![](https://i.ormos.uk/8e/c2/8ec2b1119abf0af5ab28d0a2e0e1b6d48f13844f9cc404d3c8b16576b94b8346.jpg)
 
  *Bohny's white-red strategy is one of the favorites in Limited thanks to the addition of *Born of the Gods*.* 
 

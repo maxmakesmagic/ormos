@@ -74,7 +74,7 @@ render_recovery: []
 
 ## *MTG Arena*'s Fifth Anniversary Celebration Continues!
 
-![Celebrate MTG Arena's fifth anniversary](https://media.wizards.com/2023/images/daily/1920x1080_5th_anniversary.jpg) 
+![Celebrate MTG Arena's fifth anniversary](https://i.ormos.uk/e1/5e/e15edd470bc7a00828b9e435f5282251cc4e1a2b45b4155eb83c32ce32b3dea0.jpg)
 
 *MTG Arena* began open beta almost five years ago. Since then, Magic and MTG Arena have been through a lot of change and growth, and so have each one of us. Over the next week, we’ll be sharing some of how *MTG Arena* has changed what we do and how we do it, but we would also love to hear from you, our community, on how *MTG Arena* might have affected your days, or maybe even a memorable story you have with us. [Tag us on socials](#social) to tell us your story!
 
@@ -98,7 +98,7 @@ Beginning tomorrow, September 19, to help you get into the celebratory mood, loo
 
 ## MagicCon: Las Vegas Creator Arena Presented by IHOP
 
-[![MagicCon: Las Vegas logo](https://media.wizards.com/2023/images/daily/c1ljafe9hubu.jpg)](https://mcvegas.mtgfestivals.com/?utm_source=wizards&utm_medium=dailymtg&utm_campaign=magiccon-lv) 
+[![MagicCon: Las Vegas logo](https://i.ormos.uk/6a/1e/6a1ec3d3470387ed46459ac83dc90d1c193eae54d07ce256b15c15c48368d0ad.jpg)](https://mcvegas.mtgfestivals.com/?utm_source=wizards&utm_medium=dailymtg&utm_campaign=magiccon-lv)
 
 Are you attending [MagicCon: Las Vegas](https://mcvegas.mtgfestivals.com/?utm_source=wizards&utm_medium=dailymtg&utm_campaign=magiccon-lv) this weekend? Make sure to stop by Creator Arena presented by IHOP! We will have many of your favorite *Magic* content creators, fully stocked *MTG Arena* accounts, and lots more casual *Magic* to play.
 
@@ -199,9 +199,9 @@ The September 2023 Ranked Season begins August 31 at 12:05 p.m. PT and ends Sept
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 
-![Ego Drain card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_ego_drain.png) 
+![Ego Drain card style](https://i.ormos.uk/17/97/17971114f5b38dfc43a9b0a5583bd265d99dceda6b668ea3383f47deeb41689b.png)
 
-![Regal Bunnicorn card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_regal_bunnicorn.png) 
+![Regal Bunnicorn card style](https://i.ormos.uk/79/97/79976dc29d68eb0868bb94569a32a378b7ffbf0f95d862f9041004f77e6111a7.png)
 
 * * *
 

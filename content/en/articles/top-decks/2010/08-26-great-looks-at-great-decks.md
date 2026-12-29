@@ -76,7 +76,7 @@ render_recovery:
 ---
 This past weekend crowned a number of new 2010 [National Champions](/en/articles/feature/2010/08-22-utter-leyton-johannsen-and-jackson-crowned-national-champs). Even better—especially for you at home, who were not lucky enough to view the action in real life—we have some awesome new looks at some of our favorite archetypes ... plus a couple of brand new ones! One of the most diverse—inspired even—Standard formats in years continues with names you might already know, like Mythic Conscription and [Pyromancer Ascension](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), plus soon-to-be favorites like Dredge-uh-Vine and Soul Sisters. Let's go!
 
-![](http://media.wizards.com/images/magic/daily/td/td105_chart1.jpg)  
+![](https://i.ormos.uk/a6/09/a6097b2924a1a29e3f9601f32e3dcc593bd9b3c34269cf20146547204777c1ea.jpg)
 
 Mythic Conscription
 
@@ -297,7 +297,7 @@ Who has inherited the bounties of the graveyard? [Fauna Shaman](https://web.arch
 
 The Dredgevine decks of previous seasons already played [Misty Rainforest](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest) and [Verdant Catacombs](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Catacombs) to power up [Hedron Crab](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab). But now those green-fetching options are going for—believe it or not—*actual [Forest](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s!* The secret to this deck's synergy is that [Fauna Shaman](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) can set up the same kinds of absurd draws that [Merfolk Looter](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) and [Enclave Cryptologist](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enclave+Cryptologist) did in the past ... but actually aim.
 
-![](http://media.wizards.com/images/magic/daily/td/td105_Vengevine.jpg)  
+![](https://i.ormos.uk/61/c2/61c2dfb5ccadaec9b0333dc631727cec4233df011772dbbc9afeaab1a28759af.jpg)
 
 Your goal with Dredge-uh-Vine in front of you is to flop [Vengevine](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)s and [Extractor Demon](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extractor+Demon)s into the graveyard however you can, then haste them into the battlefield, hopefully crashing forward at the same time with [Renegade Doppleganger](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Doppleganger)s.
 
@@ -402,7 +402,7 @@ And there were all kinds of different factors around when to get an [Eye of Ugin
 
 One of the limitations we have lamented for some weeks is the seeming randomness of ramp-on-ramp mirrors. It often feels like one mage has two accelerators and the other—especially on the draw—has his or her hands tied (or is forced to mulligan without a way to get big faster).
 
-[![](http://media.wizards.com/images/magic/daily/td/td105_solRIng.jpg)](/en/articles/arcana/2010/01-04-announcing-from-the-vault-relics-2)  
+[![](https://i.ormos.uk/16/11/16119197f898b3c6982ce896098ab7778cf896a6bfdf716fd14a0725d4bb70b8.jpg)](/en/articles/arcana/2010/01-04-announcing-from-the-vault-relics-2)
 
 Out of the sideboard Conrad played a tiny [Sol Ring](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring), inspired by none other than Zvi Mowshowitz. [Joraga Treespeaker](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker) lets the player on the draw (or any ramp in a sideboarded game) to start the acceleration game a turn sooner, and for that matter, to break serve.
 
@@ -824,13 +824,13 @@ I actually playtested against this deck a fair amount (albeit *after* the tourna
 
 Over the course of several games I built up a respect for the deck's overall play. I mean, *of course* this deck should blow out Red Deck or Boros Bushwhacker, but something bigger? Or maybe a combo deck? Turns out it's pretty good there.
 
-![](http://media.wizards.com/images/magic/daily/td/td105_Elspeth_Knight-Errant.jpg)  
+![](https://i.ormos.uk/69/b4/69b40e42cca4d7dc22489304f2f6d0f361c1ff2e551486a47b455657321cb57b.jpg)
 
 Soul Sisters is a great example of synergy overcoming a seeming gap in card power. All those [Soul Warden](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden)s team up with all those other little guys in more than one way—at the same time. [Elspeth, Knight-Errant](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) doesn't just make a 1/1 ... she gears up "the [Tarmogoyf](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)" and the "[Baneslayer Angel](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)." [Ranger of Eos](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) doesn't just grab a pair of "[Baneslayer Angel](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)s", it can set up a [Soul Warden](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden) board that allows the deck to literally explode with life points the following turn.
 
 This deck plays for a surprisingly long-term game, and litters the board with cards that many players won't deign to interact with ... until it's too late.
 
-![](http://media.wizards.com/images/magic/daily/td/td105_chart2.jpg)  
+![](https://i.ormos.uk/1f/29/1f2917e2289d442a589a6e25dadde6dcd029de8bdaae6496a2b7b269aa1d7862.jpg)
 
 Red-Green Valakut Ramp
 
@@ -1188,7 +1188,7 @@ The Gräfensteiner list literally transforms into *a different combo deck!*
 
 Remember when we were talking about how each [Pyromancer Ascension](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) player has to think about how he can avoid or beat a hateful sideboard? That first-turn [Relic of Progenitus](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus)? That damnable Leyline of whatever ([Sanctity](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctity)? [The Void](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Void)? You know, "whatever")?
 
-![](http://media.wizards.com/images/magic/daily/td/td105_Emrakul_the_Aeons_Torn.jpg)  
+![](https://i.ormos.uk/9b/5e/9b5e7a0683b84fa5cfd2a65cd7db24108ed096521a6a7c1c0fce39fbf4579c85.jpg)
 
 Different mages have opted for little Jace, or chasing down with [Kiln Fiend](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend)s. These, however, went with [Spawning Breath](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Breath) and [Emrakul, the Aeons Torn](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn).
 

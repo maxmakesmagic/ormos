@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Musashi_Team.jpg)
+![](https://i.ormos.uk/3c/08/3c08da37e15df14783675ae75ec2b51c1e515f0c41eafe5f80f392a25e916a56.jpg)
 
 Last season's winners are back and remain unchanged, as Japanese super-team Musashi aims to add another set of trophies to their collection in the 2017–18 season.
 

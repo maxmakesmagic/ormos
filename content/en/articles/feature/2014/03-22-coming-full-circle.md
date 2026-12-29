@@ -77,7 +77,7 @@ Before long, Wise didn't have to worry about having the cards he wanted to play 
 
 It's a story not unique to Omaha, but players like Wise make a unique impact wherever they are. Not only does he provide cards for his community, he also judges local events and organizes trips to larger tournaments, giving players who may not otherwise be able to attend a group to travel with.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/stevewise.jpg)  
+![](https://i.ormos.uk/bb/81/bb8126e6f419178e9d33e5f8d056a5e033a9bd5571fed7c0fb660254d9e91c54.jpg)\
 *Steve Wise* 
 
  

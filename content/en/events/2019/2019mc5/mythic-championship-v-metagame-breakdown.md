@@ -71,7 +71,7 @@ No, really, with 169 total copies, [Once Upon a Time](https://web.archive.org/we
 
 But the most-played cards are merely a sneak peek. I broke down the entire metagame, so follow me on an adventure through the new Standard with a representative list for each archetype from [all 68 decklists in the field](https://web.archive.org/web/20211205031611/https://magic.wizards.com/en/events/coverage/2019MC5/all-mythic-championship-v-standard-decklists).
 
-![](http://media.wizards.com/2019/events/2019MC5/MCV_Metagame_Popular_Decks.jpg)
+![](https://i.ormos.uk/84/68/84685c93262b01a5497858a4a86f9492cea312718a01512992936094600290a8.jpg)
 
 These are all archetypes that were registered by four or more players, and together they make up 79.5% of the metagame. We'll get to the remaining 20.5% later.
 
@@ -604,7 +604,7 @@ Gruul Aggro, the deck chosen by World Champion Javier Domínguez and three Chall
 
 The finishing power of this deck is also absurd, thanks to [Embercleave](https://web.archive.org/web/20191011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embercleave) and [Collision // Colossus](https://web.archive.org/web/20191011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collision+%2F%2F+Colossus). Suppose your opponent is at 17 life and blocks your [Questing Beast](https://web.archive.org/web/20191011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Questing+Beast) with a 4/4. Seems pretty safe, right? Well, if both the Equipment and the pump spell come down, then [Questing Beast](https://web.archive.org/web/20191011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Questing+Beast) turns into a 9-power double-striking deathtouch trampler, which (due to the interaction between trample and deathtouch) means that all of a sudden the attack is lethal. Don't underestimate the damage output potential of this deck.
 
-![](http://media.wizards.com/2019/events/2019MC5/MCV_Metagame_decks_Rogue.jpg)
+![](https://i.ormos.uk/5b/23/5b2364147cf4f13495071da4e1cbc232de0144ae7a07212ade61442c4d41317a.jpg)
 
 These are all archetypes that were registered by three or fewer players. Together they make up 20.5% of the metagame and add to Standard's competitive diversity.
 

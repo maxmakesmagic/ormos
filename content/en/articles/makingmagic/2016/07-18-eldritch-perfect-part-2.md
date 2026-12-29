@@ -190,7 +190,7 @@ All that was fine and good, but it now meant that we had two mythic rare red-gre
 
 Fast-forward to many months later. We're now working on *Eldritch Moon*. As I explained in my [second preview column](/en/articles/makingmagic/2016/07-04-over-the-moon-part-2), we ended up using the double-faced cards to represent the dark mutation of Emrakul. Instead of the sun and crescent moon, we had moved to a full moon and Eldrazi symbol, as these double-faced cards weren't like the ones in *Innistrad*, *Dark Ascension*, or *Shadows over Innistrad*. Well, except one exception.
 
-![](http://media.wizards.com/2016/images/daily/cardart_EMN_Ulrich-of-the-Kralenhorde.jpg)
+![](https://i.ormos.uk/db/6c/db6ca3f9b57e352c3e327865429ba16f451c16364faa64cef4edfc3f11472f99.jpg)
 
 [Ulrich of the Krallenhorde](https://web.archive.org/web/20160718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulrich+of+the+Krallenhorde) | Art by [Slawomir Maniak](https://web.archive.org/web/20160718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 

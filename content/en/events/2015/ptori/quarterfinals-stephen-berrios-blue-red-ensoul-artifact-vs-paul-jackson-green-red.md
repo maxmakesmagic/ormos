@@ -66,7 +66,7 @@ Chicagoan Stephen Berrios seemed a little more blasé, but he was pumped. A bit 
 
 The match-up can be a very swingy one. Both decks rely on engine-like cards to start doing their unfair things. If Berrios can get his little artifacts going, with an [Ensoul Artifact](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) and a [Shrapnel Blast](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) early enough, he can scoop the win right out from under Jackson. As Jackson's deck requires that the first turns are spent accelerating his mana, fast assaults from the skies is a weak point.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_qf_berrios_jackson.jpg)  
+![](https://i.ormos.uk/f6/77/f67750283ad20c0ab5caf2b711940900c9280a6d11582c0bf90e580fe4699052.jpg)\
 *Stephen Berrios found a regimen that allowed him to maximize his enjoyment of the game. His opponent this round is Australia's Paul Jackson, who sought to improve his already stellar weekend.* 
 
 But on the other side, if Berrios gives the mana ramp too much time, [Dragonlord Atarka](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) will obliterate any potential offense and let Jackson cruise to a win with a board full of green dudes.
@@ -79,7 +79,7 @@ Jackson used multiple [Rattleclaw Mystic](https://web.archive.org/web/2015080200
 
 "A day late and a dollar short," Berrios remarked as he drew his third land. He kept playing out the game, but his heart wasn't quite in it. Looking across the table at the veritable Big Green Monster of ramp creatures, he knew it was only a matter of time before he got blown out completely.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_qf_berrios.jpg)  
+![](https://i.ormos.uk/4e/49/4e49c07e2468d212f06c0f5afb34f240d575e2903f84596bda42217e4939e4c7.jpg)\
 *Berrios's deck is explosive, but it still needs the right combination of lands and spells to put on the early pressure.* 
 
 After [Dragonlord Atarka](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka)'s appearance, Berrios shook his head and picked up his cards.
@@ -100,7 +100,7 @@ Just as quickly as he was knocked down, Berrios got a rebound swing in.
 
 The two shuffled up and hoped for a more even final game. Both decks showed off their grandiose capabilities in the first two games—netting lopsided victories each time—and both players said that a more even-handed last game would be nice.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_qf_jackson.jpg)  
+![](https://i.ormos.uk/21/e9/21e9e70a594de9ac0ce7c6ab13801af225f90043404e3031e8bcf04b31b94b01.jpg)\
 *From Perth, Australia, Jackson will be going to many more Pro Tours thanks to hitting Gold in the Pro Tour Players Club.* 
 
 The even-handedness began when both players went to six cards, then both players shipped their Vancouver scry to the bottom of their decks. But mulligans likely favored the Aussie, as his deck was built of more consistent parts.

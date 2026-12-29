@@ -175,7 +175,7 @@ There's no easy solution for any of these problems, but let's look at some easy 
 
 **1\. You didn't get enough mana to cast your big creatures:** You need to play a bunch of mana sources in order to reliably cast your five and six mana threats, but even then you are going to get mana screwed from time to time. If my deck has three five-drops and two or more six-drops, then I'm going to want to play at least eighteen mana sources, but I would prefer to have nineteen or even as many as twenty-one mana sources if some of them are mana Myr, Llanowar Elves, or something similarly fragile.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/li/li126_ironmyr.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Remember, you can't spell 'fragile' without 'agile'</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4f/d6/4fd62ce6dcb7c649470e3977077114c8b575b96f6495615260d698abceb521d5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Remember, you can't spell 'fragile' without 'agile'</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

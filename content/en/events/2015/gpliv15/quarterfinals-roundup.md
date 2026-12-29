@@ -69,7 +69,7 @@ Jonsson started off aggressively in the first game, with a [Jeskai Sage](https:/
 
 Too many lands was Jonssson's problem in the second game as well. After an early creature stall Carvalho kept making fat green and red monsters while Jonsson could only drop more lands. A double-block on a [Glacial Stalker](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Stalker) ended up with Jonsson being blown out by [Dragonscale Boon](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) and that was the end of Jonsson's tournament.
 
-![](http://media.wizards.com/2015/events/gpliv15/QFCarvalhoJonsson.jpg)
+![](https://i.ormos.uk/e8/47/e847f2cf61114d952a95c1db88f858a00e52b5f9c30191a9fd7b418d30935f20.jpg)
 
 **Marcio Carvalho defeats Andreas Jonsson 2-0**
 
@@ -77,13 +77,13 @@ Daniel Oppliger's game against Martin Dang had a slightly delayed start as Oppli
 
 Oppliger had a better mana draw in the second game and for a while looked to have the upper hand. Both players were plinking away at each other for two damage a turn, but Oppliger had a [Bloodfire Mentor](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Mentor) to filter away excess lands and improve his card quality. The game turned when Dang used [Mindswipe](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindswipe) to counter a [Gore Swine](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore+Swine). The damage from the [Mindswipe](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindswipe) upset the racing math and a follow-up [Master the Way](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+the+Way) to Oppliger's face put Dang into the Semi-Finals.
 
-![](http://media.wizards.com/2015/events/gpliv15/QFDangVsOppliger.jpg)
+![](https://i.ormos.uk/e3/52/e35230cbc2b021fb4357e86707b6a4c3f9b807041d828cc15cbc56649d70ee55.jpg)
 
 **Martin Dang defeats Daniel Oppliger 2-0**
 
 The Abzan mirror-match between Nikolas Labahn and Timothée Simonot also made it to the televised coverage. Labahn took the first game with some early bear beats. Simonet came back to take the second. The decider ended up being a very tight affair. I thought Simonet would take it on the back of [Rakshasa Deathdealer](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer). Labahn had other ideas and his [Elite Scaleguard](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Scaleguard) opened up opportunities to attack and eventually went all the way to deal the final damage in a tight third game.
 
-![](http://media.wizards.com/2015/events/gpliv15/QFSimonetVsLabahn.jpg)
+![](https://i.ormos.uk/d9/df/d9dfadf77d5e66e665f16a384db5fad04f08c09e806118a7ceffa478a514c4dd.jpg)
 
 **Nikolas Labahn defeats Timothée Simonot 2-1**
 

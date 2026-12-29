@@ -79,7 +79,7 @@ It's time for another cube update, and this time we've got *Modern Cube* on the 
 
 First, I'd like to roll out the red carpet for one of our design interns Aaron Sorrels, who made a *ton* of updates on this iteration of *Modern Cube*, and give him a chance to speak to what fueled his changes and some of his favorite things to do in this cube:
 
-![Aaron Sorrells](https://media.wizards.com/2022/images/daily/8DwenweyER.jpg)
+![Aaron Sorrells](https://i.ormos.uk/cd/cb/cdcb991925b89a6f4370ee220ad5719c688ce33ed7437f86dd3746a58c8fdaba.jpg)
 
 *Hello! My name is Aaron Sorrells, and I was a casual play design intern over the summer. I worked with Carmen to craft this massive cube update. We added a lot of new cards from throughout the last year, changed some supported archetypes, and I even got to add some of my personal favorites from my own cube.*
 

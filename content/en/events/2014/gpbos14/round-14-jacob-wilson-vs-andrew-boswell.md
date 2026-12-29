@@ -84,7 +84,7 @@ Boswell used Lavamancer to take out the newly minted Voice, used [Maelstrom Puls
 
 **Jacob Wilson 1 - 1 Andrew Boswell**
 
-![](http://media.wizards.com/2014/events/gpbos14/r14_boswell.jpg)
+![](https://i.ormos.uk/28/27/282768219d6a68b1709370749d83dfdb6c80e581fb51259a4c28d82d47e72de5.jpg)
 
 *Andrew Boswell*
 

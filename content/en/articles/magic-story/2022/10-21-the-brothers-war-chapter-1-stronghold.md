@@ -153,7 +153,7 @@ Before he could say anything more, Elspeth raised her hand to stop him. She cros
 
 Everyone who had gathered in Kaya's makeshift war room, save Elspeth, huddled around a glowing sphere of ghostly light that hovered over a pool in the room's center. At the head of the crowd was the other freshly arrived Planeswalker, Vivien Reid, who Teferi had met on Ravnica during their struggle against Nicol Bolas.
 
-![](https://media.wizards.com/2022/images/daily/7h4nywndey.jpg)
+![](https://i.ormos.uk/6f/fa/6ffae7de7f4d72e97833cfcd2283f18b44ecc7f9e48bec35a5577b917023548a.jpg)
 
 Art by: [Peter Polach](https://web.archive.org/web/20221021000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Peter%20Polach%22])
 

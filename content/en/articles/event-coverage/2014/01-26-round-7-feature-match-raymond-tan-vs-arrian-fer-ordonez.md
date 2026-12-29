@@ -50,7 +50,7 @@ Despite a mulligan by Arrian, Raymond was facing an equally if not more painful 
 
 Still, some early skirmishes played out above the board as Arrian's [Shipbreaker Kraken](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipbreaker+Kraken) met [Griptide](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide), then [Stymied Hopes](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stymied+Hopes). Meanwhile, Raymond's [Omenspeaker](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker) and [Wavecrash Triton](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) traded blows with [Wingsteed Rider](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) for life totals at 14-13 in Raymond favour. Until [Nimbus Naiad](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) on [Wingsteed Rider](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) that is.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r7_arrian.jpg)
+![](https://i.ormos.uk/f6/b2/f6b20e59bc4d63af87694bc9cd31b53347ce1d77edcf2d2bf4745a6e93ced2d4.jpg)
 
 *Arrian having [Wingsteed Rider](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) work out.* 
 
@@ -62,7 +62,7 @@ Raymond opted for the unconventional play of [Griptide](https://web.archive.org/
 
 This was the perfect setup for [Thassa's Emissary](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Emissary) to be bestowed on Waveclash Triton, a play three turns in the making, but which took Raymond all the way with a supporting cast of [Griptide](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide)s.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r7_raymond.jpg)
+![](https://i.ormos.uk/41/51/4151973b9327acdad6cd1a463631ab1de9bfa8b7d8ae1e404091de237ad70cfb.jpg)
 
 *Raymond all cool with [Thassa's Emissary](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Emissary) on Triton.* 
 

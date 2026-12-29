@@ -93,7 +93,7 @@ Imagine this scenario: a group of friends, maybe a monthly board game group, sto
 
 Releasing November 16, *Magic* Game Night will be available in [local game](https://web.archive.org/web/20180827000000/http://locator.wizards.com/) and mass market stores around the world. The MSRP is $39.99 (applies only to the United States and Canada).
 
-![Magic Game Night packaging](https://media.wizards.com/2018/images/daily/ASdBWyf2wj.png)
+![Magic Game Night packaging](https://i.ormos.uk/5c/7a/5c7ab15310e64507d177f1bda2f1bcb3d6d9a4560e7d5e9126bb55bbc8df8747.png)
 
 But wait, there's more!
 
@@ -439,4 +439,4 @@ The lands will also be art you've likely seen before, but all shiny and cool.
 
 The Gift Pack releases November 16 and will be available in local game stores and mass market stores everywhere. It will have an MSRP of $19.99 (applies to the United States and Canada only).
 
-![Gift Pack packaging](https://media.wizards.com/2018/images/daily/EGtWjYBiYj.png)
+![Gift Pack packaging](https://i.ormos.uk/a1/16/a11630616f27fc58a59f6d3b6ee4ceed6d55630711252877fc6b760b42ac019b.png)

@@ -76,7 +76,7 @@ A second [Oath of Nissa](https://web.archive.org/web/20160626000000/https://gath
 
 Since he was holding [Archangel Avacyn](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn), he felt that it was relatively easy to assume the role of the control player, and try to fire off Nissa's ultimate ability instead. Huang took the defensive fork in the road, while Ichikawa had to work extra hard hard to kill the opposing Planeswalker that was causing him so much grief.
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16_finals_ichikawa.jpg)  
+![](https://i.ormos.uk/86/d3/86d3c6f4f1ea799cf589a395ebd2fa3830be538e2ae824063fa059e043772311.jpg)\
 *Yuuki Ichikawa is very behind, even if its only turn 3.*
 
 Ichikawa had no turn 2 plays, and seemed to be very, very behind, but [Eldrazi Displacer](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) was his attempt to pull ahead. What else could Ichikawa do to get out of the fix?
@@ -105,7 +105,7 @@ A second 2/2 [Hangarback Walker](https://web.archive.org/web/20160626000000/http
 
 [Linvala, the Preserver](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+the+Preserver) was a great card for comeback situations, but Ichikawa had double [Eldrazi Displacer](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) and a ton of mana to keep it in check. It did cost a lot of mana, but his aim was hold the fort with [Jace, Telepath Unbound](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound), and to protect [Nissa, Sage Animist](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist).
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16_finals_huang.jpg)  
+![](https://i.ormos.uk/96/1a/961aa8803b14a381cc0d3758039003fb6c16845d8d7f03ee003a6192cc53e990.jpg)\
 *It is Huang Yung-Ming's turn to answer his opponent's Planeswalkers.*
 
 Doing some complex math, he floated six mana in his mana pool before untapping them and transforming them into creatures with Nissa's ultimate.
@@ -126,7 +126,7 @@ Keeping an sketchy hand with no two drops or a third land, Huang found himself i
 
 Feeling little pressure, Ichikawa took his time to set up his mana, and even found time for [Tireless Tracker](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) to net himself a Clue. The follow-up of [Collected Company](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) gifted Ichikawa with [Sylvan Advocate](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) and [Lambholt Pacifist](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Pacifist).
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16_finals_hand.jpg)  
+![](https://i.ormos.uk/97/03/9703ecb5d6a4078cc66270565b329436c4f17ae61b4178312fd4d782f1726bd8.jpg)\
 *Huang Yung-Ming has the action, but not a third land.*
 
 [Dromoka's Command](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) was Ichikawa's next backbreaking play, and Huang was holding four [Declaration in Stone](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone), double [Linvala, the Preserver](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+the+Preserver) and [Archangel Avacyn](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) that he couldn't cast. As the Clues started piling up for Ichikawa, winning was customary from that point.

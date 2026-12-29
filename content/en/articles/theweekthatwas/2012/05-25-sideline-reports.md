@@ -83,13 +83,13 @@ render_recovery:
 ---
 Every **Magic** player with even a shimmer of competitive fire has at one point or another fantasized about playing in the finals of the Pro Tour. When the jagged edges of reality begin to poke into that fantasy you realize how much has to happen for you to get there. First of all, you need to qualify—something hundreds of other people in your area are also gunning for every Saturday. Then, metaphorical blue envelope in literal hand, you need to find a team of like-minded and motivated players to work with. With new cards coming out just weeks before the event, you and your team have to not only find a deck but accurately gauge what everyone else is going to be playing. And then... assuming you have qualified, you have found the right team, and your team has found the right deck, it needs to be your turn.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw196_hayne.jpg)
+![](https://i.ormos.uk/af/98/af98bfa27d55c4c82c3c1ceca1d8078872a6d4702836983c6f03897b9c1a6cc6.jpg)
 
 *Alexander Hayne, Pro Tour* Avacyn Restored *Champion 2012*
 
 For [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) winner Alexander Hayne and his finals opponent Gaudenis Vidugiris, it was their turn. Watching from the sidelines were their teammates and deck collaborators David Caplan and Sam Black. Caplan, who worked with Hayne on Team ManaDeprived for the past couple of events, had his turn at the [World Championships in San Francisco](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again) when their Red Deck Wins take on Standard carried Caplan to the Top 8. StarCityGames Black teammates Black and Vidugiris have long been collaborators and constants on New York-based Hall of Fame teams that have coalesced around the likes of Zvi Mowshowitz and Jon Finkel. They have each had a turn in the Top 8—Vidugiris with Mono-Black Infect for [Pro Tour Nagoya](/en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya) and Black with Blue Poison at [Pro Tour Philadelphia](/en/events/2011/ptphi11/estratti-starts-modern-revolution-in-philly).
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw196_black.jpg)
+![](https://i.ormos.uk/7f/cd/7fcd414cf7299c29d8f2e2ee8d625504ed9170f2ec46600d8ac020ba03d6d880.jpg)
 
 "I've been building decks forever, but it's helped a lot to have great players to work with," said Sam Black of his deck building resume. "I went undefeated at Regionals in 2006 with a [Chord of Calling](https://web.archive.org/web/20120525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) deck of my own design, and then the 'Win a Car' event at Worlds with my Goblin deck. I always try to build a lot of decks, but recently they've been successful a higher percentage of the time—Poison Shoal, Esper Spirits, and Stalker Spirits most notably."
 
@@ -97,7 +97,7 @@ Neither player stood alone on the sideline either, as they were both part of lar
 
 Black said about the deck that placed two members of the team into the Top 8: "I know a lot of people had been working on Stalker/Savagery decks. I think the main thing that made ours work better was figuring out how to do the mana properly, which was mostly a product of a lot of work I'd done with various three- and four-color green decks. Other testing we did to figure out that [Wolfir Silverheart](https://web.archive.org/web/20120525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart) was one of the pillars of the format and one of the cards we were most interested in getting the most possible value out of was also very important."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw196_drog.jpg)
+![](https://i.ormos.uk/2d/c9/2dc97ab27c73eb87fbded5e8780e2611eed7e506299187f5c18e20d14eac04ca.jpg)
 
 [Drogskol Captain](https://web.archive.org/web/20120525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain) | Art by [Peter Mohrbacher](https://web.archive.org/web/20120525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Peter+Mohrbacher%22%5D)
 
@@ -109,7 +109,7 @@ There were plenty of other decks on the table right up until the eleventh hour, 
 
 Instead, the history book records that Alexander Hayne became the first Canadian to win an individual Pro Tour since the late nineties. It was a win shared by every single person on the much-less-ballyhooed Team ManaDeprived. The roster of Canadians—Hayne, Caplan, Pascal Maynard, Doug Potter, Jason Yorgason, Greg Dolan, Francis Toussaint, Matt Mealing, Noah Long, Dan Lanthier, Robert Smith, Marc Anderson, and Daniel Grenier—was supplemented by honorary Canadian Adam Yurchick, and all of them hung on every potentially miraculous draw of the card from the Player's Lounge, which was playing the live webcast.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw196_caplan.jpg)
+![](https://i.ormos.uk/9d/8c/9d8ca1ec02a5bbd705d4a768a2b12fff1baf7083b0d583ef9a5be3d3c2931d6b.jpg)
 
 "The tension was extraordinary," said Caplan of watching the three historic rounds on Sunday play out. "The Canadians all arrived quite early to ensure we could save the front three rows, where we stayed all day to cheer Alex on. Having tested the matchups so much, the whole team would yell their opinions of what they think Alex should do, and discuss opponents' lines of play and sideboard strategy. When Alex won his matches the team went crazy, we were so proud of Alex and his deck was so exciting to watch!"
 
@@ -117,7 +117,7 @@ Caplan made the trans-Atlantic cruise with Hayne to prepare for the Pro Tour in 
 
 "While we did get quite a bit of testing done on the ship, we spent a lot of time sightseeing, swimming, and playing a variety of other games," said Caplan. "Our testing was very efficient and we built almost every deck we expected in the format. We'd spent a few hours each day running decks from the gauntlet against our sixteen-miracle monstrosity, slowly getting the list closer to the final version."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw196_inv.jpg)
+![](https://i.ormos.uk/79/d7/79d7e828b734ba5558dc8de152d04d51602602dec4b0852faf742bb8f351b570.jpg)
 
 [Invisible Stalker](https://web.archive.org/web/20120525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) | Art by [Bud Cook](https://web.archive.org/web/20120525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Bud+Cook%22%5D)
 
@@ -133,7 +133,7 @@ Caplan gives all the credit for the design of the miracle deck to the Pro Tour w
 
 Things worked out perfectly for Hayne, but it did not work out as well for other members of the team—and it did not start out well for Hayne, who got off to a 1–3 start before rattling off eleven straight wins down the stretch.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw196_ent.jpg)
+![](https://i.ormos.uk/96/42/9642875e1bae5d1a47126e2e38a415a262e2d6b9b5198bb7415896a16b18ba3b.jpg)
 
 [Entreat the Angels](https://web.archive.org/web/20120525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) | Art by [Todd Lockwood](https://web.archive.org/web/20120525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Todd+Lockwood%22%5D)
 

@@ -70,7 +70,7 @@ render_recovery: []
 ---
 Like Teferi, the stalwart temporal archmage, we're taking a trip back in time for the next Arena Open! November 5–6, compete with the original *Dominaria* set in Sealed matches for a chance to win up to $2,500 and an invitation to the December Qualifier Weekend!
 
-![Arena Open: Dominaria Sealed, November 5–6](https://media.wizards.com/2022/images/daily/arenaopen_nov5.jpg) 
+![Arena Open: Dominaria Sealed, November 5–6](https://i.ormos.uk/d3/39/d3398f3d08ebaa9685b9ae66fbf45abfb5addb0a188462a1a0faef83da1d7a85.jpg)
 
 Before we get into the details:
 
@@ -91,7 +91,7 @@ You may enter Day 1 events as many times as you like, but multiple Day 2 invitat
 
 Everyone who enters will receive the Urza Assembles the Titans card sleeve:
 
-![Urza Assembles the Titans card sleeve](https://media.wizards.com/2022/images/daily/sleeve_265x370_urza_titans.png) 
+![Urza Assembles the Titans card sleeve](https://i.ormos.uk/61/c5/61c5443d8c715729b18c4a12035216e0425f526b998d9bf7c6cbcbea42913ea0.png)
 
 ### Day 1 Event Details
 

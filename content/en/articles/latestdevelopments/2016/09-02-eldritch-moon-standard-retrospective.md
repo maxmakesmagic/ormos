@@ -77,7 +77,7 @@ To that end, I think Standard is pretty fun right now. There are a lot of pretty
 
 While there is a lot of good stuff to talk about in Standard, I don't want you to think I am going to ignore the elephant in the room or just give niceties about the format. The hope with this series is to have an honest discussion, and that means moving on to the problems with the format.
 
-![Incendiary Flow](http://media.wizards.com/2016/images/daily/cardart_EMN_Incendiary-Flow.jpg)
+![Incendiary Flow](https://i.ormos.uk/33/95/3395ea4dd1c6ade778537a05eaccd65bff64220a809768419d5d91e074a94803.jpg)
 
 [Incendiary Flow](https://web.archive.org/web/20160902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Flow) | Art by [Raymond Swanland](https://web.archive.org/web/20160902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -89,7 +89,7 @@ The current Standard metagame is not something I would consider to be healthy. W
 
 Another big concern for us about Standard is just how hard the format is to play. There is a lot of information to track with delirium and emerge, and Emrakul makes for some very complicated lines of play. It's important to know when your opponent can cast Emrakul and try to set up your board to minimize the amount of damage they can do. Because of all this difficulty, we saw a ton of games at the Pro Tour go to time. On the surface, that may seem good; there are a lot of skill-testing moments in Standard, but when they get to be too difficult for most players, you start seeing a lot of games going to time. That's not good. We want games to come to a satisfying conclusion, and a draw in extra turns is not our idea of an ideal ending. In fact, one of the biggest pieces of feedback that the members of R&D on site got from pros was about just how hard it was to play games in Standard. This isn't just a risk for low-level players; this is a real risk for top-level pros.
 
-![Spell Queller](http://media.wizards.com/2016/images/daily/cardart_EMN_Spell-Queller.jpg)
+![Spell Queller](https://i.ormos.uk/35/66/35664d44324587e0b4cb55a2cd7c0b08d4a2b9ef8487d273562027008f051d21.jpg)
 
 [Spell Queller](https://web.archive.org/web/20160902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) | Art by [Adam Paquette](https://web.archive.org/web/20160902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 

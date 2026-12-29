@@ -84,7 +84,7 @@ Let's dive a little deeper into the Open Beta.
 
  
 
-![](https://media.wizards.com/2018/images/daily/NEWS20180919_Beta.png)
+![](https://i.ormos.uk/52/6e/526e1b0bbfbfe9ab42dff7458eda22e5e0aa4872fe0cc37c37068540ec88ff0d.png)
 
  
 

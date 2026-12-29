@@ -165,7 +165,7 @@ Not only is Domri Rade in green, but unlike the other three-mana Planeswalkers�
 
 The next thing you will probably notice is Domri Rade's +1 ability. This is a curious one! Let's look at some of the other three mana Planeswalkers and assess... Jace Beleren has an ability that lets you (and only you) draw a card, but that is a -1. Both Ajani, Caller of the Pride and Liliana of the Veil have +1 abilities whose asymmetry can vary. Sometimes you don't have a target for Ajani, and oftentimes you are discarding a card to Liliana when your opponent has already played out his or her entire hand. 
 
-![](http://media.wizards.com/images/magic/daily/td/td228_1_irdo3o2fei.jpg) 
+![](https://i.ormos.uk/a3/8d/a38d009b3a5065518bcca6b4942fe4ed6445027407fa0c185ab5e95c0f93951f.jpg)
 
   
 
@@ -271,7 +271,7 @@ Earlier, I mentioned that you might just put the +1 on a Planeswalker (here Domr
 
 Imagine the default creature in Standard, the one played everywhere from Bant Control to the various "real" green creature decks... Thragtusk. With Domri Rade's emblem online, Thragtusk hits the ground running with haste and strikes for 10 (trampling over anything in its way). You don't particularly have to worry about how big a blocker is, because the first strike half of double strike or no... your creatures will be hard to kill. Poor Thragtusk might never get a 3/3 token trigger... not only will it be hard to kill, but how is the opponent ever supposed to Unsummon it given the hexproof? 
 
-![](http://media.wizards.com/images/magic/daily/td/td228_2_4e79s9wud2.jpg) 
+![](https://i.ormos.uk/bb/c1/bbc1815200f3f35d695b2de780a40c08ef9c11881fc0e66f182434064f9cf512.jpg)
 
   
 
@@ -279,7 +279,7 @@ So unless you are going to unlock your own Thragtusk achievement with Restoratio
 
 In between the small up and the big down is Domri Rade's -2 ability. As we've said, some players evaluate Planeswalkers—at least in-part—by their ability to defend themselves. Domri Rade can potentially defend himself, although he needs a bit of help. As with the +1 ability (that doesn't do anything unless you have creatures in your deck) and the big payoff at -7 (that doesn't do anything unless you have creatures on the battlefield), Domri Rade's "fight" ability requires you to have a creature on the battlefield.
 
-![](http://media.wizards.com/images/magic/daily/td/td228_3_h5p11t25p1.jpg) 
+![](https://i.ormos.uk/f4/f9/f4f9ff20a44d87bef848847b534cb4d29a2caf83c6586637f348945b07e7493b.jpg)
 
   
 
@@ -299,6 +299,6 @@ It's possible Domri Rade will have especial synergy with decks that *already* go
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg) 
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130702103833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130629155253/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg) [![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130702103833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg) ![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg) ![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg) [![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130629155253/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

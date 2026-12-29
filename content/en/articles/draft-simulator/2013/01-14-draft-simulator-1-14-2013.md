@@ -58,7 +58,7 @@ archive_source:
   sha256: a9af02fcb62dfaada541499403969dd334fa3f386855ddc7b744af19734c41eb
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/activity/da_simulatorthumb.jpg)
+![](https://i.ormos.uk/90/77/907755807dd6b4fef518c9564b0dbb928942ce92e7244b33a60fc595404591d9.jpg)
 
 Welcome back to the Draft Simulator! Practice your ***Magic** 2013* drafting skills right here every week by participating in a Booster Draft against seven AI drafters, powered by the collective intelligence of **Magic**'s R&D department.
 

@@ -90,7 +90,7 @@ Where can we find a home for a card like Scatter to the Winds?
 
 The most obvious place is a blue-black or white-blue control strategy. White-blue decks will probably play Scatter to the Winds, but the card isn't nearly as important for them as it is to the blue-black control strategies that don't actively want to be playing a win condition like [Dragonlord Ojutai](https://web.archive.org/web/20150917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai).
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_gwNLB3aaOx.jpg)
+![](https://i.ormos.uk/e1/d5/e1d58633cdbecc4c6ad75885c85750e70117aae882b9988df95b49e4cace7806.jpg)
 
 Scatter to the Winds | Art by [Raymond Swanland](https://web.archive.org/web/20150917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 

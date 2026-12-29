@@ -60,7 +60,7 @@ And the three teams that earned the honor this year are perfect examples of just
 
 # Team Scotland
 
-![](https://media.wizards.com/2017/events/2017wmc/Scotland.jpg)  
+![](https://i.ormos.uk/78/2c/782c217166c4fdfaa22bc88d1d3b60bcb90e529bda92b1bb266f9f88e77d5e97.jpg)\
 *Team Scotland (Left to Right: Duncan Tang, Bradley Barclay, Stephen Murray)*
 
 "We didn't go full *Braveheart*, but I'd say we're 70 or 80 percent of the way there," Stephen Murray laughed as his stood by his teammates adorned in a traditional Scottish kilt and easily recognizable jimmy hats. "Before people would ask what team they're playing against, but today it's pretty obvious."
@@ -71,7 +71,7 @@ The idea began a few years ago with kilts, and it took a while for everyone to g
 
 # Team Mexico
 
-![](https://media.wizards.com/2017/events/2017wmc/mexico.jpg)  
+![](https://i.ormos.uk/35/92/3592ae53f3c26d929fdc06a9036005832917d916fae0075df66aeacb54003ff8.jpg)\
 *Team Mexico, along with [Nissa Cosplay](https://twitter.com/nissacosplay?lang=en) as Huatli (Team Left to Right: Jose Daniel Garcia Rosas, Marcelino Freeman, Emmanuel Ramirez Sanchez)*
 
 Winners of the Spirit Award a year ago—when they [came ready with sombreros and luchador masks](/en/events/2016/2016wmc/2016-world-magic-cup-spirit-awards)—Team Mexico is no stranger in showing off their national pride. This year the trio—Marcelino Freeman, Emmanuel Ramirez Sanchez and Jose Daniel Garcia Rosas—outdid themselves with a little *Magic*-related flavor.
@@ -84,7 +84,7 @@ And everyone involved—and back home—is having fun with it.
 
 # Team Wales
 
-![](https://media.wizards.com/2017/events/2017wmc/Wales.jpg)  
+![](https://i.ormos.uk/17/f1/17f1de3aa9c0bda7f02704220b1f3b306a5aba6dc72c2314e826aacd946ec0f5.jpg)\
 *Team Wales (Left to Right: Aaron Boyhan, Philip Griffiths, Sam Rolph)*
 
 While some countries have plenty of options to choose from to celebrate their country, Wales faced a bit more of a struggle. For the small country located in the southwest of Great Britain, there's not necessarily any easy go-to tropes from back home for Philip Griffiths, Aaron Boyhan and Sam Rolph to display.

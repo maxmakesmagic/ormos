@@ -54,91 +54,91 @@ render_recovery: []
 ---
 There's far more to every Pro Tour than what you see on camera. Some stories make it into the text coverage, and others are shared on social media. Here are even more, captured through the sights of Pro Tour photographer Craig Gibson throughout the weekend of Pro Tour *Kaladesh*.
 
-*![](http://media.wizards.com/2016/events/ptkld/a_01-Hawaii.jpg)*
+*![](https://i.ormos.uk/e8/da/e8dae9b9a5dca949c56105cf4eef8575b239bcb5c9b98d523212be880d5946ad.jpg)*
 
 *The Pro Tour leads to some of the world's most exciting destinations...*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_02-Trophies.jpg)*
+*![](https://i.ormos.uk/24/d0/24d06265d5b6b49fdf89d9ddbf848eab9002755dc3809e5db9ccffd8748e73b0.jpg)*
 
 *…but every competitor travels for just one reason.*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_03-Registration.jpg)*
+*![](https://i.ormos.uk/67/77/67770ca261a52c2c63d532847338604be9355729f3c962cb665d874147af8a58.jpg)*
 
 *Hundreds turned out to battle with* Kaladesh…
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_04-PGO.jpg)*
+*![](https://i.ormos.uk/7a/75/7a75fb3268ceef9f4c13c1da85faf6cb9619d0089f74edf1b2de77550dcee683.jpg)*
 
 *…and brought all their best friends with them.*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_05-HOF.jpg)*
+*![](https://i.ormos.uk/53/1a/531a874a0d950994eddb31fbdc0d061cb7e8112bfdca46f24d9b06339e5d7d0c.jpg)*
 
 *The game's greatest can rise into the Pro Tour Hall of Fame…*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_06-Competitors.jpg)*
+*![](https://i.ormos.uk/e7/48/e748cfd953a57ed4410affae95b6369228b8dfc1d1d0e897a1850a2ef38b131a.jpg)*
 
 *…but they were just two of the many facing off over the weekend.*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_07-KLD-Sights.jpg)*
+*![](https://i.ormos.uk/bf/7b/bf7bb213b411801878c8700ae0a14bd132671985ffc18fc450178d0152685eda.jpg)*
 
 Kaladesh *loomed large over the wide Standard field…*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_08-Excite.jpg)*
+*![](https://i.ormos.uk/4e/d2/4ed2b6bd51257901c88d9140a35319bae1139c11cb615d2a079a58d0b2885b3e.jpg)*
 
 *…and players were excited to share their inventions.*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_09-Draft1.jpg)*
+*![](https://i.ormos.uk/86/70/86704fc26f876c5da647b42e4ac856efa763873cd9cc55ccd46d17bc01038450.jpg)*
 
 *Some players found beauty and drafted a Masterpiece…*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_10-Draft2.jpg)*
+*![](https://i.ormos.uk/b9/33/b9339500cb866e5981e1224223f825de5c6a04d676ff5effbae63f194c2646dc.jpg)*
 
 *…while others were content to simply draft masterpieces.*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_11-Play.jpg)*
+*![](https://i.ormos.uk/2f/bf/2fbf0bb0827167642aec79b27b34384e633ff599571e14694c1745e6449ea760.jpg)*
 
 *The battles were fierce as players worked through the rounds…*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_12-Judges2.jpg)*
+*![](https://i.ormos.uk/68/5f/685fa97b54d6dc15f5a4cee119bf7b7b04520eda36eccf288cee362b4bc2e41e.jpg)*
 
 *…and the judges kept issues at bay.*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_13-Watch.jpg)*
+*![](https://i.ormos.uk/1b/d9/1bd9288683936a4bcbabd821d46792c415b5499415d688b0f8b2cc8bef51d368.jpg)*
 
 *Back stage and at home the audiences were rapt…*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_14-Success.jpg)*
+*![](https://i.ormos.uk/49/78/49785ee13cb2e3f3b3c16c88bbffa9dc9e3fe5dfdf99d7a68d0f51a9d4b6dd1c.jpg)*
 
 *…and the crowd cheered for their rising friends…*
 
  
 
-*![](http://media.wizards.com/2016/events/ptkld/a_PTKLD-20161016-888.jpg)*
+*![](https://i.ormos.uk/9b/04/9b04cdfc99bb748fb6c5f4b14c94910975b668e520d22ca4609d1918a7cebc7f.jpg)*
 
 *…and in the end, the greatest inventor won it all.*
 

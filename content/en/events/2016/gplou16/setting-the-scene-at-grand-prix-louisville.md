@@ -66,7 +66,7 @@ The *Eldritch Moon* Limited format has proven popular so far, and with things pr
 
 Also in attendance this weekend is No. 21 Brian Braun-Duin, also known as BBD, also known as the *Magic* world champion after his thrilling victory in the year's most prestigious tournament at PAX in Seattle last weekend.
 
-![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_BBD2.jpg)  
+![](https://i.ormos.uk/91/dc/91dc4dd957572fefe9e50c21d47e043fa5906b9a6e8cbaa0fca7e0d356f56b11.jpg)\
 *Brian Braun-Duin is on top of the* Magic *world after his win at the 2016 World Championship last week. Now Craig Wescoe and Shaheen Soorani joined him for Grand Prix Louisville.*
 
 Braun-Duin admitted the entire week has been surreal, ever since he defeated Marcio Carvalho in four games to win the 24-person tournament of champions. Shuffling up in Louisville was a “return to normalcy” for the champ, though it's safe to say Braun-Duin will have to adjust to a new normal after his victory.
@@ -79,7 +79,7 @@ The names jump off the page. Turtenwald-Jensen-Duke. Rubin-Hayne-Sigrist. Pikula
 
 All great players, joining together to make even better teams. Twelve of the world's Top 25 players are in attendance, and with so many teamed together it makes for a truly daunting field. The road to the title leads through these teams, and notice is served to all who enter.
 
-![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_CheonCoxHoaen.jpg)  
+![](https://i.ormos.uk/ce/72/ce72135591b40d04365269d99717b71c7a76d4a07c5ef718b40bd6c3e8df5520.jpg)\
 *Rich Hoaen is no stranger to success in team events. He's paired with Paul Cheon and Patrick Cox this time around.*
 
 The team aspect also leads to a bit of friendly rivalry. The success of well-oiled teams like the famous “Peach Garden Oath” — hall of famer William “Huey” Jensen, No. 1 ranked Owen Turtenwald and No. 6 Reid Duke — has been well documented, and many teams are seeing success follow continuity. Thirteenth-ranked Sam Pardee is teaming up again with Matt Nass and Jacob Wilson after advancing to the Top 4 of multiple team events in the past. It's a trend that has grown over recent years and will likely solidify even more in the future, setting up recurring rivalries among teams vying at the top.

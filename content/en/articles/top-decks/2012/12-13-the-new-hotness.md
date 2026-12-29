@@ -311,7 +311,7 @@ render_recovery:
 ---
 Last weekend saw two, Two, TWO Constructed Grand Prix events—one in [Japan](/en/events/2012/gpnag12/okitas-glorious-rise-in-nagoya) and one in [Canada](/en/events/2012/gptor12/edel-tops-toronto). Two formats. Two winning decks that put new spins on already good ideas. Modern might (still) largely be about Jund, but Grand Prix Toronto just taught us that "Jund" can be a lot more than four letters implying a Bloodbraid Elf. For its part, the current Standard looks to be one of the most dynamic formats in memory; nary a week goes by without the unexpected appearance of a Door to Nothingness, hard-cast Omniscience, or... apparently Chronic Flooding. Chronic Flooding! 
 
-![](http://media.wizards.com/images/magic/daily/td/td225_nagoya.jpg) 
+![](https://i.ormos.uk/b9/e9/b9e9838745d4f0d0d8703a25ee36060ecb153f8aee5053d585388c719a44dd9b.jpg)
 
 ### Chronic Flooding Reanimator
 
@@ -502,7 +502,7 @@ Somberwald Sage lets you hard cast your really big stuff regular side. Although 
 
 Variations on the Black-Red Zombies strategy that won consecutive Grand Prix in the United States were among the most successful decks at Grand Prix Nagoya. And not only that, we also see the emergence of a bit of a different black-red beatdown with a similar mid- to endgame (but quite a different early game shell), in Rakdos Red.
 
-![](http://media.wizards.com/images/magic/daily/td/td225_rakdos.jpg) 
+![](https://i.ormos.uk/85/16/8516abc6426f907b9d7c333566a60885a959b9fa0fb9c19c778a2652a7cef45e.jpg)
 
 Rakdos, Lord of Riots | Art by [Vincent Proce](https://web.archive.org/web/20121213000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22vincent%20proce%22])
 
@@ -871,7 +871,7 @@ It's tough to say Satou "diverged" in his choices when Rakdos Red is still a rel
 
  
 
-![](http://media.wizards.com/images/magic/daily/td/td225_swiss_army_charm.jpg) 
+![](https://i.ormos.uk/7f/8b/7f8baa9c4157addb039369c92e94f0b10452f71a4e5d7684874d2dc1b3210a17.jpg)
 
   
 
@@ -948,7 +948,7 @@ Super streamlined, super confident decklist here: nine four-ofs. *These are the 
 
 Nagai went pretty heavy on his five-drops—both Thragtusk and Thundermaw Hellkite here—but had both Avacyn's Pilgrim and Farseek for setup. It's hard to overrate Nagai's removal suite (despite his only playing eight non-mana spells). Selesnya Charm continues to impress. It smashes opposing Kessig Wolf Runs, stops Olivia Voldaren from getting too greedy, and helps break the Thragtusk parity. Bonfire of the Damned is... Bonfire of the Damned. In a format with so many powerful strategies, Bonfire of the Damned is a toehold that helps fair decks like this Naya play with a bit of power. 
 
-![](http://media.wizards.com/images/magic/daily/td/td225_toronto_chart.jpg) 
+![](https://i.ormos.uk/84/3d/843d969ba7be8f795057359ef1a4db947b4a75d4993fff926f36939274d20c73.jpg)
 
 ### Jund Variants
 
@@ -1615,6 +1615,6 @@ So... which one are you bringing to [Friday Night **Magic**](/en/articles/event-
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130914213934/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20130914213934/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

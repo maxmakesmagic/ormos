@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Hello! I'm Annie Sardelis, lead designer of the [*Magic: The Gathering*® – *Fallout*®](https://web.archive.org/web/20240227000000/https://magic.wizards.com/products/fallout) Commander decks. *Fallout* is a role-playing game set in the nuclear post-apocalypse from award-winning Bethesda Game Studios, and it's one of my absolute favorite series. Years ago, when walking through a DC metro station, I stared up at a huge advertisement for *Fallout 3* featuring a Brotherhood of Steel soldier in power armor. From then on, actual DC felt so mundane when I could be in the Capital Wasteland listening to Three Dog while blasting super-mutants.
 
-![Magic: The Gathering® – Fallout® Key Art](https://media.wizards.com/2023/images/daily/en_ahIIzrTM37kZ.jpg)
+![Magic: The Gathering® – Fallout® Key Art](https://i.ormos.uk/1a/04/1a04844f11b62364aa54359c17ac455b94c1f589af34afbf75a3a88eccdc5b73.jpg)
 
 A short intro to *Fallout* for those unfamiliar: *Fallout* is a role-playing game set in the nuclear post-apocalypse. The games are set in an alternate future where nuclear power got out of hand, causing both vast technological advancements but also the near-total destruction of the world. Remnants of humanity survived in underground Vaults to emerge to an irradiated wasteland. Each *Fallout* game explores a different region of America where fragments of the past can still be found—monuments, supermarkets, soda factories, drive-in theaters, and more.
 
@@ -83,7 +83,7 @@ And me! I led design for the Scrappy Survivors deck and wish I were in the Tunne
 
 I also want to give a big shoutout to our creative team of art directors (led by Matt Cavotta), creative text writers (led by Dillon Deveney), and worldbuilding game designers (led by Miguel Lopez). They nailed the tone of the series through art and flavor text. Editor Del Laugel for making sure our crazy cards make sense. Also, Zakeel Gordon, our product architect, who took every opportunity to make this product awesome.
 
-![Alpha Deathclaw](https://media.wizards.com/2024/images/daily/IykixZ1c7yaU.png)
+![Alpha Deathclaw](https://i.ormos.uk/7d/8f/7d8f790eb6dd3193e7a8291ea61d3a11edca8e3d3e017e29de9766418f84d180.png)
 
 Alpha Deathclaw | Art by: [Daarken](https://web.archive.org/web/20240227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Daarken%22])
 
@@ -97,7 +97,7 @@ Let's talk about a few of the design decisions made when working on these decks,
 
 I had one non-negotiable character when it came to our face legends: Dogmeat. Dogmeat comes in a few shapes and sizes but is always the best dog. This got me thinking about who "we, the player" are in a game of commander, as I usually associate this with my chosen commander legend. We thought about having card analogs for the *Fallout* player characters such as The Chosen One, The Courier, The Lone Wanderer, etc., but as *Fallout* allows you to have so much agency over who these characters are and what they do, it was challenging to settle on what exactly their cards would be about. So rather than a player character, we emphasized the non-player characters. Because those characters have their own stories and motivations, who you choose to travel with often says a lot about how you like to play the game. For example, everyone who has hung out near Preston Garvey knows how important those settlements are to the Minutemen, so we designed his card to enchant your lands with Settlement Aura tokens. I like to think that we captured how it feels to be The Vault Dweller as the person piloting the deck, with your chosen companions and deck-building choices to express yourself, not unlike role-playing in the *Fallout* game itself.
 
-![Scrappy Survivors (Red-Green-White)](https://media.wizards.com/2023/images/daily/en_YSWRQGMENbeO.png)
+![Scrappy Survivors (Red-Green-White)](https://i.ormos.uk/4b/96/4b960e72a7a16d33f81481c882def81c50ed9bdcf1141bd5b46f039ac11b556d.png)
 
 Scrappy Survivors (Red-Green-White)
 
@@ -121,7 +121,7 @@ The next goal was to find mechanics that felt uniquely *Fallout*. Using how it f
 
 Speaking of new mechanics, let's talk about our most ambitious debut: rad counters. In *Fallout*, nuclear radiation has entirely warped the landscape. To address the rad-elephant in the room, the rules of mutate itself just didn't map well to the creation of mutants in *Fallout*—humans as well as animals (non-humans) experience mutation. This left me with wanting to find something equally ambitious and unique, as rads are something you must deal with in every *Fallout* game. Keeping in line with the thesis of "you are the player character," I wanted to irradiate players. In *Fallout* and *Magic*, you have a life total (hit points), so naturally, you should also have to track your rad total.
 
-![Mutant Menace (Black-Green-Blue)](https://media.wizards.com/2023/images/daily/en_BFwDPokFbkxB.png)
+![Mutant Menace (Black-Green-Blue)](https://i.ormos.uk/52/26/522639334ad9828879bde17e177b6a215c24c876b1c097d2c19d157e0285f7cb.png)
 
 Mutant Menace (Black-Green-Blue)
 
@@ -141,7 +141,7 @@ The rules of radiation are "At the beginning of your precombat main phase, if yo
 
 *Fallout*'s tone is defined by its juxtaposition of optimistic retro-futurism and the horrors of an irradiated wasteland. You'll see the ruins of idyllic suburbs with a deathclaw walking down the street. There's the cheesy smiling Vault Boy instructing you about the horrors of the wasteland. And then there's the cobbled-together shelters and weapons juxtaposed with the futuristic pre-war technology of power armor, robots, and lasers. The Brotherhood of Steel and the Institute keep this tech for themselves, so outside of joining one of these high-tech factions, you're going to be doing a lot of scavenging (or looting of folks from these factions). That left us looking at a resource that's scarce, valuable, and used to power up your tech. Going through *Magic*'s existing suite of resource mechanics with that in mind, energy counters were a great fit.
 
-![Science! (Blue-White-Red)](https://media.wizards.com/2023/images/daily/en_sppKQTenvNUD.png)
+![Science! (Blue-White-Red)](https://i.ormos.uk/ea/6d/ea6dd94acb59600f55675597449fab871eb7066225af5bf1e4930341753b0837.png)
 
 Science! (Blue-White-Red)
 
@@ -161,7 +161,7 @@ The pool of reprints utilizing energy counters was rather shallow, which was bot
 
 One of the best ways to survive in the wastes is to team up with others. From raiders to armies to mercenary bands—there's undeniable power in numbers, which ties these groups together. While Caesar is the head of this deck, there are a bunch of different militant factions besides the Legion represented in the deck. Role-playing games are often full of jerks that you can blast to pieces without remorse, but *Fallout* is unique because several of its games allow you to join these jerk factions. Caesar's Legion is one of the most well-known examples of this. Caesar leads like a dictator—he's smart, charismatic, and has his massive army do the dirty work for him. We captured this by allowing his card to hang back while you attack with your other creatures, growing your ranks and accruing resources. It was also a fun coincidence that we could use Assemble the Legion from our own Ravnica as a reprint.
 
-![Hail, Caesar (Red-White-Black)](https://media.wizards.com/2023/images/daily/en_WTBuGgmFS1tp.png)
+![Hail, Caesar (Red-White-Black)](https://i.ormos.uk/76/30/7630444e8b1f2763fa8d0e5e2546777df8fd6f577491880cd542de2c60cd8a8f.png)
 
 Hail, Caesar (Red-White-Black)
 

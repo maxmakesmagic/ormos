@@ -104,7 +104,7 @@ render_recovery: []
 
 After last weekend's epic series of Grand Prix, the GP circuit is taking a weekend off. However, that doesn't mean there's a shortage of *Magic* for you to watch over the next few days!
 
-![](http://media.wizards.com/2015/images/daily/Week7_Bracket.jpg)
+![](https://i.ormos.uk/f4/9a/f49ac2c988725a722bac7d8ec680b963099d2bfea7b5dc1caa94f0dce86b8ce8.jpg)
 
 We're headed into Week 7 of the [Standard Super League](http://standardsuperleague.com/), and at this point, Owen Turtenwald has a lock on the playoffs. In fact, he's close to a lock for first seed as it stands, and last week's finals appearance only continued to improve his stance! Meanwhile, because of Brad Nelson's win last week, that leaves Brian Kibler in last place. He'll need a big finish over the next two weekends or he will find himself on the league chopping block!
 
@@ -114,7 +114,7 @@ Join hosts Randy Buehler and Luis Scott-Vargas for commentary of next week's Sta
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/banner_scgliveinvitational.jpg)
+![](https://i.ormos.uk/8f/ff/8fff50266874157a4f51d6f0db2cffea5ed065836b5897cd48355e26b3551bcb.jpg)
 
 This weekend's Modern showcase can be found at the [StarCityGames.com Invitational in Columbus](http://www.starcitygames.com/events/050615_columbus_fact_sheet.html) this weekend. It's the first time an SCG Invitational highlights Modern, and it will be played alongside Standard by the event's qualified competitors. As the Invitationals bring out some big players, who of those players will win the $10,000 first place prize, trophy, and invitation to SCG's Players' Championship?
 
@@ -122,7 +122,7 @@ Join Patrick Sullivan, Cedric Phillips, and Mattias Hunt as they bring you three
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/InvitationalLogo.png)
+![](https://i.ormos.uk/cb/07/cb0792309b577b7747f5fb034f71fa32787f54ea1eeb5616028856ea77b140f4.png)
 
 Speaking of invitationals, the [TCGPlayer.com MaxPoint Invitational](http://maxpoint.tcgplayer.com/default/2015Invitational) takes place in Las Vegas this weekend! The format for this two-day event is Standard, with a $50,000 prize pool up for grabs.
 
@@ -130,6 +130,6 @@ Join Marshall Sutcliffe and Frank Lepore as they bring you live coverage of both
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 And of course, you can catch Downtime, the trivia-and-interviews-and-more show hosted by Rich Hagon, every Wednesday at 8 a.m. PT/11 a.m. ET/3 p.m. UTC on the [MTGRich Twitch Channel](http://www.twitch.tv/mtgrich).

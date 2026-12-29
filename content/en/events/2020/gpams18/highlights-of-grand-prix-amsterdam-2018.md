@@ -58,14 +58,14 @@ render_recovery: []
 
 Pirates versus Dinosaurs was what grabbed the headlines. It had been the central feature which got people excited prior to the release of *Ixalan*, and the block certainly delivered on that front. Especially after the release of *Rivals*, however, players found that one of the most promising strategies was to have the two tribes work together. No better way to get the big bulky Dinos onto the battlefield in time than to invest some of the Pirates' hard-earned Treasure.
 
-![](http://media.wizards.com/2018/events/gpams18/highlights1.jpg)  
+![](https://i.ormos.uk/1f/d5/1fd5ba668e5ad463f59c5a8c4a7ee7f4e5172df32724d70db5fe5541f8de7a32.jpg)\
 *Thoralf "Toffel" Severin*
 
 One of the most passionate proponents of pairing Pirates and Pterodons was Thoralf Severin. Always on the cutting edge of Limited trends and technology, the German player had often had successful runs at GPs, including two previous trips to the semifinals.
 
 At this event, he was as happy as can be, because Team Sealed even provided additional incentive to build a Pirate/Treasure deck splashing for the splashiest of Dinosaurs. Being the expert, his teammates wisely left that archetype to him, taking up Vampires and Merfolk themselves. So Severin got to run a deck based in red and blue on both Saturday and Sunday, each with some Dinosaurs at the top of the curve. The sweetest of the two featured a [Zetalpa, Primal Dawn](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zetalpa%2C+Primal+Dawn) which he could cast as early as turn five, at least if opponents were foolish enough to kill his [Gleaming Barrier](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gleaming+Barrier).
 
-![](http://media.wizards.com/2018/events/gpams18/highlights2.jpg)
+![](https://i.ormos.uk/47/5c/475c6a4253c8a07e30990298bb9f823bc2f30acf8262b9e5a9151f15e9dfaec3.jpg)
 
 "But much more relevant is that it only takes a single [Prosperous Pirates](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prosperous+Pirates) to get Zetalpa out by turn six," Severin pointed out. He also mentioned that the deck's Treasure was by no means working to full capacity yet. "If our pool had included, say, [Zacama, Primal Calamity](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zacama%2C+Primal+Calamity), I would have jumped at the chance to put it into this deck as well."
 
@@ -131,7 +131,7 @@ Peter Ward, Tom Martell, Sam Rolph — 18 points
 
 The final round of a Grand Prix often sees the top-ranked players agree to a draw which results in everyone involved advancing to the playoffs. At Grand Prix Amsterdam, this wasn't possible. All the teams at the top four tables had to play.
 
-![](http://media.wizards.com/2018/events/gpams18/highlights3.jpg)  
+![](https://i.ormos.uk/23/e1/23e1f47a80c74f93dd933a7ef6cd791fa17633177e880f095cccd341dd3d374c.jpg)\
 *The view from the top*
 
 The pairings for Round 14 showed that up to four teams could go to 36 or more points:
@@ -142,7 +142,7 @@ Only if Kreijne-Geurts-Heijne won at table one and Dewulf-Meulders-Bastogne won 
 
 "... right," Thoralf Severin admitted sheepishly. His team and their opponents did in fact agree to a draw at the end of Round 14. As Severin explained, "None of us realized that one of the teams at table one already had a draw. We thought that both were at 33 points before the round, and that a draw would leave all of us with more points than at least one of the teams."
 
-![](http://media.wizards.com/2018/events/gpams18/highlights5.jpg)  
+![](https://i.ormos.uk/5c/fe/5cfebf81830c5fc1ddd9a5ab7a040935a6bed05d05330b41408768b4ff98a67d.jpg)\
 *Even a severe miscalculation couldn't stop the team of Jasper Grimmer, Thoralf Severin, and Arne Huschenbeth*
 
 The German team made it into the Top 4 anyway, but their opponents were left out and finished the tournament in fifth place.
@@ -153,18 +153,18 @@ The finals was the classic story of David versus Goliath. On one side sat the te
 
 The match was a rollercoaster ride of ups and downs. First to finish was the battle between Siron and Kreijne. In game one, Siron didn't have a fourth land, and no source of black mana, while Kreijne curved out with cheap creatures and [Pirate's Cutlass](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pirate%27s+Cutlass).
 
-![](http://media.wizards.com/2018/events/gpams18/highlights6.jpg)
+![](https://i.ormos.uk/6c/7a/6c7a4d9bb3af13d122521e7ae1ba82eab21a2820096ea9fd009dee65c20d476d.jpg)
 
 The second game had Kreijne stuck on two lands for a while. However, Siron could barely capitalize on that, as he had drawn eight lands by turn six. When Kreijne finally found lands, Siron stood no chance.
 
 The fight between Davy Loeb's Merfolk and Pim Heijne's Vampires, meanwhile, went to three games. The first game went to Heijne after he got a two-for-one trade with an early [Golden Demise](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Demise) and a three-for-one with [Vona's Hunger](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vona%27s+Hunger), when his [Sanguine Glorifier](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanguine+Glorifier)-boosted [Queen's Agent](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Queen%27s+Agent) was triple-blocked.
 
-![](http://media.wizards.com/2018/events/gpams18/highlights7.jpg)  
+![](https://i.ormos.uk/16/4e/164e986f1594f361274357399f1a187b9a442c864fa9de9cb3ee688fd3ef7d01.jpg)\
 *Davy Loeb versus Pim Heijne*
 
 Loeb returned the favor and won the second game in equally brutal fashion. His [River's Rebuke](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River%27s+Rebuke) cleared away all blockers, allowed Loeb to bring Heijne to 5, and his [Crashing Tide](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crashing+Tide) on the following turn clinched the game.
 
-![](http://media.wizards.com/2018/events/gpams18/highlights8.jpg)
+![](https://i.ormos.uk/cf/95/cf95f46555aadb60447582c8cd7fb8cc634ac084f7a8bfddc03a9114ed7a1a1e.jpg)
 
 Loeb began their final duel with [Mist-Cloaked Herald](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist-Cloaked+Herald) and [Giltgrove Stalker](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giltgrove+Stalker), and then ambushed Heijne's [Dinosaur Hunter](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dinosaur+Hunter) with [Swift Warden](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Warden)—successfully, as [Swift Warden](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Warden) was immune to [Moment of Craving](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment+of+Craving) by the time it was declared as a blocker.
 
@@ -172,18 +172,18 @@ Loeb began their final duel with [Mist-Cloaked Herald](https://web.archive.org/w
 
 This left Vincent Lemoine and Simon Geurts to duke it out for the title ...
 
-![](http://media.wizards.com/2018/events/gpams18/highlights9.jpg)
+![](https://i.ormos.uk/ff/41/ff41f4b65bb34de0dee7044cf3ea013f9114881595dc23a841c2674772a74b7c.jpg)
 
 Lemoine had drafted a red-white aggro deck, while Geurts tried to take control with his white-blue. Interestingly, each had the tools to beat the other's strategy. For instance, [Relentless Raptor](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Raptor) was kept at bay by [Gleaming Barrier](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gleaming+Barrier) until Lemoine enchanted it with [Tilonalli's Crown](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tilonalli%27s+Crown). But then the Raptor was bounced by [Crashing Tide](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crashing+Tide), just to return to the battlefield and pick up [Swashbuckling](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swashbuckling). Only Geurts's [Pious Interdiction](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pious+Interdiction) put a stop to the Raptor's relentless assault.
 
 However, a few turns later, Lemoine was able to get his army of small creatures to match up favoribly with Geurts's blockers after all, thanks to [Pride of Conquerors](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pride+of+Conquerors). Then, just as Geurts was about to take control with Nehazal, Primal Tide, Lemoine drew [Dinosaur Stampede](https://web.archive.org/web/20180401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dinosaur+Stampede). "That's a good topdeck," Geurts said appreciatively. He counted the damage, nodded in resignation, and picked up his cards.
 
-![](http://media.wizards.com/2018/events/gpams18/highlights10.jpg)
+![](https://i.ormos.uk/70/f1/70f17f831be591b3c1b210f68c07c7b00fd72d536d245a00acce99de929d615f.jpg)
 
 In the other two games, though, Geurts's high-toughness creatures proved entirely too tough for Lemoine to get through ...
 
-![](http://media.wizards.com/2018/events/gpams18/highlights11.jpg)
+![](https://i.ormos.uk/fd/96/fd96c432dcd4eca512f6ded5977ec81061fec64684f81b2f82384e8fb35f1a9f.jpg)
 
 It did take a while, but eventually Lemoine admitted defeat, reached across the table, and became the first to congratulate Geurts and company, the newly-minted champions of Grand Prix Amsterdam 2018!
 
-![](http://media.wizards.com/2018/events/gpams18/highlights12.jpg)
+![](https://i.ormos.uk/c0/ab/c0abc7ad74e1252c7c7ca95483b9f806a3c5cf2d3d4dd917f58ae411e31db20b.jpg)

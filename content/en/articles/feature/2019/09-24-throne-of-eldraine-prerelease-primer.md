@@ -133,13 +133,13 @@ Okay. So, you're going to sit down and play. What can you expect to get?
 
 Everyone will get a box that looks like this:
 
-![ELD Prerelease Box](https://media.wizards.com/2019/images/daily/en_eld-prerelease-box.png)
+![ELD Prerelease Box](https://i.ormos.uk/f8/c8/f8c81e6b3d00f25568095430a3e30fb1364e23c474f1385bfb4b2f6828f26bd1.png)
 
 Inside, you'll get six *Throne of Eldraine* boosters—plus a random stamped rare or mythic rare card as your Prerelease foil. That could be any rare or mythic rare in the set!
 
 Then, of course, you'll get a spindown life counter to keep track of your life total. Actually, you know what? Let's just crack a box open and take a look!
 
-![ELD Inside Box](https://media.wizards.com/2019/images/daily/en_eld-inside-box1.png)
+![ELD Inside Box](https://i.ormos.uk/55/6a/556a07df0ba624c7bb98d2fad3f2068dd6c729511e66fe3cef26aea1ff237ab4.png)
 
 Excellent! Plenty of what you need.
 
@@ -185,7 +185,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

@@ -81,13 +81,13 @@ Ready up for a new match—*Secret Lair* is teaming up with *Fortnite* again! We
 
 Glide in and [preorder these *Secret Lair x Fortnite* drops at MagicSecretLair.com](https://web.archive.org/web/20220714000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=fortnite-2022#fortnite2022) between 9 a.m. PT July 21 and 9 a.m. PT July 25. Plus, fans attending San Diego Comic-Con July 21–24 can visit the Wizards of the Coast booth for a fun photo shot!
 
-![Secret Lair x Fortnite banner](https://media.wizards.com/2022/images/daily/2e7jj4xhdjv.jpg)
+![Secret Lair x Fortnite banner](https://i.ormos.uk/49/68/4968c05939b6b34672288f649b643fbfe2088191e3a0a0c0503b69761e6d06b1.jpg)
 
 * * *
 
 # *Secret Lair x Fortnite*
 
-![Secret Lair x Fortnite product](https://media.wizards.com/2022/images/daily/6zurmb5hj3p.png)
+![Secret Lair x Fortnite product](https://i.ormos.uk/37/36/37361006be88243d2bdf27e5cc895dd23635ef5c97b1957028ff0c3901fdc68c.png)
 
 ![Secret Lair x Fortnite Wrath of God as Shrinking Storm](https://media.wizards.com/2022/images/daily/b6dnc4a8n96.png)![Secret Lair x Fortnite Dance of Many as Dance Battle](https://media.wizards.com/2022/images/daily/b2uu2gv9kgk.png)![Secret Lair x Fortnite Etherium Sculptor as Supply Llama](https://media.wizards.com/2022/images/daily/2vaefuda4kn.png)
 
@@ -117,7 +117,7 @@ The first drop contains seven exciting cards reskinned with *Fortnite*'s unique 
 
 # *Secret Lair x Fortnite: Landmarks and Locations*
 
-![Secret Lair x Fortnite: Landmarks and Locations product](https://media.wizards.com/2022/images/daily/ptxbuy5fpg3.png)
+![Secret Lair x Fortnite: Landmarks and Locations product](https://i.ormos.uk/fd/b0/fdb06392f8738b6a06332eb8052dac8dffe73ea5eb9d1a0c0c24ab39dce3338c.png)
 
 ![Secret Lair x Fortnite: Landmarks and Locations full-art Plains](https://media.wizards.com/2022/images/daily/hawpw3q848m.png)![Secret Lair x Fortnite: Landmarks and Locations full-art Island](https://media.wizards.com/2022/images/daily/5xykkvq44kn.png)![Secret Lair x Fortnite: Landmarks and Locations full-art Swamp](https://media.wizards.com/2022/images/daily/y8uv44m9fpb.png)
 

@@ -80,7 +80,7 @@ Atop a red-roofed Jeskai tower, a monk named Kuhnde stood on his mantis and look
 
  
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cardart_mantisrider.jpg)
+![](https://i.ormos.uk/96/3b/963b764d67aca976b4ebb84d724b2eaced1681238d13752706c858f3eae5e358.jpg)
 
 Mantis Rider | Art by [Johann Bodin](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Johann%20Bodin%22%5d)
 
@@ -98,7 +98,7 @@ Kuhnde met his mount that day, a mantis that was tethered to the ground by other
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_highspiremantis.jpg)
+![](https://i.ormos.uk/fc/c0/fcc017f398323739b910e72350b23f16db875d2f6031549ea804e36c9846be2d.jpg)
 
 Highspire Mantis | Art by [Igor Kieryluk](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Igor+Kieryluk%22%5d)
 
@@ -124,7 +124,7 @@ Kuhnde's mantis turned its head, alerting him to movement near the base of the m
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_morph.jpg)
+![](https://i.ormos.uk/b6/47/b647e822d752b8effc4cb53789f985a68be2390874fca8f75b4a78a5f6bfbedd.jpg)
 
 Morph Overlay | Art by [Raymond Swanland](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raymond%20Swanland%22%5d)
 
@@ -138,7 +138,7 @@ They flew beside the fast-moving sphere close the ground. Kuhnde felt the mantis
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_ashcloudphoenix.jpg)
+![](https://i.ormos.uk/3f/86/3f86083315d5a4f5d86efcb48b7fa4a9343c29b6c8ecd44737947e3be61e49b1.jpg)
 
 Ashcloud Phoenix | Art by [Howard Lyon](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Howard%20Lyon%22%5d)
 

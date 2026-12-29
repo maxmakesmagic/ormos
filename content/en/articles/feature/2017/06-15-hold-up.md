@@ -110,7 +110,7 @@ So, why wait?
 
 Two words: [Dynavolt Tower](https://web.archive.org/web/20170615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower).
 
-![Dynavolt Tower](http://media.wizards.com/2017/images/daily/cardart_KLD_Dynavolt-Tower.jpg)
+![Dynavolt Tower](https://i.ormos.uk/85/8b/858bbc80ddd0a560da2da7b15adc66860b7307fbdb610660022970fa697ab215.jpg)
 
 [Dynavolt Tower](https://web.archive.org/web/20170615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) | Art by [Titus Lunter](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -132,7 +132,7 @@ But *Magic* isn't like that. You can't just bank this open mana for a future tur
 
 Let's take that original opening hand, but remove one of the lands from it for a [Torrential Gearhulk](https://web.archive.org/web/20170615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), so you only have two lands. Now what?
 
-![Attune with Aether](http://media.wizards.com/2017/images/daily/cardart_KLD_Attune-with-Aether.jpg)
+![Attune with Aether](https://i.ormos.uk/d3/4f/d34f5cfefda74efd4591345642620f6783f139890252bf96e10c291e768fc28f.jpg)
 
 [Attune with Aether](https://web.archive.org/web/20170615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) | Art by [Wesley Burt](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wesley+Burt%22%5d)
 

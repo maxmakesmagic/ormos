@@ -75,7 +75,7 @@ The *Khans of Tarkir* Prerelease is this weekend, and during Prerelease events a
 
 Enjoy!
 
-![](http://media.wizards.com/images/magic/daily/arcana/p1_en_arc20140904.jpg)
+![](https://i.ormos.uk/a1/30/a130d2ca3035cbec13fcc1ab181267dca89aca166f42e848c40ac39dcd6a8b39.jpg)
 
 Outlast your opponents with the Abzan Siege deck! Like the scales of the dragon, individuals within the Abzan clan come together to create a force more powerful than the sum of its parts.
 
@@ -151,7 +151,7 @@ Outlast your opponents with the Abzan Siege deck! Like the scales of the dragon,
 </div>
 </section>
 
-![](http://media.wizards.com/images/magic/daily/arcana/p2_en_arc20140904.jpg)
+![](https://i.ormos.uk/df/9b/df9bbf33bcbd46054a73a63f454c74feda7ca7df9db93f5a3bab343c53b84993.jpg)
 
 The followers of the Jeskai Way hold up the eye of the dragon as their symbol, looking inward to find the path to enlightenment. These powerful martial artists are trained to master the physical world and overpower their opponents' brute force with clever skill.
 
@@ -232,7 +232,7 @@ The followers of the Jeskai Way hold up the eye of the dragon as their symbol, l
 </div>
 </section>
 
-![](http://media.wizards.com/images/magic/daily/arcana/p3_en_arc20140904.jpg)
+![](https://i.ormos.uk/96/6e/966ebeacefd79286cfe477fe73e4bf5c97347508f25fdc913b211548b93accbf.jpg)
 
 The Sultai Brood—represented by the fang of the dragon—is ruthless and pitiless, seeking power and wealth in all forms. The Sultai think nothing of making a profitable pact with demons, nor using necromancy to crush their enemies with the power of the grave.
 
@@ -312,7 +312,7 @@ The Sultai Brood—represented by the fang of the dragon—is ruthless and pitil
 </div>
 </section>
 
-![](http://media.wizards.com/images/magic/daily/arcana/p4_en_arc20140904.jpg)
+![](https://i.ormos.uk/59/46/594678c4213263788d1c431533336716a05961620c87ca671f730f33681fb245.jpg)
 
 The Mardu Horde spreads destruction across the face of Tarkir, conquering and pillaging territory before moving on. They charge into battle just as swiftly and relentlessly as their symbol, the wing of the dragon, would suggest.
 
@@ -392,7 +392,7 @@ The Mardu Horde spreads destruction across the face of Tarkir, conquering and pi
 </div>
 </section>
 
-![](http://media.wizards.com/images/magic/daily/arcana/p5_en_arc20140904.jpg)
+![](https://i.ormos.uk/b4/5f/b45fae3d11b87265c0e42857676708bfe1d660a4ffed21b72c78ad70fb4243a6.jpg)
 
 The Temur are a clan of hardy nomadic warriors living in the inhospitable northern territories of Tarkir. In those difficult conditions, under the banner of the dragon's claw, they defend their territory against outsiders by harnessing the savagery of nature itself.
 

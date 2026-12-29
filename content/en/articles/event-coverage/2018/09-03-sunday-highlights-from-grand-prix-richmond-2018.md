@@ -73,7 +73,7 @@ The game continued with Baeckstrom putting himself ever lower on life. After cra
 
 I think I speak for the significant portion of the *Magic* community when I say thank you Reid for an exciting weekend!
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GPRichmond18_Reid.JPG)
+![](https://i.ormos.uk/1a/22/1a2235ca9607f7a58021e1dc2ca31dc09dd26c1d310c5e305a11a69c9b5bfc6d.jpg)
 
 # Player of the Year Update
 
@@ -91,13 +91,13 @@ Verhey ended up making the final table of the event with his [Arcades, the Strat
 
 Gavin talked about the generally positive reception to the format. The smaller pool of available cards meant that "everyone was on the same footing." Unlike Commander, a format that draws upon nearly the entire history of the game, Brawl is constrained to the most recent sets. Gavin told me a few participants came up to him and got into the format "because of draft" and everyone found the games to be enjoyable with tons of interaction. Unlike Commander, where a finely tuned deck can "go off," the best decks in Brawl are all fairly evenly matched, or at least they were on Saturday.
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GPRichmond18_GavinBrawl.JPG)
+![](https://i.ormos.uk/ee/82/ee82aec65d3fffe6243271a0f482d33379891918b9b6cfe02fb0ed5076eeeef7.jpg)
 
 What does the future hold for the format? Just like the goose and the gander, what's good for Brawl is good for Commander. Gavin said to keep an eye out for cards designed for Brawl that could very easily make it to the elder format. But for now we can revel in the fact that at the Brawl Championship at Grand Prix Richmond, [Firesong and Sunspeaker](https://web.archive.org/web/20180903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firesong+and+Sunspeaker) defeated Raff Capashen, Ship's Mage, [Teferi, Hero of Dominaria](https://web.archive.org/web/20180903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Hero+of+Dominaria), and Arcades the Strategist in the first-ever Brawl Championship.
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GPRichmond18_BrawlT4.JPG)
+![](https://i.ormos.uk/a9/28/a9284b2232edd030ef18d7a6af7160070c6ada097fd799cdcc16be442b16b255.jpg)
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GPRichmond18_BrawlWinner.JPG)
+![](https://i.ormos.uk/33/bf/33bf3fdd754198fee103c30ebe33040ee1da51e41b7dee290c445e53302948ce.jpg)
 
 # Siggy's Two-Minute Drill
 
@@ -109,7 +109,7 @@ Then time in the round was called. Hung finished their turn and Sigrist took the
 
 This would prove pivotal. With four power on the board and his opponent at 12 life, Sigrist would need three attacks to win and cement his place in the Top 8. Hung, for his part, kept digging. A [Champion of Wits](https://web.archive.org/web/20180903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+Wits), an activation of Blood Fast - but none of it would matter. On the final possible turn Sigrist turned his creatures sideways and earned another Top 8.
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GP_Richmond18_Sigrist.JPG)
+![](https://i.ormos.uk/87/2e/872e1671c7bd71bee6c8be443d8a0045cf774f2c33b4eed31378fab97b1c7f2d.jpg)
 
 # The Top 8
 
@@ -119,6 +119,6 @@ Despite not making the finals, Seth Manfield improved by replacing a three-point
 
 But back the the tournament at hand. In a story as old as this Standard, [Goblin Chainwhirler](https://web.archive.org/web/20180903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) faced off against [The Scarab God](https://web.archive.org/web/20180903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God). Hon took a relatively quick first game on the back of [Rekindling Phoenix](https://web.archive.org/web/20180903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix). The second game was a similar affair with [Goblin Chainwhirler](https://web.archive.org/web/20180903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) doing what it does and winning the game for Black-Red Aggro. Congratulations to Alex Hon, your Grand Prix Richmond Standard Champion!
 
-![](http://media.wizards.com/2018/events/gpric18-standard/gpric18-winner.jpg)
+![](https://i.ormos.uk/c2/c5/c2c52ca42c73ab1f179ee068ca54fac91f02356c97b021a389bba5e3817d457c.jpg)
 
 We will be back next week as the 2017-18 season draws ever closer to its end at the Team Unified Modern Grand Prix Detroit!

@@ -114,25 +114,25 @@ Here's the team I put together. A quick aside before I introduce them—none of 
 
 **Dan Emmons**
 
-![](https://media.wizards.com/2017/images/daily/MM19990401_Emmons.png)
+![](https://i.ormos.uk/88/71/8871ee75647c80d45916b0d70044ad9ee6ff2d89a11984a15faeb8ad2c1a5d73.png)
 
 Dan started at Wizards in Game Support. His real goal, though, was to work in R&D designing *Magic*. He told me this when he came up to meet me during his first week at the company. He had submitted a lot of designs in the second Great Designer Search, so numerous designers vouched for him and we started letting him fill holes and attend playtests. We liked his work and he graduated from that to working on some mini teams and eventually full-time design teams. As I was interested in training Dan, I made him my "strong second" on *Unstable*, meaning he was in charge of updating the file and was given extra responsibility in filling holes. Time has shown that many designers have trouble when trying to design *Un*\- cards, as doing things we don't normally do doesn't come easy. Dan was a natural, though, and provided a lot of cards along the way. (I say a lot because, as you'll see, the design took a long time and evolved along the way.)
 
 **Billy Moreno**
 
-![](https://media.wizards.com/2017/images/daily/MM19990401_Moreno.png)
+![](https://i.ormos.uk/37/47/3747ded5db7cc6d567a63ce5407fe38e38aa26dada8141c54418cf4deacd44cb.png)
 
 Billy was a Pro Tour player who was brought in to work in development. It turned out that he was also pretty good at design. I was eager to have a developer on my team, as I wanted to make sure our wackiness was keeping itself in bounds enough to be balanced, but having Billy meant that I got a development perspective while also having someone with a knack for making offbeat designs. Billy would go on to become the first lead developer for *Unstable*. The job would later pass to Dave Humpherys and eventually to Ben Hayes. Billy's quirky sensibility was a great addition to the team.
 
 **Monty Ashley**
 
-![](https://media.wizards.com/2017/images/daily/MM19990401_Ashley.png)
+![](https://i.ormos.uk/e6/a0/e6a0f5ed7dfae659bc312811356bef65b4577115cf25b023dfc064bafd2f5ff1.png)
 
 Monty Ashley first joined Wizards back in 1997 doing data input. He would eventually become editor of the Sideboard, a website and magazine dedicated to covering the Pro Tour. He then moved over to MagicTheGathering.com in 2003. He and I worked together a lot with my Making Magic column (Monty helped me do a lot of quirky articles back in the day), and I realized that he had a great sense of humor. Because of the low priority of the team, I was limited in the number of R&D members I got, so I was eager to find someone from elsewhere in the building, and Monty was the perfect fit. *Unstable* was the only design team Monty ever worked on, but I think in an alternative timeline he could have been on a lot more teams. His sense of humor proved to be a huge asset for the design.
 
 **Ian Duke**
 
-![](https://media.wizards.com/2017/images/daily/MM19990401_Duke.png)
+![](https://i.ormos.uk/8a/53/8a530da08573772e05aca78954e9433c1cce8d41dd2a75a2cf44bde535802403.png)
 
 *Unstable* design went on for a couple years. Near the end, we realized that Billy was the best choice to be the lead developer, so he asked if he could swap out to allow him to get a fresh perspective before development began. Ian swapped in for Billy, making Ian the only member of the design team, other than myself, to still be working at Wizards. Ian is probably best known for doing commentary at the Pro Tour, but his day job is running the technical side of the Play Design team. (Erik and I have the corresponding roles on the Set Design and Vision Design teams, respectively.) Ian was only on the team for a short time, but helped a lot with getting the set into shape as a fun Draft experience.
 

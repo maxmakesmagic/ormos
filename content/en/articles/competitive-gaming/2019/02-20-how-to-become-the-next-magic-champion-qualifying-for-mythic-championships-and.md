@@ -89,7 +89,7 @@ The sixteen slots will be spread out across tabletop *Magic* and *MTG Arena* qua
 
 \*If a player in the Top 4 has earned an invitation through another means, that qualification slot will pass down to the next highest Mythic Point earner.
 
-![](https://media.wizards.com/2019/images/daily/XqpmVSStSe.jpg)
+![](https://i.ormos.uk/89/58/895860d55ec31bb82e3683b4def7a59100239417d68ca67b01610c43bcff157c.jpg)
 
 Mythic Points are a new, streamlined system designed to connect competitive gaming across *MTG Arena* and *Magic* tabletop. It's simple—do well at Mythic Championship events, earn Mythic Points. For 2019, Mythic Championships will award Mythic Points as such:
 
@@ -145,7 +145,7 @@ And don't forget that we have dedicated $2.5 million to tabletop prizes on the G
 
 Let's start with the tabletop qualification path.
 
-![](https://media.wizards.com/2019/images/daily/E1ggPViY1q.jpg)
+![](https://i.ormos.uk/1c/da/1cdadb124d4d2bd78f9b62f1e04a56d638640301e703a0c613847409a6a8d4ea.jpg)
 
 # Tabletop Mythic Championship Qualifier Qualification Paths
 

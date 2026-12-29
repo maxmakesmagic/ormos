@@ -85,7 +85,7 @@ Speaking of power level, [Fatal Push](https://web.archive.org/web/20170120000000
 
 # Expertise Cycle
 
-![](http://media.wizards.com/2017/images/daily/LD20170120_Expertise.png)
+![](https://i.ormos.uk/0c/1c/0c1c9aa9571a2fcacba3b40d4e2e0803ce37a93dd009e74b7fc789ce002f9bf3.png)
 
 This cycle started off from the idea of having a "signature spell" for a number of different characters who appear in the *Aether Revolt* story. As we toyed around with a lot of different designs, so many variants of these in the last few years have seen print. We didn't want to do Commands since *Dragons of Tarkir* just used them, and *Eldritch Moon*'s escalate mechanic also played out the modular space really well. We talked a lot about spells that upgrade, but ended up going with the much more Johnny space of "cast this overcosted spell, and get your own rider." You could cast [Sram's Expertise](https://web.archive.org/web/20170120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sram%27s+Expertise) into [Collective Effort](https://web.archive.org/web/20170120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Effort) or [Baral's Expertise](https://web.archive.org/web/20170120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baral%27s+Expertise) into [Fevered Visions](https://web.archive.org/web/20170120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions) (to ensure that your opponent takes damage.) Lots of really cool one-two punches exist with this cycle and cards you might play in your deck anyway, which you get extra use out of now that the Expertise cycle lets you maximize the plays.
 

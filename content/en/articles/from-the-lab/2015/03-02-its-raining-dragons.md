@@ -75,7 +75,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://media.wizards.com/2015/images/daily/cardart_DAvTe9FOQW.jpg)
+![](https://i.ormos.uk/29/37/29376084ea7ead2e5f5c2728507efd2790aec0a9e2a80faf5e3e26b135b0a2a4.jpg)
 
 Art by[Willian Murai](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian%20Murai%22%5d)
 

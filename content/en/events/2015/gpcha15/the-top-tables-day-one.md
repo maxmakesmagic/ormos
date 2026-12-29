@@ -62,12 +62,12 @@ While there are plenty of Tron decks still winning, the predominant winners seem
 
 Speaking of Jund, it’s back in the spotlight after spending a while on the sidelines. Tasigur and Kolaghan’s Command have brought it back into the mainstream, and it is back to its role of preying on the other midrange decks.
 
-**![](http://media.wizards.com/2015/events/gpcha15/Owen%27s-Jund-EDITED.jpg)**  
+**![](https://i.ormos.uk/4f/8e/4f8e252eb82b48e8d770f06733ed4089ca42796d98382c50eb90a067b04c65de.jpg)**\
 *Fifth-ranked player Owen Turtenwald prepares to ultimate his [Chandra, Pyromaster](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster) in Round 9. Turtenwald is one of many Jund players prowling the top tables today.*
 
 Jund isn’t the only [Tarmogoyf](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) deck making its mark on Charlotte. You didn’t really think [Siege Rhino](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) would stay away for long, did you? That said, not every Abzan deck is running the Rhino this weekend, with some opting to play [Collected Company](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) as its four-mana threat instead and keeping the rest of its creatures at three mana or less. [Collected Company](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) also comes in aggressive flavors, with [Wild Nacatl](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) making an appearances as well as a horde of Elves.
 
-**![](http://media.wizards.com/2015/events/gpcha15/Wescoe-EDITED.jpg)**  
+**![](https://i.ormos.uk/21/5a/215a932faa8b66635438aa2afebdbad93d30300761958b2f400b31f3bfa03b94.jpg)**\
 *20th-ranked player Craig Wescoe safely stares down [Siege Rhino](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) behind his army of Ouphes.*
 
 Finally, Amulet Bloom hasn’t been deterred by the increased prevalence of [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). The format’s most mana-hungry deck is getting a full heaping of resistance and fighting through it all the same. [Primeval Titan](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) is here to stay.

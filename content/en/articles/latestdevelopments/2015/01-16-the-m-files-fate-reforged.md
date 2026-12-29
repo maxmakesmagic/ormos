@@ -87,7 +87,7 @@ But first, our cast of characters.
 
 **![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)ID:** Ian Duke—*Magic* developer
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_jamessooy.jpg)JS:** James Sooy—UI Designer
+**![](https://i.ormos.uk/7f/82/7f82c12d21888d98f4b1bacce004711c832de13227d4c1fa72a03be980e9664f.jpg)JS:** James Sooy—UI Designer
 
 **![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)KD:** Kelly Digges—*Magic* creative designer
 

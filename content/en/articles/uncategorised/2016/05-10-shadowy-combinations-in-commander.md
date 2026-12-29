@@ -66,7 +66,7 @@ This year, I really packed in a lot of *Magic*. With more games of Commander tha
 
 After each game, I asked everyone about *Shadows over Innistrad* cards and what combos they were excited to be trying. Between them and a few other friends, I picked a few of the best to share.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160510_Angels.png)
+![](https://i.ormos.uk/d2/4d/d24db45c6f25f1a95f4af36e85a6ad330448c1f9d63f08b997c31cc7b2c51450.png)
 
 When a new set comes out, I look at all the cards that make tokens and counters, and I lovingly caress my set of [Doubling Season](https://web.archive.org/web/20160510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)s, knowing they are only getting better and better. While we can all recognize this as completely normal behavior, there are others, such as Ryan, who watch the new sets for Angels, Demons, and Dragons to add to their Kaalia deck. Disturbing,to be sure, but what can you do?
 
@@ -80,7 +80,7 @@ The obvious addition to the deck is [Archangel Avacyn](https://web.archive.org/w
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/WtP20160510_Journal.png)
+![](https://i.ormos.uk/6f/de/6fde5c27ea35fd0ef0c45301b3f89cbe9081fae37e12ca63244c5b7228536be0.png)
 
 In between games with Andrew, he mentioned he was putting [Tamiyo's Journal](https://web.archive.org/web/20160510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%27s+Journal) in his Kozilek deck. The Journal offers his colorless deck another way to draw cards, something it was struggling to do.
 
@@ -98,7 +98,7 @@ The only downside is deciding when you should sacrifice a Clue to draw a card. I
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/WtP20160510_Tracker.png)
+![](https://i.ormos.uk/a2/f4/a2f47fc68931f135a18b17dd2aa66ce74718355a1a1bd34a880b97f7959c9d8f.png)
 
 Both Devon and my friend Brandon mentioned [Tireless Tracker](https://web.archive.org/web/20160510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker). The card appears to fit into most decks with ease, although Brandon specifically mentioned [Mazirek, Kraul Death Priest](https://web.archive.org/web/20160510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mazirek%2C+Kraul+Death+Priest).
 
@@ -119,7 +119,7 @@ Now, what to do with a 9/8 Tracker and a bunch of at least 3/4 creatures?
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/WtP20160510_Rites.png)
+![](https://i.ormos.uk/cc/09/cc092543fc90a4468b735077b8e3a5d74fe3760c6022639dc5fc3379593d1432.png)
 
 One of the games involved Jimmy Wong of the Command Zone podcast and his friend Josh. Neither had decks, so Stybs and I provided Prossh and Nissa to use. Josh proceeded to "go off" with Nissa, getting most of the lands the deck has onto the battlefield, along with so many creatures we could barely keep track. At one point, he recommended I add [Concordant Crossroads](https://web.archive.org/web/20160510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concordant+Crossroads) to the deck, since having haste would have likely given him the win during a couple different turns.
 
@@ -133,7 +133,7 @@ When you play [Avenger of Zendikar](https://web.archive.org/web/20160510000000/h
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/WtP20160510_Odric.png)
+![](https://i.ormos.uk/fc/e6/fce67c7a8a4853470580fbe51e7fadb99893f6f5b2e336836e031f1161f833a6.png)
 
 Sometimes a creature pairing is just obvious. They live on different planes, but these kids are clearly made for each other. Did any of us who have played with or against Akroma not think of her as an option? Avacyn in her various forms is great, but Akroma is an angelic wall of keywords, and Odric helps her share them. Forgetting about your other creature cards, you are likely playing several 1/1 Soldier tokens. Giving them flying, first strike, vigilance, trample, and haste is just an obvious plus. Adding these abilities to creatures that are already hexproof and/or indestructible thanks to other creatures just sounds fun. A hexproof and indestructible Akroma? Oh my, yes!
 
@@ -141,7 +141,7 @@ While getting your land count up to the eight mana needed to cast Akroma, I reco
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/WtP20160510_Hidetsugu.png)
+![](https://i.ormos.uk/b3/8e/b38e5a9ce891b5dfd2683e1e96d46f377891565513a762cfb1a73795320e99ea.png)
 
 My friend Kevin put together a 60-card deck that he is now torturing us with, featuring these two cards. At first it may not appear that the cards combo together, but trust me, they do. It can be difficult enough avoiding 13 life, but when you are trying to avoid 13, 11, 10, and 9, things get much more difficult.
 

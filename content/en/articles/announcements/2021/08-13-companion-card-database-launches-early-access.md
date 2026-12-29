@@ -88,7 +88,7 @@ To get started, update or download the latest version of *Companion*. You can do
 
 Now when opening *Companion*, you'll see a new option from the menu at the bottom of your screen:
 
-![Card DB](https://media.wizards.com/2021/images/daily/s5KRDuTCKc.jpg)
+![Card DB](https://i.ormos.uk/05/08/0508ea4c2602de41acb93cc5ca942da9b48e1e51d3805325ab4fce9c7cd7752e.jpg)
 
 Click on the card database icon, titled "Cards," to open the search screen.
 
@@ -96,19 +96,19 @@ Click on the card database icon, titled "Cards," to open the search screen.
 
 You can do two types of searches in card database, simple and advanced:
 
-![Simple Search](https://media.wizards.com/2021/images/daily/mCDClXGwFx.png)
+![Simple Search](https://i.ormos.uk/33/9a/339a96bbacf645dca48a1ad55052ce498e2e65e34d1d4ec7249f50817990fc38.png)
 
 To simple search, enter any card name or partial card name into the search field and click "Search." Card database will quickly return a list of cards featuring that phrase in their titles. Here's what it looks like when I search for "Bolas:"
 
-![Simple Search Bolas](https://media.wizards.com/2021/images/daily/c0cMPnYMox.png)
+![Simple Search Bolas](https://i.ormos.uk/a0/15/a0158a1cb159c4b8564949970307acb6f202fef22defaa2d48639f023d29f135.png)
 
 You can adjust the sort order, sort type, and display of your search with the handy menu at the top of the screen:
 
-![Search Options](https://media.wizards.com/2021/images/daily/NmDGB3p7cG.jpg)
+![Search Options](https://i.ormos.uk/2a/1b/2a1b56bee05d1936dfd02f289f2a60ddf82129f629bda93168efa974d1cd6563.jpg)
 
 Advanced search is your option for doing more complicated searches. Clicking on the "Advanced" tab brings up this menu:
 
-![Advanced Search](https://media.wizards.com/2021/images/daily/DMsXrDkce1.png)
+![Advanced Search](https://i.ormos.uk/2d/fa/2dfaecf8659427dafb911fbf609c3cfea0ab4b3e7fd23d9486551538a9bb7d0c.png)
 
 Advanced search allows you to narrow down your hunt with many additional search criteria. Here's what's available in early access:
 
@@ -127,7 +127,7 @@ Advanced search allows you to narrow down your hunt with many additional search 
 
 Enter the desired search options that match your needs and when you're ready, click the "search" icon:
 
-![Search Icon](https://media.wizards.com/2021/images/daily/OblIvesu00.png)
+![Search Icon](https://i.ormos.uk/9f/5a/9f5a2ee1c16e3d18734995874f52d40714e79aa587ded57f4032c20a72a34e7c.png)
 
 # Submitting Feedback
 

@@ -60,56 +60,56 @@ Here are some photos from around the horn (with even more in the “[Who Are You
 
 During building we got some things from Chapman Sim, Huang Hao-Shan and Yam Wing Chun:
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Chapman-Sim,-Huang-Hao-Shan.jpg)  
+![](https://i.ormos.uk/43/59/43598c21941f65790b999797adbdf325fac9e5442f08dc64e64c4d082e55c207.jpg)\
 *Chapman Sim, Huang Hao-Shan and Yam Wing Chun*
 
 Shoota Yasooka, Teruya Kakume, and Kazuki Kato:
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Shoota-Yasooka.jpg)  
+![](https://i.ormos.uk/e0/94/e094745b6e0d7e69beb2e363eb523771a4bddc25b08010baf34f483a5f53ff22.jpg)\
 *Shoota Yasooka, Teruya Kakume, and Kazuki Kato*
 
 Todd Anderson, Tom Ross, Michael Majors:
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Todd-Anderson,-Tom-Ross,-Michael-Majors.jpg)  
+![](https://i.ormos.uk/ef/c9/efc95ddaa25f0e34a80848abe197ba825292b5b63acd8a69540a8feb667d5a44.jpg)\
 *Todd Anderson, Tom Ross, Michael Majors*
 
 Even now-undefeated players (4) Paul Rietzl, Dave Williams, and Matt Sperling:
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Rietzl,-Williams,-Sperling.jpg)  
+![](https://i.ormos.uk/c4/d1/c4d15017cf1d9b44b496d9ceaf586f69cf2ee17138b3a54f5d15e333ecf97526.jpg)\
 *(4) Paul Rietzl, Dave Williams, and Matt Sperling*
 
 Or how about this team profile outtake from Gaudenis Vidugiris, Zvi Mowshowitz, Stephen Neal?
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Gaudenis-Vidugiris,-Zvi-Mowshowitz,-Stephen-Neal.jpg)  
+![](https://i.ormos.uk/a4/f2/a4f27a261e5535173bc3ab803bc674f8c7561a68a75a35089b269437d23aa3b6.jpg)\
 *Gaudenis Vidugiris, Zvi Mowshowitz, Stephen Neal*
 
 We’ve got camera hog Tristan Killeen fake-wearing a t-shirt and making me re-take a series of photos during a match while up-and-coming Nathan Steuer can’t contain his laughter in this series:
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Nathan-Steuer-&-Tristan-Killeen-1.jpg)  
+![](https://i.ormos.uk/86/77/8677a8c5641c5a81e14eec99944b19dfcf100144c658870646778bb335f5272b.jpg)\
 *Nathan Steuer and Tristan Killeen* 
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Nathan-Steuer-&-Tristan-Killeen-2.jpg)  
+![](https://i.ormos.uk/03/d5/03d53da0c9b92e9f750b2bd09c3b690547e58b973457504d1b1a74ba1b6ba4a8.jpg)\
 *Nathan Steuer and Tristan Killeen*
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Nathan-Steuer-&-Tristan-Killeen-3.jpg)  
+![](https://i.ormos.uk/da/0f/da0f3e1962afa36437ab171b02d9750adb3b239e7cf1f8827f796046bf9c1671.jpg)\
 *Nathan Steuer and Tristan Killeen*
 
 Speaking of playing, what about old-schoolers Lan D. Ho, Mark Herberholz, and Dan Burdick rocking it at teams as usual?
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Lan-D.jpg)  
+![](https://i.ormos.uk/34/78/3478615380f7511d99ccfb8c24131262c2ee3e7f669f6f5420d313bf13df7c51.jpg)\
 *Lan D. Ho, Mark Herberholz, and Dan Burdick*
 
 There are some other playing photos, but none better than young Jason Roger (whose family is part of Corbin Hosler’s [All in the Family](/en/events/2016/gpdc16/all-in-the-family) piece) getting particularly upset.
 
-![](http://media.wizards.com/2016/events/gpdc16/essay_Jason-Rogers-flummoxed.jpg)  
+![](https://i.ormos.uk/92/6b/926b6de172e48b912591eb4493d77dc3827677b6277d89020149d0cea8076d40.jpg)\
 *Jason Rogers flummoxed*
 
 And you know what? I don’t care that these next photos have already been used. I’m going finish this piece with a triptych of the three most memorable things I’ve seen from the day. A crazy lifepad, a foiled-out expedition card box, and a T-Rex running for president. How could I not?
 
-![](http://media.wizards.com/2016/events/gpdc16/qq2_Team-McKay-Lifepad---Ding-Dong.jpg)
+![](https://i.ormos.uk/5c/15/5c150786ecca021b8f385528c5b6c8086c3f2264fa95734258402e622377d56b.jpg)
 
-![](http://media.wizards.com/2016/events/gpdc16/qq2_Deck-Box-Close-Up.jpg)
+![](https://i.ormos.uk/a9/db/a9dbdd8840a8d6f044eed1b1ea70562d1a3e3262245083c5c020382e95377711.jpg)
 
-![](http://media.wizards.com/2016/events/gpdc16/qq2_Make-Pangea-Great-Again!.jpg)
+![](https://i.ormos.uk/92/f6/92f63d9e021f66197a13e5faec884be434deb615537db9c624fe5cb3e9b5a84d.jpg)
 
 There’s always so much *Magic* to be had at any given tournament. At the largest ever Team Sealed event, that’s true ten-fold.

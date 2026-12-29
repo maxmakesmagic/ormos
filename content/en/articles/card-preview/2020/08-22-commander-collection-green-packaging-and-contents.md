@@ -75,12 +75,12 @@ There are two versions of *Commander Collection: Green*—a regular and a premiu
 
 *Commander Collection: Green* will be available in English exclusively at [your local store](https://web.archive.org/web/20200822000000/https://locator.wizards.com/) beginning December 4, 2020.
 
-![CC1 regular edition box shot](https://media.wizards.com/2020/images/daily/0iFRMVd7K5.png)
+![CC1 regular edition box shot](https://i.ormos.uk/25/10/2510554d5a398ffc39b1c574ade3a32a30be6c24bcc25133cbb22f763c3220ec.png)
 
-![All 8 cards in non-foil](https://media.wizards.com/2020/images/daily/6GfBTrMnsJ.png)
+![All 8 cards in non-foil](https://i.ormos.uk/e5/a6/e5a6d73a5353fa2c4d4fc26adc4aca2f8dedcc97a1ba5ceb95f2cf0598427d66.png)
 
 * * *
 
-![CC1 premium edition box shot](https://media.wizards.com/2020/images/daily/CyoAo0rLsJ.png)
+![CC1 premium edition box shot](https://i.ormos.uk/a5/98/a598b9962f6c117088576d0dbb43f2d7c1f906b08923c0a420d815e17ce59f82.png)
 
-![All 8 cards in foil](https://media.wizards.com/2020/images/daily/D6I9YxgVmy.png)
+![All 8 cards in foil](https://i.ormos.uk/39/0a/390aca018f7d85b4946da868b79c0cc7a34a654acccda68364814c3d618af6bb.png)

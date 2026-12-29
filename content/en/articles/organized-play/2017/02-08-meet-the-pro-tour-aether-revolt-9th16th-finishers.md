@@ -66,7 +66,7 @@ One player who got to tick lots of boxes this past weekend was Brazil's Lucas Es
 
 # 9th Place—Ivan Floch (Face to Face Games)
 
-![](http://media.wizards.com/2017/images/daily/OP20170208_Floch.jpg)
+![](https://i.ormos.uk/b6/d4/b6d48e590db86ad8454c86dcd9a13c99d8dae2bc2123c82abe82ee99ef5547a8.jpg)
 
 Hailing from the Slovak Republic, Ivan Floch has won a Pro Tour and is a World Team Champion from the old World Championship format. He has seen and done it all in this game, and with three Pro Tour Top 8s on his resume was someone who garnered Hall of Fame support but fell short of being elected last season. Going into the Top 8 announcement on Saturday, he knew he was an underdog to hear his name called out in the last spot despite having an identical record to Paulo Vitor Damo da Rosa. He was also keenly aware of what hearing his name called would mean come balloting for the Hall.
 
@@ -90,7 +90,7 @@ Despite placing nobody in the Top 8, his team—which also includes Alexander Ha
 
 # 10th Place—Thierry Ramboa
 
-![](http://media.wizards.com/2016/images/daily/No_Photo_Available.png)
+![](https://i.ormos.uk/bc/23/bc2364d5151de599d997dae991989463bb3712b4cb19627b397fd14565ac9f77.png)
 
 France's Thierry Ramboa has been playing on and off the Pro Tour since his debut at [Pro Tour Kuala Lumpur](/en/articles/event-coverage/undated/the-magic-is-back-2) in 2008, and this is by far the best finish of his career. Previously he had made the Top 32 at [Pro Tour *Dragons of Tarkir*](/en/articles/event-coverage/undated/pro-tour-dragons-of-tarkir) in Brussels in 2015. With some wind in his sails from this event, he is hopeful that he will be able to reach Gold status for the first time in his career.
 
@@ -106,7 +106,7 @@ One of the unexpected aspects of doing so well in the tournament was learning to
 
 # 11th Place—Federico Del Basso
 
-![](http://media.wizards.com/2017/images/daily/OP20170208_Del-Blasso.jpg)
+![](https://i.ormos.uk/fb/75/fb75bfce8cfdeedf21e9de94361add4b4f840b170611c4b0048b541455b52d8a.jpg)
 
 Italian *Magic* has been on the upswing ever since Samuele Estratti became the first Italian player to win a Pro Tour with his victory at [PT Philadelphia 2011](https://web.archive.org/web/20170208000000/http://magic.wizards.com/en/content/pro-tour-philadelphia-2011). Sitting at home watching that tournament from Naples was Federico Del Basso. Del Basso had previously had a chance to see a countryman do well at the Pro Tour when he watched Giulio Barra make the Top 4 of [Pro Tour Valencia](/es/articles/event-coverage/2007/10-08-welcome-to-2007-pro-tourvalencia), where Del Basso made his Pro Tour debut. It has been a long road for Del Basso to reach this, the high-water mark of his career.
 
@@ -122,7 +122,7 @@ Del Basso tested with Marco Camaluzzi, Matteo Moure, and Davide Miani. I intervi
 
 # 12th Place—Ken Yukuhiro (Musashi)
 
-![](http://media.wizards.com/2017/images/daily/OP20170208_Yukuhiro.jpg)
+![](https://i.ormos.uk/0a/0c/0a0c1076f33a2fd8853d5bf24ae783e5e941683cd1bc3f107ec9bfda82bd61a8.jpg)
 
 Last seen in the Top 8 of [Pro Tour *Eldritch Moon*](/en/articles/event-coverage/undated/pro-tour-eldritch-moon), this was another strong finish for the Japanese pro. I was hoping to have an interview with him through a translator on-site, but the breakneck pace of the Top 8 ran that plan off the road. You can expect to see much more about Ken Yukuhiro as the season progresses. His team, Musashi, is tied for the lead in the Team Series with 49 points, and he was the biggest contributor to their success on the weekend.
 
@@ -130,7 +130,7 @@ The Top 8 may have been dominated by Mardu Vehicles, but Black-Green Constrictor
 
 # 13th place—Brad Nelson (Genesis)
 
-![](http://media.wizards.com/2017/images/daily/OP20170208_Nelson.jpg)
+![](https://i.ormos.uk/4f/1c/4f1c16fc1141972aefad9ffc70a5dd7a14957bf39fa888a84c59359043859cb2.jpg)
 
 Brad Nelson is no stranger to doing well at Pro Tours, whether it is Top 8s or Top 16s. Anytime he can walk away from a huge tournament winning three of every four matches he played, he considers that tournament to have been a success.
 
@@ -162,7 +162,7 @@ Nelson's goal coming into the Pro Tour was to hit Gold, and now that he has done
 
 # 14th place—Panagiotis Papadopoulos (Conflagreece)
 
-![](http://media.wizards.com/2017/images/daily/OP20170208_Papadopoulos-.jpg)
+![](https://i.ormos.uk/7c/72/7c72dc436c117054f0bcd241d15fcc1e45f9177df80ce27f0026099b1e2fd588.jpg)
 
 Coming into the Team Series, there were several factors working against Conflagreece. Not the least of which was having only five players in attendance at Pro Tour *Aether Revolt*. Panagiotis Papadopoulos, Bill Chronopoulos, Dimitris Triantafillou, Petros Tziotis, and Makis Matsoukas were all playing, but Nikolaos Kaponis had to skip this event after injuring his leg playing basketball. On top of that, the bulk of the team was not sure how many Pro Tours they would get to play in this season. Chronopoulos, Papadopoulos, Tziotis, and Kaponis had one invite each from winning the World *Magic* Cup. Triantafillou had just the one invite, and only Matsoukas was guaranteed to play in Nashville. With a Silver invite, Chronopoulos would have to choose between attending either Nashville or Kyoto.
 
@@ -182,7 +182,7 @@ Papadopoulos had advice for players in smaller *Magic* playing countries or even
 
 # 15th Place—Daniel Grafensteiner
 
-![](http://media.wizards.com/2017/images/daily/OP20170208_Graefensteiner.jpg)
+![](https://i.ormos.uk/3f/f4/3ff47c750014a269824868e6e1aedcec89715bb2f63c51bfd69b6288a410cec3.jpg)
 
 Germany's Daniel Grafensteiner last made the Top 8 of a Pro Tour back in 2010. If you were looking for the highest-finishing Copycat player, you have found him. Grafensteiner liked the deck a lot and confessed that he underestimated the presence of Mardu Vehicles in the metagame.
 
@@ -192,7 +192,7 @@ Germany's Daniel Grafensteiner last made the Top 8 of a Pro Tour back in 2010. I
 
 # 16th Place—Gabriel Nassif (Opportunity)
 
-![](http://media.wizards.com/2017/images/daily/OP20170208_Nassif.jpg)
+![](https://i.ormos.uk/68/bb/68bb797598e94e74cf4bf0f8bf629e8eeb59789010bf5bced5d79e46900b4193.jpg)
 
 When the Pantheon was drawing up teams for the Pro Tour Team Series, they found themselves with thirteen players to squeeze onto two six-person rosters. Hall of Famer Gabriel Nassif was not sure if he was going to be able to play in all the Pro Tours this season and stepped aside to create an even number. Instead, he decided to play as a member of Opportunity. Joining Nassif on the team were Pierre Dagen, Magnus Lantto, Matteo Moure, Marco Cammilluzzi, and Grzegorz Kowalski. Nassif, who only met Kowalski at the Pro Tour, had an awkward encounter with his teammate when they played against each other in Round 4.
 

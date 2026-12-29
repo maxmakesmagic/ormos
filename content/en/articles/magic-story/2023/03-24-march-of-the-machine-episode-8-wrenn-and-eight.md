@@ -139,7 +139,7 @@ This Mirran only gets a few steps further before one of Nissa's spears nails the
 
 From hand to hand she passes, tossed through the air to keep her out of Phyrexian clutches. The Phyrexians think humans know little of unity—but Wrenn knows otherwise.
 
-![](https://media.wizards.com/2023/images/daily/FqD3qGrVMdLN.jpg)
+![](https://i.ormos.uk/dc/ad/dcadbd239cee38ed65aecd56e72ae50a6a1ffbe1181f8b1a7fab4ca67946433a.jpg)
 
 Art by: [Jason Rainville](https://web.archive.org/web/20230324000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jason%20Rainville%22])
 
@@ -249,7 +249,7 @@ Wrenn sends her fires out. Normally, she'd let any sapling so shy take its time.
 
 She hopes that he will understand.
 
-![](https://media.wizards.com/2023/images/daily/bfJhf1zCqckJ.jpg)
+![](https://i.ormos.uk/00/91/009168961c671c41bc0b0e9c845b2833a2ea2982e483160811c8518a7023f8ce.jpg)
 
 Art by: [Viko Menezes](https://web.archive.org/web/20230324000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Viko%20Menezes%22])
 
@@ -321,7 +321,7 @@ Among them—standing at the queen's side—is Teferi. There is an ease to him h
 
 With a thought she calls to Eight, and Eight is quick to answer. A questing branch opens a tear into this tangled bramble. Quick as its creator the tear grows into something greater: a portal big enough for someone to walk through.
 
-![](https://media.wizards.com/2023/images/daily/lSEI3yFslXLg.jpg)
+![](https://i.ormos.uk/aa/48/aa483f4e04e814e0ba5b138209b6d25b26907a17dddc4a69cf180250fef4733f.jpg)
 
 Art by: [Liiga Smilshkalne](https://web.archive.org/web/20230324000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Liiga%20Smilshkalne%22])
 
@@ -397,7 +397,7 @@ Cold on the edges of her vision, darkness licking at her limbs. At least it won'
 
 Wrenn closes her eyes and does what she does best: she grows.
 
-![](https://media.wizards.com/2023/images/daily/hSLUqxzyB5XM.jpg)
+![](https://i.ormos.uk/fc/12/fc1203fbad05424798af67e1251fc0545240d74d1ab20149dfc157e2a439a0c2.jpg)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20230324000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Cristi%20Balanescu%22])
 

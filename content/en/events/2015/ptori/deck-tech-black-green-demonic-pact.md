@@ -77,7 +77,7 @@ A forgotten card from *Magic 2015*, the insect is actually one of the key reason
 
 "Other people are playing Pact in blue-black, but those decks have a hard time against the red decks," he said. "We are playing green so we get to play [Courser of Kruphix](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), which is really important in those match-ups."
 
-![](http://media.wizards.com/2015/events/ptori/dt_delmoralleon_pact.jpg)  
+![](https://i.ormos.uk/90/69/9069dae21f32f759e5c9ffd65f30c1b3460a0f05a56bec545a4d7d52615de43e.jpg)\
 *Antonio Del Moral León has chosen to navigate his way out of some deadly pacts, and it has paid off for him this weekend* 
 
 Figuring out [Invasive Species](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Species) was only half the battle. Next, Del Moral León had to work out how to make the "combo" consistent enough to prevent himself from losing games where he didn't draw both. The answer came in the form of another overlooked *Magic Origins* creature. 
@@ -86,7 +86,7 @@ Figuring out [Invasive Species](https://web.archive.org/web/20150801000000/http:
 
 The beast ties everything in the deck together. Not only does it fetch out [Invasive Species](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Species) to return Pact—conveniently after two uses if cast on-curve—but it can also get the silver-bullet [Reclamation Sage](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation+Sage) when needed, or the always-good [Courser of Kruphix](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), or even grab [Den Protector](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) if there's an [Invasive Species](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Species) in hand to return the [Den Protector](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) the next turn. And, as the Pro Tour *Fate Reforged* champion said, it also happens to attack for 6. 
 
-![](http://media.wizards.com/2015/events/ptori/dt_pact_tech.jpg)  
+![](https://i.ormos.uk/c5/56/c556073e6c7dcaa857933ffb8dbd1a2e9f54765296562a23f4e6b398bc4d5e77.jpg)\
 *Sometimes one Pact just isn't enough!* 
 
 The final piece tying the deck together is [Nissa, Vastwood Seer](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer). With how important it can be to cast [Woodland Bellower](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Bellower) on time, the would-be Planeswalker actually fulfills a vital function by grabbing a land out of the deck when cast early. It doubles as another win condition in the late-game, giving Del Moral León the flexibility needed in a field as aggressive as the one in Vancouver.

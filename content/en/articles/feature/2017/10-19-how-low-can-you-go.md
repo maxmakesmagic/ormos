@@ -120,7 +120,7 @@ Is my deck defensive? Is my deck offensive? Do I want to trade creatures in comb
 
 Okay. So. How often are you playing [Carnage Tyrant](https://web.archive.org/web/20171019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant) here?
 
-![Carnage Tyrant](https://media.wizards.com/2017/images/daily/cardart_XLN_Carnage-Tyrant.jpg)
+![Carnage Tyrant](https://i.ormos.uk/13/4a/134a20b6e8f800c8a95284a1521b4556ffdb3e46c55a5014963bf4d4c4b9ce42.jpg)
 
 [Carnage Tyrant](https://web.archive.org/web/20171019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant) | Art by [Yeong-Hao Han](https://web.archive.org/web/20171019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Yeong-Hao+Han%22%5d)
 
@@ -170,7 +170,7 @@ Limited decks are a lot weaker than Constructed decks. An occasional gigantic bo
 
 Not so much in Constructed formats.
 
-![Inferno Titan](https://media.wizards.com/2017/images/daily/cardart_M11_Inferno-Titan.jpg)
+![Inferno Titan](https://i.ormos.uk/23/58/235891665e526cbdd096907aabe4d6d46cb26d8d9bde6006b6a7cc130fcc6c24.jpg)
 
 [Inferno Titan](https://web.archive.org/web/20171019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) | Art by [Kev Walker](https://web.archive.org/web/20171019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kev+Walker%22%5d)
 

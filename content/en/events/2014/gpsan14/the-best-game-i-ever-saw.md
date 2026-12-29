@@ -64,7 +64,7 @@ It's no secret that Frank Karsten is someone I've always admired as a player, a 
 
 So why choose now to tell you about this long-ago match? Because, dear friends, we are in Chile, and every protagonist needs an opponent. In the last round of Swiss, Frank Karsten was drawn against Jose Luis Echeverria Paredes. Guess where he comes from, go on, guess...Good try, it isn't Bolivia, it's Chile. Frank had done the math (hell will freeze over before Frank doesn't do the math), and it was clear-cut. The winner of their last round encounter would be in the Top 8 on Sunday. The loser would be going home.
 
-![](http://media.wizards.com/2014/events/gpsan14/R14_Paredes.jpg)
+![](https://i.ormos.uk/0a/a8/0aa8f9f4d5198d6696872b6200126dc56d2dc1e6099f2a92a8f06948c36abb6a.jpg)
 
 *Jose Luis Echeverria Paredes*
 
@@ -82,7 +82,7 @@ Paredes pounded away at the Karsten defences, but Frank wouldn't budge. He fell 
 
 The result slip was handed in, and 1-1-1 was the final result. Sebastian Thaler finished 8th and played on Sunday. Jose Luis Echeverria Paredes and Frank Karsten finished 9th and 10th, of course they did, and didn't play on Sunday.
 
-![](http://media.wizards.com/2014/events/gpsan14/thaler_top8.jpg)
+![](https://i.ormos.uk/34/62/34623bb15513a462b035f32097676ad32896925857bb57898e61b7496bea71ee.jpg)
 
 *Sebastian Thaler*
 

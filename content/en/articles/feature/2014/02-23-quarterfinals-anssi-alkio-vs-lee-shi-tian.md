@@ -73,7 +73,7 @@ render_recovery: []
 ---
 Though they share the same colors, the two decks featured in this Quarterfinals match could not be any different. Finland's Anssi Alkio made his way to his first Top 8 on the back of a 9-0-1 record in the Modern rounds of the tournament, choosing to run an updated version of U/R Twin, a very potent combo deck capable of an immense amount of disruption, as well as the potential for an explosive final turn. Opposite him is Lee Shi Tian from Hong Kong playing an innovative UR [Blood Moon](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)-based control deck called Blue Moon. The deck is designed to take advantage of most Modern decks' reliance on nonbasic lands for their mana base.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_alkio_lee.jpg)
+![](https://i.ormos.uk/57/0b/570b2efaa99ef070bd444c86bc61a4ea0dcce399be7e984c90271ad084655466.jpg)
 
 *Anssi Alkio, a seasoned gamer who has made the transition to **Magic**, is up against one of Modern's top players: Lee Shi Tian, who just so happened to Top 8 the last Modern Pro Tour.* 
 
@@ -111,7 +111,7 @@ Alkio did have some things going for him, as he looked for a way out. He held mu
 
 Well into the game, Lee resolved a [Blood Moon](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), forcing Alkio to sacrifice all of his [Scalding Tarn](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn)s and [Misty Rainforest](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest)s to exchange them for his many basic Islands. It was deep enough into the game that the enchantment wasn't as devastating as it could be, though it did restrict Alkio to five blue mana. The fact that the [Blood Moon](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) was played so deep into the game, allowing Alkio access to his full complement of basic Islands, would prove to be incredibly important as the turns slowly passed.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_alkio1.jpg)
+![](https://i.ormos.uk/2c/63/2c6385d0b248d332217ede282bc37b5522cba9ef586fa2e84d49d21ad5d4502e.jpg)
 
 *Alkio battles on despite seeing cards across from him he was the most concerned about with regards to this match-up.* 
 
@@ -125,7 +125,7 @@ Lee replayed the [Shackles](https://web.archive.org/web/20140223000000/https://g
 
 After much thought on the new information, Alkio attempted to once again make a play. His [Deceiver Exarch](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) returned, again forcing Lee to steal it with his [Shackles](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shackles). A third Exarch forced Lee to play a [Snapcaster Mage](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to [Remand](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) it, limiting Lee's defensive measures. Alkio was whittling him out of options, and was dangerously close to being able to finally strike. Still, Lee had him down to 13 and was representing a load of damage.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_alkio2.jpg)
+![](https://i.ormos.uk/42/21/42211fb5b338b905e4bf1c813a3cc16cba27000f637c1fcf6cedde1add921e8a.jpg)
 
 *Alkio makes play after play, seeing a glimmer of hope in stealing the first game.* 
 
@@ -141,7 +141,7 @@ The key moment in the last game was actually the speed of the [Blood Moon](https
 
 Both players got a bit more disruption out of the second game, bringing in [Vendilion Clique](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique)s, [Ancient Grudge](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge)s, [Batterskull](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull)s, and [Vandalblast](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vandalblast)s. Lee was the first to hit, his [Vendilion Clique](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) revealing that Alkio also held one, alongside [Flame Slash](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Slash), Kiki-Jiki, [Batterskull](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull), and three lands. Alkio also managed to use an [Electrolyze](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) before the Cliques ability resolved, ensuring that the 3/1 flier wouldn't be able to stick around and make short work of Alkio. Lee thought carefully before selecting to wash away the [Batterskull](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull), turning it into a [Splinter Twin](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin). Lee followed that with a [Spreading Seas](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) on Alkio's Mountain, attempting to keep him as far from Kiki-Jiki mana as possible.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_lee2.jpg)
+![](https://i.ormos.uk/11/fd/11fd0cec08bd3f6a67a1fe539b9b318eecd4f1544539e2dea22c6018e9d25355.jpg)
 
 *Now down for the count, Lee must work harder to overcome what seemed like a difficult to lose first game.* 
 
@@ -157,7 +157,7 @@ Between fetch land damage and [Snapcaster Mage](https://web.archive.org/web/2014
 
 Unfortunately for him, it was not to be. Thanks to his [Remand](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)s earlier, Alkio had already drawn into the [Deceiver Exarch](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) he needed to go off. With only one land untapped, Lee could do nothing as Alkio used his [Deceiver Exarch](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) during his own draw step to tap down Lee's only remaining land, preventing him from being able to [Lightning Bolt](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) Kiki-Jiki. With no more chance to resist, Lee just waited until Alkio had played the Kiki-Jiki that he knew was in Alkio's hand before scooping up his cards.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_alkiowin.jpg)
+![](https://i.ormos.uk/dc/13/dc13a9763ee43a95fc35f3bf4396d39db24f39235bcf74f5744e70e264dd2a7d.jpg)
 
 *Alkio takes the Quarterfinals with a 2-0 victory and some phenomenal play.* 
 

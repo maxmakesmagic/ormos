@@ -91,6 +91,6 @@ I looked closer at the art and realized there was a skeleton on the ground. Some
 
 Then my eyes swung to the right and I noticed that it looks like the tree on the right has some bodies embedded in the wood!
 
-![](http://media.wizards.com/images/magic/daily/arcana/911_grim.jpg) 
+![](https://i.ormos.uk/53/b1/53b15a3d5e8e7b8e2935dd27a5bbba46f721c732b9703612e5fadf7906bde258.jpg)
 
 Grim Backwoods | Art by [Vincent Proce](https://web.archive.org/web/20120220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Vincent+Proce%22])

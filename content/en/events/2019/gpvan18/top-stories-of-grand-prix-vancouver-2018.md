@@ -71,7 +71,7 @@ After the first day of the Grand Prix, he was one of the three 9-0 finishers, an
 
 Once the format for the Grand Prix shifted to *Ultimate Masters* from Team Limited, the tournament organizers added two Team Limited PTQs, so friends could get their fix of team play (the best way to play *Magic* ever—that’s not opinion; just objective fact). And Kudva, along with Patrick Tierney and Josh Oratz had won the first Pro Tour Qualifier on Friday night!
 
-![](http://media.wizards.com/2018/events/gpvan18/kudva2.jpg)
+![](https://i.ormos.uk/8f/48/8f48cca631098bb128bfe5f51fe0c80bc69979ad592d2911b8ca50f4a702b883.jpg)
 
 At the end of Saturday, Kudva was feeling ecstatic. And although Sunday was a bit frustrating for him, I spoke to him at the end of the day, and even after the fall from grace, he was feeling great on the weekend as a whole.
 
@@ -81,19 +81,19 @@ When the future of the “Grand Prix” nomenclature was unclear, there were few
 
 From Jůza’s perspective it was always fun, “We’re great friends, and I was always happy to see him doing well." The best rivalries are between friends, and that was yet another reason why this race was so fun to track through the years.
 
-![](http://media.wizards.com/2018/events/gpvan18/nakamurajuza.jpg)
+![](https://i.ormos.uk/d2/ab/d2ab12549a24a40640000596fedad035e6e0f2427d14d60c8eef3bc9cc6f6657.jpg)
 
 Not long ago Jůza tied then surpassed Nakamura, and then he kept going. With Nakamura traveling to fewer and fewer events, it seemed like Nakamura would stay at 30, and Jůza’s 32 would keep him out of striking distance (and would likely continue to grow).
 
 With the potential few remaining “Grand Prix” before the shift to “Magic Fest” that stat would have been locked in forever. This was all the more relevant when Shuhei Nakamura nabbed his 31st Top 8 this weekend. But since Grand Prix will be the marquee tournament at the Magic Fests, this ultimate race can continue—and it’s down to a one-event lead for Jůza.
 
-![](http://media.wizards.com/2018/events/gpvan18/juza_building.jpg)
+![](https://i.ormos.uk/90/a8/90a856d9c64bae99a7a3209c9e7ba82e2b0f7c76f10eb81314663d55223f427d.jpg)
 
 # Jeff Cunningham is Back with a Vengeance
 
 There was a time when the name “Jeff Cunningham” (well “Ffej” really) reverberated through the Magic community. A time when he was much more than Pro Tour Finalist Jackson Cunningham’s brother. In the heyday of the game on the internet, Jeff was more than just a Pro Tour Top 8er and Grand Prix winner. Though he might not have been the first person to write a tournament report, he was certainly the man who turned it to an artform.
 
-![](http://media.wizards.com/2018/events/gpvan18/jeff.jpg)
+![](https://i.ormos.uk/c2/96/c2963ae4a8e4985bf9f869cd4f1f51edd3a52365a179e0726f7362b66004238c.jpg)
 
 After the weekend tournament was finished, we would salivate refreshing the page for the funny, poignant, and often biting summation of the event from the mind of one man.
 
@@ -121,7 +121,7 @@ So even if it takes guilt-laden blackmail, we’ll get another one, come hell or
 
 But the dying art of the tournament report can’t be held up by Cunningham alone. When he and I talked about the reasons why the artform faded, we discussed the bifurcation of strategic content which dominates the strategy sites, and creative content which is now more common on the “pulpier” sites and forums, like Reddit. But Cunningham feels strongly that there’s still possibility for the creative tournament content for *Magic*, “you need someone to step up," he said. So when Ffej writes his report—as he’s promised he will—read it, enjoy it, and think about what potential opportunities exist for this format that defined the 2000s of *Magic*. Content creation is at its apex. Together, we can make it all happen.
 
-![](http://media.wizards.com/2018/events/gpvan18/cunningham.jpg)
+![](https://i.ormos.uk/4e/2a/4e2aa8c9286231aeee64e4e076397510f5ebadcb42edfb49a7384e3fda339a8f.jpg)
 
 Congratulations, Ffej. When your name was called for Top 8, you made this old salt’s head ring. And as the year ends, and chapters close, you helped me remind me why I started this crazy *Magic* writing gig in the first place, oh so long ago.
 
@@ -158,19 +158,19 @@ Though he fell to eventually finalist Charles Wong (shhh, don’t tell anyone, b
 
 Like a Canadian cicada, Vancouverite Jason Fleurant comes out of his cocoon once a decade to Top 8 a Grand Prix Vancouver. Last time he lost in the quarterfinals, but this time he did much, much better.
 
-![](http://media.wizards.com/2018/events/gpvan18/fleurant2008.jpg)
+![](https://i.ormos.uk/20/6f/206fb886e660b4c1e1f3406f157a5501da081ca8f6b5855e26c375a01b54261d.jpg)
 
 Along with Charles Smith and Jeff Cunningham, Fleurant was one of the three locals to make it to the elimination rounds, but Fleurant’s deck was a slight cut above and made for exciting matches throughout the Top 8. In the quarterfinals he came back from 1 life with Santo Tallarico at 23 with a combination of [Reckless Charge](https://web.archive.org/web/20181231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) and Soul’s Fire on a [Mahamoti Djinn](https://web.archive.org/web/20181231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn). Then did something quite similar to Cunningham in the semifinals when he tapped down a blocker, then [Reckless Charge](https://web.archive.org/web/20181231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) plus [Double Cleave](https://web.archive.org/web/20181231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Cleave) for the surprise win.
 
-![](http://media.wizards.com/2018/events/gpvan18/fleurant.jpg)
+![](https://i.ormos.uk/ec/c6/ecc6477cd802609c1f67adb00e137b87e0916396af73a481a2c4a145fb6897b4.jpg)
 
 After defeating the seemingly unstoppable Charles Wong in the finals, he was overrun by all his friends who’d hung on every turn of the Top 8, cheering the hometown heroes on.
 
-![](http://media.wizards.com/2018/events/gpvan18/best.jpg)
+![](https://i.ormos.uk/dc/4d/dc4d6f5b051576ebdf4c3eaef726be2efb200a2a9233d4905ee77a3658a72dd1.jpg)
 
 It was a great moment—a boisterous celebration is fitting as the final match of 2018 Grand Prix *Magic*. And it’s likely something Fleurant will be toasting to somewhere soon, and likely with the Grand Prix trophy as his chalice.
 
-![](http://media.wizards.com/2018/events/gpvan18/trophy2.jpg)
+![](https://i.ormos.uk/14/e8/14e83e89646dd541235040e471637d10b60a1a48de07b1cb1735c9feca81e442.jpg)
 
 # Bonus Treat: Canadian Highlander Side Event (with Giant Decklists!)
 
@@ -180,7 +180,7 @@ Grand Prix Vancouver provided a showcase for what the unique format can offer, i
 
 I sat down with one of the format’s biggest proponents, Jeremy White, to teach me the ins and out of this Canadian original. He started the first Highlander podcast, has been on the Highlander Counsel for seven years, and is a host of the North 100 Podcast on the Loading Ready Run podcast network. He comes with bona fides.
 
-![](http://media.wizards.com/2018/events/gpvan18/jeremy.jpg)
+![](https://i.ormos.uk/53/d5/53d5a49a726ebada1e5ad362744bd6387ff68bd1fdc9e74a978ab7e1642fba71.jpg)
 
 “It’s like Cube Constructed you can play casually," he said. Ok, I’m in. Done.
 
@@ -192,7 +192,7 @@ The rules are simple: It’s a traditional hundred-card “Highlander” format 
 
 The format has come a long way from its roots in Victoria, British Columbia at Yellowjacket Comics, and along with his podcast cohort of Ben Wheeler, Serge Yager and Alex Steacy, they have been proud of its growth and evolution—and very little is more representative of that growth than a near-sixty-player side event.
 
-![](http://media.wizards.com/2018/events/gpvan18/group.jpg)
+![](https://i.ormos.uk/0c/a4/0ca4e62f51fbc13f65d3d03710f05ff52b07d3701bad3130415e5baa1754d3a7.jpg)
 
 And, no surprises, they did well in that side event.
 

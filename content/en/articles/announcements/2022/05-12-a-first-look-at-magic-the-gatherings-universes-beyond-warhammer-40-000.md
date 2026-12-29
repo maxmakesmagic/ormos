@@ -86,7 +86,7 @@ render_recovery:
 
 On October 7, universes will collide with *Magic: The Gathering*'s *Universes Beyond Warhammer 40,000* collaboration. This collaboration between two iconic tabletop titans, *Warhammer 40,000* and *Magic: The Gathering*, includes the release of four Commander decks and three *Secret Lair* drops. Both releases bring the grimdark lore, iconic art, and warring factions of the *Warhammer 40,000* universe into *Magic*'s multiverse.
 
-![W40K Key Art](https://media.wizards.com/2022/images/daily/SJpiGy3OI1.jpg)
+![W40K Key Art](https://i.ormos.uk/c1/15/c1154c92267a616339fc4eeac0394319952cedc931be14a9484789b94b139d22.jpg)
 
 # Command a new battlefield in the far future's endless war
 
@@ -94,49 +94,49 @@ Grab your friends and step into the helm of *Warhammer 40,000*'s legendary chara
 
 If you're new to the world of *Warhammer 40,000*, this a great opportunity to get a taste of the deep lore and amazing stories that makeup the *Warhammer 40,000* universe, as well as build out your Commander deck with new commanders and brand-new artwork.
 
-![MTG Logo](https://media.wizards.com/2022/images/daily/en_tK8wdW8QQt.png)
+![MTG Logo](https://i.ormos.uk/73/f5/73f5a167ace7578a495c6d52d0d7ee29bde75f2d6f35c3c60562ef9c1cf7ab0b.png)
 
-![Warhammer Logo](https://media.wizards.com/2022/images/daily/en_G3clXBBtb2.png)
+![Warhammer Logo](https://i.ormos.uk/5a/bc/5abc7ea486ba049a1fbc129c89c14216f2c98839aa40761eb4ea17dd62e182fe.png)
 
-![Expansion symbol](https://media.wizards.com/2022/images/daily/en_0yjWysc1gF.png)
+![Expansion symbol](https://i.ormos.uk/95/14/9514ec89610c69890fe09efe7c626ffef555df61a679fcd1872262336f5c6169.png)
 
-![Tyranid Swarm](https://media.wizards.com/2022/images/daily/en_RqziN7tTlB.png)
+![Tyranid Swarm](https://i.ormos.uk/70/91/7091f1ce142665ded449443f44df44db8986a7dfe27ea3cb6dd8dc31445f2408.png)
 
 Tyranid Swarm
 
  
 
-![Tyranid Swarm Collector's Edition](https://media.wizards.com/2022/images/daily/en_QPDzXDKMyY.png)
+![Tyranid Swarm Collector's Edition](https://i.ormos.uk/b4/13/b4138d1764d564b33760228f1b25265feb873e20c6a100b199e1694090708d66.png)
 
 Tyranid Swarm Collector's Edition
 
-![Forces of the Imperium](https://media.wizards.com/2022/images/daily/en_28aEEzFwrh.png)
+![Forces of the Imperium](https://i.ormos.uk/1b/c9/1bc9fb4984a55b4a3f0a1b18f900d2b2d470159f3de60de18aeeefab3acbabc6.png)
 
 Forces of the Imperium
 
  
 
-![Forces of the Imperium Collector's Edition](https://media.wizards.com/2022/images/daily/en_pLP0wmRzr8.png)
+![Forces of the Imperium Collector's Edition](https://i.ormos.uk/96/b7/96b7617c237b085609e36360d199109fd7106ddb7824b1a7db8ecdf384730d65.png)
 
 Forces of the Imperium Collector's Edition
 
-![Necron Dynasties](https://media.wizards.com/2022/images/daily/en_5rETqK40Gg.png)
+![Necron Dynasties](https://i.ormos.uk/42/46/4246fcf344d785f76984a0481c6cc8f9aaf54163d17b04a54dedcd0d5d959d93.png)
 
 Necron Dynasties
 
  
 
-![Necron Dynasties Collector's Edition](https://media.wizards.com/2022/images/daily/en_RWzFIFkEBV.png)
+![Necron Dynasties Collector's Edition](https://i.ormos.uk/99/3c/993cff32c64504012a109d28f20cd711e7f4776b7718416b508e134ab0fcef7f.png)
 
 Necron Dynasties Collector's Edition
 
-![The Ruinous Powers](https://media.wizards.com/2022/images/daily/en_58XpqyZBGF.png)
+![The Ruinous Powers](https://i.ormos.uk/f5/d2/f5d2e4ec50e93df955e5f2a4efd8b396de0826ef0b604b71a5208caceb16f3da.png)
 
 The Ruinous Powers
 
  
 
-![The Ruinous Powers Collector's Edition](https://media.wizards.com/2022/images/daily/en_HVZ1xYuXcl.png)
+![The Ruinous Powers Collector's Edition](https://i.ormos.uk/24/0f/240f9644ed9579ed3c434bbccb59dfe698e1a55d61eb9ab60e9045913212f335.png)
 
 The Ruinous Powers Collector's Edition
 

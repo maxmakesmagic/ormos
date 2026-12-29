@@ -91,7 +91,7 @@ Fundamental Techniques in Having Fun
 
 Let's start with the most basic of elements: you have to be *liked* to be considered fun. Every player likes slightly different things but, at the core, each of us craves very similar experiences.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf138_shaking.jpg)  
+![](https://i.ormos.uk/0c/8f/0c8fb1fd83602fc23826d94becb07c88ddc6713ce9ccc26fe8486fe76e742b7c.jpg)
 
 **1) Critics and complainers can stay home.**
 
@@ -115,7 +115,7 @@ The secret to influencing other players is, once things are firmly on the positi
 
 Do they like big creatures? Give them a spare [Forest](https://web.archive.org/web/20110412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) through Yavimaya Dryad. Artifacts happen to be their bag? Leave [Viridian Corrupter](https://web.archive.org/web/20110412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Corrupter) and Indrik Stomphowler on the sideline, or set them to other targets, for a few games. Other players won't take too much time noticing they like playing with you more; they get to have some of their fun every time they do!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf138_bumpersticker.jpg)  
+![](https://i.ormos.uk/83/71/83717f334ed01d41eaae1027fb5a3d2a56882c0068cdacf720f6e0deda7be526.jpg)
 
 Getting them eager to play more creates an implicit trust. They may not realize it directly, but if they like you playing in games and you feed and lead them to playing more of what they already enjoy, they're going to want to keep you around and will be much more receptive to your thoughts.
 
@@ -133,7 +133,7 @@ Most of us, given at least a little time, can smell a rat a mile away. If you're
 
 A scary creature that is about to eat a player or two isn't "Hey guys! We have to kill this thing!" but "Wow! That guy is *solid*!" Drawing attention to something can go like this every time; complimenting the player who is enjoying it should help tip off the table to checking it out a little more.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf138_solid.jpg)  
+![](https://i.ormos.uk/b1/5f/b15f324b40bab2afd0f3b54f4d45a89f751149e8a537c7ac6c851a9f415ad7eb.jpg)
 
 This also means that it's in your best interest to pay attention to everyone else. While there's something to be said about never missing a moment of games, seeing what everyone is doing and keeping that in mind during discussions sets up much more beneficial situations than not. I know I've missed what someone had played, only to see it later and react a bit loudly.
 
@@ -141,7 +141,7 @@ Guess who also didn't take very kindly to that?
 
 **2) Focus first on grins, not wins.**
 
-![](http://media.wizards.com/images/magic/daily/sf/sf138_grinning.jpg)
+![](https://i.ormos.uk/29/5f/295fc5b7b7ac724cc8c898fa6c0b6eff17c0e04559be173ad5f9bc505dc30b78.jpg)
 
 A simple smile can say a lot. Often, all it takes is a gentle smile to be put more into someone's good graces than distrust. Grimaces, scowling, and "poker faces" all put other players at unease. While there are numerous clichés around how much communication is nonverbal rather than verbal, the fact is that your facial reaction (and other body language and activities, like sighing heavily) will be read stronger than your statements.
 
@@ -149,7 +149,7 @@ That means you need good spirits, and at least a little humility, in the games y
 
 **3) Know their names. Use them often.**
 
-![](http://media.wizards.com/images/magic/daily/sf/sf138_name.jpg)
+![](https://i.ormos.uk/90/2a/902adff3f9eb93de61234e678c6a148f7acba8fbe5ec823db901d1c5962bf7a5.jpg)
 
 Another topic that I really struggle with is recalling names. Everyone has an official name, but more often than not we have preferences around how we individually like to be referred to. Following through with that creates harmony with another player.
 
@@ -161,7 +161,7 @@ Just as when you know someone *doesn't* like being called a specific name makes 
 
 **4) Listen, and put the topic on them.**
 
-![](http://media.wizards.com/images/magic/daily/sf/sf138_listen.jpg)
+![](https://i.ormos.uk/b3/19/b31952573f859156bc36984d46bb8c801de845417836b9acffcea98546e7610a.jpg)
 
 Most of us love to talk about ourselves (see the above paragraphs). It's no secret that given the right prompting, most of us would be very content to discuss all the things that interest us personally. Getting others to discuss what they want to discuss anyway helps put their mind at peace. It feels good to get into an enjoyable discussion; you can always create an enjoyable one just by following up on what they like.
 

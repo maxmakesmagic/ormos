@@ -83,13 +83,13 @@ render_recovery:
 ---
 [*The Brothers' War*](https://web.archive.org/web/20221028000000/https://magic.wizards.com/en/products/the-brothers-war) hits stores worldwide on November 18, and for Commander fans, we have two new Commander decks featuring epic legends, reprints, and all-new cards.
 
-![Isperia](https://media.wizards.com/2022/images/daily/en_82nUWbewyd.png)
+![Isperia](https://i.ormos.uk/ce/53/ce5380666a60af1b826f54dc8e99040deeccf746469f32a1e6ff78998f9719b9.png)
 
 Urza's Iron Alliance
 
  
 
-![Starter](https://media.wizards.com/2022/images/daily/en_snwun3DrwE.png)
+![Starter](https://i.ormos.uk/51/e2/51e2eba831204316deb8be115d7755de12a9e474e18c8cc191b765fda0bb935c.png)
 
 Mishra's Burnished Banner
 

@@ -56,7 +56,7 @@ Modern has always been heralded as a diverse format, but this weekend, the possi
 
 Of course, if you’re Paul Cheon, playing what you know means playing Jeskai Harbinger. Cheon has always been a control specialist, so he was set on wielding some countermagic this weekend. He predicted that blue decks would make a resurgence after [Ancestral Vision](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) was unbanned and set to work building a W/U Control deck featuring [Wall of Omens](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens), [Kitchen Finks](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), and [Restoration Angel](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel).
 
-![](http://media.wizards.com/2016/events/gpla16/gpLA16_Paul.jpg)
+![](https://i.ormos.uk/34/d6/34d69fe1e3e87abed4a5181a298b5bf9bb5cf258f00700e218ec8d0199c6387a.jpg)
 
 “I doubted Nahiri at first,” Cheon admits. “She’s not very interactive, and I definitely underestimated her loyalty.” After testing Jeskai Harbinger on his daily Magic Online streams, however, Cheon quickly found that the proactive Planeswalker allowed him to end games faster than he thought possible. Nahiri’s first ability often helped him find his win condition – [Emrakul, the Aeons Torn](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn); if he could protect her for just two turns, he could unleash the enormous Eldrazi on the battlefield and quickly lock up the game.
 
@@ -64,7 +64,7 @@ Cheon says he expects to see a lot of ramp decks at the top tables this weekend 
 
 One of the most novel decks in Modern is Ad Nauseam, Andrew Brown’s choice for the weekend. Brown’s goal is to use the deck’s hallmark card to draw his entire library, negating the life loss clause by casting Angel’s Grace or sticking a copy of [Phyrexian Unlife](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Unlife). Once his hands are full, he can cast [Lightning Storm](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Storm) and discard lands to deal damage to his opponent.
 
-![](http://media.wizards.com/2016/events/gpla16/gpLA16_Andrew-Brown.jpg)
+![](https://i.ormos.uk/04/ea/04ea2ce26655004d5bd32b75afc13a98a9ae84c7585a251667e55fa0c556fccd.jpg)
 
 “Ad Nauseam is a great deck to play right now,” the Pro Tour Top 8’er says. “Control decks are much more likely to tap out to play Nahiri, so I can capitalize on that and go off.”
 
@@ -72,7 +72,7 @@ Brown also felt confident bringing Ad Nauseam to a Grand Prix, where most player
 
 Brown’s teammate Nathan Holiday came prepared with an entirely different deck this weekend.
 
-![](http://media.wizards.com/2016/events/gpla16/gpLA16_Nathan-Holiday.jpg)
+![](https://i.ormos.uk/c8/3d/c83d2a46b7bd686ab5bcb6e73e68fab3087416dcd007a3f4c103fb3f14951cbe.jpg)
 
 “I’m playing Affinity,” he says. “I didn’t get to test for this GP very much, and I know the deck well. Plus, I think it’s secretly the best deck in the format. Its draws are so explosive.”
 
@@ -80,7 +80,7 @@ Holiday and Brown agreed with Cheon that Modern rewards proactive play, but proa
 
 Three days ago, if you asked DeTora if she’d be attending GP Los Angeles, she’d probably say no. She hasn’t been playing nearly as much Magic since she left Wizards of the Coast at the turn of the year, and she doesn’t play much Modern at all. In fact, when asked about her deck choice for the weekend, DeTora freely admitted that she hadn’t played Abzan Company at all before she arrived on site this morning. Why travel so far on such short notice?
 
-![](http://media.wizards.com/2016/events/gpla16/gpLA16_Nathan-Holiday-and-Andrew-BRown.jpg)
+![](https://i.ormos.uk/80/43/8043a0dbb2a1982d92c6723773f628c9a65048da2099b4f0377e037fe7430db3.jpg)
 
 “I just wanted to go to a GP and have fun,” she admits. “And I knew I wanted to play Abzan Company, because I enjoy the style.” She consulted with StarCityGames Open regular Logan Mize about his build of the deck, borrowed the pieces, and bought a ticket to LA on Thursday. As of this writing, she has a 3-1 record and is enjoying the deck just as much as she anticipated.
 
@@ -90,7 +90,7 @@ DeTora doesn’t feel Abzan Company is particularly well-positioned right now �
 
 This diversity is what makes Modern such a great Grand Prix format, according to Pro Tour Hall of Famer Eric Froehlich. While many players see Modern Weekend as an opportunity to innovate, Froehlich is using the opportunity to dust off a relic from his past: R/G Land Destruction. He employed a similar strategy at Pro Tour San Diego in 2010, when he returned to the game after taking a few years off to focus on his poker career, so this weekend will be one of nostalgia for him.
 
-![](http://media.wizards.com/2016/events/gpla16/gpLA16_Eric-Froehlich.jpg)
+![](https://i.ormos.uk/d8/ef/d8ef2e86086548c2c6d8f16450d11a5ecc43a43a0a1704df627993ed41c7b7c0.jpg)
 
 “I think I have a good shot if I start off well and fade aggro,” Froehlich says. “Blood Moon is great against so many decks that the top players like to play, like Control, Abzan, and Jund.” He predicts a diverse Day 2 metagame, however: “I wouldn’t be surprised if we saw 15 or so well-represented decks,” he says.
 

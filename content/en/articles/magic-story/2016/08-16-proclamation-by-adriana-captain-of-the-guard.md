@@ -98,7 +98,7 @@ If her flag is not your flag, then do not bow to it. If her rule is illegitimate
 
 What say you, citizens of Paliano? Do you stand with the city, or with its self-proclaimed queen? Are you loyal rebels, or obedient traitors? Every day, as long as Marchesa sits upon the throne, you are one or the other. Make your choice!
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_UL5x0AAcbU.jpg)
+![](https://i.ormos.uk/78/13/78137fb9e0b54562622218385364d31350272505025a1c34eab802762c1766cc.jpg)
 
 Adriana, Captain of the Guard | Art by [Chris Rallis](https://web.archive.org/web/20160816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 

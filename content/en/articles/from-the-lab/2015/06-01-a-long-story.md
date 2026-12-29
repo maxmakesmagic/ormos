@@ -74,7 +74,7 @@ For the vast majority of my time playing *Magic*, I was not a member of the *Mag
 
 I was dead wrong.
 
-![](http://media.wizards.com/2015/images/daily/cardart_PathofExilePromo.jpg)
+![](https://i.ormos.uk/6c/ee/6cee987e1a8a54b3e2ee548fa2761e2167e2942bf07a9e43ea754b6a2934c51e.jpg)
 
 Path to Exile ([July FNM Promo](/en/articles/arcana/2015/04-23-may-through-july-fnm-promo-update)) | Art by [Raf Sarmento](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raf%20Sarmento%22%5D)
 
@@ -102,7 +102,7 @@ However, when Trick took over at GatheringMagic, none of that had happened yet. 
 
 That all changed when the decision was made to merge Mananation and GatheringMagic into a single site, using the GatheringMagic name. Suddenly I was not a lone writer on a small website, but part of a large team of writers on a site with a huge audience. I quickly realized that the kind of writing I had been doing just wasn't going to cut it anymore.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MirrodinPure.jpg)
+![](https://i.ormos.uk/f8/96/f896feac3a99bfca9f22f7677917712b2e24b0d5b20e32954ad9158339031bf4.jpg)
 
 [Mirrodin's Core](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core) | Art by [Greg Staples](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Greg%20Staples%22%5D)
 

@@ -73,7 +73,7 @@ Welcome, labbies! This week on DailyMTG we're showing off a few of the cards tha
 
 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet) is a pretty straightforward card. You put it on a creature that's already wearing an Aura. That creature gets really big. Your opponent dies. The end. While the Aura-based drawback limits it to a particular kind of deck, the card's power level means it's already a compelling reason to build that deck.
 
-![](http://media.wizards.com/2015/images/daily/cardart_g56cazxjAT.jpg)
+![](https://i.ormos.uk/f7/60/f760b05000a80a207660e21ad225f2b1e66d41e7a69ae260ad233ef85532f832.jpg)
 
 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet) | Art by [Johannes Voss](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Johannes%20Voss%22%5D)
 

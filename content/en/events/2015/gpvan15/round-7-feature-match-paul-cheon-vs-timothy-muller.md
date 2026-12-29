@@ -68,7 +68,7 @@ Muller wasn’t going to give him much chance to recover. He brought out [Gavony
 
 Muller 1 – Cheon 0
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r7muller.jpg)
+![](https://i.ormos.uk/40/cb/40cbe445add6df88f115ad7bd1f8df1f4d5aedd7da106d34941c0006c362a96f.jpg)
 
 The second game kept a more sedate pace. An early [Inquisition of Kozilek](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) for Muller took out [Remand](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), and then he fed a [Tarmogoyf](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) into Cheon’s [Flame Slash](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Slash). That let him delve out the mighty [Tasigur, the Golden Fang](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang). However, Cheon had drawn a nice one. He tapped four and brought out [Sower of Temptation](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation), stealing the legend.
 
@@ -76,7 +76,7 @@ Muller had no immediate answer and so brought out a [Siege Rhino](https://web.ar
 
 Muller 1 – Cheon 1
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r7cheon.jpg)
+![](https://i.ormos.uk/57/27/5727a8c9c998ec21ec6878dc0c902069cadfa6a532a5331397776bb4cff3527d.jpg)
 
 Muller opened with [Tarmogoyf](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and attacked with it as an anemic 1/2. Cheon was happy to trade a Snapcaster for it before it could get out of hand. He untapped and again brought down [Blood Moon](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). Muller was able to fetch out a forest to go with his basic plains, but had no source of black mana. He was locked out of his hand of [Siege Rhino](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s and Tasigur.
 

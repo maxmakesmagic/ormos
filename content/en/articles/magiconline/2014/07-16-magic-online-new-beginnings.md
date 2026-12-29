@@ -103,13 +103,13 @@ We delivered another large update last week. We continued to focus on issues tha
 
 We also released another set of trade updates. Cards that are both in your trade partner's binder and in your collection now have a quantity indicator to show how many you have, which improves the general trade flow.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat20140716_collection.png)
+![](https://i.ormos.uk/e4/11/e411944e89fe1b65b1baa0a5fe0755ce8ae1614343ab125c74b81651da3d29f2.png)
 
 When using the Search Tool to compare your Wish List or decklist to your partner's trade binder, a special filter will apply to show only the cards that are that list. In Collection, we've fixed some issues that could cause Collection display issues after some completed trades, as well as adding a confirmation dialog for opening booster packs or other sealed products.
 
 In the Duel Scene, the player info box has been updated to be clearer, including a larger life total and new placement for the match clock. We've also added a more robust confirmation process for dropping from tournaments to prevent accidental withdraws. Finally, we've fixed the converted mana cost sort so that it no longer adds new CMCs to the right of the existing piles.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat20140716_20.png)
+![](https://i.ormos.uk/3e/de/3edea9f3d29ec5c8670dc24822a6d7d343db4903cb48615fa158346c95fd8ee5.png)
 
 Help got a big update to include an overview many of the most common features of the new version of *Magic Online*. This, along with our [series of transition articles](/en/articles/magiconline/2014/07-07-getting-to-know-your-magic-online-client), will get you started on your adventure with the new client and is a big improvement over what was available in the previous version.
 
@@ -133,13 +133,13 @@ We're currently looking to launch Leagues in late fall. While we aren't quite re
 
 Here are a couple preview screenshots from our current internal beta test that show a little about what is in store for the Leagues release. Note that the images below are from our internal beta and may not exactly match the final release.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat20140716_home.png)
+![](https://i.ormos.uk/ec/09/ec0916ffd241ee493361996405a890bfec3e058c2237b11e6d05033342177b89.png)
 
 Leagues you've joined will always be available from the Home scene, so as soon as you've logged in you hop right in and find a match. You'll also be able to see how many matches you have left and other League details.
 
 Once in the League details, you can play a match, edit your deck, or review the League standings. Filters are available for standings so you can check on your buddies and clan mates who are in the same League. Of course, your entire play history is also available, including previous times through the League, should you want to relive past glories.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat20140716_event.png)
+![](https://i.ormos.uk/2d/2f/2d2f0e5d628bf0a23a8b2f4a4d59887cbecde599c6da2ae0f658c8043ec01743.png)
 
 We are very excited about the opportunities Leagues bring and can't wait to share more as we get closer to their release.
 

@@ -74,6 +74,6 @@ For a full schedule, details on Wizards of the Coast events at PAX South, and mo
 
 Additionally, PAX South features the return of the Prize Wall—a literal wall of *Magic* prizes there for the winning—and the opportunity to earn a limited edition PAX South Pinny Arcade Ugin Pin that looks a little something like this:
 
-![](http://media.wizards.com/2015/images/daily/ARC20150114_UginPin.png)
+![](https://i.ormos.uk/2b/ef/2befc25c927d46afb3b35e98621207b1ee81ac42eb1b8b3d3ba0ff9d479d42b3.png)
 
 The tabletop area is open 10 a.m.–midnight on Friday and Saturday, and 10 a.m.–6 p.m. on Sunday, so there is plenty of time to get your game on. There are very few badges left (as of this writing), so visit [http://www.showclix.com/event/3854062](http://www.showclix.com/event/3854062) for tickets or check out the [PAX South website](http://south.paxsite.com/) for more information on how to attend. And for a full schedule, details on Wizards of the Coast events at PAX South, and more information, you can always check out [magic.wizards.com/PAXSouth](https://web.archive.org/web/20150114000000/http://magic.wizards.com/PAXSouth).

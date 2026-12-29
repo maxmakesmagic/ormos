@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Now that you've tussled with the lawless frontier of *Outlaws of Thunder Junction*, it's time to put your skills to the test against other outlaws vying for the big winnings in the Arena Open, May 25–26! There are up to $2,000 in prizes and [June Qualifier Weekend](https://magic.gg/events/qualifier-weekend) invitations up for grabs, so get ready to fly at it!
 
-![Ornery Tumblewagg card art](https://media.wizards.com/2024/images/daily/hero_event_arena_open_otj_may_25.webp) 
+![Ornery Tumblewagg card art](https://i.ormos.uk/64/a6/64a6a7e5b396dd2df28f09378efd2a338070cea21a4fd30006a1b52186561b68.webp)
 
 This probably ain't your first rodeo, but we do need to lay some track here before we get to the show:
 
@@ -96,7 +96,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 *   **Rewards**:
     *   Entry reward: Fblthp, Lost on the Range avatar
 
-![Fblthp, Lost on the Range avatar](https://media.wizards.com/2024/images/daily/avatar_fblthp_lost_range.webp)
+![Fblthp, Lost on the Range avatar](https://i.ormos.uk/7c/e9/7ce97b88e46bb4e3a4d78253aee8ec5e561fb51804053e38fcf009f69a26dbc5.webp)
 
 Avatar: Fblthp, Lost on the Range
 

@@ -106,11 +106,11 @@ Gear up to earn points for your college in the College Cup, coming to *MTG Arena
 *   **College sleeves**: If you haven't completed it, [take the Strixhaven Quiz](https://web.archive.org/web/20210428000000/https://magic.wizards.com/en/products/strixhaven) to get your acceptance letter, which includes a code that grants you your college sleeves. Enter this code at [myaccounts.wizards.com](https://web.archive.org/web/20210428000000/https://myaccounts.wizards.com/) or in the Store tab in *Magic: The Gathering Arena* on PC or Mac.
 *   **College avatar**: Each college's avatar is available in the second position in the *Strixhaven* Mastery web.
 
-![](https://media.wizards.com/2021/images/daily/mastery_23sdfdbye.png)
+![](https://i.ormos.uk/4b/14/4b149bb0afbf1becbe24912883a3c76ab9fbbea5d5558e8d5f4a73cf3a6ec6d4.png)
 
 *   **College tome pet**: Each college has a tome pet available within the first ten levels of the *Strixhaven* Mastery Pass rewards levels.
 
-![](https://media.wizards.com/2021/images/daily/masterytrack_weyfd27sd.jpg)
+![](https://i.ormos.uk/fd/d8/fdd8f865e799815dd158cad8ddbf7460e461d1aae0117ad5e2ede7c98293880f.jpg)
 
 # Historic Brawl Fest with Mystical Archive
 

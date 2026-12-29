@@ -60,7 +60,7 @@ As is not unusual with a Grand Prix the weekend before the Pro Tour in the same 
 
 **Game 1**
 
-**![](http://media.wizards.com/2016/events/gpbar16/sf2_anteri.jpg)**
+**![](https://i.ormos.uk/68/44/684466db15f221991fe606e79a0902415ffa0b6349c9a959472dc0c8226fdde2.jpg)**
 
 Although Jensen played first, Anteri was the first to add creatures to the battlefield, with [Gibbering Fiend](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Fiend) on turn two and [Howlpack Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howlpack+Wolf) on turn three. Jensen then showed that he favored toughness over power with an [Inquisitor's Ox](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisitor%27s+Ox) on turn four.
 
@@ -70,7 +70,7 @@ Fabrizio Anteri 1 – William Jensen 0
 
 **Game 2**
 
-**![](http://media.wizards.com/2016/events/gpbar16/sf2_jensen.jpg)**
+**![](https://i.ormos.uk/af/9e/af9e29460a975b485d757d9e7de4c334f586315413cfce1aa26a4c64e033eacd.jpg)**
 
 The second game was much slower, as Jensen had removal spells for Anteri's early creatures to keep the board clear and to stay at a high life total.
 

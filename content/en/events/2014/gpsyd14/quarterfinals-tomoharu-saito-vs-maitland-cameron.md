@@ -92,7 +92,7 @@ This attack took him down to 8, but Cameron was able to shorten his three turn c
 
 [Selfless Cathar](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Cathar) and two [Raise the Alarm](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) tokens were the first creatures to hit the board again, but the horde was temporarily stymied by [Coral Barrier](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Barrier). Cameron was unfazed and added [Will-Forged Golem](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Will-Forged+Golem) to the board on Turn 3, the fastest possible turn for it to hit play in the world of *Magic 2015* limited. 
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8_Cameron.jpg)
+![](https://i.ormos.uk/d9/ef/d9efa21f9e095a4f1469dd174510ca5e733ecc0f7681465d4b91032f18012afc.jpg)
 
  *Maitland Cameron might not have Soul (of *Theros*), but he had Soldiers.Comment Goes Here!* 
 

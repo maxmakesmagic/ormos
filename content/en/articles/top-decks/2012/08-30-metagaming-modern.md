@@ -227,7 +227,7 @@ render_recovery:
   - Primeval Titan
   occurrences: 370
 ---
-![](http://media.wizards.com/images/magic/daily/td/td210_mtg_pc.jpg)
+![](https://i.ormos.uk/d1/ed/d1ed430fbdfd70b8cb33e919e3f658ea3671daccc894962a91abaf761d254cef.jpg)
 
 This week is the inaugural **Magic: The Gathering** Players Championship. Sixteen of the Pro Tour's brightest stars—from Rookie of the Year Alexander Hayne; to maybe the greatest player of our era, Luis Scott-Vargas; to maybe the greatest player *of all time*, Jon Finkel—will battle in a sixteen-man brawl to determine 2012's Player of the Year.
 
@@ -235,7 +235,7 @@ Of the various formats where these titans of **Magic** will test their mettle, o
 
 ### Jund
 
-![](http://media.wizards.com/images/magic/daily/td/td210_thoughtseize.jpg) 
+![](https://i.ormos.uk/2c/f1/2cf178e5d082c1c7e61f636eb0f095d05ccddcb0314593161ea4d85cc28fd4e3.jpg)
 
   
 
@@ -417,7 +417,7 @@ Midrange decks are notoriously thin against combo, but when you factor in the Ra
 
 ### Doran
 
-![](http://media.wizards.com/images/magic/daily/td/td210_doran_the_seige_tower.jpg) 
+![](https://i.ormos.uk/31/78/3178dce00bc1da03d7b67a3c5612d6828905f13f0b82e8114b06df30131ea876.jpg)
 
   
 
@@ -509,7 +509,7 @@ Doran is a reasonably disruptive deck; between Inquisition of Kozilek, Tidehollo
 
 ### Affinity
 
-![](http://media.wizards.com/images/magic/daily/td/td210_thoughtcast.jpg) 
+![](https://i.ormos.uk/ca/de/cadef65d15ab032fc541f9240120a5206c1dc3c3ef739c0c7449ce45cbe32710.jpg)
 
   
 
@@ -587,7 +587,7 @@ Blood Moon out of the sideboard of some versions will completely lock an opponen
 
 ### TwinPod
 
-![](http://media.wizards.com/images/magic/daily/td/td210_wall_of_omens.jpg) 
+![](https://i.ormos.uk/77/86/778659622c274f35bcfad629b11d8223c39422c55f02903b85cb419d620dbd06.jpg)
 
   
 
@@ -686,7 +686,7 @@ This is one of the most flexible strategies in Modern, acting as a progressive c
 
 ### White-Blue Midrange Aggro
 
-![](http://media.wizards.com/images/magic/daily/td/td210_cryptic_command.jpg) 
+![](https://i.ormos.uk/60/32/6032c5573ef3d5b50877c3c3d674eb172f4b1412bb16c5e87174fd4b62b0f96c.jpg)
 
   
 
@@ -781,7 +781,7 @@ Kuo, unlike the RUG (relatively typical) or RWU (most typical) Delver players in
 
 ### Delver
 
-![](http://media.wizards.com/images/magic/daily/td/td210_lightning_helix_1.jpg) 
+![](https://i.ormos.uk/4c/cb/4ccb10d9bd8f010689286a1f952210ffbf6037b8a35e3475b4c372052e640176.jpg)
 
   
 
@@ -881,7 +881,7 @@ The other player has got to put both Unburial Rites and Sphinx of the Steel Wind
 
 Or, greedy-side, you can go for Unburial Rites; Sphinx of the Steel Wind; Faithless Looting; and Elesh Norn, Grand Cenobite. If you have sufficient time, there is no good split for the opponent (you can make sure the huge guys are in your graveyard by playing or flashing back Faithless Looting). Imagine how surprised an opponent who thought you were playing a super-quick, essentially two-dimensional Star Spangled Slaughter deck might be finding him- or herself pinned by 5-damage burn spells and a reanimator transformation!
 
-![](http://media.wizards.com/images/magic/daily/td/td210_sphinx_of_the_steel_wind.jpg) 
+![](https://i.ormos.uk/39/48/39489bdbbd66f50c00c2ad67c33fa5664de6a132542999ef98e1c40b82a6d418.jpg)
 
   
 

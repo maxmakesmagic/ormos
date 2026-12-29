@@ -82,7 +82,7 @@ And yet Nassif downplayed the role of [Ætherling](https://web.archive.org/web/2
 
 While the third and final game came down to Chapin missing his third land for several turns while a [Loxodon Smiter](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) beat down, the first two games were all about [Ætherling](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r13_chapin_nassif.jpg)  
+![](https://i.ormos.uk/a4/8d/a48d9b6ef1211a770a035393523684a0c59dae72a3b15bd7cd2faa650cf742ef.jpg)\
 *Patrick Chapin and Gabriel Nassif clashed in a Bant Control mirror match, with Nassif coming out on top when Chapin's deck fumbled on lands in the third game.* 
 
  
@@ -91,7 +91,7 @@ Sure. Other things happened. [Voice of Resurgence](https://web.archive.org/web/2
 
 Chapin set himself up in the first game partially on the strength of early mana troubles from Nassif, the man known as Yellow Hat. A pair of [Voice of Resurgence](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) pressured Nassif into making some early moves to stay alive, and Chapin used the opportunity to land several Jace, Architects of Thought before [Ætherling](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) was able to steal the deal.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r13_chapin.jpg)  
+![](https://i.ormos.uk/c9/8e/c98e465ae8c74f6aca34da49bfc4e4d233ba06dde634a30313e789b7e99b7ca7.jpg)\
 *Chapin keeps up the pressure, giving himself the time to resolve both Jace and [Ætherling](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) for the win in the first game.* 
 
  
@@ -112,7 +112,7 @@ What was most interesting, however, was Nassif's sideboard strategy. He sided ou
 
 Instead, Nassif relied on [Smite](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite)rs and Voices to provide early pressure and open his window to [Ætherling](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r13_nassif.jpg)  
+![](https://i.ormos.uk/6e/59/6e59f3b6672b67a33ea2b96144236df52ffd54663bdb75924dce456690d57a4c.jpg)\
 *Nassif's Bant Control deck is capable of switching to an aggressively minded strategy that is less reliant on [Jace, Architect of Thought](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought).* 
 
  

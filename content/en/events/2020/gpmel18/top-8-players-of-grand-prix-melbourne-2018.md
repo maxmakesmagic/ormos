@@ -122,7 +122,7 @@ After fifteen rounds, only eight players remained in the running for the fame an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_T8_Schroder.jpg)
+![](https://i.ormos.uk/9e/d6/9ed633fdb5b07c167d054f6c592e0c64fdc801d5a9d5ac04bb88b5bc11493897.jpg)
 
 **Name:** Ivan Schroder
 
@@ -144,7 +144,7 @@ After fifteen rounds, only eight players remained in the running for the fame an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_T8_Chan.jpg)
+![](https://i.ormos.uk/54/19/54196c0e197d156f4abd889b07d0b68770ebaea4bda29bf2278fe44776b14dde.jpg)
 
 **Name:** Dennis Chan
 
@@ -166,7 +166,7 @@ After fifteen rounds, only eight players remained in the running for the fame an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_T8_Hoh.jpg)
+![](https://i.ormos.uk/53/15/531531340c4d6149a9b2ec0a25498e374acb30011b41beeb593c241be67bbdb5.jpg)
 
 **Name:** Derik Hoh
 
@@ -188,7 +188,7 @@ After fifteen rounds, only eight players remained in the running for the fame an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_T8_Takahashi.jpg)
+![](https://i.ormos.uk/5f/bb/5fbb7c4722c6133d8c4ed1550ad35a4e5a58a4c87898240dd589962b0ea235d3.jpg)
 
 **Name:** Zen Takahashi
 

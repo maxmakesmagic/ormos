@@ -75,13 +75,13 @@ The Prerelease is still a few weeks away, but as we'll be talking about it repea
 
 First up, this is what your Prerelease pack will look like:
 
-![](http://media.wizards.com/2016/images/daily/dLsz5pWAdO.png)
+![](https://i.ormos.uk/18/1a/181a31e47006e804556279211c2f9a974fb6dc652eb0537e6eece8af50e61556.png)
 
 That spooky mood lines everything about *Eldritch Moon*. We may have solved the mystery, but that just means Emrakul's madness is in full effect. Horrors and terrors will abound.
 
 There will also be dice.
 
-![](http://media.wizards.com/2016/images/daily/zbXT4giq77.png)
+![](https://i.ormos.uk/89/25/892593567618985d5ac2845dff8da2789a45694573b882d28ddf93f5e0c0322d.png)
 
 But the coolest piece of all is the premium foil, double-faced Zombie tokens that look a bit like this:
 

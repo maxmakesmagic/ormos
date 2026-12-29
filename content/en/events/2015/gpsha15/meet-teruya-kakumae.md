@@ -63,7 +63,7 @@ Most of the Japanese players in the room today are household names. Just to ratt
 
 Perhaps one of the lesser known players would be Teruya Kakumae, a 27-year-old player from Osaka that has been quietly rising up the ranks and deserves a lot more attention.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_KakumaeShanghai.jpg)  
+![](https://i.ormos.uk/9b/fa/9bfad7614000c60f55b74117409c81e4f29db2934e11c1d5c72e14353c97df75.jpg)\
 *Gold Pro (38 Pro Points), Teruya Kakumae* 
 
 # Breakthrough
@@ -151,7 +151,7 @@ Despite already possessing the skills to excel on the big stage, his moment had 
 
 Nearly a decade after his temporary hiatus on "paper", he decided to make a triumphant return. Grand Prix Kōbe 2014 was probably the most memorable moment in his entire *Magic* career.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_KakumaeKobe.jpg)  
+![](https://i.ormos.uk/02/b0/02b0b7ebd493c270e0f1ead861b541f7517b2de297c50ee3262ecc085bee3050.jpg)\
 *Grand Prix Kōbe 2014 Champion* 
 
 After hours upon hours of relentless playtesting online, he came to the conclusion that his choice was the correct one and he proved himself right with his results. Piloting a Boros Burn deck that was relatively under the radar, he was able to set his opponents ablaze to take home his first Grand Prix title in his first Grand Prix Top 8 appearance.
@@ -238,7 +238,7 @@ While Kōbe might have been the most memorable for Kakumae, it certainly was not
 
 Featuring [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%2C+the+Storm%27s+Fury) alongside a pair of other dragons and a plethora of quality removal spells, he picked up his second victory of the season.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_KakumaeAuckland.jpg)  
+![](https://i.ormos.uk/be/e7/bee74a6069c769e466ee404494801458037369a33e4d9b5e7e620aaf0def6223.jpg)\
 *Grand Prix Auckland 2015 Champion* 
 
 <section class="archive-deck" data-deck id="kakumae_teruyas_top__draft__grand_prix_auckland_">

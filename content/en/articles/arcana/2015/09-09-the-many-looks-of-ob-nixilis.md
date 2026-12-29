@@ -69,7 +69,7 @@ Ob Nixilis, as you might know, has had many forms over the years, and if you've 
 
 **Pre-Transformation**
 
-![](http://media.wizards.com/2015/images/daily/cardart_C14_Ob-Nixilis-of-the-Black-Oath.jpg)
+![](https://i.ormos.uk/5d/f8/5df83b5e12d05a95762ba32a5ceeaed7d180062bb9a5b488b08a5a54570e7f67.jpg)
 
 [Ob Nixilis of the Black Oath](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+of+the+Black+Oath) | Art by [Daarken](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Daarken%22%5D)
 
@@ -83,7 +83,7 @@ This was the most recent version of Ob Nixilis we'd seen prior to *Battle for Ze
 
 **Demon, Minus the Wings**
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_ob-Nixilis-the-Fallen.jpg)
+![](https://i.ormos.uk/c6/c6/c6c66c4c2097aafc0d506899a780e226b4769bb61d29d318c93888fa772a6cd3.jpg)
 
 [Ob Nixilis, the Fallen](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+the+Fallen) | Art by [Jason Felix](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jason+Felix%22%5D)
 
@@ -98,7 +98,7 @@ The first version of Ob Nixilis printed was when he was at, essentially, his "lo
 
 **Now with Wings**
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Ob-Nixilis-Unshackled.jpg)
+![](https://i.ormos.uk/55/37/55373d3b31e3cb63a9d472659f69cc6868459625feb6ee6802ee038771c60ab9.jpg)
 
 [Ob Nixilis, Unshackled](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+Unshackled) | Art by [Karl Kopinski](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22karl+kopinski%22%5D)
 
@@ -113,7 +113,7 @@ The story of how Ob Nixilis had his hedron removed was part of last year's *Duel
 
 **Reignited and It Feels So Good**
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_VxY1TFS7My.jpg)
+![](https://i.ormos.uk/28/0f/280f80ef0d747dbed93d1e03a25f6e99ed978570ba247790fb2e2b815d20e309.jpg)
 
 [Ob Nixilis, Reignited](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+Reignited) | Art by [Chris Rahn](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rahn%22%5D)
 

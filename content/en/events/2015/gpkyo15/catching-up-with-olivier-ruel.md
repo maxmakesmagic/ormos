@@ -56,14 +56,14 @@ render_recovery: []
 
 That was the question on everyone's minds. Considering there was a Grand Prix in Krakow this very same weekend, many were bamboozled by the sight of Olivier Ruel roaming the tournament floor in Kyōto. Was Ruel a closet Legacy enthusiast?
 
-![](http://media.wizards.com/2015/events/gpkyo15/OlivierRuel.jpg)  
+![](https://i.ormos.uk/ad/9b/ad9b67037e684b04b49b48b7fdf0cd92393b646b37c5583f31960a384965a709.jpg)\
 *Hall of Famer, Olivier Ruel.* 
 
 Back in the olden days, there was a prestigious tournament similar to the World Championships as we have today. It was the Invitational and the winner received the ultimate prize of being immortalized on their very own *Magic* card. Olivier Ruel's brother, Antoine Ruel, won the Invitationals in 2006 and created Ranger of Eos.
 
 To be invited to the Invitational, you'd need to have won the previous Invitationals (Terry Soh won in 2005, creating [Rakdos Augermage](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Augermage)), become the Player of the Year (Kenji Tsumura) or win the ballot in several categories to clinch an invite.
 
-![](http://media.wizards.com/2015/events/gpkyo15/2006Invitations.png)  
+![](https://i.ormos.uk/91/2d/912d14e67eaf8b9e41b162b905bebfb6bc42e73e377fdec0bc928e179c6fbc84.png)\
  A lesser known piece of trivia was that Ruel once won the ballot as the "Road Warrior" to participate in Invitationals 2006. 
 
 What I'm trying to say is that, Olivier Ruel was the embodiment of globetrotting and it shouldn't surprise anyone that Ruel was here this weekend as a tourist. But like any other *Magic* player, whenever you plan a vacation, you always check the Events Schedule to see if you could somehow coincide your vacation with a Grand Prix.

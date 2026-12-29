@@ -66,7 +66,7 @@ It was the recognition that surprised Miguel Angel Gamez Martinez the most.
 
 That's just what happens when you make it to the [World *Magic* Cup](/en/articles/event-coverage/undated/2015-world-magic-cup).
 
-![Team Mexico](http://media.wizards.com/2016/images/daily/ML20160208_Mexico.jpg)
+![Team Mexico](https://i.ormos.uk/88/ea/88ea0afa07774de524699e947cdfb2a582e15c4da73c81d081419cf286826248.jpg)
 
 *From left: Jose Menchaca. Miguel Angel Gamez Martinez, Ramon Vasquez, and Marcelino Freeman*
 
@@ -80,7 +80,7 @@ But that didn't stop them from surprising the world, starting with their neighbo
 
 The United States, on the shortlist of favorites to win the tournament, squared off against Mexico in the sixth round, with both teams sitting at 3-2 and in need of a victory to advance to Day Two. The US team—captained by reigning Player of the Year Mike Sigrist, who was joined by Neal Oliver, Tom Martell, and Joel Sadowsky—was unexpectedly struggling but still boasted four Pro Tour and fourteen Grand Prix Top 8 appearances between them.
 
-![Team Mexico](http://media.wizards.com/2015/events/2015wmc/r6_mexico.jpg)
+![Team Mexico](https://i.ormos.uk/b6/4b/b64b2bbf4d1f961bb37178870fe089d73df9e22ce33da7e6d46b16ead16cbb36.jpg)
 
 *Team Mexico was one of the most exciting underdog stories of the 2015 World* Magic *Cup.*
 

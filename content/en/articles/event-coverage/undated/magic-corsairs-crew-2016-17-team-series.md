@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/magic_corsairs_Crew.jpg)
+![](https://i.ormos.uk/c7/bb/c7bb91e6109a448841979292ed76db73d4793336cad45903717e71fc46a1560c.jpg)
 
 While the France-based Magic Corsairs Crew does not have the most Pro Tour experience compared to other teams, they have plenty of games of *Magic* under their belts with two Grand Prix champions.
 

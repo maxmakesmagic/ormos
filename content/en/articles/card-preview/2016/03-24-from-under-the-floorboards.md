@@ -78,7 +78,7 @@ That sound. That isn't normal. It sounds like it's coming...
 
 Let's start with that name. Oh, the name. *Shadows* has some of the best card names we've seen. They're descriptive, they're spooky, and they pull you into the world where things go bump in the night. Just the Wind, Descend upon the Sinful, Startled Awake and Persistent Nightmare, To the Slaughter, and Anguished Unmaking are among my favorites.
 
-![](http://media.wizards.com/2016/images/daily/oK85YRh0qM.png)
+![](https://i.ormos.uk/ab/03/ab037c673c729bfc1e93ee20ea25be66e01e16d081938d80c74fe9fae21f5946.png)
 
 *Unfortunately not picked for this set:* [*Hungry like the Werewolf*](https://www.youtube.com/watch?v=oOg5VxrRTi0)*.* 
 

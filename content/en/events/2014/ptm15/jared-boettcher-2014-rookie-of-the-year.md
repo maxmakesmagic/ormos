@@ -62,7 +62,7 @@ It's been a long season for Boettcher. He started out aggressively traveling to 
 
 "You know, at D.C. ... I'd been chasing for so long, and then Round 4 after my byes I played Craig Wescoe and he beat me, and I started thinking here we go again, another 0-3 tournament. Then at the end of Day 1 I looked up and I was 8-1 and it just dawned on me that I was really doing it, but I didn't get pumped up or excited I just played it one match at a time."
 
-![](http://media.wizards.com/2014/events/ptm15/boettcherroty.jpg)
+![](https://i.ormos.uk/77/3a/773a0603601414de8cbb764fbd75d2290c8d0f3ef7a0a5f9a0520b1f8a2655ab.jpg)
 
 *Jared Boettcher is presented his Rookie of the Year award at the award ceremony, cementing his good season as well as his seat at the 2014 World Championship.*
 

@@ -58,7 +58,7 @@ On one side of the match, the underdog. Prior to this weekend, Omar Belden's big
 
 That would be Ottawa's Dan Lanthier, here playing the role of the grizzled veteran. A regular of the Grand Prix circuit, 2015 has been his breakout year, having already hoisted the trophy at Grand Prix Vancouver. As a member of Team Face-to-Face Games he enjoyed a larger cheering section on the rail, but Beldon's teammates were doing their best to keep up.
 
-![](http://media.wizards.com/2015/events/gpqc15/gpqc15_FinalsLanthier.jpg)  
+![](https://i.ormos.uk/6e/16/6e1642ebc81c60ebe301137170ec8f39a5a0c8fe9eada73061d524e02639a351.jpg)\
 *Dan Lanthier*
 
  
@@ -81,7 +81,7 @@ That was the beginning of the end for Beldon. Lanthier was free to loot and tran
 
 Lanthier 1 – Beldon 0
 
-![](http://media.wizards.com/2015/events/gpqc15/gpqc15_FinalsBeldon.jpg)  
+![](https://i.ormos.uk/6b/db/6bdb97e753b2f02ee8ebbdc37d9c98907b4a055cd7e7860172f33bc3618c7e32.jpg)\
 *Omar Beldon*
 
 Beldon had to send back his opening seven, but found the next six to his liking. They were off!

@@ -138,7 +138,7 @@ But I'm not going to focus too much on the specific contents of the deck, especi
 
 To understand how to deal with hands containing too many or too few colors, I walked around the room to seek out the opinion of several pros in attendance today. As fate would have it, I found Martin Jůza, Ivan Floch, and Christian Calcano sitting together while discussing one of Martin’s recent opening hands. (That hand, for the record, was [Sorin, Solemn Visitor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor), [Hordeling Outburst](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst), [Bloodfire Mentor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Mentor), 3 Plains, and 1 Swamp, and the trio of globetrotters couldn’t reach a consensus on whether or not the strength of Sorin alone would be sufficient to keep a hand that lacked a source for Martin’s main color.)
 
-![](http://media.wizards.com/2015/events/gpshi15/mulligan.jpg)  
+![](https://i.ormos.uk/b5/7a/b57a0034c290c81c8b24b851708ad9a4b863ce8c3005297427befd067e6e6587.jpg)\
 *From left to right - Ivan Floch, Martin Jůza, and Christian Calcano* 
 
 I presented them with three opening hands taken from the decklist shown above.

@@ -60,7 +60,7 @@ For fourth-ranked Seth Manfield, his pursuit of a World Championship win was int
 
 The status and prestige would continue to help him balance the *Magic* and family lives he was now living.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_sf_black_manfield.jpg)  
+![](https://i.ormos.uk/d4/e6/d4e64c412dd661f08e261024716d934d266e7dd7ee768769baef8084b512ee8a.jpg)\
 *Seth Manfield is seeking a win to kickstart his family life, while Samuel Black was just happy to break through with some shaky tiebreakers. Now the two face off in the first semifinal match of the day.*
 
 **The Decks**
@@ -81,7 +81,7 @@ But making it through an Abzan-filled Top 4 would be a challenge when the best p
 
 Manfield cracked an unexpected smile. Going nearly undefeated had its perks after all.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_sf_manfield2.jpg)  
+![](https://i.ormos.uk/0e/06/0e065b9cf6cbecda1860a5221927bf0f458c05f9d7ec349d25415ee69300a64d.jpg)\
 *Manfield's Sunday jitters were clear, even if he remained focused on the match.*
 
 [Soldier of the Pantheon](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) led off for Black as his devotion deck looked to overrun Manfield before the shields could be put into place. [Thoughtseize](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) revealed options like [Archangel of Tithes](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Tithes), [Wingmate Roc](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), another Solider, and [Valorous Stance](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance)—the Angel went away in the end before Black could get his chance to attack.
@@ -100,7 +100,7 @@ Attacking Nissa with his manifest, Black forced Manfield to trade away two Soldi
 
 A second [Thoughtseize](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) took a second [Mastery of the Unseen](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) from Black's hand before Manfield's attack. Black chump blocked with a manfiest for a turn, hanging on at 3 life. While Manfield spent up his Nissa making another Elemental token—a mistake he missed until it was too late to back up—it didn't matter.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_sf_manfield.jpg)  
+![](https://i.ormos.uk/b4/9d/b49db8f03432c3c45e4433595031d322e4db69a9b19f783c40c033560ab6a1e7.jpg)\
 *Manfield may have made a mistake, but he regained composure and refocused.*
 
 "You got this," Black said on his next turn, picking up his cards. They each began to shuffle through their sideboards.
@@ -121,7 +121,7 @@ When asked how that was working out for him Black had a simple reply: "Well, I'm
 
 In the second game Black had a second turn [Mastery of the Unseen](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen), the best card he could offer against Manfield's deck. Manfield led off with [Nissa, Vastwood Seer](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer). [Knight of the White Orchid](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid) into [Hangarback Walker](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) with one +1/+1 counter meant Black now had two angles to consider threatening Manfield with: the Mastery, or an ever-growing Walker.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_sf_black2.jpg)  
+![](https://i.ormos.uk/ac/40/ac40112dfb01d73e71c2e1f0105d4025f91471e8466f5e25114ca6de31958cff.jpg)\
 *Black was unwilling to give up despite being an underdog in the match.*
 
 Black sent his Walker in to attack, and Manfield double-blocked to create Black's Thopter token before [Wingmate Roc](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) appeared. [Tragic Arrogance](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance) undid much of Black's work as Manfield kept both his creatures thanks to [Courser of Kruphix](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix)'s enchantment type.
@@ -136,7 +136,7 @@ Black sent his Walker in to attack, and Manfield double-blocked to create Black'
 
 That put Black down to 3 life, and without his critical enchantment to gain life. On his next turn, Black revealed the sea of Plains that [Mastery of the Unseen](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) had manifested throughout the final turns.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_sf_black.jpg)  
+![](https://i.ormos.uk/8a/45/8a45bbd3e61665811a2746959b13b481d21f4afe08daf10893fa6db4f66fe233.jpg)\
 *Black presses on even when the odds of turning the game around look grim.*
 
 There was no talk over the table this time as both players were focused solely on the critical third game. [Soldier of the Pantheon](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) led the way for Black, followed by [Mastery of the Unseen](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) on his second turn. If the enchantment could stick around long enough for Black to amass enough lands he'd have a chance to try and overrun Manfield.
@@ -165,5 +165,5 @@ Black chuckled looking at the impressive sweepers that filled Manfield's hand. W
 
 "Good luck in the finals," he said, extending his hand to Manfield. While Black's quest came to a close for this year, the new father was now one match from becoming a new World Champion too.
 
-**![](http://media.wizards.com/2015/events/2015wc/2015wc_sf1_handshake.jpg)  
+**![](https://i.ormos.uk/cc/39/cc395b535c29396cd2bc844ef28d660e9d1150f1b9374472182eaea7d3a08213.jpg)\
  Seth Manfield defeats Samuel Black, 3-1, and advances to the finals of the 2015 World Championship!**

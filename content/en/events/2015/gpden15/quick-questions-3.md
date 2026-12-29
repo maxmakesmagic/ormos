@@ -56,11 +56,11 @@ Fate Reforged preview season is in full swing. We've already had a week's worth 
 
 "Which of the Fate Reforged previews are you most excited about for Standard?"
 
-![](http://media.wizards.com/2014/events/gpden15/mcClain.JPG)
+![](https://i.ormos.uk/6f/ee/6feea4ea5c680664f54f9c32a70989cd4976b890ddbfe3483039a3ba87e56e4f.jpg)
 
  ***Josh McClain:** "Brutal Warchief seems like a very powerful card in a vacuum that also combines well with a lot of powerful cards we already have in Standard. For example, [Hordeling Outburst](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) curves into it perfectly. It's the type of card that wins the game on its own if it goes unanswered."* 
 
-![](http://media.wizards.com/2014/events/gpden15/pardee.JPG)
+![](https://i.ormos.uk/7f/38/7f38863b7892e10941b409a17b42d9549500047651f93905c4f820bc55b35f46.jpg)
 
  ***Sam Pardee:** "Flamewake Phoenix is really exciting. The card combos very nicely with [Butcher of the Horde](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde), we'll always have at least one of the abilities for butcher and we won't lose any damage. With Flamewake Phoenix and [Bloodsoaked Champion](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion) in the format it seems like [Butcher of the Horde](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) will be better than ever."* 
 
@@ -71,7 +71,7 @@ Fate Reforged preview season is in full swing. We've already had a week's worth 
 
  ***Seth Manfield:** "Soulfire Grand Master is great because there aren't a lot of good two drops in Standard for that type of deck, except for [Seeker of the Way](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way). Soulfire Grand Master is good in any deck that's trying to race the opponent; I wouldn't be surprised if it helped Jeskai Tempo become a major player in the format again. It's great with burn spells, especially [Stoke the Flames](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames), which it can easily return back to our hand thanks the Convoke."* 
 
-![](http://media.wizards.com/2014/events/gpden15/Fennell.jpg)
+![](https://i.ormos.uk/19/60/1960891512bba6e48edf8263825208f1be22a06e746e5ceb1b669061569165e0.jpg)
 
  ***Chris Fennell:** "Ugin, The Spirit Dragon is amazing. In Modern, it helps Tron decks a lot, doing things that even [Karn Liberated](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) couldn't get away with. The fact that it clears the board and then starts ticking up while throwing [Ghostfire](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire)s means the opponent is going to need very specific cards to get out from under it."* 
 

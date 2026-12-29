@@ -187,10 +187,10 @@ You'd be surprised how often this deck just offs someone on the second or third 
 
 I played a few matches with the above deck list. Here's an example:
 
-![](http://media.wizards.com/images/magic/daily/boab/boab142_header1.jpg) 
+![](https://i.ormos.uk/13/62/13621e14da6a032510a571feafd81565ce7ab52b13d0c719530bd3234664a764.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab142_bolt.jpg)
+ ![](https://i.ormos.uk/68/3f/683f8ae05e16aa35494a23fd452e8ea298d3a085123ffd7fc69df8ea46bd4e85.jpg)
 
 (Pyro-Twin features the Deceiver Exarch / Splinter Twin combo in a Pyromancer Ascension shell.)
 
@@ -202,7 +202,7 @@ I lost the roll and kept Copperline Gorge, Forest, Glistener Elf, Blight Mamba, 
 
 While I was impressed with its ability to close games, like the above, on very early turns, I was often frustrated by the fashion in which it sputtered out when I didn't kill my opponent immediately. This was one of the first games I played against Pyro-Twin, and my opponent didn't quite understand what my deck was designed to do. If my opponent had used an Into the Roil or had a Spell Pierce, then that game would have ended very differently.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab142_glistener.jpg) 
+![](https://i.ormos.uk/e9/cb/e9cbf88f11dd395f1efe17c7d8589e4acb5da50efab31a50494b59f14f01c1ed.jpg)
 
   
 
@@ -214,7 +214,7 @@ Initially, I began building the mono-green deck in a similar fashion to the red-
 
 The deck I had seen was from pre-*New Phyrexia* Standard; the deckbuilder didn't have access to cards like Mutagenic Growth or Glistener Elf. I still wanted to include Glistener Elf, though, as having this card on the play can make for some very scary situations on your opponent's end. In fact, a lot of decks just fold to a Glistener Elf on the play. I've never been hugely impressed with the two-drops, and I wouldn't be upset if I had to leave all of them on the bench.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab142_thecards1.jpg) 
+![](https://i.ormos.uk/ed/8c/ed8c332877b086f525a0d57f127aef4704dd87ec0be10d42ee8c1335dd7b3969.jpg)
 
   
 
@@ -315,10 +315,10 @@ Here's the final list once I worked out all the kinks.
 
 I was able to acquire all the cards from *New Phyrexia* by borrowing them from friends. My good friend Chris Lachmann was kind enough to play a match against me with an updated Caw-Blade deck.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab142_header2.jpg) 
+![](https://i.ormos.uk/43/15/4315a02f7eb6b5bdfaf950ee88f5190264401e29aa96a5666b8610f0a0d8de06.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab142_condemn.jpg)
+ ![](https://i.ormos.uk/01/40/014004dd30904adb4ec2e756232b852048a5d22d970c99ca11c59cf6ae4f540a.jpg)
 
 I won the roll and kept Inkmoth Nexus, Forest, Tectonic Edge, Expedition Map, Groundswell, Mutagenic Growth, and Tezzeret's Gambit. I played my Inkmoth Nexus, cast Expedition Map, and passed the turn. Chris played a Seachrome Coast, cast Preordain, and passed the turn. I drew a Forest, played it, activated the Inkmoth Nexus, and attacked. I decided to use my Mutagenic Growth immediately and put Chris up to three poison counters. Chris cast a Squadron Hawk, searched up some Hawkage, and passed the turn. I drew a Tumble Magnet, cast it, and passed the turn. Chris played a Celestial Colonnade, thought for a moment, and passed the turn. I drew a Glistener Elf, cast it, and attempted to cast a Tezzeret's Gambit, which also resolved. Chris went to four poison and I drew a Groundswell and Forest.
 
@@ -331,7 +331,7 @@ Now I knew what Chris had in hand. He chose not to cast another Squadron Hawk, s
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab142_hawk.jpg)
+ ![](https://i.ormos.uk/04/b9/04b9cc8fafdfdc8826022b808fa3bf105613e22c631cb4deec66e48143508d88.jpg)
 
 I mulliganed and kept 2 Forest, Tectonic Edge, Tezzeret's Gambit, Tumble Magnet, and Contagion Clasp. Chris led things off with a Celestial Colonnade. I drew an Expedition Map, cast it, and passed the turn. Chris played a Seachrome Coast, cast Stoneforge Mystic, grabbed a Sword of Feast and Famine, and passed the turn. I drew a Mutagenic Growth, played my Forest, and passed the turn. Chris played a land and passed the turn with three mana open. I cracked my Expedition Map and found an Inkmoth Nexus. I drew Beast Within, played my Inkmoth Nexus, and attempted to cast a Tumble Magnet, Chris had the Spell Pierce. He dropped the Sword of Feast and Famine with Stoneforge Mystic's ability on my end step.
 
@@ -344,7 +344,7 @@ Changes from original list: -1 Contagion Engine, +1 Dismember
 ![](https://i.ormos.uk/20/da/20da81bdbb56c4d4a8c87c5625ebf20d1ccb6e93edef5bb54849607b6178d3fc.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab142_mortor.jpg)
+ ![](https://i.ormos.uk/79/ac/79ace9b69e0af2b306fe6ff7c98ea6c08c2d7206ac053c36dff51b8df3ff0d26.jpg)
 
 I kept Forest, Inkmoth Nexus, Glistener Elf, Groundswell, Giant Growth, Contagion Clasp, and Nature's Claim. I played my Forest and cast Glistener Elf. Chris cast a Preordain off a Seachrome Coast and passed the turn back. I drew a Tectonic Edge, played Inkmoth Nexus, attacked with Glistener Elf, cast Groundswell, and passed the turn. Chris cast a Stoneforge Mystic, found his Mortarpod, and passed the turn back. I drew a Tezzeret's Gambit, played my Tectonic Edge, activated my Inkmoth Nexus, attacked, cast Giant Growth, putting Chris at nine poison, and passed the turn to Chris. Chris cast the Mortarpod, and passed the turn with Condemn and Spell Pierce mana open.
 

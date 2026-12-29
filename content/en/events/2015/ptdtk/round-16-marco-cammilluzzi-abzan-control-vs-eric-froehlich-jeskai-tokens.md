@@ -65,7 +65,7 @@ Eric Froehlich needs less of an introduction. He made the quarterfinals of the l
 
 So what we have here is your classic win and in (tiebreakers permitting), featuring Froehlich's Jeskai Tokens versus Cammilluzzi's Abzan Control.
 
-![](http://media.wizards.com/2015/events/ptdtk/r16_cammilluzzi_froehlich.jpg)  
+![](https://i.ormos.uk/87/8c/878c4b7acf24d4f8b9ce8a8f5961827ba46b0f6497723a7ad4a4fe105127c4c3.jpg)\
 *Two players, one match, and only one player will be advancing to the Top 8.*
 
 # The Games
@@ -78,7 +78,7 @@ Froehlich did find the deck's signature enchantment, [Jeskai Ascendancy](https:/
 
 Game 2 was equally anti-climactic as [Thoughtseize](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) plucked [Jeskai Ascendancy](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) out of Froehlich's hand before he could cast it. His deck then offered a whole lot of nothing as Cammilluzzi stomped on his face with a [Courser of Kruphix](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), a second Courser, and then [Fleecemane Lion](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion).
 
-![](http://media.wizards.com/2015/events/ptdtk/r16_cammilluzzi.jpg)  
+![](https://i.ormos.uk/48/05/48051a540958d90ec2b14a092f815d5559bcdd92c4c0c4af8b140e7f96169f2b.jpg)\
 *It may not be a pretty match, but Cammilluzzi's games positioned him to be well on his way to the Top 8.*
 
 [Duress](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) revealed another Ascendency in Froehlich's hand, but not a lot else. At this point Cammilluzzi didn't even need to take it. Instead he took [Disdainful Stroke](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) to clear the path for a [Siege Rhino](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).

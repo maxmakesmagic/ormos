@@ -61,7 +61,7 @@ render_recovery:
 ---
 At Pro Tour *Eldritch Moon* in Sydney, Esper decks saw nearly [no play](/en/events/2016/ptemn/day-two-standard-metagame-breakdown). Even Esper aficionado Shaheen Soorani played [B/G Delirium](https://www.youtube.com/watch?v=HNUn_fDjdO8)! So is the black-white-blue color combination still viable in the current Standard?
 
-![](http://media.wizards.com/2016/events/gprim16/Eliott-Boussaud.jpg)  
+![](https://i.ormos.uk/38/08/3808483a9b89b23d9d5cc2606962562fba87f1ea49d8b41cc78a7c818d1d77f1.jpg)\
 *Few people are happier playing Esper Planeswalkers than Eliott Boussaud.*
 
 According to Silver level pro Eliott Boussaud, it most definitely is. Yesterday, he posted an impressive 8-1 record, and although he has yet to win a match on Sunday at the time of writing, he is pleased with his deck choice.

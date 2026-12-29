@@ -64,7 +64,7 @@ The Mono-Black vs Mono-Blue matchup is one that is being hashed out at a thousan
 
 Mono-Black has some flexibility in its game plan, but generally aims to keep the Blue deck's devotion count to a reasonable level before going 'over the top' with its hugely powerful creatures. An active discard and disruption suite for Black keeps things interesting, but if that fails to materialise, as happened in this match, Mono-Blue can threaten to outpace the Black deck's slower pace.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r12_jin.jpg)
+![](https://i.ormos.uk/74/a7/74a78d55c01bc39b90c657ecd052ae44899ac8defd173da29a0bd395e252247c.jpg)
 
 *Jin tries to puzzle his way through an early Thassa.* 
 
@@ -82,7 +82,7 @@ Jin tried a [Desecration Demon](https://web.archive.org/web/20140821000000/http:
 
 The second game started off in a slightly slower fashion. Shimizu had the first play with a lonesome Thassa, Jin upping the ante with a [Desecration Demon](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon). Shimizu had a [Detention Sphere](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) for it, upping his devotion and taking the Demon out of contention. Shimizu followed up with a Bident and a [Frostburn Weird](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird), the latter being promptly [Doom Blade](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)d. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r12_shimizu.jpg)
+![](https://i.ormos.uk/b5/96/b596f967f8d587cb7e7fe98d6b0b758358a733975427af6b9c441af4c4821440.jpg)
 
 *Shimizu keeps the pressure on.* 
 

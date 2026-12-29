@@ -93,7 +93,7 @@ In the style of *Jumpstart*, get ready for *Innistrad: Midnight Hunt* *Jump In!*
 
 If you're a new player who has completed the Color Challenge, then *Jump In!* is a fun next step as you build your play experience, card knowledge, and your collection of cards. See how the newest cards work and interact in a match while adding Standard-legal cards to your collection.
 
-![](https://media.wizards.com/2021/images/daily/qwZv6RmmJ8Qa.jpg)
+![](https://i.ormos.uk/12/c9/12c9a5203698f17a9217bd2970ec80d47bd0aae15fecca42f2ea5d43a3fe67b3.jpg)
 
 ## *Innistrad: Midnight Hunt Jump In!* Event Details
 
@@ -111,7 +111,7 @@ Arena Open returns this month with competition in Standard format!
 
 **Day 1** begins on Saturday, October 16, at 6 a.m. PT with Standard Best-of-One and Best-of-Three events. Play to earn a qualification token for entry to the Day 2 event. Plus, score the Ominous Roost card sleeve just for participating:
 
-![](https://media.wizards.com/2021/images/daily/ZSvDEeSLR7691.png)
+![](https://i.ormos.uk/43/e1/43e13f09290cb640a98c6474efc2ecdc6fee60d667c19e9f8ee87ec05030f226.png)
 
 **Day 2** is Sunday, October 17, with competition for top prizes in a Traditional Standard (Best-of-Three) event. If you earned a Day 2 qualification token during Day 1, sign up during entry window between 6–8 a.m. PT—don't be late for signup!
 

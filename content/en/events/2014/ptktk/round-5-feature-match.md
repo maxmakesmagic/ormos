@@ -79,7 +79,7 @@ A [Thoughtseize](https://web.archive.org/web/20141010000000/http://gatherer.wiza
 
 "[Magma Jet](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) you." 
 
-![](http://media.wizards.com/2014/events/ptktk/r5_nelson.jpg)
+![](https://i.ormos.uk/26/fe/26fef7a104ad0f843f310eb093686bb508a0798e542f500c9d716f2a076c1c79.jpg)
 
 *Nelson's red spells go to work, all with the same general goal in mind.* 
 
@@ -97,7 +97,7 @@ A turn later it was the Caryatid's turn to again show off, accelerating an [Elsp
 
 Nelson had other plans. A pair of burn spells worked to take down the Elspeth, and he followed up with a surprising Elspeth of his own to even things out. An army of tokens landed in front of the [Siege Rhino](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) the next turn to remove the threat, and suddenly Nelson had regained control of a board that a turn earlier looked hopeless. 
 
-![](http://media.wizards.com/2014/events/ptktk/r5_manfield.jpg)
+![](https://i.ormos.uk/74/b9/74b9c8a0c9474b3f064643859ae0b0c8d66e05e4b6c8d7a91b5abf3af25e5770.jpg)
 
 *Manfield's Abzan spells are brutally efficient.* 
 

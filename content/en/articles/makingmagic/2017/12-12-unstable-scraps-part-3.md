@@ -200,7 +200,7 @@ This card started with just a name. We'd been talking about making a joke about 
 
 The original version was similar (the structure is based off the original cycle), but we had a few differences. First, the card rolled three six-sided dice (it's an iconic part of D&D character building and it allowed us to use six-sided dice, which were a theme of the set) and made a Beholder token. For those unfamiliar with *Dungeons & Dragons*, the Beholder is a many-eyed flying monster that's unique to D&D.
 
-![Art by Raymond Swanland](https://media.wizards.com/2017/images/daily/1WlGN8xk2Q.jpg)
+![Art by Raymond Swanland](https://i.ormos.uk/9d/54/9d54ac30cf93c734bbf4cdd5d4d9d182e13c5a8d4959bd780a53ca01a60e2d49.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20171212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raymond+Swanland%22%5d)
 

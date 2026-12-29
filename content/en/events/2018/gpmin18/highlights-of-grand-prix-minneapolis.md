@@ -93,13 +93,13 @@ Because of his high finishes in previous Grand Prix this season, Sigrist would n
 
 But one player did take a huge leap – Ken Yukuhiro was the final undefeated player in the tournament and converted that into a Top 8 berth. Though he lost in the quarterfinals, he was still able to bring his effective Pro Point total up from 53 to 56, vaulting him from 11th to 6th in the race for the 11 at-large spots – but perhaps more importantly solidifying his lead on the auto-qualifying spot if he can finish as the top point-getter from the Asia-Pacific region. The Top 8 finish was a huge boon to him in that race, and he'll enter the Pro Tour in a much-improved position to make it to Worlds.
 
-![](http://media.wizards.com/2018/events/gpmin18/GP_Minn18_Ken.JPG)
+![](https://i.ormos.uk/08/1c/081cfa652940100760101e91c8ac0e6d9ef567f10ffbb8e4888dbd302f344463.jpg)
 
 # Sights of the Grand Prix
 
 It's said often, but Grand Prix are something unique to everyone who attends – and for many it's about more than just the main event. And there was little this weekend to top this.
 
-![](http://media.wizards.com/2018/events/gpmin18/GP_Minn18_Cosplay1.JPG)
+![](https://i.ormos.uk/e7/40/e74047327fbe93691250aa2106e84f307955da5d83009171a085c6c74f2d3826.jpg)
 
 The incredible [Shalai, Voice of Plenty](https://web.archive.org/web/20180730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shalai%2C+Voice+of+Plenty) cosplay by [@Nissacosplay](https://twitter.com/nissacosplay?lang=en) lit up the room, with fully extendable and retractable winds controlled by her blade. And Shalai was far the only character to show up in Minneapolis.
 
@@ -140,4 +140,4 @@ Once the match began, there was a never a doubt – Lantto's nearly mono-white d
 
 Welcome back.
 
-![](http://media.wizards.com/2018/events/gpmin18/gpmin18_trophy.jpg)
+![](https://i.ormos.uk/64/d6/64d6b0a196cfcd3375e740b93ff6f078b7ea54d0c5c57c56df38a6753a812df5.jpg)

@@ -52,4 +52,4 @@ archive_source:
   sha256: f1286ff46e3c956a3c0cf1fec81a291a4eabe4d0e3ca42788bd2fc860f35ca7a
 render_recovery: []
 ---
-![Have 5 minutes to spare? Update yourself with the highlights of Grand Prix São Paulo 2016 in a breeze, and relive the most exciting moments of the team Limited weekend!](http://media.wizards.com/2016/events/gpsao16/SaoPaulo2016Timeline_2.png)
+![Have 5 minutes to spare? Update yourself with the highlights of Grand Prix São Paulo 2016 in a breeze, and relive the most exciting moments of the team Limited weekend!](https://i.ormos.uk/b5/4e/b54ef5da090d25dde2e7f8e0aca2a523a1ce53734b84301113ebd74e1f3ee549.png)

@@ -70,51 +70,51 @@ First up is a relative newcomer to **Magic**'s artist lineup, Adam Paquette.
 
 The Basic Lands
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_plains.jpg)
+![](https://i.ormos.uk/c1/ff/c1ff4ad2280650b4511cc2ff6e785e2b478fc7094ded863231ba156f03c601f6.jpg)
 
 [Plains](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373700) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_island.jpg)
+![](https://i.ormos.uk/3e/b3/3eb3ece719cd003f856d2abdc73b50c0a616b701ad10d93ef9a8c7744d0eec9c.jpg)
 
 [Island](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373723) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_swamp.jpg)
+![](https://i.ormos.uk/1c/14/1c149b73e58f4b2aa85c0e999fdf0179e0673f392f7e925a9b2985481eecf7d3.jpg)
 
 [Swamp](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373706) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_mountain.jpg)
+![](https://i.ormos.uk/d4/fd/d4fd6f04c8d53300f0b13232bd2b615b1e1e6b49b964f98f8c237e79f6ada0db.jpg)
 
 [Mountain](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373683) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_forest.jpg)
+![](https://i.ormos.uk/57/05/57059e116fff1adf0e5cdbfd35cf06fb48c8bc6bea754db0a6b5b156bae44840.jpg)
 
 [Forest](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373615) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
 The Spells
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_griptide.jpg)
+![](https://i.ormos.uk/a9/54/a95443e21c160ee82d9eed343486354eba216d8864231beae8e66491998344f9.jpg)
 
 [Griptide](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_sealock.jpg)
+![](https://i.ormos.uk/d0/a8/d0a876566866649d0fe844e7c894810d0c46a76ae0a70bf69a266020705723d5.jpg)
 
 [Sealock Monster](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealock+Monster) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_strike.jpg)
+![](https://i.ormos.uk/5a/dd/5add34224178b0375b9c394cae4ad860cc044a2f5a8ee5d5ccc5813bcd79a169.jpg)
 
 [Lightning Strike](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_peakeruption.jpg)
+![](https://i.ormos.uk/fd/1e/fd1e4d87f15709cdb0e917b37c10feac0df417c5236ab447108da042f503630c.jpg)
 
 [Peak Eruption](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peak+Eruption) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1376_goliath.jpg)
+![](https://i.ormos.uk/ee/30/ee30d390241def0c5ff571715f68d6dfaf651b122478e059c4d9bee8e420c94b.jpg)
 
 [Vulpine Goliath](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulpine+Goliath) | Art by [Adam Paquette](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Paquette%22%5D)
 
   
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Trick Jarrett](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_trickjarrett.jpg)**Trick Jarrett**  
 [@TrickMTG](https://twitter.com/TrickMTG)  

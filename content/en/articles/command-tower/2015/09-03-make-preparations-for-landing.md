@@ -78,7 +78,7 @@ The first set I had any advance knowledge of was *Zendikar*. The only thing I kn
 
 Then a set full of awesome lands, and effects that got better with more of them, was revealed.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Kabira-Crossroads.jpg)
+![](https://i.ormos.uk/04/a8/04a8625ca7d74b5ff2da9550d3a345f467e177dfec4b5ee5982eb66aa5daf7d1.jpg)
 
 [Kabira Crossroads](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Crossroads) | Art by [James Paick](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Paick%22%5D)
 

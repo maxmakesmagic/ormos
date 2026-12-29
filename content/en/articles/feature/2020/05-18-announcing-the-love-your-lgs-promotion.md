@@ -67,9 +67,9 @@ Before we get to the promotion, we want to stress that stores should only open w
 
 Any stores that are able to sell product (including pick-up services) on or after the weekend of June 5—and we're not setting an end date right now, as different regions will have different opening requirements—will receive promos and art prints for their players to go along with [the previously announced *Mystery Booster*s](https://web.archive.org/web/20200518000000/https://wpn.wizards.com/en/article/lets-double-everyones-mystery-booster-allocation?utm_source=ICO+Partners+Media+Contacts&utm_campaign=8b9d349e85-EMAIL_CAMPAIGN_2020_04_07_01_30&utm_medium=email&utm_term=0_3cc7159252-8b9d349e85-412601835&mc_cid=8b9d349e85&mc_eid=7c7eb7e4b7), all free of charge to the store. Participating stores will be able to hand out some pretty cool items, like:
 
-![](https://media.wizards.com/2020/images/daily/nhwvXudCAp.png)
+![](https://i.ormos.uk/27/41/2741e1e4be89bc6110ee17b73390ad7c4c3924dfbb9b0ee5aee038570582b166.png)
 
-![](https://media.wizards.com/2020/images/daily/kolOnMz7rA.png)
+![](https://i.ormos.uk/e4/a0/e4a058450571293ffc9874bba4fb92c530c7770f886c1fcb22ca325c235bff81.png)
 
 How can you get each of these? Great and relevant question—thanks for asking.
 
@@ -83,4 +83,4 @@ While we're all eager to get back to something resembling normal, we do want to 
 
 But when it is safe, let's show our love for our local game stores in any way we can—and get a little bonus for doing so.
 
-![](https://media.wizards.com/2020/images/daily/Love-LGS_update.jpg)
+![](https://i.ormos.uk/a7/3b/a73bd34bbde967f2175c4e70013a99c74c66fa8e3bbff0b847dd45cb22c52c9d.jpg)

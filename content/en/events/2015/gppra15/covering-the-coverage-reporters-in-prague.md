@@ -56,14 +56,14 @@ You see them every other weekend in the booth, doing commentary at tournaments a
 
 Both Hall of Famers Frank Karsten and Raphaël Lévy were in attendance. Along with Pro Tour winner Simon Görtzen, and perhaps the funniest guy in the booth – Marijn Lybaert of Belgium. The Belgian also was first to reply when asked if they preferred playing over doing coverage.
 
-![](http://media.wizards.com/2015/events/gppra15/Lybaert-2010.jpg)  
+![](https://i.ormos.uk/34/a4/34a42dcdfd93c2d3b8d9d5ba08769dbb496cdc49126a3d3ef1f4dd4a427fc43a.jpg)\
 *Marijn Lybaert*
 
 "I will almost always rather be playing, even though I really enjoy coverage as well. It's fun to get to watch *Magic*, but you aren't only watching, but thinking and going through plays and trying to predict what will happen. You also get to see some weird stuff from time to time. And people seem to like what I'm doing and come up and say that they enjoy it. So the appreciation is great," he said.
 
 Raphaël Lévy might be seen at the tables at every Grand Prix he isn't doing coverage at. But it's a rare sight to see Simon Görtzen, winner of Pro Tour San Diego 2010 (Where he beat Luis Scott-Vargas in the semifinals) at the tables. In fact he plays so rarely that he entered the competition in Prague with zero byes.
 
-![](http://media.wizards.com/2015/events/gppra15/Gortzen-2010.jpg)  
+![](https://i.ormos.uk/26/bd/26bd42ecd5e5e86ef2a0c3a345fd26267e15719f9ddb84af2480ca6fc19018c3.jpg)\
 *Simon Görtzen*
 
 "I very rarely play GPs, but I'm a big fan of the changes they've done, like the fixed number of rounds and less tie-breaker relevance. Although it's tough to play with zero byes. But I still think a Grand Prix is the best way to try to qualify for the Pro Tour," he said.
@@ -88,7 +88,7 @@ Outside of *Magic*, Lévy is also the editor and published of a French martial-a
 
 And the results on Day One for the coverage staff differed more than their shared enthusiasm for providing coverage. Simon Görtzen, without byes, gave up after a 1-3 start. But both Frank Karsten and Raphaël Lévy were off to fine starts with 4-1. They both chose quite extraordinary decks for the weekend as well. Karsten opting for Mono White Devotion and Lévy for a very Lévy-ish Green-White morph deck featuring Obscuring Aether and [Trail of Mystery](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trail+of+Mystery).
 
-![](http://media.wizards.com/2015/events/gppra15/Team-coverage.jpg)  
+![](https://i.ormos.uk/9e/56/9e568447cb445b7cccdf04f78c481aeeb383b90672f0c9b80b244aa133a86cc7.jpg)\
 *The coverage team ponders what they like most, to play or to do commentary.*
 
 So whether you are watching them on Twitch at an upcoming Grand Prix or find yourself sitting across from one of them on the table for a game. Hopefully you know a little bit more about the European coverage team. Lastly Simon Görtzen summarized his approach to *Magic* and coverage in a way that I think goes for all of us.

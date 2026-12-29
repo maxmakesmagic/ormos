@@ -250,7 +250,7 @@ But for today's theme, I wanted something *truly* enchantment-themed. Not someth
 
 I hope you have plenty of mana, because today I'm going to be talking about Sphere of Safety! Sent in by Keith Hensel, this deck takes advantage of the popular *Return to Ravnica* enchantment. Pay the mana necessary to scroll down— if you can. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc267_sphereofsafety.jpg) 
+![](https://i.ormos.uk/e1/70/e170eb4e49e42baa1865b805deed6fab24175c60ca833c67034d13f6bf87301f.jpg)
 
 Sphere of Safety | Art by [Slawomir Maniak](https://web.archive.org/web/20131001000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22slawomir%20maniak%22])
 
@@ -1151,12 +1151,12 @@ Gavin
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_Details_Static.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_BottomButton_AvailableNow_Static.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros) 
+[![](https://i.ormos.uk/82/4f/824f5312efdbb2f3045f8eb8a8a843639dbe9b74b4d1f1c2f1e06b22e47527bd.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](https://i.ormos.uk/ab/a2/aba2dbda4fd386ffee01ff5b1c40270b7f370e8656690054dcd2f9f84e70eb1b.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

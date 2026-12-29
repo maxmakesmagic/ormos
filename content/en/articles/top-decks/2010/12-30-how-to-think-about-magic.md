@@ -200,7 +200,7 @@ Strike while the iron is hot.
 
 One of the most famous stories in **Magic** is around the development of the [Memory Jar](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar) combo deck. Randy Buehler was at the time the Road Warrior of [Magic](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magic), an innovator of the "travel to Europe and make Top 8 of every Grand Prix" strategy. He and his playtest partner Erik Lauer—in the midst of a format that was dominated by a different combo deck—discovered the [Memory Jar](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar) / [Megrim](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) deck. It was so good Erik grabbed a last minute flight to a faraway GP.
 
-![](http://media.wizards.com/images/magic/daily/td/td113_memoryJar.jpg)  
+![](https://i.ormos.uk/20/2f/202ff84ae47965377925885e7ede9b8a3bf4baa794527744d7592b30233724a4.jpg)
 
 Both players made Top 8.
 
@@ -216,7 +216,7 @@ And then we start up a new format, and a new different deck rises a few weeks in
 
 Ultimately you want to either be the guy who is redefining the format with the unbeatable new deck (like Gerry Thompson did with Dark Depths / Thopter in Extended last year), or you want to figure out the deck that beats the newly defined metagame, much later in the season.
 
-![](http://media.wizards.com/images/magic/daily/td/td113_4Cards1.jpg)  
+![](https://i.ormos.uk/f8/d2/f8d2105fd0bf74cf9db57c261cf6fdbfdd6d9f7947faf5e482da31c4d2adf9e4.jpg)
 
 But as with dating, success goes hand-in-hand with timing. You want to get the timing right. You want to strike while the iron is hot.
 
@@ -281,7 +281,7 @@ About 14 years ago I became enamored with white-blue decks.
 
 I read a piece by Robert Hahn on the Weissman deck and—like so many young mages—was mesmerized by the sheer *difference* of the fortress defensive strategy. My realm of possibilities at the time went no more exotic than the hyper-redundant, [Ice Storm](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Storm)-enabled, land destruction deck.
 
-![](http://media.wizards.com/images/magic/daily/td/td113_longTerm.jpg)  
+![](https://i.ormos.uk/b4/be/b4be2aaeb40d13481df2cba3d69163353e6542ce9ffba716c73e0241f326b2d2.jpg)
 
 I think a lot of players at the time fell in love the same way. More, some of them (maybe me, too, to an extent) missed the point completely. Weissman's deck was creature-poor, not creature-*less*. Part of the genius of the original design was that it actually eventually killed with creatures, making creature elimination cards clunky but not completely useless. Thereby making strategic and sideboarding decisions complicated, frustrating, and inefficient for the opponent.
 
@@ -299,7 +299,7 @@ The night before my third ever Pro Tour Qualifier, *I just wasn't winning* with 
 
 I made the first stark, allegiance-less, decision of a long line of faithless deck desertion. I jumped into the [Necropotence](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) camp ... and 24 hours later, I had my first Blue Envelope. 
 
-![](http://media.wizards.com/images/magic/daily/td/td113_necro.jpg)  
+![](https://i.ormos.uk/57/1d/571d18506522e15d1e541731cb7cb08d5ba774c1c2e5e7adf343d61ff7bc35e2.jpg)
 
 *So that's it?*
 
@@ -319,7 +319,7 @@ We Build for ONE Tournament
 
 One of the biggest misconceptions that predominantly small minds make is to confuse the long term **Magic Online** longevity of a deck with how good the deck was for the tournament in which it was intended to be played.
 
-![](http://media.wizards.com/images/magic/daily/td/td113_single.jpg)  
+![](https://i.ormos.uk/13/65/136500ab5672112241c996821713b1c635e40986862a36bfb4692c6fe627894e.jpg)
 
 Certainly sustained success over the course of a PTQ season, or over the course of many, many **Magic Online** queues can be an indicator of a deck's strength; when I expressed my opinion that Gerry Thompson was the best deck designer in the world last year, it was largely on the continued success of the hybrid combination deck that he put on the map.
 
@@ -333,7 +333,7 @@ Look at how a deck like Naya Lightsaber puts all these things together.
 
 > **1.***Holes, not Drill*. The format at the time—which was pre-[Jace, the Mind Sculptor](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), under the long shadow of Jund—was a format largely defined by card power. Jund's overwhelming strength came largely from its relentless card quality. [Putrid Leech](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech) was so strong it almost invalidated other two-drops. [Blightning](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) and [Bloodbraid Elf](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) were simply the best cards in the format. [Bituminous Blast](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bituminous+Blast) was explosive. Many good deck designers focused on making the best Jund deck. *How can we build Jund to beat Jund*? Or they attempted decks that, percentage wise, were simply effective anti-Jund decks. Which is not to say that any of those might not have been relatively successful strategies. I mean just playing good old "Jund" might have been fine. But the route we took with Naya Lightsaber was to focus on holes. What is the goal? What do we want in life? To play the best cards, to get the most out of our cards and mana, to present the most potent threats. In fact, Naya Lightsaber did a better job of that than Jund!
 
-![](http://media.wizards.com/images/magic/daily/td/td113_3Cards1.jpg)  
+![](https://i.ormos.uk/34/41/3441025a87ede143b62c16c6c78fdddbeae40e182dc961e38faedcbd035505d9.jpg)
 
 > **2.***Strike While the Iron is Hot.* Naya Lightsaber was, in some ways, a deck of opportunity. Patrick Chapin pointed out that part of its success was that [Day of Judgment](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) decks under-performed against cards like [Sprouting Thrinax](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Thrinax). Even beyond the card power of Naya—which was, exclusive of [Blightning](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning), stronger than the card power of Jund—the value of Naya came in part from the shape of the rest of the metagame. 
 > 
@@ -359,7 +359,7 @@ If You Can't Measure It, It Doesn't Exist
 
 This last point is a practice I use in playtesting, but can also be a useful principle for everything you do.
 
-![](http://media.wizards.com/images/magic/daily/td/td113_journey.jpg)  
+![](https://i.ormos.uk/18/83/1883e479c36fed2fb779db27ad27416230cbf4d025c9142572aea9716564640d.jpg)
 
 If there is something worth your time—your most valuable and real resource—it is worth measuring how you do. How you measure is going to be closely linked with what your focus is and what it is you are working on and trying to improve. Here are two ways that I measure **Magic** results, in different contexts:
 

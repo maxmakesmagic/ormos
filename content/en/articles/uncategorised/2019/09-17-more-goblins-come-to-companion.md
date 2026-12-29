@@ -66,14 +66,14 @@ One of the challenges with building a companion style product within a gaming co
 
 We asked ourselves which characters from Magic’s background could bring some levity to Companion as well as make sense as tinkerers. The answer? Goblins!
 
-![](https://media.wizards.com/2019/images/magic/companion/dev_blog_09172019/IMG_0006.PNG)
+![](https://i.ormos.uk/3e/18/3e182cdf54d2c1a3dca0c4e586f4de4fc8d2d922466a5eecc3a127887f9f02c5.png)
 
 You may have noticed the loading screen which features a prominent display of a goblin flying through the air from a contraption of its own making. That was the look we wanted but in order to get the product into your hands we filled out some of the other needed images with art from Magic’s history. In the latest release we’ve updated those images to match the look we’ve been going for and all are the same goblin who we lovingly named Feet’chur. We’ll have more art updates in the future and more to say about Feet’chur and the artist we’ve been fortunate to work with, Sam Wu.
 
-![](https://media.wizards.com/2019/images/magic/companion/dev_blog_09172019/IMG_0005.PNG)
+![](https://i.ormos.uk/73/61/7361259e7066028c6b32e7905b4596671f2ee8b4d4e8de1075490686975ac6b3.png)
 
 If you’re wondering, “How hard is it to change some images in an app? Wasn’t there MORE you could be doing?” I have an answer for you: yes, and in fact we *are*! In addition to these cosmetic changes the dev team has spent the bulk of their effort on large feature requests behind the scenes that I’ll be talking about more in coming weeks. I’m very excited about those changes because they’re going to fundamentally change how Magic events are played. Thanks to all our Companion users who have taken the time to provide feedback.
 
-![](https://media.wizards.com/2019/images/magic/companion/dev_blog_09172019/IMG_0007.PNG)
+![](https://i.ormos.uk/aa/b2/aab231752d6b8aaa111863f4475dc596c003f52702805b0a80c710c16b407d27.png)
 
 **Bigger changes are in the works, so keep providing feedback!**

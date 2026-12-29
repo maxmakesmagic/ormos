@@ -69,7 +69,7 @@ McVety said of his joining, "Once I saw it really has a positive game against ju
 
 McVety started working on the sideboard, and then early this week, the two found themselves a new member, Boggemes. About his conversion he said, "I was playing Green Devotion, but after the StarCityGames.com Open last weekend, all the emergent decks were good against it." So he made the switch. And then there were three.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_dt-constellation.jpg)  
+![](https://i.ormos.uk/6e/e0/6ee00ee485bc7bbf7176d9f9103cab1afe366a011ad68645a013e662fde0e6db.jpg)\
 *A small team of players attacked the Standard metagame from a very unexpected angle this weekend.* 
 
 Together they developed a sideboard that didn't dilute the enchantment count (which is extremely important for the enchantment-matters cards like [Herald of the Pantheon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+the+Pantheon), [Eidolon of Blossoms](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms), [Kruphix's Insight](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruphix%27s+Insight), and [Sigil of the Empty Throne](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne)), shored up some of the shakier match-ups and they were set to go.

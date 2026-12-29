@@ -82,7 +82,7 @@ Something to keep in mind about *Khans of Tarkir* is that each clan's identity m
 
 Jeskai tends to be one of the latter.
 
-![](http://media.wizards.com/2014/images/daily/cardart_jeskaiascendancy.jpg)
+![](https://i.ormos.uk/bc/bd/bcbde948aecec72cb4852dcb7b8c71fe133b46b57caf32564d66555f17d730f4.jpg)
 
 Jeskai Ascendancy | Art by [Dan Scott](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dan%20Scott%22%5D)
 
@@ -198,7 +198,7 @@ Howl offers a very spicy package: if you attacked this turn, you can turn one of
 
 **The Direct Damage**
 
-![](http://media.wizards.com/2014/images/daily/burncards_rc20140916.jpg)[Lightning Strike](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), [Magma Jet](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), [Magma Spray](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray), [Spite of Mogis](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spite+of+Mogis), [Stoke the Flames](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames)
+![](https://i.ormos.uk/66/4a/664a4fa33f520345dba9ff26480afd26f15529c4c33e3bb411990c308a0171cc.jpg)[Lightning Strike](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), [Magma Jet](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), [Magma Spray](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray), [Spite of Mogis](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spite+of+Mogis), [Stoke the Flames](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames)
 
 Ah, the eternal question: which direct-damage spells to play?
 

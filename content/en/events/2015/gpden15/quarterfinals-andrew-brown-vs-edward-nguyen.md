@@ -72,7 +72,7 @@ The matchup was going to be tough for Brown. His Blue-Black Control deck was an 
 
 Edward Nguyen was playing from behind the whole game. His mulliganing plus the discard spell severely hurt his ability to make proactive plays. He didn't have enough cards to overwhelm Brown's defenses. [Thoughtseize](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), Hero's Downfall, and [Negate](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) stopped any real offense from Nguyen, at all.
 
-![](http://media.wizards.com/2014/events/gpden15/QF%20-%20Andrew%20Brown.jpg)  
+![](https://i.ormos.uk/4a/83/4a8380a89efca6f76171b16a1aafdeae956d018f143e9b10621f017b44f943fa.jpg)\
 *Andrew Brown*
 
 But the burn, oh the burn. Little plinks were keeping the game very interesting. Even though there were few permanents to Nguyen's name, he was able to use [Arc Lightning](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning), [Hushwing Gryff](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff), Lighting Strike, and [Crackling Doom](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) to get Brown all the way down to 5 life.
@@ -83,7 +83,7 @@ But Brown was able to get both a [Perilous Vault](https://web.archive.org/web/20
 
 "Um, judge, can I get an oracle wording on [Jorubai Murk Lurker](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jorubai+Murk+Lurker)?" Not an uncommon question for Brown to overhear throughout his experience with the deck. The big-butt-having lifelinker could be a huge problem for aggressive strategies.
 
-![](http://media.wizards.com/2014/events/gpden15/QF%20-%20Nguyen.jpg)  
+![](https://i.ormos.uk/bb/15/bb15e5a95ccdd2b2afd3ef6390f93ba19c1243a3067d0b77ee113f0b149ce3ee.jpg)\
 *Edward Nguyen*
 
 In the second game, Nguyen ran out [Goblin Rabblemaster](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) and a [Butcher of the Horde](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) as his opening assaults, along with a couple [Thoughtseize](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to clear the way. The Butcher was gone it short order, but the Rabblemaster gained a couple tokens and kept attacking. This happened until Brown decided it was finally time to crack his [Perilous Vault](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault).

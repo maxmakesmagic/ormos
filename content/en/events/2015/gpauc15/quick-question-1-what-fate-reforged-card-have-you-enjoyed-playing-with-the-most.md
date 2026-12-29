@@ -55,32 +55,32 @@ render_recovery: []
 ---
 # What *Fate Reforged* card have you enjoyed playing with the most?
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ_Patty_Robertson.jpg)  
+![](https://i.ormos.uk/22/12/22128a8b52737124ddc332f02eb356aaa2233fd07e04ce1799cb097ff2250b4d.jpg)\
 **Patty Robertson:** [Goblin Heelcutter](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) or [Aven Surveyor](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ_John-Paul_Kelly.jpg)  
+![](https://i.ormos.uk/be/f0/bef0092643fdd2112312971b0074353df8bc7e60be0b3b75caf0ba9c3b4acd21.jpg)\
 **John-Paul Kelly:** [Rite of Undoing](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Undoing).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ_Chester_Swords.jpg)  
+![](https://i.ormos.uk/59/4a/594ae61a4f334d1ac4ae9bf48faa1ba7ca06327a3f8bd84006ca67844551d27b.jpg)\
 **Chester Swords:** [Citadel Siege](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citadel+Siege).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ_Don_Van_Ravenzwaaij.jpg)  
+![](https://i.ormos.uk/62/88/62889bfd22d963051cfc4319ad71d462904a48a45114c3b89b1cb35361092051.jpg)\
 **Don van Ravenswaaij:** [Citadel Siege](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citadel+Siege), the card is bonkers.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ_Hao-Shan_Huang.jpg)  
+![](https://i.ormos.uk/d9/65/d965003ba0846b0e070813387ae57ab0c9b29812cdadbd211b1dd6d504afbe17.jpg)\
 **Huang Hao-shan:** [Soul Summons](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Summons).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ_Shuhei_Nakamura.jpg)  
+![](https://i.ormos.uk/ad/2a/ad2a1f76483b2d0e90416853d7663c52f100b4f7e7edb6d33f62dabc49514660.jpg)\
 **Shuhei Nakamura:** [Tasigur, the Golden Fang](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang).
 
 *   [Complete coverage of Grand Prix Auckland](https://web.archive.org/web/20150313000000/http://magic.wizards.com/node/353206)

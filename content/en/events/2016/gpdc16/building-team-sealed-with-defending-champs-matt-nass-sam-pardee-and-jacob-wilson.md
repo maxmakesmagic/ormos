@@ -69,7 +69,7 @@ It's a dance that the “young bloods,” as they were coined after taking down 
 
 Luckily for the trio and everyone else in the hall, the deckbuilding process has never been easier. In the past, team were forced to register and pass their pools, leading to a lengthy delay before actually building their decks. Star City Games, the tournament organizer for Grand Prix Washington D.C., revolutionized the pre-build process by manually pre-registering every pool and printing out deck sheets with the individualized pool printed. It was an innovation that not only saved time for players and the tournament as a whole, but it cut down on registration errors as well. All in all, it was a well-received change for the Grand Prix.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_building_nass-wilson-pardee-2.jpg)  
+![](https://i.ormos.uk/a3/c1/a3c1e64d918913aa0708275cb8d66a4cce3b2bb93da446ba874ff27d58351999.jpg)\
 *Matt Nass, Sam Pardee and Jacob Wilson are teaming up again after their victory in Detroit.*
 
 The first thing the team did was divide the colors and sort out the unplayable cards from each. While there was some division over exactly what that meant, the trio largely trusted each other's judgment, and gave in to that.
@@ -96,5 +96,5 @@ Whatever their plan, it's working to perfection. After taking down the team titl
 
 Well on their way to the repeat title already.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_building_nass-wilson-pardee-1.jpg)  
+![](https://i.ormos.uk/ff/a3/ffa3132ca83d5cac222f3b4952862deef258249f93f1d060e15157ec4cc0e751.jpg)\
 *Sam Pardee, Jacob Wilson, and Matt Nass*

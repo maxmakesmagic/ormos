@@ -133,7 +133,7 @@ TheMagicManSam doesn't upload videos much, but when he does, he knocks it out of
 
 1.  [World Breaker](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker)
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_World-Breaker.jpg)
+![](https://i.ormos.uk/2e/70/2e704ae15b5f470b6d3f3edf4b7e2aa9d8e8691ecf00fef443fa9a27e9e8b81a.jpg)
 
 [World Breaker](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker) | Art by [Jaime Jones](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jaime+Jones%22%5d)
 

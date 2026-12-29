@@ -87,7 +87,7 @@ Sarkhan felt like letting his wings drop, to stall his flight in the air. He cou
 
 But instead he tipped his head up, wingbeats hammering the air as he climbed. The cold tore at him and ozone filled his lungs, but he continued to climb up and up, trying to punish the clouds with his rage. There was still a chance. He still had the hedron shard with him, a piece of Ugin's chamber on Zendikar, and the thought of it pulled him onward. If he was still here, still alive, then there was a chance he could reforge the chain. If he still held on to the breath in his chest—then maybe Ugin could too.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/vkg1y72qp6_cardart.jpg)
+![](https://i.ormos.uk/17/72/1772618efa0f5e291562ca1a82e1c26a816b6fffe1d1e962b48f77641123653e.jpg)
 
 [Fearsome Awakening](https://web.archive.org/web/20150122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fearsome+Awakening) | Art by [V](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22V%u00e9ronique+Meignaud%22%5d)[é](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22V%C3%A9ronique%20Meignaud%22%5d "Ctrl+Click or tap to follow the link")[ronique Meignaud](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22V%u00e9ronique+Meignaud%22%5d)
 
@@ -115,7 +115,7 @@ Bolas was positioned directly in Ugin's path. His wings unfurled like a billowin
 
 Ugin drew up with a flurry of wingbeats, taking in Bolas's arrival, and the two dragon Planeswalkers faced off.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/5djq793ehd_cardart.jpg)
+![](https://i.ormos.uk/46/3a/463aff4081953aada36fc706856e63d0bda40f46433d02356344dea01e04b59a.jpg)
 
 [Crux of Fate](https://web.archive.org/web/20150122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) | Art by [Michael Komarck](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Michael+Komarck%22%5d)
 
@@ -133,7 +133,7 @@ Sarkhan found himself roaring in answer, and his muscles responded. As he roared
 
 Bolas's grin dissolved. He attacked all-out with a barrage of jagged spells, pummeling Ugin with his strange utterances. Sarkhan saw Ugin recoil, chunks of glimmering scales exploding from his body, his head thrashing back and forth from some kind of simultaneous mental assault, his wings chopping at the air to maintain altitude.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/reh4vdu8tq_cardart.jpg)
+![](https://i.ormos.uk/2a/bb/2abbe15b109c5c1c4106b110f7d5df009be1ddead1a1d27cf266964b4ab15107.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) | Art by [Raymond Swanland](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raymond+Swanland%22%5d)
 
@@ -161,7 +161,7 @@ Kill Ugin.
 
 All around him, the other Tarkir dragons were seized by the same spell. Yasova's power drowned out the force of Ugin's call, and the dragons converged on Ugin instead of Bolas.
 
-![](http://media.wizards.com/2014/images/daily/cardart_nicolbolesplaneswalker.jpg)
+![](https://i.ormos.uk/d3/dd/d3ddea50976715f24f518f95e6dda36c94e62e5e363869f0d40d6c35615df136.jpg)
 
 [Nicol Bolas, Planeswalker](https://web.archive.org/web/20150122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) | Art by [D. Alexander Gregory](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22D.+Alexander+Gregory%22%5d)
 
@@ -193,7 +193,7 @@ And then it stopped. He was suspended in a snowbank, a foot or a mile from air, 
 
 When the claws dug away the snow above him, Sarkhan thought for a moment that it was Bolas, come to finish the job, to finally have his victory. But it wasn't. It was Yasova's sabertooth cat, clearing snow with great swipes of its paws. Its tusks bit into the back of his collar, grabbing him by the scruff, and lurched him painfully out of the snowbank. The cat laid him out on his back on the tundra.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/apsc89g7oo_cardart.jpg)
+![](https://i.ormos.uk/d3/fc/d3fcaab741b1b99f302c91e1d1a77c087f07ff80986ec7ccd255f30a6510d946.jpg)
 
 [Yasova Dragonclaw](https://web.archive.org/web/20150122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yasova+Dragonclaw) | Art by [Winona Nelson](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 
@@ -241,7 +241,7 @@ Sarkhan climbed to his feet, climbing out of the snow and rubble. He pulled his 
 
 Sarkhan snapped around to her. He lashed an accusatory hand at the ancient Temur khan. His hand became the head of a dragon, and that dragon's head breathed forth a flame as hot as Sarkhan's rage, blasting Yasova full on in the chest. Yasova tumbled back from the force of the spell, flying boots over head into the snow. She landed, and slumped, and let out a groan.
 
-![](http://media.wizards.com/2014/images/daily/cardart_banefire.jpg)
+![](https://i.ormos.uk/c2/b4/c2b43e3308921b64c25f99ab842632ee327c7ed6c67a9eec767b8f9f3eb09f97.jpg)
 
 [Banefire](https://web.archive.org/web/20150122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire) | Art by [Raymond Swanland](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raymond+Swanland%22%5d)
 
@@ -287,7 +287,7 @@ He detached the hedron shard from his staff, that small stone remnant he had bro
 
 Sarkhan raised the hedron shard. Its runes glowed brighter, and it hovered in the air between them. Sarkhan put his hands around the shard, gently drawing it toward him, and concentrated on what he desired. He inhaled deeply, and then slowly blew air out over the hedron—not the fire of a dragon, nor truly the exhalation of a man, but the breath of Sarkhan Vol, the dragon mage.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/9usadon445_cardart1.jpg)
+![](https://i.ormos.uk/2b/f4/2bf464021fd9c0b4bec742feb1ef0e30a6897dabeb070f70862a4b32a46bae00.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Daarken%22%5D)
 
@@ -303,7 +303,7 @@ Framing her, in the sky high above, the dragon tempests churned with new vigor. 
 
 Sarkhan smiled up at Yasova, a crooked smile made of gratitude and simple dumb joy. "What we were meant to," he yelled up at her. "Thank you, Yasova khan."
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/43n6d2ffcj_cardart1.jpg)
+![](https://i.ormos.uk/0a/45/0a45d7bb395056caf8373997dff4039b0e4812f05fa7a81e5e215faf440c4369.jpg)
 
 [Crucible of the Spirit Dragon](https://web.archive.org/web/20150122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+the+Spirit+Dragon) | Art by [Jung Park](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jung+Park%22%5d)
 

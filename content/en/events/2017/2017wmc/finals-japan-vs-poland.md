@@ -69,7 +69,7 @@ They beat the vaunted Brazil in the second round of the tournament. They beat fe
 
 And now Poland—a team that a few months ago most people wouldn't have expected to have such a deep run—had to slay just one more giant to win the World *Magic* Cup.
 
-![](https://media.wizards.com/2017/events/2017wmc/f_japan_poland.jpg)  
+![](https://i.ormos.uk/e5/f1/e5f115f5eb878928f82cc4e9eb6e3d870b4cbb01a0d5d46492ebb7619c76e0ac.jpg)\
 *Poland's run at the 2017 World Magic Cup was remarkable, and the team only had one giant left to dispatch to take home the trophies: Team Japan.*
 
 # The Games
@@ -86,7 +86,7 @@ Things were neck-and-neck, but what else would you expect in the finals of the W
 
 That sent attention back to Watanabe and Kowalski, where one team would finally take a decisive advantage in the final pairing of the tournament. Both players spammed the board with creatures and [Vizier of Many Faces](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Many+Faces) notes, plus four Thopter tokens apiece. It was Kowalski who landed the first Planeswalker with [Vraska, Relic Seeker](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%2C+Relic+Seeker), but unbeknownst to him, the Japanese Hall of Famer was also building toward the ultimate gamebreaker: [Nicol Bolas, God-Pharaoh](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+God-Pharaoh), not to mention a Vraska of his own.
 
-![](https://media.wizards.com/2017/events/2017wmc/f_poland.jpg)  
+![](https://i.ormos.uk/b9/a0/b9a0df6ab21a350d8686e65311c56cacbbe702caf4e2c7e7f5239dbd763882be.jpg)\
 *Kowalski tangles with tough opponent Watanabe as his Poland teammates offer insight when needed, the team looking to be the first on the scoreboard in the finals.*
 
 All Watanabe needed was to find black mana, and after a board-clearing brawl left Poland's Vraska at one loyalty, Watanabe found it in the form of [Servant of the Conduit](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit). Kowalski had Planeswalker plans of his own, with [Nissa, Steward of Elements](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Steward+of+Elements) joining Vraska.
@@ -103,7 +103,7 @@ While the other five players had huddled around Kaczmarczyk and Harane's match, 
 
 But with [Drake Haven](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Haven) on the third turn and [Renewed Faith](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith) in hand, Glogowski had the tools to try and fight back.
 
-![](https://media.wizards.com/2017/events/2017wmc/f_japan.jpg)  
+![](https://i.ormos.uk/56/fe/56fe9bbc94f2e5d797d4d6964d0ab220cc85d12e52f1c4850cb149b3c7c8da33.jpg)\
 *Teammates look on as Shota Yasooka acts as the last chance for Japan to be crowned World Magic Cup champions.*
 
 However, he faced three big problems. The first was that he couldn't find a fifth land. The second was that Yasooka resolved [Hazoret the Fervent](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) on his turn, and the third was the [Bomat Courier](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) that now had a full six cards underneath it. As he passed the turn back to Yasooka, all he could do was cycle a pair of [Cast Out](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Out) and make Drakes to block.
@@ -114,7 +114,7 @@ He soon found out. Yasooka cast [Rampaging Ferocidon](https://web.archive.org/we
 
 But it wasn't enough. Yasooka calmly drew for his turn, played a land, and activated Hazoret three times before sending her in to deliver the final blow that crowned Japan the champions of the World *Magic* Cup.
 
-**![](https://media.wizards.com/2017/events/2017wmc/2017wmc_winnerarticle.jpg)  
+**![](https://i.ormos.uk/f5/41/f5415f72ddd2d1e287210456943eda74a75d8aa088f540b77d4118876d4838b4.jpg)\
 *Congratulations to Team Japan, 2017 World Magic Cup champions!***
 
 <section class="archive-deck" data-deck id="kenta_harane_japanwhite-blue_gift">

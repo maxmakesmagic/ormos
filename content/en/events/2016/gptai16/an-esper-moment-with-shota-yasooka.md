@@ -77,7 +77,7 @@ Aside from these deep-seated preferences, another reason why he has decided to b
 
 Aside from [Dragonlord Ojutai](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and [Dragonlord Silumgar](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar), Yasooka has found some room for a bunch of singletons that will surprise many opponents, both with unexpectedness and with awe. Specifics will have to wait until Round 15, but what I can tell you now that he's absolutely crushing Day 1.
 
-![](http://media.wizards.com/2016/events/gptai16/gpTokyo2016_Day1_ShotaYasooka.jpg)  
+![](https://i.ormos.uk/45/cf/45cfbfacb9cfe5b158fe52250dcc87e02acb7e2a7010b5b6da7f8f0d4644b992.jpg)\
 *Shota Yasooka didn't come to play. He came to win.*
 
 "I might look very serious when I'm playing a match, but trust me when I tell you that I am having a lot of fun when I'm in firm grasp of the game state. Every card that I include is there for a reason. I have some cool choices in my deck but I'm not goofing around. There is a lot at stake. "
@@ -88,17 +88,17 @@ Since Yasooka is more than locked up for Platinum, there are only a handful of t
 
 Coincidentally, the table below encompasses the situation for both races.
 
-![](http://media.wizards.com/2016/events/gptai16/gpTokyo2016_Day1_JapaneseChampionRace.jpg)  
+![](https://i.ormos.uk/10/fd/10fdc933934a55510c05f9fb01bcff899308c91fdeb3e61e19a1d8c9ffea0c6f.jpg)\
 *Top Players in Asia Pacific and Japan*
 
 Not to downplay Yasooka's endless list of achievements because it would be impossible to do so, a little piece of interestingly bizarre trivia is that Yasooka has never had the chance to be called the Japan National Champion, a title which (13) Yuuya Watanabe has been "hogging" in the past four seasons. Cruelly, Watanabe also denied Yasooka his second Player of the Year title back during the 2012 Player Championship.
 
-![](http://media.wizards.com/2016/events/gptai16/gpTokyo2016_Day1_WC2012.jpg)  
+![](https://i.ormos.uk/16/26/1626733b88a0f0525b4e7dcae9b08b178950ec64f13b7e69d3c9fbf0162ae200.jpg)\
 *The bittersweet finals of the 2012 World Championship*
 
 "I always strive to be the very best, in the same way that Watanabe-san does. Even though I have wanted to defeat him on numerous occasions, there is no shame in losing because he's just super, super good. We're the same type of person, and will stop at nothing to achieve our goals. This season, I'm blessed to have a slightly better results, and it is the perfect opportunity to fulfill one of my unmade dreams. I've also never played in a World *Magic* Cup and everything will boil down to Grand Prix Taipei, Grand Prix Sydney as well as Pro Tour *Eldritch Moon*."
 
-![](http://media.wizards.com/2016/events/gptai16/gpTokyo2016_Day1_EsperControl.jpg)  
+![](https://i.ormos.uk/aa/54/aa54e0c08ac251c9335a486315ddcd56fded49032647284473e9363c07883124.jpg)\
 *Yasooka, doing his* Magic*.*
 
 Reaching the elimination rounds this weekend will also mark Yasooka's 20th lifetime Grand Prix, which is another milestone that is worthy of remembrance. 7-0 and going strong as we speak, his result is nothing less than what we expect from the legendary Shota Yasooka.

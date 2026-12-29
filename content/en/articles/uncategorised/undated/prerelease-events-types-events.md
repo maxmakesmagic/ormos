@@ -57,7 +57,7 @@ You'll experience the thrill of opening *Shadows over Innistrad* cards for the f
 
 Prereleases are Sealed Deck format events, where you build a minimum 40-card deck using the contents of a themed Prerelease Pack (6 *Shadows over Innistrad* boosters and a Premium date-stamped promo card) plus basic lands that are provided to you by the store.
 
-![](http://media.wizards.com/2016/images/daily/EN_SOIPrereleaseKit_DropDown_Content_Image.png)
+![](https://i.ormos.uk/5c/41/5c41ea9b83e29fadd278e429fd2eeaae46c312f3a6b281d4825cd0e8becda562.png)
 
 After your deck is built, you'll be randomly paired with another player for a best two-of-three match. Each round you'll report who won and be paired up with a new player. If you do well, you might win additional *Shadows over Innistrad* booster packs as prizes!
 

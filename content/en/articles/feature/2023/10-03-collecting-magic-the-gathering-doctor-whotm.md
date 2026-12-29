@@ -67,13 +67,13 @@ If you missed our debut livestream, don't worry! We'll provide you with a handy 
 
 ## *Magic: The Gathering® – Doctor Who™* Set Details
 
-![Magic: The Gathering® – Doctor Who™ Set Logo](https://media.wizards.com/2023/images/daily/en_Armh8oHF0Sxh.png) 
+![Magic: The Gathering® – Doctor Who™ Set Logo](https://i.ormos.uk/eb/ab/ebab4c4159b7a6a387257f0e0e31de6a994868539399a15b901d591c9bc3af97.png)
 
-![Magic: The Gathering® – Doctor Who™ Set Symbol](https://media.wizards.com/2023/images/daily/leVX9UAxSLcX.png)
+![Magic: The Gathering® – Doctor Who™ Set Symbol](https://i.ormos.uk/e6/86/e6868a1fbf2d8a110d71d2a59b63e1e79e93a4031b7205e8164830d3a5090b4a.png)
 
 *Magic: The Gathering® – Doctor Who™* 
 
-[![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/9UijY2mlD) [![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20231003000000/https://locator.wizards.com/) 
+[![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/9UijY2mlD) [![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20231003000000/https://locator.wizards.com/)
 
 **Set Code**: WHO
 
@@ -192,7 +192,7 @@ Extended-art cards can also be found in traditional foil and surge foil. All ext
 
 You may cross timelines with serialized variants of the Doctor. Each main incarnation of the Doctor, from the First Doctor to the Thirteenth Doctor, will receive a serialized variant with the TARDIS showcase treatment. Printed in beautiful double rainbow foil and marked with their own serial number, each card will receive only about 500 printings and can only be found in Collector Boosters.
 
-![Serialized Doctors Explainer](https://media.wizards.com/2023/images/daily/en_1jt44TVJTHPz.jpg)
+![Serialized Doctors Explainer](https://i.ormos.uk/d7/2e/d72e8f248593a5b6708052844a609194df4de89efd56c2324fa07f0a6f5c6665.jpg)
 
 Serialized Doctor cards are localized in English only and are available in *Magic: The Gathering® – Doctor Who™* Collector Boosters of any language. Non-serialized Doctor cards are mechanically identical to serialized variants. See product packaging for details. Images are digital renderings, not actual cards.
 
@@ -268,7 +268,7 @@ Each Commander deck contains a 100-card Commander deck themed around a portion o
 
 ### *Magic: The Gathering® – Doctor Who™* x *Secret Lair*
 
-![Secret Lair Logo](https://media.wizards.com/2019/images/daily/V28pO3oDii.png)
+![Secret Lair Logo](https://i.ormos.uk/b2/45/b24598b4413c9e218becb4f4b446e5b92754c2ce10a463498e669bbbc403afcb.png)
 
 *Secret Lair* is joining in on the fun of this exciting *Magic* crossover! We'll be releasing three *Doctor Who™ Secret Lair* drops as part of this set. [Two of them are available for preorder now as part of Spookydrop 2023](https://web.archive.org/web/20231003000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=collecting_who&utm_campaign=spookydrop-2023)! The third drop will be released later, so stay tuned for more information on these releases.
 

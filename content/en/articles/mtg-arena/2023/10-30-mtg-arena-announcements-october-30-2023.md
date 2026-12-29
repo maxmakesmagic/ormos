@@ -97,7 +97,7 @@ $49.99/€53.99
 
 *   The Sun's Brilliance sleeve
 
-![The Sun's Brilliance sleeve](https://media.wizards.com/2023/images/daily/sleeve_lci_suns_brilliance.png) 
+![The Sun's Brilliance sleeve](https://i.ormos.uk/2a/c5/2ac53af50c9c25be0239ce2839bb0e6bf0640a9ba937bde91c0a21d4ee8008d6.png)
 
 ***Available at release (November 14)**:* 
 
@@ -116,7 +116,7 @@ $24.99/€26.99
 
 *   Fanatic of Aclazotz sleeve
 
-![Fanatic of Aclazotz sleeve](https://media.wizards.com/2023/images/daily/sleeve_lci_fanatic_aclazotz.png) 
+![Fanatic of Aclazotz sleeve](https://i.ormos.uk/3a/fc/3afcbd02661ecd2f9b9e41725ed13ed0c7552ab11194c6e0bd1c87c04abd87bd.png)
 
 ***Available at release (November 14)**:* 
 
@@ -136,7 +136,7 @@ $14.99/€16.49
 
 *   Quintorius Kand sleeve
 
-![Quintorius Kand sleeve](https://media.wizards.com/2023/images/daily/sleeve_lci_quintorius_kand.png) 
+![Quintorius Kand sleeve](https://i.ormos.uk/d1/a6/d1a64cfc79acb36b89f659ab7f9bf4dbb7de4bbd025ecddc79927cb32e7fc155.png)
 
 ***Available at release (November 14)**:* 
 
@@ -150,7 +150,7 @@ $14.99/€16.49
 
 ## *The Lost Caverns of Ixalan* Streamer Event: November 9
 
-![The Lost Caverns of Ixalan Streamer Event, November 9 at 9 a.m. PT](https://media.wizards.com/2023/images/daily/lci_streamer_event.jpg) 
+![The Lost Caverns of Ixalan Streamer Event, November 9 at 9 a.m. PT](https://i.ormos.uk/eb/80/eb80162b9fab7ce640ff54e9c73f38d4548bfa3d12252db1c088a6f226572c18.jpg)
 
 Get your first look at the new set in action beginning November 9 at 10 a.m. PT as *Magic* streamers on Twitch and YouTube open packs and play matches against one another using *The Lost Caverns of Ixalan*. This is your chance to see the set's mechanics at work, watch card interactions, and get ahead of the metagame. You can also start building your strategies in preparation for Prerelease events. The streamer event lasts a full day, until 10 a.m. on November 10, so tune in!
 
@@ -170,7 +170,7 @@ If you're a *Magic* content creator interested in the Streamer Event, you may be
 
 ## *Magic* Story: *The Lost Caverns of Ixalan*
 
-[![](https://media.wizards.com/2023/images/daily/banner_lci_story.jpg)](https://web.archive.org/web/20231030000000/https://magic.wizards.com/en/story) 
+[![](https://i.ormos.uk/e1/e5/e1e5a511104bf0fa5107a2d87d331dd4af1457e526dd5365ff51766be2f1f88e.jpg)](https://web.archive.org/web/20231030000000/https://magic.wizards.com/en/story)
 
 The last time we saw Ixalan, it was ravaged the Phyrexian invasion. The Phyrexians were defeated, and now we return to a plane with its people rebuilding—and making new discoveries.
 
@@ -186,7 +186,7 @@ Listen to our past podcasts, too, for a wealth of info on other sets! Youc an fi
 
 ## Get Qualified for Arena Championship 5 in November
 
-[![Qualifier Play-In logo](https://media.wizards.com/2022/images/daily/logo_play-in_blue_850.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In logo](https://i.ormos.uk/5e/66/5e66ba6682cb77805d42837d4b53325549fde6f6f80d46cbdbd6903d007790de.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 November is nearly upon us, and a new season of qualifier events is coming. Here's your step-by-step path to get into the Qualifier Weekend for a shot at an invitation to Arena Championship 5 and the Pro Tour.
 
@@ -204,7 +204,7 @@ This is the event you've been striving for: [the November Qualifier Weekend happ
 
 ## Extra Life 2023 in *MTG Arena*
 
-[![My Little Ponies sleeves and avatar that are available in the MTG Arena Store, with the phrase Let Your Heart Be Your Guide October 30 to November 13](https://media.wizards.com/2023/images/daily/extra_life_2023_mtg_arena.jpg)](/en/articles/announcements/2023/09-18-join-wizards-and-support-extra-life-2023) 
+[![My Little Ponies sleeves and avatar that are available in the MTG Arena Store, with the phrase Let Your Heart Be Your Guide October 30 to November 13](https://i.ormos.uk/96/98/9698c490f051089debd131d39abec0273d7af2c3aec14c593ce823b570105d52.jpg)](/en/articles/announcements/2023/09-18-join-wizards-and-support-extra-life-2023)
 
 We're excited to be partnering with Extra Life once more to benefit Children's Miracle Network Hospitals®! Over the past ten years, your support in this partnership has raised over $4 million to help fund research, life-saving treatments, services, and medical equipment.
 
@@ -214,7 +214,7 @@ This year, you'll find cosmetics available in the *MTG Arena* Store like sleeves
 
 ## *MTG Arena* Extra Life 2023 Treasure Brawl
 
-![](https://media.wizards.com/2023/images/daily/extra_life_treasure_brawl.jpg) 
+![](https://i.ormos.uk/31/66/3166a281cc7b82325cc6acac28431bb2a602ea2c6beff0b491c5b11bbb3bdc81.jpg)
 
 The Extra Life 2023 Treasure Brawl is going on right now until November 4! In this Historic Brawl event, select from preconstructed decks focused on gaining extra life. You also start with extra life! During your upkeep phase, you'll create a treasure token, mirroring the support you've generate each year for children over the past ten—that's the real treasure!
 
@@ -222,13 +222,13 @@ The Extra Life 2023 Treasure Brawl is going on right now until November 4! In th
 
 ## Dev Diary: What We Mean by "Basically No Bans"
 
-[![Ragavan, Nimble Pilferer is not banned in Historic All-Access, Basically No Bans event](https://media.wizards.com/2023/images/daily/historic_event_ragavan_nimble_pilferer.jpg)](/en/articles/mtg-arena/2023/10-30-dev-diaries-what-we-mean-by-basically-no-bans) 
+[![Ragavan, Nimble Pilferer is not banned in Historic All-Access, Basically No Bans event](https://i.ormos.uk/ab/fd/abfdae7511009c1fa2226c49a1e1517044a7dc3331575a80c1c82794defb9d3d.jpg)](/en/articles/mtg-arena/2023/10-30-dev-diaries-what-we-mean-by-basically-no-bans)
 
 The Historic No Banned List event was very popular with players, allowing them to dust off some of the most powerful cards in *MTG Arena* for Historic matches. We have a new event in this same vein beginning this Thursday, November 2, called Historic All Access, Basically No Bans.
 
 Why "Basically No Bans" this time? Product Manager Dave Finseth discusses what we learned from the first event and the reasoning behind this new version that bans just three very powerful cards—perhaps not the ones you may think—in [the latest Dev Diary article](/en/articles/mtg-arena/2023/10-30-dev-diaries-what-we-mean-by-basically-no-bans). Check it out!
 
-![Historic All Access Basically No Bans, unleash your potential, November 2–14](https://media.wizards.com/2023/images/daily/banner_historic_basically_no_bans.jpg) 
+![Historic All Access Basically No Bans, unleash your potential, November 2–14](https://i.ormos.uk/c6/5d/c65d6591bd7ad78fbc76a9950aeacd857e523e1ae1458d747c0f1302d83fc616.jpg)
 
 * * *
 
@@ -310,9 +310,9 @@ The November 2023 Ranked Season begins October 31 at 12:05 p.m. PT and ends Nove
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 
-![Deep-Cavern Bat card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_deep-cavern_bat.png) 
+![Deep-Cavern Bat card style](https://i.ormos.uk/92/0c/920c6cf0bbd89f4fa7299435bae2c62c6ba213e42033232f5e1b4792166f7ec4.png)
 
-![Sanguine Evangelist card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_sanguine_evangelist.png) 
+![Sanguine Evangelist card style](https://i.ormos.uk/67/49/6749bbd09940a9aef2b9c499a392e885f404e1c62e96b22003ad4134a3c760fd.png)
 
 * * *
 

@@ -78,7 +78,7 @@ Oliver led out with [Embodiment of Spring](https://web.archive.org/web/201411230
 
 Manfield played Hordleing Outburst. Oliver hit for two with his morph, then played [Longshot Squad](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad). Manfield sent his goblins in, and after a moment's reflection Oliver blocked all three with his creatures. As expected, Manfield had the [Trumpet Blast](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trumpet+Blast) to send the Embodiment and Squad to the bin, then added a [Leaping Master](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaping+Master) to his side of the board. Oliver hit back for two with his morph, played a tapped land and passed.
 
-![](http://media.wizards.com/2014/events/gpott14/finalsOliver.JPG)
+![](https://i.ormos.uk/f1/50/f150011345d8292100df3487dd1ecf265170138348d845481c8b70ed2e3aae6d.jpg)
 
 *Neal Oliver*
 

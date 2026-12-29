@@ -96,7 +96,7 @@ If you're attending PAX Prime, then you can see how this all unfolds LIVE! The c
 
 Whether you're at PAX Prime or simply tuning in from home, you can join Rich Hagon, Brian David-Marshall, Randy Buehler, Marshall Sutcliffe, Rashad Miller, Tim Willoughby, and *Magic* R&D member Ian Duke as they bring you live video coverage along with. . .
 
-![](http://media.wizards.com/2015/images/daily/OP20150807_LSV.jpg)![](http://media.wizards.com/2015/images/daily/OP20150807_JackieLee.jpg)
+![](https://i.ormos.uk/0f/f8/0ff80de2ab68035e30271a6a0dbf9dd9a7471553ea0800397309887ed379b6b1.jpg)![](https://i.ormos.uk/cf/c9/cfc9849bc9e8c97da829dc6f578d82966e2274dac00b50a063e62301f138a1cf.jpg)
 
 *Hall of Famer Luis Scott-Vargas and Magic R&D member Jackie Lee*
 
@@ -172,7 +172,7 @@ Looking to qualify for this event? You can do that by winning a Super Sunday Ser
 
 The 2015 World Championship is still a few weeks away. In the meantime, let's look at what you can watch in the next couple of days.
 
-![](http://media.wizards.com/2015/images/daily/OP20150807_san_diego.png)
+![](https://i.ormos.uk/a7/8d/a78de99cc951649838c6a3716daaa81640c0246a1abadb9c793f8394d5dd393b.png)
 
 Grand Prix San Diego is a fresh start for everyone, as it's one of two Grand Prix kicking off the 2015-16 Premier Play season. The format for this event is Standard, and coming only one week after the Pro Tour, what sorts of evolutions will we see of the decks that made a big splash last weekend?
 
@@ -180,7 +180,7 @@ Join Marshall Sutcliffe alongside Hall of Famers Luis Scott-Vargas and Paulo Vit
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/OP20150807_SSL.jpg)
+![](https://i.ormos.uk/74/5a/745aaf01b2149a11eea3d165efa72d2daba36a18d718f70cbf644bf79705d9a6.jpg)
 
 The Standard Super League returns! This season will highlight three different groups as they battle for one of the Super League Championship slots in November:
 
@@ -192,7 +192,7 @@ The action all starts on the [*Magic* Twitch Channel](http://www.twitch.tv/magic
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Looking for a little Legacy action this weekend? Then you won't want to miss the StarCityGames.com Open Series event live from Washington, D.C. Players will be battling with their latest Legacy brews in this two-day spectacular!
 

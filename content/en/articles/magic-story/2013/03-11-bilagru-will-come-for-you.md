@@ -175,7 +175,7 @@ He raised his axe. "Debts must be paid."
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
 
 ![Ari Levitch](https://i.ormos.uk/b7/9f/b79fff56ad08c81d1a6692d45e69a116ea6d66bfecaf0bb407344fb88610d294.jpg)**Ari Levitch**  
   

@@ -81,20 +81,20 @@ The Phyrexian onslaught has begun! *March of the Machine* is out on *MTG Arena*,
 
 ## Arena Open: *March of the Machine* This Weekend
 
-![Arena Open: March of the Machine runs from April 29 through April 30](https://media.wizards.com/2023/images/daily/wrodrinez1ju.jpg)
+![Arena Open: March of the Machine runs from April 29 through April 30](https://i.ormos.uk/42/e1/42e123d59d22c7830f47ac6e5f863f92fa6bc1e075aece48ab553bc0a82043d6.jpg)
 
 This weekend, April 29–30, compete in *March of the Machine* Sealed and Draft matches over two days to [earn up to $2,000 in the Arena Open](/en/articles/mtg-arena/2023/04-17-arena-open-march-of-the-machine-april-2930). Plus, the best performing players can earn an invitation to the May 13–14 [Qualifier Weekend](https://magic.gg/events/qualifier-weekend).
 
 Everyone who enters will receive the Atraxa avatar, too!
 
-![Atraxa avatar profile](https://media.wizards.com/2023/images/daily/avatar_atraxa.png)  
- ![Atraxa avatar entry reward in the April 29–30 Arena Open](https://media.wizards.com/2023/images/daily/avatar_full_atraxa.png) 
+![Atraxa avatar profile](https://i.ormos.uk/72/38/72387d44b3a479674bd6c84d778ea703ee307030341298e0c21ec14b0a8a9450.png)\
+ ![Atraxa avatar entry reward in the April 29–30 Arena Open](https://i.ormos.uk/c0/0b/c00b05358e10631eb134dec8191d8d9a9b660fc8fcf8ffa835c313d6299b63da.png)
 
 This is a new set for everyone so you'll be on equal footing, but you can get a leg up this week by joining in for [Midweek *Magic* *March of the Machine* Phantom Sealed](/en/articles/announcements/2022/03-16-this-week-in-midweek-magic) action. Play with *March of the Machine* in a fun and casual environment starting 2 p.m. PT this Tuesday until 2 p.m. PT this Thursday (April 25–27, UTC-07:00). Learn the cards, try out Sealed Deck strategies, and even earn individual card rewards with no cost to enter!
 
 ## By the Numbers: Popular Cards from Early Access
 
-![Nahiri's Warcrafting card art by Zara Alfonso](https://media.wizards.com/2023/images/daily/n9go96bewray.jpg)
+![Nahiri's Warcrafting card art by Zara Alfonso](https://i.ormos.uk/03/d2/03d23872fea27ca0b41a6a5fa712bb19371971ec49411dd9de5239c509f43fae.jpg)
 
 The data are in, and we've got the breakdown from the *March of the Machine* Early Access event! What were the most drafted cards in each color? We have that info. The most played cards in uncommon, rare, and mythic rare? Win rates? It's all in "[The Most Played Cards from *March of the Machine* Early Access](/en/articles/mtg-arena/2023/04-18-the-most-played-cards-from-march-of-the-machine-early-access)."
 
@@ -102,7 +102,7 @@ This is an excellent resource to begin laying your strategy groundwork for high-
 
 ## Pro Tour Minneapolis Coming May 5
 
-![Heroes of March of the Machine charge into battle behind the MagicCon: Minneapolis logo](https://media.wizards.com/2023/images/daily/magiccon_mineappolis.jpg)
+![Heroes of March of the Machine charge into battle behind the MagicCon: Minneapolis logo](https://i.ormos.uk/93/79/9379635ec7894b7969d43b81b11b0988b01ac16530302a1871fdf67f05f31a02.jpg)
 
 MagicCon: Minneapolis is coming up May 5–7, and there are $500,000 in prizes at the Pro Tour *March of the Machine* happening over the weekend. [Join us to celebrate all things *Magic: The Gathering*](https://mcminneapolis.mtgfestivals.com/en-us.html?utm_source=wizards&utm_medium=dailymtg&utm_campaign=magiccon-mn), including tournaments, panels, merch, and more.
 
@@ -196,7 +196,7 @@ The April 2023 Ranked Season begins March 31 at 12:05 p.m. PT and ends on April 
 *   **Diamond Reward**: 4 *March of the Machine* packs + 1,000 gold + Stoke the Flames card style + Faerie Mastermind card style
 *   **Mythic Reward**: 5 *March of the Machine* packs + 1,000 gold + Stoke the Flames card style + Faerie Mastermind card style
 
-![Stoke the Flames card style](https://media.wizards.com/2023/images/daily/card_style_stoke_the_flames.png) ![Faerie Mastermind card style](https://media.wizards.com/2023/images/daily/card_style_faerie_mastermind.png) 
+![Stoke the Flames card style](https://i.ormos.uk/4d/f8/4df8373b983bde5666819ae3b81a30460e5034f189eff8d971ca8822ffa049d7.png) ![Faerie Mastermind card style](https://i.ormos.uk/e3/33/e33390936da5906635c23f2834a5dadcf4dcbfd70844065beee7ebe79cb14a70.png)
 
 * * *
 
@@ -211,5 +211,5 @@ Keep up with the latest *MTG Arena* news and announcements on:
 *   [*MTG Arena* YouTube channel](https://www.youtube.com/channel/UCjfPrgkpGi_5GCMDhxJwfpA)
 *   [*Magic: The Gathering* Discord channel](https://discord.gg/wizards-magic)
 
-![Rock pet of the month for April 2023](https://media.wizards.com/2023/images/daily/pet_rock.gif)  
+![Rock pet of the month for April 2023](https://i.ormos.uk/a5/82/a582eca80e2001135750c264db1e59aa097c2c669aa61264e9f06493ddcb40a3.gif)\
  Get pet of the month, Rock, in the *MTG Arena* Store!

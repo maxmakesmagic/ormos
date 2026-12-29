@@ -45,7 +45,7 @@ archive_source:
   sha256: 3a6595dc3484a4312adfa87f5edd3ac241a341901c4d9355c24dca09953e4209
 render_recovery: []
 ---
-Activity ID: 1046511 Activity Name: TCG Game Day Facts Activity Group Name: Magic 2012 ![](http://media.wizards.com/images/magic/tcg/products/m13/EN_M13_GameDay_InsideHeader_8yd4k1m010.jpg)
+Activity ID: 1046511 Activity Name: TCG Game Day Facts Activity Group Name: Magic 2012 ![](https://i.ormos.uk/80/b4/80b4b5d59934cb572e884bf7c8f458dbd0f24066d5d0d1029ee77c40942cf5be.jpg)
 
 <table><tbody><tr><td><hr><div><div><img src="https://i.ormos.uk/0b/47/0b477ab654649311b02a220c99dfab76ed49a0f5ea78f737e5ec593c31f0f9c5.png"><p>Find a Game Day Near You!</p></div><img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png"></div><img alt="Mwonvuli Beast Tracker" src="http://media.wizards.com/images/magic/tcg/products/m13/gq7paqrnty_en.jpg" title="Mwonvuli Beast Tracker"><br><img alt="Magmaquake" src="http://media.wizards.com/images/magic/tcg/products/m13/w0nruuxzt4_en.jpg" title="Magmaquake"><hr></td></tr></tbody></table>
 

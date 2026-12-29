@@ -100,7 +100,7 @@ Color: White and black creature
 
 Now, the art description uses the male pronoun by default, but Chris Rahn decided to paint the Archon as a female, which you can see in the card's art and is referenced in the flavor text. Oh wait, it's hard to see that she's a she at that scale, right? Well then, here is the full art:
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1384_fullart.jpg) 
+![](https://i.ormos.uk/06/bb/06bb1b6c3b7f4e4457a0057bdff1843dffae0ce8f05394d3f15b70369d914eb7.jpg)
 
 Ashen Rider | Art by [Chris Rahn](https://web.archive.org/web/20131212000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chris%20rahn%22])
 
@@ -111,7 +111,7 @@ Ashen Rider | Art by [Chris Rahn](https://web.archive.org/web/20131212000000/htt
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

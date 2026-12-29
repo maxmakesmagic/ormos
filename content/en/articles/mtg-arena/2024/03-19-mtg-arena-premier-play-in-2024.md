@@ -68,7 +68,7 @@ With that in mind, we have gathered feedback over the course of running these ev
 
 Back in 2022, we announced [*MTG Arena* Premier Play](https://web.archive.org/web/20240319000000/https://magic.wizards.com/news/mtg-arena/mtg-arena-premier-play-in-2022), which set the foundation for how Premier Play is structured on *MTG Arena*. A lot of those foundations are not changing. Players will still be earning Play-In Points that can be used to enter Play-In events that feed Qualifier Weekends. Winners from four monthly Qualifier Weekends will make up the Arena Championship! We have had four Arena Championships up to this point and qualified eight players for the *Magic* World Championship. Check out [Arena Championship 5, March 30–31](https://magic.gg/events/arena-championship-5), to see who will be the next two to earn their seat at the *Magic* World Championship!
 
-![Premier Play path from Qualifier Weekend Day 2 to Arena Championships, to Pro Tours, to the top: Magic World Championship](https://media.wizards.com/2024/images/daily/iave09bre8_1920x1080.jpg) 
+![Premier Play path from Qualifier Weekend Day 2 to Arena Championships, to Pro Tours, to the top: Magic World Championship](https://i.ormos.uk/40/71/407125db9f6c9f00de547e284dc1e4ad1d3c26cdd06746d7c7e97b0da10a1f0c.jpg)
 
 We think the path to the Qualifier Weekend is in a pretty good place between players earning their way by climbing the ladder of Seasonal Ranks or by focusing their attention to Arena Opens and Play-In events. All will continue to provide invitations to monthly Qualifier Weekend events.
 
@@ -106,11 +106,11 @@ More players than ever will have a chance at claiming the title of Arena Champio
 
 With all these changes, we want to include the dates that you need to know if you want to start your path to the pinnacle of competitive play in *MTG Arena* and in all of *Magic*.
 
-![Premier Play path Play-In Points to Qualifier Play-Ins and Arena Opens, culiminating in the Qualifier Weekend Day One event](https://media.wizards.com/2024/images/daily/iave09bre8_1920x1080_2.jpg) 
+![Premier Play path Play-In Points to Qualifier Play-Ins and Arena Opens, culiminating in the Qualifier Weekend Day One event](https://i.ormos.uk/cf/d7/cfd7dd52142c77325c38973e9f39cdb403b4746b470cc8c6991d2a1bffa368b1.jpg)
 
 ### Qualifier Play-Ins
 
-![Qualifier Play-In shield logo on blue sparks background](https://media.wizards.com/2022/images/daily/logo_play-in_blue_850.jpg) 
+![Qualifier Play-In shield logo on blue sparks background](https://i.ormos.uk/5e/66/5e66ba6682cb77805d42837d4b53325549fde6f6f80d46cbdbd6903d007790de.jpg)
 
 [Best-of-One and Best-of-Three Qualifier Play-Ins](https://www.magic.gg/events/qualifier-play-in) are still the best single-day open events to jump into Premier Play, and they will continue to be a mix of Constructed and Limited events. Complete the win track in either event to earn that month's Qualifier Weekend invite token, which grants entry into that month's event.
 
@@ -122,7 +122,7 @@ We will continue with Qualifier Play-Ins throughout the rest of the year! Stay t
 
 ### Qualifier Weekends
 
-![Qualifier Weekend shield logo on blue sparks background](https://media.wizards.com/2024/images/daily/logo_qualifier_weekend_blue_850.webp) 
+![Qualifier Weekend shield logo on blue sparks background](https://i.ormos.uk/ba/e4/bae4737c81b713832445e3e574191abbaca774174e284bfb042006d63736b871.webp)
 
 Immediately following the Play-Ins and in the same formats, [monthly Qualifier Weekends](https://magic.gg/events/qualifier-weekend) gather *Magic* players from the ranked ladder, Arena Opens, and Qualifier Play-Ins to participate in a weekend-long event.
 
@@ -135,7 +135,7 @@ Upcoming Qualifier Weekends events:
 
 ### Arena Championships
 
-![Arena Championship shield logo on blue sparks background](https://media.wizards.com/2022/images/daily/logo_arena_championship_blue_850.jpg) 
+![Arena Championship shield logo on blue sparks background](https://i.ormos.uk/78/65/7865e3dbdbd1432de98fa2b6046dd5322790d8b7ad8a0517504c1089f99de778.jpg)
 
 These are the pinnacle of competition in *MTG Arena*. There will be two more [Arena Championships](https://magic.gg/events/arena-championship-2) with 32 players each (Arena Championships 5 and 6) before the updated system kicks in with the first adjusted Arena Championship happening this fall. Players will compete for their share of a large cash prize pool, and each winner and runner-up of an Arena Championship will earn a seat at the *Magic* World Championship.
 
@@ -147,7 +147,7 @@ Upcoming Arena Championship events:
 
 ### Arena Opens
 
-![Arena Open Planeswalker symbol in gold above gold dollar signs](https://media.wizards.com/2024/images/daily/hero_arena_open.webp) 
+![Arena Open Planeswalker symbol in gold above gold dollar signs](https://i.ormos.uk/b2/1a/b21ac6b71162b843e5908dfb412215ddf9c871cd25b883540e010d9fc8acb36c.webp)
 
 Throughout 2024, all Arena Opens will be Limited events (Best-of-One and Best-of-Three Sealed on Day 1 and a two-part Best-of-Three draft on Day 2). Arena Opens are the height of open competition in *MTG Arena*—show up, sign up, and sling spells to compete for the $2,000 top prize. In 2023, we awarded over 2,000 players a total of more than $3,000,000!
 

@@ -78,7 +78,7 @@ However, that isn't the case with energy. [Aether Hub](https://web.archive.org/w
 
 In *Kaladesh*, energy was a strong deck. When *Aether Revolt* was released, the deck got some significant upgrades, in the same way that affinity did years ago. Players iterated on the deck over time and got to where we are today. Now, the deck is one of the strongest in the metagame and dominates premier events.
 
-![Rogue Refiner](https://media.wizards.com/2017/images/daily/cardart_AER_Rogue-Refiner.jpg)
+![Rogue Refiner](https://i.ormos.uk/bb/2e/bb2e9f5df0edd52d71bc1580af3120ddc3cc32ba93c04da6b6376f8cebd706ed.jpg)
 
 [Rogue Refiner](https://web.archive.org/web/20180105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner) | Art by [Victor Adame Minguez](https://web.archive.org/web/20180105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 

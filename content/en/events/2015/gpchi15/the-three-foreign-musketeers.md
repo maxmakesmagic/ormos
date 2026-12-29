@@ -58,7 +58,7 @@ Their decision to fly to Chiba has paid off and with the guaranteed expanded $70
 
 # Huang Hao-Shan
 
-![](http://media.wizards.com/2015/events/gpchi15/gpChiba15-HuangHaoShan.jpg)  
+![](https://i.ormos.uk/3c/36/3c365c8d051b03c023d6408e7fe966008b1870576a7a5e966fcdfc2dce27f0d0.jpg)\
 *Huang Hao-Shan hopes that his hot streak won't burn out!* 
 
 With only one undefeated player left in the room, it was not difficult single out the person we wanted to put in the spotlight. I know for a fact that Huang Hao-Shan is one of the best limited players in the region, as evidenced by his stellar draft records.
@@ -75,7 +75,7 @@ He has been tearing up the tournament all weekend, winning twelve straight match
 
 # Lee Joonsoo
 
-![](http://media.wizards.com/2015/events/gpchi15/gpChiba15-LeeJoonsoo.jpg)  
+![](https://i.ormos.uk/0a/b7/0ab7c16048d29fbe1f0ee2d7fc2aa0cbb408eec77d655feaf56a42db6186684a.jpg)\
 *Lee Joonsoo is just two matches away from qualifying for Pro Tour* Magic Origins *in Vancouver!* 
 
 Lee Joonsoo is one of the best players in South Korea and fellow Team MTG Mint Card members Nam Sung Wook and Park Jun Young can both vouch for it.
@@ -94,7 +94,7 @@ Only a couple of months out of the army, he has already attended Grand Prix Shan
 
 # Albert Budisanjaya
 
-![](http://media.wizards.com/2015/events/gpchi15/gpChiba15-Albert.jpg)  
+![](https://i.ormos.uk/1d/d9/1dd9d4df30796a716c3f38c7436f1ca88b6f6085b0d995c0d34bde78c135d8e4.jpg)\
 *Albert Budisanjaya is here to enjoy the Modern Masters Weekend while trying to clinch a National Champion title!* 
 
 Budisanjaya is no stranger to big events like this though. Just last year at the World *Magic* Cup, he represented Indonesia as one of her team members, winning a World *Magic* Cup Qualifier in the rustic city of Bandung.

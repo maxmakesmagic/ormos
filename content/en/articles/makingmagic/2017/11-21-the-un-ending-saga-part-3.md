@@ -94,7 +94,7 @@ Monkey- has the "Whenever a nontoken creature you control dies" trigger and gran
 
 Host creatures are played just like normal creatures. Creatures with augment, though, may only be played onto host creatures using the augment ability. When you augment a creature, you lay it on top of the host creature such that the metal bars line up, like so:
 
-![](https://media.wizards.com/2017/images/daily/HNAyYGCupb.png)
+![](https://i.ormos.uk/b2/06/b20699fb2e6279791b74b30e7bbbda6d0ca91648366f7ef12400654a32447e2b.png)
 
 Adorable Kitten now becomes Monkey-Kitten. It's a 3/3 that gains you life equal to the result of a six-sided die roll whenever a nontoken creature you control dies. The easiest way to think of it is that the new creature basically has the abilities that are visible. The one exception is that the power and toughness are altered by the augment creature's power and toughness adjustments. Also, artifact host creatures keep their artifact status. That's why the artifact card type appears over to the right so it's not covered up. Creatures with augment that are artifacts make the host creature into an artifact creature. When combined, the creature will have the triggered or activated condition that leads to the effect on the host creature. Any creature with augment can join any host creature, but only a host creature, and only one augment per joining.
 
@@ -134,7 +134,7 @@ You know how in movies there's a moment when a brilliant idea hits the protagoni
 
 Once we had the main mechanics worked out, the next part was trying to nail down how the cards looked. The team really liked the idea that you were physically combining them. We spent a lot of time talking about what we wanted that to look like. Below are two proof-of-concept cards design team member Dan Emmons made to try and demonstrate how we could do this visually.
 
-![](https://media.wizards.com/2017/images/daily/5WoAECfcbB.png)
+![](https://i.ormos.uk/07/af/07afb8de466c41c6b8ec486c96ff8ea56be89ff7c67bc45b35049f9d00d9d4a7.png)
 
 It's interesting that the finished cards are not too far away from Dan's images.
 

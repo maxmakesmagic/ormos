@@ -130,7 +130,7 @@ I'll start by covering Sealed first.
 
 In Sealed Deck, you're going to be handed six packs! They'll look like this:
 
-![MH1 Packs](https://media.wizards.com/2019/images/daily/Jq82TYoPmH.png)
+![MH1 Packs](https://i.ormos.uk/44/2b/442b635f64f8eae4cb8ea3afa648f8a230be946f5432cdb5332207ed90b4b579.png)
 
 You're going to open all of them up and build a 40-card deck out of them. You'll be able to add in as many basic lands as you need. (But *not* as many basic snow lands as you need—you'll have to use what you open to support your snow-matters cards!)
 
@@ -146,7 +146,7 @@ Now here's the really unique part: you'll pass the remaining fourteen cards to t
 
 You'll do this until all the cards in this first round of booster packs is gone. Then you'll repeat this by opening your second booster pack, except you pass to the right this time. Then, for the third pack, it's back to the left.
 
-![Draft Order](http://media.wizards.com/2016/images/magic/draft/MTG_Draft_Order.jpg)
+![Draft Order](https://i.ormos.uk/2c/20/2c202285cf9b84246c5bc40a9d7a730122bf413c66a38cbfe42330fd26f77142.jpg)
 
 It's sort of like building your deck on the fly, and it's really fun! You never know just what is coming next, and your deck takes shape as you pick more cards.
 
@@ -180,7 +180,7 @@ A good "mana curve" of creatures is crucial to a successful Limited deck. ("Limi
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 
@@ -222,7 +222,7 @@ Curious to learn more about how 2HG works and some of the intricacies of play? B
 
 Trying to get the jump on your Modern decks, or just want to draft a bunch? Well, something relatively new to Prerelease is the ability to actually pick up a booster box!
 
-![MH1 Box](https://media.wizards.com/2019/images/daily/MNLPRA6jZ9.png)
+![MH1 Box](https://i.ormos.uk/34/a0/34a0564419b36c9b0b03d0705ad3ba347dba4a052642b88f7c003081d45ffd95.png)
 
 And of course, you'll get your buy-a box \[autocard\]Flusterstorm\[/autocard\] promo, too:
 

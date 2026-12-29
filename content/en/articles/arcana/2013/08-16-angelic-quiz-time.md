@@ -90,7 +90,7 @@ Angels have been part of the **Magic** Multiverse since the earliest of days wit
 * * *
 
   
- ![](http://media.wizards.com/images/magic/daily/arcana/arc1300_warning.jpg)
+ ![](https://i.ormos.uk/08/90/0890780dbdae3740e6471a7c4a2b4ca8783155bc28564760496605f8ca299602.jpg)
 
 **The Mistform Ultimus Disclaimer** – Every time I do one of these quizzes I inevitably get emails and tweets saying how I forget about the changelings and Mistform Ultimus.
 
@@ -167,7 +167,7 @@ Q**4.** How many artists have illustrated Serra Angel on tournament-playable Ser
 
 The correct answer is three versions are tournament legal. Douglas Shuler's original painting was the face of Serra Angel from Alpha to *Fourth Edition* and remains one of the most well known pieces of art in **Magic**. After sitting out *Fifth* and *Sixth Editions*, Serra Angel returned in *Seventh* and *Eighth Edition* with card art by Mark Zug. Then with *Ninth Edition* Greg Staples's painting became the current face of Serra Angel we know.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1300_serraangels.jpg) 
+![](https://i.ormos.uk/4a/da/4ada1aaa8247420bf3e0a395a121af205f846e5e632e79cd075780f164cef4c7.jpg)
 
   
 
@@ -188,7 +188,7 @@ Q**5.** Our final question comes courtesy of my boss Mark Purvis's office. He ha
 
 *(Difficulty: Vorthos++)* 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1300_q5.jpg)  
+![](https://i.ormos.uk/1a/85/1a8577d703861c62702bb5400e6ffe80fab933d66eeaf32abf5b842e1698a2e9.jpg)
 
 [Hint #1](#) - The artist is the very awesome [rk post](https://web.archive.org/web/20130816000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&artist=+[%22rk%20post%22]). 
 
@@ -210,7 +210,7 @@ Q**5.** Our final question comes courtesy of my boss Mark Purvis's office. He ha
 I hope you enjoyed this latest quiz. Please let me know how you do and what you think of this quiz by filling out the form below or messaging me on Twitter: [@TrickMTG](http://twitter.com/trickmtg).
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

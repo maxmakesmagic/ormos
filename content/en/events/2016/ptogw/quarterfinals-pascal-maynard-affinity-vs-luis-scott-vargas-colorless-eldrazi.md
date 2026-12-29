@@ -70,7 +70,7 @@ The two went back and forth, and Maynard eased after Scott-Vargas told him, "I T
 
 These dueling aggro decks make for an even faceoff. Both Maynard and Scott-Vargas said that the match was close, in the both pre- and post-sideboard games. It would come down to the draws and the plays. Scott-Vargas was higher seeded, so he was the first up.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_qf_maynard_lsv.jpg)  
+![](https://i.ormos.uk/47/b5/47b5a6fbd82258ed9fe99befb42efa2a6178cec0c1497ca557e3d5a4be8962ef.jpg)\
 *Pascal Maynard finally broke through into his first Pro Tour Top 8, but Hall of Famer Luis Scott-Vargas waits for him in his first match for Sunday.*
 
 # The Games
@@ -87,7 +87,7 @@ But Scott-Vargas had the answers, and set them up perfectly. Once the plated-up 
 
 The rest of the games would be done with the sideboard. With the revived best-of-five rules, the sideboards are vitally important. For Maynard, it was [Ancient Grudge](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge). Since many of Scott-Vargas's keys to slow Affinity were artifacts—[Chalice of the Void](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void), being paramount—[Ancient Grudge](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) could deliver the decisive blow for the win.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_qf_maynard.jpg)  
+![](https://i.ormos.uk/5f/68/5f680fd25660d88aef9aff5fec97092b4c4cde2711c1d93372ac7cf9a7b148d3.jpg)\
 *Maynard under the Sunday lights.*
 
 On Scott-Vargas's side, the biggest change was [Gut Shot](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot). "If a [Steel Overseer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) lives, I lose," he said. Though the Hall of Famer had famously used [Gut Shot](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) to take the final point away from fellow Top 8 finisher Frank Lepore in the Swiss rounds, its usual role is to kill permanents like the Overseer and [Inkmoth Nexus](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) or [Blinkmoth Nexus](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus).
@@ -110,7 +110,7 @@ The Hall of Famer had [Gut Shot](https://web.archive.org/web/20160207000000/http
 
 Scott-Vargas's first real salvo was a [Pithing Needle](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle). It shut down the Ravager shenanigans before it could really start. And with three—count 'em *three*—[Ghost Quarter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter)s in play, it was unlikely that [Inkmoth Nexus](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) would ever become threatening. Maynard was still driving, but Scott-Vargas was swerving the wheel from the passenger's seat. It was 12-20 in Maynard's favor and Scott-Vargas had two poison counters.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_qf_lsv.jpg)  
+![](https://i.ormos.uk/8e/60/8e602bc2e305c9c6124587b83c512b4b0583423f1648c019b9abc3e337b22594.jpg)\
 *LSV is a household Magic name, and he's reminded everyone why he's in the Hall of Fame this weekend.*
 
 No matter what Maynard did, Scott-Vargas had the right answer waiting every time. Overseer, [Gut Shot](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot); Ravager, [Pithing Needle](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle); Nexus; [Ghost Quarter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter). Even the nigh-unblockable [Signal Pest](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) stared at a [Blinkmoth Nexus](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) on the other side.
@@ -149,7 +149,7 @@ Maynard entered the "stay-alive" phase of his game and gained life thanks to [Va
 
 But two lands later, the [Reality Smasher](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) came. And Maynard's reality smashed in. He fought valiantly, but ephemerally. His death, timely.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_qf_lsvhandshake.jpg)  
+![](https://i.ormos.uk/b8/8e/b88e31880e7d0d627ad05b268093ae952f8ef98a73493cf7869b0b042b3cdff4.jpg)\
 *Maynard was close, but ultimately, it was Scott-Vargas who prevailed in the fifth and final game.*
 
 Luis Scott-Vargas congratulated Pascal Maynard on his first Pro Tour Top 8, hopefully first of many. But for LSV, this Top 8 was his story.

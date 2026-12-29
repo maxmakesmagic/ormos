@@ -62,11 +62,11 @@ render_recovery: []
 ---
 Oko's cooking up a great heist with his crew in [*Outlaws of Thunder Junction*](https://web.archive.org/web/20240405000000/https://magic.wizards.com/products/outlaws-of-thunder-junction), coming to [*MTG Arena*](https://web.archive.org/web/20240405000000/https://magic.wizards.com/en/mtgarena) on April 16 and [local game stores](https://web.archive.org/web/20240405000000/https://locator.wizards.com/) worldwide on April 19, and anyone can get in on the action. Instead of the usual update, *The List* for *Outlaws of Thunder Junction* (OTJ) includes cards from [*Special Guests* (SPG)](https://web.archive.org/web/20240405000000/https://magic.wizards.com/en/products/outlaws-of-thunder-junction/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products&cigset=SPG) and [The Big Score (BIG)](https://web.archive.org/web/20240405000000/https://magic.wizards.com/en/products/outlaws-of-thunder-junction/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products&cigset=BIG).
 
-![Special Guests expansion symbol](https://media.wizards.com/2023/images/daily/mfXfUbpcYYQ.png)
+![Special Guests expansion symbol](https://i.ormos.uk/f6/50/f65068babc2abaf06607a95f0b4e082b0bd0eebd0fb2488e3973543297348899.png)
 
 SPG Expansion Symbol
 
-![The Big Score expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_big_em8rssuuuv8d.png)  
+![The Big Score expansion symbol](https://i.ormos.uk/54/83/5483ef5dfea8651541a3a314aef5dd3a167986c439365488cc9b4b9101c99ec3.png)\
  BIG Expansion Symbol
 
  
@@ -81,7 +81,7 @@ On *MTG Arena*, a card from The Big Score may replace the mythic rare in *Outlaw
 
 ## Preorder Now!
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240405000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/Q0IT0FBOU) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240405000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/Q0IT0FBOU)
 
 * * *
 

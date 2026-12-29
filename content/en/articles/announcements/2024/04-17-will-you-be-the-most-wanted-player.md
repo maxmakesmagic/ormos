@@ -60,7 +60,7 @@ archive_source:
   sha256: da81d704d2e5e405bd802269bad17bba88972ec013e12a49138dd0f5dd189a86
 render_recovery: []
 ---
-![Most Wanted Player Graphic](https://media.wizards.com/2024/images/daily/en_QRcLbcrAFU.jpg)
+![Most Wanted Player Graphic](https://i.ormos.uk/d8/13/d81301dcf24424e4813c29f93c6bac79ce3548b0a2d10c1ad86e73c507888b70.jpg)
 
 ## Will You Be the Most Wanted Player in Thunder Junction?
 

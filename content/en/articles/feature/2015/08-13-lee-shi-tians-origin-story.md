@@ -73,7 +73,7 @@ He is also a championing force behind Team MTGMintCard, one of the breakout team
 
  
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_lee.jpg)  
+![](https://i.ormos.uk/84/22/842249989eb7fa3d7a52f9237412e2c6a24d3a7419c8db359f61ee925ff9e999.jpg)\
 *2015 World Championship Competitor Lee Shi Tian*
 
  

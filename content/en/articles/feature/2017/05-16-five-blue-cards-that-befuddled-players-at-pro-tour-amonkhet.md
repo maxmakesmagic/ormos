@@ -72,7 +72,7 @@ The Pro Tour is home to the world's best *Magic* players, and the mastery on dis
 
 To get an idea of exactly which blue cards stood out, I went to the authority: Shaheen Soorani. The expert on control decks and blue cards in general, Soorani is a widely trusted source on the world of blue spellcasting.
 
-![Shaheen Soorani](http://media.wizards.com/2017/images/daily/FEAT20170516_Soorani.jpg)
+![Shaheen Soorani](https://i.ormos.uk/08/de/08ded7ef574b71e1118b654d65686bcf95e3e4b83502d77d407ea8c3213d7d28.jpg)
 
 Shaheen Soorani
 

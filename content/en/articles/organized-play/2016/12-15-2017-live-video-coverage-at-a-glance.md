@@ -99,9 +99,9 @@ Keep your eyes peeled in January for an even bigger announcement, but in the mea
 
 With *Aether Revolt* previews trickling out now and more to come, now's a great time to show off what you can get from a Grand Prix prize wall starting at Grand Prix Louisville. Take a look at the art for this one!
 
-![](http://media.wizards.com/2016/images/daily/t4ifxzpq5v_A.jpg)
+![](https://i.ormos.uk/fd/da/fddaa9df11bb856af4093d8e72a8ccb1ce44766a24929b8608eaa340b0751b29.jpg)
 
-![](http://media.wizards.com/2016/images/daily/t4ifxzpq5v_B.jpg)
+![](https://i.ormos.uk/0d/ce/0dce0f4145a8f40b78519bba46bbe6f6deb1e67688f102c399effb92e97eb96e.jpg)
 
 In fitting fashion, the Grand Prix T-shirt continues its very heavy metal look and feel with the [Master of Metal](/en/articles/feature/2016/12-05-aether-revolt-packaging-promos-and-planeswalker-decks) himself.
 

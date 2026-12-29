@@ -52,4 +52,4 @@ archive_source:
   sha256: d1abd55d1d3020035b684a049096e3bec8993982a75b7ca944838c59369aa0fe
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/events/gptai16/gptai16_timeline-b.jpg)
+![](https://i.ormos.uk/4b/a6/4ba6c1c3f891d6710a4de86f8f1b37140f1aa9ea76a002f5fe57d157f498779a.jpg)

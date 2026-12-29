@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Standard Super League kicks off Season 2 tonight, and it should be fun to see what these twelve competitors do with the current wide-open Standard format.
 
-![](http://media.wizards.com/2015/mtgo/SSL2%20W1%20Schedule%20graphic.jpg)
+![](https://i.ormos.uk/9f/80/9f80dbe41e72089fbaabbe9398069f50b8d32c16127ea106209dee5ee25b8c02.jpg)
 
 * * *
 
@@ -79,12 +79,12 @@ Andrew Cuneo's innovative [Sphinx's Tutelage](https://web.archive.org/web/201508
 
 Meanwhile, congratulations to, well, me for winning the Vintage Super League with [Grixis Pyromancer](/en/articles/magiconline/2015/07-07-vintage-super-league-decklists#Buehler).
 
-![](http://media.wizards.com/2015/mtgo/VSL%20Final%20Bracket.jpg)
+![](https://i.ormos.uk/78/e7/78e7c9c894795c1ac63d79994833d99d4cd92167abb33166612646b0ce311086.jpg)
 
 Losing Round 1 meant I had to win the maximum possible number of matches to come out on top of the double-elimination bracket, including four matches on the final show. Pulverize was probably my MVP, as bringing two in out of the sideboard (along with four [Ingot Chewer](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ingot+Chewer)s and an extra Mountain) allowed me to beat both the Shops decks I ran into. Cabal Therapy is also a fun card to play with, and I do recommend the deck to any Vintage players who like interaction and decision-making.
 
 I will be joined by Eric Froehlich and Chris Pikula in this fall's Super League Championship. Tom Martell also qualified for the LCQ that will immediately precede the SLC. But now it's time to see who can succeed in Standard. Tonight should be great!
 
-![](http://media.wizards.com/2015/mtgo/SLC_Teaser_Final.jpg)
+![](https://i.ormos.uk/f6/87/f68799e5e17089f3250c2668705a26841f289f7b213a4c458df5a6f578d9e36a.jpg)
 
 For more information about *Magic Online*, please visit [mtgo.com/signup](http://mtgo.com/signup).

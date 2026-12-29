@@ -74,7 +74,7 @@ The two are consummate teammates with a history of success [when working togethe
 
 Matt Severa is a fixture of the Madison scene that has [produced many of the game's all-time greats](/en/events/2016/gpmil16/matt-severa-three-time-champion-and-madison-mainstay), and now the rest of the world is getting to know him as well.
 
-![](http://media.wizards.com/2016/events/gpmil16/Severa-playing2.jpg)
+![](https://i.ormos.uk/17/e9/17e966bb20332f90f9d312c337d9b09254192265781afddd64be459e0bdfd022.jpg)
 
 Severa notched a victory in Denver last weekend, picking up his record-tying third trophy of 2016 after winning the previous two titles at team events. He continued the hot streak in Milwaukee, leading the pack with a perfect Day 1 run that extended his Grand Prix winning streak to an astounding 19 matches. The Madison native's run through the tournament was a testament not just to the continuing dominance of players from the *Magic* hotbed, but a statement that leaves no doubt that he's a force here to stay.
 
@@ -84,7 +84,7 @@ Severa notched a victory in Denver last weekend, picking up his record-tying thi
 
 East-West Bowl is one of the biggest team success stories of last season, with every player achieving either Gold or Platinum status in the Pro Players Club. And they're off to a great start this season, which became increasingly clear as Grand Prix Milwaukee began to close toward the Top 8.
 
-![](http://media.wizards.com/2016/events/gpmil16/m_ewb_photo2.jpg)
+![](https://i.ormos.uk/f1/cc/f1cce5a58c28215c492c0f51e4b99ad1850a8bdaae428ff571f7510fe17a3775.jpg)
 
 Ari Lax, Eric Severson, Benjamin Weitz and Brandon Fischer all advanced to the elimination rounds of the event, and Brandon Fischer made it all the way to the finals before falling in a hard-fought three games. The dominance of the team was another demonstration of just how potent this group has become.
 
@@ -110,4 +110,4 @@ But there's a reason we play the games, and Carter played them the best. His bla
 
 Congratulations to Steve Carter, the 2016 Grand Prix Milwaukee champion!
 
-![](http://media.wizards.com/2016/events/gpmil16/m_winner_photo2.jpg)
+![](https://i.ormos.uk/00/73/0073cb8f820196ab7e09fce68b79f691df9e22f81d1275a45d106058064ec3be.jpg)

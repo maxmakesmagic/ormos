@@ -131,7 +131,7 @@ Prerelease Events, like those that happened worldwide this past weekend for *New
 
 Something tells me the story isn't really over.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf142_marrow.jpg) 
+![](https://i.ormos.uk/fe/fa/fefad79e83da5ba51103b8ebbd20ecb71b5f0e5ee1b38fa06ab46467e7ea2681.jpg)
 
   
 
@@ -153,7 +153,7 @@ I'll get back to Praetors in a moment. First, let me share a way to play that so
 
 With five Praetors, five colors, five flavors of Phyrexian fatty all in one deck, Rainbow Stairwell is an excellent way to—
 
-![](http://media.wizards.com/images/magic/daily/sf/sf142_anatomist.jpg) 
+![](https://i.ormos.uk/a5/fd/a5fd8cb5762ba8a648faf2dbf68b19a66ea49f02825495a17c653f0a60f58cdc.jpg)
 
   
 
@@ -171,7 +171,7 @@ Now we're cooking with glistening oil! The truth is that Rainbow Stairwell is as
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf142_engine.jpg) 
+![](https://i.ormos.uk/99/06/99060e6cc2f0b9a831ab33acfe5e1761509c955f69241d25fb733a959867f76f.jpg)
 
   
 
@@ -186,7 +186,7 @@ Since we're going to have a much higher average casting cost across the deck I w
 
 While Wurmcoil Engine won't be fixing my mana, it is a powerful Phyrexian card that's also easy to cast. The rest of the colorless cards are everything I'd want to see in a deck of big spells and bigger aspirations; you can certainly pick from a variety to suit your tastes.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf142_urabrask.jpg) 
+![](https://i.ormos.uk/5f/06/5f06fbaf20ca4a0a613b8d625a9b94c7adbebe369b25d186110822ed9aa0a672.jpg)
 
   
 
@@ -201,7 +201,7 @@ Red has the cheapest Praetor, but also comes with a bevy of beautiful options.
 
 Red is a pretty spiffy color for us, providing a combination of beef and burn to create a melding of something delicious. The hidden all-star here is Fiery Fall: it's not only a spell that kills creatures—handy—but also a mana fixer helps us find exactly the land we want. Neat!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf142_vorinclex.jpg) 
+![](https://i.ormos.uk/cf/37/cf37bb9c83cc8c9d547703549ff01bd7ace7a0cadb7482c9913695857fb3e023.jpg)
 
   
 
@@ -216,7 +216,7 @@ Green has a lot of amazing options for us to try out, too:
 
 A natural at color fixing and land fetching, green helps patch up where artifacts left off while providing the Praetor with the best mana ability ever, hands down. But I'll admit it here: I cheated with Krosan Tusker, as I'll almost never actually play it as a seven-mana beat stick and instead cycle it away.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf142_elsh.jpg) 
+![](https://i.ormos.uk/d7/d9/d7d94e2d96ae57eb6bdc7bc009b197bd704617909f0a9e45a90336ae4e272591.jpg)
 
   
 
@@ -231,7 +231,7 @@ White is where choices start to get very interested and a little esoteric:
 
 Choices get a little slimmer as the converted mana cost rises, but white has some of my favorite cards to cast, like Miraculous Recovery and Chant of Vitu-Ghazi. Bringer of the White Dawn is a strange fellow: without an assortment of artifacts, what are we returning?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf142_sheoldred.jpg) 
+![](https://i.ormos.uk/3a/3e/3a3e8fdd203dd521f5c3d4ec786888745a0f6fa9508a9745276d15683bdb06e3.jpg)
 
   
 
@@ -246,7 +246,7 @@ Choices get a little slimmer as the converted mana cost rises, but white has som
 
 The reason I set black to rise up to converted mana cost 10 is just so I had an excuse to put Curse of the Cabal into a new deck. It's a card I've enjoyed seeing create various degrees of finagling in multiplayer, and here among the Phyrexian Praetors is should be no different.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf142_jin.jpg) 
+![](https://i.ormos.uk/fd/9f/fd9f202e609e5b0272b7a23bbdac039bc70438bcdd682f7e6007b861003b7f87.jpg)
 
   
 
@@ -355,7 +355,7 @@ And whether you're planning to pick up just a few packs or entire boxes of *New 
 
 Not long after *Alara Reborn* was released, the players around my local game store decided to get down Stairwell style but using a multicolor-permitting approach. Like everyone else, we also adapted Rainbow Stairwell to our desired purposes.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf142_alara.jpg) 
+![](https://i.ormos.uk/35/16/3516e1f6ebc2377f3dcbf6726aed2762fd5cd1d1f264e6f638f8d470cd65f717.jpg)
 
   
 

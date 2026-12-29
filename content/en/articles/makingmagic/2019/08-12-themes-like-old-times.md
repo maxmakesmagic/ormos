@@ -116,7 +116,7 @@ Part of what makes a theme shine is when it's interwoven into every aspect it ca
 
 Whenever Lora and I are planning a new party with a theme we haven't done before, the first thing we do is figure out how to apply it to all the different aspects. For instance, Lora is in charge of food. She approaches every party with the attitude of "How can I choose my food such that it reinforces what the party is about?" If it's our annual Big Football Game party, she's thinking about what food you associate with football. Some of it might be things that would be served in a stadium. Other items might be things that can be shaped accordingly. (One of the staples is a cheese log shaped like a football.) Others might be of certain colors that tie into who's playing that year. The key is she always approaches the menu by thinking about the theme. That doesn't mean, by the way, that she isn't also thinking about what will be enjoyable to eat, but it's tempered by thinking through the lens of the theme.
 
-![Fire Flower](https://media.wizards.com/2019/images/daily/MM2019MM0812_Fire-Flower.jpg)
+![Fire Flower](https://i.ormos.uk/de/bd/debde53b8e2fadb32b76e21073d6e33e8ca73d10e4ff281c3a475eee14863767.jpg)
 
 While Lora is in charge of the food, I'm in charge of the entertainment. One of the staples at our parties are "paper games" (aka theme puzzles for people to solve, often working in groups). The puzzles are always tied to the theme of the party (I have one for you to try at the end of this article) and are connected to a prize wall of themed prizes for those that score the best at the games. If it's one of our bigger parties, I'll also plan a live event. The most famous of these is the live game show I do at our annual holiday cookie party. In it, teams of two enter and each round is a different holiday-themed game or challenge that two teams face off in. You might be playing a drawing game with words related to holiday specials, trying to guess holiday songs barked by dogs, or perhaps be the team that can get more holiday cookies stuffed into your mouths.
 
@@ -146,7 +146,7 @@ Another similarity between our parties and *Magic* sets is that we're often call
 
 The trick here is understanding how revisiting themes can be strengthened by playing into the familiarity the audience already has. Let's start by talking about a few of our parties. This December will be our 24th annual holiday cookie party. The center of the party is a cookie decorating component. We prebake the cookies in all sorts of fun shapes (many holiday themed, but not all, as people love finding ways to add holiday motifs to unconnected items) and put out icing and a huge amount of cookie decorations. People can then put their cookies on a platter to be voted on at the end of the party with the winner earning a prize.
 
-![Cookies](https://media.wizards.com/2019/images/daily/MM201900812_Cookies.jpg)
+![Cookies](https://i.ormos.uk/8a/ea/8aea5420248e198336c608deaf551738a1b25c35f8220325fcffa531b00cef49.jpg)
 
 In addition to the cookie making and contest, the holiday cookie party has a lot of traditions:
 

@@ -48,7 +48,7 @@ Every journey has to start somewhere, and here at Grand Prix Minneapolis, it beg
 
 McLaren's first challenge in the tournament is Sean Ryder, who has brought UWR Twin to Minneapolis this weekend. This is a deck that McLaren is incredibly familiar with, having defeated Tim Rivera's version of the deck in a close three-game match in the Quarterfinals of Pro Tour *Born of the Gods*. The deck apparently made an impact on McLaren, as it is his weapon of choice for this weekend as well.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/kothr4.jpg)
+![](https://i.ormos.uk/00/f6/00f6a08870391571129703cedba8b9da9296bfd3f4de4691f504207537890091.jpg)
 
 *King of the Hill Shaun McLaren takes on his first challenger of the weekend, Sean Ryder, in a UWR Twin mirror match!*
 

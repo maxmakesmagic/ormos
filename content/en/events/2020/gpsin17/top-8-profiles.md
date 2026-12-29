@@ -58,7 +58,7 @@ After surviving nine rounds of Sealed Deck and six rounds of Booster Draft, thes
 
 ### Yam Wing Chun
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_1YamWingChun.jpg)
+![](https://i.ormos.uk/11/71/117163f2988d6af7d018c2b3cde93b7f4d4284d1f88b13d231aaae19810ad29d.jpg)
 
 **Hometown:** Hong Kong
 
@@ -88,7 +88,7 @@ Bought 100 copies of [Hazoret the Fervent](https://web.archive.org/web/201712170
 
 ### Tomoharu Saito
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_2TomoharuSaito.jpg)
+![](https://i.ormos.uk/5f/75/5f753ccb5ebde0daa4ce1e4e7bface9a4fd025b3a711d521987c1dc97dcfcd3e.jpg)
 
 **Hometown:** Tokyo, Japan
 
@@ -108,7 +108,7 @@ Chapman, please help!
 
 This is not an *Ixalan* card but the Japanese community said that my 9-0 photo looked like [Hooting Mandrills](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooting+Mandrills). (Editor's Note: At Saito’s suggestion, we created a visual for your viewing pleasure.)
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_SaitoHootingMandrills.jpg)
+![](https://i.ormos.uk/f4/58/f458c6244b05dcce065ffec3f740d32b4d73d685d55620a483edfae406147d5e.jpg)
 
 **What was your favorite memory of the weekend?**
 
@@ -122,7 +122,7 @@ Many, many applications came in when I was building Team Hareruya Hopes and we h
 
 ### Kenta Harane
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_3KentaHarane.jpg)
+![](https://i.ormos.uk/05/5d/055d21a7b311b3f360cefbeb802178e363822a5d67fd39ff26cd3cf54589a931.jpg)
 
 **Hometown:** Tokyo, Japan
 
@@ -152,7 +152,7 @@ Winning the World *Magic* Cup.
 
 ### Lim Zhong Yi
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_4LimZhongYi.jpg)
+![](https://i.ormos.uk/14/dc/14dcce69db48e977993fb269b34de1f2851366d5419552d8f6c8044e994e59e3.jpg)
 
 **Hometown:** Singapore
 
@@ -182,7 +182,7 @@ I attended the World *Magic* Cup and I loved the beautiful beaches of Nice, Fran
 
 ### Gu Rong
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_5GuRong.jpg)
+![](https://i.ormos.uk/06/72/06727c31083ea7ef01fbf495683b4c7306b539cdeb76d7c06e4f09508c45af8d.jpg)
 
 **Hometown:** Yancheng, China
 
@@ -212,7 +212,7 @@ My best moment of the weekend and of 2017 was the same. I am a super fan of Kelv
 
 ### Pan Minxing
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_6PanMinxing.jpg)
+![](https://i.ormos.uk/26/ea/26eafad442c9a85767a0169dd42946b92f57857653594531e1dcef8438926c73.jpg)
 
 **Hometown:** Guangzhou, China
 
@@ -240,7 +240,7 @@ I want to thank all my friends and the community of Freedom Card Shop and Kejin 
 
 ### Shuhei Nakamura
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_7ShuheiNakamura.jpg)
+![](https://i.ormos.uk/16/b3/16b3a6c1db456be927977de247268e184ad084712bfe6f650bcedde171ea3dd6.jpg)
 
 **Hometown:** Tokyo, Japan
 
@@ -270,7 +270,7 @@ I'm really happy that the National Championship is back!
 
 ### Jefferson Lee
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_8JeffersonLee.jpg)
+![](https://i.ormos.uk/23/4a/234abb81b1b5a69b796b4bdf5867b98769c3fecd30ba3fa603de622be9446fef.jpg)
 
 **Hometown:** Manila, Philippines
 

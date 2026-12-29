@@ -92,7 +92,7 @@ render_recovery:
 You approach an unmarked door.
 
   
-![](http://media.wizards.com/images/magic/daily/rc/rc201_cellar.jpg)
+![](https://i.ormos.uk/91/fe/91fe422f47b5ec3f48e3695ee1faed830d6558d3d3e1502b67711d98a2e339ee.jpg)
 
 Cellar Door | Art by [Rob Alexander](https://web.archive.org/web/20120626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Rob+Alexander%22%5D)
 
@@ -103,7 +103,7 @@ Open it!
 
 The door budges slightly. Your spine prickles as you hesitate. It's heavy and difficult to open, like it hasn't been opened in years—or perhaps was once sealed shut. A glow emanates from within.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc201_door.jpg)
+![](https://i.ormos.uk/3f/14/3f1433b40418db0226cbc934eadd5120d6fce798ea690eb8797c3ae22362e92b.jpg)
 
 [Door of Destinies](https://web.archive.org/web/20120626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies) | Art by [Larry MacDougall](https://web.archive.org/web/20120626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Larry%20MacDougall%22%5D)
 
@@ -120,7 +120,7 @@ And then... And then...
 
 *Nothingness.*
 
-![](http://media.wizards.com/images/magic/daily/rc/rc201_6pvksot0dk.jpg)
+![](https://i.ormos.uk/2a/a2/2aa273d34453db8b4e42699d10a9ea440dfe4677ace2857da803177faed4bdaa.jpg)
 
 [Door to Nothingness](https://web.archive.org/web/20120626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness) | Art by [Svetlin Velinov](https://web.archive.org/web/20120626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -204,7 +204,7 @@ First, an aside. There are a lot of ways you could start a deck like this. I sus
 
 I'm a man of principle.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc201_0m94rvw5gt.jpg)
+![](https://i.ormos.uk/40/aa/40aaec65737f42296633f6e95d4d189794443ebb021109d3e6c655395a92e354.jpg)
 
 Magmaquake | Art by [Gabor Szikszai](https://web.archive.org/web/20120626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Gabor%20Szikszai%22%5D)
 
@@ -256,7 +256,7 @@ I definitely would like at least one two-mana accelerator in my deck. While the 
 
 Some two-mana card drawing is definitely on the list for this deck. However, the final version is unlikely to have eight slots just for two-mana card drawing. While normally I feel like [Desperate Ravings](https://web.archive.org/web/20120626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ravings) is the superior card, some mix of these spells is likely optimal for two reasons.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc201_think.jpg)
+![](https://i.ormos.uk/21/49/2149f0519b6b77a0e8b2f1717d933e1d14586d965b2ab137bdf437cd355dd102.jpg)
 
 [Think Twice](https://web.archive.org/web/20120626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) | Art by [Anthony Francisco](https://web.archive.org/web/20120626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Anthony%20Francisco%22%5D)
 

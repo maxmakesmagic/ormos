@@ -144,7 +144,7 @@ render_recovery:
 
 War. War never changes. And from the mix of crafty veterans and green recruits who made it to the Prerelease events I was at this past weekend, the war is just beginning.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_10.jpg) 
+![](https://i.ormos.uk/f4/f5/f4f5b47aabafffe30dcfc38eea7db2da691f03c8ab660992ef42db1d8d774513.jpg)
 
   
 
@@ -152,7 +152,7 @@ I don't need to tell you that playing **Magic** is fun: that fact is obvious tha
 
 Fair is a word that carries a strong meaning. What's "right, and correct, and true" varies by your perspective. From the funkiest of smatterings of everything cool to the most rigid and organized of orchestrations, decks of all types took to the tables and laid siege upon each other. The opening salvo of [the ongoing war effort](/en/events/2011/warleague-mbs/mirrodin-besieged-war-league) hammered all across the world this past weekend.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_cross.jpg) 
+![](https://i.ormos.uk/90/ad/90ad055553688e090e63ff0b1ba73b8f9559115c3ef49e5b843b300dafff3e17.jpg)
 
   
 
@@ -164,7 +164,7 @@ While the Prerelease Events I attended were awesome for me what I'd like to do t
 
 If you headed to a local Prerelease then this won't be any surprise to you: there were free trinkets to be had. My slot involved giving out what seemed like an endless supply of posters (It wasn't!), some [delicious beverages](/en/articles/arcana/2009/07-14-magical-jones-soda), neato double-sided boxes, and some spin-*up* dice that reached an apropos skull-and-crossbones conclusion at 10.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_01.jpg) 
+![](https://i.ormos.uk/dc/59/dc59277c68a13c85e8d5dbd4cf495b18e0147683e019b9eff336ba7850d5c603.jpg)
 
   
 
@@ -181,7 +181,7 @@ And like any gathering of players for opening packs, sometimes we're reminded wh
 
 It virtually never happens. It's often whispers and hearsay; all second hand. It's certainly never happened to me. But the memory of opening a few booster packs and finding my first "I really wanted this!" spell (at the time, *Saviors of Kamigawa* and Twincast) had been utterly and completely replaced by that streak of rips.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_pileofcards2.jpg) 
+![](https://i.ormos.uk/31/8a/318a5c6112129194dc7f26a088d5c141df2f8c7c7d2c5452305b6a25aab2b30e.jpg)
 
   
 
@@ -250,7 +250,7 @@ Phyrexian through and through, I aimed to (and did!) infect quite a few fellow p
 
 I mean, I'm living the dream and *anything* happened all day long. Like, for instance, playing against Ryan.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_13.jpg) 
+![](https://i.ormos.uk/1f/f0/1ff05148ad0d65a168e79f752fe8878a9d9fbcf3b3f894e900ae462c775bfc48.jpg)
 
   
 
@@ -264,7 +264,7 @@ One of the cool features from the weekend that I hope comes back for future even
 > *   *All Becomes Phyrexia* – Proliferate four or more players and/or permanents at once.
 > *   *Experienced* – Enter into more than one event.
 
-![](http://media.wizards.com/images/magic/daily/li/li111_poison.jpg) 
+![](https://i.ormos.uk/9b/36/9b361e8366b0704571c1c4b9a7b7f82aefd85d97a9196f6446da490f317f7f99.jpg)
 
   
 
@@ -274,7 +274,7 @@ What can I say? I really like Prereleases. While I certainly plan to *Join the F
 
 While it might take some more open-ended deck construction to feature regularly I know it's possible in sealed.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_15.jpg) 
+![](https://i.ormos.uk/ec/72/ec722dc6ce0a02f8346659311baa318f5e84216c7308596eeb5499b6dd7c48c6.jpg)
 
   
 
@@ -346,13 +346,13 @@ If you happen across a grand gaggle of **Magic** players (and "gaggle" is the gr
 
 And if you're Mark Tedin, thanks again for bearing it out not going cross-eyed.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_03.jpg) 
+![](https://i.ormos.uk/8f/c5/8fc5d965f4026f6e6245916c7cc3092455b7e5b5a46ddc1d40320c2bff0aaeac.jpg)
 
   
 
 The line for our featured artist was out the door for the better part of the *entire day*. It turns out that when you're quite the [historic and prolific](https://web.archive.org/web/20111220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?page=0&action=advanced&artist=[%22Mark%20Tedin%22]) artist in **Magic** there may be a few fans who'd like to stop in. Including myself.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_04.jpg) 
+![](https://i.ormos.uk/db/3a/db3a517957c24f9c997ab1b2bc758e9b317125df8edc766b26d619cc761144e6.jpg)
 
   
 
@@ -360,13 +360,13 @@ In a brief, fleeting lull, Mark was kind enough to "doodle something" as per my 
 
 But that wasn't the only art floating around. David was a card-carrying member of the Black Sun's Zenith Club.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_14.jpg) 
+![](https://i.ormos.uk/89/ac/89ac0109611dd7720ddf8d6f2a601310aa7f0126772d4c96bd82ad6a35bddc61.jpg)
 
   
 
 While packing the stifling heat of a black sun's rays of doom was certainly enough cause for concern it was a slightly different piece of paper that had me smiling.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_17.jpg) 
+![](https://i.ormos.uk/64/2e/642ea29c99e7f42ae48b6230faf8019ce1da2759c89e1d21f771f6a071073963.jpg)
 
   
 
@@ -384,7 +384,7 @@ My luck was just a flash in the pan.
 
 But I noticed something awesome: even the most stalwart and dedicated of competitors were *genuinely enjoying* duking it out for faction bragging rights. From Prerelease regular and very young gun Sebastian (who took to the Mirran side and tore me up with a shiny, cross-faction foil Bonehoard and Hero of Oxid Ridge) to travelled-to-Amsterdam-and-back Ian (another Mirran, one who applied the laser beam of the Red Sun's Zenith to my face), everyone I saw was excited.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf128_11.jpg) 
+![](https://i.ormos.uk/0b/7e/0b7eba0b0e4fa88c7fe0a1dc5755209ac3f103be7526b363fb5fd26541519df6.jpg)
 
   
 

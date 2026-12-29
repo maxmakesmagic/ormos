@@ -93,7 +93,7 @@ This week's update is going to take two different looks at one shiny new format.
 
 Plus, a look at the decks deck that is tearing up M11 Standard at the National Championships level. Get ready to dust off those Titans! (Maybe even [Frost Titan](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan)s!)
 
-![](http://media.wizards.com/images/magic/daily/td/td101_chart1a.jpg)  
+![](https://i.ormos.uk/ad/a6/ada61f964a669685a24704c39dd694a305d69bd5f0d7cd1d8a8fa97825ca8901.jpg)
 
 Jund
 
@@ -168,7 +168,7 @@ Well, it looks like we *don't* exactly have a new best deck or anything; Jund oc
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td101_graveAndFriends.jpg)  
+![](https://i.ormos.uk/1e/7a/1e7a19016b5f295329a7df127bcb8ecb233ec6b1fb76bd2f705d6f7d5a908e3e.jpg)
 
 Lee's deck features a trio of [Grave Titan](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan)s where we might expect to see [Broodmate Dragon](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) or [Siege-Gang Commander](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander). [Grave Titan](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) makes more power than [Broodmate Dragon](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon), and across more bodies. Attacking once gives you *14* power over five bodies. Don't forget that this is a *black* creature; you know, more-or-less unkillable.
 
@@ -488,7 +488,7 @@ Naya Fauna Shaman
 
 This deck is a fine integration of a format-defining new card into an existing, already excellent, shell.
 
-![](http://media.wizards.com/images/magic/daily/td/td101_fauna.jpg)  
+![](https://i.ormos.uk/a1/02/a1026bd18c7e7ffecf823861ea4b2ab0fac63c0610f48b684d7aba5953710661.jpg)
 
 [Fauna Shaman](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) may be M11's single greatest threat presented to the already dominating White-Blue decks. Coming down on the second turn, it is not only an aggressive Bear (not that anyone would Grizzly or Runeclaw their way across the Red Zone on the third turn under most circumstances), but a card advantage engine. Unchecked, [Fauna Shaman](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) is going to fetch (and pitch) [Vengevine](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)s. Straight to the graveyard. You can get more and more [Vengevine](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)s for more and more card advantage out of the graveyard (and more and more immediate—hasty—damage). Plus, [Vengevine](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) can come out in style! You can go and get [Bloodbraid Elf](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) ... which in this deck flips all but a few cards for immediate [Vengevine](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) re-buy-ness.
 
@@ -671,9 +671,9 @@ A lack of M11 is not going to be a problem for the next crop.
 
 But before we get to some more recent National Championships winners, let's take a moment to tip our collective beanies and fedoras to Finland National Champion Jani Lindroos whose main is two [Deprive](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive)s, an [Everflowing Chalice](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice), one [Baneslayer Angel](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)—and, shockingly, four [Mana Leak](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)s—different from Wescoe's deck.
 
-![](http://media.wizards.com/images/magic/daily/td/td101_chart2.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td101_chart3.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td101_chart4.jpg)  
+![](https://i.ormos.uk/46/05/46051e8fc916e51b5de05d0a21cc6e61e037a795f0f06146ac381e20291b3279.jpg)\
+![](https://i.ormos.uk/64/c6/64c640bc51ae8d41818d87b411abb45b0f5e18f071e68732f8fb021dfc6fa6fa.jpg)\
+![](https://i.ormos.uk/7f/8f/7f8fb81797c4b98e77d327f013cde239d4f659be9978ab7767faf2bdb0164d7c.jpg)
 
 <section class="archive-deck" data-deck id="adam_wittons_red-green_valakut">
 <h2>Adam Witton's Red-Green Valakut</h2>
@@ -923,7 +923,7 @@ Turn three: [Jace Beleren](https://web.archive.org/web/20100729000000/https://ga
 
 Now, often you will be loathe to spend the last counter on your Jace, and actually deign to help the opponent draw a card ... but when you have [Sun Titan](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan), turn six goes like this:
 
-![](http://media.wizards.com/images/magic/daily/td/td101_sunAndJace.jpg)  
+![](https://i.ormos.uk/0f/39/0f39fcdbf00df00f6407134a967bbf92e4dcce0a070a908c788d690b6aa6aeba.jpg)
 
 Turn six: [Sun Titan](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan); re-buy [Jace Beleren](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) at loyalty 3; rinse, repeat.
 
@@ -939,7 +939,7 @@ Parez glued the two [Deprive](https://web.archive.org/web/20100729000000/https:/
 
 Every mage added counterspells of some stripe to his sideboard.
 
-![](http://media.wizards.com/images/magic/daily/td/td101_3Cards1.jpg)  
+![](https://i.ormos.uk/38/c5/38c510609351a49df04470489c7eaea7f4537b5e9350c08b66d69b352a83c943.jpg)
 
 Here's the thing: Once you start adding [Mana Leak](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) to the mix, counterspells start getting cool. You don't necessarily want to play them without a flexible counter ([Flashfreeze](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze) isn't very good against Vampires, [Essence Scatter](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) is just one of the cards you are going to end up pitching to [Blightning](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning), whereas [Negate](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) isn't going to save you from any of the format's awesome creatures), but once you have one, it might make sense to start building redundancy into your deck list. Heck, Wafo-Tapa had *nine*, including a much-maligned [Cancel](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)!
 

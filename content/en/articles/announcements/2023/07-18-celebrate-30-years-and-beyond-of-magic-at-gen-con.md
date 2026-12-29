@@ -74,7 +74,7 @@ Join our friends at Pastimes in Hall B to play the trading card game phenomenon,
 
 It's also [*Commander Masters*](https://web.archive.org/web/20230718000000/https://magic.wizards.com/en/products/commander-masters) release weekend! Is there a better way to celebrate the launch of the latest *Magic* set than by playing Commander matches at Gen Con all weekend long? We can’t think of one! 
 
-![Commander Masters Key Art](https://media.wizards.com/2023/images/daily/8KAda22cWpB5.jpg)
+![Commander Masters Key Art](https://i.ormos.uk/db/d0/dbd09f18f4d077881917afa44bb8827496e7d6345292392d7b9c14944a6c93ca.jpg)
 
 Like a more competitive *Magic: The Gathering* experience? We’ve got plenty of events for you. The Gen Con Championship is this weekend, and there will be qualifying events to join Thursday through Saturday. It all leads up to the finals on Sunday, where the winner takes home some amazing prizes—including one sealed Italian language *Legends* Booster Display box!
 

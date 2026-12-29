@@ -61,7 +61,7 @@ render_recovery:
 ---
 2,058 players had entered the tournament in total, but only thirteen of them escaped the first day's eight rounds with perfect records of 8-0: Arthur Brocsko, Matic Penko, (20) Márcio Carvalho, Malte Smits, Kim Ströh, Florian Koch, Davide Cappiello, and Mehdi Chelil (pictured below, left to right) as well as Leonardo Dalmasso, Julien Henry, Vjeran Horvat, Raul Vallejo, and Ricardo Sanchez (not pictured).
 
-![](http://media.wizards.com/2018/events/gplyo18/LYO_8-0decks.jpg)
+![](https://i.ormos.uk/a7/c8/a7c89e6c5705c16ca1584513216d9209ac64b9450572f76ea192e2ff159423db.jpg)
 
 Burn, Lantern, Tron, and Mardu Pyromancer each were played by two of them, but singletons of White-Blue Control, Abzan, Grixis Death's Shadow, Titan Breach, and Jeskai Breach still brought the total to nine different archetypes represented!
 

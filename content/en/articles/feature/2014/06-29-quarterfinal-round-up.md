@@ -67,7 +67,7 @@ A lot was at stake for the eight chosen players that shuffled up for their quart
 
 Ivan Floch (SVK) vs. Timothée Simonot (FRA)
 
-![](http://media.wizards.com/2014/events/gpmil14/QF_Simonot-Floch.jpg)
+![](https://i.ormos.uk/8c/95/8c95e68898b85937aaa5b9b776810f970ebc86d17dd30207d7cad0d4562bd682.jpg)
 
 The first match to finish was the one with the fastest deck. Although not quite in the fashion one might expect. The match-up was Floch's aggressive Black/White deck against Simonot's Blue/Black/White control deck with multiple [Thassa's Devourer](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Devourer) and other sweet blockers to take on Floch's army of 2-drops.
 
@@ -97,7 +97,7 @@ After a fast start Dezani had managed to get his opponent down to just six life,
 
 Nico Bohny (CHE) vs. Guido Citino (ITA)
 
-![](http://media.wizards.com/2014/events/gpmil14/QF_Bohny-Citino.jpg)
+![](https://i.ormos.uk/8a/79/8a79b2f2eaa39098290d2a8221955dcebf82a82729c516eb213c3745ecc7f831.jpg)
 
 In the battle over the Swiss/Italian border of two green decks Bohny's rares delivered and he rode them to a pretty easy victory. [Boon Satyr](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr), [Polis Crusher](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polis+Crusher) and the almost rare, [Raised by Wolves](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raised+by+Wolves) turned out to be too much for Citono's deck that also had some sweet ones in [Hero of Leina Tower](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Leina+Tower) and [Nylea, God of the Hunt](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%2C+God+of+the+Hunt). In the end though, Nylea without enough devotion doesn't really do much, and [Polis Crusher](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polis+Crusher) did what he does best – crushes!
 
@@ -105,7 +105,7 @@ In the battle over the Swiss/Italian border of two green decks Bohny's rares del
 
 Marcio Carvalho (PRT) vs. Evgeny Pestov (RUS)
 
-![](http://media.wizards.com/2014/events/gpmil14/QF_Carvalho-Pestov.jpg)
+![](https://i.ormos.uk/8f/9c/8f9cc2d30d89430e3379599a9630368b5633b74134c71244ec8d135f3391679c.jpg)
 
 When Portugal took on Russia in the last quarterfinals it was a dream replay of the Football World Cup final this year that could never come to be, as both Russia and Portugal didn't make it past the group stage. They did here in Milan though, and it was a battle of Red removal and Blue bounce as Carvalho's Red/White deck took on Pestov's Blue/Red.
 

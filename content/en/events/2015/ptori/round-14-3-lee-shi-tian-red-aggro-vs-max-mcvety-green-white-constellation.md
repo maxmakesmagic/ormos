@@ -73,7 +73,7 @@ Then again, it's maybe not very fun for Lee's opponent in Round 14, Max McVety. 
 
 Lee Shi Tian was playing the Red Aggro deck that many found success with at the Pro Tour, though his also came with a not-so-small wrinkle that had been key for him all weekend: [Thunderbreak Regent](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent). The *Dragons of Tarkir* 4/4 gave him a resilient creature that punishes opponents for targeting it, and allowed him to go over the top of many of the defensive decks. 
 
-![](http://media.wizards.com/2015/events/ptori/r14_lee_mcvety.jpg)  
+![](https://i.ormos.uk/36/54/3654a36f62e8c87d35d16d49f76194dedf0e6209db9b86954cd547f896f1167a.jpg)\
 *Max McVety has performed well in his second Pro Tour. However, he had the misfortune to face off against Player of the Year contender Lee Shi Tian.* 
 
 One of those decks was McVety's, who along with Kyle Boggemes entered the tournament with what turned out to be a brilliant metagame call: Green-White Constellation, complete with [Nyx-Fleece Ram](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx-Fleece+Ram) in the main deck to battle the red decks. The quirky deck had served both players well in Day One and had McVety battling for a high finish on Saturday.
@@ -84,14 +84,14 @@ The tough decisions started early for McVety, who eventually opted to keep a fiv
 
 That's exactly what the American did, scrying a card to the bottom with [Temple of Plenty](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Plenty) and then finding [Silkwrap](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) to remove Lee's first attacker. But that didn't stop Lee from damaging McVety, as the burn spells to the dome began in earnest. A pair of [Lightning Strike](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)s and then a [Searing Blood](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) on [Eidolon of Blossoms](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms) kept the burn coming, and [Thunderbreak Regent](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) followed up after that.
 
-![](http://media.wizards.com/2015/events/ptori/r14_mcvety.jpg)  
+![](https://i.ormos.uk/21/db/21db912629bd9247700c86c2ea70b2d3741b34e27ffff42a68b5390d77be3f5d.jpg)\
 *McVety has made his second Pro Tour a deep one.* 
 
 The animals came in pairs for McVety, and two [Nyx-Fleece Ram](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx-Fleece+Ram) promised to take his life total quickly out of burn range if he could survive a few more turns. Unfortunately for him, dragons have never been scared of sheep, and one more attack and a final burn spell roasted McVety.
 
 Game 2 looked like it may be a drawn-out affair after both players went down to five cards, but no one informed Lee of that. He had creatures on each of the first two turns, and when McVety missed his third land drop the beats dropped him down to 12 life.
 
-![](http://media.wizards.com/2015/events/ptori/r14_lee.jpg)  
+![](https://i.ormos.uk/f6/b2/f6b22b49523e91a1d8080a9f3973ed7e9b53cc15e168d95c9ef251dcd02b3c18.jpg)\
 *Lee locks in on his end-of-season goals.* 
 
 He found a Forest on the next turn to play a [Courser of Kruphix](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), but it was immediately met by [Exquisite Firecraft](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exquisite+Firecraft). [Nyx-Fleece Ram](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx-Fleece+Ram) was a good follow-up, but Lee's [Roast](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast) was even better, and one more attack step ended things in a blur. With everything on the line, Lee's deck had delivered him exactly what he needed in the final game, and he advanced to the next round still live for Player of the Year.

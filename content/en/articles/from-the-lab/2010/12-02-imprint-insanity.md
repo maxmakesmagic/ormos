@@ -165,7 +165,7 @@ render_recovery:
 ---
 Hello and welcome back to the Lab! I hope my absence last week didn't especially jar anyone; I was a little preoccupied with numerous heaping plates of food. Delicious, delicious food. To make up for it, I've got an equal heaping of imprint deliciousness to discuss today. Imprint has always been a flexible and interesting mechanic in my eyes, and thus I was extremely pleased to see it return in *Scars of Mirrodin*. Some previous imprint cards have impressed me so much that they have actually imprinted themselves permanently on my brain! For example, Soul Foundry, Isochron Scepter, and the mighty Spellweaver Helix are all near the forefront of my list of crazy busted cards. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl119_cross1.jpg) 
+![](https://i.ormos.uk/6e/df/6edf002ae08c1faff59c98951daaac6e63e10317fa37fc16c5df3adf3312f1b8.jpg)
 
   
 
@@ -177,7 +177,7 @@ For now though, let's get at my decks for today!
 
 Like I mentioned above, I'm a fan of the new Soul Foundry. Prototype Portal has already been a subject of various emails in my mailbag. Most of these emails excitedly pointed out the Prototype Portal + Mindslaver combo. If you have ten mana available and a Mindslaver imprinted on the Portal, you can basically take every turn for the rest of the game. Just pay ![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif) to make a new 'Slaver token, then another ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif) to activate it. Boom: Instant solitaire. While this certainly is devastating, building a deck around this combo all but screams "GRIEFER ALERT!" (And I'm saying this as a slight griefer myself.) 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl119_portal.jpg) 
+![](https://i.ormos.uk/34/8c/348c0cf54012f726a98766bf611bc3f560910bdb709875f4fded78e617cfc14b.jpg)
 
   
 
@@ -195,7 +195,7 @@ So imagine a Thought Prison imprinted on a Prototype Portal. If you could get a 
 
 We'll need a way to keep my opponent's hand loaded with cards (for consistent Prison antics), and there are multiple artifacts that accomplish this. Howling Mine and Temple Bell are two suitable options, and either can be imprinted on a Prototype Portal. Overflowing my opponent's hand also creates a need to cast a lot of spells. With your Prisons on the battlefield, punishment will come either way. If by chance you get an Ebony Owl Netsuke imprinted on the Portal, well, that's just brutal.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl119_4Cards1.jpg) 
+![](https://i.ormos.uk/6a/f2/6af2aa229713a3e5001e94a52fbb6cf61a4c39303b7ecd9f7ea93ea7aeeb98bf.jpg)
 
   
 
@@ -261,13 +261,13 @@ The two white creatures are there to protect your artifacts from harm, as the de
 
 One of my favorite cards of all time has imprint: Spellweaver Helix. There's no end to the broken things you can do with the Helix. Just type the *Mirrodin* artifact into the search at the top of the website and look for the craziness. I've used it in the past, with some personal favorite combos, including Suppress + Rekindled Flame (and Vedalken Orrery, although Leyline of Anticipation could fill in nowadays) and Savor the Moment + Summon the School (and Mist of Stagnation).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl119_helix.jpg) 
+![](https://i.ormos.uk/02/fb/02fbdf89836627b0112fd7436e789f43636336d60be390f532cfac6950304ea8.jpg)
 
   
 
 Whenever I examine an older flexible card like the Helix, I check out the latest sets to see if there are any new possibilities. Sure enough, there are plenty of recent sorceries to abuse with the Helix. Fossil Find seems pretty abusable with it, providing you successfully imprint it and find a second and third copy. With an otherwise empty graveyard, you can bounce the two Fossil Finds off of each other for only ![Red or Green Mana](https://www.wizards.com/images/Symbols/Symbol_RG_mana.gif), while getting whatever other sorcery you have on the Helix for free each time. Staying in the same block, retrace only gets more busted with the Helix in the mix. Imagine a powerful sorcery such as an Ultimatum imprinted alongside a Flame Jab. For every time you retrace a second copy of the Jab, you get a Cruel Ultimatum. That seems ... amazing. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl119_gameState.jpg) 
+![](https://i.ormos.uk/54/62/54626c2b6d288a6dad34f0a189e02f8812c0ce7bdcf085c803b34dff2213495c.jpg)
 
   
 

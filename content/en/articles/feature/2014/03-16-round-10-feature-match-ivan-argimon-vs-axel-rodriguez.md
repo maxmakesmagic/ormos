@@ -77,7 +77,7 @@ The cat king did allow Rodriguez to gain some additional life from [Devour Flesh
 
 Unfortunately for Argimon, nothing more was coming off the top of the deck other than lands. [Lifebane Zombie](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) was capable of attacking in, but his final non-land, [Desecration Demon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon), was hit with Rodriguez's [Detention Sphere](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/r10_rodriguez.jpg)
+![](https://i.ormos.uk/28/46/2846abb5d1446d49ce3e06af55f867d5e7f4814e0b47da7b368628e25f6f9eb3.jpg)
 
 *Axel Rodriguez* 
 

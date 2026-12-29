@@ -56,21 +56,21 @@ We kick off our second Quick Questions with a look at six pro player's favorite 
 
  **Do you have any pet cards in *Magic 2015*?** 
 
-![](http://media.wizards.com/2014/events/ptm15/maher_feature.jpg)
+![](https://i.ormos.uk/c2/94/c2949174f3fab8452aad15b73e9f1c05cc6d65b25895fa931f8502768c54c8c9.jpg)
 
  ***Bob Maher, Hall of Famer** - [Ensoul Artifact](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact). The Blue-Red artifact deck is insanely powerful, but almost impossible to draft because you need a very specific set of cards. I chickened out of drafting it here, and I would've wound up with an unbeatable deck if I'd pulled the trigger.* 
 
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/jensen_draft.jpg)
+![](https://i.ormos.uk/a0/6e/a06e2e01c4896b43d6ad3cc096df33512d5c0e7435ccad4dbe587ea9007c66b2.jpg)
 
  ***William "Huey" Jensen, Hall of Famer** - [The Chain Veil](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Chain+Veil). Make sure you put that down.* 
 
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/sperling_feature.jpg)
+![](https://i.ormos.uk/25/4e/254e6f1af6ea3174cea5a83b3858ba4678f168ff8054ec5199d2bc338f3cabcd.jpg)
 
  ***Matt Sperling** - [Brood Keeper](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Keeper). The Red-White [Brood Keeper](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Keeper) / Auras deck is one of the best you can have in this format.* 
 
@@ -84,14 +84,14 @@ We kick off our second Quick Questions with a look at six pro player's favorite 
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/dezani_wc.jpg)
+![](https://i.ormos.uk/3a/fc/3afc05500254007391b2a98ac4d302540e210c66088ff15631d82a804716837f.jpg)
 
  ***Jeremy Dezani, Player of the Year Hopeful** - Probably [Darksteel Citadel](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) and [Ornithopter](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter). I love the artifact deck.* 
 
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/finkel_draft.jpg)
+![](https://i.ormos.uk/df/fb/dffbc119d425912c734b58a0ab0fdc56336ba05d1d017e8993aa483bbcb350cd.jpg)
 
  ***Jon Finkel, Hall of Famer** - [Sanctified Charge](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctified+Charge). I mean, I really like [Sanctified Charge](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctified+Charge). A lot of people undervalued it early. I don't know if they've come around or what, but it's a really powerful spell.* 
 

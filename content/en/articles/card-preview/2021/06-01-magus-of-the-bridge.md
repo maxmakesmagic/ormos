@@ -80,7 +80,7 @@ render_recovery: []
 
 So many cards tell a story that leads to asking more questions.
 
-![Asmoranomardicadaistinaculdacar](https://media.wizards.com/2021/images/daily/c4rd4r7_wlTgUYX88m.jpg)
+![Asmoranomardicadaistinaculdacar](https://i.ormos.uk/bc/c4/bcc402c59de515ff8b188e95e07d6924b5734e5d8b16074d390258f9132baaa8.jpg)
 
 Asmoranomardicadaistinaculdacar | Art by: [Ryan Pancoast](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -94,7 +94,7 @@ What's your favorite deck to play?
 
 Erin Campbell has a story about finding her favorite deck. A community figurehead, she started with her (newly retired) podcasts—the interview-based The Deck Tease, then the group discussion driven The Girlfriend Bracket—before joining [the team-up podcast Magic Mics](https://twitter.com/magicmicscast). A veteran of the *Magic Online* Community Cup and three seasons of Vintage Super League, her renown and skill are synonymous with her nickname "Dredge Queen" for good reason: *she is one*.
 
-![Photo of Erin Campbell](https://media.wizards.com/2021/images/daily/erin_campbell.jpg)
+![Photo of Erin Campbell](https://i.ormos.uk/6f/be/6fbe11ddab9263dac3e81cd4998488bc6cc4e31178399b8a769092fd03e5a9e3.jpg)
 
 And if you followed her on Twitter throughout *Modern Horizons 2* preview season you already knew this.
 
@@ -202,7 +202,7 @@ And that's the point Erin kept coming back to. Dredge is Dredge, whatever it dre
 
 "The power of Dredge is to keep coming back again and again. It's possible 'the Hogaak deck' is the same way," Erin said. "That's one of the things I love about Dredge is its resilience. All it takes is one event for people to let down their guard and skimp on graveyard hate, and suddently you're back in the game."
 
-![Magus of the Bridge](https://media.wizards.com/2021/images/daily/c4rd4r7_xaklJcgdLS.jpg)
+![Magus of the Bridge](https://i.ormos.uk/37/6d/376dd3167e30a6eee6dabbb92dc07daa37ba03fa3880702426d33cea86a52ee1.jpg)
 
 Magus of the Bridge | Art by: [Bryan Sola](https://web.archive.org/web/20210601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 

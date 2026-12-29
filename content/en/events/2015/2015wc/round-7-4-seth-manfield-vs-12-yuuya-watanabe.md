@@ -65,7 +65,7 @@ Every twelve times he's played on the Pro Tour, he's made the Top 8 once. Watana
 
 (4) Seth Manfield's numbers are also pretty impressive. Aside from three Grand Prix wins, his combined win rate at his thirteen Pro Tours and 60 Grand Prix are at 62% and 65% respectively. This season, Manfield has also crossed the 150 Lifetime Pro Points threshold, which makes him eligible to vote for the Pro Tour Hall of Fame.
 
-![](http://media.wizards.com/2015/events/2015wc/r7_manfield_watanabe.jpg)  
+![](https://i.ormos.uk/83/2a/832adc473cd20b595afdf957412f9d04d3a7e0eb11fe54a77971854e0d70f8e3.jpg)\
 *While the presence of Yuuya Watanabe sitting across the table can still be intimidating, Seth Manfield was in a good position with a deck that matches up extremely well against his opponent.*
 
 Most importantly, he seems like he is capable of stopping the Japanese juggernaut in his tracks in the final round of today's tournament. Both players are sitting at 5-1 and the winner will likely be at the top of the standings.
@@ -90,7 +90,7 @@ Watanabe led with [Celestial Colonnade](https://web.archive.org/web/201508270000
 
 Manfield's intent of running [Kor Spiritdancer](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Spiritdancer) into countermagic or removal was apparent. He was ready with a second copy and that allowed him to draw two cards after attaching [Ethereal Armor](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Armor) and [Hyena Umbra](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hyena+Umbra) to [Gladecover Scout](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout).
 
-![](http://media.wizards.com/2015/events/2015wc/r7_watanabe.jpg)  
+![](https://i.ormos.uk/0d/17/0d17f47d6ef533b215cedc3be309787e62645cfd2709611ab15a6a20777fb369.jpg)\
 *Watanabe looks for any ways to win against his Hexproof Auras opponent.*
 
 The clock was ticking away for Watanabe, and he tried racing with [Kitchen Finks](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and [Restoration Angel](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel). However, that plan was quickly thrown out of the window.
@@ -99,7 +99,7 @@ All Manfield had to do was to pile on the goodness, adding [Daybreak Coronet](ht
 
 Manfield had his first drop once again in the second game, this time in the form of [Slippery Bogle](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle). [Hyena Umbra](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hyena+Umbra) and [Spider Umbra](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Umbra) quickly turned it into a 3/3 creature. Not needing to fear any sweepers, Manfield added [Ethereal Armor](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Armor) and a second copy of [Spider Umbra](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Umbra) to the Bogle.
 
-![](http://media.wizards.com/2015/events/2015wc/r7_manfield.jpg)  
+![](https://i.ormos.uk/c8/0a/c80aa58473e2c157b4a416ae65e8554359746c71fbc100babc0408c474300672.jpg)\
 *Manfield suits up.*
 
 If you're counting along, that's an 8/8 creature by turn three.

@@ -60,7 +60,7 @@ His opponent, Fernando Dominguez, has been a staple of the Mexican *Magic* commu
 
 The first game looked like it might come to a quick end when Martinez failed to hit his fourth land drop with only a single morph in play. Dominguez tried to leave his opponent without nonland permanents by using [Bring Low](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low) on Martinez’s morph. Martinez tapped two lands and flipped up Sidisi’s Pet, stealing tempo and a card from his opponent for simply using mana that he wouldn’t have otherwise.
 
-![](http://media.wizards.com/2015/events/gpmex15/gpmexrd10dominguez.jpg)  
+![](https://i.ormos.uk/16/c5/16c5c0e962a1b746a08ca751f750bd44bbd37a4dba12b68df23e344811d29dbf.jpg)\
 *Fernando Dominguez* 
 
 From there, lands ceased to be an issue and both players advanced their boardstate with each passing turn.
@@ -89,7 +89,7 @@ More lifegain from Martinez pushed him further out of reach, though, and it soon
 
 Time was dwindling as they shuffled up for the second game. Both players shuffled quickly after sideboarding and presented their decks. Rodriguez was visibly frustrated with the time constraints, his deck was clearly the more powerful of the two, but it seemed unlikely he would be able to win two games with less than ten minutes remaining in the round.
 
-![](http://media.wizards.com/2015/events/gpmex15/gpmexrd10martinez.jpg)  
+![](https://i.ormos.uk/76/4d/764dc6a3e9aa57df664d88820c57cf1e5c1347c14a2ce82106ab5269f71e984e.jpg)\
 *Axel Martinez* 
 
 Again, both players curved out nicely, Rodriguez had a healthy board of attackers, but Archer’s Parapet and some morphs on the other side of the table made attacking very difficult. Still, the pressure was on and Dominguez would need to win quickly if he was going to win at all.

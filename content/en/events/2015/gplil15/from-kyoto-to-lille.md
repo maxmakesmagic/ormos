@@ -65,7 +65,7 @@ Sawatari is half Japanese, half German. He spent the first five years of his lif
 
 So how did a German player end up making the Top 8 of a Grand Prix in Japan?
 
-![](http://media.wizards.com/2015/events/gplil15/LIL15_sawatari.jpg)  
+![](https://i.ormos.uk/c5/09/c509ceca94392fa9697bf9ef130ecf534c8954bd62d9746dc6c39e5fb8311761.jpg)\
 *Kai Sawatari* 
 
 Sawatari moved back to Japan about five months ago. The reason for this was a job with TokyoMTG.com. Sawatari is fluent in German, English, and Japanese, which is a useful combination of languages. Sawatari said Tokyo also has a very big Legacy scene. With multiple stores players can easily play multiple tournaments in a week if they want. One accepted strategy for Legacy is to pick a deck archetype and learn it inside and out. Sawatari reeled off a list of decks he'd tried out. The active Legacy communities in both his old and new home combined with a keenness to play gave him the practice and familiarity that's an important aspect of playing Legacy. This paid off handsomely with a fourth place finish at Grand Prix Kyoto.

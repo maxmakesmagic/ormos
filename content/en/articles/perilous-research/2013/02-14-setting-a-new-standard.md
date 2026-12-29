@@ -91,7 +91,7 @@ The best and brightest of *Magic Online* wasted no time updating their Standard 
 
 Let's start by taking a look at the breakdown of undefeated decks.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr234_chart.jpg)
+![](https://i.ormos.uk/8d/50/8d50463b6fbc44a92d7bce157afbf29d85e5aa104f73b33fd274a85085f2e9e9.jpg)
 
 Historically, Red decks have better-than-average results immediately following a new set's introduction to a Standard metagame. It's not that Red decks are necessarily more powerful than the other available archetypes, but the optimal build for an aggressive Red strategy will usually be more obvious than the correct configuration of a more complex archetype like Naya or Esper. The new Esper Control strategies performed well in the first *Magic Online* Standard Dailies with *Gatecrash*, proving that control strategies will likely have staying power, especially as the metagame becomes more defined. Meanwhile, a brutal Naya deck from across the Pacific has everyone talking. The only copy of [Tomoharu Saito's latest brew](/en/articles/daily-deck/2013/02-06-mountain-racing) to be played in a Daily as of this being written went undefeated in a decisive fashion.
 

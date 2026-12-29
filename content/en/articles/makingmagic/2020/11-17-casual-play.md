@@ -98,7 +98,7 @@ Before I can explain how we design for casual play, I must first define it—as 
 
 *Magic* is much bigger than just the game. It's a whole community. You can spend hours reading about *Magic*, or watching videos, or discussing deck tech, or dressing up and/or sharing photos of cosplay, or making and sharing memes on social media. *Magic* is what we call a lifestyle game in that it can be something that becomes much more than just an activity, something that helps define who you are as a person. Not every *Magic* player does that. In fact, most *Magic* players don't. For example, we did what we call a "deep dive" survey where instead of finding players through *Magic* channels, we sought out the general populace through a larger external search. This lets us see *Magic* players we never normally see. Many of those players didn't know what a Planeswalker was, they didn't know what a format was, and they had no idea who I am. This definition of casual is talking about everyone who plays *Magic* and doesn't take the time to connect to the larger community (or, at best, is only aware on a surface level).
 
-![MTG Cosplay](https://media.wizards.com/2016/events/gpbar16/gpbar16_cosplay-0.jpg)
+![MTG Cosplay](https://i.ormos.uk/5d/f7/5df7f1ae9a8b871b068cc675d0730fdf17d1aa5b4978e1136ababe0f3c7b17ba.jpg)
 
 **Definition #3 – Lack of Competitiveness**
 

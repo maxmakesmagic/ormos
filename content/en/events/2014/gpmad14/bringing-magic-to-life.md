@@ -76,7 +76,7 @@ He went freelance after his involvement with Imaginary Friends and considered hi
 
 That's when Wizards of the Coast came along and they started to ask him for artworks for *Magic*: the Gathering. "I was really lucky", a smiling Svetlin Velinov admitted. "I never asked for a job, but I still got one."
 
-![](http://media.wizards.com/2014/events/gpmad14/18-svetlin-velinov-close-up.jpg)
+![](https://i.ormos.uk/1b/99/1b99924458791c963310844ab7fe2e58816167d253771d3ed176b0f3a1d6b89e.jpg)
 
 *Svetlin Velinov never got tired of signing cards for hundreds of players!*
 
@@ -86,7 +86,7 @@ Six years later, he is one of the most popular *Magic* artists and he has also m
 
 Johannes Voss on the other hand has "only" drawn 14 cards, but with [Restoration Angel](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) among them, the clear favorite of players that have approached him this weekend, he has also scribbled his fair share of signatures. I asked him whether he already got tired of seeing the card. He declined, but added that he would have loved the artwork of [Commander's Authority](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commander%27s+Authority) to be a bit more popular. While he took great pride in the story that's being told in that one picture, players often don't look at the cards the same way. For them, it's mostly about the playability of the card and that's why the Angel is so much more popular with them than the Enchantment.
 
-![](http://media.wizards.com/2014/events/gpmad14/19-live-drawing.jpg)
+![](https://i.ormos.uk/e8/51/e85146891c25a46514b3f0592c03e98cbc0800889a57e5752554ff8cc09a8346.jpg)
 
 *Johannes Voss would be creating art live on site on Saturday!* 
 
@@ -104,7 +104,7 @@ After dropping out, he asked himself what he really wanted to do. One of the thi
 
 Once he was satisfied with the progress he'd made, he sent an e-mail to Wizards and showed them some of the artworks he had created during his self-imposed imprisonment. Fortunately, he was making a very strong case and he immediately got signed. That was around the time when *Scars of Mirrodin* was released and ever since, he has been living his dream of becoming an artist and bringing *Magic* to life!
 
-![](http://media.wizards.com/2014/events/gpmad14/13-artist-johannes-voss-close-up.jpg)
+![](https://i.ormos.uk/29/a9/29a9a7a80bfdfbb031cec7bd3602b1c75a2a4bbb071b1be7ba16d6002f584db0.jpg)
 
 *Johannes Voss practiced non-stop for 3 years to launch his career!*
 

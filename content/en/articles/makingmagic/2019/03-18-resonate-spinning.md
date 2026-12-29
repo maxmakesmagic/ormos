@@ -90,7 +90,7 @@ Everyone understands what flying is because we've all seen birds and airplanes. 
 
 *Magic* has a lot of creatures. We want them to feel different from each other. One of the ways to do this is by creating subcategories. A flying creature means something to people. It allows them to think of it in a way that separates it from other creatures. And because this is building on knowledge we already have, it allows us to link the creature to a database in our mind. For example, if I tell you a set has a 1/1 black flying creature, you can start coming up with possibilities for what it is before you even see the name or the art. It's just one word, but that word carries a lot of connotations because it's building off information you came into the game with.
 
-![](https://media.wizards.com/2019/images/daily/cardart_LRW_Marsh-Flitter.jpg)
+![](https://i.ormos.uk/44/25/4425da12d7405ede72433dc73f5f80ae2178b7b5295a66e6b99709fe0961eda2.jpg)
 
 [Marsh Flitter](https://web.archive.org/web/20190318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Flitter) | Art by: [Wayne Reynolds](https://web.archive.org/web/20190318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wayne%20Reynolds%22%5D)
 
@@ -138,7 +138,7 @@ Other times, we start by coming up with a mechanical hook. The set is based on a
 
 Bottom-up worlds differ from top-down worlds in that the structure is not set by the resonance. This means that the resonance on these worlds is more of a dressing to make the mechanics pop in focus. This requires more work spent making sure the mechanics themselves feel resonant. I'll use *Zendikar* again as an example: We liked landfall as a mechanic and enjoyed how it played, but we knew it was devoid of a strong resonant connection. That meant that we needed to surround it with mechanics and themes that had a stronger resonance. Quests, Traps, and Allies were all designed as super-flavorful components that would help sell the sets overall resonant themes.
 
-![](https://media.wizards.com/2019/images/daily/cardart_ZEN_Expedition-Map.jpg)
+![](https://i.ormos.uk/27/42/27424445ead1fbb7ec715579b31b13d063ae1558620af713d0d9ec0e3a7b5e50.jpg)
 
 [Expedition Map](https://web.archive.org/web/20190318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map) | Art by: [Franz Vohwinkel](https://web.archive.org/web/20190318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Franz%20Vohwinkel%22%5D)
 
@@ -168,7 +168,7 @@ Every *Magic* card needs a piece of art. That means that we have to understand f
 
 For example, let's say we have a card that deals direct damage to a creature. That card comes with a little bit of resonance baked in, as damage is a thing in the real world, but there are a lot of different types of damage. The card concept has to define what exactly this damage is. This can be figured out in a few ways. Perhaps the card has extra mechanical elements that can be used to help fine-tune its flavor. Let's say that it has "If the creature is put into the graveyard, instead exile it" text. That implies that the direct-damage spell is going to leave no trace of the body of the creature. That will push the concept in a certain direction. Another way it can be approached is by looking at a way to reinforce the world. For example, on Kaladesh, the magical spells were flavored as being based in technology. A direct-damage spell there is more likely to come from a device than a Wizard's fingertips. Those two elements combined push the card concept in a certain direction.
 
-![](https://media.wizards.com/2019/images/daily/cardart_KLD_Welding-Sparks.jpg)
+![](https://i.ormos.uk/4b/04/4b04d98ad943a56c9433c8c36d663fbbf9f01c45503ce0b3f8df63e75569bf00.jpg)
 
 [Welding Sparks](https://web.archive.org/web/20190318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Sparks) | Art by: [Raymond Swanland](https://web.archive.org/web/20190318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raymond%20Swanland%22%5D)
 

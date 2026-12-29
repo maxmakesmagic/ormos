@@ -56,7 +56,7 @@ Ondřej Stráský, currently ranked 20th in the world, has quickly risen from ob
 
 Commentator Marijn Lybaert called him a "young fella with ambitions," and that's a good way to describe him. Another way to summarize Stráský is with his theme song: Fancy, by Iggy Azalea. "The Song's great, and it describes me the best," Stráský said as he sat down with me to discuss his *Magic* origins, his relationship with *Magic*, and his plans for the future. 
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_strasky-sm.jpg)  
+![](https://i.ormos.uk/30/a3/30a31eb4edfe481b5e1d6712ed74df91ab5b5445152ef3e1728405dc5f70b0df.jpg)\
 *Ondřej Stráský* 
 
 # Stráský's First Competitive Events

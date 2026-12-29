@@ -75,7 +75,7 @@ I am very excited to report that I will be at Mythic Championship VI in Richmond
 
 But as thrilled as I am for that, what really has me looking forward to being in Richmond is that I will be continuing in my role of emcee for the *Magic* Hall of Fame festivities as Pro Tour Historian (despite having added "emeritus" to the title since my retirement). I've been attending high-level competitions since before the very first Pro Tour and I'm always excited watching the best players in the world rise from the scrum of the tens of thousands battling at Pro Tour Qualifiers and Grand Prix to achieve greatness. There is something very satisfying about seeing someone like 2018 inductee Seth Manfield go from Grand Prix Daytona Champion back in 2007 to World Champion in 2015 to Hall of Famer across more than a decade of competition.
 
-![](http://media.wizards.com/2019/hof/Lee_Seth_HOF_V1.jpg)  
+![](https://i.ormos.uk/07/ca/07ca3f9e0fe7f087a4342e44cf797287ef80bec2b2ec786f3a7944e28f3c940c.jpg)\
 *Lee Shi Tian and Seth Manfield joined the Magic Hall of Fame in 2018.*
 
 *Magic* has traveled a long and winding path over its 25-plus years, and the Hall of Fame has been there for more than half of that. I'm amazed to look back and realize we're moving into the *fifteenth* season of Hall of Fame inductions. As Wizards adds more types of events and changes the currency by which we measure a player's success—particularly in light of the [big announcements last week](https://www.magic.gg/news/the-future-of-magic-esports)—Hall of Fame eligibility needed to get a new look.

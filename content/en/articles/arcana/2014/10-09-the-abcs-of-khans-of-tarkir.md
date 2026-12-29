@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Let's take a Gatherer dive through *Khans of Tarkir* , letter by letter. Some of these might be more of a stretch than others, so bear with me.
 
-![](http://media.wizards.com/2014/images/daily/cardart_KTKbear.jpg)
+![](https://i.ormos.uk/f9/87/f987423f5e864e84bef3125976f3034c813e5ebaab11fb66190f5d62776da11a.jpg)
 
 Bear Token | Art by [Kev Walker](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Kev%20Walker%22])
 

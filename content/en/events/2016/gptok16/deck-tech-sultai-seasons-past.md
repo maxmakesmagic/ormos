@@ -63,7 +63,7 @@ Yuuki Ichikawa is one of the most beloved streamers in all of Japan, and has two
 
 Just two weeks after Ichikawa's win, Yuki Matsumoto took down Grand Prix Chiba, crusading his way through 3,550 players to be crowned one of four *Modern Masters* Champions that monumental weekend.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_DeckTechIchikawaMatsumoto1.jpg)  
+![](https://i.ormos.uk/09/d9/09d99d084bec9e9e3778cddb4a2ae9f6c01133e9e2b25057662bae508412ef84.jpg)\
 *Yuuki Ichikawa, Grand Prix Shanghai Champion and Yuki Matsumoto, Grand Prix Chiba Champion.*
 
 Within a fortnight, both players (with audibly indistinguishable First Names) added an enviable accolade to their *Magic* resume. Allegiances aside (both used to be sponsored by Big Magic, but Ichikawa has since moved to Cygames), Ichikawa and Matsumoto are great friends in real life and constantly work together to break the format.
@@ -86,7 +86,7 @@ Their other selection for "the top deck" of the weekend is the "Black-Green Sacr
 
 Since then, the deck has also evolved into another variant, what Eric Froehlich calls the "4.5-Color Company" deck. Both decks have the same core, except that the latter attempts to assemble the deadly combo of [Eldrazi Displace](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displace)r and [Brood Monitor](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Monitor). Either way, expect to face [Loam Dryad](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Dryad) and [Catacomb Sifter](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter) this weekend.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_DeckTechIchikawaMatsumoto2.jpg)  
+![](https://i.ormos.uk/b1/8c/b18cce418af98cfd6f1ddb0c859552cd6e98e0f262e4be1e31e901f1bbc7336e.jpg)\
 *Ichikawa and Matsumoto, piloting Sultai Seasons Past side by side.*
 
 To combat these two decks, Ichikawa continues his analysis and foresees the rise of Grixis Control.
@@ -117,7 +117,7 @@ What about Bant Company and Humans? Ichikawa was quick to pass his cruel judgmen
 
 "I'm sorry to say that Bant Company is a bad deck, in my opinion. Very bad deck. But many people will still play it because it looks powerful on paper. The only reason why it is showing a little result is because of how many people are playing it, therefore it will be popular but we can beat it. Also, White Weenie is just so-so. The numbers are also dying off because they didn't put up a good win percentage."
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_DeckTechIchikawa.jpg)  
+![](https://i.ormos.uk/66/55/66559e33b7ac6922a88ec7de040dce95658abd1b2722842a4ce1a160921d7a3e.jpg)\
 *Ichikawa seated for Round 6, ready steamroll yet another victim.*
 
 Of course, there will be Bant Company advocates and Sylvan Advocates that will disagree with this conjecture, but the Sultai Seasons Past deck seems to be functioning as planned. At the time of press, the main event is moving into Round 8 and both players are 7-0.

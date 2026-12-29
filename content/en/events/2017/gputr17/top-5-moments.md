@@ -354,7 +354,7 @@ What makes the deck so good? "In the mirror and against Saheeli, [Walking Ballis
 
 ### 1\. Forget Mardu Ballista ... enter Mardu Superfriends!
 
-![](http://media.wizards.com/2017/events/gputr17/f_Take-an-Oath-finals.jpg)  
+![](https://i.ormos.uk/42/f1/42f1fd2b7225091e8b187194f636377055a285d7a7e3fc5d252fe81c94470186.jpg)\
 *From left to right, Samuel Vuillot (1st place), Eliott Boussaud (11-4), and Alexandre Habert (3rd place), taking an Oath to join the Gatewatch.* 
 
 [Walking Ballista](https://web.archive.org/web/20170226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) wasn't the only tweak in the Grand Prix winning deck. It also featured a brilliant transformational sideboard that took a lot of their opponents by surprise. All too often, the opponents of Samuel Vuillot, Eliott Boussaud, and Alexandre Habert would board in answers to [Toolcraft Exemplar](https://web.archive.org/web/20170226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar), [Scrapheap Scrounger](https://web.archive.org/web/20170226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), and [Heart of Kiran](https://web.archive.org/web/20170226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), only to find out they were suddenly playing against a planeswalker-heavy Mardu Superfriends deck in Games 2 and 3.
@@ -371,6 +371,6 @@ Soon Boussaud was siding out the vehicles every game because he knew his opponen
 
 Things worked out beautifully for them, and for one player in particular.
 
-![](http://media.wizards.com/2017/events/gputr17/m_Trophy-shot-finals.jpg)
+![](https://i.ormos.uk/f6/2b/f62b653f5a6a2bae544be0e9c3088896330d6a822785cb074e4d3e21dc2f97f2.jpg)
 
 **Congratulations again to Samuel Vuillot, your Grand Prix Utrecht 2017 champion!**

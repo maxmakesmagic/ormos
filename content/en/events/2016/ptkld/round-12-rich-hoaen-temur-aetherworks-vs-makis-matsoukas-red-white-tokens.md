@@ -65,7 +65,7 @@ Makis Matsoukas had earned his way to Pro Tour *Kaladesh* from a Regional Pro To
 
 He'd just have to overcome a legend hungry to return to the game's top to do it.
 
-![](http://media.wizards.com/2016/events/ptkld/r12_hoaen_matsoukas.jpg)  
+![](https://i.ormos.uk/07/d3/07d337bb04f10238683397b5bdc924904eefc7587832c38bcfe56ed76a5e073e.jpg)\
 *This feature match represented a huge discrepancy in Pro Tour experience, but it did not deter newcomer Makis Matsoukas as he squared off against longtime pro Rich Hoaen.*
 
 # The Decks
@@ -84,7 +84,7 @@ Promised End, indeed.
 
 The second game started as the first, with Matsoukas leading with [Toolcraft Exemplar](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar), this time followed by [Smuggler's Copter](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter), and attacking early. Hoaen used [Attune with Aether](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) and [Glassblower's Puzzleknot](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glassblower%27s+Puzzleknot) to again begin powering up for [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel).
 
-![](http://media.wizards.com/2016/events/ptkld/r12_hoaen.jpg)  
+![](https://i.ormos.uk/2d/3b/2d3b26814d0de9a8c5774aa2af5e5c3af77189c132313b628439496eb2cd96e9.jpg)\
 *Hoaen hopes to power through his Constructed rounds with his [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel).*
 
 Matsoukas put Hoaen down to 11 life on his next attack, but Hoaen continued with his plan: [Attune with Aether](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) into [Contingency Plan](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contingency+Plan) set up [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) for the following turn, and Matsoukas's [Gideon, Ally of Zendikar](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) into an emblem meant Hoaen fell to just 2 life on the attack.
@@ -97,7 +97,7 @@ To start the third game, Hoaen used [Glint-Nest Crane](https://web.archive.org/w
 
 Matsoukas, undeterred, crewed his powerless Copter anyway to dig for more things to attack with. [Glassblower's Puzzleknot](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glassblower%27s+Puzzleknot) continued Hoaen's march to the monster, but Matsoukas's continued attacks and put the Canadian down to 13 life.
 
-![](http://media.wizards.com/2016/events/ptkld/r12_matsoukas.jpg)  
+![](https://i.ormos.uk/78/de/78deb04f088da701aac38edf19a78969246b4c2357d90d1100154cdbcb7eebb2.jpg)\
 *Undeterred by anything, Greek player Matsoukas battles on.*
 
 [Thalia, Guardian of Thraben](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) and a [Thraben Inspector](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) added to Matsoukas's full battlefield. Popping the Puzzleknot, Hoaen finally pulled the trigger on the [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) waiting in hand. [Woodweaver's Puzzleknot](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot) was the less exciting find, but it meant another shot of the Marvel was coming on the next turn.

@@ -48,14 +48,14 @@ It was a somewhat mundane task typing up the 20 decklists of the 3-0 drafters of
 
 First, let's look at the breakdown of the five colors:
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_draft_colors.jpg)  
+![](https://i.ormos.uk/03/35/03352d028b820fe0293ffd51d28e7e085e1678acda4798fc04a851a976c3e343.jpg)\
 *White turned out to be the most popular color among the 3-0 drafters*
 
 In hot pursuit of white (ten players) were decks featuring red (nine copies), followed by black (eight). Blue found itself in fourth place (seven decks) and, interestingly enough, green turned out to be the least popular color with just six players relying on it.
 
 Since this can hardly lead to any profound conclusions about the strengths of the colors individually, we wanted to dig even deeper and show you how players combined the colors. That led to this interesting pie chart.
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_draft_combos.jpg)  
+![](https://i.ormos.uk/c2/db/c2dbf92f26c1346319caac5325614c2a62010e9cfe1ccef9a40af7f73131a1a7.jpg)\
 *Green is suddenly on top!*
 
 When I first looked at this, I felt like I should eat my words. Green-white was in fact the most popular pairing. Four players made use of this powerful combination to win their respective draft pods. The only other color combination that proved as popular was black-red, a mix traditionally strong in draft.

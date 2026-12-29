@@ -87,11 +87,11 @@ Those early days are amazing opportunities to talk with the artists. With over 5
 
 Friday evening through the end of the con is when things ramp up. The Showcase is an opportunity for many newer artists (and some more recognized) to display what they are doing. The Showcase, free to the public, was at a local hotel. They pack in almost a hundred artists, many of whom are spectacular. My personal favorites this year were [Drew Tucker](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Drew%20Tucker%22%5d), [Aaron Miller](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Aaron%20Miller%22%5d), and [Zack Stella](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zack+Stella%22%5d). I had a chance to talk to Zack last year, and he has become one of my favorite artists. He is a friendly, approachable guy who is excited about *Magic* and the next project coming his way. He was good enough to provide me with a close-up of Daghatar's mace!
 
-![](http://media.wizards.com/2015/images/daily/SF20151117_Daghatar.png)
+![](https://i.ormos.uk/b1/a2/b1a25e974b91eaa6d686b66cbdce39acc0019cd923c1d82c8f0c09747f65ff76.png)
 
 The Weekend Salon has another 25 artists showing their wares. I believe there were over 30 *Magic* artists total! With the single-day tickets, the crowds are definitely bigger, but still not so much that you can't chat with one of the *Magic* artists there for a long while. The line outside the museum wasn't too bad half an hour before opening.
 
-![](http://media.wizards.com/2015/images/daily/SF20151117_Museum.jpg)
+![](https://i.ormos.uk/05/80/05802d94977dc3696839b478fc7528fdb6b6f1b8d496d08cf68205037b4fb5c7.jpg)
 
 I was even able to get in a couple games of *Magic*! GatheringMagic.com writer [James Arnold](http://www.gatheringmagic.com/author/jamesarnold/) and I chatted throughout IX and agreed that we had to get some games in. When *Magic* art collector Andrew Pope, James, and I set up in the lobby of the hotel, it didn't take long for a crowd to form. Illuxcon was in Allentown, Pennsylvania, and the only hotel anywhere near the museum that hosted the event was a Holiday Inn about four or five blocks down the street. Practically everyone attending was staying at that hotel, so the foot traffic coming in hours before the Showcase all walked through the lobby and right past our game. Many of the artists play, and a few were interested to see if we were playing with their art. Others in the crowd disappeared to their hotel rooms and returned with decks, ready to game.
 
@@ -138,23 +138,23 @@ Joel's entire life is consumed by *Magic* and the art. Joel owns his local game 
 
 He also showed off his [Bottle Gnomes](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) tattoo!
 
-![](http://media.wizards.com/2015/images/daily/SF20151117_Joel.jpg)
+![](https://i.ormos.uk/49/4b/494bddd95338371feba9d26daae6a8b9d98c42328caf3da3067685061a3ff739.jpg)
 
 The [Bottle Gnomes](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) made sense, as his wife and two children are the three people who make his life worthwhile ("Gain 3 life!"). When he saw this version of [Bottle Gnomes](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) initially, it just spoke to him, and he knew he wanted the tattoo. He struck up an online conversation with [Bottle Gnomes](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) artist [Ben Thompson](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ben+Thompson%22%5d), who provided a larger image.
 
 # Fred Rebhun
 
-![](http://media.wizards.com/2015/images/daily/SF20151117_Fred.jpg)
+![](https://i.ormos.uk/a2/b6/a2b6ada574842a93e7b9f6aecec6f380d9501b965f3819d60867c357736d343b.jpg)
 
 Fred drove up from Alexandria, Virginia, for Illuxcon. Fred recognized me as we were walking between artist displays, and said hello.[\[1\]](#_ftn1 "") Fred is an artist and *Magic* player who was into the art of *Magic* before actually playing the game. He started playing in *Ice Age* and has never really looked back. Fred appreciates the current direction of *Magic* art, but also loves the individual artists' styles from the past. Many of the artists at Illuxcon are part of the "Weekend Salon." These artists are not in the Main Show but instead are only available over the weekend. They group these artists in a separate room of the museum at the end of a hall. The first thing you see when you walk into the room is the distinctive art of [Rebecca Guay](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Rebecca%20Guay%22%5d). Fred didn't need to look for a sign to see who the artist was—he could tell by the art on the wall.
 
 I asked Fred about his favorites, and he really couldn't point to one piece or even one artist. He was impressed by the number of sculptures at this year's Illuxcon. These weren't *Magic* pieces, but the care and attention shown to them was stunning. Thomas Kuebler's *Elephant Man* looked as though it might stand up and walk away at any time.
 
-![](http://media.wizards.com/2015/images/daily/SF20151117_Elephant-Man.jpg)
+![](https://i.ormos.uk/4c/c9/4cc995890ff9bdc251eacaa4124fa42735ec8d5c1b9bba4f7675516bb1bdf9b2.jpg)
 
 Rather than put *Magic* art on his walls, Fred prefers to keep it in his decks, so he buys artist proofs. *Magic* artists are given several copies of the card they do the art for, but all of them have white backs instead of the *Magic* logo. These cards are not, however, permitted for tournament use. Fred and I both picked up several proofs throughout the weekend. Fred was lucky enough to get cards (along with a sketch on the back!) from [Lindsey Look](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Lindsey%20Look%22%5d) and [Dave Palumbo](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David+Palumbo%22%5d). Dave also provided me with an "after" sketch of a card I previewed, [Pyxis of Pandemonium](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyxis+of+Pandemonium):
 
-![](http://media.wizards.com/2015/images/daily/SF20151117_Pyxis.png)
+![](https://i.ormos.uk/5a/82/5a823549c6084110ba720d085515247e7fbe70025373a242e28b2a7ee4629736.png)
 
 Fred was kind enough to email after Illuxcon as well:
 
@@ -166,9 +166,9 @@ Second, I wanted to tell you about my interactions at the end of the night on Sa
 
 This isn't the singular experience of one person at Illuxcon. Illuxcon offers opportunities to talk with artists over extended periods of time. A Grand Prix is a wonderful place to thank an artist for their work, but Illuxcon gives you a chance to find out how they got started and what inspires them.
 
-![](http://media.wizards.com/2015/images/daily/SF20151117_Hellhound.png)
+![](https://i.ormos.uk/cf/4d/cf4defcf5aaeb039101944f43dff9d8d561b1e94f7c8c4a8770c084789c8f5d9.png)
 
-![](http://media.wizards.com/2015/images/daily/SF20151117_Volcanic.png)
+![](https://i.ormos.uk/6d/29/6d299a744593b39320f13be2d8b88990be4380bb44622c08ff0d2bf3ad23bdfc.png)
 
 I had long conversations with Mark Poole, [Eric Velhagen](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Eric%20Velhagen%22%5d), and Zack Stella that went beyond the art on the walls. It is this personal experience that brought me back to Illuxcon this year, and will keep me coming back again and again.
 

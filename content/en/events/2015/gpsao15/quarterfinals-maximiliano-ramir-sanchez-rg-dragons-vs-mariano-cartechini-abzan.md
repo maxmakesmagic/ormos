@@ -57,7 +57,7 @@ render_recovery: []
 
 Sanchez had a pretty brutal start and it would seem like Cartechini had little chance of ever winning that one. Sanchez had earned the right to begin the match owing to his superior Swiss standings and led with Elvish Mystic.
 
-**![](http://media.wizards.com/2015/events/gpsao15/qf3_Sanchez.jpg)**  
+**![](https://i.ormos.uk/ce/11/ce1182d70917e8a61a987b4d5af23840e2170fe21b17b037ebccad7104c22a68.jpg)**\
 *Maximiliano Ramir Sanchez delivers the beatings.*
 
 He then followed that up with double [Goblin Rabblemaster](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) and topped it off with Stormbreath Dragon, ending the game as quickly as it started.
@@ -74,7 +74,7 @@ Sanchez attempted a lethal Crater's Claws, but Cartechini responded with [Hero's
 
 That was inconsequential though, because Sanchez booked his seat in the semifinals with the help of double Stormbreath Dragon.
 
-**![](http://media.wizards.com/2015/events/gpsao15/qf3_Cartechini.jpg)**  
+**![](https://i.ormos.uk/fd/9b/fd9b87f28eb562135360850098f77d71b0acff9764c3d3c596447e5d2c1f9f16.jpg)**\
 *Mariano Cartechini falls to double Stormbreath Dragon.*
 
 **Maximiliano Ramir Sanchez 2 - Mariano Cartechini 0**

@@ -70,7 +70,7 @@ render_recovery: []
 ---
 Imagine if winning events on *MTG Arena* awarded boxes of physical *Magic: The Gathering* cards delivered directly to your door. That is now possible thanks to Arena Direct, a new program coming to *MTG Arena*!
 
-![Win physical Magic cards by winning in MTG Arena events—introducing Arena Direct](https://media.wizards.com/2024/images/daily/arena_direct.webp) 
+![Win physical Magic cards by winning in MTG Arena events—introducing Arena Direct](https://i.ormos.uk/75/5f/755f5965e094e660a8e153f835576a187ffa04d4c27533b88e09421e5fe7e977.webp)
 
 ## Overview
 

@@ -75,11 +75,11 @@ Ahem. The promotion will run June 26 until July 16, and we'll declare the winner
 
 There are actually three different sleeves for each of cats or dogs. The first sleeve is earnable June 26–July 2, the second July 3–9, and the final one July 10–16. Codes will not be redeemable until June 26.
 
-![](https://media.wizards.com/2020/images/daily/FBxGCpB9wx.png)
+![](https://i.ormos.uk/70/b5/70b52b889657cc11506222c322e2ec723562a6956455a8f5fa063999661585f5.png)
 
-![](https://media.wizards.com/2020/images/daily/971MeVr5QF.png)
+![](https://i.ormos.uk/a4/c1/a4c1d6e237f03b169a58ab3ff8b0bf7e71b31282e65420138c5c7d8349fd45a5.png)
 
-![](https://media.wizards.com/2020/images/daily/RvnsTMbbn1.png)
+![](https://i.ormos.uk/d3/16/d316d71bd1e8ab45074650fd53ffe2e670472d33436a8321a7cc4d31b9d6fce2.png)
 
 So, check with your local game store, start assuring your favorite pet that they'll totally win (especially if they're a dog), and pick your side today.
 

@@ -58,13 +58,13 @@ With only four players remaining in the tournament, the action is heating up.
 
 Before this event, Zatlkaj had more Pro Tour Top 8s to his name than Grand Prix Top 8s, but he has now evened it up at two apiece. Rodrigues, in his first Grand Prix Top 8, is not as experienced as Zatlkaj, but he is playing the deck that is widely considered to be favored in this matchup.
 
-![](http://media.wizards.com/2014/events/gpsto14/SF_Thiago_Rodrigues.jpg)
+![](https://i.ormos.uk/1a/2c/1a2c02fdcaeb9a78039e15c906d8f80883a7312e0c8ea19e3d9f0d1c4ecf786a.jpg)
 
 *Thiago Rodrigues*
 
 In Game 1, Rodrigues was able to contain Zatlkaj's first couple of threats with [Thoughtseize](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), Hero's Downfall, and [Abzan Charm](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm), but two [Goblin Rabblemaster](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) stuck around. Rodrigues tried to race them with [Siege Rhino](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and [Wingmate Roc](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), but at that point he was already too low on life and facing too many tokens. Zatlkaj attacked and had a burn spell for lethal.
 
-![](http://media.wizards.com/2014/events/gpsto14/SF_Matej_Zatlkaj.jpg)
+![](https://i.ormos.uk/a1/32/a132385261db02efb160edc0cb566d7299eaf61b08089a199d8477cc0355b1be.jpg)
 
 *Matej Zatlkaj*
 
@@ -76,7 +76,7 @@ In Game 2, Zatlkaj had to mulligan down to five, but his hand offered double [Go
 
 Like the other semifinal, this match pitted together a veteran with a Pro Tour Top 8 to his name (Lukas Blohon) and a newcomer to the Grand Prix Top 8 tables (Einar Balvinsson). Unlike the other semifinal, however, the matchup was between two relatively new Standard decks, and there was no clear consensus on who would be favored.
 
-![](http://media.wizards.com/2014/events/gpsto14/SF_Lukas_Blohon.jpg)
+![](https://i.ormos.uk/50/8f/508f60513cb8cbe97f0af8aaf24563496a50874c55171190eb96408c9193b117.jpg)
 
 *Lukas Blohon*
 

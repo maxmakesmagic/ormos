@@ -87,11 +87,11 @@ render_recovery:
 ---
 Wizards of the Coast made a huge splash at last year's PAX Prime with the dramatic reveal of double-faced cards during the *Innistrad* preview party at the Showbox Theater. It was an exciting moment from an amazing party and would seem impossible to top, but that isn't stopping Wizards from trying. In the days leading up to PAX, the theater will once again be transformed—but this year it will be into a tournament venue to host a concentration of the game's best and brightest playing for more than $100,000 and the title of Player of the Year.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw192_tes.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/96/79/9679c89b8d9725279cdc41c32c224a0c0a90e02f28a9bad81592997e56e12f3b.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Ludevic's Test Subject and Ludevic's Abomination | Art by [Nils Hamm](https://web.archive.org/web/20120427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Nils+Hamm%22])
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw192_owe.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Owen Turtenwald</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/da/08/da085f90267f4b52c7c5edea7716f615626fc7526d0de221707c20f62c4dc393.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Owen Turtenwald</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The sixteen-person [Players Championship](/en/events/2012/2012/2012-magic-players-championship-event-information) will take place from Wednesday, August 29, through Friday, August 31, with a top prize of $40,000 and the most prestigious title in the history of the game. The winner of the event will be crowned the 2011–12 Player of the Year. 2011 Player of the Year Owen Turtenwald will be one of the players vying for that title in a unique opportunity to unify the Player of the Year titles that overlap from last year's calendar-based season to the newly reconfigured season that is ending—for everyone but the sixteen Player of the Year hopefuls—at the conclusion of the last elimination round of [Pro Tour *Avacyn Restored*](/en/events/2012/avacynrestored12/pro-tour-avacyn-restored-event-information).
 
@@ -109,7 +109,7 @@ When the players sit down for their first round of play on Wednesday, they will 
 
 "The formats were chosen by members of the Premier Play Team—Helene Bergeot, Scott Larabee, Erik Lauer, Mike Turian, Greg Collins, and myself—to be a combination of relevant, skill-testing, and fun to watch. Standard is in a bit of a lame-duck period right before the rotation at that point, and the Limited format on shelves is the Core Set, so we used Modern and added Cube for some spice," said Forsythe.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw192_men.jpg) 
+![](https://i.ormos.uk/f3/c0/f3c059f538b15a491e453c2d2c7da052ba77d06d5a3ebee0690cfe34d25a7d61.jpg)
 
 Mental Agony | Art by [Greg Staples](https://web.archive.org/web/20120427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Greg+Staples%22])
 
@@ -123,7 +123,7 @@ Day Two of the event will see the players drafting ***Magic** 2013* for three ro
 
 The best part of all of this is that every single round of the event will be covered with live video, text reporting, and enhanced Cover-It-Live floor reporting. Round after round, [the game's best players](/en/events/2012/2012/2012-magic-players-championship) will be paired up and you will get to watch them live. We already talked about Player of the Year Owen Turtenwald having secured a seat to the event. Other "locked" players include Pro Tour Philadelphia winner Samuele Estratti, World Champion Jun'ya Iyanaga, Pro Tour *Dark Ascension* winner Brian Kibler, and **Magic Online** Champion Reid Duke. The winner of Pro Tour *Avacyn Restored* will join them and then the final ten seats will be determined by regional and at-large Pro Point standings.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw192_sam4.jpg) 
+![](https://i.ormos.uk/89/ac/89acbdc18288107b715a33859c078198bee19e0e3a0b23d94e683d2827ab06f5.jpg)
 
 *Samuele Estratti, Jun'ya Iyanaga, Brian Kibler and Reid Duke* 
 
@@ -157,7 +157,7 @@ When you look at the list of names that are jostling to jump ahead of anyone on 
 
 "We are going to see sixteen of the best **Magic** players playing **Magic** for three days," said Larabee. "In most events, you see them in a feature match or two and then maybe on Sunday if they make the Top 8. At the Players Championship, each player will get far more camera time. Viewers will really get a chance to see how these guys play the game." Larabee then went on to explain the influence of the Player of the Year playoff from the start of the 2011 season in Paris.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw192_bat.jpg) 
+![](https://i.ormos.uk/80/cf/80cf1e5389934546370b0e7b7a957bcca670e2a185f1f781483364aaf1022973.jpg)
 
 Battle Hymn | Art by [Nils Hamm](https://web.archive.org/web/20120427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Nils+Hamm%22])
 

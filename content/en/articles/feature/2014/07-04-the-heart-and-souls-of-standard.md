@@ -70,11 +70,11 @@ render_recovery:
 ---
 *Magic 2015* is on the horizon, and [it's looking awesome](https://web.archive.org/web/20140704000000/http://magic.wizards.com/content/magic-2015-core-set-card-set-archive-products-game-info). Besides [the exciting cards](/en/articles/top-decks/2014/06-26-ode-to-jace) I got to [preview](http://www.channelfireball.com/articles/exclusive-magic-2015-preview-hushwing-gryff/), ton of cool cards have been revealed. Among them is [the Soul cycle](/en/articles/makingmagic/2014/06-30-days-of-core-part-2), where six different planes get cards to represent them, and powerful cards at that. The flavor here is great, which should please noted flavor aficionado and Hall of Famer Ben Stark, and the gameplay looks like it's going to match. This cycle is reminiscent of the [Titan cycle](https://web.archive.org/web/20140704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+%5BTitan%5D&set=+%5B%22Magic+2011%22%5D) from *Magic 2011*, and the Titans not only impacted Standard, they took it and turned it on its head. 
 
-![](http://media.wizards.com/images/magic/daily/td/2014/cardcycle_titans_m12.jpg)
+![](https://i.ormos.uk/4b/43/4b43884edc25f065e71aebaf19f91ad23f294a2b78561cc273957078ed20bf39.jpg)
 
 One of the remarkable things about the Titans was how each one got its time in the spotlight. Sure, [Primeval Titan](https://web.archive.org/web/20140704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) was overall the most dominant, but every Titan had at least some time where it was legitimately the best Titan in Standard (even [Frost Titan](https://web.archive.org/web/20140704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan)). Let's take a look at the Souls and see if they can fill the (impressively giant) shoes left by the previous cycle: 
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_afvqwhtqoq_souls.jpg)
+![](https://i.ormos.uk/91/a6/91a6f533e18c72a5b1d001e94b4f04edf350fa56cdbfb7b1998b7a8745639fa0.jpg)
 
 The first thing to note is how powerful each ability is. Starting with the baseline of a 6/6 with a keyword is good, but the activated ability is really the soul of each card, because that's the part of the card you are reliably getting. Granted, some keywords are better than others (flying over trample, for example), but the number one reason the Souls will see play is what they can activate for.
 

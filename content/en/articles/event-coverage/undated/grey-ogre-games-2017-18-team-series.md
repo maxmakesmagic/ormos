@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/GreyOgreGames_Teams.jpg)
+![](https://i.ormos.uk/a0/d9/a0d94bbc72ec1a4e56f4167f4518e462d0a5548600346251bcac106b8b824712.jpg)
 
 Captained by Pro Tour *Hour of Devastation* Top 8 competitor Felix Leong, Grey Ogre Games represents some of Asia's up-and-coming players as they look to make their mark on the Pro Tour.
 

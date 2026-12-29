@@ -134,7 +134,7 @@ But the magical wall held.
 
 The noise lessened. The rumbling faded into a pregnant silence. It should have been too dark to see except Baishya's hands were glowing with the eerie, wispy light.
 
-![](https://media.wizards.com/2018/images/daily/cardart_KTK_Rattleclaw-Mystic.jpg)
+![](https://i.ormos.uk/6c/c3/6cc3fa951d96cdfc661e9c33fa30edcb34c6572544c0842c2a8518923456448f.jpg)
 
 [Rattleclaw Mystic](https://web.archive.org/web/20180613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) | Art by: [Tyler Jacobson](https://web.archive.org/web/20180613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTyler%5D+%5BJacobson%5D)
 
@@ -204,7 +204,7 @@ Baishya had her knife out, kicking each of the crushed goblins to make sure ther
 
 Dragging the laden net behind them, they slogged over to where stands of hardy juniper offered a more stable path down into the valley. Clouds of white haze were still billowing skyward along the avalanche's path. The dragons, taking it as a game, raced in from the distant peaks to breathe fire onto the heaps of snow. Meltwater churned down the valley's cleft in rising bursts of whitewater.
 
-![](https://media.wizards.com/2018/images/daily/cardart_KTK_Thornwood-Falls.jpg)
+![](https://i.ormos.uk/3c/dd/3cdd6b92d11b65c826eb7967bed39c02d392a2a2d9c81627aaa10a4aafc3bd4c.jpg)
 
 [Thornwood Falls](https://web.archive.org/web/20180613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornwood+Falls) | Art by: [Eytan Zana](https://web.archive.org/web/20180613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BEytan%5D+%5BZana%5D)
 
@@ -250,7 +250,7 @@ Naiva handed the net over to other hunters and followed Grandmother and Baishya 
 
 "For Yasova Dragonclaw."
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Yasova_Dragonclaw.jpg)
+![](https://i.ormos.uk/7f/56/7f56d99d8e394d604ca5cab787bf907d2a47fbd3694fe677ce528f37ccd8bf09.jpg)
 
 [Yasova Dragonclaw](https://web.archive.org/web/20180613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yasova+Dragonclaw) | Art by: [Winona Nelson](https://web.archive.org/web/20180613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BWinona%5D+%5BNelson%5D)
 
@@ -278,7 +278,7 @@ Two of the bigger egg-stones drop as if they are already dead. They crack into t
 
 He opens his wings, letting the sun dry out the dampness lingering on his still-soft scales. Craning his supple neck, he studies the landscape. The great shadow ripples across an expanse of forest and grassland toward a ridge of distant mountains. Sunlight returns behind its passage, gilding the scene with vivid colors.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DAR_Timber-Gorge.jpg)
+![](https://i.ormos.uk/27/5d/275da8cb21c834e6a2a48497133e162a0747840692574aa8f3bcc0e7d7800e56.jpg)
 
 [Timber Gorge](https://web.archive.org/web/20180613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timber+Gorge) | Art by: [YW Tang](https://web.archive.org/web/20180613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BYW%5D+%5BTang%5D)
 
@@ -326,7 +326,7 @@ The hunters fling a large net over her head. With a howl of surprise she thrusts
 
 "Quiet. If they see us, you're trapped and at their mercy."
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_mXrnto6kUt.jpg)
+![](https://i.ormos.uk/5f/27/5f272fe5e2a230c508d0e93f0af2142e427bbbccc00b9cd16e9fd70c466de10e.jpg)
 
 Dragon | Art by: [Jack Wang](https://web.archive.org/web/20180613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJack%5D+%5BWang%5D)
 
@@ -374,7 +374,7 @@ Nicol looks at the cloudless sky and the dizzyingly brilliant sun. The sun is ma
 
 "I am not afraid of the hunters," he says, sure that the sun fears nothing.
 
-![](https://media.wizards.com/2018/images/daily/cardart_M14_Mountain.jpg)
+![](https://i.ormos.uk/b7/c2/b7c2bc91db0aa4875062834cce26246ca689cedb46136c7da9861e627597edc4.jpg)
 
 [Mountain](https://web.archive.org/web/20180613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443150) | Art by: [Jonas De Ro](https://web.archive.org/web/20180613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJonas%5D+%5BDe%5D+%5BRo%5D)
 
@@ -422,7 +422,7 @@ Ugin does not reply. He stares all around at the landscape. The world is not new
 
 "I see one!" Nicol spots a dragon swooping low over a herd of animals. It's exhilarating to watch the prey scatter in fear. The dragon snatches a running beast with such grace and power.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_wC4a0ILEfN.jpg)
+![](https://i.ormos.uk/2b/ac/2bacfd4747fd11777e489ff3fc4b9bb04f3513c1e66755851080130dfd6f3719.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20180613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChris%5D+%5BRahn%5D)
 

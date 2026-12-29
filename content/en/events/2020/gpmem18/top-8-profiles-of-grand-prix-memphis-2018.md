@@ -56,7 +56,7 @@ After fifteen rounds of Swiss, the field of 1082 was down to just eight! Let's g
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_miller.jpg)
+![](https://i.ormos.uk/d6/36/d63642e6d14604256e8fa9345972643c261cc28a898733934f8f38391e2e9520.jpg)
 
 **Name:** Blake Miller
 
@@ -84,7 +84,7 @@ This is only my second Grand Prix, so it still hasn’t sunk in yet!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_tenjum.jpg)
+![](https://i.ormos.uk/67/96/679656c3360bf8a15d5065eb97d58a47ecaf5e1db4ff90701c4bedaafb5b3bd7.jpg)
 
 **Name:** Andrew Tenjum
 
@@ -114,7 +114,7 @@ A chance to play on the Pro Tour again.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_schroeder.jpg)
+![](https://i.ormos.uk/5b/f9/5bf99be22a7e6fe363e197fce32184f70b8ccd1cdfd1bde592e64ebddc94117e.jpg)
 
 **Name:** Tyler Schroeder
 
@@ -140,7 +140,7 @@ Some crazy five-color ramp deck.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_heath.jpg)
+![](https://i.ormos.uk/dd/4b/dd4b2fde5b81d05e5828505304fbc72b139be56fd7ee49d5b408168b5cd306e4.jpg)
 
 **Name:** Heath Vance
 
@@ -170,7 +170,7 @@ I qualified for my first Pro Tour.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_barich.jpg)
+![](https://i.ormos.uk/7c/9a/7c9ab7a0cb0e869715a7bb0aacc5429314870e0d48b232bb2b1a6feee2f92d87.jpg)
 
 **Name:** Aaron Barich
 
@@ -200,7 +200,7 @@ Another chance to win a Pro Tour.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_froehlich.jpg)
+![](https://i.ormos.uk/db/dc/dbdc7817bdc0932430e122df9e66c8d458fb69e0a07afc3f2faec93c930d36b5.jpg)
 
 **Name:** Eric Froehlich
 
@@ -230,7 +230,7 @@ I’m going to the Pro Tour!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_kling.jpg)
+![](https://i.ormos.uk/e3/64/e364f0ae91d99335f8845bab6034cf60f0c8c647946f468cb525ac3c49d485c8.jpg)
 
 **Name:** Matthew Kling
 
@@ -258,7 +258,7 @@ My first Pro Tour qualification!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_cochran.jpg)
+![](https://i.ormos.uk/ed/c1/edc17415028872fd1bb7b80c283c8a731a27f47aa5b0ef23e30e89b5eed5f3aa.jpg)
 
 **Name:** Hunter Cochran
 

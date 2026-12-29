@@ -85,7 +85,7 @@ As a professional manager of a baseball team, every single one of those slots is
 
 *Magic* is the same! Sure, you get more than nine slots, but even with 22 or 23, you only have a few actual card slots that can help you win the game.
 
-![](http://media.wizards.com/2015/images/daily/LI20151007_baseball.jpg)
+![](https://i.ormos.uk/68/b3/68b3124b0bafd099ac98aac99cf45f82f88e3769aac6716417a045f955dba5ef.jpg)
 
 This is where my "[Value of a Card](/en/articles/limitedinformation/2013/06-26-the-value-of-a-card)" column comes in. I used [Ornithopter](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) as the example there, because it trips up so many newer players. The basic concept here, of course, is Opportunity Cost. If you play an underperforming, inconsistent, or just plain bad card in your deck, you are bumping out a potentially better option.
 

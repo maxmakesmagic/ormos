@@ -61,7 +61,7 @@ render_recovery:
 ---
 Ben “Benny Beatdown” Lundquist has always been a brewer. For the last decade, it hasn't been unusually for Lundquist to be stalking the top tables of Grand Prix events with interesting decks of his own design.
 
-![](http://media.wizards.com/2016/events/gpny16/gpny16_b-eldrazi_lundquist.jpg)  
+![](https://i.ormos.uk/82/e2/82e220f69b6b53ffd2614e0d6789b9706917bb6a5f7b1253d9a371e149bb2039.jpg)\
 *Ben Lundquist*
 
 We've seen green decks ramping into gigantic Eldrazi like [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) and [Kozilek, the Great Distortion](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+the+Great+Distortion) for quite some time. More recently, we've seen decks like [Adrian Sullivan's Blue Eldrazi Control](https://web.archive.org/web/20160508000000/http://magic.wizards.com/en/events/coverage/gpny16/mon%0A%0Ao-blue-control-with-adrian-sullivan-2016-05-07) that aim to interact their way to the late game.

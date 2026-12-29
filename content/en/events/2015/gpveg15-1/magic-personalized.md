@@ -56,7 +56,7 @@ I found Josh Bishop patiently poised in line to meet Jung Park, the artist behin
 
 The playmat, well, let’s start with that playmat:
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Josh-Bishop.jpg)  
+![](https://i.ormos.uk/85/34/85349f52bea4f6ff224351c5db77d8f359c7bb41732f2815225cd7ff27547b66.jpg)\
 *Josh Bishop shows off the playmat he’s been getting signed since 2008.*
 
 Depending on how large your monitor is, you might be able to make out some of the signatures on the playmat Bishop is hoisting here. There’s the telltale LSV, one from Mark Rosewater, another from Hall of Fame player Rob Dougherty, there’s an Aaron Forsythe, and, the cream of the crop, Richard Garfield. Soon, Jung Park would add his name alongside it.
@@ -69,7 +69,7 @@ In line after line I found people just like Josh Bishop, seeking out their favor
 
 Keith Newyear was also in line to have a playmat signed. I found him excitedly bouncing on his toes in Eric Deschamp’s line, toting his friend’s playmat that he was seeking to fill with artist signatures. He had just dropped from the main event, so he was only just getting started.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Keith-Newyear.JPG)  
+![](https://i.ormos.uk/cd/98/cd98059686ceb2a850500345759b9396fe24ec2405089e2498ab3ac29b188289.jpg)\
 *It was artist signatures now, Vintage later for Keith Newyear.*
 
 But Newyear wasn’t just doing his friend a solid. He’s a fan himself. A Vintage player anxious to play in the 5:30 p.m. event, Newyear was no stranger to pretty pieces of cardboard, calling his black-bordered Mox Ruby and his Black Lotus two of the jewels of his collection.
@@ -82,7 +82,7 @@ It was fitting, standing in Deschamps’ line and talking about Evangel, one of 
 
 Nicole Stoddard was also on a quest to get every artist in attendance to add their touch to something, in this case, her longbox. When I ran into her she had just secured a small piece from Christopher Rush, and she was hurrying off to get more.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Nicole-Stoddard.JPG)  
+![](https://i.ormos.uk/35/ec/35ec929f6bc206394a679c45f948ea077cdc028f3eabb0ca33cc10b912b2fbc9.jpg)\
 *Nicole Stoddard loves personalizing Magic. This box certainly qualifies.*
 
 “This is the best,” she said showing off what the artists had created for her. “I want *Magic* to be personalized.”
@@ -95,7 +95,7 @@ She excitedly listed off her favorite artists and pieces one-by-one. Steve Argyl
 
 Stoddard wasn’t even the most enthusiastic art lover I met. Jared Smith, a Mesa, Arizona player who has been with the game basically from the beginning, had binders and binders of artist proofs and signed cards. The one he was happiest with securing this weekend was a goblin drawn by Pete Venters, an artist who has been with the game as long as Smith has played.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Jared-Smith.JPG)  
+![](https://i.ormos.uk/0b/ff/0bff08d1705a57372676221b01a2a24dc01a966c5612d3168eef7bb783d471c0.jpg)\
 *Jared Smith shows off his Pete Venters-drawn goblin.*
 
 For Smith, part of the appeal of the art was the history. His binder was full of Thrulls and Saprolings and cards from Fallen Empires that time has forgotten.
@@ -118,7 +118,7 @@ And that love of art has kept Smith attending event after event.
 
 Joey Yamaj, a player who came all the way from Hawaii and was just finishing up with Karla Ortiz, agreed.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Joey-Yamaj.JPG)  
+![](https://i.ormos.uk/0b/e0/0be0e87940a987c8e4186a15b23efee137324bad5281f57f520ee8b3cf016ba7.jpg)\
 *Joey Yamaj after visiting artist Karla Ortiz.*
 
 “The art is basically the second reason I play the game. The first is actually playing the game, but art is definitely second,” he said.
@@ -127,7 +127,7 @@ He didn’t love the goofy art of Orcish Conscripts, but he had a clear favorite
 
 Justine Merrill counts herself as another Ponder fan. She was on a bit of a quest of her own, seeking to get all of the artists to sign her Grand Prix playmat in gold. For her, the art is how she plays the game, since she’s relatively new and identifies strongly with some of the more naturalistic pieces.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Justine-Merrill.JPG)  
+![](https://i.ormos.uk/0a/70/0a70838e25bf8151feaa95562352d9cf6876ca0e98d1d4a716f85d75b1d83213.jpg)\
 *Justine Merrill is on a quest to fill her playmat with gold artist signatures.*
 
 “I like the flowy stuff,” she said. “Vendilion Clique is amazing. Ponder was a really good print.”

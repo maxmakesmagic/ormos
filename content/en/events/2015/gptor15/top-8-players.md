@@ -81,7 +81,7 @@ I may have gone a little crazy with the Windstorms.
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gptor15/GPToronto2015_T8Jacobson.jpg)Name**: Mark Jacobson
+**![](https://i.ormos.uk/61/48/6148a8d54befcba77f402871d8afb7b329afdf0dd954667f637f2638473f52ba.jpg)Name**: Mark Jacobson
 
 **Age:** 25
 
@@ -112,7 +112,7 @@ Jurassic World? Shoutouts to [Deathmist Raptor](https://web.archive.org/web/2015
 * * *
 
   
-**![](http://media.wizards.com/2015/events/gptor15/GPToronto2015_T8Weitz.jpg)Name**: Benjamin Weitz
+**![](https://i.ormos.uk/e4/33/e43329a88ae13ba4b0af191def86866b328d8d0ccb825baff415420c2d524f17.jpg)Name**: Benjamin Weitz
 
 **Age:** 25 as of yesterday!
 
@@ -202,7 +202,7 @@ Paul Blart Mall Cop 2
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gptor15/GPToronto2015_T8Fournier.jpg)Name**: Daniel Fournier
+**![](https://i.ormos.uk/be/d7/bed717e234344e7e6d4c94b8e4df2df0806b06384893fbf90188c46aef002ede.jpg)Name**: Daniel Fournier
 
 **Age:** 23
 
@@ -234,7 +234,7 @@ Summer of a Movie!
 
   
   
-**![](http://media.wizards.com/2015/events/gptor15/GPToronto2015_T8Siow.jpg)Name**: Lucas Siow
+**![](https://i.ormos.uk/c1/8a/c18a4bbbe4c5a8684ac2f5ba8623d15ce1147c5ba5558f8533e0358faaddef7a.jpg)Name**: Lucas Siow
 
 **Age:** 29
 
@@ -264,7 +264,7 @@ Avengers: Age of Ultron
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gptor15/GPToronto2015_T8Nelson.jpg)Name**: Brad Nelson
+**![](https://i.ormos.uk/91/ca/91cae146f067645a931cfdf73fb01143cf1b2a08985098d95d87f0739e398bba.jpg)Name**: Brad Nelson
 
 **Age:** 28
 

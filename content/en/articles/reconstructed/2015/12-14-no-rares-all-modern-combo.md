@@ -148,7 +148,7 @@ Enter: [Retraction Helix](https://web.archive.org/web/20151214000000/http://gath
 
 Now, every time you play a colorless spell, you can bounce something. Which means that if you have, say, an artifact that costs zero to cast such as Memnite, you can just loop it over and over and over again by playing it, bouncing it, untapping your drone, and casting it again. Now this doesn't inherently get you anywhere. . . . But with a [Kozilek's Sentinel](https://web.archive.org/web/20151214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Sentinel), [Molten Nursery](https://web.archive.org/web/20151214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Nursery), or simply another [Nettle Drone](https://web.archive.org/web/20151214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone), that equals one very dead opponent.
 
-![](http://media.wizards.com/2015/images/daily/RC20151019_Colorless-Matters.png)
+![](https://i.ormos.uk/a8/0a/a80a930d6370023a7712f21fb839685c751352aeb6e9bdbc85c24741e9589931.png)
 
 Boom! They're dead. Pretty cool, right?
 

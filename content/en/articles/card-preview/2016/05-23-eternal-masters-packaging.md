@@ -68,13 +68,13 @@ First up, it's banned in Modern, incredibly powerful in Legacy, and one of the g
 
 ![](http://media.wizards.com/2016/adhfianalodifdj2_EMA/en_Q1ty4hS9yB.png)
 
-![](http://media.wizards.com/2016/images/daily/XC6NgZgpGL.png)
+![](https://i.ormos.uk/47/d1/47d1014de6a613a1fe9b8b29e7c89244c6f5ef12f2b4e5014c72d787d269e07f.png)
 
 On our second booster, weighing in at 3 power and 2 toughness, hailing from the plane of Alara, it's the banned-in-Modern *Bloooooooooood-braaaaaaaaaaid Elllllllllf*!
 
 ![](http://media.wizards.com/2016/adhfianalodifdj2_EMA/en_PbzylUZQJk.png)
 
-![](http://media.wizards.com/2016/images/daily/ASW37OK3Kr.png)
+![](https://i.ormos.uk/3e/38/3e38d2cf473b3af94ea68500efad2c0151b481795cfdb5d5cdfc57bceaaba59e.png)
 
 And finally, in our third booster of the set we have...
 
@@ -82,4 +82,4 @@ Well, I'm going to let [The Professor](https://youtu.be/k9jR4_23GTo) tell you a
 
 The booster carrying the image of The Professor's preview card looks a little like this:
 
-![](http://media.wizards.com/2016/images/daily/gwLLJCmiSz.png)
+![](https://i.ormos.uk/a3/a6/a3a6654ada3dce70617cb87fdb6145e4802ed70e78514f3ebb51f9bd4fe936c8.png)

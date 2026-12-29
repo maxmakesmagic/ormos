@@ -84,7 +84,7 @@ render_recovery: []
 
 # *STRIXHAVEN* MASTERY PASS
 
-![Mastery Pass graphic](https://media.wizards.com/2021/images/daily/nhTwucDWQx.PNG)
+![Mastery Pass graphic](https://i.ormos.uk/32/65/3265029e361df8c972b21622c2620f2e5f5727b72201f143ebbbd28687e71d37.png)
 
 ## AVATARS
 

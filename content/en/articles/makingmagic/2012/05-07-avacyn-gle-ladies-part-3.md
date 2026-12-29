@@ -96,7 +96,7 @@ render_recovery:
 ---
 Welcome to Pro Tour *Avacyn Restored* Week. This week, the site will be talking all about *Avacyn Restored* and the [Pro Tour that will use it](https://web.archive.org/web/20120507000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12). To keep in tradition with my [last Pro Tour theme week](/en/articles/makingmagic/2012/02-06-dark-shadows-part-3), I'll be doing the third part of a three-part article of card-by-card stories of the set. Go read [Part 1](/en/articles/makingmagic/2012/04-23-avacyn-gle-ladies-part-1) and [Part 2](/en/articles/makingmagic/2012/04-30-avacyn-gle-ladies-part-2) first if you haven't yet.
 
-![](https://i.ormos.uk/fd/c3/fdc3fa5ecacf58a8068bc3e8679201c17b634b8a293087f09ac334b1abb8b0e6.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card01b.jpg)
+![](https://i.ormos.uk/fd/c3/fdc3fa5ecacf58a8068bc3e8679201c17b634b8a293087f09ac334b1abb8b0e6.jpg)![](https://i.ormos.uk/d9/e5/d9e5e7f1620b22390559238bbaa0bfb035a9c5c7753c09c699d36b27885a997d.jpg)
 
 I have an interesting relationship with the exile zone. So much so that I even made a card in *Unhinged* to vent my frustration.
 
@@ -130,7 +130,7 @@ So *Avacyn Restored* needed basic land. Every large set has basic land. This was
 
 The solution was an elegant one. Let the artists of the *Avacyn Restored* basic lands go back and show the same scenes from the *Innistrad* basic land but now with a lighter, less ominous feel. How do we show the change on Innistrad? Through the contrast of the basic lands. If you want to see more of this, [check out this **Magic** Arcana](/en/articles/arcana/2012/04-23-avacyn-restored-basic-lands).
 
-![](https://i.ormos.uk/6f/6a/6f6a1aff08dc08c2aa1ef254e53b99b86a85893d7d2899278154b3e0c6575597.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card03b.jpg)
+![](https://i.ormos.uk/6f/6a/6f6a1aff08dc08c2aa1ef254e53b99b86a85893d7d2899278154b3e0c6575597.jpg)![](https://i.ormos.uk/01/30/01304e6437bd1c78c137c0ad18584366b4b56bf1dfabc85dde49d8cc38258cc1.jpg)
 
 This card solved an interesting design problem. We wanted the flavor of the humans driving out the monsters. The problem, though, was that *Avacyn Restored* was being drafted by itself and the change in the tone of the set meant there were a lot fewer monster cards in the set. By letting the card name a creature type, it had the flavor we wanted and allowed players in Constructed to use this card as an answer to tribal-themed monster decks. In Limited though, you can use it however you need to, meaning you can name things like Angels and Humans. The fact that you name it allows needed functionality while keeping the flavor.
 
@@ -146,7 +146,7 @@ The scrolls were designed for multiple reasons. One was to show contrast between
 
 Avacyn likes angels and wants to help you. [Griselbrand](https://web.archive.org/web/20120507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) likes demons and likes hurting people—in this case, your opponent. These cards might seem very innocuous but they are doing very important work communicating the major themes of the set.
 
-![](https://i.ormos.uk/c4/66/c466d223404566c38f639d5711cbd4340d516fbe8fff0a63ead7cd4a81a60c83.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card05b.jpg)
+![](https://i.ormos.uk/c4/66/c466d223404566c38f639d5711cbd4340d516fbe8fff0a63ead7cd4a81a60c83.jpg)![](https://i.ormos.uk/7e/4f/7e4f672e046fe8cd08a6bf63fff261c2ac86b18414e8adf259bfcc4a3f08eab9.jpg)
 
 The number one comment with Tamiyo I've received is, "She doesn't feel like she belongs in this block." My response is that what people are really saying is, "She doesn't seem to fit in this world." My response to this is, "Exactly. That's the point."
 
@@ -162,7 +162,7 @@ I bring this up because one of the things we don't do that often is play up the 
 
 A lot of that, though, is going to depend on how Tamiyo is received. If players like having a Planeswalker clearly from a plane of **Magic**'s past, perhaps we'll do more. I know I'd like to see more Planeswalkers who feel like they come from somewhere else.
 
-![](https://i.ormos.uk/7d/51/7d518a2f460e7bdb5980d44a2ea90e818c44d61902ad2c0d53dcb615c8986dcd.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card06b.jpg)
+![](https://i.ormos.uk/7d/51/7d518a2f460e7bdb5980d44a2ea90e818c44d61902ad2c0d53dcb615c8986dcd.jpg)![](https://i.ormos.uk/31/ec/31ec7cc7727e1304bf6aa6c96be36d7b72978b7a3be4f627735800f78f6d3fa3.jpg)
 
 I've done a lot of interviews for *Avacyn Restored*. In just about all of them I'm asked what my favorite card is from the set. In each one, I say [Thatcher Revolt](https://web.archive.org/web/20120507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thatcher+Revolt). *Why*, you might ask? The card is not at all splashy and doesn't even seem on the surface like it has much to do with *Avacyn Restored*. This is the Angel set. Why am I enamored with three angry farmhands?
 
@@ -184,7 +184,7 @@ In fact, there was a fight for what tokens [Thatcher Revolt](https://web.archive
 
 If you managed to get to the Prerelease last week, hopefully you've started to get a sense of the set's synergies and why [Thatcher Revolt](https://web.archive.org/web/20120507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thatcher+Revolt) is a figurative Swiss Army Knife for the set's Limited. If not, you soon will.
 
-![](https://i.ormos.uk/15/05/1505f9a96c282d33b2a6aa79f480f781e9a207a3bef106c5a97081f26004fd29.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card07b.jpg)
+![](https://i.ormos.uk/15/05/1505f9a96c282d33b2a6aa79f480f781e9a207a3bef106c5a97081f26004fd29.jpg)![](https://i.ormos.uk/4d/4e/4d4e9b8b5e05a625da4f82ad3e5099e765953dfeedbf02a908ee8fb3dae62540.jpg)
 
 Now we get to the other Planeswalker of *Avacyn Restored*. The number one question I've been getting on Tibalt is, "Why does the discard have to be random?" The answer is because it would be too strong if it wasn't random. Development decided it wanted to try and make a two-mana Planeswalker, so that meant putting a lot of restrictions on the card.
 
@@ -192,19 +192,19 @@ Why did Tibalt have to be two mana? One of the challenges of making Planeswalker
 
 The number two question about Tibalt I've received is, "Was he named after the character from *Romeo amp; Juliet*?" I don't think he was, although many of us were aware of the name because of *Romeo amp; Juliet*. In fact, Tibalt's name (which is spelled differently; the character in the play was Tybalt) has spawned numerous *Romeo amp; Juliet* jokes. My favorite, created by Shakespeare fan and **Magic** card designer Shawn Main, is that any creature that kills Tibalt is exiled.
 
-![](https://i.ormos.uk/bc/90/bc905f97a195c99e4774b78c9384b1b15dcb7d9f3d632d4350ea7dc64c6f8a7e.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card08b.jpg)
+![](https://i.ormos.uk/bc/90/bc905f97a195c99e4774b78c9384b1b15dcb7d9f3d632d4350ea7dc64c6f8a7e.jpg)![](https://i.ormos.uk/86/d4/86d4170ac99f91afbecb830bb4d98a2686b173229a3167ab73c1f3ea1d8ce9b3.jpg)
 
 The funniest thing about this card is that it's poking a small joke at Ramp;D. For those of you who are unaware, we refer to the giant series of desks where **Magic** Ramp;D works as the Pit. (My daily comic, [Tales from the Pit](http://markrosewater.tumblr.com/tagged/Tales-from-the-Pit), is named after it.) We also refer to people who sit in the pit as Pit Dwellers, so this name is a bit of an inside joke.
 
 Mechanically, the interesting thing about it is that it does something designers love to do. It takes a mechanic and finds a way to invert how it normally works. You see, with most undying creatures you want them to die because they come back stronger, but [Treacherous Pit-Dweller](https://web.archive.org/web/20120507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treacherous+Pit-Dweller) is the undying card where undying is a drawback, not an upside mechanic. I don't like to do too many of these kinds of cards but one or two a set is usually fine.
 
-![](https://i.ormos.uk/3a/1b/3a1bf4914abe71cdc5fe8970d185a53c92ccf28368d6ea3f4eb53c4818a05498.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card09b.jpg)
+![](https://i.ormos.uk/3a/1b/3a1bf4914abe71cdc5fe8970d185a53c92ccf28368d6ea3f4eb53c4818a05498.jpg)![](https://i.ormos.uk/c4/b4/c4b4a420a1c957658513aa05b16000d96d169103d0688b5b53da1383e4cbf0d5.jpg)
 
 I've talked previously about how we decided to make green the best color for soulbond. One of the ways we did this was to put all the power-boosting soulbond cards in green. Why does this matter? Because the power-boosting cards have a very unique quality among soulbond cards. They are the only ones where you are encouraged to pair them with themselves.
 
 Usually, you don't want to pair the same creature with itself because having the same ability twice doesn't do anything extra. But power-boosting stacks, so it does work. Remember, if you pair a [Trusted Forcemage](https://web.archive.org/web/20120507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trusted+Forcemage) with another [Trusted Forcemage](https://web.archive.org/web/20120507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trusted+Forcemage) both become 4/4 creatures.
 
-![](https://i.ormos.uk/40/eb/40ebfca3f5c43064ddd30e5ad591190938cb226c24c322191efa9649ea269246.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card10b.jpg)
+![](https://i.ormos.uk/40/eb/40ebfca3f5c43064ddd30e5ad591190938cb226c24c322191efa9649ea269246.jpg)![](https://i.ormos.uk/5d/85/5d85b369b08c6fab56bf2e2e63e2a20caee188c7354c90d085c011c85083d08b.jpg)
 
 This is what Ramp;D calls a "punisher card." That is, the card gives the opponent two choices to pick from, and either choice is a punishment because it does something bad for your opponent or something good for you. Usually, one of the choices is direct damage to the opponent.
 
@@ -212,11 +212,11 @@ I made the original punisher cards in *Odyssey* because I was trying to find dif
 
 The punisher cards went over very well. So much so that we've pulled them out from time to time. [Vexing Devil](https://web.archive.org/web/20120507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Devil) has not bucked this trend and initial response to [Vexing Devil](https://web.archive.org/web/20120507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Devil) has been very strong.
 
-![](https://i.ormos.uk/9d/c7/9dc755f7ad57cb403cd8a32df151cffb28d8061d088d2a45ae9d9e0f7f51dfac.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card11b.jpg)
+![](https://i.ormos.uk/9d/c7/9dc755f7ad57cb403cd8a32df151cffb28d8061d088d2a45ae9d9e0f7f51dfac.jpg)![](https://i.ormos.uk/87/e6/87e6fdae79979c024aa57e0d5c9a541bd03c3b36b716d7d8e3d366c1a37e5303.jpg)
 
 So we wanted a creature that was more offensive than defensive. We talked about a bunch of different ways to do it when we stumbled upon this simple design. What if we just made it bigger when you are able to attack? I like that this card hints at what it wants without bluntly telling you. There is a time and a place for cards to be blunt, but I like the fact that sometimes the cards get to be a little subtler with their intent. The mechanics themselves push you in the right direction without having to loudly tell you that's what it's doing.
 
-![](https://i.ormos.uk/f2/5d/f25db5be4ee24cc6b407a8ce0a244dc58cc58e88fba2382b245c7255c921cfca.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm194_card12b.jpg)
+![](https://i.ormos.uk/f2/5d/f25db5be4ee24cc6b407a8ce0a244dc58cc58e88fba2382b245c7255c921cfca.jpg)![](https://i.ormos.uk/96/e2/96e296655dacd516a041cabfe1c648ae20a65d7245900f57d8bffb9a2abd63f3.jpg)
 
 I have talked numerous times about the weekly Tuesday **Magic** meetings, but I've spent far less time talking about an equally important Tuesday meeting about **Magic**. The meeting is called Card Crafting, and it is a chance for the core designers and developers to get together and talk through technical issues. For example, this was the meeting where we figured out how we were going to separate blue looting from red looting.
 

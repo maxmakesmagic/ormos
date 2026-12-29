@@ -69,7 +69,7 @@ Quite the contrary, actually.
 
 Talking about the "most basic" sets in **Magic** is a different kind of excitement for me. It's quiet, soft, and caring. It has a loud voice from time to time, but it's more about kind words shared around a small table. The Core Set is where **Magic** comes home, and it's where I go to introduce friends to the game.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf152_sanctuary.jpg)  
+![](https://i.ormos.uk/20/6a/206a6f94451d790eb855b181cc632406fbe40d5913ea4039d084796d4a5b169d.jpg)
 
 A Legacy of Infamy
 
@@ -105,7 +105,7 @@ Our familiarity with the game can be deadly to new players. We need to hold ours
 
 You must be *patient* with your friends. Whether they're coming from [**Duels of the Planeswalkers 2012**](http://duelsoftheplaneswalkers.com/) or some fresh pack of cards, it's time that you're going to need the most. **Magic** is complex, so learning it naturally has a curve. If your friend already has some rules knowledge, start by finding out what they know. Find out what they don't know. Find out what they're uncomfortable with. And most importantly, let them drive the discussion.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf152_pride.jpg)  
+![](https://i.ormos.uk/5d/6f/5d6f670ef1f283e6f50318142869826d6cef7f1634438f0f6a167942584cb00c.jpg)
 
 It isn't the patience to play **Magic** for hours that I'm talking about. (I'm sure most of us can already do just that.) You have to be patient as your friend explores **Magic** in his or her own way. That's why I try to keep simpler decks and core set booster packs handy: I need to convey the essence of what they're looking for without overloading everything. In that context, [Shock](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) can be the better card than [Burst Lightning](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning) or [Galvanic Blast](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast).
 
@@ -113,7 +113,7 @@ It isn't the patience to play **Magic** for hours that I'm talking about. (I'm s
 
 You should know your friends better than I do, and each player wants to learn in different ways. That's where the *forethought* to bring what they want comes into play. Each color, each card, has different flavor and game play. Matching interests and decks up to your friends desires is something you want to do. Just like movies and other games, what your friend likes could be dramatically different from what you do.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf152_foresee.jpg)  
+![](https://i.ormos.uk/a1/46/a146d99a4f9ba25c3d4a4883da4f710730e1990a688c42d30e15e2c797737027.jpg)
 
 It doesn't make much sense to only show the things you like. I'm a fan of attacking with creatures and making tokens, but some of my friends really enjoy fidgeting with artifacts and enchantments while casting [Cancel](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) and [Fog](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog). **Magic** is made up of more than aggressive dudes, and it's up to you to plan ahead for the contingencies where your friends don't enjoy exactly the same thing as you.
 
@@ -121,7 +121,7 @@ Part of what makes core sets great is that they include facets of every color. R
 
 Of course, just because a color *can* do something doesn't mean it will do it well. That's where the final piece of the puzzle fits: *humility*. **Magic** is a game, and winning games is often pretty fun. It's isn't just "some" players who like to win; every player is genuinely working towards victory.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf152_favor.jpg)  
+![](https://i.ormos.uk/93/42/93421f9987699430837eb554e45e0d7c6831fcff98d3cf2358ed443cf5fce0c1.jpg)
 
 How each of make choices during our games is open to a lot of discussion. What's important when sharing **Magic** isn't to play it "right" but to play it "fun." It might make sense to take your [**Friday Night Magic**](https://web.archive.org/web/20110718000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm) battle-ready Standard deck and play against your friend's Intro Deck, but that doesn't mean it would be fun for either of you. You shouldn't necessarily throw games and intentionally lose, either, as that can cause more harm than help in the long run.
 
@@ -279,7 +279,7 @@ Bringing friends into **Magic** isn't easy. Today only scratches the surface of 
 If you've been looking to introduce a friend to **Magic**, I'd love to hear about it. What did you try? How did it go? What would you have done differently? What are you planning to do next time? I'll be reading all of the stories you share in the forums or through email, looking for the best of them.
 
   
-![](http://media.wizards.com/images/magic/daily/sf/sf152_warstorm.jpg)  
+![](https://i.ormos.uk/b1/1a/b11a154aa3f2cba48369bc9fa10ab112d4846210906e6e06f34893212302b2da.jpg)
 
 I also have a friend I'd like to show **Magic** to, and I want you to help! With your experiences, and a little voting, I know we'll all be ready together. Which brings me to this week's poll:
 

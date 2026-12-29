@@ -285,9 +285,9 @@ There's at least one Snickering Squirrel that would disagree. And silver-bordere
 
 Watermarks are an image that goes behind the text in a text box (with one addition listed in a second). *Unstable* has five new watermarks, one for each faction. The one addition is that we consider the faction symbols in the bottom right corner of the Contraptions to be watermarks.
 
-![](https://media.wizards.com/2017/images/daily/wPW2Hu5h2z.png)
+![](https://i.ormos.uk/29/fd/29fd49cf386322b9131895fd5a0add8ef8d65210498964c460533cc8836b3222.png)
 
-![](https://media.wizards.com/2017/images/daily/E5SavxhGse.png)
+![](https://i.ormos.uk/f1/f9/f1f95050bcd0bee33d14cc2bd422e4490fb5379b4ee07dd81087095ce1392308.png)
 
 The five factions in *Unstable* are:
 

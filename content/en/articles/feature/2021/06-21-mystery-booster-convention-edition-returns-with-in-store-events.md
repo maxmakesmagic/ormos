@@ -79,9 +79,9 @@ render_recovery: []
 ---
 The [Summer of Legend](/en/articles/feature/2021/05-06-welcome-to-the-summer-of-legend) continues with one of the most exciting features for in-store play: the return of *Mystery Booster: Convention Edition*!
 
-![Mystery Booster Convention Edition Booster Display](https://media.wizards.com/2021/images/daily/ABfb7VQuaQ_3.png)
+![Mystery Booster Convention Edition Booster Display](https://i.ormos.uk/f0/5c/f05ca8c5d4d68904d7fbf7758728d32aa1e4b3b0955ff10f28daed0723605a79.png)
 
-![Mystery Booster Convention Edition Booster Pack](https://media.wizards.com/2021/images/daily/ABfb7VQuaQ_2.png)
+![Mystery Booster Convention Edition Booster Pack](https://i.ormos.uk/ab/7c/ab7cb7dd13ccf2507a2b4361a0f661a374625b57af744e4e8ac669737d3e5560.png)
 
 Beginning August 20, limited quantities of *Mystery Booster: Convention Edition* will be available at WPN stores, with in-store play events available where possible, making for an exclusive experience that can be shared between players around the world.
 

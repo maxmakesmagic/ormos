@@ -71,7 +71,7 @@ Hello, and welcome to Dead or Alive?, where the only thing crazier than the comb
 
 **Ash:** Hi.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl266_ash.jpg)
+![](https://i.ormos.uk/8f/00/8f004d1110c96eb029cac4cd66c175dac5ef3cabf7a96663261bf30f2eba82bc.jpg)
 
 [Ashen Rider](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen+Rider) | Art by [Chris Rahn](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Chris+Rahn%22])
 
@@ -83,7 +83,7 @@ Wonderful, wonderful! Ash's specialty is exiling permanents. He'll get rid of on
 
 Our second contestant is [Gift of Immortality](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Immortality)! Why don't you say hi to all the folks back home, Morty?
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl266_morty.jpg)
+![](https://i.ormos.uk/51/bf/51bf240f80bc47e80a64ffdc2f035d3115db8a80e8ad681605dd4a49a3e17545.jpg)
 
 [Gift of Immortality](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Immortality) | Art by [Matt Stewart](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Matt%20Stewart%22])
 
@@ -351,7 +351,7 @@ Well folks, it looks like tonight's winner is Morty! Come on down here, Morty, a
 
 **Voice-Over Guy**: And tonight's prize is... A new bow! With this fine shortbow from Nylea, you can gain life, add counters, and even mow down blockers like a Gorgon! With four unique settings to choose from, you'll be prepared for nearly any situation. Nylea! From the makers of *Theros*. Retail value: ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl266_winnerwinnerchickendinner.jpg)
+![](https://i.ormos.uk/a8/15/a81569d9e1c88977dbe202868791b5f878a909c214245fc62ed81aad83bbacfe.jpg)
 
  
 

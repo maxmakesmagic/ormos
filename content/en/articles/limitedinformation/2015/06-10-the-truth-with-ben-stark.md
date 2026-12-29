@@ -67,7 +67,7 @@ Many late-night drafts have fired, and I've been immersed in the culture of the 
 
 One of the people I've spent the most time with is Pro Tour Hall of Famer Ben Stark. Ben and I have roomed together before, and decided to room together for this trip as well. We have a lot in common. We both have similar lives, we both travel a lot, we have similar professions, and our hobbies line up almost perfectly. We've played basketball a bunch of times, drafted some, and ate a lot. You get the idea. Oh and Ben made the Top 8 of the GP.
 
-![](http://media.wizards.com/2015/images/daily/Stark_Ben_1.jpg)
+![](https://i.ormos.uk/59/2c/592c554f139cb28f2a92c8da31e0b6a9b6a62aa1d9cd1cb7f993d0defa0a41a0.jpg)
 
 *Hall of Fame Pro Ben Stark*
 

@@ -60,7 +60,7 @@ Kerem was playing the ubiquitous Hangarback Abzan, Vieren had brought a somewhat
 
 Kerem got off to an unusually slow start with [Anafenza, the Foremost](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) being his first play and [Ajani, Mentor of Heroes](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Mentor+of+Heroes) his second. Both never made it to the battlefield though, thanks to [Clash of Wills](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) and [Negate](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), respectively.
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_fm7_vieren-b.jpg)  
+![](https://i.ormos.uk/1e/de/1ede3a06d9cd29ca54a4db1098dbc512d4cf75460467010ac48de1d4e5816c4b.jpg)\
 *Peter Vieren*
 
 [Fleecemane Lion](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) caught [Bile Blight](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), [Elspeth, Sun's Champion](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) met [Hero's Downfall](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), [Ajani, Mentor of Heroes](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Mentor+of+Heroes) ran into [Dissolve](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) … Vieren seemed to have all the answers, partly thanks to a [Jace's Ingenuity](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) squeezed in between. He even had the perfect foil for when [Hangarback Walker](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) left behind a number of Thopter tokens: [Silumgar, the Drifting Death](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death).
@@ -69,7 +69,7 @@ Kerem got off to an unusually slow start with [Anafenza, the Foremost](https://w
 
 In the second game, things began with a mulligan for Vieren and a [Hangarback Walker](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) for Kerem. [Anafenza, the Foremost](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) came next, and when Kerem followed it up with [Thoughtseize](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) he saw a hand with one [Dig Through Time](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) and lands.
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_fm7_kerem-b.jpg)  
+![](https://i.ormos.uk/d8/48/d848e9e43d105d78fd0d54a268dc934e34e379b2ef26efa478bc5486379a6bf8.jpg)\
 *Hannes Kerem*
 
 Now left without any spell at all, it didn't take Vieren long to concede and pick up his cards.

@@ -79,7 +79,7 @@ render_recovery: []
 
 This weekend features the first lull in the *Magic* premier play stream schedule for the next couple of weeks. However, in less than four weeks, we'll be delving into the biggest week of *Magic* coverage for the year.
 
-![](http://media.wizards.com/2014/images/daily/graphic-MTG-WorldsWeek.png)
+![](https://i.ormos.uk/c6/33/c633f619f475052bb71c2943bea314cb81c1643ca3f091ce79ccfe726b196d2a.png)
 
 Worlds Week, featuring the World Championship and the World *Magic* Cup, begins on December 2. That is Day One of the 2014 World Championship, where 24 of the world's best players will compete for *Magic*'s biggest title.
 
@@ -93,13 +93,13 @@ Then, on Sunday, December 7, watch the playoffs for both of these events as we s
 
 Looking to fill the time between now and Worlds Week? While there are no Grand Prix taking place this weekend, there's still fresh content for you to check out!
 
-![](http://media.wizards.com/2014/images/daily/Playoff%20W2%20bracket.jpg)
+![](https://i.ormos.uk/71/b2/71b2c1d2bf886dee9e62fecaeed9b62e9452ae685841f27383364ce5ea58fd55.jpg)
 
 The [Vintage Super League](http://vintagesuperleague.com/)'s inaugural season is nearing a close. In the second week of the playoff, Hall of Famer Luis Scott-Vargas will battle against Eric Froehlich in the 75-card Sultai-fueled [Fastbond](https://web.archive.org/web/20141107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond) mirror match to see who will move on to face Steve Menendian and his Blue-Red Delver deck in the finals. It's best two out of three *matches*, so anything can happen. Who will move on to compete against the Delver menace?
 
 Join host Randy Buehler with guest commentary from the competitors on Tuesday, November 11, at 7 p.m. PT/10 p.m. ET/2 a.m. GMT to see the matches play out live!
 
-![](http://media.wizards.com/2014/images/daily/round1-bracket-pre-10nov.jpg)
+![](https://i.ormos.uk/87/a6/87a6bd6d3363e894beb04263a72e6bdba0ef8b77da0cdcb36474694239e9fd6e.jpg)
 
 The second week of the Swedish Super Cup highlights the remaining two matches for the first-round quarterfinals, where the competitors will battle with their favorite Standard decks from *Magic* history!
 
@@ -107,7 +107,7 @@ This Sunday, Olle Råde will compete against Elias Watsfeldt, and Anton Jonsson 
 
 The matches begin at the [SvMTV Twitch channel](http://www.twitch.tv/svmtv) on Monday, November 10, at 12 p.m. PT/3 p.m. ET/8 p.m. GMT.
 
-![](http://media.wizards.com/2014/images/daily/vg20140926_openseries.jpg)
+![](https://i.ormos.uk/2f/dd/2fdd6a5d16be1d67b66cb6c8b3e59b5dd5a63967f300c45ef173b0d028617b14.jpg)
 
 Looking to watch some Standard and Legacy in action? The SCGLive crew's got you covered this weekend. The [StarCityGames.com](http://www.starcitygames.com/) Open Series makes a stop in Columbus, Ohio, this weekend. The last Open Series in Oakland caused a stir in both formats, with Ivan Jen's Jeskai Heroic Combo deck causing Standard commotion and Joseph Moreno's Dredge reminding Legacy Delver players that ignoring [Golgari Grave-Troll](https://web.archive.org/web/20141107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll) and pals can have consequences.
 

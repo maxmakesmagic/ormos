@@ -61,7 +61,7 @@ Ricardo Nunes Martins, on the other side of the table, is running one of the mos
 
 The first game was all about Monastery Mentor. Nunes Martins used [Thoughtseize](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to force it through and subsequently protected it from removal with his own Silumgar's Scorn. A couple of turns later, the Mentor had made an army of tokens, and Damo Da Rosa's [Foul-Tongue Invocation](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) was ineffectual. With several spells to trigger prowess, Nunes Martins quickly overwhelmed the Pro Tour Champion.
 
-![](http://media.wizards.com/2015/events/gpsao15/QF2_Paulo-Vitor-and-Ricardo.jpg)  
+![](https://i.ormos.uk/b9/10/b910746d20ed409ba8d16d2b48993b7316b2d6975c4b6c6606a588e52d3c1857.jpg)\
 *Ricardo Nunes Martins (left) and Paulo Vitor Damo Da Rosa (right)*
 
 Paulo Vitor Damo Da Rosa 0 - Ricardo Nunes Martins 1
@@ -70,7 +70,7 @@ Paulo Vitor Damo Da Rosa 0 - Ricardo Nunes Martins 1
 
 In the early turns, a bunch of threats such as [Monastery Mentor](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) and [Dragonlord Ojutai](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) came down, but all of them were answered immediately. The Esper Dragons deck is filled with so many answers that it is generally hard to stick anything on the table.
 
-![](http://media.wizards.com/2015/events/gpsao15/QF2_Ricardo-Nunes-Martins.jpg)  
+![](https://i.ormos.uk/20/d0/20d06e9ae00d43a202ad9dde5419b991b71f6b582094ed047cd10e002764bb25.jpg)\
 *Ricardo Nunes Martins*
 
 Nevertheless, Damo Da Rosa found an opening because Nunes Martins was lacking double black mana and was stuck with 2 [Hero's Downfall](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) in hand. Damo Da Rosa resolved Tasigur, the Golden Fang, got a free card, and proceeded to drop Dragonlord Ojutai.
@@ -85,7 +85,7 @@ If you thought that the Esper Dragons mirror match was all about Dragons, then y
 
 It was an interesting sight, but the Mentors didn't get out of hand as they traded in combat and for removal spells.
 
-![](http://media.wizards.com/2015/events/gpsao15/QF2_Paulo-Vitor-Damo-Da-Rosa-.jpg)  
+![](https://i.ormos.uk/04/50/04500f8687b9873b67dc9ca0e4ce31218adcb77530b5d35fed5339fccd2d43e7.jpg)\
 *Paulo Vitor Damo Da Rosa*
 
 Several turns later, Damo Da Rosa had resolved [Dragonlord Ojutai](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and, thanks to [Stratus Dancer](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Dancer) and [Silumgar's Scorn](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn) to protect it from, it lived, attacked…and connected!

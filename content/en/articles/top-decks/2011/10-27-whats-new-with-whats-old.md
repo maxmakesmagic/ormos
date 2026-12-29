@@ -251,7 +251,7 @@ One of the cool things to come out of this tournament is that we can see the pre
 
 This is what the Amsterdam Legacy Grand Prix Top 8 looked like:
 
-![](http://media.wizards.com/images/magic/daily/td/td166_chart.jpg) 
+![](https://i.ormos.uk/7f/c8/7fc85f4aab3fa1e0fd1fdc62a0c11ac574cbc58904b7b738ef5f37555621c91d.jpg)
 
   
 
@@ -333,7 +333,7 @@ It was more-or-less an eight-deck Top 8, as the two Bant Knight of the Reliquary
 
 *How Does This Deck Work?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_knight.jpg) 
+![](https://i.ormos.uk/9e/0c/9e0c2f822e3ae52345c9b9abb5c7c0f13e734aa8bc3ed6c8361dabc26c1e6c69.jpg)
 
   
 
@@ -354,7 +354,7 @@ Seems like a pretty saucy deck!
 
 *What's New?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_mage.jpg) 
+![](https://i.ormos.uk/f2/08/f2083c4d23e143f0213113cbf1e7bbd1bea7e63e5ed8cb9d1f9d3b8a9ceb23a8.jpg)
 
   
 
@@ -437,7 +437,7 @@ Though this deck features just a solo appearance from the new *Innistrad* two-dr
 
 *How Does This Deck Work?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_greenSun.jpg) 
+![](https://i.ormos.uk/f9/69/f9696db49f712a9b4125c671217f306b63a16113c6487bdd3dbc33f98e44be0f.jpg)
 
   
 
@@ -520,7 +520,7 @@ Maciej's deck can use Green Sun's Zenith to find a giant Knight of the Reliquary
 
 *How Does This Deck Work?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_ad.jpg) 
+![](https://i.ormos.uk/5a/f2/5af21c8dc2148f5b5de1a7c0108c1b7dbc553fcd388a3c82bdfe9915618ddc51.jpg)
 
   
 
@@ -534,7 +534,7 @@ Brainstorm and Ponder are there to set up the hand you want; otherwise it's all 
 
 *What Changed?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_mental.jpg) 
+![](https://i.ormos.uk/4a/5f/4a5ffb70c2df96307ab371019299b71e75e3fb354bf73a04c71488d1e424a327.jpg)
 
   
 
@@ -542,7 +542,7 @@ Two things, one in and one out. In terms of "out"... Mental Misstep! Here you ha
 
 *What's New?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_past.jpg) 
+![](https://i.ormos.uk/56/11/56116125415943f8b8ac4d23fd511ba0e8c91ae68c978e6a2998aec1d09af3c0.jpg)
 
   
 
@@ -637,7 +637,7 @@ As a flashback spell, Past in Flames allows for a re-do of any big spells that m
 
 *How Does This Deck Work?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_mindcensor.jpg) 
+![](https://i.ormos.uk/25/82/2582adf81beccf1d9400df3a72e3f8ad9e6f8b907e302eac45e99395c3f51700.jpg)
 
   
 
@@ -659,7 +659,7 @@ A defining element of this deck (relative to its Bant brethren) is Punishing Fir
 
 *What's New?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_ooze.jpg) 
+![](https://i.ormos.uk/0d/33/0d336c83ec983fdad5440c1faf75bc780ede7a8cb42dfc9e96aee83e78c8474b.jpg)
 
   
 
@@ -756,7 +756,7 @@ What's changed? With this little two-drop? Only a *ton*.
 
 *How Does This Deck Work?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_hive.jpg) 
+![](https://i.ormos.uk/3d/a7/3da7a769a335b6e4c8e2b7a4ee0eb93e128844c5a4c6d85c2b5a12338d0e4f13.jpg)
 
   
 
@@ -774,7 +774,7 @@ Random disaster about playing with Show and Tell: You never know what's going to
 
 The other plan is to put out Hive Mind + some kind of Pacts. Hive Mind is a bit more expensive than Show and Tell (and don't forget that you can in fact Show and Tell Hive Mind onto the battlefield), but you have Grim Monolith, double lands, and so on. Now that Hive Mind is on the battlefield, you just have to cast some kind of Pacts. Pact of the Titan you can do without any help; but the deck has Pacts aplenty. Basically Hive Mind puts Pacts onto your opponent's bill, and come next upkeep, it is going to have to be paid; if it isn't, combo Combo COMBO wins the game.
 
-![](http://media.wizards.com/images/magic/daily/td/td166_4Pacts.jpg) 
+![](https://i.ormos.uk/8d/c4/8dc4257447712dfa133dcf909504ed18ade0febf7cc32212268d0fab7cc03f62.jpg)
 
   
 
@@ -856,13 +856,13 @@ Hive Mind is one of the fastest, most powerful, decks you can play in Legacy; an
 
 *How Does This Deck Work?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_painter.jpg) 
+![](https://i.ormos.uk/6f/2d/6f2dee1288a1d591943616628c0d1cdc90d9dd90d5869852544568086705ffa7.jpg)
 
   
 
 Very cool look at the Painter's Servant strategy from Grymer... just straight red to take advantage of Blood Moon and Magus of the Moon.
 
-![](http://media.wizards.com/images/magic/daily/td/td166_3Cards1.jpg) 
+![](https://i.ormos.uk/c7/a7/c7a7f6d1298e4f12897d6942bdd952bef797aaec3aa306481189a61de5d5c2eb.jpg)
 
   
 
@@ -874,7 +874,7 @@ So if the opponent is locked down by Blood Moon or Magus of the Moon, Grymer can
 
 Now no one is really going to place highly in a big tournament doing that, of course; Grymer's *plan-*plan is the Painter's Servant combination.
 
-![](http://media.wizards.com/images/magic/daily/td/td166_cardOverCard.jpg) 
+![](https://i.ormos.uk/1c/1c/1c1cbb7b54ade438d50e3c1151d49d8648a112ff65f88d6b3dad85b12890457b.jpg)
 
   
 
@@ -906,7 +906,7 @@ Legacy – Top 8, Grand Prix Amsterdam
 
 *How Does This Deck Work?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_mongoose.jpg) 
+![](https://i.ormos.uk/ad/7b/ad7b4ef2a84e1d8a30d210333e2830826b0cef400d1d22cf11c0f7fcad2cda0e.jpg)
 
   
 
@@ -918,7 +918,7 @@ Once upon a time, Nimble Mongoose was THE threat of the Legacy format. Impossibl
 
 *What's New?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_delver.jpg) 
+![](https://i.ormos.uk/df/1c/df1c91234bc57f3da02b1ae9197f50b11f5460f7e16d8b4f93b1991e940ea789.jpg)
 
   
 
@@ -1000,7 +1000,7 @@ A different question might be *What's Surprising?* ... because given the tonnage
 
 *How Does This Deck Work?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_counterbalance.jpg) 
+![](https://i.ormos.uk/12/0a/120a5cca3f3928c198c4f67655cc8a0fbd207022ea810fbd07cdaccf32fa371c.jpg)
 
   
 
@@ -1022,7 +1022,7 @@ Did I mention that this deck is the lockdown?
 
 *What's New?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td166_top.jpg) 
+![](https://i.ormos.uk/bb/09/bb09bd4693e49cd5e367225884bdca9a69fcd39f5aad0313d9dde2ab473eed7d.jpg)
 
   
 

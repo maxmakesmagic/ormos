@@ -58,7 +58,7 @@ Something about Japan agrees with China’s Bo Sun. It was just last year at GP 
 
 Ninth-ranked Lee Shi Tian shrugged off a dismal last-place performance at World Championships in December and reasserted himself with a Top 4 last weekend in Manila. He didn’t let a 7-2 start this weekend slow him down, either, stringing together a 5-0 run at the draft tables. His weapon this round is a sleek Temur build that hits hard with Alpine Grizzlies and [Summit Prowler](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summit+Prowler)s.
 
-![](http://media.wizards.com/2015/events/gpshi15/R15_EN_leeVSbo.jpg)  
+![](https://i.ormos.uk/13/f4/13f49677bb44f2888dcf1051b68b7c5abb20b2e6703af57aa5ba1733d272caa1.jpg)\
 *Bo Sun (left) and Lee Shi Tian (right)*
 
 Bo Sun’s 8-1 performance on Day 1 gave him a bit more of a cushion. A longtime player and MTGO ringer, he is playing Jeskai. His deck wants to get out in front early and then tempo the opponent into oblivion.
@@ -77,7 +77,7 @@ Again Lee paused over his opening hand, and again he chose to keep. This time Bo
 
 Bo opened with [Wetland Sambar](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wetland+Sambar) into a morph. Lee had no play until a turn-four [Summit Prowler](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summit+Prowler). Bo untapped, missed his land drop, and held back on his creatures. Lee played a land and passed. Bo unmorphed [Mistfire Weaver](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistfire+Weaver) at end of turn, but Lee was ready with [Bring Low](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low). Bo replaced it with another morph and let the Prowler through on Lee’s attack. This was all according to plan for Lee, who dropped [Mardu Heart-Piercer](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Heart-Piercer) to kill off the morph.
 
-![](http://media.wizards.com/2015/events/gpshi15/R15_EN_lee.jpg)  
+![](https://i.ormos.uk/98/40/98404c329fe1b25befd1c6a8016e01236b81656d2020956158cce94c6f3a7295.jpg)\
 *Lee Shi Tian*
 
 Bo passed his turn and bought time with [Crippling Chill](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Chill) on the Prowler. Lee was happy to hit for two and add [Hooting Mandrills](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooting+Mandrills) to his board. Finally Bo found a fourth land and summoned [Scaldkin](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaldkin). He gambled on a double-block on [Mardu Heart-Piercer](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Heart-Piercer) and was not punished, but he will was so far behind it was little comfort. Lee simply would not stop playing creatures, and Bo was unable to deal with more than one at a time. All those fours soon added up to defeat.
@@ -86,7 +86,7 @@ Bo passed his turn and bought time with [Crippling Chill](https://web.archive.or
 
 Bo made a face at his opening hand, but chose to stick with it. Lee stared at his. He folded it up and looked skyward, then unfurled it again and paged through it. With a slow shake of his head he sent it back for a new six.
 
-![](http://media.wizards.com/2015/events/gpshi15/R15_EN_bo.jpg)  
+![](https://i.ormos.uk/d6/10/d6101cec30e5eae9ca78a517aeaa52e5b2eac53fa80f2d6fe14d3ca367157b2a.jpg)\
 *Bo Sun*
 
 Bo opened with [Jeskai Student](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Student) and then a morph. Lee played a morph of his own. [Winterflame](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winterflame) dispatched it and Bo hit for four. Lee played his fourth land but made no play. Bo hit for another three and added a second morph. A fifth land for Lee, and he brought out [Dragon-Style Twins](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon-Style+Twins). Bo slowly peeled off his next draw, then snapped it down – a fourth land for [Bring Low](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low) on the Twins!

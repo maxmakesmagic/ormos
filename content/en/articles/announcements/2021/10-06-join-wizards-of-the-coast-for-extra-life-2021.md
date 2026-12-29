@@ -78,7 +78,7 @@ render_recovery: []
 ---
 Wizards of the Coast is proud to have partnered with Extra Life since 2015, and last year we were named [Extra Life Partner of the Year for 2020](https://childrensmiraclenetworkhospitals.org/wizards-of-the-coast-named-extra-life-partner-of-the-year/) when we raised over $1.6 million for local Children's Miracle Network Hospitals.
 
-![Banner](https://media.wizards.com/2021/images/daily/700x137_Extra%20Life%202021%20Ajani%20Banner.png)
+![Banner](https://i.ormos.uk/50/31/5031736bf2f3f7ef818239fb950ff01b0c0ce72606ca81a3a608152127b98a81.png)
 
 This year, we're back again to raise even more with the *Magic* community for Extra Life 2021! With a live streaming event on November 6, team-ups with fan-favorite destinations such as MTG Pro Shop, and your help by joining the Wizards of the Coast fundraising team, we can reach even higher to support Seattle Children's Hospital.
 
@@ -99,7 +99,7 @@ We have [a special 2021 *Secret Lair* drop that supports Extra Life 2021](/en/a
 
 We wrangled a group of extremely talented children and asked them to draw us their take on iconic *Magic* creatures, like [Mulldrifter](https://web.archive.org/web/20211006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) and [Craterhoof Behemoth](https://web.archive.org/web/20211006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craterhoof+Behemoth). We took those young Picassos' masterpieces—plus their own flavor text!—and handed them over to all-star artists Lars Grant-West, Chris Rahn, and Magali Villeneuve to bring those drawings further to life.
 
-![Kira, illustrator of Craterhoof Behemoth, and giant card versions of her creation](https://media.wizards.com/2021/images/daily/8gBf4r5CDs_Craterhoof.png)
+![Kira, illustrator of Craterhoof Behemoth, and giant card versions of her creation](https://i.ormos.uk/72/f8/72f8f1207763998d4f8d42bb1a46f1a192de8ef8d48f62d934a99626f5c34ec5.png)
 
 Learn [how you can preorder the set and support Seattle Children's Hospital](/en/articles/feature/2021/10-20-secret-lair-extra-life-2021)!
 
@@ -107,13 +107,13 @@ Learn [how you can preorder the set and support Seattle Children's Hospital](/en
 
 From *MTG Arena* to your tabletop games and beyond, there are even more ways to show your support with net proceeds donated to Extra Life and benefiting Seattle Children's Hospital.
 
-![Extra Life 2021 Arena card sleeve image](https://media.wizards.com/2021/images/daily/600x816_MTG%20Arena%20Extra%20Life%202021%20sleeve.png)
+![Extra Life 2021 Arena card sleeve image](https://i.ormos.uk/d5/92/d592e83b2370bfa60dd93a09da561ad82ad176dd06b31aecbc39c9246aec56fc.png)
 
 This Extra Life 2021-themed card sleeve will be available on *MTG Arena* for a limited time! From November 5–8, you'll find this sleeve in the *MTG Arena* Store for 800 gems or 4,000 gold, with net proceeds donated to Extra Life benefiting Seattle Children's Hospital.
 
-![Extra Life 2021 t-shirts](https://media.wizards.com/2021/images/daily/850x850_extra%20life%202021%20t-shirts.png)
+![Extra Life 2021 t-shirts](https://i.ormos.uk/67/fc/67fccc67bf3f4bd4682848c1492370be743eb39f58e0c950f0875c25ae93aa5b.png)
 
-![Extra Life 2021 tabletop playmat](https://media.wizards.com/2021/images/daily/850x494_Ajani%202021%20Playmat.png)
+![Extra Life 2021 tabletop playmat](https://i.ormos.uk/a0/28/a028a8bbeab92832b89ca59139fb697995b7126035495cd9f085b8dfcac29111.png)
 
 For fans of *Magic* and *Dungeons & Dragons*, MTG Pro Shop is loaded with Extra Life 2021 items—including this year's amazing playmat. Check out the men's and women's shirts plus pins, playmat, messenger bag, and more over at [MTG Pro Shop now](https://mtgproshop.com/extra-life-shop).
 

@@ -83,7 +83,7 @@ For reference, that's Lorwyn ([Marsh Flats](https://web.archive.org/web/20200313
 
 But. That's. Not. All! When you purchase Ultimate Edition, those five fantastic-looking lands come in a commemorative box that can be used for display. Like so:
 
-![Product Shot](https://media.wizards.com/2020/images/daily/3XpkiPsECl.png)
+![Product Shot](https://i.ormos.uk/2c/07/2c07b0445f5f896326574d63676d7e94503b6abd8e3bd03a04a8a85cca24ac31.png)
 
 With the excitement over the *Secret Lair Drop Series*, we were looking for an opportunity to combine *Secret Lair*'s brand of exciting art with cards players want in their local game store. We're still new to the *Secret Lair* thing (And we're having a blast with it, thank you very much!), but we're excited to explore ways to get more versions of *Secret Lair*, like Ultimate Edition, into local stores.
 
@@ -109,7 +109,7 @@ As for what's next with *Secret Lair*, be sure to follow [@MTGSecretLair](https:
 
 # Making Fetch Happen—Again
 
-![](https://media.wizards.com/2020/images/daily/6Rj1sRJDRQ.png)
+![](https://i.ormos.uk/1f/14/1f14551754adac8ec25a6c38f79c8857a4fac6c35474713f5777ac8b9fa6e2ba.png)
 
 [Verdant Catacombs](https://web.archive.org/web/20200313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Catacombs) | Art by: [Sam Burley](https://web.archive.org/web/20200313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 

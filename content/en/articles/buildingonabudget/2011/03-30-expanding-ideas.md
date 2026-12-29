@@ -271,10 +271,10 @@ The rest of the sideboard is consistent with last week's. I still want Perilous 
 
 I brought the deck into the tournament practice room to battle for a few matches.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab136_match1header.jpg) 
+![](https://i.ormos.uk/97/61/97615a5ff874077bd3e768c7c5b4e36220ce7affed7a592e47f23215ea593dfe.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab136_pcrusader.jpg)
+ ![](https://i.ormos.uk/53/b8/53b850092689e82921980b49d54c8a2c0c2b573948d733d46570599eec4e0050.jpg)
 
 I lose the roll and keep Evolving Wilds, Island, Lightning Bolt, Preordain, Jace Beleren, and 2 Mana Leak. My opponent plays a Darkslick Shores, casts a Preordain, and passes the turn. I draw an Island, play my Evolving Wilds, and pass the turn. My opponent plays a land and passes back, and I crack my Terramorphic Expanse and find a Mountain. I draw another Island, play it, and pass the turn. My opponent plays a third land and attempts to cast Phyrexian Crusader, which I Mana Leak. I draw Neurok Commando and cast it. My opponent casts a Tumble Magnet, plays a fourth land, and passes the turn. I draw a Mountain, play it, attack with Neurok Commando, draw Arc Trail, cast Jace Beleren, use his -1, draw a Staggershock, and pass the turn.
 
@@ -285,7 +285,7 @@ My opponent plays a fifth land and taps out for Skithiryx, the Blight Dragon. I 
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab136_skith.jpg)
+ ![](https://i.ormos.uk/ca/ea/caea875fdbc959351aaa490cbe492a668d2e52afe63eb05750464169677607fc.jpg)
 
 I keep Mountain, Island, Terramorphic Expanse, Narcolepsy, Surrakar Spellblade, and 2 Lightning Bolt. My opponent starts out with a Creeping Tar Pit. I draw an Island, play my Terramorphic Expanse, and pass the turn. My opponent plays another Creeping Tar Pit, casts Preordain, and passes the turn. I crack my Terramorphic Expanse during the end step, then draw a Staggershock, play my land, and pass the turn. My opponent casts Phyrexian Crusader and passes the turn. I draw a Mana Leak, cast Surrakar Spellblade, and pass the turn. My opponent casts a Phyrexian Vatmother and attacks for two poison counters with Phyrexian Crusader.
 
@@ -295,10 +295,10 @@ I draw a Burst Lightning, cast Burst Lightning and Lightning Bolt on the Phyrexi
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab136_match2header.jpg) 
+![](https://i.ormos.uk/ef/49/ef498d2797c98d10898680722a0d99412fd7073004be8367dfaf4483f71e13d4.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab136_argentum.jpg)
+ ![](https://i.ormos.uk/b1/0f/b10f6d640320911ffbca2e96648ad3c86e33476d1506b47340c5cc7bfcb40f5e.jpg)
 
 I win the roll and keep 2 Island, 2 Preordain, Jace Beleren, Forked Bolt, and Arc Trail. I play my Island, cast Preordain, leave a Mountain on top and put an Evolving Wilds to the bottom, draw the Mountain, and pass the turn. My opponent casts a Quest for the Holy Relic, casts a Memnite, casts an Ornithopter, and passes the turn. I draw a Lightning Bolt, cast Arc Trail, destroying both artifact creatures, and passing the turn. My opponent plays a Plains and passes the turn back, strongly suggesting a few copies of Glint Hawk trapped in hand. I draw a Mountain, play my Island, cast Jace Beleren, use his -1, draw Staggershock, and pass the turn. My opponent draws, plays a land, casts what I can only assume is an off-the-top Squadron Hawk, putting a third counter on Quest for the Holy Relic, and passes the turn. I draw a Neurok Commando, give Jace -1, draw a Mana Leak, play my land, cast Preordain, put two cards on the bottom, draw an Island, and pass the turn.
 
@@ -311,7 +311,7 @@ I cast Forked Bolt to kill both Hawks and get in for 2 with my Neurok Commando. 
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab136_stoneforge.jpg)
+ ![](https://i.ormos.uk/21/2b/212bd02e03c3a99b714ef31999ec20d9b530df8d8ceba9a7bcbe62965ad06ddc.jpg)
 
 I keep Mountain, Island, Perilous Myr, Arc Trail, Forked Bolt, Neurok Commando, and Preordain. I play my Island, cast Preordain, leave an Island on top, draw it, and pass the turn. My opponent casts a Signal Pest, a Memnite, and an Ornithopter and passes the turn. I draw another Preordain, cast it, leave a Lightning Bolt on top, draw it, cast Forked Bolt on the Signal Pest and Memnite, and pass the turn. My opponent casts a Kor Firewalker, and passes the turn. I draw an Island, play it, cast Perilous Myr, and pass the turn. My opponent misses a land drop, casts Stoneforge Mystic, finds a Sword of Feast and Famine, and passes the turn. I cast Neurok Commando and pass the turn. My opponent simply passes the turn with the intention of using Stoneforge Mystic to drop the Sword onto the battlefield.
 
@@ -322,7 +322,7 @@ My opponent casts a Kor Firewalker and passes the turn. I draw another Jace Bele
 ![](https://i.ormos.uk/20/da/20da81bdbb56c4d4a8c87c5625ebf20d1ccb6e93edef5bb54849607b6178d3fc.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab136_quest.jpg)
+ ![](https://i.ormos.uk/12/9b/129b8a46dad478c670a91d30eeb1a4374ba61540f2b3230e4deff8602a11ac2d.jpg)
 
 I mulligan and keep 2 Mountain, Island, Lightning Bolt, Arc Trail, and Jace Beleren. My opponent cast a Quest for the Holy Relic, casts a Memnite, and passes the turn. I draw an Island, play my Mountain, and pass the turn. My opponent casts Ornithopter, cast Glint Hawk, returns Ornithopter, replays Ornithopter, and casts Signal Pest. I respond to the counter going on the Quest by Lightning Bolting the Memnite. My opponent passes the turn with an active Quest.
 

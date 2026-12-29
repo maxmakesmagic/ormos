@@ -115,7 +115,7 @@ All too soon, however, the shadow of the Legion of Dusk reached the so-called Fr
 
 The mariners' skill at sea, combined with the magic and invention that had perfected their small, sleek vessels, helped them navigate the treacherous open waters of the Stormwreck Sea. Even with all their talent and adaptability, many ships were lost in titanic storms, shipwrecked on small islands of jagged rocks, swallowed in great maelstroms, or dragged under the waves by tentacled monsters. Only the hardiest crews survived, battered and nearly beaten, to arrive at the shores of Ixalan.
 
-![Shipwreck Looter](https://media.wizards.com/2017/images/daily/cardart_XLN_Shipwreck-Looter.jpg)
+![Shipwreck Looter](https://i.ormos.uk/0e/ba/0ebaf67b42667010fcaefb97a048a729c9fff74a07290a2e51483d098afe2ae2.jpg)
 
 [Shipwreck Looter](https://web.archive.org/web/20171108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Looter) | Art by [Wayne Reynolds](https://web.archive.org/web/20171108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wayne+Reynolds%22%5d)
 
@@ -161,7 +161,7 @@ A modicum of order came to the pirate ships after a fierce battle between the *S
 
 Temporary accords and lasting alliances were forged (and broken) amid the listing masts and tilted decks of the floating town, and eventually a web of relationships bound the captains together. Rivalries and feuds persist, of course, but the captains recognize that unity against common foes is more important than any animosity between them, especially now that the Legion of Dusk has reached Ixalan in their wake. Insofar as a lasting connection exists among the pirates, they refer to themselves as the Brazen Coalition, in honor of Captain Brass, who now commands the largest fleet of the coalition.
 
-![Admiral Beckett Brass](https://media.wizards.com/2017/images/daily/cardart_XLN_Admiral-Beckett-Brass.jpg)
+![Admiral Beckett Brass](https://i.ormos.uk/7d/32/7d329ca5cf2a1babf76f3e38b8ff95f4bd7af2f9e9c18e8461539807068d41c4.jpg)
 
 [Admiral Beckett Brass](https://web.archive.org/web/20171108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Admiral+Beckett+Brass) | Art by [Jason Rainville](https://web.archive.org/web/20171108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Rainville%22%5d)
 

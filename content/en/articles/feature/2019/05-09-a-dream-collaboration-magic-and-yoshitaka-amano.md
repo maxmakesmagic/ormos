@@ -81,7 +81,7 @@ Among the pieces is the must-see planeswalker Liliana, Dreadhorde General painte
 
 Last year in Kyoto, there was an international conference focusing on manga, anime, and games presided over by Cedric Biscay. Prominent artists and creators around the world gathered at the event, which was originally held in Monaco. I participated in the event, and even had a chance to have a conversation with American comic writer Frank Miller.
 
-![](https://media.wizards.com/2019/images/daily/FEAT20190509_01.jpg)
+![](https://i.ormos.uk/bf/9f/bf9f7743455b3694da15500158d28df3b21483e23917aa319415c1d64fd44653.jpg)
 
 At the event, there was a cosplay show put on by performers from Europe, North America, and South America. I thought it was interesting, so I recorded it with my cell phone. When I was watching at the time, I just thought "Wow, there are lots of kinds of characters throughout the world." Among them, the most amazing performer—the one my eyes fixed upon and left a lasting impression—was none other than a foreign performer dancing and [cosplaying as Liliana](https://www.facebook.com/micmcontest/posts/1088022844731886)! I didn't notice when I was watching the show, but when I looked at the materials for the job I was assigned to, I said to myself, "Huh?! I've seen this before!" That encounter in Kyoto really left a lasting impression.
 
@@ -95,7 +95,7 @@ Up until now, I haven't had much experience painting characters that others have
 
 It's hard to put into words, but Liliana seems to have a perfect balance of regality and down-to-earthness, at least that's how I feel. No matter what world you went to, Liliana would fit in—wouldn't you agree? Whatever world you go to, there's someone like her, isn't there? That's the sense I had—a sort of universal feeling. Also, I felt that she had the air of a '50s or '60s Hollywood actress, and that there was a dignified sense to her. I wanted to depict that her very existence was "self-important," and create a feeling that she was dominating over something. I also happen to like the major American actresses from the '50s and '60s. When I went to Los Angeles recently, I bought some collections of photos and pictures from that era and went to a lot of book stores when I visited Oregon last fall. I also like the gorgeous atmosphere of black and white movies, so I prefer older movies rather than recent ones. Just like those famous actresses, I feel that Liliana also has an air of sophistication.
 
-![](https://media.wizards.com/2019/images/daily/FEAT20190509_02.jpg)
+![](https://i.ormos.uk/b6/b9/b6b97a2d76b06c45956ed6a3891d2b0a9f59742c0f27afc7908f2c82d8c65f1b.jpg)
 
 To a certain extent, that's why I decided to be particular about how much of Liliana's skin I would expose for this painting. As you can see, Liliana's not exposing very much skin, is she? Only her face and upper torso are exposed, so I had to decide how I would depict them. People also have their own different ways of painting tattoos. I remember thinking, how would it look if I put in a lot? The first thing I painted was her face, and I was considering putting tattoos on her face as well, but decided it would be a bit too much. As I was painting, I thought about how I could expose her skin in a way that was attractive, and also about how I could make here alluring.
 
@@ -115,4 +115,4 @@ I feel that this Liliana painting has a feeling of "I rule this world," or "I do
 
 I wanted to depict that level of strength and overall presence in my painting. Also, to the fans who use this card when they play the game, I want them to feel that she is in control of this world and that she won't lose to anyone. . . .Please, by all means, rule the world together with Liliana.
 
-![](https://media.wizards.com/2019/images/daily/FEAT20190509_03.jpg)
+![](https://i.ormos.uk/a0/26/a026ee7fe1b23d06e529ed810e47ae9ecbf2d102f5bb61b1d8ce7b9fa8f4ad8d.jpg)

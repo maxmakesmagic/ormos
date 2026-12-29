@@ -50,7 +50,7 @@ The one thing they had in common was a family name: Goldfarb.
 
 Father, brother, son, son, and niece had shown up to compete in what may be the largest family gathering I've ever seen at a Grand Prix.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/goldfarb_family.jpg)
+![](https://i.ormos.uk/40/4a/404ac0d2d8ba8083cafb65816271fd74b2cf1612fc2364729e87c7d4392b3710.jpg)
 
 *The Goldfarb family (left to right): Matthew, Howard, David, Gary, Tracy*
 

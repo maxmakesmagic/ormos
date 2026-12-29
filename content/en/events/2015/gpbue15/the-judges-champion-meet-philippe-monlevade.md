@@ -66,7 +66,7 @@ This morning, I decided to sit down with Monlevade to ask about eschewing an opp
 
 I started by asking about the victory itself. I was surprised to hear that Monlevade was originally supposed to be judging Grand Prix Buenos Aires last year. When he arrived to the venue, he was informed that they didn’t need him and the other judges encouraged him to play in the Grand Prix. Eighteen matches of Magic later and Philippe Monlevade was crowned Grand Prix Buenos Aires Champion.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_monlavade-1.jpg)
+![](https://i.ormos.uk/c9/42/c942df7d105216f6a153c93e07ad6fb1041606ecf9e5a931455fa3360cb06ffc.jpg)
 
 Winning a Grand Prix is usually just the beginning of a tremendous Magic adventure. Monlevade beamed with pride about what followed when I asked about his Grand Prix victory. It started with his qualification for Pro Tour Magic 2015 in Portland, Oregon. Monlevade is a judge first and a player second. He used his Pro Tour qualification as an opportunity to travel to the U.S. for the first time.
 
@@ -80,7 +80,7 @@ Monlevade explained that when judges travel they’re under a special kind of sc
 
 After Boston, Monlevade traveled to Portland where he would test with Brazil Storm. Including him, the team had nine members. The other eight would draft as Monlevade used a stopwatch to simulate drafting at the Pro Tour. Even in playtesting, Monlevade is passionate about judging.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_monlavade-2.jpg)
+![](https://i.ormos.uk/6f/2f/6f2f1c20af898a4a3759b1c76a1098eb2f99ddfec9c67b883790139b49b1dca9.jpg)
 
 After not making Day 2 at the Pro Tour, Monlevade worked as a judge the following weekend in Portland. His passion for the game and eager willingness to get more involved snowballed into more judging opportunities than he could ever imagine.
 

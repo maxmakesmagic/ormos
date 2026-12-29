@@ -92,7 +92,7 @@ There's a second vector to this issue (so you can think of this scale as being p
 
 Many different things can be defined as a "gameplay element," so let me walk through a number of examples using *Magic*. For each, I will explain if it's high choice, low choice, or mixed choice (meaning the element can run the gamut from low to high).
 
-![Demonic Tutor](https://media.wizards.com/2019/images/daily/lB9kkdVwIy.jpg)
+![Demonic Tutor](https://i.ormos.uk/34/e9/34e9ff1aa6c49294e769d5bc8bf385a9e1ddca32f3e939184beebd54ea90a0f6.jpg)
 
 [Demonic Tutor](https://web.archive.org/web/20191217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) | Art by: [Zack Stella](https://web.archive.org/web/20191217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -116,7 +116,7 @@ We start by looking at a specific card. Each time I play the card, how different
 
 As you can see, there are many ways to affect how much variance any particular card can have.
 
-![Angel of Invention](https://media.wizards.com/2019/images/daily/aCBdWCDI8f.jpg)
+![Angel of Invention](https://i.ormos.uk/ae/f9/aef9c630f28f8cf092f95faa3cfcca3647ee6c56ee7bddd8fd03b9695817f523.jpg)
 
 [Angel of Invention](https://web.archive.org/web/20191217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) | Art by: [Volkan Baga](https://web.archive.org/web/20191217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Volkan%20Baga%22%5D)
 
@@ -216,7 +216,7 @@ Now let's examine the choice scale.
 
 Now, let's take these two spectrums and position them together in a single grid.
 
-![Variance/Choice Grid](https://media.wizards.com/2019/images/daily/vOKvTZzZBE.png)
+![Variance/Choice Grid](https://i.ormos.uk/06/76/0676e918f8ece420487cc6536ecc9d44d7295593a7f1776fc39d4c64873fa772.png)
 
 This leads to four quadrants: High Choice, Low Variance; High Choice, High Variance; Low Choice, Low Variance; and Low Choice, High Variance.
 

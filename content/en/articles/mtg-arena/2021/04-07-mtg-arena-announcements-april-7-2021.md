@@ -100,13 +100,13 @@ Didn't we tell you? Our State of the Game updates aren't going anywhere! If you 
 
 It's time for some back-to-school shopping! There are stickers, sleeves, and a cute little pup—we've got it all! These new bundles become available April 15, but how about a sneak peek? There are borderless planeswalkers, borderless Elder Dragons, and even *Strixhaven: School of Mages* stickers featuring Will, Rowan, and the inscrutable Professor Onyx.
 
-![](https://media.wizards.com/2021/images/daily/hsseyyb_onyx.gif)![](https://media.wizards.com/2021/images/daily/JuYdhh_rowan.gif)![](https://media.wizards.com/2021/images/daily/s7w37Hseh_will.gif)
+![](https://i.ormos.uk/1a/ea/1aea6029277204a5abab86416a636b226749e3cdf382f9a569392a58207fa6fe.gif)![](https://i.ormos.uk/93/24/93242e20217a30585eb89f55107c7a1e5582e39f1537679937cd6d0fa6639be0.gif)![](https://i.ormos.uk/4b/11/4b117980550848d8feb2a75bf711e4384b3c98bcb836fd0707778cf7423b751e.gif)
 
-![Cometics bundles](https://media.wizards.com/2021/images/daily/Cometics%20bundles_23sdYyhdf.png)
+![Cometics bundles](https://i.ormos.uk/58/56/5856acb377f943e7ab109ff99452002bcaf212a1754c678e9bb72b5ddf17a420.png)
 
 But wait, there's more! Japanese alternate-art Mystical Archive Card Style bundles will also become available, each representing a different color. If you're interested in showing off to friends, the Forbidden Volumes bundle will feature the card styles for Mystical Archive cards that will be banned in Historic. Plus, additional card styles will be available through the upcoming Strixhaven College Cup—see the latest *State of the Game* for more info on that.
 
-![sta bundles](https://media.wizards.com/2021/images/daily/sta%20bundles_sdfnweuf3.png)
+![sta bundles](https://i.ormos.uk/ae/53/ae53dc42830e0928882dc597e77a51a9961eb945eaf4fb8da68fc739d01c7d60.png)
 
 *(Click image to enlarge)*
 

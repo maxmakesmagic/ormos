@@ -61,13 +61,13 @@ render_recovery:
 ---
 1,244 players had entered the tournament in the morning, but after nine grueling rounds of Sealed Deck play, only three of them still sported a perfect record. Elmer van Eeghen, Luke Southworth, and Conn Desax, pictured here left to right:
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_undefeated1.jpg)
+![](https://i.ormos.uk/0f/4f/0f4f10199715acd7565164585a823822db9afeebcea66e7e0faf3844ff3eb10a.jpg)
 
 The first one to win his Round 9 match was Luke Southworth, a 28-year-old from Preston, England. Southworth had been playing since Invasion, with but one small break. But this was one of his best Grand Prix performances to date.
 
 "I went 12-3 at GP Manchester earlier this year, and I qualified for Pro Tour Theros," Southworth listed as his major previous accomplishments. He was still very much shaking from the experience of his last match of the day, the first game of which had been extremely close.
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_undefeated2.jpg)  
+![](https://i.ormos.uk/79/df/79dfcd6722a3457c0c1550002c04dcedb5c445899f06ac55f895ce182d92ba43.jpg)\
 *Luke Southworth*
 
 "My deck today was White-Blue Fliers/Tempo/Spirits with [Niblis of Frost](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niblis+of+Frost) and [Drag Under](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drag+Under) being the best cards," he said. "The deck was much better than I expected. In fact, everything went much better than I expected. I only lost one game with the deck, went 16-1."
@@ -139,7 +139,7 @@ The second player to win his ninth match of the day was Conn Desax, a 23-year-ol
 
 "Yeah, the large one, the one where that wasn't enough to make Top 8," he explained.
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_undefeated3.jpg)  
+![](https://i.ormos.uk/09/07/09078bfc6cf5f9db54706a64307bab1a4d05e699ebf1ad5790120cd5b46f5813.jpg)\
 *Conn Desax*
 
 About his deck he said, "Well, the card that impressed me the most was [Brazen Wolves](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brazen+Wolves). And I took a bit of a gamble with the inclusion of [Stitcher's Graft](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher%27s+Graft). That card turned out okay, was good at creating blockers and forcing chump blocks.
@@ -215,7 +215,7 @@ And then, finally, Elmer van Eeghen joined the club of the 9-0 players, a 25-yea
 
 He had built a blue-red control deck with a small splash of black. "It wasn't really any one card in particular which stood out but rather the amount of removal spells. Games were often about incremental advantage rather than a big bomb."
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_undefeated4.jpg)  
+![](https://i.ormos.uk/2a/39/2a399e2a1a487858540b7c2fa54d596a99438f927dcc3164eb381dbc6178f989.jpg)\
 *Elmer van Eeghen*
 
 When pressed for an answer, van Eeghen reluctantly gave [Collective Defiance](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Defiance) and [Dark Salvation](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Salvation) as his best cards. Once I got to see his list I understood the problem: His deck was almost entirely made up of great cards.

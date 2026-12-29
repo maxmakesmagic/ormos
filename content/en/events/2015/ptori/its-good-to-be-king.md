@@ -66,7 +66,7 @@ Taking Neirynck's place was Zack Mandelblatt fighting to 3-0 his draft pod. Unfo
 
 Lipp, however, was the first king to truly reign.
 
-![](http://media.wizards.com/2015/events/ptori/kr_lipp_koth.jpg)  
+![](https://i.ormos.uk/fb/f7/fbf757a4c007d0728c43931c5ed924e72673b9c15df445b888fa58ad06f5b6c8.jpg)\
 *Long-live the king! Well, at least for three rounds.* 
 
 Lipp qualified for this Pro Tour on match points from Grand Prix Las Vegas, but he's not exactly a new kid on the block. In fact, Lipp's Pro Tour debut came way back in 1997, the first of six Pro Tours he's played on.
@@ -79,7 +79,7 @@ In the sixth round, however, he ran into World Champion Shahar Shenhar and lost 
 
 In fact, Shenhar grabbed the crown only to immediately drop his next two matches, finishing below Lipp at 6-2. The man he lost it to, however, started making the most of his pole position.
 
-![](http://media.wizards.com/2015/events/ptori/kr_hoaen_koth.jpg)  
+![](https://i.ormos.uk/7a/7d/7a7df1c366c0c6b21f03fb8a40f831663d0ca980ecaeb3e7639c852e6698d5a3.jpg)\
 *Limited master and Canadian Rich Hoaen.* 
 
 Hoaen defeated Shahar before also taking down Pat Cox to end Day One as one of two undefeated players alongside Kentaro Yamamoto. That set up a showdown between the two remaining 8-0 players to start Day Two.
@@ -90,7 +90,7 @@ The man to push him down was Brian Gottlieb, who got to enter the Constructed ro
 
 Not that it mattered much. The Hill giveth and the Hill taketh away. Gottlieb was replaced by Yuki Matsumoto who was replaced by Stephen Neal's blisteringly fast red deck, who was replaced by…
 
-![](http://media.wizards.com/2015/events/ptori/kr_neal_koth.jpg)  
+![](https://i.ormos.uk/fd/ea/fdeaedc63f021d824cf1e4bec570286be417fcd1bc47002bf06f681617250a88.jpg)\
 *It's good to be king.* 
 
 No one! Stephen Neal managed to hold out for the rest of the day, finding himself atop both the standings at 40 points and atop the hill as king.

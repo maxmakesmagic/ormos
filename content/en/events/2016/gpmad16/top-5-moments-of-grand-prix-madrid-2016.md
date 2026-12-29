@@ -56,7 +56,7 @@ The tournament, like every Grand Prix, had been full of memorable stories, of ex
 
 ### 5\. When Metalwork Colossus Crushed Delirium
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_t5moments5.jpg)
+![](https://i.ormos.uk/ed/a9/eda9656d627dbd09e320b3ad4c16fac76c5ef8995a00abb03f07c1020acb6048.jpg)
 
 One of the more "out there" builds to make a bit of a wave early on Saturday was Marc Tobiasch's [Metalwork Colossus](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) deck. Of particular note was it's great matchup against Black-Green Delirium, a battle the deck could hardly lose, not even when [Noxious Gearhulk](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Gearhulk)s took down its signature card. With Black-Green Delirium one of the most played decks, by far the most played deck among the players with three byes, that came in handy. Then again, crushing Delirium was something like the theme of the weekend here in Madrid.
 
@@ -64,7 +64,7 @@ One of the more "out there" builds to make a bit of a wave early on Saturday was
 
 ### 4\. When Noose Constrictor Won on its Own
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_t5moments4.jpg)
+![](https://i.ormos.uk/0f/aa/0faa68ffaa5bf935cb198645fe173fa21cf32d6d58d1fe1b3fde827dc9c2262e.jpg)
 
 While the more traditional Black-Red Zombies was piloted to a Top 8 berth by Rafael Sarriegui Hidalgo, its black-green counterpart drew quite a bit more attention for most of the tournament. The Dutch duo of Jan van der Vegt and Daan Pruijt went 7-2 and 9-0 with matching lists on Day 1, suggesting they had stumbled over something worth further investigation. The top moment associated with the deck was when van der Vegt won a game in which he cast but a single spell, despite facing heavy resistance including [Fumigate](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate). [Noose Constrictor](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor) was all it took for him to enable the (un-) deadly engine of [Haunted Dead](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead) and [Prized Amalgam](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam).
 
@@ -72,7 +72,7 @@ While the more traditional Black-Red Zombies was piloted to a Top 8 berth by Raf
 
 ### 3\. When Draw-Go Control Proved Viable
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_t5moments3.jpg)
+![](https://i.ormos.uk/a9/f9/a9f937e2baa7f3ae5a1f3292152807903f8641af1cf1da1efb8a1f42d44bee50.jpg)
 
 Belgium's Peter Vieren, a World Magic Cup finalist and two-time GP Top 8er, missed the playoffs by just one match win this weekend. He was likely playing the purest, truest control deck imaginable, consisting of a whopping 28 instants in blue and red, four [Torrential Gearhulk](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), and 26 lands. This scared more than one [Aetherworks Marvel](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) player. Platinum pro Niels Noorlander, an early proponent of Red-Green Marvel, claimed, "Blue-Red Control is nearly unwinnable." Vieren could just chuckle and dropped the "nearly" from this assesment: "Marvel is a bye."
 
@@ -80,7 +80,7 @@ Belgium's Peter Vieren, a World Magic Cup finalist and two-time GP Top 8er, miss
 
 ### 2\. When the Best Black-Green Delirium Player Finished Ninth
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_t5moments2.jpg)
+![](https://i.ormos.uk/65/f7/65f7cc49ad2460478989a788351697e968a43573fadba779955c2dc571e7e746.jpg)
 
 You can probably tell from the above photo and the grim look directed to the camera here who this was about. Pro Tour *Magic Origins* champion (15) Joel Larsson was watching Pro Tour *Dragons of Tarkir* quarterfinalist Marco Cammilluzzi play his Round 15 match and he wasn't happy. Not because Larson begrudged Cammilluzzi his victory, but rather because he had taken a risky intentional draw in Round 15 which, after Cammilluzi's win, left Larsson in ninth place. With this, the last of the Black-Green Delirium players had fallen by the wayside and the Top 8 painted a decidedly different picture compared to the last European Standard Grand Prix. A mere five weeks ago, in Warsaw, six black-green decks had made the playoffs. This weekend, at Grand Prix Madrid, none did. 
 
@@ -96,4 +96,4 @@ You can probably tell from the above photo and the grim look directed to the cam
 
 ... was used by Carmine D'Aniello to win it all!
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_t5moments1.jpg)
+![](https://i.ormos.uk/af/d1/afd1c7c25d0d382b370aaaf86313647e4d274ef9768ce60b5d5e262e84de56cd.jpg)

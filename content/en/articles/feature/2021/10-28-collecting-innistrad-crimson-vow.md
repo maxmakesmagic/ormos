@@ -155,17 +155,17 @@ As we want to make sure the Set Booster continues to be an amazing opening exper
 
 Collector Boosters for *Innistrad: Crimson Vow* will always have a combination of five rares and/or mythic rares, two of which will be traditional foil. In addition to the two traditional foil rares and/or mythic rares, there are eight additional traditional foil cards and a traditional foil double-faced token.
 
-![Traditional foil Booster Fun cards](https://media.wizards.com/2021/images/daily/Uj76f4DW2.jpg)
+![Traditional foil Booster Fun cards](https://i.ormos.uk/9f/d4/9fd429f9f3e6e0a1152abc9d051ea1fd2df2d487833b18d0fa42aa262f8168c1.jpg)
 
-![Traditional foil eternal night Thalia](https://media.wizards.com/2021/images/daily/9QwfFfXF5F_photo.jpg)
+![Traditional foil eternal night Thalia](https://i.ormos.uk/b5/20/b520c46c539d329cde52005f9113b5c304e604799b8ecf93943cc7a4f8987cb8.jpg)
 
-![Traditional foil extended-art Voldaren Estate](https://media.wizards.com/2021/images/daily/zAcktfI8fu_photo.jpg)
+![Traditional foil extended-art Voldaren Estate](https://i.ormos.uk/4f/a6/4fa6f9c2d4954113ba4f2e264f5fb62f1fa113aa3759a2bcfd497e809698fce9.jpg)
 
-![Traditional foil eternal night Forest](https://media.wizards.com/2021/images/daily/SAwCxOa5nr_photo.jpg)
+![Traditional foil eternal night Forest](https://i.ormos.uk/91/4a/914a39357ca321f33723779b8035f5a021c59c082b64cfcfeb0bab8d67f66225.jpg)
 
 Let's take a look at all of the contents, then I will highlight a few specific slots with more information.
 
-![Collector Booster contents](https://media.wizards.com/2021/images/daily/en_js723Uuwed.jpg)
+![Collector Booster contents](https://i.ormos.uk/9b/f8/9bf8c6454feb7733b73801a1c57cf2d4604035b3606f3e3b8b37e904d0338b8c.jpg)
 
 **Non-foil extended-art Commander rare or mythic rare** – This slot features each of the 32 new rares and 6 new mythic rares from either the Commander decks or the Set Boosters. Each rare shows up twice as often in this slot as each mythic rare. The card you find here is in an extended-art frame that shows off more of the standard card's artwork. For instance, you could get Strefan, Maurer Progenitor in an extended-art version.
 
@@ -179,6 +179,6 @@ Let's take a look at all of the contents, then I will highlight a few specific s
 
 With the Collector Booster breakdown complete, we have come to the final chapter of our story. I hope you have enjoyed this deep dive into all the contents of *Innistrad: Crimson Vow* Draft, Set, and Collector Boosters.
 
-![Where to Find 2](https://media.wizards.com/2021/images/daily/bF18yU5Wv.jpg)
+![Where to Find 2](https://i.ormos.uk/a3/97/a3975dd4e5b77dad966a4e4c5f4cab450394eae4d5fd450a1ecc59c561e88533.jpg)
 
 If you want to read more about our *Innistrad: Crimson Vow* products, I'd recommend [Harless Snyder's Product Overview](/en/articles/feature/2021/10-28-innistrad-crimson-vow-product-overview) and Clayton Kroh's behind-the-making look at [*Innistrad: Crimson Vow* Booster Fun treatments](/en/articles/feature/2021/10-28-sink-your-teeth-into-the-booster-fun-of-innistrad-crimson-vow). I'm always available on Twitter [@mturian](https://twitter.com/mturian?lang=en) if you want to share your thoughts!

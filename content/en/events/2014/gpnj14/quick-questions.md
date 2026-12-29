@@ -54,22 +54,22 @@ render_recovery: []
 ---
 I sat down with some familiar faces to ask, "What's the most interesting play you've seen this weekend?
 
-![](http://media.wizards.com/2014/events/gpnj14/MartellQQ.JPG)
+![](https://i.ormos.uk/e0/b7/e0b7291a4db924503c5e17e3851cc57d578d88371de43a5847316f626ed20597.jpg)
 
  ***Tom Martell:** "I had [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) and two copies of [Daze](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) in my hand. My opponent was at three. I had exactly enough lands to cast [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), but I was dead the next turn. I cast [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) and returned [Volcanic Island](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island) to my hand to counter my own [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) with [Daze](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) unless I paid one. Then I returned another land to my hand and used my second copy of [Daze](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) to target the first. [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) resolved, I found [Lightning Bolt](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and I was able to replay the [Volcanic Island](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island) to kill my opponent."* 
 
-![](http://media.wizards.com/2014/events/gpnj14/ChoQQ.JPG)
+![](https://i.ormos.uk/90/d5/90d59b45c1ac24003ee05e3069ba72528915a2ae5f87e1ac35a060bf13d39c33.jpg)
 
  ***Joshua Cho:** "I floated mana and sacrificed lands to cast [Fireblast](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast). This left me with enough cards in graveyard and mana in pool to cast [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), draw into another land and spell, and get my opponent for lethal damage with [Monastery Swiftspear](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear)."* 
 
   
   
 
-![](http://media.wizards.com/2014/events/gpnj14/DukeQQ.JPG)
+![](https://i.ormos.uk/e1/aa/e1aa04cec160bab1ca6ba376a1b4434d9e5040ace55a1d16480eed29912f8f0e.jpg)
 
  ***Reid Duke:** "My opponent cast [Sudden Shock](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock) when I was at two. That was interesting."* 
 
-![](http://media.wizards.com/2014/events/gpnj14/LaxQQ.JPG)
+![](https://i.ormos.uk/a5/08/a50830b5b5a103a6450d9ec1a7c260abb597c6b65770cc4b0ae3b89b6c6863a4.jpg)
 
  ***Ari Lax:** "I cast [Chain Lightning](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+Lightning) so that my [Monastery Swiftspear](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) would be lethal. My opponent chained me back and used [Fireblast](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast) before I got a combat step."* 
 

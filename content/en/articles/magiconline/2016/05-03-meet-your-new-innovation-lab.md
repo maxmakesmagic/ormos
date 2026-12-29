@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *Magic Online* offers a great way to get in limitless drafts and Sealed play. It is also great for Constructed play, but in my experience, people play either paper *Magic* or *Magic Online* exclusively. It can feel constricting to many players to feel they need to have both a digital and a paper collection to play the game. An approach I rarely see discussed is using *Magic Online* to help you test cards and deck concepts, allowing you to innovate prior to face-to-face events. *Magic Online*, when approached with the right perspective, can augment your performance at Friday Night *Magic*, Grand Prix, PPTQs, and more—all without forcing you to duplicate your collection of paper cards.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ODY_Pedantic-Learning.jpg)
+![](https://i.ormos.uk/b5/6d/b56daee37e381d16b92ee18075a415bf6200d5ba64a72681c7e4ace42a696fa2.jpg)
 
 [Pedantic Learning](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pedantic+Learning) | Art by [Heather Hudson](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Heather+Hudson%22%5d)
 
@@ -84,7 +84,7 @@ Playing to learn means focusing not on winning, but rather on seeing. *Magic* pl
 
 Playing to learn means first letting go of concerns about victory or loss. This can be hard. Winning feels great and losing feels bad. But winning or losing is just feedback. It's an end result of the turns and plays made in the game. When you play to learn, you focus your attention on the smaller moments and don't concern yourself with the outcome or the feeling of winning or losing—your attention should center on *what did you learn*?
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Catalog.jpg)
+![](https://i.ormos.uk/c9/a5/c9a51f119f9daae64c5a4fba6d4bd509f4ed69346a39429413bbe0b90d90e513.jpg)
 
 [Catalog](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catalog) | Art by [Johannes Voss](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johannes+Voss%22%5d)
 
@@ -126,7 +126,7 @@ Sometimes, though, I'm only really testing a card or two. I might have a lesser 
 
 More importantly, in true playing-to-learn style, you shouldn't be afraid of building bad decks. The deck builders who make some of the best decks build a lot of bad decks first. Just don't get attached to any particular deck. You can always take the good parts and put them in something else.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ROE_Splinter-Twin.jpg)
+![](https://i.ormos.uk/9e/77/9e77587693e79573b88bcead783074c88b1b77849ba40c6ae3d30330dd6b102f.jpg)
 
 [Splinter Twin](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) | Art by [Goran Josic](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Goran+Josic%22%5d)
 

@@ -56,7 +56,7 @@ Yesterday we looked at the evolution of the Eldrazi deck — or, more accurately
 
 Some players have even taken other established decks and shoehorned in Eldrazi. Cedric Phillips arrived in Detroit with a Tron deck that was anything but typical, opting to play Eldrazi lands alongside Tron lands, making tons of colorless mana in the process and embodying the best parts of both decks.
 
-![](http://media.wizards.com/2016/events/gpbol16/gpdet16_resistance_cedric.jpg)  
+![](https://i.ormos.uk/34/4b/344bbec7507f0640770e84d8e3fb4f1e1a48d75d5624f7cd74c56d77f33fd748.jpg)\
 *Cedric Phillips jammed Eldrazi lands alongside Tron lands to become undoubtedly the biggest mana deck in the format.*
 
 But what about the resistance? Those players who would rather adapt to beat the alien menace rather than join it?
@@ -73,7 +73,7 @@ James Zorne has been a staunch Storm player for years, and he wasn’t about to 
 
 “It’s always a good choice,” he said of his deck, which is somewhat unique in the fact it runs [Gifts Ungiven](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) rather than the traditional [Pyromancer Ascension](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension). “It’s got a good matchup against Eldrazi, and I’ve beaten it every time I’ve played it this weekend. [Thought-Knot Seer](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) is good against you, but they need more than that to stop you.”
 
-![](http://media.wizards.com/2016/events/gpbol16/gpdet16_resistance_zornes.jpg)  
+![](https://i.ormos.uk/5f/c5/5fc5d9a41f1a4ad15824df71cf1016e065c2ae336adb81e231c47fb9cd15136b.jpg)\
 *Not about to let some Eldrazi shake him up, James Zornes was live for Top 8 with [Gifts Ungiven](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) Storm.*
 
 With the Top 8 quickly coming into focus, the battle lines that are drawn remain the same as they did at the beginning of the weekend: Eldrazi are at the top of the heap, but the reisstance is alive and well.

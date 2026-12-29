@@ -77,7 +77,7 @@ So why was colorless mana going to be so hard? There are several reasons, but th
 
 In Limited, meaning Sealed Deck and Booster Draft, the trouble all stems from mana bases. A typical Limited deck is two colors and plays a 9-8 split of the two corresponding basic land types. Occasionally, if you have a powerful card or two in a third color, you might "splash" it and play an 8-7-2 land split. However, even a minor splash like that has a huge impact on the consistency of your deck, and you'll start to lose some games simply from drawing the wrong lands to match your spells. Adding cards that cost colorless mana to cast is a lot like splashing a third color in your deck. We worried that, without us taking proper care, mana bases would be too difficult to build or simply wouldn't work.
 
-![](http://media.wizards.com/2015/images/daily/cardart_OGW_Unknown-Shores.jpg)
+![](https://i.ormos.uk/e7/9f/e79f2fc2ad91144456a82b241f2d264bf666e96908eb39625b30192a909abafd.jpg)
 
 [Unknown Shores](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unknown+Shores) | Art by [Jung Park](https://web.archive.org/web/20160105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jung+Park%22%5D)
 

@@ -256,7 +256,7 @@ There are some decks so universally feared, so maligned, that the mere utterance
 
 **Magician General's warning:** Today I am going to be looking at a deck that fits squarely into this category. It's been known to cause sarcastic eye-rolls, endless complaining, extreme boredom, long rounds, and—in extreme cases—even lost friends. Proceed at your own risk.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc195_eli.jpg) 
+![](https://i.ormos.uk/b9/48/b9481c4ce8ee6af729b4106725e46e6b5569e707044fc011560cbf8b64461a4b.jpg)
 
 Elixir of Immortality | Art by [Zoltan Boros and Gabor Szikszai](https://web.archive.org/web/20120515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Boros%22]+[%22Szikszai%22])
 
@@ -337,7 +337,7 @@ Here's the deck I'll be tweaking in this article, sent in by François Lebel:
 
 If you've never seen a Turbo-Fog deck before, it might look a little confusing. The decklist is full of cards that are far removed from Standard staples. I mean c'mon—*Fog?!?* Yet somehow, it works.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc195_fog.jpg) 
+![](https://i.ormos.uk/bf/94/bf946ded548c053a7f3a4a6c2624d1027e88ab4f6fb68b26f0ce5081828b2397.jpg)
 
 Fog | Art by [Jaime Jones](https://web.archive.org/web/20120515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jaime+Jones%22])
 
@@ -435,7 +435,7 @@ The core of the deck is in pretty good shape, and all of the enablers and fogs a
 
 Yes, that's right. If you thought Snapcaster Mage-ing cards like Vapor Snag, Lightning Bolt, and Brainstorm was powerful, get ready for Snapcaster Mage's most broken interaction yet!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc195_sna.jpg) 
+![](https://i.ormos.uk/4b/a2/4ba22f3f5a53a714c3e82a6ebd7af15cc3c7ecc9312331b5af60e2d17a72f648.jpg)
 
   
 
@@ -459,7 +459,7 @@ One-ofs take on a new meaning in a deck like Turbo-Fog. In this style of deck, y
 
 Planeswalkers interact incredibly well with fog effects. This collection of fogs doesn't let your Planeswalkers be dealt damage either, meaning they can build up loyalty without any concern.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc195_tam.jpg) 
+![](https://i.ormos.uk/d5/d4/d5d4b5a40abd974858b4f02149bd734df5a7aa3057759e19ff5e1cec6c0af1f6.jpg)
 
 Tamiyo, the Moon Sage | Art by [Eric Deschamps](https://web.archive.org/web/20120515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Eric+Deschamps%22])
 
@@ -595,7 +595,7 @@ Hellrider is the scariest card out of beatdown decks in this matchup. Try and ke
 
 Game 1 against control is generally a little favorable. The main cards to watch out for are counterspells on your card-drawing engine, Oblivion Ring, and discard spells. After sideboarding, they might be bringing in any more of those three elements to fight you with. Your plan? To outgun them on two of those three axes!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc195_jac.jpg) 
+![](https://i.ormos.uk/e4/18/e418863be211a1bcebc7be9b4a2e37bb97a591fd0e325f64cb8dcb45fb6ffc07.jpg)
 
 Jace, Memory Adept | Art by [D. Alexander Gregory](https://web.archive.org/web/20120515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22D.+Alexander+Gregory%22])
 
@@ -1081,7 +1081,7 @@ I received a crazy amount of decklists this week—I'm glad to hear all of you a
 
 As I write this, Pro Tour *Avacyn Restored* has yet to begin. Yet, by the time you read this, it will have been over for a couple days. Time tends to become a little wibbly-wobbly when you're a **Magic** writer.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc195_abo.jpg) 
+![](https://i.ormos.uk/a0/34/a03410791f20c1cab6151ebdc5444103d3f70225c799a87086e98b147a8f22f6.jpg)
 
 Aboshan, Cephalid Emperor | Art by [Christopher Moeller](https://web.archive.org/web/20120515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Christopher+Moeller%22])
 

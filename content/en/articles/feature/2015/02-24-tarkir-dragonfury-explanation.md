@@ -67,7 +67,7 @@ We're doing something we've never done before. You're going to get to harness th
 
 Are you ready? Introducing: Tarkir Dragonfury!
 
-![](http://media.wizards.com/2015/images/daily/TarkirDragonfurygame.jpg)
+![](https://i.ormos.uk/09/a6/09a6d9ef30688f2f1138633d572e5bdd51352352cc041757f930379e90fcf7e2.jpg)
 
 Every store will receive one of these wonderful boards, with pieces that stand upright on them. The board is a Tarkir landscape, and it's filled with pieces for you to knock down! It's up to you to deal with as many as possible.
 
@@ -75,7 +75,7 @@ Here's how it works.
 
 Inside each Prerelease box is a special Spindown™ life counter, themed to the dragonlord you chose.
 
-![](http://media.wizards.com/2015/images/daily/Feature20150224_DiceSet.jpg)
+![](https://i.ormos.uk/90/42/9042593cd6b1d96592491010e6f5cfaf1f23937152575e8b402834a0faf1346c.jpg)
 
 This represents your breath weapon. Now, it's time to put your breath weapon to use!
 

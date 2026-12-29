@@ -128,7 +128,7 @@ Collector Boosters remain the only way to get extended-art rares and mythic rare
 
 Each Collector Booster will have the following contents:
 
-![Collector Booster Contents](https://media.wizards.com/2020/images/daily/M21-Collector-Booster.jpg)
+![Collector Booster Contents](https://i.ormos.uk/c8/4c/c84ce30d187e6322692d83d0bd9f2debab9b4d843eaae309a616218d667cd865.jpg)
 
 ## Collector Booster Info
 

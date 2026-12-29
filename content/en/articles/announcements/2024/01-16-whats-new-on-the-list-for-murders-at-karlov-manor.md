@@ -68,7 +68,7 @@ Cards from *The List* and *Special Guests* (discussed below) are also playable i
 
 In tabletop Play Boosters, you'll recognize cards from *The List* by the Planeswalker symbol that appears in the lower-left corner.
 
-![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://media.wizards.com/2024/images/daily/list_symbol_2.png) 
+![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://i.ormos.uk/c2/4d/c24d387c194f18ec73b74c0938ca803642afdf83ad93270a46ee01e0a39f3456.png)
 
 ## *The List* in *MTG Arena*
 

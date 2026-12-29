@@ -58,7 +58,7 @@ Here's a quick recap on four of the most important matches of the final round of
 
 # Table 3: Claudio Barrientos (Abzan Aggro) VS. Luiz Ferreira da Silva (Atarka Red)
 
-![](http://media.wizards.com/2015/events/gpsao15/T3.jpg)  
+![](https://i.ormos.uk/8b/02/8b02f39699ce6112fa24020bc83a7ab42037c728aada058b46237c9f4b384295.jpg)\
 *Claudio Barrientos (Abzan Aggro) vs. Luiz Ferreira da Silva (Atarka Red)*
 
 Da Silva struck the opposing [Warden of the First Tree](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) with lightning and generated three tokens with [Hordeling Outburst](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst). That was not quite fast enough and Barrientos was able to take game one easily with the help of double [Siege Rhino](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and [Wingmate Roc](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc). I heard those cards are pretty good against little red men.
@@ -73,7 +73,7 @@ Game two did not go well for Da Silva either, since Barrientos was able to quick
 
 # Table 4: Maximiliano Ramiro Sanchez Pinilla (RG Dragons) VS. Fabio Barroso (Abzan Control)
 
-![](http://media.wizards.com/2015/events/gpsao15/T4.jpg)  
+![](https://i.ormos.uk/50/a9/50a9411bf0d2c6b6e03465f89168bd280cb2e0f6175f88230e4e0718f61fb406.jpg)\
 *Maximiliano Ramiro Sanchez Pinilla (RG Aggro) vs. Fabio Barroso (Abzan Control)*
 
 Despite Pinilla putting up a speedy beatdown of [Boon Satyr](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) and Surrak, the Hunt Caller, Barroso was able to stabilize the board with the help of a pair of [Hero's Downfall](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), [Tasigur, the Golden Fang](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) and [Ugin, the Spirit Dragon](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon).
@@ -90,7 +90,7 @@ He accelerated into a pair of [Thunderbreak Regent](https://web.archive.org/web/
 
 # Table 5: Pablo Ioppolo (WG Aggro) VS. Mateus Batista de Melo (Esper Dragons)
 
-![](http://media.wizards.com/2015/events/gpsao15/T5.jpg)  
+![](https://i.ormos.uk/29/2e/292eb670293756f67b0998a08cdf2c3e983b2749cf9806140c47a609835bcf85.jpg)\
 *Pablo Ioppolo (WG Aggro) vs. Mateus Batista de Melo (Esper Dragons)*
 
 De Melo quickly nabbed the first game with the help of an early [Dragonlord Ojutai](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) while Ioppolo was stuck on two land and could only manage [Warden of the First Tree](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) and [Fleecemane Lion](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion).
@@ -107,7 +107,7 @@ In Game Two, Ioppolo retaliated with [Den Protector](https://web.archive.org/web
 
 # Table 6: Ricardo Nunes Martins (Esper Dragons) VS. Douglas Romani (Esper Dragons)
 
-![](http://media.wizards.com/2015/events/gpsao15/T6.jpg)  
+![](https://i.ormos.uk/7e/e9/7ee9bb66933f71219cc7173d36758e835070c99c4c5295b76239fabed9c3122f.jpg)\
 *Ricardo Nunes Martins (Esper Dragons) vs. Douglas Romani (Esper Dragons)*
 
 After taking the first game, Martins was the one with the trump for the sideboarded game.

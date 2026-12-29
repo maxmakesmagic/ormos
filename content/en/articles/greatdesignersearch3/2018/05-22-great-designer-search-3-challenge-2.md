@@ -200,7 +200,7 @@ The seven designers had 25 names to choose from. Interestingly, 23 of the 25 wer
 
 Our guest judge today is Aaron Forsythe. I'll let him introduce himself.
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800522_Forsythe.png)
+![](https://i.ormos.uk/e0/b6/e0b6d488d5b0318a06f43fa3824d616043ea5e2fb5b747cd946d941d0ea21175.png)
 
 Hey there, folks. I'm Aaron Forsythe, senior design director for *Magic* R&D. My job mostly involves oversight for the excellent work the Rosewaters and Lauers of the world do, but I have been getting more "hands-on" with design recently, participating on the Vision Design team for *Dominaria* and the Set Design team for the forthcoming *Core Set 2019*.
 

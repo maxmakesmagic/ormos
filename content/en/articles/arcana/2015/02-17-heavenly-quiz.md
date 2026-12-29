@@ -78,7 +78,7 @@ As usual, the answers can be found below the pretty Angel art.
 7.  Here's one for your Pro Tour history buffs out there: What was the first World Championship-winning deck to contain four of any particular Angel? What was that Angel and why was it played in that deck?
 8.  Angels fly, right? Out of the 113 Angels in *Magic*, how many of them don't fly?
 
-![](http://media.wizards.com/2015/images/daily/cardart_AvacynGuardianAngel.jpg)
+![](https://i.ormos.uk/ae/2e/ae2ea5b32bfdac9ef4489e503419866967975e1ce2285cc582c74ae2a99325f4.jpg)
 
 [Avacyn, Guardian Angel](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Guardian+Angel) | Art by [Winona Nelson](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Winona+Nelson%22%5D)
 

@@ -70,7 +70,7 @@ For match-by-match updates, be sure to follow [@MagicEsports](https://twitter.co
 
 # Who is covering the event?
 
-![Coverage](https://media.wizards.com/2019/images/daily/Egi0GgJadD.jpg)
+![Coverage](https://i.ormos.uk/33/ca/33caffbe90644337d4c7ae8f9b83c57e7f19210aa26a4016a80915e67afcad22.jpg)
 
 *   [Sean "Day9" Plott](https://twitter.com/day9tv)
 *   [Brian Kibler](https://twitter.com/bmkibler)

@@ -73,7 +73,7 @@ render_recovery:
 
 *Today, we're starting off with a look at at the first half of Lax's submissions in his very detailed testing process. Be sure to check back tomorrow at the* Magic *website's [Events](https://web.archive.org/web/20150930184026/http://magic.wizards.com/en/events) section to see his final results!*
 
-![](http://media.wizards.com/2015/images/daily/ptfrf_ari_lax.jpg)
+![](https://i.ormos.uk/fe/99/fe99545d033095d50060ac6518152b12f04669452c1ff0f14791e2d3bb808ca0.jpg)
 
 *Eighth-ranked Ari Lax*
 

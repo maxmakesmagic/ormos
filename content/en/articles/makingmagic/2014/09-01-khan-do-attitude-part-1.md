@@ -96,19 +96,19 @@ I bring this all up because the impetus for *Khans of Tarkir* block's design is 
 
 **Draft:** Set A/Set A/Set A
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/aksdjfh230_aaa.jpg)
+![](https://i.ormos.uk/92/62/9262f344acde126118452920411e1e5d38e5d6ad722e45a491a5a955b521a4e6.jpg)
 
 **Set B (Small Set) Is Released**
 
 **Draft:** Set B/ Seta A/Set A
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/aksdjfh230_baa.jpg)
+![](https://i.ormos.uk/9b/40/9b40bfbf5c145fa6e69c6a91ca91618285eb0108fdbcfdc85337404ce3a571e4.jpg)
 
 **Set C (Large Set) Is Released**
 
 **Draft:** Set C/ Set C/Set C
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/aksdjfh230_ccc.jpg)
+![](https://i.ormos.uk/23/a9/23a9c66d9d0db7358a1f577ded8ce0eacd39a074492737b54409bacc722f20bd.jpg)
 
 But for *Khans of Tarkir* block, we wanted to try something different. (Note that the third set doesn't have a public name yet so I'm using its codename.)
 
@@ -116,19 +116,19 @@ But for *Khans of Tarkir* block, we wanted to try something different. (Note tha
 
 **Draft:** *Khans of Tarkir*/*Khans of Tarkir*/*Khans of Tarkir*
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/aksdjfh230_ktk.jpg)
+![](https://i.ormos.uk/db/3c/db3c59f6757b3c81530f4e467572d7b9cf24b42e785a06d106bae24c02172327.jpg)
 
 ***Fate Reforged* (Small Set) Is Released**
 
 **Draft:** *Fate Reforged*/*Khans of Tarkir*/*Khans of Tarkir*
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/aksdjfh230_ddk.jpg)
+![](https://i.ormos.uk/b2/65/b265790b52b805a96ca1ddba66eef38fa1462065a170c9c293f62f86bfd5996b.jpg)
 
 **"Louie" (Large Set) Is Released**
 
 **Draft:** "Louie"/"Louie"/*Fate Reforged*
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/aksdjfh230_llk.jpg)
+![](https://i.ormos.uk/44/6c/446c73d29a4d719e04d1259ed3fa5cdd926ac7c7eddd0bdd916dc5382ec03bca.jpg)
 
 In this draft structure, the middle set is drafted with the first set and then later in the block is drafted with the third set. *"*Dewey" is going to pivot and draft with each large set. This concept of a middle pivot set is where the block started its design. We've talked about doing it in the past, but it never quite fit, so during the seven-year plan, I proposed having a year inspired by a draft structure. I knew it would result in a block unlike any other.
 
@@ -178,7 +178,7 @@ The first thing I wanted us to tackle was to figure out how the clans tied toget
 
 The thing that kept popping up was the last thing I mentioned above. I knew I needed the dragons to impact the world, even though all of the dragons were extinct. It was important that the presence of the dragons from the past was relevant. And then it hit me. What if the identity of the clans was somehow tied to the dragons?
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/cardart_tvy1gqxcce.jpg)
+![](https://i.ormos.uk/ef/e2/efe21c6ccb7a7c3992e938f7bd94bcd311e5abb672515c59006da8a60ac63707.jpg)
 
 Art by Titus Lunter
 
@@ -228,7 +228,7 @@ Meanwhile, once a week I have a one-on-one meeting with Aaron Forsythe (my boss)
 
 I explained the block structure and all the cool things we were doing with the design to match the story. "That's great," said Aaron, "but the payoff for that comes later in the block. What's exciting about the first set before all the time-travel stuff happens? Why do players want to buy the first set?"
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/cardart_gt28xmfpu8.jpg)
+![](https://i.ormos.uk/b2/23/b223c0b185f2393f212ed87e05bdd1e801fd699b7e37afc8462e98546570e6c6.jpg)
 
 Art by [Sam Burley](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Sam%20Burley%22%5D)
 
@@ -278,7 +278,7 @@ One small problem. Two of the clans were black-green-blue and none of them were 
 
 The creative team looked at the creative make-up of each clan and signed off. They did ask for one small change. Some of the words for the dragon attributes felt off. They asked to change the name of a few of the attributes. Speed and endurance were fine. They asked to change intelligence to cunning. This made it feel a little more like a dragon attribute and like something the clan could aspire to. It also helped make red feel a little more at home. They asked to change strength to savagery. It still conveyed the sense of being bigger and badder, but once again made the attribute feel a little more like a dragon attribute. Finally, charisma was changed to ruthlessness, which better captured the feeling they were going for. It also made it sound more squarely centered in black.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_5askjdfhie_wedges.jpg)
+![](https://i.ormos.uk/df/ea/dfea5b8d28d60990052c8ea996941f857c3a9a27897a6aaef34d0e338b6251b2.jpg)
 
 There was one last problem. The shards were centered around the color that had both allies. It seemed only fitting, then, that the wedges would be built around the color that had the two enemies, but as we had built the clans to match the flavor of the dragon attributes and the creative take on the clans we found that they centered not on the enemy color but one of the ally colors. Everything worked so naturally, though, we felt it was best to leave it be and not force it another way. As you will see later in the block, this decision also became important for other reasons.
 

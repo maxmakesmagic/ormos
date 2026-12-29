@@ -87,7 +87,7 @@ Ravnica Weekend: *Guilds of Ravnica* runs from November 9–11.
 
 We expect these to be more like social events. The format is casual four-pack drafts (think of all the Guildgates!), Guild Kit battles, and D&D sessions based on Ravnica (taken from *Guildmaster's Guide to Ravnica*). The prizes are foil basic lands and 11" x 14" prints—both of which celebrate the set's five guilds.
 
-![](https://media.wizards.com/2018/images/daily/CR4PhkNXPC.png)
+![](https://i.ormos.uk/4d/9e/4d9e34588a4c391c121f8f82eb0039c76915a1d8ba7e53ad29f6fe88433b0760.png)
 
 Ravnica Weekend: *Ravnica Allegiance* happens February 16–17, 2019.
 

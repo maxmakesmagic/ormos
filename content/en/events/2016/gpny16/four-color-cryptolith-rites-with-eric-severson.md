@@ -63,7 +63,7 @@ Four-Color [Cryptolith Rite](https://web.archive.org/web/20160508000000/http://g
 
 Day 1 undefeated East-West Bowl team member, Eric Severson said it happened because of a man named Tommy Ashton. But we'll get to that after a quick primer on this complicated “4 1/2-color deck.”
 
-![](http://media.wizards.com/2016/events/gpny16/gpny16_4c-rites_severson.jpg)  
+![](https://i.ormos.uk/9a/07/9a076450e4c50e4163a54d7437483dcfe54a3d873cba301554f88171a50ba2de.jpg)\
 *Eric Severson*
 
 The deck uses [Cryptolith Rite](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptolith+Rite) to empty its hand as quickly as possible against decks without sweepers. Once that job is done, you can get to the real meat—the combo-tastic awesomeness. With [Eldrazi Displacer](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) and [Brood Monitor](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Monitor), crazy things begin. Sacrifice the three Eldrazi Scions created by the Monitor to pay for a Displacer activation targeting the Monitor. The green dude goes out, then comes back into play and makes three more sac-able Scions. Now you've got yourself a loop. Add in a [Zulaport Cutthroat](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat), and you drain your opponent for 3 life with each iteration. To make the deck work, it only took four colors plus colorless activation costs. Ta-Da!
@@ -78,7 +78,7 @@ No one played the deck at the Pro Tour, but after seeing the success of Black-Gr
 
 So they slightly tweaked their deck and took it to Grand Prix Toronto. The whole team played it, but Severson had other obligations. After seeing all the fun last weekend, he didn't want to miss out this time.
 
-![](http://media.wizards.com/2016/events/gpny16/gpny16_4c-rites_severson-2.jpg)
+![](https://i.ormos.uk/5d/29/5d294b277f8850ff8d198d3c70a9b3c6493c3d5608490889b0fa7f05dac81e5e.jpg)
 
 Severson pointed to two major innovations that streamlined the build into its current success. The first was Andrew Brown's addition of four [Reality Smasher](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) in the sideboard. “During the entire PT, playing control, it was the *last* card I wanted to see ... \[Control pilots\] play [Read the Bones](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones), looking for [Languish](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) and pass. Then you go, ‘Ok, cast Smasher, attack with everything?'”
 

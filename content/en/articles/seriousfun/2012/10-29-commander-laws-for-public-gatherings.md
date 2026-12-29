@@ -67,7 +67,7 @@ Let's start with the obvious. It's Azorius Week, an ode to joy for pontification
 
 I'm sure they're all members of *Ravnica*'s Tautology Club, too.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf219_azors_elocutors.jpg)
+![](https://i.ormos.uk/ab/2a/ab2a8e955f77f96785880ff17c684bb1bd033d3428e71ce9dcd769d899091415.jpg)
 
 [Azor’s Elocutors](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azor%E2%80%99s+Elocutors) | Art by [Johannes Voss](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Johannes%20Voss%22%5D)
 
@@ -109,7 +109,7 @@ Rule 2: Bring Different Commanders for the Same Commander Deck
 
 One of the old-school ways to play Commander involved setting up a Commander League. Each player would choose, via draft or another priority order, a Commander or two to build decks around. No two players shared the same set of legendary creatures to use, and the "Legend Rule" worked differently depending on whether it was just a legendary creature or the commander itself.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf219_isperia_supreme_judge.jpg)
+![](https://i.ormos.uk/84/5e/845ee92f030d1640b8a01ce60914f4171675a1bf3bf8cc7dc1800a80d9e6807e.jpg)
 
 [Isperia, Supreme Judge](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia%2C+Supreme+Judge) | Art by [Scott M. Fischer](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Scott%20M.%20Fischer%22%5D)
 
@@ -123,7 +123,7 @@ Rule 3: Bring Multiple Decks if You Have Them
 
 Commander is a difficult format to get into for one reason: Decks require sixty or more unique, different cards to create a ninety-nine card deck. You also need a flashy, enjoyable commander to put on top. For veteran players, this is elementary, since we usually have piles of extra stuff we can pull from.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf219_skymark_roc.jpg)
+![](https://i.ormos.uk/4a/56/4a56db227e27df7e2efea81103fb9b2d79269c1d2f416fdb383a23cbe17aa184.jpg)
 
 [Skymark Roc](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skymark+Roc) | Art by [Christopher Moeller](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Christopher%20Moeller%22%5D)
 
@@ -137,7 +137,7 @@ Rule 4: Follow the Social Contract
 
 Many public gatherings include side events: pay-to-play sanctioned games that generally provide a reward for victory. The namesake event of a Grand Prix is why upwards of 2,000 or more players will show up.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf219_martial_law.jpg)
+![](https://i.ormos.uk/3a/c2/3ac2504f2608e4ec5a30a1f5101f6428e65e4cebbf110975e86879482fc89c70.jpg)
 
 [Martial Law](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Law) | Art by [Tyler Jacobson](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Tyler%20Jacobson%22%5D)
 
@@ -163,7 +163,7 @@ The final rule plays into all of the above but sits as a concept alone. When you
 
 That's *your* **Magic** culture. What other players expect and do can be worlds different as soon as you head somewhere else. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf219_sphinxs_revelation.jpg)
+![](https://i.ormos.uk/ca/cd/cacdf9d80ec2f818119c5605fdb9639a787997941d905da27d8b3d6adb96da62.jpg)
 
 [Sphinx’s Revelation](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%E2%80%99s+Revelation) | Art by [Slawomir Maniak](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Slawomir%20Maniak%22%5D)
 
@@ -187,7 +187,7 @@ Scott Larabee, manager of the Pro Tour, is a Commander aficionado. Friend and Da
 
 But I didn't consider these rules before boarding.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf219_fall_of_the_gavel.jpg)
+![](https://i.ormos.uk/39/41/3941e4a0f4a45b84aa81f3af89c4bad71d2e8a3df3a7defdd7fd45485698c082.jpg)
 
 [Fall of the Gavel](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Gavel) | Art by [Matt Stewart](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Matt%20Stewart%22%5D)
 
@@ -353,6 +353,6 @@ If you'd like the details on the process I've started practicing to avoid creati
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg)
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20121029000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;set=%5B%22Return%20to%20Ravnica%22%5D)
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20121029000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo)[![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;set=%5B%22Return%20to%20Ravnica%22%5D)

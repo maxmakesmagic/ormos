@@ -174,7 +174,7 @@ Where do you like to go on vacation?
 
 Taking a holiday or time off to journey someplace desirable is usually awesome. I've gone into the wilderness, across packed beaches, on a drive in search of good eats, and even flown across the country for a weekend—such as in my fantastic adventure out to Grand Prix Anaheim last weekend. (And thank you again to everyone who said hello, dropped a high five, or otherwise helped make it great!)
 
-![](http://media.wizards.com/images/magic/daily/sf/sf197_fel.jpg) 
+![](https://i.ormos.uk/a9/ad/a9adc8db17c5244df7a93d62e96d66473f2874e40a74d3c09a5430e6b1ab8e27.jpg)
 
 Felidar Umbra | Art by [Christopher Moeller](https://web.archive.org/web/20120529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Christopher+Moeller%22])
 
@@ -243,7 +243,7 @@ One path isn't always better or worse. What you and your decks wants will vary f
 
 Don't set this as the only list of "accelerating" planes out there, but it's a good start for the latest release of *Planechase*. Interplanar Tunnel and Mutual Epiphany are the two phenomena I believe I'll be adding to my own planar deck. Finding the right kind of plane for what you want to do is an awesome utility, but Mutual Epiphany is just the type of multiplayer effect I love most.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf197_gro.jpg) 
+![](https://i.ormos.uk/65/53/655301e583c62dff0b926104043f0eeac8e3dce9f00b2a2fbcc7aabd8a716a16.jpg)
 
 Grove of Dreampods | Art by [Erica Yang](https://web.archive.org/web/20120529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Erica+Yang%22])
 

@@ -182,7 +182,7 @@ Next week—... *now that would be telling!*
 
 So this is an in-between week (don't worry, the preview for ***Magic** 2013* is going to be very exciting), and Top Decks is getting back to what we do best: the *top decks.*
 
-![](http://media.wizards.com/images/magic/daily/td/td200_delver.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/ed/8c/ed8c346a23cdd1813a426baa9982c326b7da373e21ebde5ae316a1b4b41eccc6.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Delver of Secrets and Insectile Aberration | Art by [Nils Hamm](https://web.archive.org/web/20120621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Nils+Hamm%22])
 
@@ -192,13 +192,13 @@ Let's see how these events shook out!
 
 Grand Prix Manila:
 
-![](http://media.wizards.com/images/magic/daily/td/td200_chart1.jpg) 
+![](https://i.ormos.uk/83/bd/83bd4e8f8990969053942705e30a02d811e57a5d3d9aaa02478e31ebe5d0b78e.jpg)
 
   
 
 ... and the StarCityGames Invitational:
 
-![](http://media.wizards.com/images/magic/daily/td/td200_chart2.jpg) 
+![](https://i.ormos.uk/88/f1/88f14c41fc26af4851c58ce0deb3548ac21e509f073b69f112ee7b5930904a9f.jpg)
 
   
 
@@ -279,7 +279,7 @@ Both of these sometimes-changes—and one more fairly brave one—make Yuuya Wat
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/td/td200_watanabe.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Yuuya Watanabe</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f7/ab/f7ab734bbca95f71077d37870fb3fd6ef015be7dd78205913f819986ec6e2cd7.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Yuuya Watanabe</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The first thing that probably jumps out at you is the land count. *Nineteen* lands? The six-time Grand Prix champion has *some* kind of bravery!
 
@@ -287,7 +287,7 @@ Of the seven other White-Blue Delver players in these two big events, six played
 
 There is something about crossing that twenty land line that seems like crossing the Rubicon to most players. You can play twenty and draw some strange looks. Twenty-one lands was reasonably acceptable in Delver with its tempo and super low curve; Restoration Angel (as a four-of four-mana card) drove up the curve, and again, Gerry went one higher... but *fewer* than twenty lands? *Nineteen?*
 
-![](http://media.wizards.com/images/magic/daily/td/td200_glacial.jpg) 
+![](https://i.ormos.uk/f1/7f/f17f6b3ea6d6e1b2fac176ae2c8dee560a051a0dc892fe90090d550a8d5e7399.jpg)
 
 Glacial Fortress | Art by [Franz Vohwinkel](https://web.archive.org/web/20120621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Franz+Vohwinkel%22])
 
@@ -360,7 +360,7 @@ Speaking of "the vast majority"—but not *all*—Delver players, check out this
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/td/td200_boyd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Adam Boyd</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/73/73/7373c48a16e2643ab20a8fb872e11a108cabd9804dbb1a5be9226816a354a598.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Adam Boyd</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Mono-Blue Delver!
 
@@ -460,7 +460,7 @@ Boyd didn't quite go to Watanabe's nineteen, but twenty lands is still pretty ti
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/td/td200_hetrick.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Michael Hetrick</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/69/3f/693f121717a9980d9e3f8623a2f55c8cc0d7b1abaa0279d43e9f2ecb3de6a74e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Michael Hetrick</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 We've looked at Naya Pod lists before (and will look at more today), but we haven't discussed a lot of RUG Pod since Birthing Pod was a hot new thing.
 
@@ -642,7 +642,7 @@ Now, as we said, RUG Pod is hardly the only Pod deck available. If you aren't up
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/td/td200_lee.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rick Lee</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3a/07/3a07040334c58b7963eda758b3720e32a90e52a7c028cbd44ea0f13c71987f25.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rick Lee</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 So we have two Red-Green-White Birthing Pod decks here. Both decks have twenty-four lands, but neither one has the full four Birthing Pods. Lee, for instance, ran the same number of Birthing Pods as he did Garruk Relentless.
 
@@ -654,7 +654,7 @@ Both these decks ran Inferno Titan, although Sun Titan also looks like a reasona
 
 Lee went with almost all guys; main deck, his only noncreature spells were Birthing Pod and Garruk Relentless (both of which search for creatures). In addition to four copies of Restoration Angel, Lee had the tiny—but efficacious—Ulvenwald Tracker! (Your boys are probably bigger than his.) He even had another Tracker in the sideboard!
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/td/td200_tan.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Richmond Tan</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f4/77/f4772db49ec22304ba706e9ea48a4b473a9388feb93dd38e1b7548299a2d6644.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Richmond Tan</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Tan could go all the way up to seven with Elesh Norn, Grand Cenobite. His deck included a lot more twos and threes. While he had less consistent action around stuff like turn-two Blade Splicer, Tan had a wide variety of potentially backbreaking (and hard to prepare for) effects. For instance, main-deck Bonfire of the Damned.
 
@@ -728,7 +728,7 @@ Tan could go all the way up to seven with Elesh Norn, Grand Cenobite. His deck i
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/td/td200_juza.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Martin Juza</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d6/09/d609238994c1b1f6bb76735f769acadbb14fe5e6657007edcf79081391e3771a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Martin Juza</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Guys, guys everywhere! All different types from Angels to Birds to Wolves (although Humans aplenty)—Juza's deck pushes Cavern of Souls awfully hard!
 

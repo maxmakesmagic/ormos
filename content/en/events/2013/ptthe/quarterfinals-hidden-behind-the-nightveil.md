@@ -98,7 +98,7 @@ However, Kamiel Cornelissen is not one of those players who can be beaten by lac
 
 His opponent, however, has been slowly making a name for himself. Frenchman Jeremy Dezani has four Grand Prix Top 8 finishes to his name, including a win at Grand Prix Lyon 2012. Dezani's Mono-Blue Devotion deck differs a bit from the one that made waves – in more ways than one – from Team StarCityGames, but nonetheless has the same expected suspects such as [Thassa, God of the Sea](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) and [Master of Waves](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves). Following France's win at the World *Magic* Cup, Dezani and his two countrymen are representing a new resurgence in professional French *Magic*.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_cornelissen_dezani2.jpg)
+![](https://i.ormos.uk/f4/89/f48988bab6889dcac1b48acd4434f32bfdc4df1b694836f21260bcb8cbd4c41c.jpg)
 
   
 *Kamiel Cornelissen, Hall of Famer and a master of the game, clashes with up-and-comer Frenchman Jeremy Dezani, who is adding a Pro Tour Top 8 to his resume which includes a Grand Prix win in 2012.* 
@@ -115,7 +115,7 @@ Dezani was the player with the most action early on, opening with [Judge's Famil
 
 Then, to put a nail in the coffin, Dezani had a second copy of the mythic merfolk.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_dezani.jpg)
+![](https://i.ormos.uk/c5/d8/c5d8647f821a88657990ea9904aa86c37ae64e93959609b9e9b07a01be9a8168.jpg)
 
   
 *Dezani rides multiple waves.* 
@@ -130,7 +130,7 @@ The second game went in similar fashion, with Cornelissen's deck not providing a
 
 The third game presented a much closer race, with [Ash Zealot](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot) leading things from Cornelissen. [Omenspeaker](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker) acted as a blocker early on, but Cornelissen went above that with [Boros Reckoner](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner). Dezani cast [Judge's Familiar](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) with passed with two mana open, using that mana to [Disperse](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse) the Reckoner on the next turn.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_cornelissen.jpg)
+![](https://i.ormos.uk/50/fd/50fd3a0627567cef3a03daaa737f2ee6fff703b35309cebfe5220fbc1cecc5b6.jpg)
 
   
 *Cornelissen attempts to come back from a rough first two games.* 

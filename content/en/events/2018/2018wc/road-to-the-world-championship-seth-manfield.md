@@ -91,4 +91,4 @@ Where does the former World Champion and soon-to-be Hall of Famer go from here, 
 
 "The truth of it is I've never had a bad year in the last four or five years," he explained. "If I were to have a bad year and not make it to Worlds or Platinum, that's when you have to think about if your level of play or stamina isn't there, but until that happens I'm just going to keep playing."
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-manfield.jpg)
+![](https://i.ormos.uk/2c/df/2cdfd7ceb6f21b764a26f7714a5fba9ff805b47776e1b8905de8ad4706dd7b25.jpg)

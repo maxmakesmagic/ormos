@@ -61,7 +61,7 @@ render_recovery:
 ---
 Cedric Phillips has been a huge proponent of Hexproof strategies in Modern for some time now. Recently, this Pro Tour Top 8 Competitor and Magic personality managed to take down a Magic Online PTQ with the deck. I had the opportunity to sit down with Phillips to talk bogles and its current place in Modern.
 
-![](http://media.wizards.com/2016/events/gpcha16/gpcha16_hexproof_phillips.jpg)  
+![](https://i.ormos.uk/a0/7f/a07fc25802e5726c0d1413c0c0a31e68eb7efd9db5c3620c4afad0f3a9a62e77.jpg)\
 *Cedric Phillips*
 
 When asked what new innovations have been made to the Hexproof deck, Phillips was quick to point out the new creature base, “We used to play [Kor Spiritdancer](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Spiritdancer). More recently, that card has been replaced by [Silhana Ledgewalker](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Ledgewalker). There's a lot more spot removal in Modern these days and we want all of our creatures to have Hexproof. It's especially good because people sideboard out all of their removal. This means that it's safe to go all-in on [Dryad Arbor](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) in games two and three. Basically every fetchland in the deck becomes a creature for the sake of opening hands if the opponent is playing a deck that would sideboard accordingly and saw [Silhana Ledgewalker](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Ledgewalker) in game one.”

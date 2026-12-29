@@ -60,7 +60,7 @@ archive_source:
   sha256: 51d6699a9af4d91ce9178bb165f211ace253e0b3aa969c3d8e7b183fc5561862
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/Mfiles2016.jpg)
+![](https://i.ormos.uk/f3/01/f3018baa62f83fc23b4e59a6effc51f0b187d6cbb4a479da437621d08afa8e79.jpg)
 
 Welcome to the M-Files, *Dominaria* edition! Now, you might be asking yourself, "What on earth is an M-File?" Honestly, when I first read this article series penned by Melissa DeTora, I just assumed that the M was her first initial. I didn't really assume she was just naming an article series after herself, but it wasn't obvious where the name came from. It turns out, the program we used to use to store all of the mystical data about current, future, and past *Magic: The Gathering* cards was dubbed the Multiverse. Since the beginning of the series, we've switched to a different program called Drake. I wonder if that means the name of this series should also be changed? The D-Files. Hmm, D and M are both my initials. We'll see . . .
 
@@ -76,45 +76,45 @@ For brevity, names have been initialed. Click below to meet the commenters.
 
  **DGH** – Dave Humpherys, lead set designer.
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) **EEF** – Ethan Fleischer, lead exploratory designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg) **EEF** – Ethan Fleischer, lead exploratory designer
 
 ![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg) **KD** – Kelly Digges, lead writer
 
 ![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) **AF** – Aaron Forsythe, senior director of R&D
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**Bryan** – Bryan Hawley, play designer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)**Bryan** – Bryan Hawley, play designer
 
 ![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN** – Ken Nagle, set designer
 
-![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**Eli** – Eli Shiffrin, set designer and rules manager
+![](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg)**Eli** – Eli Shiffrin, set designer and rules manager
 
-![](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg)**Alli** – Alli Medwin, *Magic Online* editor
+![](https://i.ormos.uk/af/ad/afad134c39a8069844fd333432659cc60d7d6b9581524321fb4ae35e443bbc9e.jpg)**Alli** – Alli Medwin, *Magic Online* editor
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**Tabak** – Matt Tabak, senior editor
 
-![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, play designer
+![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg)**MDT** – Melissa DeTora, play designer
 
-![](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg)**GJ** – Glenn Jones, set designer and editor
+![](https://i.ormos.uk/5c/bf/5cbfaea6502ae9342b6d573f9edd9b8ccac53be3a0cd16066f3c4780e4e7397c.jpg)**GJ** – Glenn Jones, set designer and editor
 
-![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg)**ABro** – Andrew Brown, play designer
+![](https://i.ormos.uk/ae/44/ae44f5efd1b347b79dac49271ca1bb3fe5f3043d0369f06e99b86aa894d36fc6.jpg)**ABro** – Andrew Brown, play designer
 
 ![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg)**DougB** – Doug Beyer, creative lead
 
-![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR** – Jules Robins, designer
+![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg)**JDR** – Jules Robins, designer
 
 ![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, Play Design lead
 
 ![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)**EVL** – Erik Lauer, co–lead set designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS** – Yoni Skolnik, set designer
+![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg)**YS** – Yoni Skolnik, set designer
 
 ![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG** – Mark Globus, product architect
 
-![](http://media.wizards.com/2018/images/daily/authorpicM_Dan-Musser.jpg)**DMus** – Dan Musser, play designer
+![](https://i.ormos.uk/85/af/85af9384b993c201d89b83c6d7a339df4e96bd1ec5030b95718b98f9c41dab33.png)**DMus** – Dan Musser, play designer
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ** – Mons Johnson, *Duel Masters* lead developer
 
-![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg)**NKM** – Nat Moes, editor
+![](https://i.ormos.uk/58/18/58182c8f04c91d292b0c044d72c2c3a5c48f40a95f28905aeed0ac4f507059d4.jpg)**NKM** – Nat Moes, editor
 
 * * *
 

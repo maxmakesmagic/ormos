@@ -88,7 +88,7 @@ The first round of the first phase of Day Two is a win-and-in match. The top two
 
 Everyone who has a win at the end of this round will advance to the second round of Phase 1. The sixteen teams that do not win during this round are eliminated from the tournament.
 
-![](http://media.wizards.com/2016/events/ptogw/asdfghjkl1-2.png)
+![](https://i.ormos.uk/45/65/4565ba18990a2f1a6bb8c49185129ae13753d8c49ad4bdc8207fff49ff500a80.png)
 
 After the first round, the first phase is left with eight groups of four teams competing in a modified double-elimination bracket within their pool to determine the two teams that advance to the second phase.
 
@@ -98,7 +98,7 @@ After the first round, the first phase is left with eight groups of four teams c
 *   Once a team *loses* two matches in their pool, they are automatically eliminated from the tournament.
 *   Because of the above rules, in the final round of Phase 1, only two teams from each pool will play, meaning each match in the final round of Phase 1 is an elimination match.
 
-![](http://media.wizards.com/2016/events/ptogw/asdfghjkl2-2.png)
+![](https://i.ormos.uk/e8/49/e8495c71c2e5c86901c0763891c2e29de75eff87f0d277e30a82c1b573920286.png)
 
 After Phase 1, only sixteen teams will be left in the tournament. The remaining teams will be pooled into four groups of four teams.
 

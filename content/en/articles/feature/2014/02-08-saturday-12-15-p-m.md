@@ -80,7 +80,7 @@ People came from all over, many of whom were barely connected to Andrew. He even
 
 Andrew said "Pat Chapin once said, and I'll never forget it: 'It's not about *Magic*, it's about the gathering,' and that's so important to me. That's why I play." And with such a dramatic showing of support, it's hard to disagree. *Magic* allows competitive players, like Robdrup, to win money and travel all over, but what fun is seeing the world without amazing people to share the experience with. The Spirit Award at the 2013 World *Magic* Cup was the embodiment of that most important aspect of the game, and it made Robdrup extremely proud.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/robdrup.jpg)
+![](https://i.ormos.uk/2f/4f/2f4f7bab5c459b2f1e3b4a3bcaa663e3cfb65072aa204aecebcf70759d2f7b72.jpg)
 
   
 *Andrew Robdrup* 

@@ -67,7 +67,7 @@ I wonder when he posts “Made the Top 8 again!” this time, people will realiz
 
 It's not actually his first Grand Prix Top 8. He has two previous ones, but we're talking a loooong time ago—GP Birmingham 1998 and GP Manchester in 2000. When I said long, I meant *long*, as in 16 years long. I don't have the stats at hand, but I wonder if this is a record for length of time between GP Top 8 appearances.
 
-![](http://media.wizards.com/2016/events/gplon16/Top-8-draft-%281%29.jpg)
+![](https://i.ormos.uk/4c/5a/4c5a3e05d34958b07692b0a3c1c34cf4de99709e7f6c8bc2bdff30e18f03c6b7.jpg)
 
 Rigby might spend more time at the major tournaments engaged in coverage duties, but he's definitely no slouch when it comes to Limited play.
 
@@ -79,7 +79,7 @@ Third pick and he stayed in white with [Wispweaver Angel](https://web.archive.or
 
 It was only in the middle picks, where white dried up, that saw Rigby send some feelers out into other colors. For the 4th pick he showed preference for [Aetherborn Marauder](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherborn+Marauder) over the gold ‘gravedigger' [Restoration Gearsmith](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Gearsmith).
 
-![](http://media.wizards.com/2016/events/gplon16/Riggers-and-Friends.jpg)
+![](https://i.ormos.uk/23/d8/23d88e55d46bf0c786e23d6ef45f06a63352e63ba92327e4d7053bae3accada0.jpg)
 
 Then he bounced into blue with [Aether Theorist](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Theorist).
 
@@ -97,7 +97,7 @@ So far, so straightforward, although I had a feeling Rigby would like to see a f
 
 The third booster gave him another first pick rare—this time a [Fleetwheel Cruiser](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetwheel+Cruiser).
 
-![](http://media.wizards.com/2016/events/gplon16/Top-8-draft-%282%29.jpg)
+![](https://i.ormos.uk/54/0b/540b41cdf82a46c915c05b8f786dbb2827e6955a2c08ff5537c9d85d6262b6de.jpg)
 
 After then things were not so rosy. By this time it became fairly obvious that Pip Griffiths to Rigby's right was also in white (and not just Pip, I found out later the player to his right was in white as well).
 
@@ -107,7 +107,7 @@ I asked him about the draft afterwards and he said he thought he'd made a mistak
 
 “White is really deep, but it's also heavily over-drafted.”
 
-![](http://media.wizards.com/2016/events/gplon16/Top-8-draft-%283%29.jpg)
+![](https://i.ormos.uk/4b/6a/4b6adc840d2786a08ef084d992b6263d49d604eeed365dc05670aa410319e622.jpg)
 
 He thought he should have taken the [Unlicensed Disintegration](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) or even the [Embraal Bruiser](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embraal+Bruiser).
 

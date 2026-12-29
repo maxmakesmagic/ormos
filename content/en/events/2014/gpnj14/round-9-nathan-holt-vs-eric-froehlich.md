@@ -72,7 +72,7 @@ Froehlich smirked with a chuckle, "I was hoping I could outsmart you."
 
 The tone of the match descended into absurdity as Froehlich continued to [Brainstorm](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) with Jace, The Mind Sculptor on the following turns. 
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0376.JPG)
+![](https://i.ormos.uk/10/3d/103d2ca5ce534b30210e0906aa0c7f43cb268e5a4f9d850281620cc03e1895d0.jpg)
 
 *Eric Froehlich* 
 

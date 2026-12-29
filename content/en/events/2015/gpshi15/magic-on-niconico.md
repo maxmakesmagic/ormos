@@ -54,7 +54,7 @@ render_recovery: []
 ---
 As BDM, Marshall, Ben Stark and the US crew get ready to bring you live video coverage of Grand Prix Omaha, their Japanese counterparts are already hard at work here in Shizuoka. The show is hosted by fifteen-year coverage veteran Keita Mori, alongside the irrepressible Mayako Kakuuchi and Japan’s Pro Magic Elder Statesman, Tsuyoshi Fujita. With a rotating cast of commentators they put up a weekend-long cavalcade of Feature Matches, player interviews and general tomfoolery for an appreciative audience. Just how appreciative they are is immediately apparent thanks to real-time incorporation of viewer comments into the broadcast. Particularly comic or devastating moments are accompanied by a deluge that can completely eclipse the action.
 
-![](http://media.wizards.com/2015/events/gpshi15/MTGonNicoNico.jpg)
+![](https://i.ormos.uk/f4/e3/f4e3d64eb12657ddd5b616a22a7bb28e7afe4ff9dc6d4c40b3569a4ac336e675.jpg)
 
 If you’re keen to maximize your Magic-watching this weekend, you can tune in at [http://live.nicovideo.jp/watch/lv204221208](http://live.nicovideo.jp/watch/lv204221208) . You’ll be required to register a free account to watch (a relatively painless process) but be advised that as a non-paying viewer, you may get bumped from the room during peak viewing times to make space for Premium members.
 

@@ -78,7 +78,7 @@ That didn't stop him from enlisting [Leaping Master](https://web.archive.org/web
 
 However, Han sought the help of a pair of [Mystic of the Hidden Way](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) and started taking chunks off Yu's life total. Yu found no removal for either of the monks and reached for his sideboard. 
 
-![](http://media.wizards.com/2014/events/gpsha14/SF-Han-Bing.jpg)
+![](https://i.ormos.uk/f4/9b/f49b08981d29b73273081312be58816db94f7f44398ab31db5e559b73caeea30.jpg)
 
  *A pair of [Mystic of the Hidden Way](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) helped Han Bing tie up the match.* 
 

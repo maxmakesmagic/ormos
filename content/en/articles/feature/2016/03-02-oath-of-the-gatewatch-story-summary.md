@@ -63,9 +63,9 @@ render_recovery: []
 ---
 Missed any of these stories from *Oath of the Gatewatch*? We've collected them for you in mobi and ePUB formats, compatible with most e-reader devices and web applications.
 
-[![](http://media.wizards.com/2016/images/daily/FEAT20160302_ePUB.png)](https://media.ormos.uk/73/92/739272e4808e727578c577e63dd7d34f56a107b99fb8f0e2f16c03df59c05f2c.epub)
+[![](https://i.ormos.uk/48/24/4824857da25056cbbd0b87dc3581ec7d2c2548120678b8f71c7b4b547ef8eb1a.png)](https://media.ormos.uk/73/92/739272e4808e727578c577e63dd7d34f56a107b99fb8f0e2f16c03df59c05f2c.epub)
 
-[![](http://media.wizards.com/2016/images/daily/FEAT20160302_mobi.png)](https://media.ormos.uk/97/11/97114b3db6cda8e7e320c155b06fd4f9a87a70f1ec70edb03c329a5bc1fa4235.mobi)
+[![](https://i.ormos.uk/7d/4d/7d4d3715d3d0f49b49840a0a3cdd97b711d38d50993dd8ac8bd461d6d0931ae8.png)](https://media.ormos.uk/97/11/97114b3db6cda8e7e320c155b06fd4f9a87a70f1ec70edb03c329a5bc1fa4235.mobi)
 
 You can also read all the stories on the web on the [*Battle for Zendikar* story page](https://web.archive.org/web/20160302000000/http://magic.wizards.com/en/content/battle-zendikar-story) and the [*Oath of the Gatewatch* story page](https://web.archive.org/web/20160302000000/http://magic.wizards.com/en/content/oath-gatewatch-story).
 
@@ -85,7 +85,7 @@ Joined by a cadre of sea monsters led by the massive octopus Lorthos, she launch
 
 *She understood, finally, where she had gone wrong. Cosi hadn't tricked her. Cosi had no understanding of the little story she'd been telling—the one that cast the tricksters as loyal dolphins and the other Planeswalkers as fools and herself, laughably, as Cosi. Thassa had hated her. Cosi couldn't even see her*.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Kozileks-Return.jpg)
+![](https://i.ormos.uk/00/e1/00e133290c4fbba5daecf33fac8e4713e711e39249f3bb32e6e933f0ecacfefb.jpg)
 
 [Kozilek's Return](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) | Art by [Lius Lasahido](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -93,7 +93,7 @@ From the walls of Sea Gate, a reignited Ob Nixilis decided to enjoy his stay on 
 
 *"If you had simply let me finish my work, I would have regained my spark and left your world. I didn't choose you as an enemy, but now I feel obliged to be the enemy you deserve. Kozilek's distortion will allow you to experience the last hours of Zendikar drawn out over the space of a thousand years. Suffering as I did. Normally I don't care for these kinds of theatrics, but you've earned yourself an exception."*
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Ob-Nixilis-Reignited.jpg)
+![](https://i.ormos.uk/3b/e7/3be772fa8a5f8908ffa0ab3e4b2bb6330432abd45e1a333a46f9741e674582f7.jpg)
 
 [Ob Nixilis Reignited](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) | Art by [Chris Rahn](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -101,7 +101,7 @@ The demon's enjoyment was cut short by the arrival of Chandra Nalaar, fresh from
 
 *"That's right," Chandra said. "I'm a glorious beacon of mana and light, you bastards."*
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Chandra-Flamecaller.jpg)
+![](https://i.ormos.uk/7b/b5/7bb574e2e12abaf8483c43d2aef8637eee295df8b040f439f5a9392aec18c61a.jpg)
 
 [Chandra, Flamecaller](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) | Art by [Jason Rainville](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Rainville%22%5d)
 
@@ -111,7 +111,7 @@ In the ruins of Sea Gate, Kiora stirred from beneath the massive corpse of Lorth
 
 *Slowly, Jori proceeded. And slowly, Kiora followed. Ahead, the ceiling began to slope toward the ground. It wasn't much, but it didn't need to be much for the path to become impassable. Jori slid her torch out in front of her and pulled herself forward with her arms. Soon she was forced to tilt her head so that her cheek scraped the stone surface beneath her, and as she inched on, she felt the stone of the ceiling press in on her back.*
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Jori-En_Ruin_Diver.jpg)
+![](https://i.ormos.uk/cc/4a/cc4afbd668376d98aa09c1cc07c7e54146f9f12a858abc87be5ff06807e3b344.jpg)
 
 [Jori En, Ruin Diver](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jori+En%2C+Ruin+Diver) | Art by [Igor Kieryluk](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -121,7 +121,7 @@ Alone, none of them would ever survive, but to be able to depend on one another,
 
 *"Every world has its tyrants, following their own desires with no concern for the people they step on....So I'll say it: never again. If it means that people can live in freedom, yeah, I'll keep watch. With you."*
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Chandra.jpg)
+![](https://i.ormos.uk/ef/1c/ef1c895d7c6e7679ae59ea1bac5f57ceaf7d90ba4e9e9cffa5b11152d2a9744f.jpg)
 
 [Oath of Chandra](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Chandra) | Art by [Wesley Burt](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -133,7 +133,7 @@ So they took an oath (well, four oaths)—then they needed a plan. They [reunite
 
 Azor help me*, he thought.* I've signed on with heroes*.*
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Call-the-Gatewatch.jpg)
+![](https://i.ormos.uk/d3/cb/d3cb38b3c50a056a7130a3204be67e7f22501992431352fc93490046a4b2e800.jpg)
 
 [Call the Gatewatch](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Gatewatch) | Art by [Yefim Kligerman](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yefim+Kligerman%22%5d)
 
@@ -167,7 +167,7 @@ Nissa channeled the last stores of the plane's wild mana toward Chandra, which t
 
 *And then she felt the mana of an entire world streaming into her.*
 
-![](http://media.wizards.com/2016/images/daily/storyart_OGW_Interstitial-9.jpg)
+![](https://i.ormos.uk/bc/f1/bcf1a153839f2f1018b2c3d2072cdef651ef157bbe5b4c8eab4018b043a7d694.jpg)
 
 As the dust settled, the survivors—the Gatewatch among them—arose from the wreckage. Wordlessly, Kiora turned and left.
 
@@ -181,7 +181,7 @@ Gideon abdicated his role as commander of the Zendikari forces in deference to T
 
 *In the silence that followed, only Chandra spoke: "You're damned right we did."*
 
-![](http://media.wizards.com/2016/images/daily/cardart_FRF_Ugin-the-Spirit-Dragon.jpg)
+![](https://i.ormos.uk/e5/c8/e5c81a20065f51e722a0e3cfcc14a5de0a65f0e1b2e0b46a2fdc2e1bb5d2cdce.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) | Art by [Chris Rahn](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -189,13 +189,13 @@ Ugin refused to provide further consultation to the Gatewatch, save for a warnin
 
 Nissa began her long task of restoring the plane, beginning with the [last seeds from the destroyed continent of Bala Ged](/en/articles/magic-story/2015/08-12-for-zendikar). Chandra reassured her that the Gatewatch had no intention of forcing her to leave the home she had fought so hard to protect.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Zendikar-Resurgent.jpg)
+![](https://i.ormos.uk/3d/dc/3ddc17a46014fb421368a12c9edf5354803c22b37f0382ceb8e877879408de20.jpg)
 
 [Zendikar Resurgent](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Resurgent) | Art by [Chris Rallis](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
 Their moment of calm was interrupted by Jace's urgent inquiry—he needed to find out all she knew about one of the ancient Planeswalkers Ugin had mentioned: the vampire Planeswalker Sorin Markov.
 
-![](http://media.wizards.com/2016/images/daily/storyart_ROE_fat-pack.jpg)
+![](https://i.ormos.uk/f6/c2/f6c21de696d5e66d0b6fcd008c52aa991bf73a03867db4a9796d7120b33d2c37.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20160302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 

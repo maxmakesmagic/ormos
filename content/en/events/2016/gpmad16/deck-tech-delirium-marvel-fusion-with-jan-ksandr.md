@@ -65,7 +65,7 @@ He was of particular interest to the coverage now because of the deck he had bro
 
 "Yeah, I like that," said Ksandr. Now, Red-Green [Aetherworks Marvel](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) was nothing new and a black-green version had popped up before as well. What set Ksandr's list apart was the inclusion of all three colors and how little he relied on the namesake artifact. "There are definitely some games when it looks like I'm playing a delirium deck rather than [Aetherworks Marvel](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel)."
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_decktech_ksandr.jpg)  
+![](https://i.ormos.uk/b1/3d/b13df0374df79423270864aa2b88634f354834c7a97de9621939e5554e827a5a.jpg)\
 *Jan Ksandr* 
 
 For the origin of his deck Ksandr pointed to Pro Tour *Kaladesh*. "We had the Red-Green Marvel deck when we playtested for the PT. Niels Noorlander even finished 8-2 with it. I was really close to playing the deck at the PT myself, but I switched to Black-Green Delirium." 

@@ -80,13 +80,13 @@ If there are no planeswalkers on your opponent's side of the board (assuming you
 
 Once there's a planeswalker on the board (or lots of them), left-clicking a creature instead opens a context menu that lists all the planeswalkers you can attack.
 
-![Attacking](https://media.wizards.com/2019/images/daily/MTGO_20190419_attack.jpg)
+![Attacking](https://i.ormos.uk/4e/e2/4ee2d1f5286b820c840b5b0a18c5909531c5c615d892a53657d0753833132bb2.jpg)
 
 This context menu includes the current loyalty count on each of the planeswalkers you can attack. If you want to gang up on a planeswalker, you can right-click the battlefield and use "Attack with all creatures" to open a similar context menu. From there, you can set all your creatures to attack the same planeswalker.
 
 But what if the board state gets complicated? If there's a lot going on, and you need to figure out which creatures are currently set to attack which planeswalkers, that information is easy to get. Open the context menu as though you were going to choose where a creature's going to attack, but don't click an option just yet. Simply holding the cursor over the "attack Jace" line will show you with big red arrows which creatures are already set to attack Jace; clicking will just add the currently choosing creature to the attack. And if there are multiple Jaces, possible because he is a Cunning Castaway, the same steps will show a red arrow going into the Jace in question. Even if two Cunning Castaway copies have the same loyalty, they're easy to tell apart because one of them has a big red arrow and the other . . . doesn't.
 
-![Which Jace](https://media.wizards.com/2019/images/daily/MTGO20190418_jace.jpg)
+![Which Jace](https://i.ormos.uk/cf/ca/cfcaedb8f9dc74d0afcef34d979f5a3d6d3cdd31ff924b17e37d87514741cb86.jpg)
 
 # FINISH THEM!
 
@@ -100,7 +100,7 @@ And, unfortunately, it's not just a simple matter of choosing a target and letti
 
 To prevent this, Vraska's Finisher will illuminate that information. In the spirit of the Duel Scene's storm counter, the delirium counter, and other bits of information that only appear when they're needed, Vraska's Finisher will show you damage indicators on planeswalkers in the same way as creatures have them. As long as you have a Vraska's Finisher in your deck, or if you've seen a Finisher from your opponent earlier that game, you'll see damage markers on all planeswalkers, clearing each turn the way damage on creatures works. That way, you can be sure that your Finisher will have a valid target.
 
-![PW Damage Marker](https://media.wizards.com/2019/images/daily/MTGO20190419_marker.jpg)
+![PW Damage Marker](https://i.ormos.uk/16/5d/165d5f9b0adbff7d71bc7c86b646c3dfeab99c274ef5ad533c8aca0e343d39a0.jpg)
 
 # Play Lobby Refresh Update
 
@@ -110,13 +110,13 @@ Our goal with this update is simple: we want to make it much quicker to find and
 
 Below is the first glimpse of what we're working on, though this is *definitely* still a work in progress. Most of the features are working, and we still need to finish styling (we've been working with R&D's amazing Graphic Design team for that), but in the meantime, we want to give you a sense of the direction we're heading.
 
-![Play Lobby](https://media.wizards.com/2019/images/daily/MTGO20190419_lobby.jpg)
+![Play Lobby](https://i.ormos.uk/37/e8/37e81dca8da20606a304e97e9471075b30e349a0bd6ab421741f861f790e48a7.jpg)
 
 What you see here is the Standard tab in the Constructed Play Lobby. The left column has tabs for each Constructed format (or grouping, in the case of Commander and Specialty). The second column shows the event blocks for the various play options: Leagues, scheduled events (none shown), and open play. This is an Open Play area—there will be two per format in the new world—where you can pick a game to join or see your game(s) listed. This screen shows four games: a solitaire game, a two-player game with a single player joined, and two multiplayer games with a single player joined. The "Create" and "Join" buttons, along with a search bar, are below the games, and the right of the window shows the current deck, along with deck box image and name. When you start playing, you'll automatically use the deck shown; if you want to change it, there's a "change deck" button in the header as well.
 
 Now imagine that you click the Create button there. You'd then see something like this:
 
-![Play Lobby Host Game](https://media.wizards.com/2019/images/daily/MTGO20190419_host.jpg)
+![Play Lobby Host Game](https://i.ormos.uk/5b/32/5b3266b8b3c823cb260eac896986c2c0b9c424d69bbec41d8d8235e46c40714f.jpg)
 
 Here's the dialog to create an Open Play match. You'll note that we've moved very far away from the spreadsheet style in the current Play Lobby in favor of a more visual, straightforward style. You click the number of players, set the toggles for buddies only/anyone can join and allow/prohibit spectators, add comments if you want to, then hit Create.
 
@@ -266,7 +266,7 @@ Course prizes are earned after completing all three stages.
 
 When the dust settles on *War of the Spark* season, you may find yourself awarded with a prestige avatar: an untradeable avatar you can use to show off your *Magic* skill. Each prestige avatar is listed below with the requirements to earn it. All trophies must be earned during *War of the Spark* season to count, which starts when *War of the Spark* events begin and ends with the release of *Core Set 2020*.
 
-![Liliana, Dreadhorde General Prestige Avatar](https://media.wizards.com/2019/images/daily/MTGO20190419_Liliana.png)
+![Liliana, Dreadhorde General Prestige Avatar](https://i.ormos.uk/ff/0b/ff0b898476348813fe5d261431ae5aa6cf262a34a3087fae706cec4674f8765d.png)
 
 **Liliana, Dreadhorde General**
 
@@ -284,7 +284,7 @@ or
 
 * * *
 
-![Gideon Blackblade Prestige Avatar](https://media.wizards.com/2019/images/daily/MTGO20190419_Gideon.png)
+![Gideon Blackblade Prestige Avatar](https://i.ormos.uk/c9/7a/c97a1a82bc0e3ee50e64d5d54bbcf6356ef5a4338efd744501f29f532ad562a3.png)
 
 **Gideon Blackblade**  
 **Rare Prestige Avatar**
@@ -301,7 +301,7 @@ or
 
 * * *
 
-![The Endgame Prestige Avatar](https://media.wizards.com/2019/images/daily/MTGO20190419_Endgame.png)
+![The Endgame Prestige Avatar](https://i.ormos.uk/45/d0/45d00924330c4323c412468cae7349d57a33d5e69ae38d5a00ac9d526cc5f245.png)
 
 **The Endgame**  
 **Mythic Rare Prestige Avatar**
@@ -334,11 +334,11 @@ There aren't any major changes to Treasure Chests this time around. We've been h
 
 Those new Treasure Chest avatars?
 
-![Kasmina's Lazotep Frog Treasure Avatar](https://media.wizards.com/2019/images/daily/MTGO20190419_Frog.png)
+![Kasmina's Lazotep Frog Treasure Avatar](https://i.ormos.uk/c2/a3/c2a31d5f62f3edbdab00856dc5e50db208b5ffb34ab46f67a418372fab250b70.png)
 
 **Kasmina's Lazotep Frog**
 
-![Mowu, Loyal Companion Treasure Avatar](https://media.wizards.com/2019/images/daily/MTGO20190419_Mowu.png)
+![Mowu, Loyal Companion Treasure Avatar](https://i.ormos.uk/88/8a/888a1c4ef3a4cbf0cfded0ad20f66913abe726418a914e40dc1d5e9ed5d1dd36.png)
 
 **Mowu, Loyal Companion**
 

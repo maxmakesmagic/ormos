@@ -73,18 +73,18 @@ Though my ego had taken an *L*, the initiative for a better tomorrow (with respe
 
 Enter the yield menu! Haven't noticed it yet? Well, everyone get in the lotus pose and follow me in some guided meditation.
 
-![](https://media.wizards.com/2018/images/daily/MTGO20181024_Nightmare.jpg)
+![](https://i.ormos.uk/22/f8/22f8ef8a3881e5c13e0271dcb94ce3f37d4093a554744d4dde6d9fb2dbed890b.jpg)
 
 Let's say you're building up a board state that has a bunch of upkeep triggers to retain sanity . . .
 
-![](https://media.wizards.com/2018/images/daily/MTGO20181024_Vial.jpg)
+![](https://i.ormos.uk/d0/54/d0548d6da8484e73d3679fe4639c038e0afe9d24dc7a3255f6263178b92153e6.jpg)
 
 You probably want to add all of these to the auto yield list. Before, if you had anything on the nominal auto-yield list you had to dump the whole thing and add back the triggers you still want to ignore.
 
-![](https://media.wizards.com/2018/images/daily/MTGO20181024_Yield.jpg)
+![](https://i.ormos.uk/5f/a0/5fa0700cff9ce6d743590fb37b0116136c53be41f7fe40bf50d28a2c2bc86b1a.jpg)
 
 However you look at it, it disrupts the flow of gameplay and requires extra effort. But no more!
 
-![](https://media.wizards.com/2018/images/daily/MTGO20181024_Saved.jpg)
+![](https://i.ormos.uk/8c/ac/8caca6a2a388208d8add5d6d03089f40a9f8f57fe3489e8f3263a7b8e4309690.jpg)
 
 Now you can bring up the visual list of all active auto-yields with a single mouse click! Mark only the ones you want to get rid of for removal, leaving the things you still want to ignore in place. If you miss that old-school style of dumping the whole list, there is still a "select all" option for removing! The yield menu is fun for the whole family, making MTGO a little slicker, one yield at a time.

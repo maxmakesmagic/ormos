@@ -68,7 +68,7 @@ The outcome of this process is that, starting in 2018, ChannelFireball Events (C
 
 Siteline Productions, meanwhile, has been more involved in *Magic* than you might realize. They have been a long-standing partner with Wizards for producing conventions—such as PAX West—and events including the Pro Tour. If you've ever tuned into a Pro Tour and enjoyed the slick graphics, the studio setup, or the ambiance of the feature match area—that's Siteline Productions.
 
-![Shoota Yasooka and Reid Duke](http://media.wizards.com/2017/images/daily/OP20170309_PTKLD.jpg)
+![Shoota Yasooka and Reid Duke](https://i.ormos.uk/eb/1e/eb1ed510ed8354a794b2fc79be5623b400ac14051fcd956fd3b714db2c21746c.jpg)
 
 Shota Yasooka faces off with Reid Duke in the feature match area at Pro Tour *Kaladesh*
 

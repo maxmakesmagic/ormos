@@ -60,7 +60,7 @@ A key card in Game 1 was [Perilous Vault](https://web.archive.org/web/2015050200
 
 In game two, Barroso tried to play a control game with planeswalkers and [End Hostilities](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities), but it was to no avail. Wohlers found [Ugin, the Spirit Dragon](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) to answer Barroso's threats, and followed it up with [Dig Through Time](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) into [Dragonlord Ojutai](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) for the win.
 
-![](http://media.wizards.com/2015/events/gpsao15/Fabio-Barroso-%28left%29-vs.jpg)
+![](https://i.ormos.uk/76/39/7639c3952c832d787fc4541d929da27911793d23908b69e226c90e3f2fa5ce84.jpg)
 
 Although the above summary might suggest that the games were quick, that's only because I left out all of the grindy one-for-one trades. In actuality, the games took many turns, and there were only minutes on the clock for the third game. That was not enough time to finish it, and the match ended in a draw.
 
@@ -72,7 +72,7 @@ In Game 1, Felipe Camargo had a turn-three [Goblin Rabblemaster](https://web.arc
 
 Game 2 featured a damage race between [Ashloud Phoenix](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashloud+Phoenix) and [Stormbreath Dragon](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) on Camargo's side and [Fleecemane Lion](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) plus [Siege Rhino](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) on Catechini's side. It was close, but in the end Cartechini came out victorious.
 
-![](http://media.wizards.com/2015/events/gpsao15/Julio-Cesar-Maciel-%28left%29-vs.jpg)
+![](https://i.ormos.uk/0d/5f/0d5fce0ea0e9725770bf213a172c95a7cfe588aa2326551428c4dd823d6ecf71.jpg)
 
 Game 3 was reminiscent of Game 1. Felipe Camargo again had a quick [Goblin Rabblemaster](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster), and he was able to clear the way with [Lightning Strike](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) and Roast. Then [Stormbreath Dragon](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) came down, and [Abzan Charm](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) was not the right answer for Cartechini.
 
@@ -84,7 +84,7 @@ Game 1 started with mana troubles for Maciel, as he only had white mana with sev
 
 In Game 2, Maciel had a good start with [Favored Hoplite](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite), [Ordeal of Thassa](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa), and \[autocard\]Gods Willing\[/ autocard\] to protect it from [Valorous Stance](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance). However, [Den Protector](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) got back [Valerous Stance](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valerous+Stance), and this time it was successful. Maciel then tried to race [Dragonlord Ojutai](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) with [Monastery Mentor](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor), but he failed as the Dragonlord overwhelmed him.
 
-![](http://media.wizards.com/2015/events/gpsao15/Mariano-Cartechini-%28left%29-vs.jpg)
+![](https://i.ormos.uk/28/dd/28ddd59bd09637f55ff05d2ee1c33ae3f52bafd189756c56e56b0ebd418d4ea4.jpg)
 
 Game 3 was all about [Favored Hoplite](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) plus [Aqueous Form](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form). Wood was unable to block it and had fewer removal spells than Maciel had protection spells.
 

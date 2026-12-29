@@ -83,7 +83,7 @@ render_recovery:
 ---
 Two weeks ago, I shared [some personal stories](/en/articles/seriousfun/2011/02-15-this-is-an-arms-race) about the escalation of power in gaming: the idea that there is a natural tendency for each of us to increase the potency of our decks, often in response to the powerful things *other* decks are doing.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf132_banding.jpg)  
+![](https://i.ormos.uk/2f/da/2fda9e40ad8a3b1dd639cace59fccdbc92539d3c51cc7a9679325bf723f1322f.jpg)
 
 This cycle of interaction is quite common in competitive circles but for many of us in the camp of "The playing is the point, not the battling," it can have frustrating consequences. While I had reiterated the idea of [making card substitutions](/en/articles/seriousfun/2010/06-08-the-big-bad-wolf) to scale power in different ways (that is, if everyone's expecting a knife fight you go along with it and leave the guns at home), it's clear that there's a lot more to be explored around keeping decks more towards parity than overpowering.
 
@@ -93,7 +93,7 @@ Fuzzy Ontology
 
 Let's back up a second. What do I mean it will "take honest effort to be a good participant" when referring to each of us? I mean that games of **Magic**, especially multiplayer, are group experiences and require much more consideration than is apparent at first glance. Reader **willpell** on the forums shared this idea eloquently:
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf132_will.jpg)
+> ![](https://i.ormos.uk/e3/88/e38859b50bc34f96070b3e106e3e93c58963a5b3f2765d0a1cba71fd49611901.jpg)
 > 
 > My vision for Magic and most other forms of gaming has always been that you play games to have fun, and that you have no right to have your fun at the expense of everyone else's. The ideal game to me is a cooperative fun experience, involving a great deal of negotiation and accommodating the wishes of others (which first requires you to learn how to verbalize your wishes, and translate the language of others doing the same, both of which are Serious Fun topics I'd like to see discussed - anyone have a psychologist or educator in your playgroup?). The effortful task of figuring out how to render two-plus players' versions of fun compatible is something we need more study on.
 
@@ -107,7 +107,7 @@ But the things **willpell** pointed at all play a role in our existence as playe
 
 These are terribly difficult ideas.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf132_negotiations.jpg)
+![](https://i.ormos.uk/0d/08/0d08619a8e823ca5926251fac0de9cd93df67a4f85c4c7ba0462579f3980bea7.jpg)
 
 ***Negotiation and compromise*** is the process of acknowledging that other players come with a different perspective. It's not about getting someone with a different view on something, like land destruction ([Armageddon](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)) or graveyard recursion ([Living Death](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death)), to give up what they like, but to see where you are with respect to them and *everyone* to move towards a happier middle ground.
 
@@ -119,7 +119,7 @@ For something a little more common, recursive land destruction can be tantalizin
 
 This is a very murky area, as reader **Magic\_Pancake** clearly pointed out:
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf132_pancae.jpg)
+> ![](https://i.ormos.uk/88/c4/88c4a135399723976d841c115266b3aff69a69d65ccbc25399630a06ac950b8a.jpg)
 > 
 > While I hate to be "that guy", I'm not much of a fan \[of the idea\] that one shouldn't play "unfun" cards, because of how hard it is to define exactly what cards are unfun.
 
@@ -141,7 +141,7 @@ What this means everyone specifically participates in different ways to play. Wh
 
 Changing Formats Up
 
-![](http://media.wizards.com/images/magic/daily/sf/sf132_exchange.jpg)
+![](https://i.ormos.uk/65/5b/655bebaec76cd3eb55d0684e42767cde400be735a6951965868df774110be98b.jpg)
 
 One of the easiest ways to bring players on board is to simply switch up what everyone's doing. If it's been continuous Commander for a few weeks, perhaps some Sealed or [Group Game Drafting](/en/articles/seriousfun/2010/01-05-group-game-draft) is in order. A little switch up can do a lot:
 
@@ -155,7 +155,7 @@ Of course, eventually switching back to a previously played format can lead ever
 
 Borrowing Decks
 
-![](http://media.wizards.com/images/magic/daily/sf/sf132_markOf.jpg)
+![](https://i.ormos.uk/9a/38/9a38c6b7d4f648d792d3f8663fec54a963f6f7152684068a9530d2a8f373de1b.jpg)
 
 When I first jumped back into **Magic**, Commander (then called EDH) was what *everyone* wanted to play. With just a few booster packs and a preconstructed deck I didn't have the cards in hand to build my own deck. It was a little hard to find someone to play against who had the same type of deck as me.
 
@@ -171,7 +171,7 @@ While not everyone likes their decks to be used by others, many of us really get
 
 Teaming Up
 
-![](http://media.wizards.com/images/magic/daily/sf/sf132_team.jpg)
+![](https://i.ormos.uk/a5/b6/a5b6b849c6489f16b15aea3730a72c120aa857fb41a86b7909041f43f6a4e108.jpg)
 
 Going it alone can be a scary experience. In duels, it's just you and the other player. But in multiplayer, it's you versus what seems like the world: three, four, or more other players, all after you. It's no wonder that we often reach for comfort and security when facing a table of opponents.
 

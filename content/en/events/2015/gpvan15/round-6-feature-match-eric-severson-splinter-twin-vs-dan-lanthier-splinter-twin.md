@@ -75,7 +75,7 @@ The difference maker was that Severson hitting all his land drops, and Lanthier 
 
 Eric Severson took the first game.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r6severson.jpg)
+![](https://i.ormos.uk/c1/e0/c1e035418f38eb4840cd9089c5bfd9fcd24b273de16f49ef26b2357fa0fd0fcc.jpg)
 
 “This is the kind of deck that didn’t seem good for so long, because no one ever played it,” Severson said as the two sideboarded.
 
@@ -103,7 +103,7 @@ He knew what was up. On the next turn, Lanthier went for the combo. Severson had
 
 Dan Lanthier tied it up.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r6lanthier.jpg)
+![](https://i.ormos.uk/e1/c7/e1c738e28d83a2659ce7f13e96aedd5eb886a0b1d9bf5145d441d2774c443097.jpg)
 
 “This game is hard,” Lanthier sighed. He was relieved to be going to a third game, but was wearing down, and it was almost time in the round. “Can you watch both of us for slow play?” he asked a judge—there was less than six minutes left on the clock.
 

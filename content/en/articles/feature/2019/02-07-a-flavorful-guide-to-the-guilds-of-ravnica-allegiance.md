@@ -79,7 +79,7 @@ But here I am getting ahead of myself. Are you ready to begin our flavor-filled 
 
 # The Azorius Senate
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Senate-Guildmage.jpg)
+![](https://i.ormos.uk/ac/0e/ac0e53cbd00c743bc5cd86ac1282c34431c506c2a9bc7e2d1bbd66d979342358.jpg)
 
 [Senate Guildmage](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Senate+Guildmage) | Art by: [G-host Lee](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22G-host+Lee%22%5d)
 
@@ -99,7 +99,7 @@ Unfortunately, the current leader of the Azorius Senate might be even worse. Dov
 
 # The Cult of Rakdos
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Theater-of-Horrors.jpg)
+![](https://i.ormos.uk/7e/54/7e54fd6cdc22bba23c10b4e8ac4ad3972c589f6e64117601c20366a394f17a87.jpg)
 
 [Theater of Horrors](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Theater+of+Horrors) | Art by: [Daarken](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -115,7 +115,7 @@ In terms of leadership, the Cult of Rakdos lives up to its name. The guild was f
 
 # The Simic Combine
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Incubation-Druid.jpg)
+![](https://i.ormos.uk/8c/7c/8c7cdbc214ee9c5db8aa2086543f0b4a84aa1f385596209f2c3254210cb718e1.jpg)
 
 [Incubation Druid](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incubation+Druid) | Art by: [Daniel Ljunggren](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 
@@ -133,7 +133,7 @@ The current Prime Speaker, Vannifar, has a different philosophy. She's a member 
 
 # The Gruul Clans
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Gruul-Guildgate-B.jpg)
+![](https://i.ormos.uk/5d/e0/5de091966645bb30bf3532cb63ed6019a3c0b5db4d32b925d1714ff600f88bc2.jpg)
 
 [Gruul Guildgate](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=457394) | Art by: [Alexander Forssberg](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alexander%20Forssberg%22%5D)
 
@@ -149,7 +149,7 @@ But things have begun to change. After besting Borborygmos in combat, young Plan
 
 # The Orzhov Syndicate
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Tithe-Taker.jpg)
+![](https://i.ormos.uk/5c/29/5c29d3fe0571f0381cb7e14e0a94adb3dfd62e2285401c9cf7e011b2029bd979.jpg)
 
 [Tithe Taker](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tithe+Taker) | Art by: [Aaron Miller](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aaron%20Miller%22%5D)
 

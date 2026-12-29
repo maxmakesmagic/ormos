@@ -95,11 +95,11 @@ The downside is the cost. Most decks won't want to play this card until they can
 
 Perhaps it is time for See the Unwritten.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/partial_uhnmsd08ws.jpg)
+![](https://i.ormos.uk/ce/6e/ce6e74227485c760684af89da1f6be34005eb60b8d76e151c04a392efe8ff43f.jpg)
 
 Obviously, there is more text on the card, but bear with me for a moment. See the Unwritten reveals not just five cards, but eight cards. That's more than the other cards we've looked at, and [Genesis Wave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) would cost eleven mana to see the same eight cards. Getting to see eight cards means that the likelihood of seeing the creature or creatures you want goes up considerably over [Animal Magnetism](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Magnetism) or Commune With the Gods. More often than not, digging eight cards deep is going to find you the card you want (assuming there are at least four to six creature cards you would like to find).
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/cardart_hr676gbrej.jpg)
+![](https://i.ormos.uk/81/6c/816c7c81d440cbfd81a5a0ea650cd2216a47fb82af83c160687a94f60a94126b.jpg)
 
 See the Unwritten | Art by [Ryan Barger](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Ryan+Barger%22])
 

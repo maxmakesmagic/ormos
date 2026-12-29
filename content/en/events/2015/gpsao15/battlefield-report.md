@@ -56,7 +56,7 @@ Six Rounds have elapsed and only 27 players out of 1297 in the room remain at th
 
 <table><tbody><tr><td><strong>Ataraka Red/ Mono Red</strong></td>&#10;			<td>6</td>&#10;		</tr><tr><td><strong>Abzan Aggro</strong></td>&#10;			<td>3</td>&#10;		</tr><tr><td><strong>Green White Devotion</strong></td>&#10;			<td>3</td>&#10;		</tr><tr><td><strong>Temur Aggro</strong></td>&#10;			<td>2</td>&#10;		</tr><tr><td><strong>White Blue Heroic</strong></td>&#10;			<td>2</td>&#10;		</tr><tr><td><strong>Red Green Aggro</strong></td>&#10;			<td>2</td>&#10;		</tr><tr><td><strong>Esper Dragons </strong></td>&#10;			<td>1</td>&#10;		</tr><tr><td><strong>Abzan Midrange</strong></td>&#10;			<td>1</td>&#10;		</tr><tr><td><strong>Abzan Control</strong></td>&#10;			<td>1</td>&#10;		</tr><tr><td><strong>Blue Black Control</strong></td>&#10;			<td>1</td>&#10;		</tr><tr><td><strong>Black Red Dragons</strong></td>&#10;			<td>1</td>&#10;		</tr><tr><td><strong>Mono Blue Ensoul Devotion</strong></td>&#10;			<td>1</td>&#10;		</tr><tr><td><strong>Jeskai Tokens</strong></td>&#10;			<td>1</td>&#10;		</tr><tr><td><strong>Red Green Dragons</strong></td>&#10;			<td>1</td>&#10;		</tr><tr><td><strong>Ojutai Bant</strong></td>&#10;			<td>1</td>&#10;		</tr><tr><td></td>&#10;			<td>27</td>&#10;		</tr></tbody></table>
 
-![](http://media.wizards.com/2015/events/gpsao15/Screenshot_2015-05-02-19-16-01.jpg)
+![](https://i.ormos.uk/ce/52/ce521c46ccd60ef3626baf30edc4a97c3a4977c6e30fc4f13756fdf0e1b1e79a.jpg)
 
 Fifteen different archetypes indicate a relatively diverse field here at Sao Paulo. From the looks of it, the prowess of Esper Dragons seem greatly exaggerated. Only one has managed to crack into the Top 14 tables. We might not see as many Ojutais tomorrow as compared to Grand Prix Krakow.
 

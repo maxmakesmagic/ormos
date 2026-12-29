@@ -73,7 +73,7 @@ This fantasy makes sense. *Magic* is a social endeavor, but most games still end
 
 *Oath of the Gatewatch* is different. No set in the history of *Magic* has focused more on the importance of teamwork, and my article this week focuses on different ways to take advantage of that theme. Are you ready to see what we can do with a couple of friends and some of the most flavorful cards in *Oath of the Gatewatch*? Let's start by taking a look at my favorite cycle in the set. I'm talking, of course, about:
 
-![](http://media.wizards.com/2016/images/daily/WTP20160121_Oaths.png)
+![](https://i.ormos.uk/52/9b/529b61fb4e746db9ca37a941fb96c5297702152deca6866154375e2286ffc640.png)
 
 [*The Nephili*](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+%5bnephilim%5d&set=+%5b%22Guildpact%22%5d)*...oh, wait, no, a different cycle.*
 
@@ -256,7 +256,7 @@ As for the Nissa side of things, blue and green have the most powerful awaken ca
 
 In the end, it's Nissa who gets to cast [Zendikar Resurgent](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Resurgent), a mind-bendingly powerful card that showcases all four Planeswalkers enjoying their post-triumph victory pose. Remember: no playing this card until both titans are defeated!
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Zendikar-Resurgent.jpg)
+![](https://i.ormos.uk/3d/dc/3ddc17a46014fb421368a12c9edf5354803c22b37f0382ceb8e877879408de20.jpg)
 
 [Zendikar Resurgent](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Resurgent) | Art by [Chris Rallis](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 

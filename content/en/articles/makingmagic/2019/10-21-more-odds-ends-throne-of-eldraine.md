@@ -80,7 +80,7 @@ This week I'm answering more reader questions about the design of *Throne of Eld
 
  
 
-![@PKinter13](https://media.wizards.com/2019/images/daily/gPi4VimAYE.png)
+![@PKinter13](https://i.ormos.uk/66/f1/66f166c2e5b96cb9c7206fa38d9e70ad1c8cd858ccdb4bbb13d0bd822a19dea5.png)
 
 One of the big reasons I pitched adding in the fairy-tale component to *Throne of Eldraine* was that we have previously made worlds with a high-fantasy element that feel similar to Arthurian stories (Dominaria and the Bant shard of Alara being the major ones). Using the fairy-tale elements (what we call "the Wilds" in *Throne of Eldraine*) gave all the Knights a unique set of creatures to fight against and allowed us to give the world a distinctive feel.
 
@@ -92,13 +92,13 @@ But all that said, you're correct in that there is some crossover. It's hard to 
 
 * * *
 
-![@Time__Elemental](https://media.wizards.com/2019/images/daily/UzarlGdBSQ.png)
+![@Time__Elemental](https://i.ormos.uk/4f/63/4f63dc7d9e568afaf876c22635f416dd2c043d8afea45d695be2e7718cb10cc7.png)
 
 *Throne of Eldraine* had an excellent exploratory design, and we walked into vision design with a strong feel for the overall world. I believe we spent the beginning of the first meeting walking through the five courts and talking about what element of the Arthurian part of the set we could put into each color. We also started talking about what kind of cycles we might want. The second part of the meeting was us walking through our giant list of fairy-tale tropes and exploring where we could find cool designs. It was very much a "We know what we want, so let's start digging through how to bring it to life" kind of design meeting.
 
 * * *
 
-![@lawantgarde](https://media.wizards.com/2019/images/daily/o0a4JkAq0k.png)
+![@lawantgarde](https://i.ormos.uk/64/7b/647b8ea28ed11e3d6565832f9072ea8f091cab260b825c512f072e25f8e5d3ec.png)
 
 It wasn't so much there were things we couldn't make work as there were a lot of limitations we ran into:
 
@@ -122,13 +122,13 @@ All in all, to answer your question, no, fairy-tale tropes tended to translate v
 
 * * *
 
-![@SingerOfW](https://media.wizards.com/2019/images/daily/aK7fLM4Acj.png)
+![@SingerOfW](https://i.ormos.uk/92/ff/92ffe2d004b439f20980b528ef089c0bd1ae8cf8d582978df17efba0345e0e95.png)
 
 So much! Like I said last week, the list of tropes was hundreds long. *Throne of Eldraine* has somewhere between 75 and 100 top-down cards depending on how you want to count them. (And I'm talking about card designs directly referencing specific elements, not just general archetypes like "loyal knight"—there are a lot of those as well.) For example, think of any fairy tale. If it's famous enough, odds are we referenced it at least once. That same fairy tale has other components we didn't do. We had Goldilocks, but no broken chair or bowl of porridge. We had Jack and the Beanstalk, but no beanstalk or self-playing harp. We had Beauty and the Beast, but no transformation into a prince or a rose. We didn't even have a Little Red Riding Hood (although, in *Throne of Eldraine*, Rowan sort of stood in for her). While we did a lot, there's plenty of meat left on the bones for a return trip. We did pick clean most of the Arthurian references though, at least the better-known ones. A return might have us digging into a little more obscure stuff on that side.
 
 * * *
 
-![@vargtassaren](https://media.wizards.com/2019/images/daily/lM3MPjbvhV.png)
+![@vargtassaren](https://i.ormos.uk/ef/3f/ef3fd95210eafd9b4df89c99ed125d4276a993cb39246dc5a4ff5693e4ec127b.png)
 
 I talk a lot about how it's hard to show the non-angry, emotional side of red in a game about combat. We finally made a card that plays into the passion of love, and red didn't get it—what's going on? Well, gameplay is to blame. A big part of the design of the top-down fairy-tale cards was creating open-ended designs that clicked into one another. This would allow endearing moments of gameplay where you got to recreate a fairy-tale moment while playing a game of *Magic*. What's the purpose of [True Love's Kiss](https://web.archive.org/web/20191021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True+Love%27s+Kiss)? Well, to wake up creatures that have been put to sleep by a magic spell. How exactly were we going to represent the magical sleeping spell? [Claustrophobia](https://web.archive.org/web/20191021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claustrophobia) seemed like a great answer. It locks down a creature until the spell is removed. That's pretty flavorful. So we kept the rules text and changed the name.
 
@@ -138,19 +138,19 @@ For fans of red, I feel your pain, but as I often say, in *Magic* design, gamepl
 
 * * *
 
-![@Jason_IT_NBer](https://media.wizards.com/2019/images/daily/A3pB9A4ZL7.png)
+![@Jason_IT_NBer](https://i.ormos.uk/df/3a/df3a974cee4947cd575bbdef90b13d3e7e8370f0c9068bf8d3bda957435a5611.png)
 
 To the best of my knowledge, that was the nugget that the characters were built around. We've been playing around a bit more recently with giving Planeswalkers unique ways to work as a Planeswalker (Yanggu travels with his dog, Wrenn bonds with a treefolk that travels with her, [The Wanderer](https://web.archive.org/web/20191021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Wanderer) is forced to keep planeswalking, etc.) We put them on one card because the players have been asking for us to make a planeswalker card with two Planeswalker characters on it for years, and this seemed like the slam-dunk execution.
 
 * * *
 
-![@spaceyjdjames](https://media.wizards.com/2019/images/daily/ZIGFE0Tdb2.png)
+![@spaceyjdjames](https://i.ormos.uk/aa/fe/aafedcff42140bbf595dc5331510111cbd42f58175213573775cb55500612ca6.png)
 
 Garruk was part of the set from the moment we said "fairy tale." He was a slam-dunk Huntsman, and we'd been eager to get back to him story-wise. (He was involved in the *Dominaria* story in the early drafts, but there wasn't enough room, and, as he was a side story, he got removed.) I believe Oko was created as they were mapping out the basic outline for the *Throne of Eldraine* story, but that happened much later than Garruk's addition.
 
 * * *
 
-![@Pyraxius](https://media.wizards.com/2019/images/daily/b9Nv2pYLkB.png)
+![@Pyraxius](https://i.ormos.uk/04/41/044197a372aa132910e0207a2152fad572636977e9be1883e387248e2437c8a0.png)
 
 After the impact of *Kaladesh* on various environments, R&D had a meeting to discuss the future of artifacts in the game. We came to the conclusion that we had two basic paths. We could stop pushing artifacts (save very narrow ones) and avoid doing artifact-focused sets, or we could tap into the color pie and start making more colored artifacts. (We'd been doing them for over ten years.) The latter path seemed preferable, so we made the choice to start upping the number of colored artifacts in our sets. Both *War of the Spark* and *Core Set 2020* added colored artifacts, but neither set had much of an artifact theme, so there wasn't a lot of focus on it.
 
@@ -158,31 +158,31 @@ After the impact of *Kaladesh* on various environments, R&D had a meeting to dis
 
 * * *
 
-![@kriz337](https://media.wizards.com/2019/images/daily/oT1afDTaVG.png)
+![@kriz337](https://i.ormos.uk/7f/24/7f24f88c701270056e5578f951d4c1f60852bf21d825662843416ce92c747e26.png)
 
 Two reasons. First, because Food tokens didn't flavorfully need the support of a keyword action. If we told you that you got a Food token, it was pretty clear what the flavor of that action was. In contrast, if we tell you that you get a Clue token, it's not as obvious. In that case, having investigate as a keyword action drives home what the flavor is. You're in the middle of investigating, and you find a clue. Second, Food was being used flavorfully in more contexts than Clues, making it harder to pick a single word. For example, you could "prepare" the Food, but then you're cutting down the different card concepts we could use.
 
 * * *
 
-![@_Talden](https://media.wizards.com/2019/images/daily/BLrDmG0AIL.png)
+![@_Talden](https://i.ormos.uk/42/0f/420fef8e301042b0e294a64ccab31d85043ebd44f1db2ec7f8fcf1bad7ef96f1.png)
 
 Interestingly, the token we used in vision design was Gold tokens, because there were a number of fairy-tale tropes involving gold. Both [Gilded Goose](https://web.archive.org/web/20191021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Goose) and [Spinning Wheel](https://web.archive.org/web/20191021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinning+Wheel) originally created Gold tokens. In set design, they realized how many food tropes there were and decided to trade in the Gold tokens for Food tokens. I think the inspiration came from a card Vision Design had made called [Bake into a Pie](https://web.archive.org/web/20191021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bake+into+a+Pie), which at the time was a white [Arrest](https://web.archive.org/web/20191021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) variant that allowed the controller of the creature to "eat" it by paying mana and sacrificing it for life.
 
 * * *
 
-![@Chartate101](https://media.wizards.com/2019/images/daily/BaIUWA2Lfb.png)
+![@Chartate101](https://i.ormos.uk/b1/a6/b1a620726f7a385fc20b5420dfa4d5a25c81e7eb2b6c6e8bb67a4b8179a2b521.png)
 
 Just the fairy-tale aspect of it. As I've talked about numerous times during the previews, I'd been trying to make a fairy-tale set for almost a decade. When you work so hard over so many years to make something happen and it finally does, there's naturally a lot of desire to start talking about it. But I've been doing this a long time, so I just focused on my projects at hand knowing that it would eventually come out. (Normally, there's a two-year gap between me turning over a vision design and it seeing print.) I was very excited when I was informed that I was going to be the person premiering the set during my panel at San Diego Comic-Con.
 
 * * *
 
-![@Time__Elemental](https://media.wizards.com/2019/images/daily/YDTMtEYtlx.png)
+![@Time__Elemental](https://i.ormos.uk/99/52/9952147db8d31ea8e2e2fe0bf478e3215fb32a9da05e5267f466ec8c55d7b5c2.png)
 
 Most of the time, we start with the mechanic and build a frame to match it. The reason for this is that we don't want to waste frame-building resources until we're confident the mechanic is going to be in the set. But, as we're more willing to experiment with frame designs, we're getting more designs that start with the premise that they'll have a special frame. For example, when I first came up with host and augment for *Unstable*, I'd pictured it working visually close to how it ended up. Adventure frames came later in the process because there was a lot of exploration about how to make Adventures work. You can read Mark Gottlieb's article all about the design of the Adventure mechanic [here](/en/articles/card-preview/2019/09-12-the-adventure-adventure).
 
 * * *
 
-![@SpreewaldFuchs](https://media.wizards.com/2019/images/daily/aZRh68eF9a.png)
+![@SpreewaldFuchs](https://i.ormos.uk/bd/6c/bd6c9a97eb9353e322fa1042b307436380d78b544c7b19a6ecf166044e04363b.png)
 
 We do make new creature types from time to time. *Throne of Eldraine* just has a few more new ones than usual as the world kind of allowed us to justify making a bunch of creature types we've meant to make for a while. Let's walk through them.
 
@@ -196,19 +196,19 @@ We do make new creature types from time to time. *Throne of Eldraine* just has a
 
 * * *
 
-![@argetbrisingr10](https://media.wizards.com/2019/images/daily/evZVeXreCk.png)
+![@argetbrisingr10](https://i.ormos.uk/20/cb/20cb37288aed4ff303da0b28af01eed2870f85969e7e516d1bf164c17bf3c7b8.png)
 
 Unlike Mouse, I have high confidence we'll see more Food tokens in the future. It's flavorful and pretty simple.
 
 * * *
 
-![@Pedraum92](https://media.wizards.com/2019/images/daily/Y0p5OHF0D9.png)
+![@Pedraum92](https://i.ormos.uk/a1/f6/a1f62966c8702e5f538c4b48a1b5289af049c13935abf08b9edd1d4711c5ba46.png)
 
 "Miss Ginger" is what many are calling the gingerbread woman from the [*Throne of Eldraine* trailer](https://www.youtube.com/watch?v=mzBrfW7Ipzg). The reason she doesn't have a card is that she didn't exist until we made the trailer, which happened long after the card set was finalized. Whenever this happens—a character gets created by some element downstream from the card set (the flavor text, the story, the trailer, etc.)—we add it to a list of cards the audience is interested in having and find a home for it later on, either in a return set or a supplemental set not centered on a single Plane.
 
 * * *
 
-![@Omegasybers](https://media.wizards.com/2019/images/daily/oWo4o3BwOF.png)
+![@Omegasybers](https://i.ormos.uk/8d/69/8d6921fdb30048688b31c8f92ff6ef5abaa719c3f049479be1bd6a72bae5d945.png)
 
 There are a number of reasons that there aren't a lot of legendary fairy-tale characters. Let me walk through them.
 

@@ -72,7 +72,7 @@ And with a new *Un*\- set coming out, I think it's fair to say that it's all of 
 
 Full disclosure: I've never actually played with an *Un*\- set before, so I'm extra-super-mega excited to throw down with *Unstable* when it hits stores next month. This set promises to have everything I could ever want: ridiculous new mechanics, fun synergies designed specifically for Draft, and SQUIRRELS!
 
-![This is a photo of me hanging out with a squirrel after a PPTQ. This was one of the greatest moments of my life. I just really like squirrels. And PPTQs.](https://media.wizards.com/2017/images/daily/CP20171113_Maria.jpg)
+![This is a photo of me hanging out with a squirrel after a PPTQ. This was one of the greatest moments of my life. I just really like squirrels. And PPTQs.](https://i.ormos.uk/27/2e/272e61f3d001943bb69a6c5ca15210bb904979ecb524c0294fc8c949aff48767.jpg)
 
 *This is a photo of me hanging out with a squirrel after a PPTQ. This was one of the greatest moments of my life. I just really like squirrels. And PPTQs.*
 
@@ -92,7 +92,7 @@ Also, check out the artwork: our mischievous Goblin friend is stamping his facti
 
 Each of the five factions in *Unstable* has its own watermark. What are those watermarks? So glad you asked!
 
-![](https://media.wizards.com/2017/images/daily/wPW2Hu5h2z.png)
+![](https://i.ormos.uk/29/fd/29fd49cf386322b9131895fd5a0add8ef8d65210498964c460533cc8836b3222.png)
 
 *   Order of the Widget's watermark looks like a gear and castle.
 *   Agents of S.N.E.A.K.'s watermark looks like a combination key and umbrella.
@@ -110,7 +110,7 @@ I'm excited to see how highly a card like Stamp of Approval will be picked in Dr
 
 The more savvy among you may be starting to think of how cards like Stamp of Approval can be used outside of simply drafting *Unstable*. That's because *Un*\- sets have a history of being included in special formats. If you slip a card like this into your cube or your Commander deck, it'll care about any cards from *Magic*'s history that have watermarks. That means super powerful cards like Elesh Norn or [Deranged Hermit](https://web.archive.org/web/20171113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Hermit), which are Cube staples and have appeared as fancy judge foils or Friday Night *Magic* promo versions (giving them a splashy watermark), are 100% fair game. It's also important to point out that the faction symbols in the bottom right corner of the Contraptions are also considered watermarks.
 
-![](https://media.wizards.com/2017/images/daily/7er0OmSbha.png)![](https://media.wizards.com/2017/images/daily/lmHorbAPf2.png)![](https://media.wizards.com/2017/images/daily/E5SavxhGse.png)
+![](https://media.wizards.com/2017/images/daily/7er0OmSbha.png)![](https://media.wizards.com/2017/images/daily/lmHorbAPf2.png)![](https://i.ormos.uk/f1/f9/f1f95050bcd0bee33d14cc2bd422e4490fb5379b4ee07dd81087095ce1392308.png)
 
 You may be saying to yourself, "But Maria, I don't care about +1/+1 on creatures in my cube. I want to make my sweet, shiny judge foil of [Armageddon](https://web.archive.org/web/20171113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) cheaper because I'm a filthy degenerate!" Don't worry, *Unstable* has got your back.
 

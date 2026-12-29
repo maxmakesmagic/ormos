@@ -56,9 +56,9 @@ It's not metaphorical. Japan is quite literally the exact other side of the worl
 
 We've already established that Tomoharu Saito was willing to [go the distance, no matter the distance](/en/events/2016/gpsao16/hot-teams-to-watch), but to see an all-Japanese team here in Brazil was truly surprising. Team Tamada & His Minions reminds us of denim-donning, banana-loving yellow, cylindrical creatures, which was the inspiration behind the team's name.
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_TamadaAndHisMinionsBIO.jpg)
+![](https://i.ormos.uk/73/24/73246452118e17e2f9fcabc24a0aee65869aac7046b523bf2865736efed42d56.jpg)
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_TamadaAndHisMinions.jpg)
+![](https://i.ormos.uk/0e/19/0e193718958ad18af9b98f8e32b9554cd56977a0c8e3b6124ebad8cad88f87fd.jpg)
 
 Nakamura is at 43 Pro Points this season, and needs to finish at least 11-3 to bump up that number. Going up to 44 is crucial since he will be able hit Platinum with a X-6 finish at Pro Tour *Eldritch Moon*.
 
@@ -70,7 +70,7 @@ Nakamura: Tamada is already Platinum, and second place in Asia Pacific. I honest
 
 Tamada: Safety purposes. The race in APAC for the World Championship slots is very tight, and I also want to improve my chances of becoming National Champion. Anyone in the Top 10 could potentially jump me.
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_APAC.jpg)  
+![](https://i.ormos.uk/3a/c4/3ac44e8675ff1db0c3f04f9df3a5671f5a056a9a9611329ca4fcbcfdf019b5fa.jpg)\
 *The tight race in Asia Pacific has motivated Platinum Pro Ryoichi Tamada to make the 20-hour trip to São Paulo.*
 
 Anyway, back to the problem at hand. The trio made it through to Day 2 with the record of 6-2-1, which means they're close to the bottom of the pack. Nakamura summarized their dire state in a few words.
@@ -79,7 +79,7 @@ Anyway, back to the problem at hand. The trio made it through to Day 2 with the 
 
 Well, they'll still need to try their best, and you can bet that they will. Their products arrived and the work began.
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_TamadaAndHisMinions-CardPool.jpg)  
+![](https://i.ormos.uk/ce/44/ce44066c3ca4bd4bac6006de2ffd19a5b7578ef733e32c162e45c0b91ba7b8b3.jpg)\
 *Laying out their card pool for a bird's eye view.*
 
 Their strategy of laying out all their cards according to mana curve is pivotal in saving time. With only 60 minutes on the clock, time management is the key and with this arrangement all three players will be able to analyze the entire card pool with a bird's eye view.
@@ -88,7 +88,7 @@ Very quickly, Nakamura was able to identify the key problem. They were sorely la
 
 "Because of this problem, the challenge today is to pair colors in a way that all three decks have an good curve. We need to be wise about this. For example, [Quilled Wolf](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quilled+Wolf) might to go in the Aggro deck which we are pairing with White, and we could make full use of double [Moldgraf Scavenger](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldgraf+Scavenger) in the Black-Green Delirium deck, which is a slower concept."
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_TamadaAndHisMinions-SatoRei.jpg)  
+![](https://i.ormos.uk/44/31/4431bd0f3553dde339805f01e4278385d622ef608c93fa59301195f2814b53cf.jpg)\
 *Sato Rei tries to find the missing link to make it all work.*
 
 The mana fixers are also worth a quick look, and the trio quickly made a mental note of [Fortified Village](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortified+Village), [Highland Lake](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highland+Lake) and double [Warped Landscape](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warped+Landscape). These cards will go a long way in making sure [Nahiri, the Harbinger](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger) finds a home, assuming the White-Red deck isn't viable.
@@ -99,12 +99,12 @@ Those were Tamada's words, as he worked on a Black-Red Vampires deck with a touc
 
 Sato: "Not only must you build a good deck, it must also have a solid sideboard plan. Only paying attention to the maindeck is not enough."
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_TamadaAndHisMinions-WG.jpg)  
+![](https://i.ormos.uk/28/c0/28c09a8777715cb8a705e28157170ca31ba3ec1a3272e5796ab5415a7bfff3fa.jpg)\
 *Developing a good sideboard plan is also part of deck construction.*
 
 For instance, the White-Green Aggro deck is ready to transform into a midrange deck if required. If they were to run into a very defensive deck with a lot of blockers, Sato would swap how his low-impact cards for [Descend upon the Sinful](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descend+upon+the+Sinful), [Silverstrike](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverstrike), [Puncturing Light](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncturing+Light) and even [Kessig Dire Swine](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Dire+Swine).
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_TamadaAndHisMinions-Tamada.jpg)  
+![](https://i.ormos.uk/e6/d9/e6d9a83974e21ab4ca460c65ae5d0b78f07e2c75b283ef3dbfffeff4e45a1f25.jpg)\
 *Ryoichi Tamada deals himself sample hands to determine the stability of his deck.*
 
 Another tip I picked up from Tamada is to always throw in some basic lands when you're done finalizing your deck, and proceed to deal yourself some sample hands. This is relevant not only in Team Sealed, but for regular Sealed Deck and Booster Draft as well. In a matter of minutes, he was able to experience the overall feel of his deck, simply by dealing himself around fifteen to twenty sample hands.

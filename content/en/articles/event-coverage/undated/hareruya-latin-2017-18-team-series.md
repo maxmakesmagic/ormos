@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/HareruyaLatin_Team.jpg)
+![](https://i.ormos.uk/d4/4b/d44b2ee3d58a3561b7379b44cc0fa636a2dafb3b4bf073c12c8ffafe672430ef.jpg)
 
 Latin America's best players have joined under the Hareruya banner to form Hareruya Latin, featuring the top Platinum and Gold-level pros from Brazil, Argentina, and Portugal.
 

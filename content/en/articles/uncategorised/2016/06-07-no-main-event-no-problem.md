@@ -98,21 +98,21 @@ Lots of people head to GPs with no intention of playing in the main event. There
 
 First up: famous people. Who doesn't like to hobnob with their favorite *Magic* personalities? Many of us don't have the opportunity to interact with pro players or content creators on a day-to-day basis, so getting the chance to actually meet your heroes is a big deal. I remember literally shaking in my shoes the first time I met Marshall Sutcliffe! I listened to him on Limited Resources every week and had watched him on coverage countless times. It was crazy to see him right there in front of me, in real life. He was extremely nice, and extremely tall.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160607_Prof.jpg)  
-![](http://media.wizards.com/2016/images/daily/WtP20160607_Kenji-Group.jpg)
+![](https://i.ormos.uk/38/5a/385a3ced326bec72137281708058d27169067908ea0ee993babf0e5d90359e23.jpg)\
+![](https://i.ormos.uk/30/4c/304cb3771868863075e4ba5511c128e78a799d1a96db12a93bdc7a5b30fafcce.jpg)
 
 *Awesome memories of meeting The Professor at GP Vegas and Kenji for the first time at GP San Diego* 
 
 Once you've had Marshall sign your [Kird Ape](https://web.archive.org/web/20160607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) and awkwardly hugged Reid Duke, why not check out some of the incredible *Magic* artists as well? Every GP is packed with artists who have illustrated iconic cards over the years. Make sure to check the list of participating artists before you go so you can bring some of their cards for them to sign. Artists often also have tokens, playmats, and prints for sale that you can't find anywhere else. (I'd know. I'm a certified playmat addict.) Artists are always up for a chat about their artistic process or how they got their start illustrating cards for *Magic*. Make sure to tip well!
 
-![](http://media.wizards.com/2016/images/daily/WtP20160607_Print.jpg)  
-![](http://media.wizards.com/2016/images/daily/WtP20160607_Aaron.jpg)
+![](https://i.ormos.uk/0e/75/0e751b570ef1c49347a3f77555d4c2346cc3b1e3f0c3687d4d3c087de5734e28.jpg)\
+![](https://i.ormos.uk/cd/92/cd9206b5fd0aafd01ba90f95038aa73dccd8b07d3a95044c7b73142f61cb3c74.jpg)
 
 *A Noah Bradley print that made me so very happy, and Aaron Miller signing some tokens* 
 
 There are plenty of chances for great photo opportunities at GPs. If you're not snapping a selfie in front of a giant Nissa or Liliana, you might be posing with one of the best cosplayers in the *Magic* community. Cosplayers make the game we love come alive in front of our eyes, and you'll find them hanging out at most GPs. Let me tell you from personal experience that there's nothing quite like posing with Avacyn, posting it on social media, and having all of your friends think you're best buds with a crazy Angel.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160607_Geralf.jpg)
+![](https://i.ormos.uk/e9/25/e925da785d201ac4cf1d410c7e49be32cd7dcd4212479000d370d761b09247d9.jpg)
 
 *A.E. Marling as [Stitcher Geralf](https://web.archive.org/web/20160607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher+Geralf)* 
 
@@ -158,7 +158,7 @@ So you didn't make Day Two. I feel ya. It's happened to me a bunch of times.
 
 But don't worry! There's a special tournament just for those who missed the cut. It's called the Super Sunday Series—and yes, it is super. It is also held on Sunday. How do they think of these names?!
 
-![](http://media.wizards.com/2016/images/daily/WtP20160607_Sunday.jpg)
+![](https://i.ormos.uk/98/4d/984df9967b5a9656a17d55fb1ac7b9fdf1dcac9313c9a6b9df0951dac8a04fd7.jpg)
 
 *Super Sunday Series competitors at GP Minneapolis* 
 
@@ -178,7 +178,7 @@ While I've never made it all the way to the Top 8, the Super Sunday Series remai
 
 This is a really cool format designed to show off the incredible work of artists in our community. It hasn't shown up at many tournaments just yet—it premiered at GP Vegas and was held again at GP Minnesota—but it's a really neat concept that's starting to catch fire. Here's the idea: you build a Vintage deck but can only use cards illustrated by *one artist*. Yep, just one! And that means basic lands, too.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160607_Deschamps.jpg)
+![](https://i.ormos.uk/10/f2/10f20ada09cb8a9bc2e6fe88b15c1d3817dc8f2848bd26da35d478b72f06aa69.jpg)
 
 *A beautiful Vintage Artist Constructed deck using art from [Eric Deschamps](https://web.archive.org/web/20160607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)* 
 
@@ -200,7 +200,7 @@ On-Demand Events are things like Booster Drafts; Standard, Legacy, and Modern qu
 
 A Grand Prix is sort of like a *Magic* convention. There are a ton of things to see and do, and when you're finally back home you have a bunch of memories and a distinct longing for it all to have never ended. Grand Prix tournaments are events that players flock to from all over the world. I've visited so many cities I never would have had the chance to see were it not for GPs. I've had amazing experiences I'll carry with me for the rest of my life. I've also tried all of the chicken strips and fries combo baskets every convention center has to offer.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160607_MTA.jpg)
+![](https://i.ormos.uk/a9/bd/a9bd6d46f90ff249f4e00970c002b0b797b5f69811389c4833a6eac9dc98c9e0.jpg)
 
 *Play the game, see the world* 
 

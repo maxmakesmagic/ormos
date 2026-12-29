@@ -80,7 +80,7 @@ Those two cards are the ones that Hall of Fame legend Jon Finkel told me when he
 
 "Abzan is usually a trap. Because Black-Green is over-drafted, and your mono-colored rares aren't very good," he continued that you will often wind up with a deck less powerful than the cards should seem. It's an interesting take because the conventional wisdom up to this point has been, "take an enemy color to stay open, and see what clan is wheeling." However Finkel seems to have gotten past this point, saying there are even "stay-open colors" that are too popular. Unlike in Constructed, where there are endless copies of [Jungle Hollow](https://web.archive.org/web/20141011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Hollow)s and [Ainok Bond-Kin](https://web.archive.org/web/20141011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Bond-Kin), that's not so at the draft tables. And if too many people want them, someone's going to get the short shrift.
 
-![](http://media.wizards.com/2014/events/ptktk/finkel_abzan.jpg)
+![](https://i.ormos.uk/8f/63/8f63eadb06a736236c0330b5dcc2181da84db02c3ef38348ffaad1a742f78b24.jpg)
 
 *While Hall of Famer Jon Finkel did 3-0 his draft with Abzan, he was quick to warn of the dangers of drafting the clan due to the popularity of black-green as a color combination.*
 

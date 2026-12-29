@@ -58,7 +58,7 @@ But too bad, Matthias, too bad. You mess with the 'core, you get the horns. I wa
 
 The deck started on the plane home from a StarCityGames event. "I saw so many Sidisi Whip mirrors, I wanted to figure out how to beat that deck." He started playing around and developed some theoretical shells, but there was a problem—it included [Siege Rhino](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). "And if you know me at all, you know I hate [Siege Rhino](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). I like unfair *Magic*, and Rhino is the definition of 'fair *Magic*'." He continued, "But if I was going to go over to the dark side, how could I get it right? What if I played four [Dig Through Time](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time)? Can I do that?" Apparently he did. 
 
-![](http://media.wizards.com/2014/events/gpden15/The%20Spread.jpg)
+![](https://i.ormos.uk/60/c3/60c3863148c05b7e0725ed8d8aab6a33b42b59122d8a7c82a04fd298bbe934cd.jpg)
 
 *The Spread* 
 
@@ -68,7 +68,7 @@ What this created was a deck that trades one-for-one with Abzan Midrange, but wh
 
 The manabase is where the deck really shows the greed train Matthias is on. "I have 10 tri-lands, 3 [Mana Confluence](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence), an [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth), and the rest are pains and Temples—because no one's really punishing me for not playing anything on turn one or two." Though the base looks crazy, there's a method. Because that method avers an entire piece itself, I'll leave it at the fact that there are 71 colored mana symbols in the deck, and Hunt had to figure out how to get all those 71 pips represented among his lands. 
 
-![](http://media.wizards.com/2014/events/gpden15/Hunt,%20waiting%20to%20destroy.jpg)
+![](https://i.ormos.uk/bb/66/bb668b9e96190fc6f3769cd627b0f6ee358d0f7c36ca4caceb2861ea0fc82232.jpg)
 
 *Hunt, waiting to destroy* 
 
@@ -84,7 +84,7 @@ His nightmare matches are Blue-Black Control, Abzan Aggro, and White-Red Tokens.
 
 On the decks "centerpiece, Hunt says, "[Chromanticore](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore)'s actually not that great. There are a lot of common cards that just wreck him." He said, "I often side them out to add two cards that are particularly good in the matchup. Which works well, because if you have [Erase](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erase)s, you're sideboarding in all of your [Erase](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erase)s. Without the [Chromanticore](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore)s, that card does very little against my deck." 
 
-![](http://media.wizards.com/2014/events/gpden15/The%20Prettiest%20Sight%20in%20the%20World.jpg)
+![](https://i.ormos.uk/cf/f8/cff88f0a9ef437083f10c9b89c56e11d349c006743abf6167c340523e2620bda.jpg)
 
 *The Prettiest Sight in the World* 
 

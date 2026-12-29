@@ -68,7 +68,7 @@ Of course, gamers being gamers, one could rely on finding people trying to game 
 
 All in all, 1,669 players came to Italy prepared to fight for fame and fortune, points and prizes, hoping for a great *Amonkhet* Sealed Deck and a Day 1 result of 7-2 or better.
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights1.jpg)
+![](https://i.ormos.uk/e9/a1/e9a1ea3f62a7b8bb584f346ba97102831fa45b2f77ed10626e028de9e2a946bf.jpg)
 
 This number included eleven players with three byes: Platinum pros (1) Márcio Carvalho, Andrea Mengucci, and Niels Noorlander; Gold pros Michael Bonde, Marco Cammilluzzi, Javier Dominguez, (22) Martin Jůza, Simon Nielsen, Mattia Rizzi, and Aleksa Telarov; as well as one member of the Magic Hall of Fame in Frank Karsten. Meanwhile, Grand Prix Richmond featured close to fifty players with three byes.
 
@@ -78,21 +78,21 @@ The results of everybody's fight was public information of course. But I also ma
 
 With many of the current top players off to the States, the focus shifted to other people, both new and old. But especially old. Indeed, quite a number of famous names from seasons past could be found on the player list this weekend. Thomas Preyer, finalist of Pro Tour London 1999, wasn't seen at events for a while now, for example.
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights2.jpg)  
+![](https://i.ormos.uk/c1/d0/c1d0385ff61f727750eca736cac827a634c2697333ca0bc9a04d0736d2bd0a42.jpg)\
 *Left to right: Helmut Summersberger, David Brucker, Sebastian Thaler, Nico Bohny*
 
 The people in the above photo could boast a combined fifteen Grand Prix Top 8s going into the weekend, as well as five Pro Tour Top 8s. Their most notable results included things like winning the first ever Legacy Grand Prix on the continent as well as the European Championship in 2002 and reaching the quarterfinals of the World Championship in 2000.
 
 After looking through their résumés I was somewhat tempted to call this the reunion of the graduating class of 2006. In that year, eight Grand Prix events were held in Europe, and these people won half of them, one each.
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights3.jpg)  
+![](https://i.ormos.uk/88/60/8860116a837001d34829c68775341436318f7bafd786d7338ad7fa35586cce43.jpg)\
 *Same people in 2006. Not aged one bit, right?*
 
 While most of their high profile finishes dated from the previous decade, David Brucker had returned to form earlier this year with a Top 8 at Grand Prix Utrecht and Nico Bohny had come out of retirement once before in 2014 to make the finals of Grand Prix Milan. All of this proving that no one ever really leaves Magic and that the Magic (skill) never left them.
 
 Another set of former pros was also in Bologna this weekend, and playing, for a change. Say hi to the European coverage team!
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights4.jpg)  
+![](https://i.ormos.uk/4e/9c/4e9c311b5c05ca38cd4e46a9ededf20eb058a999a0cfbe7c20712e861f7ac496.jpg)\
 *Left to right: Matej Zatlkaj, Simon Görtzen, Frank Karsten*
 
 # HIDE // SEEK
@@ -101,7 +101,7 @@ With the Pro Tour looming as close on the horizon as Amonkhet's second sun, pros
 
 (22) Martin Jůza, for instance, had always been tight-lipped when questioned prior to a Pro Tour. Now he was working together with fellow Czech mate and fellow Pro Tour *Aether Revolt* quarterfinalist Jan Ksandr and the team's gag order extended accordingly.
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights5.jpg)  
+![](https://i.ormos.uk/3e/1a/3e1a6bc40d8df5624cb1bd6ef8913598f5e1311853bdb4cfe80a8b24302c7dae.jpg)\
 *(22) Martin Jůza and Jan Ksandr*
 
 2014 World *Magic* Cup champion Simon Nielsen, usually a wellspring of information and a treasure to coverage reporters everywhere, found himself in a similar position. When I asked a couple of questions about the results of his *Amonkhet* Limited testing, he told me, "It would be fun to answer these, because we've got some crazy takes on the format, but I promised my team—I'm an unofficial member of MTG Mint Card—to keep our strategy under wraps."
@@ -112,7 +112,7 @@ Not to worry though, I found enough people who were ready and willing to go on r
 
 First on my list was of course Limited master and current No. 1 Márcio Carvalho who told me: "This is a format where curve and consistency trumps the rest, a format for sixteen lands or less. If you play too many lands you will flood out a lot, while cycling helps mitigate screw.
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights6.jpg)  
+![](https://i.ormos.uk/99/37/993770d3e503076d6c4e4d1872ead74204bedd91d7dce839c48ccec176306e1d.jpg)\
 *(1) Márcio Carvalho*
 
 "My favorite color combination is white-red. They're the most aggressive colors in the set and I like to be as aggressive as I can," said Carvalho. "Blue is my least favorite color. Doesn't pair well with a lot of colors and is kinda slow."
@@ -121,7 +121,7 @@ Hall of Famer Frank Karsten echoed these sentiments, listing red-white as his fa
 
 2016 World *Magic* Cup finalist Peter Vieren called the format "surprisingly fast. Exert in particular makes blocking hard. It's more about curve/consistency I'd say. There are a few synergy-based decks, but most decksdon't have a strong theme. There aren't many commons that require or reward synergy."
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights7.jpg)  
+![](https://i.ormos.uk/53/b4/53b487c1b90369e28832648ad6b2c223dd6fc88c143ccfb35eaeb05c73f9e874.jpg)\
 *Peter Vieren*
 
 Vieren listed cycling as the main reason to deviate from the established base line for lands in Limited. "Sixteen seems to be the most usual, again because of cycling reducing the number of lands. And many of the decks without cyclers are low-curve decks that want sixteen lands anyway."
@@ -134,35 +134,35 @@ Brucker also recommended avoiding blue, "unless you have one of the flying rares
 
 Andrea Mengucci's opinions on the format were among the biggest outliers. "You can easily go tricolor in Sealed, whereas you almost never do in draft. This happens because almost every gold card is great, and therefore you have more bombs to splash out of six packs," the Platinum pro said. "The format can be either about synergy like cycling and −1/−1 counters or about a good curve and tricks. Either way, you can't just durdle around.
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights8.jpg)  
+![](https://i.ormos.uk/36/dc/36dc381b69daa8b8e73ef10220dbe57250a99772e10ed7573e14a3ebf4f28bc3.jpg)\
 *Andrea Mengucci*
 
 "I like the Esper colors and dislike red and green. I prefer to be more controlling with a strategy like Blue-Black Cycling or White-Black Zombies," Mengucci added. "I found green to have a lot of bad cards and red is just too aggressive for me, simply not my business."
 
 Arne Huschenbeth, who had won the previous Grand Prix in Italy, last year's event in Rimini, agreed: "Blue-Black Cycling is the best, and it's not close."
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights9.jpg)  
+![](https://i.ormos.uk/d2/e0/d2e08ccea8e18ff7eae08aed5abcc4f2f0c0d87473a58e4a6d8cbbbf57379ab1.jpg)\
 *Arne Huschenbeth*
 
 Huschenbeth argued for at least sixteen, rather seventeen lands. "Cycling allows you to play fewer lands, but you still want to be able to cast your cycle cards. There are also a lot of mana sinks, so you still want a high land count even with a lot of cyclers in your deck. I often play sixteen plus one [Cradle of the Accursed](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cradle+of+the+Accursed)/[Grasping Dunes](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasping+Dunes)."
 
 Platinum pro Niels Noorlander and Gold pro Mattia Rizzi had worked together in testing and found the format to accommodate lots of different play styles. "For example you can have a four-color green deck against a blue control deck and it's really grindy, but if you play versus aggro you need enough early game to survive until you can stabilize. Overall, it's slower than *Kaladesh*, but still pretty fast. There really is no typical *Amonkhet* Limited deck. You can have an aggresive deck with fifteen lands or a more midrange deck with seventeen. Cycling, however, pushes decks to have fewer lands. On average, the land count is close to sixteen."
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights10.jpg)  
+![](https://i.ormos.uk/16/0e/160e68fd75e25099fcd77e627de5b0f74be95e057f9cc283de10207f624a865f.jpg)\
 *Niels Noorlander and Mattia Rizzi*
 
 They liked green decks "because you can play every single bomb, and the abundance of ramp in green enables it really well." Blue-Black continued to remain a topic of controversy, with Noorlander and Rizzi falling in with the haters. "It's really easy to end up with a deck that just cycles and doesn't do much else. If you don't play the cycling cards it's hard to get a coherent deck in these colors and when you do end up with a decent looking cycling deck it's still not great."
 
 Two-time Grand Prix champion Javier Dominguez echoed some of Noorlander's statements. "I think it really depends on the decks. The format can be really fast thanks to exert, or very slow thanks to cycling. It's slower than *Kaladesh* where vehicles were all about attacking. Overall power is key, especially cards that are good no matter what matchup you're playing.
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights11.jpg)  
+![](https://i.ormos.uk/dd/ff/ddff50caf9fab4e0eb396222fb4ebcc0ab9d67532d26229026922e2a309bf964.jpg)\
 *Javier Dominguez*
 
 "I prefer staying at two colors, but three is an option if you have enough powerful cards," Dominguez told me. His favorite two-color pair was white-black. "Many synergies, removal, and curve. All you need! I don't like blue-green, it's the combination with the least removal."
 
 Aleksa Telarov, champion of Grand Prix Madrid last season and Gold-level pro this season, was, in any case, very fond of *Amonkhet*. "I think this format is a bit slower than previous because of abilities like embalm, which give you a lot of time and ability to maneuver around and therefore the games don't close out super fast. Exert seems like a super agressive mechanic because most of the time it gives you +X/+Y. But actually it's just a great mechanic, difficult to utilize properly, opening up chances to win games that in previous formats you couldn't because of their 'bluntness.' Also I cannot even begin to fathom how good cycling is, but I know that the player who uses his cycling spells more effectively will have a bigger win rate."
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights12.jpg)  
+![](https://i.ormos.uk/dd/60/dd60b18b939817cacc6308f6ce348b9928f1818b4b97f78293ab609f658b93e7.jpg)\
 *Aleksa Telarov*
 
 Telarov described himself as a big fan of formats in which snyergy played a large role rather than an aggressive curve. "Again, embalm comes into the argument where even if my curve isn't amazing by itself, having an embalm creature that can block or attack two times is a major deal!"
@@ -277,7 +277,7 @@ Regarding the best uncommon, there was almost an even split between [Crocodile o
 
 After nine rounds, six of the original 1,669 competitors still sported an undefeated record of 9-0. They were obviously destined to lead the field, cut down to 539, into the second day. Learn more about them, their decks, and their day below!  
   
-![](http://media.wizards.com/2017/events/gpbol17/h_juza.jpg)Name: Martin Jůza
+![](https://i.ormos.uk/8b/66/8b668ae6f32f9ff85c9aab41441c268391753b9ab2cf79d1d7d603f44b3e9d2f.jpg)Name: Martin Jůza
 
 Age: 29
 
@@ -307,7 +307,7 @@ All of them were pretty cool, especially the look on my opponents' faces when I 
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpbol17/h_giorgio.jpg)Name: Francesco Giorgio
+![](https://i.ormos.uk/2e/fb/2efb803e9f847ab97287b8ae9a8dd3d6f07fa4fb1d1dc19be0dd60acac6df268.jpg)Name: Francesco Giorgio
 
 Age: 29
 
@@ -337,7 +337,7 @@ Round 7, I had to play around [Angel of Sanctions](https://web.archive.org/web/2
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpbol17/h_li.jpg)Name: Fabien Li
+![](https://i.ormos.uk/f3/90/f3907998cd3a110b86408b3e58886fa3f71174cf0e0df6a1feffff316418a40a.jpg)Name: Fabien Li
 
 Age: 30
 
@@ -367,7 +367,7 @@ In Round 9, my opponent had [Oketra the True](https://web.archive.org/web/201705
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpbol17/h_meier.jpg)Name: Michael Meier
+![](https://i.ormos.uk/97/23/972398bc94aa9dcd7ac0a9ba9893d2814b76072fa64b1b1e7d809b5da1af3947.jpg)Name: Michael Meier
 
 Age: 26
 
@@ -397,7 +397,7 @@ My opponent played [Glorybringer](https://web.archive.org/web/20170506000000/htt
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpbol17/h_biscione.jpg)Name: Claudio Biscione
+![](https://i.ormos.uk/9c/91/9c91c0f8426d70341af62f431f612ba9713d50e42605fac0f6465003b0731385.jpg)Name: Claudio Biscione
 
 Age: 25
 
@@ -427,7 +427,7 @@ I think in Round 6 when my opponent didn't block a 3/4 creature because this way
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpbol17/h_golia.jpg)Name: Patrizio Golia
+![](https://i.ormos.uk/a1/ee/a1ee80712cd1f32cf088f4b8e47c5e0c5e3cbe961604c46fbc83247de8cdd94e.jpg)Name: Patrizio Golia
 
 Age: 26
 
@@ -455,6 +455,6 @@ Which card(s) in your Sealed Deck performed the worst?
 
 And that's a wrap! Tomorrow would be the first day of *Amonkhet* drafting at the premier level. Check back then for more insight into the format, for decklists, and for the epic conclusion of Grand Prix Bologna 2017.
 
-![](http://media.wizards.com/2017/events/gpbol17/BOL_d1highlights14.jpg)
+![](https://i.ormos.uk/8e/10/8e103a227bb9a331b1331d475d747addad56b3896cab008fc58903a928093ed5.jpg)
 
 Until then, good night!

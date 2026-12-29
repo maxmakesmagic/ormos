@@ -54,7 +54,7 @@ render_recovery: []
 ---
 One of the great things about Team Limited tournaments is the ability to play with your friends–regardless if those friends live in a different country or speak a different language. Three of the most accomplished players in attendance this weekend teamed up: Lee Shi Tian, Tomoharu Saito, and Katsuhiro Mori.
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_LeeMoriSaito.jpg)  
+![](https://i.ormos.uk/68/7d/687d8af5c831350ec3fe3e0c52e1cfa1dec6c009726a365abf9de16f3dd71b1a.jpg)\
 *Katsuhiro Mori, Tomoharu Saito, and Lee Shi Tian*
 
 While the three had never teamed together before, Lee mentioned that teaming this weekend was Saito's idea.
@@ -69,7 +69,7 @@ Even if all else fails, Saito speaks English well enough to act as a translator 
 
 Having high expectations of themselves, the three players started deck building. Saito had come up with a system to help them through team sealed deck construction. After sorting the cards by color, they started marking the potential of the colors on a piece of paper using circles, triangles, and X's to describe each color's viability for main color or support color.
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_SaitoPaper.jpg)
+![](https://i.ormos.uk/b2/f3/b2f3617a50de7f8d8728fec165574c0a1f67ee4b03b0d5be6d00626d9fb700ca.jpg)
 
 "How about white for a main color," said Saito.
 
@@ -83,7 +83,7 @@ They then started talking about the color combinations that their decks could be
 
 "We think black-green is good, what do we do with white? White has no reach we need to pair it with something," explained Saito.
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_LeeMoriSaito2.jpg)
+![](https://i.ormos.uk/35/f6/35f68e185cfb6e4c9905a339ba201d237e060fc48fd2a84fea3bede909b1d8c5.jpg)
 
 That's one of the problems with team sealed: you have 5 colors but you usually end up making 3 two-color decks. One color needs to be shared between two decks. For this team they decided to make two different splits of colors and then talk about the strengths and weaknesses of those three possibilities.
 

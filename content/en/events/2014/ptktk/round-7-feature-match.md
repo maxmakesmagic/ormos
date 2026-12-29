@@ -65,7 +65,7 @@ Apparently we have an unprecedented number of Hall of Fame members playing here 
 
 Anyway, down to business now, and down to the beach later. Sittner's sitting on Naya Planeswalkers, while Stark has Jeskai Aggro. While Jeskai Aggro can certainly opt to play a more controlling game if it needs to, this is one of the match-ups where Stark will have to play the aggressor, because failure to do so will result in him getting mobbed by Planeswalkers asking for autographs and to pose with him for selfies and stuff.
 
-![](http://media.wizards.com/2014/events/ptktk/r7_sittner_stark.jpg)
+![](https://i.ormos.uk/51/3b/513b9fb506374b99b80b4bd7ae4870008fd99f9732546f7e27c79776c663bc0e.jpg)
 
 *Alex Sittner's Round 7 was one of many matches featuring players with solid finishes at the Pro Tour level and Grand Prix circuit going toe-to-toe with Hall of Famers in attendance.* 
 
@@ -77,7 +77,7 @@ Sittner won the die roll, and both players had to mulligan. [Seeker of the Way](
 
 It looked like things were coming up Sittner as he deployed a [Courser of Kruphix](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and a [Xenagos, the Reveler](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler). Stark spent a flurry of spells removing them, only to see his second [Seeker of the Way](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) [Chained to the Rocks](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks), as Sittner found another Courser, and a [Chandra, Pyromaster](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster), which then helped him find [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker), and another [Xenagos, the Reveler](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler). 
 
-![](http://media.wizards.com/2014/events/ptktk/r7_sittner.jpg)
+![](https://i.ormos.uk/76/4b/764b45ffeda1175d96241e7b078d7f50362a69fa7d98f65079e6c733d384b9b2.jpg)
 
 *Alex Sittner presides over his domain.* 
 
@@ -91,7 +91,7 @@ Look, I'm not going to lie, I may have lost some of you with all of that, there 
 
 Stark again started out with a [Seeker of the Way](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), protecting it from a nasty looking [Magma Spray](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) with a [Negate](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), while Sittner summoned a [Sylvan Caryatid](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) to ramp his mana, as well as provide some level of protection against small, offensive creatures. 
 
-![](http://media.wizards.com/2014/events/ptktk/r7_stark.jpg)
+![](https://i.ormos.uk/d2/27/d227f1a08b8bc6110de21b7a242ab30d37531d55ce47111600581f285269d4be.jpg)
 
 *Ben Stark is fighting an uphill battle.* 
 

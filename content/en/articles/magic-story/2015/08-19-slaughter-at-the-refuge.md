@@ -96,7 +96,7 @@ During the final assault on Sea Gate, Commander Vorik had established a camp her
 
 But Vorik's camp was clearly no longer a safe refuge. Gideon's mission had taken longer than he intended: Jace had had work to attend to on Ravnica, and Gideon had needed the attention of a healer. Then they had gone to Regatha in a fruitless effort to recruit Chandra Nalaar. And while they had delayed, the Eldrazi had apparently overwhelmed Vorik and his defenders.
 
-![](http://media.wizards.com/2015/images/daily/rj37auzaj7.jpg)
+![](https://i.ormos.uk/cd/36/cd36a225ff1c3d13eabc9b697cd029126117831ec4b762242b935020afe368c0.jpg)
 
 Art by [Aleksi Briclot](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -146,7 +146,7 @@ A lone voice from behind the barricade echoed his cry, followed by a ragged chor
 
 He reached the wall and whipped his sural back and forth as the Eldrazi continued to press the assault.
 
-![](http://media.wizards.com/2015/images/daily/ldhrbw81ua.jpg)
+![](https://i.ormos.uk/aa/4e/aa4e201cdfc50c56a18cbb19ec821e40424cd24d14290fd5d670f3e36df2a804.jpg)
 
 Art by [Dan Scott](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -172,7 +172,7 @@ But the people behind the barrier knew. He was hope to them, their one chance to
 
 "I just hope I'm not too late," he said to himself.
 
-![](http://media.wizards.com/2015/images/daily/qrt85lbzzf.jpg)
+![](https://i.ormos.uk/fb/83/fb83e36e88cf9fd325e981063319ec9cc9e2c1dc408ab16bea58ca689f3a2e09.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -220,7 +220,7 @@ Dread knotted Gideon's stomach. He hadn't wanted to put that doubt into words. H
 
 Which made Gideon's prolonged absence all the more inexcusable. He tasted bile. "Go!" he shouted, and the soldiers limped away from the wall as fast as they could manage.
 
-![](http://media.wizards.com/2015/images/daily/p6eymm4lji.jpg)
+![](https://i.ormos.uk/a7/d8/a7d85bc929d149c434a3cb0b39db758fc5f05601d97ffc2f829738d80e578c43.jpg)
 
 Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -238,7 +238,7 @@ Which might just mean they had found an easier route to the tasty morsels of Zen
 
 Then a huge Eldrazi surged up behind him—not Ulamog, but something very like the enormous titan. It had no legs, just a writhing mass of tentacles, and it pulled itself along the broken ground with its arms, making the ground quiver each time a huge, clawed hand struck the ground. Bony plates ran up the backs of its arms and covered its shoulders, so its head was just one more plate among many. A tangle of tentacles reached skyward from just behind its head.
 
-![](http://media.wizards.com/2015/images/daily/a87ksezp7j.jpg)
+![](https://i.ormos.uk/f1/49/f149c471afec5f67b8a18e8396cbf97a2334229da9459dcbbaf17b7cc2cc4650.jpg)
 
 Art by [Slawomir Maniak](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -262,7 +262,7 @@ Kicking and thrashing, he managed to loosen the creature's hold enough that he c
 
 It was a good hunch. The tentacles loosed their grip. Gideon pulled his sural free from the Eldrazi's neck, and the creature staggered backward, depositing him on the ground. Two more quick slashes with the glowing blades severed first the smaller head and then the larger, and the Eldrazi fell dead to the ground.
 
-![](http://media.wizards.com/2015/images/daily/1yu9kxjuce.jpg)
+![](https://i.ormos.uk/6f/de/6fde538c75094cdee3beb118d9a83130ff308140fd9da313abd4a904da380382.jpg)
 
 Art by [Jason Felix](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -340,7 +340,7 @@ Vorik frowned at him. "You know a better place?"
 
 "I think I do. Look." He pointed at the nearest hedron. "There's practically a staircase waiting for us."
 
-![](http://media.wizards.com/2015/images/daily/gm07546g55.jpg)
+![](https://i.ormos.uk/78/af/78af015fa75d8e8c2a7a0d99529c1d2aefe017258e4b154f03921c474785e0e8.jpg)
 
 Art by [Winona Nelson](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -362,7 +362,7 @@ Most of the hedrons, tilted askew in the air, offered a relatively smooth and le
 
 A huge hedron near the bottom edge of Emeria proper offered a large, flat surface to establish a new camp, at least for the short term. It also offered a spectacular view of Tazeem, with all its rushing rivers, tangled woods, and clear lakes. The Halimar glittered in the evening sunlight and Sea Gate—
 
-![](http://media.wizards.com/2015/images/daily/mhenbhvort.jpg)
+![](https://i.ormos.uk/e2/18/e218f41fad1194c85cdcb93eba2ed7b431220a668ce0c9392becd98b241c7ca8.jpg)
 
 Art by [Slawomir Maniak](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 

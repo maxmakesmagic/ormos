@@ -66,7 +66,7 @@ Or we could just go ask No. 5 Sam Black.
 
 Sam has been synonymous with the deck since he made the Top 8 of Pro Tour *Theros* with it. It wouldn't be too far off to say he's produced countless articles and videos on the topic, but I'm pretty sure you can count them if you're so inclined. Let's just say he's played it a ton and been a thought-leader on the deck ever since it became fashionable to pair [Thassa, God of the Sea](https://web.archive.org/web/20140322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) and blue mana symbols.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/monoblue.JPG)  
+![](https://i.ormos.uk/ef/07/ef0724f3de3d117e713e4e4ecbee52f48b08e9d279f5ecfa43b8e54d648a7c4b.jpg)\
 *This just in: [Master of Waves](https://web.archive.org/web/20140322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) still good.* 
 
  
@@ -83,7 +83,7 @@ Let's first tackle the case for original-flavor Blue Devotion, a case Sam was mo
 
 "The mana is much worse in Uw. This deck really wants to curve out. If you play something on turns one, two, and three you're probably in good shape. In Uw, it's hard to do that," Black said of Blue's options.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/monoblue-sam.JPG)  
+![](https://i.ormos.uk/3a/0e/3a0ea71403f2d1a87b3fe9a270297b7290eb93a9078f233555d58c70df0dac19.jpg)\
 *This also just in: Sam Black still good with Mono Blue Devotion.* 
 
  

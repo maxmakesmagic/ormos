@@ -74,7 +74,7 @@ In Day One, after taking a loss in the first round, team Serbia rallied to win f
 
 "We're confident because of Stajic," Bajgo said.
 
-![](http://media.wizards.com/2014/events/2014WMC/team_serbia.jpg)
+![](https://i.ormos.uk/fa/c0/fac01bffc413c5ac660b6d34f23b5172b9b6f719378ff155cf48944be6b99780.jpg)
 
 *Team Serbia, captained by Aleksa Telarov* 
 
@@ -110,7 +110,7 @@ Another team that seemed more celebratory than anything was the dapper crew from
 
 Castillo didn't hesitate to agree. "Totally. I'm confident in my teammates and they feel the same."
 
-![](http://media.wizards.com/2014/events/2014WMC/team_uruguay.jpg)
+![](https://i.ormos.uk/41/0b/410b2614b41706722263733d4af7e6c98de30cad8fe2988c1cf0bfd5970df116.jpg)
 
 *Team Uruguay, captained by Sebastian Martinez* 
 

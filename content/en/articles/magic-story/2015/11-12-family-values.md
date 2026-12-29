@@ -108,7 +108,7 @@ After asking him to confirm no less than twenty minor laws and legal requirement
 
 She tossed the stack of letters into the fire and stoked it with the tip of her cane. She ran through a mental checklist as she began reading in the comfort of her study. The fire flickered at her feet, warming the skin of her long-numb legs.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DGM_Teysa-Envoy-of-Ghosts.jpg)
+![](https://i.ormos.uk/78/d9/78d97bba9e06cc5bb7711f1f84db6c83793325d07dc07e99d86583c2eac2c2ad.jpg)
 
 [Teysa, Envoy of Ghosts](https://web.archive.org/web/20151112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teysa%2C+Envoy+of+Ghosts) | Art by [Karla Ortiz](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla+Ortiz%22%5d)
 
@@ -160,7 +160,7 @@ Karlov stilled.
 
 Karlov raised his eyebrows. His lips turned up slightly as he sat back passively. "I fail to see a problem with any of that, child."
 
-![](http://media.wizards.com/2015/images/daily/c4rda4rt_j3YYmXwNLz.jpg)
+![](https://i.ormos.uk/94/eb/94eb246a7b763a1fbaf3dc7f33181f3bddb2648a9d9b2277fc026ec133654f7a.jpg)
 
 [Karlov of the Ghost Council](https://web.archive.org/web/20151112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karlov+of+the+Ghost+Council) | Art by [Volkan Baga](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -196,7 +196,7 @@ Tajic unsheathed his sword and handed it to her. The knight grinned, "Not only c
 
 "I like to think I hid it well down here. None of the other guards ever found the entrance," Tajic said proudly, motioning to a part of the wall that must have hidden the door. Plenty of sleepless nights had gone into magically carving out the three hundred hands' length that connected the Boros cell to the Obzedat's record room.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DGM_Tajic-Blade-of-the-Legion.jpg)
+![](https://i.ormos.uk/5f/14/5f1480c1ccc4881c9a233d4baaa50864b775ecf5ee0ad1f2cdd3f8f902436eac.jpg)
 
 [Tajic, Blade of the Legion](https://web.archive.org/web/20151112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajic%2C+Blade+of+the+Legion) | Art by [James Ryman](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Ryman%22%5d)
 
@@ -208,7 +208,7 @@ Tajic returned her grin and tapped the wall, leading Teysa through an opening he
 
 Teysa ducked and held one hand to the wall as she moved down the dark path. Her new cane clicked across the rocks, sending echoes into the darkness ahead. Tajic stayed to close the wall behind them, quickly rejoining Teysa's side in the cramped passage.
 
-![](http://media.wizards.com/2015/images/daily/cardart_RTR_Rogues-Passage.jpg)
+![](https://i.ormos.uk/e3/cb/e3cb5682c36f8376baccbd707756687b3fe675b03f1d98df148fb9de09f68a27.jpg)
 
 [Rogue's Passage](https://web.archive.org/web/20151112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue%27s+Passage) | Art by [Christine Choi](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 
@@ -246,7 +246,7 @@ Small threads appeared in the air, reflecting a web of silvery shimmers in the l
 
 With the mass of threads behind them, the light of their torch fell upon a grimy crystal door inlaid with thousands of jewels. Whatever artisan had constructed the door put more intent on the volume of gems than the aesthetic. What was intended to be a grand display of wealth came off as a desperate attempt to impress an empty room.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Godless-Shrine.jpg)
+![](https://i.ormos.uk/ab/ba/abbabe9cc5f07d563e2ace9651d618698c9f644412a8014650640a94ab258f9b.jpg)
 
 [Godless Shrine](https://web.archive.org/web/20151112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366302) | Art by [Cliff Childs](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 
@@ -272,7 +272,7 @@ Dozens of glittering, leathery, gold-and-velvet-draped bodies propped on thrones
 
 Tajic stopped and stared upwards at the dozens of other bodies resting on inlaid shelves lining the walls of the Obzedat's chamber. The age of the bodies and their belongings increased dramatically as they approached the ceiling, which was covered in an elaborate mosaic of diamonds. The light of Tajic's torch was infinitely refracted around them as Teysa walked confidently towards the center of the empty hall. Her eyes skimmed the floor. The little space left between the gems had been filled with glistening gold and platinum. There were no chairs save for the grisly thrones, and the air stung with vinegar and preserving liquids.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Orzhov-Basilica.jpg)
+![](https://i.ormos.uk/ad/9e/ad9eea5923b3b33095edbef43a53392ba320a8784112505ebedc19d73307415c.jpg)
 
 [Orzhov Basilica](https://web.archive.org/web/20151112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Basilica) | Art by [John Avon](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Avon%22%5d)
 
@@ -364,7 +364,7 @@ Karlov lifted himself to float slightly above the other ghosts of the Obzedat.
 
 The ghosts cried out in anger, an alien, unearthly sound that shook Teysa and Tajic to their cores.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Obzedat-Ghost-Council.jpg)
+![](https://i.ormos.uk/8e/bf/8ebf4f83c8ddf5c2c53fe3d49b153155ea83190b23e1139b45e689cef366d99b.jpg)
 
 [Obzedat, Ghost Council](https://web.archive.org/web/20151112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council) | Art by [Svetlin Velinov](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 

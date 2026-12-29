@@ -56,7 +56,7 @@ Here’s an abbreviated look at two of our quarterfinals, and the ones boasting 
 
 **Alex Hayne vs Stephen Speck**
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_qf-speck-hayne.jpg)
+![](https://i.ormos.uk/ce/2b/ce2bbd3448b30f1d6d2e2503173785c66707bde46e07a6c6aaf74c1d40fa1f4a.jpg)
 
 In game one both players had first turn Amulets. Hayne got first crack at abusing it, and busted out Asuza, Lost But Seeking. He developed his board but had no Titan, just [Serum Visions](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions). He played out a pair of lands and passed.
 
@@ -92,7 +92,7 @@ Alex Hayne defeats Stephen Speck 2-1
 
 **Dan Lanthier vs Tom Martell**
 
-**![](http://media.wizards.com/2015/events/gpvan15/gpvan_qf-lanthier-martell.jpg)**
+**![](https://i.ormos.uk/1f/c6/1fc6db47d710fa0000f76068d7755a9b28e89b876a5b7a76f564751578cf4dc1.jpg)**
 
 Lanthier looked like he would take the first game quickly after he resolved [Deceiver Exarch](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) and stopped [Spellskite](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) with [Spell Snare](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare). Martell was operating on a pair of [Inkmoth Nexus](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus)es, a [Noble Hierarch](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), and a [Breeding Pool](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool). He got in for two poison in the air and held back on his other mana.
 

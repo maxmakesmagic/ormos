@@ -99,7 +99,7 @@ render_recovery: []
 
 "The cards were weaker than normal, so you were opting to start with cards that were of a lower power level. Maro was excited by this idea. Everyone gets frustrated when they can't get the card they need. What if you had the ability to guarantee that you could have the card you wanted in your opening hand? But it was a bit of a crazy idea, so Maro knew it needed to be playtested. Luckily, *Magic* R&D had two young interns who were available for playtesting. He asked them to play in a room with a one-way mirror so he could secretly observe. The playtesting went on all night and Maro had had a long day, so several hours in, he fell asleep."
 
-![](http://media.wizards.com/2015/images/daily/cardart_M10_Mirror-of-Fate.jpg)
+![](https://i.ormos.uk/f7/43/f743221a120b970cda0b389776b039b47c3d5720a13dc5cb8a6fd8350f5f4b2d.jpg)
 
 [Mirror of Fate](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+of+Fate) | Art by [Alan Pollack](https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Alan+Pollack%22%5d)
 
@@ -125,7 +125,7 @@ render_recovery: []
 
 "Really?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_C15_Vow-of-Malice.jpg)
+![](https://i.ormos.uk/c4/63/c4634304623c977615d59974056cbe25f2c8c0fb8fbbbbd0ecc7a282cb7030c6.jpg)
 
 [Vow of Malice](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vow+of+Malice) | Art by [Jesper Ejsing](https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jesper+Ejsing%22%5d)
 
@@ -151,7 +151,7 @@ render_recovery: []
 
 "No, Ken was determined to make the mechanic work; whenever a problem arose, he tried even harder to find a solution. The set was deep into devign—the period between design and development—when Aaron Forsythe asked Ken out to dinner. Aaron was going to be the lead developer for the set and was hoping to talk through various concerns he had. The restaurant was near work, so Ken decided to walk there. While he was on his way, a dark van drove up, and Ken was pulled inside. The next thing he knew, he was waking up in a tub filled with ice."
 
-![](http://media.wizards.com/2015/images/daily/cardart_NPH_Surgical-Extraction.jpg)
+![](https://i.ormos.uk/d1/db/d1db8fe1efa370f256d07995670d36159cd7d74e621166afd32fa5bca3238cce.jpg)
 
 [Surgical Extraction](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction) | Art by [Steven Belledin](https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven+Belledin%22%5d)
 
@@ -179,7 +179,7 @@ render_recovery: []
 
 "That Wizard didn't come out until *Innistrad* many years later. Maro looked to find other subsets of cards—things such as artifacts with a converted mana cost of 6 and enchant creature spells. He found six subsets, one for each color and one artifact. Each one was a member of the subset that it enabled. Maro was excited to type his new 'hook' into the set, but as he was about to sit down, he heard a news broadcast. It turned out that there was an escape from the Renton Insane Asylum and Wizards was sending everyone home. But the file was due that day to development, and Maro really wanted his cycle in the file. His coworkers said it wasn't worth the risk. The file was in fine shape. It didn't needed the 'hook' of the rare cycle. Anyway, it was a bit weird and no one quite knew the ramifications of letting old cards into Standard. Maro was willing to stay and type it in, but at the pleading of his coworkers, he relented and went home."
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Whispering-Madness.jpg)
+![](https://i.ormos.uk/95/82/95824ee1843b7c79ffd0d034703760492dd178e43b38bd711edf481ca78235c5.jpg)
 
 [Whispering Madness](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Madness) | Art by [Clint Cearley](https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 

@@ -77,7 +77,7 @@ All of this isn't to say we didn't want any artifact hate in Standard when *Kala
 
 The goal of *Kaladesh* Standard is to give people fun artifacts to play with that fit into their decks' strategies, and to create synergies through them. We didn't want there to be a one-stop answer for everything. [Smuggler's Copter](https://web.archive.org/web/20161007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) has obviously shown itself to be the breakout card of *Kaladesh* Standard in the first week, and if people started packing a lot of artifact removal for the red-white artifact aggro decks, it would be too bad if that also hated out the slower, more combo-y decks. We'd much rather have people playing creature removal to deal with Copter and allowing the other decks to exist.
 
-![Smuggler's Copter](http://media.wizards.com/2016/images/daily/cardart_KLD_Smugglers-Copter.jpg)
+![Smuggler's Copter](https://i.ormos.uk/fa/8a/fa8a695c750baeb818fac50cd38fad044836d711c41f2443aa914ce76b8229b4.jpg)
 
 [Smuggler's Copter](https://web.archive.org/web/20161007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) | Art by [Florian de Gesincourt](https://web.archive.org/web/20161007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian+de+Gesincourt%22%5d)
 

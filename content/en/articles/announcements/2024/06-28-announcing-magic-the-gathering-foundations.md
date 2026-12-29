@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Whether you're taking your first steps into *Magic*, finishing up your Standard deck, or diving deep into Modern, Commander, and more—*Magic: The Gathering Foundations* is where to start playing.
 
-![Magic: The Gathering Foundations set logo](https://media.wizards.com/2024/images/daily/Bnc77ScxXzZ900dfXl_660x230_EN.png)
+![Magic: The Gathering Foundations set logo](https://i.ormos.uk/26/63/26637b99b083b6bd09846ef4d02cf9a9eb63fca3243a0cc82b41ac5d8ce7c106.png)
 
 Your favorite legends and Planeswalkers are here with quintessential magic from across the Multiverse. This set was made for past, present, and future *Magic* players, featuring products for players fresh or famous and filled with cards legal in Standard, at least until 2029!
 

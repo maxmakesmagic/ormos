@@ -65,7 +65,7 @@ Since we returned to *Ravnica* we have been running the Guild vs. Guild leaderbo
 
 Today, that race ends and we have a winner. Despite the Izzet League taking an early lead with their wild machinations and crazy magical inventions, it was the supremely organized and dedicated Azorius Senate who rose to the top and defeated all nine of Ravnica's other guilds.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1245_winner.png) 
+![](https://i.ormos.uk/a2/c6/a2c6b69b62b4aca9bface2185fc27d4708c7190e2dfa2a751aa44103651a295d.png)
 
   
 
@@ -76,7 +76,7 @@ Here is the final standings for the leaderboard. (Note: The numbers may slightly
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

@@ -70,7 +70,7 @@ Stark put the first points of damage on the board with [Ghitu Lavarunner](https:
 
 But when Stark got his fourth turn back, he still had only one Mountain to show for it. He remained stone-faced as the advantage bar swung wildly away from him. If his facial expression changed, I don't think anyone could notice.
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-semi2-1.jpg)  
+![](https://i.ormos.uk/8b/79/8b794b700c7086c0509ed50a0f475d2f1324db7940b48cbdf7840674eb6b68e4.jpg)\
 *Ben Stark (right) considers his options down early against Grzegorz Kowalski in the semifinals of the 2018 World Championship.*
 
 But the stoic expression turned to a smirk when Kowalski cast his own Hazoret the Fervant, and Stark quickly scooped up his cards. He was way too behind to come back from one of the strongest creatures in Standard while still awaiting his second land from his library. He laughed a bit about it and shuffled up for the next battle.
@@ -93,7 +93,7 @@ In the third game, Stark's draws looked remarkably like the first. He again gamb
 
 Kowalski had kept a solid hand, and though Stark's one-mana removal was able to keep the Polish pro slower out of the gate, make no mistake—as Stark drew for his fourth turn and didn't see a land, he had lost the game and the match.
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-semi2-2.jpg)  
+![](https://i.ormos.uk/3f/06/3f068d3a42dd15104903e2846510e1a649ca8a5725637b373641474a17eecb50.jpg)\
 *Grzegorz Kowalski (left) shakes hands with Ben Stark after securing the victory.*
 
 **Grzegorz Kowalski defeats Ben Stark 3-0 to earn his spot in the 2018 World Championship finals!**

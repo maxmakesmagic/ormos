@@ -76,7 +76,7 @@ Focus: The wall and the mirrors
 
 Mood: A clever Abzan defense employed against the other clans
 
-![](http://media.wizards.com/2014/images/daily/cardart_dazzlingramparts.jpg)
+![](https://i.ormos.uk/56/90/5690385c719c9c81c8ca38d16e1b6228b640f186e61d773635f1e0d2bf729fa9.jpg)
 
 [Dazzling Rampart](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dazzling+Rampart) | Art by [Jung Park](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jung+Park%22%5d)
 
@@ -94,7 +94,7 @@ Focus: The plant-covered tower and its archers
 
 Mood: We probably shouldn't have tried to attack this side of the fortress.
 
-![](http://media.wizards.com/2014/images/daily/cardart_archersparapet.jpg)
+![](https://i.ormos.uk/00/f1/00f1a983aeee828371dec3c9e3735f93c11d6e5e46614008f95b2419e569ad9e.jpg)
 
 [Archers' Parapet](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archers%27+Parapet) | Art by [Wayne Reynolds](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wayne+Reynolds%22%5d)
 

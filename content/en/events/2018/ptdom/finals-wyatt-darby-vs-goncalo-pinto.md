@@ -67,7 +67,7 @@ Wyatt Darby had played in his first Pro Tour only a few months ago at Pro Tour A
 
 Only one player would claim the elite title of Pro Tour Dominaria champion.
 
-![](http://media.wizards.com/2018/events/ptdom/pintodarbytrophy.jpg)  
+![](https://i.ormos.uk/ac/29/ac29a0e4993a88b4db2381906f1547f1a13e0d11286c2c7aba286f0b0918ecea.jpg)\
 *The beautiful Pro Tour trophy waiting for a new name, but would it be Gonçalo Pinto or Wyatt Darby?*
 
 # The Decks
@@ -88,7 +88,7 @@ Darby opened the game with [Soul-Scar Mage](https://web.archive.org/web/20180603
 
 Missing a third land for a turn, Pinto passed back and Darby continued to attack. [Abrade](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) took away the Chainwhirler, but Pinto fell to 10. [Lightning Strike](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) from Darby cleared a would-be blocker in [Soul-Scar Mage](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage), then [Shock](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and another attack put Pinto to 5. Unrelenting, [Rekindling Phoenix](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix) put Darby over the top in game one.
 
-![](http://media.wizards.com/2018/events/ptdom/darbyunflappable.jpg)  
+![](https://i.ormos.uk/c9/e0/c9e09e2032a87900b5b0580fdea387491f665b1f980947ff3210484fa6c0d2f3.jpg)\
 *Wyatt Darby is all business in the final match of the day.*
 
 Pinto took a mulligan but led a quick start in the second game with [Soul-Scar Mage](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage) into [Kari Zev, Skyship Raider](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider). Darby's [Soul-Scar Mage](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage) and [Abrade](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) to answer was a bit quicker, and Pinto didn't have a three-drop.
@@ -112,7 +112,7 @@ Pinto was already at 14 life. [Goblin Chainwhirler](https://web.archive.org/web/
 
 [Earthshaker Khenra](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra) set aside Pinto's lone blocker—another [Soul-Scar Mage](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage)—then Kari Zev appeared to crew the Harvester. [Abrade](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) let Pinto take only 4 from the Phoenix, and when Pinto untapped he cast [Abrade](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) and [Shock](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) to clear a path for 9 more damage back and the win.
 
-![](http://media.wizards.com/2018/events/ptdom/pinto_final.jpg)  
+![](https://i.ormos.uk/33/36/3336911466820999e99636d5a9a288e7018e33c3f7c7ba49cbac071961891c6b.jpg)\
 *Gonçalo Pinto casts one of many removal spells en route to a game four win.*
 
 Pinto won back-to-back games in a hurry, setting the stage for the last game of the tournament. Unsurprisingly, Darby chose to go first for that fifth game. Unfortunately, he had to take a mulligan before starting—but it soon wouldn't matter.
@@ -134,7 +134,7 @@ Darby drew for his turn, and [Glorybringer](https://web.archive.org/web/20180603
 
 Without a way to stop the damage, Darby edged Pinto out in the last possible turn of the damage race with the only card in his deck that could do it. Pinto extended his hand, and a new Pro Tour champion was forged from the fires.
 
-![](http://media.wizards.com/2018/events/ptdom/darbyhandshake.jpg)  
+![](https://i.ormos.uk/be/74/be74aa6148ca62dd00e346d467450f4b1fcec2d99141f5b6c40fdbfeb761bb78.jpg)\
 *Wyatt Darby (right) seals the deal over Gonçalo Pinto (left) and emerges as champion.*
 
 Wyatt Darby defeated Gonçalo Pinto, three games to two, to become champion of Pro Tour *Dominaria*.

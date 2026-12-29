@@ -64,7 +64,7 @@ This match was set up to be one that might, *might* define the Pro Tour as a who
 
 Pro Tour Hall of Famer Luis Scott-Vargas is finishing up a truly banner year. After his first Pro Tour Top 8 in five years, he grabbed another right after (making seven); he is leading the Hall of Fame race for the World Championship; and oh yeah, this is his first event since becoming a new father! This has been a great year for LSV, and he's looking to close out strong. His longtime team, Team ChannelFireball, tested with Team Ultra PRO this year, and they're ready to smash face.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN_R5_lsv.jpg)  
+![](https://i.ormos.uk/22/9f/229fb9694de8b83409818f7018a3897ab26ab0a2a144909d4faf4dd1f0485712.jpg)\
 *Luis Scott-Vargas attempts to add another award to his tally this season.*
 
 Team Cygames' Yuuki Ichikawa is slightly less storied but is on the rise, and his two Pro Tour Top 8s don't look shabby. He's here hoping to lock up Platinum, and his Four-Color Emerge deck might be just the thing to get him there. For this match, he was sitting at 3-1.
@@ -103,7 +103,7 @@ Scott-Vargas kept turning his little guys sideways, while Ichikawa stared at the
 
 Ichikawa cupped his hands over his mouth while he thought.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN_R5_ichikawa.jpg)  
+![](https://i.ormos.uk/3b/a8/3ba84ab4ba028b6b166914cdf26cde8e78b389781f13a8d38bec6c9b6929adcb.jpg)\
 *Yuuki Ichikawa considers his outs.*
 
 He grabbed a [Noose Constrictor](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor), which could discard the Returns, but he was still too far away from emerging into the [Elder Deep-Fiend](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) to make it all work.

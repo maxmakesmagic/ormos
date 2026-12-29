@@ -265,4 +265,4 @@ Jensen had all the answers and played methodically, like an anaconda slowly stra
 
 Ultimate Guard Pro Team have defeated Hareruya Latin to become the 2018 Team Series Champions!
 
-![](http://media.wizards.com/2018/events/2018wc/2018-Team-Series-Champions.jpg)
+![](https://i.ormos.uk/39/5a/395a50be37966cd84ee04c57ddf292d7d9e23b6f130d6b6146c8a2e80553cd76.jpg)

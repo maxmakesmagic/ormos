@@ -86,7 +86,7 @@ render_recovery: []
 ---
 # A New Dawn, a New Adventure
 
-![ZNR Festival](https://media.wizards.com/2020/images/daily/oct_fest_adventure.png)
+![ZNR Festival](https://i.ormos.uk/f0/19/f0192597267a404b988687ea9381492e46e21aa7adfc6717a5fd738f99dd0ded.png)
 
 There's a lot to explore in the world of Zendikar, particularly when an expedition of adventurers triggers the ancient magical defenses of long-lost bastions built by the ancient kor empire, causing them (and their hidden treasures) to rise once more. Stretch your legs, gather your party, and keep your wits and limbs about you, because the Festival of Adventure is about to begin.
 
@@ -99,7 +99,7 @@ There's a lot to explore in the world of Zendikar, particularly when an expediti
 
 As with our other Festival series, these events will allow you to explore the hidden depths and soaring Skyclaves that make up Zendikar—and earn you some cool in-game cosmetic rewards along the way. Things kick off on October 17 with our Zendikar World Tour, allowing you to pick and play with seven locally and sustainably sourced Zendikari decklists. In addition to the uncovering *Zendikar Rising* showcase card styles for your collection, you'll also be able to gather some words of wisdom along the way in the form of a new text emote for your collection.
 
-![world tour event page](https://media.wizards.com/2020/images/daily/oct_world_tour.png)
+![world tour event page](https://i.ormos.uk/4c/82/4c82a01e07b229a21ed59d814f48604fada3b923a0512663d2eb21cb99060dc2.png)
 
 # For a Limited Time
 
@@ -119,7 +119,7 @@ If you prefer to proceed in an orderly left-right-left fashion, you still have p
 
 # The Best of Both Worlds
 
-![Arena Open](https://media.wizards.com/2020/images/daily/oct_arena_open.png)
+![Arena Open](https://i.ormos.uk/f4/2b/f42b5877aeff35ecd5fb2375e073d523d6da2cccc0279fd228b0c2ec1843d3f7.png)
 
 We'll be closing out the month of October with the return of the Arena Open, our two-day competitive event where the top players will be able to receive monetary rewards by playing *MTG Arena*.
 
@@ -177,7 +177,7 @@ Here's a side-by-side comparison:
 
 # Reinvent Yourself
 
-![Kaladash Remastered](https://media.wizards.com/2020/images/daily/oct_kaladesh_logo.png)
+![Kaladash Remastered](https://i.ormos.uk/c3/4c/c34c0140d66218b4f14d34b391e140f7d04e63233023eabf9bcd78e8f19f25ff.png)
 
 So, uh . . . big hint as to what's coming in November! *Kaladesh Remastered* is scheduled to arrive next month, and since certain "archeological digs" will be able to excavate this information, we've decided to save you the trouble of pulling out your pickaxes.
 
@@ -194,7 +194,7 @@ Starting on November 5, players will have the option to preorder *Kaladesh Remas
 
 It's almost that time of year again! Wizards of the Coast is proud to be raising funds for Extra Life, benefiting Seattle Children's Hospital—and you can help!
 
-![Extra Life](https://media.wizards.com/2020/images/daily/oct_extra_life.png)
+![Extra Life](https://i.ormos.uk/d7/24/d7241c3f9f0751a6c5598b5e606eb0a2956cfac5cdd2ca0323d792a95f1f67a6.png)
 
 In addition to tuning in to [twitch.tv/Magic](https://www.twitch.tv/magic) on Saturday November 7 to watch some of your favorite content creators come together for an incredible cause, we'll be offering an Extra Life logo sleeve in-game with the proceeds (less transaction fees) donated to Extra Life, benefiting Seattle Children's Hospital. This sleeve will be available November 6–9 for $3.99 USD.
 

@@ -78,7 +78,7 @@ render_recovery:
 ---
 [Last week](/en/articles/makingmagic/2019/01-29-odds-ends-ravnica-allegiance), I started answering your questions about *Ravnica Allegiance*. I had so many good questions that I decided to continue answering more today.
 
-![](https://media.wizards.com/2019/images/daily/qZRCBfRTs4.jpg)
+![](https://i.ormos.uk/9b/c0/9bc007399c19a5ef026b720d799af520ec56190467de6907732489b42d88426c.jpg)
 
 *Guilds of Ravnica* and *Ravnica Allegiance* led to the shifting of two evergreen mechanics. Interestingly, one went from black to green, and the other went from green to black. Haste, which was originally primary in red, secondary in black, and tertiary in green has now swapped black and green so that green is now secondary and black is tertiary (used mostly on creatures coming from the graveyard and the occasional creature with something like flying that red and green doesn't do). This change was made because Play Design has needed haste as a tool for green, and the general feeling was it did more for green to have haste than black. Black and red also overlap in menace, so we still had a mechanic for things like black-red hybrid. The reason this came up in *Ravnica Allegiance* was because of the riot mechanic, which was a bit of a stretch when green was tertiary in haste.
 
@@ -88,13 +88,13 @@ The other color philosophy changes are a lot smaller and subtler. We've been exp
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/QTnZDLvtZ2.jpg)
+![](https://i.ormos.uk/c5/92/c592e2e6b0d98d3f5952aec79a3b8685e72e2cae8c5e1a51c9fd8d4e0545cb36.jpg)
 
 Bolas's influence is felt within all ten guilds. Yes, he managed to take control (through Planeswalkers) of five of the guilds, but the other five still have pro-Bolas elements within them. Most of the time, we used the legendary creature in the guild that wasn't the leader or Planeswalker to represent the other side within the guild, showing how each guild is struggling within from Bolas's machinations. I'm telling you this because it wasn't our attempt to create red herrings, but rather we wanted to show that no guild is completely free of Bolas's influence.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/YNGur1eObK.jpg)
+![](https://i.ormos.uk/25/57/25570cd6deffa9e8f068677e2754b05cc238ec072b647aff7e7c099ed71a90f7.jpg)
 
 Not at all, and very much. You see, it depends on which part of R&D you're talking about. When Vision Design was working on the file, *Dominaria* wasn't even out yet, so no, Teferi held very little influence in how we built Azorius from a structural standpoint. In addition, Vision Design is focusing on much larger big-picture issues such that single-card interaction issues aren't usually on our radar. The vast majority of the cards we create in Vision Design, for example, will never see print. Our designs are more proof of concept to help Set Design get a better sense of the vision for the set. That means we are far less focused on the tournament scene of *Magic*. I should note that we are very conscious of mechanical themes, as they play a major role in crafting new sets.
 
@@ -104,7 +104,7 @@ So, did it have an impact? Not at all, and very much.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/WB8ggVeXFz.jpg)
+![](https://i.ormos.uk/5a/ac/5aac7a8b5410183aa8c0361b2e9ce544fda9ee922484b50d2440b50f73934444.jpg)
 
 Let me start by defining the term "deciduous," as it's a term I use a lot on [my blog](http://markrosewater.tumblr.com/) and social media. Mechanics that appear (almost) every set are called "evergreen" (things like flying and haste). Deciduous items are those things which aren't used every set but are available to any designer who wants to use them. For example, hybrid mana, split cards, double-faced cards—these are all tools that are available to any set that needs to use them.
 
@@ -112,7 +112,7 @@ On my blog, I noted that Treasure tokens have become deciduous. Why? Well, they'
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/I0Xbaz4OXA.jpg)
+![](https://i.ormos.uk/4c/09/4c0949eb1960690c271299eb5c09abdfb997b2f52b66b5aaa83aace08c167271.jpg)
 
 Here's how reprints tend to work: Vision Design fleshes out a vision for the set and makes a card file (usually with commons and uncommons filled and enough rares and mythic rares to play Sealed or Draft) as a proof of concept demonstrating the basic structure we're envisioning. Vision Design will also take the first pass at all the mechanics in the set. After designing the cards specifically to play up the mechanics and themes, we usually have a bunch of holes which need to get filled in for playtest. Those holes are often filled in with existing cards, usually things we think have the right feel for the set.
 
@@ -122,7 +122,7 @@ Another thing that can happen in vision design or early set design is we put in 
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/YssZdwHlJ2.jpg)
+![](https://i.ormos.uk/d2/e7/d2e76adec425395ecbf3b5fce9757f280f3a3d7d02b4ed91d5b473bd3373f486.jpg)
 
 I often talk about how the most limited resource in the game of *Magic* is names. There are only so many words for certain concepts, meaning that we occasionally have to use the same word even if the two cards are not connected in any way. The case in point here is the word Ascendancy. *Khans of Tarkir* made a rare cycle of enchantments called [\[Clan Name\] Ascendancy](https://web.archive.org/web/20190205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&name=+%5bAscendancy%5d&set=+%5b%22Khans%20of%20Tarkir%22%5d). Each had a converted mana cost of 3 and cost one colored mana for each of the colors in that clan's wedge. Four of the five Ascendancies had two abilities, but [Sultai Ascendancy](https://web.archive.org/web/20190205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Ascendancy) had only one.
 
@@ -134,7 +134,7 @@ That all said, the reason there aren't nine more guild Ascendancies is because t
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/ZKOvvJdggr.jpg)
+![](https://i.ormos.uk/51/51/51514ce19ce5478e67f91fd34d8b6dea638b2dd9a4e3df97d0cc16f960a579f9.jpg)
 
 I think there's some confusion about how *MTG Arena* is impacting current *Magic* design, so I want to take a moment to talk about it. As I often explain, *Magic* is not really one game, but a series of different games each using a shared rules system. *MTG Arena* is just a new way to play *Magic*. In many ways, it's similar to other ways of playing, and, in others, it's different. As it's now one of the ways to play *Magic*, we're sensitive to what those similarities and differences are.
 
@@ -146,19 +146,19 @@ To finally get to your actual question, the Set Design and Play Design teams wor
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/l458Gcmowv.jpg)
+![](https://i.ormos.uk/9e/cc/9ecc363c6aeee3bb42bf46c5546e5ace725517a5dee00ac5a6ee210fa24e4b5b.jpg)
 
 The entire Bolas Arc (*Kaladesh* through *War of the Spark*) was designed as one long story from the very beginning. Many things changed along the way (*Kaladesh* and *Amonkhet* were originally swapped, for example), but the finale was always planned for Ravnica, and the idea of five of the guilds falling to Bolas was also very early. Both Kaya and Dovin were originally created with their ultimate role in Ravnica in mind. (Vraska, Domri, and Ral were already Planeswalkers from Ravnica.) We knew the five Bolas guilds remarkably early on compared to most story elements.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/BtIgmfOYXE.jpg)
+![](https://i.ormos.uk/b6/0e/b60e985779f08ae3a4f549e01ca420a518602c2bc558f57601cda5db54d4ffbe.jpg)
 
 For most *Magic* formats, making cool, exciting *Magic* cards gets the job done. Ravnica has ten guilds. If we design each guild to maximize its feel and give a few new tweaks and twists, players will find new cards to play with. For Commander specifically, we kept an eye on the legendary creatures. Not all of them are designed to maximize Commander (as there are fans of legendary creatures other than Commander players), but most of them were. As I explained above, we're also always looking for ways to expand the colors (white and red) that have proven problematic for Commander in the past. Other than that, we're just making a cool set. That tends to make Commander players happy.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/W9OEHI0mHW.jpg)
+![](https://i.ormos.uk/50/44/50443f54e5c90dd274906af218c68b3ef55b2a2a4453f3ebfe57c815b5c27d05.jpg)
 
 *Magic* turned 25 last year. That means whenever we do something for the first time, I get an email about why it took so long for "Thing X" to happen. Here's the answer I normally give:
 
@@ -178,7 +178,7 @@ So, no great conspiracy. It's just how circumstance works.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/XbMAX09eyN.jpg)
+![](https://i.ormos.uk/db/21/db21423bfb39a689a5e090e17527ffe3dfaf5e0f4ad2e8b62861c2c8076438c8.jpg)
 
 One of the challenges of returning to worlds is finding the right balance between bringing back things players associate with the world and finding new things to explore. As this was the third return to Ravnica, we had two previous trips to mine. That's a lot of material. *Return to Ravnica* block did have guild Charms. Original *Ravnica* block didn't, but on the return, I talked R&D into including them. I enjoy taking popular *Magic* conventions and adding the lens of the guilds.
 
@@ -186,7 +186,7 @@ The reasons we didn't do gold Charms again were a) we'd already done them, so it
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/f3AixkfsCU.jpg)
+![](https://i.ormos.uk/99/be/99be84244376575e4af408a35ebdedee847fb4668cd71d45a3918500282b334d.jpg)
 
 Humor in flavor text is definitely something that's done a lot of ebbing and flowing over the years. Back when I was more involved in flavor text, we tended to do a lot more humorous pieces. We then had a long stretch where there was more focus on tone and story and less on humor. I do think humor is making another upswing. If this is an aspect you enjoy, please let us know because it will increase the chances of doing more humor overall.
 

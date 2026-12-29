@@ -62,7 +62,7 @@ With Thiago Saporito and Willy Edel both picking up three Pro Points this weeken
 Playing first, Damo da Rosa used [Thoughtseize](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to alleviate himself from Heir of the Wilds, and killed [Goblin Rabblemaster](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) with Bile Blight.
 
   
-**![](http://media.wizards.com/2015/events/gpsao15/Finals-Sanchez.jpg)**  
+**![](https://i.ormos.uk/9e/20/9e20693adfa1885aeafb132eba3018f123d9dcb2a8333f7082208bb9578091e4.jpg)**\
 *Maximiliano Ramiro Sanchez contemplates his next move.*
 
 Ashiok, [Nightmare](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) Weaver “milled” [Thunderbreak Regent](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) from the top of Sanchez’s deck, and da Rosa wasted no time putting it into play. This was amusing because Damo da Rosa had yet to find Ojutai or Silumgar, and had to rely on his opponent's dragon to “switch on” both of Silumgar’s Scorn in his hand.
@@ -80,7 +80,7 @@ Sanchez was back against the wall and needed to win the next two games or go hom
 [Boon Satyr](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) jumped to its death via Foul-Tongue Invocation. [Hero's Downfall](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) killed Thunderbreak Regent. Sanchez was having difficulty getting a threat to stick around long enough.
 
   
-**![](http://media.wizards.com/2015/events/gpsao15/Finals-PV.jpg)**  
+**![](https://i.ormos.uk/3e/9e/3e9e2c6f78d635ea2bafc3bb3b2ae021ec15f80542301852a959848767eafe24.jpg)**\
 *Paulo Vitor Damo da Rosa deftly neutralizes all opposing threats.*
 
 [Surrak, the Hunt Caller](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak%2C+the+Hunt+Caller) and a replacement [Thunderbreak Regent](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) hit the board, matched by Damo da Rosa's Dragonlord Ojutai. However, it seemed like the game was over when Damo da Rosa untapped.

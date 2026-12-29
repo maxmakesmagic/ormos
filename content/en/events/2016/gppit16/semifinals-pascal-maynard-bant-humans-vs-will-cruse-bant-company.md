@@ -66,7 +66,7 @@ After they drew their opening hands, Cruse said, “All right, you're keeping? L
 
 **The Games**
 
-**![](http://media.wizards.com/2016/events/gppit16/SF---Maynard-1.jpg)**
+**![](https://i.ormos.uk/af/27/af275f0ad0a9a593c82a42b17f392dd05f396c281248d83516c66cdd61dcc25f.jpg)**
 
 Maynard started with turn-two [Lambholt Pacifist](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Pacifist). Cruse was as-of-yet unperturbed—you could tell by his whistling.
 
@@ -86,7 +86,7 @@ Maynard had it, flashed it, and we were onto the second game.
 
 “Do damage. That's my goal. I'll try for a little bit more from there, but you gotta set reasonable goals.” Cruse had a clear mindset for the second game, and was on the play. So he had a little push.
 
-![](http://media.wizards.com/2016/events/gppit16/SF---Cruse-2.jpg)
+![](https://i.ormos.uk/8b/e8/8be8b8e292b4a5c4e34e28782ded789da57341e24ba024c32d8150db47875e2f.jpg)
 
 Cruse built up his board with [Tireless Tracker](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) and [Sylvan Advocate](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), while negating Maynard's with a [Reflector Mage](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) and [Declaration in Stone](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone). The second game was already better than the first for Cruse. Maynard was now the one playing from behind.
 
@@ -98,7 +98,7 @@ After considering everything, he animated his [Lumbering Falls](https://web.arch
 
 Maynard dug on his turn, losing a Clue, but he found [Ojutai's Command](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%27s+Command) might help him live for just one more turn. As long as Cruse didn't activate [Lumbering Falls](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumbering+Falls) and go in fully again—which of course Cruse did.
 
-![](http://media.wizards.com/2016/events/gppit16/SF---Maynard-2.jpg)
+![](https://i.ormos.uk/1f/e9/1fe9568fbe538d582742ca407f44ffff30e9dd9c1e104d008a340e7d1838da7c.jpg)
 
 “Ok, I have a new goal. It's cast [Collected Company](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) in our match.” Cruse joked. “I hope we can have a real game this time.”
 
@@ -114,7 +114,7 @@ The Québécois pushed in the next turn with more. Cruse was again a step behind
 
 “I achieved my goal,” Cruse said. He smiled. He'd cast a [Collected Company](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company). Sadly, that was the last time in the match he smiled. Though Cruse continued to add creatures, they were only serving as blockers, being fed to the incinerator.
 
-![](http://media.wizards.com/2016/events/gppit16/SF---Cruse-1-%28whistling%29.jpg)
+![](https://i.ormos.uk/e1/83/e183f2c0bc8b2c331523a027a69bd9cee8ce5e46fa9569700971993e0a626eda.jpg)
 
 On Maynard's attack, he sent a 2/2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) into seemingly certain death with six lands. Cruse was tipped off immediately. “This is gonna end in tears, isn't it?”
 

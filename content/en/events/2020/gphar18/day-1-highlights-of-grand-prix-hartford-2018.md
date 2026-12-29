@@ -86,7 +86,7 @@ Ken Yukuhiro made the Top 8 of Pro Tour *Rivals of Ixalan* with the deck, and i
 
 The newest innovating is splashing white for [Lingering Souls](https://web.archive.org/web/20180414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), a card that absolutely turns around many of the deck’s close matchups against decks like Humans and other decks that go wide with creatures, while adding yet another card that plays well out of the graveyard and helps to grind out the lategame.
 
-*![](http://media.wizards.com/2018/events/gphar18/gphar18_hollowtwo.jpg)*
+*![](https://i.ormos.uk/d6/32/d632d1cfe76baa6829c6f5c988c96c05439c29548e2bd54acc2b2166d40b6a73.jpg)*
 
 *With many pros considering it the best deck in the current Modern metagame, [Hollow One](https://web.archive.org/web/20180414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+One) has certainly established itself as the deck to beat heading into the Sunday stretch run.*
 
@@ -94,4 +94,4 @@ The newest innovating is splashing white for [Lingering Souls](https://web.archi
 
 With a capped event full of nearly 2,000 players, there were 13 players who finished Saturday undefeated and will lead the way into Sunday. Congrats to Oliver Tiu, Pat Cox, Lirek Kulik, Chas Hinkle, Kellen Pastore, Gene Friedman, Thomas Smiley, Michael Rapp, Lucas Cruz, Abraham Stein, Frank Skarren, Johnathan Sharp and Erik Smith!
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_d1ud.jpg)
+![](https://i.ormos.uk/03/2b/032b6672a3c3fb0da29b9b40a0cbd0950560e02db5ec255bd522a0c6f6192edc.jpg)

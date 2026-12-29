@@ -139,295 +139,295 @@ But it's Metalcraft Week, and it's fun to see the process behind the scenes, and
 
 (In my brainstorm sheets I start off by summarizing what the ability does.)
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Established** – I liked the idea that metalcraft named the state of having all your gear ready to go. You would get the bonus because you had established a board of sufficient magical complexity, or something. "Established" is boring, though. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Armored** – Cooler, but looks weird next to equipment that actually *are* (flavored as) armor. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Enabled** – Meh. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Activated** – "Activated ability" is already a game term in **Magic**, but I liked the feel of your [Chrome Steed](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed) or whatever getting "activated" by having your artifacts set up. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Energy** – Maybe the permanent turns on because it draws power from the three artifacts. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Powered** – Same idea. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Mirran** – Metalcraft was to go on Mirran-watermarked cards exclusively, and it would have been an interesting way to get the word "Mirran" on several cards, but there are certainly Mirran creatures and spells that don't have the ability. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Mechanical** – I have a string of words here that basically mean the same thing—the idea that the card is powered by, or enabled by, interconnected machinery represented by the three artifacts. There might have been an idea there if we had concepted the art carefully, but really it was a non-starter. There are too many artifacts in the block that actually *are* mechanical—machines, Construct creatures, and the like—for it to make sense to identify Auriok and Drakes and whatnot as "mechanical." 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Engine**
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Automaton**
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Mecha**
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Metallic**
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Metal driven**
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Soulsteel** – Interesting. I believe I was on to something here. I wanted to go in a different direction from the mechanical feel, and get back to the magical nature of this world. It's cool sounding without being too specific about what's going on, meaning it would lend itself to a lot of card concepts. That's a good thing. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Steelsoul** – Playing around with ordering the compound word differently. Shrug. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Mechanized** – Hmm, back to the mechanical flavor. Give it up, Doug, it's not gonna work. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Alloy** – That's a cool idea—that the creature is alloyed with metal and that's why it gets powered up with lots of artifacts around. But again, on a metal world teeming with metal-tinged creatures, the state of being partly metal is not exactly unique. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Empowered** – And this isn't specific enough to artifacts. Sure, the creatures get "empowered" but that could mean a lot of things. And it kind of names the state after you achieve it, rather than the ability of being able to take advantage of it, you know? You could have an "empowered thing" that is not currently empowered. Somewhat confusing. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Steelpowered** – A little more specific to the metal world. Not bad. Kind of long. It would probably be hyphenated if I used good grammar. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Metalcore** – Cool sounding, although maybe too far into "metal band" territory. Makes sense on creatures, but not so much on spells like [Stoic Rebuttal](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Rebuttal) or [Dispense Justice](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispense+Justice). 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Metalwrought** – I like this okay too, and maybe it actually works better on spells. "Wrought" is so irregularly spelled that it might be a bit daunting-looking on the card. Plus there are plenty of things wrought from metal that don't have this ability. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Soulforged** – I see where I was going with this, kind of, but the creatures with this ability are certainly not forged out of souls. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Embellish** – Trying some verbs instead of past participles now. Trying to name the action of "tuning up" your [Chrome Steed](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed) to get +2/+2. "Embellish" is a weird and sort of frilly way to say this, though. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Hone** – Cool! I like that this actually makes sense for metallic things. Looks weird by itself, though. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Polished** – Makes sense in the abstract, but is kind of too specific. Makes sense on an artifact creature, but not on, say, an Auriok. And really weird on a spell. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Chrome** – This was actually worth considering. It's a straightforward, pretty cool word, it has some positive associations of being sleek and shiny and well-made, and it has the residual glow of being connected to the powerful card [Chrome Mox](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) from the first *Mirrodin* block. But it's also an actual kind of metal, and one we sort of associated with blue in the style guide. Still, I like keywords that have some real-world meaning as well as some intriguing generality to them. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Sharpen** – Not awful, but it really sounds like something you're supposed to *do*, rather than describing a state that's either on or off. Sounds like an activated ability. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Sheen** – What does this card have to do with Martin and/or Charlie? 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Luster** – Sounds like a household cleaning agent. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Lustrous** – Sounds like a shampoo commercial. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Burnished** – Sounds like a furniture polish. Was I watching live TV while writing this? 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Patina** – Interesting. With age, your creature gets a lovely patina, and gains some abilities. Not exactly a wow factor, but interesting. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Glow** – I think we would have had to show all the metalcraft creatures glowing, or something. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Forge** – Again, sounds like an activated ability. However ... 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Forged** – ... this sounds better. Of course, there are many artifacts that are forged that don't have this ability, and it's not really true of, say, human beings. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Lacuna** – An experiment with linking the ability to the lacunae, the spots where the mana suns erupted through Mirrodin's surface. This didn't really go anywhere as I couldn't imagine what that relationship might be, or how we could make sense of it over twenty-two cards. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Glistening** – This word is icky. Makes me think of flan and other jiggly desserts. Ew. Texture issues. Ew. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Artifice** – Okay, here we come to it. We're getting to words that point to the general skill of creating things. Feels like the right track. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Mechanism** – Too roboty to go on human creatures. Maybe we'll use this word for something someday, but not for this. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Foundation** – As in, you build a foundation of interconnected artifacts to allow your creature or spell to flourish. A little highfalutin. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Infrastructure** – Ha. This word is dullsville, but it kinda gets at what I'm tryin to get at by this point. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Machina** – When in doubt, make up a word that means what you want it to mean—but try to make sure they aren't already words. This one has some pronunciation-hesitation, though. Mah-CHAI-nah? Or Mah-SHEEN-ah? 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Crafted** – Like Forged, but different. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **\_\_\_craft** – Here I'm just telling myself to consider compound words with "-craft" added to them. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Metalcraft** – ... Like this. I got to metalcraft after, I think, 43 other options? It had a ring to it immediately, but I went on after it. I came back to it because it made sense, told a bit of a story, worked on both creatures and spells, didn't sound particularly color-aligned, was easy to read and pronounce, and just sounded cool. I asked around my team and the Pit, and it tested well with them. It took a long time to get here—sometimes you have to keep pounding away at something to find a good answer. And sometimes the best answer isn't your final one—it may be buried there among your already-brainstormed work. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Apparatus** – Moving on ... I was still considering words for quite a while. This one's not crazy. I like the feel of your "smith" having all of his apparatuses spread out before him, like surgeon's tools. But that feel needs explanation to make sense. A fun word, but maybe too odd to stand on its own. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Tooled** – Er ... no. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Implements** – Still trying to name the "behold all my tools that give me this bonus" quality. Are all the words that mean this such odd words? 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Paraphernalia** – Apparently so. This list is funny. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Rigging** – This sounds like a mountain-climbing word, or something. A Zendikar word, not a Mirrodin one. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Synthesis** – If "synergy" hadn't become such a lame corporate buzzword, I might have considered this. You bring together your three artifacts, and get a synthesis bonus? It kinda works. Doesn't have the punch of metalcraft, though. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Synthesize** – Too "activated ability" sounding. Although I'm intrigued by what an ability called "synthesize" might do. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Assembly** – A dull word, but I see what I was going for. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **-ware** – Hmm, I'm not sure where I was going with this one. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Artismither** – What the? Let this be a lesson to you, folks—not all compound words sound cool.
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Smith** – Funny how a word for something as cool as a "skilled medieval craftsperson" can sound so ordinary. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Reliquary** – This suffers from the fact that [Knight of the Reliquary](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) and [Reliquary Tower](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reliquary+Tower) already beat this word to death. It'll have to take a vacation for a while, until those cards fall out of recent memory. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Relic –** I guess I was considering just the word "relic" for the ability, no compound. A non-starter, considering how I'd probably need to use "relic" in card names. See? See what I did for you, [Relic Putrescence](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+Putrescence)? 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Feretory –** Fun with the thesaurus. It's just another word for reliquary—a place that contains relics. Can you imagine? "Check out this cool new set, featuring the new ability—FERETORY!" 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Regalia** – A kind of strange-looking word, and sort of silly-sounding in your mouth, but pretty right-on meaning-wise. It names the state of having a bunch of useful objects around you. Not bad. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Machinery** – Did I not say this one already? Still don't like the mechanical-sounding angle. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Trappings** – The really dreary way to say "regalia." 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Attire** – Okay, I am clearly on a "clothing" kick here for a while. Sometimes you have to pursue ideas even if they look dumb. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Raiment** – This doesn't work for the keyword, but I like it as a word. I don't think we've ever used this word on a **Magic** card before. Note to self: find a cool spot for this word. Maybe too odd for a keyword, but it could definitely appear in a card name someday. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Vestment** – Sounds like it means "the state of having a vest on." Heh heh. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Vesture** – Fancy. Kinda sounds like a pharmaceutical brand name. That's not a compliment. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Furnished** – I'm trying to say "Equipped" without saying "Equipped." Isn't really working. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Array** – Sounds too much like a computer science word to me, and doesn't sound cool even to those who don't interpret it that way. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Provisions** – Another Zendikar-sounding word. Plus it doesn't work well when used in game play. "I cast [Silver Myr](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr), so now I've got Provisions." Huh? 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Geared** – Better than "provisions." But that isn't saying much. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Gear** – Not bad. It's just too Zendikar, still. And this game has Equipment, which doesn't really have anything to do with this ability, but it sounds like it should. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Primed** – Another one that names the "after" state of achieving the condition, which is weird before you have the condition. And doesn't sound like it has anything to do with artifacts. Not awful, just not great. 
 
-![](http://media.wizards.com/images/magic/daily/stf/stf113_bullet.jpg)
+![](https://i.ormos.uk/75/6f/756f9fe6850d705cfb080e2a614f70b398ec550d77ef75bdcf42cf614ea0f295.jpg)
 
 **Ensemble** – Kinda cool, actually. Sounds like it's about musical instruments or an all-star cast, but at least it sounds like a bringing-together of multiple things to create a harmonious whole. It's nonspecific enough to make sense on multiple cards but conceptually sensible, which are good qualities for a keyword. There's potential there. It doesn't sound like it relates to artifacts, though, and it just didn't have the punch of metalcraft. 
 

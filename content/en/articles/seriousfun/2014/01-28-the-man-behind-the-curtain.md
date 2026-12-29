@@ -95,7 +95,7 @@ The Tournament Organizers (TOs) are just as excited as you are. As someone who i
 
 I realize that most players have no idea what goes on in the background to bring you that smooth experience. Since every TO has slightly different problems to deal with, I can't speak for all of them, but I thought I'd let you know what I do to make my Prerelease happen. Let's throw back the curtain and look at how the wizard performs his tricks!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk04_284_eeeeeek.jpg)  
+![](https://i.ormos.uk/5f/52/5f521a8ffefe1722ea8f2a18667827614709ee116c5e88b1c9452710523a6425.jpg)
 
 Ahh! Wrong curtain!
 
@@ -109,7 +109,7 @@ Will They Come?
 
 The next thing for me is advertising. This is a fairly minimal effort, since I have sold out every Prerelease I've held for years. I send out a mass email to everyone on my email list, letting them know that I'm accepting preregistrations for my Prerelease. The first people to pay get first pick of the event packs, so almost everyone preregisters and gets me a check right away. For *Born of the Gods*, my Prerelease was sold out two days after the mass email was sent, and everyone has already paid. The parents of my players are great about responding quickly. The first time you have to tell your ten-year-old child that he or she isn't in the Prerelease because you forgot to sign up is also the last time. 
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk04_284_prerelease.jpg)  
+![](https://i.ormos.uk/ff/6b/ff6b298ca69d463966f72e84c6adfda3f4938e7027ffa038e1f7656286f1a401.jpg)
 
 Other stores post on their websites, note the event in the store, and/or advertise in other locations. I've seen some amazing flyers for Prereleases. One store produced a card that advertised the Prerelease in the text box, using the art from one of the new cards. There are some inventive TOs! 
 
@@ -127,8 +127,8 @@ As many of you know, the players at my Prerelease tend to be younger. I want the
 
 Something I do that I haven't heard of elsewhere are Consolation boosters.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk04_284_wurmcoil.jpg)  
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk04_284_cards.jpg)  
+![](https://i.ormos.uk/ee/74/ee748ebb754a355a109c7390fb97b4a3f2980ce5796d4ea0cb33de0d1bf8bf26.jpg)\
+![](https://i.ormos.uk/d9/74/d974f3e9e4816a46cc82df9700a9457922a6284e341b5d8382d066417a59652f.jpg)
 
 While the winners of matches get *Born of the Gods* booster packs, the losers receive Consolation boosters. A Consolation booster includes ten commons, three uncommons, a rare card, and a foil card. These cards are randomly picked from the extra cards that my friends and I have and are squeezed into a "penny" sleeve. I try to make sure these cards are older cards that my young player base doesn't already have, so even the players who don't have the most successful day at the Prerelease come away with cards to add to their collection. This batch of Consolation Packs has a foil [Wurmcoil Engine](https://web.archive.org/web/20140128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) and a foil [Steel Hellkite](https://web.archive.org/web/20140128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite), so a couple players will be very happy they lost that round! 
 
@@ -154,11 +154,11 @@ I hope all of you enjoy your Prerelease weekend. Be sure to thank your TO for al
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140128000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140128000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/d9/de/d9dee39340c1dc658c44fc61577d474844a91b5dde7e5c35b47ae251695e364d.png)](https://web.archive.org/web/20140128000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](https://i.ormos.uk/c7/28/c728dcc2b8b938d3c2486c7d9fdfe8b3ad02f9f69fd4e61ab041f724a5ed8bac.png)](https://web.archive.org/web/20140128000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  

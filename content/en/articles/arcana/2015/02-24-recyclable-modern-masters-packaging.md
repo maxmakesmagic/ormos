@@ -67,6 +67,6 @@ What I do mean is that we're exploring a recyclable packaging material for our b
 
 The packaging, the back of which you can see below (we’re not ready to show you the front just yet), is 100% Forest Stewardship Council-certified paperboard, which is a very official sounding way of saying the booster packaging can be recycled just like any other piece of cardboard.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150224_BoosterDeck.jpg)
+![](https://i.ormos.uk/59/fb/59fb5e4777778c94426c8f6cd387be497b52ee2eb7dc538bc641e7288b044f2d.jpg)
 
 We'll only be rolling out this recyclable product in English version of the product. Chinese (Simplified) and Japanese product will be sold in the traditional flow wrap.

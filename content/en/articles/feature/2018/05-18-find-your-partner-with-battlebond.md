@@ -71,7 +71,7 @@ render_recovery: []
 ---
 Welcome to the stadium of Valor's Reach!
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_W6NCRI9vkd.jpg)
+![](https://i.ormos.uk/49/6e/496e9e331178bfa794cc02a804b047a67b8ac6ef9c98306eb02ec9c5fbed98bd.jpg)
 
 Art by: [Richard Wright](https://web.archive.org/web/20180518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRichard%5D+%5BWright%5D)
 
@@ -107,7 +107,7 @@ I think you'll find partner with adds a really great layer to the Two-Headed Gia
 
 And speaking of the draft, go talk to your local concessions goblin in Valor's Reach about the packs you need to play, because *Battlebond* is a little different than normal.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_7GKvrkrx7w.jpg)
+![](https://i.ormos.uk/b8/f7/b8f7e3f3cab476f7c883d8e219017ecaaf91defaab18463693e26fa8361589fc.jpg)
 
 Art by: [Sidharth Chaturvedi](https://web.archive.org/web/20180518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSidharth%5D+%5BChaturvedi%5D)
 
@@ -127,6 +127,6 @@ That's a little taste for today, and I'll have plenty more for you later this mo
 
 I have only one thing left to say until then: hang on!
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_VGJeIlZRpo.jpg)
+![](https://i.ormos.uk/1e/d9/1ed91f224db9b68a5a0224355a21d1b03d24df19423d47bf2423cdd1614f8018.jpg)
 
 Art by: [Zoltan Boros](https://web.archive.org/web/20180518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BZoltan%5D+%5BBoros%5D)

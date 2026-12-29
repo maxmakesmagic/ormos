@@ -74,19 +74,19 @@ It’s not every game that you need to interact with the graveyard. It’s an ev
 
 Starting from the beginning: On *Magic Online*, the exile zone display is controlled from a series of buttons just under the player avatar.
 
-![](http://media.wizards.com/2015/mtgo/10-6-2015_img1.png)
+![](https://i.ormos.uk/df/82/df828e246fb20bb47df7f3a4fb304bd71feaab4d80993808aea0bb12b7214788.png)
 
 From left to right, these buttons control the graveyard, the exile zone (it’s the X!), the revealed cards area, and the effects area. Clicking these buttons toggles the display of each of those zones or areas, and they can be closed or opened at will.
 
 So here’s a few images: the left is the start of this test game, the center is after a few turns have gone by, and after a lot of cards have moved around, I ended up with the situation on the right.
 
-![](http://media.wizards.com/2015/mtgo/10-6-2015_img2.png)![](http://media.wizards.com/2015/mtgo/10-6-2015_img3.png)![](http://media.wizards.com/2015/mtgo/10-6-2015_img4.png)
+![](https://i.ormos.uk/a9/10/a9100aedaf57409623e11cc69dc42132f80ea43e232c14691e3409c7f96ef7f9.png)![](https://i.ormos.uk/d5/9f/d59f22f2872b789f954015825d11c8105296aa8823ebbd710bc808d36515d79b.png)![](https://i.ormos.uk/29/5b/295bb9dd09778bd2ed3feb0692760754a26190e2ae3b3cf6759609c34ec99cbc.png)
 
 I know from the numbers on the buttons how many cards are in each zone: in the last, the player at the top has sixteen cards in her graveyard and twenty-one in exile, while the one on the bottom has three in her graveyard and two in exile.
 
 Now let’s use one of the Processor cards—I pulled up an [Oracle of Dust](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Dust), but it’ll work with any of them—to use up one of those exiled cards.
 
-![](http://media.wizards.com/2015/mtgo/10-6-2015_img5.png)
+![](https://i.ormos.uk/f7/f9/f7f92dfb17132cdca1cba9fd098ed8641c975a216e31ef9994b342ffa51527c2.png)
 
 Two not-new things here: One, the opponent’s exile zone opened up automatically, the same as if I clicked on the X under her avatar. Two, the prompt box clearly says what I’m doing here, and how to do it.
 
@@ -94,7 +94,7 @@ For some time now, these zones have opened up on their own when an interaction i
 
 But now, when I click a Plains to process it…
 
-![](http://media.wizards.com/2015/mtgo/10-6-2015_img6.png)
+![](https://i.ormos.uk/9f/c6/9fc6a86e2b6cdf6a8ca8191ea24c80afcd1e777d5d8041a6d14fabe48cef519f.png)
 
 …the exile zone closes back up. And that’s a new change based on a lot of your feedback. It’s a relatively small but substantial change in the way that the zones operate: when a card is done prompting you to do something in one of those zones, if you didn’t have it open already, it’ll close back up. If you had it open, it’ll stay open. If you didn’t care about seeing the graveyard or exile zone before, the game will respect that decision and close right back up as soon as it’s not needed.
 
@@ -114,7 +114,7 @@ In a world populated by large numbers of small creatures, we decided that was an
 
 So, starting with *Battle for Zendikar*—and previewed on the Community Cup—you’ll see the following while you’re choosing your blockers:
 
-![](http://media.wizards.com/2015/mtgo/10-6-2015_img7.png)
+![](https://i.ormos.uk/11/ba/11bab9d61b5396c2d6c04c5b9fbd46b04d0dfd90f75c9122559cca0c48c6913f.png)
 
 Trying to block illegally, like blocking each attacking Warrior with a single creature after a [Blood-Chin Rager](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Chin+Rager)’s trigger resolves, no longer automatically resets the blocking decisions you’ve made. You can reset them if you want with that button, but it’s up to you. The default behavior now is to show you a helpful error message indicating which of those blocking decisions weren’t legal, so you can change them manually. If it’s an easy change, you can make it yourself without having to redo all the rest of the perfectly legal blocks. If it’s a complicated change, on the other hand, go ahead and Reset Blockers if that’s easier for you.
 
@@ -126,7 +126,7 @@ And if you only have seven power of creatures and no tricks when your opponent s
 
 As both an editor and a designer, my favorite word is “iterate”. I’m always interested in looking for ways to make the game better. Even if it’s small, I’ll take it. Given the increased use of targeting comments (both that you guys have already seen and in upcoming sets!), it’s important to make them as readable as possible. We made a color swap for this text that brings it not only in line with the rest of the client, but is much more readable than the old white-on-transparent-gray text.
 
-![](http://media.wizards.com/2015/mtgo/10-6-2015_img8.png)
+![](https://i.ormos.uk/86/d2/86d20e2c0f4950d948469cb6df7987669e9af28965479201ac9b47da76a6de9a.png)
 
 * * *
 
@@ -142,7 +142,7 @@ Nothing’s ever new and wacky twice, and a one-button solution still saves clic
 
 So much like [The Great Aurora](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora), resolving [Oblivion Sower](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower)’s ability lets you get all the land at once if you’re so inclined. If you need fuel for your processors, though, you can always click the lands individually and leave some of them in exile.
 
-![](http://media.wizards.com/2015/mtgo/10-6-2015_img9.png)
+![](https://i.ormos.uk/62/bc/62bcc429213259969286e9ddca63cd715ab10f245db1e51bf3a4678219b7a9cd.png)
 
 * * *
 

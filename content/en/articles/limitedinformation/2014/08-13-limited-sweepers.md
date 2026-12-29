@@ -59,7 +59,7 @@ Since it's Annihilation Week, I figured it would be a great time to brush up on 
 
 "Wrath" Effects
 
-![](http://media.wizards.com/2014/images/cardart/cardart_wrathofgod_v14.jpg)
+![](https://i.ormos.uk/4e/7f/4e7f1e8b02dc609c541d7e2f298ccb4ed5c73aab240a3fa50689b06bbd772f31.jpg)
 
 [Wrath of God](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) | Art by [Willian Murai](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Willian+Murai%22])
 
@@ -69,7 +69,7 @@ Like all cards in Limited, when we evaluate a wrath effect, we have to weigh the
 
 Down
 
-![](http://media.wizards.com/2014/images/cardart/cardart_ingarrukswake.jpg)
+![](https://i.ormos.uk/4b/7f/4b7feaf9f6f689af5496e495c08fdaa91226600302de777b33b77758bf854187.jpg)
 
 [In Garruk's Wake](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Garruk%27s+Wake) | Art by [Chase Stone](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Chase+Stone%22])
 
@@ -91,7 +91,7 @@ As it turns out, there is!
 
 Up
 
-![](http://media.wizards.com/2014/images/cardart/cardart_masscalcify.jpg)
+![](https://i.ormos.uk/e3/d1/e3d197e5cb37bce8452140b415de6227aa5cac3ab7155403aa5abba5a992256a.jpg)
 
 [Mass Calcify](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mass+Calcify) | Art by [Brandon Kitkouski](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Brandon+Kitkouski%22])
 

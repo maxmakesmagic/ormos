@@ -63,7 +63,7 @@ The Team Unified Standard rounds at the 2018 World *Magic* Cup saw a lot of Golg
 
 # TEAM BELGIUM – CHROMATIC BLACK
 
-![](http://media.wizards.com/2018/events/2018wmc/belgium.jpg)  
+![](https://i.ormos.uk/78/70/78702727af2210fab29b321bf84eba54cbb7e3475b87aeee1d83657db7f60173.jpg)\
 *Team Belgium 2018: (from left) Michael Milis, Michel De Broux, and Pascal Vieren*
 
 <section class="archive-deck" data-deck id="michel_de_brouxs_chromatic_black___world_magic_cup">
@@ -151,7 +151,7 @@ Note that if you'd like to try this deck in an individual Standard tournament, t
 
 # TEAM HUNGARY – GRIXIS DRAGONS
 
-![](http://media.wizards.com/2018/events/2018wmc/hungary.jpg)  
+![](https://i.ormos.uk/d1/d1/d1d132d966afdbc03a0681db0659d337ad8abd5cdc16a9c0b002eab300c19f5c.jpg)\
 *Team Hungary 2018: (from left) Norbert Sárkány, Gabor Kocsis, and Akos Kenyeres*
 
 <section class="archive-deck" data-deck id="akos_kenyeress_grixis_dragons___world_magic_cup">
@@ -243,7 +243,7 @@ The mana base is not perfect, as there are only 20 red sources for [Goblin Chain
 
 # TEAM PANAMA – GOLGARI UNDERGROWTH
 
-![](http://media.wizards.com/2018/events/2018wmc/panama.jpg)  
+![](https://i.ormos.uk/c5/1c/c51cd89fe2021a6574d9e4d2652a70da43358a3e26b313a83ba3988c69bc64f4.jpg)\
 *Team Panama 2018: (from left) Oscar Ramirez, Jorge Tavera, and Jaime Soriano Salazar*
 
 <section class="archive-deck" data-deck id="oscar_ramirezs_golgari_undergrowth___world_magic_cup">
@@ -328,7 +328,7 @@ Oscar Ramirez registered Golgari [Undergrowth](https://web.archive.org/web/20181
 
 # TEAM RUSSIAN FEDERATION – ABZAN EXPLORE
 
-![](http://media.wizards.com/2018/events/2018wmc/russianfederation.jpg)  
+![](https://i.ormos.uk/99/b3/99b32dfbe902ef9661259f998633f73272ec361c07ca07545cbd55cf3298167a.jpg)\
 *Team Russian Federation 2018: (from left) Denis Andreichikov, Evgenii Dushinin, and Dmitriy Butakov*
 
 <section class="archive-deck" data-deck id="dmitry_butakovs_abzan_explore___world_magic_cup">
@@ -410,7 +410,7 @@ The black part of the deck was merely for the six-mana part of [Find // Finality
 
 # TEAM ARGENTINA – MONO-BLUE TEMPO
 
-![](http://media.wizards.com/2018/events/2018wmc/argentina.jpg)  
+![](https://i.ormos.uk/83/e5/83e596ced57608c7158e0d167370941e788b319ecbe07f1a37d5db7b021dfa4a.jpg)\
 *Team Argentina 2018: (from left) Bruno Lomdardelli, Jair Farjat, and Luis Salvatto*
 
 <section class="archive-deck" data-deck id="bruno_lombardellis_mono-blue_tempo___world_magic_cup">
@@ -483,7 +483,7 @@ Bruno Lombardelli was the only player in the World *Magic* Cup who put his faith
 
 # TEAM JAPAN – SELESNYA AGGRO
 
-![](http://media.wizards.com/2018/events/2018wmc/japan.jpg)  
+![](https://i.ormos.uk/13/38/1338021b2c9235653ec29100330374779221fc85108eec2bc4e267ec92cf4e5e.jpg)\
 *Team Japan 2018: (from left) Naoya Nanba, Ken Yukuhiro, and Moriyama Masahide*
 
 <section class="archive-deck" data-deck id="ken_yukuhiros_selesnya_aggro___world_magic_cup">

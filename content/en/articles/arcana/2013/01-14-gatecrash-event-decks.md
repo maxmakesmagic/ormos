@@ -79,7 +79,7 @@ Lay down the law with a martial force led by the zealous Boros Legion. Attack wi
 
 ### Thrive and Thrash
 
-![](http://media.wizards.com/images/magic/daily/arcana/1146_box2b53k6e6e2m.jpg)
+![](https://i.ormos.uk/aa/84/aa845a1843d5324ce574cc5db4cbb433e875fcd3bbb15d37ee031346c3297c65.jpg)
 
 The Simic Combine has no qualms about pushing the limits of life. Take command of its unrestrained ambition to engineer monstrous minions fueled by abundant mana. Let your creations loose at your enemy’s microscopic army. It’s feeding time.
 

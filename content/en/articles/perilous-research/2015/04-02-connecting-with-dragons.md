@@ -75,7 +75,7 @@ I made a Facebook post early last Sunday, where I asked the following: "Who's tr
 
 A few minutes later, my friend, Arthur Lolos, called and told me there was a Standard tournament that he and some friends were going to. I just needed a deck for the new Standard.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordOjutai.jpg)
+![](https://i.ormos.uk/67/39/67393add27cd2f216157b10ef540c41a9efa91404db6285ab48428daabc2e875.jpg)
 
 [Dragonlord Ojutai](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) | Art by Chase Stone
 
@@ -168,7 +168,7 @@ The next round would prove to be more difficult. Ashok Gandhi Chitturi has gone 
 
 In the third round, Arthus Lolos, the friend that loaned me my deck, tried to best me with an aggressive Red deck that had done well at the StarCityGames.com Invitational. Lolos drew quite a few lands and I was able to win a matchup that seemed very difficult for my deck. The life gain from [Foul-Tongue Invocation](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) proved itself to be necessary when winning both games.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FoulTongueInvocation.jpg)
+![](https://i.ormos.uk/05/c6/05c66c11af956cd47c2052503adae6bc1da30181b499f4892775809114e2120a.jpg)
 
 [Foul-Tongue Invocation](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) | Art by Daarken
 
@@ -188,7 +188,7 @@ There were also two Abzan decks. One was more midrange, while the other was aggr
 
 A few points about Ashok's Green-White deck. The deck was aggressive, with inexpensive creatures like [Warden of the First Tree](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree), [Fleecemane Lion](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), and [Heir of the Wilds](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds). [Den Protector](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and [Deathmist Raptor](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) gave the deck a strong late-game angle; and the ability to return [Gods Willing](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing), [Dromoka's Command](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command), and [Valorous Stance](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) from the graveyard proved very powerful in the deck. [Den Protector](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) played nicely with [Boon Satyr](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) to make a very large creature that couldn't be blocked, and [Gods Willing](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) alongside [Valorous Stance](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) ensured it would continue to connect. This deck went on to win the event.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DenProtector.jpg)
+![](https://i.ormos.uk/06/35/06353901412937482463972e6bfd665c92815f55e33b9b1d5aa7bdb3ec52f706.jpg)
 
 [Den Protector](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) | Art by Viktor Titov
 

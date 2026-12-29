@@ -104,7 +104,7 @@ $49.99/€49.99
 
 *   Crimson Bride sleeve (available at purchase)
 
-    ![Crimson Bride MTG Arena sleeve](https://media.wizards.com/2021/images/daily/3qjv4NtnnpM2.png)
+    ![Crimson Bride MTG Arena sleeve](https://i.ormos.uk/a8/cf/a8cf095c15254df101dfac06061564b06d967eb7d08f83749f527a2ea126b9b5.png)
 
 *   50x *Innistrad: Crimson Vow* Store Packs (available at set release)
 *   1x Olivia, Crimson Bride (available at set release)
@@ -116,11 +116,11 @@ $49.99/€49.99
 
 *   Sorin the Mirthless sleeve (available at purchase)
 
-    ![Sorin the Mirthless MTG Arena sleeve](https://media.wizards.com/2021/images/daily/tqYP2uEY9J5a.png)
+    ![Sorin the Mirthless MTG Arena sleeve](https://i.ormos.uk/1d/d2/1dd2b2f1ff4de43a9cff8d6a5f99fabd2cebc4ff0f9fa77fdb43a11062b6a772.png)
 
 *   Blood bat pet
 
-    ![MTG Arena Bloodbat pet](https://media.wizards.com/2021/images/daily/8RxHBg3weTFn.png)
+    ![MTG Arena Bloodbat pet](https://i.ormos.uk/47/2a/472ad8f30e1f17dd139c329d75140c2f18512f18fed06c91c255d783dc9fa6b6.png)
 
 *   [*Innistrad: Crimson Vow* Mastery Pass](/en/articles/mtg-arena/2021/10-28-innistrad-crimson-vow-mastery-details)
 *   3x Player Draft tokens (available at set release)

@@ -70,7 +70,7 @@ The deck is unrelenting, and if the opponent stumbles, there's very little that 
 
 Pei's done a great job of avoiding the nightmare scenarios. "Honestly, \[my friends\] kept trying to come up with a way to go over the top of mirange decks; it didn't seem right to me." So unlike Sylvester Stallone turning his had backwards in an arm-wrestling contest, Pei thought, why not go under them? He's still in contention for the Top 8 right now, as long as he runs as hot in the last couple rounds as he has been.
 
-![](http://media.wizards.com/2014/events/gpla14/Mark%20Jacobson.png)
+![](https://i.ormos.uk/7f/7c/7f7cd61e9f6e08bd17e0b1bf074d64008a5e263e6e8442918df93a16f5b365b8.png)
 
 *Mark Jacobson* 
 
@@ -82,7 +82,7 @@ Mark Jacobson, from Santa Clara, and Andrew Batinich have been on the transforma
 
 "When they hold up mana \[expecting a [Goblin Rabblemaster](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster)\], then end up using [Magma Jet](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) on a 1/1 Goblin token, it feels real good." Jacobson said because of the varying roles that the Outburst and Rabblemaster play, it's easy for Jeskai pilots to misassess their timings and burn spells and just kill themselves. Batinich echoed this statement exactly. 
 
-![](http://media.wizards.com/2014/events/gpla14/Andrew%20Batinich.jpg)
+![](https://i.ormos.uk/36/96/3696dbd25259cb1f1da69ea2139734899c2b55f1fdfbc54ad116b348b83aa3b1.jpg)
 
 *Andrew Batinich* 
 

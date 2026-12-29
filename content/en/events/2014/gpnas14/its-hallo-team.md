@@ -56,7 +56,7 @@ With so much *Magic* to be had, many players have forgotten that this weekend is
 
 Honeycutt is [Dark Depths](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths), Bishop is [Vampire Hexmage](https://web.archive.org/web/20141102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage), and Stark is the Marit Lage token—the combo that made a 20/20 flying indestructible creature as early as the second turn. Together the three-card combo cannot be beat. Well, I mean, they can, as they are currently 4-1. But they've built three solid decks that all fit perfectly with each person's play styles.
 
-![](http://media.wizards.com/2014/events/gpnas14/JR%20Honeycutt%20%28Dark%20Depths%29,%20Ben%20Stark%20%28Marit%20Lage%29,%20Matt%20Bishop%20%28Vampire%20Hexmage%29.jpg)
+![](https://i.ormos.uk/64/e2/64e25884ddd948d88f4566ec1b6948c928447ca6ccad6747f66c4f20dc7df5dc.jpg)
 
 *JR Honeycutt (Dark Depths), Ben Stark (Marit Lage), Matt Bishop (Vampire Hexmage)*
 
@@ -92,7 +92,7 @@ Three-Card Combo are winning *Magic* together, as friends, and with their sweet 
 
 I'd be remiss not to mention Matt Bishop's wife, Jen. Although she's not competing today, she came decked out as Thespian Stage, a fourth combo piece. But rather than a quartet (or a fourtet for the electronic-music inclined), Stark said, "You can just call us a playset."
 
-![](http://media.wizards.com/2014/events/gpnas14/Matt%20Bishop%20%28Vampire%20Hexmage%29%20and%20Jen%20Engquist%20%28Thespian%20Stage%29.jpg)
+![](https://i.ormos.uk/40/cb/40cb253522dd5932a0432f94e11d713a402ee72d2f7381b62f79941ec80ce637.jpg)
 
 *Matt Bishop (Vampire Hexmage) and Jen Engquist (Thespian Stage)*
 

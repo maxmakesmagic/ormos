@@ -63,7 +63,7 @@ render_recovery:
 
 The fun deck he chose for this Grand Prix was Green Devotion with a small splash of red. But that's pretty mainstream and rather a simple deck too, isn't it? "People don't give the deck enough credit," Dickmann protested. "Of course you often just cast creature after creature, but it really is quite hard to play: you need to sequence all your cards correctly, you need to envision where you want to be two turns from now, and often this involves some calculations.
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_devotion_dickmann.jpg)  
+![](https://i.ormos.uk/6d/9e/6d9e27aa392487bb28418a649d9b2f50b47a6d3952befbe554778ac5f89a76e2.jpg)\
 *Patrick Dickmann*
 
 "Also, my version has a few nonstandard cards in it," he continued. "For one thing, I'm running two copies of [Shaman of Forgotten Ways](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Forgotten+Ways). It's a mana accelerator that the control players have to kill; that's awesome!"

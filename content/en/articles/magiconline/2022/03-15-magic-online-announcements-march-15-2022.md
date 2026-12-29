@@ -101,7 +101,7 @@ Check in weekly for the latest updates!
 
 All-Access Weeks are back! From March 23 to April 6, the Mythic Event Token will be available in the *Magic Online* Store and will allow players to play with almost every card on *Magic Online*.
 
-![](https://media.wizards.com/2022/images/daily/MTGO-Mythic_Generic.png)
+![](https://i.ormos.uk/11/11/11116dbe1ba99dce0d753683031f45180d245bffc82a93c22c17894fd5d4b8f9.png)
 
 To use the Mythic Event Token, simply purchase it in the *Magic Online* store and enter a game or event. No cards will be added to your collection, but you'll be able to play with a deck even if you don't have all the cards in your collection. In fact, you don't need any!
 

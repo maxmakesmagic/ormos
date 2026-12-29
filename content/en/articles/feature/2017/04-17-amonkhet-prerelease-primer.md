@@ -138,17 +138,17 @@ You're all set! Now it's time to actually go and open up some of those cards!
 
 When you head into the Prerelease and sit down to play, you'll be handed this thing of beauty! Check out the sweet deck box for this time around.
 
-![](http://media.wizards.com/2017/images/daily/SBjMa1SCbX.png)
+![](https://i.ormos.uk/eb/64/eb6473f2ac5d52415181f84df8ea3fa499da423cb1cde638d833a42d05531023.png)
 
 Ah, gorgeous, right?
 
 You'll find a couple things inside. For example, this lovely "lazotep" spindown D20 that's a bit different than your standard fare:
 
-![](http://media.wizards.com/2017/images/daily/nwFBYEN479.png)
+![](https://i.ormos.uk/27/52/275247ac91600266fd7e4295beddebf910a6e9ad5152d64b876134fc166de52c.png)
 
 And, very importantly, you'll also get one of these. Feast your eyes on the card that describes the Five Trials of Amonkhet!
 
-![](http://media.wizards.com/2017/images/daily/43qIOu7Q6L.png)
+![](https://i.ormos.uk/4a/b3/4ab3e4784c7001cd19342ea955a44f12d296c4abfd01294d73a0e988bd6a2628.png)
 
 Hey, look at that, you can complete the Trial of Strength just by playing in the event! That was easy. Prepare to cross that one off! Your reward for this is already included in your prerelease box: that is the lovely "lazotep" spindown D20 we mentioned earlier.
 
@@ -202,7 +202,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed Deck. You don
 *   5 mana: 3 creatures
 *   6+ mana: 1–2 creatures
 
-![](http://media.wizards.com/2016/images/daily/sealed-curve.png)
+![](https://i.ormos.uk/69/18/6918e7a212384a6bca350ea897f7a32c7bc390d4b65fbcf563bb12ecdb719127.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

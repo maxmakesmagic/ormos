@@ -84,7 +84,7 @@ Teferi walked out to the beach before dawn, to where he could see Zhalfir reflec
 
 If you stood in the right place on the shoreline, if the weather was just the right balance between overcast and bright sunlight, the ghost of Zhalfir's coastline was visible. The translucent gleaming towers and domes floated as if on clouds above the sea.
 
-![Art by Chris Rahn](https://media.wizards.com/2018/images/daily/c4rd4rt_4iI8DkY1fG.jpg)
+![Art by Chris Rahn](https://i.ormos.uk/42/df/42df3f5c1a9ffc9db0bdb4b74efaa3bf47fb2669ba5981d852a57096dff41a7c.jpg)
 
 [Zhalfirin Void](https://web.archive.org/web/20180425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhalfirin+Void) | Art by [Chase Stone](https://web.archive.org/web/20180425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -104,7 +104,7 @@ Teferi wasn't sure why Zhalfir had been so much on his mind since he'd given up 
 
 *It's not as if you can do anything about it*, he told himself, weary with this internal argument. His Planeswalker spark had been needed to repair Shiv's time rift to prevent devastating destruction, and he had no power now to return Zhalfir.
 
-![Teferi, Mage of Zhalfir](https://media.wizards.com/2018/images/daily/cardart_TSP_Teferi-Mage-of-Zhalfir.jpg)
+![Teferi, Mage of Zhalfir](https://i.ormos.uk/71/e9/71e95ddca34b8e90d0e050497e2b17f3a4a280fdbc2e0815c2ed942dc18fbc52.jpg)
 
 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20180425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir) | Art by [D. Alexander Gregory & Jeremy Jarvis](https://web.archive.org/web/20180425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=%7C%5B%22D.%20Alexander%20Gregory%22%5D%7C%5B%22D.%20Alexander%20Gregory%20%26%20Jeremy%20Jarvis%22%5D%7C%5B%22Jeremy%20Jarvis%22%5D)
 
@@ -168,7 +168,7 @@ Subira said, "Not well. This was the first time he traveled on my caravan." She 
 
 Kwende shook his head a little. "We had traveled together for a time, before we joined up with the caravan to come here."
 
-![Art by Viktor Titov](https://media.wizards.com/2018/images/daily/c4rd4r7_vDGFbXOojk.jpg)
+![Art by Viktor Titov](https://i.ormos.uk/a0/db/a0db73d132e3cb522ae08c2d2f3744467d88881b6ff13ea1ccc9b7e3dcf67c36.jpg)
 
 [Excavation Elephant](https://web.archive.org/web/20180425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Excavation+Elephant) | Art by [Viktor Titov](https://web.archive.org/web/20180425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 
@@ -236,7 +236,7 @@ They eyed each other for a long moment. Subira didn't seem appalled by the idea 
 
 Subira's brow furrowed. "But would they send only one assassin? I think you're far more dangerous than that."
 
-![Art by Zack Stella](https://media.wizards.com/2018/images/daily/c4rd4r7_SOLexcLqCw.jpg)
+![Art by Zack Stella](https://i.ormos.uk/7f/bc/7fbcff698098ab2fda02194c79db6acc97a2e2b2f07b484ad80e3fcbf0e48492.jpg)
 
 [Teferi, Timebender](https://web.archive.org/web/20180425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Timebender) | Art by [Zack Stella](https://web.archive.org/web/20180425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -280,7 +280,7 @@ It was too large, too diffuse. "No, I'm going to have to think of something else
 
 He strode forward away from the others, to the edge of the shelf of rock. He lifted his staff to give himself an anchor and hoped he had estimated the distance correctly.
 
-![Art by Tommy Arnold](https://media.wizards.com/2018/images/daily/c4rd4r7_0RJL1cJ96g.jpg)
+![Art by Tommy Arnold](https://i.ormos.uk/bc/45/bc45e2829326c980c57e9755e91e55c92ecd880799882b2eeb8245a13562510f.jpg)
 
 [Syncopate](https://web.archive.org/web/20180425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) | Art by [Tommy Arnold](https://web.archive.org/web/20180425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tommy%20Arnold%22%5D)
 
@@ -296,7 +296,7 @@ Subira leaned over him and shook his shoulder. "Are you all right?"
 
 Teferi took a breath to answer and choked on sand. Subira hauled him into a sitting position and pounded him on the back until he could breathe. He wiped watering eyes and lifted his head to see the caravan grounds still intact, though tents, wagons, and agitated animals were covered with a layer of dust. People staggered around coughing and flailing, and those who had fled slowly returned, clearly amazed at their survival. The town looked in better shape, where confused inhabitants gathered on the rooftops and in the windows and doorways of the houses built back against the cliffs.
 
-![Art by Cliff Childs](https://media.wizards.com/2018/images/daily/c4rd4r7_9v4CuQ0OiN.jpg)
+![Art by Cliff Childs](https://i.ormos.uk/7c/eb/7ceba0c7829d053f1dbc097ae60d2c114e751050c377da797bec2a5ed560ef0b.jpg)
 
 [Sulfur Falls](https://web.archive.org/web/20180425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Falls) | Art by [Cliff Childs](https://web.archive.org/web/20180425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cliff%20Childs%22%5D)
 
@@ -332,7 +332,7 @@ The sword swing came out of nowhere and Teferi flung himself sideways. He hit th
 
 Kwende recovered and drew two long knives, their blades gleaming with crystal. Teferi held his staff out like a man about to cast a devastating time spell, but he knew he had maybe one or two minor efforts left in him before he collapsed entirely. "Why are you doing this?" he demanded.
 
-![Art by Daarken](https://media.wizards.com/2018/images/daily/c4rd4r7_9CleBJNchb.jpg)
+![Art by Daarken](https://i.ormos.uk/b7/0f/b70f536d8b77a6aae334370c1214e6b4c0972792360bf18ebdc87760c7a1f9e2.jpg)
 
 [Kwende, Pride of Femeref](https://web.archive.org/web/20180425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kwende%2C+Pride+of+Femeref) | Art by [Daarken](https://web.archive.org/web/20180425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -398,7 +398,7 @@ Teferi slumped back against the seat, giving the thought serious consideration. 
 
 A few years ago, Subira had found someone else to run her caravan, and she had settled down with Teferi in this town near one of their old routes, long enough to have Niambi. She had gone back to her caravan now, visiting regularly as Teferi raised their daughter.
 
-![Art by Titus Lunter](https://media.wizards.com/2018/images/daily/c4rd4r7_RLagRAC4Fn.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/19/26/1926ab823f2674ce8c0da1be6fc5e8ccff4e022cf59a2a4341c943b2e3b394db.jpg)
 
 [Adventurous Impulse](https://web.archive.org/web/20180425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventurous+Impulse) | Art by [Titus Lunter](https://web.archive.org/web/20180425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 

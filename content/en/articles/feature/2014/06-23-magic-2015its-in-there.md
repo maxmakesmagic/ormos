@@ -65,7 +65,7 @@ Sometimes you just have to throw it all in.
 
 When you are on the hook to make content until the End of Days, as we here in *Magic: The Gathering* R&D like to imagine we are tasked to, there is a lot of pressure not to burn through ideas too quickly. "Do we really need to make one of those with flying?" the cautious among us may ask. "After all, that's precious design space we may be able to leverage better in the 2037 block."
 
-![](http://media.wizards.com/images/magic/daily/features/2014/09strd1dde_forsythe20140623_01.jpg)
+![](https://i.ormos.uk/f6/9e/f69ed06e343d003bb176085510994b144811b58008df2b92f6a0f43ae3e2c8c6.jpg)
 
 Art by [Phill Simmer](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Phill%20Simmer%22%5D)
 
@@ -83,7 +83,7 @@ It makes sense not to overwhelm potential new players. Each additional thing new
 
 At the same time, we've learned over the years that stripping the game down to its simplest parts does not make for a compelling experience. Sure, it's easier to learn, if that's your only goal, but it's a lot harder to *love*. [Eager Cadet](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eager+Cadet) versus [Grizzly Bears](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears), while elegant, is a pretty bad way to introduce someone to *Magic*. "So we just look at which number is bigger?" the learner might ask after such an initiation. No, my friend! This game is rich and deep and mind-blowing in ways you could never imagine! Our introductory experiences need to be as tantalizing as they are simple, hinting at depth and possibility and promises of hours—years!—of thought-provoking fun.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/09strd1dde_forsythe20140623_02.jpg)
+![](https://i.ormos.uk/e0/89/e0894fbf10e05a450a8194ebaa9e96c14e8cbe73d7cb14c7dbd16b818228f123.jpg)
 
 Art by [Jason Felix](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason%20Felix%22%5D)
 
@@ -103,7 +103,7 @@ Back in 2012, long before we had any inkling of what M15 was going to look like,
 
 With the help of Mike Gills, a member of our brand team who was incredibly well-connected in the greater gaming world, I came up with the plan for letting game designers and other prominent members of the gaming community put the mark on M15. You can read Shawn Main's upcoming in-depth look at that process and the cards it generated next week, but suffice to say I'm thrilled with the level of quirkiness that experiment added to the set.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/09strd1dde_forsythe20140623_03.jpg)
+![](https://i.ormos.uk/bc/65/bc65ea403ca29effc14aaf5c26e0cc22ed81048284dbd9d0cdd32bd3d8823c58.jpg)
 
 Art by [David Palumbo](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22David%20Palumbo%22%5D)
 
@@ -127,7 +127,7 @@ Like M11, M12, and M13, we wanted to include a returning keyword to give the set
 
 Early in design, we identified what the story was we wanted to tell in *Magic 2015*—*Duels of the Planeswalkers* —that of the corrupted [Garruk Wildspeaker](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) hunting Planeswalkers—and decided to echo it in *Magic 2015 Core Set* by highlighting the key characters and locations you'd encounter in the story campaign.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/09strd1dde_forsythe20140623_04.jpg)
+![](https://i.ormos.uk/96/88/9688bff758aa455850ead80f57c986a2ba4347d4bcac705c7e8ce5a06e04780f.jpg)
 
 Art by [Jung Park](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jung%20Park%22%5D)
 
@@ -153,7 +153,7 @@ What? Weren't Slivers M14's thing? Yes, they were, but I didn't want people who 
 
 Speaking of mythic rares, we hadn't tried a cycle of tightly statted mythic rare creatures since the second go-around of the Titans in M12. Titans were awesome for sure, but they didn't do their job terribly well, making many Constructed matches about racing to get them into play, and causing us to print even more absurd six-drops like [Wurmcoil Engine](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) and [Consecrated Sphinx](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx) just to compete with them. What would slightly more appropriately powered Titans look like?
 
-![](http://media.wizards.com/images/magic/daily/features/2014/09strd1dde_forsythe20140623_05.jpg)
+![](https://i.ormos.uk/cd/e1/cde1f6f317388b18d91587221e184e7685ca8b8f4fbf834c4345ead1b1664f0b.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Raymond%20Swanland%22%5D)
 

@@ -74,7 +74,7 @@ render_recovery: []
 
 *Rivulets of black oil dripped down their cheeks. Red sinew crept over their bodies like the vines of an invasive plant. Reaching. Grasping. Stringing together pale, jagged plates. Their expressions had transformed, too—mouths hung open with broad, too happy grins underneath hungry eyes.* Join us*, they urged without words.* Be one with us*. The celebration was no longer about Errant and Parnesse. It was now for the twisted union of all of them, condensing into the singularity of one being.*
 
-![](https://media.wizards.com/2023/images/daily/3PVqWYvCZtdh.png)
+![](https://i.ormos.uk/18/6a/186ae5e63e46f620d81ba17e70a386bcc69003ee78ae2cf1c6d26f2b51ee0dde.png)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20230327000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aurore%20Folny%22])
 
@@ -216,7 +216,7 @@ Throwing the blanket aside, Errant was on her feet. Out the door and into a narr
 
 It wasn't odd to encounter people she'd never met among the resistance. But Errant had never seen an angel in the flesh, only their statues that stood as bitter monuments to a better time in New Capenna's history. The long-ago stewards of New Capenna had returned at last. Far too little, far too late, most likely. Two iridescent wings extended from the woman's back, arcing gracefully around her shoulders and framing her in a faint, mother-of-pearl glow.
 
-![](https://media.wizards.com/2023/images/daily/GBxIQHUO2aQl.png)
+![](https://i.ormos.uk/6d/99/6d990e6a2cb222962d371eb36051b0e8c6548eaf25a66ac634126639aac02320.png)
 
 Art by: [Aaron J. Riley](https://web.archive.org/web/20230327000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aaron%20J.%20Riley%22])
 
@@ -382,7 +382,7 @@ She landed on a balcony, rolled, and picked up speed again with two long steps b
 
 Halo-paint went everywhere. The beasts scattered, roaring in pain. Errant hadn't realized just how satisfying coloring those white, unblemished surfaces would be. This fight would be her masterpiece—the great mark she'd leave on New Capenna.
 
-![](https://media.wizards.com/2023/images/daily/oomjTO5HC0b7.png)
+![](https://i.ormos.uk/d6/37/d637b00b5770013ff9ca4b2ff08eb025d9230705fc5200bfc73918cf2f569bcc.png)
 
 Art by: [Olivier Bernard](https://web.archive.org/web/20230327000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Olivier%20Bernard%22])
 

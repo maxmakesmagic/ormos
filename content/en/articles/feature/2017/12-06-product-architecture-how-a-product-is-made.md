@@ -80,7 +80,7 @@ And today's topic is something I directly work on, day in and day out: building 
 
 Today, we're going to be following along with the creation of what you all now know as *Explorers of Ixalan*!
 
-![](https://media.wizards.com/2017/images/daily/yc05EKw2Qd.png)
+![](https://i.ormos.uk/b3/e6/b3e6b2a8ce575bbd244718086443f94916cacb949922a4054f6330144824c55a.png)
 
 This new experience combines *Magic* with a bit of a board-game element, as you uncover tiles for special effects. It's probably not like much you've seen before, and it's a good blueprint for what doing something new looks like. You can learn all about it [here](https://web.archive.org/web/20171206000000/https://magic.wizards.com/en/products/explorers-ixalan). It may be worth taking a quick look at what's inside before going forward, if you don't already know.
 
@@ -116,7 +116,7 @@ We did one of these with *Amonkhet*. How many of you can guess what it was?
 
 Here's your answer:
 
-![](http://media.wizards.com/2017/images/daily/X4aEhWQxxy.png)
+![](https://i.ormos.uk/d0/ce/d0ce5541764708369cf2e0fdda5b6333742f749be851e74a25cf1301f42480ab.png)
 
 *Archenemy: Nicol Bolas* was the first product in the Annex lineup. *Explorers of Ixalan*—or, as it was known, "Ham Annex"—would be the second. ("Ham" being the code name for *Ixalan*.)
 
@@ -212,7 +212,7 @@ Since we knew that we were going to need something for Ham Annex, pre-work had b
 
 But it was *Magic* designer Peter Lee who really cracked the nut of combining hexagonal tiles with mana payments and achievements. Once that system was discovered, the floodgates opened—and good thing, too, because it was about time to present the R&D request document to Strike Force!
 
-![](https://media.wizards.com/2017/images/daily/F4Q6aLfHDR.png)
+![](https://i.ormos.uk/90/2e/902e26ac2163ee9bd6eba65658d287c45d635fac7f5d7bdb351a6887a47a9391.png)
 
 If the vision document provides the canvas for R&D to paint on, the R&D request document provides the paints. This serves as a guide to what is going to be in the product. And while removing things from the list is possible after this is presented, adding things can be much harder.
 
@@ -290,7 +290,7 @@ Not to get too far ahead of ourselves here, but I do want to address this quickl
 
 Additionally, the game used so many +1/+1 counters that it made sense to include them as components. So in the final version we were able to get 36 +1/+1 counters into the product, at the cost of the four d20s, which we thought players would likely have around or replace with other available ways to track their life totals.
 
-![](https://media.wizards.com/2017/images/daily/HPoONba8NR.png)
+![](https://i.ormos.uk/3c/04/3c041b92db1744df87409f34468655a2786ef6daa80851c6dfc4484b5a87f115.png)
 
 And that's why what you see differs slightly from the original document.
 

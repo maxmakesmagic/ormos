@@ -80,7 +80,7 @@ While I learned the game—and received a handful of cards—from my friend at s
 
 I looked over the booster packs and recognized the names of sets I'd been playing with: *Mirage*, *Visions*, *Fifth Edition*. But it was a larger package that caught my eye. It was purple, with a mean-looking dragon looking back at me underneath a radical set name: *Tempest*.
 
-![Tempest Starter Deck](https://media.wizards.com/2021/images/daily/3rRGNAdE55.png)
+![Tempest Starter Deck](https://i.ormos.uk/50/de/50de414303e736bcbd4fa296086fa8b47476e20780234aa97812cc7713d88716.png)
 
 That box of *Magic* cards was called a "Starter Deck" and sounded *exactly* like what I was doing. I can vividly recall the moment I pulled the wrapper off the box, becoming more engrossed as I read every page of the included "storybook" that pulled me into [the journey of the *Weatherlight* crew on the plane of Rath](/en/articles/arcana/2015/04-30-tempest-storyboard).
 

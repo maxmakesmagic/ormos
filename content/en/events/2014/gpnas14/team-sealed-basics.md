@@ -70,7 +70,7 @@ This format truly rewards being able to play as a cohesive team.
 
 So there are already strategic play wrinkles, but the sealed format in itself adds s additional deck-construction strategy changes. Each team receives twelve booster packs, and has one hour to build three separate decks from the conglomerated pool. This includes assigning sideboard cards to individual decks as well.
 
-![](http://media.wizards.com/2014/events/gpnas14/Josh%20Utter-Leyton,%20Josh%20Cho,%20Gerry%20Thompson.jpg)
+![](https://i.ormos.uk/e6/87/e687ed5aca6f0b9e121a447142c9cc56284b60e2a842c78e6cbd6e34558e850a.jpg)
 
 *Josh Utter-Leyton, Josh Cho, Gerry Thompson* 
 

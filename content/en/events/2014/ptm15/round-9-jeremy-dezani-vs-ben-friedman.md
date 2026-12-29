@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Jeremy Dezani inches closer, round by round, to becoming a Player of the Year title, a garnish on a tremendous year of *Magic* accomplishment for the quiet French player.  His opponent, Baltimore's Ben Friedman, looks to break into the Top 25 with a strong Day 2.  As both players entered Day 2 with just a single loss, the dream of taking down the tournament was still vividly alive.
 
-![](http://media.wizards.com/2014/events/ptm15/r9_dezani_friedman.jpg)
+![](https://i.ormos.uk/3a/2d/3a2d71ae510f66218c58870161c059d548a5ce7478fe3efb9f653a5592be96ad.jpg)
 
 *No. 2 Ranked Player Jeremy Dezani is very close to achieving Player of the Year, but he'll need a few more wins to clinch it. Ben Friedman is looking to stop his big run, with his eyes on a Top 25.*
 
@@ -64,7 +64,7 @@ Jeremy Dezani inches closer, round by round, to becoming a Player of the Year ti
   
  After a quiet period of sideboarding, it was Friedman's turn to play first, and Friedman's turn to show off the power of his archetype.  The first play of the game was a [Necromancer's Assistant](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromancer%27s+Assistant), a card whose self-mill ability is an important part of powering the Green-Black graveyard-recursion deck's engine.  This time, it plunked a [Netcaster Spider](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Netcaster+Spider) and a [Hunt the Weak](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) into the 'yard.  The following turn, Friedman bounced the 3/1 with [Invasive Species](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Species), and Dezani had seen enough: Statue of Denial countered the [Necromancer's Assistant](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromancer%27s+Assistant).  Dezani made a [Master of Predicaments](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Predicaments), which failed to survive an encounter with [Flesh to Dust](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh+to+Dust), won some small-creature combat with [Crowd's Favor](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crowd%27s+Favor), and after a restock with [Divination](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination), must have been feeling pretty okay about his army of [Goblin Roughrider](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Roughrider) and [Bronze Sable](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable) against his opponent's empty board.
 
-![](http://media.wizards.com/2014/events/ptm15/r9_dezani.jpg)
+![](https://i.ormos.uk/fe/c0/fec07a2e8a813e5b594cccb73c07e6a79c33fb1ac252c343c1a692dc17c1d645.jpg)
 
 *Jeremy Dezani has kept cool in all seasons and situations over the last year.*
 

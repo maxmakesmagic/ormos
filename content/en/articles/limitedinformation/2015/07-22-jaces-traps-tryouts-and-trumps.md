@@ -67,7 +67,7 @@ I even resolved a [Talent of the Telepath](https://web.archive.org/web/201507220
 
 As it turned out, it performed about as badly as possible and I probably lost at least one game because I had it in my deck. But onward I trudged in the name of science!
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Talent-of-the-Telepath.jpg)
+![](https://i.ormos.uk/fd/48/fd48d82a9f194a94be2aea1c300c5c6f82833b9f5cf3e1bbbe8e237c119b01f1.jpg)
 
 [Talent of the Telepath](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talent+of+the+Telepath) | Art by [Peter Mohrbacher](https://web.archive.org/web/20150722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter%20Mohrbacher%22%5d)
 

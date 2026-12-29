@@ -86,7 +86,7 @@ render_recovery: []
 
 "But she's far from it! I won't believe it until I see it myself."
 
-![Voldaren Estate](https://media.wizards.com/2021/images/daily/TkKslc1bWE.jpg)
+![Voldaren Estate](https://i.ormos.uk/d5/d2/d5d232cd33af4c22d4958ece442382e60fcf9282795256f0ecdd2c128a417d8d.jpg)
 
 Voldaren Estate | Art by: [Richard Wright](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Richard%20Wright%22%5D)
 
@@ -136,7 +136,7 @@ Silence rolls over the grand hall like a crimson tide as all eyes land on the da
 
 Olivia Voldaren has finally arrived.
 
-![Olivia, Crimson Bride](https://media.wizards.com/2021/images/daily/kecQb7w1WA.jpg)
+![Olivia, Crimson Bride](https://i.ormos.uk/af/0f/af0ff604906a38f07ab9571ce953f71a12e12bf877970e99fe6668147e0b683d.jpg)
 
 Olivia, Crimson Bride | Art by: [Anna Steinbauer](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 
@@ -166,7 +166,7 @@ That's her usual routine. It *usually* works. Tonight, as she tries to walk past
 
 Adeline stifles a laugh, which almost makes the whole thing worth it. Chandra hasn't heard her laugh in a while. With some bitterness, she glances to the towering guards on either side of the gate. It isn't their fault *directly*, but they are part of the problem.
 
-![By Invitation Only](https://media.wizards.com/2021/images/daily/KdnUw8bYGC.jpg)
+![By Invitation Only](https://i.ormos.uk/d9/c9/d9c9e283af1632abcef1f7554c65c83a2875ae176bebf66a3738f5f0f51fc034.jpg)
 
 By Invitation Only | Art by: [Micah Epstein](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Micah%20Epstein%22%5D)
 
@@ -352,7 +352,7 @@ Olivia snaps her fingers. One of the thralls hands her an ornate knife.
 
 The daggers shift then, the crowd's attention now on Olivia. With a small flourish, she rakes the knife across her arm. Old blood, potent blood, blood dark as the night around them, drips onto Edgar Markov's coffin.
 
-![](https://media.wizards.com/2021/images/daily/9ilPeaxj1V.jpg)
+![](https://i.ormos.uk/29/29/292940fc11a7e8716cbd35994908722b0e0f2583ddb5f5a711042dad2639ed84.jpg)
 
 Art by: [Volkan Baga](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Volkan%20Baga%22%5D)
 
@@ -412,7 +412,7 @@ Sorin strains to remember his grandfather smiling like this before now. It's bea
 
 He takes her hand. For long, horrible moments, he drinks the blood from her wrist. Only after this does he rise from the coffin.
 
-![Edgar's Awakening](https://media.wizards.com/2021/images/daily/hr3zWf7ods.jpg)
+![Edgar's Awakening](https://i.ormos.uk/83/6a/836ac92d93e14ab57dff245da7e14fb8fb4081461e1c5f7a439cd65ddacf5b5f.jpg)
 
 Edgar's Awakening | Art by: [Joshua Raphael](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Joshua%20Raphael%22%5D)
 

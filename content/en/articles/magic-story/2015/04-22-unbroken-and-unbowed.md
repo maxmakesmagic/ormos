@@ -88,7 +88,7 @@ Zurgo was alive, but changed. Sarkhan's hated enemy was dead—more than dead, b
 
 Ugin was alive, but dormant, locked away by Sarkhan's own actions. His life force still pulsed at the heart of a hedron prison, sustaining the storms that birthed the dragons. The magnificent dragon elders of the old era seemed to have lived as well, risen from glorious beasts to holders of the reins of power.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Plains_252.jpg)
+![](https://i.ormos.uk/ab/96/ab9695648f0cf09d14d17de8b946117b07a80e952a9d56d5afc1d7de065809c0.jpg)
 
 [Plains](https://web.archive.org/web/20150422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394651) | Art by [Florian de Gesincourt](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian%20de%20Gesincourt%22%5d)
 
@@ -108,7 +108,7 @@ The canyon came into view as the sun reached its zenith. Blind to the sky above 
 
 A ghostly dragon, trailing blue-white mist, dove toward him from above, veering off at the last moment. A wave of heat washed over him, fire without flame. Ugin! The blast of heat hardly singed his scaled skin and the ghost-dragon never touched him physically. It hovered a few body-lengths away, serene but menacing. It had no scent at all.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ScionofUgin.jpg)
+![](https://i.ormos.uk/4b/7b/4b7b0714ea08828755684e1fe27973ea3d963a6484c5ce5d77fb049425d5225f.jpg)
 
 [Scion of Ugin](https://web.archive.org/web/20150422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Ugin) | Art by [Cliff Childs](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff%20Childs%22%5d)
 
@@ -120,7 +120,7 @@ He flew out over the canyon, looking for any sign of the ghostly dragons. The gr
 
 Sarkhan transformed as he dropped, landing lightly on the field of hedron rubble with human feet as his wings shrank and folded away.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SarkhanUnbroken.png)
+![](https://i.ormos.uk/14/18/1418a1a6058f15ee46bd9114e1a9e27ad2cd9c28d6a045cd08f24b510970da59.png)
 
 [Sarkhan Unbroken](https://web.archive.org/web/20150422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Unbroken) | Art by [Aleksi Briclot](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi%20Briclot%22%5d)
 
@@ -150,7 +150,7 @@ Sarkhan gaped.
 
 Ugin drew himself up to his full height and glared forty feet down at Sarkhan.
 
-![](http://media.wizards.com/2015/images/daily/cardart_UgintheSpiritDragonFRF.jpg)
+![](https://i.ormos.uk/14/25/1425467e80d95c5b3eff54afd2f6eec19b08952b3549d6eac03595901b16411f.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391948) | Art by [Raymond Swanland](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond%20Swanland%22%5d)
 
@@ -180,7 +180,7 @@ Ugin was impassive.
 
 "…Nicol Bolas," said Sarkhan miserably.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CruelUltimatum.jpg)
+![](https://i.ormos.uk/e7/11/e711950cac9932d9bf19ea44e69a714584ffd316b8622f5b6c266f1e678d1b48.jpg)
 
 [Cruel Ultimatum](https://web.archive.org/web/20150422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=376288) | Art by [Todd Lockwood](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd%20Lockwood%22%5d)
 
@@ -226,7 +226,7 @@ Ugin turned back to Sarkhan and nodded.
 
 "Dying, speaking to me, sending me back…" said Sarkhan. "You truly remember none of these things?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_TormentingVoice.jpg)
+![](https://i.ormos.uk/9f/2f/9f2fe82a245fab0735920c6bff1d8a71bef74becec1f871e390163164b3a2ef1.jpg)
 
 [Tormenting Voice](https://web.archive.org/web/20150422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386701) | Art by [Volkan Baga](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan%20Baga%22%5d)
 
@@ -244,7 +244,7 @@ Sarkhan shook his head. Confusion reigned; the companion in his head had not bee
 
 "Then in this world's history, I was never born," said Sarkhan. Understanding dawned. "I sprang from the sky one day…like a dragon."
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonTempest.jpg)
+![](https://i.ormos.uk/d7/ec/d7ec8fac8914e4315a4eaa191eb113094685b1ec24c2e8c7337b96499d1f5948.jpg)
 
 [Dragon Tempest](https://web.archive.org/web/20150422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Tempest) | Art by [Willian Murai](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian%20Murai%22%5d)
 
@@ -304,7 +304,7 @@ Sarkhan weighed his options…and decided on the truth, no matter that it sounde
 
 "Secret histories," she said. "About a dragon-man, a sar-khan, who came from something called the Unwritten—a spiritual vision of the future that an ancient clan called the Temur wrote about. They say the sar-khan raved about a world with no dragons. He saved Ugin, then vanished back into the Unwritten. I didn't credit the story, not in its details. But…it's true, then? The Unwritten, the khans, all of it?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_LearnfromthePast.jpg)
+![](https://i.ormos.uk/55/86/5586f95abe18316ae656f09f6a934401bbae488f52a3feeb417eb0b813a2e370.jpg)
 
 [Learn from the Past](https://web.archive.org/web/20150422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Learn+from+the+Past) | Art by [Chase Stone](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase%20Stone%22%5d)
 
@@ -332,7 +332,7 @@ Narset's eyes widened.
 
 "Planeswalker," said Sarkhan. "That's what we're called. There are very few of us. But between you, me, and Ugin, there are three in this valley right now."
 
-![](http://media.wizards.com/2015/images/daily/cardart_NarsetTranscendent.jpg)
+![](https://i.ormos.uk/db/16/db16a70bb207d6033538ecc58758cd8a812ad7f489e13a91eb070df6256378a1.jpg)
 
 [Narset Transcendent](https://web.archive.org/web/20150422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset+Transcendent) | Art by [Magali Villeneuve](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali%20Villeneuve%22%5d)
 

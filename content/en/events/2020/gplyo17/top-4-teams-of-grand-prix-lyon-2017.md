@@ -58,7 +58,7 @@ After fourteen rounds, with a total of 627 others eliminated, only four teams of
 
 ### Marcus Hensing / Kasper Nielsen / Alexander Pasgaard
 
-![](http://media.wizards.com/2017/events/gplyo17/gplyo17_Profile_Pasgaard-Nielsen-Hensing.jpg)  
+![](https://i.ormos.uk/df/e0/dfe0bb211664dc188bac846e36174e661b2ae79262e94b1b080a5b7255d8e21f.jpg)\
 *Left to right: Marcus Hensing, Kasper Nielsen, Alexander Pasgaard*
 
 * * *
@@ -143,7 +143,7 @@ Being Danish and playing [Belligerent Brontodon](https://web.archive.org/web/201
 
 ### Thomas Enevoldsen / Christoffer Larsen / Michael Bonde
 
-![](http://media.wizards.com/2017/events/gplyo17/gplyo17_Profile_Enevoldsen-Larsen-Bonde.jpg)  
+![](https://i.ormos.uk/0a/49/0a494d6b06cb5add8873138076e1816faf5311684b426eee9ce77eb802aaaaf6.jpg)\
 *Left to right: Thomas Enevoldsen, Christoffer Larsen, Michael Bonde*
 
 * * *
@@ -228,7 +228,7 @@ Play with your friends and have fun! Often Magic is individuals with different p
 
 ### Mats Ellingsen / Sveinung Bjørnerud / Andreas Ganz
 
-![](http://media.wizards.com/2017/events/gplyo17/gplyo17_Profile_Ellingsen-Bjornerud-Ganz.jpg)  
+![](https://i.ormos.uk/f4/5a/f45a5218e24a713bbda74be0e8d242b1036befa10220c67ce01ebf6dad76fa82.jpg)\
 *Left to right: Mats Ellingsen, Sveinung Bjørnerud, Andreas Ganz*
 
 * * *
@@ -313,7 +313,7 @@ Try to maximize the best cards in your pool while identifying subtle synergies t
 
 ### Corrado De Sio / Jacopo Bartollini / Eli Gammaitoni
 
-![](http://media.wizards.com/2017/events/gplyo17/gplyo17_Profile_Sio-Bartollini-Gammaitoni.jpg)  
+![](https://i.ormos.uk/13/90/139099f3954347fe028af44b0612f4ce448f206c1ce9cdda9c7c667837a4c060.jpg)\
 *Left to right: Corrado De Sio, Jacopo Bartollini, Eli Gammaitoni*
 
 * * *

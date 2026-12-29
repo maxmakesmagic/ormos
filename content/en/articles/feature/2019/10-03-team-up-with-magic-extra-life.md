@@ -71,7 +71,7 @@ Here's how:
 
 Creators or groups of up to six creators can create Extra Life teams and join the *Magic: The Gathering* Extra Life Super Team. From October 2, 2019 to 11:59 p.m. PT on November 2, 2019, each team will rally their community and compete against other teams to raise the most money. The eight teams that raise the most for Extra Life will earn an *MTG Arena* premium card style for the card [Inspiring Veteran](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiring+Veteran).
 
-![Inspiring Veteran premium card style](https://media.wizards.com/2019/images/daily/EMkHl6SKv4.png)
+![Inspiring Veteran premium card style](https://i.ormos.uk/c6/cc/c6cc34ebb0a45fb21d612aa3cda1ed1a95139e603467f336ab8bac479ccedd0b.png)
 
 The top eight teams will receive the following number of codes distributed evenly among all team members to give out to their community as they see fit.
 
@@ -152,7 +152,7 @@ When you're ready to activate it, go back to "My Extensions" in your Creator Das
 
 *Ponies: The Galloping* is a limited product release, with all the proceeds directed to Seattle Children's Hospital. The product includes three silver-bordered *Magic: The Gathering* cards featuring signature characters from *My Little Pony*. From October 22 to November 5, the product will be available on HasbroPulse.com.
 
-![](https://media.wizards.com/2019/images/daily/3ABpKypdmH.png)![](https://media.wizards.com/2019/images/daily/YfxKjvUP2J.png)
+![](https://i.ormos.uk/83/b4/83b4bdfaba8df94f15bd48b1e7d5d80060b1c5d5d2701437a8f13eeeb09556f9.png)![](https://i.ormos.uk/4c/fb/4cfb69914feec1dd45bbcbbd3cd8bbf5e7d47aa6e23f6ad65c3996f50de44391.png)
 
 **If I have questions, who should I reach out to?**
 

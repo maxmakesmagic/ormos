@@ -87,7 +87,7 @@ We're borrowing the same broad format of having everyone in the league play one 
 
 Vintage Super League is also starting a new season next week. VSL will run on Tuesday nights at 6 p.m. PT while CSL runs on Thursdays. Next Tuesday's kickoff show for season five of VSL will actually be the beginning of a qualifier tournament to determine which new players get to join the league. We had a five-way tie for last place in season four, so there are five spots up for grabs. Here are the twelve players who will each be trying to win one of the seats:
 
-![](http://media.wizards.com/2016/images/daily/MD20160420_Season-V.jpg)
+![](https://i.ormos.uk/85/28/85282c008a4e8313cb058d86187f5726cd4cfe5de28869964ff51684e1530cf8.jpg)
 
 With [Lodestone Golem](https://web.archive.org/web/20160420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Golem) just added to the Vintage restricted list, it will be really interesting to see what decks people are going to show up with as they attempt to join me, Luis Scott-Vargas, David Ochoa, Eric Froehlich, and Rich Shay in the league.
 

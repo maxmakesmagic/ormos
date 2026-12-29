@@ -44,7 +44,7 @@ archive_source:
   sha256: 78bbc6e5f9459da0b451ea2d75ea1dca733afcbc73cff723d730b55eeabdb457
 render_recovery: []
 ---
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Top8_1Takisaka.jpg)
+![](https://i.ormos.uk/b3/c0/b3c0614750d2928762ee6d4e4909d4bc226f6ecd71a7f349be23f46fe0a0f38a.jpg)
 
 **Name:** Toru Takisaka
 
@@ -78,7 +78,7 @@ The metagame was as I had expected.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Top8_2Shiota.jpg)
+![](https://i.ormos.uk/70/3b/703b88625564d3d2990fa2f1f954fbf07f674c4424520cd2441af0e26e1e4101.jpg)
 
 **Name:** Akihiko Shiota
 
@@ -114,7 +114,7 @@ Plains
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Top8_3Ishikawa.jpg)
+![](https://i.ormos.uk/31/14/31143e9a1e57487d4f19d89c52c66eac7d231c49ad2d6008f0b87715ea4f5718.jpg)
 
 **Name:** Takahiro Ishikawa
 
@@ -148,7 +148,7 @@ My opponent played [Phyrexian Metamorph](https://web.archive.org/web/20181201000
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Top8_4Kaga2.jpg)
+![](https://i.ormos.uk/07/e3/07e3673ec4efe0ff787494275cde4fb2d8a99c65b8f18db1ac79703b79400e24.jpg)
 
 **Name:** Hiroyuki Kaga
 
@@ -180,7 +180,7 @@ A [Stoneforge Mystic](https://web.archive.org/web/20181201000000/https://gathere
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Top8_5Tsumura.jpg)
+![](https://i.ormos.uk/80/3c/803c144e75d5e6b0328831cd9eba3cf4ccd4da99b4363e4e239d35b2259b9623.jpg)
 
 **Name:** Kenji Tsumura
 
@@ -214,7 +214,7 @@ The match against my buddy, Hirosawa!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Top8_6Yanagisawa.jpg)
+![](https://i.ormos.uk/1c/d8/1cd8a985d1e9b221e7f4938b01e5c240d6607f66ee8a47456d31d884059a5c6c.jpg)
 
 **Name:** Yuta Yanagisawa
 
@@ -244,7 +244,7 @@ My opponent played [Wasteland](https://web.archive.org/web/20181201000000/https:
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Top8_7Kakumae.jpg)
+![](https://i.ormos.uk/4d/33/4d33a20fdd592b67a4aa2d772557e8d10c9b5e7abe7a5a750731bf3eae298f0d.jpg)
 
 **Name:** Teruya Kakumae
 
@@ -276,7 +276,7 @@ Not sure.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Top8_8Hirosawa.jpg)
+![](https://i.ormos.uk/91/22/9122c43bc279e9b6670a5ace1c6c28e33d10f8bcf874c318f5f8723c0218c84c.jpg)
 
 **Name:** Yuuya Hirosawa
 

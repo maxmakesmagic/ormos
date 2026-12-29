@@ -56,22 +56,22 @@ render_recovery: []
 
 There are plenty of cool combos in *Khans of Tarkir* Limited. After playing with the set for several months, many of them have become well known, but I asked some of the pros in attendance today what stood out for them.
 
-![](http://media.wizards.com/2015/events/gpshi15/QQ-Lee-Shi-Tian.jpg)  
+![](https://i.ormos.uk/ab/60/ab60ada7c24d2f55103f5d32350469080814b849a5c2ff8a0ab42da7623e5032.jpg)\
 **No. 9 Lee Shi Tian:** [Alpine Grizzly](https://web.archive.org/web/20150110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly) plus [Dragonscale Boon](https://web.archive.org/web/20150110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon). They always block the 4/2 with a morph, and then you have a 6/4 left standing.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpshi15/QQ-Shota-Yasooka.jpg)  
+![](https://i.ormos.uk/7a/25/7a255688908b412dfba4de68f36d16bbae0cad090fe7ddb596d2d05100c4db18.jpg)\
 **Pro Tour Charleston 2006 winner Shota Yasooka:** [Armament Corps](https://web.archive.org/web/20150110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armament+Corps) plus [Abzan Falconer](https://web.archive.org/web/20150110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer). You can suddenly fly over with all of your creatures.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpshi15/QQ-Ivan-Floch.jpg)  
+![](https://i.ormos.uk/03/5a/035a4c044617d0e676ee91d2d874c396f8be5101a8f84728af6637ff67087734.jpg)\
 **No. 2 Ivan Floch:** [Kin-Tree Invocation](https://web.archive.org/web/20150110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Invocation) plus [Archers' Parapet](https://web.archive.org/web/20150110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archers%27+Parapet). It’s a cheap 5/5.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpshi15/QQ-Yuuki-Ichikawa.jpg)  
+![](https://i.ormos.uk/76/49/7649f6f2bd4dba0325586416a6111a421bed1729bf0385900654052e45e3ee25.jpg)\
 **No. 23 Yuuki Ichikawa:** [Secret Plans](https://web.archive.org/web/20150110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secret+Plans) plus [Monastery Flock](https://web.archive.org/web/20150110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Flock). The morphs with a cheap unmorph cost are best with the enchantment.
 
 *   [Complete coverage of Grand Prix Shizuoka](https://web.archive.org/web/20150110000000/https://magic.wizards.com/node/326306)

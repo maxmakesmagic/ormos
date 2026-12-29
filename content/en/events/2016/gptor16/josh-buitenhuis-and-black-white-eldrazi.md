@@ -63,7 +63,7 @@ A player's first big tournament comes with mixed expectations. On the one hand y
 
 To say that Buitenhuis is newer to the game than his record suggests would be understating things. He's only been playing Magic for a year, hopping on board during Dragons of Tarkir. An eight-year veteran of the Yu-Gi-Oh scene, he's relied on his experience with that game to make up for his novice status. However, he's quick to point out that it's only a leg up on general principles, and that he still has a lot to learn.
 
-![](http://media.wizards.com/2016/events/gptor16/gptor16_article_buitenhuis.jpg)  
+![](https://i.ormos.uk/d9/c8/d9c863156b4fa628bc285f28da77f40a461655832ba9f2cce2650fdd38cb2934.jpg)\
 *Josh Buitenhuis*
 
 His deck this weekend is Black-White Control, harnessing the powers of Eldrazi and planeswalkers. I asked what drew him to this design. “There are a lot of powerful Exile effects in these colors, especially [Anguished Unmaking](https://web.archive.org/web/20160501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anguished+Unmaking). I think hand disruption is in a really good place, [Thought-Knot Seer](https://web.archive.org/web/20160501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) and [Transgress the Mind](https://web.archive.org/web/20160501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) are both great. I'm playing the most powerful planeswalkers, and I get to play [Secure the Wastes](https://web.archive.org/web/20160501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes), which I think is the best card in the format right now.”

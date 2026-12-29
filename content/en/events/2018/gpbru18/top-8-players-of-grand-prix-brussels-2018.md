@@ -56,7 +56,7 @@ After fifteen rounds of Standard, with a total of 1,101 others eliminated, only 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbru18/t8_wafo-tapa.jpg)
+![](https://i.ormos.uk/47/17/4717eab46e43c00b1886b9b3bc1d96c9ac5e8295e8e5af104e9c8a5197535831.jpg)
 
 **Name:** Guillaume Wafo-Tapa
 
@@ -84,7 +84,7 @@ See the previous answer.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbru18/t8_fagiolo.jpg)
+![](https://i.ormos.uk/fc/9c/fc9c3beee1ba9f9737e2c7a45c96b15ce1a8a1a9056cd7df7314761891f39368.jpg)
 
 **Name:** Giordano Fagiolo
 
@@ -112,7 +112,7 @@ Mono-Red. A friend recommended it after seeing that my Green-White Cats didn't w
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbru18/t8_huschenbeth.jpg)
+![](https://i.ormos.uk/32/9d/329d6cdf4faf3a7e30400b779324cca9f501c5c4e58b2d346bb297d252d7b9e3.jpg)
 
 **Name:** Arne Huschenbeth
 
@@ -140,7 +140,7 @@ Esper Dragons. It beats up Red-Black and Turbo Fog and has game against every ot
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbru18/t8_gutierrez.jpg)
+![](https://i.ormos.uk/34/d2/34d268d4ccb3d0130aa93ca4b2a0571b0785f0759006b89f545f62902a02e462.jpg)
 
 **Name:** Nils Gutiérrez von Porat
 
@@ -168,7 +168,7 @@ Sultai [God-Pharaoh's Gift](https://web.archive.org/web/20180812000000/https://g
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbru18/t8_mechin.jpg)
+![](https://i.ormos.uk/98/ba/98babfc97edeceb09398b1ede67f5d9c95cef1655a7366c0bb817c4b06b2c52c.jpg)
 
 **Name:** Thomas Mechin
 
@@ -196,7 +196,7 @@ I play Turbo Fog! I think it's well positioned and my friend Pierre built a grea
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbru18/t8_dezani.jpg)
+![](https://i.ormos.uk/b7/a1/b7a13f720125ff2b98bed6e55f1725d6b47c05e0821e1f009bf844d483fd8f74.jpg)
 
 **Name:** Jérémy Dezani
 
@@ -224,7 +224,7 @@ Esper. Deck looked great but needed some improvements to be able to beat Fog.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbru18/t8_papadopoulos.jpg)
+![](https://i.ormos.uk/1a/23/1a2374216b7fe0025a3eb94c9221c537b3233ce44d37eb4e168070ea3e27a911.jpg)
 
 **Name:** Panagiotis Papadopoulos
 
@@ -252,7 +252,7 @@ The fourth Phoenix. If it is good preboard why not have one extra in the side?
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbru18/t8_gordon-brown.jpg)
+![](https://i.ormos.uk/fc/4d/fc4d556e4118b14513d70d8491778527af40a560e997ea1732b6c2938f72d3eb.jpg)
 
 **Name:** Alexander Gordon-Brown
 

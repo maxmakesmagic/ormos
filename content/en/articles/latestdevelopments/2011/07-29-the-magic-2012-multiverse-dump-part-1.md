@@ -100,7 +100,7 @@ Here's your cast of characters for today.
 >  Tabak: Matt Tabak, **Magic** editor  
 >  TML: Tom LaPille, ***Magic** 2012* lead developer
 
-![](http://media.wizards.com/images/magic/daily/ld/ld153_card01a.jpg)![](http://media.wizards.com/images/magic/daily/ld/ld153_card01b.jpg)
+![](https://i.ormos.uk/2d/d9/2dd98f9109b961f72ca785bd9fe19ae1d06c4de551661210d7ccc3b485e18e2d.jpg)![](https://i.ormos.uk/f9/45/f945205d8a550a130403f4aea3049098fb76be2aee2b91bb191e323a14587c1c.jpg)
 
 ***Magic** 2012* lead designer Mark Globus created an aura subtheme in ***Magic** 2012*. He was also bored with [Holy Strength](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Strength) and [Unholy Strength](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Strength), and his design handoff included a more powerful and splashy pair of cards to replace them. The design handoff version of this card, though, gained you only 1 life when it entered the battlefield, to mirror [Dark Favor](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Favor)'s 1 life loss, and gave a bonus of +1/+4 to mirror [Dark Favor](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Favor)'s +4/+1. Power is stronger than toughness, so I thought this card needed a little more juice.
 
@@ -113,8 +113,8 @@ Here's your cast of characters for today.
 
 [Dark Favor](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Favor) proved too good at +4/+1, so I moved it to +3/+1 instead. [Divine Favor](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Favor) had to change to match it, so it went back down to +1/+3 and 3 life, where we printed it.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld153_darkFavor.jpg)  
-![](http://media.wizards.com/images/magic/daily/ld/ld153_card02a.jpg)![](http://media.wizards.com/images/magic/daily/ld/ld153_card02b.jpg)
+![](https://i.ormos.uk/3e/86/3e866e9ea233a07717c0978b5cefa4a6391f465d60f2c39a4cc26ec96f58f126.jpg)\
+![](https://i.ormos.uk/22/ef/22ef7c0f95f6dc59e7179e5827d6c6b483c147130ccd254f861f1e2736309143.jpg)![](https://i.ormos.uk/e6/75/e675a79bf525dcb28f9d8b40ec9cf945468b098c39290830ff5e61db80965150.jpg)
 
 [Grand Abolisher](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Abolisher)'s intent was never in question. However, its actual words changed quite a bit. Here's where it started:
 
@@ -140,7 +140,7 @@ Del Laugel, our crack senior editor, was ready with an astute and terrifying ans
 
 Attention from the templating team is a little scary, as it means that your cards are liable to change under your feet. In classic **Magic** developer tradition, I just changed my card to dodge the issue instead. It now turns off mana artifacts, but leaves lands—the most likely source of mana—alone.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld153_card03a.jpg)![](http://media.wizards.com/images/magic/daily/ld/ld153_card03b.jpg)
+![](https://i.ormos.uk/1d/69/1d698daff7e565db708c7643d7e06cd08e7b390ecb61a061f345a7d7f3458006.jpg)![](https://i.ormos.uk/21/92/219205b490eea57b2ecb7773d85cfe3706faab9ac3a67bd15c38988ae213be0c.jpg)
 
 [Phantasmal Bear](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Bear) started out life the same way it was printed.
 
@@ -165,7 +165,7 @@ Well, almost everyone. Some people still had issues, but I just pretended to not
 > MJ 6/10: strange that blue gets a 2 power 1 drop, but green doesn't.  
 >  TML 6/16/2010: What two power one drop? I don't see anything... :)
 
-![](http://media.wizards.com/images/magic/daily/ld/ld153_card04a.jpg)![](http://media.wizards.com/images/magic/daily/ld/ld153_card04b.jpg)
+![](https://i.ormos.uk/aa/da/aadab730292f5ee71ae31f579dd281eff39531b714c5ee803004f283d7c062e8.jpg)![](https://i.ormos.uk/30/02/3002b673fa5898d587b329cc1baa3688831fb0bd9d64c5114344d1a6f59b6fa4.jpg)
 
 [Chasm Drake](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chasm+Drake), to you, likely looks like just another **Magic** card. When I look at it, I groan a little inside, as it was the common in the set that I struggled the most with.
 
@@ -191,7 +191,7 @@ This being **Magic** Ramp;D, though, we couldn't stop without one final snarky c
 
 > Tabak 11/30: I just want to go on record as hating the Bears, but I'll let this go.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld153_card05a.jpg)![](http://media.wizards.com/images/magic/daily/ld/ld153_card05b.jpg)
+![](https://i.ormos.uk/6c/5e/6c5e1c6d2bdda4dfe4faabbc5c82a793406e8e8958a664bbc19d4ddabfb8822c.jpg)![](https://i.ormos.uk/16/67/16679fcd9b630e8331ed2dadbbc7baefd47988d91a42ccfc3f6160d8ff43522b.jpg)
 
 Three Ramp;D members disagree.
 

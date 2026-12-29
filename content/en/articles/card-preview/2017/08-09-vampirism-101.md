@@ -64,7 +64,7 @@ Welcome to Vampire Day! As the lead developer of *Commander (2017 Edition)*, I w
 
 **Bryan Hawley** (Lead)
 
-![](http://media.wizards.com/2017/images/daily/CP20170809_Hawley.png)
+![](https://i.ormos.uk/35/33/35336e6cc44d6b2a4a418da9756e55c40efd0b908ce27e7be83b66b569931dc2.png)
 
 That's me! At the time *Commander 2017* was in design, I was member of development, but with the inception of Play Design, I'm now working on that team. Gavin mentioned in his article earlier this week that he was fresh off lead designing *Archenemy: Nicol Bolas*. Coincidentally, I was fresh off lead developing *Archenemy: Nicol Bolas*! There was a period of about nine months where Gavin and I led design and development respectively of the same products, and Jules Robins was on all our teams.
 
@@ -74,7 +74,7 @@ For *Commander* products, we typically assign one deck to each team member to bu
 
 **Jules Robins**
 
-![](http://media.wizards.com/2017/images/daily/CP20170809_Robbins.png)
+![](https://i.ormos.uk/19/6b/196bdffd3c24564389b12fbe975e939f5c0f47b1719e1c87a41a268337ef9552.png)
 
 At the time of this team, Jules was still a relatively recent addition to *Magic* R&D, and he was an incredibly awesome person to have around. He was the carryover from the design team, so aside from his usual contributions in designing sweet cards and helping build and rebuild decks, he was also someone who could speak to the context and the "why" of decisions the design team made. This sort of voice is very helpful because, while development does at times deviate from original intent or revise goals that aren't working out, it's important that we don't do that without realizing we're deviating.
 
@@ -84,7 +84,7 @@ Jules was the master of Vampires, so in addition to today being Vampires Day, yo
 
 **Glenn Jones**
 
-![](http://media.wizards.com/2017/images/daily/CP20170809_Jones.png)
+![](https://i.ormos.uk/d2/26/d2267d09a6fb83cdaf038240f4b7607ca96d0cdef2cbac6d62c3a0f8a2443a05.png)
 
 Glenn is one of our illustrious editors, and especially on this type of team I'm a huge proponent of having an editor on my teams whenever I can get one. Glenn is an avid Commander player and skilled deck builder, and he also has a keen eye for simplicity and clean designs. Aside from his excellent work designing and refining the Wizards deck, I leaned on Glenn heavily to guide me on whether there was a clean implementation of a card that did what I wanted. This type of input is especially valuable in multiplayer-pointed products because often the words needed to describe an effect become so nonsensical that it's not worth pursuing the idea—and knowing that ahead of time keeps designs on a good track throughout.
 
@@ -94,7 +94,7 @@ As a tricksy mage and lover of difficult problems, Glenn was our resident master
 
 **Mark Globus**
 
-![](http://media.wizards.com/2017/images/daily/CP20170809_Globus.png)
+![](https://i.ormos.uk/4e/ed/4eed8afe863a63f0298b6c1214327bbc8de00a6c4917bedd83925d32ec3d3708.png)
 
 Mark Globus is a long-time veteran of *Magic* R&D, currently playing the part of a product architect and general-purpose font of wisdom. His day job is leading discussions about the macro-level direction for *Magic*, but he's also an avid Commander player and is particularly good at asking the right questions of design leads to make sure they're thinking about the right things, which is always an incredibly valuable asset to a team.
 

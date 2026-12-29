@@ -72,7 +72,7 @@ Finding his way to the Pro Tour *Dragon's Maze* finals, it might not take long f
 
 Whether by inches or by miles, the little differences between the Esper lists manned by former World Champion Makihito Mihara and relative newcomer Dusty Ochoa (no relation to David Ochoa) played a big role in Ochoa's 3-2 semifinal victory.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/sf_mihara_ochoa.jpg)  
+![](https://i.ormos.uk/d8/15/d815acae5d15ef2aa7bfb1414ef001a6a0917800bcec1855a178059edeea4ee1.jpg)\
 *Dusty Ochoa was able to stave off former World Champion Makihito Mihara 3-2 in the Esper Control Semifinal mirror match.* 
 
  
@@ -87,7 +87,7 @@ What matters are the control-mirror breakers that Mihara thought would let him g
 
 The removal also gave him a way to fight the [Nightveil Specter](https://web.archive.org/web/20130519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter)s in Mihara's sideboard. Though they never made an appearance, Ochoa was ready to fight over them if need be.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/sf_mihara.jpg)  
+![](https://i.ormos.uk/a6/de/a6ded84aa386e19b7026ea065237f8f74683b8ed5a7ec01f0b68cb3598df5e30.jpg)\
 *Mihara's Esper deck had enough early creatures that justified his opponent keeping in some removal after sideboarding.* 
 
  
@@ -102,7 +102,7 @@ Mihara also got aggressive again in the penultimate game, but did so with a rela
 
 But that's when Ochoa's counterspell advantaged started showing. In both the fourth and fifth game, Ochoa was able to battle with his back against the wall by countering just about everything in sight while gaining significant advantages from both Jace and [Sphinx's Revelation](https://web.archive.org/web/20130519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). Eventually, [Ætherling](https://web.archive.org/web/20130519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling)s showed up to do what they do.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/sf_ochoa.jpg)  
+![](https://i.ormos.uk/65/5f/655f5ed1deb5ee9453a00877cd9040fe6b79aab8d9f3b3aedd5335fb1e11972d.jpg)\
 *Ochoa's extra lands and countermagic gave him the resources needed to fight over the key cards in the Esper versus Esper matchup.* 
 
  

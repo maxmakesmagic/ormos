@@ -137,7 +137,7 @@ There were six of us there that night. Six players is just about the worst numbe
 
 Many times, we have opted to do three-way Two-Headed Giant games, but the problems you have with three-player games are there when there are only three teams. Sometimes, one team dominates and two other teams just aren't enough to stop it from happening. Sometimes, two teams end up battling, while the third team waits, building its resources until one of the other teams dies, leaving the remaining team spent and easy pickings.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf241_edric.jpg) 
+![](https://i.ormos.uk/90/8d/908d41e4d9115d2970b540c881be5c4a849a25cba2631ef7896c9628a099b008.png)
 
   
 
@@ -368,9 +368,9 @@ See you next week with a *Dragon's Maze* preview card!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/34/73/347328f66bffbdde1fe683201f4a65da6e30303a4b7bf473827e196b3f6d296e.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130402000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130402000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig) 
+[![](https://i.ormos.uk/64/40/6440694adb8ea0012bb1ec3193d43d43dfaafee8d41ea0b7a14f2563c4638912.jpg)](https://web.archive.org/web/20130402000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](https://i.ormos.uk/ca/3a/ca3a38cfcd067c0c81d2c94852517ce6ef6b833d1fe0abe32a41e9e5e08eb14f.jpg)](https://web.archive.org/web/20130402000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig)
 
   
   
@@ -379,7 +379,7 @@ See you next week with a *Dragon's Maze* preview card!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/30/de303f5e23ab1533d90a63a6fb60455b9ef4ba14f45027f9cf33a63f9da81942.jpg)
 
  
 

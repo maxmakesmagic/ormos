@@ -127,7 +127,7 @@ While mono-red and black-red decks are the most popular decks on *Magic Online*,
 
 Here are the win rates of the most popular decks on *Magic Online* Competitive Leagues, taken as a snapshot from mid-June. While these numbers can fluctuate from week to week as the metagame churns, they're representative of the ranges we've been seeing over time. Note that the decks are automatically clustered by archetype through a computer algorithm, not manually categorized.
 
-![](https://media.wizards.com/2018/images/daily/Ch9Wc1DOUE.jpg)
+![](https://i.ormos.uk/ab/6e/ab6eb9eceff1ec25f452f576cfd2322a9d463e6091f7abdc105be4e63aa8a752.jpg)
 
 Monitoring these win rates and populations over time, we continue to see a shifting metagame even post–Pro Tour. Usually when the most winning decks aren't the most played decks, it's an indication that the metagame hasn't settled into an equilibrium state. At Grand Prix Pittsburgh and Singapore, we saw Top 8s with at least six distinct archetypes in the Top 8. White-Blue Gift, green Steel Leaf variants, Jeskai Control, Black-Green Snake, and others remain viable and important parts of the metagame.
 

@@ -98,7 +98,7 @@ Normally when playing a Team Limited event, our goal is to make sure each player
 
 We could want a pair of aggressive decks or a pair of control decks. We want to avoid having one aggressive deck and one control deck. Both teammates should be working toward the same goal.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Tandem-Tactics.jpg)
+![](https://i.ormos.uk/4e/d2/4ed24ace2f0b691bdbb2806b49c64d0dcff1208f2b461b509f0a03484b267283.jpg)
 
 [Tandem Tactics](https://web.archive.org/web/20160114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tandem+Tactics) | Art by [David Gaillet](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David+Gaillet%22%5d)
 
@@ -148,7 +148,7 @@ These situations give us a chance to accrue a big advantage that's often enough 
 
 Always discourage a teammate from using instant-speed spot removal unless it's absolutely necessary or wildly profitable.
 
-![](http://media.wizards.com/2016/images/daily/WAYS20160114_blowout.png)  
+![](https://i.ormos.uk/07/86/078640cefc8db6bed851d18ee76755aed7f54da6382a106017d7e676ff4a144f.png)\
 *Blowouts like these are why instant-speed spot removal can be the key to winning or losing.*
 
 1.  Use deductive reasoning to figure out what tricks the opponents have. The chattiness of the format gives us a chance to figure out what cards or actions are important to our opponents. Try to think about what they could have based on their actions and conversation and use that information to play around their trick or set them up for failure.

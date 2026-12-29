@@ -65,7 +65,7 @@ What would it be like to go back in time and play Limited?
 
 Normally, when we think about time travel, we think of going way back in time. Or way forward. I've always been partial to going way back in time because you know what's there, and it would even feel foreign to you at the time. If you go too far forward in time, you could accidentally find yourself in a post-apocalyptic dystopian wasteland. I've watched enough dystopian wasteland movies to know that cyborgs and mercenaries aren't where I want to be.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Wasteland.jpg)
+![](https://i.ormos.uk/e3/55/e355d5e5f8d41bda5f26eae72a0366262a8e87409fa5df24edfd072f93b8b4db.jpg)
 
 [Wasteland](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) | Art by [Una Fricker](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Una%20Fricker%22%5D)
 
@@ -85,7 +85,7 @@ It didn't take long, though, for those early players to realize that if they had
 
 For many, it's simply a transition to a wider, richer, world of *Magic*. But for some, they crave a more even playing field against their playgroup, and those groups often turn to Limited. You see, Limited play has this great effect where everyone has the same shot to open the same cards, and this creates a relatively even playing field.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SolidarityofHeroes.jpg)
+![](https://i.ormos.uk/6f/c0/6fc03315ac5ddabef4a75179dcd33eff8b3bef2a9de995c538e9c0cd395abe53.jpg)
 
 [Solidarity of Heroes](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solidarity+of+Heroes) | Art by [Eric Deschamps](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Eric%20Deschamps%22%5D)
 
@@ -99,7 +99,7 @@ The first drafts actually happened before the game was even released. Richard Ga
 
 But let's not go quite that far back in time. Limited had some growing to do, still. I recently had a chat with my friend Brian David-Marshall about the old days of organizing tournaments. Brian had a store in New York called Neutral Ground and was a tournament organizer with Gray Matter, where he ran a bunch of tournaments when people weren't really running tournaments. This would actually be a sweet time (and place) to set our time machine dials to now that I think of it. Many of the would-be best players in the world were meeting for the first time at Neutral Ground.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Timebender.jpg)
+![](https://i.ormos.uk/00/ab/00ab1552ec01001786ca0dbd49e0770d3ebeb62d9370b01d63d5df189a9cafc1.jpg)
 
 [Timebender](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timebender) | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Zoltan%20Boros%20&%20Gabor%20Szikszai%22%5D)
 
@@ -123,7 +123,7 @@ Limited has evolved over the years. Not only are the players better, but they al
 
 Some strategy stuff before we depart for the week, yes?
 
-![](http://media.wizards.com/2015/images/daily/cardart_Divination.jpg)
+![](https://i.ormos.uk/bd/c8/bdc8af9ebbbb1eb86fe8d67d40d1648066e342bc8270214fddfa41dd7893fc34.jpg)
 
 [Divination](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) | Art by [Willian Murai](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Willian%20Murai%22%5D)
 

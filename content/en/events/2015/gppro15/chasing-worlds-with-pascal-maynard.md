@@ -63,7 +63,7 @@ With only three more weekends' worth of Grand Prix on the horizon before Pro Tou
 
 In a new wrinkle to the race this year, one of those spots will go to the player who has earned the most Pro Points at all Grand Prix in the 2014-2015 season. With no cap on the number of Pro Points players can accrue, the pressure is intense to attend as many tournaments—and put up as many strong finishes—as possible.
 
-![](http://media.wizards.com/2015/events/gppro15/gppro15_maynard1.jpg)  
+![](https://i.ormos.uk/d0/58/d058ec3d074e4095389c4f03e8179f88b18b9f440fcac438ccc2d4f34762457e.jpg)\
 *Pascal Maynard, fresh off a Top 4 finish at Grand Prix Las Vegas, is trying to chase down No. 21 Alexander Hayne for a slot at Worlds.*
 
 One of the players in the thick of that race is Pascal Maynard, who comes to Providence trailing No. 21 Alexander Hayne by 4 Pro Points in the race for that Grand Prix slot. Hayne finished in 17th last weekend at Grand Prix Charlotte, padding his lead, and leaving Maynard in need of a string of top-notch finishes in Rhode Island and beyond.
@@ -84,7 +84,7 @@ Trying to innovate and hope a higher variance deck could lead to huge finish “
 
 “I would end up spending a lot of time and effort trying to make one new thing work, and then the day before the tournament I would realize it didn't, and end up audibling to a known deck, but without any time to test it,” he said.
 
-![](http://media.wizards.com/2015/events/gppro15/gppro15_maynard2.jpg)  
+![](https://i.ormos.uk/f7/37/f73786342d04649ab76a7d126a5e388b113b9dde059c08f85bdb52ca74b9ea48.jpg)\
 *Maynard's weapon of choice in Providence was nothing fancy, just a “fairly stock” Abzan Megamorph list.*
 
 The known quantity Maynard settled on for Providence was Abzan Megamorph. After playing Esper Dragons consistently ever since the last Pro Tour, he'd found himself unable to beat the Megamorph deck in testing. “The issue was that [Foul-Tongue Invocation](https://web.archive.org/web/20150620000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) used to be good against Abzan, but now they have [Satyr Wayfinder](https://web.archive.org/web/20150620000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder)s,” which are more than happy to serve as fodder for the black instant, he said.

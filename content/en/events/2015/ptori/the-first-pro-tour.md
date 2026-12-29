@@ -82,7 +82,7 @@ That is, until a day earlier this year when a conversation with the man who intr
 
 "My dad asked if I wanted to go to a Preliminary Pro Tour Qualifier with him, and I said sure on a whim," Trevor said. "He loaned me a deck, and I went on to win it."
 
-![](http://media.wizards.com/2015/events/ptori/ptori_first-pt_trevor_playing.jpg)  
+![](https://i.ormos.uk/ab/f7/abf728527631809c8f60072eb9bce59671ce7828310db42b3597fad4bb1920be.jpg)\
 *Trevor Holmes, competing in his first Pro Tour.*
 
 If the fire had waned, Trevor's win reignited it with an explosion. He didn't just prepare for the Regional Pro Tour Qualifier that offered him a shot at the Pro Tour; he enlisted the help of a few thousand of his closest friends by starting to stream his matches on his [Twitch channel](http://www.twitch.tv/architect_gaming).
@@ -95,7 +95,7 @@ When the dust settled on the tournament, it was Trevor who stood at the top, and
 
 "That's when *Magic* took over," he said. "It's awesome, and my dad loved it. He's been doing everything he can to help me get ready and have cards for the tournament, and I'm sending him updates whenever I can. He's going nuts back home to watch the tournament and knows I'm playing in it."
 
-![](http://media.wizards.com/2015/events/ptori/ptori_first-pt_trevor_headshot.jpg)  
+![](https://i.ormos.uk/51/ae/51ae5f8631ff3dd8c7098b4f1f0d621a1c81760711500ebf2775508d5d482cc3.jpg)\
 *What started as a pastime with his dad has quickly turned into something much more, but Trevor Holmes still embraces the fact that Magic was a way of bonding with his father.*
 
 The future is wide open for Trevor, and he doesn't know exactly what it will hold. His streaming career is growing—he recently became a partner on Twitch, an honor reserved for the game's top streamers—and he has the drive to play in more tournaments regardless of his outcome in Vancouver. At the same time, he has a challenging college road ahead of him to complete his degree in architecture, and making the *Magic* rounds while balancing coursework isn't always easy.

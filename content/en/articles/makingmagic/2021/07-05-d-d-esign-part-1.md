@@ -90,11 +90,11 @@ Hello, and welcome to the first preview week of *Dungeons & Dragons: Adventures 
 
 In 1980, I turned thirteen and had a bar mitzvah, a Jewish coming-of-age ceremony. I invited a lot of people to my bar mitzvah, including a neighbor who just happened to be my first-grade teacher. Her present for me was *Dungeons & Dragons*. I remember it came in a colorful box with a dragon on it, and the rulebook was an all-blue version of the same picture.
 
-![First D&D basic box set](https://media.wizards.com/2021/images/daily/u3Dyw3sdyw.png)
+![First D&D basic box set](https://i.ormos.uk/c4/d3/c4d3a2a8e0ecfb600ba53f1558b328c5a791e1961e08c0ebb92d06e1796517d3.png)
 
 That began my interaction with the game *Dungeons & Dragons*. I played throughout junior high and high school, dabbled with the game a bit in college, and had a weekly campaign with my friends down in Los Angeles when I lived there. Here's a picture my roommate Chris drew of our party. (Chris wanted me to stress that he drew this many years ago in his youth.) I'm the wizard on the right with the glowing hands.
 
-![Mark's D&D play group](https://media.wizards.com/2021/images/daily/D7wef73sdf.png)
+![Mark's D&D play group](https://i.ormos.uk/34/32/3432e1afc4181a99d9896ae833752898540a176a1bbce36eddf806f368bbfb53.png)
 
 I wanted to start by bringing this up because I have a history with *Dungeons & Dragons*. I'm happy that *Magic*'s first full set of another property is something to which I'm emotionally connected. If you're interested in hearing more about my experiences with *Dungeons & Dragons*, I wrote an article all about it back in 2007 ([my third Topical Blend](/en/articles/makingmagic/2007/08-27-topical-blend-3-sessions)). I believe game designers are very influenced by the games they play (and enjoy), especially in their formative years, so I can see my D&D roots in my game design.
 
@@ -150,7 +150,7 @@ This went on for numerous years. *Magic* was *Magic*, and D&D was D&D, and never
 
 James was on the Creative team and did a lot of the worldbuilding for various sets. One of his responsibilities was to write the copy for the art books that we began producing. (Something I believe James was instrumental in making happen.) James was creating a lot of text about the worlds, both for the needs of the set and for the art books. It dawned on James that these worlds would make good settings for a D&D campaign. Much of the work had already been done, so James decided to do the extra work necessary to put out books designed to let these worlds be played. The books were called *Plane Shift*, and James ended up making ones for Zendikar, Innistrad, Kaladesh, Amonkhet, Ixalan, and Dominaria. The popularity of the *Plane Shift* books inspired the D&D team to make source books for Ravnica and Theros.
 
-![D&D books for Ravnica and Theros](https://media.wizards.com/2021/images/daily/asfwefjweE.png)
+![D&D books for Ravnica and Theros](https://i.ormos.uk/3f/74/3f74b3e13c57052c4d4d371ef564c6c23f6984dfde19b1bf7e7c4df3e09939c9.png)
 
 Seeing the D&D players get excited by *Magic* content inspired Vice President Bill Rose to re-examine the idea of using D&D content in *Magic*. (I also like to think this was partly inspired by the D&D-ish design work we were doing in *Zendikar Rising*.)
 

@@ -92,15 +92,15 @@ On August 26, we will be releasing the infrastructure updates, administration to
 
 After we've deployed, you'll notice a couple changes to the *Magic Online* client. First, a featured League section will show up on the Home Scene, letting you know which League or Leagues are available to join. At launch, this area may be empty or filled with a test League—but once we're up and running, you'll be able to open the featured League and join it right there without heading to the Play Lobby. If you've already joined a League or two, this section will switch to showing the Leagues you've joined instead.
 
-![](http://media.wizards.com/2015/mtgo/8-17-2015_img_1.png)
+![](https://i.ormos.uk/06/44/0644ca3f247697861302fa71b63a242bdc511b2e7ec3e11446641f5d8f79a3f2.png)
 
 Second, the Constructed Events and the Limited Events rooms in the Play Lobby get new Leagues options. Here you'll be able to check out all the available League options, not just the featured Leagues or the Leagues you've joined. Of course, the Limited Leagues room will be empty until we launch that feature, so make sure you're in the Constructed Leagues room when you're looking to join.
 
-![](http://media.wizards.com/2015/mtgo/8-17-2015_img_2.png)
+![](https://i.ormos.uk/f9/4a/f94a4058a745b4957735f452ebe785eec3d4c372c02a54a6c34069e6371dfaf1.png)
 
 Our early Leagues will have a limit on the number of players who can join and will run for relatively short timeframes. If everything looks good as Leagues progress, we'll increase their caps. At the end of the roll-out period, we'll be able to support thousands of active League players in a single Constructed League or distributed amongst several smaller Leagues, each larger than any tournament we've run on *Magic Online*. Here's a rough look at what the current roll-out plan looks like, though the timing for the transitions and the exact player counts will be based on reaching specific milestones and may be different from what is listed below.
 
-![](http://media.wizards.com/2015/mtgo/8-17-2015_img_3.png)
+![](https://i.ormos.uk/14/0c/140c79cc4bc86808bf836b91fb9011ba54ea3ea5c06e0ca0bee0f370877c70c0.png)
 
 While we'll have the opportunity to run several Leagues simultaneously, we want to make sure we have a critical mass of players in each League, so we'll focus on the most popular formats at first: Standard and Modern. Similar to a tournament, you'll choose your deck as you join the League and you'll use that deck as-is for its duration. Since the experience is focused on a single deck, Constructed Leagues will be shorter so players can mix it up more often.
 

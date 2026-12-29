@@ -83,7 +83,7 @@ Today, we're announcing a new way to play.
 
 The first and best strategy card game with the most vibrant global community deserves an outstanding digital presence. I'm proud to introduce *Magic: The Gathering Arena*.
 
-![](https://media.wizards.com/2017/images/daily/XJEn519AEL.png)
+![](https://i.ormos.uk/45/42/4542a535896b9e854a70d22e19b78bf05bb3c73794eebca8ba9b08e1c85cba46.png)
 
 # What Is *MTG Arena*?
 
@@ -103,7 +103,7 @@ To realize that vision, we're creating the game with three important goals in mi
 
 To accomplish these lofty goals, the development of the game is going to take time, and throughout this process our work will be more visibly inclusive of our fans than any previous *Magic* product. We have great ideas about the game—soon we'll be inviting players like you to play and share your thoughts with us.
 
-![](https://media.wizards.com/2017/images/daily/ZyxRTEjY6H.jpg)
+![](https://i.ormos.uk/03/7b/037b3e04927a771db9142c443a94473d2813445d7fa16d91b99138e5c4c93819.jpg)
 
 # How to Get Involved
 

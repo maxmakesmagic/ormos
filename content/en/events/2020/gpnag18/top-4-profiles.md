@@ -60,7 +60,7 @@ These twelve players have a combined of 80 Grand Prix Top 8s and 17 Grand Prix t
 
 # Matsumoto - Nakamura - Ikawa
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_T4_Matsumoto_Nakamura_Ikawa.jpg)
+![](https://i.ormos.uk/e1/17/e117e6ed633df1c1a515b8d16c7e0003e200c14556bd7dfad341c703f7531450.jpg)
 
 **Player A**
 
@@ -154,7 +154,7 @@ Shuhei is a Limited master!
 
 # Yoshiura - Katou - Kawanishi
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_T4_Yoshiura_Katou_Kawanishi.jpg)
+![](https://i.ormos.uk/0a/35/0a35b57e232bb5fcc125746c3cf9b02979d5733fa032af414cf881417410cda7.jpg)
 
 **Player A**
 
@@ -234,7 +234,7 @@ Yoshiura is handsome on the inside while Kawanishi is handsome on the outside!
 
 # Hosokawa - Mihara - Shimizu
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_T4_Hosokawa_Mihara_Shimizu.jpg)
+![](https://i.ormos.uk/26/6c/266cd1a17d78f0e9752358a81be67cae1a1c61c3ec28c8561c1cf489da677290.jpg)
 
 **Player A**
 
@@ -328,7 +328,7 @@ If they had creature types, Hosokawa would be a Ramen Demon, while Mihara would 
 
 # Yukuhiro - Sato - Yamamoto
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_T4_Yukuhiro_Sato_Yamamoto.jpg)
+![](https://i.ormos.uk/5b/c9/5bc93952688fc06e3fcb34c522cdfb21911b71b0c5f9fff5a7116b82449921f4.jpg)
 
 **Player A**
 

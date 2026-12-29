@@ -148,7 +148,7 @@ What do Furnace Celebration, Viridian Revel, and Myr Propagator have in common t
 
 What else could a Furnace Celebration be but a Fire Party? If I'm correct, I demand a ticket, as that sounds like the craziest time ever. Although getting doused by that molten lava (as those goblins are in the art) wouldn't be a highlight. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl120_furnace.jpg) 
+![](https://i.ormos.uk/91/cd/91cdbba0b0bfcb28d0bc92c3fca6b7fb2ecacbb0a2736dd925f51a4eebd4ad80.jpg)
 
   
 
@@ -160,7 +160,7 @@ Furnace Celebration is the latest card in a recent (and awesome) trend of cards 
 
 An obvious starting point is the various Eldrazi Spawn. The quirky little sacrificers have crept to the top of my "Cards to Use in Sacrificing Decks" list. Using the Eldrazi Spawn effectively reduces the cost of Furnace Celebration by one. Another neat card that works well with Furnace Celebration is Dragon Broodmother. Besides being a giant finisher, the Broodmother offers a devouring sacrifice *every single upkeep*. If you have two or more mana to spare, each upkeep could mean 2 or more damage.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl120_spawnAndBrood.jpg) 
+![](https://i.ormos.uk/a8/ad/a8ad25e66c2557433aedac22b531b49b99743b52d21c64e065f32610958f9d3a.jpg)
 
   
 
@@ -232,7 +232,7 @@ Getting that initial Terrain out is kind of tricky, though. If you save a fully 
 
 Something strikes me about Myr Propagator. Its not like copying creatures hasn't been done before, but the fact that it's on a Myr (already the most mysterious of tribes) makes me quiver with excitement. The obvious benefit of this guy is that over time, if it's left alone (and who would direct a removal spell at such a cute little Myr), it can create an armada of itself.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl120_prop.jpg) 
+![](https://i.ormos.uk/0b/78/0b7893a749b1bb32fec703ebe0b34c35fe04030e26aa291143658d973e161be9.jpg)
 
   
 
@@ -300,7 +300,7 @@ The deck rounds itself out with Silver Myr (basic mana acceleration is never tha
 
 Viridian Revel is another curious card that, upon close inspection, is an homage to the first block of *Mirrodin*. I could be reading way too into this theory, but I distinctly remember a ton of anti-artifact sentiment coming from green back in 2003. And come to think of it, most had the word Viridian in their names. Viridian Shaman, Viridian Zealot, and the weird Viridian Lorebearers all back up my thesis. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl120_revel.jpg) 
+![](https://i.ormos.uk/47/82/4782a43daf0fec97e26628f46ae6e45c293a2892c2801d815598bf7b26b2df00.jpg)
 
   
 

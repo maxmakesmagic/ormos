@@ -70,7 +70,7 @@ render_recovery: []
 ---
 We're excited to introduce a new kind of pack to *MTG Arena*: Golden Packs!
 
-![MTG Arena Golden Pack with black wrapper and gold Magic: The Gathering symbol](https://media.wizards.com/2022/images/daily/GoldenPack_475x265.png) 
+![MTG Arena Golden Pack with black wrapper and gold Magic: The Gathering symbol](https://i.ormos.uk/5b/79/5b79cf92959580dd6bc578025818509fd420e5f91d35db5b88350cdb94269026.png)
 
 ## What's In a Golden Pack
 

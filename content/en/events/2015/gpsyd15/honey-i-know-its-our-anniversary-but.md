@@ -58,7 +58,7 @@ Traci had originally played *Magic* during *Ice Age*, and after meeting John in 
 
 On the 11th of October 2008, John and Traci were married, and I was honoured to be asked to do a reading as part of the ceremony. Despite being a (somewhat over) confident public speaker, I remember being very nervous. I guess knowing how important the occasion was to them, I was terrified of doing something silly, which is pretty standard for me.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D2_TheSeatons.jpg)  
+![](https://i.ormos.uk/b6/5d/b65dd7153300d50c029452f7596cca943090fa16c863cf3fda012cb79778289c.jpg)\
 *John and Traci have been happily married for 7 years now.*
 
 You may have noticed that today is also the 11th of October, which makes this their seventh wedding anniversary (you may thank me, and call me "Sherlock".) Many people in committed relationships might be tempted to say, "it's ok dear, we'll do something special today instead," but luckily for John, an event like this *is* special for them both, because it's their bi-annual trip away to hang out with the many long-time friends they've made within the Australia/New Zealand *Magic* community. And by "friends" I mean me.

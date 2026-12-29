@@ -65,7 +65,7 @@ Also, there is way more direct damage in Cesa's deck, including everything from 
 
 # Game 1
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppoa15_sf_de-jesus-freitas.jpg)**  
+**![](https://i.ormos.uk/a6/33/a633a3fda75a00f5e3a636fff4217c440b4fb81452050b3e86ed65437483080c.jpg)**\
 *Marcos Paulo De Jesus Freitas assumes the role of the control player in this blistering fast matchup.*
 
 Cesa led with [Goblin Guide](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) and De Jesus Freitas gladly took the trade with his 2/2 [Wild Nacatl](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl). [Tarmogoyf](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) was the replacement and De Jesus Freitas toasted [Grim Lavamancer](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) with [Lightning Bolt](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) before he could do any harm.
@@ -84,7 +84,7 @@ Cesa was able to open with [Wild Nacatl](https://web.archive.org/web/20151101000
 
 Now that each and every move would cost him two damage, De Jesus Freitas would need to tread carefully. That didn't stop him from paying 2 life with [Sacred Foundry](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry), before taking another 4 damage to add [Wild Nacatl](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) and [Voice of Resurgence](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) to the board. Collating damage from previous attacks, fetchlands and the shocklands, De Jesus Freitas was down to 8 life, and this was just turn three!
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppoa15_sf_cesa.jpg)**  
+**![](https://i.ormos.uk/2c/45/2c453b88e3c5c7f5483c862dc68c9d122ca881449517720482f1588f104c532f.jpg)**\
 *Alejandro Cesa mounts a brutal counterattack!*
 
 Summoning [Goblin Guide](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) and attacking with everything, [Searing Blaze](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze) further reduced De Jesus Freitas down to just 3 life. [Spellskite](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) put him down to one, but that was it. Although he could stay alive with [Noble Hierarch](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) for the time being, he couldn't cast any spells.

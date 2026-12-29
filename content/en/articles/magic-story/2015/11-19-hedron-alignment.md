@@ -84,7 +84,7 @@ Previous story: [The Liberation of Sea Gate](/en/articles/magic-story/2015/10-28
 
 Kiora took the lighthouse stairs two at a time, climbing toward the chamber where she had learned that Gideon would be "leading a meeting of important Zendikari minds." Her lack of invitation was clearly an oversight. She marched in.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EVK_Kiora-the-Crashing-Wave.jpg)
+![](https://i.ormos.uk/c4/c7/c4c7ca60febf2c50f05d2d44200d0f318cf46a3e71bc35981ab74aac9767ef45.jpg)
 
 [Kiora, the Crashing Wave](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave) | Art by [Tyler Jacobson](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -162,7 +162,7 @@ Gideon hesitated just for a moment, but a moment was all Kiora needed. "Evacuati
 
 "Only the most powerful artifact on all of Zendikar—you're welcome. More powerful than the hedrons." She eyed Tazri. "Those rocks have been here forever, and I haven't seen them do anything to stop the Eldrazi. This, on the other hand, this is new. Watch." She swept the bident outward, calling the tide, and as she swept it in again, a perfectly aimed wave from the sea rose up and shot straight through the window without so much as brushing the frame. It rained down on those in the room.
 
-![](http://media.wizards.com/2015/images/daily/cardart_THS_PRM_Bident-of-Thassa.jpg)
+![](https://i.ormos.uk/a1/88/a188c314e00833b7f85e6241ec1678c91ccaa7bf45bc357e5ce493c87343a2ca.jpg)
 
 Promo [Bident of Thassa](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) | Art by [Ryan Yee](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 
@@ -204,7 +204,7 @@ Maybe two.
 
 He had to think. He had to work out the best course of action. There had to be a best course of action.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Gideon-Champion-of-Justice-B.jpg)
+![](https://i.ormos.uk/66/8b/668b6e864205302f8690dc3544fb0dcb7f1ab08464543cce2b3149cf01026a67.jpg)
 
 [Gideon, Champion of Justice](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Champion+of+Justice) | Art by [David Rapoza](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Rapoza%22%5d)
 
@@ -216,7 +216,7 @@ There was grumbling behind him as Gideon turned away from them, but he ignored i
 
 Without the hedrons, they needed something else, another advantage that would tilt the scales in their favor. He thought of Kiora and the god's bident. A powerful weapon, to be sure. But one weapon and one mage—a flash behind his eyes and he was staring at the fallen Irregulars.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Tragic-Arrogance.jpg)
+![](https://i.ormos.uk/51/37/51379196e029d3de5c64a14ffc541ead6b8c33ff4cc3c85465f74915d792fec4.jpg)
 
 [Tragic Arrogance](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance) | Art by [Winona Nelson](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -274,7 +274,7 @@ As the kor sentry closed the door behind him, Gideon turned back to Jace. He had
 
 Everything was so much better than Jace had imagined it would be. He had predicted he was going to have to help Gideon assemble the army, find the most advantageous location, and amass the hedrons to build the prison—the prison that he still believed could be transformed into a deadly weapon regardless of what Ugin had said. But here it was, all laid out before him: a formidable army, a workable location, and more than half the hedrons he would need, floating out there above the sea. Now he merely had to move the pieces into place...*carefully*.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Hedron-Archive.jpg)
+![](https://i.ormos.uk/91/7d/917d458fef3739a6a4a213dcc23a78f6f1ddfe2e293bf199f53af671875cd73c.jpg)
 
 [Hedron Archive](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive) | Art by [Craig J Spearing](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 
@@ -322,7 +322,7 @@ The merfolk leaned in. "No offense, Jace is it? But your mystique and mental tri
 
 "No." Nissa pounded her staff into the ground.
 
-![](http://media.wizards.com/2015/images/daily/storyart_BFZ_Three-PW-arguing.jpg)
+![](https://i.ormos.uk/c9/3b/c93be0a621ccc9a362568fa3c6021a238f0b31dc88988d46354a24ad64a8cd88.jpg)
 
 Art by [Cynthia Sheppard](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
@@ -366,7 +366,7 @@ Both Kiora and Gideon moved so fast that Jace didn't realize what was happening 
 
 "And you don't want to do that," Kiora spat. "Ever again." The tentacle lowered out the window, taking the wild-card merfolk with it.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_0qEtP7Uja1.jpg)
+![](https://i.ormos.uk/85/96/85964a8a6d04ca1cb8c2cefb099e13f34dc303a6ad6c995a8d45a2603ada9000.jpg)
 
 [Kiora, Master of the Depths](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+Master+of+the+Depths) | Art by [Jason Chan](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -388,7 +388,7 @@ All right, so it was all business then. Jace could do that. "So I hear you can m
 
 Hours later, Nissa reached into the land, feeling out yet another buried hedron. She gently coaxed the earth down to push the rock upward. Even though she couldn't see the hedron, she knew where it was, she knew precisely what space within Zendikar it occupied. And even though she couldn't see the titan, she knew he was there. During the course of the night, while they had worked to assemble Jace's trap, Nissa had sensed Ulamog move into the bay at Sea Gate. He was coming toward them through the water. And when the sun rose, they would all be able to see him, towering over them. Just waiting to be destroyed.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Nissas-Renewal.jpg)
+![](https://i.ormos.uk/bd/34/bd346c7e4feaab832ab35f8fac2ed01bf382a452ded6c1216dd74f35ded016b7.jpg)
 
 [Nissa's Renewal](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Renewal) | Art by [Lius Lasahido](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -410,7 +410,7 @@ Unspoken between them was a second part of that understanding: Both Nissa and Ze
 
 The land swelled with a hunger that would not be sated unless it was given the chance to confront its enemy, to fight, and to destroy it. Zendikar was more powerful than the monster that plagued it, and today the world would prove its strength.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_TOK_Ashaya-the-Awoken-World.jpg)
+![](https://i.ormos.uk/a2/0a/a20a293b1937d74c5514ab476f2a6f68a385c91577d89d23fa25248fc2f6a031.jpg)
 
 Ashaya, the Awoken World | Art by [Raymond Swanland](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -434,7 +434,7 @@ Nissa and Ashaya watched as a team of four kor and humans, who were stationed on
 
 "Careful now—that's good," Gideon paced on the bluff. Nissa could sense his disquiet; he wanted to be out there pulling, lifting, pushing—he wanted to be out there doing everything, always. She smiled; she was grateful that Gideon had come to Zendikar.
 
-![](http://media.wizards.com/2015/images/daily/ldhrbw81ua.jpg)
+![](https://i.ormos.uk/aa/4e/aa4e201cdfc50c56a18cbb19ec821e40424cd24d14290fd5d670f3e36df2a804.jpg)
 
 [Gideon's Reproach](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Reproach) | Art by [Dan Scott](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -464,7 +464,7 @@ Jace studied his illusion for a bit longer. "Placement's good. Altitude's good. 
 
 "Eyes on! Eyes on!" The sudden outburst came from the trees ahead. Nissa started, reaching for her blade as one of the airborne sentries, an elf rider mounted on a manta, flew in.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_ysegoN5BHr.jpg)
+![](https://i.ormos.uk/0b/d5/0bd53c22930d77b56de596931855a6a67e3bbce5923b250a0c2d740bd61ef4bd.jpg)
 
 [Skyrider Elf](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyrider+Elf) | Art by [Dan Scott](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -498,7 +498,7 @@ Nissa followed the elf's finger. And that's when she saw the titan.
 
 Ulamog, the bringer of destruction.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_aMnmBtBpnd.jpg)
+![](https://i.ormos.uk/97/df/97dfc8eb11683511c2250c422124560353dbb8b60503b8c4752a565faf09f28f.jpg)
 
 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) | Art by [Michael Komarck](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -542,7 +542,7 @@ He half-heartedly doubled the size of the titan. They'd have to widen the door.
 
 Jace sighed. This was absurd. It would never happen in reality. His exercise was becoming pointless. He had run it a dozen times, more. The alternative? Looking up. But looking up meant looking at the very real and very life-size version of his illusion. Looking up meant seeing the real faces of the little glowing figures. One of the elves was Nissa. One of the merfolk was Jori En. And standing on a floating rock in front of the hedron ring would be another figure, one that Jace hadn't incorporated into his simulation because that figure had no bearing on whether or not the ring would be completed successfully. That figure was merely there to, in his own words, "stand between Sea Gate and the titan in case something goes wrong." That figure was Gideon.
 
-![](http://media.wizards.com/2015/images/daily/qrt85lbzzf.jpg)
+![](https://i.ormos.uk/fb/83/fb83e36e88cf9fd325e981063319ec9cc9e2c1dc408ab16bea58ca689f3a2e09.jpg)
 
 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) | Art by [Eric Deschamps](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -562,7 +562,7 @@ It was almost too easy—almost.
 
 All around the titan were masses of scions and spawn of its brood. They moved faster than their sire and had descended on Sea Gate first. But Gideon's army had been there to head them off, and the Zendikari forces were still staunchly battling now. The fortified seawall remained untouched. Jace had to admit that he was impressed by the force Gideon had assembled. And he was impressed by the Zendikari themselves. None of them had chosen to evacuate even after seeing Ulamog on the horizon, not one.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Goblin-War-Paint.jpg)
+![](https://i.ormos.uk/b0/1b/b01bb97f9e786a4fb76f46cd2afeea62b90b0bc609df1e4fcdcc4b6cb3e95e0d.jpg)
 
 [Goblin War Paint](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Paint) | Art by [Karl Kopinski](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -708,7 +708,7 @@ Gideon stumbled forward with the momentum stored up from the force he had been e
 
 Ulamog had been pulled within the bounds of the hedron prison—and the prison was glowing, glowing a brilliant blue. The gleam flooded Sea Gate, drowning out the shadow of the great Eldrazi.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Aligned-Hedron-Network.jpg)
+![](https://i.ormos.uk/c1/1f/c11f0bc4f26f7fa2d664e4cb100a87414b70f79e2860896eefd95cc296e935d9.jpg)
 
 [Aligned Hedron Network](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aligned+Hedron+Network) | Art by [Richard Wright](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -728,7 +728,7 @@ Ebi swung his weapon, but the demon caught his arm in midair. "It's unfortunate,
 
 Ebi tried to call out. He had to warn the others. He was a sentry. Gideon was counting on him.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Demons-Grasp.jpg)
+![](https://i.ormos.uk/80/8e/808eebe4c074f4b8fba4b6677814a17345905dce3282e0039251679be0ebd551.jpg)
 
 [Demon's Grasp](https://web.archive.org/web/20151119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demon%27s+Grasp) | Art by [David Gaillet](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Gaillet%22%5d)
 

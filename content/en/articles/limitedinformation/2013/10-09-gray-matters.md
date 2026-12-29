@@ -96,7 +96,7 @@ Now that *Theros* is fully released, including [**Magic Online**](https://web.ar
 
 I do enjoy going to [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6) still, as much for the social interaction as for the **Magic** itself. I won't be going this week, as I am underway to Dublin to cover [Pro Tour *Theros*](/en/events/2013/theros13/pro-tour-theros-event-information)! I hope you will join the coverage team and me as we bring you all of the draft action your Limited-minded heart can handle. 
 
-![](http://media.wizards.com/images/magic/daily/li/li268_pttheros.jpg) 
+![](https://i.ormos.uk/61/e6/61e6160c3e74b2d8a22796ee57e0404c7a211d840dca6e802f97aafaced5c96d.jpg)
 
   
 
@@ -108,7 +108,7 @@ While I don't know the specific answers to those questions, I wanted to take thi
 
 I'll start off on a semi-depressing note: The Gods are kind of not great.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct265_eegads.jpg) 
+![](https://i.ormos.uk/b0/12/b012f770e1c4c7689f477f79e3e3ca1aab9e1054140d740a02bc999d15916034.jpg)
 
   
 
@@ -132,7 +132,7 @@ The [Emissary cycle of uncommons](https://web.archive.org/web/20131009000000/htt
 
 These have been my two favorite Emissarys. They also pair together quite nicely if you are lucky enough to find yourself with both of them on the battlefield simultaneously. If you are in a traditional two-color deck, it's pack three, and you open Heliod, God of the Sun and Heliod's Emissary, which do you take? 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Heliod, God of the Sun" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Heliod,%20God%20of%20the%20Sun&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/li/li268_questionsmark.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Heliod's Emissary" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Heliod%27s%20Emissary&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Heliod, God of the Sun" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Heliod,%20God%20of%20the%20Sun&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/54/c9/54c9b18f9578b5dbd4d73adac096eb07b7fb151c101256c322ad6e3261e0f1cb.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Heliod's Emissary" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Heliod%27s%20Emissary&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -178,7 +178,7 @@ This is a one-two punch to be feared.
 
 **Removal** 
 
-![](http://media.wizards.com/images/magic/daily/li/li268_removal.jpg) 
+![](https://i.ormos.uk/7b/9b/7b9bf91f9e124f5d302933eb3fec42b070c1bad903b6f55c1e539a3258213aaa.jpg)
 
   
 
@@ -188,7 +188,7 @@ Viper's Kiss is interesting in that it prevents monstrosity and other annoying a
 
 **Role Players** 
 
-![](http://media.wizards.com/images/magic/daily/li/li268_roleplayers.jpg) 
+![](https://i.ormos.uk/69/a9/69a9e27932b3f61acd65323e7d96d334e464d2ea612fa655438fffe1e6f1b809.jpg)
 
   
 
@@ -212,7 +212,7 @@ Yes, in fact, there is. Positioning yourself early in a draft to be a monocolore
 
 Speaking of playables, if you are going to try out mono-black, you have to be willing to run some stinkers in order to facilitate getting to the requisite number of playable cards.
 
-![](http://media.wizards.com/images/magic/daily/li/li268_stinkers.jpg) 
+![](https://i.ormos.uk/f5/c1/f5c189618fe5e006f062cad687aca545b524d2617ee085ddc1bbb860257c196f.jpg)
 
   
 
@@ -232,14 +232,14 @@ I'm anxious to find out what the pros do in Dublin, and I hope you will join me 
 
 [@Marshall\_LR](https://twitter.com/Marshall_LR) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_PTPre_Details_Static.png)](/en/events/2013/theros13/pro-tour-theros-event-information) 
+[![](https://i.ormos.uk/a2/62/a262cbd00ba6b4b1110837c9ce311f8c8ee2076427edd36e13a124c251c3b534.png)](/en/events/2013/theros13/pro-tour-theros-event-information)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

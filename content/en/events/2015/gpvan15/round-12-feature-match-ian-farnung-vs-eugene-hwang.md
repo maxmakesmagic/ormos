@@ -68,7 +68,7 @@ Hwang played his third land and was busted down to 7 for his temerity. He had to
 
 Farnung 1 – Hwang 0
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r12farnung.jpg)
+![](https://i.ormos.uk/18/5a/185a4d1fa5596b6fef99340ae3f2bb992d372a1f95d56d3b608b04bfffcbd7f1.jpg)
 
 “Goyf is just too good in this matchup,” said Farnung.
 
@@ -84,7 +84,7 @@ Things were looking dire for Farnung. He couldn’t very well let Hwang go crazy
 
 Farnung 1 – Hwang 1
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r12hwang.jpg)
+![](https://i.ormos.uk/5f/65/5f65b23aec542475a3beb7ae013bd9f7bb917b07ced36269e46575e3797d66a3.jpg)
 
 Farnung led out with [Scavenging Ooze](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze), immediately Bolted by Hwang. He tried to replace it with [Tarmogoyf](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), but Hwang stalled it off with [Remand](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand). Next up was [Inquisition of Kozilek](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek). Hwang turned over a hand of [Blood Moon](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), [Vedalken Shackles](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles), three [Snapcaster Mage](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)s and [Batterskull](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull). Farnung put [Blood Moon](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) in the bin, which let his [Tarmogoyf](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) enter play as a 5/6.
 

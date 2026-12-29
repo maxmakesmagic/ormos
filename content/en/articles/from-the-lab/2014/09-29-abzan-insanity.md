@@ -71,7 +71,7 @@ Hello, dear laboratorians. Please, come in. Have a seat. Now, you're probably wo
 
 Abzan Week!
 
-![](http://media.wizards.com/2014/images/daily/cardart_AbzanAscendancy.jpg)
+![](https://i.ormos.uk/4c/13/4c133ea8a8ce24472af131e5e371ac866f64cbe80af13a26a1b04ac0371ed382.jpg)
 
 [Abzan Ascendancy](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Ascendancy) | Art by [Mark Winters](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mark+Winters%22%5D) 
 

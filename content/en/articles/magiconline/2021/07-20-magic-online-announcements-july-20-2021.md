@@ -140,7 +140,7 @@ Starting last week and ending tomorrow, a new way to play *Magic* on *Magic Onli
 
 For those familiar with previous iterations of gauntlets on *Magic Online*, they are a way to play with preconstructed decks that we provide; no deck building necessary! The twist here is that as opposed to being given a deck randomly, you now get choose one. Your deck-building decision will be choosing a class.
 
-![](https://media.wizards.com/2021/images/daily/tgxLN6WTIw.jpg)
+![](https://i.ormos.uk/a5/a2/a5a245278b900f770ba15c66c52e7f52cb8fb75fa3deb9deb1e34c36693f6f29.jpg)
 
 You'll then do battle with other like-minded adventurers wielding any of these twelve core D&D classes in a league-style format. All twelve decklists and full event information will be published soon.
 

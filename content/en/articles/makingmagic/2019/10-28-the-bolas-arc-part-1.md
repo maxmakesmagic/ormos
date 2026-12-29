@@ -78,7 +78,7 @@ render_recovery:
 ---
 Most often when I talk about *Magic* design, it's from the vantage point of creating a single set. Today's article is pulling back the camera a bit further to show how we create not a single set, but a larger canvas, in this case, the Bolas Arc (aka, the three years of sets that were the latest Nicol Bolas–focused story—from *Kaladesh* through *War of the Spark*). I'm choosing the Bolas Arc for a few reasons. One, we chose the Planes/sets for it all in one sitting, so I can walk through how we thought about how sets interact with one another. Two, as *War of the Spark* came out earlier this year, it allows me to talk about all the components since they're all now public. Three, it went through a bunch of interesting changes along the way, which makes for a cool story.
 
-![Bolas Arts from Kaladesh](https://media.wizards.com/2019/images/daily/cW6hCQWOih.jpg)
+![Bolas Arts from Kaladesh](https://i.ormos.uk/bf/03/bf03ae0191a6b1ff6d7844922db7b69293d92e30102ebf4bc54f3785ab3f5fcb.jpg)
 
 # The Day of Planning
 
@@ -94,7 +94,7 @@ Here's how Aaron wanted to run the meeting. We were going to first talk about re
 
 The goal of this meeting was to pick six blocks we had confidence in. Once we were done, we'd do some work on each (both creatively and mechanically) and eventually we'd pitch it to upper management to get an official thumbs up on the whole plan.
 
-![Dominaria / Ravinca](https://media.wizards.com/2019/images/daily/mjDWyjXicq.jpg)
+![Dominaria / Ravinca](https://i.ormos.uk/24/55/2455fa605cf887c1bd36fd012eca8d9d7c2e84febc7ae530820bb84fd7a15853.jpg)
 
 # The Returns
 
@@ -147,7 +147,7 @@ Then it came time to rank them. First, we pulled all the sets we felt were too s
 
 Ravnica was first on our list because of some story needs. I'll talk about this later, but we were aware of a probable need for Ravnica in the finale. Dominaria was next as we were excited by the idea of a return, fully aware that we were signing ourselves up for a challenging execution. Alara was third, as we felt a return would excite players but acknowledged that there was a bunch of work that had to be done creatively and mechanically to clean up issues from our last visit. Lorwyn/Shadowmoor and Kamigawa were next on our list, but both with a bit of a gap from our first three choices. These are Planes beloved by a vocal—but highly enfranchised—minority. Navigating the cool parts of each without repeating the mistakes that doomed them in their first appearance would be an undertaking, one that would be a challenge to get a green light on. Ulgrotha, Mercadia, and Rabiah were the underdogs without much championing by anyone.
 
-![Kaladesh, Ixalan, Amonkhet](https://media.wizards.com/2019/images/daily/2GEuP6YOhP.jpg)
+![Kaladesh, Ixalan, Amonkhet](https://i.ormos.uk/f0/79/f079f3beede76c5b9bfc9f2780eeaf6a41a3f69e90261fa4fdd55fe8755c5152.jpg)
 
 # The New Planes
 
@@ -183,7 +183,7 @@ When we were done, we made a ranking of all the new worlds. Of these three, I be
 
 The room was well aware, though, that Amonkhet would be a much easier sell to upper management than Ixalan.
 
-![Bolas War of Spark](https://media.wizards.com/2019/images/daily/b9EHujf4ED.jpg)
+![Bolas War of Spark](https://i.ormos.uk/ff/fc/fffcf6a5590dc3f6e3c84e82121f018b48c55e35d823f97fe01f8da97ec7e134.jpg)
 
 # The Choosing of the Blocks/Worlds
 

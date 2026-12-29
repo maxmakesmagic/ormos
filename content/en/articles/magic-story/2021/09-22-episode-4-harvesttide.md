@@ -92,7 +92,7 @@ Her smile and good mood, gone. She scowls, careful not to upset the maiden's fac
 
 "I think so," says the messenger. From the sound of his voice, it was probably Feuer. Didn't he have some bones he should be reassembling? Olivia never met a finer purveyor of ossuary furniture, but why was he *here*? "They're up to something. Trying to restore the balance of day and night, I believe."
 
-![Sunset Revelry](https://media.wizards.com/2021/images/daily/h1OHSjykPi.png)
+![Sunset Revelry](https://i.ormos.uk/b6/31/b63101d7b7336c12b4ba770304f71491fdc7e67ed1fd72d3bd14cbefc9021334.jpg)
 
 Sunset Revelry | Art by: [Antonio José Manzanedo](https://web.archive.org/web/20210922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Antonio%20Jos%c3%a9%20Manzanedo%22%5D)
 
@@ -206,7 +206,7 @@ She can see all of them, and there must be hundreds.
 
 Her chest goes tight.
 
-![Storm the Festival](https://media.wizards.com/2021/images/daily/zPBaXnpLuL.png)
+![Storm the Festival](https://i.ormos.uk/07/7f/077f2577bc6dbcc14e056cf9f7faf4ea4d5179c63ce0e1fcb5d2799af28878b6.jpg)
 
 Storm the Festival | Art by: [Yigit Koroglu](https://web.archive.org/web/20210922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yigit%20Koroglu%22%5D)
 
@@ -272,7 +272,7 @@ The dire is moving much the same way. Raising his hammer overhead, bringing it d
 
 Teferi. She has to thank him after this.
 
-![Borrowed Time](https://media.wizards.com/2021/images/daily/JVE4sifeOI.png)
+![Borrowed Time](https://i.ormos.uk/d8/ac/d8acfb2cf931b1db787b85eb6b68628760e218a27918821f4381136acb0b82df.jpg)
 
 Borrowed Time | Art by: [Andreas Zafiratos](https://web.archive.org/web/20210922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andreas%20Zafiratos%22%5D)
 
@@ -318,7 +318,7 @@ And there's Tovolar again. Amid the chaos of the raid, he stands still. Brighter
 
 He smirks, shakes his head. "No."
 
-![Tovolar, the Midnight Scourge](https://media.wizards.com/2021/images/daily/o53cr048ka.png)
+![Tovolar, the Midnight Scourge](https://i.ormos.uk/33/25/3325ab8c4f3b2c6edb95aeb322df505fe6dd04de28edeac4af46c0952e5bcd8e.jpg)
 
 Tovolar, the Midnight Scourge | Art by: [Chris Rahn](https://web.archive.org/web/20210922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -436,6 +436,6 @@ The sun sinks below the horizon. Day changes to night.
 
 And Arlinn Kord changes with it.
 
-![Arlinn, the Moon's Fury](https://media.wizards.com/2021/images/daily/oX2txICeOX.png)
+![Arlinn, the Moon's Fury](https://i.ormos.uk/2c/ca/2cca90f8e6131342cb43935fbfaf69a4a036da87e4dd8485bdd00626e555af74.jpg)
 
 Arlinn, the Moon's Fury | Art by: [Anna Steinbauer](https://web.archive.org/web/20210922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)

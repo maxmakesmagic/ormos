@@ -75,7 +75,7 @@ On one side you have the established "best deck" prior to the tournament: Red-Gr
 
 On the other side, in a match-up most pros this weekend felt was about even, is BUG Control, a new addition to the format with *Journey into Nyx* that ekes out gradual advantages over the course of the game with planeswalkers, [Prognostic Sphinx](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx), and [Courser of Kruphix](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix). It has been the deck of the tournament so far, with three similar copies in the Top 8 and a ton more doing well over the course of the weekend. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_duke_ichikawa.jpg)
+![](https://i.ormos.uk/ad/58/ad58fd2927c297698a927dd98c816ab359c80e548a1604b894d6517c452e0159.jpg)
 
 *While No. 2 Ranked Player Reid Duke was on the hunt for his first Pro Tour title in his first Pro Tour Top 8, relative newcomer Ichikawa was looking to go beyond the Silver Pro status that he locked up with his Sunday appearance.* 
 
@@ -113,7 +113,7 @@ Duke held out as long as he could, but there was only so much one man could do a
 
 And, as it turned out, there was less he could do against his own deck. Two straight bad hands sent him down to five cards in the second game. Ichikawa kept a relatively weak hand of five lands and two mana accelerators, counting on his deck to deliver the goods. Duke would need him to miss for a few turns to have a chance.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_ichikawa.jpg)
+![](https://i.ormos.uk/dc/bd/dcbdc2bc225db59cb495386a41227b06c731801d616662af6ef948ed25a5c105.jpg)
 
 *Ichikawa's Red-Green Elspeth deck is capable of delivering one huge threat after another.* 
 
@@ -125,7 +125,7 @@ Suffice to say, Ichikawa had drawn precisely the kind of pressure he needed.
 
 Penned in by mulligans, missed land drops and an explosive start from Ichikawa, there was nothing Duke could do. His first Pro Tour Top 8 was over.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_ichikawahandshake.jpg)
+![](https://i.ormos.uk/d3/2f/d32f341d74090ef26e0c3fd6d148ac4eb9cacfebe9024183ca3640534d26d751.jpg)
 
 *Ichikawa's, however, had just begun.* 
 

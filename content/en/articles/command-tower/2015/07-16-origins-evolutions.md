@@ -76,7 +76,7 @@ render_recovery:
 ---
 The dust from *Magic Origins* Prerelease is settling just in time for its release Friday. While droves of you will be piling into *Friday Night Magic* at your local game stores, I'll be prepping to host a party most amazing.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Hedron-Crab.jpg)
+![](https://i.ormos.uk/13/b4/13b4d032b9a1b359929228a7aa7fbe611bd3b568deb7f1b41db291de32d1be8e.jpg)
 
 [Hedron Crab](https://web.archive.org/web/20150716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab) | Art by [Jesper Ejsing](https://web.archive.org/web/20150716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jesper%20Ejsing%22%5d)
 

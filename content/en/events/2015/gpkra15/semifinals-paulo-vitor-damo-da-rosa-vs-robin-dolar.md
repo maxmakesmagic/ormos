@@ -60,7 +60,7 @@ The *deck* with the best numbers at this Grand Prix was Esper Dragons. Five had 
 
 As is typical for the matchup not much happened for the first seven turns or so. At about turn eight, the first Dragon made it as far as the stack, but it took another couple of turns before the first actually landed on the battlefield. [Silumgar, the Drifting Death](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death) didn't stick around for long, though, but silently drifted to its own death at the hands of [Foul-Tongue Invocation](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation).
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_sf2_damodarosa.jpg)  
+![](https://i.ormos.uk/de/88/de8874b9765a9f6746e8b4017fb7a4315e452a21d38685d357d089e385a711e8.jpg)\
 *Paulo Vitor Damo da Rosa*
 
 Meanwhile, Damo da Rosa had been able to resolve quite a few [Dig Through Time](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time)s, with one naturally leading to another, and was keeping a full grip, whereas Dolar hadn't even drawn one of the key card and was slowly running out of cards in hand. But then he got his first too and soon the two sides appeared to be on equal footing once again.
@@ -73,7 +73,7 @@ Dolar's [Ugin, the Spirit Dragon](https://web.archive.org/web/20150419000000/htt
 
 **Paulo Vitor Damo da Rosa 0-1 Robin Dolar**
 
-**![](http://media.wizards.com/2015/events/gpkra15/gpkra15_sf2_dolar.jpg)**  
+**![](https://i.ormos.uk/e8/58/e858c92221fbdf22e7fa054b501bcf65255228e6493cae0cf7b8449bce338f77.jpg)**\
 *Robin Dolar*
 
 Where the first game had almost been an hour-long affair, the second was over in mere minutes. Damo da Rosa had kept a land-heavy opening hand and was unable to do anything about Dolar's face-down [Stratus Dancer](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Dancer). On turn seven, [Stratus Dancer](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Dancer) helped to force [Dragonlord Ojutai](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) past Damo da Rosa's [Dissolve](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), and the 8 power worth of fliers took the game in record time.

@@ -214,7 +214,7 @@ This is how the world ends. Not with a bang, but with the clicks of thousands of
 
 *Rats.* 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc225_packrat.jpg) 
+![](https://i.ormos.uk/ab/d0/abd0a0c5fb457352c91f35c8bebda269525339ad90e4fb94e43ab841c8009b78.jpg)
 
 Pack Rat | Art by [Kev Walker](https://web.archive.org/web/20121211000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev%20walker%22])
 
@@ -367,7 +367,7 @@ Making you discard each turn is a small price to pay, especially since you will 
 
 Derrick originally played only three, but I think I would go one step further and play the full four. You can always discard redundant copies to herself, and when she's fighting off creatures having multiples can be quite useful.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc225_burncards.png) 
+![](https://i.ormos.uk/33/a1/33a1a39fbe97011af863df90b163c0216c277661b9f780a04e33dd9568428278.png)
 
   
 
@@ -474,7 +474,7 @@ With a highly aggressive Rakdos deck already at the forefront of Standard I want
 
 If you've wanted to play a unique Rakdos deck that preys upon some of the slower control decks in the format, this is precisely what you're looking for!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc225_shrieking_affliction.jpg) 
+![](https://i.ormos.uk/24/90/24903f0dddfb7f3bf8a7f975cb3fd9f687156a7a33dd5f8fc9035adbe16382d7.jpg)
 
 Shrieking Affliction | Art by [Johann Bodin](https://web.archive.org/web/20121211000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22johann%20bodin%22])
 
@@ -1198,7 +1198,7 @@ So, what's in store for ReConstructed next year?
 
 Well, mostly more of the same. I'm picturing some articles on Orzhov, Dimir, Gruul, Boros, and Simic in the near future.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc225_gtc_guilds.jpg) 
+![](https://i.ormos.uk/e9/3a/e93a3389c2ba7f9f06fba0e1ccaa9350bc9d63fdf3a21c4e9cf883b2cf9c8269.jpg)
 
   
 
@@ -1221,6 +1221,6 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

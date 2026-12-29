@@ -81,13 +81,13 @@ render_recovery: []
 ---
 This week, you've been enjoying [the exciting new cards coming with *Commander (2021 Edition*)](/en/articles/card-image-gallery/2021/04-10-commander-2021-edition), full of even more *Strixhaven: School of Mages* characters, themes, and intercollegiate fun. If you're looking for more previews, you won't find them here—but we do have something else that's new to show you.
 
-![Retail vs Minimal](https://media.wizards.com/2021/images/daily/g55rRZyDyJ.png)
+![Retail vs Minimal](https://i.ormos.uk/ce/ed/ceed6c58cebbf314b43faf6deb3b5f083ab5d3101cdf5d35b192ea667c7b5d61.png)
 
 [As we were gearing up for *Strixhaven* previews](/en/articles/feature/2021/02-18-the-first-lesson-introduction-to-strixhaven), we shared that we were beginning our move away from plastic packaging and that the *Commander (2021 Edition)* would be among the first to show off the changes. While one style of packaging looks similar to previous Commander releases, there are now clear differences and *two* versions.
 
 In stores, you'll find the beautiful full-color packaging, showing off one of the new commanders for each college's deck.
 
-![Commander decks – retail packaging](https://media.wizards.com/2021/images/daily/29cOxOn2pp.png)
+![Commander decks – retail packaging](https://i.ormos.uk/34/b5/34b5d14f8de0468bfcdf203e686c3e058a54d53e8886b3dad95fbc82089b7f10.png)
 
 The "card" you see facing out? It isn't a card at all but a graphic printed directly on the packaging. Gone is the plastic cover holding oversized commander cards in place. And the graphic printed on the package? It's printed with a foil effect without a plastic lining, so it's recyclable.
 
@@ -97,7 +97,7 @@ The deck box itself is smaller and easier to transport than before, similar to t
 
 It also includes double-sided tokens for the deck, a life wheel, and a replacement for the oversized foil cards from Commander releases in the past: the display commander. It's printed on a thicker cardstock and is not a tournament-legal *Magic* card, but it still allows you to show off your commander *and* carry it inside the deck box.
 
-![Commander deck – minimal packaging](https://media.wizards.com/2021/images/daily/pVDoxEIY4p.png)
+![Commander deck – minimal packaging](https://i.ormos.uk/ad/56/ad566721ef9ef32eb5e029d3873abbbdcb76881812f561fd02cf1d3e9db341de.png)
 
 If you aren't near a local game store and shop online for upcoming *Magic* releases, you may instead find a "minimal packaging version" of the deck. While it doesn't feature the beautiful look of the typical retail packaging, instead using a corrugated cardboard box to contain the product, it delivers almost everything the same way using even less material and space.
 

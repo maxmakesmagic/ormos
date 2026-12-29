@@ -81,44 +81,44 @@ Core Sets don't have a story, per se. But that doesn't mean they're not full of 
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%2813%29.png)
+![](https://i.ormos.uk/d8/9e/d89efa0120a8e0b208c2e1e24664f52f2f21f575a071cec349c1f27757f793ef.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%2814%29.png)
+![](https://i.ormos.uk/24/dc/24dc1eec40c4011b5ce7d81a7f2ea3ae531e1eec9661353361a1e7220112edbc.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%2815%29.png)
+![](https://i.ormos.uk/e2/bd/e2bd76a73e97ad5231c9a52e311c5cda8359e01244536970a9a1e0f0bb2a4384.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%2819%29.png)
+![](https://i.ormos.uk/ca/00/ca007e76c7feea27a63359f19bf5d6077c2ea865201a74ef14a6b9cee9e51a9d.png)
 
-![](https://media.wizards.com/2020/images/daily/subira27sajYYdns.png)
+![](https://i.ormos.uk/ad/25/ad25336b348f0eef093b3fabf8b1485e6466067e9b6b51862db67028fb5c2d6a.png)
 
-![](https://media.wizards.com/2020/images/daily/kaervek3Yhs28UdS.png)
+![](https://i.ormos.uk/b2/26/b226504072c16ebe44d8a456069158000908e79a88b843f738e26f5a31ee7cfb.png)
 
-![](https://media.wizards.com/2020/images/daily/niambi2Tyw435Ys.png)
+![](https://i.ormos.uk/4d/b1/4db12d94402cac0d9ad145a87e7b7ea4de4af21e2758000b0534eed1f1f33e5a.png)
 
-![](https://media.wizards.com/2020/images/daily/radha2Ysu938Uy.png)
+![](https://i.ormos.uk/bf/81/bf81ba743dda80bb4ffbfbeef20ac47293e8f18c36f300fcb1186cde860653b8.png)
 
-![](https://media.wizards.com/2020/images/daily/barrin98Ysus72BHS.png)
+![](https://i.ormos.uk/2e/8b/2e8b00a6ea3b82b0e0faff03bdfccdc2718e6d7377be5e87d2093de09a5c7134.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%289%29.png)
+![](https://i.ormos.uk/95/6b/956b7444cf06a91f6fa41a9ce5c97830814c9d5fb7263a3c9e34c96c03af9042.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%283%29.png)
+![](https://i.ormos.uk/0d/99/0d995247cc8e1edecb1ec95627a65076b7fe3a5daceefed6b24119e4a2229d54.png)
 
-![](https://media.wizards.com/2020/images/daily/standard83uhyYDhs8.png)
+![](https://i.ormos.uk/8b/df/8bdf2813f560298b88d16bcd77dc9dae7bb6c8eb012bef8b2d56022d85cf2109.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%2812%29.png)
+![](https://i.ormos.uk/7c/92/7c9275ba01986bde4f02c77f272caef7410b6b461954d0d7e0cfba24cf505f32.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%2810%29.png)
+![](https://i.ormos.uk/a0/6b/a06bbe684e0df16caec4198776ec44f492161062cdc897bb3eb462505bd77528.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%2811%29.png)
+![](https://i.ormos.uk/dc/19/dc1954c96d73c75ae5f1d8e4fdc31081fdc107d6aad61ed6f190f00d57c39012.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%281%29.png)
+![](https://i.ormos.uk/37/4c/374ca70d606fe2541c8e67b7ec7b57353150ee0834b5ab207bc5cea182865baf.png)
 
-![](https://media.wizards.com/2020/images/daily/solidarity783ysdYDGs.png)
+![](https://i.ormos.uk/09/19/09193f9fe264dde529d2f1c176104b7481679ee32f9781278cf869965041b894.png)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_NOT_Teferi_graphics%20%285%29.png)
+![](https://i.ormos.uk/b6/ee/b6ee88bb6c3b427bd3f5105ec78122aa6bd48b7079a446cdc85dc80f8f7b9bae.png)
 
-![](https://media.wizards.com/2020/images/daily/incinerator847hsyay77.png)
+![](https://i.ormos.uk/96/f2/96f2dcaf29cc3e17a760242b5466d038876a37973b085325864205d2df84096c.png)
 
-![](https://media.wizards.com/2020/images/daily/garruk27UUdshY.png)
+![](https://i.ormos.uk/df/79/df79816427476e1cccbaa13e9d45ce013c7d7d3004ed8b694b9f5fde1e264ea5.png)
 
-![](https://media.wizards.com/2020/images/daily/harbinger9hhYsdh34.png)
+![](https://i.ormos.uk/36/b2/36b2f11f51b9acc0d68fb74b9c26d7263e1bcb3120789105e4a08c302ee0e38a.png)

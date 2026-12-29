@@ -101,7 +101,7 @@ Edel pressed on regardless, waking up two [Mutavault](https://web.archive.org/we
 
 While Betschart re-built a board with [Nightveil Specter](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) (which immediately got [Chained to the Rocks](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks)), followed by a [Desecration Demon](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) and another [Nightveil Specter](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter). However, it was not a fast enough clock. Edel chump-blocked the Demon with his Phoenix on one turn, then aimed a [Warleader's Helix](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix) to Betschart, getting the Phoenix back. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/edel_r9.jpg)
+![](https://i.ormos.uk/25/5e/255efdaab067fbcd2cca6dee501137b6f2bd0f47aeaa14e726f65820b323f863.jpg)
 
 *No. 10 Ranked Player Willy Edel* 
 

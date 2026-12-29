@@ -62,11 +62,11 @@ render_recovery: []
 ---
 I have come to absolutely love World *Magic* Cup Qualifier weekend. It really makes you appreciate the social network that connects the game all the way around the globe. As we were getting underway for the second day of the *Magic Online* Community Cup at Wizards HQ there was a crackle of excitement at word that Matej Zatlkaj had nabbed the last berth on the Slovakian team for the World *Magic* Cup.
 
-![](http://media.wizards.com/2014/images/daily/graphic_WorldMagicCupQualifiers.jpg)
+![](https://i.ormos.uk/55/e4/55e46f3f749e714b9380fcb4a6d00179d089413226b0335d1d92db06d4840fc8.jpg)
 
 Zatlkaj had been chasing after the berth and had made the Top 8 of a previous WMCQ this season. For the second season in a row, the member of the European coverage team was edged out of the captaincy by former World Team Champion Ivan Floch. Zatlkaj was thwarted throughout the WMCQ season last year but erased that all with his victory early on Saturday morning—at least early Saturday morning from our Pacific Northwest perspective.
 
-![](http://media.wizards.com/2014/images/daily/zatlkaj_twtw20140919.jpg)
+![](https://i.ormos.uk/27/90/2790e74388a49f6869fef7963165bb61e1a3bce60079e9fa6cb4338265096583.jpg)
 
 *Matej Zatlkaj*
 
@@ -78,7 +78,7 @@ Updates from various tournaments continued throughout the weekend. We followed a
 
 By the time we made it to the post-show dinner, Grand Prix Top 8 competitor Phil Napoli, two-time Pro Tour Top 8 competitor Andrew Cuneo, and Grand Prix Louisville champion Brian Braun-Duin had all fallen by the wayside. We sat around a cell phone, glued to the match between Grand Prix Las Vegas Champion Neal Oliver, with Mono-Blue Devotion, and Charles Zhang, with White-Black Midrange. Oliver had been hunting a WMCQ win across the country and—like Zatlkaj—had a previous Top 8 during the hunt. Also like Zatlkaj, he secured the berth on the last possible weekend.
 
-![](http://media.wizards.com/2014/images/daily/neal_twtw20140919.jpg)
+![](https://i.ormos.uk/df/1e/df1e518882067a877dd285efd9f4b91566c85152f2c86bfc7a82d16950c29905.jpg)
 
 *Neal Oliver*
 
@@ -106,7 +106,7 @@ Lloyd took Game 1, but the Pro Tour Champion knows a thing or two about playing 
 
 "I was in the lead for captain for a while, until Shaun (McLaren) won the PT," said Hayne, who took the most convoluted route onto the team possible. "Then I would have caught up at [Pro Tour *Born of the Gods*](/en/articles/event-coverage/undated/pro-tour-born-of-the-gods-coverage-events) but missed Top 25 on tiebreaks. I ended up playing all three WMCQs, coming 18th in Toronto, Top 8ing in Montreal—despite missing Round 3 due to flight problems—and finally winning in Edmonton."
 
-![](http://media.wizards.com/2014/images/daily/hayne_twtw20140919.jpg)
+![](https://i.ormos.uk/bc/07/bc07e2a8833d30299748158091c9ede0a452f1087002b1b7621cfdacd4da1edf.jpg)
 
 *Alexander Hayne*
 
@@ -116,7 +116,7 @@ Hayne had high praise for Fournier, regarded by many as one of the top up-and-co
 
 Another team that will have great expectations placed upon it is the Swedish team, captained by [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) finalist Joel Larsson. Hall of Famer, Pro Tour Champion and five-time Pro Tour Top 8 competitor Olle Råde, and 2010 Worlds semifinalist Love Janse were already making up a team that Larsson was very excited about. The addition of relatively unknown Poya Nobari did nothing to diminish that excitement.
 
-![](http://media.wizards.com/2014/images/daily/nobari_twtw20140919.jpg)
+![](https://i.ormos.uk/b7/5c/b75ca4e2353b3570ecf765cfa241c4f070fef5bcc22f2d32b009e75aa21df5ef.jpg)
 
 *Poya Nobari*
 

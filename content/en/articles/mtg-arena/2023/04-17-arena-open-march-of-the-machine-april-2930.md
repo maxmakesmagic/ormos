@@ -64,7 +64,7 @@ Phyrexian forces have punched into untold planes, and let's face it: things are 
 
 [*March of the Machine*](https://gtly.to/XkWuLY3ab) is the name of the game in this Arena Open where you'll compete in Sealed and Draft matches using the new set. Start planning your strategies now by learning the cards in the [*March of the Machine* Card Image Gallery](/en/articles/card-image-gallery/2023/03-29-march-of-the-machine-card-image-gallery), and reading the [*March of the Machine* Mechanics](/en/articles/feature/2023/03-29-march-of-the-machine-mechanics) and [*March of the Machine* Release Notes](/en/articles/mtg-arena/2023/04-17-mtg-arena-release-notes-march-of-the-machine) articles.
 
-![Arena Open April 29–30 splash](https://media.wizards.com/2023/images/daily/wrodrinez1ju.jpg) 
+![Arena Open April 29–30 splash](https://i.ormos.uk/42/e1/42e123d59d22c7830f47ac6e5f863f92fa6bc1e075aece48ab553bc0a82043d6.jpg)
 
 Before we take a dip in the glistening oil of this Arena Open's details, we first need to cover a few important points:
 
@@ -85,8 +85,8 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 
 Everyone who enters will receive Atraxa avatar:
 
-![Atraxa avatar profile](https://media.wizards.com/2023/images/daily/avatar_atraxa.png)  
- ![Atraxa avatar entry reward in the April 29–30 Arena Open](https://media.wizards.com/2023/images/daily/avatar_full_atraxa.png) 
+![Atraxa avatar profile](https://i.ormos.uk/72/38/72387d44b3a479674bd6c84d778ea703ee307030341298e0c21ec14b0a8a9450.png)\
+ ![Atraxa avatar entry reward in the April 29–30 Arena Open](https://i.ormos.uk/c0/0b/c00b05358e10631eb134dec8191d8d9a9b660fc8fcf8ffa835c313d6299b63da.png)
 
 ### Day 1 Event Details
 

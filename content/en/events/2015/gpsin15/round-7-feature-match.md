@@ -60,7 +60,7 @@ Sclauzero mulliganed once, which isn't disastrous for his Naya [Collected Compan
 
 Mihara began Game 2 with a [Grim Lavamancer](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer), while Sclauzero missed his second land drop. The [Noble Hierarch](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) he'd been hoping to carry him through the land shortage was soon Roast'd while the Lavamancer melted a [Wild Nacatl](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl). Sclauzero found a [Horizon Canopy](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Canopy) on turn 3, but his tempo was lost, and Mihara calmly traded his cards for Sclauzero's threats before eventually playing a [Splinter Twin](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) on his [Deceiver Exarch](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) and making many, many copies of the 1/4.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_R7_Mihara.jpg)  
+![](https://i.ormos.uk/92/fe/92fe616a4a4a8416b86b44c80a06ca84db5c82ea8c5a32661817de31d129865b.jpg)\
 *Makihito Mihara mostly makes many, many monsters.*
 
 **Sclauzero 1 – Mihara 1**
@@ -75,7 +75,7 @@ When the Australian attacked, Mihara summoned a [Deceiver Exarch](https://web.ar
 
 Mihara could only smile back and say "good... card."
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_R7_Sclauzero.jpg)  
+![](https://i.ormos.uk/53/01/530124b6cb2978a7c5a58ba1eb8ee7cf50bf8f546e0d1fe1b1bf1483f16a97cb.jpg)\
 *Joseph Sclauzero's choke is no joke.*
 
 Mihara untapped a Mountain, [Cascade Bluffs](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cascade+Bluffs), and his [Stomping Ground](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground), and inhaled heavily, before finally laughing at his own misfortune. He shook his head, but drew and played an [Engineered Explosives](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) for 1, wiping out the rest of Sclauzero's team.

@@ -52,7 +52,7 @@ archive_source:
   sha256: eb0f568a3156c7311fcb242d05986fb7c6d0e99da0a375e8d993a9ba2cc48633
 render_recovery: []
 ---
-![](http://media.wizards.com/2018/events/ptrix/ptrix-feature-sun.jpg)
+![](https://i.ormos.uk/c9/3d/c93d1889db3779812eae1f50b80d266029c6110607ab4acde5b66fc6166e0f10.jpg)
 
 "Stake your claim. Dominate the opposition. Rule the city."
 
@@ -62,7 +62,7 @@ The fight for control over the Immortal Sun between the four tribes had been the
 
 Here, in Bilbao, we bring these epic battles to live at "The Rivals Table," a dedicated feature match which pitted the reigning Rival against an eager contender. After winning Pro Tour *Ixalan* in Albuquerque, we bestowed upon (1) Seth Manfield a Pro Tour Champion trophy, as well as the honorary Immortal Sun.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-feature-manfield.jpg)  
+![](https://i.ormos.uk/2a/51/2a51f2c426e0291bd45e864373ede81ca8ba38651fe9d84a7f8c306c6d8bec2b.jpg)\
 *No. 1 ranked player Seth Manfield started the Pro Tour off at the Rivals table as the prior event's winner.*
 
 Manfield kicked off the day as the first Rival, where he would try to protect the relic for as long as he could. If he were able to slay an incoming usurper, he would be able to bathe in the energy of the Immortal Sun for another hour. Oh, the rush of vitality! So precious!
@@ -73,7 +73,7 @@ Sadly, Manfield was slain by Collin Rountree in Round 1. After axing Goliath, Ro
 
 No longer having the City's Blessing on his side, he was defeated by Adriano Moscato, one of Italy's 2017 World *Magic* Cup representatives. It was during Round 4 when Moscato had a first taste of the exuberance. He seemed to like it, so he didn't let go! Steamrolling through Round 5 (Toshiki Okai), Round 6 (Elias Watsfeldt), Round 7 (Lim Zhong Yi), and Round 8 (Michael Lagamba), Moscato not only won all his five Modern matches, but also closed Day One as the lone undefeated player out of the massive, massive field. [The Immortal Sun](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Immortal+Sun) was rumored to be more valuable and powerful than any artifact in existence, not only promising boundless wealth, the strength of empire, command over nature, and eternal life!
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-feature-moscato.jpg)  
+![](https://i.ormos.uk/f3/cd/f3cd6966eb115b160c56a5f48a292f246f478dd94f70edc07c136c253385216c.jpg)\
 *Adriano Moscato maintained control of the Rivals table throughout the rest of Day One.*
 
 Going into Day Two in the top seed, Moscato returned to the Rival table in Round 9 where he played against Lucas Esper Berthoud. The Pro Tour *Aether Revolt* Champion showed Moscato who was boss and wrested the Rival title as he rose to the very top of the standings.
@@ -91,4 +91,4 @@ What were the cardinal rules if no battle took place? Since there was no defeat 
 
 If the road is easy, you're likely going the wrong way. However, when you survive the adversity, you'll come out a stronger person than before. Tomorrow, Vieren will face the biggest battles of his life. With the might of Orazca and the City's Blessing on his side, he might just be able to ascend above all at the very end.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-feature-map.jpg)
+![](https://i.ormos.uk/d5/a7/d5a765fb3133036b3da9f5f445d72e0296de15c02bf5a0f52ac0954a11ba5d52.jpg)

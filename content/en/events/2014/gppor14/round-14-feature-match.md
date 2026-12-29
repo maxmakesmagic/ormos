@@ -60,7 +60,7 @@ Talk about a lightning-fast match. Gardner described it best when he said, simpl
 
 It was a clinic in the power of the white Convoke cards in the set. Yu was able to utilize [Midnight Guard](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Guard) all the way to its convoking potential thanks to [Triplicate Spirits](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits). That kept him alive long enough to play [Avacyn, Guardian Angel](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Guardian+Angel) with enough mana open to activate its abilities. After two turns of having his [Krenko's Enforcer](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%27s+Enforcer) blanked by the Angel, Gardner packed it in for Game 2.
 
-![](http://media.wizards.com/2014/events/gppor14/r14_calcano.jpg)
+![](https://i.ormos.uk/2b/aa/2baaf9ac440d26603007e422d294b8b545c6dafeba743bb4a3b06e3f17539841.jpg)
 
  
 
@@ -80,7 +80,7 @@ Not for long, though, as Painter conceded and moved on to Game 2 as quickly as p
 
 In that game [Spirit Bonds](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds) showed up against for Gatica. But it wasn't in time and it wasn't enough as [Charging Rhino](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Rhino) and [Kalonian Twingrove](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Twingrove) (and its twin, of course) were able to outrace the fliers and send the game into a deciding third one that threatened to end the match before Calcano and Katz could finish.
 
-![](http://media.wizards.com/2014/events/gppor14/r14_yu.jpg)
+![](https://i.ormos.uk/46/e6/46e6599f989a0927d7f2208b46412f57c8b1e7ece6282a45cdd3bd6759cb2400.jpg)
 
  
 

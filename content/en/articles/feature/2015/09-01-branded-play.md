@@ -65,13 +65,13 @@ For the past few years, we've been experimenting with what the Prerelease experi
 
 When you head into the Prerelease to play, what you'll be handed is pretty simple—but it's also incredibly functional and wonderful: this *Battle for Zendikar*-themed box.
 
-![](http://media.wizards.com/2015/images/daily/0WFRVwJz7Z.png)
+![](https://i.ormos.uk/a9/4b/a94b87079b6659ea505c131979c6611d2d15338bc33c952874a5dc3893653509.png)
 
 You may have been used to receiving boxes like these in the past. But unlike previous boxes, this box is new and improved. It's actually a fully functioning, normal-sized deck box to store all of your cards in!
 
 Check out that D20 storage area on the bottom!
 
-![](http://media.wizards.com/2015/images/daily/Yc2C3cJBTL.jpg)
+![](https://i.ormos.uk/08/6b/086b01243e84b4bb7c2dc643e178e9898c632c185a5d3a58b1affb21ce8ac8cd.jpg)
 
 Inside this box are six *Battle for Zendikar* boosters. No seed pack or choice necessary: Everybody gets an identical box to start with. In addition to the boosters, you have the aforementioned D20, a helpful deck building guide and story insert, and the premium foil, stamped Prerelease card!
 

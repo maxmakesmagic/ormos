@@ -92,7 +92,7 @@ Only two main deck and two sideboard cards separate these two lists.
 
 "Raphael Levy wanted to play [Ætherling](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling)s and [Disperse](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse), and I didn't," Dagen explained. "We were doing jiu-jitsu earlier this week, and he choked me out, so this was my form of defiance."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/finals_dagen_dezani.jpg)
+![](https://i.ormos.uk/28/94/2894b968e7736cde1442a090574215b8b9e6f725ba1ed913ee5db09c18c01479.jpg)
 
   
 *Teammates, countrymen, and friends battle for the title of Pro Tour *Theros* Champion.* 
@@ -109,7 +109,7 @@ Dagen, meanwhile, had been working towards a different devotion card: [Master of
 
 Both players got their Thassas online and began to attack. Dagen went straight for the life total, while Dezani wanted to cripple Dagen board. He had an advantage in devotion, and he wanted to push that advantage so that his [Master of Waves](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) would be lethal. This would force Dagen to throw his smaller creatures away or die, putting him out of devotion, and thus Dezani out of danger of being killed by an unblockable Thassa. It took two tries, but when Dezani managed to make a [Master of Waves](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) stick, it pumped out an impressive eight tokens, more than Dagen could handle, giving the first game of the match to Dezani and his Master.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/finals_dezani.jpg)
+![](https://i.ormos.uk/ae/57/ae57302f8f9b9820a263de55021c4e2d7f9a8e445132c523fdb340eee1252ca8.jpg)
 
   
 *Dezani pushes the advantage with [Master of Waves](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), a game-breaking card in the mirror match.* 
@@ -122,7 +122,7 @@ You would think that with a Thassa scrying every turn that Dezani would be able 
 
 "Our decks looked really bad that game," Dagen joked after the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/finals_dagen.jpg)
+![](https://i.ormos.uk/7b/11/7b11acbbe67451f4fe7ea7439826ab70ac1b454523d45ed426a23689eac5092b.jpg)
 
   
 *Dagen climbs back into the match with a win in the second game, evening things up 1-1.* 

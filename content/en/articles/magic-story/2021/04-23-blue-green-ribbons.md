@@ -74,7 +74,7 @@ render_recovery: []
 
 Zimone Wola counts the clusters of bubbles floating in her glass of Kiwano Fizzy Pop. Firejolt Café begins to fill up as news that Ellina, the resident barista, is giving out free drinks to mages to commemorate the end of session exams. An abundance of cackles and a cloud of chitter-chatter hang thick above the mages twittering about the week-long exams, how difficult or breezy some of the questions and tasks were, and, most importantly, the end-of-the-session Mage Tower game later this evening.
 
-![Zimone, Quandrix Prodigy](https://media.wizards.com/2021/images/daily/c4rd4r7_7ds6Desdyy.jpg)
+![Zimone, Quandrix Prodigy](https://i.ormos.uk/2b/2f/2b2fe73dd35b367c93c2cfa578a8b53b855c6694ca78b0c9fbc4ffcfda44a68b.jpg)
 
 [Zimone, Quandrix Prodigy](https://web.archive.org/web/20210423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zimone%2C+Quandrix+Prodigy) | Art by: [Ryan Pancoast](https://web.archive.org/web/20210423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -214,7 +214,7 @@ After the introductions, the dean begins her class with a recap of their first-y
 
 "Remember, the trick is to mold with your eyes and not your hands," Kianne echoes as she walks each mage through their first complex conjuring.
 
-![Basic Conjuration](https://media.wizards.com/2021/images/daily/c4rd4r7_Hsye76dDse.jpg)
+![Basic Conjuration](https://i.ormos.uk/76/ff/76fffc76b50eecb92d04e570275661bce4072036b543ca5d6ae9c29d6393b73e.jpg)
 
 [Basic Conjuration](https://web.archive.org/web/20210423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basic+Conjuration) | Art by: [Randy Vargas](https://web.archive.org/web/20210423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Randy%20Vargas%22%5D)
 
@@ -306,7 +306,7 @@ The moon tonight is shy. It is hiding behind the clouds, biding its time for all
 
 Zimone stands. "Are you the one they call the Codex Vocifera?"
 
-![Codie, Vociferous Codex](https://media.wizards.com/2021/images/daily/c4rd4r7_sye77d6Dse.jpg)
+![Codie, Vociferous Codex](https://i.ormos.uk/17/e9/17e977b5aac2a7c90cdfb3c9d1dbc5077297201ff34fc166bafb2a6079132623.jpg)
 
 [Codie, Vociferous Codex](https://web.archive.org/web/20210423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codie%2C+Vociferous+Codex) | Art by: [Daniel Ljunggren](https://web.archive.org/web/20210423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 
@@ -382,7 +382,7 @@ Extus and Pita raise both their hands into the air.
 
 "Trading with the devil," Zimone snarls, and whips the braid of blue-green ribbons at the two men, sending them crashing into the wall at the far end of the room. "You would grind Strixhaven to dust if you possessed such power."
 
-![Decisive Denial](https://media.wizards.com/2021/images/daily/c4rd4r7_sjudysGGe3.jpg)
+![Decisive Denial](https://i.ormos.uk/19/e0/19e0da64a002ba7ca7b26c05381265cf7f9cdf22f6880740c61d8e25f42c2819.jpg)
 
 [Decisive Denial](https://web.archive.org/web/20210423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decisive+Denial) | Art by: [Lorenzo Mastroianni](https://web.archive.org/web/20210423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lorenzo%20Mastroianni%22%5D)
 

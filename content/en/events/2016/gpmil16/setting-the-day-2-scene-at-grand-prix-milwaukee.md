@@ -58,7 +58,7 @@ Here are the storylines we'll be following today.
 
 # Severa Leads the Pack in his Backyard
 
-**![](http://media.wizards.com/2016/events/gpmil16/d1ud_severa.jpg)**
+**![](https://i.ormos.uk/40/64/40645d6ac064b3dcb00bc4d8ad11ceb4791746938f3f32dfedae0c710b881546.jpg)**
 
 The Madison crew has received plenty of praise from the community, and their results continue to demonstrate why. The latest standout is Matt Severa, who has earned a record-tying three Grand Prix titles this season and is well on his way to a fourth after a perfect 9-0 start at Grand Prix Milwaukee. He's won his last 20 Grand Prix matches entering Day 2 and has to be considered the favorite to win here today.
 

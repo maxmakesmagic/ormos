@@ -153,7 +153,7 @@ One of the common complaints I got last fall was about the gap between *Guilds o
 
 # *Guilds of Ravnica* and *Ravnica Allegiance*
 
-![GRN](https://media.wizards.com/2019/images/daily/MM20190826_GRN.jpg)
+![GRN](https://i.ormos.uk/6a/21/6a21929edbde5d6c0f6cf9191b4bb6b7e48af7972609503b42dcc3044f206f32.jpg)
 
 I'm going to be talking about these two sets together as they were designed together and really hold together as a larger unit.
 
@@ -187,7 +187,7 @@ This was another common complaint I got from drafters. *Guilds of Ravnica* was s
 
 # *War of the Spark*
 
-![WAR](https://media.wizards.com/2019/images/daily/MM20190826_WAR.jpg)
+![WAR](https://i.ormos.uk/d8/f5/d8f52d6cc76dd312d9e0fbbea43686acefc901343ade699527c23085f4116728.jpg)
 
 ## Highlights
 
@@ -225,7 +225,7 @@ Another major complaint I got was that Dack Fayden didn't get a card in the set
 
 # *Modern Horizons*
 
-![MH1](https://media.wizards.com/2019/images/daily/MM20190826_MH1.jpg)
+![MH1](https://i.ormos.uk/1a/a6/1aa664af9bce2eb749a983fb68fbdf5c64f7e4fe6a919d2ba24c4d47332009c5.jpg)
 
 ## Highlights
 
@@ -257,7 +257,7 @@ With the tight time window between this set and *Core Set 2020,* and the higher 
 
 # *Core Set 2020*
 
-![M20](https://media.wizards.com/2019/images/daily/MM20190826_2020.jpg)
+![M20](https://i.ormos.uk/e3/ab/e3ab7741237033bbbc34960473786244b418ee6db69a0e766ef184c4eadc0f85.jpg)
 
 ## Highlights
 

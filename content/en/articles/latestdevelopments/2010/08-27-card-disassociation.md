@@ -151,7 +151,7 @@ Incite
 
 **Magic** Ramp;D often gets into big debates over little things. One example of such a thing is the clause on [Incite](https://web.archive.org/web/20100827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incite) that turns a creature red. I was in favor of this because I liked the flavor that it represented and I thought it gave the card, which was a very minor effect either way this debate went, something slightly more to do. Others thought it was silly, added extra complication for no gain, and wasn't worth it. I don't really expect that you care much about this card, but it is a perfect example of how every word on every **Magic** card is scrutinized. 
 
-![](http://media.wizards.com/images/magic/daily/ld/ld105_Incite.jpg)  
+![](https://i.ormos.uk/cb/69/cb69295e96bd6c6e7f0801f53418faf59cf302b7b7cbdcc44e4518b26a33efde.jpg)
 
 While we're here, I suggest you have a look at the fantastic art on this card. The guy in back is so scared! I also enjoy how the piece captures the moment just before the figure in the foreground lunges for your throat.
 
@@ -195,7 +195,7 @@ Mystifying Maze
 
 Several people have asked me why this doesn't work the same way as Maze of Ith. Under our new model of core sets, we are no longer tied to the past. If **Magic** did something before that we think was worth doing, but we don't like how **Magic** did it before, we just do it right instead of propagate the mistake. In this case, there are two things wrong with Maze of Ith. One is that it doesn't make mana. We think that lands that don't make mana break expectations and are confusing, so we don't do that anymore. The other is that [Maze of Ith](https://web.archive.org/web/20100827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze+of+Ith) just untaps the creature. When we thought about what happens when you get lost in a maze, we realized that you don't just say "I'm lost!" and then leave the maze tapped. A good maze means that you're stuck in it for a while, so we put a time delay in between being lost and coming out.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld105_Mystifying_Maze.jpg)  
+![](https://i.ormos.uk/61/b0/61b0a022ff434b18c6eb0c78ac53ae6f296c03e5f7598b25e86768f234d0c5bd.jpg)
 
 The past few weeks have brought in a cascade of positive feedback about ***Magic** 2011*. Standard looks fantastic, and several players have told me how much they like ***Magic** 2011* Draft. I think it's the best core set we've ever made, and I'm glad that everyone out in the world is having fun with it. As you can see from these stories, we put tons of effort into the set, and it's great to see it pay off. As always, thanks for playing, and I'll see you next week.
 

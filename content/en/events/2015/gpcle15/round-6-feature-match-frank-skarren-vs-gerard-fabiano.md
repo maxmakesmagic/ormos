@@ -101,7 +101,7 @@ Out of time to ask more, Fabiano had to settle for just that as the second game 
 
 This battle was closer, as Fabiano's [Jeskai Sage](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Sage) attacked Skarren early and often. Though Fabiano was stuck on two lands, [Whisperer of the Wilds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds), [Temur Banner](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Banner), and [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) all helped pull Fabiano along despite the missing mana.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcle15_r6_skarren.jpg)  
+![](https://i.ormos.uk/f6/17/f61758d8aee2c5a603ce11631e6e00a6b359920ac0ef5e49feb5be0b4cb1b169.jpg)\
 *Frank Skarren worked to take advantage of Fabiano's missing mana in the second game.*
 
 [Hunt the Weak](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) took care of one part of Fabiano's access to mana, but seeing two cards each turn thanks to [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) Fabiano kept up with answers like [Arc Lightning](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) and [Cancel](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel).
@@ -118,7 +118,7 @@ Fabiano kept his hand full at the end of his turn, and Skarren used his next to 
 
 Every trick and haymaker had counted so far, though at 14 life to Fabiano's 3 put Skarren in the commanding position.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcle15_r6_fabiano.jpg)  
+![](https://i.ormos.uk/34/9a/349a608f92105fb3803f542ff3aa67d49e73c55a67fa8df36c0ecd3300734bd9.jpg)\
 *Gerard Fabiano fought with every tool he could cast as his slowly pulled himself out of his mana woes.*
 
 [Atarka, World Render](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%2C+World+Render) was a fine body for Fabiano to fight [Thousand Winds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand+Winds), and discarding every turn to [Monastery Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Siege) had left Skarren with little to work, as well as one mana short of replaying his rare as a morph with mana to unmorph it.

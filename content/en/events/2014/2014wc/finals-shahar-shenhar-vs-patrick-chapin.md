@@ -88,7 +88,7 @@ In the first game, Shenhar cast Thoughtsieze to reveal [Murderous Cut](https://w
 
 Chapin cast [Ajani, Mentor of Heroes](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Mentor+of+Heroes) and it began to grow in loyalty as he looked at the top four cards of his library repeatedly. As Chapin sculpted his hand between Ajani and [Courser of Kruphix](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), Shenhar made his move with [Hornet Queen](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen), a [Whip of Erebos](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) on top of his Library. He played the Whip and used his hornet tokens to halve Ajani's loyalty.
 
-![](http://media.wizards.com/2014/events/2014WC/f_chapin1.jpg)
+![](https://i.ormos.uk/14/fb/14fb39c8a37fe6b609228222ee9870bf0cce80af5a056cbdead143b603defcb9.jpg)
 
 *Chapin, with years of experience at the top level, was calm and collected.* 
 
@@ -98,7 +98,7 @@ However, Chapin was assembling an army of his own. [Brimaz, King of Oreskos](htt
 
 "That's game," Chapin said as he scooped up his cards. Despite being above 20 life, just like Shenhar, Chapin knew he couldn't climb back out from the hole he now found himself in.
 
-![](http://media.wizards.com/2014/events/2014WC/sf_shenhar1.jpg)
+![](https://i.ormos.uk/b5/67/b5677b8d11fabd4df421c970c106123c73594e74c7592147050f64bc0c481846.jpg)
 
 *Shenhar's hornets take a commanding lead in the first game of the World Championship finals.* 
 
@@ -112,7 +112,7 @@ One dream began to fade under the bright lights of the feature match stage just 
 
 "I like it!" Chapin couldn't resist agreeing on how good that was for Shenhar when he cast a second turn [Satyr Wayfinder](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) to sink two monstrous creatures to his graveyard: [Hornet Queen](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) and the key card Utter-Leyton pointed out before the match, [Soul of Innistrad](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Innistrad).
 
-![](http://media.wizards.com/2014/events/2014WC/f_shenhar2.jpg)
+![](https://i.ormos.uk/3f/a0/3fa0f8b820449eed8497a04d7acdce43d607f302011a4a7e2d4a2bef0423b25c.jpg)
 
 *The young pro was close to cementing another title in his legacy.* 
 
@@ -120,7 +120,7 @@ One dream began to fade under the bright lights of the feature match stage just 
 
 Shenhar was on three lands with [Thoughtseize](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) showing when Chapin cast a main phase [Utter End](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End) to exile the Centaur, but Shenhar just cast another from his hand to play the Forest that was now on top of his deck. At six mana, Chapin passed back to Shenhar and cast [Hero's Downfall](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) during the draw step to kill [Courser of Kruphix](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix). Shenhar's [Thoughtseize](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) revealed what Chapin held and why he wanted Shenhar to be a step slower: two copies of [Bile Blight](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) and another [Hero's Downfall](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). One [Bile Blight](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) was discarded before [Pharika, God of Affliction](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%2C+God+of+Affliction) came down. Chapin just added another land and passed back.
 
-![](http://media.wizards.com/2014/events/2014WC/f_chapin2.jpg)
+![](https://i.ormos.uk/41/fe/41fe60794a2fe8ed914ece169e66e9a81fe2e296e8bda87adcd1919eab1cd727.jpg)
 
 *Chapin's dream of being a *Magic* World Champion was looking a grim, but the game wasn't over, and anything was still possible.* 
 
@@ -140,7 +140,7 @@ He paused to consider his options. He had only one left.
 
 Shenhar laughed as he shook Chapin's hand, a grin erupting on his face.
 
-![](http://media.wizards.com/2014/events/2014WC/f_winnershot.jpg)
+![](https://i.ormos.uk/fd/14/fd141b687f3029f475679ceb28a2d4d73e0174b87237f1d6d89ab0f767041af2.jpg)
 
 *Shahar Shenhar is not only the 2014 *Magic* World Champion, but the first player to win consecutive World Championship titles!* 
 

@@ -299,7 +299,7 @@ So let's talk Rakdos:
 
 I play a lot of Commander. It's the way to play that delights me the most. I get the power and randomness of Cube, the social action of multiplayer, and the pride of packing my coolest cards, all in one shot. I've written about "[the Social Contract](/en/articles/seriousfun/2012/10-30-commander-laws-for-public-gatherings)," [using all commons](/en/articles/seriousfun/2011/08-09-a-cheap-second-date), and [using *mostly* commons and uncommons](/en/articles/seriousfun/2012/12-04-scavenging-for-more). I even [created a database for around seventy submitted decks](/en/articles/seriousfun/2012/07-31-fun-by-the-numbers). 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf225_slaughter_games.jpg) 
+![](https://i.ormos.uk/ce/16/ce1689a6c4478fb34cbdff0225564a7436c6f638c63b270620d267b9271ff820.jpg)
 
 Slaughter Games | Art by [Steve Prescott](https://web.archive.org/web/20121211000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22steve%20prescott%22])
 
@@ -317,7 +317,7 @@ Speeding games up while doing what I've secretly wanted to do for a while is jus
 
 What do I mean?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf225_combo1.jpg) 
+![](https://i.ormos.uk/16/07/1607ee0e396eddbb9e30bbb8a0429cd5d89abccc93010df4290a9570acec29e5.jpg)
 
  *Earthquake, Molten Disaster, Comet Storm, Fault Line, Exsanguinate* 
 
@@ -325,7 +325,7 @@ What do I mean?
 
 I mean going big to send everybody home. Earthquake is the classic example, but modern riffs like Molten Disaster and Comet Storm are twists that I enjoy. Exsanguinate is now a staple in "Urborg, Tomb of Yawgmoth plus Cabal Coffers" decks, but you don't need only black mana to make it worth casting (unlike its distant cousins Consume Spirit and Drain Life). 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf225_combo2.jpg) 
+![](https://i.ormos.uk/db/a8/dba886b55cf794b2e03c3e594be49a140fae1bc14fa6914c90e5ac5c9af95c1c.jpg)
 
  *Caged Sun, Nirkana Revenant, Gauntlet of Power, Solemn Simulacrum, Rakdos Keyrune* 
 
@@ -333,7 +333,7 @@ I mean going big to send everybody home. Earthquake is the classic example, but 
 
 Making all that mana can be easy. While Nirkana Revenant and Caged Sun let us double up on a color, Solemn Simulacrum and Rakdos Keyrune are the grease that makes the wheels turn easily. Making as much mana as possible will empower a lot of big things. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf225_combo3.jpg) 
+![](https://i.ormos.uk/f7/ae/f7ae575dd8510e94d0bf04ae2a6f3def59169ab8245f6acbfa9b9fbd0fd3b193.jpg)
 
  *Liliana Vess, Diabolic Tutor, Praetor's Grasp, Demonic Tutor, Recoup* 
 
@@ -341,7 +341,7 @@ Making all that mana can be easy. While Nirkana Revenant and Caged Sun let us do
 
 When we're throwing our own party it makes sense to have favors. Depending upon who shows up and what we come across during the game, going out to find something special is awfully generous. Liliana Vess is an expert at getting what she wants, but Diabolic Tutor and Demonic Tutor are the eBay and Amazon of our deck. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf225_combo4.jpg) 
+![](https://i.ormos.uk/92/af/92af7244898ba6ca583cc903e1981dc2e1be3150bcef4c95caf76b0dce72e79d.jpg)
 
  *Decree of Pain, Dregs of Sorrow, Incendiary Command, Reforge the Soul, Greed* 
 
@@ -349,7 +349,7 @@ When we're throwing our own party it makes sense to have favors. Depending upon 
 
 I enjoy having things to do at parties. As the host, including ways to keep our hand full of fun is a sharp move. That way, we'll always have something more to share. Incendiary Command and Reforge the Soul has everyone join in on the fun, but a well-timed Dregs of Sorrow or Decree of Pain is more powerful. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf225_combo5.jpg) 
+![](https://i.ormos.uk/5f/e3/5fe32863c61b1cb217a1a5883145ac3a8d28302e30c920c1bf2593893b1a657d.jpg)
 
  *Stranglehold, Leyline of Punishment, Furnace of Rath, Wound Reflection, Havoc Festival* 
 
@@ -357,7 +357,7 @@ I enjoy having things to do at parties. As the host, including ways to keep our 
 
 No party is complete without bowls of punch. We're going to serve real punches instead. Havoc Festival and Wound Reflection is a potent one-two, but Stranglehold, Furnace of Rath, and Leyline of Punishment are all equally painful for our friends. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf225_combo6.jpg) 
+![](https://i.ormos.uk/59/8a/598a174b832390b050fb08e4523186038416032d6bf13bad8c51e6e5ec5e7a7c.jpg)
 
  *Slum Reaper, Killing Wave, Dread Cacodemon, Fleshbag Marauder, Massacre Wurm* 
 
@@ -365,7 +365,7 @@ No party is complete without bowls of punch. We're going to serve real punches i
 
 Perhaps the most interesting party game is present in every game of **Magic**: [Red Rover](http://en.wikipedia.org/wiki/Red_Rover). The goal is simple: one team sends in somebody to break through the other team's line. For **Magic**, I like to shortcut this by taking out anyone who can be on an opposing team. Slum Reaper and Fleshbag Marauder are quick ways to take out one blocker, but Killing Wave and Dread Cacodemoncan make entire teams vanish. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf225_combo7.jpg) 
+![](https://i.ormos.uk/a6/31/a6316ad9f5eae645d5251c9d6706c2fda1ef48a374f42ec59a5540dc800bf968.jpg)
 
  *Devil's Play, Steel Hellkite, Anathemancer, Temporal Extortion, Stuffy Doll* 
 
@@ -759,7 +759,7 @@ The spirit of celebrating with Rakdos isn't about defining the right way to do s
 
 Just don't be surprised or offended if others avoid playing a role in your carnival.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf225_rakdos_ringleader.jpg) 
+![](https://i.ormos.uk/e4/91/e491c577cba0cddd6e018796f107944b8d5ed36567dba2a71358ca4d29d47488.jpg)
 
 Rakdos Ringleader | Art by [Jason Felix](https://web.archive.org/web/20121211000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jason%20felix%22])
 
@@ -777,6 +777,6 @@ Which project is that? Check back in two weeks for the first piece again. It's t
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20140425110822/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20140425110822/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

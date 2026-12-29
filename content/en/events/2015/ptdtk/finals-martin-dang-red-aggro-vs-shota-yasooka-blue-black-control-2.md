@@ -63,7 +63,7 @@ We're down to the last match of Pro Tour *Dragons of Tarkir*. There are only two
 
 The matchup is a clash of classic archetypes, as Dang's Red Aggro deck is pitted against Yasooka's Blue-Black Control. The red deck is normally considered to be the favorite—Dang won 2-0 when he and Yasooka played in an earlier round—but the control deck benefits more after sideboarding. That last part becomes more relevant as the final is best-of-five rather than best-of-three.
 
-![](http://media.wizards.com/2015/events/ptdtk/f_dang_yasooka.jpg)  
+![](https://i.ormos.uk/00/2f/002fd331de9f7f5640bebfe1b9763bddfb673ef68ff6e931298f75266a1e9eab.jpg)\
 *Would Martin Dang follow up his Grand Prix win with a Pro Tour title, or would Shota Yasooka win his second Pro Tour trophy?*
 
 # The Games
@@ -74,7 +74,7 @@ Dang was not in a merciful mood, as he raced out of the gates with [Monastery Sw
 
 The mulligans caught up with him, and he sat there helplessly as Dang finished him off with Zurgo and a hasty, repeatedly dashed-in [Lightning Berserker](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Berserker) over a few turns. A [Wild Slash](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash) ended a short and extremely brutal first game.
 
-![](http://media.wizards.com/2015/events/ptdtk/f_dang.png)  
+![](https://i.ormos.uk/e9/9f/e99f4e132f8eef6b646548ed1722a5ba0fe7a660a0772fca2d9e3d0f598f27f8.png)\
 *Dang's deck is merciless.*
 
 Now it was time for the sideboard to come into play.
@@ -89,7 +89,7 @@ Yasooka was able to cast [Drown in Sorrow](https://web.archive.org/web/201504120
 
 Dang kept up the pressure with a steady stream of Goblins from a [Goblin Rabblemaster](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). Yasooka had an [Icefall Regent](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icefall+Regent) to both keep the Rabblemaster tapped down and stem some of the bleeding. It was only stemming some of the bleeding. The Dragon ate an attacker every turn, but that was no loss to Dang. He had plenty more Goblins and other expendable dash critters. Yasooka needed something to help his dragon. He didn't find it, and enough little red critters were able to slip past to whittle his life down to zero.
 
-![](http://media.wizards.com/2015/events/ptdtk/f_yasooka.png)  
+![](https://i.ormos.uk/6f/2f/6f2f5bf200af96d0eff7afac4c374e1ccd839b9c1110c2bd968571f8b921dcdd.png)\
 *Yasooka looks for ways to stave off an early demise so that his blue and black spells can take over the late game.*
 
 For Game 4, Yasooka was back on the play. This meant he'd at least have a chance to cast [Drown in Sorrow](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) before half of his life was bashed off.
@@ -106,7 +106,7 @@ Yasooka passed the turn with only lands in play. Dang aimed a [Lightning Strike]
 
 He didn't, turning over the last card in his to reveal yet another land. [Atarka's Command](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command) had done it again, giving the game, match and Pro Tour title to Martin Dang!
 
-![](http://media.wizards.com/2015/events/ptdtk/f_winnershot.jpg)  
+![](https://i.ormos.uk/28/8c/288c8f16cda6bec74b493d2742ce55a5f1c8cb61677b992033c64c6a851eb097.jpg)\
 *Congratulations to Martin Dang, Pro Tour Dragons of Tarkir Champion!*
 
 <section class="archive-deck" data-deck id="martin_dangs_red_aggro_pro_tour_dragons_of_tarkir">

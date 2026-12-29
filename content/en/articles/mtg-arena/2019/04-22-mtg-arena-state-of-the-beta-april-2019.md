@@ -81,13 +81,13 @@ With the April update, there is one thing and one thing only on everybody's mind
 
 Outside of the veritable army of planeswalkers, there is also a Zombie horde to reckon with. Good news is, sometimes the Zombie horde is yours and not under the thrall of an Elder Dragon-turned-god and his necromancer general. *War of the Spark* introduces the new keyword ability amass and the creature type Army. In *Magic: The Gathering Arena*, as your Zombie Army grows, your token will dynamically update across the three different illustrations available. You can learn more about these new mechanics, as well as the return of proliferate in Matt Tabak's [*War of the Spark* mechanics overview](/en/articles/feature/2019/03-31-war-of-the-spark-mechanics).
 
-![Amass Animation](https://media.wizards.com/2019/images/daily/9Aktj174QG.gif)
+![Amass Animation](https://i.ormos.uk/5b/e5/5be53f11b9dd6b107134221438b14480937831a6f70d2421764e007cb49d82df.gif)
 
 # Setting the Stage
 
 For *Guilds of Ravnica* and *Ravnica Allegiance*, we took you to the leaf-strewn cobblestone pathways of Ravnica in the fall. But that was before the Planar Bridge reduced the Chamber of the Guildpact to rubble as it tore an interdimensional portal through the Blind Eternities, unleashing a horde of death onto Ravnica. Sounds like Nicol Bolas has some explaining to do, so let's take the fight to him with a brand new *War of the Spark* battlefield. 
 
-![Battlefield Preview](https://media.wizards.com/2019/images/daily/n3n4bCp01l.gif)
+![Battlefield Preview](https://i.ormos.uk/e9/68/e968a264126e4bad1a875d37b91abe82c362fa380243aa18ba74f606dad7b44d.gif)
 
 The new battlefield takes place atop Bolas's Citadel after the Elderspell has been cast, stolen sparks flying across the battlefield on their way to fuel Bolas's ascension. Ravnica has been forever changed due to the war. . .but we'll leave it up to you to find out what else is new on this battlefield. Outside of the new battlefield, we're continuing to work on the available card styles in game, including our backlog from earlier sets. Additional *War of the Spark* cosmetic options will available next week. 
 

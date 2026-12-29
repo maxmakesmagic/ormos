@@ -221,19 +221,19 @@ We ended up using an idea we'd talked about in *Lorwyn* design, what we call duo
 
 As I explained last week, Vision Design created a typal mechanic called fellowship as the other glue to hold together the set. Set Design decided to pull fellowship (which I'll get into next week) and in its place give each archetype its own mechanical identity. Some archetypes would get a keyword/ability word, while others just got mechanical throughlines. Each would get a small amount (around eight) of typal rewards, skewing higher in rarity. I'll walk through each archetype in order and explain its mechanical identity.
 
-## **Birds (White-Blue)** ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+## **Birds (White-Blue)** ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 Birds are one of two animals in the set that all come with the same keyword—flying (the other being Bats, which I'll get to in a minute). To add a little flavor and keep from having two archetypes all about flying, the Set Design team decided it would be interesting to have many of the Birds mechanically care about non-fliers, creating this synergy where the deck wants a mix of fliers and non-fliers. Being white-blue, it has the normal amount of control elements to help you protect your fliers, which serve as your win condition.
 
-## **Rats (Blue-Black)** ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+## **Rats (Blue-Black)** ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 Rats have access to several elements that will slow down your opponent. It has creature kill, counterspells, discard, and strong blockers that will allow you to fill up your graveyard as you're stalling out your opponent. There are then a number of Rats that care about having seven or more cards in your graveyard, upgrading them in the mid- to late game and helping you win.
 
-## **Lizards (Black-Red)** ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+## **Lizards (Black-Red)** ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 Lizards are one of the more aggressive decks. Its main strategy is two-fold. First, it has a lot of cards that enhance its creatures in aggressive ways, encouraging you to attack. It then has several effects that deal damage directly to the opponent, so you can plink away at their life total from afar as you're constantly attacking them. Lizards don't have a named mechanic that runs through the archetype, but they do tend to reward you for your opponents losing life.
 
-## **Raccoons (Red-Green)** ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+## **Raccoons (Red-Green)** ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Raccoons are a midrange ramp deck that wants to get out a lot of larger creatures. It has cards that grant a bonus if you control a creature with power 4 or more. It also makes use of a brand-new mechanic called expend. Here's the reminder text for expend 4:
 
@@ -241,19 +241,19 @@ Raccoons are a midrange ramp deck that wants to get out a lot of larger creature
 
 Expend rewards you for playing big spells but can also reward you for choosing to play multiple small spells on the same turn.
 
-## **Rabbits (White-Green)** ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+## **Rabbits (White-Green)** ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Rabbits like making a lot of Rabbits. It's the creature that has the most cards that create tokens, and it has the most cards that make multiple tokens. You'll play a lot of Rabbits, which will allow you to create a lot of Rabbit tokens, which will let you build up a giant army that you can then swarm with to defeat your opponent. It has a lot of spells that either reward you for having many creatures or buff your creatures to allow you to attack.
 
-## **Bats (White-Black)** ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+## **Bats (White-Black)** ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 Bats, like Birds, can fly, but we wanted to give them a different feel. We leaned into Bats caring about life, as white is top in life gain and black is best at spending life as a cost. Bats play more like a bleeder deck where you slow down your opponent with good blockers and defensive spells, using life gain to buy yourself time and life loss to dig into your opponent and finish them off with your fliers.
 
-## **Otters (Blue-Red)** ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+## **Otters (Blue-Red)** ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 Otters are the wizards of Bloomburrow. They care about instants and sorceries and have a lot of cards that reward you for casting them. This archetype plays less creatures and more spells, especially ones that help you control the battlefield, and has more of a tempo-oriented play style.
 
-## **Squirrels (Black-Green)** ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+## **Squirrels (Black-Green)** ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Squirrels are another creature type to get a new keyword (technically a keyword action) called forage. Here's its reminder text:
 
@@ -261,11 +261,11 @@ Squirrels are another creature type to get a new keyword (technically a keyword 
 
 Forage combines the Squirrels' focus on two things: the graveyard and Food. Squirrels have a bunch of ways to get cards in your graveyard and ways, including forage, to use your graveyard as a resource. The archetype also is good at producing and using Food tokens. That, combined with removal and big creatures, helps lead Squirrels to victory.
 
-## **Mice (White-Red)** ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+## **Mice (White-Red)** ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 Mice are the most aggressive archetype. They like attacking, so they skew toward low-mana value creatures. They also have a new mechanic called valiant. It is an ability word with the following text: "Whenever CARDNAME becomes the target of a spell or ability you control for the first time each turn." It's a variant on the heroic mechanic from the original *Theros* block, but it's triggered by spells *and* abilities and only triggers once per turn. Valiant works well with combat-enhancing spells and Equipment.
 
-## **Frogs (Blue-Green)** ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+## **Frogs (Blue-Green)** ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Frogs like to jump, so it takes advantage of effects that either bounce it (returning it to the hand) or flickering it (putting it in exile and then bringing it back). Frogs have a lot of enters-the-battlefield effects and triggered abilities that care when creatures enter or leave the battlefield. The synergy grows as you get more permanents on the battlefield, adding extra value to strengthen your late game.
 

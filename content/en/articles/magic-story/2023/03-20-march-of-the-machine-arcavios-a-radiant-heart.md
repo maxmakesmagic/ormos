@@ -79,7 +79,7 @@ Killian's head snapped up. "Better finding it late than not at all. My father ca
 
 Quint flapped his ears but held his tongue. He wanted desperately to believe that professors other than Liliana had escaped the Phyrexian stranglehold—that there were others who *hadn't* been overtaken and forged onto the Phyrexian intelligence—but in the dusty, lantern-lit darkness, with red sinew snaking across the walls and shadows stinking of black oil, hope was thin. The invasion had burned through Strixhaven's defenses. With their professors captured and compleated, it was hard to believe that the school could repel their assault. The dormitories still stood, the students within protected by Professor Vess and an army of undead—yet she couldn't last forever.
 
-![](https://media.wizards.com/2023/images/daily/fCPtaySE0vNr.png)
+![](https://i.ormos.uk/19/36/193623af291c19643367080bcdf56b2aefeaa18ec47bd4602a97e6debe1d7469.png)
 
 Art by: [Alexey Kruglov](https://web.archive.org/web/20230320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alexey%20Kruglov%22])
 
@@ -221,7 +221,7 @@ Unfortunately, it became clear that the upside-down professor was not the only o
 
 *How much of the Biblioplex have we searched by now?* Quint wondered, trying to recall the layout as he scrunched behind a column of red sinew. The Biblioplex was vast and convoluted. Even Professor Vess, Planeswalker and scholar, had yet to explore its full extent. Still, thinking about the mazelike ways was better than listening to the professor shuffling nearby. The sound of its feet—however many of those there now were—scraped directly across Quint's brain . . .
 
-![](https://media.wizards.com/2023/images/daily/cOge3ETYbeMp.png)
+![](https://i.ormos.uk/6d/93/6d932ce248f8635dda88576de0cef92c308262627b0be3f0686c580736c9f699.png)
 
 Art by: [Dmitry Burmak](https://web.archive.org/web/20230320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dmitry%20Burmak%22])
 
@@ -349,7 +349,7 @@ Killian, still supporting Dina, eyed the invocation. "We can't be disrupted whil
 
 Then, with only faint hesitation, they each grabbed a petal and began reading.
 
-![](https://media.wizards.com/2023/images/daily/BTN4T6GiQSM3.png)
+![](https://i.ormos.uk/18/eb/18eb0387ccc94d7bafff59596315cdf08df8a76790691f227f4d7ff12b2a8fb7.png)
 
 Art by: [Dmitry Burmak](https://web.archive.org/web/20230320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dmitry%20Burmak%22])
 
@@ -387,7 +387,7 @@ Quint gasped. The invocation . . . ? No. This light shone from *within*. Quint s
 
 Amid the conflagration, Quint's thoughts raced to Will and Rowan. His friends, too. He hadn't seen them since the invasion began. As the burning grew unbearable, he could only hope they were all right.
 
-![](https://media.wizards.com/2023/images/daily/tWCFh5VdQady.png)
+![](https://i.ormos.uk/06/57/06572790671e72bc917c654655477be64da038d373413a7fe2dad9015bf50e4b.png)
 
 Art by: [Eelis Kyttanen](https://web.archive.org/web/20230320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Eelis%20Kyttanen%22])
 

@@ -58,7 +58,7 @@ National pride runs hot in South America, and it is no different in professional
 
 Felipe Tapia Becerra's incredible performance in 2013 earned him the [Rookie of the Year](/en/events/2013/ptdgm13/2013-rookie-of-the-year-felipe-tapia-becerra) title, and made him the poster boy for Chilean professional *Magic*. In addition to his remarkable Top 16 at Pro Tour *Gatecrash* in Montreal, Becerra put up a semifinals appearance at Grand Prix Quebec City and fell just short of taking the trophy in the finals of GP Warsaw. Despite big finishes on two continents, Becerra has yet to find glory on South America. There'd be no better place for it than on home soil.
 
-![](http://media.wizards.com/2014/events/gpsan14/Felipe-Tapia-Becerra.jpg)
+![](https://i.ormos.uk/35/4a/354a2281d72feea751713c534101ed86497ab341421afb55dce0f244f28608ca.jpg)
 
 *Felipe Tapia Becerra*
 
@@ -72,7 +72,7 @@ Where Becerra represents the new generation of Chilean players, Jose Luis Echeve
 
 Almost one year ago to the day, Luis Navas came out of nowhere to conquer Grand Prix Santiago. Not only had he been playing *Magic* less than a year, Santiago was his first taste of top-level play. Despite the nerves, he piloted his Rakdos Aggro deck to a clean sweep of his Top 8 matches. Never mind the pressure of playing for the trophy, Navas had the added responsibility of defending his nation's pride. It almost seemed to work in his favor, with so many of his countrymen cheering for him against Argentina's Mattias M. Soler. This year all Chilean players are looking to follow his example and win "their" Grand Prix.
 
-![](http://media.wizards.com/2014/events/gpsan14/Luis-Navas.jpg)
+![](https://i.ormos.uk/cb/17/cb176b6b7d512dbfa178eb82a8f3bb3ceabec2e4b8f5972080a07ca51da2e507.jpg)
 
 *Luis Navas*
 

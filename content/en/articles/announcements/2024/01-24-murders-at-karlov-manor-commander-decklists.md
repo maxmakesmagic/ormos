@@ -87,20 +87,20 @@ render_recovery:
 ---
 On February 9, 2024, investigations into the [*Murders at Karlov Manor*](https://web.archive.org/web/20240124000000/https://magic.wizards.com/en/products/murders-at-karlov-manor) begin worldwide. Gather clues, collect evidence, and make your case with four Commander decks releasing alongside the set.
 
-![Deadly Disguise (Red-Green-White)](https://media.wizards.com/2024/images/daily/en_cpXHO6yoiweV.png)
+![Deadly Disguise (Red-Green-White)](https://i.ormos.uk/87/02/8702fb99f495415c4cfc42ec47f2aa3800667b6718ca8b52ea08adafd9b1f13c.png)
 
 Deadly Disguise (Red-Green-White) 
 
-![Revenant Recon (Blue-Black)](https://media.wizards.com/2024/images/daily/en_QHTvXJ4fOyIz.png)  
+![Revenant Recon (Blue-Black)](https://i.ormos.uk/00/b4/00b47aa1d72453d8c926c87991aecb77299528a6c9a7201a09f25229918004ca.png)\
 Revenant Recon (Blue-Black) 
 
  
 
-![Deep Clue Sea (Green-White-Blue)](https://media.wizards.com/2024/images/daily/en_rdYw4qcxo9TI.png)
+![Deep Clue Sea (Green-White-Blue)](https://i.ormos.uk/33/79/33791ab898c0398bfdb465061d71edb47ea3cfe50ff31ed3d16bd448f8fca92f.png)
 
 Deep Clue Sea (Green-White-Blue) 
 
-![Blame Game (Red-White)](https://media.wizards.com/2024/images/daily/en_Hleje06ZnsQz.png)  
+![Blame Game (Red-White)](https://i.ormos.uk/28/61/28612c221f7c0e945aa627a1736097cfe2efee9b533999111fc09ee39ede5b21.png)\
 Blame Game (Red-White) 
 
  
@@ -128,7 +128,7 @@ We've got the decklists for these thrilling Commander decks below, and you can p
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240124000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/v4ijOqNU_) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240124000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/v4ijOqNU_)
 
 ***(Editor's Note: The decklists below pull the newest printing of each card automatically from our card database, including printings which are not in this product. Decklists are not card-for-card product displays but rather interactive lists of the cards included in each deck.)***
 

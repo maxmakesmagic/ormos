@@ -58,7 +58,7 @@ Through fourteen rounds of Sealed, these four teams rose to the top. Congratulat
 
 # Team Pastore/Noga/Barkon
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_pastore-noga-barkon.jpg)
+![](https://i.ormos.uk/c0/10/c01020f53d0ccd55c25bad0c17eeea5581f687e5be99aa3f439dcba534da169b.jpg)
 
 **Name:** Kellen Pastore
 
@@ -150,7 +150,7 @@ A chance at bronze
 
 # Team Goldfarb/Magalhaes/Baugh
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_goldfarb-magalhaes-baugh.jpg)
+![](https://i.ormos.uk/63/92/639209fdefb99351047fd120bec3eb68ebf104952a2e80fa6ef50432f5f5b690.jpg)
 
 **Name:** David Goldfarb
 
@@ -244,7 +244,7 @@ The culmination of my many years of Magic grindin
 
 # Team Black/Severa/Baeckstrom
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_black-severa-baeckstrom.jpg)
+![](https://i.ormos.uk/2e/47/2e47b63736d06b33446b4bfe3e4ea836973ced2b3bb3fa787e13b2fed753d1eb.jpg)
 
 **Name:** Sam Black
 
@@ -336,7 +336,7 @@ That more people would know how smart I am for listening to Severa and Sam.
 
 # Team Lavrenz/Lavrenz/Lamb
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_lavrenz-lavrenz-lamb.jpg)
+![](https://i.ormos.uk/e1/f8/e1f8d022420933a0035434551517c91721af0758a0bd41029cd1327d88683b20.jpg)
 
 **Name:** Jeremy Lavrenz
 

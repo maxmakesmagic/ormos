@@ -123,7 +123,7 @@ Eleventh-ranked Samuel Black is always a safe assumption on the player most like
 
 However, the games weren't particularly close. Fennell scooped up his cards for a second game after Black assembled a mighty life-gain and card-manipulation engine that involved...well, this.
 
-![](http://media.wizards.com/2015/events/gpmia15/board-state-black-feature.jpg)
+![](https://i.ormos.uk/2c/e3/2ce377613be155a282e7639043f083482d6339dac71f0aaf7c192cf0462081b0.jpg)
 
 With the ability to gain 6, 7, 8 life and then some with each creature turned face-up as he continued to add creatures to his board via [Mastery of the Unseen](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen), Black also had the ability to—ironically—see  what he was getting with [Courser of Kruphix](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix). If anything seemed better suited for his hand, [Temur Sabertooth](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth) gave Black the option to “draw” that manifested card instead, and also ensured that there were few ways Fennell would be able to address the avalanche of free cards Black was finding.
 
@@ -139,7 +139,7 @@ The most notable question being: just *how good* is [Mastery of the Unseen](http
 
 Black did just that, shifting the four copies of the manifest-maker into the main-deck of Red-White. “I put it in the main-deck of Red-White for a while, and it was consistently good,” he continued. “Then after seeing Blue-Black do well, I decided that Mastery was the truth. I just needed to find the right home for it, and green was better than anything else.”
 
-![](http://media.wizards.com/2015/events/gpmia15/black_feature.jpg)  
+![](https://i.ormos.uk/48/a9/48a96e56503aeb4994f269a880fe423231597d47e023978539bf6f04065e835f.jpg)\
 *Eleventh-ranked Samuel Black discovered the power of [Mastery of the Unseen](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) at Grand Prix Memphis, and now he's primed to maximize what the card can do for him.*
 
 Green did a multitude of things for [Mastery of the Unseen](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) that Red-White couldn't do. First of all, the Green Devotion strategy in general was just a better home for a deck that wanted to manifest things (as Hall of Famer Frank Karsten pointed out with regards to [Whisperwood Elemental](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) [a few weeks ago in Seville](/en/events/2015/gpsev15/single-card-spotlight-whisperwood-elemental)).

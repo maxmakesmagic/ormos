@@ -329,7 +329,7 @@ See you next week, when I preview myself!
 
 ### Contest Reminder
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_water2.jpg) 
+![](https://i.ormos.uk/6b/8d/6b8d1c3e0ba5ce384bd42e945ec1c4ab1ee1d324cfafac0ef697e4db1b849aa1.jpg)
 
   
 

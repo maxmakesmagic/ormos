@@ -77,7 +77,7 @@ Just to check himself, Black laid out his Red-Green, but it was lacking power. H
 
 In the end, Black ended up going back to his White-Blue artifacts and fliers deck. He managed to maximize the ability of his best cards and keep cards with low levels of synergy out of his deck. “I have to imagine this deck is pretty good. I have solid removal, good bombs, a great curve. This deck just looks like what I want to have in sealed.”
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_SamBlackandFriends.JPG)
+![](https://i.ormos.uk/3c/4d/3c4df630ada5c6a414333fbe449a7e3f7577307d1ed44c8c02ee29ee7c691f15.jpg)
 
 Here is Sam Black's final Sealed Deck:
 

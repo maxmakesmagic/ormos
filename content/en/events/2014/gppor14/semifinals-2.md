@@ -58,7 +58,7 @@ They were also familiar with playing each other after meeting in the first round
 
 That left Katz, Yu and Painter — three friends who have gamed together for years — in a rough spot to start the day. Still, the fought through a star-studded field and defeated a team led by Christian Calcano in the final round to make the Top 4.
 
-![](http://media.wizards.com/2014/events/gppor14/sf_weitz.jpg)
+![](https://i.ormos.uk/47/6b/476b3542217a32a7c11fc06c3e3ac11a1852f22c44c25cac4151b2d67ab0efc7.jpg)
 
 **Jameson Painter vs. Josiah Skallerup**
 

@@ -196,4 +196,4 @@ And why not after an incredible run that took him all the way to the Grand Prix 
 
 But, in the end, Ward overcame it all – and was crowned the champion of Grand Prix Toronto.
 
-![](http://media.wizards.com/2018/events/gptor18/gptor18_winnershot.jpg)
+![](https://i.ormos.uk/44/7b/447b78ca05a7760e4952dcc61242976d8839c845f0efb54b921b410f9e92e170.jpg)

@@ -78,7 +78,7 @@ Hosted by Marshall Sutcliffe and Luis Scott-Vargas, Limited Resources is the fla
 
 Constructed Resources came about as a podcast that would do for Constructed play what Limited Resources does for your Limited game. Marshall and Eric Froehlich follow the same formula and are beginning to see some of the same success. Whether Eric is explaining the most recent Pro Tour decks or the fundamentals of a mana base, Constructed Resources always teaches me something.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Rogues-Gloves.jpg)
+![](https://i.ormos.uk/dc/bb/dcbb7e18beb612a368c98e8dcd6c1757c1295227a60fad7ffd989f31ac732cf4.jpg)
 
 [Rogue's Gloves](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue%27s+Gloves) | Art by [Cyril Van Der Haegen](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Cyril+Van+Der+Haegen%22%5D)
 
@@ -104,7 +104,7 @@ In spite of this, I continued to listen, as the content continued to shine. Kar 
 
 Of all the podcasts on the list, this is the one I most expect everyone already knows about. Mark Rosewater spends his drive to work in the mornings talking into his iPhone, then shares his thoughts with all of us. The downsides to the podcast? The sound quality isn't always great. Relying on an iPhone microphone while driving on Seattle roads doesn't always produce the best quality. When Mark has a guest (aka someone who needs a ride to work), it can be difficult to hear them. There are also times when Mark is trying to remember a particular card or event and simply can't recall. He has no way to look it up while driving, so occasionally we are left wondering.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DGM_Goblin-Test-Pilot.jpg)
+![](https://i.ormos.uk/89/09/8909789de16fb497860e41621266491feff70a10a139ef311d1fb5c1b7642b87.jpg)
 
 [Goblin Test Pilot](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Test+Pilot) | Art by [Svetlin Velinov](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Svetlin+Velinov%22%5D)
 
@@ -132,7 +132,7 @@ This is a Vorthos podcast with Mike Linnemann and Ant Tessitore. Mike tends to f
 
 The podcasts tend to be about 30 minutes long. They discuss a "flavor gem" to start the podcast then spend the rest of the time on the primary topic.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ISD_Rooftop-Storm.jpg)
+![](https://i.ormos.uk/20/9f/209f95e2b4736f78e406e902a1ac58022097496b7bd3d37e725d2c9f77a82fa4.jpg)
 
 [Rooftop Storm](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rooftop+Storm) | Art by [John Stanko](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22John+Stanko%22%5D)
 

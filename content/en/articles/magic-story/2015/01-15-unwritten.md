@@ -90,7 +90,7 @@ She might not know she was guiding him, but she'd certainly made herself easy fo
 
 Every mile or two, she'd found or cleared some bare patch of stone and gouged two sweeping curves into it with the clawed staff she carried. When he first saw it he had thought she was marking the place where she had defeated a dragon. Now, as the trail grew longer, he was not sure what to think.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_6na94s.jpg)
+![](https://i.ormos.uk/87/df/87df36e4414322afb7d0f9ba1bcf5c8ab0c5d0c8ead7e096bf7328fb380b4d3b.jpg)
 
 [Thornwood Falls](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornwood+Falls) | Art by [Eytan Zana](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eytan+Zana%22%5d)
 
@@ -110,7 +110,7 @@ Snow crunched, heavy boots tracing a wide semicircle around him, until at last s
 
 She was older than he—*far older*, some inane part of him whispered—built compactly, with a stern but unlined face. The claw at the tip of her staff glowed red, and her eyes were cold and appraising. *Dragon's claw, dragon's eyes.*
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_nrvgzj.jpg)
+![](https://i.ormos.uk/5d/71/5d71698062d2ba701414d16c1d2a856a98c242dea6f4c164ee23b15fb788f3af.jpg)
 
 [Yasova Dragonclaw](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yasova+Dragonclaw) | Art by [Winona Nelson](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 
@@ -152,7 +152,7 @@ She was shorter than him. He might even have called her small. But with that sab
 
 He saw her eyes take in his strange clothes and wild hair. The claw on her staff began to glow red.
 
-![](http://media.wizards.com/2014/images/daily/cardart_sarkhanthedragonspeaker.jpg)
+![](https://i.ormos.uk/ad/5f/ad5f14f410dc967114527ee1e4600e8951131169e0ed26dfc950ef75e535a343.jpg)
 
 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) | Art by [Daarken](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 
@@ -206,7 +206,7 @@ The sound of his own voice was thick in his ears, cloying. She acknowledged him 
 
 He looked around the mountain, seeing it with new eyes. Yes, these were Temur lands. Not far from where he'd been when he…when time fractured. There was less snow than he remembered, more bare and steaming rock.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_EVIWXDSLMJ.jpg)
+![](https://i.ormos.uk/00/28/00284e18aaab34dbd4a84d0f252eca8b9c249dfa972ce23973dae01ece9ea7b1.jpg)
 
 [Rugged Highlands](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rugged+Highlands) | Art by [Eytan Zana](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eytan+Zana%22%5d)
 
@@ -232,7 +232,7 @@ Why was she indulging him? What use to her could a madman's ravings be?
 
 "I was in…." He faltered, unsure how to translate his history into words she could accept. "I was in a distant place, far from my home and far from here. I visited a cavern called the Eye of Ugin—"
 
-![](http://media.wizards.com/2014/images/daily/cardart_eyeofugin.jpg)
+![](https://i.ormos.uk/be/1c/be1c43dbd04d4a3a092f95e1c4f45f81f1f07803978a00fbe29558b3f522ed53.jpg)
 
 [Eye of Ugin](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) | Art by [James Paick](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Paick%22%5d)
 
@@ -250,7 +250,7 @@ She snorted.
 
 "After visiting the Eye, I heard Ugin himself, speaking to me. He drew me to this place. But then…everything changed. Ugin's voice fell silent, and I found myself alone, with no whispers to guide me. I mistook you for a herald of Ugin."
 
-![](http://media.wizards.com/2014/images/daily/cardart_tormentingvoice.jpg)
+![](https://i.ormos.uk/b2/3d/b23d5bcb831ac6040a841abb0b0de65d90db13ba55c5968092b353ef8d06f5ba.jpg)
 
 [Tormenting Voice](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) | Art by [Volkan Baga](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Volkan+Baga%22%5d)
 
@@ -296,7 +296,7 @@ He backed away, arms wide, palms out.
 
 The unwritten now, the Temur conception of things yet to come. Shrouded by the now, all around it, circling it like beasts, were the possible futures of the unwritten.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_OLHH8309PB.jpg)
+![](https://i.ormos.uk/71/ac/71ac66dbfd9bda1dff4b3c37590ebff6cf4288af13df535d0794fae5b803e2e5.jpg)
 
 [Shamanic Revelation](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shamanic+Revelation) | Art by [Cynthia Sheppard](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Cynthia+Sheppard%22%5d)
 
@@ -316,7 +316,7 @@ He nodded.
 
 "Not in all of Tarkir," he said. "Only bones."
 
-![](http://media.wizards.com/2014/images/daily/cardart_floodedstrand.jpg)
+![](https://i.ormos.uk/17/8e/178e60bd3773482b8bf3487873560b7788f6f40652c1f0f52e4681d9cce4ec27.jpg)
 
 [Flooded Strand](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) | Art by [Andreas Rocha](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Andreas+Rocha%22%5d)
 
@@ -342,7 +342,7 @@ She thrust her staff at him. A wall of heat hit him, the claw dangerously close,
 
 "Better," she spat. "We watch helplessly as our homes are ravaged and our children killed. We glance to the skies like frightened rabbits, dedicate our lives to nothing more than survival, scratch out a living as simpering peasants in someone else's domain."
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_6NTY0HC2F2.jpg)
+![](https://i.ormos.uk/25/c6/25c6e9233e08c68e61fdba627ef4a6fc6cea4f01c4dff22f98173dff1ce69dc1.jpg)
 
 [Frontier Siege](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frontier+Siege) | Art by [James Ryman](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Ryman%22%5d)
 
@@ -378,7 +378,7 @@ Bile rose in Sarkhan's throat.
 
 Curved horns, like the double curves of Yasova's marks. He should have seen it. But how could he have known?
 
-![](http://media.wizards.com/2014/images/daily/m13keyart.jpg)
+![](https://i.ormos.uk/75/09/7509ce1a6d0cd7e1d4490569c04e9dc0a324563d0f5ebd2f557e8bfc74209c74.jpg)
 
 *Bolas*.
 
@@ -388,7 +388,7 @@ Bolas had followed him. No—impossible. *Fool.* Bolas was already here! What ha
 
 Fire rushed through him. It burned his pink, soft flesh away and stole his voice, forcing out a roar that shook the snow from the trees. Now it was Yasova who fell backward, shrinking before him.
 
-![](http://media.wizards.com/2014/images/daily/cardart_formofthedragon.jpg)
+![](https://i.ormos.uk/7a/87/7a87958711123d42487fa3f871adadac1d097e8a22e328eb880584e9eec12c43.jpg)
 
 [Form of the Dragon](https://web.archive.org/web/20150115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon) | Art by [Daarken](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 

@@ -96,11 +96,11 @@ You have three paths to choose from as you battle your way through Day 1.
 
 **Play Best-of-One matches**: The format is *Strixhaven* Sealed, and seven wins earns you a qualification token for entry to Day 2 competition. Everyone who participates will receive the Rowan card sleeve!
 
-![Rowan card sleeve](https://media.wizards.com/2021/images/daily/Rowan_268x375.png)
+![Rowan card sleeve](https://i.ormos.uk/b4/a2/b4a290b5e83d2598e4523b4bd57a02c6e1d76914791a789c9eaeb02b881b8fa0.png)
 
 **Play Best-of-Three matches**: The format is *Strixhaven* Traditional Sealed, and four wins earns you a qualification token for entry to Day 2 competition. Everyone who participates will receive the Will card sleeve!
 
-![Will card sleeve](https://media.wizards.com/2021/images/daily/Will_268x375.png)
+![Will card sleeve](https://i.ormos.uk/bb/26/bb2639471651ce394aac86e00b3e8621931836c104150eaa8b009701cfba0b65.png)
 
 **Play both**: This is for the overachievers and the collectors among you. Want to claim both the Rowan *and* the Will card sleeves? Play in both the Best-of-One and Best-of-Three matches, or qualify for Day 2 in either event. You may enter Day 1 events as many times as you'd like.
 

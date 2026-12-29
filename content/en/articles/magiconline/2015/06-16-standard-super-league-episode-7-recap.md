@@ -63,13 +63,13 @@ render_recovery: []
 ---
 This week is the last week of the regular season, and once the dust settles we will know which three players are advancing into the Unified Standard playoff. Owen Turtenwald has long-since clinched his own spot (and the #1 seed that gives him a bye into the finals), but there are still five players who could claim either of the two remaining spots.
 
-![](http://media.wizards.com/2015/mtgo/6-16-2015_img1.jpg)
+![](https://i.ormos.uk/d0/0b/d00b06efa11aa90496c1e37335de1431ca6dfc671c2668fc402ad65e3683ee80.jpg)
 
-![](http://media.wizards.com/2015/mtgo/6-16-2015_img2.jpg)
+![](https://i.ormos.uk/6a/95/6a95b98666def585de60d95009be68e0c1679667d4c0112aeed24e7445ba10fb.jpg)
 
 Tom Ross is in great shape, thanks to his win with Green-Red Dragons last week. GR Dragons was one of the first new decks to find success after the release of Dragons of Tarkir, but it has faded a bit in the post-Pro Tour metagame. Tom’s friend Chris Van Meter designed the first version of the deck, and piloted it to its breakout success on the Star City Games Open Circuit. Chris has continued to tune it, so Tom decided to take the deck out for a spin last week.
 
-![](http://media.wizards.com/2015/mtgo/6-16-2015_img3.jpg)
+![](https://i.ormos.uk/e6/2c/e62c7887f6d2389aec1f07f0d8da79bc4b8b8990694f3d9e3bfd41bf62d6015a.jpg)
 
 * * *
 
@@ -87,6 +87,6 @@ Meanwhile, Paul Cheon may have the inside track on a playoff spot, since he is c
 
 Should we actually wind up with a tie, we will play it at the end of this week’s show using whatever decks the players chose to run this week. Tune in tonight to watch all the delicious drama unfold!
 
-![](http://media.wizards.com/2015/mtgo/6-16-2015_img4.jpg)
+![](https://i.ormos.uk/e1/55/e155a66f94982e67b4e9e95d602de70c503d4de5380145b7a392a85f107efe57.jpg)
 
 Tune in Tuesday at 6:00 p.m. Pacific Time (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic) for the next episode of the Standard Super League! Check [MTGO.com](https://web.archive.org/web/20150616000000/http://magic.wizards.com/en/game-info/products/magic-online) at the same time to see the [decklists](/en/articles/magiconline/2015/07-01-standard-super-league-decklists) that players will be using in the upcoming episode.

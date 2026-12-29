@@ -366,7 +366,7 @@ How many cards in *Throne of Eldraine* have a subtype of Food?
 
 Which of the following isn't something we know for sure the Surgeon General Commander likes?
 
-![](https://media.wizards.com/2020/images/daily/Surgeon-Commander_cardart.jpg)
+![](https://i.ormos.uk/0a/33/0a33555a5d4acf8c17abdf6df8ce2e734c15b2be2c78e2dbeee25f6c28de9320.jpg)
 
 [Surgeon General Commander](https://web.archive.org/web/20200323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgeon+General+Commander) | Art by: [Simon Dominic](https://web.archive.org/web/20200323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Simon+Dominic%22%5d)
 
@@ -397,7 +397,7 @@ B.F.M. is wearing earrings. One is [Polar Kraken](https://web.archive.org/web/20
 
 **Answer to Question #5 about *Odyssey* – a. [Flame Burst](https://web.archive.org/web/20200323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Burst)**
 
-![](https://media.wizards.com/2020/images/daily/Upsidedown-odyssey_cardart.jpg)
+![](https://i.ormos.uk/5c/1f/5c1fa0cf1f44b2c0f7e3a702f27dc19a26be28cd56c732f8916eb196587fcb2b.jpg)
 
 [Flame Burst](https://web.archive.org/web/20200323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Burst) | Art by: [Ron Spencer](https://web.archive.org/web/20200323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ron+Spencer%22%5d)
 

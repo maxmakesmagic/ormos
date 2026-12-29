@@ -61,7 +61,7 @@ The game started with mana-efficient answers for Sanchez's creatures in Bile Bli
 
 A major turning point was when the third (!) [Stormbreath Dragon](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) of the game was cast…and resolved. [Heir of the Wilds](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) protected it from Foul-Tongue Invocation, and Batista de Melo found himself without an answer to the dragon.
 
-![](http://media.wizards.com/2015/events/gpsao15/SF2_Mateus-Batista-de-Melo-%28left%29-vs.jpg)
+![](https://i.ormos.uk/b2/36/b2361c2cbaf651f142fc29523975f82d70072eb5f2af7c11eca968bf0ac64493.jpg)
 
 Looking over at the control player's hand, there were a lot of lands, with no [Dig Through Time](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) or [Dragonlord Ojutai](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) in sight. Two attacks later, he had fallen to Stormbreath Dragon.
 
@@ -73,7 +73,7 @@ Early on, Thoughtseize, Dissolve, and [Silumgar's Scorn](https://web.archive.org
 
 This allowed him to get ahead on cards, and soon after [Dragonlord Ojutai](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) came down. This gave Sanchez an opening to resolve Stormbreath Dragon, but would it be enough? When Ojutai attacked, a [Plummet](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet) was countered by [Silumgar's Scorn](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn) while [Ultimate Price](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) dealt with Stormbreath Dragon. After that exchange, the game quickly got out of hand.
 
-![](http://media.wizards.com/2015/events/gpsao15/SF2_Mateus-Batista-de-Melo.jpg)
+![](https://i.ormos.uk/e0/4e/e04e1c6dbbc2ce8cb92e74c52a4da83496cf14addcf0ff873f33529495ab6800.jpg)
 
 Sanchez's [Heir of the Wilds](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) and [Elvish Mystic](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) kept on pecking away, but it was an unfair race against Dragonlord Ojutai. The next trigger found Foul-Tongue Invocation, and the life-gain ensured that Batista de Melo would stay alive long enough for his dragon to finish the job.
 
@@ -83,7 +83,7 @@ Maximiliano Ramiro Sanchez 1 - Mateus Batista de Melo 1
 
 After mulligans, Batista de Melo settled on a one-lander with [Temple of Enlightenment](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Enlightenment) as his only land. With Sanchez on the play and with an extra card to scry into, he had plenty of draws for more lands, but fortune was not on his side: He missed his second land drop.
 
-![](http://media.wizards.com/2015/events/gpsao15/SF2_Maximiliano-Ramiro-Sanchez.jpg)
+![](https://i.ormos.uk/1a/35/1a35936a2bc65403b41d19f691e9754dea6ab50e83fddec9eae8eed4b57ae615.jpg)
 
 By then, an [Heir of the Wilds](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) and [Boon Satyr](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) were already pressuring him, and Batista de Melo was on the ropes. His deck then gave him a second and third land, allowing him to claw back with removal spells, but Sanchez was adding a creature with haste to the board turn after turn. So every turn Batista de Melo would answer a new threat, he was still taking seven.
 

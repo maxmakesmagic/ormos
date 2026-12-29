@@ -176,7 +176,7 @@ Vivien loosed. The arrow soared ahead, pure magic, free from the touch of gravit
 
 Chevill barked a swear. Vivien readied another shot, but already the thing was slouching forward, hiding its pilot-heart. Slowly, then, like a beast rising from sleep, it pushed forward. The dozens of ropes in the thing's side strained, then began to give. Some snapped; for others, the spears tore messily from the mottled flesh. Vivien could hear panicked shouts from the hunters on the ground. Some were already turning to run. Others readied second barbs, hefting them for another toss. These ones paid for their bravery; with a sweep of one misshapen arm, the giant cleared them from the scrubland. The ones who were not tossed away like dolls were embedded, Vivien could see, in the thing's arm. They screamed and waved helplessly as they sank deeper and deeper into the flesh before finally disappearing.
 
-![](https://media.wizards.com/2023/images/daily/nHEzZd7WobQC.png)
+![](https://i.ormos.uk/1c/f1/1cf1ba9543a97bbf8da9608ab71bc7a3cc42b7bf7513eba2de464320a01322e4.png)
 
 Art by: [Anastasia Balakchina](https://web.archive.org/web/20230320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anastasia%20Balakchina%22])
 
@@ -238,7 +238,7 @@ As she said it, though, the crystals began to glow with a soft light, and the Ph
 
 Haldan followed her gaze. "Yes. I don't understand it either, in truth. Those new crystals have grown onto many of them—some kind of natural defense."
 
-![](https://media.wizards.com/2023/images/daily/q30EABQQa0gR.png)
+![](https://i.ormos.uk/b1/44/b144a0672c3c1327a7e3766888bda9046f25d23c66fd4e8ea2b38b6c1d3b866e.png)
 
 Art by: [Sam Burley](https://web.archive.org/web/20230320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Sam%20Burley%22])
 
@@ -332,7 +332,7 @@ Vadrok wheeled back around, passing within yards of where Vivien crouched atop t
 
 She unslung her bow with a shake of her arm and nocked an arrow, pulling it back. If she could only distract it, maybe she could give Vadrok the edge it needed. The monster was wrestling with the Phyrexian now, slowly being drawn inch by inch into it; she searched for a target, but Lukka himself was blocked by the thrashing predator.
 
-![](https://media.wizards.com/2023/images/daily/E3SQPbaVm3lg.png)
+![](https://i.ormos.uk/d1/ba/d1ba4efd4d3c2febd73e2495956dc34e1c82001d3132064b3bf5fffbe29446bb.png)
 
 Art by: [Yigit Koroglu](https://web.archive.org/web/20230320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Yigit%20Koroglu%22])
 

@@ -67,7 +67,7 @@ render_recovery:
 ---
 There's been a murder! Are you ready to join Alquist Proft and the rest of the Agency detectives as they try and solve these nefarious crimes? Then join the *Murders at Karlov* *Manor* Story Deck event happening February 27 until March 5 and win card styles for your collection!
 
-![Novice Inspector card art by Fajareka Setiawan](https://media.wizards.com/2024/images/daily/hero_novice_inspector.jpg) 
+![Novice Inspector card art by Fajareka Setiawan](https://i.ormos.uk/a1/93/a1931740ec487ac5b43c0e5a290251ea9cf3f4b3341a61f9bcef68218d637fcb.jpg)
 
 ## Festival: *Murder at Karlov Manor* Story Decks Event Details
 
@@ -77,27 +77,27 @@ There's been a murder! Are you ready to join Alquist Proft and the rest of the A
 *   **Structure**: Play as much as you want until the event ends. 
 *   **Rewards**: 
 
-![Call a Surprise Witness showcase magnified card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_magnified_call_a_surprise_witness.png)
+![Call a Surprise Witness showcase magnified card style](https://i.ormos.uk/ee/04/ee04392a4d3dd5e7e8795d061bbbe14178ab2d644856d4f29083e5d083e77dee.png)
 
 **Call a Surprise Witness** 
 
-![Demand Answers showcase magnified card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_magnified_demand_answers.png)
+![Demand Answers showcase magnified card style](https://i.ormos.uk/49/ec/49ecf0a51d942807d9bdbdae15cae0e4eb87ee38d10c999d9f147b46fc87c361.png)
 
 **Demand Answers** 
 
-![It Doesn't Add Up showcase magnified card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_magnified_it_doesnt_add_up.png)
+![It Doesn't Add Up showcase magnified card style](https://i.ormos.uk/58/01/580103f0920092a74aaf6c8ed1253093d1dafa8265ccc503d957cc19cc2c3c95.png)
 
 **It Doesn't Add Up** 
 
-![Teysa, Opulent Oligarch showcase dossier card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_dossier_teysa_opulent_oligarch.png)
+![Teysa, Opulent Oligarch showcase dossier card style](https://i.ormos.uk/79/eb/79ebcc63370f94f10263c235fb0f89419edd5d16a296bc803a7b2558c93fdc05.png)
 
 **Teysa, Opulent Oligarch** 
 
-![Etrata, Deadly Fugitive showcase dossier card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_dossier_etrata_deadly_fugitive.png)
+![Etrata, Deadly Fugitive showcase dossier card style](https://i.ormos.uk/e0/68/e068e2c676ad7e8ce14b73989b92f079718002868f99f4646633c2ed05f15146.png)
 
 **Etrata, Deadly Fugitive** 
 
-![Trostani, Three Whispers showcase dossier card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_dossier_trostani_three_whispers.png)
+![Trostani, Three Whispers showcase dossier card style](https://i.ormos.uk/f1/59/f159abba57bf46022b539b050ea9b46e9b91efe2b9ad7b704ee43194b79ad0e9.png)
 
 **Trostani, Three Whispers** 
 
@@ -113,7 +113,7 @@ Until then, use these decks to fill your files and find your suspects!
 
 ## Crimes Scenes & Seances
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 (Orzhov Syndicate)
 
@@ -163,7 +163,7 @@ Kaya is on a quest for the truth! Teysa has been murdered, and the killer is on 
 
 ## Minored in Criminology
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 (Bant)
 
@@ -219,7 +219,7 @@ Kellan has found his way onto yet another plane and has begun to learn the ways 
 
 ## Sideline Schemes
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 (Cult of Rakdos)
 
@@ -270,7 +270,7 @@ Judith is back to her antics, including sending investigators down rabbit holes 
 
 ## It's Elementary
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 (Esper)
 
@@ -326,7 +326,7 @@ Alquist Proft has a new case to solve, and Etrata has a name to clear. Together 
 
 ## Caught Red Branched
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 (Naya)
 

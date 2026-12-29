@@ -84,7 +84,7 @@ Here's how this is going to work. I am going to list each core set in chronologi
 
 # Limited Edition / Unlimited Edition
 
-![](http://media.wizards.com/2015/images/daily/cardart_AirElemental.jpg)
+![](https://i.ormos.uk/1e/b0/1eb0bfb79135ecd0021b8362d7fb960b1caa8bed45780f8b73a9f312697cd43e.jpg)
 
 Art by [Richard Thomas](https://web.archive.org/web/20150608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Thomas%22%5d)
 
@@ -286,7 +286,7 @@ None
 
 # Fifth Edition
 
-![](http://media.wizards.com/2015/images/daily/cardart_AngryMob.jpg)
+![](https://i.ormos.uk/1a/e4/1ae42b1f44a3bd24ce81b5decdc059f160c2b0f27a58c9f9c7d09c747eb873e9.jpg)
 
 Art by [Drew Tucker](https://web.archive.org/web/20150608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Drew+Tucker%22%5d)
 
@@ -448,7 +448,7 @@ None
 
 # Eighth Edition
 
-![](http://media.wizards.com/2015/images/daily/cardart_DaringApprentice.jpg)
+![](https://i.ormos.uk/c0/8c/c08c575a861314bec7927eed035bc7f21e81fa017d8f89f423a65a2fe42bbb39.jpg)
 
 Art by [Dany Orizio](https://web.archive.org/web/20150608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dany+Orizio%22%5d)
 
@@ -618,7 +618,7 @@ None
 
 # Tenth Edition
 
-![](http://media.wizards.com/2015/images/daily/cardart_Fear.jpg)
+![](https://i.ormos.uk/45/4a/454ac1ec16f4ed6d0b54b273471cd69fb5152332fd7a2f3ab80c4f7750266fa3.jpg)
 
 Art by [Adam Rex](https://web.archive.org/web/20150608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Rex%22%5d)
 
@@ -822,7 +822,7 @@ None
 
 # Magic 2012 / Magic 2013
 
-![](http://media.wizards.com/2015/images/daily/cardart_ElderscaleWurm.jpg)
+![](https://i.ormos.uk/a7/d7/a7d7462183807447c35425c1e4fa030f258837d8b1a4a4d608b585fcf12b3f53.jpg)
 
 Art by [Richard Wright](https://web.archive.org/web/20150608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 

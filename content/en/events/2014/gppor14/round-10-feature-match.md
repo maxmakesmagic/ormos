@@ -60,7 +60,7 @@ Both teams had to sweat out their entry into Day 2. For Majlaton's team, which t
 
 That they did, and with just two undefeated teams after Day 1 both of these groups entered the day with Top 4 hopes alive.
 
-![](http://media.wizards.com/2014/events/gppor14/r10_friedman.jpg)
+![](https://i.ormos.uk/19/2e/192eafba89ba1718b4d809f466949a52268bb6cc62a101315e73a03a514be321.jpg)
 
 *From left to right, Ben Friedman, Alex Majlaton and Joe Demestrio.*
 

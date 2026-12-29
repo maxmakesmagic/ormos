@@ -84,7 +84,7 @@ Here we go:
 9.   What is the name of Nissa's friend who accompanied her on her journey to discover Emrakrul?
 10.  In the first iteration of Nissa as a planeswalker card, she summoned creatures named [Nissa's Chosen](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Chosen). [Nissa's Chosen](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Chosen) was featured on the artwork of another card. What card was it?
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Nissa-Worldwaker.jpg)
+![](https://i.ormos.uk/00/96/00963a95d6b9aa05bf1d0bbd9a779bdb2bef74e1f93f28ebd44555f8ccbc014d.jpg)
 
 [Nissa, Worldwaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) | Art by [Peter Mohrbacher](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Peter+Mohrbacher%22%5D)
 

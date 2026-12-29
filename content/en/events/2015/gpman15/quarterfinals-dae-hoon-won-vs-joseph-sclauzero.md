@@ -60,7 +60,7 @@ Sclauzero was first on the the battlefield with a [Seeker of the Way](https://we
 
 "If he drew an untapped land, I wanted to force him to use the [Soul of Theros](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros) with as few creatures as possible," Sclauzero said after the match, "So I decided to go all in on [Butcher of the Horde](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde). I had a [Hordeling Outburst](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) to stabilise with lifegain from the Butchers next turn."
 
-![](http://media.wizards.com/2014/events/gpman15/Quarterfinals-Dae-Hoon.jpg)  
+![](https://i.ormos.uk/6c/42/6c4226b0769e1bf1cf6734b4a6585b4eb3740196623894f570a959e08b832bab.jpg)\
 *Dae-Hoon Wan attempts to fend off the Mardu Horde.*
 
 Sclauzero played out a second Butcher, sacrificed the [Seeker of the Way](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) to grant it haste, and smashed in for ten. Wan drew but didn't find an untapped land. Wan cast [Commune with the Gods](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+the+Gods). Unfortunately the Gods found no favour with him, so Wan attacked, then conceded.
@@ -75,7 +75,7 @@ The following turn Wan summoned [Anafenza, the Foremost](https://web.archive.org
 
 Sclauzero kept the pressure on with Hordling Outbursts. Even though the [Hushwing Gryff](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff) was destroyed by a [Glare of Heresy](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy), the Rhino couldn't make headway and was forced to play defence against the 1/1s. Eventually Sclauzero used the Lighting Strike he'd had since the start of the game to finish Wan off, and the two shook hands a final time.
 
-![](http://media.wizards.com/2014/events/gpman15/Quarterfinals-Joseph-S.jpg)  
+![](https://i.ormos.uk/12/5a/125aee50ba869c72d33f3c735a0b3dc6af4dbba70c104123f60f989472ae1935.jpg)\
 *Joseph Sclauzero progresses through to the semifinals at Grand Prix Manila.*
 
 "I'm feeling pretty calm, pretty happy." Sclauzero said afterwards, "The goal was to qualify for the Pro Tour. My friend, Tristan Cook, won a PTQ and I really wanted to go with him."

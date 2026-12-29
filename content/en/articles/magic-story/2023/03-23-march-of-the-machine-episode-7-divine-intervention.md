@@ -125,7 +125,7 @@ Wait. Doesn't he . . . ? That voice . . .
 
 Karn isn't the only one to recognize it. Only an arm's length away, Elesh Norn lets out a keening screech. "*You?!"*
 
-![](https://media.wizards.com/2023/images/daily/jmXuMjLIxhnU.jpg)
+![](https://i.ormos.uk/b5/55/b555a68e3e68b7c2232a30e74da6a4c0e6bd2dc22de68b774beb50519a85d443.jpg)
 
 Art by: [Denys Tsiperko](https://web.archive.org/web/20230323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Denys%20Tsiperko%22])
 
@@ -225,7 +225,7 @@ Once, she'd found Norn frightening. Once, those needle-like teeth had haunted he
 
 Elspeth does not find her frightening anymore. She's no longer brought low. In fact, with a single flap of her wings, Elspeth can soar above her. From here Norn is more of an oversized doll than a threat to the Multiverse. Everything seems smaller now. Further away. All the dross of Elspeth's life has been cut away, leaving only the truth.
 
-![](https://media.wizards.com/2023/images/daily/UKseljk67o69.jpg)
+![](https://i.ormos.uk/d9/48/d948d7cb7e50174707d086a207c9479e8d704e257bc2a6b9951c1a05821a6cde.jpg)
 
 Art by: [awanqi (Angela Wang)](https://web.archive.org/web/20230323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=[%22awanqi%20%28Angela%20Wang%29%22])
 
@@ -305,7 +305,7 @@ Another voice from behind—a familiar one. Jin-Gitaxias calls out to his liege.
 
 She drives her sword into Norn's wounded shoulder—the only place she can reach from here. A spurt of blood slicks Elspeth's armor as Norn, at last, lets go. Elspeth takes to the air again. Jin-Gitaxias's arm lays in a pool of oil not far from Norn. If she hadn't escaped, it might have been hers. Instead, Elspeth concentrates her power on her sword. Golden light floods the platform.
 
-![](https://media.wizards.com/2023/images/daily/tF68mnR6fOvC.jpg)
+![](https://i.ormos.uk/5a/f4/5af438eb501405cb41b587b591f2d99d063d1c97118888d6bf30d7d4e09c6cc6.jpg)
 
 Art by: [Livia Prima](https://web.archive.org/web/20230323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Livia%20Prima%22])
 

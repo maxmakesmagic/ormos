@@ -58,28 +58,28 @@ While it's the powerful and rare cards that get most of the headlines, the backb
 
 **Adrian Sullivan**
 
-**![](http://media.wizards.com/2015/events/gpwis15/gpwis15_qq_sullivan.jpg)**  
+**![](https://i.ormos.uk/d7/4e/d74e733fcf05eea4b9c4a7a7142a07705f356c725f725f2bd564bbd961b41316.jpg)**\
 *Adrian Sullivan*
 
 “The three I'm most interested in are [Clutch of Currents](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clutch+of+Currents), [Eldrazi Skyspawner](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner) and [Kalastria Healer](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Healer) if I can get multiples. I don't think blue is a great color in this format but those two cards are good. With Healer, in Sealed games go long and it's exactly the kind of card that can grind them out over the course of a game.”
 
 **Ray Perez Jr.**
 
-**![](http://media.wizards.com/2015/events/gpwis15/gpwis15_qq_perez.jpg)**  
+**![](https://i.ormos.uk/5f/f2/5ff214701f706c963ccfded1c957eee2cedbe632874338322e6571b08f7c5148.jpg)**\
 *Ray Perez Jr.*
 
 “I have a few. Of course [Complete Disregard](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complete+Disregard) is the best black common. In green I like [Lifespring Druid](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespring+Druid) because it lets you do so much. And in red I really like [Valakut Invoker](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Invoker). The card is a good creature on its own, and when you hit eight mana it completely takes over.”
 
 **Tyler Blum**
 
-**![](http://media.wizards.com/2015/events/gpwis15/gpwis15_qq_blum.jpg)**  
+**![](https://i.ormos.uk/72/a6/72a6c2ffe4ec5a3aea7a9f30ca14935d9bf87ac75a621b5170626be300d2c9d1.jpg)**\
 *Tyler Blum*
 
 “[Gideon's Reproach](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Reproach) is the best white common by far, and one of the best ones in the entire set.”
 
 **Josh McClain**
 
-**![](http://media.wizards.com/2015/events/gpwis15/gpwis15_qq_mcclain.jpg)**  
+**![](https://i.ormos.uk/87/9c/879c87ea0a339bab4b4feb362254d3a5fe9d5c97417e1aecc644d6dcc95d2ce1.jpg)**\
 *Josh McClain*
 
 “I think [Clutch of Currents](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clutch+of+Currents) is great. It's better in Draft than Sealed, but I think it's really powerful in both.”

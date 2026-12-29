@@ -76,7 +76,7 @@ render_recovery:
 ---
 *Modern Masters 2015 Edition* is coming soFon and it’s absolutely time to be excited. For starters, we have twelve legendary creatures making a return to us.
 
-![](http://media.wizards.com/2015/images/daily/cardart_IonaShieldofEmeria.png)
+![](https://i.ormos.uk/c7/17/c71786d6df51ff91f92d978a92cf5d42b2bbcd3050f78cb5678c02f202d250e9.png)
 
 [Iona, Shield of Emeria](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria) | Art by [Jason Chan](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Jason%20Chan%22%5d)
 

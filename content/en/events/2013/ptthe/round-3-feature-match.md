@@ -103,7 +103,7 @@ With these words, Christian Calcano painted an invisible bulls-eye on his back, 
 
 His opponent this round, the Brazilian Hall of Famer Paulo Vitor Damo da Rosa, presented an impressive obstacle, both because of his immense skill as well as his deck. His white-blue deck with a splash of black featured a slew of incredibly defensive creatures and lifegain, all ideal against Calcano's aggressive deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r3_calcano_pv.jpg)
+![](https://i.ormos.uk/42/96/429684f2e33b95357069c326b40c608ba148bd578393d1107e5b95d68dc8ac5d.jpg)
 
   
 *Christian Calcano, self-proclaimed best *Theros* drafter in the room, sat down to see if he could claim a 3-0 first draft against his opponent, Hall of Famer Paulo Vitor Damo da Rosa.* 
@@ -116,7 +116,7 @@ Calcano got a speedy start, as black-red usually does, curving a [Satyr Rambler]
 
 It seemed from the outset that Damo da Rosa's deck was uniquely suited to deal with Calcano's hyper-aggressive deck, at least in the early game. His mounds of toughness presented gigantic obstacles for Calcano to deal with, and an [Evangel of Heliod](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod) added some chaff Soldiers to lend their support. Damo da Rosa had an entire city's worth of walls to hide behind. Still, though his defense was might, he didn't have much in the way of pressure to prevent Calcano from finding something. He slowly started to build up fliers, including a [Horizon Scholar](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Scholar) and a [Prescient Chimera](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prescient+Chimera), but the threat of a monstrous [Stoneshock Giant](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneshock+Giant) forced him to keep them home. Though he was unable to attack, Calcano's threats were dictating the play from Damo da Rosa's side.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r3_pv.jpg)
+![](https://i.ormos.uk/fb/b6/fbb6282c5ed7ce513dccffa3e97456a677a5b9557b0258376a0735186f5b0246.jpg)
 
   
 *Damo da Rosa creates an intimidating wall of creatures to stop Calcano's aggressive deck.* 
@@ -131,7 +131,7 @@ The addition of [Scholar of Athreos](https://web.archive.org/web/20131011000000/
 
 Damo da Rosa's start for the second game was less than ideal. Keeping a two-land hand with an [Opaline Unicorn](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn), he stumbled on mana early, skipping his third land drop for a turn. This allowed Calcano, who hit every one of his, to begin to devastate Damo da Rosa's life total. His [Minotaur Skullcleaver](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minotaur+Skullcleaver) was dealt with, but the [Flamespeaker Adept](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamespeaker+Adept) that picked up a [Cavern Lampad](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Lampad) on the following turn was able to get in for some serious damage before [Vanquish the Foul](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vanquish+the+Foul) removed it. Leaving the Lampad on the table behind it, the Adept had managed to whittle Damo da Rosa down to a critical four life, just two turns from defeat. He barely escaped with his life thanks to a timely [Crackling Triton](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Triton), able to activate it thanks to his [Opaline Unicorn](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn). A [Demolish](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish) forced Damo da Rosa to make the play, leaving Calcano with the lone creature in play: a [Spearpoint Oread](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r3_calcano.jpg)
+![](https://i.ormos.uk/88/3e/883e0f3f8727db45b55b0df5cace5d2b8d9b052e21d23e0cfe214c82048eb57c.jpg)
 
   
 *Calcano's red and black creatures can pressure his opponents from many different angles.* 

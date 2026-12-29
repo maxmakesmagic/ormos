@@ -61,7 +61,7 @@ Over the course of the weekend I took notes, and even collected some from friend
 
 I'm going to run down the five clans as a snapshot of what you can expect from each one.
 
-![](http://media.wizards.com/2014/images/daily/cardart_treasurecruise.jpg)
+![](https://i.ormos.uk/fc/3b/fc3b7d8b396b5a5ced16f1aef268a251abe3d37dd870433fd2158bcb06cf2d99.jpg)
 
 [Treasure Cruise](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) | Art by [Cynthia Sheppard](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Cynthia%20Sheppard%22])
 
@@ -133,7 +133,7 @@ Mardu can punish slow, clunky (perhaps not perfectly built?) Sealed decks like f
 
 It has a cool Warrior subtheme, as well as a strong token subtheme.
 
-![](http://media.wizards.com/2014/images/daily/mardu_li20140924.jpg)
+![](https://i.ormos.uk/02/13/0213ea1c67812c012fd63e78ebffcc579b8661509d339d245f51c2ebec9dbac8.jpg)
 
 *[Chief of the Edge](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Edge), [Trumpet Blast](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trumpet+Blast), [Chief of the Scale](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Scale), [Hordeling Outburst](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst)* 
 

@@ -65,7 +65,7 @@ Kageyama is a relatively-new player with less than two years of experience. Pick
 
 Clearly, *Magic* is never too difficult to learn!
 
-**![](http://media.wizards.com/2016/events/gpchi16/a_gpChiba16_D1_6kageyama_koki.jpg)**  
+**![](https://i.ormos.uk/66/73/66737e63e979a1937f5f33af2afb9bc44fa3d89bd1a007bb1fbf9e7a6f0e65fd.jpg)**\
 *Koki Kageyama, Top in Swiss after Round 11!*
 
 While doing his research in preparation for Grand Prix Chiba, which is his third Grand Prix, he came across something similar and found the engine of [Food Chain](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) to be very abusable. Not only that, the deck looked like a lot of fun and he quickly put together the deck and started practicing. Relentlessly putting in games for the past three months, he's now very familiar with all the interactions in his deck and understands what to do in various matchups.

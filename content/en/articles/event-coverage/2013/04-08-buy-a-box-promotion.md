@@ -44,7 +44,7 @@ archive_source:
   sha256: 8c18cb7009fbf74e8f64ffbd9b6e502a01e9d010a2e14a46fd7011f9327b3ff2
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/tcg/products/dgm/rwixkxkwio/EN_DGM_BuyaBox_Booster_Display.jpg)
+![](https://i.ormos.uk/9d/64/9d648e3e5a3b27ad5ad1cfe783bf33c7e129577948f77c4036614fd7e3e072e1.jpg)
 
 Here's an offer that is sure to appeal to every **Magic: The Gathering** player! 
 

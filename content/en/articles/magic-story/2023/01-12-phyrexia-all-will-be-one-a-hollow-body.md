@@ -69,7 +69,7 @@ The Dross Pits stink.
 
 You stand at the base of the vault, staring up the steaming shaft wall. You can smell the necrogen from here, at the Basilica's summit. Little eddies of it swirl above you, like figures beckoning you up. Movement between the spheres is heavily monitored, but this shaft is far enough on the outer reaches that no one will be watching. At least, no one with a hope of stopping you.
 
-![](https://media.wizards.com/2022/images/daily/tDaP0hVK6bHY.jpg)
+![](https://i.ormos.uk/c8/6f/c86fccd09d62e540d24d066f24ea3caf0351029c3eb183d26535da42695d6ce0.jpg)
 
 Art by: [Campbell White](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Campbell%20White%22])
 
@@ -125,7 +125,7 @@ That, combined with the ease with which it folds underneath you, stays your hand
 
 "N—Now I know what you're thinking—" the thing stammers. You tighten your hand on its neck, even as you find yourself mildly surprised that it *has* a neck. A face. A midsection. Bare and unsightly hands. It's an aspirant—a male human, or an elf. Originally from the Hunter Maze, perhaps, a sphere several levels above, judging from its smell and the hue and shape of its compleation.
 
-![](https://media.wizards.com/2022/images/daily/IZjOYurFKamF.jpg)
+![](https://i.ormos.uk/95/de/95deba0f936c7d1c975000005d86f23298d001dcafe6b26f73b065e5cf7236c1.jpg)
 
 Art by: [Aaron J. Riley](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aaron%20J.%20Riley%22])
 
@@ -253,7 +253,7 @@ This is the second time some creeping thing has managed to catch you by surprise
 
 Before you stands Lord Geth.
 
-![](https://media.wizards.com/2022/images/daily/TqVz50Vcq3pU.jpg)
+![](https://i.ormos.uk/61/ee/61ee2859335f30b44889a144e1af3215fdcc78c96492f0183a9c0025fd848055.jpg)
 
 Art by: [Martin de Diego Sádaba](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Martin%20de%20Diego%20S%C3%A1daba%22])
 
@@ -373,7 +373,7 @@ You have made something, and you bring it home with you.
 
 And now she looks upon what you have brought her with such disdain you feel like the plane has cracked open.
 
-![](https://media.wizards.com/2022/images/daily/ghJ7yQTpPkhc.jpg)
+![](https://i.ormos.uk/17/9a/179af56f8802b2707dfd498b7570b2e0ac25513b3f567f0b831954b41685126b.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marta%20Nael%22])
 
@@ -469,7 +469,7 @@ A slow exhalation of breath. "You should come with me."
 
 That makes you look up. You laugh. "No."
 
-![](https://media.wizards.com/2022/images/daily/c7ENbC6d4KH9.jpg)
+![](https://i.ormos.uk/11/c5/11c5f915d19980643352a71b4a8fdb238bb3d074833bc7a65f2860bac9817bf5.jpg)
 
 Art by: [Andrew Mar](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Andrew%20Mar%22])
 

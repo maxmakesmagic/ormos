@@ -64,7 +64,7 @@ render_recovery:
 ---
 If [Command Tower](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Command+Tower) is the only column you read then you've been missing out: this entire week has been Commander Week, and there's been plenty of good reads about your favorite format. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct271_partay.jpg)  
+![](https://i.ormos.uk/29/09/290985b61af6e7aa5210b3b4a88afef0101d6d155a074d72414a076875e5b985.jpg)
 
 There are ten new commander choices with [tomorrow's *Commander* (2013 Edition) release](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo) (more on all of them next week), which means there's going to be plenty of new Commander decks being built over the next few weeks. One of my favorite articles from this week was [Bruce Richard's "It's a Process,"](/en/articles/seriousfun/2013/10-29-its-a-process) a walkthrough of his method of building a new Commander deck around a new commander. 
 
@@ -110,7 +110,7 @@ Let's look at an example. I asked for your ideas around building a [Roon of the 
 > 
 > Iconic five:
 
-![](http://media.wizards.com/images/magic/daily/ct/ct271_cluster01.jpg)  
+![](https://i.ormos.uk/da/16/da168cb1945005e515d6e625812e9172efdf13962853f2c75160d3fcc4827345.jpg)
 
 > *   [Ghostway](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostway)
 > *   [Coiling Oracle](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle)
@@ -265,7 +265,7 @@ Galen's deck is the archetypical approach, focusing on maximizing the benefit cr
 > 
 > The five biggest players, I'd say, are these:
 
-![](http://media.wizards.com/images/magic/daily/ct/ct271_cluster02.jpg)  
+![](https://i.ormos.uk/db/0a/db0ae991c3551a1197d9db883b9335886e73bdc52b2fdf1bfe54e7fdbc112c2e.jpg)
 
 > *   [Ghostly Flicker](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Flicker)—A flicker deck obviously needs flickering, and this is a master. You get a lot of value off this card, since you basically get two effects of your choice whenever you'd like. Plus, it plays very nicely with the top-choice card.
 > *   [Acidic Slime](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime)—Among enter the battlefield effects that really shine, [Acidic Slime](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) is up there for being very versatile removal.
@@ -415,7 +415,7 @@ What if strictly bouncing/flickering wasn't your cup of tea. Is there another Ro
 > 
 > The five cards from my decklist that best demonstrate what I'm going for?
 
-![](http://media.wizards.com/images/magic/daily/ct/ct271_cluster03.jpg)  
+![](https://i.ormos.uk/bc/82/bc82e9120ff47d1c901f8f1530926f6175a7c21c638b77da34327f20dcd291dd.jpg)
 
 > *   [Decree of Justice](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice): I want to make Soldiers. Lots of Soldiers.
 > *   [Cathars' Crusade](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathars%27+Crusade): I want to make my Soldiers scary.
@@ -571,10 +571,10 @@ I've taken decks apart for plenty of reasons, but I want to know about how you h
 
 Just like there's no right answer to building a Commander deck, how you handle the end (or lack thereof) of your decks is open, too. Join us next week when the latest hits just keep on coming. See you then!
 
-[![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Left_Button_02_Static.png)](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Right_Button_03_Static.png)](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)
+[![](https://i.ormos.uk/7a/93/7a935cf42e3294704f74d05e319512e455356aa1d9edfc6b0431b6db4de24590.png)](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)[![](https://i.ormos.uk/f4/78/f4781f917a6a30b39a3f22aa5b85a3cb819f19cd9d06698398950f3542f2da8e.png)](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Adam Styborski](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_adamstyborski.jpg)**Adam Styborski**  
 [@the\_stybs](https://twitter.com/the_stybs)  

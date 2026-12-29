@@ -86,7 +86,7 @@ When she blinks, he is gone.
 
 She blinks. Back to the present.
 
-![Duel for Dominance](https://media.wizards.com/2021/images/daily/Ju237gywef.jpg)
+![Duel for Dominance](https://i.ormos.uk/5b/be/5bbe2451fbb25bdb686d9886109060f807cdbc421cc9df039ec10d96e7a21ec0.jpg)
 
 Duel for Dominance | Art by: [Ryan Pancoast](https://web.archive.org/web/20210929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -216,7 +216,7 @@ A gasp is her only answer—his grasp turns malicious as his claws dig into her 
 
 She stands, her hand still buried in him. "Call off the attack."
 
-![Defend the Celestus](https://media.wizards.com/2021/images/daily/fj27sd266d.jpg)
+![Defend the Celestus](https://i.ormos.uk/f0/38/f038d2cecc9277915d4c708a953c807020fc12a2116ef56d36821d6a225c6435.jpg)
 
 Defend the Celestus | Art by: [Andrey Kuzinskiy](https://web.archive.org/web/20210929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andrey%20Kuzinskiy%22%5D)
 
@@ -294,7 +294,7 @@ Shifting to her human form, Arlinn takes Chandra's hand.
 
 Chanting meets them first. Arlinn can't make out the words, but the sounds have the shape of towering oaks and old rivers. A glow runs up the arms of the Celestus, and she thinks to herself, slumped against Adeline, that they look like her father's tongs, fresh from the fire.
 
-![Raze the Effigy](https://media.wizards.com/2021/images/daily/D3d2udh623.jpg)
+![Raze the Effigy](https://i.ormos.uk/36/c5/36c554b68ea639823236c16781d3bd78cf58296f374b0704cef0fc9a49bdd350.jpg)
 
 Raze the Effigy | Art by: [Cristi Balanescu](https://web.archive.org/web/20210929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cristi%20Balanescu%22%5D)
 
@@ -346,7 +346,7 @@ Her eyes dart from one witch to another, to Teferi and Kaya, to Chandra and Adel
 
 "I will," she answers. Of that, she's sure.
 
-![Secrets of the Key](https://media.wizards.com/2021/images/daily/j27dwefneD.jpg)
+![Secrets of the Key](https://i.ormos.uk/4f/ba/4fbaa1033389ba15eb66a776897ed6d192ffcc403e140cc1c4653d932a60fb07.jpg)
 
 Secrets of the Key | Art by: [Alix Branwyn](https://web.archive.org/web/20210929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alix%20Branwyn%22%5D)
 
@@ -432,7 +432,7 @@ Glee turns to disgust. "That's no way to treat a soon-to-be bride," she says.
 
 "Fine," answers Olivia. "Catch."
 
-![Olivia's Midnight Ambush](https://media.wizards.com/2021/images/daily/Ru27sdhdye.jpg)
+![Olivia's Midnight Ambush](https://i.ormos.uk/5e/c3/5ec35db7804749b6f99506d0fab41d3f3ed35d880465f0e8674b80610f7cf362.jpg)
 
 Olivia's Midnight Ambush | Art by: [Chris Rallis](https://web.archive.org/web/20210929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 

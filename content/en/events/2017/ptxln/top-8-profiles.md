@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Learn more about Pro Tour *Ixalan*'s Top 8 competitors—including who they are, what they've done in the game, and more—by taking a look through their profiles! 
 
- **![](https://media.wizards.com/2017/events/ptxln/t8-hauck.jpg)Name** : Christian Hauck 
+ **![](https://i.ormos.uk/60/4d/604d4f1c05d90b5ca02accd511545018ff9105dabc8a73f608e17bee96055118.jpg)Name** : Christian Hauck
 
 **Age**: 32 
 
@@ -78,7 +78,7 @@ Learn more about Pro Tour *Ixalan*'s Top 8 competitors—including who they are,
 
 * * *
 
- **![](https://media.wizards.com/2017/events/ptxln/t8-glogowski.jpg)Name** : Piotr Glogowski 
+ **![](https://i.ormos.uk/46/4e/464e20f48019e44354c273eb86d267586b03788adee043a982264928d5a12cb7.jpg)Name** : Piotr Glogowski
 
 **Age**: 22 
 
@@ -102,7 +102,7 @@ Learn more about Pro Tour *Ixalan*'s Top 8 competitors—including who they are,
 
 * * *
 
- **![](https://media.wizards.com/2017/events/ptxln/t8-ihlenfeldt.jpg)Name** : Samuel Ihlenfeldt 
+ **![](https://i.ormos.uk/9e/70/9e700ce159fa73c09054f5969a4cc248f0ab32a1eb3c58f0404940d545587581.jpg)Name** : Samuel Ihlenfeldt
 
 **Age**: 25 
 
@@ -126,7 +126,7 @@ Learn more about Pro Tour *Ixalan*'s Top 8 competitors—including who they are,
 
 * * *
 
- **![](https://media.wizards.com/2017/events/ptxln/t8-sigrist.jpg)Name** : Mike Sigrist 
+ **![](https://i.ormos.uk/ea/e0/eae00ffc8845128381430a684dc0176098a35d159b0ab8efb8f40e1a57369f17.jpg)Name** : Mike Sigrist
 
 **Age**: 34 
 
@@ -150,7 +150,7 @@ Learn more about Pro Tour *Ixalan*'s Top 8 competitors—including who they are,
 
 * * *
 
- **![](https://media.wizards.com/2017/events/ptxln/t8-rolf.jpg)Name** : John Rolf 
+ **![](https://i.ormos.uk/97/03/9703b1582e45396912c49a3e921558ed1af04661a4e1f9915807aa14e9a555a8.jpg)Name** : John Rolf
 
 **Age**: 28 
 
@@ -174,7 +174,7 @@ Learn more about Pro Tour *Ixalan*'s Top 8 competitors—including who they are,
 
 * * *
 
- **![](https://media.wizards.com/2017/events/ptxln/t8-matignon.jpg)Name** : Guillaume Matignon 
+ **![](https://i.ormos.uk/a7/76/a77659a7af739f9b8b77eb053691e71df5aa805135efab9d9fcd633cb439546f.jpg)Name** : Guillaume Matignon
 
 **Age**: 36 
 
@@ -194,7 +194,7 @@ Learn more about Pro Tour *Ixalan*'s Top 8 competitors—including who they are,
 
 * * *
 
- **![](https://media.wizards.com/2017/events/ptxln/t8-manfield.jpg)Name** : Seth Manfield 
+ **![](https://i.ormos.uk/13/17/1317dea729c8d4dae45badf8d2132bbcb4938507e138c737117e297b49652988.jpg)Name** : Seth Manfield
 
 **Age**: 26 
 
@@ -220,7 +220,7 @@ It would be so much. No, really, it would.
 
 * * *
 
- **![](https://media.wizards.com/2017/events/ptxln/t8-maynard.jpg)Name** : Pascal Maynard 
+ **![](https://i.ormos.uk/c6/79/c6791b48c56bc9edc8c97a99008558dfc0587d8c6e7c3a2e9a566578dc7367e2.jpg)Name** : Pascal Maynard
 
 **Age**: 24 
 

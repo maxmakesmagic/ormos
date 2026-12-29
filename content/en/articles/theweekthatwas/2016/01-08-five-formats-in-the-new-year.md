@@ -129,7 +129,7 @@ My deck of choice online is Enchantress. It is optimized to find and play an [Ar
 
 # December Player of the Month: Marco Cammilluzzi
 
-![](http://media.wizards.com/2015/events/2015wmc/f_winners.jpg)
+![](https://i.ormos.uk/c4/db/c4dbc14478155756e7b1b6ce7b31f1d3d912d2acfc6bcd7864e950183ed8a1a6.jpg)
 
 *Top: Marco Cammilluzzi, Andrea Mengucci; Bottom: Francesco Bifero, William Pizzi*
 

@@ -66,7 +66,7 @@ Clique revealed a landless hand from Nam, which included a singleton copy of [Sc
 
 Removing the [Scapeshift](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) was not enough, though. When Arai tapped out on the following for a [Blade Splicer](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Splicer), Nam untapped and cast [Scapeshift](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) sending the match to a second game. 
 
-![](http://media.wizards.com/2014/events/gpkob14/r6_nam.jpg)
+![](https://i.ormos.uk/30/b4/30b47946f3c3588ccdf12a97c320f664384a0745bfcd5d02211cdf0e9c59b850.jpg)
 
 *Nam Sung* 
 

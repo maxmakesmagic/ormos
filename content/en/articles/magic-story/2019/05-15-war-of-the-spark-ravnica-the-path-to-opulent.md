@@ -166,7 +166,7 @@ He was already insecure, and I didn't want to add to that. So I decided then and
 
 Anyway, we tried to avoid the larger contingents, but we did great against individual Eternals or small crops of 'em. Mistress Kaya did the heavy lifting, so to speak. The creatures seemed particularly vulnerable to her ghost daggers. And they couldn't touch her when she was incorporeal. But they could still *see* her, and that made her and Teyo—with his big glowing white shields—good distractions for me. 'Cuz really, none of the Eternals paid me much mind unless I was already killing 'em.
 
-![Kaya's Ghostform](https://media.wizards.com/2019/images/daily/cardart_WAR_Kayas-Ghostform.jpg)
+![Kaya's Ghostform](https://i.ormos.uk/59/4d/594d86f0660b2aca14f43c2ab257897b807dab5e3895a7d249bc615d658cb298.jpg)
 
 [Kaya's Ghostform](https://web.archive.org/web/20190515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaya%27s+Ghostform) | Art by: [Johan Grenier](https://web.archive.org/web/20190515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johan%20Grenier%22%5D)
 
@@ -228,7 +228,7 @@ Still holding Teyo's hand—*I'm not sure why, I think I just liked holding it*�
 
 I heard them coming before I saw them.
 
-![Relentless Advance](https://media.wizards.com/2019/images/daily/cardart_WAR_Relentless-Advance.jpg)
+![Relentless Advance](https://i.ormos.uk/67/f0/67f0cf6fe5c153de9042d45f5a08cb177c98540dd92dc75c4190f0bcd0fbea46.jpg)
 
 [Relentless Advance](https://web.archive.org/web/20190515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Advance) | Art by: [Stanton Feng](https://web.archive.org/web/20190515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Stanton%20Feng%22%5D)
 
@@ -396,7 +396,7 @@ Different as they were, they were clearly friends. Attempting to size up the sit
 
 I had seen enough, so I scurried past them both to get to the fighting. I killed one Eternal just as yet a *third* Planeswalker appeared. This one seemed to be somehow informed of the situation and immediately joined the battle, using her magic to take control of one of the creepies and setting it against all the others. She had long honey-blonde hair, a blue-white hooded cloak, and a long crook-staff. She told Miss Kiora that her name was Miss Kasmina or Miss Kasmiri or Mistress Kasmagorica or something. (Okay, it wasn't Mistress Kasmagorica.)
 
-![Kasmina's Transmutation](https://media.wizards.com/2019/images/daily/cardart_WAR_Kasminas-Transmutation.jpg)
+![Kasmina's Transmutation](https://i.ormos.uk/fc/59/fc59fd747a1c9776be567fd198db54f7a8632c3269133d289c46ffa65deca444.jpg)
 
 [Kasmina's Transmutation](https://web.archive.org/web/20190515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kasmina%27s+Transmutation) | Art by: [Uriah Voth](https://web.archive.org/web/20190515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Uriah%20Voth%22%5D)
 
@@ -460,7 +460,7 @@ Mistress Kaya said, "You're a fool, Rade. Bolas doesn't keep faith with those he
 
 But Dumb Domri ignored her, leading his warriors downhill toward the plaza, calling out, "Help's on the way, dragon! We'll knock 'em all down together!"
 
-![Domri, Anarch of Bolas](https://media.wizards.com/2019/images/daily/cardart_WAR_Domri-Anarch-of-Bolas.jpg)
+![Domri, Anarch of Bolas](https://i.ormos.uk/43/14/43144d9d6d4a546b240f2124d5208d5ec33ae0089e4f1e9d0513da26b8fa8c0f.jpg)
 
 [Domri, Anarch of Bolas](https://web.archive.org/web/20190515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri%2C+Anarch+of+Bolas) | Art by: [Raymond Swanland](https://web.archive.org/web/20190515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raymond%20Swanland%22%5D)
 

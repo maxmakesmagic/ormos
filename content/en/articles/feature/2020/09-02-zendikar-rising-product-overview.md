@@ -77,7 +77,7 @@ Onward to the products!
 
 # SET BOOSTERS
 
-![Set Booster Display](https://media.wizards.com/2020/znrproduct/en_znr_setbooster.png)
+![Set Booster Display](https://i.ormos.uk/8d/2e/8d2e7c47b3315710b68449d86d75adac84222581c1a6dc7d8544071e51913ab4.png)
 
 While Draft Boosters are perfect for, well, drafting, we wanted to create a booster that was just super fun to open. Enter, the Set Booster. Set Boosters are a joy to look through from start to finish. Each pack is carefully constructed to take you on a little bit of a journey—culminating in up to four rares or mythic rares and a guaranteed foil.
 
@@ -93,11 +93,11 @@ For a detailed overview, watch for a video from [Good Morning *Magic*](https://w
 
 Set Boosters are available individually or in booster displays of 30 packs. Each display contains one Expedition Box Topper and is eligible for one Buy-a-Box Promo (while supplies last). Details on those below!
 
-![Kor Dagger](https://media.wizards.com/2020/znrproduct/znr_dagger.png)*The first treasure I found was what appears to be a collapsible blade. Perhaps this was used in early kor productions of "Waiting for Eldrazi," a show which ancient theatre critics called "largely unwatchable"?*
+![Kor Dagger](https://i.ormos.uk/79/d0/79d02a89e05e0ed8a2dde97a443501f22926d3129313ed115b6afbba7b8b66dd.png)*The first treasure I found was what appears to be a collapsible blade. Perhaps this was used in early kor productions of "Waiting for Eldrazi," a show which ancient theatre critics called "largely unwatchable"?*
 
 # DRAFT BOOSTERS
 
-![Draft Booster Display](https://media.wizards.com/2020/znrproduct/en_znr_draftbooster.png)
+![Draft Booster Display](https://i.ormos.uk/37/a4/37a4f1c82629cf5f99f29d05f6ef7277b935f502ee5fa2f8c4b3e562882c8b38.png)
 
 Draft Boosters are pretty much the same as always: the absolute best way to play Limited. Mythic rares drop a bit more frequently this time around, but aside from that, you're getting what you're used to: 10 commons, 3 uncommons, 1 rare or mythic rare, 1 full-art basic land, and 1 token/ad card. Around a third of the time, one of the commons will be replaced by a foil of any rarity. It's also possible that you get a card in a showcase frame, an exciting alternate version of a normal *Zendikar Rising* card.
 
@@ -111,7 +111,7 @@ Just like *Core Set 2021*, you can find borderless cards here, too!
 
 Draft Boosters are available on their own or in a display of 36 packs. Each display contains one Expedition Box Topper and is eligible for one Buy-a-Box Promo (while supplies last). Keep scrolling for info on those.
 
-![Kor Weapon](https://media.wizards.com/2020/znrproduct/znr_ancientweapon.png)*I think this may be an ancient magical weapon. I can't find the activation button, but you can see the slats at the end of the "blade" that could potentially emit some sort of energy beam.*
+![Kor Weapon](https://i.ormos.uk/4a/51/4a515929e91a90aa47a3be81beda99df3bf07c9db5d953704cfabdf2b8cb0a1a.png)*I think this may be an ancient magical weapon. I can't find the activation button, but you can see the slats at the end of the "blade" that could potentially emit some sort of energy beam.*
 
 # COLLECTOR BOOSTERS
 
@@ -129,7 +129,7 @@ Collector Boosters remain our high-end booster, chock-full of the most exciting 
 
 That's a lot of goodies! Collector Boosters are available individually or in displays of 12 boosters. Each display contains two Expedition Box Toppers and is eligible for one Buy-a-Box Promo (while supplies last). Info on those right after this next goof!
 
-![Kor Skateboard](https://media.wizards.com/2020/znrproduct/znr_skateboard.png)*Some sort of backscratcher?*
+![Kor Skateboard](https://i.ormos.uk/1f/a0/1fa0cf14478a6baa397beb9a9ceab266752e25276f44fe2601f2fe8dc9bbbf2e.png)*Some sort of backscratcher?*
 
 # BOX TOPPERS AND BUY-A-BOX PROMO
 
@@ -151,47 +151,47 @@ If you buy a booster display from your WPN store, you'll get an alternate-art Or
 
 Poor Orah. Keep an eye on [DailyMTG.com](https://web.archive.org/web/20221109205030/https://magic.wizards.com/en/articles) for more of his story.
 
-![Kor Belt](https://media.wizards.com/2020/znrproduct/znr_kor.png)*I think this is just a really stylish belt. I need to get me a glowing buckle that says "human" on it.*
+![Kor Belt](https://i.ormos.uk/6c/07/6c07533428c4b300132d2596f38a19e0f009e1a1ba4fdb8e9ce2084a3c8926d1.png)*I think this is just a really stylish belt. I need to get me a glowing buckle that says "human" on it.*
 
 # THEME BOOSTERS
 
-![Theme booster spread](https://media.wizards.com/2020/znrproduct/en_znr_themebooster.png)
+![Theme booster spread](https://i.ormos.uk/35/50/3550f9e00c207739af26f894a9ed3cfb97a689cdbeac2804b52ae40fc3fd489c.png)
 
 *Zendikar Rising* marks the return of Theme Boosters! These are great as an intro-level product or for more casual players looking to grab a bunch of cards of a certain color or theme. There are six different Theme Boosters available: one for each color and a multicolor Party Theme Booster which contains a bunch of cards that have or relate to the new party mechanic. Each booster contains 33–34 commons and uncommons and 1–2 rares or mythic rares. Theme Boosters can also contain common showcase cards.
 
-![Kor Hat](https://media.wizards.com/2020/znrproduct/znr_hat.png)*Ancient kor sporting events involved way more blades than one would want or expect. These "potion caps" were worn by spectators who might need a quick heal should a game of bladesketball go sideways.*
+![Kor Hat](https://i.ormos.uk/5a/0b/5a0b9af4e3048a075be87317cba3271b7d277c2c7f5ebc0238c1f7ca8a47c11b.png)*Ancient kor sporting events involved way more blades than one would want or expect. These "potion caps" were worn by spectators who might need a quick heal should a game of bladesketball go sideways.*
 
 # COMMANDER DECKS
 
-![Commander decks](https://media.wizards.com/2020/images/daily/en_znr_commander_new.png)
+![Commander decks](https://i.ormos.uk/ca/ae/caae154f85c5436934a7dc9761d74ea21c58839661e8f576334f0c3edfe7f110.png)
 
 Just like *Ikoria: Lair of Behemoths*, *Zendikar Rising* is releasing thematically matching Commander decks alongside it. Unlike *Ikoria*, there are only two decks this time, and they're filling a familiar slot—the one formerly occupied by Planeswalker decks. These Commander decks have less new cards than a "yearly release" but still have a bunch of strong cards, are sold at a lower price point, and are a great way to get into the format or just try something new.
 
-![Kor Book](https://media.wizards.com/2020/znrproduct/znr_book.png)*Between the crumbling pages of this ancient tome is some juicy gossip. Did you know that Ahira kissed Zenah over summer break?!*
+![Kor Book](https://i.ormos.uk/a6/6a/a66a3806bc7e55045493b06d291e0c20ae1d61d8604cf9b423faa2197fae34d0.png)*Between the crumbling pages of this ancient tome is some juicy gossip. Did you know that Ahira kissed Zenah over summer break?!*
 
 # PRERELEASE PACK
 
-![Prerelease pack](https://media.wizards.com/2020/znrproduct/en_znr_prerelease.png)
+![Prerelease pack](https://i.ormos.uk/bd/34/bd34a2eddba52fbc5ee0cbf3c4fac110e1a152d13ae1cededeceeff13ea2a451.png)
 
 As with every main set release, *Zendikar Rising* has its own Prerelease Pack. Each pack contains 6 Draft Boosters, 1 foil date-stamped card, an insert, and a 20-sided die. With this set, we've updated the orientation of the numbers on the d20 to make it a little more intuitive and satisfying to use.
 
 How do you get a Prerelease Pack? Talk to your local game store! Depending on where you live in the world, some stores may be open for a Prerelease event—a great way to get excited for a new set and test out the physical cards as soon as possible. If your store is not currently hosting events, you can still pick up a pack for fun at home. Either way, you'll want to find your closest WPN store using our [store locator](https://web.archive.org/web/20200902000000/https://locator.wizards.com/).
 
-![Kor Tool](https://media.wizards.com/2020/znrproduct/znr_tool.png)*I can't fathom what purpose such a device could have. Perhaps it is a mere children's bauble?*
+![Kor Tool](https://i.ormos.uk/72/0d/720db0a68867efdd1b44b7a6c612bf33725400b43e219c239e36d0d2c4feb8f3.png)*I can't fathom what purpose such a device could have. Perhaps it is a mere children's bauble?*
 
 # WELCOME BOOSTERS
 
-![Welcome Booster](https://media.wizards.com/2020/znrproduct/en_znr_welcome.png)
+![Welcome Booster](https://i.ormos.uk/b8/04/b804da34320c4cfa236353415cb28af1ee2d5817d855b7264dd7ff9bb32b7304.png)
 
 A new set means a new Welcome Booster. Starting with *Core Set 2021*, we introduced Welcome Boosters as a replacement for Welcome Decks. We're updating the Welcome Booster with every main set release, so they'll have a Zendikar spin compared to M21. Each *Zendikar Rising* Welcome Booster is exactly the same and contains a little slice of what makes *Magic* awesome. Just like last time, they have legends, planeswalker cards, showcase cards, and more. They also contain double-sided helper cards with tips on how to get started, find stores, and learn a lot more about the game. Plus, these boosters also contain a code for the "Critter Corps" deck, redeemable in *Magic: The Gathering Arena*.
 
 Welcome Boosters are available to new players for free at WPN stores everywhere, while supplies last.
 
-![Kor Knife](https://media.wizards.com/2020/znrproduct/znr_knife.png)*I was shocked when I clicked a button on the handle of this artifact, and it split into multiple tools. Multiple tools, huh? I'll call it a many-thing.*
+![Kor Knife](https://i.ormos.uk/8b/70/8b7042edfbb5bbbae283648fcd615756ff687ad42ada15a6049c3fa606ed77b2.png)*I was shocked when I clicked a button on the handle of this artifact, and it split into multiple tools. Multiple tools, huh? I'll call it a many-thing.*
 
 # BUNDLE AND GIFT EDITION
 
-![ZNR Bundle](https://media.wizards.com/2020/images/daily/en_znr_bundle_new.png)
+![ZNR Bundle](https://i.ormos.uk/93/42/93425de3ecba7c8e7beff8b53590ced9ba72ac1aa32093c216c940f4e882aa23.png)
 
 We've reached the final stop on our product overview journey: the bundle. If you want to nab a bunch of cards but don't want an entire display, the bundle is for you. Each bundle contains:
 
@@ -206,7 +206,7 @@ That's a lot of stuff! It's definitely a great way to get a head start on your *
 
 # GIFT EDITION
 
-![Gift Edition](https://media.wizards.com/2020/images/daily/en_znr_gift_new.png)
+![Gift Edition](https://i.ormos.uk/55/6e/556ed2b426a401c06b14c42c2e643b6bc51a179624905a27d6d09f53cfdf54f8.png)
 
 When we released *Eldraine* last year, we introduced a "Gift Edition" of the bundle, and it looks like it's that time of the year again already. The *Zendikar Rising* Bundle: Gift Edition contains all of the same things as the regular bundle but adds a couple bonuses. Each Gift Edition contains:
 
@@ -220,7 +220,7 @@ When we released *Eldraine* last year, we introduced a "Gift Edition" of the bun
 
 A great gift, indeed!
 
-![Kor Shoe](https://media.wizards.com/2020/znrproduct/znr_shoe.png)*I believe this to be the fabled Blade of the Ancients. Sadly, the secret to wielding its power has been lost to time.*
+![Kor Shoe](https://i.ormos.uk/7c/18/7c185d4b18c7e1e2206b7526a25217dc4a4eaf5075b9266b36e133da77ec8b0d.png)*I believe this to be the fabled Blade of the Ancients. Sadly, the secret to wielding its power has been lost to time.*
 
 # OUTRO
 

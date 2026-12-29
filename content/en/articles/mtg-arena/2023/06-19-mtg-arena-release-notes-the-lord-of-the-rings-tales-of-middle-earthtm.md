@@ -72,11 +72,11 @@ Keep reading to learn more on how you can join the Fellowship on *MTG Arena*!
 
 The Ring is a heavy burden, but we won't be sending you off alone!
 
-![](https://media.wizards.com/2023/images/daily/kigodrl5raph.png) 
+![](https://i.ormos.uk/e6/33/e633ca5ac496a07f13d7045b96bcb869e23be7f3c71afea8876cab8ee8f99e25.png)
 
 If you find yourself tempted to wield the great and terrible power granted by the Ring, you'll only need to look to the battlefield to remind yourself of its power. When you designate a Ring-bearer, it will gain a special Ring-bearer badge and the card's rules text will automatically update with the abilities gained from the Ring.
 
-![](https://media.wizards.com/2023/images/daily/mosachi07ejl.png) 
+![](https://i.ormos.uk/18/56/185648584a220e3309ee78e7d872410d59e12a36f2dde8c4055980dc8f8a60a7.png)
 
 Additionally, you'll be able to refer to the emblem on the left side of the battlefield to track your progress and as a helpful reminder of all the power the Ring commands.
 
@@ -84,7 +84,7 @@ Additionally, you'll be able to refer to the emblem on the left side of the batt
 
 Do you wish to see the greatness of our army?
 
-![](https://media.wizards.com/2023/images/daily/ye3h4cuwomuj.png) 
+![](https://i.ormos.uk/aa/df/aadf68fb4ed506fc68666168fa399d77ac31050ed498ad1dc3729a6ebc5e5172.png)
 
 Amass is a returning mechanic, though in this tale, you will be mustering an Orc Army. As noted in the main mechanics article, older cards will receive an update to now say "amass Zombies N," and if the Army creature you put +1/+1 counters on isn't already a Zombie, it becomes a Zombie in addition to its other types.
 
@@ -103,11 +103,11 @@ In addition to new or updated mechanics, there are a few noteworthy card interac
 
 Whether you're new to *Magic* or celebrating eleventy-one years (give or take) of adventuring, *Jump Into Middle-earth* is a great way to experience the card set there and back again. We're updating our *Jump In!* event to feature packets themed entirely around *The Lord of the Rings: Tales of Middle-earth*, allowing you to quickly experience a variety of gameplay.
 
-![](https://media.wizards.com/2023/images/daily/0ehophucruc5.png) 
+![](https://i.ormos.uk/59/f7/59f74eb66fb00418fb6d407661e7612716b1600a19062694fc2d288b6387395a.png)
 
 Will you lead Sauron's Horde from the Black Gates or stand alongside a Stalwart Shire? The choice is yours, including . . . breakfast.
 
-![](https://media.wizards.com/2023/images/daily/hox8vephltrl.png) 
+![](https://i.ormos.uk/49/7b/497b563bcf52a5c179854282cc0ff101300d84104b50b251716d7ca54a0c7441.png)
 
 For more information about our Limited *Jump Into Middle-earth* event, [check out the dedicated article](/en/articles/mtg-arena/2023/06-19-jump-into-middle-earth-on-mtg-arena)!
 

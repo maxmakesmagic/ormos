@@ -125,7 +125,7 @@ Four-color Cryptolith has quickly become the flavor of the week in Standard. Las
 
 Leading up to Grand Prix New York, Josh Utter-Leyton and (11) Luis Scott-Vargas were looking for something new and exciting to play with. Utter-Leyton was discussing the format with Pat Cox, who suggested that they try to play with [Dragonlord Atarka](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) in the sideboard of the [Cryptolith Rite](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptolith+Rite) deck.
 
-![](http://media.wizards.com/2016/events/gpny16/Josh-Utter-Leyton.jpg)
+![](https://i.ormos.uk/32/8b/328bec80a9f2fcb93cf74a56b2085878b843b99cb049ff7a4dfde732980c1360.jpg)
 
 “In the sideboard?” Utter-Leyton mused, “why don’t we just play it in the main?!”
 

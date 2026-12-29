@@ -72,7 +72,7 @@ Thalia made its way onto the battlefield via [Æther Vial](https://web.archive.o
 
 A pair of [Flickerwisp](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickerwisp)s put further pressure on Togores. "I guess I have to try it," said Togores and cast a [Dark Ritual](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual), a pair of [Cabal Ritual](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Ritual)s, and a [Sensei's Divining Top](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) before accepting the inevitable. His stream of cards ended right there and he picked up his cards in concession.
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_sf-1_enevoldsen.jpg)  
+![](https://i.ormos.uk/d0/04/d004e2b7de64554e3014c6a3da4eb421835406376e03b6d10045550cd27b0ef3.jpg)\
 *Thomas Enevoldsen* 
 
 In the second game, Enevoldsen mulliganed into a hand with two lands and two copies of [Thalia, Guardian of Thraben](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben). But it didn't really matter. Togores began his first turn with [Gitaxian Probe](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), then fetched a land and cast [Dark Ritual](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual), [Cabal Ritual](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Ritual), [Cabal Ritual](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Ritual), and [Lion's Eye Diamond](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond), sacrificing the artifact in response to [Ad Nauseam](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam).
@@ -81,7 +81,7 @@ This left Togores with three black mana and 17 life at his disposal. He got a ma
 
 "It was a turn-two kill, but \[with [Gitaxian Probe](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe)\] I drew the [Dark Ritual](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) I was missing," said a happy Togores.
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_sf-1_togores.jpg)  
+![](https://i.ormos.uk/1c/63/1c6335df30c1ee965bf69ccc7881f7090f58eb8e11634e85be9ee91548e76ed1.jpg)\
 *Rodrigo Togores* 
 
 In the third and final game of the match, Enevoldsen, playing first, once again had a [Thalia, Guardian of Thraben](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) for turn two. But once again, the legendary creature never made it to the battlefield. This time, because of Togores's turn-one combination of [Gitaxian Probe](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) and [Cabal Therapy](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy).

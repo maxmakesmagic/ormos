@@ -65,7 +65,7 @@ We're serious about our Dragons here at Wizards of the Coast. Super serious. So 
 
 First up is the one everyone already knows: Mitzy, the Lobby Dragon.
 
-![](http://media.wizards.com/2015/images/daily/Mitzy2.jpg)
+![](https://i.ormos.uk/b7/f6/b7f64e36420fde4e4506eded5441b8c6338657a05413428022ae0be6c99e12b3.jpg)
 
 Mitzy is well known by now, but did you know Mitzy loves its mother?
 
@@ -73,22 +73,22 @@ Mitzy is well known by now, but did you know Mitzy loves its mother?
 
 We also like to go highbrow with our Dragon imagery, with numerous pieces of Dragon art hanging around the office. Here are two.
 
-![](http://media.wizards.com/2015/images/daily/TwoHeaded.jpg)
+![](https://i.ormos.uk/c1/c4/c1c4b4afec8981e3105d3aa451b12f6709114423c1476e66f26c6a2470cb73f9.jpg)
 
-![](http://media.wizards.com/2015/images/daily/Kokusho.jpg)
+![](https://i.ormos.uk/87/c8/87c8e5a04acb50a57810cc2d2831e0c8f295fced9b7e1391e4dc2a1f09cf2996.jpg)
 
 Wizards also makes another game you might have heard of: *Dungeons & Dragons*. That means our office gets to show off tons of cool *D&D*-related art pieces put together by some pretty talented folk.
 
-![](http://media.wizards.com/2015/images/daily/DragonMask.jpg)
+![](https://i.ormos.uk/d7/09/d709c4952e7b3408e7554b698633bd5352409dbc4de4ffd809ab3fda109c9e3a.jpg)
 
-![](http://media.wizards.com/2015/images/daily/Eggshell.jpg)
+![](https://i.ormos.uk/15/7a/157a006e5b8b05c17bde314c6fc3fd73a1aefbf81097e9df3e525c686eb53890.jpg)
 
-![](http://media.wizards.com/2015/images/daily/Arrow.jpg)
+![](https://i.ormos.uk/28/b9/28b985eeba71b26e40d18b2a367a90375eb579b50ba26c4eac557dff009200fe.jpg)
 
 Finally, we've put up a number of really cool murals around the office, some more Dragony than others. Naturally, Nicol Bolas has a spot on one of our murals.
 
-![](http://media.wizards.com/2015/images/daily/NicolBolas.jpg)
+![](https://i.ormos.uk/f5/8b/f58b051a67b017bd30496e79f54399dfab5599b28cb3d414d7112ad81aebf089.jpg)
 
 And here you can see [Hellkite Igniter](https://web.archive.org/web/20150407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellkite+Igniter) on our wall. And just so you can get a sense of how big and beautiful these images are, Community Manager Sean Gibbons for scale!
 
-![](http://media.wizards.com/2015/images/daily/Hellkite.jpg)
+![](https://i.ormos.uk/39/53/395399f57d435574a17a12fab730c263d7262cb45c00fb22649cfa1f604bf786.jpg)

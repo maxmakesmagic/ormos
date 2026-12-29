@@ -94,7 +94,7 @@ You're in a draft. You open your pack. Inside, you find a very unusual card: it'
 
 How strong is that card?
 
-![](http://media.wizards.com/2017/images/daily/BB20170713_Murder.png)
+![](https://i.ormos.uk/11/77/11772b865ae397e25f32aeff5349a6777d4dd3b1e5c613a53a3ce62334f2ca56.png)
 
 [Murder](https://web.archive.org/web/20170713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) is a card you will always play and want. You'd love to have access to it in the match where it works—it would be a big upgrade to your deck. But, of course, it's probably not something you want to put in your main deck given it's going to be dead in two of your matches.
 

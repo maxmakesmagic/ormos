@@ -61,7 +61,7 @@ archive_source:
   sha256: 6c9fed589a2d2003eaeb41906ae9c68dd070a0dd958a58af00c53e3edf1b2f68
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/cardart_AtarkasCommand.jpg)
+![](https://i.ormos.uk/35/6f/356f1b63b455dea7133ec3be35e48f555033f8d4f3ca68b79723c2ba439ebac9.jpg)
 
 [Atarka's Command](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command) | Art by [Chris Rahn](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 

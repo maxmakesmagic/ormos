@@ -211,7 +211,7 @@ As a reminder, once we come up from tomorrow's downtime, we are granting prestig
 
 Now, let's look ahead to the new set. First up is the avatar included in the New Account Starter Kit and as part of *Deck Builder's Essentials:* *Dominaria United*—it's Deathbloom Gardener:
 
-![Deathbloom Gardener avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20Deathbloom%20Gardener.png)
+![Deathbloom Gardener avatar](https://i.ormos.uk/c0/b2/c0b20df00dcd264a5e09e017de5aa34a6a9219496b11e40fc1319daa1c8e21f0.png)
 
 Next up are the six Treasure Chest avatars available only during this set's run:
 
@@ -222,13 +222,13 @@ Next up are the six Treasure Chest avatars available only during this set's run:
 *   Sengir Connoisseur
 *   Shanna, Purifying Blade
 
-![Dragon Whelp avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20Dragon%20Whelp.png)![Haughty Djinn avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20Haughty%20Djinn.png)![King Darien XLVIII avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20King%20Darien%20XLVIII.png)
+![Dragon Whelp avatar](https://i.ormos.uk/20/a1/20a1e7be967b1a8750e5c82c234f47391f01d202de5a2ae39bfdaf0002dca1a1.png)![Haughty Djinn avatar](https://i.ormos.uk/53/87/53872a5e3d1163a28dd7116622cae9d9792e8c1b99ded7260bba741cade83581.png)![King Darien XLVIII avatar](https://i.ormos.uk/9c/e8/9ce8a3ce03aa4fa81d2be45ebc79c1c70507c5fa168bb5f3e0c1c2a72d26d794.png)
 
-![Quirion Beastcaller avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20Quirion%20Beastcaller.png)![Sengir Connoisseur avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20Sengir%20Connoisseur.png)![Shanna, Purifying Blade avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20Shanna,%20Purifying%20Blade.png)
+![Quirion Beastcaller avatar](https://i.ormos.uk/cc/b4/ccb4b226d966b9da6ce52d5995b736f141d614b5f6f091fd26bddd5f85202a47.png)![Sengir Connoisseur avatar](https://i.ormos.uk/08/77/08775821a863f415ccbaa17f87711c638488da0ca03dda953896c01616ae5483.png)![Shanna, Purifying Blade avatar](https://i.ormos.uk/e0/2c/e02c43688d0894237155cb7e3703f2a2675860346927a9f483369711a2cdc18e.png)
 
 Lastly, we will dole out some prestige! As usual, you get five points for each Competitive trophy you earn in Leagues and one for each Friendly trophy. At the end of the season, you'll earn every avatar for which you qualify:
 
-![Silverback Elder prestige avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20Silverback%20Elder%20Prestige.png)![Liliana of the Veil prestige avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20Liliana%20of%20the%20Veil%20Prestige.png)![Karn, Living Legacy prestige avatar](https://media.wizards.com/2022/images/daily/Avatar%20-%20Karn,%20Living%20Legacy%20Prestige.png)
+![Silverback Elder prestige avatar](https://i.ormos.uk/0b/ea/0beaff1bec2b4156f86c81a6952a67ea51c2da8bc42fa78db642714b1857f9c6.png)![Liliana of the Veil prestige avatar](https://i.ormos.uk/4b/51/4b517ee22da5ed4e39735398c50c557157e5611bd20c7ed4e7f7554aa171cde4.png)![Karn, Living Legacy prestige avatar](https://i.ormos.uk/3a/5c/3a5c5b2052853b770de51c88cc4204e67adbc04aaa78744fde2b638923da1fd8.png)
 
 Earning at least five points gets you the uncommon Silverback Elder prestige avatar.
 

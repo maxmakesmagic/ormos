@@ -113,7 +113,7 @@ My first thought upon reading that was "Wow! Yuuya Watanabe is going to win anot
 
 He currently holds a 16-point lead over Willy Edel and is 17 points ahead of Pro Tour winner Stanislav Cifka with only one Pro Tour in the books. He has had a spectacular 2012 AND a pretty amazing season that seems to be just kicking into gear. Every once in awhile, we see a player take his game up a notch and create a little separation from the Platinum-gilded pack of the game's best players to wear the crown of the game's best player. Past players to hold that distinction during the Pro Tour era include Jon Finkel, Kai Budde, Gabriel Nassif, Kenji Tsumura, Luis Scott-Vargas, and Paulo Vitor Damo da Rosa. Players who, when they were cresting, seemed like a mortal lock to make the Top 8 of seemingly any event they played in.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw225_rookie_of_the_year.jpg)
+![](https://i.ormos.uk/e9/96/e996868f6ca678155fd6a41c216aebc36ffd5bb86ffc69a46cd1e0115912e22a.jpg)
 
 "Worth noting that he has been this good for a few years now, but many people are only realizing it because he won the **Magic** Players Championship," said Pro Tour Hall of Famer Patrick Chapin of Yuuya Watanabe's kickoff to the 2012–13 season. "People love a winner!" 
 
@@ -210,7 +210,7 @@ Watanabe has kept the gas pedal pressed to the floor in 2012 with two more Grand
 
 The 2011–2012 season came to an end at [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory),where Watanabe locked up his captaincy of the Japanese National Team for the [World **Magic** Cup](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup) as well as his seat at the [**Magic** Players Championship](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) with his 10 points earned for an 18th-place finish. Along the way to that finish, he made quite the impression on the eventual winner of that tournament, Alexander Hayne. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw225_barcelona.jpg)
+![](https://i.ormos.uk/1b/50/1b50335185c33583e9dc103ce690fa92248b192e83c67cdb31904d826195bfd0.jpg)
 
 "I have only played Yuuya twice, but the one that I really remember is in Barcelona, Round 13, within striking distance of Top 8," Hayne recounted. "I won Game 1 with an Entreat the Angels after sweeping the board, and he just scooped them up, chuckling, and he said 'Very good deck!,' and then we were both chuckling. The fact that he wasn't fazed at all about losing Game 1 in such a high pressure scenario—that he could just laugh—was quite intimidating." 
 
@@ -252,6 +252,6 @@ And yet...Watanabe just seems to get stronger as his career progresses. He does 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

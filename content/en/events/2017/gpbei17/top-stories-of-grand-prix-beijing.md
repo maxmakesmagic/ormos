@@ -202,7 +202,7 @@ And he did! As one of five players to go 6-0 in the Booster Draft portion, perha
 </div>
 </section>
 
-**![](http://media.wizards.com/2017/events/gpbei17/m_gpBeijijng2017_TopStories5b.jpg)**  
+**![](https://i.ormos.uk/70/a4/70a43b77865eb764731629beb8bcb148793beb74ee1bf6a3db6eea2a792d2d50.jpg)**\
 *Tomoharu Saito, always happy and almost always dreaming of greater heights.*
 
 *Magic* might be a great recreational hobby for the most of us but it can also be a lifelong affair for others. In Saito's case, he is the living embodiment of eternal passion which will be part of our *Magic* pop culture for all of eternity.
@@ -248,19 +248,19 @@ As you can see, everyone on *Amonkhet* is eager to earn the favor of the God-Pha
 
 Before Riku Kumagai won Grand Prix Tokyo 2016, he had a reputation among the local community for being one of the most dedicated players in his region. Though he might not be a Japanese superstar (yet), taking down a Grand Prix with 3335 players will be a feat that is hard to beat.
 
-**![](http://media.wizards.com/2017/events/gpbei17/m_gpBeijijng2017_TopStories3a.jpg)**  
+**![](https://i.ormos.uk/aa/46/aa4657014a7ad3130b8cf45e717f46ed80a6877a4492200ccc79619d3ed9a0e7.jpg)**\
 *Riku Kumagai, striving to prove himself worthy.*
 
 Proving that he is no fluke, Kumagai went 9-0 in Day One on the back of the mighty [Gideon of the Trials](https://web.archive.org/web/20170507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+of+the+Trials), as well as efficient green creatures such as [Prowling Serpopard](https://web.archive.org/web/20170507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prowling+Serpopard), [Ahn-Crop Champion](https://web.archive.org/web/20170507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ahn-Crop+Champion) and [Colossapede](https://web.archive.org/web/20170507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossapede). After that perfect run, he went on to crush Draft 1 and headed into Draft 2 as the only 12-0 player from among the initial 1029. Naturally, he continued to trudge forward and finished the Swiss rounds in the top seed!
 
-**![](http://media.wizards.com/2017/events/gpbei17/m_gpBeijijng2017_TopStories3b.jpg)**  
+**![](https://i.ormos.uk/c9/59/c9592326759c7ba7a9cb86779b8dcc24a49e559d6febc3bef5c9a804d8314e32.jpg)**\
 *Grand Prix Champions Riku Kumagai and Takuma Morofuji*
 
 It is rare to see such dominance from a lesser known player but he shared that the release of *Amonkhet* on *Magic* Online certainly aided him in his preparation process. One of Kumagai's opponents – also a Grand Prix Champion himself – had to weigh in on this issue. According to Takuma Morofuji, he had been having trouble beating Kumagai when they played on *Magic* Online.
 
 “Kumagai is one of the best players on *Magic* Online. I just can't seem to beat him. He has spent so much time on *Magic* Online in the past week that nobody else in the room has more experience than him." I guess what he's implying that giving *Magic* Online to Kumagai was like giving a trained assassin a rifle and a scope.
 
-**![](http://media.wizards.com/2017/events/gpbei17/m_gpBeijijng2017_TopStories3c.jpg)**  
+**![](https://i.ormos.uk/f8/82/f882766e2d57f78fd502d162a5382b5352b11b18cea0c6ab5e0f37c2a7f5d1c3.jpg)**\
 *No. 23 Yuuya Watanabe praised the early release of Amonkhet on Magic Online.*
 
 As a matter of fact, No. 23 Yuuya Watanabe himself admitted that the field was more well-prepared than before, while (a nearby and eavesdropping) Yuuki Ichikawa echoed that sentiment.
@@ -281,7 +281,7 @@ Kelvin Chew had been on the circuit for several seasons but he was only enjoying
 
 As fate would have it, Chew rose to the top from among 1029 players who showed up at Beijing and earned eternal glory for himself in his third lifetime Top 8 appearance. In addition to being crowned the Singapore National Champion thrice and making the Top 8 at Pro Tour Return to Ravnica, he now has three Grand Prix Top 8s including a win!
 
-**![](http://media.wizards.com/2017/events/gpbei17/m_gpBeijijng2017_TopStories1a.jpg)**  
+**![](https://i.ormos.uk/94/5c/945cf4b9e7b3d14f3c9cb1d8354b07c611b3f3bdaad3034da358128370966d56.jpg)**\
 *Meet the Grand Prix Beijing 2017 Champion, Kelvin Chew!*
 
 With this victory, Chew advanced to 44 Pro Points and with a guaranteed six more on the way from the next two Pro Tours, he is only two points away from the coveted level. This victory was a great morale boost for Team MTG Mint Card who was atop the standings of the [Pro Tour Team Series leaderboard](/en/articles/event-coverage/undated/2016-17-pro-tour-team-series-leaderboard). Chew credits his victory to his supportive teammates, who cracked the format and gave him the additional push to shine more than he already did.

@@ -233,7 +233,7 @@ The second email was sent to me by Jan from Holland. I'll let him tell the story
 > 
 > The next week I bought four more packs for revenge... but apparently I disfavored Phenax. Two rares I cannot remember, but the two Uba Mask staring at me, left an impression that woke me up in the middle of the night for a few weeks.
 
-![](http://media.wizards.com/images/magic/daily/ftl/2014/ftl_wk07_287_dreamingofuba.jpg) 
+![](https://i.ormos.uk/41/08/4108a1bb00100ff0cd54986383bcf489aaf31b2b8907aabe07d6f77022327f8d.jpg)
 
   
 
@@ -408,14 +408,14 @@ Bizarre Traitor cast Tormod's Crypt, then cast Immortal Coil. Über Mask cast Re
 
 As Uba Mask skulks off to its corner in defeat, the time has come to wrap up today's article. Fear not, however, as I'll be back next week to pay tribute to a certain mechanic in *Born of the Gods*. But which one? Let's see, Inspired Week was [last week](https://web.archive.org/web/20140219000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/286). Heroic was covered in [October](https://web.archive.org/web/20140219000000/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/270). Maybe scry? No, Scry Week was back in [2007](/en/articles/houseofcards/2007/05-16-reach-for-the-scry). What could it be? Well, I guess we'll just have to wait and find out. See ya! 
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_PTPre_Details_Static.png)](/en/events/2014/bornofthegods14/pro-tour-born-of-the-gods-event-information) 
+[![](https://i.ormos.uk/dd/88/dd885683fd5e36e384b95c878f02d430f1b55f5534aaef34102c5f4d004da126.png)](/en/events/2014/bornofthegods14/pro-tour-born-of-the-gods-event-information)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

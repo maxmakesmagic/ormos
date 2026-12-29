@@ -81,11 +81,11 @@ This superdrop has traveled from the far future, or maybe the distant past, to d
 
 But time is still (mostly) linear: you'll need to visit [secretlair.wizards.com](https://web.archive.org/web/20210824000000/http://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=august_superdrop) between 9 a.m. PT August 24 and 9 a.m. PT September 14 to review and preorder them before these are whisked away through the aether once more!
 
-![Secret Lair Out of Time name and logo graphic](https://media.wizards.com/2021/images/daily/U382hdyewe.jpg)
+![Secret Lair Out of Time name and logo graphic](https://i.ormos.uk/fb/f1/fbf12ca20ae0773ca33bf0487e8e33ad972aac4b272118d6d7d9868c636bdb21.jpg)
 
 # *KAMIGAWA INK*
 
-![Kamigawa Ink graphic](https://media.wizards.com/2021/images/daily/WxlKndw3nb.jpg)
+![Kamigawa Ink graphic](https://i.ormos.uk/82/51/825120d41d643a9eeab2f4b0196a63879c0c48d0d63ab9ad5eaba88fa9f34e05.jpg)
 
 ![Heartless Hidetsugu](https://media.wizards.com/2021/images/daily/FZT8jovtGr.png)![Kami of the Crescent Moon](https://media.wizards.com/2021/images/daily/bT6WOcQlvL.png)![Michiko Konda, Truth Seeker](https://media.wizards.com/2021/images/daily/sgJFbAC3JF.png)
 
@@ -111,7 +111,7 @@ Kamigawa is an ancient plane packed with centuries of history. Experience its ri
 
 # *TEFERI'S TIME TROUBLE*
 
-![TEFERI'S TIME TROUBLE graphic](https://media.wizards.com/2021/images/daily/p7iBcpnaGO.jpg)
+![TEFERI'S TIME TROUBLE graphic](https://i.ormos.uk/f1/cd/f1cdbff8b81968b2f21722673c12f24e51f8884bbaba923cea53aadf43f31b3b.jpg)
 
 ![Dack Fayden](https://media.wizards.com/2021/images/daily/IzcdWSoely.png)![Karn, the Great Creator](https://media.wizards.com/2021/images/daily/9xmhevDRaS.png)![Teferi, Time Raveler](https://media.wizards.com/2021/images/daily/IZgR0yxHpg.png)
 
@@ -132,7 +132,7 @@ Teferi here. I may have made a little mistake. Honestly, it could happen to anyo
 
 # *ARTIST SERIES: JOHANNES VOSS*
 
-![Artist Series: Johannes Voss graphic](https://media.wizards.com/2021/images/daily/GptBEyj3Jc.jpg)
+![Artist Series: Johannes Voss graphic](https://i.ormos.uk/df/84/df846369c1cfcfcc33631286b4a6fcc2e3580c6ee21b9a2915f897f483feaf56.jpg)
 
 ![Sanctum Prelate](https://media.wizards.com/2021/images/daily/p1XACKG1ec.png)![Carpet of Flowers](https://media.wizards.com/2021/images/daily/dPaYHNsSOP.png)
 
@@ -157,7 +157,7 @@ Here's the thing about Johannes Voss: he is really, really, really, really, real
 
 # *ARTIST SERIES: THOMAS BAXA*
 
-![Artist Series: Thomas Baxa graphic](https://media.wizards.com/2021/images/daily/G8w8bezZ8R.jpg)
+![Artist Series: Thomas Baxa graphic](https://i.ormos.uk/bc/59/bc59c5e9702520da47169e016337c647111ef2238b24c5cf73bb911e47ecfba9.jpg)
 
 ![Ob Nixilis Reignited](https://media.wizards.com/2021/images/daily/jnL6ijVZ0E.png)![Sliver Hivelord](https://media.wizards.com/2021/images/daily/axqrBdybYV.png)
 
@@ -182,7 +182,7 @@ Somehow Thomas Baxa reached straight into our subconscious and pulled these expe
 
 # *MATH IS FOR BLOCKERS*
 
-![Math Is for Blockers graphic](https://media.wizards.com/2021/images/daily/jkGhWamNlK.jpg)
+![Math Is for Blockers graphic](https://i.ormos.uk/20/06/2006fb3f3412960e3d7189c2a8c2e0dbb9775056ae93d0aae5f1b9c3e3aa0391.jpg)
 
 ![Brazen Borrower](https://media.wizards.com/2021/images/daily/3zIeG2D4OK.png)![Vindictive Lich](https://media.wizards.com/2021/images/daily/7XhdDRrMIH.png)![Meandering Towershell](https://media.wizards.com/2021/images/daily/64vjepBx6v.png)
 
@@ -208,7 +208,7 @@ We know you're probably expecting a product description full of math puns, but h
 
 # *THE WORLD'S NON-FOIL-EST BUNDLE*
 
-![The World's Non-foil-est Bundle graphic](https://media.wizards.com/2021/images/daily/NWRISoi3kK.jpg)
+![The World's Non-foil-est Bundle graphic](https://i.ormos.uk/09/ed/09ed3f15c180a33efc1a79161787cb2701fdc2cdfe78066de967695fde7e8a97.jpg)
 
 **Contents**:
 
@@ -227,7 +227,7 @@ At *Secret Lair*, we have more than just an excellent bundle that includes all f
 
 # *THE WORLD'S FOIL-EST BUNDLE*
 
-![The World's Foil-est Bundle graphic](https://media.wizards.com/2021/images/daily/itriY3C8pL.jpg)
+![The World's Foil-est Bundle graphic](https://i.ormos.uk/6f/2a/6f2abb70deef2495534a933f9f370f14fb0827dfb84409d5472bf1a5a172bbb0.jpg)
 
 **Contents**:
 
@@ -245,7 +245,7 @@ Much like the humble magpie, you prefer the shiny things in life. Although, hone
 
 # *THE WORLD'S BUNDLIEST BUNDLE*
 
-![The World's Bundliest Bundle graphic](https://media.wizards.com/2021/images/daily/6NDYcLm2wX.jpg)
+![The World's Bundliest Bundle graphic](https://i.ormos.uk/96/84/9684e65a9698fc587606f7763c76e82061a369763a499a98d4045f8f3cf1bbfe.jpg)
 
 **Contents**:
 

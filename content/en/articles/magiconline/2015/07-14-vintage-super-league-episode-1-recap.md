@@ -63,11 +63,11 @@ render_recovery: []
 ---
 Vintage Super League features a collection of *Magic* celebrities playing the most powerful format the game has ever known. Every set ever printed is legal in Vintage, and you can feel the raw power coursing through your veins whenever you pilot a deck full of restricted cards. The big winner in Week 1 was Eric Froehlich. The No. 1-ranked player in the world won two matches and has already clinched a spot in the fall Super League Championship, as he can now finish no worse than 3rd in VSL. Everyone else still has work to do, and the action heats up this week with four elimination matches taking place:
 
-![](http://media.wizards.com/2015/mtgo/VSL_S3_Week2_Bracket.jpg)
+![](https://i.ormos.uk/96/bc/96bc2f86b39add6e59f4aea8687672cc7b573262a91ae7bf7e6da07822874378.jpg)
 
 The format this season is double-elimination, which will play out over the course of three weeks. It's a shorter format than previous seasons, but that's because VSL has joined up with Standard Super League and the newly formed Modern Super League to feed a Super League Championship this fall.
 
-![](http://media.wizards.com/2015/mtgo/SLC_Teaser_Final.jpg)
+![](https://i.ormos.uk/f6/87/f68799e5e17089f3250c2668705a26841f289f7b213a4c458df5a6f578d9e36a.jpg)
 
 The deck choices for this season are [pretty interesting](/en/articles/magiconline/2015/07-07-vintage-super-league-decklists). There are fully three Workshop decks, with even Luis Scott-Vargas taking one out for a spin. The VSL metagame has historically been light on Workshop decks (and heavy on more interactive decks, like Delver), but the power-level of [Mishra's Workshop](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) is just too high to ignore. Another card that has proven too powerful to ignore is [Doomsday](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomsday)—which gives you all the fun of playing with the best blue cards, but with a broken-combo finish—and two players went in that direction. The other decks include one pure combo deck (Burning Oath) and two different takes on grindy blue-based Control decks: Land-still and Grixis Therapy. Notably missing are Dredge and Delver of Secrets (though the Grixis Therapy is basically Delver but with [Cabal Therapy](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) where the Delvers would be).
 

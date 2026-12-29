@@ -85,7 +85,7 @@ Dang: “We started with normal zoo and tried out a lot of different versions wi
 
 He mentioned at one point they had a Grixis version with [Kiln Fiend](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) that was even faster than the current iteration, but that extra speed came at a loss of consistency. Dang said he thought they had the best current configuration.
 
-![](http://media.wizards.com/2016/events/gplil16/Martin-Dang.jpg)
+![](https://i.ormos.uk/b6/70/b670324db4075d657ebca8bfe8f5abc92e56f6c22d25c1ec511412ee5b431dc4.jpg)
 
 And it has been doing well for them. Dang made the final of the recent WMCQ and fellow teammate Brad Nelson took it to the semi-finals of a recent StarCityGames Invitational.
 

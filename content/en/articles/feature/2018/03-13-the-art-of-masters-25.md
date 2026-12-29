@@ -65,7 +65,7 @@ render_recovery: []
 
 # Arcane Denial
 
-![Arcane Denial](https://media.wizards.com/2018/images/daily/c4rd4r7_YHeeQK4Cry.jpg)
+![Arcane Denial](https://i.ormos.uk/69/86/69861922fe937e1abbce4139ced66ddd2a0f7d849822454ce7c74f19f1f65829.jpg)
 
 [Arcane Denial](https://web.archive.org/web/20180313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Denial) | Art by [Xi Zhang](https://web.archive.org/web/20180313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Xi%20Zhang%22%5D)
 
@@ -77,7 +77,7 @@ render_recovery: []
 
 # Ihsan's Shade
 
-![Ihsan's Shade](https://media.wizards.com/2018/images/daily/c4rd4r7_3YFFngnFNb.jpg)
+![Ihsan's Shade](https://i.ormos.uk/6f/41/6f41e78fb7a8aa22fc8351a8db3b78239fe8da59de8f3c0abeb4b41eae98b5d4.jpg)
 
 [Ihsan's Shade](https://web.archive.org/web/20180313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ihsan%27s+Shade) | Art by [Daarken](https://web.archive.org/web/20180313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDaarken%5D)
 
@@ -89,7 +89,7 @@ render_recovery: []
 
 # Goblin War Drums
 
-![Goblin War Drums](https://media.wizards.com/2018/images/daily/c4rd4r7_apOldDbTVF.jpg)
+![Goblin War Drums](https://i.ormos.uk/0f/c7/0fc7130900b1e966325492a51f03d5f028ef244ac5184afb8685481e867b1a7d.jpg)
 
 [Goblin War Drums](https://web.archive.org/web/20180313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Drums) | Art by [Wayne Reynolds](https://web.archive.org/web/20180313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wayne%20Reynolds%22%5D)
 
@@ -101,7 +101,7 @@ render_recovery: []
 
 # Doomsday
 
-![Doomsday](https://media.wizards.com/2018/images/daily/c4rd4r7_GHNKeRTcO6.jpg)
+![Doomsday](https://i.ormos.uk/a7/fa/a7fa715367ce707b9fcfb0a6d2711fc98ae5bc2b4aab0df5d578df40db3f087c.jpg)
 
 [Doomsday](https://web.archive.org/web/20180313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomsday) | Art by [Noah Bradley](https://web.archive.org/web/20180313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Noah%20Bradley%22%5D)
 
@@ -115,7 +115,7 @@ render_recovery: []
 
 # Ensnaring Bridge
 
-![Ensnaring Bridge](https://media.wizards.com/2018/images/daily/c4rd4r7_fBgKeiJdqU.jpg)
+![Ensnaring Bridge](https://i.ormos.uk/39/0d/390dde4dc47dd6f1eeef11186427d3e38ef2af3ee0295683a2284268646e3549.jpg)
 
 [Ensnaring Bridge](https://web.archive.org/web/20180313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) | Art by [Titus Lunter](https://web.archive.org/web/20180313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 

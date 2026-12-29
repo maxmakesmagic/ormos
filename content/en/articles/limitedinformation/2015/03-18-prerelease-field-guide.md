@@ -69,7 +69,7 @@ But not in *Dragons of Tarkir*. Holy smokes, if you are the type of person who e
 
 In fact, if you are attending a [Prerelease event for *Dragons of Tarkir*](/en/articles/reconstructed/2015/03-17-here-be-dragons-decks) this weekend, you'll be aligning yourself with the clan of one of the new elder dragonlords.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordSilumgar.jpg)
+![](https://i.ormos.uk/5b/bd/5bbd831ae1a39fcd23ff1389cfd41d77a19be69cbc6aaad4727b19385deaf716.jpg)
 
 [Dragonlord Silumgar](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) | Art by [Steven Belledin](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven%20Belledin%22%5D)
 
@@ -95,13 +95,13 @@ Dromoka and Kolaghan both feature mechanics from *Fate Reforged*.
 
 If you align yourself with Dromoka, you'll be using [bolster](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=%5B%22bolster%22%5D) to out-class your opponents.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150305_Dromoka_symbol.jpg)
+![](https://i.ormos.uk/c3/e8/c3e8fbdb16b8ec33c63711d34ee3683f47e2fac18d0c49f0094cb4ac9228be0d.jpg)
 
 **Dash**
 
 If you are feeling feisty and pick Kolaghan, you'll be getting your [dash](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=%5B%22dash%22%5D) on.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150305_Kolaghan_symbol.jpg)
+![](https://i.ormos.uk/c5/b9/c5b9973448a89b8feb44714490ee676e1281c3a18b9fed432552c510101410ad.jpg)
 
 Both of these mechanics are unchanged in *Dragons of Tarkir*. If you want a refresher on how they work, or if *Dragons of Tarkir* will be your first Prerelease, check out the [mechanics overview for *Fate Reforged*](/en/articles/feature/2014/12-29-mechanics-of-fate-reforged) for more information on bolster and dash.
 
@@ -111,7 +111,7 @@ The other three dragonlords have new or returning mechanics, and I want to talk 
 
 For those choosing Ojutai, you'll either be remembering the [rebound mechanic from *Rise of the Eldrazi*](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=%5B%22rebound%22%5D&set=%5Brise%5D) or you'll be experiencing it for the first time.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150305_ojutai_symbol.jpg)
+![](https://i.ormos.uk/bd/28/bd28050e516cfed5e24451f6dee9a3a02dfaf6132ed3980b335d5a4b0f155cb1.jpg)
 
 Rebound is pretty straightforward. If a spell has rebound, you basically get to play it a second time for free.
 
@@ -137,7 +137,7 @@ Another reminder: You aren't technically allowed to put the rebound card on top 
 
 Next up is my personal favorite (and my first choice for the Prerelease) dragonlord: Silumgar. [Dragonlord Silumgar](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) is not a nice dragon. He has many demands of his subjects, up to and including their own lives.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150305_silumgar_symbol.jpg)
+![](https://i.ormos.uk/cf/75/cf757012cbed20cd87d33fff9ed0740ced7e9d41d70e5415986005afac7246bc.jpg)
 
 Harsh, I know.
 
@@ -163,7 +163,7 @@ You'll want to keep your eye out for creatures with "when this dies" effects, or
 
 Atarka is our last dragonlord to cover, and this clan gets an interesting mechanic called formidable.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150305_alarka_symbol.jpg)
+![](https://i.ormos.uk/60/0a/600a49aca77ed5824d37b1a462ddf06165cbe83c493a8e04d673a3c2bbf26d97.jpg)
 
 Formidable is one of those mechanics that cares about a certain requirement being met before it does anything. In this case, formidable is all about how much power all of your creatures have combined. The magic number is 8 for formidable. If you add up the power for all creatures you control, and it's 8 or more, you are officially formidable.
 

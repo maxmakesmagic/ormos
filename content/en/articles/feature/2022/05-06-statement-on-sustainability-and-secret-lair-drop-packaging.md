@@ -77,9 +77,9 @@ Smaller packaging often uses less material and is lighter in weight, thereby cre
 
 Here is a look at the new packaging that you can expect with most drops within a superdrop starting with the April 2022 Superdrop:
 
-![Envelope Photo](https://media.wizards.com/2022/images/daily/ehn23sdbnyw.jpg)
+![Envelope Photo](https://i.ormos.uk/f5/44/f54477b9d4fbeb73b0c95d02eb058ffccc696dd893675469b28f3c3bb848e26a.jpg)
 
-![Envelope Photo (Back)](https://media.wizards.com/2022/images/daily/ehn23sdbnyw_back.jpg)
+![Envelope Photo (Back)](https://i.ormos.uk/f1/aa/f1aa3f166a057acbe7c9e0ba0cf412f8a7b798018b9527062e6e4b2a31f0ace6.jpg)
 
 You can still expect to see the slim black box packaging for all 2022 Astrology Lands drops, most cobranded *Secret Lair* drops (e.g., *Secret Lair x Street Fighter*), and most philanthropic drops (e.g., *Extra Life 2021*).
 

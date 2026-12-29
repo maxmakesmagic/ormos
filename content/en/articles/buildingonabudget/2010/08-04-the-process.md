@@ -123,13 +123,13 @@ Finding a unique card that seems powerful is usually a good place to start your 
 
 Now we need a powerful, yet overlooked, card to build around. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab102_slime.jpg) 
+![](https://i.ormos.uk/aa/08/aa0807facbc6c41837fbed9a6b47e6bc71883c05d60808be8e630ac63a98b99f.jpg)
 
   
 
 I've received a huge number of emails asking if it's possible to make a competitive deck that abuses Mitotic Slime. To start, yes, it is certainly possible to build a competitive deck that wants to play with Mitotic Slime. The card provides a total of 12 power if you get full value out of it. It also provides seven bodies. There are a number of routes we can take with a card like this. Mitotic Slime gives a Bloodthrone Vampire +14/+14 if you sacrifice the whole enchilada. Eldrazi Monument also seems like a very powerful way to abuse the ***Magic** 2011* rare. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab102_gameState.jpg) 
+![](https://i.ormos.uk/a5/d7/a5d7f12208ae256b48bbe5bf3b8b5ce29ecef8284289cf3c5f50fd886de477b6.jpg)
 
   
 
@@ -175,7 +175,7 @@ Now it's time to build a mana base. This seems to give a lot of people trouble. 
 
 Lets take a look at the mana requirements of our deck. I like to assign different weights to the mana requirements of spells with different converted casting costs. A spell that costs ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) has a much greater white requirement than a spell that costs ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif). Chances are, you want to play your ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) spell on turn two, not turn four. You want your deck's mana base to understand these complexities and be built accordingly.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab102_mana1.jpg) 
+![](https://i.ormos.uk/55/4f/554fb9e369bb3fc10e925a148b3dc6e83c549ed75cb3259efb319a14714c1d56.jpg)
 
   
 
@@ -190,7 +190,7 @@ Mana symbols on spells that are intended as first turn plays are given a value o
  Mana symbols on spells for the fifth turn are given a value of 1.5.  
  Mana symbols on spells that you want to play after the fifth turn are given a value of 1.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab102_mana2.jpg) 
+![](https://i.ormos.uk/25/bc/25bc702e1a090c98438ff85e32f736c9344d03718240c25fb236f4a1815bef4d.jpg)
 
   
 
@@ -270,10 +270,10 @@ Here's the list once we've built a mana base.
 
 I played a few games with the deck to see how it fared. The deck will probably do well in creature mirrors, but I imagine it has trouble with decks that play Day of Judgment, Condemn, and Path to Exile. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab102_match1Header.jpg) 
+![](https://i.ormos.uk/9e/43/9e43b3c8c21fd5da5d5b408fa7f0459ad3add600a3a4c972fe6d416753c202fa.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab102_pyro.jpg)
+ ![](https://i.ormos.uk/54/85/5485380d2f5630e997876bb949d125c5fa488734bec10f1e946399e8a17962bd.jpg)
 
 I win the roll and keep Terramorphic Expanse, Swamp, Swamp, Nest Invader, Vampire Aristocrat, Mitotic Slime, Pawn of Ulamog. I play the Terrmorphic Expanse and pass. My opponent plays a Scalding Tarn, pops it for an Island, and casts Ponder. I crack the Expanse, get a Forest, and start my turn. I draw another Swamp, play a Swamp, cast Nest Invader, and pass the turn. My opponent casts a Preordain, plays a Mountain, and passes the turn. I draw a Doom Blade, attack for 2, cast Pawn of Ulamog, and pass the turn. My opponent casts a Lightning Bolt targeting the Pawn on my end step and I get another Eldrazi Spawn token. My opponent casts a See Beyond, plays another Mountain, and passes the turn. I attack for 2 again, cast Vampire Aristocrat, play my land, and pass the turn. My opponent casts a Pyromancer Ascension, casts Ponder and puts a counter on the Ascension, then passes with a red open. 
 
@@ -283,10 +283,10 @@ I draw a Swamp, play it, cast Mitotic Slime, and attack with Nest Invader and Va
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab102_match2Header.jpg) 
+![](https://i.ormos.uk/1b/b0/1bb08a4e042b0440b019b22bd2f58fe8da0a78c210010d7ab273590b3233ad15.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab102_jaceB.jpg)
+ ![](https://i.ormos.uk/d5/51/d5510a69252d4e962a1c40d414c2d4ae2a93428078ee9ec090e90013c23b7f56.jpg)
 
 I win the roll again and keep Forest, Swamp, Swamp, Evolving Wilds, Bloodthrone Vampire, Bloodghast, Bloodghast. I play a Swamp and pass the turn. My opponent plays a Celestial Colonnade and passes the turn back. I draw another Bloodthrone Vampire, play another Swamp, cast Bloodthrone Vampire, and pass the turn. My opponent plays another Celestial Colonnade and passes the turn. I draw another Swamp, cast Bloodghast, sacrifice it to my Bloodthrone Vampire, play Evolving Wilds, return the Bloodghast, sacrifice it again to my Bloodthrone Vampire, and attack for 5 before passing. My opponent plays a third land and casts Jace Beleren, he draws himself a card and passes the turn. I draw a Mitotic Slime, cast Bloodghast, sacrifice it to my Vampire, play my Forest, return both Bloodghasts, sacrifice both Bloodghasts to my Vampire. I pop my Evolving Wilds, getting a Swamp, return both Bloodghasts, sacrifice both Bloodghasts again, and attack my opponent for 11. My opponent untaps, uses Jace to draw himself another card, casts Day of Judgment, and passes the turn. I draw a Terramorphic Expanse, play my Swamp, return both Bloodghasts, attack for 4, cast Mitotic Slime, and pass the turn. My opponent plays a fifth land, casts Wall of Omens, uses Jace to draw another card, casts another Wall of Omens, and passes the turn. 
 
@@ -296,10 +296,10 @@ I draw a Vampire Aristocrat, cast it, and attack with my team. My opponent has a
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab102_match3Header.jpg) 
+![](https://i.ormos.uk/49/95/4995f0368750b6549456b33c71dd47b6472b65be92949cec671a66ab1fd4d233.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab102_hellspark.jpg)
+ ![](https://i.ormos.uk/be/f4/bef4c2d9c4bcb6280b982a8afbdf17b6571a173a4b32a8e011d39a9e1201c8d5.jpg)
 
 I lose the roll and keep Forest, Swamp, Swamp, Bloodthrone Vampire, Mitotic Slime, Vampire Aristocrat, Kozilek's Predator. My opponent plays a Goblin Guide and attacks for 2—I reveal another Mitotic Slime. I draw the Slime, play a Swamp, and pass the turn. My opponent casts a Hellspark Elemental and attacks me for 5. I reveal an Evolving Wilds and it goes to my hand. I draw a Doom Blade, play a Swamp, cast Bloodthrone Vampire, and pass the turn. My opponent plays a Teetering Peaks to pump the Goblin Guide, casts a Searing Blaze on my Bloodthrone Vampire, and attacks me for 4. I go to 6. I draw the Eldrazi Monument I revealed last turn, play my Forest, and pass the turn. My opponent unearths Hellspark Elemental, casts another Hellspark Elemental, and attacks me for lethal I'm forced to use Doom Blade on a Hellspark Elemental and I go to 1. I revealed another Kozilek's Predator. I draw the Predator, cast it, and pass the turn. My opponent shows me a Burst Lightning and the game is over. 
 
@@ -311,7 +311,7 @@ This deck has the ability to get some really absurd draws. I don't think it has 
 
 Happy Feedback Week!
 
-[![](http://media.wizards.com/images/magic/daily/boab/boab102_edge.jpg)](http://www.realitys-edge.com/)
+[![](https://i.ormos.uk/9e/e1/9ee14dc0593d498994a923574162cfebb596a7c6006673d8fd93ee3483f2c88e.jpg)](http://www.realitys-edge.com/)
 
 P.S. I draft at Reality's Edge in North Arlington, New Jersey every Thursday night. Jim, the owner of the store, has decided to give four Jace, the Mind Sculptors to the winner of this Saturday's Standard tournament. Jim has been running a great gaming spot for a few years now and this tournament is a testament to how much he wants to give back to the community. I strongly recommend making the trip out to Reality's Edge this weekend if you have the chance. 
 

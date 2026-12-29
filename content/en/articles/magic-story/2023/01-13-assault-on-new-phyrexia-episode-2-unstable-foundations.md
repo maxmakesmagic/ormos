@@ -69,7 +69,7 @@ Static, and screaming, and the sensation of falling forever.
 
 Elspeth had awakened alone on the soil of New Phyrexia, gripped by fear of the worst. They had clearly fallen into a trap. Was she the only one spared, once more a prisoner of Phyrexia?
 
-![](https://media.wizards.com/2022/images/daily/YxB9DZIMFw.jpg)
+![](https://i.ormos.uk/9a/02/9a02c3bc816511b2c6eb621cb235ac0c79e30c597473e81e7bd0ef662c746013.jpg)
 
 Art by: [Adam Burn](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Adam%20Burn%22]) 
 
@@ -133,7 +133,7 @@ By the time their feet touched the surface, a crowd had begun to gather. The peo
 
 "Koth!" she cried. "Koth, I thought you were dead!"
 
-![](https://media.wizards.com/2022/images/daily/PPo3tgsHww.jpg)
+![](https://i.ormos.uk/fb/36/fb36ec1b31613ed9a0412e1f5a142750986d70bd824517ab04402bb16c5c30c6.jpg)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aurore%20Folny%22]) 
 
@@ -199,7 +199,7 @@ Kaya repressed a shudder as she glanced at the blasted, blackened landscape arou
 
 "Yes," said Jace. "We can still win."
 
-![](https://media.wizards.com/2022/images/daily/HdJhY1Pvv5.jpg)
+![](https://i.ormos.uk/5c/55/5c55c83f3b32afb99485c9cf240d90b0f86260165401c92a6eb0a727a20c19f6.jpg)
 
 Art by: [Leanna Crossan](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Leanna%20Crossan%22]) 
 
@@ -241,7 +241,7 @@ Melira nodded. "How much do you know about what they've done to our geography?"
 
 Melira lobbed the rock at Nahiri. Halfway along its arc, it froze and broke into pieces, one of them smoothing to form the requested sphere. It moved away from the rest of the debris, beginning to rotate. Melira looked pleased.
 
-![](https://media.wizards.com/2022/images/daily/aYEJyRGKk0.jpg)
+![](https://i.ormos.uk/ca/98/ca98ec5fa9672774be940fc469b6dec01db76b25feeaafaa6ff4e30b9b8e4ccd.jpg)
 
 Art by: [Illustranesia](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Illustranesia%22]) 
 
@@ -349,7 +349,7 @@ Tyvar shrugged, turning a hex of metal that shone like impossibly tarnished merc
 
 "Time is all we need," said Tyvar.
 
-![](https://media.wizards.com/2022/images/daily/hDRM4qmb3T.jpg)
+![](https://i.ormos.uk/b2/ab/b2aba72e7bf697b013c215b3339bc7586b5ef3a7734f992274cc3b9c6e519811.jpg)
 
 Art by: [Heonhwa Cho](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Heonhwa%20Cho%22]) 
 

@@ -67,7 +67,7 @@ Sure enough, [Stormbreath Dragon](https://web.archive.org/web/20150126000000/htt
 
 In the second game, Christensen had no blistering start, and the possibility of accelerating into [Stormbreath Dragon](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) with a morphed [Rattleclaw Mystic](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) was cut short by a [Lightning Strike](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) when Salvatto's [Seeker of the Way](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) attack in.
 
-![](http://media.wizards.com/2015/events/2015SSSC/f_christensen.jpg)  
+![](https://i.ormos.uk/d4/73/d4733ebe156f7a80586fe95d9b3fae770ea365f74c9d9ba40efd6a267ded1b77.jpg)\
 *Oscar Christensen*
 
 However, Salvatto was stalled on three lands with a hand full of dragons and [Ashcloud Phoenix](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix) in hand. However, he made the best of it, casting Brimaz to trade with Christensen's [Heir of the Wilds](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds). [Goblin Rabblemaster](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) into [Stoke the Flames](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) ensured Salvatto continued advancing his board, while also stopping another morphed [Rattleclaw Mystic](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic). Christensen was also stuck on three lands, but was not performing nearly as well with what he had.
@@ -76,7 +76,7 @@ With a board full of little tokens, Salvatto found a fourth land and cast [Outpo
 
 The key to the third game was Salvatto's suite of removal. If sequenced correctly, Christensen's threats would post no problems. First up was [Xenagos, the Reveler](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler), and [Chained to the Rocks](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) along with an attack of three Goblins (created via [Hordeling Outburst](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst)) ensured the Planeswalker would be short-lived.
 
-![](http://media.wizards.com/2015/events/2015SSSC/f_salvatto.jpg)  
+![](https://i.ormos.uk/5c/a9/5ca975fa0c35cfa0716e081791f540ae3e3d794b5dcf60316e7732e51c63651f.jpg)\
 *Luis Salvatto*
 
 Next up was [Ashcloud Phoenix](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix), which Salvatto happily ignored in order to cast [Outpost Siege](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) naming Khans. Christensen deployed another Phoenix, hoping to dispatch his opponent before getting buried under the card draw power of the enchantment.

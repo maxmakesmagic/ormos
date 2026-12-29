@@ -56,7 +56,7 @@ Having the title of "two-time Grand Prix champion" would usually provide you som
 
 There are scant if any names that instill true fear into the heart of all *Magic* players anywhere like Jon Finkel. The only real discussion worth having about Finkel is whether or not he is the best *Magic* player of all time. All other questions seem pointless. Because his Pro Tour Hall of Fame status gives him an invite to each Pro Tour, Finkel saunters into the hall each quarter and consistently finishes strongly—often grasping a new format with apparent ease.
 
-![](http://media.wizards.com/2015/events/ptfrf/r2_finkel_stern.jpg)  
+![](https://i.ormos.uk/13/88/1388f58049f6f094441f740e5003be09631540147c1a7b507ad1c98c9e06aff8.jpg)\
 *It was a Jon versus Jon showdown, featuring Canada's Jon Stern against Hall of Famer and all-around famous* Magic *player Jon Finkel.* 
 
 Stern would have to muster himself up if he wanted to win the Battle of the Jons.
@@ -67,7 +67,7 @@ Jon Stern was on White-Black and started coming in early with both [Mardu Hatebl
 
 Stern used his opponent’s stumbles to get in for some damage and take some turns to outlast dudes with his spare mana. It was almost an insult to Finkel, who missed an early land drop, then stalled on four lands.
 
-![](http://media.wizards.com/2015/events/ptfrf/r2_finkel.jpg)  
+![](https://i.ormos.uk/47/98/479899f415963e1403a577b322eab2d6d846fc467e4d9a11f0e1d8a7cd193b88.jpg)\
 *Finkel downgrades his dead Grizzly with something more naturally the size of a bear.*
 
 Though Stern started aggressively to capitalize on Finkel’s straits, he was actually on a White-Black Control deck, with just about infinite removal, and tops the curve with the eight-cost [Ugin, the Spirit Dragon](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon).
@@ -82,7 +82,7 @@ Stern tested the risky nature of the keep by playing two [Chief of the Edge](htt
 
 When Finkel finally drew his third land, it was the swamp he needed to cast a [Bellowing Saddlebrute](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bellowing+Saddlebrute). Stern’s board was a 1/1, a 2/1, and a 3/2, so the Saddlebrute would be a force to be reckoned with, if, of course, Stern didn’t have two [Kill Shot](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kill+Shot)s sitting in his hand. It pays to look like an aggro deck.
 
-![](http://media.wizards.com/2015/events/ptfrf/r2_stern.jpg)  
+![](https://i.ormos.uk/ee/25/ee2548b3cc6ecf49f60a2673deb8d919607c0a59a9eecddc5444137d046d2abf.jpg)\
 *Not pictured: a grip of removal in Stern's hand.*
 
 Finkel had a bunch of beaters in his hands, but stuck on only three lands and a distinctly un-ferocious [Whisperer of the Wilds](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds), he was relegated to casting [Hill Giant](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)s and [Grizzly Bears](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) over and over, watching them die to removal and unfavorable trades as his life total slipped closer and closer to zero. A [Longshot Squad](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad), [Smoke Teller](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoke+Teller) hit the dust bin. At least they would help fuel the inevitable [Become Immense](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense).

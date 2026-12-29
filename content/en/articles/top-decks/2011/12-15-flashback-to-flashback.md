@@ -370,7 +370,7 @@ The question has bedeviled even the strongest Red Deck strategists for years. Wh
 
 When playing the mirror match, you can tap out on turn three or four or five with a Lava Dart in your graveyard. The most important thing (other than Cursed Scroll control) is to just not get hit by Blistering Firecat, and Lava Dart has you there. You can use Lava Dart to clear more blockers, faster, as well.
 
-![](http://media.wizards.com/images/magic/daily/td/td173_cross1.jpg) 
+![](https://i.ormos.uk/f1/d6/f1d6e66d053ed6d51efecb691c0dd2a895a87ffa3d249ad182f81b0844d04537.jpg)
 
   
 
@@ -495,7 +495,7 @@ Extended Contemporaries:
  
 
   
- ![](https://i.ormos.uk/73/9a/739addf82b44bbcca02ff8a6e9be319b1c81aa6fd9e7945bf7180af87659e777.jpg) ![](http://media.wizards.com/images/magic/daily/td/td173_card08b.jpg)
+ ![](https://i.ormos.uk/73/9a/739addf82b44bbcca02ff8a6e9be319b1c81aa6fd9e7945bf7180af87659e777.jpg) ![](https://i.ormos.uk/1b/24/1b244837056fb2f620e5d6dbf6ccf78f944833f1322c01e73e2a269dbaa64164.jpg)
 
 Moment's Peace is a... what? A Fog? Since when is Fog good enough?
 
@@ -594,11 +594,11 @@ And if not?
 
 ...there was always another Time Stretch!
 
-![](http://www.wizards.com/mtg/images/daily/td/td173_card07.jpg) ![](http://media.wizards.com/images/magic/daily/td/td173_card07b.jpg)
+![](http://www.wizards.com/mtg/images/daily/td/td173_card07.jpg) ![](https://i.ormos.uk/82/0d/820d0e52e9dd991c0457c345478e51696050c3ce57e8651e6bc3a72491add16e.jpg)
 
 Look at these handsome faces!
 
-![](http://media.wizards.com/images/magic/daily/td/td173_faces.jpg) 
+![](https://i.ormos.uk/0c/05/0c0516fdd89dffb6e26313c9752711723a22d3744e35500c546a5b01c7e42176.jpg)
 
   
 
@@ -679,7 +679,7 @@ ffeJ never got the memo he was playing Extended.
 
 So he managed to Top 8 Grand Prix New Orleans with a Waterfront Bouncer (more-or-less) from an *Odyssey* Block deck!
 
-![](https://i.ormos.uk/25/59/2559282d2c6f803b816ab4dfb81de29cbda24d47880f2397aed2eaf7db43d157.jpg) ![](http://media.wizards.com/images/magic/daily/td/td173_card06b.jpg)
+![](https://i.ormos.uk/25/59/2559282d2c6f803b816ab4dfb81de29cbda24d47880f2397aed2eaf7db43d157.jpg) ![](https://i.ormos.uk/f2/f6/f2f6776ab8219a537caab6b6a8d7f972a90bbc6ee6e8e532df6f50f995a261ba.jpg)
 
 Mystical Teachings did everything a certain wing of players ever wanted.
 
@@ -900,7 +900,7 @@ There was no player who loved Mystical Teachings more— or was as successful wi
  
 
   
- ![](https://i.ormos.uk/ab/9c/ab9c4889a76d11330df59ee4b4cb96f0c9c70122893146a4c1b3fc34ee28a066.jpg) ![](http://media.wizards.com/images/magic/daily/td/td173_card05b.jpg)
+ ![](https://i.ormos.uk/ab/9c/ab9c4889a76d11330df59ee4b4cb96f0c9c70122893146a4c1b3fc34ee28a066.jpg) ![](https://i.ormos.uk/bf/0a/bf0ad0d86b354103f32353eabb34e320bf4ed70a5a3c2d4fd99d287277d1fa65.jpg)
 
 The cool thing about Dread Return is that it is basically a Zombify.
 
@@ -993,7 +993,7 @@ There have been many decks that could follow the pattern described above: Shuu K
  
 
   
- ![](https://i.ormos.uk/a1/19/a11984a15d6181bf6ceec9bee00f25497a435795288095882b91c44b1f129749.jpg) ![](http://media.wizards.com/images/magic/daily/td/td173_card04b.jpg)
+ ![](https://i.ormos.uk/a1/19/a11984a15d6181bf6ceec9bee00f25497a435795288095882b91c44b1f129749.jpg) ![](https://i.ormos.uk/88/a6/88a610273009ed4d1937162f5a5d9ff1a53887526e6cabcb159ac02f7de98d6b.jpg)
 
 I first saw Deep Analysis in competitive action back at the aforementioned Grand Prix Milwaukee. Future Hall of Famer Brian Kibler played one copy in the sideboard of his Blue-Black Psychatog deck:
 
@@ -1204,7 +1204,7 @@ Michael Krumb won this Grand Prix with Friggorid; the Top 8 featured a US Nation
 
 Anyway, before there was Dredge, there was Friggorid. The general idea was that you would bin various dredge cards with Zombie Infestation (this could occur on the first turn with Chrome Mox) or other outlets, such as Psychatog or Tolarian Winds. Then you would, you know, *dredge*. Over the course of the game you would put enough black creatures in the graveyard "passively" to continuously attack with your Ichorids, which were pretty resilient to creature removal. Deep Analysis was not the central focus of the deck, but again, you would be dredging cards into the graveyard, and could "passively" put Deep Analysis there. Once down, Deep Analysis— for the bargain price of two mana— could ship another twelve or so cards to the graveyard (provided you had the requisite number of available Golgari Grave-Trolls), which would keep the whole thing going, until somebody put an eye out (you know, with an Ichorid attack).
 
-![](https://i.ormos.uk/0b/fc/0bfc05b417a126b59accdc7a2d0d1a61d13f756f686eee0adf24bee83dc1fa46.jpg) ![](http://media.wizards.com/images/magic/daily/td/td173_card03b.jpg)
+![](https://i.ormos.uk/0b/fc/0bfc05b417a126b59accdc7a2d0d1a61d13f756f686eee0adf24bee83dc1fa46.jpg) ![](https://i.ormos.uk/4b/1a/4b1a49a8c1b771c633bad5a8921235f801d07b5fd4957c044f0f2539ee7cce86.jpg)
 
 Possibly the most elegant and beloved of the flashback cards is Call of the Herd.
 
@@ -1285,7 +1285,7 @@ Kai Budde.
  
 
   
- ![](http://www.wizards.com/mtg/images/daily/td/td173_card02.jpg) ![](http://media.wizards.com/images/magic/daily/td/td173_card02b.jpg)
+ ![](http://www.wizards.com/mtg/images/daily/td/td173_card02.jpg) ![](https://i.ormos.uk/3f/f9/3ff92d387956ee9a52ebaf4e31838aff8e6523fe019e4ef70dccc140851c20d8.jpg)
 
 As we near the conclusion of this Top 10 list, we hit what many consider the most skill-intensive card of all time: Cabal Therapy.
 
@@ -1325,7 +1325,7 @@ Cabal Therapy was a rare card embraced by beatdown (as the Goblins we referenced
 
 Cabal Therapy still sees some play in Legacy, typically alongside Narcomoeba or Bridge From Below, generally in areas where it is going to be free, and devastating.
 
-![](https://i.ormos.uk/ee/20/ee2091474f18076784828ba465c0d0cb1c0af057172fbc33232675315525fe28.jpg) ![](http://media.wizards.com/images/magic/daily/td/td173_card01b.jpg)
+![](https://i.ormos.uk/ee/20/ee2091474f18076784828ba465c0d0cb1c0af057172fbc33232675315525fe28.jpg) ![](https://i.ormos.uk/61/34/61340ea6ae18de5370ae848fa5726015f85de90caf29edfb39600d6321debea4.jpg)
 
 My favorite flashback card of all time happens to be legal once again, thanks to being reprinted in *Innistrad*.
 

@@ -112,11 +112,11 @@ You're all set! Now it's time for. . .
 
 When you head into the Prerelease and sit down to play, you'll be handed a snazzy new deck box containing everything you need to build your deck. Check it out!
 
-![](http://media.wizards.com/2015/images/daily/Ey6NALUQyk.png)
+![](https://i.ormos.uk/a9/4b/a94b87079b6659ea505c131979c6611d2d15338bc33c952874a5dc3893653509.png)
 
 There's even a space at the bottom for your 20-sided Spindown die!
 
-![](http://media.wizards.com/2015/images/daily/fP64iuM3ra.jpg)
+![](https://i.ormos.uk/08/6b/086b01243e84b4bb7c2dc643e178e9898c632c185a5d3a58b1affb21ce8ac8cd.jpg)
 
 Very cool—those Zendikari really do like to make sure everything fits in their travel packs!
 
@@ -141,7 +141,7 @@ Some things that may draw you into specific colors are:
 
 Ideally, the colors you pick will have all four of those criteria, but if two or three of those are true that's plenty good.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_CsowW8oCu1.jpg)
+![](https://i.ormos.uk/fc/f0/fcf0630e4a8dda372f794196e1717b8de7e0009ead2a944dd0e71ca8d2671e43.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20150921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Eric+Deschamps%22])
 
@@ -162,7 +162,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed Deck. You don
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 
-![](http://media.wizards.com/2015/images/daily/sealed-deck-curve.png)
+![](https://i.ormos.uk/42/e6/42e6e670d2874e5a546d9cefe9c0edcdf0c3a6138dcbf1b379d6d0006cc285cd.png)
 
 Now that you have your core creature base figured out, it's time to add in spells! Pick your favorites among your colors to bring your deck to 22 or 23 cards, and then you're good to go from the spell side!
 
@@ -201,11 +201,11 @@ In addition to all of those neat regular cards and the special, date-stamped rar
 
 You'll walk away with this nice 20-sided Spindown die:
 
-![](http://media.wizards.com/2015/images/daily/2cbBtfJ86M.png)
+![](https://i.ormos.uk/77/9e/779ee1319076f34c32960bed5c020cdeafeb1f21974b860367f28b45ca1b1b59.png)
 
 And you'll also get this marvelous introduction to Zendikar—that also features crucial deck building information! Check it out in all of its glory:
 
-![](http://media.wizards.com/2015/images/daily/KoxYolA29n.png)
+![](https://i.ormos.uk/55/e0/55e01d4064042ddedd574c0a2a9bdd6dad7232810bb897fcf39d0bdb65125e76.png)
 
 As mentioned earlier, this insert will be there to help you during deck building if you need any on-the-spot advice. You should be good to go!
 

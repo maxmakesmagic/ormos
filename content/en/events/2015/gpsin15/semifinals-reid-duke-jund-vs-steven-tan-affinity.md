@@ -101,7 +101,7 @@ Tan tried to restore his empty board with [Spellskite](https://web.archive.org/w
 
 Duke pulled ahead with [Huntmaster of the Fells](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells). The life totals was 15 – 13 in Duke's favor.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T4_Tan.jpg)  
+![](https://i.ormos.uk/df/f0/dff099d177c0d97453683c40f9e85bc96ec6149a907a97c5922d2249c8f263ef.jpg)\
 *Steven Tan causes an upset with a timely topdeck.*
 
 However, Tan turned the tables by ripping [Etched Champion](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) off the top. This represented a 2-turn clock and Duke sank into the tank.

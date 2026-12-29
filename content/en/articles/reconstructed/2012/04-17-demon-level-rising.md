@@ -219,7 +219,7 @@ What are we going to do with this card?
 
 Black has no dearth of powerful drops in the midgame. From Phyrexian Obliterator all the way up to Grave Titan, there are plenty of strong choices.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_k3v1tkyqvs.jpg) 
+![](https://i.ormos.uk/02/eb/02eb0f8b8984805508e95e70ca655dc62cbbe964e679239170bc1dd92297bc30.jpg)
 
 Demonic Rising | Art by [Trevor Claxton](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Trevor+Claxton%22])
 
@@ -308,7 +308,7 @@ How does this deck work?
 
 This deck aims to use its mix of removal and discard to control the opponent's side of the board while simultaneously setting up creatures and attacking. It's poised to play a control style of game against the aggressive decks by removing their creatures while casting large creatures of your own. Against control decks, it attempts to play a more aggressive game by using discard in conjunction with creatures to overrun them.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_sol.jpg) 
+![](https://i.ormos.uk/15/5d/155dd0263f9363529ccb37383629d10d83023ecca6a758f838ce3de94f61643a.jpg)
 
 Solemn Simulacrum | Art by [Dan Scott](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Dan+Scott%22])
 
@@ -324,7 +324,7 @@ Let's jump into the card-selection process.
 
 This deck has, all things considered, about twenty creatures. Phyrexian Metamorph is usually a creature and, while not specifically in the creature column, Batterskull and Lashwrithe also count as creatures. Some of them are worth keeping—and some will definitely be put on the bench.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_las.jpg) 
+![](https://i.ormos.uk/ba/91/ba916bb7d252d304c187f23ee328aa9a7bcc40746e264723a9997e58115bf3db.jpg)
 
 Lashwrithe | Art by [Jason Felix](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Felix%22])
 
@@ -354,7 +354,7 @@ Let's run through them.
 
 Since this deck is just a few removal flavors short of opening its own Baskin Robbins branch (with ice cream names like Victim of Nougat and Tragic Strawberry) we'll start by looking at the other spells and coming back to the removal.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_lil.jpg) 
+![](https://i.ormos.uk/93/72/93722b2c4c8c5597929d1cee6ec565afc325ecf34eef52ed6070c373733d13b8.jpg)
 
 Liliana of the Veil | Art by [Steve Argyle](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Steve+Argyle%22])
 
@@ -376,7 +376,7 @@ However, it's still a card I would rather keep in the sideboard. In a deck where
 
 Okay, so now we're back to the removal question. How do we even begin to choose from this group?
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_go5.jpg) 
+![](https://i.ormos.uk/56/18/5618c9819e9e3d2817f1ca48a1b1333a641d4acf52cacc133f52aced0233de86.jpg)
 
   
 
@@ -418,7 +418,7 @@ There are definitely a few cards worth talking about adding in. Since the deck i
 
 Taking all of this into account, there are quite a few ways to take this deck. You can go more control or aggressive or more poison-based or not, and the amount of removal and discard you can play wildly varies.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_thr.jpg) 
+![](https://i.ormos.uk/91/dc/91dca871d283b58d47c38fc6685cd15be49a6c4df1642b4da8b9664471e807d1.jpg)
 
 Go for the Throat | Art by [David Rapoza](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22David+Rapoza%22])
 
@@ -475,7 +475,7 @@ This is how I built it:
 
 One nice thing about playing Liliana is that you're going to be discarding cards, so if you have a dead card in the matchup, a Demonic Rising you're far away from casting, too many lands, or just extra Lilianas, you can easily pitch them away.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_mor.jpg) 
+![](https://i.ormos.uk/a1/2c/a12ca2e591c13891585d0c5c397787225717e6832a846f1e7ec18a2245eb5211.jpg)
 
 Mortarpod | Art by [Eric Deschamps](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Eric+Deschamps%22])
 
@@ -514,7 +514,7 @@ Now we're off to one more section before we wrap up this deck...
 
 With *Avacyn Restored* and its 244 cards around the corner, a lot is bound to change in Standard. It's hard to know what the best decks are going to be, and if they're going to look anything like the field we see right now.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_sev.jpg) 
+![](https://i.ormos.uk/e5/bd/e5bdd2aa973dfdcd858b793b133b48ba2b6a1f3cd5e9f6cc5327f4afc7708f48.jpg)
 
 Sever the Bloodline | Art by [Clint Clearly](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Clint+Clearly%22])
 
@@ -610,7 +610,7 @@ Please let me know on [Twitter](https://twitter.com/#!/GavinVerhey), over email,
 
 If your opponent is coming out of the gates quickly, you want to get into attrition with removal spells and discard, then finish by having larger creatures via Lashwrithe or Demonic Rising. In the early game, plan to destroy everything you see and use Reassembling Skeleton as a speed bump to buy time. As soon as you can, set up a larger creature. Once you untap with a large creature, your opponent probably can't push past it and the attrition war should be yours.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_swo.jpg) 
+![](https://i.ormos.uk/60/69/6069fc2c9b45357dc9ee564a746b9e3710304883302c1879d4a4346cc055c549.jpg)
 
 Sword of Feast and Famine | Art by [Chris Rahn](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Chris+Rahn%22])
 
@@ -628,7 +628,7 @@ You will want to cut your slower cards and some of your Equipment to compensate 
 
 Against control, you want to destroy your opponent's hand then establish a threat and ride it to victory. Your discard spells are crucial here. Bring in Distress and the fourth Liliana to help you with this.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_dis.jpg) 
+![](https://i.ormos.uk/c3/b0/c3b035b4d4c45afff2f27cb7c4f4fa8612e958679f7708ca36e427fc575313be.jpg)
 
 Distress | Art by [Michael C. Hayes](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Michael+C.+Hayes%22])
 
@@ -642,7 +642,7 @@ Otherwise, this is pretty straightforward: destroy their hands, and then destroy
 
 I am defining "combo" in Standard currently as three decks: Birthing Pod, Red-Green Ramp, and Reanimator.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc191_gra.jpg) 
+![](https://i.ormos.uk/52/8c/528c3aa297b816fd47ae087edf655d35b2a3a20cba85dc1831ac0b19217c0099.jpg)
 
 Grafdigger's Cage | Art by [Daniel Ljunggren](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Daniel+Ljunggren%22])
 

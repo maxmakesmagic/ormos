@@ -58,7 +58,7 @@ Here’s how a few notable players on that bubble ended the day.
 
 **Luis Scott-Vargas**
 
-**![](http://media.wizards.com/2015/events/gpatl15/GP_ATL_15_LSV.jpg)**
+**![](https://i.ormos.uk/f2/e5/f2e525697f8f1919f221aaa256c2a24138f4fa5279db13ac324d4b961484cfce.jpg)**
 
 The hall of famer had lamented that his deck — a vaguely Allies-flavored concoction that was nonetheless forced to play such hits like [Blisterpod](https://web.archive.org/web/20151114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterpod) simply to round out the spells — was one of the worst he had seen at a Grand Prix. But he was still battling it out in the final round of the tournament, and with a win he would sneak into Day 2 at 7-2.
 
@@ -66,7 +66,7 @@ It turns out Scott-Vargas must be an ally of Zendikar, because his [Kalastria He
 
 **Justin Cohen**
 
-**![](http://media.wizards.com/2015/events/gpatl15/GP_ATL_15_Cohen.jpg)**
+**![](https://i.ormos.uk/95/89/95896a15be9061fa22042a88d7b447236d9266ed6ed0df13a9e082a332e654b9.jpg)**
 
 The reigning Rookie of the Year, Cohen found himself on the bubble in the final round of the tournament, and after losing the first game he battled back with an awakened [Rising Miasma](https://web.archive.org/web/20151114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rising+Miasma) in the second to not only create a creature but clear his opponent’s board. [Bane of Bala Ged](https://web.archive.org/web/20151114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bane+of+Bala+Ged) cleaned up, and that sent the pair into a deciding third game, where Cohen came up just short to miss out on the final round.
 

@@ -63,7 +63,7 @@ There are some decks that we all remember exist in a format, but that doesn't me
 
 [Skred](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) has always been one of those cards that everyone admits is powerful, but that building the shell is often not worth it. [Skred](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) Red, a big mono-red control deck flouts this convention, delivering cheap red removal and big red monsters to swing for the win. It's always been on the fringes, but never really in the spotlight.
 
-![](http://media.wizards.com/2016/events/gpdfw16/dfw16_mackie_1.jpg)
+![](https://i.ormos.uk/e8/a0/e8a077204f15048c89daf80240513778987b0d38b430d7ea8c1b8526c829168d.jpg)
 
 Mackie admitted that he started playing the deck as a joke. “Well, not as a *joke*, but I didn't expect anything from it,” he said. But then the fun talons of [Skred](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) hooked him and he was done. “It's just *so* *fun*. You've got super-linear lines, and randomly super-great matchups ... and who doesn't like have someone read your cards 100% of the time?!” He laughed. “Skred, [Scrying Sheets](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrying+Sheets), and [Koth of the Hammer](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer)—every time.”
 
@@ -79,7 +79,7 @@ He said of the Nalaar parents that they just sit perfectly on your curve. “You
 
 It's because of the power of the four drops, Mackie says Mindstone is likely the most important card in the deck, and definitely your best turn-two play.
 
-![](http://media.wizards.com/2016/events/gpdfw16/dfw16_mackie_2.jpg)
+![](https://i.ormos.uk/e1/8d/e18db8d1f062cb957084ef6eb3a33e142fe5a958e68c32a1a072af16c3d65947.jpg)
 
 Though he's thoroughly in on the deck, he's only been playing it for a few weeks, and would definitely make some changes for the future. “It really needs a 23rd land, bad.” And added that there's no way his sideboard is right. “Probably need more hate for [Dredge](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge). You have a better Game 1 than most because of the maindeck [Relic of Progenitus](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus). But Relic is not enough.”
 
@@ -97,7 +97,7 @@ But despite this shortcoming, and how slow the deck seems for the format, Kevin 
 
 ... And we haven't even *mentioned* the main deck [Blood Moon](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)s. :) Enjoy!
 
-![](http://media.wizards.com/2016/events/gpdfw16/dfw16_mackie_3.jpg)
+![](https://i.ormos.uk/17/98/17984b8a34073e64bf23a0832275c5d4e72cc0e6ee1efd32b9230c927c905b9e.jpg)
 
 <section class="archive-deck" data-deck id="kevin_mackies_skred_red__gp_dfw">
 <h2>Kevin Mackie's Skred Red – GP DFW</h2>

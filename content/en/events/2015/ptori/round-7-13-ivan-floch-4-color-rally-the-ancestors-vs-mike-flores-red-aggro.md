@@ -68,7 +68,7 @@ On the other side of the table sat one of the game's oldest and most respected v
 
 Flores is on Red Aggro, like his Ultra Pro teammates. Floch is with a four-color version of the [Rally the Ancestors](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) combo deck that has become quite popular in the last two weeks.
 
-![](http://media.wizards.com/2015/events/ptori/r7_floch_flores.jpg)  
+![](https://i.ormos.uk/2a/b1/2ab13e293b58c1410f129476755b64b80b566c820751f86cfd82013db0bea065.jpg)\
 *The battle between Ivan Floch's Rally combo and Mike Flores's Red Aggro quickly got underway.*
 
 **The Games**
@@ -83,7 +83,7 @@ It was a loud signal of [Collected Company](https://web.archive.org/web/20150731
 
 He untapped and took a moment to survey the situation. Eventually he settled on a course of playing a morph and passing. He took 2 from the Eidolon (no push-ups for Flores!) and then another 4 from an end-of-turn [Stoke the Flames](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames), falling to a more precarious 6 life. Flores dashed in [Goblin Heelcutter](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) and swung in, stunning the morph, but of course it had to be [Grim Haruspex](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Haruspex), flipped up and returning a pair of [Deathmist Raptor](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor)s to the battlefield. Flores swept his creatures into the bin.
 
-![](http://media.wizards.com/2015/events/ptori/r7_floch.jpg)  
+![](https://i.ormos.uk/28/65/2865bb2e14796cf6e1894cc148ec06f48d8f6873779eebbc2f6c2fae401cc1c1.jpg)\
 *Floch flanks his opponent's team.*
 
 Floch hit back for 6 and sat back behind another [Sylvan Caryatid](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and a morph. Flores fired off his last card, [Lightning Strike](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike). He needed 3 damage and would get one chance to draw it. There was no joy in Mudville, however, as he plucked a useless Mountain and was trampled underfoot by Floch's horde.
@@ -98,7 +98,7 @@ It hardly mattered, however. Floch tried a [Liliana, Heretical Healer](https://w
 
 Again Flores led out with [Zurgo Bellstriker](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Bellstriker) in the third game, but Floch was able to get a [Sylvan Caryatid](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) in the way before it could hurt him. Flores added [Eidolon of the Great Revel](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) and passed. Floch brought down some very bad news: [Reclamation Sage](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation+Sage), killing the Eidolon. The only bright side for Flores was that Floch was again saddled with [Mana Confluence](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence), and had failed to find a third land.
 
-![](http://media.wizards.com/2015/events/ptori/r7_flores.jpg)  
+![](https://i.ormos.uk/a1/5d/a15d8ac926dae81d6bf85d3a871cdfdb05e3164f287bbe41515afb3466bf7512.jpg)\
 *Flores seeks to gain ground in a favorable matchup.*
 
 [Searing Blood](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) dispatched the Sage and Flores attacked Floch down to 12. [Satyr Wayfinder](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) got Floch [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) to take the edge off [Mana Confluence](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence), and he added [Arashin Cleric](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric) to his team, gaining a vital three life. Flores dashed in [Goblin Heelcutter](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) and hit again, stunning the Cleric. Floch's Wayfinder dove in front to save him three damage, and Floch was down to nine.

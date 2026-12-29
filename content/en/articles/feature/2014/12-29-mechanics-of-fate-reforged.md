@@ -80,13 +80,13 @@ Manifest
 Hybrid Mana  
 Modal Enters-the-Battlefield Abilities
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 Welcome back to Tarkir! And we mean *really* back, as the *Fate Reforged* set take place over a thousand years before the events of *Khans of Tarkir*. The five clans you got to know in the last set are still here, but now instead of revering the qualities of extinct dragons, the clans are revering and battling very-much-alive dragons!
 
 In addition to the five clans, five dragon broods appear in *Fate Reforged*. Each brood is led by a mighty dragon, particularly revered by one of the five clans. Cards closely associated with one of the clans or one of the dragon broods each have a unique icon that appears in their text boxes. These icons don't affect game play.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Bolster
 
@@ -98,7 +98,7 @@ To bolster, first find the creature you control with the least toughness. If the
 
 So suppose you control two 3/3 creatures and a 2/2 creature and you cast Honor's Reward. In response, your opponent destroys your 2/2 creature. To resolve Honor's Reward, you gain 4 life, and then you bolster 2. Since both of your creatures are tied for the least toughness, you choose one of them. It gets two +1/+1 counters, and you have a shiny new 5/5 creature.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Prowess
 
@@ -112,7 +112,7 @@ Creature spells won't cause prowess to trigger, even if those spells have other 
 
 When prowess triggers, it goes on the stack on top of the spell that caused it to trigger, meaning it will resolve first. Once prowess has triggered, it doesn't matter what happens to the noncreature spell. If it gets countered, prowess will still resolve, as long as the creature with prowess is still around.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Delve
 
@@ -124,7 +124,7 @@ Spells with delve may have a high mana cost, but you usually won't be paying all
 
 Delve can't pay for any colored mana in the spell's mana cost. Also, you can't exile more cards than the amount of colorless mana in the mana cost. So you couldn't exile more than six cards while casting Gurmag Angler, even if for some reason you wanted to. If the spell with delve is countered, you don't get those cards back from exile, just as you don't get a refund on your mana.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Dash
 
@@ -138,7 +138,7 @@ If you choose to pay the dash cost, you're still casting the spell, so it goes o
 
 Some dash costs are lower than the mana costs of the creature cards they're on. So, if you have three mana available you can cast Goblin Heelcutter a bit earlier than you otherwise could and get an extra attack in. On the next turn, you can cast it for its mana cost and it'll stay on the battlefield like normal. Other cards have dash costs that are the same or higher than their mana costs. Attacking with such a creature right away can be powerful, so you may want to cast such a creature using it dash cost even if you could pay its mana cost.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Ferocious
 
@@ -152,7 +152,7 @@ Instants and sorceries with ferocious abilities check if you control a creature 
 
 Some ferocious abilities are activated abilities. If the effect depends on the number of creatures you control with power 4 or greater, that number is counted as the ability resolves. Other abilities require that you control a creature with power 4 or greater to even activate the ability. For those abilities, once you activate the ability, it doesn't matter what happens to the creature with power 4 or greater. Even if it dies in response to the ability, the ability will still resolve.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Manifest
 
@@ -182,7 +182,7 @@ If Rageform leaves the battlefield in response to its triggered ability, you'll 
 
 A few older cards turn a face-down creature face up. If you manifest an instant or sorcery card, and one of these older cards tries to turn it face up, reveal the card and it stays on the battlefield face down.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Hybrid Mana
 
@@ -192,7 +192,7 @@ Several cards in the *Fate Reforged* set, including the five clan leaders, have 
 
 A hybrid mana symbol can be paid with either of two colors of mana. If a cost includes multiple hybrid mana symbols, you can choose a different color to pay for each. For example, when Yasova Dragonclaw's ability resolves, you could pay 1UU, 1UR, or 1RR to gain control of the target creature.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Modal Enters-the-Battlefield Abilities
 

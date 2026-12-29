@@ -67,4 +67,4 @@ With the Core Set 2020 release, mulligan rules have been updated to the "London 
 *   Once you decide which hand to keep, you must put a number of cards from your hand equal to the number of times you have mulliganed this game on the bottom of your library in the order of your choice.
 *   If you mulliganed once, you have to put one card back, etc.
 
-![](https://media.wizards.com/2019/images/daily/MD20190627_Mull.jpg)
+![](https://i.ormos.uk/d5/ba/d5baa1dc293da5cd98aeaa7cbd6566d9897f246d8fcd473ceb406f4fc91db411.jpg)

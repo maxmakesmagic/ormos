@@ -83,7 +83,7 @@ render_recovery:
 ---
 Like a shockwave pouring over the land, this past weekend was a flurry of stripped and crumpled packaging strewn across local game stores, kitchen tables, and computer desks. ***Magic: The Gathering** Commander* has been released, and it's *awesome*.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_mimeoplasm.jpg)  
+![](https://i.ormos.uk/fa/d5/fad5b36159e24319ddff36d051f74157cbc8ddf605bcb3d55832a84e4580482d.jpg)
 
 I mean, with all seriousness, there's an Ooze with a T-Rex for an arm. *Seriously*. What else does anyone need in the world?
 
@@ -99,19 +99,19 @@ Last week I asked you to vote in two polls, the second of which is important her
 
 With a mix-up taking the vote, today is dedicated to my promise of documented shenanigans, and a visual guide to why playing the Commander format is an amazing thing. I gathered my allies of fun for a little release-day ***Magic: The Gathering** Commander* action.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_scott.jpg)  
+![](https://i.ormos.uk/29/94/299471a3e9697c5c816351fbb097d52514b1891e392d9f144c870b73718333ff.jpg)
 
 Scott, seated across from me, is *possibly* a bigger fan of green than I am. With a grin, and promise of epic Ooze action, he came equipped with the green-blue-black "Devour for Power" deck. [The Mimeoplasm](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Mimeoplasm) (remember, that's [*The* Mimeoplasm](http://twitter.com/#!/montykins/status/82240063475421184)) was his choice of Commander because he "like\[s\] building creatures. That's what it's about: building something different every time!"
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_will.jpg)  
+![](https://i.ormos.uk/0e/f2/0ef2773f380256f282d3e1ad4988d995b8a5cba6e1952347fe87c16d541ca9c1.jpg)
 
 Will is an English expatriate with a penchant for delicately powered Commander-format decks, both online and off. He came bearing a self-gift of blue-red-green "Mirror Mastery." While he chose [3Animar, Soul of Elements](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=3Animar%2C+Soul+of+Elements) to command his forces, it was his deck that he was more interested in. Or, as he put it: "This one has [Wild Ricochet](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Ricochet), and these are my favorite colors!"
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_dan.jpg)  
+![](https://i.ormos.uk/78/71/787157f57b122059e73d1d1966274eed570db83d4100ace675c387212b0e72f7.jpg)
 
 Dan, almost always wearing an alternatively disarming and frightening grin, loves to play combinations of cards and devastate an entire board. This go-around, however, Dan was kind enough to randomly determine the deck he wanted to play. The black-green-white "Counterpunch," with [Ghave, Guru of Spores](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghave%2C+Guru+of+Spores), was his pick. Why choose randomly? "I haven't even played them all!"
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_stybs.jpg)  
+![](https://i.ormos.uk/33/a9/33a90a881d1e8439d7186e808a5cabc84b8914f491f28b0098465f3ad4e1b43f.jpg)
 
 And, yes, there's me. Of course, I was sitting *next* to Dan so the shenanigans started a little early. Being that everyone else was using the new decks (that I got to the store a little too late to grab for myself!) I was left to represent the old vanguard with [Kamahl, Fist of Krosa](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Fist+of+Krosa). Mono-green, and keenly mean, I was the only one with the comforting feeling of familiarity under my fingertips.
 
@@ -119,7 +119,7 @@ And, yes, there's me. Of course, I was sitting *next* to Dan so the shenanigans 
 
 Will was the lead-off hitter, but it was Scott and Dan who started the show with a [Command Tower](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Command+Tower) and matching [Lightning Greaves](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) each. Will didn't miss a beat and cast Animar on his third turn off perfect basic-land mana. His follow-up of [Veteran Explorer](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Explorer) was met by little attention, except from me.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_ramp.jpg)  
+![](https://i.ormos.uk/31/28/31288de63603fee56d57e68c0a9b46d94adf1ae650c19680cae0b91dbc7cbfed.jpg)
 
 At the end of Scott's turn I dropped my [Beast Within](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Within) on it, causing a chorus of exclamations. Will looked over to me very seriously. "Are you sure you want to drop your only instant-speed removal of that guy?"
 
@@ -137,15 +137,15 @@ Will wanted the game to stay in overdrive, and cast [Deadwood Treefolk](https://
 
 And Will did this all on one turn: the sixth. What ensued was some twisted beatings. Will nipped Dan with Animar. Scott put a [Vow of Malice](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vow+of+Malice) on Intet, keeping at least one of the Dragon-sized monsters pointed elsewhere. I cast a [Sword of Feast and Famine](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) to get a free shot through at Will. Dan laid a defense down with [Hornet Queen](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen). (**Pro Tip:** Tokens make great deterrents to attacking, and often soak up all kinds of damage from just being in the way. Pesky insects!)
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_plant.jpg)  
+![](https://i.ormos.uk/2c/9b/2c9b4941106e9320602a5ac39e9b997dd5b70c616fd0156800522887c46345e6.jpg)
 
 However, with nine lands in play and some ramping spells of my own I decided to begin moving on my plan, and cast the [Avenger of Zendikar](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) that sat fat in my hand, and had since the start. Through playing my land for the turn as well as popping a [Sakura-Tribe Elder](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), with one swoop I had nine 2/3 Plant tokens, with Kamahl waiting just in the wing.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_animar.jpg)  
+![](https://i.ormos.uk/30/07/30076870b65dd7458644808bd9f503cf5835a9c62d94ca0a74a88fd8b4e68059.jpg)
 
 Not be outdone, Will dropped an [Artisan of Kozilek](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Kozilek) before hitting me with Intet, regrowing [Faultgrinder](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faultgrinder), and generally looking at me to bring the pain down. With that in mind, when the turns wheeled I dropped in [Kamahl, Fist of Krosa](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Fist+of+Krosa) and made on [Overrun](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)ning slam into Will and Dan (bunny-ears revenge). Through a slight mathematical miscalculation on my part, Will stayed alive at just 2 life, and Dan dipped to 17. (**Pro Tip:** Doing the math wrong isn't the end of the world. Sometimes getting it right is less important than just getting it on!)
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_politics.jpg)  
+![](https://i.ormos.uk/86/87/868793aa55523e78628608f73ee7788b1733ac0c0b6bbd27ab871b2a8ae589e5.jpg)
 
 It was time to enter a world of wheeling and dealing political favors and allied effort. Without involving Scott, Will and Dan worked up some hushed words, and counted creatures and mana a few times. An aerial attack from Dan put me down to 26, and Will followed up with a whopper of a turn:
 
@@ -163,7 +163,7 @@ That would be lethal damage for me, for those of you counting at home.
 
 With a wry grin and a glint in his eye, Scott turned his flying Zombie sideways to put Will out of the game. Wait, *what*? (**Pro Tip:** Concede games carefully. I could have just folded up shop before Scott attacked, and that would have been a clear foul against fun—for either Scott *or* me.)
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_voted.jpg)  
+![](https://i.ormos.uk/11/66/1166077223c0960a17eeac15ec100d04c14a357f276118613aba40cb76d1e81a.jpg)
 
 Scott played the most dangerous of political cards: genuine chaos. While he was certainly keen to use a [Dark Hatchling](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Hatchling) to take out Kamahl after Dan dropped a [Tribute to the Wild](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribute+to+the+Wild) to take out my [Sword of Feast and Famine](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine), this plan was a little more risky but came with a massive payoff: his feeling was that I wouldn't be able to strike him down with my Plant tokens, yet I wouldn't suffer Dan to live. It was like a twisted standoff, and we all had bazookas pointed at one another.
 
@@ -175,7 +175,7 @@ Scott blocked as well as possible to kill some of my Plants, and Dan just took m
 
 With his four mana available at the end of my turn, he moved four +1/+1 counters onto the [Hornet Queen](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) and then bashed in for 7 damage before revealing his secret trump card: [Squallmonger](https://web.archive.org/web/20110621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squallmonger). With the exact amount of mana to cast and activate it three times, he soon had me seeing stars.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf148_victory.jpg)  
+![](https://i.ormos.uk/4c/0d/4c0d949b431bf9d710ce4c75a2b2569c36cd33b0ba821a447f30e1b1e6b83b37.jpg)
 
 Through witty guile and a little luck, Dan brought down the glory for the new decks! Success!
 

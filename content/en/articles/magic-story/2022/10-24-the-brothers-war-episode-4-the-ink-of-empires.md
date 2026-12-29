@@ -77,7 +77,7 @@ render_recovery:
 
 Ten miles from the golden domes of Tomakul, Farid sat on the fire step of an old trench and used his knife to chip apart his frozen stew. Stoked with shattered arrow shafts and small wads of packing paper, the coals under the stewpot—his own brass cap, its liner removed—soon had the frozen slurry thawed and simmering. Without reverence, Farid shook the last of his salt out of a small tin into the broth, stirred, and felt his stomach twist with hunger at the thin scent of wild garlic and onions. The smell drew the rats out of their holes as well, but the cold made them sluggish. Farid watched one creep toward his rag-wrapped boots and stop to sniff him. It was fat, large as the golden cats that lounged in Tomakul's temple district streets, and carried itself with the same languid, waddling confidence. The rats owned the trench; the humans huddling in it were just temporary occupants, and food if they died. Farid kicked it away.
 
-![](https://media.wizards.com/2022/images/daily/E5KhSE0CiS.jpg)
+![](https://i.ormos.uk/8f/c2/8fc222545bae25915591d73262e1cbbede1ea1ebfc795ac20c2ef2c8fe402ce4.jpg)
 
 Art by: [Thomas Stoop](https://web.archive.org/web/20221024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Thomas%20Stoop%22])
 
@@ -91,7 +91,7 @@ A month of cold work and thin living followed. Talk burbled through the trench o
 
 So, Farid cleaned his spear, kept his boots patched, rotated his socks, and cooked. This morning it was a stew. When it was ready, Farid poured a portion into Karrak's cup first, then the rest into his own. Farid nudged his friend, who sat wrapped in two cloaks, staring at the opposite wall of the muddy, frost-webbed trench.
 
-![](https://media.wizards.com/2022/images/daily/o2hQjdZpyn.jpg)
+![](https://i.ormos.uk/03/8d/038d74cdec4a34492cd1236ba1e1aa9fcb86b61c0647710420c62c7068c0b351.jpg)
 
 Art by: [Bruno Biazotto](https://web.archive.org/web/20221024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Bruno%20Biazotto%22])
 
@@ -379,7 +379,7 @@ War had ruined Farid's faith, but he still regarded the world above the trench a
 
 No-man's-land then was the opposite, a crucible into which people were fed and ghosts emerged. It was a hell of the body, the soul, dreams, and the land. It was colder up here than in the trenches: Every surface was exposed to the bitter valley wind and watching eyes of soldiers on both sides. Nothing remained of the forest that once filled this valley. The trees that hadn't been harvested before this valley became a battlefield were now cinder-blackened stumps. The river that once coursed here had been dammed somewhere near Tomakul to deny the Argivians any of its bounty. Of the towns that once dotted the valley, only a single low, ragged stone wall remained. It was a landmark to the soldiers: how far from the wall has one moved in a year? How close to it?
 
-![](https://media.wizards.com/2022/images/daily/GbVYQSv9bR.jpg)
+![](https://i.ormos.uk/21/9e/219e8059368c0f3736cd7619106e3da5ca9a590ec558acf01ca697fa1f503de2.jpg)
 
 Art by: [Sergey Glushakov](https://web.archive.org/web/20221024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Sergey%20Glushakov%22])
 
@@ -515,7 +515,7 @@ The first wave had already gone over the top, only a handful from Farid's sectio
 
 A sound like thunder rumbled overhead, constant and bone-rattling. Heavy bomb-lobbers, catapulting shells overhead from somewhere well behind the line. Farid had seen those machines before: they looked to him like beetles with smokestacks bristling from their backs—cannons, the engineers and artificers called them. They had been firing for the better part of an hour now, pounding the Argivian line with explosions and shrapnel. Acrid smoke drifted back. Though he could not see from inside the trench, Farid could smell the raging, terrible fire. They would continue that bombardment until the first wave was nearly upon the Argivian lines.
 
-![](https://media.wizards.com/2022/images/daily/IRQ94zAKWf.jpg)
+![](https://i.ormos.uk/df/21/df211b75914ef9f3ff0d72d232fd4f2f889919f938de30abaf45731c95c8180c.jpg)
 
 Art by: [Campbell White](https://web.archive.org/web/20221024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Campbell%20White%22])
 
@@ -545,7 +545,7 @@ Farid, thankfully, was not under one of the bridges. He hazarded a look over to 
 
 Farid tugged his cloth mask tighter and set his eyes straight to the ladder in front of him. When the whistle blew, he climbed, pushed along by those behind him. Near the top of the ladder, he reached up and took Karrak's hand, pulling himself up over the lip of the trench. He turned and helped Ehsan up, and then left the officer behind to fend for himself.
 
-![](https://media.wizards.com/2022/images/daily/QC9b36B3Z3.jpg)
+![](https://i.ormos.uk/79/45/79453aa24b8d49e298d1b655b3a59aed2289bdebfbe0c705f9fa86a3e5def18f.jpg)
 
 Art by: [Daarken](https://web.archive.org/web/20221024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Daarken%22])
 
@@ -603,7 +603,7 @@ And the scavengers.
 
 Teferi didn't see them when he first arrived, but he saw them now. Lone figures stalked across the field, bending every now and then to examine a body. Alone or in small groups, they dragged bodies behind them, stacking them on carts that others wheeled off into the night. Some collected the ruined parts of fallen automatons, prying powerstones from sockets and working joints from shattered bodies.
 
-![](https://media.wizards.com/2022/images/daily/OzzwE1BbUh.jpg)
+![](https://i.ormos.uk/e0/23/e023ba3f77533baa40869eb3f5435a4673c2334b3ad3f7cf0daf58bc9754a12c.jpg)
 
 Art by: [Peter Polach](https://web.archive.org/web/20221024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Peter%20Polach%22])
 

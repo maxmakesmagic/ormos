@@ -101,7 +101,7 @@ Master the ways of the samurai in [The Unbroken Blade event](https://web.archive
 
 Prizes include twelve showcase Samurai card styles from *Kamigawa: Neon Dynasty*, such as this one:
 
-![Showcase Samurai card style](https://media.wizards.com/2022/images/daily/feghv895vvq1.png)
+![Showcase Samurai card style](https://i.ormos.uk/17/5f/175f28d6f09eab3d573596d3d1b4028af4a638df3c4f6877bb94667c998d2d4a.png)
 
 Collect all twelve card styles before the event ends on March 25!
 
@@ -111,7 +111,7 @@ After The Unbroken Blade ends, jump into the [Out of the Shadows event](/en/arti
 
 Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, like this one:
 
-![Showcase Ninja card style](https://media.wizards.com/2022/images/daily/5zekwj9nr6h.png)
+![Showcase Ninja card style](https://i.ormos.uk/ca/de/cade7489bbfa55dc61a6128a1decfdd3cabbb5b510a49bb8d1063e8df68de22b.png)
 
 # Play in the First Alchemy Metagame Challenge March 25–28!
 
@@ -121,7 +121,7 @@ Bring your Alchemy deck and compete in the first Alchemy Metagame Challenge the 
 
 Plus, all players who enter will receive the Ogre Mask sleeve!
 
-![Neon Ogre Mask sleeve](https://media.wizards.com/2022/images/daily/79rcsx6gxuh.png)
+![Neon Ogre Mask sleeve](https://i.ormos.uk/ff/90/ff90720667df8e750d4d5c4120a92086639d8c2bda94f506d029b2c95959a67c.png)
 
 # Event Schedule
 

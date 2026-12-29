@@ -69,7 +69,7 @@ With play capability among the greatest in the digital world what force could st
 
 According to him, luck had been on Andrea Mengucci's side throughout the weekend. A mainstay of the feature match arena through dominance of the King of the Hill throne on Day One, Mengucci maintained his power and prowess on Day Two to steal back the title for a round and earn his first Pro Tour Top 8. His R/G Elspeth deck was a **Magic Online** *Theros* Block Constructed deck – something Nam surely saw and prepared for in testing – and Mengucci wasn't thrilled about facing decks that weren't the same as his: It had been mirror matches in the Constructed rounds where he found the greatest success. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_mengucci_nam.jpg)
+![](https://i.ormos.uk/a1/7d/a17df83d8af4efab973eee36b302c882778dd1670459be2ea1674e32cfa61b6e.jpg)
 
  *While the match-up appeared to be between two players with little Pro Tour experience, both have been turning heads all weekend. Andrea Mengucci has been at the top of the standings all weekend, while Nam Sung Wook recently eon a Grand Prix and has been a mainstay on **Magic Online** as "nsw".* 
 
@@ -87,7 +87,7 @@ While Nam drew plenty of cards – lands, mostly – from the pair of [Eidolon o
 
 [Silence the Believers](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers) finally cleared the way for Nam, and playing two copies of [Brain Maggot](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) let him dig to [Hero's Downfall](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to end Elspeth's aid. [Stormbreath Dragon](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) wasn't an exact replacement, but it was a way for Mengucci to race with the few soldiers still left blocking for him. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_mengucci.jpg)
+![](https://i.ormos.uk/6a/d0/6ad0651c13f4bd0d80a305086cbf10ed8a3d28181c0b78024fdb7b373473661d.jpg)
 
  *Mengucci's R/G Elspeth packs a powerful one-two punch of planeswalkers as well as some serious monsters such as [Stormbreath Dragon](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon).* 
 
@@ -131,7 +131,7 @@ Revealing two copies of [Banishing Light](https://web.archive.org/web/2014051800
 
 His luck, it seemed, had finally run out.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_namhandshake.jpg)
+![](https://i.ormos.uk/cf/31/cf31438667684be0e487ca9e44f26ea5ea9a80d565b126ae165d46732035e848.jpg)
 
  *Nam continues to show just how much of a magical force he is, a mere two wins away from locking up a Pro Tour victory.* 
 

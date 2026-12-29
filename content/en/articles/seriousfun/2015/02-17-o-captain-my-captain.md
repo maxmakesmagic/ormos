@@ -85,7 +85,7 @@ render_recovery:
 
 When you talk leadership in *Magic*, the name that jumps to the forefront for me is [Captain Sisay](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay), Captain of the *Weatherlight* and one of the coolest characters in *Magic*. Gerrard was the chosen one, but could be a whiner. [Captain Sisay](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay) understood what needed to be done and got it done. I've always equated [Captain Sisay](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay) as *Magic*'s version of Han Solo. Perhaps not the main character, but someone who understands her role and walks with a confident swagger.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CaptainSisay.jpg)
+![](https://i.ormos.uk/32/42/3242f1c98d3a43e0052fddce8778ae1a265bdafde13a15bda7d69d921b2e3104.jpg)
 
 [Captain Sisay](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay) | Art by [Ray Lago](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=+[%22Ray%20Lago%22])
 

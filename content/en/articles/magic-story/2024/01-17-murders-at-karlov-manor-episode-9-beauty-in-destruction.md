@@ -102,7 +102,7 @@ Oba was silent, and remained silent as her sisters turned, with terrible slownes
 
 "Why—?" asked Ses.
 
-![](https://media.wizards.com/2024/images/daily/7N86GYeThq5m.png)
+![](https://i.ormos.uk/55/11/551123d8faf204a7c472af201e3587c829571ef90518844b9a2d18fcb7db2887.png)
 
 Art by: [Evyn Fong](https://web.archive.org/web/20240117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Evyn%20Fong%22])
 
@@ -210,7 +210,7 @@ In answer, the room began to rock, Vitu-Ghazi responding to the commands of the 
 
 "I am Vitu-Ghazi!" bellowed Oba, the branch that was her body pulling away from the bough where her sisters dangled, silent and stunned. Farther and farther from them she pulled herself, until she was, while still attached to the tree itself, an entirely independent entity, Trostani no longer. For the first time since they had been chosen by Mat'Selesnya, she was Oba, one and alone. "I am Mat'Selesnya! I am *Ravnica*!"
 
-![](https://media.wizards.com/2024/images/daily/mHp8VV2sAwaz.png)
+![](https://i.ormos.uk/06/14/061455ddd429738689fbc28521400243d3caea43ae0a23cdb4b4c8fcae5dd436.png)
 
 Art by: [Lius Lasahido](https://web.archive.org/web/20240117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lius%20Lasahido%22])
 
@@ -288,7 +288,7 @@ Of course, if he hit the ground, the damage she did to him would be the last thi
 
 Kellan tried to twist in the air, hoping he might slow his descent, and succeeded only in going into a sort of spin that left him dizzy in addition to weightless. He screwed his eyes shut, not wanting to see himself hit the ground, and felt his spin stop as his fall slowed to something almost pleasant. Cracking one eye open, he glanced over his shoulder and saw that pure, gold-rimmed fae magic of the same kind his hilts produced now enveloped him.
 
-![](https://media.wizards.com/2024/images/daily/ju1zkaOb1yF0.png)
+![](https://i.ormos.uk/f1/f7/f1f72990f8b16bc2aa6f068dc1b09ae39b295a0f42fdb6f9e3af08ea950052a5.png)
 
 Art by: [Durion](https://web.archive.org/web/20240117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Durion%22])
 

@@ -70,7 +70,7 @@ render_recovery: []
 ---
 Sheldon Menery, one of the beloved friends of the *Magic: The Gathering* community, partnered with Wizards of the Coast to design *Sheldon's Spellbook* to benefit the American Cancer Society®. Known as "the Godfather of Commander," Sheldon had an enormous impact on the Commander format, competitive play, and the broader *Magic* community.
 
-![Sheldon's Spellbook Inkshield, art by Donato Giancola](https://media.wizards.com/2024/images/daily/sld_inkshield_donato_giancola_j3s5ndmwlnzm.jpg) 
+![Sheldon's Spellbook Inkshield, art by Donato Giancola](https://i.ormos.uk/d8/2f/d82f686b6efb2e69f5d0511ef18b941c4bef386bcb24670ddf1f1f3318d69be9.webp)
 
 Inkshield | Art by: [Donato Giancola](https://web.archive.org/web/20240216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Donato+Giancola%22%5d) 
 

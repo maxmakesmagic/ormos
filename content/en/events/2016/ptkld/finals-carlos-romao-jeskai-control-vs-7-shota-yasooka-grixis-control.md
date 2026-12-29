@@ -65,7 +65,7 @@ Hall of Famer Shota Yasooka was making his fourth career Pro Tour Top 8, just si
 
 Carlos Romão's lone trip to a Pro Tour Sunday came at the 2002 World Championship, but he made the most of that appearance by defeating Mark Ziegner in the finals to win the title. His finals appearance in Hawaii—winning three Sunday matches just to get there—follows a resurgent year for the Brazil native. He won two Grand Prix titles in 2016 on his way to Pro Tour *Kaladesh*, and was clearly hungry for more.
 
-![](http://media.wizards.com/2016/events/ptkld/f_romao_yasooka.jpg)  
+![](https://i.ormos.uk/31/b3/31b35d531e002b8079068faca64d697ec9aef5ae785ab9a54b84d67c42495875.jpg)\
 *The finals of Pro Tour Kaladesh was guaranteed to present someone their second Pro Tour title.*
 
 # The Decks
@@ -84,7 +84,7 @@ As the control mirror progressed, both players spent plenty of turns doing nothi
 
 The next domino to fall was when Yasooka cast [Transgress the Mind](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind), enough of a threat for Romão to protect his hand with [Void Shatter](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Shatter). He used the small window to resolve [Glimmer of Genius](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) to find a fifth land drop, though the play left the door wide open for Yasooka. And he took full advantage. [Jace, Unraveler of Secrets](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Unraveler+of+Secrets) hit the field for the Hall of Famer, which alongside his [Thing in the Ice](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) gave him full control of the game.
 
-![](http://media.wizards.com/2016/events/ptkld/f_romao1.jpg)  
+![](https://i.ormos.uk/4e/21/4e218b9b39cea4248d145333cc9e15ab9f7e1a843f63f059764a9c3b939962cd.jpg)\
 *Carlos Romão is aiming to go back-to-back-to-back in premier event wins.*
 
 At least, that's how it appeared. [Quarantine Field](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quarantine+Field) was the perfect response from Romão, cleaning up the board and restoring parity.
@@ -95,7 +95,7 @@ With that in mind, Yasooka pulled the trigger on an end-step [Torrential Gearhul
 
 Romão decided to force the issue, casting [Fumigate](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate) into a counterspell. With the [Fumigate](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate) out of the way, Yasooka went for a second Gearhulk in the end step, meeting a [Summary Dismissal](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summary+Dismissal) for Romão, setting off a flurry of counterspells that ended with one Gearhulk removed to a [Stasis Snare](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare) but the other very much alive and ready to attack.
 
-![](http://media.wizards.com/2016/events/ptkld/f_yasooka1.jpg)  
+![](https://i.ormos.uk/51/15/5115149eb3c0b2b96fc239098d0eb11ae178d05011a7d57d4d6970a8d81b5fa1.jpg)\
 *Shota Yasooka was in his element, facing off against one of the greatest in a control mirror match.*
 
 And along with a pair of animated [Wandering Fumarole](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wandering+Fumarole), that's what the Gearhulk did, knocking Romão to 7 life. With his back suddenly up against the wall, Romão cast [Dovin Baan](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin+Baan) to buy time, but when his follow-up [Archangel Avacyn](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) was killed, he admitted defeat and moved into Game 2.
@@ -106,7 +106,7 @@ That slowed things down for a time, until a second [Torrential Gearhulk](https:/
 
 [Thing in the Ice](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) was his only follow-up, and it was unable to transform before Romão activated Dovin Bann's ultimate a few turns later. Now incapable of untapping more than two permanents a turn, Yasooka was at a disadvantage in any future exchange, even if he wasn't facing down immediate pressure.
 
-![](http://media.wizards.com/2016/events/ptkld/f_romao2.jpg)  
+![](https://i.ormos.uk/31/0b/310ba5f04227ae20229636cbce558f542ac3fecc2824e86fa5f458d2aceecfc4.jpg)\
 *Romão looks for his openings to etch out whatever advantages he can.*
 
 It was a strong position for Romão, but not an unbeatable one considering Yasooka had more cards in library. That meant that the Brazilian needed a way to press his advantage, and he tried to do so by casting [Torrential Gearhulk](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) in response to [Transgress the Mind](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind). Yasooka was able to counter the Gearhulk and then take down the follow-up [Archangel Avacyn](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) with [Galvanic Bombardment](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Bombardment) at the cost of his own future mana.
@@ -117,7 +117,7 @@ Not that he could untap much, given the [Dovin Baan](https://web.archive.org/web
 
 Sideboards now came into play, and just in time for Romão, who was now a single game away from elimination. Thanks to his sideboard of [Gideon, Ally of Zendikar](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and [Spell Queller](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller), Romão's threat count went way up, and he forced Yasooka to have all the answers.
 
-![](http://media.wizards.com/2016/events/ptkld/f_yasooka2.jpg)  
+![](https://i.ormos.uk/24/b6/24b6673e8c05c6a7bef316a9265700ddea5349a7d96b532168b16a489bb13c00.jpg)\
 *Yasooka, relishing the height of playing in the most important match of the weekend.*
 
 He certainly had some of them. [Transgress the Mind](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) took out Gideon and [Unlicensed Disintegration](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) took down a Gearhulk. But no answer was forthcoming for [Archangel Avacyn](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) on the next turn, and after a counterspell war stripped Yasooka of a much-needed [Torrential Gearhulk](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) a few attacks later, Romão's Avacyn had managed to get the former world champion on the board.
@@ -132,7 +132,7 @@ The Knight Ally that Gideon left behind poked Jace down to 1 loyalty, but Romão
 
 When [Negate](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) countered a desperation [Glimmer of Genius](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) soon after, Romão extended his hand and congratulated Shota Yasooka on becoming the champion of Pro Tour *Kaladesh.*
 
-![](http://media.wizards.com/2016/events/ptkld/a_PTKLD-20161016-888.jpg)  
+![](https://i.ormos.uk/9b/04/9b04cdfc99bb748fb6c5f4b14c94910975b668e520d22ca4609d1918a7cebc7f.jpg)\
 *Congratulations to Shota Yasooka, Pro Tour Kaladesh champion!*
 
 <section class="archive-deck" data-deck id="carlos_romo_-_jeskai_control">

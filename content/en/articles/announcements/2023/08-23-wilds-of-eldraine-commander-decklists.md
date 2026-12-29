@@ -79,11 +79,11 @@ render_recovery:
 
 On September 8, 2023, you'll be able to enter the [*Wilds of Eldraine*](https://web.archive.org/web/20230823000000/https://magic.wizards.com/products/wilds-of-eldraine). A terrible curse has fallen upon the kingdom as the Kenrith twins fight for the future of their plane. To join in on the fairy-tale fun, we'll have two *Wilds of Eldraine* Commander decks releasing alongside the set! 
 
-![Fae Dominion (Blue-Black) Commander Deck](https://media.wizards.com/2023/images/daily/en_EJ8LfYhQgcg4.png)
+![Fae Dominion (Blue-Black) Commander Deck](https://i.ormos.uk/a5/51/a5517ff46c3cc0ccf94a2054ce763f893b9259bb04a8e67926f6a77a8ed1816a.png)
 
 Fae Dominion (Blue-Black)
 
-![Virtue and Valor (Green-White) Commander Deck](https://media.wizards.com/2023/images/daily/en_qExkyBhoYerA.png)
+![Virtue and Valor (Green-White) Commander Deck](https://i.ormos.uk/74/86/7486fa7331a073e22c34d77386fef35a3f834cdaf65b846b9c0486f05bbdd387.png)
 
 Virtue and Valor (Green-White)
 
@@ -91,7 +91,7 @@ See the cards from these decks in the new [Card Image Gallery](https://web.archi
 
 Each deck contains 10 new-to-*Magic* cards, 10 double-faced tokens, 2 traditional foil legendary creatures, and 1 foil-etched display Commander. We've got the decklists for these *wild* Commander decks here, and you can preorder them now from [your local game store](https://web.archive.org/web/20230823000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/oDSipyfgz), and elsewhere *Magic* products are sold!
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230823000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/oDSipyfgz)
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230823000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/oDSipyfgz)
 
 ***(Editor's Note: The decklists below pull the newest printing of each card automatically from our card database, including printings which are not in this product. Decklists are not card-for-card product displays but rather interactive lists of the cards included in each deck.)***
 

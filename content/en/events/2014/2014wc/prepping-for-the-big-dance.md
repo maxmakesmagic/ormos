@@ -58,7 +58,7 @@ Rookie of the Year Raymond Perez Jr. admitted to feeling the pressure. "It's a b
 
 Others went it alone too. Naturally the Lone Wolf, Shaun McLaren, was back in his private lab slaving away. I asked him if it was hard balancing this tournament with his responsibilities as captain of Team Canada. "Well there's some overlap," he replied. "Khans Limited. Unified Standard is a lot like regular Standard." It doesn't hurt that he's got a mighty squad behind him and he can be confident of their individual abilities.
 
-![](http://media.wizards.com/2014/events/2014WC/mclaren_prep.jpg)
+![](https://i.ormos.uk/a9/d6/a9d66fd3fed95b7a30e3fba9efe8b904d97b1a62d6e025a6e1a8521a4460b13f.jpg)
 
 *Shaun McLaren has gone it alone with play-testing for the World Championship, much as he always does. However, when it comes to his strategy of solo preparation, he isn't alone.* 
 
@@ -68,7 +68,7 @@ On the flip side of things, the event's biggest team is a five-man squad of Shah
 
 So you've decided on your squad and it's time to test. Problem is, this is no ordinary event. Knowing that your opposition is going to be all strong players has to inform your preparation. I asked William Jensen, the Guan Yu of the [Peach Garden Oath](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) brothers, about his expectations for *Vintage Masters* draft in particular. "It's going to be very different than the 8-4s on *Magic Online*. Everyone's going to have a good idea of what they're doing. You can't expect cards to come as late as they do online. The problem is that you can't really know just how big a shift you're going to see. You can guess, but you can't really prepare."
 
-![](http://media.wizards.com/2014/events/2014WC/huey_prep.jpg)
+![](https://i.ormos.uk/bb/be/bbbe9b03892cfa70e65d10fe9ae3ac2e6f542123cefdb63259f967406e474662.jpg)
 
 *Hall of Famer William "Huey" Jensen is well aware that this event isn't going to be like an 8-4 on *Magic Online*. Things you expect to get late in drafting online won't come around late at the World Championship.* 
 

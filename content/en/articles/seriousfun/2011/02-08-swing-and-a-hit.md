@@ -312,11 +312,11 @@ How? Like this:
 
 It's a little shaky but I'm sure some of you out there can nudge this where it should go. The goal is pretty simple: be sneaky. Not actually, as once your friends see the surprise they'll be a little wiser, but at least a little sneakiness is vital here.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf129_pest.jpg)  
+![](https://i.ormos.uk/72/10/72101615a7158f202be472bfdef918c12b0a0276ab9bce434573bbe9d9b965fd.jpg)
 
 We have just one battle cry creature: three copies of [Signal Pest](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest). [Trinket Mage](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) can grab up our little friend if needed but instead we should be mana-ramping. [Benthicore](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benthicore) and [Sharding Sphinx](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sharding+Sphinx) can help us make a few tokens, and the long forgotten [Spiny Starfish](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiny+Starfish) is actually the perfect creature: it gums up the ground while giving us tokens for doing so.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf129_3cards1.jpg)  
+![](https://i.ormos.uk/0b/15/0b1543f1c35304cdd64809c7a110a04a07831b423f877f296dd066add873d4b1.jpg)
 
 A handful of countermagic that also make creatures, [Summoner's Bane](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Bane) and [Repel Intruders](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel+Intruders), are paired with other blue staples in [Preordain](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) and [Rite of Replication](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication). The sneakiness comes when we stumble into [Leyline of Anticipation](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation) (or find it in our opening hand). Once we've amassed a token army, at the end of an opponent's turn we can flash in [Trinket Mage](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) for [Signal Pest](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) (or just cast a Pest we've been holding) and let the ringing of "Boosh!" commence!
 
@@ -396,25 +396,25 @@ I'm Helping! I'm Helping!
 
 While these were just my takes on getting battle cry to hit home hard, there are more than a handful of others cards and effects you might want to consider.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf129_2cardsbg1.jpg)  
+![](https://i.ormos.uk/d8/4d/d84db779b39ff31faca2128e4c9171516ca27c243bdec47d814ba220cf3593a6.jpg)
 
 If making tokens is your bag then these two spells are right up your alley. [Decree of Justice](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice) gives you 1/1 white Soldier tokens, and a card, or 4/4 white flying Angel tokens, while the [White Sun's Zenith](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Sun%27s+Zenith) offers the compromise of 2/2 white Cat tokens. The fact that you can cycle [Decree of Justice](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice) or just cast [White Sun's Zenith](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Sun%27s+Zenith) at the end of a turn for surprise is especially appealing.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf129_2cardsbg2.jpg)  
+![](https://i.ormos.uk/85/15/851512ac07d6fb487b937bf654db4f0cbf564bc93c40b0e63d4c942519246983.jpg)
 
 Since white and red (with one artifact) is where all the battle cry action is at, the lords of [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agrus+Kos%2C+Wojek+Veteran) and [Balefire Liege](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balefire+Liege) offer a sweet chance to play all of battle cry together. [Agrus Kos](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agrus+Kos) triggers the same way as battle cry so there's no confusion there. [Balefire Liege](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balefire+Liege) gives nearly anything you'd pair on color a sturdy power and toughness boost. For bonus points you can play [Rise of the Hobgoblins](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+of+the+Hobgoblins) or [Goblin Trenches](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) too.
 
 Aggression will ensue.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf129_2cardsbg3.jpg)  
+![](https://i.ormos.uk/30/3a/303a75fcfcb03674b3178352bfbd427a046d6aca69bb3eb6de3f3b66646b1985.jpg)
 
 Striking hard and fast is pretty sound with battle cry. Striking harder may be the order of the day. If you're going down the route of using a lot of creatures that share creature types, [Coat of Arms](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms) will make a much bigger bump along the way. [Beastmaster Ascension](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beastmaster+Ascension) is something that certainly likes to see your creatures turn sideways; why not add another layer of "I'm definitely coming swinging!" to the mix?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf129_3cardsbg2.jpg)  
+![](https://i.ormos.uk/c6/16/c616aa65d7fcd800368028d4ac9df4499f9da4c2c3047b038a66e47c04121628.jpg)
 
 If striking harder is exciting perhaps striking *faster* is. [Knighthood](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knighthood), [Chieftain en-Dal](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chieftain+en-Dal), and [Bloodmark Mentor](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodmark+Mentor) can boost your creatures with first strike, adding a keyword that works quite well with power bumps. And while [Bloodmark Mentor](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodmark+Mentor) and [Chieftain en-Dal](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chieftain+en-Dal) may only provide the bonus conditionally, each is also a creature, and benefits from battle cry! The buddy system works!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf129_2cardsbg4.jpg)  
+![](https://i.ormos.uk/b6/af/b6afbdec3a760e4285c6e64d827a2b8a799d34b21afdae6dc69465947962c042.jpg)
 
 Want to turn your battle cry up a notch? [Dolmen Gate](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dolmen+Gate) ensures that whatever your creatures in battle run into, even vile Phyrexian invaders, you'll come out with what went in. [Márton Stromgald](https://web.archive.org/web/20110208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=M%C3%A1rton+Stromgald) is an oldie but, as you can see, makes battle cry looks like child's play.
 

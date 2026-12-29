@@ -54,7 +54,7 @@ That’s a dominating stretch for any team, much less one that has existed for a
 
 “We’ve never had a single person want to jump ship,” Dang asserted proudly in the hours before the majority of the team shuffled up for Grand Prix Mexico City, the event they chose to congregate at before heading to Atlanta for Pro Tour *Oath of the Gatewatch* next week. “It’s the first team I’ve been on where everyone works so well together. Everyone is on the same level and is a valuable part of the team.”
 
-**![](http://media.wizards.com/2016/events/gpmex16/ptori_larsson_trophy.jpg)**  
+**![](https://i.ormos.uk/9b/cf/9bcf431c95d7a70a33d9fad4293587170ad2dabba93f492046a80e91ff011e7f.jpg)**\
 *Joel Larsson, backed by members of the red-hot Team EUreka, was crowned the champion of Pro Tour* Magic Origins.
 
 It’s not luck that has brought about Team EUreka’s success — or their team comradery.
@@ -79,5 +79,5 @@ Cards like [Spawnbinder Mage](https://web.archive.org/web/20160131000000/https:/
 
 Of course, testing can only get you so far, and nothing matches up to a live tournament. By the end of Pro Tour *Oath of the Gatewatch*, we’ll know exactly how accurate Team EUreka’s take on it is — and whether they can keep their Top 8 streak going.
 
-![](http://media.wizards.com/2016/events/gpmex16/gpmex16_pikula_eureka.jpg)  
+![](https://i.ormos.uk/39/ee/39ee226f77fce972d9495006f58b5e866c66eef97ea2dfc9adb42aa4a8ed88b2.jpg)\
 *Team EUreka*

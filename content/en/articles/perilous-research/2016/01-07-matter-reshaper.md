@@ -91,7 +91,7 @@ The life gain provided by [Kitchen Finks](https://web.archive.org/web/2016010700
 
 When the dust settles, it seems like [Kitchen Finks](https://web.archive.org/web/20160107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) is the superior card against aggressive decks while Matter Reshaper is the superior card in most other places. That's a really exciting level of playability out of a new card.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4rt_sgcQluw4MB.jpg)
+![](https://i.ormos.uk/95/65/95658e5b6ebee5df98144fe8ff88e532d1ac009da3a527257194df752dadcb5f.jpg)
 
 Matter Reshaper | Art by [Chris Rahn](https://web.archive.org/web/20160107000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 

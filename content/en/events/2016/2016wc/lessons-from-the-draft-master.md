@@ -68,7 +68,7 @@ Since then, he has chalked up two Pro Tour Top 8s and eleven Grand Prix Top 8s a
 
 But the real question is, how did the Draft Master become the Draft Master?
 
-![](http://media.wizards.com/2016/events/2016wc/marcio_draft.jpg)  
+![](https://i.ormos.uk/6c/7f/6c7fc987b7f8d35c2e56adb161fe6d1100cfb6be847890c2784cce16caa1da3f.jpg)\
 *Draft Master Márcio Carvalho, showing off the spoils from his latest Limited deck. Going into today's draft, he had a sterling 15-0 record in *Shadows over Innistrad* block matches at the Pro Tour and this event.* 
 
 Most people don't realize that any action is a good action if it is proactive and there is a positive intent behind it. Carving time out and taking responsibility of your own schedule is one of the most important things that you can do for yourself. To be fair, nobody is going to do that for you. Carvalho mentions that he plays around three to four hours a day on average, and on a "non-lazy" day he racks up eight to ten hours in practice.

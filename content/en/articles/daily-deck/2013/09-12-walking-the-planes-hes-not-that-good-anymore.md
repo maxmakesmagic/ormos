@@ -94,13 +94,13 @@ In case you missed the live coverage of the Community Cup, take a look at the th
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20130912000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20130912000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/18/f5/18f52ef2554fdb34287a19560a100b834233667bf3758320f81b0c4fe4803b12.png)](https://web.archive.org/web/20130912000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](https://i.ormos.uk/dc/ea/dcea57a3302af9bc26084178e0203cc27eaa7475c09614b8e6aadff81e8dfccf.png)](https://web.archive.org/web/20130912000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
 
   
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Nathan Holt and Shawn Kornhauser](https://i.ormos.uk/f4/bb/f4bb382501e4a3704eb00763ebb4da231d6187878cf4f3d2d5c8c31beadbd794.jpg)**Nathan Holt and Shawn Kornhauser**  
 [@WalkThePlanes](https://twitter.com/WalkThePlanes)  

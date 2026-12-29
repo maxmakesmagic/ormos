@@ -86,7 +86,7 @@ Kaldheim is inspired by Norse legends and mythology, and the themes of the ancie
 
 # THE TEN REALMS AND THE WORLD TREE
 
-![World Tree](https://media.wizards.com/2020/images/daily/MO8VSesaqH.jpg)
+![World Tree](https://i.ormos.uk/da/07/da07cc7906a22233717146ee41d8ffc2e60f62689ea2d4d4d29c47d36469a6bb.jpg)
 
 *The world was born from a seed, and that seed grew into the World Tree, and everything else grew from it. Its leaves were every color imaginable, and as its branches spread out, they became worlds themselves. And once there were ten strong branches, fruit grew on the branches, and those were the Cosmos monsters. The serpent was the firstborn, and he has been growing since before the beginning of time.*
 
@@ -96,7 +96,7 @@ The realms of Kaldheim are mini-planes that are all connected to a cosmic struct
 
 ## The Light of Starnheim
 
-![Snow-Covered Plains](https://media.wizards.com/2020/images/daily/c4rd4r7_6Xu2B1mGyR.jpg)
+![Snow-Covered Plains](https://i.ormos.uk/27/89/278976218d87d87bedd7915dd044b43cae3a2a82f2418190e01567d83f36572e.jpg)
 
 Snow-Covered Plains | Art by: [Sarah Finnigan](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sarah%20Finnigan%22%5D)
 
@@ -116,7 +116,7 @@ The Cosmos monsters share little in common besides dwelling in the Cosmos. They 
 
 ## Koma, the Cosmos Serpent
 
-![Koma facing right](https://media.wizards.com/2020/images/daily/HNaoRb1qUW.jpg)
+![Koma facing right](https://i.ormos.uk/4a/98/4a98a2567dad956d117c75899f4e19d180bdeb7eebf12650a1c4ae606f676db4.jpg)
 
 The Cosmos Serpent is the first and oldest of the Cosmos monsters. His true size is unknown, because he can divide himself into multiple smaller segments that move independently around the World Tree.
 
@@ -144,7 +144,7 @@ The Skoti are incredibly powerful, but they are also selfish, prone to bickering
 
 ## Tyrite
 
-![Forging the Tyrite Sword](https://media.wizards.com/2020/images/daily/c4rd4r7_un7GtEOdjn.jpg)
+![Forging the Tyrite Sword](https://i.ormos.uk/46/d8/46d85557f6375c586c25e2f969f3c00abe328c3ae2a4533dfb28f3e55492b866.jpg)
 
 Forging the Tyrite Sword | Art by: [Kieran Yanner](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -158,7 +158,7 @@ Because Esika, the god of the World Tree, makes her Cosmos Elixir from Tyrite, t
 
 **Alrund** is the god of wisdom. He won his extensive knowledge by battling the Cosmos monsters.
 
-![Alrund, God of the Cosmos](https://media.wizards.com/2020/images/daily/c4rd4r7_7NZ7NJt4GR.jpg)
+![Alrund, God of the Cosmos](https://i.ormos.uk/87/f1/87f111b29d26d816f7c9e3498c9a93cfaabced5ed2a241756bdd112780361555.jpg)
 
 Alrund, God of the Cosmos | Art by: [Kieran Yanner](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -166,7 +166,7 @@ Alrund, God of the Cosmos | Art by: [Kieran Yanner](https://web.archive.org/web/
 
 **Halvar**, the god of battle, is selfless, stalwart, unwavering, and always the most sensible person in any room.
 
-![Halvar, God of Battle](https://media.wizards.com/2020/images/daily/c4rd4r7_eksa2B405m.jpg)
+![Halvar, God of Battle](https://i.ormos.uk/e1/ff/e1ff2e255f5eb49da836343287301cc3caffe9899a52997d68617d3d1abb4c72.jpg)
 
 Halvar, God of Battle | Art by: [Lie Setiawan](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 
@@ -182,7 +182,7 @@ Halvar, God of Battle | Art by: [Lie Setiawan](https://web.archive.org/web/20210
 
 **Valki** is the god of lies. Vain and selfish, he causes no end of trouble for the other gods. On purpose, of course.
 
-![Valki, God of Lies](https://media.wizards.com/2020/images/daily/c4rd4r7_jLxB9KkYGA.jpg)
+![Valki, God of Lies](https://i.ormos.uk/ac/4b/ac4b39902fa92c63d184926e760202c3888fe840874171602ce5405f823bc0e2.jpg)
 
 Valki, God of Lies | Art by: [Grzegorz Rutkowski](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Grzegorz%20Rutkowski%22%5D)
 
@@ -194,13 +194,13 @@ Valki, God of Lies | Art by: [Grzegorz Rutkowski](https://web.archive.org/web/20
 
 # BRETAGARD
 
-![ship in channel concept art](https://media.wizards.com/2020/images/daily/Duv9ZJzhcs.jpg)
+![ship in channel concept art](https://i.ormos.uk/74/33/743358f65ca254b22234a0ca3f8c0f6efe1627c8bff47a36a4799d45e83cbd07.jpg)
 
 The human realm of Bretagard is home to five human clans who are in perpetual conflict with each other. Each clan has its own unique approach to both martial combat and magic. Bretagard consists of a single large continent surrounded by a perilous, storm-tossed sea. The land is dominated by a sprawling plain, called the Feltmark, which stretches hundreds of miles from the ocean to the ancient woods of the Aldergard Forest. Across the land, plant and animal life is diverse and plentiful.
 
 ## Feltmark
 
-![Green mountains concept art](https://media.wizards.com/2020/images/daily/imUXR03RmK.jpg)
+![Green mountains concept art](https://i.ormos.uk/c5/8d/c58d7f6ce3d27a540a51727d18c84564d9e3eb1f2788453a3a979c8b40e881ac.jpg)
 
 The immense, grassy plain of the Feltmark covers more than half the total land area of Bretagard and holds the greatest concentration of human population. The verdant land is also a habitat for elk, reindeer, moose, goats, lemmings, foxes, lynxes, birds of prey, and wild pegasi. The Beskir clan—known as both fierce warriors and Lawspeakers who enforce the Code of the Clans—make their homes in the Feltmark. Though small villages are scattered across the plains, most of them are concentrated within a day's ride of the largest settlement, Beskir Hall.
 
@@ -208,7 +208,7 @@ The thriving village of Beskir Hall is built on high ground about a mile from th
 
 ## Beskir
 
-![Bretagard Stronghold](https://media.wizards.com/2020/images/daily/realmart_bretagard_AYshdu227S.jpg)
+![Bretagard Stronghold](https://i.ormos.uk/99/1d/991d276c973af87b88c103000bfaab08cf2891901c28a2f2230885968380fc89.jpg)
 
 Bretagard Stronghold | Art by: [Jung Park](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jung%20Park%22%5D)
 
@@ -236,7 +236,7 @@ The Beskir clan's devotion to justice and order is evident in their own laws, wh
 
 ## Kirda Seas
 
-![pillar island formations](https://media.wizards.com/2020/images/daily/0nefD4uVL9.jpg)
+![pillar island formations](https://i.ormos.uk/9c/5c/9c5cb5ba53a0848c72e9f1ade1d4733741d6733a474ade1e901ca28c9afeaa63.jpg)
 
 Bretagard's land is surrounded by the rough, icy waters of the Kirda Sea—which most humans take pains to avoid. Countless sagas speak of sea monsters that lure boats to watery graves or assume human form and murder villagers in their sleep. Monsters aside, the waters themselves are treacherous, with towering sea stacks and jagged rocks lining the coast, often hidden by thick fog.
 
@@ -248,7 +248,7 @@ Many of the pillars are inscribed with sky charts, maps, and other secrets from 
 
 ## Omenseekers
 
-![Inga Rune-Eyes](https://media.wizards.com/2020/images/daily/I0BeOSworp.jpg)
+![Inga Rune-Eyes](https://i.ormos.uk/5b/5c/5b5c4858b3ae8188453c680c020fb17e4858532636217a091606ae274cab45e8.jpg)
 
 Inga Rune-Eyes | Art by: [Bram Sels](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bram%20Sels%22%5D)
 
@@ -262,7 +262,7 @@ The most powerful Vedrune wizards can open Omenpaths to other realms, and they b
 
 ## Skelle Mire
 
-![swamp with totem](https://media.wizards.com/2020/images/daily/ZjfecrDV4y.jpg)
+![swamp with totem](https://i.ormos.uk/cd/13/cd1324231f418dcf84ea429c89807b32a6105fcdfdcf2b7f152c147bf0e5552e.jpg)
 
 The Aldergard contains vast tracts of marshland. Some of these are seasonal, flooding when the summer sun melts the snow and thaws the frozen ground, but others are permanent, turning to ice and slush in the colder seasons. The largest of these permanent swamps is the Skelle Mire, a dark place near the center of the Aldergard.
 
@@ -272,7 +272,7 @@ Skulder's Mound is the central base of operations for the Skelle clan. The Skell
 
 ## Skelle
 
-![Blightstep Pathway](https://media.wizards.com/2020/images/daily/c4rd4r7_p9bXxhO7xK.jpg)
+![Blightstep Pathway](https://i.ormos.uk/18/e2/18e25caa6fca6afac5a2492a8744b4353dfcd70dbc01391c3d3bc368331d3683.jpg)
 
 Blightstep Pathway | Art by: [Jenn Ravenna](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jenn%20Ravenna%22%5D)
 
@@ -290,7 +290,7 @@ Particularly headstrong villagers with the potential to foment rebellion are bra
 
 ## Varragoth
 
-![Varragoth, Bloodsky Sire](https://media.wizards.com/2020/images/daily/c4rd4r7_AZfrPWYlVR.jpg)
+![Varragoth, Bloodsky Sire](https://i.ormos.uk/95/b3/95b3f88fd6ce4d26680efc1fb1565b413389d0806eb4f5261b1b72fc2d8efe17.jpg)
 
 Varragoth, Bloodsky Sire | Art by: [Tyler Jacobson](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -302,7 +302,7 @@ The Skelle clan became the terrible force it is today under the tutelage of Varr
 
 ## Tusk Mountains
 
-![ship below cliffs with world tree behind](https://media.wizards.com/2020/images/daily/tAJr83sgSz.jpg)
+![ship below cliffs with world tree behind](https://i.ormos.uk/eb/88/eb88c0e8f7dee1232cdf76f580b3c75e1f6aad3e40d510c5542d2755ca2070fe.jpg)
 
 The jagged, inhospitable Tusk Mountains dominate the eastern side of the continent. The peaks are covered in snow year-round, but plenty of hardy animal species still thrive there, including boars, bears, wildcats, and a variety of smaller mammals.
 
@@ -310,7 +310,7 @@ The raucous warriors of the Tuskeri clan take their name from the mountains and 
 
 ## Tuskeri
 
-![Needleverge Pathway](https://media.wizards.com/2020/images/daily/c4rd4r7_uieXLXIb1N.jpg)
+![Needleverge Pathway](https://i.ormos.uk/4d/95/4d951b08180789255cb7eaf09ccac1bfe3d2e8491f65414574befda4c3126463.jpg)
 
 Needleverge Pathway | Art by: [Adam Paquette](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -328,13 +328,13 @@ The current leader of the Tuskeri clan was formerly known as Arni Goatleaper, bu
 
 ## The Aldergard
 
-![Snowy Pines](https://media.wizards.com/2020/images/daily/Ntwx1vZaYd.jpg)
+![Snowy Pines](https://i.ormos.uk/a0/9d/a09d996fdc2e8d789e77a3bfff9570aa33217a58dc0f7ccc12b64756461a56c4.jpg)
 
 The Aldergard is an ancient forest of pine, yew, and deciduous trees stretching between the fields of the Feltmark, on the west and south, and the slopes of the Tusk Mountains on the east. The edges of the forest are sun-dappled and welcoming, but toward the center, the trees grow together into a seamless twilight canopy.
 
 ## Kannah
 
-![Path to the World Tree](https://media.wizards.com/2020/images/daily/c4rd4r7_I669UsQsdk.jpg)
+![Path to the World Tree](https://i.ormos.uk/eb/7f/eb7fd7d491980191356371adfde9281de41cd7d3f68ebc838bd54ceb88ebe548.jpg)
 
 Path to the World Tree | Art by: [Daniel Ljunggren](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 

@@ -151,7 +151,7 @@ In this week's edition of "Guess Who," guess who submitted this decklist for pla
 
 Yep, it's Mythic Championship I winner Autumn Burchett, ready to spoil Głogowski's bid for a 3-0 start. While it's easy to say "Watch out for [Siren Stormtamer](https://web.archive.org/web/20190516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+Stormtamer)s being Enchanted with [Curious Obsession](https://web.archive.org/web/20190516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curious+Obsession)," Cleveland taught us that Autumn won't always go for the obvious line, and that "Tempo" doesn't always mean "faster." So expect to see a real masterclass in the decision trees of Mono-Blue Tempo.
 
-![Autumn](https://media.wizards.com/2019/images/daily/CG20190516_Burchett.jpg)
+![Autumn](https://i.ormos.uk/c9/17/c91797a1cb37470f160e5e9839a245140c56435860c754d0816c56db56a1e5bd.jpg)
 
 **8\. Mythic Championship London, but Not Really**
 
@@ -240,7 +240,7 @@ For Week 1, there were white decks all over the place. Seven out of the 28 playe
 
 And in Week 2? The snow may not have melted away, but the white decks sure have. Nine of the ten have moved on to greener/bluer/redder/blacker pastures, leaving Reid Duke as the only white knight left in the league. On the one hand, that's a pleasing image, and on the other, how come nobody told Reid?
 
-![Reid](https://media.wizards.com/2019/images/daily/CG20190516_Duke.jpg)
+![Reid](https://i.ormos.uk/96/a4/96a4c3ade2c654879a21f481c2f7202a11ce8cc866b83ca995cea01143c9221c.jpg)
 
 **4\. Only the Lonely**
 
@@ -333,7 +333,7 @@ Standout moment of the week on the MPL Weekly broadcast came when Piotr Głogows
 
 If you do not believe what you just saw, watch it again. On my copy, Głogowski keeps on winning, every time. Masterful stuff, leaving Mengucci to lick his wounds comfort himself with $250,000 from the Invitational.
 
-![Mengucci](https://media.wizards.com/2019/images/daily/CG20190516_Mengucci.jpg)
+![Mengucci](https://i.ormos.uk/12/e7/12e75c256db7136527252548acea4e0086d2e82f9a28b018ea6814f42f7f6324.jpg)
 
 **1\. Pre-Date a Flagship (That's a *Nemesis* Joke)**
 

@@ -76,7 +76,7 @@ Today, I have a sample of card previews that touch on the lighter side of top-do
 
 One reason for such an intense tonal shift was to provide a respite from the gritty battle scenes of *War of the Spark*. Original worldbuilding co-lead Kelly Digges and I looked to many paintings by Edmund Blair Leighton, Waterhouse, and Edwin Austin Abbey for inspiration. Along with Shakespeare and Greek myth, Arthurian legend is a top theme from many of those late 19th-century artists (and they are not-so-secretly some of my own biggest influences). Their Victorian take on Arthurian legend also inspired cards like this by Howard Lyon—Beloved Princess.
 
-![Beloved Princess](https://media.wizards.com/2019/images/daily/TFK7Spu3YM.jpg)
+![Beloved Princess](https://i.ormos.uk/d6/2d/d62de0c0b435b19d48580edb5e1c715a06a20e7cf89894673b7d6e17ccfc10b6.jpg)
 
 Beloved Princess | Art by: [Howard Lyon](https://web.archive.org/web/20190911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Howard%20Lyon%22%5D)
 
@@ -93,7 +93,7 @@ I added a note for Howard that this was, essentially, a teenager texting instead
 
 One of my art direction sub-goals was to make the Eldraine world guide slimmer and focus more on motifs and materials rather than examples to be repeated by rote. We had recently surveyed the hundred-plus artists we'd worked with regularly in 2017 to hear directly from them what would make them happier, and one of the biggest anecdotal responses we got was "we want more freedom in the art descriptions!" So, between *Modern Horizons* and *Throne of Eldraine*, there was a noticeable uptick in the words "take inspiration from," "maybe," and "up to you" appearing in art descriptions, like this one for Donato Giancola's True Love's Kiss.
 
-![True Love's Kiss](https://media.wizards.com/2019/images/daily/xzAvaiTbCS.jpg)
+![True Love's Kiss](https://i.ormos.uk/e0/b1/e0b15349afddc57aebb70000290c9ca1c3e6f4eb7eef4bcdcf10ab2aa6e4aaa9.jpg)
 
 True Love's Kiss | Art by: [Donato Giancola](https://web.archive.org/web/20190911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Donato%20Giancola%22%5D)
 
@@ -118,7 +118,7 @@ Very straightforward.
 
 And then there's this guy . . .
 
-![Trapped in the Tower](https://media.wizards.com/2019/images/daily/84m7ZC4qQ4.jpg)
+![Trapped in the Tower](https://i.ormos.uk/dd/14/dd1495269825c08b414d4044afaee9881bfe4719a8370ea90b01f5a999f9b744.jpg)
 
 Gingerbrute | Art by: [Vincent Proce](https://web.archive.org/web/20190911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Vincent%20Proce%22%5D)
 
@@ -139,7 +139,7 @@ I truly loved this piece for its ridiculous outlier weirdness. Others felt diffe
 
 Anyway, I had seven cards to preview, so I thought this would be the most fitting finale.
 
-![Trapped in the Tower](https://media.wizards.com/2019/images/daily/eER0KRtuaH.jpg)
+![Trapped in the Tower](https://i.ormos.uk/8a/e6/8ae6245d06587018a2b17462dcd5f44d1ddc4ef50267b0a00ceec9f84d662269.jpg)
 
 Seven Dwarves | Art by: [Jason Rainville](https://web.archive.org/web/20190911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Rainville%22%5D)
 

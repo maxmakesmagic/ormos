@@ -61,7 +61,7 @@ archive_source:
   sha256: f70bcc523a8a5191744f42a5b3b05001a03dad628da53f24afda18d10a238e9d
 render_recovery: []
 ---
-![](http://media.wizards.com/2014/images/daily/cardart_wardenoftheeye.jpg)
+![](https://i.ormos.uk/0e/5f/0e5f479e9a0ec0f8e191ba8c09ed757dc1ffea86456d9db1b836abf3659fb5df.jpg)
 
 [Warden of the Eye](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+Eye) | Art by [Howard Lyon](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Howard%20Lyon%22%5D)
 

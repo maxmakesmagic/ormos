@@ -220,7 +220,7 @@ Shadows appeared at the edge of the opening. People, craning their necks over th
 
 "Find Anim Pakal," one of them said, their tone more concerned than shocked. "Someone has opened the seal."
 
-![](https://media.wizards.com/2023/images/daily/qfacbmsdw36c.png)
+![](https://i.ormos.uk/06/c6/06c6118f38af531088fe62048f9d14ee38ba2c2d05b4aa3bef93e1f21ef15386.png)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Piotr%20Dura%22])
 
@@ -262,7 +262,7 @@ One of the humans stepped forward, his movements stilted, eyes replaced by glowi
 
 The Mycotyrant hung in a circular web of rootlike strands stretching from the floor to the ceiling. Its toadlike body was broad and green with purplish spots, gills like a collar around its neck. Large mushrooms sprouted from its back, smaller ones from its head, and while it had no legs, two thick arms ended in vicious claws. Above a lipless, gaping maw filled with thornlike teeth, beady eyes glowed green, staring down at Malcolm and Breeches with malevolent interest.
 
-![](https://media.wizards.com/2023/images/daily/bgoez7ty4gbu.png)
+![](https://i.ormos.uk/a0/b8/a0b85856e8f151553ea8e893f230452bec5605607852f8019f8c54d81cb48a4c.png)
 
 Art by: [Chase Stone](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chase%20Stone%22])
 
@@ -290,7 +290,7 @@ The Mycotyrant emitted a cloud of spores like a silent laugh. Xavier's mouth str
 
 The golden door whose image had taunted Amalia for weeks lay open before her. She couldn't help feeling thrilled, yet deeply unsettled by her foresight proving true again. With Kellan in tow, she followed the mass of people through a tunnel, emerging into the astonishing place she had also seen in visions.
 
-![](https://media.wizards.com/2023/images/daily/ho7hpz9o9vrn.png)
+![](https://i.ormos.uk/a0/a7/a0a7f989cbb5815f2b423dcd6e316c274137e9194e71b58f83887f48a80e68fe.png)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Piotr%20Dura%22])
 
@@ -298,7 +298,7 @@ A sprawling panorama spread before, above, and around her as she stepped through
 
 At the center of it all, a strange sun hovered, so close Amalia imagined she could reach it if she possessed the power of flight. It illuminated half the land, while other parts fell into shadow caused by the metal pieces rotating around it. A tail of more metal shards extended away from it, glittering a faint pink. This, too, she had foreseen, and she shivered at the thought of what future places she might be shown next.
 
-![](https://media.wizards.com/2023/images/daily/peqfr9yfxn7m.png)
+![](https://i.ormos.uk/e3/ce/e3ce233f2d540d5d614f65785cfaa68e73ad843ac17b3ca15714b02403fcc0c3.png)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Adam%20Paquette%22])
 
@@ -332,7 +332,7 @@ The woman's dark hair was held in place by a crownlike band, her khipu and belt 
 
 "I am called Anim Pakal," she said. "I command the Thousand Moons. Who are you all, and how have you opened the seal at Matzalantli?"
 
-![](https://media.wizards.com/2023/images/daily/jjcxx6tlbkon.png)
+![](https://i.ormos.uk/c3/58/c35837b4d96817e8fbad21656faacafce88b50ca6ece2f1c22a3d44ad6bcb565.png)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rahn%22])
 
@@ -406,7 +406,7 @@ Inti and Caparocti flanked her, while the other warriors followed behind. Wayta 
 
 Akal Pakal, Oltec steward, awaited them in a vibrantly painted building adorned with a sun emblem on the roof. She wore layers of ceremonial robes, blues and greens and golds with intricate geometric patterns. Large gold disks hung from her neck, and a tall headpiece engraved with glyphs adorned her head. Wayta couldn't imagine carrying that much weight around, but perhaps it was no more onerous than her own helmet and armor had been.
 
-![](https://media.wizards.com/2023/images/daily/b9ezzl3n3gkm.png)
+![](https://i.ormos.uk/a9/b7/a9b7c2eaa9655803ecd93d034d0442168d8db68036bce11f4109afec91bd5233.png)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Pancoast%22])
 
@@ -603,7 +603,7 @@ Next to Amalia, Kellan pulled his wooden hilts from his belt. Gold light burst f
 
 Vito locked an arm around Bartolomé's head and twisted, the terrible snap echoing in the small room. He let the body fall and stared down at it with undisguised contempt.
 
-![](https://media.wizards.com/2023/images/daily/gtyehdv346s1.png)
+![](https://i.ormos.uk/90/8f/908f543f2b987bc4fa38772b411e7a2e4e9a6a89131c56aef65972c74d1f1358.png)
 
 Art by: [Marta Nael](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marta%20Nael%22])
 

@@ -71,7 +71,7 @@ Predictability implies consistency: something is going to happen one way or anot
 
 But predictability can get you killed.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_xathridslyblade1.jpg)
+![](https://i.ormos.uk/46/57/465760c8af2775e5214c7c451c797f483752399f78d34484db33a70b4954b485.jpg)
 
 [Xathrid Slyblade](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Slyblade) | Art by [Steve Prescott](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Steve+Prescott%22]) 
 

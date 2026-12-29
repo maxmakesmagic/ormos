@@ -60,7 +60,7 @@ Standing in his way was Yusuf Kemal Vefa. Apart from an undefeated run on Day 1 
 
 The Top 8 draft Vefa had left with what he freely admitted was "a mediocre deck." His green-white build featured two [Sram, Senior Edificer](https://web.archive.org/web/20170129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sram%2C+Senior+Edificer), three Auras, as well as two [Restoration Specialist](https://web.archive.org/web/20170129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Specialist) to retrieve them, and he probably was understating the deck's quality. But it was no match for Paulo Vitor Damo da Rosa's black-red deck, chock-full of removal, highlighted by three [Daring Demolition](https://web.archive.org/web/20170129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Demolition) and [Quicksmith Rebel](https://web.archive.org/web/20170129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksmith+Rebel).
 
-![](http://media.wizards.com/2017/events/gppra17/PRA_finals_vefa.jpg)
+![](https://i.ormos.uk/50/2c/502c218785acd9a8cb854b3a04a4e628265b32b0e2c95ed0e2cda9c82d01a08b.jpg)
 
 ### **The Games**
 
@@ -76,7 +76,7 @@ Indeed, this was why everyone considered Damo da Rosa's deck to be superior—in
 
 **(8) Paulo Vitor Damo da Rosa 0-1 Yusuf Kemal Vefa**
 
-**![](http://media.wizards.com/2017/events/gppra17/PRA_finals_damodarosa.jpg)**
+**![](https://i.ormos.uk/27/ea/27ea76378e54bf89be7bc065d11b5b98459396f81b548767d41e1536504555b6.jpg)**
 
 In the second game, Damo da Rosa didn't get off to a great start, as his first four lands were all Mountains. Nevertheless, he managed to get some serious damage in, when he summoned [Scrapper Champion](https://web.archive.org/web/20170129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapper+Champion) and had [Quicksmith Rebel](https://web.archive.org/web/20170129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksmith+Rebel) on his following turn to go along with his [Implement of Malice](https://web.archive.org/web/20170129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Implement+of+Malice). This way his double striker was even able to attack into Vefa's 4/4 [Peema Outrider](https://web.archive.org/web/20170129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peema+Outrider).
 

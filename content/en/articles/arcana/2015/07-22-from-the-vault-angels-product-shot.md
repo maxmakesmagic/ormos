@@ -67,6 +67,6 @@ But we're going to tease it out just a little bit today and show off the packagi
 
 Enjoy!
 
-![](http://media.wizards.com/2015/images/daily/EN_qe4shzt18z.png)
+![](https://i.ormos.uk/e7/59/e7596729c84981bb7b4244b841c3edf474be1b57ad6f82fe94452e8fbdf9b15c.png)
 
 ![](http://media.wizards.com/2015/images/daily/EN_v5h68lstkf.png)![](http://media.wizards.com/2015/images/daily/EN_j5pgnv68rd.png)![](http://media.wizards.com/2015/images/daily/EN_qdv5k9m21l.png)

@@ -68,7 +68,7 @@ Voting for the 2015 Class of the Pro Tour Hall of Fame began shortly before Gran
 
 Like many of those eligible for selection, players casting ballots were out in force playing. One of them was Josh Utter-Leyton. A player with multiple Grand Prix and Pro Tour Top 8s himself, Utter-Leyton has played with and against *Magic*'s greatest for a decade. 
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_UtterLeytonBallot.jpg)  
+![](https://i.ormos.uk/5e/de/5edeb776d46d01c3df3e991a87530a64ecb07338745519eb02097715de073a73.jpg)\
 *Josh Utter-Leyton will have his turn in the Pro Tour Hall of Fame discussion later. For now he advocated for a high bar that stays raised.*  
 
 "A good ballot is a ballot that is voting for the people you most want in the Hall of Fame," Utter-Leyton said with all seriously. "It's a non-statement but I don't know what other criteria there can be. Everybody values things differently, so I don't want to say ‘This is most important.' because it's going to be different for someone else."
@@ -81,7 +81,7 @@ As a teammate for years there was no way Utter-Leyton would have experience with
 
 Another player with both a reputation for skill and a Hall of Fame ballot to cast was Reid Duke.  
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_DukeBallot.jpg)  
+![](https://i.ormos.uk/8a/b0/8ab0f97485962aa344720978dafebd54d6c1affe94394afc0b566ad4007189c3.jpg)\
 *Reid Duke was years away from entering the Hall of Fame discussion but had carved out a name for himself like few others had.*  
 
 Duke's approach to determine a balloting was built upon performance. "Based on the people that are in the Hall now and what a standard of a really impressive career there is, there's a baseline standard: Four or more Pro Tour Top 8s and something else, like Masters Series success or Grand Prix wins," he explained. "There's a baseline for what you expect, and for me I like to see someone meet those standards then have something that sets them apart from that. Personally, I like to see that someone was the best at a certain period of time or otherwise some sort of exclamation point like a Player of the Year or a Pro Tour win."
@@ -94,7 +94,7 @@ As one of the few players that regularly tests with many already in the Hall of 
 
 While Duke was still years away from his Hall of Fame discussion, other players in Montreal already had theirs. Ben Stark was a member of the 2013 Class.  
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_StarkBallot.jpg)  
+![](https://i.ormos.uk/b7/48/b74874aaa1bbc50a3864052d4d4d8604e6d3a78747ebf6de27ca3f2a22edcd32.jpg)\
 *Ben Stark's long career resulted in his Hall of Fame induction a couple years ago, but his views on ballots have remained the same throughout.*  
 
 Stark's approach to the ballot stood in contrast to Duke's stats-focused plan. "Most of the pros discuss this every year," he began. "For me it's a lifetime achievement award. I'm not that concerned with efficiency. If your finishes are what they are I don't care how many attempts it took you. I don't hold people to any particular line like a certain number of Pro Tour Top 8s, but I judge on the totality of their finishes: The total number, but no minimum number of a thing."

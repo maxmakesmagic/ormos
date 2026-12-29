@@ -105,7 +105,7 @@ render_recovery:
 
 The world is but one giant graveyard, housing the ever-rotting flesh of its denizens, alive or dead, until the end of time," reads the engraved stone slab that hovers over the cemetery entrance. That's unsettling. I only came here to get a little inspired for Graveyard Week. Funny... It was a bright morning just ten minutes earlier, driving up the winding, overgrown path. Now the sky is a rich purple, with a gooey blackness seeping through. I half expect a howling lightning storm at this point.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl169_purple.jpg)  
+![](https://i.ormos.uk/c0/4e/c04e57b45c6dbd5ef845d9737049cddf6445eff7df84e37f6ce86d6a010999a6.jpg)
 
 But I must persevere. All this week I've been studying the world's cemeteries in the Lab. According to my meticulous research, small areas filled with the dead (bodies formerly among the living) are ripe for zones of interdimensional blurring. (Read that on the Internet somewhere and assumed it to be completely true.) After consulting my astral atlas of the Blind Eternities and working out the various wormhole mathematics (Okay, Garl, my [Deranged Assistant](https://web.archive.org/web/20111124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Assistant), did that. I'm not a math person), I deduced that this particular graveyard is a portal to the plane of Innistrad. I don't mean to actually go there, as I don't really fancy becoming trapped in the scariest plane ever. Instead, I'm hoping some crazy Innistrad things show up here. Tonight.
 
@@ -113,7 +113,7 @@ I step through the twisted iron gates and make my way across the graveyard. Tuft
 
 I crouch behind a particularly large tombstone and scan my surroundings. Sure enough, a couple yards away, a spectral black mass begins to form in thin air. The shadows of the stones flicker and are then sucked into the revolving emptiness like water down a drain. The air is thicker than ever.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl169_closeUp.jpg)  
+![](https://i.ormos.uk/8d/a9/8da9dcddb2fa2028c74baaf19789b618ea6643d92bcd867c68ecd037e648ca73.jpg)
 
 With a rumble, something steps through: a massive, gnarled entity, garbed in a tattered green cloak. Its wooden limbs crackle with life, powered by death. It roars and stalks off, thankfully not towards me. I cower by my stone refuge, breathing heavily.
 
@@ -203,7 +203,7 @@ The [Splinterfright](https://web.archive.org/web/20111124000000/https://gatherer
 
 An inhuman shriek sears through my mental ramblings. I look up at the portal, and am startled to see a pair of feelers poke out, following by way too many legs. A lurching body comes next, topped with a revolting insect head. The gargantuan fully exits the wormhole and drops into the graveyard.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl169_moldgraf.jpg)
+![](https://i.ormos.uk/56/b8/56b8e853f2abfa4124729afb00395745e01319f799029e275d81e81eeebc0856.jpg)
 
 [Moldgraf Monstrosity](https://web.archive.org/web/20111124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldgraf+Monstrosity) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20111124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Tomasz+Jedruszek%22%5D)
 
@@ -298,7 +298,7 @@ Pike Check
 
 With the [Moldgraf Monstrosity](https://web.archive.org/web/20111124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldgraf+Monstrosity) hot on my heels, I run pell-mell toward the [Splinterfright](https://web.archive.org/web/20111124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinterfright), currently sitting at an 8/8 physique. The two behemoths notice each other instantly, and begin to circle. Gladly forgotten, I scramble out of their combat space and behind another tombstone, lamenting my reference to every *Jurassic Park* movie but the first and best one.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl169_fighting.jpg)  
+![](https://i.ormos.uk/59/a6/59a6bf695f0c6ee46ac60043f1fd653c4c1e77ef3017dcc5db31a1c2523411bc.jpg)
 
 The two 8/8s destroy each other, as I suspected. While the [Splinterfright](https://web.archive.org/web/20111124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinterfright) bursts into grimy wooden shrapnel, the Insect's remains glow over with a white light. "It's being exiled," I mutter. As the entrails dissipate, two nearby tombs begin to quiver. Of course—the death trigger. I can only watch as the earth stirs, and two humanoid forms emerge. They seem chipper, under the circumstances. I am spurred to hail them.
 

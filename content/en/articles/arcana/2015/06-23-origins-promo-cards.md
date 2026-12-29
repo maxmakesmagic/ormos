@@ -97,4 +97,4 @@ And if you're able to finish in the Top 8 of your Game Day, you get this hypnoti
 
 Additionally, the winner of *Magic Origins* Game Day at each store will receive an exclusive playmat.
 
-![](http://media.wizards.com/2015/images/daily/ARelivC2015623_oktxuns75u.png)
+![](https://i.ormos.uk/b3/b5/b3b5ef89952893a5f675583316fc586f2c6c32e3801cfd5ce599a37466175da3.png)

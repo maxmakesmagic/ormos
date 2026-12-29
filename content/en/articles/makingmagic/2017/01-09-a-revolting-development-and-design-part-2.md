@@ -132,7 +132,7 @@ In addition to the two new mechanics, improvise and revolt, there are a number o
 
 For starters, each color gets a new rare legendary creature. Between the popularity of Commander and the rise in interest in the *Magic* story, legendary creatures are at an all-time high. The *Aether Revolt* development team decided to add five through a cycle. (Legendary creatures are sometimes finalized later in the process, meaning that they're often designed in development rather than design.)
 
-![](http://media.wizards.com/2016/images/daily/4E0MXAONfN.png)
+![](https://i.ormos.uk/79/7f/797f4702812b207dbe9d84734850d57b30b30daf9ebe825e12d3dd8386f0b8f1.png)
 
 The two most high-profile of the legendary creatures are Baral, the officer that caused Chandra so much hardship in her backstory (the one who would have killed her if she hadn't sparked) and Yahenni, who has been the narrator of two of the [*Kaladesh*](/en/articles/magic-story/2016/09-21-born-of-aether) and [*Aether Revolt*](/en/articles/magic-story/2016/11-30-in-the-dead-of-night) stories. Each of these cards was designed to accomplish two things. One, we wanted designs that captured the top-down flavor of the character. Two, we made sure that these cards were fun build-around cards.
 
@@ -140,7 +140,7 @@ The legendary goodies don't just stop at the creatures, though. The set has six 
 
 **The Expertise Cycle**
 
-![](http://media.wizards.com/2016/images/daily/sAOgs8K4nx.png)
+![](https://i.ormos.uk/e5/ac/e5ac0fac5f6b0af29ef9496a661399e6810c723c8e65e3e00a18cdd00185fb00.png)
 
 The five legendary creatures also inspired a second rare cycle, all titled "\[Legendary Creature's\] Expertise." Each of the cards in this cycle is a sorcery. Each one creates a worthwhile effect, then allows the player to cast a card in their hand with a converted mana cost less than the converted mana cost of the Expertise spell without paying any mana. Conveniently, the legendary creature for whom the Expertise spell is named is always less mana than the Expertise spell, allowing you to cast that legendary creature if it's in your hand.
 

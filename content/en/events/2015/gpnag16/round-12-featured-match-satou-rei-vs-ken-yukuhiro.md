@@ -56,7 +56,7 @@ Ken Yukuhiro has needed little introduction ever since he made it to the Top 4 o
 
 Despite cashing in the last three Pro Tours (Pro Tour *Dragons of Tarkir*, Pro Tour *Magic Origins* and Pro Tour *Battle for Zendikar*), he finds himself not qualified for Pro Tour *Oath of the Gatewatch* next weekend.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2R12FM_KenYukuhiro.jpg)  
+![](https://i.ormos.uk/33/1e/331e2e5ec150f1dcb0c3b2b8134db9bd566d85c89f70e72f8d639fcaef289fce.jpg)\
 *The bubbly and jovial Ken Yukuhiro*
 
 His opponent Satou Rei is lesser-known on an international scale, but is well-known within the Japanese community. The last time he was seen performing at high level Premier Play was during Grand Prix Shanghai 2012, where he placed the Top 4 to qualify for his 8th lifetime Pro Tour.
@@ -83,7 +83,7 @@ Now that Rei was outnumbered 7 to 4 in terms of creature count, all Yukuhiro nee
 
 The combination of [Makindi Sliderunner](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Sliderunner), [Retreat to Valakut](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Valakut) and [Saddleback Lagac](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saddleback+Lagac) was good enough to reduce Rei to 11 life, but not enough to close the game. Rei was unfazed and chose to develop his board with [Zada's Commando](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zada%27s+Commando), [Eyeless Watcher](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeless+Watcher) and then ramping into [Birthing Hulk](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Hulk).
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2R12FM_SatouRei.jpg)  
+![](https://i.ormos.uk/09/2f/092f23d1e2febc0fed7e0cb43cfd04679b92b77ed6498f579b4b181413d1dedb.jpg)\
 *Satou Rei evens the score quickly.*
 
 Thereafter, Rei used [Seek the Wilds](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seek+the+Wilds) to find [Kozilek's Channeler](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Channeler), while a Surged [Boulder Salvo](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boulder+Salvo) dealt with Yukuhiro's only dangerous threat, the trampling [Makindi Sliderunner](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Sliderunner). The green men and Eldrazi soon flooded the board and Yukuhiro decided not to waste time on this futile mission.
@@ -110,4 +110,4 @@ Rei revealed the [Chandra, Flamecaller](https://web.archive.org/web/201601310000
 
 **Ken Yukuhiro defeats Satou Rei and moves up to 10-2. If he wins out in the next Draft, he will get a shot at the Top 8!**
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2R12FM_YukuhiroRei.jpg)
+![](https://i.ormos.uk/bd/05/bd05f819e2cccfa5c82ab3a7ce3fb03ea1289984474198961ee09bc21b57e4c1.jpg)

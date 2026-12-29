@@ -80,7 +80,7 @@ But the Mirari itself has a track record of being great in tournaments—and als
 
 The Mirari Conjecture is a bit of a different take on the story of the Mirari. Instead of detailing what the Mirari was, it shows how modern-day Tolarians (we're now comfortably past 4500 AR, when the Great Mending took place) are studying and tracking the effects of the Mirari. The way the art description puts it is "Imagine trying to reverse-engineer a nuclear bomb from a fallout map—except they're having some success with it."
 
-![The Mirari Conjecture](https://media.wizards.com/2018/images/daily/c4rd4r7_M00yfZt8Mq.jpg)
+![The Mirari Conjecture](https://i.ormos.uk/2c/d5/2cd5015ce99d192f7da3dbfbe132517d98dd5b65e0c7d07e2824e9f13f17c645.jpg)
 
 The Mirari Conjecture | Art by James Arnold
 

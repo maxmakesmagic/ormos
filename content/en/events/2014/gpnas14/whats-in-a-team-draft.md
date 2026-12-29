@@ -60,7 +60,7 @@ Across many of the teams that shared their thoughts yesterday, the lessons of *K
 
 The question now turns to the horizon: How does Team Draft differ from the *Khans of Tarkir* Draft we've already seen so much?
 
-![](http://media.wizards.com/2014/events/gpnas14/cheon_team.jpg)
+![](https://i.ormos.uk/73/5d/735d4c1d29b81f13da2be32b04c5d36f5d55da19e285f310e7adba2cc92e04d0.jpg)
 
 *From left to right: Paul Cheon, Pro Tour Hall of Fame member Luis Scott-Vargas, and 11th-ranked Eric Froehlich.*
 

@@ -56,7 +56,7 @@ Both of these players have played each other many times before and they exchange
 
 Severin went with Blue-White Control while Koch had gone with Black-White Midrange. Severin said: "I already know what's coming... [Thoughtseize](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), [Pack Rat](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), good game..." 
 
-![](http://media.wizards.com/2014/events/gputr14/Thoughtseize-game-1.jpg)
+![](https://i.ormos.uk/fc/8c/fc8ce4e303e73cb0dfd5cfb230f17d69ffd3a2b6dbd4d7658b9dc68f3da961c7.jpg)
 
  *Koch took an early peek at Severin's hand.* 
 
@@ -68,7 +68,7 @@ Severin suddenly found himself in the driver's seat when he cast [Jace, Architec
 
 Another [Thoughtseize](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) then revealed the other "lucky draws" that Severin had: 
 
-![](http://media.wizards.com/2014/events/gputr14/Thoughtseize-2-game-1.jpg)
+![](https://i.ormos.uk/93/b2/93b2a05db96d29a1c0b363591050addb93366abce88b73db664ab5f3725e0e3a.jpg)
 
  *Severin certainly couldn't complain about his draws!* 
 
@@ -80,7 +80,7 @@ Thoralf Severin takes the lead!
 
 A little while later during sideboarding, Koch was still complaining about Severin's draws. "It's a true show of skill when you draw better than the person that draws two cards per turn," Severin joked, adding insult to Koch's injury.
 
-![](http://media.wizards.com/2014/events/gputr14/florian-koch-2.jpg)
+![](https://i.ormos.uk/cb/47/cb478c80f370a043eede2d74bda2da5e12cdca3695fcb3c25621f96335884ec7.jpg)
 
  *Florian Koch wanted to remain undefeated and add another title to his resume!* 
 
@@ -90,7 +90,7 @@ A little while later during sideboarding, Koch was still complaining about Sever
 
 After that exchange, Koch was quick to keep his opening seven while Severin thought long and hard whether to keep his hand. Koch encouraged him: "You'll draw into it anyway. Come on man, you're one game ahead!"
 
-![](http://media.wizards.com/2014/events/gputr14/Thoughtseize-game-2a.jpg)
+![](https://i.ormos.uk/e3/eb/e3eb8bef4e2c433ad7e25fbbd8b818c6d635da79d7c91bf4bc87e9d26808abde.jpg)
 
  *Severin had gambled and lost!* 
 
@@ -108,7 +108,7 @@ Severin kept his hand one more time while Koch went down to six. His hand was la
 
 Over the course of the next turns, Severin started to pull ahead with a [Jace, Architect of Thought](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) that first got him [Supreme Verdict](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) (a land and [Elspeth, Sun's Champion](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) were sent to the bottom of his deck) and then a fresh copy (sending two lands to the bottom). Severin replaced his Planeswalker the very same turn and this time it got him [Mutavault](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and a [Temple of Mystery](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Mystery) ([Supreme Verdict](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) got sent to the bottom). Severin now had to discard cards at the end of his turn! 
 
-![](http://media.wizards.com/2014/events/gputr14/syncopate-game-3.jpg)
+![](https://i.ormos.uk/b8/11/b81118c993364a7514b5900b4f3cca7986493f39abdeeb2cdc69105fdc01c2c5.jpg)
 
  *[Duress](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) cost Severin [Syncopate](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate)!* 
 

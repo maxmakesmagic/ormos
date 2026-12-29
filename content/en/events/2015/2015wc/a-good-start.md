@@ -62,7 +62,7 @@ While his team was an important part of the work leading up to the tournament, p
 
 Though practice makes a difference, there's more competing at the World Champion level than card skill. Sometimes, it's the procedural differences that "One thing that was different that Hayne brought up was that there was no combat tricks in my second draft deck but players get decklists," Wilson said, pointing out that without tricks holding up mana or extra lands wasn't actually the bluff it could be. "I should have taken [Titanic Growth](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) or [Might of the Masses](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+the+Masses) today over a better card—it wasn't something that I thought about."
 
-![](http://media.wizards.com/2015/events/2015wc/start_wilson_draft.jpg)  
+![](https://i.ormos.uk/46/a1/46a131aead68e44c154432dac7c95ef7c17adcf716f7407a392cfa84fcf13e4c.jpg)\
 *Jacob Wilson, even despite his solid Limited performance, found ways that he could have gained further edges in this tournament.*
 
 Another competitor that found success in the early rounds of each day was seventeenth-ranked Steve Rubin. He, too, put in the time for preparation.
@@ -73,7 +73,7 @@ Where did he put in all this practice? "It was exclusively *Magic Online*," Rubi
 
 For Rubin, his focus was on achieving mastery over all of the options, and making the best of the most powerful cards he would find. "In both formats I wanted to stay open. In a tournament like this you want to know what to be in and move into that color," he explained. "In the first draft I had picked two white cards and two red cards, then fifth-picked [Ghost Council of Orzhova](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova). I took that as a signal to move into Spirits. In the second draft I first-picked a [Separatist Voidmage](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Separatist+Voidmage) and was passed a pack with [Blazing Hellhound](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Hellhound) with a common missing. I decided to jam on the Hellhound and that if he's passing it to me I should move into it."
 
-![](http://media.wizards.com/2015/events/2015wc/start_rubin_draft.jpg)  
+![](https://i.ormos.uk/7b/ac/7bac07444fe2a18ad19cf2a3217eb6bfff0073cab3c9f6f459cb311ef43b011f.jpg)\
 *Rubin's high risk, high reward strategy paid off for him in the Limited rounds.*
 
 Many competitors strictly avoid colorful cards that early, preferring to maximize the opportunity to play every card they draft. Rubin turns that assumption on its head. "Having powerful cards is going to pay off, even if it's risky," he said. "You're going to get some amount of wins back being aggressive. Not in terms of aggressive deck, but the decision to play 16 lands or slam a gold card early in the draft, which are things you wouldn't normally do. It's a power level thing. Taking a gold card early is like 'My deck is going to be more powerful.' It's high risk, high reward in a way but it doesn't mean you're losing the game otherwise. You just want to be ahead of your opponent. You're both high level players and if it's going to come down to one powerful effect winning a game, it matters. The deck itself is going to be more powerful even if it's less consistent."
@@ -84,7 +84,7 @@ For nearly everyone you'd talk to in the field, getting as many drafts in as pos
 
 "Back before Grand Prix Vegas I was in a spot where I thought I'd make Worlds based on the Pro Points I already had," Manfield explained. "I got in a bunch of *Modern Masters 2015 Edition* drafts knowing later down the line having a good understanding would benefit. Constructed formats change so much I wanted to focus on just Constructed this past week leading up."
 
-![](http://media.wizards.com/2015/events/2015wc/start_manfield_draft.jpg)  
+![](https://i.ormos.uk/83/50/8350be94cb56aa632749cdc21b4e7e059f81ca0e963bd1e4bb6df47020d82f8f.jpg)\
 *Seth Manfield was a juggernaut not just in booster drafts, but in all formats this weekend.*
 
 As part of the quartet that Steve Rubin worked with, the testing methods matched up. "I did three drafts then we talked through all card choices. I had done 30 before," Manfield said, referring to *Modern Masters 2015 Edition*. "I really wanted to be green, and green-white was my favorite deck."

@@ -58,7 +58,7 @@ Portugal's Marcio Carvalho had made the Top 8 of nine Grand Prix, most of them i
 
 Carvalho had been successful in many different Limited environments over the years, and he argued that this one differs from a lot of them, especially in one aspect. “The set is really interesting, and I think the key to it is synergy rather than power. I think people focus too much on power and that the best decks will always be the two-colored decks where all the cards play well together,” he said.
 
-![](http://media.wizards.com/2015/events/gputr15/format_feature_1.jpg)
+![](https://i.ormos.uk/c0/14/c0142dfceaaf99fb08e6f34bc91dd6c99254e360d7931384f0ebd58179668272.jpg)
 
 “I favor Green/White Tokens, which is what I drafted in my first draft today. But I also like White/Black Spirits. I don't like Affinity which I think is sort of a trap in the format. And when it comes to colors I think that green, white, and maybe red are the strongest. Blue is probably the weakest.”
 
@@ -79,7 +79,7 @@ Like Carvalho, he favored synergy over power and also mentioned green/white as o
 
 As for his overall impression of the draft format, Jůza said, “ I think it's a good format. Even better than last time when the original Modern Masters was around. I feel like the archetypes were more narrow then. Now you can do different things with some of them. If you first pick a [Kozilek's Predator](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Predator) for example there are three different archetypes you can go into.”
 
-![](http://media.wizards.com/2015/events/gputr15/format_feature_2.jpg)
+![](https://i.ormos.uk/3d/c5/3dc592d6f838eb445d9aa81acacff4ed1eccc5bb340b1cd5f9da0ca6890d4093.jpg)
 
 Martin Jůza might be the perfect example of someone who tends to learn the ins and outs of a format before most people, and then teaches others who then teach more people. That way the canon of the draft format is created. He believed that many people might be doing their first drafts with Modern Masters 2015 Edition this weekend, and, like he himself at first, would be tempted by impressive-looking cards like [Rusted Relic](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rusted+Relic) and would take those over seemingly weaker cards like [Kozilek's Predator](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Predator), which might be a better pick if you really like green. Which Jůza did.“I think green is the best color by far. In normal formats, like Dragons of Tarkir/Fate Reforged, there were few removal spells that weren't red or black, so you wanted to be one of those two colors and had to take removal highly. In this set, there are tons of removal spells spread out over many colors, so you can easily get removal late in the draft. And with a green-based deck you can also splash whichever color you need if you're lacking removal.”
 

@@ -152,7 +152,7 @@ M*irrodin Besieged* is upon us! Make sure to check the Prerelease schedules at y
 
 Pauper is a wide-open format. There is a metagame, but playing a deck of your own design can be both fun and profitable. I love the ability to emulate my favorite decks from years past by recreating them with new and innovative card choices, which, of course, are strictly commons. This makes Pauper the perfect format for Building on a Budget. Without a large investment, we can play a deck full of our favorite commons against a huge variety of competitive decks. There is a steady stream of two-person tournaments firing on **Magic Online**. If you are looking for a cheap way to play competitive **Magic**, look no further than Pauper. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_flametounge.jpg) 
+![](https://i.ormos.uk/2d/fc/2dfc92dc5f01981e4b54c299a1c04a2c51763ab602a094388898bb7fbff159bf.jpg)
 
   
 
@@ -219,7 +219,7 @@ I spoke at length with Steve this past weekend. When I asked for a suggestion fo
 
 At its core, Steve's old Standard deck was about three things: countermagic, card advantage, and efficient creatures. Steve had no problem transferring this principle to Pauper. Lets take a look at the cards we want to play in this deck.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_theCardsHeader.jpg) 
+![](https://i.ormos.uk/70/cb/70cba2f90cc4d4ee2a112434d7ab777946e58e4b0a29b2bd9d8a31535ad453fa.jpg)
 
   
 
@@ -229,7 +229,7 @@ At its core, Steve's old Standard deck was about three things: countermagic, car
 
  **Basking Rootwalla:** After the two previous cards, it is pretty clear that the deck would be lost without this little lizard. In aggressive match ups, it can be discarded to Wild Mongrel after attackers have been declared to be a 3/3 blocker, which is large enough to trump most creatures in Pauper. In control match ups, it is often discarded to Looter *il*-Kor for a free card or played during your opponents end step as a surprise attacker. It makes the deck tick, and although Wild Mongrel and Basking Rootwalla are the only green cards in the deck, they more than justify playing a third color. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_theCardsCross1.jpg) 
+![](https://i.ormos.uk/1d/ec/1dececb4e9266cb1b19997bbc5a232b203fbc60032be1dc23bae2bcb9fbab5e2.jpg)
 
   
 
@@ -239,7 +239,7 @@ At its core, Steve's old Standard deck was about three things: countermagic, car
 
  **Negate:** Not much to be said here. Our mana does not allow us to play Counterspell so Negate becomes the next best option. Steve has tried Rune Snag and Mana Leak as replacements, but he keeps coming back. Hard counters are at a premium in Pauper; according to Steve, it's much more important for the card to have relevance in the late game than to have the ability to counter a random spell. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_theCardsCross2.jpg) 
+![](https://i.ormos.uk/fe/93/fe937d2207639d78add0bc04564c394f41f8627cef29478e70f14ad0756df272.jpg)
 
   
 
@@ -251,7 +251,7 @@ At its core, Steve's old Standard deck was about three things: countermagic, car
 
  **Firebolt:** Against decks that play lots of small creatures, you can Firebolt early to stay alive and flash it back to seal the deal later on. Like many of the cards in the deck, it is a two for one, and there are tons of creatures played in Pauper that die to it.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_theCardsCross3.jpg) 
+![](https://i.ormos.uk/82/6d/826d93fd53c1c772ddd852008f0e9b00453dbb1d89544527ed40e7fa2f9fdd67.jpg)
 
   
 
@@ -263,7 +263,7 @@ At its core, Steve's old Standard deck was about three things: countermagic, car
 
  **Terramorphic Expanse / Evolving Wilds:** Having one of these in your opening hand is great. The mana fixing is a welcome addition in a three-color Pauper deck. Common fetches also thin out our deck, meaning that in the late game you always draw more spells to keep your hand full. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_theCardsSideboard.jpg) 
+![](https://i.ormos.uk/19/19/19190f9ec0ef8d4c4f5cc1a00a5623368c40575679ac8090839fc00d80943a0b.jpg)
 
   
 
@@ -346,7 +346,7 @@ I was especially excited about this Sideboard. Sure, it's 4-4-4-3, but look at t
 
 Cards that didn't make the cut:
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_3Cards1.jpg) 
+![](https://i.ormos.uk/5e/e7/5ee7989078cbfc32c5fd9c6a1f3c0d3cd04be364fcf950bd6bdad0cd0db581dc.jpg)
 
   
 
@@ -360,7 +360,7 @@ Although the deck is very powerful, it's also very hard to play. One of the most
 
 When given the option, you should use Terramorphic Expanse to fetch a Mountain on turn one. This way, you have the option of using a burn spell on your opponent's creature before playing a *Ravnica* bounce land. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_looter.jpg) 
+![](https://i.ormos.uk/8d/11/8d1118007e4c3052368423297c13be7aaf57025a6b2b3b08ea89df6782584487.jpg)
 
   
 
@@ -370,16 +370,16 @@ You would rather lead with Looter *il*-Kor than any other creature if your oppon
 
 One of the deck's major strengths is its ability to kill out of nowhere. Opponents will often tap out, expecting that a single hit from Wild Mongrel is not excessively dangerous. Our burn spells and Deep Analysis let us alpha strike people for lethal damage with surprisingly high frequency. A simple hand of Lightning Bolt, Basking Rootwalla, Deep Analysis, has the potential to do 12 damage with a Mongrel and some lands on the battlefield. Mongrel is very difficult to block, so opponents often run out of threats and the Mongrel gets to steal the show. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_wild.jpg) 
+![](https://i.ormos.uk/58/4a/584a08b56ce48f4e8bb62ee44bec9963d76fa8c9c666e58787fd8c8ed6cfcf8a.jpg)
 
   
 
 I played a match with the deck on **Magic Online** to see how things went. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_match1Header.jpg) 
+![](https://i.ormos.uk/f0/f5/f0f5474864fae7afd9d60996542d766aa25433cf54acb549dc8f9c5000b30b70.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab127_jackal.jpg)
+ ![](https://i.ormos.uk/26/d4/26d42daf9ef5b167b0b891c879550e68f9365ce41da7964a4ad9871a1bcb9f64.jpg)
 
 I won the die roll and kept Terramorphic Expanse, Simic Growth Chamber, Wild Mongrel, Firebolt, Burst Lightning, Exclude, Basking Rootwalla. I played my Terramorphic Expanse and passed the turn. My opponent led with Jackal Familiar and passed the turn back. I popped my Terramorphic Expanse and found a red source. I drew an Island, cast Firebolt targeting the Familiar, played my Growth Chamber, and passed the turn. My opponent played another Mountain and cast Mogg War Marshal before passing the turn back. I drew a Forest, played my Mountain, cast Wild Mongrel, and passed the turn back to my opponent. My opponent elected not to pay the echo cost on Mogg War Marshal, instead, casting a Goblin Cohort and followed it up with a Goblin Bushwhacker. I cast Burst Lightning on the Goblin Cohort. I blocked the Mogg War Marshal's token with my Wild Mongrel. I discarded an Island to give my pup +1/+1. I take 4 and it's my turn. I drew a Looter *il*-Kor, played my land, cast my Looter, and passed the turn. My opponent played a fourth land, cast another Mogg War Marshal, and followed it up with another Bushwhacker. 
 
@@ -395,7 +395,7 @@ I drew another Firebolt on my turn and decided it was time to go on the offensiv
 ![](https://i.ormos.uk/d8/a0/d8a05e1e41aba7a9bdd6f9d071fc211f7d31a9e8b526cd6780626873bbf89484.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab127_sledder.jpg)
+ ![](https://i.ormos.uk/f3/8f/f38fca2e863731f72793d2b9b2d67084626f9f848dd8d8d64c1a255a5060396e.jpg)
 
 I kept Mountain, Forest, Gruul Turf, Wild Mongrel, Firebolt, Basking Rootwalla, Hydroblast. 
 
@@ -404,7 +404,7 @@ My opponent led with a Goblin Sledder and passed the turn. I played a Mountain, 
 ![](https://i.ormos.uk/f7/57/f757a6f8c45d14275f33ea9884f94e8a6389b88f07f935193cec9c81f6e037cc.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab127_bushwhacker.jpg)
+ ![](https://i.ormos.uk/4b/d0/4bd0c654e3c6d9cf7f9d1bd309f5cc885630311dc4e789bec71eeb3d843b134c.jpg)
 
 I kept Mountain, Gruul Turf, Lightning Bolt, Burst Lightning, Wild Mongrel, Basking Rootwalla, Basking Rootwalla. I played my Mountain and passed the turn. My opponent cast a Goblin Cohort and passed back. I cast Burst Lightning targeting the Cohort on the end step. I draw Izzet Boilerworks, play my Gruul Turf, and passed the turn back to my opponent. My opponent cast a Mogg Flunkies and passed the turn. I drew a Mulldrifter, cast Wild Mongrel, played my Mountain, and passed the turn. My opponent cast a Lightning Bolt targeting my Wild Mongrel. 
 

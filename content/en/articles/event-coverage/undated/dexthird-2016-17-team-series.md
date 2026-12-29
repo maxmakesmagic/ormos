@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/dex_third.jpg)
+![](https://i.ormos.uk/29/f2/29f27c611bd2f077803bd7cf877aea91c14e426725e43f2798b8cbcf994d7bad.jpg)
 
 DEXThird features a spread of experience levels from Latin America, and represents a split of countries: three each from Chile and Brazil.
 

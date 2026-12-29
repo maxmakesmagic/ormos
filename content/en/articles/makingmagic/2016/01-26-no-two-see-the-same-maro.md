@@ -127,37 +127,37 @@ I will often get into discussions with people. Note that if you want to see all 
 
 I also like making jokes—some of which are puns, so be forewarned. There are a lot of Wizards people on Twitter, so there's a bunch of me interacting with them, mostly light banter. I will also, at times, give out very cryptic teasers, some of which will lead to Reddit posts.
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125bergeot.png)Helene Bergeot](https://twitter.com/HeleneBergeot)
+[![](https://i.ormos.uk/10/01/10019ffd2dc471d39448f112f0de985e87a60205f46a318eac55c8435d0982e7.png)Helene Bergeot](https://twitter.com/HeleneBergeot)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125jarrett.png)](https://twitter.com/TrickMTG)[Trick Jarrett](https://twitter.com/TrickMTG)
+[![](https://i.ormos.uk/71/e8/71e82cec48f25ec28bd03a48e9fcec386ec49fb2520d72e5d531ee21693c845b.png)](https://twitter.com/TrickMTG)[Trick Jarrett](https://twitter.com/TrickMTG)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125rasmussen.png)](https://twitter.com/blakepr)[Blake Rasmussen](https://twitter.com/blakepr)
+[![](https://i.ormos.uk/6e/23/6e238e26144312de0797b8b8f4c2852b9e3ef7d830715a567b6199963db7efe9.png)](https://twitter.com/blakepr)[Blake Rasmussen](https://twitter.com/blakepr)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125tabak.png)](https://twitter.com/TabakRules)[Matt Tabak](https://twitter.com/TabakRules)
+[![](https://i.ormos.uk/c7/9c/c79c183a5e916e3197911862bfca8c9757f46dad8a5df085dbfd16d1c2ffd7ea.png)](https://twitter.com/TabakRules)[Matt Tabak](https://twitter.com/TabakRules)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125verhey.png)](https://twitter.com/GavinVerhey)[Gavin Verhey](https://twitter.com/GavinVerhey)
+[![](https://i.ormos.uk/6a/af/6aaf366f5660c155f7dcdfc17b46d33a8c8aa2e5bff1219ad32ccb811e1cd394.png)](https://twitter.com/GavinVerhey)[Gavin Verhey](https://twitter.com/GavinVerhey)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125forsythe.png)](https://twitter.com/mtgaaron)[Aaron Forsythe](https://twitter.com/mtgaaron)
+[![](https://i.ormos.uk/a5/c0/a5c0d0579bafb76de86d05d4d8108b6685b8f053dc2dc43603b939f055f12876.png)](https://twitter.com/mtgaaron)[Aaron Forsythe](https://twitter.com/mtgaaron)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125beyer.png)](https://twitter.com/omnidoug)[Doug Beyer](https://twitter.com/omnidoug)
+[![](https://i.ormos.uk/31/2c/312c58b533249610f1fa370d737c0a5483f7163a1d264017813cc0108557a5ff.png)](https://twitter.com/omnidoug)[Doug Beyer](https://twitter.com/omnidoug)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125chase.png)](https://twitter.com/elainechase)[Elaine Chase](https://twitter.com/elainechase)
+[![](https://i.ormos.uk/f9/58/f95852537545cd13fa8a9704dca8d7ca667848f58dbe644108f887d40457df23.png)](https://twitter.com/elainechase)[Elaine Chase](https://twitter.com/elainechase)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125duke.png)](https://twitter.com/mtg_ianduke)[Ian Duke](https://twitter.com/mtg_ianduke)
+[![](https://i.ormos.uk/ff/f1/fff10684fe2028c73affa1cc24af788289b8c68b3155b285bf736dee7c8e7fdc.png)](https://twitter.com/mtg_ianduke)[Ian Duke](https://twitter.com/mtg_ianduke)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125fleischer.png)](https://twitter.com/EthanFleischer)[Ethan Fleischer](https://twitter.com/EthanFleischer)
+[![](https://i.ormos.uk/6b/24/6b246716a80225db29d904119ad09b8a5791208834981c545ee39555499b99d7.png)](https://twitter.com/EthanFleischer)[Ethan Fleischer](https://twitter.com/EthanFleischer)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125humperys.png)](https://twitter.com/Grumpherys)[David Humpherys](https://twitter.com/Grumpherys)
+[![](https://i.ormos.uk/a4/4a/a44a7745a2a68872a56df28c185b157f25ea112d1b9d162e9336d8fd6d60ac99.png)](https://twitter.com/Grumpherys)[David Humpherys](https://twitter.com/Grumpherys)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125stoddard.png)](https://twitter.com/samstod)[Sam Stoddard](https://twitter.com/samstod)
+[![](https://i.ormos.uk/f3/ef/f3ef542e5ad123c36afdf99950eee379609dec90182dabb49bebff4083f04314.png)](https://twitter.com/samstod)[Sam Stoddard](https://twitter.com/samstod)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125digges.png)](https://twitter.com/kellydigges)[Kelly Digges](https://twitter.com/kellydigges)
+[![](https://i.ormos.uk/6d/8f/6d8f18c4c6bab3308de5ea4cc495761bf334e7594f3daa6ca6252e9a9088555c.png)](https://twitter.com/kellydigges)[Kelly Digges](https://twitter.com/kellydigges)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125sharpe.png)](https://twitter.com/mtg_lee)[Lee Sharpe](https://twitter.com/mtg_lee)
+[![](https://i.ormos.uk/3a/d8/3ad88a10a029c19bcb285af3ea51e7ec93adbde7b831ef96cb9861253ab6087d.png)](https://twitter.com/mtg_lee)[Lee Sharpe](https://twitter.com/mtg_lee)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125wollpert.png)Worth Wollpert](https://twitter.com/mtgworth)
+[![](https://i.ormos.uk/64/df/64dff709e25b5772751e950374c073c99e4721ad032b4e9cff111b575e139f36.png)Worth Wollpert](https://twitter.com/mtgworth)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125help.png)](https://twitter.com/wizards_help)[Wizards\_help](https://twitter.com/wizards_help)
+[![](https://i.ormos.uk/6c/ac/6caca53266b45ca445536586e2efcbab00f3a0b2858aa4c5631a4d76b4187690.png)](https://twitter.com/wizards_help)[Wizards\_help](https://twitter.com/wizards_help)
 
 I answer questions, although nowhere near as many as I do on my blog (more on that soon). The questions I'm most likely to answer here are ones that don't require much explanation, as I only get 140 characters. Because of the nature of Twitter, I do not see everything—but I do read all of my mentions. Asking me a question is in no way a guarantee you'll get an answer, though.
 
@@ -201,15 +201,15 @@ I started answering questions, and that begot more questions (and a name change 
 
 Anything is fair game on my blog. People ask me all sorts of things, mostly about *Magic*. (I have showed pictures of my toaster on my blog.) I explain why we do things we do. I handle both praise and criticism. I talk a lot about the color pie as it's an area of expertise, and people love having me take pop culture characters and identify their color. I talk a lot of game design. I field questions about many other things, many of which I steer towards other Tumblr blogs by other Wizards people.
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125verhey.png)](http://gavinverhey.tumblr.com/)[Gavin Verhey](http://gavinverhey.tumblr.com/)
+[![](https://i.ormos.uk/6a/af/6aaf366f5660c155f7dcdfc17b46d33a8c8aa2e5bff1219ad32ccb811e1cd394.png)](http://gavinverhey.tumblr.com/)[Gavin Verhey](http://gavinverhey.tumblr.com/)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125tabak.png)](http://tabakrules.tumblr.com/)[Matt Tabak](http://tabakrules.tumblr.com/)
+[![](https://i.ormos.uk/c7/9c/c79c183a5e916e3197911862bfca8c9757f46dad8a5df085dbfd16d1c2ffd7ea.png)](http://tabakrules.tumblr.com/)[Matt Tabak](http://tabakrules.tumblr.com/)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125beyer.png)](http://dougbeyermtg.tumblr.com/)[Doug Beyer](http://dougbeyermtg.tumblr.com/)
+[![](https://i.ormos.uk/31/2c/312c58b533249610f1fa370d737c0a5483f7163a1d264017813cc0108557a5ff.png)](http://dougbeyermtg.tumblr.com/)[Doug Beyer](http://dougbeyermtg.tumblr.com/)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125tumblr.png)](http://wizardsmagic.tumblr.com/)[Official *Magic* Tumblr](http://wizardsmagic.tumblr.com/)
+[![](https://i.ormos.uk/12/f8/12f865331e6d99ccbc8342de55c478c010e2594331992eebf231b3565527fb1b.png)](http://wizardsmagic.tumblr.com/)[Official *Magic* Tumblr](http://wizardsmagic.tumblr.com/)
 
-[![](http://media.wizards.com/2016/images/daily/mm_20151125tumblr.png)](http://wizardsmagic.tumblr.com/)[Official *Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/)
+[![](https://i.ormos.uk/12/f8/12f865331e6d99ccbc8342de55c478c010e2594331992eebf231b3565527fb1b.png)](http://wizardsmagic.tumblr.com/)[Official *Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/)
 
 I also have a lot of fun with the blog. I will do whole days that have a theme. On my 20th anniversary at Wizards, for example, I answered all the questions as if I was the 1995 version of me that had just started the job. I've had days where I answered as if I was an AI. I let both my evil twin and my robot answer questions from time to time. I'll play games, like where I have readers (who I call "Question Marks") submit two mechanics, and I'll say which one I think we're more likely to reprint.
 
@@ -237,7 +237,7 @@ I walked away from that talk pumped with the idea of doing a podcast. I enjoy au
 
 I had one small problem, though. I had no time. I'm so busy at work that I wasn't sure I could find a half-hour block each week to record it. And then the thunderbolt struck. I wanted a podcast that lasted about the amount of time I drove to work. I wasn't doing anything while driving to work. It was a half-hour I had free. I didn't tell anyone about the idea. I just tried it one day while driving to work. It turned out well, so I recorded a few more. Once I had about eight, I went to our media person and asked if they cared if I posted it on my blog. No, they said, they wanted to make it an official Wizards podcast, and I could link to it from my blog.
 
-![](http://media.wizards.com/2016/images/daily/MM20160125_Atog-Conference.jpg)
+![](https://i.ormos.uk/42/b3/42b3bf646940f0e3cac22d2499b45343d1f8d456c243ff0309944c223d16f254.jpg)
 
 From there my podcast has exploded. Drive to Work's short running time proved to be a big hit, and it's become one of the most listened-to *Magic* podcasts. In the beginning, I posted one a week, but I got so far ahead that I started posting two to catch up. I then realized I wasn't catching up and made two podcasts per week the standard.
 
@@ -276,7 +276,7 @@ So, here's how Head-to-Head works. Over three weeks of weekdays, I run a single-
 
 I also have a little extra fun part I do with R&D. Before each Head-to-Head starts, I hand out the bracket to all of R&D and let them predict what the outcome is going to be. I grade it with one point for each round-of-sixteen win predicted correctly, two points for each quarterfinal round, four points for each semifinal, and eight points for predicting the winner (32 points total). The R&D person who has the highest score earns bragging rights, is announced on my Twitter feed, and gets a special bragging trophy that they get to keep until someone else wins and takes it from them. I post each bracket at the beginning, so all of you can play along at home, too (although you have to score yourselves—be honest).
 
-![](http://media.wizards.com/2016/images/daily/MM20160125_head2head.png)  
+![](https://i.ormos.uk/ee/17/ee17091508804b7d69ec3e4bda37b6e32040d9d8495f339c4c75134ee4efee18.png)\
 *Disclaimer: Trophy will not brag FOR you.*
 
 Head-to-Head runs every weekday, all 52 weeks of the year, on my [Twitter](http://www.twitter.com/maro254). In order to see the vote total, you have to vote. I hashtag it [#mtghth](https://twitter.com/hashtag/mtghth) if you want to follow along with all the comments. Right now the matches are getting between 2,000 and 2,500 votes, and the trend is going up.

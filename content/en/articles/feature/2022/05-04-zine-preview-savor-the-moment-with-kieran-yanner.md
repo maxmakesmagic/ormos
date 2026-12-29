@@ -71,7 +71,7 @@ render_recovery: []
 ---
 When we revealed our [*Pride Across the Multiverse* *Secret Lair* drop](/en/articles/feature/2022/05-02-a-first-look-pride-across-the-multiverse), a "Digital Zine" was also announced. Featuring artist interviews and a story beat starring Saheeli and Huatli, it's a digital magazine crafted in celebration of LGBTQIA2S+ creativity.
 
-![Pride Zine cover image](https://media.wizards.com/2022/images/daily/8sduwebnwe.png)
+![Pride Zine cover image](https://i.ormos.uk/e8/60/e8604296b5a3296304e1289ed5c1de046ca5e45a2e9b32ac8aadb972a6d2be2a.png)
 
 With [Saheeli and Huatli's story available already](/en/articles/magic-story/2022/05-02-note-for-a-stranger), we wanted to share another part of the zine—this time an interview with Kieran Yanner about creating the artwork for Savor the Moment.
 
@@ -87,7 +87,7 @@ Below is the interview featured in the zine, formatted for DailyMTG. (The way it
 
 "I do."
 
-![Savor the Moment](https://media.wizards.com/2022/images/daily/JcOa9fHmgC08.jpg)
+![Savor the Moment](https://i.ormos.uk/79/48/79484b414f1672924c65f25a3e5bf68889d48daeaf03221c7064dc35032dc6de.jpg)
 
 Savor the Moment | Art by: [Kieran Yanner](https://web.archive.org/web/20220504000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 

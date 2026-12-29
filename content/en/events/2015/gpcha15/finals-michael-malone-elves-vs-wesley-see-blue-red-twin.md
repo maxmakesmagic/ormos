@@ -58,7 +58,7 @@ Both Michael Malone and Wesley See were competing in their first Grand Prix Top 
 
 Malone extensively tested his Elves deck prior to the tournament, but he was competing in his first-ever large Modern event. And while his deck full of small green creatures was also making its first Top 8 appearance, Malone’s run to the finals proved its power.
 
-![](http://media.wizards.com/2015/events/gpcha15/gpcharlotte15_finals-malone.jpg)
+![](https://i.ormos.uk/97/ba/97baa0aac7f0ae57253525bb4b3970418ee9fd664a9f70f9f0a6cf04e3ec8569.jpg)
 
 “It’s a lot better than it looks on paper,” he explained before the match. “I wanted something that was explosive, and this does that.”
 
@@ -69,7 +69,7 @@ Grand Prix Charlotte Head Judge Riccardo Tessitori explained the penalty to the 
   
  Players are always welcome to seek out a judge if they have any concerns about what they should be responsible for in a tournament."
 
-![](http://media.wizards.com/2015/events/gpcha15/gpcharlotte15_finals-see.jpg)
+![](https://i.ormos.uk/9d/48/9d48ce7a9f7ecf892a0e75f9b76145869b7363f37a90461bd06e3a8dbbe6771d.jpg)
 
 **The Games**
 

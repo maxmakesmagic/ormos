@@ -60,7 +60,7 @@ Both players entered this round with perfect scores of 4-0, eager to continue th
 
 Severin had the perfect opening for his deck with [Elvish Mystic](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), [Satyr Wayfinder](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder), and [Sidisi, Brood Tyrant](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) on turn three. But it was Jůza who led the charge with two copies of [Seeker of the Way](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way). When he attacked with both and had one of his prowess creatures double-blocked, the result was a minor blow-out as Jůza had both [Bile Blight](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) to kill Sidisi and [Raise the Alarm](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) to turn his [Seeker](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker)s 4/4.
 
-![](http://media.wizards.com/2014/events/gpsto14/fm5_juza.jpg)
+![](https://i.ormos.uk/e2/2c/e22c7ba7dc1a24b09f701b7317ebb4e4cd415fcf37d8acc78bedef933226a1db.jpg)
 
 *Martin Jůza*
 
@@ -82,7 +82,7 @@ Again, Jůza was able to mount some early pressure with two copies of [Herald of
 
 "I kept two Heralds and five lands," Jůza admitted after the game. "Since flying is so good against you, I thought this would be better than a random six-card hand."
 
-![](http://media.wizards.com/2014/events/gpsto14/fm5_severin.jpg)
+![](https://i.ormos.uk/b6/5e/b65e140915382a99887821835af88c4150205ab3c8a0aefcfd72e002af8faace.jpg)
 
 *Thoralf Severin*
 

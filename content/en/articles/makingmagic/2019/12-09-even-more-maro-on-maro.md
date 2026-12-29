@@ -132,7 +132,7 @@ And when you get these two together? Comedy gold. I started making "Sparks" (my 
 
 I'm also blue and red at my core, and I think that's because I see Chandra and Jace within me. I'm impulsive. I'm inquisitive. I make bad choices for the right reasons. I overthink my decisions. Those two characters just speak to me. Also, they're our two most popular characters, so I know I'm not alone in these feelings, and the Creative team probably can't kill them even though I've said I like them.
 
-![Mark's Top 3 Set Montage](https://media.wizards.com/2019/images/daily/0lUvgAJoYC.jpg)
+![Mark's Top 3 Set Montage](https://i.ormos.uk/9e/a8/9ea8d812a4cd4805b50a1e56515ed4b049a41e2f76872f32caaaae0fec9ec338.jpg)
 
 ***So far, you've led or co-led the design/vision design of 28 sets (at least ones that have been released). If you had to put them in order from what you consider your best work to what you consider your worst, how would you order them?***
 

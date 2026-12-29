@@ -66,7 +66,7 @@ So Braun-Duin took to the air with [Guardian of Tazeem](https://web.archive.org/
 
 Luckily for Braun-Duin, he had been setting up for exactly that. He tapped out to cast [Gruesome Slaughter](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruesome+Slaughter), and the slaughter was plenty gruesome as Braun-Duin's team took out all three of Majors' creatures. That was more than enough to clear the way, and he took the game in the next attack.
 
-**![](http://media.wizards.com/2015/events/gpatl15/gpatl15_atw-bbd.jpg)**  
+**![](https://i.ormos.uk/85/58/8558f81ca22317d076f5d70cf77a79979e8936aff1553a3314fa4912674e4818.jpg)**\
 *Brian Braun-Duin has been on quite the hot streak recently, cashing in five of his last seven Grand Prix. With a win in Round 12, he would be well on his way to doing so again.*
 
 As they sideboarded for the second game, both players settled in for a long one, as the mixture of defensive spells and removal spells in blue and black typically led to. The game didn't disappoint, and both players traded early creatures before trying to get ahead on cards. It was Braun-Duin who led first, awakening [Coastal Discovery](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastal+Discovery) to create a creature and draw cards. Majors was happy to answer back with his own, though he fell to 7 life on the attack.

@@ -78,7 +78,7 @@ render_recovery: []
 
 ## Play *Wilds of Eldraine* Now!
 
-![Wilds of Eldraine logo](https://media.wizards.com/2023/images/daily/en_rN2rFy3zNX13.png) 
+![Wilds of Eldraine logo](https://i.ormos.uk/43/94/439499144b5b3cee8f2877a13ab45ab8b8c8edc48bfee19d8423249717f39796.png)
 
 The new set is here! New cards, avatars, card styles, pets, stickers, lands, Set Mastery rewards, and of course events with *Wilds of Eldraine* cards—there is so much. Also, did you log in to get your Renewal Egg rewards? If not, they're in there just waiting for you claim.
 
@@ -90,7 +90,7 @@ On September 27, 2018, *MTG Arena* began its open beta, offering *Magic* players
 
 Five years have passed, five more formats have been added—including formats unique to the digital game—and millions of players have logged in to enjoy *Magic* in their own individual ways. We want to commemorate this journey with you all, so we're throwing a little celebration with cool stuff over the next couple of weeks!
 
-![Celebrate the Harvest card art by Eelis Kyttanen](https://media.wizards.com/2023/images/daily/celebrate.jpg) 
+![Celebrate the Harvest card art by Eelis Kyttanen](https://i.ormos.uk/f3/1e/f31e82a0b2883c3871055c4cecff953618e850461c3cc632db53a7b9cac05a57.jpg)
 
 *   ### State of Formats
 
@@ -98,7 +98,7 @@ Five years have passed, five more formats have been added—including formats un
 
 *   ### Tomorrow: Watch Ian Adams and Chris Kiritz on WeeklyMTG
 
-    [![WeeklyMTG on Septemeber 12 at 10 a.m. PT](http://media.wizards.com/2023/images/daily/weeklymtg_september_12.jpg)](https://www.twitch.tv/magic)
+    [![WeeklyMTG on Septemeber 12 at 10 a.m. PT](https://i.ormos.uk/df/9a/df9a74845cdb5c6ad66a1297cd084ac949a3774742339c8d78384401c01305ee.jpg)](https://www.twitch.tv/magic)
 
     WeeklyMTG will host *MTG Arena* team members Ian Adams and Chris Kiritz tomorrow, September 12, beginning at 10 a.m. PT (17:00 UTC) for a discussion of *MTG Arena* turning five years old and a look ahead at what's in store. [Tune in to twitch.tv/magic tomorrow](https://www.twitch.tv/magic) at 10 a.m.!
 
@@ -112,19 +112,19 @@ Five years have passed, five more formats have been added—including formats un
 
 ## Arena Open: *Wilds of Eldraine*
 
-[![Arena Open: Wilds of Eldraine showing a withered hand touching a skull with pale mist rising out of it—Necropotence alt art](http://media.wizards.com/2023/images/daily/1200x628_arenaopen_woe.jpg)](https://web.archive.org/web/20230911000000/https://magic.wizards.com/news/mtg-arena/arena-open-wilds-of-eldraine-september-16-17) 
+[![Arena Open: Wilds of Eldraine showing a withered hand touching a skull with pale mist rising out of it—Necropotence alt art](https://i.ormos.uk/9b/6d/9b6d171ac4aa0925552d0f2f5028ae60c6cbef61e70133e1b4c8210c6c155ac5.jpg)](https://web.archive.org/web/20230911000000/https://magic.wizards.com/news/mtg-arena/arena-open-wilds-of-eldraine-september-16-17)
 
 *Wilds of Eldraine* is out, and now's the time to build your skills with the new set as we approach [Arena Open: *Wilds of Eldraine*](https://web.archive.org/web/20230911000000/https://magic.wizards.com/news/mtg-arena/arena-open-wilds-of-eldraine-september-16-17), happening this weekend, September 16–17. You won't even need a well-stocked collection to be competitive, because this tournament features Limited formats: Sealed Best-of-One and Best-of-Three on Day 1, and then Traditional Draft (Best-of-Three) on Day 2. All you need is your *Magic* skill to vie for the top prize of $2,000 and an invitation to the October Qualifier Weekend!
 
 Plus, everyone who enters will receive the Talion, the Kindly Lord sleeve!
 
-![Talion, the Kindly Lord sleeve](https://media.wizards.com/2023/images/daily/sleeve_woe_talion-kindly-lord.png) 
+![Talion, the Kindly Lord sleeve](https://i.ormos.uk/c5/d5/c5d530fcf47b1af4d2e0639bf17e921e860f95cde8a6c72c4bf1f7d0fd5272ae.png)
 
 [Check out all the Arena Open details](/en/articles/mtg-arena/2023/09-04-arena-open-wilds-of-eldraine-september-1617) and start practicing in *MTG Arena*'s *Wilds of Eldraine* Limited events now!
 
 ## Claim Up to 4,000 Bonus XP During September
 
-[![September XP WPN and MTG Arena promotion](https://media.wizards.com/2023/images/daily/wpn_september_xp_2.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september) 
+[![September XP WPN and MTG Arena promotion](https://i.ormos.uk/41/76/41762bf378f17b3cade390bf4a88c94e0fe488c931e2043006bece6f14c34f11.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september)
 
 We're almost halfway through September now—have you played in *Magic* event at a local Wizards Play Network game store yet? If you haven't yet, you're leaving as much as 4,000 XP just sitting on the metaphoric gaming table!
 
@@ -217,9 +217,9 @@ The September 2023 Ranked Season begins August 31 at 12:05 p.m. PT and ends Sept
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 
-![Ego Drain card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_ego_drain.png) 
+![Ego Drain card style](https://i.ormos.uk/17/97/17971114f5b38dfc43a9b0a5583bd265d99dceda6b668ea3383f47deeb41689b.png)
 
-![Regal Bunnicorn card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_regal_bunnicorn.png) 
+![Regal Bunnicorn card style](https://i.ormos.uk/79/97/79976dc29d68eb0868bb94569a32a378b7ffbf0f95d862f9041004f77e6111a7.png)
 
 * * *
 

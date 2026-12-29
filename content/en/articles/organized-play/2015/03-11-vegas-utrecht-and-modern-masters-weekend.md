@@ -104,7 +104,7 @@ TournamentCenter.EU will also be hosting a registration rewards promotion, simil
 
 With the main event nearly 30% sold out, don't wait on preregistering. You can find the latest information in English, German, French, and Italian as well as preregistration deals on the [TournamentCenter.EU web site](http://tournamentcenter.eu/news).
 
-![](http://media.wizards.com/2015/images/daily/cardart_fNqZi5W8KV.jpg)
+![](https://i.ormos.uk/0b/4a/0b4a4da63df14b3187c5a8cab6b210b6fa478fc251eb56bb6ae2bf5ac0211ec7.jpg)
 
 [Tarmogoyf](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) | Art by [Ryan Barger](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5BRyan%5D+%5BBarger%5D)
 
@@ -122,7 +122,7 @@ Modern Masters Weekend is going to be one of the game's biggest moments. Don't m
 
 Last weekend featured two GPs: one Limited in England, the other Standard and on the East Coast of the United States.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Liverpool-Black%202.png)
+![](https://i.ormos.uk/d3/2e/d32e0d9f8dab6b3ba0cea80380f7dfb7415364f28854d7e059ee04ceadfd8517.png)
 
 Let's start with Grand Prix Liverpool. As ChannelFireball's first European Grand Prix, there were plenty of CFB's celebrities and pro line-up who made the trek to Liverpool for some *Fate Reforged*/*Khans of Tarkir* Limited. Appearances from Hall of Famer Luis "Sure Wish I Opened a [Citadel Siege](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citadel+Siege)" Scott-Vargas and company aside, the main event brought in 1,772 players from multiple continents.
 
@@ -140,7 +140,7 @@ In the end, Martin Dang of Denmark followed up his success in the *Magic Online*
 
 [Top 8 Draft Decks](https://web.archive.org/web/20160505065954/http://magic.wizards.com/en/events/coverage/gpliv15/top-8-decklists-2015-03-08)
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Miami-Black%202.png)
+![](https://i.ormos.uk/9f/38/9f388cc4b695cf1f27db1b75ff6d1182b9521aee3d4857306551b528d3c7025e.png)
 
 Meanwhile, [StarCityGames](http://www.starcitygames.com/) played host to Grand Prix Miami, a main event which showcased a Standard format that has continued to evolve week after week. The big story out of this weekend was Green-White Devotion, a brand new archetype spurred off Samuel Black's appreciation for the power of [Mastery of the Unseen](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen).
 

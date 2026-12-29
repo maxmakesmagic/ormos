@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Musashos_Team.jpg)
+![](https://i.ormos.uk/39/cf/39cf7cb4b30416e774f70d995e2299aad86237259047206bb28f3c2d82abd405.jpg)
 
 A team made up entirely of Spanish players, including Pro Tour *Fate Reforged* Champion Antonio Del Moral Léon, Musashos is looking to kick off their 2017–18 season by defending their home turf in Bilbao.
 

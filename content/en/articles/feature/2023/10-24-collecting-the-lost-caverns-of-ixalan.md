@@ -65,22 +65,22 @@ render_recovery: []
 
 Take a journey into the depths of Ixalan and experience the plane like never before!
 
-![The Lost Caverns of Ixalan Key Art](https://media.wizards.com/2023/images/daily/5UK4owRxnQy.jpg)
+![The Lost Caverns of Ixalan Key Art](https://i.ormos.uk/b2/21/b221856360acbc68fafab7940b7778c3db60d50081f11cdc556d401ada8920b3.jpg)
 
 Art by: [Anna Podedworna](https://web.archive.org/web/20231024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anna%20Podedworna%22])
 
 ## *The Lost Caverns of Ixalan* Set Details
 
-![The Lost Caverns of Ixalan Set Logo](https://media.wizards.com/2023/images/daily/en_3IDr80rFP5G.png)
+![The Lost Caverns of Ixalan Set Logo](https://i.ormos.uk/e1/3c/e13c8a8ceb285a2c735fcb4bbf83e434b18b35f7f607b2538d51d599c91c3f8d.png)
 
-![The Lost Caverns of Ixalan Set Symbol](https://media.wizards.com/2023/images/daily/0FjPUcJNI0G.png)
+![The Lost Caverns of Ixalan Set Symbol](https://i.ormos.uk/3c/98/3c9849b24f0964279334d333d9b59f92c396a690adc54bd8d9663d983033a41f.png)
 
 *The Lost Caverns of Ixalan*
 
-![The Lost Caverns of Ixalan Commander Set Symbol](https://media.wizards.com/2023/images/daily/uxnCZObZcJN.png)  
+![The Lost Caverns of Ixalan Commander Set Symbol](https://i.ormos.uk/bf/80/bf80d12de22acf1d66da91fdefcba2da485bdd1efabd7b82ba20391137333f6a.png)\
  *The Lost Caverns of Ixalan* Commander
 
-![Special Guests Set Symbol](https://media.wizards.com/2023/images/daily/mfXfUbpcYYQ.png)  
+![Special Guests Set Symbol](https://i.ormos.uk/f6/50/f65068babc2abaf06607a95f0b4e082b0bd0eebd0fb2488e3973543297348899.png)\
  *Special Guests*
 
 ***The Lost Caverns of Ixalan* Set Code**: LCI
@@ -131,7 +131,7 @@ Art by: [Anna Podedworna](https://web.archive.org/web/20231024000000/https://gat
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20231024000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/kzrtUOtFm)
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20231024000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/kzrtUOtFm)
 
 You can preorder *The Lost Caverns of Ixalan* now through [your local game store](https://web.archive.org/web/20231024000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/kzrtUOtFm), and elsewhere *Magic* products are sold.
 
@@ -141,7 +141,7 @@ As the last, but certainly not least, tentpole booster release of *Magic*'s 30th
 
 The set takes inspiration from *Magic*'s 30 years of history to deliver a new experience on a familiar plane, reprint several very iconic cards for our players around the world, and introduce a *Universes Beyond* release 65 million years in the making!
 
-![Where Can I Find It?](https://media.wizards.com/2023/images/daily/en_sxJXWePNre38.jpg)
+![Where Can I Find It?](https://i.ormos.uk/52/a4/52a4cbf6e792bc64cd036a83c14f7700bd1c3d0963a0d5660a67d0c4912d933d.jpg)
 
 ### Full-Art Core Lands
 
@@ -293,7 +293,7 @@ Future iterations of the *Special Guests* program may vary in execution.
 
 ### *Jurassic World™ Collection*
 
-![Jurassic World Collection Set Symbol](https://media.wizards.com/2023/images/daily/mTISbaSWJBQ.png)
+![Jurassic World Collection Set Symbol](https://i.ormos.uk/c7/fb/c7fb86aa678118d914871bd9c28d53edf46aba711d03ab2f374256a6e2ef36c6.png)
 
 *Jurassic World Collection*
 
@@ -395,11 +395,11 @@ Visit [your local WPN game store](https://web.archive.org/web/20231024000000/htt
 
 ### *The Lost Caverns of Ixalan* Draft Boosters
 
-![The Lost Caverns of Ixalan Draft Booster Display](https://media.wizards.com/2023/images/daily/en_BPwC9oRSH3n.png)
+![The Lost Caverns of Ixalan Draft Booster Display](https://i.ormos.uk/09/30/0930778e3566445baa9c80cd94a13bd8e7c3919321cc6cf974b860d0ccaa5c54.png)
 
 *The Lost Caverns of Ixalan* Draft Booster Display
 
-![The Lost Caverns of Ixalan Draft Booster Breakdown](https://media.wizards.com/2023/images/daily/en_RSZRTHLF4IOo.jpg)
+![The Lost Caverns of Ixalan Draft Booster Breakdown](https://i.ormos.uk/d3/48/d348824281ee820007522da7b374f7d25fc8d3fd4b0a3d6cffabf9426af52133.jpg)
 
 *The Lost Caverns of Ixalan* Draft Boosters each include the following:
 
@@ -415,11 +415,11 @@ Visit [your local WPN game store](https://web.archive.org/web/20231024000000/htt
 
 ### *The Lost Caverns of Ixalan* Set Boosters
 
-![The Lost Caverns of Ixalan Set Booster Display](https://media.wizards.com/2023/images/daily/en_5jX19Z8sVhp.png)
+![The Lost Caverns of Ixalan Set Booster Display](https://i.ormos.uk/36/2e/362e45aba5825d6636b23c137dbcbcdfe4580398f14090c2ae0cb06b2815bb5d.png)
 
 *The Lost Caverns of Ixalan* Set Booster Display
 
-![The Lost Caverns of Ixalan Set Booster Breakdown](https://media.wizards.com/2023/images/daily/en_VYAI0STCyhol.jpg)
+![The Lost Caverns of Ixalan Set Booster Breakdown](https://i.ormos.uk/48/d5/48d55f4a2a41e07688a6f3e2eb41641af168b66aae3c0a499beeed2aa8ea6ed1.jpg)
 
 *The Lost Caverns of Ixalan* Set Boosters each include the following:
 
@@ -438,11 +438,11 @@ Visit [your local WPN game store](https://web.archive.org/web/20231024000000/htt
 
 ### *The Lost Caverns of Ixalan* Collector Boosters
 
-![The Lost Caverns of Ixalan Collector Booster Display](https://media.wizards.com/2023/images/daily/en_FxA6F3AuJBP.png)
+![The Lost Caverns of Ixalan Collector Booster Display](https://i.ormos.uk/2e/ee/2eee929c56f4eb18dd2fb8da24a903dc3a43526c3c74c552c2a43154a534c806.png)
 
 *The Lost Caverns of Ixalan* Collector Booster Display
 
-![The Lost Caverns of Ixalan Collector Booster Breakdown](https://media.wizards.com/2023/images/daily/en_dPxrOSxeN4Hp.jpg)
+![The Lost Caverns of Ixalan Collector Booster Breakdown](https://i.ormos.uk/09/74/0974e0be5860b5566f58c83312fab46763ce9f000dba89a448a432647346dbf6.jpg)
 
 *   4 Traditional foil commons
     *   Can be one of 108 Commons from *The Lost Caverns of Ixalan* main set.
@@ -493,7 +493,7 @@ Visit [your local WPN game store](https://web.archive.org/web/20231024000000/htt
 
 ### *The Lost Caverns of Ixalan* Bundle
 
-![The Lost Caverns of Ixalan Bundle](https://media.wizards.com/2023/images/daily/en_m2uK38ekqxQ.png)
+![The Lost Caverns of Ixalan Bundle](https://i.ormos.uk/a7/e2/a7e25b55c5074a246fb8b3c22f553570d4f489e2604aad0a68fc27537c21fc23.png)
 
 *The Lost Caverns of Ixalan* Bundle
 
@@ -510,7 +510,7 @@ Visit [your local WPN game store](https://web.archive.org/web/20231024000000/htt
 
 ### *The Lost Caverns of Ixalan* Bundle: Gift Edition
 
-![The Lost Caverns of Ixalan Bundle: Gift Edition](https://media.wizards.com/2023/images/daily/hGiVJyT3jCo.png)
+![The Lost Caverns of Ixalan Bundle: Gift Edition](https://i.ormos.uk/f7/01/f701dd1c27a0c3c23b87b9a53a04aab61d10234c1534805087d3c682154cbe33.png)
 
 *The Lost Caverns of Ixalan* Bundle: Gift Edition
 
@@ -526,7 +526,7 @@ Visit [your local WPN game store](https://web.archive.org/web/20231024000000/htt
 
 ### *The Lost Caverns of Ixalan* Prerelease Pack
 
-![The Lost Caverns of Ixalan Prerelease Pack](https://media.wizards.com/2023/images/daily/en_dP44SmzWbMC.png)
+![The Lost Caverns of Ixalan Prerelease Pack](https://i.ormos.uk/1f/40/1f4007677bc3df7b307965d4a961a810e625fabb557e6239f059efc173d31e3f.png)
 
 *The Lost Caverns of Ixalan* Prerelease Pack
 
@@ -539,26 +539,26 @@ Visit [your local WPN game store](https://web.archive.org/web/20231024000000/htt
 
 Looking for a place to join in on a *The Lost Caverns of Ixalan* Prerelease? You can enter the underground at [your local game store](https://web.archive.org/web/20231024000000/https://locator.wizards.com/). Plus, participating in two Prerelease events can net you a promotional pin (while supplies last).
 
-![The Lost Caverns of Ixalan Prerelease Promo Pin Graphic](https://media.wizards.com/2023/images/daily/en_77gagSSglK43.jpg)
+![The Lost Caverns of Ixalan Prerelease Promo Pin Graphic](https://i.ormos.uk/63/8c/638cb790cde927ffa7760b5de4b30acaf3aed30482c59109c69957deadb38cc6.jpg)
 
 See your store for all the details!
 
 ### *The Lost Caverns of Ixalan* Commander Decks
 
-![Ahoy Mateys (Blue-Black-Red)](https://media.wizards.com/2023/images/daily/en_NTJoZlNtjyP.png)
+![Ahoy Mateys (Blue-Black-Red)](https://i.ormos.uk/3e/95/3e9590dda9858852f24536f743673ca8525a3bdbd716a72a5e3b32f35cccd95f.png)
 
 Ahoy Mateys (Blue-Black-Red)
 
-![Blood Rite (White-Black)](https://media.wizards.com/2023/images/daily/en_JBRYmYZLfZU.png)  
+![Blood Rite (White-Black)](https://i.ormos.uk/78/f9/78f9d4f818a9764ce0250c805ace8c6c00fc635569cb7a7dcaf72811ed080a59.png)\
  Blood Rite (White-Black)
 
  
 
-![Explorers of the Deep (Green-Blue)](https://media.wizards.com/2023/images/daily/en_maBBlhD3ioG.png)
+![Explorers of the Deep (Green-Blue)](https://i.ormos.uk/9d/5c/9d5c4a13d866dc00134632955e1997b38df51c5ef264ebad62a7a236fb8a47f1.png)
 
 Explorers of the Deep (Green-Blue)
 
-![Veloci-Ramp-Tor (Red-Green-White)](https://media.wizards.com/2023/images/daily/en_M5ARuzqNxBn.png)  
+![Veloci-Ramp-Tor (Red-Green-White)](https://i.ormos.uk/c1/6e/c16ef444a22867bb32401385996a2f513844647c467071290fc132723f8666c9.png)\
  Veloci-Ramp-Tor (Red-Green-White)
 
  

@@ -71,7 +71,7 @@ Well that's just—just horrifying. I know *Eldritch Moon* and *Shadows over Inn
 
 ![](http://media.wizards.com/2016/images/daily/t3Stzolbsl.png)
 
-![Fiery Temper Promo](http://media.wizards.com/2016/images/daily/c4rd4r7_t3Stzolbsl.jpg)
+![Fiery Temper Promo](https://i.ormos.uk/9b/a8/9ba8c9ed17aa0aff53692ed7b33954fc1366121f6a06a97a006fa9019ba19c46.jpg)
 
 [Fiery Temper](https://web.archive.org/web/20161020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) Promo | Art by [Eric Deschamps](https://web.archive.org/web/20161020000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -81,7 +81,7 @@ If you happened to pick up one of those terrifying [Fiery Temper](https://web.ar
 
 ![](http://media.wizards.com/2016/images/daily/3gU2ll5zKi.png)
 
-![Call the Bloodline Promo](http://media.wizards.com/2016/images/daily/c4rd4r7_3gU2ll5zKi.jpg)
+![Call the Bloodline Promo](https://i.ormos.uk/17/2d/172d55bfb747955cee4783a0b5d053c88bf7edd2b7f37e642cc3576e293204b4.jpg)
 
 [Call the Bloodline](https://web.archive.org/web/20161020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Bloodline) Promo | Art by [Magali Villeneuve](https://web.archive.org/web/20161020000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -91,6 +91,6 @@ Speaking of effective ways to utilize madness, [Noose Constrictor](https://web.a
 
 ![](http://media.wizards.com/2016/images/daily/TDe8fyYeNw.png)
 
-![Noose Constrictor Promo](http://media.wizards.com/2016/images/daily/c4rd4r7_TDe8fyYeNw.jpg)
+![Noose Constrictor Promo](https://i.ormos.uk/b1/62/b16268ac16c1f057c25118282f7333c07c1aa627f9ffd61e858e3e595739afd5.jpg)
 
 [Noose Constrictor](https://web.archive.org/web/20161020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor) Promo | Art by [Kev Walker](https://web.archive.org/web/20161020000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Kev%20Walker%22%5d)

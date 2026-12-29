@@ -72,7 +72,7 @@ Thanks Randy, for everything you've given to the game we all love!
 
 ### 5\. Oliver Tiu clinches Rookie of the Year and Constructed Master
 
-### ![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160807-919.jpg)
+### ![](https://i.ormos.uk/25/7e/257ebda644e921b3808f9bdcb56fb0beb07263db15a555b71e2962c55a2d7bcd.jpg)
 
 As the yearlong journey came to a close, so did the races for Rookie of the Year and Constructed Master. Almost cashing in his first Pro Tour, Platinum pro Oliver Tiu went on to finish 13th, 13th, and 32nd in the next three. Statistically, those are truly absurd numbers for someone so new to the competitive scene.  
   
@@ -86,7 +86,7 @@ As the yearlong journey came to a close, so did the races for Rookie of the Year
 
 ### 4\. Ken Yukuhiro secures victory in the nick of time!
 
-### ![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160806-939.jpg)
+### ![](https://i.ormos.uk/21/27/2127babb7e790641efdd365e1c2783a97d06251acef01a8e050748cf0396088c.jpg)
 
 For the Pro Tour *Avacyn Restored* semifinalist, the path to the Top 8 this weekend was nothing short of nerve-racking and nail-biting. After Round 14, he found himself with his back against the wall, needing to win the final two rounds. As the stakes continued to rise, it could only get tougher on the way up. Matches against both Jan Ksandr and No. 15-ranked Reid Duke in Rounds 15 and 16 went to time. As the five additional turns started to tick down, it appeared that Yukuhiro's run was ending.  
   
@@ -100,7 +100,7 @@ For the Pro Tour *Avacyn Restored* semifinalist, the path to the Top 8 this week
 
 ### 3\. Luis Scott-Vargas Top 8s thrice in a row!
 
-### ![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160806-983.jpg)
+### ![](https://i.ormos.uk/3f/3e/3f3ed8086896a683c3062bf2170dad257b0e1121f6d60b58d1f3a3981a8ef4aa.jpg)
 
 No. 5-ranked Luis Scott-Vargas has just acquired a new nickname.  
   
@@ -113,7 +113,7 @@ No. 5-ranked Luis Scott-Vargas has just acquired a new nickname.
 ### 2\. Owen Turtenwald causes the upset  
   
 
-![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160806-945.jpg)
+![](https://i.ormos.uk/52/41/5241dd96cce701fd50d26652ad85efe4a48db0f52f014d9f57f9a599b320e985.jpg)
 
 Going into this weekend, No. 2-ranked Owen Turtenwald was trailing No. 1-ranked Seth Manfield by 13 Pro Points, a gap that was deemed almost impossible to leapfrog. An X-4 performance wouldn't even be enough, so Turtenwald had no option other than making the Top 8. In addition, he also needed Manfield to crash out entirely, in order to cause the upset and steal both Player of the Year and National Champion titles.
 
@@ -124,7 +124,7 @@ Against all odds, by a combination of sheer determination and impeccable skill, 
 ### 1\. Lucas Blohon wins Pro Tour *Eldritch Moon*!  
   
 
-![](http://media.wizards.com/2016/events/ptemn/m_PTEMN-20160807-836.jpg)
+![](https://i.ormos.uk/d4/89/d489eef5c52ed225ac08bd52002176c24a50ea576109f696f9985b180fe92da4.jpg)
 
 In the quarterfinals, pretty much everyone in the room predicted that Blohon was going to lose his pre-boarded games against Ken Yukuhiro. And he did, simply because of how horrible the matchup was. Despite being two games down, Blohon fought the uphill battle and reversed the unfortunate situation.  
   

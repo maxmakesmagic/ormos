@@ -44,7 +44,7 @@ archive_source:
   sha256: 2587fcf3f273b3194dd35600b53ad7d220100fd6769b4fdd304c99eb36559182
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/tcg/products/bng/EN_BNG_BuyABox_Booster_Display.jpg)
+![](https://i.ormos.uk/11/de/11de2d23261aa72cbc8055e747ff32e36a2e3e015fb6432d41b9de1c287ec036.jpg)
 
 Here's an offer sure to appeal to every player: The first 20 (30 for Advanced locations) people that preorder or purchase a **Magic: The Gathering**® *Born of the Gods*™ booster box in your retail store, will get an Alternate Art Premium **FATED CONFLAGRATION** promo card! But hurry, this offer is limited to **ONLY** the first 20 (or 30) people per store who have either preordered or purchase a full booster box! 
 

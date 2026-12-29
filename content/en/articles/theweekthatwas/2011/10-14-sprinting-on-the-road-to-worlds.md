@@ -79,7 +79,7 @@ render_recovery: []
 ---
 The 2011 Pro Tour season is winding down, with just four Grand Prix weekends—containing five opportunities to play in GPs—remaining before the **Magic: The Gathering** [World Championships](https://web.archive.org/web/20111017100920/http://www.wizards.com/magic/magazine/article.aspx?x=events/magic/worlds) in San Francisco. The race for the title of Player of the Year—the player who amasses the most Pro Points over the course of a single season—will be decided in the sprint from this weekend's [Grand Prix in Brisbane](/en/events/2011/brisbane11/grand-prix-brisbane-event-information) to the final rounds of Worlds—and if it is anything like last year, possibly even beyond, with the potential for a tiebreaker played out in Honolulu at the start of the 2012 season.
 
-[<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="http://media.wizards.com/images/magic/daily/twtw/twtw164_gp.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Click above to see the full schedule.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>](/en/articles/event-coverage/undated/tournaments-and-events-schedule)
+[<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/b2/1f/b21ffc55509dc9f15621ff347642ffce1cea8c1cf8727d9af73a737c203eeba0.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Click above to see the full schedule.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>](/en/articles/event-coverage/undated/tournaments-and-events-schedule)
 
   
 
@@ -119,13 +119,13 @@ Paulo will be looking to dominate the first South American Grand Prix since São
 
 I am not sure which event the Japanese contingent will be attending, but whichever one offers the best travel options back to [Hiroshima](/en/events/2011/hiroshima11/grand-prix-hiroshima-event-information) the following weekend is the likelier answer. I would not be surprised to see Player of the Year contenders Yuuya Watanabe and Shouta Yasooka sit on the sidelines for the weekend of Chile/Amsterdam in order to be fresh and well-rested for the last Japanese GP of the season.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw164_yuuyaShouta.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Yuuya Watanabe and Shouta Yasooka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/52/05/52052f2b45eba1c3474c927865c7e0df0acff464feba6ad50fb3b69b22e1ab8d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Yuuya Watanabe and Shouta Yasooka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 Floridians David Sharfman and Ben Stark—who won the two events at **Magic** Weekend Paris—are wild cards when it comes to GP attendance; it's always a mystery which ones they'll show up for. Sharfman, in his first year of success on the Pro Tour, has not fully embraced the road warrior lifestyle, and Stark has certainly taken off a couple of events, most notably Nationals. Thanks to a Pro Tour title for each of them and some strong GP finishes, either player could parlay a strong Worlds finish into yet another trophy going back to Florida this season.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw164_davidBen.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Sharfman and Ben Stark</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a0/67/a06775a4bd4e35521d1f372d2037ecc9f15b05202d580c7b2bbef36f5c4f435b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Sharfman and Ben Stark</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

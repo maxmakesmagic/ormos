@@ -86,7 +86,7 @@ A quick aside, because this question has popped up numerous times in my social m
 
 Once we committed to all the Eldrazi being colorless, that allowed us to mechanically affect them (both positively and negatively, but more of the former), so "colorless matters" became an important theme of the design. We ended up having some color combinations care more about colorless permanents (black and red) and others care more about colorless spells (blue and red). Cards that cared about colorless cards being cast was where the two areas overlapped.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_HuPs8Pm4bi.jpg)
+![](https://i.ormos.uk/ad/da/adda8afaacea2c3a0d3d2428e772645433644141ee92ac898d81583038ec36f5.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20150914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -102,7 +102,7 @@ The next big hurdle for the Eldrazi was capturing a sense of voraciousness. One 
 
 I really wanted to give Ulamog and his lineage a mechanic that captured this endless hunger. I did not, however, want to bring back annihilator. So the big question was, how can we create something that captures a sense of this world-eating but doesn't just shut down the game? We explored if there was a different way to "eat" permanents, but we kept running into the same problem that destroying permanents becomes very "win more" (an R&D term for a card or mechanic that helps the person who's ahead get further ahead).
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_aMnmBtBpnd.jpg)
+![](https://i.ormos.uk/97/df/97dfc8eb11683511c2250c422124560353dbb8b60503b8c4752a565faf09f28f.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20150914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -118,7 +118,7 @@ The more I examined the issue, the more I realized that what I was trying to kee
 
 When this mechanic was turned over to development, they had a bunch of problems with it—the biggest being the rate at which it grew. It was hard to have scaling effects where the cards didn't quickly get out of control. That's when Erik Lauer, the set's lead designer (and also head developer, my equivalent on the development team), came to me and asked if instead of counting how many cards your opponent had exiled, perhaps we could use them up. What if there was a zone even more removed than exile? What if things could be exiled from exile?
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_rE2LiYuOZm.jpg)
+![](https://i.ormos.uk/79/23/7923eff11c75a6abf74c0b7a7cc02f088ebabd0e7fe80ac248a37cca076e6129.jpg)
 
 [Oblivion Sower](https://web.archive.org/web/20150914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower) | Art by [Jaime Jones](https://web.archive.org/web/20150914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -141,7 +141,7 @@ These four tenets all played out in the design and development of the Zendikari.
 
 **Landfall was coming back.**
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_f5JeO4zHZT.jpg)
+![](https://i.ormos.uk/dc/44/dc442b7f52b53e93dd4cc4a2b38383831ae73ff9834d29734e4e9a7efc333387.jpg)
 
  Art by [Daniel Ljunggren](https://web.archive.org/web/20150914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 

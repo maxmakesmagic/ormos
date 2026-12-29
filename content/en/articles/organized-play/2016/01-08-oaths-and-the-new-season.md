@@ -90,7 +90,7 @@ Community manager Nate Price will be there during the weekend, roaming the room 
 
 But that's just one part of the weekend. All players who compete in the Grand Prix Oakland main event will receive an event-exclusive playmat featuring the art from [Ugin's Insight](https://web.archive.org/web/20160108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%27s+Insight).
 
-![](http://media.wizards.com/2016/images/daily/OP20160108_GPOAK.png)
+![](https://i.ormos.uk/a7/e4/a7e4e66e709dd3541a8f7f0c023ca5a4e8ddff5ff02f2f66fd3d0cde677c73a7.png)
 
 Not able to make it to the Grand Prix this weekend? You're covered! ChannelFireball will be providing live video coverage of the two-day Standard Constructed main event, hosted by Hall of Fame pro Luis Scott-Vargas, Limited Resources host Marshall Sutcliffe, and Hall of Fame pro William "Huey" Jensen. Between-round content will be produced by Athena "[Elantris](http://www.twitch.tv/elantris)" Huey. Live video coverage will also feature a few highlights from Sunday's *Oath of the Gatewatch* world premiere between Top 8 matches!
 
@@ -110,13 +110,13 @@ Of course, each Grand Prix consists of more than the two-day main event, and eac
 
 Select players who preregister for [Grand Prix Mexico City](/en/events/2015/gpmex16/fact-sheet-grand-prix-mexico-city-2016), Latin America's Grand Prix for the weekend, will receive an event-exclusive playmat featuring artwork from *Magic Duels*.
 
-![](http://media.wizards.com/2016/images/daily/OP20160108_GPMEX.png)
+![](https://i.ormos.uk/a4/62/a4620925d7a5b18f12e5c8ee23029391683bf5838b8482172bd834273a80f6bd.png)
 
 Can't make it to Mexico City? Corbin Hosler will be traveling down to report on the stories that come out of that Grand Prix, so check the *Magic* website during the weekend for articles and decklists!
 
 Meanwhile, Asia's *Magic* players will have [Grand Prix Nagoya](/en/events/2015/gpnag16/fact-sheet-grand-prix-nagoya-2016) taking place that same weekend. The first 1,500 players that pre-registered for Grand Prix Nagoya will receive an event-exclusive playmat featuring art from Witness the End.
 
-![](http://media.wizards.com/2016/images/daily/OP20160108_GPNGA.png)
+![](https://i.ormos.uk/4e/02/4e0207ace54837c7d7503f0daa921d1c0921e2c96849f319bb357a78b1b96efe.png)
 
 ![](http://media.wizards.com/2015/ogw_239nCi30ks3/en_Jt4ekawgIy.png)
 
@@ -124,7 +124,7 @@ What sorts of Limited strategies will Asia's teams test at the Grand Prix? Chapm
 
 And finally, in North America, [Vancouver](/en/events/2015/gpvan16/fact-sheet-grand-prix-vancouver-2016) will play the host to the weekend's Limited Grand Prix for players from the United States, Canada, and more. All players who compete in the main event will receive an event-exclusive playmat featuring the art of Kalitas, Traitor of Ghet.
 
-![](http://media.wizards.com/2016/images/daily/OP20160108_GPVAN.png)
+![](https://i.ormos.uk/54/f7/54f780e2ee2fe39c4167cb9e7ee93dc15877f75e454548f18122181cb67102e3.png)
 
 ![](http://media.wizards.com/2015/ogw_239nCi30ks3/en_U9xVjNDw70.png)
 

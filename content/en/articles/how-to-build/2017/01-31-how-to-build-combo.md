@@ -79,7 +79,7 @@ In a *Kaladesh* Draft, for example, I (and many of you too, presumably) assemble
 
 While individually these cards do things that are interesting, together they let me make one-mana Thopter tokens—assuming I kept three energy around to start the sequence—and absolutely run over my opponents.
 
-![](http://media.wizards.com/2017/images/daily/HB20170130_Thopters.png)
+![](https://i.ormos.uk/10/5b/105bd42aa8f02c15d6f5c46f2b25e74981871412e55a67279bfa59732dbb089d.png)
 
 That's what combos are all about.
 

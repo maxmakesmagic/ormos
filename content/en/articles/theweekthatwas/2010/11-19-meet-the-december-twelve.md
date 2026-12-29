@@ -121,7 +121,7 @@ For almost all of the hundreds upon hundreds of players heading to compete in th
 ADMISSION: FREE – No Tix, No Product for Limited, Invitation only  
  PRIZE SUPPORT: Prizes paid as follows:
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw117_mtgo.jpg)
+![](https://i.ormos.uk/d6/29/d629ee72e47ca2b09830dfd7ea9e5bf5c881a4be8b35750b27baf69a4cd90b81.jpg)
 
 <table>&#10;  <tbody><tr>&#10;    <td>Place </td>&#10;    <td>Prize </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1 </td>&#10;    <td>$25,000 </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2 </td>&#10;    <td>$17,000 </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3-4 </td>&#10;    <td> $9,000 </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5-8 </td>&#10;    <td> $6,000 </td>&#10;  </tr>&#10;  <tr>&#10;    <td>9-12</td>&#10;    <td> $4,000</td>&#10;  </tr>&#10;</tbody></table>
 
@@ -134,7 +134,7 @@ Let's meet the competitors, who not only won a chance to play in the **Magic Onl
 
 ### Christopher O'Bryant
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw117_obryant.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Christopher O'Bryant</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/07/e1/07e164eee69b738daf3f1119ca6711d910cc582538d6a5703dd127b175e32a80.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Christopher O'Bryant</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The first slot of the season went to twenty-one-year-old Christopher O'Bryant (ceobry01 on **Magic Online**) from Lexington, Kentucky. Christopher earned his seat with the ubiquitous Thopter Depths deck that dominated the last days of seven-year Extended. O'Bryant came to **Magic** after getting his start playing a children's card game. 
 
@@ -156,7 +156,7 @@ While he will split his time between online and offline events Reid has been log
 
 ### Brad Nelson
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw117_brad1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Brad Nelson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b5/da/b5daa8db6de9b419de10aa3c32b5054605a49b2351a7f8443de37a3354a22fea.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Brad Nelson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The third season's winner was Brad Nelson. While all of the players competing in the MOCS have a shot at winning $70,000 if they string together two first-place finishes, it is hard to not imagine the player most likely to do that right now would be none other than MTGO's FFfreaK. Brad is coming into Worlds with a 15-point lead in the Player of the Year race, has made the Top 8 of a Pro Tour twice this season, made the Top 8 of U.S. Nationals, and ferociously (if the picture is to be believed) won a Grand Prix. Not bad for a player who made his Pro Tour debut last season in Honolulu. 
 
@@ -182,7 +182,7 @@ For a player who spends 50-60 hours a week playing **Magic Online**, Brad feels 
 
 ### Carlos Ramão
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw117_carlos.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Carlos Ramão</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/74/29/7429f569a3d3e576f618f25ba427b283b6ecfe93b2087ba83c965027718ac038.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Carlos Ramão</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Former World Champion Carlos Romão (jabs on MTGO) took the fourth season championship. Twenty-seven years old and hailing from São Paulo, Brazil, Carlos was the first Latin American player to win a Pro Tour, leading the way for the likes of Willy Edel and Paulo Vitor Damo da Rosa to the Pro Tour. He is still leading the way, as many of the top Brazillian players have followed in his digital footsteps. 
 
@@ -192,7 +192,7 @@ Carlos looks to be in fine form heading into the MOCS as he recently made his si
 
 ### Mongkol Techarattanaprasert
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw117_mongkol.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mongkol Techarattanaprasert</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6f/c1/6fc167870935cb1ca85cd3ea250f536cfd781c108ae9f629c3ff980b61a047ed.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mongkol Techarattanaprasert</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The fifth season invite went to Bangkok, Thailand's Mongkol Techarattanaprasert (7720 on **Magic Online**). He's the most successful player from Thailand, having qualified for multiple World Championships and posting two Top 16 finishes and a 33rd-place finish in that limited exposure to the Pro Tour. 
 
@@ -206,7 +206,7 @@ Mongkol shops at the same dart store as Reid Duke and thinks that Brad Nelson is
 
 ### Meng Fan Xuan
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw117_meng.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Meng Fan Xuan</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/45/51/4551f391993a626c03f1a87eb074c0718a899b62c554ca39af36c5edb65d0df9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Meng Fan Xuan</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 China's Meng Fan Xuan (mengfanxuan on MTGO) won the sixth season qualifier and we will have to wait until Chiba to find out more about him. Between the success of the Chinese National team at least year's World Championships, his 11th-place finish at this year's China Nationals, and the quality of the other players who emerged from the same qualification process as Meng, you can expect he will be more than up to any challenges thrown his way. 
 
@@ -214,7 +214,7 @@ China's Meng Fan Xuan (mengfanxuan on MTGO) won the sixth season qualifier and w
 
 ### Akira Asahara
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw117_akira.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Akira Asahara</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/38/dd/38dda0d36e8ec0b967f1aec46cf8b8e223387121be11c052c7c54168cae27802.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Akira Asahara</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Japan's Akira Asahara (Archer on **Magic Online**) is no stranger to the Pro Tour or a World Championship in his home country. He has made the Top 8 of a World Championship twice, most recently in Memphis two seasons ago. During the 2005 World Championships he famously "suited up" for the Top 8 to channel the power of Jon Finkel in order to get past a terrible quarterfinal matchup. 
 
@@ -292,7 +292,7 @@ I am always excited to see what deck Asahara has chosen for an event and his cho
 
 ### Oliver Oks
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw117_oks.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Oliver Oks</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/86/26/8626ce63ad8f5e86d1023cc4660c1ef3a880b0dbaa12910eb9dd66f128d8cda2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Oliver Oks</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 One player who knows Asahara well is the season seven winner Oliver Oks (mindcandy on **Magic Online**). Something of a **Magic** nomad, the Australian player spent several years in Japan as an English teacher and occasional **Magic** professional. 
 
@@ -326,7 +326,7 @@ As for the differences between playing online and off:
 
 ### Jakguy Subcharoen
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw117_jakguy.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jakguy Subcharoen</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/65/2c/652c19f3225d39d5c32dc7c7ac41fb9684df4d32aad05de37782b5dafd8403fd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jakguy Subcharoen</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The final winner of the ten season championship was the second player to hail from Thailand. Jakguy Subcharoen is a twenty-eight-year-old student, who, like Mongkol, hails from Bangkok. He has been playing **Magic** for the last three years and his MOCS win was his first digital tournament success. He is twice the Thailand National Champion and his first Pro Tour was last year's World Championships. Earlier this year he had a third-place showing at Grand Prix–Kuala Lumpur. 
 
@@ -344,7 +344,7 @@ Shintaro Ishimura (rizer on **Magic Online**) won the Last Chance Qualifier for 
 
 ### Bing Luke
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw117_bing.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bing Luke</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e1/e0/e1e0957e7d845fde8bca65c152e7d60d485ffb4034671533532d4ec3725483f4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bing Luke</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Perhaps the most intriguing figure of the so-called December Twelve is MTGO Player of the Year Bing Luke. When the twenty-nine-year-old New York based attorney sits down to play his first round of the World Championships in Chiba it will only be the second sanctioned event he ever played in—and he did not do so well in that first outing, coming into Chiba with a rating below 1600. 
 
@@ -372,4 +372,4 @@ Bing had a hard time imagining a modern player being competitive without the aid
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) [![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)
+[![](https://i.ormos.uk/4d/42/4d42c62e98b687daf7d2b09d094dc9e7becc6741d88f6b018642e20c06ea724d.jpg)](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) [![](https://i.ormos.uk/af/fa/affae849dbcaae34f9c347dc2986b25f4b52a5f29b2ca76aa831a100be51823c.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

@@ -61,7 +61,7 @@ archive_source:
   sha256: 5a398be9933a2c34f4c34a10d167b224c348487b1631323eaf69d08aef832245
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/Mfiles2016.jpg)
+![](https://i.ormos.uk/f3/01/f3018baa62f83fc23b4e59a6effc51f0b187d6cbb4a479da437621d08afa8e79.jpg)
 
 Hello and welcome to another week of Latest Developments! Last week, we started off with white, blue, and black's multiverse comments, and this week I am going to finish it up! But, before we get into the comments, click below to look over our cast of commenters.
 
@@ -69,9 +69,9 @@ Hello and welcome to another week of Latest Developments! Last week, we started 
 
 ![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)**DGH**—Dave Humpherys, *Amonkhet* co-lead developer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF**—Ethan Fleischer, *Amonkhet* co-lead designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg)**EEF**—Ethan Fleischer, *Amonkhet* co-lead designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS**—Yoni Skolnik, developer
+![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg)**YS**—Yoni Skolnik, developer
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK**—Matt Tabak, editor
 
@@ -87,13 +87,13 @@ Hello and welcome to another week of Latest Developments! Last week, we started 
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ**—Mons Johnson, *Duel Masters* developer and *Magic* playtester
 
-![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR**—Jules Robins, designer
+![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg)**JDR**—Jules Robins, designer
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BRYAN**—Bryan Hawley, developer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)**BRYAN**—Bryan Hawley, developer
 
-![](http://media.wizards.com/2016/images/daily/authorpic_scottvanessen.jpg)**SVE**—Scott Van Essen, *Duel Masters* designer and *Magic* playtester
+![](https://i.ormos.uk/f7/72/f772976ccb0005e65a125ff674a158ceb9f4cf93e6074d89f708dc277fa48308.jpg)**SVE**—Scott Van Essen, *Duel Masters* designer and *Magic* playtester
 
-![](http://media.wizards.com/2017/images/daily/authorpic_benhayes.jpg)**BH**—Ben Hayes, developer
+![](https://i.ormos.uk/f9/17/f9175b9fde0455c82dd97a8f2b968a1fde3248c9f84da6717727682fccd992e0.jpg)**BH**—Ben Hayes, developer
 
   
  And with that, let's get to the comments!

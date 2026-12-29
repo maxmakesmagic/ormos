@@ -69,7 +69,7 @@ render_recovery:
 ---
 Making mana is a fundamental part of *Magic*. While we've come a long way from the first booster packs running an Island in the rare slot (lands really are that important!), it hasn't been a flat road. There've been some *complications* along the way.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JU_Miraris-Wake.jpg)
+![](https://i.ormos.uk/42/76/4276e308ebdd5157b05a980c550c4daf73b1c8ecf2067c22808c3c7be7f0c5bf.jpg)
 
 [Mirari's Wake](https://web.archive.org/web/20160107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=35057) | Art by [David Martin](https://web.archive.org/web/20160107000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Martin%22%5d)
 

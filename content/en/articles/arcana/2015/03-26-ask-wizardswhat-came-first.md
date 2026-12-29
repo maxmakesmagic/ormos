@@ -93,4 +93,4 @@ Alphabetically, of course, a Chicken card comes first. In this case, [Chicken à
 
 And if you're looking for "eggs" for your deck, I recommend the winning decklists from [Pro Tour *Return to Ravnica*](/en/articles/uncategorised/2012/10-20-top-8-decklists-modern) (Cifka's) and [Grand Prix San Diego](/en/events/2013/gpsd13/holiday-serves-eggs-to-gp-san-diego) (Holiday's).
 
-![](http://media.wizards.com/images/magic/daily/activity/2014/aw_eggs.jpg)
+![](https://i.ormos.uk/4e/cd/4ecda090da5ec8ce34ecf7df0f69e6a0fe633102a3d68fdf220b3d277ed4499d.jpg)

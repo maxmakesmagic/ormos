@@ -80,7 +80,7 @@ With a Top 8 berth on the line, it was the lowly [Woodlot Crawler](https://web.a
 
 Instead, thanks to the early game brick wall that was the protection from green [Woodlot Crawler](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodlot+Crawler), Mihara was able to survive long enough in Game 2 and Game 3 to resolve multiple [Blood Baron of Vizkopa](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa)s and ride the Orzhovian vampires to a come-from-behind victory.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r15_kibler_mihara.jpg)  
+![](https://i.ormos.uk/9c/81/9c81b0e29981e176ade090eaec05abb1c5ca8e361d11456d271392141ca7e52d.jpg)\
 *Brian Kibler's green creatures were unable to seal the deal against Makihito Mihara's Esper Control deck.* 
 
  
@@ -91,7 +91,7 @@ The final match came down to Kibler going all in on a [Lotleth Troll](https://we
 
 However, as it stood, even that sequence of events wouldn't do the trick. Instead, Mihara was able to use his [Blood](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood) Baron and a [Sphinx's Revelation](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for five to pull out of the hole he was in and land another [Blood](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood) Baron and a [Woodlot Crawler](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodlot+Crawler) for good measure.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r15_mihara.jpg)  
+![](https://i.ormos.uk/4a/cf/4acf1d93ee1a3fb187e3784a648fbe2e634eebab3377158dd430e5a135eb11de.jpg)\
 *Mihara's [Woodlot Crawler](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodlot+Crawler)s bought him a ton of turns against Kibler's creatures, giving him enough time to win on the back of [Blood Baron of Vizkopa](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa).* 
 
  
@@ -102,7 +102,7 @@ Kibler looked like he was going to win the second game as well, but even after M
 
 This isn't the first time these two longtime players have battled, and it wasn't even the biggest stakes the two veterans have fought over.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r15_kibler.jpg)  
+![](https://i.ormos.uk/6c/3e/6c3e5c1a749448a255dc412d9004893b5e6cb25fcb4ca9bef9fbc256d23dd0ea.jpg)\
 *Hall of Famer Kibler tried to push ahead, and had an opportunity to close the game, but ultimate succumbed to Mihara's monsters.* 
 
  

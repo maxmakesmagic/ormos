@@ -64,7 +64,7 @@ The very first round of Regional Pro Tour Qualifiers has concluded, and we've go
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/MTGMM2_black_Logo_Weekend.png)
+![](https://i.ormos.uk/12/0e/120e33e6a3679be2a91cb9130c06ea8ff73275704952d4211f972f2c8ed09dbc.png)
 
 …we have some additional *Modern Masters* Weekend updates! The focus for this week is on Grand Prix Utrecht, an event that is sure to be Europe's largest Grand Prix. Let's take a look at a few facts about Grand Prix Utrecht:
 
@@ -76,7 +76,7 @@ The very first round of Regional Pro Tour Qualifiers has concluded, and we've go
 
 Players who register for the VIP package will also receive this playmat in addition to everything else they get with the VIP package:
 
-![](http://media.wizards.com/2015/images/daily/Playmat_GP_Utrecht_Uitgesneden.png)
+![](https://i.ormos.uk/5b/70/5b70c128ad18e1374aa3504954913e7ee1d29a7853f6d0b2d849b10b720900f7.png)
 
 The artwork for this playmat was done by Rob Alexander, who will be one of the four confirmed artists that you can find at Grand Prix Utrecht. In addition to being a VIP package inclusion, this playmat will be one of the many items available on the Prize Wall, where you can redeem Prize Tix that you win in side events to get the prize that *you* want.
 

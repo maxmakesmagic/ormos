@@ -90,7 +90,7 @@ A lot changed though between that initial meeting and the start of *War of the S
 
 The first thing I did when *War of the Spark* vision design started was go and talk to Play Design about how many planeswalkers a set could support. Standard traditionally has up to 20 planeswalkers in it, which means we get about ten a year. If a few were more niche focused (they worked well, but only in a very specific deck), maybe we could sneak a handful of extra ones in. We could also maybe skim the sets around us so they would each have one less, allowing WAR to have a few extra. That could allow WAR to have maybe seven or eight planeswalkers instead of three. Okay, that was enough to get in Bolas and the Gatewatch. I guess that was the best we were going to do.
 
-![](https://media.wizards.com/2019/images/daily/31_Jc92F627ep.jpg)![](https://media.wizards.com/2019/images/daily/32_gWwl3R4MCB.jpg)![](https://media.wizards.com/2019/images/daily/33_FuuZQdIZ60.jpg)
+![](https://i.ormos.uk/2d/72/2d72ac8f7cac976784f7d032c6bdcd03344f4b54bb2f2235fb98d970b9e5e11d.jpg)![](https://i.ormos.uk/78/2c/782ce95087f5b37b25d2986f32b818e22deb727010a91db39d80b4d4556be16c.jpg)![](https://i.ormos.uk/91/8e/918e11604d616d95eb9f13a676537c7fef1abe3ee07fedf9adb3c1e7bb781cc6.jpg)
 
 I then turned my team's focus on finding ways to execute on a war. This was going to be an event set, so I wanted to find a way to mechanically make the war an integral part of the set. It wasn't just going to be a Planeswalker war but a Planeswalker *WAR*! This led us to creating the skirmish mechanic, a very out-of-the-box mechanic focused on making the game feel like a war was going on (I'm going to talk about the mechanic, which didn't end up in the set, in part 3). We spent months making skirmish work and trying to ramp up the feeling of an ongoing war, but something just didn't feel right. So, I tried an exercise I like to do when I feel a little lost, which I call an "elevator pitch."
 
@@ -148,7 +148,7 @@ For our first uncommon planeswalkers, we limited them to just one ability. Some 
 
 The single plus abilities didn't play all that well. It required you to keep track of the loyalty, but it often didn't matter. Unless the opponent was attacking the planeswalker, the counter tracking was irrelevant, and once you had enough counters that attacking it was fruitless, players stopped even tracking the counters.
 
-![](https://media.wizards.com/2019/images/daily/07_pse8Ql7elt.jpg)![](https://media.wizards.com/2019/images/daily/08_wtrVCW1DUN.jpg)![](https://media.wizards.com/2019/images/daily/09_J80HHxQktM.jpg)
+![](https://i.ormos.uk/0a/77/0a77809b2c3b826a5ab34b8c5b8a8ec1459dc5abe15660f2ebe151ec02e5bcf2.jpg)![](https://i.ormos.uk/71/e8/71e835d7d2f010e838a156451dcd4b7f0b33d634bb1bc1741dce18aa9b4c7694.jpg)![](https://i.ormos.uk/3e/8e/3e8eacd0e777cdca2aed59509abc6b880a8e647ea8968dc97b41ebce2d05db4a.jpg)
 
 Negative loyalty abilities, in contrast, were very interesting. They basically functioned like a restriction on the number of uses you had available, something the opponent could mess with by attacking the planeswalker. (Next week, I'll get into the major thing we added to increase planeswalker loyalty—the return of proliferate.)
 

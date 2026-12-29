@@ -80,7 +80,7 @@ After starting down a game, Ochoa grew his board against a mana-starved Goold, w
 
 The game took a significant change though when Ochoa found a [Restock](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restock). With a load of lands in play, Ochoa got back a [Shaman of Spring](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Spring) and [Invasive Species](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Species), giving him plenty to do. The Shaman drew him into [Siege Wurm](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm), which he cast next turn. However, Goold had the first move with a big creature in [Hoarding Dragon](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoarding+Dragon), which searched up a [Bronze Sable](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable).
 
-![](http://media.wizards.com/2014/events/gppor14/r11_ochoa.jpg)
+![](https://i.ormos.uk/18/b7/18b72ebe5452f664739352a4f0413b46c32eb4998d4ed4d83fb715042fba3ca6.jpg)
 
 *Left to right: David Ochoa, No. 8 Ranked Player Josh Utter-Leyton, No. 8 Ranked Player Tom Martell*
 

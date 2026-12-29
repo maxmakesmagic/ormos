@@ -143,7 +143,7 @@ Hello and welcome back to the Lab! Here at the official laboratory of crazy comb
 
 Apparently, the **Magic** gods have a thing for 'fitting', so indeed I do have the honor of unveiling another broken artifact. Kuldotha Forgemaster is a master of many things: Forging, Tinkering, and Not Appearing to Be a Creature At All. To see his (her? its?) likeness, simply click here and be amazed.
 
-![](http://media.wizards.com/images/magic/daily/ftl/uytdsce5vrsdfgs.jpg) 
+![](https://i.ormos.uk/dd/64/dd64557035b8eb1899a1f2507a0aee7ca82e8524e9f8bb440333d69aa527b0f7.jpg)
 
   
  
@@ -154,13 +154,13 @@ In a strange way, Kuldotha Forgemaster reminds me of my previous metallic previe
 
 Kuldotha Forgemaster does have one characteristic that separates it from my other preview cards: The lack of novel-length FAQs. It's true that Kuldotha Forgemaster is relatively straightforward. First and foremost, it's a 3/5 artifact creature for five colorless mana. Easy enough. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/tyrscv5erdtcfygusf.jpg) 
+![](https://i.ormos.uk/fd/e8/fde87d77a9b0bf7edc5afa1ff7f5c82d6d6eab43faba28b26bad11d25033fb43.jpg)
 
   
 
 Secondly, it can tap itself and sacrifice three artifacts to fetch any artifact from your library and put it onto the battlefield. Note the flexibility here: The Forgemaster can (like Time Sieve) sacrifice itself as one of the three required artifacts.
 
-![](http://media.wizards.com/images/magic/daily/ftl/vcx43weasdfghsfg.jpg) 
+![](https://i.ormos.uk/b8/58/b8585283a8f71c2190b9e9e63939259cf81759843a51b42f0d944e9354482e73.jpg)
 
   
 
@@ -170,7 +170,7 @@ Now, where have we seen this effect before? Hmm, sacrificing artifacts to fetch 
 
 I'd say Kuldotha Forgemaster isn't that hard to build around. There are two obvious methods for using the Construct: Accelerating it out and quickly using it to find a Darksteel Colossus (an admirable strategy) or completely breaking it in half and using it as an infinite engine (much more exciting!) Thus, I'm going to build three decks today, two for the first method and another for the latter.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ytsg5h678f7ghgdfg.jpg) 
+![](https://i.ormos.uk/d8/99/d89912feb9f1e4b9838821e6a3dfee128c469329f3dbbc715c50feddd7cff14c.jpg)
 
   
 
@@ -308,7 +308,7 @@ Kaleidostone can help in the off chance that you land Legacy Weapon. (The five-c
 
 This last deck is along the same lines as the previous deck, but with less expensive artifacts. In this case, we're probably going to actually cast the combo pieces.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl107_MysteryRevealed.jpg) 
+![](https://i.ormos.uk/d2/40/d2404eb69072407b2b87babe110f77a6050d579993ff7896c525cc55bd7add60.jpg)
 
   
 

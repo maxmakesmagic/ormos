@@ -186,7 +186,7 @@ As I mentioned earlier, a primary plan of a deck like this is that it can pump u
 
 Fresh off the banned list, this card doesn't need a ton of introduction. For just two mana, it starts spitting out a creature every turn, putting you in the driver's seat. Either you can attack and start pushing through for damage or you can use "[Forcefield](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forcefield) mode" and keep using the token you get to block. While the incidental life loss is not without consequence, this is precisely the kind of resilient card this kind of deck is looking for. Four copies for sure.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk07_287_cardheader_tokenstokens.jpg)
+![](https://i.ormos.uk/b3/f7/b3f7f0e6c6b888c6a9d700d46abe61b84d1beefdc1455a343321d2e20ea18b86.jpg)
 
  
 
@@ -194,7 +194,7 @@ I've talked about a few cards that make tokens so far, but cards like this are r
 
 [Lingering Souls](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) is a definite four-of auto include. The card is so strong that it's seen play in Legacy (although granted you can do things in that format like [Intuition](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) for it) and it's really good at helping you no matter what kind of spot you're in. Need to put pressure on your opponent? [Lingering Souls](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). Need to recover from a sweeper? [Lingering Souls](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). Need to chump block? [Lingering Souls](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). It's practically its own meme. I definitely want all four of these.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk07_287_meme.jpg)
+![](https://i.ormos.uk/4d/cd/4dcd3024121b3e2dd79b6cfafbdd98e5679034a2f4ac100b15f005fd9e5b71f7.jpg)
 
  
 
@@ -212,7 +212,7 @@ The second card I'd like is [Raise the Alarm](https://web.archive.org/web/201402
 
  
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk07_287_cardheader_pump.jpg)
+![](https://i.ormos.uk/95/9f/959f7facf4f7d0c087b3b2bac72754ef2bace556a969e4eb3baa358dc51b3205.jpg)
 
  
 

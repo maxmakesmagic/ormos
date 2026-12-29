@@ -61,7 +61,7 @@ archive_source:
   sha256: d042c33a046451dbdbe05f1120b641b0e90bc33135487b6bc5e723a5c876d0d5
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/Mfiles2015.jpg)
+![](https://i.ormos.uk/ef/17/ef17efec5fbf95a45c35414ef2edfc41c3593416561ae17d7c8055e0318094b2.jpg)
 
 Welcome back to the M-Files for *Oath of the Gatewatch*. Last week, we covered white, blue, black, and red. This week, we're going to get through the rest of the file.
 
@@ -69,7 +69,7 @@ But first, a list of the commenters:
 
 ## Click to reveal
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) EEF—Ethan Fleisher, *Oath*'s lead designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg) EEF—Ethan Fleisher, *Oath*'s lead designer
 
 ![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg) ID—Ian Duke, *Oath*'s lead developer
 
@@ -79,11 +79,11 @@ But first, a list of the commenters:
 
 ![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg) TJA—Tim Aten, editor
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg) BrH—Bryan Hawley, developer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg) BrH—Bryan Hawley, developer
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP—Adam Prosak, developer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg) YS—Yoni Skolnik, developer
+![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg) YS—Yoni Skolnik, developer
 
 ![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg) GSV—Gavin Verhey, designer
 
@@ -95,13 +95,13 @@ But first, a list of the commenters:
 
 ![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) DH—David Humpherys, developer
 
-![](http://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg) MDT—Melissa DeTora, developer
+![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg) MDT—Melissa DeTora, developer
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg) TABAK—Matt Tabak, editor
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ—Mons Johnson, *Duel Masters* developer of [Goblin Raider](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=212)s fame
 
-![](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg) GJ—Glenn Jones, editor
+![](https://i.ormos.uk/5c/bf/5cbfaea6502ae9342b6d573f9edd9b8ccac53be3a0cd16066f3c4780e4e7397c.jpg) GJ—Glenn Jones, editor
 
 ![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)
 

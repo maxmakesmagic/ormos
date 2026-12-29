@@ -62,7 +62,7 @@ Zac Elsik took it a step further. Faced with the cancelation of his original fli
 
 The only problem? It landed in Chicago.
 
-![](http://media.wizards.com/2017/events/gplou17/m_GP_LOU17_Elsik.jpg)  
+![](https://i.ormos.uk/1a/83/1a83f6e96f2af89009b0f1e988659a6da07d5f66979a2774b901d2be254326a4.jpg)\
 *Zac Elsik went to great lengths to make it to Grand Prix Louisville.*
 
 But Elsik's group wouldn't be denied. They took that flight, then rented a car and drove five hours to Louisville to play.
@@ -89,7 +89,7 @@ Leovold is here to stay.
 
 Grand Prix Louisville produced an absolutely loaded Top 8, with four platinum or former platinum pros. Three of those players have a championship to their name — Reid Duke is the 2011 *Magic Online* Player of the Year, Craig Wescoe is the Pro Tour *Dragon's Maze* winner, and Brian Braun-Duin is the reigning World Champion.
 
-![](http://media.wizards.com/2017/events/gplou17/m_GP_LOU17_BBDSemis.jpg)
+![](https://i.ormos.uk/ed/39/ed39ae7bfb386ae71e3cecaed085455cc1e4e822a2738b93e68760da9c9604f3.jpg)
 
 All three made the Top 8, and Duke and Braun-Duin squared off in the semifinals. It was an exciting match that drew a crowd, and in the end Duke knocked off Braun-Duin to advance to the finals.
 
@@ -103,7 +103,7 @@ Legacy is a format that has always given players the potential to "just win" the
 
 Black-Red Reanimator throws that paradigm out the window.
 
-![](http://media.wizards.com/2017/events/gplou17/m_GP_LOU17_SullanoFinals.jpg)  
+![](https://i.ormos.uk/5f/86/5f86627ae7414183f2b128f7f4496d7b6b4c234fb285f5fc5c522367392f3bfb.jpg)\
 *Andrew Sullano's Black-Red Reanimator deck was a force to be reckoned with all weekend, and it carried him into the finals.*
 
 There is no better example of the deck's power than this sequence in Game 2 of the finals.
@@ -120,4 +120,4 @@ Fifth-ranked Reid Duke is one of *Magic's* most popular pros for a reason He's a
 
 Duke didn't let them down. In his 19th Grand Prix Top 8, Duke fought through a match in which Game 2 was decided when Sullano put a [Griselbrand](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) into play on the first turn of the game. His triple [Noble Hierarch](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) plus [Leovold, Emissary of Trest](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leovold%2C+Emissary+of+Trest) was enough in the final game of the finals to dispatch his opponent and lock up the title of Grand Prix Louisville champion.
 
-![](http://media.wizards.com/2017/events/gplou17/trophy_article_image.jpg)
+![](https://i.ormos.uk/47/af/47afcce6d675eadc671e3d4f2fa2d8ba89d4ec2ea0cc4a796c5489371001f25b.jpg)

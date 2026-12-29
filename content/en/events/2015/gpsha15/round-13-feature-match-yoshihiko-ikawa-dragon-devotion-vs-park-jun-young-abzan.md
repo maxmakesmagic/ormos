@@ -65,7 +65,7 @@ Things went back and forth between the two players: Ikawa cast [Ugin, the Spirit
 
 Park's big finish was a [Siege Rhino](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). On the following turn, he attacked Ugin with it. When Ikawa double blocked with his newly minted [Deathmist Raptor](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) and [Sylvan Caryatid](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), Park used [Bile Blight](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) to two-for-on the Japanese Pro.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_Day2FMR13ParkJunYoung.jpg)  
+![](https://i.ormos.uk/d7/56/d756a407786ba8be0e30a10b38caa5defd7b448413375cea3ab17bb0ad0ec825.jpg)\
 *Park Jun Young*
 
 Still with Ugin in play, Ikawa cast [Whisperwood Elemental](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental). When Park used his final removal spell to deal with the elemental, Ikawa untapped and cast a second copy of Silumgar, stealing the Rhino and taking the first game.
@@ -76,7 +76,7 @@ Ikawa had a turbocharged start in the second game: he chained [Rattleclaw Mystic
 
 Ikawa got lucky--his Manifested card was a [Deathmist Raptor](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor). He used [Self-Inflicted Wound](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Self-Inflicted+Wound) to take out Park's blocker and dropped him to 6.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_Day2FMR13YoshihikoIkawa.jpg)  
+![](https://i.ormos.uk/15/80/15807d5a8526645219a6fefcacb85c628ce19b33e1deae189d28f2a12bbb16f4.jpg)\
 *Yoshihiko Ikawa*
 
 Park had a [Siege Rhino](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and used it to go back up to 9, but Ikawa untapped, and, thanks to Nykthos, cast a [Dragonlord Atarka](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). Atarka removed the [Siege Rhino](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and sealed the match for Ikawa.

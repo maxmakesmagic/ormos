@@ -94,7 +94,7 @@ Duke will be preparing for the event with his same practice squad from last seas
 
 "If a soccer player wants to win the World Cup...if an actor wants an Oscar...*Magic* players want to be the World Champion," said Brazilian Willy Edel, who will also be representing his nation in the World *Magic* Cup. "It is the biggest thing I can achieve in the game I love. And I've been playing for the biggest part of my life. It's not a *Magic*-only achievement, it's something I will be proud to tell/show my son and all my friends forever."
 
-![](http://media.wizards.com/2014/images/daily/player_willyedel.jpg)
+![](https://i.ormos.uk/5e/e0/5ee08e3a52cc7b5a2adb853a2def19ca6db259a521d8c06cfa4a2748da5e0d69.jpg)
 
 *Willy Edel* 
 
@@ -124,7 +124,7 @@ Utter-Leyton joked about his season highlights in between his World Championship
 
 "Making Top 8 of [Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events) was also obviously a highlight for me. I'm not sure how much longer I'm going to be travelling a bunch for Grand Prix, but I love Pro Tours and want to be able to continue playing in them. So Hall of Fame is something that's very much on my mind, and that fifth Top 8 was something I was very much chasing," admitted Utter-Leyton, who has the requisite stats for induction but not the tenure. He does not even come onto the ballot until 2017.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_wrapter.jpg)
+![](https://i.ormos.uk/ad/4e/ad4e3d80cb8a41952abb0fb63df1e53b8c955463a93f50798c28d862fd445090.jpg)
 
 *Josh Utter-Leyton at* Pro Tour Journey into Nyx
 
@@ -136,7 +136,7 @@ Utter-Leyton is known as one of the most dedicated playtesters in advance of an 
 
 Lee Shi Tian has been one of the most exciting players on the Pro Tour for the past few seasons, with three Top 8 finishes—including one at the most recent [Pro Tour in Hawaii](/en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events). He has shone a light on the APAC *Magic* community and given them a tool to continue to improve with [Team MTGMintCard](http://www.mtgmintcard.com/). Working with [World *Magic* Cup Champion](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup) Tzu Ching Kuo, the team has been taking in the best and brightest new players from that part of the Grand Prix circuit and helping them prepare for the next level of play.
 
-![](http://media.wizards.com/2014/events/ptktk/qf_lee.jpg)
+![](https://i.ormos.uk/0e/d1/0ed16fa036a17c2583521adab4596ed394e3c12c311e4a07c98a5c7d92293b25.jpg)
 
 *Shi Tian at* Pro Tour Khans of Tarkir
 
@@ -152,7 +152,7 @@ It has been an emotionally turbulent time for Shi Tian, which makes his recent a
 
 # October Player of the Month ([#MTGPoM](https://twitter.com/hashtag/mtgpom)): Ari Lax vs. the Field
 
-![](http://media.wizards.com/2014/images/daily/votepotm_arilax.jpg)
+![](https://i.ormos.uk/0e/53/0e5361ec1ddb151d90fb159cd068b3c45b5b8493752a18cc065aebf619f5ab29.jpg)
 
 Ari Lax not only broke away from the ignominious pack of the players with the most Pro Points to never Top 8 a Pro Tour, but he went all the way through to the winner's circle at [Pro Tour *Khans of Tarkir*](/en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events) this past month. His Abzan Planeswalkers build dispatched a pretty stacked Top 8. It is always difficult to unseat a Pro Tour champion from winning player of the month honors but it has happened before. Talk to me on [Twitter](http://www.twitter.com/Top8Games/) and [Facebook](https://www.facebook.com/BeeDeeM) using the [#MTGPoM](https://twitter.com/hashtag/mtgpom) hashtag and tell me why you think Lax should (or should not) win player of the month for October. Feel free to write in any candidate you think had a better *Magic* month. Here are a handful of candidates for you to chew on:
 

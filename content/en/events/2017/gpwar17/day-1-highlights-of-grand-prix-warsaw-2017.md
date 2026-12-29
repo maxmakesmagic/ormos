@@ -63,7 +63,7 @@ Thirteen people with three byes showed up for Saturday‘s competition. Among th
 "I played the same deck at the Pro Tour, and it felt really good there. And as a bonus I didn't even have to resleeve he deck", concluded the Swedish Gold level Pro.
 
   
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_larsson.jpg)  
+![](https://i.ormos.uk/e7/ec/e7ec878b9c009743bbd1c7a23337b7b0a1f1d8c797027e22a32f167918cdfb9d.jpg)\
 *Joel Larsson didn't even have to resleeve his deck from Pro Tour Ixalan in Albequerque.*
 
   
@@ -82,7 +82,7 @@ Temur Energy: 7
 
 The Grand Prix this weekend gathered not only travelling pros and aspiring Polish players. It also brought out Polish players that already have won a Grand Prix. Only four players have succeeded with the accomplishment and besides Maciek Berger they were all here this weekend. Mateusz Kopec won Grand Prix Vienna back in 2008, Marcin Staciwa also won Grand Prix Vienna, but in 2013, and Przemek Knociński took the trophy in Copenhagen 2015. And if there is a standard format fit for Knociński it should be this one, since he is known for loving aggro decks and have been piloting Mono Red decks around Europe for several years. But to his opponents surprise, he chose a different deck this weekend.
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_knocinski.jpg)  
+![](https://i.ormos.uk/a2/11/a211abccade89a73b10f928559f067d31985495548e4ff40dc41af3da3926c00.jpg)\
 *Przemek Knociński was happy to bring an unorthodox Green-White deck to the tournament*
 
 "I'm actually playing a Green-White aggro deck that wins with the one shot combo of [Adorned Pouncer](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adorned+Pouncer) and Appeal/Autthority", he explained.
@@ -93,7 +93,7 @@ The deck is a Brazilian invention and was featured in an article by Paulo Vitor 
 
 None of the previous Polish Grand Prix winners attended Pro Tour Ixalan last weekend, but all of them said they liked the current state of Standard.
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_collagewinners.jpg)  
+![](https://i.ormos.uk/ed/ac/edac51497cd1fcf4654211b6ca18dfcabd74a76dc5ed5869923aab1d418d9d24.jpg)\
 *Mateusz Kopec, Przemek Knociński and Marcin Staciwa – three Polish Grand Prix winners. All in attendance this weekend.*
 
 ## **A Lucky Sweater**
@@ -103,7 +103,7 @@ Another Polish player that have enjoyed success lately is Piotr Glogowski, who m
 "It feels really amazing to be the first one. And I think it solidifies the feeling that I've improved a lot in Magic, but also that I still can improve more. Since I'm primarily a Modern player I didn't think that I could become as good in Standard or Limited, but with enough testing it seems that I can", he said.
 
   
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_glogowski.jpg)  
+![](https://i.ormos.uk/4f/0e/4f0ec059e89ba6258a5a6fe47b53d72136bc5ac344b52ea74929ea4ed2899642.jpg)\
 *Piotr Glogowski is mostly known for being a Modern master, but his Pro Tour Top 8 proves that he is a jack of all trades when it comes to high level Magic.*
 
 Glogowski has many friends and followers, not only in Poland, but also online, where the 22-year-old streams under his alias Kanister, and has made something of a name of himself and his love for a Modern deck based on Latern of Insight. When he explained his standard choice for the weekend it was as predictable as to what deck he will be bringing to his next Modern tournament.
@@ -130,7 +130,7 @@ A common features of events this size was players sharing their bad beat stories
 
 "So my opponent, he had just cast [Ixalan's Binding](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixalan%27s+Binding) on my [Deathgorge Scavenger](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathgorge+Scavenger), and now he attacked with his [Fairgrounds Warden](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fairgrounds+Warden) which had earlier exiled my [Glint-Sleeve Siphoner](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Siphoner)," was how Sieksmeyer set the scene, and it was one foreboding scene right there, a chain reaction waiting to happen.
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_sieksmeyer.jpg)  
+![](https://i.ormos.uk/8a/ca/8acaa587df0cf43e8636d4dd29d160698d40c26560bcfa6e50028cf6d0e7d9f2.jpg)\
 *Thorben Sieksmeyer had his one [Appetite for the Unnatural](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Appetite+for+the+Unnatural) at exactly the right moment. [Mise](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mise) well.*
 
 "I don't think I ever got as much value out of [Appetite for the Unnatural](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Appetite+for+the+Unnatural) before," he said. "I destroyed [Ixalan's Binding](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixalan%27s+Binding), got back [Deathgorge Scavenger](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathgorge+Scavenger), blocked [Fairgrounds Warden](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fairgrounds+Warden), got back [Glint-Sleeve Siphoner](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Siphoner) ... At the beginning of combat I had zero creatures; now I had two, one of them completely for free!"
@@ -141,7 +141,7 @@ It probably wasn't the the most brutal attack step that happened at GP Warsaw. B
 
 Another brutal story came even before play had started. As standings were posted for round one I encountered Swedish Love Rask in a furious tempo heading towards the judges station. His dilemma it turned out was whether the cards in his deck still were playable after he had spilled an entire bottle of juice in his backpack. When I caught up with him his friends were still drying the cards with paper towels, and although some of the cards could be saved, his two copies on [The Scarab God](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) were destroyed by the liquid. Love Rask however, got his deck back together, and ended up making Day Two with a 6-3 record. As someone was quick to point out. Now we know that [The Scarab God](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) can truly never die.
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_ruinedcards.jpg)  
+![](https://i.ormos.uk/df/2f/df2f45d539e33e69807e6bb11002bc3e56d95169478a4623a363db6ab3516017.jpg)\
 *Love Rask was unfortunate to discover that a bottle of juice had spilled over most of his deck as he started unpacking for his first match.*
 
 ## Four perfect records
@@ -152,7 +152,7 @@ Estonian Hannes Kerem was the first player to finish the last round as a 9-0 win
   
  Something his travelling friends from Estonia were quick to celebrate.
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_Kerem.jpg)  
+![](https://i.ormos.uk/27/ff/27ffbc171cb2d8f1fba47da64a3be5c13916c1c1e8f6054e4e9e6a9d98665bfe.jpg)\
  Hannes Kerem was happy to finish the first day with a 9-0 record after Day One. "But hurry up with the photo, they close the drafts soon" was his final remark.
 
   
@@ -161,21 +161,21 @@ Estonian Hannes Kerem was the first player to finish the last round as a 9-0 win
   
  "I played Mardu Vehicles, but in Russia we call it Mashinki. There were many memorable games, especially against two one shot deck. But the best game was the last match. A very nice opponent and three interesting games. And I finally made 9-0!"
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_Privalov.jpg)  
+![](https://i.ormos.uk/bd/d6/bdd6ccb0a819fd823c7ae49f90f1cc26b1915ecd5b5ee2428804a36e95d923a8.jpg)\
 *Alexander Privalov, IT-manager on weekdays and a successful Grand Prix player on the weekends.*
 
 The third undefeated player is 27-year old Frenchman Samuel Vuillot. Who chose Temur Energy as his deck based on it's performance at the Pro Tour.
 
 "It was really close between this and Sultai. But I went with the deck with the late game power. When it comes to my matches the most exciting was beating Nicol Bolas out of my opponent's sideboard the last round. It was unexpected and quite hard to deal with. But I did it!"
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_Vuillot.jpg)  
+![](https://i.ormos.uk/a2/3e/a23e4a219f36eda1f41b6712843da0f6f46860671ccea8b6e97e39546ff9a2bc.jpg)\
 *Samuel Vuillot, calm and collected after going undefeated on Day One.*
 
 Last but not least is 26-year-old Spaniard Pol Pizarro, who's friends threw him up in the air as if he'd already made the Top 8 after he finished his match very late in the round. He might only have played one Pro Tour to his name, but impressed with how he piloted his Four-Color Energy deck.
 
 "I chose the deck because Luis Scott Vargas played it at the Pro Tour. And the most memorable match was round nine. Make sure to watch it on Twitch",
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d1highlights_Pizarro.jpg)  
+![](https://i.ormos.uk/25/50/25504e6a7f77718f27ef438809779fcc34580803be11e947837d38bcc3cebcf7.jpg)\
  Pol Pizarro giving a thumbs up for his 9-0 record that his friends were fast to celebrate.
 
 ## **More to come**

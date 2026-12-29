@@ -59,7 +59,7 @@ It was a [Birds of Paradise](https://web.archive.org/web/20140510000000/https://
 
 Ochoa was limited to amassing an army by adding another [Voice of Resurgence](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) and [Kitchen Finks](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) to his side as McCullough grew [Scavenging Ooze](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) to a 4/4 before he untapped to transform it with [Birthing Pod](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) into [Deceiver Exarch](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), which led to [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) replacing [Linvala, Keeper of Silence](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+Keeper+of+Silence), which led to the second game immediately thereafter.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/r8mccullough.jpg)
+![](https://i.ormos.uk/88/e4/88e4847938eca3df0945a1cd2946ff40734d2b0f31ec97256be571506be510a4.jpg)
 
 *Matt McCullough took an early lead in the match with his Kiki-leaning Pod deck.*
 
@@ -99,7 +99,7 @@ McCullough's first turn [Birds of Paradise](https://web.archive.org/web/20140510
 
 "That's a good one," Ochoa said.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/r8ochoa.jpg)
+![](https://i.ormos.uk/dc/50/dc508153256e830a1261f14b0b7413605e7c708da899331a6fd26e37881ed842.jpg)
 
 *David Ochoa simply ran out of ways to go over the top of what McCullough had done on his turn.*
 

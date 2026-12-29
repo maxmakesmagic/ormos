@@ -65,7 +65,7 @@ With 1,815 competitors in total, Grand Prix Copenhagen was a big show and a numb
 
 Yes, but only barely. Particularly the version hailed by many as the consensus best deck, Jund with some white cards in the sideboard, didn't post a Top 8 finish this weekend, neither here in Copenhagen nor at Grand Prix Kobe. The playoffs of both events featured one Grixis version each, while Gunnar Geißler reached the quarterfinals with an old-school variant: [Death's Shadow](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) Zoo, employing [Wild Nacatl](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl), [Monastery Swiftspear](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear), [Lightning Bolt](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and [Mutagenic Growth](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth)!
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_topstories1.jpg)  
+![](https://i.ormos.uk/36/e0/36e052462a012dc7b5e0f490d0e574f4e91f3061206aa8c75552f51c5a7bfe49.jpg)\
 *Gunnar Geißler*
 
 Geißler dispensed with the discard package usually found in [Death's Shadow](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) lists nowadays and took a decidedly different route. "It's fast," he said about his build, and when asked about the best card in his main deck he replied with: "[Tribal Flames](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames). 5 out of nowhere!"
@@ -80,7 +80,7 @@ In the end, [Death's Shadow](https://web.archive.org/web/20170528000000/http://g
 
 (13) Martin Jůza even ran a solitary [Vizier of Remedies](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) in the Elves deck he reached the Top 16 with, alongside four [Devoted Druid](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid). He explained, "[Devoted Druid](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) is something you don't mind playing anyway, it's a great lightning rod at least, and two Druids make for an infinite combo with [Ezuri, Renegade Leader](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Renegade+Leader) as well."
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_topstories2.jpg)  
+![](https://i.ormos.uk/02/9a/029a61b5492ef6513f56c98233cf425e317488dcce11deaaa2b26c5ee4e8670b.jpg)\
 *Michael Steinecke*
 
 Speaking of which, when I talked to Michael Steinecke about his [Collected Company](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) deck, he agreed that [Ezuri, Renegade Leader](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Renegade+Leader) might have been a better pick. He was instead relying on [Rhonas the Indomitable](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhonas+the+Indomitable) to convert the infinite amounts of green mana into victory, but said, "I never considered Ezuri. I'll have to think about that. Originally, I had one [Walking Ballista](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) in the deck. Until I hit it with [Collected Company](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company)."
@@ -558,7 +558,7 @@ It was that time of the year again. The Professional Season drawing to its close
 
 (13) Martin Jůza celebrated "the extra point I needed for Platinum," while fellow Czech and fellow Pro Tour *Aether Revolt* quarterfinalist Jan Ksandr lamented another near miss. "This is the third Grand Prix in a row where I finish X-5. X-4 would have given me the one point I'm missing to make Gold."
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_topstories3.jpg)  
+![](https://i.ormos.uk/34/0e/340ef75c10b63ab3689e263c580310add6b2314d4e634251a6c1ebcbe2b10b81.jpg)\
 *(17) Martin Müller*
 
 (17) Martin Müller, meanwhile, earned five points and went to 43, which did a lot for keeping the hope for another year at Platinum alive. Finally, Mattia Rizzi increased his season total by seven points, securing Gold status and jumping two places in the Italian race for the World Magic Cup captaincy where he was now trailing the leader by just two points.
@@ -573,7 +573,7 @@ If one only looked at the Top 8 decklists, one might reasonably wonder why Matti
 
 It wasn't the only disadvantage Rizzi had to overcome on his way to victory. By all accounts, his opponent in the finals Cristian Ortiz Ros was heavily favored. As expert commentator and Pro Tour champion Simon Görtzen put it: "One of the reasons to play [Living End](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) is its good matchup versus [Death's Shadow](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow)."
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_topstories4.jpg)  
+![](https://i.ormos.uk/25/c1/25c18606d4ef2a854dac00ca80b7f32111daa89659820f73af82b1eccece4474.jpg)\
 *Mattia Rizzi*
 
 Rizzi himself said, "It's probably the worst matchup for me—in all of Modern. [Dredge](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) is fine because I have [Surgical Extraction](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction), but here it doesn't work. I mean, if he draws [Living End](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) and I can make him discard it, then [Extraction](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extraction) is great. I have one [Nihil Spellbomb](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nihil+Spellbomb) and [Stubborn Denial](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial), but well, I guess I'll just have to win because this is my tournament, right?"
@@ -590,7 +590,7 @@ The second game began with [Leyline of the Void](https://web.archive.org/web/201
 
 Eventually, under attack from a pair of [Snapcaster Mage](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)s, Ortiz Ros had to use up his third [Living End](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) just to stay alive. He almost managed to turn the game around anyway, casting creatures from his hand. Ortiz Ros was at 4 life, facing another [Snapcaster Mage](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and making progress with one large specimen, when he summoned the mighty [Simian Spirit Guide](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) as a crucial blocker. Rizzi drew for what would be the final turn of the tournament—and slammed [Collective Brutality](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Brutality), getting rid of the blocker and of another 2 points of life in one fell swoop. And that was that.
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_topstories5.jpg)  
+![](https://i.ormos.uk/03/1c/031c903505373626fa453a94f2c84bd974e9b13f4520b2c3c2f95b4373af33fc.jpg)\
 *Congratulations to Mattia Rizzi, champion of Grand Prix Copenhagen 2017!*
 
 "Here you had two streamlined decks, turned into these bumbling brawlers, but in a really fun way," Tim Willoughby commentated that final game. "Suddenly it was 2/1 flash creatures on one side versus mediocre draft commons on the other."

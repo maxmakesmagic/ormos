@@ -90,7 +90,7 @@ What sort of deck might Kambal thrive in? Well, he probably won't ever meet a me
 
 Lastly, I want to take a moment to appreciate [Vincent Proce](https://web.archive.org/web/20160908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Vincent+Proce%22%5d)'s stunning artwork. The illustrator of everyone's favorite [bucket Island](https://web.archive.org/web/20160908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=401927) on Zendikar, he's been on a bit of a roll lately. I especially loved his work on [Hanweir Battlements](https://web.archive.org/web/20160908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Battlements), [Hanweir Garrison](https://web.archive.org/web/20160908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Garrison), and [Hanweir, the Writhing Township](https://web.archive.org/web/20160908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir%2C+the+Writhing+Township) in *Eldritch Moon*.
 
-![Kambal, Consul of Allocation](http://media.wizards.com/2016/images/daily/c4rd4r7_K8Au3uuy6t.jpg)
+![Kambal, Consul of Allocation](https://i.ormos.uk/a2/2f/a22f5e741e616099cc8cbce37818641e000b27fa8c28f0efed48bf805fdde481.jpg)
 
 Kambal, Consul of Allocation | Art by [Vincent Proce](https://web.archive.org/web/20160908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Vincent+Proce%22%5d)
 

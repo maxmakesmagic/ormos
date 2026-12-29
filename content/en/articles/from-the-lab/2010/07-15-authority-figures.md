@@ -120,7 +120,7 @@ Recovered yet? I know, that was an especially numbing pun, but I'm ordering you 
 
 That's technically Garruk's Packleader's full title, since authority figures commonly have fancy titles to flaunt at moment's notice. So when your opponent notices you drawing a ton of cards and beating you down at the same time, be sure to name-check the guy that made it happen. Draw out each syllable. I'd love to see Oona's Gatewarden or Jhoira's Timebug be introduced in this way. "All hail the Warden of the Gate of Oona, Queen of the Fae! Get ye withered!"
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl99_garruk.jpg) 
+![](https://i.ormos.uk/3a/7a/3a7aa005951a12db1bfd84152a4c25d13e9cd5540dbaefe1bfb9f0b8095c2a67.jpg)
 
   
 
@@ -130,7 +130,7 @@ Alright, let's build some Packleading decks! As I alluded to in my column [last 
 
 The first creatures that I looked for were mildly expensive (say, a converted mana cost of 4 or 5 or so) and had a Gaea's Anthem sort of effect. I found some perfect candidates in Boartusk Liege and Wilt-Leaf Liege. This trait was important to me because I wanted my little mana creatures (such as Llanowar Elves and Arbor Elf) to eventually have a power of 3 or 4, so they would become a lot better in the late game. Joraga Warcaller was another perfect card: multikicking it only twice would not only qualify the Warcaller for Packleader productivity, but the other 1 power mana Elves as well. I also love a singleton of little-used Tolsimir Wolfblood here. This Elf provides a global pump effect as well as a free card-drawing 4/4 threat in Voja. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl99_3Cards1.jpg) 
+![](https://i.ormos.uk/d3/42/d34267d77e36b9d3c444c710d9bb94749321d3c3c2475609d1814cf58a4a5484.jpg)
 
   
 
@@ -192,13 +192,13 @@ There are some fun singletons in there, from the bombastic Khalni Hydra to Garru
 
 When I first learned of the exciting [Titans cycle](https://web.archive.org/web/20100715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[titan]&set=[%22Magic+2011%22]) in ***Magic** 2011*, I was pumped and couldn't wait to play around with the massive creatures. I'm sure I can guess how the idea for the "Titan/Giant" template came about. Since it's ***Magic** 2011*, someone obviously traveled forward in time and saw the apparently epic 2011 Super Bowl between the Titans and the Giants. Then, they traveled back, creating this timeline in which the cycle exists. Unless, of course, time turns out to be immutable and Vince Young and Eli Manning really do wind up facing off. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl99_titans.jpg) 
+![](https://i.ormos.uk/ec/ed/eced4e128cfada18aea991a9b660d2c184535c46328c61769933b7190fa42c30.jpg)
 
   
 
 Wow, I'm apparently immutable as well. Let's get back to the Titans. I played around with the blue and green members (Frost Titan and Primeval Titan) alongside Renegade Doppelganger a [couple weeks ago](/en/articles/from-the-lab/2010/07-01-ley-down-the-line). Now it's time to use the red and white members, Inferno Titan and Sun Titan. I went with these two, and not Grave Titan (yet ... wait a couple of weeks, folks) because I realized that all these Titans were actually Giants. I wondered how I'd fit these two Giants into the red-white tribal theme that *Lorwyn* introduced.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl99_titanCards.jpg) 
+![](https://i.ormos.uk/b6/db/b6db20814cd59e19484ba37cca083eee32d93f2a17f95a9a4aa72371a38e3352.jpg)
 
   
 
@@ -212,7 +212,7 @@ I was looking for some fun permanents to return with Sun Titan, and I found Prom
 
 Seething Pathblazer is an Elemental that can sacrifice other Elementals: perfect for getting Acolytes and Longhorn Firebeasts into the graveyard. The Elemental Ox Beasts (yeah, really) are a long-lost piece of casual tech that can cause some grief when sacrificed and returned over and over.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl99_2Cards1.jpg) 
+![](https://i.ormos.uk/93/0f/930fb3449b4cba55f7628282b9bc23886f54cce462779d400eb49cc35ee3d7fa.jpg)
 
   
 

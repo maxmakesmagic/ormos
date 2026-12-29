@@ -88,7 +88,7 @@ Unfortunately for Manfield his team dream in Detroit ended in Round 7 when they 
 
 Another contender for Luis Salvatto found his team for Team Unified Modern the technologically modern way: through the internet.
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-day-1-salvatto-hayne-saporito.jpg)  
+![](https://i.ormos.uk/07/3f/073f5eb98317799f2ddfdefc56d819760c53d1ffce82f2d7ae10a1ede62f03a6.jpg)\
 *3rd-ranked Luis Salvatto recruited Pro Tour champion Alexander Hayne and perennial Brazilian standout Thiago Saporito to continue the Player of the Year run.*
 
 “In the beginning I made a tweet asking for people," Salvatto said. “Some good players like Alexander Hayne and Logan Nettles replied—but then Thiago Saporit told me he wanted to play so it was settled with him for sure. I put some pressure on Alexander to play too—three or four guys were waiting for me to answer."
@@ -124,7 +124,7 @@ However there was still a third in the running for Player of the Year: 2nd-ranke
 > 
 > — Owen Turtenwald (@OwenTweetenwald) [September 8, 2018](https://twitter.com/OwenTweetenwald/status/1038472303477248001?ref_src=twsrc%5Etfw)
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-day-1-turtenwald-jensen-duke.jpg)  
+![](https://i.ormos.uk/52/c7/52c7e64b115be065fd50a938dd25166da5d32c5b52ae032a7e790b022f3a4d56.jpg)\
 *Owen Turtenwald, Huey Jensen and Reid Duke are popularly known as the [Peach Garden Oath](https://web.archive.org/web/20180908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) and among the game’s greatest competitors both individually and as a team.*
 
 There was no special planning or last-minute team changes. For Duke and company, it was another event where the plan was the same as it was every time: win.
@@ -195,7 +195,7 @@ They’ll have another shot at making Day 2 when their superteam returns at [Gra
 
 Thiago Saporito wasn’t the only player on a team looking for a great finish. Corey Baumeister needed to win the Grand Prix to notch Platinum status, and the crew assembled could do it: Pro Tour Hall of Fame member and 6th-ranked Martin Juza and Modern master of Grixis Control Corey Burkhart rounded out a trio of players to be reckoned with.
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-day-1-burkhart-juza-baumeister.jpg)  
+![](https://i.ormos.uk/61/a5/61a5e5acc2c9c168c64bb11d29eaca09050ae767855e27471be6fb81df61107b.jpg)\
 *Corey Burkhart, Martin Juza and Corey Baumeister joined forces to try and secure Baumeister a Platinum finish for the season.*
 
 But it started the other way around. Juza and Burkhart were without their typical third player as Shuhei Nakamura was lined up to battle for the National Title of Japan.
@@ -254,7 +254,7 @@ Shaking his head and nodding, Burkhart offered agreement. “Probably!"
 
 Going undefeated on Day 1 at a Grand Prix is certainly no guarantee of making Top 8, but it sure is the best start to one you have make. In Detroit, two Rochester, New York-based teams clinched 8-0 to lead the pack into Day 2.
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-day-1-Leclair-Hoffman-Hinkley.jpg)  
+![](https://i.ormos.uk/ba/e2/bae299c0e5aec77848cde73c99b4ed8450f28595411295f42ee1628f62da7bcc.jpg)\
 *Anderson Lecair, Matthew Hoffman and Alex Hinkley were the first to hit the 8-0 record in Detroit.*
 
 “We played together in Montreal at the RPQT." Hoffman explained. “We’re all from Rochester. I have a big van so I can drive a lot of people. \[Leclair\] stayed at my house Thursday, and we drove up on Friday."
@@ -263,7 +263,7 @@ Going undefeated on Day 1 at a Grand Prix is certainly no guarantee of making To
 
 “I’ve been playing Bogles six months." Hinkley said. “I Top 8’d a few PPTQs with it. I think it’s underrepresented and underrated. Nobody planned for Bogles this weekend."
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-day-1-English-Baker-Dambrose.jpg)  
+![](https://i.ormos.uk/00/5b/005b45849926698b3f2ef5a081c4dc12a5b11bc2ea3130d2e7e67dea01de75ba.jpg)\
 *Eric English, Christian Baker and Nick Dambrose were quickly followed the their Rochester players to the 8-0 mark.*
 
 “We are all from Rochester." Baker said. “We all played at the same local game store. Christian had one year where he was not playing paper *Magic*. And now he’s back, with a vengeance and we’re undefeated."

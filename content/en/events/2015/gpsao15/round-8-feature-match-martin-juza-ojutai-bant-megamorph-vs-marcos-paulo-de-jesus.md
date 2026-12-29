@@ -76,7 +76,7 @@ The tides turned when de Jesus powered out a 7/7 [Genesis Hydra](https://web.arc
   
  Jůza had no immediate solution to the 8/8 dragon, and was forced to take a hit. He had already expended [Valorous Stance](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) on [Polukranos, World Eater](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater), but he did have [Den Protector](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) to pick it back up a couple of turns later. 
 
-![](http://media.wizards.com/2015/events/gpsao15/FM8-Juza.jpg)
+![](https://i.ormos.uk/d0/2f/d02fc0df169a17e337f80dd0c275c3a3321818f4d66309d21a6e66a5ef06d73e.jpg)
 
 Now that [Dragonlord Atarka](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) was out of the way, the war of the dinosaurs ensued. de Jesus was able to bring recur his trio of [Deathmist Raptor](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) with the help of [Whisperwood Elemental](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) (manifesting [Courser of Kruphix](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix)) and [Rattleclaw Mystic](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic). Jůza had [Den Protector](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and [Stratus Dancer](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Dancer) to recur his two.
 
@@ -92,7 +92,7 @@ The ground was gummed up quickly soon after, with a bunch of dinosaurs, coursers
 
 When he did find [Polukranos, World Eater](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater), Jůza was ready with [Valorous Stance](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance). Despite facing multiple [Whisperwood Elemental](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental)s, Jůza was able to seal the deal with the aid of [Dragonlord Ojutai](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) before a horde of manifested creatures caused any problems.
 
- **![](http://media.wizards.com/2015/events/gpsao15/FM8-Jesus.jpg)**  
+ **![](https://i.ormos.uk/b6/a8/b6a804e20e4aa2a6952be97fb577e7ebca3e86f3d4dce9535b118b42b1114db6.jpg)**\
 *Ojutai makes short work of Marcos Paulo de Jesus.* 
 
 **Martin Jůza 2 – Marcos Paulo de Jesus 0** 

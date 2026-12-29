@@ -84,7 +84,7 @@ render_recovery:
 
 ## Summer Sale Starts Tomorrow!
 
-![MTG Arena Summer Sale with images of Kiora Lifeguard, Dog Days bundle, Karn sunbathing](https://media.wizards.com/2024/images/daily/WizLivOps_2566K_C16%20Summer%20Sale%20Hype_1920x1080.webp) 
+![MTG Arena Summer Sale with images of Kiora Lifeguard, Dog Days bundle, Karn sunbathing](https://i.ormos.uk/84/8c/848cdb22570856465fbd5e489541c86a7df1731195e09dd854c9c6566bf8d5bb.webp)
 
 Summer fun doesn’t just happen at the beach; you can also find it on *MTG Arena* with our Summer Sale event! From June 25 until July 9, you can find special bundles of *MTG Arena* cosmetics! We're bringing back classics like the Summer Pool Party Bundle, featuring the Kiora Lifeguard avatar, Beach Ball companion, and many more summer-themed inclusions!
 
@@ -102,7 +102,7 @@ All of these bundles and more will be available on *MTG Arena* from June 25 unti
 
 ## Win Physical *Magic* Cards with Arena Direct
 
-[![Win physical Magic cards by winning in MTG Arena events—introducing Arena Direct](https://media.wizards.com/2024/images/daily/arena_direct.webp)](https://web.archive.org/web/20240624000000/https://magic.wizards.com/news/mtg-arena/introducing-arena-direct) 
+[![Win physical Magic cards by winning in MTG Arena events—introducing Arena Direct](https://i.ormos.uk/75/5f/755f5965e094e660a8e153f835576a187ffa04d4c27533b88e09421e5fe7e977.webp)](https://web.archive.org/web/20240624000000/https://magic.wizards.com/news/mtg-arena/introducing-arena-direct)
 
 Imagine winning physical *Magic: The Gathering* cards as rewards in *MTG Arena* events, and having them delivered to your door.
 
@@ -114,7 +114,7 @@ Arena Direct is a new event series that awards Play Booster boxes to top winners
 
 ## July Qualifier Play-In Best-of-One and Bonus Play-In!
 
-[![July 6 Historic Best-of-One Qualifier Play-In and July 7 bonus Sealed Modern Horizons 3 Play-In](https://media.wizards.com/2024/images/daily/Jul%20Play-In%20Double-Header%20-%201920x1080.webp)](https://www.magic.gg/events/qualifier-play-in) 
+[![July 6 Historic Best-of-One Qualifier Play-In and July 7 bonus Sealed Modern Horizons 3 Play-In](https://i.ormos.uk/6b/f9/6bf9a37b477653e158e56732a62a427067287ad460e22986b5939b07362b1f3b.webp)](https://www.magic.gg/events/qualifier-play-in)
 
 July is almost here and there's a packed schedule for Premier Play events that can put you on the path to the Arena Championship. There's a doubleheader of Play-In events right around the corner, beginning with the [Historic Best-of-One Qualifier Play-In](https://www.magic.gg/events/qualifier-play-in) on Saturday, July 6.
 
@@ -132,7 +132,7 @@ Catch the action in Amsterdam this weekend when the three-day Pro Tour *Modern H
 
 ## *Modern Horizons 3* WPN Rewards
 
-[![Draft three times in WPN stores, get one Draft token on MTG Arena, June 14–July 14, plus score a bonus card style and sleeve](https://media.wizards.com/2024/images/daily/MH3_wpn_arena_cross_promo_social_1920x1080.jpg)](https://web.archive.org/web/20240624000000/https://magic.wizards.com/news/announcements/play-on-the-modern-horizons#wpnmh3promo) 
+[![Draft three times in WPN stores, get one Draft token on MTG Arena, June 14–July 14, plus score a bonus card style and sleeve](https://i.ormos.uk/d4/87/d4877c248f9174edfdab30d241e7e3c3381470c5648e8d689a2187879737c72f.jpg)](https://web.archive.org/web/20240624000000/https://magic.wizards.com/news/announcements/play-on-the-modern-horizons#wpnmh3promo)
 
 Can't get enough of *Modern Horizons 3*? Bring the fun to your local game store and enjoy some draft events! By participating in three *Modern Horizons 3* Draft and/or Sealed Events at an official WPN store, you'll be able to earn a Draft Token on *MTG Arena*!
 
@@ -148,7 +148,7 @@ Keep up with cutting edge deck tech for *Modern Horizons 3* in Timeless, Histori
 
 ## No Announcements Next Week
 
-![Card art for Summer Bloom, art by Ernanda Souza](https://media.wizards.com/2024/images/daily/cardart_summer_bloom_ernanda_souza.webp)
+![Card art for Summer Bloom, art by Ernanda Souza](https://i.ormos.uk/40/03/4003dece340ade6c889631e4ff6f7c41188dc3b5d115878309e542b1167a47e0.webp)
 
 Summer Bloom | Art by [Ernanda Souza](https://web.archive.org/web/20240624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ernanda+Souza%22%5d)
 
@@ -243,9 +243,9 @@ The June 2024 Ranked Season begins May 31 at 12:05 p.m. PT (UTC-07:00) and ends 
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_ruthless_lawbringer.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/4b/c2/4bc202b8c03cc58b50e73ba28a21ecb14974a7b9602e60b99339e297f161679a.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_slickshot_show-off.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/38/1c/381cf3e977d62cd821c7f4659ed4480de1bbc6bd43bcd3a0f7f6e46fd906ce08.webp)
 
 * * *
 

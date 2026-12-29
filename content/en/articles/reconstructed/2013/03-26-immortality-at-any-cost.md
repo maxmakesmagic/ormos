@@ -96,7 +96,7 @@ Everyone pays up eventually. Whether human, thrull, vampire, or even zombie (no,
 
 And this week, those creatures are working overtime.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc240_immortalservitude_flavor.jpg)  
+![](https://i.ormos.uk/10/69/106946d3c4289242a7dbbdc3d72f00d525a30fe97eb689992b7663c7ff5deb6b.jpg)
 
 Beatdown decks usually have many weak points. They run out of gas. They're susceptible to mass removal. If they draw the wrong mix of spells on their curve, they stumble and lose.
 
@@ -188,7 +188,7 @@ Let's take a look through the deck and see what we might change!
 
 For this card breakdown, I'm going to group all of the one-drops into a single category. Since it's all about efficiency and playing the best (and most synergistic one-drops) possible, it makes sense to look at them as a whole.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc240_onedrops.jpg)  
+![](https://i.ormos.uk/2e/e3/2ee30d73e3b09171cf5ab165164c752287cac9b72ba90f701ca76b493c67580d.jpg)
 
 This deck plays six different one-drops: [Deathrite Shaman](https://web.archive.org/web/20130326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), [Champion of the Parish](https://web.archive.org/web/20130326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish), [Doomed Traveler](https://web.archive.org/web/20130326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler), [Thrull Parasite](https://web.archive.org/web/20130326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrull+Parasite), [Rakdos Cackler](https://web.archive.org/web/20130326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler), and [Diregraf Ghoul](https://web.archive.org/web/20130326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diregraf+Ghoul). How do you even begin to choose the assortment you want? 
 

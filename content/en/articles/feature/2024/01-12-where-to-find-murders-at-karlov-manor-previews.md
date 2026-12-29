@@ -80,11 +80,11 @@ And if you want to see all the cards in one place, you can check out the [*Murde
 
 For the most up-to-date list of preview outlets, bookmark this page and check back each day during *Murders at Karlov Manor* preview season! The set releases on February 9, 2024. You can preorder *Murders at Karlov Manor* now through your [local game store](https://web.archive.org/web/20240112000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/v4ijOqNU_), and elsewhere *Magic* products are sold.
 
-![Murders at Karlov Manor Key Artwork](https://media.wizards.com/2024/images/daily/9ukoMb8DTPSC.jpg)
+![Murders at Karlov Manor Key Artwork](https://i.ormos.uk/2b/04/2b0412839920c0a5d0f655e653f6d5d79c0c98b09165b989b10863c9de94d503.jpg)
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240112000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/v4ijOqNU_) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240112000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/v4ijOqNU_)
 
 * * *
 

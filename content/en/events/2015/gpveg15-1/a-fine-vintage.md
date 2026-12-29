@@ -77,20 +77,20 @@ Vintage has more cards legal in it than any other format, so you’ll see plenty
 
 For example, I’m fairly certain Myth Realized was never tested with Standstill, but it sure seems good…
 
-![](http://media.wizards.com/2015/events/gpveg15-1/standstill.JPG)
+![](https://i.ormos.uk/dc/97/dc97b35ba44ac48ceac7648b9925f98acdde9432012190bfad59ea9d99aff5e0.jpg)
 
 This one might have actually come up in testing the format, since they were actually from the same block! Blightsteel Colossus might be the biggest, baddest, one-hit-kill creature in Vintage, but this kitten knows how to hide even the most indestructible of artifacts.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/relicwarder.jpg)
+![](https://i.ormos.uk/ca/29/ca2998b38b9f50d66b576c10c1407fe01cff52920a89535db331a54c3b9d7a1e.jpg)
 
 One innovative player, Keith Newyear (who [also has a keen interest in art](/en/events/2015/gpveg15-1/magic-personalized)) came with an Academy Rector deck that was made to search up Omniscience so it could do, well, so it could do this:
 
-![](http://media.wizards.com/2015/events/gpveg15-1/ominiscience.JPG)  
+![](https://i.ormos.uk/f8/de/f8de9b2631f09037891b20968b197f1f30859b4fd8ff47b1aa3e572e9905e5d2.jpg)\
 *For Omniscience! Play all of the things!*
 
 And, of course, Vintage wouldn’t be Vintage without the occasional first-turn kill, courtesy an opening hand Leyline of the Void and a Helm of Obedience. For those playing at home, Helm only stops milling when a card hits the graveyard, and with Leyline, none ever do. Goodbye library!
 
-![](http://media.wizards.com/2015/events/gpveg15-1/helm.JPG)
+![](https://i.ormos.uk/90/4c/904cdda931e33642b8fde042a653b6d460ca23ab04a1adec0974c3779f817c27.jpg)
 
 Of course, not every deck looks to win on the first turn. Some just try to prevent their opponents from doing, well, anything at all.
 
@@ -98,9 +98,9 @@ Of course, not every deck looks to win on the first turn. Some just try to preve
 
 There’s always room to innovate in Vintage as well. For instance, one player brought Stasis to the table. In the first photo, you can see one of the ways he planned to maintain the enchantment. In the second, you can see one of the odd ways his plans were thwarted.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/garruk.JPG)
+![](https://i.ormos.uk/4e/d5/4ed5deeac40ff17b38040ced0e619c52909995dc3eac9a05ecd63b4d46962956.jpg)
 
-![](http://media.wizards.com/2015/events/gpveg15-1/stasis.JPG)
+![](https://i.ormos.uk/8d/55/8d553996fe29d155ef75d93d5d177ab6f2b4e86d5ebcde370d618a1b319d01ea.jpg)
 
 At the end of the five rounds, however, many of the typical decks from Vintage came out on top.
 

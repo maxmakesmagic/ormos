@@ -70,7 +70,7 @@ Brimaz was cast to provide some defense, but Floch redoubled his efforts with [M
 
 This was a long war of attrition. Several times Floch made some respectable inroads, with [Monastery Swiftspear](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and [Gitaxian Probe](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) on turn one for example, and later with [Young Pyromancer](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) generating a total of five tokens.
 
-![](http://media.wizards.com/2014/events/gpmad14/fm8_fernandez.jpg)
+![](https://i.ormos.uk/18/6e/186e71ac93e719c4bcba7429cd05ee336584bbd873b9370742fab0b7bc6ac9a7.jpg)
 
 *Julio Fernandez*
 

@@ -58,7 +58,7 @@ Despite being relatively-new, Team Hareruya has deep roots and a rich heritage. 
 
 Tomoharu Saito leads the charge, and has rallied by his side several other titans, such as Hall of Famer Kenji Tsumura, three-time Grand Prix winner Yuta Takahashi. As a matter of fact, these close friends were last seen at Grand Prix Beijing, where they competed alongside each other in *Battle for Zendikar* Team Limited.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_Hareruya_SaitoTsumuraTakahashi.jpg)  
+![](https://i.ormos.uk/f0/49/f0492da678d9642bbd3e4fa51b86382c0fa222f70061f7bb8007efa29acc47c4.jpg)\
 *Team Hareruya Pros, last sighted at Grand Prix Beijing*
 
 Team Hareruya Pros didn't make the Top 4 in Beijing, but Pro Tour San Diego Top 8 competitor Yoshihiko Ikawa did. By doing so, he will join the above-mentioned three players at Pro Tour *Oath of the Gatewatch* in Atlanta next week, together with newly-inducted Hall of Famer, Shota Yasooka.
@@ -73,14 +73,14 @@ Gold Pros Paul Jackson, Huang Hao Shan and Yam Wing Chun are part of the team Sa
 
 With Saito already in a different time zone, will Team Hareruya Pros be lost?
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_Hareruya_TeamAtlanta.jpg)  
+![](https://i.ormos.uk/ae/ac/aeac49f2f8af623f5a251c107ef73707bc2ac970a7167d832f31356b26e629a5.jpg)\
 *From left, Yoshihiko Ikawa, Kenji Tsumura, Shota Yasooka, and Yuta Takahashi. These four form Team Hareruya Pros and will be cooperating for Pro Tour* Oath of the Gatewatch*!* 
 
 I hardly think so.
 
 Because I'm a little closer to the grapevine than you are, I know for a fact that they're far from being neglected. The roster is already stellar as it is! To make it more impressive, all four players have Pro Tour Top 8 appearances, totaling 10!
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_Hareruya_Chikara_Nakajima.jpg)  
+![](https://i.ormos.uk/0c/35/0c35a8f2cd2cc17371a7194e2971b0362461815c4f58d7a1cdf230454d8df01d.jpg)\
 *Chikara Nakajima, the secret advisor!*
 
 In addition, they also have a "secret advisor", who seemed to have been lost with time. Well, just because you can't see gravity doesn't mean it's not there! Chikara Nakajima, who is Saito's right-hand man in the massive Hareruya enterprise, might have slowed down in competitive *Magic* owing to managerial responsibilities, but let's not forget that he made the Top 8 of the very first Modern Pro Tour and remains very active in building the Japanese *Magic* Community! Back in 2011, Nakajima came in 4th at Pro Tour Philadelphia, the very same one that saw Samuele Estratti win with the recently-banned [Splinter Twin](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin). Nakajima's input and insights will benefit Hareruya Pros greatly, and his opinions are still very much sought after.

@@ -86,7 +86,7 @@ Buster, find us a channel to the ocean; it's time to talk about navigating large
 
 Take this situation, for example:
 
-![](http://media.wizards.com/2016/images/daily/BB20160721_Board1.png)
+![](https://i.ormos.uk/01/a6/01a65fd4cf710cd2cf33a486f71eb342fed1ca3c340a8fa8da7ceda709823620.png)
 
 We're in the midgame. It's Andy's turn. Neither player has any cards in their hand. (Presume Andy just drew and played a land, which Buzz already knew was there thanks to a previous effect.) How, if at all, should Andy attack here?
 
@@ -116,7 +116,7 @@ Next up, when it comes to blocking, the defender gets to set things up in a way 
 
 And then, finally, the big one: double blocking. If I have two 1/2 creatures, I usually shouldn't attack into your 2/2. But those same two 1/2s will totally hold off that 2/2 on defense. This means that in larger combats you have a wide range of possible combinations to use to stave off your opponent's attacks.
 
-![Jwari Scuttler](http://media.wizards.com/2016/images/daily/cardart_ROE_Jwari-Scuttler.jpg)
+![Jwari Scuttler](https://i.ormos.uk/5c/52/5c524fe79325e3a9d07736e32229fcdd73162c128a5d6b7a87b4dc358b64bc1f.jpg)
 
 [Jwari Scuttler](https://web.archive.org/web/20160721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jwari+Scuttler) | Art by [Andrew Robinson](https://web.archive.org/web/20160721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Andrew+Robinson%22%5d)
 
@@ -130,7 +130,7 @@ The first thing I always recommend when trying to navigate a combat phase is to 
 
 If you make any given attack, how would you react in your opponent's shoes? Let's look back at the situation from the beginning of the article.
 
-![](http://media.wizards.com/2016/images/daily/BB20160721_Board1.png)
+![](https://i.ormos.uk/01/a6/01a65fd4cf710cd2cf33a486f71eb342fed1ca3c340a8fa8da7ceda709823620.png)
 
 Let's say Andy is considering the attack of just his [Hungering Yeti](https://web.archive.org/web/20160721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungering+Yeti). How does he think Buzz would block here?
 
@@ -162,7 +162,7 @@ Well, once again, let's assume no chump blocks are going to be made here—there
 
 Well, that [Elvish Visionary](https://web.archive.org/web/20160721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary) is basically always going to block that [Wicker Witch](https://web.archive.org/web/20160721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicker+Witch). It's a favorable trade, and in any double block situation here the Visionary is going to be weaker than the Scuttler.
 
-![](http://media.wizards.com/2016/images/daily/BB20160721_Board2.png)
+![](https://i.ormos.uk/59/7b/597b19a8ded9b6b2bfed749ceea8e43637c2cfd7106bf79beae7445030ec375f.png)
 
 After that, one option is for Buzz to double block the Yeti with those Scuttlers, trading off with one of them, do the aforementioned Visionary-Witch trade, and then take 3 from the Giant. This leaves Andy with a [Hill Giant](https://web.archive.org/web/20160721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) and Buzz with a [Jwari Scuttler](https://web.archive.org/web/20160721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jwari+Scuttler) and a [Whisperer of the Wilds](https://web.archive.org/web/20160721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds) plus 3 less life.
 
@@ -216,7 +216,7 @@ This means that if you can figure out their potential blocks and they have to tw
 
 For example, consider this (somewhat absurd) board state.
 
-![](http://media.wizards.com/2016/images/daily/BB20160721_Board3.png)
+![](https://i.ormos.uk/47/c9/47c9f26ee7e620e014d305543cb70263b0f7718e3053895516c124d5c9c11b95.png)
 
 If Andy attacks with all three of his Yetis here, the best Buzz can do is double block two of them—trading two of Andy's cards for four of Buzz's, and leaving him with a Yeti intact! That's definitely a good attack for Andy.
 
@@ -242,7 +242,7 @@ But it can be much subtler than just "Am I going to die next turn?" It's about c
 
 Let's run through two more combat situations with the original scenario.
 
-![](http://media.wizards.com/2016/images/daily/BB20160721_Board1.png)
+![](https://i.ormos.uk/01/a6/01a65fd4cf710cd2cf33a486f71eb342fed1ca3c340a8fa8da7ceda709823620.png)
 
 First up, let's say Andy attacks with just his two beefiest creatures: [Hill Giant](https://web.archive.org/web/20160721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) and [Hungering Yeti](https://web.archive.org/web/20160721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungering+Yeti).
 

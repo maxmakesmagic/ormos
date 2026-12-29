@@ -156,7 +156,7 @@ Spearmaster Boruvo cleared his throat and said, "Goddaughter."
 
 Again, Miss Revane leaned in to whisper, "Who is this Araithia?"
 
-![](https://media.wizards.com/2019/images/daily/cardart_WAR_Nissa-Who-Shakes-the-World.jpg)
+![](https://i.ormos.uk/c9/c3/c9c3ffe5bd120ac39948ad909fa5fe3aa7aa4385e965ec16d1d2bf7d5f332d1b.jpg)
 
 [Nissa, Who Shakes the World](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Who+Shakes+the+World) | Art by: [Chris Rallis](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -266,7 +266,7 @@ Mistress Kaya hesitated, looking almost embarrassed. But then she straightened h
 
 Milady Emmara almost chuckled. She certainly smiled as she shook her head, the way my mother used to shake her head at me when I was being particularly silly.
 
-![](https://media.wizards.com/2019/images/daily/cardart_GRN_Emmara-Soul-of-the-Accord.jpg)
+![](https://i.ormos.uk/2c/9b/2c9ba89420bb63ebbd0b990f8dacb070088e91c20417e54aa70b910101238238.jpg)
 
 [Emmara, Soul of the Accord](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emmara%2C+Soul+of+the+Accord) | Art by: [Mark Winters](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mark%20Winters%22%5D)
 
@@ -422,7 +422,7 @@ Then Gan Shokta smiled: "I see her."
 
 Borborygmos grunted his own acknowledgement, and a few others in the crowd nodded too, though most were only pretending to see me to impress their betters.
 
-![](https://media.wizards.com/2019/images/daily/cardart_GTC_Borborygmos-Enraged.jpg)
+![](https://i.ormos.uk/04/cf/04cf3c05ec7a6d192f1827b3684d8f8fa8a3872c219923695af93d6fca506a80.jpg)
 
 [Borborygmos Enraged](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borborygmos+Enraged) | Art by: [Aleksi Briclot](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aleksi%20Briclot%22%5D)
 
@@ -514,7 +514,7 @@ She led the three of us deeper into Korozda, the Maze of Decay, which meant by d
 
 We—or rather the three of them, as no one noticed me, of course—had already been admitted into Korozda by passing beneath the fortress of Pevnar, the Hanging Keep, an upside-down castle with foundations fixed to the ceiling. Master Zarek had been prepared for opposition from the Krunstraz that garrisoned the keep. But the insect-like kraul warriors simply watched us (or, you know, the three of them) enter the maze.
 
-![](https://media.wizards.com/2019/images/daily/cardart_GRN_Kraul-Harpooner.jpg)
+![](https://i.ormos.uk/89/c0/89c0511b1a0439577326e6c62d3702360393fbdb283f9fe886e8636d37607f64.jpg)
 
 [Kraul Harpooner](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kraul+Harpooner) | Art by: [Kev Walker](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kev%20Walker%22%5D)
 
@@ -650,7 +650,7 @@ Mister Goldmane squinted at her with his one good eye and said, "You must be Vra
 
 Queen Vraska frowned but said, "Bring everyone down. The Golgari will keep them safe. You have my word."
 
-![](https://media.wizards.com/2019/images/daily/cardart_WAR_Vraska-Swarms-Eminence.jpg)
+![](https://i.ormos.uk/85/2c/852c97c5110ea2aaad428323e4771594b22946df5ee72c080bcc5cae48428a59.jpg)
 
 [Vraska, Swarm's Eminence](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%2C+Swarm%27s+Eminence) | Art by: [Anna Steinbauer](https://web.archive.org/web/20190529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 

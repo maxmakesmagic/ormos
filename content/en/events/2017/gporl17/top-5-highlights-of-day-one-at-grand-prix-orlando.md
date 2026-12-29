@@ -82,7 +82,7 @@ Sitting behind a wall of blockers, Larsson was working to figure out how to best
 
 # A Family Reunion
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Nalaars2.jpg)
+![](https://i.ormos.uk/04/be/04bef3682b95a945cfd742be7bc36a96068dc4c97aec4de7a58c5fca32e444f6.jpg)
 
 Who doesn't love a good family get together, especially one for a family so often apart?
 
@@ -94,7 +94,7 @@ A [Cathartic Reunion](https://web.archive.org/web/20170326000000/http://gatherer
 
 This is the first picture we have available of Charlie Manter.
 
-![](http://media.wizards.com/2017/events/gporl17/gptam02_114hrnandez.jpg)
+![](https://i.ormos.uk/50/aa/50aa3a5c0556af5a7f8569b0c5f26fca1766ec54a8e0160dfa1b3a838223e506.jpg)
 
 It's from Grand Prix Tampa in 2002, and today all Manter can do is laugh at his younger self and that outrageous bleach-blonde hair.
 
@@ -112,7 +112,7 @@ Not that it dulled his expectation as he played his way through Day One in Orlan
 
 Entering the final round on Saturday, that dream was still alive and well – Manter sat at 6-1-1.
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Charlie2.jpg)  
+![](https://i.ormos.uk/9b/e3/9be395829247c668977af9784f0e1b0d2abf75895eb4b26eabfa945555ea1e7f.jpg)\
 *Charlie Manter*
 
 # Noah Bradley Takes on All Comers
@@ -123,13 +123,13 @@ Fan favorite Noah Bradley is the exception. After years of not partaking in the 
 
 In Orlando, he's found a way to do both.
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Bradley1.jpg)
+![](https://i.ormos.uk/3a/bd/3abddd2235718702649a1468fb173c94f5572b68947a90c3c5e02f81e940908b.jpg)
 
 Bradley worked with Tournament staff to devise quite the solution. He played the entire day – including Round 9 with a shot to advance to Day Two – from the artist booth. An innovative solution to a unique problem, it delighted opponents to meet Bradley at his booth to play. That included Hall of Famer Willy Edel, whom Bradley defeated in a friendly but meaningful match.
 
 Will the Noah Bradley Feature Match become a staple of future events? We can only hope.
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Bradley2.jpg)
+![](https://i.ormos.uk/0b/66/0b66f4b2e6e8e2c92b77fd42f30abe116ef052a9992549bd4a8a80402582a7fb.jpg)
 
 # Pikula Leads the Undefeated
 
@@ -137,4 +137,4 @@ It's been 12 years since Chris Pikula last made the Top 8 of a Grand Prix. But a
 
 Joining Pikula at the top is Stephen Neal, Patrick Tierney, Jorge Mantilla, and Luis Salvatto. Together, the five players sit atop the standings, with a leg up on the 400 or so players who will return to compete on Day Two for a possible shot at the Top 8.
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_UndefeatedTwitter.jpg)
+![](https://i.ormos.uk/45/90/459027e7dfd248a4559661bd791ec32a66073532d671f1dc7e78a5eef106103d.jpg)

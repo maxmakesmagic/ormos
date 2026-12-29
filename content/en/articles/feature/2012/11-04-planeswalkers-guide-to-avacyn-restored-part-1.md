@@ -101,7 +101,7 @@ Because it is centered in Nephalia, Flight Goldnight deals with necro-alchemists
 
 Any trials against heretics or criminals in the four provinces are presided over by a high priest, but an angel of Flight Goldnight always witnesses the proceedings. Angels are not present at executions, however. These are carried out by nameless executioners. Unlike angels from Flight Alabaster, the soldier-angels of Goldnight always travel armed. When a new cathar regiment is posted in a remote region of Kessig or Stensia, an angel accompanies them on their journey. Angels are unable to remain too long in Stensia because of the lack of wards in that area, however. Even after a couple of days in the province, an angel's resolve weakens dramatically.
 
-![](http://media.wizards.com/images/magic/daily/features/feature190c_u0yiw2ixsb.jpg)
+![](https://i.ormos.uk/79/3d/793d2d4c1e5882ad75523d61b37e0e27b17c1ba0c70b95e7bb6079fac0accea2.jpg)
 
 Art by [Cynthia Sheppard](https://web.archive.org/web/20121104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Cynthia+Sheppard%22])
 
@@ -117,13 +117,13 @@ This faith was rewarded with the shattering of the Helvault. Gisela's power not 
 
 These are the angels of birth, rebirth, and purity, and are associated with the New Moon season. Their magic is said to ward humans against harm in life. This is the smallest flight of angels, and its primary function had been scouting and tracking werewolves and other marauding monsters. When Avacyn disappeared, they moved their home from Thraben to Videns, a holy site in the far reaches of the Gavony province. The angels of this flight continued to travel through remote areas, trying to prop up the failing wards in regions far beyond the safety of Thraben.
 
-![](http://media.wizards.com/images/magic/daily/features/feature190c_2dw5rdrgb5.jpg)
+![](https://i.ormos.uk/ca/37/ca3724b24a03b154e90e32cd702874dcc7768f62ff760b76cca2abd3ee9096b9.jpg)
 
 Gisela, Blade of Goldnight | Art by [Igor Kieryluk](https://web.archive.org/web/20121104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Igor+Kieryluk%22])
 
 Because they are closer to Kessig than the other flights, the Heron angels were instrumental in the inquisition against werewolves. They worked closely with the cathars stationed in Kessig. In the final days before Avacyn's return, ferocious howlpacks ran wild over Kessig, forcing countless humans to take up residence in walled settlements protected by too few angels and cathars. The Flight of Herons directed its efforts on this threat, and its presence saved untold lives. Of all the flights, the Herons were the closest to giving up on Avacyn. They believed they would have to turn to forces in nature for new sources of power and security.
 
-![](http://media.wizards.com/images/magic/daily/features/feature190c_5hm0aj2ney.jpg)
+![](https://i.ormos.uk/5d/c0/5dc0ab0804f134e37fa9ffc499141513004b986cc27b2f936fdd219bd3f943c5.jpg)
 
 Art by [Todd Lockwood](https://web.archive.org/web/20121104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Todd+Lockwood%22])
 
@@ -139,7 +139,7 @@ When Avacyn was bound within the Helvault, the archmages lost most, if not all, 
 
 Others focused on the natural elements of the land, relearning the strange alchemical properties of nature and harnessing them to their purpose. A few reopened ancient tomes about healing plants, sacred springs, and magical wards to continue ministering to those in need.
 
-![](http://media.wizards.com/images/magic/daily/features/feature190c_v4qzcf377e.jpg)
+![](https://i.ormos.uk/75/ce/75ced7fb5bc74e35de1e353fce1d88e31154c300b06c1c308253c45ec2048331.jpg)
 
 Art by [Lucas Graciano](https://web.archive.org/web/20121104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Lucas+Graciano%22])
 
@@ -153,7 +153,7 @@ Now that Avacyn has returned, the archmages are infused with power yet again and
 
 It's been years since anyone on Innistrad has seen any of the elegant, heron-headed species of griffin known as the gryff. Gryffs are longer and leaner than the traditional Innistrad griffin, with flexible necks, sleek hindquarters, lance-like beaks, and equine hooves. Gryffs are swift and nimble flyers, natural enemies of dark creatures, and a powerful force for the side of Avacyn and her angels.
 
-![](http://media.wizards.com/images/magic/daily/features/feature190c_s0wu564jj6.jpg)
+![](https://i.ormos.uk/45/0f/450fdd8adfe0a755b5b1a484fe2c1d3b2e33b7760e591758d0641f2d05bba28e.jpg)
 
 Art by [Jason Chan](https://web.archive.org/web/20121104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Chan%22])
 
@@ -161,7 +161,7 @@ Gryffs are sensitive creatures. They have been known to become visibly agitated 
 
 Gryff-knights are Avacyn's aerial cavaliers. Most griffins are too surly or unpredictable to be ridden, but gryffs seem naturally suited to mounted combat, as their agility and poise translate into a smooth but maneuverable ride. Cathars of the Gryffbond Order, or simply the gryff-knights, are a type of cathar dedicated to mounted combat in the skies. Gryff-knights are paired off one-to-one with their gryff companions and stay with that union until one of them dies. Knights swear solemn oaths to their gryff companions, and it is thought the gryffs answer in kind. Gryff-knights are not like griffin riders on other planes, because they recognize the beast under their saddle is the greater being in the equation; they are merely there to aid and protect the gryff. Gryff-knights learn to read the moods and even understand the vocalizations of their gryff companions and can tell when a gryff has sensed nearby evil.
 
-![](http://media.wizards.com/images/magic/daily/features/feature190c_cqywvb38ql.jpg)
+![](https://i.ormos.uk/fb/d7/fbd7e0a9a7e57b47a0650be1fe16114561f3c89f08c658bfc163bf3eb95132d4.jpg)
 
 Art by [Jason Chan](https://web.archive.org/web/20121104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Chan%22])
 
@@ -171,6 +171,6 @@ Even in this time of Avacyn's return, evil still lurks. The Gryffbond Order has 
 
 Devil's Breach. Once just a story that far-ranging trappers and woodsfolk would talk about around the fireplace, the Devil's Breach has now opened up wider and deeper, revealing tunnels and pathways into realms infernal and twisted. Imps, devils, and demons clamoring to get to the surface can now rush out into Innistrad to ply their homicidal trade to all and sundry. All these changes are no doubt caused by the release of Griselbrand from the Helvault. The Devil's Breach is now a massive tear in the surface spewing out brimstone and fire. The surrounding forest, once green and lush, has charred and blackened, while imps and devils dance all day and night to the flickering fire spewing from the chasm.
 
-![](http://media.wizards.com/images/magic/daily/features/feature190c_52iywf3inq.jpg)
+![](https://i.ormos.uk/73/9a/739a89693ec304d129712fd406a11836c22bf1aeb49f04dea79c0c371b559b33.jpg)
 
 Art by [Lucas Graciano](https://web.archive.org/web/20121104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Lucas+Graciano22])

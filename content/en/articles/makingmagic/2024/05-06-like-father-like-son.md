@@ -78,7 +78,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-![](https://media.wizards.com/2024/images/daily/Gene%20&%20Mark%202_1920.jpg)
+![](https://i.ormos.uk/1a/e9/1ae98115ae9deb83b84bac8534385de23bdbb2d271c19ba0105b7f6e56bebecf.jpg)
 
 On Wednesday, April 17, my father, Gene Rosewater, died peacefully in his sleep. He suffered from Alzheimer's disease and aphasia, and his health had declined over the six months prior. My father was a diehard gamer and is the reason that I got into gaming. When I was first offered a job at Wizards, I was a bit conflicted as I had always envisioned being a writer (with a long-term plan to create television shows), so I called each of my parents to talk with them about the decision.
 
@@ -90,7 +90,7 @@ I believe that a designer is shaped by their experiences and their relationships
 
 **"If you're not enjoying the game, change the rules."**
 
-![](https://media.wizards.com/2024/images/daily/Gene%20and%20Mark%20playing%20Magic_1920.jpg)
+![](https://i.ormos.uk/e6/3a/e63a1e4038a7b671a0f6996a35c17774428944a758ad802545a722ddcc01506e.jpg)
 
 This was an early lesson I learned from him. If we were playing a game and my dad didn't like how it was playing, he'd change the rules until he liked how it played. As a game player, he taught me that you are empowered to make the game what you want it to be. Games serve the players, not vice versa. This completely shaped how I thought of games, and I think it was one of the things that most drew me to *Magic*. The power for the player to adapt the game is built into *Magic*. It's a core part of both its structure and its philosophy.
 
@@ -110,7 +110,7 @@ Telethopter. You tap a creature because they're controlling the radio-controlled
 
 **"The players make the game enjoyable."**
 
-![](https://media.wizards.com/2024/images/daily/80190761-SLD-001-0313_1920.jpg)
+![](https://i.ormos.uk/5f/b6/5fb617edeb0b8db0eaf4e6c6031c39af96aceb8c3812ca6fce54d6fa4b7c7ed8.jpg)
 
 This was one of those things my dad said that I originally didn't believe. *The players don't make the game fun*, I thought, *the game makes the game fun.* But then I had an experience that made me understand what my dad was saying all along. In college (I went to Boston University), I had a group of friends that enjoyed playing games. We loved going to the game store as a group, buying a new game, and taking it home to play. Our track record was amazing. All the games we picked out were tons of fun.
 
@@ -136,7 +136,7 @@ The first week of what expansion's design was done in my father's house in Lake 
 
 **"Do what fills you with joy."**
 
-![](https://media.wizards.com/2024/images/daily/Steamboat%20Poster_1080.jpg)
+![](https://i.ormos.uk/97/bf/97bfb9cb5fb7f77d5b0cf5f3c7b2c2d1365d110ef758dd507be2774626c82e94.jpg)
 
 My dad had five great loves: games, computers, working with his hands (he did a lot of woodworking and metalwork), photography, and skiing. His parents encouraged him to be a doctor, so he chose a field where he could work with his hands, dentistry. He built a dental practice in downtown Cleveland. But dentistry wasn't his passion, so in his 50s, he sold his practice, moved to Lake Tahoe, California, and became a ski instructor for 25 years. He set up his garage to be a wood- and metalworking studio and made endless items. He took numerous photos, adorning walls throughout the house. My house is filled with many of his crafts and photos. And, of course, he played a lot of games, many on his computer.
 
@@ -156,7 +156,7 @@ My dad and I played in a big tournament where, at the very last minute, we were 
 
 **"Don't be afraid to take risks."**
 
-![](https://media.wizards.com/2024/images/daily/Gene%20goofy_1920.jpg)
+![](https://i.ormos.uk/e4/1c/e41cde9669cc115640753de6e0f0292c52ba0c7e36503b85dad25e44234a2490.jpg)
 
 When I was twelve, my parents bought a day camp (along with two other families). Why did they do it? They thought it would be fun. The camp ran for a couple years but didn't work out, and my parents had to sell it. I remember talking with my dad about it years later. I asked him if he regretted buying the camp. He said it wasn't a great decision financially, but sometimes in life, you have to be willing to try things. A lot of opportunities happen because you opt into them, and you can't let the fear of failing keep you from trying.
 
@@ -182,7 +182,7 @@ Tom Chanpheng from Australia. This is the world championship where the winner go
 
 **"You want to surprise people every once in a while."**
 
-![](https://media.wizards.com/2024/images/daily/80190706-SLD-001-0044_1080.jpg)
+![](https://i.ormos.uk/ba/cc/baccc4fc55197e34e4e7cf10fd969a02b9c99610ad6830aca96b9877bad63a57.jpg)
 
 One year for my dad's birthday, my parents told my sister Alysse and me (we were eight and nine, respectively) that we were going to travel to a restaurant in Pennsylvania (we lived near Cleveland, Ohio). We ended up getting lost and found ourselves driving past a resort called Seven Springs. My sister and I asked if we could go and take a look because we had heard about it. Our parents were okay with it if they came along. We asked if we could stay at the resort, but our mom told us we didn't have any luggage. We asked if we could walk in and see the place, and our parents agreed. Once inside, Dad walked up to the front counter with us and said, "Rosewater, party of four."
 
@@ -216,15 +216,15 @@ My dad attended one other World Championship, this one in 1997, held in Seattle 
 
  
 
-![Jakub Šlemr](https://media.wizards.com/2024/images/daily/1920x1269_Worlds-1997_Jakub-Slemr.jpg)
+![Jakub Šlemr](https://i.ormos.uk/47/f8/47f854a3553b723524ffcf11ace5d7b5af308396cbbe0e4b1ff66cf2647c23d9.jpg)
 
 Jakub Šlemr from the Czech Republic. The one other fun factoid from this event was that we did a show on it for ESPN2, which I spent most of my time at the event working on. The person we hired to be the on-air talent for the show was a young Jeff Probst.
 
 **"Raise your child for who they are."**
 
-![](https://media.wizards.com/2024/images/daily/80190681-SLD-001-0050_1080.jpg) ![](https://media.wizards.com/2024/images/daily/80190681-SLD-001-0111_1080.jpg)
+![](https://i.ormos.uk/31/39/313946a3c1ffc25fc72aa7a69399234aa588eb0c73ea2ffd9a6327191c25e878.jpg) ![](https://i.ormos.uk/ee/3b/ee3b634176562ac40dd5d50a344dc825b981edf60df6e4f5b71f72ebbc0a2fa1.jpg)
 
-![](https://media.wizards.com/2024/images/daily/80190681-SLD-001-0060_1920.jpg)
+![](https://i.ormos.uk/8d/7f/8d7f690b1ffc100e496157e26ec694e0832cd7caccbb20ce42b897cabbb1df38.jpg)
 
 When my oldest daughter Rachel was born, I called my dad to let him know she was born. While on the phone, I asked if he had any advice for raising a child, and he said, "Raise your child for who they are."
 
@@ -232,7 +232,7 @@ My dad was a jock. He wrestled in high school. He got a wrestling scholarship fo
 
 This lesson is easy to apply to design. When I'm designing a set, the goal is not to make it into what I want it to be. A good set design is about figuring out what the set wants to be and then designing it such that it maximizes its own potential. I often get asked how I don't fall into the rut of just making the same set time after time. The answer is I simply let each set become the thing it wants to be. As a designer, it's my job to nurture a set, understand what makes it unique, and then lean into that. I'm super proud of my design of *Zendikar*, *Ravnica*, and *Innistrad*, but much like my three children, each has its own identity, and the reason for my happiness with them is I was able to let each be what they wanted to be.
 
-![](https://media.wizards.com/2024/images/daily/Gene%208%20by%2010_1920.jpg)
+![](https://i.ormos.uk/1c/78/1c78dc293a229805f1b6ea223e8a77d41d260d286d2130d7d649d8e6e8bcddf4.jpg)
 
 Today's article is only a small glimpse into who my dad was, but I hoped to give a hint at what a wonderful man he was and how his philosophy about life and games lives on through me and thus through *Magic*. As always, I'm eager to hear any feedback on today's column. You can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)) to let me know.
 

@@ -68,7 +68,7 @@ archive_source:
   sha256: 8159aa4266e2d7ee78d5408439b1780db2bea70c0b558045af85c488ab9cd09a
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/AKH_Sun_oasdD.png)
+![](https://i.ormos.uk/fb/f0/fbf034bc97399bfd3bccdad026bb29d505f77a40897b4669f3082bfe29e7704e.png)
 
 **Previous story**: [Servants](/en/articles/magic-story/2017/04-19-servants)
 
@@ -78,7 +78,7 @@ render_recovery: []
 
 Nissa wandered through empty streets, meandering through hell.
 
-![Forest](http://media.wizards.com/2017/images/daily/cardart_AKH_Forest-C_.jpg)
+![Forest](https://i.ormos.uk/96/3f/963f466085a5348a15e59b53c86ccea74d57740954de6dfdb5c64518ea1616f9.jpg)
 
 Forest | Art by [Titus Lunter](https://web.archive.org/web/20170426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -134,7 +134,7 @@ From the rough floor, a weakly uttered gasp, "No . . . you are not . . ."
 
 She heard no more as she plunged into the blue light.
 
-![Essence Scatter](http://media.wizards.com/2017/images/daily/cardart_AKH_Essence-Scatter.jpg)
+![Essence Scatter](https://i.ormos.uk/35/e2/35e2efffe175737226dc5d484e218804963f189a93bf62e142636475fc11001b.jpg)
 
 [Essence Scatter](https://web.archive.org/web/20170426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) | Art by [Josh Hass](https://web.archive.org/web/20170426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josh+Hass%22%5d)
 
@@ -194,7 +194,7 @@ The illusions intensified around her, calling her name, begging her to open her 
 
 She floated in an airy blue sky. No, not quite a sky. A pale blue canvas, empty, waiting for meaning. More illusion, but Nissa felt a sense of control, a wakefulness, that had eluded her during the nightmares. Below Nissa saw the remnants of the nightmare trap, dark purple swirls that had elicited such terror.
 
-![Daze](http://media.wizards.com/2017/images/daily/cardart_IVC_Daze.jpg)
+![Daze](https://i.ormos.uk/d9/eb/d9eb077ec8d5a275c96c371fa7a3e524c71168c34764c024d0114ca1c9b82582.jpg)
 
 [Daze](https://web.archive.org/web/20170426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) | Art by [Richard Wright](https://web.archive.org/web/20170426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -232,7 +232,7 @@ The scene shifted, swirls of illusion moving to paint the canvas anew.
 
 Awkward figures wrapped in white linen bent and dug in the harsh sands. Mummies, they called them. The anointed. Hundreds, thousands of the mummies dug into a deep pit, pulling out a blue ore. Cartloads of the ore snaked their way in a large procession toward the city.
 
-![Stone Quarry](http://media.wizards.com/2017/images/daily/cardart_AKHPW_Stone-Quarry.jpg)
+![Stone Quarry](https://i.ormos.uk/5b/29/5b2915997a33d70de21c9bcbbd3e092a0dca0198fb6ddb650b0236789a99344f.jpg)
 
 [Stone Quarry](https://web.archive.org/web/20170426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Quarry) | Art by [Florian de Gesincourt](https://web.archive.org/web/20170426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian+de+Gesincourt%22%5d)
 
@@ -284,7 +284,7 @@ The angel put a hand to Nissa's chin. She gently tipped Nissa's head up, looking
 
 A new voice boomed. "**Who makes a mockery of my trial?**"
 
-![Winds of Rebuke](http://media.wizards.com/2017/images/daily/cardart_AKH_Winds-of-Rebuke.jpg)
+![Winds of Rebuke](https://i.ormos.uk/42/d4/42d476cc744a722814a1f8219d6d2ab0a21c83b5ad2e33e02746c7468f863cdd.jpg)
 
 [Winds of Rebuke](https://web.archive.org/web/20170426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winds+of+Rebuke) | Art by [Mathias Kollros](https://web.archive.org/web/20170426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mathias+Kollros%22%5d)
 

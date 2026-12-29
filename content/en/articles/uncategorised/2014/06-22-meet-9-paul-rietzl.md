@@ -70,7 +70,7 @@ Like most players getting into the game, Rietzl's first brush with the game came
 
 For many people, playing a game with an older kid, having him beat you repeatedly, and losing all of your sweet stuff might have really turned them off to the game. I wouldn't be surprised if more than one potential *Magic* player met an untimely demise in a similar situation. But Rietzl saw things differently. He began to see the strategy of the game, and, as he did, his interest in it really grew.
 
-![](http://media.wizards.com/2014/events/gpchi14/PTAms_Winner.jpg)
+![](https://i.ormos.uk/0a/49/0a49c78ece47e92a14d906f8dce83aee7a282bd05e8289700027f1ae3515e5c8.jpg)
 
  
 
@@ -116,7 +116,7 @@ The analogy extends beyond there, as well. Any fighter worth his salt will gush 
 
 I give complete credit to my network. They have made me what I am today. Look at Jamie Parke, for example. He's an excellent player, but it's still tough to do as well as he's done just coming out of the cold. But when you combine the fact that he's an excellent player with the fact that he joined up with Pantheon, he's probably a Top 20 player in the world right now. He has to be on anyone's fantasy radar for the next Pro Tour. There are players that win a player of the year or have a platinum season, but they fall off. The players that you remember as legends, the ones that last forever, they're the ones that are able to sustain that success. They're the guys that have wins in more than just one format. They aren't specialists. They're just simply the best. I have a lot of respect for guys who have been able to do that."
 
-![](http://media.wizards.com/2014/events/gpchi14/rietzl3.jpg)
+![](https://i.ormos.uk/63/76/63760776a79e35259beb9568ae68bbeeebe1af55a47c27cbb0b35743a49380c2.jpg)
 
  
 

@@ -66,11 +66,11 @@ render_recovery: []
 
 It's here! It's finally here! [*Modern Masters* Weekend is upon us](https://web.archive.org/web/20150527000000/http://magic.wizards.com/en/game-info/products/card-set-archive/modern-masters-2015-edition)!
 
-![](http://media.wizards.com/2015/images/daily/LI20150506_MM2.png)
+![](https://i.ormos.uk/d2/8c/d28c88cf4bbe2ad315c59cdc99239533d159660155397a3de70e782e968bea98.png)
 
 I am writing this on Monday afternoon. Around this time on Tuesday, I will be at Seattle/Tacoma International Airport waiting to board a plane to Japan, where I'll be for the next week as part of the Grand Prix Chiba coverage team.
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Chiba.png)
+![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 Chiba, like the other two Grand Prix, is special in several unique ways. It holds the record as the fastest sell-out for a Grand Prix main event *ever*. It's going to be Japan's largest Grand Prix in history.
 
@@ -96,7 +96,7 @@ There's a lot to take in for this weekend, so here are some quick facts for you 
 
 Up next…
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Utrecht.png)
+![](https://i.ormos.uk/92/5c/925c7fb10045c1dac8ad66342112d429a951c942e312bc795fb2b586954b0ba0.png)
 
 As I write this, Grand Prix Utrecht's main event is at 3,380 preregistered players. That number is expected to rise as the main event approaches.
 
@@ -122,7 +122,7 @@ Here's the rundown on Utrecht:
 
 And finally…
 
-![](http://media.wizards.com/2015/images/daily/GP_City_LasVegas.png)
+![](https://i.ormos.uk/05/93/0593cb3ce68f59fad49a25be52e52f6a6d00c035d3387bab167b525a1ce35146.png)
 
 Oh, Vegas. You're not only well known for fun nights on the town and great dining. You've also become well known for *Magic* Grand Prix that are best described as "legendary."
 

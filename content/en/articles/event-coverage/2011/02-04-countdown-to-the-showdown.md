@@ -88,7 +88,7 @@ Level 5 judge Sheldon Menery, then a Level 3, was in the unique position of both
 
 Pro Tour Philadelphia was a unique one-time event in the history of Pro Tour *Magic*. The format for the event was Kamigawa Block Constructed and the Pro Tour utilized the Skins payout. Each round of the Pro Tour was worth an escalating prize for the winner and nothing for the loser. Once a player took three losses they were eliminated from the event. It was a bizarre tournament in which you could go 1-3, win money and, depending on where you took your losses, the prize that players in the Top 8 won could vary wildly.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/images/magic/daily/twtw/twtw128_2.jpg"></div>&#10;&#10;			<div><i>Gadiel Szleifer and Kenji Tsumura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/81/c1/81c11cd802acd23c50836c2c5485e947733d5d967694506c2e6b81a6ed9ed58b.jpg"></div>&#10;&#10;			<div><i>Gadiel Szleifer and Kenji Tsumura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -110,7 +110,7 @@ Mike Flores had a booth-side seat for the match and recalled it vividly:
 
 Prior to this tournament I sat down with the Your Move Games squad to get a little insight into the Extended format. I was struck at the time by the fact that none of them—Rob Dougherty, Darwin Kastle, or Justin Gary—seemed to be on the same page about what deck to play. Hardly the type of behavior you would expect from a super team like YMG. In the end they all played different decks with Rob choosing to play Reanimator, Darwin played the Rock, and Justin Gary took [Cognivore](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore) from the bulk rare box to trade binder staple with his take on [Oath of Druids](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/images/magic/daily/twtw/twtw128_3.jpg"></div>&#10;&#10;			<div><i>Rob Dougherty and Justin Gary</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/26/cb/26cb6cd31e718c83f1e5d962eb691cf37482085351bb9822b1430053e2cda893.jpg"></div>&#10;&#10;			<div><i>Rob Dougherty and Justin Gary</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -124,7 +124,7 @@ Coverage reporter extraordinaire Josh Bennett was sitting courtside for this mat
 
 Before this tournament started Randy Buehler and I announced our picks for the winner. Coming hot on the heels of his win in Berlin and a near miss at Worlds Luis Scott-Vargas had become one of the game's elite players and was a slam-dunk pick for Randy. Me? I always pick a Gabriel Nassif or Paulo Vitor Damo da Rosa figuring I have a one in five chance of having a horse in the running down the Top 8 stretch and I went with Nassif—who, to this point, had still not won an individual title.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/images/magic/daily/twtw/twtw128_4.jpg"></div>&#10;&#10;			<div><i>Gabriel Nassif and Luis Scott-Vargas</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6a/13/6a1342c8bccb598f10ed620e995584c8f3b5d94c977981c2074264435939e9b3.jpg"></div>&#10;&#10;			<div><i>Gabriel Nassif and Luis Scott-Vargas</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -146,7 +146,7 @@ It is hard to imagine another showdown between two players at their height of po
 
 Guillaume vs. Guillaume is clearly an honorable mention in this category and could easily be a justifiable Top 5 match but it just does not get any better than this Hall of Fame showdown between two of the greatest players to ever tap some mana played before the ESPN cameras. Bob Maher had already won a Pro Tour earlier that season in Chicago and was in his full-blown ascent to the title of The Great One. For Jon, it was his second go-round on the Pro Tour and he was having a similarly terrific year, which included winning his National Championship. Had that event counted toward Pro Points like it does today it could have meant another Player of the Year title for the suited-up Jonny Magic.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/images/magic/daily/twtw/twtw128_5.jpg"></div>&#10;&#10;			<div><i>Bob Maher, Jr. and Jon Finkel</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/7e/75/7e75d9a3557c9dc61f2cb59ffbd7ffe0e7b4f010da60a5b3d96bc7f05a00c560.jpg"></div>&#10;&#10;			<div><i>Bob Maher, Jr. and Jon Finkel</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

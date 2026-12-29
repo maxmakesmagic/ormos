@@ -59,7 +59,7 @@ render_recovery:
   - mtgseriousfun@gmail.com
   occurrences: 1
 ---
-![](http://media.wizards.com/2014/images/daily/sf20141007_groupshot.jpg)
+![](https://i.ormos.uk/5c/68/5c68fde8518aaeb27d8981b036371f29565dd08500e0e9a09bf8cda6588ae338.jpg)
 
 This Prerelease almost didn't happen. Several months ago, I decided I was going to attend [IlluXCon](http://www.illuxcon.com/), a convention featuring art from imaginative realists, aka science-fiction and fantasy art. It is held every year in Allentown and I encourage all of you to go. However, this article is not about my trip to IlluXCon (that will come someday down the road). It wasn't until after I had booked the rooms and bought the tickets that I discovered the Prerelease landed on the weekend of IlluXCon. After looking at the schedule, I decided I could skip the final day of IlluXCon and run the Prerelease on a Sunday. The problem is that the library is closed on Sundays.
 
@@ -73,7 +73,7 @@ We could use the entire library. With some late additions, I had more players th
 
 We weren't tied to the clock. Knowing that we needed to try and finish when the library closed meant really encouraging some players to play quickly. Turning over each round quickly was essential, and cleanup at the end of the tournament was frantic. With no pressure to end at a particular time, we could let the players play at their own pace. The extra turns at the end of a round weren't anxiety-inducing like they were on Saturdays. I found this format encouraged many long games, so running without time pressure was a good thing.
 
-![](http://media.wizards.com/2014/images/daily/sf20141007_vlad.jpg)
+![](https://i.ormos.uk/ea/b2/eab266abe7c92bd473e2c466ffd33cb61c785b612adeb0d7ef81e87482d1a469.jpg)
 
 Vlad is one of my younger players, and has been for a while. Vlad has been to almost every Prerelease for the last two years at least, and he is always fun to have around. Vlad is always happy to get the free sleeves I give out at the start of each Prerelease, and the free pack during Round 2 always brings a smile. Vlad seems to appreciate everything. Griffin, one of the founders of the *Magic* Club at the library, was able to spend some time with Vlad during deck building to help point him along the right path. The next time you go to a Prerelease and mutter to yourself about the seeded booster in your Prerelease pack, know that it is really helping out the younger players like Vlad put together decks that will be fun for them to play.
 
@@ -81,37 +81,37 @@ One of the things Vlad and many of the players really loved was the guild wars d
 
 I weight the points so each team, no matter how many players, has an equal chance of winning. Initially, I expected Abzan to win easily, but that was not to be. Jeskai, with only three players, became the team to beat early on. Mardu had a weak first round, but the four Mardu players put up solid numbers for the rest of the tournament. The points came down to the last game in the final round, with either Mardu or Jeskai winning. Mardu pulled out the come-from-behind win and the four players each saw another pack of *Khans of Tarkir* added to their prizes.
 
-![](http://media.wizards.com/2014/images/daily/sf20141007_trading.jpg)
+![](https://i.ormos.uk/0c/20/0c20dfd92ddfd8dd5005f3eff542e07bba3f1ee917452c22dde63e2c5ce18800.jpg)
 
 While I tend to discourage too much trading, as you would expect at any Prerelease, trading does happen. I discourage it, mostly because I don't want the younger players to include the cards they are trading for in their decks during the Prerelease. I make announcements to that effect, but sometimes it is just easier to discourage it to prevent it from happening. I also want to protect the newer players who don't understand the play value of their cards this early in the season. I had two players both ask me what was so good about [fetch lands](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+[%22Land%22]&text=+[search]+[your]+[library]&set=%7C[%22Khans%20of%20Tarkir%22]) (the lands that sacrifice and cost one life to let you search for either one or the other type of land). They understood that people say they are good, but they couldn't see why.
 
-![](http://media.wizards.com/2014/images/daily/sf20141007_andytyler.jpg)
+![](https://i.ormos.uk/cb/b7/cbb76212e726bce951246fd5545b39157d139e40c02b186a62df087a573bbd1a.jpg)
 
 Andy and Tyler were the second set of brothers who were paired against each other at the Prerelease. Tyler's first Prerelease was [the last one I ran](/en/articles/seriousfun/2014/05-06-learning-lessons-my-journey-into-nyx-prerelease) and he has improved by leaps and bounds. His deck was better and he just understood how the tournament runs and what is expected of him.
 
-![](http://media.wizards.com/2014/images/daily/sf20141007_tylersmile.jpg)
+![](https://i.ormos.uk/d8/09/d809a9a7c7061c3b41139eeb9ef76f398c704ac38aebf5b9ee8b680834c9a8b1.jpg)
 
 Andy has made a significant improvement as well. With his younger brother there, it almost seems that Andy is stepping it up a notch, just to be able to keep beating his brother! Andy's decks were always a little rough around the edges, but he understands card evaluation much better and his decks also tend to have a lot more synergy. He is able to express why he has made his choices, and they make a lot of sense.
 
 Andy took the opportunity here to crush Tyler, just as every older brother should. Younger brothers need to know their place. Just ask my brother about my year-long winning streak in our tennis matches. Others might let you win a game, but when you beat your brother, you *know* you earned it.
 
-![](http://media.wizards.com/2014/images/daily/sf20141007_joe.jpg)
+![](https://i.ormos.uk/22/99/2299d53f98045dbb1bae809d10cfb74228fb7371ce450201303f71430d2b2181.jpg)
 
 I like to keep a flat prize structure at the Prerelease. A player at 4–0 wins four packs of cards, while a player who finishes 1–3 (or 0–4) wins one pack. I also give out a prize pack to every player in the second round. I give out Consolation packs,[\[1\]](#_ftn1 "") sleeves to each player during deck building (tears well up when I watch the young guys destroy fetch lands while shuffling their cards with smaller hands), and door prizes every round.
 
 Joe was one of the lucky winners of the playmat. The image on the mat is of our library. A friend added some ghosts and treefolk to the picture and I had it printed on playmats. I give away two mats at every Prerelease. So far, only one player has received two of the mats, so things are going well!
 
-![](http://media.wizards.com/2014/images/daily/sf20141007_shirt.jpg)
+![](https://i.ormos.uk/6d/4f/6d4f42f4f5a81ade23b48edfdb143cff56cc8f96b5996ab83d8684d0ebd5fae4.jpg)
 
 Today (Tuesday) is my birthday. Tyler helped me run the tournament and gave me an early birthday present. The players loved it and I think it is awesome. If you're looking for me at a future Grand Prix or *Magic* event, just keep an eye out for that shirt! Thanks for the shirt Tyler!
 
-![](http://media.wizards.com/2014/images/daily/sf20141007_tyler.jpg)
+![](https://i.ormos.uk/e8/5c/e85c24ca9b7c1696e374e2aae26648eacf13bbeecd942bd4b748e3fde65c2527.jpg)
 
 *Tyler (left) and Griffin (right)*
 
 This is the Prerelease Team! Tyler is a friend from my Thursday Night *Magic* events, while Griffin has been running a Saturday *Magic* club at the library for many years. The guys were great. Both came early to help set up tables and chairs and get the library ready for the Prerelease. They answered questions about the new cards, helped the younger guys build decks, and just generally made sure everyone had a good time. They stayed right through to the end, making sure the library looked as tidy as it did when we got there. I have run Prereleases without help and I can manage everything, but I can't give the extra attention that some of the players need to make their tournament fun. With a little help, everything runs smoothly. My thanks to Tyler and Griffin for making this another great Prerelease.
 
-![](http://media.wizards.com/2014/images/daily/sf20141007_willie.jpg)
+![](https://i.ormos.uk/82/61/826169fcfd5b46894fe99183e68a594a350883376f43c3f839c633cbb67984d1.jpg)
 
 *Sometimes when you offer a player a seat, he still chooses the floor!*
 

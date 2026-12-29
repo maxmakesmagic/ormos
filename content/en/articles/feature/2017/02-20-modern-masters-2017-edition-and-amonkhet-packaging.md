@@ -67,23 +67,23 @@ With Toy Fair happening last Friday and *Modern Masters 2017 Edition* previews s
 
 First up is the packaging for *Modern Masters* *2017 Edition*, just like that section header right above this says. You're going to recognize some of these, but we're going to preview them next week anyway. I'm not so self-absorbed that I think everyone will read everything I write and will know what these are come next week. Though they should. Because I'm great.
 
-![](http://media.wizards.com/2017/images/daily/5HFer3C2hH.png)
+![](https://i.ormos.uk/9a/52/9a5281892168a6f95843c16365d9063bfe9621d2f5f7c41d2d4bebca184059aa.png)
 
-![](http://media.wizards.com/2017/images/daily/dWzDGni382.png)
+![](https://i.ormos.uk/c8/de/c8de432c79e2d6271c941b9ace689efb6793cf6e61aec26b51dbb1a383605519.png)
 
 # *Amonkhet* Packaging
 
 Toy Fair released a bundle of information last Friday. First up are *Amonkhet* booster pack images, none of which you will or should recognize. Because they're new!
 
-![](http://media.wizards.com/2017/images/daily/zyHZdBd4Wl.png)
+![](https://i.ormos.uk/c6/bb/c6bb340d0371e4cfda0f21dc2e85e42a36e7554c38255f9a6e4071655c3fc34c.png)
 
 And when you show up at a Prerelease, you'll get one of these:
 
-![](http://media.wizards.com/2017/images/daily/ffDs3yazmy.png)
+![](https://i.ormos.uk/ad/ab/adabbf1a44d4b3e9281c4027f39d6a6058ed2c3616743a0279d708288f5b6db8.png)
 
 We'll also have Bundles!
 
-![](http://media.wizards.com/2017/images/daily/I4uv9SEaLs.png)
+![](https://i.ormos.uk/0a/23/0a23a70dffa11616b799de2c94c945134827515ccd2260ae74f05a9fd4f4201c.png)
 
 Altogether, it will look like this. Look for more information on *Amonkhet* when previews start April 3 (with a special article March 27 as well).
 
@@ -91,7 +91,7 @@ Altogether, it will look like this. Look for more information on *Amonkhet* when
 
 Oh, right, we also showed these off. The Planeswalker Decks of *Amonkhet*, featuring versions of Gideon and Liliana.
 
-![](http://media.wizards.com/2017/images/daily/z9vkrgiU4I.png)
+![](https://i.ormos.uk/d3/e8/d3e8d95bca51a338f46144270875c2b9ba0ccad372e3e1b062e18dd10d1e9e24.png)
 
 Let's take a closer look at those two face cards (without text):
 
@@ -109,7 +109,7 @@ Finally, we announced full-art basic lands as part of some in-store promotions l
 
 Want to fight against Nicol Bolas himself? Or maybe you want to play as the dastardly Dragon yourself to take on three friends at once? Either way, Toy Fair provided an early look at the packaging for this cool product (which releases in June).
 
-![](http://media.wizards.com/2017/images/daily/HHZg5q1KPd.png)
+![](https://i.ormos.uk/76/65/7665c5804daa3ec645b10e0836854b743c3e9e210519b8c44d6b14dac8a52706.png)
 
 # Sweet *Amonkhet* Art
 
@@ -117,35 +117,35 @@ Finally, you might have also seen some cool *Amonkhet* art—or if you haven't y
 
 Or you might just see it right now. For the time being, we'll just show it without context and let you enjoy how fantastic it looks. Enjoy!
 
-![Art by Izzy](http://media.wizards.com/2017/images/daily/iBCL2yLMGP.jpg)
+![Art by Izzy](https://i.ormos.uk/37/7f/377f7b9432e84fc6de43c68fcbf3ab8782af9a1b6bed36a4d7b371208431a2eb.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
-![Art by Chris Rallis](http://media.wizards.com/2017/images/daily/8AGPiaAz55.jpg)
+![Art by Chris Rallis](https://i.ormos.uk/8b/59/8b59b7e8c06a3257080031b90e5f9119ad43d297255a438d902b53faf469f549.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
-![Art by Howard Lyon](http://media.wizards.com/2017/images/daily/YVGYQhJ34J.jpg)
+![Art by Howard Lyon](https://i.ormos.uk/f4/a1/f4a19ac838b0252a9b671408fec42124a9b8bccc41ccf928aefbff383e56b271.jpg)
 
 Art by [Howard Lyon](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 
-![Art by Chase Stone](http://media.wizards.com/2017/images/daily/jetgp0BFy4.jpg)
+![Art by Chase Stone](https://i.ormos.uk/84/f3/84f370965c0e0b9dd015cca77687a35f4a01c21a9a3611bd2e39264a93bbc93d.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
-![Art by Chase Stone](http://media.wizards.com/2017/images/daily/Oo1MKBnHQA.jpg)
+![Art by Chase Stone](https://i.ormos.uk/62/89/6289f1a301ab8dcff0a8c07a4ccc50696d1db95e543e4d13d3db9a814a87d875.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
-![Art by Chase Stone](http://media.wizards.com/2017/images/daily/zqjMMYE4nC.jpg)
+![Art by Chase Stone](https://i.ormos.uk/38/ed/38ed6b06a7db59f945e2711e11d9e5211e5c4c2722bc51dd7251adec7a93e464.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
-![Art by Chase Stone](http://media.wizards.com/2017/images/daily/id1a1QUl9s.jpg)
+![Art by Chase Stone](https://i.ormos.uk/54/78/547824d78032ada82f50affd02f8f5afb7486b716a1649c3b11c77e7b79aaae0.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
-![Art by Chase Stone](http://media.wizards.com/2017/images/daily/gI2p1IAKNa.jpg)
+![Art by Chase Stone](https://i.ormos.uk/e8/fe/e8fe5357da5cf5f63d06883bac32881adea9001dcf344f4e819221645c2a2afb.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 

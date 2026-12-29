@@ -73,7 +73,7 @@ In *Shadows over Innistrad*, the tribal elements were pretty well known, madness
 
 Now, it may seem weird for me to say that, since we had successfully made Constructed-level DFCs in the past, but we wanted to do a better job this time, as whole. I think many of the ones in original *Innistrad* worked, but they didn't do the best job of showcasing just how much room DFCs have for fun and interesting designs that don't just show up in Standard, but can make it more fun.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Lambholt-Pacifist.jpg)
+![](https://i.ormos.uk/e9/3c/e93c4ece48db77d575fc7536bc5b7942de6e751c49d9f740d787d8304ac755dd.jpg)
 
 [Lambholt Pacifist](https://web.archive.org/web/20160506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Pacifist) | Art by [Ryan Pancoast](https://web.archive.org/web/20160506000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Pancoast%22%5d)
 

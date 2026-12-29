@@ -284,7 +284,7 @@ Pre-"hive mind."
 
 Almost pre-Netdecking.
 
-![](http://media.wizards.com/images/magic/daily/td/td120_calltomind.jpg) 
+![](https://i.ormos.uk/0d/38/0d385fd1cd68bb605ef10780e839a1b9cb753232cc260499e0aaa006e227ceeb.jpg)
 
   
 
@@ -386,7 +386,7 @@ The main combo of the Elves deck is Nettle Sentinel + Heritage Druid. Heritage D
 
 Why did we start on Elves?
 
-![](http://media.wizards.com/images/magic/daily/td/td120_ezuri.jpg) 
+![](https://i.ormos.uk/fb/dc/fbdce623ac57fa7ce7eaab6b5281c48ef38e73b7bb9ebf0835f5292a6ecf7a77.jpg)
 
   
 

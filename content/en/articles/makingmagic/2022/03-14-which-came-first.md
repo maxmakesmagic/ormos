@@ -265,7 +265,7 @@ Which came first?
 
 ![Checklist card](https://i.ormos.uk/06/7f/067f539c9b6b00c2709bafc04ec27475468ef6fca4317817af37d14902dc65d8.jpg)
 
-![Keyword counters](https://media.wizards.com/2020/images/daily/AKH_counters.png)
+![Keyword counters](https://i.ormos.uk/8d/66/8d66bb6a1c2101c16993cfcc33b69dde121ff61d669716002e5249783050efeb.png)
 
 The checklist cards first appeared in original *Innistrad* in September of 2011 to indicate what double-faced cards were in your deck if you weren't playing with opaque card sleeves. The original plan was to make double-faced cards one sided and have them fetch the double-faced version when cast, but the printers at the time couldn't guarantee the two cards showing up together in boosters, so we had to find another solution. The keyword counter punch-out cards first appeared in *Amonkhet* in April of 2017. They had tokens you could punch out to indicate -1/-1 counters, brick counters, or something being embalmed or exerted.
 

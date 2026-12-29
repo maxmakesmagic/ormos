@@ -70,7 +70,7 @@ On his turn, Bertoncini equipped the Plating to his [Vault Skirge](https://web.a
 
 **Bertoncini 1 – Boswell 0**
 
-![](http://media.wizards.com/2014/events/gpbos14/BertonciniT4.jpg)
+![](https://i.ormos.uk/02/11/021144bd26a1d4d8699da5fb4f89076925c7ffeacdf9e558bc916898439746fd.jpg)
 
 *Alex Bertoncini*
 
@@ -88,7 +88,7 @@ A [Tarmogoyf](https://web.archive.org/web/20140728000000/https://gatherer.wizard
 
 **Bertoncini 1 – Boswell 1**
 
-![](http://media.wizards.com/2014/events/gpbos14/Boswell-Bertoncini.jpg)
+![](https://i.ormos.uk/ac/40/ac40117079a35fbe8dd973e07dda814983e584cf26c0936d3e13eeac0e5bae3c.jpg)
 
 "It's a shame that the linear and explosive decks get worse after sideboarding," Bertoncini said with a grin.
 

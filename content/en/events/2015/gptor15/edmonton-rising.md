@@ -58,7 +58,7 @@ In defiance of this, over the past two years Alberta's two major cities – Edmo
 
 Though not internationally known, Marcel Zafra has been a fixture of the Canadian pro scene for years. Always in the hunt at Grand Prix Day 2's, he's got just a single Top 8 to his name. He's Edmonton's go-to player, and after he notched an 8-1 Day 1 I asked him about the burgeoning scene in Edmonton.
 
-![](http://media.wizards.com/2015/events/gptor15/gptor15_zafra-tonner.jpg)  
+![](https://i.ormos.uk/35/68/35687974c11f890a16d702c8ddff78bc04f932c18d5c875b0e84e175c4f30aa7.jpg)\
 *Marcel Zafra and Gordo Tonner*
 
 "I think the average Edmonton PPTQ is harder than the Toronto RPTQ."

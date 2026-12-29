@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The *Eldritch Moon* Championships are coming soon to *Magic Online*, beginning with Limited Qualifiers on Wednesday, August 17!
 
-![](http://media.wizards.com/2016/images/daily/en_AHg3NcDQsi.png)
+![](https://i.ormos.uk/05/51/05511dad194acbd3f0b08a7c6d938465fc66259fab4f8cb2881d9ee10c10f253.png)
 
 ***Eldritch Moon* Championship Qualifiers**
 

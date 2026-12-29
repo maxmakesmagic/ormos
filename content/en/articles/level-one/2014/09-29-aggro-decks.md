@@ -93,7 +93,7 @@ Your mana curve should be carefully built and as low to the ground as possible. 
 
 Focus on *mana efficiency.* For every job that needs to be done, choose the cheapest (in terms of mana) option available to you. Ideally, you should spend less mana to deploy threats than your opponent spends to answer them. You should spend less mana answering threats than your opponent spends to deploy them. Do not invest tempo into cards like [Sandsteppe Citadel](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Citadel) and [Abzan Banner](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Banner), since (hopefully) the games won't go long enough for such cards to be worth their initial investment.
 
-![](http://media.wizards.com/2014/images/daily/Cards_SandsteppeAbzanBanner.jpg)
+![](https://i.ormos.uk/0b/26/0b266535e8cc34335fb10ae229cc87187303efc24867ea21e4525ccd0c474c6b.jpg)
 
  
 

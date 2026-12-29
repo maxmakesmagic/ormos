@@ -62,7 +62,7 @@ For eventual *Magic Online* champion Magnus Lantto, who goes by his last name on
 
 "Probably Vintage," Lantto answered. "We expected that was the format you could have the biggest edge. It was the format where we expected people wouldn't prepare as much."
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochamp14_t8_lantto.jpg)  
+![](https://i.ormos.uk/fc/f8/fcf88d00e5324477ea225b4ad70cbe0bf9d320150fa7f914197adf2e5f66b631.jpg)\
 *2014 Magic Online Champion Magnus Lantto*
 
 Sure enough, Lantto—who prepared with longtime friend, Hall of Famer, and competitor Olle Råde—gained his biggest edge in that very format. Their deck, a Pyromancer Control strategy that could strip an opponent of anything relevant thanks to a lovable interaction between [Young Pyromancer](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and [Cabal Therapy](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), earned Lantto a 3-0 start to the weekend.
@@ -81,7 +81,7 @@ Lantto demonstrated the power of his deck's key card, [Cabal Therapy](https://we
 
 However, in the format Lantto felt most confident in, the games also felt the most lopsided and in his favor, as de Jong never got off the ground before Lantto's Elf Company strategy let him overrun his opponent—literally, thanks to [Ezuri, Renegade Leader](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Renegade+Leader)—in both games. The finals for Lantto were a clean sweep.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochamp14_winner_lantto.jpg)  
+![](https://i.ormos.uk/3b/aa/3baa2ae91316fc6ab6da88dce826e0d9be673d89a71af2d551b2d3a6d88848a5.jpg)\
 *Magnus Lantto talks about his win with sideline reporter Kenji "numotthenummy" Egashira.*
 
 For Lantto, who started playing *Magic* back in1996, the win was a big move forward in the upward momentum he has built up in picking up the game more. "It's a huge accomplishment," he said. "I couldn't ask for anything else." Lantto, who took a step away from the game offline and focused primarily on playing *Magic Online* when he could, returned to Grand Prix play a year and a half ago. It was last December, at Grand Prix Milan, where it paid off with a victory.

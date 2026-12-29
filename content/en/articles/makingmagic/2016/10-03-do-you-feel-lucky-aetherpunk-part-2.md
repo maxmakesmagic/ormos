@@ -93,7 +93,7 @@ In *Shadows over Innistrad*, we tried out a new evasive ability called skulk (cr
 
 # Glimmer of Genius/Live Fast/Attune with Aether/Sage of Shaila's Claim
 
-![](http://media.wizards.com/2016/images/daily/MM20161003_Givers.png)
+![](https://i.ormos.uk/4c/84/4c842e4d5e06f0003b25dd42c3cabb1ab3233e22577bb16998213cdd38afeb3b.png)
 
 Originally, all energy cards both gave and used energy. As we played around with Limited, we realized that we needed to provide a little more access to energy. These cards are the few cards in the set that give you energy without also having a way for you to spend it. These cards all have a basic effect that is useful even if you don't care about the energy and are all geared toward Limited play. For those curious, we have no cards with a way to spend energy without a way to acquire it. (Well, the audience at "[PAX Invents the Card](https://www.youtube.com/watch?v=o6y3dypBGPg)" at PAX West made one, but that's it.)
 
@@ -153,7 +153,7 @@ I always talk about how I like it when we're able to make cards that only make s
 
 One of the things we do when we first start figuring out how to market a set is to begin thinking about what the "key art" is. The key art is an image that is the first one we show, which helps set the tone for the block. For example, for *Kaladesh*, this was the key art:
 
-![Art by Chase Stone](http://media.wizards.com/2016/images/daily/MM20161003_KLDKey-Art.jpg)
+![Art by Chase Stone](https://i.ormos.uk/15/6f/156f28643658baf23b67fdff3ce9689c7ff288772b47881fc9591c1a78531e67.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20161003000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -199,7 +199,7 @@ To encourage you to play a bunch of Vehicles, we found that we had to reward you
 
 # Thriving Ibex/Thriving Turtle/Thriving Rats/Thriving Grubs/Thriving Rhino
 
-![](http://media.wizards.com/2016/images/daily/MM20161003_Thriving-Five.png)
+![](https://i.ormos.uk/bc/14/bc14f98fafce1dfdc1d6c9d4699ee5df33faeed2e307c8e18365e33fe5c73ca0.png)
 
 Mechanics fall into two camps. Some mechanics are very focused and only appear in a few colors (at least at lower rarities for Limited purposes). Other mechanics appear in all five colors, usually because they're a bigger part of establishing the flavor of the world, and usually because they're just larger mechanics that can fill more space. The second category requires something that I'm not sure I've talked about before—what I refer to as an introductory cycle.
 

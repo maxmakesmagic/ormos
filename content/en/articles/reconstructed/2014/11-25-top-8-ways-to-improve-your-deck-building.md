@@ -72,7 +72,7 @@ Welcome to Top 8 Week here on DailyMTG!
 
 Today, I want to take you to a place where Top 8 lists and competitive deck building collide. If you're looking to get better at building decks and choosing them for tournaments, then this is for you!
 
-![](http://media.wizards.com/2014/images/daily/cardart_incrementalgrowth.jpg)
+![](https://i.ormos.uk/01/fe/01feb37f400ae9fd133f92b98bce2b74eb9502db69302c51988a513614df9dfc.jpg)
 
 [Incremental Growth](https://web.archive.org/web/20141125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth) | Art by [Clint Cearley](https://web.archive.org/web/20141125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Clint%20Cearley%22%5D)
 
@@ -156,7 +156,7 @@ However, without any lands, those cards aren't going to do you much good. Knowin
 
 I feel like it's been a while since I've whipped this one out, so:
 
-![](http://media.wizards.com/images/magic/daily/rc/rc188_fireball.jpg)
+![](https://i.ormos.uk/f0/7f/f07fbfbac577d99843dbd354589465ee0dcf2abc05daa83de5cd4e8aa29b62c7.jpg)
 
 *Image source: [ChannelFireball](http://www.channelfireball.com/articles/in-development-all-your-victories-begin-here/)*
 
@@ -184,7 +184,7 @@ Often I'm sent decks that revolve around a single combination, and if the deck d
 
 When you're building your deck, ask two very important questions: "What will happen if I don't draw my most important cards?" and "How am I going to fight against every kind of deck and am I poorly equipped against any of them?" The answers to those two questions will tell you so much about what your deck might be missing.
 
-![](http://media.wizards.com/2014/images/daily/cardart_venerablelammasu.jpg)
+![](https://i.ormos.uk/f0/5c/f05cf10fca519a4d3eb4d452b1c4a81b07b5a04ace4f7630b6d3ab9d02201ae6.jpg)
 
 [Venerable Lammasu](https://web.archive.org/web/20141125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerable+Lammasu) | Art by [YW Tang](https://web.archive.org/web/20141125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22YW%20Tang%22%5D)
 

@@ -85,7 +85,7 @@ All that said, it's not *just* about putting in the hours, and having a full-tim
 
 Deep focus on a single game of *Magic*, from start to finish, is a world apart from playing while you're distracted. Is the TV on in the background? Are you multi-queuing on *Magic Online*? Are you playing while you're frustrated, tired, or otherwise not in your best frame of mind? Not only is this type of playing an inefficient use of time, but if you do it too often, it can also train you into bad habits.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Adverse-Conditions.jpg)
+![](https://i.ormos.uk/33/7f/337f3d63ebadc621d222da89c8ccac267519abd1645ae52ceeb97bd72aa3263f.jpg)
 
 [Adverse Conditions](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adverse+Conditions) | Art by [Jason Rainville](https://web.archive.org/web/20150928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Rainville%22%5D)
 
@@ -113,7 +113,7 @@ Thankfully, plenty of food is out there for a hungry mind to feast on! Check out
 
 Just remember that research should be supplementing your own practice, not replacing it. Use the resources at your fingertips to take in new ideas, and then incorporate them into your own gameplay, in your own way.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CON_Compulsive-Research.jpg)
+![](https://i.ormos.uk/9e/89/9e89e2684355a697818bb2f85527b25d109e13f538043afdeeaa1bd7205c665c.jpg)
 
 [Compulsive Research](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) | Art by [Michael Sutfin](https://web.archive.org/web/20150928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michael+Sutfin%22%5D)
 
@@ -139,7 +139,7 @@ Instead, you need to find a healthy balance by mastering luck. You must not hide
 
 One trait that many of the best players I know have in common is that they take losses very hard. Great players tend to take responsibility for their own mistakes and misjudgments, and blame themselves for a high portion of the games that they lose. (This probably has something to do with how they became great in the first place.) Moreover, it's painful to put everything you have into something and come up short. Unfortunately, it's a common experience in *Magic*, since only one player can be the winner of any given tournament.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Painful_Truths.jpg)
+![](https://i.ormos.uk/12/29/1229ecb6b7d231939994dccfe5f62d6aac68df10ebb88439c028110ce193d55a.jpg)
 
 [Painful Truths](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) | Art by [Winona Nelson](https://web.archive.org/web/20150928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Winona+Nelson%22%5D)
 
@@ -163,7 +163,7 @@ You must have the confidence to trust yourself, and believe that victory is poss
 
 You must have the humility to see how much you have yet to learn. If you become overconfident and disdainful toward other players, you'll destroy the most valuable resources for your own growth.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Ojutai-Examplars.jpg)
+![](https://i.ormos.uk/86/a8/86a85bc904321d42aecdfc33f6d389b6b8bafacdb2fe82a40b455510bf0ee98f.jpg)
 
 [Ojutai Exemplars](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai+Exemplars) | Art by [Willian Murai](https://web.archive.org/web/20150928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)
 

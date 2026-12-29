@@ -103,7 +103,7 @@ I like to start by giving the applicant a chance to introduce themselves to us. 
 
 For most of the questions today, I'm going to give my own answer. As I've done over 800 columns, recorded 500 podcasts, and answered nearly 100,000 questions on my blog, I'm going to assume you've heard me talk plenty about what I have to offer the game.
 
-![World Shaper](https://media.wizards.com/2018/images/daily/cardart_RIX_World-Shaper.jpg)
+![World Shaper](https://i.ormos.uk/8b/34/8b346f10212bd67bcd0bfd85870de695ce73cd71f130976f2c952318a98d3bf4.jpg)
 
 [World Shaper](https://web.archive.org/web/20180206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Shaper) | Art by [Raymond Swanland](https://web.archive.org/web/20180206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raymond+Swanland%22%5d)
 
@@ -131,7 +131,7 @@ This question is testing a few things. First, it's looking to see how well the a
 
 Here's my answer: The goal of any first-time playtest is to ensure that the player has a fun enough time that they want to play again. No other accomplishment matters if they aren't interested in playing a second time. That means you have to prioritize minimizing things that would frustrate them and maximize things that would excite them. As deck building is scary, I would pre-build decks. I want them invested in what they are playing, so I would make a few decks and allow them to pick. I don't want too many decks, as a lot of choices can be intimidating. I would build my decks around simple themes so that each deck has an instant identity. My first choice would be tribal decks, as those are flavorful and have a clean and simple identity. I would also make sure the decks were faster and led to shorter games. I also would want a mix of card types, but be careful not to use cards that would lead to confusion by themselves.
 
-![Curious Obsession](https://media.wizards.com/2018/images/daily/cardart_Relentless-Obsession.jpg)
+![Curious Obsession](https://i.ormos.uk/6f/42/6f42722d23da9780e5876a0f6fe41634a1c7d5a3b1a8ff755106387b6659d420.jpg)
 
 [Curious Obsession](https://web.archive.org/web/20180206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curious+Obsession) | Art by [Daniel Ljunggren](https://web.archive.org/web/20180206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daniel+Ljunggren%22%5d)
 
@@ -161,7 +161,7 @@ My answer for this question is meld, a mechanic we used in *Eldritch Moon*. The 
 
 This is another question seemingly digging into the applicant's knowledge of the past, but really it's just a chance for us to examine if the applicant understands what makes a set work (or, in the case of the next question, not work). I used a similar technique in the GDS2 essay trial to test whether an applicant could see the failure in a success and the success in a failure.
 
-![Recover](https://media.wizards.com/2018/images/daily/cardart_RIX_Recover.jpg)
+![Recover](https://i.ormos.uk/af/87/af8764f7f931e821202eecb3f8e4982b52592d2c204b63608069e06842f6a8f7.jpg)
 
 [Recover](https://web.archive.org/web/20180206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recover) | Art by [Nils Hamm](https://web.archive.org/web/20180206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Nils+Hamm%22%5d)
 

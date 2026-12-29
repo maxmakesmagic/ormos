@@ -81,14 +81,14 @@ View Vintage Super League decklists [here](/en/articles/magiconline/2015/03-18-v
 
 * * *
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep10_img1.jpg)
+![](https://i.ormos.uk/e0/fa/e0fae641698d0ffcf91046803c2a3f91d81262a08f3f62a1069ac2f2ae9c6d56.jpg)
 
 That tie means there will be a special bonus edition of Vintage Super League this week. We normally take off for the week of a Pro Tour, but we got Eric and Luis together before they both flew to Brussels and recorded their tiebreaker match. They got to bring whatever new deck they wanted to bring with the winner getting next week off and the loser forced into a best 3 out of 5 matches series against me where both players get to bring 3 different decks to battle. Tune in to see who wins the tiebreaker!
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep10_img2.jpg)
+![](https://i.ormos.uk/a0/3f/a03f4c5ea1ac3cfb6ed73dbce853d8820f375013308e9d865e0509ed8602da2c.jpg)
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep10_img3.jpg)
+![](https://i.ormos.uk/8a/41/8a4126842093dac890345159a437e32d8e11b7369abcf92b5c5604a5f6ea3b58.jpg)
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep10_img4.jpg)
+![](https://i.ormos.uk/9b/5d/9b5ddecd11c9f8b19238fc3afdb068fafcc6e582a7de5f1d06f5a9c7dc0c0984.jpg)
 
 Watch the Vintage Super League Tuesday nights at 6:00 p.m. Pacific (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic)!

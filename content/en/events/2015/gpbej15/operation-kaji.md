@@ -56,21 +56,21 @@ Team Limited sounds like the perfect way for Pros to get their old pals back ont
 
 If memory serves me correctly, Cheon needed to win the tournament to secure sufficient Pro Points in order to qualify for Pro Tour *Fate Reforged* the following week. Everything fell into place, just like a happy fairy tale ending.
 
-![](http://media.wizards.com/2015/events/gpbej15/FroehlichCheonScottVargas.jpg)  
+![](https://i.ormos.uk/be/f5/bef5d89ff2fa7796a7fd23934423f964b7ce5925a3786c9081db2e21a24f9792.jpg)\
 *Grand Prix San Jose 2015 Champions. From left to right, Eric Froehlich, Paul Cheon and Luis Scott-Vargas*
 
 It all started with a simple notion, a similar notion.
 
 "Let's try to get Kaji back on the Pro Tour and perhaps even the onto Hall of Fame," Nakamura said to Jůza. Between these three esteemed players, they have a combined of 10 Pro Tour Top 8s and over 50 Grand Prix Top 8s.
 
-![](http://media.wizards.com/2015/events/gpbej15/JuzaKajiNakamura.jpg)  
+![](https://i.ormos.uk/60/6c/606ca0fbaa6c4891fe9b6381aa061be5946ea696149ef69dc3c581e7685b1fa3.jpg)\
 *Team Jůza/Kaji/Nakamura at Grand Prix Beijing today! Clockwise from left, Tomohiro Kaji, Martin Jůza and Shuhei Nakamura.*
 
 While Jůza and Nakamura have been Pro Tour mainstays and household names, lesser-known Kaji has devoted his past few years to coverage work on the Japanese team.
 
 At this point, it would be apt to remind newer readers that Tomohiro Kaji is in fact a former Pro Tour Champion, a feat of strength he unlocked alongside Tomoharu Saito and newly-inducted Hall of Famer Shota Yasooka at Pro Tour Charleston 2006, nearly a decade ago. With three Pro Tour Top 8s (including a win) and enormous contributions to the Japanese community, Kaji just needs a slight push before the world remembers how great he really was.
 
-![](http://media.wizards.com/2015/events/gpbej15/Charleston2006.jpg)  
+![](https://i.ormos.uk/45/ee/45eed66395175624d4993b4a2b6f835df2afdf6c387f7545237ce0056ce22737.jpg)\
 *Pro Tour Charleston 2006 Champions. From left to right, Tomohiro Kaji, Shota Yasooka and Tomoharu Saito*
 
 Jůza also shared that "there's this new airline that flies directly from Prague to Beijing. So it's pretty convenient for me to make the trip." Not that inconvenient flight routines have ever stopped Jůza from attending far-flung events.

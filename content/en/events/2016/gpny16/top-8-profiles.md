@@ -57,7 +57,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpny16/t8_ayers.jpg)Brandon Ayers
+### ![](https://i.ormos.uk/9b/21/9b21d568729ae789b477ffbd605a1613e60024d7142af1f2c0d4ced250c4a439.jpg)Brandon Ayers
 
 **Age:** 25
 
@@ -157,7 +157,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpny16/t8_ward.jpg)**Daniel Ward
+### **![](https://i.ormos.uk/65/97/6597dd0d8b22e0a4c7ad66dc4f28fb97fdbe787f09b5be964450cbf97d59f2d7.jpg)**Daniel Ward
 
 **Age:** 31
 

@@ -65,7 +65,7 @@ Chew brought a fresh deck to the World Championship, a new version of Blue-Black
 
 Jensen played Temur Energy, thought by many pros to be the best deck of last season. It lost very little in the recent Standard rotation, and Jensen, as well as a handful of other players on the deck, proved this weekend that it still has what it needs to win. Jensen's version of the deck also has one copy of [Confiscation Coup](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup) plus two [Essence Scatter](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) and a [Commit // Memory](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commit+%2F%2F+Memory) in the main, and access to more countermagic out of the sideboard, so it's able to battle control more effectively than many creature decks.
 
-![](https://media.wizards.com/2017/events/2017WC/sf_chew_jensen.jpg)
+![](https://i.ormos.uk/11/b2/11b22fd5c83813a971c781f225c083069bf239e871a6e422969a0d07de68bd49.jpg)
 
 # The Games
 
@@ -77,7 +77,7 @@ It was an effective play by Chew, however, who could now worry about drawing car
 
 Chew's attempt at a [Torrential Gearhulk](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) to solidify his position instead got an [Essence Scatter](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) from Jensen, the last card in his hand. Chew then untapped and cast [The Scarab God](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God). Drawing off the top of his deck, Jensen couldn't come up with an answer to the powerful mythic. A [Bristling Hydra](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra) met an [Essence Extraction](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Extraction) before Jensen had enough energy to make it hexproof, and on his next turn Chew's Scarab God pulled Jensen's [Longtusk Cub](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) and [Bristling Hydra](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra) out of his graveyard and onto his side of the battlefield. Jensen's own creatures made short work of their former friend.
 
-![](https://media.wizards.com/2017/events/2017WC/sf_chew.jpg)
+![](https://i.ormos.uk/ff/ee/ffeeb7d32ff31bc7ec8aedde86b8233fedbcc8bc0930000a31c8076058c85512.jpg)
 
 In Game 2, Chew kept a hand with only two lands, but a lot of early interaction, including a [Fatal Push](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) and [Essence Scatter](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter). With a [Search for Azcanta](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta) and a little luck, he'd see enough cards to get the lands he needed before his life total got too low.
 
@@ -93,7 +93,7 @@ Game 3 was the first post-board game, which favored Jensen, as he had access to 
 
 Jensen mulliganed and didn't have a play until turn three, when he cast a slightly behind-curve [Longtusk Cub](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub). It stuck, and when Chew tried to cast a [Glimmer of Genius](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) on turn four, Jensen had a [Negate](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) for it, then had a [Whirler Virtuoso](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) to add to his board on his following turn. Facing a [Whirler Virtuoso](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) and an ever-growing [Longtusk Cub](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub), Chew was forced to cast a [Glimmer of Genius](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) on his own main phase.
 
-![](https://media.wizards.com/2017/events/2017WC/sf_jensen.jpg)
+![](https://i.ormos.uk/70/aa/70aa7a1def8e8fad764035f12b8d94be6ddaef3eabae420570f395f356d59078.jpg)
 
 Jensen attacked for 7 damage two turns running, and when Chew's last hope, a [Torrential Gearhulk](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), was countered by Jensen's [Supreme Will](https://web.archive.org/web/20171008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Will), the game was over.
 

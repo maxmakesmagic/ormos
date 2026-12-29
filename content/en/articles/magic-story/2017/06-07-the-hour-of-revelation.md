@@ -174,7 +174,7 @@ render_recovery: []
 
 *The time had come for the dragon to return to collect his hoard.*
 
-![Art by Christine Choi](http://media.wizards.com/2017/images/daily/c4rd4r7_BG4iHgj4Lx.jpg)
+![Art by Christine Choi](https://i.ormos.uk/d2/9e/d29e68e17477a46f896ba8fcd818e02ce49823609ebdff0f49237201a5fd2a8d.jpg)
 
 Art by [Christine Choi](https://web.archive.org/web/20170607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChristine%5d+%5bChoi%5d)
 
@@ -276,7 +276,7 @@ The heat of the wind blasting through grew in intensity, peppering the crowd wit
 
 They had been promised paradise.
 
-![Art by Raymond Swanland](http://media.wizards.com/2017/images/daily/c4rd4r7_ENNqZGTUlD.jpg)
+![Art by Raymond Swanland](https://i.ormos.uk/6a/82/6a82b2c545e707a9d4d96bb3bb3ee27c6078589c849d63d5c08389a5187ce55d.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20170607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bRaymond%5d+%5bSwanland%5d)
 
@@ -324,13 +324,13 @@ The final test; the last inglorious death before the God-Pharaoh's return.
 
 The demon stood high atop the obelisk and spread its wings to catch the warmth of the second sun. Djeru could make out a crocodilian form and a mad smile. Endless scales ending in a thick tail. Sharp wings leading toward a sharper grin.
 
-![Art by Jaime Jones](http://media.wizards.com/2017/images/daily/c4rd4r7_BZ3snEOak3.jpg)
+![Art by Jaime Jones](https://i.ormos.uk/41/f3/41f3411ad857a2b0729044be9b39e1ba0ad6d376462930c20d24aa3909d6f72c.jpg)
 
 Art by [Jaime Jones](https://web.archive.org/web/20170607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJaime%5d+%5bJones%5d)
 
 The demon surveyed the assembled denizens. Its lips curled into a sneer, then it spread its wings and launched itself back into the sky, circling casually above the river and crowd before hovering just in front of the Gate. There, suspended in midair, the demon held out its right arm and *raked* its claws into the meat of its forearm. Rivulets of blood caught the light of the sun. The demon showed no reactions of pain, instead muttering an incantation, a low and abrasive rumble that echoed over the water. Djeru recoiled at the sight of blood magic, stepping back out of the river as demon blood fell *drip, drip, drip* into the water.
 
-![Art by Slawomir Maniak](http://media.wizards.com/2017/images/daily/c4rd4r7_xxtLmk0lvJ.jpg)
+![Art by Slawomir Maniak](https://i.ormos.uk/82/7d/827d9d33cc4c9ca6025d1d9f16aaa6af3b70fff33baa184dee39b6da4831ffd7.jpg)
 
 Art by [Slawomir Maniak](https://web.archive.org/web/20170607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSlawomir%5d+%5bManiak%5d)
 
@@ -346,7 +346,7 @@ Shrill screams rang out from the people near the water, growing as many turned t
 
 The demon had turned the river into blood.
 
-![Art by Cliff Childs](http://media.wizards.com/2017/images/daily/c4rd4r7_3jiOJ2aRbs.jpg)
+![Art by Cliff Childs](https://i.ormos.uk/2e/ea/2eeaa1448eb4b247c3abd50db47b67385ca05e79cb9d6ac78083e6d9967e5498.jpg)
 
 Art by [Cliff Childs](https://web.archive.org/web/20170607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bCliff%5d+%5bChilds%5d)
 

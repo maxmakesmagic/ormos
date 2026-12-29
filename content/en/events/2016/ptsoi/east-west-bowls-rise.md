@@ -69,7 +69,7 @@ Let's recap the time between then and now.
 
 To reiterate, on February 1, I wrote that you didn't have to know this team's name yet. It is less than three months later. Clearly a lot has changed.
 
-![](http://media.wizards.com/2016/events/ptsoi/eastwestbowl_ptsoi.jpg)  
+![](https://i.ormos.uk/21/d3/21d3964d58b35f93f6ead457bc78225a6f880d2c2285c10d5d05e79df3cb6720.jpg)\
 *Team East West Bowl in its entirety.*
 
 Team East West Bowl has vaulted themselves in the conversation of the teams most likely to do well this weekend, and it's easy to see why. I wanted to get their reactions to these changes, but sometimes it's hard, just because of the sheer number of people on the team. East West Bowl sports seventeen players.
@@ -80,7 +80,7 @@ The format of the team is an evolution of the online "Team Ultra PRO" model wher
 
 Neal Oliver admitted, "There's a lot of online overhead," that comes with the geography, but the team has been figuring systems and getting it all to work. Even though playing cross-coastally is difficult with the time-zone shifts (Ben Freidman had trouble with starting games at 1 a.m. on work days), the giant team has bonded together through mutual appreciation of skill, results, and friendship. More and more of that has been happening thanks to the insane run at Pro Tour *Oath of the Gatewatch*.
 
-![](http://media.wizards.com/2016/events/ptsoi/eastwestbowl_west.jpg)  
+![](https://i.ormos.uk/28/db/28db7ec85e81afb8ba4aa64d2684e2eec0b887d0dcb53e56ab63c496ad5b1c3c.jpg)\
 *The West side of East West Bowl (Left to Right, Top to Bottom): Mark Jacobson, Eric Severson, Ben Weitz, Paul Yeem, Neal Oliver, Jiachen Tao, Andrew Brown, Scott Lipp.*
 
 "The biggest change \[from last Pro Tour\] is knowing all the people," Mark Jacobson explained. That applies both to personality and acumen. "I didn't know how good they were at Constructed really even until the Pro Tour. That took away the doubts anyone had."
@@ -113,7 +113,7 @@ Regardless of where everyone landed on each deck, Jarvis Yu was confident in the
 
 Throw that solid Constructed testing in with Limited testing and multiple Limited seminars led by Alex Majlaton, and it looks like the team has found ways to work with their large numbers. Most of them feel that even though they are one of the largest teams, they think their number is sustainable.
 
-![](http://media.wizards.com/2016/events/ptsoi/eastwestbowl_east.jpg)  
+![](https://i.ormos.uk/34/a7/34a7a86de88f4b72afd483bb04b021ed01e31da5a7fbb05aaa474dda650e9cf5.jpg)\
 *The east side of East West Bowl (left to right, top to bottom): Timothy Wu, Michael Majors, Ricky Chin, Alex Majlaton, Pascal Maynard, (2) Seth Manfield, Jarvis Yu, Ben Friedman, Tommy Ashton.*
 
 Because they are often doing their own thing, Severson sees no reason why they couldn't keep that number together, as long as they have the systems in place for it. "This is the first time we really tried to have a concentrated attack plan; tried to get everyone on the same page." Though there are some bumps, everyone was confident that they could be hammered out with ease.

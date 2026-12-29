@@ -152,7 +152,7 @@ His first full build was red and white. Throwing basically all the red cards int
 
 Though Red-White would be his final build, but Hayne had to work his way to it. He laid out potential builds in each of the other colors. Black-White was "too reactive." In a format so defined by the bombs, Hayne said you need a positive plan against them if you can't go bigger than they can. Blue-White enticed Hayne for a bit, and he liked the usually overlooked [Statute of Denial](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Statute+of+Denial)s. "It's better in Sealed than people give it credit for. It's worse than [Dissipate](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) because of the extra mana, and because of the Souls \[going to the graveyard\], but it does a lot of work." But overall he decided it was too lackluster. Nothing really stood out and the Red build was just better. And lastly, Green-White looked all right, "but all it gives you is more top end." As example he said, "This deck doesn't need the \[Ancient\] Silverback."
 
-![](http://media.wizards.com/2014/events/gpslc14/Hayne%20Building.jpg)
+![](https://i.ormos.uk/32/13/321369123972e95e57f21eb77675ff7640a445cc65e09e3679def91f17dcf73a.jpg)
 
  
 

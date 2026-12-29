@@ -68,7 +68,7 @@ Reigning World Champion Shahar Shenhar is now a member of ChannelFireball's Team
 
 It is easy to understand the pairing with Froehlich, who has been having one of the best seasons of his Hall of Fame career—but the final outcome still left him wanting more. He came into the elimination rounds of the last Pro Tour of the season holding onto the Player of the Year lead and the captaincy of the United States, only to get unseated from both by the finals appearance of Mike Sigrist. While some of the teams for this event sported more internal manpower, Shenhar and Froehlich were able to avail themselves of the likes of Luis Scott-Vargas, Josh Utter-Leyton, and Paul Cheon to bounce around decklists for Constructed and help finalize pick orders for Limited.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Military-Intelligence.jpg)
+![](https://i.ormos.uk/4f/f5/4ff5173cfc52c31d64c364f758c873507bf9caae33a91b0bc24dedf48dd3612c.jpg)
 
 [Military Intelligence](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Military+Intelligence) | Art by [Craig J Spearing](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Craig%20J%20Spearing%22%5D)
 
@@ -84,7 +84,7 @@ Although *Magic Online* was a resource that the team used to prepare for the eve
 
 The lone Pro Tour Champion we have not accounted for yet is Spain's Antonio Del Moral León, who won this year's Modern Pro Tour, Pro Tour *Fate Reforged*. Del Moral León was not comfortable working with a team that could have swelled to as many as five players with his presence, and opted to playtest alone on *Magic Online*. His methodology for preparing? How about 15 hours a day of *MTGO* practice, with his time split in thirds between the two Limited formats and Standard. He barely touched the Modern format, confidant in his ability to tune and play the [Splinter Twin](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck that already carried him to a title at the Pro Tour.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Somberwald-Alpha.jpg)
+![](https://i.ormos.uk/4f/7f/4f7f11fe5a948f6cac7cbb57dacb6f85b5faf16ab7613cf274515dcd2f8ec0dc.jpg)
 
 [Somberwald Alpha](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somberwald+Alpha) | Art by [Filip Burburan](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Filip%20Burburan%22%5D)
 

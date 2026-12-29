@@ -50,7 +50,7 @@ However, a few recognizable faces from the Grand Prix and the Pro Tour circuit m
 
 No. 23 Ranked Player Craig Wescoe was accompanied down to Mexico City with teammates Chris Fennel, Seth Manfield, and Mark Lalague, all of whom were juggling the idea of attending the event anyway.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/teamtcgplayer.jpg)
+![](https://i.ormos.uk/3d/af/3daf9f01ce33851aa1e167ffb1b81e7a1921e48053c74698407e2d54ddaad4f4.jpg)
 
 *From left to right: Seth Manfield, No. 23 Ranked Player Craig Wescoe, Chris Fennell, Mark Lalague*
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The Phyrexian invasion is here. Are you ready for *March of the Machine* on *MTG Arena*?
 
-![](https://media.wizards.com/2023/images/daily/n9go96bewray.jpg)
+![](https://i.ormos.uk/03/d2/03d23872fea27ca0b41a6a5fa712bb19371971ec49411dd9de5239c509f43fae.jpg)
 
 Nahiri's Warcrafting | Art by: [Zara Alfonso](https://web.archive.org/web/20230418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Zara%20Alfonso%22])
 

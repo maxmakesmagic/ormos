@@ -65,7 +65,7 @@ That’s how sixth-ranked Sam Black described his loss to sixteenth-ranked Shaha
 
 “When I first posted it to my testing team it was ‘Green-White Control,’” Black explained. “It was dubbed Bant Tokens by the Pro Tour coverage – an accurate name for the cards in the deck – but the blue was a morning-of-the-Pro Tour add and it does make a lot of tokens. The naming choice was interesting in that Bant Tokens is technically accurate to describe it but if it was called Green-White Control players would have a better idea of what to expect. It worked out for me though: People sideboarded thinking I’m tokens and instead I’m control cutting most of my token-making stuff.”
 
-![](http://media.wizards.com/2015/events/gpqc15/gpqc15_BlackFeature.jpg)  
+![](https://i.ormos.uk/92/ae/92aeee293970b4414beef9d32bf26d6295208bb1ed5747f4e441d23db87a4ba7.jpg)\
 *Top ranked Sam Black brought an innovative, and last minute, deck to his team the Pro Tour. Its power caused it to take off from there.*
 
 “It’s great and it’s different from what other people were doing,” he said. “It’s rare there’s a deck that’s this different and this powerful. You can be different and catch people by surprise but it’s rare you can do it without giving up some power. It was hidden because people didn’t know [Retreat to Emeria](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Emeria) was a good card. The deck uses all good cards but one wasn’t recognized as one, as opposed to Aristocrats that just uses all bad cards. That’s not to say Aristocrats is a bad deck just that’s it’s really reliant on synergy. This is also a synergistic deck that just uses individually powerful cards.”

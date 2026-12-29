@@ -65,7 +65,7 @@ Infect continues the theme of fast and resilient combo strategies being successf
 
 Let's see what the boss man has to say!
 
-![](http://media.wizards.com/2016/events/gpcol16/gpcol16_infect_ross.jpg)  
+![](https://i.ormos.uk/e5/23/e523ce21718cb9ebb645d6011c1f52af957e1bed9c9c59c6bcb908d5357f3536.jpg)\
 *Tom Ross*
 
 Ross explained why Infect is so good in Legacy, “It's really hard to play, but it's also really hard to play against. The deck can play any role. It can be an aggro deck, a control deck, or a combo deck. Opponents need to find a balance of applying pressure and being reactive. If they let me sculpt my hand, then they're just going to lose. If they just sit back and let me do my thing, then they'll also lose. The deck also plays a lot of one-ofs that change the way the opponent plays their game. They see one [Wasteland](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) and start fetching for basics for the rest of the match. They see one [Stifle](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) and they start fetching during their mainphase.”

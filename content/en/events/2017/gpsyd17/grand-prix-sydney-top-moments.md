@@ -58,21 +58,21 @@ Day 1 of Grand Prix Sydney really helped showcase the broad and ever expanding A
 
 Things got a bit messy on Day 1, so by the time we made the cut to Day 2 we no longer had any undefeated players. Some teams did better than others, of course, and at the top of the standings at the end of the day with 25 points were Jarron Puszet, Dominic Z, and Karl Eyre.
 
-![](http://media.wizards.com/2017/events/gpsyd17/D2_1_Puszet-Z-Eyre.jpg)  
+![](https://i.ormos.uk/a8/1d/a81dc551c6fa649e5f5577577bb3c7cf4c8d03e79d0fc37657644cb629f134b7.jpg)\
 *Puszet, Z, and Eyre*
 
 All three had played *Magic* together in Melbourne for many years, both offline and on *Magic Online*, and it seemed their experience playing together had paid off this weekend, eventually leading them to (spoilers!) a spot in the Top 4.
 
 Following behind the Melbournians were three other teams on 24 points. First up, the Keedle family.
 
-![](http://media.wizards.com/2017/events/gpsyd17/D2_1_Keedle-Keedle-Keedle.jpg)  
+![](https://i.ormos.uk/6c/76/6c76c6fa62d1ac62f5bc770f6d2f241260c79c2a8052ecd7020a1024a098e503.jpg)\
 *Dante, Warren, and Aramis Keedle*
 
 Hailing from Orange, New South Wales, Warren Keedle has played *Magic* since the Ice Age, both the set and geological event itself. You and me both, Warren, you and me both. Remember when we used to ride [Woolly Mammoths](https://web.archive.org/web/20170625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Mammoths) to our Prereleases, and we *liked* it that way? Once Dante (17) and Aramis (19) were around 8 years old, they joined in on the fun and have been avid *Magic* players ever since. Even though Aramis is now living down in Canberra for University, he couldn't resist the chance to throw down with his family at a Team Grand Prix. Unfortunately, Day 2 was less than kind to the Keedles, and they finished in 24th place.
 
 Behind the Keedles and from across the ditch came New Zealanders Danny Liao, Jing-Wei Zheng, and Brandon Wise.
 
-![](http://media.wizards.com/2017/events/gpsyd17/D2_1_Liao-Zheng-Wise.jpg)  
+![](https://i.ormos.uk/ae/84/ae841af5ba6281de005376540ee41184e94abc4145dfec264c1f7e1089bf5392.jpg)\
 *Liao, Wise, and Zheng*
 
 Liao and Wise both live in Hamilton, roughly and hour and a half south of Auckland, give or take Auckland's notorious traffic, while Zheng hails from Auckland itself. Liao knew Wise, and knew Zheng, but neither Zheng nor Wise really knew each other, so Liao brought them together for this event, and it certainly seemed to have worked out well for them, as they also joined (more spoilers!) Puszet, Z, and Eyre in the Top 4.
@@ -81,7 +81,7 @@ On top of that, Liao reminded me that I was his first ever opponent at the New Z
 
 The last team on 24 points were Jason "Amaz" Chan, Aziz Riphat, and Justin Robb.
 
-![](http://media.wizards.com/2017/events/gpsyd17/D2_1_Chan-Riphat-Robb.jpg)  
+![](https://i.ormos.uk/66/5e/665e9a78c22e020cf862ceb791662f4976cface9b0c70c1657c54b2a8cec249c.jpg)\
 *Robb, Riphat, and Amaz*
 
 Living on the Gold Coast in Queensland, Justin Robb knew Indonesia's Aziz Riphat through their mutual connections with Team MTG Mint Card and Team Hareruya. They were originally planning to team up with Denmark's Lars Dam, who is currently living in Thailand, but Dam had to pull out at the last minute. Around the same time, it was announced that popular Twitch streamer Jason "Amaz" Chan had been awarded a special invitation to Pro Tour Hour of Devastation in Kyoto next month. Living in Hong Kong, Chan already knew MTG Mint Card's founder Lee Shi Tian, and Lee suggested Chan as a third for Robb and Aziz. The three of them continued well into Day 2, finishing in 13th place.
@@ -116,7 +116,7 @@ Top seeds Puszet, Z, and Eyre sat down around the draft table alternating seats 
 
 Hall of Famer Yuuya Watanabe was the first on the scoreboard defeating Jarron Puszet, while Dominic Z evened up the score by beating Hajime Nakamura. The match came down to Yoshihiko Ikawa and Karl Eyre, with their teammates crowding around for support, both moral and strategic. In the end, Ikawa finished off Eyre to send the Japanese team to the Finals.
 
-![](http://media.wizards.com/2017/events/gpsyd17/Top4_WatabaneVSPuszet.jpg)  
+![](https://i.ormos.uk/6b/53/6b531d7de5826f55c0cf9542a2493898f2b242598f09b10bf8a39aaaebd4906c.jpg)\
 *Yoshihiko Ikawa and Kyle Eyre play out the last game of their match as their teammates look on.*
 
 Meanwhile, New Zealanders Liao, Zheng, and Wise were duking it out with Wilks, Linabury, and Schroder from Canberra, Australia's Capital. Ivan Schroder brought in the first result, dispatching Brendon Wise, both players moving to sit between their teammates and offer further play advice and quiet motivational speeches. It looked like Danny Liao might even up the match against Jim Wilks, but in the middle seat, Simon Linabury was putting the hurt on Jing-Wei Zheng, and it wasn't long before Wilks, Linabury, and Schroder were advancing to the finals to face Watanabe, Nakamura, and Ikawa.
@@ -143,7 +143,7 @@ And as if to prove a point, Linabury's White-Black deck fell quickly to Nakamura
 
 Schroder closed out his match to even up the score 1-1 and it came down to the match between Wilks and Watanabe. The Hall of Famer rushed Wilks down before Wilks stabilised at a mere 1 life. Watanabe drew back to back lands several turns in a row as Wilks came back over the top and take the match, allowing Wilks, Linabury, and Schroder to become the Grand Prix Sydney Champions for 2017, keeping the first ever Australian Team Grand Prix trophies on home soil.
 
-![](http://media.wizards.com/2017/events/gpsyd17/Finals_Handshake.jpg)  
+![](https://i.ormos.uk/62/74/6274ed0e95bd06bbad40588af16dcc74441b0ad11cd6b65b90f75f58a5c3f0a5.jpg)\
 *Yuuya Watanabe congratulates Jim Wilks as Wilks, Linabury, and Schroder win Grand Prix Sydney.*
 
 Grand Prix Sydney was a truly unique event the Australian *Magic* community had been clamouring for for a very long time. Players old and new banded together to test their skill against the best the Asia-Pacific Region could offer, it certainly seemed like it had been worth the wait. I've covered more than my share of these events, and I've never seen so many people playing their own drafts after the event while the Top 4 was playing out. I'm sure the players here this weekend will treasure and remember this event for a long time to come!

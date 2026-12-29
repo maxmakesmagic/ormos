@@ -83,7 +83,7 @@ The names have been removed to protect identities, and the quotes have been pair
 
 This is Skeletons in R&D's Closet, Part 3.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ld20140822_skeletons.jpg)
+![](https://i.ormos.uk/c7/69/c769c4c1d170bbf337a09426099ac85d90b2c0bd4e809f7be77bf40b7ce3f689.jpg)
 
 [Umezawa's Jitte](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)  
  D1 3/25: this is pretty random. is this a story card?  

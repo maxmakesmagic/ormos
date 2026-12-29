@@ -158,7 +158,7 @@ render_recovery:
 ---
 I'd like to share the "Word of the Day" today: *serendipitous*. Here is the definition, according to [reference.com](http://dictionary.reference.com/browse/serendipitous):
 
-![](http://media.wizards.com/images/magic/daily/sf/sf159_def.jpg) 
+![](https://i.ormos.uk/ca/42/ca4285dadcb61b411a28b62f8ebda525ee5d8a069c7eff64fd62864d788ada89.jpg)
 
   
 
@@ -178,7 +178,7 @@ It's essential for you to click to see this:
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/gresdfguyujknaybvytgcdfgjvdmayhsd.jpg) 
+![](https://i.ormos.uk/d2/d4/d2d47891c0c6b1620f57d8e1b989a1c1ff13cf444f2309ab6bf93941fbd1fb8a.jpg)
 
 Essence of the Wild | Art by [Terese Nielsen](https://web.archive.org/web/20110906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Terese+Nielsen%22])
 
@@ -394,7 +394,7 @@ Now this is a way to lay the sixes down! It's a "token" deck, obviously, and it'
 
 Or so your opponent thinks.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf159_cream.jpg) 
+![](https://i.ormos.uk/81/5f/815f67d105c81e0db05167b65efe38366ab5a45b9780bce7c798fc99f2fbe116.jpg)
 
   
 
@@ -414,7 +414,7 @@ I hope Essence of the Wild gives you a few wild ideas to follow up. I have a fee
 
 While some of you pointed out (correctly) that Humans weren't all going to be victims, it's clear they're getting the short end of the supernatural stick. What's astounding, however, is that Werewolf creatures are king! This poll went out *before* the [big reveal at PAX](/en/articles/feature/2011/08-29-innistrad-at-pax), meaning you didn't have the awesome transform information. I'm super-excited to see howl my Werewolf friends will play out!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf159_wolf.jpg) 
+![](https://i.ormos.uk/8e/26/8e266bf04f2b4fc3bcb5266a1c476317f8f8a189c90511e8b9858254021eed1f.jpg)
 
 Terror of Kruin Pass | Art by [David Rapoza](https://web.archive.org/web/20110906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22David+Rapoza%22])
 

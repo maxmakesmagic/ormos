@@ -63,7 +63,7 @@ render_recovery:
 
 He was also among the smallest players in the room.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15_stuver-playing.jpg)  
+![](https://i.ormos.uk/f1/bb/f1bb82c4ce30988a933e42cdeb453fdbe19bbdd35d81b3293f77da6a5b9964b3.jpg)\
 *Nathan Steuer started the day by winning in a Round 10 feature match.*
 
 Like Patrick Chapin and others, Steuer decided Abzan Control was the right call for this weekend. Steuer didn't see it until the last minute. “I really like the deck I started playing Friday–I had no experience. I picked it up and played three games before jumping in the tournament,” Steuer said. “I started to feel like there were no other decks that could compete. All the other decks are midrange and I feel like Abzan Control had better matches ups. Once you get down on cards, yours draws are usually better than your opponents. Your deck is more powerful. [Nissa, Vastwood Seer](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) alone has won me most of my matches this weekend.”
@@ -72,7 +72,7 @@ His youth belied his dedication to competitive play, and it had been half a deca
 
 D. Veloz, the owner of Versus Games in San Francisco, one of the organizers for the Steuer and others to compete over the weekend “We called them attack wings. The first group came in without byes and the second came in with.” Veloz explained.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15-stuver-veloz.jpg)  
+![](https://i.ormos.uk/6e/52/6e52408f347c86a2b68282b13dfbcdbd1a0c3c7055ae29475fa7cd54b79256b4.jpg)\
 *Nathan Steuer was just one of the almost two dozen players D. Veloz organized into battling all weekend in San Diego.*
 
 “There are about twenty of us here. We pulled the teams together and started practicing. There's a lot of up-and-coming players. That's what we try to do: The company is trying to take the amateur players and give them a training ground to get better. Almost seven days a week he's at the store playing. We used to tease him about the ‘13 and up' on *Magic* packaging until he cracked back ‘It's just recommended'.”

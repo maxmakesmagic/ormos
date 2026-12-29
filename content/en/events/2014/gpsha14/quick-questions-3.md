@@ -54,19 +54,19 @@ render_recovery: []
 ---
 What is your favorite Morph creature and why? 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Kuo-Tzu-Ching.jpg)
+![](https://i.ormos.uk/cc/7a/cc7a3c07bd3fc743cff615daa69fe575a64d721bb3c4f7d1308c16685eea3922.jpg)
 
  ***Kuo Tzu Ching:** [Kheru Spellsnatcher](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Spellsnatcher). It's great in a standstill.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Tomoharu-Saito.jpg)
+![](https://i.ormos.uk/90/cd/90cd641dbde2b025a3a3d8c9174e51c10460a45c694407f0a05d62a4a6d747b6.jpg)
 
  ***Tomoharu Saito:** [Ashcloud Phoenix](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix). Wins games fast and difficult to kill.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Raymond-Tan.jpg)
+![](https://i.ormos.uk/03/68/03680b5c2f693126d418e750ca89da71f42a6238cb2a03953d737dff7835f8bc.jpg)
 
  ***Raymond Tan:** [Sagu Mauler](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sagu+Mauler). It's huge and has hexproof, can't really complain!* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Gao-Tan.jpg)
+![](https://i.ormos.uk/0e/8a/0e8a737353e6eff4e67f96bab07aef06b5c981da9a009391903fece075bc743c.jpg)
 
  ***Gao Tan:** [Abzan Guide](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide). It is powerful in races.* 
 
@@ -74,15 +74,15 @@ What is your favorite Morph creature and why?
 
  ***Huang Hao-Shan:** [Ruthless Ripper](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper). Trades well with everything with a surprise element.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Lee-Shi-Tian.jpg)
+![](https://i.ormos.uk/f4/9f/f49feb637c59d6f7f5e05a92b524f701f92c1ef0ce415375fa4cb872fe2881c0.jpg)
 
  ***Lee Shi Tian:** [Woolly Loxodon](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Loxodon). It's fat, just like me!* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Ken-Yukuhiro2.jpg)
+![](https://i.ormos.uk/25/f1/25f15c8b12841670b5ec3300b7c6469fe30ddb4c1f219ae459ea4beea961567a.jpg)
 
  ***Ken Yukuhiro:** [Abomination of Gudul](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul). I love to draw cards!* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Nam-Sung-Wook.jpg)
+![](https://i.ormos.uk/f2/de/f2de0f6e80cc50ea594978f46a3f3b2f8c097269228d159f76e9bef4e8f10f45.jpg)
 
  ***Nam Sung Wook:** [Dragon's Eye Savants](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon%27s+Eye+Savants). I like to look at what my opponents have.* 
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 [Raiders' Spoils](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raiders%27+Spoils), besides being a fantastic card to draft and build around, has some curious flavor text, less so for the quote itself, but for the attribution.
 
-![](http://media.wizards.com/2014/images/daily/inline_raidersspoilsflavor.jpg)
+![](https://i.ormos.uk/09/62/096217e5f2fb22c9138523b866748357924a448f61a314f1488bf00761a15add.jpg)
 
 *"To conquer is to eat"* certainly sounds like something the Mardu would say, so that part isn't terribly surprising, but what are these *Edicts of Ilagra* that are being quoted?
 

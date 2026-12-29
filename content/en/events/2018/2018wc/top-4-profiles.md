@@ -94,7 +94,7 @@ In his first ever World Championship appearance he has performed well above expe
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-benstark-profile.jpg)
+![](https://i.ormos.uk/37/bb/37bb148feac3a7dc413ab339bf6cac5b5601d847a0630f80856799ba93474e85.jpg)
 
 **Name:** Ben Stark ([@BenS8528](https://twitter.com/BenS8528))
 

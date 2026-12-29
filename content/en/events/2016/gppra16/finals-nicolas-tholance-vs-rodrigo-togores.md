@@ -78,7 +78,7 @@ He did however, and wisely drew it to counter the [Infernal Tutor](https://web.a
 
 "Woohooo," the Spaniard chimed, and pumped his fist in a salute to celebrate winning the game.
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_finals_togores.jpg)  
+![](https://i.ormos.uk/f4/25/f4251a2ff0e4a112a31d5ed294a79737826058582eec196198140299b11cd7f5.jpg)\
 *Rodrigo Togores*
 
 "Maybe I should have let the [Infernal Tutor](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Tutor) resolve?" Tholance asked after the game.
@@ -101,7 +101,7 @@ The game also played out in a way that seemed to favor his decision as neither p
 
 Togores was the first to do something when he played a [Sensei's Divining Top](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). While both players once again cast [Brainstorm](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Ponder](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) to assemble just the right hands for what their opponent might be holding.
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_finals_tholance.jpg)  
+![](https://i.ormos.uk/64/f3/64f3d4b00592ad848dd0640ffa5b5e3964c21830f913534a864109c24d9fbecb.jpg)\
 *Nicolas Tholance*
 
 Nicolas Tholance kept Brainstorming, but couldn't find a [Counterbalance](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) so his board still consisted of nothing but lands as the storm outside grew even louder and the players actually had trouble communicating due to the heavy rain still pouring down on the tin roof.

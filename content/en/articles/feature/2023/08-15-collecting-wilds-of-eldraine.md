@@ -63,19 +63,19 @@ render_recovery: []
 ---
 A curse has fallen upon the plane of Eldraine, leaving the survivors of the Phyrexian invasion to set out on a quest to save their home. [*Wilds of Eldraine*](https://web.archive.org/web/20230815000000/https://magic.wizards.com/products/wilds-of-eldraine), releasing September 8, 2023, is your first look into a new Multiverse, one where new enemies are rising and new allies are joining the fight for good. It's a set full of fairy tales, magic, and heroic feats that you won't want to miss. As you prepare to enter the wilds, you can arm yourself with the knowledge of all the exciting cards in *Wilds of Eldraine*. 
 
-![](https://media.wizards.com/2023/images/daily/coaTCQJByy.jpg)
+![](https://i.ormos.uk/e4/6e/e46e8662f09c81079a402e6edd1220c5382015817e042af789664c7f5ed7cc75.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20230815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Magali%20Villeneuve%22])
 
 ## *Wilds of Eldraine* Details
 
-![Wilds of Eldraine Set Logo](https://media.wizards.com/2023/images/daily/en_rN2rFy3zNX13.png)
+![Wilds of Eldraine Set Logo](https://i.ormos.uk/43/94/439499144b5b3cee8f2877a13ab45ab8b8c8edc48bfee19d8423249717f39796.png)
 
-![Wilds of Eldraine Set Symbol](https://media.wizards.com/2023/images/daily/do7z0w2MEE4H.png)
+![Wilds of Eldraine Set Symbol](https://i.ormos.uk/3f/9e/3f9e16546e60a778aa7571384f6dd562781922b18f2c44ca7fa0c547eb62a3aa.png)
 
 *Wilds of Eldraine*
 
-![Wilds of Eldraine Commander Set Symbol](https://media.wizards.com/2023/images/daily/sYzabEDuc2Jz.png)
+![Wilds of Eldraine Commander Set Symbol](https://i.ormos.uk/f2/c4/f2c4b8ea00e6e78f5112dd572a8b5ef55ee9b7d0e51fe871086dc6dddd422dee.png)
 
 *Wilds of Eldraine* Commander
 
@@ -87,7 +87,7 @@ Art by: [Magali Villeneuve](https://web.archive.org/web/20230815000000/https://g
 
 **Website**: [*Wilds of Eldraine*](https://web.archive.org/web/20230815000000/https://magic.wizards.com/products/wilds-of-eldraine)
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230815000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/oDSipyfgz)
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230815000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/oDSipyfgz)
 
 ***Wilds of Eldraine*** **Set Code**: WOE 
 
@@ -134,7 +134,7 @@ You can preorder *Wilds of Eldraine* now through [your local game store](https:/
 
 *Magic* celebrated its 30th birthday earlier this month. From the first release of *Alpha* in 1993 to the upcoming release of *Wilds of Eldraine*, the excitement of opening a *Magic* booster has been one of the continued joys of the past 30 years. Personally, I started playing in 1994 with *The Dark*. Back in those days, you never had any idea of what could possibly come out of boosters. I remember hearing rumors of an artifact that would turn all your lands into Swamps, and this card had no casting cost! Supposedly, there was also an artifact that was so powerful that it cost 55 mana to cast! While *Alpha*'s Cyclopean Tomb and *Arabian Nights*'s Aladdin's Lamp turned out to be more reasonable than rumored, those were just how the early days of *Magic* worked. Fast forward 30 years, and *Magic* has come a long way. Today, we are excited to be talking all about the amazing cards and treatments you can find in *Wilds of Eldraine*. 
 
-![Wilds of Eldraine Collecting Guide](https://media.wizards.com/2023/images/daily/woe_overview_1920x1080_en.jpg)
+![Wilds of Eldraine Collecting Guide](https://i.ormos.uk/ed/e6/ede691b4a5734996160883b53b62a005469662d856fabb5ead15c10c262f11c9.jpg)
 
 *Wilds of Eldraine* Collecting Guide
 
@@ -282,31 +282,31 @@ As a bonus, 1 in every 10 Set Boosters will have a foil-stamped art card with th
 
 ### *Wilds of Eldraine* Draft Boosters 
 
-![Wilds of Eldraine Draft Booster Display](https://media.wizards.com/2023/images/daily/en_dQVFR4srSbx0.png)
+![Wilds of Eldraine Draft Booster Display](https://i.ormos.uk/b7/91/b791e7b66f4b9e1ee17814a9dc5b29c6db2b660c543a7d6cf2042c360001ba8c.png)
 
 *Wilds of Eldraine* Draft Booster Display
 
-![Wilds of Eldraine Draft Booster Breakdown](https://media.wizards.com/2023/images/daily/woe_draft_breakdown_1920x1080_en.jpg)
+![Wilds of Eldraine Draft Booster Breakdown](https://i.ormos.uk/a0/b0/a0b05c357b13bc0bf1560e5ad8289dd28c7d92e04af3ce8292ca1ad73b54598b.jpg)
 
 *Wilds of Eldraine* Draft Booster Breakdown
 
 ### *Wilds of Eldraine* Set Boosters 
 
-![Wilds of Eldraine Set Booster Display](https://media.wizards.com/2023/images/daily/en_pJB7oTWrJrOU.png)
+![Wilds of Eldraine Set Booster Display](https://i.ormos.uk/06/1a/061a780304634632daf62278205a524ead718a7aaf203da72d576f03bcac619c.png)
 
 *Wilds of Eldraine* Set Booster Display
 
-![Wilds of Eldraine Set Booster Breakdown](https://media.wizards.com/2023/images/daily/woe_set_breakdown_1920x1080_en.jpg)
+![Wilds of Eldraine Set Booster Breakdown](https://i.ormos.uk/83/ab/83ab301b15a130c9a27040543c04560f583e96408f1f62722f87e635f7851d89.jpg)
 
 *Wilds of Eldraine* Set Booster Breakdown
 
 ### *Wilds of Eldraine* Collector Boosters 
 
-![Wilds of Eldraine Collector Booster Display](https://media.wizards.com/2023/images/daily/en_kk0f7AcxFWlU.png)
+![Wilds of Eldraine Collector Booster Display](https://i.ormos.uk/79/d9/79d9250c42e62f4ddb4495c030984ec8676b436567b02ee4259adc87a33b2486.png)
 
 *Wilds of Eldraine* Collector Booster Display
 
-![Wilds of Eldraine Collector Booster Breakdown](https://media.wizards.com/2023/images/daily/woe_collector_breakdown_1920x1080_en.jpg)
+![Wilds of Eldraine Collector Booster Breakdown](https://i.ormos.uk/97/8e/978e0d93f1edadf3f9749cb0d13c38bb6961250def98ddc3a1ef60432429255e.jpg)
 
 *Wilds of Eldraine* Collector Booster Breakdown
 
@@ -394,11 +394,11 @@ Looking for a place to join in on a *Wilds of Eldraine* Prerelease? You can ente
 
 ## *Wilds of Eldraine* Commander Decks
 
-![Fae Dominion (Blue-Black) Commander Deck](https://media.wizards.com/2023/images/daily/en_EJ8LfYhQgcg4.png)
+![Fae Dominion (Blue-Black) Commander Deck](https://i.ormos.uk/a5/51/a5517ff46c3cc0ccf94a2054ce763f893b9259bb04a8e67926f6a77a8ed1816a.png)
 
 Fae Dominion (Blue-Black)
 
-![Virtue and Valor (Green-White) Commander Deck](https://media.wizards.com/2023/images/daily/en_qExkyBhoYerA.png)
+![Virtue and Valor (Green-White) Commander Deck](https://i.ormos.uk/74/86/7486fa7331a073e22c34d77386fef35a3f834cdaf65b846b9c0486f05bbdd387.png)
 
 Virtue and Valor (Green-White)
 
@@ -416,7 +416,7 @@ Alongside the main set, there will be two *Wilds of Eldraine* Commander decks, e
 *   1 Cardboard deck box 
 *   1 Spindown life counter 
 
-![Fae Dominion (Blue-Black) Commander Deck](https://media.wizards.com/2023/images/daily/en_EJ8LfYhQgcg4.png)
+![Fae Dominion (Blue-Black) Commander Deck](https://i.ormos.uk/a5/51/a5517ff46c3cc0ccf94a2054ce763f893b9259bb04a8e67926f6a77a8ed1816a.png)
 
 Fae Dominion (Blue-Black)
 
@@ -432,7 +432,7 @@ Fae Dominion (Blue-Black)
 
 **Tegwyll, Duke of Splendor (Extended-Art)**
 
-![Virtue and Valor (Green-White) Commander Deck](https://media.wizards.com/2023/images/daily/en_qExkyBhoYerA.png)
+![Virtue and Valor (Green-White) Commander Deck](https://i.ormos.uk/74/86/7486fa7331a073e22c34d77386fef35a3f834cdaf65b846b9c0486f05bbdd387.png)
 
 Virtue and Valor (Green-White)
 

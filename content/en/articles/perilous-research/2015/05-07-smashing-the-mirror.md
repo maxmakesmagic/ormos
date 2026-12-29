@@ -73,7 +73,7 @@ Modern Abzan strategies present an interesting puzzle to players looking to atta
 
 So, Abzan's versatility ensures that we'll have a fighting chance against every opponent, but what about the Abzan mirror match? Surely the player that draws a better mix of spells and lands will almost always emerge victorious if both players are of similar skill levels. Fortunately, this isn't the case, though; Winning the mirror requires a correct identification of the most important cards in the matchup and a thoughtful inquiry into how those strategies can be trumped.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GozWKDzJ5W.jpg)
+![](https://i.ormos.uk/ed/a9/eda97ec1aa2ac4743357630db8080f773a3bf0ab84188c62a69ef131b78a65f8.jpg)
 
 [Splinter Twin](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) | Art by [Goran Josic](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Goran%20Josic%22%5d)
 

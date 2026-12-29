@@ -82,7 +82,7 @@ Welcome to the second *Khans of Tarkir* Preview Week. If you haven't read [last 
 
 *Theros* block had been top-down design based on Greek mythology and I was interested in pushing the pendulum to the other end of the spectrum. What could we start with for *Khans of Tarkir* block that was as granular and mechanical as I could get? I had an idea for a draft structure I was interested in trying (large/small/large, where the small set pivots and is drafted with each large set). Why not start there? I knew it would lead me down a very different path.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/slaskdjfwe_akjsdhf1ye.jpg)
+![](https://i.ormos.uk/75/73/7573fd4fc6f4d0c489e2dd9e93f5afeaac963cd4f463cc1406c83639a3be8453.jpg)
 
 Art by [Min Yum](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Min%20Yum%22%5D)
 
@@ -94,7 +94,7 @@ Sarkhan's plane was once home to mighty dragons, but the clans, using Magic root
 
 The design worked as such: each clan was centered in a color and had one ally color and one enemy color, resulting in a tri-color wedge combination. Each clan was also tied to an attribute of the dragon, which the clan tried to emulate. Here's the breakdown:
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/slaskdjfwe_afg4jksdhe.jpg)
+![](https://i.ormos.uk/60/1a/601a2568c7dc0abcb0be46c586d35257ea8a92dc02b655e1e1ce15d1a4c95569.jpg)
 
 **Abzan**
 
@@ -103,7 +103,7 @@ WBG (centered in white)
 **Symbol:** Scale of the Dragon  
 **Khan:** Anafenza
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/slaskdjfwe_j922dhf1ye.jpg)
+![](https://i.ormos.uk/9f/be/9fbe64b04f9ca716be69c3832b727a8697f8de584c0e93731bbfbf8cfcdf21b8.jpg)
 
 **Jeskai**
 
@@ -112,7 +112,7 @@ URW (centered in blue)
 **Symbol:** Eye of the Dragon  
 **Khan:** Narset
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/slaskdjfwe_9s5ajksdhe.jpg)
+![](https://i.ormos.uk/57/5e/575ef6a08b7bb2eaaf5510f120f513fb896adac23f6ae5812c5f53838093a4b7.jpg)
 
 **Sultai**
 
@@ -121,7 +121,7 @@ BGU (centered in black)
 **Symbol:** Fang of the Dragon  
 **Khan:** Sidisi
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/slaskdjfwe_m122dhf1ye.jpg)
+![](https://i.ormos.uk/10/44/1044c69e86bc1b37cf034b78519e6ed56f9a410ae9f471ade8df27b3b334e951.jpg)
 
 **Mardu**
 
@@ -130,7 +130,7 @@ RWB (centered in red)
 **Symbol:** Wing of the Dragon  
 **Khan:** Zurgo
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/slaskdjfwe_2tlajksdhe.jpg)
+![](https://i.ormos.uk/f5/94/f594257405041dcc3d0f8834213ce6971e7b33cbceaaaf04f5eb5d84d760bccc.jpg)
 
 **Temur**
 
@@ -149,7 +149,7 @@ We liked how it played with morph, because it allowed players to attack with a m
 
 Once we had the five clans and started looking for mechanics, we realized that raid would be an excellent mechanic for the Mardu, as they were the aggressive clan that wanted to be constantly attacking. It took only one playtest to cement raid as the Mardu mechanic. Raid, by the way, was the design name of the mechanic.
 
-![](http://media.wizards.com/images/magic/daily/ur/98ysdbvmd3_8emfnetq8i.jpg)
+![](https://i.ormos.uk/77/af/77afee3891d426c60d7b7995593fe7cad3346cb59614e14bb21b9547872a99e0.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl%20Kopinski%22%5D)
 
@@ -182,7 +182,7 @@ I should note that one of the reasons the mechanic fit Jeskai so well is that it
 
 The final mechanic was the one for the Temur clan. We actually tried a bunch of different mechanics and it took a while to find something we liked. The Temur was the clan with the beefiest creatures that were supposed to be the superior fighters. Was there some way to reward creature size?
 
-![](http://media.wizards.com/images/magic/daily/ur/98ysdbvmd3_be0bfa7ow4.jpg)
+![](https://i.ormos.uk/46/d4/46d4087bc4b34425fed741cc1065c4d68dff44ce3b0b8f7b388122385a27ac41.jpg)
 
 Art by [Evan Shipard](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Evan%20Shipard%22%5D)
 
@@ -204,7 +204,7 @@ Before we continue, I want to talk for a second about time-travel stories. Basic
 
 The time-travel story we wanted to tell was both. There was going to be observation but there was also going to be change. As *Magic* thrives when it's telling environmental stories, change is something we tend to embrace. For the design, that meant the block plan was going to be about change. Once again, I can't yet explain exactly how things are going to change, but be prepared that things will change. This is why, at the [San Diego Comic-Con panel](/en/articles/arcana/2014/08-01-video-of-the-2014-sdcc-magic-panel)—where we first started talking about *Khans of Tarkir*—I stressed that *Khans of Tarkir*, the set, was about wedge, but *Khans of Tarkir*, the block, was not.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/slaskdjfwe_amod44kjsdye.jpg)
+![](https://i.ormos.uk/26/66/2666884689016523d627c23b4a014461fbbac6e15fed22f1ca639608289b5a3a.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Raymond%20Swanland%22%5D)
 

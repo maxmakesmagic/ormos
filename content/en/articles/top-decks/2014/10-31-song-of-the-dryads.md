@@ -235,7 +235,7 @@ Take this Elves deck:
 
 I think it's worth trying 1–2 Song of the Dryads in the sideboard, as they deal with many of the cards Elves doesn't like to see. [Abrupt Decay](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) does cover most bases, but if cards that cost more mana become popular, having an additional failsafe is always nice.
 
-![](http://media.wizards.com/2014/images/daily/inline_yhdbte62je.jpg)
+![](https://i.ormos.uk/86/a6/86a62ed1583744d8c517fce500562c6373b1c5a77777d5aca78229ee018d0c21.jpg)
 
 Song of the Dryads | Art by [Lars Grant-West](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lars%20Grant-West%22%5D)
 

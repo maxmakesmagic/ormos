@@ -54,25 +54,25 @@ render_recovery: []
 ---
 Unified Standard presents teams with a unique challenge: build three decks out of one play-set of Standard. Finding the best mix of strategies that don't overlap is no small feat. This year, the conventional wisdom has it that your decks are heavily influenced by two pairs of cards. First, you want a base-green deck that can take advantage of [Sylvan Caryatid](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and [Courser of Kruphix](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix). Secondly you want a deck that makes the most out of [Lightning Strike](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) and [Goblin Rabblemaster](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). I talked with a few teams to see how the results of their preparation measured up against this premise.
 
-![](http://media.wizards.com/2014/events/2014WMC/team_italy.jpg)
+![](https://i.ormos.uk/40/c6/40c6dfb1cbbe611070a537c2b9b063414ab089e51ff7a5db9d6f8efc20238e28.jpg)
 
 *Team Italy, captained by Andrea Mengucci* 
 
 Italy's Andrea Mengucci told me that their testing began with this concept in mind. "We started out with Abzan, Mardu, and Temur. This was pretty good, and you can play the Temur deck without [Lightning Strike](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)s. Really the most important thing is finding your third deck. White-Blue Heroic is the obvious choice, because it needs almost no cards other decks want, so I think there will be a lot of that here, but I didn't want to play that. I don't like having fragile decks. Last round I played [Banishing Light](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) on my opponent's [Hero of Iroas](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Iroas) and he never played another spell. Consistency is the most important thing. It's also important that you give your players a deck they are comfortable with."
 
-![](http://media.wizards.com/2014/events/2014WMC/team_taipei.jpg)
+![](https://i.ormos.uk/9d/d2/9dd2e67100302faeea640a57c78ea3c1e845bc7fcde219096583e1ac0559a711.jpg)
 
 *Team Chinese Taipei, captained by Tzu Ching Kuo* 
 
 Chinese Taipei's Huang Hao-Shan said that their testing lined up perfectly with the popular expectation. I asked if there was a clear best deck to use the green core of cards. "Actually in our testing we had many different possibilities and it was only until just yesterday that we decided things. Many different groups of decks. It was the deck played by Yuuya Watanabe that settled things. Tzu Ching Kuo is good friends with Yuuya and he always wants to plays what Yuuya thinks is best. Our other deck we had decided on early because we had to have our secret weapon. I can't say what it is, but ever since Cheng Tung-Yi defeated Brian Kibler we have a tradition for our Standard decks."
 
-![](http://media.wizards.com/2014/events/2014WMC/team_brazil.jpg)
+![](https://i.ormos.uk/ad/eb/adeb43d8e5af0af352fd0de6be4fa98ff12ffc018292b31078ea3983f5a3752e.jpg)
 
 *Team Brazil, captained by Willy Edel* 
 
 Brazil's Willy Edel was on cloud nine following a 4-0 start today. "If you offered me a 2-1 record to start and let me skip Limited I would have said yes, and now here we are at 4-0!" After some celebrating I managed to ask him about Unified Standard. He said that the two cores were simply too good to ignore. I asked him to tell me about the [Lightning Strike](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) / [Goblin Rabblemaster](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) decks that his team had looked at for testing. "It's actually more just [Lightning Strike](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) decks, most of them play Rabblemaster but not all of them do. You have a lot of options. There's mono-red, Mardu, Temur, you can even do Red-Green Monsters. I don't like having Jeskai in that seat though, it makes it too hard to use all the format's best cards."
 
-![](http://media.wizards.com/2014/events/2014WMC/team_czech.jpg)
+![](https://i.ormos.uk/36/c9/36c9e4b1ce97f473e4ba001fca531c209d1ce7473c7a146140f451f2d13057d1.jpg)
 
 *Team Czech Republic, captained by Stanislav Cifka* 
 

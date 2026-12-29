@@ -196,7 +196,7 @@ Some stuff stayed the same, some not-that-old stuff dusted off the cobwebs, some
 
 But first, the Top 8:
 
-![](http://media.wizards.com/images/magic/daily/td/td143_chart.jpg) 
+![](https://i.ormos.uk/7f/9e/7f9e8af39126f82a90828b3c4798e2d9b6826b3992f83a70d8105522e1b1f954.jpg)
 
   
 
@@ -204,7 +204,7 @@ But first, the Top 8:
 
 The event was won by Star City Games mainstay Edgar Flores with—surprise, surprise—White-Blue Caw-Blade. While some other notable players slid back into DarkBlade mode, splashing black to handle the anticipated Exarch Twin and / or Pyromancer Ascension combo decks, Flores stayed straight and true to his two-color build.
 
-![](http://media.wizards.com/images/magic/daily/td/td143_caw.jpg) 
+![](https://i.ormos.uk/25/fb/25fbe6e808407990859e7ee5c0b6a5c09eb49c5f9c83e1f8091cd77c1f26bff2.jpg)
 
   
 
@@ -477,7 +477,7 @@ Notable new cards from *New Phyrexia*:
 
 Korey McDuffie played a similar DarkBlade deck, but without the Emeria Angels, and with no Mana Leaks at all! Instead he erred on the side of creature removal, with Day of Judgment in the main, and one more *New Phyrexia* hit: Dismember.
 
-![](http://media.wizards.com/images/magic/daily/td/td143_dismember.jpg) 
+![](https://i.ormos.uk/2a/ee/2aee04593be8192fb4c1ee4f978cc2c4bfccbd1943f3ece133ed4df06829e105.jpg)
 
   
 
@@ -647,13 +647,13 @@ GP Champ Tim Landale grafted the Exarch Twin combo onto the already-successful "
 
 So this deck still gets turn-two Lotus Cobra. It still gets to screw around with Oracle of Mul Daya and go very large with Inferno Titan.
 
-![](http://media.wizards.com/images/magic/daily/td/td143_inferno.jpg) 
+![](https://i.ormos.uk/9b/b1/9bb16eb8d41c87686cbef998b66d6f6b8a7e63aba83ae3c3114e4a15de067adf.jpg)
 
   
 
 Basically, the added functionality—in exchange for a few Lightning Bolts and Explores—is that Landale's deck can win on turn four.
 
-![](http://media.wizards.com/images/magic/daily/td/td143_3Cards1.jpg) 
+![](https://i.ormos.uk/ed/2f/ed2f3e179e8c2b755fcbc61b113699af312f50c8d6d6f64e28bd7f8e321705bb.jpg)
 
   
 
@@ -737,7 +737,7 @@ Rounding out this Top 8 were a couple of well-known pre-existing decks, Vampires
 
 Seeing how Vampires is... Vampires, I decided to focus on tech for this one.
 
-![](http://media.wizards.com/images/magic/daily/td/td143_bloodghast.jpg) 
+![](https://i.ormos.uk/22/be/22beee391490da5e5c1908d826af9441f2f020678ed780a32b803f8fd35666bb.jpg)
 
   
 
@@ -813,7 +813,7 @@ What did Qadir do to make Vampires suddenly good again, or at least playable?
 
 Ah, Valakut.
 
-![](http://media.wizards.com/images/magic/daily/td/td143_valakut.jpg) 
+![](https://i.ormos.uk/c1/d7/c1d71e00032318a7d146dd61474002423cbeb237f4c8e4ad7376ea5779d56939.jpg)
 
   
 
@@ -833,7 +833,7 @@ So what does Nature's Claim do?
 
 This instant is like Valakut's Spell Pierce. Conditional... but quick (and backbreaking when it hits). For all its strength and speed, Caw-Blade still needs to devote maybe four mana on its own turn for an optimal Feast and Famine run. Nature's Claim can disrupt and destroy the card that made the deck and reduce the best strategy to a tapped-out 1/1 swing. Wow.
 
-![](http://media.wizards.com/images/magic/daily/td/td143_claim.jpg) 
+![](https://i.ormos.uk/61/29/6129904e039433d6c82c78105e2e38024c364aef73a764c6d6ffe9d9b0fa4ad9.jpg)
 
   
 

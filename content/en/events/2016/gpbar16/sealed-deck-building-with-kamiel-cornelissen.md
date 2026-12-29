@@ -63,7 +63,7 @@ We don't see Hall of Famer Kamiel Cornelissen very often these days, but when he
 
 A player with as much raw talent as Kamiel is always a good person to watch at the start of a brand new format. This time, he had actually played a Prerelease and a draft beforehand. That's an incredible amount of preparation when you're Kamiel Cornelissen, so he would have a good shot at another victory here in Spain.
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_kamiel1.jpg)
+![](https://i.ormos.uk/78/c5/78c502ee304d518569319595c873654489d33a0e31729074bd65f2adc6ad1887.jpg)
 
 Since Pro Tour *Theros*, Kamiel had been busy at the University of Twente with his Ph.D. project (which, for those of you interested, is on the mathematical topic of "smoothed analysis of belief propagation and minimum-cost flow algorithms") but he came out of the woodworks for this Grand Prix.
 
@@ -208,7 +208,7 @@ White: Nothing
 
 Gold: [Altered Ego](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altered+Ego)
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_kamiel2.jpg)
+![](https://i.ormos.uk/0f/32/0f32e9e5598a2597b54d278483bd865a3a0cdb8cdbda6194b6bda64639521c5a.jpg)
 
 After silently looking over his entire card pool for about ten minutes or so, he eventually picked up the best red and blue cards, laid them out in terms of a mana curve, and put the rest to the side. "White and black didn't have enough good cards, and I had good early drops, late-game power, and card draw spells in red and blue," he explained afterward.
 
@@ -216,7 +216,7 @@ Where most players would put down all 30 or so playables and then cut it down to
 
 The core of his deck was comprised of defensive cards (such as [Thing in the Ice](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) or [Silent Observer](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Observer)) for the early game and big fliers (most notably [Flameblade Angel](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameblade+Angel) and [Nephalia Moondrakes](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nephalia+Moondrakes)) for the late game. [Geistblast](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geistblast) could provide additional value in the mid-game, and card draw spells like [Tormenting Voice](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) could find the cards he needed.
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_kamiel3.jpg)
+![](https://i.ormos.uk/21/cb/21cbe5bc6c43f7f1286df67f2d36fb39b4fad7d88d38a44c1c8d2a8957c01bb0.jpg)
 
 After considering his options, he eventually filled out his deck with reasonable red and blue cards in addition to a green splash of [Duskwatch Recruiter](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter), [Solitary Hunter](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Hunter), and [Altered Ego](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altered+Ego). Since he had [Woodland Stream](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Stream) for fixing, 18 lands for his mana-intensive late-game cards, and several card draw spells, he felt that his deck could afford a small sacrifice in mana consistency in exchange for extra card power. The werewolves also worked well with his instants and flash cards, as he could transform his creatures without missing a beat.
 
@@ -224,7 +224,7 @@ Kamiel considered the alterative of a red-green-splash-blue deck as well, but he
 
 Another option was to splash white because he had two white mana-fixing lands, but there was not a single white card that he really wanted to splash. "I had two [Invocation of Saint Traft](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invocation+of+Saint+Traft), which could be good in an aggressive deck, but it's risky versus removal and it doesn't fit my deck very well."
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_kamiel4.jpg)
+![](https://i.ormos.uk/fd/be/fdbec1fefe7d51fdb4e02853b7a31e08a746b7cf295a86e7603a93b677b4fd58.jpg)
 
 Kamiel eventually registered the following 40 cards:
 

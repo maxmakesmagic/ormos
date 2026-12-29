@@ -58,7 +58,7 @@ Grand Prix are high-level premier events where Pro Points and cash prizes are up
 
 Well, maybe not the plane of Zendikar, where the Eldrazi are running rampant, but at least the Taipei Expo Park seemed like a safe haven.
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16-t5m-5.jpg)  
+![](https://i.ormos.uk/06/82/06823229724b476e6c2fa78ec4b7c858e938e01ae4ae44eaefb66d92ca3ce458.jpg)\
 *Charming cosplayers enjoying the associated festivities at Grand Prix Taipei.*
 
 The Chinese Taipei community has a great competitive spirit, but an even bigger taste for adventure. Chu Chu, the sweet lady dressed up as Chandra, has attended a handful of Grand Prix, but never one that was held in her hometown. Coordinating with four other cosplayers, we also have Avacyn, Liliana, Jace, and Nissa in the mix.
@@ -69,7 +69,7 @@ The Chinese Taipei community has a great competitive spirit, but an even bigger 
 
 They say that lightning never strikes twice, but success can!
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16-t5m-4.jpg)  
+![](https://i.ormos.uk/da/47/da47006f7905c4490f94b17d21c29b377550d3c2b405dadaf256bdc1d3de8e57.jpg)\
 *Liu Yuchen (left) and Huang Yung-Ming (right) follow up on their WMCQ wins to make the Top 8 at Grand Prix Taipei.*
 
 Aside from crushing the Swiss portion of Grand Prix Taipei, two players in the Top 8 also took down the very first World *Magic* Cup Qualifier in their respective countries last weekend.
@@ -82,7 +82,7 @@ Both players have certainly had great fortnights, and have not only picked up a 
 
 With only two additional Grand Prix weekends on the premier events schedule remaining, the race for Grand Prix Master is in its final throes! When Tomoharu Saito picked up his third loss in Round 8, that made for a rather nerve-wrecking Round 9. Thankfully, he won his match during extra turns to end up with a 6-3 record.
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16-t5m-3.jpg)  
+![](https://i.ormos.uk/1d/69/1d6950644adc6352cc3fbb6c66ed2c389dde1284196f9a005af7f0f750753546.jpg)\
 *Tomoharu Saito leads the charge!*
 
 Starting out Day Two at the bottom of the pack and being out of Top 8 contention was not a particularly interesting prospect, but Saito is not the type who gives up just like that. Against all odds, he managed to turn things around to finish 5-1 in Day Two, and his final result was sufficient for 2 precious Pro Points!
@@ -99,7 +99,7 @@ Four-time Pro Tour Top 8 competitor Lee Shi Tian has participated in Grand Prix 
 
 Despite falling in the semifinals, Lee picks up 5 Pro Points and bumps up his total to a more comfortable 45.
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16-t5m-2.jpg)  
+![](https://i.ormos.uk/b7/f8/b7f838c43303c1781542d707931beca6389670b9836f2cccd141e16432866420.jpg)\
 *Lee Shi Tian is looking to make Platinum for a third season in a row.*
 
 "Grand Prix Sydney and Pro Tour *Eldritch Moon* are my last two chances to lock it up. Two events to get 5 more should be doable! Fingers crossed!"
@@ -120,4 +120,4 @@ Instead of merely keeping him on the train, the forces of nature nudged him towa
 
 Ichikawa kissed his trophy and left the tournament hall with a bunch of supportive compatriots by his side. Despite being overwhelmed by emotion, I'm sure he couldn't wait to get home. His Grand Prix Shanghai trophy has a new "companion."
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16-t5m-1.jpg)
+![](https://i.ormos.uk/f7/91/f79119905ad8cb281df777474dfdb40d535bc2217d8e93a52403275060d67b19.jpg)

@@ -113,13 +113,13 @@ Finding the right balance of power and consistency can be tricky. When it comes 
 
 In the simplest case, you'll only have basic lands (Plains, Island, Swamp, Mountain, and Forest) to work with.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/mana_lo20140818.jpg)
+![](https://i.ormos.uk/4f/17/4f17e4d1eeb3cdd4630d604ca4967ba08548ae88be7b689954a29b0f89f8f1b9.jpg)
 
 When you're working with basic lands, a two-color deck is virtually always where you'll strike the right balance between power and consistency. If you only want to play one color, that's a perfectly fine choice, but if there's an appealing card that you'd like to play in a second color, you can feel safe in doing so. With two colors, you'll be able to cast both colors of spells in most games (not all games, but what most players would consider "an acceptably high" portion of games). With more than two, you'll begin to notice problems.
 
 However, that's a description of the simplest case. A deck builder is like a carpenter—the better the tools the carpenter has access to, the more complex projects he or she can undertake. Nonbasic lands, as well as nonland ways to produce mana, can be quite powerful, and can assist you in playing multiple colors in your deck.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/nonbasicmana_lo20140818.jpg)
+![](https://i.ormos.uk/dd/ef/ddef267c9da21fb259fb6e54e1e2f0a7acb830c3e58cbcfeec40335f0bfa599e.jpg)
 
 *[Evolving Wilds](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), [Caves of Koilos](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caves+of+Koilos), [Sylvan Caryatid](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), [Chromatic Lantern](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Lantern)* 
 
@@ -140,7 +140,7 @@ The *mana curve* refers to the balance that deck builders should aim for between
 
 On the other hand, if your deck was made up entirely of weaker, one-mana spells, you wouldn't be making the best possible play on any turn beyond the first one. There's a lot of value in having at least a couple of cards of each mana cost.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/manacurve_lo20140818.JPG)
+![](https://i.ormos.uk/8c/ca/8cca6ce7d047c9c62d7a6f495327689a0b59b9ce4a14e56d7527245b805f6e95.jpg)
 
 Like most things, the mana curve is not an exact science. Players often search for "master formulas" for how many cards you should play with at one mana, two mana, three mana, etc. But the fact is that it's a question that depends a lot on context. What cards do you have access to? What's your strategy for winning the game? What are your opponents likely to be doing at each point in the game?
 
@@ -158,7 +158,7 @@ There are things you can do to manage being mana hosed and mana flood, both in d
 
 To mitigate the risks of mana flood, one thing you can do is look for *mana sinks.* Mana sinks are cards that, while not necessarily expensive in themselves, can make use of your extra mana in late-game scenarios.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/baddies_lo20140818.jpg)
+![](https://i.ormos.uk/62/e1/62e1647d576d95a94cd91cbe324b6ac6878cf456da222c4b9e8751a54437fee5.jpg)
 
 *[Sacred Armory](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Armory); [Sunblade Elf](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblade+Elf); [Polukranos, World Eater](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater); [Soul of Shandalar](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar); [Zof Shade](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zof+Shade)* 
 

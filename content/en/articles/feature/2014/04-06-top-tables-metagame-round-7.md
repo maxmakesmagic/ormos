@@ -83,7 +83,7 @@ Is this how the metagame of a mature format performs? Pro Tour Hall of Famer Wil
 
 "Pretty much what I expected," Jensen said. "A lot of Esper. A sprinkling of Red-Green Monsters, Jund Monsters, a little Blue Devotion, but mostly Sphinx's [Revelation](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation) decks and Black Devotion. Conley Wood's Five-Color Control deck was interesting, probably the most unique deck we've seen so far."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/jensen.jpg)
+![](https://i.ormos.uk/5c/a2/5ca26410762e73bdf2066b9633a87bdd15de4afece4586af2b7d55a099724c6b.jpg)
 
 *A formidable player in his own right, Hall of Famer William Jensen was in front of the camera throughout Grand Prix Phoenix.*
 

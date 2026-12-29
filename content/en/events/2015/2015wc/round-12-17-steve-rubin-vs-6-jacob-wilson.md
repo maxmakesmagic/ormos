@@ -69,7 +69,7 @@ And who was the third you may ask? Steve Rubin, of course! He pretty much amasse
 
 Despite also having a lot of Pro Points himself, Wilson didn't have as smooth-sailing a journey as Rubin. In fact, it was a rather nail-biting and nerve-wracking experience in Vancouver. After the dust settled and the numbers were confirmed, Wilson found out that he was the recipient of the final "At Large" invitation and thanked his lucky stars for being able to return to the World Championship for the second year running.
 
-![](http://media.wizards.com/2015/events/2015wc/r12_rubin_wilson.jpg)  
+![](https://i.ormos.uk/3c/e3/3ce3c762a33b4dd6e7bd91d1b0fbac7a92e313cc0fae6f1d98245e7fb46f9e3e.jpg)\
 *Steve Rubin and Jacob Wilson were now fighting for their tournament life.*
 
 Both players are still in contention for the Top 4, but only barely. Sitting at 6-5, they would need to defeat one another and win the last two matches for the glimmer of hope.
@@ -84,7 +84,7 @@ Unfortunately, Rubin was stuck on three lands and was forced to tap out for [Cou
 
 Despite having [Hero's Downfall](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) for [Goblin Rabblemaster](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster), Rubin was quickly overwhelmed by the 3/3 Monk and the 1/1 Goblin token. Failing to find a fourth land, he scooped up his cards a couple of turns later and reached for his sideboard.
 
-![](http://media.wizards.com/2015/events/2015wc/r12_wilson.jpg)  
+![](https://i.ormos.uk/78/76/787602c530a5af72363c2e73c966fff6371f97ce46d574852c72de867e334446.jpg)\
 *Wilson makes quick work of a stumbling opponent.*
 
 Rubin opened the second game with [Fleecemane Lion](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), and used his next two turns to kill Soulfire Grandmaster and [Goblin Rabblemaster](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) with a pair of [Hero's Downfall](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). Before Rubin could reach five mana, Wilson decided to exile [Fleecemane Lion](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) with [Glare of Heresy](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy) so he didn't have to deal with a hexproof annoyance.
@@ -93,7 +93,7 @@ The first of Rubin's [Siege Rhino](https://web.archive.org/web/20150829000000/ht
 
 After this flurry of exchanges, both players tried to eke out any edge they could. Rubin tried to gain some advantage with [Tasigur, the Golden Fang](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang), while Wilson dug for gas with [Dig Through Time](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) and [Jace, Vryn's Prodigy](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy).
 
-![](http://media.wizards.com/2015/events/2015wc/r12_rubin.jpg)  
+![](https://i.ormos.uk/17/1c/171c82b826695f4dc27a49dc9a8540de23b4358418f0bd00dbe00eeebcee0f11.jpg)\
  Rubin maintains the pressure that Abzan is known for.
 
 When Rubin activated Tasigur for the first time, he flipped over two lands and Wilson was forced to grant him [Den Protector](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector). This allowed him to resurrect [Siege Rhino](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) for the millionth time, but Wilson countered it with [Disdainful Stroke](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) to avoid the lethal trigger.

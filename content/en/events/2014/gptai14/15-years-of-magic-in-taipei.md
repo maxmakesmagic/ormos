@@ -60,7 +60,7 @@ In 2000, Tadayoshi Komiya beat Tsuyoshi Fujita in the finals with an absurd look
 
 It was an all-local finals in 2002, when Sheng Hsun Hsia defeated Kang Nien Chiang's Opposition deck with his White-Blue-Green control deck. In 2005, Osamu Fujita made up for his lost in the 2001 team finals by beating Masahiko Morita's [Gifts Ungiven](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) deck with an unorthodox White midrange deck that splashed Blue for [Meloku the Clouded Mirror](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror), and featured 4 copies of [Honor-Worn Shaku](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor-Worn+Shaku). Look at me, successfully rest raining the urge to makes jokes about it being a paddlin'. Well, mostly successfully. Ok, not at all successfully.
 
-![](http://media.wizards.com/2014/events/gptai14/01_R2_Taipei_History.jpg)
+![](https://i.ormos.uk/76/85/768539dc8df6298f1cedaa612dedab98da4be297908507d0a36c8c259a9d558e.jpg)
 
 *From left to right: Mihara (2012), Komuro (2008), Fujita (2005), Hsia (2002), and Clegg, Benafel, and Williams (2001).*
 
@@ -70,7 +70,7 @@ Lastly, in 2012 Makihito Mihara blitzed the top 8 draft with an aggressive Rakdo
 
 Speaking of the World, the Chinese Taipei national team took down the World *Magic* Cup in 2012, too. Leading the team was one of Taipei's *Magic* elite, Tzu-Ching Kuo, who was joined by Tung-Yi Cheng, Yu Min Yang, and Paul Renie. Their victory over team USA in the swiss rounds has been immortalised by the popular animated gif below.
 
-![](http://media.wizards.com/2014/events/gptai14/01_Bonfire.gif)
+![](https://i.ormos.uk/c0/02/c002aa620e0d74153835c9526d335f60a6e5ff88059b3064cdda5c337b15b255.gif)
 
 *Team Chinese Taipei draws a [Bonfire of the Damned](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) to beat Team USA at the 2012 World* Magic *Cup.* 
 

@@ -64,7 +64,7 @@ render_recovery: []
 After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand Prix Chicago is set! Learn more about this event’s Top 8 competitors, their history at the top tables, and more by taking a look through the Top 8 profiles.
 
   
-![](http://media.wizards.com/2014/events/gpchi14/t8_sullivan.jpg)
+![](https://i.ormos.uk/d5/cf/d5cff5629b61f340eba368ec4397e1e10fcd7991c730c7a76bdf4e301ca49994.jpg)
 
  
 
@@ -140,7 +140,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpchi14/t8_boettcher.jpg)
+![](https://i.ormos.uk/b9/99/b999c72eeecf981aa307cceeb420a3f4b222bd60ee6219ab3f72729f87263b38.jpg)
 
  
 
@@ -178,7 +178,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpchi14/t8_rubin.jpg)
+![](https://i.ormos.uk/d1/69/d1697516dbe28ecd005442162158a4b5bd0bb18e7d007afc6511ce10973f8bbc.jpg)
 
  
 
@@ -216,7 +216,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpchi14/t8_wise.jpg)
+![](https://i.ormos.uk/8a/d5/8ad5bf4fedd855cdaccb5126528023f50eeafa8359f109a278a7a17e1477ab29.jpg)
 
  
 
@@ -254,7 +254,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpchi14/t8_blum.jpg)
+![](https://i.ormos.uk/a8/8b/a88b5f732e688af15ab963f1c270b23f947589b429b314af56318eb83b2a6966.jpg)
 
  
 
@@ -292,7 +292,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpchi14/t8_takahashi.jpg)
+![](https://i.ormos.uk/63/75/6375053dfd30b23b86f65b1f92e3f3993cdbb90923bc049d23aed4d462995b96.jpg)
 
  
 
@@ -330,7 +330,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpchi14/t8_smith.jpg)
+![](https://i.ormos.uk/6f/96/6f960ef5f14d0c832a6a75eaf7b30e49fa3d7fa10c923a991db0379fe2df0d42.jpg)
 
  
 

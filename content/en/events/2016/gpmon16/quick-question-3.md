@@ -54,41 +54,41 @@ render_recovery: []
 ---
 ### Which player would you like to see inducted into the Magic Hall of Fame this year?
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Dean.jpg)
+![](https://i.ormos.uk/2e/24/2e248a73a1c668b3a20d2ecea85870f9508991161b506f75f17d13c23dd193bc.jpg)
 
 **Paul Dean:** Owen Turtenwald. He’s clearly the best player in the world right now.  
   
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Siow.jpg)
+![](https://i.ormos.uk/78/0c/780c41df86a6203a3f0f5a2245fd7e5f9f8f7710cace5177358377654cec4d79.jpg)
 
 **Lucas Siow:** Yuuya Watanabe. He’s respected by the top pros as one of the toughest opponents. That’s the sort of player I think should be in the Hall.  
   
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Pikula.jpg)
+![](https://i.ormos.uk/9b/2c/9b2c85f02a740728196ba7b507091c3f71562aae7ebb89c5f0121818a6c7d809.jpg)
 
 **Chris Pikula:** Since I’m not on the ballot this year, I’ll say Osyp Lebedowicz. He’s probably my best friend among those eligible.  
   
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Chin.jpg)
+![](https://i.ormos.uk/64/61/64611684477995fa60314cda0c093d52aa4adc3e8187db89a3e055bc08f16c74.jpg)
 
 **Ricky Chin:** Owen Turtenwald. He’s been the best player in the world for a while now.  
   
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Fabiano.jpg)
+![](https://i.ormos.uk/5c/9b/5c9b6ba53b488bf4359a1f00aa38b7800ef82fe6e60a5f24738941327dc07ef6.jpg)
 
 **Gerard Fabiano:** Definitely Mark Herberholz. He suffers from having played during an era without video, but he was the best Constructed player in the world for over a year.  
   
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Hoaen.jpg)
+![](https://i.ormos.uk/3c/2b/3c2bd4ba8a83310fc808e208333e826bace213269213f30a98f5b982f601d553.jpg)
 
 **Rich Hoaen:** Me.

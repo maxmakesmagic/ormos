@@ -75,7 +75,7 @@ Combat!
 
 The only difference is that some people might argue cheesy action movies are a waste of time (for the record, I'm not one of them). They might say that fights and chase scenes have little substance and don't add enough to the plot of the film. They'd be fools, though, to say the same thing about *Magic.* Yes, mastering the fundamentals is important, but if you can't execute when the combat phase rolls around, then it's all for nothing. At its core, after all, *Magic* is a game of beating the guy or girl sitting across the table from you.
 
-![](http://media.wizards.com/2014/images/daily/cardart_chandrasfury.jpg)
+![](https://i.ormos.uk/9b/7f/9b7f598c3704aa46cc6994b595f2447550ac18f7ba4cb15d5e7b683d1372b091.jpg)
 
 [Chandra's Fury](https://web.archive.org/web/20141110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Fury) | Art by [Volkan Baga](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan+Baga%22%5D)
 
@@ -115,7 +115,7 @@ Combat damage is dealt. Life totals are adjusted and creatures that die are put 
 
 One final chance to take actions before combat ends. In some rare cases, you might want to wait until the last possible moment to use your [Kill Shot](https://web.archive.org/web/20141110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kill+Shot), even though it means allowing the creature to deal damage first.
 
-![](http://media.wizards.com/2014/images/daily/cardart_killshot.jpg)
+![](https://i.ormos.uk/7c/b1/7cb162d3ab6099a4050c8738c176e2fd680d87744a4632065016d9f0d2282c7c.jpg)
 
 [Kill Shot](https://web.archive.org/web/20141110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kill+Shot) | Art by [Michael C. Hayes](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michael+C.+Hayes%22%5D)
 

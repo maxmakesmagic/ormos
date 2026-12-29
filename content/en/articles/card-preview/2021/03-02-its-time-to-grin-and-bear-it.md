@@ -106,7 +106,7 @@ It's a bit like a "ritual" effect—named after [Dark Ritual](https://web.archiv
 
 But using your time wisely (see what we did there?) over two turns can set up interesting things. For example, if you play Ignus on your third turn, you can play a fourth land on your next then pay to return Ignus for the mana "back" and end up with six to spend—not bad for turn four, and that's probably good enough to cast something like Kiki-Jiki. If you're trying to play several spells all in the same turn, or a bigger speller earlier than your opponent would expect, Ignus can help you do that.
 
-![Grinning Ignus](https://media.wizards.com/2021/images/daily/c4rd4r7_TSR-Grinning-Ignus.jpg)
+![Grinning Ignus](https://i.ormos.uk/ca/17/ca17c4058cba0ced01ed867de776564d3073604c06f31b5d9f484e0ce28ecaec.jpg)
 
 [Grinning Ignus](https://web.archive.org/web/20210302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus) | Art by: [James Kei](https://web.archive.org/web/20210302000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22James%20Kei%22%5D)
 

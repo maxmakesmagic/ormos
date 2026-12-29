@@ -66,7 +66,7 @@ It's hard not to use incredulous expletives when talking about the past Pro Tour
 
 In the week leading up to [Grand Prix Portland](https://web.archive.org/web/20141226000000/http://magic.wizards.com/events/coverage/gppor14) I did a podcast with Mike Flores for Top 8 *Magic* and basically gave [Peach Garden Oath](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) a bye into the finals of the GP. There was no doubt in my mind those three would be playing when the elimination rounds came around. Having watched these guys play *Magic* (and specifically having been taken to school on Team Limited by Jensen), I thought there had never been a safer pick of a GP winner in all my years following the game.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/players_winner_portland_gp_twtw20140815.png)
+![](https://i.ormos.uk/af/20/af20e62eecf940e40eeddde673ad2d5a596683d9dd33be20c079c9f89ed452fa.png)
 
 *Reid Duke, William Jensen, and Owen Turtenwald, Grand Prix Portland champions*
 
@@ -80,7 +80,7 @@ This success came as no surprise to William Jensen, who had been playing with Du
 
 Duke, who would win [Player of the Month for September](https://web.archive.org/web/20141226000000/http://magic.wizards.com/articles/archive/week-was/crossing-finish-line-2013-10-10), soaked up everything he could from Jensen and credits the Hall of Famer with making a huge difference for him at the World Championship. It's easily the toughest tournament on the organized play calendar, with a concentration of the best players from the past season.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw268_duke_potm.jpg)
+![](https://i.ormos.uk/4e/39/4e399c3cd349be8f0e712f5fbd9e7c94d571162d02e2e512a89dedec10dcbc9d.jpg)
 
 *Reid Duke*
 
@@ -104,7 +104,7 @@ On the Pro Tour front, things got off to a slow start for the trio.
 
 During the previous season, Turtenwald had crossed his name off the list of players with the most Pro Points and no Pro Tour Top 8s. He had won the Player of the Year in 2011 but had still not won a major tournament at the Grand Prix or Pro Tour level to that point. That would all change in the weeks after Pro Tour *Theros*, when Turtenwald won back-to-back Grand Prix in Washington, DC, and Albuquerque, New Mexico. When you talk to the top players in the game, they often have a sense of detachment about the variance within the game that can be the tiebreaker difference between 8th and 9th, or whether or not the vagaries of matchups have kept them from a trophy.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw277_potm.gif)
+![](https://i.ormos.uk/47/07/4707122c6bdb6071d87ec6d38f4b7a29f5aab9f8409da3fdbc659b7754669f1f.gif)
 
 *Owen Turtenwald*
 
@@ -124,7 +124,7 @@ Jensen would become the final member of their trio to win [Player of the Month](
 
 Turtenwald, who had just won the [Sunday Super Series Finals](/en/events/2014/sss14/owen-smashes-first-ever-super-sunday-series) at the Wizards of the Coast offices, came close to a second Pro Tour Top 8 at Pro Tour *Born of the Gods*, and finished the event in 13th place for the best showing by any of the three. Duke also finished in the Top 50 but Jensen finished outside the money. The trio, who had previously won [a team event on the StarCityGames Open Series](http://www.starcitygames.com/events/130504_somerset.html), stayed in Europe to make the Top 4 of [Team GP Barcelona](/en/events/2014/gpbar14/bold-band-of-brothers-best-barcelona).
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/trophy.jpg)
+![](https://i.ormos.uk/0a/62/0a62e39794819808f16e7d49e541f84e937288689e7c68bd283f9682a0820379.jpg)
 
 *Owen Turtenwald, Sunday Super Series Final champion*
 
@@ -150,7 +150,7 @@ It has been an amazing season for this three-player subset of The Pantheon. When
 
 **July Player of the Month (**[**#MTGPoM**](https://twitter.com/hashtag/mtgpom)**):** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/pom_twtw20140815.png)
+![](https://i.ormos.uk/3b/37/3b37ca0c3fa1b6d43f0995b99bea1e2cdbf3b36cc050f05d82e0165437440235.png)
 
 *Huang Hao-Shan*
 

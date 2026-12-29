@@ -166,7 +166,7 @@ Mister Jura agreed: "One way or another, this ends today."
 
 "Well, then send someone else," she said. "Because you're crazy if you think I'm going to miss this fight."
 
-![Chandra, Fire Artisan](https://media.wizards.com/2019/images/daily/cardart_WAR_Chandra-Fire-Artisan.jpg)
+![Chandra, Fire Artisan](https://i.ormos.uk/7b/e0/7be04d9aa3eba1bb80664b5ac201e29763680707e32eb4d1e072154d6f325f87.jpg)
 
 [Chandra, Fire Artisan](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Fire+Artisan) | Art by: [Yongjae Choi](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -264,7 +264,7 @@ Borborygmos was sweeping the area ahead of him, using two large maces to shatter
 
 Miss Samut raced through the Eternal ranks at high speed, sheering off heads with her curved blades. I was too far away to hear her speak, but I knew that with each head removed, another Eternal had been "set free."
 
-![Samut, Tyrant Smasher](https://media.wizards.com/2019/images/daily/cardart_WAR_Samut-Tyrant-Smasher.jpg)
+![Samut, Tyrant Smasher](https://i.ormos.uk/96/9f/969f4cf21063bf891d04dffcd1da13b58c83a15c2ca848b8d2436323706c9f7e.jpg)
 
 [Samut, Tyrant Smasher](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samut%2C+Tyrant+Smasher) | Art by: [Aleksi Briclot](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aleksi%20Briclot%22%5D)
 
@@ -368,7 +368,7 @@ Lord Rakdos. Defiler. Demon. Guildmaster. Parun. Big as a dragon, with arms and 
 
 And then I spotted Mister Jura, riding atop the demon's head. *Rising up* within the very flames of Lord Rakdos's crown. Mister Jura's white aura of invulnerability must have been protecting him from the hellfire, but from where I stood, he seemed only to be at the white-hot center of a hellish blaze.
 
-![Unlikely Aid](https://media.wizards.com/2019/images/daily/cardart_WAR_Unlikely-Aid.jpg)
+![Unlikely Aid](https://i.ormos.uk/c6/05/c605eece06283f5984dd717a4c33eb04bf0ad207b30aaa570b27c38cbb84538b.jpg)
 
 [Unlikely Aid](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlikely+Aid) | Art by: [Viktor Titov](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 
@@ -456,7 +456,7 @@ But perhaps weakened by the effort—or by the spear still sticking out of his c
 
 At once and automatically, Bontu began harvesting all the Sparks the Elderspell had granted the dragon. All of them, all at once. Bontu absorbed these Sparks but could not contain them. She ruptured into shards, exploding in a light so bright, I had to screw shut my eyes.
 
-![Liliana's Triumph](https://media.wizards.com/2019/images/daily/cardart_WAR_Lilianas-Triumph.jpg)
+![Liliana's Triumph](https://i.ormos.uk/3b/8b/3b8bb438b84846a0f696689a3f5ff54c05bddcaf0f44e038b7bf8736fed36989.jpg)
 
 [Liliana's Triumph](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Triumph) | Art by: [Kieran Yanner](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -478,7 +478,7 @@ We all stood still, unsure whether we could afford to believe—whether we could
 
 Then, spontaneously, a massive cheer went up from the combatants in the plaza, myself included. Spiraling streamers of celebratory green magic flew into the air. All sorts of folks—grown men and women of multiple species—were climbing onto the ruins of the Bolas statue, as if it were a playground for children. Actual children, appearing out of nowhere, were climbing upon the fallen and dormant Vitu-Ghazi (despite my godfather's *hopeless* attempts to chase them off).
 
-![Planewide Celebration](https://media.wizards.com/2019/images/daily/cardart_WAR_Planewide-Celebration.jpg)
+![Planewide Celebration](https://i.ormos.uk/0a/4c/0a4cc74a82219d14e050322502cf83964cf0a372844dd2848692aeb1348a18ba.jpg)
 
 [Planewide Celebration](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planewide+Celebration) | Art by: [Wisnu Tan](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wisnu%20Tan%22%5D)
 
@@ -632,7 +632,7 @@ Miss Revane, Mister Teferi, and Mister Beleren all smiled and nodded their assen
 
 Mistress Kaya took a deep breath and raised her right hand. Perhaps as a symbol of what she had to offer, she turned that hand spectral, so that it became transparent, flowing with a soft violet light. She said, "I have crossed the Multiverse, helping the dead, um. . .move on, in service of the living. But what I've witnessed here on Ravnica these last few months—these last few hours—has changed everything I thought I knew. Never again. For the living and the dead, *I will keep watch*." She turned and smiled at Teyo and me.
 
-![Oath of Kaya](https://media.wizards.com/2019/images/daily/cardart_WAR_Oath-of-Kaya.jpg)
+![Oath of Kaya](https://i.ormos.uk/d4/a5/d4a5b27a476bdf0913f9022245e52134297f39715a783568f150714fbc592bd6.jpg)
 
 [Oath of Kaya](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Kaya) | Art by: [Wesley Burt](https://web.archive.org/web/20190612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 

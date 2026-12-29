@@ -87,19 +87,19 @@ render_recovery:
 ---
 [*Outlaws of Thunder Junction*](https://web.archive.org/web/20240404000000/https://magic.wizards.com/products/outlaws-of-thunder-junction) rides into town on April 19, and with it some of the toughest bandits this side of the Multiverse. You'll find a passel of them saddled up and ready to take on challengers in these *Outlaws of Thunder Junction* Commander decks!
 
-![Quick Draw (Blue-Red)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_01_02.png)
+![Quick Draw (Blue-Red)](https://i.ormos.uk/d0/b9/d0b9b67be908c448c156991f1cc537971101c4e88c656c7c3378b993545f5714.png)
 
 Quick Draw (Blue-Red)
 
-![Desert Bloom (Red-Green-White)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_02_02.png)
+![Desert Bloom (Red-Green-White)](https://i.ormos.uk/ec/7c/ec7cf9ee944b6713d3d274eea9668da30972623e114005c05d595e9d4d9b5efe.png)
 
 Desert Bloom (Red-Green-White) 
 
-![Grand Larceny (Black-Green-Blue)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_03_02.png)
+![Grand Larceny (Black-Green-Blue)](https://i.ormos.uk/bc/c5/bcc511204fc0d2faeec92bec4f9152025686984511bdaf3952ea6e35d787b68e.png)
 
 Grand Larceny (Black-Green-Blue) 
 
-![Most Wanted (Red-White-Black)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_04_02.png)
+![Most Wanted (Red-White-Black)](https://i.ormos.uk/f6/3a/f63a7349af3c260ab52233bc7f4ed8e0fb341cb502bff6d1f358ed1c58fc2b6f.png)
 
 Most Wanted (Red-White-Black) 
 
@@ -147,7 +147,7 @@ We have the full decklists for all four of the *Outlaws of Thunder Junction* Com
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240404000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/Q0IT0FBOU) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240404000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/Q0IT0FBOU)
 
 ***(Editor's Note: The decklists below pull the newest printing of each card automatically from our card database, including printings which are not in this product. Decklists are not card-for-card product displays but rather interactive lists of the cards included in each deck.)***
 

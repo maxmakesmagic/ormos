@@ -70,7 +70,7 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
  **[Creature — Crocodile Frog](#)** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1225_cardback.jpg) 
+![](https://i.ormos.uk/ac/e3/ace3dcbe82d555b9ab2051534bda09b190ed19d20b7591261a371b1326a991c9.jpg)
 
  ![Crocanura](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Crocanura&options=) 
 
@@ -78,7 +78,7 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
  **[Creature — Human Insect Wizard](#)** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1225_cardback.jpg) 
+![](https://i.ormos.uk/ac/e3/ace3dcbe82d555b9ab2051534bda09b190ed19d20b7591261a371b1326a991c9.jpg)
 
  ![Beetleform Mage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Beetleform%20Mage&options=) 
 
@@ -86,7 +86,7 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
  **[Legendary Creature — Human Merfolk](#)** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1225_cardback.jpg) 
+![](https://i.ormos.uk/ac/e3/ace3dcbe82d555b9ab2051534bda09b190ed19d20b7591261a371b1326a991c9.jpg)
 
  ![Vorel of the Hull Clade](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Vorel%20of%20the%20Hull%20Clade&options=) 
 
@@ -94,7 +94,7 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
  **[Creature — Snake Elf Druid](#)** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1225_cardback.jpg) 
+![](https://i.ormos.uk/ac/e3/ace3dcbe82d555b9ab2051534bda09b190ed19d20b7591261a371b1326a991c9.jpg)
 
  ![Coiling Oracle](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Coiling%20Oracle&options=) 
 
@@ -102,7 +102,7 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
  **[Legendary Creature — Ooze Mutant](#)** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1225_cardback.jpg) 
+![](https://i.ormos.uk/ac/e3/ace3dcbe82d555b9ab2051534bda09b190ed19d20b7591261a371b1326a991c9.jpg)
 
  ![Experiment Kraj](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Experiment%20Kraj&options=) 
 
@@ -110,7 +110,7 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
  **[Snow Artifact Creature — Juggernaut](#)** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1225_cardback.jpg) 
+![](https://i.ormos.uk/ac/e3/ace3dcbe82d555b9ab2051534bda09b190ed19d20b7591261a371b1326a991c9.jpg)
 
  ![Phyrexian Snowcrusher](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Phyrexian%20Snowcrusher&options=) 
 
@@ -118,7 +118,7 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
  **[Creature — Faerie Assassin](#)** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1225_cardback.jpg) 
+![](https://i.ormos.uk/ac/e3/ace3dcbe82d555b9ab2051534bda09b190ed19d20b7591261a371b1326a991c9.jpg)
 
  ![Final-Sting Faerie](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Final-Sting%20Faerie&options=) 
 
@@ -126,7 +126,7 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
  **[Creature — Goblin Rogue Shaman](#)** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1225_cardback.jpg) 
+![](https://i.ormos.uk/ac/e3/ace3dcbe82d555b9ab2051534bda09b190ed19d20b7591261a371b1326a991c9.jpg)
 
  ![Akki Underminer](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Akki%20Underminer&options=) 
 
@@ -134,7 +134,7 @@ Simic experiments are well known for their unique types. Of any group in **Magic
 
  **[Creature — Cyclops Soldier](#)** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1225_cardback.jpg) 
+![](https://i.ormos.uk/ac/e3/ace3dcbe82d555b9ab2051534bda09b190ed19d20b7591261a371b1326a991c9.jpg)
 
  ![Fortress Cyclops](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Fortress%20Cyclops&options=) 
 
@@ -147,7 +147,7 @@ Thanks to R&D Director Aaron Forsythe for the idea to do this arcana, and to the
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

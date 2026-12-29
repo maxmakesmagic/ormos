@@ -65,27 +65,27 @@ There were definitely bombs seen strewn around the top tables. Every color had s
 
 In the end, it became clear that to succeed in this Limited format you really need to keep in mind the following things:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/rg.jpg)
+![](https://i.ormos.uk/0e/91/0e9170a27ed73e55d8479973ba11c6613fd34cba904b8a83cba49250efbaf3b1.jpg)
 
 *Red appears to be really good, especially if you pair it with green...*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/rw.jpg)
+![](https://i.ormos.uk/55/eb/55eb98d618616d780ae7eb814fc71dcd09823cd3b101417e2787a071cbec3d11.jpg)
 
 *...or go aggressive with white.*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/rb.jpg)
+![](https://i.ormos.uk/c9/ae/c9ae4dd90a60a0c7afea9b393180e9afaedfcf8a42fd86104b39c19c60b4c086.jpg)
 
 *If you want to play black, your best bet seems to be to build an aggressive black/red deck...*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/ub.jpg)
+![](https://i.ormos.uk/e2/d1/e2d17ece8b3046b0881ef6e60d015f2b1751ee73d49a3ea294af3ab0bc70021f.jpg)
 
 *...Well, that or open a bomb or two.*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/xenagos.jpg)
+![](https://i.ormos.uk/1e/08/1e084522380699a58bc270f3b0de0f993e306255266dad780402c0f5fb1d5a1a.jpg)
 
 *Planeswalkers are still incredibly powerful...*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/kiora.jpg)
+![](https://i.ormos.uk/26/54/2654e013556abebe3140b0b2a02cf9cd7608503a8e519706cf5ed945d8aa6420.jpg)
 
 *Especially [Kiora, the Crashing Wave](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave).* 
 

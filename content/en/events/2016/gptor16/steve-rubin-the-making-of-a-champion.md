@@ -58,7 +58,7 @@ In conversation, Steve Rubin is much the same as he is under the Sunday lights: 
 
 Like so many of us, Rubin’s love of the game runs deep. How else could you explain the five-hour (sometimes eight-hour) car trips all over North America from his home base of Pittsburgh? But his is a different kind of fire than, say, the Owen Turtenwalds of the world. He doesn’t seem driven in the same way. There isn’t the same relentless chase to be the best. Ask him about his accomplishments and they’ll sound more like a series of happenings than the milestones of a career. All the same, he is a competitor at heart.
 
-**![](http://media.wizards.com/2016/events/gptor16/GP_TOR16_Rubin.jpg)**
+**![](https://i.ormos.uk/4f/0c/4f0cca00c950d7cca93234282bcfc28362f5de287b8a3cb4a9afb7d61295056a.jpg)**
 
 Our story picks up late in 2014. Steve Rubin had finally broken through to his first Top 8 at Grand Prix Chicago. Not only was it a mark of his growth as a player, the finish got him back to the Pro Tour. That was Pro Tour *Khans of Tarkir* in Honolulu.
 
@@ -88,4 +88,4 @@ The Top 8 unfolded under the cameras. His matchup against Brad Nelson was about 
 
 He came out of the Pro Tour *Shadows over Innistrad* much the same as he went into it, albeit with a big smile and a check to match. He’s already looking forward to World Championships and improving on last year’s record. “It’s weird, but I don’t feel like I have a lot to play for right now. I guess Grand Prix Champion? It’s going to be interesting playing out the season without a goal to shoot for. I get to just relax and enjoy the competition.”
 
-**![](http://media.wizards.com/2016/events/gptor16/rubin_pt_t8.jpg)**
+**![](https://i.ormos.uk/78/9b/789bdaea7c91be0dab784a21bb3e61328b83074667828154f08c0165d967fd1f.jpg)**

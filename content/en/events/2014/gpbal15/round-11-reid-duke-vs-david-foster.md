@@ -66,7 +66,7 @@ After a long think, Duke decided he had to send his first seven back, and ended 
 
 Foster applied early pressure, attacking with a face-down [Abzan Guide](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) and [Bellowing Saddlebrute](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bellowing+Saddlebrute), while Duke had only a [Trail of Mystery](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trail+of+Mystery) in play. After casting a morph to fetch an Island on his turn five, Duke passed back. When Foster attacked with his now face-up [Abzan Guide](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) and Saddlebrute, Duke unmorphed to reveal a [Monastery Flock](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Flock) and block the Guide, falling to 7 life while Foster climbed to hearty 29. 
 
-![](http://media.wizards.com/2014/events/gpbal15/round-11-foster.jpg)
+![](https://i.ormos.uk/a6/af/a6af55817d23262d848e42f9de6ea23c1f32d20655f7c8f12ccce95a3ff341e8.jpg)
 
  *[Flying Crane Technique](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flying+Crane+Technique) took Foster's creatures to the air and Duke's life total to the ground.* 
 

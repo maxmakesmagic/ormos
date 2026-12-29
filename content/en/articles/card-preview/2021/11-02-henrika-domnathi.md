@@ -143,7 +143,7 @@ Any deck that plans to make piles of creatures with deathtouch, or flying, or li
 
 Henrika makes them all better—and gives you something else to do when you drop [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20211102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) and [Cabal Coffers](https://web.archive.org/web/20211102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Coffers) onto the battlefield alongside her.
 
-![Henrika Dominathi](https://media.wizards.com/2021/images/daily/Ld5fW71bK2_850.png)
+![Henrika Dominathi](https://i.ormos.uk/e7/ac/e7ac783c7653aef1940c7ea1ff5731922685c59ae7d01464c221f5a9129a9931.png)
 
 Henrika Dominathi | Art by: [Billy Christian](https://web.archive.org/web/20211102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Billy%20Christian%22%5D)
 

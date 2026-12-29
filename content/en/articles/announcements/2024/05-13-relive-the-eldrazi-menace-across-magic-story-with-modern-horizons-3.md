@@ -64,7 +64,7 @@ Nearly fifteen years ago in October 2009, we released an adventure-focused set f
 
 The Eldrazi.
 
-![Witness the End card artwork by Igor Kieryluk](https://media.wizards.com/2024/images/daily/art_witness_the_end_igor_kieryluk.webp) 
+![Witness the End card artwork by Igor Kieryluk](https://i.ormos.uk/57/77/5777c5bbc074f586c65544ef30dcde537f6a358e220ad42aad02136a10274fb6.webp)
 
 Witness the End | Art by [Igor Kieryluk](https://web.archive.org/web/20240513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&page=2&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d&_gl=1*1lslud*_ga*MTYxMjc1NDk0Ny4xNzE1MTg4NDc2*_ga_X145Z177LS*MTcxNTM3ODkxMi44NS4xLjE3MTUzNzk0MjcuMC4wLjA.)
 

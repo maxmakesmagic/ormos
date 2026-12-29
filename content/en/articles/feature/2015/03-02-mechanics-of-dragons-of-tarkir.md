@@ -69,7 +69,7 @@ archive_source:
   sha256: 7c119b4bf0cb2fdd242364dfd5497edb7bccc0a2262e7ee58d1129a27259e06d
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
  
 
@@ -91,7 +91,7 @@ Each of the five clans has an icon associated with it. We were introduced to the
 
  
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Bolster
 
@@ -115,7 +115,7 @@ So suppose you control a 2/2 creature and a 1/1 creature and you cast Sandcrafte
 
  
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Rebound
 
@@ -143,7 +143,7 @@ Rebound works only if the spell resolves. If it's countered for any reason, eith
 
  
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Exploit
 
@@ -167,7 +167,7 @@ You can sacrifice any creature you control when the exploit ability resolves, in
 
  
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Dash
 
@@ -195,7 +195,7 @@ Some dash costs are lower than the mana costs of the creature cards they're on. 
 
  
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Formidable
 
@@ -223,7 +223,7 @@ Other formidable abilities are activated abilities. You must control creatures w
 
  
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Megamorph
 

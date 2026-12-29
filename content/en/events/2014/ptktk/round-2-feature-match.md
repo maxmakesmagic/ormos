@@ -60,7 +60,7 @@ It was an emotional finish for the team—which had to go 5-1 on Day Two to make
 
 While his return didn't begin the way he wanted, dropping his first match and being paired against Froehlich in Round 2, his elation at being back on the circuit was clear as he took a moment to take in his surroundings in the feature match area.
 
-![](http://media.wizards.com/2014/events/ptktk/r2_cheon_froehlich.jpg)
+![](https://i.ormos.uk/28/36/2836632b888ba0df35d2e67844157fa0efc23acde1299e6371ee3e153c6c5d0b.jpg)
 
 *Teammates, both in their Team GP Portland Top 4 finish and in prep for this event, both former U.S National Champion Paul Cheon and 9th-ranked player Eric Froehlich found themselves battling against each other early in the Pro Tour.*
 
@@ -78,7 +78,7 @@ A face-down [Abzan Guide](https://web.archive.org/web/20141011000000/http://gath
 
 [Jeskai Student](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Student) came early for Cheon to hold the ground, but a missing third land meant that Froehlich would quickly pull ahead in the Morph arms race. Luckily for Cheon, his missed land drop was somewhat offset by Froehlich failing to find a Forest to unmorph his face-down [Abzan Guide](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide), and the game progressed slowly for the first several turns.
 
-![](http://media.wizards.com/2014/events/ptktk/r2_froehlich.jpg)
+![](https://i.ormos.uk/18/43/1843fca0af45ff2d86a05c2f43fb75aa2aed3fce3a6f641d04d813a3171b690f.jpg)
 
 *Froehlich struggles to find his mana, but his morph creatures could swing momentum back with some timely land draws.*
 
@@ -94,7 +94,7 @@ Or not.
 
 Froehlich didn't hesitate to put his Captain in the [Seeker](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker)'s way, and Cheon sheepishly deposited his creature into the graveyard.
 
-![](http://media.wizards.com/2014/events/ptktk/r2_cheon.jpg)
+![](https://i.ormos.uk/9e/46/9e46db065d2c1ae9938448debaa6a161aa46df87ee7422888a5788d0dd89ea22.jpg)
 
 *Cheon's bluff does not pay off.*
 

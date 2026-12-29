@@ -96,7 +96,7 @@ The race for Pro Tour Player of the Year is about to enter its second leg with G
 
 If you take a snapshot of the [four players currently in the money of the race](/en/articles/event-coverage/undated/2011-pro-tour-player-of-the-year-standings)—using the term in the horse-racing sense—you find Ben Stark, Owen Turtenwald, Paul Rietzl, and Martin Juza hoping to maintain their pace over the next two months. Player of the Year front-runner Ben Stark will be attending four of the five events, skipping the event next weekend in Prague.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw142_ben1.jpg)
+![](https://i.ormos.uk/e5/5a/e55a549e84a0e91044e85831dbfcf2c9bdd5b3ba4ff769c62a2137f423b75012.jpg)
 
 "My travel is unaffected by the Player of the Year race. I would go to those tournaments anyway," said Ben Stark when asked what his schedule would have been like without having 33 points heading into this stretch. "I really don't consider PoY a realistic possibility yet. I know I am in the race but I think I still need another 30+ points to win it so it's not mine because I *won* the first Pro Tour. I am just in the lead because there has been *one* Pro Tour and I won it."
 
@@ -115,7 +115,7 @@ Having two Limited Grand Prix to work with would seem to favor Stark, but he opt
  ![Beast Within](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Beast%20Within&options=) 
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw142_owen1.jpg)
+ ![](https://i.ormos.uk/16/04/1604d986a35a705324ef24aeca36731977bf3cd344770f44cd2cc2325dddd1ad.jpg)
 
 If you are looking for a dark horse candidate in the race you need look no further than second place in the current standings, where Owen Turtenwald, spurred by three Grand Prix Top 8 finishes and a Top 16 at Pro Tour Paris, sits at 25 points. Not only is Owen playing **Magic** as well as anyone in the game today but he is also going to be at all but one of the five events in five weeks—although he was not thinking primarily about the Player of the Year title when he set his itinerary.
 
@@ -123,7 +123,7 @@ If you are looking for a dark horse candidate in the race you need look no furth
 
 Owen has been playing **Magic** for long time and has been making Top 8s at the Grand Prix level since his breakout performance at [Grand Prix Columbus 2007](/en/events/2007/gpcol07/hulk-flash-smashes-columbus) when he made the finals of the Legacy tournament with Goblins. He made two more Top 8s over the next three seasons but has kicked things into high gear in 2011. With his three Top 8 finishes this season—3rd at [GP Denver](/en/events/2011/gpden11/vidugiris-victorious-in-denver), 3rd at [GP Dallas/Ft. Worth](/en/events/2011/gpdal11/shiels-stands-alone-in-dallas), and 8th at [GP Atlanta](/en/events/2011/gpatl11/jason-is-built-ford-tough-in-atlanta)—he has doubled his lifetime Top 8 output. When you throw in the Top 16 finish at the first Pro Tour of the season you have a player who has clearly made a leap to the next level—a leap he attributes to surrounding himself with the all-star squad that is Team ChannelFireball.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw142_owen2.jpg) 
+![](https://i.ormos.uk/8b/34/8b349afbdfe4f4e7e3ae4a4eb32c8d848c97eb7e391f24ed60913582b300fc2a.jpg)
 
   
 
@@ -139,7 +139,7 @@ Owen held out some hope that a couple of *New Phyrexia* mythic rares could find 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Sheoldred, Whispering One" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Sheoldred,%20Whispering%20One&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Batterskull" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Batterskull&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw142_paul1.jpg)
+![](https://i.ormos.uk/f8/02/f8026705e05db4ebce9ccb37d6970803bd27aa54d68281b965227e62851cd1a1.jpg)
 
 Sitting in third place is [Pro Tour Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam) winner Paul Rietzl, who does not get to play in as many events as his contemporaries on the Tour due to a full-time job and a finite amount of weekends on which he can get away to play. With weekends so precious he made the most of his opportunity in Paris when he got to double-table, playing in the Grand Prix while en route to a second place finish at the Pro Tour. Of all the players on top of the standings he will be logging the fewest frequent flier miles.
 
@@ -147,7 +147,7 @@ Sitting in third place is [Pro Tour Amsterdam](/en/events/2010/ptams10/rietzl-sw
 
 With so many of the other players ahead of him and behind him sitting in first class upgrades thanks to all the miles they will be logging, can Rietzl economy class his way to the Player of the Year title?
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw142_paul2.jpg) 
+![](https://i.ormos.uk/24/48/244822a6ab36507a015e17cc647d5d40613166b4030023e3c56b5a3c1102e9ee.jpg)
 
   
 
@@ -159,7 +159,7 @@ We saw Paul win a Pro Tour title with a White Weenie deck and make the Top 8 of 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Gitaxian Probe" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Gitaxian%20Probe&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Shrine of Loyal Legions" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Shrine%20of%20Loyal%20Legions&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw142_juza1.jpg)
+![](https://i.ormos.uk/06/47/06479041ae8d3b49ff30e057ff26d065b58b7f1775644eebfb72841516520b50.jpg)
 
 Martin Juza is the only one of the Top 4 players in the race who will be attending all five tournament weekends. Of course, he gets the home court advantage for the first event in Prague. Giving the Czech superstar an extra event has to give the other would-be title holders pause. While he becomes Hall of Fame–eligible in 2013 due to some World Championships appearances, only the last four seasons or so that have seen Martin play regularly on the Pro Tour. The bulk of his 200 career Pro Points are back-loaded to the latter portion of the decade, and he has shown no signs of slowing down any time soon.
 
@@ -169,7 +169,7 @@ You can expect to see Martin competing in just about every event he is able to g
 
 Another reason for other would-be PoY title holder to be nervous about Martin was a tidbit from the [Grand Prix Kobe](/en/events/2011/gpkob11/holy-cow-shouta-back-on-top) coverage as Juza racked up the eighth Grand Prix Top 8 of his career. Martin, who has been considered a Limited master the past couple of seasons, decided to simply play the best deck in Standard for Kobe. While Caw-Blade may be an eye-rolling experience for many of the Standard players in the game, for one of the game's best players it was an eye-opening one.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw142_juza2.jpg) 
+![](https://i.ormos.uk/d0/02/d002a746953488119db7ff430207e78d7881c5316cd2858a65646511113fd948.jpg)
 
   
 

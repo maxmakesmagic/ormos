@@ -209,7 +209,7 @@ When you sit down to draft, you open one booster pack, pick one card from it to 
 
 ### Finding Draft on **Magic Online** Wide Beta
 
-[![](http://media.wizards.com/images/magic/daily/features/format226b_draft.jpg)\
+[![](https://i.ormos.uk/8e/51/8e51b253004227c8473c01025a512465b20b71100fe789ab48f8e2e095de5188.jpg)\
 *Click to enlarge*](https://i.ormos.uk/3b/83/3b83139e4d01017492d58c63d84a28951717ada7d036c67fd47493b4ba212502.jpg)
 
  
@@ -546,10 +546,10 @@ Here are some sample decks that recently won **Magic Online** PTQs:
   
  
 
-![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_top.jpg) 
+![](https://i.ormos.uk/c6/9f/c69f410ba39df2c529ed26e5ec5cb0617bb38f371de315ab1fa2e8f148166b8f.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_lleft.jpg) 
+![](https://i.ormos.uk/34/b3/34b3d3e35765766da38ab1e1596af9c53fe244fb4fd6506c0ffecfe60d9bac17.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_details.jpg)](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) ![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_bottom_right.jpg) [![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_feedback.jpg)](http://www.surveygizmo.com/s3/1112822/MTGO-Wide-Beta-Survey-2-December-11-2012) ![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_bottom_left.jpg) 
+[![](https://i.ormos.uk/fa/a3/faa3e931439bf9bebbed407ba2476641b8626e5cc9871c1cba5bba20ec6adac3.jpg)](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) ![](https://i.ormos.uk/9a/7f/9a7fbfdfe776d33cbe84079098ee58fc1f3ec656938ad2943ee700845cfaed48.jpg) [![](https://i.ormos.uk/00/66/0066e60a65d537bda7030d20bca60e9712b5b8e773892bc6044f7d04f880151e.jpg)](http://www.surveygizmo.com/s3/1112822/MTGO-Wide-Beta-Survey-2-December-11-2012) ![](https://i.ormos.uk/06/0f/060ffdc38ecc4a1fef703835c675c2bbcc9256049e1ed7e42e1eb880951eb4ee.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_body.jpg)
+![](https://i.ormos.uk/13/7e/137efd2a3d2773896d19ebd15217c065874bafcb33be1a9ccda174470b2ca587.jpg)

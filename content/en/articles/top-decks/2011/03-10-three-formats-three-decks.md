@@ -93,17 +93,17 @@ It is hard to stick only to one format when there is so much craziness happening
 
 Up First: Red Deck (Actually) Wins
 
-![](http://media.wizards.com/images/magic/daily/td/td133_pat2.jpg)
+![](https://i.ormos.uk/51/fb/51fbd9cf0ea144becc37bf9bd34803a302b78e4180528b2a9e0332e5d45fc7e5.jpg)
 
 Patrick Sullivan has for some years been one of the most well respected Red Deck players on the planet. He is famous for an amazing ability to slug it out at the PTQ level, and has posted a remarkable batting average, particularly in Red Deck mirror matches. Elite deck designers like Gerry Thompson say Patrick might be our best designer and theorist on Red Decks, and when you talk to him, it is easy to see why.
 
 For example, one misconception that less informed players have about mirror matches is that they are in general "random" and another misconception that the simplicity and straightforwardness of Red Decks makes them easy to play. Patrick's Red Deck mirror success comes from the fact that the power level of each individual card in such a deck is generally about the same, so that there aren't many [Jace, the Mind Sculptor](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)-esque, [Primeval Titan](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)-ing blowout cards. The Red Deck mirror becomes about preservation of life total, valuing what is really important in a situation, and finding ways to gain card advantage with a limited array of mana and tools.
 
-![](http://media.wizards.com/images/magic/daily/td/td133_tattermage.jpg)  
+![](https://i.ormos.uk/3b/75/3b75b06348b2a460614c03f6cf9a7e9f38b22f6723a55c5da7a791cdf3829c4d.jpg)
 
 Patrick has always been famous for his unconventional card choices. He put [Tattermunge Maniac](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Maniac) in the Extended Red Deck and advocated [Lava Dart](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart) and [Volcanic Hammer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) when the prevailing sentiment was in favor of [Firebolt](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) and [Magma Jet](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet).
 
-![](http://media.wizards.com/images/magic/daily/td/td133_cardOverCard.jpg)  
+![](https://i.ormos.uk/25/71/257126ba14cd21f8761fac69af3cc826ecb4f41618ec3b9af6e55e2b87db8a44.jpg)
 
 And this past weekend, on a trip back to his home state of New Jersey where he didn't even intend to play in the tournament (Patrick has been working in California for some years), he and his Red Deck actually *won*.
 
@@ -174,7 +174,7 @@ Of the cards in the main deck, the most unusual is probably [Ember Hauler](https
 
 If there was one thing he was good at, it was beating [Squadron Hawk](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk)s. PSulli defeated white-blue decks, white-blue-red decks, and Boros decks on the way to the win. He dropped [Manic Vandal](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manic+Vandal)s on the progeny of [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)s and blew up a [Kor Firewalker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Firewalker)—that had hit him twice toting [Sword of Feast and Famine](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine)—with [Ratchet Bomb](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb). He did everything from going Ultimate with [Koth of the Hammer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer) to accidentally casting a second [Koth of the Hammer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer) (though luckily his opponent was at that point on 1 life).
 
-![](http://media.wizards.com/images/magic/daily/td/td133_koths.jpg)  
+![](https://i.ormos.uk/4d/b4/4db4ab7b02ba44191e890dcac777a087d7d4b4c658cfeb76fb7f6aacf600f87d.jpg)
 
 But most of all—in a Top 8 that featured a resounding 23 [Squadron Hawk](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk)s and 24 [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)s—he showed us another way you can go in this metagame.
 
@@ -182,8 +182,8 @@ From the tenor of the crowd—who were whispering at every turn about the succes
 
 The More Things Change... The More They Change, I Guess
 
-![](http://media.wizards.com/images/magic/daily/td/td133_time.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td133_randy2.jpg)
+![](https://i.ormos.uk/e0/de/e0ded455a18f32f6a516f9193fb09bf41c1a68afb4a83f75512ace89bb259a05.jpg)\
+![](https://i.ormos.uk/9a/b6/9ab66966d0584e2b3687d53c1637245aa870536644d6c5db4ed2c4188a82e519.jpg)
 
 Back in 1998, [Time Spiral](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral) was one of the most high impact cards ever to see print. It immediately won a stack of US State Championships before spawning not only [High Tide](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) but the Pro Tour Rome-winning [Tolarian Academy](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) deck. At one point—I think before he came to work at Wizards of the Coast, certainly before his ascension to grand wazir or whatever title—Randy Buehler said that [Time Spiral](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral) was so good that he would have tried to break it at eight mana, let alone six.
 
@@ -283,13 +283,13 @@ In a typical game you will cast [High Tide](https://web.archive.org/web/20110310
 
 Eventually the goal is to generate a ton of mana and cards, ultimately using [Mind Over Matter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter), double- or even triple-powered [Island](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, and excess cards in hand to translate any individual card (in hand) into more than one mana. Then, with lots of mana—usually 40 or more—you can kill the opponent with *Mirrodin Besieged* finisher of choice [Blue Sun's Zenith](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blue+Sun%27s+Zenith), the 2011 answer to [Stroke of Genius](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius).
 
-![](http://media.wizards.com/images/magic/daily/td/td133_blue.jpg)  
+![](https://i.ormos.uk/89/7e/897ea1f66a89f837d19f75c189fe5f415879107ec61c7c38d189aa0bfd0ab476.jpg)
 
 [Blue Sun's Zenith](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blue+Sun%27s+Zenith) is particularly cool because you can use it to draw a ton of cards yourself, shuffle it back into your deck, then eventually draw it again for the kill, using [Merchant Scroll](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll) or even your regular draw step.
 
 [High Tide](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) isn't the fastest deck in Legacy, but it still has a workable turn-three kill. For example you can play your third land, tap it for [High Tide](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide), tap your remaining two lands for four mana, cast [Turnabout](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turnabout) untapping your own lands, then tap the three in play for six mana to attempt [Time Spiral](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral) (or do other mana-positive stuff first). For example you might want to deposit a [Candelabra of Tawnos](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candelabra+of+Tawnos) or [Mind Over Matter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter), cast additional copies of [High Tide](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide), and so on.
 
-![](http://media.wizards.com/images/magic/daily/td/td133_cunning.jpg)  
+![](https://i.ormos.uk/88/a2/88a2faedafa8c594dc6a7bd22eb23e1e441bfb0400cb0e7d3e08821361414788.jpg)
 
 Another route to victory might come via longtime friend to blue combo decks, [Cunning Wish](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish). You can just ramp up storm count and kill with [Brain Freeze](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze) out of the sideboard. This is less unconditionally reliable in Legacy due to the uncommon commonality of [Emrakul, the Aeons Torn](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) (which undoes even massive "[Millstone](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone)"-kill effects) in [Show and Tell](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell), [Cloudpost](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost), and even other [High Tide](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) style decks... but against inflexible offensive ones like Zoo, Goblins, and Junk that don't *play* giant [Gaea's Blessing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Blessing)-like Eldrazi, [Brain Freeze](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze) can make for a nice switcheroo / extra tool.
 
@@ -387,13 +387,13 @@ Turn one [Noble Hierarch](https://web.archive.org/web/20110310000000/https://gat
 
 Speaking of [Primeval Titan](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), the Green-White Trap deck has some nice land search options. You have a solo [Stirring Wildwood](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood), a bullet [Tectonic Edge](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge), and the classic [Sejiri Steppe](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sejiri+Steppe).
 
-![](http://media.wizards.com/images/magic/daily/td/td133_titanAndLands.jpg)  
+![](https://i.ormos.uk/c5/41/c5412e903fb33512df9a8fabd17afc3aaa07d66e8b847a691ebd01df219c5900.jpg)
 
 So what's different?
 
 *Mirrodin Besieged*, that sire of Caw-Blade in Standard, the set that made White-Blue [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) cool in Extended, has contributed [Sword of Feast and Famine](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) to this style of deck, too! [Elspeth, Knight-Errant](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) and [Sword of Feast and Famine](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) make every piddly [Birds of Paradise](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), Eldrazi Spawn token, and [Noble Hierarch](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) into a legitimate threat.
 
-![](http://media.wizards.com/images/magic/daily/td/td133_sword.jpg)  
+![](https://i.ormos.uk/a2/25/a22570459e5926d1430938b50fa92f357678e28d42d8230350b075097d642bf6.jpg)
 
 There is some cool positioning in this deck as well. People play [Spell Pierce](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) and [Duress](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), and there aren't a whole lot of targets to be found here. When you have a relevant piece of countermagic, you might tap down and lose to a [Summoning Trap](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap); other times you get overwhelmed by the card advantage that is sitting under lands on the battlefield, hoping and praying your opponent doesn't suddenly get 10 power.
 

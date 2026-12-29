@@ -60,7 +60,7 @@ I am just getting home after two awesome weeks in Canada covering [Pro Tour *Gat
 
 One might assume I'd want a break from **Magic** after such a trip. The fact is, talking about **Magic** constantly—but not actually playing—charges the draft batteries for when I get home. 
 
-![](http://media.wizards.com/images/magic/daily/li/li237_mycabbages.jpg)  
+![](https://i.ormos.uk/61/14/61147f123b2118c86a994c102844f6877a6794083f6852a657cbaedf7510ab0a.jpg)
 
 Additionally, I get to see high-level play from a unique perspective. This inspires me to improve and to get closer to the level of the pros we watch on the coverage stream. I find that carefully watching the pros play is a great way to start the mental process of improvement. When we see a play we don't immediately understand, it's useful to work backward and construct the line of reasoning that the player might be employing.
 
@@ -84,7 +84,7 @@ This makes sense, as there is a lot of information being tossed around a draft t
 
 We are at our local game store's [Friday Night **Magic**](https://web.archive.org/web/20130304000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm) The format is Draft. In our first pack, we have narrowed our choices to the following cards: 
 
-![](http://media.wizards.com/images/magic/daily/li/li237_definition.jpg)
+![](https://i.ormos.uk/b9/a8/b9a86a487b1e34999fee556d06ff14bfc780265400c36a031947636d1a3a46a9.jpg)
 
 *[Truefire Paladin](https://web.archive.org/web/20130304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Truefire+Paladin), [Wojek Halberdiers](https://web.archive.org/web/20130304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wojek+Halberdiers), [Ordruun Veteran](https://web.archive.org/web/20130304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Veteran), and [Drakewing Krasis](https://web.archive.org/web/20130304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drakewing+Krasis)*
 
@@ -96,7 +96,7 @@ I think this is wrong. I would happily take the [Truefire Paladin](https://web.a
 
 Here is a math equation we can use to help us see why this is the case:
 
-![](http://media.wizards.com/images/magic/daily/li/li237_equation.jpg)  
+![](https://i.ormos.uk/0f/cc/0fccd6923f81269d20edc529d0ce3fd5b87ccee05a26ccb709c4d5296fe0fcd3.jpg)
 
 It's that simple. In pack one, we don't care much at all what the two or three players on our left are doing.
 
@@ -116,7 +116,7 @@ One major key to improving at Draft is to pay keen attention to the signals we r
 
 I have some guidelines and tips about how to read, and—more importantly—how to interpret this information.
 
-![](http://media.wizards.com/images/magic/daily/li/li237_totally_lost.jpg)  
+![](https://i.ormos.uk/35/ff/35ff2262d09760979cefe8434a74ae2d728cc68db9ec0da8116b32bd0e99bb9f.jpg)
 
 **Fuzzy Reception**
 
@@ -146,7 +146,7 @@ It's important not to prioritize staying open over actual draft value, though. B
 
 You shouldn't warp your pick decision based on what cards you are sending along. You want to take the best card out of the pack, while getting a feel for what is going on to your right. Remember not to put too much emphasis on any one pick when reading for signals. Crazy things happen in a booster draft, and even though it may seem improbable that you are getting passed a great card, the explanation usually bears itself out rather logically.
 
-![](http://media.wizards.com/images/magic/daily/li/li237_pitfight.jpg)  
+![](https://i.ormos.uk/00/2c/002cb0ff78c1d2a0b3904b9b1f8ba42be8fdc73ff3e3dafaa0e2971772cbfa7b.jpg)
 
 After getting a reasonable sample size, act on the information you have. Don't be afraid to abandon a few early picks if you feel the signal is strong. Two-and-a-half packs worth of picks will usually make up the difference quite nicely.
 
@@ -169,7 +169,7 @@ Stay flexible, stay alert, and read the signals. It's *almost* that easy.
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
 ![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  

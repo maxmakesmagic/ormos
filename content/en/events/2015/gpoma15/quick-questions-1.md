@@ -56,7 +56,7 @@ Modern is a format filled with options. With seemingly every color combination s
 
 We canvassed a few of the big names at Grand Prix Omaha to see how they answered a simple question: What do you expect at Grand Prix Omaha?
 
-![](http://media.wizards.com/2015/events/gpoma15/20150110-gpomaha-lax.jpg)
+![](https://i.ormos.uk/09/98/0998a6c0c91afb900dfcab279d96f653550906eeda1e253cd8b6ff008315e6ee.jpg)
 
 Ari Lax had prepared for the weekend by heading in a different direction than the crowd.
 
@@ -64,7 +64,7 @@ Ari Lax had prepared for the weekend by heading in a different direction than th
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpoma15/20150110-gpomaha-cox.jpg)
+![](https://i.ormos.uk/0c/cd/0ccd21125f5752c583f60e56d48c3c21e142545f48e55235dcaaafecacb3014e.jpg)
 
 Pro Tour Magic 2015 Top 8 contender Patrick Cox had a broader answer.
 
@@ -72,7 +72,7 @@ Pro Tour Magic 2015 Top 8 contender Patrick Cox had a broader answer.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpoma15/20150110-gpomaha-shenhar.jpg)
+![](https://i.ormos.uk/7f/1c/7f1c67232bf751370445c24ad63c756b915c3dec8a47d4c4af99908b8258e3a7.jpg)
 
 Back-to-back World Champion Shahar Shenhar had a simpler answer.
 
@@ -80,7 +80,7 @@ Back-to-back World Champion Shahar Shenhar had a simpler answer.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpoma15/20150110-gpomaha-jensen.jpg)
+![](https://i.ormos.uk/5d/a6/5da6c114628801c0d6701cf9ff15ba0664950f6fc5887ae501f076bb014c7249.jpg)
 
 Pro Tour Hall of Famer William Jensen kept it to just cards.
 

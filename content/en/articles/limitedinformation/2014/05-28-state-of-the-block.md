@@ -109,7 +109,7 @@ Full three-set blocks can be the most difficult and interesting formats to draft
 
 *Theros* block is no exception to this line of thinking. Just as important as which colors are represented in which packs is knowing which packs are stronger overall. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk17_297_packs.jpg) 
+![](https://i.ormos.uk/e7/4d/e74d85c7210a4dc29f07d6436774d1244dc2b30ec946eb31b2c51880e20394cc.jpg)
 
   
 
@@ -129,7 +129,7 @@ With an impressive suite of both creatures and bounce spells, the green-blue arc
 
 The thing that puts this deck over the top is its access to mana acceleration creatures:
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk21_301_manamana.png) 
+![](https://i.ormos.uk/ec/3c/ec3c9b6a88347bb48d31fc80b6bc47e535cfc288dab281a51e9a6bc198e209d0.png)
 
   
 
@@ -137,7 +137,7 @@ Many consider Golden Hind (Llanowar Elk? Elfmer?) the best common in *Journey in
 
 Ramp is so strong on the plane of *Theros* mainly because you always seem to have something to do with that extra mana. Whether it's paying for monstrosity or bestowing something big, the mana gets used. Additionally, in this color combo, the five-mana slot is particularly dense with solid cards. 
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk21_301_simicftw.png) 
+![](https://i.ormos.uk/04/17/04172e093dfd907a6d53857a610e59a366d93bec32a3adb52e5dbbfc4b6850d4.png)
 
   
 
@@ -145,7 +145,7 @@ There are even more five-drops around, but these highlight some of the better op
 
 We should also talk about those bounce spells.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk21_301_bounce.png) 
+![](https://i.ormos.uk/8d/99/8d9940475501d02c5e3d81ab14ef0edb7bc1d01670936ad5b081451f27aba604.png)
 
   
 
@@ -161,7 +161,7 @@ White provides the heroic creatures, combat tricks, and two-drops, while the sec
 
 For example, the red version has access to these excellent removal spells:
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk21_301_burn.png) 
+![](https://i.ormos.uk/c8/11/c811ae85bba2fe5b9dfdcf60c41184894e4b6388847b35bd099222963c7e8a73.png)
 
   
 
@@ -199,7 +199,7 @@ It *did* improve, but not enough to elevate it to the kind of deck you don't wan
 
 Now I'm back on the bandwagon again, and I think blue-red may actually be good this time around.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk21_301_itisntizzetisit.png) 
+![](https://i.ormos.uk/13/68/13688f7bcd9f43c25eea31686e02f273cb59dd13822d38e02e8afbe4e32f95dc.png)
 
   
 
@@ -227,12 +227,12 @@ Time will tell!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_GameDay_Details_Static.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx) 
+[![](https://i.ormos.uk/fe/79/fe798c8645624bb7c1aa8128282c982ceea524957fd37f10e3d8baafd2297166.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](https://i.ormos.uk/55/57/5557284db71c0595e850460e01336f2a9a8003c5db750175d73a5c198a4f7231.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

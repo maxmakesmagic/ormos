@@ -77,7 +77,7 @@ render_recovery:
 ---
 "Welcome to the Grid."
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk23_303_welcometothegrid.jpg)
+![](https://i.ormos.uk/f3/6c/f36c9823180f0b8323be5f6b88d30cf4d37c04972af11401c93f4c88993c2763.jpg)
 
 Harkening to Disney's *Tron* might be a bit overzealous, but jumping into the world of [**Magic Online**](https://web.archive.org/web/20140612000000/https://accounts.onlinegaming.wizards.com/) really is like entering another plane of reality. In the real—paper—world I use a subset of cards to help me build Commander decks. Finding cards I don't have set aside is a combination of treasure hunting and frequent disappointment. Building someone else's Commander deck results in some loss of hair as I pull it out trying to grapple with fifty or more unique cards.
 
@@ -506,7 +506,7 @@ I had toyed with the idea of an [Exava, Rakdos Blood Witch](https://web.archive.
 
 But she isn't the only legendary creature to come online with *Vintage Masters*: All of [the new options in *Conspiracy*](https://web.archive.org/web/20140612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=+%5B%22Magic:%20The%20Gathering%E2%80%94Conspiracy%22%5D&type=+%5B%22Legendary%22%5D+%5B%22Creature%22%5D) are up for grabs.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk23_303_3cards.png)
+![](https://i.ormos.uk/2d/7c/2d7cfaf325183c943a0bc80516f8e4af22e681826b5fa2090f85b00bddd8c451.png)
 
 That leads me to this week's question: **Which new legendary creature featured in *Conspiracy* or *Vintage Masters* are you planning to create a deck around?** 
 

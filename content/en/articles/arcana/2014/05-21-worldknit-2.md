@@ -75,7 +75,7 @@ Conspiracies in *Conspiracy* open a lot of interesting doors; new areas of **Mag
 
 We introduced her in "[Betrayal](/en/articles/feature/2014/05-14-betrayal)," the [Uncharted Realms](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=unchartedrealms&description=Uncharted%20Realms) last week by [Nik Davidson](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Nik%20Davidson). What I want to show you today is the art of Worldknit.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1498_art.jpg)
+![](https://i.ormos.uk/89/12/89127314b0b6290a91e678c70e88f83e88fe54b88e0957b9ba236730b4b329e7.jpg)
 
 Worldknit | Art by [Adam Paquette](https://web.archive.org/web/20140521000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22adam%20paquette%22%5D)
 
@@ -83,6 +83,6 @@ You will discover that she stands on the edge of the High City of Paliano (somet
 
 I also love that if you look carefully you can realize that all five land types are represented in the distance! That was something included in the art description for the card and illustrated beautifully by Mr. Paquette!
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1498_sketch.jpg)
+![](https://i.ormos.uk/7d/65/7d65c1ae5bdff29c9c1c64d60ad610858d544569a148e5e43ba104d6c9834a31.jpg)
 
 Worldknit sketch | Art by [Adam Paquette](https://web.archive.org/web/20140521000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22adam%20paquette%22%5D)

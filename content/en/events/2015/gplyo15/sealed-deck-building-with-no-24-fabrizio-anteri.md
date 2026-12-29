@@ -61,7 +61,7 @@ render_recovery:
 ---
 Fabrizio Anteri has been on an absolute tear as of late. Although he narrowly missed Gold level in the Pro Players Club last season, he kicked off this season with a boom. He won Grand Prix London, started his last three European Grand Prix events at 9-0, and finished in 29th place at Pro Tour *Battle for Zendikar*. All in all, he had already accumulated 27 Pro points this season, which meant that he'd lock up Gold, had a reasonable shot at clinching Platinum, and was currently ranked 24th in the Top 25 Rankings.
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_sdb_anteri1.jpg)  
+![](https://i.ormos.uk/df/8d/df8dae2fb37c751dd8b1ecf1c227d09ae4c0e104e2745fb55be0d3a23fba2d30.jpg)\
 *Fabrizio Anteri*
 
 I took the opportunity to check in with him as he built his *Battle for Zendikar* Sealed deck. Here is the complete pool that he received. It's formatted as a single deck to allow you to load up the list on *Magic Online* and try it for yourself; a more easily digestible color-by-color overview will be provided afterwards.

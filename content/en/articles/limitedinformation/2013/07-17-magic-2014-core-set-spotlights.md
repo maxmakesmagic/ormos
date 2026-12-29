@@ -107,7 +107,7 @@ render_recovery:
 ---
 Last week, I took the liberty of writing about something that [I feel is important](/en/articles/limitedinformation/2013/07-10-prerelease-prerogatives) for the **Magic** community. I have received a good reception for the article, and I'm appreciative of that. This week, though, we'll be diving deeper into some cards from the new set, ***Magic** 2014 Core Set*. 
 
-![](http://media.wizards.com/images/magic/daily/li/li256_chandra.jpg) 
+![](https://i.ormos.uk/d3/eb/d3eb3232dc556462cb4d5d19772cf995974da49a3fe912b336ed0cae5f2913e5.jpg)
 
   
 
@@ -236,7 +236,7 @@ It's almost time to find out if this one can live up to that standard. I know I'
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

@@ -63,7 +63,7 @@ There he met Evan Petre, battling with the same deck. Playing Green-White mirror
 
 **The Games**
 
-**![](http://media.wizards.com/2016/events/gppit16/sf_GP_PITT16_T8Evan.jpg)**
+**![](https://i.ormos.uk/0c/89/0c891cbcf4f5799aa2db2533e4d624728bf40900f6492d0e3c3218da94c76e49.jpg)**
 
 As is typical in the mirror, the board stalled early, with Rubin's [Hangarback Walker](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) facing off against Petre's [Sylvan Advocate](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate). When Petre threatened to make use of the board stall by ticking up [Nissa, Voice of Zendikar](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) and threatening a board that could protect Nissa all the way to her ultimate.
 
@@ -79,7 +79,7 @@ As both players tried to advance their board from there, the total count in powe
 
 [Nissa, Vastwood Seer](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) was his answer, calling upon the power of Ashaya to try and hold the ground alongside a [Hangarback Walker](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and a newly-found [Evolutionary Leap](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolutionary+Leap). That was enough for Petre to pull the trigger on [Tragic Arrogance](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance), clearing most of the board and leaving Rubin a Hangarback that was quickly cleaned up by [Declaration in Stone](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone), though Rubin did cash it in for three tokens before it went.
 
-![](http://media.wizards.com/2016/events/gppit16/sf_GP_PITT16_T8Rubin.jpg)
+![](https://i.ormos.uk/ef/f2/eff24c51c2a50c5f1d459c27ec00a7d3ded971d0043ef380ed070ac1608c1901.jpg)
 
 That left Rubin with chump blockers but not much else on the board. Facing down lethal the next turn from Petre, the match looked like it was nearly over. Of course, the alternative to blocking is attacking, and a [Gideon, Ally of Zendikar](https://web.archive.org/web/20160627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) that gave its life to make an emblem meant that Rubin had exactly lethal damage in the air, stealing a game that looked to be over.
 

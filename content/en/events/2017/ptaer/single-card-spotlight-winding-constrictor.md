@@ -80,7 +80,7 @@ Players building around the *Aether Revolt* uncommon have a slew of powerful car
 
 "I feel that if you have a [Winding Constrictor](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) and two other creatures, you're pretty unlikely to lose if you minus on a Nissa," said Thien Nguyen, a member of Team Fire Squad who went 4-1 in the Standard portion of Day One with Black-Green Constrictor.
 
-![](http://media.wizards.com/2017/events/ptaer/nguyen_sss.jpg)  
+![](https://i.ormos.uk/5d/d9/5dd9e89009369d9a477e00674cef0241827b25fe3bc158da05895951a54520c0.jpg)\
 *Thien Nguyen of Team Fire Squad is more than aware of the power that [Winding Constrictor](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) packs with cards like [Nissa, Voice of Zendikar](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar).*
 
 [Nissa, Voice of Zendikar](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) isn't even Nguyen's favorite card to cast with [Winding Constrictor](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor), nor is it the only way to create an insurmountable advantage.

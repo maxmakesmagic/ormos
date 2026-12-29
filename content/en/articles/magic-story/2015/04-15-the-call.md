@@ -88,7 +88,7 @@ render_recovery: []
 
 *The mountains are vast, trackless, and pristine. A dragon's gaze stretches far, but none can see every slope, every cave, every hollow. Deep in the mountains is a place of peace. A human or ainok can escape for days, weeks; a clever one, maybe even a year. But the quiet has a price. The empty mountains are yet ruled, and when the horn sounds, you answer.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Mountain_TitusLunter.jpg)
+![](https://i.ormos.uk/e1/d0/e1d0ef56cf3a94600ee57123339dfaddb37b46219c340eec9d63511458433200.jpg)
 
 Mountain | Art by [Titus Lunter](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5btitus%5d+%5blunter%5d)
 
@@ -102,7 +102,7 @@ Surrak stood atop the sledge and relished the small pain of the icy air in his 
 
 Out in the wild places, Surrak felt completely at home. There was a fierce joy to this—he could put from his mind the reason that he hunted and focus everything on the instincts that would lead to a successful conclusion. Every bit of movement caught his eye, every sound turned his head. He had never come this way before, but he knew this place. The power deep within the land resonated with him, gave him strength, drove him onward. There was no time for anything else.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SurraktheHuntCaller.jpg)
+![](https://i.ormos.uk/f3/9c/f39c72d7f18cb38a0ed7392363b65e6aa8eca8917c3f50a859c71283df675fd6.jpg)
 
 [Surrak, the Hunt Caller](https://web.archive.org/web/20150415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak%2C+the+Hunt+Caller) | Art by [Wesley Burt](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -128,7 +128,7 @@ The krushok must have caught the smell on the wind. *They don't get old without 
 
 It let out a bellow that shook the stones, and the hunters, moving as one, began to rein it in with hooks and ropes. Hunters crept forward with long-bladed spears, looking to deliver the mortal blow. The beast bucked and strained, but the hunters were strong and skilled. It let out a low sound, and its head sagged as it showed its exhaustion. The ropes went taut, and the spear-bearers lunged in.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FeralKrushok.jpg)
+![](https://i.ormos.uk/23/16/2316cb6d13fd7d741e51efec78ac6dad3d0d204632a2d9e0bb104cbd2c4aaaa0.jpg)
 
 [Feral Krushok](https://web.archive.org/web/20150415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Krushok) | Art by [Kev Walker](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKev%5d+%5bWalker%5d)
 
@@ -142,7 +142,7 @@ A shape burst from the clouds, dropping into a thunderous dive.
 
 "Get clear of the sledge! NOW!" Surrak shouted a warning, but it was too late, as the dragon dropped down from the skies, a meteor of wings, scales, and antlers. It crashed to the earth, smashing a crater into the snow and ice, and it slid twenty yards down the slope after it hit. It scored the trees and the hunting party with a gout of flame, and blinding smoke wreathed its form. Surrak squinted through the flames to see it. He saw its eyes and he saw a feral madness in them. It stomped over to the krushok, and took a gluttonous bite while the surviving hunters scattered into the treeline.
 
-![](http://media.wizards.com/2015/images/daily/cardart_HerdchaserDragon.jpg)
+![](https://i.ormos.uk/51/ba/51ba9644f844f9b9e5a5a3544928fa99ea054bded8367959fa50e52a18710ed4.jpg)
 
 [Herdchaser Dragon](https://web.archive.org/web/20150415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herdchaser+Dragon) | Art by [Seb McKinnon](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 
@@ -162,7 +162,7 @@ Surrak crouched down, growled, and bared his teeth. There was no man nor beast t
 
 The dragon roared and snapped at him, but it was posturing. Surrak circled, crouched low, palms down toward the ground. This was a good place. Lots of energy to be drawn. An old place. The magic started to well up in him, and his blood felt hot. The dragon let loose a burst of flame, but Surrak dashed forward, ducking most of it. He was burnt, but didn't feel it. The dragon wheeled around on him, bringing a thick, clawed arm down toward his face. But before it could land, he planted his back fist and threw a punch.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EpicConfrontation.jpg)
+![](https://i.ormos.uk/97/19/971970f3f8b849a0933942af51eda24e78308337d75f5eb38989c4b781276c20.jpg)
 
 [Epic Confrontation](https://web.archive.org/web/20150415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Confrontation) | Art by [Wayne Reynolds](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wayne+Reynolds%22%5d)
 
@@ -180,7 +180,7 @@ His hunters were huddled together for warmth, using the sledge as a windbreak. T
 
 "Is that…?" Surrak's second stared, disbelieving. "That's not allowed. We have all this meat…"
 
-![](http://media.wizards.com/2015/images/daily/cardart_AtarkaBeastbreaker.jpg)
+![](https://i.ormos.uk/d2/3d/d23dc40894892016e4c5a00b1e8fd9ac086a0f7e4d3a7a21fbc48b61c10ad346.jpg)
 
 [Atarka Beastbreaker](https://web.archive.org/web/20150415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka+Beastbreaker) | Art by [Johannes Voss](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJohannes%5d+%5bVoss%5d)
 
@@ -196,7 +196,7 @@ The ascent to the Ayagor was assisted as the sledge approached. Atarka lounged a
 
 "Great Atarka, dragonlord and protector. This is a gift. Spare us, and there will be more."
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordAtarka.jpg)
+![](https://i.ormos.uk/bb/40/bb4059f5e6579b8a8df024e13887342c1e3fee3b88e4d71832e23c63a6f245b7.jpg)
 
 [Dragonlord Atarka](https://web.archive.org/web/20150415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) | Art by [Karl Kopinski](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKarl%5d+%5bKopinski%5d)
 
@@ -214,7 +214,7 @@ Surrak smiled, and he waited.
 
 Atarka looked up from her meal, obviously annoyed. She growled four words in draconic. *"Take care of it."*
 
-![](http://media.wizards.com/2015/images/daily/cardart_AtarkasCommand.jpg)
+![](https://i.ormos.uk/35/6f/356f1b63b455dea7133ec3be35e48f555033f8d4f3ca68b79723c2ba439ebac9.jpg)
 
 [Atarka's Command](https://web.archive.org/web/20150415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394502) | Art by [Chris Rahn](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 

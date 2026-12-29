@@ -82,13 +82,13 @@ Let's say, as a hypothetical here, you're one of several Planeswalkers working t
 
 You're going to need a ride.
 
-![Board the Weatherlight](https://media.wizards.com/2018/images/daily/c4rd4r7_NgkTCifll2.jpg)
+![Board the Weatherlight](https://i.ormos.uk/46/71/4671d972db6b7d944cb2326d6560e6c8adb8052cb55141f47a7cd2ef3587582e.jpg)
 
 [Board the Weatherlight](https://web.archive.org/web/20220822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Board+the+Weatherlight) | Art by [Tyler Jacobson](https://web.archive.org/web/20220822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
 When we returned to Dominaria in 2018, we followed the adventure of powerful Planeswalkers, yes, but also people from across the plane who stepped up to the challenge of recovering, rebuilding, and re-launching *Magic*'s most iconic skyship: the *Weatherlight*.
 
-![Weatherlight](https://media.wizards.com/2018/images/daily/c4rd4r7_zYSkR1gOAd.jpg)
+![Weatherlight](https://i.ormos.uk/7b/43/7b43215b36b515788ee1b4ee31fd8bc40cfe112441ed51f8a3b02fae1e83267c.jpg)
 
 [Weatherlight](https://web.archive.org/web/20220822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weatherlight) | Art by [Jaime Jones](https://web.archive.org/web/20220822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jaime%20Jones%22%5D)
 
@@ -175,13 +175,13 @@ The Mana Rig had been under intense assault by Phyrexian forces led by Sheoldred
 
 But Ajani was revealed as a sleeper agent, who threw Jaya from the Mana Rig to her death. He seized Karn and destroyed the Sylex while Sheoldred used a Planar Bridge to abscond with both Karn and Ajani.
 
-![](https://media.wizards.com/2022/images/daily/rz3m5uvqkvf.jpg)
+![](https://i.ormos.uk/0d/c1/0dc11866bc815697829b3fdde61ad09fc2e9b7bedfa14cbd689bc6a20a97abe2.jpg)
 
 Art by [Ekaterina Burmak](https://web.archive.org/web/20220822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ekaterina%20Burmak%22%5D)
 
 * * *
 
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/Gr4PfFVbJo_EN_1023x200.jpg)](https://web.archive.org/web/20220822000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/44/3d/443d3416d4e6915a6dbfd11885dca3a02ee34ca928caf621d63507ec76dc3393.jpg)](https://web.archive.org/web/20220822000000/https://magic.wizards.com/en/products/dominaria-united)
 
 * * *
 
@@ -189,7 +189,7 @@ The loss of the *Weatherlight* and scattering of the crew is a devastating win f
 
 I prefer to recall the reborn *Weatherlight* as it was during its heyday in flight across Dominaria. The entire plane was the "domain" of the crew, and the awesome sight of her in the sky could only be rivaled by the view you would have if you were lucky enough to be aboard.
 
-![Slimefoot's Survey](https://media.wizards.com/2022/images/daily/2qgw3tuk4kp.jpg)
+![Slimefoot's Survey](https://i.ormos.uk/44/66/4466fff78ff8dda1186f5838ad6691a157bb6d82ffa54be73e95a908fbaf23c8.jpg)
 
 Slimefoot's Survey | Art by [Piotr Dura](https://web.archive.org/web/20220822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Dura%22%5D)
 
@@ -235,7 +235,7 @@ It was an interesting adventure where Slimefoot certainly made its mark.
 > 
 > — Stybs (@the\_stybs) [June 18, 2018](https://twitter.com/the_stybs/status/1008522160812351488?ref_src=twsrc%5Etfw)
 
-![Slimefoot, the Stowaway](https://media.wizards.com/2018/images/daily/cardart_DAR_Slimefoot-the-Stowaway.jpg)
+![Slimefoot, the Stowaway](https://i.ormos.uk/ae/3f/ae3fc9e796b78524dafbaf213d5bc67b05f98ee70bfb63c9791ac4b3503f4acb.jpg)
 
 Slimefoot, the Stowaway | Art by [Alex Konstad](https://web.archive.org/web/20220822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alex%20Konstad%22%5D)
 
@@ -382,4 +382,4 @@ What would you change to make room for Slimefoot's old home?
 
 * * *
 
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/53exFIZCN7_EN_1023x200.jpg)](https://web.archive.org/web/20220822000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/ea/1f/ea1f5fa0dde68e31f03177100b0f68325fd16834d5faf57c966fe4c3f3508515.jpg)](https://web.archive.org/web/20220822000000/https://magic.wizards.com/en/products/dominaria-united)

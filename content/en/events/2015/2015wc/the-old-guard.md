@@ -70,7 +70,7 @@ Damo da Rosa's lack of testing concern was similar to Pro Tour Hall of Fame "mor
 
 But when I asked again, Yuuya waved his hand, looked me in the eye, and said in English: "Only four? This is easy." He laughed heartily.
 
-![](http://media.wizards.com/2015/events/2015wc/oldguard.jpg)  
+![](https://i.ormos.uk/94/3e/943e938ba92cf27c9a400f4ec872554be0b80fd290598fab695725a910dfd7eb.jpg)\
 *(left to right, all holding fingers up for the number of World Championships they have competed in) Yuuya Watanabe, Shahar Shenhar, Paulo Vitor Damo da Rosa, Lee Shi Tian.*
 
 But for some vets, the testing process can be hard to pin down because each year it changes, as do your testing partners. And even the emergence of no clear testing partners at all change things.
@@ -95,7 +95,7 @@ Interestingly, this is the exact opposite of what first-timer Ari Lax had said y
 
 But in *Magic* years, time is expounded and expanded. Damo da Rosa strongly noticed that change. "This time I prepared with Ondřej \[Stráský\] and Thiago \[Saporito\]. And for the first time, I'm the oldest, by a lot." In previous years, testing with people like Tom Martell and Josh Utter-Leyton also made for a different Worlds experience. Even for the people who should feel the most comfortable, things still aren't that lax.
 
-![](http://media.wizards.com/2015/events/2015wc/oldguard_pvteam.jpg)  
+![](https://i.ormos.uk/25/c0/25c05771ae24f3ca1afc3d8152c3a358a90e88efb8f54f0b9538d54108d6f9a8.jpg)\
 *While Damo da Rosa has been here before, it's the first time he prepared with Ondřej Stráský and Thiago Saporito.*
 
 Even Watanabe mourned some of the line-up changes. "All the players here are good, and I like them, but I'm the only one at four appearances, so it's a bit lonely." He gave a little frown. "I wish Josh Utter-Leyton and Reid Duke had made it. We played together for three years, and I miss them here. Please tell them I said that."

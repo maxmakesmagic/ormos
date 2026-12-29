@@ -242,7 +242,7 @@ Alright, folks... do you get it?
 
 Here's how it works:
 
-![](http://media.wizards.com/images/magic/daily/boab/boab138_wurm.jpg) 
+![](https://i.ormos.uk/7d/98/7d989a585051c5987693038aa70522b1a2a98e8e4b6cc7046513eaf835f14efc.jpg)
 
   
 
@@ -254,7 +254,7 @@ You use ramp spells and card selection to set up your Mass Polymorph. You get at
 
 Now, it's important to mulligan hands with Mass Polymorph fatties if you don't have a See Beyond. This deck can awkwardly draw its Terastodon and not be able to combo, but when the deck does what it's supposed to, it's a Massacre.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab138_2Cards1.jpg) 
+![](https://i.ormos.uk/92/37/9237a75b6345d2e5c5240e52d81d1e1096e997c18dc2069018aa4f8a53c26e2e.jpg)
 
   
 
@@ -262,7 +262,7 @@ I'd like to start by explaining my deck-building process here. I found the combo
 
 I still wanted more spot removal, though. Losing to Sword + Hawk and Lotus Cobra means I need more than four spells that let me power through that. Playing red gives me access to Lightning Bolt. A timely bolt can often buy you two full turns of survival. It only costs one mana, it can often be cast on the same turn as a ramp spell or card manipulation spell.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab138_see.jpg) 
+![](https://i.ormos.uk/24/00/2400a0affcad5a6bac2cc004de7107adf35df53ec061923e54a457325685accf.jpg)
 
   
 
@@ -294,10 +294,10 @@ Sideboard:
 
 I'd like to share some of the matches I played with the deck.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab138_match1Header.jpg) 
+![](https://i.ormos.uk/7a/e7/7ae72adf6a71a09a83b89015968693ba95c82885f1739938f3e6fcdda167a82c.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab138_jace.jpg)
+ ![](https://i.ormos.uk/6f/0c/6f0c3f8d7ba12fbfa33e9f063b105d78a2506255662da5af6ab20ae6b6c7ffab.jpg)
 
 I lost the roll and kept Khalni Garden, Mountain, Forest, 2 Growth Spasm, See Beyond, amd Spawning Breath. My opponent played a Raging Ravine. I drew a Terramorphic Expanse, played Khalni Garden, and passed the turn. My opponent popped a fetch land, cast Lotus Cobra, and passed back. I drew a Massacre Wurm, played my Mountain, cast Spawning Breath on the Lotus Cobra, and passed the turn. My opponent played a third land and passed the turn. I drew a Preordain, played my Forest, cast Growth Spasm finding an Island, and passed. My opponent cast a Jace, the Mind Sculptor, looked at the top card of his library, and passed the turn. I drew a Lightning Bolt, and cast Preordain, putting Terastodon and a land on the bottom of my library and drawing Mass Polymorph. I cast another Growth Spasm, played my Terramorphic Expanse, and passed the turn. My opponent drew, used the Brainstorm on his Jace, cast Precursor Golem, and passed the turn. I popped the Terramorphic Expanse for another Island on his end step. I drew a Khalni Garden for my turn and cast Mass Polymorph, flipping into two Massacre Wurms and a Terastodon. I put the Wurms' triggers on the stack first so they would resolve last. I used Terastodon's trigger to destroy three of my opponent's permanents, and the pair of Massacre Wurms caused my opponent to lose 24 life.
 
@@ -306,7 +306,7 @@ I lost the roll and kept Khalni Garden, Mountain, Forest, 2 Growth Spasm, See Be
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab138_cobra.jpg)
+ ![](https://i.ormos.uk/b2/67/b2677bc28d8f1e155b6430d25774056cffda72cd97f9474516e6edfb4ccff7f8.jpg)
 
 My opponent mulliganed, and I kept Island, Terramorphic Expanse, Explore, Spell Pierce, Awakening Zone, See Beyond, and Spawning Breath. My opponent played an Island and cast Preordain. I drew a Khalni Garden, and played my Terramorphic Expanse so that I'd be able to get a Mountain if my opponent had a turn-two Lotus Cobra. My opponent played Raging Ravine, cast another Preordain, and passed the turn. I popped the Terramorphic Expanse for a Forest on his end step. I drew another Forest, played my Island, cast Explore, drew Terastodon, played Khalni Garden, and passed the turn. My opponent cast Explore, played another Raging Ravine and a fetch land, and passed the turn. I drew an Island, played it, cast Awakening Zone, leaving open one blue mana, and passed the turn. My opponent tapped out for Jace, the Mind Sculptor, but I countered it with Spell Pierce.
 
@@ -316,10 +316,10 @@ I put an Eldrazi Spawn onto the battlefield, drew a Mountain, played it, cast Se
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab138_match2Header.jpg) 
+![](https://i.ormos.uk/87/cf/87cf71fcdb74f512c7a1e4f3d82c5b0b31d3741310c2eb3eea3f005851ef5d87.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab138_stoneforge.jpg)
+ ![](https://i.ormos.uk/28/af/28af5cde822ab64bdc1e1331d992b5f84bbe2b4d7b541963bae98a47f0f9430d.jpg)
 
 I won the roll, mulliganed, and kept Khalni Garden, Forest, Terramorphic Expanse, Explore, Growth Spasm, and Mass Polymorph. I played my Khalni Garden and passed the turn. My opponent played a Celestial Colonnade and passed back. I drew an Island, played it, cast Explore, played Terramorphic Expanse, and passed the turn. My opponent cast a Stoneforge Mystic, searched for Sword of Feast and Famine, and passed the turn. I drew Khalni Garden, played it, cast Growth Spasm finding a Mountain, and passed the turn. My opponent attacked for 1, cast Squadron Hawk, played another Celestial Colonnade, and passed the turn. I drew an Island, played my Forest, and cast Mass Polymorph.
 
@@ -330,7 +330,7 @@ I'm aware that there was a one-in-four chance of me hitting three Massacre Wurms
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab138_sword.jpg)
+ ![](https://i.ormos.uk/24/75/2475797c98ba7e8cf04cecac9bf7ca2d19a39dc9544ed5c12b80e30c9e795d56.jpg)
 
 I mulliganed and kept Terramorphic Expanse, Khalni Garden, Evolving Wilds, 2 Preordain, and Lightning Bolt. My opponent played a Seachrome Coast, cast Preordain, and passed the turn. I drew Spell Pierce, played an Evolving Wilds, and passed the turn. My opponent popped a fetch land, cast Squadron Hawk, searched up another two copies, and passed the turn, and I popped my wilds for an Island. I drew Terastodon, cast Preordain, left See Beyond on top and put Massacre Wurm on the bottom, played Terramorphic Expanse, and passed the turn. My opponent attacked for one, popped another fetch, cast Sword of Feast and Famine, and passed the turn, and I popped my Terramorphic Expanse for a Mountain. I drew an Island, played my Khalni Garden, and passed the turn.
 

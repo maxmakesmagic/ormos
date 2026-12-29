@@ -69,7 +69,7 @@ render_recovery:
 ---
 The release of *Origins* is days away, and one of the cards I'm most excited to build a deck with is [Goblin Piledriver](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver). [Goblin Piledriver](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) and I have had lots of fun over the years, and while its power level has certainly gone down since its *Onslaught* days, there are plenty of Goblins around in both Standard and Modern to make this card shine in those formats.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_GoblinPiledriver.jpg)
+![](https://i.ormos.uk/23/94/23940927ac53700d04cf75b81f7fca345809989ad73aa207265626c3956e271d.jpg)
 
 [Goblin Piledriver](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) | Art by [Matt Cavotta](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Matt+Cavotta%22%5D)
 

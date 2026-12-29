@@ -54,32 +54,32 @@ render_recovery: []
 ---
 ### What's your Pack 1, Pick 1, from the following pack?
 
-![](http://media.wizards.com/2015/events/gpsan15/QQ3-Cards.jpg)
+![](https://i.ormos.uk/e6/0d/e60d4352b7076077d0917b9fb1481f263514a293760d0becdde34e4684983f5a.jpg)
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_wescoe.jpg)  
+![](https://i.ormos.uk/57/0d/570df5a2f29a5f5479e6c6911e555809074b1cc68cfc58dc9e79e2357917b66e.jpg)\
 *Craig Wescoe*
 
 **Craig Wescoe:** [Avaricious Dragon](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avaricious+Dragon) - though [Reave Soul](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reave+Soul) is the best common in the set.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_arenas.jpg)  
+![](https://i.ormos.uk/bd/4b/bd4ba832269f4f7b3cdefbc7f35e2e58b3493d8be2dfc3cb9e2e617c7d053805.jpg)\
 *Christian Arenas*
 
 **Christian Arenas:** Voidmage - the [Avaricious Dragon](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avaricious+Dragon) is too much of a colour commitment for a first pick.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_saito.jpg)  
+![](https://i.ormos.uk/ad/37/ad37ebb916e2050c20d7579d293890a06fb3926d9edad7035c62c10ad6991d02.jpg)\
 *Tomoharu Saito*
 
 **Tomoharu Saito:** [Avaricious Dragon](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avaricious+Dragon) - flying is very strong in this format.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_navas.jpg)  
+![](https://i.ormos.uk/7d/87/7d87a26d17b9cf7c02be1e0fade484df4c4f87a1a8cc878e6e9aa250e0d26e51.jpg)\
 *Luis Navas*
 
 **Luis Navas:** [Suppression Bonds](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds).

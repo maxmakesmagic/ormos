@@ -73,7 +73,7 @@ Today on Daily Decks, we're going to take a look at Ethan Fleischer's [Reki, the
 
 Ethan's calls his Legendary deck "completely adorable," as it's a very unusual strategy in Commander, and the commander himself is a very weak card on his own. The deck works by playing mana creatures such as [Elvish Mystic](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) and [Fyndhorn Elves](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fyndhorn+Elves) in the early turns, and then playing [Reki, the History of Kamigawa](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reki%2C+the+History+of+Kamigawa) as early as turn two. Once he's on the battlefield, the card advantage just keeps flowing. Reki lets you draw a card every time you play a legendary spell—and practically every spell in this deck is legendary! One thing that's really cool about Reki is his trigger condition happens when you *cast* the spell, not when it resolves. So even if your stuff gets countered, you still get to draw a card.
 
-![](http://media.wizards.com/2015/images/daily/DD20150723_GetinLoser.png)
+![](https://i.ormos.uk/38/7c/387c0e6d4ebfa82b64e77908b6c614c399b3c2f78e0765c49602d7968f8039b9.png)
 
 *"Get in, loser."*
 

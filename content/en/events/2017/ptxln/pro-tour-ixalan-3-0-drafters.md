@@ -62,7 +62,7 @@ I talked to a few pros about the strategies that helped lead them to the 3-0 bra
 
 First up was top-ranked Reid Duke, representing Ultimate Guard Pro Team. The man of the hour going into the Pro Tour thanks to the new No. 1 plastered in front of his name, Duke looked to continue his elite status with a strong start to Day One of the Pro Tour.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171103-1296.jpg)
+![](https://i.ormos.uk/ec/26/ec26e6dae98a99204513d982b5c1a98674a91458c2246b38048eb3a1add14fc9.jpg)
 
 *Reid Duke*
 
@@ -72,7 +72,7 @@ Duke avoided Merfolk this time around, and he called his specific deck "disappoi
 
 Next, I talked to No. 2–ranked Paulo Vitor Damo da Rosa from ChannelFireball, and he was quickly joined by three more undefeated drafters from the team: Luis Scott-Vargas, newly inducted Pro Tour Hall of Famer Josh Utter-Leyton, and No. 4–ranked (and *also* recent Hall of Fame inductee) Martin Jůza.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171103-1257.jpg)
+![](https://i.ormos.uk/88/85/8885b7b40eddedf3184f51c5d67158189e8483257becb84478b1d453601a9dab.jpg)
 
 *From left: Paulo Vitor Damo da Rosa, Josh Utter-Leyton, Luis Scott-Vargas, and Martin Jůza*
 
@@ -86,7 +86,7 @@ On what to look for when sitting down, all four expressed openness to everything
 
 The last player up was Pro Tour *Amonkhet* semifinalist Hong Kong's Yam Wing Chun. Yam, or "Yammy," as his cheering section in the audience has nicknamed him, has a quite divergent strategy than the other players, to say the least.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171103-1280.jpg)
+![](https://i.ormos.uk/75/fc/75fc3d03ec2f97c475e87afac9c3e6f35e03d08bb9f5d0f32bf18dcf5e45c510.jpg)
 
 *Yam Wing Chun*
 

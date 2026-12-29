@@ -48,13 +48,13 @@ With just one final round to go after this, the winner of the match takes a gian
 
 Game one was simply determined by Ting Hui's [Daxos of Meletis](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daxos+of+Meletis) on turn three, which revealed and allowed the bestowment of [Leafcrown Dryad](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad) on four, and which promoted Shamsul's concession two turns later.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r14_hui.jpg)
+![](https://i.ormos.uk/37/f7/37f7b8d06ab7fd29b966ebf0b08611fe9e174317de5410dbb9d638f21b75ec62.jpg)
 
 *Ting Hui's Leafcrown bestowed Daxos dominates*
 
 [Daxos of Meletis](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daxos+of+Meletis) appeared on turn three again in the second game, but this time Shamsul had already established a dominant board position after [Feral Invocation](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) on [Bronze Sable](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable) took down [Setessan Battle Priest](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessan+Battle+Priest).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r14_zainuddin.jpg)
+![](https://i.ormos.uk/f0/08/f008a1810f9de691d70b24cbd882d3d541b0263b23b6bc8a4bb919a350b5ffde.jpg)
 
 *Shamsul in a better position for the rematch against Daxos*
 
@@ -68,7 +68,7 @@ The first skirmish occurred on turn five, when [Agent of Horizons](https://web.a
 
 Next turn, [Aqueous Form](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) on [Nylea's Disciple](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple) met [Ray of Dissolution](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Dissolution) pre-combat and it was Ting Hui's turn to attempt [Lost in a Labyrinth](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+a+Labyrinth). However, Shamsul too had an answer in [Savage Surge](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Surge).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r14_dust.jpg)
+![](https://i.ormos.uk/eb/78/eb781014e8f81c486cb28764535a6bc1364a31d053e7440c306ca348047200e1.jpg)
 
 *After the dust settles*
 

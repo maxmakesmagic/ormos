@@ -91,7 +91,7 @@ Mark: The biggest challenge was indeed the complexity, but it stemmed from a lar
 
 A lot of things changed substantially from their original design. Early in design of the Eldrazi, for example, we had a mechanic called "hedronize" where every time it triggered you rolled an eight-sided hedron die to see what effect it produced. We also went through a period where the Eldrazi mechanically loved odd-numbered things but hated even things. [Void Winnower](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Winnower) is the one card left from that swath of cards.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Void_Winnower.jpg)
+![](https://i.ormos.uk/c8/88/c888e718b5bfcf4fc57b107025993c8f5684b2b5989c86fdb72a0d23c86e06e5.jpg)
 
 [Void Winnower](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Winnower) | Art by [Chase Stone](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chase+Stone%22%5D)
 

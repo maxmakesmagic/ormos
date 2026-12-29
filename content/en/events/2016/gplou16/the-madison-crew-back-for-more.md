@@ -60,7 +60,7 @@ But those weren't the full team. The full team is together in Louisville, and it
 
 A perfect 12-0 start later, and it's clear that these three are a force to reckon with.
 
-![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_SeveraTeam.jpg)  
+![](https://i.ormos.uk/6b/65/6b65a5e58459542b58f393af1407591ae8542db0ab0b7ebded102c09ce5bc089.jpg)\
 *“The trio of (20) Sam Black, Justin Cohen and Matt Severa amassed a sizable lead on the rest of the field at Grand Prix Louisville.”*
 
 “Well, we showed we could do it without him, so we figured why not include him and see if we can win with Sam?” Cohen joked after their final match on Saturday.

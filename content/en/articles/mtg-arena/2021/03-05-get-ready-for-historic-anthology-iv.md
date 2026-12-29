@@ -135,7 +135,7 @@ Make some time to brush up on your "good Elf, bad Elf" routine.
 
 New artifacts! (Don't worry we already know some of you are upset we didn't list [Coldsteel Heart](https://web.archive.org/web/20210305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coldsteel+Heart) with the other snow cards.)
 
-![Inspiring Statuary](https://media.wizards.com/2021/images/daily/HA4__0009_Inspiring_Statuary.png)![Coldsteel Heart](https://media.wizards.com/2021/images/daily/HA4__0019_Coldsteel_Heart.png)![Blinkmoth Heart](https://media.wizards.com/2021/images/daily/HA4__0021_Blinkmoth_Nexus.png)
+![Inspiring Statuary](https://media.wizards.com/2021/images/daily/HA4__0009_Inspiring_Statuary.png)![Coldsteel Heart](https://media.wizards.com/2021/images/daily/HA4__0019_Coldsteel_Heart.png)![Blinkmoth Heart](https://i.ormos.uk/5b/9a/5b9a0b711abf1c9feabe241306856a8046e4c8586491dae29c64de204dd972cd.png)
 
 Ah yes, the classic theme: Elephant versus Crocodile.
 

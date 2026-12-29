@@ -80,7 +80,7 @@ render_recovery:
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/O3P9hAt7gp.jpg)
+![](https://i.ormos.uk/69/f8/69f8b09d550e290e41570d124422b08064e6e7b5da2b89aded1e7f6bb01f1da4.jpg)
 
 Hybrid is at the exact same level it's always been in a Ravnica set—it's in a vertical cycle, meaning one card at common, one card at uncommon, and one card at rare. Let's take Dimir as an example.
 
@@ -106,7 +106,7 @@ Hybrid is at the exact same level it's always been in a Ravnica set—it's in a 
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/0cuwDgkgxx.jpg)
+![](https://i.ormos.uk/d3/f6/d3f65a9afbabec25aae391518d6eeef8d9a4a81b6e72c46969974de73fed0ef1.jpg)
 
 The Golgari is a guild about using the graveyard. There are a few different ways to do that. One is to use it as a barometer where cards merely look at the graveyard and get strength from certain cards being there. That's what undergrowth is doing.
 
@@ -130,7 +130,7 @@ To make Golgari a deep and layered guild, we like to play around with all of the
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/EyolNk3v10.jpg)
+![](https://i.ormos.uk/ca/4d/ca4d39129b017ba1787219025d84d181f46c13252a4643a65dce0411cb425441.jpg)
 
 This is due to a number of factors. One, our takeaway from *Ixalan* was that complexity (especially at common) was too low, so we've been experimenting with different complexity levels. Two, we've learned over the years that a tight structure helps guide newer players with deck building and can allow us to increase the complexity a little. For example, Ravnica sets strongly encourage players to play two colors (and a specific set of two-color combinations at that), which can help cut down on players freezing up when building a deck.
 
@@ -138,7 +138,7 @@ Three, we're always experimenting with new lenticular design space (aka things w
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/enUwQp5g78.jpg)
+![](https://i.ormos.uk/ab/85/ab85184e0a5380aab1a81d56f82d6fdb42fb556ac4d5918baf7802869e1a97a0.jpg)
 
 Return sets are easier to design in some ways and harder in others. On the easy side, it comes with a built-in structure. One of the hardest parts of making a new world is figuring out what that world is about mechanically, what's the core of the gameplay? Return worlds have already figured that out. Ravnica, for example, is a multicolor environment built around the ten two-color factions, chopped up between multiple sets. Return worlds also come with a lot of data. We've made cards, seen the players play with them, and had a chance to look at the market research about those cards. We know what players like and don't like, and we can use that knowledge to make sure the return leans into what's popular and away from things that aren't.
 
@@ -148,7 +148,7 @@ All that said, it was trickier for some guilds than others. Dimir and Golgari ha
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/yn1bkTIOZq.jpg)
+![](https://i.ormos.uk/88/3b/883bc30f268dddb1ae27266c96bd0ea14afbb82be30771c625c878714423741a.jpg)
 
 One of the ongoing issues with designing a 25-year-old game is figuring out how close we can get to old mechanics. Over the years, we've become more and more comfortable with just bringing back mechanics. If something did it right, there's no need for change just for the sake of change. On the flip side, some of our mechanics are so broad (I'm looking at you, kicker) that if we just templated every new mechanics as a revamped version of an old mechanic, the game would feel like it's doing fewer new things and wouldn't appear as fresh. In other words, it's a balancing act.
 
@@ -158,7 +158,7 @@ By the way, both the Vision Design team and Set Design team examined many other 
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/FG5cpR2MM7.jpg)
+![](https://i.ormos.uk/12/8f/128fa6cdc8a1bf0d4b92b63444b552ab4dd062ad821681a29695eeef11638c82.jpg)
 
 In a vacuum, Selesnya and Golgari probably would have Saproling creature tokens. *Ravnica: City of Guilds*, the first set with both Selesnya and Golgari, had nine cards that made 1/1 green Saproling creature tokens (plus four more later in the block). *Return to Ravnica*, which also had both guilds, had only one, Golgari's guildmage for the set. The problem is the Golgari guild keyword is undergrowth and that has anti-synergy with creature tokens (Golgari needs the creatures to die and go to the graveyard, something creature tokens don't do), so design put all of Selesnya's token making in white and green-white (save [Sprouting Renewal](https://web.archive.org/web/20181106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Renewal), which was a sorcery and thus wouldn't help undergrowth anyway).
 
@@ -166,7 +166,7 @@ This resulted in Selesnya's tokens being either white (1/1 Soldiers with lifelin
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/r0rQDzIGuN.jpg)
+![](https://i.ormos.uk/9d/72/9d722554a6a2cb7dd424adc7b055f447e9ee08a4b4fabad577708c1e85d4497e.jpg)
 
 The biggest way a set supports tribal themes of previous sets is by having creatures of that tribe. For example, there are twelve Wizards in the set, all but two of which are only blue and/or red, the colors of the Wizard tribal cards in *Dominaria*. There are nine creature cards that are Knights and three cards that aren't Knights that make Knight creature tokens (all but two of which are all or partially white, the color of the powerful Knight tribal card). As I explain in the question above, Saprolings just match up poorly with undergrowth (and others like Pirates and Dinosaurs are trickier to fit in creatively).
 
@@ -176,19 +176,19 @@ Broad sets tend to be a bad place to do too many mechanical tribal cards, becaus
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/xIolu4yF7h.jpg)
+![](https://i.ormos.uk/8c/7d/8c7d91f78801dbeaa6ec5141a225e589618711a1d3784ac91f04260e27de7ff1.jpg)
 
 It's mostly a space issue. We only get so many legendary creatures per set, and sets tend to use their allotment to play up the set's major theme(s), which for Ravnica is the guilds. Because we have other avenues, things like supplemental sets, to pick up the non-guild Ravnica legendary characters, we tend to do them there rather than in the sets themselves.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/KtEDjRckqS.jpg)
+![](https://i.ormos.uk/9c/c3/9cc38ac37f26b14c3ef9bdebe39939c3a15f98c1965e93763a7157b98b7dcc12.jpg)
 
 The former. Selesnya's theme is creatures, which is one of the deeper guild themes mechanically. For example, Selesnya could have a mechanic that cares about creatures, affects creatures, uses creatures as a resource, or even a mechanic that just goes on creatures. There's a lot of meat on that bone. Convoke was chosen for a return because of how perfectly it blended in with everything else going on in the set, not because there wasn't anything else that could be done.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/hPS4631ppA.jpg)
+![](https://i.ormos.uk/0c/4b/0c4b7969515fed10eaf398c5bdec1027f3e57004d1bdfac3be29bd6b82a59e50.jpg)
 
 Commander is a popular format, so we spend a lot of time thinking about it. We're also aware that red and white are the two colors that have the most issues in Commander based on how the colors are crafted for two-player play. When we see opportunities to help with either color in Commander, we'll often take them. (And behind the scenes, we're doing work to expand what the colors can do in Commander while staying true to the color pie.) Here's the problem. There are a lot of players that play *Magic* in formats other than Commander, and we're also making cards for them. In addition, we want the legendary Boros creatures to feel like Boros and the guild is very focused on combat, much as the Golgari is focused on the graveyard or Izzet is focused on instants and sorceries.
 
@@ -198,11 +198,11 @@ It's very easy when you care about a specific thing to view any new set in that 
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/Xw0jMQHAgj.jpg)
+![](https://i.ormos.uk/21/da/21da4835930951146692eb7d6b9710e51e249415c9794079458431607cc60be6.jpg)
 
 Let me end today with a popular question I've gotten: who's this guy?
 
-![](https://media.wizards.com/2018/images/daily/26qvDshAF5.png)
+![](https://i.ormos.uk/9c/59/9c59a5982224eb3956e5705147d4e24c1e0ec8d2fa0fe4a5ecdc8c30c3ffcd48.png)
 
 Art by: [Wesley Burt](https://web.archive.org/web/20181106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 

@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/mtg_bent_card.jpg)
+![](https://i.ormos.uk/55/af/55afec2ff03132ffe7595a4fc05f4ef54c81d9c9c1b5d34269ee9aab5bb1f5a6.jpg)
 
 As the testing counterpart of MTG Mint Card, MTG Bent Card formed as a playful jab at their friends and features representation from three continents and five countries.
 

@@ -68,7 +68,7 @@ Badran started out with a double mulligan, going down to five cards. Badran had 
 
 Badran took another mulligan to start game two. It seemed that luck was not on his side, but he had the first play of the game with a [Carrion Crow](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Crow) on turn three. [Paragon of Open Graves](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paragon+of+Open+Graves) made the Bird a 3/3, shortening Woodall's life expectancy significantly. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Woodall.jpg)
+![](https://i.ormos.uk/45/c5/45c5a41c30a372511b489f9732620c24e04e18209c61d73a4f66a37743d9abcd.jpg)
 
   
 

@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## Overview
 
-![](http://media.wizards.com/2018/events/teamseries/CardhoarderBrazil_Team.jpg)
+![](https://i.ormos.uk/fe/97/fe972256fdfedcb7ac15d6c28cab8367d2100d2b4977e941bed60ef817854e8b.jpg)
 
 Speaking of Cardhoarder, they have two teams in this season's Pro Tour Team Series! This group is looking to keep their members coming back to the Pro Tour regularly, as Hall of Famer Willy Edel and the team work to grow Latin American *Magic*'s presence at the Pro Tour.
 

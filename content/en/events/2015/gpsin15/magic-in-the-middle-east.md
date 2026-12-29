@@ -70,7 +70,7 @@ And with that, Marianne and Olivier opened a store in Dubai and named it Battlez
 
 Since then, the *Magic* community in Dubai has swelled to over 300 players. Olivier judges most events, and has since helped certify 3 more judges.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D2_Dubai.jpg)  
+![](https://i.ormos.uk/18/a3/18a33594f17597873f0e8a3a0b15d05e59dff605e77b9e0e09035a18af4e7f67.jpg)\
 *Olivier Gheysen and Marianne Gladwin have helped nurture a growing *Magic* community in the Middle East.*
 
 "We have a lot of transient people in Dubai, they come to work, and then they move on, so we have a lot of turn over, but we're also still gaining players. There are a wide variety of cultures in Dubai, and they often don't mix, but we've found they do for *Magic*. We had 10 of our local players travel with us to Grand Prix Utrecht, but we've continued on to GP Singapore ourselves for a bit of a vacation."

@@ -138,7 +138,7 @@ In the case of Paradox Engine, what you need to figure out is how you're going t
 
 You could pick any number of things to do here. But I'm going to start with one that looks the most clear to me: mana abilities!
 
-![](http://media.wizards.com/2016/images/daily/BB20161201_Wheel.png)
+![](https://i.ormos.uk/cb/5c/cb5cc89f2867c405070825580f75bb608ee64ee7c38c17588869a44b61958586.png)
 
 Paradox Engine doesn't untap your lands—that'd be a little too easy—but all your other mana producers are still fair game. Creatures and artifacts that make mana are now untapped when you cast a spell—which means if you just hit critical mass on them, you can easily make all your spells free or even have them provide you mana as you cast them!
 

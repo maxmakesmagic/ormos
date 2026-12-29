@@ -66,7 +66,7 @@ Maybe, just maybe, it's all third-ranked Steve Rubin's fault. The hometown Pitts
 
 The story really starts the Monday after Grand Prix Barcelona. Going into Pro Tour *Shadows over Innistrad*, Rubin and Grand Prix Master-–hopeful Brian Braun-Duin were at an impasse. They had tested all the decks in the format they could muster, and didn't like any of them.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt_16_yarn_shenhar.jpg)
+![](https://i.ormos.uk/17/c6/17c643bda2744049c056678f835c2245e8fc3f77dbe00bd89a959202019c6059.jpg)
 
 *Two-time World Champion Shahar Shenhar, Grand Prix Master–hopeful Brian Braun-Duin, and Pro Tour Shadows over Innistrad winner, third-ranked Steve Rubin.*
 
@@ -78,7 +78,7 @@ So, after watching their testing partners split between Bant and Humans for the 
 
 “It was six straight hours of BBD beating me,” Rubin stated. And the rest is Pro Tour history. The deck seemed to solve all the equations they had been puzzling, and as a result, Rubin hoisted the Pro Tour *Shadows over Innistrad* trophy high.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt_16_yarn_soitrophy.jpg)
+![](https://i.ormos.uk/27/21/2721ab27e4e873d8c38b8c469d47d5a54e485cc2bcc167bee25d3723987147ca.jpg)
 
 In one of the strongest, most diverse Top 8s in recent memory, the little deck out of nowhere became the pick that cracked the lock. Steven Rubin won his first Pro Tour, and vaulted himself from the “Best Player Not Enough People Knew” to the “Best Player I Swear I Knew About All Along.” And Green-White Tokens slowly took over the format in the coming months. Until we reached where we are now. 31% of the Top 100 decks are Green-White.
 
@@ -94,7 +94,7 @@ That explains why the Top 100 lists here are 90% White, but why Green-White Toke
 
 For Rubin, it comes down to fluidity. Though the earlier versions of the deck—even his and Braun-Duin's at the Pro Tour—skewed aggressive. But since then, the deck has morphed into a hybrid. It can change role—aggro, control, or midrange—depending on what deck is on the other side of the table. It's through this that the deck has shown its staying power.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt_16_yarn_rubin.jpg)
+![](https://i.ormos.uk/f5/b4/f5b4700886df782ab0dbaef41fd0584fcfa640bce8a3fc345c9df4d7f0773a9b.jpg)
 
 Though the deck has morphed over the course of the format, Rubin qualified, “Mostly, I've just changed how I've played it.” Rubin alluded to the fact that at the Pro Tour, people didn't know how to play around [Archangel Avacyn](https://web.archive.org/web/20160626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) and [Tragic Arrogance](https://web.archive.org/web/20160626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance). So potentially harder match-ups were much easier. Since then, the format has gotten wise to the cards. So rather than play the deck aggressively, play it fluidly; allow it to shift roles.
 

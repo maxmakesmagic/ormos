@@ -37,7 +37,7 @@ archive_source:
   sha256: ba100dde38c26ce802040be06955b74b171e349729c4ea5d79d7ca193ce5de17
 render_recovery: []
 ---
-Activity ID: 1074347 Activity Name: Celebration Facts Activity Group Name: Magic 2012 ![](http://media.wizards.com/images/magic/tcg/products/m14/headers/EN_M14_InsideHeader_CELEBRATION.jpg)
+Activity ID: 1074347 Activity Name: Celebration Facts Activity Group Name: Magic 2012 ![](https://i.ormos.uk/80/ba/80baad2925c3b35370746ee2f0769e99afff8324e1833c7479e42705dfa829a2.jpg)
 
 <table><tbody><tr><td><hr><img src="https://i.ormos.uk/d6/1d/d61d4ff012d895595d8da147e658b261d365554df0d1c8d800037ee277ff71a8.jpg"><h3>September 7th, 2013</h3><table><tbody><tr><td><div><div><img src="https://i.ormos.uk/69/d5/69d56ad790268c3ab95b60eacb7c21330a7da766f6810935c4d361cbe7073bd6.png"><p>Find a Magic Celebration Near You!</p></div><img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png"></div></td></tr></tbody></table><br><hr><p> Discuss on Twitter: <a href="https://twitter.com/#!/search/%23mtgcelebration">#MTGCelebration</a></p></td></tr></tbody></table>
 

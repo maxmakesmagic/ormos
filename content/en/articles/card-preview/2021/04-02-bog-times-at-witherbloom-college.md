@@ -93,7 +93,7 @@ Dina strikes at the core of what Witherbloom mages are capable of: a mastery ove
 
 And if all else fails, represent a lethal attack with that sacrifice ability and go to town. The ecosystem of life and death is all well and good, but sometimes you really just need a big verdant cudgel to get the job done.
 
-![Dina, Soul Steeper](https://media.wizards.com/2021/images/daily/c4rd4r7_Jsdy27dsdD.jpg)
+![Dina, Soul Steeper](https://i.ormos.uk/21/e7/21e786042287c9ba54d799629bc8e31809efbabde5120133117b9ebe942e9e0c.jpg)
 
 Dina, Soul Steeper | Art by: [Chris Rahn](https://web.archive.org/web/20210402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -107,7 +107,7 @@ Choose the ecosystem. Choose Witherbloom.
 
 Thank you all for joining us on this tour and keep a lookout for more of what Witherbloom offers for prospective students across the *Magic* community today.
 
-![Witherbloom Campus](https://media.wizards.com/2021/images/daily/RZ142wupm4.jpg)
+![Witherbloom Campus](https://i.ormos.uk/0f/b4/0fb4edecbef8111478ec51a0f58bd79dadd3a6e6a59cdefc4c7b8ca023c9cb4a.jpg)
 
 Witherbloom Campus | Art by: [Alayna Danner](https://web.archive.org/web/20210402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alayna%20Danner%22%5D)
 

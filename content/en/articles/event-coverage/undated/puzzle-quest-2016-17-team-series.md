@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/puzzlequest.jpg)
+![](https://i.ormos.uk/5a/f9/5af9e8a46c6dcf4528ae85d6e8e8dfbf0baab72ccb16f8cc8866f30902bdf5fd.jpg)
 
 Perhaps the most looked-to team at every Pro Tour, Puzzle Quest boasts one-half of the Pantheon, with many of the greatest minds from Pro Tour history.
 

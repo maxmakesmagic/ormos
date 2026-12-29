@@ -61,7 +61,7 @@ His opponent, Takafumi Nakamura, was not going to go down with a fight. He was p
 
 # Game One
 
- *![](http://media.wizards.com/2015/events/gpkyo15/r9_kakumae.jpg)  
+ *![](https://i.ormos.uk/1b/02/1b02bd4c5dfa0c1fab5715e8c892342279a40df7b31bdf52f58b688c00ce1a27.jpg)\
  Kakumae has his eye on more Pro Points and a spot in the Player Championships.* 
 
 Nakamura's first move of the match was to resolve [Tarmogoyf](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), forcing Kakmuae to assemble the combo before it could kill him. Kakumae's second turn was much more exciting, as he attempted [Show and Tell](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) with the aid of [Lotus Petal](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal).
@@ -89,7 +89,7 @@ Unfazed, Kakumae continued to sculpt his hand with the aid of a second [Ponder](
 
 Kakumae successfully resolved [Defense Grid](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+Grid) on turn three, rendering all of Nakamura's countermagic worthless. [Show and Tell](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) resolved uncontested and when [Emrakul, the Aeons Torn](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) reared it's many ugly ends, Nakamura extended the hand in gracious defeat.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r9_kakumaeVSopp.jpg)  
+![](https://i.ormos.uk/aa/4a/aa4a1f3aec01e3f5039c4bdac4538d869c0888ddc4127ca86dce85aae4021408.jpg)\
 *Nakamura gets annihilated by Emrakul in two swift games.* 
 
 **Teruya Kakumae 2 – Takafumi Nakamura 0** 

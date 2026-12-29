@@ -87,20 +87,20 @@ render_recovery:
 ---
 On November 17, 2023, you'll be able to enter the [*The Lost Caverns of Ixalan*](https://web.archive.org/web/20231101000000/https://magic.wizards.com/en/products/the-lost-caverns-of-ixalan). Journey down into the untold depths below this fan-favorite plane with four Commander decks releasing alongside the set.
 
-![Ahoy Mateys (Blue-Black-Red)](https://media.wizards.com/2023/images/daily/en_NTJoZlNtjyP.png)
+![Ahoy Mateys (Blue-Black-Red)](https://i.ormos.uk/3e/95/3e9590dda9858852f24536f743673ca8525a3bdbd716a72a5e3b32f35cccd95f.png)
 
 Ahoy Mateys (Blue-Black-Red) 
 
-![Blood Rite (White-Black)](https://media.wizards.com/2023/images/daily/en_JBRYmYZLfZU.png)  
+![Blood Rite (White-Black)](https://i.ormos.uk/78/f9/78f9d4f818a9764ce0250c805ace8c6c00fc635569cb7a7dcaf72811ed080a59.png)\
 Blood Rite (White-Black) 
 
  
 
-![Explorers of the Deep (Green-Blue)](https://media.wizards.com/2023/images/daily/en_maBBlhD3ioG.png)
+![Explorers of the Deep (Green-Blue)](https://i.ormos.uk/9d/5c/9d5c4a13d866dc00134632955e1997b38df51c5ef264ebad62a7a236fb8a47f1.png)
 
 Explorers of the Deep (Green-Blue) 
 
-![Veloci-Ramp-Tor (Red-Green-White)](https://media.wizards.com/2023/images/daily/en_M5ARuzqNxBn.png)  
+![Veloci-Ramp-Tor (Red-Green-White)](https://i.ormos.uk/c1/6e/c16ef444a22867bb32401385996a2f513844647c467071290fc132723f8666c9.png)\
 Veloci-Ramp-Tor (Red-Green-White) 
 
  
@@ -123,7 +123,7 @@ Each deck contains the following:
 
 We've got the decklists for these adventure-packed Commander decks below, and you can preorder them now from your [local game store](https://web.archive.org/web/20231101000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/kzrtUOtFm), and elsewhere *Magic* products are sold!
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20231101000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/kzrtUOtFm) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20231101000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/kzrtUOtFm)
 
 ***(Editor's Note: The decklists below pull the newest printing of each card automatically from our card database, including printings which are not in this product. Decklists are not card-for-card product displays but rather interactive lists of the cards included in each deck.)***
 

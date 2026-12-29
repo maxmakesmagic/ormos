@@ -68,11 +68,11 @@ The *Magic* team will be streaming for 24 hours on [twitch.tv/magic](http://twit
 
 All donations that come from this event will directly benefit the Seattle Children's Hospital. You can also check out the [*Magic* team page](https://www.extra-life.org/index.cfm?fuseaction=donorDrive.team&teamID=34673) for more information on the events, who will be participating, and the prizes that you can win! Prizes? Yes! To help raise donations, we'll be giving away uncut premium foil sheets, San Diego Comic-Con exclusives, *Ixalan* booster boxes, deck boxes, and more! Oh, and this exclusive playmat:
 
-![](https://media.wizards.com/2017/images/daily/ML20171009_Playmat.png)
+![](https://i.ormos.uk/15/e9/15e9543e2a5e74b3bc59361231a4912126b958c1cbe08551fdb88e25e60f925e.png)
 
 You can also [visit our friends at MTGProshop](https://mtgproshop.com/) to purchase an exclusive Extra Life shirt, all proceeds from which go directly to Extra Life. The shirt is available in men's and women's styles.
 
-![](https://media.wizards.com/2017/images/daily/ML20171009_shirt.png)
+![](https://i.ormos.uk/ec/c6/ecc611f42baac29482e3d75b62d1198007d97dbbe4794bfdedae298437341bb2.png)
 
 The *Dungeons & Dragons* team will also host a [global livestream event](https://go.twitch.tv/dnd) for Extra Life on November 4.
 

@@ -67,7 +67,7 @@ Currently sitting at 31 Pro Points, he is all locked up for Gold next year but s
 
 A couple of years back, he failed to make the ballot, possibly because his resume was not as impressive as the eventual inductees (Paulo Vitor Dama de Rosa, Masashi Oiso and Kenji Tsumura) but since then, he has added two more Pro Tour Top 8s in Year 2013 alone. This bumped him up to five Pro Tour Top 8s, a feat only 23 other players have matched or surpassed, and almost all of them are Hall of Famers already. Suddenly, seven Grand Prix Top 8s and two wins seems like icing on the cake. Let's just say it wouldn't surprise anyone if he was a hot favorite.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/makihito.JPG)
+![](https://i.ormos.uk/75/08/75084e878fe3e751410024330a7053ace14b2a5f18d9abd63527c3bdd9eba6fc.jpg)
 
 *Makihito Mihara speaks about his plans for the remaining half of the season.* 
 

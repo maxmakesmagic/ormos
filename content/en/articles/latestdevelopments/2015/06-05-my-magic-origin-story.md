@@ -71,7 +71,7 @@ Like many other players, my first interaction with *Magic* was in middle school,
 
 I talk to a lot of other players who also began in *Revised*, which I have a theory about. It was the first set that could be said to be readily available for any reasonable amount of time, and I believe a ton of people who learned the game over the summer returned to school and found new opponents. Many of the people who started here may not have become serious players for long, or may have even come back to the game years or a decade-plus later, I think for people in their early 30s and onwards, *Revised* was a huge starting point.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ShivanDragon.jpg)
+![](https://i.ormos.uk/83/79/8379c61758bb8e3b62f3ce415a3b337f9c47a2bfcb0b1e05bae69dfae6f49379.jpg)
 
 [Shivan Dragon](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) | Art by [Donato Giancola](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Donato+Giancola%22%5d)
 
@@ -107,7 +107,7 @@ Both design and development understand the importance of discovery. I think that
 
 Looking back on it, the tools we have to teach *Magic* today—such as *Duels of the Planeswalkers*—are just leagues better than what existed in 1994. I remember trying to read the rule books, getting confused, and inevitably going with the guidance of the person who was the most sure. Templating on cards was spotty at best, and this led to a lot of my earliest *Magic* games only vaguely resembling the way the designers intended *Magic* be played.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GiantGrowth.jpg)
+![](https://i.ormos.uk/ba/de/badeee1aac9d6c5fe73374129f19648e226f242db25aea327f46c8f005fdac2e.jpg)
 
 [Giant Growth](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) | Art by [Matt Cavotta](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Cavotta%22%5d)
 

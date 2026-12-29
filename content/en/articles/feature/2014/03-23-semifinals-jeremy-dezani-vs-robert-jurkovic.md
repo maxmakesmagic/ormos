@@ -89,7 +89,7 @@ The following turn, Dezani went in with [Marshmist Titan](https://web.archive.or
 
 [Pheres-Band Tromper](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper) blocked the Titan, but a [Feral Invocation](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) from Jurkovič's hand made sure that Dezani would not win this particular fight. When the French tried to start some shenanigans with [Keepsake Gorgon](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keepsake+Gorgon), Jurkovič had the perfect answer in [Retraction Helix](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix)! 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/03-hypnotist.jpg)  
+![](https://i.ormos.uk/b5/7f/b57f65b3933a8abd3ecb1003992ee8e2f058496a80505219e16a7aba29fa27f1.jpg)\
  *Jurkovič now had perfect control over this game.* 
 
   

@@ -61,7 +61,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/2014/events/gpott14/t8maynard.JPG)
+![](https://i.ormos.uk/58/80/5880da7e93e65a72fce938d4381fbb01c542a189f227e5904f3f6ddd98c4018b.jpg)
 
 ### Pascal Maynard
 
@@ -90,7 +90,7 @@ render_recovery: []
  Shahar Shenhar
 
   
-![](http://media.wizards.com/2014/events/gpott14/t8shenhar.JPG)
+![](https://i.ormos.uk/05/3f/053f502aee498570d31a33a36c57233b37e2d2bc529d72024687f87db2ff4935.jpg)
 
 ### Shahar Shenhar
 
@@ -119,7 +119,7 @@ render_recovery: []
  ME!
 
   
-![](http://media.wizards.com/2014/events/gpott14/t8allegrucci.JPG)
+![](https://i.ormos.uk/32/99/3299c48a309b055b2e1098f22ef0f7be764b550616d86c1bf76657c99355120c.jpg)
 
 ### Xavier Allegucci
 
@@ -148,7 +148,7 @@ render_recovery: []
  Shaun McLaren
 
   
-![](http://media.wizards.com/2014/events/gpott14/t8oliver.JPG)
+![](https://i.ormos.uk/40/61/40614ee2344941abf899de7ba857b9f889917bf2eb199fcad0305cd6a36b4f29.jpg)
 
 ### Neal Oliver
 
@@ -177,7 +177,7 @@ render_recovery: []
  Owen Turtenwald
 
   
-![](http://media.wizards.com/2014/events/gpott14/t8manfield.JPG)
+![](https://i.ormos.uk/7f/94/7f94ba639099eab192e08b0636041b3f64e367ec09edf799c42109fe6bfde19f.jpg)
 
 ### Seth Manfield
 
@@ -206,7 +206,7 @@ render_recovery: []
  William Jensen
 
   
-![](http://media.wizards.com/2014/events/gpott14/t8black.JPG)
+![](https://i.ormos.uk/07/9e/079e1cdf4c6d77e8ac7054b5664ac1371dc366cc6f7c4fc2a7981611de5ba86a.jpg)
 
 ### Sam Black
 
@@ -235,7 +235,7 @@ render_recovery: []
  I get to pick? Me! More likely? Someone Else.
 
   
-![](http://media.wizards.com/2014/events/gpott14/t8%20Buchanan.JPG)
+![](https://i.ormos.uk/e0/ab/e0ab2ea702f136bf7632ba7039d3d94bcbd015c04ef26b2b1c149ab216f3fa85.jpg)
 
 ### Jessica Buchanan
 
@@ -264,7 +264,7 @@ render_recovery: []
  Shaun McLaren
 
   
-![](http://media.wizards.com/2014/events/gpott14/t8siow.JPG)
+![](https://i.ormos.uk/3f/0f/3f0f22799b30848f847b46741a19171808d42a395dcfebb04eecaff32e51e648.jpg)
 
 ### Lucas Siow
 

@@ -55,10 +55,10 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 This week, there were two new wallpapers added to the Mirrodin Site. On the Mirran side, Melira makes an appearance in the Forest.
 
-![](http://media.wizards.com/images/magic/daily/activity/da450_ed98qjb1pk_1.jpg) 
+![](https://i.ormos.uk/9e/e0/9ee0893233e2b5d27aa08d638acec3d3e8a8011b5ded90aefb1382e7016ddb69.jpg)
 
   
 
 And over on the Phyrexian side, a Phyrexian Metamorph has been sighted.
 
-![](http://media.wizards.com/images/magic/daily/activity/da450_ed98qjb1pk_2.jpg)
+![](https://i.ormos.uk/32/7d/327dda7b10983563801a23eb1eec032a3b88775a9f918c0d800737345978ef71.jpg)

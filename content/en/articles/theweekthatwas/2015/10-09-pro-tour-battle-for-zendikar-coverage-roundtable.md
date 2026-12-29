@@ -75,7 +75,7 @@ The professional *Magic* community is converging on the state of Wisconsin. This
 
 Joining me for the discussion were Pro Tour Hall of Famer Randy Buehler; your resource for Limited Information, Marshall Sutcliffe; Walking the Planes frontman, Nate Holt; sideline reporter Tim Willoughby; Pro Tour Champion Jacob Van Lunen; the commanding Adam Styborski; and the inimitable Richard Hagon.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151009_Roundtable_Collage_.png)
+![](https://i.ormos.uk/15/c2/15c2f89f3b69d309f553da298136fe64fadd0874f631611c3ef8e8b98af42fc7.png)
 
 *From left: Randy Buehler, Marshall Sutcliffe, Nate Holt, Tim Willoughby, Jacob Van Lunen, Adam Styborski, and Richard Hagon*
 
@@ -178,7 +178,7 @@ Last week I wrote about some of the teams testing for this event and left the do
 
 **Team Dex Protection**
 
-![](http://media.wizards.com/2015/images/daily/2015_edel_newinlineA.png)
+![](https://i.ormos.uk/77/d8/77d8b31419d7acdfffb2f59dccec96637120300512efd3c69a135ea2de8c8253.png)
 
 *Willy Edel*
 
@@ -218,7 +218,7 @@ I will be catching up with Oliver Tomajko on the eve of his Pro Tour debut in ne
 
 # September Player of the Month: Zac Elsik
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151009_Elsik.jpg)
+![](https://i.ormos.uk/34/64/34640bb740b363ed4424772fef7a9e6beba61825b5d16a44a72ef7f1f8d03e43.jpg)
 
 *Zac Elsik*
 

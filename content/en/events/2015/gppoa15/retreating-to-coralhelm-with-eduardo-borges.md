@@ -69,7 +69,7 @@ Just a couple of days ago, Melissa DeTora put a Legacy deck in the spotlight, a 
 
 There has also been a lot of talk about it being “a thing” in Modern, but nobody has quite proven it yet. Nobody, except Eduardo Borges, who brought his design through to strong finish here at Porto Alegre. Along with fellow teammate Rafael Toro, both Porto Alegre locals are currently competing in Day 2, hoping to break into the Top 8.
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_dt_borges-toro.jpg)  
+![](https://i.ormos.uk/7f/89/7f89c437e7fbdb4cc823e3593a250ffecb69631a44b6a678142f774eb4084fea.jpg)\
 *Eduardo Borges (left) and Raphael Toro (right) shows of the namesake cards of their Reliquary Retreat deck!* 
 
 # The Unknown Innovator

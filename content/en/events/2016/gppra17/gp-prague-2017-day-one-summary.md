@@ -66,7 +66,7 @@ Yesterday around noon, one of the venue’s catering stands caught fire. "To get
 
 Milis praised everyone for their calm and apt behavior in the face of a potentially dangerous situation. "The players followed the instructions from staff members and judges, and I would like to thank everyone who was there for doing what they had to do to get everyone to safety." Reddit user DepalaIsMyCopilot agreed: "Shout out to the judges for their amazing work of getting everybody out without any panic."
 
-![](http://media.wizards.com/2017/events/gppra17/The-damage-from-yesterday%27s-fire-was-substantial.jpg)  
+![](https://i.ormos.uk/b5/69/b569f807484142ca0b1f17e3b4eaf5beb5b7284fb7d09de97b6682e6a8ca582a.jpg)\
  The damage from yesterday's fire
 
 As a result of the fire, the main event hall had to close down, and all Friday events were cancelled. "After we got everyone to safety, our second goal was to try and allow the event to continue with as little inconvenience to the players as possible," Milis explained. “We found a solution by hosting the main event in a different hall." Indeed, the event started as [announced](https://tournamentcenter.eu/en/magic-gathering/articles/grand-prix-prague-main-event-will-continue-scheduled) at 9:00 a.m. on Saturday. Kudos to the event staff and judges who got everything set up in the neighboring hall overnight!
@@ -79,7 +79,7 @@ The player list of the main event featured an abundance of pros, many of whom fl
 
 Many of the pros in attendance came together with their team mates of the Pro Tour Team Series, a new program that would debut at Pro Tour *Aether Revolt*. More information and team rosters can be found [here](/en/articles/organized-play/2017/01-26-201617-pro-tour-team-series-rosters), but players already felt the hype. Although good performances at Grand Prix events do not count for the Pro Tour Team Series, seven teams still sent full rosters to Prague: Almost Finnished, ChannelFireball Ice, Dex Army, Ligamagic, EUreka, MTG Mind Card, and MTG Bent Card.
 
-![](http://media.wizards.com/2017/events/gppra17/Team-CFB-Ice.jpg)  
+![](https://i.ormos.uk/b0/fd/b0fdf463f23ac8e0a016fa17868c80ef3e35740e79c3a7c576b743aebaceca7f.jpg)\
 *From left to right: (11) Mike Sigrist, (14) Joel Larsson, (8) Paulo Vitor Damo Da Rosa, (10) Ondřej Stráský, Ben Stark, Eric Froehlich.*
 
 Team ChannelFireball Ice rented out a small pension in Prague last week to prepare together for the upcoming Pro Tour, and they were using the Grand Prix as an opportunity to flex their Limited muscles. Hall of Fame members Paulo Vitor Damo Da Rosa and Eric Froehlich shared the best record of their team, with both ending the day at 8-1.
@@ -90,14 +90,14 @@ At every Sealed Deck tournament, you can hear excited gasps as people show off t
 
 But the prize for most impressive Sealed pool of the day went to Englishman Steve Bains. His Sealed Deck came with [Smuggler's Copter](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter), [Nissa, Vital Force](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vital+Force), [Rishkar, Peema Renegade](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishkar%2C+Peema+Renegade), [Yahenni, Undying Partisan](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yahenni%2C+Undying+Partisan), [Hangarback Walker](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker), and two [Lifecrafter's Bestiary](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifecrafter%27s+Bestiary), which is already impressive enough, but it didn't stop at the rares, mythics, or Masterpieces. His creature base was rock-solid with multiple [Scrounging Bandar](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrounging+Bandar)s, [Thriving Rhino](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thriving+Rhino)s, and [Peema Outrider](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peema+Outrider)s, and he even had two [Winding Constrictor](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) and two [Ridgescale Tusker](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridgescale+Tusker) for a devastating combo.
 
-![](http://media.wizards.com/2017/events/gppra17/The-Deck-registered-by-Steve-Bains.jpg)  
+![](https://i.ormos.uk/93/4f/934f7085050d79a3119b5f47a464d27128cadaf8ec001f199a6d0aca35162202.jpg)\
 *The Deck registered by Steve Bains: good deck or greatest deck?*
 
 "The pool was so bonkers, it was unreal," Bains said. "It's the best pool I've ever opened in my life. I even left [Longtusk Cub](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) and [Renegade Freighter](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Freighter) in my sideboard because I didn't know what else to cut. I was spoiled for choice."
 
 Still, even with good pools there are difficult deck construction decisions to make, and Bains admitted that he had misbuilt the pool by several cards. He told me, for example, that he should have focused on a more consistent mana base, given that his card quality was already so high. He had been boarding out [Gifted Aetherborn](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifted+Aetherborn) and adding a Swamp every game.
 
-![](http://media.wizards.com/2017/events/gppra17/Steve-Bains.jpg)  
+![](https://i.ormos.uk/5b/ea/5bea18f6d2450c587be62e6e2f2de8640b51bff58629fa8073c9b40046f50659.jpg)\
 *Steve Bains.*
 
 Bairns lost early on to a team member with too many fliers, which his deck was weak to, but he kept winning afterward and ended the day at 8-1. If you want to see his deck in action: His Round 7 match was featured on the twitch.tv/magic stream. “We saw Smuggler’s Copter, we saw Nissa, we saw counters being multiplied—it was like a Constructed deck," commentator Simon Goertzen remarked afterward.
@@ -106,7 +106,7 @@ Bairns lost early on to a team member with too many fliers, which his deck was w
 
 Seven players reached the end of Day One with undefeated 9-0 records. None of the pros with three byes got there, making it an even more impressive accomplishment of the players who did go undefeated.
 
-![](http://media.wizards.com/2017/events/gppra17/The-first-group-of-9-0s.jpg)  
+![](https://i.ormos.uk/d5/bb/d5bbaeec97b13d33e3c1138125118e6bca78fb039071d5db160fcc1bc1a12cb3.jpg)\
 *Left to right: Michael Meier, Dominik Konieczny, Ryan Sandrin*
 
 Up first on the list is Michael Meier, a 26-year-old player from Switzerland. The highlight of his deck was [Aethersphere Harvester](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester), which he could fetch with [Trophy Mage](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trophy+Mage). “I had it almost every game," he said.
@@ -115,7 +115,7 @@ Dominik Konieczny, a 31-year-old player from Poland, found his 9-0 success today
 
 Next up is Ryan Sandrin, a 20-year-old player from Toronto, Canada, who will also compete at Pro Tour Aether Revolt next week. The standout card of his white-green deck was [Wildest Dreams](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildest+Dreams). “My card quality wasn’t very high, but getting back my removal spells for a second use helped me battle my opponents’ rares," he said.
 
-![](http://media.wizards.com/2017/events/gppra17/The-second-group-of-9-0s.jpg)  
+![](https://i.ormos.uk/22/ec/22ecfca7d2ba48edfa89906dfdd9a6166cc110272b74cd246655f2fe0d19c97d.jpg)\
 *Left to right: Tamas Horvath, Eli Gammaitoni, Haokang Wang, Andrea Bignami*
 
 36-year-old Tamas Horvath from Budapest, Hungary, arguably had to overcome the toughest opposition in Round 9, when he faced Gold Level pro Grzegorz Kowalski. But between his haste-granting [Spontaneous Artist](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spontaneous+Artist) and his [Invigorated Rampage](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorated+Rampage) he found a line which led to victory after all. "I had only one chance. I chump blocked and kept the combat trick. That was the hardest play I had to make all day," said Horvath.

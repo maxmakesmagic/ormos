@@ -76,5 +76,5 @@ But he knows one thing: *Magic* is the reason he has been given the chance to sp
 
 "We want people to know Dustin and people like him. It's just me and Dustin now, and I look to him for emotional guidance, and he's almost always good. As long as he's good then I'm good, and *Magic* keeps him good."
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181110-029.jpg)  
+![](https://i.ormos.uk/fb/d3/fbd31f8d057bc4a97c1c64b24da7a0dad1eee651f6af3c130607ef027f582b41.jpg)\
 *Dustin Wade Roberson (left) and his father Vance Morgan*

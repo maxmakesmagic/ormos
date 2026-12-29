@@ -97,7 +97,7 @@ One example of this is [Prized Amalgam](https://web.archive.org/web/201607080000
 
 The next thing I want to mention is anti-synergy. Believe it or not, there is some anti-synergy present in Blue-Black Zombies, and it's mostly in the form of [Risen Executioner](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Risen+Executioner). Getting an Executioner in your graveyard early with [Jace, Vryn's Prodigy](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) or [Screeching Skaab](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Skaab) is *awesome*, but the problem is that the later the game goes, the less likely it is that you can get your [Risen Executioner](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Risen+Executioner) into play. It costs one more mana to return for each other creature in your graveyard. Creatures will be dying left and right, cards will get discarded and milled, and it won't be uncommon to have a handful of creatures in your graveyard. Even with just three other creatures in your graveyard, [Risen Executioner](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Risen+Executioner) will cost seven, and it's not even worth returning at that point.
 
-![](http://media.wizards.com/2016/images/daily/8cufqahyVm.png)
+![](https://i.ormos.uk/07/ed/07ed8f0701889a4ec41b54237dce001db12f29d901406265f0c76a25930a71bf.png)
 
 # Not Enough Disruption
 

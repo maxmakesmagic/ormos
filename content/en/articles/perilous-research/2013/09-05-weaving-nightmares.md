@@ -269,12 +269,12 @@ Knowledge is Power!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros) 
+[![](https://i.ormos.uk/18/f5/18f52ef2554fdb34287a19560a100b834233667bf3758320f81b0c4fe4803b12.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/dc/ea/dcea57a3302af9bc26084178e0203cc27eaa7475c09614b8e6aadff81e8dfccf.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

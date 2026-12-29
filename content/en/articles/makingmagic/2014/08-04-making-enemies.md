@@ -166,7 +166,7 @@ The earliest version of Nicol looked like this:
 
 His first ability was basically the spell [Recoil](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoil). His second ability was a kill spell without any restriction. His third ability was a riff off of his *Legends* card. Just like the legendary creature, he deals 7 and makes the player discard his or her hand. The sacrifice of seven permanents was added to just make it feel even more evil.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_nicolbolasplaneswalker.jpg)
+![](https://i.ormos.uk/27/ae/27aeee0f638fa7479f3d94d08102f792f19ec6eb8bad8f2e2d844521da0cfb18.jpg)
 
 [Nicol Bolas, Planeswalker](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) | Art by [D. Alexander Gregory](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22D.%20Alexander%20Gregory%22%5D)
 
@@ -188,7 +188,7 @@ The key to making this work was to figure out the overlap between white's philos
 
 One of the cards I made took the idea that I improve my creatures by taking something from your creatures. I felt this had a strong white feel, as the creature was looking out for it own but doing so in a way that still felt very Phyrexian. Bill liked the sample cards and we were allowed to proceed.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_rout.jpg)
+![](https://i.ormos.uk/cf/82/cf82ebb371c192b02258d0032ca753fbf2886eedefc60b62eddcb6bc0cb307ae.jpg)
 
 [Rout](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rout) | Art by [Igor Kieryluk](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor%20Kieryluk%22%5D)
 

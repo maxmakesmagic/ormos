@@ -84,7 +84,7 @@ The top of the curve is the powerful [Reality Smasher](https://web.archive.org/w
 
 Green-White Tokens was a popular archetype after [Pro Tour *Battle for Zendikar*](/en/articles/event-coverage/undated/pro-tour-battle-for-zendikar), but it has fallen out of favor recently. I think it is sure to make a comeback with *Oath of the Gatewatch*, given the new tools we have access to. The first card I'd like to discuss is [Oath of Gideon](https://web.archive.org/web/20160115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Gideon). While it may look like a weak [Raise the Alarm](https://web.archive.org/web/20160115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm), keep in mind that it curves nicely into [Gideon, Ally of Zendikar](https://web.archive.org/web/20160115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar). A turn-three Oath followed by a turn-four Gideon lets you create an emblem while keeping Gideon around for later.
 
-![](http://media.wizards.com/2016/images/daily/TD20160115-We-Found-Love.png)
+![](https://i.ormos.uk/a2/75/a275dbfa6bf396d65d444ef13df2a78d7dcf7dc1769d176245df41563b388991.png)
 
 *Gideon helps those who need help. Gideon needs help. Ergo, Gideon helps Gideon.*
 
@@ -94,7 +94,7 @@ Green-White Tokens was a popular archetype after [Pro Tour *Battle for Zendikar*
 
 If red is your thing, then *Oath of the Gatewatch* has plenty of cards for you. [Oath of Chandra](https://web.archive.org/web/20160115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Chandra) is a card I really like a lot and, although on the surface it looks like a rare burn spell that only hits creatures, it actually does so much more than that. The most obvious synergy it has is with [Chandra, Fire of Kaladesh](https://web.archive.org/web/20160115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Fire+of+Kaladesh) from *Magic Origins*. Together they can deal 7 damage to the opponent in a single turn.
 
-![](http://media.wizards.com/2016/images/daily/TD20160115-We-Found-Chandra.png)
+![](https://i.ormos.uk/3f/e7/3fe7b6eb76d67b62a9bac74cf835755e06f44aa98889a29ee5bfd8bef9419375.png)
 
 *Chandra burns things that need burning. All of the things need burning. Ergo, Chandra burns all of the things.*
 
@@ -106,7 +106,7 @@ Another card that should heavily influence Standard is [Kalitas, Traitor of Ghet
 
 Think about it: if you have a Kalitas in play and use a removal spell on your opponent's creature, you get a 2/2 Zombie. If your opponent plays a [Fleshbag Marauder](https://web.archive.org/web/20160115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder), they lose a creature and you get a 2/2 Zombie. If you cast a [Languish](https://web.archive.org/web/20160115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), you get a 2/2 Zombie for each of your opponent's creatures that die. Kalitas is a nightmare against decks that play creatures.
 
-![](http://media.wizards.com/2016/images/daily/TD20160115-Kalitas-Titan.png)
+![](https://i.ormos.uk/f3/1f/f31f9d6389e10edfd8a4b0cb859f0e1aa09b6622e89e19ddf13406eb46419845.png)
 
 *I get a Zombie! And I get a Zombie. And I get a Zombie! And I get a Zombie!*
 

@@ -81,7 +81,7 @@ While building decks from scratch around one thing is something I'll certainly b
 
 What exactly do I mean? Let me take you through the core three steps of this process. Read on!
 
-![](http://media.wizards.com/2015/images/daily/cardart_RampantGrowth.jpg)
+![](https://i.ormos.uk/99/4b/994b0a0a682693f19fababe8ded9b0a45c76a9611d9f4b428958c619d75bb7ea.jpg)
 
 [Rampant Growth](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) | Art by [Steven Belledin](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven%20Belledin%22%5d)
 

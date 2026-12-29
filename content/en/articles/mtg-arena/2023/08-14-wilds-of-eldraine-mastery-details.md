@@ -67,7 +67,7 @@ render_recovery: []
 
 ## THE *WILDS OF ELDRAINE* MASTERY PASS
 
-![It's time to enter the wilds! Complete epic quests to earn packs, sleeves, and more as you explore all the dangers and wonders of the Mastery Track](https://media.wizards.com/2023/images/daily/WOE_mastery.jpg) 
+![It's time to enter the wilds! Complete epic quests to earn packs, sleeves, and more as you explore all the dangers and wonders of the Mastery Track](https://i.ormos.uk/96/96/969617546cc2d14005bf8f3b070f408eb04ba98b885d5282fd3b7fd31f0cab4f.jpg)
 
 ### AVATARS
 

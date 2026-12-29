@@ -61,7 +61,7 @@ render_recovery:
 ---
 Bruno Martinez Pereira Dias, better known as Bruno\_Overlord on *Magic Online*, is a well-known Brazilian *Magic* player. A restauranteur from Rio de Janeiro, Dias' claim to fame was a MOCS win in 2013, qualifying him for the *Magic Online* Championship.
 
-![](http://media.wizards.com/2015/events/gpsao15/Bruno-Dias.jpg)  
+![](https://i.ormos.uk/30/f3/30f34c3ac68025c6a4e1e289fef9494cf17a50a45b11eaf2e1f37a2d35730646.jpg)\
 *Bruno Dias showing off his Red Green Midrange deck!* 
 
 He is well prepared for what may come his way, armed with a product that has been carefully sanded after hours and hours of practice. "I must have made around 35 QP with this deck in the past two weeks. I think I have a good deck for this tournament."

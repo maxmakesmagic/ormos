@@ -96,7 +96,7 @@ She considers this for a moment, then she stoops over and lifts the edge of my b
 
 "Ambrellin," I say, my voice tipping right up to the threshold of politeness and into aggravation. "I appreciate your generosity of taking me into your home, but do you really think I'd be able to fit a half-grown wurm under my bed?"
 
-![](https://media.wizards.com/2018/images/daily/slql3yWHIo.png)
+![](https://i.ormos.uk/c6/ee/c6ee0ec944a63a1e7102464326983eb4468538f1b92529e600f566d505dc365d.png)
 
 Art by: [Wesley Burt](https://web.archive.org/web/20181115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -124,7 +124,7 @@ The thug shrugs. "A little knife like that won't get you far in a place like thi
 
 But he's too focused on my pocket to reply. I turn and walk quickly, crossing the street, but he follows. I slip my hand into my vest, pull a leather satchel full of bramble seeds out, and drop a handful at my feet. When the thug steps over them seconds later, I call upon the magic infused through all things, force the spell behind me, and turn to watch as thorny vines erupt from the sidewalk, entangling my pursuer in their scratchy embrace.
 
-![Portcullis Vine](https://media.wizards.com/2018/images/daily/cardart_GRN_Portcullis-Vine.jpg)
+![Portcullis Vine](https://i.ormos.uk/49/ec/49ec918f34986b4eda8303687d26525c388c2bb11a16f9f7ab2fbe0c12956343.jpg)
 
 [Portcullis Vine](https://web.archive.org/web/20181115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Portcullis+Vine) | Art by: [James Paick](https://web.archive.org/web/20181115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22James%20Paick%22%5D)
 
@@ -186,7 +186,7 @@ She raises an eyebrow. "Can I trust you to bring it back?"
 
 The Selesnyan forests welcome me home, and as the peaceful sounds of nature penetrate my mind, the heaviness of the Orzhov Syndicate eases out of my muscles. My shoulders relax, my fists unclench. Evening services are already in full swing, and I pass several shamans calling upon the power of faithful congregants to enchant a series of stone signets etched with the blessed symbol of the Conclave.
 
-![Temple Garden](https://media.wizards.com/2018/images/daily/cardart_GRN_Temple-Garden.jpg)
+![Temple Garden](https://i.ormos.uk/82/c9/82c971fa66788d1fd253d383ce5608c94a3d292103e72931def8b0909ab95d2c.jpg)
 
 [Temple Garden](https://web.archive.org/web/20181115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden) | Art by: [Titus Lunter](https://web.archive.org/web/20181115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Titus+Lunter%22%5d)
 
@@ -266,7 +266,7 @@ Savaryn exchanges an anxious look with Ambrellin. After a long, thoughtful momen
 
 "Moving!" I shout. I bite my tongue and try to be a good Selesnyan, ignoring the pain tearing through my heart, and instead, nurturing the tranquility within me. "I mean, moving. Of course. That would definitely be more convenient for you." I smile so hard, I feel like my teeth are about to shatter. Finally, I just can't take anymore, and I storm off to my room.
 
-![Pause for Reflection](https://media.wizards.com/2018/images/daily/cardart_GRN_Pause-for-Reflection.jpg)
+![Pause for Reflection](https://i.ormos.uk/1a/84/1a84eae91519604a5bf5ef0980170e2f1dec327d231688883147911146af0e7d.jpg)
 
 [Pause for Reflection](https://web.archive.org/web/20181115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pause+for+Reflection) | Art by: [Alayna Danner](https://web.archive.org/web/20181115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alayna%20Danner%22%5D)
 
@@ -316,7 +316,7 @@ We're nearing the site of the collapsed basilica, but the wurm is drifting back 
 
 "The Basilica of the Opportune dates back thousands of years, and the catacombs are even older," she says, looking around, lost in awe. "Some of these urns could be nearly—" Her eyes catch on something at the far end of the chamber. She starts walking toward it, then hastens her step. We follow.
 
-![Swamp](https://media.wizards.com/2018/images/daily/cardart_RTR_Swamp.png)
+![Swamp](https://i.ormos.uk/b8/7b/b87bfaf99dcf2ba5d6174a6366b078c0c806b0ab3ac81f0c31cd8c46e0c9c999.png)
 
 [Swamp](https://web.archive.org/web/20181115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=289317) | Art by: [John Avon](https://web.archive.org/web/20181115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22John%20Avon%22%5D)
 
@@ -364,7 +364,7 @@ The good feelings slam to the recesses of my mind when I get to the bottom of th
 
 At the center of the chamber sits a circular stone machine with a large lever protruding out at chest height, something like an antiquated mill, with similar markings as Bazda's artifact. Definitely the Izzet technology Ambrellin was talking about. Copper coins lay in piles around the machine. A stout man with the undeniable look of desperation in his eyes orchestrates the workers. He's dressed in white robes with black cording, though the dust has rendered his outfit into shades of gray. An Orzhov pontiff, if I remember their rankings right. There's an old leather-bound tome hanging from a worn strap slung over his shoulder, and an impish thrull follows him around, practically his shadow.
 
-![High Priest of Penance](https://media.wizards.com/2018/images/daily/cardart_GTC_High-Priest-of-Penance.jpg)
+![High Priest of Penance](https://i.ormos.uk/59/7e/597ec7487f1d92d7297f450334ad0b32324b816b2be79c7685e4ca40f7b51cf0.jpg)
 
 [High Priest of Penance](https://web.archive.org/web/20181115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Priest+of+Penance) | Art by: [Mark Zug](https://web.archive.org/web/20181115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mark%20Zug%22%5D)
 
@@ -408,7 +408,7 @@ The spirits seem to forget that living people need breaks, and they pile up buck
 
 She looks around, then speaks with a voice so soft and scratchy, it turns my skin to gooseflesh. "It mints gold coins out of copper, some Izzet invention that was stolen by Master's great-grandfather twelve generations back. He used it to amass a great wealth that launched him into a position with the elite, the family's dirty little secret."
 
-![Izzet Locket](https://media.wizards.com/2018/images/daily/cardart_GRN_Izzet-Locket.jpg)
+![Izzet Locket](https://i.ormos.uk/e6/48/e648eb4da77856279b852cb046a5d284c7ad293580eb02750061a7211f523777.jpg)
 
 [Izzet Locket](https://web.archive.org/web/20181115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Locket) | Art by: [Dmitry Burmak](https://web.archive.org/web/20181115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dmitry%20Burmak%22%5D)
 
@@ -480,7 +480,7 @@ The first thing I'd asked of Bazda's mother was that she fetch the pontiff and t
 
 The second thing I'd asked was to borrow her bucket of wurm saliva. I'd rubbed it upon my entire body. The experience, I can't say that it was a positive one, but it gave me a nice tacky coating for gravel to stick to. After two applications, I looked as much like a stone statue as any of the others lining the walls. I struck a pose, then waited.
 
-![Overgrown Tomb](https://media.wizards.com/2018/images/daily/cardart_GRN_Overgrown-Tomb.jpg)
+![Overgrown Tomb](https://i.ormos.uk/01/8c/018ce8181632cbd69027314775f60454bd68c8013e4094d466f42da1270fd920.jpg)
 
 [Overgrown Tomb](https://web.archive.org/web/20181115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb) | Art by: [Yeong-Hao Han](https://web.archive.org/web/20181115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yeong-Hao%20Han%22%5D)
 
@@ -534,7 +534,7 @@ We all climb upon the wurm and hold on tightly. I pat the wurm and speak softly 
 
 I lean forward, taking my time like I'm training a hatchling, even though time is the one thing I'm short on. She moves forward, gains some confidence, and trust starts to build. She wurms her way up the gap to the catacomb where we'd entered, and by the time we've reached the other end of the chamber, she's moving at a steady clip. "It's time. Start your spells," I say and pull back, directing the wurm to jump toward the ceiling. Healing spells encompass the five of us, the others meditating with all their might as I steer. The heat hits my face, burns, but I hold steady, and finally, the curtain of molten lava parts, and the cool of the night soothes away our wounds. Never in my life would I have thought to be so glad to be breathing the sooty air of the Orzhov Syndicate.
 
-![Flower // Flourish](https://media.wizards.com/2018/images/daily/cardart_GRN_Flower.jpg)
+![Flower // Flourish](https://i.ormos.uk/66/e4/66e4c42a1db00bbf992d68ae4318330617a7f9ca092ded58fbc1c66e084dc8de.jpg)
 
 [Flower // Flourish](https://web.archive.org/web/20181115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flower+%2F%2F+Flourish) | Art by: [Dmitry Burmak](https://web.archive.org/web/20181115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dmitry%20Burmak%22%5D)
 

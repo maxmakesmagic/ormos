@@ -160,7 +160,7 @@ The next story takes us back to August of 1999 and the supplemental set *Unglued
 
 This card was called B.F.M. (Big Furry Monster) and was so big that it didn't fit on one card. You had to get both cards in your hand and only then could you cast it. The two cards would then go together to make a giant card on the battlefield. A year later, I was working on *Unglued 2* (a set that would never get released—you can read about it [here](/en/articles/makingmagic/2013/08-12-un-seen) and [here](/en/articles/makingmagic/2014/11-11-un-seen-2-electric-bugaloo)). I decided if players enjoyed a card so big that it took two cards to make up a single *Magic* card, what if we went in the opposite directions and made *Magic* cards so small that two of them fit on a single card? I referred to them as split cards.
 
-![](http://media.wizards.com/2016/images/daily/MM20160613_AB-playtest.png)
+![](https://i.ormos.uk/68/49/6849f656eaa3eed0ddee3528f91eda4a2d1627d241d3bd7f3d50a583424236a5.png)
 
 *Unglued 2* got put on hiatus, and the split cards seemed like they were destined to be forgotten, but a year later I was working on the design of *Invasion* and it dawned on me that the multicolor block would be a great place to premiere split cards. I showed them to Bill Rose, the lead designer of *Invasion*, and he liked them so much he put them in the set. I also showed them to Richard Garfield, and he too thought they were interesting. Other than Bill and Richard, though, no one else in the entire company liked them.
 
@@ -196,7 +196,7 @@ My metaphor for this lesson is frozen peas. You see, I'm not a particularly good
 
 I think many game designers treat new game components like I treat peas. You're never sure if there's enough, so you keep sticking more in. Then, in the end, you have too much and it causes problems. You create extra complexity for your players. You muddy the message of your game. You waste resources you could use later.
 
-![](http://media.wizards.com/2016/images/daily/MM20160613_peas.jpg)
+![](https://i.ormos.uk/bc/f9/bcf98fde01c1e9669d85caad7bee7969427a7255565d0ef9d593a1814bfcec7a.jpg)
 
 So I've begun to approach game design with a slight change in perspective. Instead of asking "How much do I need to add?" I ask "How little do I need to add?" The change in perspective is important because the goal of any game designer (any artist really) is to remove everything they can from their game until nothing more *can* be removed, until the game only has the elements essential to making it work. In short, you want the right number of peas.
 
@@ -228,11 +228,11 @@ Your players have a better understanding of how they feel about your game than y
 
 For my talk, I put all my lessons up on the screen.
 
-![](http://media.wizards.com/2016/images/daily/MM20160613_Slide-914.jpg)
+![](https://i.ormos.uk/fd/e9/fde915bbe106580f8c00fdca01dd1e5c854d3683658630f22e70f39529a1cac0.jpg)
 
 As I looked at it, I started to realize something important. These lessons didn't really stand alone. Thinking about one lesson often led me to thinking about another. Wasn't giving players a sense of ownership playing into basic human nature? Doesn't being more willing to challenge your players increase the possibility of making them fall in love with it? Aren't the details yet another thing for players to explore? If you stop confusing "interesting" and "fun," doesn't that make it easier to make the fun part the correct strategy to win? The more I looked, the more I found connections.
 
-![](http://media.wizards.com/2016/images/daily/MM20160613_Slide-933.jpg)
+![](https://i.ormos.uk/df/5a/df5ad6d430ba4c95bbbe60bb71a1cd79e1244febce7599d74062b88d48e2ff34.jpg)
 
 And that's when I realized my final lesson:
 

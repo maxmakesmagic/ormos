@@ -50,7 +50,7 @@ Dezanis Junk deck had been serving him well today, still undefeated after pickin
 
 The match played out almost as thoughtful and methodical as a World Championship match of chess, minus Magnus Carlsens personality to lighten things up a bit. Both players very very careful not to make any mistakes and opting for optimal openers.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/players2.jpg)
+![](https://i.ormos.uk/7b/64/7b643643a300e6e2bf8d68c67cbe1148fe9e50c38fa1ea4790b269598f712072.jpg)
 
   
 *(9) Jeremy Dezani vs. Stefano Meoni* 
@@ -64,7 +64,7 @@ The card [Ponder](https://web.archive.org/web/20140120000000/https://gatherer.wi
 
 A Lavamancer joined his team, a [Molten Rain](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) blew up a land and got all the way down to 6 life before he was able to remove the last of Meoni's creatures. Meoni however, was holding a [Lightning Bolt](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) in his hand, needing just another or a [Snapcaster Mage](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to finish Dezani off before succumbing himself to [Tarmogoyf](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and a team of spirit tokens.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/board.jpg)
+![](https://i.ormos.uk/e1/1a/e11aa562f01da897f163138221680b286aa78ffdfb430e14ee28101ab7a1f093.jpg)
 
   
   

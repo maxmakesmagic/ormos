@@ -146,7 +146,7 @@ First up is [Burning Vengeance](https://web.archive.org/web/20160308000000/https
 
 With [Burning Vengeance](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Vengeance), you wanted to pick up one to three of them and then a bunch of these types of cards:
 
-![](http://media.wizards.com/2016/images/daily/PL20160308_ISD-UC.png)
+![](https://i.ormos.uk/a6/fd/a6fddaf34e2cc2e88b22b31e0be2b4712b7b694969f94cc9fcf2dd323054ce6e.png)
 
 These are but a sampling of the flashback cards in the set, but as you can see, you can start stacking some serious value once you get a [Burning Vengeance](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Vengeance) down and commence flashing back spells.
 
@@ -186,7 +186,7 @@ And that's what *everyone* thought when they first saw this card. As the format 
 
 Here's how this plays out. Usually you end up in blue and green, splashing black. Or just all three colors. You need cards that mill your own library, like these:
 
-![](http://media.wizards.com/2016/images/daily/PL20160308_ISD-Mill.png)
+![](https://i.ormos.uk/85/1e/851ee4a16d8599d102199c95296f0b27451cdb161418edc5eb4647f3fb899c73.png)
 
 These start dumping cards from your library into your graveyard. This serves two purposes.
 

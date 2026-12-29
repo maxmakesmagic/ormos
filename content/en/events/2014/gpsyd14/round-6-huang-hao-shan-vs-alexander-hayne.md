@@ -62,7 +62,7 @@ Hayne won the roll but both players immediately mulliganed to six. "I mulliganed
 
 They kept their six and the match commenced in earnest. Hayne's first two turns were a sole [Frenzied Goblin](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin). Huang looked to be without a play until Hayne instructed the Goblin to attack, only to be surprised when Huang raised the alarm and ambushed the Goblin. Hayne laid out a [Child of Night](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Night) that Haung matched with a [Generator Servant](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Generator+Servant), getting in with his surviving soldier token. Hayne played out a [Zof Shade](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zof+Shade) and passed the turn. 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R6_Huang.jpg)
+![](https://i.ormos.uk/6f/e0/6fe0445b64256a0497420122266665976b87e34ec17d5b6103a0a204216108bf.jpg)
 
  *Huang Hao-Shan's got Soul AND Soldiers.* 
 

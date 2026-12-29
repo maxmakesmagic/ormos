@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/card_hoarder.jpg)
+![](https://i.ormos.uk/0c/06/0c0698a222d05e60591c9abbd7f1bfbd68671521d0ff87106255eeb4cc09588b.jpg)
 
 Cardhoarder has expanded their professional team to the Pro Tour, where some of the most dominant players from the independent series in 2016 will go toe-to-toe with the Pro Tour's best.
 

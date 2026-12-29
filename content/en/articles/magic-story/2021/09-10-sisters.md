@@ -78,7 +78,7 @@ render_recovery: []
 ---
 Leinore found the dead snake mixed in the ashes of a campfire gone cold hours ago. It was a small thing, charred through and sooty, but it had somehow kept its shape. Leinore reached out her hand and picked it up.
 
-![Leinore, Autumn Sovereign](https://media.wizards.com/2021/mid/RcZwuB4T4u.jpg)
+![Leinore, Autumn Sovereign](https://i.ormos.uk/fe/f6/fef6ab7bbb73f09f16c5ef7f723ae5a51dbda1071462de1c1cc3efdc1441624c.jpg)
 
 Leinore, Autumn Sovereign | Art by: [Fariba Khamseh](https://web.archive.org/web/20210910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Fariba%20Khamseh%22%5D)
 
@@ -142,7 +142,7 @@ Leinore hated the mask. And it wasn't just the fact that Sinnia took it without 
 
 "Fine." Sinnia took off the mask and donned the fox one again. She had made it, along with Leinore's deer mask, and was proud of both. "But I'll keep it until they come back."
 
-![Hedgewitch's Mask](https://media.wizards.com/2021/mid/mOJqn4Cz18.jpg)
+![Hedgewitch's Mask](https://i.ormos.uk/da/6b/da6bea7bd31d91fd26dffe03a3b4cfed3158bc0e5e2a3d995e9b7a479a3b7995.jpg)
 
 Hedgewitch's Mask | Art by: [Ovidio Cartagena](https://web.archive.org/web/20210910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ovidio%20Cartagena%22%5D)
 
@@ -172,7 +172,7 @@ Katilda's costume was getting more extravagant with each passing day, too. Today
 
 Leinore widened her stride, leaving Sinnia behind.
 
-![Dawnhart Rejuvenator](https://media.wizards.com/2021/mid/hCIDpvfOf5.jpg)
+![Dawnhart Rejuvenator](https://i.ormos.uk/7a/ca/7aca119325351babc02e9ab90b71e4edb6baab81f6dc0990281def279e6bdd72.jpg)
 
 Dawnhart Rejuvenator | Art by: [Darren Tan](https://web.archive.org/web/20210910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Darren%20Tan%22%5D)
 
@@ -270,7 +270,7 @@ Somehow over the last few days, Sinnia had replaced Leinore as the Sovereign of 
 
 The changes to Sinnia's personality, unnatural though they may have been, were nothing compared to what she could do to people now. The first time Leinore had watched it, she had been horrified: she would touch someone on the brow, whisper something under her breath, and the villager would begin to choke. Their eyes would roll back into their head until they coughed out a small, squirming serpent. It was nightmarish—and yet the others seemed to rejoice as if every new snake was cause for celebration.
 
-![Celebrate the Harvest](https://media.wizards.com/2021/mid/1COhaBJdP3.jpg)
+![Celebrate the Harvest](https://i.ormos.uk/7d/05/7d052ceac97e48674bc1666763cf6e42f9ad103564da2cf5d5721542ddd8eec6.jpg)
 
 Celebrate the Harvest | Art by: [Eelis Kyttanen](https://web.archive.org/web/20210910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eelis%20Kyttanen%22%5D)
 
@@ -310,7 +310,7 @@ For a moment Leinore thought Katilda meant the woman in the shadows, but instead
 
 That's when the woman left the shadows and came closer, her eyes glowing green.
 
-![Saryth, the Viper's Fang](https://media.wizards.com/2021/mid/pH0UOvFwXq.jpg)
+![Saryth, the Viper's Fang](https://i.ormos.uk/2d/50/2d50fc9a6a918a20aa9f24a81de7455695facf4452a9b9f6732783c1918079af.jpg)
 
 Saryth, the Viper's Fang | Art by: [Igor Kieryluk](https://web.archive.org/web/20210910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Igor%20Kieryluk%22%5D)
 

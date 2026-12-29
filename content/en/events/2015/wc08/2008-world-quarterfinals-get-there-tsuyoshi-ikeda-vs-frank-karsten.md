@@ -52,7 +52,7 @@ archive_source:
   sha256: 3895f0aa0930234dd0e98a5e6c71d524600f2ee0fe5ffe660c4abafcd6a91798
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/wc08/qf2_ikeda2.jpg)
+![](https://i.ormos.uk/ec/c8/ecc8ba2b428fc19a8c4c3da64d4ff755e943b768eff7cc1c5e424dec3214e80e.jpg)
 
 Frank Karsten is much like a hometown hero. I know he’s from the Netherlands and this is the United States, but Karsten has a deep history not only with the game, but with American Magicas well. And there’s his stint writing a column here atmagicthegathering.com as well. But for the Japanese, Tsuyoshi Ikeda is hero and more. Ikeda is a legend in his own right. He’s been on the tour forever as one of the first names in Japanese Magic, he owns multiples stores, namedFireball, across Japan, and he even became eligible for the Pro Tour Hall of Fame last year.
 
@@ -84,7 +84,7 @@ Karsten’s plan was a bit different. Not having dedicated hate for the matchup,
 
 **Game 2**
 
-![](http://media.wizards.com/2015/events/wc08/qf2_karsten.jpg)
+![](https://i.ormos.uk/ac/08/ac089d489313fb6924a6cc63a94d14c306c9e3b19ccac43f97cacdb003bfa5e1.jpg)
 
 They both kept their seven, and this time Karsten led. [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) and [Figure of Destiny](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) squared off, but when Ikeda played his own ‘Blossom, the scales were left unbalanced. A few attacks later, the Figure was at 2/2 and the Karsten was at 16. He had his single [Loxodon Warhammer](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) in-hand, along with enough Faeries to start a clique, but he had to best figure how to get it done. On turn five he tapped for the Warhammer but left two untapped for his [Spellstutter Sprite](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) and passed the turn with one blocker, the Warhammer unequipped. Figure began to fulfill his destiny—becoming a troublesome 4/4, it went to the red zone along with another Faerie and Karsten simply blocked the bigger of the two. The [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) was again in “Forcefield” mode. Not an optimal position, but it’s much better than being dead. Even facing turn-one Figure, turn-two [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), Karsten was still at a healthy 12.
 
@@ -96,7 +96,7 @@ Tsuyoshi Ikeda 2, Frank Karsten 0
 
 **Game 3**
 
-![](http://media.wizards.com/2015/events/wc08/qf2_ikeda1.jpg)
+![](https://i.ormos.uk/11/b5/11b50fa0a8548dc194e2a1a943e7d638e8e077b10db3fadbe1d3449b24521c58.jpg)
 
 Karsten was on the play again (so no [Thoughtseize](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)). Ikeda’s third turn-one [Figure of Destiny](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) was quickly stopped by an [Agony Warp](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp), his [Vithian Stinger](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vithian+Stinger) was Peppersmoked (with a cantrip from a Spellstutter Sprite), and the [Boggart Ram-Gang](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Ram-Gang) elicited Warp #2. The Sprite saw some red zone action, lowering Ikeda to 15 thanks to two Sulfurous Springs. Ikeda unearthed the Stinger to pop Karsten’s blocker and swung with a [Ghitu Encampment](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Encampment). A second [Vithian Stinger](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vithian+Stinger) was [Cryptic Command](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)ed away (netting a card for Karsten), and the empty board went back to the Dutchman.
 
@@ -108,7 +108,7 @@ Karsten’s hand was empty, and Ikeda had three cards in his grip: a land and tw
 
 After going to time in thought, Karsten asked Ikeda, “Was that last attack step really a mistake?” Ikeda simply laughed.
 
-![](http://media.wizards.com/2015/events/wc08/qf2_ikeda_karsten.jpg)
+![](https://i.ormos.uk/93/7c/937cfd7beb9644c907a3c371dc10d4e7f1cb42b9af352e4c973d209aeed998b6.jpg)
 
 He finally activated the [Mutavault](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) (3/3 with shroud thanks to Scion of Oona) and blocked. When Ikeda inevitably Incinerated the Scion, Karsten’s board was wiped.
 

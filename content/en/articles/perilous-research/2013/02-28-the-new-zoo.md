@@ -189,7 +189,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. [Last week](/en/articles/perilous-research/2013/02-21-path-to-the-top-february-modern-compendium), I took an in-depth look at the state of Modern on **Magic Online**. Since then, there has been a whirlwind of changes happening to the format. One of the newer archetypes I talked about, Zoo, went from being a fringe deck to being the new king of tier one. Another similar strategy, Gruul, has also picked up quite a bit of steam, quickly cementing itself as a viable (and quite strong) PTQ option. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr236_wreckingorgre.jpg) 
+![](https://i.ormos.uk/cf/a4/cfa4753dfbb7b823296b8309c588d3b7eda9429bca486aa34c6a09c9268fa418.jpg)
 
   
 

@@ -86,7 +86,7 @@ Let's start with the Grand Prix down under.
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Auckland-White%202.png)
+![](https://i.ormos.uk/f3/2e/f32edca98f71a03cf6933a714cce942e03a084bc9c80e5bb129846120c156fcb.png)
 
 Grand Prix Auckland took place last weekend, and while competitors from New Zealand as well as Australia worked hard to make sure that trophy stayed home, it went back to Japan instead.
 
@@ -112,7 +112,7 @@ It turns out that, when given the choice between khans and dragons, Kakumae was 
 
 Meanwhile…
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Cleveland-Black%202.png)
+![](https://i.ormos.uk/dd/6f/dd6f728417f678155bed8e11de388555b7214f50361d1d128b1c7d5446aa3616.png)
 
 Grand Prix Cleveland brought over 1,800 players to the city of the Rock & Roll Hall of Fame for North America's last Limited Grand Prix to feature *Khans of Tarkir*. While the wedges and dual lands were ever popular, it was a very aggressive two-color deck that ended up claiming victory.
 

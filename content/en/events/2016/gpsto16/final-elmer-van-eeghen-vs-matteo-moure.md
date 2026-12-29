@@ -64,7 +64,7 @@ Van Eeghen was also running three colors, but only to splash the ridiculously sp
 
 ### The Games
 
-![](http://media.wizards.com/2016/events/gpsto16/f_vaneeghen.jpg)
+![](https://i.ormos.uk/f6/40/f640cbfe796a77f5a077953128fb737e6a1756cbbb4ea2c905e693bbd31b8d70.jpg)
 
 Once again, Moure got to go first by virtue of being the number one seed coming into the Top 8.
 
@@ -102,7 +102,7 @@ Van Eeghen gummed up his side of the board with [Bloodbriar](https://web.archive
 
 Van Eeghen had the card to break it open as he revealed what the mountains in is deck were for as he attempted to three-for-one Moure with [Spreading Flames](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Flames). Two creatures were engulfed but Moure was able to save his Dryad with [Confront the Unknown](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confront+the+Unknown).
 
-![](http://media.wizards.com/2016/events/gpsto16/f_moure.jpg)
+![](https://i.ormos.uk/1e/b2/1eb24d7e7f36c13c20e2f201e9a2627fe098956d8ef72f19482a58a9e3727595.jpg)
 
 Despite this Moure didn't look in a bad way. He sent in his [Cult of the \[autocard\]Waxing Moon](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cult+of+the+%5Bautocard%5DWaxing+Moon)\[/autocard\] and now delirium-boosted Dryad and had [Aim High](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aim+High) to save the Dryad again.
 
@@ -144,6 +144,6 @@ Moure: four land and nothing else. He extended the hand.
 
 Van Eeghen lifted his arms in celebration and his friends joined him in the feature match area as he was presented with the trophy. For Moure there was only the consolation of a second Finalist's plaque and the knowledge he'd locked up Silver for next season.
 
-![](http://media.wizards.com/2016/events/gpsto16/f_end.jpg)
+![](https://i.ormos.uk/83/0a/830a0ec2225f26b84fc6a0f4c248e5a45b3ae5e3098cb85847e113c3a77e4125.jpg)
 
 **Elmer Van Eeghen defeats Matteo Moure 2-1 to become champion of Grand Prix Stockholm.**

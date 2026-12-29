@@ -58,28 +58,28 @@ render_recovery: []
 
 “Dragonlord Kolaghan. I first got on the Pro Tour around Onslaught and I always loved playing with [Rorix Bladewing](https://web.archive.org/web/20150315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing). This is an easier to cast version of the card with a lot of upside.”
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandQQEdel.jpg)  
+![](https://i.ormos.uk/ab/73/ab73ad03106bf4cc8fcfb55112fa4eb2d6d2c34b3a9b5d83be578b7c76f6978f.jpg)\
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_Jqu8AEoXVr.png)
 
 **Gerard Fabiano**
 
 “Dragonlord Silumgar. It doesn’t matter how good the opponent’s rares are if I can just steal them. This is always a bomb and it also steals my opponent’s bomb.”
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandQQFabiano.jpg)  
+![](https://i.ormos.uk/ac/80/ac80d0d0da4ad810b53b4c462ae9e5530d0c9e37c79e30400c4101c393c0dc7a.jpg)\
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_pwQd7C5LL8.png)
 
 **(1)Owen Turtenwald**
 
 “Sarkhan Unbroken seems like a very reasonable card.”
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandQQTurtenwald.jpg)  
+![](https://i.ormos.uk/0e/ce/0ece6c7cf09bc13aca8598dafe642bee2fdf10b068be4ada2ab334c06d64b26e.jpg)\
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_FNDOT7s8R3.png)
 
 **Josh Mcclain**
 
 “Narset Transcendent seems like it would be a lot of fun to play with. I’m not sure it’s the greatest Limited card, but I’m looking to have some fun at my prerelease.”
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandQQMcclain.jpg)  
+![](https://i.ormos.uk/5e/01/5e01116b0424daf875c421dbe69bda5bc985f9d66dbbabc77fe4008a4505e539.jpg)\
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_Q21slVTGSa.png)
 
   
@@ -87,14 +87,14 @@ render_recovery: []
 
 “Dragonlord Ojutai!”
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandQQCuneo.jpg)  
+![](https://i.ormos.uk/e7/89/e7897904ca8790a66ce58c38162c1457af3b30ca5393675bf37fd055c6bba2d9.jpg)\
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_0mrVWo9O4h.png)
 
 **\[10\] Sam Black**
 
 “Sarkhan Unbroken seems to walk fine line between completely unfair and very fun.”
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandQQBlack.jpg)  
+![](https://i.ormos.uk/9a/e8/9ae8f24871019b613a2832ee8fc53c85fcfb66fdbe5f12bfaf4a2f03ad0e5f8a.jpg)\
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_FNDOT7s8R3.png)
 
 *   [Complete coverage of Grand Prix Cleveland](https://web.archive.org/web/20150315000000/https://magic.wizards.com/node/353246)

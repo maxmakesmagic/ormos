@@ -590,7 +590,7 @@ One of the running jokes during *Legions* design and development was to keep add
 
 [![](https://i.ormos.uk/bb/ff/bbff2b0d3a9baa7418fe618555569a0115d5362dfdea50467f805aeaef7489f8.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker)
 
-![The Moons of Mirrodin](https://media.wizards.com/2020/images/daily/u8nV8Zw86d.jpg)
+![The Moons of Mirrodin](https://i.ormos.uk/7d/a7/7da7e7c7c1c375dd5f9ef1399d068fad927490a2ab7547090dfc90e702c4e0e5.jpg)
 
 Glissa was the main character. Bosh and Slobad were her companions. Memnarch was her antagonist.
 

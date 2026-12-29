@@ -114,7 +114,7 @@ Not long ago, in the midst of the Slaughter of the Arches, I had a revelation. I
 
 In that instant, a golden blade pierced my belly. Staring down at the gilded sword in my gullet, I was struck by a moment of clarity in an insane world. Suddenly, I had to know: Was I made to suffer?
 
-![](http://media.wizards.com/images/magic/daily/ur/ur205_stuffy.jpg)
+![](https://i.ormos.uk/74/6d/746d234dbc51e97004351d7a15555250578b0629cceb96aea75372a09daace28.jpg)
 
 [Stuffy Doll](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll) | Art by [David Rapoza](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22David+Rapoza%22%5D)
 
@@ -128,7 +128,7 @@ Not long ago, in the midst of the Slaughter of the Arches, I had a revelation. I
 
 In that instant, a golden blade pierced my belly. Staring down at the gilded sword in my gullet, I was struck by a moment of clarity in an insane world. Suddenly, I had to know: Was I made to suffer?
 
-![](http://media.wizards.com/images/magic/daily/ur/ur205_stuffy.jpg)
+![](https://i.ormos.uk/74/6d/746d234dbc51e97004351d7a15555250578b0629cceb96aea75372a09daace28.jpg)
 
 [Stuffy Doll](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll) | Art by [David Rapoza](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22David+Rapoza%22%5D)
 
@@ -138,7 +138,7 @@ For a time, I wandered the back roads and byways in search of a purpose. The sig
 
 A few months ago, I was kidnapped by bandits and sold to an evil toymaker. He had a stuffed-bear minion who was possessed by the spirit of murdered man. Finally! I believed I was among my own kind and no longer relegated to the punishing whims of a mage. But alas, the stuffed-bear lacked my resilience and was incinerated in his first battle with the villagers. The villagers arrested the toymaker, and I was out on the streets, left to my own threadbare devices.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur205_mist.jpg)
+![](https://i.ormos.uk/06/6e/066e5c0d996e3c6ac23dfa24f45abba012a915f838ae5c58c41b952717e31d2d.jpg)
 
 [Mist Raven](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist+Raven) | Art by [John Avon](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22John+Avon%22%5D)
 
@@ -146,7 +146,7 @@ The ravens mocked me as I set out, alone again. You reach a certain age, and you
 
 Soon, the thud of galloping hooves shook the ground. A caravan of nomads rumbled into sight, their tattered banners the last remnants of a kingdom now passed into the enemies' hands. As I was plucked from the roadside and shoved into a shaman's pack, I wanted to rage at the heavens. If I had a fist, I would have shook it at the sky. Do I not have free will? Alas, given my self-destructive tendencies, this has proven to be the least fruitful line of philosophical inquiry of all.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur205_knight.jpg)
+![](https://i.ormos.uk/12/90/129045d361aa94b65e8b0fc81f53ab36be05e5d5709338e145e9dcb0399df6f0.jpg)
 
 [Knight of Glory](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Glory) | Art by [Peter Mohrbacher](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Peter+Mohrbacher%22%5D)
 
@@ -154,7 +154,7 @@ Today, I'm the follower of a mighty nomad shaman. She is yet another contender i
 
 Life marches ever onward, and I perambulate an endless road. Despite the battle raging around me, I take a moment to pause and reflect. If I had a spine, I would lift my head toward that beacon of destruction. My fate is vengeful toil, and acceptance is the path of least resistance. After all, I know what's bearing down on me, and how in just seconds, the battle will be over.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur205_shivan.jpg)
+![](https://i.ormos.uk/99/fd/99fd6f118c290f799352c2e0518bd2200952c96250b7dba7d83949f196e01867.jpg)
 
 [Shivan Meteor](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Meteor) | Art by [Chippy](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Chippy%22%5D)
 

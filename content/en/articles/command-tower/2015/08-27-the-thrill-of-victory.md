@@ -78,7 +78,7 @@ There are many facets of Commander I find elusive: a deck that "just works" from
 
 Having the winning mix preordained would be a nice trick to know.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M11_Preordain.jpg)
+![](https://i.ormos.uk/87/7f/877fd01dd452b0795fecb502e91e38161f2053d826c67d43ae00946720410f1e.jpg)
 
 [Preordain](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) | Art by [Svetlin Velinov](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Svetlin+Velinov%22%5D)
 

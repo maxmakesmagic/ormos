@@ -60,7 +60,7 @@ archive_source:
   sha256: 403138abd8603a993e86191efdfd1bb23fe84f70d299d86cf3161ab9d8670c20
 render_recovery: []
 ---
-![](https://media.wizards.com/2017/images/daily/qQ11GcS8uf.png)
+![](https://i.ormos.uk/ac/18/ac185ad6983ae3205b0c11c8a007d71a129f9d9203ff38d9f6a1b16cc21be374.png)
 
 With the holidays coming up, it's time to reveal the Wizards of the Coast Holiday Promo Card! The Holiday Promo Card is something we've done for years around this time to celebrate the holidays and provide our partners, contractors, and employees with a fun treat to say thank you for being great. Chances are, if you receive one of these, we think you're pretty awesome.  
   

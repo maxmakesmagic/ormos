@@ -82,7 +82,7 @@ Both players kept and an early trade of [Ainok Bond-Kin](https://web.archive.org
 
 Wu continued to grow his army of small red and white beaters, adding a [War-Name Aspirant](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War-Name+Aspirant) and [Horde Ambusher](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+Ambusher) to the board. Unfortunately for Wu, his creatures' diminutive size meant a lone morph with five available mana from Bradford was enough to keep him from attacking. 
 
-![](http://media.wizards.com/2014/events/gpbal15/quarterfinals-bradford.jpg)
+![](https://i.ormos.uk/c1/fc/c1fc8b3094eec09365a9de1391160bf84bc52620e0fc982334a6346d7e9d0c81.jpg)
 
  *In Game 2, Bradford found himself trying to work around the taunts of Wu's [Jeering Instigator](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeering+Instigator).* 
 

@@ -89,7 +89,7 @@ Niko Aris | Art by: [Winona Nelson](https://web.archive.org/web/20201214000000/h
 
 **Allison Steele**: During *Theros Beyond Death,* Klothys, the god of destiny, arose from the underworld. Her goal was to reweave everyone's fate and reinforce it, to ensure that things are as they should be. Klothys sent her agent of fate, Calix, after Elspeth to try and stop her from leaving the Therosian underworld, but he wasn't the only one: Klothys's agents were sent after many people who dared to defy their destiny, including Niko. Their defiance in that final competition was too much, and an agent was sent to guide them back to their "true path." During that confrontation, Niko's spark ignited, and in a moment of fear and rebellion, they planeswalked away from the reach of anyone on Theros.
 
-![Klothys, God of Destiny](https://media.wizards.com/2020/images/daily/cardart_THB_Klothys_God_of_Destiny.jpg)
+![Klothys, God of Destiny](https://i.ormos.uk/f6/38/f638aaaa6d8626bf81fb76a09237b58f803d0e87a0066af1fb31aa909e05092c.jpg)
 
 [Klothys, God of Destiny](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Klothys%2C+God+of+Destiny) | Art by: [Magali Villeneuve](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -125,7 +125,7 @@ As a non-binary person, the story that resonated most strongly with me was one a
 
 We looked at several existing *Magic* Planes to be Niko's potential home, but in the end, Theros was a very natural fit. Theros is a Plane where the concepts of fate and destiny are very important, but we've seen through the events of our two visits to Theros that fate is *not* always set in stone and that the actions of individuals can change their destinies. It felt like the perfect place to tell a story about a person learning that "the way the world works" is not, in fact, the way the world works.
 
-![Temple of Enlightenment](https://media.wizards.com/2020/images/daily/cardart_BNG_Temple_of_Enlightenment.jpg)
+![Temple of Enlightenment](https://i.ormos.uk/c5/dc/c5dc5c3fb609dc5ed86792c268df124bc5aee561f9445a7977170ca01b5ed575.jpg)
 
 [Temple of Enlightenment](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=378535) | Art by: [Svetlin Velinov](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -151,7 +151,7 @@ As for Niko's athletic origins, we knew that we wanted Niko to have a foretold d
 
 **LH**: To me, Niko represents the power of making a choice to express yourself, rather than to express the expectations put upon you by others. There is so much pressure to follow the well-trodden roads and lead the exact same lives that others are leading. Niko is in many ways a paragon of what *Magic* is all about—finding the power within.
 
-![Glimpse of Freedom](https://media.wizards.com/2020/images/daily/cardart_THB_Glimpse_of_Freedom.jpg)
+![Glimpse of Freedom](https://i.ormos.uk/1a/60/1a60f33609df87e623411bf5d383d27730ea0e8983213def18830d6c18461938.jpg)
 
 [Glimpse of Freedom](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Freedom) | Art by: [Clint Cearley](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Clint%20Cearley%22%5D)
 

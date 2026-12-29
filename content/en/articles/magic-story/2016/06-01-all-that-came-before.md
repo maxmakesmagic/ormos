@@ -100,7 +100,7 @@ She came to the river and followed it a ways, listening to the noises it made as
 
 She stewed over it all the way up to her gathering place, lost completely in the tightening spiral of her own thoughts. She would have kept stewing, too, had a great horned troll not come crashing through the trees in front over her, right into her path.
 
-![](http://media.wizards.com/2016/images/daily/cardart_8E_Horned-Troll.jpg)
+![](https://i.ormos.uk/32/72/3272a468072f5ee44663e7090413427e1ccafec53c0f16ca6c3427e6d9aee09b.jpg)
 
 [Horned Troll](https://web.archive.org/web/20160601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Troll) | Art by [Christopher Moeller](https://web.archive.org/web/20160601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christopher+Moeller%22%5d)
 
@@ -124,7 +124,7 @@ The passage abruptly opened into a small room. She could feel the walls drop awa
 
 A glowing mass erupted around her probing fingers. She jumped backward, heart pounding against her rib cage. Moths, she realized. A flurry of softly glowing moths, rising out of the object beneath her hands.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SHM_Goldenglow-Moth.jpg)
+![](https://i.ormos.uk/d0/64/d064d29da552f4bdfc5ac2809cb76351ae1dfad28738fa789e5c2d1d51ec9081.jpg)
 
 [Goldenglow Moth](https://web.archive.org/web/20160601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldenglow+Moth) | Art by [Howard Lyon](https://web.archive.org/web/20160601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 
@@ -146,7 +146,7 @@ Mother 'Shadi, who wasn't afraid of anything, shifted almost imperceptibly. Moth
 
 'Akhan set her jaw. It was an old argument, this business about Mercadia City. "Nothing bad is coming, Mom." She handed off another pouch of fragrant herbs. "Mercadians don't come here. They just sit in their big shiny city, and they never send soldiers."
 
-![](http://media.wizards.com/2016/images/daily/cardart_PLC_Cliffside-Market.jpg)
+![](https://i.ormos.uk/ca/de/cade0635e6475864ac5ab00ba109ef8eb3b91f4fc3acd9731c68777acb3f3335.jpg)
 
 [Cliffside Market](https://web.archive.org/web/20160601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cliffside+Market) | Art by [Matt Stewart](https://web.archive.org/web/20160601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Stewart%22%5d)
 
@@ -176,7 +176,7 @@ Mother 'Shadi snorted. "Listen to our grown-up daughter, 'Fihad. So knowledgeabl
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/cardart_LRW_Island.jpg)
+![](https://i.ormos.uk/fc/ff/fcffa2e56fecfed1d8aeaefa83e7ffbe865e77cff7e7a57d74b7a57d26d42e1c.jpg)
 
 [Island](https://web.archive.org/web/20160601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=143628) | Art by [Martina Pilcerova](https://web.archive.org/web/20160601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Martina+Pilcerova%22%5d)
 
@@ -226,7 +226,7 @@ The mask leapt into her thoughts. The dead shaman's mask, down down down under t
 
 'Ran was nine days in the river when 'Shadi brought news. Cho-Arrim scouts, galvanized in the wake of 'Ran's death, had ringed their eyes with his ashes and disappeared into the Rushwood wilds, 'Shadi among them. They had returned in the predawn with reports of Mercadians, small bands of soldiers bearing the crest of their shining city. The soldiers were traveling light. They carried few weapons. But in their wake, the trees shuddered and groaned. Roots twisted in the earth, and tamarins fell from their high homes to rot in beds of dead leaves.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KTK_Dismal-Backwater.jpg)
+![](https://i.ormos.uk/3d/5c/3d5c99fe54cb3322d33df0bb08303fe67764dc5f55f9c1f751e7616dc8ff3189.jpg)
 
 [Dismal Backwater](https://web.archive.org/web/20160601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismal+Backwater) | Art by [Sam Burley](https://web.archive.org/web/20160601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -320,7 +320,7 @@ A lump formed in her throat. *I thought you were gone. All of you, I thought you
 
 One of the souls reached out and touched 'Akhan's broken skin. A coolness separate from the water suffused her. A piece of ceramic detached from her face and drifted toward the riverbed.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_bAjW1wOiCT.jpg)
+![](https://i.ormos.uk/f1/60/f16030ee0f2eebabdd4ce36a2ff4a39a290e64be4befd4c47e06fd10a8d2a976.jpg)
 
 [Ancestral Mask](https://web.archive.org/web/20160601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Mask) | Art by [Magali Villeneuve](https://web.archive.org/web/20160601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 

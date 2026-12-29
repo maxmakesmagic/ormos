@@ -107,7 +107,7 @@ And that hope is the Gatewatch.
 
 Will you join them?
 
-![](http://media.wizards.com/2015/images/daily/lclksRFWxg.jpg)
+![](https://i.ormos.uk/c7/2d/c72df01b813e798a629982e78d587236d27b694a0c37acbd725f000edc1dbf91.jpg)
 
 It's time to join the Gatewatch by playing in your local Prerelease! After all, what better way to arm yourself against the Eldrazi than by seeing what the set has to offer?
 
@@ -141,7 +141,7 @@ You're all set! Now it's time for...
 
 When you head into the Prerelease and sit down to play, you'll be handed a deck box containing everything you need to build your deck. Check it out!
 
-![](http://media.wizards.com/2016/images/daily/5tTlPIA8GF.png)
+![](https://i.ormos.uk/bf/94/bf944d87b0dc36382cbcd344770573def55b26981c9da937243a7bb0a4deb149.png)
 
 Very similar to the deck boxes you could receive at the *Battle for Zendikar* Prerelease, these will hold cards just as well. And of course, the contents inside have something very new and important: *Oath of the Gatewatch* boosters!
 
@@ -243,11 +243,11 @@ In addition to all of those neat regular cards and the special, date-stamped rar
 
 You'll walk away with this nice 20-sided Spindown die:
 
-![](http://media.wizards.com/2016/images/daily/TKHsEsjqf4.png)
+![](https://i.ormos.uk/c1/27/c127683eb61d55b00636f59162c0f993b478465b4bbdf3791737a60b74b37f32.png)
 
 And you'll also get this marvelous information about where we left off on Zendikar—that also features crucial deck-building information! Check it out in all of its glory:
 
-![](http://media.wizards.com/2016/images/daily/EeoPVqSVug.png)
+![](https://i.ormos.uk/b7/86/b7869727052edd4d1a152bb262406c2d6452c2623a793bc4d6ef2acb83af4a70.png)
 
 As mentioned earlier, this insert will be there to help you during deck building if you need any on-the-spot advice. You should be all good to go!
 

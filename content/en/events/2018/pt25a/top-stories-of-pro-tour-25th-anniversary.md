@@ -117,4 +117,4 @@ Through twists and turns, ups and downs, from one breakout weekend at Gen Con 25
 
 Congrats to Orange, Hull, and Wu, the champions of Pro Tour 25th Anniversary!
 
-![](http://media.wizards.com/2018/events/pt25a/PT25A_TrophyShot.jpg)
+![](https://i.ormos.uk/78/3e/783e7bec40ae0462d339806b377912644e442abdf273b0ac9708422bcc7ce91f.jpg)

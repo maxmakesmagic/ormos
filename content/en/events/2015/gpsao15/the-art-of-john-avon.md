@@ -52,12 +52,12 @@ archive_source:
   sha256: 65af08e1c47c979d7f853e61c10e7a689d90d63a5b3b7a59b54e4c93a81aafae
 render_recovery: []
 ---
- **![](http://media.wizards.com/2015/events/gpsao15/John-Avon-Signing.jpg)**  
+ **![](https://i.ormos.uk/88/5c/885c9b106e08b2c68edec89b900490663cdf9f0966d4a6df71df17d8d8f54925.jpg)**\
 *John Avon, Guest Artist at Grand Prix São Paulo* 
 
 One of the most prolific *Magic* artists, John Avon is renowned for his unique style most frequently seen on land cards, both basic and non-basic. Ever since his very first Mirage mountain in 1998, John has gone on to contribute hundreds of artwork to the *Magic* Multiverse. 
 
- **![](http://media.wizards.com/2015/events/gpsao15/John-Avon-Art.jpg)**  
+ **![](https://i.ormos.uk/d1/de/d1de50a5d7ae966f593d84c7847277051b42c67d88f07fb71d886630be144369.jpg)**\
 *A sampling of John Avon's beautiful prints up on sale at Grand Prix São Paulo.* 
 
 Despite being swamped by autograph and alteration requests from a horde of enthusiastic fans, I managed to find some time to get a few questions in.
@@ -74,7 +74,7 @@ Each and every person I have met has been very enthusiastic and kind to me, it r
 
 **John:** Of my own personal work, my favorite piece changes every few years. But at the moment, my favorite work is the *Return to Ravnica* forest. It is inspired by a dream and I find it very calming. 
 
- **![](http://media.wizards.com/2015/events/gpsao15/John-Avon-RTR-Forest.jpg)**  
+ **![](https://i.ormos.uk/a9/ad/a9ad08a946a2fae7692ade60d40ce97b0b7a3cfb88bb1dc791ba08f31ed76837.jpg)**\
 Return to Ravnica *Forest* 
 
 **Chapman:** I happen to really like that one too! Which pieces have been popular this weekend in São Paulo? And what are your best selling items this weekend? 
@@ -83,7 +83,7 @@ Return to Ravnica *Forest*
 
 Many people have asked to buy our book, *Journeys to Somewhere Else*. Some have also wanted to buy our posters and playmats, but we just brought just one of each for display - they are too heavy/big for us to bring on the plane. The posters and playmats can be found on eBay and the book and is available on [www.johnavonart.com](http://www.johnavonart.com/). 
 
- **![](http://media.wizards.com/2015/events/gpsao15/John-Avon-Unhinged.jpg)**  
+ **![](https://i.ormos.uk/b9/a2/b9a2e346f79198ece37e2dca612fe0435a613eb2bcc06f1ea095c20670d36285.jpg)**\
 *Basic Lands are the bread and butter of* Magic*. John Avon's full-art Unhinged lands are a classy choice.* 
 
 **Chapman:** That's awesome! I'll be sure to check those out. Can you tell us anything about your upcoming events and plans? 

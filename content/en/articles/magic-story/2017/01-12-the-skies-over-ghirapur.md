@@ -76,7 +76,7 @@ render_recovery: []
 
 * * *
 
-![Art by Jason Rainville](http://media.wizards.com/2016/images/daily/c4rd4r7_uYnUQ1Qu9j.jpg)
+![Art by Jason Rainville](https://i.ormos.uk/30/d2/30d2da33ff5d998d2cbae15102a52f5fa3a36fd384a77d1612fc3de44c9c5d28.jpg)
 
 [Kari Zev's Expertise](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%27s+Expertise) |Art by [Jason Rainville](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJason%5d+%5bRainville%5d)
 
@@ -86,7 +86,7 @@ And that's how the notorious young pirate captain found herself aboard a Consula
 
 Of course, the Consulate saw none of that, at least not in that way. What they observed was an allied Consulate vessel, with a loyal Consulate crew, who'd come to them on official Consulate business to requisition aether for the Consulate cause.
 
-![Art by Christine Choi](http://media.wizards.com/2016/images/daily/c4rd4r7_bDFXJEmaom.jpg)
+![Art by Christine Choi](https://i.ormos.uk/87/43/8743c549d092d93189ea8bb42cfb6ad73431684b7e3eea8323f8ad633d448d46.jpg)
 
 [Aethersphere Harvester](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) | Art by [Christine Choi](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChristine%5d+%5bChoi%5d)
 
@@ -120,7 +120,7 @@ Kari rubbed her sore fingers, and turned to the officer, who stood a full head t
 
 The officer tilted his head down and met her gaze. He started to say something, but his words were lost as a screech from above cut across them, and he leapt back as though to avoid an attack. "A monkey!" he said, looking up. A second screech sounded.
 
-![Art by Daniel Ljunggren](http://media.wizards.com/2016/images/daily/c4rd4r7_omA5fwjnlh.jpg)
+![Art by Daniel Ljunggren](https://i.ormos.uk/1b/ed/1bedd089eaf782947a4e0efdb9d94ccbff482e9c5814d8eb6365ed2b859af3c5.jpg)
 
 Art by [Daniel Ljunggren](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDaniel%5d+%5bLjunggren%5d)
 
@@ -152,7 +152,7 @@ Off to starboard, Kari spotted a pod of skywhales that swam through a swirling a
 
 "Come, Ragavan, prince of mine, let's have a look inside, shall we?" Kari worked at the latch, and when it slid away it was the white-furred monkey who hoisted the lid. With a smile, Kari welcomed the familiar blue glow that washed over them.
 
-![Art by Sara Winters](http://media.wizards.com/2016/images/daily/RSqX8ePVNw.jpg)
+![Art by Sara Winters](https://i.ormos.uk/58/c2/58c227e5275d23ea17bb173c8613581d712d6c9c46d008116b204a347b4f3882.jpg)
 
 Art by [Sara Winters](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSara%5d+%5bWinters%5d)
 
@@ -164,7 +164,7 @@ She reached inside and extracted the cylindrical form of an aether canister. The
 
 After a moment, the platform in the center of the deck began to sink into the cargo hold in the belly of *Dragon's Smile*. As it moved, Kari lifted herself onto one of the other crates, and sat at its edge so that her legs dangled.
 
-![Art by Brad Rigney](http://media.wizards.com/2016/images/daily/c4rd4r7_O6VKGEMUaz.jpg)
+![Art by Brad Rigney](https://i.ormos.uk/83/ec/83ec504eb64227c822f090973a99c53c7b39bd8d37828a13465c41fb7e8fae97.jpg)
 
 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider) | Art by [Brad Rigney](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bBrad%5d+%5bRigney%5d)
 
@@ -248,13 +248,13 @@ A dwarf rose to her feet. Around her neck hung a red scarf embroidered with purp
 
 The woman Depala had addressed turned around and slid a small gear-shaped door to one side. Jace had missed it on his initial read of the room, but it was very small door with an opening that was no higher than the woman's chest. She had to duck to pass through it. "Come on," she said, but Jace, Kari, and Depala were only able to crowd around the doorway and look out at the woman, who huddled over an apparatus that was perched on a modest platform clinging to the attic's exterior. She didn't seem to mind.
 
-![Art by Ryan Alexander Lee](http://media.wizards.com/2016/images/daily/c4rd4r7_mupOoQ0Mnw.jpg)
+![Art by Ryan Alexander Lee](https://i.ormos.uk/80/60/8060ee4d349000f981abb788d8c3c14b6f85f1719ddb045177339d56502b0379.jpg)
 
 [Quicksmith Spy](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksmith+Spy) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bRyan%5d+%5bAlexander%5d+%5bLee%5d)
 
 "There," she said. "Have a look for yourselves." And then she pushed her way back into the attic. The apparatus was a collection of lenses fixed in a brass frame, and when it was Jace's turn to peer through them, his entire field of vision was filled with the enormity of what could only be the promised *Skysovereign*, a massive warship that hung heavy in the air like a storm cloud. In the growing light of dawn, Jace could make out scores of smaller escort ships that orbited the flagship.
 
-![Art by Jung Park](http://media.wizards.com/2016/images/daily/c4rd4r7_DiusTG5zMi.jpg)
+![Art by Jung Park](https://i.ormos.uk/4c/e9/4ce9015d286bca9e123d0b4094e0924f6c3cae8b2231f40fe31c48379e7a3a38.jpg)
 
 [Skysovereign, Consul Flagship](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skysovereign%2C+Consul+Flagship) | Art by [Jung Park](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJung%5d+%5bPark%5d)
 
@@ -386,7 +386,7 @@ Kari's eyes flitted from one group of raiders to the next as they wove through t
 
 "*Well, let's hope we won't need it.*" Kari watched a Consulate ship suddenly spin out of control when a neighboring vessel struck it with an errant harpoon that was meant for a pair of her raiders. To starboard-low, three Consulate ships collided while in pursuit of a single raider—one of Depala's by the look of her.
 
-![Art by James Ryman](http://media.wizards.com/2016/images/daily/c4rd4r7_BC5qb1VHkQ.jpg)
+![Art by James Ryman](https://i.ormos.uk/df/98/df986f39d11f4f64f32249988a9db820463556295248bcf3ac0cda968f431b27.jpg)
 
 [Aether Swooper](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Swooper) | Art by [James Ryman](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJames%5d+%5bRyman%5d)
 
@@ -398,7 +398,7 @@ Kari's eyes flitted from one group of raiders to the next as they wove through t
 
 But her list was interrupted by a blast that rang out from above. It sent her and Ragavan tumbling to the deck, and with an arm held up to shield her face, Kari looked up to see an aetherborn raider leaping from an expanding cloud of what was once a Consulate ship.
 
-![Art Svetlin Velinov](http://media.wizards.com/2016/images/daily/c4rd4r7_Ow4kxRhnjY.jpg)
+![Art Svetlin Velinov](https://i.ormos.uk/6c/77/6c778cb222b4dc8c0da4525bd84581b6be000e992416797e444e81e13cc246ea.jpg)
 
 [Daring Demolition](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Demolition) | Art [Svetlin Velinov](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSvetlin%5d+%5bVelinov%5d)
 
@@ -432,7 +432,7 @@ The first enforcer had just untangled herself from Kari's cable with the help of
 
 The victory was fleeting, however, for the three other enforcers joined their comrades. One of them, an officer of some rank, descended to hover before Kari.
 
-![Art by Dan Scott](http://media.wizards.com/2016/images/daily/c4rd4r7_7iQdi6NrLO.jpg)
+![Art by Dan Scott](https://i.ormos.uk/88/75/8875cfcf9389afeae66296efa61ae51c122e27f4ad1b3291abf0cb69c791e305.jpg)
 
 [Spire Patrol](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Patrol) | Art by [Dan Scott](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDan%5d+%5bScott%5d)
 
@@ -450,7 +450,7 @@ Kari stepped toward the officer. "Let your Consuls know," she called out, "that 
 
 Then there was a flash of blue, and whatever the officer was about to say was lost to the great spectacle that unfolded over the next few moments. Suddenly, ships were drifting out from behind buildings. Not Consulate ships, but pirate ships.
 
-![Art by Svetlin Velinov](http://media.wizards.com/2016/images/daily/c4rd4r7_oO4c8LKuV.jpg)
+![Art by Svetlin Velinov](https://i.ormos.uk/a4/3e/a43e04492c90f738e093f8ef321d677832d44313af54938507d4737627878dc1.jpg)
 
 [Illusionist's Stratagem](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionist%27s+Stratagem) | Art by [Svetlin Velinov](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSvetlin%5d+%5bVelinov%5d)
 
@@ -570,7 +570,7 @@ Meanwhile, Kari cradled Ragavan to her chest and slid onto the *Dragon's Smile*'
 
 A few moments passed. Then Kari watched Jace's illusory fleet—her fleet—flicker and burst, as one of the skywhales came hurtling through it toward the aether. And directly ahead of the great creature, *Skysovereign*.
 
-![Art by Steve Belledin](http://media.wizards.com/2016/images/daily/c4rd4r7_s8rXbKyLo8.jpg)
+![Art by Steve Belledin](https://i.ormos.uk/aa/b0/aab0a5081c02205e2f236d51671c45181b4ae3cf5fd813b008d0990faf4c90a2.jpg)
 
 [Aethertide Whale](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethertide+Whale) | Art by [Steve Belledin](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSteve%5d+%5bBelledin%5d)
 

@@ -71,19 +71,19 @@ Team MTG Mint Card's Shota Yasooka is no stranger to the spotlight. After winnin
 
 He was also the first player to be crowned the *Magic Online* Player of the Year and let's not forget that he has also 19 whopping Grand Prix Top 8s to his name. 
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_SushiDraft1.jpg)  
+![](https://i.ormos.uk/5a/e9/5ae9803b615ac8af36ebfdca5a7b24915ee5d3090cf2c896602c940b4af96a44.jpg)\
 *Shota Yasooka, the Sushi Hero* 
 
 Today, Yasooka has broke into the Top 8 at Grand Prix Sushi Time and will be playing for yet another accolade. The title of being the "Sushi Time Champion" was at stake. 
 
 Since he is one of the greatest minds of all time, I decided to catalogue his picks in possibly the *"most important"* Top 8 Booster Draft of his career. 
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_SushiDraft2.jpg)  
+![](https://i.ormos.uk/ab/a4/aba41fcf7f67b33410904efd64a43560ae7be72e4c153420f2b5d7344b75374e.jpg)\
 *Grand Prix Sushi Time Top 8 Players* 
 
 # Top 8 Draft Report
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_SushiDraft3.jpg)  
+![](https://i.ormos.uk/22/db/22dbb91e5229894ea6a82f1bdf9ecd0a40500db7e38f2ae5aae704043742d431.jpg)\
 *Shota Yasooka's Booster Pack in the Top 8 Draft* 
 
 Yasooka opened his sushi booster and contemplated hard about his first pick. He poked around the fifteen pieces of sushi presented to him and went through all of them one by one, flipping some of them over carefully with his pair of chopsticks for inspection.
@@ -98,7 +98,7 @@ The second pick saw him deviate slightly, but not by much. Yasooka followed up h
 
 The Smelt is a type of small fish commonly found in the Atlantic and Pacific Oceans, and would complement his Mackerel greatly. His meal, oops, I mean deck, was off to a good start.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_SushiDraft4.jpg)  
+![](https://i.ormos.uk/95/b7/95b7debe14874586bc582fdbac09f33e1bc522429777513aa479c0f7264f11bd.jpg)\
 *Shota Yasooka agonizes over his next pick.* 
 
 A piece of highly nutritious Tobiko Flying Fish Roe was staring back at him in the third sushi booster and it was a tempting offer. However, Yasooka never looked back and continued to stay disciplined in the most important Top 8 Booster Draft of his life. Rather than switching over, he picked up a second piece of Mackerel.
@@ -111,7 +111,7 @@ Unbeknownst to him, his opponent sitting on the opposite side of the table was i
 
 "That's not 4 picks in a row, but 4 roes in a pick! Fish decks in Legacy have traditionally been bad against Burn Spells, and I'm really worried about Yasooka's chances in his quarterfinals," Rich Hagon mentioned with a grim look on his face.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_SushiDraft5.jpg)  
+![](https://i.ormos.uk/31/9b/319b1aabcfd1bf158d8074cf4fbe3df8eebe9305808c79253e68514a6e381621.jpg)\
 *Commentators Rich Hagon and Nate Price are worried about Shota Yasooka's picks.* 
 
 Despite our opinions, Yasooka continued netting the fish before deciding to dip into his first color. It was a good choice too, because all the Mackerel had started to dry up anyway and he was forced to move into other options.
@@ -124,7 +124,7 @@ Eventually, he rounded off his draft by receiving a vegetable sushi and a pickle
 
 After the Head Judge announced that they had 45 seconds to review their picks without eating them, players headed for the stations to pick up the required amount of wasabi and soy sauce as they needed.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_SushiDraft6.jpg)  
+![](https://i.ormos.uk/1e/e0/1ee05bedf6f850d602dc1e6b0e57db406994d2f873a54af5a1b850b849f8bb2a.jpg)\
 *Shota Yasooka's Grand Prix Sushi Time Top 8 Decklist.* 
 
 So what did he think about his deck?
@@ -162,7 +162,7 @@ So what did he think about his deck?
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_SushiDraftCollage2.png)  
+![](https://i.ormos.uk/01/20/012017e6e2edf6cda60324a73ceb2e459f98e77e8f64cf51ac3fb87abad52b3c.png)\
 *Some of Yasooka's opponent's appetizing decklists.* 
 
 *   [Complete coverage of Grand Prix Chiba](https://web.archive.org/web/20150531000000/https://magic.wizards.com/node/390451)

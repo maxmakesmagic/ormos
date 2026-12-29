@@ -52,7 +52,7 @@ archive_source:
   sha256: e9050775bb58b427a6f480d4a63937cec230427a2e29ba9774506b9ad8f8b1e0
 render_recovery: []
 ---
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day1_Header.jpg)
+![](https://i.ormos.uk/b6/d0/b6d08b00e3eb8e34cc5c251418cfd3ce01d801a97fb3ef6c3aee211a3974766b.jpg)
 
 # Welcome to South America's Largest Grand Prix, Ever!
 
@@ -68,7 +68,7 @@ Well, Aaron Forsythe wasn't wrong about those “rumors”.
 
 This weekend, the final tally was at 1429 - a ten percent jump from 2015 - making it the largest Latin America Grand Prix of all time. It's been 25 years, and we're still going strong. Together, let's grow our community for yet another 25 years!
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day1_EventHall.jpg)
+![](https://i.ormos.uk/9a/b1/9ab19a96747e99c1c5317b12a4f06166947dc6397ba426cfde3077ddfa0d477e.jpg)
 
 # Celebrating 25 Years with Pauper!
 
@@ -108,7 +108,7 @@ However, she shared that she was way more excited about her [Rowan Kenrith](http
 
 As for 26-year-old [Leticia Akemi Kido](https://www.facebook.com/LetsongAkemi) – affectionately known among her friends as 'Mei' – it was her first time cosplaying, and it was also her first Grand Prix. She picked up Magic around six years ago and decided to pluck up her courage to attend Grand Prix São Paulo as [Jace Beleren](https://web.archive.org/web/20180708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren). Mei was also illustrator by profession, and regularly contributed Magic fan art of her own!
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day1_MeiJace.jpg)  
+![](https://i.ormos.uk/4e/23/4e23651b3958b9618f5c43cc8788071063a2f755ee4fe67b7347b83377a3f614.jpg)\
 *Mei, the Mind Sculptor?*
 
 “As this is my first Grand Prix, everything felt so exciting yet unknown to me. I walked into the tournament hall feeling a bit anxious since I had never cosplayed before, much less attended such a huge tournament. I also heard it was the biggest tournament in Brazil! However, everyone was very friendly, and I blended in quickly. Everyone in the tournament hall loves Magic, so it wasn't difficult to become part of the family. I worked really hard on my costume, not only sketching out the plans but also researching my character."
@@ -143,7 +143,7 @@ Traversing across the Atlantic, Carvalho showed up on Friday to participate in y
 
 # The Spellslinging, The Panel, and The Birthday Cake!
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day1_Spellslinging.jpg)  
+![](https://i.ormos.uk/39/bc/39bccc3ef08d1d78cba91a2aef3b438cea8996e89a750de24e57f6ebdcdc289a.jpg)\
 *(From left to right): Aaron Reed, Trick Jarrett, Aaron Forsythe, and Doug Beyer.*
 
 To further kick up the 25th Anniversary celebrations, several Wizards of the Coast staff had made the far-flung journey to Brazil. To kick start their journey, they spent the afternoon gunslinging across a plethora of formats. By 'more', Trick Jarrett meant Unstable Limited / Mini-Masters! Aaron Forsythe attempted to defend his Unstable boosters but ended up giving most of it away.
@@ -158,16 +158,16 @@ To further kick up the 25th Anniversary celebrations, several Wizards of the Coa
 
 No matter that these Wizards of the Coast staff gave away most of their bounty. Once they put their decks away, they took a short break, caught up on live coverage, and then headed for the panel, where they engaged in an extensive range of discussions.
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day1_Panel1.jpg)  
+![](https://i.ormos.uk/5f/e9/5fe96976779ef47805b6591c5338dbcdf4e0fe539dabb06e262583833582542e.jpg)\
 *(Left to right) Carolina Moraes, Doug Beyer, and Aaron Forsythe*
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day1_Panel2.jpg)
+![](https://i.ormos.uk/75/71/7571a7a7f675e63094b11064ec89447b191326f4735da8d878e8245469991565.jpg)
 
 After that, everyone was treated to a bunch of mana cupcakes, and I know for a fact that at least 1500 were lovingly handmade, in addition to the beautiful planeswalker symbol cake! Feel the spark yet?
 
 Meanwhile, a faraway Mark Rosewater was heard echoing across the hall!
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day1_MarkRosewaterHappybirthday.jpg)  
+![](https://i.ormos.uk/ce/08/ce083d586ef8024278ff28a87b8de54ff69663109844870ef19ab390756d7656.jpg)\
 *"Happy Birthday!"*
 
 # Seven 8-0 Players!
@@ -176,5 +176,5 @@ This weekend, players from near and far gathered in Brazil's bustling megapolis 
 
 By nightfall, the first day's eight rounds had reduced that number to a mere 232. Of them, seven led the charge with perfect records of 8-0 namely Sebastian Pozzo, Vitor Warzynski, Luiz Marins, Vinicius Back, Murilo Marquez, Guilherme Monea, and Sebastian Quintana (pictured left to right)!
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day1_8-0Players.jpg)  
+![](https://i.ormos.uk/29/12/291206784c1068c8af74b45d666d7a9284782e96fce483d2705a9f1940bfcd17.jpg)\
 *Congratulations to all 8-0 players!*

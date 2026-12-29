@@ -103,7 +103,7 @@ Here is what I have decided to do: We are going to go over the Fated cycle here,
 
 I figure a little one-two punch will be the best route to value here.
 
-[![](http://media.wizards.com/images/magic/daily/li/2014/li_wk10_290_cardart_fatedinfatuation.jpg)](/en/articles/wallpapers/2014/03-12-wallpaper-of-the-week-fated-infatuation-3)
+[![](https://i.ormos.uk/6d/8c/6d8c79c485765344653e2d37330bf5aad3cad8626b181f74b0847a524996e9ed.jpg)](/en/articles/wallpapers/2014/03-12-wallpaper-of-the-week-fated-infatuation-3)
 
 Fated Infatuation | Art by [Winona Nelson](https://web.archive.org/web/20140312000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22winona%20nelson%22])
 
@@ -236,12 +236,12 @@ Until next week!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Details_Static.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140226043751/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20140312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Born%20of%20the%20Gods%22]) 
+[![](https://i.ormos.uk/ba/1e/ba1ee738a878628ea5e6e199ece97024b69053baae204a07e18949c77551a441.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](https://i.ormos.uk/03/24/0324ecda118b1364fa6035d049830efd07a6d4b2e54d65f3a1c65c57e8602af7.png)](https://web.archive.org/web/20140226043751/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) [![](https://i.ormos.uk/20/96/20965d6cf588e4a5fca465d7439dacbb36bca117650fb9c04f700cf3bba00b58.png)](https://web.archive.org/web/20140312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Born%20of%20the%20Gods%22])
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

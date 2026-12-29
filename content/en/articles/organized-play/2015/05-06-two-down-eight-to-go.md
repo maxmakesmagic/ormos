@@ -76,21 +76,21 @@ The month of May is packed with action, and we just finished two of ten Premier 
 
 This weekend, the Grand Prix circuit makes stops in Europe and North America.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Paris-Black%202.png)
+![](https://i.ormos.uk/a2/48/a2487f0bc07a7ccf8557f8749f63350910593227d52d63822ad702354ef8d846.png)
 
 Paris will continue to highlight the Standard format as it has evolved from week to week since the Pro Tour. Will this European GP be ruled by Dragonlords of the Esper variety, or will this Standard event be swarmed with Den Protectors like last weekend in Toronto?
 
 Everyone who competes in the Grand Prix Paris main event also receives one of these!
 
-![](http://media.wizards.com/2015/images/daily/EN_GrandPrixFAQ_Paris_Gallery_Mat.png)
+![](https://i.ormos.uk/b7/a6/b7a60c784dd592d25ea3d38c5906c1fd2aaaaf336ea0d3f9ed822a6be3940986.png)
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-AtlanticCity-Black%202.png)
+![](https://i.ormos.uk/21/9f/219f558943020a5996ba1e363941ed835e85007399051f6944807835a2f98528.png)
 
 Meanwhile, in North America, Grand Prix Atlantic City will be the first *Dragons of Tarkir* Limited Grand Prix. All competitors at this event will receive the following playmat, featuring the art from [Skywise Teachings](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywise+Teachings).
 
-![](http://media.wizards.com/2015/images/daily/EN_GrandPrixFAQ_AtlanticCity_Gallery_Mat.png)
+![](https://i.ormos.uk/5a/ec/5aecdfdee7f6593a5e502b79b87fb0bc42b379bf1d13725e32960e05160002e0.png)
 
 * * *
 
@@ -100,11 +100,11 @@ We'll have more information on next week's events, featuring the 2014 *Magic Onl
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/LI20150506_MM2.png)
+![](https://i.ormos.uk/d2/8c/d28c88cf4bbe2ad315c59cdc99239533d159660155397a3de70e782e968bea98.png)
 
 And of course, the month of May is building up to what is sure to be a weekend to remember. *Modern Masters* Weekend features three Grand Prix taking place on three different continents, with one very special format making for a memorable celebration of all things related to Modern *Magic*.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Chiba-Black%202.png)
+![](https://i.ormos.uk/0e/67/0e672cd56a6b4f19752f6bc16f3f462a74fac732867b10665b7ad757e690172d.png)
 
 Grand Prix Chiba, one of the three events taking place that weekend, has already cemented itself as an event to remember. Here are a couple of facts about GP Chiba:
 
@@ -120,7 +120,7 @@ Hareruya Inc., the tournament organizer for Grand Prix Chiba, also previewed a c
 
 Last weekend featured the first two of *ten* Premier Play events taking place this month.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-SaoPaulo-Black%202.png)
+![](https://i.ormos.uk/d7/c7/d7c7571d263b09db9f0d16363f7f3f10e61f35d7ff57fb08696a9824fa0e3fbd.png)
 
 Grand Prix São Paulo was a momentous event for Brazil for two reasons. Aside from being the first Latin American Grand Prix to feature [John Avon as an artist](/en/events/2015/gpsao15/the-art-of-john-avon), it was also the largest South American GP with 1,297 players.
 
@@ -162,7 +162,7 @@ The weekend showcased the evolving metagame, some new faces, and a few familiar 
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Toronto-Black%202.png)
+![](https://i.ormos.uk/b3/1c/b31ced116280b9da2160afe0e57b4baed1505b1236006c5495232e176056d272.png)
 
 However, São Paulo wasn't the only Standard Grand Prix going on. Toronto also played host to Standard goodness, and 1,613 players made their way to the flagship city of Ontario's downtown to battle in the main event.
 

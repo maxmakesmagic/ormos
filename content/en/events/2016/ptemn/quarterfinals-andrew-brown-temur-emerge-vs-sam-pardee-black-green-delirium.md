@@ -81,7 +81,7 @@ Pardee had an aggressive start for his deck—full of [Grim Flayer](https://web.
 
 "Business you," Pardee said, attacking.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_pardee.jpg)  
+![](https://i.ormos.uk/8b/33/8b331f249dee52bad21560975fc04906c17f0f2c0015cc721bc4f9fc0913f843.jpg)\
 *Sam Pardee is* all *business.*
 
 Brown's hand was slower and without any emerge creatures, but was perfect against Pardee's hand. Two [Matter Reshaper](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper)s provided early advantage while also netting COD ("cards on death").
@@ -104,7 +104,7 @@ Brown desperately dug for [Kozilek's Return](https://web.archive.org/web/2016080
 
 Pardee caught his fade and replied, "It would've been 'lit'—literally, with a red spell."
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_brown.jpg)  
+![](https://i.ormos.uk/6c/55/6c5517a86ed9c47939bf02853a72361fe38f8840edea3e5236e313fc5c6fb5c0.jpg)\
 *Andrew Brown, so close to lit and yet so far.*
 
 In the second game, this time Brown started his hand with the [Kozilek's Return](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return). After Pardee cast [Grasp of Darkness](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) on the first [Jace, Vryn's Prodigy](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy), Brown said, "His brother's pissed," as he cast a second.
@@ -150,7 +150,7 @@ Pardee had the [Liliana, the Last Hope](https://web.archive.org/web/201608070000
 
 Brown used his set-up turn making [Nissa, Sage Animist](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist) and casting two foundational creatures: [Shaman of Forgotten Ways](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Forgotten+Ways) and [Primal Druid](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Druid). It was unclear which baddie he was fixin' to make.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_pardee2.jpg)  
+![](https://i.ormos.uk/9c/41/9c417ab63bac2f31c628b446557a0a3ee1838bdd2daf496407e8d2574ecf27b3.jpg)\
 *Pardee attempts to divine his opponent's hand through sheer concentration (and educated guesswork).*
 
 Pardee cast [Infinite Obliteration](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infinite+Obliteration), seeing the setup. "Name [Elder Deep-Fiend](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend)," he said as his opponent splayed his hand. "Ah! You had it!" [Emrakul, the Promised End](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) stood out from the rest of Brown's hand. The Deep-Fiends were gone, but now Pardee had another big problem. Madame Squiggles came down the following turn.
@@ -167,7 +167,7 @@ Brown struggled to find the right line. He had [Shaman of Forgotten Ways](https:
 
 "Good question." Brown raspberried his lips, grumbling as he leafed the cards. He found a [Matter Reshaper](https://web.archive.org/web/20160807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper), but had to pass the turn with Liliana on 7 loyalty. Not good.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_brown2.jpg)  
+![](https://i.ormos.uk/1c/74/1c7405a8f98da9a76c8619c5749e0d15ffd487cebafca6d2b292f91772f7889d.jpg)\
 *Brown knows all too well how hard it is to face down an impeding Liliana ultimate.*
 
 It was after that point that Liliana took over. Her ultimate fired off, and with one Zombie token left over from Kalitas, Pardee started by making three Zombies almost immediately.

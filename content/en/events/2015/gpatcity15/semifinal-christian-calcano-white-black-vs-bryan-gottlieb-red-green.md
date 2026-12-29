@@ -72,7 +72,7 @@ Calcano led the way with [Soul Summons](https://web.archive.org/web/201505100000
 
 Both players jockeyed for the dominant board position.
 
-![](http://media.wizards.com/2015/events/gpatc15/gpatcity-semi-calcano.jpg)  
+![](https://i.ormos.uk/c9/b0/c9b0683eb213049feff71f1e9ce2938c25b3b7b7e6aa9de2c4398d70c8e62a7c.jpg)\
 *Christian Calcano couldn't hide his smile throughout his semifinal match.*
 
 [Colossodon Yearling](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossodon+Yearling) shored up a defense for Gattlieb, but Calcano attacked with everything to trade a Mage for the Swine, then exploit his Rats to finish off the Yearling from Silumgar Butcher. Sabertooth Outriders traded with the other Mage as [Mastery of the Unseen](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) appeared for Calcano.
@@ -91,7 +91,7 @@ Gottlieb attacked anyway with his trampling army, and Calcano blocked to fall to
 
 Calcano's aggressive plans seemed to be crumbling.
 
-![](http://media.wizards.com/2015/events/gpatc15/gpatcity-semi-gottlieb2.jpg)  
+![](https://i.ormos.uk/4f/40/4f40a188541049c4fad6698c2773d487f2542ca131cea0bd0e49f4e6be128f6e.jpg)\
 *Bryan Gottlieb was similarly cheery as his opponent, and looked to close in on a Grand Prix finals.*
 
 Calcano attacked with both of his creatures anyway, representing [Artful Maneuver](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artful+Maneuver) and other tricks. Gottlieb paused before letting the damage through and falling to 15 life. [Soul Summons](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Summons) was Calcano's move before passing: he had missed his fourth land drop.

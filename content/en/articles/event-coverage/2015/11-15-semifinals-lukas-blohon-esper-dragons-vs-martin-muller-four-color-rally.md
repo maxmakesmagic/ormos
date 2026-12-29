@@ -54,7 +54,7 @@ Blohon, on the other side of the table, said that the key would be to play a tur
 
 Müller, on the play, managed to get Blohon down to five life before the Blohon cast [Crux of Fate](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate). At that time, Müller had two [Catacomb Sifter](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter), two [Elvish Visionary](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary), [Jace, Vryn's Prodigy](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy), [Nantuko Husk](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), and a [Grim Haruspex](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Haruspex) on the board. The sweeper resolved, giving Müller six card-draw triggers and twelve scry triggers. But how to stack them?
 
-![](http://media.wizards.com/2015/events/gpbru15/gpbru15_sf2_muller.jpg)  
+![](https://i.ormos.uk/bf/27/bf278654e5983bae72fc50cbea7dc20fd2b256ed100e357b2b94625319317f45.jpg)\
 *Martin Müller* 
 
 After some thought, Müller decided to scry twice, then draw a card six times in a row. In other words, he got 6 [Preordain](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)s.
@@ -75,7 +75,7 @@ Both players had [Jace, Vryn's Prodigy](https://web.archive.org/web/201511150000
 
 On turn six, when Blohon had managed to trade one-for-one against most of Müller's threats, he cast [Duress](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) to make sure that the coast was clear and added [Dragonlord Ojutai](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) to the board, while ticking up [Jace, Telepath Unbound](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound)'s loyalty. All Müller had was a lone [Nantuko Husk](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), along with a few other creatures and a [Dispel](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) in his hand.
 
-![](http://media.wizards.com/2015/events/gpbru15/gpbru15_sf2_blohon.jpg)  
+![](https://i.ormos.uk/7e/53/7e53fb1906c14c20e22897fb535bd8237e4ba511cde848d56d285f05a50237e5.jpg)\
 *Lukas Blohon* 
 
 Müller could have clawed back into the game if he had drawn [Rally the Ancestors](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors), but he never did and succumbed to the steady card advantage that Blohon's Jace and [Dragonlord Ojutai](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) provided turn after turn.

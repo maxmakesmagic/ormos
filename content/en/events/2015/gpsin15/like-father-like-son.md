@@ -56,13 +56,13 @@ Kerry Tan has been a *Magic* player for over a decade and shares with me that he
 
 "There is a local game store within walking distance of where I used to live and I was there regularly to hang out with my pals. I am also on the constant lookout for Limited Edition playmats and figurines and my most recent acquisition was the limited Pro Tour Exclusive Nicol Bolas Pop!"
 
-![](http://media.wizards.com/2015/events/gpsin15/Nicol-Bolas.jpg)
+![](https://i.ormos.uk/d5/00/d5003ac58075a2b2d8c56bd1c560a0f5409d24bbcbaaf3c9d50e0ed40776c36c.jpg)
 
 But that was when he was a strapping bachelor though. A hectic work schedule and marriage has got in the way of a more active *Magic* lifestyle.
 
 He cut down on his hours from the hobby to focus on being the family man, but now that his kids are old enough to behave themselves, he has the luxury of bringing them to attend Grand Prix with him.
 
-![](http://media.wizards.com/2015/events/gpsin15/Father-and-Son.jpg)
+![](https://i.ormos.uk/99/79/9979a4e16f2594cbee73c485eb66c625bdfbb2324669ba5a2838fabe8bc5766d.jpg)
 
 Anyway, can you recall what you were doing at seven years old?
 
@@ -70,7 +70,7 @@ You were probably in grade school then. Practicing penmanship, running around th
 
 Whatever it was, I find it hard to believe that you were participating at a Grand Prix. Sure enough, Sebastian Tan has also been turning heads simply by walking around the sea of players twice his height.
 
-![](http://media.wizards.com/2015/events/gpsin15/Sebastian.jpg)
+![](https://i.ormos.uk/d4/39/d439f925c9bfa50c714406340cc624bde28d4e544a696fa90b8a99af2cb2b4b7.jpg)
 
 Sebastian is the youngest competitor today at seven years old and is armed with the infamous Boros Burn deck. The boy's very good with numbers and it should not be difficult to add up 3s and 4s.
 

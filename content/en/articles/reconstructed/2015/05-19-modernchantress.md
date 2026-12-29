@@ -73,7 +73,7 @@ As one of my favorite formats to play, and one that I had a hand in creation in,
 
 A place that you could even call…*enchanting.*
 
-*![](http://media.wizards.com/2015/images/daily/Art_angel.jpg)*
+*![](https://i.ormos.uk/25/3a/253a412e61b3eab5a044b133a871b56ecd353f8cf73806e54b3cfadf5725f85f.jpg)*
 
 The creativity in Modern is paramount to me. (For some more great examples, definitely don't miss the whopping 20+ decks in the McArtor's Mentions section this week—there were some really, really great submissions this week!) This week I wanted to feature something we haven't looked at in a Modern ReConstructed article yet. It has some hallmarks of a deck you might recognize—but don't think it's just the same as it appears in other formats. It's full of surprises.
 

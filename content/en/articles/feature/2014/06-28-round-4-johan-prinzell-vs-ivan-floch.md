@@ -65,7 +65,7 @@ Although the pressure isn't as high this early in the tournaments as in the "win
 
 Round four saw Johan Prinzell of Sweden, who made top 8 at GP Vienna last year against Slovak Ivan Floch. The latter being both a Pro Tour and Grand Prix Regular, currently sitting at 27 Pro Points. He is looking to make a few here to hit 35 at Pro Tour *Magic 2015* to lock up Gold Status for next season.
 
-![](http://media.wizards.com/2014/events/gpmil14/FM4Prinzell.jpg)
+![](https://i.ormos.uk/80/5b/805b7f24d1181d6a964525ff8be1de391fd0d8f8b7a3d0c55e5cc17eb9ae15e1.jpg)
 
 As the players shuffled up for the first game, Floch had a big smile on his face, warning the coverage reporter that his Blue/White deck might a few unorthodox cards in it, flashing an [Eidolon of Rhetoric](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Rhetoric) after drawing his opener.
 
@@ -83,7 +83,7 @@ Ivan, left with just his [Eidolon of Rhetoric](https://web.archive.org/web/20140
 
 Prinzell, looked the smallest bit more enthusiastic when he got to cast an [Eidolon of Blossoms](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms) on his turn, drawing a card for it, and pass back to Floch.
 
-![](http://media.wizards.com/2014/events/gpmil14/FM4Game-One.jpg)
+![](https://i.ormos.uk/3f/43/3f4309628d32102b739bbeb0b39f6c5a9ba262ac07e42bdf8e6ff2e84d3f56f3.jpg)
 
 Ivan, still with nothing but Plains debated for a while whether to take out one of Prinzell's creatures with a [Last Breath](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath), but finally decided not to, thinking he might get a better opportunity. He also didn't really want to give Prinzell the four life he would gain from the White instant.
 
@@ -113,7 +113,7 @@ Both players kept their openers in Game Two. Ivan leading with [Loyal Pegasus](h
 
 Floch took over the initiative with a [Nyxborn Triton](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Triton), before Prinzell cast the familiar [Eidolon of Blossoms](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms), drawing his fourth card of the match from the *Journey into Nyx* limited all star.
 
-![](http://media.wizards.com/2014/events/gpmil14/FM4Game-Two.jpg)
+![](https://i.ormos.uk/ef/eb/efeb12be0e50bddf0110222fcecf7b5b942a7ea3cc63b7f5e4c712fc7af24fe7.jpg)
 
 Ivan shrugged and attacked with his Nyxborrn/Pegasus duo, putting Prinzell to 16, before passing.
 

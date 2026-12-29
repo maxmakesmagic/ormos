@@ -141,7 +141,7 @@ Both builds of the deck take full advantage of [Shaman of the Pack](https://web.
 
 “I was skeptical when I first saw it because I assumed the deck needed to assemble Ezuri and overrun opponents, but with [Collected Company](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) you get a lot of Elves very consistently so just one or two Shaman triggers can be 15-16 damage,” Baeckstrom said. “The biggest problem for the deck is that it's slightly slower goldfish than some of the other fast decks like Infect or Affinity or Abzan Company. But the advantage that it has over all those is that because it's so redundant it's less susceptible to the removal suite out of Eldrazi. One [Path to Exile](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), [Dismember](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) or Thought-Knot can't ruin your entire game plan like it sometimes can against those other decks.”
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_elves_baeckstrom.jpg)  
+![](https://i.ormos.uk/8b/d2/8bd25f5232280d2731f7bbc9fdd6b75683b815f247d71177e48669d885e00941.jpg)\
 *Andrew Baeckstrom*
 
 There are several key difference between the aggressive and combo versions. While Baeckstrom has a suite of lands that help enable his primary game plan — [Pendelhaven](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven) and [Horizon Canopy](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Canopy) keep the pressure coming — the combo build that Nass and Utter-Leyton brought to Detroit includes [Dryad Arbor](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) and [Forbidden Orchard](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Orchard). The reason for both lies in the deck's primary engines: [Cloudstone Curio](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio) and [Beck // Call](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beck+%2F%2F+Call).
@@ -156,7 +156,7 @@ It's a deck that Matt Nass has piloted in one form or another for a decade, and 
 
 “If people are playing a lot of Jund or [Pyroclasm](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) or [Anger of the Gods](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods), you don't want to play it. But if those cards aren't popular then it's a really good choice.”
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_elves_nass.jpg)  
+![](https://i.ormos.uk/bc/c9/bcc9ca1a35463f88f1c14696bae4b857c0202a0303a231f4136aeca1fa9951e6.jpg)\
 *Matt Nass*
 
 <section class="archive-deck" data-deck id="combo_elves__matt_nass">

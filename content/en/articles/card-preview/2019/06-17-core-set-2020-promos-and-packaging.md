@@ -125,12 +125,12 @@ These packs contain four cards each, using four slots for cards to be pulled fro
 
 Now that you've seen the promos themselves, there's only one thing left for me to showcase: the packaging!
 
-![Booster Display](https://media.wizards.com/2019/images/daily/iouBbUvcyn.png)
+![Booster Display](https://i.ormos.uk/d5/fd/d5fd4d5cfa906a13d6f000ea0d182aa44f71e56ea34af2ae376f4d15d4116b55.png)
 
-![Booster Packs 1](https://media.wizards.com/2019/images/daily/GS5aosx4dw.png)![Booster Packs 2](https://media.wizards.com/2019/images/daily/ULsmnu22YW.png)![Booster Packs 3](https://media.wizards.com/2019/images/daily/MlSXolmm4G.png)
+![Booster Packs 1](https://i.ormos.uk/88/fc/88fccb2da25093f047722ceead102aea25f37a51806928e7a8b46ad3b2c841f8.png)![Booster Packs 2](https://i.ormos.uk/18/d5/18d50a00908c6c184b2b2eaba6f266eb5bb8112d0a0dfb4987d10c53c1706efa.png)![Booster Packs 3](https://i.ormos.uk/6e/fb/6efbe0432304be6a1177123ac40ce393467eeb75cc92b84523e4f22d2bd6ca4a.png)
 
-![](https://media.wizards.com/2019/images/daily/BR2czMwyHU.png)![](https://media.wizards.com/2019/images/daily/YB8xDEPqEL.png)![](https://media.wizards.com/2019/images/daily/FOlBnwliA5.png)
+![](https://i.ormos.uk/60/3b/603b97f88a17349910c5b937113ed502c9052f7bfb7dd859a0605c2bbb5b076d.png)![](https://i.ormos.uk/ae/ca/aeca77a86df81b99f7cd25cc0d0cf269394b3e04272d2b6dea1ed4eadbc9655e.png)![](https://i.ormos.uk/29/cb/29cbc8721a02e78d6ccf3b427f4772de0e855e93b15b860dc653204fb637dac0.png)
 
-![](https://media.wizards.com/2019/images/daily/RcUBA0DiyH.png)![](https://media.wizards.com/2019/images/daily/MhLByWcwVS.png)
+![](https://i.ormos.uk/90/2d/902dea701b76082fff89d0fae4ba3d2be40a03b9329d5b7d989765eb57f874db.png)![](https://i.ormos.uk/19/fa/19faabf7eb0e336a8fcd1387de308e998d3333266e0d92b9f7ad9cc67726ce21.png)
 
-![Bundle](https://media.wizards.com/2019/images/daily/Uo589miyJQ.png)
+![Bundle](https://i.ormos.uk/f7/68/f768fe772face2c84c558df50f5001087de2632775f83c29fb917aeb68517659.png)

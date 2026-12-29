@@ -84,7 +84,7 @@ As one last Eldrazi twitched at his feet, Gideon cast a glance around at his com
 
 The titans were creeping along, not quite side by side, leaving twin trails of destruction in their wake. But where Ulamog left the all-too-familiar bony dust behind him, Kozilek's trail was a bizarre swatch of gleaming stone formed in strange square spirals, coated in a sickly sheen of violets and greens. Of course, their spawn teemed around them as well, but Gideon saw no other signs of life.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Ruin-In-Their-Wake.jpg)
+![](https://i.ormos.uk/70/29/7029a15953e7a48260c13ff477609e3d07b253cef59ba5b1bdf718a59f94f252.jpg)
 
 [Ruin in Their Wake](https://web.archive.org/web/20160204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruin+in+Their+Wake) | Art by [Jason Felix](https://web.archive.org/web/20160204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -138,7 +138,7 @@ Chandra made a strangled sort of sound.
 
 "But maybe *four* of us can," Gideon said.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Gideon.jpg)
+![](https://i.ormos.uk/9f/41/9f417335e40a9881121349fab365ead826bbe09935e26a63311f8464829b1da0.jpg)
 
 [Oath of Gideon](https://web.archive.org/web/20160204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Gideon) | Art by [Wesley Burt](https://web.archive.org/web/20160204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -170,7 +170,7 @@ But it was Nissa who spoke next, kneeling to touch the dusty ground. "I have see
 
 She stood up, dust falling from her clenched fist. "Never again," she said. "For Zendikar and the life it nurtures, for the life of every plane, I will keep watch."
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Nissa.jpg)
+![](https://i.ormos.uk/19/74/1974fe7896b5532a8617cf6fe8c3e0a2fe50355667ee17c1891c76a524fa700e.jpg)
 
 [Oath of Nissa](https://web.archive.org/web/20160204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) | Art by [Wesley Burt](https://web.archive.org/web/20160204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -188,7 +188,7 @@ Gideon thought of Theros, of Bant, of Ravnica.
 
 Jace nodded decisively. "Never again. For the sake of the Multiverse, I will keep watch."
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Jace.jpg)
+![](https://i.ormos.uk/9f/7f/9f7f1f1e01f9ec20d79035a441b4d21ba8ebb280d5162a42ffb969a85b7eab2d.jpg)
 
 [Oath of Jace](https://web.archive.org/web/20160204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Jace) | Art by [Wesley Burt](https://web.archive.org/web/20160204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -200,7 +200,7 @@ She turned her head and met Nissa's gaze. "But here's the thing," she said. "I'v
 
 She took a deep breath and let it out with a puff. "Every world has its tyrants, following their own desires with no concern for the people they step on. They're no different from the Eldrazi. So I'll say it: never again. If it means that people can live in freedom, yeah, I'll keep watch. With you."
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Chandra.jpg)
+![](https://i.ormos.uk/ef/1c/ef1c895d7c6e7679ae59ea1bac5f57ceaf7d90ba4e9e9cffa5b11152d2a9744f.jpg)
 
 [Oath of Chandra](https://web.archive.org/web/20160204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Chandra) | Art by [Wesley Burt](https://web.archive.org/web/20160204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -224,7 +224,7 @@ All Gideon's work over the past months had come down to this, he realized. To th
 
 Even if that was all he had accomplished, it was enough.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Call-the-Gatewatch.jpg)
+![](https://i.ormos.uk/d3/cb/d3cb38b3c50a056a7130a3204be67e7f22501992431352fc93490046a4b2e800.jpg)
 
 [Call the Gatewatch](https://web.archive.org/web/20160204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Gatewatch) | Art by [Yefim Kligerman](https://web.archive.org/web/20160204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yefim+Kligerman%22%5d)
 

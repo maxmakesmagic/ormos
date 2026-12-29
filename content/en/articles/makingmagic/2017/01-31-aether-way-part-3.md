@@ -166,7 +166,7 @@ I'm happy to say direct damage is back on the upswing and that [Shock](https://w
 
 **Skyship Plunderer / Lifecrafter's Gift / Maulfist Revolutionary / Winding Constrictor**
 
-![](http://media.wizards.com/2017/images/daily/MM20170130_Counters.png)
+![](https://i.ormos.uk/7e/9a/7e9a9c4eafe430179d2b8c10d115fd92632f6638e978028825c13e2c88d489c4.png)
 
 *Kaladesh* tried to use proliferate (the mechanic from *Scars of Mirrodin* block). It didn't work out. *Aether Revolt* tried to use proliferate. It still didn't work out, but the rationale for us wanting to use it, its synergy with what the block was up to, was still there. So we decided that we'd make use of it in small doses. Not enough to name it, but enough to get some of the functionality.
 

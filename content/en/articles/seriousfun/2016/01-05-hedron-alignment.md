@@ -81,7 +81,7 @@ Let's start with...
 
 # Spike
 
-![](http://media.wizards.com/2015/images/daily/FD5EAXngia_en.png)
+![](https://i.ormos.uk/b4/b1/b4b17de0fbb7b227752ae0370a645d3604dbe4985528a22b9889a9c6dda62970.png)
 
 For Spike, Hedron Alignment gives you a hexproof enchantment for three mana that lets you scry repeatedly for two mana. This is repeatable scrying, and that is very rare. Scry tends to be something you get to do once and not again. Whether you get to do it when a [*Theros* block Temple](https://web.archive.org/web/20160105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&format=+%5b%22Theros%20Block%22%5d&name=+%5bTemple%5d+%5bof%5d) enters the battlefield or as a bonus on an instant or sorcery, it tends to be a one-time benefit.
 
@@ -125,7 +125,7 @@ So let's break this down and see just what has to happen to win the game with He
 
 *One copy of Hedron Alignment exiled*. There are plenty of ways for you to exile your own cards. At this point, though, we are starting to put cards in the deck just to make Hedron Alignment win the game. However, it can be done! We can use [Manipulate Fate](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manipulate+Fate), [Force of Will](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), and several cards that exile cards from target player's library rather than put them in the graveyard. If you find your opponents are playing Eldrazi, they may involuntarily help you with your dilemma! Step three is difficult, but doable.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_0rAfFxM1Qk.jpg)
+![](https://i.ormos.uk/67/64/6764d1fa9909889c8cf5018d2f1a8e17b00133ad7207ade580b1f2e695b3480c.jpg)
 
 Hedron Alignment | Art by [Craig J Spearing](https://web.archive.org/web/20160105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 

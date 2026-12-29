@@ -93,19 +93,19 @@ For example, take Dispel.
 
 Because it's a blue card, Dispel could technically be Azorius, Dimir, Izzet, or Simic. But if you examine the art carefully, you'll figure out which one it *really* is.
 
-![](http://media.wizards.com/images/magic/daily/arcana/1096_dispel.jpg) 
+![](https://i.ormos.uk/3f/c6/3fc61152612b2b9c0882f3bfbf146462886a5b50b021a90877aa2cc01ce2d35c.jpg)
 
 Dispel | Art by [Chase Stone](https://web.archive.org/web/20121105000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chase%20stone%22])
 
 Give up? Click here to see the answer!
 
-![](http://media.wizards.com/images/magic/daily/arcana/1096_dispel.jpg) 
+![](https://i.ormos.uk/3f/c6/3fc61152612b2b9c0882f3bfbf146462886a5b50b021a90877aa2cc01ce2d35c.jpg)
 
 Dispel | Art by [Chase Stone](https://web.archive.org/web/20121105000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chase%20stone%22])
 
 It's Simic! The mage is clothed in the Simic garb and he's got the characteristic facial spirals. And there's something else you might not have noticed. Click here to see something really neat!
 
-![](http://media.wizards.com/images/magic/daily/arcana/1096_dispel2.jpg) 
+![](https://i.ormos.uk/a2/67/a267f0728af2bd3080493b798651bf4bdfe9225b92bab0be5bf16a80d3f2fe4b.jpg)
 
 Dispel | Art by [Chase Stone](https://web.archive.org/web/20121105000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chase%20stone%22])
 

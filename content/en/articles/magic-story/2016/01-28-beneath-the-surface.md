@@ -88,7 +88,7 @@ Self-assess. Nothing felt broken. All fingers and toes were where she left them,
 
 Beside Jori, a warm glow bloomed in the water where she conjured a small, flickering flame at the core of a large bubble. In the light, she continued her inspection. Bruised and sore but nothing serious, she confirmed.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Jori-En_Ruin_Diver.jpg)
+![](https://i.ormos.uk/cc/4a/cc4afbd668376d98aa09c1cc07c7e54146f9f12a858abc87be5ff06807e3b344.jpg)
 
 [Jori En, Ruin Diver](https://web.archive.org/web/20160128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jori+En%2C+Ruin+Diver) | Art by [Igor Kieryluk](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bIgor%5d+%5bKieryluk%5d)
 
@@ -114,7 +114,7 @@ The hedron network had failed. Ulamog was free.
 
 And then Kozilek.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Kozilek-the-Great-Distortion.jpg)
+![](https://i.ormos.uk/1a/9e/1a9ef436831e47bd725dfa2ee42c22cb5b9160f8846b3327ca2342aa7d715a4c.jpg)
 
 [Kozilek, the Great Distortion](https://web.archive.org/web/20160128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+the+Great+Distortion) | Art by [Aleksi Briclot](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bAleksi%5d+%5bBriclot%5d)
 
@@ -208,7 +208,7 @@ Jori thought she was. But then her vision suddenly became pinched, and she was l
 
 And then, reality compressed, and everything sped up until the cliff face filled Jori's vision entirely. She was feet from the opening that Kiora described. But the way was suddenly obstructed where a segmented mass rose up from the depths. Jori first thought it to be one of Kiora's pets, but the thing unfurled to reveal a collection of limbs that reached out to span the width of the opening. Eldrazi. It wasn't a tangle of fleshy tentacles with a bony faceplate like so many of the other ones she'd faced. No, this one had shards of black glass hanging above in perfect symmetry like the titan, Kozilek.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Deepfathom-SkulkerB.jpg)
+![](https://i.ormos.uk/87/64/8764d99eb3447edf0139fa0d04266795c7c89813ce3a98783cb4bfd993e6a5f6.jpg)
 
 [Deepfathom Skulker](https://web.archive.org/web/20160128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepfathom+Skulker) | Art by [Raymond Swanland](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -226,7 +226,7 @@ Kiora nodded. "How he remained undetected all this time?"
 
 She and Kiora were standing on an outcrop in a subterranean landscape. The flow of water that carried them through the cliff face had deposited them there, and from their position, they saw an enormous enclosed vista of angled spirals that shone with ripples of prismatic color. Jori knew these alien shapes. They belonged to Kozilek, and in spite of herself, Jori thought they might have been the most beautiful things she had ever seen.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Unknown-Shores.jpg)
+![](https://i.ormos.uk/9f/da/9fda884b3b7fb422b9fc969fcf1a4fffe1a97b091fa07e19a5600c3f3937d51f.jpg)
 
 [Unknown Shores](https://web.archive.org/web/20160128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unknown+Shores) | Art by [Jung Park](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJung%5d+%5bPark%5d)
 
@@ -346,7 +346,7 @@ Jori did her best to stay on top of the pile as she made her way toward the cent
 
 Goblins—a lot of them—clung to the walls. One was so close that it retreated from Jori's torch.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Goblin-Dark-Dwellers.jpg)
+![](https://i.ormos.uk/2c/24/2c24a53e423af3fdf0b67110fb8f7f0591c1a1521fd91608938afa5fe9518865.jpg)
 
 [Goblin Dark-Dwellers](https://web.archive.org/web/20160128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers) | Art by [Steven Belledin](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSteven%5d+%5bBelledin%5d)
 

@@ -61,7 +61,7 @@ render_recovery:
 ---
 1,265 players gathered in Barcelona, Spain, for the third Standard Grand Prix weekend following the current format's debut at Pro Tour *Aether Revolt* a little over a month ago. All of the usual suspects from Europe were in attendance of course, including (1) Márcio Carvalho and (8) Lukas Blohon, both fresh off a Top 4 finish at last week's *Magic Online* Championship, as well as Top 25 players (13) Ondřej Stráský, (14) Ivan Floch, and (21) Joel Larsson. 
 
-![](http://media.wizards.com/2017/events/gpbar17/h_BCN_d1highlights1.jpg)
+![](https://i.ormos.uk/d6/91/d691753ab1f4a0f95deb064ff361ad2a92586be1e0917def685ffb3a4f30f64e.jpg)
 
 As befits the fameously cosmopolitan Barcelona, Pro Tour *Gatecrash* Champion Tom Martell from the United States and several Asian players like four-time Grand Prix Top 8 competitor Chapman Sim and two-time Pro Tour Top 8 competitor Yuta Takahashi added some international glamour. 
 
@@ -89,7 +89,7 @@ Dagen was referring to what could be described as the transformational sideboard
 
 At the very least, Black-Green would need a major overhaul to adapt to the environment and its challenges. Such was the premise of [a recent article by Pascal Maynard](http://www.channelfireball.com/articles/black-green-is-not-dead/), advice wisely heeded by one of the few players to find success with Black-Green this weekend so far. The following was an actual decklist handed in by one Grand Prix Trial winner on Friday: 
 
-![](http://media.wizards.com/2017/events/gpbar17/h_BCN_d1highlights2.jpg)
+![](https://i.ormos.uk/c8/55/c855b6632c1c23546fddb6b6b55f48b5e4f91164dc3cbee88208bb062d529a56.jpg)
 
 I should probably mention that this is *not* how a decklist is supposed to look, even if judges were being lenient at the Trials here, especially with players who entered multiple Trials. Kids, don't try this when you're not at home! 
 
@@ -109,7 +109,7 @@ Meanwhile, an archetype outside of the Big Two, Three, or supposed Big Four reco
 
 "You might think of Mardu as this super aggressive beatdown deck, but after sideboarding, especially on the draw, it really isn't. Cards like [Scrapheap Scrounger](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), [Heart of Kiran](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), and [Toolcraft Exemplar](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar) aren't good when you're behind, so you need to adopt a different game plan," said Nielsen, "just like the French did with their planeswalkers at Grand Prix Utrecht."
 
-![](http://media.wizards.com/2017/events/gpbar17/h_BCN_d1highlights3.jpg)
+![](https://i.ormos.uk/4a/66/4a66c581f4b158525a8b01d8bb53fa90199a213d4ef2aef8ea83217f8683ba5d.jpg)
 
 Instead of his own planeswalkers, which Nielsen expected everyone to come prepared for by now, he was sideboarding a different breed of creatures. "Like [Ayli, Eternal Pilgrim](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayli%2C+Eternal+Pilgrim). That's a 2-drop which is actually good at blocking. After sideboarding I usually have two Ayli on the draw, zero on the play."
 
@@ -198,7 +198,7 @@ Pro Tour *Theros* Champion and 2013–2014 Player of the Year Jérémy Dezani ha
 
 About the origins of it, Dezani said: "Martin Dang played it to an 11-4 finish at Grand Prix Utrecht, going 5-1 against Mardu. Two of his losses came against random blue-black [Metalwork Colossus](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) decks, which are probably safe to disregard. So it had a very good record against the dominant decks of the format. I tried it out for myself on *Magic Online* and went 5-0 in three queues, one just yesterday." 
 
-![](http://media.wizards.com/2017/events/gpbar17/h_BCN_d1highlights4_2.jpg)
+![](https://i.ormos.uk/67/91/6791c798bc97ab393f7f7d29cdb64252c95b6e10b33e14abd26c5a4611604ae1.jpg)
 
 Dezani basically liked everything about the deck. In particular: Blanking opponents' Fatal Pushes because the only creature in the main deck was [Torrential Gearhulk](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk). Sideboarding in creatures when least expected, especially [Thing in the Ice](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) against all of the power 3 attackers like [Scrapheap Scrounger](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger). And the main-deck copies of [Release the Gremlins](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Release+the+Gremlins). "Good against everything but Saheeli, but that's a good matchup before sideboarding anyway. Even then you will often kill a [Whirler Virtuoso](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) and then turn a Thopter into a Gremlin on your turn."
 
@@ -288,7 +288,7 @@ Martin Jůza had been among the first I talked to on Friday. At that point, Jůz
 
 However, Jůza also knew there was chance he would audible, giving it ten to twenty percent. In the end he did, but switched to another interesting deck, an updated version of his Jund Energy Aggro which had taken him all the way to the Top 8 at Pro Tour *Aether Revolt*. 
 
-![](http://media.wizards.com/2017/events/gpbar17/h_BCN_d1highlights5.jpg)
+![](https://i.ormos.uk/ae/f5/aef52ff4320a42aaf42c1a12996ef1060d09f33b5adf1fb711ad6ebd2fdb91c5.jpg)
 
 Jůza explained why Jund was a fine choice for the current metagame. "People are cutting down on Fatal Pushes at the moment because [Shock](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)'s better against Saheeli. Then you also have your own [Shock](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s, plus [Unlicensed Disintegration](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration), so you have great removal. The deck is specifically good against Four-Color Saheeli and it's just generally good because it attacks from so many different angles. It has [Scrapheap Scrounger](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) which is annoying, planeswalkers, cheap creatures like [Voltaic Brawler](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Brawler), the big stuff like [Verdurous Gearhulk](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk), and I also ran two [Skysovereign, Consul Flagship](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skysovereign%2C+Consul+Flagship). You also have [Greenbelt Rampager](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenbelt+Rampager) which is good right now because people play [Oath of Chandra](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Chandra) and there are a million 3/2 creatures right now."
 
@@ -373,7 +373,7 @@ Ironically, Jůza took two early losses on Saturday versus [Aetherworks Marvel](
 
 Finally, it was time to address one of the players who actually did choose [Aetherworks Marvel](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel). For that, I turned to Marc Tobiasch who had built quite a few interesting decks in recent months as well as a reputation for doing so. For example, he was behind the [Metalwork Colossus](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) deck which had made the news at Grand Prix Utrecht and he had piloted his very own [Jeskai Ascendancy](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) deck to a ninth-place finish at the 2016 World Magic Cup.
 
-![](http://media.wizards.com/2017/events/gpbar17/h_BCN_d1highlights6.jpg)
+![](https://i.ormos.uk/4e/29/4e29103dc87caa53fab882ce92ce3fcebf5e29ced745fc3ac1b9ee3c20fae8e3.jpg)
 
 So why was everyone talking about [Aetherworks Marvel](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) all of a sudden? Tobiasch didn't know that either. "I've been playing the deck for a while now and already did so at Grand Prix Utrecht. The deck is actually very similar to Four-Color Saheeli. It uses the same energy shell, has [Rogue Refiner](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner) to go through the deck and [Whirler Virtuoso](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) to buy time. I even have [Chandra, Torch of Defiance](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) as well. Saheeli has the problem that you need two cards for a proper win, although the durdle aggro plan sometimes works too, of course. With this deck, on the other hand, you just need [Aetherworks Marvel](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) and you're good."
 
@@ -460,7 +460,7 @@ However Tobiasch was quick to point out that the deck didn't need to go [Aetherw
 
 After nine rounds, six players stood atop the standings with pristine records of 9-0. Five of them you can find pictured below, left to right: Michal Lipinski, Kazuma Matsumoto, Miguel Castro, Paulo Pinto, and Louis Snazle.
 
-![](http://media.wizards.com/2017/events/gpbar17/h_BCN_d1highlights7.jpg)
+![](https://i.ormos.uk/1b/0d/1b0d658b516fe99f802eec0b4efa99e24d4a41e6349331668415e8f8a8580fa7.jpg)
 
 Michal Lipinski was the first to advance to 9-0. In his day job, the 27-year-old from Warsaw, Poland, was working in software quality assurance; this weekend the quality of his Mardu Ballista deck assured a perfect run on Day 1. When asked for his special tech, Lipinski shrugged, then offered: "Three [Aethersphere Harvester](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester). A great choice, they helped a lot today."
 
@@ -474,7 +474,7 @@ Meanwhile, Louis Snazle, a 20-year-old delivery driver from Birmingham, England,
 
 Marcus Angelin, a 35-year-old chemist from Stockholm, Sweden, sadly had to leave before the group photo was taken and can be seen below. Playing Mardu Ballista, Angelin listed his feature match against (13) Ondřej Stráský when asked whether anything special had come up during his rounds. "I managed to make two severe misplays and still win. Severe, like really."
 
-![](http://media.wizards.com/2017/events/gpbar17/h_BCN_d1highlights8.jpg)
+![](https://i.ormos.uk/4e/35/4e3552004d19d94f88fbd5a22de7fc7a059c2484de7a635842467f388a5bf8ca.jpg)
 
 That's the story of Grand Prix Barcelona's Day 1. Sometimes you get to play flawlessly, sometimes you don't. Sometimes you find the key to success in [Archangel Avacyn](https://web.archive.org/web/20170311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn), other times you simply fail to find a Gideon.
 

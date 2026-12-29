@@ -187,7 +187,7 @@ To say that these two decks were in the spotlight would be an understatement: Bo
 
 David Ochoa shared one battlepland.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15_ochoa-ff.jpg)  
+![](https://i.ormos.uk/a9/4b/a94bf1fce6fba5c7a73a8bb617d0a86f8b947429e823fedc5bbd5d2beece2700.jpg)\
 *David Ochoa was one of the many mainstays of the Pro Tour in attendance at Grand Prix San Diego.*
 
 “You can fight monored generally by killing their creatures,” he explained. “All they’ll have left is burn spells. The important thing is to make sure their creatures don’t get in for damage. That’s how they’ll kill you. Leaning on a creature dealing more than three damage is what they rely on so they don’t have to draw as many burn spells. If you’ve given the playing against red and you have the option to kill one of their creatures you should. If they don’t have any creatures at all that’s really good. When you can do that and progress the game and get to the point where both players are making land drops you should generally beat them with your more expensive spells. They’ll have more impact.
@@ -200,7 +200,7 @@ Anyone playing Mountains this weekend will should have considered what other dec
 
 Another player that’s spent the past few weeks iterating on Standard is No. 19-ranked Josh Utter-Leyton. As a player known for testing and tuning decks across formats, Utter-Leyton would know what makes the deck he played at the Pro Tour – Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) – work and, therefore, what would make it fail.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd_utter-leyton-qq1.jpg)  
+![](https://i.ormos.uk/2d/67/2d6779b5ece9841de15b771a7d39c080b242244d1c10f9ba1c3fb97481d84e82.jpg)\
 *No. 19-ranked Josh Utter-Leyton had already seen the best decks in the format. He also knew what could beat them.*
 
 “If you can kill an [Ensoul Artifact](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) target for two mana that’s all you need to do,” he said. “The good cards are very good in the deck but the bad cards are bad – like [Chief of the Foundry](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Foundry). You need a lot in play for the Chief to be as good as something like [Mantis Rider](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider). Basically, if you’re able to pick apart their good cards they’ll be left without a deck. If you can answer [Ensoul Artifact](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) and [Ghostfire Blade](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) you’ll be set.”

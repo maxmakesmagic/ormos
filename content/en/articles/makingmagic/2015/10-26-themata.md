@@ -116,7 +116,7 @@ I turn toward the voice. The person in the bed next to me is calling out. He kno
 
 "Babies? How old are they now?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Clever-Impersonator.jpg)
+![](https://i.ormos.uk/0c/7d/0c7da62a28d72b8e8920db43609d48e04ae840fba1a08e10dae35b699792ee85.jpg)
 
 "Aren't we supposed to be proving we are who we say we are?"
 
@@ -198,7 +198,7 @@ I look at the 29-year old. It hits me. He hasn't shaved for a few days. "You're 
 
 With this new information, we survey everyone to figure out what they're working on. It's strange. Not every set we designed is represented and a few of us even come from development teams rather than design teams. The 34-year old is helping out with *Onslaught*, but is on neither the design team nor the development team. To make things easier, we decide we need to give everyone names. As all seventeen of us are working on some *Magic* set, we choose to name ourselves after the codenames. We picked codenames over the actual name because no one working on the set (with a few exceptions) knows the actual name, and we felt it was unfair to give everyone a name they weren't familiar with.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AVR_Infinite-Reflection.jpg)
+![](https://i.ormos.uk/ab/54/ab54e56d2fa8f95e854b7c5db8584e77c76c3b33c2b8dfd672b5c864632bbdaf.jpg)
 
 We decide the next step is to talk to Manny (the 34-year-old helping out with *Onslaught*), as he seems to be the outlier as someone not on a design or development team. Everyone decides it's easier to have a single person ask the questions, and as I had started, I'm picked to continue. "Okay Manny, tell us about what you were last working on."
 
@@ -230,7 +230,7 @@ We decide the next step is to talk to Manny (the 34-year-old helping out with *O
 
 "How about I just call you Wacky rather than Wacky Set?" *Wacky Set* was the codename for *Unglued*, which I worked on when I was 30.
 
-![](http://media.wizards.com/2015/images/daily/cardart_UN_Chaos-Confetti.jpg)
+![](https://i.ormos.uk/84/90/84902817583fa98eff39bcebe106630f2020ff5fe9c109875098c229f754f61c.jpg)
 
 "No problem. We're pretty early in design. Bill and Joel Mick gave me an assignment to design a set with a special border that wasn't tournament legal. Other than that, it was up to me to figure out what that meant. I bounced around a lot of crazy ideas, but eventually I remembered this weird deck I owned back when I was a magician as a kid. The company made card decks for magic tricks. All the decks had the same card back. There was this one deck called something like the Wacky Deck and it just had a lot of individual weird cards. There was a three-and-a-half of clubs, an ace of hearts that was black, and a card that was a queen on one half and a king on the other half. The idea was that these were just a collection of weird cards that you could build magic tricks around. Then it hit me. What if the *Wacky Set* was that, but for *Magic*?"
 
@@ -284,7 +284,7 @@ The old man brings us out of the room and into what appears to be the control ce
 
 "Late in life, I became very obsessed with Albert Einstein. I started studying his work and ended up learning all about his life. When he was four, he got sick and was restricted to bed. His father, trying to make him feel better, gave him a small gift: a magnetic pocket compass. Einstein was fascinated by it. The idea that there was some force that kept the needle always pointing north made a deep impression on him, and he would later claim that many of his scientific discoveries could be traced back to the thoughts he had while staring at the compass. That's what's known as a themata. A series of patterns that shapes how a person thinks."
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Enter-the-Infinite.jpg)
+![](https://i.ormos.uk/ac/ac/acac9c7988dc72fef041b072377c0c3475308e92f62c049de0dc140c20f84913.jpg)
 
 "What does that have to do with anything?" Argon asks.
 
@@ -370,7 +370,7 @@ I turn to see the old man next to me.
 
 "I did a playtest Monday."
 
-![](http://media.wizards.com/2015/images/daily/cardart_DDV_Preordain.jpg)
+![](https://i.ormos.uk/3f/7a/3f7a3655bafeba5da02f4883c0b4d25826a2eb767f2ad903cefea7089b665808.jpg)
 
 "What happened?"
 

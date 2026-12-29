@@ -56,10 +56,10 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpdet15/gpdet15_t4_parker-costa-shenhar.jpg)  
+### ![](https://i.ormos.uk/85/a8/85a878c662940be184d98653a43a3d424f05bda765a4b6ed7908755bed852891.jpg)
  Brock Parker, Matt Costa, and Shahar Shenhar
 
-![](http://media.wizards.com/2015/events/gpdet15/t4_costa.jpg)**Name:** Matt Costa
+![](https://i.ormos.uk/ef/00/ef0000701e1c0af5ae7274fe95d63559fdeda43c48c732002f7fe9c314cb5951.jpg)**Name:** Matt Costa
 
 **Age:** 22
 
@@ -77,7 +77,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpdet15/t4_parker.jpg)**Name:** Brock Parker
+![](https://i.ormos.uk/bd/69/bd698b8c009c5f5c9d1ecea84d821c216b22e67cca3c2c3977b3f851ad0c5c43.jpg)**Name:** Brock Parker
 
 **Age:** 34
 
@@ -95,7 +95,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpdet15/t4_shenhar.jpg)**Name:** Shahar Shenhar
+![](https://i.ormos.uk/b4/14/b4148834a2a484612472f46b8cc5ec719c695a0d41679aa66f617d8c88684a5d.jpg)**Name:** Shahar Shenhar
 
 **Age:** 21
 
@@ -116,7 +116,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 ### ![](https://i.ormos.uk/37/28/37289ac2459b68c8319c4acab2e0839e3a6e05665ff94738fbc8009ffa332adb.jpg)
  Owen Turtenwald, William Jensen, and Reid Duke
 
-![](http://media.wizards.com/2015/events/gpdet15/gpdet15_t4_jensen.jpg)**Name:** William Jensen
+![](https://i.ormos.uk/29/8a/298a222123544e648cd498cb4ff15d46f7acaf29f08cc891e707f79219f4236c.jpg)**Name:** William Jensen
 
 **Age:** 33
 
@@ -134,7 +134,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-**Name:** Reid Duke![](http://media.wizards.com/2015/events/gpdet15/gpdet15_t4_duke.jpg)
+**Name:** Reid Duke![](https://i.ormos.uk/98/fb/98fb4e9b08c47c20a6c8ddb5fe88c08af038c23076454cf9ce9bb917a8869281.jpg)
 
 **Age:** 25
 
@@ -152,7 +152,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpdet15/gpdet15_t4_turtenwald.jpg)Name:** Owen Turtenwald
+**![](https://i.ormos.uk/0a/3c/0a3cbe1376230a2a09c125cc25d903ef3b632a80c818d342eff7bd6201267867.jpg)Name:** Owen Turtenwald
 
 **Age:** 26
 
@@ -173,7 +173,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 ### ![](https://i.ormos.uk/c7/a1/c7a15725ca3e78ab819267cac79604404473accfccbc079099996cbc188d3fd2.jpg)
  Luis Scott-Vargas, Ben Stark, and Eric Froehlich
 
-**![](http://media.wizards.com/2015/events/gpdet15/t4_stark.jpg)**
+**![](https://i.ormos.uk/31/35/3135c2bffb16528c885989f012fec7b97c5a738b8efd506890d583a69bbaed0b.jpg)**
 
 **Name:** Ben Stark
 
@@ -193,7 +193,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpdet15/t4_scott-vargas.jpg)Name:** Luis Scott-Vargas
+**![](https://i.ormos.uk/94/eb/94eb2c05dae6fb0720ebd4770376c41d710e8029874e7684deb28bf0139c97b6.jpg)Name:** Luis Scott-Vargas
 
 **Age:** 32
 
@@ -211,7 +211,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpdet15/t4_froelich.jpg)Name:** Eric Froehlich
+**![](https://i.ormos.uk/f1/a5/f1a5775aa49023d3a027f6db857aebf07779f97a668b0d7c640a37b8b3466b07.jpg)Name:** Eric Froehlich
 
 **Age:** 31
 
@@ -232,7 +232,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 ### ![](https://i.ormos.uk/d4/de/d4ded20ef899a806806d1113dc76df56ea2208214e66080aef069c1a0ea04112.jpg)
  Samuel Pardee, Jacob Wilson, and Matthew Nass
 
-**![](http://media.wizards.com/2015/events/gpdet15/t4_nass.jpg)Name:** Matthew Nass
+**![](https://i.ormos.uk/c3/d8/c3d810cc5b353c1dcf4b7e51e137d16a9d8064102d0fbf326c00548c4cfe161e.jpg)Name:** Matthew Nass
 
 **Age:** 23
 
@@ -250,7 +250,7 @@ W**hat colors were your first Sealed deck, what was your record & your best card
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpdet15/t4_wilson.jpg)Name:** Jacob Wilson
+**![](https://i.ormos.uk/fe/dc/fedcba051f33b8861878356a7239a55ad67d7ab58b699d13369c00c668453add.jpg)Name:** Jacob Wilson
 
 **Age:** 20
 
@@ -268,7 +268,7 @@ W**hat colors were your first Sealed deck, what was your record & your best card
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpdet15/t8_pardee.jpg)Name:** Samuel Pardee
+**![](https://i.ormos.uk/e2/11/e211df7a8e5879d062a99c5fce214f08391a02996525247401884f79e9e12f6a.jpg)Name:** Samuel Pardee
 
 **Age:** 26
 

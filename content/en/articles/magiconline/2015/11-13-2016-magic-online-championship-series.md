@@ -78,7 +78,7 @@ render_recovery:
 ---
 Hello, I'm Lee Sharpe, the Digital Product Manager for *Magic Online* events! Today I want to talk to you about upcoming plans for the *Magic Online* Championship Series.
 
-[![](http://media.wizards.com/2015/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20151113000000/http://magic.wizards.com/node/823031)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20151113000000/http://magic.wizards.com/node/823031)
 
 The *Magic Online* Championship Series (MOCS) is the flagship event series of *Magic Online*. It consists of tournaments throughout the year that culminate in a sixteen-player in-person *Magic Online* event where players compete for $116,000.00 USD in total prizes, an invite to the *Magic* World Championship, and Platinum status in the Pro Players Club. Who will join Anssi Myllymäki, Carlos Romão, Reid Duke, Dmitriy Butakov, Lars Dam, and Magnus Lantto as a *Magic Online* Champion?
 
@@ -86,7 +86,7 @@ Our goal for the *Magic Online* Championship Series to bring together players wh
 
 # What is the structure of the 2016 *Magic Online* Championship Series?
 
-![](http://media.wizards.com/2015/mtgo/MOCS_Infographic_v2.png)
+![](https://i.ormos.uk/18/2c/182c61d44dadb4c0d6ec5f8e7c8c2d6548e075a2f9f73b36e6a75a77184e7afe.png)
 
 * * *
 

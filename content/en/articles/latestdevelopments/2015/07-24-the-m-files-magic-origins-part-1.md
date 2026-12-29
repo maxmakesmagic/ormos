@@ -61,13 +61,13 @@ archive_source:
   sha256: 3f060bfbadf61d1fa0eb22527f61e7a162bdb354c7464e71e371b00bbf82c1f9
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/header_MFiles.jpg)
+![](https://i.ormos.uk/92/5a/925a436a3c4ff3b9c0bcbbc9dd3e76efc6b8f3e59a02c65d1e6138b8c316ba86.jpg)
 
 It's time once again to return to the M Files! Frequent readers of this column will know that Multiverse is our internal database used to track *Magic* cards already printed, early in design, and everything in between. One of the duties of being a designer or developer is making occasional passes on the cards in Multiverse and leaving comments. Looking back on the file a year later provides insights to the design and development processes, and a few laughs. You'll find both here.
 
 But first, our cast of characters.
 
-**![](http://media.wizards.com/2015/images/daily/authorpic_shawnmain.jpg) SM:** Shawn Main, *Magic Origins* lead designer
+**![](https://i.ormos.uk/35/bc/35bc055f7ac594ea120804b3520e30f14bd19b8cbebe751081d884fb96835d8a.jpg) SM:** Shawn Main, *Magic Origins* lead designer
 
 **![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)** **SPS:** That's a me! *Magic Origins*'s lead developer
 
@@ -75,7 +75,7 @@ But first, our cast of characters.
 
 **![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)** **AF:** Aaron Forsythe, the big boss man
 
-**![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)** **EEF:** Ethan Fleisher, designer
+**![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg)** **EEF:** Ethan Fleisher, designer
 
 **![](https://i.ormos.uk/fe/34/fe34bda5f19bc3c257197e6e13ef131ad3249ccc12e6e4a5d8ec4733970954fe.jpg)** **DE**: Dan Emmons, former designer
 
@@ -83,7 +83,7 @@ But first, our cast of characters.
 
 **![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)** **TJA**: Tim Aten, editor
 
-**![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)** **BrH**: Bryan Hawley, developer
+**![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)** **BrH**: Bryan Hawley, developer
 
 **![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)** **KEN**: Ken Nagle, designer
 
@@ -103,9 +103,9 @@ But first, our cast of characters.
 
 **![](https://i.ormos.uk/bc/df/bcdf4b16b64014da6e91f4589e9d89fc4a883b0d88977709b0ce75e68e8ef0a3.jpg)** **TML**: Tom LaPille, former developer
 
-**![](http://media.wizards.com/2015/images/daily/authorpic_gerrythompson.jpg)** **GT**: Gerry Thompson, former development intern
+**![](https://i.ormos.uk/5e/0e/5e0e6dfb4c0c0a2fee8f08f5e2b2b686caba8e738f3b7f96049e405f21ac70a5.jpg)** **GT**: Gerry Thompson, former development intern
 
-**![](http://media.wizards.com/2015/images/daily/authorpic_nickdavidson.jpg)** **NMD**: Nick Davidson, principal designer, digital R&D
+**![](https://i.ormos.uk/25/b4/25b46c274a8d4d7063066dc3e66967e874b98e8eb5d6837f11c26310b5bd4f5e.jpg)** **NMD**: Nick Davidson, principal designer, digital R&D
 
 **![](https://i.ormos.uk/36/f7/36f721b7d86cd6baa42e539d43b8e75e0b0213a5a1b8570f547b0e9cfc889867.jpg)** **MARO**: Mark Rosewater, head designer and the set's advisor
 

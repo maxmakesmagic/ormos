@@ -101,7 +101,7 @@ render_recovery:
 ---
 loving a theme deck can be a soul-crushing experience. In an effort to stay true to your theme, your deck is likely not as good as it could be. If you just ignored your theme and added in those [Acidic Slime](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime)s, the deck would be so much better. But you can't, because it just doesn't work with the theme! You are hardcore. I respect that. 
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk07_287_cardart_masterbiomancer.jpg)
+![](https://i.ormos.uk/a9/3b/a93bac4e918c24e10a2af1d7f181b0675e459cba21255e3d49a8753965ff100d.jpg)
 
 [Master Biomancer](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Biomancer) | Art by [Willian Murai](https://web.archive.org/web/20140218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Willian%20Murai%22%5D)
 
@@ -337,10 +337,10 @@ Bruce Richard
   
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_PTPre_Details_Static.png)](https://web.archive.org/web/20140218000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14)
+[![](https://i.ormos.uk/dd/88/dd885683fd5e36e384b95c878f02d430f1b55f5534aaef34102c5f4d004da126.png)](https://web.archive.org/web/20140218000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  

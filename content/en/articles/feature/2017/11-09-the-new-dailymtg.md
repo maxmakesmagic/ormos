@@ -86,7 +86,7 @@ So let's take a trip through the upcoming page section by section. Please note t
 
 This is my favorite section of the page. Part article widget, part Daily *Magic* Update, this is where you'll come looking for the latest and most interesting content *Magic* has online that day. There are several configurations, but this one shows off the most options:
 
-![](https://media.wizards.com/2017/images/daily/FMXEnAShww.jpg)
+![](https://i.ormos.uk/b8/e3/b8e38002d1619cd41fc64ccf57d4409dfe89df929114afc46c6fc998e97aebe6.jpg)
 
 Here's where you'll see our content and links to other cool content. See those little tags in the upper right corner of the content boxes? That means you'll be taken to another website to read some awesome piece of *Magic* content, exactly like links within the Daily *Magic* Update. No tag means the article comes straight from the mothership (that's us).
 
@@ -98,11 +98,11 @@ For now, we ditched the pop-out feature on mobile, as page space was an issue. B
 
 Sometimes, there won't be a video we want to highlight, in which case this section might look like this:
 
-![](https://media.wizards.com/2017/images/daily/9qQA0ntuSr.jpg)
+![](https://i.ormos.uk/57/90/57900d32bb33311a9502712ad20447e309059cc656756b4d99b3385644f01714.jpg)
 
 Or this:
 
-![](https://media.wizards.com/2017/images/daily/xT20KUIYWr.jpg)
+![](https://i.ormos.uk/03/09/0309aadea5f836bf7b42206cbfab2a3fc038dbb3220e2b1f9753bf297de054b1.jpg)
 
 In each case, we'll toggle it based on what's important for you to know that day.
 
@@ -112,7 +112,7 @@ Additionally, because it's not a static article like the Daily *Magic* Update is
 
 Below that (usually) comes the informational panel. This is meant to be a useful widget that's semi-evergreen and points you toward the information that might be most useful.
 
-![](https://media.wizards.com/2017/images/daily/MVHmyqhZt7.jpg)
+![](https://i.ormos.uk/79/03/7903b53be51f77b771f630ff9e135bb82139449d521093925283e780161d9350.jpg)
 
 First and foremost is an events calendar showing the events coming up soonest that might be of interest. Prereleases, Grand Prix, Pro Tours, Draft Weekends, and more will populate this list and give you a better understanding of upcoming events. We'll be calibrating the calendar as we get feedback on what types of events are useful for people to see, so definitely send us your thoughts.
 
@@ -126,7 +126,7 @@ Finally, the Play tab will be semi-evergreen, in that it points you to ways to p
 
 At least that's what I'm calling it.
 
-![](https://media.wizards.com/2017/images/daily/CMOFl2OJrE.jpg)
+![](https://i.ormos.uk/72/da/72da5785a87b4f18d27fafa10bb7c0e3dde69b24884269d13a1549966e25271a.jpg)
 
 This will function much like our carousel does now, but without being so in-your-face. Also, since it's lower on the page, it's not beholden to change every day. So, for instance, if we publish a Prerelease Primer on a Monday, it might sit in this spot until Friday when the Prerelease actually happens. If Mark Rosewater writes another shattering pronouncement on the future of *Magic*, we might highlight it here to say "No, really, you should read this."
 
@@ -134,7 +134,7 @@ This will function much like our carousel does now, but without being so in-your
 
 Some things are self-explanatory.
 
-![](https://media.wizards.com/2017/images/daily/lKzdobUKob.jpg)
+![](https://i.ormos.uk/96/b1/96b104858ad9a70d3f345208ca028c2111d923b182057bc39e9883073a411b8f.jpg)
 
 This is where we'll spotlight YouTube and Twitch videos for your enjoyment. Like the topmost section, we will be adding streaming functionality to this block as well, though it will not launch with that capability.
 
@@ -142,7 +142,7 @@ This is where we'll spotlight YouTube and Twitch videos for your enjoyment. Like
 
 This section is labeled "Latest News" in the image you're about to view, but it's pretty far from the old chronological list of previous articles the old version of the website used.
 
-![](https://media.wizards.com/2017/images/daily/flpWan5lMN.jpg)
+![](https://i.ormos.uk/57/9e/579eade48193c48aedf91db1bae40be3c8653ad681af02e3dae74184022aa616.jpg)
 
 Sometimes, yes, this will be simply a list of recent articles, but the widget is dynamic and will pull through article tagging. What that means is that if, for example, we're releasing *Commander (2018 Edition)* and we want to talk about Commander, this section might be all articles about Commander. If we just had the World Championship or World *Magic* Cup or any other Pro Tour, this might pull articles from that event specifically.
 
@@ -152,7 +152,7 @@ Basically, we can highlight cool events, content, or whatever is most relevant t
 
 Card of the Day has been a long-running feature on our website—and one that often goes unnoticed. The day I previewed a card in that space and the internet failed to even notice it was a preview was the day I realized everyone pretty much looked past the section entirely. Occasionally a solid joke or meme would lift the Card of the Day to some short moment of prominence, but, mostly, people ignored it.
 
-![](https://media.wizards.com/2017/images/daily/YDfvxRkibq.jpg)
+![](https://i.ormos.uk/8f/c8/8fc88c6956aefd03c137cf6856d5cb47eee8c4f3f8a0aa85fa044a47e1563ccb.jpg)
 
 I expect the Featured Cards section will be window dressing much of the time as well, but with a few perks. For example, this is a section wherein we'll be able to host recently previewed cards, potentially letting us update the Card Image Gallery sooner and more easily.
 
@@ -162,7 +162,7 @@ This widget is already in use on our Product pages, but bubbling it up to DailyM
 
 If you want to see it in action, check out the [Story section of the *Ixalan* product page](https://web.archive.org/web/20171109000000/https://magic.wizards.com/en/products/ixalan#story). 
 
-![](https://media.wizards.com/2017/images/daily/FBULXav0H9.jpg)
+![](https://i.ormos.uk/f3/96/f39676cf1ee9bfc75be265fe8e2dd7ccb3fba9491711b6499aea4fed88e693cb.jpg)
 
 It also shows where we are in the story much more clearly, along with where you should start for the current arc and how many episodes to expect. It's kind of great.
 
@@ -170,7 +170,7 @@ It also shows where we are in the story much more clearly, along with where you 
 
 This is the section I'm most nervous about. Social walls, by their very nature, require some pruning and tending. This is essentially meant to mimic the "What People Are Talking About" section of the Daily *Magic* Update by, you know, showing you what people are talking about.
 
-![](https://media.wizards.com/2017/images/daily/J4UO3NoOfn.jpg)
+![](https://i.ormos.uk/46/91/46912d226ac0be96fb194059b1af717483622e7fd7c30a11d6a41e24836aa9c9.jpg)
 
 The goal with this section is to connect people to larger conversations happening in the *Magic* community. I hope that's how it turns out! But let's just say I'm glad I have the power to turn it off if things go sideways.
 
@@ -192,7 +192,7 @@ That's also not changing as of yet, but I do think the added flexibility of the 
 
 They're right at the top!
 
-![](https://media.wizards.com/2017/images/daily/3imjB9yhdv.jpg)
+![](https://i.ormos.uk/31/95/31957dd067c85b975b9ea41854622ab0ee2773c5725657565126502a0b92ba82.jpg)
 
 **Q: This is terrible. Why in the name of all that is the internet are you doing this?! Can't we just go back to \[insert old version of the website\]?**
 

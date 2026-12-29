@@ -131,7 +131,7 @@ Hello and welcome to the first week of ***Magic** 2011* previews! Now that the c
 
 Seriously though, the core set is **Magic**'s time to shine at its most flavorful and fun, with straightforward concepts representing what magical fantasy is all about. Just check out Mark Rosewater's [preview card](/en/articles/makingmagic/2010/06-28-magic-goes-to-eleven) from Monday. A giant, feisty, and blue-defying Elemental of massive force! Or how about Hoarding Dragon, from the quickly expanding [Visual Spoiler](https://web.archive.org/web/20130706191817/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler)? This dragon hoards its treasures and defends them to the death. I can't be the only one who caught a whiff of Smaug there.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl97_cross.jpg) 
+![](https://i.ormos.uk/4c/a4/4ca466d703b4f49baae11be2c08fda34a9aafa7bf76351dd9eb6e139194103f4.jpg)
 
   
 
@@ -150,7 +150,7 @@ If you're like me, your brain just experienced slight spasms of nostalgia and ex
 
 Of course, one of the most immediate details of Leyline of Anticipation should be its name and corresponding ability. Unbeknownst to some (I'm sure) there were a [quintet of Leylines](https://web.archive.org/web/20100701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[leyline]) printed in early 2006, in a set called *Guildpac*t. These cards were an interesting cycle of enchantments that, if you had a stroke of luck, could be on the battlefield before the game even began! Leyline of Anticipation continues this trend, and it isn't merely a strain of nostalgia. I can infer that we might have another cycle of rares in ***Magic** 2011*!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl97_gtsvd6b4t76y8f7guhsnts.jpg) 
+![](https://i.ormos.uk/f9/c7/f9c7587ec5509a0978e08c4ba236f201fccb2c96b720768964325a6d0a2b8ce6.jpg)
 
   
 
@@ -172,7 +172,7 @@ Another key aspect of flashing spells is the ability to dodge countermagic, if a
 
 Here's some simple decks with Leyline of Anticipation. First, a Standard legal beatdown deck. This follows what I mentioned about flashy creatures being able to dodge removal and countermagic. A flashed turn one Noble Hierarch into a turn two flashing Leatherback Baloth is far scarier than their non-flashing counterparts. Renegade Doppelganger loves playing alongside flashy creatures. If you attack with it as a 0/1, you could dupe your opponent into blocking it, and then flash in Leatherback Baloth to crush the blocker. The Doppelganger also has great synergy with the M11 Titans, with or without flash. Cast a Frost Titan, and you'll super-tap something. Attack with your Doppelganger'd Frost Titan, and you'll super-tap something again! Now substitute in Primeval Titan to gain lots of land. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl97_3Cards1.jpg) 
+![](https://i.ormos.uk/9a/cd/9acdacdb01cbf9b3f7a6f066a34e0ba08143daf1fe4a27e1c135023cd8f4261b.jpg)
 
   
 
@@ -234,7 +234,7 @@ Now, you could really build any deck with Leyline of Anticipation and have fun f
 
 I was recently inspired by a [Card of the Day](/en/articles/cardoftheday/2010/06-01-card-of-the-day-june-2010#topsy) blurb on Topsy Turvy, courtesy of Monty Ashley and Kelly Digges, that read thus: 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl97_topsy.jpg) 
+![](https://i.ormos.uk/52/39/52392d20cc9f855441d32921382be5dcdb2fb1f7e86d553f06d44f60494fa6d4.jpg)
 
   
 
@@ -299,13 +299,13 @@ So now we have two three-card combos: The first one (from the [Card of the Day](
 
   
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl97_3Cards2.jpg) 
+![](https://i.ormos.uk/46/9f/469f62fd3e4a6b7e5dcb77cd0fb5fa3f4005de91718fae66d1486635dba8de98.jpg)
 
   
 
 Flickerwisp offers redundancy with Mistmeadow Witch and is amazing with flash and the Mastermind pulling strings. Sleeping Potion is underused, cheap, and great with flash, so I gave it a slot. Hada Spy Patrol is a neat, underused leveler that works fine as a finisher, and Jodah's Avengerdoes great work as well.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl97_ubyvw4es5xdc6fv7b8barwe.jpg) 
+![](https://i.ormos.uk/a3/de/a3de62ce988d8def1ff5c942cfa5b2e076362e9da0ad6a455feaa595ef245cc4.jpg)
 
   
 

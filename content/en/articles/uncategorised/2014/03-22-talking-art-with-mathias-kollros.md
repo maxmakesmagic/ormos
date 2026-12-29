@@ -66,7 +66,7 @@ One of the featured artists on site today is Austrian illustrator Mathias Kollro
 
 "I'm a fantasy illustrator working for **Magic: The Gathering** as well as Warhammer 40k and Legend of the Cryptids (an iOS game by Applibot Inc.). I've been doing this for around 10 years now and I'm enjoying it a lot. This is only my second time at a Grand Prix, but it's always an amazing expeirence to listen to the players that are telling me which cards they like the most." 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/01-mathias-kollros.JPG)
+![](https://i.ormos.uk/4b/ca/4bca13ffedab5e8949557025cbd2eb30bc8a447d5e31cf6f7f5ef099123ae3d5.jpg)
 
  *Mathias Kollros was hard at work signing cards for **Magic** players!* 
 
@@ -90,7 +90,7 @@ One of the featured artists on site today is Austrian illustrator Mathias Kollro
 
 "I think the most important thing is to try to gain a lot of exposure for your work. This is easier than ever thanks to the internet, so you can try to publish your portfolio on plenty of pages, however, you should be selective when it comes to picking the pieces you're presenting. Otherwise, you might end up harming yourself."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/02-illustrations-kollros.JPG)
+![](https://i.ormos.uk/50/4b/504bbd4a1ddaa17e6df8316daf2db6fdc3081545bf05ac8d2c07684081276d58.jpg)
 
 *Some selected pieces of Mathias Kollros* 
 

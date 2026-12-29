@@ -65,7 +65,7 @@ However, Hall of Famer Raphaël Lévy approached red with a very different mind 
 
 And he clearly was on to something; I talked to him after he had just won his round six feature match against No. 7 Seth Manfield to advance to 6-0. So where did that deck come from all of a sudden?
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_dt-levy.jpg)  
+![](https://i.ormos.uk/f7/e6/f7e6eceb1e20aae5f995f7c055b96fcc824f9867d4524ae6e057f3eabfe735a7.jpg)\
 *Raphaël Lévy*
 
 "This is my Pro Tour deck but with an extra week of work on it," Lévy sighed. "Just one more week." At the Pro Tour, Lévy had played the precursor to a disappointing 6-4 record, but all, or at least most, of the elements had already been present even then. For reference:

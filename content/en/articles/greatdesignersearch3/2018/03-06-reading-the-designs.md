@@ -165,7 +165,7 @@ A quick caveat before I begin demonstrating how I'd do the test: the cards I'm g
 
 Back to the design test. So how exactly does one handle a test like this? The first thing you have to do is handle what I call "the grid." Any design has a structure to it, and the structure will dictate choices you have to make, so one of the earliest things you want to do is map out the choices so that you understand what has to be designed. With a normal *Magic* set, this requires making a design skeleton. (I talk about this in depth in [one of my "Nuts & Bolts" columns](/en/articles/makingmagic/2012/03-01-nuts-bolts-design-skeleton).) For this trial, it means mapping out the card types for each color combination.
 
-![Trial of Knowledge](https://media.wizards.com/2018/images/daily/cardart_AKH_Trial-of-Knowledge.jpg)
+![Trial of Knowledge](https://i.ormos.uk/8a/00/8a00bbb8d43c977153181e702027b01b9aeff8e347a3afcea21c283645ee4825.jpg)
 
 [Trial of Knowledge](https://web.archive.org/web/20180306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Knowledge) | Art by [Viktor Titov](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Viktor+Titov%22%5d)
 
@@ -406,7 +406,7 @@ This is what we have after we remove the things inappropriate for instants or co
 *   "[Twiddle](https://web.archive.org/web/20180306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=45235)" (Tap or untap target creature/permanent.)
 *   Untapping creatures
 
-![Dovin Baan](https://media.wizards.com/2018/images/daily/cardart_KLD_Dovin-Baan.jpg)
+![Dovin Baan](https://i.ormos.uk/47/2c/472ce66e29331589cef156b88f7a03fa6da808bd3e78040ef97e96f4fc5b3584.jpg)
 
 [Dovin Baan](https://web.archive.org/web/20180306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin+Baan) | Art by [Tyler Jacobson](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Tyler+Jacobson%22%5d)
 

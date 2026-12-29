@@ -77,7 +77,7 @@ The now 21-year-old Shenhar, who has roots in Israel as well as Sacramento, Cali
 
  
 
-![](http://media.wizards.com/2015/events/ptori/shehar_article.jpg)  
+![](https://i.ormos.uk/74/d7/74d70ad2d4de5c5e8f2e95fce81807fbfa670188ba413a824261828c0cb66602.jpg)\
 *2015 World Championship Competitor Shahar Shenhar*
 
  

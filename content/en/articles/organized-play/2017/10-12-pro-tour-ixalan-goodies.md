@@ -70,7 +70,7 @@ While competitors get ready for the event, we've got some exciting things to sho
 
 First up is the event-exclusive playmat that will only be available on-site at the Pro Tour venue in limited quantities. This one features the enchanting landscape of Albuquerque and a very, very mean dino in [Burning Sun's Avatar](https://web.archive.org/web/20171012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Sun%27s+Avatar).
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_Playmat.png)
+![](https://i.ormos.uk/43/e1/43e1e1aa955e53d0ca5ef3c9dfe71cd76aad742b1e5405c8e74a4c00c8548b47.png)
 
 These playmats typically sell out quickly on-site, so if you want one, hit up a friend who's going to the Pro Tour—or come by if you're a local!
 
@@ -78,15 +78,15 @@ These playmats typically sell out quickly on-site, so if you want one, hit up a 
 
 New season, new T-shirt. Folks will find this new shirt for sale at the venue for the 2017–18 Pro Tour season, featuring design by Hydro74.
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_Tour-Shirt.jpg)
+![](https://i.ormos.uk/40/92/40929ca70ccf4e79cd7aa23703c06474f421d8064394b56eb7383d5643c80589.jpg)
 
 It's a sweet design, and will be available only for this season. In addition to that, though, is a new shirt that you'll also find on [MTGProShop.com](https://mtgproshop.com/) starting with this Pro Tour: a sweet new design with Vraska, featuring design from Pamela Anesman-Wolfe!
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_Vraska_Shirt.png)
+![](https://i.ormos.uk/e8/c3/e8c38d46f185faff7ebfd9126cd40b9e6b458fa6d2b45f21137e5ed8ebd7c769.png)
 
 Finally, this Pro Tour will feature a very special shirt that was produced by one of Wizards of the Coast's very own. This sweet *Ixalan*-inspired design was created by James Arnold, senior graphic designer of *Magic* R&D, and you'll see him at the Pro Tour if you're going!
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_Arnold-Shirt.jpg)
+![](https://i.ormos.uk/3d/ce/3dce3a2bd79ef7440744ce6c51846651939747871e11d87c5e7615307dc63358.jpg)
 
 This shirt will also be available in the Pro Shop starting with the upcoming Pro Tour.
 
@@ -94,17 +94,17 @@ This shirt will also be available in the Pro Shop starting with the upcoming Pro
 
 A few *Magic* pins will also be available at the Pro Tour and on MTGProShop.com starting with Pro Tour *Ixalan*. You can get a look at them below. The designs feature the Planeswalker symbol, the Pro Tour logo, and Vraska.
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_PW-Pin.png)
+![](https://i.ormos.uk/4c/2f/4c2f526a80c6360c96d21b981208585c260ffa8f0e2f4c8175c1e2d141771e14.png)
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_PT-Pin.png)
+![](https://i.ormos.uk/34/80/34803dcad4cd7de3e69ebf1bbb8fe53cbd45bbccd3c8ba124a9b58b968d8b44b.png)
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_Vraska-the-Pin.png)
+![](https://i.ormos.uk/73/98/739825ceda07fa8ab23ceab54c2b7964d28b249436c3b7773f39b9d0667541a4.png)
 
 # Messenger Bag
 
 Finally, a new *Ixalan* messenger bag will be available starting with this Pro Tour.
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_XLN-Bag.png)
+![](https://i.ormos.uk/25/ce/25cea5fb5c71fcf60a5578cb6dc8758d2ccb87108203fcd618b615a9678e08aa.png)
 
 Hit up the Pro Shop come Pro Tour time if you're interested in picking a few of these up, and be sure to tune in to [twitch.tv/magic](https://go.twitch.tv/magic) November 3–5 to watch it unfold live!
 

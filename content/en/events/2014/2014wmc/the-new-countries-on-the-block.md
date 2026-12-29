@@ -68,7 +68,7 @@ One team, the quartet from Colombia, were each at their firstâ€”perhaps of manyâ
 
 Every team's situations is unique. For Colombia, getting together was a difficult prospect. "In our country it's complicated and we can't travel from place to place easily," explained Parra Bedoya.
 
-![](http://media.wizards.com/2014/events/2014WMC/team_Colombia.png)
+![](https://i.ormos.uk/73/6b/736b7af9f73eba445bdfca210abd351f63499e8e5cc006eaa671af6b6fb643da.png)
 
  *Team Colombia sported a team full of fresh faces excited to be here this weekend.* 
 
@@ -92,7 +92,7 @@ What does it truly mean for Colombia today? "We advanced today when we won!" Par
 
 Of course, Colombia wasn't the only team of fresh faces in Nice for world-level *Magic*. Paraguay was another contingent of first-timers that came ready to take on the world. Through to the final round, Paraguay played with the dream of making Day Two. It was only there that the tides changed. 
 
-![](http://media.wizards.com/2014/events/2014WMC/team_paraguay.png)
+![](https://i.ormos.uk/1e/09/1e097b688355afe01c7fc733545c41d400dc304da0445e56cfc2579fa27b9b6a.png)
 
  *Team Paraguay made their World *Magic* Cup debut as a country this weekend.* 
 

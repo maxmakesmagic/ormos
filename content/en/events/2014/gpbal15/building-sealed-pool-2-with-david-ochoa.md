@@ -73,7 +73,7 @@ Four cards immediately caught Ochoa's attention as the best spells in the pool: 
 
 The next step was to figure out which spells would be most effective in support of the abundance of morphs in the Sultai build. Ochoa had the option of several green combat tricks in the form of two [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear) and a [Dragonscale Boon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon), though he quickly discarded the 4-mana spell. "I'm not really a fan of [Dragonscale Boon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) because it's more expensive." he explained. "You really want to be able to play two spells in one turn as quickly as possible, which makes [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear) a little better."
 
-![](http://media.wizards.com/2014/events/gpbal15/sealed-2-sultai-1.jpg)
+![](https://i.ormos.uk/8c/9b/8c9b6018f783feca4b22565e34ac743046404e44b4670d2559aa05a2e3a6f86a.jpg)
 
 *Ochoa's first build was Sultai, heavy on morphs, but light on mana-fixing.* 
 
@@ -150,7 +150,7 @@ Next up, was a similar Blue-Green-based build, but one turning its back on black
 
 "This deck ultimately doesn't look as good as the other deck," Ochoa concluded, fiddling with the several copies of [Bring Low](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low) to which the wedge had access. "This build is going to have a problem with 5-toughness creatures," he said. The creature base in Temur was also considerably weaker, he added, referring to the five 3/4 flying Horrors he would no longer be able to play.
 
-![](http://media.wizards.com/2014/events/gpbal15/sealed-2-building-1.jpg)
+![](https://i.ormos.uk/18/6c/186cab8592046787f38e1c99b8f1f9a5200dbcb0ab4586ea8da848538140765b.jpg)
 
 *The Temur deck had solid mana, but difficulty dealing with larger creatures.* 
 
@@ -162,7 +162,7 @@ One of the main features of the Jeskai build was its low-slung mana curve, Ochoa
 
 As Ochoa winnowed the deck down to its final cuts he was forced to choose between playing [Bring Low](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low) or [Smite the Monstrous](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous), ultimate choosing the [Smite](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite). "[Arrow Storm](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrow+Storm), [Master the Way](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+the+Way), [Arc Lightning](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) and [Mardu Heart-Piercer](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Heart-Piercer) already deal with small creatures pretty well, and Jeskai student helps there too," he said. The Jeskai deck's creature base would be trumped by the larger creatures other wedges could send into battle, he said, so cards like [Smite](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite), as well as [Suspension Field](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field), would be important to enable him to punch through.
 
-![](http://media.wizards.com/2014/events/gpbal15/sealed-2-overhead.jpg)
+![](https://i.ormos.uk/b4/fa/b4fa06d5fe851cb69af900dbbc25dbf773387b950b0a607192b08e10ea3db9ec.jpg)
 
 *Jeskai offered a low curve and a plethora of removal, but its small creatures could be easily dwarfed by those in other wedges.* 
 

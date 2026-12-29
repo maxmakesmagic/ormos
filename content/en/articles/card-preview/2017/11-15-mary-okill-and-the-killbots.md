@@ -98,7 +98,7 @@ Mary O'Kill and her swarm of bots are doing things that we've never seen. The ca
 
 What excites me about Mary O'Kill's effect is the ability to move cards between zones in *Magic* without transitioning. The first immediate effect is that the mechanics reflect her flavor and setting abilities perfectly. You can *see* what she can do on the card, and the card text lets her do just that.
 
-![Mary O'Kill](https://media.wizards.com/2017/images/daily/c4rd4r7_XujuX5wWgD.jpg)
+![Mary O'Kill](https://i.ormos.uk/ca/7d/ca7d619cc52520048f87e6fa6d9df68c19dedfad5989427019c1df0de6e41d6f.jpg)
 
 Mary O'Kill | Art by [Simon Dominic](https://web.archive.org/web/20171115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Simon+Dominic%22%5d)
 

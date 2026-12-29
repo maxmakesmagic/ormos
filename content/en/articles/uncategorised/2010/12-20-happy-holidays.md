@@ -55,7 +55,7 @@ Happy holidays from all of us here at **magicthegathering.com**!
 
   
 
-![](http://media.wizards.com/images/magic/daily/activity/da606_happyholidays.jpg) 
+![](https://i.ormos.uk/35/16/35169e33dce704075cd9ec2784a1db3bb5521cc2700422b5672fff02ace0b5f1.jpg)
 
   
 

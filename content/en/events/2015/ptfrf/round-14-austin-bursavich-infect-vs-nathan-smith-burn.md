@@ -65,7 +65,7 @@ But first he has to get through Nathan Smith. A Houston native, and a recent con
 
 These two decks are trying to race past each other, but the targeted creature removal inherent in Burn's main-deck can give it a slight edge. Though it's often a trap to go after the creatures in a deck full of pump spells, if you're behind a half turn, depending on your hand, you can wreck Infect's day.
 
-![](http://media.wizards.com/2015/events/ptfrf/r14_bursavich_smith.jpg)  
+![](https://i.ormos.uk/62/82/628239b0cc718f03bfce964e5ee3944ffd42c7f2943449583f18064db1560b45.jpg)\
 *Both Austin Bursavich and Nathan Smith brought two of the format's hyper-aggressive decks to the Pro Tour: Infect and Burn, respectively.*
 
 It could also be variable depending on who goes first. Bursavich had played Burn three times this weekend, and was pretty sure he didn't drop a game where he went first.
@@ -82,7 +82,7 @@ Nathan Smith lived the burn dream and killed Austin Bursavich on turn three. He 
 
 "You often get a turn-three kill?" Bursavich asked while shuffling his sideboard into his deck.
 
-![](http://media.wizards.com/2015/events/ptfrf/r14_smith.jpg)  
+![](https://i.ormos.uk/a1/1b/a11b75d98925e7b6002b534340ffe081d534ed010f2fe11f7cd71bff31064b2a.jpg)\
 *Nothing like the casual second-turn 'take 9' play.*
 
 Smith tried to keep his stone face. "Sometimes," he said, and shrugged his shoulders.
@@ -99,7 +99,7 @@ He removed his graveyard and went for the kill. He used two mana to cast a [Beco
 
 In the last game, Smith was on the play for the first time in the match. It was his turn to serve. He took the mantel and ran with it, casting two [Goblin Guide](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)s and a [Monastery Swiftspear](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear), and taking Bursavich to 10 life before he untapped for his second turn.
 
-![](http://media.wizards.com/2015/events/ptfrf/r14_bursavich.jpg)  
+![](https://i.ormos.uk/99/d9/99d9e849e73c5d6673aa1972a783dd342a1895d36dee487b9c8f94ec295de144.jpg)\
 *Bursavich braces for the Burn deck going first.*
 
 Bursavich had a sideboard [Dispel](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) in his hand, but he had to use his mana very carefully. Though [Dispel](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) is great against burn from the hand, it's not so good against already-resolved, attacking creatures. And as Bursavich soon found out, it's even worse against an [Eidolon of the Great Revel](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) when you're at 5 life.

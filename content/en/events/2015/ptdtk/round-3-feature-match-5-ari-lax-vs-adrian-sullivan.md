@@ -60,7 +60,7 @@ A strong 2013 performance—featuring three Grand Prix Top 8s and including a wi
 
 Adrian Sullivan is one of *Magic*'s true veterans. He wears many hats, not only as a player, but also as a writer, theorist and ambassador. Few can match his passion for the game. His interest in top-level play has rekindled itself lately, and as part of the newly minted Team Ultra Pro, he's hoping to put up his first marquee finish. He was on white-black, and felt it was probably the strongest deck at the table.
 
-![](http://media.wizards.com/2015/events/ptdtk/r3_lax_sullivan.jpg)  
+![](https://i.ormos.uk/b7/de/b7ded3412ad9ae3ae76883e296ec15ff496d7fcccab82ffc02b170e7cc7b5eb0.jpg)\
 *Pro Tour* Khans of Tarkir *champion Ari Lax squares off against fellow Midwestern* Magic *player Adrian Sullivan.* 
 
 # The Games
@@ -75,7 +75,7 @@ He untapped and tried [Ojutai's Summons](https://web.archive.org/web/20150410000
 
 The Summons came back for an encore. Lax hit for 2 and stole the morph with [Illusory Gains](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusory+Gains). Finally, he had stemmed the tide of attackers. Sullivan played an [Ukud Cobra](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ukud+Cobra), passing it over and getting his morph back. Lax sent his two Djinns overhead for 4 more damage and dropped [Stampeding Elk Herd](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Elk+Herd). Sullivan played a fifth land and passed with all his mana open. Lax was unwilling to risk an attack into it. He summoned [Zephyr Scribe](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zephyr+Scribe) and passed, watching as Sullivan unmorphed a deadly [Aven Sunstriker](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Sunstriker), a 3/5 flying double striker thanks to the Aegis.
 
-![](http://media.wizards.com/2015/events/ptdtk/r3_lax.jpg)  
+![](https://i.ormos.uk/55/62/5562e1b2470cc7669a61f230fc6a42fcf223419800b73cde71e1284569f3293c.jpg)\
 *Lax attempts to stabilize against a stumbling opponent.*
 
 He was content to build up his board through Lax's [Illusory Gains](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusory+Gains), so he played out [Sunscorch Regent](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscorch+Regent) for Lax and held back. Lax looted with his Scribe and sent in his borrowed Regent. Of course, Sullivan still had [Dragon Hunter](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Hunter) in play, and it was all too happy to blunt the attack. Sullivan returned fire with his Sunstriker and put Lax on a perilously low life total. Then he summoned [Sidisi, Undead Vizier](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Undead+Vizier), and that's when things got complicated.
@@ -94,7 +94,7 @@ Here is Lax interrupted him.
 
 Sullivan decided to double-check with the head judge. Coincidentally the video coverage had just stopped by for a live look-in. While the spotter relayed the absurd situation to the booth, Ari Lax hummed a bit of 'Enter the Gladiators'.
 
-![](http://media.wizards.com/2015/events/ptdtk/r3_sidisi.jpg)  
+![](https://i.ormos.uk/b8/a6/b8a6918f227884a79db615a9703d1d9f86e0a280c9ff404c931c8ceef9b479d2.jpg)\
 *Sometimes, exploiting can lead to dangerous consequences.*
 
 In the end, Lax wound up tutoring up a card and Sullivan manifested a 2/2 to swap for his Sidisi. In the face of Sullivan's forces, Lax decided to go for the jugular. He dropped the [Sunscorch Regent](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscorch+Regent) with [Return to the Earth](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Return+to+the+Earth), and boosted his [Stampeding Elk Herd](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Elk+Herd) with [Taigam's Strike](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taigam%27s+Strike). It swung in with one of the Djinn tokens and brought Sullivan low. Lax had his hopes riding that the rebounded strike would prove sufficient.

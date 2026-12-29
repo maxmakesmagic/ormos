@@ -85,7 +85,7 @@ I somehow managed to make my own complicated Venn Diagram of choosing, just for 
 
 Ready to dive into exactly what's going on here? Well, perhaps you should *choose* *to* continue onward!
 
-![](http://media.wizards.com/2015/images/daily/cardart_CollectedCompany.jpg)
+![](https://i.ormos.uk/3e/74/3e740021db912f1c01d9efe40910e215bd96ecc10fb9d52f68edb92d0732b565.jpg)
 
 [Collected Company](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) | Art by [Franz Vohwinkel](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Franz%20Vohwinkel%22%5d)
 

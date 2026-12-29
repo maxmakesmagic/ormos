@@ -84,7 +84,7 @@ Shiels had the play in Game One and his four-colour morph deck ("I side into the
 
 The kid from Northern Ontario dug for business with [Bitter Revelation](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation) and binned some big monsters, including an [Avalanche Tusker](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Tusker). He didn't play his first blocker until turn five when a Hidden Game entered the fray.
 
-![](http://media.wizards.com/2014/events/gpott14/Higgs.JPG)
+![](https://i.ormos.uk/34/ff/34ff69c0c574da4c0992b6a324f089ca1143ceeccd5ad97c7ebc41cf672a66f4.jpg)
 
  
 

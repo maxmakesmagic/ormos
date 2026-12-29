@@ -68,7 +68,7 @@ What this means for upcoming weeks is that players will adapt to this fresh tren
 
 # 4\. Malaysian Veteran Au Yong Wai Kin returns to the Top 8 after a sixteen-year hiatus.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_Moment4.jpg)
+![](https://i.ormos.uk/cf/42/cf42fef80bc56f31d18a27ec61210548704dda23b4970b0e6b099b0af8c20a12.jpg)
 
 Au Yong Wai Kin is one of Malaysia's most seasoned veterans and has been playing *Magic* for a long time. Aside from making the Top 8 at the inaugural Grand Prix Kuala Lumpur in 2000, he also came in 9th at the 2005 World Championships and has been crowned the Malaysia National Champion twice, in 2004 and 2008.
 
@@ -78,7 +78,7 @@ Despite failing to win it all for Malaysia, he should be glad to know that the e
 
 # 3\. Yuuki Ichikawa attempts a two-peat and wins our hearts.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_Moment3.jpg)
+![](https://i.ormos.uk/f8/8d/f88d8bcd1d03da397b2d9b555ce83e28b858a690d80585434d858511e4353f00.jpg)
 
 The last time Yuuki Ichikawa played a Grand Prix, he took down the whole show alongside Yuki Matsumoto and Kazuyuki Takimura at Kyoto. One month later, he has it to the Top 8 at Kuala Lumpur once again, making it his 8th Grand Prix Top 8.
 
@@ -90,7 +90,7 @@ Good guy Ichikawa might not be the winner today, but he is a winner of all our h
 
 # 2\. First-timers fight valiantly against accomplished veterans!
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_Moment2.jpg)
+![](https://i.ormos.uk/38/97/3897415f73ff320deee516c3788ab849555e1de635f25c8d93255b029aa6a9e7.jpg)
 
 It is always a great moment when you see new faces alongside accomplished veterans in the Top 8. Four very experienced Japanese players made it through to the Top 8 but faced off each other in the same brackets. What this means is that an all-Japanese final would be impossible, but it is guaranteed that a Japanese player will make it to the finals.
 
@@ -98,7 +98,7 @@ This was excellent news for the up-and-coming talents of the region who embraced
 
 # 1\. Fumiya Matsumoto improves upon his Top 4 finish at Grand Prix Kyoto 2016 with a win today!
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_Moment1.jpg)
+![](https://i.ormos.uk/70/1f/701f43a0c3b3b918b8c8d1eb4c64e7f3817ad939dbf1fdf85bb22003c4410ca7.jpg)
 
 There were two players in the Top 8 this weekend, playing in the elimination rounds of a Grand Prix in two attempts. One player was Yuuki Ichikawa and the other was Fumiya Matsumoto. While Ichikawa stole the whole show at Kyoto, it was Matsumoto who crushed the competition here at Kuala Lumpur!
 

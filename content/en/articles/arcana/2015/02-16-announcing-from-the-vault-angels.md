@@ -61,11 +61,11 @@ archive_source:
   sha256: fe462bd4bd7756f6e6e6c98e84a2c2b751f148644df4703098bb46ab46b0251c
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/MTGV15_Logo_Aracana.png)
+![](https://i.ormos.uk/f5/d4/f5d4315cbe833d18cb1c878466e70808d4cff046a7e308b32bcdd5fe18c3a7c2.png)
 
 Appearing in the skies above the fiercest battles, Angels are known throughout the Multiverse for their awesome power and terrible fury. This limited-edition box set contains fifteen *Magic: The Gathering* cards featuring a host of the most formidable winged warriors to ever grace the game.
 
-![](http://media.wizards.com/2015/images/daily/FTVangels_symbol.png)
+![](https://i.ormos.uk/b6/6c/b66c705c534da112a14953f5d979e42b74d2997b252fd1422f40adc5e28bf45f.png)
 
 **Content and Details**
 
@@ -78,7 +78,7 @@ Appearing in the skies above the fiercest battles, Angels are known throughout t
 
 Please use the hashtag [#MTGANGELS](https://twitter.com/hashtag/mtgangels) for discussing this product on Twitter!
 
-![](http://media.wizards.com/2015/images/daily/ARC20150216_Keyart.jpg)
+![](https://i.ormos.uk/4d/ba/4dbac4ba8f4a4aba957e9b356457cc14079508c2e93d6d280a5e9803ff304e70.jpg)
 
 **Product Concept and Development:** Gavin Verhey and Jeremy Jarvis, with contributions from Mark Purvis
 

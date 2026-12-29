@@ -106,19 +106,19 @@ Here's how it worked. Melissa DeTora was put in charge of design for the decks. 
 
 First up was Emma Handy. You might recognize her from her excellent articles over at Star City Games, and her competitive success as well. She had always noted an interest in design and was an excellent deck builder, so we wanted to loop her in. She was in charge of the green-white-blue "Wild Bounty" deck.
 
-![GWU](https://media.wizards.com/2019/images/daily/hHvPbkRjtj.png)
+![GWU](https://i.ormos.uk/33/1c/331ceaa3875723cc931464a5207c403b13ace869e796dc54dd9b1f8378aae97f.png)
 
 Next up, moving along the spectrum of competition, was Henry Davis. (Who, in the time since, has been brought on as a contractor to work with our digital teams. Good work, Henry!) Henry is a local player who has done a lot with community building in the Seattle area—including building up *Magic* groups, clubs, and working with Card Kingdom to do broadcasting. He also plays competitively and loves building new decks. He led the black-red-green "Savage Hunter" deck.
 
-![BRG](https://media.wizards.com/2019/images/daily/rZAQWEfpxd.png)
+![BRG](https://i.ormos.uk/41/05/410533372828678ead5c3c1bba2460f3e2f7fef4aaa46125e0c2b7411b0454a1.png)
 
 Next, Jeremy Geist. You might recognize this name—he was a runner up of the [*Great Designer Search 3*](/en/articles/greatdesignersearch3/2018/03-09-great-designer-search-3-finalist-jeremy-geist). And while we weren't able to bring him on board into Wizards immediately, we liked his work and kept him in mind for this project. He brought a very sharp design eye to the table and did great work on both mechanic suggestions as well as deck design. He led the white-blue-black "Faerie Schemes" deck.
 
-![WUB](https://media.wizards.com/2019/images/daily/uTO6PUfoDA.png)
+![WUB](https://i.ormos.uk/2e/3e/2e3ee894868b73b1b7f6b6b9651b615aedb2521d4c130f4c7641e8e3780e37b7.png)
 
 The final designer we reached out to was Stephanie Schelble. Hailing from New York, she brought a very useful and more casual eye to the table. It was really great for the team to have this wide range of perspectives, which really helped hone the decklists further—and Stephanie definitely added to that. She led the red-white-black "Knights' Charge" deck.
 
-![RWB](https://media.wizards.com/2019/images/daily/yDURMzKTji.png)
+![RWB](https://i.ormos.uk/8a/dd/8add59209e341d28ef0d0f8933a9c4263b30391b1abaccbc29290e56cfe80fd4.png)
 
 Each designer was given access to the Standard-legal cards in their colors, put in communication with each other, and they were off to the races! The team ran for a while, guided by Melissa.
 

@@ -68,7 +68,7 @@ Well, that was pretty much it.
 
 “Even if I had stacked my deck, I would still probably lose. He had [Hornet Queen](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) on Turn 4,” Jůza bemoaned.
 
-![](http://media.wizards.com/2014/events/gpman15/Makihito-Mihara.jpg)  
+![](https://i.ormos.uk/5e/06/5e064831faae583110dcaba8cf2daaf4a4204bf2ed0ce61ac3e59c5ad75f25de.jpg)\
 *Makihito Mihara doing what his deck was designed to do.*
 
 **Makihito Mihara 1 – Martin Jůza 0**
@@ -101,7 +101,7 @@ With the extra time and Jůza's lack of action, Mihara rebuilt his fort with [Co
 
 Now that Jůza was totally out of gas, Mihara had no problem securing his seat in the semi-finals. [Whip of Erebos](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) would be the final nail in the coffin, assuming Mihara needed it at all.
 
-![](http://media.wizards.com/2014/events/gpman15/Martin-Juza.jpg)  
+![](https://i.ormos.uk/6c/75/6c7542117b73394092c2c1cfc166e07e041f487730112e1de4bc05a40a856748.jpg)\
 *Martin Jůza tries to win fast with [Doomwake Giant](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant), but to no avail.*
 
 **Makihito Mihara 2 – Martin Jůza 1**

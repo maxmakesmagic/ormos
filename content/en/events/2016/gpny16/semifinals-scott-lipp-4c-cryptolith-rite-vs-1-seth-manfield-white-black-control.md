@@ -59,7 +59,7 @@ Scott Lipp was worried about the matchup, as Manfield had basically built his de
 
 The two were shuffling up, when Manfield asked, “What’s that?” pointing to a painted token near Scott Lipp’s side.
 
-![](http://media.wizards.com/2016/events/gpny16/Devoted-Hero.jpg)
+![](https://i.ormos.uk/7d/e0/7de0d7fa7b3a99492471e0328c26b1ec79167f5fe9798d09d2e571c1a1a31d4f.jpg)
 
 “Oh, this is my good luck charm,” Lipp replied. He explained that Pro Tour winner JC Tao and his girlfriend made that for him at the last Pro Tour. “That’s me and my boy, Niko!” Lipp said—the two figures were superhero drawings of Lipp and his son.
 
@@ -81,7 +81,7 @@ After a few more turns of one-for-one removal, keeping Lipp off anything product
 
 “Yeah,” Lipp sighed, “I saw *that* coming.” That was only a moment before he scooped up his cards.
 
-![](http://media.wizards.com/2016/events/gpny16/SF---Seth-Manfield.jpg)
+![](https://i.ormos.uk/12/71/127140f9e1d2cf162331e749f7a4bc8572c94b0b65c7144d8ec6c22baff011ea.jpg)
 
 In the East West Bowl deck tech of the 4C Rite deck, Eric Severson advised for the first game, “Make them have the [Languish](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish).” Lipp did. Manfield had four.
 
@@ -115,7 +115,7 @@ Lipp just had to sneak damage past a [Shambling Vent](https://web.archive.org/we
 
 But Lipp still saw the in. With two [Reflector Mage](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage)s and the 4/4 Eldrazi, he could attack profitably into the Kalitas (either one) and still take away a life point from Manfield each turn. If Manfield didn’t draw mass removal, and if Lipp didn’t cast a target for [Ultimate Price](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) (earning another Zombie blocker from Kalitas), it would be a two-turn clock.
 
-![](http://media.wizards.com/2016/events/gpny16/SF---Scott-Lipp.jpg)
+![](https://i.ormos.uk/4f/71/4f71c586aeee8ffe5105bbc564187ac61234f9a1311d87a54a412e4d0d30298d.jpg)
 
 He went for his out.
 

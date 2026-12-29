@@ -108,7 +108,7 @@ What sounds cool and what will lead to a good *Magic* set are not the same thing
 
 The set needs resonance. There must be things the players recognize so that there's some familiarity. What exactly is that in a non-place connecting planes in a Multiverse? The very concept itself would be hard for many to wrap their heads around. The set needs magical spells. That means a need for creatures using magic, and most of it needs to be associated with a color of mana (or at least use colored mana in their mana cost). The set needs a mechanical hook. This usually comes from the resonance of the world or from a theme of the environment that thematically connects to a mechanic. The Blind Eternities has none of that.
 
-![](https://media.wizards.com/2019/images/daily/cardart_M13_Door-to-Nothingness.jpg)
+![](https://i.ormos.uk/90/41/9041cc02c6ee92e66377f891e5678e6465fecbe368723fafd6b17f25bf95a56e.jpg)
 
 [Door to Nothingness](https://web.archive.org/web/20190226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness) | Art by: [Svetlin Velinov](https://web.archive.org/web/20190226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -138,7 +138,7 @@ This request is a bit different than the first three. Instead of wanting us to d
 
 Here's the thing. We do use successful designs as a springboard for related ideas, but one of our goals when we do that is to create a unique identity for the new thing. For example, I believe we'll do two-color factions again, but when we do that, our goal is going to be to make it feel different from the guilds of Ravnica. Remember, *Ravnica* block itself was us reinventing the multicolor theme of *Invasion* block. Part of making a game that constantly creates new content is positioning what we do in a way that makes things feel fresh and new even when they're influenced by the past.
 
-![](https://media.wizards.com/2019/images/daily/cardart_M19_Scapeshift.jpg)
+![](https://i.ormos.uk/51/6e/516ec2dd51f6095430ccbb571aa27f760e09c73bfd7337c270c6440d29488d01.jpg)
 
 [Scapeshift](https://web.archive.org/web/20190226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) | Art by: [Daniel Ljunggren](https://web.archive.org/web/20190226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 

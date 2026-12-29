@@ -183,11 +183,11 @@ Sam
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_GameDay_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_GameDay_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_GameDay_Button01_Static.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_GameDay_RightOfButton01.jpg) 
+![](https://i.ormos.uk/d1/66/d16646db7bf188195431fb45d98cb62c9dd285aafab1a714dd31cbf4de61bc03.jpg) ![](https://i.ormos.uk/cb/0f/cb0f84ecf178099e139496a2dc883d878010619d930977a2cc4efa1394270494.jpg) [![](https://i.ormos.uk/94/be/94be06e177120ccc060b1237b011e23136c9f62d5cc26f4906fd44a578cfa5e5.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day) ![](https://i.ormos.uk/78/77/7877226baa7ad1513fb71feb302489e47d1c4855072cf9518b6968cd6fc4ddc6.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_GameDay_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_GameDay_LeftOfButton02.jpg)
+![](https://i.ormos.uk/dd/09/dd09bce9ecd9b907753ac4ecbaa777a5d0cde06c5c3bd3c0354618d5d8b60a0b.jpg) ![](https://i.ormos.uk/07/69/0769796a3eaeea1ec8bc20e1a603bdaba92ca45251666d6e217b34093b588c52.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_GameDay_Button02_Static.jpg)](https://web.archive.org/web/20130814215446/http://www.wizards.com/magic/TCG/products.aspx?x=mtg/tcg/products/dragonsmaze) 
+[![](https://i.ormos.uk/c3/63/c363c00f4f6e4275e5ae58e1a9245a70d6ca449d8ae9927b6f8584cf6b8beafe.jpg)](https://web.archive.org/web/20130814215446/http://www.wizards.com/magic/TCG/products.aspx?x=mtg/tcg/products/dragonsmaze)
 
   
   
@@ -195,7 +195,7 @@ Sam
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/rakdos_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/fe/defe04bd8e7e7ef679f9c8ba5ee5a83dde5750363ead09f9d8232939746190d7.jpg)
 
  
 

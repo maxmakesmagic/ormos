@@ -67,7 +67,7 @@ render_recovery:
 ---
 If you missed [our Extra Life 2023 announcement](/en/articles/announcements/2023/09-18-join-wizards-and-support-extra-life-2023), don't sweat it: it's finally that time of year where we raise money for Seattle Children's Hospital! Mark your calendars, because we have streaming events you won't want to miss the week of Halloween, October 30–November 4.
 
-![Extra Life 2023 Logo](https://media.wizards.com/2023/images/daily/Wizards_ExtraLife2023_Logo.png)
+![Extra Life 2023 Logo](https://i.ormos.uk/a7/53/a753009fa0ca712beb5f080227230b8417c7d84f2648fb18e0f5ae28895c1e07.png)
 
 Monday through Friday, October 30–November 3, you can tune in to [twitch.tv/magic](https://www.twitch.tv/magic) each day from 9 a.m.–12 p.m. to watch Wizards employees raise donations for Extra Life! We will be streaming a variety of games, including *Baldur's Gate 3* and *MTG Arena*, as Wizards staff share stories about their jobs and career journey at the company.
 

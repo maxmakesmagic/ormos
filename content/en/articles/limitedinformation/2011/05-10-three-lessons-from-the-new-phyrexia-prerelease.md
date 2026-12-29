@@ -117,7 +117,7 @@ Every combat step becomes an absolute nightmare for your opponent when you have 
 
 Attack with just one creature? Sorry, I'll steal one of your creatures that you left back on defense and block with it. Attack with all of your creatures? I'm still going to borrow one of them to block and trade with one of your other attackers.
 
-![](http://media.wizards.com/images/magic/daily/li/li142_agression.jpg)  
+![](https://i.ormos.uk/5c/eb/5ceb93b165349f82f8359c5135d638ca05963d35c578cef3a8cb3d5bb0a192c5.jpg)
 
 And while it's certainly secondary to the absolute wrecking that you can give your opponent with a defensive [Act of Aggression](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Aggression), there are still going to be plenty of times when you will be able to burgle one of your opponent's biggest creatures and then attack them for lethal with it.
 
@@ -161,7 +161,7 @@ What are your thoughts on [Gitaxian Probe](https://web.archive.org/web/201105100
 
 The existence of Phyrexian mana cards helps out beatdown decks in two ways.
 
-![](http://media.wizards.com/images/magic/daily/li/li142_artilerize.jpg)  
+![](https://i.ormos.uk/23/9d/239d94f33a37efc64ff3e77dcb1b9840e2a133fd5cc74b35085d91230bea566a.jpg)
 
 First, players are paying life to cast their Phyrexian mana spells, meaning that you might only have to deal 18 or 14 or even less damage to kill your opponent.
 
@@ -181,13 +181,13 @@ At the time that I'm writing this article, I haven't done any drafts yet, but yo
 
 I was never too worried about [Giant Growth](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) effects in *Mirrodin Besieged / Scars of Mirrodin* limited. Sure my opponent would occasionally get me with a big [Untamed Might](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Untamed+Might), a well-timed [Tel-Jilad Defiance](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Defiance), or a surprising [Seize the Initiative](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seize+the+Initiative) (which I still think is very underrated). But more often than not, combat would be free of [Giant Growth](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth)s, "protection from" effects, and other combat tricks.
 
-![](http://media.wizards.com/images/magic/daily/li/li142_3Cards1.jpg)  
+![](https://i.ormos.uk/6e/d9/6ed968af1cfd8f977a83a51d4cc16c7b1ac51a86d791e48b7ef25fbd190edbd8.jpg)
 
 That all changes with the introduction of *New Phyrexia*.
 
 The pump spell that's on everyone's mind and on the tips of everyone's tongues right now is undoubtedly [Mutagenic Growth](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth). Rarely do people care this much about a [Giant Growth](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) effect. But then again, it's not every day that you get a chance to play with (and against) a pump spell that costs zero mana and can be played in any deck.
 
-![](http://media.wizards.com/images/magic/daily/li/li142_growth.jpg)  
+![](https://i.ormos.uk/09/2c/092c62cf2f16f6ea77ff9de339253e682278f5978d6679501d55cd9325e19e76.jpg)
 
 Got a [Grasp of Darkness](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) to deal with a freshly cast [Moltensteel Dragon](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moltensteel+Dragon)? Better luck next time!
 
@@ -203,7 +203,7 @@ Ready to double-block a big [Alpha Tyrranax](https://web.archive.org/web/2011051
 
 And no, things aren't going to look any better for you after your opponent follows that up with a [Quilled Slagwurm](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quilled+Slagwurm).
 
-![](http://media.wizards.com/images/magic/daily/li/li142_growthCard4.jpg)  
+![](https://i.ormos.uk/8c/c3/8cc341935b36c7417bc342ce993f4ce7bd2f0edaf037b3075bf4d3acd7e8521b.jpg)
 
 Ready to trade in combat with your opponent's [Rot Wolf](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rot+Wolf)? Not today you won't.
 
@@ -219,7 +219,7 @@ At some point, your opponent is going to be able to do something decent with a f
 
 While [Mutagenic Growth](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth) might be the most unique pump spell in the set, I don't think that it's the best one...
 
-![](http://media.wizards.com/images/magic/daily/li/li142_bite.jpg)  
+![](https://i.ormos.uk/d5/0c/d50c8839545efb1398866feacec402fd5fb9ac9a93a3f89593b6a08e61a8dc29.jpg)
 
 [Leeching Bite](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leeching+Bite) is awesome. While I wouldn't jump to first-pick it, if I can grab it third or fourth, I'm going to be very happy. Combat becomes an absolute nightmare for your opponent whenever you have [Leeching Bite](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leeching+Bite) in your deck. An extremely well-timed [Mutagenic Growth](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth) might give its caster a two for one, but more often than not it's going to trade one-for-one with an opponent's creature or burn spell (netting its caster quite a bit of time in the process, but leaving the two players even on cards).
 

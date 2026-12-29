@@ -75,7 +75,7 @@ That's why you have to believe him when he said his deck didn't turn out well.
 
 "I know exactly what happened, I know what went wrong," he said after the draft. "It feels like nobody switched."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/hetrick_draft.jpg%20)
+![](https://i.ormos.uk/02/f8/02f8c34d0c7711095211b9026d5e04248dd1cd7d484d944ab968c8e62557213b.jpg)
 
 *Michael Hetrick ran through the field yesterday, but a rough first draft left him feeling uneasy about his start to Day Two.* 
 

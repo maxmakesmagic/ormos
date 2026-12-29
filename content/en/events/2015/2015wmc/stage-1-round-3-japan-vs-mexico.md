@@ -62,7 +62,7 @@ Out of their twelve booster packs the Japanese had built three interesting decks
 
 The Mexicans brought White-Blue Fliers with a splash of red, an aggressive red and white deck, and Blue-Black Devoid, piloted by Jose Menchaca, Marcelino Freeman, and Ramon Vazquez, respectively.
 
-![](http://media.wizards.com/2015/events/2015wmc/r10_mexico_japan.jpg)  
+![](https://i.ormos.uk/52/4a/524a87345c468ac5050543ce533fc050691a22c20c544c5ee99bd9427cf7ac26.jpg)\
 *Japan and Mexico faced off in an elimination match at the end of stage 1 for pool play. The winner advances to the second stage, with Japan having the upper hand as a draw also allows them to move on.*
 
 **Seat A: Kenji Tsumura (B/G+) vs. Jose Menchaca (W/U/r)**
@@ -91,7 +91,7 @@ In the second game, Tamada's first two creatures met [Complete Disregard](https:
 
 But this time [Rolling Thunder](https://web.archive.org/web/20151212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder) came *in* time, killing three creatures and putting the Japanese back on the map. Tamada almost died to [Cryptic Cruiser](https://web.archive.org/web/20151212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Cruiser) afterward, but it ran out of fodder before long and eventually just died in combat. Several Eldrazi later, after much back and forth, Vazquez was slowly losing most of his creatures to [Valakut Invoker](https://web.archive.org/web/20151212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Invoker).
 
-![](http://media.wizards.com/2015/events/2015wmc/r10_close.jpg)  
+![](https://i.ormos.uk/42/a7/42a768caf02d9ea23775b0b14b7d1530982a8e283b36355beeed79c37969bbcb.jpg)\
 *Time was running out, and Japan had the advantage as the final match moved towards its last game.*
 
 With the clock ticking, Vazquez tried one last attack, which didn't go well for him partly due to Tamada's [Outnumber](https://web.archive.org/web/20151212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outnumber). He hadn't lost yet but decided to concede anyway to save time for a third game.

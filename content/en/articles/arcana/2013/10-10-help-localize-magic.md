@@ -72,7 +72,7 @@ Today, we're putting out the call for people who are strongly gifted linguistica
 If you're interested in potentially working as a freelancer with AlphaCRC, you can go visit [their application](http://31.221.13.117:88/NewAlphaCareers/Careers.php) and fill out your information. Make sure you check "Translator (Games)."
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

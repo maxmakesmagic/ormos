@@ -530,10 +530,10 @@ The Rebalancing of [Sanguine Brushstroke](https://web.archive.org/web/2022030800
 
 This weekend is the Neon Dynasty Championship, an all-digital affair featuring the Championship debut of Alchemy alongside Historic.
 
-![](https://media.wizards.com/2022/images/magic/neo/events/1920x1080-Neon-Dynasty-Championship-Event-Summary.jpg)
+![](https://i.ormos.uk/43/2b/432bdeb3f6e044129e7ebcd8dc5888b33f4ff72c16d220fca7a6cf9e05d4356f.jpg)
 
 In case it wasn't already obvious, I am incredibly excited to see the two formats on display. I have always been a huge proponent of more support for digital *Magic*, and we're currently in a golden age with the future looking bright.
 
-![](https://media.wizards.com/2022/images/magic/neo/events/1920x1080-Neon-Dynasty-Championship-Casters.jpg)
+![](https://i.ormos.uk/16/23/16237aa8c87e469a71dbc2afcb20e3433e65eb81be8d5e2b525153dea18763ce.jpg)
 
 Join me and the rest of the commentary team starting Friday at 9 a.m. PST as we bring you all the action from the [Neon Dynasty Championship](https://magic.gg/events/neon-dynasty-championship), live at [twitch.tv/magic](https://www.twitch.tv/magic)!

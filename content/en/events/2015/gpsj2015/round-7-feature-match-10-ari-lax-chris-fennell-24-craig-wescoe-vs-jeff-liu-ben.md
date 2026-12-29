@@ -80,7 +80,7 @@ Holland realized the jig was up.
 
 “Jeez, a rare and a mythic uncommon team up?!”  Ari Lax goaded from his match.  Watch yourself, Ari; you're up next.
 
-![](http://media.wizards.com/2015/events/gpsj15/r7-wescoe-fennell-lax.jpg)
+![](https://i.ormos.uk/ae/1d/ae1d47d677002a838fbe7b961116924dcc42104ee252f9e2341fa5c33986ce12.jpg)
 
 **(10) Ari Lax vs. Jeff Liu**
 
@@ -110,7 +110,7 @@ He drew for his turn, already aware of the futility.  He scooped up his cards.�
 
 The overall round was tied 1-1.  It was up to the last two players.
 
-![](http://media.wizards.com/2015/events/gpsj15/r7-liu-seck-holland.jpg)
+![](https://i.ormos.uk/b3/56/b35676b7af000db6471da647bd59c1d2f140fc366c618cc6cf7064d869daf3a1.jpg)
 
 **Chris Fennell vs. Ben Seck**
 

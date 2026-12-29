@@ -86,7 +86,7 @@ No, it can't be done. I shall have to contain my excitement, and impose some sem
 
 On Friday at lunchtime, I'll be joined by Pro Tour Historian Brian David-Marshall at the Newsdesk to reveal the latest additions to the *Magic: the Gathering* Pro Tour Hall of Fame. This year, each and every one of you had the opportunity to contribute your voice to the debate about who should be enshrined alongside the greatest players in the history of the game. It has been an interesting year, with the consensus being that there *is* no consensus. This is definitely not a year where three or four players are head and shoulders above the rest as "auto-includes." While Eric Froehlich has the support of many knowledgeable insiders, there's been lots of good-natured debate around the possible inclusion of the likes of Willy Edel, Justin Gary, Mark Herberholz, Marijn Lybaert, Tomoharu Saito, Craig Wescoe, Shota Yasooka, and more.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150727_HOF.png)
+![](https://i.ormos.uk/27/58/2758a8e82f9641f35c063071d1711eb34fe99d2c0d54aa5788db87fcbd73e7d7.png)
 
 *From left: Eric Froehlich, Willy Edel, and Shota Yasooka*
 
@@ -112,7 +112,7 @@ The World Championship will bring 24 players to Seattle at the end of August. Ju
 
 As for the rest, it's all about Pro Points. Around the global regions, competition is incredibly fierce. In Europe, less than a handful of Points separate Ondrej Strasky, Shahar Shenhar, Antonio Del Moral León, Jelger Wiegersma, and Ivan Floch. In the Asia Pacific region, Lee Shi Tian and Yuuya Watanabe have a healthy lead over the rest, while Jason Chung will be looking to represent New Zealand on the largest stage of all. He's currently in third place in the region. Latin America sees Hall of Famer Paulo Vitor Damo da Rosa leading the way, but he certainly can't relax. Both Willy Edel and Thiago Saporito are hot on his heels, and only two of the three can represent at Worlds. As for North America—well, even with four slots available, it would take a miraculous amount of foresight to correctly predict the players who will be joining us in Seattle. Sam Black? Seth Manfield? Pro Tour champions Paul Rietzl, or Shaun McLaren? Former Players of the Year Owen Turtenwald, Josh Utter-Leyton, or Brad Nelson? The good news for the nearly-but-not-quites of North America is that at least seven slots at Worlds go to the so-called "At-Large" players, those who get the most points across the season among those who aren't already qualified for Worlds in some other way (i.e., PT Champion, Player of the Year, and so on).
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150727_POY.png)
+![](https://i.ormos.uk/68/fa/68fac24c22c6b84ded7a7ad40128632667bac41281895a5ba048d526066c85c2.png)
 
 *From left: Lee Shi Tian, Sam Black, and Ari Lax*
 
@@ -152,7 +152,7 @@ For each of the 73 nations taking part in the World *Magic* Cup, someone has to 
 
 **Canada**—The race for Canadian captaincy presents a mouth-watering clash between the two finalists from Pro Tour *Born of the Gods*. Shaun McLaren and Jacob Wilson are once again locked in mortal combat, with Alexander Hayne knowing that he may well need a Top 8 in Vancouver to challenge them.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150727_Captains.png)
+![](https://i.ormos.uk/b2/c8/b2c85b48f8ae8d81e6602fa42460e46c954d2c5d1c5bee13e269402892b2fa61.png)
 
 *From left: Raphaël Lévy, Patrick Dickmann, and Jacob Wilson*
 
@@ -174,7 +174,7 @@ Thousands of PPTQs led to 31 Regional PTQs, and now the proof is about to be in 
 
 **Mamoru Nagai**—It's easy to see how tough qualifying via the RPTQ can be when you know that people like Mamoru Nagai are claiming slots. He has a Pro Tour Top 8 to his name, from Pro Tour *Dark Ascension* in 2012.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150727_New-Faces.png)
+![](https://i.ormos.uk/99/db/99dbe5e7d7c20a92b3e1d525953e2d40ba6d0e16a3e77bb4c2a20db82aee5dd7.png)
 
 *From left: Michael Flores, Rich Hoaen, and Mamoru Nagai*
 

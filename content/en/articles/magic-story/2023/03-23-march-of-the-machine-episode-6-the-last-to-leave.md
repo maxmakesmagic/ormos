@@ -157,7 +157,7 @@ Elspeth wants to see more. Soon she's surrounded by fire and rubble. The blood i
 
 And worse: floating above them all is something that once was an angel. The sight makes her feel sick in ways she cannot express.
 
-![](https://media.wizards.com/2023/images/daily/sVl4k6T2FL5S.jpg)
+![](https://i.ormos.uk/26/5b/265b037f32ae513f87570feb2ffb58a4fefba059a7b5c908a32dca52cfbcdef0.jpg)
 
 Art by: [Gaboleps](https://web.archive.org/web/20230323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Gaboleps%22])
 
@@ -235,7 +235,7 @@ Elspeth's throat threatens to close.
 
 The sight of Ajani disturbed her so much she'd missed the woman. From the smooth fabric she's wearing, and the gold jewelry adorning it, she must be a priestess.
 
-![](https://media.wizards.com/2023/images/daily/CDmpGflqPOw5.jpg)
+![](https://i.ormos.uk/79/34/7934330922e78f38d36ef4353ac9ecce4738200bfc53bcf68a7cbfe163169afc.jpg)
 
 Art by: [Konstantin Porubov](https://web.archive.org/web/20230323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Konstantin%20Porubov%22])
 
@@ -313,7 +313,7 @@ Flanking Norn are two makeshift choirs—living instruments who sing the glories
 
 Norn snaps her fingers. The choir stops. With another snap she dismisses Urabrask—the centurions chop him into quarters and carry him off. With a third, she summons a group of flying creatures carrying great cargo between them. It isn't until they land that Elspeth recognizes Karn's ravaged body. Somehow, his eyes still show signs of life—but the pain within them is far stronger.
 
-![](https://media.wizards.com/2023/images/daily/60AjymUkYgHH.jpg)
+![](https://i.ormos.uk/5e/26/5e265b5fabd90602be1c3655b956a3938475bb57923401ab1086e66f6bf9011a.jpg)
 
 Art by: [Artur Nakhodkin](https://web.archive.org/web/20230323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Artur%20Nakhodkin%22])
 
@@ -407,7 +407,7 @@ What an odd sensation it is to be reborn—to feel yourself being stripped away 
 
 There is no more room for indecision. The Multiverse hangs in the balance.
 
-![](https://media.wizards.com/2023/images/daily/hjZfjVtmlCeZ.jpg)
+![](https://i.ormos.uk/88/9c/889c50ba7ec0f7fd6d05a8ffbff0c2181492c9582092d627086142aebb86df78.jpg)
 
 Art by: [Rovina Cai](https://web.archive.org/web/20230323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Rovina%20Cai%22])
 

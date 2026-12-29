@@ -85,7 +85,7 @@ render_recovery:
 ---
 When adding something new to a Commander deck, choosing what to cut can be the hardest part of the process.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk18_298_cardart_silencethebelievers.jpg)
+![](https://i.ormos.uk/bc/3a/bc3aeb83e97f7dbf25ed1faaa3a7085498570eabf0ad0239b74837079d11f710.jpg)
 
 Cutting cards is an infuriating process for me. I already like all the cards in a deck I have built and put them there for a reason to begin with. It's rare that one card is "simply better" than another, so changing one card for a similar one becomes a debate about nuance, circumstances, and pragmatism.
 

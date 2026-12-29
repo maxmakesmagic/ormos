@@ -245,7 +245,7 @@ The joy of wiping the board clean of creatures except your own is a wonderful th
 
 I played out the Nissa that Erik had so kindly put in the Command Zone with [In Garruk's Wake](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Garruk%27s+Wake), finally hitting my seven lands and flipping her. I chose to use her -2 ability and get a little creature protection for Nissa. I would describe this as my second misplay. The only creatures on the battlefield were Erik's creatures, and they could fly. I could see at this point that Andrew was not going to try to kill with creature damage, and Uriah appeared to be playing a deck with mostly flying Dragons. A 4/4 creature without flying or reach was not going to protect [Nissa, Sage Animist](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist). Even drawing the extra card with Nissa, I was not a threat to anyone in the game. Uriah's Dragons and now Erik's Vish Kal were the dangerous players on the battlefield. I could have left Nissa unprotected, and nothing would have happened, other than I would have drawn another card. A poor move on my part.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Nissas-Expedition.jpg)
+![](https://i.ormos.uk/f9/32/f9323edf39249bec709415be4cdc5aea08733b6dfe784f887135b004dbcb9b95.jpg)
 
 [Nissa's Expedition](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Expedition) | Art by [Dan Scott](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Dan+Scott%22%5D)
 

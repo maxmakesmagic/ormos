@@ -123,7 +123,7 @@ However, according to Modern Master Lee Shi Tian, he was quick to point out that
 
 Joe Soh might not have been involved in that conversation, but he felt like White-Black Eldrazi was the way to go. As the Grand Prix Kobe 2015 finalist – he fell to Takuma Morifuji in the finals – Soh was back with yet another of his spicy brews.
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_Day1Highlights_JoeSoh1.jpg)**
+**![](https://i.ormos.uk/2c/79/2c7987b5d59b42504c04d9b7e5edb062bc2fb93fe3713f8434d4ebfbff74ead8.jpg)**
 
 "I had good results with Black-Red Eldrazi last season so I picked it up again this time. I found out that it had a poor matchup against Eldrazi Tron, which was quite popular. However, after adding white, it seemed to have solved my problem. In fact, going [Thoughtseize](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), [Tidehollow Sculler](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidehollow+Sculler), and then [Thought-Knot Seer](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) is good enough to beat most decks."
 
@@ -133,7 +133,7 @@ How many matches did he lose to Death’s Shadow?
 
 Just one!
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_Day1Highlights_JoeSoh2.jpg)**
+**![](https://i.ormos.uk/6b/f9/6bf9ada704c07d12a380445a7afe27bee92a120b1a443f5fa1282a8dca68129f.jpg)**
 
 Before *Aether Revolt*, Soh had already been working on his current list but he didn’t have enough one-costed removal spells now that he had cut [Lightning Bolt](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s. You don’t really want to use [Path to Exile](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) on turn one and yet you cannot play that many [Dismember](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)s. With [Fatal Push](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push), that made Soh feel more comfortable about switching from Black-Red to White-Black. In addition, he received a wide range of tools which he felt were all very well-positioned in the current metagame.
 
@@ -236,7 +236,7 @@ Finishing at 8-1, it seemed like his predictions had panned out! Good thinking!
 
 Nicholas Wong had played *Magic* from the very beginning and he was known for being Singapore's very first National Champion, in addition to racking up six lifetime Grand Prix Top 8s. Today, he showed up with Blue-Red Gifts Storm, an iteration of an existing archetype.
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_Day1Highlights_NicholasWong1.jpg)**  
+**![](https://i.ormos.uk/94/0a/940a224825d46a11f15e082b704cc1293362db4c85f24ee8aec2798c1d124aca.jpg)**\
 *Nicholas Wong, showing off his favorite cards from his deck!*
 
 When it came to metagame positioning, Wong felt like he "was on Level 3. Level 1 were the [Death's Shadow](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) decks and then Level 2 were the decks which beat [Death's Shadow](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow), such as Dredge and [Living End](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End). Level 3 are the ones good against Dredge and [Living End](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), so I feel like that's where I am. The [Vizier of Remedies](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) decks I categorize them somewhere between Level 1 and Level 2, because there hasn't been any track record of them succeeding on Premier Events just yet. Even the 5-0 decklists on *Magic* Online are quite different from one another so we're not quite sure which is the best build at the moment."
@@ -267,7 +267,7 @@ This property of the format is not without empirical evidence. Historically, no 
 
 As the fastest "goldfishing" deck in the format, Wong was hoping that his gambit would pay off. So far, he seemed to be having a great day and finished at 7-2 to make Day 2.
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_Day1Highlights_NicholasWong2.jpg)**  
+**![](https://i.ormos.uk/6f/53/6f53beda6c6b0e084a7c6243bd0320902a870af6679813ac86c79491b892866e.jpg)**\
 *"So... the Storm count is at 10?"*
 
 "Against the [Vizier of Remedies](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) and [Devoted Druid](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) combo decks, I have some disruption to break them up. Also, the deck is pretty consistent and I can reliably win on turn three or turn four. In very rare situations, the deck can even win on turn two!"
@@ -364,7 +364,7 @@ Of course, he also transforms into a creature and is ready to take the [Polymorp
 
 "Since I have no other creatures in my deck, I am sure to hit [Emrakul, the Aeons Torn](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) if I resolve [Polymorph](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph). My creatures are in the form of tokens, such as [Lingering Souls](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), [Hidden Stockpile](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Stockpile), [Beckon Apparition](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beckon+Apparition), [Start // Finish](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Start+%2F%2F+Finish) and Gideon himself."
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_Day1Highlights_JoeLam.jpg)**  
+**![](https://i.ormos.uk/0a/25/0a25bee98af8ad2bbe273ae00ab597663cd17d5862a4f01db49b7b49ef736584.jpg)**\
 *Joe Lam never was afraid to experiment with new brews.*
 
 Those were a lot of unorthodox cards but Lam was quick to explain his choices.
@@ -469,12 +469,12 @@ Naturally, that left the men in red confused (at first), but upon further invest
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battle+of+Wits)](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits)
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_Day1Highlights_MasakatsuImai1.jpg)**  
+**![](https://i.ormos.uk/54/74/547401b5496e9752a3f026c8dcc526810ce1d14178a0cc987e5dbdd03fd8bc52.jpg)**\
 *Masakatsu Imai won numerous games with his deck's namesake card today.*
 
 Regretfully, he finished Day 1 with a 5-3-1 record, which was perhaps one match or even just one game short of making Day 2! He wasn't playing slowly, but in order to randomize his deck sufficiently, he might have burned away a minute or two which ultimately resulted in a draw.
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_Day1Highlights_MasakatsuImai2.jpg)**  
+**![](https://i.ormos.uk/f3/f5/f3f5b5de1e1e6f8fa31e8a78a6b5cc1c298605a0009bde603d4620b6336d30c8.jpg)**\
 *Not sure if [Search for Tomorrow](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow) or Searching until Tomorrow.*
 
 No matter, he's won our hearts for being the happiest *Magic* player in the entire room, who came to Kobe to have fun more than anything! Most importantly, he nearly made Day 2, which meant that his choice wasn't utterly terrible!
@@ -705,7 +705,7 @@ If you're keen to build a [Battle of Wits](https://web.archive.org/web/201705270
 
 When all was said and done, 10 players out of 2802 managed to win all their matches. Since they wanted to head home for a good night's sleep to get ready for Day 2, we didn't have a whole lot of time to chat more, but let's get to know them a little as they summarize their amazing day!
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_undefeated_shiroma.jpg)Name:** Hiroshi Shiroma
+**![](https://i.ormos.uk/76/ba/76ba5ad581268026c92c168043ba617707c102f1e79b5aee3425d3377a1a9d6f.jpg)Name:** Hiroshi Shiroma
 
 **Country/Prefecture:** Okinawa
 
@@ -727,7 +727,7 @@ You have to teach me.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_undefeated_sakamoto.jpg)Name:** Genta Sakamoto
+**![](https://i.ormos.uk/ae/54/ae548a6f8ac35b651f55176ea70d406c333466ca391e0b9c407e4acd61d33c4b.jpg)Name:** Genta Sakamoto
 
 **Country/Prefecture:** Ibaraki
 
@@ -749,7 +749,7 @@ I've got no idea.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_undefeated_masukado.jpg)Name:** Kenta Masukado
+**![](https://i.ormos.uk/99/e4/99e47082b01dbdf42c2c5c0d2bd72783ad70c0c1de91e7b8382b242e3b1cda89.jpg)Name:** Kenta Masukado
 
 **Country/Prefecture:** Niigata
 
@@ -771,7 +771,7 @@ Play a lot and practice a lot and be ready to take advice when it is given.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_undefeated_noine.jpg)Name:** Kazuhiro Noine
+**![](https://i.ormos.uk/0c/ef/0cef26b175a3d98e58cfa53a744998c7fdfb0b3eafcc985cb55224be168e2db6.jpg)Name:** Kazuhiro Noine
 
 **Country/Prefecture:** Hiroshima
 
@@ -793,7 +793,7 @@ Practice. And a little bit of luck!
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_undefeated_sugiyama.jpg)Name:** Yu Sugiyama
+**![](https://i.ormos.uk/aa/4b/aa4b04ebd88e70cd10403d06d570541ddd1f138e006ae5266bab2a0f3c669e8b.jpg)Name:** Yu Sugiyama
 
 **Country/Prefecture:** Gifu
 
@@ -815,7 +815,7 @@ Follow your heart and do what you want.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_undefeated_kawakami.jpg)Name:** Koji Kawakami
+**![](https://i.ormos.uk/f4/26/f426099c3dee8595cb769810cff745ff177c44f838e29ea5d527107ea97f28d2.jpg)Name:** Koji Kawakami
 
 **Country/Prefecture:** Shizuoka
 
@@ -837,7 +837,7 @@ Understanding the format.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_undefeated_kagawa.jpg)Name:** Takeshi Kagawa
+**![](https://i.ormos.uk/aa/a7/aaa7710f4b214c7c150a3cff899545beb72a422eca0e0a47a1cc76c5e524d81c.jpg)Name:** Takeshi Kagawa
 
 **Country/Prefecture:** Hyogo
 
@@ -859,7 +859,7 @@ Drawing the correct seven cards in your opening hand.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_undefeated_wu.jpg)Name:** Wu Kon Fai
+**![](https://i.ormos.uk/ad/ab/adab1b4ab2a02257395180324ba616885d2a057c2e342d1d50e5ef2deb78c586.jpg)Name:** Wu Kon Fai
 
 **Country/Prefecture:** Hong Kong
 
@@ -881,7 +881,7 @@ Be fast, be proactive and know your deck well.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_undefeated_shin.jpg)Name:** Shin Jong-ho
+**![](https://i.ormos.uk/35/e7/35e785905363fc141c69b7b421d0cb7001b5846fcc22e2998db78450f01b3f4d.jpg)Name:** Shin Jong-ho
 
 **Country/Prefecture:** South Korea
 
@@ -903,7 +903,7 @@ Playing 1000 games with the same deck.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpkob17/u_gpKobe2017_undefeated_huang.jpg)Name:** Huang Ta-chi
+**![](https://i.ormos.uk/7d/f2/7df2f7283ed904579c12c4e0d927dca6882be13db996236b5d1d6a41825a06d1.jpg)Name:** Huang Ta-chi
 
 **Country/Prefecture:** Chinese Taipei
 

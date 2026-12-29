@@ -218,7 +218,7 @@ The train sped across the golden desert, sun blazing through the elongated glass
 
 If anything went wrong …
 
-![](https://media.wizards.com/2024/images/daily/3iyxftgpdza9.png) 
+![](https://i.ormos.uk/10/4c/104c3a05d4121e994c9732bbe01d615ab6410cd5d1e53ae86382ff7c552a9d3a.png)
 
 Art by: [Leon Tukker](https://web.archive.org/web/20240318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Leon]+[Tukker]) 
 
@@ -304,7 +304,7 @@ Kellan's heart pinched as he watched Oko's brow furrow. Even Umezawa paused at t
 
 Gisa's cackle exploded through the telepathic channel. *"You see, dear brother? Doubt me all you want—I will always prove I'm more powerful than you."*
 
-![](https://media.wizards.com/2024/images/daily/uyjkwq5udgu3.png) 
+![](https://i.ormos.uk/28/77/2877521a8c2b4162125bd8ca46c50e032a3c0d1e39ed0f709951ad323635ea58.png)
 
 Art by: [Chris Seaman](https://web.archive.org/web/20240318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Chris]+[Seaman]) 
 

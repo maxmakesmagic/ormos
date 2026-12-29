@@ -83,7 +83,7 @@ render_recovery:
 
 This weekend you can score an invitation to the April Qualifier Weekend and as much as $2,000 for a top performance in [Arena Open: *Murders at Karlov Manor*](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/mtg-arena/arena-open-murders-at-karlov-manor-march-2-3). The event is two days long, starting Saturday, March 2, and concluding on Sunday, March 3. Compete in Sealed matches on Day 1 and Draft matches on Day 2, and everyone who joins gets the Warleader’s Call sleeve!
 
-![Warleader's Call sleeve, art by Aldo Dominguez](https://media.wizards.com/2024/images/daily/sleeve_mkm_warleaders_call_aldo_dominguez.png) 
+![Warleader's Call sleeve, art by Aldo Dominguez](https://i.ormos.uk/ab/f1/abf1205324798039fcd14f9ab1aff644a53de62d4135841c7592b0b456fa0005.png)
 
 [Visit the Arena Open article for complete details and prizes](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/mtg-arena/arena-open-murders-at-karlov-manor-march-2-3).
 
@@ -91,13 +91,13 @@ This weekend you can score an invitation to the April Qualifier Weekend and as m
 
 ## Story Decks Festival Starts Tomorrow
 
-[![Novice Inspector card art by Fajareka Setiawan](https://media.wizards.com/2024/images/daily/MKMPreconStoryDecks-1920x1080.jpg)](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/mtg-arena/murders-at-karlov-manor-story-decks-and-festival-event) 
+[![Novice Inspector card art by Fajareka Setiawan](https://i.ormos.uk/09/89/0989f462075bc496b6b09a75cfb28ff408270c1e3546e7ac8aa7e54557a196f8.jpg)](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/mtg-arena/murders-at-karlov-manor-story-decks-and-festival-event)
 
 Are you ready to join Alquist Proft and the rest of the Agency detectives as they try and solve these nefarious crimes? This Tuesday, February 27, [play out the storyline of *Murders at Karlov Manor*](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/mtg-arena/murders-at-karlov-manor-story-decks-and-festival-event) through five preconstructed decks for an opportunity to add dossier and magnified card styles to your collection like these:
 
-![It Doesn't Add Up magnified card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_magnified_it_doesnt_add_up.png) 
+![It Doesn't Add Up magnified card style](https://i.ormos.uk/58/01/580103f0920092a74aaf6c8ed1253093d1dafa8265ccc503d957cc19cc2c3c95.png)
 
-![Trostani, Three Whispers dossier card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_dossier_trostani_three_whispers.png) 
+![Trostani, Three Whispers dossier card style](https://i.ormos.uk/f1/59/f159abba57bf46022b539b050ea9b46e9b91efe2b9ad7b704ee43194b79ad0e9.png)
 
 Check out the [*Murders at Karlov Manor* Story Decks and Festival Event article](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/mtg-arena/murders-at-karlov-manor-story-decks-and-festival-event) for all the card styles and details. 
 
@@ -111,11 +111,11 @@ MagicCon: Chicago this past weekend was a blast! [Seth Manfield and his Rakdos V
 
 There were lots of *Magic* announcements over the weekend, too, including these new sets coming this year—all of which will also be in *MTG Arena*:
 
-[![Outlaws of Thunder Junction logo](https://media.wizards.com/2024/images/daily/en_logo_otj_ub26hik88xxb.png)](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/announcements/a-first-look-at-outlaws-of-thunder-junction) 
+[![Outlaws of Thunder Junction logo](https://i.ormos.uk/d7/33/d733746eebef85f56721c5adb238cbcb8cc9e0aa2056c03b193e5874bc0c8843.png)](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/announcements/a-first-look-at-outlaws-of-thunder-junction)
 
-[![Modern Horizons 3 logo](https://media.wizards.com/2024/images/daily/en_8Gi3cJr5I77Z.png)](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/announcements/a-first-look-at-modern-horizons-3) 
+[![Modern Horizons 3 logo](https://i.ormos.uk/e8/70/e870a35578e192da35f12b3c0c9852db48b784dc7f2d77f1292ee48057f4ca69.png)](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/announcements/a-first-look-at-modern-horizons-3)
 
-[![Bloomburrow logo](https://media.wizards.com/2024/images/daily/logo_blb_bgnay89j6rp8.png)](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/announcements/a-first-look-at-bloomburrow) 
+[![Bloomburrow logo](https://i.ormos.uk/3a/c8/3ac881a9e11dd4e4b6f1ee0972a0bea0c489604affb45e09354cc8ed5ff3e72d.png)](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/announcements/a-first-look-at-bloomburrow)
 
 Next up is [MagicCon: Amsterdam](https://mcamsterdam.mtgfestivals.com/en-us.html)! Join us for an incredible weekend of *Magic* June 28-30 that will include Pro Tour *Modern Horizons 3*!
 
@@ -123,7 +123,7 @@ Next up is [MagicCon: Amsterdam](https://mcamsterdam.mtgfestivals.com/en-us.html
 
 ## *Alchemy: Karlov Manor* Coming March 5
 
-![Alchemy: Karlov Manor logo](https://media.wizards.com/2024/images/daily/MTGMKM_ALC.jpg) 
+![Alchemy: Karlov Manor logo](https://i.ormos.uk/bb/6a/bb6aa1f930d2be931dd3e868f877f516e907ebecd58d1efb52f317a7c1ef2a60.jpg)
 
 We snooped around and found evidence of an Alchemy release coming to *MTG Arena* on March 5. *Alchemy: Karlov Manor* will be a 30-card set with cards legal in Alchemy, Historic, Timeless, and Brawl formats! Like past Alchemy sets, we will be hosting an Alchemy Premier Draft March 5–12.
 
@@ -230,9 +230,9 @@ The February 2024 Ranked Season begins January 31 at 12:05 p.m. PT and ends Febr
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 
-![Lightning Helix card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_lightning_helix.png) 
+![Lightning Helix card style](https://i.ormos.uk/6f/ef/6fefc9bd8fa2ed205b767b76b449756fc90a4938fc1bd1a99b91357915c10ec4.png)
 
-![Steamcore Scholar card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_steamcore_scholar.png) 
+![Steamcore Scholar card style](https://i.ormos.uk/ba/c1/bac1a706daf747ebd72c469fa2f19b7a8494993e81997d67c40e9d6998fe1de5.png)
 
 ## March 2024 Ranked Season
 
@@ -245,9 +245,9 @@ The March 2024 Ranked Season begins February 29 at 12:05 p.m. PT (UTC-08:00) and
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 
-![Scene of the Crime card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_scene_of_the_crime.png) 
+![Scene of the Crime card style](https://i.ormos.uk/8e/b9/8eb95fb567f1006d08c27fd6f528f82de4d4c925281f73007936fc117996944f.png)
 
-![Assassin's Trophy card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_assassins_trophy.png) 
+![Assassin's Trophy card style](https://i.ormos.uk/19/03/1903de04d2bdfc1d8300470d4251ba2934ec3fb018428e8dcf095db90b76fc13.png)
 
 * * *
 

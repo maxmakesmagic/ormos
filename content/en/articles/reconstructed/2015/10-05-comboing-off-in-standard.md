@@ -82,7 +82,7 @@ So what better way to kill your opponent than by attacking for potentially hundr
 
 Let me explain.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Noyan-Dar-Roil-Shaper.jpg)
+![](https://i.ormos.uk/09/e3/09e3571c08a30120c8ba4da71c67466572228c78ef38a78c4ca3f4f2a60f2ba4.jpg)
 
 [Noyan Dar, Roil Shaper](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noyan+Dar%2C+Roil+Shaper) | Art by [Karl Kopinksi](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Karl+Kopinski%22%5D)
 
@@ -188,7 +188,7 @@ How do you put this two-card combo together? Well, [Bring to Light](https://web.
 
 And, to top it all off, this deck can certainly just win without its combo. Featuring cheap instants and sorceries as well as some control elements, if your opponent can't remove Noyan then they might just die to him a turn later.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Rush-of-Ice.jpg)
+![](https://i.ormos.uk/87/ad/87ad8bf5fb5d07c7d3840830df31594edc1ee761d841fd462ad97f6c9464198b.jpg)
 
 [Rush of Ice](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Ice) | Art by [Deruchenko Alexander](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Deruchenko+Alexander%22%5D)
 

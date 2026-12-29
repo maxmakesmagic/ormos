@@ -100,7 +100,7 @@ Store Championships on June 18–24 are technically the *Dominaria* Store Champi
 
 ![Demon of Catastrophes promo](https://media.wizards.com/2018/images/daily/en_IkfzIIFuCz.png)
 
-![Store Champion Playmat](https://media.wizards.com/2018/images/daily/g5V0YZ31pT.png)
+![Store Champion Playmat](https://i.ormos.uk/98/1c/981c5a2d960e7873ade453befad9b6560b4c9e6f2cb5624640abef12aa86f799.png)
 
 Friday Night *Magic* events running during the *Core Set 2019* season will have access to three different promos stores can distribute as they see fit.
 
@@ -178,12 +178,12 @@ Now, as part of those kits we're sending to stores to help new players, we're se
 
 Finally (at least for today), we've got some boosters to show off. Some of these characters might look familiar.
 
-![Booster 1](https://media.wizards.com/2018/images/daily/4ZS3Vaq7DG.png)![Booster 2](https://media.wizards.com/2018/images/daily/sN8AzGhSiO.png)![Booster 3](https://media.wizards.com/2018/images/daily/KKLwpujQY3.png)
+![Booster 1](https://i.ormos.uk/6f/26/6f26ab599fa8bed0168e6eb7998252ad3bdd19e248015d5f203df8463008f25b.png)![Booster 2](https://i.ormos.uk/36/85/3685cc370b3703c7a7289bf7ef3ce242e46183b6e1738c938398d3fe1357b5fa.png)![Booster 3](https://i.ormos.uk/f1/f6/f1f6404d02f0da3d2a69ecc5c43495c1d1f8a39f04373c08617d5f4f98c7d8c9.png)
 
-![Booster 4](https://media.wizards.com/2018/images/daily/Z5vsdh3gmE.png)![Booster 5](https://media.wizards.com/2018/images/daily/bRVtJ7EM36.png)
+![Booster 4](https://i.ormos.uk/5b/45/5b45d0ecc93d1b1563a789f70dba5023547e37320b2a29e5e531e24cda2441f9.png)![Booster 5](https://i.ormos.uk/30/9b/309bb2be836bf617f245a1f820b759fcf7cab73e4caf3f104625f6088a1bb9af.png)
 
-![Booster Box](https://media.wizards.com/2018/images/daily/KA9YpNJr91.png)
+![Booster Box](https://i.ormos.uk/40/84/408489dc8ec5d3c60a72e46461b80c869f2478d63c25ee072a6847ed2eb382e6.png)
 
-![Bundle](https://media.wizards.com/2018/images/daily/kF4Hy4HAJx.png)
+![Bundle](https://i.ormos.uk/aa/38/aa3803e0b060cb8040c94189b2e5ed41f3f0e79d27bdef34e69abf61f22fa93d.png)
 
-![Family Shot](https://media.wizards.com/2018/images/daily/Y1CzTsPIXV.png)
+![Family Shot](https://i.ormos.uk/21/1e/211e8794ebfe40299a7b5cfdc2fed90533cb4e2c1cf95c3a6e474ff09e31a075.png)

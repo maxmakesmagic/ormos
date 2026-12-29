@@ -87,7 +87,7 @@ I'm playing a green-red dinosaur deck full of mana Myr, [Molder Beast](https://w
 
 My board consists of a [Blade-Tribe Berserkers](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade-Tribe+Berserkers), an [Embersmith](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embersmith), an [Iron Myr](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr), three [Mountain](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s and three [Forest](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s. I have [Untamed Might](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Untamed+Might) and a [Vulshok Replica](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Replica) in my hand. Todd has a [Gold Myr](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr), an [Iron Myr](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr), two [Plains](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and two [Mountain](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s—all untapped. 
 
-![](http://media.wizards.com/images/magic/daily/li/li121_alpha.jpg)  
+![](https://i.ormos.uk/42/9d/429d187628ec06094f85103c5de3194f812957d564dfdb382501f1f33151a2bd.jpg)
 
 At this point I know that I'm going to play my [Vulshok Replica](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Replica) and activate [Embersmith](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embersmith) to kill a Myr this turn—I think for a little while and I decide that I'm going to kill it after combat and promptly attack with my [Blade-Tribe Berserkers](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade-Tribe+Berserkers). 
 
@@ -143,7 +143,7 @@ If my opponent leaves up three mana on the fourth or the fifth turn, I'm not goi
 
 If I have the opportunity to attack in with a creature that I don't really care about—then I will generally have no problem trading it for a [Dispense Justice](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispense+Justice). But if I'm put into a position where I have a "clear path" to attack in with a menacing creature, some more good threats in my hand and my opponent isn't casting spells—then I will pretty much always wait to make my attacks. 
 
-![](http://media.wizards.com/images/magic/daily/li/li121_molder.jpg)  
+![](https://i.ormos.uk/9d/c7/9dc7ba7308950e2058c8c21b0efd05dcc4f18d29e0ec59f1c3b724bdc6dd404e.jpg)
 
 If I'm progressing my board and my opponent isn't, then I am probably going to win.
 

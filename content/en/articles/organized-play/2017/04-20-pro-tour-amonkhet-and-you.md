@@ -85,11 +85,11 @@ The triple Grand Prix weekend will be our first look at what strategies players 
 
 Players who compete in one of these three events may receive an event-exclusive playmat featuring the art from [Glory-Bound Initiate](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory-Bound+Initiate).
 
-![](http://media.wizards.com/2017/images/daily/dNQefdo9iC.png)
+![](https://i.ormos.uk/fc/9f/fc9f7b22465685f11d89f836cfa663106fefb3d811351d30f1b4fa565536abaa.png)
 
-![](http://media.wizards.com/2017/images/daily/jTJc7tA3p8.png)
+![](https://i.ormos.uk/2c/f4/2cf49819bea1550d55bc29d588ec32f8bbc789d515a40ad335e434c5339d5cdd.png)
 
-![](http://media.wizards.com/2017/images/daily/JwGc48R9MA.png)
+![](https://i.ormos.uk/26/00/2600d30e7b6c1a8ec9b718e5b591fb902e1aa842199b2a2ebe4fd1d6835e4234.png)
 
 Methods by which players can obtain the Grand Prix playmat differ at each event, and they may be available for a limited time to pre-registered players. We strongly recommend looking at registration information for GP [Beijing](/en/events/2017/gpbei17/fact-sheet-grand-prix-beijing), [Bologna](/en/events/2017/gpbol17/fact-sheet-grand-prix-bologna), and [Richmond](/en/events/2017/gpric17/fact-sheet-grand-prix-richmond-2017) for more information.
 
@@ -131,9 +131,9 @@ The weekend of Grand Prix Santiago and Montreal will be our first look at Standa
 
 Players who attend either Grand Prix Montreal or Santiago have the opportunity to get an event-exclusive playmat featuring the art from [Bloodrage Brawler](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodrage+Brawler).
 
-![](http://media.wizards.com/2017/images/daily/EOszpdbSpR.png)
+![](https://i.ormos.uk/f6/a6/f6a6d115b999034ced4820280a1a991f4b22b48c4cc0ff43c02fc347014ad12a.png)
 
-![](http://media.wizards.com/2017/images/daily/ulEDMOVQp6.png)
+![](https://i.ormos.uk/77/89/7789e5def0e6bed1a51f31cde8ce1dba830b000d013ecfc4c7b6094ed42853bc.png)
 
 For full information on how to get this playmat in either GP, please refer to the [Montreal](http://gamekeeper.ca/gpmontreal/) and [Santiago](http://www.grandprixchile.cl/) websites.
 
@@ -143,17 +143,17 @@ Pro Tours typically are also the place where attendees can pick up event-exclusi
 
 Pro Tour *Amonkhet* is no exception, and anyone who is at the Pro Tour in Nashville will have the chance to purchase an event-exclusive playmat meshing the Nashville skyline with the artwork from [Hazoret the Fervent](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent).
 
-![](http://media.wizards.com/2017/images/daily/UIKhE0mPKx.png)
+![](https://i.ormos.uk/68/6b/686bf6ac20a94ac9832c1f4e9adce02a33b4f59bb25c266a39e6c4554d63d476.png)
 
 This playmat is always a fast seller at our flagship tournaments, oftentimes selling out early in the weekend, so players and visitors should pick this item up as soon as possible if they're interested in one.
 
 In addition to that, a couple of new items will be available for sale starting at Pro Tour *Amonkhet*, such as a brand-new T-shirt featuring Gideon, and new V-neck T-shirts, and a messenger bag featuring some familiar horns . . .
 
-![](http://media.wizards.com/2017/images/daily/xa5Et8EZq3.png)
+![](https://i.ormos.uk/23/96/23965e436f8a674ea31c511fce69af9afc78d2f8c731c3fca334a394c0a6bf13.png)
 
 The merch booth will also be adding some sweet hoodies to its catalog for those who identify with red-white and black-red color combinations.
 
-![](http://media.wizards.com/2017/images/daily/hWh9cw3j6q.png)
+![](https://i.ormos.uk/be/00/be0088c1e0e2db00f4c43123c376e0b6158d33dbffb4c39d3e45aa2beaa6b456.png)
 
 While the playmat is an event exclusive, the new T-shirts, messenger bag, and hoodies will also be available at the Legion Supplies web portal, [mtgproshop.com](https://mtgproshop.com/), starting on Friday, May 12, once the Pro Tour is underway. So if you want any of those for yourself, order from them starting that day to pick yours up as soon as it goes on sale!
 

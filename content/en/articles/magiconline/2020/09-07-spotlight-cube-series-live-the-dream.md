@@ -79,7 +79,7 @@ render_recovery: []
 ---
 Hello! My name is David McDarby, and I'm an operations administrator and game designer here at Wizards of the Coast. You might know me from being the creator of Commander VS, or that guy who's been cosplaying as Jace Beleren or Ral Zarek for about a decade.
 
-![alt text](https://media.wizards.com/2020/images/daily/david.jpg)
+![alt text](https://i.ormos.uk/7b/a6/7ba621dce1f1327ab5bb6a5faa14d7cb4f461108cfbebb981e2f845de186adc6.jpg)
 
 *2011: The last U.S. Nationals at Gen Con*
 

@@ -70,7 +70,7 @@ Much of our early focus during set design included brainstorming new ideas for h
 
 One of the scary things about making a new card type is potentially the lack of points of interaction with it. These would be permanents, so many cards would interact with them, but still quite a few other cards spell out specific types of permanents and would often fail to interact with battles. We were steady through almost all the process in not wanting cards that said "destroy target permanent" to solve these. They could get rid of them, but that's all. We didn't like having such cards be a design constraint, and the flavor of it felt off anyway. We were on board with opening things up beyond combat damage to include direct damage and other ways to remove counters though, basically anything that could bring the defense counters on them down to zero.
 
-![Beast Within](https://media.wizards.com/2023/one/en_547354cf80.png) ![Red cross-out mark](https://media.wizards.com/2023/images/daily/redx.png)
+![Beast Within](https://media.wizards.com/2023/one/en_547354cf80.png) ![Red cross-out mark](https://i.ormos.uk/9c/f3/9cf3120bc133555018e758bffca777d1ed0ffdd40eac4379d7bf09182345ef59.png)
 
 ![Render Inert](https://media.wizards.com/2023/mom/en_abf6439d49.png)
 

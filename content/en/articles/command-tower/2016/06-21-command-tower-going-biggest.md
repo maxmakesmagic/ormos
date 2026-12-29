@@ -71,7 +71,7 @@ Building with Eldrazi is interesting. Thanks to *Battle for Zendikar* and *Oath 
 
 Later is knocking on the door now.
 
-![](http://media.wizards.com/2016/images/daily/VYyGXB3FCO.png)
+![](https://i.ormos.uk/33/4e/334ea9036e5d79670e79097cb50e3fed48aa08dd0c0fd75662ef2fe9ee074b53.png)
 
 Also, handily enough, I did follow through to build an [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) Commander deck. It was more a learning experience than amazing gameplay. With the whole of Innistrad getting a taste of the dimensional threat, it's a good time to revisit the idea of the Eldrazi in Commander, and talk about what I learned putting it all together.
 
@@ -100,7 +100,7 @@ The final lesson was that drawing cards was slow and cumbersome. Filtering, draw
 
 Despite the shortcomings, the Eldrazi deck was a fun trip in Commander. [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) was fantastic removal to have on hand, and the powerful effects kept games moving in expected ways. But after discovering the deck's hang-ups, it was clear going back to the drawing board was in order—it was time for [Kozilek, the Great Distortion](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+the+Great+Distortion) to shine.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Kozilek-the-Great-Distortion.jpg)
+![](https://i.ormos.uk/1a/9e/1a9ef436831e47bd725dfa2ee42c22cb5b9160f8846b3327ca2342aa7d715a4c.jpg)
 
 [Kozilek, the Great Distortion](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+the+Great+Distortion) | Art by [Aleksi Briclot](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Aleksi+Briclot%22%5d)
 

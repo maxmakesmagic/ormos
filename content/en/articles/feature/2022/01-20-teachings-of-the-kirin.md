@@ -81,7 +81,7 @@ render_recovery: []
 ---
 Nowadays, orochi can be found living all over Kamigawa. Once upon a time, though, they were the original inhabitants and guardians of Jukai Forest. And according to ancient legend, long ago, the orochi used to have legs like other Kamigawan mortals.
 
-![Teachings of the Kirin](https://media.wizards.com/2022/images/daily/Dnnw7bsdyw.jpg)
+![Teachings of the Kirin](https://i.ormos.uk/23/a8/23a8056fe7a07c766ed1cbf194222053357c0ad0788ccb483552da52aafd7ed8.jpg)
 
 Teachings of the Kirin | Art by: [Sam Burley](https://web.archive.org/web/20220120000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 

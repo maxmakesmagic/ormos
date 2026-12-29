@@ -65,7 +65,7 @@ Jeskai Control is the current frontrunner for "best control deck in Standard," a
 
 So if everyone's zigging to add white to their blue-red control shells, why is Corey Burkhart zagging to black?
 
-![](http://media.wizards.com/2018/events/ptgrn/ptgrn_burkhart_dt.jpg)
+![](https://i.ormos.uk/6f/f5/6ff599bf456cfda64206fd804bf4065e2347f8ba973b650378c5e3c415653661.jpg)
 
 "Black is where it's at!"
 

@@ -74,7 +74,7 @@ Having seen her hand torn to shreds in game one, DeTora was all about the card a
 
 Malka was surprisingly quickly out of the gates, given that both players had been forced to mulligan for the decider. Three creatures to none quickly became three to two when DeTora cast [Bear's Companion](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear%27s+Companion). For a short while, [Rakshasa Deathdealer](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) was the best card on the battlefield, and Malka had it. Then that honor went to [Snowhorn Rider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider), and DeTora was on the path to big fat beatdown. Quiz time: guess what's better than [Snowhorn Rider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider)? Two [Snowhorn Rider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider), that's what, for even bigger, even fatter, beatdown. 
 
-![](http://media.wizards.com/2014/events/gporl14/Top%204%20-%20Sol.jpg)
+![](https://i.ormos.uk/de/32/de32342fa9e88c8e6e5d8565a9d1f3c6cf20efd9d1d3a7fc57af1d715b70c258.jpg)
 
   
 

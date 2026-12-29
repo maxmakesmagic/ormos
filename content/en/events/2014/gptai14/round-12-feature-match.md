@@ -74,7 +74,7 @@ When [Paragon of Gathering Mists](https://web.archive.org/web/20140727000000/htt
 
 "Nope, next game."
 
-![](http://media.wizards.com/2014/events/gptai14/TobeyTamber.JPG)
+![](https://i.ormos.uk/d7/df/d7dfa7a74ca54fa7934099d393835c660289fe1d7f9a53655565e8b61ab1687c.jpg)
 
 *Tamber wins Game 1 with 3 [Welkin Tern](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welkin+Tern) and [Paragon of Gathering Mists](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paragon+of+Gathering+Mists).* 
 
@@ -94,7 +94,7 @@ With [Jace's Ingenuity](https://web.archive.org/web/20140727000000/https://gathe
 
 [Carrion Crow](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Crow) flew in for two damage, and then two more. Tamber was down to just two life and he managed to topdeck [Welkin Tern](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welkin+Tern) to maybe survive. Huang showed him [Ulcerate](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulcerate) and they were on to the third game.
 
-![](http://media.wizards.com/2014/events/gptai14/HuangHaoShan1.jpg)
+![](https://i.ormos.uk/2c/74/2c7447afa5acd193dd75277b9231e95817b175c382ebc6f527482d0b88600374.jpg)
 
 *Huang uses cheap creatures backed up with removal to clinch Game 2.* 
 

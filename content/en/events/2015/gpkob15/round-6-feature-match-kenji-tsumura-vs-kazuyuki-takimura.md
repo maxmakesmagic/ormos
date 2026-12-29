@@ -58,7 +58,7 @@ Kenji Tsumura brought the same deck this weekend that he brought last weekend: A
 
 It's a little surprising, then, that Kazayuki Takimura decided to change decks from his victory at Pro Tour *Battle for Zendikar*. This weekend he switched from Abzan to [Rally the Ancestors](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors). Takimura was afraid that he was going to face a bunch of Abzan mirror matches—a matchup he wasn't looking forward to playing—and thought that the Rally had all the tools he needed to win this weekend.
 
-![](http://media.wizards.com/2015/events/gpkob15/R6_takimura_tsumura.jpg)  
+![](https://i.ormos.uk/59/ff/59ff40eb2b47453c3a04121ca7885f1a9b97f859e146d578fab1e514d6818462.jpg)\
 *Kazuyuki Takimura (left) and Kenji Tsumura (right)*
 
 # The Games
@@ -67,7 +67,7 @@ Tsumura started the match off with a perfect Abzan curve for the first game: [He
 
 While Tsumura's start was about all he could ask for, the [Catacomb Sifter](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter)s allowed Takimura to buy time with the Eldrazi Scion tokens and scry through a good portion of his deck.
 
-![](http://media.wizards.com/2015/events/gpkob15/R6_takimura.jpg)  
+![](https://i.ormos.uk/a5/5b/a55b1a451cb5751713d5e5aff3815c6bc7deaf7db192a03b223cfd9ad0646a4a.jpg)\
 *Kazuyuki Takimura*
 
 The board got clogged up a little bit as Tsumura added more creatures to the board along with creating a Gideon emblem. With damage coming through every turn, time was running short for the Pro Tour *Battle for Zendikar* champion.
@@ -92,7 +92,7 @@ With Anafenza in play, Takimura was seemingly in a bad spot. Takimura had anothe
 
 Tsumura started the third game off with an aggressive face up [Den Protector](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) on the second turn. His aggression payed off on his third turn when he used a [Dromoka's Command](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) to power up the [Den Protector](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and take out Takimura's newly minted [Jace, Vryn's Prodigy](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy).
 
-![](http://media.wizards.com/2015/events/gpkob15/R6_tsumura.jpg)  
+![](https://i.ormos.uk/6a/50/6a50e437fc233c9940644622527fe12035c0c903628986dd11af726499f1a506.jpg)\
 *Kenji Tsumura*
 
 It came down to a classic race between combo deck and aggro deck: Tsumura added [Siege Rhino](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) to the battlefield while Takimura started to prepare with [Catacomb Sifter](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter), [Nantuko Husk](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), and [Zulaport Cutthroat](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat).

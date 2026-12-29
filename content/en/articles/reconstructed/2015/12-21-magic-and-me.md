@@ -92,7 +92,7 @@ They had their differences. My dad loved meat, my mom was a vegetarian. My mom l
 
 But they put all of these differences aside for this Play-Doh eating child:
 
-![](http://media.wizards.com/2015/images/daily/RC20150602-03.jpg)
+![](https://i.ormos.uk/3c/1f/3c1fe86f67b23fb0b7205304f1aa843ddca1773b4a6e07fbdc6da35189003fc8.jpg)
 
 However, I wasn't alone. I had two partners in crime. The first was my older sister, Leslie.
 
@@ -110,13 +110,13 @@ You see, growing up I played a lot of sports.
 
 I was a huge fan of basketball… At least, until the Seattle Supersonics left:
 
-![](http://media.wizards.com/2015/images/daily/RC20150602-06.jpg)
+![](https://i.ormos.uk/b8/0f/b80f5df23a2b150e393bc45bf60ee71bb8bd7693b8aa8ffafe2d0ef8b775c1cf.jpg)
 
 Golf. Tanner and I tried…but it wasn't ever really our favorite.
 
 Our family had a huge affinity for baseball. Growing up, for a very long time, my dream was to play professional baseball. My dad split season tickets for the Seattle Mariners, and I played it for years on local teams:
 
-![](http://media.wizards.com/2015/images/daily/RC20150602-08.jpg)
+![](https://i.ormos.uk/dd/35/dd35953b152227975c0f062eb8b39243c97048a12319704c4d45290443351e53.jpg)
 
 But then a sequence of events would change everything and steer my course away from aiming to play in the Major Leagues.
 
@@ -156,7 +156,7 @@ I couldn't nod fast enough.
 
 And so it began.
 
-![](http://media.wizards.com/2015/images/daily/RC20150602-09.jpg)
+![](https://i.ormos.uk/bc/e0/bce025edb9d9cc83ef26d1976be88b750283f836033db54ac5f666098db413b8.jpg)
 
 I watched the starter CD-ROM and learned how to play, then taught my brother. Despite just having starter decks, we'd play for hours. We'd take our cards everywhere in the house. We'd talk rudimentary strategy and rules.
 
@@ -246,7 +246,7 @@ The next year, I resolved to win a JSS qualifier. I was nearly 14, and I needed 
 
 Within the next year, I felt a raging motivation…and I began to hit the gas. It started with a JSS win, followed by a Regionals Top 8, and then taking Top 16 at the JSS Championship, netting me a couple thousand in scholarship prizes. I was finally getting up closer to where I wanted to be.
 
-![](http://media.wizards.com/2015/images/daily/RC20150602-13.jpg)
+![](https://i.ormos.uk/60/56/60563ed48d1a49dd034e61a24c3a858eead7bec344c46f9d06f1cf1a337070fb.jpg)
 
 But I noticed a trend. There was a lot that goes on with *Magic* outside of just the game. And I wanted to be a part of it. I loved the culture and atmosphere around *Magic*. Some of the most intelligent, fun to be around people I had ever met all played this game. If I was going to be a professional, why couldn't I do these things too?
 
@@ -264,7 +264,7 @@ Through this, I began to know people all across the world. And before I knew it,
 
 And then, before I knew it, thanks to a lot of help from my team and playtesting, I won a PTQ. And then another. And then another.
 
-![](http://media.wizards.com/2015/images/daily/RC20150602-14.jpg)
+![](https://i.ormos.uk/09/a7/09a797f5ab5af7f59775c2f9d00cae43d9b8d44b5502343d23bbeebb20fcbbda.jpg)
 
 Though I wasn't quite breaking through on the Pro Tour yet, I was getting close to where I needed to be!
 
@@ -274,7 +274,7 @@ One day, I was in the shower, thinking through what I should try and do next. "I
 
 I got out of the shower. Checked my email. And out of *absolutely nowhere* StarCityGames had sent me an offer to write for them! I was a bit shocked—but I quickly accepted.
 
-![](http://media.wizards.com/2015/images/daily/RC20150602-16.jpg)
+![](https://i.ormos.uk/8c/ce/8ccebf694c2ef7b9eedc0b8c2d1d37afe6b495fc8747888b12c0b281689ea12d.jpg)
 
 All of the pieces were coming together. Now it was time to start making a move.
 
@@ -290,7 +290,7 @@ I started college at 16, for a few reasons that seemed good—but certainly one 
 
 Weeks passed. Articles went up. Tournaments passed. Classes happened. Many plane flights occurred. And before I knew it, this happened:
 
-![](http://media.wizards.com/2015/images/daily/RC20150602-17.jpg)
+![](https://i.ormos.uk/59/75/5975b201e9dcc1a064fac7aa81c373d98698168e08da97d5437c186d74c03f9a.jpg)
 
 I had finally hit the endgame. I was playing in Pro Tours, writing articles for a major website, knew a ton of people around the world, and now I had just graduated college. StarCityGames had even picked me up to do commentary on their open circuit!
 

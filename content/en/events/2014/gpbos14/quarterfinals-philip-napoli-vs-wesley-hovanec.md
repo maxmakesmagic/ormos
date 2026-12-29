@@ -72,7 +72,7 @@ Hovanec attacked with his two Poison creatures and an [Inkmoth Nexus](https://we
 
 **Phillip Napoli 1 - 0 Wesley Hovanec**
 
-![](http://media.wizards.com/2014/events/gpbos14/Hovanec-Napoli.JPG)
+![](https://i.ormos.uk/d5/b7/d5b70eaf27628d594bf1dc134aec37f1acac0519f209f23218a288ad9e6fe6cd.jpg)
 
 *Wesley Hovanec and Phillip Napoli*
 

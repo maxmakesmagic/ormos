@@ -90,7 +90,7 @@ Kellan stood a little straighter, clearly pleased by her praise, and touched the
 
 "I don't think Rakdos is behind this," said Kaya. "It feels like Judith *wants* us looking at her parun for some reason—and I can come up with half a dozen reasons she'd want us to do that—but this isn't his style. Yes, killing Teysa and Zegana causes a lot of chaos and instability." She paused, swallowing. She knew she was right. Dismissing Teysa's death so casually still burned. "But it won't throw the city into freefall. It won't cause riots in the streets. Rakdos would want to see the bodies clogging the gutters, if he'd stirred himself for something like this."
 
-![](https://media.wizards.com/2024/images/daily/dnmBB16M9hHN.png)
+![](https://i.ormos.uk/99/2b/992bf9f123eb2814391089bfb7ba4c80aceb6504a1057aa05925b18f8ec056d4.png)
 
 Art by: [Gaboleps](https://web.archive.org/web/20240115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Gaboleps%22])
 
@@ -172,7 +172,7 @@ Kellan nodded and bolted for the ruined evidence cage, jumping over several chun
 
 "A new ceiling would be nice," he said peevishly before screeching at the approaching mole in a distinctly avian tone, mount snapping its wings shut and open again in sharp challenge. Kaya knew now that Ezrim and his mount were technically individual beings, but watching the mighty archon brace for a fight, it was impossible not to see them as a single unit. Anzrag seemed to view them the same way. He moved like he was approaching a large predator, not a man on some sort of massive taloned beast.
 
-![](https://media.wizards.com/2024/images/daily/DgNOel2hPqZa.png)
+![](https://i.ormos.uk/dc/cf/dccfb50f8131bbdf06367ed42d3c74a955f55d3dd79738efe306db7f6893f497.png)
 
 Art by: [Lucas Graciano](https://web.archive.org/web/20240115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lucas%20Graciano%22])
 
@@ -260,7 +260,7 @@ Izoni stepped closer and took the vial, shaking it to knock the grains off the s
 
 "Immunity," she said, as if reading Etrata's mind. "Poisons, drugs, natural or unnatural—it doesn't matter. Nothing does me harm." She shook the powder carefully back into the jar before grabbing a piece of dangling cobweb and scouring her hand clean. Looking at Proft, she said, "This *is* natural. Biological, at the very least. It's not from any plant or fungus I've ever seen, and I know everything that grows on Ravnica."
 
-![](https://media.wizards.com/2024/images/daily/pjkeLhiwsw2L.png)
+![](https://i.ormos.uk/a2/c7/a2c7a7afea2506d61cc2607cb386ad8ee86f4ab47eca336bd543e498a2b010ac.png)
 
 Art by: [Anna Christenson](https://web.archive.org/web/20240115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anna%20Christenson%22])
 
@@ -296,7 +296,7 @@ Rakdos couldn't be the answer.
 
 Agrus began to turn away, intending to leave the same way he had entered, and stopped as smoke snaked out of nowhere, wrapping around his wrists and ankles, holding him down. A sudden searing pain swept over him. He fell to his knees, fighting to look up and see what had attacked him, but collapsed as the pain grew more intense.
 
-![](https://media.wizards.com/2024/images/daily/HK6GaN5E62XD.png)
+![](https://i.ormos.uk/1e/88/1e882a6dd92477a75372b03733419acc5176131252679f1d2ccaf40899bc0a2c.png)
 
 Art by: [Domenico Cava](https://web.archive.org/web/20240115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Domenico%20Cava%22])
 
@@ -324,7 +324,7 @@ Proft cleared his throat. "Excuse me, but I don't remember inviting any guests. 
 
 He tucked the folder into his cloak, turning as if to go.
 
-![](https://media.wizards.com/2024/images/daily/c1KnRSVtWnYp.png)
+![](https://i.ormos.uk/e6/d8/e6d84dd098960b1001d3b69ab6edc138b416ff8a208e07d6611a3fdcbf40606e.png)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20240115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Magali%20Villeneuve%22])
 

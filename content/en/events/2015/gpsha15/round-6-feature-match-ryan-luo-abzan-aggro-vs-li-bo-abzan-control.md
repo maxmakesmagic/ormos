@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Team MTG Mint Card's Li Bo is one of the best players that China has to offer. For starters, he's won Grand Prix Shanghai 2012 and is one of the most well-known personalities within the mainland. For another, he is also a World Team Champion, a third of the trio that hoisted the Champion Trophy at the World Championships in Rome at 2009.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_FM6ChinaTeam.jpg)  
+![](https://i.ormos.uk/0b/8b/0b8bccd26eaa39bb92f96a627d56555f1d7878307a915373cd8dcc7c208158a6.jpg)\
 *Wu Tong, Li Bo and Zhang Zhiyang. World Team Champions 2009.* 
 
 Coincidentally, his opponent was also present at that very same tournament and their paths have even crossed before. Ryan Luo was paired against Li in the Extended portion and it was Li who emerged victorious. Luo himself hails from Singapore, and has a pair of Grand Prix Top 8s to his name, achieved at Grand Prix Bangkok 2009 and Grand Prix Taipei 2014.
@@ -75,7 +75,7 @@ When Luo did find his third and fourth lands, [Anafenza, the Foremost](https://w
 
 With only two [Fleecemane Lion](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion)s left in his arsenal, Luo watched as Li's army of soldiers began to bolster while his chances of victory faded away.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_FM6LiBo.jpg)  
+![](https://i.ormos.uk/db/2d/db2dab008802b6a239ee75195c96c3ccc7090fe4125f2087a3da6d926e3cb3df.jpg)\
 *Li Bo secures the first game with Elspeth on his side.* 
 
 **Ryan Luo 0 – Li Bo 1** 
@@ -94,7 +94,7 @@ Luo was definitely not happy to see [Elspeth, Sun's Champion](https://web.archiv
 
 "It's ok! I will try my very best to go 8-1," Luo kept up his spirits while offering the handshake.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_FM6RyanLuo.jpg)  
+![](https://i.ormos.uk/eb/79/eb79700f993b85e96f787a4bec024b08b29ecc30d769bb47fb4a1b13c9d31bf0.jpg)\
 *Ryan Luo gets wrecked by multiple Elspeths and picks up his first loss of the day.* 
 
 **Ryan Luo 0 – Li Bo 2** 

@@ -72,7 +72,7 @@ Nelson won the die roll, but had to mulligan to six. With a pair of [Evolving Wi
 
 Sure enough, De Rosa made use of his first few turns to set up a series of lethal plays. He popped [Vessel of Nascency](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Nascency) for [Cinder Glade](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinder+Glade), and then a second vessel for [Hedron Archive](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive). Resolving the artifact on turn four brought him up to seven mana on the next turn, which enabled him to cast [World Breaker](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker).
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160806-800.jpg)  
+![](https://i.ormos.uk/c5/8d/c58d3e62533ef30a98c4e93b7b72fc235d0dd6765f892ca7546264490839195b.jpg)\
 *Antonino De Rosa and his [World Breaker](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker) look to bring about an end to this game.*
 
 "What's your delirium count?"
@@ -91,7 +91,7 @@ Tick tock, tick tock, for Nelson.
 
 Thankfully, he was able to sacrifice [Pilgrim's Eye](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye) to emerge [Distended Mindbender](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distended+Mindbender) and cripple De Rosa's hand. [Woodland Bellower](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Bellower) searching out [Tireless Tracker](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) was De Rosa's form of defense and recovery. However, Nelson was able to use a duo of [Den Protector](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector)s to reuse [Ultimate Price](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) twice, clearing the way for his horde to march across De Rosa's now-empty board and seal the win.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160806-793.jpg)  
+![](https://i.ormos.uk/83/f7/83f7307d27f3e157737dd9d426e628cea81c5233cec2c8ce9be644e41ce17db7.jpg)\
 *Brad Nelson has his eye on a victory...and maybe a seat at the World Championship.*
 
 In the third and final game, De Rosa used his first turn to cast [Vessel of Nascency](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Nascency), his second turn to crack it, and his third turn to cast [Nissa's Pilgrimage](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage). That was a very solid opening, which put four card types into his graveyard and four lands on the battlefield. Since both players were constantly concerned with the number of card types in both graveyards, it was decided that they would use dice to represent the amount. Right now, it was 4-2 in De Rosa's favor.

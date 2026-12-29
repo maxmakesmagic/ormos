@@ -60,19 +60,19 @@ On Friday, two competitors took 4-Color Rally to victory in Last Chance Qualifie
 
 “A lot of the times the interactions are just so powerful you feel like you can’t lose against certain match-ups,” says Minh Tran, Houston local and Last Chance Qualifier winner. “If you [Collected Company](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) and then use Jace to flash back [Collected Company](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), I think most of the decks in the format can’t beat it.”
 
-![](http://media.wizards.com/2016/events/gphou16/4color_Minh-Tran.jpg)
+![](https://i.ormos.uk/d8/5a/d85ac099bacd425136aac5e9b588154b4f2ddd89c01b9546d0e498395ac30103.jpg)
 
 “You should be casting [Collected Company](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) and [Reflector Mage](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) right now,” says Alex Polyakov, another Last Chance Qualifier winner. “A lot of the times you don’t need to combo out your opponent, you can just win on board or put them out of the game with [Reflector Mage](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage).”
 
 One of Rally’s many strengths is its versatility. While the deck can finish opponents with a mid- or late-game [Rally the Ancestors](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) or drain players to death with the help of [Zulaport Cutthroat](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat), it can also apply enough pressure with early creatures and disruption to tempo opponents out of the game, making it a capable tool in skilled hands.
 
-![](http://media.wizards.com/2016/events/gphou16/4color_Alex-Polyakov.jpg)
+![](https://i.ormos.uk/27/a2/27a2bf42d3e92d825c94c0ea3dc4aea80040069fd9d2b26efd0e641af87612e9.jpg)
 
 “I’ve played similar decks, decks that have a combo and an aggressive version, like Elves in Legacy and [Birthing Pod](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) and Abzan Company in Modern, so I like the feel of the deck,” Tran says.
 
 “It plays as both a combo deck and a grindy aggro-control deck getting incremental value here and there,” says Channel Fireball member David Ochoa, “and when it’s playing like the former you can just fireball your opponent out of nowhere with a few copies of [Zulaport Cutthroat](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat) and [Rally the Ancestors](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors).”
 
-![](http://media.wizards.com/2016/events/gphou16/4color_David-Ochoa.jpg)
+![](https://i.ormos.uk/46/6b/466bbfa1d45966c647b2a24683806728ec6d4fa02f55256a736fcbfb9009e643.jpg)
 
 In January Reid Duke won Grand Prix Oakland with a copy of 4-Color Rally, and while the deck was certainly on players’ radars before Oakland, that finish brought it to the forefront, the deck’s power and resilience forcing people to pick a side – play Rally, or play a way to beat it.
 
@@ -98,6 +98,6 @@ So is Rally really Standard’s villain, or are there decks within the walls of 
 
 “I think maybe people at home should be rooting for the Rally deck to make sure there’s not something even worse,” Duke says. “Rally was the best deck, but you don’t want that to change because there’s an even more broken, unfair deck out there.”
 
-![](http://media.wizards.com/2016/events/gphou16/4color_Reid-Duke.jpg)
+![](https://i.ormos.uk/fb/2c/fb2ccf88c9b73e8cc6756603cea05f1696d1bc7dbb12d377478972cf188d1b87.jpg)
 
 That’s not just an ominous prediction; from inside Grand Prix Houston we can confirm that there are monsters looming on the horizon, and we’re thrilled – and maybe a little terrified – to tell you all about them.

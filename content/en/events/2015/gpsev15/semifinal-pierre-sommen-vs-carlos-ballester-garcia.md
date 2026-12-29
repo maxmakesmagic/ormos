@@ -60,7 +60,7 @@ Sommen was the aggressor right from the start. His [Rakshasa Deathdealer](https:
 
 Ballester García tried to claw his way back into the game by way of [Whisperwood Elemental](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental). Alas, it was too late, as Sommen took to the air with [Wingmate Roc](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) and its mate and took the game.
 
-![](http://media.wizards.com/2015/events/gpsev15/sf1_sommen.jpg)
+![](https://i.ormos.uk/04/7d/047d3267f4e6894ed58d9df29358ffce2688e8a801c6ce143dc6d1376d5cc459.jpg)
 
 Pierre Sommen 1-0 Carlos Ballester García
 
@@ -68,7 +68,7 @@ Pierre Sommen 1-0 Carlos Ballester García
 
 Ballester García led with [Voyaging Satyr](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), then dismantled [Fleecemane Lion](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) with [Lightning Strike](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), then summoned [Whisperwood Elemental](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental), then killed [Anafenza, the Foremost](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) with [Crater's Claws](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws), then summoned [Courser of Kruphix](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), and finally trumped all of Sommen's defenses with [Hornet Queen](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen). This game was all Ballester García and the victory was his as well.
 
-![](http://media.wizards.com/2015/events/gpsev15/sf1_ballestergarcia.jpg)
+![](https://i.ormos.uk/e2/c6/e2c6d85572c80b8045657d98f85a4abc2beb420c1c4c70d4d45edebaae44e863.jpg)
 
 Pierre Sommen 1-1 Carlos Ballester García
 

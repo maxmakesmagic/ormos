@@ -84,7 +84,7 @@ Kotori followed Katsumasa through yet another veil and into a domed chamber. Sof
 
 Kotori glanced up at her teacher. A telepathic implant gleamed bright across his brow. His long ears draped shadows over his sharp jaw and broad shoulders. Although age was beginning to carve lines into his skin, he still looked indomitable. Across Otawara, his name was spoken with hushed reverence: Katsumasa, the Animator, puppeteer of the mechs, engineer of the future.
 
-![Katsumasa, the Animator](https://media.wizards.com/2022/images/daily/DmQUFb3ntD.jpg)
+![Katsumasa, the Animator](https://i.ormos.uk/d8/82/d8827c1d7d43176f188cee9b6b789725a052a9aff0f33da281a8ccbdc7c46c41.jpg)
 
 Katsumasa, the Animator | Art by: [Heonhwa Choe](https://web.archive.org/web/20220208000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Heonhwa%20Choe%22%5D)
 
@@ -130,7 +130,7 @@ She was tumbling head over heels.
 
 *Shorikai.*
 
-![Shorikai, Genesis Engine](https://media.wizards.com/2022/images/daily/tUs2AnNuWD.jpg)
+![Shorikai, Genesis Engine](https://i.ormos.uk/da/fc/dafca6df9521ec34b7020b07457a03310a3903924595d26bf05d51d856b61303.jpg)
 
 Shorikai, Genesis Engine | Art by: [Wisnu Tan](https://web.archive.org/web/20220208000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wisnu%20Tan%22%5D)
 
@@ -218,7 +218,7 @@ Kotori adjusted her old routines for Shorikai. She murmured her pre-combat check
 
 She wasn't superstitious, but the routines made her feel like the plane was in order. And to be the best pilot, everything had to feel right in your bones.
 
-![Kotori, Pilot Prodigy](https://media.wizards.com/2022/images/daily/0BQFvWKXOH.jpg)
+![Kotori, Pilot Prodigy](https://i.ormos.uk/3a/a5/3aa584ed5992123b43cbea837f5e3c88f7fb4d768d634ac555530dce13c6cdc4.jpg)
 
 Kotori, Pilot Prodigy | Art by: [Aaron J. Riley](https://web.archive.org/web/20220208000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aaron%20J.%20Riley%22%5D)
 
@@ -348,7 +348,7 @@ The voice was unfamiliar, but the way the mouth shaped her name made her jump. O
 
 The Veilshaper inclined her head. Her expression was disconcertingly impassive, her eyes blank. The implant in her brow flickered. Katsumasa must be controlling her remotely.
 
-![Universal Surveillance](https://media.wizards.com/2022/images/daily/n6Vhj5bM59.jpg)
+![Universal Surveillance](https://i.ormos.uk/e1/90/e19070a18584783745d34223f8d4864cc3447493c0bba2d5b4569e2419d9e239.jpg)
 
 Universal Surveillance | Art by: [Aaron J. Riley](https://web.archive.org/web/20220208000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aaron%20J.%20Riley%22%5D)
 
@@ -406,7 +406,7 @@ Something powerful churned within the mech, like a tide crashing over rocks. *Ta
 
 Kotori looked around the collapsing room. A cool breeze was drifting in through the torn paper windows. With their enhanced vision, she could see through the walls to the surrounding buildings, glowing like lanterns caught up in Boseiju's giant gnarled branches.
 
-![Jungle Hollow](https://media.wizards.com/2022/images/daily/ZX9ndgDANE.jpg)
+![Jungle Hollow](https://i.ormos.uk/bd/c9/bdc9d3a967b72df1fc257651d94b66954351ab980e08ebe3cba87f3f9ba671cc.jpg)
 
 Jungle Hollow | Art by: [Lucas Staniec](https://web.archive.org/web/20220208000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lucas%20Staniec%22%5D)
 

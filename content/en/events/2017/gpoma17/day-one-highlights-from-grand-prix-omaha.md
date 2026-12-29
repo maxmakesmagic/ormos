@@ -62,7 +62,7 @@ From [Crush of Tentacles](https://web.archive.org/web/20170604000000/https://gat
 
 Take the results from [Grand Prix Manila](/en/events/2017/gpman17/day-1-highlights-of-grand-prix-manila) and [Amsterdam](/en/events/2017/gpams17/gp-amsterdam-2017-day-1-highlights), playing a few hours ahead of us in Omaha. All five of the undefeated decks in Amsterdam were non-[Aetherworks Marvel](https://web.archive.org/web/20170604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) decks, while Manila was largely the same story.
 
-![](http://media.wizards.com/2017/events/gpoma17/gpoma17_R9.jpg)
+![](https://i.ormos.uk/99/dd/99dda5697acc80ef67418cad5b6c875d68c834d11d1fe20275e084c81d4c5fe6.jpg)
 
 The feature match area at the start of Round 9 perfectly illustrated the current Standard metagame. On one side sat three players piloting [Aetherworks Marvel](https://web.archive.org/web/20170604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) – the top dog in Standard and a deck infamous for its fourth-Turn [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger)s – while on the other side sat a trio of challengers: Temur Energy, Black-Green Constrictor and Mardu Vehicles.
 
@@ -70,7 +70,7 @@ When the dust settled, two Marvel decks stood at the top, in the hands of 10th-r
 
 As the day closed, the pair of Marvel players were eager to gang up on the lone Constrictor pilot…
 
-![](http://media.wizards.com/2017/events/gpoma17/gpoma17_Undefeateds3.jpg)
+![](https://i.ormos.uk/d4/06/d40615f7e327fc8007cdd72629f3d9c81bd2494c373b5cdff32c9dd7413eefac.jpg)
 
 # The Snake Rises Again
 
@@ -92,7 +92,7 @@ One of those holes is a weakness to cards that attack [Aetherworks Marvel](https
 
 Some Marvel players fought back by making a rather bold move: cutting [Aetherworks Marvel](https://web.archive.org/web/20170604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) entirely. The resulting deck – Temur Energy – lacks the explosive Marvel-into-Ulamog plan of its forebears, but as a result also suffered fewer draws that sputtered out by drawing into multiple uncastable Ulamogs or underwhelming Woodweaver's Puzzleknots.
 
-![](http://media.wizards.com/2017/events/gpoma17/gpoma17_RietzlEnergy.jpg)
+![](https://i.ormos.uk/df/f3/dff3de2a7fd4b1a38470f0fc2b23e88d24cab4624d38fdbcc65656628065e74b.jpg)
 
 Replacing those cards are [Bristling Hydra](https://web.archive.org/web/20170604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra), [Longtusk Cub](https://web.archive.org/web/20170604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) and [Glorybringer](https://web.archive.org/web/20170604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer), as well as turning big [Chandra, Flamecaller](https://web.archive.org/web/20170604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) into the less explosive but still-potent [Chandra, Torch of Defiance](https://web.archive.org/web/20170604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance). It's the perfect strategy to punish decks for cutting removal, and it carried players like Steve Locke to an 8-1 record and a strong position heading into Day Two.
 
@@ -106,5 +106,5 @@ Long seen as a Standard guru, Nelson was a force all day, rolling opponents over
 
 As the curtain closes on Day One and we look toward the Sunday march to the Top 8, it's clear that Standard has room for the best players to rise to the top with a strong deck and sound plan. Lurking just behind the leaders is Paul Dean, fresh off a Top 8 appearance at Grand Prix Montreal two weeks ago, as well as Steve Rubin, Donald Smith and Sam Pardee, all of whom finished 8-1 and stand ready to make a run to the Top 8 on Sunday.
 
-![](http://media.wizards.com/2017/events/gpoma17/gpoma17_Undefeateds1.jpg)  
+![](https://i.ormos.uk/2a/2e/2a2ecf59c6262f3e9924fc25fda574ec8c32719a82901423b2db90fe1bebebc6.jpg)\
 *Brad Nelson, Matthias Hunt and John Rolf lead the field at 9-0 after Day One of Grand Prix Omaha.*

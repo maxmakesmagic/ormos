@@ -85,7 +85,7 @@ I love to read feedback from readers. Regardless of whether it's strictly favora
 
 I bring it up here because while the vast majority of the emails I received last week were submissions for the End of 2010 Deck Contest (check out the end of [last week's article](/en/articles/seriousfun/2010/11-16-third-eye-blind) for information) there were a few peppered in that are fairly common responses in the abstract. One of the most common of these generalized questions is "Why didn't/don't you talk about multiplayer strategy in regards to \[some topic or card of the week\]?"
 
-![](http://media.wizards.com/images/magic/daily/sf/sf118_argent.jpg)  
+![](https://i.ormos.uk/06/81/0681e14994a6271dcb5a2cb7bc84ace3c47205f39352677b4ffc3f51fd7010f6.jpg)
 
 While I've done a fair bit of dancing around and have made great efforts to simply show you why I don't talk about strategy specifics, it's obvious that I haven't been clear enough in this regard. So today I'll talk about multiplayer strategy: specifically, why I don't talk about it and what else there is instead.
 
@@ -115,7 +115,7 @@ Quantum Leap
 
 I'll admit it: there is strategy in multiplayer games. [Emperor](/en/articles/seriousfun/2010/02-16-long-live-the-emperor), [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem), [Star](/en/articles/seriousfun/2008/08-05-star-power), [Respawn **Magic**](/en/articles/seriousfun/2009/02-24-play-it-again), and every other way to play with multiple players has certain features, some shared and some not, that can be discussed through the "I want to win." prism.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf118_time.jpg)  
+![](https://i.ormos.uk/a1/b3/a1b39ecd2299c49188ee07577376fbb8ced38bae41e326f91af381836cd6b6c2.jpg)
 
 For longtime readers and those who were around during "the good old days" it's no surprise that things *were* discussed in just such a way (among other ways too) by former writers [Anthony Alongi](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Anthony%20Alongi) and [The Ferrett](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=The%20Ferrett). Both were, and likely still are, great bastions of multiplayer (and the associated theory and strategies for within multiplayer) games. In fact, I still go back and reread some of the greatest hits they put out (a few of which I shared during [Multiplayer Week](/en/articles/seriousfun/2010/07-20-two-opponents-one-deck)).
 
@@ -131,7 +131,7 @@ And all of that is just here on **magicthegathering.com**—go exploring and you
 
 "But what about *multiplayer* strategy?" you cleverly request. It's here too, but it's subtle information included with all the other stuff. It isn't that strategy *can't* be fun, merely that it isn't always the most entertaining thing to talk about. A textbook of strategy (which is often called a "playbook" among sports teams) is interesting to some of us, but nearly everyone can get behind a camera-on-the-head inside view of plays and games. In this context what the plays are *meant* to do isn't as important as sharing in some of the experience of just running it—what happened is interesting for its own sake.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf118_stormtide.jpg)  
+![](https://i.ormos.uk/5b/3e/5b3e2ec129815eb8fab52d20cf98d3bb8bdde814cc87063845bc2b5a46d4aff0.jpg)
 
 It boils down to a differential in values: if your values for having fun rely upon winning (a great thing that's obviously well-represented in **Magic** discussions) then you're going to feel like something is "missing" when I omit highlighting the strategic implications and advantages of [Stormtide Leviathan](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan). The benefits of [Moat](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)-on-a-stick are numerous, but that isn't the end of what it does: it's only the beginning.
 

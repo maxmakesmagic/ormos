@@ -61,7 +61,7 @@ render_recovery:
 ---
 One of the things I did not expect from Grand Prix Madrid was torrential rain. As a Brit we're used to being drowned by the weather at home, not in "sunny” Spain. It must be a *Magic* in Spain thing. Or maybe a Craig Jones at a *Magic* tournament in Spain thing. I’m old and grizzled enough to remember the infamous 2007 Pro Tour in Valencia, where Day 1 was washed out—literally—thanks to flooding at the venue.
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod1.jpg)
+![](https://i.ormos.uk/a9/85/a985b1bef2a860090a9689a91a44d76c6cf508b49f0990ecdc6b0cfa2e05ef19.jpg)
 
 Grand Prix Madrid was played in Hall 14 of Feria de Madrid, where players could escape the elements for a weekend of hard-fought Magic. In total we had 1062 players. Or more accurately, 354 teams, as the format for the weekend was Team Trios.
 
@@ -69,7 +69,7 @@ Grand Prix Madrid was played in Hall 14 of Feria de Madrid, where players could 
 
 Team Trios is a relatively new addition to the Grand Prix circuit (having made its debut at Grand Prix Santa Clara earlier this year). It is a Team Constructed format where each member of a three-person team plays a different format—Standard, Modern, or Legacy. Unlike other Team Constructed formats there are no additional constraints on deck construction. Players don’t have to juggle their deck lists to prevent overlaps. This means the decks we saw this weekend are indicative of the decks you’d expect to see at a typical Standard, Modern or Legacy tournament. On one hand this takes away some of the uniqueness of the Team Constructed format—where deck construction is often a meta-puzzle of trying to find the three best decks that fit together, rather than the three best decks overall—but on the other it provides a wonderful snapshot of what’s going on across all three constructed formats on the same weekend.
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod10.jpg)
+![](https://i.ormos.uk/e1/0b/e10bbe3bcd4b2b71eac057cca87c41d472ff7db645fca7822889082e1d92db3d.jpg)
 
 And of course, it’s still a team format. Teammates are free to help each other out and offer advice on how to best navigate tricky board states, despite playing different formats. It’s these team interactions that define and make the team format so much fun.
 
@@ -351,17 +351,17 @@ Team Axion Now, with their distinctive yellow and purple tops, have been a disti
 
 There’s an old truism in Magic, that you can travel hundreds of miles to a big event only to get paired against the person you shared a car with in Round 1. So obviously two Axion teams were paired against each other in the first round. The team of Kayure Patel (winner, Grand Prix Bologna 2016), and George and Henry Channing faced off and emerged victorious versus João Choça, Tom Law and James Allingham. Patel and the Channings cemented their role of chief Axion predator by defeating Niels Molle’s team in Round 5.
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod2.jpg)
+![](https://i.ormos.uk/94/cf/94cf0942f7ec330e7935ef2cc37c3008d7070042bdf7e3441f22f47d2d876ba3.jpg)
 
 *Kayure Patel, Henry and George Channing*
 
 This set of shirts was a distinctive sight on the top tables towards the back straight of Day 1.
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod3.jpg)
+![](https://i.ormos.uk/23/8e/238e1144708a673f2775158f76e97a9fec0a783a27f30a4917a44e715f11ccec.jpg)
 
 They belonged to the Spanish team of Iñigo Vallejo, Pedro Lechado, and Miguel Castro, who are content creators with Show & Tell. They have a website, do various bits of streaming, and have also provided coverage of some of the recent Spanish RPTQs.
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod4.jpg)  
+![](https://i.ormos.uk/42/bb/42bb9b828076e865052a66d14bcb5f49d236d73bd08626f69e933ff7b809b27d.jpg)\
 *Iñigo Vallejo, Pedro Lechado, and Miguel Castro*
 
 They also had a very good Day 1. As of the time I’m writing this, it’s the last round of Day 1 and Lechado-Castro-Vallejo are one of five teams left undefeated, and indeed they went on to finish the day unbeaten with a 7-0-1 record.
@@ -378,7 +378,7 @@ This is also another big truism of Magic—you’re not eliminated until you’r
 
 After a rocky 1-2 start they found themselves in a position of needing to win out every single match to stay in the tournament. So, five straight wins just to stay alive in the tournament and progress to Day 2. It came down to a nailbiter in the final round feature match. Dominguez had won his match while Calcano had gone down 2-0 in a brain-melter of a Jund mirror. This left everything to the deciding game of Mengucci’s match versus Marc Pages’ Bant Approach deck. The Italian player pulled out a squeaker of a win to keep his team’s hopes alive. They will be returning tomorrow to try and navigate six more must-win games to give them hope of reaching the Top 4.
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod5.jpg)  
+![](https://i.ormos.uk/4c/69/4c699b03b8ee66f13993352d20cd14bac0a44745fc7e31e70983f8d914fd6e05.jpg)\
 *Javier Dominguez, Andrea Mengucci, and Christian Calcano happy to recover from a shaky 1-2 start to win into Day 2.*
 
 I caught up to them afterwards and asked how the team came about.
@@ -403,7 +403,7 @@ Calcano – “Every round I lost, they won."
 
 ## AND YOUR TEAM WITH A PERFECT 8-0 RECORD IS…
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod6.jpg)  
+![](https://i.ormos.uk/c2/14/c21421b6f34ccc6456c203418b4fafe67b863d8dc8536f0d25536ff7992ea2be.jpg)\
 *The 8-0 teams of Grand Prix Madrid*
 
 Nobody.
@@ -414,7 +414,7 @@ No team finished with a perfect 8-0 record. However, there were three teams that
 
 First up we have a trio of experienced Danes.
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod7.jpg)  
+![](https://i.ormos.uk/da/70/da7099f4c79ac507c5b7efd8957dc03ed2f08986605a36a4950ee1bcc5529d91.jpg)\
 *Michael Bonde, Andreas Petersen, Thomas Enevoldsen*
 
 The biggest surprise here is that Thomas Enevoldsen, known as a Legacy Death and Taxes master, has switched his Plains for dual lands.
@@ -507,7 +507,7 @@ Last game of today I needed all of my remaining Valakuts and Mountains to beat U
 
 Our second undefeated team is a trio of Germans with some very spicy Legacy tech. I’m not giving away anything here, but you might want to watch Linden’s games on stream on Day 2.
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod8.jpg)  
+![](https://i.ormos.uk/00/b0/00b0f274e557a48dc046a507c504969425acebce50d14f9e9b214bfa23034c0c.jpg)\
 *Elias Klocker, Florian Koch, Carsten Linden*
 
 * * *
@@ -594,7 +594,7 @@ Nothing special happened.
 
 And finally, the eyeball shirts of Show & Tell I talked to at the end of Round 6 managed to rattle off two more wins to round out our trio of undefeated teams.
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_eod9.jpg)  
+![](https://i.ormos.uk/5c/e4/5ce444c9832026650828ef279d10ab15c0b9a58181fee74d2fe8d855dd053d4d.jpg)\
 *Iñigo Vallejo, Miguel Castro, Pedro Lechado*
 
 * * *

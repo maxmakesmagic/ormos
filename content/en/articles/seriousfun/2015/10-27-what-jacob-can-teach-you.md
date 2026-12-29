@@ -92,7 +92,7 @@ All of this means that I put in two or three hours of preparation, at least, for
 
 Jacob has the organizational skills, but doesn't yet have the experience to know where they need to be applied. With our small, casual tournaments, Jacob has to do the pairings by hand. While the first round is easy, the next rounds can get harder, since you want to pair people with the same record and make sure no one is playing the same player twice. Listing everyone's wins and losses in one place, while having access to all the previous round's pairings, is invaluable. Jacob and I didn't get on the same page with that, but with more experience he'll see how everything makes sense.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Hero-of-Goma-Fada.jpg)
+![](https://i.ormos.uk/f2/96/f2966956631e8970b5400a8e3be4cf57cc5ef1b14cae094ee9df5331b3493e44.jpg)
 
 [Hero of Goma Fada](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Goma+Fada) | Art by [Lake Hurwitz](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lake+Hurwitz%22%5D)
 
@@ -120,7 +120,7 @@ Jacob's confidence comes from his experience playing *Magic* and solid rules kno
 
 Some tournament organizers have plenty of experience behind them, but don't see problems. All the experience is wasted if you aren't using it to improve your tournaments. Changes I've made to tournaments after watching problems result include scheduling lunch breaks, altering the prize breakdown, and splitting the players into teams led by experienced players. I've made other changes that have allowed me to increase attendance because I became more efficient.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Earthen-Arms.jpg)
+![](https://i.ormos.uk/bb/7d/bb7d9ef39086383be2ee9ffca539460e85efc23c8ade7f829a08ad9237ca2c14.jpg)
 
 [Earthen Arms](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthen+Arms) | Art by [Dan Scott](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dan+Scott%22%5D)
 

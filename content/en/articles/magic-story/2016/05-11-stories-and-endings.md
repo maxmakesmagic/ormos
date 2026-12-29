@@ -90,7 +90,7 @@ Several logical lines of inquiry had proven to be dead ends. Some had been promi
 
 She had also never quit before finishing her work.
 
-![Tamiyo, the Moon Sage](http://media.wizards.com/2016/images/daily/cardart_AVR_Tamiyo-the-Moon-Sage.jpg)
+![Tamiyo, the Moon Sage](https://i.ormos.uk/93/19/931994890770243459b94129a323a79697a4814d22c449b1f502039397c37b5e.jpg)
 
 [Tamiyo, the Moon Sage](https://web.archive.org/web/20160511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+the+Moon+Sage) | Art by [Eric Deschamps](https://web.archive.org/web/20160511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eric+Deschamps%22%5d)
 
@@ -108,7 +108,7 @@ An old scroll, one of her first and favorites, floated open from her side. It wa
 
 *When that akki came upon a long flat stone, she held it above her head. From high up above, when the oni looked down, she seemed no more than such a stone. And so disguised she went to his cave, assured that she was safe.*
 
-![](http://media.wizards.com/2016/images/daily/cardart_SPEC_SOK_Oni-of-Wild-Places.jpg)
+![](https://i.ormos.uk/08/28/08284677d8f78b0a77bd1eb75ef18e492308847264ae372f7078992b15aff056.jpg)
 
 *But the oni was curious.*
 
@@ -148,7 +148,7 @@ She gestured, and a slight push of wind opened the heavy door a few degrees more
 
 The well-oiled hinges parted further as she heard an unmistakable sound, a moment before her eyes confirmed it: a slumping body striking the ground, as if suddenly asleep. A librarian, aged, unarmed, and unarmored. And standing over him...a Planeswalker.
 
-![Jace, Unraveler of Secrets](http://media.wizards.com/2016/images/daily/cardart_SOI_Jace-Unraveler-of-Secrets.jpg)
+![Jace, Unraveler of Secrets](https://i.ormos.uk/f1/16/f1168da1ea520b963ae3fde6523ad106dccad02172f76ba9d12d5fe2e378c5a8.jpg)
 
 [Jace, Unraveler of Secrets](https://web.archive.org/web/20160511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Unraveler+of+Secrets) | Art by [Tyler Jacobson](https://web.archive.org/web/20160511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Tyler+Jacobson%22%5d)
 
@@ -166,7 +166,7 @@ His eyes were confused. Furious, terrified, curious, then they settled on someth
 
 **Some of the myr had been tasked to monitor the myr population, and create new myr to replace those that had been damaged or destroyed. One of those had been in hibernation for months when its instructions demanded that it act—myr of its kind were too few, and it needed to make another.**
 
-![](http://media.wizards.com/2016/images/daily/cardart_SPEC_FD_Myr-Servitor.jpg)
+![](https://i.ormos.uk/84/e2/84e2645bfbc238d4bb5fd31250358c4dae93d57b7d4381968ac328343560621d.jpg)
 
 **However, without its maker to guide it, it did not have clear instructions as to how to proceed. It did what it knew to do—it gathered the proper materials, took those materials to the crafting chamber, a small spherical room, and assembled a myr, completely identical to itself.**
 
@@ -202,7 +202,7 @@ Tamiyo raised one white eyebrow and said nothing.
 
 "Listen, you and I both know that Avacyn is at the heart of what's happening here. Well, she has a mind, like any other being, and I can find out what's afflicting her. I can stop her, if it comes to that. And then we can move on to the next step in fixing this."
 
-![Pieces of the Puzzle](http://media.wizards.com/2016/images/daily/cardart_SOI_Pieces-of-the-Puzzle.jpg)
+![Pieces of the Puzzle](https://i.ormos.uk/d0/7d/d07d58a5045fef744e59abc3481aa094effab9fc5c193b65f638ecb7a60bc395.jpg)
 
 [Pieces of the Puzzle](https://web.archive.org/web/20160511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pieces+of+the+Puzzle) | Art by [Magali Villeneuve](https://web.archive.org/web/20160511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 
@@ -232,7 +232,7 @@ It was an invitation.
 
 In an instant, she knew him. But it was not a simple thing to know this human. His mind was powerful, but broken. Shattered into a thousand shards, each of them a different man, many of them trying to work together, but some of them...
 
-![Fact or Fiction](http://media.wizards.com/2016/images/daily/cardart_CNS_Fact-or-Fiction.jpg)
+![Fact or Fiction](https://i.ormos.uk/34/4c/344cd9d4f03078af4a21f9c48be40a3381047e80410a08533b226341c35a85e8.jpg)
 
 [Fact or Fiction](https://web.archive.org/web/20160511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) | Art by [Matt Cavotta](https://web.archive.org/web/20160511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Matt+Cavotta%22%5d)
 
@@ -266,7 +266,7 @@ Jace opened his mouth to reply, as the world became a symphony of howling winds 
 
 The angel hovered, her massive wings stained with fresh blood, her spear molten and ablaze. The look on her face was one of restrained amusement. Tamiyo floated up to meet her gaze. The angel's wings displaced a gale; when the moonfolk rose, the air did not so much as whisper.
 
-![Avacyn's Judgment](http://media.wizards.com/2016/images/daily/cardart_SOI_Avacyns-Judgment.jpg)
+![Avacyn's Judgment](https://i.ormos.uk/58/ec/58ec4a7c7a9581faa5c465f7a4fde8adcad6c30ad25dc5229ac810a3a1e85f74.jpg)
 
 [Avacyn's Judgment](https://web.archive.org/web/20160511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Judgment) | Art by [Victor Adame Minguez](https://web.archive.org/web/20160511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -290,7 +290,7 @@ The winter's chill and ice beneath the snow,
 
 Did bring him to both swift and final harm.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SPEC_IA_Cover-of-Winter.jpg)
+![](https://i.ormos.uk/f0/a6/f0a679e6d96ef2d58a55500fe4ff4ddc7769b8bd1b84a08c1d1647538b23f2ab.jpg)
 
 His wife, a beauty who loved him so dear,
 
@@ -336,7 +336,7 @@ The air filled with the smell of rotting meat. Avacyn's light did not dim, but t
 
 "Defiler," she whispered, her voice the sound of skin crackling away to ash in the flame. "Thief. Pustule of corruption." She reached down and placed her hand on his chest. Anything else she might have whispered to him was drowned out by his screams.
 
-![Avacyn, the Purifier](http://media.wizards.com/2016/images/daily/cardart_SOI_Avacyn-the-Purifier.jpg)
+![Avacyn, the Purifier](https://i.ormos.uk/83/40/834069dad64bc0e616e7a3e3e43a5c8703505e98bb447ba0bdc45e8ba450aa09.jpg)
 
 [Avacyn, the Purifier](https://web.archive.org/web/20160511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+the+Purifier) | Art by [James Ryman](https://web.archive.org/web/20160511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Ryman%22%5d)
 

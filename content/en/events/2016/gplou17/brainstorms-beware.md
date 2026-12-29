@@ -76,7 +76,7 @@ It remains to be seen exactly how much Leovold will impact the format, but midwa
 
 And Leovold isn't the only standout from *Conspiracy: Take the Crown.* [Recruiter of the Guard](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recruiter+of+the+Guard) has made some waves as well, while [Sanctum Prelate](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Prelate) has reinvigorated Death and Taxes, a a mono-white deck that thrives on [Æther Vial](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial), [Stoneforge Mystic](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and disruptive, low-cost threats. Like Leovold, a third-turn [Sanctum Prelate](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Prelate) can completely cut off access to the format's most ubiquitous card in [Brainstorm](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm).
 
-![](http://media.wizards.com/2017/events/gplou17/GP_LOU17_Prelate.jpg)
+![](https://i.ormos.uk/86/fb/86fb1348f0e8415a37d3f651b0aac1fc95fd0741ec5f7ed1a5a6e526f3a8ece2.jpg)
 
 "This set of *Conspiracy* printings is really good for the format," Yu explained. "Sanctum Prelate is a card you have to be ready for."
 

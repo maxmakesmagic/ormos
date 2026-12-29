@@ -90,7 +90,7 @@ Previous story: [Innistrad's Last Hope](/en/articles/magic-story/2016/06-29-inni
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Clue-4.jpg)
+![](https://i.ormos.uk/c4/0b/c40b84642a2fa3cba02c832085e24dea5107b02a062c0b7b3b5754f0d85af810.jpg)
 
 Clue Token | Art by [Cliff Childs](https://web.archive.org/web/20160706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 
@@ -114,7 +114,7 @@ The first of Sorin's forces to arrive were the banners, ancient cloths that hung
 
 Nahiri watched the procession from the manor's massive arched entryway. When Sorin at last emerged at the front of his gathered force, Nahiri's jaw was clenched. Sorin was saying something to the vampires nearest him, though she couldn't make out what it was.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_0lFOZ7aiqZ.jpg)
+![](https://i.ormos.uk/10/c9/10c9f756bf57dcfb716b7eba17fb3f567e9a70c88b1ba05d42f9d6e02f1cf6ff.jpg)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20160706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -186,7 +186,7 @@ Olivia smiled. "I like her Sorin, I must say. But nevertheless..." At her signal
 
 The stones in front of the lithomancer had become white-hot, and before the bloodsuckers could reach her, she willed the contents from the molten stones—four blades, identical to the one she wielded, each one pulsing with energy of their stone forge. She grabbed one so that she had a blade in either hand. The others fanned out above her like the plumage of a phoenix.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_o5rPLoWs7S.jpg)
+![](https://i.ormos.uk/aa/ac/aaac76b9221a832b9e77abdd6fd829ca9a6c4c031295791c11536e5db27624a5.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20160706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -208,7 +208,7 @@ The hall's arched entryway moved with the massive chamber so that it no longer l
 
 Even before she coaxed the last layer aside, it exploded in a shower of rubble, and out they came. Scores of monsters, bulbous and contorted, with only vague hints at the people and animals they had once been. They were Emrakul's now, touched by the Eldrazi titan so that their flesh stretched over their mutated forms in sinewy, tangled mesh.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_TTmp5XFBhn.jpg)
+![](https://i.ormos.uk/d2/a7/d2a77020922e440d69d989362b9dd78d2f60652a49813cd0200f4ba82a9413e0.jpg)
 
 Art by [Darek Zabrocki](https://web.archive.org/web/20160706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Darek+Zabrocki%22%5d)
 
@@ -218,7 +218,7 @@ Nahiri watched them stream from their black chamber, swarming into the hall towa
 
 Such was not the case for the vampires. The Eldrazi rushed toward them, and the red-haired vampire, along with her lackeys, wasted no time wading into the monstrosities with all the fury of their kind.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_qNBHfubFQ5.jpg)
+![](https://i.ormos.uk/ff/bc/ffbcfb52817b1be726c8733eb69047c5a228092ae79b02eb9bc9d57fe9eb9872.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20160706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -282,7 +282,7 @@ The stone crashed in around them, and rows of jagged stone tusks tore into Sorin
 
 Then Nahiri spun Sorin and his stone around so that they faced the rolling plains below Markov Manor. Sorin tried to speak, an unintelligible gurgle, as Nahiri climbed onto the cocoon she'd crafted. Whatever he had to say didn't matter. She wanted him to hear her words. With one hand clinging to the pinnacle of the stone, Nahiri lowered herself so that she could whisper those words into Sorin's ear. "I spared you," Nahiri said. "A courtesy returned."
 
-![](http://media.wizards.com/2016/images/daily/s7ory4r7_gewRglYA4D.jpg)
+![](https://i.ormos.uk/8f/cd/8fcde0870f0273592695ca8593cfe3f3816dca6daf0c7643eeb022a9eddfed49.jpg)
 
 Art by [Cynthia Sheppard](https://web.archive.org/web/20160706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 

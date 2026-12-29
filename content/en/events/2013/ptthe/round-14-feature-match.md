@@ -95,7 +95,7 @@ Rietzl then looked over at Hall-of-Famer Kai Budde, sitting at yet another visib
 
 "Two prereleases and that's it. I couldn't really play after that." When Duke heard that, he could only politely sigh. Clearly he had prepared greatly for this event – one of the best players in the world, preparing with other incredible players – yet here he was, on par with a guy who couldn't spare the time for a draft, and who basically took the first version of a deck from Frank Karsten at the Prerelease. That's how good Kamiel Cornelissen is.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r14_cornelissen_duke.jpg)
+![](https://i.ormos.uk/b7/b3/b7b386408ec39aedbd4aae2d9eeed818bb2362e40bae483d0bb9b055b037e8ea.jpg)
 
   
 *Hall of Famer Kamiel Cornelissen had little time to prepare for Pro Tour *Theros*, opting for an early version of the ChannelFireball deck, Mono-Red Devotion. The tournament has gone well for him, as he sits across No. 5 Ranked Player Reid Duke in a fight to stay in Top 8 contention.*
@@ -120,7 +120,7 @@ Duke had about as good of a four-card hand has you can have, but he wasn't able 
 
 Cornelissen said to Duke, as they shuffled, "That's the only other deck I've played with. It's interesting. You get like 50 good cards, then like ten that you just have to play." He was referring to cards like [Judge's Familiar](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) and [Claustrophobia](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claustrophobia) that usually aren't Constructed stand-outs, but empower devotion too well to leave out.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r14_duke.jpg)
+![](https://i.ormos.uk/7a/7a/7a7a1cf98e874b395649eaf9ac4616be9671d50401cb342e0934e3e69cd70b03.jpg)
 
   
 *Duke keeps his head up even after some unfortunate first-game mulligans.*
@@ -135,7 +135,7 @@ And that's when the [Cyclonic Rift](https://web.archive.org/web/20131011000000/
 
 Nykthos, though not a lynchpin of Mono-Blue Devotion, can provide extra oomph to get in under the inevitable cloud of Mono-Red Devotion. The last game again highlighted again the power of the new legendary land, but for the other side.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r14_cornelissen.jpg)
+![](https://i.ormos.uk/34/ff/34ff129e4375c2cf15654ab82e6704ac5d69bb80dd52b84838a9f6c24a2f3dd5.jpg)
 
   
 *Cornelissen's devotion deck may have been only a prototype for many of the ones seen this weekend, but that didn't mean it lacked powerful starts.*

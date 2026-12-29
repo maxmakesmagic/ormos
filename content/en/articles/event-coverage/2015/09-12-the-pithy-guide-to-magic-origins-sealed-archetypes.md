@@ -48,7 +48,7 @@ Our friends from the video coverage team were already quite busy yesterday. Betw
 
 "Make it pithy," said Richard Hagon. "We're looking for one to two sentences to sum up what the archetype is all about."
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_pithy.jpg)  
+![](https://i.ormos.uk/83/d3/83d3053a5f6601255667244351e4ebc050e3c2586bf4e0c8feaaf5ce47c97d1a.jpg)\
 *Joel Larsson*
 
 Here's what Larsson had to say:

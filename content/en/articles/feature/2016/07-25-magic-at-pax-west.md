@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Remember this?
 
-![](http://media.wizards.com/2015/images/daily/ARC20150903_eldrazi-pax2.jpg)
+![](https://i.ormos.uk/c3/79/c379e3c26ab99e75b886e55ec100bf5dc191f3c7a98333b13cd95dcbb2d1e641.jpg)
 
 Yeah, we take PAX West seriously. And we're going big again this year.
 
@@ -77,7 +77,7 @@ And, yes, in true PAX fashion, there will be preview cards.
 
 But we'll also be exploring the world with panels, shows, and roundtables. Live or from home, you can watch all of it.
 
-![](http://media.wizards.com/2016/images/daily/Aw9dvyWjc3.jpg)
+![](https://i.ormos.uk/80/a4/80a43a041c83a7b228538cc15c98c15bce482859d217924a32864f4a2f5768e2.jpg)
 
 # The Street Fair
 

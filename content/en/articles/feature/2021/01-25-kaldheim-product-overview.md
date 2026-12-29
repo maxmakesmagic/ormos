@@ -157,7 +157,7 @@ A realm where disputes are not solved through conflict but through a collectible
 
 # COLLECTOR BOOSTERS
 
-![KHM Collector Booster](https://media.wizards.com/2020/images/daily/en_n71l8BC0uy.png)
+![KHM Collector Booster](https://i.ormos.uk/c5/42/c542e94ea2075cd0b58af4584fa8a9d9c7c2f3cf1dd96d86eaa6e3649f8f9e9d.png)
 
 Collector Boosters are the best way to find tons of the most exciting cards in *Kaldheim*. Let's jump right into the contents:
 
@@ -185,7 +185,7 @@ A realm where no one has any hair. This concept was killed because it struck cer
 
 # THEME BOOSTERS
 
-![KHM Theme Booster Spread](https://media.wizards.com/2020/images/daily/en_O1m5b6pWTN.png)
+![KHM Theme Booster Spread](https://i.ormos.uk/e0/e5/e0e5e6f5ae53d3048007ab05a91ee675255a851eab7ddc52afba83fd11b75e2d.png)
 
 Theme Boosters make a return with *Kaldheim*. These are great as an intro-level product or for more casual players looking to grab a bunch of cards that match a particular color or theme. There are six different Theme Boosters available: one for each color, and a multicolor Viking booster containing cards that really hit that Norse Viking feel. Just like Set Boosters, Theme Boosters may contain some of the same 20 special cards only available in a few places. Each booster contains 33–34 commons/uncommons and 1–2 rares/mythic rares. Theme Boosters can also contain uncommon showcase cards!
 
@@ -234,7 +234,7 @@ Next up is the Bundle! Bundles are perfect for players who want to grab a whole 
 
 Let's take a closer look at this spindown, because it is in contention for the coolest spindown we've ever made:
 
-![Spindown](https://media.wizards.com/2020/images/daily/bmsiYThn6h.png)
+![Spindown](https://i.ormos.uk/55/b9/55b99711164c1890243847cfab1adb4843524706e1f1ac5c0979e85b05d3b73b.png)
 
 I know how I'm tracking *my* life from now on. . .
 
@@ -246,7 +246,7 @@ A realm where everyone spoke in rhyming verse. This was a neat idea but was remo
 
 # PRERELEASE PACK
 
-![KHM Prerelease pack](https://media.wizards.com/2020/images/daily/en_aQnbwBQtDG.png)
+![KHM Prerelease pack](https://i.ormos.uk/9e/f9/9ef94da27343b91ee21ec8eab3db0ce4ac092fe20419c84bdd82bcab845505a9.png)
 
 Finally, we have the Prerelease Pack. While it's more than likely you won't be able to attend an in-store Prerelease event, many stores will still have these available for sale and for at-home Prereleases. They contain the right number of packs to create a Sealed deck and have a few other goodies as well:
 

@@ -72,7 +72,7 @@ Ichikawa tapped all his mana to recruit [Elspeth, Sun's Champion](https://web.ar
 
 Since Ichikawa couldn't recast Elspeth immediately, Nam summoned [Wingmate Roc](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) to keep things in check. Ichikawa immediately distributed two +1/+1 counters on the opposing pair of birds, bumping them up to four power each. Instead of creating three soldier tokens next turn, Elspeth's second ability was activated.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_SemiYuukiIchikawa.jpg)  
+![](https://i.ormos.uk/54/6f/546f776281f3942d2b1700771e27756959e9be372f246f02522f7e232ef2e789.jpg)\
 *Yuuki Ichikawa triumphs with triple Elspeth.*
 
 The vampire token finished off Elspeth, but Ichikawa was ready with yet another on the top of his deck. Nam saw no way to deal with the third Elspeth and scooped up his cards.
@@ -93,7 +93,7 @@ He ripped...
 
 However, he did have [\[autocard\]Siege Rhino](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bautocard%5DSiege+Rhino)\[/autocard\] and a pair of [Dromoka's Command](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) to break past the line of soldiers. With Elspeth out of the way, Ichikawa eventually got stomped to death by the mighty [Siege Rhino](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_SemiNamSungWook.jpg)  
+![](https://i.ormos.uk/61/91/619194c4ba5dadc192eb511952ef7c16245474b8dd1f2e5c4956db982349d554.jpg)\
 *Nam Sung Wook evens up the score with a pair of [Dromoka's Command](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command)s.*
 
 **Nam Sung Wook 1 – Yuuki Ichikawa 1**

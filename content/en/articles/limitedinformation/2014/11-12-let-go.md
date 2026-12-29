@@ -88,7 +88,7 @@ The true gamer play is to view it as simply one card in your deck. People tend t
 
 I'll use a baseball statistic to illustrate this: WAR.
 
-![](http://media.wizards.com/2014/images/daily/cardart_warnameaspirant.jpg)
+![](https://i.ormos.uk/8e/8c/8e8cb04a03d816bab52c50be3424eb975dc0461764fa6dac70fb5676312d5654.jpg)
 
 [War-Name Aspirant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War-Name+Aspirant) | Art by [David Gaillet](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22David%20Gaillet%22])
 

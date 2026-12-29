@@ -65,7 +65,7 @@ The second game began in similar fashion. Rabie's [Shriekmaw](https://web.archiv
 
 But when Rabie drew a fourth land, [Linvala, Keeper of Silence](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+Keeper+of+Silence) proved a problem for Dickmann's strategy. Unable to use his Lavamancer or his combo, Dickmann was soon digging for answers. [Anger](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger) of the Gods plus [Lightning Bolt](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) finally dealt with Linvala, but at that point Dickmann was already down to 5 life.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/fm5_rabie.jpg)
+![](https://i.ormos.uk/f1/de/f1de492ebf9f0670d1348dc566d51f8ffae232a02913f466fc71f7c7b194ebbe.jpg)
 
   
 *Mikaël Rabie* 

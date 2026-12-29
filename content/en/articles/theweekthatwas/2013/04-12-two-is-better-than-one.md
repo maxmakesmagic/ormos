@@ -222,7 +222,7 @@ Reid Duke played a copy of Murder in his 4–0 Standard Jund deck at the [**Magi
 
 Not only is it virtually painless to play Putrefy in the place of the Murder but it actually provides him with a free sideboard card that he does not need to account for or even side in should his opponent try to shut off Duress, Rakdos's Return, and Bonfire of the Damned with a sided-in Witchbane Orb. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw242_put_9ja2vxrg87.jpg) 
+![](https://i.ormos.uk/a4/6b/a46b2f1038c06c3364f275da39113eb8618d08d5671a527ed4d78ab730c1794e.jpg)
 
 Putrefy | Art by [Igor Kieryluk](https://web.archive.org/web/20130412000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22igor%20kieryluk%22])
 
@@ -231,24 +231,24 @@ The second part of the column is about a pair of players who both decided to win
 I caught up with the twenty-three-year-old pharmacy student to ask him about the amazing weekend and what it is like to be returning to the National Team for a second time.
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_bdm_h2pmfby42r.jpg)
+ ![](https://i.ormos.uk/aa/26/aa264a29c14cbfa1db43e5791706338b997cc264021f8958c3c2b8c7ca1ed237.jpg)
 
 **BDM: Give us a little background about you as a **Magic** player.** 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_por_wofdiafvil.jpg)
+ ![](https://i.ormos.uk/dd/2a/dd2a74f689ac8692559dd8d62e552966dae6ca9d0ab0d7f45800a2b4fe078334.jpg)
 
  ****Portolan:**** I've been playing **Magic** since Kamigawa, but my first bigger success was qualifying for [Worlds in Rome](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china). I've been to all Worlds since then, [Chiba](/en/events/2010/worlds10/theres-no-jace-like-guillaume), [San Francisco](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again), and [Indianapolis](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup), only missing the National Team in San Francisco. I played at [PT Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) and finished Top 32, after 17th place in Chiba. My biggest and favorite success was Top 8 of the first WMC in Indianapolis. 
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_bdm_h2pmfby42r.jpg)
+ ![](https://i.ormos.uk/aa/26/aa264a29c14cbfa1db43e5791706338b997cc264021f8958c3c2b8c7ca1ed237.jpg)
 
 **BDM: Having won one of these for two years in a row, was there any change from playing in the WMCQ last year to this year?** 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_por_wofdiafvil.jpg)
+ ![](https://i.ormos.uk/dd/2a/dd2a74f689ac8692559dd8d62e552966dae6ca9d0ab0d7f45800a2b4fe078334.jpg)
 
 **Portolan:** I won the first WMC qualifier last year and I guess I was a bit more relaxed back then. I hadn't thought that the WMC was going to be so amazing and fun so I didn't take that tournament too seriously. But I really wanted to qualify this year after experiencing that level of teamwork in the WMC. I think that attendance rose this year, even though the point cap for qualifying is higher this year. Both additional awards at the qualifiers and the success of our team at WMC helped.
 
@@ -259,57 +259,57 @@ I caught up with the twenty-three-year-old pharmacy student to ask him about the
  *Portolan has been a fixture on the Croatian National Team over the last several years.* 
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_bdm_h2pmfby42r.jpg)
+ ![](https://i.ormos.uk/aa/26/aa264a29c14cbfa1db43e5791706338b997cc264021f8958c3c2b8c7ca1ed237.jpg)
 
 **BDM: Tell us a little about the deck you played and if you made any changes from one tournament to the next?** 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_por_wofdiafvil.jpg)
+ ![](https://i.ormos.uk/dd/2a/dd2a74f689ac8692559dd8d62e552966dae6ca9d0ab0d7f45800a2b4fe078334.jpg)
 
 **Portolan:** I played the same deck on both days, UWR control without Reckoners or Geists but with main-deck Supreme Verdicts. I only made one change in the sideboard, cutting the second Detention Sphere for the third Clone as I felt I got lucky against Reanimator the first tournament. My combined record was 15–1–2. 
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_bdm_h2pmfby42r.jpg)
+ ![](https://i.ormos.uk/aa/26/aa264a29c14cbfa1db43e5791706338b997cc264021f8958c3c2b8c7ca1ed237.jpg)
 
 **BDM: It is tough to win any one tournament—something the PTQ-playing readers of this column are well aware of—at what point did you think you could win two in the same weekend?** 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_por_wofdiafvil.jpg)
+ ![](https://i.ormos.uk/dd/2a/dd2a74f689ac8692559dd8d62e552966dae6ca9d0ab0d7f45800a2b4fe078334.jpg)
 
 **Portolan:** Well , after I won the PTQ the first day I was pretty convinced I would fail miserably in the WMCQ as that happened last year—the tournaments were in different orders though. When I won the first round of the tournament, I thought I should stop being irrational since I'd proven the day before I'd been playing the best deck. When I managed to Top 8 again, I thought why not make an achievement of winning both events.
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_bdm_h2pmfby42r.jpg)
+ ![](https://i.ormos.uk/aa/26/aa264a29c14cbfa1db43e5791706338b997cc264021f8958c3c2b8c7ca1ed237.jpg)
 
 **BDM: Any funny stories from playing and winning two tournaments in one weekend?** 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_por_wofdiafvil.jpg)
+ ![](https://i.ormos.uk/dd/2a/dd2a74f689ac8692559dd8d62e552966dae6ca9d0ab0d7f45800a2b4fe078334.jpg)
 
 **Portolan:** I played against the same guy in the Swiss portion of the tournaments, and I played against my good friend, Dinko Sulicic, in both Top 8s. I felt guilty after eliminating him twice and I would really like to have him on the team. I guess I don't have a funny story, but whenever I was casting Aurelia, the Warleader I was announcing it as Bump in the Night both days, as Stjepan Sučić was trying to persuade me into not playing it with that argument. 
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_bdm_h2pmfby42r.jpg)
+ ![](https://i.ormos.uk/aa/26/aa264a29c14cbfa1db43e5791706338b997cc264021f8958c3c2b8c7ca1ed237.jpg)
 
 **BDM: Tell us about the deck and why you played it.** 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_por_wofdiafvil.jpg)
+ ![](https://i.ormos.uk/dd/2a/dd2a74f689ac8692559dd8d62e552966dae6ca9d0ab0d7f45800a2b4fe078334.jpg)
 
 **Portolan:** I played UWR control deck, which I'd been testing since I saw the decklist in the first online PTQ, three weeks ago. Then a week later, two online PTQs were won by the same deck, and with a new tech of Clone in the sideboard for the bad Reanimator matchup, I was sold. I've been playing the midrange UWR shell since [PT *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) but didn't like the deck that much. Adding more counterspells and sweepers like Supreme Verdicts, while removing midrange cards like Boros Reckoner, made me like the deck more and more, while making it stronger in the process. 
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_bdm_h2pmfby42r.jpg)
+ ![](https://i.ormos.uk/aa/26/aa264a29c14cbfa1db43e5791706338b997cc264021f8958c3c2b8c7ca1ed237.jpg)
 
 **BDM: There are still a handful of events between now and season's end. Any chance of you overtaking the lead for National Champion and passing the slot down to the second-place finisher?** 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw242_por_wofdiafvil.jpg)
+ ![](https://i.ormos.uk/dd/2a/dd2a74f689ac8692559dd8d62e552966dae6ca9d0ab0d7f45800a2b4fe078334.jpg)
 
 **Portolan:** I'm not planning in playing any GP in the nearest future as I'm planning to graduate in a month. Our National captain slot is occupied by Grgur Petric Maretic, who is threatening with his ninja skills anyone who tries to take his rightful spot.
 
@@ -389,9 +389,9 @@ I caught up with the twenty-three-year-old pharmacy student to ask him about the
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/16/41/1641f3f98c6da2be2e32e1b04d7e39adff57ec73722ee180b181ff2a26df3889.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130624062833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130706183705/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze) 
+![](https://i.ormos.uk/05/a4/05a4b5c2cfe475afae2de0e1d22b360733b1e08aa0afda7020999bbf8d42722f.jpg) [![](https://i.ormos.uk/99/47/994775f1ec44cbe04bc44b97fd079e1ec6153d8324f19a76d3432a71d93a8eb4.jpg)](https://web.archive.org/web/20130624062833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](https://i.ormos.uk/02/eb/02ebd3da920bc595e5368f17ae8581fd831c4e0d6ab2bd6480093a9cd7a3475b.jpg) ![](https://i.ormos.uk/5e/31/5e31bfa92d39d4025272993aaf7b8de3a7eafdd352c66cababb6a547c82e5bbd.jpg) ![](https://i.ormos.uk/07/0a/070a5f0d4ed8d9d6105147759b2603fd5f21b61c24d546e75ac8537e440eba07.jpg) [![](https://i.ormos.uk/e1/44/e14402933482e8f03181bc2bdd5103e0d3b5cd753b6464e1e0bd9e80c1d28681.jpg)](https://web.archive.org/web/20130706183705/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze)
 
   
   
@@ -400,7 +400,7 @@ I caught up with the twenty-three-year-old pharmacy student to ask him about the
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

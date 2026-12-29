@@ -78,11 +78,11 @@ Your first chance to play with *Shadows over Innistrad* at a Grand Prix will be 
 
 Players who preregister and play in the Grand Prix have an opportunity to receive an event-exclusive playmat. This weekend also marks a little change in the GP playmats—there is one piece of art used across one weekend. Participate in a global Grand Prix bash, and represent your location with a playmat featuring your Grand Prix's logo.
 
-![](http://media.wizards.com/2016/images/daily/OP20160310_beijing-mat.png)
+![](https://i.ormos.uk/b1/b0/b1b0e0ee0867a01d7ac00130e27413a1b2c98caf9be5925e18121f19adf2259f.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160310_ABQ-mat.png)
+![](https://i.ormos.uk/3e/aa/3eaad8a00a4bc08513e825ce14aedaec0fd45e47767c323e10aef4d176b17fc2.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160310_BCLA-mat.png)
+![](https://i.ormos.uk/5a/1b/5a1bcb70eac8e484a313653083763214fc10c0552a82f9d7afec5d3c35f29604.png)
 
 This is something you will see going forward. Also, notice the art. Isn't that a pivotal moment in the *Shadows over Innistrad* story? Hmm...I wonder if this is also something we may be seeing more...it's not like I'll be showing you a lot more playmats on March 24 or something, right?
 

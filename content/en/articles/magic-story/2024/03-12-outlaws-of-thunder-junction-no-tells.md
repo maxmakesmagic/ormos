@@ -132,7 +132,7 @@ The suit was new. Clothes matter back in New Capenna, even more than here, and I
 
 A sturdy little cactus, a toddler in shape and size, with six stumpy arms. Not much of a face, but I somehow knew he was well disposed to me. I put my jacket around him to keep from being hurt by the spines and picked him up.
 
-![](https://media.wizards.com/2024/images/daily/gq9nl3tuh9e0.png) 
+![](https://i.ormos.uk/73/77/7377e4594cbc466bd7257b9bf6e926e5aa90b7cf412d9bb2c2d3fa1f9fd20361.png)
 
 Art by: [Matt Stewart](https://web.archive.org/web/20240312000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Matt]+[Stewart]) 
 

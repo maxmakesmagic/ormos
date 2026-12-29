@@ -84,7 +84,7 @@ But Dominguez's life is about to change in a big way. He's one of the leading fa
 
 Of course, Dominguez is no stranger to success at high-level *Magic*—he was the runner-up at the 2017 World Championship before winning it this year—but now he'll be competing in a brand-new world of mixed tabletop and *MTG Arena*. Players will compete in weekly League matches as well as a mixed series of tabletop and digital Mythic Championships, setting a new standard for professional *Magic.* 
 
-![Javier Dominguez](http://media.wizards.com/2018/events/2018wc/2018wc-moments3.jpg)
+![Javier Dominguez](https://i.ormos.uk/43/62/436265b913111d31a0e43d566295e9187e7b4fdc6d679242359589c31964790a.jpg)
 
 Javier Dominguez
 
@@ -104,7 +104,7 @@ Salvatto has his characteristically modest expectations for the League, but no m
 
 "It means a lot, not just at a personal level but from a national level as well," he confessed. "Being from this part of the world, it is really hard to compete with the bests, so being able to play in the League against the best in the world, that's truly an honor."
 
-![Luis Salvatto](https://media.wizards.com/2018/images/daily/CG20181213_Salvatto.jpg)
+![Luis Salvatto](https://i.ormos.uk/e5/23/e5235f65b93ef3219075922ec6c8cfa6dff56fff225846ee87a38d13d68c247c.jpg)
 
 Luis Salvatto
 

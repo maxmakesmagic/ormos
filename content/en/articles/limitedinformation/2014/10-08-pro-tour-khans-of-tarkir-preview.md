@@ -64,7 +64,7 @@ render_recovery: []
 
 As a play-by-play commentator in the booth at the Pro Tour, I have a lot of preparing to do myself. The most important thing for me is getting a decent handle on what works and what doesn't work in the new format. What are the early standout cards? What has been over-performing in the early stages? What are the strategies that may be overlooked?
 
-![](http://media.wizards.com/2014/images/daily/cardart_strategicplanning.jpg)
+![](https://i.ormos.uk/08/99/0899be716836d0d3c2476421b3a7c776f37d065a86c721d2470136a9563d85f3.jpg)
 
 [Strategic Planning](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strategic+Planning) | Art by [Zhang Jiazhen](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zhang%20Jiazhen%22%5D)
 

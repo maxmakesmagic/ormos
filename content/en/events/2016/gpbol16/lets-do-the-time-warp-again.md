@@ -67,7 +67,7 @@ The deck never quite lived up to its potential, but things changed with the adve
 
 Severin and teammate Johannes Löchert could boast a total of six wins and no losses against Eldrazi over the weekend so far, more if one were to count Löchert's Trial win on Friday.
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_timewarp_severin-lochert.jpg)  
+![](https://i.ormos.uk/6e/d8/6ed85c963dbf52a54f702f0276d929efb81522bf62c74fe985573e09364cf14c.jpg)\
 *Thoralf Severin & Johannes Löchert*
 
 "In reality, the matchup isn't quite as good" Severin admitted, "though still favorable. The deck actually has some matchups which are insanely positive, but Eldrazi isn't one of them. For example, it's easy to beat almost all control decks thanks to [Gigadrowse](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse). And I've never once lost to Affinity. The [Chord of Calling](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) decks are mostly too slow, and we really don't care whether the opponent has infinite life or infinitely large creatures. [Living End](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) used to be better when the deck was mono-blue because then [Fulminator Mage](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage) didn't do anything, though it's still about 90%."

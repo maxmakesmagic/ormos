@@ -58,7 +58,7 @@ Nathan Smith had qualified for Pro Tour *Fate Reforged* through the *Magic Onlin
 
 All stats and pride aside, this was for the right to return tomorrow for the Sunday stage and in the moment it's what both players wanted most of all.
 
-![](http://media.wizards.com/2015/events/ptfrf/r15_lee_smith.jpg)  
+![](https://i.ormos.uk/cb/51/cb51536982036c32c9b408a5a55d609d47089217b25daed868e9b975203d522f.jpg)\
 *Lee Shi Tian and Nathan Smith fought in a burn-on-burn match for their tournament life.*
 
 **The Decks**
@@ -75,7 +75,7 @@ Lee paused on his turn before making [Eidolon of the Great Revel](https://web.ar
 
 Before untapping, Lee spent some time calculating his damage potential. Smith's [Goblin Guide](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) met its end at the end of the turn, and Lee untapped to fall to 4 life searching and playing [Sacred Foundry](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry), then back to 5 off [Lightning Helix](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). [Goblin Guide](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) and the Eidolon attacked Smith to 6, and Lavamancer put him down to 4 life.
 
-![](http://media.wizards.com/2015/events/ptfrf/r15_smith.jpg)  
+![](https://i.ormos.uk/06/11/0611313c9f4b097b74616f845fd3bbb9b4074c677591586fe7dbd88b25c8e5c1.jpg)\
 *Smith attempts to navigate the minefield of casting spells into [Eidolon of the Great Revel](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel).*
 
 [Shard Volley](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Volley)put Smith to 2 life, but it killed the [Eidolon of the Great Revel](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel). Unlocking damage-free spells, Smith cast two [Lava Spike](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike)s in a row to take the first game.
@@ -92,7 +92,7 @@ The third game featured a new creature, [Monastery Swiftspear](https://web.archi
 
 The Swiftspear went to the graveyard, and casting [Kor Firewalker](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Firewalker) put Lee at 6 life. While it was a precarious life total, the Firewalker could hold the fort as long as Smith didn't have [Skullcrack](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack) to force damage through protection from red during blocking.
 
-![](http://media.wizards.com/2015/events/ptfrf/r15_lee.jpg)  
+![](https://i.ormos.uk/00/60/0060e4aa494df83a59fd13d45213a5f3846328d3b893a3bfc919c0a951ba2860.jpg)\
 *Lee, on the verge of his fourth Pro Tour Top 8, analyzes every play with precision.*
 
 When [Goblin Guide](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) crashed into the Firewalker, [Skullcrack](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack) was indeed there waiting in Smith's hand. With [Lightning Helix](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), Lee rose back to 7 life on his turn, but at the end of that Smith cast [Boros Charm](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) to deal 4 back, forcing a second [Lightning Helix](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) out of Lee's hand. Back at 6 life, Lee was still in a tough spot, but his attacks and burn had pulled Smith down to 7.
@@ -109,7 +109,7 @@ As soon as Lee showed the [Boros Charm](https://web.archive.org/web/201502070000
 
 ...and when the pairings were posted, it was confirmed.
 
-![](http://media.wizards.com/2015/events/ptfrf/r15_win.jpg)  
+![](https://i.ormos.uk/dd/3a/dd3ac5c59aa19af73b2dadec58ef376f6f190655d792075b8ba7625479cd26b4.jpg)\
 *Lee found himself in not only a back-to-back Pro Tour Top 8, but his fourth lifetime.*
 
 *   [Complete coverage of Pro Tour *Fate Reforged*](https://web.archive.org/web/20150207000000/http://magic.wizards.com/node/342211)

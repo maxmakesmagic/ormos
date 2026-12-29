@@ -152,7 +152,7 @@ You're all set! Now it's time to...
 
 When you head into the Prerelease and sit down to play, you'll be handed a snazzy new deck box containing everything you need to build your deck. Check it out!
 
-![](http://media.wizards.com/2016/images/daily/pk7QRf0cgm.png)
+![](https://i.ormos.uk/bf/e7/bfe7f8ded3a8946070fe74116fd0aec2985eeb757be6a0b645ef1d99fd67fe3c.png)
 
 This new form factor for *Shadows over Innistrad* means you'll have your very own replica deck box of Tamiyo's Journal to carry your cards around in. Keep it safe!
 
@@ -196,7 +196,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed Deck. You don
 *   5 mana: 3 creatures
 *   6-plus mana: 1–2 creatures
 
-![](http://media.wizards.com/2015/images/daily/sealed-deck-curve.png)
+![](https://i.ormos.uk/42/e6/42e6e670d2874e5a546d9cefe9c0edcdf0c3a6138dcbf1b379d6d0006cc285cd.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

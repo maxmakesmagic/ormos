@@ -84,7 +84,7 @@ These days, crazy combo decks like those (fortunately) don't get let loose in St
 
 Like today, for example.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc274_tritontactics.jpg)
+![](https://i.ormos.uk/78/ad/78ad0a83424d5baff49069cf9dfe0fe63a3952351f569d1bbd094624b7a55e11.jpg)
 
 [Triton Tactics](https://web.archive.org/web/20131118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) | Art by [Jack Wang](https://web.archive.org/web/20131118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Jack%20Wang%22%5D)
 
@@ -152,7 +152,7 @@ On its own, that's not much to hoot and holler about. But in conjunction with [Z
 
 Tap [Zhur-Taa Druid](https://web.archive.org/web/20131118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhur-Taa+Druid) for a mana. The Druid deals 1 damage to your opponent—*pow*! Use that mana to activate [Elite Arcanist](https://web.archive.org/web/20131118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Arcanist), cast [Triton Tactics](https://web.archive.org/web/20131118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) targeting [Elite Arcanist](https://web.archive.org/web/20131118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Arcanist) and [Zhur-Taa Druid](https://web.archive.org/web/20131118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhur-Taa+Druid). Repeat over and over again, making the *pow* sound effect every time. About twenty *pows* later, the game will be yours! 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc274_pow.jpg)  
+![](https://i.ormos.uk/6a/4f/6a4fd6f621f7d934df31f9dc7e620d3d930549005f7237d7a7aa857448e83af7.jpg)
 
 With a perfect draw, this deck can win as early as turn four. But a lot of the time, you're going to play a sort of midrange game, maybe killing a creature or two and eventually setting up for your combo.
 
@@ -1288,12 +1288,12 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131118000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131118000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20131118000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20131118000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20131118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  

@@ -85,7 +85,7 @@ render_recovery:
 ---
 On October 5, we'll be releasing a new learn-to-play product aimed at helping new players, well, learn to play. Quickly.
 
-![](https://media.wizards.com/2018/images/daily/coMWUMtMwr.png)
+![](https://i.ormos.uk/fb/85/fb85ba40a96a979eeefa1df81aa7abfa49602093254bb602bb7b9724a453a31e.png)
 
 The Spellslinger Starter Kit will contain two 60-card decks, two quick-start learn to play guides, a booklet featuring the world and rules of *Magic*, two cards to help players get started with each deck, and two spindown dice. And in those 60-card decks? Well, more on that below.
 
@@ -93,9 +93,9 @@ The Spellslinger Starter Kit will be available in [local game stores](https://we
 
 The decks will be ready to play out of the box—meaning they're meant not to be shuffled. The card included on the top of each deck will walk players through starting the game with predetermined steps for the order the decks come in. Of course, once players have given that a spin, they'll be able to shuffle up and see why every game of *Magic* is different.
 
-![Do Not Shuffle](https://media.wizards.com/2018/images/daily/deZa6t3dRj.png "Do Not Shuffle")
+![Do Not Shuffle](https://i.ormos.uk/ee/9d/ee9d8b20f675f490a7dd38d17498c20aa83c50617d2c6bf421e9ce4ab908f046.png "Do Not Shuffle")
 
-![Turn Order Cards](https://media.wizards.com/2018/images/daily/HpKxffFZEM.png "Turn Order Cards")
+![Turn Order Cards](https://i.ormos.uk/fd/63/fd63b6a95344a2f58d7e25f3d57dafca7de6a1577ee839c3d1977aeb9ec45617.png "Turn Order Cards")
 
 And since it comes out after *Guilds of Ravnica*, the kit will contain a number of cards from that set. We're still a few weeks away from previews for *that* set, so in the decklist below, they'll be listed simply as "GRN Card." We'll update the decklists once previews have taken place.
 

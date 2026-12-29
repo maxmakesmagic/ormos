@@ -61,7 +61,7 @@ render_recovery:
 ---
 One of the names I didn't expect to see amongst the three-bye players here in London this weekend was Pascal Maynard. Maynard is a Canadian Platinum-Level Pro and him being here rather than at GP Atlanta or even in Honolulu for the upcoming Pro Tour *Kaladesh* was a surprise. Intrigued, I tracked him down during deck construction.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_maynard_1.jpg)
+![](https://i.ormos.uk/2a/93/2a93c97fc448375e6fe125e52a6ba1349b3aceb495cf01260a2c978189555075.jpg)
 
 It turns out the reason the Canadian was playing in a European Grand Prix was because he was not currently based in Canada. Maynard's girlfriend recently moved to France for a teaching contract and he came with her. However, this had put a dent in his testing preparations for the upcoming PT. His new home in France was a fairly small town about an hour and a half south of Paris. The local *Magic* scene was a little quieter than he had hoped for and most of the established teams in the area had no open draft seats for him to join.
 
@@ -103,7 +103,7 @@ Sideboarding to tweak his deck was something he liked to do a lot for Sealed Dec
 
 Watching much better players build their decks is one of the reasons I love doing Grand Prix coverage. I'm fairly sure if I'd have opened this pool I would have spent the rest of the day bitching about how unlucky I am at opening good cards, again, and inevitably lost my win-and-in in Round 9. Maynard found himself with a pool minus the obvious power mythics and managed to find a combination that looked solid enough to give him a shot of making it through to the draft rounds tomorrow.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_maynard_2.jpg)
+![](https://i.ormos.uk/c2/f8/c2f826bc6b87aad2f2e0083169a5e055ac7c5b0b6736f4d604910719123b19d9.jpg)
 
 Now we're at the beginning of a new season I asked Maynard what his goals were for the coming year. That was simple.
 
@@ -121,7 +121,7 @@ He told me about how he'd got involved with the team. It had started out as a gr
 
 A similar thing happened for the following PT in Atlanta. This was where the Eldrazi menace first made itself known and Team East West Bowl put three people into the Top 8, including Maynard's first Sunday appearance at the Pro Tour. He was on Affinity for that tournament, but both Andrew Brown and eventual winner Jiachen Tao were running the breakout blue-red Eldrazi variant with [Drowner of Hope](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope). After that the team realized they could do Constructed as well as Limited.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_maynard_3.jpg)
+![](https://i.ormos.uk/a9/e6/a9e671d91ebeed57ab4c59c267076b1d62ce18d78f30e2276269368a60098061.jpg)
 
 Currently Maynard is a full-time *Magic* player. He also writes content for ChannelFireball and a new app to help with Booster Draft practice – Decked Drafter. Now he's based in France I'm sure we'll see more of him on European Grand Prix circuit.
 

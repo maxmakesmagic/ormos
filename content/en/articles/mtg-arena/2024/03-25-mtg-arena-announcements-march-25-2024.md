@@ -85,7 +85,7 @@ render_recovery:
 
 ## *Outlaws of Thunder Junction* Preorders Start Tomorrow!
 
-![Outlaws of Thunder Junction logo](https://media.wizards.com/2024/images/daily/en_logo_otj_ub26hik88xxb.png) 
+![Outlaws of Thunder Junction logo](https://i.ormos.uk/d7/33/d733746eebef85f56721c5adb238cbcb8cc9e0aa2056c03b193e5874bc0c8843.png)
 
 Start planning your heists, because [preorders for *Outlaws of Thunder Junction*](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_OTJ_Daily%26mtg_adgroup%3Dwizards-web-otj&mtg_campaign=Arena_MTGArena_OTJ_Daily&mtg_adgroup=wizards-web-otj&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmtgarena-otj-preorder&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmtgarena-otj-preorder&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmtgarena-otj-preorder) are open now on *MTG Arena*!
 
@@ -93,7 +93,7 @@ Start planning your heists, because [preorders for *Outlaws of Thunder Junction*
 
 $49.99 USD
 
-![Oko Outlaws of Thunder Junction preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_oko_lie_setiawan_uaufeq123s16.webp) 
+![Oko Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/66/ae/66aebfa6f945194f9ec520578598b4417f8da8ce4a3953c0673bd55dc0b21dd3.webp)
 
 ![Oko, the Ringleader card](https://media.wizards.com/2024/otj/en_0d3e58f0c4.png) 
 
@@ -114,7 +114,7 @@ $49.99 USD
 
 $24.99 USD
 
-![Vraska Outlaws of Thunder Junction preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_vraska_lie_setiawan_ezawa83a3xui.webp) 
+![Vraska Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/61/5e/615e76adf72180b206579eeb5cd4be01dced2434420f40a74ca1d6b454688950.webp)
 
 ![Vraska, the Silencer card](https://media.wizards.com/2024/otj/en_00b909c6b1.png) 
 
@@ -137,7 +137,7 @@ $24.99 USD
 
 $14.99 USD
 
-![Kellan Outlaws of Thunder Junction preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_kellan_lie_setiawan_lwztgsolav55.webp) 
+![Kellan Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/54/d6/54d67f824bcfbb67e4b872c28a306ae08358c46a4ac18696f955755e26f40c9b.webp)
 
 ![Kellan, the Kid card](https://media.wizards.com/2024/otj/en_6f263481ca.png) 
 
@@ -157,7 +157,7 @@ $14.99 USD
 
 ## *Outlaws of Thunder Junction* Mastery Details
 
-[![A board in Thunder Junction with wanted posters tacked to it](https://media.wizards.com/2024/images/daily/hero_otj_set_mastery.webp)](https://web.archive.org/web/20240325000000/https://magic.wizards.com/news/mtg-arena/outlaws-of-thunder-junction-mastery-details) 
+[![A board in Thunder Junction with wanted posters tacked to it](https://i.ormos.uk/42/94/4294789e3a5702a8e3aab61bfd30f4bc6dbf773de73fd3860352ed38e01efcee.webp)](https://web.archive.org/web/20240325000000/https://magic.wizards.com/news/mtg-arena/outlaws-of-thunder-junction-mastery-details)
 
 Details on [*Outlaws of Thunder Junction* Set Mastery and Mastery Pass](https://web.archive.org/web/20240325000000/https://magic.wizards.com/news/mtg-arena/outlaws-of-thunder-junction-mastery-details) have been announced. You may notice that this is rather long, and that's because we want to try something new for our first ever *Modern Horizons* set on MTG Arena. Stay tuned for more details!
 
@@ -165,7 +165,7 @@ Details on [*Outlaws of Thunder Junction* Set Mastery and Mastery Pass](https://
 
 ## Tune in for *Outlaws of Thunder Junction* Debut Tomorrow
 
-![Wanted poster showing Vraska relaxing at a saloon above the words Vraska, petrification, prison break, and in bold, piracy](https://media.wizards.com/2024/images/daily/debut_otj_vraska_wanted.webp) 
+![Wanted poster showing Vraska relaxing at a saloon above the words Vraska, petrification, prison break, and in bold, piracy](https://i.ormos.uk/c8/72/c872a8e150f3e6ed670b6548d86ebe94e93a3cbb18fc1b00b0cb4327c362242c.webp)
 
 Tomorrow, March 26, is the debut day for *Outlaws of Thunder Junction*! Tune in to [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) and [our twitch.tv/Magic channel](https://www.twitch.tv/magic) to get a look at mechanics, artwork, designs, and, of course, peeks at more of the cards coming in the set.
 
@@ -177,7 +177,7 @@ Previews will continue after debut, leading up to Prerelease happening April 12â
 
 ## This Weekend: Arena Championship 5!
 
-[![A shadowed, leaping vampire against the moon and the Arena Championship shield logo in the upper left corner, with the text Twitch.tv/Magic Sink Your Teeth into It, March 30 and 31, 9 a.m. PT #AC5](https://media.wizards.com/2024/images/daily/event_blog_ac5_1920x1080.webp)](https://magic.gg/events/arena-championship-5) 
+[![A shadowed, leaping vampire against the moon and the Arena Championship shield logo in the upper left corner, with the text Twitch.tv/Magic Sink Your Teeth into It, March 30 and 31, 9 a.m. PT #AC5](https://i.ormos.uk/93/d0/93d053c88a0bad138ac6eef53caae0698518af2b2bd56ccbb437ca3e70af76ca.webp)](https://magic.gg/events/arena-championship-5)
 
 The biggest Premier Play event on *MTG Arena* is happening this weekend when [Arena Championship 5 kicks off this Saturday](https://magic.gg/events/arena-championship-5)! Coverage on [twitch.tv/Magic](https://www.twitch.tv/magic) begins at 9 a.m. PT each day of the event: Saturday, March 30, and Sunday, March 31.
 
@@ -189,7 +189,7 @@ You can find all the details you need to watch the event in our [Arena Champions
 
 ## Changes Coming to *MTG Arena*'s Premier Play
 
-[![Premier Play path from Qualifier Weekend Day 2 to Arena Championships, to Pro Tours, to the top: Magic World Championship](https://media.wizards.com/2024/images/daily/iave09bre8_1920x1080.jpg)](/en/articles/mtg-arena/2024/03-19-mtg-arena-premier-play-in-2024) 
+[![Premier Play path from Qualifier Weekend Day 2 to Arena Championships, to Pro Tours, to the top: Magic World Championship](https://i.ormos.uk/40/71/407125db9f6c9f00de547e284dc1e4ad1d3c26cdd06746d7c7e97b0da10a1f0c.jpg)](/en/articles/mtg-arena/2024/03-19-mtg-arena-premier-play-in-2024)
 
 Exciting changes to Premier Play are coming with the May Qualifier Weekend event. These include a restructuring of Qualifier Weekends and Arena Championships that will make it easier for players to compete in Premier Play events.
 
@@ -287,9 +287,9 @@ The March 2024 Ranked Season begins February 29 at 12:05 p.m. PT (UTC-08:00) and
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 
-![Scene of the Crime card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_scene_of_the_crime.png) 
+![Scene of the Crime card style](https://i.ormos.uk/8e/b9/8eb95fb567f1006d08c27fd6f528f82de4d4c925281f73007936fc117996944f.png)
 
-![Assassin's Trophy card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_assassins_trophy.png) 
+![Assassin's Trophy card style](https://i.ormos.uk/19/03/1903de04d2bdfc1d8300470d4251ba2934ec3fb018428e8dcf095db90b76fc13.png)
 
 ## April 2024 Ranked Season
 
@@ -302,9 +302,9 @@ The April 2024 Ranked Season begins March 31 at 12:05 p.m. PT (UTC-08:00) and en
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 
-![Binding Negotiation card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_binding_negotiation_prbspc7wf0rz.webp) 
+![Binding Negotiation card style](https://i.ormos.uk/69/b3/69b37dbe114028619d7e2438726da86614800d21d70450993d56ed4a42189baf.webp)
 
-![Aven Interrupter card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_aven_interrupter_bdxrf2mgv6wu.webp) 
+![Aven Interrupter card style](https://i.ormos.uk/74/80/7480bea081bb4374fbdb6b5a7df9a5be7bd1d4eec9434404dca37f7d22c721cb.webp)
 
 * * *
 

@@ -1204,7 +1204,7 @@ DAY TWO    [10](https://web.archive.org/web/20220928004432/https://magic.wizar
 
 [![Grand Prix Los Angeles Final: Ulanov vs. Scheid](https://img.youtube.com/vi/5mmlmC6ZM9M/mqdefault.jpg)Grand Prix Los Angeles Final: Ulanov vs. Scheid](#) [![GP LA Semifinals Part 2](https://img.youtube.com/vi/nPE3dlGuUGE/mqdefault.jpg)GP LA Semifinals Part 2](#) [![GP LA Semifinals Part 1](https://img.youtube.com/vi/YnIZYttp234/mqdefault.jpg)GP LA Semifinals Part 1](#) [![GP LA Quarterfinals](https://img.youtube.com/vi/FsK_Zyuoc3c/mqdefault.jpg)GP LA Quarterfinals](#) 
 
-[![](http://media.wizards.com/2014/events/gpla14/gpla14_twitter.jpg)](https://twitter.com/search?q=%23gpla) 
+[![](https://i.ormos.uk/01/38/0138adc64492e8120f52aacca95193293c1166be4ce2b256d06c9f511633b56d.jpg)](https://twitter.com/search?q=%23gpla)
 
 ## FULL COVERAGE ARCHIVE
 

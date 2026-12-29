@@ -92,7 +92,7 @@ render_recovery:
 ---
 It's Opening Hand week! This week is all about the first seven cards you rip off the top of your deck when you start a game of **Magic**. There are certainly some strategic and thoughtful considerations to make, as well as interesting interactions via [Serum Powder](https://web.archive.org/web/20100817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder) and the [Leylines](https://web.archive.org/web/20100817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;name=+%5Bleyline%5D), I'm going to talk about a different "opening hand" in **Magic**.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf104_hand.jpg)  
+![](https://i.ormos.uk/34/87/348745666685e3b1ccfecaf671cdc1ac20c04086f85ad5785ea2de221b848475.jpg)
 
 The one you maybe use when you meet people.
 
@@ -102,7 +102,7 @@ Flying Coach
 
 If you're able to head to U.S. Nationals—great! I know I'll be out and about, so flag me down and say hello!
 
-[![](http://media.wizards.com/images/magic/daily/sf/sf104_nats.jpg)](https://web.archive.org/web/20100817000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/unitedstates)  
+[![](https://i.ormos.uk/63/1a/631a95baea1b82f7cf7e90cdd67428b9221d9291ad83623edb73e3970471b407.jpg)](https://web.archive.org/web/20100817000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/unitedstates)
 
 If you're *not* able to hit up the big show there are two things you can do:
 
@@ -126,7 +126,7 @@ Each approach has different advantages and disadvantages, which can be the same 
 
 A "mistake" in deck building can only exist when certain "correct" and "right" ways are assumed true. Many of you follow and enjoy building decks through style #1—and I've seen a lot of your very fun, thought-out, tested decks you've sent in. They're great!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf104_stormtide.jpg)  
+![](https://i.ormos.uk/ed/e2/ede2d2d47c8e2eec0c60331be567c71adfc509e097dded89825f4a0ae3387106.jpg)
 
 However, my natural instinct and gut feelings drive my deck building. I'm pretty greedy, like variety, and pull it together using things that go grab what I want when I want it. I play with the cards I want—and others of you out there do as well. This isn't to say I, and we for that matter, don't understand mana curves, the subtle differences between card drawing, filtering, and tutoring, and other popular deck principles—we just want what we want.
 
@@ -284,7 +284,7 @@ I believe this is a step in the direction many of you were looking in. While thi
 
 I pulled in various sources of scry to not only help ensure we're knocking our library for creatures when we want, a few more filter and draw effects help us find our starting Temple. Additionally, [Brainstorm](https://web.archive.org/web/20100817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) lets us draw deeper then set a creature back on top of the library.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf104_brain.jpg)  
+![](https://i.ormos.uk/8d/77/8d77134679d7acd17de79a86e6b69b59b40e26728b264f650aeea57c5ba2f327.jpg)
 
 I really like the surprise factor of amplifying things with a [Paradox Haze](https://web.archive.org/web/20100817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze). It can allow us to get our Temple active in just two turns as well as keep the creatures flowing by doubling up the upkeep triggers from [Oversold Cemetery](https://web.archive.org/web/20100817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversold+Cemetery) and a suspended [Deep-Sea Kraken](https://web.archive.org/web/20100817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep-Sea+Kraken).
 
@@ -415,7 +415,7 @@ My deck doesn't really do what Jacob's does, and Jacob's is doing what my deck r
 
 So let's improvise.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf104_slime.jpg)  
+![](https://i.ormos.uk/78/6e/786e91ede8829f088a8cf90b1d11a7f28f94fbc3c6f3973a3028c2603b150e46.jpg)
 
 My first thought was to just shoehorn the Shaman in but, ultimately, this type of deck doesn't always want the Shaman. As I started to hit a wall in trying to hybridize these deck types it dawned on me that it didn't need to be that way. Jacob doesn't provide a sideboard—so we have room to work with things there—and there isn't a [Fling](https://web.archive.org/web/20100817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) floating around either.
 

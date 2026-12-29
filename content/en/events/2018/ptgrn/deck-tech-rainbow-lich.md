@@ -72,7 +72,7 @@ You have [The Mirari Conjecture](https://web.archive.org/web/20181110000000/http
 
 The answer, of course, is Standard. The player, to the surprise of zero of [his Twitter followers](https://twitter.com/utdzac), is Zac Elsik. The [godfather of Modern's Lantern Control deck](https://web.archive.org/web/20181110000000/https://magic.wizards.com/en/content/grand-prix-oklahoma-city-2015) has a penchant for cool control decks.
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181109-380.jpg)
+![](https://i.ormos.uk/ce/54/ce54b13f9d3833fdbbfa26abf9920b0fe350e6ca180e31f92a64ad3d14a1fb56.jpg)
 
 "I love control decks. I especially love control decks that have a combo finish," Elsik said. That's exactly what Rainbow [Lich](https://web.archive.org/web/20181110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich) is: a control deck built to set up an infinite-turn engine and take over a game. It just takes some time to get there, which it's ready to do in a world filled with Golgari Midrange and Mono-Red Aggro.
 

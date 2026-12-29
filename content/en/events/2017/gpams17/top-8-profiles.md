@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After 15 hard-fought rounds of Standard, with a total of 1,162 others eliminated, only eight players remained in the running. Their Top 8 performance came with invitations and airfare to Pro Tour *Ixalan* in Albuquerque…and the opportunity to fight for the Grand Prix trophy.
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Top-8-Group-Shot.jpg)
+![](https://i.ormos.uk/d8/19/d81913dcc566707bb5694444833301bc65324a583467598492fd3baa90dcba44.jpg)
 
 Learn more about Grand Prix Amsterdam's Top 8 competitors—including who they are, why they chose their Standard deck, and more—by taking a look through the Top 8 profiles!
 

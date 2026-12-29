@@ -297,7 +297,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. Last week, the Standard Pro Tour Qualifier season came to an end. On **Magic Online**, this heralded a huge boost in popularity for the game's other major formats, especially Modern. The [**Magic** World Championship](/en/events/2013/wc13/youth-served-in-a-flash) showcased Modern and offered up a taste of the format's mainstream. The decks, while powerful, weren't as wacky or innovative as most people expected. After all, Shouta Yasooka's innovative Eternal Command deck [from last year](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) completely dominated the tournament. It seems that the masses on **Magic Online** have taken it upon themselves to be the innovators. The format has undergone some major changes and a swath of innovative archetypes have been birthed in just the last two weeks. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr260_thrun.jpg) 
+![](https://i.ormos.uk/3e/8a/3e8a04975ee761928f101e8917e23aadc876ce986bb207449adb991ee232cdc0.jpg)
 
 Thrun, the Last Troll | Art by [Jason Chan](https://web.archive.org/web/20130815000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jason%20chan%22])
 
@@ -1311,7 +1311,7 @@ Knowledge is Power!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

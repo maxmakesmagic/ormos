@@ -81,7 +81,7 @@ Team events of the past often looked like a collection of the world's greatest p
 
 In the past year, however, spurred in part by the introduction of the Pro Tour Team Series and in part by the quality of results from the most consistent teams, players have more often found their team and stuck with it through the Grand Prix season. While the Peach Garden Oath (Owen Turtenwald, William Jensen, and Reid Duke) have been around (and winning GPs) for ages now, here are just a handful of the teams at GP DC that have seen the advantages of sticking together through Grand Prix from one coast to another in recent years.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_kassis-soorani-walker.jpg)
+![](https://i.ormos.uk/d6/dd/d6dde20f4b217542ed6ba8719c6c67850562704526a4ecd58d3924dbb7c9dd18.jpg)
 
 This is the third team GP for Eli Kassis, Shaheen Soorani, and Noah Walker.
 
@@ -89,17 +89,17 @@ This is the third team GP for Eli Kassis, Shaheen Soorani, and Noah Walker.
 
 The three players are all members of Team Cardhoarder in the Pro Tour Team Series, and, in addition, have known each other for years beyond that, making their choice of teammates an easy decision.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_orange-jansen-neal.jpg)
+![](https://i.ormos.uk/5f/59/5f59bea0b55d8546f9a8c8d7fd7d224ae6b0f6dd0ce65e793116022d97bebcb4.jpg)
 
 Greg Orange, Adam Jansen, and Stephen Neal have played in three Grand Prix and a PTQ together. Most recently, they came in 49th in Columbus. All three hail from the midwest, which was part of what initially drew them together. Their team further solidified when Neal joined Jansen and Orange on Hotsauce Games for the Pro Tour Team Series.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_darosa-froehlich-stark.jpg)
+![](https://i.ormos.uk/20/14/2014454a654f17e3fc158f7031ef9b04bd66a50b2ac0bbf974aebbdfa6ca87ba.jpg)
 
 At the end of last season, teammates Eric Froehlich and Ben Stark, both members of the Hall of Fame, had a pair of strong finished with third team member Andrew Cuneo. The trio finished seventh in Cleveland and won GP Mexico City.
 
 Friends Froehlich and Stark were set on teaming together again this season, and picked up third Hall of Famer Paulo Vitor Damo Da Rosa when he agreed to commit to playing all team Limited events with them. They've played five Grand Prix together since then. After a rocky start at GP Providence, the trio went on to finished 19th in Santa Clara, 14th in both Toronto and Columbus, and second in Indianapolis.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_rubin-hayne-sigrist.jpg)
+![](https://i.ormos.uk/08/28/0828932113a7654d0c62b26d52c5a6cef90a704968db74e70ab674803476a057.jpg)
 
 Steve Rubin, Alexander Hayne, and Mike Sigrist (who go by the name Dem Boys) have teamed together for so many Grand Prix that they're a little shaky on how many it's been exactly, but definitely something like seven or eight.
 
@@ -111,7 +111,7 @@ Hayne and Sigrist were looking for third teammate who they knew would be not onl
 
 It's not just about the tournament results for Rubin, Sigrist, and Hayne. Instead, they're proud to say, they once made videos that were so annoying that they singlehandedly made Matt Sperling drop the team lower in his power rankings leading up to a team Grand Prix in which they then beat him.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_goldfarb-magalhaes-baugh.jpg)
+![](https://i.ormos.uk/21/3a/213ae70760bdb591caadb0e5b49bab3bcf79d013fbdfa4c66201ca35b0ad3219.jpg)
 
 Reappearing in DC is the team of Dave Goldfarb, Edgar Magalhaes, and Jacob Baugh, who took down GP Columbus a few short weeks ago. Because of the concentration of team events leading up to Pro Tour 25th Anniversary, that was also a *Dominaria* team Limited event.
 
@@ -127,13 +127,13 @@ Okay, outside of the *Magic* storyline, *Magic* is a great community for familie
 
 Twins Frederik and Nikolaj and brother Kasper Nielsen traveled to GP DC from Denmark. The three of them started playing *Magic* about three years ago, and they decided to make a family trip out of it when Frederik qualified for Pro Tour *Dominaria* via a *Magic Online* PTQ. (For those wondering, he is the incredibly accomplished Hearthstone player Hoej).
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_nielsen.jpg)
+![](https://i.ormos.uk/e9/6b/e96b80de7e3ac4fce23b0bfd9b578222736ac6034fa5b0df8ad109a64fa4e786.jpg)
 
 “We don't expect to win, because my brother doesn't play that much, so it's just a family trip” Frederik said, pointing toward Kasper, their middle seat, who laughed in agreement.
 
 Before GP DC they traveled to New York, and after the PT they're stopping by Atlantic City before heading home.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_vigilance.jpg)
+![](https://i.ormos.uk/20/9e/209ed996320339ef87083ae7b375f7faef6bf5b7c4c8373d6383c26dc6d1462a.jpg)
 
 Team Vigilance includes Nancy Devault and her sons Benjamin and Michael, as well as the youngest Devault, who's here as part of Team Vigilance even if he's not at the table yet. GP DC is the second Grand Prix for the family, who drove in from New York.
 
@@ -171,16 +171,16 @@ In Round 6, it was a volley of powerful plays back and forth between Ondrej Stra
 
 First, Brad Nelson, Brian Braun-Duin, and Martin Müller defeated Christopher Collins, Artaud Hourticolon-Retzler, and Dinesh Mahadeo in a quick Round 8 match.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_undefeateds1.jpg)
+![](https://i.ormos.uk/26/fd/26fdd80b8e025213937c154f85bfa3ea7221391d14973531fe4d829972ff2b33.jpg)
 
 Nelson's team felt they had a good pool, with strong rares and a lot of removal. In addition to that, though, they felt their success hinged on the application of sideboard cards like [Invoke the Divine](https://web.archive.org/web/20180527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invoke+the+Divine) and [Broken Bond](https://web.archive.org/web/20180527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broken+Bond)s, because these, along with traditional removal, interact with most of the bombs in the format. Nelson also highlighted that each player in their team also played a deck that suited their respective strengths.
 
 The match of Oliver Tiu, Shahar Shenhar, and Ondrej Strasky versus Andrew Tenjum, Petr Sochurek, and Peter Ingram went to time after Ingram defeated Strasky and Shenhar defeated Sochurek, both in mirror matches (Black-Green and Blue-Red, respectively).
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_mirror.jpg)
+![](https://i.ormos.uk/75/78/7578e82c9062186ce29100865903dd2e43b650c741370cb2a233b23955efcbbc.jpg)
 
 Tiu and Tenjum were locked in a mirror match of their own, both commanding powerful fliers and legendary creatures. In the final turns of the match, however, Tiu was able to navigate his way through a copy of [In Bolas's Clutches](https://web.archive.org/web/20180527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Bolas%27s+Clutches), as well as a [Forebear's Blade](https://web.archive.org/web/20180527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forebear%27s+Blade), to find victory, making Tiu, Shenhar, and Strasky the second undefeated team of GP Washington DC.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_undefeateds2.jpg)
+![](https://i.ormos.uk/08/53/0853d978d373eb697b5d3ab32ddfe8aac2484ac7adef180923a592a6f31af25a.jpg)
 
 Congratulations to our undefeated teams, and all those returning for Day 2 in DC. Catch the action at [twitch.tv/magic](http://twitch.tv/magic)!

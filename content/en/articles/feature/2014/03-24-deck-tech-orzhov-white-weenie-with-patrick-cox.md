@@ -67,7 +67,7 @@ Just four months, actually. And since then the deck has even received the gift o
 
 No one except Pat Cox.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/coxwb.JPG)  
+![](https://i.ormos.uk/c7/a9/c7a9e859553b11ca139afd1d0f9e5feaab5a0b8e4dfd77f2994a4b6a035af643.jpg)\
 *Pat Cox has steadfastly stayed true to his White Weenie build and found success nearly every step of the way.* 
 
  

@@ -84,7 +84,7 @@ render_recovery: []
 
 # *KAMIGAWA: NEON DYNASTY* MASTERY PASS
 
-![MTG Arena Mastery Pass hero image featuring Kaito Shizuki avatar; rainbow koi pet; and Betrayer of Flesh and Regent's Authority card sleeves](https://media.wizards.com/2022/images/daily/21WRty7Nc2Saq.png)
+![MTG Arena Mastery Pass hero image featuring Kaito Shizuki avatar; rainbow koi pet; and Betrayer of Flesh and Regent's Authority card sleeves](https://i.ormos.uk/2f/56/2f561bab53ac9a9efac71573ad92e17e9250ee08dfdc55ea17ffdd0640af6291.png)
 
 ## Avatar
 

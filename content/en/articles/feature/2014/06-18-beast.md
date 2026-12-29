@@ -89,7 +89,7 @@ A stinking black bird lands on my chest. I grab it with both hands, snap its nec
 
 I inhale a lungful of moldy air and sit up. I'm in a swamp, at night. The marsh around me is littered with birds feasting on hacked-up pieces of things once undead. There's no light, but I can see in the dark.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk24_cardart_swamp.jpg)
+![](https://i.ormos.uk/c3/20/c320606a365eac5f4a2da84dc5cb15cc4333fd3a5185baa27a88f18e2a503776.jpg)
 
 [Swamp](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) | Art by [Adam Paquette](https://web.archive.org/web/20140618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Adam+Paquette%22%5D)
 
@@ -109,7 +109,7 @@ A beast as tall as me and as wide as it is tall approaches me and sniffs my stil
 
 I summoned it during the fight with the witch.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk24_cardart_4ifgkldvuf.jpg)
+![](https://i.ormos.uk/93/74/937452e378a19101b19a43371df7b7457bbddcd7afc67cb06b77e7b84f6c05d8.jpg)
 
 Art by [Dave Kendall](https://web.archive.org/web/20140618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dave%20Kendall%22%5D)
 
@@ -125,7 +125,7 @@ He edges backward, slightly, and almost chirps. "They say there's a pack of were
 
 More splashing noises come from the opposite direction now. They are slower, and louder, and a wave of rotted air rolls over me. I sit up again. I'm outside the inn, and the thick clusters of trees are buildings huddled together in the tiny town. There's a huge mass of bloated corpses, a little bigger than the beast I was talking to, coming right for me.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk24_cardart_skaabgoliath.jpg)
+![](https://i.ormos.uk/e3/48/e34831c2fde47ace7b800e0a183e58b1c627988fcd216cb7d3681057a2efc50e.jpg)
 
 [Skaab Goliath](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skaab+Goliath) | Art by [Volkan Baga](https://web.archive.org/web/20140618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan+Baga%22%5D)
 
@@ -163,7 +163,7 @@ It's coming this way.
 
 I stand on the branch, ready my axe, and wait.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk24_cardart_dawntreaderelk.jpg)
+![](https://i.ormos.uk/03/d1/03d1aa97d73ae5c917f223e3ef5ed874893bfad5c608dffec64af6e90f707016.jpg)
 
 [Dawntreader Elk](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawntreader+Elk) | Art by [John Avon](https://web.archive.org/web/20140618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22John+Avon%22%5D)
 
@@ -181,7 +181,7 @@ I'm starving, and the meat smells amazing, but Pavel is probably hungry too. I c
 
 We finish the elk between the two of us with ease. He lays down on all fours, and groans when his stomach hits the ground. I lay down on my back. We share a long moment, each of us resting and breathing in the swamp, as we digest my kill.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk24_cardart_garrukspackleader.jpg)
+![](https://i.ormos.uk/00/a3/00a30f74e8ee8be73ab1c17ba1cf1b6e6f32d0305e2d3f05dab2c0c57980131b.jpg)
 
 [Garruk's Packleader](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader) | Art by [Nils Hamm](https://web.archive.org/web/20140618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Nils%20Hamm%22%5D)
 
@@ -219,7 +219,7 @@ Maybe *they* aren't.
 
 A white light flashes in the distance, illuminating the horizon, and then reaching all the way to the sky. We all watch it as it rolls toward us, brighter and brighter as it comes. Then it washes over us, and all I see is white.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk24_cardart_cursemute.jpg)
+![](https://i.ormos.uk/39/98/3998720da007686e4a0a92535536d68b0493e18403b55cd60af62c2e09b4d047.jpg)
 
 I'm standing in a swamp, over a dead beast. It smells fresh. From the black veins on its skin, I must have summoned it. From the axe wound in its head, I must have killed it.
 
@@ -239,7 +239,7 @@ How far gone was I?
 
 An overwhelming wave of nausea hits me as my vision goes black and white again. I drop to my knees, clutch a thick branch on a fallen tree with black-laced hands, and vomit. By the time the retching stops, half the elk I ate is on the ground in front of me. I feel a little better, but the curse is back. And I am very tired.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk24_cardart_garruktheveilcursed.jpg)
+![](https://i.ormos.uk/c9/3e/c93e81c1c438a21c804634f84071558d2533b837140551d932d8a1efc7fea03d.jpg)
 
 [Garruk, the Veil-Cursed](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+the+Veil-Cursed) | Art by [Eric Deschamps](https://web.archive.org/web/20140618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric+Deschamps%22%5D)
 

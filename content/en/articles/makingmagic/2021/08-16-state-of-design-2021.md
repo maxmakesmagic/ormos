@@ -169,7 +169,7 @@ I wasn't sure if I should list this lesson, as it's neither an area I oversee no
 
 # *Zendikar Rising*
 
-![Zendikar Rising Key Art](https://media.wizards.com/2021/images/daily/ZNR_keyart.jpg)
+![Zendikar Rising Key Art](https://i.ormos.uk/83/70/8370485e9efac82e12f92b13f880fc49293043ec04971a03234700ee232187d8.jpg)
 
 ## Highlights
 
@@ -205,7 +205,7 @@ Another common complaint I got was this visit didn't show us much of anything ne
 
 # *Commander Legends*
 
-![CMR Key Art](https://media.wizards.com/2021/images/daily/CMR_keyart.jpg)
+![CMR Key Art](https://i.ormos.uk/56/f8/56f84f36ef33af7887b2754e5c9ac116748bc60c5b12c5370e296a17e0bfaeae.jpg)
 
 ## Highlights
 
@@ -241,7 +241,7 @@ One of the ongoing issues R&D has had with Commander is trying to balance the co
 
 # *Kaldheim*
 
-![KHM Key Art](https://media.wizards.com/2021/images/daily/KHM_keyart.jpg)
+![KHM Key Art](https://i.ormos.uk/4b/fc/4bfc743ea3f78ab67557f2dd6c56b193d47ee16b053e3025ff4aea9c3b5335da.jpg)
 
 ## Highlights
 
@@ -273,7 +273,7 @@ Another common piece of feedback was that we stuck a little too close to the sou
 
 # *Strixhaven: School of Mages*
 
-![STX Key Art](https://media.wizards.com/2021/images/daily/STX_keyart.jpg)
+![STX Key Art](https://i.ormos.uk/c5/f0/c5f06ef8f112795df4b373430e07c734ace23d6a88b7fb87760b9b09179de78c.jpg)
 
 ## Highlights
 
@@ -309,7 +309,7 @@ Another interesting piece of feedback came from many non-American players. Becau
 
 # *Modern Horizons 2*
 
-![MH2 Key Art](https://media.wizards.com/2021/images/daily/MH2_keyart.jpg)
+![MH2 Key Art](https://i.ormos.uk/59/42/594200e8700be2a6ca887c2855eb348c784a267c5445d392ca2bb56c9cdb01ad.jpg)
 
 ## Highlights
 
@@ -345,7 +345,7 @@ Interestingly, I got contradictory feedback on this point. Some players feel sin
 
 # *Dungeons & Dragons: Adventures in the Forgotten Realms*
 
-![AFR Key Art](https://media.wizards.com/2021/images/daily/AFR_keyart.jpg)
+![AFR Key Art](https://i.ormos.uk/92/b9/92b9c918579e99b07d94d2acb0ec81adc17c65eee52241edfc988577780461a2.jpg)
 
 ## Highlights
 

@@ -64,7 +64,7 @@ Cox's deck was something of his own specialty. "I've been playing white aggro va
 
 Filled with small, efficient creatures, Cox's plan was to be as fast a possible. It seemed like the only way to overcome the wall of White-Black's inevitability.
 
-![](http://media.wizards.com/2014/events/ptm15/r14_cox_jensen.jpg)
+![](https://i.ormos.uk/9c/f7/9cf7ecf4c8b16ea217d08fe9036d874846139010cbfa30d0530ef1bd93e331ea.jpg)
 
  *No. 20 Ranked Player William Jensen may have his sights set on a Pro Tour Top 8, but Patrick Cox isn't willing to give up a win that easily, especially with a need for Pro Points to achieve Gold and a fire to Top 8 as well.* 
 
@@ -84,7 +84,7 @@ Jensen and Cox, familiar with each other from crossing paths on a season on the 
 
 "Really?" Jensen raised an eyebrow, inviting more detail from Cox. As someone that returned to the game, it's easy to forget that even recent changes can be forgotten quickly.
 
-![](http://media.wizards.com/2014/events/ptm15/r14_cox.jpg)
+![](https://i.ormos.uk/a5/8c/a58c8965f256a17eb5ac3bbae98d07e63f62fca2043348c452d0ae7c1b9815f6.jpg)
 
  *Patrick Cox has been perfecting aggressive white decks the whole season.* 
 

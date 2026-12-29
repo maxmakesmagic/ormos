@@ -81,27 +81,27 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw153_comic.jpg)](http://www.comic-con.org/)
+[![](https://i.ormos.uk/72/29/722993c7a3969a750ba4ad4291fce73c3dc4e0d2799facfdfe661417a9de8f67.jpg)](http://www.comic-con.org/)
 
 San Diego Comic-Con is a magical weekend that has grown from its humble beginnings as a comic book convention at the San Diego Concourse to a sprawling pop-culture spectacular that cannot be contained by the shiny San Diego Convention Center. Parking lots become South Park Town Square, the Gaslamp District is besieged by the Lord of the Rings, and 50-foot Spider-man banners drape the sides of hotels. The otherwise fairly conservative town is terraformed into a one-week-only nerdscape that has to be experienced to be believed.
 
 With so many brands, creators, and personalities vying for attention it is hard to be heard above the din, but when the gang from Wizards was brainstorming for this year's **Magic** panel at the convention, that was exactly what they set out to do. Not that they had to do anything special for a standing-room-only hall when **Magic** Head Designer Mark Rosewater, Director of **Magic** Ramp;D Aaron Forsythe, DCI Program Manager Scott Larabee, Art Director Matt Cavotta, and Senior Brand Manager Mark Purvis sat down to face their fans for a look at the upcoming set and a rare question-and-answer session. For most fans of the game the opportunity to get answers about the game they love directly from these luminaries would be special enough, but something extra special was hidden from view behind each panel participant's seat for a few lucky inquisitors.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw153_jace.jpg)  
+![](https://i.ormos.uk/aa/ac/aaace15dd5f115bb8aea5ad29ac07bac2b5da75bea41ec49a0d52daed1525019.jpg)
 
 First up was a peek at *Innistrad* with a guided tour by Mark Rosewater, who moderated the panel. Rosewater explained that the new set would have a horror theme, and he stressed that he was talking about gothic horror films rather than slasher horror films. He also promised that it was the most flavorful set he had ever worked on, with classic monsters like werewolves, zombies, and vampires doing exactly the kind of things that you would expect of them.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw153_panel.jpg)  
+![](https://i.ormos.uk/08/f4/08f4c56227331e1a4cf3242acb690d4d336d3c856bccdd2f24d94cfda38c2d23.jpg)
 
 He also promised more classic monster types would be revealed as the set gets unveiled—or should that be unshrouded? Mark went on to describe the challenges of making a horror set and assigning classic horror creature types to colors other than black. Zombies and vampires have traditionally been black cards, but Rosewater explained that there would be two types of Zombies. The typical risen-from-the-grave Zombie will be black, but the dug up and reassembled kind of Zombie—think Frankenstein's monster here—will be blue.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw153_innistrad.jpg)
+![](https://i.ormos.uk/86/bc/86bce8195ead5ae2fe11b10568e268be121c3ca942a95d5dbaa855183a754751.jpg)
 
 Art by [Kopinski](https://web.archive.org/web/20110729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Kopinski%22%5D)
 
 It has not exactly been a secret—at least not to anyone looking at the promo artwork—that Liliana was going to be in the set and Mark confirmed that she is in the set and hinted that her new incarnation is going to be considerably more powerful in Constructed than her first appearance. Sorin was featured on a subsequent slide that revealed the second expansion in the block is called *Dark Ascension*, which will be released on February 3, 2012.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw153_dark.jpg)
+![](https://i.ormos.uk/34/b0/34b0a65b906530a6caa210295438263f563959ee1abc58bb4c359e5ea1936994.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20110729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael+Komarck%22%5D)
 
@@ -109,7 +109,7 @@ From there attendees were encouraged to line up to ask questions of the panel, w
 
 ...Until about three questions in when Aaron Forsythe broke from the mold and called someone who asked him a question to come up and get something special—a pack of Ramp;D [Black Lotus](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) sleeves that are not, and are not planned to be, available for retail. He said that the panel had a couple of special surprises in store for other people who asked questions that caught the panel's fancy—an understatement to be sure.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw153_crowd.jpg)  
+![](https://i.ormos.uk/ec/29/ec29591ec7b9364cf71c010cc985588aeb312a5a71e01d47031a1ef5c3ec6f10.jpg)
 
 One such question for Aaron was about the Modern format that was introduced during the Community Cup and whether or not it was going to be coming to sanctioned play anytime soon. Aaron shrugged and went on the record and say that Modern would be a sanctioned format in the very near future—something that sent a ripple through the **Magic** social network and would have been one of the highlights of the panel if not for the next person to get a bonus gift from the panel.
 
@@ -141,7 +141,7 @@ Muñoz opened the envelope and read the paper that was inside it with his jaw ha
 
 Muñoz had no idea what was in store for him especially given the previous giveaway.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw153_worldsWinner.jpg)  
+![](https://i.ormos.uk/b4/c2/b4c2e3cc28f24be555e64720acb2521981950ab6abf3dac1f7a3a0668de67bc3.jpg)
 
 "Okay, this is an envelope..." he remembered thinking. "The first person who got something got a pack of card sleeves. I thought maybe it was coupon for a side event or something—something small." He laughed about his low expectations when Scott handed him the fateful envelope. "Then I had to read it again. I read it out loud and then I started thinking about what this means: Oh my god, I really have to start practicing."
 
@@ -163,11 +163,11 @@ They came home from China to get married before heading out to Japan. Two days b
 
 The invite to Worlds was not the only amazing thing given away by the panelists. As it turned out, each panelist had something pretty special awaiting someone who asked them a question that caught their fancy. Aaron had more than just a pack of sleeves to give away and presented one attendee with a sealed box of Italian *Legends*. Brand Manager Mark Purvis gave away a pack of *Arabian Nights*—which was opened in front of the crowd, to a joyous response when a [Library of Alexandria](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Alexandria) was lurking at the back of the pack. Mark Rosewater gave away a Beta booster pack that also yielded a land in the rare slot—though sadly, in this case it was a basic [Island](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island).
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw153_legends.jpg)  
+![](https://i.ormos.uk/28/1d/281d5eec6ded08425315725d42c1196351dfe5e9339a36692de5b9a336925c75.jpg)
 
 Finally, someone asked Matt Cavotta about the process of illustrating a **Magic** card and was rewarded with a piece of framed original artwork from an upcoming *Innistrad* card called Creepy Doll to wrap up an all-around magical **Magic** panel.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw153_creepyDoll.jpg)  
+![](https://i.ormos.uk/07/b5/07b53d865d05a0a3643432b588a79a9a76ab3233d5b88bc657c451aed266150d.jpg)\
 ![](https://i.ormos.uk/0e/e5/0ee5976ed918e0645a18f702e47ea84a67bfaec70158e5fc35f004331bdc9a57.jpg)
 
 [Creepy Doll](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creepy+Doll) | Illustration by [Matt Stewart](https://web.archive.org/web/20110729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Matt+Stewart%22%5D)

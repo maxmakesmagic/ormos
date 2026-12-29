@@ -83,7 +83,7 @@ It's time for [*Streets of New Capenna*](https://web.archive.org/web/20220404000
 
 April 7 at 9 a.m. PT is when everything begins. Be sure to tune in to [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/magic](https://www.twitch.tv/magic) to get your first deep dive into the cards, mechanics, and big reveals of *Streets of New Capenna* ahead of the global release April 29!
 
-![Video Debut Teaser Image](https://media.wizards.com/2022/images/daily/SNC_Debut-video_teaser-850.jpg)
+![Video Debut Teaser Image](https://i.ormos.uk/6b/93/6b93666feb64c3dc0ab3bef67209315e3a0c0462ec8459b00d2fda5c3cd9cf3a.jpg)
 
 Then we'll show you even more to come right here on DailyMTG—and beyond—with new cards being shared across the *Magic* world.
 

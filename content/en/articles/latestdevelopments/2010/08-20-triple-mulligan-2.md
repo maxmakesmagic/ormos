@@ -167,4 +167,4 @@ You might also point out that Leyline of Vitality doesn't quite conform to the "
 
 Still want to try again? You'll get less content, but you can still ...
 
-[![](http://media.wizards.com/images/magic/daily/ld/ld104_mulliganButton.jpg)](/en/articles/latestdevelopments/2010/08-20-triple-mulligan-5)
+[![](https://i.ormos.uk/1e/83/1e831d388baeed21a046e5a1fd32659d3e58c8df3f4442ed212108b7fdc42dd2.jpg)](/en/articles/latestdevelopments/2010/08-20-triple-mulligan-5)

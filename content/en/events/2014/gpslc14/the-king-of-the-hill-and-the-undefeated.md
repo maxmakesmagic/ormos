@@ -88,7 +88,7 @@ Jamie Parke was one of the many resurgent pros returning to the game in recent y
 
 The final fight for King of the Hill wasn't the only undefeated decision happening. Three other matches brought long wars to determine who would remain perfect into the second day of Grand Prix Salt Lake City.
 
-![](http://media.wizards.com/2014/events/gpslc14/robertson_match.jpg)
+![](https://i.ormos.uk/f8/d7/f8d7c83c87ebef1e43147190258115c93114f4abd26a5de0566e8a9eb186d345.jpg)
 
  *(Left to Right) Ian Robertson took control against Nicholas LeBlanc's [Goblin Rabblemaster](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) aggressive deck.* 
 
@@ -96,7 +96,7 @@ The final fight for King of the Hill wasn't the only undefeated decision happeni
 
 Nicholas LeBlanc's [Goblin Rabblemaster](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) deck wasn't fast enough to overtake Ian Robertson's [Soul of Shandalar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar)-and-[Liliana Vess](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess)-powerhouse. [Soul of Shandalar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar) Itself was more than enough in the decisive third game. 
 
-![](http://media.wizards.com/2014/events/gpslc14/mclaren_match.jpg)
+![](https://i.ormos.uk/fc/7f/fc7fbb4a781e3f75fcf37783348b8f1861ac22bba66a397201d25ed5eea5412c.jpg)
 
  *(Left to Right) 11th-ranked Shaun McLaren used his green tools to pick victory from Sammy Batarseh's [Soul of Shandalar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar) and [Jace, the Living Guildpact](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Living+Guildpact) Sealed deck.* 
 
@@ -104,7 +104,7 @@ Nicholas LeBlanc's [Goblin Rabblemaster](https://web.archive.org/web/20140907000
 
 11th-ranked Pro Tour *Born of the Gods* winner Shaun McLaren pulled plenty of tricks with [Phytotitan](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phytotitan) and [Yisan, the Wanderer Bard](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yisan%2C+the+Wanderer+Bard) to squeeze past Sammy Batarseh's mythic-packed deck of [Jace, the Living Guildpact](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Living+Guildpact), [Soul of Shandalar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar), and [Scuttling Doom Engine](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Doom+Engine). Achieving perfection meant McLaren had more chops than his Modern-fueled success might indicate. 
 
-![](http://media.wizards.com/2014/events/gpslc14/sun_match.jpg)
+![](https://i.ormos.uk/01/2e/012eb85adc0882d0635bcfb83dab87453b57462ec1878734188c04ca1749b682.jpg)
 
 *(Left to Right) It took two full games and all the time in the round, but Allen Sun's control deck finally wrenched victory from Neil Anderson's Garruk, Apex Hunter.* 
 

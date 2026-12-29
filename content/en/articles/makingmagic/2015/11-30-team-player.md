@@ -84,7 +84,7 @@ Those ideas get bandied about so that we can start getting a sense of what indiv
 
 Once we have a rough sense of the upcoming worlds, the design, story, and art teams each give an educated guess of what we anticipate that world being about so that upper management can get a sense of where we plan to go. This future plan is not written in stone. Things can happen that make us realize we have to adapt, and the future is always able to be shuffled if things don't quite work out like we planned.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MOR_Scapeshift.jpg)
+![](https://i.ormos.uk/c4/d5/c4d5221f3c477fce5e6390f9638e58203f5b2b46a7aedb73499cae135940e0e4.jpg)
 
 [Scapeshift](https://web.archive.org/web/20151130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) | Art by [Fred Fields](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Fred+Fields%22%5d)
 
@@ -110,7 +110,7 @@ Finally, it's time to make the design team. Design teams are chosen by Mark Gott
 
 If you count all the slots up, you end up with six. (The filekeeper job only exists when I'm the lead designer.) That means every design time has a minimum of six people, with the maximum being seven (and only a couple of design teams have had seven).
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Assemble-the-Legion.jpg)
+![](https://i.ormos.uk/ce/43/ce43323fdd0b4b630ec97c9354b00d30f1273989515aef66214aa8eecb7b98a8.jpg)
 
 [Assemble the Legion](https://web.archive.org/web/20151130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion) | Art by [Eric Deschamps](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -142,7 +142,7 @@ This reason is an offshoot of the last one. Just as different members of the des
 
 When I think back to designing *Urza's Destiny*, my memory is always me versus the computer screen or the pad of paper. There was a design to be done, and my focus was always on solving the next problem. The design team meetings have a different sensibility. Yes, we're there to design a set, but there is a playfulness that I never got while designing solo. We joke, we tease, we make each other laugh. There is a levity to the meetings that can only come from a group of like-minded people hanging out together. And it has a profound impact on the work the team can do, because it makes the overall experience more fun. Design is a mental task, and as such, the mental state of the participants has a big influence over the quality of the work produced.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Gather-the-Pack.jpg)
+![](https://i.ormos.uk/f1/41/f1410630bd021bd16655496c0b7179f5c9281ee5b9bf6767547abfdb42a1ed3f.jpg)
 
 [Gather the Pack](https://web.archive.org/web/20151130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Pack) | Art by [Igor Kieryluk](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -176,7 +176,7 @@ Now that I've talked about the pros and cons of having a design team, I want to 
 
 This type of meeting happens in the early part of design. The key to this meeting is that the lead designer brings a focal point to discuss and then has all the team members contribute ideas within the area of the brainstorm. I'll give an example from past designs. The very first *Innistrad* meeting had us brainstorm about all the horror tropes that we wanted to consider for the design. We filled an entire whiteboard with everything from the different types of monsters we expected to see to the types of locations that made sense and the objects we assumed would exist. Once we had our list, we then brainstormed on what kind of card each different trope might make sense on.
 
-![](http://media.wizards.com/2015/images/daily/cardart_C15_Rite-of-the-Raging-Storm.jpg)
+![](https://i.ormos.uk/94/b6/94b67fa1a8a892c0147b43f2e18b6df090780cd601168de5f3454bac7cf119b2.jpg)
 
 [Rite of the Raging Storm](https://web.archive.org/web/20151130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+the+Raging+Storm) | Art by [Svetlin Velinov](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -208,7 +208,7 @@ This is kind of like the file review meeting, except there is no file to review.
 
 This is a design meeting where we realize something isn't working and we set out to correct the problem. We refer to it as a "breaking bones" meeting because sometimes before you can fix something, you must first break it and then rebuild it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MMA_Bone-Splitter.jpg)
+![](https://i.ormos.uk/27/f9/27f94ea5d4fa7f04406da1ae940951ae5b7c744fedb2915cb0ba1f962d3baf0a.jpg)
 
 [Bonesplitter](https://web.archive.org/web/20151130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) | Art by [Darrell Riche](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Darrell+Riche%22%5d)
 

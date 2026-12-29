@@ -57,7 +57,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Activity ID: 1046511 Activity Name: TCG Game Day Facts Activity Group Name: Magic 2012 ![](http://media.wizards.com/images/magic/tcg/products/bng/iaxsknaw98922/headers/EN_BNG_InsideHeaders_Gameday.jpg)
+Activity ID: 1046511 Activity Name: TCG Game Day Facts Activity Group Name: Magic 2012 ![](https://i.ormos.uk/24/96/2496934302a7452986f9f59ffe8bb5515c05962ef838886a75fae6438c9ccee9.jpg)
 
 <table><tbody><tr><td><div><div><img src="https://i.ormos.uk/47/dd/47dd4b3cd130e502ea1bef172ccf0ae9e6fdaae51a650dab15328cbaf794645a.png"><p>Find a Game Day Near You!</p></div><img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png"></div></td></tr></tbody></table>
 

@@ -69,7 +69,7 @@ Matsoukas was piloting a unique version of Red-White Aggro. While most Red-White
 
 Romao was on Jeskai Control, and with eight instant-speed removal spells and five sweeper effects, he had a slight edge in this match-up. Additionally, Matsoukas was running four copies each of [Outnumber](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outnumber) and [Declaration in Stone](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone). While these were normally fantastic removal spells, they were very weak against Romao's deck.
 
-![](http://media.wizards.com/2016/events/ptkld/sf1_matkousas_romao.jpg)  
+![](https://i.ormos.uk/47/4e/474ee3941141bb7398773c0883213ebc3b716d89365317217d9de5e83caa9e55.jpg)\
 *Makis Matsoukas didn't expect to make it this far, but today he finds himself under the Sunday spotlights facing down 2002 World Champion Carlos Romao.*
 
 # The Games
@@ -82,7 +82,7 @@ Matsoukas had the first play of the game with [Servo Exhibition](https://web.arc
 
 Romao found a second [Radiant Flames](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Flames) and, once again, Matsoukas had to rebuild. He deployed a [Smuggler's Copter](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) but no creature to crew it. The next turn Matsoukas cast [Thraben Inspector](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector), which was able to get in the Copter, but a [Harnessed Lightning](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) stopped Matsoukas's attack.
 
-![](http://media.wizards.com/2016/events/ptkld/sf_romao.jpg)  
+![](https://i.ormos.uk/00/13/0013d494f7da1c2650f79e6bc40fb1568d4811e036292af9ae5b33c7f4767618.jpg)\
 *Romao sets up his defenses and looks towards the late game.*
 
 Matsoukas animated his [Needle Spires](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Spires) and attacked, but a surprise block from [Torrential Gearhulk](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) put him very far behind. [Inventor's Apprentice](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventor%27s+Apprentice) and a surged [Reckless Bushwhacker](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Bushwhacker) was Matsoukas's follow-up, but a second [Torrential Gearhulk](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) jumped in the way of one of the attackers. A third Gearhuk was enough for Matsoukas and he scooped up his cards and shuffled up for Game 2.
@@ -99,7 +99,7 @@ Romao cast more draw spells, putting him very far ahead, and he finally found a 
 
 Matsoukas hoped to improve his poor match-up post sideboarding and removed his [Outnumber](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outnumber)s from his deck. He began the game with a mulligan, and Romao followed suit. Both players were happier with their six-card hands.
 
-![](http://media.wizards.com/2016/events/ptkld/sf_matsoukas.jpg)  
+![](https://i.ormos.uk/49/b7/49b7c9725fdbb6502b1e8d76439ac0eeef15d4f9752406d0738e0e9db4adf692.jpg)\
 *Matsoukas remains undeterred, even when facing down one of the game's champions.*
 
 [Needle Spires](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Spires) into [Toolcraft Exemplar](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar) was Matsoukas's opener, followed by [Pia Nalaar](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) on turn three. Matsoukas pushed his team into the red zone, and Romao cast a [Spell Queller](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) with the hope to block. Matsoukas had [Stasis Snare](https://web.archive.org/web/20161017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare) for the Queller, and Romao fell to 11.

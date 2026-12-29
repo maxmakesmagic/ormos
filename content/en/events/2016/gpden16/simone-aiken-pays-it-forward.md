@@ -68,7 +68,7 @@ Aiken has been challenging herself to improve at *Magic* since she started playi
 
 Once Jamie moved out of state, Aiken continued playing *Magic* in the same manner that one plays a video game. She wasn’t concerned about beating her opponents – she was trying to beat her most recent “high score.” If she went X-3 at her last tournament, she pushed herself to go X-2 at the next one. Whom she had to beat to get there was irrelevant.
 
-![](http://media.wizards.com/2016/events/gpden16/gpDenver16_SimoneAiken.jpg)
+![](https://i.ormos.uk/a5/d3/a5d3e10a14944df0b90389a28604df8f49c4d2e8266a16c72c0c2f3ed6916218.jpg)
 
 “In a video game, beating the monsters isn’t the end goal,” she says. “They’re a metric by which you measure your own success. They may get faster and stronger, but what really matters is that you got to a higher level than you did last time.”
 
@@ -86,4 +86,4 @@ The last three times, she came back to play on Sunday, and she hopes that the ch
 
 **Update: At the end of fifteen rounds, Jennifer Crotts had won Simone Aiken's generous sponsorship. She finished in 201st place with a record of 9-6 playing B/G Delirium and is thrilled to travel to more Grand Prix next year.**
 
-![](http://media.wizards.com/2016/events/gpden16/gpden16_simoneandjennifer.jpg)
+![](https://i.ormos.uk/22/90/22909f91579f1911449a3e2dd890a3bdddd6726379f7defc7d162baa179d16da.jpg)

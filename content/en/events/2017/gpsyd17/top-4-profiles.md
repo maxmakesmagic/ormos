@@ -58,13 +58,13 @@ render_recovery: []
 
 # Jarron Puszet / Dominic Z / Karl Eyre
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4-PuszetZEyre.jpg)
+![](https://i.ormos.uk/91/74/91743947c3448403aa833b469253ccee5412409a4b07fd239e13501041e1a8f7.jpg)
 
 * * *
 
 ### Jarron Puszet
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Puszet.jpg)
+![](https://i.ormos.uk/b6/04/b604831c72b69b4806fbfa011e37d8d1ed90ab4e81f9d5fe871e7bf0532d34d7.jpg)
 
 **Hometown:** Melbourne, Australia.
 
@@ -88,7 +88,7 @@ render_recovery: []
 
 ### Dominic Z
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Z.jpg)
+![](https://i.ormos.uk/d5/0b/d50b635f90a38251dd81407ca400fee9385ea6c4c9fb190abe721cef72a2783e.jpg)
 
 **Hometown:** Melbourne, Australia.
 
@@ -112,7 +112,7 @@ render_recovery: []
 
 ### Karl Lyndon Eyre
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Eyre.jpg)
+![](https://i.ormos.uk/47/b3/47b30d7633703abfb559c8f2f9f258a17169ddbdc89c73ee4c8d56cc97e3aad4.jpg)
 
 **Hometown:** Melbourne, Australia.
 
@@ -136,13 +136,13 @@ render_recovery: []
 
 # James Wilks / Simon Linabury / Ivan Schroder
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4-WilksLinaburySchroder.jpg)
+![](https://i.ormos.uk/3a/f1/3af125a65c07a83db5422ea07fa264f081b437eb5e228147a5c1efc7e3794825.jpg)
 
 * * *
 
 ### James Wilks
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Wilks.jpg)
+![](https://i.ormos.uk/11/30/1130390ecf1b80a122ccdd4a4657dff9a0a90ad0af4e68c1b15f0f0dd54aebe4.jpg)
 
 **Hometown:** Canberra, Australia.
 
@@ -166,7 +166,7 @@ render_recovery: []
 
 ### Simon Linabury
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Linabury.jpg)
+![](https://i.ormos.uk/4d/32/4d3211d48b8b415f42a7b74212511f356b25f81f4810d95c8a173ad4c5d7a2a3.jpg)
 
 **Hometown:** Canberra, Australia.
 
@@ -190,7 +190,7 @@ render_recovery: []
 
 ### Ivan Schroder
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Schroder.jpg)
+![](https://i.ormos.uk/73/a5/73a5977341a93518ee885b86de4fa9a939c75d36c7bbed96d70ff5d8817e9a0a.jpg)
 
 **Hometown:** Canberra, Australia.
 
@@ -214,13 +214,13 @@ render_recovery: []
 
 # Danny Liao / Jing-Wei Zheng / Brandon Wise
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4-LiaoZhengWise.jpg)
+![](https://i.ormos.uk/60/b8/60b810e35776fbe644cc9fb601b680f06b2995067d05ea6cd89f0e5dd1d116bc.jpg)
 
 * * *
 
 ### Danny Liao
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Liao.jpg)
+![](https://i.ormos.uk/aa/eb/aaeb9a9e336abc348b01f2063acaa8a16171ef10c87b17b77022f6fae1b9be11.jpg)
 
 **Hometown:** Hamilton, New Zealand.
 
@@ -244,7 +244,7 @@ render_recovery: []
 
 ### Jing-Wei Zheng
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Zheng.jpg)
+![](https://i.ormos.uk/64/f4/64f43c9bfba0532324e0537ae9404062d7cb9dc972e4b948eccb4bb0d1c71242.jpg)
 
 **Hometown:** Auckland, New Zealand.
 
@@ -268,7 +268,7 @@ render_recovery: []
 
 ### Brandon Jared Wise
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Wise.jpg)
+![](https://i.ormos.uk/dd/c6/ddc6d26ec2c6b7b847b7b7fca1f6cc4c5804a6308583f62762dccfe8551fdfb9.jpg)
 
 **Hometown:** Hamilton, New Zealand.
 
@@ -292,13 +292,13 @@ render_recovery: []
 
 # Yuuya Watanabe / Hajime Nakamura / Yoshihiko Ikawa
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4-WatanabeNakamuraIkawa.jpg)
+![](https://i.ormos.uk/f4/5a/f45a95becdb77e78a97119d936b1ae4b6de79e6622c1ffdaddc05821e1da3af8.jpg)
 
 * * *
 
 ### Yuuya Watanabe
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Watanabe.jpg)
+![](https://i.ormos.uk/17/5e/175e35222c9da6717ac5e8cbb8a496f69e1f6ff2297cbb57fa5b4262546ee686.jpg)
 
 **Hometown:** Tokyo, Japan.
 
@@ -322,7 +322,7 @@ render_recovery: []
 
 ### Hajime Nakamura
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Nakamura.jpg)
+![](https://i.ormos.uk/c2/24/c224af99dc7ae1ac51f72280ad95070e5aead20a41e4ec350c5dfb0521fcf9f3.jpg)
 
 **Name:** Hajime Nakamura
 
@@ -348,7 +348,7 @@ render_recovery: []
 
 ### Yoshihiko Ikawa
 
-![](http://media.wizards.com/2017/events/gpsyd17/T4_Ikawa.jpg)
+![](https://i.ormos.uk/ec/bd/ecbd89f9ba7bd8b35792cbc7794aee343d2dbb5e49a8ac538366e36d51dd9d91.jpg)
 
 **Name:** Yoshihiko Ikawa
 

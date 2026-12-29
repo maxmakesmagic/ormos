@@ -54,7 +54,7 @@ render_recovery: []
 ---
 "Tell me something about [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise)," I asked Ivan Floch. I mean who better to ask? Not only was the current No. 5 playing Blue-Red Delver with [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), but he played it to a perfect 10-0 record so far.
 
-![](http://media.wizards.com/2014/events/gpmad14/dig_floch.jpg)
+![](https://i.ormos.uk/e9/51/e9513ee962c31cde87413c7e85eb1510c6b6f03c1e279c5fc64a61310f7d82bf.jpg)
 
 *(5) Ivan Floch*
 

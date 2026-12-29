@@ -76,13 +76,13 @@ Oops, looks like some Friday Nights spilled into this episode of Walking the Pla
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Launch_Details_Static.png)](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Launch_BottomButton_ComingSoon_Static.png)](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/16/2d/162d96148bf35a8c9b90868040395f19da6d6efc26d5921f0be7155f654da104.png)](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)[![](https://i.ormos.uk/d9/e7/d9e79b7e2ab7efabd46a18707863be60e71b21dea495c0e58471451a7d784845.png)](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
 
   
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Nathan Holt and Shawn Kornhauser](https://i.ormos.uk/f4/bb/f4bb382501e4a3704eb00763ebb4da231d6187878cf4f3d2d5c8c31beadbd794.jpg)**Nathan Holt and Shawn Kornhauser**  
 [@WalkThePlanes](https://twitter.com/WalkThePlanes)  

@@ -48,7 +48,7 @@ With one loss and one draw, these players entered the fray this round on the bri
 
 Currently ranked 4th in the world, Shenhar was clearly the favorite here and his deck was too. Shenhar's Affinity was poised to do battle against Marsicek's Merfolk, a match-up Marsicek tentatively described as "terrible."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/fm7_marsicek.jpg)
+![](https://i.ormos.uk/7b/41/7b41e69bbd98431c2e2c9c8d7eee02a13665d44224bb114cf887a4c82bae895d.jpg)
 
   
 *Josef Marsicek* 
@@ -65,7 +65,7 @@ No one expected Marsicek to win before sideboarding, least of all Marsicek himse
 
 Next, Shenhar cast [Etched Champion](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion), while Marsicek added [Phantasmal Image](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) to his team, coyping [Lord of Atlantis](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis). However, when he attacked, Shenhar killed one Lord with [Galvanic Blast](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) and blocked the other dead with [Etched Champion](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion). From Marsicek's perspective the game had taken a definite turn for the worse.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/fm7_shenhar.jpg)
+![](https://i.ormos.uk/33/3e/333e38525474dc0daec83b4a687d38bea6f77d5bf9320250cf8acc4d25048480.jpg)
 
   
 *Shahar Shenhar*

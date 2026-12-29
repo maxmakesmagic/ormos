@@ -82,7 +82,7 @@ The unique visual style of The First Eruption's art, as brought to us by Steven 
 
 *This Saga depicts an enormous volcanic eruption that, according to the Ghitu, gave rise to their fiery home continent of Shiv. They believe that Shiv "hatched from a shell of stone around a yolk of flame."*
 
-![The First Eruption](https://media.wizards.com/2018/images/daily/c4rd4rd_uiTiAOYOFW.jpg)
+![The First Eruption](https://i.ormos.uk/d1/e1/d1e18385d185fd0dd06fca41af44276faf22b4e62d20a1b719f9d243dcc14779.jpg)
 
 The First Eruption | Art by [Steven Belledin](https://web.archive.org/web/20180327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven+Belledin%22%5d)
 

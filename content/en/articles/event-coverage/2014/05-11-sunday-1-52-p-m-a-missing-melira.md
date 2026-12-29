@@ -57,7 +57,7 @@ If you name a deck around a specific card in it, say [Melira, Sylvok Outcast](ht
 
 It's a question we ran into looking at several suspicious decklists all tied to the same ChannelFireball team. Modern may be stable and diverse but that doesn't mean there isn't room for finding new edges and technology for existing decks.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/lsv.jpg)
+![](https://i.ormos.uk/2b/c6/2bc6fffb6a18193a8b571db163f8aa08a72767528a5ad723e1ebc9c278e881f5.jpg)
 
 *Pro Tour Hall of Famer Luis Scott Vargas has some explaining to do.*
 

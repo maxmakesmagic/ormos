@@ -67,7 +67,7 @@ More than 1,000 players battled it out to celebrate the *Guilds of Ravnica* rele
 
 While Day 1 at Montreal was all about Sealed Deck and the powerful ways to pull ahead with a random poll of cards, Day 2 is all about Draft. Every few months is a fresh start for picking cards from packs, and "what we know" gets a brief reset as the new set's quicks are discovered.
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Day2-ari-lax.jpg)
+![](https://i.ormos.uk/1b/cd/1bcd800aeb93b1043f79849fac11f14901eb6bac8218cdbaecb84a12ddce94c3.jpg)
 
 Pro Tour *Khans of Tarkir* winner and professional mainstay Ari Lax, like many pros, was quick to key on how *Guilds of Ravnica* tweaked the Draft formulas we've seen recently.
 
@@ -196,6 +196,6 @@ That shot was to inch in an attack for 2 when Van Vaals was at 10 life. But [Sur
 
 "It was in my Sealed deck. I knew it would work."
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-leonard-huu-nguyen-social.jpg)
+![](https://i.ormos.uk/b4/12/b412561700a5e1daffc63217c91eb57c7a807745deed444bcf537a46dce3675e.jpg)
 
 With a chorus of fist-pumps from his friends, Christopher Leonard Huu Nguyen claimed his first Grand Prix victory in Montreal!

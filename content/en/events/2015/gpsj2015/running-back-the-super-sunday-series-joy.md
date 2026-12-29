@@ -58,7 +58,7 @@ But for some *Magic* players, that wasn’t enough.  San Jose is only a short t
 
 One team even went so far as to compose an entire team of SSS veterans.  Jutland native Michael Bonde, and Copenhagen brethren Allan Asmussen and Oscar Christiansen all competed last week and are on a team here today (perhaps you’ve heard of Christiansen, he finished second place at the tournament).  Though Denmark is a small country, their *Magic* prowess is strong, and qualified three countrymen for the tournament.  Because San Jose was so close, compared to the distance of their first journey, Bonde reached out to Asmussen and Christiansen and said they should make a trip out of it.
 
-![](http://media.wizards.com/2015/events/gpsj15/christensen-bonde-asmussen.jpg)
+![](https://i.ormos.uk/f4/91/f491bcd40ce5b734bc638d4edf3372765f92bb79438e8bdcdb955972398789f7.jpg)
 
 Though their schedules were conflicting—Christiansen is in school and Asmussen is a chef on a cruise ship—they were able to get the time off necessary to make it a Northwestern vacation. In the intervening week between the two tournaments, they all drove down the famous coast highway, weaving their way down through Washington, Oregon, and northern California.  After days of sightseeing, taking the long way here, they landed and readied for the bout this weekend.
 
@@ -68,7 +68,7 @@ A little earlier I used the term “running back” an event.  I admit I used i
 
 Argentine Luis Salvatto, a mere six days ago, took down the entire field at the Super Sunday Series Championship—which if you didn’t infer, means he beat Christiansen in the finals.  Salvatto too had the same plan to go from Washington to California before venturing home.  In San Jose, he would meet up with two other players from Argentina qualified for Pro Tour *Fate Reforged*, Sebastian Pozzo and Nicolas De Nicola.  “I had planned it, but I did not buy my plane tickets yet,” Salvatto said.  But before he could buy the tickets, he found a lift from the Danes for a majestic trip down the coast.
 
-![](http://media.wizards.com/2015/events/gpsj15/salvatto-nicola-pozzo.jpg)
+![](https://i.ormos.uk/d8/df/d8df9e65033ec87640c19558ae0f1b48dc38eec86aedd127fb5fda2618527c2e.jpg)
 
 Perhaps it’s “*Magi-*stic,” instead. “We drove for ten hours on the first day, then we immediately started Rochester drafting.”  Gamers gonna game.
 

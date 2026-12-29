@@ -60,7 +60,7 @@ The Magic World Championship pits twenty-four of the world's great pros against 
 
 Calcano has always felt that Limited was the strongest part of his game. Over the last year, his game has continued to improve.
 
-![](http://media.wizards.com/2016/events/gpcol16/GPCOLUMBUS_16CALCANO.jpg)
+![](https://i.ormos.uk/ed/44/ed44eaf00efbb2aa6c23f04c78f4d64d171dabf4217808d3f67d6c6a0832636e.jpg)
 
 “I don’t say stuff like this. I’m not trying to be cocky. But maybe. Maybe I’m the best Drafter.”
 

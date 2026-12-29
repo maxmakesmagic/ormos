@@ -76,7 +76,7 @@ That was the case for reigning Player of the Year Mike Sigrist — who is in Det
 
 “It worked out, since we didn’t want to play the green deck,” Hampton laughed.
 
-**![](http://media.wizards.com/2015/events/gpdet15/GPDetroit_3rd_deck_Sigrist.jpg)**  
+**![](https://i.ormos.uk/61/68/6168c4b05ad926c633cddb0bdb89379b9efd466d2bf342c3fee0fa194fb36802.jpg)**\
 *Player of the Year Mike Sigrist may have drawn the short straw when it came to picking his deck in Detroit, he made the most of it by taking down his Round 3 match to keep the team’s undefeated run going.*
 
 While that approach is always an option, if not suggested, there are other times when familiarity with an archetype can be the swaying decision, as in Phillips’ case.
@@ -87,7 +87,7 @@ Trey Smith can attest to that. While his teammates were utilizing traditional de
 
 The final tally? In addition to the Tutelage and Starfield, Smith had seven other enchantments, two of the (just!) four creatures in his deck were [Auramancer](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)s to bring back the enchantments while [Talent of the Telepath](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talent+of+the+Telepath) helped to run opponents’ libraries out of cards and a [Languish](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) helped to steady the board. It was a risky strategy, but it was also one that was paying off for Smith.
 
-**![](http://media.wizards.com/2015/events/gpdet15/GPDetroit_3rd_deck_Trey-Smith.jpg)**  
+**![](https://i.ormos.uk/d0/f2/d0f25c141340038ccf6b165245b7788ceab3b263057cb2271cf4f85860a011d5.jpg)**\
 *Trey Smith put together a riskier deck in Detroit, but the depth of the cards in his pool allowed him to build a strong deck powered by [Starfield of Nyx](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starfield+of+Nyx).*
 
 “We knew coming in that the enchantment decks can be very good, but then once I saw [Starfield of Nyx](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starfield+of+Nyx) there was no way I couldn’t do it,” he explained proudly.

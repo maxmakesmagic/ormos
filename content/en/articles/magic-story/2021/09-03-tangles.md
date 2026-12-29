@@ -80,7 +80,7 @@ There was something unique about the air on Innistrad. Maybe it was the horrors 
 
 *Here?* Wrenn inquired, asking without opening her mouth. How the question ached and burned at her, how it *ached*. This part was always painful.
 
-![Wrenn and Seven](https://media.wizards.com/2021/images/daily/JOk1XPELnh.jpg)
+![Wrenn and Seven](https://i.ormos.uk/bd/c1/bdc111ab6a81f88d739b86fd87043dd4c4be52ade286f30e65434d04a436178d.jpg)
 
 Wrenn and Seven | Art by: [Heonhwa Choe](https://web.archive.org/web/20210903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Heonhwa%20Choe%22%5D)
 
@@ -120,7 +120,7 @@ Determined to do as her kind had always done, survive, Wrenn walked onward, deep
 
 Teferi had not visited Innistrad before. It had always been a story told by other travelers, a rumor whispered in passing, until curiosity and time combined to make it a worthwhile destination. The locals were frightened people, with good reason, wary of strangers but generous of hospitality once convinced their visitors meant no harm. They were, some of them, desperate for any hint of hope, any kind word or possibility that life might be easier elsewhere. Unable to free them from their homeland and unwilling even to consider the logistics of such a wild endeavor, Teferi had begun to find their constant company wearing.
 
-![](https://media.wizards.com/2021/images/daily/L2G8Qc4cGY.jpg)
+![](https://i.ormos.uk/45/cd/45cd786ad4aa77390db2c8e849be151bb759cc24475a85baaa9276faf9281615.jpg)
 
 Art by: [Heonhwa Choe](https://web.archive.org/web/20210903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Heonhwa%20Choe%22%5D)
 
@@ -194,7 +194,7 @@ Nothing materialized. But the shadows, which were already deep, deepened and gre
 
 "Show yourself," repeated Teferi, flicking his fingers in a quick series of curling, spiraling lines that ended with a raise of his hand, palm pointed toward the deep shadows. Blue light flared from his skin, and when it faded, a figure lurked where the malicious presence had been. It was a warped and twisted parody of a humanoid, caught somewhere at the intersection between man, beast, and tree. Its mouth was a gaping maw filled with angular teeth that had never grown in the jaw of anything living.
 
-![](https://media.wizards.com/2021/images/daily/nAJHDyWK4O.jpg)
+![](https://i.ormos.uk/cf/be/cfbee8f04fd46076dcfb528f23592d6620c09e05236fa402cf90dabc1a083115.jpg)
 
 Art by: [Piotr Foksowicz](https://web.archive.org/web/20210903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Foksowicz%22%5D)
 
@@ -246,7 +246,7 @@ They had been walking for the better part of the afternoon, following the twisti
 
 They were just. . .stuck.
 
-![](https://media.wizards.com/2021/images/daily/jlmnumWau2.jpg)
+![](https://i.ormos.uk/6f/f3/6ff328480c29d3ff4a52fea44a3b216bdd356cdcf8f80fa814d9aa017f4e711c.jpg)
 
 Art by: [Isis](https://web.archive.org/web/20210903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Isis%22%5D)
 
@@ -310,7 +310,7 @@ Instead, he saw a tree like every other tree around it, a tall, mature oak with 
 
 Wrenn was walking, step by unsteady step, toward that tree. When she was close enough, she raised her hands, fingertips brushing the bark, and whistled. The sound was low and sweet. If Teferi hadn't been watching her, he would have taken it for birdsong. She cocked her head as if listening and then dove into the tree itself, vanishing into its body like a fish vanishes into clear water. The tree gave no sign that any of this had happened, and Wrenn was gone.
 
-![](https://media.wizards.com/2021/images/daily/ba6UCBaIrP.jpg)
+![](https://i.ormos.uk/9e/fd/9efd06e612f34bd85a324b90949af206bdf3764c7b3e82399040fcb0b2bd4e8f.jpg)
 
 Art by: [Mila Pesic](https://web.archive.org/web/20210903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mila%20Pesic%22%5D)
 

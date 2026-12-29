@@ -88,7 +88,7 @@ One of the challenges digital continually faces is translating the amazing cards
 
 Broadly speaking, *Kaldheim*'s set mechanics were relatively straightforward, but our foray into the snowy realms included a higher proportion of complex cards that we needed to account for individually. *Strixhaven: School of Mages* added an additional collation on top of an update to how *Magic Online* handles zone changes. *Adventures in the Forgotten Realms* added two large features in die rolling and dungeons. *Innistrad: Midnight Hunt* required a refactor of how life gain and replacement effects work but luckily set the stage for *Innistrad: Crimson Vow* to have closer-to-normal complexity. In the middle of all of that was *Modern Horizons 2*, its myriad of mechanics, and a complete overhaul of how tokens work.
 
-![Chatterfang, Squirrel General](https://media.wizards.com/2021/images/daily/6Ty97hJkWqz_850.jpg)
+![Chatterfang, Squirrel General](https://i.ormos.uk/d6/6e/d66ea4524c01010c3f4289518eb6b01d04d9e9359b3142144789929ce7abc926.jpg)
 
 [Chatterfang, Squirrel General](https://web.archive.org/web/20211215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chatterfang%2C+Squirrel+General) | Art by: [Jason A. Engle](https://web.archive.org/web/20211215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20A.%20Engle%22%5D)
 
@@ -102,7 +102,7 @@ Finally, we also did some upgrades under the hood to improve game server perform
 
 The first casualty was the Commander content after *Kaldheim*. While we were able to deliver a handful of cards, we've had to delay most of them. New Commander cards tend to do amazing things that are brand new to digital and often require the team to tackle cards one at a time. In previous years, we've cut out specific time in our schedule to handle these releases. With some of the deeper refactors and bigger card sets we had to do this year, we didn't have as much time to devote to these one-off designs. As we move forward, we'll look for opportunities to catch up on this content where we can, as we did when we brought in [Laelia, the Blade Reforged](https://web.archive.org/web/20211215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laelia%2C+the+Blade+Reforged) with *Innistrad: Midnight Hunt*.
 
-![Laelia, the Blade Reforged](https://media.wizards.com/2021/images/daily/F4g78NsdWx_850.jpg)
+![Laelia, the Blade Reforged](https://i.ormos.uk/be/34/be3434b8b9da12f0c1c05b2541dfe8cd8bed5047c76791d7ff1fec5688c69427.jpg)
 
 [Laelia, the Blade Reforged](https://web.archive.org/web/20211215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laelia%2C+the+Blade+Reforged) | Art by: [Wisnu Tan](https://web.archive.org/web/20211215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wisnu%20Tan%22%5D)
 

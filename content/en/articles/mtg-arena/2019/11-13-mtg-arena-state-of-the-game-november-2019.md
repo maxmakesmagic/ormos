@@ -84,7 +84,7 @@ From what we can tell, most of the recent game crash reports we've received are 
 
 Now that significant progress is being made with gameplay performance, we felt more comfortable introducing new features, namely the highly anticipated Friends List functionality.
 
-![Friend request](https://media.wizards.com/2019/images/daily/Friend%20request.png)
+![Friend request](https://i.ormos.uk/fe/41/fe418ae9b15f0526cebd9710995df2ea00d19571ea43a2ca9cde1ee9e9301773.png)
 
 We're labeling this as "social features 1.0" because it's only the first feature in the social suite we have planned for *MTG Arena*, and we'll continue working on the functionality that the Friends List will offer. With this game update, you'll be able to add other players to your Friends List (as well as remove and/or block them, if necessary). Through your Friends List, you'll be able to see whether your friends are online and challenge them to Direct Challenge matches through the Friends List interface.
 

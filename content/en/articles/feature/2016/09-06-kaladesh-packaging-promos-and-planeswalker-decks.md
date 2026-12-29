@@ -71,21 +71,21 @@ Fine. We'll start with the normal set packaging, move on to the Prerelease Pack 
 
 Let's start out by ooh-ing and ahh-ing at the booster display box. *Oooh! Ahhh!*
 
-![Booster Box](http://media.wizards.com/2016/images/daily/49HYWTxb4a.png)
+![Booster Box](https://i.ormos.uk/d6/f8/d6f8a256c828e7b1a7783d52369018911db081f28f9e38f3325b7615a4fb7089.png)
 
 That, of course, is Saheeli Rai welcoming us to *Kaladesh*. How very welcoming!
 
 She's equally as welcoming on the front of the Deck Builder's Toolkit, the Bundle, and the Booster Battle Pack!
 
-![](http://media.wizards.com/2016/images/daily/a1SxOcaNpa.png)
+![](https://i.ormos.uk/41/b3/41b339ea8cd234862a4d0fcadeeeff43afc21377399d5705df9ff335e9bf5f96.png)
 
-![](http://media.wizards.com/2016/images/daily/sn93uMvgNv.png)
+![](https://i.ormos.uk/a8/4d/a84dfd397744038de3f4593f0b6757611344dd9be593917a2cd833a85dc0a692.png)
 
-![](http://media.wizards.com/2016/images/daily/dVyHuqEDNr.png)
+![](https://i.ormos.uk/64/21/6421be2d1fd5c647937e3ad966f01dbaf337fb01c6d1a9c511e97535c9a3d664.png)
 
 Inside those boxes, you'll find packs that look a little like these:
 
-![boosters](http://media.wizards.com/2016/images/daily/xFhnytv9mc.png)
+![boosters](https://i.ormos.uk/ab/1c/ab1c01c9df9c2789169d61881356f6f04ebe00501227fb117cfa4851a139b9a5.png)
 
 Oooh! I recognized Saheeli again! And that's Dovin Baan! And that fiery-looking woman is clearly Chandra. But who are our other friends?
 
@@ -95,15 +95,15 @@ You can grab these when *Kaladesh* releases September 30.
 
 But what if you want to look at things you can get sooner? How about the Prerelease Pack?
 
-![prereleasepack](http://media.wizards.com/2016/images/daily/RE2lE7lWJT.png)
+![prereleasepack](https://i.ormos.uk/da/3e/da3e0379f34644fe8d4f9a3c3611e4708590f6eeb12e7cf314c2db4f98cc4ab5.png)
 
 Like any good invention, there's more in this one than meets the eye. First, in addition to the normal spindown die and stamped premium foil promo card you receive in most Prerelease Packs, you'll also receive a little make-your-own-thopter insert.
 
-![thopter](http://media.wizards.com/2016/images/daily/dPENnNqGn9.png)
+![thopter](https://i.ormos.uk/c3/50/c350d5e879409c70e4aeec54f1d12d937678d3c306e3d067bac8afea132f7dc3.png)
 
 Plus, there's a little secret (well, not anymore) addition where a portion of the box can be removed and used as adorable dice storage.
 
-![dicebox](http://media.wizards.com/2016/images/daily/U0LXlcvpL6.png)
+![dicebox](https://i.ormos.uk/e2/bd/e2bd432bf3112103648c3829b759f55bd3c0084b8e1e10eba8884f09af39f153.png)
 
 Oh, and I suppose you'll also receive six packs of *Kaladesh*. If that's important to you.
 
@@ -111,7 +111,7 @@ Oh, and I suppose you'll also receive six packs of *Kaladesh*. If that's importa
 
 Finally, that brings us to Planeswalker Decks, the newest addition to our product lineup. We'll be revealing the contents of the Planeswalker Decks in a week, but what we can show you is the packaging with the front-facing card—aka the titular Planeswalkers.
 
-![planeswalkerdeckpackages](http://media.wizards.com/2016/images/daily/4bCppgbK5T.png)
+![planeswalkerdeckpackages](https://i.ormos.uk/d4/f4/d4f4f79106b584046097f989d16b5317fc0bb9a960297378c1bfd32dfb743ba1.png)
 
 And, for a better look at the cards, here are the versions of Nissa and Chandra that will go with these Planeswalker Decks.
 
@@ -137,4 +137,4 @@ Finally, participate in a [Game Day event](https://web.archive.org/web/201609060
 
 And if you win the whole thing? Well, you get this:
 
-![Gameday Playmat](http://media.wizards.com/2016/images/daily/WQ81hp605H.png)
+![Gameday Playmat](https://i.ormos.uk/64/3a/643a69847dacc7ec9fa50a826451a24a900cdc7d85f4624713bf8fa761c09f3a.png)

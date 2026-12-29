@@ -96,11 +96,11 @@ We'll go through the aftermath of the Pro Tour, but first up, let's take a look 
 
 The new season kicks off with Grand Prix Rimini and Grand Prix Portland, two Standard main events to follow up the metagame that revealed itself at the Pro Tour.
 
-![](http://media.wizards.com/2016/images/daily/OP201260811_GPRIMINI.png)
+![](https://i.ormos.uk/4b/b0/4bb06838867705d92a983a93b8f1e71a86dd617b38da517431c522925781c4a2.png)
 
 [Grand Prix Rimini](/en/articles/event-coverage/undated/grand-prix-rimini-2016) will be the first of these to begin, with articles, photos, and more coming from our writer-reporter team of Tobi Henke and Frank Karsten. The tournament gets going at 9 a.m. local time (CET)/midnight PT/3 a.m. ET/7 a.m. UTC.
 
-![](http://media.wizards.com/2016/images/daily/OP201260811_GPPORTLAND.png)
+![](https://i.ormos.uk/0e/2a/0e2a1ff8a00425108d2edd96ddb672aa45e54d5f8fc2683d8d2cc850c9fda4c7.png)
 
 Alongside Rimini this weekend is [Grand Prix Portland](/en/articles/event-coverage/undated/grand-prix-portland-2016), as North America's pros get a head start on the 2016–17 season. Portland will feature live video coverage on [twitch.tv/magic](http://twitch.tv/magic), and will also be the official *Magic* coverage debut of Reid Duke!
 

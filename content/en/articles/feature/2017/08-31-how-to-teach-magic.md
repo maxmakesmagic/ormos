@@ -104,7 +104,7 @@ Now, I know what you're thinking. "Here comes the sales pitch where Gavin tells 
 
 Yes, that's right; they're free.
 
-![](http://media.wizards.com/2017/images/daily/BB20170831_WD.png)
+![](https://i.ormos.uk/e8/2a/e82aec31f7b90afb8aeed3ec6245e744a37a913573f0b6534f75d6b8ebaec8bc.png)
 
 These are decks that we spend a lot of time working on and refining to create the best brand-new-to-*Magic* experience possible. And we just hand them out for free, like candy on Halloween. If you ask your local store for them, they should have some available.
 
@@ -189,7 +189,7 @@ I do this so that I can help see what people can do and to make sure they're on 
 
 You don't need to explain every detail of every turn. Simply, "Draw a card. Play a land. Can you play something else? If not, pass back to my turn" works just fine. That should get you through the first few turns until you get into . . .
 
-![Door of Destinies](http://media.wizards.com/2017/images/daily/cardart_C17_Door-of-Destinies.jpg)
+![Door of Destinies](https://i.ormos.uk/88/2a/882a74d2254edda8fd934313a825680f8f3e768478d8fbc1d1608fa28e397196.jpg)
 
 [Door of Destinies](https://web.archive.org/web/20170831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies) | Art by [Larry MacDougall](https://web.archive.org/web/20170831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bLarry%5d+%5bMacDougall%5d)
 

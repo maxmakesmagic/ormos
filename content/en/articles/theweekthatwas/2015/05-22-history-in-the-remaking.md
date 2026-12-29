@@ -84,7 +84,7 @@ It was just a year and eleven months ago when we were first introduced to Oliver
 
 "I was in Vegas on vacation and stayed to piggyback the Grand Prix," recalled Oliver, who was a member of the US National team that made the Top 4 at the World *Magic* Cup this year. "I was consistently working weekends, so this was a chance for me to play. But I didn't really worry about winning or anything—it was my 3rd or 4th GP ever. I do remember seeing the crowds of people, which I thought was pretty cool, and it felt like a true *Magic* spectacle. I wasn't really a fan of all the lines, but the event was well run and I had a blast with my friends in Vegas."
 
-![](http://media.wizards.com/2015/images/daily/trophy_NealOliver.jpg)
+![](https://i.ormos.uk/65/b0/65b0e8683a61cd7c29d2e7a9d4ef3debe8ecaf56b057abc29181fb142b3b128b.jpg)
 
 *GP Vegas 2012 Champion Neal Oliver*
 
@@ -92,15 +92,15 @@ Since that event Oliver has posted two more Grand Prix Top 8s—all three coming
 
 "Certainly, other tournaments have a smaller, and less of an event, feel to them," he said. "I think back to GP Vegas 2013 and it was massive, but once you sit down to play *Magic* across from your opponent, it's game time. Those matches really didn't feel much different, other than the fact that we were playing with *Modern Masters*, which was totally awesome."
 
-![](http://media.wizards.com/2015/images/daily/GP_Chiba_750pxby250px.jpg)
+![](https://i.ormos.uk/29/44/2944556d64ed254c9de1d8e98eadf11b31f8ffe0a31da17cd5a3fd23176da213.jpg)
 
 *Modern Masters 2015 Edition* comes out this weekend. And next weekend *Magic* history is going to be made again. *Modern Masters* Weekend center on three events all around the globe—[Grand Prix Chiba](https://web.archive.org/web/20150522000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-chiba-2015), [Grand Prix Utrecht](https://web.archive.org/web/20150522000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-utrecht-2015), and—of course—[Grand Prix Las Vegas](https://web.archive.org/web/20150522000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-las-vegas-2015). The attendance for the three events combined could be as high as 19,000 players. There are already 7,000 players registered for Vegas and it seems to be barreling toward its 10,000 player cap. Neal Oliver is already signed up and hopes to do the seemingly impossible.
 
-![](http://media.wizards.com/2015/images/daily/GP_Utrecht_750pxby250px.jpg)
+![](https://i.ormos.uk/d7/db/d7db0dda6fd9caabfc7e4a5e8348e1a7a49a14a47a1cfc1c61174588abb9fba9.jpg)
 
 "Definitely trying to defend the title. I've been practicing a lot of Sealed, and am going to the midnight release to try and get all the draft practice in I can. This upcoming tournament is definitely the one I've looked forward to and hope to win the most," said Oliver. He has been [streaming *Magic*](http://www.twitch.tv/nealoliver88) all week to sharpen his game. He has also been talking with his friends and co-hosts Benjamin Weitz and Tristan Killeen on their podcast, [Allied Strategies](https://alliedstrategiespodcast.wordpress.com/), about how to approach a Sealed Deck pool for the *Modern Masters 2015 Edition* format.
 
-![](http://media.wizards.com/2015/images/daily/GP_Vegas_750pxby250px.jpg)
+![](https://i.ormos.uk/4b/f4/4bf4ac98a9a1f5ad9d5b7aa98c4c3dfd96a8460a786172ae3c1bfb6ac83f504d.jpg)
 
 "I will say that when building your Sealed pool, really have a plan. An unfocused deck will get you a quick exit from the tournament. Because there is so much synergy in the set, there are a lot of powerful things to be doing, and a very diverse set of options among those plans. I do think a wide range of decks can be successful, and I'm excited to see what everyone comes up with out of these crazy pools," shared Oliver.
 
@@ -114,7 +114,7 @@ If you can't be part of *Magic* history during *Modern Masters* Weekend, you can
 
 *Modern Masters* Weekend is not the only tournament filling up quickly. With his win at the *Magic Online* Championship this past weekend Sweden's Magnus Lantto became the latest player to book a flight to Seattle this August for the World Championship that will take place during PAX Prime. Winning the *Magic Online* Championship means that the last titled seats still to be determined will be the winner of Pro Tour *Magic 2015* and the Player of the Year. After that the seats will be given out to the top finishers in regions from around the globe and then at-large berths for the top Pros not invited otherwise.
 
-![](http://media.wizards.com/2015/images/daily/mtgochamp_lantto.jpg)
+![](https://i.ormos.uk/36/ff/36ffea6d882391d5fb1c020b3185781ff7884cefadee78b9a40b3b7c16752985.jpg)
 
 Magic Online *Championship Winner Magnus Lantto*
 

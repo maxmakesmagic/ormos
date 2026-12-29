@@ -92,7 +92,7 @@ Which was, sadly, entirely the point.
 
 The whole arrangement was unpleasant. Noyan imagined what type of environment a typical brilliant merfolk scholar-mage—who loved the ocean and the suitable moment in which to indulge some witty repartee—would create for himself. It would clearly be the exact opposite of this retreat at Coralhelm, which was miles away from wit, surrounded by either lunatics or the incompetent and often both.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Retreat-to-Coralhelm.jpg)
+![](https://i.ormos.uk/8e/85/8e85fd16a5d1c76d52623bea1ad101deea7d55d72859c8e1496a522e2bd14d9d.jpg)
 
 [Retreat to Coralhelm](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Coralhelm) | Art by [Kieran Yanner](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -112,7 +112,7 @@ It was all to the greater good, and like most sacrifices to the greater good, en
 
 The next words in the litany shook around in his head, "It shakes. It strives," but he realized there were no sounds coming from reality to match. He looked up to see the chanter and initiates all staring toward the sky behind him to the south. Noyan turned and saw a kor kitesailer carrying a passenger in a harness. They were only minutes away from landing, but they were coming in from the wrong direction.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Roil-Spout.jpg)
+![](https://i.ormos.uk/40/98/4098aaabef9d7424f2381a659cdf3010d06c9ae8db7ea1ba9a12b4dd226908ec.jpg)
 
 [Roil Spout](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roil+Spout) | Art by [Igor Kieryluk](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -130,7 +130,7 @@ Noyan slowly got to his feet, still wondering how the man survived. Behind them 
 
 He did, just a little. It was the best he felt all morning.
 
-![](http://media.wizards.com/2015/images/daily/qrt85lbzzf.jpg)
+![](https://i.ormos.uk/fb/83/fb83e36e88cf9fd325e981063319ec9cc9e2c1dc408ab16bea58ca689f3a2e09.jpg)
 
 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) | Art by [Eric Deschamps](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -160,7 +160,7 @@ Gideon Jura would make an atrocious roilmage.
 
 "I was told you and your troops could control the earth, the air, the water. We need your help at Sea Gate." Gideon then decided to again stop speaking. Gideon seemed far more comfortable using poignant pauses and searching looks to communicate than, say, actual words. Noyan thought perhaps this was a language worth learning.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_gwNLB3aaOx.jpg)
+![](https://i.ormos.uk/e1/d5/e1d58633cdbecc4c6ad75885c85750e70117aae882b9988df95b49e4cace7806.jpg)
 
 [Scatter to the Winds](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+to+the+Winds) | Art by [Raymond Swanland](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -188,7 +188,7 @@ Gideon gave him a blank stare. "You know, like *ah-choo*!" Noyan mimed a human s
 
 "Easy, except for two problems. First, intensifying the Roil is easy, but intensifying it without killing yourself or any near bystanders is very, very hard. Unless you're . . . resistant to harm." Gideon's eyes narrowed but Noyan continued.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Roilmages-Trick.jpg)
+![](https://i.ormos.uk/c6/bc/c6bc9763234a2271ca3548ba8d879a418917e0424ed32617f15a92de94892f51.jpg)
 
 [Roilmage's Trick](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roilmage%27s+Trick) | Art by [Johann Bodin](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johann+Bodin%22%5d)
 
@@ -237,7 +237,7 @@ Noyan's plan was simple and elegant. Gideon balked, asking many annoying questio
 
 Gideon had been most concerned about the consequences of attracting Eldrazi, considering their own small numbers. He had suggested several tiny groups but Noyan dismissed each one. They needed a group large enough to provide a suitable stage for performance. On an already-desiccated plain, they found an isolated group with several hundred of the creatures, scions and drones, and a few larger creatures that Noyan labeled as "direct lineage" to Ulamog itself.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Plains-253.jpg)
+![](https://i.ormos.uk/c2/2d/c22db5053c5515f481eb438fe8ba2824cd237e38aea9164b66b7e36470badb6f.jpg)
 
 [Plains](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) | Art by [Vincent Proce](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 
@@ -263,7 +263,7 @@ Every wrong interaction of the day, every missed note and awkward move, every si
 
 In the wider circle, the initiates had achieved connections with parts of the Roil. The earth between the initiates and Noyan rumbled and shook, the air gusted and moaned, and the initiates moved earth, air, and water in a semi-circular pattern, back and forth. *Swoosh, swoosh*, the ground shifted and heaved as it tried to rotate along the wide circle. The initiates began aligning their movements and timing, and the large circle of earth surrounding Gideon and Noyan began to rotate in one direction and then the other.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Inspired-Charge.jpg)
+![](https://i.ormos.uk/bd/c6/bdc6a91a232cb0307bbec860a05c731a374fafeac66d9688235807f038394984.jpg)
 
 [Inspired Charge](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspired+Charge) | Art by [Willian Murai](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian+Murai%22%5d)
 
@@ -271,7 +271,7 @@ The Eldrazi were driven into a frenzy by the earth shifting and rumbling beneath
 
 The Roil was close. So close. It wanted to lash out, but Noyan wouldn't let it, not yet. The irritation within Noyan, within the earth, grew. The initiates had melded their magics into one autonomous beat, finally finding the rhythm that had eluded them all morning. *Swoosh, swoosh* as rock unmoored and wind loosened. The earth wanted to destroy them all, eliminate every blighted touch from the hand of decay; the Roil surged and bucked, desperate to find relief.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_0fLeY0Zj40.jpg)
+![](https://i.ormos.uk/b4/7a/b47a5b849a7500157354c3ca6ff589d89b4226fde08fb4c63cdc527c26527e41.jpg)
 
 [Endless One](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One) | Art by [Jason Felix](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -285,13 +285,13 @@ An Eldrazi twice as tall as Gideon brought a limb down thicker than a tree trunk
 
 *Strive, shake, heave, **destroy**.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Noyan-Dar-Roil-Shaper.jpg)
+![](https://i.ormos.uk/09/e3/09e3571c08a30120c8ba4da71c67466572228c78ef38a78c4ca3f4f2a60f2ba4.jpg)
 
 [Noyan Dar, Roil Shaper](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noyan+Dar%2C+Roil+Shaper) | Art by [Karl Kopinski](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
 Noyan cast his spell. All the earth between Noyan and the circle of initiates disintegrated underneath in a circling vortex of wind, magma, and rock. Where once were hundreds of feet of solid ground, there now was . . . nothing. The Eldrazi and Gideon plummeted through a storm of falling debris, and Noyan could see the sparking golden light of Gideon's shield shimmer constantly as Gideon fell.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Boiling-Earth.jpg)
+![](https://i.ormos.uk/21/76/2176a9e8e3fea38a79dc68f67e811860615d970b166a61a6d23a9c34dc1acd56.jpg)
 
 [Boiling Earth](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boiling+Earth) | Art by [Titus Lunter](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -321,7 +321,7 @@ Gideon smiled. "Smart one, that Cosi. Too smart for me, anyway. I'll see you at 
 
 It was only later in the evening, after much alcohol and further deliberation on Gideon's last words, that Noyan Dar's elation turned into a very flat stare.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Prairie-Stream.jpg)
+![](https://i.ormos.uk/d5/82/d582a7ba3f22eb04296c273d35bb76b88173e380f810e606663ec22ea549bb44.jpg)
 
 [Prairie Stream](https://web.archive.org/web/20151021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=401998) | Art by [Adam Paquette](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 

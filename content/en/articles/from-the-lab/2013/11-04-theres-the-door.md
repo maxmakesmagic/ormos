@@ -250,7 +250,7 @@ Cast Hive Mind, then cast Channel the Suns to add one mana of each color to your
 
 After that, you'll need to cast Vedalken Orrery, Mirror of Fate, Cast Through Time, and Door to Nothingness. Here's where things start to get a bit crazy. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftltrio.jpg) 
+![](https://i.ormos.uk/06/74/0674d2a6012848fbde6dfffbd5320529ce0774f697c1d3c1d3515c80688535e6.jpg)
 
   
 

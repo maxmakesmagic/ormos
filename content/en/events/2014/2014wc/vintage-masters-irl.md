@@ -72,7 +72,7 @@ Finally, for ease of play and coverage, every card needed to have the same art a
 
 But with these issues tackled and a card source secured, the *Magic Online* team—remember, *Vintage Masters* is a *Magic Online*-only format—randomly created 100 packs of VMA and sent them, spreadsheet style, to Scott Larabee, Organized Play maestro (not his official title) for assembly. 
 
-![](http://media.wizards.com/2014/events/2014WC/VMA1.JPG)
+![](https://i.ormos.uk/6b/94/6b942935104d855919422e368f6adba823140b9552e9409ce553ef2b3421fe9a.jpg)
 
  *Behold, *Vintage Masters* in real life!* 
 
@@ -86,7 +86,7 @@ That, in turn, led to a couple of very late nights assembling.
 
 "It took two people four hours on two nights to get the whole thing assembled, one pack at a time," Larabee said. "We laid everything out on a conference room table by rarity and alphabetically. Thankfully, it went faster as we got going."
 
-![](http://media.wizards.com/2014/events/2014WC/VMA2.JPG)
+![](https://i.ormos.uk/bb/00/bb0000f8a62d8e8b210085b7d5df19caa84e74ed45f695bbcb2a8b1eb81b57ce.jpg)
 
  *One pack at a time...* 
 

@@ -67,7 +67,7 @@ Playing Vintage from the comfort of one's home had never been an easy task befor
 
 With a mammoth 460 players starting the day with *Magic*'s largest format it made sense to check in with some of the game's greats to ask a simple question: What are you playing in the Vintage Championship, and why?
 
-![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-DukeQQ_sml.jpg)  
+![](https://i.ormos.uk/d3/22/d32249eec34c6a3551b444f8fc016df8b72facaa8226e1e46f7fff37289e1b36.jpg)\
 *Reid Duke was one of the may top-ranked players that took the trip into Philadelphia for a weekend of Eternal Magic.*
 
 **Reid Duke**
@@ -79,7 +79,7 @@ With a mammoth 460 players starting the day with *Magic*'s largest format it mad
   
  “The most common path to victory is to make a bunch of mana, tutor for Yawgmoth's Will, then flashback the tutor for [Tendrils of Agony](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony). My deck is more single-minded and focused. Similar decks might play [Force of Will](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) or [Tinker](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) for [Blightsteel Colossus](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus). My deck is all-in on [Tendrils of Agony](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony). Every card is there to eventually drain you of life.”
 
-![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-CostaQQ_sml.jpg)  
+![](https://i.ormos.uk/cc/a0/cca0107aa36cf5ea2c39833b2a3f3b38f6b6cd2118b13dbf3c39684bd0678166.jpg)\
 *Matt Costa went from the Top 8 of the World Magic Cup Qualifier to competing in the Vintage Championship: A jump from the newest Standard tech to the old cards in Magic.*
 
 **Matt Costa**
@@ -88,7 +88,7 @@ With a mammoth 460 players starting the day with *Magic*'s largest format it mad
 
 How does it compare to the similar decks in the format? “It's pretty similar to any of the Vintage [Delver of Secrets](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets)/[Monastery Mentor](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) tempo decks. The difference is that [Delver of Secrets](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) isn't a particularly good card in Vintage. With the printing of [Young Pyromancer](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) you don't need to use any other win conditions when you have that card.”
 
-![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-RubinQQ_sml.jpg)  
+![](https://i.ormos.uk/63/e9/63e956d2b159a4fd142c9f16361b60890e8e712064f55f4e078a3f34cd372a9d.jpg)\
 *Steve Rubin didn't have Vintage on his mind: He had a World Championship to prepare for (after he made Top 8 of the World Magic Cup Qualifier first).*
 
 **Steve Rubin**
@@ -99,7 +99,7 @@ How does it compare to the similar decks in the format? “It's pretty similar t
 
 Is there anything unique in Rubin's take on [Dredge](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge)? “It's straightforward. I just try to play a more interactive version. It has less business spells and more [Unmake](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unmake), [Leyline of the Void](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void), and [Mental Misstep](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep)s. Other people will play [Fatestitcher](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher)s or [Dread Return](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return)s or Elesh Norn, Grand Cenobite. Most of the games when you're doing your think you're going to win anyway so that's the idea behind the extra interaction.”
 
-![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-DemarsQQ_sml.jpg)  
+![](https://i.ormos.uk/ca/8a/ca8afc88fc6afba9e7fe13d287394ff858ea271fcdbff452f45baaca3ebbd40a.jpg)\
 *Brian Demars was a Grand Prix winner mainstay of the Vintage community.*
 
 **Brian Demars**
@@ -108,7 +108,7 @@ Is there anything unique in Rubin's take on [Dredge](https://web.archive.org/web
 
 “I think Mishra's Workshop is the most powerful archetype, and I think it's the best build for beating other Workshop decks and [Dredge](https://web.archive.org/web/20150823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) decks. It has a cheaper mana cost than the Forgemaster versions – ally our spells costs four or less, mostly two and three so you can play your spells faster. Ravager lets you be more aggressive.”
 
-![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15_ToccoQQ_sml.jpg)  
+![](https://i.ormos.uk/3c/dc/3cdc53392282411f693fbfc2ae7ec06f886bb95ed7731fb7d23a7302620066ce.jpg)\
 *Mark Tocco wasn't a renown professional player, but as the reigning Vintage Champion from 2014 he had a plan to keep his crown.*
 
 **Mark Tocco**

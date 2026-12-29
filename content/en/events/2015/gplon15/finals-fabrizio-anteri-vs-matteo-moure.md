@@ -60,7 +60,7 @@ I asked if they were playing the same decks. "Same base. A few cards different, 
 
 The updated Abzan Aggro list based around [Anafenza, the Foremost](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) and [Hangarback Walker](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) has been the deck of the tournament, so it's fitting that the last two decks standing are versions of this archetype.
 
-![](http://media.wizards.com/2015/events/gplon15/gplon_f_moure.jpg)
+![](https://i.ormos.uk/df/89/df895c10a25a19408aa440c35badd1364290d30e8e778a6bec900a5806530110.jpg)
 
 The first game started off slowly as both players led with come-into-play-tapped lands. This changed on turn three as Anteri dropped [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) and had the three requisite colored mana to bring [Anafenza, the Foremost](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) to the board. He followed with [Hangarback Walker](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker).
 
@@ -84,7 +84,7 @@ And you know the rule with [Siege Rhino](https://web.archive.org/web/20150816000
 
 The board was distinctly lop-sided, and with Moure still two land away from bringing in Elspeth, he was forced to extend the hand.
 
-![](http://media.wizards.com/2015/events/gplon15/gplon_f_anteri.jpg)
+![](https://i.ormos.uk/36/08/360818b87866da6df601a62f45d4a08a6df77a7642de1f5092ab13feb283a306.jpg)
 
 **Fabrizio Anteri 2-0 Matteo Moure**
 

@@ -69,7 +69,7 @@ Frank would give no further explanation, so of course I did as he had said. Hall
 
 I had to admit to the development of a certain curiosity by this point. Thankfully, Jůza didn't leave me hanging any further. Apparently, I had stumbled into a hotly contested debate that was raging among a number of pros during Day 2.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_topstories1.jpg)  
+![](https://i.ormos.uk/7f/cb/7fcbbcc7677252de3003a92ebfa5bb07be978ab4dfe67dddf70c65f6adbc876b.jpg)\
 *Hall of Famer Martin Jůza had a strong opinion on an important topic*
 
 "We were discussing what percentage of players in the tournament know that a second [Approach of the Second Sun](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) still wins the game even if the first one was countered," Jůza explained. "I can't imagine that's more than fifteen percent."
@@ -100,7 +100,7 @@ A huge number of Ramp players had abandoned red in favor of white this weekend, 
 
 "I gave this list to a bunch of friends. Many went X-3 and at least three of us were still live for Top 8 this morning," the Gold pro told me. "I just lost against white Eldrazi. I didn't know the deck and played badly because of it."
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_topstories3.jpg)  
+![](https://i.ormos.uk/9e/67/9e67d9f136847dfa2eb6f14a7368e822e507a6df7138d8f4c2cd855719983651.jpg)\
 *Federico del Basso*
 
 "Green-White Ramp has only one bad matchup: mono-red, and you have a lot of relevant sideboard cards for it. Other than that, you kill Temur, you kill Zombies, you kill control," del Basso raved. "You win the mirror because you can exile [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger), and you can beat Approach with sideboarded [Lost Legacy](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+Legacy). It's a really good deck."
@@ -184,7 +184,7 @@ One of the big stories on Day 1 had been Ramunap Red's return to the pole positi
 
 The above headline, however, refers to Vehicles. After the release of *Hour of Devastation*, Standard's former number one archetype had famously been pushed to the sidelines by the new aggro deck: suddenly Ramunap Red was everywhere and Vehicles hardly played a role in the metagame anymore.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_topstories4.jpg)  
+![](https://i.ormos.uk/7e/9d/7e9d2e5b3c39357290970984e4346d15978a95bb662d8b99b1ae79a0e4c6bc00.jpg)\
 *Leon van der Linden piloted Vehicles all the way to the finals*
 
 This weekend things changed. When I looked at the top tables at the beginning of the day, Vehicles had almost caught up with Ramunap Red in numbers already, and had left Ramunap far behind by the time the quarterfinals came around. In fact, with two copies in the playoffs including one in the finals, one could argue that Vehicles was the real—albeit not literal—winner of the tournament.
@@ -195,7 +195,7 @@ Ramunap Red, meanwhile, failed to place a single player in the Top 11.
 
 When the quarterfinalists gathered in the feature match area for the playoffs, it was time to congratulate four of them on their first Grand Prix Top 8: Andrea Sonzogni, Leon van der Linden, Alain Bardini, and Marius Heuser.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_topstories5.jpg)
+![](https://i.ormos.uk/24/3e/243e440c599c5c0a13cf2c3488a5f72867675f9d7dd99f58601dc274656d5cc9.jpg)
 
 On the other end of the Top 8 bracket stood four seasoned veterans. This, by the way, to be taken literally: the first-timers really only played each other until the finals, as did the repeat performers. For Robin Dolar this was his fifth Grand Prix Top 8, for Simon Nielsen it was his fourth, and the third each for Christian Hauck and Dario Parazzoli.
 
@@ -205,20 +205,20 @@ The dichotomy between the two finalists couldn't have been more pronounced. On o
 
 Waiting for him on the other side of the table: Robin Dolar, seasoned veteran who last reached the Top 8 a couple of years back, running—of course—every control player's current favorite, blue and black with 26 lands and 26 instants.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_topstories6.jpg)  
+![](https://i.ormos.uk/2d/8f/2d8f894917a45a5b394d1b234e6c64701e862809bb7e9a219231f4cf190227fe.jpg)\
 *Leon van der Linden versus Robin Dolar*
 
 Going first should prove key in the matchup and, thanks to his higher finish after the Swiss rounds, Dolar had earned the right to do so. This meant he was able to counter, in order: [Heart of Kiran](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) with [Censor](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Censor), [Scrapheap Scrounger](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) with [Essence Scatter](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter), [Gideon, Ally of Zendikar](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) with another [Censor](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Censor).
 
 Just one lowly [Thraben Inspector](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) had snuck by on turn one. It was eventually joined by [Scrapheap Scrounger](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) returning from the grave, and the two did manage to bring Dolar to 10. But in the meantime van der Linden had had to pass a couple of turns without further action, allowing Dolar to develop his hand with a string of three [Glimmer of Genius](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius).
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_topstories7.jpg)
+![](https://i.ormos.uk/71/02/710238529ded240febd474e6c9f3ac1e5134e3df85e0925885ef2c237d46de69.jpg)
 
 With one [Flaying Tendrils](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils) Dolar dismissed van der Linden's meager offense when he had enough of it. [The Scarab God](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) was summoned. Van der Linden passed once more without play—to a Dolar who had by now nine lands in play plus [Disallow](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disallow), another [Flaying Tendrils](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils), [Grasp of Darkness](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness), and [Torrential Gearhulk](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) in hand. Van der Linden didn't last long.
 
 The second game further underlined the importance of going first. Van der Linden was fast out of the gate with a bunch of creatures and [Aethersphere Harvester](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester). Dolar was forced to cast [Flaying Tendrils](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils), leaving an opening for van der Linden to resolve [Chandra, Torch of Defiance](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance). This game was just as brutal as the first, only much, much faster.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_topstories8.jpg)
+![](https://i.ormos.uk/77/bc/77bcfe63cf4070ed0269b8070ca9973f8ef703c8a54e64d89fc2b660c3525a61.jpg)
 
 So it came down to a third ... with Dolar on the play, with van der Linden taking a mulligan, with Dolar keeping his opening hand of [Fatal Push](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push), [Grasp of Darkness](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness), [Supreme Will](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Will), [The Scarab God](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God), and three lands. If you read this far, you should be able to imagine how this played out.
 
@@ -226,11 +226,11 @@ So it came down to a third ... with Dolar on the play, with van der Linden takin
 
 Being on defense wasn't a role which suited his deck at all. Sure enough, van der Linden's feeble attempts at blocking were quickly put to a stop when Dolar used [Grasp of Darkness](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) and Kalitas's abilities to get rid of both [Heart of Kiran](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) and [Scrapheap Scrounger](https://web.archive.org/web/20170903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), adding another 4 power to his board in the process.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_topstories9.jpg)
+![](https://i.ormos.uk/aa/d4/aad46df3816ff52eecb1e90da416eab228dd5cde75d08ef295569c64b1c8b8d3.jpg)
 
 Over the next couple of turns, Kalitas only accumulated more tokens and counters. Once again, it didn't take long for van der Linden to admit his defeat.
 
 With this epic battle over, Grand Prix Turin 2017 came to a close: a great end to a great tournament and a fine sendoff to this Standard environment at least as far as Grand Prix events were concerned. The rotation wasn't due until the end of the month and the format would still be featured at Nationals all over the world. Judging by what happened here this weekend, definitely something to look forward to!
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_topstories10.jpg)  
+![](https://i.ormos.uk/7f/82/7f82d067daa5cc6f129b9591a3fd6a0a36b975d7159437396838a8126c85d63a.jpg)\
 *Congratulations to Robin Dolar, champion of Grand Prix Turin 2017!*

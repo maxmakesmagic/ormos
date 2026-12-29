@@ -88,7 +88,7 @@ Holy crap. It's ... MULTIPLAYER WEEK!
 
 It feels like every holiday I know, and a few extras I don't celebrate myself, wrapped up into one **Magic** package. Playing with more than one other player is part of the very fabric of my *personal***Magic** identity: I'm really a "[Social Timmy](/en/articles/seriousfun/2009/03-10-the-timmy-manifesto)" at heart, and the players around me are often just as, or more, meaningful than the cards I'm slinging.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf100_lastStand.jpg)  
+![](https://i.ormos.uk/81/fc/81fc0cfd45e3238afe48bdb72644d59c5e03fd89ea956cc4d04bd9bedd8f2e8a.jpg)
 
 Of course, I would venture to state that a vast chunk of **Magic** is played with the go-to rules: one player versus another in a duel to the end. It's [how I spent an entire Saturday](/en/articles/seriousfun/2010/07-13-diary-of-a-prerelease) (and Sunday for those of you who I ran into at the second Prerelease I attended!) playing ***Magic** 2011* Sealed and [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem). It was an absolute blast, even when things didn't go my way, and I'm looking forward to the next big event I can head to.
 
@@ -108,17 +108,17 @@ And none of those ways to play include peculiar deck construction rules—it's j
 
 But what makes multiplayer such a great thing? I'm sure many of you have tried, experienced, or even regularly engaged in playing **Magic** with plenty of players, but have you ever stopped to consider what amazing things happen exactly *because* of that?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf100_socialBanner.jpg)  
+![](https://i.ormos.uk/3f/d4/3fd494cc96a18b39033f47247039fba093b9550ef46d7ec686cf4f578a084143.jpg)
 
 If you have three, five, seven, or any odd number of players, dueling leaves at least one sitting out. Multiplayer games are inclusive of others, opening up opportunities for players to continue playing without waiting. It's an engaging environment where you can meet and greet, hold discussions, and share more since it's multiple minds meeting.
 
 With multiple players can come multiple teammates: while you can certainly collaborate with your friends heading into dueling, it's only the wonderful worlds of Two-Headed Giant, Emperor, and the like that gives you a truly unified game experience with your good chum. Opening twelve packs instead of six (as per the perennial Prerelease standby of Two-headed Giant Sealed) is both fascinating from a "Look at all these new cards!" perspective *and* provides opportunity to explore in new directions. Afraid to try a "different than usual" kind of deck? Let your friend carry the weight of a "normal" build and flex your creative muscle—you'll be surprised at the results that can occur.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf100_packs.jpg)  
+![](https://i.ormos.uk/d6/08/d608f0d39ecd6eac1971fa3012d753b52b63fe2e4a5a904375308df1849f89ed.jpg)
 
 The unique perspectives that only other players can provide is something that's always nice to have! While you can try out new cards and brainstorm ways to use them, I'm confident that your friends will have a few tricks of their own to show you. Everyone sees through a slightly different lens: borrowing your friend's is something that happens naturally with more players.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf100_gameDyanamicsBanner.jpg)  
+![](https://i.ormos.uk/4b/25/4b25c67e0eb029a00f8548a02b71d3039068ab4e8a4d10c31e82b3549a415056.jpg)
 
 When you sit down across from one player there is only one thing they can be: your enemy. Their deck, creatures, spells, and life are all working against you and trying for the same goal as you: to win. While there's fabulous fun in all that grim-sounding description, the dynamics of the game change when there are multiple players.
 
@@ -126,7 +126,7 @@ Other players are probably trying to win, just like you, but unless something se
 
 You can gain allies in the unlikeliest of places: [shifting and unstable teamwork](/en/articles/seriousfun/2009/03-03-politics-as-usual) ("If someone can kill this creature I can get rid of the enchantment.") pop up, unexpected boons can be granted, and the flow of "Your turn, my turn." is replaced by the gaggle of events that may or may not directly impact you.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf100_insurrection.jpg)  
+![](https://i.ormos.uk/38/3d/383da4d3df0d14ee614cadc5542d1306c1bde715bccd67731d74213c3b4b4e52.jpg)
 
 The *politics* of multiplayer are important only inasmuch as you *and your fellow players* want them to be important. There is a lot of ways to slice looking at it, and it's been handled in different ways by Kelly Digges (see the link above), [the Ferrett](/en/articles/seriousfun/2007/10-16-the-rabbit-move), and [Anthony Alongi](/en/articles/seriousfun/2005/04-06-multiplayer-monsters). Even if you adhere to strict neutrality, others may take your action (or inaction, or over-reaction, or thoughtful reaction, or ...) in a different light. That's the nature of politics: perspective is everything.
 
@@ -134,7 +134,7 @@ But politics can extend outside of individual games and be a function of your pl
 
 There are upsides and downsides to the "ban these cards" principles of play groups but, ultimately, it's a reflection of the majority of the group for better or worse. Just be sure to share what your group has done—don't surprise people *already playing a game* with the "banned list" your group cooked up!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf100_utilityBanner.jpg)  
+![](https://i.ormos.uk/5c/64/5c644dfb07c05d08d5807b1788b4aa751274143a7a0479894f7030899cffb94d.jpg)
 
 Cards and decks can "feel" very different in an environment surrounded by more than one deck. Whether it's classical deck styles like White Weenie or modern inventions like "Black-Red-Green Midrange in Standard" (a.k.a. Jund), decks work a little different under the scrutiny of multiple players. For example, you can take one of the following two decks to play free-for-all multiplayer. I hope you like Knights.
 
@@ -255,7 +255,7 @@ Why would you pick the one you do? I would grab Version 2 because I like the ide
 
 Are there other things I could do? Sure—that's the greatest feature of putting tutors into a deck: you can just go get what you want when you want it. Are there other ways to build an aggressive deck for multiplayer? Absolutely—but I like Knights and I want to make use of our new [Knight overlord](https://web.archive.org/web/20100720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+overlord). And, since I'm being so generously honest, I already have a Knight theme deck that I've been hankering to transform into my all-purpose multiplayer deck.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf100_knight.jpg)  
+![](https://i.ormos.uk/a0/d2/a0d2baa69c084455e6ef5663d57f7464b8eb395e84d4afd4661f9ceff4859825.jpg)
 
 Themes you enjoy have a way of trickling into many decks you build.
 
@@ -269,7 +269,7 @@ And I'm always game for more fun.
 
 The Grass Is Always Greener on the Other Side
 
-![](http://media.wizards.com/images/magic/daily/sf/sf100_greener.jpg)  
+![](https://i.ormos.uk/97/be/97be2150d3ef8db9ab07ec44fd1c4a922a93995f0de8f6ccf90c65222c89230c.jpg)
 
 Some of you may not enjoy multiplayer—and, really, that's fine too. You may just dig the fact there's just you, your deck, and your opponent that's in your way. Part of what makes **Magic** so great is the fact that of the hundreds of ways to play, the chances are that there are other players out there who dig the same thing you do.
 

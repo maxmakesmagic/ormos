@@ -78,7 +78,7 @@ render_recovery: []
 ---
 # *Dominaria United* on *MTG Arena* Tomorrow, September 1!
 
-![Dominaria United set logo](https://media.wizards.com/2022/images/daily/en_pzcHKlH4uh.png)
+![Dominaria United set logo](https://i.ormos.uk/c3/14/c314deec8dc0fe777e27ac545717a4d0007f1c49bfaa382e51a44b03dcb6d8a5.png)
 
 The battle for the soul of Dominaria begins on the battlefields of *MTG Arena* tomorrow with the launch of *Dominaria United*! Check out [the latest State of the Game article](/en/articles/mtg-arena/2022/08-31-mtg-arena-state-of-the-game-dominaria-united) for details on what you'll find in *MTG Arena* with the new set and with Standard rotation and Renewal 2022!
 
@@ -88,7 +88,7 @@ There's so much happening tomorrow! Not only is *Dominaria United* launching, bu
 
 # Arena Championship 1 Formats Announced
 
-![](https://media.wizards.com/2022/images/daily/logo_arena_championship_blue_850.jpg)
+![](https://i.ormos.uk/78/65/7865e3dbdbd1432de98fa2b6046dd5322790d8b7ad8a0517504c1089f99de778.jpg)
 
 Details on the upcoming Arena Championship 1 have been announced, including the formats. [Find more information on the Arena Championship 1](https://magic.gg/events/arena-championship-1-information-for-invitees), happening September 24–25!
 

@@ -127,7 +127,7 @@ A smaller or larger version of a prominent card. We've got some examples of scal
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=81979)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=81979)
 
-![](https://media.wizards.com/2019/images/daily/uDWWxEVs9v.png)
+![](https://i.ormos.uk/55/88/5588b52d771b92c3bec84b1883894903989aec9876df7205dbf70157939a49d9.png)
 
 ![Umezawa's Charm](https://media.wizards.com/2019/mh1/en_JlpwW0gXcM.png)
 
@@ -141,7 +141,7 @@ Combining two cards that have an unexpected element in common created some amusi
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=5576)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=5576)
 
-![](https://media.wizards.com/2019/images/daily/uDWWxEVs9v.png)
+![](https://i.ormos.uk/55/88/5588b52d771b92c3bec84b1883894903989aec9876df7205dbf70157939a49d9.png)
 
 ![Serra the Benevolent](https://i.ormos.uk/da/3d/da3dd169d3160be268880207e54eebf9a0f7e5299f752bb59801e7798a943507.png)
 
@@ -151,7 +151,7 @@ Other mash-ups, such as my second preview card, involve keywords or non-keyword 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spiritual+Visit)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritual+Visit)
 
-![](https://media.wizards.com/2019/images/daily/uDWWxEVs9v.png)
+![](https://i.ormos.uk/55/88/5588b52d771b92c3bec84b1883894903989aec9876df7205dbf70157939a49d9.png)
 
 ![Splicer's Skill](https://media.wizards.com/2019/mh1/en_OpV7UHGZbC.png)
 
@@ -165,7 +165,7 @@ My third preview card is an example of a colorshifted card. We took a card that 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=221533)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=221533)
 
-![](https://media.wizards.com/2019/images/daily/uDWWxEVs9v.png)
+![](https://i.ormos.uk/55/88/5588b52d771b92c3bec84b1883894903989aec9876df7205dbf70157939a49d9.png)
 
 ![Generous Gift](https://media.wizards.com/2019/mh1/en_YmKd8LDXha.png)
 
@@ -175,7 +175,7 @@ Some five-card cycles from *Magic*'s history were extended in *Modern Horizons*.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=130574)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=130574)
 
-![](https://media.wizards.com/2019/images/daily/uDWWxEVs9v.png)
+![](https://i.ormos.uk/55/88/5588b52d771b92c3bec84b1883894903989aec9876df7205dbf70157939a49d9.png)
 
 ![](https://media.wizards.com/2019/mh1/en_frMZeESsx5.png)![](https://media.wizards.com/2019/mh1/en_s1uGYO5Nj7.png)![](https://media.wizards.com/2019/mh1/en_eXrKEAKIZp.png)
 
@@ -189,7 +189,7 @@ We took existing *Magic* cards and added a keyword for additional functionality.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=249668)](https://web.archive.org/web/20190523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=249668)
 
-![](https://media.wizards.com/2019/images/daily/uDWWxEVs9v.png)
+![](https://i.ormos.uk/55/88/5588b52d771b92c3bec84b1883894903989aec9876df7205dbf70157939a49d9.png)
 
 ![Changeling Outcast](https://media.wizards.com/2019/mh1/en_6sO2eWgTsf.png)
 

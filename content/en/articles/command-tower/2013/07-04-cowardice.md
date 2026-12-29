@@ -188,7 +188,7 @@ I like [Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wi
   
   
 
-![](http://media.wizards.com/images/magic/daily/ct/ct254_1_3nwjp7xcli.jpg) 
+![](https://i.ormos.uk/01/46/01469a3c083348a54d966dc8cd4d5ecae9aedfe3fe2f579db715fb4ac8f62b26.jpg)
 
 [Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice) | Art by [Scott M. Fischer](https://web.archive.org/web/20130704000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22scott%20m.%20fischer%22])
 
@@ -235,7 +235,7 @@ In short, it's powerful in obvious ways that give blue indirect access to someth
 
 Take, for example, the humble and ancient [Fylamarid](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fylamarid). It's from *Tempest*, a set most of you have never seen. It's also a strange creature that doesn't find many practical uses today. Its ability to make creatures blue is cute since it can't be blocked by blue creatures. But combining its activated ability with Dismiss into Dream turns the humble Squid Beast into the visage of death itself.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct254_3_aokqttajdk.jpg) 
+![](https://i.ormos.uk/5b/28/5b28993575c99cf4e3d86d674b8165146e0286a95b7b1c3211f20cb6293cb83f.jpg)
 
 *I'm going to make you a color you can't refuse.* 
 
@@ -263,7 +263,7 @@ Let's ignore the "obvious" of mana cost. I'm not a believer in the idea that car
 
 Dismiss into Dream is a Commander card because it fills a unique role, and does it in a flavorfully elegant way. Let's look again: 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct254_4_aokqttajdk.jpg) 
+![](https://i.ormos.uk/db/fb/dbfb85a92f2adc6d16051968f10b71116ee85d4f6a00587d91d2cdd2b2118b74.jpg)
 
   
 
@@ -412,7 +412,7 @@ If you're into new cards, then you've probably seen [Vorel of the Hull Clade](ht
 
 This is a sample Vorel deck I found searching online and tweaked to add some ***Magic** 2014* love. Dismiss into Dream doesn't change the goal of the deck, but it does round out a clever way to add removal to an otherwise light-on-stuff-against-opponents setup. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct254_5_ekekpmzjx4.jpg) 
+![](https://i.ormos.uk/7b/8f/7b8f938953930f500533ab078eb763d49b135b333abd2edc6ec99e02c114af53.jpg)
 
 Dismiss into Dream | Art by [Sam Wolfe Connelly](https://web.archive.org/web/20130704000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22sam%20wolfe%20connelly%22])
 
@@ -434,9 +434,9 @@ Join us next week when your previous adventures take center stage. See you then!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/63/32/63329f40b4ec9bc443762265e8ab19a9a9a3f334663ee7949b9d47d704fc8085.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button01_Static.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20140510030402/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2014coreset) 
+![](https://i.ormos.uk/e2/67/e267cb4309b67523d26136c040a9c84772ddbc7efc2bcccaef163f5263a76ac5.jpg) [![](https://i.ormos.uk/af/74/af742e3e2559ac24cfd5c31a4919e2dd979d4529b9eedfba7ef28cdeac761d25.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](https://i.ormos.uk/0e/60/0e600f68496088b48ff98cee8bbe8823927afca66d04f7614342c80d3a1781d4.jpg) ![](https://i.ormos.uk/bb/40/bb40de021b6748aabcd277f4ac997bb999e81525fe569cde1abceeef2ea11960.jpg) ![](https://i.ormos.uk/1c/ba/1cbab1691336e5bc3382524715316a5963c77b920940cc0475783b9c1c16afc3.jpg) [![](https://i.ormos.uk/08/f6/08f6e62c26c24d5bf4a78c0d7e8f7c8bdab40137bde5f836905ebc6d85345ecc.jpg)](https://web.archive.org/web/20140510030402/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2014coreset)
 
   
   
@@ -445,7 +445,7 @@ Join us next week when your previous adventures take center stage. See you then!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

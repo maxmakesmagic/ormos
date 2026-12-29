@@ -62,7 +62,7 @@ Despite none of them actually in possession of 50 Pro Points at the moment, they
 
 Needless to say, there are many others who are present today in their relentless pursuit for the coveted level.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_TransformWatanabe.jpg)  
+![](https://i.ormos.uk/42/a8/42a8f76db1d6ff73f0562b745d8be5cc2be89cab18aa9f2c2e1befff33d5ef23.jpg)\
 *Yuuya Watanabe*
 
 For instance, fourth on the Asia Pacific Pro Point standings is the legendary Yuuya Watanabe. Sitting at 42 points, he needs to pick up at least 5 more in order to maintain his current level. This is somewhat surprising because most people would have assumed the stellar player to have locked it up by now.
@@ -75,7 +75,7 @@ Well, sure. With Watanabe at 8-0, we'll be seeing more of him tomorrow anyway.
 
 1 point behind is fellow Team Cygames teammate, Kentaro Yamamoto. Currently at 6-1 and fighting it out in Round 8, he's also looking for the home run that will put him in a more comfortable position going into Sydney.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_TransformChung.jpg)  
+![](https://i.ormos.uk/fc/12/fc12498d829847711d4930aa36e3ddc9ed47bbc3819c1c7587acc21d7ad31e62.jpg)\
 *Jason Chung*
 
 Moving down the list we've got Jason Chung sitting at 39, with the bulk of his Pro Points coming from a Top 16 finish at Pro Tour *Oath of the Gatewatch*. Due to his geographical location (he's from New Zealand), he hasn't been able to participate in quite as many Grand Prix as he would like.
@@ -90,7 +90,7 @@ Would Chung say that he's transformed as a player ever since he began playing *M
 
 "I feel that I've gotten a lot better over the years, and my recent results is the best reflection of my hard work. I never thought I could become a Platinum pro, and let alone give it a run for a second year running. So yes, I've definitely grown from strength to strength."
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_TransformLee.jpg)  
+![](https://i.ormos.uk/4b/47/4b47837163604dfb7a694a6b3e164c9b54179f98b964cd50a19a2757c76bb15e.jpg)\
 *Lee Shi Tian*
 
 Next in the list is four-time Pro Tour Top 8 competitor, Lee Shi Tian. After an embarrassing, first-in-his-lifetime 0-3 start at Pro Tour *Shadows over Innistrad*, he managed to go 9-1 at the Constructed portion with his trusty Bant Company to end up at 11-5, which was good enough for 10 points.
@@ -113,7 +113,7 @@ Saito explains, "Fabrizio Anteri just won Grand Prix Barcelona, and he overtook 
 
 However, luck was not on his side this weekend, and he was quickly eliminated from contention. After his three byes, he quickly picked up three losses, which ensures that he will not be making the Top 8 this weekend. However, if he manages to rattle off nine straight wins, he could earn three Pro Points to assist him in regaining the lead.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_TransformNakamura.jpg)  
+![](https://i.ormos.uk/cb/9b/cb9b3375c5d38a590a57ce096ae1620dc5dcc531f7277306db9d7cfd01b4478a.jpg)\
 *"Camera shy" Shuhei Nakamura*
 
 On the other hand, Nakamura's going strong and was sighted lurking near the top tables. As we move into the final round of Day 1, let's wish all these aspirants best of luck in the quest for greatness.

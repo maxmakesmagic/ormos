@@ -99,7 +99,7 @@ render_recovery:
 ---
 *Secret Lair* returns to the Commander format with the that doubles down on the flipping fun of double-faced cards (DFCs)—including your commander.
 
-![Archangel Avacyn artwork by Nana Qi for the Secret Lair Drop, From Cute to Brute](https://media.wizards.com/2023/images/daily/trexac3jlmic.jpg) 
+![Archangel Avacyn artwork by Nana Qi for the Secret Lair Drop, From Cute to Brute](https://i.ormos.uk/33/26/3326aab14f602de20f76066893f13000b94eb98215224f376176eb09d247c9be.jpg)
 
 *From Cute to Brute* is a complete*,* 100-card Commander deck ready to rumble with friends and includes five traditional foil double-faced cards featuring front-face artwork by Nana Qi and back-face artwork by GODMACHINE:
 
@@ -289,7 +289,7 @@ Here is a list of all the cards you'll find in the *Secret Lair From Cute to Bru
 
 You can identify reprints by looking for the Planeswalker symbol in the lower-left corner of the card, [similar to *Mystery Booster* cards](/en/articles/feature/2021/06-21-mystery-booster-convention-edition-returns-with-in-store-events) and cards on [*The List*](/en/articles/feature/2023/03-30-whats-new-on-the-list-for-march-of-the-machine):
 
-![Card with Planeswalker symbol in the lower left corner highlighted](https://media.wizards.com/2023/images/daily/list_symbol.png) 
+![Card with Planeswalker symbol in the lower left corner highlighted](https://i.ormos.uk/c2/4d/c24d387c194f18ec73b74c0938ca803642afdf83ad93270a46ee01e0a39f3456.png)
 
 Beyond the five traditional foil double-faced cards shown above, there are 95 non-foil reprints from many *Magic* sets—including 42 double-faced cards and 53 traditional cards.
 

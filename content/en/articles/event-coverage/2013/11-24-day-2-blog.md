@@ -44,7 +44,7 @@ archive_source:
   sha256: 7c9026396a978a400aaad5a5ff740577bee203b51f982bc18b5d9c574c50a1f9
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/opening2.jpg)
+![](https://i.ormos.uk/5a/37/5a378db04c392df9cd59bcc04be0f37b0fd9b6ffa849e32c2445061d70eb1ef2.jpg)
 
 Welcome to Day 2 of Grand Prix Kyoto! It has been just shy of a decade since Team Limited crashed the shores of Japan, and it has been welcomed back with open arms. 578 trios arrived to revel in a fun weekend of team competition, and there were constellations of stars all around the room. From the trio of Mori/Saito/Yasooka to Asahara/Komuro/Kitayama and even Mihara/Bandou/Yamamoto, the biggest names in Japanese Magic are banding together to vie for the title. The two biggest Japanese names in the game today, Shuhei Nakamura and Yuuya Watanabe, have picked up another world traveler, Martin Juza, to make their own run at the title. Standing atop everyone, however, are the foreign invasion force of Mike Hron, Rich Hoaen, and Alexander Hayne, the only trio to end the day yesterday with a perfect 9-0 record.
 
@@ -105,7 +105,7 @@ Today continues the exploration of the new variation on the Team Limited format,
 
 ### If you could add a fourth person here today to your team, who would it be?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/team_watanabe.jpg)
+![](https://i.ormos.uk/13/2c/132c4bc26f61038d8408d63367d851b838320a9c95776fe8cb11fc153fc870be.jpg)
 
   
 *Yuuya Watanabe, Shuhei Nakamura, Martin Juza* 
@@ -118,7 +118,7 @@ Shuhei Nakamura: Shouta Yasooka. He was supposed to be our third player but coul
 
 Martin Juza: Kenji Tsumura. He's fun to be around and a great player. It would be a win-win situation.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r3_team_hoen.jpg)
+![](https://i.ormos.uk/45/f4/45f4fb49aac4adf09ffc14441f91f49eaf3f7b21093e013c6836ad5784c209e4.jpg)
 
   
 *Mike Hron, Alexander Hayne, Rich Hoaen* 
@@ -145,7 +145,7 @@ Rich Hoaen: Kenji. Not close
 
 At the open of the second day of play here at Grand Prix Kyoto, it became quite apparent that it was only a matter of time before we were faced with a match between two of the powerhouse teams in the field. The Day 2 field was just loaded with talent, and we were treated to a showcase for it right off the bat. One of the teams with the biggest spotlight on them coming into this event was the Japanese all-star team of Tomoharu Saito, Katsuhiro Mori, and Shouta Yasooka. Two-thirds of the winning team from Pro Tour Charleston in 2006, Yasooka and Saito picked up former World Champion Katsuhiro Mori to helm their third deck, making them one of the most decorated teams in the entire field.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r10_all.jpg)
+![](https://i.ormos.uk/3a/b9/3ab9003e72843dc1357878082cff4385b45993a3956e521622f4a5cdff7aac5c.jpg)
 
   
 *Yasooka/Mori/Saito vs. Hron/Hayne/Hoaen* 
@@ -158,7 +158,7 @@ Facing them down this round, though, were some additional titans of *Magic* past
 
 This first match featured Hron's incredibly powerful black/green deck against Yasooka's blue/black. Both decks were geared for the long game, giving the edge to Hron's bomb-laden monstrosity. Still, anything can happen in *Magic*, as evidenced by Hron's first-game mulligan. Though he started out behind, he still set the power bar high fairly early. An [Erebos's Emissary](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary) and [Nessian Asp](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) provided a great attacking tandem, but Yasooka's control deck was incredibly prepared. The powerful combination of [Returned Phalanx](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Phalanx) and [Shipwreck Singer](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer) slowed Hron down some, forcing him to make some trades he would likely have wished to avoid. Combined with other good defensive creatures, Yasooka began to piece apart Hron's attackers.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r10_hron.jpg)
+![](https://i.ormos.uk/ae/a2/aea2bf3f8a29fed7e3c0a1e9fd291a803c646712c669a071eccf2c87f10a0d2c.jpg)
 
   
 *Mike Hron* 
@@ -167,7 +167,7 @@ This first match featured Hron's incredibly powerful black/green deck against Ya
 
 With Hron's offense faltering, Yasooka took to the skies with a [Vaporkin](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin), bestowing it with his own [Erebos's Emissary](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary). A [Thassa's Emissary](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Emissary) soon followed, and the [Vaporkin](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) became a lethal threat. The timing of the enchantments was crucial, as Hron had a window to use [Sip of Hemlock](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sip+of+Hemlock) to kill the [Vaporkin](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin), opting instead kill the [Shipwreck Singer](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer), leaving his [Erebos's Emissary](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary) free to attack unhindered. This window came just before the [Thassa's Emissary](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Emissary) hit play, making it absolutely devastating to the now defenseless Hron.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r10_yasooka.jpg)
+![](https://i.ormos.uk/29/30/2930179f3a33bd0669d5e5aded5025169c7e50b60d73245a76409d474340ea4b.jpg)
 
   
 *Shouta Yasooka* 
@@ -180,7 +180,7 @@ The second game didn't fare much better for Hron. Neither player had a tremendou
 
 In this match, featuring Hayne's unconventional blue/red deck, team Triple H had a chance to bounce back. The first game was about as elementary an affair as one could hope for. Hayne's powerful [Stormbreath Dragon](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) made short work of Mori, especially after a [Griptide](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) prevented a [Leafcrown Dryad](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad) from turning any of Mori's creatures into a suitable blocker.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r10_team_hoaen_b.jpg)
+![](https://i.ormos.uk/af/42/af422672e554f991f026a5edfb1081cd86cf9c23ba692e67731633ae4cbe6ec7.jpg)
 
   
 *Alexander Hayne and Rich Hoaen* 
@@ -189,7 +189,7 @@ In this match, featuring Hayne's unconventional blue/red deck, team Triple H had
 
 The second game was quite a bit more involved, with Hayne falling behind early, but managing to keep afloat thanks to a reasonable amount of removal. He eventually found himself his copy of [Stormbreath Dragon](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon), but Mori was prepared with a sideboarded [Shredding Winds](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shredding+Winds) to kill it after a single hit. Still, Hayne was able to turn the corner thanks to a [Nimbus Naiad](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) and a series of enchantments. Mori kept his life total padded with a series of [Nylea's Disciple](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple)s, but that lead was soon erased by Hayne's fliers. When his [Nimbus Naiad](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) picked up a [Purphoros's Emissary](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%27s+Emissary), it created a lethal clock when combined with [Boulderfall](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boulderfall). A timely [Time to Feed](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed) from Mori swung the pendulum back the other way, pushing him out of lethal range by one life and allowing him to drop Hayne to 4. This forced Hayne to use [Boulderfall](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boulderfall) to clear away Saito's board. It looked like Hayne might have a chance to steal this game back, but a [Mistcutter Hydra](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra) for four was lethal, stealing the game right back in exciting fashion.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r10_mori.jpg)
+![](https://i.ormos.uk/89/9d/899d893ad2a09de335a1f2c0d228f53fb1c360d3a3e2cfa742d3cdc20c6ff0b3.jpg)
 
   
 *Katsuhiro Mori* 
@@ -204,7 +204,7 @@ This blue/white mirror match provided the perfect suspenseful end to an otherwis
 
 The key turn in the first part of this match came just after Hoaen had triggered his Ordeal for the final time, padding his life total. He was able to use [Triton Tactics](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) to ambush Saito's lifelinking Rider, turning the tables. He further pressed his advantage with a [Hopeful Eidolon](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) of his own. A [Wavecrash Triton](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) managed to stall things for one brief turn, but Saito didn't have any other way to trigger the Triton, soon succumbing to the massive lifelinking flier.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r10_saito.jpg)
+![](https://i.ormos.uk/12/f6/12f6414336c8003485b73aedd34b4315f331d858cc9fa03105b855a8563ab9f5.jpg)
 
   
 *Tomoharu Saito* 
@@ -235,7 +235,7 @@ Toshiyuki Kadooka has been having success at Japanese *Magic* tournaments for th
 
 Their opponents, Noriyuki Hagiwara, Kento Arita, and Youhei Furuya, three players from Chiba who are known for their performance at the local LMC tournament series. They too rattled off a win after ending yesterday with a 7-2 record.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r11_teamkadooka_teamarita.jpg)
+![](https://i.ormos.uk/54/66/546683c30b3aadda964d3ec5a9d85173fa1a6790010618d057206fe0e7406ba1.jpg)
 
   
 *Kadooka/Endou/Nitta vs. Hagiwara/Arita/Furuya* 
@@ -252,7 +252,7 @@ Game one between Kadooka and Hagiwara began with a quick [Mistcutter Hydra](http
 
 The 5th turn had barely ended in Kadooka and Hagiwara's match when Nitta took an extraordinarily quick game one off of Furuya.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r11_nitta.jpg)
+![](https://i.ormos.uk/93/08/93083512eaddc9c0e0905b0a7dd684e496d1074517097362dc3482fe99f4192c.jpg)
 
   
 *Yuuki Nitta* 
@@ -265,7 +265,7 @@ On the middle matchâ€”the red-white heroic mirror match between Endou and Aritaâ
 
 His opponent, Arita, flooded the board with similar creatures: [Akroan Hoplite](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Hoplite), [Wingsteed Rider](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider), and [Arena Athlete](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena+Athlete). Though, for multiple turns, he did not have anything to target his creatures, it was only a matter of time before Arita overpowered the spell light Endou.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r11_arita.jpg)
+![](https://i.ormos.uk/1d/6b/1d6b655d1a38a7b2af1cf2351345a0f6d41abd5746c41ac0bf54ab507c2f5ff4.jpg)
 
   
 *Kento Arita* 
@@ -278,7 +278,7 @@ Still in game one on Kadooka and Hagiwara's match, it had seemed like Kadooka ha
 
 Kadooka was perfectly content with this trade, however, as he used [March of the Returned](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Returned) to recast his Hythonia and take the first game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r11_kadooka.jpg)
+![](https://i.ormos.uk/83/93/83933825872e7561e99808c0dfce5836ce0cf7f1fdcf47db18b3532b8389ee2f.jpg)
 
   
 *Toshiyuki Kadooka* 
@@ -295,7 +295,7 @@ Furuya was unable to find answers for Nitta's creatures. Though he had an [Annul
 
 At this point both of the remaining matches headed to a third game. In the Endou versus Arita match, the players went back and forth with creatures, but it was a final turn [Lightning Strike](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) that allowed Endou to tie things up.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r11_endo.jpg)
+![](https://i.ormos.uk/2a/e0/2ae05bc7fcafcfcd87c432764092998994f908bee7b736cc8882525340a01cf5.jpg)
 
   
 *Ryouta Endou* 
@@ -330,7 +330,7 @@ Toshiyuki Kadooka, Ryouta Endou, and Yuuki Nitta defeat Noriyuki Hagiwara, Kento
 
 ### What was the greatest Japanese team of all time?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/team_yaso.jpg)
+![](https://i.ormos.uk/af/5d/af5d57803a356d1754809d9b56fa4cf00fbbc6d0c609a8a649bb442a8c00b8fa.jpg)
 
   
 *Katsuhiro Mori, Shouta Yasooka, Tomoharu Saito* 
@@ -343,7 +343,7 @@ Katsuhiro Mori: Easy, PS2 (Katsuhiro Mori, Masahiko Morita, and Masahiro Kuroda)
 
 Tomoharu Saito: Kajiharu 80. We really worked well together; our skills complemented one another's. That being said, it's tough to say, because I'm just so good at team tournaments.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/team_asahara.jpg)
+![](https://i.ormos.uk/c0/3e/c03e12d0ec5cdef528be509139fbeb5d783d8ec8d6b05c901a16594a16c65bfd.jpg)
 
   
 *Akira Asahara, Shu Komuro, Masaya Kitayama* 
@@ -369,7 +369,7 @@ Masaya Kitayama: Kajiharu 80.
 
 ### What has been the most impressive card for you so far this weekend?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r7_team_asahara.jpg)
+![](https://i.ormos.uk/14/f1/14f18f0af7e0e96e186dbc4a3ff967bbec0000790aeb8db02570d00ec9412237.jpg)
 
   
 *Team Ashara/Kitayama/Komuro* 
@@ -401,7 +401,7 @@ Masaya Kitayama: Kajiharu 80.
 
 The last time Rich Hoaen was in the top 8 of a Grand Prix was back in Montreal in 2011. There, he crushed the top 8 draft, defeating current teammate, Alexander Hayne, in the finals. Here in Kyoto, they crushed their first draft against Shouta Yasooka, Tomoharu Saito, and Katsuhiro Mori. Looking for a repeat performance in the finals, Rich sat down to draft.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r10_hoaen.jpg)
+![](https://i.ormos.uk/94/3b/943b4df1a8ff639256aa04f69a3b0f0d77b71937596b64f799a71cf842289374.jpg)
 
   
 *Rich Hoaen* 

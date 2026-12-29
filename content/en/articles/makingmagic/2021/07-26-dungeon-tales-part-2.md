@@ -168,7 +168,7 @@ The reason I bring this story up is because I wanted to stress that sometimes th
 
 Volo is a human adventurer known for his storytelling. His guides on various parts of the world, including the many monsters he's witnessed, have been the subject of numerous D&D books. He's a popular character that we wanted to find a fun design for.
 
-![D&D Volo Covers](https://media.wizards.com/2021/images/daily/Udjwye23sd.png)
+![D&D Volo Covers](https://i.ormos.uk/ed/75/ed75802f259792d7c357ea7a58f93dda1b6af175383ba26cae82440343042b3d.png)
 
 **Volo (version #1)**  
 UW  

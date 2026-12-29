@@ -61,9 +61,9 @@ archive_source:
   sha256: 092dc405b833c86766046611e6f2c7795de567a6790f64669ddfa5c8c4ab2d8a
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/EN_fj23ulqkul.png)
+![](https://i.ormos.uk/8d/44/8d44c1f486dc25ebacaf12802cbca0b781707e165306e19ce90e32b554aab491.png)
 
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/FEAT20150309_a7w0qe6lfk.png)
+![](https://i.ormos.uk/4c/fe/4cfe12841e960dc7ef41c7af2319645209defd97c171c44af6a0bfec5aa04119.png)
 
 **Set Name:** 
 
@@ -174,6 +174,6 @@ Booster Packs, Intro Packs\*, Fat Pack\*, Event Deck\*
 
 (\* Not available in all languages. Not all products available on *Magic Online*)
 
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/FEAT20150309_9ztptahx61.jpg)
+![](https://i.ormos.uk/4a/5d/4a5d7bdbb979399f895ebf7d8060ad5b88c4816da6e047ed90574826a3ab3ed9.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Michael+Komarck%22%5D)

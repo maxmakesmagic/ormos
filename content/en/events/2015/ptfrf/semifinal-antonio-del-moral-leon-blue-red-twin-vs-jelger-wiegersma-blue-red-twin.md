@@ -59,7 +59,7 @@ Across from him sat Antonio Del Moral León, carrying essentially the same deck 
 
 Both players were prepared to find out fighting for the second finals seat.
 
-![](http://media.wizards.com/2015/events/ptfrf/sf2_pantheon.jpg)  
+![](https://i.ormos.uk/4a/a5/4aa52db7aa75719d8390cb6e213a931b4761265a826693b9fd0a9f014e516ff6.jpg)\
 *Jelger Wiegersma's team, the Pantheon, weren't the only spectators cheering for one of this match's competitors. Antonio Del Moral León had a crowd of the Spanish Magic community also roaring for him to press on.*
 
 **The Decks**
@@ -76,7 +76,7 @@ Adding his third land, an Island, Wiegersma passed to Del Moral León who just a
 
 \[sf\_delmoralleon.jpg cap=”Del Moral León wins the land battle, and with a mana advantage, the first game.”\]
 
-![](http://media.wizards.com/2015/events/ptfrf/sf2_leon.jpg)  
+![](https://i.ormos.uk/e5/60/e5606d73797c9667bd558958c2527a991c842de17feb12e9ba21f7453a054011.jpg)\
 *Del Moral León wins the land battle, and with a mana advantage, the first game*
 
 The second game was similar to the first, with Del Moral León using Serum Visions to adjust his hand and both sides of the battlefield filled with lands. Wiegersma was stuck on just two as Del Moral León cast Deceiver Exarch during Wiegersma's upkeep to slow him down down. Wiegersma responded with Remand.
@@ -85,7 +85,7 @@ The jockeying for position had begun.
 
 The extra draw didn't find a land for Wiegersma, who discarded Snapcaster Mage at the end of his turn. Del Moral León cast his copy to flash back Serum Visions. Wiegersma hit his third land on the next turn and opted to keep his mana available for Vendilion Clique at the end of Del Moral León's turn: three Deceiver Exarchs, two copies of Spall Snare, Dispel, and Ancient Grudge were in Del Moral León's hand.
 
-![](http://media.wizards.com/2015/events/ptfrf/sf2_wiegersma.jpg)  
+![](https://i.ormos.uk/10/a6/10a6d9de8066be126722226849f4309bb4e0b51689e6c57476ada8dc601c3932.jpg)\
 *The many faces of Wiegersma*
 
 Wiegersma chose to leave everything there and Del Moral León pressed his advantage. Casting Deceiever Exarch at the beginning of Wiegersma's next upkeep, it took Mana Leak and Spell Pierce (for Del Moral León's Spell Snare) to stop the creature from resolving. Del Moral León just waiting until the next turn to try again with a second.
@@ -102,7 +102,7 @@ Wiegersma extended his hand. "Good luck in the finals."
 
 Del Moral León shook the hand and breathed a heavy sigh as the Spanish contingent of the viewing gallery roared. It was time to take the fight to the finals.
 
-![](http://media.wizards.com/2015/events/ptfrf/sf2_handshake.jpg)
+![](https://i.ormos.uk/56/17/56170d5510d3783843546727aaffdf4ee5aee848887c951ace5e5e0f5788fc4a.jpg)
 
 **Antonio Del Moral León defeats Jelger Wiegersma 2-0 and advances to the finals!**
 

@@ -93,12 +93,12 @@ In the pro play coverage game we deal in Top 8 performances when discussing a pl
 
 And yet to get onto the Hall of Fame ballot no Top 8 finishes are needed. Players become eligible when at least ten years have passed since their first Pro Tour appearance and they have accumulated 100 lifetime Pro Points. Of course, they do hand out Pro Points for finishes outside of the Top 8—and for doing well in Grand Prix, Nationals, and World Team Championships too—and as it turns out there are more than a few players who are either Hall of Fame–eligible or will be when their career reaches the ten-year mark.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_hof.jpg)  
+![](https://i.ormos.uk/97/a1/97a1dd5e30d3ca9fce3014e706d81d7122ddf63d8a65fcbb3bb89a07ed123034.jpg)
 
 "The best player without a Pro Tour Top 8" is always a popular topic and one that has come up several times in the past two weeks in the wake of some strong finishes by players contending for that title. You can make the argument in a lot of different ways, but the easiest way to cull a list is to go down the lifetime Pro Points page and take everyone with 100 points or more who does not have a Top 8 and start there.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_chart1.jpg)  
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_noah1.jpg)
+![](https://i.ormos.uk/14/48/144885e3c472f2268a70bbd744efae22c9a747d407d04e24b6dbd7b46d5e1e49.jpg)\
+![](https://i.ormos.uk/c8/62/c862f013a671a19ca2a33ebd3fac034223faac4c18367c62f281270079bbc4dd.jpg)
 
 The five players with asterisks all added a chunk of points to their lifetime totals since the start of the season with three of them finishing in the Top 32 of Pro Tour Paris. Noah Boeken is an old-school **Magic** Pro who went on to become an international poker star. He got an invite to Pro Tour Amsterdam, which he parlayed into a Top 16 finish and an invite to Pro Tour Paris—and yet another Top 16 finish.
 
@@ -182,13 +182,13 @@ With such close calls in his last two Pro Tours I wondered if Noah felt the pres
 
 Noah was hoping he would be able to figure out a way to play at Pro Tour Nagoya. His Top 50 finish earned him another invite, and he is getting close to be back on the gravy train after all these years.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_noah2.jpg)  
+![](https://i.ormos.uk/c3/26/c32659a64de194fca21a7ba236673594fe3f8ddc3b99873895f1879cdcfea063.jpg)
 
 With experience going back to the mid-nineties I asked Noah to compare the pro players from the old school to the current crop of players who were home-schooled on **Magic Online**.
 
 "Honestly before I came back I thought it would be super-hard nowadays, but it's kind of similar to back in the day. You have like ten or twenty superstars, then a big pack of people that can do real well, and then the rest of the pack that has a smaller chance of doing real well," assessed Boeken. "MTGO is great, of course, to practice but having 'live experience' is also nice, and in the end **Magic** is still the same game as sixteen years ago—you still both start at 20 life!"
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_adam1.jpg)
+![](https://i.ormos.uk/b0/d1/b0d1cccaeb8ca3c70551bf440b118db30b87213934c2cadc86474062b26f6943.jpg)
 
 Another player in the Top 16 of Pro Tour Paris was Adam Yurchick. Adam is one of a small handful of players currently Hall of Fame eligible for the 2014 ballot with 123 lifetime points. That total could easily be much higher if not for falling outside the [PT Hollywood](https://web.archive.org/web/20110225000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthol08/welcome) Top 8 by mere decimal points.
 
@@ -202,7 +202,7 @@ With six years of Pro Tour experience under his belt, Adam was unfazed by the th
 
 "Finishes outside the Top 8, but in the money, are the bread and butter of a pro's year," said Adam. "These give the pro points and money that keep a player going and are critical for the end-of-the-year totals."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_adam2.jpg)  
+![](https://i.ormos.uk/1c/19/1c19abd3ead21e2ee4179b6fa35837c644f75c354a73d8258406c8d7c6aa5795.jpg)
 
 Instead he was taking a cold hard look at his game and thinking about how he could use his prep time more efficiently.
 
@@ -297,7 +297,7 @@ Instead he was taking a cold hard look at his game and thinking about how he cou
 
 "I'd least like to play against Paulo Vitor Damo da Rosa," said Adam, when asked who he would least like to play against with a Pro Tour Top 8 on the line. "He's simply the best, especially when it really matters. Nassif is probably second, although that would be a fun match. I would say Saito, Yuuya, or Shuuhei, but I've assembled quite a good record against Japanese pros and I think I have a good handle on their game. I also enjoy playing against them the most."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_sam1b.jpg)
+![](https://i.ormos.uk/07/f5/07f52cbd68db7befe3e1156ad135a0925f944f3bc320279bbf83b7370e64d6c4.jpg)
 
 Another player with a strong showing in Paris was Sam Black. It seems like only yesterday that Sam was preying on the public events during the [World Championships](https://web.archive.org/web/20110225000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtgevent/worlds07/welcome) in New York City—[winning a car](https://web.archive.org/web/20110225000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/vroom), among other prizes. A year later he was part of the winning US national team at [Worlds in Memphis](/en/events/2008/worlds08/malin-team-usa-crowned-kings-of-magic) and he has been a fixture on the Pro Tour ever since. Sam has picked up a triple-digit point total in just three full seasons of playing on the Tour.
 
@@ -378,7 +378,7 @@ I asked each player that I spoke with about who they would least like to face in
 
 One of the players often seen spending time with Sam Black at events is [Grand Prix Denver](/en/events/2011/gpden11/vidugiris-victorious-in-denver) winner Gaudenis Vidugiris. Gaudenis is one of only two players already eligible for Hall of Fame induction in the 2016 Class of the Pro Tour Hall of Fame and can be found at the top tables of seemingly every Pro Tour.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_g1.jpg)  
+![](https://i.ormos.uk/67/7d/677df3afcee5b9c0e3018ffb1ea3d75562e715054085984b940299871229ca0f.jpg)
 
 "In San Juan, Amsterdam, and San Diego I had a really good Constructed decks," said Gaudenis of his close calls at the Pro Tour Top 8, "but went 2-4, 3-3, and 2-4 in drafts, and finished 13th, 26th, and 28th, respectively, and finished 18th in Honolulu despite losing two 75-card mirrors." (Interestingly, although he's been let down by 40-card decks at the Pro Tour, with his win in Denver, Gaudenis has now won two Limited GPs.)
 
@@ -386,7 +386,7 @@ For Gaudenis, strong money finishes are what allow him to keep at the Pro Tour w
 
 "They are huge in that they keep you going both monetarily and confidence-wise," explained the Pro Tour mainstay. "You end up paying for your trip and feeling like maybe next time you will actually get there, which makes the next trip sound a lot more appealing."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_paul1.jpg)
+![](https://i.ormos.uk/b3/84/b384cfcf4e774f62178687688a97608712baecc28721fe7d07378c471d4683f1.jpg)
 
 The inspiration for this column came when I was watching Gaudenis square off against Sam Black's Memphis teammate Paul Cheon in the semifinals of Grand Prix Denver. Cheon was once the constant travel companion of Luis Scott-Vargas, and at the end of 2008 the two players seemed poised to conquer the world, with Luis winning [Pro Tour Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion) and Paul winning the Teams portion of Worlds (along with Sam Black and Michael Jacob). Paul retired from the game almost immediately after Worlds in Memphis but went out as one of the most exciting players in the game—and he showed everyone that he still knew his way around the red zone in Denver this weekend.
 
@@ -394,7 +394,7 @@ The inspiration for this column came when I was watching Gaudenis square off aga
 
 "Going into the 2008 season, I had my eyes set on Top 8ing a Pro Tour, but unfortunately I could not get there," said Cheon when asked if he feels there is something missing in regards to his **Magic** career. "Fortunately, LSV managed to win a Pro Tour that year and just to see him get there was one of the happiest and most memorable Pro Tour moments of my life."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw131_paul2.jpg)  
+![](https://i.ormos.uk/ba/df/badfd371600b2177b7ac7351cdd669345bea482161cd6a6bb8d08329d6cf38f3.jpg)
 
 "A Top 8 would be nice, though, and I even get the occasional jabs where I work since almost everybody there has at least one Pro Tour Top 8 to their name," laughed Cheon. who works with the likes of Jelger Wiegersma and Marco Blume.
 

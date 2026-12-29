@@ -78,7 +78,7 @@ You can do a Rochester with any boosters you like, but this is the Silver Showca
 
 Over the summer celebrations around the world, we've seen players as far apart as Las Vegas, Singapore, Barcelona, São Paulo, and Chiba get their hands on some of the most iconic cards in history. These astonishing artifacts—sometimes actual artifacts—have thrown up incredible moments that continue to add to the rich lore of 25 years of competitive play. There's no telling what those special packs will hold on Thursday.
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180730_Emerald.jpg)
+![](https://i.ormos.uk/27/4e/274ec8d6c9b2201f69cc5417f9ef0c738d9d58c8845147673d4532cd9353b5b4.jpg)
 
 A [Mox Emerald](https://web.archive.org/web/20180730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Emerald) was but one of the many treasures opened in the Grand Prix Las Vegas *Beta* draft.
 
@@ -114,7 +114,7 @@ In the middle seat of our trios, it's Modern. A format that's more volatile than
 
 Seat three is for Standard, the most up to date—and least explored—of our three formats. [Goblin Chainwhirler](https://web.archive.org/web/20180730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) is still a major part of Standard, but with Grixis Midrange, Mono-Green Stompy, Black-Green Constrictor, Paradoxical Outcome, Esper Control, and White-Blue Gift decks, amongst many others, Standard is set to have its own charms alongside its more illustrious and historic formats.
 
-![Paradoxical Outcome](http://media.wizards.com/2016/images/daily/c4rd4r7_lfhX5IQHKX.jpg)
+![Paradoxical Outcome](https://i.ormos.uk/e9/ab/e9abd3502ab82553e635e4c6aa345da7a60068c4616f23066a156524883cbf63.jpg)
 
 [Paradoxical Outcome](https://web.archive.org/web/20180730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradoxical+Outcome) | Art by: [Nils Hamm](https://web.archive.org/web/20180730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BNils%5D+%5BHamm%5D)
 

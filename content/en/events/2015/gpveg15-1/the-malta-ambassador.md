@@ -56,7 +56,7 @@ With all the travelers here at Grand Prix Vegas, there are some who pack up, and
 
 Adrian Camilleri understands the camaraderie and teaching aspects of *Magic* well. In addition to being one of those souls who flew here on his own, he has a distinction—he is the only attendee from his entire country. Camilleri hails from Malta, a tiny island nation in the Mediterranean Sea. If you feel like you’ve read about the country recently, it’s because Malta made *Magic* news not too long ago. The isle of 400,000 was recently added to the World *Magic* Cup.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Camilleri.jpg)
+![](https://i.ormos.uk/d2/4e/d24e9c85455ca60e03fd5dd62ceaeffeb5ccfd4efa4d20ced08b162cee4cb73a.jpg)
 
 I did an Aaron Sorkin–walk-and-talk with Camilleri through the tournament hall, discussing what brought him here, what he loves about *Magic*, and just about everything in between. And I learned about some *Magic*-al things happening on the beaches of Malta.
 
@@ -66,7 +66,7 @@ As with some travelers, Camilleri strategically set up a business trip to the Un
 
 “Basically whoever finishes with the most Planeswalker Points at the end of this month will be the captain.” He said the everyone in the Malta *Magic* community has been clamoring to get the edge. But Camilleri’s plan is different. Instead of going to the 1,200 miles to Utrecht, he instead went the 6,500 miles to Las Vegas instead.  Why? Because it’s there, of course.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Camilleri-1.jpg)
+![](https://i.ormos.uk/8c/29/8c29706e55dbe4ec4a65e11f9116b44499839601b678fe5e1bcaead354e60075.jpg)
 
 “I’m not in it to be team captain; I’m in it for the bragging rights. *I* went to Vegas!” He continued, “It’s Vegas. How could you *not* come?!” He was bubbling with excitement as we weaved through the convention halls, passing by a cosplay Avacyn, endless vendor booths, and *Magic* players telling their friends about their wonderful and terrible Sealed pools.
 
@@ -74,7 +74,7 @@ Camilleri finished his business trip, started gaming, and hasn’t stopped. His 
 
 Back in Malta, he had been teaching his son the game to help him with math, and it was going swimmingly. “He’s the top of his class in math!” Camilleri said and flashed another smile. But then a funny thing happened that changed his role in Malta *Magic* from personal to more communal.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Camilleri-2.jpg)
+![](https://i.ormos.uk/5c/c4/5cc46572a64cb6702cd7284ff4274657676debaf0deff75fe5c21f7a5bdb748c.jpg)
 
 While playing with his son on the beach—“because that’s what you do in the Mediterranean,” he said—another child approached them and inquired about the game. Camilleri and his son explained the game and built him a deck. It had worked so well for his son, Adrian thought “Why not?” He kept the deck mono-colored and straight forward, and though he warned that the game was complex, learning it was a snap.
 
@@ -82,7 +82,7 @@ Camilleri then found himself talking to the parents about the educational benefi
 
 One thing led to another, and now on weekends, parents drop children off at his house and he hosts *Magic* weekends. Ranging in ages from 8 to 13, kids come from all over to start the next generation of *Magic* players in Malta. Now with a World *Magic* Cup team, Malta *Magic* has a strong interest in introducing the game to the next generation. The kids game all day, and make those same friendships that we’ve all held on to for years and years.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/Camilleri-3.jpg)
+![](https://i.ormos.uk/2b/f9/2bf998b320290a00086978cc9547f34fb78d18f6764a82c9c257cc4f5f250a96.jpg)
 
 This role wasn’t something Adrian Camilleri expected, but he loves his newfound place in the game. Just as *Magic* helped to educate and bond with his son, he’s been using the game to the same effect for more families in Malta. “I’m the guy who has all the kids. Hm. That sounds weird out loud.“  Not only does it benefit the kids, but there are also some side benefits. “It gives the parents a free day when they need one. They really enjoy that.” Camilleri laughed.
 

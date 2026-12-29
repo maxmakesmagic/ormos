@@ -115,7 +115,7 @@ We've discussed the "land" side of Lumbering Falls, but what about the "creature
 
 In many games, creature lands are relatively simple to play with. You treat them as a normal land in the early game, until you've played out all the spells in your hand. Then, once you reach the late stages of the game and no longer need to spend all of your mana every turn, you can start attacking!
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_r9j80UOmUt.jpg)
+![](https://i.ormos.uk/a3/c7/a3c7a59a31cf6f6a9c838163284c1f00b0f7836e7a26582016271b4febba8024.jpg)
 
 Lumbering Falls | Art by [Titus Lunter](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Titus+Lunter%22%5D)
 

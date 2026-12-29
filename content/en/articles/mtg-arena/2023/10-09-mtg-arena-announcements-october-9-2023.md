@@ -75,7 +75,7 @@ render_recovery: []
 
 ## Congratulations to the Arena Championship 4 Winner Shinya Saito!
 
-![Winner of Arena Championship 4: Shinya Saito](https://media.wizards.com/2023/images/daily/fethobupho7a.jpg) 
+![Winner of Arena Championship 4: Shinya Saito](https://i.ormos.uk/90/0f/900f741e77404b3344354f397d2f6347ce56d91c61e9b5b1ecaae461ef8949e0.jpg)
 
 This past weekend, top *MTG Arena* players assembled to challenge one another to determine the winner of [Arena Championship 4](https://www.magic.gg/events/arena-championship-4). Shinya battled to the top with an Izzet (blue/red) Wizards deck to claim the title of champion in the final round facing Bassel Nasri.
 
@@ -83,13 +83,13 @@ Just reaching the Arena Championship is a major accomplishment, so a big [congra
 
 ## *Alchemy: Eldraine* Out Tomorrow!
 
-![A transluscent fairy with Alchemy: Eldrain available October 10 in text](https://media.wizards.com/2023/images/daily/5ewrizecomu3.jpg) 
+![A transluscent fairy with Alchemy: Eldrain available October 10 in text](https://i.ormos.uk/ee/c5/eec579ace4fe4b2187bb141968a102c58544eef6b5d462e382e1dade54a7f01d.jpg)
 
 More cards arrive tomorrow for Alchemy and Historic players with the release of *Alchemy: Eldraine*! There are 30 digital-only cards in the new set with mechanics you only find in *MTG Arena*, like perpetuate, seek, and others. Take a look at all of the cards in the [*Alchemy: Eldraine* Card Image Gallery](/en/articles/mtg-arena/2023/10-09-alchemy-eldraine-card-image-gallery).
 
 ## *Alchemy: Eldraine* Premier Draft October 10–16
 
-![Stylized black wolf above little pigs with the text, Alchemy Limited October 10–16](https://media.wizards.com/2023/images/daily/event_woe_premier_alchemy.jpg) 
+![Stylized black wolf above little pigs with the text, Alchemy Limited October 10–16](https://i.ormos.uk/91/0a/910a9a5fca8f165204d6e7ed00d6e802ecebdbf0ea6c6343d077637c0ed6a9d7.jpg)
 
 With *Alchemy: Eldraine* coming out tomorrow, you can put the new set through its paces and [climb the October rankings](#rankedseason) with the *Alchemy: Eldraine* Premier Draft that starts on Tuesday, October 10, and runs until Monday, October 16.
 
@@ -112,7 +112,7 @@ The One Ring was too efficient at effectively winning the game with its sheer am
 
 ## In-Store *Wilds of Eldraine* Promos
 
-[![](https://media.wizards.com/2023/images/daily/promo_instore_woe.jpg)](https://web.archive.org/web/20231009000000/https://magic.wizards.com/en/products/wilds-of-eldraine#promo) 
+[![](https://i.ormos.uk/25/93/2593b730e8eb918c983c2058546daae4244644babf34cc805a6baadb3eace0c6.jpg)](https://web.archive.org/web/20231009000000/https://magic.wizards.com/en/products/wilds-of-eldraine#promo)
 
 [Pick up promo versions of anime borderless versions of Pyroblast and Ice Out](https://web.archive.org/web/20231009000000/https://magic.wizards.com/en/products/wilds-of-eldraine#promo) from your [local game store](https://web.archive.org/web/20231009000000/https://locator.wizards.com/)! Beginning today and while supplies last, if you spend $50 (or your region's currency equivalent) or more on *Magic: The Gathering* sealed products at the store, you can get one of these promo pairs illustrated by Takuma Ebisu!
 
@@ -132,11 +132,11 @@ The limit is one pair per customer, per day; however, you may return on a separa
 
 Check the *MTG Arena* Store tomorrow for new cosmetics to make October a spook-fun season! Look for these *The Evil Dead* and *The Princess Bride* treats:
 
-![The Princess Bride sleeves in MTG Arena](https://media.wizards.com/2023/images/daily/cosmetics_princess_bride.jpg) ![The Evil Dead sleeves in MTG Arena](https://media.wizards.com/2023/images/daily/cosmetics_evil_dead.jpg) 
+![The Princess Bride sleeves in MTG Arena](https://i.ormos.uk/d6/0e/d60e49369350ce137c4e0b5269c0d345afab8fc5129c260736423c38daff142c.jpg) ![The Evil Dead sleeves in MTG Arena](https://i.ormos.uk/a1/70/a1705d296a557685a02aa0ec1b67f509ed089aa3f9998101f395f0d0ac20d8c3.jpg)
 
 ## Begin Your *Magic* Ascension This Weekend
 
-[![Sinister rats with the text, Skitter to victory, Standard Bo1, October 14, Bo3 October 20](https://media.wizards.com/2023/images/daily/event_2023_oct_play-in.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![Sinister rats with the text, Skitter to victory, Standard Bo1, October 14, Bo3 October 20](https://i.ormos.uk/0c/03/0c03b37ab47d622b3d3c3d6abce1b63ab3bcd09b766ce3b32a0e3299c2cea003.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 Another *MTG Arena* player has ascended to become latest Arena Championship winner. Now, it's time to start the search for the next champion—and it could be you.
 
@@ -227,9 +227,9 @@ The October 2023 Ranked Season begins September 30 at 12:05 p.m. PT and ends Oct
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 
-![Glass Casket card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_glass_casket.png) 
+![Glass Casket card style](https://i.ormos.uk/ac/32/ac325de47f1feff5c0c107c4ae7c397ceeb7550f754ea6548da2e53378f1dd6e.png)
 
-![Bramble Familiar card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_bramble_familiar.png) 
+![Bramble Familiar card style](https://i.ormos.uk/a1/88/a188dfff167d28b6a24e2862285f9fcff5f7e8618f07605bbfa3788d08474006.png)
 
 * * *
 

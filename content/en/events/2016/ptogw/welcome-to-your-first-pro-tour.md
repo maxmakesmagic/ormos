@@ -62,7 +62,7 @@ Welcome to the big leagues.
 
 "My hands were shaking as I counted out the cards in the first pack," the 29-year-old Iowa native admitted. "I'm sitting in a pool full of Hall of Famers and I can't even lay out my pack. That's a pretty difficult start."
 
-**![](http://media.wizards.com/2016/events/ptogw/firstpt_faley.jpg)**  
+**![](https://i.ormos.uk/67/37/6737a8361135c5f0011237783fad75539361c33aa98438a3887e1e7c6658d115.jpg)**\
 *It's safe to say that Pro Tour newcomer Lewk Faley's first draft pod was just a little stacked.*
 
 Things didn't get any easier from there, as Faley found himself paired against the kind of line-up row rarely seen even at a Pro Tour.
@@ -87,7 +87,7 @@ Faley was one of 127 players to compete at *Magic's* biggest stage for the first
 
 Ryan Kurz—another Pro Tour first-timer—wasn't even alive back then. The 19-year-old picked up *Magic* with the release of *Magic 2015* and hadn't ever drafted until last week. What he did do was learn the Modern format well and qualify via the Regional Pro Tour Qualifier system in order to make his professional debut this weekend in Atlanta.
 
-**![](http://media.wizards.com/2016/events/ptogw/firstpt_kurz.jpg)**  
+**![](https://i.ormos.uk/0e/7c/0e7c3d09e533a512c714f3485de53ff10ce3c33a317c8371585ad391056f29d7.jpg)**\
 *Ryan Kurz may not have been at* Magic *for long, but he's learned fast enough to make his Pro Tour debut this weekend in Atlanta.*
 
 "This experience has made me realize I want more," said Kurz, who won't advance to Day Two but said he learned more in a day at the Pro Tour than he imagined possible. "They really don't call it the Pro Tour for nothing—I played against Brian Kibler and \[24th-ranked and Pro Tour *Dragons of Tarkir* champion\] Martin Dang."

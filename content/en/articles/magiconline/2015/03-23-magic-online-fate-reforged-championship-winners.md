@@ -70,7 +70,7 @@ render_recovery:
 ---
 Reforging one's fate isn't always about time traveling and saving an extinct species. Maybe you're trying to eat more greens. Perhaps you want to learn a new word every day. Maybe you want to become so good at *Fate Reforged* that one day your name will be memorialized within a cool old scroll.
 
-![](http://media.wizards.com/2015/mtgo/3-17-2015_scroll.png)
+![](https://i.ormos.uk/97/db/97dbc43f72b97a13ee90fc2e91665ff784e371d070ac141f8eafcaf5c21fe5fe.png)
 
 [Scroll of the Masters](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+of+the+Masters) | Art by [Lake Hurwitz](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake%20Hurwitz%22%5d)
 
@@ -86,13 +86,13 @@ The final match came down to pokerswizard versus lapiso in the *Fate Reforged* [
 
 **lapiso**
 
-![](http://media.wizards.com/2015/mtgo/White_Mana.png)![](http://media.wizards.com/2015/mtgo/Blue_Mana.png)![](http://media.wizards.com/2015/mtgo/Black_Mana.png)![](http://media.wizards.com/2015/mtgo/Red_Mana.png)
+![](https://i.ormos.uk/6c/83/6c83c569b09d9b6f5dc41a080a44c382caf02eab1d35a70989907f9189e2d46f.png)![](https://i.ormos.uk/e5/64/e564614f938f0dc5fe56d435ba603d49f68a3bf7ecac79dfeec3cd9a680089e6.png)![](https://i.ormos.uk/8b/34/8b34bf87d15c73991c17948e1da5a95e7003d2830154bc0a640894c93e2456b1.png)![](https://i.ormos.uk/81/92/8192e493ed328bcfa4fdde3189b1cbb0733ac7a03eda7eca7df2ae703cb4f07a.png)
 
 **vs.**
 
 **pokerswizard**
 
-![](http://media.wizards.com/2015/mtgo/Blue_Mana.png)![](http://media.wizards.com/2015/mtgo/Black_Mana.png)
+![](https://i.ormos.uk/e5/64/e564614f938f0dc5fe56d435ba603d49f68a3bf7ecac79dfeec3cd9a680089e6.png)![](https://i.ormos.uk/8b/34/8b34bf87d15c73991c17948e1da5a95e7003d2830154bc0a640894c93e2456b1.png)
 
 * * *
 
@@ -106,35 +106,35 @@ Will lapiso be able to overwhelm his opponent early on for the victory, as is th
 
 The game was off to a rough start for lapiso. The first four turns held nothing for but lands, meanwhile, pokerswizard's [Jeskai Elder](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Elder) was able to get through for several unblocked attacks, stacking up card advantage all the while.
 
-![](http://media.wizards.com/2015/mtgo/limited_match_1_turn_4_cropped.png)
+![](https://i.ormos.uk/6e/55/6e5522fff434257e4ec06031c6627c4be8d566dbab883c40fef8ca7515a81c56.png)
 
 On turn five, lapiso started the turn off by playing a fifth land and a first creature, [Ankle Shanker](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ankle+Shanker). Five turns of nothing to play is always a bummer but, of all the five-drops to come along, [Ankle Shanker](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ankle+Shanker) was a good one. Unfortunately for lapiso, pokerswizard had a [Throttle](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle) tucked away in case something came along to threaten the [Jeskai Elder](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Elder) and manifest creature.
 
-![](http://media.wizards.com/2015/mtgo/limited_match_1_turn_5_cropped.png)
+![](https://i.ormos.uk/ae/c3/aec36c3337a449b60f4228ce593be402a9d0c00af85c36984cfa1c0b334f039e.png)
 
 Another attack from [Jeskai Elder](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Elder) brought pokerswizard's hand up to eight. At the end of pokerswizard's turn, [Bloodsoaked Champion](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion) was discarded to bring pokerswizard's hand down to seven—a crafty move since pokerswizard could just cast it from the graveyard with its raid ability the next turn.
 
 With nothing to play but a [Jeskai Banner](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Banner), lapiso passed the turn. Pokerswizard attacked with [Jeskai Elder](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Elder) and the manifest creature then cast [Bloodsoaked Champion](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion) from the graveyard with raid and [Write into Being](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Write+into+Being). Seemingly out of steam, lapiso was forced to concede the first match
 
-![](http://media.wizards.com/2015/mtgo/limited_match_1_turn_6_cropped.png)
+![](https://i.ormos.uk/5a/e7/5ae7a05a7564f9bf1033064e87462422b500039685c4c5f3a683dad1dd209411.png)
 
 **Game Two**
 
 Game two didn't start off much better for lapiso. Dealing with mana issues, lapiso passed turns three and four, forced to discard [Ankle Shanker](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ankle+Shanker) with no lands to play it in sight. Meanwhile, pokerswizard cast a [Hooded Assassin](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Assassin) on turn three and a [Sultai Skullkeeper](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Skullkeeper) on turn four, milling two Swamps with its ability.
 
-![](http://media.wizards.com/2015/mtgo/limited_match_2_turn_4_cropped.png)
+![](https://i.ormos.uk/13/ed/13ed84b0d9f14aa9392f5c6814e9b4228a69d804b1e0954abff264ba661e9f30.png)
 
 Attempting to carve away at pokerswizard's growing forces, lapiso cast [Bathe in Dragonfire](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Dragonfire), targeting pokerswizard's [Krumar Bond-kin](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krumar+Bond-kin), then attacked with a morph creature on the following turn, trading with pokerswizard's manifest creature. Comboing off the attack, lapiso cast [Mardu Heart-Piercer](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Heart-Piercer), triggering its raid ability to deal two damage to the [Sultai Skullkeeper](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Skullkeeper).
 
-![](http://media.wizards.com/2015/mtgo/limited_match_2_turn_7_cropped.png)
+![](https://i.ormos.uk/0e/00/0e004876f632a971f29b4a83577ced13ef3b0f55d79c6988f3ef10ba7a5005c5.png)
 
 The tide seemed to be turning in lapiso's favor. Pokerswizard cast [Throttle](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle) on the [Mardu Heart-Piercer](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Heart-Piercer), but lapiso cast [Master of Pearls](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Pearls) on the next turn, a good match against the one-toughness [Hooded Assassin](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Assassin) pokerswizard controlled. Pokerswizard cast [Mindscour Dragon](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindscour+Dragon) only to have lapiso use a [Mardu Charm](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm) to destroy it. Normally, [Mindscour Dragon](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindscour+Dragon) would be a great target for a [Mardu Charm](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm), but it seems that the dragon was simply a decoy for a more dangerous Dragon.
 
-![](http://media.wizards.com/2015/mtgo/limited_match_2_turn_9_cropped.png)
+![](https://i.ormos.uk/c1/a0/c1a0d156d4691d82426b730f0ec68c2e687f124dcdd17733ad9aba5296128ed6.png)
 
 On the next turn, pokerswizard cast [Silumgar, the Drifting Death](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death). With no answer to the legendary Dragon, lapiso conceded the game.
 
-![](http://media.wizards.com/2015/mtgo/limited_match_2_turn_10.png)
+![](https://i.ormos.uk/65/7f/657f8fea69ebfc53084b1347f9c53ca1332cd69a6f2cc09fdf96171eb7da1e7e.png)
 
 Congratulations to
 
@@ -238,13 +238,13 @@ Check out pokerswizard's winning decklist below. For a look at how the *Fate Ref
 
 **im2g00t4ubarn**
 
-![](http://media.wizards.com/2015/mtgo/White_Mana.png)![](http://media.wizards.com/2015/mtgo/Green_Mana.png)
+![](https://i.ormos.uk/6c/83/6c83c569b09d9b6f5dc41a080a44c382caf02eab1d35a70989907f9189e2d46f.png)![](https://i.ormos.uk/90/99/9099bfedcec160740b50e0c65b486c5d449389c327cab509666c1978da11f6f7.png)
 
 **vs.**
 
 **madchild**
 
-![](http://media.wizards.com/2015/mtgo/White_Mana.png)![](http://media.wizards.com/2015/mtgo/Blue_Mana.png)![](http://media.wizards.com/2015/mtgo/Red_Mana.png)
+![](https://i.ormos.uk/6c/83/6c83c569b09d9b6f5dc41a080a44c382caf02eab1d35a70989907f9189e2d46f.png)![](https://i.ormos.uk/e5/64/e564614f938f0dc5fe56d435ba603d49f68a3bf7ecac79dfeec3cd9a680089e6.png)![](https://i.ormos.uk/81/92/8192e493ed328bcfa4fdde3189b1cbb0733ac7a03eda7eca7df2ae703cb4f07a.png)
 
 * * *
 
@@ -258,49 +258,49 @@ The Standard Championship Finals promised to be a good match with two very diffe
 
 Both players started out game one on the right track. By turn four, madchild had two [Seeker of the Way](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way)s on the field and had used a [Wild Slash](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash) to take out [Voyaging Satyr](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), a key part of im2g00t4ubarn's mana-ramp. Even without the [Voyaging Satyr](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), im2g00t4ubarn still had a [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) and three devotion to green with the newly-played [Genesis Hydra](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra).
 
-![](http://media.wizards.com/2015/mtgo/standard_match_1_end_turn_3.png)
+![](https://i.ormos.uk/ac/46/ac46744d466d720daec4b203d90c0d37f6ff05dfd84fecf3eb497cd647a957a6.png)
 
 By the end of turn five, it seemed like madchild had enough of a lead to win the rest of the game. Even at a 28-life deficit, im2g00t4ubarn began to gain ground. A turn-seven [Courser of Kruphix](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), combined with [Mastery of the Unseen](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen), allowed im2g00t4ubarn to gain significant chunks of life back through careful play.
 
-![](http://media.wizards.com/2015/mtgo/standard_match_1_end_turn_5.png)
+![](https://i.ormos.uk/f0/ae/f0ae09a4a6fd16f0fca90e3641d01eed92a860537207af945f95142f355b6ee3.png)
 
 With im2g00t4ubarn's life total so low, madchild was on the attack. Madchild swung in with both [Seeker of the Way](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), which were blocked by im2g00t4ubarn's [Fleecemane Lion](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and [Genesis Hydra](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra). Madchild had anticipated this, and cast [Lightning Strike](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) on im2g00t4ubarn's [Elvish Mystic](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), triggering prowess to trade the two [Seeker of the Way](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) for [Genesis Hydra](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) and [Fleecemane Lion](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion).
 
-![](http://media.wizards.com/2015/mtgo/standard_match_1_turn_8_cropped.png)
+![](https://i.ormos.uk/15/22/15220818f8ea76a30aaa21a84f7100a752419d4e56f1754e5fa5f6b63d157ad3.png)
 
 After the dust cleared, madchild played [Mantis Rider](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), hoping to fly over for the remaining points of damage needed to win the game, which was up to 9 from a low of 4 thanks to im2g00t4ubarn's [Courser of Kruphix](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Mastery of the Unseen](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen). Unfortunately for madchild, im2g00t4ubarn flipped a previously manifested [Polukranos, World Eater](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater), with plenty of land and Green Devotion for it to become monstrous on the next turn.
 
-![](http://media.wizards.com/2015/mtgo/standard_match_1_turn_9_cropped.png)
+![](https://i.ormos.uk/7e/d0/7ed0275c929b8f97841102804ee3cf2ff88a088bd72b0a7e708ffffea4925c93.png)
 
 [Polukranos, World Eater](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) became monstrous and targeted [Mantis Rider](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) with its ability, destroying it. It only took a few swings at madchild's empty field and huge life total to bring the two players even. With Green Devotion in full swing, madchild conceded.
 
-![](http://media.wizards.com/2015/mtgo/standard_match_1_end_turn_11.png)
+![](https://i.ormos.uk/af/4c/af4c242c65868b4f06d1a06d3c6bebe0c12b2febd6567f0a8465a8f6bef0c102.png)
 
 **Game Two**
 
 In game two, it looked as if madchild had mana, but no creatures to play with it. Lands dropped onto the field but, with no creatures to attack or block, madchild was forced to burn and exile the key pieces out of im2g00t4ubarn's mana ramp. Madchild was able to [Wild Slash](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash) im2g00t4ubarn's turn-one [Elvish Mystic](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic)…
 
-![](http://media.wizards.com/2015/mtgo/standard_match_2_turn_2_cropped.png)
+![](https://i.ormos.uk/a6/1c/a61c2da67178d36adffc9afa507f50c88d5a1c1460c44a94ba685ad5c6263c49.png)
 
 …[Lightning Strike](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) another [Elvish Mystic](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), the only available target with the 4 toughness [Courser of Kruphix](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and the Hexproof [Sylvan Caryatid](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) on the field…
 
-![](http://media.wizards.com/2015/mtgo/standard_match_2_turn_4_cropped.png)
+![](https://i.ormos.uk/1d/ea/1dea6da8a9168c155d5b394d5ab96e4963c04b52040bedc3921c6f73d6e16087.png)
 
 …take a [Valorous Stance](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) to destroy the potentially enormous [Arbor Colossus](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus)…
 
-![](http://media.wizards.com/2015/mtgo/standard_match_2_turn_5_cropped.png)
+![](https://i.ormos.uk/27/98/279896b96be57d7b247f4bc723acec6d36ddbe7ad37a81bdb83bf72a6feb6a57.png)
 
 …use [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker)'s -3 ability to deal 4 damage to the [Courser of Kruphix](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix)…
 
-![](http://media.wizards.com/2015/mtgo/standard_match_2_turn_6_cropped.png)
+![](https://i.ormos.uk/dd/19/dd198e14f0cfca7c2d67aef392c8b208a88ccff42eb368a3099446bc5269f88c.png)
 
 …and, finally, [Erase](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erase) im2g00t4ubarn's [Mastery of the Unseen](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen).
 
-![](http://media.wizards.com/2015/mtgo/standard_match_2_turn_7_cropped.png)
+![](https://i.ormos.uk/68/4f/684f15e1648e36d5d0ff54b0da2e0f2c323db09b1447807655f5d494ed196006.png)
 
 Out of ways to slow im2g00t4ubarn's deck, and with a huge force of green and manifest creatures on the board, madchild conceded the game.
 
-![](http://media.wizards.com/2015/mtgo/standard_match_2_end_turn_8.png)
+![](https://i.ormos.uk/8c/6f/8c6f1da467d6209645de76ede59988f6ceff7cd1a54b63483e713acce3a04abc.png)
 
 Congratulations to
 

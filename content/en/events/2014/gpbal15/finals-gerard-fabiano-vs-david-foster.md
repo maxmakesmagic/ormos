@@ -60,7 +60,7 @@ Fabiano, already a two-time Grand Prix champion, was trying to add a third troph
 
 Fabiano kept his opening seven, while Foster mulliganed first to six, and then to five, before finally keeping. The game started out slowly. Foster managed to summon a steady stream of threats given that he started with a two-card deficit, but Fabiano, for the time being, had all the answers. Foster's [Heir of the Wilds](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) suffered a [Debilitating Injury](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury), and [Anafenza, the Foremost](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) was [Throttle](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle)d. 
 
-![](http://media.wizards.com/2014/events/gpbal15/finals-foster.jpg)
+![](https://i.ormos.uk/36/15/36158b18e7de04305c0cb82e990cb0bf833b443888f6ba8b6d26eb80066dd369.jpg)
 
  *Foster attempts to scratch out an improbably victory following a mulligan to five.* 
 

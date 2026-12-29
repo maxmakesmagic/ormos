@@ -61,7 +61,7 @@ render_recovery:
 ---
 A whopping 2,566 players had made their way to London this weekend for the first chance to play Kaladesh Limited at the premier level. After nine rounds of Sealed Deck, eight of them stood towering above the rest with pristine records of 9-0.
 
-![](http://media.wizards.com/2016/events/gplon16/u_9-0_Prokopovic.jpg)
+![](https://i.ormos.uk/4d/29/4d29a3c7d8a1805a771cb235fcfed555415df541b49a07470e50b1f1617b112c.jpg)
 
 The first one to cross the finish line was Marek Prokopovic, originally from Slovakia, currently living in Guiltford, England. The 36-year-old crushed all opposition with what he described as: "Red-White Aggro. Very aggro.
 
@@ -128,7 +128,7 @@ The first one to cross the finish line was Marek Prokopovic, originally from Slo
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gplon16/u_9-0_Kocsis.jpg)
+![](https://i.ormos.uk/62/b0/62b0548e7d1b107b3ef555521b9f4de49e895e021e86d4558120d8bab13ca15d.jpg)
 
 Gabor Kocsis never made it to 9-0 at a Grand Prix before, but the 34-year-old from Budapest was no stranger to success at the highest level. Said Kocsis, "My best result was coming second at the 2013 World Magic Cup with Team Hungary, and the year before we finished in the Top 4."
 
@@ -195,7 +195,7 @@ Kocsis's deck was white-black featuring lots of fabricate. When asked about his 
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gplon16/u_9-0_santos.jpg)
+![](https://i.ormos.uk/3a/89/3a89c695a42361756aee0dfc4aba038fce2dca91a6939f1d0e68b38f59f1c938.jpg)
 
 For Bernardo Santos, hailing from Lisbon, Portugal, this was only the fourth Grand Prix he ever played in. Nevertheless, he too had a high-profile finish on his résumé already, qualifying for this year's Magic Online Championship.
 
@@ -264,7 +264,7 @@ The 23-year-old had a particularly sweet story to share about his tournament so 
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gplon16/u_9-0_brown.jpg)
+![](https://i.ormos.uk/2f/b5/2fb5221cee464d45e7a01668e8caddb5ff62f33302ea8a3d603fbc5ffcceb4b4.jpg)
 
 Matt Brown from Chelmsford, England, got to 9-0 with a deck he described as: "Green-Black … Energy, I guess you'd call it. The best card was Noxious Gearhulk, closely followed by Longtusk Cub."
 
@@ -331,7 +331,7 @@ His best result at a Grand Prix so far had been going 11-3-1 at Grand Prix Manch
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gplon16/u_9-0_Zavadzkis.jpg)
+![](https://i.ormos.uk/36/bd/36bde2713bf0f9f0c79718e9ba17216cf064579d134aeea75a8ded92e929e567.jpg)
 
 For Lithuanian Domantos Zavadzkis, originally from Šiauliai, now living in Vilnius, this was his second Limited Grand Prix. "I only went 5-4 before, back in Theros Limited. I made it to Day 2 at Grand Prix Prague, after one bye and two losses, by winning six matches straight. And I somehow always manage to get ninth on tiebreakers at World Magic Cup Qualifiers," he listed as his main accomplishments.
 
@@ -393,7 +393,7 @@ For Lithuanian Domantos Zavadzkis, originally from Šiauliai, now living in Viln
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gplon16/u_9-0_danz.jpg)
+![](https://i.ormos.uk/a4/f2/a4f265814d4a7167537102d747e90fa32d2c19311ded2db1608ce636b0ff1e02.jpg)
 
 Jonathan Danz, a German living in Vienna, Austria, had come close to an undefeated Day 1 run at previous Grand Prix but had always fallen short of it so far. The 27-year-old had finished 27th at Grand Prix Rimini, had also qualified for Pro Tour Eldritch Moon via a Regional PTQ and lost in the finals of a WMCQ this year. Now it was time for some actual winning, as he proved with his 9-0 record today.
 
@@ -465,7 +465,7 @@ Most helpful with that had been his Demon of Dark Schemes which he listed as the
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gplon16/u_9-0_brewer.jpg)
+![](https://i.ormos.uk/a7/a9/a7a934e1bd80967f479fbce678b8ed4935044daa98dc10dc2a16489e0ebf7d69.jpg)
 
 When asked for his most notable finish so far Andrew Brewer of Lincoln, England, said, "I, err, made Top 50 at Pro Tour Return to Ravnica. That was the best one. Not much else though."
 
@@ -538,7 +538,7 @@ The 25-year-old didn't got to 9-0 on the back of powerful rares. "I just played 
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gplon16/u_9-0_delbasso.jpg)
+![](https://i.ormos.uk/22/4d/224ddda56c887faaeeb9e9cfdc60b5547e11bfdad74747ad6678d857f4521399.jpg)
 
 Italy's Federico Del Basso could already look back on two Grand Prix Top 8s, including a quarterfinal finish at Grand Prix Stockholm earlier this year. Now he was back for, well, thirds.
 
@@ -612,7 +612,7 @@ His deck's highlight had been Angel of Invention, the highlight of his tournamen
 
 Congratulations to Domantas Zavadzkis, Matt Brown, Gabor Kocsis, Marek Prokopovic, Jonathan Danz, Bernardo Santos, pictured below left to right, as well as Andrew Brewer and Federico Del Basso who sadly weren't available when the group photo was taken:
 
-![](http://media.wizards.com/2016/events/gplon16/u_9-0.jpg)
+![](https://i.ormos.uk/9e/62/9e62f6d66834a4d37bc06f9a0a0d84c38e83a9b81cd652823e59944a3f0b5286.jpg)
 
  
 

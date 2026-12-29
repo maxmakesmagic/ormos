@@ -69,7 +69,7 @@ Game 1
 
 Mengucci brought quick beats with [Swordwise Centaur](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swordwise+Centaur), [Leafcrown Dryad](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad), and [Cast into Darkness](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+into+Darkness). Wafo-Tapa tried to stall the board with [Snake of the Golden Grove](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+of+the+Golden+Grove), but was forced to trade away his 7/7 when Mengucci bestowed [Baleful Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon). Wafo-Tapa's [Nessian Game Warden](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Game+Warden) eventually did stop the bleeding, but not indefinitely. Mengucci made further inroads with [Doomwake Giant](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant), [Servant of Tymaret](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+Tymaret), and finally [Archetype of Finality](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archetype+of+Finality).
 
-![](http://media.wizards.com/2014/events/gpmil14/fm6_mengucci.jpg)
+![](https://i.ormos.uk/a8/66/a866e4f3b1cdabb5c6b33b2583fea20b49163172a14757a403b85da1b7a8efb1.jpg)
 
 *Andrea Mengucci*
 

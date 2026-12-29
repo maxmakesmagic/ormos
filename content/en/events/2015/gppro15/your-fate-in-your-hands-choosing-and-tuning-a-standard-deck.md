@@ -65,7 +65,7 @@ With the Standard ground constantly quivering under their feet, players coming i
 
 I sat down with two Standard masters, who have taken opposite approaches to an unstable Standard, to get their takes.
 
-![](http://media.wizards.com/2015/events/gppro15/gpprov15_nelson.jpg)  
+![](https://i.ormos.uk/0a/f2/0af2074bf64a2e55d65f990a701b4164b464142033cfab98effbc9938df88020.jpg)\
 *Coming into Providence, No. 10 Brad Nelson tried to figure out how to next-level opponents who would be gunning for Green Devotion.*
 
 No. 10-ranked Brad Nelson is known for his innovation and willingness to try new strategies when he thinks he has a read on how the metagame is breaking. His approach to deck selection “comes from a school of thought that you should move to what is well-positioned and not be afraid to change things up.”
@@ -89,7 +89,7 @@ The expected popularity of the Devotion archetype also meant that Abzan Control 
 
 “Usually decks like Jeskai have to worry about cannibalizing themselves, but since there is no other Jeskai right now, I can build a 75-card deck while ignoring the mirror,” he said. That frees up slots for cards like [Mastery of the Unseen](https://web.archive.org/web/20150620000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen), which can come in against the expected glut of Esper Dragons decks. While Esper can be difficult for Jeskai to beat in Game 1, the luxury having extra sideboard space allowed him to tune his deck to shore up the match-up in Games 2 and 3.
 
-![](http://media.wizards.com/2015/events/gppro15/gpprov15_sullivan.jpg)  
+![](https://i.ormos.uk/bc/81/bc81a40b20b32f98528c9b836f947a3a90c8e76c7fa602727ab53f990c41bcda.jpg)\
 *Pro Tour Dragons of Tarkir Semifinalist Adrian Sullivan stayed true to his trusty Blue-Black Control deck in Providence.*
 
 Where Nelson has tried to bob and weave his way through this shifting Standard format, another player, Adrian Sullivan, has taken the opposite approach. Sullivan has yet again sleeved up Blue-Black Control for Grand Prix Providence, a strategy he has turned to since time immemorial (or at least throughout this Standard season).

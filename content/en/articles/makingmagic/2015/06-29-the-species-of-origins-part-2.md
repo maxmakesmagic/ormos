@@ -265,7 +265,7 @@ Once the archetypes were chosen it was still early in the process. The team then
 
 All sets have a focal point, but some have more attention drawn to them than others. The design team had figured out how to do double-faced Planeswalkers with the pre-igniting side being a legendary creature and the transformed side being a Planeswalker. In one cycle, they had captured the essence of the set, displaying the moment each Planeswalker's spark ignited—where each of our five heroes became a Planeswalker. Shawn had also made sure to get buyoff from all the interested parties to make sure we could make the double-faced Planeswalkers. Once that was done, all that remained was to actually design them.
 
-![](http://media.wizards.com/2015/images/daily/MM20150629_LilianaBoth.jpg)
+![](https://i.ormos.uk/e3/b5/e3b5a43386d4ee02d3984f9a1c4a7fd864075d4790883fe08a8c6457ce5fdd23.jpg)
 
 Liliana, Heretical Healer / Liliana, Defiant Necromancer | Art by [Karla Ortiz](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla%20Ortiz%22%5d)
 
@@ -279,7 +279,7 @@ The important work the design team did with this cycle was setting up the model 
 
 As I talked about last time, these two mechanics had a bunch of restrictions put on them. To recap: They had to be core-set appropriate—they had to be flavorful and not too complex. They also had to play into the themes of the set—growth and progression. Finally, one needed to be a mechanic that went mostly, if not all, on creatures and one that went mostly, if not all, on instants and sorceries.
 
-![](http://media.wizards.com/2015/images/daily/MM20150629_Kindle.jpg)
+![](https://i.ormos.uk/81/a0/81a0955ee9a18f287d079250e1c3756e3a1665a26e299c64e0054babf4dff08d.jpg)
 
 [Kindle](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindle) | Art by [Donato Giancola](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Donato%20Giancola%22%5d)
 
@@ -336,7 +336,7 @@ Make a fun core set
 
 I'll list these last two goals together as they are connected. While *Magic Origins* may be a core set-plus, it's still a core set. And the design team had to work hard to make it everything the players would expect out of a core set. Reprints proved a little trickier than normal because of the desire to not use cards whose art clearly indicated a world other than one of the ten. (There are a few that come from sets based on other worlds, but none with defining qualities in their art that definitively put them there.)
 
-![](http://media.wizards.com/2015/images/daily/MM20150629_teryfughiygdsiuyfkjsdnfjk.jpg)
+![](https://i.ormos.uk/67/01/670107b0454b5332bd31f508514127b167d39785f816cac87c4d022d6767e119.jpg)
 
 Art by [Jung Park](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung%20Park%22%5d)
 
@@ -356,7 +356,7 @@ Click here to meet Thopter Spy Network.
 
 And that, in two chock-full articles, is the story of the design of *Magic Origins*. I heartily urge you to go to the [Prerelease](/en/articles/event-coverage/undated/prerelease-events-types-events) and play the set, but I also recommend, if you haven't, to [read all the origin stories](/en/articles/magic-story/2015/06-03-magic-origins-a-new-era). These five characters are going to be very important, so we want to make sure you're all up to date on who they are, where they came from, and the issues each deal with as those things will prove important in the story to come.
 
-![](http://media.wizards.com/2015/images/daily/card4rt_nrnx79twrl.jpg)
+![](https://i.ormos.uk/d8/69/d86944866df557d761d2c1b1b09b9c33b26a1f140f6f82b86a7f1686d3bc8651.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase%20Stone%22%5d)
 

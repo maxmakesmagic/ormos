@@ -92,7 +92,7 @@ How deep do you want to go? Do you want to stick on the surface and do the obvio
 
 Well, then I have the card for you.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/d09bq2szko_1.jpg)
+![](https://i.ormos.uk/db/59/db5987d18b0f2320f2460eea9a4fc5a4e14f6c65af16b9bd146aff7b8e2dd030.jpg)
 
 Art by [Mike Sass](https://web.archive.org/web/20140415000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22mike%20sass%22%5D) 
 
@@ -197,7 +197,7 @@ You probably still want to have a somewhat aggressive shell—but you have a lot
 
 So, what can you do besides [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+the+Sun+God)? Well, how about [Curse of the Swine](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+the+Swine)? For ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), you can turn any number of creatures into 2/2s. You could target your opponent's creatures, perhaps, and downgrade them all—maybe even comboing it with [Illness in the Ranks](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illness+in+the+Ranks) to devastate the board—but I'm sure we can do far more sinister things. What about reasons to target your own creatures and your opponent's creatures? 
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/d09bq2szko_piggies.jpg)
+![](https://i.ormos.uk/6c/4a/6c4a79c17884227114eb604d4e40ed476bd9734a01a114c22924afa6e27db4f6.jpg)
 
 [Master Biomancer](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Biomancer) and [Zameck Guildmage](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zameck+Guildmage) give you a pretty good reason to want to upgrade everything else you have into Boars—they'll be huge! Cast a [Master of Waves](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) and it looks like your opponent's going to kill it? How about you turn them all into Boars!
 

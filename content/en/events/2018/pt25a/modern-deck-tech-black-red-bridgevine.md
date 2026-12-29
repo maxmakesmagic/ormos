@@ -58,7 +58,7 @@ The card has floated in and out of Modern, with some attempts at recreating the 
 
 Until now.
 
-![](http://media.wizards.com/2018/events/pt25a/pt25a-bridgevine.jpg)  
+![](https://i.ormos.uk/71/cd/71cd027065943c58384ccc84b367bbbf122cc7971b1a24cc09130224ba536e4f.jpg)\
 *While the above battlefield doesn't have the hallmark [Vengevine](https://web.archive.org/web/20180805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine), it does feature one-half of the "Bridgevine" deck's power in action, as Bridge From Below still powers out crazy early turns.*
 
 Jacob Nagro has found success with perhaps the most innovative of all. His Black-Red Bridge list took his team all the way through the end of day, and it offered a take on the deck that goes even further than other teams who also discovered the strategy on *Magic Online.*

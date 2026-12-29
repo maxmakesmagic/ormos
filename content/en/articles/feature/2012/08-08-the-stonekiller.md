@@ -109,7 +109,7 @@ It was true, her fingers were curled like claws. Try as she might, Lia couldn't 
 
 Lia dug her toes into the sandy riverbank and stared hard at the sparkling river. Today was the first time her parents let her play by herself near the water. Her father and older brother were just over the rise in the field, but she couldn't see them, so she *felt* alone. Lia stared at the pebble. *Make the green-eyed girl disappear*. Instead, there was a popping noise, and the pebble crumbled on her knuckle. Despite herself, Lia smiled as the green dust swirled away in the warm summer breeze.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_plains.jpg)  
+![](https://i.ormos.uk/fc/11/fc117b2199838a6f43650d40bf45ea29451145ec240ac8c22068e82fa94dccea.jpg)
 
 Unfortunately, she didn't have the power to make the girl disappear. She could make rocks crumble, and that was it. Mages were rare in her village, and none of the other children had any casting abilities. Her mother said it was a gift. Lia wasn't sure; it wasn't like the world needed any more dust. But her mother insisted she was special. *All great mages started somewhere, and pebbles are as fine a place as any*.
 
@@ -117,17 +117,17 @@ The village was about a mile away from Lia's family farm, and her mother was ten
 
 Lia was too young to remember the hellish years of torment and war that followed the merging of Alara, but she often wished she could have seen the castle in its glory days. All that was left was its high tower and the four corners of its outer wall. The elders said they were blessed because the village was in a region that was much like the old Bant. Only the southern horizon had changed during the upheaval. An unnatural mountain range had clawed its way out of the earth and forever blocked passage to the sea.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_shard_convergence.jpg)  
+![](https://i.ormos.uk/8d/10/8d10a625dbc7d22a8a5c8f5362ac1a16d67582f73d6934591a404db453f59466.jpg)
 
 *Bant had been a vast realm. A beautiful land of floating castles, seas of lush grass, and the bluest skies you can imagine.* Lia loved the elders' stories about old Bant, especially about brave knights fighting hordes of undead monsters. Suddenly, she resolved not to waste any more time thinking about the green-eyed girl. Instead, she leaped to her feet and searched for sticks, which could serve as Grixis hordes. With a fistful of twigs, Lia recited the story in her mind: *It was a crisp autumn day when Eos Castle was besieged by creatures too horrible to imagine.*
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_giltspire_avenger.jpg)  
+![](https://i.ormos.uk/5b/c0/5bc0ca635e2c3f4aa212a669dd5ca0c8d11e7b1bef13409b56913f8440042863.jpg)
 
 Lia mounded up sand for a castle, and then smashed it with her fist. The stick hordes poured into the courtyard! *They broke through the wall!Knight Aran fought valiantly atop his horse!* She was just about to unleash the ballista when something moved in one of the trees on the other side of the river. The sunlight glinting off the water made her squint, but she glimpsed someone perched on a tree branch, hidden among the leaves. Just then, a gust of wind rattled the branches, and Lia saw her watcher. Its body was covered in spotted fur. Pointed ears stuck up from its head, and its face was more animal than human.
 
 "Mami!" Lia screamed, even though her mother was far away. When Lia looked back, the creature was gone.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_bant_panorama.jpg)  
+![](https://i.ormos.uk/fd/b5/fdb58b875b85afd7a4160594ecf0b6681345cc4f14cb9b05e1e7016a89303bb1.jpg)
 
 Usually, Lia's family ate together and then told stories until bedtime. But two of the village hunters were missing, and her father and brother joined a search party. Lia ate her stew alone on the little stool by the iron stove while her mother comforted the young wife of one of the missing hunters.
 
@@ -139,7 +139,7 @@ Lia knew better than to interrupt, although she desperately wanted to tell someo
 
 Her mother noticed Lia was watching them and motioned her over. As the firelight danced across the rafters, her mother slipped an arm around Lia and pulled her close.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_noble_hierarch.jpg)  
+![](https://i.ormos.uk/fe/ee/feee070e21ef084576fd7e0f12513550a59ab9f6d4d7173433755805ce811c28.jpg)
 
 "Did you have fun by the river today?" her mother asked. "It was such a pretty day."
 
@@ -155,13 +155,13 @@ The next morning, her father's eyes were sunken with tiredness. He hugged Lia an
 
 At mid-day, Lia's mother sent her outside after she promised not to wander beyond the shadow of the cottage. But she grew tired of playing by herself under the eaves and decided to run circles around the house. *The eagle flew over Eos Castle*...With her arms outstretched like wings, Lia ran around the corner and bashed into something. She stumbled backward and was caught by strong hands. As a dark bag fell across her eyes, she glimpsed a cat-like face. They'd been waiting for her behind the cottage, where there were no windows or doors, and no one to see her disappear.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_qasali_ambusher.jpg)  
+![](https://i.ormos.uk/4d/73/4d73b3893fc254ec03f3ad09bc40b8f67a10792c32b9b1a719c1b50c0d569baf.jpg)
 
 That night, the demon came to the village.
 
 He came while the hunters' wives were weeping for their husbands. He came while Lia's parents frantically searched for their daughter. Just as the crimson sun disappeared behind the unnatural mountains, the demon seemed to materialize in the starry sky. His presence immediately afflicted the villagers. They became weak and ill and fell to their knees. A ring of black-clad servants encircled the village, and as the noose closed around them, none had the strength to raise their hands in defense.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_servant_of_nerfarox.jpg)  
+![](https://i.ormos.uk/56/b8/56b8a1da76a3259356654b8b3bfd2caf9f34a006527ec08038164645494971cc.jpg)
 
 By morning, a sickly wind blew through the open door of Lia's cottage, which was as empty as the rest of the village.
 
@@ -169,7 +169,7 @@ The Sculptor surveyed his work with a critical eye. To the uninitiated, it must 
 
 It was early morning, the servants still in their cages. Seventeen minutes until sunrise, and then the supervisors would have them working again. But for a few precious moments, the world was wonderfully peaceful. The hum of locusts in the trees on the ridges that surrounded the worksite was the loudest sound. For once there was no screaming, no wailing, no scraping of bloody meat off bone.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_cathartic_adept.jpg)  
+![](https://i.ormos.uk/c8/7a/c87a5f17ac2e5f5e97e51978f7ba7a6763bf16604c831d5f5191dc52a6d4fd8e.jpg)
 
 His worksite had once been a massive *Matca* arena where Nayan humans fought for sport. Everything in Alara had a former life. Even him. He had crafted bodies from etherium in Esper before he realized his work had been a perverted lie. The Sculptor sighed, angry at his misspent youth. Now, he was an old man, but at least the master had given him a purpose, a reason to keep on living.
 
@@ -179,7 +179,7 @@ The Sculptor counted the rungs as he climbed. Seventy-six steps, and he was at t
 
 Ninety-two. The number of knife strokes to skin a behemoth.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_beacon_behemoth.jpg)  
+![](https://i.ormos.uk/5f/eb/5feb07a4a2f871aebe27125d551dcb616aea9f26e677ffcc9c523185298d40c2.jpg)
 
 Feeling very kingly, Sculptor eased himself onto the walkway, which creaked and shifted under his weight. It was constructed from the bones of a hellkite the master had slaughtered in the high peaks. The dragon's beautiful corpse had moved the Sculptor to tears. Indeed, it was the seed of inspiration for the entire project. Etherium had no life inside of it. But bone? Bone was imbued with blood and power—energy he would harness for his master.
 
@@ -187,7 +187,7 @@ The servants had carried the skeleton down precarious mountain paths. Once insta
 
 One-hundred twelve. Number of total hands needed to move the hellkite's corpse. Three fingers lost.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur207_predator_dragon.jpg)  
+![](https://i.ormos.uk/44/d8/44d82991112f7b73f28ba649a117ba2519e85cd4a3a5ee592fc76af2f67f43ba.jpg)
 
 The Sculptor enjoyed a gust of wind. It brought a scent of honeysuckle from the golden lowlands. The warm air rattled the bones hanging from ropes beneath his feet. Seven-hundred sixty-nine silk ropes. Seven-hundred sixty-nine bones. Sometimes he wished he were a puppet master and could make those bones dance like marionettes. But that would be the master's pleasure. And all the power derived from the ritual? That was the master's reward.
 

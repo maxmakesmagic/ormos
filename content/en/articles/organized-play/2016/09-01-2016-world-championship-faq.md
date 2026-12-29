@@ -64,7 +64,7 @@ Starting *today*, the 2016 *Magic: The Gathering* World Championship will commen
 
 Oh, and a shiny new trophy. Emphasis on shiny. And new. As in, this is literally the first time we are giving away this trophy design.
 
-![](http://media.wizards.com/2016/images/daily/OP20160901_trophy.png)
+![](https://i.ormos.uk/11/1b/111b387094f9c1c230a3d667ddff12f6e3b7fabcc59b1161f0d91cf71bfef45d.png)
 
 Today, I'm going to run you through the basics of what to expect. For folks new to following *Magic* coverage, this will likely answer a lot of your questions. For veterans, this will help you plan out your week of watching coverage (and it may even answer a question or two that comes up).
 

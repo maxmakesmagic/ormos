@@ -65,7 +65,7 @@ Frank Karsten, the Dutch Hall of Famer, and Nico Bohny, the former top pro from 
 
 [As previously recorded](https://web.archive.org/web/20140628000000/https://magic.wizards.com/node/229076), Bohny had built a green-white deck with lots of heroic and a bit fewer ways to target his creatures. Meanwhile, Karsten came equipped with an interesting-looking blue-green midrange deck that appeared to be rather control-oriented, definitely playing the defensive role in this particular match-up.
 
-![](http://media.wizards.com/2014/events/gpmil14/fm8_karsten.jpg)
+![](https://i.ormos.uk/f0/e8/f0e8f251155b89045f1c4ccf17c068340dcd025a63ee9362cb5793b74b6284bd.jpg)
 
 *Frank Karsten*
 

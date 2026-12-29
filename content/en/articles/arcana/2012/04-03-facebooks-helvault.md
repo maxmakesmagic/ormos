@@ -81,7 +81,7 @@ We had a Facebook thing (on [our Facebook page](http://www.facebook.com/magicthe
 
 Click on the Helvault to see a sneak preview from *Avacyn Restored*!
 
-![](http://media.wizards.com/images/magic/daily/arcana/942_helvault_v86zw2ww30.jpg)
+![](https://i.ormos.uk/a5/62/a56253609d1445a942e78c6d74e5f60fab2d6d925794cb9062d70c1b4b3fcb7a.jpg)
 
 
  

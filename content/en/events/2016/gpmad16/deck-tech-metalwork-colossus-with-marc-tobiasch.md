@@ -61,7 +61,7 @@ render_recovery:
 ---
 I was happy to witness the slaughter taking place in the feature match area in Round 6 yesterday, when Marc Tobiasch gave Richard Carr what could only be described as a thorough thrashing. The following photo shows Tobiasch's board on turn five ...
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_decktech_tobiasch1.jpg)
+![](https://i.ormos.uk/8b/76/8b76b494863d8389b6ace160e354182085e4f5c58ccc8c4b52c777e777cfbc5e.jpg)
 
 Unfortunately for Carr, he had brought Black-Green Delirium, a deck that was uniquely well equipped to offer almost no resistance, to roll over and die basically. Not that Carr didn't try. He even gained 20 life across two games by hitting [Metalwork Colossus](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) with [Noxious Gearhulk](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Gearhulk). Yet he stood no chance, as the games ended with a pair of [Elder Deep-Fiend](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend)s doing their thing. It was utter carnage.
 
@@ -79,7 +79,7 @@ Changes to the deck weren't the only reason why Tobiasch considered [Metalwork C
 
 "Delirium has no other out than [Emrakul, the Promised End](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End). All the other cards are largely irrelevant. [Ishkanah, Grafwidow](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow), for instance, is a huge roadblock against most decks. Not for this one. Emrakul is a problem because they can run [Metalwork Colossus](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) into it and then sacrifice all your artifacts to its ability. But I have [Elder Deep-Fiend](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) to cut off their mana and a full four [Thought-Knot Seer](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) after sideboarding. They sometimes get a one-turn window where they have a chance to cast Emrakul, but that's about it and they need to have close to a perfect draw to use it.
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_decktech_tobiasch2.jpg)  
+![](https://i.ormos.uk/45/24/4524260cc5a8a9e001b5949d180d2672b1a1004434f3faeeeedfe7577c01c1df.jpg)\
 *Marc Tobiasch* 
 
 "The matchup against White-Blue Flash is fifty-fifty overall, maybe slightly favored. [Skysovereign, Consul Flagship](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skysovereign%2C+Consul+Flagship) is awesome against them. [Archangel Avacyn](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) is a problem at times. That's why I bring in [Tears of Valakut](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tears+of+Valakut).

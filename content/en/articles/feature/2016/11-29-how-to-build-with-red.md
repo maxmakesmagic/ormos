@@ -63,7 +63,7 @@ There may be five colors in *Magic*, but only one can truly light the competitio
 
 Red is the color of passion and emotion, and that gets expressed through dealing with issues immediately. Spells that deal damage directly to creatures, creatures that attack quickly, destroying physical things like artifacts and even lands—red's motto is to hit first and ask questions later, and that's generously assuming we need to stop to ask any to begin with.
 
-![Harnessed Lightning](http://media.wizards.com/2016/images/daily/cardart_KLD_Harnessed-Lightning.jpg)
+![Harnessed Lightning](https://i.ormos.uk/e9/b0/e9b022ac45ea862a6dc3c3b1ab06bfe4609113d832ab428b3c77a074f37e0b8a.jpg)
 
 [Harnessed Lightning](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) | Art by [Chris Rallis](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -71,7 +71,7 @@ With [Standard Showdowns](https://web.archive.org/web/20161129000000/http://magi
 
 Let's sleeve a few Mountains and get started.
 
-![](http://media.wizards.com/2016/images/daily/HB20161129_Red.png)
+![](https://i.ormos.uk/45/e5/45e5f9fd0240ab194ac5d6c2c61873cbed8364967978a6a89524d69731ac4dd4.png)
 
 # Why Is Red Great in Standard?
 
@@ -220,7 +220,7 @@ Red is a critical piece of the current Standard landscape, providing the tools a
 
 Leader's list puts all of red's best tools into one shell.
 
-![](http://media.wizards.com/2016/images/daily/HB20161129_Burns.png)
+![](https://i.ormos.uk/91/c8/91c80781178783b15aea394635a61cdfd103365daef309d16682f66b401c44ca.png)
 
 This deck is straightforward, and each piece builds on the other:
 
@@ -305,7 +305,7 @@ Of course, red *is* established in Standard, so taking a look at the most common
 </div>
 </section>
 
-![](http://media.wizards.com/2016/images/daily/HB20161129_Vehicles.png)
+![](https://i.ormos.uk/7b/8c/7b8c988dd23a42192a2ac6aee26cb2df7532233f4383e1b76aecb97fa6223c92.png)
 
 Duke's deck is the evolution of the standout aggressive deck of [Pro Tour *Kaladesh*](/en/articles/event-coverage/undated/pro-tour-kaladesh), and his choices reflect what he expected to battle in Baltimore. Here, red is more complimentary than primary, as it's multicolor cards like [Depala, Pilot Exemplar](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Depala%2C+Pilot+Exemplar) and [Veteran Motorist](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) that power up Vehicles.
 
@@ -379,7 +379,7 @@ Another red-plus-a-color deck worth considering is Red-Black Madness, as [Mogged
 </div>
 </section>
 
-![](http://media.wizards.com/2016/images/daily/HB20161129_Madness.png)
+![](https://i.ormos.uk/5f/a5/5fa5c15e90f49a51cd39785d4ecf6c9a92f3428826cd00910c5587349d2b1dbc.png)
 
 Black-Red Madness is a deck that works thanks to [Cathartic Reunion](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion). By discarding away creatures you *want* in your graveyard, you end of having plenty of madness spells to cast. The cards in your graveyard are outlets to discard too, and chaining [Fiery Temper](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) to get back [Haunted Dead](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead), which also gets back [Prized Amalgam](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam), is powerful.
 
@@ -459,7 +459,7 @@ Another *Magic Online* user, Matsume, [brought the energetic side of red to bear
 </div>
 </section>
 
-![](http://media.wizards.com/2016/images/daily/HB20161129_Beats.png)
+![](https://i.ormos.uk/a9/6b/a96bab6b7610a1c68eddc5a8fda6fb66d1bf08ebaf306fc8ae495cc880fd26ce.png)
 
 Cards liker [Voltaic Brawler](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Brawler) and [Lathnu Hellion](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lathnu+Hellion) are best when paired with more energy sources, something that's abundant in green. By pushing through early damage, it's possible to set up an [Incendiary Flow](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Flow) victory or a well-timed [Chandra, Torch of Defiance](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) to make decisions difficult for opponents.
 

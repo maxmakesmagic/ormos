@@ -102,7 +102,7 @@ MJ is among the many active cosplayers on social media, but there were many many
 
 They even took over half of a dining area next to the exhibit hall.
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_cosplayers-lounging-feature.jpg)
+![](https://i.ormos.uk/2e/c2/2ec275ccc324891de7c02af65b6011d48b61099a5018be1f46439a7c2c1774dd.jpg)
 
 It wasn't a challenge to find someone working hard to share their love of *Magic*—which is exactly why they were all here at a Grand Prix.
 
@@ -114,7 +114,7 @@ The real question is "When is the next summit?"
 
 Dana Fischer is just like every other *Magic* player battling in the main event. Armed with her favorite deck, one she put in the time and effort to practice, it was a quick 2-0 victory in her first match of the day to start 3-0. Having two byes and a clear goal meant Dana knew exactly what she wanted to do this weekend.
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_Dana-Fischer-feature.jpg)  
+![](https://i.ormos.uk/b4/a7/b4a7e6ec4516542175c165b34fc0c50ba245ee582d1ff25903a2df0cbb669d1d.jpg)\
 *Dana Fischer tapped into her Forests with one goal: Make her first Grand Prix Day 2 in Portland.*
 
 Portland, of course, was a homecoming of sorts for her. She'd been to many events, but this was her third time in the same convention center. "It was my first ever Grand Prix and it's where I met a lot of people," Dana said. "Making Day 2 I think would be really special. I like having goals set out for me, and it's like goal to be the youngest player to ever Day 2."

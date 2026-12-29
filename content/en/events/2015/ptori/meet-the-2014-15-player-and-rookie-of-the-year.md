@@ -52,7 +52,7 @@ archive_source:
   sha256: febe9a92efc6d723d473b04d2d26f22438e23299072af51a9c0152e3e0807f66
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/ptori/sigirst_poy-2015.jpg)  
+![](https://i.ormos.uk/e4/95/e49546a15ea949fe5a23e924a7613d6a5cfac93495ccec482b935c3beee23a20.jpg)\
 *2014-15 Player of the Year: Mike Sigrist*
 
 Winning Player of the Year is one of the highest honors that can be earned in *Magic.* In fact, second only to being inducted into the Hall of Fame, winning the Player of the Year title is the most visible goal all players on the Pro Tour chase.
@@ -75,7 +75,7 @@ Sigrist made the Top 8 of two Pro Tours this season and stands at the top of the
 
 "I know she would have loved to be here, and it's been an emotional struggle for both us while I've been gone testing for the Pro Tour, but I'm looking forward to being back home with her," Sigrist said. "I did not expect to win this, but it's been incredible. I've really devoted myself the last few years, and it feels good to have it pay off like this. Eric was just as deserving of this, and I feel lucky and thankful to win."
 
-![](http://media.wizards.com/2015/events/ptori/cohen_roy-2015.jpg)  
+![](https://i.ormos.uk/f0/d4/f0d4424e8bef2b1aa8a4f12411f70514a22f1df8044d07ceee1b952ca881d0b5.jpg)\
 *2014-15 Rookie of the Year: Justin Cohen*
 
 Cohen still can't believe his fortune. A relative newcomer to the Pro Tour scene, Cohen exploded in a big way back in February, when he made an incredible run to the finals of Pro Tour *Fate Reforged.* It was a huge accomplishment for anyone, much less a Pro Tour rookie who had just earned his first Pro Point a few months earlier at Grand Prix Omaha.

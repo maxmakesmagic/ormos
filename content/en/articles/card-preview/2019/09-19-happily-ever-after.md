@@ -103,7 +103,7 @@ That's right. We're making a mono-white alternate-win-condition deck. And you th
 
 If seeing this card has set your brewing heart aflame, you also might be concocting ways to make it work in Commander. Of course, you could go the mono-white way once again—or you could build a five-color special. *My* personal favorite way to go about this would be to use [General Tazri](https://web.archive.org/web/20190919000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=General+Tazri) and an Allies shell. Besides the obvious Ally synergies, at its heart, this deck would be less about teamwork and more about celebrating the glorious weirdness of alternate win cons. Let's take a peek at a few of my favorites!
 
-![Card Pile](https://media.wizards.com/2019/images/daily/Wrv6QLGO7R.jpg)
+![Card Pile](https://i.ormos.uk/94/c9/94c90dbdf65c5672d8137ea39e78a5408a3350456b263f2b96f5e4bf98e0ae59.jpg)
 
 *Getting someone to 0 life is soooo last year.*
 

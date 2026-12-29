@@ -65,7 +65,7 @@ Legendre got to play first, but despite casting creatures on turns one and two, 
 
 Legendre was able to use his mana on turn three on [Fiery Temper](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) for D'Aniello [Servant of the Conduit](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) and on turn 4 on [Bloodhall Priest](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhall+Priest), but without artifacts and madness outlets, all of his cards were underpowered. [Woodland Druid](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Druid) and [Rumbling Baloth](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Baloth) had never made a splash in Constructed, after all.
 
-![](http://media.wizards.com/2016/events/gpmad16/f_GPMadrid16Finals_1.jpg)  
+![](https://i.ormos.uk/58/48/5848d449b8fe80e3aef96eefef0cf7d8845f09a2f1363d5d14562c8aa55c3c5a.jpg)\
 *Carmine D'Aniello did not feel like he was under much pressure in Game 1 of the finals.* 
 
 When Legendre added [Bomat Courier](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) on turn five—finally a madness outlet and an artifact—D'Aniello had to take action. He used [Kozilek's Return](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) to sweep away the small creatures and cast Chandra, Torch of Firebrand to take down [Bloodhall Priest](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhall+Priest).
@@ -80,7 +80,7 @@ Carmine D'Aniello 1 – Nicolas Legendre 0
 
 The second game started with a mulligan for both players, but Legendre had a faster start this time around with [Inventor's Apprentice](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventor%27s+Apprentice), [Scrapheap Scrounger](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), and a turn-four [Pia Nalaar](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar).
 
-![](http://media.wizards.com/2016/events/gpmad16/f_GPMadrid16Finals_2.jpg)  
+![](https://i.ormos.uk/20/70/2070e0c732b9e57f9fb14e004ff41b6cb8d724b551e85b3cb277b70dc37ba78a.jpg)\
 *Nicolas Legendre passed the turn in Game 2 in the hope of not facing a turn-four Emrakul.* 
 
 D'Aniello, however, had the dream start. Thanks to his [Woodweaver's Puzzleknot](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot), he had six energy by turn three, which was exactly enough for his turn-four [Aetherworks Marvel](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel). It promptly hit [Emrakul, the Promised End](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) straight away.
@@ -95,12 +95,12 @@ Carmine D'Aniello 2 – Nicolas Legendre 0
 
 Immediately after the final handshake, D'Aniello lept into the arms of his Italian supporters, who had been excitedly watching the match from the sidelines. Shouts of "grande, grande!" and the passion of the Italian Magic community proliferated through the room.
 
-![](http://media.wizards.com/2016/events/gpmad16/f_GPMadrid16Finals_3.jpg)  
+![](https://i.ormos.uk/59/2f/592fa72cfd22b94127eb0a94e3958ccbda002ec806157093a6083ae0ba6c17a7.jpg)\
 *Carmine D'Aniello celebrated his victory with his friends.* 
 
 Afterwards, he returned to the table, and the two players had a friendly chat about the matchup. "I never lose against aggro," D'Aniello said, fanning out the [Galvanic Bombardment](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Bombardment) and Weaver of Lighting that he boarded in. Legendre agreed: "I got lucky in the pairings and played a lot against White-Blue Flash in the tournament, but this matchup is awful for me."
 
 Matchups aside, it was a marvelous performance from D'Aniello, whose victory was made all the sweeter because he had managed to win 12 matches in a row. "I lost my hope yesterday," he told me. "But the deck was great, and this is amazing!"
 
-![](http://media.wizards.com/2016/events/gpmad16/f_GPMadrid16Finals_4.jpg)  
+![](https://i.ormos.uk/a4/49/a4492f6a1f37b9aa4a50b9df9345bf31877e89a68816e67b777a5f333b1fad64.jpg)\
 *Carmine D'Aniello had the broadest smile as he received his winner's trophy.*

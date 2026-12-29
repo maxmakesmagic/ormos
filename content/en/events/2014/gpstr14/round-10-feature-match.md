@@ -62,7 +62,7 @@ Game 1
 
 Following a mulligan for Seibold, neither player got off to a fast start, with the first creatures being cast on their respective owner's turn three. The action began with a couple of trades: [Mardu Hateblade](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hateblade) versus morph, [Krumar Bond-Kin](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krumar+Bond-Kin) versus [Longshot Squad](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad).
 
-![](http://media.wizards.com/2014/events/gpstr14/fm10_seibold.jpg)
+![](https://i.ormos.uk/66/29/66295ae09b286373d4c135dccdf6cb3a53fc9b7d4eb03c2156e32f40d312ee9b.jpg)
 
 *Christian Seibold*
 
@@ -82,7 +82,7 @@ Pierre Dagen 2-0 Christian Seibold
 
 "Would you have kept this?" Seibold asked after the match, revealing his second game's opening seven.
 
-![](http://media.wizards.com/2014/events/gpstr14/fm10.jpg)
+![](https://i.ormos.uk/25/73/2573414d90a9afb575ea729d1727c4482eecdfe8342b8d31d2c3e38e4bc0a6f3.jpg)
 
 "I think I'd mulligan this," Dagen answered. "I mean you need a black source as your first draw, or else [Disowned Ancestor](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor) isn't very good. [Mardu Skullhunter](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter) isn't very good. And without raid, neither is [Mardu Hordechief](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hordechief)."
 

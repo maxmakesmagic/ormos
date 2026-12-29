@@ -81,12 +81,12 @@ This year, the local Chilean players faced some extra stiff competition from Pla
 
 How did so many European players end up in Chile? Well, I’ll take responsibility for that, as I found a rather cheap flight from Amsterdam to both Nashville and Santiago. I told several people about it, and the news spread from there.
 
-![](http://media.wizards.com/2017/events/gpsan17/From-left-to-right---Mattia-Rizzi-Ondrej-Strasky-Grzegorz-Kowalski-Niels-Noorlander-Petr-Sochurek.jpg)  
+![](https://i.ormos.uk/4a/f8/4af817976e7294d4d4ee6f7c571e17783fba69994e9d13609be4ca59cd0e8a12.jpg)\
 *From left to right - Mattia Rizzi, Ondřej Stráský, Grzegorz Kowalski, Niels Noorlander, Petr Sochůrek*
 
 This group of European pros arrived from Nashville on Tuesday. They spent some time preparing on *Magic* Online, but they also got to sample the local food and culture and got to do some sightseeing. In the picture above, they're on top of Cerro San Cristóbal, enjoying a sweeping view over Santiago. “I had never been to Chile before," Platinum pro Ondřej Stráský said. "It's exciting that *Magic* takes me to places I wouldn't have been able to see otherwise."
 
-![](http://media.wizards.com/2017/events/gpsan17/From-left-to-right---Martin-Hrycej-Martin-Juza-Jan-Ksandr.jpg)  
+![](https://i.ormos.uk/94/16/9416d1605471ff10d1b28c784ffb0c6c608a3f57c59eb04170e7a789c7771ad4.jpg)\
 *Martin Hrycej, Martin Jůza, Jan Ksandr*
 
 These three Czech players made their trip even more special by visiting Easter Island just before the Grand Prix. Sitting in the middle of the Pacific Ocean, it is one of the most isolated islands on Earth, and the only realistic way to get there is by taking one of the daily flights from Santiago. Given that they don't get to visit Santiago every day, the Czech trio didn't want to miss the opportunity.
@@ -95,7 +95,7 @@ The island is most famous for its large statues called moai, which were carved o
 
 **Temur Aetherworks Marvel and Blue-Red Control were popular choices**
 
-![](http://media.wizards.com/2017/events/gpsan17/3-bye-meta.png)
+![](https://i.ormos.uk/ab/00/ab00026e091775804ba8e433b98e485e035432a33d3aff83f70a3a83ba57d49e.jpg)
 
 Among pros with three byes at Grand Prix Santiago, Temur [Aetherworks Marvel](https://web.archive.org/web/20170520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) was the most popular choice, but Blue-Red Control wasn't far behind. The choices of notable two-bye players (including some of the best players from Chile and abroad) echoed this, as did the picks of the people in this Twitter poll.
 
@@ -261,7 +261,7 @@ Martin Jůza expanded: "It’s hard to play a control deck in an unknown metagam
 
 Although the metagame in Santiago was largely dominated by Temur [Aetherworks Marvel](https://web.archive.org/web/20170520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) and Blue-Red Control, new ideas emerged as well. Case in point: Pedro Carvalho, who had a very simple plan to attack [Aetherworks Marvel](https://web.archive.org/web/20170520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) decks: "Play guys, attack, and pump them."
 
-![](http://media.wizards.com/2017/events/gpsan17/Pedro-Carvalho.jpg)  
+![](https://i.ormos.uk/84/67/8467d0010842b3a3dbc51f5af21d188dd2ccc9ee6142a3c62b45fa701b346ddb.jpg)\
 *Pedro Carvalho*
 
 "That's really all there is to it. This is probably the dumbest deck I have ever played," he laughed. "I have seven pump spells, one random [Harnessed Lightning](https://web.archive.org/web/20170520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning), and the rest is all guys."
@@ -359,7 +359,7 @@ Even though he wasn't quite sure about all the numbers in his decklist, Carvalho
 
 In the midst of all this Standard action, I caught up with cosplayer Fauna.
 
-![](http://media.wizards.com/2017/events/gpsan17/Cosplay-1.jpg)
+![](https://i.ormos.uk/e3/ce/e3ce839e1d977516e87b37b8b9b8068170a0e119cddccb503bbdffd8bb6904db.jpg)
 
 Hailing from Santiago, she got into cosplay about five year ago. "Not many cosplayers from Chile do *Magic*, but I love the art. The artwork in *Magic* is amazing."
 
@@ -367,7 +367,7 @@ Last year, she attended Grand Prix Santiago as Avacyn and Nahiri. Today, she was
 
 "I am looking forward to the next set, *Hour of Devastation*. Nicol Bolas is one of the best characters in *Magic*'s history; he has to come back!"
 
-![](http://media.wizards.com/2017/events/gpsan17/Cosplay-2.jpg)
+![](https://i.ormos.uk/20/1b/201b0a34cc0b6844f345a3e51c3ff2bcc1bc6dcaae6f1a0f97abd3fecbef1ef2.jpg)
 
 When I asked her what she liked best about cosplay, she had a clear answer: "The crafting. Making the costume, and working with the tools, is the best part. Sometimes I even make costumes that I never wear!"
 
@@ -379,7 +379,7 @@ Grand Prix have something in store for everyone. As usual, there were a number o
 
 "People are interested in different things. Here, people really enjoy tokens," RK Post told me when I asked him which pieces had been most popular. And you could see exactly what people were playing from the ones that were in highest demand.
 
-![](http://media.wizards.com/2017/events/gpsan17/RK-Post.jpg)
+![](https://i.ormos.uk/58/bd/58bd19e6e8492c21ab3431f15b111bf3f7d98cd96b4f5fffc6ce0ecb6dcedc56.jpg)
 
 In case you, like RK, were wondering who needed all of those 5/5 Dragons: these tokens were sought out by Blue-Red Control players with [Dragonmaster Outcast](https://web.archive.org/web/20170520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonmaster+Outcast) in their sideboard. Good to know.
 
@@ -397,7 +397,7 @@ But the story that stood out to me the most was behind a special card that RK go
 
 Two players reached the end of Day One with undefeated, pristine 9-0 records.
 
-![](http://media.wizards.com/2017/events/gpsan17/Day-1-undefeated.jpg)  
+![](https://i.ormos.uk/37/60/3760cb1e39d3b573d99e7ddae5029ff3b84e37ebd8892a83809d69b2b86a5c98.jpg)\
 *Left to right: Javier Luna and Rodrigo Trujillo.*
 
 The first undefeated player was Rodrigo Trujillo from Brazil. He found his success with a Temur [Aetherworks Marvel](https://web.archive.org/web/20170520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) deck, which he chose "because I have played with this deck all season, since *Kaladesh*." His deck contained a flashy surprise for many of his opponents: [Samut, Voice of Dissent](https://web.archive.org/web/20170520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samut%2C+Voice+of+Dissent). "It performed very well. It's great because it has flash, and it acts an alternative win condition."

@@ -181,7 +181,7 @@ No idea. Let's talk about Delver of Secrets!
 
 A week or so ago I was playing in the StarCityGames.com Invitational and got paired against Grand Prix champion Dave Shiels. We were 2–0 at the time, and there were a fair number of well-known players sitting near us.
 
-![](http://media.wizards.com/images/magic/daily/td/td189_del.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/2f/21/2f215e25d93846ed0a254a5ca42c8131a34f02824c0f73a91e938cab4f916907.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Delver of Secrets and Insectile Aberration | Art by [Nils Hamm](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Nils+Hamm%22])
 
@@ -229,7 +229,7 @@ Opinions differ.
 
 Part of the distinction is clouded by the fact that the cards are so often played next to one another. Sure, Snapcaster Mage can be played in more decks (for example, control decks will often play some), but it is rare to see Delver of Secrets without Snapcaster Mage.
 
-![](http://media.wizards.com/images/magic/daily/td/td189_sna.jpg) 
+![](https://i.ormos.uk/45/c6/45c675d6d812286639de25d58a08c65de84474e984e65247f83a7ca2606088f5.jpg)
 
 Snapcaster Mage | Art by [Volkan Baga](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Volkan+Baga%22])
 
@@ -330,7 +330,7 @@ This time in Modern:
 
 Former US National Champion Antonino De Rosa cleaned up Grand Prix Turin with a different take on the RUG Delver archetype.
 
-![](http://media.wizards.com/images/magic/daily/td/td189_ant.jpg) 
+![](https://i.ormos.uk/4b/c1/4bc1a3de8cd1a845249c94fac604fad08bde886575e2d4b304df08acb9ef4416.jpg)
 
 *Antonino De Rosa, Grand Prix Champion, Turin 2012* 
 
@@ -348,7 +348,7 @@ I would say, "certainly!"
 
 The typical build around Delver of Secrets in Standard includes not just Snapcaster Mage, but eight to ten zero-mana or one-mana manipulation cards, always the Maximum Number of Ponders, then usually four Gitaxian Probes and one or two Thought Scours.
 
-![](http://media.wizards.com/images/magic/daily/td/td189_inv.jpg) 
+![](https://i.ormos.uk/86/aa/86aa27d9be9b4e95fe38788a789db9f680b21cf381252c110c23b0c9e45b3e8d.jpg)
 
 Invisible Stalker | Art by [Bud Cook](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Bud+Cook%22])
 
@@ -513,7 +513,7 @@ A main deck Dismember, sure... but otherwise this is an awfully classic Standard
 
 This version of the UW Delver is actually a week older than Shenhar's. Yuuya Watanabe used it to take down a Grand Prix the previous Sunday.
 
-![](http://media.wizards.com/images/magic/daily/td/td189_yuu.jpg) 
+![](https://i.ormos.uk/d7/e0/d7e08daef0f54d64031c719e5c368713782e7ec09993f3e4354f992ddb4a43a3.jpg)
 
 *Yuuya Watanabe, Grand Prix Champion, Kuala Lampur 2012* 
 
@@ -534,7 +534,7 @@ Gut Shot is amazing in the Delver deck!
 
 You can Gut Shot a small creature, tap out for Snapcaster Mage, and Gut Shot again.
 
-![](http://media.wizards.com/images/magic/daily/td/td189_gut.jpg) 
+![](https://i.ormos.uk/22/ac/22ac833a4133450122b6a3aa725b7d27e927bf8184cf8da0aa02854cefb4b0cf.jpg)
 
 Gut Shot | Art by [Greg Staples](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Greg+Staples%22])
 
@@ -556,7 +556,7 @@ So I said that Watanabe's deck had two big, different, things going on; one of w
 
 Dungeon Geists has had an on-again, off-again awesome metagame position with the Standard format.
 
-![](http://media.wizards.com/images/magic/daily/td/td189_dun.jpg) 
+![](https://i.ormos.uk/96/c0/96c0edfebee0e927db866bd9b20c71c0c1f4ce11afd6a50d61ae09c7215c5655.jpg)
 
 Dungeon Geists | Art by [Nils Hamm](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Nils+Hamm%22])
 
@@ -651,7 +651,7 @@ The Spirits deck (and this copy is pretty similar to the deck played to the [#PT
 
 If there is one thing you find across at least the Standard UW Delver decks, it is that the creatures rarely come in alone.
 
-![](http://media.wizards.com/images/magic/daily/td/td189_dro.jpg) 
+![](https://i.ormos.uk/58/c8/58c853d3a66c005053f4a9a1d5b541efe483c3023ae716b607c06e7715e659b7.jpg)
 
 Drogskol Captain | Art by [Peter Mohrbacher](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Peter+Mohrbacher%22])
 

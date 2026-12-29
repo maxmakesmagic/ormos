@@ -96,7 +96,7 @@ She tiptoed into his ward, which stank of sterilized air. The squashy dimness of
 
 "I'm here, Gramps," she said. She moved toward the blanketed mass. Swallowed in its folds was her grandfather. His form was wiry and withered, and his face was gaunt. He was draped in medical tubes.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl198_descent.jpg)
+![](https://i.ormos.uk/c5/1b/c51b64e10038ccb4ded345ea91f27d21860cd5b4fb9baddfcf3c8d7cea619b28.jpg)
 
 [Descent into Madness](https://web.archive.org/web/20120607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descent+into+Madness) | Art by [Anthony Francisco](https://web.archive.org/web/20120607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Anthony+Francisco%22%5D)
 
@@ -118,7 +118,7 @@ The old man smiled. "Very well," he said.
 
 *It was the discovery of my own ignorance that ignited my despair. I thought it something else at first, an elemental energy uncorked within me. But it felt rotten.*
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl198_small.jpg)
+![](https://i.ormos.uk/1d/30/1d304153989565fd6baf55dc804468bf02b183b7bc38296e1a9728f84e5c8db5.jpg)
 
 [Smallpox](https://web.archive.org/web/20120607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) | Art by [Ryan Pancoast](https://web.archive.org/web/20120607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ryan+Pancoast%22%5D)
 
@@ -128,7 +128,7 @@ The old man smiled. "Very well," he said.
 
 *I began to see things in the shadows. Little impish creatures that pranced around in the dusk. I would watch them die, and a smile would fasten itself to my face, eerily like the grins of the urchins. Occasionally when someone passed by, I saw not them but through them, my gaze fixed on their bones. Their skeletons were wreathed in dark fogs, and their empty eye sockets would bore into my own—a chilling, somehow knowing, stare.*
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl198_dusk.jpg)
+![](https://i.ormos.uk/12/50/12501a8ac781d70fd45528efae31d1834cd86f396487259bff916fa7a89f7895.jpg)
 
 [Dusk Urchins](https://web.archive.org/web/20120607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Urchins) | Art by [Darrell Riche](https://web.archive.org/web/20120607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Darrell+Riche%22%5D)
 
@@ -201,7 +201,7 @@ The old man smiled. "Very well," he said.
 
 Kendra listened, chalk-white. She knew he had spent time in an institution. But hearing the intimate details of his madness was jarring.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl198_shrine.jpg)
+![](https://i.ormos.uk/9b/4b/9b4bf7da6ed22695ddc3f810dc1c050fc78d10c028e74d0fed069a35def21a76.jpg)
 
 [Shrine of Limitless Power](https://web.archive.org/web/20120607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Limitless+Power) | Art by [Min Yum](https://web.archive.org/web/20120607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Min+Yum%22%5D)
 
@@ -284,7 +284,7 @@ Neal laughed grittily. "Erik K. An obvious alias. I never did track him down."
 
 "Ah, but that's the funny thing," said Neal, bunching up onto his pillows. "On the surface, yes, its complete gibberish. I've showed it to many others, all with similar reactions to yours, my dear. But to me... it *triggered* something. Long dormant within me. Not the fully fledged madness again; that's long since vanquished. But something of a similar hue, shreds of that same fleeting... power." He sniffed, apparently frustrated.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl198_worldly.jpg)
+![](https://i.ormos.uk/72/cb/72cbd14aa612c2f0e4d68a31d3900766e32e22b46a49994627485827f605fd3c.jpg)
 
 [Worldly Tutor](https://web.archive.org/web/20120607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Tutor) | Art by [David O'Connor](https://web.archive.org/web/20120607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22David+O%27Connor%22%5D)
 
@@ -310,7 +310,7 @@ The door to his room swung behind her in a whoosh, masking the sound inside. She
 
 She drove to the park on the edge of town. It was a large, wooded area. Loose grass was swept up by the wind, floating into the denser trees. She parked and stepped out onto the trail. Other humans filtered in and out. A group of park rangers stood together, consulting a map. As she bounded along the path toward the woods, she saw a guide walk toward her. He gave her a hearty smile.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl198_borderland.jpg)
+![](https://i.ormos.uk/7b/34/7b34a9ddc90723e4a0e375dfe938a662d36d266c80d734a354880e1d618bae0d.jpg)
 
 [Borderland Ranger](https://web.archive.org/web/20120607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger) | Art by [Zoltan Boros](https://web.archive.org/web/20120607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Zoltan+Boros%22%5D)
 
@@ -324,7 +324,7 @@ She felt swayed by the forest now, by its natural allure. As though someone were
 
 The trees ahead parted to reveal a giant field. Acres of loping plains smothered the horizon. An altar of some sort was perched on the fringe of the turf. Dumbfounded, she wandered in. As she did, she felt a beam of sunlight envelop her, and the wind sieved through the heath. She looked up; dizzy but somehow aware, completely, of some grain of abstract truth. Angels burst into view overhead.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl198_herald.jpg)
+![](https://i.ormos.uk/b1/90/b190ababb2d29a30d46a9896f9c98d58d468131cc762d0ff415d6a44452d3da5.jpg)
 
 [Herald of War](https://web.archive.org/web/20120607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+War) | Art by [Eric Deschamps](https://web.archive.org/web/20120607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Eric+Deschamps%22%5D)
 

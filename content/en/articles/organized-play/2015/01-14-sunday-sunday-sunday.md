@@ -64,7 +64,7 @@ The *Fate Reforged* preview season has come and gone, and with the release comin
 
 That date? January 24-25, the weekend of the 2015 Super Sunday Series Championship.
 
-![](http://media.wizards.com/2015/images/daily/MagicSuperSundaySeries.png)
+![](https://i.ormos.uk/d4/16/d4169602a56d6c39c07b0c2e893ff12b07d577bf783cd7c3a2fb5a95871ca065.png)
 
 The 2015 Super Sunday Series Championship, a small invitational tournament that brings the 45 winners from the Super Sunday Series events held in Grand Prix last year, takes place January 24-25. The tournament features players from all over the world—including some of the game's top pros—as they compete across three formats at Wizards of the Coast headquarters for their share of a $20,000 prize purse.
 
@@ -78,7 +78,7 @@ After players build their decks, they will compete in three rounds of Swiss play
 
 With *Fate Reforged* releasing so closely to this event, all Super Sunday Series Championship competitors will have the option to borrow any *Fate Reforged* cards that their Standard decks will require for the event.
 
-![](http://media.wizards.com/2015/images/daily/cardart_cacheddefenses.jpg)
+![](https://i.ormos.uk/dc/0b/dc0be4a6694463e20f58622179c02c6becca2d721d17c17c0df095b9e8ec7dfd.jpg)
 
 [Cached Defenses](https://web.archive.org/web/20150114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cached+Defenses) | Art by [Zack Stella](https://web.archive.org/web/20150114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -96,7 +96,7 @@ You can follow along all weekend as well since we'll be bringing you live video 
 
 Two Grand Prix featured two different formats last weekend. While Shizuoka was the last Limited GP to feature *Khans of Tarkir* before the addition of *Fate Reforged*, Omaha was North America's first Grand Prix to feature Modern since the start of the *Khans of Tarkir* block.
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-Shizuoka-Black.png)
+![](https://i.ormos.uk/21/bd/21bda2eb806f10b0d471e900a148a6eed445a9d735bb81e3abe8edc7c1feb69a.png)
 
 Starting off with Shizuoka, 2,205 players—including a number of globetrotting pros from other parts of Asia, Europe, and North America—came into Saturday hungry for mana-fixing lands, and entered Sunday with their top draft strategies ready to go. The Top 8 featured China's Sun Bo as well as Japanese rising star Yuuki Ichikawa in his second Top 8. Ultimately it was student Akito Shinoda who took home the trophy after a hard fought weekend.
 
@@ -106,7 +106,7 @@ Full coverage of Grand Prix Shizuoka can be found [here](/en/articles/event-cove
 
 [Return of the Manila Six](/en/events/2015/gpshi15/return-of-the-manila-six)—Veteran reporter Josh Bennett checks in with the "Manila Six," players who finished in the Top 8 of Grand Prix Manila the previous weekend, to see how they were faring in Japan.
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-Omaha-Black.png)
+![](https://i.ormos.uk/37/15/37156f2ae8dc67182c0dd4f9aa1993bd33e7e307c27b5632af6d118d566af7b6.png)
 
 Last weekend, many of North America's top players traveled to Omaha, Nebraska, to compete in the wildly diverse Modern format. The field of 1,139 was whittled down to eight players and seven distinct archetypes among the playoff competitors. After three more playoff rounds, it was local competitor Erik Peters who took top honors with his Abzan Pod deck (all value, no combos).
 

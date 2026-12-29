@@ -80,7 +80,7 @@ Game 2 was pretty similar, with Watanabe using his first few turns to deflect Ga
 
 Now, only either of his teammates needed to win to advance to Day 2.
 
-![](http://media.wizards.com/2015/events/gpbej15/IchikawaWatanabeMihara.jpg)  
+![](https://i.ormos.uk/22/86/22864dc7be121434f2fed93c09a34597614dd8dc7bb0c9b0251a7aacd40ca8ad.jpg)\
 *Completing his match quickly, Watanabe quickly slides over to help out Ichikawa who is in trouble. A worried Mihara watches as he sideboards for his match.*
 
 **Gao Zhenxing 0—Yuuya Watanabe 2**
@@ -101,7 +101,7 @@ Once again in Game 2, [Lifespring Druid](https://web.archive.org/web/20151024000
 
 That enabled a 5/5 [Vile Aggregate](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Aggregate) to hit the board next turn, and Yan's clock of [Eldrazi Skyspawner](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner) and [Cloud Manta](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Manta) was no match against Mihara's board. [Bone Splinters](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters) ensured that Yan would never reach the finish line.
 
-![](http://media.wizards.com/2015/events/gpbej15/YanLiuGao.jpg)  
+![](https://i.ormos.uk/ed/92/ed9245a34238685c3b19f155630c207776f03fe37fb89d4b23c93517686436bd.jpg)\
 *The writing was on the wall for Yan, Liu and Gao. The Japanese had bested them.*
 
 **Yan Tianji 0—Makihito Mihara 2**

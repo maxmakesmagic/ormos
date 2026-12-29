@@ -58,7 +58,7 @@ Antonio Del Moral León, more known as Magic Online superstar Charly, brought an
 
 With both players at 10-2 for the weekend a loss here would put them out of contention for the Top 8, making this an important round to keep the dream alive for the trophy.
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_r13fm_del-moral.jpg)  
+![](https://i.ormos.uk/75/2a/752a9ec50ec6059d3284de59ae9accad4076e98738fab0aee1651eacb876131d.jpg)\
 *Antonio Del Moral León*
 
 Del Moral León won the die-roll and was quick on board with an [Avatar of the Resolute](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+the+Resolute), causing a somewhat puzzled Pascal Maynard to take a good read on it before realizing the Spaniard had a Spanish copy, making things even more confusing.
@@ -77,7 +77,7 @@ Regardless of its language, the [Avatar of the Resolute](https://web.archive.org
   
  Del Moral León had other plans and came out fast with a [Den Protector](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) on his second turn.
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_r13fm_maynard.jpg)  
+![](https://i.ormos.uk/23/d9/23d97dc5081bd15956e5d0e7d3473ae156b3ead835856931d3fa8732f6abfe85.jpg)\
 *Pascal Maynard*
 
 Maynard, with a hand filled with removal looked confident while playing lands and keeping up mana for [Silumgar's Scorn](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn) to counter anything too dangerous, or cast removal spells at the end of the Spaniards turn.  
@@ -98,7 +98,7 @@ Del Moral León added a [Boon Satyr](https://web.archive.org/web/20150419000000/
   
  He quickly sent his entire team to attack. Maynard blocked one of the Avatars, and Del Moral León slammed down a card from his hand – [Aspect of Hydra](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspect+of+Hydra).
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_r13fm_hydra.jpg)  
+![](https://i.ormos.uk/6c/21/6c21bffbdc8e679600bddd2e4fdc631f36c9a96310f1ec36bd97a6ec292a588e.jpg)\
 *What costs G to cast and deals six damage to your opponent? Why, Aspect of Hydra of course!*
 
 Six devotion from two Avatars and the [Boon Satyr](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) meant the 3/2 suddely was a 9/2, trampling through for 5 damage, that together with the 7 from [Boon Satyr](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) and [Avatar of the Resolute](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+the+Resolute) made for exactly lethal damage. Pascal Maynard couldn't believe his eyes.  

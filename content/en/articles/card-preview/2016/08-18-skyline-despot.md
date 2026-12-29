@@ -84,7 +84,7 @@ Cards that care about the monarch also play well with other cards that care abou
 
 And, of course, we can't overlook the fact that you might've stolen the throne right out from under another player.
 
-![Skyline Despot](http://media.wizards.com/2016/images/daily/c4rd4r7_EcXnmEGHwh.jpg)
+![Skyline Despot](https://i.ormos.uk/3e/05/3e05df1908279b138160875739c2f4f6e20dc692b5b7307135d253794faacb83.jpg)
 
 Skyline Despot | Art by [Lucas Graciano](https://web.archive.org/web/20160818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lucas+Graciano%22%5d)
 

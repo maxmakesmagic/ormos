@@ -98,7 +98,7 @@ We're celebrating the release of *Alchemy Horizons: Baldur's Gate* by unleashing
 
 [Play Dragon Brawl from July 14–18](/en/articles/feature/2022/07-06-earn-rulebook-card-styles-in-the-dragon-brawl-event)! Revel in your draconic grandeur in this Historic Brawl with preconstructed decks featuring legendary Dragon commanders. There are ten rulebook card styles you can earn, including these:
 
-![Ancient Gold Dragon](https://media.wizards.com/2022/images/daily/2safztc4ktu.png)![Ancient Silver Dragon](https://media.wizards.com/2022/images/daily/u4m3yfyg89m.png)![Ancient Brass Dragon](https://media.wizards.com/2022/images/daily/mpzse56r533.png)
+![Ancient Gold Dragon](https://i.ormos.uk/46/4e/464e6f42bdebdee64ea82ac72dce22c431a0d7bae90d0430e4e3f3b90a348f96.png)![Ancient Silver Dragon](https://media.wizards.com/2022/images/daily/u4m3yfyg89m.png)![Ancient Brass Dragon](https://i.ormos.uk/f4/f6/f4f61ccd1dea0dd7e13e008979236c4a9e5ed2ed5094dd8a86221252a7c29bd6.png)
 
 Get [all of the Dragon Brawl event details](/en/articles/feature/2022/07-06-earn-rulebook-card-styles-in-the-dragon-brawl-event) and see all of the card styles you can collect!
 
@@ -108,7 +108,7 @@ Delve into dungeons on the backs of Dragons in [the Dragons & Dungeons event Jul
 
 This is an All-Access event, so you can use cards that aren't in your collection! Let your creativity run wild! As you plunder, you'll receive rulebook card styles of legendary creatures from *Alchemy Horizons: Baldur's Gate*, like these:
 
-![Gorion, Wise Mentor](https://media.wizards.com/2022/images/daily/2q6agxmqt34.png)![Jan Jansen, Chaos Crafter](https://media.wizards.com/2022/images/daily/gydyevpbt5p.png)![Kagha, Shadow Archdruid](https://media.wizards.com/2022/images/daily/pn5wx49jspm.png)
+![Gorion, Wise Mentor](https://i.ormos.uk/c3/95/c395b281d5d116e4551e9d123075c4b09084abd8cff16e11609141d4014f638e.png)![Jan Jansen, Chaos Crafter](https://i.ormos.uk/ef/1d/ef1dfad70e0f0cd628091542ea069258a6c0586d7a1d15f72636581b6cf4462d.png)![Kagha, Shadow Archdruid](https://i.ormos.uk/3a/59/3a59556c65cd66a60fa48398a8f2ae489594ae45bc09ddec7820af846916be5e.png)
 
 # Event Schedule
 

@@ -67,7 +67,7 @@ Alongside the unbanning of [Ancestral Vision](https://web.archive.org/web/201605
 
 After a Top 4 finish in the MOCS, Thompson is playing the deck again this weekend.
 
-![](http://media.wizards.com/2016/events/gpcha16/gpcha16_harbinger_thompson.jpg)  
+![](https://i.ormos.uk/78/e4/78e47153c9e9650082fa985319073957f04422cadb4c04804746817e95ab825f.jpg)\
 *Gerry Thompson*
 
 “I think it's good,” he said. “I like blue control when it's viable, and so far that's been tough to do in Modern. But I think Nahiri wraps it all up and gives you this win condition that's both hard to deal with and wins very quickly.”

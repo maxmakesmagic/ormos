@@ -176,7 +176,7 @@ Wolves. They can be pretty vicious creatures. Lithe and swift, wolves are not be
 
 What was I saying? Right, wolves. See, some wolves are particularly powerful and frightening, because they take human form and walk among the rest of us. Isn't that freaky? The worst part is that these transformations hinge upon the moon, which comes out on a regular basis. So with a touch of moonlight, that guy you were strolling along with/having an argument with might turn into a vicious monster and rip out your lymph nodes.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl163_nodes.jpg) 
+![](https://i.ormos.uk/bd/ff/bdff424d75853383969a032d6b1be1593de740f43a19bc154dacce136413a626.jpg)
 
   
 
@@ -192,7 +192,7 @@ The Werewolves in *Innistrad* are red and green and pack massive beats. Reckless
 
 My favorite hidden aspect of the Werewolves and other transform cards is that these cards have two names! The split and flip cards technically do also, but these guys are new! For instance, Merciless Predator, Nightfall Predator, and Howlpack of Estwald were all discussed in the above paragraph. Them werewolves sneak right into blocks of words! Horror lurks within indeed. I earnestly hope there's a Werewolf in *Dark Ascension* or "Roll" with two names that are an anagram of each other.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl163_wildblood.jpg) 
+![](https://i.ormos.uk/96/3d/963df56b1ccd5e477deb93bbdeaa5f8476e1492e1d3a1845d3b0f3cbbe2bcd0e.jpg)
 
 Wildblood Pack | Art by [Greg Staples](https://web.archive.org/web/20111006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Greg+Staples%22])
 
@@ -330,7 +330,7 @@ Funny random things about this deck: Mayor of Avabruck pumps Master of the Wild 
 
 Although simply aligned beatdown decks can trigger joy through waves of attacking, I prefer the off-kilter, slightly hysterical version of joy. The kind that induces minutes of barbed laughter, with underlying sobs and crazed body movement. There's only one such place where I partake in such activities: in public. Er, the Lab.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl163_arcane.jpg) 
+![](https://i.ormos.uk/67/0b/670b3f188090bef9c0d533e3a831a4c342b9571211d5dfddf32ba99c337aaf27.jpg)
 
   
 
@@ -350,7 +350,7 @@ In the end this winds up a sillier version of Werewolf beats. Since Islands are 
 
 Besides, the interlocking flavor is amazing. Searching for inspiration in the sky leads to some revelations. I read the sky, and sense the forthcoming rise of the moon. Here's a card and some fangs in your neck. Oh, you've got some red on you, by the way.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl163_2Cards1.jpg) 
+![](https://i.ormos.uk/9c/28/9c285ecd8762e89394a36053b445cb8f8d6fbf2dcb737ddbcffce47aa5518475.jpg)
 
   
 
@@ -402,7 +402,7 @@ Besides, the interlocking flavor is amazing. Searching for inspiration in the sk
 
   
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_water2.jpg) 
+![](https://i.ormos.uk/6b/8d/6b8d1c3e0ba5ce384bd42e945ec1c4ab1ee1d324cfafac0ef697e4db1b849aa1.jpg)
 
   
 

@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/ligamagic.jpg)
+![](https://i.ormos.uk/8a/83/8a835000ea23b2f2888e9257e8661c2f30faeb7ccd0ce4eec327516654d19949.jpg)
 
 Another one of Latin America's super-teams, Ligamagic brings together four of Brazil's brightest players to compete alongside representatives from Argentina and Mexico this season.
 

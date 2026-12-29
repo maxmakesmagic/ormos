@@ -82,7 +82,7 @@ But he hit on his third try, and was back in the game. With [Sidisi, Brood Tyran
 
 The first semifinals had been so fast it had even finished while Dagen and Yamamoto were still in their first game. And if any clan is favored in long and grindy games it sure are the Green/Black ones, Sultai and Abzan. After a quick offense by Yamamoto, Dagen was able to stabilize with [Abzan Charm](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) boosting an [Alabaster Kirin](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin), and although Yamamoto did get Jeskai's Ascendancy going and summoned some Warriors with Take up Arms. In the end Dagen took him down with his Green/Black late game finishers.
 
-![](http://media.wizards.com/2014/events/gpstr14/Yamamot-vs-Dagen.jpg)
+![](https://i.ormos.uk/d5/5b/d55b28d33dcb4b725e3d59adcef0db8c350271faae9e73615259eec93fd30aa2.jpg)
 
 *Kentarou Yamamoto and Pierre Dagen*
 

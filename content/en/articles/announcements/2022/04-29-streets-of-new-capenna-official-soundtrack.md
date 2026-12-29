@@ -88,7 +88,7 @@ Hook up your amp and plug in your studio headset. This is the *Streets of New Ca
 
 # *Streets of New Capenna* Official Soundtrack
 
-![SNC Soundtrack Cover art](https://media.wizards.com/2022/images/daily/GQhnIcJk1s.jpg)
+![SNC Soundtrack Cover art](https://i.ormos.uk/04/21/0421925357dbc7e2f2117094359f7189b2e37a953343f5fd7385c02ad92d8d0f.jpg)
 
 Listen to the complete album with [your favorite music service.](https://ffm.bio/MTGMusic)
 

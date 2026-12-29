@@ -83,7 +83,7 @@ First, let me talk about how I approached Vintage when I first starting playing 
 
 Here are the cards I knew I was going to play:
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td20140711_vintagecards.jpg)
+![](https://i.ormos.uk/5e/86/5e863b741c35138f2c7541861005a492d6964b475597bb9420909b45b61fced5.jpg)
 
 *[Ancestral Recall](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall), [Time Walk](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk), [Brainstorm](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), [Force of Will](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), [Demonic Tutor](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor), and [Yawgmoth's Will](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will)* 
 

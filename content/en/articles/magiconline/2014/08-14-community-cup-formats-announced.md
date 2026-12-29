@@ -68,7 +68,7 @@ render_recovery:
 ---
 The *Magic Online* 2014 Community Cup is coming up quickly. On September 12–14, the Community Team will face off against Team Wizards in a futile attempt battle to keep the Erik "Hamtastic" Friborg Memorial Trophy for itself.
 
-![](http://media.wizards.com/images/magic/daily/news/news20140814_mtgocc.jpg)
+![](https://i.ormos.uk/91/a4/91a4e857088f88af79af0d58f702625d12a0093bcfa1628992163733710f8f44.jpg)
 
 [Download *****Magic Online*****](https://web.archive.org/web/20140814000000/http://magic.wizards.com/en/content/download) 
 
@@ -118,7 +118,7 @@ Players must abide by these stipulations during the draft, and some of them can 
 
 The Community Cup finishes up on Sunday, where the eight Community team members will participate in a single-elimination event featuring *Khans of Tarkir* a week before the face-to-face *Magic* Prerelease!
 
-![](http://media.wizards.com/images/magic/daily/news/news20140814_ktk.jpg)
+![](https://i.ormos.uk/52/df/52df3cf35169497c42cee21ca00f4a6f6d4d5fc22cf3cf8594ba17be9b86c587.jpg)
 
 Players will choose from one of the five clans in *Khans of Tarkir* to represent. No more than two of each clan can be selected. Each match will be streamed consecutively, giving viewers the chance to see as many *Khans of Tarkir* cards before the the whole set is finally revealed the next day on the *Magic*: The Gathering website.
 

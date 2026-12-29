@@ -81,7 +81,7 @@ How did the Japanese contingent come to their deck? "We spent like three or four
 
 Ichikawa was drawn to their flavor of Temur Delver based on a different deck. "I love Canadian Threshold in Legacy," Ichikawa explained, "so I brought that kind of idea to Modern. It's working out very well today, even though I lost against Yamamoto last round."
 
-![](http://media.wizards.com/2014/events/2014WC/r5_ichikawa_levy.jpg)
+![](https://i.ormos.uk/b7/08/b7088a02d194b38bfeede7a91414cce30bea5e900e60ed8e5774ae2c2e0f5cdf.jpg)
 
 *Hall of Famer Raphaël Lévy and young star twenty-fifth-ranked Yuuki Ichikawa settle into one of many pairings here this week that feature both the old and new guard battling it out.* 
 
@@ -93,7 +93,7 @@ Ichikawa spent the early turns filling his graveyard with cantrips like [Gitaxia
 
 Lévy pondered over letting Ichikawa resolve [Serum Visions](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) before letting it go. He still used Cryptic Command to tap down the team of [Tarmogoyf](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s before Ichikawa could add more to his board: [Monastery Swiftspear](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and [Delver of Secrets](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets). While Lévy used [Electrolyze](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) to bury the [Delver of Secrets](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), there was still plenty of power on Ichikawa's side. 
 
-![](http://media.wizards.com/2014/events/2014WC/r5_ichikawa.jpg)
+![](https://i.ormos.uk/e1/2f/e12fc30828dd0bc51eb4995ed899e7c49e192662e0df0a7fb86e1f7765543394.jpg)
 
 *Ichikawa's Modern deck of choice was the result of Japan's combined brain-power for this event.* 
 
@@ -111,7 +111,7 @@ Down to three cards in Ichikawa's hand, Lévy pulled the trigger: He played his 
 
 In the decisive game, Lévy led off early with [Search for Tomorrow](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow) as Ichikawa continued the same plan from the previous two games: [Gitaxian Probe](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) and hand sculpting that filled the graveyard. [Monastery Swiftspear](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) appeared earlier though: Ichikawa filled his graveyard with enough cantrips to drop Lévy to 11 with Swiftspear then emptied it all back out with [Treasure Cruise](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise). 
 
-![](http://media.wizards.com/2014/events/2014WC/r5_levy.jpg)
+![](https://i.ormos.uk/c4/d4/c4d451a3f151c4ade60f3a60d415f8c557db8be36706a721f8bd0b3e5ec697ff.jpg)
 
 *Lévy looks for a way to shift the tides of the match.* 
 

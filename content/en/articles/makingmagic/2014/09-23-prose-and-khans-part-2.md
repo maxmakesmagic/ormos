@@ -130,13 +130,13 @@ Tombstalker was handed off from design to development, and development was willi
 
 We wanted the Jeskai khan to play well with the Jeskai mechanic, prowess. How exactly does a creature do that? The solution was to give Narset an ability which allowed her to play noncreature spells for free. Narset did have prowess at one time, but it ended up being too synergistic, so it was removed. The idea became play her with prowess creatures rather than her just being a one-card combo.
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_en_ktk_trilands.jpg)
+![](https://i.ormos.uk/ac/97/ac97513188ad929345ccdb46d7f7cdecec7aa300c9a53683f2639afd41ab3106.jpg)
 
 # Sandsteppe Citadel/Mystic Monastery/Opulent Palace/Nomad Outpost/Frontier Bivouac
 
 In the first article, I claimed that the moment we knew we were doing wedge the first thing that popped to mind was that we had to do charms. Well, the second thing that popped into my head was that we also had to do tri-lands. *Shards of Alara* had introduced the "comes into play tapped" lands that tap for one of three colors
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_alara3manalands.jpg)
+![](https://i.ormos.uk/c3/47/c3477a1cab225b88d1cd2ad416ac3dc0792624ec2b9cc81ff8af12ea6b8720a7.jpg)
 
 They were the perfect power level, they were as elegant as dual lands could be, and players would be expecting them. The problem was that "wedge world" had a lot of expectations to meet when it came to including lands, so the tri-lands had to fit into the larger picture of what lands the set had. There was some talk of leaving them out, but I was insistent that it was one of the cycles that players wouldn't just want but expect be in the set.
 
@@ -192,7 +192,7 @@ The tactic was simple. Put a buyout clause on the lockdown card. Early on, the o
 
 The untap cost also allows one other quirky use, where it is used late game on your own creature with a tap effect to allow you to get extra use out of it.
 
-![](http://media.wizards.com/2014/images/daily/dsh0873ne_e_2.jpg)
+![](https://i.ormos.uk/8e/85/8e85bb0a4f570d40bc1f3e1da56e14cc5e7c0995a22f8e09e301a143610b0254.jpg)
 
 # Tranquil Cove, Scoured Barrens, Dismal Backwater, Swiftwater Cliffs, Bloodfell Caves, Jungle Hollow, Rugged Highlands, Wind-Scarred Crag, Blossoming Sands, Thornwood Falls
 
@@ -200,7 +200,7 @@ One of the tricks of doing multicolor blocks is making sure you have the mana to
 
 This meant that the set needed some common dual lands. The tri-lands were at uncommon, so Erik needed to find something that would fit at common. After a little thought, Erik realized exactly what he needed—the Refuges from *Zendikar*.
 
-![](http://media.wizards.com/2014/images/daily/dsh0873ne_e_3.jpg)  
+![](https://i.ormos.uk/73/22/732290de8b64ffbacfc8b3af4e6694afb6143341dec0c5d566b38d919482141c.jpg)\
 *Sejiri Refuge, Jwar Isle Refuge, Akoum Refuge, Kazandu Refuge, Graypelt Refuge*
 
 Only one problem. Take a look at the names. Sejiri, Jwar Isle, Akoum, Kazandu, Graypelt—these are all places on *Zendikar*. You see, when the land cycle was made, no one thought we'd be reprinting them, so they were given world-specific names. This meant that the creative team would have to create a new cycle, this time with names that could be used no matter what world wanted them. I should note that one of the big lessons has been to name dual lands generically, because there is limited amount of design space and we're just going to use them again.
@@ -229,7 +229,7 @@ Let's answer the most obvious question. Is Utter End telling us than Vindicate i
 
 That's an easy question to answer. Yes. It turns out that Vindicate has two problems, both of which Utter End fixes. First, we've been moving away from strong land destruction, so Utter End no longer allows you to destroy lands. Second, even overlooking the Stone Rain issue, three mana to destroy a nonland permanent is a little too strong. Utter End gives you all the flexibility (okay, most of the flexibility) of Vindicate but powered down just a little.
 
-![](http://media.wizards.com/2014/images/daily/dsh0873ne_e_4.jpg)
+![](https://i.ormos.uk/b9/d5/b9d5cb9b11fae9012bf5aadcb2abdcdea486877edc31997bddf306d1bbb3a704.jpg)
 
 # Watcher of the Roost/Dragon's Eye Savants/Ruthless Ripper/Horde Ambusher/Temur Charger
 

@@ -85,7 +85,7 @@ We focused on what Constructed players want to do with their prizes and made sur
 
 Play Points will now be used as prizes for Constructed queues and Daily Events. Eight-Player Queues and Daily Events will award prizes that are a combination of Play Points and boosters, while two player queues will award prizes that are entirely in Play Points. Additionally, all three of these plus many other *Magic Online* events will have an additional entry option that consists entirely of Play Points.
 
-![](http://media.wizards.com/2015/mtgo/PlayPoint.png)
+![](https://i.ormos.uk/70/59/705921ca9202290bafc1184a203771f1be8df803db43ef385eca7e00414d4e33.png)
 
 We believe Play Points will do a great job of achieving the first goal, which is to allow players to play events more easily. To make sure the second goal is also met, we are still awarding some prizes as booster packs. Players can trade or open these boosters to help them get new cards for their decks.
 

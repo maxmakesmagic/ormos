@@ -128,7 +128,7 @@ It isn't at all intuitive that having the best players in the world bend your ga
 
 Well, sort of.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld181_box.jpg) 
+![](https://i.ormos.uk/1a/69/1a69c8dba304a7d05625d2bffc508fa634f1caf7e159769d2c9d9ab899a7144b.jpg)
 
   
 
@@ -148,7 +148,7 @@ Similarly, our Constructed playtest cycle (the Future Future League, which [I've
 
 What this means is that the play pattern of a given **Magic** set internally resembles what you see in a lot of electronic games. We play, tweak, play, tweak, play, and then tweak again. The environment changes very rapidly, but the ability to innovate inside that environment is relatively constrained because the environment is liable to up and change again the second you try to adapt to it. It's therefore *product development*, not *the strategic metagame*, that is overwhelmingly the determinate variable of a format's evolution.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld181_ball.jpg)
+![](https://i.ormos.uk/b4/fb/b4fb1d2a1b21b648440d3fb3c980a97d54b9e6a4b33ff783d1c5347fb270578c.jpg)
 
 The real world, however, functions in the exact opposite way. It holds the mechanics on the cards constant, and evolves in response to trends in how those cards are deployed. When we release a set, we effectively press "stop" on what has previously been a continually evolving set of game pieces. It's sort of like throwing a football. An intensely intricate set of processes and variables creates this marvelously complex wind-up that aims to hit a very precise target—but once you let go of the ball, there's nothing you can do but watch and see where it goes. The development process equips us with the playbook, the spatial command of the football field, the awareness and reaction time and biomechanical conditioning to place the ball very close to where it needs to be, but we only get to throw it once.
 
@@ -164,7 +164,7 @@ Imagine a world without any premier tournaments inside an environment that remai
 
 Now, you could certainly argue that without a high-powered tournament circuit, a lot of the most powerful decks would never get created in the first place. That might be true, but millions of players play our game, and (for all its casual appeal) every game of **Magic** involves a winner and a loser. People will find optimized strategies. Without the Pro Tour, though, there exists no real way for us to evaluate the caliber of those strategies. This means that at the local level, the deck archetypes that become oppressive (a) would have no mainstream counter-strategy players could seek out to react to them and (b) wouldn't necessarily have solutions that exist inside the environment to combat them, because we at Wizards haven't made cards that provide those solutions.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld181_counter.jpg) 
+![](https://i.ormos.uk/39/c9/39c99f4246bd846977bf5eaa164f5d830b4052e8dc8c1f71408d9afcfadd8161.jpg)
 
   
 

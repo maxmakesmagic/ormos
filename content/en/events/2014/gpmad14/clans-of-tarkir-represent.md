@@ -58,7 +58,7 @@ One wall at Grand Prix Madrid has been decorated with banners of the 5 clans tha
 
 To do so, all you have to do is tag yourself in the photo that will be uploaded to the [Facebook page of *Magic* in Spain](https://www.facebook.com/Magic.Oficial.Spain/photos_stream) so all of your friends can see which clan you're rooting for.
 
-![](http://media.wizards.com/2014/events/gpmad14/khans-photo.jpg)
+![](https://i.ormos.uk/1f/4d/1f4d34a58a94e2474db18b9091c3fd5c7f4ea9239dce050a518a110b6c905177.jpg)
 
 *This is the new Photo Area at Grand Prix Madrid.*
 

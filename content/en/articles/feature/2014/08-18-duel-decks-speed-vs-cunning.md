@@ -78,11 +78,11 @@ render_recovery:
 ---
 Back in April, we [announced *Duel Decks: Speed vs. Cunning*](/en/articles/arcana/2014/04-02-announcing-duel-decks-speed-vs-cunning) and sent minds racing as to how we would represent both sides of that particular coin. Sure, blue was pretty much a shoo-in for the Cunning deck, but there was any number of ways that you could match up *Magic*'s brute force against some of its trickier cards.
 
-![](http://media.wizards.com/images/magic/daily/features/01kcgwy7we_en_logo.jpg)
+![](https://i.ormos.uk/fb/15/fb15381a012740f9b521bbd8b4419a0467f7236abeb887d6a9642dea7578de81.jpg)
 
 We got our first glimpse of how those decks would look when Zurgo Helmsmasher and the new-look [Arcanis the Omnipotent](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent) were revealed as the faces of the decks.
 
-![](http://media.wizards.com/images/magic/daily/features/01kcgwy7we_en_product.jpg)
+![](https://i.ormos.uk/b1/bc/b1bc781ae8f29edfe288ec44800c10b847f324acc156a887cb587d7b0e912cac.jpg)
 
 If Zurgo didn't pique your interest, then surely that new Arcanis art tripped your trigger. And if drawing bunches and bunches of cards isn't your cup of tea, surely you were excited at the prospect of positively smashing face with Zurgo, the Mardu clan leader from Tarkir.
 
@@ -92,13 +92,13 @@ Before I could show you the sweet, sweet cards contained within, I had to check 
 
 Step 1: Sleeve the decks.
 
-![](http://media.wizards.com/images/magic/daily/features/Step_1_Sleeve_Helix.jpg)
+![](https://i.ormos.uk/71/cc/71cc1e3f33fcd807b2b06d17b9f446deff95a82e3b392e520d44dba9c7dc2feb.jpg)
 
 [Dack Fayden](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dack+Fayden), greatest thief in the multiverse, meet [Lightning Helix](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), greatest burn spell this side of [Lightning Bolt](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 The Cunning deck is actually a Jeskai-flavored deck—as in blue, red, and white—so cards like [Lightning Helix](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) are right at home and [Dack Fayden](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dack+Fayden) seems like a solid choice for the sleeves. The Chandra playmat seems to approve.
 
-![](http://media.wizards.com/images/magic/daily/features/Chandra-looks-on_Heart_Piercer.jpg)
+![](https://i.ormos.uk/9e/74/9e74ae9a88783a3087d7cfb589bc01b0970544a771f0ba8a3669f0aa53fbfea9.jpg)
 
 Now THAT Chandra approves.
 
@@ -112,7 +112,7 @@ Okay, now that we found one of the new cards and sleeved up everything, it was t
 
 First up was Nate Price, coverage writer extraordinaire and newly minted organized play community manager. Nate felt the need for Speed, and I was happy to oblige.
 
-![](http://media.wizards.com/images/magic/daily/features/Nate_Price.jpg)
+![](https://i.ormos.uk/51/19/5119508d85808490a2e511eb90f094cda51a2ae87706c101074bc94c696c09f4.jpg)
 
 That card in the bottom right doesn't look terribly familiar. Is it new?
 
@@ -120,7 +120,7 @@ I started off in one of the best possible ways, as [Lone Missionary](https://web
 
 But Nate wasn't done yet, calmly tapping four mana and dropping [Beetleback Chief](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beetleback+Chief) on to the table.
 
-![data-cke-saved-src=](http://media.wizards.com/images/magic/daily/features/Repeal.jpg)
+![data-cke-saved-src=](https://i.ormos.uk/49/5f/495fad379c55e7fe7c0f03e5b7cd9a3b979ac19dc2f9cfd2c27030d2bbcdfdb3.jpg)
 
 [Repeal](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal) may have received new art, but it handles tokens just as well as it always has.
 
@@ -132,7 +132,7 @@ Oh, and I also got to cast [Whiplash Trap](https://web.archive.org/web/201408180
 
 The second game turned on a similarly tricky plan, as Nate faced a board that looked much like this.
 
-![](http://media.wizards.com/images/magic/daily/features/Morphs.jpg)
+![](https://i.ormos.uk/e8/55/e8554b69d9be3fce8d582adfd4aab95ecc2f3dbc9ee614855375babe7bc82869.jpg)
 
 The Cunning deck has a number of morphs in it to keep the opponent stumbling along with your shell game, and Nate definitely fell into my trap (although, this time, not into a Trap). His [Bone Splinters](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters) looked to clear the way for his creatures to attack safely, but [Willbender](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender) turned it into a three-for-none, a hole from which Nate was never able to recover.
 
@@ -150,7 +150,7 @@ I was doing well, but I'll admit I was kind of sad about not getting to resolve 
 
 Mike was done but not out. He cast [Steam Augury](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Augury) with a certain amount of glee, flipping up some major business.
 
-![](http://media.wizards.com/images/magic/daily/features/Steam-Augury-split.jpg)
+![](https://i.ormos.uk/8c/1e/8c1e8ab7e2d0beb5c950caff0f9ad60bf87dbf2912c6d9cb92f094f58cfd40a6.jpg)
 
 How in the world am I supposed to choose with all of these new cards?!
 
@@ -206,7 +206,7 @@ I had 7 life. He had eight mana. His plan had come to fruition.
 
 Almost.
 
-![](http://media.wizards.com/images/magic/daily/features/Banefire.jpg)
+![](https://i.ormos.uk/ae/42/ae424d43eb1b7500eb1ea02004863581693a56f0176df0ac37589c0aebb0263b.jpg)
 
 No, no, that's okay. I don't plan to counter it anyway.
 

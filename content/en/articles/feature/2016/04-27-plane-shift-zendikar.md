@@ -77,7 +77,7 @@ archive_source:
   sha256: f1165d4bfc316b9d0a6b116b3947fa3b1343c6ae1d2128fbff94524e9d6cbab1
 render_recovery: []
 ---
-[![](http://media.wizards.com/2016/images/daily/FEAT20160427_PS-Z.png)](http://media.wizards.com/2016/downloads/magic/Plane%20Shift%20Zendikar.pdf)
+[![](https://i.ormos.uk/61/59/61599493076d2bf907f03ebf4be792d438dbdb96485f14890dfe78bee0452e25.png)](http://media.wizards.com/2016/downloads/magic/Plane%20Shift%20Zendikar.pdf)
 
 *Dungeons & Dragons* and *Magic: The Gathering* are two different games, but that doesn't mean their Multiverses can't meet.
 

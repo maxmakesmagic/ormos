@@ -56,7 +56,7 @@ The World Championship as it is today is a young tournament. Started two years a
 
 It's larger than before, too, having been expanded to a roster of twenty-four. Between that and the tournament's short pedigree there are fourteen players this weekend experiencing their first taste of this prestigious event. I managed to catch some of them between rounds to find out their thoughts on the World Championship and what it means to them.
 
-![](http://media.wizards.com/2014/events/2014WC/perez_worlds.jpg)
+![](https://i.ormos.uk/88/1a/881aaa241db28011e2b2fdffb01e74f4690e2f6367fadd66488d3b18bcdcd448.jpg)
 
 *Raymond Perez, Jr.* 
 
@@ -64,25 +64,25 @@ Late in Day One I caught up with Rookie of the Year Raymond Perez, Jr, still as 
 
 "Of course I want to do well, to play my best, I don't have huge expectations for myself. I thought I was ready for *Vintage Masters*, but when I looked at my deck is was just ughhh. Now I'm 0-2 in Modern, not great, but I'm not really a Modern player. I'm hoping to do well in Standard. The thing is, I've played these guys before, so there's not that intimidation. If I can get any edge at all it'll be that my opponents underestimate me. I'm not about to underestimate them, I know they're all great players, but they don't know me. I'm just the rookie. So maybe they don't play as hard against me and I get a small edge there."
 
-![](http://media.wizards.com/2014/events/2014WC/dam_worlds.jpg)
+![](https://i.ormos.uk/97/3e/973e78a9d4a0c9e65518f6033144b11ee6935c20cb5d95f820faff3baf9e7809.jpg)
 
 *Lars Dam* 
 
 Next on my list was the other unknown quantity, *Magic Online* Champion Lars Dam. He, too, was reveling in this most elite of competitions. "It's just incredible. I think more than anything, it's just the coolest tournament. All these amazing players. It really means a lot to me that I get to play here." I asked him if he felt a pressure to perform. "Not really. For me it's just about the experience. I think if I had been here a few years ago when I was playing a lot more *Magic* I would really feel it, but to be honest I felt a lot more pressure trying to qualify for the *Magic Online* Championship Series. It sounds strange but I was so focused on that, getting there, I felt the pressure every round I played. Even when I was playing the MOCS itself it was easier."
 
-![](http://media.wizards.com/2014/events/2014WC/rietzl_worlds.jpg)
+![](https://i.ormos.uk/39/b7/39b79421344fd0859466f220474cab64499dfc9ceb29a71c86e6f5e403d470af.jpg)
 
 *Hall of Famer (16) Paul Rietzl* 
 
 Even for players who have played for a long time at the top level, the World Championship is a cut above. Pro Tour Champion Paul Rietzl admitted to feeling unusually out of his depth. "It's weird for me, because usually for a tournament I have high expectations for myself but also don't feel much pressure. Here it's the opposite - modest expectations and lots of pressure. I don't even think I'm in the top half of the players here. You know, I'm not a professional anymore. I skipped a bunch of North American GPs this year. So even if I were the twentieth-best player in the world, seventeen of those guys better than me are here this weekend."
 
-![](http://media.wizards.com/2014/events/2014WC/levy_worlds.jpg)
+![](https://i.ormos.uk/e1/d4/e1d420f6d3cb1a9591d2666d605f83fa50a14836a4618054680e7603927de437.jpg)
 
 *Hall of Famer Raphaël Lévy* 
 
 Hall of Famer Raphaël Lévy was feeling the effects of playing against such a stacked field. "It's an incredible tournament, but it is so tough. You don't get any easy matches. You have to play your best round after round." For Lévy, too, the World Championship is special. "It's just a great tournament, you know? It's a really big deal."
 
-![](http://media.wizards.com/2014/events/2014WC/dezani_worlds.jpg)
+![](https://i.ormos.uk/c0/e6/c0e6eedf8d9d7f277e83ac0ce72f58b23270e6ff93454eb3a2c5a71622765a51.jpg)
 
 *(2) Jérémy Dezani* 
 
@@ -90,7 +90,7 @@ What about for someone like Jérémy Dezani, reigning Player of the Year? I aske
 
 "You tell me," he said with a smile. "It's like this. Here I'm just one player out of twenty-four. Anybody can win this event. Maybe some have a better chance than others, but any player here could win it. The players are all so strong, what matters is who is at their best. Right now I think that's Ivan \[Floch\]."
 
-![](http://media.wizards.com/2014/events/2014WC/chapin_worlds.jpg)
+![](https://i.ormos.uk/c2/47/c247d73937933244bc1e2b3891cf790eb46054f8d99a69ff680ab39664a77cf0.jpg)
 
 *(19) Patrick Chapin* 
 

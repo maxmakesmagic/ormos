@@ -58,7 +58,7 @@ His opponent, Patrick Dickmann, is a relative newcomer to the professional *Magi
 
 Both players enter this round at 9 – 3. A win ensures their chances at Top 8 remain alive. Anything less, and the hope of playing on Sunday dims a lot. 
 
-![](http://media.wizards.com/2014/events/ptm15/r12_dickmann_levy.jpg)
+![](https://i.ormos.uk/67/93/679335ba0d3c2d4e92b0eaedc8bf25fcd29faf0a0eb07bb908ee886bc4643b37.jpg)
 
 *Both Patrick Dickmann and Raphael Levy are playing for Platinum status, or if they can win out, maybe even a Top 8.* 
 
@@ -76,7 +76,7 @@ Talking before the match it became clear that it was Dickmann's match to win. Ra
 
 In Game 1, Dickmann led things off with a turn one [Cloudfin Raptor](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) and Levy only had a Mountain. Judge's Familiar came down and evolved [Cloudfin Raptor](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor), allowing Dickmann to start attacking. Levy had [Burning-Tree Emissary](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary) into [Firefist Striker](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Striker) for the next turn, though, and it looked like he might be able to swing the race in his favor. Dickmann continued attacking with the [Cloudfin Raptor](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor), but left Judge's Familiar on defense. Levy attacked with his [Burning-Tree Emissary](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary) and continued to advance his boardstate with [Rakdos Cackler](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler) and [Firedrinker Satyr](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firedrinker+Satyr). 
 
-![](http://media.wizards.com/2014/events/ptm15/r12_dickmann.jpg)
+![](https://i.ormos.uk/55/18/5518e8ff05ab5db9cab5c98443e9ae47af31d9635c823514089170063023cf31.jpg)
 
 *Dickmann's match-up against Rabble Red is, without question, in his favor.* 
 

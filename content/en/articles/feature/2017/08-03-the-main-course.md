@@ -120,7 +120,7 @@ If you had a creature with haste in your hand you wanted to attack with this tur
 
 For example, if you're playing Zombies and [Lord of the Accursed](https://web.archive.org/web/20170803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Accursed) is in your hand, you probably—but not necessarily absolutely—want to cast it before attacking so you hit for extra damage. (However, if it's more beneficial to hold up a trick or removal, then maybe you want to wait and see what happens.)
 
-![Lord of the Accursed | Art by Grzegorz Rutkowski](http://media.wizards.com/2017/images/daily/cardart_AKH_Lord-of-the-Accursed.jpg)
+![Lord of the Accursed | Art by Grzegorz Rutkowski](https://i.ormos.uk/d1/d7/d1d7297d450c6aeb12438c4ae7a03c634e38a1210a2513c558019009e9a1644b.jpg)
 
 [Lord of the Accursed](https://web.archive.org/web/20170803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Accursed) | Art by [Grzegorz Rutkowski](https://web.archive.org/web/20170803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Grzegorz+Rutkowski%22%5d)
 

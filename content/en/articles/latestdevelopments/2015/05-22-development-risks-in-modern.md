@@ -72,7 +72,7 @@ People ask me, sometimes, how much of our playtesting do we spend testing Modern
 
 There are cards like [Treasure Cruise](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) and [Deathrite Shaman](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) that are obviously much better in a much larger format, but that doesn't keep us from making them. Ultimately, we make the cards we believe are correct for Standard, and use our judgment to make sure we aren't doing anything crazy in Modern.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DeathriteShaman.jpg)
+![](https://i.ormos.uk/e6/a3/e6a311cfbe5807f2d317761aaa5367b4abcd536b812ed01e868485f6afb9de60.jpg)
 
 [Deathrite Shaman](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) | Art by [Steve Argyle](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve%20Argyle%22%5d)
 

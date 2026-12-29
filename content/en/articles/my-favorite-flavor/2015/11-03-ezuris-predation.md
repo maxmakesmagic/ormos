@@ -80,7 +80,7 @@ By the time Elspeth, Koth, and Venser showed up, however, something inside Ezuri
 
 According to Uncharted Realms' Kelly Digges, Melira and the Planeswalkers left Ezuri's camp before he was inoculated against Phyrexian infection. Ezuri was eventually captured and compleated by the Progress Engine, Jin-Gitaxias's blue-aligned faction of Phyrexians. They transformed him into a Phyrexian monstrosity. He works for them now.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SOM_Inexorable-Tide.jpg)
+![](https://i.ormos.uk/66/72/66725c86091c1762a6ac2e8fa3c85a77ced792b51824c83427e6f56dae9cbe1f.jpg)
 
 [Inexorable Tide](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inexorable+Tide) | Art by [Dave Kendall](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dave+Kendall%22%5d)
 

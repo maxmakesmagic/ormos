@@ -58,7 +58,7 @@ At the end of the 15 rounds of swiss, only one player stood with an undefeated r
 
 The first game between these Green Red Devotion decks started quietly. The first major play came in the form of a [Whisperwood Elemental](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) from Hu.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QuarterfinalsXieHaoChen.jpg)  
+![](https://i.ormos.uk/ee/d5/eed549d72ea0d1060ef05fda784b57ccb371414730825d01290b073c8f3aa021.jpg)\
 *Xie Hao Chen*
 
 It took a little longer for Xie to get online, but, eventually, he got out a [Nissa, Worldwaker](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) and a [Ugin, the Spirit Dragon](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon). Xie couldn't immediately use the Ugin to wipe the board as Hu had manifested too many creatures. After a couple of turns, Xie was able to remove Hu's face-down creatures and wipe the board with his Ugin.
@@ -77,7 +77,7 @@ Finally, Hu unmorphed a [Den Protector](https://web.archive.org/web/201505170000
 
 Hu was the first one to cast a heavyweight in the third and final game in the form of [Polukranos, World Eater](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater). Xie responded with [Whisperwood Elemental](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) and [Nissa, Worldwaker](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker).
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QuarterfinalsHuJin.jpg)  
+![](https://i.ormos.uk/f9/48/f9487bceb1148fc14cc188fd0ce15342c6195e11902f7cfbfa66e8b99948e32a.jpg)\
 *Hu Jin*
 
 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) allowed Hu to cast [Dragonlord Atarka](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) on his turn which undid all of the hard work that Xie had just done by casting his two big threats.

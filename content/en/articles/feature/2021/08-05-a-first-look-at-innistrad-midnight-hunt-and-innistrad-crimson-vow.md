@@ -96,7 +96,7 @@ Strike. Strike. Strike. Sparks finally catch hold as the sooty end of your torch
 
 Welcome back to Innistrad.
 
-![Landscape art—dark and creepy](https://media.wizards.com/2021/images/daily/gBOYHkzfc7.jpg)
+![Landscape art—dark and creepy](https://i.ormos.uk/fa/3c/fa3c7adfb0213a863f1e716fb045c3904f93dbe43ce93c4c4ab6bc663f5ce1c7.jpg)
 
 Art by: [Andreas Rocha](https://web.archive.org/web/20210805000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andreas%20Rocha%22%5D)
 
@@ -112,7 +112,7 @@ The monsters we first met on Innistrad are what remain—and they hunger for mor
 
 [*Innistrad: Midnight Hunt*](https://web.archive.org/web/20210805000000/https://magic.wizards.com/products/midnight-hunt) and [*Innistrad: Crimson Vow*](https://web.archive.org/web/20210805000000/https://magic.wizards.com/products/crimson-vow) breathe new life—and *unlife*—into everything that made Innistrad so foreboding and grim. And we're so excited to be going back that both sets are a celebration unto themselves.
 
-![MID Logo](https://media.wizards.com/2021/images/daily/EN_usydEys8Ds.png)
+![MID Logo](https://i.ormos.uk/a9/a0/a9a00f71ddc9a173ac03566de5a6fcd1508ffc556535f88db91d518ba73989dc.png)
 
 *Innistrad: Midnight Hunt* begins our new story ripped right from the worries of Innistrad's populace: a night that may never end. With the sun rising later and setting sooner each day, they turn to the hope of the Harvesttide festival and a ritual with warlocks to maintain the balance.
 
@@ -120,11 +120,11 @@ The monsters we first met on Innistrad are what remain—and they hunger for mor
 
 Despite plenty of werewolves and other denizens of the night, there's strength and hope for the humans gathered deep in the woods of the Kessig countryside. But the story doesn't end there with one bonfire of a party.
 
-![VOW Logo](https://media.wizards.com/2021/images/daily/EN_AuuDse92Ds.png)
+![VOW Logo](https://i.ormos.uk/7e/93/7e93fcad69f6def32faecd490462707e77d45d3626b7eb76d841430d7f6b323a.png)
 
 Those that stalk from shadows aren't just the mindless zombies and frenetic werewolves, but also the eternally undead with calculating, grand designs of their own. Why would every vampire that one can imagine unite for an ultra-exclusive wedding and reception everyone is dying to attend? *Innistrad: Crimson Vow* will answer that—and more.
 
-![VOW invitation/letter artwork](https://media.wizards.com/2021/images/daily/QsEYMlzbt2.jpg)
+![VOW invitation/letter artwork](https://i.ormos.uk/15/fe/15fea80520920fd31f95b1b85e72a095ef632a6b6adbe626d484944b1741ec9f.jpg)
 
 Art by: [Justyna Gil](https://web.archive.org/web/20210805000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Justyna%20Gil%22%5D)
 
@@ -138,7 +138,7 @@ Prowling for more information? Check out today's [Weekly MTG](/podcasts/4dbf870e
 
 And you won't have to wait long to learn what's next.
 
-![Showcase 2021 promo image](https://media.wizards.com/2021/images/daily/sdfEsdfywe1.jpg)
+![Showcase 2021 promo image](https://i.ormos.uk/df/02/df0229f70931fb49bbc7e293c5998bddcd42790224e2c3e7787277f49f58abe5.jpg)
 
 *Magic* Showcase 2021—our live broadcast announcing the next year of *Magic* and more on August 24—will share a little more about our two-set journey through Innistrad.
 
@@ -154,9 +154,9 @@ We'll share the participation promo and more information about Commander Party e
 
 # *Innistrad: Midnight Hunt* Information
 
-![MID key art](https://media.wizards.com/2021/images/daily/jsu23sfbyE1.jpg)
+![MID key art](https://i.ormos.uk/ec/44/ec444652cd474e05fcd19c2f3771ad49a2287c2cb177b9d91b165c9a9a45dac9.jpg)
 
-![MID Set Symbol](https://media.wizards.com/2021/images/daily/en_Udh76sEdhA.png)
+![MID Set Symbol](https://i.ormos.uk/3f/7d/3f7d57f5ac7160dca35bb59d55a57770dc9a260ad7c71d5a5d574b44c5855b66.png)
 
 **Hashtags**: #MTGMidnight and #MTGInnistrad
 
@@ -177,15 +177,15 @@ We'll share the participation promo and more information about Commander Party e
 *   Bundle
 *   Two Commander decks: Undead Unleashed and Coven Counters
 
-![MID Family Image](https://media.wizards.com/2021/images/daily/en_tRJgrjCcfX1.png)
+![MID Family Image](https://i.ormos.uk/11/55/1155dbe872fbbe249a68831745abd9d48e6932793aea6bd653bacff683ed6086.png)
 
-![MID Draft Booster box](https://media.wizards.com/2021/images/daily/en_DMs4Mv8Lr61.png)
+![MID Draft Booster box](https://i.ormos.uk/87/b9/87b92ab804db61ce7ba11aab846811b2bd53340d35849729c76c4cafccea2f07.png)
 
-![MID Set Booster Box](https://media.wizards.com/2021/images/daily/en_MLbhzMotNG1.png)
+![MID Set Booster Box](https://i.ormos.uk/52/7d/527d2c85fcdec759e1f62cba8f640fb8ee4cf422824ec4eb53056deee142f01c.png)
 
-![MID Collector Booster Box](https://media.wizards.com/2021/images/daily/en_BwNl9YyADH1.png)
+![MID Collector Booster Box](https://i.ormos.uk/db/87/db879aaaee182a40c72ba3d48c00f139c0bda5ac78a80a77adf96747bfa71ff6.png)
 
-![MID Bundle](https://media.wizards.com/2021/images/daily/en_ZM01G49jIt1.png)
+![MID Bundle](https://i.ormos.uk/3a/58/3a5852bffdac936d55e4613f4d1b9ee42c9a6119807d374c0e9b19ce7ecb84a0.png)
 
 Beginning with *Innistrad: Midnight Hunt*, Bundles now include eight Set Boosters! Each Set Booster comes with a guaranteed rare or mythic rare card and more—a foil card, beautiful art card, thematic commons and uncommons, plus a chance at a card from *The List*—making it exciting to open and add to any *Magic* player's collection.
 
@@ -201,7 +201,7 @@ The *Innistrad: Midnight Hunt* Bundle also includes traditional foil and non-foi
 
 # *Innistrad: Crimson Vow* Information
 
-![VOW key art](https://media.wizards.com/2021/images/daily/kokKXZC5j1.jpg)
+![VOW key art](https://i.ormos.uk/44/5e/445e29692e8ea32af9d35a53f7d1fffa8ac97907167ade329cb3f3765b2d82de.jpg)
 
 ![VOW Set Symbol](https://i.ormos.uk/94/6f/946fb8133affefa6d9b51250091d47c788db9551c6ba769b56803ff2e9796172.png)
 
@@ -222,12 +222,12 @@ The *Innistrad: Midnight Hunt* Bundle also includes traditional foil and non-foi
 *   Bundle and Gift Bundle
 *   Two Commander decks: Spirit Squadron and Vampiric Bloodline
 
-![VOW Family Image](https://media.wizards.com/2021/images/daily/en_qmVRTTPa2f1.png)
+![VOW Family Image](https://i.ormos.uk/85/91/85912d0654f03edf05f52d44b0f11053f2a978b7e3343c57b62ff87626fde25d.png)
 
-![VOW Draft Booster box](https://media.wizards.com/2021/images/daily/en_oIOA4wZXgK1.png)
+![VOW Draft Booster box](https://i.ormos.uk/eb/8a/eb8ae0ef44bae54425191e37f19a901fd7b6eb7b9e5aae96fc72bc9f39f70335.png)
 
-![VOW Set Booster Box](https://media.wizards.com/2021/images/daily/en_rffrtJI4H81.png)
+![VOW Set Booster Box](https://i.ormos.uk/da/48/da489e77cd3fad604a5517215b042ef768a50e8e17f0dd50c39e6bb07b02fde7.png)
 
-![VOW Collector Booster Box](https://media.wizards.com/2021/images/daily/en_Km4FYcQ6ZX1.png)
+![VOW Collector Booster Box](https://i.ormos.uk/7c/4e/7c4e8a9761af115c9bf1c8fa63ec05a5e0f63d21f7cc800b4cc9e37f957ffd48.png)
 
-![VOW Bundle](https://media.wizards.com/2021/images/daily/en_lW0yKZ9k0f1.png)
+![VOW Bundle](https://i.ormos.uk/58/6f/586fcc87e1c8bdaa48140f6386666c40166dad1fde64c8d5de6bc496a96cf8fd.png)

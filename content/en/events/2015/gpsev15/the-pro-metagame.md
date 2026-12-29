@@ -70,7 +70,7 @@ Of course, we're not going to reveal just yet who is running which deck exactly;
  1 Mardu  
  1 Temur
 
-![](http://media.wizards.com/2015/events/gpsev15/pro_metagame.jpg)  
+![](https://i.ormos.uk/b1/97/b197041306a804982e90e06b61e21281245575d50fa8f7aef96525a9362558ad.jpg)\
 *Crux of Fate*
 
 Because of the rather small sample size, one shouldn't overestimate these results, but there seems to be a clear trend here, or two. Maybe three. For one thing, [Crux of Fate](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) really appears to be the crux, the crucial puzzle piece that control decks were waiting for. Secondly, a somewhat midrange-y red-white beatdown deck is topping its curve with [Stormbreath Dragon](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon), asking the [Crux of Fate](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) players, "Well, what's it gonna be, pal? All Dragons or all non-Dragons?" And three, Standard continues to enjoy a high degree of diversity: There are aggressive decks, midrange decks, control decks, and with Green Devotion there even exists a strategy which often involves generating combo-esk amounts of mana via [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx).

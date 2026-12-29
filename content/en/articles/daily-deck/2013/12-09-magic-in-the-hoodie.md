@@ -59,14 +59,14 @@ In [today's Serious Fun article](/en/articles/seriousfun/2013/12-10-tis-the-seas
 
 We wanted to bring these up because once they sell out they are gone for good. Also because they are quite awesome. Don't take my word for it, though; check it out: 
 
-[![](http://media.wizards.com/images/magic/daily/arcana/Araca_ManaHoodies_12-15.jpg)](http://www.mtgmerch.com/catalogsearch/result/?q=hoodie)  
+[![](https://i.ormos.uk/64/15/641596d0e48ebe10ae5a3fcd1fee0096847f8f6ccfc08f07124dd91d88651524.jpg)](http://www.mtgmerch.com/catalogsearch/result/?q=hoodie)
 
 Something else we wanted to mention: if you order $50 or more on [MTGMerch.com](http://www.mtgmerch.com/) before December 15, you will get free shipping!
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Mike McArtor](https://i.ormos.uk/a8/00/a8004e42f8987318384cfc633ceb2317f018391e9e35cd2a330d6f9a40fa39c9.jpg)**Mike McArtor**  
 [@MKMEdits](https://twitter.com/MKMEdits)  

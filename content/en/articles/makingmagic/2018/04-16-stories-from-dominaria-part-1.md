@@ -162,7 +162,7 @@ One of the consequences of the Gatewatch's defeat at Nicol Bolas's hands was Nis
 
 This Saga's title is making two different references. First, it's making a reference to Chainer, a character from the *Odyssey* block story. Chainer was a member of the Cabal and became friends with Kamahl, the protagonist of *Odyssey*. The title also references *Chainer's Torment*, the novel for the *Torment* expansion in which Chainer is the main character.
 
-![Chainer's Torment](https://media.wizards.com/2018/images/daily/pG4TeH3Dsk.jpg)
+![Chainer's Torment](https://i.ormos.uk/e7/69/e7692c5073464d4198d3f1bcfa16960d6a95bc50589b6980bfecdac794677bcb.jpg)
 
 In vision design, we made a bunch of Sagas to demonstrate how we wanted them to work. Then, during set design, Kelly Digges, as the story liaison, figured out what stories they wanted the Sagas to represent. Each of the fourteen Sagas tells a story from Dominaria's past that has previously been referenced elsewhere, making each one an Easter egg for players familiar with the earlier story.
 

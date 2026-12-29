@@ -64,7 +64,7 @@ First, Syed cast [Dromoka's Command](https://web.archive.org/web/20150510000000/
 
 Following that, Kyoungsoo was out of gas, whereas Syed had the aforementioned Courser and added [Mastery of the Unseen](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) too. He generated some card advantage and gained some life, and soon Kyoungsoo packed up his cards for game two.
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_sf2_kyoungsoo.jpg)  
+![](https://i.ormos.uk/4b/7f/4b7f9c93e219a8b91d62a50bb8e34f057e139a5731671d3694b47fb191384220.jpg)\
 *Kyoungsoo Kim*
 
 Kyoungsoo Kim 0-1 Zan Syed
@@ -73,7 +73,7 @@ For the second game, Kyoungsoo opened on [Monastery Swiftspear](https://web.arch
 
 However, once again the green and white deck showed itself to be well equipped to remove threats: [Plummet](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet), [Plummet](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet), [Dromoka's Command](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command), [Dromoka's Command](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) … Kyoungsoo was out of creatures and gas, while Syed's deck only now really got going. [Collected Company](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) found [Arashin Cleric](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric) and Kyoungsoo couldn't even hope to win via burn anymore. He weighed his chances, found none, and offered his hand in concession.
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_sf2_syed.jpg)  
+![](https://i.ormos.uk/43/49/4349a470e1eb9d486b88f96a3a3877c25c761a298db63417dcac1a29ca2b3031.jpg)\
 *Zan Syed*
 
 Kyoungsoo Kim 0-2 Zan Syed

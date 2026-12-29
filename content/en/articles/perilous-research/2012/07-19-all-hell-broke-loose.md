@@ -225,7 +225,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, the newest **Magic Online** column here on **DailyMTG.com**. This column analyzes the Constructed formats of **Magic Online**. I've received a lot of great feedback on the last two columns. Many readers felt the Standard portion of the column seemed rushed because I was trying to fit too much information into too small of a space. This week, I'm going to focus on one format (in this case, Standard) and do a brief glimpse of another. I'll rotate the smaller format analyses from week to week.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr204_bonfire.jpg) 
+![](https://i.ormos.uk/59/0c/590c4aed72cb445aa0684100ce0fa0366baad18cf0fd2d87a8adbacfd56d7fce.jpg)
 
 Bonfire of the Damned | Art by [James Paick](https://web.archive.org/web/20120719000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22james+paick%22])
 
@@ -235,7 +235,7 @@ Bonfire of the Damned | Art by [James Paick](https://web.archive.org/web/2012071
 
 The Standard metagame is in flux. Last week, White-Blue Control decks were extremely well-positioned against a field of Midrange creature decks. As a result, many players started picking up a variety of Ramp strategies that are very strong against the White-Blue Midrange/Control decks. However, Ramp decks don't perform very well against traditional Delver decks. The metagame hit a sweet spot where a ton of decks became viable candidates to go undefeated in any given event. Here's a breakdown of the decks that went 4–0 in last Saturday's daily events.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr204_chart1.jpg) 
+![](https://i.ormos.uk/f7/06/f70695be26e9ce7a2ab149bf61b156e932fa99765d69761a46be72bf6adef5dc.jpg)
 
   
 
@@ -634,7 +634,7 @@ Standard is in a place where you should play whatever deck you're most comfortab
 
 As usual, the Modern metagame is wide open. Again, we have five unique archetypes being piloted to undefeated finishes. Here's a breakdown of the undefeated decks from last Saturday's Daily Events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr204_chart2.jpg) 
+![](https://i.ormos.uk/4f/f0/4ff0c95150203f6972a14e35352ba0cfa563d62ecd8aac3b77f946e51ddfc369.jpg)
 
   
   

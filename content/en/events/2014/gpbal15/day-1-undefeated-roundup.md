@@ -60,7 +60,7 @@ The top table for the round was also one of the fastest. [Foster](https://web.ar
 
 **Table 2: Chris Pikula vs. Greg Sokol** 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_D1undef-pikula.jpg)
+![](https://i.ormos.uk/79/51/79519bbb236b05f41a594c04b209783c0c748885cac367c52e50a2d3252350ac.jpg)
 
 *Chris Pikula (left) faced down Greg Sokol (right) in his run to 9-0 on Day 1.* 
 
@@ -70,7 +70,7 @@ While Pikula lost the first game against Sokol, playing two copies of [Icefeathe
 
 **Table 3: Andrew Elenbogen vs. Craig Wescoe** 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_D1undef-wescoe.jpg)
+![](https://i.ormos.uk/81/aa/81aa738d8510bdc22fb2ba4d622e0becc4d5ac92a0f9d0bdb70fb616add9be4e.jpg)
 
 *Craig Wescoe (left) raced against Andrew Elenbogen (right) to clinch another undefeated slot.* 
 
@@ -80,7 +80,7 @@ After swapping victories back-and-forth in the first and second games, Elenbogen
 
 **Table 4: (5) Reid Duke vs. Dan Jordan** 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_D1undef-duke.jpg)
+![](https://i.ormos.uk/00/a0/00a033eaff8e95e2337ce59c66819f46734274ae844acb143f0109083e3edeb6.jpg)
 
 *Fifth-ranked Reid Duke (left) got Villainous to defeat Dan Jordan (right) and remain perfect at Baltimore.* 
 
@@ -100,7 +100,7 @@ In three back-and-forth games, Cuneo relied on his removal and evasion – packi
 
 **Table 6: Michael Baraniecki vs. Frank Skarren** 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_D1undef-skarren.jpg)
+![](https://i.ormos.uk/e7/1a/e71ab4907ae5b4794acf8115843ae3c23e00473cce7aec19bf88e2131d976cb0.jpg)
 
 *Michael Baraniecki (left) tried to Butcher Frank Skarren (right), but was Helmsmashed instead.* 
 

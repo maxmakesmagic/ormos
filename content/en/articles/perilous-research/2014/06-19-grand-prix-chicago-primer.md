@@ -65,7 +65,7 @@ White-Black Midrange seems to be the most successful deck right now. The deck ma
 
 Jund Monsters attacks the format beautifully at the moment. The deck may be a bit weak to the control strategies, but even those matchups are close. In particular, [Xenagos, the Reveler](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) is great against the control decks and absolutely extraordinary against Black Devotion strategies and White-Black Midrange.
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/pr_wk24_xenegosthereveller.png)
+![](https://i.ormos.uk/c1/95/c19521f80cf90f2d5422319aa1858bbffd32d138734f3f6939db8bd0d03fb6d9.png)
 
 Red decks of all shapes and sizes are coming out of the woodwork. Four distinct Red strategies have been performing well on *Magic Online* over the last week.
 

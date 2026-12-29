@@ -87,7 +87,7 @@ The first game started with a stumble for Sigrist, who missed his third land dro
 
 Watanabe's [Marshmist Titan](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshmist+Titan) threatened to stop the assault, so Sigrist delayed it another turn with [Hubris](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hubris) to find time for a third land. When the Warhound eventually ran into the Titan, [Hour of Need](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Need) turned the tables to put a 4/4 flying Sphinx onto the battlefield. Ahead on life, Sigrist was making a show of what a little mana could do.
 
-![](http://media.wizards.com/2014/events/gpdc14/f_sigrist.jpg)
+![](https://i.ormos.uk/d1/40/d14036067ad55f26a48fde300b6407d2521b1ca4e431889a81b1b428bf162fed.jpg)
 
 *Mike Sigrist was digging deep to find a way out in the first game.* 
 

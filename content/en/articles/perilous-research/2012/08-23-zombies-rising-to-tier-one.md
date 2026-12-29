@@ -209,7 +209,7 @@ Delver decks are becoming more refined for the mirror match and many list are be
 
 Here's a quick breakdown of the decks that went undefeated in last Saturday's Standard Constructed Daily Events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr209_chart_1_edit_no_key.jpg) 
+![](https://i.ormos.uk/66/bb/66bbff21aadea7ab9250881bb8118b8e39bdde2c9906dd0050934fe77c4148c2.jpg)
 
   
 
@@ -663,7 +663,7 @@ It has been a few weeks since I've tackled Modern. Modern is quickly becoming on
 
 We'll start by breaking down the undefeated decks from last Saturday's daily events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr209_chart_2_no_key.jpg) 
+![](https://i.ormos.uk/61/dd/61dde42d72a415b7dc21a21815f02a68f292d4036265d268ff3f3210294f9263.jpg)
 
   
 

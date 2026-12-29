@@ -157,7 +157,7 @@ I cannot wait to play with Felhide Spiritmender in drafts, Block Constructed, St
 
 Player of the Month: December ([#MTGPoM](https://twitter.com/search?q=%23MTGPoM)) 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/ewuqqqzhcn_twtw_wk02_potm.jpg)  
+![](https://i.ormos.uk/f0/86/f086a85034e20193b98b89172f87b77916c7985db11296b8355df71266655db6.jpg)
 
 Pro Tour Hall of Famer William "Huey" Jensen is the December Player of the Month, based on his two Grand Prix Top 4 finishes during the month. He edged out Seth Manfield, who made the Top 8 of the same two Grand Prix but finished one rung lower in each of the brackets. Leading up to and continuing on after his Hall of Fame induction, Jensen has been playing **Magic** at the rate of players half his age. He played in more matches of December **Magic** than multiple permutations of Hall of Famers played in the entire year. 
 
@@ -167,12 +167,12 @@ With his win in December, each member of the so-called [Peach Garden Oath](https
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140117000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140117000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/d9/de/d9dee39340c1dc658c44fc61577d474844a91b5dde7e5c35b47ae251695e364d.png)](https://web.archive.org/web/20140117000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](https://i.ormos.uk/c7/28/c728dcc2b8b938d3c2486c7d9fdfe8b3ad02f9f69fd4e61ab041f724a5ed8bac.png)](https://web.archive.org/web/20140117000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Brian David-Marshall](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_briandavid-marshall.jpg)**Brian David-Marshall**  
 [@Top8Games](https://twitter.com/top8games)  

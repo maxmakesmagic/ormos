@@ -369,7 +369,7 @@ render_recovery:
 ---
 A deck that can cast Emrakul by turn three? Not just put on the battlefield, but *cast*, getting the extra turn and everything? As always, Modern is full of exciting surprises—I never thought I'd build a deck that could do *this*! 
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk12_292_cardart_emrakultheaeonstorn.jpg) 
+![](https://i.ormos.uk/63/96/6396fcd8330d7b2cd02bece4e61fc510c8b3f2da4ac71490e122cb6d9fdd9bd0.jpg)
 
 Emrakul, the Aeons Torn | Art by [Mark Tedin](https://web.archive.org/web/20140325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Mark+Tedin%22])
 
@@ -461,7 +461,7 @@ This deck's primary game plan is to accelerate into a Fist and slam an Emrakul�
 
 I definitely want another five-color accelerant, and at two mana this is one of the best options. Not only does it provide whatever color I'm in need of, but, unlike a spell, it also blocks well and helps stop some early damage—which is crucial in a deck like this. I'm happy with all four.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk12_292_eldrazi.jpg) 
+![](https://i.ormos.uk/77/e4/77e44112afda528b6e8e66344b9a9e2dcd72837f9b3c7102fbef0beb5a6928fd.jpg)
 
   
 
@@ -529,7 +529,7 @@ Decks like this are all about assembling combinations of certain cards—and any
 
 In addition to Serum Visions, I'd like another one mana dig spell. The two top contenders for me are Faithless Looting and Sleight of Hand. They both look at the same number of cards, but Looting also flashes back. Sleight stays at card parity whole Looting immediately puts you down a card (not counting the "card" of flashback"—but with the potential to draw redundant combo pieces, Faithless Looting lets you get rid of cards in your hand that aren't doing a lot which helps nullify that problem. I would give the edge to Looting here. 
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk12_292_spells.jpg) 
+![](https://i.ormos.uk/d2/8b/d28ba3912ae07577a6fa4e10e4543e9e2ade4c56e9499d3897333556b6a8b614.jpg)
 
   
 
@@ -1749,14 +1749,14 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Details_Static.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140424103615/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20140325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Born%20of%20the%20Gods%22]) 
+[![](https://i.ormos.uk/ba/1e/ba1ee738a878628ea5e6e199ece97024b69053baae204a07e18949c77551a441.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](https://i.ormos.uk/03/24/0324ecda118b1364fa6035d049830efd07a6d4b2e54d65f3a1c65c57e8602af7.png)](https://web.archive.org/web/20140424103615/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) [![](https://i.ormos.uk/20/96/20965d6cf588e4a5fca465d7439dacbb36bca117650fb9c04f700cf3bba00b58.png)](https://web.archive.org/web/20140325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Born%20of%20the%20Gods%22])
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

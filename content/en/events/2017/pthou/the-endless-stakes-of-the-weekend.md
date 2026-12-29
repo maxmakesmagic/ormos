@@ -73,7 +73,7 @@ Okay, so let's get down to business, tackling them in order.
 
 # Player of the Year
 
-![](http://media.wizards.com/2017/events/pthou/carvalho_poty.jpg)  
+![](https://i.ormos.uk/48/c6/48c6773dfaecd860b64b1ccdcb6897c36d49beaf27042e9038675ba632dc6d86.jpg)\
  Márcio Carvalho has a sizable lead for the Player of the Year title.
 
 Heading into the event, the frontrunner for Player of the Year is last year's Draft Master, first-ranked Márcio Carvalho. He's pretty far ahead of the rest of the pack, but not insurmountably so. If Carvalho does poorly here—which I'll admit is unlikely—a strong Top 8 finish from any of the other top players will help them leapfrog into first place. This exact situation has already happened twice in the last two years. Two years ago, we saw Mike Sigrist steal the title from Eric Froehlich in that famous Pro Tour *Magic Origins* semifinals, and last year, fifth-ranked Owen Turtenwald usurped ninth-ranked Seth Manfield on the final Sunday.
@@ -84,10 +84,10 @@ There are few outside shots for (8) Kelvin Chew, (5) Owen Turtenwald (to back-to
 
 # Rookie of the Year
 
-![](http://media.wizards.com/2017/events/pthou/hull_rookie.jpg)  
+![](https://i.ormos.uk/27/bb/27bb1f3c938984e1412e278aed234f798988436d9c5a7dab8cb3e9f71b622749.jpg)\
 *While Ben Hull has a lead in the Rookie of the Year race, Makis Matsoukas of Greece isn't far behind.*
 
-![](http://media.wizards.com/2017/events/pthou/matsoukas_rookie.jpg)
+![](https://i.ormos.uk/cc/7b/cc7b6f4ce06a1dc306c86c1cef369a450403182d7a12b34ac13cb39a04e1b2d3.jpg)
 
 It's Canadian newcomer Ben Hull in the lead for Rookie of the Year coming into the tournament, though he is quick to downplay his accomplishment, noting that finishing well in the first Pro Tour of the year gave him a distinct advantage. "Don't get me wrong; it could be real cool if I win," he noted. And his friends betrayed his cool exterior by saying he's been doing nothing but dissecting pro-point scenarios leading up to the weekend, so he's still in it to win it.
 
@@ -97,7 +97,7 @@ The player's total Hull's been tabulating is for Makis Matsoukas, the Greek play
 
 This unique category can look the most different from the other races. Often there is overlap between the Player of the Year category, the World Championship and the Pro Tour Team Series with the same names and faces. But unlike any of those, the actual pro points earned at the event don't matter for the Masters. The only thing these categories care about is your Pro Tour record in the given format. In fact, two of the three leaders don't even have a Pro Tour Top 8 to their names!
 
-![](http://media.wizards.com/2017/events/pthou/races_woo.jpg)  
+![](https://i.ormos.uk/01/71/01711d1ce42610d289e2804527870c3fb197f924f011036caf3d259e3f18126d.jpg)\
 *The lead is narrow, but Travis Woo headed into this weekend at the top of the Draft Master standings.*
 
 Starting with the race for Draft Master, Travis Woo is edging out the field by a single point. Since there are only six rounds of draft total, if Woo can manage 3-0 and 3-0, he is a lock to win. But if he drops just one round, everything can go up in smoke.
@@ -106,10 +106,10 @@ Pro Tour Hall of Fame-elect (10) Martin Jůza and Pro Tour Hall of Fame member (
 
 When reached for comment, Calcano said he wasn't paying any attention to others' results. "I'm going play as good as I can every round. Nothing good will come from worrying about it."
 
-![](http://media.wizards.com/2017/events/pthou/mclaren_master.jpg)  
+![](https://i.ormos.uk/1d/09/1d0998a52d3e5db15d317e179d11931aecc9283768bef1b2eb181f1a0424ac8a.jpg)\
 *The race was event tighter for Standard Master leaders Shaun McLaren and Steve Hatto, who had a lot of rounds left to go before either were safe.*
 
-*![](http://media.wizards.com/2017/events/pthou/hatto_master.jpg)*
+*![](https://i.ormos.uk/33/7d/337de416e0d69f4c80a281284364628256ce8ee55e88e783fb417d5a6cc40784.jpg)*
 
 Turning toward Standard Master, things get murkier. With four more rounds of Standard than Draft, the math is trickier. Because the two players tied for the lead (Pro Tour Champion, Canada's Shaun McLaren, and Luxembourg's Steve Hatto) are ahead by less than a win, and going 10-0 in Standard is extremely unlikely, it's possible neither of these names will have meaning in the race by the end of Saturday. Heck, maybe even by the end of today!
 
@@ -135,7 +135,7 @@ The exact names will have to wait until the end of the Tour, like David Foster W
 
 We saved this for last, because it gets extensive. This race is to see which two teams will face off at the Pro Tour Team Series finals at the World Championship, so unlike every other contest here, second place is just as good as first.
 
-![](http://media.wizards.com/2017/images/ptlogos/musashi_logo.png)
+![](https://i.ormos.uk/fe/83/fe830a744e8ff4e37258878718b5cd2542d108b350711f6f534d945c033c411f.png)
 
 That statement must be a relief for many teams, as catching the number one team will be a feat indeed. Japan's Team Musashi—named after a famous feudal Japanese ronin—has sliced and diced its way to a healthy lead at the top of the standings. The powerhouse team of (23) Kentaro Yamamoto, (4) Yuuya Watanabe, (13) Ken Yukuhiro, Yuuki Ichikawa, Teruya Kakumae, and (2) Shota Yasooka are seemingly secure in their space at the top of the mountain—and certainly their space in the top two. Something truly cataclysmic would have to happen to not see them at the World Championships in their uniforms, fighting as a team.
 
@@ -145,31 +145,31 @@ There are few mathematical scenarios where a team overtakes Genesis without putt
 
 This is a truly exciting race, as everyone can find a favorite team to back.
 
-![](http://media.wizards.com/2017/images/ptlogos/genesis_logo.png)
+![](https://i.ormos.uk/d0/0f/d00f3f5324b0602f3db9e053a38479153650b3c92753b318defca177e85bf31e.png)
 
 Genesis is a team forged out of the ashes of various old teams, all thick as thieves despite the Atlantic Ocean between them. (6) Brad Nelson, (19) Lukas Blohon, (9) Seth Manfield, Martin Dang, (12) Martin Müller, and Thomas Hendricks (who replaced the now-Wizards staff member Michael Majors) have been seen traveling as a pack before this year, whether on a team, or just as strong friends. This amazing year has solidified the idea that when you like testing and hanging with someone, your results can reflect your happiness.
 
-![](http://media.wizards.com/2017/images/ptlogos/mtgmintcard_logo.png)
+![](https://i.ormos.uk/8c/87/8c8795bf968acc2626f8463bcf7938494442e7584463e9807e20b9604a25f81d.png)
 
 MTG Mint Card has a transcontinental gang of Pro Tour mainstays with (11) Lee Shi Tian, Jason Chung, Huang Hao-Shan, (8) Kelvin Chew, (18) Eduardo Sajgalik, and Nam Sung Wook. And they even purposefully built their team to make sure their sixth player, Nam, could get qualified for the last Pro Tour of the year. That's a friendship story indeed. Most players on Mint Card hail from a less-heralded section of the *Magic* world, non-Japan Asia (Hong Kong, Chinese Taipei, New Zealand, Singapore, and South Korea). But this year's strong showing has helped solidify the role of greater APAC region in the tournament *Magic* universe.
 
-![](http://media.wizards.com/2017/images/ptlogos/MTG_PuzzleQuest_logo2.png)
+![](https://i.ormos.uk/2c/51/2c51d9a32a49a17dfa64a8eeaae75407ae602420e5f57308c1be83a9ac55f688.png)
 
 Puzzle Quest is simply a collection of some of the best players in the history of the game. (3) Reid Duke, (5) Owen Turtenwald, (17) William Jensen, Jon Finkel, Andrew Cuneo, and Paul Rietzl reinforced that status last weekend, putting three players in Grand Prix Top 8s between Kyoto and Toronto, with "Huey" Jensen taking home the Kyoto trophy. Betting against these players is never a good choice. Their Pro Tour testing is famously rigorous, and their results reflect their work ethic.
 
-![](http://media.wizards.com/2017/images/ptlogos/ChannelFireball_ice_logo.png)
+![](https://i.ormos.uk/f0/bc/f0bc4930dd625c3927b0d277d3518f33a6d9cd1a26918173d43f6671ff7c6c94.png)
 
 The same could be said for ChannelFireball Ice, with (7) Paulo Vitor Damo da Rosa, Mike Sigrist, Joel Larsson, Ben Stark, Ondřej Stráský, and (16) Eric Froehlich. With three Pro Tour Hall of Famers, and potential future ones as well, this is a team of veterans showing the youngster Stráský the ropes. It feels weird calling a two-time Pro Tour Top 8er a youngster, but with 24 total from the rest of the team, yes, Stráský is young.
 
-![](http://media.wizards.com/2017/images/ptlogos/erueka_logo.png)
+![](https://i.ormos.uk/9c/b3/9cb344773cb286976087fb4a4c253c12d7c4fd8fefd0afe9af58849b51ca634a.png)
 
 EUreka, though very different from the old team of the same name, is a pan-European troupe who've stuck together despite the various changes that have befallen the team over the years. Immanuel Gerschenson, Valentin Mackl, Patrick Dickmann, Steve Hatto, Aleksa Telarov, and Marc Tobiasch have 15 Grand Prix Top 8s, 4 wins, and a three Pro Tour Top 8s among them, and Tobiasch's strong showing at Pro Tour *Amonkhet*, along with Hatto in the lead for Constructed Master, their loyalty has been rewarded.
 
-![](http://media.wizards.com/2017/images/ptlogos/mutiny_logo.png)
+![](https://i.ormos.uk/23/d8/23d8b5bc6da06f8d6b2aca4788d3d4b8e719e50638eec2f7544d5683cf50dc3d.png)
 
 Team Mutiny is a team I find myself personally rooting for. Made up of a veritable mismosh of Americans, this potent crew has shown that America can truly be a melting pot. David Ochoa, Joshua Cho, Matthew Severa, Samuel Black, and Pro Tour *Amonkhet* winner Gerry Thompson are all names well known in the States if not the world, and even though they are a player down for this last event, don't be surprised if they do something spectacular to become the true Cinderella story of this first year in the Pro Tour Team Series.
 
-![](http://media.wizards.com/2017/images/ptlogos/lingering-solo-trans_logo.png)
+![](https://i.ormos.uk/49/d5/49d5e920c3ed599c1f0064def9706e15427867e1a80a7b88cf3b69042875631c.png)
 
 Lastly, but not leastly, the true mélange—Lingering Souls, the most aptly name team in the bunch. This group was built of disparate parts, but have voltron'd themselves into the main-event picture, bringing up all their statures in the process. Shaheen Soorani, Chris Fennell, Travis Woo, Andreas Ganz, Ashraf Abou Omar, and Donald Smith are all names you've liked heard before, but their working together was an experiment to say the least. And being ranked fourth, with a strong chance at going to the World Championship as a unit, it seems the experiment was successful.
 

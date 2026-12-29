@@ -69,7 +69,7 @@ Jérémy Dezani considered the debate about cutting lands exaggerated. "Lots of 
 
 The French pro player didn't mince words here, and he hadn't done so at the beginning of the weekend either when he said that he felt very confident about the Booster Draft portion of the event. After all, Dezani had a title to defend, from when the Pro Tour had last made a stop in Dublin, in 2013. When asked about the likelihood of a repeat he said, "There are so many people here, and there's only one of me. So in a way, I guess I have one chance out of a couple of hundred, but I think it's a good chance."
 
-![](http://media.wizards.com/2017/events/ptaer/dezani_draft.jpg)  
+![](https://i.ormos.uk/a8/a4/a8a41b4624de8864ae0c51619244be3f0e7363ec13a37eecb70bf69e6582cc6c.jpg)\
 *Jérémy Dezani came into this event with high expectations of his Limited rounds, and he was not disappointed, securing a 6-0 in Booster Draft matches to give him a shot at repeating his finish in 2013, when the Pro Tour first visited Dublin.*
 
 The secret to Dezani's success in Limited this weekend was doing things his own way, making up his own mind, and not being afraid to go against conventional wisdom. For instance, he had his very own color rankings. "In my opinion, blue is the best color by far, then comes green, then red, then white, then black."

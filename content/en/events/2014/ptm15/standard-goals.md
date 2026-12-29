@@ -74,7 +74,7 @@ I continued by asking what particular goals or aspirations each of these players
 
 Brian Kibler wanted to build a deck filled with synergy, but it wasn't meant to be. Kibler felt that playing for specific combinations of creatures would be a recipe for disaster in a format that's dominated by a deck that plays four copies of Thoughseize and often more than twelve one-for-one removal spells. [Generator Servant](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Generator+Servant) and [Spirit Bonds](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds) ended up not being quite good enough for his Standard deck, but it wasn't for lack of trying. 
 
-![](http://media.wizards.com/2014/events/ptm15/kibler_standard.jpg)
+![](https://i.ormos.uk/0e/9b/0e9b6f7359ce48d5d434befc39680abc4f9d690f4958591d4ebb629305594a34.jpg)
 
 *Hall of Famer Kibler explored the possibilities, but ultimately stuck with an old reliable archetype to combat Black Devotion.* 
 
@@ -82,7 +82,7 @@ Brian Kibler wanted to build a deck filled with synergy, but it wasn't meant to 
 
 Kenji Tsumura felt that the Standard format was already well-established. As a result, his teammates and he felt that each of them should be playing the deck they have the most experience with. Tsumura told me that this is the last big Standard tournament of the season and that actual experience and number of played hours with a deck are more important that a percentage point or two in a particular match-up. 
 
-![](http://media.wizards.com/2014/events/ptm15/tsumura_standard.jpg)
+![](https://i.ormos.uk/7b/3d/7b3d31d705bc94c2b5589ca13b7aaec4a9f8fcaf0d47017c172bd9c3c82fb125.jpg)
 
 *Hall of Famer Kenji Tsumura and his team felt that playing the Standard deck that they were most familiar with would be the best choice for this event.* 
 

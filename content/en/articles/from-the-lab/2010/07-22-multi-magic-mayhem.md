@@ -116,27 +116,27 @@ Future Magic
 
 I was thinking about cards that are just plain fun in multiplayer, and thought of cards like [Eureka](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eureka) and [Incoming!](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incoming%21) It wasn't until I thought of [Hypergenesis](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypergenesis) that I had a great idea for a format. This format involves an alternate win condition, and is inspired by numerous time travel related stories. Any number of players can start out the game.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl100_hyperArt.jpg)  
+![](https://i.ormos.uk/3a/1c/3a1c2dc109381ebbc6f8c8ef6f1a546986491bc473967be345d8076bd4c90e01.jpg)
 
 Before the game begins, each player removes four nonland cards from their deck, shuffles them together, and places them in a pile next to his or her graveyard. This is each player's "future pile." Each card must have a different title: You can't put all four [Lightning Bolt](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s in your future pile. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl100_4Backs.jpg)  
+![](https://i.ormos.uk/3a/2d/3a2d75d40aadf2693e0aa933fdb9b286e996e707da63dab5b5a72606c933bb20.jpg)
 
 The game begins like a regular game of Free-For-All **Magic**. Each player develops their board and begins to play. At the end of every fourth turn (when each player has taken their fourth, or eighth, or twelfth (or so on) turn) each player reveals the top of his or her future pile and casts that card without paying its mana cost. This action cannot be countered or prevented in any way.
 
 The game then resumes the turn cycle, except that each player now either has a permanent from the future on the board or has cast a non-permanent instant or sorcery from the future. If these "future cards" would leave play or go to the graveyard or be exiled, they are instead shuffled back into your library. This is where the alternative win condition comes along. The goal now becomes: to honor the self-fulfilling prophecy and find the future card again (through drawing, tutoring, or something else) and cast it. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl100_timeMachine1.jpg)  
+![](https://i.ormos.uk/5e/a0/5ea015153229ddd144bde92ec1124c2d900fbd52c67bdd8c0a80e7c77a75be18.jpg)
 
 When you cast the future cards again, instead of entering the battlefield or going on the stack, they go to the bottom of the future pile. In effect, you're sending the card back in time, completing the self-fulfilling prophecy. The player's task, while still playing **Magic**, is to send all four future cards "to the past," getting them back to the future pile. The first player to send all four back in time wins the game. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl100_timeMachine2.jpg)  
+![](https://i.ormos.uk/b3/6a/b36afcb9c51a7660b8b250701c95382c22c19795dc4f55c728feebdc5c3e8303.jpg)
 
 Of course, among all these time-hopping shenanigans, you're still playing **Magic**, and that's where multiple players make things interesting. Your future cards can be anything: A giant win condition, a global effect, or an answer to absolutely anything on the board. If you reduce a player's life total to 0, of course, they lose, which means players have to think about regular **Magic***and* time travelling.
 
 Here are some nitpicky sub-rules. Future cards can't go back in time twice; once you put a future card back in the future pile, you're done with that one and it won't come back on the next fourth turn. Also, it's okay if you have other copies of your future card in your deck. Any copy of the future card can qualify as the one you send back in time (which raises some intriguing paradoxical questions, of course, but I'm saying it's okay.) So if your future card is a [Lightning Bolt](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), which is cast for free and gets shuffled into your library, and you happen to have another copy of [Lightning Bolt](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) in your hand, you can cast that and put it in the future pile.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl100_crystalBall.jpg)  
+![](https://i.ormos.uk/83/91/8391ca6d3818a31e2f6723583ac6b6df0bdcfac996c2baf4a6c00f062c4378db.jpg)
 
 What's fun is to remember what your future cards actually did in game play. If your future [Lightning Bolt](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) comes in and kills an opponent's [Birds of Paradise](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), later on when you cast [Lightning Bolt](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) (and put it in the future pile) you can say, "[Lightning Bolt](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), targeting [Birds of Paradise](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) from four turns ago!" And that's exactly what will have happened!
 
@@ -146,13 +146,13 @@ Mind Swap Magic
 
 This last format is straightforward in concept but exciting in action. You start out with any number of players, and begin the game playing Free-For-All **Magic** as you all would normally. However, after every two turns (or one turn for more insanity, but right now let's just go with two), each player stands up and moves clockwise, taking the deck, hand, graveyard, life, and permanents of the person to his or her left. In effect you've swapped minds with that player.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl100_bazarTrader.jpg)  
+![](https://i.ormos.uk/f5/d1/f5d1b28f71e2ab1a217e9b1eca93389390ffdca518f1121e50373be61a7865fa.jpg)
 
 The key rule is: You can win with any deck. You don't have to end up in your own mind to win; you can do it from anyone's. Thus, it's interesting to see the battlefield prosper with the minds constantly swapping. When a player is knocked out, that mind and that library goes. 
 
 This is cool enough, but I've added some neat quirks. I wanted to give players the potential to go into anyone's mind in the middle of game play, instead of just after every second turn. So here's the rule for this format: If you could ever target a player (cast a spell or activate an ability with 'target player' in it) you could choose to ignore the effects of that spell or ability and instead, swap minds with them. For example, if you wanted to, you could cast [Lightning Bolt](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) targeting another player, and instead of them taking 3 damage, you could choose to swap minds with them. That player would then finish your turn, and you'd be behind another library. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl100_liliana.jpg)  
+![](https://i.ormos.uk/ad/2c/ad2c553fc4689f3765c06eaa03616e572a864d30c5597d18129ad62f0ea7ce85.jpg)
 
 The other neat quirk is with planeswalkers. As flavorful equivalents to players, I wanted to get them in on the action as well. The concept of loyalty means they are loyal to the player who pulled them from the Blind Eternities. For the purposes of this format, I'm going to say they intricately know which mind cast them, not which deck. In shorter words, if you control planeswalkers, they follow your mind around; they, like you, go to the next battlefield. So to sum up both rules, if you control a [Liliana Vess](https://web.archive.org/web/20100722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess), and activate her +1 ability, you could choose to switch minds with the targeted player (instead of having him or her discard) and Liliana would follow you.
 

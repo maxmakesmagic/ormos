@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Today—yes, today—we are kicking off the open beta testing period for a new app we're calling *Magic: The Gathering* Companion. Companion is being built for *Magic* fans right in front of them—and we want your feedback!
 
-![Logo](https://media.wizards.com/2019/images/daily/Companion_logo_v2.png)
+![Logo](https://i.ormos.uk/54/a8/54a86c3a8583cc670bf49fda265674b9b43db8bb56d81c05d0b755fe49802bc9.png)
 
 We're starting the open beta with the app's first functionality, a home tournament organizer that empowers players to organize and scorekeep their own events. You'll be able to run events with anywhere from 2–16 players with much of the functionality of an organized tournament.
 

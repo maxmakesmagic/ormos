@@ -80,7 +80,7 @@ It wasn't long before that more than Parke could handle.
 
 In the second game Parke led strong with evasive creatures – Krenko's Enforcer and [Sungrace Pegasus](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sungrace+Pegasus) – but Nelson was ready to block with Crowd's Favor off [Goblin Roughrider](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Roughrider). [Brawl](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brawl)er's Plate and [Scrapyard Mongrel](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapyard+Mongrel) replaced Parke's lost Enforcer, though Nelson was content to trade more away to keep Parke's battlefield diminished. 
 
-![](http://media.wizards.com/2014/events/gpslc14/nelson_qf.jpg)
+![](https://i.ormos.uk/70/fe/70fe9b3477e1065c3cf9020ad0b96818e42a0402d97ba804afde96d4b72b3278.jpg)
 
   
 

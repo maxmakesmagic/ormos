@@ -60,7 +60,7 @@ That was the story of Pro Tour *Oath of the Gatewatch*, in a nutshell. Then the 
 
 "People soon turned to White-Blue, [Eldrazi Displacer](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) and [Drowner of Hope](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope) being the main reasons," said Anteri. "Displacer deals with [Endless One](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One) and forms a powerful late-game combination with [Drowner of Hope](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope). The Drowner itself offers a great tempo swing which can help win the race. The deck is strong in all three stages of the game: early, mid, and late."
 
-![](http://media.wizards.com/2016/events/gpbol16/BOL_evolution_anteri.jpg)  
+![](https://i.ormos.uk/66/d3/66d35b2739fd316c815d931c3bdf5e3571e75713f42c217ac9723f5577f8ee86.jpg)\
 *Fabrizio Anteri*
 
 However, people looking to fight the Eldrazi menace with non-Eldrazi decks were gearing up too.
@@ -85,7 +85,7 @@ Grimmer pointed out that from then on it's all about mana advantage to get the m
 
 "Sometimes someone will develop such a huge advantage in Scion tokens that he's able to win via damage after all. Sometimes you need to run the opponent out of cards by repeatedly using [Eldrazi Displacer](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) on [Thought-Knot Seer](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer)," said Grimmer. "As soon as the opponent gets a second Displacer online, which is likely due to [Eye of Ugin](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin), even the removal spells don't really do anything anymore."
 
-![](http://media.wizards.com/2016/events/gpbol16/BOL_evolution_grimmer.jpg)  
+![](https://i.ormos.uk/e2/b3/e2b393780279124ac22929d2aefad7fe5072b3887edf0a8a014f9236af57c95a.jpg)\
 *Jasper Grimmer*
 
 Grimmer was sideboarding a number of [Oblivion Sower](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower)s which both help with the mana as well as the decking and provide additional shots at the all-important [Eye of Ugin](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin). His most interesting tech, however, was the combination of [Tomb of the Spirit Dragon](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+of+the+Spirit+Dragon) and [Spellskite](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite).

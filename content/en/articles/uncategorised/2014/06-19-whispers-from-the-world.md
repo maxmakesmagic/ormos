@@ -76,7 +76,7 @@ render_recovery:
 ---
 In multiplayer games, honesty is not always the best policy.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk24_cardart_winddancer.jpg)
+![](https://i.ormos.uk/e3/5f/e35fbb521e25405972bb5a66d7ae034c4470614e3dd707807f368f25014be7ad.jpg)
 
 [Wind Dancer](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Dancer) | Art by [Cynthia Sheppard](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Cynthia%20Sheppard%22])
 

@@ -58,7 +58,7 @@ Another card that's caught the eye of Ochoa is [Eidolon of the Great Revel](http
 
 "Generally, it's going to be more than [Lightning Bolt](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)," Ochoa explained. "If it does more than 3 damage it's done what you're looking for."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/ochoa.jpg)
+![](https://i.ormos.uk/90/91/90911321e0e7f087a12e62245da23ee1808bf7dfc14e202a329ea283239c6873.jpg)
 
 *David Ochoa is as fierce a Grand Prix warrior as [Nissa Revane](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane) had ever seen.* 
 

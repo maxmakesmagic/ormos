@@ -85,7 +85,7 @@ After we announced Direct Challenge back in November, it didn't take long for pe
 
 In addition, we've added some customization options to Direct Challenges. On the Direct Challenge play blade, there is now a Challenge Options drop-down that allows you to choose the format (best-of-one or best-of-three), as well as who goes first. You can pick from Coin Flip (where the game randomly determines who goes first), You Win Coin Flip, or Opponent Wins Coin Flip.For reference, the winner of the coin flip will be on the play in best-of-one and will choosein best-of-three.By default, the options are set to best-of-one and coin flip, and you'll want to coordinate with your friends if you make any changes. The abilityto choose who goes first has been another popular feature request, and we're excited to see all the fun things players can do with these new options available to them.
 
-![Challenge Options](https://media.wizards.com/2019/images/daily/mtga_challenge_options.gif)
+![Challenge Options](https://i.ormos.uk/aa/20/aa20777c5177e027a376271f1597362ef6a0c49b2adcfaedacd0a565cdad9de8.gif)
 
 # Discord Integration
 
@@ -95,7 +95,7 @@ We'll have a full guide and walkthrough of the new Discord features once the pat
 
 # Deck Builder Improvements
 
-![Deck Selection](https://media.wizards.com/2019/images/daily/mtga_deck_selection.gif)
+![Deck Selection](https://i.ormos.uk/90/63/90630718bb8b11cbb494242a1de8e8401b571445537cb8035a17434ac3262cc6.gif)
 
 It's here! It's finally here! With the February update, we've completed our long awaited rebuild of the Deck Builder. For the development team, we got to play "good code, bad code," squish some bugs, and do a lot of housekeeping with the underlying tools and system architecture. For players—you get new features! The Deck Builder now supports multiple views and zooming options, an improved deck details page, changes to adding lands, and you can now sort your decks by format (Standard, Singleton, Pauper, etc.).
 

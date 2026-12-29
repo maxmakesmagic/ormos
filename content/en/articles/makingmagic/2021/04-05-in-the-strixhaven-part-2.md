@@ -96,7 +96,7 @@ render_recovery:
 
 # University Tour
 
-![Archway Commons](https://media.wizards.com/2021/images/daily/c4rd4r7_STX_Archway-Commons.jpg)
+![Archway Commons](https://i.ormos.uk/af/1f/af1f25b13296af0620cadad6a5b7821fbe1fbc2a499e059ebaa4b74fa4fe208d.jpg)
 
 Archway Commons | Art by: [Piotr Dura](https://web.archive.org/web/20210405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Dura%22%5D)
 
@@ -118,7 +118,7 @@ I'll now walk you through each college and explain how we designed each one.
 
 ## Silverquill College
 
-![Silverquill Campus](https://media.wizards.com/2021/images/daily/c4rd4r7_STX_Silverquill-Campus.jpg)
+![Silverquill Campus](https://i.ormos.uk/5c/d8/5cd8f1b54eb789d2830417f2a36ecb5ee622b30e26bd732b81dca07020a44116.jpg)
 
 Silverquill Campus | Art by: [Titus Lunter](https://web.archive.org/web/20210405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 
@@ -130,7 +130,7 @@ How could we make that about words? That's when it hit me, what if each college 
 
 ## Prismari College
 
-![Prismari Campus](https://media.wizards.com/2021/images/daily/c4rd4r7_STX_Prismari-Campus.jpg)
+![Prismari Campus](https://i.ormos.uk/a6/d8/a6d8722a26b6f560367f20007e82116990eb4f93f6e168dd071b382728ea2868.jpg)
 
 Prismari Campus | Art by: [Adam Paquette](https://web.archive.org/web/20210405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -140,7 +140,7 @@ Mechanically, the key was to look at what Izzet did with instants and sorceries 
 
 ## Witherbloom College
 
-![Witherbloom College](https://media.wizards.com/2021/images/daily/RZ142wupm4.jpg)
+![Witherbloom College](https://i.ormos.uk/0f/b4/0fb4edecbef8111478ec51a0f58bd79dadd3a6e6a59cdefc4c7b8ca023c9cb4a.jpg)
 
 Witherbloom College | Art by: [Alayna Danner](https://web.archive.org/web/20210405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alayna%20Danner%22%5D)
 
@@ -150,7 +150,7 @@ Another nice thing about this direction was that normally, the default for "life
 
 ## Lorehold College
 
-![Lorehold Campus](https://media.wizards.com/2021/images/daily/c4rd4r7_STX_Lorehold-Campus.jpg)
+![Lorehold Campus](https://i.ormos.uk/37/4e/374e72bdb9276d8f7c207ca89f1d4b3771b1ad773aadbc9cc05f8b2a81af55a5.jpg)
 
 Lorehold Campus | Art by: [Titus Lunter](https://web.archive.org/web/20210405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 
@@ -160,7 +160,7 @@ On paper, that sounded really cool. The problem was that black and green are the
 
 ## Quandrix College
 
-![Quandrix Campus](https://media.wizards.com/2021/images/daily/c4rd4r7_STX_Quandrix-Campus.jpg)
+![Quandrix Campus](https://i.ormos.uk/34/f7/34f77f4908a392975250fbf153d16ff86ff49628bc5d5b87164f680b7af0b753.jpg)
 
 Quandrix Campus | Art by: [Piotr Dura](https://web.archive.org/web/20210405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Dura%22%5D)
 

@@ -85,7 +85,7 @@ When the Commander format took off, Niv-Mizzet was a very popular early commande
 
 So when we went back, we even put him into the first-ever image we showed people, what we call the "key art" for the set.
 
-![Niv-Mizzet](https://media.wizards.com/2019/images/daily/sdfj8dlsDjfo.jpg)
+![Niv-Mizzet](https://i.ormos.uk/b9/35/b93574575867ba1dd7bbae9b68743fccd6b3649f55c0d425473e76fbc07dda08.jpg)
 
 Art by: [Jaime Jones](https://web.archive.org/web/20190412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jaime%20Jones%22%5D)
 
@@ -109,7 +109,7 @@ Remember all those Izzet experiments and projects? Well, this is what Niv-Mizzet
 
 I'll let our fine Creative folks get more into that elsewhere. But from a design perspective, we knew we needed to make a five-color Niv-Mizzet. It should be something different—a five color card in a Ravnica set is a true oddity—and yet something that lived up the Niv-Mizzet name.
 
-![](https://media.wizards.com/2019/images/daily/bLG2k7cTGk.jpg)
+![](https://i.ormos.uk/5a/be/5abeb54f29a6a27f580b314521de593a780dc3e8d1296ebe4754146517ad9ffe.jpg)
 
 Niv-Mizzet Reborn | Art by: [Raymond Swanland](https://web.archive.org/web/20190412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raymond%20Swanland%22%5D)
 

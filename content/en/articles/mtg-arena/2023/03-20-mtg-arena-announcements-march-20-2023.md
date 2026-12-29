@@ -76,7 +76,7 @@ A huge congratulations to the winners of the Arena Championship 2 event that was
 
 ## *Shadows over Innistrad Remastered* Arrives Tomorrow!
 
-![Shadows over Innistrad Remastered logo](https://media.wizards.com/2023/images/daily/en_hero_sir.jpg) 
+![Shadows over Innistrad Remastered logo](https://i.ormos.uk/dc/16/dc166b02142a1c5e38afaf26514180bccf880ce1dd0b777fc31c320c9bdd2cc4.jpg)
 
 Innistrad haunts *MTG Arena* once more when *Shadows over Innistrad Remastered* arrives tomorrow, March 21!
 
@@ -101,7 +101,7 @@ We look forward to seeing you there!
 
 ## April 1–2 Arena Open: *Shadows over Innistrad Remastered*
 
-![April 1–2 Arena Open Shadows over Innistrad Remastered, artwork Ulrich of the Krallenhorde by Slawomir Maniak](https://media.wizards.com/2023/images/daily/wrup7oyegi8l.jpg) 
+![April 1–2 Arena Open Shadows over Innistrad Remastered, artwork Ulrich of the Krallenhorde by Slawomir Maniak](https://i.ormos.uk/50/c2/50c2ccfc9f2782e6a32a22074c70a1407f738c580229f8c78a6ecbb4349b8c33.jpg)
 
 We're closing in on the next Arena Open, scheduled for April 1–2. Flex your skills with the new *Shadows over Innistrad Remastered* set in Limited matches for a chance to earn not only May Qualifier Weekend invitations, but as much as $2,000—no April Fool's joke here!
 
@@ -109,7 +109,7 @@ This Arena Open falls in the Shadows of the Past schedule, and that means the th
 
 ## Qualifier Play-In Best-of-One April 1
 
-![Qualifier Play-In logo](https://media.wizards.com/2022/images/daily/logo_play-in_blue_850.jpg) 
+![Qualifier Play-In logo](https://i.ormos.uk/5e/66/5e66ba6682cb77805d42837d4b53325549fde6f6f80d46cbdbd6903d007790de.jpg)
 
 There's a lot happening on the April 1, including a [Best-of-One Qualifier Play-In event](https://www.magic.gg/events/qualifier-play-in) in the Explorer format. Qualifier Play-Ins let you jump into competitive play by winning an invitation to each month's Qualifier Weekend event.
 
@@ -189,7 +189,7 @@ The March 2023 Ranked Season begins February 28 at 12:05 p.m. PT and ends on Mar
 *   **Diamond Reward**: 4 *Phyrexia: All Will Be One* packs + 1,000 gold + Ossification card style + Dragonwing Glider card style
 *   **Mythic Reward**: 5 *Phyrexia: All Will Be One* packs + 1,000 gold + Ossification card style + Dragonwing Glider card style
 
-![Ossification card style](https://media.wizards.com/2023/images/daily/cardstyle_ossification.png) ![Dragonwing Glider card style](https://media.wizards.com/2023/images/daily/cardstyle_dragonwing_glider.png) 
+![Ossification card style](https://i.ormos.uk/c5/19/c519dafa926ec5b9a6992aeb3136ec9a75d0be84a812977234148a7db011261e.png) ![Dragonwing Glider card style](https://i.ormos.uk/20/97/20972573ec8d86758041f136025cb5e351b93af3c561ce3e2465361ecaaf12a1.png)
 
 * * *
 
@@ -204,5 +204,5 @@ Keep up with the latest *MTG Arena* news and announcements on:
 *   [*MTG Arena* YouTube channel](https://www.youtube.com/channel/UCjfPrgkpGi_5GCMDhxJwfpA)
 *   [*Magic: The Gathering* Discord channel](https://discord.gg/wizards-magic)
 
-![Puppet Jace pet of the month](https://media.wizards.com/2023/images/daily/pet_month_ebondeath.gif)  
+![Puppet Jace pet of the month](https://i.ormos.uk/a0/32/a0320043fc57fb6ce6566c18263317b8480fcbd03f47e1021b0229e40c761ad4.gif)\
  Get the Ebondeath pet of the month in the *MTG Arena* Store!

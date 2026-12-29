@@ -76,7 +76,7 @@ That's right: While most people were getting a good night's sleep before the GP,
 
 Well let's hope that he doesn't fall asleep at the table during the Sunday competition. If you want to learn more about his B/W deck, check out the deck tech that will be posted later today!
 
-![](http://media.wizards.com/2014/events/gpsto14/Ivan-Floch-in%20his%20natural.jpg)
+![](https://i.ormos.uk/d5/0e/d50ee8a7adf565fb1071947c2e1d4a341949a3441b0e610cbb22582f9401215c.jpg)
 
 *(5)Ivan Floch, in his natural habitat, at a Grand Prix table.*
 
@@ -94,7 +94,7 @@ That's a little unfortunate, but at least Floch was able to reason out a few min
 
 Unfortunately, Floch came one match short of making it to the second day. Maybe there was a cat in the room?
 
-![](http://media.wizards.com/2014/events/gpsto14/Stanislav-Cifka-in-his-natural-habitat.jpg)
+![](https://i.ormos.uk/7c/22/7c22c2a3b3f2c9c347173b8f83d0e709034f169366dd135a19e1509102bdcdc8.jpg)
 
 *(10)Stanislav Cifka, in his natural habitat, at a Grand Prix table.*
 

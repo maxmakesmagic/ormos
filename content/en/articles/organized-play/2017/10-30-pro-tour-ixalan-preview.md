@@ -90,7 +90,7 @@ But, whatever way you slice it, a Pro Tour field just isn't quite as densely pac
 
 The second big difference for the Draft portion is the date. Yes, check your calendars, it's later now than it used to be. Or, to put it another way: in ye olden days of yore, pre–*Magic Online*, you could turn up to a Pro Tour and find numerous competitors who had done exactly *zero* drafts of that format. If you were a super-prepared pro, you might have managed half a dozen. These days, you can get half a dozen drafts in during the first day of *Magic Online* play. So now, with the Pro Tour shifted to later in the cycle, just imagine how many drafts it's possible to have done. It's a lot. Like really, really a lot.
 
-![Swashbuckling](https://media.wizards.com/2017/images/daily/cardart_XLN_Swashbuckling.jpg)
+![Swashbuckling](https://i.ormos.uk/48/32/4832891204e3f1d0270502a6ef8d4c0b6db1b33fad5843336ca5f0cdc9c91a29.jpg)
 
 [Swashbuckling](https://web.archive.org/web/20171030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swashbuckling) | Art by [Jose Hernaiz](https://web.archive.org/web/20171030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Josu+Hernaiz%22%5d)
 
@@ -132,7 +132,7 @@ A few clusters of players got together informally to test for Worlds, splitting 
 
 And this time I mean *really*, because Pro Tour *Ixalan* sees the launch of the 2017–18 Team Series Championship. Our first season featured the last three Pro Tours of the 2016–17 season, but now, with our "test season" behind us, it's time for every Pro Tour to matter, and that starts in Albuquerque. Six-person teams compete, with the Pro Points won by the top five competitors counting toward an overall team score. At the end of the fourth Pro Tour of the year, the Top 2 will once again compete for the title.
 
-![Hostage Taker](https://media.wizards.com/2017/images/daily/cardart_XLN_Hostage-Taker.jpg)
+![Hostage Taker](https://i.ormos.uk/81/5e/815e786c501d2147380ac363e913fe7848e09e9fc76f0fd2cd7e7d30013be9e8.jpg)
 
 [Hostage Taker](https://web.archive.org/web/20171030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostage+Taker) | Art by [Wayne Reynolds](https://web.archive.org/web/20171030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wayne+Reynolds%22%5d)
 

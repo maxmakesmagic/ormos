@@ -56,7 +56,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Chris Sparks
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8P_ChrisSparks.jpg)
+![](https://i.ormos.uk/dd/3e/dd3e0f91098ca6e329537c9295869ad61a492c0971319144d6f3b81acbc4249b.jpg)
 
 **Age:** 23  
 **Hometown:** Sydney, Australia  
@@ -81,7 +81,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Paul Jackson
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8P_PaulJackson.jpg)
+![](https://i.ormos.uk/bd/f4/bdf4a6f6990c6bd6dc3fa6f88f525452dc8604b484febd08dafe6d2bc82c0192.jpg)
 
 **Age:** 23  
 **Hometown:** Perth, Australia  
@@ -131,7 +131,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Park Jun Young
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8P_ParkJunYoung.jpg)
+![](https://i.ormos.uk/a0/2c/a02c682cd8a0e92671a43df0b92839edc77e5c14b81f4bc084c45201356d32d4.jpg)
 
 **Age:** 29  
 **Hometown:** Seoul, South Korea  
@@ -156,7 +156,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Matthew Griffin
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8P_MattGriffin.jpg)
+![](https://i.ormos.uk/9a/95/9a951b74f70ec961d863f34fcba94a9521cd44d75378a667e75bd3f9d4e09413.jpg)
 
 **Age:** 27  
 **Hometown:** Auckland, New Zealand  
@@ -181,7 +181,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # James Zhang
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8P_JamesZhang.jpg)
+![](https://i.ormos.uk/94/c2/94c2bc87a76016e55ca38615d5e24273c2b1299f6f011f14accb4a9f7a642ea1.jpg)
 
 **Age:** 28  
 **Hometown:** Sydney, Australia  
@@ -206,7 +206,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Maitland Cameron
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8P_MaitlandCameron.jpg)
+![](https://i.ormos.uk/91/89/91899b3b3db344f986089e3f2807ac849451c087d46ee07985cdda6251010ab9.jpg)
 
 **Age:** 25  
 **Hometown:** Hobart, Australia  
@@ -231,7 +231,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Don van Ravenzwaaij
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8P_DonvanRavenzwaaij.jpg)
+![](https://i.ormos.uk/14/4e/144ebe06d9cc977b612c7bd036992e374d2df54dfe90509236db0da119ccd9f1.jpg)
 
 **Age:** 30  
 **Hometown:** Newcastle, Australia  

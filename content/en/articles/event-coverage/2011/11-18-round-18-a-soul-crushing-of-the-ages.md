@@ -90,7 +90,7 @@ Josh Utter-Leyton\
 
 Nico Bohny and Josh Utter-Leyton had already battled in front of my laptop this weekend, yesterday, in round 10, just after lunch. Bohny took game one, but Utter-Leyton emerged victorious in the end. All of the rounds later, and here they are again, each a single win away from the top 8.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r18_bohny_vs_utter-leyton.jpg)
+![](https://i.ormos.uk/5a/60/5a60c2196b0993dc71b5c49ae0c7bb71fe206da45ad32bd5cd05be14d1b70fb1.jpg)
 
 *Can Nico Bohny get revenge for his round 10 loss against Josh Utter-Leyton in order to get into the Top 8?* 
 
@@ -133,7 +133,7 @@ Like, seriously. A mulligan to five, your Zoo opponent didn't play a second crea
 
 [Spell. Pierce.](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Spell.+Pierce.)
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r18_utter-leyton.jpg)
+![](https://i.ormos.uk/86/f1/86f19a36fe79dc6d5b26ded8f3db6f73f0ff1d14e920913ba838de8e2c14eefa.jpg)
 
 *Stone cold.* 
 

@@ -56,7 +56,7 @@ This was it. Of the original 1,043 players only two remained to fight for the ho
 
 As for the decks which would be used here: Zatlkaj had dusted off an old favorite. Well, old-ish, seeing as Jeskai had only really been established two weeks ago at the Pro Tour, but with so much going on in the world of Standard right now, two weeks ago might as well be ancient times, right? Meanwhile, Baldvinsson was running the brand-new Temur Aggro that was first seen in the hands of Brian Kibler one week ago at Grand Prix Los Angeles.
 
-![](http://media.wizards.com/2014/events/gpsto14/f_baldvinsson.jpg)
+![](https://i.ormos.uk/7a/62/7a62b804e3424f3c9c1ba0c00d1ba615d2f4859d9e4ab13e619b3dd437cf88cc.jpg)
 
 *Einar Baldvinsson*
 

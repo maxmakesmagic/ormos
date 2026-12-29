@@ -110,7 +110,7 @@ Several years ago, when Mark Gottlieb first became the design manager, he came t
 
 So he and I sat down and I walked him through how I felt design worked, step by step. As we talked, it became clear that there were three distinctly different yet equal-sized stages—what we have since named the vision stage, the integration stage, and the refinement stage. As large set design is a year long, each of these three stages lasts for fourth months. My goal today is to explain how each of these three stages work, what part of the design happens in each and how the stage impacts the way we do things like change the card file, playtest, and iterate.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AbzanAdvantage.jpg)
+![](https://i.ormos.uk/82/20/8220866d5822d7e86dcdf8367f1cc6c892a3d80ed58bde3cd0dbb019e5600555.jpg)
 
 [Abzan Advantage](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Advantage) | Art by [Winona Nelson](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -138,7 +138,7 @@ If everything is of equal importance, nothing is important. A vision helps creat
 
 The hardest part of building a tower of cards is placing the first two cards because they have nothing to lean on. Setting vision is figuratively setting the first two cards for your team so they can build the tower.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CastThroughTime.jpg)
+![](https://i.ormos.uk/8d/69/8d698a1a6094ad69543768967bad790d498eb1e11d9bd281b323cf2b30028294.jpg)
 
 [Cast Through Time](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Through+Time) | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zoltan+Boros+&+Gabor+Szikszai%22%5d)
 
@@ -166,7 +166,7 @@ You can start playtesting as soon as you've filled in your commons. Remember tha
 
 Also, I recommend playtesting multiple times with the same card file at this point. The goal is to experience every card you can to sense what is working and what is not. Remember to prioritize playing different colors and themes from playtest to playtest. The goal isn't to win, it's to experience the set. Finally, I would suggest using what we call "the two rule" in early playtesting. Unless you are testing out a theme that needs duplicates, do not play with more than two copies of any one card, and when choosing between the second copy of a card and a card you've never played, opt for the latter.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ThinkTwice.jpg)
+![](https://i.ormos.uk/26/ea/26ea62273ca4fdb56997863b736f94c5ba53c6c978264f0e42f0acefa7f246a6.jpg)
 
 [Think Twice](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) | Art by [Anthony Francisco](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anthony%20Francisco%22%5d)
 
@@ -210,7 +210,7 @@ There are realities that will have to be faced before a set can make it to print
 
 Let's examine how this stage affects design:
 
-![](http://media.wizards.com/2015/images/daily/cardart_TemurRunemark.jpg)
+![](https://i.ormos.uk/a5/be/a5beac1131eb7ada135d7ca7dbb727ae981bf72860878e3020250ebde5e0ebdc.jpg)
 
 [Temur Runemark](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Runemark) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5BRyan%5D+%5BAlexander%5D+%5BLee%5D)
 
@@ -266,7 +266,7 @@ This stage starts with the first draft of the design file and ends with the last
 
 Playtesting happens every week during this stage. A design team traditionally meets twice a week, so once a week we playtest and then in a meeting we discuss the results of the playtest and make changes to the file. Lather. Rinse. Repeat. The changes that happen during this stage are much more minor, especially as we get to the end of the stage. This is where we might do smaller tweaks like changing a mana cost or power/toughness. It's important during this stage to get a lot of other people outside of your design team to playtest. Once development starts up during devign, they often join us for our weekly playtests. During this last stage we still do Constructed and Limited playtesting, with the Limited playtesting being mostly Draft.
 
-![](http://media.wizards.com/2015/images/daily/cardart_HonorsReward.jpg)
+![](https://i.ormos.uk/2f/3d/2f3d67b9f278894a93f2b3950170ea65db083e2ba8ba896d8457a8697e806de8.jpg)
 
 [Honor’s Reward](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391854) | Art by [Izzy](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 

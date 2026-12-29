@@ -100,7 +100,7 @@ While they aren't called "punisher" cards (see [Prowling Pangolin](https://web.a
 
 The list here could go on if we kept looking (and started getting more specific about what your opponent is casting), but the point is that Mind's Dilation is another odd piece of a machine set to stymie opponents.
 
-![](http://media.wizards.com/2016/images/daily/CP20160705_Vitruvian.jpg)
+![](https://i.ormos.uk/5e/cd/5ecd6e5804d96daeee58f08cda99bd2506fa9da64c58e4ad0ec24e556b86297f.jpg)
 
 # Are You Beginning to Believe?
 

@@ -65,7 +65,7 @@ One of the breakout countries in the world of professional *Magic* in the early 
 
 Oftentimes when the names of Japan's great players come up, Yuuya Watanabe is a name that often enters the discussion. This is no small feat, especially when you take a look at when he actually began playing on the Pro Tour.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_watanabe.jpg)  
+![](https://i.ormos.uk/80/4b/804bbee2b61b14077877138eed19bef99d20e7b4f29a168861841cfb63d6ea60.jpg)\
 *2015 World Championship Competitor Yuuya Watanabe*
 
 "I started playing *Magic* when I was in elementary school with my friends," Watanabe recollected. "I got [Urza's Rage](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) in my first booster pack. I didn't know much about the value of any cards, so I happily traded the card for a Forest that was absolutely necessary for my deck. I was completely perplexed by my decision, after learning more about the sought after nature of those cards."

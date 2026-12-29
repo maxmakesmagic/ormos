@@ -250,12 +250,12 @@ My second podcast today talks all about my Tumblr blog. In just two and a half y
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Launch_Details_Static.png)](https://web.archive.org/web/20140217000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140217000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/16/2d/162d96148bf35a8c9b90868040395f19da6d6efc26d5921f0be7155f654da104.png)](https://web.archive.org/web/20140217000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)[![](https://i.ormos.uk/c7/28/c728dcc2b8b938d3c2486c7d9fdfe8b3ad02f9f69fd4e61ab041f724a5ed8bac.png)](https://web.archive.org/web/20140217000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Mark Rosewater](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_markrosewater.jpg)**Mark Rosewater**  
 [@maro254](https://twitter.com/maro254)  

@@ -154,7 +154,7 @@ This is the point where the original planeswalker design got brought up. As I ex
 
 It was at this point I went to the Vision Design team and asked for them to create some designs that played into this feel of a story evolving over time. My only requirements were the things I listed above. Everyone came back with designs, but Richard Garfield was the one who evolved the idea the furthest.
 
-![](https://media.wizards.com/2018/images/daily/CHSXxyfDQV.png)
+![](https://i.ormos.uk/d7/17/d717a489e46f0b0c7fbae7df5e3c1409a1df7ae0486c5dc07e354e3fbd8305cf.png)
 
 Richard was intrigued by the idea of something that felt like a board game, where there was a path that you would advance on over time. He overcame the obstacle of excessive words by taking advantage of icons. A wolf print meant "make a 2/2 green Wolf creature token." Two wolf prints meant "make two Wolf creature tokens." The card would then have a legend at the bottom that defined what the icons meant in game terms. As the icons could be doubled or tripled, we could create different effects without adding any extra words.
 
@@ -175,7 +175,7 @@ Story
 At the beginning of your upkeep or whenever a creature dies, advance the story.  
 Completion – Sacrifice CARDNAME and destroy target creature an opponent controls.
 
-![](https://media.wizards.com/2018/images/daily/qtehPEVMnZ.png)
+![](https://i.ormos.uk/34/38/3438c52b55273855a90775d8201c53a099da33a7589196faef96b73900f916fc.png)
 
 The idea of this early version was that the story was going to move toward its conclusion, but you could do something thematic that would speed it up. Then, once you had reached the end, you could sacrifice the Story for a thematic effect. But playing with them showed they just didn't feel enough like stories, so we explored more of what Richard had been up to.
 

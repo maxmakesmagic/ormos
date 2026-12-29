@@ -129,7 +129,7 @@ Compete in as many of the events as you like to earn prizes and a Decathlon toke
 
 Plus, everyone who enters a Decathlon event will receive a special Arena Decathlete sleeve!
 
-![Decathlete sleeve with armored gladiator leaping into a fight](https://media.wizards.com/2021/images/daily/s6wd4quh24me.png)
+![Decathlete sleeve with armored gladiator leaping into a fight](https://i.ormos.uk/20/29/2029faf700785ed141792f477d411a4987c652514f4a41959cb497508a9cb5c9.png)
 
 All the details on the Arena Decathlon events, the Finals, and rewards are below, but for a comprehensive discussion of Arena Decathlon check out Gavin Verhey and Andy Clautice in Good Morning *Magic*!
 
@@ -176,7 +176,7 @@ Each Decathlon token earned toward Arena Decathlon Finals entries must be unique
 
 You can track which tokens you've already earned by hovering over the token icon in your desktop client, or by tapping it on mobile.
 
-![Decathlete sleeve with armored gladiator leaping into a fight](https://media.wizards.com/2021/images/daily/djr9ce2c3tct.jpg)
+![Decathlete sleeve with armored gladiator leaping into a fight](https://i.ormos.uk/c6/68/c66835364ad3712e35b6c073af1cb74620748d1c3cab32edab4b4dbedb466590.jpg)
 
 Once all ten Decathlon events have concluded, **Arena Decathlon Finals entries will be granted on Thursday, January 6**. If you have not received them by Friday, January 7, please [contact Customer Support](https://web.archive.org/web/20211208000000/https://mtgarena-support.wizards.com/hc/en-us/requests/new).
 
@@ -212,7 +212,7 @@ There are two sleeves you can claim during the Arena Decathlon Finals. Everyone 
 
 Reach four wins during the event, and you'll receive the Gold Medal sleeve!
 
-![Arena Decathlon Finalist sleeve](https://media.wizards.com/2021/images/daily/ndtj6egmj86x.png)![Arena Decathlon Gold Medal sleeve](https://media.wizards.com/2021/images/daily/rf3mz38t6ucs.png)
+![Arena Decathlon Finalist sleeve](https://i.ormos.uk/9a/c7/9ac77a52be60ca709f9b35fd63239cd2a30bc57e74138519495d11febfcc2d6a.png)![Arena Decathlon Gold Medal sleeve](https://i.ormos.uk/87/4a/874a843cf4b6f066276ad34a10d50bd5a8f7ce5f1ea0d34db1fc562c47865d5d.png)
 
 ## Five Unhinged Basic Lands
 
@@ -226,7 +226,7 @@ These five gorgeous full-art *Unhinged* basic lands will add some real pizzazz t
 
 Few have had as big an impact on *Magic* as Jace, the Mind Sculptor, and now you can claim him as your avatar if your performance in the Arena Decathlon Finals is outstanding!
 
-![Jace the Mind Sculptor avatar](https://media.wizards.com/2021/images/daily/fg76zf5nm2w6.png)
+![Jace the Mind Sculptor avatar](https://i.ormos.uk/01/46/0146375a21bca75e040fadff3f6804c97eae76b6002c4fcabacb3b8c72a4032e.png)
 
 # Start Training!
 

@@ -61,7 +61,7 @@ render_recovery:
 ---
 Ten Rounds have elapsed and Ricardo Camargo is the lone undefeated player in the room. While many have dismissed Temur as a Tier One deck, Camargo chose to embrace the [Savage Knuckleblades](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblades) today. At the perfect 10-0 score, he is in a good position to secure a spot in the Top 8.
 
-![](http://media.wizards.com/2015/events/gpsao15/DeckTech-Camargo.jpg)  
+![](https://i.ormos.uk/47/fd/47fdab1fff563fff164bc8a6b575870db4efdd834389463bff6efe0fd7bbe352.jpg)\
 *Ricardo Camargo shows you a good reason to play Temur Aggro.* 
 
 Camargo explains that the basic strategy was to get in for some early damage and continue the pressure with with flyers. [Crater's Claws](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) and [Lightning Strike](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) provide some reach to seal the game. What are some modifications he has made to the "stock lists" in preparation for Grand Prix São Paulo?
@@ -72,7 +72,7 @@ First and foremost, Camargo's build eschews "mana dorks" for actual threats, one
 
 "[Elvish Mystic](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) is great, mainly because it is a one mana card that doesn't compete with other cards. However, [Rattleclaw Mystics](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystics) and [Sylvan Caryatids](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatids) compete with [Frost Walker](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Walker) and [Heir of the Wilds](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) for spots," Camargo explains. "I would rather be attacking for 3 or 4 damage on Turn 3, than to summon [Stormbreath Dragon](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) a turn earlier."
 
-![](http://media.wizards.com/2015/events/gpsao15/T-Elvish-Mystic.png)![](http://media.wizards.com/2015/events/gpsao15/X-Sylvan-Caryatid.png)
+![](https://i.ormos.uk/04/11/0411dc9757773f5158cb071fef3b2d29cfba955051cfecad38d08651e43a27b3.png)![](https://i.ormos.uk/0f/aa/0faa61b1bc9445b4faa30aabb3712bf699d4c4e74b1fb29ab6400b823cc106d0.png)
 
 "It's also an issue of threat density. The problem with traditional Temur decks is that they usually run out of gas and die. They draw [Sylvan Caryatid](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) after Turn 4 and it is completely useless. By not playing any mana dorks aside from [Elvish Mystic](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic)s, there are a lot more relevant threats in my deck. Against match ups such as Esper Dragons or Abzan Control, it is more important to continuously put up a steady stream of threats, rather than to accelerate into a single one."
 
@@ -82,13 +82,13 @@ With that explanation, it is not difficult to appreciate his choice of two drops
 
 "The goal here is to get in for four damage. It doesn't matter what it trades with after that."
 
-![](http://media.wizards.com/2015/events/gpsao15/T-Frost-Walker.png)![](http://media.wizards.com/2015/events/gpsao15/X-Rattleclaw-Mystic.png)
+![](https://i.ormos.uk/64/28/6428aef3de8f69f537cbbfdfb8bcde93e084e9d13cee5a4867d27f337235be2f.png)![](https://i.ormos.uk/8e/09/8e0947484a988441d06d0fa6864666e8feed321264c98128faf47211e929fbac.png)
 
 "It's a tempo play and it hits very hard if unanswered. If I am on the play against Esper Dragons and he doesn't have the 2-mana removal, I will get to attack twice for 8 damage. After that, he still has to answer my Turn 3 and Turn 4 creatures. Against other match-ups, it's possible to burn away the opposing two or three drop to get in for an additional 4 damage. It has been the best card for me all day."
 
 # The Phoenix is Mightier Than the Dragon
 
-![](http://media.wizards.com/2015/events/gpsao15/T-Ashcloud-Phoenix.png)![](http://media.wizards.com/2015/events/gpsao15/X-Thunderbreak-Regent.png)
+![](https://i.ormos.uk/03/fe/03fe6ddfb32a37a53e8dc6e2c3753eb8e25b3f479e463a1130086c79b647e2a6.png)![](https://i.ormos.uk/b6/f7/b6f7ce168637964fa864baf11f87e6a1d5c0a3779c1ccd2888ceb640de358c1c.png)
 
 Also, he has made the metagaming move of swapping out [Thunderbreak Regent](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) for the full set of [Ashcloud Phoenix](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix). Intended as a tool to combat Esper Dragons because of its recursivity, it is also great against the Red Green Dragons mirror, since it blocks (and trades) with opposing [Thunderbreak Regent](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) and [Stormbreath Dragon](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) for good value.
 
@@ -113,7 +113,7 @@ When questioned about his peculiar sideboard, he cheekily jokes that having thir
 
 Lucky for him, he was paired against Esper Dragons only once thus far, and won the match even without the help of Xenagos. May his fortune continue!
 
-![](http://media.wizards.com/2015/events/gpsao15/DeckTech-GroupPicture.jpg)  
+![](https://i.ormos.uk/ca/ab/caabaa557e900344161fff325553b35dfc28a19be4e0b91485a9dce696489328.jpg)\
 *Camago's BFFs congratulate him on his 10th victory with a celebratory group photo!* 
 
 <section class="archive-deck" data-deck id="ricardo_camargos_temur_aggro__grand_prix_so_paulo">
@@ -180,6 +180,6 @@ Lucky for him, he was paired against Esper Dragons only once thus far, and won t
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpsao15/DeckTech-Decklist.jpg)
+![](https://i.ormos.uk/19/e8/19e8e53e734981685c316be9f8235dc73afadedb40bceb7e07a55a7dfbbd75f2.jpg)
 
 *   [Complete coverage of Grand Prix São Paulo](https://web.archive.org/web/20150503000000/https://magic.wizards.com/node/380926)

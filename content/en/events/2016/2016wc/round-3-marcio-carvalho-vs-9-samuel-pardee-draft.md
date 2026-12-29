@@ -54,7 +54,7 @@ render_recovery: []
 ---
 For the 2015–2016 season, Márcio Carvalho has achieved a better Limited win rate than anyone else in the room. This is an astounding achievement, considering that the World Championship field was stacked with nothing but the game's very best players. Carvalho wasn't crowned the Limited Master for nothing; he earned the title by racking up a combined 20-3-1 record at the last four Pro Tours. Naturally we're homing in on him—especially since he was one of the few players playing for a 3-0 record. Opposite him was Samuel Pardee, who also navigated past his first two opponents to arrive at the feature match table.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-779.jpg)  
+![](https://i.ormos.uk/c7/2a/c72abc7d56c842a1bd982e384b6a1d8c113ff59ddc75e41f9e3631c556443240.jpg)\
 *One of these men would emerge from the Draft pod unscathed. The other would leave with...a single loss!*
 
 "I think Carvalho's deck is ahead by leaps and bounds," said Pardee. "I mean, my deck has [Skeleton Key](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Key). I think \[this\] is the first time I'm ever playing with it. I have some nice cards, but Carvalho has a nice deck!"
@@ -73,7 +73,7 @@ Carvalho won the die roll and elected to play first. Pardee's first creatures we
 
 On turn four Pardee tapped out for [Lone Rider](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lone+Rider) and [Vessel of Ephemera](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Ephemera), finding time to crack the Vessel next turn while dropping [Nahiri's Machinations](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%27s+Machinations). This enchantment was a major game-changer, because it basically meant that blocking had become extremely difficult for Carvalho. He had no option except to race, and hoped that [Gatstaf Arsonists](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatstaf+Arsonists) would suffice. Pardee's [Vildin-Pack Outcast](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vildin-Pack+Outcast) threw a monkey wrench into those plans.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-790.jpg)  
+![](https://i.ormos.uk/66/2a/662a3d0142f42fc6f32717896de26790931e32364b8cb53259b1a4744f34c687.jpg)\
 *Sam Pardee, thrower of wrenches*
 
 After attacking with an indestructible [Lone Rider](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lone+Rider), Pardee doubled his Spirit token count with [Spectral Reserves](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Reserves). Most importantly, the accompanying life gain enabled him to transform a lowly 1/1 Human Knight into a 4/4 Eldrazi Horror! A topdecked [Certain Death](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Certain+Death) got rid of [It That Rides as One](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=It+That+Rides+as+One), however, leaving Carvalho with nothing but a pair of lands in hand.
@@ -84,7 +84,7 @@ In Game 2, Carvalho's [Olivia's Dragoon](https://web.archive.org/web/20160901000
 
 This put Carvalho in an excellent position to attack, flashing out [Senseless Rage](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Senseless+Rage) when Pardee pushed [Moorland Drifter](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moorland+Drifter) in front of [Olivia's Dragoon](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia%27s+Dragoon). A hasty [Markov Crusader](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Markov+Crusader) was Carvalho's next play, which resulted in an overpowering board of three 4-power creatures by turn five!
 
-![](http://media.wizards.com/2016/events/2016wc/R3FM-Board.png)
+![](https://i.ormos.uk/22/e0/22e0c40d3496a0a0be22af482d51fbf578a2a59e860f92719eb2bd4cf75afb83.png)
 
 Even with [Spectral Reserves](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Reserves), there was no way that Pardee was winning this race, especially since Carvalho had [Alchemist's Greeting](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alchemist%27s+Greeting) as backup and [Assembled Alphas](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assembled+Alphas) as the follow-up.
 
@@ -98,7 +98,7 @@ Carvalho put up [Ravenous Bloodseeker](https://web.archive.org/web/2016090100000
 
 Having no turn-four play, Carvalho attacked with both his creatures and made the decision to discard [Stromkirk Condemned](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromkirk+Condemned) (he had only a single Swamp) to [Ravenous Bloodseeker](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Bloodseeker). Now that the Bloodseeker was a 3/1, he pointed [Uncaged Fury](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncaged+Fury) at it. This proved a solid [Mutagenic Growth](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth)/[Temur Battle Rage](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) impression, and it knocked Pardee down from 20 to 11 in one fell swoop. At this point, it was obvious that Carvalho had a second copy—but neither player was about to openly acknowledge this tell.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-805.jpg)  
+![](https://i.ormos.uk/50/53/5053cd6c85517a8744568a8de6057ecce27300dfa98867d6b2ecc711c5aeb2d1.jpg)\
 *Márcio Carvalho is careful not to give anything away.*
 
 [Heir of Falkenrath](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+Falkenrath) was threatening enough, so Pardee used [Angelic Purge](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Purge) (sacrificing [Terrarion](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terrarion)) to answer it. Now that Pardee's only removal spell had been baited out, the way was open for [Vildin-Pack Outcast](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vildin-Pack+Outcast).

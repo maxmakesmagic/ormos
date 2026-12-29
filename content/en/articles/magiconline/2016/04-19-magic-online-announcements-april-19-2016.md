@@ -106,7 +106,7 @@ Speaking of Sealed Leagues, [Sealed Multi-Stage Leagues](/en/articles/magiconlin
 
 If you've never seen a Streamer Showdown before, they come in two eight-player pods that feature some of the best streamers in the community brawling with the latest *Magic Online* sets. If you're trying to improve your game, *Magic Online* streamers are some of the best players out there—and some of the best teachers, too. Even if you're already a *Magic* pro, throw your support behind one of the competitors and cheer them on from their Twitch chat!
 
-![](http://media.wizards.com/2016/mtgo/streamer_showdown_logo_bl.png)
+![](https://i.ormos.uk/49/84/4984ed742cc31444a2fe1890d865710b029c0ce054f7885fdf9c5b8520bb8963.png)
 
 This Streamer Showdown will feature a *Shadows over Innistrad* Draft! Check out the streamer lineup below, then stop by your favorite streamer's Twitch channel on Thursday, April 21, at 1:00 p.m. and 6:00 p.m. PT (UTC-7) for the latest Streamer Showdown.
 

@@ -140,7 +140,7 @@ We are introducing a new monthly feature in The Week That Was that will shine a 
 
 The hashtag for this discussion will be [#MTGPoM](https://twitter.com/search?q=%23MTGPoM). Let's get right into it with the candidates for August's Player of the Month. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw263_1_q2guf6dubd.jpg)
+![](https://i.ormos.uk/fe/86/fe862eb975e011aff9ff61f6c11b0d77cb994aa3d919579cd1326f43400ae33a.jpg)
 
 Pro Tour Hall of Famer Raphael Levy was the National Champion for the French team that got to hoist the trophy at the [World **Magic** Cup](/en/events/2013/wmc13/levy-du-soleil-en-france) the very first weekend of August. Levy led the team to the first-ever trophy for his country in team competition. In the buildup to the event, Levy talked about leading France—once one of the most dominant **Magic** countries in the world—back to the front of the pack with exciting young players like the ones on his team. Levy won his Unified Standard match in the WMC finals playing a mono-green deck that was not on anyone's radar coming into the event. 
 
@@ -148,38 +148,38 @@ Pro Tour Hall of Famer Raphael Levy was the National Champion for the French tea
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw263_2_9h6yahvfc0.jpg)
+![](https://i.ormos.uk/9f/6e/9f6e3bb926fd119057ae05add808bb605372d221550424e77a55ddcbf5dbda33.jpg)
 
 Israel's Shahar Shenhar is making **Magic** look easy. The nineteen-year old player was competing in both the [World **Magic** Cup](/en/events/2013/wmc13/levy-du-soleil-en-france), as the Israeli National Champion, and the [World Championship](/en/events/2013/wc13/youth-served-in-a-flash). In the sixteen-player event his RWU Flash deck was a heavy underdog in the finals against sentimental favorite Reid Duke playing Hexproof. The three-time Grand Prix winner knew he was in bad shape and quickly found himself in an 0–2 hole. He stuck with his plan and was able to scratch and claw his way back over the next three games to become the World Champion before his twentieth birthday. Other notable August finishes for Shenhar include 16th in the WMC and a Top 32 finish at [Grand Prix Warsaw](/en/events/2013/gpwar13/wenzel-wins-in-warsaw). 
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw263_3_hrcjlbng1o.jpg)
+![](https://i.ormos.uk/ae/7a/ae7afd7007182c8c2c45074e6a267587e8349016b92124e17500d9fe18651cb2.jpg)
 
 Reid Duke may not have won the [World Championship](/en/events/2013/wc13/youth-served-in-a-flash) but his comeback from last year's [Player's Championship](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) debacle was an inspiration for anyone who has ever had a bad run at an event and felt like he or she would never win again. After going 2–10 at the Player's Championship—two full losses behind the next-worst finisher—he spent the ensuing season working toward redemption on the World Championship stage. He fell one match short of the title, but combine that with [leading the Community team to victory](/en/events/2013/mtgoccup13/2013-magic-online-community-cup) and he is very much in the mix for Player of the Month. Not only did he also compete in two GPs during the month but he also found time for five booster drafts at his local store. He won three of them. (What are those bragging rights like for the players who beat him in the other two?) 
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw263_4_uasd0zyfcr.jpg)
+![](https://i.ormos.uk/46/a8/46a81316758660b2aca5d5350ed5a42bc2fc4d112739ef79267b20c70a25d20d.jpg)
 
 Wenzel Krautmann is a thirty-one-year old player from Tubingen, Germany, who took down a 984-person field at [Grand Prix Warsaw](/en/events/2013/gpwar13/wenzel-wins-in-warsaw). His gauntlet of players culminated with the defeat of reigning Rookie of the Year Felipe Tapia Becerra in the finals to earn Krautmann his first GP trophy in three trips to the Top 8. It was the only notable finish of the month for him but the deck he dubbed "Red-Green Dragon" was the perfect weapon on that second weekend in August. 
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw263_5_w4is33l51y.jpg)
+![](https://i.ormos.uk/5d/85/5d85dd74cc06720ba098e9ec3a1776b375e7f3d0524407e5872d6011a9f941ce.jpg)
 
 Raymond Tan is a twenty-nine-year old engineer from Malaysia who was last seen in the Top 8 of [Grand Prix Bangkok](/en/events/2013/gpban13/kurniadi-captures-bangkok). He took on a field of 1,185 players in the Modern format at [Grand Prix Kitakyūshū](/en/events/2013/gpkit13/tans-courage-crushes-kitakyushu) with his Hexproof deck. He took just one loss on the weekend and cruised through a Top 8 bracket that included [World **Magic** Cup Champion](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup) Tzu-Ching Kuo. Up one game in the finals, Tan found himself mulliganing into oblivion and keeping a four-card hand that could not even muster a Gladecover Scout until turn two. Two turns later, he was able to suit that Scout up with Unflinching Courage and won not only the match but the entire tournament. 
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw263_6_m027zqa3wu.jpg)
+![](https://i.ormos.uk/3f/fc/3ffccb772648fd4e7bcfb2815f17010c08469facd34e574689d9eeec166e7558.jpg)
 
 William Jensen ended July by finding out that he was elected into [the 2013 class of the Pro Tour Hall of Fame](/en/articles/theweekthatwas/2013/08-02-introducing-the-2013-hall-of-fame-class) and he has spent the month of August celebrating. He continued his domination of independent tournaments when he won an SCG Standard Open event on the weekend of August 11. He then went to [Grand Prix Oakland](/en/events/2013/gpoak13/hes-back-jensen-shows-mastery-in-oakland) and was out in front of the pack all weekend long, including a 9–0 finish to Day One. It was the ninth Top 8 for Jensen at that level and his third win, which sent graphics teams scrambling to retouch his art for the Hall of Fame induction ceremony in August. Jensen has been winning at every level, including a thirty-person tournament in his local store in Las Vegas. 
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw263_7_r487yhgthk.jpg)
+![](https://i.ormos.uk/13/95/13954ab3cff7952989b48fb86dccf3b6a59b2dba3ae7d7a5ce058a9a6a8822a2.jpg)
 
 California SAT tutor Neal Oliver finished second to Jensen at [Grand Prix Oakland](/en/events/2013/gpoak13/hes-back-jensen-shows-mastery-in-oakland) and went into the lead of the Rookie of the Year race when you combine the points from that event with his win at [Grand Prix Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas). Oliver has played in three Grand Prix over the past year and has made Day Two of all of them, made the finals of two, and won one. As a result of his last two Grand Prix, he finds himself qualified for Pro Tours *Theros* and *Born of the Gods*, and with the Silver level of the Player's Club locked up he can also qualify for a third Pro Tour this season. Neal, who mostly plays at his local **Magic** store, also won a small tournament at his store to warm up for Oakland. 
 
@@ -194,14 +194,14 @@ There you have your Player of the Month candidates for August, with a winner to 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros) 
+[![](https://i.ormos.uk/18/f5/18f52ef2554fdb34287a19560a100b834233667bf3758320f81b0c4fe4803b12.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/dc/ea/dcea57a3302af9bc26084178e0203cc27eaa7475c09614b8e6aadff81e8dfccf.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

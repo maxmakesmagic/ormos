@@ -141,7 +141,7 @@ render_recovery:
 ---
 Hey all and welcome back to the Lab! Today I get to show off an extremely exciting card from *Scars of Mirrodin*. After today, it will join its fellow extremely exciting preview cards in the [Visual Spoiler](https://web.archive.org/web/20130701161434/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler), for what is sure to be an extremely exciting set (and block!) *Scars of Mirrodin* definitely has me tapping my lip, and since that's originally the first law of From the Lab, I get the sense that I'll have nothing but artifacts and poison on my mind for a while.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl108_cross1.jpg) 
+![](https://i.ormos.uk/1e/f0/1ef0ad1f504d8043e9b04a4abe2e8aa64a1f47c02b816ab5adbfd906d05c50d4.jpg)
 
   
 
@@ -151,14 +151,14 @@ I'm proud to be able to share another of these *Scars of Mirrodin* cards that he
 
 Click here to enter the Ooze attraction.
 
-![](http://media.wizards.com/images/magic/daily/ftl/645rtdufghjikafsf.jpg) 
+![](https://i.ormos.uk/04/b9/04b9397f5c2c3f1d235d4e0a5732b5d026a4955e46c01d64364fd0621fb34a84.jpg)
 
   
  
 
 Quicksilver Elemental introduced the concept of sharing activated abilities back in *Mirrodin*. Experiment Kraj threw a +1/+1 counter theme into the mix. Skill Borrower (which is, upon reflection, one of my favorite cards from *Shards of Alara* block) threw a "top of the library" wrench in the works. And now, Necrotic Ooze brings the effect into the graveyard, one of the most manipulated piles in the game.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl108_3Cards1.jpg) 
+![](https://i.ormos.uk/18/f9/18f9ed3966053501a7a5bc1ae49abc5b2255cc595ce36c14d1887c3462eed2c0.jpg)
 
   
 
@@ -168,7 +168,7 @@ I'm fond of all three of Necrotic Ooze's ancestral members, and the Ooze quickly
 
 Playing with Necrotic Ooze is like playing with an extra four copies of any key activated ability in your library. If your Blinding Mage is offed, Necrotic Ooze can pick up the slack. If your Cunning Sparkmage or Royal Assassin is taken out, Necrotic Ooze can keep the creature kill coming. Heck, you can even use it as a fallen Ember Hauler! (Don't forget, Necrotic Ooze's name gets substituted for the original creature's name, if necessary.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/kjhcxetrghjgsg.jpg) 
+![](https://i.ormos.uk/1c/2c/1c2ca4a941c13e9c9edc6514c4cc645793ef79d943da9d6acf566ddd0829c7d9.jpg)
 
   
 
@@ -176,7 +176,7 @@ Let's get bigger, shall we? Some recent creatures have incredibly cool activated
 
 My first deck today will use what at first seems like an abundance of huge black creatures in Standard that all have otherworldly activated abilities. Sure, I'd love to activate them, but when I've just cast a 5/5 creature for seven mana, I'm probably just going to beat with it. Not so fast, says Necrotic Ooze! If you can discard your giant thingies early, by turn five you could have an Ooze online and performing Kalitas and Geth flavored tricks!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl108_2Cards1.jpg) 
+![](https://i.ormos.uk/a5/14/a5149bed52c0c922e5f341bcf4fc668b1ce82851d245d49b0879e2ca10c27f9a.jpg)
 
   
 
@@ -242,7 +242,7 @@ Like I often remind myself, sometimes, straightforward deck building is the way 
 
 Here's another Standard deck, this time adding green to the spicy blue and black mix. I'm going to go with Allies on this one for a couple of reasons. First, Sea Gate Loremaster has potentially the most powerful activated ability in Standard on a card-drawing basis, so Oozing that should be worth my while. Secondly, I haven't really played around with the *Worldwake* Allies, three of which have nifty activated abilities. And they're all in my colors. Neat!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl108_3Cards2.jpg) 
+![](https://i.ormos.uk/1a/49/1a49e50e2e9c7c9cf6eab4059a700f612a6694f1919fd7391b480d66eeb1e939.jpg)
 
   
 

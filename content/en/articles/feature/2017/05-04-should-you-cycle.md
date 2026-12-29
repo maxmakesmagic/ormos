@@ -84,7 +84,7 @@ If you've played any of *Amonkhet* yet, perhaps you, too, have felt this difficu
 
 The question returns to players' collective consciousness about as often as cycling does. Which is to say: it's back!
 
-![Wander in Death](http://media.wizards.com/2017/images/daily/c4rd4r7_GwPQ7rsZN7.jpg)
+![Wander in Death](https://i.ormos.uk/ca/bf/cabfcc5f38af2ad68a280f90dec2efe9775e52abaa28a56dc4bbe43f25536641.jpg)
 
 [Wander in Death](https://web.archive.org/web/20170504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wander+in+Death) | Art by [Seb McKinnon](https://web.archive.org/web/20170504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 

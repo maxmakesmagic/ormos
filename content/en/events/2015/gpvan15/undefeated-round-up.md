@@ -58,7 +58,7 @@ The first day of a Grand Prix is always long—especially because you were proba
 
 Matthew Dilks brought along his robot friends from Toronto. He only started playing competitively recently, and is more than excited to make his first Day 2, and even potentially go 9-0. He had to face down Miguel Sumulong and his Wilt-Leaf Abzan deck. Sumulong had flown here from Anchorage, Alaska and wanted to show this Canadian what for.
 
-![](http://media.wizards.com/2015/events/gpvan15/GPVan15_Matthew-Dilks-and-Miguel-Sumulong.jpg)  
+![](https://i.ormos.uk/d2/d9/d2d975293ef490471e0c8c07c2c5943d8c29a91010dce53ef8dda82305141cbb.jpg)\
 *Matthew Dilks and Miguel Sumulong*
 
 And boy did he. In both games, Sumulong took to the skies with pumped [Lingering Souls](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) tokens to get there. Dilks was only able to deploy one threat at a time, so Sumulong removed each threat as he could, before his Spirits filled the skies.
@@ -79,7 +79,7 @@ Schmidt acted nonchalant with me, talking about the match. But once he left the 
 
 “This deck is unreal for this tournament,” were the parting words from Dan Lanthier as he walked out of his match, winning to go up to 8-0-1. Lanthier hails from Ottawa, and has been Playing against Dakota Reasbeck, he won a quick two games by bottlenecking his opponent’s mana at the right time, then resolving the [Splinter Twin](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) with a [Spellskite](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) for protection.
 
-![](http://media.wizards.com/2015/events/gpvan15/GPVan15_Dakota-Reasbeck-and-Dan-Lanthier.jpg)  
+![](https://i.ormos.uk/83/12/8312d3c0f8fdbf0ed2ad9440333376a9be7b381f67c09320e5a4ce9bf5b2d70b.jpg)\
 *Reasbeck and Dan Lanthier, with David Ochoa X-1 in the background*
 
 His Canadian compatriot, Pascal Maynard, had the same match-up last round, and lamented how he had to use [Grim Lavamancer](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) to eke out a win because he just couldn’t draw any [Splinter Twin](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin)s. But either way, the result was the same—Splinter Twin defeated the very aggressive Burn.
@@ -90,7 +90,7 @@ Lanthier then left his match to watch Maynard’s own undefeated match-up in the
 
 Quebec native Pascall Maynard, and Californian Mark Jacobson split the first two games in the feature match area, then had one of the silliest of Game 3s I’ve seen.
 
-![](http://media.wizards.com/2015/events/gpvan15/GPVan15_-Pascal-Maynard-and-Mark-Jacobson.jpg)  
+![](https://i.ormos.uk/f6/21/f6218375b1e592d43908f2c7f71536dfbbb236fcffe051ce745936beefcb64cb.jpg)\
 *Pascal Maynard and Mark Jacobson in front of Robbie Schmidt and Sebastian Denno*
 
 Maynard hampered Jacobson quickly with a [Blood Moon](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). This exacerbated the land-heavy draw steps from Jacobson. He just kept drawing Mountain after Mountain.
@@ -101,7 +101,7 @@ It was 2-5 and a [Noble Hierarch](https://web.archive.org/web/20150222000000/htt
 
 “If you rank 10,000 Modern games played, that had to be one of the stupidest.” Jacobson said. “At some point against the [Blood Moon](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) deck, you don’t want fifteen land.” The two commiserated and laughed it off. But Jacobson had the better part of the laughter. He was one of the three undefeateds.
 
-![](http://media.wizards.com/2015/events/gpvan15/GPVan15_D1Undefeated.jpg)
+![](https://i.ormos.uk/60/75/6075a40d2d504bb02ff4477091d0aa7b8470776776e8c035982da4a56b5faefa.jpg)
 
 After nine rounds, Miguel Sumulong, Robbie Schmidt, and Mark Jacobson are 9-0. Dan Lanthier is 8-0-1.
 

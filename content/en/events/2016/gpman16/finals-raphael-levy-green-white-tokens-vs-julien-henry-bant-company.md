@@ -64,7 +64,7 @@ After exchanging a mutual "bonne chance," which is French for good luck, the mat
 
 In the early turns of the game, both players developed their board position, with Levy seemingly coming out ahead.
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_finals-1.jpg)  
+![](https://i.ormos.uk/a5/94/a594511f02a2fe4bd986a9e4982658f15ce0819c64636919ad504ecb708b5192.jpg)\
 *Raphaël Lévy and Julien Henry*
 
 On Levy's sixth turn, after his attack, the board state was as follows:
@@ -85,7 +85,7 @@ Raphaël Lévy 0 – Julien Henry 1
 
 As the game got underway, both players filled up the battlefield with powerful permanents and card advantage engines.
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_finals_levy.jpg)  
+![](https://i.ormos.uk/1d/40/1d403ffc2752c42654161a770d6d7b30c531e0f47097598ec29f922cf9e67958.jpg)\
 *Raphaël Lévy*
 
 On Lévy's sixth turn, both players still had high life totals, and after a mid-combat [Collected Company](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), the board looked as follows:
@@ -104,7 +104,7 @@ Raphaël Lévy 1 – Julien Henry 1
 
 Henry got to be on the play this time. He started with [Jace, Vryn's Prodigy](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) on turn two, [Negate](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) for Lévy's [Nissa, Voice of Zendikar](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) on turn three, and [Eldrazi Skyspawner](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner) on turn three.
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_finals_henry.jpg)  
+![](https://i.ormos.uk/e3/4b/e34bdee700fb477672f4a7449052cf6e350289344bfe6f6194d28ef72119799e.jpg)\
 *Julien Henry*
 
 When Lévy cast [Gideon, Ally of Zendikar](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), Henry had [Reflector Mage](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) to bounce the Knight Ally token, and attacked Gideon with all of his creatures. But three damage was not enough to reduce the planeswalker's loyalty to zero, and that turned out to make a big difference over the course of the next few turns.

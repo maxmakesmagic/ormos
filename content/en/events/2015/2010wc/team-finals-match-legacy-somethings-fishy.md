@@ -77,7 +77,7 @@ Witton incremented his [Æther Vial](https://web.archive.org/web/20101212000000/
 
 Floch used [Enlightened Tutor](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) to find [Engineered Explosives](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives). Since Witton's hand was empty, he had to stand by and watch helplessly as Floch cast it with X equal to 2. When Witton attacked, the [Engineered Explosives](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) exploded as they had been engineered to do, destroying everything but the [Merrow Reejerey](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey). Floch fell to 12 on that turn, and 10 on the next. Witton played a [Mutavault](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/tf2_witton.jpg)  
+![](https://i.ormos.uk/5e/ac/5eacf4d0d20d0762a1cd2fe63a05fd0e4dde824bc3f8d8fe18d553792d3c7d32.jpg)\
 *Witton's fish are relentless.*
 
 When the [Mutavault](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) was activated, it became all creature types, including, of course, Merfolk, giving it the benefit from the [Merrow Reejerey](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey). The ensuing attack dealt 5 damage to Floch, putting him at 5. The next attack killed him.

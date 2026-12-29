@@ -107,4 +107,4 @@ Now the one you likely haven't seen yet, at least not in promo form. Today, Gavi
 
 And if everything goes your way and you're crowned the Game Day Champion at your store? You'll receive this fantastic-looking playmat.
 
-![](http://media.wizards.com/2016/images/daily/gKqimiw7RM.png)
+![](https://i.ormos.uk/27/bb/27bb8e0c79e585333e8d00ebfa12275117fe880a576b038f93daa60f62b52bf6.png)

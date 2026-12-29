@@ -62,62 +62,62 @@ Welcome to Grand Prix Kobe 2015. Because the event is so large, the Side Events 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou01.jpg)  
+![](https://i.ormos.uk/66/61/66613e2f665dbf6e57c42c716419be609dc399f8d3244376967ecca0e8b6f2e4.jpg)\
 *A common site for tournaments in Kobe: the Kobe International Exhibition Hall.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou02.jpg)  
+![](https://i.ormos.uk/f4/c3/f4c3868bf7fce72c9f5de1310e88c2d5eb419846ed94bd991d0aae82e42fd1f0.jpg)\
 *As you enter there are pamphlets being distributed. Inside there is information about the event schedule and happenings this weekend.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou03.jpg)  
+![](https://i.ormos.uk/be/a9/bea9dbe6cf7d7c038d29dcbe70955524b367e77cd874aa73fd4b0e2243863a48.jpg)\
 *As you enter there is a the information center to greet you.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou04.jpg)  
+![](https://i.ormos.uk/2d/49/2d49c25c44731b461ea5819b2423b3e91be8793bf7735d978390d14cc828055e.jpg)\
 *One the first floor is the event stage for fun events and show matches that are going on this weekend.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou05.jpg)  
+![](https://i.ormos.uk/2d/e8/2de8dd8aa7ad7e770884e69d99f1b43167abdf91d09321af3c7f2bd1a56d4b0a.jpg)\
 *On Sunday there will be a costume contest with special judge Christine Sprankle. Here she is on the right as [Thalia, Guardian of Thraben](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben). On the left is a costume contest hopeful dressed as [Young Pyromancer](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer).*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou06.jpg)  
+![](https://i.ormos.uk/4c/11/4c11aae9ea2971c986c03e0c5397ec5957621d2bb066a0c925a73988c133db06.jpg)\
 *In the lobby of the exhibition hall, is the cosplay zone–the location where people throughout the weekend are getting pictures taken with the cosplayers here.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou07.jpg)  
+![](https://i.ormos.uk/dd/a8/dda8c03ccc471481380562eb1d962f1799b611d85794e30ca125e8ee7216928b.jpg)\
 *Plenty of side events are being run this weekend. Players line up here to participate in a variety of different formats.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou09.jpg)  
+![](https://i.ormos.uk/b4/0a/b40aac53fe2caf25e9efa3df4c5cca5bf60c0481ea96d4ead6fe7693d27723cd.jpg)\
 *Artist rk post is here to sign cards throughout the weekend.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou10.jpg)  
+![](https://i.ormos.uk/c3/ba/c3baaf59c41e047f4fa3c9011b4f762d1ef0b01e6d8b276134f736f7e0e8889b.jpg)\
 *Same with artist Chris Rahn.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou13.jpg)  
+![](https://i.ormos.uk/78/38/7838e3063c0838eb7ae782c647e06854350c67263b3e57ef8ed41cc6127bbfc1.jpg)\
 *On the second floor is the main event. Over 2500 players have gathered for the player meeting.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou14.jpg)  
+![](https://i.ormos.uk/56/40/56407c7dd2e8e0c0db068d6a177c3d6f9d3f20874dbdc09e139e38c5b994b97f.jpg)\
 *Multiple head judges are here this weekend. There's nothing about the rules that they don't know and they're here to help players out with rules questions this weekend.*
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkob15/kaizyou15.jpg)  
+![](https://i.ormos.uk/c3/f0/c3f07d68b8e45c9412cabac5bea3c7a8ab7a1baa6fcb813ad85bed9f7a5688f3.jpg)\
 *The first round has begun with a feature match. On the right, coming out of retirement, is Ichiro Shimura, member of the 2005 World Championship winning Japanese national team.*
 
 * * *

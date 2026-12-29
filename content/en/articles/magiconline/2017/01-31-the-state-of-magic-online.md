@@ -81,7 +81,7 @@ Beyond Leagues, we also introduced new ways to play. Gauntlets let players play 
 
 This year also saw the introduction of *Magic Online* Treasure Chests, a new prize designed to get desirable cards into players' hands more often. While we've made a few tweaks since their launch, Treasure Chests have been well-received and will continue to be a prize staple moving forward. Check out [Lee Sharpe's update](/en/articles/magiconline/2017/01-12-aether-revolt-launches-january-25-on-magic-online) for changes that started with *Aether Revolt*'s release on January 25.
 
-![Walking Ballista](http://media.wizards.com/2017/images/daily/cardart_AER_Walking-Ballista.jpg)
+![Walking Ballista](https://i.ormos.uk/06/78/06786eb35aafe5c0ba23609a45cd513c1faa37d45dba6696e022256ffdd37842.jpg)
 
 [Walking Ballista](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) | Art by [Daniel Ljunggren](https://web.archive.org/web/20170131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 

@@ -72,7 +72,7 @@ Karsten still felt the control deck had the edge, and Sullivan agreed when I wen
 
 Sullivan also has another edge in that he gets to go first by virtue of finishing higher in the standings. This is important, as it means he will most likely have the security of getting to [Dissolve](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) (or Dissipate) mana before Hendriks gets a chance to start summoning the bigger threats in his deck.
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_hendricks_sullivan.jpg)  
+![](https://i.ormos.uk/f5/9c/f59c38a72ccde4bfb1aa29c81cd502dfb429cb5b87c19d3d891f15b717e9846c.jpg)\
 *Both Thomas Hendriks and Adrian Sullivan were aware of who had the edge, but in a game with so many powerful spells and where open mana mattered so much, anything could happen.*
 
 Despite these edges, it's still a game of *Magic*—things don't always go as expected.
@@ -89,7 +89,7 @@ Now Sullivan was under pressure. If he tapped out to deal with the Hydra, he'd l
 
 Ah, the old 'sandbag the mass removal' trick. Never trust a control player lying possum.
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_sullivan.png)  
+![](https://i.ormos.uk/05/1c/051ccda02d63b8545ced21006ad800079b81a715af4eac9df96a4a990e7091f2.png)\
 *Sullivan earns his incremental edges through one-shot answers and plenty of card draw.*
 
 To be fair to Hendriks, as he'd correctly said later: "You can't play around [Crux of Fate](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) when there's only one in the deck."
@@ -102,7 +102,7 @@ Game 2 quickly got started, and Hendriks had the window to get a threat down bef
 
 This was how it started, as [Courser of Kruphix](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) came into play before Sullivan had three mana. Hendriks then got a little lucky with a [Genesis Hydra](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra). He played it for two, and not only found a [Sylvan Caryatid](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), the card on top of his library after shuffling was a Mountain he could put into play with the Courser's ability.
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_hendricks.png)  
+![](https://i.ormos.uk/01/2e/012e6e3871521fca1b9fd1928e43542636e2d3169a42a186e567247dd2dcb373.png)\
 *For Hendriks, the majority of his threats were potentially game-ending, and when going first, he had the opportunity to resolve one before Sullivan's shields were up.*
 
 Now he had enough mana to start to muscle through Sullivan's defenses. So far, Sullivan had only played a [Hero's Downfall](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) (on [Shaman of Forgotten Ways](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Forgotten+Ways)).

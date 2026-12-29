@@ -62,7 +62,7 @@ Lehner won the die-roll and was suitably happy: "Achievement unlocked!" He led w
 
 Over the next two turns, Jůza summoned a pair of [Mantis Rider](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s but Lehner was easily able to keep up with him: First, he cast an impressive three-drop of his own in [Fanatic of Xenagos](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Xenagos), then his [Lightning Strike](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) took down one of Jůza's fliers, and then came [Stormbreath Dragon](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon).
 
-![](http://media.wizards.com/2015/events/gpsev15/fm4_lehner.jpg)  
+![](https://i.ormos.uk/78/56/785660c84bb14d98c302e35e1d39afa14fa73c51953fa5f3f93d3c5e7d76b55a.jpg)\
 *Berhard Lehner*
 
 While Jůza did have [Stoke the Flames](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) for the Dragon and was able to get Lehner all the way to 2 life, it was Lehner who sealed the deal, with [Chandra, Pyromaster](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster) coughing up the final point of damage.
@@ -75,7 +75,7 @@ While Jůza did have [Stoke the Flames](https://web.archive.org/web/201502140000
 
 This time it was Jůza's turn to deploy the first creature—Seeker of the Way—but this game was defined by a lot of trades rather than a classic damage race. [Fanatic of Xenagos](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Xenagos) traded with [Lightning Strike](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), [Heir of the Wilds](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) traded with [Goblin Rabblemaster](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster), another [Heir of the Wilds](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) traded with [Seeker of the Way](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way).
 
-![](http://media.wizards.com/2015/events/gpsev15/fm4_juza.jpg)  
+![](https://i.ormos.uk/dd/bb/ddbbdff007a8772fa8f0aaa6d4c6102340a6bb0431b1f84bb7bce9522fc5ddaa.jpg)\
 *Martin Jůza*
 
 Jůza was already far ahead in life when he summoned [Stormbreath Dragon](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) and put Lehner in grave danger. Lehner did have a Dragon of his own, and these two traded too, but then Jůza had more—Brimaz, King of Oreskos—while Lehner didn't.

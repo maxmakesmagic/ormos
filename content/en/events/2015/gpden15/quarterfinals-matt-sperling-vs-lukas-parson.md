@@ -60,7 +60,7 @@ Lukas Parson was on a Red-Green list that often gets in just as quickly as Abzan
 
 Sperling started with a pair of [Thoughtseize](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s—he saw [Heir of the Wilds](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds), [Fanatic of Xenagos](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Xenagos), Crater's Claws, and [Goblin Rabblemaster](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). 
 
-![](http://media.wizards.com/2014/events/gpden15/QF%20-%20Sperling.jpg)
+![](https://i.ormos.uk/87/b4/87b48a5a9f325fd3d7041966bb183d34e835e6f6c7841a925277cd556ef5e91f.jpg)
 
 *Matt Sperling* 
 
@@ -86,7 +86,7 @@ Parson again came out of the gates galloping. [Elvish Mystic](https://web.archiv
 
 Sperling was better able to get some game going for himself this time and had a [Fleecemane Lion](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and an [Anafenza, the Foremost](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost). This at least kept Parson honest. After his start, the board was more clogged as more creatures came and left the battlefield. 
 
-![](http://media.wizards.com/2014/events/gpden15/QF%20-%20Parson.jpg)
+![](https://i.ormos.uk/b4/99/b49986504007b24d2342b961326a324cbdd3690d38971f1ede0a5bce894395af.jpg)
 
 *Lukas Parson* 
 

@@ -75,7 +75,7 @@ render_recovery: []
 
 —*Triumph of Gerrard*
 
-[![](https://media.wizards.com/2018/images/daily/FEAT20180731_DAR.png)](https://media.wizards.com/2018/downloads/magic/Plane_Shift_Dominaria.pdf)
+[![](https://i.ormos.uk/5a/5e/5a5eaa8680751a99bd0fab43e3a1205ccf49524f08ce1c16ce33947685bb81f5.png)](https://media.wizards.com/2018/downloads/magic/Plane_Shift_Dominaria.pdf)
 
 From the lush forest of Llanowar to the frozen expanse of Keld, the lands of the Domains teem with intrigue, exploration, and war. Orcs and kobolds raid Benalish farms, dissident factions of Keldons plan war in defiance of their leaders, and the sinister Cabal worms its way into the fabric of society. The Seven Great Houses of Benalia and the elfhames of Llanowar try to maintain stability and order, the Church of Serra seeks to cultivate art and virtue, and the Tolarian Academies pursue an ever deeper understanding of the science of magic. For the most part, the merfolk of Vodalia just wish to be left alone, but they can't ignore the ships crossing their waters—particularly the Cabal vessels sailing west from their Stronghold in Urborg.
 

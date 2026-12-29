@@ -1065,7 +1065,7 @@ DAY ONE   [1](https://web.archive.org/web/20150912153939/http://magic.wizards.
 
 DAY TWO    [10](https://web.archive.org/web/20150912153939/http://magic.wizards.com/node/294651) [11](https://web.archive.org/web/20150912153939/http://magic.wizards.com/node/294666) [12](https://web.archive.org/web/20150912153939/http://magic.wizards.com/node/294691) [13](https://web.archive.org/web/20150912153939/http://magic.wizards.com/node/294716) [14](https://web.archive.org/web/20150912153939/http://magic.wizards.com/node/294741) [15](https://web.archive.org/web/20150912153939/http://magic.wizards.com/node/294816) 
 
-[![](http://media.wizards.com/2014/events/gpsan14/gpsan14_twitter.jpg)](https://twitter.com/search?q=%23gpsantiago) 
+[![](https://i.ormos.uk/0d/f2/0df2b3eb001650edbcd624b8a12225aa2da8a21810790cb325f401bd12b4a1c9.jpg)](https://twitter.com/search?q=%23gpsantiago)
 
 ## FULL COVERAGE ARCHIVE
 

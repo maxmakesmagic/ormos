@@ -85,7 +85,7 @@ render_recovery:
 
 *He was in dark clothes but wore a grin of diamonds. Tall, with shoulders set square, he set down the ninety-nine-card deck along with a copy of [Skithiryx, the Blight Dragon](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skithiryx%2C+the+Blight+Dragon). We had agreed to play Commander, one of my favorite ways to sling cards at a Prerelease.*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf130_cross1.jpg)  
+![](https://i.ormos.uk/f0/fb/f0fbe7b8f0aaf01952221bda08eee170e0aa0ffb7f607e1914d5f0b6c5f44101.jpg)
 
 *I remember the opening grip after a mulligan: [Plains](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Forest](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Swords to Plowshares](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares), [Garruk Wildspeaker](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker), [Seedborn Muse](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse), [Deranged Hermit](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Hermit). No mana acceleration but I wasn't out for blood: [Rhys the Redeemed](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) only needs a total of three lands to do his thing anyway. Six is the gravy that comes later.*
 
@@ -99,7 +99,7 @@ render_recovery:
 
 *"Green." Only a Phyrexian could have been so brutal.*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf130_persecuteGreen.jpg)  
+![](https://i.ormos.uk/99/25/99259bb4680c98420239f722c5dd2846650ea050ebbfb86ac4e50143136d6671.jpg)
 
 Flop! *echoed as the stack of six green cards hit the graveyard. Eyes went wide across the table and observers whispered a little to each other where at least one "Ouch." was muttered.*
 
@@ -117,7 +117,7 @@ And while I don't necessarily share a direct appreciation for the most current c
 
 It's our friend's (or our own!) wacky deck making an army of self-replicated [Myr Propagator](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Propagator)s. It's searching up Wayfarer's Bauble with [Trinket Mage](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) to nab another land. It's using Forbidden Orchard in a [Warp World](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World) deck just to ensure everyone gets in on the fun. It's even calling out "Thundercats, ho!" as a [White Sun's Zenith](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Sun%27s+Zenith) is cast, as I did at a *Scars of Mirrodin* Prerelease. (I even know a few other folks who have done the same!)
 
-![](http://media.wizards.com/images/magic/daily/sf/sf130_thundercats.jpg)  
+![](https://i.ormos.uk/f1/bd/f1bda0269099ab209b2fdd76d88193f1227a834ffb6d15989def9573b622b6f5.jpg)
 
 And it was a [Prerelease you already heard about](/en/articles/seriousfun/2011/02-01-unleash-the-fury) where a fellow Commander player Michael left me with the story we started with. This week isn't about mulling on the dark, gloomy moments in **Magic** but looking at why these moments will pop up and what we can do about it.
 
@@ -151,7 +151,7 @@ Deck Inspiration Comes in All Forms
 
 Just because a deck is powerful, competitive, or otherwise, something held in high regard doesn't mean you can't use it. Many of the "top decks" of the competitive world rely on incredibly entertaining interactions.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf130_inspiration.jpg)  
+![](https://i.ormos.uk/49/56/49560b8b2c3f4b4cddb4dad4774b85ac620e6cd6e21b5e7a50b9ef6f129d053e.jpg)
 
 For example, Conley Woods recently took Standard by storm (Prior to *Mirrodin Besieged*, of course!) with a [Genesis Wave](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) deck. [Genesis Wave](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) was one of the cards previewed right here in Serious Fun for *Rise of Eldrazi*. [Genesis Wave](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave)*is* buckets of fun heaped on pure, rich joy.
 
@@ -167,7 +167,7 @@ Arms Races Are Awkward
 
 Which is the third sticking point Michael raised: everyone is caught up in a staircase of one-upmanship, trying to out-fight each other at every turn. Resisting your opponents is a natural part of the game: creatures blocking can be as relevant as those attacking. Countermagic, or things that kill creatures, or destroy permanents provide different avenues of interaction. Sometimes, it's exactly these types of back-and-forth battles between powerful approaches that make a game of **Magic** exciting.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf130_cross2.jpg)  
+![](https://i.ormos.uk/05/c2/05c2e119eaa8b4f8f577e495fb9bda42f125bc9abc21bfcab5666f95702a373c.jpg)
 
 But therein lies a vast grey area not yet discussed: updating decks with respect to your opponents. That's what Michael meant by "meta," short for metagame: the types of decks and effects you're likely to encounter where you play. The importance of a metagame matters only inasmuch as how those decks and effects affect your affection for your own deck (say *that* five times fast).
 
@@ -192,7 +192,7 @@ Of course, changing your deck because you now have a new point of view in mind i
 
 More directly: being contentious about changing your deck is more than simply the awareness of what you're changing. It means to set phasers to "Stun" rather than "Kill" from time to time. It means considering [Consume the Meek](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+the+Meek) over [Black Sun's Zenith](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith). It means trying out [Doran, the Siege Tower](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) instead of [Teneb, the Harvester](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teneb%2C+the+Harvester) as your Commander. It means both bringing a deck built for showing off your favorite thing and one that leaves some room for others to show off theirs.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf130_2overa.jpg)  
+![](https://i.ormos.uk/5f/f4/5ff4fb0825680284886c6d6f255cb65d60635339afc7a9788b469b57f17d822c.jpg)
 
 And if all else fails just *talk about it*. Having friends who want to play with you is a powerful draw. Sharing how you feel about some games, looking at why things went the way they did, doesn't have to be an exercise in debating "skill" and "ability." Sometimes friends just don't know how you feel until you spell it out.
 

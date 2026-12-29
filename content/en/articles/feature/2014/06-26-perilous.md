@@ -70,7 +70,7 @@ render_recovery:
 ---
 Welcome to the first week of *Magic 2015* previews here on Perilous Research. When playing *Magic*, it's not unusual to find ourselves facing an insurmountable force from our opponent. When playing control decks, we never know what kinds of threats we might be facing. Sure, we may have filled our deck with creature removal, but what happens when our opponent is beating us with enchantments, indestructible creatures, or artifacts? Today, we'll be discussing an exciting new card from *Magic 2015* that's sure to help us circumvent certain peril.
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/asjfhzjohp_cardart_1.jpg)
+![](https://i.ormos.uk/0c/11/0c115bb654787fc0e416859adf66b00101ed25fa581324c8f9a24cb4fe6ec720.png)
 
 Art by [Sam Burley](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Sam%20Burley%22%5D)
 

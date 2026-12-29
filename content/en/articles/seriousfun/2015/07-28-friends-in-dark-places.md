@@ -83,7 +83,7 @@ Have you met a player with a strong preference for a particular color? I persona
 
 One of my fellow writers, [GatheringMagic's Daryl Bockett](http://www.gatheringmagic.com/?s=daryl+bockett&x=0&y=0), is as black a mage as I've ever met. His decks are almost all either mono-black, or include black cards. His focus always has been that way. If you're willing to pay the price, black cards can do pretty much anything, and there is no price Daryl isn't willing to pay.
 
-![](http://media.wizards.com/2015/images/daily/cardart_THS_Erebos-God-of-the-Dead.jpg)
+![](https://i.ormos.uk/f3/47/f347b805374f04e8267f436877a298c5e947ed313accde34289ed2cd1a72a85d.jpg)
 
 [Erebos, God of the Dead](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%2C+God+of+the+Dead) | Art by [Peter Mohrbacher](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Peter%20Mohrbacher%22%5D)
 
@@ -101,7 +101,7 @@ The real benefit of the creature side is that it replaces the Heretical Healer t
 
 A second benefit lies in everyone becoming hellbent. Black players can play off the top of their libraries better than anyone, particularly with a Liliana planeswalker on the battlefield. Past Lilianas have let you find Swamps or tutor for any card in your deck. This Liliana forces the discard. Blue players can't counter spells or respond to anything you're doing without cards in hand! Forcing everyone to discard is a strategy, not a drawback.
 
-![](http://media.wizards.com/2015/images/daily/SF20150728_LilianaFriends.png)
+![](https://i.ormos.uk/88/93/889394bfd963a7062f152aa85573ae90cea2ffcbcf6f256b62d66354ab6eef7b.png)
 
 **BR**: The second ability is where I see Liliana starring. Getting creatures back from your graveyard directly into the battlefield for no mana cost that turn seems outrageously good.
 
@@ -239,7 +239,7 @@ If Liliana is your commander, there's no excuse for not getting to her ultimate 
 
 **DB**: I particularly like the [Core Prowler](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Core+Prowler) as a proliferate option. You can sacrifice the Prowler, which causes Liliana to flip, then proliferate her Loyalty counters! I opted for the planeswalkers and -1/-1 counter tech to take advantage of all the proliferation. I find that sacrifice effects on creatures cost less mana for a similar sweeping effect in many cases, and their synergy with Liliana is superb, flipping her immediately. With enough reanimation, they will be able to keep the board clear and protect Liliana from most threats—and when she goes ultimate, a single [Slum Reaper](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slum+Reaper) will ensure that you control every creature on the board for the rest of the game. [Languish](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) is a great new addition to the necromantic arsenal, joining old favorites like [Innocent Blood](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood), [Barter in Blood](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood) and [Life's Finale](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life%27s+Finale).
 
-![](http://media.wizards.com/2015/images/daily/cardart_MBS_Black_Suns_Zenith.jpg)
+![](https://i.ormos.uk/58/44/5844f31bc4c2c67abe3225485f82fdd957ebfe4f43736647caad00d12df6a513.jpg)
 
 [Black Sun's Zenith](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith) | Art by [Daniel Ljunggren](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Daniel+Ljunggren%22%5D) 
 

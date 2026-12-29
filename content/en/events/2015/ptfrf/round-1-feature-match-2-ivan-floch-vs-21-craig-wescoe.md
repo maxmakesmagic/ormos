@@ -60,7 +60,7 @@ Every Pro Tour is filled with players across this spectrum—from first-time com
 
 Craig Wescoe, the 21-ranked champion of Pro Tour *Dragon's Maze* from San Diego in 2013, sat across from Ivan Floch, the second-ranked champion of Pro Tour *Magic 2015* last year. The two were longtime competitors that took years to earn their wins. Closing the gap from "great competitor" to "among the game's greatest" in a single weekend each, both know how important the first rounds of each event are. Winning out the first draft puts players ahead of the race for the Constructed rounds, and it's nearly impossible to make the Sunday stage without successful Limited records.
 
-![](http://media.wizards.com/2015/events/ptfrf/r1_floch_and_wescoe.jpg)  
+![](https://i.ormos.uk/03/e3/03e39494192353d147a17cdebaefc44383aae6caf4cbdf5cc3e5a1674b7acac9.jpg)\
 *Ivan Floch and Craig Wescoe, two Pro Tour champions who earned their titled after a long history with the game, got set for their first round of the weekend.*
 
 Only one would start on that path today.
@@ -77,7 +77,7 @@ Wescoe's draft had gone as it often does for Wescoe, netting a pile of white cre
 
 Gore Swing traded with the Grizzly, and Floch fell to 15 life before Wescoe passed back without a play and five mana up. Floch morphed a [Mistfire Weaver](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistfire+Weaver) onto the battlefield before attacking with his other Swine and Djinn. Take up Arms made three Soldier tokens for Wescoe: one took out the Swine, and he followed his defenses up with [Dazzling Ramparts](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dazzling+Ramparts) on his turn.
 
-![](http://media.wizards.com/2015/events/ptfrf/r1_craig_wescoe.jpg)  
+![](https://i.ormos.uk/53/3e/533e435a1d1baf4bd2a0274fb9fd10c214024ab903333da2280320671c9903b8.jpg)\
 *Wescoe, the master of white mana, raises defenses while maintaining a steady offensive of small creatures.*
 
 Turning his [Mistfire Weaver](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistfire+Weaver) face-up, Floch dropped Wescoe to 12 life on the next attack before playing [Jeskai Elder](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Elder). A second [Alpine Grizzly](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly), as well as an [Aven Skirmisher](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Skirmisher), gave Wescoe plenty of ways to hold Floch back. After attacking, Wescoe was ahead of the damage race with Floch at 9 life.
@@ -92,7 +92,7 @@ The second game featured a similar start for Wescoe, with [Smoke Teller](https:/
 
 The Aerialists came swinging, and Floch added a 3/2 [War-Name Aspirant](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War-Name+Aspirant) to his side. Unmorphing his Behemoth, Wescoe paused to figure out what his attack back would be. [War Behemoth](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Behemoth), [Sandsteppe Outcast](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Outcast), and [Seeker of the Way](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) was his answer. After blocking Seeker to Windscout and his other two to the Behemoth, [Blinding Spray](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Spray) took away all of Wescoe's power.
 
-![](http://media.wizards.com/2015/events/ptfrf/r1_ivan_floch.jpg)  
+![](https://i.ormos.uk/4d/98/4d9839d937ce4e20f2f4084e1081c0e215892d2936ee8d03880a1135fbb4c0f5.jpg)\
 *Floch's draft deck was fueled by some very ferocious monsters.*
 
 The battlefield was less cluttered, and the life totals were tied 13 to 13. Floch dashed his [Goblin Heelcutter](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) to keep the Spirit token from blocking, and suddenly Wescoe was at 1 life.

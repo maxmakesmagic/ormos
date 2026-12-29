@@ -67,7 +67,7 @@ Japan was one of the favorites going into the event. Their team featured 1,195 l
 
 Italy was in their third semifinals appearance in a row, and no other country has even come close to such stunning consistency. At the 2015 World *Magic* Cup, Italy took the title. In 2016, they fell in the semifinals. This year, they were trying to clinch first place once again. And every single time, Andrea Mengucci was on the team to represent his home country.
 
-![](https://media.wizards.com/2017/events/2017wmc/sf_italy_japan.jpg)  
+![](https://i.ormos.uk/fd/5d/fd5db4c3b5c97a100e0b82b260061a14e222c59e27ed269ec8c58d14999a6938.jpg)\
 *While Japan may be arguably the most powerful team remaining judging by stats alone, it was Italy that has become the only team to Top 8 the World Magic Cup in three consecutive years. This made for an unforgettable semifinals.*
 
 Before the match, after Mengucci figured out that Italy got to choose play or draw in all of their matches due to their performance in the first two days, Yasooka jokingly asked if the Italians would like to be on the draw. They declined.
@@ -94,7 +94,7 @@ The set of games on the C seat took much longer and was much closer.
 
 In Game 1, Moscata curved out by using his mana on turns one through four, deploying threat after threat. Harane tried to set up his graveyard with [Minister of Inquiries](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Inquiries), but he was unable to live the dream of Refurbishing a [God-Pharaoh's Gift](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) on turn four. Even if he had, it might not have been good enough since Moscato had [Rampaging Ferocidon](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Ferocidon) to weaken a potential [Angel of Invention](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention), and the red deck took the first game.
 
-![](https://media.wizards.com/2017/events/2017wmc/sf_italy.jpg)  
+![](https://i.ormos.uk/95/49/9549ce6c6fa67488af8a76018c1ff3ed3ea09d105bb49348098bd097986f7995.jpg)\
 *The two titan countries of the feature match stage began to trade blows, as Moscata of Team Italy looks to regain lost ground with the help of his teammates.*
 
 In Game 2, the white-blue deck had morphed into a fair control deck. Harane lined up some early trades to stay alive, used [Cast Out](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Out) to exile [Rampaging Ferocidon](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Ferocidon), and took over once he hit five mana. [Angel of Invention](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) and multiple copies of [Angel of Sanctions](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Sanctions) allowed Harane to take control of the battlefield, and eventually the Angels went on a victorious offense.
@@ -109,7 +109,7 @@ That ending was as close as it got, but Moscato managed to secure his games for 
 
 Yasooka stepped out of his own comfort zone for the benefit of his team, picking up Ramunap Red rather than a control deck. At least his trusty Guru lands gave him some comfort. And his years of playing control made it possible for him to know how to play against control decks: "It was pretty easy to guess what the opponent was holding and what his game plan was, so I could just relax and play," Yasooka said after the match.
 
-![](https://media.wizards.com/2017/events/2017wmc/sf_japan.jpg)  
+![](https://i.ormos.uk/d2/81/d281b4977ac7d522ac8371ae52b16f33503a9c380ee3ddee0e8160ebf60050c7.jpg)\
 *Teammates looked on as they let Yasooka—a true master—navigate a little role reversal in the deciding match.*
 
 In Game 1, Yasooka made a heads-up play by casting [Harsh Mentor](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Mentor) rather than [Ahn-Crop Crasher](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ahn-Crop+Crasher) on turn three. He knew that against control decks who may be holding countermagic or removal, it's sometimes better to deploy your second-best threat. It worked, as Rizzi spent his removal on [Harsh Mentor](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Mentor) and was left without an answer to [Ahn-Crop Crasher](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ahn-Crop+Crasher), which attacked for lots of damage over the course of the next few turns. It wasn't good enough, though, as eventually Rizzi untapped with [The Scarab God](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) at 11 life, and there's no way that Ramunap Red can come back from that position. Yasooka agreed and reached for his sideboard.

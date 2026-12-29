@@ -112,7 +112,7 @@ Some cards have additional bonuses for cycling them. These are written "When you
 
 For your convenience, we've made punch-out counters to easily track which creature has which ability. Using them is optional, but they can be very handy once several kinds of keyword counters are spread around.
 
-![Keyword counters](https://media.wizards.com/2020/images/daily/3me4gK9Z89.png)
+![Keyword counters](https://i.ormos.uk/68/84/6884d21e77692ac974ceb10f1ad275a432dff2cc0d516ce411700a6887d1cd95.png)
 
 For this group of counters, having more than one of the same counter provides no additional benefit. Note that if one of these counters ends up on a noncreature permanent, it won't necessarily apply right away, but it will if the permanent becomes a creature. Hexproof counters will be effective even if on a noncreature permanent, as will deathtouch and lifelink counters, provided that noncreature permanent can deal damage somehow.
 
@@ -130,7 +130,7 @@ As a mutating creature spell resolves, instead of entering the battlefield, it m
 
 For example, let's say you cast Cloudpiercer for its mutate cost with Mosscoat Goriak as the target. As Cloudpiercer resolves, you can put Cloudpiercer on top, in which case you end up with a 5/4 red Dinosaur with mutate, reach, that triggered ability we'll definitely get to in a second, and vigilance. If you instead put Cloudpiercer on the bottom, you'll end up with a 2/4 green Beast with the same suite of abilities.
 
-![Cloudpiercer on Mosscoat Goriak](https://media.wizards.com/2020/images/daily/abOiDBytL4.png)
+![Cloudpiercer on Mosscoat Goriak](https://i.ormos.uk/b2/48/b24886be2eda77a2c387b9138342eb634ae7e84faca89f21358db4acff28a233.png)
 
 In most cases, power and toughness will guide your decision. Having a 5/4 with some abilities is usually better than having a 2/4 with the same abilities. But remember that the creature's name, converted mana cost, colors, and creature types are all determined by the top card. You may even find that rare situation where you want a creature to be smaller so as to avoid smiting or banishment or whatever it is they do to large creatures here.
 

@@ -65,7 +65,7 @@ What started as a Dane-splosion at the World *Magic* Cup quickly became a team t
 
 Coming seemingly out of nowhere, longtime player Dang saw his first Premier Play success at Grand Prix Liverpool when he earned his first GP Top 8 and win all in one weekend. However, before that he had already secured an invitation to Pro Tour *Dragons of Tarkir* thanks to winning one of the *Magic Online* Championship Series events. For that Pro Tour, he was introduced to Team Thommo, featuring some of Europe's top *Magic* players, including Martin Müller from the 2014 World *Magic* Cup winning team.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_dang.jpg)  
+![](https://i.ormos.uk/22/ed/22edab57ae0603dd7a7704fd5e33ab487707015ef7130d4ac9f80041f7d1a8ca.jpg)\
 *2015 World Championship Competitor Martin Dang*
 
 One Pro Tour later, and suddenly Dang had his first Pro Tour Top 8, first Pro Tour win, and one hell of an emergence into the upper echelons of professional *Magic* players. It has been a momentous year for the Dane, and many years in the making for a player whose origins with the game started with some of *Magic*'s very first cards.

@@ -176,7 +176,7 @@ The correct answer is D, as it shuts down a key element of gameplay (and the win
 
 This question is asking if you understand the basic power level of each card as well as the impact it would have on Standard. It's also asking a little bit about color pie knowledge, as [Dark Ritual](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) and [Swords to Plowshares](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) aren't cards we would do in those colors today. Of the cards that remain, [Llanowar Elves](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) is the least problematic and the most likely to return.
 
-![Llanowar Elves](https://media.wizards.com/2018/images/daily/cardart_EMA_Llanowar-Elves.jpg)
+![Llanowar Elves](https://i.ormos.uk/eb/cf/ebcf799ea00264291038337a8c0195a404564d16109e130db38a519c21a4ebf6.jpg)
 
 [Llanowar Elves](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) | Art by [Kev Walker](https://web.archive.org/web/20180220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kev+Walker%22%5d)
 
@@ -272,7 +272,7 @@ Creature — Human Artificer
 
 The card sacrifices artifacts as a cost. The two colors most likely to do that are black and red, with red being the most likely. Next, the card does an [Impulse](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) effect (looking at the top X cards of the library and drawing one, putting the rest on the bottom of the library). Impulsing is blue. Then add in the flavor, which has an Izzet feel, and you get to the correct answer: blue-red.
 
-![Vandalblast](https://media.wizards.com/2018/images/daily/cardart_RTR_Vandalblast.jpg)
+![Vandalblast](https://i.ormos.uk/87/aa/87aaae1e8c2e0d27bfbc33a6d246de5623bcd5ea5eec1ea165dbb16d57140bfe.jpg)
 
 [Vandalblast](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vandalblast) | Art by [Seb McKinnon](https://web.archive.org/web/20180220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Seb+McKinnon%22%5d)
 
@@ -356,7 +356,7 @@ Blue is primary for flash, so answer A could be done. Limiting which graveyard y
 
 We do tribal effects, so cards can care about subtypes. We make cards that care about being basic or legendary, so cards can care about supertypes. We have cards that specifically call out the converted mana costs of cards, so that's doable. We make mechanics like ferocious and formidable, so the game can care about power and toughness. Because of our rule that all cards with the same English name are treated identically and we reprint cards, meaning the same cards exist with various expansion symbols, black-border *Magic* can no longer mechanically care about expansion symbols. (It did in some of *Magic*'s early sets.) Silver-border sets, though, can care about expansion symbols, and we have made silver-bordered cards that do.
 
-![Symbol Status](https://media.wizards.com/2018/images/daily/cardart_UNH_Symbol-Status.png)
+![Symbol Status](https://i.ormos.uk/22/72/22725dce807f2edf95d90f57a349439312fc34df246b94a697d3c3412ef3c7d1.png)
 
 [Symbol Status](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbol+Status) | Art by [Liz Danforth](https://web.archive.org/web/20180220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Liz+Danforth%22%5d)
 
@@ -454,7 +454,7 @@ White is primary at vigilance. Green is secondary.
 
 Green is allowed to destroy any kind of artifact, including artifact creatures. Green is allowed to destroy flying creatures. This makes A the correct answer.
 
-![Crushing Vines](https://media.wizards.com/2018/images/daily/cardart_c17_Crushing-Vines.jpg)
+![Crushing Vines](https://i.ormos.uk/34/78/34787e76dc1025012b4ae20a1080c0fb93a5292f3fa888847cb72f0585da1a24.jpg)
 
 [Crushing Vines](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crushing+Vines) | Art by [Scott Chou](https://web.archive.org/web/20180220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Scott+Chou%22%5d)
 
@@ -528,7 +528,7 @@ One of the easiest ways to think about this is which mechanics make you want to 
 4.  To encourage player's to "splash" an additional color in their decks
 5.  To make the cards different
 
-![Colossal Dreadmaw](https://media.wizards.com/2018/images/daily/cardart_RIX_Colossal-Dreadmaw.jpg)
+![Colossal Dreadmaw](https://i.ormos.uk/cd/c5/cdc5b7e69c305204d59a92537f8d3cc3a7c8f12034c6268ca6c4d4739441dbab.jpg)
 
 [Colossal Dreadmaw](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossal+Dreadmaw) | Art by [Jesper Esjing](https://web.archive.org/web/20180220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jesper+Ejsing%22%5d)
 

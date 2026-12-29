@@ -85,7 +85,7 @@ Like yesterday's Conqueror's Galleon, Regisaur Alpha's art highlights a first-ti
 
 This is the final piece that Jonathan delivered:
 
-![Regisaur Alpha](http://media.wizards.com/2017/images/daily/c4rd4r7_ZnAUu7gtML.jpg)
+![Regisaur Alpha](https://i.ormos.uk/83/93/8393ae3ac1f0f9c4d84d9a4d2ecf0927d36b7a473a570675026922507f742804.jpg)
 
 Regisaur Alpha | Art by Jonathan Kuo
 

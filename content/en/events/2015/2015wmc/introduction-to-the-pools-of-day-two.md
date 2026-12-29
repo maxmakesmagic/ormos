@@ -66,7 +66,7 @@ The 32 teams that remain have been split into eight pools of four teams. All the
 
 32—Chile: Felipe Tapia Becerra, Patricio Roman, Gonzalo Puentes, and Tomas Aravena
 
-![](http://media.wizards.com/2015/events/2015wmc/Belarus.jpg)  
+![](https://i.ormos.uk/67/a0/67a0c17cce8e901497d8aabb8ad6f66145c19ba723b8d0f036538035e33170b9.jpg)\
 *Team Belarus, captained by Aliaksei Auramionak*
 
 The World *Magic* Cup always holds a few surprises, and Belarus standing as one of the final two undefeated teams (alongside Macedonia) certainly constitutes a bit of a shock to the system. Captain Aliaksei Auramionak had exactly one Pro Tour to his name—Pro Tour *Khans of Tarkir*—where he went 1-7. None of the other team members—Evgeniy Zakharenkov, Pavel Miadzvedski, and Nikita Scherbakov—have any Pro Tour appearances at all. Zakharenkov and Miadzvedski have seven World *Magic* Cup starts between them, but have not found much success. And yet there they were in the sixth round drawing into a top seed. Whether this underdog can stay a top dog through Day Two will be one of the more interesting stories going forward.
@@ -87,7 +87,7 @@ Chile, the final team to make Day Two, is headlined by Felipe Tapia Becerra, an 
 
 31—Scotland: Stephen Murray, Grant Hislop, Ray Doyle, and Martin Clement
 
-![](http://media.wizards.com/2015/events/2015wmc/Macedonia.jpg)  
+![](https://i.ormos.uk/61/87/6187b848b76accbeec4956d77b768248a5f0d9825b606965123121a2963f7d98.jpg)\
 *Team Macedonia, captained by Vladimir Trajcevski*
 
 Macedonia was nobody's pick as one of the final undefeated teams left in the field, but after six rounds just them and Belarus (!) were left at 5-0-2. Of the two teams, Macedonia actually has more experience on the Pro Tour, with nine played among the squad. Captain Vladimir Trajcevski heads the team, but Miro Popov and Mlki Milevski both have Pro Tour experience. Only Martin Nanik is completely new to the scene. Still, no one saw this tiny country of two million residents coming. So far, that hill hasn't even proven itself a speed bump as Macedonia mows down the competition.
@@ -108,7 +108,7 @@ Scotland has never missed Day Two at a World *Magic* Cup, and this year is no ex
 
 30—Argentina: Nicolas De Nicola, Mariano Quiroga, Nicolas Miguel Hlowackij, and Joaquin Metz
 
-![](http://media.wizards.com/2015/events/2015wmc/Brazil.jpg)  
+![](https://i.ormos.uk/80/82/80829d7d92cc05008f23da0edeade42a0064161509adfd07715d1cb8c532150f.jpg)\
 *Team Brazil, captained by Paulo Vitor Damo da Rosa*
 
 Brazil is led by Hall of Famer Paulo Vitor Damo da Rosa, who has ten Pro Tour Top 8s and seventeen Grand Prix Top 8s to his name. Before the event started, he told me that he thought their chances were quite good. "One of my teammates, Lucas Berthoud, is good, has Pro Tour experience, and is very committed. The other two \[Bruno Müller and Leonardo De Castro\] have been very committed too." That commitment translated in a testing session of several days in Barcelona together with Canada, Italy, and U.S.A.
@@ -129,7 +129,7 @@ Argentinian captain Nicolas De Nicola is playing in his second World *Magic* Cup
 
 29—Greece: Bill Chronopoulos, Charalambos Kikidis, Antonis Fyssas, and Panagiotis Papadopoulos
 
-![](http://media.wizards.com/2015/events/2015wmc/Germany.jpg)  
+![](https://i.ormos.uk/5b/01/5b01a6eb65293818b9b96222331b2cc5391959361bf55f6d5b73c6b908c92d29.jpg)\
 *Team Germany, captained by Christian Seibold*
 
 Germany was once a hotbed of *Magic*, winning the Worlds team title in 2002 and sporting the best player in the world in Kai Budde. Deutschland's talent has waned some, but they still come in with experience and success at the top levels. Captain Christian Seibold has a Grand Prix win in Barcelona itself, and a Pro Tour Top 8 in Valencia, Spain, so the host nation has been good to him. Alexander Hottmann has two Grand Prix Top 8s, and while Sascha Schwarz and Tobias Ehrismann have none, they have played on the Pro Tour. Germany had yet to make a Day Two at the World *Magic* Cup, but their fortunes have evidently been helped by Seibold's mastery of all tournaments in Spain.
@@ -150,7 +150,7 @@ Greece, meanwhile, is not a team to sleep on. Captain Bill Chronopoulos returns 
 
 28—Chinese Taipei: Huang Hao-Shan, Huang Ta-Chi, Yu Pi Hsiang, Chen Liang
 
-![](http://media.wizards.com/2015/events/2015wmc/Austria.jpg)  
+![](https://i.ormos.uk/0b/1b/0b1b9713fc8080f5f562782da3a0ca6e97c4f7d35c6ce26e3fb1463734ce1fd6.jpg)\
 *Team Austria, captained by Valentin Mackl*
 
 Austria's team consists of a number of players with experience at the highest level of competition. The captain is Valentin Mackl, who has six Grand Prix Top 8s to his name, spread across the globe. The old-school veteran Nikolaus Eigner has a Grand Prix title dating back to Vienna 2005, while Christoph Aukenthaler also has a Grand Prix title, much more recently at Rimini 2013. Sebastian Fiala-Ibitz has been around the Austrian *Magic* scene for a long time and, according to Mackl, has come very close to qualifying for the Pro Tour several times. "I'm happy for him that he got this opportunity," he said. Mackl told me that the team had potential, and so far Austria is in a good position.
@@ -173,7 +173,7 @@ Chinese Taipei took down the inaugural World *Magic* Cup in 2012, and has been l
 
 27—Philippines: Ronnie Paul Beley, Kevin Gonzales, Erick Macasaet, and Ang Jan
 
-![](http://media.wizards.com/2015/events/2015wmc/France.jpg)  
+![](https://i.ormos.uk/40/f5/40f59a5ced449015940e19d820d290e0a8bbb33bac2500b5d6302eb40b61b709.jpg)\
 *Team France, captained by Pierre Dagen*
 
 When France battled England in the second round, it turned out to be quite the fork in the road. England, which lost, plummeted to the bottom of the standings. France, meanwhile, marched nearly to the top, led by Pro Tour *Theros* finalist Pierre Dagen. The rest of the French crew is relatively unknown—Hichem Tedjditi, Arnaud Soumet, and Fathi Benaribi have just two Pro Tour starts among them—but Dagen is a seasoned pro. They can also lean on their country's 2013 World *Magic* Cup win for inspiration.
@@ -194,7 +194,7 @@ The Philippines got off to a roaring start in 2012, achieving a Top 8 finish, bu
 
 26—Australia: Paul Jackson, William Lou, Lewis Risk, and Joseph Sclauzero
 
-![](http://media.wizards.com/2015/events/2015wmc/Paraguay.jpg)  
+![](https://i.ormos.uk/b6/a8/b6a80a490ca8448e926f371557289930d5b923731f857008617b1268750a0598.jpg)\
 *Team Paraguay, captained by Oscar Bachmann*
 
 Paraguay joined the World *Magic* Cup circuit last year, missing Day Two in Nice. Captain Oscar Matthias Bachmann and teammate Eduardo Filippi have proved they can learn from the past, with a surprising performance from such a young team. Neither Luis Fernando Ortiz nor Eligio Bernal have Pro Tour or Grand Prix experience, so it will be hard yards here on out for the team to overcome the significant opposition they now face in Pool G.
@@ -215,7 +215,7 @@ Australia's Paul Jackson may not be a household name, but he's no slouch either.
 
 25—Malta: Luke Vassallo, Jason Spiteri, Ismael Lovergrove, and Lee Spiteri
 
-![](http://media.wizards.com/2015/events/2015wmc/Ukraine.jpg)  
+![](https://i.ormos.uk/26/2a/262ac0ca8830fd21a1e4a99325425ea73df08624b8cd2117086d12a0739a132b.jpg)\
 *Team Ukraine, captained by Oleg Plisov*
 
 Ukraine's captain, Oleg Plisov, returns from the World *Magic* Cup 2014 in Nice, so he has prior experience at the World *Magic* Cup. Alexey Antonenko has a Grand Prix Top 8 in Vienna 2014 on his resume and although Oleksandr Drapailo and Stanislaw Lozowitskiy don't have any premier event experience, Ukraine has a history of decent finishes at the World *Magic* Cup, as they made it to the Top 16 in 2012 and 2013. Perhaps they can post an even better finish this year.

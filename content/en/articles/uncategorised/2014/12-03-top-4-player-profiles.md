@@ -61,7 +61,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/2014/events/2014WC/YUUYA-WATANABE.png)
+![](https://i.ormos.uk/0e/4f/0e4fae8824a5d5a96b080ec32041dddfc2b67978b8a3a47df61e3b485396adea.png)
 
 ### Yuuya Watanabe
 
@@ -88,7 +88,7 @@ What does coming back on Sunday mean for him? "I get to play on Sunday and I wan
 * * *
 
   
-![](http://media.wizards.com/2014/events/2014WC/PATRICK-CHAPIN.png)
+![](https://i.ormos.uk/72/7b/727b7874ef95a7a8168d5a076fee1589a079ad0e62767717f2ced9d63091435a.png)
 
 ### Patrick Chapin
 
@@ -125,7 +125,7 @@ And now he has a chance to improve on that 2007 finish, battling with the best o
 * * *
 
   
-![](http://media.wizards.com/2014/events/2014WC/KENTARO-YAMAMOTO.png)
+![](https://i.ormos.uk/69/ca/69ca00c7b7122b5a1bebdc4affba5ac12cf97677acbe30867ffd6578f84e521c.png)
 
 ### Kentaro Yamamoto
 
@@ -148,7 +148,7 @@ When pressed if he was trying to make this Sunday a better memory than his Pro T
 * * *
 
   
-![](http://media.wizards.com/2014/events/2014WC/SHAHAR-SHENHAR.png)
+![](https://i.ormos.uk/74/6c/746c8bffbbf6facec57a82bb24c67598a202dd5b8f15e8387aefdf92d3638ac1.png)
 
 ### Shahar Shenhar
 

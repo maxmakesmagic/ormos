@@ -104,7 +104,7 @@ The new *Strixhaven: School of Mages* set releases on April 15, so school will s
 
 Strixhaven is known for its five colleges: Silverquill, Witherbloom, Quandrix, Prismari, and Lorehold. You can read more about them in [this introduction](/en/articles/feature/2021/02-18-the-first-lesson-introduction-to-strixhaven), take [a quiz](https://web.archive.org/web/20210407000000/https://magic.wizards.com/en/products/strixhaven) to find out which one matches you best, or just learn the style of each college as you see them on the battlefield.
 
-![](https://media.wizards.com/2021/images/daily/jfweyhfsey_Colleges.png)
+![](https://i.ormos.uk/80/4e/804ed5b0d6e9f2b7cd8986c49cb910e0c4181755ec51fb068d72ffeb4073090f.png)
 
 Choose whatever method you prefer, but you will want to pick your favorite college in the first few weeks because The College Cup is coming!
 
@@ -138,7 +138,7 @@ As one of the most prestigious schools of magical thought in the Multiverse, *St
 
 Learn is a new keyword action that lets you discard a card to draw a card or, more interestingly, reveal a Lesson card from your sideboard and put it into your hand. Lesson is a new card type in Strixhaven, and they provide a wide variety of effects that you can call on when you need to.
 
-![](https://media.wizards.com/2021/images/daily/2sdSHWsy_Learn-1.png)![](https://media.wizards.com/2021/images/daily/Uwuhwysd_Learn-2.png)
+![](https://media.wizards.com/2021/images/daily/2sdSHWsy_Learn-1.png)![](https://i.ormos.uk/71/82/7182aaf113f7d01f8ee4d8b08e0da81a214f26c6acc2e06c0380e3cd600f5ea7.png)
 
 ![](https://media.wizards.com/2021/images/daily/377sdfh_Lesson-1.png)![](https://media.wizards.com/2021/images/daily/Newenefj_Lesson-2.png)
 
@@ -154,13 +154,13 @@ Learn in *Strixhaven* is a great example of this. In a Best-of-Three match, play
 
 Players can still use the same decks as they do today for both types of matches, but only seven cards will be in the Best-of-One sideboard. By default as we convert to this change, it will be the first seven cards listed, but of course you can edit your decks to make it whichever cards you want, or only have seven cards in your sideboard if you're just planning on using your deck for Best-of-One. The deck builder will more clearly show which cards in the sideboard can be used in each type of match, as shown below:
 
-![](https://media.wizards.com/2021/images/daily/Kwuejfse_Sideboard.png)
+![](https://i.ormos.uk/e5/00/e5008505033b5434a8cb08f64cf634d67b303b115de10ee00e89d26611ebeeff.png)
 
 ## Ward
 
 Ward is a new keyword that represents a triggered ability to counter hostile spells or abilities. When a creature with ward is targeted by a spell or ability an opponent controls, that opponent must pay an extra cost (usually but not always mana), or else the spell or ability is countered. Ward is also an evergreen keyword, which means you can expect to see it come back in future sets.
 
-![](https://media.wizards.com/2021/images/daily/Iwufsyydf_Ward.png)
+![](https://i.ormos.uk/47/5d/475d14a24c6b8a41f4d144cf2518dff6939aa0d845e5fa39df6ea9cc7002688c.png)
 
 On *MTG Arena*, creatures with ward will have prominent visuals on the battlefield, similar to hexproof or indestructible. Since ward is a triggered ability, not an increased cost to target, the auto-tapper will not take it into account. Instead, whenever you target a creature with ward, you will get a confirmation pop-up allowing you to decide if you are comfortable paying the price.
 
@@ -184,7 +184,7 @@ You can find more information about acquiring the Mystical Archive cards in *MTG
 
 The Mystical Archive cards are also available as special Japanese alternate-art variants:
 
-![](https://media.wizards.com/2021/images/daily/UWwyhfds_STA%20JP%20Style.png)
+![](https://i.ormos.uk/87/b5/87b5f569f0f7d9620d57c89c4e9437b40b840aca1d367eb1d5747ee7c3c7ed55.png)
 
 On *MTG Arena*, these are available as styles, and they can be found in the usual places, like event rewards or store bundles. Today's [weekly article](/en/articles/mtg-arena/2021/04-07-mtg-arena-announcements-april-7-2021) has more info on where you can find what.
 
@@ -226,7 +226,7 @@ And, in case you are looking for an outlet to play these banned spells despite t
 
 # Field Trip
 
-[![](https://media.wizards.com/2021/images/daily/arena_mobile_ios.jpg)](https://web.archive.org/web/20210407000000/https://magic.wizards.com/en/mtgarena)
+[![](https://i.ormos.uk/5d/7a/5d7a6424db8baf214c26fc176b96a8065f8495ba1235a257cf569d19733b50f0.jpg)](https://web.archive.org/web/20210407000000/https://magic.wizards.com/en/mtgarena)
 
 Rounding out our big news, *MTG Arena* is now available on phones and tablets, and the player response there has been incredible. One of our core goals for *MTG Arena* is to "get more people playing more *Magic*," and now that everyone can play whenever and wherever they want to, we are definitely seeing that!
 

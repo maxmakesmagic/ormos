@@ -68,7 +68,7 @@ Not much says Amonkhet quite like the wielder of death herself, and as the Secon
 
 From Innistrad to Amonkhet to a local gaming store near you.
 
-![Liliana, Death's Majesty](http://media.wizards.com/2017/images/daily/c4rd4r7_uBd8vjGQBN.jpg)
+![Liliana, Death's Majesty](https://i.ormos.uk/c7/a6/c7a609f1c572afd7bf364c1fd7e10a90b375b26c661852bad331cae5cf631692.jpg)
 
 [Liliana, Death's Majesty](https://web.archive.org/web/20170830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Death%27s+Majesty) | Art by [Chris Rallis](https://web.archive.org/web/20170830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 
@@ -88,7 +88,7 @@ Opaouka reached out to local cosplayer Tzina Konstantopoulou to make the idea a 
 
 When the Hour of Devastation arrived at midnight, players were treated to quite the sight as they walked through the doors of Kaissa Glyfadas.
 
-![](http://media.wizards.com/2017/images/daily/WP20170830_Finale.jpg)
+![](https://i.ormos.uk/40/70/4070221161f4cf222cf82da5004134db7a2241050085ec61c29f893d15ffe6fa.jpg)
 
 As you can see, the final result was stunning. Konstantopoulou praised it as the best event she's ever cosplayed at. As competitors packed the tables at Kaissa Glyfadas, the queen of death was there to watch over it all.
 
@@ -96,7 +96,7 @@ But no man is an island, and no successful Prerelease is possible without a team
 
 Patrick Dziedzic, Kostas Diakantonis, and Mike Petrou—regular players at the store—volunteered to act as Liliana's servant mummies, because what kind of Planeswalker doesn't have [Dutiful Servants](https://web.archive.org/web/20170830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Servants)? Opaouka did his part as the [Doomed Dissenter](https://web.archive.org/web/20170830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Dissenter), while Giannis Galatas and Aigli Vogdanou created the astonishing artwork that made the entire scene pop inside the store. Even 2015 Greek National Team member Charalambos Kikidis was on hand to help school Liliana in the ways the living conducted their *Magic*.
 
-![](http://media.wizards.com/2017/images/daily/WP20170830_Artwork.jpg)
+![](https://i.ormos.uk/73/26/7326d0cdd682b99dd45f3ddaba03bf35b19f82adf3b8633076930e7efe6376de.jpg)
 
 "It was a fantastic experience," Opaouka reflected. "It was like seeing a dream come true, and I'm really grateful I got so many people working together for the same purpose: to have some fun and do something great about the game we love. Many sacrifices had to be made for all of this to happen. Everyone worked voluntarily on their spare time on the really hot days of the Greek summer. But most certainly it was all worth it. The attendants were amazed and thanked us for the great experience they had.
 

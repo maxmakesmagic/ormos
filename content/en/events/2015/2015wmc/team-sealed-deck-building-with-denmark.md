@@ -56,7 +56,7 @@ As defending World *Magic* Cup Champions, Denmark had high expectations for them
 
 The team began deck building with the basics: sorting by color, colorless, and land (including a [Bloodstained Mire](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire) Expedition!). They then divvied up the colors between each of the players; Dang on blue, Müller on Red, Larsen on Green and Lind on Black, with white unattended at first.
 
-![](http://media.wizards.com/2015/events/2015wmc/denmark_expedition.jpg)  
+![](https://i.ormos.uk/36/22/3622cacda66ed346d69b6d53bffa9af6db704ffe827f2506af50d9c60f5c9e4e.jpg)\
 *Danish justice: opening an expedition in your first Team Sealed pool after winning last year's World *Magic* Cup.* 
 
 The team first stripped out the unplayables and sideboard cards, and then started forming the fundamental archetypes of *Battle for Zendikar* Limited; a Devoid deck, an Ally deck, and an aggressive red deck, with the colorless and gold cards spread out in the center of the table.
@@ -71,7 +71,7 @@ Dang sifted through the pile of white cards, stripping out the [Mist Intruder](h
 
 The team returned to a White-Blue Flyer/Awaken deck. Larsen and Müller stripped their decks apart, with Larsen then building a Red-Green Landfall deck with a lot of two and three-drops. The team quickly agreed that this build seemed to even out the power levels far better. Müller then began rebuilding the Abzan deck, with the flexibility to both go big with Eldrazi scions into massive monsters, or wide utilizing [Swarm Surge](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+Surge). The deck kept the white splash for three gold Allies; [Drana's Emissary](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drana%27s+Emissary), [Grovetender Druids](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grovetender+Druids), and the powerful [Veteran Warleader](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Warleader).
 
-![](http://media.wizards.com/2015/events/2015wmc/denmark_building.jpg)  
+![](https://i.ormos.uk/15/da/15da2d8ff5d47d063fc432f2c36533042ec0d02050d6f1b66299e2cbfd8308de.jpg)\
 *Team Denmark attempts to assemble the best possible combination for three different decks.*
 
 Next began the deck tuning. The team briefly discussed whether it was worth using the [Bloodstained Mire](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire) to splash the [Dust Stalker](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dust+Stalker) in the landfall deck, but eventually talked themselves out of what could be an overly greedy approach.
@@ -82,7 +82,7 @@ By the forty minute mark, the team felt confident about their overall decks and 
 
 Denmark found themselves one of the first under the Feature Match spotlights in Round 1, up against China. Denmark won 2-0, and I caught up with the team afterwards and asked how they felt their deck building went.
 
-![](http://media.wizards.com/2015/events/2015wmc/r1_denmark_china.jpg)  
+![](https://i.ormos.uk/a0/6b/a06ba32179e6edadcad8c5cc071d7b341094a01641cec0be8245af363726baaa.jpg)\
 *Denmark's Team Sealed efforts paid off in Round 1, where they took the match 2-0 against China.*
 
 "We almost made a mistake with our Eldrazi finishers," confessed Larsen, "But our correction, swapping the [Deathless Behemoth](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathless+Behemoth) into the Abzan deck, made a big difference."

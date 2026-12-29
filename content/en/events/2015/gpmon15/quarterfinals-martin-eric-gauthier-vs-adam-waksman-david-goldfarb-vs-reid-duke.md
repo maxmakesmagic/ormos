@@ -61,7 +61,7 @@ This was a Blue-Black Mirror, but skewed by the fact that Gauthier's deck had th
 
 It looked like Gauthier would take it in two quick strikes, but Waksman returned fire with all his creatures, and [Butcher's Glee](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher%27s+Glee) on his [Hewed Stone Retainers](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hewed%C2%A0Stone+Retainers) completely reversed the race. Now Gauthier was forced to play it defensive, on just three life and helpless against Waksman's [Elusive Spellfist](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elusive+Spellfist). Just two spells could take it for Waksman, but he was completely out of gas. Gauthier spent a turn shoring up the ground, and then sailed over to victory.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_qf2GauthierQuarters.jpg)  
+![](https://i.ormos.uk/b7/05/b705db8acd37b46c9b97d82a2317d01f22b98eecfc04028146ac8e53970895cd.jpg)\
 *Martin-Eric Gauthier* 
 
 **Gauthier 1 – Waksman 0** 
@@ -70,7 +70,7 @@ Gauthier curved out again in this game while Waksman stumbled on mana, forced to
 
 Here, Waksman struck, tapping five for Dark Wanderings and getting in with his Angler. Gauthier chumped with [Marang River Skeleton](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marang+River+Skeleton) and Waksman rose to twelve life. Gauthier's [Hand of Silumgar](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Silumgar) managed to trade for the Angler, but Waksman simply replaced it with [Noxious Dragon](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Dragon). Gauthier took advantage of the full graves to make himself a 6/6 zombie token, then untapped and bounced the dragon with [Aven Surveyor](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor). Nine damage cut Waksman's life total in half, and [Silumgar Sorcerer](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar+Sorcerer) locked up the game.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_qf2WaksmanQuarters.jpg)  
+![](https://i.ormos.uk/42/a1/42a178cbdb6570383315bae2cb2b706ddff502f8f6bea0aa9de0e79f11a65a7a.jpg)\
 *Adam Waksman* 
 
 **Martin-Eric Gauthier defeats Adam Waksman 2-0** 
@@ -81,7 +81,7 @@ Duke was not confident of his chances and made no secret of it. You could tell t
 
 They traded cards early, but Duke managed to stick a 4/4 [Sandsteppe Scavenger](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Scavenger), then grow it to a 5/5 with [Hunt the Weak](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak). He got in a couple of big hits, but Goldfarb's army was growing and Duke was short on action. [Aven Surveyor](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor) sent the big Scavenger packing and let Goldfarb drop Duke to nine life. Duke replayed his Scavenger and tried to make it a race, but he was dead to any spell. It turned out to be [Artful Maneuver](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artful+Maneuver).
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_qf2DukeQuarters.jpg)  
+![](https://i.ormos.uk/dc/27/dc279e60dc222dd1d9a7426a0a8b489639fb853aaba719790112f372d9196531.jpg)\
 *Reid Duke* 
 
 **Goldfarb 1 – Duke 0** 
@@ -92,7 +92,7 @@ Goldfarb played out [Lotus Path Djinn](https://web.archive.org/web/2015070600000
 
 His next play was [Sunscorch Regent](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscorch+Regent), and he had no intention of getting cute with it, simply trading it off for the Monument. Duke bricked on his draw and now Goldfarb was pulling ahead. [Silkwrap](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) took care of the remaining Watcher and a morph joined his side. Next up was [Cunning Breezedancer](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Breezedancer) while Duke found cruelly useless spells: [Ultimate Price](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) and [Grim Contest](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Contest). It was over in short order.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_GoldfarbSemi.jpg)  
+![](https://i.ormos.uk/27/1a/271a1803f90448e2336b4c24ca477f7c78f7eddd127508770d0e28563caecc55.jpg)\
 *David Goldfarb* 
 
 **David Goldfarb defeats Reid Duke 2-0**

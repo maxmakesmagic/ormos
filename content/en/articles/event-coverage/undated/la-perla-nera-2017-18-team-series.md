@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/LaPerlaNera_Team.jpg)
+![](https://i.ormos.uk/0d/20/0d206b2c301dc94e26f79a9c07615924a7c49d98a19368be9791b91c4e9f7fb4.jpg)
 
 Comprising a spread of some relatively new faces alongside multiple Gold-level pros, La Perla Nera is a six-person squad representing Italy's current and future talent.
 

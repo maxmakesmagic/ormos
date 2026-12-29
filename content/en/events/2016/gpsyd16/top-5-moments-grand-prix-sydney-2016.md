@@ -56,7 +56,7 @@ render_recovery: []
 
 ### 5\. The Clear Shot Heard 'Round the World
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_stark.jpg)
+![](https://i.ormos.uk/05/5c/055c53e46970d98d3a010dff0c5b84b78b9f4d91fcd5aa568907974d1f5f88a6.jpg)
 
 If you were watching the stream during the first day, you will always remember it. It was Round 7 of Sealed. Under the Feature Match camera. Fifteenth-ranked Ondřej Stráský from the Czech Republic had a commanding board position. Multiple Spirit tokens, [Moorland Drifter](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moorland+Drifter), [Sigardian Priest](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigardian+Priest), and to cap it off, the powerful [Voldaren Pariah](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voldaren+Pariah). 
 
@@ -72,11 +72,11 @@ Stark wouldn't have to sacrifice the creatures if the Pariah never transformed. 
 
 It was a brutal, brutal play. And it's one that even caught the broadcasters off-guard.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_strasky.jpg)
+![](https://i.ormos.uk/53/67/5367693a65d92348533b72f05cec74324c29ab64862fad9d67bf4a0ef4eaf296.jpg)
 
 ### 4\. Zen Takahashi Begins His Ascent with a Triple-Q
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_zen.jpg)
+![](https://i.ormos.uk/88/43/884388f8af24f71faaea0860fd2fd6a52660e867f1b1639d8948217b70679c64.jpg)
 
 Zen Takahashi proved himself once again as one of the rising stars of the Asia-Pacific *Magic* scene by Top 8ing yet another Sydney Grand Prix, following on from 2013 and 2015. A close friend of Jason Chung and Matt Rogers, the young man recently qualified for the New Zealand World *Magic* Cup team. 
 
@@ -86,7 +86,7 @@ Look for a piece on Zen Takahashi on this site later this week!
 
 ### 3\. TBS Returns
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_seck.jpg)
+![](https://i.ormos.uk/e1/bc/e1bc7bbeff7c8f657bfb02a9e967a123084854fd64dcae5f160cfade9b4bf537.jpg)
 
 The last time Ben Seck—much better known as "The Ben Seck"—was in the Grand Prix Top 8 spotlight was 2003. He won Grand Prix Melbourne back then. And though many of us who attend Grand Prix across the world are lucky enough to see TBS's face often, this weekend it finally got back where it belonged: in the Top 8.
 
@@ -96,7 +96,7 @@ You can read more about Ben Seck in Neale Talbot's article.
 
 ### 2\. Brian Braun-Duin Grand Prix Master in the Semifinals, Kinda
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_photofinish_smooch.jpg)
+![](https://i.ormos.uk/8d/a1/8da12d22672c08791129b8b39d164344e67260eb71bee88838422d411c072d0b.jpg)
 
 Reality finally caught up with top-ranked Seth Manfield, and he lost his semifinal match, putting an end to his chance to seize the title of Grand Prix Master. Both Tomoharu Saito and Reid Duke had fallen by the wayside during Day Two, which left one player standing—Brian Braun-Duin.
 
@@ -106,7 +106,7 @@ Congratulations, Brian; you've earned this.
 
 ### 1\. The East West Bowl Crew Crashes Scott Lipp's Trophy Photos
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_trophy.jpg)
+![](https://i.ormos.uk/99/91/9991e46436ce4896f0d31da38052832ac84140bb17123d65926ef8b9a00d9d63.jpg)
 
 Scott Lipp's victory was sweet, but it became even sweeter when the entire East West Bowl crew currently in Australia sprinted through the hall screaming "East West Bowl" and bear-hugging Lipp.
 
@@ -114,20 +114,20 @@ This was in the middle of the photographer trying to get Lipp's trophy photos.
 
 It did work out, though, because Neale Talbot was able to snag all these shots in succession.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_ewb1.jpg)
+![](https://i.ormos.uk/ab/bf/abbfab64f06b4d1127a3e740c019f9717473cc2ff804f5f84a04f96392c6101a.jpg)
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_ewb2.jpg)
+![](https://i.ormos.uk/39/bb/39bb15a0b8a5a2605cf76dded9c7d81865f4be2765133d89910b087860433ff9.jpg)
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_ewb3.jpg)
+![](https://i.ormos.uk/ee/2f/ee2fb321f0a6fda6bbe4c361e0f2191dfbce744363e285cc677b32c0880b2bfe.jpg)
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_ewb4.jpg)
+![](https://i.ormos.uk/bd/c5/bdc533fcea7d617c963821412dc9e68f81b667c65e81770ed9f1538eec3e58dd.jpg)
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_ewb5.jpg)
+![](https://i.ormos.uk/38/eb/38ebf2674f773ed0caccd578b50eb483018e7762dd0e7d24826acacd99ca7ce7.jpg)
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_ewb6.jpg)
+![](https://i.ormos.uk/de/bb/debba4045002b6496ea6f45ba5a8b71bd59776490b6898f48fcd252fbdc0d6ac.jpg)
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_ewb7.jpg)
+![](https://i.ormos.uk/40/f3/40f36348b87505d9f7978ecfaae23138838aacd36de6c129ea9314d71653598f.jpg)
 
 And we were able to get this great shot after it all.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_t5m_ewbfinal.jpg)
+![](https://i.ormos.uk/d8/af/d8afd5357cb1ef51687fdf30cc4c5018e1edb82fb8e449a537b530de34a15dc0.jpg)

@@ -82,7 +82,7 @@ The third game was a bit different as Fabiano led with [Jeskai Elder](https://we
 
 [Hordeling Outburst](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) was Wescoe's start to cimb back in, but an army of face-down creatures kept crashing in. Without any big creatures of his own, Wescoe had no choice but to throw two Goblins in front of a morph. When Fabiano passed on unmorphing, Wescoe cracked a grin 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-semi-fabiano.jpg)
+![](https://i.ormos.uk/bb/2a/bb2af6256b65ee3310dfc5116899913e0852610896c1ff8e7908be439d700165.jpg)
 
   
 

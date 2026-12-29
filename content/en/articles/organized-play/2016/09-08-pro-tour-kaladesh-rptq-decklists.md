@@ -68,11 +68,11 @@ We have a few sets of Top 8 decklists for you today from the Regional Pro Tour Q
 
 Every player who participated in an RPTQ during August's rounds received this program-exclusive deck box.
 
-![](http://media.wizards.com/2016/images/daily/3RxJ18J5bV_box.png)
+![](https://i.ormos.uk/29/61/296148ae59dae5ea1fbd67dc4b462b3c64a70f6db5aa2a664683262a710917e6.png)
 
 And the Top 16 players from these RPTQs also received a program-exclusive playmat, featuring the *Kaladesh* key art with Saheeli Rai.
 
-![](http://media.wizards.com/2016/images/daily/h9W61XJDhk_playmat.png)
+![](https://i.ormos.uk/01/93/01935529d0734139eef14c9d5d1f928c1f20fae349568d5c878c47fb1114256f.png)
 
 And finally, here are some of the last round's top Standard decklists.
 

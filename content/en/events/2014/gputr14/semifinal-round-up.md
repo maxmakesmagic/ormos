@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Only two more wins to walk away with a Grand Prix title in Utrecht. First, the four remaining players had to overcome their respective opponents in the semi finals, though.
 
-![](http://media.wizards.com/2014/events/gputr14/polak-rottmann-vs-borneloev.jpg)
+![](https://i.ormos.uk/de/fb/defbe5b568d6749aae10ad208315b7eb33362c7ac7bcd12448719eb7b40147c1.jpg)
 
  *The first semi finals pitted Oliver Polak-Rottmann against Susanne Bornelöv!* 
 
@@ -64,7 +64,7 @@ It would be Oliver Polak-Rottmann against Susanne Bornelöv in a Mono-Blue Devot
 
 Oliver Polak-Rottmann had the most explosive of starts with a [Cloudfin Raptor](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) and Frostborn Weird. Bornelöv tried to fight back with a [Pack Rat](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), but when Polak-Rottmann cast two copies of [Master of Waves](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) with the first getting him four and the second one five tokens, Bornelöv was staring down a huge problem! 
 
-![](http://media.wizards.com/2014/events/gputr14/master-of-waves-game-1.jpg)
+![](https://i.ormos.uk/4c/c0/4cc0ec468337644528747c0b9d0262ec70d7a59e026a6b455ff3dbdbb86fedfa.jpg)
 
  *[Master of Waves](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) turned this game into a very one-sided affair!* 
 
@@ -78,7 +78,7 @@ Meanwhile, on the other semi finals table, little was happening. "2 cards were c
 
 Webels wiped Boussaud's field time and time again, but the French player simply rebuilt it twice with [Master of Waves](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), all the while sneaking in a few points of damage here and there and drawing new cards thanks to [Bident of Thassa](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa). 
 
-![](http://media.wizards.com/2014/events/gputr14/game-1-webels-boussaud.jpg)
+![](https://i.ormos.uk/1a/b6/1ab6dfd179657dcd436bee8f80c8b8358754c853e9e1be9c0f0c47ce5e84c514.jpg)
 
  *Boussaud had exactly what he needed against Richard Webels!* 
 
@@ -90,7 +90,7 @@ Eliott Boussaud leads 1 - 0 against Richard Webels!
 
 In the second game on the first table, Polak-Rottmann once again started with a [Cloudfin Raptor](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) while Bornelöv's first play was a [Thoughtseize](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) on her second turn that cost the Austrian a [Bident of Thassa](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa). 
 
-![](http://media.wizards.com/2014/events/gputr14/thoughtseize-game-2b.jpg)
+![](https://i.ormos.uk/7a/4c/7a4cb35a05ed098ed750a98abe91a3655e061fe7fe4bf038c6cc8f082dace202.jpg)
 
  *Bornelöv had an early [Thoughtseize](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) in the second game!* 
 
@@ -110,7 +110,7 @@ Polak-Rottmann had a slower start in the deciding game, but he was still a littl
 
 That changed once again when Polak-Rottmann cast a [Master of Waves](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) that provided him with 8 (!) tokens. He now had more than enough "fodder" to shut down Bornelöv's Demons for turns to come. 
 
-![](http://media.wizards.com/2014/events/gputr14/game-3-borneloev-polak-rottmann.jpg)
+![](https://i.ormos.uk/e8/f7/e8f7933908a68f55ba006bca37f2ac277c327d52f47a591cf5c43597f441623c.jpg)
 
  *A huge [Master of Waves](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) decided the third game between Polak-Rottmann and Bornelöv!* 
 

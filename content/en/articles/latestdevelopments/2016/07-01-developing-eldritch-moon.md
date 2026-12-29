@@ -73,23 +73,23 @@ Hello everybody! Preview Week is in full swing, and I hope you are excited by wh
   
  Today on Latest Developments, I have a pretty exciting preview card using a different mechanic: escalate. But, before I get to it, let me introduce you to the members of the *Eldritch Moon* development team.
 
-![](http://media.wizards.com/2016/images/daily/LD20160701_Stoddard.png)
+![](https://i.ormos.uk/0e/96/0e96f27dce19bd0d2dfaa3a2e22f0221b8cf8d8bea7bdda27076edf0f16dd26d.png)
 
 **Sam Stoddard**—That's a me! This was my second expansion lead, after *Magic Origins*.
 
-![](http://media.wizards.com/2016/images/daily/LD20160701_Humphreys.png)
+![](https://i.ormos.uk/5b/95/5b951aa875b43993abd4152c994fbbbc9b6fc1aa0ba7c43714449b83f90d8262.png)
 
 **David Humpherys**—Dave was the lead of *Shadows over Innistrad* and the strong second on *Eldritch Moon*. Dave has led the second-most sets of all the current developers, behind only Erik Lauer, and has a wealth of experience that I was able to draw on. As the development manager, he also had a ton of other wisdom to impart in terms of both working on sets and dealing with members of my team. Also, as the lead of *Shadows over Innistrad*, we were able to work together to make sure that both the sets would really meld. He also stole my reprint of [Unruly Mob](https://web.archive.org/web/20160701000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unruly+Mob), for which I will never forgive him.
 
-![](http://media.wizards.com/2016/images/daily/MM20160627_Hawley.png)
+![](https://i.ormos.uk/89/34/8934a3c8bb9c73392bd37076e18e4ef56a63d58d354a2d04916842c2c739c200.png)
 
 **Bryan Hawley**—Bryan Hawley was the carry-over from the design team to the development team. He had a lot of excitement for the set, and spent a ton of time coming up with awesome designs. One of his roles on this team was to make sure we were keeping up the goals the design team. Within R&D, Bryan wears a number of hats, including that of the person who manages all of our collation. With all the challenges of meld cards doing weird things with the print sheets in *Eldritch Moon*, he was a truly invaluable asset to the team.
 
-![](http://media.wizards.com/2016/images/daily/LD20160701_Lee.png)
+![](https://i.ormos.uk/5a/8f/5a8fb7601043d65585791f0e82522452dd12c7c98c85dd83d80ed935212ae144.png)
 
 **Jackie Lee**—Jackie was the design team member on the set. Her role, besides making cards, was to ensure that the desires of the larger design team were being upheld as the set changed. Jackie had a lot of very strong opinions about the color pie, which was important for the set. Whenever we have a set like this that is trying to bend things to be darker than normal, there is a tendency to try and bend the color pie further than we probably should—and Jackie was always there to make sure we didn't go too far.
 
-![](http://media.wizards.com/2016/images/daily/LD20160701_DeTora.png)
+![](https://i.ormos.uk/41/fc/41fcf98caca7f099e374cb090eec3e4ae88714580801a5a095a7c18311529163.png)
 
 **Melissa DeTora**—At the time the set was being worked on, Melissa DeTora was the most recent development intern. As the person with the most recent experience on the Pro Tour, one of her roles was to be very realistic about how powerful the cards in the set were. It's easy for people who have been in development for a long time to become a little out of touch and to lie to ourselves about whether or not things are working. Having people like Melissa who can kick the tires and just generally be the strongest players in the room helps ensure we are making the right decisions when developing the set. I am very excited for Melissa to be back in the building in just a few days, and I'm looking forward to seeing her break cards once again.
 

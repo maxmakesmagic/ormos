@@ -63,25 +63,25 @@ render_recovery: []
 ---
 Let me start by introducing the *Fate Reforged* Development Team: 
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/FEAT20150105_Dev_Humpherys.png)
+![](https://i.ormos.uk/12/b0/12b0a144771cec0056f4a7dd32d1f7b23b589ca7c26db1af0f054d43206f75d9.png)
 
 **Dave Humpherys:** That's me. I manage the development team in *Magic* R&D. My team, along with Erik Lauer heading the technical side of our process, is ultimately responsible for the health of the Constructed and Limited formats. Someone on my team is generally in charge of leading a set's final design. I've personally led a number of sets recently and, once *Dragons of Tarkir* releases I'll have led (or co-led, in the case of *Dragons of Tarkir*) four of the past six paper booster releases, including *Journey into Nyx* and *Conspiracy.* I also previously led *Gatecrash* and *Avacyn Restored*. 
 
 * * *
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/FEAT20150105_Dev_Duke.png)
+![](https://i.ormos.uk/35/66/35666d14049f42669d42fbaddcfd6b6faaa9147b6c1b1a82901a7fefbcd68b46.png)
 
 **Ian Duke:** If you enjoyed *Vintage Masters* on *Magic Online* this year, you can thank Ian for leading the development of that set. You've also seen Ian's work this year in the form of *Commander* (2014 Edition). Ian ran a mini-team during development for the Pledges, which would become known as the Sieges, which are enchantments where you choose to side with either Khans or Dragons. This cycle was especially challenging, given he had to dodge enchantments from an enchantment block and the Ascendancies in *Khans of Tarkir*. Ian's group provided a lot of great ideas for this cycle and I'm particular happy with how each of the Sieges turned out. 
 
 * * *
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/FEAT20150105_Dev_Gottlieb.png)
+![](https://i.ormos.uk/ce/f0/cef0a3938cc9dd64f9990376dcb0017cbbe6cfeb46dbac6f6fb7bb6fa07186f9.png)
 
 **Mark Gottlieb:** Mark is my counterpart on the design side of R&D, managing that team. Mark, an R&D veteran, has worn a few different hats (including rules manager) and he was briefly a developer on my team. Mark is on a lot of design teams, leading a number of them, most recently co-leading *Gatecrash* and leading *Dragons of Tarkir*. His knowledge of the set following *Fate Reforged* was particular invaluable in making this all come together. He's also been on quite a few development teams. Mark led a mini-team for the cards supporting the wedges in *Fate Reforged.* As with the other mini-teams, I'm very happy with how his team's work turned out. His team improved upon a number of designs and created new cards that polished up the two cycles of creatures with hybrid activations in *Fate Reforged*. 
 
 * * *
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/FEAT20150105_Dev_Hayes.png)
+![](https://i.ormos.uk/72/e9/72e9411f6d6407db52eaf7982a056f49054452730809ec552b80bbdc4aac72f9.png)
 
 **Ben Hayes:** Ben is a relative newcomer to the development team. While R&D has been doing Future Future League (FFL) testing for ages, Ben helped me set up a process whereby we have a dedicated FFL team for each set. That process kicked off beginning with *Khans of Tarkir* and Ben led that inaugural team. You can thank him, in part, for the variety of decks appearing for each of the *Khans of Tarkir* clans, as well as a number of other decks that continue to pop up. He also helped Adam Prosak lead this FFL team for *Fate Reforged*. I'll also note here thanks to Tim Aten, Bryan Hawley, Gerry Thompson, and Gavin Verhey as others on the *Fate Reforged* FFL team that made this set possible. I think we've had some of our best FFL testing with the recent sets in large thanks to these guys. 
 
@@ -89,7 +89,7 @@ Ben was in charge of a mini-team during development that focused on the design o
 
 * * *
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/FEAT20150105_Dev_Spain.png)
+![](https://i.ormos.uk/a2/b8/a2b84c09d91677d3c8149b10706116ec869aafe076659a3f1acba03d3e8b83c9.png)
 
 **Ryan Spain:** Ryan manages the R&D side of *Magic Online*. Given his passion for Limited, as evidenced by his cofounding the [Limited Resources](http://lrcast.com/) podcast, I was happy to have Ryan helping out with the two draft formats that *Fate Reforged* shapes. Ryan has been on a couple of design and development teams, including *Modern Masters* development. Ryan tackled a mini-team that focused on ensuring our set delivered on satisfying designs for tropes related to that fact that we'd traveled back in time. 
 
@@ -113,7 +113,7 @@ As *Fate Reforged* was taking shape, *Khans of Tarkir* development was going ful
 
 In terms of building up clan decks, I was very excited when we started talking as a design team about using hybrid mana. Since [hybrid mana first appeared](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+~%5Bm/%28g%5C/w%29/%5D&set=+%5B%22Ravnica:%20City%20of%20Guilds%22%5D), I've always seen it as a great way to increase the number of decks a card might otherwise be played in without going all of the way to a generic effect or card. While colorless artifacts or lands with colorless activations certainly have their place in the game, there's always a very real danger that these become nearly ubiquitous. Take, for example, the many [Swords](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&type=+%5Bartifact%5D&name=+%5Bsword%5D) in *Magic*'s history, or [Mutavault](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). If there are too many competitive cards in this space, too many decks can start looking alike and playing alike. These cards act in a way that ignores the colors of *Magic* that we've all come to love. While hybrid is generally more complicated for newer players to understand than colorless mana, it dodges a number of the concerns I've listed here. My enjoyment of this mechanic was renewed when I led *Gatecrash* and saw the role and impact of cards like [Boros Reckoner](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) and, later, [Nightveil Specter](https://web.archive.org/web/20150105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) with the arrival of devotion. 
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/40x9x0w4n5_cardart.jpg)
+![](https://i.ormos.uk/cf/7e/cf7eaba8d8e1839960f81f032ebe74a42269db2856acfdb4db216a3cfff4f4f2.jpg)
 
 Art by [Ryan Alexander Lee](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan+Alexander+Lee%22%5D) 
 

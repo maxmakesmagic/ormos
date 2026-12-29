@@ -82,7 +82,7 @@ How many lands have you played since that moment? Over and over again, we slam o
 
 So today, we're going to do just the opposite. In this article, I'm going to be talking about when *not* to play your lands!
 
-![Seismic Shift](https://media.wizards.com/2018/images/daily/cardart_DAR_Seismic-Shift.jpg)
+![Seismic Shift](https://i.ormos.uk/64/66/64665c06159c3b857f95edde00d31de2d4ccaeed6036840fbaca3e507d784bcf.jpg)
 
 [Seismic Shift](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Shift) | Art by: [James Paick](https://web.archive.org/web/20181011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22James%20Paick%22%5D)
 
@@ -108,7 +108,7 @@ The rationale here is that by holding one land in your hand, you can always play
 
 While I see that one a lot, what I see significantly less often is the natural extension of that and what I'll call level 3: holding multiple lands in your hand.
 
-![Thoughtseize](https://media.wizards.com/2018/images/daily/cardart_THS_Thoughtseize.jpg)
+![Thoughtseize](https://i.ormos.uk/78/86/7886efa27f7bbf8183d54bb6e06b4633451e2227297d230d5718fc866df22421.jpg)
 
 [Thoughtseize](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373632) | Art by: [Aleksi Briclot](https://web.archive.org/web/20181011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Aleksi+Briclot%22%5d)
 
@@ -128,7 +128,7 @@ The idea here is that an observant opponent will notice how you play and make me
 
 So, in a way, we've come full circle. Insert expanding-brain meme here.
 
-![Hypothesizzle](https://media.wizards.com/2018/images/daily/cardart_GRN_Hypothosizzle.jpg)
+![Hypothesizzle](https://i.ormos.uk/64/b2/64b2926aff1c1f374cd4f88f0138be7db6e66d61e8e822cde097d74474042b24.jpg)
 
 [Hypothesizzle](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypothesizzle) | Art by: [Chris Seaman](https://web.archive.org/web/20181011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Seaman%22%5d)
 

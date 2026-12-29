@@ -86,7 +86,7 @@ Kevin An has always been one to play with a fun deck and try to make it competit
 
 "Mardu Vehicles and Green-Black Delirium have been the best decks," he said of the store's most recent Standard metagame. "But I've been brewing that Jeskai Combo deck that I refuse to give up on. I've been working on it with some locals, and one of them is actually taking it to a local PPTQ this weekend."
 
-![Whirler Virtuoso](http://media.wizards.com/2016/images/daily/cardart_KLD_Whirler-Virtuouso.jpg)
+![Whirler Virtuoso](https://i.ormos.uk/a2/00/a200aeac7547bb2a6f4e1276f3a353760e2fad408a0cacf0a252a205654a1ece.jpg)
 
 [Whirler Virtuoso](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) | Art by [Lake Hurwitz](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bLake%5d+%5bHurwitz%5d)
 
@@ -114,7 +114,7 @@ Gaby Spartz is fully immersed in *Magic*. When she is not streaming during the w
 
 When pushed for what deck she was leaning toward for the weekend, she laughed and admitted that [Metalwork Colossus](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) variants were something that always caught her eye.
 
-![Metalwork Colossus](http://media.wizards.com/2016/images/daily/cardart_KLD_Metalwork-Colossus.jpg)
+![Metalwork Colossus](https://i.ormos.uk/12/a1/12a1e8d2ff31975b047daec4248db1772b56f004575071f497f1214a58cf0d84.jpg)
 
 [Metalwork Colossus](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) | Art by [Jaime Jones](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJaime%5d+%5bJones%5d)
 

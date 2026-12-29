@@ -379,7 +379,7 @@ Credit for this one goes to Caleb Durward, who sold me on it in [his article](ht
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/TD20150710_MoonCardCombo.png)
+![](https://i.ormos.uk/53/6c/536c89c33356a3d44f7e09f299f1e614905b7650be912e0c87810c6fb77daf2f.png)
 
 *[Blood Moon](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) **+** [Magus of the Moon](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Moon)*
 

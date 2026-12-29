@@ -142,7 +142,7 @@ They both knew, having lived through it before, the nature of the Roil. Like a b
 
 The Magosi tumbled down. The steps continued down. The caravan, Akiri, and Zareth continued down, disappearing into the swirling mists that peeled off the Magosi and shrouded the steps in deep, humid fog.
 
-![](https://media.wizards.com/2020/images/daily/ubSvUISKud.jpg)
+![](https://i.ormos.uk/d5/72/d572a6dca8e53cc535f8db42747d4090f67c997fa381b4fac7873804337958a4.jpg)
 
 Zareth San, the Trickster | Art by: [Zack Stella](https://web.archive.org/web/20200910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -256,7 +256,7 @@ Akiri is falling.
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/39Ul4LkRzD.jpg)
+![](https://i.ormos.uk/f0/6f/f06ff2e67996f4cac9a0d2a631751f80101d9d4bd37c8c962eaad2b5f7c625aa.jpg)
 
 Verazol, the Split Current | Art by: [Daarken](https://web.archive.org/web/20200910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 

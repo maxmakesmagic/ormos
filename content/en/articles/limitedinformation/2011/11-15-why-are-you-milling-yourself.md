@@ -92,7 +92,7 @@ Every player competing in Worlds understands just how crucial it is to have a go
 
 This marathon-esque level of drafting allows players to refine their understandings of archetypes that they might have otherwise dismissed in favor of obviously strong strategies such as green-white aggro. Blue-black mill-yourself and other blue graveyard based strategies have risen to prominence over recent weeks as people have learned more about the archetype.
 
-![](http://media.wizards.com/images/magic/daily/li/li169_alchemy.jpg)
+![](https://i.ormos.uk/d8/ea/d8eabed6aeac8875c80fe1e7822f8dbd6d927d125a8b2bad8d49b63f237e34c1.jpg)
 
 [Forbidden Alchemy](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Alchemy) | Art by [David Rapoza](https://web.archive.org/web/20111115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22David+Rapoza%22%5D)
 
@@ -140,7 +140,7 @@ You should think of them as complementary cards that can work nicely to help kee
 
 [Mulch](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulch) is a card that doesn't get anywhere near as much respect as it should. If all you're doing is dumping [Travel Preparations](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Travel+Preparations) into your graveyard, then you probably don't want to waste time on [Mulch](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulch) in your aggressive green-white deck. But if you're fortunate enough to open two copies of [Kessig Cagebreakers](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Cagebreakers), then you will have a very real need to get your graveyard full.
 
-![](http://media.wizards.com/images/magic/daily/li/li169_mulch.jpg)
+![](https://i.ormos.uk/0a/ca/0aca832b0eb7bd0526f091a97ab00ea3fedbdf5d863ee136624559feffefa6f9.jpg)
 
 [Mulch](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulch) | Art by [Christopher Moeller](https://web.archive.org/web/20111115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Christopher+Moeller%22%5D)
 
@@ -190,7 +190,7 @@ Don't Help Your Opponent If You Don't Have To
 
 Let's step away from the world of [Armored Skaab](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Skaab) and [Forbidden Alchemy](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Alchemy) for a second to look at a new hypothetical situation. It's turn four, and you just traded your [Selhoff Occultist](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selhoff+Occultist) for your opponent's [Markov Patrician](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Markov+Patrician). Who do you mill?
 
-![](http://media.wizards.com/images/magic/daily/li/li169_occultist.jpg)
+![](https://i.ormos.uk/05/79/0579340abdba0dac7e1da992f132fe53bb26260e60518f7379454ec48129aaee.jpg)
 
 [Selhoff Occultist](https://web.archive.org/web/20111115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selhoff+Occultist) | Art by [Igor Kieryluk](https://web.archive.org/web/20111115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Igor+Kieryluk%22%5D)
 

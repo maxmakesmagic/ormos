@@ -204,7 +204,7 @@ Building a deck in Modern follows the basic Constructed guidelines (at least six
 
 ### Finding Modern on **Magic Online** Wide Beta
 
-[![](http://media.wizards.com/images/magic/daily/features/format226c_modern.jpg)\
+[![](https://i.ormos.uk/c6/13/c61374bd7d1282ba8137758d3f2d4f7c3ea2cd338ff943b655c6244f9f921334.jpg)\
 *Click to enlarge*](https://i.ormos.uk/65/92/6592f33a657eeb88b7cf4ff1eaf2dc8765f186f8003031295372746183758bfc.jpg)
 
  
@@ -569,10 +569,10 @@ Here are some sample decks that recently performed well in a variety of **Magic 
   
  
 
-![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_top.jpg) 
+![](https://i.ormos.uk/c6/9f/c69f410ba39df2c529ed26e5ec5cb0617bb38f371de315ab1fa2e8f148166b8f.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_lleft.jpg) 
+![](https://i.ormos.uk/34/b3/34b3d3e35765766da38ab1e1596af9c53fe244fb4fd6506c0ffecfe60d9bac17.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_details.jpg)](https://web.archive.org/web/20130707214059/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) ![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_bottom_right.jpg) [![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_feedback.jpg)](http://www.surveygizmo.com/s3/1112822/MTGO-Wide-Beta-Survey-2-December-11-2012) ![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_bottom_left.jpg) 
+[![](https://i.ormos.uk/fa/a3/faa3e931439bf9bebbed407ba2476641b8626e5cc9871c1cba5bba20ec6adac3.jpg)](https://web.archive.org/web/20130707214059/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) ![](https://i.ormos.uk/9a/7f/9a7fbfdfe776d33cbe84079098ee58fc1f3ec656938ad2943ee700845cfaed48.jpg) [![](https://i.ormos.uk/00/66/0066e60a65d537bda7030d20bca60e9712b5b8e773892bc6044f7d04f880151e.jpg)](http://www.surveygizmo.com/s3/1112822/MTGO-Wide-Beta-Survey-2-December-11-2012) ![](https://i.ormos.uk/06/0f/060ffdc38ecc4a1fef703835c675c2bbcc9256049e1ed7e42e1eb880951eb4ee.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/MTGO_Week/mtgo_CTA_static_body.jpg)
+![](https://i.ormos.uk/13/7e/137efd2a3d2773896d19ebd15217c065874bafcb33be1a9ccda174470b2ca587.jpg)

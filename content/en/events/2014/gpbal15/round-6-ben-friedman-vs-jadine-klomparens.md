@@ -58,7 +58,7 @@ Both were also part of the rising crew of newcomers, finding success at Premier-
 
 Conversely, Klomparens was a quiet contender. She had her breakout performance as the finalist of Grand Prix Chicago earlier this year, after missing two back-to-back win-and-in rounds at Grand Prix Cincinatti the weekend prior. Finding her way to the top tables ever since, Klomparens was well on her way to far more success down the road.
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_rd6-klomparens.jpg)
+![](https://i.ormos.uk/3b/1b/3b1b48afec1126f0889f87600c03705e55bf8baf2fe6556f99bef0e5c3886c39.jpg)
 
 *Jadine Klomparens liked her deck, and was one the hunt for another qualification to the Pro Tour.* 
 

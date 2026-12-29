@@ -69,7 +69,7 @@ render_recovery:
 ---
 It's been some time since I was inspired to test out a new Standard deck, but I feel like it's time to dust off one of my favorite decks—a deck that hasn't seen a ton of play recently. It's one of the decks capable of doing the most broken things in Standard, up to and including dealing 23 damage on turn four or casting multiple [Treasure Cruise](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise)s in rapid succession. That deck, of course, is Jeskai Tokens.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Jeskai-Ascendancy.jpg)
+![](https://i.ormos.uk/63/02/6302f4187a65d409c61a4b1d26fe2e55af4e035e049b579711597e7cfadbe8fc.jpg)
 
 [Jeskai Ascendancy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) | Art by [Dan Scott](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B)
 

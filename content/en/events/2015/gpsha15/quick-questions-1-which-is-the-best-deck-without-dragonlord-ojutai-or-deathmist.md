@@ -55,22 +55,22 @@ render_recovery: []
 ---
 # Which is the best deck without Dragonlord Ojutai or Deathmist Raptor?
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQShuheiNakamura.jpg)  
+![](https://i.ormos.uk/14/bc/14bc2bf3440b2e96d3d73f561165b92ba33dc897da237cf6481d0c4ae9aec232.jpg)\
 **Hall of Famer, Shuhei Nakamura:** Mono-green Devotion without [Deathmist Raptor](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQ-ShotaYasooka.jpg)  
+![](https://i.ormos.uk/be/73/be73411f0c32093c605df8d56354af1d8d520bf825482a95b8cb7da302428424.jpg)\
 **Pro Tour *Dragons of Tarkir* finalist, Shouta Yasooka:** Atarka Red, the deck that Martin Dang played to beat me.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQNamSungWook.jpg)  
+![](https://i.ormos.uk/17/21/17216f56ff02e9d549c84ceb9e8dc8831cd861de0e8aa74412d1813369452348.jpg)\
 **Platinum Pro & Pro Tour *Journey into Nyx* finalist, Nam Sung Wook:** Abzan Aggro. It is difficult to metagame against it and every matchup is 50/50 at worst.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQKuoTzuChing.jpg)  
+![](https://i.ormos.uk/29/a3/29a3a68c74abbc078d6a69244aba491b375f7c826ecc528a4ce3d37dcba010cc.jpg)\
 **11 Grand Prix Top 8s, Tzu Ching Kuo:** Abzan Control. The decks with [Dragonlord Ojutai](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and [Deathmist Raptor](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) are not super powerful in the first place.
 
 * * *

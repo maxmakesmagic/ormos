@@ -54,32 +54,32 @@ render_recovery: []
 ---
 # What are you playing today and why?
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Ivan-Floch.jpg)  
+![](https://i.ormos.uk/6d/c9/6dc9caed7590bcf2e7b66d40891d254d30e9d8084058bf1d86f5232dfebd7b21.jpg)\
 **Ivan Floch:** Both Martin Jůza and I are playing Abzan Whip, as the maindeck creatures are bigger and better and doesn't rely all-in on the graveyard.
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Lee-Shi-Tian2.jpg)  
+![](https://i.ormos.uk/a5/64/a5640aaa13b3158e4d26ce4bdc4d483de3b4ed688585e60947455ce7d3fade28.jpg)\
 **Lee Shi Tian:** I'm running the same four colour Jeskai Combo deck I ran at Pro Tour *Khans of Tarkir*. There's been a metagame shift recently, and besides I don't like playing the lifegain mirror matches, which go on too long.
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Raymond-Tan.jpg)  
+![](https://i.ormos.uk/f7/e7/f7e750a5ade732be06e49ac51ba83eea07083e259a8c86678ea057f17478e4e3.jpg)\
 **Raymond Tan:** Mardu, I've been playing it ever since *Khans of Tarkir* was released and I'm familiar with the deck.
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Makhihito-Mihara.jpg)  
+![](https://i.ormos.uk/2e/3b/2e3b8b437f2825ea705091026f4fe9370b2a5deec5e2b69e118f283bc2293d64.jpg)\
 **Makihito Mihara:** Black Green Devotion. I like combo decks.
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Andrew-Cantillana.jpg)  
+![](https://i.ormos.uk/f7/5f/f75f56c6ab7f7b28d3cdcbe4a341364f14df93921a4eff60be19ad562def2a32.jpg)\
 **Andrew Cantillana:** White Blue Heroic. It's good as long as I dodge all the Mardu decks.
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Huang-Hao-Shan2.jpg)  
+![](https://i.ormos.uk/5e/c9/5ec984f9d5e228095d224e9c7e2410f090adc624541aed27ac8c6f45b2ae24c5.jpg)\
 **Huang Hao-Shan:** Today I'm playing Abzan Whip, as I prefer casting [Siege Rhino](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) to [Sidisi, Brood Tyrant](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant).
 
 *   [Complete coverage of Grand Prix Manila](https://web.archive.org/web/20150103000000/https://magic.wizards.com/node/324921)

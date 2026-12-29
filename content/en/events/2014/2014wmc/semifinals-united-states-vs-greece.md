@@ -62,7 +62,7 @@ And oh what a match it was. After four days, nearly 30 rounds, and dozens of mat
 
 So prepare yourself, gentle reader, for a different experience, an article bound not by the confines of each match, but by the first game for all, the second game for all, and the third deciding round of games, containing every bit of drama you could plug into a World *Magic* Cup semifinals, a boxing match where the last man standing over a certainly weary opponent would be declared victor.
 
-![](http://media.wizards.com/2014/events/2014WMC/sf_greece_usa.jpg)
+![](https://i.ormos.uk/24/70/247031bd6671b188a86d45958db103f44d9495c7454f962e79a6bdc91e2115af.jpg)
 
 *Team Greece would have to overcome juggernaut Team United States in order to keep the dream of taking the trophies home alive.* 
 
@@ -86,7 +86,7 @@ Turtenwald, seemingly steadied in themed-game with a [Hornet Queen](https://web.
 
 The next to taste defeat was Baeckstrom, with his back against the wall early. Both players flooded the board early, but Rozakeas broke Baeckstrom's back early with a [Stoke the Flames](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) convoked entirely off creatures to steal a combat phase from the Heroic deck, where every combat step was precious.
 
-![](http://media.wizards.com/2014/events/2014WMC/sf_greece.jpg)
+![](https://i.ormos.uk/ec/a6/eca64aa01162b89c5c1ff7a5c3bd415675cb3efe80764a230341409e3caffd5e.jpg)
 
 *Team Greece's Rozakeas bought time at a crucial point in Game 1 against his opponent.* 
 
@@ -120,7 +120,7 @@ And, indeed, the first [Back to Nature](https://web.archive.org/web/201412070000
 
 However, what they couldn't do was handle [Arbor Colossus](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus), a pair of which forced Chronopoulos to react rather than blow on by.
 
-![](http://media.wizards.com/2014/events/2014WMC/sf_usa.jpg)
+![](https://i.ormos.uk/75/14/751472a6dbd9968f9304980e2fc21ba258cb3e64be33baefea7b3aceead08416.jpg)
 
 *Team USA's Turtenwald battles through a brutal [Back to Nature](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Nature), undaunted.* 
 
@@ -144,7 +144,7 @@ Like dominoes falling in a row, the next seat to be decided was B, where Chronop
 
 And that's where it was when we joined Rozakeas against Baeckstrom. It all came down to this. One game for a trip to the finals. One game for a shot at glory. One game to avoid becoming a footnote in someone else's story.
 
-![](http://media.wizards.com/2014/events/2014WMC/sf_greecelastgame.jpg)
+![](https://i.ormos.uk/48/47/4847e3d5d07fdde3c59b2dd8136c376920479c5bff6b9680c971299aca527b36.jpg)
 
 *The result between Greece and the United States all came down to the final game between Socrates Rozakeas and Andrew Baeckstrom.* 
 

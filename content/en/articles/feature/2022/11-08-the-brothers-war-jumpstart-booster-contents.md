@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *Jumpstart* is the fastest way to play a game of *Magic*, whether you're new to *Magic* or a seasoned player. Simply open two Jumpstart Boosters, shuffle them together, and start tapping and casting! Deck building is fun, but sometimes you just want to hurl spells from the latest set and have a blast with minimal prep, and Jumpstart Boosters make it happen.
 
-![The Brothers' War Jumpstart Booster Display](https://media.wizards.com/2022/images/daily/en_h1EqxKeKMx.png)
+![The Brothers' War Jumpstart Booster Display](https://i.ormos.uk/f4/15/f415d47ffb763ffacacfe4e7dc005e1b88a6305247d20d1b72b787aa7d0f39f5.png)
 
 There are ten themes in *The Brothers' War* Jumpstart Boosters, two versions within each color theme:
 

@@ -88,7 +88,7 @@ Previous story: [Battle of Thraben](/en/articles/magic-story/2016/07-20-battle-o
 
 It was a pleasure to watch the so-called Gatewatch contort and agonize. Gideon's poorly restrained frustration; Nissa's discomfort; Chandra's impatience; Jace's pained indecision. Jace was in his favorite place—caught in the middle due to arbitrary restrictions he had made up, and wondering why life's decisions were always so difficult. *You're never going to change, are you?* Liliana couldn't tell whether it amused or disgusted her. *Both, sometimes.*
 
-![Dark Salvation](http://media.wizards.com/2016/images/daily/cardart_EMN_Dark-Salvation.jpg)
+![Dark Salvation](https://i.ormos.uk/93/dd/93dd0b6bbbb14d4e2970c34d17e53bee49dd66a9a7268a5164791569fe907b49.jpg)
 
 [Dark Salvation](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Salvation) | Art by [Cynthia Sheppard](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
@@ -126,7 +126,7 @@ A voice cut through the chaotic ramble, a familiar voice he was hearing for the 
 
 Above was a tall and airy stone tower. Closer to ground, it looked like his sanctum back on Ravnica. Large stone table with piles of books, maps, and several...contraptions that whirred and buzzed. Bookcases stuffed with books everywhere the eye could see, and he gazed at them longingly. It didn't just look like his Ravnica apartments...it *was* them, except back on Ravnica there was no palatial staircase spiraling down in the middle.
 
-![Jace's Sanctum](http://media.wizards.com/2015/images/daily/cardart_ORI_Jaces-Sanctum.jpg)
+![Jace's Sanctum](https://i.ormos.uk/b1/8c/b18c125440414c3dc1dec0d2fb9f5b773a0e6b37d464ccb47b98663003a2950a.jpg)
 
 [Jace's Sanctum](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Sanctum) | Art by [Adam Paquette](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Adam+Paquette%22%5d)
 
@@ -154,7 +154,7 @@ Liliana's blood was on fire, her mind in shreds. One force kept her coherent—r
 
 The power coursing through her veins was exhilarating. Each previous time she used the Veil there was agony and rupture, but somehow this time her rage inoculated her from the worst of the Chain Veil's injuries. *Perhaps that is the answer to unlocking the Chain Veil. I never wanted it enough.*
 
-![Rise from the Grave](http://media.wizards.com/2016/images/daily/cardart_EMN_Rise-from-the-Grave.jpg)
+![Rise from the Grave](https://i.ormos.uk/47/cf/47cf37cc400c23558c4f5f6324edf05d1f5e49b1a84a5af53b1694953c0e5337.jpg)
 
 [Rise from the Grave](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) | Art by [Kieran Yanner](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -186,7 +186,7 @@ The stone wall next to him began shimmering. As he watched, the stone turned to 
 
 The central figure in the scene was Gideon. He was squaring off against some kind of celestial being who towered over him. Literally celestial—the figure was made of a starry night sky. The celestial figure had two large black horns framing a blue, non-human face. He wielded an impossibly large whip with a human skull in the handle. Gideon looked suitably Gideon-esque, square jaw, golden sural, and gleaming armor intact. But the look on his face was not the Gideon Jace knew at all. This Gideon looked worried, almost scared. There was anger on that face...but also fear. *Interesting*.
 
-![Erebos, God of the Dead](http://media.wizards.com/2016/images/daily/cardart_THS_Erebos-God-of-the-Dead.jpg)
+![Erebos, God of the Dead](https://i.ormos.uk/8c/c4/8cc483f9eabd631b546aadfd4ee7e1f6f2fc1975c96d55af2f71941e3cb84b7f.jpg)
 
 [Erebos, God of the Dead](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%2C+God+of+the+Dead) | Art by [Peter Mohrbacher](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter+Mohrbacher%22%5d)
 
@@ -214,7 +214,7 @@ Jace stayed still, silent, stunned at all he had witnessed. *Who is Erebos? What
 
 The shadows pressed closer to Jace. *I need to keep moving. The answers are farther down.* He had only walked several steps when another wall went transparent. This time the scene featured Tamiyo.
 
-![Tamiyo, Field Researcher](http://media.wizards.com/2016/images/daily/cardart_EMN_Tamiyo-Field-Researcher.jpg)
+![Tamiyo, Field Researcher](https://i.ormos.uk/b7/5a/b75aabe2f3f4d064b4d58d0fe50755db8fc3cc2f5bfb836ec0e384a66553aba3.jpg)
 
 [Tamiyo, Field Researcher](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+Field+Researcher) | Art by [Tianhua X](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tianhua+X%22%5d)
 
@@ -244,7 +244,7 @@ The energies of the Veil writhed and bucked under her control. They wanted to be
 
 There was a song in Liliana's head, a song blotting out all else. It was the song of power and it sang such a sweet melody. *This is what I was born for. This is my destiny.* Each blast that hit Emrakul left gaping trenches of scarred dead material, large tentacles the size of towers left shriveled and withered. Some of the material regenerated, but not enough before being hit by Liliana's next blast. For the first time since blossoming, Emrakul was *shrinking*. It was being thrust back. Liliana was *winning*.
 
-![Liliana, the Last Hope](http://media.wizards.com/2016/images/daily/cardart_EMN_Liliana-the-Last-Hope.jpg)
+![Liliana, the Last Hope](https://i.ormos.uk/fb/58/fb5864df9c6557cec4189883f9df2e39c78007faf1a93d1cd92f1c4e59900230.jpg)
 
 [Liliana, the Last Hope](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope) | Art by [Anna Steinbauer](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 
@@ -260,7 +260,7 @@ She wished the Gatewatch was conscious to watch her victory. *This is what power
 
 Jace was not surprised to see the another window appear shortly. This time it was Chandra. Or at least he assumed it was Chandra. She was a little girl, but the red hair and shape of her face still suggested the woman she would one day become. Chandra was surrounded by a menacing group of guards, their gear ornate and colorful, from a place Jace did not recognize. *Her home.* The guards raised their pikes, and Chandra was sobbing, tears fighting with gasps of breath for control of her face.
 
-![Chandra, Fire of Kaladesh](http://media.wizards.com/2016/images/daily/cardart_ORI_Chandra-Fire-of-Kaladesh.jpg)
+![Chandra, Fire of Kaladesh](https://i.ormos.uk/e2/d9/e2d90382c843f0cbf96af99f604995d4c7093999973b8febbdef4e77bb2fa646.jpg)
 
 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Fire+of+Kaladesh) | Art by [Eric Deschamps](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -280,7 +280,7 @@ Gideon, Tamiyo, Chandra...but no Liliana yet. Urgency propelled him downstairs a
 
 The background behind Nissa looked exactly like the outside world—the dark, purple sky, the odd flashes of light, the looming shadow of Emrakul, Liliana and her zombies. Nissa stood in agony in the center. She screamed. She *writhed*. Twisting, contorting, shaking, but those were not the only injuries done to her. There was something...*wriggling*...on her hands.
 
-![Grotesque Mutation](http://media.wizards.com/2016/images/daily/cardart_SOI_Grotesque=Mutation.jpg)
+![Grotesque Mutation](https://i.ormos.uk/2d/ab/2dab6ee866b934aea03ba2b3f391a6f56561286532af799b3cd39384dd60caa8.jpg)
 
 [Grotesque Mutation](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grotesque+Mutation) | Art by [Dan Scott](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -292,7 +292,7 @@ Jace didn't know where the thought came from, but even in its nonsense it felt t
 
 "Negglish pthoniki ab'ahor!" gibberish words spouted from Nissa, or if not gibberish then no language Jace had ever heard. As she spoke, her head spasmed, and in between words her tongue would loll out of her mouth. *What are those things on her tongue? Oh, no. No no no no. I am hitting the limit of details I want to notice. No, I am well past the limit.*
 
-![Fevered Visions](http://media.wizards.com/2016/images/daily/cardart_SOI_Fevered-Visions.jpg)
+![Fevered Visions](https://i.ormos.uk/4f/1d/4f1dbef99694509616168c11f17dc69d0dac43cb24f6cedc49cac874d9dd2b75.jpg)
 
 [Fevered Visions](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions) | Art by [Steve Belledin](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steven+Belledin%22%5d)
 
@@ -346,7 +346,7 @@ Jace broke out into a cold sweat pumped by a racing heart. *No oh no oh no...*
 
 Her face was hidden by a large hood, but in very plain sight were the two swords she carried, one in each hand. Her tunic frayed at the hemline into ribbons, tens of ribbons, no, hundreds, and they seemed to multiply as Jace watched. They wriggled and writhed. As if they noticed Jace, the ribbons of her tunic probed the air in front of him, alive. *If I scream, I don't know if I'll ever stop. So I better not scream. Would crying help? I'm open to crying if it will help.*
 
-![Shrine of the Forsaken Gods](http://media.wizards.com/2016/images/daily/cardart_BFZ_Shrine-of-the-Forsaken-Gods.jpg)
+![Shrine of the Forsaken Gods](https://i.ormos.uk/56/7c/567c40e4fc289f19fc0b860b524f5eda3ab0c2a0fa1585b181ea1a3b2aa3d6fb.jpg)
 
 [Shrine of the Forsaken Gods](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+the+Forsaken+Gods) | Art by [Daniel Ljunggren](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 
@@ -422,7 +422,7 @@ One of the pawns beside his queen started to writhe and flow. Hands and a small 
 
 Jace gaped at the chaos. "Wha...buh...tha...that's...that's not fair! You cheated! You can't do that! Those are my pieces!"
 
-![Evacuation](http://media.wizards.com/2016/images/daily/cardart_10E_Evacuation.jpg)
+![Evacuation](https://i.ormos.uk/ea/08/ea08b40634f65db7dd54fa7e92a3842ef1caa2e428061bdafb18c072fa602779.jpg)
 
 [Evacuation](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evacuation) | Art by [Franz Vohwinkel](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Franz+Vohwinkel%22%5d)
 
@@ -450,7 +450,7 @@ But as agonizing as her skin splitting and her veins rupturing was, it was bette
 
 Her moments were running out. As Emrakul lashed and flayed against her magic, she directed her zombies to attack. They bit, grabbed, struck against Emrakul, like fleas versus a storm, with similar effect. Zombies were destroyed by the hundreds under Emrakul's assault, and hundreds more disintegrated without touch as Liliana instinctively drew upon their animating magic to fuel another moment of survival.
 
-![Liliana's Elite](http://media.wizards.com/2016/images/daily/cardart_EMN_Lilianas-Elite.jpg)
+![Liliana's Elite](https://i.ormos.uk/2c/2c/2c2c22058308f6e66ea9ae0642f13cae092f8db00cf4b6cb32b3e947ed201d4d.jpg)
 
 [Liliana's Elite](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Elite) | Art by [Deruchenko Alexander](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Deruchenko+Alexander%22%5d)
 
@@ -474,7 +474,7 @@ Jace flung himself through the open portal, seeking refuge from Emrakul's assaul
 
 He was in a small, dark room, a copy of one of his innermost sanctums back on Ravnica. There, standing in front of him, was himself.
 
-![Jace, Unraveler of Secrets](http://media.wizards.com/2016/images/daily/cardart_SOI_Jace-Unraveler-of-Secrets.jpg)
+![Jace, Unraveler of Secrets](https://i.ormos.uk/f1/16/f1168da1ea520b963ae3fde6523ad106dccad02172f76ba9d12d5fe2e378c5a8.jpg)
 
 [Jace, Unraveler of Secrets](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Unraveler+of+Secrets) | Art by [Tyler Jacobson](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -534,7 +534,7 @@ He shook his head rapidly trying to clear the fugue, noticing his copy did the s
 
 "Innistrad was a weird place. A dangerous place. As soon as I arrived I knew something was wrong. I set up some...fail-safes in the event of something disastrous occurring. Puzzles within puzzles, shadows within shadows. Emrakul is the scariest thing I, *we*, have ever faced. So I made a contingency plan to keep *me* separate from *me*. To work out what was really going on, and be able to stop it. Fix it. You know." And now he did know.
 
-![Pieces of the Puzzle](http://media.wizards.com/2016/images/daily/cardart_SOI_Pieces-of-the-Puzzle.jpg)
+![Pieces of the Puzzle](https://i.ormos.uk/d0/7d/d07d58a5045fef744e59abc3481aa094effab9fc5c193b65f638ecb7a60bc395.jpg)
 
 [Pieces of the Puzzle](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pieces+of+the+Puzzle) | Art by [Magali Villeneuve](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 
@@ -564,7 +564,7 @@ He was so *good* at self-alteration. He shivered, wondering which him was the re
 
 He came back to chaos. Liliana was on the ground in front of him, unconscious, bleeding profusely from multiple wounds. Above them Emrakul hovered in her full unfolding, a bright lavender light glowing in the center of her body, the eye of her storm. Her tentacles, broad and thick, decimating what was left of Thraben.
 
-![Emrakul, the Promised End](http://media.wizards.com/2016/images/daily/cardart_EMN_Emrakul-the-Promised-End.jpg)
+![Emrakul, the Promised End](https://i.ormos.uk/28/1f/281f5547d03b4a29b7176b4c0be9c82522e22c826ae7cd9ad2acffb1f7f9858a.jpg)
 
 [Emrakul, the Promised End](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) | Art by [Jaime Jones](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -616,7 +616,7 @@ Jace had no more time to ponder the mystery. The space around them was shrinking
 
 *I am ready*, Tamiyo confirmed. She began reading her scroll. Jace couldn't focus on the words, he was lost in the details of attaching Tamiyo's spell to Emrakul, using the knowledge gleaned from Ugin and his own hedron manipulations back on Zendikar. A glyph flashed onto the moon, incised lines glowing bright against the silvery reflection. He had to fasten that glyph onto Emrakul, the presence of Emrakul.
 
-![Imprisoned in the Moon](http://media.wizards.com/2016/images/daily/cardart_EMN_Imprisoned-in-the-Moon.jpg)
+![Imprisoned in the Moon](https://i.ormos.uk/64/5e/645e0b68c50a5af36b74a4afdded83e509cb97c6240ef75f2166ace137f77481.jpg)
 
 [Imprisoned in the Moon](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imprisoned+in+the+Moon) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -682,7 +682,7 @@ Eventually the eye-candy approached. There were more do-gooder words about do-go
 
 When Gideon asked her for her oath, she was ready.
 
-![Oath of Liliana](http://media.wizards.com/2016/images/daily/cardart_EMN_Oath-of-Liliana.jpg)
+![Oath of Liliana](https://i.ormos.uk/32/40/3240a8c6603da9d55fc1bb3a87d98807dc4070984de3021fba45c99b29f11e8f.jpg)
 
 [Oath of Liliana](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Liliana) | Art by [Wesley Burt](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -702,7 +702,7 @@ But there was someone he had to talk to first.
 
 He found her in the far outskirts of Thraben, sitting in the ruins of a small church. There were few buildings in Thraben left standing, and this church had not been spared.
 
-![Forsaken Sanctuary](http://media.wizards.com/2016/images/daily/cardart_SOI_Forsaken-Sancutary.jpg)
+![Forsaken Sanctuary](https://i.ormos.uk/3d/db/3ddb5ba6bf9f7a2d3e98c8c10c1c0ab322aba5f0e883bc4f1bec7192510ce575.jpg)
 
 [Forsaken Sanctuary](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forsaken+Sanctuary) | Art by [Vincent Proce](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 

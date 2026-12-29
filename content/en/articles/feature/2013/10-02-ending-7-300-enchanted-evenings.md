@@ -735,7 +735,7 @@ Like Harmonic Convergence and Krosan Grip before it, Fade into Antiquity may be 
 
 Why?
 
-![](http://media.wizards.com/images/magic/daily/ct/ct265_eegads.jpg) 
+![](https://i.ormos.uk/b0/12/b012f770e1c4c7689f477f79e3e3ca1aab9e1054140d740a02bc999d15916034.jpg)
 
   
 
@@ -797,14 +797,14 @@ Bestow?
 
 Legends will be written from both sides of the table. The next several months will begin spinning those tales. 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_MTGOPre_Details_Static.png)](/en/articles/feature/2013/09-16-magic-online-theros-prerelease-and-release-events) 
+[![](https://i.ormos.uk/8d/2c/8d2c40cb1ee0395bfb8dc5411c12d5bba14dcbb59da38914592bffa24f887e30.png)](/en/articles/feature/2013/09-16-magic-online-theros-prerelease-and-release-events)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

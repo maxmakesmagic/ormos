@@ -117,10 +117,10 @@ Due to work commitments I was not able to spend any extra time in Paris this tim
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw130_tuesday.jpg) 
+![](https://i.ormos.uk/42/d2/42d2864505052cc4c408d53910a9d570790a6a5e70b6a0afa787da2d6816cbc8.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw130_sleeping.jpg)
+ ![](https://i.ormos.uk/35/58/3558536cb4cf3fd526efbd440c3197b21a10ca339cc905907a9b963483185961.jpg)
 
 I landed Tuesday morning after an overnight flight from the NY area. That meant only one thing—stay awake at all costs. Jet lag is going to be something to struggle with all week but the worst thing that you can possibly do to exacerbate it is to take a much desired mid-afternoon nap. I have learned that lesson the hard way. I remember the last time I was in Paris I was in the booth for the Worlds Top 8 when my wife's plane landed and I could not communicate the toll a mid-afternoon nap would take on her. She was pretty devastated for the first couple of days of our stay. Fortunately she rallied for the bulk of our stay and our time in Paris remains one of the best vacations we have ever shared, but those first couple of days were brutal on her. 
 
@@ -128,25 +128,25 @@ I dropped my bags off in the room and did not even make eye to pillow contact wi
 
 One of the things I love about Paris is the food. I have seen a handful of American players grousing about the food there but I just don't understand it. Even if you are not someone who likes foie gras and escargot—two things we consumed in mass quantities on the trip—there is plenty of accessible and delicious food to be found on every street corner. My initial meal was a croque madame and French onion soup. There are also the amazing street corner crepes that never fail to provide a satisfying mid-afternoon or late evening snack. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw130_onion.jpg) 
+![](https://i.ormos.uk/6b/a3/6ba33ab456d1825e002921051ba1d134a65cf193ec4462662018418293d2880b.jpg)
 
   
 
 Now that I think about it, Tuesday was pretty much mono-food with a couple of drafts and train rides interspersed throughout. We ate lunch, bought books at Shakespeare and Company, ate crepes, drafted, and then ate dinner at an excellent Italian restaurant that messed up my risotto order and accidentally served me one of the best plates of spaghetti I have had. We managed to cram one coverage draft in after dinner and then everyone went off to a long awaited night of sleep. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw130_wednesday.jpg) 
+![](https://i.ormos.uk/44/14/4414426390a5d8519f687eb0da5cd31f4a47c224c63c14755fd432c86d1902a6.jpg)
 
   
 
 The first half of the day was my last chance to see any of Paris before the weekend pulled us all up into the vortex of the Last Chance Qualifier, Pro Tour, Grand Prix, and Player of the Year playoff. I met up with Josh Bennett and Nate Price in the hotel lobby and we made our way to the Musee d'Orsay where we met up with Evan Erwin. I know that people always talk about the Louvre but given a choice between revisiting the two I went with the more intimate museum. They have a truly mind-blowing collection of artwork that includes pieces by Van Gogh, Monet, Manet, Rodin, Gauguin, Lautrec, and others in what was formerly a train station converted to museum. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw130_lautrec.jpg">&#10;        </div>&#10;        <div>&#10;          <i>At the Moulin Rouge | Toulouse Lautrec</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/da/30/da301f7dc5003d13fe850da49b886daee7b93afda92b6946ecb32f3fdc5c16b4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>At the Moulin Rouge | Toulouse Lautrec</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 With a 4 p.m. coverage meeting looming I only had two and a half hours to take in as much of the collections as I could. I had a mission that needed to be accomplished before then. When I stayed in Paris the last time our apartment was just down the street from chocolatier Jean Paul-Hévin and I was given orders that I absolutely needed to return with one of [the few items](http://www.jphevin.com/catalogue.php?id_produit=61&type=enboutique&lang=en) the store will not ship overseas. I managed to find our way there in a meandering way that inspired absolutely zero confidence in those following me, but their faith was rewarded by some of the most insane treats any of us had ever tasted. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw130_chocolate.jpg) 
+![](https://i.ormos.uk/1d/e8/1de8b6ab0ac23ced5393bbee8ec85c45bdc5f3d239277ed4ae97b88df6482a62.jpg)
 
   
 
@@ -162,7 +162,7 @@ Steven Sadin, columnist for [Limited Information](https://web.archive.org/web/20
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw130_thursday.jpg) 
+![](https://i.ormos.uk/a9/58/a958203a22146438408be812771c88e66816ad61da141e04d20cf75f0208d1ef.jpg)
 
   
 
@@ -179,7 +179,7 @@ While Rich was positioned behind Stark I was recording the draft picks of Patric
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw130_friday.jpg) 
+![](https://i.ormos.uk/23/4f/234fdc5ac77eda392014a4092963d8e4936116d4e9ea8c8139ac9900ca2aa1d0.jpg)
 
   
 
@@ -196,7 +196,7 @@ Before the Top 8 would get played out there was still a Grand Prix for players t
 
 Rich Hagon and I got to sit down with the two contenders for the Player of the Year title and watch them build their Super Sealed decks the night before the showdown. Rich talked with Matignon while I sat with Nelson. Interestingly, both players had dismissed infect as a real strategy for what they thought would be a bomb- and removal-heavy mini-"Constructed" format but both players ended up with infect decks for the Limited leg of the showdown. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw130_pic1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian David-Marshall and Rich Hagon.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/53/63/5363b75393a65e5e3cd1f31f5edcd1a74d5fe30d5d93819d31a5697a949747dc.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian David-Marshall and Rich Hagon.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -211,19 +211,19 @@ In the sixth game of the best of seven series the critical fourth win went to Ne
 
 Meanwhile there was still the matter of a 2,200-person Grand Prix to be settled. While most of the other players in the Top 8 of the Pro Tour chose to take a day off from **Magic**, Paul Rietzl—facing what he deemed to be an unwinnable match-up in the quarterfinals decided to play and see if he could not get some sort of hedge against his looming ouster in the round of eight. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw130_sunday.jpg) 
+![](https://i.ormos.uk/20/07/2007e10a53642df2d3ece361f11044b3e426d5ef2a06957be6e8ab1e28a29711.jpg)
 
   
 
 Sunday started earlier for Paul Rietzl than the other players in the Top 8 as he had an 8 a.m. date with a draft table for Day Two of the GP. His plan was top draft, register his deck, take a round one loss, lose to Patrick Chapin, and then resume his Grand Prix. A funny thing happened on the way to the Feature Match arena though and Rietzl swept past Chapin in three games through a combination of solid draws and excellent reads. He managed to get it done just in time too, as pairings for Round Two of the Grand Prix went up moments after swinging in for the win. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw130_pic2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Rietzl and Patrick Chapin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4a/dd/4add5037d3869643565e3f87b3ea87d0d19dcb03f405e8f4821b1e4b12ae8d13.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Rietzl and Patrick Chapin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 As fast as that match went, the mirror between Ben Stark and Tom Martell took in excess of three hours. Fittingly, the winners of the shortest and longest matches would meet in the finals with Rietzl facing what was supposed to be a favorable match-up for him. Of course he was still in the Grand Prix and doing well with only three losses on that particular leg of **Magic** Weekend. Realizing that we were seeing something unique in the history of the game the webcast team scrambled to create an additional table for Rietzl to play his Grand Prix matches on camera en route to the Finals of the PT. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw130_ben.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Stark</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ce/a1/cea1ff77afa4394a27e34637b8bc55882b3cab2cc56fe52dc217dae3fc78aae9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Stark</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -236,7 +236,7 @@ While Boros may have been favored in the match-up against Caw-Blade coming into 
 
 As if this was not enough of an action-packed weekend—while this was all happening, none other than Kai Budde was making the Top 8 of the Grand Prix. Kai would fall to William Lowry in the Quarterfinals and William would go on to lose in the Finals against David Sharfman—making Forida 2 for 2 in trophies on the day. At that point I had traded my suit coat for a hoodie and my note cards for a Commander deck to play some **Magic** before a well deserved coverage dinner with an amazing team of people that make up the coverage team. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw130_winners.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Rietzl, Brad Neslon, Ben Stark, and David Sharfman.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4e/6a/4e6a6e58ea4cd29af7f1846e60a823a21d863aa4fd0fea976751dfceb57d89c2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Rietzl, Brad Neslon, Ben Stark, and David Sharfman.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

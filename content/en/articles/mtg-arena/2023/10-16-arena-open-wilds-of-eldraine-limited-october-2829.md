@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Arena Open is back October 28–29 with another opportunity for you to flex your skills with *Wilds of Eldraine*. The top players can win up to $2,000, plus pick up a coveted invitation to the next Qualifier Weekend, coming up November.
 
-![Fight for your fairy-tale ending: Arena Open Wilds of Eldraine Limited October 28–29](https://media.wizards.com/2023/images/daily/arena_open_woe_oct28.jpg) 
+![Fight for your fairy-tale ending: Arena Open Wilds of Eldraine Limited October 28–29](https://i.ormos.uk/ff/31/ff31d559c08ffeecc0a15b62a8b7e3f472538686f1cdca8ad2e9e3d1989847b2.jpg)
 
 But before you set off on your fairy-tale adventure to riches and renown, there are a few important details to cover:
 
@@ -96,7 +96,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 *   **Rewards**:
     *   Entry reward: Mak Fawa sleeve
 
-![Mak Fawa sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_mak_fawa.png) 
+![Mak Fawa sleeve in MTG Arena](https://i.ormos.uk/c6/c4/c6c41b14db1091d9f023382472a19c2d0e68ab517a4171d9c8034ba6c809cd89.png)
 
 Day 1  
 *Wilds of Eldraine* Sealed  

@@ -50,7 +50,7 @@ How do you thresh your way through a field like this? Mardu was nothing until so
 
 David Ochoa's two-step mantra is simple: 1) "Know how to play your deck." 2) "Make sure your deck is good." It's hard to argue with the man who's currently sitting at 10-1. That ranking gets even more impressive when you know his secret: "I haven't played a game of Standard since Grand Prix Los Angeles."
 
-![](http://media.wizards.com/2014/events/gpsna14/David%20Ochoa.jpg)
+![](https://i.ormos.uk/e0/84/e084e6fff41d3121ed889589e5a9556b1679ae5415c3d6ea610a7257e2b278ac.jpg)
 
 *David Ochoa*
 
@@ -64,7 +64,7 @@ When it comes to a new, flashy deck, Ochoa is much more conservative when he app
 
 "This might be the most challenging Standard ever when it comes to sideboarding," they said. Players routinely say that siding out twelve cards is commonplace. And the extra wrinkle gets added when you try to figure out how your opponent is sideboarding.
 
-![](http://media.wizards.com/2014/events/gpsna14/Josh%20McClain.jpg)
+![](https://i.ormos.uk/a4/56/a45670f250c0aecc830860b478acb0f51fe0c811b8669bb5a00a7fcbf9037d0b.jpg)
 
 *Josh McClain*
 
@@ -78,7 +78,7 @@ He added that misassignment of even the deck itself can help or hurt you. In a g
 
 Stern didn't think of unorthodox sideboarding as a strategy, more so a suboptimal plan. "But you can't just walk into a match and assume your opponent is going to put in the optimal sideboard, just because you know what they should sideboard."
 
-![](http://media.wizards.com/2014/events/gpsna14/Jon%20Stern.jpg)
+![](https://i.ormos.uk/fb/18/fb18613c575a88c1ad92e5f2069dc60a8ace45971994ab3e9be51af844a130d4.jpg)
 
 *Jon Stern*
 
@@ -98,7 +98,7 @@ Ross—whose Red deck shook up the dregs of the *Theros* Standard format, and wh
 
 Ross, an inveterate brewer, has had great success with this strategy, but it's not without its weaknesses. In such an open format, a deck could be great at one tournament, and not great at the next. Ross admitted that his deck was "great three weeks ago, but probably not anymore." He attributes this to the rise of Mardu. With [Chained to the Rocks](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) becoming commonplace, efficient removal like that can be death for the deck.
 
-![](http://media.wizards.com/2014/events/gpsna14/Tom%20Ross.jpg)
+![](https://i.ormos.uk/d8/3d/d83ded582fb0d96395aa7c7d7b00b620d6152789c17639ccf64eccb9bfb1effd.jpg)
 
 *Tom Ross*
 

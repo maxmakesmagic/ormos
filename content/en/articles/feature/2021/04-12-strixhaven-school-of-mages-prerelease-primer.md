@@ -134,15 +134,15 @@ You're all set and ready to enter Strixhaven University! Now it's time to actual
 
 You'll pick one of the five colleges and receive a special Prerelease Pack geared to that college. That doesn't mean you *have* to play that color combination, but it definitely gives you a leg up in doing so. You can join one of the following:
 
-![Lorehold Prerelease pack](https://media.wizards.com/2021/images/daily/en_sj7sdfysdF.png)
+![Lorehold Prerelease pack](https://i.ormos.uk/66/dd/66dd7ac736331036c33fe4a73a845ca698c477009da3e73fcc19d5166acd392e.png)
 
-![Prismari Prerelease pack](https://media.wizards.com/2021/images/daily/en_asdfwy238k.png)
+![Prismari Prerelease pack](https://i.ormos.uk/1e/4a/1e4a7a92e98d72d77c07d962a8a54a65b74e523e1eb486a79f8525effbd5c647.png)
 
-![Quandrix Prerelease pack](https://media.wizards.com/2021/images/daily/en_eyjfe734ss.png)
+![Quandrix Prerelease pack](https://i.ormos.uk/b4/16/b41642233955f718ef73d07ccbf9aeee7483fb3ac2d2de1e8a9c0c684db697dc.png)
 
-![Witherbloom Prerelease pack](https://media.wizards.com/2021/images/daily/en_t348rsfeyw.png)
+![Witherbloom Prerelease pack](https://i.ormos.uk/6e/9d/6e9dfc598fca431862c392bbc21ea00cd2a904296bc96f2bbc6c58f962f05ed4.png)
 
-![Silverquill Prerelease pack](https://media.wizards.com/2021/images/daily/en_488fwesdfw.png)
+![Silverquill Prerelease pack](https://i.ormos.uk/4b/4d/4b4d9e5f8bdb7e9d060c84a8cd27c67b7b3f9104e39dcca6becc95d60ebbfeb2.png)
 
 For more information on each of the schools, [check out this article](/en/articles/feature/2021/02-18-the-first-lesson-introduction-to-strixhaven). Not sure which school you are? Go take your test [here](https://web.archive.org/web/20210412000000/https://magic.wizards.com/en/products/strixhaven)!
 
@@ -158,7 +158,7 @@ On top of that, you'll also get a foil Prerelease card—which can be any rare o
 
 You'll also get a few other goodies: an awesome spindown life counter, an *MTG Arena* code, an insert. . .in fact, let's just crack it open and take a look!
 
-![Strixhaven prerelease pack](https://media.wizards.com/2021/images/daily/en_3sdfwyysdE.png)
+![Strixhaven prerelease pack](https://i.ormos.uk/9f/75/9f75c9d3276b4a4983a54b7e1279213298f664b3ded7a0006cd12318896233e9.png)
 
 There's plenty in here to study—so let's get to building!
 
@@ -196,7 +196,7 @@ A good "mana curve" of creatures is crucial to a successful sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

@@ -56,7 +56,7 @@ render_recovery: []
 
 **Grand Prix Melbourne: Thought-Knot Seer Does Not See ‘Er  
   
-![](http://media.wizards.com/2016/events/gpdet16/moments_GPMelb_Finals_Winner.jpg)**
+![](https://i.ormos.uk/97/ae/97ae65a6dd076857a9fa21390277085c2e4fb856ceb828181fd88327a2a3ce0c.jpg)**
 
 I would love for the Top Moment from Grand Prix Melbourne to have involved Jason Chung’s wonderful Jund Dredge deck, a deck routinely seen with a graveyard stretching across his play area and back, and featured no less than 4 [Squee, Goblin Nabob](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob)s. But I would be lying to myself if the Top Moment wasn’t the final match between Maitland Cameron and eventual winner David Mines.
 
@@ -71,7 +71,7 @@ Cameron struggled back with some removal spells of his own, and looked like he c
 
 **Grand Prix Bologna: That Uh-Oh Moment**
 
-**![](http://media.wizards.com/2016/events/gpdet16/moments_Mattioli-v-Perez.jpg)**
+**![](https://i.ormos.uk/5c/dc/5cdc44efdb2bdc6ad53c12d9a69bdf19adcc047b33f67129ace535f58f3a6e69.jpg)**
 
 More a series of events than one singular occurrence, the whole of Grand Prix Bologna's semifinal round was punctuated by moments of that sinking feeling you get when you realize things have taken an unfortunate turn.
 
@@ -90,7 +90,7 @@ Finally, I told my colleague Frank Karsten about the semifinals results and wait
 
 **Grand Prix Detroit: Everyone but White-Blue Eldrazi Are Good Guys**
 
-**![](http://media.wizards.com/2016/events/gpdet16/moments_SF---Betesh.jpg)**
+**![](https://i.ormos.uk/ef/27/ef27f5e65c746898b3e65b2fbab26eddbf6d3cb9c9b7e709517edd39c10bcf2f.jpg)**
 
 Coming into this weekend, Eldrazi had a target on its head. But just like when we took jets into the sky to fight the mothership in *Independence Day*, all the blasts were deflected.
 

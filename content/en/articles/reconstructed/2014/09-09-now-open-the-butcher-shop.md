@@ -71,7 +71,7 @@ Sure, there's plenty of synergy to be found as well—and with a mechanic for ea
 
 But those cards are gone from Standard. It's time for some new cards with crazy stats to take center stage.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/cardart_sjcdmdonzk.jpg)
+![](https://i.ormos.uk/77/6a/776a659b02d092cd08197dda85bdb60b425a6b1fc7d21336edc3fcebbe0a73ff.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Karl+Kopinski%22]) 
 

@@ -104,17 +104,17 @@ The three Grand Prix, all featuring Modern Constructed, are a check-in one month
 
 The one-two punch of [Eye of Ugin](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) and [Eldrazi Temple](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple) made its power known on the global stage at the Pro Tour, as six Eldrazi decks made their way into the Top 8. The Eldrazi decks have shown no signs of slowing down, and have only continued to evolve. However, some players have looked to cards such as [Worship](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship), [Ensnaring Bridge](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge), and [Blood Moon](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) to hold back the alien force. Will the Eldrazi make their presence unforgettable this weekend, or will they be dethroned by some new strategy? Time will tell.
 
-![](http://media.wizards.com/2016/images/daily/20160303_Melbourne.png)
+![](https://i.ormos.uk/1e/5b/1e5bc993509d980dc006b0529aa868c579430cf36ca028956dccbacf5dff71ee.png)
 
 First to begin will be Grand Prix Melbourne, as Asia and Oceania's best players show what they've got in the two-day Modern main event. Ray "Blisterguy" Walkinshaw will be reporting on the latest happenings from Australia all weekend, so check out the [GP Melbourne coverage page](/en/articles/event-coverage/undated/grand-prix-melbourne-2016) for the latest to emerge!
 
-![](http://media.wizards.com/2016/images/daily/20160303_Bologna.png)
+![](https://i.ormos.uk/4d/0a/4d0a48533080cdd9fc3ff6921ccf91621a5c68ca108bd0b475b50598b68b16da.png)
 
 Up next is Grand Prix Bologna, an event that is sure to delight many since the main event is already sold out of its 2,000 seats! Many of Europe's most passionate Modern players will be traveling to Italy to prove what they've got to bring to the table for their share of the $50,000 prize pool. Who will win?
 
 European coverage team members Tobi Henke and Frank Karsten will be reporting on their findings all weekend, so save the link to the [GP Bologna coverage page](/en/articles/event-coverage/undated/grand-prix-bologna-2016) and check back regularly starting Saturday for articles, decklists, and more!
 
-![](http://media.wizards.com/2016/images/daily/20160303_Detroit.png)
+![](https://i.ormos.uk/a8/8d/a88de1144878e591cb905a7e66eafa32fed79cc7285859911d73bb982d568ae5.png)
 
 And finally, Grand Prix Detroit will round out the triple GP weekend as the last event to finish on Sunday, where North America's Modern players will battle for their shot at the trophy.
 
@@ -126,7 +126,7 @@ You can get the very latest on Detroit by checking out the [GP Detroit coverage 
 
 # February 2016 Player of the Month: Jiachen Tao
 
-![](http://media.wizards.com/2016/images/daily/OP20160303_PTOGW.jpg)
+![](https://i.ormos.uk/65/5b/655b726225db66f3033b9441cf83abd7ee3ca0bfa3481f95e6d7f7754d2c6ed5.jpg)
 
 While No. 1–ranked player Owen Turtenwald made a strong case for himself at Grand Prix Houston—the sole GP of February—by winning his fourth Grand Prix title, ultimately it was not enough to dethrone a Pro Tour Champion from owning the month. Jiachen Tao and Team East West Bowl made quite an impression at [Pro Tour *Oath of the Gatewatch*](/en/articles/event-coverage/undated/pro-tour-oath-of-the-gatewatch) by being one step ahead of ChannelFireball and Face to Face Games on the new Eldrazi technology to emerge from the weekend.
 

@@ -168,7 +168,7 @@ Looking forward to the upcoming weeks, it seems fitting to drift into the past f
 
 Enough intro. There are some cool ideas to show off! Let's get to it.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl209_training_ground.jpg) 
+![](https://i.ormos.uk/fe/e5/fee53b737f660ced3c9964342224ca350c92b41dafc88a13d229a4f4dbc90ae7.jpg)
 
  Training Grounds | Art by [James Ryman](https://web.archive.org/web/20120820000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22james+ryman%22])
 

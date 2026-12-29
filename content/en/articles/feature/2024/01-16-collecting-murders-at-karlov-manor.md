@@ -80,20 +80,20 @@ render_recovery:
 ---
 With a murderous conspiracy gripping Ravnica and its guilds, it's up to you (and the best of the Ravnican Agency of Magicological Investigations) to unravel the mystery before it's too late. This is [*Murders at Karlov Manor*](https://web.archive.org/web/20240116000000/https://magic.wizards.com/en/products/murders-at-karlov-manor), arriving in stores worldwide February 9.
 
-![Murders at Karlov Manor Key Artwork](https://media.wizards.com/2024/images/daily/9ukoMb8DTPSC.jpg)
+![Murders at Karlov Manor Key Artwork](https://i.ormos.uk/2b/04/2b0412839920c0a5d0f655e653f6d5d79c0c98b09165b989b10863c9de94d503.jpg)
 
 ## Murders of Karlov Manor Key Details
 
-![Murders at Karlov Manor Set Logo](https://media.wizards.com/2024/images/daily/en_sdwFHzniZl8V.png)
+![Murders at Karlov Manor Set Logo](https://i.ormos.uk/f4/bc/f4bc56ae975a27c8fe1c652749b13812e08bf6f6bf90fdb29d21f6298a97cdfd.png)
 
-![Murders at Karlov Manor Expansion Symbol](https://media.wizards.com/2024/images/daily/flJ4dnMXakJ8.png)
+![Murders at Karlov Manor Expansion Symbol](https://i.ormos.uk/85/19/851962964ed8e5dcf98050d7d130d567462a9d22bbbf6a681e1733ed3832e762.png)
 
 MKM Expansion Symbol
 
-![Murders at Karlov Manor Commander Expansion Symbol](https://media.wizards.com/2024/images/daily/sLyAD5IVWlQx.png)  
+![Murders at Karlov Manor Commander Expansion Symbol](https://i.ormos.uk/e9/75/e97501ced58ba0ead70cfd6fa7da33f7c5805719bb3f1dc4b25c62f39948d1de.png)\
  MKC Expansion Symbol
 
-![Special Guests Expansion Symbol](https://media.wizards.com/2023/images/daily/mfXfUbpcYYQ.png)  
+![Special Guests Expansion Symbol](https://i.ormos.uk/f6/50/f65068babc2abaf06607a95f0b4e082b0bd0eebd0fb2488e3973543297348899.png)\
  SPG Expansion Symbol
 
 ***Murders at Karlov Manor*** **Set Code**: MKM
@@ -106,7 +106,7 @@ MKM Expansion Symbol
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240116000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/v4ijOqNU_) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240116000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/v4ijOqNU_)
 
 *Murders at Karlov Manor* is available to preorder at [your local game store](https://web.archive.org/web/20240116000000/https://locator.wizards.com/), online at [Amazon](https://gtly.to/v4ijOqNU_), and elsewhere *Magic* products are sold.
 
@@ -249,11 +249,11 @@ Cards from *The List* are direct reprints featuring existing artwork and treatme
 
 ## Play Boosters
 
-![Murders at Karlov Manor Play Booster Display](https://media.wizards.com/2024/images/daily/en_CXzIRxpmXBDV.png)
+![Murders at Karlov Manor Play Booster Display](https://i.ormos.uk/b6/97/b697c7936bcfd97f8f8f6135592023c892fec4cc84dc0441464d8605fbc9f2d5.png)
 
 *Murders at Karlov Manor* Play Booster Display
 
-![Murders at Karlov Manor Play Booster Breakdown](https://media.wizards.com/2024/images/daily/en_Nl3HPBDj7Qk0.jpg)
+![Murders at Karlov Manor Play Booster Breakdown](https://i.ormos.uk/7f/e1/7fe1fcead49c9744f9e3ecce3d6c32d0b9a7cb7cdeeeadf5ac311e058b7181ac.jpg)
 
 Each Play Booster contains 14 *Magic: The Gathering* cards and 1 token/ad card, helper punch-out card, or art card. (There are 49 total art cards, with a regular art card found in 30% of boosters and a foil-stamped signature art card in 5%.)
 
@@ -261,7 +261,7 @@ Many cards, art cards, and other Play Booster elements contain clues for the 13 
 
 Note that the draft archetypes insert found in *Murders at Karlov Manor* Play Booster displays has been updated for clarity, with the latest version displayed here:
 
-![Murders at Karlov Manor Play Booster Insert](https://media.wizards.com/2024/images/daily/en_Uin28NBDywh2.png)
+![Murders at Karlov Manor Play Booster Insert](https://i.ormos.uk/04/44/0444eb274e8a9e9157a501467e690758ba90961bd888962ff5239e8c5d966252.png)
 
 Every Play Booster includes a combination of the following:
 
@@ -296,11 +296,11 @@ Of note, there are some individual cards that have both showcase dossier and Rav
 
 ## Collector Boosters
 
-![Murders at Karlov Manor Collector Booster Display](https://media.wizards.com/2024/images/daily/en_C6zTqHqoMVj5.png)
+![Murders at Karlov Manor Collector Booster Display](https://i.ormos.uk/0d/b5/0db5ba50389145ff498fe3689409c60d350a55c756a3906fbb0e88b5dc8743e8.png)
 
 *Murders at Karlov Manor* Collector Booster Display
 
-![Murders at Karlov Manor Collector Booster Breakdown](https://media.wizards.com/2024/images/daily/en_k98nwjy277yD.jpg)
+![Murders at Karlov Manor Collector Booster Breakdown](https://i.ormos.uk/89/54/895470fabaeb35e44a3130bb8fe82caa8c92652478436a4c15f1badc350085fd.jpg)
 
 A high-profile case slides across your desk. It's your job to catch the city's most notorious cards. Thankfully, an experienced gumshoe like you knows exactly where to look: Collector Boosters. In this line-up, you'll find Collector Booster–exclusive treatments and 10 to 12 traditional foil cards in every booster—the break in the case needed to add these amazing cards to your collection.
 
@@ -353,7 +353,7 @@ Of note, there are some individual cards that have both showcase dossier and Rav
 
 ## Bundle
 
-![Murders at Karlov Manor Bundle](https://media.wizards.com/2024/images/daily/en_gfkhBjx8544V.png)
+![Murders at Karlov Manor Bundle](https://i.ormos.uk/78/c1/78c17a2f589a6a3db7844e4c12d62e3be60c874971e82cffd1e3dfbf864bcfbb.png)
 
 *Murders at Karlov Manor* Bundle
 
@@ -374,13 +374,13 @@ Each *Murders at Karlov Manor* Bundle contains the following:
 
 **Axebane Ferox (Bundle Promo)**
 
-![Bundle Oversized Spindown Life Counter](https://media.wizards.com/2024/images/daily/82nsuDEY2dhy.png)
+![Bundle Oversized Spindown Life Counter](https://i.ormos.uk/0e/bf/0ebfa7bb8a72d39758d962d4b8d48191642e0868a92f7682015455fa75b7e1d6.png)
 
 *Murders at Karlov Manor* Bundle Spindown Life Counter
 
 ## Prerelease Pack
 
-![Murders at Karlov Manor Prerelease Pack](https://media.wizards.com/2024/images/daily/en_YKETHpJzgCiu.png)
+![Murders at Karlov Manor Prerelease Pack](https://i.ormos.uk/5b/0a/5b0a8060a58b12ad95c61383adc8e2c09e7b34e40e08b5ab86d4bdcf36d1cb0e.png)
 
 *Murders at Karlov Manor* Prerelease Pack
 
@@ -411,7 +411,7 @@ Each *Murders at Karlov Manor* Prerelease Pack contains the following:
 
 ## Commander Decks
 
-![Deadly Disguise (Red-Green-White)](https://media.wizards.com/2024/images/daily/en_cpXHO6yoiweV.png)
+![Deadly Disguise (Red-Green-White)](https://i.ormos.uk/87/02/8702fb99f495415c4cfc42ec47f2aa3800667b6718ca8b52ea08adafd9b1f13c.png)
 
 Deadly Disguise (Red-Green-White)
 
@@ -423,7 +423,7 @@ Deadly Disguise (Red-Green-White)
 
 **Kaust, Eyes of the Glade (Foil-Etched Display Commander)**
 
-![Revenant Recon (Blue-Black)](https://media.wizards.com/2024/images/daily/en_QHTvXJ4fOyIz.png)
+![Revenant Recon (Blue-Black)](https://i.ormos.uk/00/b4/00b47aa1d72453d8c926c87991aecb77299528a6c9a7201a09f25229918004ca.png)
 
 Revenant Recon (Blue-Black)
 
@@ -435,7 +435,7 @@ Revenant Recon (Blue-Black)
 
 **Mirko, Obsessive Theorist (Foil-Etched Display Commander)**
 
-![Deep Clue Sea (Green-White-Blue)](https://media.wizards.com/2024/images/daily/en_rdYw4qcxo9TI.png)
+![Deep Clue Sea (Green-White-Blue)](https://i.ormos.uk/33/79/33791ab898c0398bfdb465061d71edb47ea3cfe50ff31ed3d16bd448f8fca92f.png)
 
 Deep Clue Sea (Green-White-Blue)
 
@@ -447,7 +447,7 @@ Deep Clue Sea (Green-White-Blue)
 
 **Morska, Undersea Sleuth (Foil-Etched Display Commander)**
 
-![Blame Game (Red-White)](https://media.wizards.com/2024/images/daily/en_Hleje06ZnsQz.png)
+![Blame Game (Red-White)](https://i.ormos.uk/28/61/28612c221f7c0e945aa627a1736097cfe2efee9b533999111fc09ee39ede5b21.png)
 
 Blame Game (Red-White)
 
@@ -482,25 +482,25 @@ Here are the contents of each deck:
 
 ## *Ravnica: Clue Edition* (*Ravnica: Cluedo Edition*)
 
-![Ravnica: Clue Edition Logo](https://media.wizards.com/2024/images/daily/en_vNsSVM7B4jXa.png)
+![Ravnica: Clue Edition Logo](https://i.ormos.uk/ca/f1/caf1481d24ded13c7a5934001f3d28146ffac0a3b4bff6c9920baa735ae1cc59.png)
 
-![Ravnica: Cluedo Edition Logo](https://media.wizards.com/2024/images/daily/en_dzdx24myodhS.png)
+![Ravnica: Cluedo Edition Logo](https://i.ormos.uk/1a/0d/1a0dfa7f61de81d30ab634c66adfdba3fca4064b8fdf34853f3aab3375eecf51.png)
 
-![Ravnica: Clue Edition (Ravnica: Cluedo Edition) Expansion Symbol](https://media.wizards.com/2024/images/daily/VrATwjqEv0Lv.png)
+![Ravnica: Clue Edition (Ravnica: Cluedo Edition) Expansion Symbol](https://i.ormos.uk/12/3e/123ed4f178962e6c8e1ccc64873f4ac835f0bca345a57286d6368604125afc5d.png)
 
 CLU Expansion Symbol
 
 ***Ravnica: Clue Edition* (*Ravnica: Cluedo Edition*) Set Code**: CLU
 
-![Ravnica: Clue Edition](https://media.wizards.com/2024/images/daily/en_ogBvuUMS9TrE.png)
+![Ravnica: Clue Edition](https://i.ormos.uk/ed/11/ed1177d8f957313036e4f2ee8a9da55efc47d536972c34f93909d853cc94bfe3.png)
 
-![Ravnica: Clue Edition (What's Inside?)](https://media.wizards.com/2024/images/daily/en_rkv7JwSZdS.png)
+![Ravnica: Clue Edition (What's Inside?)](https://i.ormos.uk/36/88/3688f4a6a5ed375a1983a5caa3d47b0bb2238ac69a802e51c8e97e6d1b9c0d5a.png)
 
 *Ravnica: Clue Edition*
 
-![Ravnica: Cluedo Edition](https://media.wizards.com/2024/images/daily/en_9BmPvD3YIf8J.png)
+![Ravnica: Cluedo Edition](https://i.ormos.uk/0d/23/0d239d8e6ad4b34959a83a018fcc4a15cb5ab16393fb510434ecbe64c58bc8a7.png)
 
-![Ravnica: Cluedo Edition (What's Inside?)](https://media.wizards.com/2024/images/daily/en_OugPNRA7iT.png)
+![Ravnica: Cluedo Edition (What's Inside?)](https://i.ormos.uk/3d/90/3d90a1d063a66de4a9c9f103d83ceff6b72632d11b908a9992f9bd748af5eb0d.png)
 
 *Ravnica: Cluedo Edition*
 
@@ -544,43 +544,43 @@ All 21 Evidence cards are also playable *Magic* cards, unique to *Ravnica: Clue 
 
 *Ravnica: Clue Edition* (*Ravnica: Cluedo Edition*) boosters come in ten themes, each with two total variations, representing the ten distinct guilds of Ravnica:
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 Azorius Senate
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 Orzhov Syndicate
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 House Dimir
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 Izzet League
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 Cult of Rakdos
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Golgari Swarm
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Gruul Clans
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 Boros Legion
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 Selesnya Conclave
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 Simic Combine
 

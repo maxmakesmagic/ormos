@@ -70,7 +70,7 @@ render_recovery:
 
 Scott-Vargas was correct. Wilson needs at least 11-4-1 to reach Platinum this season, and with both players sitting at 9-2 going into this round, it looks like he could make it with some solid play. Scott-Vargas on the other hand, was already in the lead for the Hall of Fame spot at the World Championships, but also has an outside shot at Player of the Year if he happens to win the Pro Tour *and* if Owen Turtenwald doesn't do better than 12-4. However, that was beginning to look more like a pipe dream at this point, with Turtenwald sitting at the top of the standings on 10-1.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_r11_wilson.jpg)  
+![](https://i.ormos.uk/b0/40/b040b6e6e883bf30cc0b84bcf88d981b408a5e898a9a8e4d521809e0c3b6c37f.jpg)\
 *Luis Scott-Vargas attempts to "Bant" Jacob Wilson "so hard."*
 
 The "Banting" Scott-Vargas was promising Wilson referred to his Standard deck of choice this weekend, Bant Company, which is largely regarded as The Deck to Beat in Standard right now. Wilson was instead running Black-Green Delirium and would be hoping Scott-Vargas would be unable to leverage his Collected Companies for huge swing turns.
@@ -83,7 +83,7 @@ Wilson tabled a [Nissa, Vastwood Seer](https://web.archive.org/web/2016080600000
 
 That was precisely how Wilson wanted LVS's "CoCos" to go, but when Scott-Vargas again passed the turn back without play it looked like he would be going for another. Unfortunately for Wilson, who also had no play, Scott-Vargas scored a direct hit with his second [Collected Company](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company)—another [Tireless Tracker](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) and a [Selfless Spirit](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit).
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_r11_lsv.jpg)  
+![](https://i.ormos.uk/4c/d9/4cd959db5bc71da112960f81281228f5f5364a1adf128f3a36ab2bc656da86bb.jpg)\
 *Luis Scott-Vargas is in good Company.*
 
 Wilson played his sixth land to bolster his [Sylvan Advocate](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), but Scott-Vargas had a third [Collected Company](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), this time for a pair of [Reflector Mage](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage)s. Wilson could do nothing more than try to trade [Hissing Quagmire](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hissing+Quagmire)s for Scott-Vargas's attackers, but there were more where they came from. Apparently, when Scott-Vargas said he'd Bant Wilson "so hard" he really meant *hard*.

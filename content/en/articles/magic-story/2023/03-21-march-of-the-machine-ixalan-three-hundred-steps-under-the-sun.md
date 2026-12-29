@@ -204,7 +204,7 @@ The emperor stared at Caparocti, then through him, his jaw flexing as he ground 
 
 One by one the commanders and priests rattled off their reports, relaying grim butchers' bills likely already out of date even though they were a day old at most. A dozen towns along the northern barrier reported empty but for writhing masses of fused flesh and metal. A column of deathspitters and their handlers massacred, with only a single squad of survivors left to make it to Pachatupa. A western redoubt reduced to ash and lakes of oil, an iron rose pulsing at its center. Swarms of machine insects buzzing through the jungles. A dozen dead, a hundred dead, a thousand dead, imperial soldiers and civilians alike melded to metal armatures and lashing cables, marching before pale horrors like puppets on strings.
 
-![](https://media.wizards.com/2023/images/daily/J0KTUnnkLJUQ.png)
+![](https://i.ormos.uk/ed/30/ed30a0bf531e06e9e30b9eb25ab26106afa653afd91ffc408f94b0a608ee0778.png)
 
 Art by: [Viktor Titov](https://web.archive.org/web/20230321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Viktor%20Titov%22])
 
@@ -352,7 +352,7 @@ The quetzacama of Huatli's company thrashed against their restraints, breaking f
 
 Ink-black clouds belched from Etali's core, his lungs turned to engines that spat thunderheads from between his ribs. Red lightning rippled up the elder dinosaur's shining, metal spine, pulsing with a heartbeat rhythm, increasing its cadence as Etali reared back to roar, building to a flash that blanketed the plane in a crimson day. His roar forced Huatli's company to their knees, hands over their ears, their own screams downed by Etali's cry.
 
-![](https://media.wizards.com/2023/images/daily/6xsND37qwqY0.png)
+![](https://i.ormos.uk/d6/fa/d6fabf4cb0de2c44b5e2a1f5746a1a2656115793fdd8ec3552227c561acd2c54.png)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20230321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Pancoast%22])
 
@@ -502,7 +502,7 @@ Another river choked the boulevards and plazas: unturned quetzacama, mighty crea
 
 Another roar called Huatli's attention. She turned to look out across the city to see Ghalta standing astride a distant temple, bellowing a challenge to the towering Phyrexians that stalked the city. These giants carried weapons made from living, screaming metal: they fell upon her, their swords singing, and she leapt to meet them, fury against fury. Ghalta pulled one down, bashing aside its sword to close her jaws around its midsection, tearing through its sinew and metal trunk. Another approached from behind, its weapon raised above its cloud-lost head, about to strike, when a geyser of steaming water erupted beneath it. The columnar blast hid a dark shape in its center: Nezahal, the elder of the tides. Nezahal wrapped the giant up from legs to wrists, threading its long, whip-like body around the creature, crushing it under an ocean's worth of pressure. The water fell like rain, and Ghalta and Nezahal tore through the remaining giants.
 
-![](https://media.wizards.com/2023/images/daily/U12pCd8HGqIs.png)
+![](https://i.ormos.uk/9a/36/9a369cbefb4a8b10920a83a88eaa868c079e19b067a27fc1f5d3f94eabd2daaf.png)
 
 Art by: [Zezhou Chen](https://web.archive.org/web/20230321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Zezhou%20Chen%22])
 

@@ -245,7 +245,7 @@ Luckily—and this is truly amazing—at the same time that the largest **Magic*
 
 Grand Prix Quebec City; or, "Boros Reckoner was so last week." 
 
-![](http://media.wizards.com/images/magic/daily/td/td236_quebec_chart.jpg) 
+![](https://i.ormos.uk/73/a3/73a390e7cab38caaa3dced13e26bf42d541ca509737e5228d06dc3e4f59204f5.jpg)
 
   
 
@@ -330,7 +330,7 @@ We see fast green beats that stretch from a displaced Simic (Experiment One as a
 
 But where is Boros Reckoner? 
 
-![](http://media.wizards.com/images/magic/daily/td/td236_missingreckoner.jpg) 
+![](https://i.ormos.uk/5c/cd/5ccd45e3cc6b98da24e75d2a8462e6fac94eeaa93d47eea223063b73b334fed8.jpg)
 
   
 
@@ -947,7 +947,7 @@ Not to be outdone by Quebec City, [Grand Prix Charlotte](/en/events/2013/gpcha13
 
 The tournament, whose winner would also get a free flight and hotel room for the upcoming Grand Prix Miami, gave us even more looks to the viable decks of Standard after Pro Tour *Gatecrash*. 
 
-![](http://media.wizards.com/images/magic/daily/td/td236_scg_chart_2.jpg) 
+![](https://i.ormos.uk/6d/31/6d319e72ad6e02c15744a1fdd4529a21d53147b82ab59adf3d58ff57d8eb507d.jpg)
 
   
 

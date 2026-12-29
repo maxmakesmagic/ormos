@@ -96,7 +96,7 @@ Remember that once you're allowed to look at a card in exile, you can continue t
 
 Subsequent rules were renumbered.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ-Evolving-Wilds.jpg)
+![](https://i.ormos.uk/03/46/0346e562b8cf796d4d70aad0f88f3eeefa64faacba1603060c2bf959fc441307.jpg)
 
 [Evolving Wilds](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) | Art by [Izzy](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Izzy%22%5D)
 

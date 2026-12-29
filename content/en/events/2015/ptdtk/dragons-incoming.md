@@ -67,14 +67,14 @@ In any case, the question did seem like an appropriate starting point for a disc
 
 I was able to talk to Platinum pro Patrick Dickmann, apparently the driving force behind Revolution's ten-Dragon Jeskai deck. Naturally, he didn't find the estimate of 40 Dragons in the Top 8 to be an outrageous claim, and he was practically swooning over several of the new ones, particularly [Dragonlord Ojutai](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai).
 
-![](http://media.wizards.com/2015/events/ptdtk/ptdtk_dickmann.jpg)  
+![](https://i.ormos.uk/e2/10/e2101f6f6ad800d434a48aa584c9d4824c05325dce2d8327ed2895c6b258820a.jpg)\
 *As one of the champions of Dragons on his team, Platinum pro Patrick Dickmann had no qualms in expecting to see many on Sunday.* 
 
 "Ojutai is insanely strong," he said. "If you connect with it once—and between hexproof, [Silumgar's Scorn](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn), and [Stubborn Denial](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial), you usually do—victory is almost guaranteed." Of course, the presence of Dragons can be felt even when none actually sit on the battlefield. "With so many in the deck, [Silumgar's Scorn](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn) is a full [Counterspell](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) most of the time," said Dickmann. "And [Counterspell](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) is quite good, I hear."
 
 Another player whose opinion on the topic we obviously needed was Brian Kibler, veteran of five Pro Tour Top 8s, member of the Hall of Fame, and known as "the Dragonmaster" ever since he rode [Rith, the Awakener](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%2C+the+Awakener) all the way to the Top 8 at Pro Tour Chicago back in 2000.
 
-![](http://media.wizards.com/2015/events/ptdtk/ptdtk_kibler.jpg)  
+![](https://i.ormos.uk/5b/4a/5b4af7dc4dad04ce7a4fc2fde5d3099a5527aeb67b6274f2641b4137d4e5ef66.jpg)\
 *It's borderline criminal to not include Brian "The Dragonmaster" Kibler in a discussion about Dragons in Magic.* 
 
 What was the Dragonmaster's Dragon estimate? After short deliberation, Kibler went with 30. And how many can be found in his own deck?

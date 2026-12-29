@@ -57,7 +57,7 @@ Several interesting decks have stood out among the usual suspects here in Prague
 
 The deck has a Jund-ish shell that allows it to play a control role against decks like Affinity, that aren't that well suited for the late game. Against those kind of decks the combo isn't even always necessary, according to Peres Llimos.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/llimos.jpg)
+![](https://i.ormos.uk/46/73/467365ac60a8ad6fa1c65b52148fb78266dcb14005b841f672b6f01811b7f43c.jpg)
 
   
 *Spaniard Pere Llimos* 

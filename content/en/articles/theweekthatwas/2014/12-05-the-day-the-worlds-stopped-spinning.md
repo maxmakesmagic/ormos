@@ -258,4 +258,4 @@ Should Chapin manage to get past Kentaro Yamamoto in the semifinals, he could fa
 
 …as soon as we are all done "sightseeing".
 
-![](http://media.wizards.com/2014/images/daily/twtw20141205_sightseeing.jpg)
+![](https://i.ormos.uk/be/96/be960f1b98c8e934456a81abc53a95dec53e2a234474521d7c479130c5f16d51.jpg)

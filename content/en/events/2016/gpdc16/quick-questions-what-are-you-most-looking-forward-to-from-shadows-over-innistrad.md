@@ -56,36 +56,36 @@ With the *Shadows over Innistrad* previews coming in by the day, discussion of t
 
 **Kenji Egashira**
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq3_kenji.jpg)
+![](https://i.ormos.uk/e7/a3/e7a38c0c49140a1a5db463d4fe4701b773700fc1eaa05674e1acae0296fa93da.jpg)
 
 “I'm more into the storyline of this set. The last story really made things interesting, and the next few weeks we're going to have some sweet stories finding out what's going on with Avacyn and Innistrad.”
 
 **Jake Mondello**
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq3_mondello.jpg)
+![](https://i.ormos.uk/4a/bf/4abf356c822557ef61f4d70ae615d78aa2501e11555b3167a0f21789ede57df3.jpg)
 
 “Lightning Axe. Madness is sweet, and Axe kills everything.”
 
 **Jacob Wilson**
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq3_wilson.jpg)
+![](https://i.ormos.uk/71/5f/715f752e8e8613330a5da1b858479bcdfa5bdd2934086c423377479f020fdce0.jpg)
 
 “Declaration in Stone, the new [Maelstrom Pulse](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) for creatures. They get to investigate for every creature, but I think it's still very good.”
 
 **Jon Stern**
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq3_stern.jpg)
+![](https://i.ormos.uk/77/11/7711cfc257cf474427b002e5edcafd4f60408042244874543a3d6d93892d8918.jpg)
 
 “I like Relentless Dead. I think it's going to be a really powerful card.”
 
 **Oliver Tiu**
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq3_oliver.jpg)
+![](https://i.ormos.uk/3f/16/3f1634ba8a9ccc66f4ecf4d1938f9e1279e629fbab679d303fae2ddf7d1a2243.jpg)
 
 “I'm looking forward to the flip cards coming back. I really liked playing with them, and I liked what they did to the draft, which was to make it much more interesting.”
 
 **Paulo Vitor Damo Da Rosa**
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq3_pvdd.jpg)
+![](https://i.ormos.uk/10/4a/104a18154611b1e8455a9b1e508d96a10e0a8778d167952041348a5f4f5538cc.jpg)
 
 “Really, I'm looking forward to [Siege Rhino](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and [Rally the Ancestors](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) rotating out. I like new formats and thinning the ice in Standard, so it will be fun.”

@@ -58,7 +58,7 @@ The play in reference was tied to Hall of Famer Olle Råde's match against defen
 
 While Råde certainly won the game where his [Dack Fayden](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dack+Fayden) stole Dam's [Wurmcoil Engine](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine), he was unable to win the match. Dam's deck, Frobots Workshop, is capable of powering out some very potent lockdown tools—some of which double as hard-hitting creatures—very quickly thanks to his artifact suite and his powerhouse land [Mishra's Workshop](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop).
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday1_dam.jpg)  
+![](https://i.ormos.uk/32/48/324874a19c3f2d2d0752d743dc6ac83d83eb850e7328d29c6a24d28ee5765ab9.jpg)\
 *Lars Dam's Frobot Workshops—a [Mishra's Workshop](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) deck featuring [Arcbound Ravager](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)—was able to win the match despite losing a game where his [Wurmcoil Engine](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) was stolen by the greatest thief in the multiverse.*
 
 The top players going into the third round of Vintage represented a spread of archetypes. Dam had a chance to face his Round 2 opponent again in a way, as his Round 3 matchup pitted him against Magnus Lantto, Olle Råde's testing partner, who was playing the same 75 cards as Råde.
@@ -69,12 +69,12 @@ However, while Dam's Frobots Workshop deck served him well, he could not repeat 
 
 Meanwhile, the other 2-0 players faced off in the feature match area. Aleksa Telarov, 2014 World *Magic* Cup Top 8 competitor, brought a traditional Delver deck with him to the Vintage portion of this event. His opponent, Jasper De Jong, had a much slower but brutally efficient Mentor Control deck, sporting multiple forms of removal, card draw, and two copies of his primary win condition: [Monastery Mentor](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor).
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday1_telarov.jpg)  
+![](https://i.ormos.uk/af/33/af3377c850f70b18a06e8020c98772a6527ee035d89cfe37d9d9a3f1b8664d27.jpg)\
 *Aleksa Telarov, the competitor with the most matches played in this field at over 17,000 logged, brought Delver with him for the Vintage portion of this weekend.*
 
 Game 1 was a lengthy ordeal. Despite De Jong's stabilized battlefield featuring a [Dack Fayden](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dack+Fayden) that refused to leave the board, and with him holding a grip of cards, both of his [Monastery Mentor](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor)s were hiding in the bottom cards of his deck. Eventually however, he found one and fired off a couple of noncreature cards to lock down the game.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday1_dejong.jpg)  
+![](https://i.ormos.uk/26/0b/260bf4877f0c9a4b4abc8225e935086f2f13bfccdb95de03784b9a432c1833fb.jpg)\
 *Jasper De Jong's Mentor Control deck was light on win conditions, but you really don't need many noncreature spells with a [Monastery Mentor](https://web.archive.org/web/20150515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) in play to ensure that a game is locked up.*
 
 While Telarov was able to even the game count in Game 2, De Jong's deck was too much and he cemented himself as the second 3-0 player after dispatching Telarov in Game 3.

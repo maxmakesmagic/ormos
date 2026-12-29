@@ -236,7 +236,7 @@ Or, in other words, you *won*.
 
 Now, what do we do with our newfound power? While you can make your own decision about how to handle this, I'm going to utilize my all-time favorite Commander: Rhys the Redeemed. Rhys the Redeemed makes tokens, and I've shared a deck for him before. Now, I get to go digging for more all over again. Here are several modules of effects that I pieced together for him.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf155_rhys.jpg) 
+![](https://i.ormos.uk/17/2a/172a210b8bfce0adc9a10dd348da41f7fec1df4bc5fc0d6cd9fc9b68f3df4ed5.jpg)
 
   
 

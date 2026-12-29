@@ -69,7 +69,7 @@ It's a new year, which means it's time for a journey to find yourself...and mayb
 
 ![](https://i.ormos.uk/71/69/7169017fead03d4a040e60d5d4031aeffbe6db5181981bc4f17cab539260e7fd.png)
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_DpA9wFU4aU.jpg)
+![](https://i.ormos.uk/ff/50/ff50d99a166a5b91624c15700e653af6b88d7cbe792cad4174faefdb77ceb391.jpg)
 
 Nissa's Pilgrimage Promo | Art by [Christine Choi](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 
@@ -79,7 +79,7 @@ Would you like to pit your will against that of an Eldrazi? Apparently Jace woul
 
 ![](http://media.wizards.com/2015/images/daily/HLrOewcjMs.png)
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_HLrOewcjMs.jpg)
+![](https://i.ormos.uk/b7/fe/b7feea8c3cc92a52b647bf1b997120cc15770b9ca915e7aabc7bcecb6bad0440.jpg)
 
 Clash of Wills Promo | Art by [Anna Steinbauer](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 
@@ -89,7 +89,7 @@ Zada smash! Get the smashiest of artifact-destruction spells and march all over 
 
 ![](http://media.wizards.com/2015/ogw_239nCi30ks3/en_140OtAEyOJ.png)
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/ktQd9kI1pA.jpg)
+![](https://i.ormos.uk/04/22/04221bc2eff386c2d8b895090cb371ef980864274ea00019d8b27ae0a926bb5f.jpg)
 
 Smash to Smithereens Promo | Art by Darek Zabrocki
 

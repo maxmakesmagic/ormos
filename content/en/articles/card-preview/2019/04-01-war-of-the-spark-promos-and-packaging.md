@@ -94,10 +94,10 @@ The story of *War of the Spark* centers around Planeswalkers, and local stores c
 
 Now you've seen all the promos, so there's only one big reveal left—the packaging!
 
-![Packaging](https://media.wizards.com/2019/images/daily/Lc2T0hzdHJ.png)
+![Packaging](https://i.ormos.uk/5b/a9/5ba9058421bf815b38852f434d3b86c47647241a1101246867be508fc830a6c9.png)
 
-![Packaging](https://media.wizards.com/2019/images/daily/gsIdFKkTri.png)![Packaging](https://media.wizards.com/2019/images/daily/Vd10qJl5S8.png)![Packaging](https://media.wizards.com/2019/images/daily/QxEnQg3Svi.png)
+![Packaging](https://i.ormos.uk/0d/f7/0df747d254f16b989900457b2aaade9bd2630aebf473b8f4e43926af4e484c29.png)![Packaging](https://i.ormos.uk/d1/5f/d15fa2ae0d2d559f7fad305dde1180c108dd56e9fb37e1bacd0617dd25a1a155.png)![Packaging](https://i.ormos.uk/ea/4b/ea4b8add73393c19df29d107de40dc5eafc3163400243c8a739e0312dc1b1170.png)
 
-![Packaging](https://media.wizards.com/2019/images/daily/x3J6LEpOtT.png)![Packaging](https://media.wizards.com/2019/images/daily/YLMXbYFVV4.png)
+![Packaging](https://i.ormos.uk/6e/2b/6e2b72c4c310b4038ec9008f52f6b749f9e7bb5fa961da383ea1e602bb630e78.png)![Packaging](https://i.ormos.uk/22/ac/22acdbea8f77885c3b93789fce6ee56a8333b13d73da5c599df401b28e27bbc8.png)
 
-![Packaging](https://media.wizards.com/2019/images/daily/sy1Dzcxnr4.png)
+![Packaging](https://i.ormos.uk/b2/48/b248ce15f6d90fae5be6726597cc0b8bf93b791ed2260149140fa6dadee4b4c6.png)

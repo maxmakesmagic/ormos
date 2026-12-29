@@ -99,7 +99,7 @@ A risky, dangerous dungeon that promises great power? The Tomb of Annihilation, 
 
 An extra-long dungeon, for those who are in to venture for the long haul? Undermountain, as vast as they come.
 
-![You Find a Cursed Idol](https://media.wizards.com/2021/images/daily/c4rd4r7_lIezaZ2gfv.jpg)
+![You Find a Cursed Idol](https://i.ormos.uk/5b/26/5b26842a9b18d894ff4aee6f18357943f2551d3f4b73f817f900f387c265247a.jpg)
 
 You Find a Cursed Idol | Art by: [Sidharth Chaturvedi](https://web.archive.org/web/20210630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sidharth%20Chaturvedi%22%5D)
 

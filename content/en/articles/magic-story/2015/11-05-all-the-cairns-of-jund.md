@@ -86,7 +86,7 @@ render_recovery: []
 
 The acrid smell of sulfur burned at her nostrils. Underfoot, sharp, dry grass bristled against her well-worn boots as a hot blast of wind swept across the valley. *Savage. Instinct. Fire*. The words flickered across her mind as she scanned the horizon, taking in the untamed vistas that made up Jund. The wild pulse of the land thundered through everything here. It rumbled beneath the hooves of massive beasts with tough hides and sharpened tusks. It echoed in the roaring of distant dragons. It reverberated in the rumbling of volcanic peaks threatening eruption—and on more than one occasion in her memory, they'd made good on that threat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ALA_Savage-Lands.jpg)
+![](https://i.ormos.uk/4a/00/4a004aa3ca05a1e49d844d47cce686b3c5cac1de6514038384731e3554d412ff.jpg)
 
 [Savage Lands](https://web.archive.org/web/20151105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Lands) | Art by [Vance Kovaks](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vance+Kovacs%22%5d)
 
@@ -166,7 +166,7 @@ She spoke again, her voice gaining strength, her hands shaping into intuitive ge
 
 *The elemental reared back, its aurochs-sized forearms stretched wide, and its gaping mouth yawned open, letting lose a primal roar. It smashed its forelimbs down, sending shockwaves rumbling through the ground as its lightning eyes gazed down at her—small, frail, insignificant.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_ALA_Rockslide-Elemental.jpg)
+![](https://i.ormos.uk/f6/ae/f6ae5339a0caf2e56999bd09c35295bf7fbaeef3bfe061c980cb2aeba6a6c149.jpg)
 
 [Rockslide Elemental](https://web.archive.org/web/20151105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rockslide+Elemental) | Art by [Joshua Hagler](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joshua+Hagler%22%5d)
 
@@ -194,7 +194,7 @@ That was about to change.
 
 The first warrior was dead before he knew what happened. Green fire erupted from his chest, burning fierce and hot. Within seconds, his entire body ignited, collapsing in a heap before a scream could escape his lips. The second warrior let out a yell, leaping back and drawing his blade, eyes desperately searching for an enemy. Instead, he found a bone dagger piercing his chest. She leaned into the blade and against his back as she pressed it further through his sternum.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ALA_Jund-Battlemage.jpg)
+![](https://i.ormos.uk/6a/81/6a81ee360a704482702b9b4c8dbdc2e42dddf3b780e443e5f3a996deac67f6d6.jpg)
 
 [Jund Battlemage](https://web.archive.org/web/20151105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Battlemage) | Art by [Vance Kovacs](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vance+Kovacs%22%5d)
 
@@ -236,7 +236,7 @@ She watched for a moment, amused, then gazed back at the last warrior. The green
 
 She reached a hand out and called to the magic in her veins. The experience from crafting of the weapon that morning, along with the blood bonds she cast now, made animating the skeleton easy in comparison. She wouldn't even need any physical viscera for this spell.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ARB_Terminate.jpg)
+![](https://i.ormos.uk/f2/37/f237c8468bb66b843a9297129522e727aa6ece80e9ade39fcfa7e039f4883c21.jpg)
 
 [Terminate](https://web.archive.org/web/20151105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) | Art by [Wayne Reynolds](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wayne+Reynolds%22%5d)
 
@@ -300,7 +300,7 @@ You are not weak.
 
 *The flames flared down and the silhouette of a girl emerged, hidden behind sheets of green fire. The Circle saw hands raise—and fire danced out in a jet at the elemental. Some shaman would claim later they saw the flames flicker into the shape of skulls as it barreled through the air, catching the avalanche elemental in its tracks.*
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_rPv16hWLgt.jpg)
+![](https://i.ormos.uk/a1/0e/a10eaf5dcab12306c434fe5305c6dd1cc47e5b10a8988ded887e0e0af45920ad.jpg)
 
 Meren of Clan Nel Toth | Art by [Mark Winters](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Winters%22%5d)
 
@@ -320,7 +320,7 @@ Focus. FOCUS. Open your eyes.
 
 *Two shamans of the Circle stood over her, eyes hard and staring, their staves pointed at her. Behind them, she could see the blurry outlines of others engaged in heated argument. Their words still sounded muffled, a garbled mash of syllables. She willed her brain to separate out the words, shaking her head to try and clear some of the haze of the Dreamfire Draught.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_CFX_Corrupted-Roots.jpg)
+![](https://i.ormos.uk/24/28/2428e3b12204b8ff2ac0195cc75fbd86dca6f201288866d5952948bc95d2f8fb.jpg)
 
 [Corrupted Roots](https://web.archive.org/web/20151105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupted+Roots) | Art by [Mark Hyzer](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Hyzer%22%5d)
 
@@ -436,7 +436,7 @@ Jund was too noisy. The ever-present pulse, the beat she worked so hard to hear 
 
 Her march was slow. It took her years of searching, but eventually, whispers of strange patches of deadlands began to reach her—places where entropic death gales replaced hot Jundian winds and where no beasts could survive. Places where corpses somehow walked again, climbing out of tar pits and crawling from the depths of swamps. The first time she found such a place—a squat little patch of swamp where the ground itself was somehow more like decaying flesh than natural soil—she knew she had found her anchor. There, in that alien blemish intruding on her world, was the familiar darkness, a brief respite of silence among the clamorous din of Jund. Her spells flourished there, and she sought out more places like that one, larger patches of dead earth, places where demons replaced dragons as lords of the realm.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ALA_Grixis-Panorama.jpg)
+![](https://i.ormos.uk/30/cd/30cd9d45c908341bff9be123a09147efe40ce4e385f1e3a41b9ff2a4898ecdf1.jpg)
 
 [Grixis Panorama](https://web.archive.org/web/20151105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis+Panorama) | Art by [Nils Hamm](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 
@@ -454,7 +454,7 @@ She needn't have worried.
 
 Three massive torrents of fire swept across her growing ranks, melting flesh and bone alike. She shielded her eyes, at the same time enshrouding herself in protective shadow, and willed the Borrowed to stand again.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ALA_Skeletonize.jpg)
+![](https://i.ormos.uk/82/d5/82d581b08bcf42439f62e4d74ffe4075d5d9e66d270d4068fce053ee82a63890.jpg)
 
 [Skeletonize](https://web.archive.org/web/20151105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletonize) | Art by [Karl Kopinski](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -472,7 +472,7 @@ Kael raised his hands to cast, but she was faster. Two screaming skulls made of 
 
 The bear swung a massive paw at her while the thrinax tried to clamp onto her legs. She ducked out of the way of the first assault, but powerful jaws managed to ensnare her calf, sharp teeth tearing into her flesh, and she cried out in pain.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CFX_Scarland-Thinax.jpg)
+![](https://i.ormos.uk/c2/06/c2067c29cf1814d7deb76f19f360eaa9d547442df6a461128eb2e1e978e04095.jpg)
 
 [Scarland Thrinax](https://web.archive.org/web/20151105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scarland+Thrinax) | Art by [Daarken](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -508,7 +508,7 @@ With a sudden gesture, she tore the sparks of life from the two Borrowed. She th
 
 "Strike, *Skaal Kesh.*"
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_rOZ15npp3l.jpg)
+![](https://i.ormos.uk/ff/55/ff556f81cfb1f9948f9400b081930a9018fabb655e43923ed43544d7bc38baef.jpg)
 
 Art by [Mark Winters](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Winters%22%5d)
 

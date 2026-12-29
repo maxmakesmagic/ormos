@@ -56,7 +56,7 @@ Grand Prix New Jersey was the swan song of *Ixalan*. Though the tribes we love w
 
 # Born to Run: Eric Severson Continues His Day Two Closings
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17-Severson.jpg)
+![](https://i.ormos.uk/b8/35/b835d89ba7860faccafe603a08bd5be34ee18dd9b70a4a8cd77747a44785528b.jpg)
 
 Team MassDrop West member, Californian Eric Severson is no slouch. With five Top 8s under his belt, he's certainly been around the block. But it doesn't always come easy for him in the final rounds.
 
@@ -68,7 +68,7 @@ Severson has 9-0 Day One's out the wazoo—this weekend made four—but each tim
 
 But he's always shown the will to improve and push through. Though he didn't get to the Top 8 this weekend, he finished 10th. "Only slightly behind my expected wins in Day Two against reasonable opponents," Severson said. He was in the feature match area all day, and after a rocky 1-3 start, he bounced back to finish two slots out of the spotlight. He stuck to it, preserved, and earned himself a great finish.
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17-Severson-playing.jpg)
+![](https://i.ormos.uk/98/b8/98b8caaa9b1383ddbf32efeb9cb5cab5145d4f619edd37149b0cffae7247787b.jpg)
 
 Severson's come a long way from the days nearly two years ago when he snapped his six Grand Prix Top 8–win-and-in loss streak in Vancouver 2016. Even though he's finishing up graduate school and getting married this year, he's turning in consistent results in almost every Grand Prix ... even if it's a bumpy ride getting there.
 
@@ -78,7 +78,7 @@ Floral Park, New York native Nicholas Mohammed was not the likeliest of candidat
 
 But Mohammed had an ace up his sleeve—he had begun forcing Vampires in *Ixalan* Limited on *Magic Online*, and he got quite good at it. So good, in fact, that he won his last *six* competitive queues in a row leading into the event!
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_T8-Mohammed.jpg)
+![](https://i.ormos.uk/4f/84/4f843f65d459a4266bbad650fbc5b1dff0831ceff46e26a9ecbc8725d267dbb4.jpg)
 
 He knew what he was doing in the format, and this weekend he executed it almost to perfection. By the third time he was called to the camera, for a Round 15 win-and-in, Mohammed was like an old salt, he sauntered up and rolled into the Top 8 like he was born for it.
 
@@ -90,17 +90,17 @@ There were some funny coincidences over the weekend that harkened back to the Gr
 
 After the first day, both Eric Severson and sixteenth-ranked Mike Sigrist had run back the same 9-0s they had at New York 2016. And this was only Sigrist's second 9-0. Additionally, Sigrist's wife Heather isn't often seen at events, but she came to both GPs. "I rarely lose when she's in the room," Sigrist said.
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17-Heather-and-Mike.jpg)
+![](https://i.ormos.uk/e9/d8/e9d8c114c1a7772ceb535926dfc3ee67cd047332d4d0a47998cdf03f85416d42.jpg)
 
 But in a much bigger repeat moment, both Sigrist and former Player of the Year, first-ranked Seth "Didn't I Just Win a Pro Tour?" Manfield finished in the Top 8. This wasn't just a repeat of New York, but also Pro Tour *Ixalan* just a short time ago!
 
-![](https://media.wizards.com/2017/events/gpnj17-2/XLN-Group.jpg)
+![](https://i.ormos.uk/e8/fd/e8fd4841cd32792f3b5c2b347bb99faede54c1993cba396bd3a18c464255c95e.jpg)
 
 I know what you're saying: "Doesn't Seth Top 8 *every* GP?" And, yes, he does. But still, even with two skilled *Magic* players—and one of them being Seth "Perennial #1" Manfield—the chances of that happening are quite slim. This is the only Grand Prix Top 8 they shared, despite having many to their names.
 
 And in yet another coincidence, Seth "Can We Invent a Ranking Better than #1?" Manfield was also the top-ranked player when, going into the finals of New York, just like here in New Jersey.
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpny16_trophy_screenshot.jpg)
+![](https://i.ormos.uk/56/f8/56f89fa3f462cecdf98a02a955db37f8365242d9aa752a25d6cf49deb4001e4e.jpg)
 
 It was déjà vu all over again.
 
@@ -124,7 +124,7 @@ As far as getting ready to judge an event like this, Featherer said, "I read the
 
 Featherer said, "Best question so far today was 'If I use [Phoebe, Head of S.N.E.A.K.](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phoebe%2C+Head+of+S.N.E.A.K.) to steal the text from [Knight of the Widget](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Widget), does it die?'" The call from the floor was yes it does.
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17-Dr-Judge.jpg)
+![](https://i.ormos.uk/0c/73/0c7326d468f33458d4d7115848de8444f4a05c3fe0e2e3e07c58d37a4710e179.jpg)
 
 But tons of other things come up. I heard tell of a [Skull Saucer](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skull+Saucer) requiring a head to be on the table, but a [Slaying Mantis](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaying+Mantis) requiring a distance of three feet. The outstretched arms of the player weren't the required distance, so he had to choose between the Saucer or the Slayer.
 
@@ -144,13 +144,13 @@ Reminiscent of his crazy-pants antics during the *Theros* block drafts (sometime
 
 Though fourteen lands is not *totally* unheard of in this format, watching Gerard slowly tick his land count down could be a portent—if *Ixalan* Draft had any more Grand Prix ahead. Fabiano won Grand Prix Montreal with a Red-White deck with a more traditional land number, then just started cutting in future drafts.
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17-Gerard-Fabiano-Close-Up.jpg)
+![](https://i.ormos.uk/c5/1d/c51d6739f5d29ae25cd8c3c9a1e94e0099e4c3cc84ba0313b5e481fa737c1438.jpg)
 
 This first-Draft 3-0 was particularly important to Gerard, as he started the tournament at 3-2. After Round 5 he didn't drop a match until the Top 8. He slowly marched up the rankings each round, thanks to that great rallying win streak. And the last time he was on a 3-2 heater like this, he won Grand Prix Baltimore in 2015.
 
 Though his dreams ended in the semifinals, losing to  first-ranked Seth "Somebody, Please Help Me, I Just Can't Lose at *Magic*! Why Won't Anyone Help Me?! Please. Somebody." Manfield, Gerard did it his way: with a 15-land Red-White deck.
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17-Gerard-Fabiano-portrait.jpg)
+![](https://i.ormos.uk/52/38/52381c930e6505f33dd3e9d6cae837267983464909d962a28a7fa9a70c7f98de.jpg)
 
 # I'm On Fire: Canadian National Champion Kale Thompson Defies the Odds
 
@@ -166,7 +166,7 @@ Then came Kale. Kale Thompson's had a heck of a *Magic* year. After becoming Can
 
 ...he's now a Grand Prix champion too! (Oh, it's a heck of a non-*Magic* year too, as he's celebrated his first anniversary.)
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_Kale.jpg)
+![](https://i.ormos.uk/88/39/8839a6fea1a182554ab4ca9676f2b2678085cf1d1dc4ab99fc10e75ec975c30a.jpg)
 
 Combined with Grand Prix Singapore also this weekend, that makes two National Champions who've translated that success to the circuit.
 

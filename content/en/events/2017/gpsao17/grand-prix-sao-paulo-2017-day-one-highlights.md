@@ -65,14 +65,14 @@ Exactly 1,200 players from around the Latin America Geo-Region gathered in São 
 
 Never had someone been such a dominant force in all of South America. Going to the World Championship at the tender age of 14, 1st-ranked Paulo Vitor Damo da Rosa displayed early signs of promise and talent. To transform into a household name was unsurprising for a man of his stature. Give and take, Damo da Rosa's career spanned around 15 years and he showed no signs of slowing down.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_PVPTHOU.jpg)  
+![](https://i.ormos.uk/62/61/6261726e1b500051b1c449c420ae7330a6affd68d9a8319f60b47bbac35af1a5.jpg)\
 *1st-ranked Paulo Vitor Damo da Rosa at Pro Tour* Hour of Devastation
 
 You might think that Damo da Rosa had already done it all when he was elected into the [Pro Tour Hall of Fame in 2012](/en/articles/event-coverage/undated/paulo-vitor-damo-da-rosa-hall-of-fame-top-players) , but he continued to dazzle the world by winning both [Pro Tour *Hour of Devastation*](/en/articles/event-coverage/undated/pro-tour-hour-of-devastation) and 2016 - 17 Player of the Year titles on the same weekend. Up till last month, no South American player had ever claimed the Player of the Year title and Damo da Rosa's victory also made him the tenth person to win multiple Pro Tours. Never had the debate of whether he might be the second player been so heated. Going up to twelve Pro Tour Top 8s, he surpassed Kai Budde in terms of number of Pro Tour Top 8s, while he trailed Jon Finkel by four. To be even part of this well-natured controversy was simply a testament and affirmation of Damo da Rosa's long list of accomplishments.
 
 Let it be known that Damo da Rosa's path to *Magic* mastery took the total effort of his heart, mind, and soul working together in tandem. You have to realise that the road to success and the road to failure are almost exactly the same but it is important to understand that success comes after failure. Down to the wire, Damo da Rosa had only victory in his mind. Never for a second did he think of giving up, not even when he faced lethal damage in elimination rounds at Kyoto.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_PV1.jpg)  
+![](https://i.ormos.uk/7f/6f/7f6f51ccb1d2527330445245313d0bb36e220243fbf30de37a76f5df63701921.jpg)\
 *Damo da Rosa kicked off the 2017 - 18 season with a 7-2 start in Day One.*
 
 Going forward, Damo da Rosa had big goals for the upcoming season. To prepare for the upcoming *World Magic Cup* and the *World Championship*, his work began today at Grand Prix Sao Paulo where he got in some practice for Modern, while trying his very best to defend his victory from Grand Prix Sao Paulo 2015. Run for the money, at the very least.
@@ -91,7 +91,7 @@ Owning your own Momir Basic "Cube" is not difficult, and it can begin from a for
 
 The point is, the Brazilians are having fun and we don't think you should be missing out!
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_MomirBasic2.jpg)
+![](https://i.ormos.uk/dc/5f/dc5f9f65a851f20b2c8c23c9a190702b84bb7292dc5c76df3f17ff3589417dcf.jpg)
 
 # Bring Your Ladies (And Your Babies)!
 
@@ -99,14 +99,14 @@ When it comes to games, it has traditionally been the men's playground. However,
 
 However, if anything, the truth is... gamer boys - in general - enjoy having gamer girls around them. It may not always be as obvious as the elephant in the room but the modern generation of *Magic* players are embracing the influx of ladies.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_Cosplay.jpg)  
+![](https://i.ormos.uk/14/ae/14ae99dfcd2715f71d2e2f7bd913c2a0c0d3b989d29b5c789b3cefa989d0d507.jpg)\
 *[Delver of Secrets](https://web.archive.org/web/20170812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) working his charm on two Lilianas.*
 
 On August 3, Brian David-Marshall [shared the story](/en/articles/organized-play/2017/08-03-pro-tour-hour-of-devastation-first-timers) of Tina Dahl's first-time experience at the Pro Tour. Together with Pro Tour Dragons of Tarkir Champion Martin Dang (her boyfriend), they headed for the Grand Prix and Pro Tour in Kyoto, followed by a two-week traverse around Japan.
 
 Due to the Pro Tour's exclusivity, there will be millions of players who will never get this opportunity, men and women included. If you think girls can't compete at the highest level of *Magic*, I implore you to think twice. Thrice, actually. There were three female competitors at Pro Tour *Hour of Devastation*.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_DeToraBartholdi.jpg)  
+![](https://i.ormos.uk/d4/6f/d46f5cce1d8abe27172fbdbe977c3d0f1ac5c43328b86c00e012a287baaa621e.jpg)\
 *Melissa DeTora and Maria Bartholdi making Magic history.*
 
 Also, at [Grand Prix Minneapolis](/en/articles/event-coverage/undated/grand-prix-minneapolis-2017) 2017 last week, *Magic* history was made when Melissa DeTora was paired with Maria Bartholdi in the booth, making it the first time two women were paired together in both coverage commentator slots, as described in Michael Major's [article](/en/articles/play-design/2017/08-11-building-the-best-sandbox) published only yesterday.
@@ -115,24 +115,24 @@ With the rapid rise of technology and accessibility to games, just as many femal
 
 Taking the example of Meggie Fornazari, she had been playing *Magic* for a long time and was not much less of a *Magic* enthusiast than you are. Currently in the process of completing her doctorate in Translation, she found some time to dress up as [Liliana Vess](https://web.archive.org/web/20170812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) and even took part in a Two-Headed Giant tournament with her husband, Volnei.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_Meggie1.jpg)
+![](https://i.ormos.uk/d9/da/d9dac309834c7c8951fe2b63548d650aaab9659f0efb64390bd61e2a1a361006.jpg)
 
 I believe many will agree that this experience or special bond is an enviable one, to be able to share *Magic: The Gathering* with your significant other and/or loved ones. Luiz Michielli, one of the tournament organisers this weekend, further demonstrated just how blissful it is to not only be surrounded by *Magic*, but also friends and family.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_LuizMichielliFamily1.jpg)
+![](https://i.ormos.uk/a0/65/a0657a248fb40ffd919d19cadc4ac3c0b0a2382bed115a78d85b89e06b38bee1.jpg)
 
 In the world of *Magic*, we talk about *Magic* cards, mechanics, artwork, and its accompanying pop culture as though we talk about everyday topics, such as TV, food, or the news. We even have our own memes, inside jokes, and a celebrity grapevine. While I cannot guarantee that there are no bad apples in any given community, the point is we do have a zero tolerance policy on unsporting conduct and/or harassment, which means that every *Magic* tournament should be a safe haven for anyone. Regardless of gender, we should treat our opponent just like any other respectable Magic player. We may have beat around the bush a little, but these little stories deliver a common message.
 
 It honestly doesn't matter if you're a good player, or a bad player, or a boy, or a girl. What's most important is that we're all good people who speak the same language and can truly appreciate a good [Diabolic Tutor](https://web.archive.org/web/20170812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) reenactment.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_DiabolicTutorKaladesh.jpg)  
+![](https://i.ormos.uk/64/9e/649e160aa30e7a529b5a7374999baaa4d2d5a5d043998155ffa768167e42070b.jpg)\
 *Fornazari and Brazil Community Manager Carolina Moraes, and of course Liliana and Chandra.*
 
 # The Promising [Hour of Promise](https://web.archive.org/web/20170812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Promise)
 
 Going into this weekend, it looked like Grixis Shadow, Abzan Company, and various Eldrazi decks were among the top three most popular decks. However, Red-Green ramp strategies have also surged in popularity, both in Birmingham as well as Sao Paulo. Aside from being a relatively-straightforward deck to pilot, it was also capable of unstoppable wins. Today, numerous players showed up with a new twist on an old favourite, Titan Shift.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_CarlosAlexandredosSantosEstevesBatutina.jpg)  
+![](https://i.ormos.uk/0c/14/0c14b6d08684e95a30a10f7ee2c42bfafb8bbbe62b9657bae4663139df1f3805.jpg)\
 *Carlos Alexandre dos Santos Esteves, or "\_Batutinha\_" on Magic Online*
 
 Known as "\_Batutinha\_" on *Magic Online*, Carlos Alexandre dos Santos Esteves had long been one of the greatest influencers in the digital world. Often posting strong results in Premier Events or Dailies, Santos Esteves always had a keen eye on the evolving metagame. Essentially, what the deck tries to do is to use ramp spells such as [Farseek](https://web.archive.org/web/20170812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), [Sakura-Tribe Elder](https://web.archive.org/web/20170812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), and [Search for Tomorrow](https://web.archive.org/web/20170812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow), to accelerate into [Primeval Titan](https://web.archive.org/web/20170812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) or to arrive at seven or eight lands to cast a game-winning [Scapeshift](https://web.archive.org/web/20170812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). Because he also had Summoner's Pact, this opened up his sideboard to a few singleton options, such that he could access them as though he had multiple copies!
@@ -371,7 +371,7 @@ Oh, I forgot one important detail. Santos Esteves went 9-0 today!
 
 Of the 1,200 players, only three survived Day One with the perfect 9-0 record. Although we will be seeing more of them tomorrow, let's take a few minutes to get to know them.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_9-0Players.jpg)  
+![](https://i.ormos.uk/d4/57/d4578fdf558a4501553cc7583dddb7f89a807b4d5cecbfc6060bcf68603a655c.jpg)\
 *From left: Guilherme Lundgren, Danilo Ramos Mopesto, and Carlos Alexandre dos Santos Esteves*
 
 The first player, Guilherme Lundgren is from Recife, Pernambuco and this was his second Grand Prix. A Grixis-player at heart, he started playing Grixis Delver when Kolaghan's Command was printed. Since then, he moved on to Grixis Control and pretty much stuck to the same colors ever since. Due to his busy schedule, he had to step away from the game for over six months.

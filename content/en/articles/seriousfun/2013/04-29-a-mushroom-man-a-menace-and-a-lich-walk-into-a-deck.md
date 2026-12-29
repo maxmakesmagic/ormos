@@ -74,7 +74,7 @@ render_recovery:
 ---
 These are the times I hate the most in the **Magic** calendar. You know, the weeks between the Prerelease and the actual release? That time when you know all the cards but can't get your hands on them? Sure, I love the Prerelease,[1](#0)and it was pretty sweet to have seen my spoiler cards before anyone else (neener neener neeeener!), but it just isn't the same! I want the cards—all the cards! 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf245_acidicslime.jpg)
+![](https://i.ormos.uk/5c/36/5c36a37cc735e404440f44a04d44ff0afd42fb597289cae855882854078a1960.jpg)
 
 [Acidic Slime](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) | Art by [Karl Kopinski](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Karl%20Kopinski%22%5D)
 
@@ -202,7 +202,7 @@ The [Circling Vultures](https://web.archive.org/web/20130429000000/http://gather
 
 [Putrefy](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy), [Maelstrom Pulse](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse), [Golgari Charm](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Charm), and [Black Sun's Zenith](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith) are all there to deal with whatever my opponent is looking to trouble me with. The numbers of each card are not set in stone. With four [Acidic Slime](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime)s already in the deck, [Putrefy](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) and [Golgari Charm](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Charm) may be endangered species. I wanted the [Maelstrom Pulse](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) because it deals so well with token decks, irrelevant of the size of the token. Watching a swath of Saprolings, Squirrels, or Dragons suddenly disappear, leaving an opponent vulnerable to everyone else, is a wonderful thing. And when you are packing the recursion this deck has (with the Chants and [Beacon of Unrest](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Unrest)s), eliminating all the creatures in play will hopefully be a bigger problem for our opponents than it will be for us. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf245_deadbridgechant.jpg)
+![](https://i.ormos.uk/44/f9/44f9e3bff4898ea553c1062763741afebbcdb13f43d95c608f75ba958ef4c2d2.jpg)
 
 [Deadbridge Chant](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Chant) | Art by [Zoltan Boros](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Zoltan%20Boros%22%5D)
 
@@ -224,7 +224,7 @@ I look forward to next week, where you will see a Prerelease unlike any you've s
  2:I'd accuse you all of being short-sighted for not seeing the combination as soon as I did, but since none of you even knew the card existed, all of you get a pass. This time. [(return)](#b)  
  3: I hate using this term. With thousands of different cards available, I don't think any card is truly an auto-include in a deck. This will be the topic for a future article. However, when you are building a green deck, you should find a good reason not to include [Acidic Slime](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime), as opposed to finding a reason to put it into your deck. [(return)](#c)*
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_LeftOfButton_01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_Button_01_Static.jpg)](https://web.archive.org/web/20130429000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_RightOfButton_01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_Bottom_Static.jpg)](https://web.archive.org/web/20130429000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
+![](https://i.ormos.uk/fe/62/fe625bd619d26ba17007768470c630c54cf439d1bac6b0afdca9a17bd2024ccf.jpg)![](https://i.ormos.uk/07/63/0763af8f794f97a3c7b305c5a1c7827a35a3f7f8c37821c385f592d88e4c3afb.jpg)[![](https://i.ormos.uk/16/3e/163e75ea566f1de7ab73f25fe19e205e42a2623d9893e800aabe01a4e278b167.jpg)](https://web.archive.org/web/20130429000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](https://i.ormos.uk/9b/b5/9bb50346446fa77eae5aa0160934c2d7d4dc0ad5101e196c1bd99ceb73cae49a.jpg)[![](https://i.ormos.uk/c1/08/c1085121f359029653c96f6852bbd6de21d42eb3f6474a49ef7f561698e314cf.jpg)](https://web.archive.org/web/20130429000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
@@ -232,7 +232,7 @@ I look forward to next week, where you will see a Prerelease unlike any you've s
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/de/30/de303f5e23ab1533d90a63a6fb60455b9ef4ba14f45027f9cf33a63f9da81942.jpg)
 
 ![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  

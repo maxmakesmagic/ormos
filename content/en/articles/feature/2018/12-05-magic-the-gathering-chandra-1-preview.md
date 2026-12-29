@@ -67,16 +67,16 @@ Written by Vita Ayala with interior art by Harvey Tolibao and cover art by Ken L
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/00_vgagRnZLxZ.jpg)
+![](https://i.ormos.uk/51/aa/51aa900339012b88da844aa8ce335d7cf93e47e983189fe2955b609d6baf5b2e.jpg)
 
-![](https://media.wizards.com/2018/images/daily/01_e9UrCcNAWR.jpg)
+![](https://i.ormos.uk/6e/3c/6e3cfe252c2ddf701d4f4fc4dbd3929045a33658f067047cf206b8a6e5566c89.jpg)
 
-![](https://media.wizards.com/2018/images/daily/02_asftH9L2xw.jpg)
+![](https://i.ormos.uk/c8/1a/c81ac28647940b81569c1d8b10b43b129733a0abf86837c07ccc6aed56874825.jpg)
 
-![](https://media.wizards.com/2018/images/daily/03_lCZqLCTjC4.jpg)
+![](https://i.ormos.uk/17/2e/172e24d3c0fd620e452954984006343afd01db618b89bfe8d1f9d1e03f30879b.jpg)
 
-![](https://media.wizards.com/2018/images/daily/04_f31yDCIsBN.jpg)
+![](https://i.ormos.uk/3a/cf/3acf66c987549f71b6feed91d930ebd0f64eb0b56c533cc007b225f626810ee2.jpg)
 
-![](https://media.wizards.com/2018/images/daily/05_qGcHGfcpDK.jpg)
+![](https://i.ormos.uk/c4/19/c4192bfec9490ad1351c639ffbe37d0758fe8ba113ae243179ad2590fc3b501c.jpg)
 
-![](https://media.wizards.com/2018/images/daily/06_7hqeppqEeM.jpg)
+![](https://i.ormos.uk/e0/d0/e0d0125891242796ead7a54590dc1c33d7d13128e002196163a670921c8fea48.jpg)

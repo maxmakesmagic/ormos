@@ -62,7 +62,7 @@ Flores didn’t have a way to boost his Guide in combat, and so started to build
 
 **Flores 1 – Vieira 0**
 
-![](http://media.wizards.com/2015/events/gpmex15/qf-FloresVieira.jpg)
+![](https://i.ormos.uk/25/09/250965f18a17c9da77e440a20a04655aebc850a9133244932bb7fab67b05d4f6.jpg)
 
 You know what’s worse than missing your second land drop? Your opponent resolving [Siege Rhino](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) before you hit it.
 

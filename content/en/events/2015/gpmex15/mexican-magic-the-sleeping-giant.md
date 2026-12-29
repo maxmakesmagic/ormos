@@ -58,7 +58,7 @@ Mexico’s *Magic* scene has been exploding at a rapid pace recently. Gaming sho
 
 **Hector Fuentes:** “I started playing in early 1997. I think Mirage was the most recent set. I used to go to my friend’s house to play Super Nintendo. He was sorting some cards and I asked about them. He taught me how to play and I’ve been an avid *Magic* player ever since.”
 
-![](http://media.wizards.com/2015/events/gpmex15/Mexican-Magic-The-Sleeping-Giant-Photo.jpg)  
+![](https://i.ormos.uk/cb/d6/cbd65357357763a543a961850a5ed789b5fbf48a16dd6462c9c185522d7a3f08.jpg)\
 *(From left to right) Alexander Sacal, Hector Fuentes, and Salomon Chacon*
 
 **Alexander Sacal:** “I started playing when the most recent expansion was The Dark. There was a comic book store in Mexico City where I was a regular. The people that worked there started playing *Magic* and they knew that I liked games so they asked if I wanted to play.”

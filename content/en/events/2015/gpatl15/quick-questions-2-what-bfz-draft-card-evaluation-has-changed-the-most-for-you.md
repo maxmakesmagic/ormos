@@ -57,7 +57,7 @@ It's been almost two months since we started playing the *Battle for Zendikar* d
 
 What cards in BFZ draft have changed the most in your experience?
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_qq_lsv.jpg)  
+![](https://i.ormos.uk/33/6f/336f22ccfdf3f7071793eff3978f6899d753f2eab995693c6ff2b6abc9833b68.jpg)\
 *Luis Scott-Vargas*
 
 **Luis Scott-Vargas** – [Sludge Crawler](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sludge+Crawler), Up
@@ -66,7 +66,7 @@ Ingest is *much* more critical that I thought \[when I first saw the set\]. And 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_qq_thompson-2.jpg)  
+![](https://i.ormos.uk/3a/cd/3acd4ccbf9d90b27c5db6dc945f934183f5787c4a9da6364414c4f3617151733.jpg)\
 *Gerry Thompson*
 
 **Gerry Thompson** – [Rolling Thunder](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder), Down//[Boiling Earth](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boiling+Earth), Up
@@ -77,7 +77,7 @@ Also, [Boiling Earth](https://web.archive.org/web/20151115000000/http://gatherer
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_qq_oliver.jpg)  
+![](https://i.ormos.uk/1b/8b/1b8ba1fa6fedd5c0396d296be0fa9749efa02d7e57a8ea604fab1acfd2d017ea.jpg)\
 *Neal Oliver*
 
 **Neal Oliver** – [Wave-Wing Elemental](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wave-Wing+Elemental), Up
@@ -86,7 +86,7 @@ I always liked it; now I like it more. Synergy decks were good for a while, but 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_qq_sperling.jpg)  
+![](https://i.ormos.uk/22/b2/22b20f209238e86821b4be444cad4e0cc75c3674c7c29698aa830c8d25fe3422.jpg)\
 *Matt Sperling*
 
 **Matt Sperling** – [Kalastria Healer](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Healer), Down
@@ -95,7 +95,7 @@ It never tables anymore, and the White-Black Lifegain deck isn't that good witho
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_qq_martell.jpg)  
+![](https://i.ormos.uk/79/bf/79bfa749703ce96ca83ac290e781661cdb7337872431dc479be2fdf33e69e4f8.jpg)\
 *Tom Martell*
 
 **Tom Martell** – [Outnumber](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outnumber), Down
@@ -104,7 +104,7 @@ I just don't draft a bunch of red decks that have a lot of red guys ... The card
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_qq_holiday.jpg)  
+![](https://i.ormos.uk/ee/0d/ee0d7d94736ce8c32023498afb7e2d6dbf3fc3e22f7a264144a295ddf88772d3.jpg)\
 *Nathan Holiday*
 
 **Nathan Holiday** – [Swarm Surge](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+Surge), Up

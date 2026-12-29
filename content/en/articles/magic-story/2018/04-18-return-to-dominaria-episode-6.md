@@ -86,7 +86,7 @@ Assuming an expression of pretend inquiry, his daughter Niambi said, "What's the
 
 Teferi laughed. "That's only if you don't have a method to your madness, and I always have a method."
 
-![Art by Chris Rallis](https://media.wizards.com/2018/images/daily/c4rd4r7_0xQ8uVUpI3.jpg)
+![Art by Chris Rallis](https://i.ormos.uk/9f/f5/9ff53ebe52e4baa5c482436c32f38e7d9ef6de64748f1e9a1c2089de0acf00fd.jpg)
 
 [Teferi, Hero of Dominaria](https://web.archive.org/web/20180418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Hero+of+Dominaria) | Art by [Chris Rallis](https://web.archive.org/web/20180418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -124,7 +124,7 @@ Niambi stepped closer to the automaton to study it. She frowned. "I recognize th
 
 "Oh, lovely." She grimaced and stepped back.
 
-![Art by Joseph Meehan](https://media.wizards.com/2018/images/daily/c4rd4r7_ewdXR7D1IN.jpg)
+![Art by Joseph Meehan](https://i.ormos.uk/c8/a3/c8a34965e83ddd76a64c977c990db2fe57f5322d2df549e9c3cf3a4955743bd5.jpg)
 
 [Mishra's Self-Replicator](https://web.archive.org/web/20180418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Self-Replicator) | Art by [Joseph Meehan](https://web.archive.org/web/20180418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Joseph%20Meehan%22%5D)
 
@@ -182,7 +182,7 @@ Teferi shook his head. "Urza didn't have friends, not like you and I have friend
 
 A shadow fell over the sand. Teferi's instinct said "dragon," and even as he looked up he was ready to cast a spell. But the thing above them was shaped like a boat, and it was strangely familiar . . . It couldn't be what he thought it was.
 
-![Art by Jaime Jones](https://media.wizards.com/2018/images/daily/c4rd4r7_zYSkR1gOAd.jpg)
+![Art by Jaime Jones](https://i.ormos.uk/7b/43/7b43215b36b515788ee1b4ee31fd8bc40cfe112441ed51f8a3b02fae1e83267c.jpg)
 
 [Weatherlight](https://web.archive.org/web/20180418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weatherlight) | Art by [Jaime Jones](https://web.archive.org/web/20180418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jaime%20Jones%22%5D)
 
@@ -196,7 +196,7 @@ Gideon climbed down the ladder from the *Weatherlight*, dropping the last few fe
 
 He had arrived just in time for the introductions. Like Shanna Sisay, both the people they had come to meet were dark-skinned Jamuraans, a tall well-built older man with short graying hair and a lovely woman about the same age, with strands of gray threaded through her long braids.
 
-![Art by Greg Opalinski](https://media.wizards.com/2018/images/daily/c4rd4rt_-P1VsXqS6hp.jpg)
+![Art by Greg Opalinski](https://i.ormos.uk/8f/70/8f70f0a14b07c5396a839f008fbf5dfd40f685896491d2c0401164022bb42bc3.jpg)
 
 [Niambi, Faithful Healer](https://web.archive.org/web/20180418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niambi%2C+Faithful+Healer) | Art by [Greg Opalinski](https://web.archive.org/web/20180418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Greg%20Opalinski%22%5D)
 
@@ -250,7 +250,7 @@ Teferi explained, "At the time of the invasion, Zhalfir was the most advanced na
 
 He looked out over the dark desert, where the wind blew drifts off the tops of the dunes, the crystalline sand catching the last of the light. "I wanted to spare my people and my homeland from a war I knew would destroy them. So I created a time rift and phased Zhalfir partially out of this plane. The Phyrexians couldn't reach it, but Zhalfirins couldn't reach the rest of Dominaria, either. They still can't."
 
-![Teferi's Protection](https://media.wizards.com/2018/images/daily/cardart_C17_Teferis-Protection.jpg)
+![Teferi's Protection](https://i.ormos.uk/c6/3a/c63a4d6e28b96c30fdb079036c0b6c282a91ec09c472ebf81404357b589346ba.jpg)
 
 [Teferi's Protection](https://web.archive.org/web/20180418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Protection) | Art by [Chase Stone](https://web.archive.org/web/20180418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -308,7 +308,7 @@ Liliana said in exasperation, "He hasn't agreed to help us—stop telling him th
 
 Then Jhoira and Niambi pushed to their feet, still talking. Shanna, who had been listening to their conversation, stood and dusted the sand off her pants. She said, "We're going back to the monument for another try. Jhoira thinks Niambi has it right, but there's some factor she couldn't take into account."
 
-![Art by Victor Adame Minguez](https://media.wizards.com/2018/images/daily/c4rd4r7_mF5RKrcAGK.jpg)
+![Art by Victor Adame Minguez](https://i.ormos.uk/9b/46/9b466d5942443647ae40e9fbc75fce6586310798e281d5ab09b9c22308f409dd.jpg)
 
 Construct | Art by [Victor Adame Minguez](https://web.archive.org/web/20180418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Victor%20Adame%20Minguez%22%5D)
 
@@ -346,7 +346,7 @@ Raff nodded and pushed to his feet. "I'm getting some of that too, though not as
 
 The floating blocks drifted into view as usual and Jhoira counted them aloud for Niambi. Then Liliana said, "Aha, there are spirits here."
 
-![Art by YW Tang](https://media.wizards.com/2018/images/daily/c4rd4r7_XzQK3F2SUS.jpg)
+![Art by YW Tang](https://i.ormos.uk/a7/a5/a7a5c24bc74b73c1debd4f61d4f7115e10e60286f05c4a51001b9d0f1e7e33cb.jpg)
 
 [Lingering Phantom](https://web.archive.org/web/20180418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Phantom) | Art by [YW Tang](https://web.archive.org/web/20180418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22YW%20Tang%22%5D)
 
@@ -390,7 +390,7 @@ Then two ladders dropped from above and Teferi realized the shadow blotting out 
 
 A Serran angel dropped to land in the rising sand before them. Teferi pushed Niambi toward her and said, "Take my daughter!"
 
-![Art by Titus Lunter](https://media.wizards.com/2018/images/daily/c4rd4r7_lpCNCwoNba.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/5a/14/5a1475cd46992c10efbd90cf96c09dbde4cc067afcf205e80b4605863a4c4806.jpg)
 
 [Mountain](https://web.archive.org/web/20180418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443151) | Art by [Titus Lunter](https://web.archive.org/web/20180418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 

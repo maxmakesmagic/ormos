@@ -56,7 +56,7 @@ These eight players fought hard all weekend and made it through to the eliminati
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Top8_1ZhangZhiyang.jpg)
+![](https://i.ormos.uk/01/13/0113a76717a1ea3f9d6b834957834275e2323ec456f8751bdc99c090f64ebfae.jpg)
 
 **Name:** Zhang Zhiyang
 
@@ -85,7 +85,7 @@ Be sure to maximise the potential of your deck and ensure your deck is capable o
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Top8_2SoutaKatakawa.jpg)
+![](https://i.ormos.uk/ff/d8/ffd862cfad01de53183cdd2c20f772e6c577f0f2392e61f04976b3be9efed09a.jpg)
 
 **Name:** Souta Katakawa
 
@@ -113,7 +113,7 @@ Play midrange or control decks and have lots of card drawing or card selection.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Top8_3ReiSato.jpg)
+![](https://i.ormos.uk/8f/0d/8f0d6cfe5d630fcc9204f7d28d19a68dfd830c76d3130302d738639765407f7a.jpg)
 
 **Name:** Rei Sato
 
@@ -142,7 +142,7 @@ Imagine every possibility.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Top8_4KenYukuhiro.jpg)
+![](https://i.ormos.uk/8d/8c/8d8cbf7b3edf1d709ad24ccc4d9721043ab721245e22774c32c0978b5caa497d.jpg)
 
 **Name:** Ken Yukuhiro
 
@@ -172,7 +172,7 @@ I like to draft aggro decks.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Top8_5UraseRyosuke.jpg)
+![](https://i.ormos.uk/05/73/05739d558005af14b385f3b21f76d000d64b41348d7556dd88df0ee5e9729309.jpg)
 
 **Name:** Ryosuke Urase
 
@@ -201,7 +201,7 @@ Don't touch red unless you're drafting a control deck.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Top8_6ZhiYimin.jpg)
+![](https://i.ormos.uk/97/6c/976c971ed5632dbe1a8aab494b4f25d50824075461428ca1960e0da97bd27d75.jpg)
 
 **Name:** Zhi Yimin
 
@@ -230,7 +230,7 @@ Stay open, and build two-color decks if possible.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Top8_7MaoDun.jpg)
+![](https://i.ormos.uk/28/e9/28e98c94dc7125fd53fb1975fb8c7165ca39f53a883755fabe81589df8fc0c1c.jpg)
 
 **Name:** Mao Dun
 
@@ -259,7 +259,7 @@ If you see [In Bolas's Clutches](https://web.archive.org/web/20180506000000/http
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Top8_8YukiMatsumoto.jpg)
+![](https://i.ormos.uk/f5/c2/f5c2fb00c99aac67d0f65ef56f15bbf2bcb26ceb309bb4f99ac33cc59afc36d9.jpg)
 
 **Name:** Yuki Matsumoto
 

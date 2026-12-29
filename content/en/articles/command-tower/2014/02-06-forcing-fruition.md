@@ -88,7 +88,7 @@ render_recovery:
 I like looking at new ideas.  
   
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk05_285_inspiration_cardart.jpg)
+![](https://i.ormos.uk/f6/34/f634a9c12a0588608b589a3d4e61d3cd369a9b0c5b14d741fe658febe99c3625.jpg)
 
 [Inspiration](https://web.archive.org/web/20140206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiration) | Art by [Matt Cavotta](https://web.archive.org/web/20140206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Matt+Cavotta%22%5D)
 
@@ -96,7 +96,7 @@ Some of you who play Commander get a real kick off of tuning and evolving one de
 
 Your one idea becomes a manifestation of everything you hold dear in Commander.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk05_285_purity_cardart.jpg)
+![](https://i.ormos.uk/37/3d/373de665660a041e2edc6544aac7303fcec4d0a4e235b327ab76951bdcf67276.jpg)
 
 [Purity](https://web.archive.org/web/20140206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purity) | Art by [Warren Mahy](https://web.archive.org/web/20140206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Warren+Mahy%22%5D)
 
@@ -104,7 +104,7 @@ I'm on the other side of the coin, along with many more fellow players. I gleefu
 
 My ego isn't tied to one deck, but the sense that I'll have a new deck every time we meet.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk05_285_escapedshapeshifter_cardart.jpg)
+![](https://i.ormos.uk/0c/f3/0cf31ec5cb20e479b1a3a665afe698afd21411ab9769f8cdc764ed40bfd6ecd2.jpg)
 
 [Escaped Shapeshifter](https://web.archive.org/web/20140206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Escaped+Shapeshifter) | Art by [Douglas Shuler](https://web.archive.org/web/20140206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Douglas+Shuler%22%5D)
 
@@ -112,7 +112,7 @@ Two weeks ago, [when I previewed](/en/articles/command-tower/2014/01-23-a-bounty
 
 Which meant it was a little confusing to try and respond to.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk05_285_increasingconfusion_cardart.jpg)
+![](https://i.ormos.uk/90/b7/90b7e14baf09724defc342bfa33d00c3c59af2a6e2706d7a0e25a8d2a7ff254f.jpg)
 
 [Increasing Confusion](https://web.archive.org/web/20140206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Confusion) | Art by [Dan Scott](https://web.archive.org/web/20140206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dan+Scott%22%5D)
 

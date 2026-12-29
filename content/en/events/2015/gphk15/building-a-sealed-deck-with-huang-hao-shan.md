@@ -74,15 +74,15 @@ As one of the (only) nine players in the room with 3 Round Byes, I took the oppo
 
 "I usually try to eliminate at least two of the worst colors before deciding on my final color pair. This time round, it was pretty easy because I had two really terrible colors and one weak color," Huang bemoaned. 
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Deckbuilding_White.jpg)
+![](https://i.ormos.uk/38/5c/385c2c8646a0e2acdc3837310b56f76d4ef77a9cb92ce96e410515edcdc6e79f.jpg)
 
 White was quickly eliminated because only 10 of the 84 cards were from that color. It did have [Knightly Valor](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knightly+Valor), [Topan Freeblade](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Topan+Freeblade) and a pair of [Grasp of the Hieromancer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+the+Hieromancer) but that was never going to be enough to form either the base or the support color. 
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Deckbuilding_Black.jpg)
+![](https://i.ormos.uk/b9/ab/b9ab937b84ee9aa685a1328199ae8e629b96eb2638614cf9e9744c89517bbb67.jpg)
 
 Black was also easy to eliminate because of the overall quality (or lack thereof) of the pool. "Only the 2 [Reave Soul](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reave+Soul)s are good. If I had [Evolving Wilds](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), I would gladly splash them both but sadly I don't even have a copy of that." 
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Deckbuilding_Green.jpg)
+![](https://i.ormos.uk/52/c3/52c3e7a4c0d1e2bd80a0ff6e1dd2f0f303bbfb897fa1ad47e86b828d5f2f195c.jpg)
 
 Green's cards look very solid, but Huang pointed out a dire problem. "Look at all the cards jamming up the four mana and five mana spots. It's terrible. I will probably consider boarding into green if I need to deal with artifacts or enchantments," Huang pointed out while pointing to the very cute [Caustic Caterpillar](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caustic+Caterpillar). 
 
@@ -92,7 +92,7 @@ With that, Huang proceeded to put together the remaining of his cards. It sounds
 
 After some maneuvering, he decided to register these as his final 40: 
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Deckbuilding_Deck.jpg)
+![](https://i.ormos.uk/a6/f7/a6f7680e1c5cb71b30d126fc36c09056a4ee4d94017f146f274335bcc88b333a.jpg)
 
 <section class="archive-deck" data-deck id="huang_hao_shans_sealed_deck_blue-red">
 <h2>Huang Hao Shan’s Sealed Deck (Blue-Red)</h2>

@@ -93,7 +93,7 @@ First off, today's title is a respectful and final salute to [Brian Jacques](htt
 
 In case anyone's unaware, "Eulalia" was a battle cry popularized by the series. There aren't many other phrases that make my blood *charge* through my veins, not just flow. I may be slightly biased towards the furry warriors of Salamandastron, though, so I'm curious: What's a favorite battle cry of yours? (Fictional ones obviously apply.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl129_ringleader.jpg)  
+![](https://i.ormos.uk/78/1d/781d01bf363d18df169dfe0627a7abb435b7a9a5abe4865e0534c036bdcf9e71.jpg)
 
 Battle cries can be heard all over the battlefields of Mirrodin nowadays. With the evil and oily Phyrexians invading, Mirrans everywhere have joined together and sounded their barbaric yawp. (No words on whether it has reached the roofs of Mirrodin ... I'll double-check my Cloudposts.)
 
@@ -109,7 +109,7 @@ That highly straightforward section header can only mean ... a slightly straight
 
 Let's begin with one of the two mythic battle criers, [Hero of Bladehold](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold). This Knight not only has the standard battle cry ability but another, [Preeminent Captain](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preeminent+Captain)-esque ability. (Even the Soldier part matches up! But I digress.) The obvious trick with the [Hero of Bladehold](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold) is to stack its triggers so that you get the Soldier tokens onto the battlefield and attacking first. Then by the time [Hero of Bladehold](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold) sounds her battle cry, those fresh tokens will inspire it and be inspired by +1/+0! Awesome!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl129_attacking.jpg)  
+![](https://i.ormos.uk/50/ef/50efb2a23da7d1d7c1e0b351a02b0e40c80e8aa2c1843666c93709dad9ab010d.jpg)
 
 Token-making sounds like a perfect sub strategy for a battle cry deck. The more little creatures we get, the bigger the battle cry bonus will be. But you know what's hysterical? Scratch that, actually: this is just silly. [Mirrorweave](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) a bunch of your tokens into fellow Heroes of Bladehold! Getting one battle cry bonus is fun by itself; getting six in one attack is just insane, especially when you consider each Hero's individual token making ability.
 
@@ -123,7 +123,7 @@ Let's examine some other battle cry cards I want to use in this deck. [Signal Pe
 
 I mentioned tokens already, right? [Knight-Captain of Eos](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight-Captain+of+Eos) joins the party, becoming the second Knight to create Soldier tokens, which is intriguing. Riftmarked Knight has always been one of my favorite suspend cards, and Knight of Sursi definitely wants to tag along as well. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl129_eos.jpg)  
+![](https://i.ormos.uk/5f/7d/5f7d2b2cc73a8b3df132e3662693a7f5978714fae9c3772c7bef2b35962bc410.jpg)
 
 Finally, any combat related deck worth its salt is packing some form of [Relentless Assault](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Assault). The Assault or any of its combat-step-creating kin is perfect in a battle cry deck, simply because you'll get another combat phase (which means ... another battle cry activation!) Since we're mostly white here, I'll go with the retraceable [Waves of Aggression](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waves+of+Aggression). 
 
@@ -193,7 +193,7 @@ Now let's check out the flip side of the mythic battle crier coin. Although they
 
 Let's leave the [Hero of Oxid Ridge](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Oxid+Ridge) alone for a little bit (he's moody) and talk Dwarves! You heard me, dwarves. Yes, as in [Dwarven Bloodboiler](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Bloodboiler). I'm a huge fan of flavor text, and when I typed "battle cry" into some card databases, this angry Dwarf showed up and demanded I pick him as a build-around card. I love introducing another element to a deck and watching the result warp into a fusion of sorts, so let's go battle-cry Dwarf deck!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl129_dwarvenBloodboiler.jpg)  
+![](https://i.ormos.uk/57/ac/57acb527a74376338f9fb806c70e0432e478769d5f4ca7c19eae6041a62dff18.jpg)
 
 A pretty awesome all Dwarf combo is [Dwarven Bloodboiler](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Bloodboiler) and [Duergar Mine-Captain](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duergar+Mine-Captain). Attack with all your creatures, and then use the ![Untap](/assets/mana/untap.svg) ability on the Mine-Captain to basically battle cry. Promptly tap him back down to give something +2/+0 with the Bloodboiler. Repeat, generating a heck of a lot of attack power amongst your team. 
 
@@ -259,7 +259,7 @@ Let This Be Our Final Battle ... Cry
 
 Well, I think I've exhausted all the potential battle cry combos that currently exist. Lame. I guess I'll type "battle cry" into [Gatherer](https://web.archive.org/web/20110210000000/http://gatherer.wizards.com/Pages/Default.aspx) and see what I get. I got the underwhelming [Battle Cry](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Cry), which, as a combat trick is just odd.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl129_battleCry.jpg)  
+![](https://i.ormos.uk/3e/34/3e341d032034447f386ea2c0d981aff069938d82961802b9f98d0cad35457518.jpg)
 
 However, I also uncovered the fascinating [Gerrard's Battle Cry](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Battle+Cry). This card was a little before my **Magic** time, but I know it as [Leonin Sun Standard](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Sun+Standard). Both of these cards are ideal mana sinks for an absolute ton of white mana (if not infinite white mana.)
 
@@ -267,7 +267,7 @@ However, I also uncovered the fascinating [Gerrard's Battle Cry](https://web.arc
 
 My first idea was to use an infinitely recurring [Battle Cry](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Cry) alongside the correct creatures to get infinite mana to sink into [Gerrard's Battle Cry](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Battle+Cry). Fitting, no? Sadly this unwieldy duo didn't hit it off. I replaced [Battle Cry](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Cry) with [Roar of the Kha](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Kha), which definitely qualifies as a battle cry, so I'm satisfied. Wait, how am I casting [Roar of the Kha](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Kha) over and over again? Easy: [Isochron Scepter](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl129_imprinted.jpg)  
+![](https://i.ormos.uk/4f/52/4f52cec3acad1c914ab77b2caf7524ff00b2cb9beb8c0a4134617d01304c179f.jpg)
 
 Here's the combo: [Aphetto Alchemist](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Alchemist) + [Viridian Joiner](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Joiner) + [Noble Hierarch](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) + [Isochron Scepter](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) (with [Roar of the Kha](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Kha) imprinted) + [Gerrard's Battle Cry](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Battle+Cry) + eight lands. Start out by initially tapping your lands to activate [Gerrard's Battle Cry](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Battle+Cry) twice (making [Viridian Joiner](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Joiner) a 3/4.) Then tap your creatures for four mana (![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)) and use your final two lands to copy [Roar of the Kha](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Kha) From there, go infinite, untapping the Scepter with the Alchemist each time. Your Joiner will get big enough to cover all the mana except for the lone W that [Noble Hierarch](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) provides. Eventually swing with your three infinitely powered creatures!
 

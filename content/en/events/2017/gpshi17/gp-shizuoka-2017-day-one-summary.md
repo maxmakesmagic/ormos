@@ -73,7 +73,7 @@ About a month before the event, when I looked for a hotel room on the English bo
 
 Well, no. Magic in Japan is big, but not *that* big. With national holidays coming up, and with Shizuoka as a nice base for dipping into hot springs or for viewing Mount Fuji, Magic players were surely outnumbered by other visitors.
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Onsen-and-Mt-Fuji.jpg)  
+![](https://i.ormos.uk/5f/01/5f0182ae7cace7a213e7fa507d83aa05740a192eff6aaba1f5d9df4aa43ba5cf.jpg)\
 *Even better: combine the best of both worlds by viewing Mount Fuji from a traditional onsen bath. (This picture was taken at the Kawagichiko Hotel where I stayed on Thursday before traveling to Shizuoka.*
 
 Moreover, as members of the Japanese coverage staff explained to me, many of the smaller hotels are simply not listed on the major English booking websites. There were still available rooms, but they were more difficult to find.
@@ -84,7 +84,7 @@ Maybe one day, a *Magic* event will be big enough to deplete all hotel rooms in 
 
 Last weekend at [Grand Prix Barcelona](/en/articles/event-coverage/undated/grand-prix-barcelona-2017) and [Grand Prix New Jersey](/en/articles/event-coverage/undated/grand-prix-new-jersey-2017), Mardu Vehicles and Four-Color Saheeli dominated, and that story continues here in Shizuoka. Out of the 16 players with three byes, seven chose some version of Mardu, and three chose Four-Color Saheeli. The 9-0 decklists featured multiple Saheeli and Mardu decks as well, and the same was true for the Grand Prix Trial winning decklists.
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Vehicles-and-Cats.jpg)  
+![](https://i.ormos.uk/46/46/4646ad0c3f32269083edf5e72089eca7a21a692abf0529f85d89de644fa96d99.jpg)\
 *Cats vs. Vehicles in Japan.*
 
 There were still various Temur Energy decks and plenty of other brews around—see some of the deck spotlights at the bottom of this article—but it seems fair to say that the current list of "decks to beat" consists of two decks.
@@ -97,21 +97,21 @@ Focusing on the top two archetypes for now, I was intrigued that not every Four-
 
 Many Four-Color Saheeli players were on lists akin to the ones that conquered both Grand Prix Barcelona and Grand Prix New Jersey last weekend, sometimes with small tweaks like [Cloudblazer](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudblazer) in the main deck for value and [Dampening Pulse](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampening+Pulse) in the sideboard for the mirror match. But several other Cat lovers were on the delirium version that carried Ben Friedman to his second-place finish at Grand Prix New Jersey last weekend.
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Justin-Robb.jpg)  
+![](https://i.ormos.uk/fc/20/fc206fb3beac5421b81a55f13596b44d09798cc706b5f498111c6bf362afa49f.jpg)\
 *Justin Robb*
 
 One of those players was Grand Prix Brisbane 2013 champion Justin Robb, who traveled all the way from Australia and who been testing four-color Saheeli decks for weeks. "[Traverse the Ulvenwald](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) is the main appeal of this version," he said. "The main way you lose with this deck is getting flooded, and the singleton [Ishkanah, Grafwidow](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow) is so good versus Mardu." Thanks to [Walking Ballista](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) and [Evolving Wilds](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), delirium can be achieved with reasonable consistency. Robb ended the day at 6-3.
 
 As for Mardu, there seemed to be some disagreement on whether to go fast or slow.
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Christian-Calcano.jpg)  
+![](https://i.ormos.uk/b3/df/b3dfe6b533b9b56f64ef468b39403fc9707f75cbe410e6f8894abdf23154c350.jpg)\
 *Christian Calcano*
 
 Gold level pro Christian Calcano opted for a Mardu Vehicles list with [Walking Ballista](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) and [Archangel Avacyn](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn), very close to the deck that Owen Turtenwald piloted to a Top 32 finish at Grand Prix New Jersey last weekend. "I think it's the best deck," he said. "I tried Four-Color Saheeli with [Gideon, Ally of Zendikar](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) last weekend, but that didn't work out too well."
 
 Calcano, who was feeling a little sick today, ultimately missed Day 2 at 5-4, but he still loved his trip to Japan. "I love the culture. Everyone is so nice, the food is pretty good, getting around it easy. It's a unique experience, and in my opinion there is no place like it."
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Lee-Shi-Tian.jpg)  
+![](https://i.ormos.uk/0d/28/0d282fa359be8fd88e2305fbaea5b57f95e52cc81aa82cfefe5570ba4b9cdcfe.jpg)\
 *Lee Shi Tian*
 
 No. 10 Lee Shi Tian, who has been playing Mardu Vehicles ever since [Toolcraft Exemplar](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar) was released, went for a different route. "I think aggression is the way you beat Four-Color Saheeli," he said. Lee had seen way to many Mardu players lose games because they don't have fast threats, so he chose a list with [Inventor's Apprentice](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventor%27s+Apprentice) instead of [Archangel Avacyn](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn). He finished Day 1 at 7-2.
@@ -143,7 +143,7 @@ The Grand Prix is not only for the participants of the main event. There are sid
 
 In addition, the organizer of Grand Prix Shizuoka, Big Magic, offered various school-themed events on a big stage imitating a classroom.
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Schedule-and-classroom.jpg)  
+![](https://i.ormos.uk/1c/77/1c776e11196935da16dd80f6511c9918e9988dd6d3c550a711e22cb129e17674.jpg)\
 *The school schedule and a look at the classroom.*
 
 Their creativity at combining a school setting with Magic-related events was impressive. For instance, the Biology class featured a real-life Momir Basic game with a huge stack of cards to simulate the inherent randomness, and the Japanese class saw a professor go over the grammar on Magic cards in an entertaining way. But my favorite was watching the Physical Exercise class.
@@ -158,7 +158,7 @@ A lot of players participated in these events today or simply watched them unfol
 
 Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_matsumra.jpg)TAKEHIKO MATSUMURA** 
+**![](https://i.ormos.uk/ea/72/ea72b490beed047d2d4c776c9f4ff5a53cf3508d32f95b6618284e5f15248f39.jpg)TAKEHIKO MATSUMURA**
 
 **Hometown:** Saitama prefecture
 
@@ -168,7 +168,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_yamada.jpg)KAZUKI YAMADA** 
+**![](https://i.ormos.uk/3a/91/3a91a52f72e8bb16ad2f847f3e8ddc469f3b10996891fa6f8c65d45541e2c954.jpg)KAZUKI YAMADA**
 
 **Hometown:** Aichi prefecture
 
@@ -178,7 +178,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_tanahashi.jpg)MASAYASU TANAHASHI** 
+**![](https://i.ormos.uk/6f/98/6f98978b65ad3e24a0cfa29ab315b3067923f16f811e33e19d0b1b1faa7de5b4.jpg)MASAYASU TANAHASHI**
 
 **Hometown**: Niigata prefecture
 
@@ -188,7 +188,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_karatsu.jpg)YOSHIFUMI KARATSU** 
+**![](https://i.ormos.uk/7d/74/7d7419503e118c7e98ae158ccbac2c064f9539c1bfa163f2dbd5a351c06fe90d.jpg)YOSHIFUMI KARATSU**
 
 **Hometown:** Aichi prefecture
 
@@ -198,7 +198,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_fujimoto.jpg)TAKEHIRO FUJIMOTO** 
+**![](https://i.ormos.uk/c7/4c/c74c25761c982ab898bf51f98b508860bdd9024d043486797539585fee06b514.jpg)TAKEHIRO FUJIMOTO**
 
 **Hometown:** Osaka prefecture
 
@@ -208,7 +208,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_ryohei.jpg)KIRINO RYOHEI** 
+**![](https://i.ormos.uk/5d/ec/5dec8786975ad1af36a6401bdaa8e13788e95028cb62494e1cd97f780db7a3a7.jpg)KIRINO RYOHEI**
 
 **Hometown:** Okayama prefecture
 
@@ -218,7 +218,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_matsumoto.jpg)YUKI MATSUMOTO** 
+**![](https://i.ormos.uk/00/ea/00ea88ad720e9207f351ebbd4c695c42c8375c296d85b6167dae6496fb6ee656.jpg)YUKI MATSUMOTO**
 
 **Hometown:** Kanagawa prefecture
 
@@ -228,7 +228,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_chuan.jpg)CHUAN SUN** 
+**![](https://i.ormos.uk/e3/9c/e39c762b63fff5067a6bb14cc49a93ea50a4fc4f1885337d381c18b648b23c00.jpg)CHUAN SUN**
 
 **Hometown:** Beijing, China
 
@@ -238,7 +238,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_watanabe.jpg)TAKANORI WATANABE** 
+**![](https://i.ormos.uk/07/8f/078f7aa05a00c2453e6f51c57750a6270bfbc3c08c2f597d38c6ded906ac07aa.jpg)TAKANORI WATANABE**
 
 **Hometown:** Miyagi prefecture
 
@@ -248,7 +248,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpshi17/u_higuchi.jpg)MAKATO HIGUCHI** 
+**![](https://i.ormos.uk/26/74/26740af767918f232df8036df103261837ef81256958e6dfc24996751759640e.jpg)MAKATO HIGUCHI**
 
 **Hometown**: Aichi prefecture
 
@@ -264,7 +264,7 @@ Ten players reached the end of Day One with undefeated, pristine 9-0 records.
 
 **Spotlight #1: Sram Dunk with Atsushi Ito**
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Atsushi-Ito.jpg)  
+![](https://i.ormos.uk/ca/08/ca08a7701522f348717a4cb60d1c38e861c36ac15c6b8bbed0e5e0016185eee6.jpg)\
 *Atsushi Ito*
 
 One of the highlights in the early rounds was watching Atsushi Ito go off with his [Aetherworks Marvel](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) deck. Known as "matsugan", you may recognize his name as the [creator](/en/articles/daily-deck/2015/03-13-scz-super-crazy-zoo) of the [Death's Shadow](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) Zoo deck in Modern two years ago. If it weren't for him, perhaps no one would have arrived at the present iteration of that deck. Going back to Standard, he brought another sweet deck.
@@ -361,7 +361,7 @@ Unfortunately for him, he went 3-4 and dropped from the event as he was unable t
 
 **Spotlight #2: Black-Green Eldrazi with Kazuyuki Takimura**
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Kazuyuki-Takimura.jpg)  
+![](https://i.ormos.uk/7f/0f/7f0f54c90fd6c06a5275a7ba9e72f893d3570ef03a6755c9a7189a4c7f11b77b.jpg)\
 *Kazuyuki Takimura*
 
 Last weekend at Grand Prix Barcelona, Shota Takao and Toru Inoue came all the way from Japan to showcase their innovative Black-Red Eldrazi deck. Their list is available in the [Top 5 Moments](/en/events/2017/gpbar17/top-5-moments-of-grand-prix-barcelona-2017) of that event.
@@ -444,7 +444,7 @@ According to Takimura, his deck has a good matchup against Four-Color Saheeli. T
 
 **Spotlight #3: Blue-Red Emerge with Sjoerd Willems**
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Sjoerd-Willems.jpg)  
+![](https://i.ormos.uk/3c/e4/3ce4af0ae49f7f2fa1b8bed949a5a1bed11c8345cd331c2f398422b937144442.jpg)\
 *Sjoerd Willems*
 
 Sjoerd Willems, originally from the Netherlands but currently residing in Hong Kong, showed up with a Blue-Red Emerge deck that he had a lot of experience with. "I like Zombies and graveyard decks, so whenever there is a [Prized Amalgam](https://web.archive.org/web/20170318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam) deck, I try to play it."
@@ -526,7 +526,7 @@ I talked to Willems when he was 6-0, but things didn't work out for him in the l
 
 **Spotlight #4: Temur Marvel with Tomoharu Saito**
 
-![](http://media.wizards.com/2017/events/gpshi17/h_GPShizuoka2017_Tomoharu-Saito.jpg)  
+![](https://i.ormos.uk/e0/21/e021cfc5d8c270e89e2bfd0f583b67da2e06ae8b37104d59839603f265439fa8.jpg)\
 *Tomoharu Saito*
 
 There were a surprising number of energy-based Temur decks at the top tables near the end of the day. One of them was played by Pro Tour champion Tomoharu Saito. He finished at 7-2 and chose his deck because he felt it had a good matchup against Four-Color Saheeli and Mardu Vehicles: "The list is good against the Top 2 decks."

@@ -64,7 +64,7 @@ render_recovery: []
 ---
 Happy *Phyrexia: All Will Be One* on *MTG Arena* day!
 
-![](https://media.wizards.com/2023/images/daily/M8rMYriIuVCc.jpg) 
+![](https://i.ormos.uk/3b/1d/3b1d492c6a16c4abee7d0f0cd7c87ed56bfdafe7e7b5101b91ee224bfb903931.jpg)
 
 We're celebrating the release of *Magic*'s newest set on *MTG Arena* with a look back at the awesome details and data we know about the set from last week's *Phyrexia: All Will Be One* Early Access event. With hundreds of players battling in thousands of games across Standard, Sealed, and Draft—all using the latest cards from *Phyrexia: All Will Be One—*anyone looking to get started with the new release has their head start right here.
 
@@ -76,7 +76,7 @@ One of the fastest ways to collect the newest cards on *MTG Arena* is by playing
 
 While we're not going to draft and build your deck, we can share which colors found more success during Early Access. These are the top five colors by win rate for Draft and Sealed (with more than 100 matches played).
 
-![Sheoldred peruses the Early Access stat tables](https://media.wizards.com/2023/images/daily/ea_sheoldred_10.png) 
+![Sheoldred peruses the Early Access stat tables](https://i.ormos.uk/29/8d/298d7f594c88ec562a6876e0e10416a4dac2c5f3a8c4cdc90600d92756401562.png)
 
 ***Phyrexia: All Will Be One*  
 Premier Draft Win Rates**

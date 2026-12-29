@@ -113,7 +113,7 @@ While I can simply show off an awesome Standard decklist each week, this week I'
 
 Ready? Let's get to it!
 
-![](http://media.wizards.com/images/magic/daily/rc/fc207_index.jpg)
+![](https://i.ormos.uk/be/65/be65fd6b9509669bd2cffcac77b240945dda968937d2590ff2662e0d323e7012.jpg)
 
 [Index](https://web.archive.org/web/20120807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Index) | Art by [Kev Walker](https://web.archive.org/web/20120807000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Kev+Walker%22%5D)
 
@@ -127,7 +127,7 @@ Note that it's not going to be plausible to defeat every single deck you see. Yo
 
 Today, the three decks I'll be trying to fight against specifically are White-Blue Delver decks, [Birthing Pod](https://web.archive.org/web/20120807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) decks, and Zombie decks. A survey of the format puts all three of those decks high on the popularity radar. My focus will be most geared to Delver and Pod since they seem to be the most popular. However, since it's a proven fact that everything gets better when you're killing Zombies, that will be a close next priority.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc207_darkslick_shores.jpg)
+![](https://i.ormos.uk/fa/60/fa601673f4e9d9d8d75dff46621263588055c3f7453f91101f060fd151ccc849.jpg)
 
 [Darkslick Shores](https://web.archive.org/web/20120807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkslick+Shores) | Art by [Charles Urbach](https://web.archive.org/web/20120807000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Charles+Urbach%22%5D)
 
@@ -834,7 +834,7 @@ Against Zombies, you don't really bring much in except for the games where you w
 
 Carefully sideboard against the three decks you're targeting, and your edge should carry over the entire match!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc207_karn.jpg)
+![](https://i.ormos.uk/cc/7c/cc7cb054eb72f06eedf74df6b266cfd84083ff352314d994e9fd5fc0286e2638.jpg)
 
 [Karn Liberated](https://web.archive.org/web/20120807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) | Art by [Jason Chan](https://web.archive.org/web/20120807000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Jason+Chan%22%5D)
 

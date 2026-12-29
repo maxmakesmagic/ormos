@@ -88,7 +88,7 @@ When *Apocalypse* was released, I remember being blown away with the fact that 
 
 Now, this was 2002, and I was very young, and much worse at *Magic* than I was when I was in my prime. I also ended up cutting the [Mystic Snake](https://web.archive.org/web/20190104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake)s from the deck (who paid four mana for things back in 2002, anyway?). I did not do very well at that Grand Prix, but I did get paired against Mike Turian in a feature match! Who would have thought that we would both end up working in *Magic* R&D years later?
 
-![alt text](https://media.wizards.com/2018/images/daily/CP20190104_GPMWK.jpg)
+![alt text](https://i.ormos.uk/ae/c7/aec7dc586224a77f0526122503d30651a43cd8ed5616cd20852030808dd76bc9.png)
 
 *Two future* Magic *designers*
 

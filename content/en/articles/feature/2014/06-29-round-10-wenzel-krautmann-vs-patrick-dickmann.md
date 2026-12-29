@@ -73,7 +73,7 @@ After initial trades, Dickmann seemed to be able to stabilize behind [Nylea's Di
 
 Krautmann took the opportunity to cast [Quarry Colossus](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quarry+Colossus) and put away the [Snake of the Golden Grove](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+of+the+Golden+Grove), then came crashing in with all of his creatures.
 
-![](http://media.wizards.com/2014/events/gpmil14/fm10_1.jpg)
+![](https://i.ormos.uk/cd/a3/cda309d1d748ce14fba6a3c974399d826eb3e2fc77b623a0d8f535d47fc517b1.jpg)
 
 Dickmann blocked and killed [God-Favored General](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Favored+General), keeping his [Setessan Oathsworn](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessan+Oathsworn) thanks to [Savage Surge](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Surge). On his turn, he turned the Oathsworn 6/6 via [Flitterstep Eidolon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flitterstep+Eidolon), commenting, "Well, this may look really weird, but pass the turn."
 
@@ -81,13 +81,13 @@ Dickmann had taken quite a bit of damage and [Dawnbringer Charioteers](https://w
 
 Next, Dickmann bestowed [Nylea's Emissary](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Emissary) upon [Setessan Oathsworn](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessan+Oathsworn) to create a trampling unblockable 11/11. Even the many life points Krautmann had generated via [Dawnbringer Charioteers](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawnbringer+Charioteers) did not really matter in the face of such a threat. A couple of attacks later, Krautmann was forced to admit defeat.
 
-![](http://media.wizards.com/2014/events/gpmil14/fm10_2.jpg)
+![](https://i.ormos.uk/be/d4/bed4b47554bbcc69a35f5003480cc96cbe547fabb92bf3be865bb5ac2acbd4f0.jpg)
 
 "That's one of the bigger creatures I've ever build," said a happy Dickmann. "I guess I played my [Quarry Colossus](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quarry+Colossus) too early," frowned Krautmann.
 
 Wenzel Krautmann 0-1 Patrick Dickmann
 
-![](http://media.wizards.com/2014/events/gpmil14/fm10_krautmann.jpg)
+![](https://i.ormos.uk/4a/34/4a3467bbe36e4f3949fbb7e3ea1614ef95a7c8d6029cc7789b309cb861af60af.jpg)
 
 *Wenzel Krautmann*
 

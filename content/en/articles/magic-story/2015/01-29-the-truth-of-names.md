@@ -102,7 +102,7 @@ She saw five—no, six—dark shapes in the air. They were too far away to make 
 
 The distant shapes grew larger as the dragons sped toward the horde. Horses snorted as riders shifted in their saddles, readying themselves for the charge. Goblins chittered in their eagerness to die, and orcs stood like stone, waiting.
 
-![](http://media.wizards.com/2015/images/daily/cardart_OutpostSiege.jpg)
+![](https://i.ormos.uk/6f/75/6f75c5dedb78ed2efdf001131ed98fd1425f7f4c79da9061d1cf12be99ba047e.jpg)
 
 [Outpost Siege](https://web.archive.org/web/20150129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) | Art by [Daarken](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 
@@ -128,7 +128,7 @@ From the smallest goblin to the tallest orc, every warrior in earshot turned as 
 
 "On it!" she shouted. "Now!" She could see the dragon collecting itself, getting its feet beneath it so it could launch itself into the air again. They had to kill it before it could do that.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AleshaWhoSmilesAtDeath.jpg)
+![](https://i.ormos.uk/42/97/42979a2662a3dfbfb56c233d85358482c138a4529e37b1b6f1c1ae32b02acaef.jpg)
 
 [Alesha, Who Smiles at Death](https://web.archive.org/web/20150129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alesha%2C+Who+Smiles+at+Death) | Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anastasia%20Ovchinnikova%22%5d)
 
@@ -140,7 +140,7 @@ Alesha nodded, watching the orc, a soft heel who had yet to earn his war name, d
 
 A true warrior would have leaped into the opening his mighty blow had created, driving his sword into the creature's neck. An orc as strong as this one might even have been able to sever the head with a well-placed strike. There was the briefest pause as the others watched, anticipating the moment of glory.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BattleBrawler.jpg)
+![](https://i.ormos.uk/46/6e/466ea7504cb5d6322ff889291e6af8e2bb599f297c330300dc29da59d6794f97.jpg)
 
 [Battle Brawler](https://web.archive.org/web/20150129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Brawler) | Art by [Karl Kopinski](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Karl+Kopinski%22%5d)
 
@@ -194,7 +194,7 @@ In that moment, if anyone had told her that in three years' time she would be kh
 
 Half-lost in her memories, the khan of the Mardu was smiling when the other dragon hit the ground behind her, smiling as she whirled to face it, smiling as her sword bit deep into its neck while it lunged at the nameless orc beside her. It bellowed and thrashed as death came to claim it, but one more swing of her heavy blade cut its head clean off.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MarduRunemark.jpg)
+![](https://i.ormos.uk/57/c2/57c2dd577c1b0f1dc519f51d046b9e3d75e86d3cc03e4070c398f95fa276f902.jpg)
 
 [Mardu Runemark](https://web.archive.org/web/20150129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Runemark) | Art by [Viktor Titov](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Viktor+Titov%22%5d)
 
@@ -210,7 +210,7 @@ Soon enough, the battle was over. Six dragons lay dead on the canyon floor among
 
 The survivors set to work. The woe-reapers chanted their ancient rites over the dead to keep them still in death. Goblins skittered over the battlefield, gathering arrows that could be reused and broken weapons that could be reforged. Other Mardu carved up the dragon corpses for meat and trophies.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BloodfellCaves.jpg)
+![](https://i.ormos.uk/9e/ae/9eaef12277f3dbdfc7793973b330e1c734806db975af3e36557f4e77da5ba1a2.jpg)
 
 [Bloodfell Caves](https://web.archive.org/web/20150129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfell+Caves) | Art by [Adam Paquette](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Adam+Paquette%22%5d)
 
@@ -246,7 +246,7 @@ One more. "Jalasha Impaler, what did you see?"
 
 Jalasha reached up and clapped the orc on the shoulder. "My friend saved my life, throwing himself onto a dragon's head when it was about to take me in its jaws."
 
-![](http://media.wizards.com/2015/images/daily/cardart_ShockmawDragon.jpg)
+![](https://i.ormos.uk/36/a0/36a0a84f96f4e9ab0d10802b5325b97db68fe7f18e6fc39683c3abfce6bebc6e.jpg)
 
 [Shockmaw Dragon](https://web.archive.org/web/20150129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shockmaw+Dragon) | Art by [Alejandro Mirabal](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Alejandro+Mirabal%22%5d)
 

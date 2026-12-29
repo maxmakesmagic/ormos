@@ -72,13 +72,13 @@ History would remember it as a great battle between four titans, but Fblthp woul
 
 Fblthp was to prepare the way for the Master. He had done this before, but each time it terrified him. He was told nothing else, but the Master endowed him with an ability and sent him to prepare. He was dropped into a foreign land and told to begin. He knew only that he had to prepare the way for the Master, but he was never told how. The first time, Fblthp had simply thought about what he would have to do and everything began to happen. It had been that way ever since.
 
-![](http://media.wizards.com/2014/images/daily/inline1_sf20141021.jpg)
+![](https://i.ormos.uk/b0/c3/b0c3daab79e3b4f04fdffa8ee6cce2c44a4d119cb65f78af6574d45149d4e7a0.jpg)
 
 When he cast his eye on his surroundings and thought about what his ability would do, it simply acted for him. A falcon appeared and settled on a branch of a tall pine nearby. It never looked at Fblthp, and Fblthp decided it was better that way. Homunculi often look like lunch to others. The falcon was followed by another falcon, then a rag-tag soldier, then another. The soldiers weren't even wearing matching uniforms. These were more rebels than well-trained, well-equipped soldiers. One of the rebels drew his sword and began sparring with another, while a third tested her archery skills. Fblthp had at least felt something before the falcon came, but for all of these others he felt nothing. It was as though they were calling each other.
 
 While the army seemed to grow of its own accord, Fblthp could see why he was sent to prepare the way for the Master. He drew more tightly behind a nearby tree and watched a different army execute a well-organized attack. They were not coming his way, but instead advancing on a dragon! Normally, a dragon would not be drawn into such a fight, but this dragon was protecting her brood. The attack was coming from too many directions, and it was clear that the dragon was doomed.
 
-![](http://media.wizards.com/2014/images/daily/cardart_dragonbroodmother.jpg)
+![](https://i.ormos.uk/d6/ce/d6cec10589585b7fc2b22da0265b564720003fec53b6f18f99c41b3b5b6b0ef1.jpg)
 
 [Dragon Broodmother](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Broodmother) | Art by [Jaime Jones](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jaime%20Jones%22%5D)
 
@@ -88,7 +88,7 @@ The rebels had continued to multiply, and the army was getting ever bigger. They
 
 While Fblthp may have only had one eye, he could see trouble brewing further away than most. The army was now being led by a woman riding a wagon pulled by cows with horns. If ever there was trouble, that was clearly trouble. People with swords, being pulled by stampeding animals, leading an army, were always trouble.
 
-![](http://media.wizards.com/2014/images/daily/cardart_anafenzatheforemost.jpg)
+![](https://i.ormos.uk/e5/f8/e5f8df22c7bfa17db179b3dbbd46327a74ac202977d3d4ce60d8b7cd18a9efe9.jpg)
 
 [Anafenza, the Foremost](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) | Art by [James Ryman](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James%20Ryman%22%5D)
 
@@ -98,7 +98,7 @@ After getting well out of sight, Fblthp checked on the army and another huge ani
 
 The strange, lonely boy had other thoughts, though. The waves that had been gently washing on the beach grew larger and larger as each wave washed over the shore. Soon, the waves were crashing over everything. Fblthp crouched low in his fox hole, frightened of the suddenly angry skies. A single massive wave rose up and swept over everything, washing away armies, rebels, small creatures, and almost everything else in sight. Fblthp was convinced the entire sea had been dumped on the hills and shore. Fblthp was soaked, but his makeshift hiding hole, the bushes, the trees around him, and the high ground had all kept him from being washed away.
 
-![](http://media.wizards.com/2014/images/daily/cardart_whelmingwave.jpg)
+![](https://i.ormos.uk/94/01/94016d52c69bde61b82a5d3a7fc907d1ed4fdfb118c3543ada8d1ce55dbc6e70.jpg)
 
 [Whelming Wave](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whelming+Wave) | Art by [Slawomir Maniak](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir%20Maniak%22%5D)
 
@@ -108,7 +108,7 @@ That promise would not be fulfilled today.
 
 Fblthp could see another Rhino in the distance and the enemy's army was reforming. The idea that the army would eliminate the boy and the dragon's nest seemed without a doubt now. If a wave like that could not stop them, Fblthp could think of only one thing that could. He looked over at the spot where the rebels were, and repeated his thought. The falcon returned, and the number of rebels began to grow again.
 
-![](http://media.wizards.com/2014/images/daily/cardart_questforulastemple.jpg)
+![](https://i.ormos.uk/61/78/617887d447c874a34a9e8d3aa1565319e0afff0151f6c2b98c907838aeb0863c.jpg)
 
 [Quest for Ula's Temple](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple) | Art by [Rob Alexander](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Rob%20Alexander%22%5D)
 
@@ -122,7 +122,7 @@ Yet, the army was even more powerful than Fblthp had realized. The leviathan, th
 
 As the boy died his horrible death, the rebels chose that moment to attack. From appearances, one would think they were random fighters with heart but little skill. That notion would be dispelled on seeing their attack. The falcons scouted ahead and led the attack, while a small force of rebels made its move, attacking the army from behind. They were quick and vicious and just as quickly faded back into the trees. Even after watching this, Fblthp doubted the rebels had much of a chance. The army was powerful and once its full attention was on the rebels, it would only be a matter of time.
 
-![](http://media.wizards.com/2014/images/daily/cardart_vishkalbloodarbiter.jpg)
+![](https://i.ormos.uk/1e/e9/1ee992a4e7d7ed5148022b1fd6d2c93a69e5526702097378ad855c04cff20ac5.jpg)
 
 [Vish Kal, Blood Arbiter](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vish+Kal%2C+Blood+Arbiter) | Art by [Michael C. Hayes](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michael%20C.%20Hayes%22%5D)
 
@@ -130,7 +130,7 @@ This is when things would get worse for the rebels. The army's leader emerged to
 
 The rebels seemed to have their own leader, and they drew strength from his charisma and supernatural glow. He stood in the middle of the troops, sharing his strength with the rebels. Fblthp wasn't sure about the broom on his head, but he was sure that Broomhead would be better to work for than the Hungry Vampire.
 
-![](http://media.wizards.com/2014/images/daily/cardart_souloftheros.jpg)
+![](https://i.ormos.uk/a3/e7/a3e7719f59c490ab0e67b546acb299f7e2f96116b640e141cd92e415c9a67ef9.jpg)
 
 [Soul of Theros](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros) | Art by [Zack Stella](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zack%20Stella%22%5D)
 

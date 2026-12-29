@@ -206,7 +206,7 @@ The devil, of course, is in the details.
 
 When the split nature of *Return to Ravnica* and *Gatecrash* was shared, I understood how awesome it was. I was there the first time we visited Ravnica. I remember the guild distribution. It was awesome to know that I'd have two sets with Boros to look forward to. But I had to wait a few more months to have my zeal satisfied. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf233_borosreckoner.jpg) 
+![](https://i.ormos.uk/da/f1/daf12f03ec523656f48aa0d4d6712c9576211b77f0c2a40356efe10346d96184.jpg)
 
 Boros Reckoner | Art by [Howard Lyon](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22howard%20lyon%22])
 
@@ -216,7 +216,7 @@ When I sat down at the one (and only) *Gatecrash* Prerelease I could attend, the
 
 The only complaint I have is what I would have done differently with building my Sealed deck, but that's a story best suited to [Marshall Sutcliffe](https://web.archive.org/web/20130610113235/http://www.wizards.com/magic/magazine/archive.aspx?author=marshall%20sutcliffe). What I want to share today is similarly technical, but for a different format. 
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf233_twitpic.jpg)  
+> ![](https://i.ormos.uk/a5/4c/a54c99ca54fe878a36ce51c175faf098168fbd01147d18de0611fd208aaaad7a.jpg)
 >   
 >  [**elektrotal**](https://twitter.com/elektrotal) @TrickMTG can you commission an article about building a commander deck from scratch, like staples, ratios of lands to stuff, etc?
 
@@ -245,7 +245,7 @@ For our purposes, let's pretend we're building a deck precisely how I prefer. My
 
 What are we building? Which new, awesome legendary creature did I just open?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf233_aurelia.jpg) 
+![](https://i.ormos.uk/2d/dd/2dddeaa9089143cd41391e8a7398ee849962f599117e3474b90687a4bacc18f5.jpg)
 
 Aurelia, the Warleader | Art by [Slawomir Maniak](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22slawomir%20maniak%22])
 
@@ -509,10 +509,10 @@ Your requirements will fulfill what you want. Be fearless in seeking them out.
 
 Join us next week when we pull a few more pages from the history books. See you then!
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_TopLeft.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button01_Static.jpg)](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information) 
+![](https://i.ormos.uk/ea/cb/eacb654e76073237431714fe6b58b37145814a146262b1f986dd01ea56af3e23.jpg) [![](https://i.ormos.uk/9d/64/9d6449f9fa0b6d37b600b30f6f499b445e9ef67b2a23e7cee86cf501529b0abc.jpg)](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Middle.jpg) 
+![](https://i.ormos.uk/69/62/696213ba13874751e2994ddb112f8dbd067f83d1447cbe87212e44dea10d0f3c.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Right.jpg) 
+![](https://i.ormos.uk/f2/53/f253cfa97eab327a47a796bc75a1195baee7be5b5aaa9948f31b72d5e578afbc.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button02_Static.jpg)](https://apps.facebook.com/magicfantasyprotour/)
+[![](https://i.ormos.uk/ac/b4/acb4c9bdb10e2a81581655fb6e3d482f14b02cf9ace40c5e53bcdfda20dea355.jpg)](https://apps.facebook.com/magicfantasyprotour/)

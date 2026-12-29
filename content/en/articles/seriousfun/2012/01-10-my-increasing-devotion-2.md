@@ -65,7 +65,7 @@ render_recovery:
 ---
 Being a human on Innistrad isn't easy. You've got vampires, werewolves, and zombies grazing on friends and family. Ghosts neighborly and nasty (mostly the latter) haunt your every step. Unspeakable horrors (well okay, demons) rise from the very depths of the land. And, while we're at it, let's toss in assorted other anti-human agents employing a full range of slimy, toothy, or bladed implements of doom.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf177_doomed.jpg)
+![](https://i.ormos.uk/87/74/8774d54ab3868fcaddc475b14b8d6ba12525a248ac697b58d550795df027b4f8.jpg)
 
 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler) | Art by [Lars Grant-West](https://web.archive.org/web/20120110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Lars+Grant-West%22%5D)
 
@@ -99,13 +99,13 @@ Nope. Not even remotely close. (My apologies.)
 
 While I haven't queued up [Rhys the Redeemed](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) for any Commander action recently, it's only because I've been forcing myself not to. It's hard. I've begun to suspect that I have tokens in my blood, or at least on my brain.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf177_mindCage.jpg)  
+![](https://i.ormos.uk/85/4b/854b555068315a0fef83b858b71153b893e30661ac0b35c80784d02dc3ce24a0.jpg)
 
 Increasing Devotion is, at a glance, a pretty plain card: five mana for five tokens that have a total of 5 power and 5 toughness. [Conqueror's Pledge](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conqueror%27s+Pledge), a not-so-far-gone cousin, is six tokens for six mana, with the same breakdown in stats. Regular mode is as ordinary as can be.
 
 But that's not why we're here. Increasing Devotion is quite extraordinary. After making our five tokens, we get to use flashback for ten more. Compared to [Conqueror's Pledge](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conqueror%27s+Pledge), we end up with fifteen tokens before one can usually kick the Pledge for twelve.
 
-![](http://media.wizards.com/images/magic/daily/sf/iud4werdtfghjkfsdfdf.jpg)  
+![](https://i.ormos.uk/82/52/825234a5fdc64cac126869f4c523f7a36b8dae2acae787c5fb69e9d38416687e.jpg)
 
 It sounds so simple, but let me say that again: Fifteen tokens, fairly fast. Yes!
 
@@ -317,7 +317,7 @@ More Human Than Human
 
 There's something else that's special about Increasing Devotion. It doesn't make Soldier or Spirit or Bird creature tokens; it makes *Human* tokens. What can we do with a bunch of unruly, rallied Humans?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf177_5Humans.jpg)  
+![](https://i.ormos.uk/bf/db/bfdb84c674f6ca8bae43d52a0a53712ac1c18af25be6db01c98be0ad3991d9b1.jpg)
 
 Everything.
 
@@ -451,7 +451,7 @@ Only Human
 
 Admittedly, Increasing Devotion is on the cheery side of *Dark Ascension*: the people of the plane rallying together, working together, while fighting to their last breath.
 
-![](http://media.wizards.com/images/magic/daily/sf/okifergdfghjkiosdhfiuydshfj.jpg)
+![](https://i.ormos.uk/bf/87/bf87f8ff86b162e22308db9706962217c8e4cb537d6c57f13bc7ec4b45e27b63.jpg)
 
 Increasing Devotion | Art by [Daniel Ljunggren](https://web.archive.org/web/20120110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Daniel+Ljunggren%22%5D)
 

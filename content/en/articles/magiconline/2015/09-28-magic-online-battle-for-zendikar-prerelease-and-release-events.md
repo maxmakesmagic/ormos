@@ -63,11 +63,11 @@ render_recovery: []
 ---
 *Battle for Zendikar* Prerelease Events come to *Magic Online* beginning Friday, October 9!
 
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/EN_fj23ulqkul.png)
+![](https://i.ormos.uk/8d/44/8d44c1f486dc25ebacaf12802cbca0b781707e165306e19ce90e32b554aab491.png)
 
  
 
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/FEAT20150309_a7w0qe6lfk.png)
+![](https://i.ormos.uk/4c/fe/4cfe12841e960dc7ef41c7af2319645209defd97c171c44af6a0bfec5aa04119.png)
 
 **Face Unnatural Disaster** 
 
@@ -106,7 +106,7 @@ Much like the denizens of Zendikar, Prerelease and Release events are being vora
 
 # *Battle for Zendikar* Participation Avatars
 
-![](http://media.wizards.com/2015/mtgo/avatar_kiora_master_of_the_depths.png)  
+![](https://i.ormos.uk/94/d1/94d13d9ca9e715043e248bfb121e1dc247878951685c5e8c2821603ed8b7dfab.png)\
  Kiora, Master of the Depths Avatar
 
 Participate in the Prerelease events listed below to earn a Kiora, Master of the Depths Avatar:  
@@ -114,7 +114,7 @@ Participate in the Prerelease events listed below to earn a Kiora, Master of the
 [Friendly Sealed](#friendlysealed)  
 [Competitive Sealed](#competitivesealed)
 
-![](http://media.wizards.com/2015/mtgo/avatar_gideon_ally_of_zendikar.png)  
+![](https://i.ormos.uk/28/35/28358dccd4daf41a7300244e5e2a53d0ad037a0865990be5bfa4b9ee7dff8e75.png)\
  Gideon, Ally of Zendikar Avatar
 
 Participate in the Release events listed below to earn a Gideon, Ally of Zendikar Avatar:  

@@ -223,7 +223,7 @@ One match I got demolished by a Mono-Green Ramp deck. The first game was very co
 
 Needless to say, I was fuming.
 
-![](http://media.wizards.com/images/magic/daily/td/td103_trap.jpg) 
+![](https://i.ormos.uk/a2/ad/a2ad1adb7c1353b4b45b56a4c114cc1e4ff28e3df9871154aaa9b8d1c14a06d8.jpg)
 
   
 
@@ -298,10 +298,10 @@ We will talk about the other seven decks of course, but this week I decided to t
 
 I originally set aside time for seven matches, but ended up running eight (more on that below). Let's see how the Urós deck ran!
 
-![](http://media.wizards.com/images/magic/daily/td/td103_match1Header.jpg) 
+![](https://i.ormos.uk/14/50/145003529788eab18fbbcd34b776583a0b4a8efe016cde4e8ecfc4f02570aad9.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/td/td103_emrakul.jpg)
+ ![](https://i.ormos.uk/a4/a4/a4a4263495dd153d1dcf8abac2ab1b12b3cd759b8f4aa7b2b09c3fed407a9172.jpg)
 
 I got super lucky to win the first game. Super lucky insofar as my opponent didn't kill me (I have played a lot of Ascension, and I like playing against Forests with that strategy for the most part). 
 
@@ -315,7 +315,7 @@ Game 3 my opponent "randomly" cast Into the Roil on one of my two Overgrown Batt
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td103_match2Header.jpg) 
+![](https://i.ormos.uk/f1/6a/f16acecfe73a72ac2b55e32489870ac179acad086d2a8f333f292d31a6c70229.jpg)
 
   
 
@@ -323,14 +323,14 @@ Basically I just got blown out.
 
 My opponent had the super-quick Allies draws; I had the chance to All Is Dust one of the games, but a Lightning Bolt kept me from, you know, thinking too much.
 
-![](http://media.wizards.com/images/magic/daily/td/td103_0_2.jpg) 
+![](https://i.ormos.uk/11/e1/11e1315e899c8f9fbae0e19b074b59836d3c84baaa6dfdc5af047346cbb4ad8f.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td103_match3Header.jpg) 
+![](https://i.ormos.uk/42/db/42dbddc846632ea0d5002bc1806bc084b74d9b01869f882350f3714fc22abac4.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/td/td103_baneslayer.jpg)
+ ![](https://i.ormos.uk/9e/d6/9ed69395ba1357f394bff1f94205fb5c7a19edd6e252071234aa99856c93ba7a.jpg)
 
 This deck had some Mythic elements, but seemed more like the Emeria Angel decks of the past. He had Baneslayer Angel as well.
 
@@ -338,7 +338,7 @@ Game 1 was not competitive, but Game 2 I felt like I had a decent draw ... two l
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td103_0_3.jpg) 
+![](https://i.ormos.uk/26/14/26141edec0997bdbb86e70c23b1ca4033009ddc6677b181d7cd78b7829e83d2e.jpg)
 
   
 
@@ -346,10 +346,10 @@ Zero-three? What the!?!
 
 This was not going the way I wanted at all! I had never had so poor a showing to start in the one-on-one queues. I had to win the next four in a row in order to finish better than 50% ... and I am actually usually pretty happy when I can go four in a row with my favorite decks.
 
-![](http://media.wizards.com/images/magic/daily/td/td103_match4Header.jpg) 
+![](https://i.ormos.uk/c3/99/c399f7f5909ade4cfe8551a830f12e8947586f1d8fd70bba54666772712317e0.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/td/td103_pyromancer.jpg)  
+ ![](https://i.ormos.uk/41/67/41677e99924c90c86dc7f13ee6932d35c23c964525822cea66b75b3299623b72.jpg)
 
 Game 1 my opponent played a Scalding Tarn and passed. The next turn he or she cast Lightning Bolt in order to avoid discarding. This game my opponent cast all four Lightning Bolts before scooping to my Baloth.
 
@@ -361,11 +361,11 @@ I cast a turn two Overgrown Battlement. My opponent thought a moment and ran out
 
 Finally got one! I don't care *how* I got one, I got one (don't pretend like you don't know what I am talking about).
 
-![](http://media.wizards.com/images/magic/daily/td/td103_1_3.jpg) 
+![](https://i.ormos.uk/8c/bb/8cbba3732b5f461d4b24d7495ff7653482d6adc90b59370a759e28b701c2f008.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td103_match5Header.jpg) 
+![](https://i.ormos.uk/69/d1/69d13f5d1b87e11ad7664962aca68c244fc2a56d7ce289fe2d2d0804dadf2fae.jpg)
 
   
 
@@ -373,7 +373,7 @@ The first game I milked his or her board development with Walls and Baloths. He 
 
 All. Is. Dust!
 
-![](http://media.wizards.com/images/magic/daily/td/td103_sparkmage.jpg)
+![](https://i.ormos.uk/ad/dc/addc66763301347938026c644f4ab4119e3d2a8d23758a86ab859ba8f320c5df.jpg)
 
 My opponent came back with a top-decked Cunning Sparkmage, which took out something awesome (I don't remember what it was, but it cost six or more mana).
 
@@ -389,7 +389,7 @@ I often wonder what percentage of the time a Naya deck wins on Manabarbs. I had 
 
 Coming back! Two to go!
 
-![](http://media.wizards.com/images/magic/daily/td/td103_match6Header.jpg) 
+![](https://i.ormos.uk/c5/25/c525688b188d5beff39a9a09fcf72d401d3159a1f858d3b92d4ff3c020aa0204.jpg)
 
   
 
@@ -399,7 +399,7 @@ The second game I got fourth-turn Emrakul.
 
 The third game was the insane one. This was my opponent's graveyard at the end of Game 3:
 
-![](http://media.wizards.com/images/magic/daily/td/td103_graveyard.jpg) 
+![](https://i.ormos.uk/87/e0/87e0b9bb99f6631a2bd3ba6a9d2247278ade899a8a0011f7e0df08b823f24d6f.jpg)
 
   
 
@@ -421,11 +421,11 @@ The amazing thing is that while I had a hard-cast Emrakul, I still hadn't won! T
 
 Even.
 
-![](http://media.wizards.com/images/magic/daily/td/td103_3_3.jpg) 
+![](https://i.ormos.uk/49/35/49353efb49fcae77fd140b969fad992a8c2ed20b38550c4d2756ac15933deede.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td103_match7Header.jpg) 
+![](https://i.ormos.uk/1e/cb/1ecbcd3dc3a72b7b7311ec6a6aa952fa85d7bcfd3e4f3569a069b219b47b0ec4.jpg)
 
   
 
@@ -443,19 +443,19 @@ Second game I got a quick annihilator from Summoning Trap.
 
 In the third I was just down one piece of acceleration. The terrible thing about a deck like this is that often you will have a hand that looks explosive, has some stuff to do, but ultimately generates no action. I think I had three All Is Dust at the end of this game, a Primeval Titan, and an Eldrazi Temple on the battlefield ... couldn't cast any of it and I got gobbled up by my opponents one action spell (a Primeval Titan).
 
-![](http://media.wizards.com/images/magic/daily/td/td103_valakutAndMountains.jpg) 
+![](https://i.ormos.uk/55/70/55701224a3e21fb04b9dde248f7b8cf09ff23072e305ca484e79136ba9df5a63.jpg)
 
   
 
 Having only played the match-up twice I am not sure who is favored between Red-Green Valakut Ramp and straight Green Eldrazi Ramp, but I can tell you the Red-Green deck has the more lethal Titan. Red-Green's Titan will just kill the other deck's Titan with one attack (either one or two Valakuts in place, searching up two Mountains for as much as 12 damage), if not the opposing player.
 
-![](http://media.wizards.com/images/magic/daily/td/td103_3_4.jpg) 
+![](https://i.ormos.uk/3e/5d/3e5da8e36e522e7447b4dc8f4367555117c9b97fae962c6ea7d1ce9d577364e0.jpg)
 
   
 
 I decided to give the Eldrazi Green deck a chance to make it to even and played an eighth queue.
 
-![](http://media.wizards.com/images/magic/daily/td/td103_match8Header.jpg) 
+![](https://i.ormos.uk/a3/ab/a3abfef984a0cd14bd7898a7a220525517e649090e7aa3483d5f1b1528fd15c9.jpg)
 
   
 
@@ -469,7 +469,7 @@ In the last game I had some enchantment removal and great acceleration. I hit Pr
 
 Winner!
 
-![](http://media.wizards.com/images/magic/daily/td/td103_4_4.jpg) 
+![](https://i.ormos.uk/bf/2c/bf2c3dd382b6ea2a0e884e1134ace44feda3a1950bb4828db7dfd09705314c59.jpg)
 
   
 
@@ -479,7 +479,7 @@ This deck has lower performance than I would typically like in tournament queue 
 
 How about the rest of the Top 8?
 
-![](http://media.wizards.com/images/magic/daily/td/td103_chart.jpg) 
+![](https://i.ormos.uk/f8/3a/f83a04fa695f058c91eebfd5442ac0ae6d8630d03b7f35da499fceb5edfa01e3.jpg)
 
   
 
@@ -560,7 +560,7 @@ How about the rest of the Top 8?
 
 Spain's winner played a toolbox Naya deck. All told, three noncreature spells—two copies of the archetype's favorite Planeswalker, and then just a Basilisk Collar to go with Stoneforge Mystic and Cunning Sparkmage, all laced together with Fauna Shamans.
 
-![](http://media.wizards.com/images/magic/daily/td/td103_3Cards1.jpg) 
+![](https://i.ormos.uk/7b/da/7bda5b18cc1e124293c124d6f619e9461f848909f3cd2465f28a0b6ba4ba4d36.jpg)
 
   
 

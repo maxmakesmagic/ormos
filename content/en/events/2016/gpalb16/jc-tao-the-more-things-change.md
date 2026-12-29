@@ -56,7 +56,7 @@ Before the last Pro Tour, Jiachen Tao was an unknown name. A West-Coast law-firm
 
 Now JC Tao, sitting at 11-1 here at Grand Prix Albuquerque, is quite the name indeed. He’s known within his team as the most blasé Pro Tour winner of all time—he won it like an FNM.
 
-![](http://media.wizards.com/2016/events/gpalb16/jc_PTOGW-20160207-969.jpg)
+![](https://i.ormos.uk/97/68/97683a923cd072a724542dc620262634f8af533323672ed2c3e789eb5613ee4b.jpg)
 
 “Ug,” he said upon hearing that, yet again. “I wish I was better at showing excitement,” Tao said with sincerity and frankness. Though from what we know about JC he seems introverted, but he’s extremely affable and honest in conversation. It comes more naturally to him than he might think.
 
@@ -64,7 +64,7 @@ He’s also extremely modest. Though he did admit that winning the Pro Tour was 
 
 When I asked him about what’s different now, instead of pointing to the Pro Tour, he pointed to well before that. “The real transformation was about networking ... Most *Magic* players are good enough to succeed. If they just have a catalyst, they could rise to the top.” Sometimes, Tao felt, you just need a good group of people.
 
-![](http://media.wizards.com/2016/events/gpalb16/JC-playing.jpg)
+![](https://i.ormos.uk/62/50/62502a471c2cdcfd846340074a5372e4f17de4b6ea0b20b88c468bb92edf5e80.jpg)
 
 “After I qualified at some thing, Eugene \[Hwang\] dragged me onto the team. Whatever it was called then.” \[It was “SoCal Silver”—some of the team was from Southern California; some of the team was Silver Pro Player status; some were both; some were neither.\] Because he is up in Washington, JC was only really in touch with his college friend Eugene, now in LA. “I’m all by myself up there,” JC said. That’s why getting on a team of good people, whether he was dragged or not, was the key.
 
@@ -74,7 +74,7 @@ After that, the changes came for Tao like a rush. His play, practice, and result
 
 But that doesn’t mean all these changes are complete. “It’s bad—I want to contribute more, but I don’t feel comfortable sometimes.” Which is not the sort of rhetoric one usually hears from Pro Tour champions. Perhaps no one is more justified to assert his positions and worth than PT Champ Jiachen Tao. Again, he demurred. “\[Winning a Pro Tour\] is difficult enough that you should \[use it as a platform\]; I’m just not that kind of person.”
 
-![](http://media.wizards.com/2016/events/gpalb16/JC-Tao1.jpg)
+![](https://i.ormos.uk/98/6a/986a8d5a835e2b88ceded0f550e2d725fc104067783e0e7d4e943afc0f397632.jpg)
 
 Even with his newfound Platinum status, Tao has staunchly kept his commitment to the game at arm’s reach. “I want to do well, but I don’t want to cause myself all that social anxiety.” He has a great job, a great girlfriend, a great life. He’s hesitant to use this win to completely transform.
 
@@ -82,7 +82,7 @@ Even with his newfound Platinum status, Tao has staunchly kept his commitment to
 
 His girlfriend is pretty OK with it too. “She’s excited to go vacationing with me after every Pro Tour this year.” When I asked if there was one destination in particular, he looked at me as if I were daft. “All of it,” he said. “I don’t normally get to do enough vacationing,” so the two are using this year as an opportunity to travel the world together.
 
-![](http://media.wizards.com/2016/events/gpalb16/JC-Tao-vs.jpg)
+![](https://i.ormos.uk/74/76/747653bd7cad176ac923838b158dd153edb8e5571c05a9ea1ea39125e348b736.jpg)
 
 Not everyone was as enthused. “I had to talk with the job about all of it ... They were all very excited for me, but it’s still tough. I’m the only accountant \[at the law firm\] and they are looking into hiring a temporary employee and everything ... It really takes a lot of your life to do something like this.”
 
@@ -94,7 +94,7 @@ I couldn’t help but relate that statement to something Andrew Brown said of hi
 
 With his California internet-based playgroup, Tao is extremely welcoming to the new comers, and that’s extending to his East-West Bowl comrades as well. “It’s really about the team. If my \[Pro Tour\] win can help them do better, that’s the best thing.” Getting on a team of like-minded, good people (who are also pretty skilled at slinging cardboard) was the biggest change for JC, because he already had it pretty good.
 
-![](http://media.wizards.com/2016/events/gpalb16/JC_Team-East-West-Bowl-%28East-in-Red,-West-in-Blue%29.jpg)
+![](https://i.ormos.uk/58/e3/58e3bac92d1c84302b8e04cf55eab32ceaf8592f5c48cdabc24b2f24876bf50a.jpg)
 
 JC’s got his life, his *Magic* achievements, and his team. All he needs now is that proud triumphant trophy shot. Tao thought about wanting to change his public emotionality and said: “I’m fine with being able to remove myself from my results—I think that’s a good, positive thing. But for the viewers, I do want to do it for them; they deserve it.”
 

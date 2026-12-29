@@ -94,4 +94,4 @@ They certainly did. From that point on, Salvatto was nearly unbeatable, playing 
 
 "The entire match took less than 2 hours, but for the last three months it's all I've thought about," he said. "When I look at the other players who have done this and how far I've come from the LGS to the best in the world over the last year, it was just a fantastic moment. I'm just going to enjoy it and wherever things go from here I'm going to always be grateful for that moment."
 
-![](http://media.wizards.com/2018/events/ptgrn/ptgrn_Salvatto_POY.jpg)
+![](https://i.ormos.uk/2e/d6/2ed66934b8657ce9a87169ecf66453ca1ecf70f5ca7d6bc5af526fe15f2a0fc5.jpg)

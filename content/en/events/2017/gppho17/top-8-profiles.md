@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Phoenix's Top 8 competitors—including who they are, what they've done in the game, and more—by taking a look through their profiles!
 
   
-**![](https://media.wizards.com/2017/events/gppho17/t8_ruan.jpg)Name:** Kai Ruan
+**![](https://i.ormos.uk/8a/ac/8aac5ec201c14498c85a232a43085cd6d92e961f9066a066113e797658840a19.jpg)Name:** Kai Ruan
 
 **Age:** 27
 
@@ -96,7 +96,7 @@ Time to learn a little Spanish.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gppho17/t8_jonsson.jpg)Name:** Anton Jonsson
+**![](https://i.ormos.uk/ee/dc/eedcc4ae2f271785d1e5366a416579eb6df6a386b8637d784fe0740b6915a581.jpg)Name:** Anton Jonsson
 
 **Age:** 40
 
@@ -137,7 +137,7 @@ That there is a little justice in this world.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gppho17/t8_finley.jpg)Name:** Christopher Finley
+**![](https://i.ormos.uk/c5/f4/c5f4997161601109d060d2c6eaf15fa0d5acfea3c4730f5ff69ebe4db79e1100.jpg)Name:** Christopher Finley
 
 **Age:** 27
 
@@ -178,7 +178,7 @@ I finally Q’ed for a PT!
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gppho17/t8_dean.jpg)Name:** Paul Dean
+**![](https://i.ormos.uk/4d/ca/4dca6bb0741d10f276e84e60ec295d08fc7501a752f6960eacb581499db120c7.jpg)Name:** Paul Dean
 
 **Age:** 28
 
@@ -221,7 +221,7 @@ I’ve always been pretty bad at Limited, but recently joined Team Genesis + Rev
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gppho17/t8_nagro.jpg)Name:** Jacob Nagro
+**![](https://i.ormos.uk/30/1c/301c6774b784a4b8328013c30d044c77237079cedd9dabb9b560ec49e9ddd600.jpg)Name:** Jacob Nagro
 
 **Age:** 22
 
@@ -262,7 +262,7 @@ I currently wasn’t qualified for PT RIX and my goal is to play every Pro Tour,
  
 
   
-**![](https://media.wizards.com/2017/events/gppho17/t8_calcano.jpg)Name:** Christian Calcano
+**![](https://i.ormos.uk/40/60/4060a8df3cc3a078863a768a9578802d89cc049b90460aba2f7124183b070d83.jpg)Name:** Christian Calcano
 
 **Age:** 28
 
@@ -308,7 +308,7 @@ First one in over two years, so feels good to be back.
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gppho17/t8_duke.jpg)Name:** Reid Duke
+**![](https://i.ormos.uk/bd/fb/bdfb17628ea66324d4c810c11b26e14e9ff5d3ec95de8c4ca96d6551371ebed6.jpg)Name:** Reid Duke
 
 **Age:** 28
 
@@ -352,7 +352,7 @@ Green-White-red Dinos, 2-0-1.
 
  
 
-**![](https://media.wizards.com/2017/events/gppho17/t8_miller.jpg)Name:** Sean Miller
+**![](https://i.ormos.uk/9e/ae/9eae11eab74ea698fad302aecb922ea5bb5c28b740ee215fa5dca595c031dae2.jpg)Name:** Sean Miller
 
 **Age:** 37
 

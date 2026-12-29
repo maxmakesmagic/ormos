@@ -62,7 +62,7 @@ I asked who felt favorite and Skinstad immediately pointed to Moure. The Norwegi
 
 The first game was a showcase to the power and utility of [Hangarback Walker](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker). Skinstad came out of the gates with [Fleecemane Lion](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion). Moure matched it with the signature card of the weekend, probably of post-Magic Origins Standard, [Hangarback Walker](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker).
 
-![](http://media.wizards.com/2015/events/gplon15/gplon15_sf2_skinstad.jpg)  
+![](https://i.ormos.uk/35/e2/35e292533a5a82b42c4437e553205167696b6fb0d6bc603852f210a7c081857e.jpg)\
 *Erik Skinstad*
 
 Moure showed one of the interactions of [Hangarback Walker](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) on the following turn. He tapped it to put a +1/+1 counter on it, added another one with [Dromoka's Command](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) and commanded it and the [Fleecemane Lion](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) to fight. Once the dust settled Skinstad was left with a dead lion and facing down a mini-squadron of three 1/1 Thopters.
@@ -87,7 +87,7 @@ Moure didn't need it. [Tragic Arrogance](https://web.archive.org/web/20150816000
 
 It never really swung back from there. On low life, Skinstad threw three blockers in the way of a rampaging Rhino. Moure smelled something was up and didn't use [Hero's Downfall](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), instead letting everything trade. The Downfall ended up happening to Skinstad's third Elspeth, although the Norwegian had already got some use out of her by removing Moure's Anafenza.
 
-![](http://media.wizards.com/2015/events/gplon15/gplon15_sf2_moure.jpg)  
+![](https://i.ormos.uk/1c/6e/1c6e2f56f68ccdfbfc8d051ff93da6c52c356c380b672dba753408f8bc24c986.jpg)\
 *Matteo Moure*
 
 Moure had another Anafenza. Skinstad had a [Hidden Dragonslayer](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Dragonslayer). The pendulum of the game wobbled around in the middle.

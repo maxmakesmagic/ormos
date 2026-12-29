@@ -104,7 +104,7 @@ Saturday. Sunday. Monday. Tuesday. Wednesday.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_Toronto_300px.png)
+![](https://i.ormos.uk/90/0f/900fc29d2a50b7a121acb9461892bfc39f342785ebb72afb0b9d74a71018c8d4.png)
 
 First up is [Grand Prix Toronto](https://web.archive.org/web/20150501000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-toronto-2015). This two-day Standard event is taking place in the downtown area for the first time, and is sure to be an exciting display of Standard's latest metagame developments. Following last week's Regional Pro Tour Qualifiers, will any new decks emerge…or will old archetypes remain supreme?
 
@@ -112,7 +112,7 @@ Join Marshall Sutcliffe, Randy Buehler, Jacob Van Lunen, Rashad Miller, Richard 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/MTG_Tempest_logo_300px.png)
+![](https://i.ormos.uk/35/81/3581b4520aa7bf82542f0c154ae568f73acc4d654333de531e82d4730a5cc20a.png)
 
 While *Tempest Remastered* isn't being released until May 6, you can watch some of the *Magic Online*-only set in action on Monday, May 4, thanks to *Magic Online Tempest Remastered* Preview Events on Twitch!
 
@@ -172,7 +172,7 @@ Will Turtenwald's devastating performance with Abzan Aggro influence the deck se
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 And if you can't get enough Standard this weekend, then tune in to the [StarCityGames.com Open Series event in Portland](http://www.starcitygames.com/events/020515_portland_fact_sheet.html), where Patrick Sullivan and Matthias Hunt will bring you all the latest from Oregon's big show!
 
@@ -180,6 +180,6 @@ It all starts Saturday at 10:30 a.m. PT/1:30 p.m. ET/5:30 p.m. UTC on the [SCGLi
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 And of course, don't miss Downtime on the [MTGRich Twitch Channel](http://www.twitch.tv/MTGRich), hosted by Rich Hagon, Wednesdays at 8 a.m. PT/11 a.m. ET/2 p.m. UTC!

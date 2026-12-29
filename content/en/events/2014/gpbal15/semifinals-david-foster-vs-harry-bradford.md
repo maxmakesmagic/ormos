@@ -94,7 +94,7 @@ The third game was off to a rough start for Bradford, who mulliganed down to jus
 
 [Heir of the Wilds](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) was Bradford's early play, matched by [Alpine Grizzly](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly) from Foster. They traded, and a face-down [Kheru Spellsnatcher](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Spellsnatcher) then another morph joined the battle. Archer's [Parapet](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parapet) tried to block for Foster, but Bradford's second morph was [Mystic of the Hidden Way](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) that punched through anyway. Foster quickly fell to 14 life, then 12. 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-semi-foster.jpg)
+![](https://i.ormos.uk/31/89/31898949193b4033694bb621dc4da0f0570395674150e40e0d3809f2f78b41a3.jpg)
 
   
 

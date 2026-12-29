@@ -125,7 +125,7 @@ Indeed, [Heart of Kiran](https://web.archive.org/web/20171111000000/https://gath
 
 Against Temur Energy, Yamada believed that it was a 50-50 matchup before side boarding. [Tocatli Honor Guard](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tocatli+Honor+Guard) and [Solemnity](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemnity) were great against energy strategies, since the former prevented a plethora of "enters the battlefield" effects, while the latter shut down energy gain altogether. He felt slightly disadvantaged against Ramunap Red. However he said that control decks were "easy wins". With the rise of Blue-Black Control, Grixis Control, and White-Blue Approach decks, Yamada anticipated control decks to occupy a bigger percentage of the metagame from before.
 
-![](http://media.wizards.com/2017/events/gpsha17/gpShanghai2017_Day1_NobuhiroYamada.jpg)  
+![](https://i.ormos.uk/7f/19/7f190911679dcd19a2bbdb96249559f2a26ed57240a97c39d22cd82456b48681.jpg)\
 *Nobuhiro Yamada*
 
 "This is an aggro deck at heart, with some counterspies. The idea is to resolve some early threats and protect them. [Spell Pierce](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) is surprisingly good while the other counterspells are also tempo plays against expensive spells. Sometimes, [Nimble Obstructionist](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Obstructionist) can counter abilities from [Hazoret the Fervent](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent), [Bomat Courier](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier), and [The Scarab God](https://web.archive.org/web/20171111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God)."
@@ -219,7 +219,7 @@ This was certainly one of the most unique decks of the weekend and we certainly 
 
 Yuya Hosokawa is a Grand Prix regular with almost 30 lifetime Grand Prix attendances. Over the last few years, not only was he an active PPTQ, and RPTQ grinder, he also attended numerous Grand Prix this year. He frequently tunes in to coverage, follows Magic-related news, reads articles, and also practices on Magic Online. Naturally, he found out about Gerard Fabiano's Sultai Pummeler Deck Tech (create link to this Youtube Video - [https://m.youtube.com/watch?v=aEnLSbXGXCM](https://m.youtube.com/watch?v=aEnLSbXGXCM)) which eventually ended up as his weapon of choice this weekend. Modifying the Sultai Energy core, the result was Sultai Pummeler, an energy variant with an exciting combo element.
 
-![](http://media.wizards.com/2017/events/gpsha17/gpShanghai2017_Day1_YuyaHosokawa.jpg)  
+![](https://i.ormos.uk/84/5f/845fe5a04118508983ccc52c1e924aefd77d9a8b5559dcacd7bfb406a1d3bbce.jpg)\
 *Yuya Hosokawa*
 
 Once he discovered this novel idea, Hosokawa decided he wanted to bring it to Shanghai. After running countless games over the last few days, Hosokawa felt confident enough to pilot the deck. He shared that there were two ways to play this deck.
@@ -311,7 +311,7 @@ However, the deck was not without weakness. "Some energy decks play [Walking Bal
 
 After nine rounds of competition, only two out of 713 players finished 9-0, namely Morofuji Takuma and Kojima Tatuya. Let's get to know them a little and help them celebrate their momentous feat!
 
-![](http://media.wizards.com/2017/events/gpsha17/gpShanghai2017_Day1_KojimaTatuya.jpg)  
+![](https://i.ormos.uk/4d/85/4d85632f7a47feee32c82b72c5e1f678f8b14e61d6b3b481365b6ab3932cd86f.jpg)\
 *Kojima Tatuya*
 
 First to reach the finish line was Kojima Tatuya. As an aspiring pro player from Osaka, he participated in all Asian Grand Prix this year and frequently attends PPTQs and RPTQs. To further hone his skills, he practiced further on Magic Online together with his friends and teammates. After watching Guillaume Matignon's rise to the Top 8 with Jeskai Approach, he quickly grew fond of the deck and that was what he decided to play today. How did he feel about his excellent day?
@@ -391,7 +391,7 @@ First to reach the finish line was Kojima Tatuya. As an aspiring pro player from
 </div>
 </section>
 
-![](http://media.wizards.com/2017/events/gpsha17/gpShanghai2017_Day1_TakumaMorofuji.jpg)  
+![](https://i.ormos.uk/34/79/34794663cb0ab5195dff3567ad5d677ae85a3614ab2458806514509e576e8273.jpg)\
 *Takuma Morofuji*
 
 As for the other undefeated player, it was Grand Prix Kobe 2015 Champion, Takuma Morofuji. To finish the day without a scratch, he had to defeat China's very own Liu Yuchen in the Ramunap Red mirror match. Despite stumbling on mana, Morofuji was able to turn things around in a couple of nail-biting games. When questioned why he chose this deck this weekend, Morofuji explained that Ramunap Red was also what he played at the Pro Tour last weekend.

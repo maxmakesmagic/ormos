@@ -87,7 +87,7 @@ A tie into taking a loss was a coordinated assault Rietzl would be hard-pressed 
 
 First, [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) fell. Then, Rietzl took 8 damage to drop to 12 life in one shot. [Prognostic Sphinx](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) was one blocker for the control deck, but four creatures sat across the way. Blocking a token let Cifka drop Rietzl to 5 life, and a second Sphinx led to doubling-blocking the [Crusade](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade)r with [Dragon Mantle](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle). [Courser of Kruphix](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) replaced the fallen flier. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r14_rietzl.jpg)
+![](https://i.ormos.uk/68/92/6892345c6d77546a2d577800a071e271bf1986232d33733054c47ba6e20f8bb0.jpg)
 
 *Rietzl attempts to keep up against his opponent's aggressive draw.* 
 
@@ -105,7 +105,7 @@ However, Cifka's [Gods Willing](https://web.archive.org/web/20140517000000/https
 
 [Phalanx Leader](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader) was Cifka's first play in the second, but others didn't immediately join it for an aggressive start. Rietzl, however, used [Kiora, the Crashing Wave](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave) to gain life and ramp lands with the help of [Courser of Kruphix](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), then did it again on his next turn before adding [Prognostic Sphinx](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) and leaving two mana up. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r14_cifka.jpg)
+![](https://i.ormos.uk/be/89/be89677e3e9b106b377788de462b6aedf59acea490f6ba0e01d2818f883d6545.jpg)
 
 *Cifka maps out a way to overcome his opponent's controlling start.* 
 

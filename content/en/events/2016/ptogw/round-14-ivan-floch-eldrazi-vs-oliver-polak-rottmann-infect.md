@@ -69,7 +69,7 @@ The two chatted about when the first and last times they played were. "Austria a
 
 The two have a casual demeanor with each other, which is good, because this match-up is fierce. The Eldrazi deck has explosive early-game creatures to race Infect, but also has a game-breaking artifact in its pocket, [Chalice of the Void](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void). If Floch can land this spell on his first, or even second turn, everything that makes Infect great becomes its greatest liability. Once one-drop spells are unavailable (and Infect's usual sideboard artifact removal, [Nature's Claim](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim), is also one mana), Floch can take his time and win the game with ease.
 
-*![](http://media.wizards.com/2016/events/ptogw/r14_floch_rottmann.jpg)  
+*![](https://i.ormos.uk/70/73/7073069836abf4446b8f532d0ede324b7d1c47029b8036a4a71b72d6b8347fab.jpg)\
  While Polak-Rottmann went with his tried and true Infect, Ivan Floch was one of the players piloting the utterly brutal and very colorless Eldrazi deck.*
 
 # The Games
@@ -84,7 +84,7 @@ With a [Blighted Agent](https://web.archive.org/web/20160206000000/http://gather
 
 But there was a grave flaw in his plan. Part of the genius of the fully colorless Eldrazi deck was that all the lands are utility lands. This meant that in addition to [Blinkmoth Nexus](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) and the like on the field, Floch played four [Ghost Quarter](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) in the main deck. Floch had one already in plan and Polak-Rottman's land would die the instant it tried to help out.
 
-![](http://media.wizards.com/2016/events/ptogw/r14_floch.jpg)  
+![](https://i.ormos.uk/1e/41/1e41d1e24841541d7f00782c5432d859f4c24a5b366ddf0120845f57a90bb7e8.jpg)\
 *Floch has gotten so close to his third Pro Tour Top 8. Another win virtually clinches it.*
 
 The Austrian tried to animate the land anyway, in case Floch would miss the [Ghost Quarter](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) play. He didn't, and Polak-Rottmann died.
@@ -95,7 +95,7 @@ Ivan Floch played a first-turn 2/2 [Endless One](https://web.archive.org/web/201
 
 But without breaking a sweat, Polak-Rottmann killed the 4/4 and went about his turn. In fact, after his timely [Dismember](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), it looked as if the Austrian had complete control over the board. Floch's hand had two [Reality Smasher](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher), but was a mana short of casting them. Additionally, he also had a [Spellskite](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) to re-target any deadly pump spells, but the Seer had revealed a [Twisted Image](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Image) in Polak-Rottman's hand, [Spellskite](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite)'s #1 enemy.
 
-![](http://media.wizards.com/2016/events/ptogw/r14_rottmann.jpg)  
+![](https://i.ormos.uk/c8/e8/c8e8e52d0e533580b7959756df034b5c317684eb12833b1f153da6e036ece1fb.jpg)\
 *Polak-Rottmann is looking for his breakthrough Pro Tour performance.*
 
 Warily, Floch tapped out to cast a second [Thought-Knot Seer](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), hoping to not see a pump spell in his opponent's hand. The Slovakian was on four poison counters, so the [Noble Hierarch](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) exalted trigger and a +4/+4 pump spell would do it. Floch breathed a sigh of relief when he saw no such card. He took the [Twisted Image](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Image), so next turn he could finally profitably cast his [Spellskite](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite).

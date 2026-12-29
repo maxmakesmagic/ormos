@@ -80,7 +80,7 @@ Gideon looked up from his perch. The small café at which he sat offered a good 
 
 Yet even under the current political duress, the city of Ghirapur gleamed.
 
-![Consulate Surveillance](http://media.wizards.com/2016/images/daily/cardart_KLD_Consulate-Surveillance.jpg)
+![Consulate Surveillance](https://i.ormos.uk/26/3b/263beab60c8cbd3f642a80b1207c9caa61b62c73db337b23c52c3f6da753002e.jpg)
 
 [Consulate Surveillance](https://web.archive.org/web/20161208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consulate+Surveillance) | Art by [Daniel Ljunggren](https://web.archive.org/web/20161208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 
@@ -120,7 +120,7 @@ Quiet moment over. Gideon finished the last of his coffee and stood, beginning h
 
 He found her on the roof. At first, he thought her hair was still aflame, but as he walked closer he realized the sun merely danced off the reds and oranges in a way that shimmered. She sat on the barrier at the edge, facing away from him, her feet dangling over. He came to a stop next to her and followed her gaze out over the city. Yahenni's penthouse was tall enough to offer them a spectacular view, and Gideon marveled briefly at how any being could accumulate such wealth in so short a life—just before the sight of Ghirapur stole away his thoughts. Sprawling streets and towering buildings stretched out before them, metals and chrome gleaming in the waning sunlight, aglow with aether blues that became more prominent as the shadows deepened.
 
-![Inspiring Vantage](http://media.wizards.com/2016/images/daily/cardart_KLD_Inspiring-Vantage.jpg)
+![Inspiring Vantage](https://i.ormos.uk/e1/d6/e1d6277cf50953a63aba34d240f19c0c30244cf8116fad3db0c2e146f2e1faab.jpg)
 
 [Inspiring Vantage](https://web.archive.org/web/20161208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiring+Vantage) | Art by [Jonas De Ro](https://web.archive.org/web/20161208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -264,7 +264,7 @@ For a moment, Liliana looked genuinely speechless. Gideon watched her closely. H
 
 "He hurt something important to me. Destroyed something that was mine." The words were flat, but beneath her tone, Gideon heard the barbs of anger and hatred.
 
-![Art by Karl Kopinski](http://media.wizards.com/2016/images/daily/storyart_D12_zLS8UORg9F.jpg)
+![Art by Karl Kopinski](https://i.ormos.uk/bf/fd/bffd3117a61447f8a4f95eee868bbbad418ebea6f9df7e1f40944f5813a1726f.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20161208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -278,7 +278,7 @@ Gideon sighed and ran a hand over his face. He was certain that wasn't the whole
 
 **Days Later, Bomat District**
 
-![Ballista Charger](http://media.wizards.com/2016/images/daily/cardart_KLD_Ballista-Charger.jpg)
+![Ballista Charger](https://i.ormos.uk/46/dd/46dda8bac05ae0fc84cc2c155f2f62c528d282c9f4ba154a8f1616167be2220a.jpg)
 
 [Ballista Charger](https://web.archive.org/web/20161208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ballista+Charger) | Art by [Sung Choi](https://web.archive.org/web/20161208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sung+Choi%22%5d)
 
@@ -302,7 +302,7 @@ A blink of an eye. One moment, a formidable Consulate charger raced down the str
 
 If the pilot had a response, it was lost as a massive metallic fist slammed into Gideon, sending him flying and crashing through the wall of a nearby building. The pilot looked up, eyes catching the blank stare of a steely gray automaton, towering above him at twelve feet in height, decked out in the reds and golds of the Consulate.
 
-![Built to Last](http://media.wizards.com/2016/images/daily/cardart_KLD_Built-to-Last.jpg)
+![Built to Last](https://i.ormos.uk/bf/bb/bfbbf18a737086835a641fb134cb4c22bbfe215359272f97f23536fac9eb5552.jpg)
 
 [Built to Last](https://web.archive.org/web/20161208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Built+to+Last) | Art by [Svetlin Velinov](https://web.archive.org/web/20161208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -332,7 +332,7 @@ Gideon coughed, trying to recapture the group's attention. "Thanks for coming to
 
 "He has locked himself away in a private workshop, hidden in the central Aether Spire. That's where he's keeping the winning inventor of the Fair and where he's working on something to do with her creation."
 
-![Aetherflux Reservoir](http://media.wizards.com/2016/images/daily/c4rd4r7_AN6AkSxNLQ.jpg)
+![Aetherflux Reservoir](https://i.ormos.uk/9a/56/9a56cf8b058bd3b4166f9c565cec12ad9433980a0a0b960acf792ebd9f16491e.jpg)
 
 [Aetherflux Reservoir](https://web.archive.org/web/20161208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherflux+Reservoir) | Art by [Cliff Childs](https://web.archive.org/web/20161208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 

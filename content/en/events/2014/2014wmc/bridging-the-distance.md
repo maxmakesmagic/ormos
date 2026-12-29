@@ -64,7 +64,7 @@ Or, teams can meet at their local Taco Bell and knock out a few dozen matches in
 
 "We hadn't all met before, but we did all live in the same city, so we would just get together at Taco Bell every few days to play some games," Guatemalan team captain Rigoberto Castellan explained. "We all worked at different times during the day, but Taco Bell was open late every night so it was perfect for us to get together at."
 
-![](http://media.wizards.com/2014/events/2014WMC/team_guatemala.jpg)
+![](https://i.ormos.uk/59/5d/595da82f2249993ae1e10c6d0fa2d5c9f8c33af8c804649dd503256fd6281de6.jpg)
 
 *Team Guatemala found a fast food restaurant that was open late enough to allow the teammates' varying schedules a space for testing.* 
 
@@ -76,7 +76,7 @@ Not everyone was so lucky.
 
 Take Lars Dam, for instance. While he lives in Phuket, Thailand, the rest of his team was all in Bangkok, twelve hours away. That made getting together to test impossible for the 2013 *Magic Online* Championship winner and his teammates. While they communicated some online, Dam, who was also busy preparing for the World Championship, had to largely leave the testing up to his teammates, and he traveled halfway around the world just to meet his teammates Navaphon Kasemsunthorn, Chaichalerm Tavarayuth and Pattana Chalermtanasak in person here in Nice.
 
-![](http://media.wizards.com/2014/events/2014WMC/team_thailand.jpg)
+![](https://i.ormos.uk/11/76/1176d659ab9ed5f097b628aeb48cf8a710b8a959016d35ddf47d9769b45b755c.jpg)
 
 *Unable to join up with his teammates in Bangkok to prepare, Dam left the testing in the hands of his teammates, who are seeing the fruits of their labor today.* 
 
@@ -88,7 +88,7 @@ When it comes to long distances, not many countries can top the Russian Federati
 
 "We had no chance to get together, so we just decided that we would each focus on our decks and prepare that way," Russian captain Dmitriy Butakov said. "We tested a little bit on *Magic* Online, but we didn't meet until we got here on Thursday. But we all worked a lot on our own and we feel prepared."
 
-![](http://media.wizards.com/2014/events/2014WMC/team_russia.jpg)
+![](https://i.ormos.uk/e6/7b/e67b62fca95813ca2a97eb4bcee3784b40992860ab3b6e168e6e869a9d1d8e81.jpg)
 
 *The Russian Federation was sprawled across a space of over 2,000 miles, making offline testing beforehand impossible. Nonetheless, the team worked online as they could.* 
 

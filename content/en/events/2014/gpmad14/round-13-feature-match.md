@@ -60,7 +60,7 @@ The matchup here was [Splinter Twin](https://web.archive.org/web/20141116000000/
 
 Things began slowly but escalated quickly. Dagen had his first play, a [Noble Hierarch](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), only on turn two, but two turns later he was already attacking for 5 with [Siege Rhino](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). Meanwhile, Dickmann, after his obligatory mulligan, had cast [Serum Visions](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions), flashed it back via [Snapcaster Mage](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), and still had not found a single source of red mana, staring glumly at his two basic Islands and two [Desolate Lighthouse](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolate+Lighthouse)s.
 
-![](http://media.wizards.com/2014/events/gpmad14/fm13_dickmann.jpg)
+![](https://i.ormos.uk/06/f2/06f2375bc6ce9e47ccdaa884ccb189aa733cec325cbde461854753b09475197e.jpg)
 
 *Patrick Dickmann*
 

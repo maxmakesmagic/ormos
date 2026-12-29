@@ -78,7 +78,7 @@ He had beaten Carvalho before.
 
 “I did beat him last time we played,” he said to me.
 
-![](http://media.wizards.com/2016/events/gplon16/f_Marcio-Carvalho.jpg)
+![](https://i.ormos.uk/df/d1/dfd16acf93b478b386f128d71943ae60b74b7029f7c9fbe45df6f8dbb804740c.jpg)
 
 “I don't remember,” Carvalho said.
 
@@ -120,7 +120,7 @@ That hope was dashed a turn later when the [Bristling Hydra](https://web.archive
 
 Carvalho held the Hydra back as both developed their boards. The Portuguese Draft Master started to make more aggressive moves on a turn that saw both [Lathnu \[autocard\]Hellion](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lathnu+%5Bautocard%5DHellion)\[/autocard\] and [Spontaneous Artist](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spontaneous+Artist) enter play.
 
-![](http://media.wizards.com/2016/events/gplon16/f_Gabor-Kocsis.jpg)
+![](https://i.ormos.uk/73/9f/739fc07d8e046961afa6ac7510b4fc362c260429f7145db0d91798a937fa6151.jpg)
 
 On a relatively stalled board, Carvalho sent the [Hellion](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellion) in again and again to harass Kocsis's life total. [Lathnu \[autocard\]Hellion](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lathnu+%5Bautocard%5DHellion)\[/autocard\] is a deceptive creature. It's tempting to take the damage in the knowledge the [Hellion](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellion) is eventually going to run out of energy and go away. But Carvalho's deck showed no signs of running out of energy anytime soon.
 

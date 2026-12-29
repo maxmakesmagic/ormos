@@ -78,7 +78,7 @@ render_recovery: []
 ---
 The goblin. The stinking goblin. The fat, stinking goblin. Sidisi sat, slumped in her throne, head bare, crown gone—taken right off her head by the accursed goblin. There was little else she had been able to think about in the past few months except for the goblin and what she would do to him and his clan when she got a hold of them. It had become an obsession. One by one, her most trusted advisors had warned her against the course of blind revenge, and one by one they had met their fate at the maw of the Mother Crocodile at the center of the Kheru Temple pit.
 
-![](http://media.wizards.com/2014/images/daily/cardart_jeeringinstigator.jpg)
+![](https://i.ormos.uk/90/e0/90e0be4742608c6e8331504885a488c6a926b049568c513048230bebbff56524.jpg)
 
 Jeering Instigator | Art by [Willian Murai](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Willian+Murai%22%5d)
 
@@ -108,7 +108,7 @@ Jhinu had been part of the merchant class, from one of the wealthiest families i
 
 Sidisi picked through the fruit, throwing the pieces she had no desire to eat onto the floor. "And what happened to the last relative who brought gold and jewels?"
 
-![](http://media.wizards.com/2014/images/daily/cardart_dutifulreturn.jpg)
+![](https://i.ormos.uk/34/5b/345bd5c1f3dc62f3046d32f22c109ee8cada593a9fdded4b8794d377630ef737.jpg)
 
 Dutiful Return | Art by [Seb McKinnon](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Seb+McKinnon%22%5d)
 
@@ -182,7 +182,7 @@ Sidisi left her throne and approached Jhinu. "I know you have relatives left, an
 
 Jhinu lifted his head and nodded once. From the corner of her eye, Sidisi saw the youth hesitate for half a second, then bounded at the queen. He was unfettered—his shackles attached to nothing at all, just a ruse. His speed was rarely seen in these apes, almost snakelike. Likely the boy had come from the Jeskai, either by force or as a willing participant in the plot. The pause had given Sidisi a moment to react, and with preternatural speed, her tail grabbed Jhinu by the leg and threw him into the youth. He screamed as they tumbled across the marble floor of the palace. The youth attempted to regain his footing, but found the queen's tail around his neck. He reached for the dagger but found it out of his grasp.
 
-![](http://media.wizards.com/2014/images/daily/cardart_throttle.jpg)
+![](https://i.ormos.uk/7a/52/7a523e65ee9f4ac81e843b844e783597abf883132847020710872a5324a58522.jpg)
 
 Throttle | Art by [Wayne Reynolds](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wayne+Reynolds%22%5d)
 
@@ -204,7 +204,7 @@ On the floor, Jhinu gasped for air, black streaks quickly moving across his skin
 
 Sidisi returned to her throne, her head held high now, reminded again of her purpose. Reminded again of the greatness of the dragons, and the ruthlessness that had for so long made them the rulers of this world. Allowing Jhinu to live just to watch him suffer was a form of mercy in disguise. Mercy, the greatest sin of all sins, had almost cost Sidisi her life. It was an emotion that even in its barest form, she would never show again.
 
-![](http://media.wizards.com/2014/images/daily/cardart_sidisibroodtyrant.jpg)
+![](https://i.ormos.uk/ac/50/ac50cbccbe87e1d2023950172799e96c7ba0c3be3d47d7fdfb2c9590f6bec1c3.jpg)
 
 Sidisi, Brood Tyrant | Art by [Karl Kopinski](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Karl+Kopinski%22%5d)
 

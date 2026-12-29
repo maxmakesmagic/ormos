@@ -82,7 +82,7 @@ The ring's final wearer was a task mage named Jaya Ballard—Jodah's trusted con
 
 The *Commander (2017 Edition)* card takes us back to Mairsil, the Pretender at the height of his corporeal powers. His ability is evocative of the moment when he decided to imprison Ith beneath the citadel. When Mairsil enters the battlefield, you can "cage" a creature from your hand to give Mairsil access to their activated abilities. Mairsil becomes much more powerful, naturally, but it comes at a cost: whatever permanent you decided to cage is probably going to be trapped in exile for the rest of the game. That you have to remove a card from your hand to use Mairsil is a great way to represent his villainy, too. Mairsil didn't betray just anybody—Ith was his master. If you want to use Mairsil, the Pretender to the fullest of his abilities, you're going to have to make some tough choices about the other folks in your deck. Might I recommend exiling [Ith, High Arcanist](https://web.archive.org/web/20170810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=114903)? His activated ability is alluringly powerful . . .
 
-![Art by Izzy](http://media.wizards.com/2017/images/daily/c4rd4r7_DsOtMZtzV5.jpg)
+![Art by Izzy](https://i.ormos.uk/53/21/532144f9efb705626876747211af2820c09689d599a12a8cf14e3fe93d436358.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20170810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 

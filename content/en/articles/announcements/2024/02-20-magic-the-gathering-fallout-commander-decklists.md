@@ -67,22 +67,22 @@ render_recovery:
 ---
 The dystopian, post-nuclear world of *Fallout* meets *Magic: The Gathering* on March 8, 2024, in the release of [*Magic: The Gathering® – Fallout®*](https://web.archive.org/web/20240220000000/https://magic.wizards.com/products/fallout), and we have four new Commander decks that let you scavenge, irradiate, strategize, and mechanize on the battlefield (check out [all the cards in the *Magic: The Gathering® – Fallout®* Card Image Gallery](https://web.archive.org/web/20240220000000/https://magic.wizards.com/en/products/fallout/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products)).
 
-![Hail, Caesar (Red-White-Black)](https://media.wizards.com/2023/images/daily/en_WTBuGgmFS1tp.png)
+![Hail, Caesar (Red-White-Black)](https://i.ormos.uk/76/30/7630444e8b1f2763fa8d0e5e2546777df8fd6f577491880cd542de2c60cd8a8f.png)
 
 Hail, Caesar (Red-White-Black) 
 
  
 
-![Scrappy Survivors (Red-Green-White)](https://media.wizards.com/2023/images/daily/en_YSWRQGMENbeO.png)  
+![Scrappy Survivors (Red-Green-White)](https://i.ormos.uk/4b/96/4b960e72a7a16d33f81481c882def81c50ed9bdcf1141bd5b46f039ac11b556d.png)\
 Scrappy Survivors (Red-Green-White) 
 
-![Science! (Blue-White-Red)](https://media.wizards.com/2023/images/daily/en_sppKQTenvNUD.png)
+![Science! (Blue-White-Red)](https://i.ormos.uk/ea/6d/ea6dd94acb59600f55675597449fab871eb7066225af5bf1e4930341753b0837.png)
 
 Science! (Blue-White-Red) 
 
  
 
-![Mutant Menace (Black-Green-Blue)](https://media.wizards.com/2023/images/daily/en_BFwDPokFbkxB.png)  
+![Mutant Menace (Black-Green-Blue)](https://i.ormos.uk/52/26/522639334ad9828879bde17e177b6a215c24c876b1c097d2c19d157e0285f7cb.png)\
 Mutant Menace (Black-Green-Blue) 
 
 Each box has a complete Commander deck that is ready to play:
@@ -149,7 +149,7 @@ The complete decklists for all *Magic: The Gathering® – Fallout®* Commander 
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240220000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/J9HZDuT4X) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240220000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/J9HZDuT4X)
 
 * * *
 

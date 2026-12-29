@@ -63,7 +63,7 @@ Limited formats can be a tough nut to crack, and it's why you often see familiar
 
 Among the Top 8 was two-time Australian Grand Prix champion James Zhang, proving his mastery of navigating his home continent's GPs. [Grand Prix Minneapolis](/en/events/2014/gpmin14/parks-great-scape-in-minneapolis) champion Park Jun Young also earned his career fourth GP Top 8. And of course, Japanese pro Tomoharu Saito made an appearance, having secured his incredible *twentieth* Grand Prix Top 8 in Sydney along with a really awesome profile photo.
 
-![](http://media.wizards.com/images/magic/daily/op/OP20140827_Saito.jpg)
+![](https://i.ormos.uk/b3/e2/b3e278e4f0873e6fd669c7069abfc7751b2eda1428c19ce99e81e964389f394c.jpg)
 
 *Tomoharu Saito unleashed his inner Apex Predator in Sydney with his incredible twentieth career Grand Prix Top 8.*
 
@@ -73,7 +73,7 @@ In the end, however, none of the seasoned veterans hoisted the trophy. Instead, 
 
 That man? Paul Jackson. The 23-year-old rookie from Perth paid no heed to a stacked Top 8 and, with a Spectra Ward-powered white-blue deck, barreled through his three opponents in the Top 8 to claim the trophy.
 
-![](http://media.wizards.com/images/magic/daily/op/OP20140827_Jackson.jpg)
+![](https://i.ormos.uk/cf/7e/cf7ed6afd441ed8a60d05313cb581143cadb8577dc2629aa08b87bbbe61f3da2.jpg)
 
 *Paul Jackson*
 
@@ -93,7 +93,7 @@ Another key story came out of the Top 8, and it's the increasingly amazing year 
 
 However, it was ultimately Teruya Kakumae who burned himself in the minds of many, when his Modern Burn deck earned him the trophy at the end of it all. Burn has been a popular archetype during the Pro Tour Qualifier season, and Kakumae's performance with the deck has only gone to show that Burn is here to stay in the Modern metagame.
 
-![](http://media.wizards.com/images/magic/daily/op/OP20140827_Kobewinner.jpg)
+![](https://i.ormos.uk/0e/92/0e92425432cb55c1e51e8ce667ba4522e2e1351b056f1b368baae5f69dbd0ecb.jpg)
 
 *Teruya Kakumae*
 

@@ -66,7 +66,7 @@ Take Paul Rietzl, for instance, a renowned Hall of Famer, *Magic* legend, and a 
 
 "Not everyone agrees on the set, and it's entirely possible they figured out something I missed," Rietzl said. "There are definitely some things that have surprised me a little. Coming in, I valued cards that could remove creatures from combat like [Containment Membrane](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Containment+Membrane) highly, but those don't match up very well against something like Eldrazi Depleter. Looking back, I think I'd value more highly cards that don't require getting into combat to be effective."
 
-![](http://media.wizards.com/2016/events/ptogw/rietzL_draft.jpg)  
+![](https://i.ormos.uk/9f/29/9f29e88c9b73580600fdd86f52ec5d3876e38b621c16e4f181fd2fc63f849c17.jpg)\
 *Hall of famer Paul Rietzl has found consistent success drafting at the Pro Tour, in large part because he fully admits he doesn't know everything there is to know about the format.*
 
 Matej Zatlkaj is a member of Team EUreka, and one of those who arrived at the tournament at odds with Rietzl's thinking when it came to the red-white deck. And, while he said disagreement means some teams may be working with different information than others, it's also a good thing when it comes to a Pro Tour format.
@@ -75,7 +75,7 @@ Matej Zatlkaj is a member of Team EUreka, and one of those who arrived at the to
 
 Not only do different teams end up with different ideas on the format, those ideas often change over time. Team EUreka entered Grand Prix Mexico City last week with the belief that the format had slowed down significantly since *Battle for Zendikar* and that aggressive decks were difficult to find success with. But a Grand Prix and further testing later, and Zatlkaj said they had actually come around to the belief that aggressive decks were very viable.
 
-![](http://media.wizards.com/2016/events/ptogw/bigz_draft.jpg)  
+![](https://i.ormos.uk/01/92/0192a0a9bec6d5106ccb1a8878b3f51eb0132fe9799c1eccc4bbf5255f065d3b.jpg)\
 *Matej Zatlkaj and Team EUreka put in a lot of time into testing for Pro Tour* Oath of the Gatewatch*.* 
 
 "Because of all the Support cards, creatures get big really fast," explained Zatlkaj. "Even the white-black deck, which can be slower, can start fast with [Kor Scythemaster](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Scythemaster) and +1/+1 counters. A lot of the *Battle for Zendikar* cards that weren't very good have gotten better too. Cards like [Tandem Tactics](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tandem+Tactics) and [Lithomancer's Focus](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lithomancer%27s+Focus) were only okay before, but better now because they help to enable surge."

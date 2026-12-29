@@ -67,7 +67,7 @@ Carvalho was all smiles. "Running hot," he commented. "I think Shota \[Yasooka, 
 
 Donald Smith couldn't look back on quite as big of a career. As for notable results, he had but one Grand Prix Top 8 to his name, compared to Carvalho's thirteen. His Pro Tour debut had only been at Pro Tour *Battle for Zendikar*, although it was, admittedly, rather a good one, ending with him in 23rd place. Then, at Pro Tour *Kaladesh*, Smith did slightly better, finishing in 21st place. And now he was playing in his first Top 8, determining to make it count. 
 
-![](http://media.wizards.com/2017/events/ptaer/sf_carvalho_smith.jpg)  
+![](https://i.ormos.uk/d7/21/d7215f512f804b6469a5e88a159fd6a9f32b47515222902734d41029eb72cddf.jpg)\
 *Márcio Carvalho and Donald Smith started their engines for the first of two semifinals mirror matches featuring dueling Mardu Vehicle decks.* 
 
 # The Games
@@ -80,7 +80,7 @@ Going first in the second game, Smith wasted no time to fight for tempo, killing
 
 Over the next couple of turns, Carvalho cast [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) and [Thalia, Heretic Cathar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Heretic+Cathar), Smith had [Aethersphere Harvester](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) and [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar). Still, the untapped Thalia didn't allow Smith to make much progress. Instead, Carvalho got in there with both of his creatures. Smith crewed [Aethersphere Harvester](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) and blocked [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist). After combat, Carvalho killed the Vehicle with [Shock](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and summoned a pair of [Thraben Inspector](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector)s.
 
-![](http://media.wizards.com/2017/events/ptaer/sf_carvalho.jpg)  
+![](https://i.ormos.uk/09/9b/099b595585d5863af02a4b4ed986dbbc4a183a2da7e69042103865ed465c4eca.jpg)\
 *Carvalho has cruised to the top of the leaderboard this season with multiple Grand Prix wins, and he's now in position to take home a Pro Tour title.* 
 
 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) had a cameo on Smith's side, dropping off an emblem which allowed [Scrapheap Scrounger](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) and [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar) to attack for 8, leaving Carvalho at 9. Carvalho simply cast [Pia Nalaar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) and held back with Thalia again, denying Smith options for profitable attacks.
@@ -91,7 +91,7 @@ The players had been asked to wear headsets specifically to combat undue influen
 
 While sideboarding Smith asked whether he could take a look at Carvalho's decklist, and a judge brought over the players' lists and handed them to Smith.
 
-![](http://media.wizards.com/2017/events/ptaer/sf_smith.jpg)  
+![](https://i.ormos.uk/72/63/7263885909e7bdb10a28bac6c8f635e61b2341c212cba436bdb22114827b7b2c.jpg)\
 *Smith has quickly propelled himself to the top, locking up invitations to Pro Tours for the rest of the season.* 
 
 "Do you want mine?" he offered.

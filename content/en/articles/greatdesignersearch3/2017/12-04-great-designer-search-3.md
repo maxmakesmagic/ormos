@@ -75,4 +75,4 @@ To sign up to participate in the *Great Designer Search*, you must be a United S
 
 Numerous current Wizards employees were discovered through past *Great Designer Searches*. If you've always wanted to become a *Magic* designer, the *Great Designer Search* might be your chance. If you meet the above criteria, click below to enter.
 
-[![](https://media.wizards.com/2017/images/daily/H8UBFVZrdV_GDS3.jpg)](https://web.archive.org/web/20171204000000/https://magic.wizards.com/gds3/sign-up)
+[![](https://i.ormos.uk/20/6d/206de1b46a2225448b52afb14c1e7b6a18575a114f5e33466b35afe0b64220f2.jpg)](https://web.archive.org/web/20171204000000/https://magic.wizards.com/gds3/sign-up)

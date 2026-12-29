@@ -152,4 +152,4 @@ During the soft launch, we will be closely monitoring all feedback with regard t
 
 We will have more information regarding how teams may register for the soft launch, along with the official rules and guidelines of the *Magic* Pro Tour Team Series, posted in the fourth quarter of 2016, so check back then for all of the details.
 
-![](http://media.wizards.com/2016/images/daily/NEWS20160802_Timeline.png)
+![](https://i.ormos.uk/51/5e/515ea148ebcd7855592d43805dc4a2d6bb8557030bac9738acbe1592ad035537.png)

@@ -70,7 +70,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-The [second Secretversary party is in full swing](/en/articles/feature/2021/11-18-your-superdrop-super-invite-for-secret-lairs-second-secretversary-party), and this year we pulled out all the stops by including an entire Commander deck as a *Secret Lair* drop! [![Secret Lair Second Secretversary](https://media.wizards.com/2021/images/daily/n37wc9q7q6mw.jpg)](https://web.archive.org/web/20211118000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=secretversary-2021) Behold *Heads I Win, Tails You Lose*, a deck dedicated to having a flipping good time.
+The [second Secretversary party is in full swing](/en/articles/feature/2021/11-18-your-superdrop-super-invite-for-secret-lairs-second-secretversary-party), and this year we pulled out all the stops by including an entire Commander deck as a *Secret Lair* drop! [![Secret Lair Second Secretversary](https://i.ormos.uk/89/fa/89fa0edf92e07e0cf7e04ee38e9a578f009c1f122aa10001b2756254a547ca67.jpg)](https://web.archive.org/web/20211118000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=secretversary-2021) Behold *Heads I Win, Tails You Lose*, a deck dedicated to having a flipping good time.
 
 ![Zndrsplt, Eye of Wisdom side a](https://media.wizards.com/2021/images/daily/EuehDnywWe.png)
 

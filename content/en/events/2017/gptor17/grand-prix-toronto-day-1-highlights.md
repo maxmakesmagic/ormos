@@ -62,7 +62,7 @@ Cosplay has become more and more common in the *Magic* community. Not long ago i
 
 And we'll never get tired of seeing great cosplay.
 
-![](http://media.wizards.com/2017/events/gptor17/h_GP_Tor17_BolasCosplay.jpg)
+![](https://i.ormos.uk/40/cb/40cb566b87139bf8810b51a743bb83b673b701e82d5c8ac5780ec8008f698618.jpg)
 
 The hour of devastation has come in Toronto... and what would that hour be without Nicol Bolas? Courtney "PurpleRogue" Pozzolo made sure the dragon could spread its wings, and thanks to a cosplay she spent two months working on, that's exactly what happened this weekend.
 
@@ -84,7 +84,7 @@ What that means is that games become all about grinding out value over the long 
 
 And, in case you were curious, [Nicol Bolas, God-Pharaoh](https://web.archive.org/web/20170722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+God-Pharaoh) is a good *Magic* card. 
 
-![](http://media.wizards.com/2017/events/gptor17/h_GP_TOR17_CrazyBoard.jpg)
+![](https://i.ormos.uk/88/a8/88a8375dd64003d297bb4515cd7bb575ef6063bb703544d48e238b49a0c87067.jpg)
 
 # Drago's Impressive Run
 
@@ -94,7 +94,7 @@ Look no further than [Lucas Kiefer at Grand Prix Kyoto](/en/events/2017/gpkyo17/
 
 Not to be outdone, the Grand Prix here in Canada featured its own impressive prodigy. Thirteen-year-old Drago Jukic knocked off good player after player as he finished Day 1 7-2. Even more impressive is that this isn't an outlier, the up-and-comer finished 23rd at Grand Prix Montreal just two months ago.
 
-![](http://media.wizards.com/2017/events/gptor17/h_GP_Tor17_DragoPlaying.jpg)
+![](https://i.ormos.uk/ae/70/ae70f7f92946c8b7a4c6d8362f1634f19dc6363e6d4491a665f5be29541d7de9.jpg)
 
 And may I just say, he's looked pretty intimidating in doing so.
 
@@ -102,7 +102,7 @@ And may I just say, he's looked pretty intimidating in doing so.
 
 In 2016, Doug Potter was working hard on getting on the *Magic* train. He was playing every tournament he could and working hard in his personal time to get better. The move paid off, as the Canadian favorite made the Top 8 of the Grand Prix, earning his seventh Pro Tour invite in the process. 
 
-![](http://media.wizards.com/2017/events/gptor17/h_GP_TOR17_Potter.jpg)
+![](https://i.ormos.uk/07/e1/07e19a6079a6ecaf58d3c670ab58abf5e55aaf51850602aea53df922f0e76ec5.jpg)
 
 By contrast, after taking a bit of a break from competitive *Magic*, Potter came back to Toronto a little more relaxed – he hadn't even looked at the full set. 
 
@@ -118,5 +118,5 @@ Ben Weitz, Brendan Mcnamara, Abe Corrigan, and Andrew Noworaj finished with 27 p
 
 Of course, competition on Sunday will be fierce as players return for *Hour of Devastation* draft. It's going to be exciting race to the finish line! 
 
-![](http://media.wizards.com/2017/events/gptor17/h_GP_TOR17_Undefeated1.jpg)  
+![](https://i.ormos.uk/9f/b0/9fb0640b9023e25ce7b21f7acf0b805ce4820cddc9e06d379b93532092733203.jpg)\
 *Brendan Mcnamara, Abe Corrigan, Doug Potter, Ben Weitz, and Andrew Noworaj.*

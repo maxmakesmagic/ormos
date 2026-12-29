@@ -61,7 +61,7 @@ render_recovery:
 ---
 Recently, many control mages were tempted by [Nahiri, the Harbinger](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger) to switch to the Jeskai clan. But in the Top 100 after Day 1, I was surprised to see multiple players who had stuck with good old Blue-White Control.
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Brian-Cooper.jpg)
+![](https://i.ormos.uk/1b/aa/1baad11914dea4b4ba31973339f9abfd9fa61ff09fe353748e41ca53cf5029d1.jpg)
 
 One of them was Brian Cooper, who runs the Gaming Center in Perryville,Missouri in daily life and who found himself (after beating Paulo Vitor Damo Da Rosa in Round 11) at a 10-1 record at Grand Prix Indianapolis.
 

@@ -65,7 +65,7 @@ Before we get to that, I want to talk a bit about the man, the myth, the unassum
 
 Each card pile is organized with care and precision. After discounting an entire color, instead of haphazardly pushing the cards to the side, they're stacked, and certain cards are angled differently if they have potential contextual uses. When deciding cuts, the cards under the knife are placed sideways in between the piles of definite cards and are each given their due consideration.
 
-![](http://media.wizards.com/2014/events/gpslc14/Ochoa%27s%20Initial%20Layout.jpg)
+![](https://i.ormos.uk/8e/12/8e12ce39d18aba0be4b76b1112e8bc027c2220cab220b5f842d2863b4cca9b3f.jpg)
 
   
 
@@ -85,7 +85,7 @@ One by one, he went through the other colors, returning to themes we'd briefly d
 
 He then moved to Calcano's final color, green. "A lot of late game, but it's all pretty expensive," he said while also formulating the thoughts in his head. "The [Oreskos Swiftclaw](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Swiftclaw) is worth it as a blocker in this version of the deck." "The aggro support outside of white isn't really there though, and we don't have [Sanctified Charge](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctified+Charge)." He went through the red cards again, "That guy's good . . . good . . . good." 
 
-![](http://media.wizards.com/2014/events/gpslc14/Ochoa%20Deck%20with%20One%20Thumb.jpg)
+![](https://i.ormos.uk/6c/8b/6c8b7647bec86fe3e81fa9dc8ffb3aa844f0f900bf7e25bdfc916e31c00ff34a.jpg)
 
   
 

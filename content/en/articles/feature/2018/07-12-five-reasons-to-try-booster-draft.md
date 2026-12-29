@@ -137,7 +137,7 @@ What now?
 
 Well, sometimes you'll just sort those cards into your collection or take pieces apart to put into decks. But, especially if you're newer and you're just starting to build your own decks, this Draft deck could be the seed of a brand-new deck!
 
-![Dryad Greenseeker](https://media.wizards.com/2018/images/daily/cardart_M19_Dryad-Greenseeker.jpg)
+![Dryad Greenseeker](https://i.ormos.uk/c3/01/c301fa5dd47965475daecbe7c49e47313adb83781593f6ebd76e772e22226611.jpg)
 
 [Dryad Greenseeker](https://web.archive.org/web/20180712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Greenseeker) | Art by: [Greg Opalinski](https://web.archive.org/web/20180712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BGreg%5D+%5BOpalinski%5D)
 

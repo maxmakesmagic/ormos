@@ -57,7 +57,7 @@ It's a tie!
 
 Before [Worlds](/en/events/2010/worlds10/theres-no-jace-like-guillaume) this weekend, Brad Nelson was the frontrunner in the Player of the Year race. Combine a rough patch of playing on Brad's part and an amazing run for Guillaume Matignon (he did win the whole thing, after all), and the result? A tie!
 
-![](http://media.wizards.com/images/magic/daily/activity/da602_players.jpg) 
+![](https://i.ormos.uk/74/29/74291730eea578bb276a622480adc244b902f0f1d335ebbe5216686da46192c9.jpg)
 
   
 

@@ -61,7 +61,7 @@ render_recovery:
 ---
 As Grand Prix Singapore - and 2017 - drew close, we invite you to join us in celebrating the most memorable moments of the weekend and the year.
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day2_Venue.jpg)
+![](https://i.ormos.uk/22/69/22696bf0b4a1b27f732f470dda65e60e36fe0e827efb2bc071edbe1003512d66.jpg)
 
 # **Bidding Goodbye to Triple Ixalan Draft**
 
@@ -73,7 +73,7 @@ Toshiya Kanegawa and Pirates
 
 What made his Pirate deck tick?
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day2_ToshiyaKanegawa.jpg)
+![](https://i.ormos.uk/f6/44/f6443128fe5da731ffee9bc7dc1281fc83bd489fd7214bddad809a64808a1f3e.jpg)
 
 “The most important commons are [Siren Lookout](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+Lookout), [Vanquish the Weak](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vanquish+the+Weak), and Pirate Cutlass. The best card in the deck is [Hostage Taker](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostage+Taker), and I can protect it with [Dive Down](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Down), [Kitesail Freebooter](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitesail+Freebooter) and even [Duress](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) or reuse it with Siren’s Ruse and [March of the Drowned](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Drowned) - a card which I think is still very undervalued now. The four copies of Wanted Scoundrel really pushed my deck’s power to the extreme."
 
@@ -165,7 +165,7 @@ Naturally, he went 3-0 with this masterpiece in Pod 1. According to one of Kaneg
 
 Ekapong Pornpromlikit and Dinosaurs
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day2_-EkapongPornpromlikit.jpg)  
+![](https://i.ormos.uk/7d/5f/7d5fb4251726b7f93e707173d60dbbf9dbc4c6e5b4cded0d0b143fea02199ebb.jpg)\
 *Ekapong Pornpromlikit showed off his MVP of the morning.*
 
 Ekapong Pornpromlikit made the two-hour trip from his homeland to the shores of Singapore.. He participated in about 15 Grand Prix within the last few years and described himself as “an inspiring grinder who hopes to play in the Pro Tour one day." He went 2-1 with this deck, attributing the loss to unfortunate mana issues.
@@ -268,7 +268,7 @@ Today, he might have the power of [Huatli, Warrior Poet](https://web.archive.org
 
 Wu Yanfei and Zhang Yi and Vampires
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day2_ZhangYiWuYanfei.jpg)  
+![](https://i.ormos.uk/33/01/3301eccb951aba9c81705fb0fba7e887afe6476b9daa57c8cee40f36db5d636a.jpg)\
 *Wu Yanfei and Zhang Yi showcased the best cards in their Vampires deck!*
 
 Wu Yanfei and Zhang Yi were from China, and they frequently travel with five-time Grand Prix Top 8 competitor Liu Yuchen and three-time Grand Prix Top 8 competitor Qi Wentao on their conquests. Wu and Zhang were also Level 1 and Level 2 judges respectively. Coincidentally, both of them drafted White-Black Vampires in the second pod and were happy to showcase a glimpse of their decks.
@@ -367,7 +367,7 @@ A couple of Kumena’s Speaker would have been sweet, but [River Sneak](https://
 
 However, the best cards were the five copies of River Heralds’ Boon! Wow. Winning out this draft, Chew moved up to 10-2 and remained a strong contender. However, his second Blue-Green Merfolk was not quite as strong as the first one, and he could only finish in 18th place this weekend.
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day2_KelvinChew.jpg)  
+![](https://i.ormos.uk/8a/d7/8ad71753e8512f1330c0e2e172bd520c8c0aae1e6e3d965dfa84dd16b6515c4f.jpg)\
 *Kelvin Chew and his “ridiculous” Merfolk deck.*
 
 # **Bidding Goodbye to 2017**
@@ -378,7 +378,7 @@ Huang Hao-Shan
 
 As for six-time Grand Prix Top 8 competitor Huang Hao-Shan, he may not be home in Taiwan in the coming fortnight. “I know it’s a great time to take a break at home, but I might be doing a mileage run to the United States to maintain my airline level. With just two more weeks to go before 2017 closes, I have to make the trip right after Grand Prix Singapore."
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day2_-HuangHaoShan.jpg)  
+![](https://i.ormos.uk/8b/f5/8bf5277bc8f4b1911a1f8be4e4b60ddeb858a3bbe1be62b21acd0f5885494b0e.jpg)\
 *Huang Hao-Shan, the professional jet-setter.*
 
 As a frequent globetrotter and Grand Prix grinder, it was imperative for him to maintain some special flying privileges for additional comfort. Imagine chaining a few Grand Prix in a row back-to-back? A short rejuvenation session at the lounge or an occasional Business Class upgrade would go a long way in providing some needed respite. Huang will probably be headed for Las Vegas and spending his Christmas there, before flying back on New Year’s Eve for a gathering with friends. After that, he will finally find some time to sort out his 2018 schedule, as he had numerous events he wished to attend.
@@ -393,7 +393,7 @@ Ken Yukuhiro had three Pro Tour Top 8s as well as seven Grand Prix Top 8s - incl
 
 “For 2017, the highlight was winning the Pro Tour Team Series together with all my teammates from Team Musashi. It was also great to be able to play in the World Championship for the first time. I did badly there, but it was an exciting experience to play with all the top players in the world. Every opponent was so skilled, and it was a great challenge for myself."
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day2_-KenYukuhiro.jpg)  
+![](https://i.ormos.uk/7a/55/7a559ffa76a25f5cdebe945158a579e5723822a7c7fd7955956d2474766a953d.jpg)\
 *Ken Yukuhiro was looking forward to the “Christmas Musashi Party.*
 
 This Christmas, Team Musashi will be having a Christmas party together. “We (Shota Yasooka, Yuuki Ishikawa, Teruya Kakumae, Yuuya Watanabe) will be meeting up to play some board games and Magic, ordering some food, and counting down together. (Kentaro) Yamamoto is unable to attend due to family reasons, but we will still have a lot of fun." Then, for New Year’s, he will be traveling from Tokyo (where he resided) back to his hometown in Fukuoka. The five-hour trip by bullet train will bring him home to his family. “Mom and Dad will be happy to see me," Yukuhiro added.
@@ -406,7 +406,7 @@ For two-time Grand Prix Top 8 competitor Wee Pang Ming, his plan for Christmas a
 
 Despite not doing well at the World Magic Cup, he remained proud of his country and team. However, Wee’s best memory of 2017 was winning Malaysia Nationals. “Winning Nationals validated the hours of work I’ve put in over the years. It is a source of satisfaction to have my efforts justified."
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day2_-WeePangMing.jpg)  
+![](https://i.ormos.uk/fe/64/fe6494c3426bf2097bdd6534b2c390e70054889de4a0da2e196861c0de03ab36.jpg)\
 *Wee Pang Ming was most glad to win Malaysia Nationals this year.*
 
 Going forward, the Bronze Pro wished to take his game to the next level. After Pro Tour Rivals in Bilbao, he would be attending a team Grand Prix in Sydney together with two of Malaysia's best players, Chye Yian Hsiang and Joe Soh. Both Wee’s teammates were Grand Prix winners, and he hoped to qualify for Pro Tour 25th Anniversary together. “My modest goal for 2018 would be to go for Silver. A good result at the Pro Tour is my dream."
@@ -415,7 +415,7 @@ Wee had some words for his friends and fellow Magic players back home. “Magic 
 
 # **Shuhei Nakamura Broke The Four-Way Tie**
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day2_-ShuheiNakamura.jpg)  
+![](https://i.ormos.uk/21/19/211955a1dc2aeb110a2185b64400c956991b847daf9f80f46e70c54a189c07c1.jpg)\
 *Shuhei Nakamura’s a little abashed to admit how awesome he is.*
 
 It was unsurprising for Pro Tour Hall of Famer Shuhei Nakamura to make (yet) another Grand Prix Top 8. However, he was surprised to make it in with an [X](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=X)-3 record. To sweeten the deal, today’s performance broke the four-way tie between four of the most magnificent Grand Prix Masters of all time. Martin Juza, Oliver Ruel, Yuuya Watanabe, and Nakamura-san himself all had 28 Lifetime Grand Prix Top 8s before this weekend. Nakamura was bumped up to 29, making him numero uno not only regarding Top 8 appearances but also the number of victories as well. For the record, Nakamura won seven Grand Prix and remained the only person to ever win at least one Grand Prix in each Magic Geo-Region.
@@ -424,7 +424,7 @@ All eyes will be on Nakamura’s every move because his next Top 8 will make him
 
 # **Saito (Nearly) Slaughters Singapore (Again)**
 
-**![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_TomoharuSaito2009.jpg)**  
+**![](https://i.ormos.uk/83/1f/831f813b52e6c18c430c1e8cb380478671e49927ebd5891346a484b6000d20c6.jpg)**\
 *Grand Prix Singapore 2009 Champion*
 
 A trip down memory lane is always befitting when you’re nearing a time where everyone sings Auld Lang Syne. Eight years ago, Tomoharu Saito won Grand Prix Singapore 2009. The headlines screamed “[Saito Slaughters Singapore](https://web.archive.org/web/20171217000000/https://magic.wizards.com/en/eventcoverage/gpsin09)” , and it became one of the most iconic catchphrases in Magic pop culture. When he went 9-0 on Day One and cruised into Day Two, it looked like he was on track to repeat. I jokingly told him over dinner that if he won, I would use “Saito [Slaughter](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter)s Singapore Again!".
@@ -433,11 +433,11 @@ However, it was not to be. After beating Nakamura in the quarterfinals, he lost 
 
  
 
-![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_SaitoHootingMandrills2.jpg)
+![](https://i.ormos.uk/92/02/92024de1e36345fe521700ac8072c6c3d865debe979d796e7949e8aeb132e83d.jpg)
 
 # **Master Zhong Defends Home Turf**
 
-**![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_LimZhongyi1.jpg)**
+**![](https://i.ormos.uk/c7/e4/c7e437b9fb31373993b53e7f02461bf5528891a05304db983748431e93ce00eb.jpg)**
 
 Two weeks ago, Lim Zhong Yi attended the World Magic Cup as the National Champion of Singapore. He and his team crashed out “like blue ice falling out of an airplane lavatory." It was a little depressing, but Lim did not allow it to dampen his spirits. He went to the beautiful coasts of Nice, France to soak in the beautiful scenery, recharge himself, and to “find some inner peace," just like he said he would on his Facebook wall.
 
@@ -447,8 +447,8 @@ Affectionately known as Master Zhong by the locals, Lim had been on a relentless
 
 For the past two Grand Prix Singapore, there was a Singaporean player in the finals - former National Champions Steven Tan and Chapman Sim (that’s me!). However, Masaaki Hitomi and Ken Yukuhiro took the trophy back to Japan, far away from us. Sian, right? Thankfully, this time around, Lim managed to win it for us all. Also, the only prior occasions where a Singaporean player won Grand Prix Singapore stretched back to 2000 and 2001, which were won by Sam Lau (also a National Champion) and Albertus Law respectively.
 
-**![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_LimZhongyi2.jpg)**
+**![](https://i.ormos.uk/cb/53/cb539914c0e75091aaa7ed6dc399831bdb66c9ddb5d2aa545837c1f07eafceed.jpg)**
 
 Assembling a White-Black Vampires deck (interestingly, the twenty-four boosters in the Top 8 draft did not offer a single [Anointed Deacon](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Deacon)), Lim used the lethal combo of [Call to the Feast](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Feast) and [Sanctum Seeker](https://web.archive.org/web/20171217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Seeker) to defeat Pan Minxing in the finals. Without bias, this win was genuinely monumental for the Singaporean community. Once again, congratulations to Lim Zhong Yi for winning Grand Prix Singapore 2017!
 
-**![](https://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Top8_LimZhongyi3.jpg)**
+**![](https://i.ormos.uk/7e/86/7e86ec2add64ee89c83868b9ff80b0bcf5f53daf88d8e4357774a20329418b25.jpg)**

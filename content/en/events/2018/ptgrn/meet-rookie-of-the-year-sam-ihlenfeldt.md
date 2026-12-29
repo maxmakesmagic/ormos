@@ -58,7 +58,7 @@ The Pro Tour is a serious place. Tens of thousands of dollars on the line. Pro P
 
 Then there's your 2017–18 Rookie of the Year Sam Ihlenfeldt, playing Brawl with the remnants of his "front-desk Sealed" pool in between rounds.
 
-![](http://media.wizards.com/2018/events/ptgrn/ptgrn-Sam-Ihlenfeldt-2.jpg)  
+![](https://i.ormos.uk/28/ec/28ecba5360fd0bc586a86cf81fa1e29247c64ab772c69a0e0d70464a3d4d626e.jpg)\
 *Sam Ihlenfeldt playing Brawl for fun at Pro Tour* Guilds of Ravnica
 
 "One of the most important things to me is to make sure I have fun playing," he explained. "So I played Sealed with the \[customer service\] desk and then we made Brawl afterward and had a lot of fun. I want to make sure I enjoy *Magic* when I'm playing and not just when I'm winning, and that means doing more than just playing competitive *Magic*."
@@ -79,4 +79,4 @@ And like he had all season, Ihlenfeldt came through when it mattered most; he ea
 
 Your 2017–18 Rookie of the Year, Sam Ihlenfeldt.
 
-![](http://media.wizards.com/2018/events/ptgrn/ptgrn-Sam-Ihlenfeldt-1.jpg)
+![](https://i.ormos.uk/90/bf/90bf4c592ec8549bf6a663aceae10ac9f869f4d0e46bb5abf4e36628603d8abc.jpg)

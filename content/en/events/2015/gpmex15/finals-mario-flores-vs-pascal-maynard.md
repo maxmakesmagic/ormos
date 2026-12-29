@@ -64,7 +64,7 @@ Maynard opened things up with a beatdown draw of [Ainok Bond-Kin](https://web.ar
 
 Maynard 1 – Flores 0
 
-![](http://media.wizards.com/2015/events/gpmex15/gpmex_finals1.jpg)  
+![](https://i.ormos.uk/0c/ab/0cab0f0b9364c07dcd06a41ee05b20007531c75f9b408d57034c7dcd0e1a9a4a.jpg)\
   
 
 No mana trouble for Flores in the second as he played out [Jeskai Student](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Student) into [Abzan Banner](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Banner). Maynard’s second-turn [Whisperer of the Wilds](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds) gave him [Abzan Battle Priest](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Battle+Priest) on his third turn. The escalation continued with [Siege Rhino](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) from Flores. There would be no stroll to victory for Maynard. He grew his Priest, then played out morph and a second Whisperer.
@@ -79,7 +79,7 @@ Maynard looked like he was starting to pull away. He hit for another four and dr
 
 Maynard 1 – Flores 1
 
-![](http://media.wizards.com/2015/events/gpmex15/gpmex_finals2.jpg)
+![](https://i.ormos.uk/79/50/7950eb169cc627ae6538b784b9610d9046bd0e8bcbc2bf65b2175d68f34c1374.jpg)
 
 Maynard opened with a morph. Flores answered with [Sandsteppe Outcast](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Outcast) and friend. Maynard simply played a tapped land and passed, already on the back foot. Flores hit for three and added [Abzan Skycaptain](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Skycaptain) to his crew. Maynard hit back with his morph and paid to reveal it as [Abomination of Gudul](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul). Flores hit for five and dropped [Reach of Shadows](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows) on it.
 

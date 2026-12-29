@@ -84,22 +84,22 @@ Many people—okay, pretty much everyone—took note of the two special *Khans o
 
 But why stop there? Each of the five lands paints a pretty portrait of Tarkir and gives you a sense of the world we're about to visit. So, as a bonus, enjoy the art from all five *Khans of Tarkir* tri-lands, supersized. 
 
-![](http://media.wizards.com/2014/images/cardart/cardart_sandsteppecitadel.jpg)
+![](https://i.ormos.uk/7a/27/7a27975a4903684f9dab6e88b1bd82c99066ea001718fe15d84c1e0496acf27e.jpg)
 
 Sandsteppe Citadel | Art by [Sam Burley](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Sam+Burley%22%5D) 
 
-![](http://media.wizards.com/2014/images/cardart/cardart_mysticmonastery.jpg)
+![](https://i.ormos.uk/1c/3f/1c3f6032212c2d9eaa36182dc4c5bb3041848471b30470ef959a46f17fd2ec2e.jpg)
 
 [Mystic Monastery](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Monastery) | Art by [Florian de Gesincourt](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Florian+de+Gesincourt%22%5D) 
 
-![](http://media.wizards.com/2014/images/cardart/cardart_opulentpalace.jpg)
+![](https://i.ormos.uk/25/7f/257ff46da10735ce0de0f1863015c148a24ec3c5fa617b02597ea29ee0e800f4.jpg)
 
 Opulent Palace | Art by [Adam Paquette](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Adam+Paquette%22%5D) 
 
-![](http://media.wizards.com/2014/images/cardart/cardart_nomadoutpost.jpg)
+![](https://i.ormos.uk/90/87/9087c98f6b9d79c8f97dcbe4e26bb077ab7b345cf24ca3c951536f280b463e11.jpg)
 
 [Nomad Outpost](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Outpost) | Art by [Noah Bradley](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D) 
 
-![](http://media.wizards.com/2014/images/cardart/cardart_frontierbivouac.jpg)
+![](https://i.ormos.uk/8c/12/8c1258aba08e4f9023a16696e5eba1ad958f91e2e8770bab3e81b51874bd6904.jpg)
 
 Frontier Bivouac | Art by Titus Lunter

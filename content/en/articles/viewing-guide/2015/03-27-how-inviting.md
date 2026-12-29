@@ -92,7 +92,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/banner_scgliveinvitational.jpg)
+![](https://i.ormos.uk/8f/ff/8fff50266874157a4f51d6f0db2cffea5ed065836b5897cd48355e26b3551bcb.jpg)
 
 [StarCityGames.com](http://www.starcitygames.com/) is hosting its first Open Series weekend featuring the Invitational this weekend in Richmond, Virginia. In fact, the Invitational starts today, and features four rounds of Standard—with *Dragons of Tarkir* legal—as well as four rounds of Legacy.
 
@@ -102,7 +102,7 @@ Join Patrick Sullivan, Matthias Hunt, and Cedric Phillips along with the rest of
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Matchups_Week9.jpg)
+![](https://i.ormos.uk/3a/0e/3a0ef03bd58f1d76bdb61fbe15d68512c0af53e1b0fa0314d04ab1b58f1b2633.jpg)
 
 Meanwhile, the [Vintage Super League](http://vintagesuperleague.com/) wraps up its last week of round-robin matches before the cut to the Top 4. Going into this final week, the roster of players moving on to post-season play is already set. However, those players are still jockeying for place in the post-season, so this last week may have a big impact on how easy or how hard it will be for the post-season players to win the whole thing.
 
@@ -112,7 +112,7 @@ Join host Randy Buehler and the rest of the Vintage Super League crew for Vintag
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 …and don't miss out on the third episode of Downtime, featuring Rich Hagon's latest lengthy stories, jokes, raps (yes, I'm serious), trivia, and more the very next day.
 

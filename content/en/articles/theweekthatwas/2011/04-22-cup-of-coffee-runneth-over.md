@@ -127,7 +127,7 @@ render_recovery:
   - Slagstorm
   occurrences: 103
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw139_bing.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bing Luke</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/40/55/4055ca32a45f85692f6113b5382bbe0f17a27d668fcba2ddd665011560fd539f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bing Luke</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Toward the end of last year we got to meet Bing Luke when he qualified for the [**Magic** World Championships](/en/events/2010/worlds10/theres-no-jace-like-guillaume) by virtue of his invitation to also compete in the **Magic Online** Championships (or MOCS). The online slugger got his first look at big league pitching—call it a cup of coffee in the big leagues—and picked up four match wins on the weekend. What was fascinating to me about getting to know Bing was that he lived right here in New York City and yet was not really connected to any of the existing play groups in the metro area.
 
@@ -135,7 +135,7 @@ When the StarCityGames.com Standard Open rolled into Edison I had the chance to 
 
 But last weekend, Bing showed both his live and online playing skills by pulling a rare double, combining a National Qualfier in New York and the MOCS Season 4 championship...on the same day.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw139_hawk.jpg) 
+![](https://i.ormos.uk/a8/c1/a8c157051dc65d41250a90233480b9164549d3f09c1679a47f1f6b35ab6d95d3.jpg)
 
   
 
@@ -149,7 +149,7 @@ As we talked about the deck he compared it to the recently Standard-dominant Fae
 
 "People have certainly made that comparison between Squadron Hawk and the Bitterblossom role," he explained. And playing a control deck that doesn't just roll over to creatures in the early game didn't hurt either: "\[Caw-Blade\] has all these control elements but is also in the driver's seat for the first few turns. The thing that really sealed it for me was the fact that that you can be in these awful situations but have dinged them a couple of times early with Hawks and then finish the game with a couple of big turns. Gideon them out, or Sword up a Colonnade, and swing a couple times and they are just dead. There might be decks that have better long game plans if left unmolested—like Eldrazi or maybe Valakut—but you can keep them from getting there and kill them before they do."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw139_2Cards1.jpg) 
+![](https://i.ormos.uk/df/d4/dfd4d7395d309f0bc074f531270ec1d7fa7527267df6752a4dca4c4e06e2be49.jpg)
 
   
 
@@ -262,7 +262,7 @@ I asked him how all the bluffs and tells in live **Magic** compare to the online
 
 "A lot of that is overrated," shrugged Bing. "You are going to get 90% of your information from the plays people make and the order that they make them in. Plus you don't get into the mind games if they are tapping mana to bluff something. I think in order to play at the highest levels \[of live play\] you need to be able to get as much information as you can from every means possible."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw139_dayOf.jpg) 
+![](https://i.ormos.uk/7b/f1/7bf11532585813897634175d6977e21308555fbc99440d02a174ecb378839412.jpg)
 
   
 
@@ -270,7 +270,7 @@ Bing illustrated with another tale from a mirror match in the late rounds of the
 
 "He said, 'So you have the Spell Pierce,' and he wrote down Spell Pierce," chuckled Bing. "I would like to think that gave me an advantage in that game.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw139_2Cards2.jpg) 
+![](https://i.ormos.uk/b0/88/b0885293f5425b0cbf69f338d9276d8172270cb63b5b630a12a6b73d792c2fc5.jpg)
 
   
 
@@ -278,7 +278,7 @@ There was one close call along the way with one loss already under his belt. Una
 
 "I won on the last turn of extra turns—he played a Sun Titan that was basically in play for three turns. Everyone who was birding the match walked away. He also had a Gideon and an active Sword of Body and Mind that was hitting me and giving him Wolf tokens. I stabilized on two life after dealing with his Gideon with my Gideon and finding Day of Judgment and wrathing. I realized I had hit him for a couple of turns early and could hit him in the air for exactly lethal over the next two turns."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw139_bing1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bing Luke</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a7/2c/a72c7f528065c0e4cc9b6c3d47949844642cd41a922a09aea0af758a4c35f844.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bing Luke</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -371,7 +371,7 @@ The plan to grab a quick nap before Round 4 did not work out since he was not fe
 
 With three byes in the bank, Bing only needed to play five rounds before the cut to Top 8. He played a handful of mirror matches and a pair of unexpected matches against Vampires (a deck that actually seems to have qualified a handful of people for Nats).
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw139_vamp.jpg) 
+![](https://i.ormos.uk/09/34/09340a66c5947b91965b1c6ee58fbeb325b5d6437239040c71bd93d5d0078ac9.jpg)
 
   
 
@@ -389,7 +389,7 @@ There was a lot of Caw-Blade on both sides of the table from around 10 a.m. Satu
 
 "It is a deck that he probably knows how to play very well," cautioned Bing to anyone just looking to pick the deck up and instantly do well. "It has a lot of innate power with all its planeswalkers. Koth is really good at fighting Caw decks. They can't kill it very easily—they can attack it for one a couple of times while you are hitting them for four. It is not really a match you can bring in Lifestaff for, so damage really matters. They have Bolt, Galvanic Blast, Slagstorm, and Koth's ultimate. There was one match that he was telling me about burning someone out from thirteen—Bolt, Bolt, untap and Slagstorm and Galvanic Blast you then Tezzeret's ultimate for four."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw139_3Cards1.jpg) 
+![](https://i.ormos.uk/e4/c8/e4c86f8dcc46a9fcf58918d107235a75b46cc50c61f45c4639845f9f0d27d73c.jpg)
 
   
 

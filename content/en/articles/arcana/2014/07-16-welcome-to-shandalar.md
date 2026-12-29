@@ -87,7 +87,7 @@ But as *Magic* has expanded across the Multiverse, the creative team took some t
 
 So we took a journey through the Multiverse—the super-secret Wizards database, not the multitude of planes—to figure out what creatures you might see on a safari while traveling through Shandalar.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc20140716_SoulofShandalar.jpg)
+![](https://i.ormos.uk/4d/2a/4d2a78baf15300da068b817efbd2ed9d5769a5594532395aa7a60ed776e3a2e5.jpg)
 
 [Soul of Shandalar](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar) | Art by [Raymond Swanland](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Raymond+Swanland%22%5D)
 

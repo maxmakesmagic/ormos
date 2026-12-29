@@ -78,7 +78,7 @@ Previous story: [Renegade Prime](/en/articles/magic-story/2016/09-14-renegade-pr
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_Kb6DjqYYiV.jpg)
+![](https://i.ormos.uk/b3/7e/b37ead2d3887ed8a6f21714c70b909938041af684dc592510ca979d5b7d5780c.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20160921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jonas+De+Ro%22%5d)
 
@@ -114,7 +114,7 @@ Forget substances and adrenaline—*parties* are the finest vice. I relish the s
 
 My dear friend and ace pilot Depala (*the* Depala!) sits relaxed and easy on a more private couch. Her hyena rests at her side, happily gnawing a bone while Depala toys with a golden leash.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_5rmEODcuta.jpg)
+![](https://i.ormos.uk/5f/6d/5f6d80e92fe65788d16de91396f8b7cb34e5a3abccc4afe16dedaceaced6d29d.jpg)
 
 Art by [Greg Opalinski](https://web.archive.org/web/20160921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Greg%20Opalinski%22%5D)
 
@@ -160,7 +160,7 @@ Three women stand outside the entrance to my flat. Mrs. Pashiri I know instantly
 
 On the other side is the most fascinating person I think I've ever seen.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_8QNgb5gX7m.jpg)
+![](https://i.ormos.uk/75/c0/75c0498de229f45e317176677c2db64773a65ca801258d6baa8d6d06efffb5e5.jpg)
 
 Art by [Willian Murai](https://web.archive.org/web/20160921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian%20Murai%22%5D)
 
@@ -246,7 +246,7 @@ I quietly refill her cup, "And what did you do at them?"
 
 "Do you still go to parties in those places often?"
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Blighted-Gorge.jpg)
+![](https://i.ormos.uk/84/06/84062e45f40bc77bdbf2df12feb9f8b84f2e0c2177e32fd0cac0eae72787b95a.jpg)
 
 Blighted Gorge | Art by [Jung Park](https://web.archive.org/web/20160921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jung%20Park%22%5D)
 
@@ -288,7 +288,7 @@ During the pause in conversation I silently point another guest in the direction
 
 The silence persisting, I watch Nissa close her eyes. What is she doing? Her face seems confused. Ear tilts as if she's listening. Does she hear something I don't? A corner of her mouth lifts in a smile.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_gbt6NDZjBt.jpg)
+![](https://i.ormos.uk/d3/4f/d34f5cfefda74efd4591345642620f6783f139890252bf96e10c291e768fc28f.jpg)
 
 Art by [Wesley Burt](https://web.archive.org/web/20160921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wesley%20Burt%22%5D)
 
@@ -402,7 +402,7 @@ She smiles, and in a moment she is gone.
 
 I open the now-unlocked door and am met with a wave of perfumed stink. The door closes behind me, and I turn to see who locked themselves in here. I had sensed caged distress earlier, and sure enough, here sits the source. At the end of the bathroom, sitting on the floor with their back to the wall, is the dying aetherborn from earlier. Their dermis has almost entirely vanished, and the blue glow of their essence mixes strangely with the light of the setting sun filtering in through the window. Empty bottles of perfume are scattered at their feet.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_kj8xmpiVZy.jpg)
+![](https://i.ormos.uk/e5/fc/e5fc3b7e7887b121da974acf14b4d5a90bd5917aca7ca924017706debeb0baff.jpg)
 
 Art by [Ryan Yee](https://web.archive.org/web/20160921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan%20Yee%22%5D)
 

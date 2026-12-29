@@ -61,7 +61,7 @@ archive_source:
   sha256: 5bc31a9fa9b855d042e72de57b72d42985ed6a7b9fe56f273cb2ed104c9a571d
 render_recovery: []
 ---
-![Image](https://media.wizards.com/2023/images/daily/NMjlEZTT4O4N.jpg)
+![Image](https://i.ormos.uk/d8/2e/d82e03a76914243a8bce03cf01bf99ceaad0deb700c9c40efa0ca8f95a0cfe45.jpg)
 
 You don't need to travel all the way to Mordor to keep your adventures in Middle-earth going! Rolling out through September 1 and beyond, you can find these *The Lord of the Rings: Tales of Middle-earth™* tins at select Walmart stores, on Walmart.com, and at select Meijer stores, all while supplies last.
 

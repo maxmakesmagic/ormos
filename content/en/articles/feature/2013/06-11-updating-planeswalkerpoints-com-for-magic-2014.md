@@ -86,7 +86,7 @@ Planeswalker Points is the program where **Magic** players earn points by playin
 
 I will miss my Boros on my [PlaneswalkerPoints.com](https://web.archive.org/web/20140604173654/http://www.wizards.com/magic/planeswalkerpoints), but the new theme for **Magic** 2014 looks fantastic! Hopefully you all will adjust to the new look and feel without too much trouble. 
 
-![](http://media.wizards.com/images/magic/daily/features/feat251_screenshot.jpg) 
+![](https://i.ormos.uk/f7/be/f7bec6289c88e16643a936b4249d388d8b8e8b23870792313fe0926c34f392fd.jpg)
 
   
 
@@ -94,7 +94,7 @@ Along with the new skin on PlaneswalkerPoints.com, we've rolled out some feature
 
 ### ***Magic** 2014* Prerelease Achievements
 
-![](http://media.wizards.com/images/magic/daily/features/feat251_arta.jpg) 
+![](https://i.ormos.uk/38/6e/386e48a40cef88a9ff30c8e019b9de102fb3103aebef316c3b493489b4c9c700.jpg)
 
   
 
@@ -104,7 +104,7 @@ If you earn all five Planeswalker Disciple achievements you'll receive the "Plan
 
 ### 20th Anniversary
 
-![](http://media.wizards.com/images/magic/daily/features/feat251_artc.jpg) 
+![](https://i.ormos.uk/c1/47/c14776ad74e7318ad17623c85bb0a1efb82d22c30cc3b33788795b0533acf24b.jpg)
 
   
 
@@ -125,9 +125,9 @@ There are a handful of other achievements that we will be unveiling when their t
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/a4/f1/a4f1b2b86150f4bf9ca0a6142651d8af005d45065cd7bb1c8052d7a68c504ef9.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130611000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130611000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig) 
+[![](https://i.ormos.uk/6e/dd/6edd38371e3216ac3023cc466ac9432e06761a412d3c8295d10e70e72c775982.jpg)](https://web.archive.org/web/20130611000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](https://i.ormos.uk/02/29/0229f009344fe596819e7b5a03ebcd7b7cc4454fd8059f60f1bf8eb6eb23a274.jpg)](https://web.archive.org/web/20130611000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig)
 
   
   
@@ -135,7 +135,7 @@ There are a handful of other achievements that we will be unveiling when their t
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

@@ -81,7 +81,7 @@ Ready? Let's go!
 
 In what is perhaps the closest to how you would build for one-on-one play, one common way to build casual focused decks is around a strategy—and a strategic theme you need to be sure to turn the dial up on all the way. You want your deck to ooze your strategy. (Sometimes, quite literally. ...ew. Okay. Not *that* literal. Just with [the creature type](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&subtype=+%5B%22Ooze%22%5D).)
 
-![](http://media.wizards.com/2014/images/daily/cardart_themimeoplasm.jpg)
+![](https://i.ormos.uk/a3/d9/a3d97ed025e273d41ed96977a6cea6def0464a4531aeeccf7c5dc813b9d2c018.jpg)
 
 [The Mimeoplasm](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Mimeoplasm) | Art by [Svetlin Velinov](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Svetlin%20Velinov%22%5D)
 

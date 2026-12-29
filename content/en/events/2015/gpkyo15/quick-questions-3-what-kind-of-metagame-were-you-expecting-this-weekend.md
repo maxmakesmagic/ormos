@@ -54,22 +54,22 @@ render_recovery: []
 ---
 # What kind of metagame were you expecting this weekend?
 
-![](http://media.wizards.com/2015/events/gpkyo15/QQ-Yuuta-Takahashi.jpg)  
+![](https://i.ormos.uk/a3/e4/a3e4c7d9542ab0711d28032cf75d4acc71357be061dde7585ae19c999e3014d9.jpg)\
 **Pro Tour San Diego 2007 Finalist, Yuuta Takahashi:** I expected a lot of creature and combo decks and that's why I'm playing cards like [Terminus](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) and [Ethersworn Canonist](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Canonist).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkyo15/QQ-Chikara-Nakajima.jpg)  
+![](https://i.ormos.uk/95/d4/95d499b60d21e0a61b8da4d30a9856d0d6367b97e63985fe3ffd58809257c678.jpg)\
 **Two-Time Pro Tour Top 8 Competitor, Chikara Nakajima:** I expected a lot of Blue Red Delver and my sideboard is filled with cards to beat it.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkyo15/QQ-Kentaro-Yamamoto.jpg)  
+![](https://i.ormos.uk/cc/4e/cc4ed248c8f1fe96b36ec194e11837ebca8bab8613dd702a96ef754864ca9a83.jpg)\
 **Two-Time Top 8 Competitor and Platinum Pro, Kentarou Yamamoto:** Delver is probably the most popular, especially Temur.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkyo15/QQ-Shouta-Yasooka.jpg)  
+![](https://i.ormos.uk/e3/00/e3001ad94906304093f862fc62a2366116b4a39369b4457a4472a2c914549f81.jpg)\
 **Pro Tour Champion and Player of the Year, Shouta Yasooka:** I have no idea. There are so many decks!
 
 *   [Complete coverage of Grand Prix Kyōto](https://web.archive.org/web/20150418000000/http://magic.wizards.com/node/378321)

@@ -63,7 +63,7 @@ A deck we didn't exactly expect to put up huge numbers this weekend was Naya Hex
 
 I got hold of Bram Bexkens just moments after he lost his match in round 13 against Andreas Reling. Despite the loss, he was in a pretty cheerful mood. I also caught up with Paul Wiederspan after the conclusion of the last round and I was able to ask both players a few questions about their deck choice for the weekend.
 
-![](http://media.wizards.com/2014/events/gputr14/bram-bexkens.jpg)
+![](https://i.ormos.uk/cd/29/cd29a0eccd5391da70f03e083b87164ce80210dc192e7a87fa5bb5f46a467bda.jpg)
 
  *Bram Bexkens ended up with a great result at his very first Grand Prix!* 
 
@@ -79,7 +79,7 @@ Paul Wiederspan: "As long as you have a creature out, there is little your oppon
 
 "The worst match-up in my opinion is Rabble Red; it is simply too fast for the deck, but I was lucky enough to not have to go up against it this weekend."
 
-![](http://media.wizards.com/2014/events/gputr14/hand-naya-hexproof.jpg)
+![](https://i.ormos.uk/5a/12/5a1200685785bd683f6f12f3a0e1c2ef6b52c40bbdb6148f4973c15a34dbc5db.jpg)
 
  *Paul Wiederspan in the last round of competition today!* 
 

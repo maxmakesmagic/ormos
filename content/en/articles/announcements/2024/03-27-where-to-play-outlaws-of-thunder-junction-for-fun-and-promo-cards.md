@@ -178,7 +178,7 @@ Make like an elk and charge in for three days of Pro Tour live broadcasting, wit
 
 Was that elk reference forced? It sure was. Would Oko be proud? Eh, probably not.
 
-![Oko](https://media.wizards.com/2024/images/daily/WviR2HOtggVg.jpg) 
+![Oko](https://i.ormos.uk/25/f2/25f25bac75ea4a6f1c2d64bf4a618cfa1b7743295c77cd3159845719312d3f3d.jpg)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20240327000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Lie]+[Setiawan]) 
 
@@ -186,13 +186,13 @@ Art by: [Lie Setiawan](https://web.archive.org/web/20240327000000/https://gather
 
 Looking for something to do in between attending Pro Tour watch parties? Then check out an *Outlaws of Thunder Junction* Commander Party! These Commander events are happening at WPN stores worldwide starting on April 26 and will run through May 2.
 
-![Outlaws of Thunder Junction Commander Party](https://media.wizards.com/2024/images/daily/LvDG8vsi8xYF.jpg)
+![Outlaws of Thunder Junction Commander Party](https://i.ormos.uk/cf/2e/cf2eda51573a31e1a4ec20c1f052ad72ccc9c70f33427954520b6b4b4eb1afb2.jpg)
 
 Commander Party events allow for a little added excitement to spice up your traditional game of Commander through additional game materials that integrate flavors of *Outlaws of Thunder Junction* into the game. And it should come as no surprise that for this round of Commander Party events, you are encouraged to do all the crimes (within the confines of *Magic*) … but there is, however, a catch.
 
-![Upstanding Citizen](https://media.wizards.com/2024/images/daily/WU5fgvryCjRr.jpg) ![On the Run](https://media.wizards.com/2024/images/daily/nPhQjYfUAI6b.jpg)
+![Upstanding Citizen](https://i.ormos.uk/04/0f/040fe3d064c302aa68f4914a50cb342ac340c78590213dd622091f3ae28bb258.jpg) ![On the Run](https://i.ormos.uk/78/47/78477f8fb660edcb9e51cdee63ebf02548d6f1654c131100f68da49babc74e44.jpg)
 
-![The Vaults](https://media.wizards.com/2024/images/daily/ED8Jbf62ycH8.jpg)
+![The Vaults](https://i.ormos.uk/d6/06/d60672e762e35c2dcadf7cfa5aae87dd696633233782c47c723a41ec2ef1b1a5.jpg)
 
 All players using the Commander Party materials for this round will start off as an Upstanding Citizen, as one does. The upstanding life will get boring, though, and during each player's end step, they distribute bounty counters among the five vaults. Any player during their turn can flip their Upstanding Citizen material over to be On the Run, robbing the vault of its bounty counters to get a vault's bonus. When you're On the Run, other Upstanding Citizens have an incentive to chase after you for your bounty, so be careful!
 
@@ -208,7 +208,7 @@ Another important note: starting with this round, Commander Party will run from 
 
 You may have heard of The Big Score. But what about the *biggest* score? You see, the biggest score is a giant, mean, and very living pinecone monster.
 
-![Vengevine](https://media.wizards.com/2024/images/daily/p0apPcO0Hki8.jpg) 
+![Vengevine](https://i.ormos.uk/41/44/41446dc1ce5138e4dcb5b507abb0dacd41264425e3c59e59097d964ceb10fbf9.jpg)
 
 Art by: [Brian Valeza](https://web.archive.org/web/20240327000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Brian]+[Valeza]) 
 

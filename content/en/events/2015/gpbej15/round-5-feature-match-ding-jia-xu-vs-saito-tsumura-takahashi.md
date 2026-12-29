@@ -58,7 +58,7 @@ The Hareruya Pros are pretty much international celebrities, but the Chinese tea
 
 Despite being dwarfed by their opponent's respective resumes, all three players are household names in China, and have all made National Top 8s before. Ding Yi was a former China National Champion and has a World *Magic* Cup appearance to his name. Su Xu and Jia Bin have also been involved in the community for nearly a decade, and the crowd cheered for them when their names were announced.
 
-![](http://media.wizards.com/2015/events/gpbej15/DingJiaXu.jpg)  
+![](https://i.ormos.uk/3e/4d/3e4d4606d16c97f530310473b8049c100adbd483011703a3366ab55381395bc4.jpg)\
 *Ding Yi, Jia Bin, and Xu Su*
 
 Ding/Jia/Xu's configuration was a White-Red Allies deck, a Blue-Black Ingest deck, and a Green-based Eldrazi Ramp deck. It looked like the Chinese team had evenly spread out their colors, in order the harness the full potential of their card pool.
@@ -71,7 +71,7 @@ Wow, three Blue decks? Sort of!
 
 Saito was cursed with a mulligan and quickly folded to the perfect draw from Ding Yi, comprising Cliifside Lookout, [Kor Bladewhirl](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Bladewhirl), [Firemantle Mage](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemantle+Mage) and [Shadow Glider](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Glider). A second [Firemantle Mage](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemantle+Mage) made blocking very difficult for Saito, even if he did assemble [Benthic Infiltrator](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benthic+Infiltrator) and [Oracle of Dust](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Dust). With a Menanced team, Ding determined that only one of his creatures could be blocked, and turned his entire team sideways for the win.
 
-![](http://media.wizards.com/2015/events/gpbej15/SaitoTsumuraTakahashi.jpg)  
+![](https://i.ormos.uk/57/d8/57d8d8d9fdebe24e77567cc440236a863c545c4dff94fbe74c4c70a37d34cdcd.jpg)\
 *Yuta Takahashi, Kenji Tsumura, and Tomoharu Saitou*
 
 Saito quickly returned the favor by evening out the score and in the third game, he kicked off with the classic Blue-Black Ingest opening, [Sludge Crawler](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sludge+Crawler), [Mist Intruder](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist+Intruder) and [Dominator Drone](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dominator+Drone).

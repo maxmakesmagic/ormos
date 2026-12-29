@@ -86,5 +86,5 @@ What happened next will go down in *Magic* history. LSV—who had [Adanto, the F
 
 With that, the match was over and LSV was on to the finals of Pro Tour *Guilds of Ravnica.*
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181111-610_1.jpg)  
+![](https://i.ormos.uk/b2/d1/b2d1e8b17e2a2bdfba4fad9f966711e40f02f874b86981167b1a867cb1426886.jpg)\
 *Luis Scott-Vargas (right) shakes hands with Jérémy Dezani (left) after securing his seat in the final.*

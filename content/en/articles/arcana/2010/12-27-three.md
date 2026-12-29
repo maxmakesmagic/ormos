@@ -103,7 +103,7 @@ Let's say you suddenly gain the ability to turn invisible. Naturally, the first 
 
 Well, maybe. Because it turns out that R&D doesn't always use stickers for its playtests. When making constructed decks, some people like to take ... shortcuts. For example, check out these three ***Magic** 2011* playtest cards.
 
-![](http://media.wizards.com/images/magic/daily/arcana/493_cards.jpg) 
+![](https://i.ormos.uk/0b/23/0b23bd78a31c8259caf1ba38a08314ee625971254c399c0b10dacaff4c045745.jpg)
 
   
 

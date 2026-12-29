@@ -97,7 +97,7 @@ The moon isn't terribly picky about the types of permanents it's imprisoning. It
 
 In every format, planeswalkers are threats that need to be answered before they're able to take over the game. Removal for them is scarce, particularly in blue's slice of the color pie. With help from Innistrad's moon, however, the days when blue had to take care of a planeswalker before it hit the board are over. Imprisoning them in the moon renders even the most powerful 'walkers capable of nothing more than producing a colorless mana.
 
-![](http://media.wizards.com/2016/images/daily/6eh6vhhQX5.png)
+![](https://i.ormos.uk/0a/1b/0a1b5b026d0b4a332d0b4f1524923f03a6c84bf7cbc9c4e885ebfef7557fef52.png)
 
 Of course, planeswalkers aren't the only threat that the moon can effectively hide away. Creatures can't resist its ominous influence, turning over their stats and swapping their card type for the opportunity to be a colorless land. Blue mages can continue their rejoicing, because, unlike something like [Sleep Paralysis](https://web.archive.org/web/20160707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep+Paralysis) or [Claustrophobia](https://web.archive.org/web/20160707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claustrophobia), Imprisoned in the Moon prevents the creature's controller from using any of its abilities or casting a protection spell that might make the enchantment fall off. The moon and the Gatewatch's spells are so potent that they don't care about something as trifling as indestructibility.
 

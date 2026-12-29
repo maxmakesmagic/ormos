@@ -260,7 +260,7 @@ Trying to be helpful, I repeated it back to him: "Teyo. That's a nice name. Are 
 
 "You've never heard of the Order? How is that possible? What do you do during a diamondstorm?"
 
-![](https://media.wizards.com/2019/images/daily/cardart_WAR_Teyo-the-Shieldmage.jpg)
+![](https://i.ormos.uk/c6/0c/c60cf0bd9505aec47796e334809da1e05b61e5fc82d74f50b66c1e002948b726.jpg)
 
 [Teyo, the Shieldmage](https://web.archive.org/web/20190508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teyo%2C+the+Shieldmage) | Art by: [Magali Villeneuve](https://web.archive.org/web/20190508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -414,7 +414,7 @@ The raven-haired woman raised some other shiny thing to her face. When her hands
 
 As her bare arms glowed brighter, the metallic army began to glow, as well. Even from this distance, I could see their eyes turning purple to match the color of Miss Raven-Hair's tattoos. At any rate, the army stopped as one and turned to look her way, before, with a clear wave of her arm, she ordered her shining forces to turn and march toward everyone, toward all the folks still recovering from the portal's destruction, and all still standing there, stupidly staring at the approaching horde.
 
-![](https://media.wizards.com/2019/images/daily/cardart_WAR_Liliana-Dreadhorde-General.jpg)
+![](https://i.ormos.uk/40/99/40997a7c7dd11f40c1fd7933854cea1fc903442b7a5c9292f75385281d012e97.jpg)
 
 [Liliana, Dreadhorde General](https://web.archive.org/web/20190508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Dreadhorde+General) | Art by: [Chris Rallis](https://web.archive.org/web/20190508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 

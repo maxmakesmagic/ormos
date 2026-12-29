@@ -54,7 +54,7 @@ While the group is planning on working together to prepare before Friday's openi
 
 The loss of Yukuhiro is not an easy blow to get over, as he was the mastermind behind the Blue Moon deck that propelled Lee to his Top 8 berth in Valencia. Yukuhiro's skill as a deckbuilder will certainly be missed, but the addition of the two strong Korean players should help shore up their losses. It's also in their favor to have everyone here, acclimated to the time change, and free to get together to test in Atlanta for nearly a week before the Pro Tour.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/teammtg.jpg)
+![](https://i.ormos.uk/ba/b1/bab16a974a39bcc33ca284ba4fd608aa488985522b7a79818e1801fd6f57b580.jpg)
 
   
 *Team MTG* 

@@ -89,13 +89,13 @@ I'll be participating in the broadcast as well, playing against Kenji "NumotTheN
 
 The first big stage for the new set is next weekend, with two Grand Prix—one taking place in Australia and the other just a stone's throw from the city where the Pro Tour will be taking place a week later.
 
-![](http://media.wizards.com/2015/images/daily/GP-Sydney-Orange-Black.png)
+![](https://i.ormos.uk/2f/57/2f57545942b78f21610b46460ceb29c13663e86b27ac84818984833b3c6102f9.png)
 
 The action starts with [Grand Prix Sydney](https://web.archive.org/web/20151002000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-sydney-2015), where players will face off in the very first *Battle for Zendikar* Limited Grand Prix, October 9-11. Sealed Deck and Draft present some interesting challenges for this set, and the players at this event will get the first opportunity to test its waters.
 
 Longtime reporter and residential transplant Ray "Blisterguy" Walkinshaw will be providing coverage of this Grand Prix, bringing you the latest stories and trends from down under as the *Battle for Zendikar* Sealed Deck and Booster Draft formats unfold. So if you're not going, then check back next weekend to learn the latest!
 
-![](http://media.wizards.com/2015/images/daily/GP-Madison-Orange-Black.png)
+![](https://i.ormos.uk/94/d4/94d4367e86a11625a3ade746a359ed04776035f7d401657c284b1267b5f8a8a6.png)
 
 Also taking place next weekend is [Grand Prix Madison](https://web.archive.org/web/20151002000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-madison-2015), where many of North America's pro players and many globetrotters stopping in before the Pro Tour will converge for some pre-Pro Tour *Battle for Zendikar* Limited practice. Madison is expected to sell out, so pre-registration is advised!
 
@@ -111,7 +111,7 @@ Pro Tour *Battle for Zendikar* is open to any and all spectators as well. The to
 
 Spectators as well as Pro Tour competitors will also have the chance to purchase some Pro Tour-exclusive merchandise at the *Magic* Merchandise booth, including this eerie but awesome event-exclusive playmat:
 
-![](http://media.wizards.com/2015/images/daily/OP20151002_BFZ-Playmat.png)
+![](https://i.ormos.uk/3b/ef/3bef8e466a474d17729e3597a6ccdd0e00a2d5d360397f495a24d1f5e775a90c.png)
 
 Who will emerge from the season's first Pro Tour triumphant? Tune in to find out! Pro Tour *Battle for Zendikar* will begin October 16 at 9 a.m. local time (CT)/7 a.m. PT/10 a.m. ET/2 p.m. UTC on the *Magic* Twitch Channel. Coverage will resume on the second and third days at those same times.
 
@@ -133,7 +133,7 @@ Release weekend is here!
 
 As discussed earlier, the [*Magic* Twitch Channel](http://www.twitch.tv/magic) will be undergoing a 24-hour stream, featuring a rotating ensemble of *Magic*-centric folks from Wizards of the Coast along with Kenji "[NumotTheNummy](http://www.twitch.tv/numotthenummy)" Egashira and host Matt Tabak as we conduct a 24-hour stream in the name of a very, very good cause. Tune in all day tomorrow to take part in the fun!
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Want a first look into *Battle for Zendikar* Standard? Then check out the StarCityGames.com Open Series in Indianapolis this weekend, where you will get to see what strategies this weekend's players gravitate towards as they vie for their share of the $20,000 prize pool.
 

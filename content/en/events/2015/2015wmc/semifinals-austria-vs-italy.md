@@ -62,7 +62,7 @@ Meanwhile, the Austrians own Esper Dragons player, Nikolaus Eigner, wasn't looki
 
 Marco Cammilluzzi agreed with the Austrians' assessment and felt good about his team's chances. "I like my matchup," he said. "You know we've been testing with the Americans, Canadians, and Brazilians," he said. (All teams in that group were running a version of Esper Dragons themselves.) "So I know this matchup pretty well."
 
-![](http://media.wizards.com/2015/events/2015wmc/2015wmc_sf2_austria_italy.jpg)  
+![](https://i.ormos.uk/53/e6/53e67e718f88d935348fc222c0d0e4b9064e92c38cf1ddd27e0fdede05c81c03.jpg)\
 *Austria and Italy has similar expectations on how the match should go, but there's a reason the games are played. Would Austria defy their expectations?*
 
 # Seat A: Valentin Mackl (Bant Megamorph) vs. Andrea Mengucci (Esper Dragons)
@@ -73,7 +73,7 @@ In the second game, Mackl managed to stick [Mastery of the Unseen](https://web.a
 
 "On the play, I rely on [Dromoka's Command](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command)," Mackl later told me. "But on the draw, I keep [Silkwrap](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap)."
 
-![](http://media.wizards.com/2015/events/2015wmc/2015wmc_sf_mengucci.jpg)  
+![](https://i.ormos.uk/a3/a6/a3a6d06110f7d9611bfa90021023fda979c2e886e61a9f787e967025e879a530.jpg)\
 *Andrea Mengucci plays as two of his teammates look on.*
 
 Two copies of [Warden of the First Tree](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) came in for some early damage in the third game, but ultimately both paid the [Ultimate Price](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price). Once again, [Mastery of the Unseen](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) resolved and stuck around, and once again Mengucci summoned the mighty [Dragonlord Ojutai](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai). Mackl swung in with his manifest creature and summoned his own five mana flier in [Wingmate Roc](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc). Mengucci had [Crux of Fate](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) though, and Mackl lost all of his creatures.
@@ -94,7 +94,7 @@ It didn't matter. Cammilluzzi cast [Zurgo Bellstriker](https://web.archive.org/w
 
 It was time for Cammilluzzi to take a mulligan and he kept a six-card hand with one land. After losing his first creature to [Foul-Tongue Invocation](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation), Cammilluzzi only got an offense going when he already faced one [Arashin Cleric](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric) and one [Dragonlord Ojutai](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai). He did get rid of the Dragon when he made one of his attackers [Become Immense](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense), but Eigner had a replacement. Soon the board was six Goblins against two [Arashin Cleric](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric)s plus Ojutai, Cammilluzzi without cards in hand. Naturally, that didn't end well.
 
-![](http://media.wizards.com/2015/events/2015wmc/2015wmc_sf_eigner.jpg)  
+![](https://i.ormos.uk/85/e3/85e36ea3c57b0d4f5f75b2901615a872c1379219d06c56f9b0b859edbf0f5418.jpg)\
 *After going down in a quick and expected first game, Nikolaus Eigner fights back as best as he can.*
 
 Both players had expected this matchup to be problematic for Eigner, but their decks seemed determined to prove otherwise. Eigner kept an opening hand with two lands, [Dig Through Time](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), his singleton [Virulent Plague](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Plague), and three [Foul-Tongue Invocation](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation)s. His next two draws were [Ultimate Price](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) and land, and suddenly it was Cammilluzzi who was in a pickle.
@@ -113,7 +113,7 @@ It was back to tempo for the final game. Pizzi, playing first, led with [Rattlec
 
 The Austrian tried to stem the tide with [Pia and Kiran Nalaar](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+and+Kiran+Nalaar), but after [Den Protector](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) unmorphed to retrieve [Fiery Impulse](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse), only Thopter tokens remained. [Bounding Krasis](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis) came in for another 3 points of damage before it died to [Crackling Doom](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom). Fiala-Ibitz didn't have a blocker for [Den Protector](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and fell to 2. When [Surrak Dragonclaw](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak+Dragonclaw) moved from Pizzi's hand to the battlefield in response to Fiala-Ibitz's [Transgress the Mind](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind), it was all over.
 
-![](http://media.wizards.com/2015/events/2015wmc/2015wmc_sf_italywin.jpg)  
+![](https://i.ormos.uk/ac/c9/acc9cf917c5d983b66e84313b4ac1c2cee9da325db468fad70e857e58f456a06.jpg)\
 *One to go, Team Italy.*
 
 Sebastian Fiala-Ibitz 1 – William Pizzi 2

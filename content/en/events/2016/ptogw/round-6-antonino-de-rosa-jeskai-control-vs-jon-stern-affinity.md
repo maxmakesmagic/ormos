@@ -85,7 +85,7 @@ Jon Stern went first and opened with an [Ornithopter](https://web.archive.org/we
 
 "And here I thought you were playing Eldrazi," De Rosa said. Most of Stern's whole team was on the pure-colorless Eldrazi deck, and now three rounds into Modern, that fact had rumbled through the room.
 
-![](http://media.wizards.com/2016/events/ptogw/r6_derosa.jpg)  
+![](https://i.ormos.uk/cc/41/cc410c884f77bc4da82d5a6efd143f7131509efaf7fb47d0dbc1aa4d5772ec29.jpg)\
 *Old school pro Antonino De Rosa made his way back on the Pro Tour via Regional Pro Tour Qualifier.*
 
 "I'm one of the last holdouts," Stern said defiantly. Honestly though, Stern had also been duped. He had thought De Rosa was on Affinity (one of the decks that brought him the most success) and had kept a great hand for the mirror, but a subpar hand in other matchups.
@@ -106,7 +106,7 @@ He glanced at the sheet. "Thankfully, I'll let my smarter teammates work it out 
 
 "Four [Shatterstorm](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm), four [Stony Silence](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) ..." De Rosa joked. This man came from the old-school East Coast Psych School. They taught that the more overt and outward you are, the easier it was to get your opponent off their game. De Rosa wasn't actually siding in all those cards... was he?
 
-![](http://media.wizards.com/2016/events/ptogw/r6_stern.jpg)  
+![](https://i.ormos.uk/07/12/07123e5274e51fb320d47b720a694b4fb1008b6e7967141a229badf64ad09978.jpg)\
 *Jon Stern has led the way for the modern Canadian Magic era. For this tournament, he deviated from the team's majority choice.*
 
 "Yeah I played a lot of Affinity in my day. But in my day, I played with cards that actually said 'Affinity' on them. [Myr Enforcer](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer), [Frogmite](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). I don't know if I'm down with this new style." The two finished shuffling and ready for another go.

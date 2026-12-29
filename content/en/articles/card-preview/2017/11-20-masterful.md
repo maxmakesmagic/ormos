@@ -80,7 +80,7 @@ Before we get to my dull, Spikey inclinations with this card, I want to gush a b
 
 Matt Gaser was clearly the correct pick for this, because I could not find that Ninja the first, oh, dozen times I looked at this art. I became convinced it wasn't there, like one of those 3D *Magic Eye* things when you can't quite unfocus correctly. That is, until someone from R&D casually pointed out what I was missing.
 
-![Masterful Ninja](https://media.wizards.com/2017/images/daily/c4rd4r7_Gbm0jmdYoD.jpg)
+![Masterful Ninja](https://i.ormos.uk/ef/8f/ef8fbbe3579903f83e9c070a532c2a54487eb65cf1797e486aabbd13ee63b64d.jpg)
 
 Masterful Ninja | Art by Matt Gaser
 
@@ -112,7 +112,7 @@ Also, the "shade" ability to grow larger isn't terribly useful early in the game
 
 Also, oddly enough, it doesn't actually work very well with ninjutsu. I think. It's an *Un*\- set, so do what you want, but my read on the ability is that you can't return a creature to your hand as part of the cost if the card is already in your hand—just like you can't sacrifice an already-dead creature or discard an already-discarded card. I think the ability is flavorful enough that you might be able to get a flavor judge ruling on it, but you'll have to check with official *Unstable* arbiter Mark Rosewater.
 
-![\"Uhhhhhhhhhhh . . .\"](https://media.wizards.com/2017/images/daily/YdINjctNml.png)
+![\"Uhhhhhhhhhhh . . .\"](https://i.ormos.uk/95/bb/95bb3251ed2aa22f79b8a59aa3dbc55d2e39340e7fae5c6ea92596533b5f2fc7.png)
 
 *"Uhhhhhhhhhhh . . ."*
 
@@ -120,7 +120,7 @@ Similarly, you can't save your Masterful Ninja from destruction with something l
 
 Now, before I go, I want to give you one more chance to find the Ninja.
 
-![Masterful Ninja](https://media.wizards.com/2017/images/daily/c4rd4r7_e3ixGfHi4c.jpg)
+![Masterful Ninja](https://i.ormos.uk/28/50/2850879e6704815bd739c77a3645add0ea9c27240bf98f9232da006cc5ce16de.jpg)
 
 Masterful Ninja | Art by Matt Gaser
 

@@ -160,7 +160,7 @@ Ensuring the health and wellbeing of our employees, fans, and partners remains o
 
 As before, these events will have no in-game entry fee and will reward rare or mythic rare individual card rewards (ICRs) for your first and second win. For those of you who connect with your participating WPN stores, you'll also be eligible to receive an additional promotional code that can be redeemed for extra in-game rewards. These will take the form of a *MTG Arena* Promo Pack code, inspired by the (you guessed it) promo packs you receive at your local store.
 
-![](https://media.wizards.com/2020/images/daily/FNM_Bonus_Pack.png)
+![](https://i.ormos.uk/c5/f1/c5f1d962ff1872d789cdbbb05e18fefdeca9f09a7ed53aadfa921ec7172db3c6.png)
 
 You'll be able to redeem up to one code every week, and each code redemption will reward you two in-game cosmetic items. To ensure that these rewards remain playable after the *Zendikar Rising* Standard rotation, the list of available rewards has been refreshed as of the September 18 FNM at Home event.
 

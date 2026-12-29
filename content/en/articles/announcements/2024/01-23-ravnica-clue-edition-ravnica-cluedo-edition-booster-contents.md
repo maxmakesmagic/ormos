@@ -195,11 +195,11 @@ Check out the complete card lists below to see what's in each booster. For even 
 
 So, don your deerstalkers, polish up your hand lenses, and start collecting cards you won't find anywhere else in the ultimate whodunit crossover game: *Ravnica: Clue Edition* (*Ravnica: Cluedo Edition*) arrives February 23, and each box includes a *Clue*-inspired shock land Box Topper in traditional foil!
 
-![Ravnica: Clue Edition](https://media.wizards.com/2024/images/daily/en_ogBvuUMS9TrE.png)
+![Ravnica: Clue Edition](https://i.ormos.uk/ed/11/ed1177d8f957313036e4f2ee8a9da55efc47d536972c34f93909d853cc94bfe3.png)
 
 *Ravnica: Clue Edition*
 
-![Ravnica: Cluedo Edition](https://media.wizards.com/2024/images/daily/en_9BmPvD3YIf8J.png)
+![Ravnica: Cluedo Edition](https://i.ormos.uk/0d/23/0d239d8e6ad4b34959a83a018fcc4a15cb5ab16393fb510434ecbe64c58bc8a7.png)
 
 *Ravnica: Cluedo Edition*
 
@@ -207,7 +207,7 @@ Preorder now from [your local game store](https://web.archive.org/web/2024012300
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240123000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/v4ijOqNU_) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240123000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/v4ijOqNU_)
 
 * * *
 

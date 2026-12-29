@@ -78,7 +78,7 @@ Both players dropped the best two drops in their respective colors, [Sylvan Advo
 
 In Kumagai's case, it was [Nahiri, the Harbinger](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger), which allowed him to filter through some unwanted cards. Suzuki's [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) was equally powerful, even though it was removed with [Stasis Snare](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare).
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_FSuzuki.jpg)  
+![](https://i.ormos.uk/0f/4c/0f4cc168f84fdceb624df12674ba53dda4af4e51cbbffcc143e0b08c49e00774.jpg)\
 *Kazushige Suzuki*
 
 Before Kumagai could arrive at six mana, [Transgress the Mind](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) robbed [Linvala, the Preserver](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+the+Preserver) away. Now that he was totally out of gas, with no cards in his hand, he hoped to draw something relevant before [Wandering Fumarole](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wandering+Fumarole) could kill him within the next three turns. Long story short, he didn't and the Izzet Manland proceeded to singlehandedly seal the deal.
@@ -105,7 +105,7 @@ Suzuki immediately went for [Gideon, Ally of Zendikar](https://web.archive.org/w
 
 [Nissa, Vastwood Seer](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) hit play, netting Kumagai a Forest. Suzuki shrugged it off, preferring to disrupt with [Transgress the Mind](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) first. The choice was between [Stasis Snare](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare) and [Tireless Tracker](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), and he opted for the removal spell to pave the way for [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) should he draw one in the near future. Kumagai had little other choice than to summon [Tireless Tracker](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), before laying [Evolving Wilds](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) and cracking it to yield a pair of Clues
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_FKumagai.jpg)  
+![](https://i.ormos.uk/2f/75/2f75e47b31bf78ef2852036d84d0fbdc0beee78fc68a299d7e4954e4e1679750.jpg)\
 *Riku Kumagai*
 
 [Radiant Flames](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Flames) cleared both creatures away, with Suzuki maintaining firm control of the situation. However, as you know, things can easily change in the blink of an eye. A second [Oath of Nissa](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) found a second copy of [Gideon, Ally of Zendikar](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), which hit the battlefield immediately. [Fiery Impulse](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) took care of the 2/2 Knight Ally token, but Suzuki still had the Planeswalker to worry about.
@@ -118,7 +118,7 @@ However, it was a futile attempt because he was already dead on the board.
 
 All Kumagai had to do was to animate a 4/3 [Needle Spires](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Spires) charge into the red zone together with [Sylvan Advocate](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) and Gideon. Suzuki was down to 9 life, and performed the obligatory chump blocks before flipping his next card and extended the hand.
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_FHandshake.jpg)
+![](https://i.ormos.uk/5d/9e/5d9e6e6992e3652df3c74470a3b5cd568fc2183868c3b58f53a0725ba770a181.jpg)
 
 **Riku Kumagai 2 – Kazushige Suzuki 1**
 

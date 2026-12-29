@@ -90,7 +90,7 @@ He smiled. "Of course I am. Who else could I be?"
 
 If he was as the stories claimed, he would be able to get into her mind. Probably he already had. Once he picked through her thoughts, he'd realize Yasova Dragonclaw was right in front of him. Her only hope was to distract him. Hadn't Ugin said not ever to make him angry? If he killed her, then at least she couldn't betray her loved ones.
 
-![Nicol Bolas, the Arisen](https://media.wizards.com/2018/images/daily/cardart_M19_Nicol-Bolas-the-Arisen.jpg)
+![Nicol Bolas, the Arisen](https://i.ormos.uk/d3/c4/d3c49fbfc350fc0def0c2523c6b11b6da5fe5a468b1879d7602481d70dc1a1fd.jpg)
 
 [Nicol Bolas, the Arisen](https://web.archive.org/web/20180808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+the+Arisen) | Art by: [Svetlin Velinov](https://web.archive.org/web/20180808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSvetlin%5D+%5BVelinov%5D)
 
@@ -164,7 +164,7 @@ What a sorrow and a grieving I felt at his disappearance! What a howl of despair
 
 It happened so fast I truly believed it was my fault. I thought I had not properly reckoned with the cunning and hate of the surviving humanoids. I berated myself for overlooking the power of their sorcerers, for it was impossible for me to believe my dear Ugin was a coward. The only explanation that made sense was that a powerful spell had obliterated him right before my astonished eyes.
 
-![Doublecast](https://media.wizards.com/2018/images/daily/c4rd4r7_2vksT9Pldu.jpg)
+![Doublecast](https://i.ormos.uk/ce/7c/ce7c43c33b524f425be46ff36097ad91dc1fd84cff63fb3fc56d19a21f3af94c.jpg)
 
 [Doublecast](https://web.archive.org/web/20180808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doublecast) | Art by: [Even Amundsen](https://web.archive.org/web/20180808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BEven%5D+%5BAmundsen%5D)
 
@@ -222,7 +222,7 @@ Fled.
 
 The ugly landscape of his hearts was starkly revealed. Hadn't he abandoned me the first time just when I most needed him? Now he had come back merely to taunt me with the affection I held for him that he clearly did not hold for me. Obviously, he had done it because he was envious of everything I had achieved. My vast intelligence and clever strategies. My mastery of magical skills he wanted for himself and that the old woman had promised him but never delivered. My myriad grateful subjects and the promise of the world I would soon rule as benevolent overlord beloved by all, awe-struck by my majesty and power.
 
-![Draconic Disciple](https://media.wizards.com/2018/images/daily/c4rd4r7_gJpsNyBqPV.jpg)
+![Draconic Disciple](https://i.ormos.uk/c2/f9/c2f92e3a9349b2713343b1989ca07acba1f8f88cfc0d42982e4e02046f48c323.jpg)
 
 [Draconic Disciple](https://web.archive.org/web/20180808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draconic+Disciple) | Art by: [Yongjae Choi](https://web.archive.org/web/20180808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BYongjae%5D+%5BChoi%5D)
 
@@ -274,7 +274,7 @@ Of course, a great deal of time had passed as you humanoids measure it. The Domi
 
 Yet as I searched the wide world over, I found no trace of Ugin. At length, I made my way to Arcades's kingdom, as Ugin and I had once done when we were fledglings.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_DqeuhhOJIY.jpg)
+![](https://i.ormos.uk/ca/ae/caaec504b2078ab64dbbdda8481ae166c2b2500218681ffa69269d5633e14066.jpg)
 
 [Arcades, the Strategist](https://web.archive.org/web/20180808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcades%2C+the+Strategist) | Art by: [Even Amundsen](https://web.archive.org/web/20180808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BEven%5D+%5BAmundsen%5D)
 
@@ -336,7 +336,7 @@ His head dropped lower. She took another step back but could move no farther, tr
 
 "The name means nothing to you. It's another plane. One you will never see in your entire short, brutish, nasty life."
 
-![Highland Lake](https://media.wizards.com/2018/images/daily/cardart_RIX_Highland-Lake.jpg)
+![Highland Lake](https://i.ormos.uk/1c/4e/1c4eca539d266cd8b520977447b91839ae0cea58fcb4e7aac5a2f3fbbd1faf02.jpg)
 
 [Highland Lake](https://web.archive.org/web/20180808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highland+Lake) | Art by: [Noah Bradley](https://web.archive.org/web/20180808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BNoah%5D+%5BBradley%5D)
 
@@ -374,7 +374,7 @@ His smile lit the entire world. "Fetch her for me. Then you will receive your re
 
 There was no future for her in clinging to the past. She'd been right when she'd told Tae Jin that the old ways were a corpse better consumed by vultures.
 
-![Atarka's Command](https://media.wizards.com/2018/images/daily/cardart_DTK_Atarkas-Command.jpg)
+![Atarka's Command](https://i.ormos.uk/d7/38/d7380cac83223fdb843c7c9809e2a7e5313542a8fedf9a2484a4af2efe044b40.jpg)
 
 [Atarka's Command](https://web.archive.org/web/20180808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command) | Art by: [Chris Rahn](https://web.archive.org/web/20180808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChris%5D+%5BRahn%5D)
 

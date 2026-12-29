@@ -148,7 +148,7 @@ render_recovery:
   - Stitcher's Apprentice
   occurrences: 128
 ---
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Store.jpg) 
+![](https://i.ormos.uk/ed/95/ed95a063c4f4d21b34f9b0bb31f7beca277ad8e406995e047aa6cfe3be848e23.jpg)
 
   
 
@@ -205,7 +205,7 @@ Local game stores were overtaken by endless ranks of the gamers looking for a ho
 
      *by Adam Styborski*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Russell.jpg) 
+![](https://i.ormos.uk/f4/07/f407fc4c4b6e7661908a8e064e9282ce961c115ef125157b876565a17d46ba10.jpg)
 
   
 
@@ -221,7 +221,7 @@ Local game stores were overtaken by endless ranks of the gamers looking for a ho
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Brandi.jpg) 
+![](https://i.ormos.uk/f4/7e/f47ea827e28779040fe5b14584ba73fae2accf873635a72ca3d4c362982208e6.jpg)
 
   
 
@@ -237,7 +237,7 @@ Local game stores were overtaken by endless ranks of the gamers looking for a ho
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Lindsey.jpg) 
+![](https://i.ormos.uk/51/f9/51f9e38c3fe65f3d99b4b1281db2e566131592640b5bb2cb2a966fabc6020cca.jpg)
 
   
 
@@ -253,7 +253,7 @@ Local game stores were overtaken by endless ranks of the gamers looking for a ho
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Aubrey.jpg) 
+![](https://i.ormos.uk/cc/44/cc44a685359dcc4f0ada930eda466a7644e2d7885e0a2746deff18addf705130.jpg)
 
   
 
@@ -269,7 +269,7 @@ Local game stores were overtaken by endless ranks of the gamers looking for a ho
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Min.jpg) 
+![](https://i.ormos.uk/5c/68/5c680556773b3816045d0e47758710aca6b31a65c93db29c91bf9311e25a43fc.jpg)
 
   
 
@@ -287,7 +287,7 @@ Local game stores were overtaken by endless ranks of the gamers looking for a ho
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Scott.jpg) 
+![](https://i.ormos.uk/be/2f/be2fe372cad2edf6de966447103e0adc0582ee780befe52ba3450c28eb778efd.jpg)
 
   
 
@@ -305,7 +305,7 @@ Local game stores were overtaken by endless ranks of the gamers looking for a ho
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Ando.jpg) 
+![](https://i.ormos.uk/32/89/3289c39dff02e848e539b512fa75c6aacf25db727de5e440700a31e3e9c6bc54.jpg)
 
   
 
@@ -323,7 +323,7 @@ Local game stores were overtaken by endless ranks of the gamers looking for a ho
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_David.jpg) 
+![](https://i.ormos.uk/be/cd/becdb8a55123b459e4f2e168b1f30ab1723c4db4f4997aa772532e295406ea78.jpg)
 
   
 
@@ -438,7 +438,7 @@ The first game was a quick affair. Several early Spirits and an Ironfang appeare
 
 A quick change to my deck brought in Silverchase Fox and Geistcatcher's Rig to help fight the flying and creatures with intimidate, and we were off to the races again. This time he had a chance to howl mightily with a first-turn Reckless Waif and second-turn Village Ironsmith. My third-turn Voiceless Spirit help put a damper on his plans, and the game managed to continue on as a stalemate for quite some time until my dreams fell into place.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Trample.jpg) 
+![](https://i.ormos.uk/95/dc/95dc6c2fc7888b62bf801c95a51f3d667d002f55ef1c47151e2cba4e470c3b86.jpg)
 
   
 
@@ -460,7 +460,7 @@ Moldgraf Monstrosity had the chance to come out and play. The next turn I suited
 
 The next round paired me with Holman, a kindred fellow of the "This is *awesome*!" level of passion for **Magic**.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Holman.jpg) 
+![](https://i.ormos.uk/0e/f8/0ef830d91d60be811f601d174344cfcb47e4c24c719bf58dad3122417af215e8.jpg)
 
   
 
@@ -490,7 +490,7 @@ But, you know, *it happens*.
 
 The next player I met was Daniel, who shared a similar land-light experience in a preview round. He was playing blue to mill himself or me for effects, and I was very curious to see how things would work. Our first game was a close one for me. We had an early creature exchange that let me bring out a 5/5 Festerhide Boar that paired up dangerously with Cobbled Wings.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Hunting.jpg) 
+![](https://i.ormos.uk/5f/9d/5f9d60d1ea474f3842087640061a87490a4357adb03450d4ca76615f615dd250.jpg)
 
   
 
@@ -518,7 +518,7 @@ Yes, I was able to spare my creatures from the evil of its Evil Twin with Spare 
 
 My fourth and final round featured Nate, a sharp guy with a deadly monstrosity hidden in his deck.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf162_Nate.jpg) 
+![](https://i.ormos.uk/26/59/2659b4aa31fd39da60df51a29399d05096b453316ea5a59a872c7d7f4369b2e3.jpg)
 
   
 

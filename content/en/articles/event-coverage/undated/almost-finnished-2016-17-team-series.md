@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/almost_finnished.jpg)
+![](https://i.ormos.uk/46/00/460004bcaa9f78cb6ad219e9e35081fe1df75d084da1a39a971b41b3cc16c04b.jpg)
 
 The members of Team Finland secured a Top 8 finish at the 2016 World *Magic* Cup and joined up with a former Finnish Pro Tour Top 8 competitor and Gold-level pro who has moved to England to form Almost Finnished.
 

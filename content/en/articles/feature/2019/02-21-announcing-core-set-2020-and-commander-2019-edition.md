@@ -65,10 +65,10 @@ Two of the most beloved *Magic* sets continue this year as *Core Set 2020* and *
 
 *Core Set 2020* brings resonant characters, core *Magic* gameplay, and a few new twists along the way. *Core Set 2020* releases July 12 everywhere in all languages in which *Magic* is sold. Watch for previews starting in mid-to-late June.
 
-![Core Set 2020](https://media.wizards.com/2019/images/daily/QOPRYRYDfq.png)
+![Core Set 2020](https://i.ormos.uk/89/a7/89a775e96705fa8d23c555ebb5739d828d341ac67dcac4ddd5c748620d771834.png)
 
 Not too long after *Core Set 2020* brings us home, *Commander (2019 Edition)* comes back to shake things up! This year, we'll be releasing four decks in English, Japanese, French, Italian, German, Spanish, Portuguese, and Russian!
 
 *Commander (2019 Edition)* will be available in stores everywhere August 23. Watch for previews in early August!
 
-![Commander (2019 Edition)](https://media.wizards.com/2019/images/daily/Tgqr6ovNdQ.png)
+![Commander (2019 Edition)](https://i.ormos.uk/74/2d/742d29c65ab6d7b67c6027acd0cfce3f0e4fe06d4b1b88b1295e1020fef930cc.png)

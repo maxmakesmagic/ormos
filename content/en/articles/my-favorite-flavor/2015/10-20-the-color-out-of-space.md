@@ -77,7 +77,7 @@ When I saw how the Eldrazi were depicted in *Battle for Zendikar*, I was reminde
 
 Remind you of anyone?
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_OTQBwlQeRf.jpg)
+![](https://i.ormos.uk/48/26/4826b921c16354bed3abc9576c556763c335f12668fe1ba50cc3445c175eb4b8.jpg)
 
 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20151020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) | Art by [Michael Komarck](https://web.archive.org/web/20151020000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michael+Komarck%22%5D)
 
@@ -85,7 +85,7 @@ Cthulhu isn't in "The Colour out of Space," which is a much more atmospheric tal
 
 I don't know if this particular Lovecraft tale helped inspire the design of the Eldrazi devastation, but whenever I picture the blasted heath—Lovecraft's name for the ruined farm in his story—I can't help but see the blighted landscape of Zendikar.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Blighted-Woodland.jpg)
+![](https://i.ormos.uk/61/01/6101f8fb68acf68b9d27ebe9d077d0a824d5e81d2508de93ae8d42feae430418.jpg)
 
 [Blighted Woodland](https://web.archive.org/web/20151020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Woodland) | Art by [Jason Felix](https://web.archive.org/web/20151020000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Felix%22%5D)
 
@@ -111,7 +111,7 @@ The Eldrazi Drones from *Rise*, remember, weren't the ones doing the annihilatin
 
 So where are the colored mana symbols coming from? I like to think they're the dark echoes of the land itself, chewed up through the Eldrazi machine and spit out into parts of Ulamog's brood. We see part of that dynamic happening in gameplay every time you ingest a card and process it, but the new Eldrazi have to come from somewhere, right?
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_From-Beyond.jpg)
+![](https://i.ormos.uk/db/74/db74caabb12fb9b9ee6d38069d3f8918632bb2c156ffc3276e46c6abd2568914.jpg)
 
 [From Beyond](https://web.archive.org/web/20151020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=From+Beyond) | Art by [Mathias Kollros](https://web.archive.org/web/20151020000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mathias+Kollros%22%5D)
 

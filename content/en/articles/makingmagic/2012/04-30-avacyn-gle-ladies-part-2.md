@@ -91,7 +91,7 @@ render_recovery:
 ---
 Last week, [I started telling stories](/en/articles/makingmagic/2012/04-23-avacyn-gle-ladies-part-1) about individual *Avacyn Restored* cards and cycles. I only got to F, which means I have more stories to tell. Gee. No, G. Get to it.
 
-![](https://i.ormos.uk/bc/74/bc7441b28c684eef6f9ca3eea45e17080d6c51bb8b74e2853475cd39cfa78198.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card01b.jpg)
+![](https://i.ormos.uk/bc/74/bc7441b28c684eef6f9ca3eea45e17080d6c51bb8b74e2853475cd39cfa78198.jpg)![](https://i.ormos.uk/b2/e0/b2e0c8350b5049dc114c7d0d48a2a54d614ed11928488962fe6907c86850987a.jpg)
 
 This card was originally designed in *Dark Ascension*. We were looking for horror tropes and someone suggested gallows. As this was gallows as a horror trope, obviously an angry mob had to lynch you; so if you look at the mechanic, that's what it does. You have to get three creatures together—getting them riled up is your job—and they will force a creature against its will to go to the gallows, resulting in a little ghost for the controller of that creature.
 
@@ -107,7 +107,7 @@ The answer is the reason for the spectrum in the first place. Part of having the
 
 There are lots of different types of **Magic** players and we have to make cards to give all of them what they need. Some players need hand holding. Some don't. One end of the spectrum helps the former and the other side is for the latter. Note that this is a spectrum, though, because the amount of support the players need is a continuum.
 
-![](https://i.ormos.uk/b8/77/b877931bc559dfcb2beaada8556b8358a08f030a139a0bc3153b632bcca5c2e7.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card03b.jpg)
+![](https://i.ormos.uk/b8/77/b877931bc559dfcb2beaada8556b8358a08f030a139a0bc3153b632bcca5c2e7.jpg)![](https://i.ormos.uk/27/24/2724ef8dbb7205a927ac660049f81ab8b6578ef79e85c686009c97a3ff731327.jpg)
 
 Hey look, another card playing into the two theme, but that's not why I want to talk about this card. I actually want to talk about the flickering theme in *Avacyn Restored*, so I've just chosen this card as the representative. Let's take a step back and look at what flickering is.
 
@@ -153,7 +153,7 @@ Also, the early design version of soulbond (I'll get to soulbond's design one of
 
 So as you can see, a little thing like a flicker effect has a lot more going on under the hood than you might realize.
 
-![](https://i.ormos.uk/23/29/232972ff4b3ecce3b6b035c3c53ac93fde02b2f252f7e3d27716b4b322fa80f7.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card04b.jpg)
+![](https://i.ormos.uk/23/29/232972ff4b3ecce3b6b035c3c53ac93fde02b2f252f7e3d27716b4b322fa80f7.jpg)![](https://i.ormos.uk/02/fa/02fa13919ebf16ede4df1a82d0c04d3e5fd6b6f15a872ed527de7a4595c53896.jpg)
 
 One of the interesting things about working on a single game's design for so long is that you can start to see what things stand up to the test of time. What are the ideas that keep bubbling up because something about them just speaks to the players and designers? I'm fascinated by these things because I can tell there is something very interesting psychologically underneath these mechanics. Something about them just grabs people.
 
@@ -169,7 +169,7 @@ As you can see, my years of design has gotten me to really appreciate the small 
 
 That's why I look at [Ghoulflesh](https://web.archive.org/web/20120430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulflesh) and think back to [Animate Dead](https://web.archive.org/web/20120430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead).
 
-![](https://i.ormos.uk/d9/98/d9988481e358e2506e6073a433e66718a71d361a156299d343eb37e1beb78749.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card05b.jpg)
+![](https://i.ormos.uk/d9/98/d9988481e358e2506e6073a433e66718a71d361a156299d343eb37e1beb78749.jpg)![](https://i.ormos.uk/72/d3/72d3a640c513c1b4885e7ad512421b43917f9bb190a7ceca7205b1f343cb5cf2.jpg)
 
 One of the techniques for doing design that's popped up over the last few years is for the design team to have members choose different aspects of the set and then build decks to show it off. The reason to do this is that by building a deck you have the best insight to see if you're giving the theme enough to work with. Also, when you discover a gap, you are in the best place to design a card specifically to fill that gap. [Goldnight Commander](https://web.archive.org/web/20120430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldnight+Commander)'s design story is exactly that.
 
@@ -187,7 +187,7 @@ As the deck was red/white, I knew it wanted to be aggressive. When red and white
 
 If you draft red/white in *Avacyn Restored* (my personal favorite thing to draft—please don't read this as it being the most powerful because if you do, you don't know me at all), know that I would draft this card.
 
-![](https://i.ormos.uk/12/14/12144b6f0d74c704b813fb75a194366dcc398549b3c5644d50598a222964ae07.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card06b.jpg)
+![](https://i.ormos.uk/12/14/12144b6f0d74c704b813fb75a194366dcc398549b3c5644d50598a222964ae07.jpg)![](https://i.ormos.uk/08/78/0878034c2793d6ce3ebfd733ac70b0c01bd67ce5658884b5eabe56289b92e2f7.jpg)
 
 It's time to see how [Melvin](/en/articles/makingmagic/2007/05-07-melvin-and-vorthos) you are. Look at [Grave Exchange](https://web.archive.org/web/20120430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Exchange) and tell me what you see. I'll wait.
 
@@ -201,7 +201,7 @@ Yes, the original design returned the creature card to the battlefield, which wa
 
 Creative added a flavor to make sense of the card, but at the core this card was a Melvin design.
 
-![](https://i.ormos.uk/27/f8/27f8c1b573c4da7989f951b0355398ca9f7df4172f60c6945a910cbc4a27e9d3.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card07b.jpg)
+![](https://i.ormos.uk/27/f8/27f8c1b573c4da7989f951b0355398ca9f7df4172f60c6945a910cbc4a27e9d3.jpg)![](https://i.ormos.uk/b7/b4/b7b4026c3d57a14943792d18a97e8a172ec2d73d4752bc9e533eb3c6ef82bf1d.jpg)
 
 One question about this card has dwarfed all others: "Why doesn't he cost seven mana?" Why is this the number one question? Because the card breaks a cardinal rule of aesthetics.
 
@@ -215,7 +215,7 @@ I asked Dave if he ever considered making it seven and he said the issue had com
 
 One last little tidbit. When looking back through the developer's notes for this card, I found very few comments by me on it. One I did find, though (way back from mid-design): "This should cost seven."
 
-![](https://i.ormos.uk/ef/06/ef069d45c6e774e83073f9949eb4d8ca0942001dd2b359fc477059104073f7fb.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card08b.jpg)
+![](https://i.ormos.uk/ef/06/ef069d45c6e774e83073f9949eb4d8ca0942001dd2b359fc477059104073f7fb.jpg)![](https://i.ormos.uk/59/3e/593ecb1e59860ea7ac908512a9f169859bafe23c67c3b693fb9843e4d93cbeed.jpg)
 
 A big part of the design of both *Innistrad* and *Dark Ascension* was finding tropes to design top-down from. One idea we had in *Innistrad* was the idea of a priest who turned undead. For those who have never played a game with turn undead, the idea is that a cleric uses his faith-based magic to destroy the undead—usually zombies.
 
@@ -233,7 +233,7 @@ To help set this up, *Dark Ascension* dialed down the Human tribal to leave some
 
 Green was already focusing on soulbond and *Innistrad* had some green Human tribal, so we instead decided to focus the Human tribal primarily in red and secondarily in blue. This gave a reason for red to want to be played with white, as white still had the most Humans. Note that the Human tribal plays into the style of deck that color wants, with red's tribal being more aggressive and blue's being more passive.
 
-![](https://i.ormos.uk/ab/d8/abd8849dc16329559b66b28f5c22f3dab3168b0264242fe89e129da70f427e62.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card10b.jpg)
+![](https://i.ormos.uk/ab/d8/abd8849dc16329559b66b28f5c22f3dab3168b0264242fe89e129da70f427e62.jpg)![](https://i.ormos.uk/a7/12/a712f3758f68cc048110cf244894a093818f5d6b4f08d2bdc851104fd6003913.jpg)
 
 When I played my red/white Human deck in design playtests, this was the card that first made me see where the deck wanted to go. The card at the time granted +2/+0 and was very powerful. (It would later get toned down in development.) It got me to realize that the red/white deck was going to be all about playing a lot of small creatures, many Human, that would work together to take down the opponent. I loved how it captured the "we all have to work together" feel we wanted from the good guys.
 

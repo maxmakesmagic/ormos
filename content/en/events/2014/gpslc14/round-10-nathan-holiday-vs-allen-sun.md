@@ -71,7 +71,7 @@ Holiday went with a more conventional strategy in draft, building a green-white 
 
 Holiday started off with an impressive amount of mana acceleration, casting [Elvish Mystic](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic)s on each of the first three turns. Unfortunately Holiday was lacking a big play to follow them up with, and the Elves ended up doing more attacking than anything else. Fortunately Holiday had a [Sunblade Elf](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblade+Elf) to make the 1/1s more effective in combat. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Holiday.jpg)
+![](https://i.ormos.uk/b5/f5/b5f557b63d9eeda98d8cb7b1a0f689dacedff2a8b0e56190ce5bbfdce6cbc1f9.jpg)
 
   
 

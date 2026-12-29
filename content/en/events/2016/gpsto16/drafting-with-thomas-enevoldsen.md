@@ -60,7 +60,7 @@ Yet. In fact, Enevoldsen could still change that. He had finished in the Top 4 a
 
 For his first pick, Enevoldsen considered [Selfless Spirit](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit), [Prey Upon](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon), [Haunted Dead](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead), and [Drownyard Behemoth](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drownyard+Behemoth), eventually settling on [Haunted Dead](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead). His second pick was [Alchemist's Greeting](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alchemist%27s+Greeting) over [Imprisoned in the Moon](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imprisoned+in+the+Moon), then came [Dusk Feaster](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Feaster) over [Stensia Innkeeper](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stensia+Innkeeper).
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_enevoldsen.jpg)
+![](https://i.ormos.uk/6a/01/6a01fd4c6e9e6ca0aeacf3bdf43268fac396b3f19213f2169532c080e9156cc4.jpg)
 
 For his fourth pick, he again had a few blue options in [Wretched Gryff](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Gryff) and [Curious Homunculus](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curious+Homunculus), but since the pack contained [Galvanic Bombardment](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Bombardment) too there really was no need to venture into another color.
 
@@ -82,4 +82,4 @@ Black and red appeared to dry up somewhat though. Enevoldsen only got [Hound of 
 
 The rest of Shadows over Innistrad was disappointing again. Still, it was enough. Enevoldsen had escaped this distinctly difficult draft with something quite reasonable. While he said he wasn't exactly happy with the deck, he was definitely relieved …
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_enevoldsen1.jpg)
+![](https://i.ormos.uk/2b/53/2b53353f7ca12e5a27a0953d2261b1db813fb31cda1a0a054653a322b21598e4.jpg)

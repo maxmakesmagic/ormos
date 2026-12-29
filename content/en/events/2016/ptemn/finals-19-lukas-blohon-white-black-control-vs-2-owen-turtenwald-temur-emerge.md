@@ -78,7 +78,7 @@ Blohon had just set a time bomb.
 
 Meanwhile, Turtenwald spent his early turns sacrificing multiple [Vessel of Nascency](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Nascency)s to stock his graveyard. He began his fifth turn with six card types in the graveyard. Blohon was quite interested in the exact number, because he needed to know how early [Emrakul, the Promised End](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) could be cast. Six mana wasn't quite enough to cast the 13/13, but it was close—too close. Two competing clocks.
 
-![](http://media.wizards.com/2016/events/ptemn/f_PTEMN-20160807-706.jpg)  
+![](https://i.ormos.uk/68/45/68456405b876edeccaa45c0de14049971e15b39b4760b7173653be85e2171f09.jpg)\
 *Lukas Blohon would need to ensure his clock was the fastest.*
 
 Now Turtenwald's hand was five lands and a [Grapple with the Past](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapple+with+the+Past)—with no Emrakul in sight. But Blohon didn't know that and had to play accordingly. He continued to tick up Liliana, aiming for the potentially game-ending emblem.
@@ -105,7 +105,7 @@ The Czech showed his hand to Turtenwald— [Hallowed Moonlight](https://web.arch
 
 Turtenwald played as follows—minus Liliana; play [Blighted Fen](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Fen); cast Avacyn; -3 the Ob Nixilis (killing it) to fail to destroy the Angel; then use [Grasp of Darkness](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) to actually kill it.
 
-![](http://media.wizards.com/2016/events/ptemn/f_PTEMN-20160807-748.jpg)  
+![](https://i.ormos.uk/9e/04/9e04e0424333f8718fae1a734bbb3e0b617c67f9504ec05d48b258f585194674.jpg)\
 *Try as he may, Blohon could not escape the shadow of Emrakul.*
 
 It was a terrible turn for Blohon; I'm not sure why he played that way. It seemed very bad indeed.
@@ -120,7 +120,7 @@ A second [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160807000000/h
 
 Could Owen figure out how to win?
 
-![](http://media.wizards.com/2016/events/ptemn/f_PTEMN-20160807-702.jpg)  
+![](https://i.ormos.uk/18/5b/185ba9f2c297775115cd513a1570fe7209b7ae18c3cdac90e5945ce3165322b0.jpg)\
 *Turtenwald thought long and hard. Surely there was an out to be found!*
 
 The Avacyn ran headlong into Emrakul. The second Kalitas replaced the first (remember the pesky legends rule). On the end step, after Zombies were made, Owen sacrificed one Zombie to the Kalitas before using the last two mana to cast [Grasp of Darkness](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) in response, killing it. It was a brutal turn. Again, I don't know why Blohon did it. But could Owen come back from here?
@@ -165,7 +165,7 @@ Going into the third game, Turtenwald knew he was behind. He had lost the first 
 
 Turtenwald kept a seven-card hand that needed to find a third land. Mountain, [Shivan Reef](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef), [Pilgrim's Eye](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye), [Coax from the Blind Eternities](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coax+from+the+Blind+Eternities), [Elder Deep-Fiend](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend), [Vessel of Nascency](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Nascency), and [Emrakul, the Promised End](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End). It was a perfectly reasonable keep, his deck just needed to give him the third land.
 
-![](http://media.wizards.com/2016/events/ptemn/f_PTEMN-20160807-687.jpg)  
+![](https://i.ormos.uk/d6/40/d640809b3cd2f3b761ab0a583f960058358a9be1b9af75d5db02909205e6b739.jpg)\
 *Turtenwald's hand was perfect, he just needed another land.*
 
 Turtenwald played first, but it was Blohon with the first spell—nabbing every [Emrakul, the Promised End](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) from Turtenwald's hand and deck with [Infinite Obliteration](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infinite+Obliteration), including two from his hand. In case you couldn't tell, Turtenwald had missed his land drop. Oh, and he had drawn a second copy of the exact card Blohon named for the extra blowout.
@@ -180,7 +180,7 @@ On the final turn, Turtenwald extended his hand, Blohon shook it, and we crowned
 
 By defeating Owen Turtenwald 3-0, Team Cabin Crew's Lukas Blohon has won Pro Tour *Eldritch Moon* in his second ever Pro Tour Top 8! Congratulations.
 
-![](http://media.wizards.com/2016/events/ptemn/f_PTEMN-20160807-878.jpg)  
+![](https://i.ormos.uk/5b/eb/5beb2b186b60e414a6d0f4e38957b4ba046bdda2d9c7f9b0dbdc18356147381d.jpg)\
 *Pro Tour* Eldritch Moon *Champion Lukas Blohon, with teammates from Cabin Crew.*
 
 * * *

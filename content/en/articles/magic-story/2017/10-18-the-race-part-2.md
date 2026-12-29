@@ -86,7 +86,7 @@ She eased off the left oar and began steering toward the riverbank.
 
 Jace had given up on maintaining their invisibility several hours back. As night fell, glowing insects and other, stranger lights that Vraska could not identify lit the jungle anew. The banks on either side were too steep to bring the boat ashore. Were it not for the massive dinosaurs that undoubtedly lurked in the woods, she would have found the atmosphere quite lovely.
 
-![Swamp](https://media.wizards.com/2017/images/daily/cardart_XLN_Swamp1.jpg)
+![Swamp](https://i.ormos.uk/ca/ba/caba51e5955262e0090a08b296d57955b8104446f02bd33066400a2c614420b4.jpg)
 
 [Swamp](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=435429) | Art by [Christine Choi](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 
@@ -235,7 +235,7 @@ The source of the illusion was a merfolk standing precariously on the back of a 
 
 He looked to the source of the other mental voice, a woman wearing steel armor plated with the same feather pattern as the dinosaur she rode. A half-circle blade hung at her side, and her long braid flicked in the air as she barreled toward him.
 
-![Slash of Talons](https://media.wizards.com/2017/images/daily/cardart_XLN_Slash-of-Talons.jpg)
+![Slash of Talons](https://i.ormos.uk/e6/67/e6679647bb6be2e236aa67ae5f1927385ce05ac42bea34abef7d5224e1772aa9.jpg)
 
 [Slash of Talons](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slash+of+Talons) | Art by [Magali Villeneuve](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -327,11 +327,11 @@ Leaves whipped past, and Huatli allowed her eyes to adjust as the branches above
 
 It took nine hours.
 
-![Unclaimed Territory](https://media.wizards.com/2017/images/daily/cardart_XLN_Unclaimed-Territory.jpg)
+![Unclaimed Territory](https://i.ormos.uk/a6/28/a62860c9134b3a3cd89ea8387c4077b4bf58584e1e3f42046737efca196f3578.jpg)
 
 [Unclaimed Territory](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unclaimed+Territory) | Art by [Dimitar](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dimitar%22%5d)
 
-![Island](https://media.wizards.com/2017/images/daily/cardart_XLN_Island3.jpg)
+![Island](https://i.ormos.uk/35/3d/353d19b9e819485bb114fc80943eb10caca83e709c518735d833c34e56785d3b.jpg)
 
 [Island](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=435427) | Art by [Raoul Vitale](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raoul+Vitale%22%5d)
 
@@ -343,11 +343,11 @@ Tishana seemed unimpressed. "The intricacies of the universe care not for how qu
 
 For the sixth time that day, Huatli rolled her eyes.
 
-![Forest](https://media.wizards.com/2017/images/daily/cardart_XLN_Forest3.jpg)
+![Forest](https://i.ormos.uk/c9/a8/c9a87d553665946bfee2548e0dc8917f5ff8e63f64b842add60bb1d2644c7676.jpg)
 
 [Forest](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=435439) | Art by [Raoul Vitale](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raoul+Vitale%22%5d)
 
-![Sunpetal Grove](https://media.wizards.com/2017/images/daily/cardart_XLN_Sunpetal-Grove.jpg)
+![Sunpetal Grove](https://i.ormos.uk/e0/b6/e0b66f1c7f985854d8070c8351a18b78f175da73bf8dc3f6d5b0cbed5437834a.jpg)
 
 [Sunpetal Grove](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunpetal+Grove) | Art by [Dimitar](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dimitar%22%5d)
 
@@ -453,7 +453,7 @@ Her answer came with a faraway rumble.
 
 Huatli didn't want to wait to find out what it was.
 
-![Grasping Current](https://media.wizards.com/2017/images/daily/cardart_XLN_Grasping-Current.jpg)
+![Grasping Current](https://i.ormos.uk/47/1f/471fd7e903064f7298eb44165abc68e5820a3a0186d0f066b7bae3c32d4a7b3e.jpg)
 
 [Grasping Current](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasping+Current) | Art by [Yongjae Choi](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yongjae+Choi%22%5d)
 
@@ -535,7 +535,7 @@ The land itself seemed eager to betray the secrets it kept.
 
 The crew of *The* *Belligerent* came to a clearing, and all of them stopped in their tracks. Shining as golden beacons above the green, the spires of Orazca pierced the sky.
 
-![Spires of Orazca](https://media.wizards.com/2017/images/daily/cardart_XLN_Spires-of-Orazca.jpg)
+![Spires of Orazca](https://i.ormos.uk/ed/63/ed63e7f412d0df7d5d013ac8ad5840d66bdb32d1853267fd3c121fb53aa84b2e.jpg)
 
 [Spires of Orazca](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spires+of+Orazca) | Art by [Yeong-Hao Han](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d)
 
@@ -579,7 +579,7 @@ Her crew cried out in surprise. Malcolm took to the air, and Breeches crawled up
 
 They were beginning to rise, higher and higher, into the air. The city itself was emerging from the jungle with every jostle of the earthquake. Vines snapped, trees were violently ripped from the ground, flocks of sunwings rose into the sky, and more and more of the city came into view.
 
-![Art by Titus Lunter](https://media.wizards.com/2017/images/daily/c4rd4r7_n90aD2iubN.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/c7/0c/c70c5e6615af7f4350a4feb07bd5eb07ca88e100131d4e9a4fc0ac39b50435dd.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -623,7 +623,7 @@ Vraska watched as Jace tumbled down the side, eyes wide with terror and hands ou
 
 Vraska screamed in fury and grief, for she could not see the bottom of the waterfall.
 
-![Art by Wesley Burt](https://media.wizards.com/2017/images/daily/MkgzJPuXmm.jpg)
+![Art by Wesley Burt](https://i.ormos.uk/5d/aa/5daaf4d59905c7de1d990fe66998d2e785797b38dba7eed338ec3e098626b2c7.jpg)
 
 Art by [Wesley Burt](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -643,7 +643,7 @@ She felt her fingers break the surface and kicked herself upward, desperate for 
 
 Suddenly, a searing stabbing slicing pain through her temples—she cried out—and an image appeared in her mind with a flash.
 
-![Island](https://media.wizards.com/2017/images/daily/cardart_RAV_Island.jpg)
+![Island](https://i.ormos.uk/1d/3f/1d3f6cbeb20929f907e2e1672137683fe20e1c1ac6273c974790c4b3ccefe9c1.jpg)
 
 [Island](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=95113) | Art by [Richard Wright](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -661,7 +661,7 @@ Vraska spotted Jace. He was clinging to a rock near the riverbank, blood gushing
 
 "Jace!" she howled, swimming closer, pulling herself and her heavy soggy clothes through the murky water, paddling to stay out of the swift current brought by the waterfall. "Jace, your head—AHH!"
 
-![Seal of the Guildpact](https://media.wizards.com/2017/images/daily/cardart_C15_Seal-of-the-Guildpact.jpg)
+![Seal of the Guildpact](https://i.ormos.uk/b0/ae/b0ae91b3cabecc5dc16f398ffdcfb1682a75bafb4f949f48180310acc9e8b775.jpg)
 
 [Seal of the Guildpact](https://web.archive.org/web/20171018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+the+Guildpact) | Art by [Franz Vohwinkel](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Franz+Vohwinkel%22%5d)
 

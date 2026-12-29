@@ -80,7 +80,7 @@ render_recovery: []
 
 Learn more about Set Boosters—and the other awesome things you can find inside them—from the [*Dominaria United* Product Overview](/en/articles/feature/2022/08-18-dominaria-united-product-overview) and check out the art cards themselves below (non-stamped versions have the same art but without the artist's signature or Planeswalker symbol).
 
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/53exFIZCN7_EN_1023x200.jpg)](https://web.archive.org/web/20220830000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/ea/1f/ea1f5fa0dde68e31f03177100b0f68325fd16834d5faf57c966fe4c3f3508515.jpg)](https://web.archive.org/web/20220830000000/https://magic.wizards.com/en/products/dominaria-united)
 
 ## ART CARDS
 
@@ -327,4 +327,4 @@ Zar Ojanen, Scion of Efrava Art Card 80/81
 ![Zur, Eternal Schemer Art Card 81/81](https://media.wizards.com/2022/dmu/en_fDdJIKD8S5.png)  
 Zur, Eternal Schemer Art Card 81/81
 
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/Gr4PfFVbJo_EN_1023x200.jpg)](https://web.archive.org/web/20220830000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/44/3d/443d3416d4e6915a6dbfd11885dca3a02ee34ca928caf621d63507ec76dc3393.jpg)](https://web.archive.org/web/20220830000000/https://magic.wizards.com/en/products/dominaria-united)

@@ -72,7 +72,7 @@ Last weekend was the culmination of the 2013–2014 Premier Play season, as 358 
 
 What were some of those stories?
 
-![](http://media.wizards.com/images/magic/daily/op/dezani_wc.jpg)
+![](https://i.ormos.uk/3a/fc/3afc05500254007391b2a98ac4d302540e210c66088ff15631d82a804716837f.jpg)
 
 *Jérémy Dezani* 
 
@@ -86,7 +86,7 @@ A tight Pro Points race between a bevy of players sitting on the standings ensur
 
 [Read more in the Jérémy Dezani text-coverage interview.](/en/events/2014/ptm15/jeremy-dezani-2014-player-of-the-year)
 
-![](http://media.wizards.com/images/magic/daily/op/boetccher_wc.jpg)
+![](https://i.ormos.uk/5f/55/5f55b9805e023e40f3761d52de472220a05e29934c4632d681677ee8feeb1bcc.jpg)
 
 *Jared Boettcher* 
 
@@ -102,7 +102,7 @@ However, when Butakov was knocked out of contention, Boettcher's solid lead in t
 
 The race for World Championship seats remained close throughout the weekend, with plenty of shuffling and last-minute leaps. You can check out the full story, along with who locked up invitations to the 2014 World Championship, in [Josh Bennett's World Championship race wrap-up](/en/events/2014/ptm15/the-race-to-the-world-championship-wrap-up).
 
-![](http://media.wizards.com/images/magic/daily/op/080314-2726.jpg)
+![](https://i.ormos.uk/1e/4d/1e4de5492e1c4a9b3de26c386ceb8256242866096a26d3560f25384a5b5f2b92.jpg)
 
 *Ivan Floch, Pro Tour* Magic 2015 *Champion* 
 

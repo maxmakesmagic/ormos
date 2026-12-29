@@ -61,7 +61,7 @@ render_recovery:
 ---
 Most people remember Jacob Van Lunen and Chris Lachmann as the "Sliver Kids" who won the Two-Headed Giant Pro Tour. But how many of you actually know that the finalists were Yuuta Takahashi and Kentaro Yamamoto?
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Yamamoto_Yuta.jpg)  
+![](https://i.ormos.uk/90/0a/900a552025cea598da36dd6440596f3bd14e7b400724563591c345b2f929ff9d.jpg)\
 *Pro Tour San Diego 2007 Finalists, Kentaro Yamamoto and Yuta Takahashi*
 
 At that time, they had no achievements whatsoever, with nary a single Grand Prix Top 8. It's been 7 years and it is apparent that both Japanese players have come a long way.
@@ -141,7 +141,7 @@ Takahashi was once again disappointed with the booster he opened, and was forced
 13.  [Aven Battle Priest](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Battle+Priest)
 14.  [Dreadwaters](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadwaters)
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Yuta_Takahashi_Deck.jpg)
+![](https://i.ormos.uk/14/45/14451bc34207cbf87f78413cbcfcb75158738f5367e5cebac67a8393acefbe57.jpg)
 
 <section class="archive-deck" data-deck id="yuta_takahashis_day__draft__black_red">
 <h2>Yuta Takahashi's Day 2 Draft 2 (Black Red)</h2>
@@ -229,7 +229,7 @@ Not only did his deck lack two drops, it was also devoid of cheap removal spells
 
 I count six 4-mana cards, six 5-mana cards and one 6-mana card, meaning that more than half of the 23 non-land cards in his deck cannot be deployed before turn 4.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Yuta_Takahashi.jpg)  
+![](https://i.ormos.uk/43/16/4316c6a3efb37978ce8302006e39cb7df854c571e2429e3ca3731ba655b92a0c.jpg)\
 *Yuta Takahashi playing in Round 13, while Yuuya Watanabe watches worriedly.*
 
 "Because the deck is so bad, maybe I need to build my deck in a different way. I call it the 'Lucky Win Deck'."

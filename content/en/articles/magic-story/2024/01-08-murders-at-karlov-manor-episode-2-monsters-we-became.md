@@ -132,7 +132,7 @@ Teysa stepped up next to her and froze, hand tightening on the handle of her can
 
 Zegana of the Simic Combine was artfully arranged at the center of the pile. While there were signs of a struggle around the edges, there were none around her body; she was posed as prettily as a doll, her left hand raised to the level of her face, which was turned slightly to the side. If not for the fact that she so clearly wasn't breathing, it would have looked like she was posing for a portrait of herself in repose, fins and hair arranged to their best possible advantage.
 
-![](https://media.wizards.com/2024/images/daily/qPl5o45gSzoq.png)
+![](https://i.ormos.uk/a6/c2/a6c29734bbabe00f6f1112744bae462bf810fb5c9d9026e665a8e9938930b8b3.png)
 
 Art by: [Isis](https://web.archive.org/web/20240108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Isis%22])
 
@@ -192,7 +192,7 @@ The ballroom was largely deserted when Kaya arrived, save for a few servers stil
 
 The grand balcony where the guests of honor had been acknowledged ran all the way along one wall of the ballroom, tall glass doors standing open. The sky outside no longer lit up with colored fire, and the sounds drifting from below were very different from the unfettered celebration that had been going on when first she went inside. Walking to the edge, she looked down to see the partygoers standing in long, looping lines, each one ending at a member of the Senate and a glowing verity circle. They had cast their spells with admirable speed, making Kaya wonder if they hadn't been preparing for something to go wrong tonight. Boros legionnaires stood near the casting mages, protecting them from interference.
 
-![](https://media.wizards.com/2024/images/daily/yZkGv5bubTP3.png)
+![](https://i.ormos.uk/6f/33/6f337d915234021cf428a5a4cf0cb6d8a59f26e9c1450d96a0061a7fbce01f18.png)
 
 Art by: [Borja Pindado](https://web.archive.org/web/20240108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Borja%20Pindado%22])
 
@@ -266,7 +266,7 @@ Before Aurelia could answer, someone behind the pair cleared their throat. Both 
 
 "Ah. Yes. I see how that might sound." He stepped into the room, studying Zegana's remains. "Fear not. I have already allowed myself to be interviewed via verity circle. I'm not your killer. I may, however, be your savior."
 
-![](https://media.wizards.com/2024/images/daily/GSDQL86uyAeL.png)
+![](https://i.ormos.uk/9d/67/9d67587691816d9eb07a71f567bb8880e73098c7a94dada2301378d7553fc92e.png)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20240108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lie%20Setiawan%22])
 
@@ -324,7 +324,7 @@ No reason, save for the lack of any guild logo visible on her person. It was a j
 
 "Miss Etrata," said Proft, taking a step toward the woman. "I'm afraid we need to speak with you. Please come with me now."
 
-![](https://media.wizards.com/2024/images/daily/tNfdXOyATRFx.png)
+![](https://i.ormos.uk/f2/99/f299cdda8a6c1b9522f56b6ad17d2ed70a403a7dcc3a60693ccf851c8fc9708a.png)
 
 Art by: [Ryan Valle](https://web.archive.org/web/20240108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Valle%22])
 
@@ -340,7 +340,7 @@ Still, Etrata was going to beat her to the maze, no question—at least until th
 
 The magic, wherever it was coming from, didn't feel malicious or like an elaborate attempt to trick her. In fact, based on the way Etrata was slowing and looking frantically around, scanning the surrounding buildings for a way out, this was helping Kaya more than anything else. She put on another burst of speed, pushing herself to her physical limits. In the sudden silence, her footsteps echoed like rocks dropped into still water. Etrata glanced backward over her shoulder before making an abrupt left turn into what Kaya knew was a dead-end alley.
 
-![](https://media.wizards.com/2024/images/daily/Mv31F36ijYrb.png)
+![](https://i.ormos.uk/4e/fa/4efacbc5f3dbf9859e1d1d4f264366d447ab67f679da9360a9c903ce0e89d554.png)
 
 Art by: [Diego Gisbert](https://web.archive.org/web/20240108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Diego%20Gisbert%22])
 

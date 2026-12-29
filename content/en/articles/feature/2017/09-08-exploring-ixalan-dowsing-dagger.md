@@ -85,7 +85,7 @@ Florian de Gesincourt was sent the following instructions for this piece of art:
 
 This is Florian's result:
 
-![Dowsing Dagger](https://media.wizards.com/2017/images/daily/c4rd4r7_BcwZWwNtQS.jpg)
+![Dowsing Dagger](https://i.ormos.uk/33/b4/33b42e90cea9cb138b0c1247588e471e3f23915f75fc666a62d445c3002a99d3.jpg)
 
 Dowsing Dagger | Art by [Florian de Gesincourt](https://web.archive.org/web/20170908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian+de+Gesincourt%22%5d)
 

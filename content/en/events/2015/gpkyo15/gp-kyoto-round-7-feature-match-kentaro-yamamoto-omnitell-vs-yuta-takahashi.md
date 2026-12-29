@@ -57,7 +57,7 @@ Teammates Kentaro Yamamoto and Yuta Takahashi sat down to play during round 7 at
 
 Known as the Faerie master for his prowess with the eponymous tribal deck, Yuta Takahashi has been less active than his teammate recently. While preparing for this tournament he expected there to be a lot of creature based decks--like Elves or Death and Taxes--and combo decks--like OmniTell and Ad Nauseam Storm. The perfect deck for that metagame, in his mind, was Miracles--the White-Blue control deck featuring multiple copies of [Terminus](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) along with the two card combo of [Counterbalance](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) and [Sensei's Divining Top](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). His deck choice treated him well thus far, putting him at 6-0 and facing off against another favorable matchup.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r7_takahashiVSyamamoto_EN.jpg)
+![](https://i.ormos.uk/08/88/0888359239bab550c42155297a1e97acc4fc7273372df46b4420250bb7311eb5.jpg)
 
 **The Games:**
 
@@ -65,7 +65,7 @@ Game one started off slowly, with both players casting [Brainstorm](https://web.
 
 The first non-land permanent of the game took the form of [Counterbalance](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) from Takahashi. Yamamoto quickly countered the pesky enchantment, but allowed Takahashi to have a [Sensei's Divining Top](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) on his third turn.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r7_yamamoto_EN.jpg)
+![](https://i.ormos.uk/1d/37/1d37651f159c79cac9269a2fc6be644e15eac1173db6308c0c4cb584727d3160.jpg)
 
 After casting even more blue draw spells, Yamamoto was ready to go for his combo. He cast [Show and Tell](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) on turn four. After looking at the top three cards of his library, Takahashi let the sorcery resolve. Yamamoto revealed that he had both [Omniscience](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) and [Emrakul, the Aeons Torn](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn), in his hand. After thinking for a moment, Takahashi scooped up his cards and the match went to a second game.
 
@@ -77,7 +77,7 @@ Yamamoto was then put in an awkward spot. Although he had the combo in his hand,
 
 With [Defense Grid](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+Grid) out and Yamamoto defenseless, Takahashi slammed down a [Jace, the Mind Sculptor](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) on the following turn.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r7_takahashi_EN.jpg)
+![](https://i.ormos.uk/08/a5/08a516fed3ebc6cebc7a44fa0f876a6aec5df6070d3ddbf8b075c1211bb84992.jpg)
 
 At last Yamamoto found another land and looked poised to go off on his turn. Using Boseiju, he cast an uncounterable [Show and Tell](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell), but while Yamamoto put [Omniscience](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) into play, Takahashi put [Venser, Shaper Savant](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+Shaper+Savant) into play returning [Omniscience](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) to Yamamoto's hand.
 

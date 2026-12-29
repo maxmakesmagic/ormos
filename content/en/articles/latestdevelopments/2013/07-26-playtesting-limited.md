@@ -102,7 +102,7 @@ It is development's job to balance the set, but to also focus on making the set 
 
 Before development does any Limited playtests, it's important that the team spends the time to quickpoint the set and try to get some of the most basic balancing done and make sure the colors (at least on a first pass) are all around the same power level. Quickpointing is a system we basically use to divide the set up into different power categories for Limited—A+s, As, Bs, and Cs.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld257_pointyfingerofdoom.jpg) 
+![](https://i.ormos.uk/fb/76/fb76cd7e4eed14fc026c12184c168b9200355dd299c338c2992317c82f1ca3a6.jpg)
 
   
 
@@ -118,7 +118,7 @@ Another related exercise we do before too much Limited playtesting occurs is to 
 
 The majority of our Limited playtesting comes in the form of Sealed. This might be surprising, as the majority of Limited play after the Prerelease weekend is Draft, but Sealed has some inherent advantages over Draft, namely that it isn't a self-correcting format. The problem with relying too heavily on Draft data, especially early on in playtesting, is that even if the color balance is pretty out of whack, it can easily be hidden by the fact that everyone needs to construct a forty-card deck, and people tend to drift toward the colors that are just not being taken enough. It would be easy, at the end of the draft, to look at what people are playing and decide the format is balanced, when really everyone tried to go black, most failed, and two players very reluctantly slipped into blue because the first-pick blue commons were going ninth pick in the first pack.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld257_toil.jpg) 
+![](https://i.ormos.uk/16/0b/160bd01ec2b392e02c120154c82a91282b51061f7137c40cac45e3ed0c1de65f.gif)
 
   
 
@@ -148,7 +148,7 @@ For the above draft, it looks like blue and white are a little underpowered. Red
 
 The final part of the equation is our internal wiki pages. After each session, someone sends out a link to this page, and people are encourage to leave feedback—both positive and negative—about their experiences with the set. This can vary, from comments about if the person felt the set was too hard to build a sealed deck in to whether the person enjoyed some of the cards he or she played to whether he or she felt tricked by a first pick whose theme never really panned out, or anything of that ilk.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld257_browbeat_tricked.jpg) 
+![](https://i.ormos.uk/06/6d/066d8a2797b1136b68aca20ef92d6fefc9c611a5f89e1303b30c7baf92a194e5.jpg)
 
   
 
@@ -172,7 +172,7 @@ Until next time,
 
 Sam
 
-![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Top.jpg) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button01_Static.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button02_Static.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup) 
+![](https://i.ormos.uk/e6/b5/e6b5f8a65ddf59698e97f8158591ca737034b7dd54fcd613888f38b683c07a9d.jpg) [![](https://i.ormos.uk/2b/e9/2be9efb4c4292ad02bf95954eaea74d29f2dbb6f2c90ef297c427bbb50819784.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](https://i.ormos.uk/72/b6/72b6a50614471baa0760c2810dc97b6f0e4e18d84f48041704f4433527041a2f.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup)
 
   
   
@@ -180,7 +180,7 @@ Sam
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

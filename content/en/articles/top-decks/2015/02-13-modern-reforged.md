@@ -73,7 +73,7 @@ Today, I want to take a look at the Top 8, and in the case of decks where multip
 
 First, the Pro Tour *Fate Reforged* Top 8:
 
-![](http://media.wizards.com/2015/images/daily/ProTour_FRF_chart.jpg)
+![](https://i.ormos.uk/90/a0/90a0be2649faa8786269d89c99745f695ae150012f28cf0016c7738dd07d01f1.jpg)
 
 It doesn't always work out this way in mixed-format tournaments, but the Top 8 is a pretty good snapshot of where Modern is at. There are two Abzan decks, two Burn decks, and two [Splinter Twin](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) decks, one non-interactive combo deck, and one more fringe deck (although the GW Beats deck is really just Abzan tuned to beat the mirror).
 

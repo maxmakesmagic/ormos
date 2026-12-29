@@ -91,11 +91,11 @@ Tune in for the tournament action and follow your champion during the event on [
 
 Plus, try out the champions' Standard decks on *MTG Arena* October 8–11 in the ***Magic* World Championship XXVII Showcase** event. Play Best-of-One matches against other players using a Standard deck of one of the champions—and even be represented by the champion's avatar!
 
-![MTG Arena screen with champion avatars of Paulo Vitor Damo Da Rosa and Eli Kassis](https://media.wizards.com/2021/images/daily/ENbVrSrQXebPfR6v.jpg)
+![MTG Arena screen with champion avatars of Paulo Vitor Damo Da Rosa and Eli Kassis](https://i.ormos.uk/c6/72/c6725e69d2d5cfa8ce484a48f2e4cd9aa2d15efc9e840224e8c3ea18e30fc894.jpg)
 
 Play as much as you like and change decks as often as you like. Your first and second wins each earn you 1,000 XP, and your third win scores you a Trophy sleeve!
 
-![World Championship XXVII MTG Arena sleeve](https://media.wizards.com/2021/images/daily/worldchampionshipXXVIIsleeve.png)
+![World Championship XXVII MTG Arena sleeve](https://i.ormos.uk/5b/ae/5bae2d46442b7332eef5b5432721e1b5f5fcef3e8c422c96903c2e75921cc55f.png)
 
 Check out the [*Magic* World Championship XXVII viewers guide](https://magic.gg/events/magic-world-championship-xxvii) to get ready for a weekend of top-level *Magic* gameplay from the best players in the World!
 

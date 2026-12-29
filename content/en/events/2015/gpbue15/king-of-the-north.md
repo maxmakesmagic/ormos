@@ -58,7 +58,7 @@ Others like Jon Stern and Shaun McLaren have had their share of success, but Hay
 
 More recently, we’ve seen a new Canadian rising to the occasion. Pascal Maynard dreamed of Pro Tour glory, poured every ounce of himself into the game last season, and, after a seemingly endless string of disappointing finishes, fell short of his goal. Having given it his best, Maynard hung up the wand and retreated back to playing locally. Grand Prix Ottawa was a close drive, so Maynard decided to make the trek with a few friends. After fifteen rounds of swiss, he found himself in his first Grand Prix Top 8 in over a year. The fever was back and Maynard booked a ticket to Grand Prix Omaha. Another fifteen rounds of swiss later and he found himself in his second Top 8 in as many tournaments. Then, just a few weeks later, Maynard went to Mexico City and won the whole tournament. Maynard became one of the few players to ever Top 8 three Grand Prix events in a row and the only player to ever achieve this tremendous feat in the modern era of massive Grand Prix events around the globe. Since then, Maynard has continued having reasonable success and proved that his hat trick was no fluke. His recent finishes even include a Top 8 at Grand Prix Las Vegas, the largest Magic tournament of all time.
 
-![](http://media.wizards.com/2015/events/gpbue15/king_of_the_north.jpg)
+![](https://i.ormos.uk/9c/1f/9c1fd222d1c0cf2e4858aa43bb07c4989ea63f069d8f32e8766fb0f6c491a7f4.jpg)
 
 It seems like it would be safe to assume that Maynard would be a favorite in the race for Canada’s National Champion, but he’s found a challenger ready to reestablish themselves as The King of the North.
 

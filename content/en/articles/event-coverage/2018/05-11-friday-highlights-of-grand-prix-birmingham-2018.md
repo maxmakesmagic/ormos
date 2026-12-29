@@ -62,7 +62,7 @@ Vladimir Arneuve, winner of the Legacy main event at the European Eternal Weeken
 
 With both players having a [Thespian's Stage](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage) in play, Arneuve used his to copy a [Bayou](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou) and then played [Pithing Needle](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) naming [Thespian's Stage](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage). This shut off all present and future [Thespian's Stage](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage)s... except Arneuve's, which was currently a [Bayou](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou), but more importantly—a [Bayou](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou) that retained the land-copying ability of [Thespian's Stage](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage). This left the way open for Arneuve to make his game-ending eldritch abomination without interference from his opponent's Stage.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-arneuve.jpg)
+![](https://i.ormos.uk/7b/a4/7ba416e881ad5ac727dc787e91dd46ef5feee91c05f2cc20d241ef475e7f0757.jpg)
 
 I also heard a few more cute tricks for Lands or Turbo Depths decks.
 
@@ -80,7 +80,7 @@ However...
 
 Okay, you can probably guess. It involves low life totals and a burn spell, but this one was slightly classy. His opponent [Ponder](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)ed into [Fireblast](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast) and blew Wray away, ending the game with just a solitary island in play.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-wray.jpg)  
+![](https://i.ormos.uk/e0/73/e073451379e02fe8fc309b35604e3c6c567ab082f939c317f76a6c8da39eb747.jpg)\
 *Sometimes two Lilis are not enough*.
 
 Commiserations to Paul Wray. Ultimating two Lilianas in the same turn and going on to lose must be a rather unique experience. But on the other hand, to win with nothing but an island in play and facing down a [Liliana, the Last Hope](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope) emblem makes for an awesome story for his opponent.
@@ -89,20 +89,20 @@ Commiserations to Paul Wray. Ultimating two Lilianas in the same turn and going 
 
 I'm always on the look out for interesting stories, so when someone came up to the desk to tell me about a very young child having a blast (literally, as you'll find out) in the Grand Prix, I was eager to check it out.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-oliver.jpg)
+![](https://i.ormos.uk/ec/72/ec7235bd81b5eb4fad7c4281e5680d92074aadd4c3953a90ef69737b2ca0e94b.jpg)
 
 Meet Oliver Lobreglio. Oliver is 10 years old and hails from Oxford. He was here, playing in his second Grand Prix and accompanied by his father, John.
 
 Oliver was running Burn, his favorite Legacy deck. If you can't get hold of dual lands, you can always make sure you punish your opponent for running them, and old burn favorite [Price of Progress](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Price+of+Progress) very much fits the definition of *punishing*.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-oliverpop.jpg)  
+![](https://i.ormos.uk/e9/bf/e9bf8c63f08c23a4a2254f630a3ec1cdf7ae21bad1bb16c82c2476c774139285.jpg)\
  “Take 8?"
 
 Oliver has been playing *Magic* for two years. He started playing with friends at school, but his interest in the game really took off after a summer trip to America where he played a lot of games with his uncle and older cousins.
 
 Usually you'd think it would be a case of father teaching his son the game, but in this case it was the opposite. John wasn't playing in the main event as he's still learning the game and didn't feel too confident about Legacy. Prereleases are more his level at the moment, but he does enjoy the complexities the game throws up.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-oliverjohn.jpg)
+![](https://i.ormos.uk/9e/9b/9e9bf2131ab8805421801a3edecec756d9a93fccfe2cde49f83ced412b12f3b9.jpg)
 
 Oliver had a pretty good day overall. He didn't make the requisite 6-2 record for day 2, but did finish with a creditable 4-4 record in this, his second Grand Prix. He'll also get a chance to play in his third tomorrow, as this weekend is a double-header, with the Standard Grand Prix starting on Saturday.
 
@@ -110,11 +110,11 @@ Oliver had a pretty good day overall. He didn't make the requisite 6-2 record fo
 
 Of course, playing in the main event is not the only thing you can do at a Grand Prix. Along with the usual side events, you can also get your favorite cards signed by your favorite artists. I've been to many Grand Prix over the years, but I don't think I've ever seen this many artists in attendance.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-artists.jpg)
+![](https://i.ormos.uk/0a/a8/0aa8829620926f6915a952732be05f0945e0db3a6ed08ff27c49b952928b6a98.jpg)
 
 I think nearly every year of *Magic* card art was represented here and I think most of the artists were kept busy. Every time I walked past John Avon's table I saw a massive queue of eager fans.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-avon.jpg)
+![](https://i.ormos.uk/c0/b2/c0b26fa3447693319f2d11fc8737e5f813200002b4a7ce17d44d8c20f3b307ce.jpg)
 
 Have mercy on the poor man, *Magic* players. How will he be able to create more of these gorgeous land arts if his hand falls off from excessive card signing?
 
@@ -124,13 +124,13 @@ As one of the oldest of dinosaurs, I like to think I've got a good handle on the
 
 Gunslinging has long been a tradition at major events. This is where members of the public get a chance to play against *Magic's* various personalities. Most of the time this is usually versus obliging pros such as Martin Juza or Andrea Mengucci. This time I saw a lot of plaques with names I didn't recognize. Who or what is a PleasantKenobi? Orcs Head Magic? TotalMTG? LifeBeginsAt20?
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-content1.jpg)
+![](https://i.ormos.uk/a4/3c/a43cca412ba78d78ceee5e7939f8b24d4ce7458264131c57236f01cbc6a134a5.jpg)
 
 “Content creators," someone more versed in that sort of thing explained to me.
 
 These are people that provide hours of *Magic*-related entertainment on Twitch or Youtube. The ones here are also mostly Brits, which made my lack of knowing who they are even more shameful. It's like finding a whole new world you never knew previously existed.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-content2.jpg)
+![](https://i.ormos.uk/36/cc/36ccfc5fee04023fa5d8da1de040262eef89d9d903b855edace4bd18164ed169.jpg)
 
 Unfortunately, I didn't find time to talk to them in great detail, but they will be here all weekend. Come over and challenge your favorite UK *Magic* streamer or youtuber, they seem like lovely folk.
 
@@ -146,4 +146,4 @@ They were Sebastian Finkes, Johan De Gruyter, Grzegorz Kowalski, Andrea Cibak, L
 
 Grixis Delver remains the deck to beat. Four of our undefeateds were running variations of that insectile aberration. But we also had Elves, Mono-Red Prison, Czech Pile and the less familiar Steel Stompy (Legacy's version the Vintage Ravager-Shops deck, not as powerful without Vintage powerhouse [Mishra's Workshop](https://web.archive.org/web/20180511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop), but potent enough to post a perfect record on the day).
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18-d1h-undefeateds.jpg)
+![](https://i.ormos.uk/91/ca/91ca1318c6c92dad180e4713a41be688f78ed4ee1ad80c146ac79cdac2ad46f0.jpg)

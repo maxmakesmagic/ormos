@@ -66,7 +66,7 @@ render_recovery:
 ---
 You've seen [the *Phyrexia: All Will Be One* cards](/en/articles/card-image-gallery/2023/01-17-phyrexia-all-will-be-one-card-image-gallery), you've studied [the set's mechanics](/en/articles/feature/2023/01-17-phyrexia-all-will-be-one-mechanics), and you've read up on [how the set works in *MTG Arena*](/en/articles/mtg-arena/2023/02-06-mtg-arena-release-notes-phyrexia-all-will-be-one). Now it's time to pair all that knowledge with your *Magic* skills in the March 4–5 Arena Open: *Phyrexia: All Will Be One* event, competing for up to $2,000 plus your own invitation to the April Qualifier Weekend event!
 
-![Arena Open Phyrexia: All Will Be One Limited, March 4–5](https://media.wizards.com/2023/images/daily/arena_open_one_2.jpg) 
+![Arena Open Phyrexia: All Will Be One Limited, March 4–5](https://i.ormos.uk/ef/80/ef8045e8584dae104bdfad95db825d67eba7751fdbae08900f0f863fcfdac95d.jpg)
 
 There are a few points we need to cover before getting to the techno-organic meat of this Arena Open:
 

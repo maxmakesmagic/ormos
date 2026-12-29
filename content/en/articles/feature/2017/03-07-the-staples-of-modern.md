@@ -227,9 +227,9 @@ Whenever I'm playing an aggressive deck, I hate to see a [Kitchen Finks](https:/
 
 The shock land cycle and the fetch land cycle:
 
-![](http://media.wizards.com/2017/images/daily/fODq1vegJg_Shocks.png)
+![](https://i.ormos.uk/55/55/555590bf8ee61e9e15b4bd69b7c2e88930525fbe4b755501789b2145932e7a55.png)
 
-![](http://media.wizards.com/2017/images/daily/cTXWYsj50K_Fetches.png)
+![](https://i.ormos.uk/44/e3/44e37bb69bd9348fc0c8eeff3b65f157cc8842c4487ea65b3890af0a073905f5.png)
 
 Bread and butter. Macaroni and cheese. Hall and Oates. Shocks and fetches. This last partnership is the key to having great mana in Modern, and the majority of your mana bases should begin here.
 

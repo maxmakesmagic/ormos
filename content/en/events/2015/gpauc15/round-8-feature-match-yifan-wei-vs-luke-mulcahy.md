@@ -60,7 +60,7 @@ Wei was the aggressor early in the match, attacking Mulcahy with a Mardu Hordech
 
 Mulcahy traded creatures where he could, and had to Reach into Shadows to take down the Watcher of the Roost, before finally playing a Dromoka, the Eternal. Wei attacked with a 1/1 Warrior token and an Aven Skirmisher, leaving back a Morph and the Woe-Reaper.
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_R8_Luke_Mulchahy.jpg)  
+![](https://i.ormos.uk/f8/a2/f8a23981d422bcb1a769f1f938219e347e9d219a109f0c12f12b0fdb489711ae.jpg)\
 *X marks the Mulcahy. Here be dragons.*
 
 “Very bold...” Mulcahy mused, leaning over the table to study Wei’s board. Mulcahy shrugged and pushed the 5/5 Dragon in front of the 1/1 Skirmisher. Wei played Harsh Sustenance, allowing the Skirmisher to trade with the Dragon, and putting himself up to 29 life.
@@ -81,7 +81,7 @@ Mulcahy lead with a [Mardu Hateblade](https://web.archive.org/web/20150314000000
 
 “Just play everything off the top!” Wei replied with a grin.
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_R8_Yifan_Wei.jpg)  
+![](https://i.ormos.uk/ad/75/ad75fb00921ab2c12a8398abf88be0326ecafa53daeee59dc83823671157a1fe.jpg)\
 *Yifan Wei is playing out the best worst mulligan to five ever.*
 
 Mulcahy played an Alesha’s Vanguard, but Wei drew a fourth land attacked through it with a War Flare. Mulcahy again drew and played Dromoka and passed it back. Wei played a fifth land and attacked.

@@ -64,7 +64,7 @@ Junya Iyanaga's [Plagued Rusalka](https://web.archive.org/web/20150531000000/htt
 
 Junya Iyanaga was quickly facing a pair of huge creatures but he did have [Tukatongue Thallid](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tukatongue+Thallid), [Nest Invader](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nest+Invader), and [Algae Gharial](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Algae+Gharial) to discourage any temporary attacks. A flurry of trades and chump blocking transformed the lowly 1/1 into an 8/8 monstrosity when Iyanaga decided to act.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba_Sun_Semifinals_Junya_Iyanaga.jpg)  
+![](https://i.ormos.uk/b4/2d/b42df3a4d5c721a9eb6970321e9b3abc205f483f29517cc600405065c0b95762.jpg)\
 *World Champion Junya Iyanaga turns the tide with [Algae Gharial](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Algae+Gharial).* 
 
 In a matchup with so many tokens, it was only natural for both [Scion of the Wild](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild)s and [Algae Gharial](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Algae+Gharial) to be grossly oversized. The key difference was that, [Scion of the Wild](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild)s could shrink and be killed. [Algae Gharial](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Algae+Gharial) couldn't be.
@@ -77,7 +77,7 @@ The Black Green mirror match is pretty much like the classic Rock mirror matches
 
 Shougo Sunada revealed what his blue splash was for when he summoned [Shadowmage Infiltrator](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator), but it wasn't about to get past [Scuttling Death](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Death). He was forced to hold it back and add [Necroskitter](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroskitter) and [Selesnya Guildmage](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage) to the board.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba_Sun_Semifinals_Shougo_Sunada.jpg)  
+![](https://i.ormos.uk/6b/22/6b22488e02a2a28c56752b161efa5055aa254e94ffe2ba79fce6b728997e9543.jpg)\
 *Shougo Sunada threatens to take over the game with [Selesnya Guildmage](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage).* 
 
 Iyanaga went over the top with [Kavu Primarch](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Primarch) and [Wolfbriar Elemental](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfbriar+Elemental), but those were not recurring threats that could stack up to [Selesnya Guildmage](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)'s token generation.

@@ -114,17 +114,17 @@ Turns out the rest of Ramp;D likes powerful cards too.
 
 Okay, there's been a lot of talk so far about how good this card is. Let's break it down.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc228_p9fxf0s81b_2.jpg)  
+![](https://i.ormos.uk/75/02/7502b8ef04e97bbc940b6af8b3d52152007e5162bd6059ae80a56cf7dd6ea3d9.jpg)
 
 For five mana, you get a 5/5. All right, that's already looking interesting. Tell me more!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc228_grua6qdfe9.jpg)  
+![](https://i.ormos.uk/21/9d/219d30a21381aa8e96ea544e54ce8e385911f6329dabd6abfc64f32ed7699d90.jpg)
 
 On top of the pretty large size, you also drain your opponent immediately for 2 life.
 
 Now, if the card simply stopped here, I think you could already talk about maybe playing a couple copies in Constructed, and it would certainly be a Limited powerhouse. However, what *really* makes it ridiculous is the last ability.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc228_5921f0hqig.jpg)  
+![](https://i.ormos.uk/3f/c3/3fc3f4295ebf8eca093247af1fe4f305b1d52a2c0018f3dac8774066724bc9be.jpg)
 
 This ability is what really sends Obzedat over the edge of "good" and straight into absurdity.
 
@@ -160,7 +160,7 @@ Well, the first thing I would look at is what the inhibiting factors to playing 
 
 In this card's case, its major point of trickiness comes from this:
 
-![](http://media.wizards.com/images/magic/daily/rc/rc228_0sj0gajao3.jpg)  
+![](https://i.ormos.uk/fc/16/fc162a089a9bf6ca8e76d9c3069515f85eee98a78a24e5577f89ece6f5f5936d.jpg)
 
 Obzedat's text is all awesome—you just have to get it onto the battlefield first. Fortunately, the mana in this format is pretty good, making a variety of options possible.
 
@@ -336,6 +336,6 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg)
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130101000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130101000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg)[![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130101000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg)![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg)![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg)[![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130101000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

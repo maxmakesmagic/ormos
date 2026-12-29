@@ -120,7 +120,7 @@ $49.99 / €49.99
 
 *   The Moon's Fury card sleeve (available when purchased)
 
-    ![MTG Arena card sleeve of The Moon's Fury](https://media.wizards.com/2021/images/daily/oZLS7DVvfm1E.png)
+    ![MTG Arena card sleeve of The Moon's Fury](https://i.ormos.uk/0f/5b/0f5b5b8dc713cdfcc2a85f1b352d23ec8539f82cd274c93216f883ee7e4ab61a.png)
 
 *   50x *Innistrad: Midnight Hunt* Store Packs (available upon set release)
 *   1x Arlinn card, plus its depth art card style (available upon set release)
@@ -131,11 +131,11 @@ $49.99 / €49.99
 
 *   Wrenn and Seven card sleeve (available when purchased)
 
-    ![MTG Arena card sleeve of Wrenn and Seven](https://media.wizards.com/2021/images/daily/kcjQouxuVMzf.png)
+    ![MTG Arena card sleeve of Wrenn and Seven](https://i.ormos.uk/74/a5/74a50ff2b5e7d749a019c78f5a5ef7be535e7c8015b409bfe127ac03e9545fc3.png)
 
 *   The Jailer pet (available when purchased)
 
-    ![The Jailer MTG Arena pet](https://media.wizards.com/2021/images/daily/L6drPqUxCgqM2.jpg)
+    ![The Jailer MTG Arena pet](https://i.ormos.uk/09/f1/09f1b13de6220d52a95cf4a8a2e1a19b6a861ceba6164b1f8cb23d7787e4ff2e.jpg)
 
 *   *Innistrad: Midnight Hunt* Set Mastery (available upon set release)
 *   3x Player Draft tokens (available upon set release)

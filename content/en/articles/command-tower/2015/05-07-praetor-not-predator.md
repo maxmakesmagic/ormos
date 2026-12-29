@@ -76,7 +76,7 @@ render_recovery:
 ---
 Commander has no shortage of powerful cards to choose and use. In fact, it's an exception (to me, at least) when something powerful *isn't* included in a deck when I expect it to be there.
 
-![](http://media.wizards.com/2015/images/daily/cardart_a8lcmc6hif.jpg)
+![](https://i.ormos.uk/71/9d/719de339e751c7dafdb20f53b10d7ee394c44aade777c633d4af39494af879e5.jpg)
 
 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite) | Art by [Igor Kieryluk](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 

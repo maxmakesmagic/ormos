@@ -80,9 +80,9 @@ The month of October kicks off with two *Kaladesh* Limited Grand Prix in London 
 
 The main event playmat for [Grand Prix Atlanta](/en/events/2016/gpatl16/grand-prix-atlanta-2016-fact-sheet) or [Grand Prix London](/en/events/2016/gplon16/grand-prix-london-2016-fact-sheet) features art from the [Torch of Defiance *Magic* Story](/en/articles/magic-story/2016/09-05-torch-of-defiance). Details on how to receive these playmats can be found on the tournament organizer's Grand Prix web sites.
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Atlanta.png)
+![](https://i.ormos.uk/db/53/db533184b104d9cf92dbc0e1f1bf8c5d82ceff3291fb6237969800f230b827b3.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_London.png)
+![](https://i.ormos.uk/e5/ba/e5ba3473ababa2b7292a36060b593f0a7349657d26ead6bee4bc414cc2b46b9a.png)
 
 London and Atlanta will also be our first look into the competitive side of *Kaladesh* Limited. What pools are players looking to open? What sorts of draft strategies will spark the creativity of players at the Day Two draft tables? We'll bring you the latest analysis through our writer-reporters in London, and we will follow a little closer in Grand Prix Atlanta with live video coverage. The full team for this weekend is below:
 
@@ -109,9 +109,9 @@ We'll be bringing you everything from Honolulu all three days on [twitch.tv/magi
 
 Next up is the weekend of [Grand Prix Kuala Lumpur](/en/events/2016/gpkl16/grand-prix-kuala-lumpur-2016-fact-sheet) and [Grand Prix Providence](/en/events/2016/gppro16/grand-prix-providence-2016-fact-sheet) October 21–23, featuring Standard Constructed main events. Players who compete in the Kuala Lumpur and Providence main events get an event-exclusive playmat featuring the artwork from [Skysovereign, Consul Flagship](https://web.archive.org/web/20160922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skysovereign%2C+Consul+Flagship).
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Kuala-Lumpur.png)
+![](https://i.ormos.uk/72/97/72975737e0c99d23fec1678c87b29ddaaf9354d3d053efc771a9dcf559893a0d.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Providence.png)
+![](https://i.ormos.uk/c8/33/c833a20123f701604bd0a6522258a799e41bd72da2f401c6881957995d3ace48.png)
 
 Grand Prix Providence will also have live video coverage on [twitch.tv/magic](http://twitch.tv/magic). The full team for this weekend is just about finalized, and we'll share with you before we get to this weekend!
 
@@ -119,9 +119,9 @@ October 21–23 will also feature [Europe's very own Eternal Weekend](http://www
 
 All players who compete in the European Legacy Championship receive a playmat featuring art from [Eldrazi Temple](https://web.archive.org/web/20160922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple), and all players who compete in the European Vintage Championship receive a playmat featuring art from [Dack Fayden](https://web.archive.org/web/20160922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dack+Fayden).
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_LV_Euro_01.png)
+![](https://i.ormos.uk/80/7e/807ee6a8e131537071a95c03afa7b9786dc466f8935a48e41029a08c363e2bce.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_LV_Euro_02.png)
+![](https://i.ormos.uk/fe/da/feda33257099eb290591861507196c6bc595585b23ac93307eb068bf24d19d52.png)
 
 Bazaar of Moxen will also be producing live video coverage of this event. We'll have more details on when and where you can tune in as we get closer to Europe's Eternal Weekend!
 
@@ -129,9 +129,9 @@ The last weekend of October, consisting of October 28–30, will feature a Grand
 
 On the Grand Prix front, players in Europe and Latin America will tackle the post-Pro Tour *Kaladesh* world of Standard Constructed with events in Warsaw and Santiago. Players who compete in this main events receive a playmat featuring the art from [Rashmi, Eternities Crafter](https://web.archive.org/web/20160922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter).
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Santiago.png)
+![](https://i.ormos.uk/34/a0/34a04012afe717fc64672cd6787e873923288f76346a936c4bfeb0cdb925b9f8.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Warsaw.png)
+![](https://i.ormos.uk/28/29/2829799b81305b60b9dcd7f5335077d8441b09e9d838b51df73f6c5824d96e1b.png)
 
 While our writer-reporter brings us the latest from Chile, we will have a live video broadcast crew bringing you every round of action from Grand Prix Warsaw. The full team will be coming in a later article.
 
@@ -144,25 +144,25 @@ Meanwhile, [North America's Eternal Weekend](http://www.cardtitan.com/eternal_we
 
 All players who participate in the North American Vintage Championship will receive a playmat featuring the art of [Jace, the Mind Sculptor](https://web.archive.org/web/20160922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor). Players who participate in the Legacy Championship will receive a playmat featuring the art from [Rishadan Port](https://web.archive.org/web/20160922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port).
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_LV_NA_01.png)
+![](https://i.ormos.uk/7d/67/7d67dc621d62293781e6332276d2bb26827444c830b9c1122f831367d44a2e41.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_LV_NA_02.png)
+![](https://i.ormos.uk/19/74/19745326761a93a493a211fcbb4fdc75e67efa562e8ae065fc9473233411cee2.png)
 
 # Premier Play in November
 
 The month of November starts off with some Modern fun at [Grand Prix Dallas](/en/events/2016/gpdal16/grand-prix-dallas-fort-worth-2016-fact-sheet-magic-the-gathering) November 4–6. Players who compete in the main event for this one receive a playmat featuring the artwork from [Mox Opal](https://web.archive.org/web/20160922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), the *Masterpiece Series* edition. Shiny!
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Dallas-FW.png)
+![](https://i.ormos.uk/5b/4a/5b4a1292a8a4cee1a39acbdf3d4a761b6682999cc8b50505a0e9284f9beceb5c.png)
 
 While our writer-reporters bring you the latest stories and some sweet, sweet post-*Kaladesh* Modern decklists, the ChannelFireball video team will be bringing you live video coverage on [twitch.tv/channelfireball](http://twitch.tv/channelfireball) for those wanting to catch every round of action.
 
 Next up after that is Grand Prix Rotterdam November 11–13, featuring some Team Limited right before the 2016 World *Magic* Cup. Players who compete in this main event receive one of these three playmats, with one of each going to each team that registers.
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Rotterdam_1.png)
+![](https://i.ormos.uk/86/af/86af8ef27c00a9819f874fb1f816bbad8c2d6f620becfc355af235227b27cb27.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Rotterdam_2.png)
+![](https://i.ormos.uk/78/bd/78bde403ef0427dde72b1e24f79a897fb99a164a6fd3f77009285812ae6e5419.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Rotterdam_3.png)
+![](https://i.ormos.uk/58/42/5842ec4d52c80597d6ced34f4f47e2de0963b2072319654a980db5ea67d5cda1.png)
 
 It would be little surprise if we see a ton of national teams there getting in some Limited reps before the big event. And you'll be able to follow along on [twitch.tv/magic](http://twitch.tv/magic) with live video!
 
@@ -170,7 +170,7 @@ The same, of course, can be said for the [2016 World *Magic* Cup](/en/articles/e
 
 November wraps up with [Grand Prix Chiba](/en/events/2016/gpchi16/grand-prix-chiba-2016), at Legacy main event taking place November 25–27. While pre-registration has already opened and closed (with a chance that some seats may open up closer to the event), all main event competitors will receive this playmat featuring the *Masterpiece Series* artwork from [Crucible of Worlds](https://web.archive.org/web/20160922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds).
 
-![](http://media.wizards.com/2016/images/daily/OP20160922_Chiba.png)
+![](https://i.ormos.uk/01/60/01606715a81605bf7e908bc06724304bf73fbf29ed42d5e970a10152a3244c81.png)
 
 Coverage globetrotter Chapman Sim will be on-hand with the Japanese coverage team to bring you the latest from Chiba. While we will not have English video coverage, the Nico Nico team will be hard at work bringing the latest round-by-round content in Japanese to all viewers on that platform.
 

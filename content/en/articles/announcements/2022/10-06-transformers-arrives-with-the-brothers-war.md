@@ -101,7 +101,7 @@ Shattered Glass
 
 Transformers cards use the set code "BOT" and feature their own set symbol. These cards aren't Standard legal, but can be played in Commander, Legacy, and Vintage.
 
-![Transformers set symbol](https://media.wizards.com/2022/images/daily/ILPgRZ0l96Yi.png)
+![Transformers set symbol](https://i.ormos.uk/bd/82/bd8244afccdb5599ddb5ddfeed32f6fa5ab0f04d0c5c83ea307c5df242796510.png)
 
 Transformers
 
@@ -141,13 +141,13 @@ Shattered Glass
 
 All Transformers cards are found in both traditional foil and non-foil versions and can appear in *The Brothers' War* Set and Collector Boosters. However, the Shattered Glass Transformers card treatments will appear only in *The Brothers' War* Collector Boosters. Additionally, there is no Shattered Glass treatment of Arcee, Sharpshooter // Arcee, Acrobatic Coupe.
 
-![The Brothers' War Set Booster Display](https://media.wizards.com/2022/images/daily/en_QSF4L03KY4.png)
+![The Brothers' War Set Booster Display](https://i.ormos.uk/cd/8e/cd8e9987bd528acb89a63bbc4c91afbdeb1856fcbb1876a4c01dd8afb40035a3.png)
 
 Set Booster Display
 
  
 
-![The Brothers' War Collector Booster Display](https://media.wizards.com/2022/images/daily/en_u3og1lEhwS.png)
+![The Brothers' War Collector Booster Display](https://i.ormos.uk/60/e3/60e392182b152089fa6b57b46b6db3afa2bcf9e7d2955eb8db63510ddebf3bb6.png)
 
 Collector Booster Display
 

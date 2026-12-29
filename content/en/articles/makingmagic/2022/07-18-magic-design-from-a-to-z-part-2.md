@@ -159,7 +159,7 @@ Many months later, I get the following phone call:
 
 And now every Friday when I write my article, I get to look up and see my check.
 
-![Framed Look at Me, I'm the DCI](https://media.wizards.com/2022/images/daily/72nYYWwbndy.jpg)
+![Framed Look at Me, I'm the DCI](https://i.ormos.uk/fd/e9/fde9d59a3ef6b0800fda5c13018ae8bde6116e658b80e6849450a956de5c6b36.jpg)
 
 **Mana Drain**
 

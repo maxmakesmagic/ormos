@@ -79,7 +79,7 @@ Get up. Get off the beach. Forget it. Blink, and it's gone. This is probably the
 
 There is a war coming. What are you going to do about it?
 
-![](https://media.wizards.com/2022/images/daily/ScqWDbkDQr9I.jpg)
+![](https://i.ormos.uk/88/5a/885a8ca2b17cd434bfa73add93ce78b56e1ea69a0130cf50a66b308677b6fb95.jpg)
 
 Art by: [Chase Stone](https://web.archive.org/web/20230117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chase%20Stone%22])
 
@@ -257,7 +257,7 @@ The caravanners risked worried glances between each other.
 
 "My brother, my sister, and both of my daughters to Kaervek's armies in the Mirage War. And I was wounded at Tefemburu."
 
-![](https://media.wizards.com/2022/images/daily/IsMpt9bmLsw1.jpg)
+![](https://i.ormos.uk/fa/de/fade1ae081cf64d7d88628eb168da685d018ebf45187151741088574bf940559.jpg)
 
 Art by: [Daarken](https://web.archive.org/web/20230117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Daarken%22])
 
@@ -401,7 +401,7 @@ Teferi and the fishers returned to the village at twilight, the long net rolled 
 
 The village blended into the earth, an orderly arrangement of clay-brick homes and long, low community buildings with living roofs. Granaries, kilns, smokehouses, cold forges, tanneries, public stables—this was a hub for the farmers, fishers, hunters, and foragers that lived in the region, and was itself a satellite of the city a dozen miles to the west. A small, squat, domed temple was the only building that stood out from the rest: the creedhall. Unlike the other buildings and homes that blended into the grassland, the creedhall wanted to be seen. It occupied a central location in the village, a humble temple to the five creeds of magic, a faith and philosophy that guided Zhalfir, and a place for members of any creed to rest while crossing Zhalfir.
 
-![](https://media.wizards.com/2022/images/daily/CjoZYCDJP0BW.jpg)
+![](https://i.ormos.uk/4d/83/4d83b1ccb74c9c16d8b87eba043d8c6d87147b95d5235c2196fcaea18d0dbfcf.jpg)
 
 Art by: [Ilse Gort](https://web.archive.org/web/20230117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ilse%20Gort%22])
 

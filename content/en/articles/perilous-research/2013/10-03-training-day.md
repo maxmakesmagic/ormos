@@ -179,7 +179,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20131003000000/https://accounts.onlinegaming.wizards.com/) column. *Theros* Prerelease events start tomorrow on **Magic Online**! That means we're just a few short days away from **Magic Online** post-*Theros* Standard events. Last weekend, a few hundred magicians descended on Worcester, Massachusetts, to battle in the first major post-*Theros* Standard tournament. The [StarCityGames.com](http://www.starcitygames.com/) Standard Open in Worcester gives us a more concrete snapshot of the new expected Standard metagame. Today, we'll be using the information from last weekend's event to gain a strong understanding of the decks that will likely be major players in the early weeks of *Theros* Standard. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr267_fanaticofmogis.jpg) 
+![](https://i.ormos.uk/43/cb/43cb623d195f85106e5131c4ac9973babdb2e193aa6479eedb91d2ae47c75cca.jpg)
 
 Fanatic of Mogis | Art by [Matt Stewart](https://web.archive.org/web/20131003000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22matt%20stewart%22])
 
@@ -713,12 +713,12 @@ Knowledge is power!
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_PTPre_Details_Static.png)](/en/events/2013/theros13/pro-tour-theros-event-information) 
+[![](https://i.ormos.uk/a2/62/a262cbd00ba6b4b1110837c9ce311f8c8ee2076427edd36e13a124c251c3b534.png)](/en/events/2013/theros13/pro-tour-theros-event-information)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

@@ -81,11 +81,11 @@ Join the crew from *Stranger Things* in our most chilling superdrop yet! In this
 
 Go on, dare! You know you want to! Like the buildup to the scene where you know the monster is going to jump out, *but you just can't look away*, keep your eyes pinned to this release and head over to [secretlair.wizards.com](https://web.archive.org/web/20211014000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=october-2021-superdrop) between 9 a.m. PT October 18 and 9 a.m. PT November 15 to preorder before it slithers away (or eats you while your back is turned).
 
-![SL October Superdrop logo](https://media.wizards.com/2021/images/daily/Ju23sdhwye.png)
+![SL October Superdrop logo](https://i.ormos.uk/fc/b9/fcb95fadc399083a090a3c317bfa0aaeb14f247e2544201d11e09abf39c0d27f.png)
 
 # *SECRET LAIR X STRANGER THINGS*
 
-![Stranger things family shot](https://media.wizards.com/2021/images/daily/sd7R5v32WqJ_850x850.png)
+![Stranger things family shot](https://i.ormos.uk/38/c8/38c83680f7339cabc520d1af85242b6a2c38bab6a1598c59918352b17d98cbac.png)
 
 ![Chief Jim Hopper](https://media.wizards.com/2021/images/daily/j6Ov8VLKe0.png) ![Dustin, Gadget Genius](https://media.wizards.com/2021/images/daily/vWvtCb26DH.png) ![Eleven, the Mage](https://media.wizards.com/2021/images/daily/YPJrCBoK01.png)
 
@@ -119,7 +119,7 @@ The mysteries of Hawkins and the Upside Down have come to *Magic: The Gathering*
 
 # *MIRRODINSANITY*
 
-![MIRRODINSANITY](https://media.wizards.com/2021/images/daily/e5f9Yvc94y.png)
+![MIRRODINSANITY](https://i.ormos.uk/b6/a0/b6a0850cb13374510e8947fc4c77047951e96f7a8ab604aaec4784f53719bade.png)
 
 ![Borderless Ancient Den](https://media.wizards.com/2021/images/daily/glka52aNLl.png) ![Borderless Seat of the Synod](https://media.wizards.com/2021/images/daily/VzqdYXMNjh.png) ![Borderless Vault of Whispers](https://media.wizards.com/2021/images/daily/ZI9HMqHvp8.png)
 
@@ -145,11 +145,11 @@ So, we were like, "Hey DXTR, we really like that card you did for us before. Wan
 
 # *MONSTER ANATOMY 101*
 
-![MONSTER ANATOMY 101](https://media.wizards.com/2021/images/daily/Q6eTWZQmEw.png)
+![MONSTER ANATOMY 101](https://i.ormos.uk/06/91/0691a48a6c0875562ead89b99fdd8d8f47c7218dc126974ad2e46f780c87d1b3.png)
 
 ![Borderless Fleet Swallower](https://media.wizards.com/2021/images/daily/EDFqFLipnq.png) ![Borderless Goblin Trashmaster](https://media.wizards.com/2021/images/daily/nLBMLN5hEj.png) ![Borderless Ilharg, the Raze-Boar](https://media.wizards.com/2021/images/daily/YjmRAxL111.png)
 
-![Borderless Protean Hulk](https://media.wizards.com/2021/images/daily/K2s3ahGYid.png) ![Borderless Gishath, Sun's Avatar](https://media.wizards.com/2021/images/daily/q9cQEE6EVN.png)
+![Borderless Protean Hulk](https://media.wizards.com/2021/images/daily/K2s3ahGYid.png) ![Borderless Gishath, Sun's Avatar](https://i.ormos.uk/82/80/8280f185ac821d3e31e740d0c314f2647dfb273eb865335c64d586abdc60c213.png)
 
 *Monster Anatomy 101* is available in foil etched and non-foil.
 
@@ -171,7 +171,7 @@ Ever wonder what some of *Magic*'s weirdest creatures look like on the inside? U
 
 # *MONSTER MOVIE MARATHON*
 
-![MONSTER MOVIE MARATHON](https://media.wizards.com/2021/images/daily/lOOO34i1YK.png)
+![MONSTER MOVIE MARATHON](https://i.ormos.uk/ba/7a/ba7aca629746617b81707bd469c1c9d37cb782818d7e6814b60ec3ae5c24d86c.png)
 
 ![Hand-drawn Beast Within](https://media.wizards.com/2021/images/daily/CInv34cBE3.png) ![Hand-drawn Blasphemous Act](https://media.wizards.com/2021/images/daily/j4DVq0Jksy.png)
 
@@ -196,7 +196,7 @@ This superdrop only, we've got a bone-chilling quadruple feature by the macabre 
 
 # *READ THE FINE PRINT*
 
-![READ THE FINE PRINT](https://media.wizards.com/2021/images/daily/EIjmzJcxwt.png)
+![READ THE FINE PRINT](https://i.ormos.uk/11/30/1130876ad697bfc393ba1a36e5a834112da4b35b7c84fcb2cd4e1b25c7247b70.png)
 
 ![Demonlord Belzenlok](https://media.wizards.com/2021/images/daily/7mRgAAprvQ.png) ![Griselbrand](https://media.wizards.com/2021/images/daily/O47h5DtURd.png) ![Kothophed, Soul Hoarder](https://media.wizards.com/2021/images/daily/DchmdrDWKD.png)
 
@@ -223,7 +223,7 @@ Just like how all of us always read the full terms of service agreement, it's im
 
 # *SHOWCASE: MIDNIGHT HUNT*
 
-![SHOWCASE: MIDNIGHT HUNT](https://media.wizards.com/2021/images/daily/oCz2OyFa37.png)
+![SHOWCASE: MIDNIGHT HUNT](https://i.ormos.uk/4d/59/4d596df040f2509f7146dba1e7fb3284115b53879304eb316e711cc7c27f3ba4.png)
 
 ![Showcase Moorland Haunt](https://media.wizards.com/2021/images/daily/EMiJXJv1Yh.png) ![Showcase Vault of the Archangel](https://media.wizards.com/2021/images/daily/rGNEPoPtvC.png) ![Showcase Nephalia Drownyard](https://media.wizards.com/2021/images/daily/vySBvMm5Pb.png)
 
@@ -258,7 +258,7 @@ Experience ten classic Innistrad utility lands in BONE-CHILLING BLACK AND WHITE!
 
 # *THRILLING TALES OF THE UNDEAD*
 
-![SHOWCASE: THRILLING TALES OF THE UNDEAD](https://media.wizards.com/2021/images/daily/0wzKtZASlk.png)
+![SHOWCASE: THRILLING TALES OF THE UNDEAD](https://i.ormos.uk/3d/b8/3db8429d9fb29563e2016a0eb2e1dcafcac2cbcc0c9f3f61e93f2f44779ec170.png)
 
 ![Hand-Drawn Gravecrawler](https://media.wizards.com/2021/images/daily/jchf0DWhrY.png) ![Hand-Drawn Liliana, Death's Majesty](https://media.wizards.com/2021/images/daily/7GVlXROazV.png) ![Hand-Drawn Rise of the Dark Realms](https://media.wizards.com/2021/images/daily/rDaUaAGXxE.png)
 
@@ -280,7 +280,7 @@ Welcome to the first editions of *THRILLING TALES OF THE UNDEAD*! In this pulp n
 
 # *NON-FOIL NIGHTMARE BUNDLE*
 
-![NON-FOIL NIGHTMARE BUNDLE](https://media.wizards.com/2021/images/daily/l4X1VOCXpA.png)
+![NON-FOIL NIGHTMARE BUNDLE](https://i.ormos.uk/7f/8c/7f8c78985f8dc51a7251fb314cccc95d28ef99af6e84f9694a7fdf066767ec74.png)
 
 **Contents:**
 
@@ -301,7 +301,7 @@ So, you desire every non-foil drop? Then, perhaps you'd be interested in this *N
 
 # *FEROCIOUS FOIL BUNDLE*
 
-![FEROCIOUS FOIL BUNDLE](https://media.wizards.com/2021/images/daily/ROV4pOjfgp.png)
+![FEROCIOUS FOIL BUNDLE](https://i.ormos.uk/7a/aa/7aaa6200a4cfc433d0232bb6bd2f15c9c406a8a395639647ba0f823597748960.png)
 
 **Contents:**
 
@@ -323,7 +323,7 @@ You like the shiny things in life, eh? Perhaps avarice is your sin? A bundle of 
 
 # *BOO-TACULAR BUNDLE BUNDLE*
 
-![BOO-TACULAR BUNDLE BUNDLE](https://media.wizards.com/2021/images/daily/eU7cZ9yoSX.png)
+![BOO-TACULAR BUNDLE BUNDLE](https://i.ormos.uk/4f/c1/4fc1275bbe282a84e5998b97c50601b0a370413c1d308ba781c21aa657364df2.png)
 
 **Contents:**
 

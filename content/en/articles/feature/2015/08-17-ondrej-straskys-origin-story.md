@@ -65,7 +65,7 @@ As one of the three players competing in the 2015 World Championship that are yo
 
 Among the team, it was Stráský who had a breakthrough season as this season's Pro Tour [Summit Prowler](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summit+Prowler), with Sunday appearances in both Pro Tour *Khans of Tarkir* as well as Pro Tour *Dragons of Tarkir*. Stráský's monumental season made him a solid guess on being one of the three top Pro Point earners from Europe, and he did not disappoint.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_strasky.jpg)  
+![](https://i.ormos.uk/36/9c/369cc37b004954f7b7f2d8e7794073292cfb66e0495e393ca44471231697c875.jpg)\
 *2015 World Championship Competitor Ondřej Stráský*
 
 So where did it all begin for Stráský? His first brush with *Magic* began, as it does for many, in grade school.

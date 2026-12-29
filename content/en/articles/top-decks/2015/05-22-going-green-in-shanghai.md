@@ -162,7 +162,7 @@ This is definitely a control deck. It's got zero [Fleecemane Lion](https://web.a
 
 The most interesting thing about this deck is the engine it uses to grind out opposing control and midrange decks.
 
-![](http://media.wizards.com/2015/images/daily/three_card+.png)
+![](https://i.ormos.uk/20/be/20beb709595dfc66e2f68f0354a4af8ffb446b72e925847004a30be5fe5f45db.png)
 
 The combination of these three cards creates a ton of value. Wayfinder lets Ichikawa cheat on land, playing only 24, and mills [Deathmist Raptor](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor)s plus good cards for [Den Protector](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) to dig back. Raptor stands on its own as a relevant three-drop, providing plenty of ground defense, and [Den Protector](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) is the hottest card in Standard right now for a reason. [Den Protector](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) not only draws a good card for a low price, it brings back any [Deathmist Raptor](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor)s that have found their way to the graveyard, and it even leaves a very relevant 3/2 body in play. The fact that [Den Protector](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) has a very real evasive ability is just value on top of value, and it marches past [Courser of Kruphix](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) with ease. A very common play is also to [Abzan Charm](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) you [Den Protector](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) up to a 5/4, at which point very few things can stop it, letting you kill them with your card advantage machine. It's like building your own Ojutai!
 
@@ -251,7 +251,7 @@ The interesting take-away here is that Green-Red Devotion has supplanted Green-W
 
 As with many Standard changes, there's a Dragonlord behind this one.
 
-![](http://media.wizards.com/2015/images/daily/two_card+.png)
+![](https://i.ormos.uk/c3/2b/c32bb2f6e93c3e70fd76a2d6104bdee901f44fa8de65602554fb3898da3d681d.png)
 
 Atarka came to party, but the party really came for Atarka. She is the common thread among the Green-Red Devotion decks, indicating that her presence alone is why Green-Red has surged in popularity. It turns out that seven mana isn't too much for an 8/8 Trampling Flyer that eats one or more of the opponent's threats, and it's interesting to see yet another sign that Standard is rotating at a fast clip. This Standard format truly is great. The best deck changes often, and even established archetypes have plenty of room for innovation, all while leading to good, interactive games. I am not exaggerating when I say that this may be the best Standard format I've played since I started playing *Magic*.
 

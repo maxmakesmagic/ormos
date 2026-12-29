@@ -114,7 +114,7 @@ The sudden quiet was disorienting. Without the dragon’s whispers to prop him u
 
 The world tilted, and Sarkhan stumbled across the snowy ground, panting.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/y331jrvvp7_cardart.jpg)
+![](https://i.ormos.uk/a9/3e/a93e3383d07d9c6966c58c37e6335c420534f5f00e033cd2565a547d87cae83a.jpg)
 
 Art by [Eytan Zana](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Eytan%20Zana%22%5D)
 
@@ -168,7 +168,7 @@ The wide, leathery appendages beat against the storm harder and harder, spawning
 
 A dragon!
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/vkg1y72qp6_cardart.jpg)
+![](https://i.ormos.uk/17/72/1772618efa0f5e291562ca1a82e1c26a816b6fffe1d1e962b48f77641123653e.jpg)
 
 Art by [Véronique Meignaud](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22V%C3%A9ronique%20Meignaud%22%5D)
 
@@ -236,7 +236,7 @@ Their fight delighted Sarkhan, but at the same time he could feel the insignific
 
 He steadied himself on the stump of a fallen tree as she soared in. Born on the dark tendrils of the night air, she was the most remarkable dragon Sarkhan had ever witnessed.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/9i4en0opbi_cardart.jpg)
+![](https://i.ormos.uk/d4/31/d43189b9e0b5629c03e4f88710265bb7cb20a9334196b6d0675df0b654f78a9c.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Karl%20Kopinski%22%5D)
 
@@ -294,7 +294,7 @@ Sarkhan’s heart stopped.
 
 He turned toward the source of the outcry, baring his teeth.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/5mb0vcb3uf_cardart.jpg)
+![](https://i.ormos.uk/f0/58/f058cbbe7c83b6edd3ec998aca9a500b21c1ded99d1e8278d889b332c570d752.jpg)
 
 Art by [James Ryman](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22James%20Ryman%22%5D)
 
@@ -336,7 +336,7 @@ He watched her move about the basin, etching more rocks, claiming her victory.
 
 She had won the right to this ritual.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/apsc89g7oo_cardart.jpg)
+![](https://i.ormos.uk/d3/fc/d3fcaab741b1b99f302c91e1d1a77c087f07ff80986ec7ccd255f30a6510d946.jpg)
 
 Art by [Winona Nelson](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Winona%20Nelson%22%5D)
 

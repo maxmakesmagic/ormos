@@ -154,7 +154,7 @@ Oh, and today's title is an actual anagram of "*Dark Ascension*." I came up with
 
 Let's start with a blue puzzler from *Dark Ascension*, in accordance with my tendency to psych you all out. Call to the Kindred seemed instantly intriguing to me, pandering to my love of the top of the library and creature-type related things. And as a weird enchant-creature Aura, it automatically needs some deck-building love.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl186_call.jpg) 
+![](https://i.ormos.uk/d4/f9/d4f9d11291a5a6f9632b5667d61f7922ae2cc73715ed5be6abb012b7839bd5a4.jpg)
 
 Call to the Kindred | Art by [Jason A. Engle](https://web.archive.org/web/20120315000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+A.+Engle%22])
 
@@ -234,7 +234,7 @@ I was looking for some exotic removal and found Volrath's Curse. The seemingly '
 
 Deranged Outcast strikes me as misunderstood. Perhaps it's just the kinship I sense within his name, but my urge to build around the weird tribal lord can wait no longer. See, what if he wasn't actually psychopathically slaughtering fellow humans? What if he was running around stepping on bugs in the forest instead???
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl186_der.jpg.jpg) 
+![](https://i.ormos.uk/68/9c/689cc6fc213ea25e2a7ef42ba77356ec5bc1fbc2459f9a47837b810c74bc0de1.jpg)
 
 Deranged Outcast | Art by [Nils Hamm](https://web.archive.org/web/20120315000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Nils+Hamm%22])
 

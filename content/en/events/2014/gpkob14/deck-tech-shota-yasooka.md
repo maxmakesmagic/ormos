@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](http://media.wizards.com/2014/events/gpkob14/kao_yasooka.jpg)
+![](https://i.ormos.uk/3d/ab/3dab1bca5d15d908d348b536330b01ee24dd8f087b0fe9ef9c03e6b3449ae3e3.jpg)
 
  
 
@@ -73,7 +73,7 @@ Known as one of the best constructed players of all time, it is no surprise that
 
 Yasooka's deck takes advantage of Tezzeret and [Liliana of the Veil](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) to generate a recurring advantage for him. He has [Inquisition of Kozilek](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) to disrupt his opponent early on, and has [Smother](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother), [Damnation](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), Go For the Throat, [Doom Blade](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) and [Slaughter Pact](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact) to deal with opposing creatures. He has powerful disruptive artifacts including [Torpor Orb](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torpor+Orb), [Relic of Progenitus](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus), and [Pithing Needle](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle). Once he has bought enough time against the opposing deck he has powerful finishers. His namesake planeswalker, [Tezzeret, Agent of Bolas](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Agent+of+Bolas), allows him to turn his utility artifacts into 5/5 creatures. Along with heavy hitters such as [Batterskull](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) and [Wurmcoil Engine](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine), Yasooka has [Creeping Tar Pit](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit) and [Mutavault](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) to sneak in the final points of damage.
 
-![](http://media.wizards.com/2014/events/gpkob14/r5_yasooka_board.jpg)
+![](https://i.ormos.uk/5e/c9/5ec9e31a05ec5faf0279fcae7207ff37bb25660aa693f3de342b2c9ffcafee64.jpg)
 
  
 

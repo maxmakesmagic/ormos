@@ -61,13 +61,13 @@ archive_source:
   sha256: 70ba111659b1874738eb1757e7bace114292a42894272c0a27dac45a0687889e
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/FEAT20151002_MTGXL-Banner.jpg)
+![](https://i.ormos.uk/b6/ae/b6ae1e667d54119349c06642023c4b4cc4f53ea651530eb067ce6e9d809c86f5.jpg)
 
 [Extra Life's Tabletop Appreciation Weekend](http://extra-life.org/tabletopweekend) is this Saturday and Sunday, October 3–4, and the *Magic: The Gathering* team is celebrating with its first ever 24-hour live Twitch stream featuring *Magic Online*'s *nummiest* Twitch streamer (and recent [Community Cup champion](https://web.archive.org/web/20151002000000/http://magic.wizards.com/en/content/2015-magic-community-cup)), Kenji Egashira! The action starts October 3 at 8:00 a.m. PT on the [*Magic* Twitch channel](http://www.twitch.tv/magic)!
 
 Extra Life is all about helping kids in need. As humble Planeswalkers, we struggle against foes like the Eldrazi in the *Battle for Zendikar*, but that's a walk in the park compared to the thousands of hospitalized children who face far scarier challenges in life. Through the donations of our players, *Magic*'s goal is to raise as much money as possible in support of the Children's Miracle Network hospitals and their mission to help kids. If that weren't enough incentive to help the cause, we're throwing in some sweet *Magic*-themed rewards for our most generous donors. Including . . .
 
-![](http://media.wizards.com/2015/images/daily/FEAT20151002_OMG-Zen-Sheet.jpg)![](http://media.wizards.com/2015/images/daily/FEAT20151002_WWK-Jace-Sheet.jpg)
+![](https://i.ormos.uk/8b/0d/8b0dd65dd5bc97b5b31facd11521e17a4855ab8bdac702e7c2628ec3260baed6.jpg)![](https://i.ormos.uk/28/0b/280b9b30553b427aa628152bdd4dd4d1f9ebc46301d8cd66c726297e79755687.jpg)
 
 . . . uncut premium foil sheets for our top donors! We've also got full sets from the original *Zendikar* block, Duel Decks Anthologies, Premium Duel Decks, San Diego Comic-Con exclusives, and more!
 
@@ -111,7 +111,7 @@ Kenji will be joined by host Matt Tabak (*Magic* Rules Manager), plus a plethora
 
 \*All times are Pacific
 
-[![](http://media.wizards.com/2015/images/daily/FEAT20151002_MTGXL-Inline-Sized.jpg)](http://extra-life.org/tabletopweekend)
+[![](https://i.ormos.uk/4b/86/4b865b38077dcecb02bce8e52dc60320f35be59b0763584ca8ab1536e4e4c366.jpg)](http://extra-life.org/tabletopweekend)
 
 Want to raise money for the *Magic* team? Anyone can join! Make an Extra Life profile, sign up for the *Magic* team, and encourage your friends and family to donate by pledging to do fun things over Tabletop Appreciation Weekend! Some examples:
 

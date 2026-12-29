@@ -95,7 +95,7 @@ We've come a very long way, and now we're excited to announce something even big
 
 The *Magic: The Gathering* Creator Program, in partnership with [StreamElements](https://streamelements.com/)!
 
-![Creator Program logo](https://media.wizards.com/2020/images/daily/Yuar90PkX1.jpg)
+![Creator Program logo](https://i.ormos.uk/c9/4b/c94b576a95485c8c53b849ebb00f80ddd6dc3bafbd588a6ada60397ef87d5a6b.jpg)
 
 The *Magic* Creator Program is a first-of-its-kind platform giving streamers directed Challenges to help them create engaging content with and for their communities—and reward them in the process!
 
@@ -105,7 +105,7 @@ This is a permanent, ongoing program—once you're in, you're in with no need to
 
 "What are these Challenges," you ask. Well, they can be anything! One might ask you to stream for 4 hours straight. Another might ask you to destroy a specific creature in a specific way, or stream yourself playing in a particular event or getting wins with a deck built in a certain way. There are two different types of Challenges, and the difference comes down to how we log completion. Automated Challenges can be anything that StreamElements can track through the Twitch API: things like streaming time, raids, and total viewership. Manual Challenges are everything else. For manual Challenges, you'll need to submit a clip of yourself completing the requirements in your stream, and you'll be able to claim your reward once we've verified that the Challenge has been met.
 
-![Challenges](https://media.wizards.com/2020/images/daily/mRaZyEMsTk.jpg)
+![Challenges](https://i.ormos.uk/80/19/8019f3f537671638323a944995a7df74ad671c05978994ad4d8e5fe3945b3a35.jpg)
 
 Challenges are meant to reward you for creating fun and engaging content with and for your community—and the rewards you can get are pretty neat, too! We're starting off simple with gem codes for you (to help make it easier for you to produce content!) and ICR codes for your community (to share the love!), but we're working on some very special and unique rewards to unveil in the future. You'll be able to find out more about the Creator Program rewards on our [promotions page](https://web.archive.org/web/20200123000000/https://magic.wizards.com/en/promotions) once they're available.
 
@@ -113,7 +113,7 @@ If this sounds like something you want to be a part of, apply now via StreamElem
 
 We're *super* excited about the *Magic* Creator Program, but it's not all we've been cooking up. We also have one more amazing thing to announce today: The Greenlight Fund!
 
-![Greenlight Fund logo](https://media.wizards.com/2020/images/daily/00wrtHPotK.jpg)
+![Greenlight Fund logo](https://i.ormos.uk/41/a4/41a47822eebbf644f7735bb480e174febae4439a38dd339471d58c999e9ba895.jpg)
 
 The Greenlight Fund represents a phenomenal opportunity for our highest-quality producers and ultimate networkers to bring brand-new shows to life. We have set aside **$1 million** to seed new *Magic* series in 2020. Whether you want to showcase tabletop or digital *Magic*—or a combination of both—the Greenlight Fund can help make your vision a reality.
 

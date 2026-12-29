@@ -61,7 +61,7 @@ render_recovery:
 ---
 Blue-Black Control was one of the best performing decks in yesterday's Standard rounds, winning 62.5% of its matches. One of the four players running the deck was No. 11 Kelvin Chew. The other three came from the well-rounded testing group of Gerry Thompson (Pro Tour *Amonkhet* champion), Martin Jůza (Draft Master), Samuel Black (one of last season's top Pro Point earners), and Josh Utter-Leyton (*Magic Online* champion).
 
-![](http://media.wizards.com/2017/events/2017WC/ubcontrol_group.jpg)  
+![](https://i.ormos.uk/e6/df/e6dfe6a85439b14544f52ed9adea7a5f2a4bd34254f40c426db92e3d77d22b9b.jpg)\
 *Left to Right: Samuel Black, Josh Utter-Leyton, Gerry Thompson*
 
 These four got together for a week of testing, mostly on *Magic Online* while sitting side-by-side, at Utter-Leyton's place in Denver. One evening, after unsuccessfully trying brews for several days, Thompson jotted down a blue-black control list with [Search for Azcanta](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta), [Vraska's Contempt](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt), and [The Scarab God](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God). The next morning, he compared it to a list that Utter-Leyton had laid out previously with input from his co-workers Ben Lundquist and Patrick Chapin. As it turned out, their lists were only a few cards different. What's more, Black had been working on similar decks as well before arriving in Denver.

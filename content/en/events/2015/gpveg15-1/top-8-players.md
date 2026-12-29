@@ -241,7 +241,7 @@ Missed lethal damage on camera for the Top 8
 
 ### Pascal Maynard
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15-1_t8-maynard-2.jpg)
+![](https://i.ormos.uk/d6/95/d695b7ead0239f6527f13fddcbebc95d6d930e43e413f863b922b2f74e75ecca.jpg)
 
 **Age:** 22
 

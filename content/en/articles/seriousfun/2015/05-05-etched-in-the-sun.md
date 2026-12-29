@@ -173,7 +173,7 @@ Our Etched friends are back! Following the theme of five-color cards, [Etched Or
 
 For those of you who don't remember the metallic plane of Mirrodin, [Etched Oracle](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle) is the older of the two cards. For four mana, you get a creature that can be as big as 4/4 or die instantly, depending on what mana you used to cast it. The Oracle has sunburst, an ability that gives the card +1/+1 counters for every color of mana used to cast it. So if you tap your mana for white, blue, black, and red, you'll get a 4/4, but if you use white, white, blue, and black mana, you'll get a 3/3. If you use four colorless mana, you weren't paying attention or just really want the card in the graveyard.
 
-![](http://media.wizards.com/2015/images/daily/en_AzviW4lFhl.jpg)
+![](https://i.ormos.uk/c4/41/c44175114e052fb671c796b979ecf32fccce20fe8db4f03f9ed7b836a49daa8c.jpg)
 
 Art by [Matt Cavotta](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Matt%20Cavotta%22%5D)
 

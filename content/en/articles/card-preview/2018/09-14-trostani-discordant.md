@@ -84,7 +84,7 @@ Some things we talked about while deciding Trostani's text were how do we encour
 
 Another way to encourage players to build a convoke deck was to have Trostani be an enabler herself. That's where the token-making came in. With an [enters-the-battlefield](/en/articles/play-design/2017/07-14-the-m-files-hour-of-devastation-part-1#enters-the-battlefield-effects) trigger that makes tokens, players will naturally look for things to do with those tokens, like play convoke spells or pump them up. The end result of Trostani was a defensive creature that made tokens and gave a stat bonus to your team. She can be played without other token-making in your deck, since she gives 5 power and 8 toughness worth of stats by herself, but she becomes stronger if you are playing more creatures, token makers, and convoke cards.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_cWycQwYUOJ.jpg)
+![](https://i.ormos.uk/ef/61/ef61ba3be4596257f279b0f35e2cc40b823fa181e122e5d4925b6c32be8da40f.jpg)
 
 Art by: [Chase Stone](https://web.archive.org/web/20180914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChase%5D+%5BStone%5D)
 

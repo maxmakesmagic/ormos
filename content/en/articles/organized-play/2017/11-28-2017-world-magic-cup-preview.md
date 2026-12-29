@@ -78,7 +78,7 @@ Two individual wins mean your team wins and gets 3 points.
 
 When our 73 teams sit down on Friday morning, the first format facing them will be *Ixalan* Team Limited. This isn't a format that sees a lot of play at the premier level, but we've seen [Grand Prix Providence](/en/articles/event-coverage/undated/grand-prix-providence-2017), [Grand Prix Shizuoka](/en/articles/event-coverage/undated/grand-prix-shizuoka-2017), and the Team Series Championship Final between Musashi and Genesis all using this combination of boosters and matches. Each team receives twelve *Ixalan* boosters and has to create three 40-card (minimum) decks, using any amount of basic lands they want, in addition to the cards they've been given. In addition to those main decks, every card in their pool has to be assigned to one specific player, to form their sideboard. So, the players can't share things like counterspells or artifact removal—each card has to "belong" to a single player.
 
-![Pirate's Prize](https://media.wizards.com/2017/images/daily/cardart_XLN_Pirates-Prize.jpg)
+![Pirate's Prize](https://i.ormos.uk/3f/02/3f02b0951bbe8704c8aaabc1faa072ca1e25a36487256a9c11a4cc439ab02829.jpg)
 
 [Pirate's Prize](https://web.archive.org/web/20171128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pirate%27s+Prize) | Art by [Deruchenko Alexander](https://web.archive.org/web/20171128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Deruchenko+Alexander%22%5d)
 
@@ -104,7 +104,7 @@ Speaking of Saturday, we're sticking with Team Unified Standard, and that means 
 
 In pool play, the goal is simple—win two team matches. In Stage 1, Round 1, the teams are paired randomly within their pool. In Round 2, the two winning teams face off, and the two losing teams do the same. The team that reaches 2-0 is through and sits out the final round. The team that falls to 0-2 is done and eliminated from the competition. That leaves the two 1-1 teams battling it out to see who advances to Stage 2 of pool play, featuring the Top 16 teams.
 
-![Settle the Wreckage](https://media.wizards.com/2017/images/daily/cardart_XLN_Settle-the-Wreckage.jpg)
+![Settle the Wreckage](https://i.ormos.uk/e5/21/e5218d0a878e5a115ff4039941e56dbec097340891e8a7bc12fd4a89e6614a0d.jpg)
 
 [Settle the Wreckage](https://web.archive.org/web/20171128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Settle+the+Wreckage) | Art by [Dimitar](https://web.archive.org/web/20171128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dimitar%22%5d)
 

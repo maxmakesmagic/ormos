@@ -83,7 +83,7 @@ First, as is design article tradition, let me introduce the designers behind the
 
 **Ken Nagle (Vision Lead)**
 
-![Ken Nagle (Vision Lead)](https://media.wizards.com/2018/images/daily/CP20180724_Nagle.png)
+![Ken Nagle (Vision Lead)](https://i.ormos.uk/00/98/009892e93ee987ba407981870004b820ca6343990e20eae665ed1189eafa4210.png)
 
 Ken is a Commander aficionado. One of the pioneers of the original *Commander* product, he knows the format inside and out. He was a great pick to lead the early vision setting of the set, and he and his team really helped set the stage for everything to come. A number of key elements you'll see in the final product come right from Ken and his team—more on that later.
 
@@ -93,7 +93,7 @@ In Commander design, each team member manages one of the four decks. This really
 
 **Glenn Jones**
 
-![Glenn Jones](https://media.wizards.com/2018/images/daily/CP20180724_Jones.png)
+![Glenn Jones](https://i.ormos.uk/4b/ef/4bef202a335bd71da1c1b314cb0e47fd6fb0fe5945b1c658e33614a6ee0e7e54.png)
 
 Glenn is a multifaceted member of R&D. Starting in editing, he showed such a strong knack for game design that he was recently moved over to the design end of things. He plays a lot of Commander—and makes some truly cutthroat decks. Glenn has a very keen eye for how to improve things, and his deep perception has been an excellent addition to the team in game design and editing alike!
 
@@ -103,7 +103,7 @@ Glenn worked on the white-blue-black (Esper) deck in Design.
 
 **Jules Robins**
 
-![Jules Robins](https://media.wizards.com/2018/images/daily/CP20180724_Robins.png)
+![Jules Robins](https://i.ormos.uk/c4/bb/c4bb1b3fefb01bd9900de30a813a20804114e318153df904d807b7465977c913.png)
 
 Another Gavin set, another Jules appearance! We have worked together on nearly every project that I've led—and I am so glad for it. Jules is an excellent designer and someone off whom I can always bounce ideas.
 
@@ -127,7 +127,7 @@ In addition to the already mentioned Jules, the Set Design team was:
 
 **Gavin Verhey (Set Design Lead)**
 
-![Gavin Verhey (Set Design Lead)](https://media.wizards.com/2018/images/daily/CP20180724_Verhey.png)
+![Gavin Verhey (Set Design Lead)](https://i.ormos.uk/eb/d4/ebd490f00ecc158fcf393e9c452d5317859e408b234bfd68ee1f77a35120a3ca.png)
 
 Fresh off of *Battlebond*, which had a lot of it designed for Commander, and having led *Commander (2017 Edition)*, which ended up being the best-selling *Commander* set of all time, I was a prime candidate to hop back on the Commander horse for this time around. I was excited about being asked to lead it, and it was a blast to create!
 
@@ -139,7 +139,7 @@ In Set Design, I managed the white-blue-black (Esper) deck.
 
 **Eli Shiffrin**
 
-![Eli Shiffrin](https://media.wizards.com/2018/images/daily/CP20180724_Shiffrin.png)
+![Eli Shiffrin](https://i.ormos.uk/e1/27/e12738de812fc7ddc657a32984d4b95fd9dd626e44453d2f4ed721891fa65313.png)
 
 When I was a kid, around twelve or thirteen, I became friends with Eli Shiffrin. He was a wise judge and knowledgeable about rules, and I was always trying to design homemade *Magic* sets, so I'd run my cards past him for templating and rules checks. It turns out, fifteen years later, not much has changed: Eli is now *Magic*'s rules manager, and I'm designing real *Magic* sets.
 
@@ -151,7 +151,7 @@ Eli managed the black-red-green (Jund) deck in Set Design. It's also worth notin
 
 **Scott Larabee**
 
-![Scott Larabee](https://media.wizards.com/2018/images/daily/CP20180724_Larabee.png)
+![Scott Larabee](https://i.ormos.uk/0a/c7/0ac7fb40430da045036b4dd1bec4f3c6b99df0f02d00f917b65636de8964ed86.png)
 
 On my teams, I always like to try and push for someone who is outside the normal design sphere. They bring fresh, new ideas to sets and really give the set some extra-unique spice.
 
@@ -229,7 +229,7 @@ This is a character people have latched on to. He played a major part in the sto
 
 Fortunately, *Commander* sets get to pull from across time and space! Behold: the appearance of Lord Windgrace!
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_xeDZa8tois.jpg)
+![](https://i.ormos.uk/67/8e/678e6e3e3d25abcb91435791558833cacaa9a847c150ad7aac9bd7aec316581e.jpg)
 
 Lord Windgrace | Art by: [Bram Sels](https://web.archive.org/web/20180724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BBram%5D+%5BSels%5D)
 

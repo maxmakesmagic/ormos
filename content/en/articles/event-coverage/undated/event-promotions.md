@@ -178,7 +178,7 @@ The contents of *Zendikar Rising* Premium Promo Packs are identical to the Promo
 
 *   All
 
-![](https://media.wizards.com/2020/images/magic/m21/latest/ef4Adw2dmz.jpg)
+![](https://i.ormos.uk/f9/9c/f99cac770e4c59a2fdd55fc05510990ec32c8fabdf74b8f25f562c064970e4e6.jpg)
 
 ### Core 2021
 
@@ -186,7 +186,7 @@ download the PDF
 
  
 
-![](https://media.wizards.com/2020/images/magic/latest/Az7kArRzvO.jpg)
+![](https://i.ormos.uk/c4/6d/c46d59322a8808d2443719f74145e3bd6f3fa6c9db3513282ec5af457601c30a.jpg)
 
 ### Ikoria  
 Lair of Behemoths

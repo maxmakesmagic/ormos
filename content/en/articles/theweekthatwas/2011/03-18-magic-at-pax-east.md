@@ -217,7 +217,7 @@ render_recovery:
 ---
 I have only been playing Commander for about two years. Prior to Grand Prix Kobe in 2009 I was extremely resistant to the multiplayer format that I had seen my friends playing for the past few years at just about every event. Ron Foster convinced me to give it a try using his Momir Vig, Simic Visionary deck. I have always been Simic at heart, before it even had a name, and the presence—and absence—of some of my favorite green and/or blue staples had me hooked before my life total dipped below 30. (Mostly it was casting Spitting Image on my Yavimaya Elder over and over again until I had everything I needed to win the game.)
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw134_pax.jpg) 
+![](https://i.ormos.uk/8f/26/8f2626289535852f9a41d4a3dd6d5fd077bb81b0fb0de9895528f35121e4ded9.jpg)
 
   
 
@@ -225,19 +225,19 @@ On the plane ride home I began drafting up a list of cards that I thought should
 
 PAX East is the Atlantic spin-off of Penny Arcade's famed Penny Arcade Expo, now known by the retronym PAX Prime. Described as a "three-day game festival for tabletop, videogame, and PC gamers," it has quickly become the East Coast gaming convention of the year, and it rivals the hype and excitement levels of San Diego Comic Con. Needless to say, I accepted the invitation.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw134_booth.jpg) 
+![](https://i.ormos.uk/ff/16/ff16b206b2701ee5c7ba7675757a4c91abe7d0f405f09b35ada47e48ff2b66a8.jpg)
 
   
 
 On Friday morning I got to the main hall and made a beeline for the Wizards of the Coast booth. The focus of the space was **Duels of the Planeswalkers** 2012, and it was festooned with larger-than-life cutouts of the five colors of Planeswalkers: Jace Beleren, Garruk Wildspeaker, Chandra Nalaar... and... wait, what...? Sorin Markov and Gideon Jura? In between each of the Planeswalkers was a monitor showing a looped video featuring the five Planewalkers in action.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw134_koth.jpg) 
+![](https://i.ormos.uk/ba/32/ba323c64808b15c20d5a3201338e4bbc5e615901f91921c1df60a29aae3a8d5f.jpg)
 
   
 
 There were already long lines snaking from the demo areas for **Duels** early on Friday with groups of players trying to take on Koth, who was augmenting his own chances with the help of an Archenemy deck—a new feature of the upcoming release. I had a chance to talk to some of the behind-the-scenes people on **Duels** about some of the card choices that appeared in the demo, and it was explained to me that the game was chock full of cards that will be coming out throughout the remainder of the year. The challenge was to show off all the exciting new multiplayer functionality without giving away cards that players won't get to see for months and months.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw134_archenemy.jpg) 
+![](https://i.ormos.uk/9f/c8/9fc85729e50dec12409bfe948570c1524f24c1de1ad348e0646c710cef896f58.jpg)
 
   
 
@@ -306,13 +306,13 @@ As you might expect, the deck was able to kill pretty much anything that needed 
 
 Even after making our way past a long and snaking line waiting to get into the panel I was skeptical that we would be able to fill the 500 empty seats that stared at us as we prepped for the panel. Empty, the room seemed cavernous, but once the room was filled with roughly 500 people it seemed much smaller and more intimate.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw134_panel.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Commander panel: Toby Elliott, Brian David-Marshall, Mark Gottlieb, and Paul Levy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/33/b0/33b0e17466c2655356d84dd0309aba66a04790b484581563b3def1cc7847ebce.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Commander panel: Toby Elliott, Brian David-Marshall, Mark Gottlieb, and Paul Levy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 We talked a bit about the format, winding our way from the format's early days in Alaska with Sheldon Menery and five of his closest Elder Dragons to the modern [***Magic** Commander* decks](/en/articles/feature/2010/12-02-magic-the-gathering-commander) that will be coming out this summer from Wizards of the Coast: five preconstructed Commander decks with 51 new cards created specifically for those decks.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw134_fullRoom.jpg) 
+![](https://i.ormos.uk/65/fb/65fb7996236ec3b09848a0a77c32c627a78ae0baf1ad953b3e1796259a9aefdc.jpg)
 
   
 
@@ -328,19 +328,19 @@ Mark went on to explain that the new cards were created specifically for the Com
 
 After that, we got a first look at some of the new cards—one already known, and two exclusive to PAX East. They drew an excited response from the crowd, which was mostly made up of people with hundred-card decks in tow.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw134_centaur.jpg) 
+![](https://i.ormos.uk/c4/d9/c4d9d5ac820484a581a4237920d70eed56fa5729c6f276d3b18a8da97b8fae0d.jpg)
 
   
 
 Karador, Ghost Chieftain was already known to some, having been revealed on the [MTGCommander.net forums](http://mtgcommander.net/Forum/) when the new decks were first announced.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw134_nin.jpg) 
+![](https://i.ormos.uk/3d/01/3d019fc29c571234a9881fb75c774982f0492f07f6bf5c57f57ca1d3b91c0435.jpg)
 
   
 
 Nin, the Pain Artist had people trying to remember exactly where they filed their Stuffy Dolls and Mogg Maniacs and was an example of one of the five enemy-colored legends that were created for this product.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw134_angel.jpg) 
+![](https://i.ormos.uk/5e/ec/5eec46c3c34d248b469179cc3575522d1d9055a6eff80f07694b64ce432b11f5.jpg)
 
   
 

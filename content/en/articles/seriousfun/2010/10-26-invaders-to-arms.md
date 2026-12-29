@@ -78,7 +78,7 @@ I love wackiness in **Magic**—big decks full of different cards, awesomely imp
 
 Our very own seriously fun, and secret vampire, editor Kelly Digges cooked up his own homebrew way to play: [Respawn **Magic**](/en/articles/seriousfun/2009/02-24-play-it-again). I suggest you give it a try if you haven't seen it before. Of course, I'm biased about these sorts of things.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf114_bant.jpg)  
+![](https://i.ormos.uk/76/02/7602487c08da482e97ef5b555e0c10b09511fa8dee7c2cc7af79851fcb848261.jpg)
 
 But many of you are just as biased too. Week in and week out readers like you never cease to surprise me with the various different ways you've cooked up to play **Magic**. However, despite playing and trying new things fairly regularly I haven't brewed up a way all my own.
 
@@ -124,7 +124,7 @@ And, similarly, here some schemes to watch out for:
 
 Ensuring that schemes and planes *don't* break what you're trying to do—playing some wacky **Magic** is generally my goal here—is important but easily forgotten. That said, if you want to play with fire (or extra turns) then by all means check it out yourself! 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf114_karn.jpg)  
+![](https://i.ormos.uk/fc/50/fc5023d02a9fbada247515d27b79834d647b93ab9ed0f204b137ef0e9bd2f142.jpg)
 
 Of course, explaining things doesn't do justice to actually feeling it in action, which is why I rallied a few friends to dive into a planar war with me. To sweeten the randomness we grabbed some EDH decks and paired up.
 
@@ -159,11 +159,11 @@ With the decks shuffled and places set Shawn and I kicked things off with lands,
 
 Turn three is where things got kicked up: Shawn didn't see a third land but had the [Qasali Pridemage](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage) to filter a bit. Brendan showed the shadow backed [Soltari Visionary](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Visionary)—recalling the chaos ability for [Feeding Grounds](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeding+Grounds)—and Steve played both [Scuzzback Marauders](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuzzback+Marauders) and [Primal Rage](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Rage). The beats were about to be served.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf114_pic4.jpg)  
+![](https://i.ormos.uk/e3/51/e3518e685fafd7f820aeed49010ecad8dcd7a1d1a01b7b6a69a9460736966536.jpg)
 
 Shawn continued to whiff on lands, and creatures, as I popped my Gnomes for a [Dreamstone Hedron](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamstone+Hedron) to play the mana game. However, the Natives moved forward with "Plan Stomp." Brendan used the chaos ability as promised (ending with a 5/5 Visionary) and sending their team across to knock Shawn and I each to 35. The [Bellowing Tanglewurm](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bellowing+Tanglewurm) Steve followed with was even more troubling.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf114_pic3.jpg)  
+![](https://i.ormos.uk/45/ed/45ed6fab708a1d748cfbf420d3687772571997d8afafd5a70f76f8e8acca2b1f.jpg)
 
 With Shawn waiting to see land I decided to push forward a bit quicker and play [Karn, the Silver Golem](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+the+Silver+Golem) on the fifth turn. Which, of course, was an impressive backfire when Steve had [Tel-Jilad Justice](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Justice) (to which I responded by using [Dreamstone Hedron](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamstone+Hedron) and [Magewright's Stone](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magewright%27s+Stone) to still keep a 6/6 artifact creature blocker available). 
 
@@ -171,25 +171,25 @@ Brendan gleefully drew a land and threw down a [Divinity of Pride](https://web.a
 
 We untapped and found no land waiting for Shawn. However, I hit land number six and plopped [Artisan of Kozilek](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Kozilek), grabbing back [Copper Gnomes](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Gnomes). Could the rally begin?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf114_pic5.jpg)  
+![](https://i.ormos.uk/a5/bf/a5bfe516b368b50de72ef11b923b96a3bc6024f7f9a00b07fa2b58eed81f9425.jpg)
 
 Not yet, as Brendan also had six lands and played [Enslave](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enslave) on my Eldrazi ally. Steve used the chaos ability to pump Scuzzback and, through the power of combat, dropped Shawn to 11 and me to 22. Brendan jumped up to 43 for joining in.
 
 Turn seven still kept Shawn off more than two lands and in hopeful desperation I took to scheming, and was rewarded with [Tooth, Claw, and Tail](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth%2C+Claw%2C+and+Tail) which promptly took out [Enslave](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enslave), [Divinity of Pride](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divinity+of+Pride), and [Soltari Visionary](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Visionary). Brendan was not pleased.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf114_pic2.jpg)  
+![](https://i.ormos.uk/85/8a/858a6cc6e71dcb23fd8569e39d150789073df419b5ee32b0ec07afb775f839ad.jpg)
 
 I followed that up with a [Blinkmoth Urn](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Urn) and we passed the turn. Brendan didn't skip a beat and slammed a [Shriekmaw](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) down to tag the Artisan: if *he* couldn't have it then no one would. Steve laid down the powerful [Aggravated Assault](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aggravated+Assault) and a [Garruk's Packleader](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader) before thundering in on my life total, which dipped down to just 10.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf114_pic6.jpg)  
+![](https://i.ormos.uk/a9/cd/a9cdf0923b768ab45043969766fec3f86b7f644ef7fcc258b2c78d7d0f1097eb.jpg)
 
 With one turn left and just what's on the board, Shawn was still without mana and I schemed into, finding the less-than-helpful-at-this-particular-moment [Grappling Hook](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grappling+Hook) from Brendan. Even with a bit of [Ratchet Bomb](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb) and [Voltaic Key](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) shenanigans there was no way to stop the oncoming flood of damage.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf114_pic7.jpg)  
+![](https://i.ormos.uk/82/a7/82a798ffc940fed43c87e525246c288934421c9883eea80bcc69131d609666bb.jpg)
 
 The home team wins!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf114_pic1.jpg)  
+![](https://i.ormos.uk/a3/fa/a3fa5289cba195a1bc1b337b0a235d76d91da1323d2db18fc9cbadb4b110e82e.jpg)
 
 Clash of the Titans
 

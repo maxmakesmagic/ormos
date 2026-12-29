@@ -71,13 +71,13 @@ render_recovery: []
 ---
 Forests of towering trees, crumbling ruins covered in flowering vines, Squirrels leaping from branch to branch, hulking Beasts wandering grassy fields—green revels in nature in all its forms.
 
-![Arborback Stomper](http://media.wizards.com/2016/images/daily/cardart_KLD_Arborback-Stomper.jpg)
+![Arborback Stomper](https://i.ormos.uk/64/29/642904923c08db4677429fefd0773a569df417b3070d290373fe065b0cfa6297.jpg)
 
 [Arborback Stomper](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arborback+Stomper) | Art by [Dan Scott](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
 Green loves both individual, board-dominating creatures and swarms of smaller ones. It cultivates resources, most often mana, and then uses those resources to create more and more threats. Green represents a dichotomy of being both gentle in its care for the natural world and fierce in its defense of it. It excels at dealing with anything intrusive to the natural world, including enchantments and artifacts, but its affinity for creatures means that it can also have a difficult time killing those on the other side of the battlefield.
 
-![](http://media.wizards.com/2016/images/daily/HB20161129_Green.png)
+![](https://i.ormos.uk/c6/2e/c62ecfbaa83ed6ec1d9a09163a5f6cf572282dc02f2bd2f85c06d37a5850237d.png)
 
 Let's take a look at what, in particular, green excels at in the current Standard format:
 
@@ -158,13 +158,13 @@ Below are just two loosely sketched deck ideas to use as a jumping off point or 
 
 **Five-Color Bring to Light Control**
 
-![](http://media.wizards.com/2016/images/daily/HB20161128_5CC.png)
+![](https://i.ormos.uk/b2/10/b21083ff83ce18683c9a63ac1c1678a5f1a6abf0b2ea553c82dd8a631532d4ee.png)
 
 This deck takes the mana fixing available in the current Standard format and stretches it to the absolute limit. Because the deck's power would likely come from a suite of planeswalkers, [Oath of Nissa](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) becomes another piece of fixing, allowing you to cast any of your choice of Standard's current superfriends. While [Bring to Light](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+to+Light) can't fetch planeswalkers, it could get spells designed to help you survive—like [Arborback Stomper](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arborback+Stomper) to gain life and apply pressure to an opposing 'walker or [Fumigate](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate) to gain life and wipe the board. [Servant of the Conduit](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) might have another home in this deck, as it both ramps to your expensive spells and fixes your colors.
 
 **Red-Green Landfall**
 
-![](http://media.wizards.com/2016/images/daily/HB20161128_Landfall.png)
+![](https://i.ormos.uk/2a/b2/2ab220867deaf14e68ce5fd335aedda56977a507a7f5de6c05a2bb0c8652448e.png)
 
 This deck would expand on the landfall theme I mentioned above when talking about [Undergrowth Champion](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undergrowth+Champion) and [Mina and Denn, Wildborn](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mina+and+Denn%2C+Wildborn). It could bend toward aggressive, playing cards like [Scythe Leopard](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Leopard) and [Snapping Gnarlid](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Gnarlid) to maximize damage when Mina and Denn come down and allow for double landfall triggers. If the deck opted to play [Evolving Wilds](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), it could create three or four landfall triggers in a single turn! Cards like [Nissa, Vital Force](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vital+Force) and [Splendid Reclamation](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splendid+Reclamation) could help give the deck power through after turn five, while [Beastcaller Savant](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beastcaller+Savant) or [Servant of the Conduit](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) could power out threats more quickly while saving land drops for critical turns where they buff up creatures and push through damage.
 

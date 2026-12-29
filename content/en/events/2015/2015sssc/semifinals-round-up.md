@@ -60,12 +60,12 @@ Enough chatting, let's dive into what happened.
 
 The first match to finish was the semifinal battle between Montreal's Jérémie Ross-Latour (piloting [Jeskai Ascendancy](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) combo) and Oscar Christensen of Denmark (piloting R/G Monsters).
 
-![](http://media.wizards.com/2015/events/2015SSSC/sf_christensen.jpg)  
+![](https://i.ormos.uk/3a/17/3a1740ee9a9001639557ffe4ed1bcb3e9f5a14d73d6390bdfa630a3dc6857465.jpg)\
 *Oscar Christensen* 
 
 A lack of any combo action from Ross-Latour allowed Christensen and his behemoths—led by the old khan [Yasova Dragonclaw](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yasova+Dragonclaw)—to trample over the competition in Game 1.
 
-![](http://media.wizards.com/2015/events/2015SSSC/sf_rosslatour.jpg)  
+![](https://i.ormos.uk/33/2e/332edbf8b41249022976ed61e2d4de072fa25f7a2c856a915c86efc94eec81c0.jpg)\
 *Jérémie Ross-Latour* 
 
 In the second game, while Ross-Latour had some fancy mana play with a morphed [Rattleclaw Mystic](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) to get multiple plays in a turn, the fast clock of Christensen was too fast. Yasova did her work again, ridding Ross-Latour of blockers at critical points to ensure lethal.
@@ -76,14 +76,14 @@ In the second game, while Ross-Latour had some fancy mana play with a morphed [R
 
 While Salvatto's R/W Midrange deck is capable of putting on some pressure, its clock was not the fastest that you are capable of in Standard, and a fast clock or graveyard disruption is a requirement against Prosek's B/G Constellation deck, which has access to the utterly brutal combination of [Hornet Queen](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) and [Whip of Erebos](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos).
 
-![](http://media.wizards.com/2015/events/2015SSSC/sf_prosek.jpg)  
+![](https://i.ormos.uk/10/d1/10d1bb3406062b26ba043a0be23238605fe647aed9cf7d2514b62f82861c88b3.jpg)\
 *Dominik Prosek* 
 
 In fact, it was those two cards that put Prosek ahead in the first game, and a second [Hornet Queen](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) that hit the bin via [Satyr Wayfinder](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) that earned an immediate concession from Salvatto.
 
 In the second game, Salvatto took an aggressive route and aced past Prosek's Pharika, God of [Affliction](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Affliction) thanks to [Erase](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erase). With no [Whip of Erebos](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) in sight and multiple [Stormbreath Dragon](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon)s in hand, Salvatto had the advantage. Even when Prosek cast [Whip of Erebos](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos), it was Salvatto's [Hushwing Gryff](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff) that stymied Prosek's ability to self-mill, and a second [Erase](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erase) dispatched of the Whip.
 
-![](http://media.wizards.com/2015/events/2015SSSC/sf_salvatto.jpg)  
+![](https://i.ormos.uk/24/cd/24cd47b1f007d96e7d097ab770c795a2f32f61675bad2f10b21b12d3311c1f0e.jpg)\
 *Luis Salvatto* 
 
 The final game featured a sequence Prosek did not want to see: no land after revealing for a third-turn [Courser of Kruphix](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) while staring down [Seeker of the Way](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) and [Brimaz, King of Oreskos](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) from Salvatto. [Chained to the Rocks](https://web.archive.org/web/20150126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) dispatched the enchantment-creature, ensuring Prosek's mana troubles would remain.

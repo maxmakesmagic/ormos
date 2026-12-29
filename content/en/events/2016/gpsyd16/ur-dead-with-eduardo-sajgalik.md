@@ -61,7 +61,7 @@ render_recovery:
 ---
 In the first draft of Day 2, Eduardo Sajgalik, who made Top 8 at Pro Tour Return to Ravnica in 2012, and has four career GP Top 8s, sat in a draft pod with Alexander Hayne and Zen Takahashi, crafting one of the best Blue/Red decks of the day. Sajgalik, a French National, has represented three distinct national teams at the World *Magic* Cup; Canada, England and Great Britain, and is in the running to represent England again this year.
 
-![](http://media.wizards.com/2016/events/gpsyd16/Eduardo-Sajgalik.jpg)  
+![](https://i.ormos.uk/54/a8/54a801d7c6e0a28b67635cafc584697ef4272c63d8a983eaa1df6c0d67ea6c00.jpg)\
 *Eduardo Sajgalik*
 
 "Basically I'm in a virtual lead for the England race." Sajgalik said, "Autumn Burchett is currently ahead, but as I'm attending the Pro Tour, I can pull ahead. Francesco Giorgio is one point behind me, but has better breakers, so I'm hoping to get a Top 8 today in order to get a substantial lead in the race."

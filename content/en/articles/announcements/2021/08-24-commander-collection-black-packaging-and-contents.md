@@ -83,11 +83,11 @@ There are two versions of *Commander Collection: Black*—a regular and a premiu
 
 *Commander Collection: Black* will be available in English exclusively at [your local store](https://web.archive.org/web/20210824000000/https://locator.wizards.com/) on January 28, 2022.
 
-![Commander Collection: Black logo](https://media.wizards.com/2021/images/daily/JJn2FyNoc9.jpg)
+![Commander Collection: Black logo](https://i.ormos.uk/9f/c6/9fc6f3ee9c26f0b85fdccc044ee47dbe2477a4f27fc148cbe72e7109f7a4b8f8.jpg)
 
-![Commander Collection: Black set symbol](https://media.wizards.com/2021/images/daily/t7SZjNuYBJ.png)
+![Commander Collection: Black set symbol](https://i.ormos.uk/f6/47/f64777453ea337649ad80d7b583d61e09b7cd06552cc1bd0ed15ef2acd445379.png)
 
-![Commander Collection: Black Packaging](https://media.wizards.com/2021/images/daily/88SJbUIk3y.png)
+![Commander Collection: Black Packaging](https://i.ormos.uk/55/30/5530d4ae5813e43fff067ad399ec71a12d6b744e32c831879e53ea6f55b462d7.png)
 
 ![](https://media.wizards.com/2021/cc2/jwuefu7we.png)![](https://media.wizards.com/2021/cc2/sdnwuwe23.png)![](https://media.wizards.com/2021/cc2/aweju23ywe.png)
 

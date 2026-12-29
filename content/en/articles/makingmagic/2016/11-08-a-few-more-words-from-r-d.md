@@ -78,7 +78,7 @@ render_recovery:
 ---
 Back in January of 2005, I wrote an article called "[A Few Words with R&D](/en/articles/makingmagic/2005/01-24-a-few-words-from-r-d)" where I shared a bunch of R&D slang with my readers. Recently, I stumbled upon the article and realized how much has changed with R&D slang since I wrote that article eleven years ago, so I've decided to write an updated version with a whole bunch of new slang.
 
-![Ghirapur Guide](http://media.wizards.com/2016/images/daily/cardart_KLD_Ghirapur-Guide.jpg)
+![Ghirapur Guide](https://i.ormos.uk/77/68/7768f8d56f80f2f68fc917a0a0520402e5f653111de70e327c2711b0e5c27a36.jpg)
 
 [Ghirapur Guide](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+Guide) | Art by [Scott Murphy](https://web.archive.org/web/20161108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott+Murphy%22%5d)
 

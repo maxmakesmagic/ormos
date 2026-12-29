@@ -103,7 +103,7 @@ Almost half of my Commander decks focus on either a major character (Chandra, Ur
 
 Selecting a flavorful commander is paramount here. The [transforming planeswalkers from *Magic Origins*](https://web.archive.org/web/20170815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&type=+%5b%22Planeswalker%22%5d&set=+%5b%22Magic%20Origins%22%5d) are perfect if you want to build around the Gatewatch, and most of *Magic*'s factions have obvious choices available for you. If you're building around the Temur Frontier, for example, you're basically just choosing between [Surrak](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak+Dragonclaw) and [Yasova Dragonclaw](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yasova+Dragonclaw)—the clan's two leaders.
 
-![lkjhgfdsa](http://media.wizards.com/2017/images/daily/cardart_KTK_Savage-Punch_Lg.jpg)
+![lkjhgfdsa](https://i.ormos.uk/c8/73/c8739671930fb408f0a1cb775010f939e231abe1e2202f772e986ddbc697ce4e.jpg)
 
 *Consider recruiting [Surrak Dragonclaw](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak+Dragonclaw) as your Bear-punching commander.*[Savage Punch](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) | Art by [Wesley Burt](https://web.archive.org/web/20170815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wesley+Burt%22%5d)
 

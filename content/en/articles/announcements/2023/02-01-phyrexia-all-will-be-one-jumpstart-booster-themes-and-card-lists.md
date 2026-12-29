@@ -67,7 +67,7 @@ render_recovery:
 ---
 When the Phyrexians show up on a plane's doorstep, as a rule, it doesn't bode well for the residents. But in our plane at least they're accompanied by new Jumpstart Boosters! [*Phyrexia: All Will Be One*](https://web.archive.org/web/20230201000000/https://magic.wizards.com/en/products/phyrexia-all-will-be-one) arrives in stores February 10, along with all the quick-play fun and cool cards that *Jumpstart* brings with each set.
 
-![Phyrexia: All Will Be One Jumpstart Booster box](https://media.wizards.com/2022/images/daily/en_NXkDKUjJbS.png) 
+![Phyrexia: All Will Be One Jumpstart Booster box](https://i.ormos.uk/b4/01/b40172ec575f20e0d7ec28f82579f2ac5bcbde28379b1bd2f1113f5bf39ef275.png)
 
 ## What Are Jumpstart Boosters?
 

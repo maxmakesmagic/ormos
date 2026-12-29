@@ -90,23 +90,23 @@ For the last several years, we have launched a core set each summer, but this ye
 
 Venturing into dungeons is a classic part of many D&D campaigns, and *Adventures in the Forgotten Realms* is bringing that to *Magic* as well. This set introduces dungeons as a new card type to *Magic*. These cards don't go into your deck or sideboard. Instead, they start outside the game and come into play when a card tells you to "venture into the dungeon."
 
-![Delver's Torch](https://media.wizards.com/2021/images/daily/82sdfhsYFB.jpg)
+![Delver's Torch](https://i.ormos.uk/eb/f2/ebf2ea52d114fb04c3e1e2535dba6c8ac7aff4170796c26bf676d7c862380be8.jpg)
 
 There are three dungeons in the set, and you'll be able to see each of them alongside any card that references dungeons. On desktop platforms, you can hover over a card and right-click on it to flip through the dungeon options. On mobile, you can press and hold on the card to see a list of the dungeons (much like the way cards in a mutate stack are shown).
 
 If you're not in a dungeon already, whenever you "venture into the dungeon," you will choose one of the three dungeons in the set to enter:
 
-![Dungeon revealed](https://media.wizards.com/2021/images/daily/2dfdjwyfsy.jpg)
+![Dungeon revealed](https://i.ormos.uk/a6/e5/a6e5a1c33c0f0f8ee124845fb6bfb32f7c6432801a612f9102b5934c9a147bdc.jpg)
 
 You'll start in the entrance, the first room at the top, activating the triggered ability in that room. As you continue to venture deeper into the dungeon, you will often be offered a choice of which room and triggered effect you want to choose next:
 
-![Dungeon choose room](https://media.wizards.com/2021/images/daily/03yHwey3df.jpg)
+![Dungeon choose room](https://i.ormos.uk/3f/9a/3f9adfc547095eb3a3c4c223af450cdcbb86f76dfe3da14c56e1dcebdffc2520.jpg)
 
 Until finally you reach the end of the dungeon, completing it. If you venture again, you can choose to go back to that same dungeon or select one of the others. If you want to learn more about dungeon delving, [check out our dedicated article](/en/articles/feature/2021/07-02-adventures-in-the-forgotten-realms-mechanics).
 
 Many cards in the set offer different ways to venture into dungeons or get bonuses for having completed dungeons, giving players multiple strategic approaches:
 
-![Dungeon cards](https://media.wizards.com/2021/images/daily/en23fsnefE.jpg)
+![Dungeon cards](https://i.ormos.uk/d6/0a/d60a7766f1fd3a4492b879c8cc2470bf659ba717c14bccd4d94abf817889cff6.jpg)
 
 Of course, dungeons are known for the mighty foes they contain, and among the most fearsome, there are. . .
 
@@ -114,21 +114,21 @@ Of course, dungeons are known for the mighty foes they contain, and among the mo
 
 Dragons are another key piece in any D&D adventure and also a [classic](https://web.archive.org/web/20210702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=189) [part](https://web.archive.org/web/20210702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=222) of [*Magic*](https://web.archive.org/web/20210702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1672). *Adventures in the Forgotten Realms* offers a host of Dragons, from legendary foes like Ebondeath to classics like the Red Dragon and the Queen of Dragons, Tiamat.
 
-![Dragon cards](https://media.wizards.com/2021/images/daily/oUdnfdwyeY.jpg)
+![Dragon cards](https://i.ormos.uk/68/7c/687c296838903c85410077f817d1709758c9af717837de111bc25f8799f20529.jpg)
 
 Not to be outdone, the preorder and Mastery Pass are also offering up a range of chromatic dragon pets.
 
-![Dragon pets](https://media.wizards.com/2021/images/daily/uw23FYnfdy.jpg)
+![Dragon pets](https://i.ormos.uk/7d/07/7d071da5892ab71630da5afb992f28420ef60e011a52549a2eb48f4d0e84167f.jpg)
 
 ## Dice
 
 While dungeons and dragons are certainly iconic and familiar for D&D players, few things are more beloved and feared than the dice. For the first time in [black border](https://web.archive.org/web/20210702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=479472), *Adventures in the Forgotten Realms* brings rolling a d20 to *Magic*.
 
-![Dice cards](https://media.wizards.com/2021/images/daily/Jene3sfEEF.jpg)
+![Dice cards](https://i.ormos.uk/29/3b/293bb244c81f98bd9b61e60718f0b51aa178a5f351455ede8d11479ea560e2e8.jpg)
 
 There are several cards in the set that will have a variable effect based on how well you roll a twenty-sided die (d20). Each has a table to describe what result the roll will get you, often with a nice bonus for managing to roll that natural 20. Of course, *MTG Arena* will handle the die rolling and tables for you, so you just get to enjoy the results, but you can [read up on all the details here](/en/articles/feature/2021/07-02-adventures-in-the-forgotten-realms-mechanics) if you're interested.
 
-![Die Roll](https://media.wizards.com/2021/images/daily/Jy37fhyFHE.jpg)
+![Die Roll](https://i.ormos.uk/1c/1d/1c1dfda0c3f4afa45fe9dbcbec5704e7ca35742f43f070fef6d318cd3f291bed.jpg)
 
 ## Discovery
 
@@ -136,21 +136,21 @@ Playing D&D is all about storytelling, and *Adventures in the Forgotten Realms* 
 
 For example, the basic lands have flavor text with the seeds of adventures or callouts to familiar places in the world:
 
-![Flavor lands](https://media.wizards.com/2021/images/daily/LJfw37FHHy.jpg)
+![Flavor lands](https://i.ormos.uk/c1/07/c107200d8e7f04f095683a903aa2ab9e6ea1b93509856ce2b3ddd64cddae1899.jpg)
 
 To make sure you can enjoy this on *MTG Arena*, we've tweaked the presentation of flavor text. If a card doesn't have any rules text, the flavor text will now show directly on the card.
 
 Several cards also get flavorful words attached to their abilities or options. These don't have any mechanical impact, but they call back to well-known traits or abilities or just help a card tell its story.
 
-![Flavor Words](https://media.wizards.com/2021/images/daily/OJu237sdfh.jpg)
+![Flavor Words](https://i.ormos.uk/db/45/db450793771596f47dd1fc64bd708be612f959078767176bd7891d0171c774d4.jpg)
 
 The world of Faerûn also has a rich history, with many characters that fans have followed through stories, campaigns, or other games. *Adventures in the Forgotten Realms* brings dozens of these familiar faces to *Magic*, so you can fight alongside old friends (and foes!) or discover new ones.
 
-![Legendaries](https://media.wizards.com/2021/images/daily/237sfhwDef.jpg)
+![Legendaries](https://i.ormos.uk/a2/97/a29731853c1b397dc7286f7f4f9c32c8282b6ac0d18c74f237903235df514c8b.jpg)
 
 Even the card styles will feel familiar to D&D fans, with creature styles evoking classic *Monster Manual* illustrations or land styles that call back to original adventure modules:
 
-![Module land/Rulebook Owlbear Styles on battlefield](https://media.wizards.com/2021/images/daily/Pywenf23hF.png)
+![Module land/Rulebook Owlbear Styles on battlefield](https://i.ormos.uk/60/ef/60efdf2d8ce6c4ee4f2812677e008602f699eb7441fa12f92eca8e02c8a2ca5b.png)
 
 (Yes, that's a land on the left there!) All these styles will be available on *MTG Arena*, appearing in a mix of events and Store bundles as usual.
 
@@ -160,11 +160,11 @@ Beyond *Adventures in the Forgotten Realms*, we have continued to work on improv
 
 The main improvement with this release is that the horizontal deck builder now works on mobile devices, so you can get that familiar, pile-based view of your deck:
 
-![HDB](https://media.wizards.com/2021/images/daily/Wweufh37fh.jpg)
+![HDB](https://i.ormos.uk/3e/ad/3eadb2f22f18b05c760388405c472bd40db9def8ff613ed66210fa7efa7a0b93.jpg)
 
 We've also added a new interface for adding or removing cards from the horizontal deck builder in Constructed modes. Instead of removing a single copy of a card, clicking on a card now brings up an interface to allow you to add or remove copies of that card. You can also drag the card out of the deck (PC only) as a shortcut to remove all copies.
 
-![HDB - Add/Remove](https://media.wizards.com/2021/images/daily/FNeywnewfd.jpg)
+![HDB - Add/Remove](https://i.ormos.uk/db/49/db49f38e4f5421f5bf4f1af0eafad38e7e6c6e2f294ead0de581613ef6eb8f06.jpg)
 
 This interface only comes up where it makes sense to freely add cards, so you'll see it in normal Constructed, but in Limited or Singleton events, it only works on the lands. There, a single click will continue to remove the card as it does currently.
 
@@ -202,7 +202,7 @@ Unfortunately, our schedule doesn't have room to focus on growing that unique id
 
 *Throne of Eldraine*, *Theros Beyond Death*, *Ikoria: Lair of Behemoths*, and *Core Set 2021* will move to being legal only in Historic. This will leave *Zendikar Rising*, *Kaldheim*, *Strixhaven: School of Mages*, *Dungeons & Dragons: Adventures in the Forgotten Realms*, and *Innistrad: Midnight Hunt* as the Standard-legal sets.
 
-![Standard Rotation](https://media.wizards.com/2021/images/daily/DYebfwBDFE.jpg)
+![Standard Rotation](https://i.ormos.uk/ba/23/ba23f802ca76c54d8cd14e6011c661a89266faae072a8261209036aede6d3305.jpg)
 
 As usual around rotation, *MTG Arena* will be making several [tweaks to help ease the transition for players](/en/articles/mtg-arena/2021/07-02-renewal-for-mtg-arenas-2021-standard-rotation). With the upcoming release, we'll be swapping out the dual-color decks earned from the Color Challenge so they stay legal after rotation. (Players who have already completed the Color Challenge will receive these decks next month, along with any cards they need to be able to play them.)
 

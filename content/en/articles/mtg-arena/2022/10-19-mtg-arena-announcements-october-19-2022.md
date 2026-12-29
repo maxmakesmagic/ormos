@@ -78,25 +78,25 @@ render_recovery: []
 ---
 # Play Like Posty Tomorrow!
 
-[![Post Malone's Arena Concert no-entry-fee event, October 20–24](https://media.wizards.com/2022/images/daily/azgz6wielt9.jpg)](/en/articles/uncategorised/2022/10-13-play-like-posty-in-post-malones-arena-concert-event)
+[![Post Malone's Arena Concert no-entry-fee event, October 20–24](https://i.ormos.uk/79/d0/79d002db4c364950f3e682f79b63c5397f7c259dccbd4d32dfef45b7a44bcfd9.jpg)](/en/articles/uncategorised/2022/10-13-play-like-posty-in-post-malones-arena-concert-event)
 
 Everyone's invited—there's no entry fee!—to [the Post Malone *Arena* Concert event](/en/articles/uncategorised/2022/10-13-play-like-posty-in-post-malones-arena-concert-event) that will blow the roof off of *MTG Arena* starting tomorrow, October 20, and running through October 24! Play with five different preconstructed, musically themed Historic Brawl decks and channel Posty vibes with avatars, sleeves, and stickers!
 
-![Post Malone avatar](https://media.wizards.com/2022/images/daily/post_avatar_1.png)    ![Posty Mountain sleeve](https://media.wizards.com/2022/images/daily/posty_mountain_9dfallk7n9z.png)![Karn body surfing sticker](https://media.wizards.com/2022/images/daily/karncrowdsurf.gif)
+![Post Malone avatar](https://i.ormos.uk/3d/99/3d99302e1290d48365a5f9dc16fc3a236ca73983c40422abf6700fa09bf09a37.png)    ![Posty Mountain sleeve](https://i.ormos.uk/c1/ab/c1abc65a254fad230ea136713305040d2181c5f218ebbd4e5d640f5eb8addb71.png)![Karn body surfing sticker](https://i.ormos.uk/bc/6d/bc6d9667d9e05d35e4e317972062d6f1c17cfa4e522d16b3784cb3501a87e960.gif)
 
 # Arena Open: Alchemy This Weekend
 
-[![Arena Open Alchemy: October 22–23 with Zur, Eternal Schemer sleeve entry reward](https://media.wizards.com/2022/images/daily/850x478_ArenaOpen_Oct22-23.jpg)](https://web.archive.org/web/20221019000000/http://magic.wizards.com/en/articles/archive/magic-digital/arena-open-alchemy-october-22%E2%80%9323-2022)
+[![Arena Open Alchemy: October 22–23 with Zur, Eternal Schemer sleeve entry reward](https://i.ormos.uk/7d/b3/7db351fa406c80f8e4492fe830eba637c476c858dbe8b7d7601d562b7e8c116d.jpg)](https://web.archive.org/web/20221019000000/http://magic.wizards.com/en/articles/archive/magic-digital/arena-open-alchemy-october-22%E2%80%9323-2022)
 
 We're squeezing in one more Arena Open before October ends! This weekend, October 22–23, bring your Alchemy skills to compete for prizes up to $2,500—and Qualifier Weekend invitations. Everyone who enters also receives a Zur, Eternal Schemer card sleeve!
 
-![Zur, Eternal Schemer stained-glass sleeve](https://media.wizards.com/2022/images/daily/sleeve_zur_stained_glass.png)
+![Zur, Eternal Schemer stained-glass sleeve](https://i.ormos.uk/e3/50/e3509d22482c9b91b905ff9724d061f955b14908fb63bb925c0df842dadda99a.png)
 
 Find out more on the [October 22–23 Arena Open: Alchemy](/en/articles/mtg-arena/2022/10-19-arena-open-alchemy-october-2223-2022) page.
 
 # Planeshifted Draft *New Capenna* Happening Now
 
-![Planeshifted Draft, now until 8 a.m. PT (15:00 UTC) on October 21](https://media.wizards.com/2022/images/daily/biebw9n22ov.jpg)
+![Planeshifted Draft, now until 8 a.m. PT (15:00 UTC) on October 21](https://i.ormos.uk/20/e4/20e4fddd3d693e887f169f87f7af02ea0f4c1c4a45af1ea58c0647b20c287c59.jpg)
 
 Get an alternate look at Draft in this *Streets of New Capenna* Planeshifted Draft featuring rebalanced cards. Running now until it ends on October 21 at 8 a.m. PT (15:00 UTC), draft against other players to build a 40-card deck to determine where the power lies in New Capenna.
 

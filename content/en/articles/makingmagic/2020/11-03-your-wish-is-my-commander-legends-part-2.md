@@ -98,49 +98,49 @@ Click below to meet the *Commander Legends* Set Design team.
 
 **Jules Robins**
 
-![Jules Robins](https://media.wizards.com/2020/images/daily/CMR-Jules-Robin.png)
+![Jules Robins](https://i.ormos.uk/7a/b1/7ab1afd3465f3b362337d023572d519c6dc9729b8ff7f930058d6e491434830f.png)
 
 Before we were through drafting Pack 1 in Gavin's first proof-of-concept playtest for Commander Draft, I knew I wanted to work on this set. My two biggest loves in all of *Magic* are drafting and building Commander decks, and even before starting at Wizards of the Coast, I was working on a Commander cube. Fitting it all together turned out to be a lot harder than any of us anticipated, but thanks to many people's ceaseless work and dedication, we were able to sculpt something I'm proud of and that I hope you'll love. A special thanks to my Set Design teammates who went above and beyond hammering out problems with preposterous numbers of requirements and coming up with new approaches to tackle daunting tasks.
 
 **Hugo Anquier**
 
-![Hugo Anquier](https://media.wizards.com/2020/images/daily/CMR-Hugo-Anquier.png)
+![Hugo Anquier](https://i.ormos.uk/76/2b/762b557fce9630d0c9f5bf72a88aac6402bf3272b4069a63258163f802e8ad83.png)
 
 Hugo came to Wizards for a 10-week summer internship, the same way I got my start at Wizards. As a designer who'd mostly worked on games outside of the TCG space, he brought a lot of ideas from fresh directions to the team and was especially adept at finding intriguing minigames for commanders to set up to give them unique playstyles.
 
 **Dave Humphreys**
 
-![Dave Humphreys](https://media.wizards.com/2020/images/daily/CMR-Dave-Humphreys.png)
+![Dave Humphreys](https://i.ormos.uk/fa/e0/fae01208499c0d2d8db2bccac868b3aad7e77daa6c5c001964f30780c2eb57f5.png)
 
 Dave is an extremely experienced and adept set design lead, most recently leading *Dominaria*, *War of the Spark*, and *Ikoria: Lair of Behemoths*. He brought invaluable perspective to things both small and large: from tiny card tweaks that avoided unsatisfying interactions to identifying when play patterns were taking up too much of the aggregate focus of the games. On top of that, he's built up a sharp sense of which cards will capture players' imaginations to help us home in on the rough designs in need of extra polishing.
 
 **Brandon Kreines**
 
-![Brandon Kreines](https://media.wizards.com/2020/images/daily/CMR-Brandon-Kreines.png)
+![Brandon Kreines](https://i.ormos.uk/70/19/70191de958d3432ca1d0b51bcf3849328a19bef0b780c7cb5998658e74d87d84.png)
 
 This was Brandon's first time on a design team (he was a business systems administrator at the time), and he impressed everyone so much that a couple years later, he became game producer for our whole mechanical game design and editing process! In addition to generating a steady stream of new card ideas, Brandon came up with improvements to our process to tackle this momentous undertaking, like creating a framework and rating system so we could figure out how well various partners paired up.
 
 **Ken Nagle**
 
-![Ken Nagle](https://media.wizards.com/2020/images/daily/CMR-Ken-Nagle.png)
+![Ken Nagle](https://i.ormos.uk/b6/c7/b6c71efc9216cadcb00fb085cf4214094a9c0d250907a9b0e46f6d70ee4918fa.png)
 
 Ken's a longtime designer with a penchant for churning out card ideas and approaching problems from perspectives unlike anyone else's. That proved especially important for figuring out the details of the draft portion. When we were grappling with the drafts taking too long, the last picks of each pack getting boring, and cards coming all the way back around the table too consistently, he realized we could solve all our problems by picking two cards at a time.
 
 **Adam Prosak**
 
-![Adam Prosak](https://media.wizards.com/2020/images/daily/CMR-Adam-Prosak.png)
+![Adam Prosak](https://i.ormos.uk/69/63/696398eb445c8cbff4190365d848a7e93d97eaaf09072e468b509e48a31636a0.png)
 
 I learned a lot about leading booster sets from working alongside Adam as he lead *Modern Horizons*, and he continued to offer expertise and insight with the roles reversed. Adam brought attention and nuance to questions ranging from how to distribute our Limited themes and mesh them together to what Limited balance even means to an environment where your commander(s) change the efficacy of every card and multiplayer dynamics might not favor the player who looks ahead.
 
 **Paul Cheon**
 
-![Paul Cheon](https://media.wizards.com/2020/images/daily/CMR-Paul-Cheon.png)
+![Paul Cheon](https://i.ormos.uk/a6/26/a6267e9e8b5dfeaf5a5ee4c45910b54fce381e5009a90c21477bb34972254344.png)
 
 Paul served as our play design representative for much of set design (though he's since moved on to work on the esports team). He brought along a lot of best practices, like balancing our regular Draft environments and, together with Adam, tackling the difficult questions of which we could or should adapt to multiplayer Commander Limited. This was especially important to power-banding the uncommon legends so the same cards could serve as fun options for both Constructed Commander and Limited games.
 
 **Sam Stoddard**
 
-![Sam Stoddard](https://media.wizards.com/2020/images/daily/CMR-Sam-Stoddard.png)
+![Sam Stoddard](https://i.ormos.uk/23/ba/23ba911aa66c6ae079997dc568cdc67819faeb547bacc8b31d559223a1fb5dc1.png)
 
 Sam's renowned for cranking out whole files' worth of new cards in short order; I think he rebuilt the *Ravnica Allegiance* file from the ground up at least twice over, and he brought that same rapid-fire idea generation to this team. It wasn't rare to walk into a meeting with a list of cards that weren't working and walk out with a half-dozen new designs from Sam that became cornerstones of the set.
 

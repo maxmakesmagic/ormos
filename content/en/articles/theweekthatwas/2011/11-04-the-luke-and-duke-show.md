@@ -87,13 +87,13 @@ There were ten seasons throughout the year that each qualified a player, from J�
 
 Carlos Romao, who first rose to prominence as the 2002 **Magic** World Champion, became the first **Magic Online** Champion last season, and unless one of these players also wins the main event there will not be another dual champion this year. There are, however, two players coming back from last year's **Magic Online** Championship as the first two repeat competitors in this competition's history. Both Reid Duke and Bing Luke first popped up our radar with their MTGO Championship berths, and each will be looking to cement their reputations with a deep run in the digital and offline events.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw124_mocs_2.jpg)  
+![](https://i.ormos.uk/72/71/72717813e4618b378b9c0397e0d1ad5bd903926cc6d72fef769bb5d8a0d477a9.jpg)
 
 When we first met Bing last year he barely had any offline playing experience and was competing at Worlds with a Total rating that was below 1600. Since then he has become a regular **Magic** columnist and a regular on the East Coast PTQ scene, and managed to [qualify for Nationals and the **Magic Online** Championship](/en/articles/theweekthatwas/2011/04-22-cup-of-coffee-runneth-over) on the same day. The experience of going to Worlds for his first real physical event was something of an eye-opener for the New York–based lawyer, who jokingly refers to the physical card game as either "dead tree **Magic**" or "**Magic** Offline." He had learn the physical mechanics of the game for Worlds—things like shuffling and keeping track of triggers that he had grown dependant on MTGO to do for him. But there was also a tournament mentality he needed to acquire.
 
 "It was a pretty cold splash of water," said Luke. "The MTGO environment is geared so heavily towards volume that it sabotages your play in two ways. If you don't have a good deck, you can just switch for the next event. And if you don't have the best deck, you can still win significantly more than you lose. You can do very well on MTGO without putting together the gaudy numbers you need to succeed in an eighteen-round event."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw117_bing.jpg)
+![](https://i.ormos.uk/e1/e0/e1e0957e7d845fde8bca65c152e7d60d485ffb4034671533532d4ec3725483f4.jpg)
 
 To go from playing in almost no physical tournaments to having to play in both Worlds and the MTGO Championship last season was a big shock, but Bing can look to his double-qualification day this year as evidence that he has come a long way these last twelve months.
 

@@ -67,7 +67,7 @@ If you missed the original [announcement](/en/articles/magiconline/2015/02-23-an
 
 For a little bit of background, Adam Prosak is the lead initial concept and game designer for the set. His answers speak to the initial design and early work on *Tempest Remastered*. Ian Duke led the final game design and development portion and was more involved with balance and strategy design.
 
-![](http://media.wizards.com/2015/images/daily/prosak_smaller1.jpg) ![](http://media.wizards.com/2015/images/daily/PlayerProfile_IanDuke1.jpg)  
+![](https://i.ormos.uk/0a/d3/0ad3f7fda30a230098d0b155cd3e4b143360a3d6f583ec505c829c1a443ae805.jpg) ![](https://i.ormos.uk/47/80/478083394efabc93798e576ecc285e154418d8dcbd8ef4395a0c3508cac255c4.jpg)\
 *Lead Designer Adam Prosak                                         Lead Developer Ian Duke*
 
 Onto the interview!
@@ -180,6 +180,6 @@ Many cards from the original block caused what we call "lock out" gameplay. Crea
 
 **Ian:** We initially thought about concentrating Slivers in green, white, and blue; but we found that people were having a lot of fun with them so we added them back to red and black. Other than that, the initial design of the set was very good, so my team worked mostly on the balance details.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150330_Slivers.png)
+![](https://i.ormos.uk/4d/2a/4d2ab91b181992788e44ce85b2c421d695ea00c7ed2e1ad123776bc4e613aed4.png)
 
 Thanks to Adam and Ian! And look for *Tempest Remastered*, released only on *Magic Online* on May 6!

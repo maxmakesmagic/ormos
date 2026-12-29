@@ -88,7 +88,7 @@ Hannes Kerem, down to 10 life could only play his fourth land and pass the turn.
 
 [Stormbreath Dragon](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) for Boussad dropped the Estonian champion to four life, and even an [Abzan Charm](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) drawing two cards couldn't find an answer to the deadly flier and the first game went to Boussad.
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_sf1_kerem.jpg)  
+![](https://i.ormos.uk/9f/c9/9fc94b51a8766b9e0453e085fbf3253594fc41f27d2c2b6217113384d277b3f4.jpg)\
 *Hannes Kerem*
 
 With Kerem on the play for the second game things started quite differently.
@@ -107,7 +107,7 @@ Kerem added a lonely looking [Wingmate Roc](https://web.archive.org/web/20150830
 
 Weary of this, Boussad instead went for [Outpost Siege](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege), trying to pull ahead in the lategame and find removal for the Roc and any minions Kerem could come up with.
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_sf1_boussaud.jpg)  
+![](https://i.ormos.uk/25/be/25be6c8b9ade37152cbdbdbd24e5edcdcda0ce310a8a7870c15c15070e9030e8.jpg)\
 *Eliott Boussaud*
 
 Kerem attacked and passed the turn before [Outpost Siege](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) revealed [Hero's Downfall](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). Which took care of the [Wingmate Roc](https://web.archive.org/web/20150830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc).

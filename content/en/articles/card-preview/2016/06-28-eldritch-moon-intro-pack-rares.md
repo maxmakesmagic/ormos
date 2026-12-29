@@ -80,6 +80,6 @@ That means that *Eldritch Moon* will be your last opportunity to pick up Intro P
 
 And when you're looking for them in stores, the packaging is going to look a little like this:
 
-![](http://media.wizards.com/2016/images/daily/hMrc2O6pwZ.png)
+![](https://i.ormos.uk/5d/19/5d190f1a54005cdd5f87ff8dbebc30fc4acb2fd6b68e6ca8bc15ff8deb52ee06.png)
 
 Normally, in this article we'd also show the other promos, but we're going to hold off a bit on those for now. Mysteries and all that, you know.

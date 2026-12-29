@@ -65,7 +65,7 @@ The first few standard events after a Pro Tour are always extra interesting. Mos
 
 The deck, dubbed "Energy combo", is built around the interaction between [Whirler Virtuoso](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) and either [Decoction Module](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decoction+Module) or [Fabrication Module](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabrication+Module). The plan is to flood the board with Thopters and both building them at instant speed and making them larger, which makes combat a nightmare for any opponent.
 
-![](http://media.wizards.com/2016/events/gpwar16/gpwar16-Bernhard-Lehner.jpg)  
+![](https://i.ormos.uk/07/b2/07b29d09c32a83c988149f56db5dc612ea81e2a6f27c30c0eae5fd59306a96c3.jpg)\
 *Bernhard Lehner* 
 
 "It may look like a limited deck, but I really think it is one of the Tier 1 decks of the format. It's really fun to play and I'm actually surprised that no one played this at the Pro Tour in Honolulu," said Lehner.
@@ -76,7 +76,7 @@ The rest of the deck is built around creating as much energy as possible, and ma
 
 Lehner certifies that he and his friends has put more than 100 hours into testing and tuning the deck, which started out based around [Aetherworks Marvel](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel), but ended up more on the [Whirler Virtuoso](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) route. [Aetherworks Marvel](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) still fits in the deck, as a way to both make energy and to cast the two "big" cards in the deck for free – [Whirler Virtuoso](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) and [Ishkanah, Grafwidow](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow).
 
-![](http://media.wizards.com/2016/events/gpwar16/gpwar16-Bernhard-Lehner2.jpg)  
+![](https://i.ormos.uk/9e/b2/9eb24cd27ef9f218bfcf1bbe70aee79afcdad0f78ba6bba0cb80cd0665a26fdc.jpg)\
 *Thopters, energy and strange artifacts, a typical board of Bernhard Lehner, here in a round 6 feature match against Lukas Blohon.* 
 
 When asked about how the deck is positioned in the expected field, Lehner explained that he thinks his opponents will be surprised by his deck. The main advantage being to know almost the exact contents of his opponents decks, where they would know none of his. The two most popular decks, Blue-White flash and Green-Black delirium were surely on his radar for the weekend.

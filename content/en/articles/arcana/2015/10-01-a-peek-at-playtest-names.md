@@ -77,7 +77,7 @@ Check out these playtest names for some *Battle for Zendikar* cards. Can you gue
 10.  Apple Tree
 11.  Odd Todd
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Rising-Miasma.jpg)
+![](https://i.ormos.uk/e5/48/e548894c36f985aada61079933fad4520c6e86057b97848574c1a3a8e8e25ba5.jpg)
 
 [Rising Miasma](https://web.archive.org/web/20151001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rising+Miasma) | Art by [Deruchenko Alexander](https://web.archive.org/web/20151001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Deruchenko+Alexander%22%5D)
 

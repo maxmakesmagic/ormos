@@ -70,11 +70,11 @@ For RPTQs with 128 or fewer players, the Top 4 finishers earn invitations and ai
 
 All participants in the RPTQ will receive a promo Snapcaster Mage as well as an event-exclusive deck box (while supplies last).
 
-![](http://media.wizards.com/2016/images/daily/OP20160331_PTQ-Box.png)
+![](https://i.ormos.uk/27/7c/277ce1f4d61af097940e9535615d5e10d469c8427b3748f9261861d2ca780c65.png)
 
 The Top 16 competitors at this round of RPTQs will also receive an event-exclusive playmat featuring the *Shadows over Innistrad* key art.
 
-![](http://media.wizards.com/2016/images/daily/OP20160331_PTQ-Mat.png)
+![](https://i.ormos.uk/c5/6d/c56d647809eaed5672a89f288235495582a92865626017bdf3e6059fb7237604.png)
 
 You can find more information on this upcoming round of RPTQs, along with details on how to participate in a *Magic Online* RPTQ, by checking out the [RPTQ event info page](/en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-eldritch-moon).
 

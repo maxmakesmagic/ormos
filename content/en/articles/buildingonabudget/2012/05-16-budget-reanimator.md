@@ -127,7 +127,7 @@ Craterhoof Behemoth is one of the most impressive fatties I've seen in some time
 
 If you have three 1/1s in play and Craterhoof Behemoth enters the battlefield on your side of the table, you're going to be attacking for 27 trample damage. That's probably good enough to lock up victory.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab195_cra.jpg) 
+![](https://i.ormos.uk/92/77/92773aa3782c6611a266a725e907c29e6903c90ff2049a7223d59647dede8e22.jpg)
 
 Craterhoof Behemoth | Art by [Chris Rahn](https://web.archive.org/web/20120516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Chris+Rahn%22])
 
@@ -225,7 +225,7 @@ Playing four Unburial Rites is a must in a deck like this. Unburial Rites allows
 
 Craterhoof Behemoth can't be our only creature worth targeting with Unburial Rites. I want us to be able to reliably cast our other game-breaking creature, but I'd also like it to work well with Craterhoof Behemoth if it's not enough to win the game by itself. I did a [Gatherer](https://web.archive.org/web/20120516000000/http://gatherer.wizards.com/Pages/Default.aspx) search and I believe Geist-Honored Monk is the perfect card for this slot.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab195_gei.jpg) 
+![](https://i.ormos.uk/46/e7/46e7acb13bbb146447604723f31787fb824ffb1d448238cda46db6a55baef6a1.jpg)
 
 Geist-Honored Monk | Art by [Clint Cearley](https://web.archive.org/web/20120516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Clint+Cearley%22])
 
@@ -364,7 +364,7 @@ You're going to be in a world of trouble against the Zombies deck. Zombies have 
 
 The deck should perform well in a tournament setting and it shouldn't be too difficult to acquire all the cards. The mana base is a bit shaky, but you can fix that if you're willing to invest a bit more into the deck. The deck's mana does work as is, though, and I'm sure you'll be pleasantly surprised by its remarkable ability to kill opponents as early as the fourth turn.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab195_shi.jpg) 
+![](https://i.ormos.uk/3b/2d/3b2d21fcefc5fcf357796f1ca3018d4f6f760d595ed9b0d57b94ea24f010ead6.jpg)
 
 Shimmering Grotto | Art by [Cliff Childs](https://web.archive.org/web/20120516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Cliff+Childs%22])
 

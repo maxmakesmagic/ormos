@@ -80,7 +80,7 @@ render_recovery: []
 
 Maybe that had been true right after The Travails, when you couldn't swing a cat without a wolfir devouring it, but it isn't true anymore. *Those* dogs are dying off, and the woods are keen for the taking. They say you can always tell a Falkenrath by their awful stubbornness about hunting; their ravenous nature; their unending quest to close their talons around the food that least wants to be eaten. To be a Falkenrath is to make your home in the heights, such that everyone else sees you hunt.
 
-![](https://media.wizards.com/2021/images/daily/JfLaILUDn7.jpg)
+![](https://i.ormos.uk/80/66/8066e965221382a465817516d7f53fa3d4f642b5a4204cfd423e796598d20924.jpg)
 
 Art by: [Darek Zabrocki](https://web.archive.org/web/20210902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Darek%20Zabrocki%22%5D)
 
@@ -150,7 +150,7 @@ And with it, the moon.
 
 Always the moon.
 
-![Arlinn, the Pack's Hope](https://media.wizards.com/2021/images/daily/rouiWBOVox.jpg)
+![Arlinn, the Pack's Hope](https://i.ormos.uk/dc/e4/dce498e5944073576d908b27e890df7836a6c7e323c9d8c848394bc4d6568d57.jpg)
 
 Arlinn, the Pack's Hope | Art by: [Anna Steinbauer](https://web.archive.org/web/20210902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 
@@ -238,7 +238,7 @@ Wherever he is and whatever he's doing are no longer her problem. They chose the
 
 The wolves are eager to meet her and eager to play. *Find witches*, she told them, and they're happy to help in whatever way they can. Every few minutes as she runs through the woods, she'll hear one call and run over only to find an oddly shaped bough waiting for her, and the wolf looking at her expectantly. She thanks them, of course; even these strange boughs have their own clues waiting.
 
-![](https://media.wizards.com/2021/images/daily/as7YrsHjZU.jpg)
+![](https://i.ormos.uk/b1/18/b118212d503928420cf9062624bfa37d5a9f4a6a81f7e34ecca9473839f3014b.jpg)
 
 Art by: [Rovina Cai](https://web.archive.org/web/20210902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Rovina%20Cai%22%5D)
 
@@ -268,7 +268,7 @@ The woods around her seem to laugh—she feels the thrill of it against her back
 
 They must have gone deep into the woods; Arlinn's mother always used to caution her to turn back whenever she saw the broken rings rising from the earth. As a child, she wondered what it would be like to climb their wide flat surfaces—if the people in Thraben woke up every day with that sort of view. Maybe if she got up there herself, she could pretend to be some pampered noble. Now, as an adult, she eyes the carvings along its pitted surface with worry, the lenses with distinct unease. Her mother had been right to warn her of the Celestus. Whatever purpose it once served is best left to the past.
 
-![](https://media.wizards.com/2021/images/daily/ommHwM7C3n.jpg)
+![](https://i.ormos.uk/a9/81/a981dfc37f9f52c3c0dca7cdc3c4edea070ff0320e8b764d22a8e87510bc9c7a.jpg)
 
 Art by: [Jonas De Ro](https://web.archive.org/web/20210902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -292,7 +292,7 @@ Arlinn tilts her head. "You don't seem that old."
 
 "Then you're regrowing something," Arlinn says. "Who are you?"
 
-![](https://media.wizards.com/2021/images/daily/7TiqJMpCUV.jpg)
+![](https://i.ormos.uk/7c/12/7c1252ddb37a1d5b367a204c1094ed7e06262c667e09712e098441c9c6067f0f.jpg)
 
 Art by: [Bryan Sola](https://web.archive.org/web/20210902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 

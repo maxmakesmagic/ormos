@@ -55,7 +55,7 @@ If the Modern format was a Charles Dickens story, the ghost of the formats prese
 
 “It's Jund, what is there to talk about that hasn't already been said?,” he started by asking, throwing a small laugh at the questions that he has indeed heard before.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/mackl.jpg)
+![](https://i.ormos.uk/c8/39/c839f0c3a3e2bcbf996a9b4561effaec9bb6e15d34eb559f557f1850b3d9c761.jpg)
 
   
 *Valentin Mackl with some of the best cards in the format.* 

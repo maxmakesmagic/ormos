@@ -68,7 +68,7 @@ Quezada was indeed fast out of the blocks. His early plays were dealt with by [C
 
 **Matousek 0 – 1 Quezada**
 
-![](http://media.wizards.com/2014/events/gpsan14/Vieira-%28left%29-and-Antipa-%28right%29.jpg)
+![](https://i.ormos.uk/82/ff/82ffdb5bb2d9e9878a7aaab6ecb2c090885d941bcbb56b93d1603e12751c2745.jpg)
 
 *Vieira (left) and Antipa (right)*
 
@@ -76,7 +76,7 @@ On table two, Vieira had plenty of powerful cards visible to the watching crowd,
 
 **Antipa 0 – 1 Vieira**
 
-![](http://media.wizards.com/2014/events/gpsan14/Matousek-%28left%29-and-Quezada-%28right%29.jpg)
+![](https://i.ormos.uk/48/e2/48e21a354a2c6da92f71fd22475a235437fdc8eefb624ebcb38fb17d7a651f88.jpg)
 
 *Matousek (left) and Quezada (right)*
 

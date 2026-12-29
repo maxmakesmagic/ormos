@@ -148,7 +148,7 @@ render_recovery:
 ---
 The *Mirrodin Besieged* Event Decks are an exciting new product. Players looking to play in sanctioned Standard events can buy a single product that's ready to compete in tournaments. This week, I'd like to discuss an evolution for Infect and Defile, a *Mirrodin Besieged* Event Deck.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab133_plagueMyr2.jpg) 
+![](https://i.ormos.uk/0c/da/0cda6ab5d532cdb75af68e0f1b7ed44ed87e0fe307d18b8dd4c3491a5fbf3a01.jpg)
 
   
 
@@ -226,7 +226,7 @@ If you like the way the original deck plays, you probably want this to be a more
 
 After playing a few games with the deck I was most worried about how it planned to handle planeswalkers. Mana Leak and Deprive are both excellent here, but I felt like the deck needed more. I decided to cut two Swamps and one Jwar Isle Refuge to make room for some Creeping Tar Pits. Creeping Tar Pit may not deal your opponent poison counters, but it gives you a much better chance of beating resolved Planeswalkers.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab133_attacking.jpg) 
+![](https://i.ormos.uk/95/0f/950f7e54518d4f727bd750385cae4fc06e628ffc41578fb1352d99b1690c2b83.jpg)
 
   
 
@@ -240,7 +240,7 @@ Planeswalkers still seemed troublesome to me, especially Jace, the Mind Sculptor
 
 Black Sun's Zenith is an excellent tool for a deck like this. A lot of decks have access to a large enough swarm of creatures to overload your spot removal. Playing a few copies of Black Sun's Zenith gives the deck a better answer to the most aggressive decks in the format.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab133_corrupted.jpg) 
+![](https://i.ormos.uk/b5/c1/b5c1a9744bf52aa902b6ea13b842b8ec43532bb1d5838fe3a2ca7e4b3af0ddf6.jpg)
 
   
 
@@ -401,10 +401,10 @@ Again, I would like to add a few Inkmoth Nexus to this list. If you're lucky eno
 
 I played a few games with the budget version of the evolved Infect and Defile deck to see how it fared against some of the decks in standard.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab133_match1Header.jpg) 
+![](https://i.ormos.uk/d6/f4/d6f4e3decd1f714937c4368e00447034131db86770b66e1deb11510a5319548d.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab133_vala.jpg)
+ ![](https://i.ormos.uk/8d/da/8dda01954b68d6301146bd789c7784214061c27f1164893ccab91ee5e164b125.jpg)
 
 I won the roll and kept Plague Myr, Phyrexian Vatmother, Jace Beleren, Deprive, Jwar Isle Refuge, Darkslick Shores, and Island. I played my Jwar Isle Refuge, went to 21, and passed the turn. My opponent played a Terramorphic Expanse. I drew another Island, played my Darkslick Shores and cast Plague Myr. My opponent used Terramorphic Expanse to find a Forest on my end step, then untapped, cast Explore, played Valakut, the Molten Pinnacle, and passed the turn. I drew a Mana Leak, played my Island, cast Phyrexian Vatmother, and passed the turn. My opponent cast Cultivate, searched for a Forest and a Mountain, put the Forest onto the battlefield tapped, played the Mountain, cast Lightning Bolt on my Plague Myr, and passed the turn. I took the poison counter during my upkeep, drew a Creeping Tar Pit, played it, attacked for four poison counters, and passed the turn. My opponent played a land and cast Primeval Titan, but I cast Mana Leak to counter it, and that was it for the turn. I took a poison, drew a Corrupted Conscience, attacked for four poison, played my land, cast Jace Beleren, drew a Tectonic Edge off his -1 ability, and passed the turn. My opponent attempted to cast Avenger of Zendikar, but I had the Deprive waiting—but it was a trap! My opponent cast a Summoning Trap for free and revealed an Inferno Titan. The Titan came down and shot me for 3. I took a poison from Vatmother and showed my opponent the Corrupted Conscience, and we were off to Game 2.
 
@@ -419,7 +419,7 @@ The Deathmarks are espcially good on the draw in this matchup. It's nice to have
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab133_titan.jpg)
+ ![](https://i.ormos.uk/27/4f/274f1468c307f62f87b02cff11bf1ed6c3bb8cda458cecea821e1fcc5abc79e9.jpg)
 
 I mulliganed an awkward hand and kept Creeping Tar Pit, Swamp, Island, Deathmark, Flashfreeze, and Jace Beleren. My opponent played a Raging Ravine and passed the turn. I drew a Preordain, played Creeping Tar Pit, and passed the turn. My opponent played a land and cast Lotus Cobra. I drew another Creeping Tar Pit, played it, cast Deathmark on the Lotus Cobra, and passed the turn. My opponent untapped, cast an Explore, played a fourth land, and passed the turn. I drew an Island, played it, cast Jace Beleren, drew a Flashfreeze off the -1, and passed the turn. My opponent cast an Oracle of Mul Daya, revealed a land, played it, and passed the turn without a sixth land drop. I drew a Deprive, then drew a Doom Blade off of Jace's -1 ability. I cast Doom Blade on the Oracle of Mul Daya, and passed the turn after playing my land. My opponent drew the Cultivate revealed by the Oracle and cast it. I let it resolve. I drew an Island, used the +1 on Jace to draw a Spell Pierce, played my fifth land, and passed the turn.
 
@@ -436,7 +436,7 @@ My opponent cast a Primeval Titan and I countered it with a Flashfreeze, bringin
 ![](https://i.ormos.uk/d0/76/d076712e026f15fc433259259c9f2842bc3d2ebd9021eed26a555561eb2f0fc2.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab133_lynx.jpg)
+ ![](https://i.ormos.uk/03/30/0330227afce2d5e410c0af6c82477e2c9dda19761d2156d19efd28110873a36a.jpg)
 
 I won the roll and kept Island, Jwar Isle Refuge, Darkslick Shores, Necropede, Corpse Cur, Mana Leak, and Corrupted Conscience. I played my Jwar Isle Refuge, went to 21, and passed the turn. My opponent played a Plains and cast a Steppe Lynx before passing the turn. I drew a Jace Beleren, played Darkslick Shores, cast Necropede, and passed the turn. My opponent played a fetch land, attacked with his Steppe Lynx, I chose not to block, and he sacrificed the fetch land to find a Mountain. I went to 17, and my opponent cast a Plated Geopede and passed the turn. I drew an Island, played it, cast Jace Beleren, drew a Swamp with his -1 ability, and passed the turn. My opponent played another fetch land and attacked Jace Beleren with both creatures. I blocked the Plated Geopede and let it deal first strike damage, then put a -1/-1 counter on the Steppe Lynx and forced my opponent to pop the fetch land in order to kill Jace. My opponent did just that, then cast Sword of Feast and Famine and passed the turn.
 
@@ -453,7 +453,7 @@ I drew a Swamp for my turn, played it, drew a Corrupted Conscience off of Jace B
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab133_geopede.jpg)
+ ![](https://i.ormos.uk/2d/41/2d4162c88ad6852d8d3ad08d008051a5f63b24b99c352d6ff930fa7da9019b45.jpg)
 
 I kept Jwar Isle Refuge, Darkslick Shores, Deathmark, 2 Doom Blade, Corrupted Conscience, and Phyrexian Vatmother. My opponent played a fetch land, popped it, cast a Steppe Lynx, and passed. I drew a Preordain, played Darkslick Shores, cast Deathmark on the Steppe Lynx, and passed the turn. My opponent played a second land and cast Plated Geopede. I drew another Corrupted Conscience, cast Preordain, saw two Island, left both on top, played Jwar Isle Refuge, went to 21, and passed the turn. My opponent played a land, attacked for 3, cast Mirran Crusader, and passed the turn. I drew the Island, played it, and passed the turn. My opponent failed to play a land, and attacked with both creatures, and I cast Doom Blade on the Plated Geopede and took another 4 damage. My opponent cast a Cunning Sparkmage and passed the turn.
 

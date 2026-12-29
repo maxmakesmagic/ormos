@@ -63,9 +63,9 @@ render_recovery: []
 ---
 This week was all about Jeskai on Standard Super League. Midrangey Jeskai deck have been around ever since Pro Tour *Khans of Tarkir* in Honolulu and two of them met in the finals as Josh Utter-Leyton used his somewhat more aggressive take on the archetype to defeat Gerry Thompson in a very close, very exciting Game 3. By making his second final, however, it’s actually Gerry who moves into the overall lead in the standings.
 
-![](http://media.wizards.com/2015/mtgo/5-14-2015_SSL_img1.jpg)
+![](https://i.ormos.uk/03/55/03555d612dffbeacf60b0beaff1d1da3ff4fd35961b98377b4c1261064778d57.jpg)
 
-![](http://media.wizards.com/2015/mtgo/5-14-2015_SSL_img2.jpg)
+![](https://i.ormos.uk/ae/59/ae599709afd2a6f93bc224c0bf4ba8a27d25491a3adaf6d5fc77bed1601d03de.jpg)
 
 * * *
 
@@ -81,4 +81,4 @@ There was once again a ton of diversity on Standard Super League last week. Depe
 
 With a bit of a return toward normalcy in Week 3, and with players now on guard to at least respect the possibility of control decks, will we see the super spicy brews come out again this week? Tune in Tuesday at 6:00 p.m. Pacific Time (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic) and we’ll find out together! Check [MTGO.com](https://web.archive.org/web/20150519000000/http://magic.wizards.com/en/game-info/products/magic-online) at the same time to see the [decklists](/en/articles/magiconline/2015/07-01-standard-super-league-decklists) that players will be using in the upcoming episode.
 
-![](http://media.wizards.com/2015/mtgo/5-14-2015_SSL_img3.jpg)
+![](https://i.ormos.uk/5c/0f/5c0f0dedd1630ff59e492139480d02b3c8a71e3f5a57e7c0189baa8d3d260bd0.jpg)

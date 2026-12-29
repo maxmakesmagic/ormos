@@ -76,7 +76,7 @@ render_recovery:
 ---
 [Clone](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)s and I have a history in articles.  
   
-![](http://media.wizards.com/2015/images/daily/cardart_0qCKjH3pVR.jpg)
+![](https://i.ormos.uk/30/5c/305cb1905ecd70303c08d68f239697537c94c24c72c22fc2ae3c32974885ff00.jpg)
 
 Art by [Florian de Gesincourt](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Florian%20de%20Gesincourt%22%5d)
 

@@ -58,7 +58,7 @@ The dress rehearsal for the World *Magic* Cup had barely begun before these two 
 
 "I beat him once, the last one we played." Lévy calmly replied. As the two drew their opening hands.
 
-![](http://media.wizards.com/2014/events/gpstr14/FM4-Levy.jpg)
+![](https://i.ormos.uk/8e/c3/8ec305863a01ccf6bbe70c6bb3adecca4c9dc8c4cdfc0d421514d426e1847f46.jpg)
 
 *Raphaël Lévy*
 

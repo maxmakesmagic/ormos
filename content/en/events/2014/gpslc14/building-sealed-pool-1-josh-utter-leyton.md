@@ -71,13 +71,13 @@ For those attending Grand Prix Salt Lake City that arrived in time Friday, Utter
 
 "[Hornet Queen](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen)." It was a simple yet compelling answer from Utter-Leyton on why he wanted to play green, as he began sorting the pool apart and lining green creatures across the bottom. With green identified he started to look for other things. "I'm looking for removal... and there's zero." It might have been hyperbole but Utter-Leyton's generalization synced with what 2013 World Champion Shahar Shenhar had said about the pool. 
 
-![](http://media.wizards.com/2014/events/gpslc14/sorting_ul.jpg)
+![](https://i.ormos.uk/69/29/6929488eee0a5efade09e2e133610886cc8599c9befe0ea99e066b33c8ce4e83.jpg)
 
   
 
 "If I'm playing green I have to pair it with white so I have enough playables. I'm splashing red for [Kird Chieftain](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Chieftain) as well. I might even play a straight three colors," Utter-Leyton explained. 
 
-![](http://media.wizards.com/2014/events/gpslc14/ul_gw.jpg)
+![](https://i.ormos.uk/41/bf/41bfcc63a46ca0d31a662dedd587b7bc8628f0df03d1b25aabc647f4fd0ee69b.jpg)
 
   
 
@@ -85,13 +85,13 @@ Why would you play a full-on three-color deck? "While I wouldn't want to, but if
 
 Why was Utter-Leyton looking so closely at white? "It has nine good playable cards, and I guess red is coming close here: Red has eight. White is a good complement to green because it has a lot of cards where green doesn't. Green has a lot of five-drops, and white has a lot of cheap creatures."
 
-![](http://media.wizards.com/2014/events/gpslc14/ul_gr.jpg)
+![](https://i.ormos.uk/ea/20/ea20407e204f4ed10628db0603fdf2a62a1b2f6e859d1e22ad1603eaa04e3254.jpg)
 
   
 
 Utter-Leyton seems set on a different path from Shenhar until he laid out what the red-green deck would look like. "The early drops are pretty comparable between the two," Utter-Leyton explained. "I want to play red anyway for the [Kird Chieftain](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Chieftain), so I get to splash a different color like blue for [Frost Lynx](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Lynx) and [Illusory Angel](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusory+Angel), which is what I'm currently looking at." 
 
-![](http://media.wizards.com/2014/events/gpslc14/ul_gru.jpg)
+![](https://i.ormos.uk/89/f4/89f423153cc2a728ed966ecdfaf057e55979f476edd85b8956361220f1773755.jpg)
 
   
 

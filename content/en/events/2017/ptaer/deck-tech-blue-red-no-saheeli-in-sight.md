@@ -77,7 +77,7 @@ Pieces of Orange's deck will look familiar to those acquainted with the Jeskai c
 
 "I've got some spicy Limited commons," Orange said. "I've got [Leave in the Dust](https://web.archive.org/web/20170204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leave+in+the+Dust). I've bounced some 8/8s with [Leave in the Dust](https://web.archive.org/web/20170204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leave+in+the+Dust), drawn some cards, it was pretty nice."
 
-![](http://media.wizards.com/2017/events/ptaer/orange_dt.jpg)  
+![](https://i.ormos.uk/db/d4/dbd4e5f379013e4a87f60f650f05eb8bc62f305217f5798b9c6014bf8c2151d7.jpg)\
 *The citrus assassin is known for his piloting of control at big tournaments, and that unsurprisingly didn't change with this Pro Tour.*
 
 [Saheeli Rai](https://web.archive.org/web/20170204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saheeli+Rai) and [Felidar Guardian](https://web.archive.org/web/20170204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Guardian) are, of course, notably absent.

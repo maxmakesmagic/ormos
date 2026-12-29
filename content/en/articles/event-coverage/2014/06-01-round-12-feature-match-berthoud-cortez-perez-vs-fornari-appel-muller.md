@@ -58,7 +58,7 @@ Fornari: Black-Red
  Appel: Green-Blue  
  Muller: White-Blue
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/Rd12_Table.jpg)
+![](https://i.ormos.uk/c5/ce/c5ce3456c22d2f9f86c6626733d1b8f3f26b7b3ac9322d783ddd76cfbac5044b.jpg)
 
 **A-Seat: Berthoud vs. Fornari**
 

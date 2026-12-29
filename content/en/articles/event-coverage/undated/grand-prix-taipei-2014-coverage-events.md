@@ -1250,7 +1250,7 @@ DAY ONE [1](https://web.archive.org/web/20220122145230/https://magic.wizards.com
 
 DAY TWO [10](https://web.archive.org/web/20220122145230/https://magic.wizards.com/node/254576) [11](https://web.archive.org/web/20220122145230/https://magic.wizards.com/node/254596) [12](https://web.archive.org/web/20220122145230/https://magic.wizards.com/node/254646) [13](https://web.archive.org/web/20220122145230/https://magic.wizards.com/node/254666) [14](https://web.archive.org/web/20220122145230/https://magic.wizards.com/node/254671) [15](https://web.archive.org/web/20220122145230/https://magic.wizards.com/node/254701) 
 
-[![](http://media.wizards.com/2014/events/gptai14/Twitter.png)](https://twitter.com/search?q=%23gptaipei)
+[![](https://i.ormos.uk/0d/5b/0d5b128b08a4ce4959316242b74cb9566ac3ef46adfa5ec7a4061102d58a4b63.png)](https://twitter.com/search?q=%23gptaipei)
 
 ## FULL COVERAGE ARCHIVE
 

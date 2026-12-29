@@ -118,7 +118,7 @@ And since Mazirek triggers when any player—meaning an opponent *­or* you—sa
 
 Some of my favorite cards to use here are [Fleshbag Marauder](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder) and its ilk. Whether a Fleshbag, a [Merciless Executioner](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Executioner), or a [Slum Reaper](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slum+Reaper), they make everybody sacrifice a creature while being creatures themselves! That means you're not going down any creatures to cast them, while causing plenty of sacrifice from all sides. Delicious, delicious creatures!
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_fvaTiAsGoB.jpg)
+![](https://i.ormos.uk/b6/10/b6101868abcafe6ee9a9cbc6d9049e1fe2b051c6c7553c6300db59e62b8c9d40.jpg)
 
 Mazirek, Kraul Death Priest | Art by [Mathias Kollros](https://web.archive.org/web/20151102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Mathias+Kollros%22%5D)
 

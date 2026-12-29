@@ -80,7 +80,7 @@ It's glimmering over the horizon. It's what we have been searching for. It's the
 
 You see, Orazca is more than just a legend. Orazca is very much real.
 
-![Art by Yeong-Hao Han](https://media.wizards.com/2017/images/daily/c4rd4r7_np4wjWcNZI.jpg)
+![Art by Yeong-Hao Han](https://i.ormos.uk/8b/eb/8beba9f270b9dff985a98e00e5f82ee61c2af9d1474441d4160533c040384ff0.jpg)
 
 Art by [Yeong-Hao Han](https://web.archive.org/web/20180108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d)
 
@@ -128,17 +128,17 @@ You're all set! Now it's time to actually go and open up some of those cards!
 
 When you head into the Prerelease and sit down to play, you'll be handed this wonderful item! Check out the sweet deck box this time around:
 
-![](https://media.wizards.com/2017/images/daily/08ZLZVdqRw.png)
+![](https://i.ormos.uk/d4/69/d4693ce52ef62ebd0fbb1d5a3227b17a71ee6239c4dd4153cf451a98e8693492.png)
 
 Quite wonderful—a treasure befitting Orazca itself.
 
 You'll find a couple things inside. For example, this lovely spindown D20:
 
-![](https://media.wizards.com/2017/images/daily/S464tg2i70.png)
+![](https://i.ormos.uk/2e/81/2e812282854861ad7ceb6657d4ebc76046baf0e1ca96f421a624b3913f7e73d5.png)
 
 You can expect an insert telling you a little about what's going on in *Rivals of Ixalan*—and a little about building a Sealed deck, too:
 
-![](https://media.wizards.com/2017/images/daily/b0OjdUjnxE.png)
+![](https://i.ormos.uk/4e/cf/4ecf903136b8c03fac6778a54b914b0f0c06cef8ba82d574848f4e12cc1bbc72.png)
 
 But most importantly of everything inside your Prerelease pack are the six booster packs that will give you the cards you need to build your Sealed deck, plus your shiny bonus Prerelease card. (Which could be any rare or mythic rare in the set!)
 
@@ -168,13 +168,13 @@ One key aspect of *Rivals of Ixalan* is that it's a "[tribal](/en/articles/makin
 *   Pirates (appearing in blue, black, and red); and
 *   Vampires (appearing in white and black).
 
-![](http://media.wizards.com/2017/images/daily/PX9njJZPUZ.png)
+![](https://i.ormos.uk/a2/79/a2790689e4de0aef3134761db9acf04191d5bb84ea7d8c734f9d652c0942699d.png)
 
-![](http://media.wizards.com/2017/images/daily/CMK6gaWGqj.png)
+![](https://i.ormos.uk/e7/bc/e7bc157b3d688baa0a02ec4f8c6120846eea648b2edcf0d71128bc41fd5c297e.png)
 
-![](http://media.wizards.com/2017/images/daily/mMSi2WsdEz.png)
+![](https://i.ormos.uk/cc/70/cc70e775cb83069a379b285976e3cafbf924feba0929f81cfa87298e562f1484.png)
 
-![](http://media.wizards.com/2017/images/daily/MhluWh5KkR.png)
+![](https://i.ormos.uk/e3/f4/e3f4c1e7606b8097f5d63ae4ea64a8cfd2d4d3faa3d7d3cbf73971f0e9c81fde.png)
 
 If in doubt, you will probably be just fine picking a tribe to help narrow down your choices! If you pick one of the tribes that spans three colors, I'd recommend narrowing down to two of those three colors unless you have cards that help you fix your mana.
 
@@ -197,7 +197,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6-plus mana: 0–2
 
-![](http://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from a hard and fast rule, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

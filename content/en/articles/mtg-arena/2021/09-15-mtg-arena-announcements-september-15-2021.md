@@ -97,21 +97,21 @@ See how Innistrad has transformed by visiting the [*Innistrad: Midnight Hunt* Ca
 
 *   1,000 gems or 5,000 gold
 
-![Innistrad wolf and rising full moon sticker](https://media.wizards.com/2021/images/daily/dogeC55KfU2xgckf.gif)![Gisa waving hello wielding a zombie hand sticker](https://media.wizards.com/2021/images/daily/gisaZZeajwxpD6s5.gif)![Teferi miming no and yes sticker](https://media.wizards.com/2021/images/daily/tefeenCnM8grHkG.gif)
+![Innistrad wolf and rising full moon sticker](https://i.ormos.uk/5d/db/5ddb8ccec95add1a7e9c8fd9363f2df31049856e1eeca896d84a6d2dc34f6dda.gif)![Gisa waving hello wielding a zombie hand sticker](https://i.ormos.uk/2f/dd/2fdd6818550912ac75fd0ac2908ed1a4b31c3e7d920e1216b6c65cca8d90f383.gif)![Teferi miming no and yes sticker](https://i.ormos.uk/69/9d/699d6379094fd321c07b56b12d8aafccd476c7b794a35292b431bd431dd64c0e.gif)
 
 ## Eternal Night Basic Land Bundle
 
 *   5,000 gems or 25,000 gold
 *   10 eternal night basic lands
 
-![Eternal night basic lands bundle](https://media.wizards.com/2021/images/daily/2LZzk57FEgjF.png)
+![Eternal night basic lands bundle](https://i.ormos.uk/c9/7c/c97c994204b928e0d4d6c089e641b897d7ab432ef3fab2ae81388359775d368f.png)
 
 ## Borderless Dual Land Bundle
 
 *   1,000 gems or 5,000 gold
 *   5 card styles
 
-![Deserted Beach dual land borderless card treatment](https://media.wizards.com/2021/images/daily/B6cWwtBLrDKf.png)
+![Deserted Beach dual land borderless card treatment](https://i.ormos.uk/e5/64/e564c345a090487a1f215e78a82a84b47a01959b28f061b9fddd57afc93c8360.png)
 
 Plus, check the Store for more!
 

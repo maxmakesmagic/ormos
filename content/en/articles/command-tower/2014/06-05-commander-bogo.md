@@ -85,7 +85,7 @@ render_recovery:
 ---
 Everybody loves a good deal.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk22_302_cardart_moonlightbargin.jpg)
+![](https://i.ormos.uk/b2/4a/b24ad15c6a963438b2eac8f87a008d270f5e6d140e7857ed591c1eb46a82ebf2.jpg)
 
 [Moonlight Bargain](https://web.archive.org/web/20140605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlight+Bargain) | Art by [Nick Percival](https://web.archive.org/web/20140605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Nick+Percival%22%5D)
 
@@ -1112,14 +1112,14 @@ Join us next week when we go in under the cover of oversized power. See you then
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_FNM_Details_Static.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20140605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Journey%20into%20Nyx%22])
+[![](https://i.ormos.uk/97/eb/97ebda0c45ee9f996e8168a4e4902b70e55315abc6d813854da3c3d12796dd86.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](https://i.ormos.uk/32/26/32266bbc093d1cc740a7f607c97831b0fb81bbdd6604fd26bd6477f2f26f946d.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx) [![](https://i.ormos.uk/9c/76/9c7638e7097087dd50c04206f088f9857ed2652407b695de06fcf8f875c95b02.png)](https://web.archive.org/web/20140605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Journey%20into%20Nyx%22])
 
 
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
 
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

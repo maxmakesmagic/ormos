@@ -95,14 +95,14 @@ I was very pleased to see games firing off, and from what I observed the advanta
 
 As much as I love recounting games, this week is dedicated to you: the readers and responders of Serious Fun. I cast a net for questions, and these are the most interesting ones that came in.
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf156_01.jpg)
+> ![](https://i.ormos.uk/fe/16/fe16e1291bf2dbf5853300945b4237e5336a24a2378a66999c4ec8df8da91834.jpg)
 > 
 > [Comboranger](http://twitter.com/#!/comboranger/status/100388746146496512) "What's fun?"  
 >  Fun is something you find enjoyable, pleasant, and engaging. Easy.
 
 Did you mean what's fun *in **Magic***? That's a bit trickier.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_guildfest.jpg) 
+![](https://i.ormos.uk/60/f6/60f6fbeae428c2e25286897c5ac2bd03b9fb2df152a97535cd4f63382f9fbe2b.jpg)
 
   
 
@@ -118,7 +118,7 @@ That total experience cannot be described as anything less than fun. While it's 
 
 It's up to you to seek out those experiences. (And, of course, how others perceive fun to be will vary too. It's a really elusive idea to nail down!)
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf156_02.jpg)
+> ![](https://i.ormos.uk/1f/d7/1fd7a1a60f1a1f759615ebf62c3cb0f6e93c1031cd65f77cbd5a835472ce0122.jpg)
 > 
 > [CMDRDecks](http://twitter.com/#!/CMDRDecks/status/100580382759596032) If you could create your own format, what would it be?
 
@@ -130,7 +130,7 @@ However, if I could create another format there is one beast I'd like to tame:
 
 Well, not *the* Calvinball, but a **Magic** approximation thereof. [*Planechase*](https://web.archive.org/web/20130704094451/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase/productinfo) and [*Archenemy*](https://web.archive.org/web/20130721202513/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/archenemy/productinfo) have some of this rules-changing randomness built into them, but the rules are fixed and cyclical. You'll have the same, or relatively similar, games once you play with them enough. They're chaotic but with just enough comfort of familiarity.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_chaos.jpg) 
+![](https://i.ormos.uk/dd/61/dd61972abe77849984d104fd45506215f7e206c63def5b4f0adf54c63603e1a9.jpg)
 
   
 
@@ -140,7 +140,7 @@ There is, of course, a little matter of the rules of **Magic**. I really don't h
 
 So, uh, do you have any ideas?
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf156_03.jpg)
+> ![](https://i.ormos.uk/e8/4b/e84bf5d9aa7d8f328553c011390d3371db4e8d2d8d406526fd599e457d4387c2.jpg)
 > 
 > [seanFsmith](http://twitter.com/#!/seanFsmith/status/100903639140405248) I don't have a regular group, so I often sling decks against me. Is there a cool solitaire format I'm missing?
 
@@ -152,7 +152,7 @@ I'll be honest: it took me a little while to warm up to it. While I still prefer
 
 Thanks, **Magic Online**!
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf156_04.jpg)
+> ![](https://i.ormos.uk/31/2a/312a09541b0c49077c4ea583fb45fa00d7973f66bb02531cf3e1c15f4e6b0015.jpg)
 > 
 > [Absird](http://twitter.com/#!/Absird/status/101011729152094208) Is there a way to make Skullbriar fun? I've only been playing for a year, but my decks don't let my opponents have fun.
 
@@ -162,7 +162,7 @@ Answering those questions can help you better understand what changes could be m
 
 If you're sharing your thoughts, and soliciting for theirs, you'll have some of the information you need. Instead of asking me, I'm asking you to ask them!
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf156_05.jpg)
+> ![](https://i.ormos.uk/37/14/3714d8e4cd31bd23279eb459fbefd2e496a5883bc1a325c752cdf70acf3d8cb8.jpg)
 > 
 > [DanTack](http://twitter.com/#!/dantack/status/101012751677259777) Why is Skywinder Drake so good? XD
 
@@ -200,7 +200,7 @@ These are the ones I spend my time with, but I encourage you to look though [MTG
 
 [*Limited Resources*](http://mtgcast.com/?cat=52) – And speaking of Limited, the podcast with the most apropos title has to be this one. Dedicated exclusively to Draft and Sealed, this is where I turn when I'm hungry to hear about gaming with just booster packs.
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf156_07.jpg)
+> ![](https://i.ormos.uk/1e/7e/1e7e4570d4406b9f53a5b88175739b51e8fc2ecaa6077af78e9687c40e7328d2.jpg)
 > 
 > [kaokun](http://twitter.com/#!/kaokun/status/101016810563977216) What's your top 8 funnest (sic) cards in all of **Magic**?
 
@@ -208,7 +208,7 @@ The top eight cards I find the most fun in all of **Magic**, eh? You know, as mu
 
 Thanks for the awesome idea; your question will have its day soon!
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf156_08.jpg)
+> ![](https://i.ormos.uk/c3/50/c350c6fe73031091e3d8d095dec6b78d78f3f4cb13b4aad55abb33a10421ba68.jpg)
 > 
 > [treborj60](http://twitter.com/#!/treborj60/status/101019646676836352) How long did it take you from deciding to build a cube to actually having one to test out? Did you "goldfish" it first?
 

@@ -80,7 +80,7 @@ We hope you're as thrilled as we are at the opportunity to hear these strong voi
 
 * * *
 
-![Dominaria Map](https://media.wizards.com/2018/images/daily/7UiWFNy1SI_%208TtRE0aGpX.jpg)
+![Dominaria Map](https://i.ormos.uk/5e/13/5e1333e9f72191a768307477703a3cbfbe8a7bdab5ecee5ac97a38b581854a60.jpg)
 
 Dominaria Map
 
@@ -106,7 +106,7 @@ In a murmuring chorus, the group of disciples repeated obediently, "It was Belze
 
 Needle added, "This is *his* sword. Belzenlok, King of Urborg, Demonlord. I return it to him."
 
-![Art by Chris Rahn](https://media.wizards.com/2018/images/daily/c4rd4r7_iRMjR0j14m.jpg)
+![Art by Chris Rahn](https://i.ormos.uk/01/85/01855e7348521bbb8083eb6d2b3b5a19630033f1857b9af1f4cb86e5758aee43.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20180321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -124,7 +124,7 @@ Outside the ports, silvery fish flickered away through the sandy water, confused
 
 Jhoira adjusted the wheel more carefully and pointed, her finger almost touching the curved glass. "There, you see?" It seemed obvious to her; the long spine half-buried in the muck and waterweeds was too straight for any natural formation, at least in this bay. But then she knew that shape so well, it was like greeting an old friend.
 
-![Art by Brad Rigney](https://media.wizards.com/2018/images/daily/c4rd4r7_Z5ihYmWkuj.jpg)
+![Art by Brad Rigney](https://i.ormos.uk/17/9f/179f5db9ec2a6434b2bbfb6d1d553c40dbdd415b602bd4dc8d0618a4810222da.jpg)
 
 Art by [Brad Rigney](https://web.archive.org/web/20180321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Brad%20Rigney%22%5D)
 
@@ -222,7 +222,7 @@ Gideon scrambled for a persuasive argument, but pain scattered his thoughts. "Ni
 
 Chandra shouted, "Nissa!"
 
-![Art by Ryan Yee](https://media.wizards.com/2018/images/daily/c4rd4r7_k1l3N9wYgw.jpg)
+![Art by Ryan Yee](https://i.ormos.uk/41/f0/41f01fb75177c9d886dcbabbbe2183e7f77ec3f4fc16e8d4617003418d4f0bb0.jpg)
 
 Art by [Ryan Yee](https://web.archive.org/web/20180321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 
@@ -276,7 +276,7 @@ At least the town wasn't as deserted as it had first seemed. Some of the stone b
 
 Ahead over the rooftops, the stone curve of an ancient Thran ruin loomed out of the mist, the smooth sides dark with moss. It was shaped like an ax blade, as if a giant had driven it into the earth and left it there. That at least was a familiar sight, something that hadn't changed in all the decades she had been gone.
 
-![Art by Titus Lunter](https://media.wizards.com/2018/images/daily/c4rd4r7_mw7wZxPup7.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/c6/57/c6571ac8f5e3fe761f984013d628670e2a8919e65f3a80ae253cbba562f1df15.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20180321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -326,7 +326,7 @@ Flicking through the packets, on impulse Liliana asked her, "Does anyone here re
 
 The girl paused to consider. "There's ghost stories about the old ruined manor in the morass, about the undead son and the evil daughter who fled—"
 
-![Dark Dabbling](https://media.wizards.com/2018/images/daily/cardart_ORI_Dark-Dabbling.jpg)
+![Dark Dabbling](https://i.ormos.uk/09/c4/09c42ae9108da86686bcd6ced3e567a9d0f5eef9d6f1b3fcc6fad49b83a0fdcf.jpg)
 
 [Dark Dabbling](https://web.archive.org/web/20180321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Dabbling) | Art by [Bastien L. Deharme](https://web.archive.org/web/20180321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Bastien+L.+Deharme%22%5d)
 
@@ -390,7 +390,7 @@ The attackers wore black armor with spikes and sharp points, as unlike the Benal
 
 Gideon suddenly tumbled out of the shadows near the inn. He rolled to his feet then staggered, still clearly weakened by his wounds. He wore no armor and blood stained his bandages and clothing, but he swung a borrowed sword as a knight on horseback bore down on him. The knight wore heavy black armor studded with sharp spikes and was mounted atop a large armored horse. No, as the creature tossed its head Liliana spotted the rotting flesh and white bone through the gaps in its armor, the pits of darkness where its eyes should be. The knight wore no helmet and his head was covered with pale shrunken flesh, his hair a rotting white mane.
 
-![Art by Even Amundsen](https://media.wizards.com/2018/images/daily/c4rd4r7_DOdzhKdMBh.jpg)
+![Art by Even Amundsen](https://i.ormos.uk/29/8e/298ed4800a0fe2e18c2b79896f13691aecb73379d84f8ffa0894001e31884d04.jpg)
 
 Art by [Even Amundsen](https://web.archive.org/web/20180321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Even+Amundsen%22%5d)
 
@@ -410,7 +410,7 @@ Liliana froze, her heart pounding. Then her lips curled in contempt. It was a tr
 
 An image of the lich's face burned before her. The face was Josu's.
 
-![Art by Tyler Jacobson](https://media.wizards.com/2018/images/daily/c4rd4r7_5yWdpy5mk4.jpg)
+![Art by Tyler Jacobson](https://i.ormos.uk/31/dc/31dca4f74d6695021be6f5b0520d6bb24e66a5b3aba7ac11d15d83d593c683b5.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20180321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Tyler+Jacobson%22%5d)
 

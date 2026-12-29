@@ -62,15 +62,15 @@ render_recovery: []
 ---
 *The Lost Caverns of Ixalan*, our final Standard-legal release for 2023, is coming November 17!
 
-![](https://media.wizards.com/2023/images/daily/1920x1080%20LCI%20Hulking%20Raptor.png)
+![](https://i.ormos.uk/4f/9e/4f9eddb57527eb60621c4b710eb19f3b141856a0ec8ce7e4f86ac9e886c775de.png)
 
 Art by: [Nestor Ossandon Leal](https://web.archive.org/web/20230811000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nestor%20Ossandon%20Leal%22])
 
-![](https://media.wizards.com/2023/images/daily/1920x1080%20LCI%20The%20Core.png)
+![](https://i.ormos.uk/21/f7/21f7e9d6d03a9c50b53b33200052d1d8e7859c04110694ba4701fbfb7e103688.png)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20230811000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Piotr%20Dura%22])
 
-![](https://media.wizards.com/2023/images/daily/1920x1080%20LCI%20Victor%20Adame%20Minguez.png)
+![](https://i.ormos.uk/69/f2/69f2c1f0adbc222f4f0e6d14a79aa127b09ef46a7d4f0875944349cf2647892b.png)
 
 Art by: [Victor Adame Minguez](https://web.archive.org/web/20230811000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Victor%20Adame%20Minguez%22])
 

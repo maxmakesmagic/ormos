@@ -61,7 +61,7 @@ render_recovery:
 ---
 Petr Sochůrek from the Czech Republic had ended the 2015–2016 season at Platinum, the highest level in the Pro Players Club. The new season was still young but already Sochůrek had finished in the finals of Grand Prix Rimini and in the Top 4 at Grand Prix Kyoto. In fact, no one had earned as many Pro Points at the Grand Prix level in the season so far as he did.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_soch_1.jpg)
+![](https://i.ormos.uk/e4/74/e474b53b572651696f0c5eda10a1f45819ca255cf4d994453fc1dbf982a61c7d.jpg)
 
 To continue this streak, Sochůrek now needed to build a strong deck from the cards in his six boosters. With each pack he opened, he very carefully, very slowly peaked at and revealed the rare card. [Madcap Experiment](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Madcap+Experiment) he didn't like, [Dubious Challenge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dubious+Challenge) was met with a sad face, [Chandra, Torch of Defiance](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) was cause for celebration, [Master Trinketeer](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Trinketeer) and [Midnight Oil](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Oil) got a nod of approval, and [Aethersquall Ancient](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersquall+Ancient) completed the lineup and made for an overall quite happy Sochůrek.
 
@@ -75,7 +75,7 @@ Just to make sure he wasn't missing anything Sochůrek laid out the red-white de
 
 Back to white-black. Further fine tuning led to the removal of [Prakhata Pillar-Bug](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prakhata+Pillar-Bug). Then Sochůrek agonized over the choice of [Inventor's Goggles](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventor%27s+Goggles) versus [Fortuitous Find](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortuitous+Find).
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_soch_2.jpg)
+![](https://i.ormos.uk/3a/b1/3ab1a75a88dfa2be21d3aa778c1ad52e89b12e80d4fbdc14f20979e420de0576.jpg)
 
 "I have something like five Artificers, but there might come a point where I have a useless Vehicle around and then topdeck this. And in a way [Fortuitous Find](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortuitous+Find) is an artifact too," said Sochůrek, referring to a bunch of cards in his deck that want to have an artifact around.
 
@@ -83,7 +83,7 @@ The final product looked great, but Sochůrek wasn't entirely pleased …
 
 "The deck looks a little underpowered to me. It doesn't have great bombs or great removal, just solid cards. I was hoping for something better, but I guess it's fine. I hope I can steal some games with [Renegade Freighter](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Freighter)," said Sochůrek and grinned. "That card's insane."
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_soch_3.jpg)
+![](https://i.ormos.uk/10/09/1009ab2916c430378688184bdd9c6e9cf805c468af5688417ec1f1775349fcdc.jpg)
 
 <section class="archive-deck" data-deck id="_petr_sochreks_sealed_deck">
 <h2>(23) Petr Sochůrek's Sealed Deck</h2>

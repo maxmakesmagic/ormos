@@ -141,7 +141,7 @@ Looking for something else to play this weekend, Kory ended up settling on a dec
 
 Once a soft lock has been established, Kory then leans on two sets of cards to push through for a win.
 
-![](http://media.wizards.com/2015/events/gpsea15/gpsea15_dt_kory.jpg)  
+![](https://i.ormos.uk/dd/f7/ddf745e36ab4e7305a3901e2b6e7494483cea93c51bc8896e59adb89ac0aa218.jpg)\
 *Jacob Kory with his key cards in display of importance: the lock pieces at the top, the win conditions in the middle, and his Planeswalkers at the bottom.*
 
 The first set is what Kory notes as the win conditions. This starts with the most critical of those, [Goblin Rabblemaster](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). "In a matter of three turns, you're able to deal 16 damage," Kory noted. The first turn with Rabblemaster involves a point of damage from a token. On the next turn, that damage becomes six with two tokens and an attacking Rabblemaster (7 total). The next turn, that becomes 9 from three attacking 1/1s and a 6/2 Rabblemaster (making the total 16, often enough to wrap up a game).

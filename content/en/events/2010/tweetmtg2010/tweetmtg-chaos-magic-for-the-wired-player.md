@@ -50,7 +50,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-![](http://media.wizards.com/images/magic/tcg/resources/tweetmtg_header.jpg)
+![](https://i.ormos.uk/27/bb/27bb1b3e588eab974f290ff9d521c58b669c86bb2a91c45b06d91cfad972aaaf.jpg)
 
 On July 31-August 1, add a new kind of pandemonium to your multiplayer **Magic** game. Simply follow [TweetMTG](http://twitter.com/TweetMTG) on Twitter or watch the feed right here and get ready for the Multiverse to unfold in ways you've never seen before.
 

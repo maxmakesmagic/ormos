@@ -67,7 +67,7 @@ Javier Dominguez, Matt Nass, Allen Wu, Shahar Shenhar, and Seth Manfield all cra
 
 # Allen Wu
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-wu.jpg)
+![](https://i.ormos.uk/97/3e/973e63f311ee7b6ac44d190b22f772f7e8b08fe1bdb1ff915ab2cf21fddf4935.jpg)
 
 Allen Wu, Pro Tour 25th Anniversary Champion, was reluctant to call his deck a "3-0 deck" after he drafted it, but then again so is everybody. Joking about it, Wu said, "Well, I drafted a 3-0 deck yesterday, I just 1-2ed with it."
 
@@ -79,7 +79,7 @@ When I asked how he felt going into the last Standard rounds, he gave the most *
 
 # Shahar Shenhar
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-shenhar.jpg)
+![](https://i.ormos.uk/91/f8/91f85393be6379c25cc7257cc0e303444391a8e78ee783e4a011956a639c019d.jpg)
 
 Back-to-back World Champion Shahar Shenhar was the next player I found. He hadn't been feeling the best about the Draft rounds going into them. Luis Salvatto was passing to him in the draft, "And he was in blue-red, my favorite archetype." Though Shenhar started with some early cards in the deck, he quickly abandoned ship. "I couldn't even try to force it; there were no cards to force!"
 
@@ -91,7 +91,7 @@ Unlike Wu, after 3-0ing Shenhar is feeling good going into the home stretch. "It
 
 # Seth Manfield
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-manfield.jpg)
+![](https://i.ormos.uk/2c/df/2cdfd7ceb6f21b764a26f7714a5fba9ff805b47776e1b8905de8ad4706dd7b25.jpg)
 
 "I had a green-white deck with medium creatures with weird casting costs." That about summed up how former World Champion (and newly Hall-of-Fame-elect!) Seth Manfield felt about the 3-0 deck he'd just finished with. But he wasn't down on the deck once he took in the context. After a while he realized, "It wasn't just me," and that everyone had slightly de-powered decks.
 
@@ -103,7 +103,7 @@ Manfield did speak a bit on how excited he is for his Player of the Year playoff
 
 # Javier Dominguez
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-dominguez.jpg)
+![](https://i.ormos.uk/88/ae/88aef234fe2cf97fa026442fc5bb00de0fcbe2200c3efbedcd9d7b3f24cb6e37.jpg)
 
 For former Worlds Top 4 competitor Javier Dominguez, his 3-0 draft showed him that there was still more about *Dominaria* Limited—even though the format came and went. Despite knowing *Dominaria* inside and out, he still ended up drafting a deck he'd basically never played before, which made him really nervous.
 
@@ -121,7 +121,7 @@ Dominguez's nuanced view on where he's found himself (spoiler alert: when I fina
 
 # Matt Nass (kind of)
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-nass.jpg)
+![](https://i.ormos.uk/39/ff/39ff9784cf085edb54a42d759b0ffd4551f2804cb6f83506b6a41f56e792f620.jpg)
 
 And if there are some weird areas of the game to be had, you can bet Matt Nass will be there. A man known for playing [Nyxborn Rollicker](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Rollicker) in a Constructed tournament, Nass will explore whatever arena he needs to find fulfillment, and his last draft was no exception.
 

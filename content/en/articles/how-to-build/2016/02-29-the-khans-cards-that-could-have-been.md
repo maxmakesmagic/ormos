@@ -81,7 +81,7 @@ What makes *Khans* and *Fate* stand out is how quickly we're about to bid them f
 
 You know, like [Siege Rhino](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). And fetch lands. And [Siege Rhino](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). And [Mantis Rider](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider). And [Siege Rhino](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). And [Ugin, the Spirit Dragon](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon). And [Siege Rhino](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).
 
-![](http://media.wizards.com/2016/images/daily/cardart_KTK_Siege-Rhino.jpg)
+![](https://i.ormos.uk/1d/02/1d02e912ee7c651716386ebc2f256e7de2013ca8777622703b8084692a5ec5f8.jpg)
 
 [Siege Rhino](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) | Art by [Volkan Baga](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Volkan+Baga%22%5d)
 
@@ -180,7 +180,7 @@ Crimin wasn't alone in his pursuit of a powerful [See the Unwritten](https://web
 
 "The card reminded me of a cross between [Summoning Trap](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap) and [Tooth and Nail](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), both of which were extremely powerful cards when placed in the right home," Woods said.
 
-![](http://media.wizards.com/2016/images/daily/HB20160229_family.png)
+![](https://i.ormos.uk/4f/7d/4f7d0b09f7e22801f4c6acb87e89f267ffde34ec6ff638d07faad9ef55e5aad7.png)
 
 *Can you see the resemblance?* 
 
@@ -300,7 +300,7 @@ Chasing dreams wasn't limited to Constructed. Powerful cards beckon in drafts, a
 
 "I drafted the ever-loving heck out of *Khans of Tarkir* (it's in my Top 5 of all time), and even then there were some stones left unturned," he said. "The card that always eluded me was [Empty the Pits](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Pits). You see this insane instant that costs XXBBBB but has delve, and your brain just starts churning on how to make maximum [Zombie](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie) tokens. Add to that the fact that it's a mythic rare, so you know you won't get a chance to draft it too often, and you've got something to chase after."
 
-![](http://media.wizards.com/2016/images/daily/cardart_KTK_Empty-the-Pits.jpg)
+![](https://i.ormos.uk/4a/62/4a62c38130676a001962fe235757d3da9e00dbbfabd32524345f388cef2baad9.jpg)
 
 [Empty the Pits](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Pits) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20160229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Alexander+Lee%22%5d)
 

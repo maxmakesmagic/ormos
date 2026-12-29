@@ -61,7 +61,7 @@ archive_source:
   sha256: 5f9476f502e8c293fd239ddf7151d0d713b73e7ad1dfa4d461458bd71f66b124
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/FEAT20150805_Extra-Life-White2.png)
+![](https://i.ormos.uk/46/65/4665fbd1576f4f71fcfdffa3b98286d334cb32527dfee94783e5f4ef86555c09.jpg)
 
 *Magic: The Gathering* is participating in the inaugural [Extra Life Tabletop Apreciation Weekend](http://extra-life.org/tabletopweekend)! As usual, *Dungeons & Dragons* did it first. They're like the Simpsons that way. Every year, the *D&D* team runs a sweet 24-hour Extra Life livestream hosted by Greg Bilsland, resulting in tens of thousands of charity dollars benefitting the [Children's Miracle Network](http://give.childrensmiraclenetworkhospitals.org/).
 

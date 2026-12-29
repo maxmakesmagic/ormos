@@ -60,7 +60,7 @@ So Shaheen branched out—at the Pro Tours that year he played Mono-Red, Zombies
 
 So now, armed with the knowledge that other decks are stupid, Soorani 2.0 is back with a vengeance. Control is king and there's nothing you can say to make him change his mind.
 
-![](https://media.wizards.com/2017/events/gpatl17/Soorani-Portrait.jpg)
+![](https://i.ormos.uk/46/fd/46fd6f7e91e256f43dcc6835a00fb6cc1a30dd87c9c6a8ccda15be682df0c3b2.jpg)
 
 This weekend he brought Grixis Control—the same deck he played at the Pro Tour last weekend. Despite *no one* else in the room even considering the deck, Soorani went 8-1 like it wasn't a thing at all. And though often, even if Soorani does well with a control deck, no one else should try to follow in his path, Soorani thinks now is different. 
 
@@ -68,7 +68,7 @@ This weekend he brought Grixis Control—the same deck he played at the Pro Tour
 
 And that's Soorani 2.0's mantra—live true to you. At the last Pro Tour, he met Guillaume Matignon, another control master. He said, "Hey, aren't you Shaheen Soorani?" Soorani relayed that he said he was "one of them," a compliment that really meant something to that old salt.
 
-![](https://media.wizards.com/2017/events/gpatl17/Soorani.jpg)
+![](https://i.ormos.uk/76/45/76452512d4fa21167e6db5eccbd6450d7e5ef9e3d03401a56f567acd3a2f415c.jpg)
 
 "I blame Sigrist for \[last year\]," he said, "And that's not happening again."
 
@@ -84,7 +84,7 @@ Sporting one—count it, one—copy of [Hazoret the Fervent](https://web.archive
 
 It was reminiscent of his Grand Prix Memphis run a few years back. At the time Red-White was a dying archetype, but Stark single-handedly revived it by changing what the deck did out of the sideboard, going bigger in places that red is unlikely to grow.
 
-![](https://media.wizards.com/2017/events/gpatl17/Ben-Stark.jpg)
+![](https://i.ormos.uk/2f/b7/2fb7251a05c7cf625e08a932d8f1a964172da272545abcfc1d2c8276f9105628.jpg)
 
 Stark said not to reveal too much of his tech before Day Two, as he says that's part of why it has been performing so well. But after a great performance on the first day, we'll get to see more of the innovative deck tomorrow.
 
@@ -94,13 +94,13 @@ Aaron Leigh was nervous when he got to the Feature Match area Round 6. "It's my 
 
 The Kissimmee, Florida native shuffled up, and when asked if there was anything he wanted the stream to know about him, he said, "Yes," he said with declaration. "Autistic people can be just as good at anything as people without autism; everyone should know that and try their best." And boy was he right.
 
-![](https://media.wizards.com/2017/events/gpatl17/Aaron-playing.jpg)
+![](https://i.ormos.uk/6e/30/6e309d1421e5b4d0ff7ef98b73d296fdfd83649aa9fe9af1d6c89ab50af8596b.jpg)
 
 After a three games with his Ramunap Red deck, he took down Friedman hard, and shook his hand. "I won!" he exclaimed. Not only was this his first feature-match win, it was his first feature match, his first Grand Prix, and his first time outside of his home state.
 
 "My friends said that I always Top 8 FNM, so I should come with them \[to Atlanta\]," he explained. So he did. He thought this weekend would be a fun diversion, but it was turning out to be so much more. "I just started playing again this season. Even though I Top 8 FNM all the time, I couldn't even get enough Planeswalker Points for a bye yet." So he battled it out from Round 1. At 5-1, he was doing better than all the friends who made the trip with him.
 
-![](https://media.wizards.com/2017/events/gpatl17/Aaron-with-friends.jpg)
+![](https://i.ormos.uk/a1/40/a140c509f84b12b93687df3d13418fe19af9b00e3589f58a4704df7ce02e8b94.jpg)
 
 Though Aaron came back to the game recently, he started all the way back in *Kamigawa* when he was seven years old, when his father taught him. "He used to play all the time back in the Navy," Aaron said of his father, and he and Aaron bonded over the game, going often to local Florida events. 
 
@@ -110,7 +110,7 @@ Since that time he became a game vore—devouring whatever game he can get his h
 
 Aaron was having the time of his life. And he could use a good time this weekend. "Things have been stressful at home," he said. His brother is currently battling cancer—another close family member he used to play the game with—but who struggles now to find the strength to play. "I hoped this weekend would get my mind off things and to enjoy myself," and by the looks of it, he really was.
 
-![](https://media.wizards.com/2017/events/gpatl17/Aaron-Portrait.jpg)
+![](https://i.ormos.uk/63/49/6349df7d93f097394753d8e213b146477364ed7cde327934c44e6df336fc09a7.jpg)
 
 Even though he admitted that feature match added to the stress he already works to contain, after the win he was feeling great, and started setting new goals for the weekend. "One Pro Point," he said. "I know it's small, but it's just a start; that's all it needs to be." Not a bad goal at all for your first Grand Prix ever.
 
@@ -124,7 +124,7 @@ Though Aaron lost Round 9, his win-and-in for Day Two, I doubt his spirits were 
 
 *Marlon Garcia* 
 
-![](https://media.wizards.com/2017/events/gpatl17/9-0-Marlon-Garcia.jpg)
+![](https://i.ormos.uk/8f/4a/8f4a837cb65ba3953858aa5d6bcdf7faf3cf384bf9f2bdfb884108460422f1ea.jpg)
 
 Marlon Garcia's path here was quite circuitous. He's from Venuzuela, but lives in Panama. He came to New York City for the marathon last week, then visited his family in Miami, the finally diverged back northward to come to this Grand Prix. "So here I am!" he said.
 
@@ -136,7 +136,7 @@ Garcia shrugged about his success with Temur Energy, saying, "If you can't beat 
 
 *Justin Rios* 
 
-![](https://media.wizards.com/2017/events/gpatl17/9-0-Justin-Rios.jpg)
+![](https://i.ormos.uk/1c/0f/1c0f4c9676eb293510f2a1b84eb0d822e5827fb02816619f15adae0e1e9d60ad.jpg)
 
 Justin Rios is a south Floridian player from Miami. He's been playing since *Return to Ravnica*. He's been to one Pro Tour so far, *Eldritch Moon* in Sydney, "and I cashed," he said. 
 
@@ -146,7 +146,7 @@ He's hoping to represent them well into the Top 8 tomorrow, and keep Pro-PlayGam
 
 *Trevor Coulombe* 
 
-![](https://media.wizards.com/2017/events/gpatl17/9-0-Trevor-Coulombe.jpg)
+![](https://i.ormos.uk/4e/df/4edf2eeb9b9a7c32b30df5f33d0b07458114e7899f0a51cdfdd762bc72d34f35.jpg)
 
 Trevor Coulombe hails from Farmington, Maine. He started traveling for *Magic* only in the last year or so. "I've been playing for a long time, but got serious pretty recently," he said. 
 
@@ -160,7 +160,7 @@ He shrugged and said, "It's not fun to play a friend, especially when you're und
 
 *Petr Sochurek* 
 
-![](https://media.wizards.com/2017/events/gpatl17/9-0-Petr-Sochurek.jpg)
+![](https://i.ormos.uk/53/1d/531d97041de3da5c21d18669d95a5cf5eaae13ea832aeffa497f3bb6a2db1d66.jpg)
 
 Last up was Czech Republic's wunderkind, Petr Sochurek. Fresh off the Pro Tour, Sochurek is just doubling down on what he already knows about the format, and was more than happy to wipe the floor with whoever got in his way.
 
@@ -170,6 +170,6 @@ He said it's definitely been his all-star. "If there weren't any Sultai \[Energy
 
 We'll see if [Hour of Devastation](https://web.archive.org/web/20171112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation) actually is the pseudo-mirror breaker tomorrow, when he's playing for the Top 8.
 
-![](https://media.wizards.com/2017/events/gpatl17/GP-ATL17_-Group.jpg)
+![](https://i.ormos.uk/68/2f/682f1a010b0883dcb5591751ba01955b6d6408e4b2fd6246e98b1c42021be321.jpg)
 
 That was the day here in Atlanta! And they'll be plenty more tomorrow.

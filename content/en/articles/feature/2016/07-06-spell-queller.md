@@ -71,11 +71,11 @@ render_recovery: []
 ---
 Spirits are a tribe in Standard looking for just a few extra cards to become a major force. We've gotten a good start with Spirits:
 
-![](http://media.wizards.com/2016/images/daily/CP20160706_Spirits.png)
+![](https://i.ormos.uk/6d/cd/6dcd1fe81b7d6206b2c2d0653914e01885ed591f59ace89f16ab67e69a40f899.png)
 
 Plus some synergistic support cards that reinforce the theme or work well with Spirit traits:
 
-![](http://media.wizards.com/2016/images/daily/CP20160706_Spells.png)
+![](https://i.ormos.uk/2e/b2/2eb2b72ffd18cb4e5b3cd05c5401b5fb7a906fefc6fa31f3534cf205bbab2783.png)
 
 But we still have some gaps. We need either a payoff for playing a bunch of Spirits or a critical mass of good effects. Spirits in Standard offer us:
 
@@ -119,13 +119,13 @@ Spell Queller is no doubt a strong card, but it has some definite weaknesses. It
 
 Tempo cards like the Queller are at their most powerful when opponents are utilizing all their mana for a single strong spell. When your opponent spends all four of their mana to cast [Gideon, Ally of Zendikar](https://web.archive.org/web/20160706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), spending three to exile it forces them to waste the whole turn.
 
-![](http://media.wizards.com/2016/images/daily/CP20160706_Under.png)
+![](https://i.ormos.uk/0a/3b/0a3babc63c51799fb99c04a60f7344054ec8daafaa20cd629df3cd8df8911b4b.png)
 
 But when the opponent casts two spells that turn, the Spirit loses power. Decks that cast multiple spells in the early turns run under Spell Queller.
 
 You can also run *over* the Spell Queller. You know what its text is against the following spells?
 
-![](http://media.wizards.com/2016/images/daily/CP20160706_Over.png)
+![](https://i.ormos.uk/7d/94/7d94b2222606f26bd5841b9bba8f5e7f1f973a2ed77fe0744507e758e4a01644.png)
 
 Against any spell with converted mana cost 5 or higher, the Spell Queller's text is mostly blank. Survive the early onslaught and you can go big enough to turn the Spell Queller into a "vanilla" Spirit (but it will still have flash, which is never a bad thing).
 

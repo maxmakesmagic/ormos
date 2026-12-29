@@ -74,7 +74,7 @@ Maybe a sack has fallen off his back and split open, and coins spill out onto th
 
 Take a look:
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1435_greymerchantofasphodel.jpg)
+![](https://i.ormos.uk/f4/19/f4190835d337147d71aea01f082efe0b44ba58e4207918374bc78a839ce48a59.jpg)
 
 [Gray Merchant of Asphodel](https://web.archive.org/web/20150326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) | Art by [Robbie Trevino](https://web.archive.org/web/20150326000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Robbie+Trevino%22%5D)
 
@@ -89,7 +89,7 @@ She should feel disconnected from the children and they from her, they simply bl
 
 Creepy.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1435_forlornpseudama.jpg)
+![](https://i.ormos.uk/b1/67/b167a22fd8b79b93bcc8e51c2ce83d514d59bb93e221a1156e48d5232d555cae.jpg)
 
 [Forlorn Pseudamma](https://web.archive.org/web/20150326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forlorn+Pseudamma) | Art by [Winona Nelson](https://web.archive.org/web/20150326000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Winona+Nelson%22%5D)
 

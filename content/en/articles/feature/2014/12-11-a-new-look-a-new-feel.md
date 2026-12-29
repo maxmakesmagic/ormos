@@ -70,7 +70,7 @@ render_recovery:
 ---
 As you no doubt have noticed, the *Magic* site has a new look and feel today. We're very excited to launch this! Today's look and feel is a fairly stark contrast to the previous site.
 
-![](http://media.wizards.com/2014/images/daily/MX_Home.png)
+![](https://i.ormos.uk/c1/33/c133ce697d7c8ae2860c819e209034e19cce7c4e53362f460626b9a8f5d73eab.png)
 
 We're very excited with this new look and the new functionality it brings with it. A few of the other improvements with today's launch:
 
@@ -93,7 +93,7 @@ We also have the ability to provide RSS by language as well!
 
 Speaking of DailyMTG.com, this design also brings with it a completely new layout for the article sections of the website. Now readers get a grid layout, which is both easier to parse and better looking.
 
-![](http://media.wizards.com/2014/images/daily/MX_Articles.png)
+![](https://i.ormos.uk/e6/3a/e63a6c5fd4b0f90401a4786bf9c5e386e1e56b0ee71fa587ff984c8fae96055f.png)
 
 # Search
 

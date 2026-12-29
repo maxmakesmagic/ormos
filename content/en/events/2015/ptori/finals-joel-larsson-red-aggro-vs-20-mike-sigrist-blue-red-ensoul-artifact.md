@@ -67,7 +67,7 @@ There was no doubt that the two pros had the best decks of the tournament. Of al
 
 "Just another game of *Magic*," Sigrist opined as the two shuffled before the opener in the best-of-five series. "No big deal." 
 
-![](http://media.wizards.com/2015/events/ptori/ptori_f_larsson_sigrist.jpg)  
+![](https://i.ormos.uk/df/17/df17658252b1606970278b29e79cdf3f1b6751f321e0b68ab494b656b49d6ec7.jpg)\
 *Mike Sigrist has won just about everything he could in this tournament, except for the Pro Tour trophy. Joel Larsson was dead set on preventing that, as he did not want to repeat his finals loss from Pro Tour* Gatecrash*.* 
 
 Sorry, Mike. We don't believe you.
@@ -80,7 +80,7 @@ Unfortunately for Sigrist, his deck didn't cooperate, and Larsson took a lightni
 
 It was Larsson's turn to go slow in the second game, as he played just one Mountain and 1-drops for the first few turns of the game. [Hangarback Walker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and a pair of [Chief of the Foundry](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Foundry) began the beatdown for Sigrist, and a [Phyrexian Revoker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Revoker) joined up to slam the door on Larsson even after he found his lands and tried to fight back.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_f_sigrist.jpg)  
+![](https://i.ormos.uk/d0/91/d091764aad78688d2b422139e09d6e03e926e13d16d8ee13702d6230a10688ff.jpg)\
 *Sigrist has demonstrated precisely why he earned the Player of the Year title all weekend.* 
 
 With things tied up, it was Larsson's turn to again play first, and he made the most of the opportunity. [Monastery Swiftspear](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) began the attacks early, while [Eidolon of the Great Revel](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) followed. Meanwhile Sigrist had a strong start of his own with [Ghostfire Blade](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) and [Ornithopter](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter). The Blade was a fearsome Equipment in Sigrist's deck, but it turned out to be an even better attacker on its own once it was given a soul with [Ensoul Artifact](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact).
@@ -89,7 +89,7 @@ The 5/5 attacker put Larsson on the back foot, and he was forced to take damage 
 
 "I hope this isn't déjà vu," observed Larsson, who also won the first game in the finals of Pro Tour *Gatecrash* before losing three straight. 
 
-![](http://media.wizards.com/2015/events/ptori/ptori_f_larsson.jpg)  
+![](https://i.ormos.uk/e4/24/e424492126bc552dd6e675af1051f66a1c2594e337fb7fec769dd6454de4e036.jpg)\
 *Larsson locked up his World Magic Cup captaincy. He locked up Platinum. Now, he was just one match away from a Pro Tour title and a seat in the World Championship.* 
 
 He needn't worry, as a string of mulligans left Sigrist just short on gas after knocking Larsson down to 10 life. [Ensoul Artifact](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) made an appearance and gave Sigrist an unkillable attacker, but Larsson had enough creatures to continue to block it while also lobbing burn spells across the table. A few attack steps and an [Exquisite Firecraft](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exquisite+Firecraft) later and the pair were off into the decider.
@@ -108,7 +108,7 @@ It was Larsson who found it first, playing a pair of creatures and knocking hims
 
 You wouldn't expect anything else from the Player of the Year. But it was Larsson who was the player of the weekend, and he is your Pro Tour *Magic Origins* champion. 
 
-![](http://media.wizards.com/2015/events/ptori/ptori_larsson_trophy.jpg)  
+![](https://i.ormos.uk/9b/cf/9bcf431c95d7a70a33d9fad4293587170ad2dabba93f492046a80e91ff011e7f.jpg)\
  ***Joel Larsson defeats Mike Sigrist 3-2, becoming the Pro Tour* Magic Origins *champion!*** 
 
 <section class="archive-deck" data-deck id="joel_larssons_red_aggro_-_pro_tour_magic_origins">

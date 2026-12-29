@@ -84,7 +84,7 @@ He flinched. "That will put two divisions of our most exhausted troops against t
 
 He scanned the horizon. "I don't know, sir. A field. Stones. Some ruins."
 
-![](http://media.wizards.com/2014/images/daily/cardart_buriedruin.jpg)
+![](https://i.ormos.uk/37/6a/376abd5c8b0db67aafbeae28e1cfb237259690b5de4cf64f7dc45665b68c5d60.jpg)
 
 [Buried Ruin](https://web.archive.org/web/20141106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Ruin) | Art by [Franz Vohwinkel](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Franz+Vohwinkel%22%5d)
 
@@ -162,7 +162,7 @@ I stepped into a back stance and leveled the tip of my greatsword at him.
 
 The greatsword is an easily misunderstood weapon. A novice feels the heft and striking power of the weapon, and concludes that it rewards pure force. Nothing could be further from the truth. It is an indescribably complex tool, a lever and a thrusting wedge, and especially against a brute like Raximar, not a big metal club to be swung around as hard as you can.
 
-![](http://media.wizards.com/2014/images/daily/cardart_greatsword.jpg)
+![](https://i.ormos.uk/fe/2d/fe2d097eb44c45a19382ca5f7932c43c93704540db5c36899917315fa11ecabd.jpg)
 
 [Greatsword](https://web.archive.org/web/20141106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greatsword) | Art by [Nic Klein](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Nic+Klein%22%5d)
 
@@ -196,7 +196,7 @@ It took me some time to clear a collapsed tunnel, but on the other side was a sm
 
 Without my reference materials, the inscriptions took some time to decipher, but the crux of it was simple enough. Two pedestals, each with a large obsidian bowl. You fill each bowl with blood, and you place one hand in each. From there, the chamber would do the rest. And I just happened to have two lives with me to fill the bowls.
 
-![](http://media.wizards.com/2014/images/daily/cardart_covenantofblood.jpg)
+![](https://i.ormos.uk/53/37/533763312468164cccd4fca12bce189d9e2dcf53d319fcb3e34d44977e9cce1b.jpg)
 
 [Covenant of Blood](https://web.archive.org/web/20141106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covenant+of+Blood) | Art by [Seb McKinnon](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Seb%20McKinnon%22%5d)
 
@@ -230,7 +230,7 @@ I smiled. "Here sits Ob Nixilis, sole survivor of a world that only knew war, is
 
 I took a swig, and looked around. I was completely alone.
 
-![](http://media.wizards.com/2014/images/daily/518353_cardart.jpg)
+![](https://i.ormos.uk/ad/6f/ad6f7f7c132146542d605aed72fe69550f0855bcd0b3f8fa07bdfa9a649accfa.jpg)
 
 Ob Nixilis of the Black Oath | Art by [Daarken](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 

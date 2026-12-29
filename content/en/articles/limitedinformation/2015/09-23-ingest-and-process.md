@@ -93,7 +93,7 @@ To that end we have to look at the creatures with ingest, as well as any other c
 
 Here is a pile of examples:
 
-![](http://media.wizards.com/2015/images/daily/Eight-Exile-Cards.png)
+![](https://i.ormos.uk/20/66/2066d8a00e2a57c7cf661a888ace5a29336442b6ebabc2dafe0d5623eba546ec.png)
 
 We have a broad sampling of different ways to get some processing fodder online. It seems like the most consistent way to get this chain going is by using creatures with ingest. Ideally, these are on the low end of the mana spectrum so that you can have the exiled cards all ready to go when you want to cast your payoff Processor.
 

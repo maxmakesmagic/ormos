@@ -129,7 +129,7 @@ You can also keep track of cards in the set by returning to the [*Dominaria Unit
 
 # Qualifier Play-In Best-of-Three This Friday, August 19!
 
-![](https://media.wizards.com/2022/images/daily/logo_play-in_blue_850.jpg)
+![](https://i.ormos.uk/5e/66/5e66ba6682cb77805d42837d4b53325549fde6f6f80d46cbdbd6903d007790de.jpg)
 
 Want to get into the August Qualifier Weekend so you can play your way into Arena Championship 1? If you haven't already qualified, this [Friday's Best-of-Three Play-In event](https://magic.gg/events/qualifier-play-in) is your last chance to step onto that path to *Magic* glory!
 
@@ -139,7 +139,7 @@ Perform well in the Play-In and you can earn an invitation to [the August Qualif
 
 # Qualifier Weekend Begins This Saturday, August 20!
 
-![](https://media.wizards.com/2022/images/daily/logo_qualifier_weekend_blue_850.png)
+![](https://i.ormos.uk/aa/e8/aae8940636cc78a6fdc354d2a1b2c60e149ee434dc2faafc057ac352c1511da4.png)
 
 This is the final [Qualifier Weekend](https://magic.gg/events/qualifier-weekend) in which you can earn the coveted invitation to [the first Arena Championship](#arenachampionship) in September, where competition is fierce, players are top-tier, and the prizes are serious!
 
@@ -153,7 +153,7 @@ Not yet qualified for the August Qualifier Weekend? You're in luck, because you 
 
 # Arena Championship 1, September 24–25
 
-![](https://media.wizards.com/2022/images/daily/logo_arena_championship_blue_850.jpg)
+![](https://i.ormos.uk/78/65/7865e3dbdbd1432de98fa2b6046dd5322790d8b7ad8a0517504c1089f99de778.jpg)
 
 This is it! You've faced down your competition and scaled the Premier Play mountain to reach the peak, where the air is rarified and the playing field is arrayed with the very best players in *MTG Arena*!
 
@@ -167,7 +167,7 @@ Early Access returns to the plane where *Magic: The Gathering* began. Join you
 
 The Early Access event starts August 30 at 10 a.m. PT and runs through August 31 at 10 a.m. PT.
 
-![Early Access information splash](https://media.wizards.com/2022/images/daily/dmu_early_access.jpg)
+![Early Access information splash](https://i.ormos.uk/6e/26/6e26e28d7ac58443d5e41e7ab1e4612f03623998d483a35f5d24ddbfe881599f.jpg)
 
 Are you a streamer or creator interested in Early Access for *Dominaria United*? We may have room for you to join in the fun. Here are a few ways to get in touch with the right folks for your location to let them know you're available for Early Access:
 

@@ -58,7 +58,7 @@ After fifteen rounds, with a total of 1,477 others eliminated, only eight player
 
 ### Martin Jůza
 
-![](http://media.wizards.com/2017/events/gpmet17/t8_juza.jpg)
+![](https://i.ormos.uk/d3/07/d3070ada028d7d1e810952e3f1cc4c048cb20a2dbb2fcb6cfc1022951498eaa6.jpg)
 
 **Age:** 30
 
@@ -86,7 +86,7 @@ Blue-Green Ramp splashing white, 2-0-1, [Weaver of Currents](https://web.archive
 
 ### Christoffer Larsen
 
-![](http://media.wizards.com/2017/events/gpmet17/t8_larsen.jpg)
+![](https://i.ormos.uk/73/42/734242f051339045a1b428fd94e11fe4d80dc156e61204d76f03d30e2fe1812b.jpg)
 
 **Age:** 29
 
@@ -114,7 +114,7 @@ The God! ([The Locust God](https://web.archive.org/web/20170827000000/https://ga
 
 ### Theophile Delavy
 
-![](http://media.wizards.com/2017/events/gpmet17/t8_delavy.jpg)
+![](https://i.ormos.uk/dd/42/dd42ba83e86214e04c39493e044872a47dca115aafc1dad24f7deea47ca55fa9.jpg)
 
 **Age:** 27
 
@@ -142,7 +142,7 @@ Nothing relevant.
 
 ### Francesco Fritto Hugony
 
-![](http://media.wizards.com/2017/events/gpmet17/t8_hugony.jpg)
+![](https://i.ormos.uk/dd/21/dd214c5a6df74feff7a7ee87360da0a88695e604859d09c1cfd86dce2c121876.jpg)
 
 **Age:** 37
 
@@ -170,7 +170,7 @@ Some Grand Prix Top 16s and Pro Tour Day 2s.
 
 ### Wolfgang Bach
 
-![](http://media.wizards.com/2017/events/gpmet17/t8_bach.jpg)
+![](https://i.ormos.uk/5b/01/5b01d364cb59e158af96c5e39de079e9622f329760174e5cd198518614e9dd52.jpg)
 
 **Age:** 35
 
@@ -198,7 +198,7 @@ Top 32 Grand Prix Prague 2015.
 
 ### Heiko Lehnert
 
-![](http://media.wizards.com/2017/events/gpmet17/t8_lehnert.jpg)
+![](https://i.ormos.uk/1f/4e/1f4e8ffc4a97d8e9aa9334b1b04dcd67ca0e29b92aed9f63939964ac0d91d950.jpg)
 
 **Age:** 43
 
@@ -226,7 +226,7 @@ White-Black Zombies, all Zombies, 3-0.
 
 ### Mitchell Manders
 
-![](http://media.wizards.com/2017/events/gpmet17/t8_manders.jpg)
+![](https://i.ormos.uk/74/02/7402c20eca6cc97f1a82973bf03904b00efa20be9066bb9badda379c0250e206.jpg)
 
 **Age:** 26
 
@@ -254,7 +254,7 @@ Blue-red, 2-1, two Anger Drake.
 
 ### Elias Klocker
 
-![](http://media.wizards.com/2017/events/gpmet17/t8_klocker.jpg)
+![](https://i.ormos.uk/d2/87/d287916fe98920ba71c15934d1909aaf08d417fa699636de9ebc5cc86837599d.jpg)
 
 **Age:** 23
 

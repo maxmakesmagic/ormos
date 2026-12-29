@@ -124,7 +124,7 @@ This brings us to an important question about both of these cards: what kind of 
 
 Goblinslide seems better in an aggressive deck. If you get ahead on board with a few attacking creatures and can turn your removal spells into more (hasty) attacking creatures, you'll close out the game in short order. It also lets all of your pump spells, card-draw spells, and combat tricks add to the beatdown. If you have a way to augment all of your creatures (an "anthem" effect, as we call them), it gets even better.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/cardart_myogfh.jpg)
+![](https://i.ormos.uk/1a/9d/1a9d13cbc8c9f43afd6b72fd4451ce709aa75668dd559e634912d26c460ea28c.jpg)
 
 Goblinslide | Art by [Kev Walker](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kev+Walker%22%5D) 
 
@@ -134,7 +134,7 @@ With Quiet Contemplation, things aren't as clear. I could see this seeing play i
 
 But there is another use for this card that I could see: control decks. Normally, temporary effects like freezing or bouncing creatures aren't great for the control player. They intend to make the game go long, and that means the spells they play have to deal with creatures permanently, else they just come back and fight another day.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/cardart_bsftwg.jpg)
+![](https://i.ormos.uk/55/6e/556ee4e131430d199b04397ef4905b287ab1bb034886c70f357da3a350516e09.jpg)
 
 Quiet Contemplation | Art by [Magali Villeneuve](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Magali+Villeneuve%22%5D) 
 

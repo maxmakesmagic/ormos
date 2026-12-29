@@ -78,7 +78,7 @@ Sean McLaren – Jeskai
 
 Lee Shi Tian – Jeskai Ascendancy Combo
 
-![](http://media.wizards.com/2014/events/ptktk/ari_winner.jpg)
+![](https://i.ormos.uk/f4/79/f479cd6d7430500f7b3b65c9470f7c23d9ad3f808ea38261fc2d72ebbb666988.jpg)
 
 *Ari Lax*
 
@@ -138,7 +138,7 @@ Thiago Rodrigues – Abzan Midrange
  Christian Seibold – Sidisi Whip  
  Giovanni Rosi – Boss Sligh
 
-![](http://media.wizards.com/2014/events/gpsto14/t8_closing.jpg)
+![](https://i.ormos.uk/ac/d5/acd54009e548be21cbd96aa75bdcaf7a83d4675139e216bcd8f4f099c7a83ac2.jpg)
 
 *Matej Zatlkaj*
 

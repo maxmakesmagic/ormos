@@ -93,7 +93,7 @@ Done looking at the set? Great! I've got a little bit more supplemental reading 
 
 Building a Sealed Deck
 
-![](http://media.wizards.com/images/magic/daily/li/li179_thought.jpg)
+![](https://i.ormos.uk/4a/91/4a91daa3dd59400c5c81183cf3950a1db544ca48e380f4c2e8dbed3b9f7c3bd8.jpg)
 
 Thought Scour | Art by [David Rapoza](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22David+Rapoza%22%5D)
 
@@ -105,7 +105,7 @@ Try to stick to two colors or two colors and a light splash.
 
 Even if you have enough cards to build a mono-colored deck, that doesn't mean you want to. Your overall card quality increases considerably when you dip into a second color, and it doesn't cause your mana to get significantly worse than it would be if you played just a single color.
 
-![](http://media.wizards.com/images/magic/daily/li/li179_twoColors.jpg)  
+![](https://i.ormos.uk/a5/53/a55373341a420ef31661e5904457b19d295ef47b2a862607e20bd486ddc08032.jpg)
 
 While you typically get humongous benefits from adding a second color, your overall card quality usually won't improve much if you were to choose to play an even mix of three colors—even if you find an off-color bomb (like a Falkenrath Aristocrat for you blue-black deck) or removal spells worth splashing off of 2–3 of the appropriate mana sources. And in exchange for that marginal increase in card quality, you'll have to put up with a lot of trouble from your mana.
 
@@ -115,7 +115,7 @@ One surprisingly common mistake players (even top pros) make when building seale
 
 If you have a good mana curve full of (potentially) aggressive creatures, a bomb or two, and some good removal spells, your deck has plenty of good routes to victory. But if you put together your deck and realize you have a bunch of good controlling creatures, some bounce spells, a little bit of card drawing, but no way to break through once you stabilize, you're going to need to go back to the drawing board.
 
-![](http://media.wizards.com/images/magic/daily/li/li179_vamp.jpg)
+![](https://i.ormos.uk/bb/5c/bb5c553339c5cb603a64ffc2721239a1de249c714a65db5373e1be455806df18.jpg)
 
 Falkenrath Aristocrat | Art by [Igor Kieryluk](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Igor+Kieryluk%22%5D)
 
@@ -129,7 +129,7 @@ There are a lot of cards in *Dark Ascension* and *Innistrad* that work well toge
 
 If you can play a bunch of good aggressive creatures with undying, and supplement them with high-quality morbid cards and cheap (but conditional) removal spells like Deadly Allure and [Prey Upon](https://web.archive.org/web/20120124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon), you're going to be able to put a world of hurt even on opponents who happen to have better individual cards than you. Why? Because you are allowing your cards to perform to their fullest potential.
 
-![](http://media.wizards.com/images/magic/daily/li/li179_prey.jpg)
+![](https://i.ormos.uk/37/58/3758174b4ba7b85a4d97d8fda3c58f11451393d88cb99e83d1ae89e6b7a9e4a7.jpg)
 
 [Prey Upon](https://web.archive.org/web/20120124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) | Art by [Dave Kendall](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Dave+Kendall%22%5D)
 
@@ -141,7 +141,7 @@ What are they doing?
 
 Morbid makes it so players actively want their own creatures to die, flashback (and other graveyard-reliant cards like [Spider Spawning](https://web.archive.org/web/20120124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning)) make it so players go out of their way to mill away their own libraries, and now fateful hour makes it so players want to drop down to a mere 5 (or less) life.
 
-![](http://media.wizards.com/images/magic/daily/li/li179_spider.jpg)
+![](https://i.ormos.uk/66/eb/66eb2913ed5e3b885f798a31aba146b6da3b99b80966d4c52bba35f2ea56d2ef.jpg)
 
 [Spider Spawning](https://web.archive.org/web/20120124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) | Art by [Danile Ljungrren](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Danile+Ljungrren%22%5D)
 
@@ -167,7 +167,7 @@ Be wary of that fateful hour!
 
 When you're rushing to kill your opponents before they draw their bombs or the removal spells needed to take out your evasion creatures, you normally want to sneak in every point of damage you possibly can. Fateful hour makes this plan a bit more complicated when you are playing against white decks...
 
-![](http://media.wizards.com/images/magic/daily/li/li179_gather.jpg)
+![](https://i.ormos.uk/19/7e/197e47072efe7d8887a062669e3fa1131db348a2d83a0bc796cd28f845e3fabe.jpg)
 
 Gather the Townsfolk | Art by [Dan Scott](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Dan+Scott%22%5D)
 
@@ -183,7 +183,7 @@ Make sure you have a game plan.
 
 While you're playing this weekend, make sure you have a clear idea of how you see yourself winning your games. Are you going to use aggressive creatures, cheap removal spells, and combat tricks to overwhelm your opponents before they can cast their best cards? Are you going to lock down the ground with defensive creatures and win in the air? Are you going to do everything you can to stall out the game until you can cast—and ultimately dominate the game with—your bombs? Or are you going to use your abundance of card drawing and removal spells to gradually attrition the game out?
 
-![](http://media.wizards.com/images/magic/daily/li/li179_skaab.jpg)
+![](https://i.ormos.uk/bb/5c/bb5c2f835b7dd57b8eff41bcd857c9c1bfc2aab18573af425f9e33fe6405cf9b.jpg)
 
 Relentless Skaabs | Art by [Karl Kopinski](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Karl+Kopinski%22%5D)
 

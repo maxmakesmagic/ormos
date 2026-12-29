@@ -62,7 +62,7 @@ render_recovery:
 ---
 Looking for a quick overview of the *Magic Online* Championship this weekend? Here's the basics, and what you can expect. 
 
-![](http://media.wizards.com/2017/events/mtgochamp16/day1trophyshot.jpg)
+![](https://i.ormos.uk/dc/d0/dcd0077c531ece53b7d7c46d278b66141d4098067bf9b83ed9986ed0502d0092.jpg)
 
 # The Basics
 

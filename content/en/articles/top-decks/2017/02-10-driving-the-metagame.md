@@ -71,7 +71,7 @@ There's always a lot to digest coming out of the Pro Tour, as it sets the stage 
 
 Here we go:
 
-![](http://media.wizards.com/2017/images/daily/TD20170210_T8.png)
+![](https://i.ormos.uk/80/80/8080ec6fec5c372a350b5a8567a1a1c86ef9460521c6298ef66b75eee20d570b.png)
 
 That's a lot of Vehicles. Mardu Vehicles was definitely the breakout deck of the tournament and is the level-one deck coming out of it. What that means is that it's an obvious choice to play (it's clearly good), and it's the deck to beat, so the natural first place to go is a deck that has game against it. Let's take a look at the winning decklist:
 

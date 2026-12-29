@@ -65,7 +65,7 @@ It was one year ago that Patrick Cox put up his second Pro Tour Top 8. A beatdow
 
 This round he faced a virtual mirror match against Sweden's Joel Larsson. He rose to prominence at Pro Tour *Gatecrash* where he wowed viewers with both his impeccable hairstyle and his top-notch play, coming just a match short of taking home the trophy. He's hoping to correct that error this weekend. 
 
-![](http://media.wizards.com/2015/events/ptori/r15_cox_larsson.jpg)  
+![](https://i.ormos.uk/b9/74/b97403b536def2bee134dac0e074c64507e07779c28920feb1f106ce8a766b1d.jpg)\
 *Patrick Cox and Joel Larsson have both been aiming burn spells at all sorts of targets all weekend. Now, the freshly re-minted Gold players get to do so against each other.* 
 
 # The Games
@@ -78,7 +78,7 @@ Cox found [Abbot of Keral Keep](https://web.archive.org/web/20150802000000/http:
 
 Again Cox chose to draw. Both players kept their opening seven.
 
-![](http://media.wizards.com/2015/events/ptori/r15_cox.jpg)  
+![](https://i.ormos.uk/1d/c2/1dc258537780d2c53d87c583eb006a6bea5fbe4534b1ded9a552ef7a02c15b52.jpg)\
 *For Cox, the extra card proved to be more enticing than going first.* 
 
 Larsson opened with a summoned [Lightning Berserker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Berserker). Cox brought out Swiftspear and hit for one. Larsson fired back with his Berserker for the full 3, tapping out. Cox had [Searing Blood](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) to dispatch it on his turn, and his attack brought Larsson to 14. Larsson played [Abbot of Keral Keep](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) but hit an uncastable card. He played a land and passed back.
@@ -91,7 +91,7 @@ As they shuffled for the deciding game, they discussed the power of the Red Aggr
 
 "I played against Jeskai and they rolled out a turn-two Jace. That's just, okay you lose."
 
-![](http://media.wizards.com/2015/events/ptori/r15_larsson.jpg)  
+![](https://i.ormos.uk/d6/8c/d68cd1e2f0d226b9138316bbdfbf9a7445886ae41f5d81d370625c9f82b65b5a.jpg)\
 *Larsson may have locked Gold, but now he has the Top 8 in his sights.* 
 
 Larsson decided to stick with the play, but had to go down to six cards. He opened with Swiftspear. Cox answered with [Zurgo Bellstriker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Bellstriker). Larsson followed-up with [Eidolon of the Great Revel](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel). [Searing Blood](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) took care of it. He replaced it with an Abbot but got no bonus off it.

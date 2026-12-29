@@ -62,7 +62,7 @@ He's playing a good stuff control deck that tries to get *all* the mana, by usin
 
 Del Moral León's deck will win any long game, but the set-up time required might give Dagen a window to sneak in for the twenty.
 
-![](http://media.wizards.com/2015/events/ptfrf/r11_dagen_delmoralleon.jpg)  
+![](https://i.ormos.uk/83/40/834047450b95323f24319b6c9e92abe8744c86eee12e2d37aa69b1fd1748bf4d.jpg)\
 *Gold-level pro and Pro Tour *Theros* finalist Pierre Dagen squares off against Spain's Antonio Del Moral León, one of the winners of the 2014 *Magic Online* Championship Series tournaments.* 
 
 # The Games
@@ -77,7 +77,7 @@ Dagen recast a [Pine Walker](https://web.archive.org/web/20150207000000/http://g
 
 Del Moral León was on Plan: [Greed](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greed) and so far it was working in his favor. Heck, he didn't even need the [Duneblast](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast). An unmorphed [Krumar Bond-Kin](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krumar+Bond-Kin) and an un-manifested [Heir of the Wilds](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) meant that even a second [Pine Walker](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pine+Walker) couldn't kept Dagen out harms' way. The two mediocre spells traded for both 5/5s.
 
-![](http://media.wizards.com/2015/events/ptfrf/r11_dagen.jpg)  
+![](https://i.ormos.uk/f5/52/f5520041b1371976a667c7d56e1c3a47e3fb307d90ef45da9e319468fc7ce383.jpg)\
 *Dagen contemplates how to defeat a deck full of brutal spells.*
 
 On Del Moral León's last turn he cast a [Grave Strength](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Strength), making a zombie 9/9. He swung for the win, deftly leaving his [Duneblast](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) unrevealed.
@@ -92,7 +92,7 @@ Del Moral León's keep in the third game was five land, [Sultai Charm](https://w
 
 During this time Dagen's deck started with a [Disowned Ancestor](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor), then outlasting it; playing a morph, then casting [Wildcall](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildcall) with X at 2. In the first four turns Dagen used all his available mana. It wasn't a blazing start the way red and white can be, but it was imposing. That is, until Del Moral León got to seven mana.
 
-![](http://media.wizards.com/2015/events/ptfrf/r11_delmoralleon.jpg)  
+![](https://i.ormos.uk/cb/b9/cbb9b4bed8db4a32e06c96d4cef7eec6e1aad8c58534c46a53acb28362759d54.jpg)\
 *With enough dual-lands, Del Moral León's deck is able to play all of its most powerful cards.*
 
 Del Moral León's next couple went [Jeskai Banner](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Banner), [Siege Rhino](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), [Duneblast](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast)—leaving only the 4/5 alive.

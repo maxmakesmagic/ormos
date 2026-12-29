@@ -110,13 +110,13 @@ Bruce and his son helped keep *Magic* in their family by bringing it to others. 
 
 "My wife and I started playing together when the kids were ages six (son) and three (daughter)," John said. "The kids started seeing the cards and began asking questions, but I wasn't sure if my son was old enough yet. From that point, I just wanted to wait until I wouldn't have to explain any of the 'bigger' words on cards. That day came very recently.
 
-![](http://media.wizards.com/2016/images/daily/ML20160331_Collins.jpg)
+![](https://i.ormos.uk/e1/0e/e10e4c6e82d9e6c0dea65e95f63eb9b2f8092f8d0994042c34692d472fcf4509.jpg)
 
 "For them, this was just another card game," he added, "but when I told them that *Magic* cards are what fill all of those white boxes \[they'd\] always asked about, they were super eager to learn."
 
 Bringing family into the *Magic* fold isn't just up to parents. John had a little help from his son's classmate too. "One of the kids, age ten, was there with a few *Magic* decks. Apparently he plays Friday Night *Magic* fairly regularly, and he was teaching the other kids how to play," John explained. "When I asked him how into the game he was, he started talking about losing to Eldrazi decks and how proud he was that he could hold his own in Standard. This kind of discussion got my daughter interested. I think the kids who love it (like my kids) are the real evangelists for the game."
 
-![](http://media.wizards.com/2016/images/daily/ML20160331_Collins2.jpg)
+![](https://i.ormos.uk/48/ea/48ea94afadf34219fa4c6316616619abf0c317723df8cbd277dd4f75cd9d1bdf.jpg)
 
 Starting from zero and getting to FNM hero or beyond is tricky, and like Bruce discovered, there were some tricks that John found to make *Magic* easier for his kids. "The biggest part was showing them how the game played," John said. "The kids watched my wife and I play a full game, specifically calling out each phase and explaining what we were doing. Each kid then teamed up with my wife and played a few games against me. That strategy seemed to work well. We found that they both needed the phase and turn reference guide next to them. I tried to explain most of the overview in a single sitting; that was a bad idea. Information overload is real. The other thing my wife and I noticed is that it is super important to maintain terminology. 'How much *health* does that card have?' is very confusing when you've been correctly calling it *toughness* for the previous fifteen minutes.
 

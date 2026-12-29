@@ -66,7 +66,7 @@ On one side of the table sat Frank Karsten, the Hall of Famer from the Netherlan
 
 Opposite him and boasting his trademark upbeat attitude (complete with grin) was fellow Hall of Famer Luis Scott-Vargas. Scott-Vargas has been a fan favorite for some years now, but has struggled to put up big finishes lately. Part of that can be attributed to that demon, Real Life, slayer of so many pro careers. In fact, he almost missed this event entirely due to work responsibilities, and was only able to fly in at the last minute, arriving last night. Fortunately his team could compensate for his lack of playtesting by handing him their build of a Blue-Red aggressive artifact deck that takes advantage of the deadly [Ensoul Artifact](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact).
 
-![](http://media.wizards.com/2015/events/ptori/r4_karsten_scottvargas.jpg)  
+![](https://i.ormos.uk/f7/08/f708e5ffbc9aadc75440518d02e1811e3c8c722902f775b5f2a67bce4d0a23da.jpg)\
 *If you guessed that Frank Karsten was playing the artifacts deck, then boy, do we have a surprise for you!*
 
 **The Games**
@@ -81,7 +81,7 @@ Scott-Vargas spilled out a sequence of Island, [Springleaf Drum](https://web.arc
 
 Karsten's follow-up was less than blistering. He simply played a second Mountain and hit for 1. Scott-Vargas's retort was an [Ensoul Artifact](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) on his [Springleaf Drum](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) and 5 damage on the chin. Karsten hit again, then played a third land and summoned [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Fire+of+Kaladesh). Scott-Vargas hit for another 5 and brought out a [Phyrexian Revoker](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Revoker) to shut down Chandra.
 
-![](http://media.wizards.com/2015/events/ptori/r4_scottvargas.jpg)  
+![](https://i.ormos.uk/39/07/3907551a035789a6e67a1061d82bef204f6639d36b2890ba990f2d4278d2f465.jpg)\
 *Scott-Vargas's artifacts show no mercy.*
 
 Karsten was not so easily dissuaded from his plan. [Searing Blood](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) cleared out the Revoker after an attack from Chandra but before blocks, which let her ping Scott-Vargas for a third point post-combat. That ignited her spark and transforming her into the Planeswalker [Chandra, Roaring Flame](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Roaring+Flame). He ticked her up and did 2 more damage to Scott-Vargas, leaving him at 7, while a [Firedrinker Satyr](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firedrinker+Satyr) followed.
@@ -94,7 +94,7 @@ Scott-Vargas laughed that his team's experience had been somewhat similar. "Josh
 
 Both players went down to six and pushed their top card to the bottom with their scry. Karsten led out with [Firedrinker Satyr](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firedrinker+Satyr), then added [Monastery Swiftspear](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and hit for 3. Scott-Vargas untapped, added a Mountain to his [Darksteel Citadel](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel), and pointed [Roast](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast) at the Satyr. To say Karsten's face betrayed disgust would be an understatement.
 
-![](http://media.wizards.com/2015/events/ptori/r4_karsten.jpg)  
+![](https://i.ormos.uk/cd/3c/cd3cbdd65b449c3f0932344fceadaeb41c904aa1ba74486c050daa2334c81379.jpg)\
 *Karsten suffers from a painful [Roast](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast).*
 
 He untapped and brought out [Abbot of Keral Keep](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep), scoring a free Mountain off the top of his deck before hitting for 1. Scott-Vargas continued to pour on the pain, this time with [Ensoul Artifact](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) on the Citadel to hit Karsten for a hasty 5. Karsten needed to shift gears. He hit for 2, holding back his Swiftspear to chump, and brought out Chandra. After the Swiftspear dove in front of the Citadel, Scott-Vargas brought out a 1/1 [Hangarback Walker](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and passed with an Island open.

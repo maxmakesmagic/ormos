@@ -122,7 +122,7 @@ That was what we sent out to our eight contestants. Their tribal selection was f
 
 As a reminder, the judges for Challenge #1 were Erik Lauer in blue, Melissa DeTora in red, Eli Shiffrin in purple, and Mark Rosewater (me!) in green. Our guest judge was Alexis Janson in yellow; I'll let her introduce herself.
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800517_Janson.png)
+![](https://i.ormos.uk/8a/50/8a50e56d4f041b8157244a457b9f2a0d95728c72f796020cefa51c5760f78164.png)
 
 Hello everyone, I'm Alexis Janson. If you're reading this, you probably know me best as the winner of the first *Great Designer Search*. Since then, I've terrorized Standard by designing Reveillark and Wurmcoil Engine. I defied the odds to be the first non-R&D member to lead the design of a modern set with *Dragon's Maze*. I brought Humility to *Magic: The Gathering Online* by rewriting the entire layering subsystem. I helped build the amazing engineering team working hard to bring you *Magic: The Gathering Arena*. And now, I have the honor of participating in all three *Great Designer Searches* by being your guest judge today. I'll be looking for great designers who balance nuts-and-bolts design with innovative new veins of design space and elegant flavor. Most importantly, though, I'll be asking myself a simple and emotional question: "Would this make *Magic* more fun?"
 

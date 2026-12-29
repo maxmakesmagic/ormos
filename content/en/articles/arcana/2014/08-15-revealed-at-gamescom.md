@@ -71,23 +71,23 @@ As of *Khans of Tarkir*, the face cards in Intro Packs will not just be premium 
 
 Here's a first look at the alternative artworks of the *Khans of Tarkir* Intro Pack rares:
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_prm_01_arc20140815.jpg)
+![](https://i.ormos.uk/6e/ed/6eed2e50b1035dceebaa77e2f8fb2fee3a61e19237dda49eaacba1c68c1be096.jpg)
 
 Art by [Matt Stewart](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Matt%20Stewart%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_prm_02_arc20140815.jpg)
+![](https://i.ormos.uk/98/53/9853de4985e8632a26b6a1bad7be2e9a19161c67b02f2c058e53a59ed7fb05e3.jpg)
 
 Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Anastasia%20Ovchinnikova%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_prm_03_arc20140815.jpg)
+![](https://i.ormos.uk/37/86/3786c555e94bcf626b4e5648b83921b0e8af56a3024337282ba5523f8325563c.jpg)
 
 Art by [Peter Mohrbacher](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Peter%20Mohrbacher%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_prm_04_arc20140815.jpg)
+![](https://i.ormos.uk/1f/7d/1f7dedc114e02d7b1ac7728741ec281a412a88a3b9be58ff8a5e8c3a05445d92.jpg)
 
 Art by [Steven Belledin](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven%20Belledin%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_prm_05_arc20140815.jpg)
+![](https://i.ormos.uk/21/f5/21f5866efdc89e1e3a99f3df703a9583460b0ce0cedd79d1263770a2e94ebbd3.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric%20Deschamps%22%5D)
 

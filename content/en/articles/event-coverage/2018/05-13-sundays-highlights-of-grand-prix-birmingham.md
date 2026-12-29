@@ -65,7 +65,7 @@ However, the first spicy concoction I got to look at found some more unusual toy
 
 I can now reveal the identity of the deck's pilot—Mario Rodenas Lopez, hailing from Albacete in Spain.
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/bs01.jpg)
+![](https://i.ormos.uk/9f/47/9f478954dadfaceda477e45663103e1d82869fe4580aa35436e393ab30acb091.jpg)
 
 The deck continued to perform well for Rodenas Lopez on Saturday as he was one of the nine players to run the tables with perfect 8-0 records.
 
@@ -187,11 +187,11 @@ The first deck caught my attention with the presence of one little stowaway—[S
 
 Ryan Carter had brought a saproling deck to the Grand Prix. He was here primarily for the Legacy Grand Prix, but when that didn't go so well, the only deck he had on him was the little mushroom men. The deck had taken him to Top 4 at his last PPTQ and it also took him into Day 2 of the Standard Grand Prix with a 6-2 record.
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/bs02.jpg)
+![](https://i.ormos.uk/b7/f0/b7f09775e02a86301ff29b76f6a7040d266d2af152515f417e97888b1cb6d9a9.jpg)
 
 Unfortunately, Day 2 hadn't gone so well, like due to this rather obnoxious fellow:
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/bs03.jpg)
+![](https://i.ormos.uk/1a/33/1a331f2fa1923c5c0f06042f4830006d95b2801f588a1ff9523b667b160ff05c.jpg)
 
 There were a lot of chains whirling around on Sunday and that's not a healthy environment for poor little mushrooms. Carter was 8-5 when I spoke to him. He also had "won" a bet that if he made Day 2 with saprolings he'd have to play the same deck in the upcoming RPTQ. Given the current metagame, I'm not sure that counts as winning, although Carter felt the deck was pretty good against mono-red despite the chainwhirling goblin menace.
 
@@ -267,7 +267,7 @@ There were a lot of chains whirling around on Sunday and that's not a healthy en
 
 Also running a tribal theme, but not one you might initially spot, was Sean Knowelden.
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/bs04.jpg)
+![](https://i.ormos.uk/93/bf/93bf1d9f9baaca282caa9539e65ad211efd59092301962788a82d240713ca0b2.jpg)
 
 Did you know [Walking Ballista](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) is a Construct? Or [Verdurous Gearhulk](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk)? And [Scrapheap Scrounger](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger)? And [Foundry Inspector](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Inspector)? Or that [Karn, Scion of Urza](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Scion+of+Urza), as well as being a pretty decent card advantage engine, also has a third ability that creates Construct tokens that get bigger with the number of artifacts you in play, like all of those aforementioned Constructs.
 
@@ -277,7 +277,7 @@ With Karn, Constructs and [Winding Constrictor](https://web.archive.org/web/2018
 
 I saw this deck the day before the Grand Prix, and it looked very appealing. Knowelden credited its construction to Gerry Thompson and he picked it up from the discord group he was part of. The deck looked very powerful, and it took Knowelden to 6-0 and Day 2.
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/bs05.jpg)
+![](https://i.ormos.uk/86/7b/867b0aeec157329e299ad4f5851a2827cdc022ef40425cf354d863981127dab8.jpg)
 
 Unfortunately, from then on, Knowelden hit a steady stream of the breakout deck of the tournament—Black-Red Vehicles—and the wheels fell off. When I spoke to him he'd fallen to an 8-5 record. While the deck does a lot of cool things, it does suffer from the usual problems of synergy decks. Knock out a piece such as that turn 2 [Winding Constrictor](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor), and the deck is making below average dorks. Black-Red Vehicles has enough removal to stop the deck getting all the +1/+1 counter synergies going. Knowelden did feel a little unfortunate about his matchups after getting paired against 7 Black-Red Vehicles decks in a row. The deck was popular on Day 2, but still ...
 
@@ -363,10 +363,10 @@ Brits had been doing extremely well in previous Grand Prix, so I was almost expe
 
 In fact, it looked like this tournament would belong to the Finn. His White-Blue control deck seemed perfectly positioned in a Top 8 filled with aggressive Black-Red Vehicles decks. After dispatching Southworth, Lahonen defeated Jůza in the semifinals. Possibly by boring him to death. I wouldn't be using that as an insult. Lahonen had assembled a true control player's control deck. Pre-board the only win conditions were [Gideon of the Trials](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+of+the+Trials) and letting the opponent deck out while rotating Teferi's to avoid the same fate. It was very good at gradually crushing opponents into submission.
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/bs06.jpg)
+![](https://i.ormos.uk/1f/9c/1f9caeb98a2926102e8095c6221de22c108472a9cc4e7fe17426a278931be8f5.jpg)
 
 After taking down two Black-Red control decks, Lahonen was a hot favorite to complete the hattrick by defeating Nielsen in the final. However, this was the Dane's tournament. His most dangerous opponent over the weekend had been his own alarm clock and he wasn't going to let Lahonen's White-Blue control send him back to sleep. It was a tough final. A game down, Nielsen had to draw both good bait and a [Glorybringer](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) in the narrowest of openings to steal game two. Game three was much easier. Lahonen's draw never allowed him establish control and Nielsen heartlessly pillaged his way to his first Grand Prix title!
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/bs07.jpg)
+![](https://i.ormos.uk/2d/29/2d29dfb9a8ca2e058dc7f51ede1f60f3e0a9a9c8c45cc8f7ce443e4cb2e23178.jpg)
 
 The tournament provided a useful early look at the *Dominaria* Standard metagame. Black-Red Vehicles clearly established itself as the deck to beat, but—excluding the final—White-Blue Control showed itself to be clearly up to the task. It will be interesting to see how the metagame evolves, especially with Pro Tour *Dominaria* on the horizon.

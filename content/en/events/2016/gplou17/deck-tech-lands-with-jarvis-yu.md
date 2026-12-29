@@ -65,7 +65,7 @@ It begins with a land.
 
 For Jarvis Yu, it ends with one, too.
 
- **![](http://media.wizards.com/2017/events/gplou17/GP_LOU17_Yu2.jpg)** 
+ **![](https://i.ormos.uk/93/3a/933a04c7e4a0c18a65c026c56699d28afc3a4b05908034a0d3e23c9b03afb1fe.jpg)**
 
 Lands are the most vital of all *Magic* components (yes, other than the [Balustrade Spy](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balustrade+Spy) deck), and in Legacy they can win games all on their own. Such is the objective of the deck aptly named, simply, "Lands." 
 
@@ -77,7 +77,7 @@ The rest of the deck exists to support the lands. [Exploration](https://web.arch
 
 All in all, it's a well-oiled machine that Yu is an expert with. He took the deck all the way to the title at Grand Prix Seattle-Tacoma in 2015, and ran it back to a Top 8 performance at Grand Prix Columbus last year. After some initial temptation with [Delver of Secrets](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) decks, Yu ultimately returned home for Grand Prix Louisville.
 
- **![](http://media.wizards.com/2017/events/gplou17/GP_LOU17_Yu3.jpg)** 
+ **![](https://i.ormos.uk/f7/33/f733dd2bead82d28bc140e5dacdd47198251a6e54739d725c4d53e010e55d302.jpg)**
 
 "Old reliable," he said of the deck. "In game one you can win with [Life from the Loam](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) quite a bit. In games two and three it's cut in half, but people overvalue graveyard hate against the deck, and don't plan enough for the 20/20. I had a match against Infect where he used [Surgical Extraction](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction) on my Loams and [Dark Depths](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths), and then I killed all his creatures and then him with [Punishing Fire](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire)."
 
@@ -89,7 +89,7 @@ The versatility of the lands in the deck â€” and the consistency to find them â€
 
 When you can face nearly any card from *Magic's* history, that adaptation is the real key to success. Not many decks do that better than Lands, and no one does it better than Jarvis Yu. 
 
- **![](http://media.wizards.com/2017/events/gplou17/GP_LOU17_Yu1.jpg)** 
+ **![](https://i.ormos.uk/38/69/386979b83206f84fefb0a99217afd33e74642e148b1b1ef036348c9efeaef456.jpg)**
 
 <section class="archive-deck" data-deck id="jarvis_yus_lands">
 <h2>Jarvis Yu's Lands</h2>

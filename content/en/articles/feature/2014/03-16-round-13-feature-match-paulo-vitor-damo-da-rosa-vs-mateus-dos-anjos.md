@@ -65,7 +65,7 @@ Hall of Famer Paulo Vitor Damo da Rosa has been putting up a very impressive sho
 
 Mateus Dos Anjos, however, is the sole undefeated player of the event, having just come off of yet another win to ensure his lead in the event as well as his status as King of the Hill. His deck, Mono-Blue Devotion, is one of the top most played decks of the weekend, ranked only below Esper Control in terms of the number people playing the archetype on Day Two.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/r13_dosanjos_pv.jpg)
+![](https://i.ormos.uk/6e/5f/6e5fb401c106187f78de30f38cf27ad9b9df99e58592e5397f6d608f06cf8435.jpg)
 
 *The Round 13 Feature Match featured a juggernaut Hall of Fame player versus the last undefeated player in the tournament.* 
 
@@ -87,7 +87,7 @@ Dos Anjos was first on the board with [Tidebinder Mage](https://web.archive.org/
 
 The second game did not start out on a high note for Dos Anjos, who had to mulligan to six for the second game. He had redundant [Thassa, God of the Sea](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea)s in his second hand however, which would let him fight through multiple ways to exile the God. This is what happened, with Thassa #1 having its Existence Revoked. Damo da Rosa took the opportunity to cast [Jace, Architect of Thought](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) and minus it for cards while Dos Anjos was stumbling on offense, with Dos Anjos having no [Mutavault](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s to threaten Jace and few options for making Thassa into a creature. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/r13_dosanjos.jpg)
+![](https://i.ormos.uk/ed/d3/edd36d449a0ae7e4eeb5992568aba752bf2447a7c35d0a8c8daeac982ee973b6.jpg)
 
 *Mateus Dos Anjos* 
 

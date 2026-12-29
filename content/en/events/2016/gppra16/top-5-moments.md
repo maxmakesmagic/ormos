@@ -56,7 +56,7 @@ The tournament, like every Grand Prix, had been full of memorable stories, of ex
 
 ### 5\. Wielding Jitte Correctly Is Still Important
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_t5moments-5.jpg)  
+![](https://i.ormos.uk/68/55/685543ee113cade8f983370cef8f50e34172682fdfa39f7dcba3a07916d1ceda.jpg)\
 *Valentin Mackl*
 
 The following story comes courtesy of one Valentin Mackl, veteran of six Grand Prix Top 8s and semifinalist at the 2015 World *Magic* Cup, and it showcases just how many interesting and intricate interactions exist in Legacy. For instance, even more than a decade after [Umezawa's Jitte](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) had been ubiquitous in Standard, matches still came down to who was better equipped (pun acknowledged) to wield his Jitte.
@@ -73,7 +73,7 @@ So, one bad play, one good play, and one missed trigger later, Mackl had won a g
 
 ### 4\. Sometimes You Have to Liliana Yourself
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_t5moments-4.jpg)  
+![](https://i.ormos.uk/eb/c6/ebc6ea9471b2882fe11320dffb07331e17e6e2b8549a516c55a7f9c572128886.jpg)\
 *Martin Jůza*
 
 In one of the more epic on-camera matches of the weekend, none other than 24-time Grand Prix Top 8 competitor Martin Jůza was gradually shedding life to not one, but two [Dark Confidant](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)s. Meanwhile, his [Liliana of the Veil](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) was accumulating counters, and things were actually looking quite good for the Czech pro player. However, the Confidants remained a problem, and eventually Jůza even chose to kill one of them with Liliana's -2 ability.
@@ -82,7 +82,7 @@ But what he maybe should have done, at least according to Pro Tour champion Simo
 
 ### 3\. And Sometimes You Need to Dismember Your Own Creature
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_t5moments-3.jpg)  
+![](https://i.ormos.uk/8b/45/8b45aeaa25186f4cbb0d23754366f126b772175c03fc04b7c994df22b4411e76.jpg)\
 *[Thought-Knot Seer](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer)*
 
 In another match we heard about, a Storm player was going through the motions against an Eldrazi opponent. Things came to the point when he cast [Infernal Tutor](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Tutor) with an empty hand, going for the kill. And he clearly didn't expect his opponent's [Dismember](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) to disrupt his combo. But it did. By targeting the opponent's own [Thought-Knot Seer](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), turning an empty hand into a one-card hand at just the most inopportune moment.
@@ -91,7 +91,7 @@ See that look of surprise on [Thought-Knot Seer](https://web.archive.org/web/201
 
 ### 2\. A Massive Storm Gathers in Support of Rodrigo Togores
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_t5moments-2.jpg)  
+![](https://i.ormos.uk/f6/5c/f65c3536f8902d983a816b411c7573283fc18f014661872ac2e20d08b352569e.jpg)\
 *Storm*
 
 The weather here in Prague had been warm and sunny all weekend long. But when the finals between Miracles player Nicolas Tholance and Storm player Rodrigo Togores got going in the feature match area, all hell broke loose. A colossal torrent of rain was drumming on the tin roof of the event hall, drowning out almost any other sound. Thunder followed suit, and the growing darkness was illuminated by flashes of lightning. Outside, water was everwhere, gushing from the gutters and collecting in veritable lakes.
@@ -100,7 +100,7 @@ As summer storms do, it went as quickly as it had come. It almost seemed like a 
 
 ### 1\. Rodrigo Togores's Storm Can't Be Flustered
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_t5moments-1.jpg)  
+![](https://i.ormos.uk/2f/3a/2f3afc99d2d222c254451457f3786ef59331695cb7a9853f50f765f339ff8528.jpg)\
 *Storm master Rodrigo Togores*
 
 In the final game of the final match of the weekend, Rodrigo Togores cast [Gitaxian Probe](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) and saw in his opponent's hand: [Snapcaster Mage](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Surgical Extraction](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction), two [Flusterstorm](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flusterstorm)s, and two copies of [Force of Will](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). Not a good situation for the Storm mage to be in. Yet, only one turn later, under pressure from another [Snapcaster Mage](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) already in play and despite the involvement of a third [Flusterstorm](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flusterstorm), Togores cast lethal [Tendrils of Agony](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony).

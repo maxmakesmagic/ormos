@@ -67,7 +67,7 @@ render_recovery:
 ---
 Let's start with some economics, because that's always a good way to engage the audience, right? Take a look at this:
 
-![](http://media.wizards.com/2014/images/daily/british_note.jpg)
+![](https://i.ormos.uk/4b/21/4b21d39e6ca0d72203649a2f8fc9f5e96d3720d8088b56bb38fd96838bd2b72e.jpg)
 
 I want to draw your attention to the words, "I promise to pay the bearer on demand the sum of twenty pounds." You see, what we call "money" isn't really that at all. Instead, it's a promise, a belief. We believe that, were we to turn up at the Bank of England, we could actually demand money from them. They have, after all, promised that they'll do so, and the way that they'll do that is to give us £20 of value *in gold*, because that's what fundamentally underpins our whole economic system of what money is.
 
@@ -79,13 +79,13 @@ Today, I'm going to show you the money. I'm not just going to tell you that Pro 
 
 As elements go, Platinum is even rarer than Gold, and the same is true of our Pro Club system featuring the best players in the world. There are 28 Platinum Pros this year, and there's a very good chance that approximately 28 of them will be playing in Honolulu. They include ten Pro Tour champions, featuring our full roster from last season—Jérémy Dezani of France ([Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour)), Shaun McLaren ([Pro Tour *Born of the Gods*](/en/articles/event-coverage/undated/pro-tour-born-of-the-gods-coverage-events)), Patrick Chapin ([Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events)), and Ivan Floch ([Pro Tour *Magic 2015*](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)). Then there's the so-called "[Peach Garden Oath](https://web.archive.org/web/20141007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath)" trio of close friends—Owen Turtenwald, Reid Duke, and William Jensen. There's two-time Player of the Year Yuuya Watanabe of Japan, and his compatriot Yuuki Ichikawa, who is arguably the world's most popular *Magic* streamer. Add in the likes of Rookie of the Year Jared Boettcher, Modern masters Josh McClain and Patrick Dickmann, and reigning World Champion Shahar Shenhar of Israel, and you have an amazing array of talent. If only there were other good players coming to Honolulu to challenge them...
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/players_winner_portland_gp_twtw20140815.png)
+![](https://i.ormos.uk/af/20/af20e62eecf940e40eeddde673ad2d5a596683d9dd33be20c079c9f89ed452fa.png)
 
 # The Gold Pros
 
 They may not have had quite the stellar seasons of their Platinum colleagues, but the ranks of the Gold-level pros are packed with excellence everywhere you look. You could start with three former Player of the Year winners—Shota Yasooka (2006), Shuhei Nakamura (2008), and Brad Nelson (2010). You can find Pro Tour winners (Craig Wescoe, Guillaume Wafo-Tapa) and finalists (Matej Zatlkaj, Gaudenis Vidugiris, Joel Larsson, Willy Edel, Pierre Dagen), a *Magic Online* champion (Lars Dam), a Team World Champion (Timothee Simonot), and many of the most recognizable faces from the Grand Prix and Pro Tour circuit over the last few years.
 
-![](http://media.wizards.com/2014/images/daily/playersoftheyear.jpg)
+![](https://i.ormos.uk/d3/cb/d3cb0775b866742aa4911d3ac4e5a756978580bb5d722b597a8ca5e0de0c265e.jpg)
 
 *Players of the Year Shuhei Nakamura (2008) and Brad Nelson (2010)*
 
@@ -93,7 +93,7 @@ They may not have had quite the stellar seasons of their Platinum colleagues, bu
 
 In Honolulu, we'll be celebrating the addition of three new members of the *Magic* Pro Tour Hall of Fame. They are 2005 Pro Tour Yokohama champion Guillaume Wafo-Tapa of France; 2006 World champion Makihito Mihara of Japan; and 2010 Pro Tour Amsterdam champion Paul Rietzl of the United States. Part of the benefits of becoming a member of the Hall of Fame is the opportunity to attend and play in any Pro Tour. Ever. We won't know until the last minute which of the game's greats will be joining us in Hawaii, but anytime you can watch people like Kai Budde, Jon Finkel, Paulo Vitor Damo da Rosa, Gabriel Nassif, Kenji Tsumura, and Luis Scott-Vargas in action, it's definitely worth your time to tune in. The hall really does contain the true giants of the game.
 
-![](http://media.wizards.com/2014/images/daily/halloffame.jpg)
+![](https://i.ormos.uk/d7/36/d736765d3616b5bc5ff6be6fb1822b0a124a1b757200aa78e014faf3e462b0d8.jpg)
 
 *The 2014 Hall of Fame class, Makihito Mihara, Paul Rietzl, and Guillaume Wafo-Tapa*
 
@@ -115,7 +115,7 @@ That brings us to the most romantic group of qualifiers—the Pro Tour Qualifier
 
 Toni Portolan has yet again qualified to represent Croatia in the World *Magic* Cup. And if you want someone who knows exactly what it takes to be in the winner's circle, how about France's Guillaume Matignon, the man who famously forced a Player of the Year playoff by winning the World Championship in 2010.
 
-![](http://media.wizards.com/2014/images/daily/goldenticket.jpg)
+![](https://i.ormos.uk/71/bc/71bc6f09fd0b678afa9f94971cca12393344bd2f07926d4d390e649692e8b689.jpg)
 
 *Guillaume Matignon and Roberto Gonzales*
 
@@ -137,7 +137,7 @@ Nope, never happened. And that's why, alongside all the regular testing teams, e
 
 Unless you had an incredibly good excuse, you were presumably camped in your local games store for Prerelease weekend for *Khans of Tarkir*. Now it's the turn of the best players in the game to see just what can be accomplished with the Abzan, Jeskai, Sultai, Mardu, and Temur, and their companion mechanics—outlast, prowess, delve, raid, and ferocious. Many of you will already have experienced these mechanics in a Sealed Deck setting, but that can be misleading. At the Pro Tour, we'll be able to see which of the new mechanics make the grade.
 
-![](http://media.wizards.com/2014/images/daily/KTK-banners.jpg)
+![](https://i.ormos.uk/d2/4d/d24d5b1c9ab1ffd10b4fe52d42abc056110b69da89002290954ce46cfc6fe924.jpg)
 
 # Three Days of Live Coverage
 
@@ -149,7 +149,7 @@ Meanwhile, I'll be hosting the video coverage at the Newsdesk, alongside Pro Tou
 
 Make no mistake, working out *Khans of Tarkir* Booster Draft is *hard*. Maybe you've already had the chance to sit down with seven of your best friends and explore the utterly labyrinthine options available in our latest set. On Friday and Saturday, we'll open proceedings with three rounds of draft. It's still true that the eventual winner on Sunday will play thirteen rounds of Standard, and only six of draft, but I honestly can't remember a recent Pro Tour where a developed understanding of the Limited format is so likely to be rewarded. There is so much going on inside the draft that those teams (or, perish the thought, individuals) who don't pay a ton of attention to drafting pre-Hawaii are going to get battered. Get the first draft wrong on Friday morning, and you're close to being out of the door before you've even sleeved up your precious Standard 60.
 
-![](http://media.wizards.com/2014/images/daily/ktkboosters.jpg)
+![](https://i.ormos.uk/54/dd/54dd4517370bf106dca79e6757571c9f951ce2211c7d5369c3a5d1d966bbcbf3.jpg)
 
 So what are the questions that the pros will need to answer? Here are a few to get you started:
 
@@ -199,7 +199,7 @@ So how about some candidates for *Khans of Tarkir* cards that might make the gra
 
 [Crackling Doom](https://web.archive.org/web/20141007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom)—Of course, there are always answers to cards like [Sagu Mauler](https://web.archive.org/web/20141007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sagu+Mauler), and here it is. I was about to say, "Rarely has a first sentence on a card been less relevant," before I realized that doing so would guarantee that [Crackling Doom](https://web.archive.org/web/20141007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) deals the final 2 points on Sunday.
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_en_ktk_charms.jpg)
+![](https://i.ormos.uk/3b/aa/3baadc5d14a0b08ba7fae59264b9792246df01c260595a9f54fc652cb46f1a05.jpg)
 
 [The Charms](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+%5BCharm%5D&set=+%5B%22Khans%20of%20Tarkir%22%5D)—With fifteen abilities to choose from, surely *somebody* is going to want a charm or two in their decks?
 

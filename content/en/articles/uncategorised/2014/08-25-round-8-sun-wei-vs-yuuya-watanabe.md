@@ -56,7 +56,7 @@ When Watanabe used [Thoughtseize](https://web.archive.org/web/20140825000000/htt
 
 Sun was forced to use [Rapid Hybridization](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rapid+Hybridization) to kill [Pack Rat](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s, but Watanabe was ready with a replacement. Failing to draw a second Island, Sun conceded with two [Frostburn Weird](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird)s in his grip. Weird game (pun intended).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r8_wei.JPG)
+![](https://i.ormos.uk/27/63/2763556c34248e0c1f03afb41228a7282440d180a75bab12296643214db58ed4.jpg)
 
 *Sun Wei stumbles on a rather awkward draw, involving three [Cloudfin Raptor](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor)s which were unable to evolve.* 
 

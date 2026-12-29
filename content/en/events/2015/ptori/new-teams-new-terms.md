@@ -60,7 +60,7 @@ In Asia, MTGMintCard has been gobbling up great players from all over, some from
 
 And in Latin America, the newly named Dex Protection includes people like Marcio and Pedro Carvalho, (22) Pro Tour *Fate Reforged* Champion Antonio Del Moral León, Javier Dominguez, Marcelino Freeman, Thiago Saporito (though he's sponsored by MTGMintCard), and newly christened Pro Tour Hall of Fame Class of 2015 member Willy Edel. Dex Protection has grabbed people from Brazil, Chile, Mexico, Portugal and Spain. Under the tutelage and guidance of Edel, the Brazilian godfather, and Spain's first Pro Tour champion, Del Moral León, the team is hoping to help Latin Americans reach even higher heights than they already have.
 
-![](http://media.wizards.com/2015/events/ptori/dex_protection.jpg)  
+![](https://i.ormos.uk/51/73/51731abe622147d7c5bdd3e6588056b6f3f91cf0eeb36252cfc367c8d0d91d4f.jpg)\
 *Team Dex Protection*
 
 Though there are teams the world over, the most jostling, bustling, and competition among teams undeniably happens in the North America. With many options to choose from, players will sometimes shift from team to team, trying to find the best fit for everybody. The Pantheon is known for its rigorous pre-Pro Tour schedule; Team Ultra PRO is a large number of disparately located players; Face-to-Face and ChannelFireball (who worked together for this event) have a staggering number of strong voices in the room. Whatever your testing style, there's a team that's right for you, and it just comes down to finding them.
@@ -73,7 +73,7 @@ Gaudenis Vidugiris has been living in New York for the last five years. With a f
 
 The Team NYC started informally, but they soon picked up some notable local players. Andrew Boswell, Mark Schmit, Bryan Gottlieb, Pro Tour Hall of Fame member Alan Comer, and Gerrard Fabiano all joined in some form or another (though Fabiano credits much of his sponsorship and testing also to Ice Imports and AEther Gaming).
 
-![](http://media.wizards.com/2015/events/ptori/teamnyc.jpg)  
+![](https://i.ormos.uk/9b/2d/9b2d8a92ee75907b259bb3b37b0db1b241c56cbf0d93d6589da90c90c4c36cc8.jpg)\
 *Team NYC (not pictured: Andrew Boswell, Gerrard Fabiano)*
 
 As far as how the team fared, Vidugiris said, "The main advantage was obviously getting to stay at home. Not having to take a week or two can really change things." He continued, "Because we weren't sharing a house, the testing started a bit earlier." Often the house method could be like a cramming session, while there was a more relaxed study period from Vidugiris. This was both good and bad. The team had a handle on the format…until last week.
@@ -98,7 +98,7 @@ The team will likely re-strategize the next time, and perhaps feel more confiden
 
 Lastly, I wanted to follow up with Pro Tour Hall of Fame member, Patrick Chapin. He recently switched from The Pantheon to Team Ultra PRO. We talked a bit at Grand Prix Dallas/Fort Worth, and he said he had loved his new teams' efficiency and communication when it came to Grand Prix preparations. He had talked about how Team Ultra PRO was full of players eager to get better, and eager to prepare. And with (2) Samuel Black heading the charge in the Midwest, while most of the other communication happened online, Chapin said their efficiency really worked well for him.
 
-![](http://media.wizards.com/2015/events/ptori/teamultrapro.jpg)  
+![](https://i.ormos.uk/97/ca/97cac428368fda720475d80f11d4892b140bbb01359e369df6797c02907560fd.jpg)\
 *Team Ultra PRO (Not Pictured; Bob Maher, Craig Wescoe, Matt Severa, Brian Kowal, Adrian Sullivan)*
 
 I grabbed him at the end of the round to follow up here in Vancouver, and he said, "I'd rather hold off on retrospectives until after the event to make sure I'm focusing on the right stuff." There's no way I could argue with that. And really, Chapin's response could bode well for the testing with his team. If finding the right fit for you is finding the team that allows you to get into that zone, and into that mindset, perhaps Chapin has found himself a good match.

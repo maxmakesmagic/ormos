@@ -82,7 +82,7 @@ It's *Conspiracy: Take the Crown* Preview Week. I'm going to introduce you to th
 
 As always, I like to begin by introducing you to the people who actually designed the set in question. I usually don't get too involved in the design of supplemental products, but I'm happy to say the design was in very good hands. Let's meet the team.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Main.png)
+![](https://i.ormos.uk/59/cc/59ccfcb1d68b34f1d579cbeb3918ebdf64f41d7cfbcd5e1efdb38642410e6ff5.png)
 
 **Shawn Main (lead)**
 
@@ -90,31 +90,31 @@ Just as the *Un*\- sets are my baby, *Conspiracy* is Shawn's. Shawn has always l
 
 The story could have stopped there, but it didn't. Many of you got your hands on *Conspiracy* and loved it. So much so that we decided to make another one—exceedingly quickly by historical standards. And, of course, it was clear who was going to lead the design. No one had more passion (or experience at this point) to make a second *Conspiracy* than Shawn. Today's story is going to be about that challenge and how Shawn and his teamed stepped up to meet it.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Davidson.png)
+![](https://i.ormos.uk/86/a2/86a2215ea4ce09fc941a910f02acc0efdb782de1087086303ed03923307389dd.png)
 
 **Nik Davidson**
 
 You all probably know Nik best as an author of many cool *Magic* stories. For instance, he's responsible for both the [Ob Nixilis](/en/articles/magic-story/2015/11-26-at-any-cost) stories and the [Tamiyo](/en/articles/magic-story/2016/05-11-stories-and-endings) stories. Most of you might not be aware that Nik has spent many years in R&D having his hands in all sorts of things like design and world building. Nik was the perfect fit for this design team, as he enjoys the quirkier side of *Magic* and has a great design aesthetic.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Hawley.png)
+![](https://i.ormos.uk/65/83/6583b4e4ff3ae98a14f4200d60eccb3d51360f235c7c42f58bb42a37a70f5c68.png)
 
 **Bryan Hawley**
 
 For a developer, Bryan's been showing up in a lot of design bios recently. He worked on both the design teams for *Eternal Masters* and *Eldritch Moon*. Bryan's biggest responsibility is being the content lead for *Magic Duels* (overseeing all the card content—which cards the players have access to as well as what goes into specific decks that you fight either with or against), but he's also very active in the Future Future League, our internal playtest league where we playtest the future to make sure we catch problems before all of you do. Bryan served as the development representative on the team, meaning he was responsible for overseeing the costing and power level to make sure playtests ran smoothly.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Nagle.png)
+![](https://i.ormos.uk/9e/3a/9e3ab2710373f53f99735819bfca63301bc56f64e487c6179662a13b18df8d0e.png)
 
 **Ken Nagle**
 
 Ken is a card-designing machine. He really enjoys multiplayer *Magic*. Ken was also on the original *Conspiracy* design team. Those three factors combined made him an excellent addition to *Conspiracy: Take the Crown*'s design team. One of the things I most enjoy about Ken as a designer is that he's excellent in finding new design spaces to explore. Once you point him in a direction, he'll turn over every stone trying to figure out how to make new and different cards. As *CN2* had the difficult task of working in a space that had already been mined once, Ken's abilities were put to good use.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Tabak.png)
+![](https://i.ormos.uk/90/aa/90aaeed886a25c55bc4bdeb177a0cde964a8ce890614db9fd6eac9b969e7d314.png)
 
 **Matt Tabak**
 
 Most people know Matt Tabak as the *Magic* rules manager. (He actually spends most of his time editing, but that just doesn't sound as glamorous.) What most people don't know is that Matt has been on a number of different design teams and has the knack for coming up with very unique card ideas. (Something about knowing the rules well makes you able to know where the odd spots lie.) Matt, along with Shawn and Ken, was also on the original *Conspiracy* design team and was eager to sign up for another chance to explore the multiplayer/Draft design space.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Digges.png)
+![](https://i.ormos.uk/52/36/5236895fdf70d0daf545134b733d21a5c47d401aeb5a3abcba14e4ef4445542e.png)
 
 **Kelly Digges**
 
@@ -148,7 +148,7 @@ Okay, so Shawn and his team recognized that *Conspiracy*'s success rested on its
 
 The solution in original *Conspiracy* was to create reasons why players could attack without being labeled a threat. For instance, the mechanic dethrone rewarded players for attacking the player with the most life. This worked as both a catch-up feature to focus energy on the person in the lead and an acceptable answer to why you were attacking. ("I'm just trying to maximize my cards. Nothing personal.")
 
-![Art by Mike Bierek](http://media.wizards.com/2016/images/daily/c4rd4r7_t7HD4QELBm.jpg)
+![Art by Mike Bierek](https://i.ormos.uk/c1/b8/c1b8ba5875d94524946b3629fc87754e4b77fa347b9e28a551e568eb54791bae.jpg)
 
 Art by [Mike Bierek](https://web.archive.org/web/20160815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mike+Bierek%22%5d)
 

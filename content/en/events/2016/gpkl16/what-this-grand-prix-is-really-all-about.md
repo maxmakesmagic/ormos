@@ -54,12 +54,12 @@ render_recovery: []
 ---
 Kuala Lumpur is a great metropolitan city of rapid socio-economic and cultural development that's really not that much different from *Kaladesh*. Today, hundreds of inventors are gathered at the Sunway Pyramid Convention Center getting ready to strut their stuff and hopefully pick up a bunch of Pro Points, some cash and prizes, or even a Grand Prix title.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_TrulyAsiaTournamentVenue.jpg)  
+![](https://i.ormos.uk/e4/cf/e4cf4a89e50a05cb79c85cf14edbbeff525cc6801a8df8ffacf3d9990227368b.jpg)\
 *The Sunway Pyramid Convention Center*
 
 However, a Grand Prix is far more than just a tournament. For many Malaysians, having a Grand Prix in their home country is a big deal. Let's take this opportunity to speak to some of the local players and have them share what this weekend means to them.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_TrulyAsiaJoeSohTerrySoh.jpg)  
+![](https://i.ormos.uk/1d/e7/1de75ba8c834ae55785b8300e59f1e76443138f50837e8c67b28ff28581c94bb.jpg)\
 *Veterans of the Malaysian* Magic *Community, Joe Soh and Terry Soh* 
 
 Some of you might be familiar with Joe Soh, finalist of Grand Prix Kobe 2015 and younger brother of Invitational winner Terry Soh. Instead of card-slinging this weekend, he has shouldered the responsibility of running Grand Prix Kuala Lumpur as the tournament organizer.
@@ -72,7 +72,7 @@ Aside from figuring which are the best cards in *Kaladesh* (Joe insists that it 
 
 For those who love shopping and night markets, Joe recommends Chinatown of Petaling Street. Not only is it vividly alive at night, its also a bargain-hunter's paradise. If you're interested in seeking a gastronomic heaven, Alor Street is where you want to be. Amidst oriental culture and heritage, it is also an excellent place to head for dinner or supper after attending the main event.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_TrulyAsiaMarket.jpg)
+![](https://i.ormos.uk/7c/15/7c15fe45932957f65bf07d3d72a650eab0b40872aa82e683a3779f3a9729cacb.jpg)
 
 His brother, Terry Soh, would be less-inclined to dive in, tempting as the cuisine may be. He's recently gained interest in bodybuilding, which means that his strict meal plans have convinced him to consume only wholesome chicken breasts and delectable brown rice.
 
@@ -92,13 +92,13 @@ To this day, we have no idea who was the wise soul who said that "nobody ever re
 
 In its essence, this is what the entire *Magic* experience is all about. Even if we don't get to see each other all the time, these opportunities allow us to refresh our web of ties through the Organized Play program, an initiative that has bonded each and every player so closely to one another.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_TrulyAsiaSunway2.jpg)
+![](https://i.ormos.uk/53/ec/53ec66685c8ad3775581ad884f883c241fe9834f529e36424b8bc6f0aeffdbac.jpg)
 
 For some others, it's about being an intensely patriotic person, not just to your country, but also to your team and to your friends. For Chye Yian Hsiang, he has other things on his mind other than winning Grand Prix Kuala Lumpur.
 
 The Grand Prix Hong Kong Champion and the current Malaysia National Champion confides, "If I'm here to compete, I want to do my very best. Playing to the best of your abilities is the highest form of respect for yourself and for everyone who is rooting for you. Outside a game of *Magic*, I'm a really happy-go-lucky guy, but when I'm locked in battle, I generally mean business."
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_TeamMalaysia2016.jpg)  
+![](https://i.ormos.uk/b0/4a/b04a28181f7f3604418651831a80d95910fa55fb96719b78fe9f1c14fb24f43d.jpg)\
 *From left to right: Chye Yian Hsiang, Shawn Khoo, Wee Pang Ming, and Rick Lee, your 2016 Malaysian Team and friends for life.*
 
 As a matter of fact, he just beat Shawn Khoo in Round 6, one of his three teammates who will be headed to the 2016 World *Magic* Cup in Rotterdam. Together with Wee Pang Ming and Rick Lee, they have been heralded as one of the strongest teams to have ever been assembled locally, so there are high expectations for the quad.
@@ -107,5 +107,5 @@ As a matter of fact, he just beat Shawn Khoo in Round 6, one of his three teamma
 
 Having said that, I've learned that sometimes the best journeys in life take you to a place that is not found on any map. Life is a great big canvas and you should throw all the paint you can on it. For each and every person in the room this weekend, they're in the process of creating unique memories of their own.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_TrulyAsiaKid.jpg)  
+![](https://i.ormos.uk/f6/63/f66310cf74592732409f76943e9c17bd28d44a6e1dda1fa3dc6ab3a8b020fa88.jpg)\
 *A nine-year-old participating in the main event with a deck he built himself! A master deckbuilder in the making?*

@@ -78,7 +78,7 @@ The dragons are here!
 
 I had become used to the *Khans of Tarkir* artwork, showcasing dragon skulls and bones scattered around the landscape. When I went to go look over the finished *Fate Reforged* cards, the contrast was incredibly stark. No really. Dragons are here.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_ztdn8vgw5e.jpg)
+![](https://i.ormos.uk/57/35/5735864386610bd30fdcb9f382f86c6d2cd1ba5984224adbcec884bd2097b8df.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Karl+Kopinski%22])
 

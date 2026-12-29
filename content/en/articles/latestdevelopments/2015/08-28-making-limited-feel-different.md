@@ -73,7 +73,7 @@ The simplest version of this is for multicolor blocks like *Khans of Tarkir*. Th
 
 *Magic Origins* is a Limited environment with almost no mana fixing. This was a deliberate change to make it feel different from *Khans*. While you certainly can play a five-color deck if you want, you will find very little in the way of support to get you there. Sure, you can play four [Evolving Wilds](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) if you open that many, but it's not going to do a lot for you. The format is deliberately trying to push people into one- or two-color decks, and the way to do that is to eliminate easy mana fixing.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Days-Undoing.jpg)
+![](https://i.ormos.uk/75/43/75438ed3eadc04a57396c3f5b1a5ae15d87c3a805e395f8cfeaf21ad01552aa0.jpg)
 
 [Day's Undoing](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day%27s+Undoing) | Art by [Jonas De Ro](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -93,7 +93,7 @@ There is no doubt that *Origins* is a fast Limited format. That was intentional,
 
 The truth is there isn't one speed that is right for all games of *Magic*. Some people like fast formats, and some people like slow formats. Each one has advantages and disadvantages, and it is up to development to provide a healthy mix of formats, as well as ways for every format to have fast and slow decks. If you look at formats like the aforementioned *Khans*, *Shards of Alara*, or *Ravnica* and *Return to Ravnica*, they tend to be a little slower because they are all about multicolored cards. We are encouraging players to play multicolored decks, and need to give them time to develop, so we tend to make the formats have fewer strong low-drops. We want enough that it isn't always right to go three or more colors, but not so much that you can't do the thing the format is about. Other sets, such as *Shadowmoor*, *Origins*, and *Zendikar*, led to fast formats, and they tended to be based around mechanics that encouraged aggression.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Goblin-Glory-Chaser.jpg)
+![](https://i.ormos.uk/bf/0d/bf0dbd880a4a26634b3eb6afc95a5b01e15dc1d9c6a0082fc46b4bdd70024034.jpg)
 
 [Goblin Glory Chaser](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Glory+Chaser) | Art by [Greg Staples](https://web.archive.org/web/20150828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Staples%22%5d)
 

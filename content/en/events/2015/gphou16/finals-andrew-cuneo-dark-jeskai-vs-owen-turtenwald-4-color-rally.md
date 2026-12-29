@@ -64,7 +64,7 @@ Cuneo and Turtenwald confirmed their seedings with the feature match judge to de
 
 “Is it too late to try to improve on that?” Cuneo asked.
 
-![](http://media.wizards.com/2016/events/gphou16/finals_Owen.jpg)  
+![](https://i.ormos.uk/44/92/4492dcb31f0059dc93d187da4d1eca7a4ae1884ab27e0f62e2e47963409b4f3c.jpg)\
 *Owen Turtenwald*
 
 # The Games
@@ -84,7 +84,7 @@ With no white mana in play, Cuneo looted away a Gideon, played a [Painful Truths
 
 Turtenwald wasn't able to recover, as Kalitas put Cuneo's life total out of immediate danger and robbed Turtenwald of graveyard food for his copies of [Rally the Ancestors](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors). Cuneo took the first game.
 
-![](http://media.wizards.com/2016/events/gphou16/finals_Cuneo.jpg)  
+![](https://i.ormos.uk/e0/ff/e0ffd737837cd671980b7138359f0e77b969efa398f6600888421040d0ab5a7c.jpg)\
 *Andrew Cuneo*
 
 “I could have cast [Collected Company](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) the turn I played [Reflector Mage](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage),” Turtenwald said as the players sideboarded for Game 2, “but bouncing Tasigur just seemed too good. Plus, you only have that one [Duress](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) in your deck.”

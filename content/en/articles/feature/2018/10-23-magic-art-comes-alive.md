@@ -88,7 +88,7 @@ Not all that long ago, such a display would be considered impractical, but for o
 
 "This art needs to be in a museum, and that's always been my goal," Linnemann explained. "It's an emerging art field and it's a process. I can't win a Pro Tour, but I know I can help raise *Magic* art to the level of being in a museum. *Magic* isn't basement door copy, and it's become normal to be a fan of it. Look, maybe you can't play \[Friday Night *Magic*\] every week, but you hang a piece of *Magic* art on the wall and you're still interacting with the game. You're only going to see more of that in the future."
 
-![Descendants' Path](https://media.wizards.com/2018/images/daily/lHayjHci63.jpg)
+![Descendants' Path](https://i.ormos.uk/ae/bc/aebc7888ae3686d58dd628d85aa6151346ee0923c96f6e676f0419a7ca41f533.jpg)
 
 *The original art of [Descendants' Path](https://web.archive.org/web/20181023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descendants%27+Path) was the biggest hit at the Japanese exhibition.*
 
@@ -96,7 +96,7 @@ Content creation like Linnemann's own articles and innovative approaches like Rh
 
 It's a world that Gaglio is thrilled to be living in—and one he never envisioned when he was first introduced to *Magic* as a kid, too young to fully understand the game but old enough to stare at the art on his cards, his favorite being Patagia Golem by Kev Walker. Like thousands of players before and after him, Gaglio was hooked on *Magic*—just not in the way you might expect.
 
-![](https://media.wizards.com/2018/images/daily/FUUWFff1yw.png)
+![](https://i.ormos.uk/c8/63/c8638f826c5a42bbd0495e1ff5c7818cf6c3987f0e9bc6b18510eee8252417bb.png)
 
 "I bought cards exclusively for the art, just admiring it," he recalled. "Then when I came back to the game years later it was Baleful Strix that caught my eye. You get introduced to the richness of the gameplay but sometimes you go full circle and go back to the art that caught your eye in the first place."
 

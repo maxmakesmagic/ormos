@@ -82,7 +82,7 @@ The topic is color-pie bleeding. The foundation of *Magic* is the color pie, whi
 
 Today's article is going to examine why we bleed the color pie and how exactly we do it. It turns out there are right and wrong ways to do it, so today's article will walk us through all the rationale behind why and how we do it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FoeRazerRegent.jpg)
+![](https://i.ormos.uk/0e/51/0e51c5223bd393bd3b92c715ca4307c2dd7505a3c92f31f760f2086b6ab153de.jpg)
 
 [](https://web.archive.org/web/20150406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foe-Razer+Regent)Foe-Razer Regent | Art by [Lucas Graciano](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lucas+Graciano%22%5D)
 
@@ -194,7 +194,7 @@ This group sees the color pie as an unneeded and unwanted set of rules. These pl
 
 This group sees the color pie as a sacred thing. As far as these players are concerned, no color bleeding should occur. Every time a color bleed card is printed it is documented and then commented upon. These players constantly pressure us to never color bleed again. Their response to the cycles of Dragons in *Fate Reforged* and *Dragons of Tarkir*: "No, no, no, no. What's next? Black creatures that must attack and red creatures that cannot block?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_GleamofAuthority.jpg)
+![](https://i.ormos.uk/48/8c/488cb728d20e11b2c99351882e9e113368f39a72d271dbd2a8c61bbed4f50a70.jpg)
 
 [](https://web.archive.org/web/20150406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gleam+of+Authority)Gleam of Authority | Art by [Jakub Kasper](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jakub%20Kasper%22%5D)
 

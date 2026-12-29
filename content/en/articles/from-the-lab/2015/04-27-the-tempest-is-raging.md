@@ -71,7 +71,7 @@ Greetings, laboratorians! Today we're kicking off *Tempest Remastered* Week, in 
 
 Even better, most of these cards aren't powerful removal spells like [Path to Exile](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) or premium creatures like [Tarmogoyf](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). Most of them are combo engines that formed the basis for entirely new decks.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Aluren.jpg)
+![](https://i.ormos.uk/8c/65/8c657a9703faa8f5c963782781a7919cf13eecba67521c67d42ff261e7969c1b.jpg)
 
 [Aluren](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) | Art by [April Lee](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22April+Lee%22%5d)
 

@@ -77,7 +77,7 @@ The sylex had gone off in the Blind Eternities. Holes had been punched in the sp
 
 So, to comfort herself, she touches the heavy clod she lifted from the red earth, but the dirt does not reassure her like the familiar soil of her homeworld, Zendikar. She squeezes it between her fingers. She asks the plane how it feels, but it does not answer. Perhaps the damage extends beyond her spark, right to her animist powers.
 
-![](https://media.wizards.com/2023/images/daily/qTHy8BphhMfW.jpg)
+![](https://i.ormos.uk/6b/b6/6bb617a29f0c53fd4f970e71b321e7dd039c6e576a3b18d8652b5b04e01c94ff.jpg)
 
 Art by: [Tuan Duong Chu](https://web.archive.org/web/20230501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Tuan%20Duong%20Chu%22])
 
@@ -235,7 +235,7 @@ The beast lunges, but this time Nissa is ready. She vaults upward onto its back.
 
 She doesn't want to hurt the creature, but she needs to immobilize it. She drives her sword into one of the lightning cracks on its flank—not too far, just a prick for something so large. Green magic unwinds from the blade, solidifying into thick, spiked vines that pierce the creature's leg and wrap around its body. The beast bucks wildly before dropping to its damaged knee. The movement throws Nissa into the air, and she has barely enough time to tuck into a roll before hitting the ground.
 
-![](https://media.wizards.com/2023/images/daily/hFx4TWhOlPxO.jpg)
+![](https://i.ormos.uk/7f/ea/7fea02453ff940943727c4009be596393e92b30908514abd1dae40fc2d5d3138.jpg)
 
 Art by: [John Tedrick](https://web.archive.org/web/20230501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22John%20Tedrick%22])
 
@@ -435,7 +435,7 @@ Nissa is greeted by ringing deep in her ears, but she refuses to be deterred. Wi
 
 The plane answers. It too was cut off from everything it knew, from the connections it had made. It, too, was scarred by Phyrexia and is growing into something new. It forgives her, and Nissa can finally forgive herself.
 
-![](https://media.wizards.com/2023/images/daily/f4zgjWnQUreQ.jpg)
+![](https://i.ormos.uk/c6/06/c60644f536984622d8a718ca2ce3c02213d31918b30b5a509168f2f663795b87.jpg)
 
 Art by: [Wisnu Tan](https://web.archive.org/web/20230501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Wisnu%20Tan%22])
 
@@ -509,12 +509,12 @@ They move toward the portal and each place one foot on the threshold. Nissa wave
 
 Hand in hand, Chandra and Nissa step through the portal into just one of infinite possibilities.
 
-![](https://media.wizards.com/2023/images/daily/sJMuLecruLIR.jpg)
+![](https://i.ormos.uk/e6/0d/e60d5971b6822789b4631ddd7c55fc91e395fccf571c541df176199a0ec9e684.jpg)
 
 Art by: [Livia Prima](https://web.archive.org/web/20230501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Livia%20Prima%22])
 
 * * *
 
-![MAT Banner 1](https://media.wizards.com/2023/images/daily/5e6jiYlD0oJh.jpg)
+![MAT Banner 1](https://i.ormos.uk/3f/1e/3f1e6699784d94757500d5c23fd35bff5488c58b9959768fbd5ea6e1cb0ce88a.jpg)
 
 [Visit our *Magic Story* hub](https://web.archive.org/web/20230501000000/https://magic.wizards.com/en/story) to catch up on the latest stories, then learn more about [*March of the Machine*](https://web.archive.org/web/20230501000000/https://magic.wizards.com/products/march-of-the-machine) and [*March of the Machine: The Aftermath*](https://web.archive.org/web/20230501000000/https://magic.wizards.com/products/march-of-the-machine) to start playing. You can purchase *Magic* from your [local game store](https://web.archive.org/web/20230501000000/https://locator.wizards.com/), online at Amazon (for both [*March of the Machine*](https://gtly.to/XkWuLY3ab) and *[March of the Machine: The Aftermath](https://gtly.to/God2e8cdO)*), and elsewhere *Magic* is sold.

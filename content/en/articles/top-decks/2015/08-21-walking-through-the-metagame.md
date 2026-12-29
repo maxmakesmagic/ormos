@@ -71,7 +71,7 @@ It's [Hangarback Walker](https://web.archive.org/web/20150821000000/http://gathe
 
 Here are the Top 16 decks, broken down by archetype:
 
-![](http://media.wizards.com/2015/images/daily/TD20150821_Top16.jpg)
+![](https://i.ormos.uk/3e/d9/3ed91f62a3b491d80ea6484a638704ee370ec82a0bdb174361347577a8359e91.jpg)
 
 The most popular list, Abzan Hangarback, looks like this:
 

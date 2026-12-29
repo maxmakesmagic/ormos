@@ -67,7 +67,7 @@ Take command in one of those clashes at your local game store June 2–4 during 
 
 You can even win prizes, including [*Commander (2021 Edition)* decks](/en/articles/announcements/2021/04-05-commander-2021-edition-decklists), featuring *Strixhaven: School of Mages*!
 
-![Commander (2021 Edition) featuring Strixhaven: School of Mages](https://media.wizards.com/2023/images/daily/stx_commander_products.png) 
+![Commander (2021 Edition) featuring Strixhaven: School of Mages](https://i.ormos.uk/6f/a4/6fa4aa9d542d55182c5aac5aba4b5eb0275f4ccaf2ae9abab533c29556d748a1.png)
 
 Whether you're new to *Magic* or you love the Commander format, this event is for you. You'll be evenly matched using preconstructed Commander decks—just purchase one that inspires you and have fun!
 

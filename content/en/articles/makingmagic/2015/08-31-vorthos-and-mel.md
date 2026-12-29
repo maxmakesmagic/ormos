@@ -86,7 +86,7 @@ There are a number of things I want to talk about, but let's start with the most
 
 The point of a psychographic is to try to understand the psychological motivation behind why a person enjoys what they enjoy. It's not about the "what," but the "why." Now, this can get confusing, because when I talk about design, I focus on the "what." I talk about how a card appeals to Timmy or to Jenny. I talk about making a "Spike card" or a "Tammy card." I often appear to be very focused on the "what," because I'm trying to make something tangible. I think that can shift the focus away from what the psychographics actually indicate.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SOM_Grand-Architect.jpg)
+![](https://i.ormos.uk/f8/db/f8db45393d9b8db3fcdc3098dd5c3135a26e00799cec922d38f9b992f704c29b.jpg)
 
 [Grand Architect](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect) | Art by [Steve Belledin](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven+Belledin%22%5d)
 
@@ -102,7 +102,7 @@ Perhaps I can best explain with an analogy. Let's take an art museum. Suppose th
 
 Both are important to understand. The first helps them figure out how to attract people to the museum and make them enjoy the experience while they're there. The second helps them deduce what art they want to have. Now, there is overlap. Certain styles of art can help reinforce certain psychological needs, but it's still a difference between "why" and "what."
 
-![](http://media.wizards.com/2015/images/daily/cardart_ISD_Endless-Ranks-of-the-Dead.jpg)
+![](https://i.ormos.uk/7f/2d/7f2d39eb44d8111e9ddb58cc8f2892439a7e9d02da0f62e0935b83a2f2d4fccd.jpg)
 
 [Endless Ranks of the Dead](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Ranks+of+the+Dead) | Art by [Ryan Yee](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 
@@ -118,7 +118,7 @@ I've spent years with the player psychographics, trying to get a better handle o
 
 I bring this up because the aesthetic profiles have also proven very useful, but it's taken me time to understand and appreciate them. Vorthos was first created [in a flavor column](/en/articles/savortheflavor/2005/08-31-snack-time-with-vorthos) written by Matt Cavotta back in 2005, ten years ago. At the time, I used the psychographics mostly to focus on gameplay, and Matt felt that there were many players who enjoyed flavor aspects that were not being represented. Thus, he created Vorthos. (I would later spend more time [explaining how the psychographics could interact with different facets of the game](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4).) I later created Mel as a companion for Vorthos to represent what I thought, at the time, was the other end of the aesthetic scale (more on this in a moment). This meant that I spent a lot of time in the early years focused on why Vorthos and Mel weren't psychographics, but it took me time to start appreciating them for what they were. It also took a while to grasp how understanding what they represented would help us in making the game.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Sylvan-Bounty.jpg)
+![](https://i.ormos.uk/4c/f5/4cf55871c4a8be8b6d19fa85547dcd60e0fbb95b158093cedb3f3f1114c82347.jpg)
 
 [Sylvan Bounty](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Bounty) | Art by [Chris Rahn](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -184,7 +184,7 @@ Seeing cards like [Rescue from the Underworld](https://web.archive.org/web/20150
 
 What these two aesthetic profiles represent is how players can find beauty in the game. The label of "Vorthos" or "Mel" simply means you are high enough on the scale that you use the term to self-identify where you find beauty. It is possible to be both a Vorthos and a Mel, or to be neither. Also, being a Vorthos and/or a Mel doesn't necessarily impact your psychographic, because each one can be applied alongside the aesthetic scale.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Splinter-Twin.jpg)
+![](https://i.ormos.uk/08/02/080229bfd86c25bbb8e86f318fd4e3780d78bd69dd12e5f422b1e6425d1ff4ab.jpg)
 
 [Splinter Twin](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) | Art by [Goran Josic](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Goran+Josic%22%5d)
 

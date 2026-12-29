@@ -63,7 +63,7 @@ Meeting in the feature match area in the fourth round, the first Modern round, w
 
 The Scots had done somewhat better. Famously, returning captain Stephen Murray had led the Scottish team to a Top 8 finish at last year's WMC. This was actually Murray's fourth time on the team, while all of his teammates were first timers.
 
-![](http://media.wizards.com/2016/events/2016wc/WMC-20161118-940.jpg)
+![](https://i.ormos.uk/59/e2/59e247655fce87facf9fbc67b919ed9b3df2b0b25d79272032a2565804f2a6a4.jpg)
 
 For decks the Scottish had chosen Infect piloted by Marc Ferguson, Abzan in the hands of Brandon Balfour, and Blue Moon run by Stephen Murray. Their fourth, Kevin Pass, took a pass on this Modern portion and instead acted as a coach.
 
@@ -93,7 +93,7 @@ The second game proved more interesting. For one thing, Su missed his land drop 
 
 However, Liliana's first ability allowed Su to get a free [Obstinate Baloth](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth) onto the battlefield, while a pair of [Sakura-Tribe Elder](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)s helped with his mana. Still, Balfour's army came crashing in and Su was still in trouble.
 
-![](http://media.wizards.com/2016/events/2016wc/WMC-20161118-934.jpg)  
+![](https://i.ormos.uk/72/64/7264386f16ccb1f0556252057054c7d2c03cddab2e53cfe91fad8450c3bd4eff.jpg)\
 *[Liliana of the Veil](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) and [Tarmogoyf](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) have put Brandon Balfour (left) in a good spot against Brian Su.*
 
 [Khalni Heart Expedition](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition) and a fetch land brought Su to seven lands yet, and he cast [Primeval Titan](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). One triggered ability of [Primeval Titan](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) and one triggered ability of [Valakut, the Molten Pinnacle](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) later, Liliana was gone, and in the absence of the planeswalker the Titan proved quite the roadblock.
@@ -112,7 +112,7 @@ In the first game, Murray kept an opening hand with [Lightning Bolt](https://web
 
 Murray again kept five lands for the second game, but this time his spells were [Ancestral Vision](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision), which was suspended before Wilson could cast [Inquisition of Kozilek](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), as well as [Cryptic Command](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) which was [Inquisition](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition)-proof.
 
-![](http://media.wizards.com/2016/events/2016wc/WMC-20161118-938.jpg)  
+![](https://i.ormos.uk/03/be/03be02d9d3287cb51f46b630b9430f83758b318c3186bf86887d6934d5bb192a.jpg)\
 *Jacob Wilson (right) considers his move carefully against Stephen Murray.*
 
 A long game developed where Wilson was pulling ahead with [Lingering Souls](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) tokens and [Liliana of the Veil](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). But then came a brutal turn that changed everything. [Izzet Staticaster](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Staticaster) killed all the tokens, [Lightning Bolt](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) struck down Liliana, and [Blood Moon](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) reduced Wilson to just one source of black mana and lots of red. Wilson never recovered and [Keranos, God of Storms](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keranos%2C+God+of+Storms) attacked for the win some time later.

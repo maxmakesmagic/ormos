@@ -92,7 +92,7 @@ But of course, no episode of *Magicbusters* would be complete without a wild hos
 
 \[*As Gavin snaps his fingers, smoke pours out from the floor, and then, as if by magic, a tall, 20-something woman with brown hair, a green dress, and a copy of the John Green book* The Fault in Our Stars *in her hands appears sitting in the chair opposite Gavin.*\]
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Telling-Time.jpg)
+![](https://i.ormos.uk/22/d5/22d52c4d236bcea759047d401e52797f64299e8b501c988f7f56de0c539374d0.jpg)
 
 [Telling Time](https://web.archive.org/web/20151207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time) | Art by [Scott M. Fischer](https://web.archive.org/web/20151207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Scott+M.+Fischer%22%5D)
 

@@ -67,7 +67,7 @@ One step at a time, though.
 
 As for Yam, he reached Gold before even headed for Round 16, but admitted that he had only one shot at Platinum and a slot at the World Championship. Basically, every win here would gain him additional prize money, but only a Pro Tour victory could allow him to bag it all. In order to advance to the finals, he had to try his best in beating the titan across him.
 
-![](http://media.wizards.com/2017/events/pthou/sf_pv_yam.jpg)  
+![](https://i.ormos.uk/ee/98/ee9846addfa3bfecc5784ffcfd89e39e3a9f61b9bb2b62f8aefe9b6a1a76e876.jpg)\
 *While Paulo Vito Damo da Rosa was playing for a shot at Player of the Year, Yam was looking to go all the way to turn a great finish into something even better.*
 
 # The Decks
@@ -86,7 +86,7 @@ Once both players were happy with their opening seven, Damo da Rosa busted of th
 
 Since Yam was land-flooded, the best he could do was to summon [Bomat Courier](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) and attack with it before discarding two Mountains to try and catch up. However, in the face of Damo da Rosa's ballooning [Bomat Courier](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) (with four cards tucked away) and four other creatures, there was little Yam could do to recover.
 
-![](http://media.wizards.com/2017/events/pthou/sf_pv.jpg)  
+![](https://i.ormos.uk/10/57/10572ddfb210b3dc92aba1d8f1b36ea2a94587764ce9f2cef6978aa278990798.jpg)\
 *Damo da Rosa keeps his cool, his twelfth Pro Tour Top 8 showing his experience playing on Sunday.*
 
 In Game 2, Yam led with a second-turn [Soul-Scar Mage](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage) which Damo da Rosa tried to [Shock](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock). Yam responded with a [Shock](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) of his own, triggering Prowess and keeping it alive. A minor kerfuffle occurred when Yam pointed [Incendiary Flow](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Flow) at [Earthshaker Khenra](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra). Since [Soul-Scar Mage](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage) was on the battlefield, [Incendiary Flow](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Flow) did no damage (putting -1/-1 counters instead) which meant that Damo da Rosa's [Earthshaker Khenra](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra) could sit in the graveyard instead of being exiled. However, Damo da Rosa killed [Soul-Scar Mage](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage) with [Chandra, Torch of Defiance](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance), only to have Yam's [Bomat Courier](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) take her down. With one card in hand, things looked terrible when Damo da Rosa presented [Hazoret the Fervent](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent). Yam sacrificed [Bomat Courier](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) for one card, in a desperate attempt to find his own Hazoret.
@@ -99,7 +99,7 @@ Nonetheless, Yam continued to press damage, even if it meant the loss of card ad
 
 Damo da Rosa summoned [Hazoret the Fervent](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) with four cards in hand. Playing a couple of lands and offloading a couple of removal spells, Damo da Rosa finally reduced his hand size down to one, which meant Hazoret was online from every single turn going forward.
 
-![](http://media.wizards.com/2017/events/pthou/sf_yam.jpg)  
+![](https://i.ormos.uk/01/91/01917e1351c0454e58d58ddd6b16b01e47324c7b848f25e2bf1e3b42431a4f72.jpg)\
 *2016-17 was the first season Yam achieved Gold in the Pro Club. Two more wins would upgrade that to Platinum.*
 
 However, since Yam was able to press a lot of damage in the early game, Damo da Rosa was down to 2 life, and [Ramunap Ruins](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramunap+Ruins) from Yam was able to steal the game from the jaws of death.
@@ -126,7 +126,7 @@ Sensing death, Damo da Rosa held back both his creatures and five mana, for two 
 
 When Damo da Rosa flipped over [Chandra, Torch of Defiance](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) to lock in the final 2 damage, Yam extended the hand and wished Damo da Rosa good luck in the finals.
 
-![](http://media.wizards.com/2017/events/pthou/sf_handshake.jpg)  
+![](https://i.ormos.uk/af/bf/afbf11a139453ff24e48690ca82a8f5a982563b3ec8a64312f77e212f29d5fe6.jpg)\
 *It was a painful and unexpected ending, but without anything left, Yam offered the handshake, as Damo da Rosa continued his pursuit of Player of the Year.*
 
 After the match, Yam retreated to a silent corner and wiped his tears away before sharing some of his heart-felt thoughts with us.

@@ -83,7 +83,7 @@ render_recovery:
 ---
 *Everything old is new again.* It's the refrain to a song that is old, yet probably new to you. Consider it a piece of the poetic justice that's Modern Week; without a past, the moniker "modern" means little.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf166_newtonNew.jpg)
+![](https://i.ormos.uk/43/ac/43ac1a03bc9ef62f1ba826b98bf23b99088e5bcded2ab00bf7192090bf20dfb6.jpg)
 
 Isaac Newton wrote, in a letter to Robert Hooke, "If I have seen further it is by standing on the shoulders of giants." He was referring, of course, to the mathematical forefathers that laid the foundations of Newton's greatest legacy, calculus. And, to be perfectly clear, Newton was also not known to be the most humble of mathematicians either.
 
@@ -106,7 +106,7 @@ Each of these mean different angles, and like player psychographic profiles, the
 
 **Rattlesnakes** are, for the most part, *not* sneaky. These are cards you play out front, in the full view of the table, to make a statement without necessarily stating anything. While nearly any card can have a bite to it, only some of them telegraph the bite in advance. Those are the rattlesnakes.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf166_snakes.jpg)  
+![](https://i.ormos.uk/71/ff/71ff4ab68b4de0ef44e1c9f94ac141c686a1ab4eff496e38bd6be9a04ea926bd.jpg)
 
 The point of using rattlesnakes isn't to make biting less effective—though giving your opponents the heads-up will certainly do that—but to encourage attention *elsewhere*. "Don't attack me!" is what these cards cry. "Go away, or I shall taunt you again!" is the sheepish cry you make from on top of your ramparts.
 
@@ -122,7 +122,7 @@ Classically, some examples of rattlesnakes include [No Mercy](https://web.archiv
 
 **Gorillas** are the powerhouses you drop onto the battlefield. These cards, like rattlesnakes, are played visibly and openly but affect things *immediately*. The bigger, splashier, and heavier the effect the more gorilla it's got inside of it.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf166_gorillas.jpg)  
+![](https://i.ormos.uk/60/8b/608be70f41a3de55854ed7c19da4f3739d077f88adcabb7a22d99f4c2df54e24.jpg)
 
 Using gorillas is often a function of getting things done; when opponents pull ahead, put too many things onto the battlefield, or hide behind a wall of defensive entrenchment, letting a few gorillas loose should rattle the game back into motion.
 
@@ -138,7 +138,7 @@ Between [Maelstrom Pulse](https://web.archive.org/web/20111101000000/https://gat
 
 **Spider** cards aren't cards like [Giant Spider](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider). In fact, most of **Magic**'s Spiders would be best classified as rattlesnakes: they nudge flying attacks to be aimed somewhere else. Actual *spider* cards are the sneaky jabs that take opponents by surprise. These are the cards that by themselves, or in concert with an innocuous companion, create a situation you're taking advantage of.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf166_spiders.jpg)  
+![](https://i.ormos.uk/50/d0/50d08c479cb33061663e26edb547b1db538802e2423c3c2e27f1e45cbe94a1cc.jpg)
 
 While basic spells like [Terror](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) and [Doom Blade](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) are somewhat like spiders, the real deals encourage your opponents into reckless endeavors. When you present a situation that someone else can't resist jumping in on you have just the place that spiders love to weave a web of intrigue.
 
@@ -156,7 +156,7 @@ As you can tell, I enjoy spider cards and the interesting things they can do. [V
 
 **Pigeons** are an entertaining lot. These are the cards that specifically call out to multiplayer, and significantly grow in value every time someone sits down at the table. Thriving off of more players is a pretty sweet idea if you like playing multiplayer.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf166_pigeons.jpg)  
+![](https://i.ormos.uk/c2/a0/c2a0f95312bf55d09d58c52cc4fdd9e6b8f8809c0b0fe4958d7f04999ff99f17.jpg)
 
 Pigeon cards, though, are selfish when used. You not only benefit from using them, but get much more as the players stack up. However, pigeons are the meat and potatoes of multiplayer, and a handful of "more for your money" cards will always make an appearance.
 
@@ -174,7 +174,7 @@ It's [Lurking Predators](https://web.archive.org/web/20111101000000/https://gath
 
 **Cockroaches** are *annoying*. Cockroaches are *disgusting* (to other players). Cockroaches help survive even the apocalypse. Like the primeval bugs that have been around for *hundreds of millions of years*, cockroaches keep you in a game far longer than any other type of card.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf166_roaches.jpg)  
+![](https://i.ormos.uk/87/c2/87c2292e3f1fd3b11e72a4ed4685aa4ed432c1ab2258d508f63da1bcb37ef52d.jpg)
 
 Using cockroaches is a bit of a bore. Because they don't really die, or bring things back repeatedly, they work against creating a variety of situations. And the scuttle of annoying, *undying* bugs will call out gorillas your opponents are packing. Combining pigeons and cockroaches are the most elementary of multiplayer strategies: get more and keep it longer.
 
@@ -192,7 +192,7 @@ Classic cockroaches are exemplified by [Spiny Starfish](https://web.archive.org/
 
 Finally, **plankton** is the reason some of us enjoy multiplayer so much more than duels: *everyone* can get in on something. Plankton, the root of the food chain, *feeds* games by giving players things that they want.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf166_plankton.jpg)  
+![](https://i.ormos.uk/dd/47/dd47c629c3cb0c72a2f3b92c4a2744afedac0b08260d5740d89facf9082420f8.jpg)
 
 Plankton are the cards that inspire "Group Hug" decks that work to help other players, rather than hinder or hurt them. This doesn't mean using these cards is necessarily detrimental to your own approach, just that instead of splash damage it's splash *awesome* getting painted about.
 

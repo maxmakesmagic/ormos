@@ -69,7 +69,7 @@ render_recovery:
 ---
 I've heard Commander described dozens of ways. Positive descriptions are the usual fare, but I have my own set of "elevator speech" breakdowns to entice the curious. But not all explanations are so endearing. One I've heard that stands out is: "Isn't that the format where everybody just plays Wraths?"
 
-![](http://media.wizards.com/2014/images/cardart/cardart_smokestack_v14.jpg)
+![](https://i.ormos.uk/6f/9b/6f9bdd0856caf3a415c1b4f1f2502e8df2306834aa88194d22e60dffc1ffebb8.jpg)
 
 [Smokestack](https://web.archive.org/web/20140814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack) | Art by [Daniel Ljunggren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daniel%20Ljunggren%22%5D)
 

@@ -58,7 +58,7 @@ Going into the weekend, the two most popular archetypes on *Magic Online* (where
 
 # A Broad Breakdown
 
-![](http://media.wizards.com/2017/events/ptakh/Broader-Archetype-Breakdown.jpg)
+![](https://i.ormos.uk/56/fe/56fe08d942187a7a8705788cee1adfa70d97046007a9dbe5ffad8e73986ad8d1.jpg)
 
 This pie chart (which groups similar decks together into broader archetypes) indicates that there are three top decks in Standard.
 

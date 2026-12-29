@@ -80,7 +80,7 @@ What are *Masters* sets trying to do? Where are they headed? And most of all, wh
 
 Let's go on a bit of a journey.
 
-![Tarmogoyf](https://media.wizards.com/2018/images/daily/cardart_MM_Tarmogoyf.jpg)
+![Tarmogoyf](https://i.ormos.uk/a1/4a/a14a5c41086fdae2c63bf72eda5a5f3d7e8a5b11c6101356b7bda9c190dee8a0.jpg)
 
 [Tarmogoyf](https://web.archive.org/web/20180222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) | Art by [Ryan Barger](https://web.archive.org/web/20180222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Barger%22%5d)
 
@@ -88,7 +88,7 @@ To understand how we got here, let's go back to how these all started in paper.
 
 In the beginning, there was *Modern Masters*.
 
-![](https://media.wizards.com/2018/images/daily/THbVhwjBXn.png)
+![](https://i.ormos.uk/4b/af/4baf26f4b9dc2e1949b640a8db92f632ce32d614f26b5dec67253b858f9aa62e.png)
 
 Early in my time at Wizards, a project named "Project Picasso" was put onto the calendar. The goal of this product was to provide reprints of Modern staples for players who needed them.
 
@@ -112,7 +112,7 @@ We released the set, it was a huge success, players loved it, and I now have man
 
 And that meant it was time to start work on a second set.
 
-![](https://media.wizards.com/2018/images/daily/Dhiko5II8z.png)
+![](https://i.ormos.uk/ba/c6/bac6be690304e474b8b3fe80ca4c2da70fd6fe94213ce2b067f736137647cf7d.png)
 
 It quickly became apparent that players needed even more cards for Modern, and we wanted to oblige. So we leapt into designing the set that would become *Modern Masters 2015 Edition*.
 
@@ -130,7 +130,7 @@ We worked hard on the set, crafted the Limited environment, and released it. Onc
 
 It was clear that *Masters* sets were here to stay. And the next time around, we did something a little different.
 
-![](https://media.wizards.com/2018/images/daily/LjZHG74aqo.png)
+![](https://i.ormos.uk/9c/bf/9cbf745054701c5bd6717334fb50a46096ea1bfe2b5f3a554686bb1d83f02949.png)
 
 After two consecutive editions of *Modern Masters*, we decided to branch out and go for something new: *Eternal Masters*.
 
@@ -150,7 +150,7 @@ As it turns out, there are a *lot* of players in the second and third camps. Tha
 
 Keep this in mind as we examine the next set in the line.
 
-![](https://media.wizards.com/2018/images/daily/1ZuPYiksYS.png)
+![](https://i.ormos.uk/a0/3c/a03c65ecd9502c723450919c589c4ef50cf76b5808027c0ec8ed0bdfff12a3a0.png)
 
 *Modern Masters 2017 Edition* might be my favorite of the *Modern Masters* sets. There's something about a crazy multicolor soup format that just allows you to piece together powerful gold cards that makes it a blast. I heard similar things from others as well, and I hope you had a good time with it.
 
@@ -162,7 +162,7 @@ We had learned a lot from these first four *Masters* offerings. And it was time 
 
 So, where are we today?
 
-![Jace, the Mind Sculptor](http://media.wizards.com/2017/images/daily/cardart_EMA_Jace-the-Mind-Sculptor.jpg)
+![Jace, the Mind Sculptor](https://i.ormos.uk/0b/51/0b51a732e9a3362a22f254b2e6dacb500846d415c54d6a2363de3d7b32a97ded.jpg)
 
 [Jace, the Mind Sculptor](https://web.archive.org/web/20180222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) | Art by [Jason Chan](https://web.archive.org/web/20180222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Chan%22%5d)
 
@@ -192,7 +192,7 @@ And I have some good news.
 
 *Masters 25* is the themed *Masters* set you've been waiting for.
 
-![](https://media.wizards.com/2018/images/daily/LzkbuicKyL.png)
+![](https://i.ormos.uk/e2/7b/e27b0fb01796b6ab93f9bfe038369acef6342ec8c24c0aae5c160acf82d7571b.png)
 
 This *is* the set full of exciting, iconic cards. You get to wield nostalgic reprints from literally every black-bordered set in *Magic*. You've already seen [Jace, the Mind Sculptor](https://web.archive.org/web/20180222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)—and there are plenty of other saucy reprints inside.
 

@@ -103,7 +103,7 @@ Early this month, we enlisted the help of Matt Tabak to kick off our explanation
 
 Choose a chapter . . . something something lore counters . . . sacrifice after chapter three . . . and here's how that works on *MTG Arena*. When a Saga with read ahead enters the battlefield on *MTG Arena*, you'll be prompted with a browser to select just how many chapters you wish to read ahead.
 
-![MTG Arena battlefield showing the read ahead functionality with chapter selection](https://media.wizards.com/2022/images/daily/4p88ycchw3a.jpg)
+![MTG Arena battlefield showing the read ahead functionality with chapter selection](https://i.ormos.uk/1c/27/1c276567eba0fc1d9853216246c137c813b15a087844ff304f60f00b4b736430.jpg)
 
 . . . but seriously, we hope you didn't miss the part where any chapters you skip over won't trigger. As a reminder, skipped chapters will appear grayed out if you decide to read ahead.
 
@@ -111,19 +111,19 @@ Choose a chapter . . . something something lore counters . . . sacrifice after c
 
 Like exert, if you're attacking with a creature with enlist, you'll need to select the creature in order to pay the optional cost. If you choose to enlist, you'll select which creatures to tap after you declare your attacks. And no need to call a judge—*MTG Arena* won't let you declare more attackers with enlist than creatures you can tap to pay the optional cost.
 
-![MTG Arena battlefield showing options to attack or enlist for a card](https://media.wizards.com/2022/images/daily/b6jnxpa58j2.jpg)
+![MTG Arena battlefield showing options to attack or enlist for a card](https://i.ormos.uk/16/25/1625c1a372fa9d3f496c4b392f9e0100dca69a164dd4db6b306d2ff6a78a0353.jpg)
 
 ## Kicker
 
 Yes, no, maybe so. Cards with more than one kicker cost are selected one at a time, giving you the option to pay for either of them, both of them, or neither of them. If you want to kick Archangel of Wrath twice, you'll select one of the kicker options, and then select the remaining kicker option.
 
-![MTG Arena battlefield showing kicker options for Archangel of Wrath](https://media.wizards.com/2022/images/daily/h77jt76pbbm.jpg)
+![MTG Arena battlefield showing kicker options for Archangel of Wrath](https://i.ormos.uk/31/5b/315bdd0c1fb45516ecca5f7db048a39c3bde38809009652cd7c83a3c6209c798.jpg)
 
 ## Domain
 
 Cards with domain feature a badge that will dynamically update based on the number of basic land types (Plains, Island, Swamp, Mountain, and Forest) among lands you control, including nonbasic lands with more or more of those types, such as Blood Crypt.
 
-![MTG Arena battlefield showing Nishoba Brawler with domain color badge](https://media.wizards.com/2022/images/daily/gp3kc9perjx.jpg)
+![MTG Arena battlefield showing Nishoba Brawler with domain color badge](https://i.ormos.uk/f7/25/f7253ce46cb566685de7f0df3117a3f3feefc22c3a9f9d041775dbb1316650d5.jpg)
 
 Cards with domain also enter the battlefield with flying colors! In addition to the badge, the visual effect(s) surrounding the card will reflect the number of basic land types.
 
@@ -133,7 +133,7 @@ Cards with domain also enter the battlefield with flying colors! In addition to 
 *   Stun counters will show untap chains, with a newly updated visual effect.
 *   If you manage to resolve Liliana of the Veil's -6 ability, target player's permanents will gain a "spinner" that allows you to separate them into two piles.
 
-![MTG Arena battlefield showing Liliana of the Veil card using its -6 ability](https://media.wizards.com/2022/images/daily/hmqgk9bx9xm.jpg)
+![MTG Arena battlefield showing Liliana of the Veil card using its -6 ability](https://i.ormos.uk/9d/3b/9d3b7e539a2645c649de43c4a868f43cf9ebb9e937a33723ac62acc101dbdc35.jpg)
 
 # Rotation and Renewal 2022
 
@@ -169,6 +169,6 @@ Head over to [Magic.gg for complete details](https://magic.gg/mtg-arena) on this
 
 Want in on the action before then? Check out our *Dominaria United* Early Access event, happening [today on Twitch.tv](https://www.twitch.tv/magic)!
 
-![Dominaria United Early Access on Twitch.tv August 31](https://media.wizards.com/2022/images/daily/dmu_early_access.jpg)
+![Dominaria United Early Access on Twitch.tv August 31](https://i.ormos.uk/6e/26/6e26e28d7ac58443d5e41e7ab1e4612f03623998d483a35f5d24ddbfe881599f.jpg)
 
 Oh and, Ajani? It looks like you have something in your eye . . . s. Hey, wait a second . . .

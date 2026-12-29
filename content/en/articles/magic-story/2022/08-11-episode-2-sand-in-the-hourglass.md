@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-![](https://media.wizards.com/2022/images/daily/g8tkwk53mn2.jpg)
+![](https://i.ormos.uk/6c/d7/6cd73efe2437ef2ecdc38324128a155295cdffb26d613e0341dc09ccbe9d8b0e.jpg)
 
 Art by: [Julian Kok Joon Wen](https://web.archive.org/web/20220811000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Julian%20Kok%20Joon&20Wen%22])
 
@@ -247,7 +247,7 @@ Aron Capashen stood and paced. He seemed agitated. "The Phyrexians are ancient h
 
 "Have I not been warning you of this?" The young nobleman from New Argive stood. Based on his gold-embroidered and fur-lined finery, he had to be an important official. "Phyrexian sleeper agents will permeate every layer of society if we do not act now. For all we know, they already have!"
 
-![](https://media.wizards.com/2022/images/daily/7zq5cdpwybq.jpg)
+![](https://i.ormos.uk/08/c2/08c2dfd38cf13e8397ca0dadec64e2f35961da409d6cc99c8a550eecdd9bd614.jpg)
 
 Art by: [Mila Pesic](https://web.archive.org/web/20220811000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Mila%20Pesic%22])
 
@@ -329,7 +329,7 @@ If Karn could draw the Phyrexians out, he would not need to find them. He'd know
 
 Karn stared at the varied thrush, so still, so attentive. "Perhaps."
 
-![](https://media.wizards.com/2022/images/daily/wnedan7bap6.jpg)
+![](https://i.ormos.uk/f5/22/f5227a3e7ce1d1a6c75aa8c4bf47dca8b431c3e66cdee5be601488586705591b.jpg)
 
 Art by: [Allen Williams](https://web.archive.org/web/20220811000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Allen%20Williams%22])
 
@@ -429,7 +429,7 @@ Now a sufficient distance to avoid tweaking Jaya and Jodah's senses, Karn steppe
 
 Karn located a supply closet. He stowed the sylex and its case on the lowest shelf behind lengths of pipe whose dust promised that Jhoira had not needed them recently. He generated two devices: one alarm that would register if the pipes moved, and another weight-sensitive alarm that would notify him if anyone moved the box itself. There. The sylex was safe. Or as safe as it could be. Karn stepped back into the Blind Eternities.
 
-![](https://media.wizards.com/2022/images/daily/qbrf7zrqgxu.jpg)
+![](https://i.ormos.uk/f7/24/f7246b7fdb9f2f098ae835a198bf570ecd663998737dc072bff534cfce34d6fa.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20220811000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Adam%20Paquette%22])
 
@@ -545,7 +545,7 @@ Its comrade seized Aron with its writhing tentacles, bundling him up like a spid
 
 Karn strode forward, Teferi and Ajani flanking him. Jaya held up her hands, summoning fire into her palms. Jodah gathered energy, distorting the air around him with ribbons of color, and then solidified it into a forcefield to protect the unchanged Benalish soldiers from the Phyrexians.
 
-![](https://media.wizards.com/2022/images/daily/ja63g6kdj5v.jpg)
+![](https://i.ormos.uk/f1/38/f138adc337dc66e6b31304eeaade3cf8f2e1f633ce653c72d5da3cd000a23aaf.jpg)
 
 Art by: [Dominik Mayer](https://web.archive.org/web/20220811000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dominik%20Mayer%22])
 

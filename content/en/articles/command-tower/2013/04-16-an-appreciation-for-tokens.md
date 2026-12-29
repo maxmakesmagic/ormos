@@ -108,7 +108,7 @@ Stand as One
 
 There are lots of ways to go about building a token deck. Emmara loves them all. What she cares about is simply that there are creature tokens.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct243_1_gdnb4lxsf0.jpg)  
+![](https://i.ormos.uk/01/84/01846b7e6d92abe056836df6c2be6af19e07823b3c375c5381a4dd2c1e9e1a2f.jpg)
 
 While she doesn't protect herself, her damage-prevention ability is a security blanket for all your tokens. When she's in play, even a lowly 0/1 green Plant token can step in front of anything and survive. You'll still need other countermeasures against things like [Supreme Verdict](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)—[Rootborn Defenses](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootborn+Defenses) is a solid choice—but fearlessly attacking and blocking makes every token more dangerous than you'd expect. 
 
@@ -237,7 +237,7 @@ The last two picks aren't token creators so much as enablers, but I wouldn't con
 
 While he shared far more than I was asking, John did a great job explaining his picks. Emmara can protect tokens from damage, but having ways to ensure they find you victory is appealing in its own right. Well said!
 
-![](http://media.wizards.com/images/magic/daily/ct/ct243_2_rx2297ren6.jpg)
+![](https://i.ormos.uk/e5/93/e593a2fdba1f6c63b116f4f595c913911d97f4acc63f94b3c3f359da6009d01f.jpg)
 
 Emmara Tandris | Art by [Mark Winters](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Mark%20Winters%22])
 
@@ -260,16 +260,16 @@ Join us next week when we finish dredging through submissions and recycle our wa
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg)
+![](https://i.ormos.uk/16/41/1641f3f98c6da2be2e32e1b04d7e39adff57ec73722ee180b181ff2a26df3889.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130416000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130416000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze)
-
-  
-  
-  
+![](https://i.ormos.uk/05/a4/05a4b5c2cfe475afae2de0e1d22b360733b1e08aa0afda7020999bbf8d42722f.jpg)[![](https://i.ormos.uk/99/47/994775f1ec44cbe04bc44b97fd079e1ec6153d8324f19a76d3432a71d93a8eb4.jpg)](https://web.archive.org/web/20130416000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)![](https://i.ormos.uk/02/eb/02ebd3da920bc595e5368f17ae8581fd831c4e0d6ab2bd6480093a9cd7a3475b.jpg)![](https://i.ormos.uk/5e/31/5e31bfa92d39d4025272993aaf7b8de3a7eafdd352c66cababb6a547c82e5bbd.jpg)![](https://i.ormos.uk/07/0a/070a5f0d4ed8d9d6105147759b2603fd5f21b61c24d546e75ac8537e440eba07.jpg)[![](https://i.ormos.uk/e1/44/e14402933482e8f03181bc2bdd5103e0d3b5cd753b6464e1e0bd9e80c1d28681.jpg)](https://web.archive.org/web/20130416000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+  
+  
+
+  
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
 ![Adam Styborski](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_adamstyborski.jpg)**Adam Styborski**  
 [@the\_stybs](https://twitter.com/the_stybs)  

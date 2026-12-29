@@ -64,7 +64,7 @@ Nothing illustrates his character better than his Hall of Fame acceptance speech
 
 "Benefits such as fees to attend events and byes didn't really appeal too much to me, but the fact that I have lifetime invites means that if my son qualifies for a Pro Tour, he will surely have a playtest partner," Edel said at the time.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171103-1632.jpg)  
+![](https://i.ormos.uk/e7/22/e7225b96c27b8303e765fcc85e702a7cbf72fe5f0afe2117f9a937cd25416de7.jpg)\
 *Pro Tour Hall of Famer Willy Edel*
 
 Since his Hall of Fame induction, Edel's career arc has shifted. Rather than team and test with the best in the world to chase Pro Tour trophies, Edel did something much more challenging—he continued to work with players from Brazil who have no trophies or pro status, but who are instead just trying to break into the game. His mentorship is renowned, and he's made it his primary focus to help those players take the next step.
@@ -85,5 +85,5 @@ Edel's life will certainly continue to change—he's looking forward to more tim
 
 After all, his son may one day need that Pro Tour playtest partner.
 
-![](https://media.wizards.com/2017/events/ptxln/CardhoarderBrazil.jpg)  
+![](https://i.ormos.uk/a0/ee/a0ee1f90df03a7f2dc5f2dd5e1942f9465a6af4d645a5bb66c49e48260c0517c.jpg)\
 *Team Cardhoarder Brazil, from left to right: Marcos Paulo de Jesus Freitas, Jonathan Melamed, Eduardo dos Santos Vieira, Willy Edel, Bernardo Santos, and Guilherme Merjam*

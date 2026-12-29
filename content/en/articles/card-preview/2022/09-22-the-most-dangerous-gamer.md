@@ -186,7 +186,7 @@ You can (eventually) find every Attraction in our [*Unfinity* Card Image Gallery
 
 The Most Dangerous Gamer turns every Attraction into an even more exciting addition to your side of the battlefield. It seeks out new ones to open, gets stronger every time it does, and adds to the prizes you win by taking away something (that's probably your opponent's).
 
-![The Most Dangerous Gamer](https://media.wizards.com/2022/images/daily/8EnewuNDYwe.jpg)
+![The Most Dangerous Gamer](https://i.ormos.uk/e2/b0/e2b0e2b8a5d8740ce5e0d12251023642eb3894ebe08ef7ca13ddc87fc9dffadb.jpg)
 
 The Most Dangerous Gamer | Art by: [Aaron J. Riley](https://web.archive.org/web/20220922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aaron%20J.%20Riley%22%5D)
 

@@ -62,7 +62,7 @@ At least three distinct flavors of Eldrazi have appeared in Houston, including m
 
 “[Reality Smasher](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) is just a beating,” says streamer Athena Huey. “Every time I cast that card I feel like I'm winning . . . normally because I am at that point. [Whirler Rogue](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue) has a lot of good interactions with the deck. It allows you to finish off those last few points of damage or maybe get the evasion you need. If you equip a [Ghostfire Blade](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) to a Thopter you're doing really well, or if you have a [Ruination Guide](https://web.archive.org/web/20160227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruination+Guide) in play pumping up your colorless creatures, all of a sudden your Thopters are coming in for four damage.”
 
-![](http://media.wizards.com/2016/events/gphou16/eld_sta_Athena-Huey.jpg)
+![](https://i.ormos.uk/c2/be/c2bedf852118136a94e3dff7f7c9a325b3330f84bfae7e5d6cb33d16c7583c04.jpg)
 
 A set of mid-range Blue-Red Eldrazi decks that tailor their game plan to best combat their opponent's strategy use the Eldrazi spells that Battle for Zendikar and Oath of the Gatewatch provided, as well as an until-now overlooked tool that came with those same Eldrazi – colorless utility lands.
 
@@ -94,7 +94,7 @@ As evidenced by the multitude of Eldrazi strategies, there was no one straightfo
 
 “When Eldrazi blew up in Modern, I had a lot of time and I felt like Eldrazi had to be good in Standard but just hard to figure out,” says Fennell.
 
-![](http://media.wizards.com/2016/events/gphou16/eld-sta_Calcano,-Fennell,-Lowe,-and-Baeckstrom.jpg)
+![](https://i.ormos.uk/7c/fb/7cfb569d5d40e974174619f971ed31f08cdd242db5a3ba25409a9e5def920f07.jpg)
 
 What put these players in the path of the ravenous Eldrazi - the appeal of beating an old Standard foe, getting the advantage over a new Standard staple, the lure of victory?
 

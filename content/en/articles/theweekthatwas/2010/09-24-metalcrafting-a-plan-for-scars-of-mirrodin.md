@@ -124,7 +124,7 @@ render_recovery:
 ---
 I have spent the last week in the Wizards offices poring over photo contact sheets, rummaging through old deck lists, and assembling video tributes in my capacity as the Pro Tour Historian. A big part of that role is in service to the Pro Tour Hall of Fame and the induction ceremony for the incoming class at the World Championships. With only Worlds remaining on this year's Pro Tour schedule it makes sense that I would time my trip so that it takes place after that third PT event and the announcement of the incoming class. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw109_kuldotha.jpg) 
+![](https://i.ormos.uk/c1/d5/c1d5f3824235ae9cd87802f896d98842ace786b53d0170688f0c1f359a2cd24d.jpg)
 
   
 
@@ -136,7 +136,7 @@ You're not buying it? Yeah ... me neither. Especially when you consider how many
 
 The card in the back of the pack was red, but it was not Koth of the Hammer. Kuldotha Phoenix became the first ever card I would pick in *Scars of Mirrodin* Draft. I would likely consider this card if it went straight to italics after "Flying, haste" but the remainder of the rules text made this card a slam-dunk first pick—and gave me a clear path to follow with a heavy color commitment thanks to the triple red and a heavy artifact commitment with metalcraft. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw109_kuldothaFirst.jpg) 
+![](https://i.ormos.uk/bf/fd/bffdf84c382a36ad10fbe4712710239265fb60ca203a72e881090104b55385b3.jpg)
 
   
 
@@ -212,7 +212,7 @@ Here is the deck I drafted in all its creature-light splendor:
 
 I should have played Bonds of Quicksilver over either the Sky-Eel or the Silcaw since I was able to tap things down with the Magnet and Centarch. The Bonds would allow me to lock something down while the other two cards dealt with other threats. I also wanted to squeeze in a third Steady Progress but I could not make it fit despite it being awesome with Tumble Magnet. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw109_match1Header.jpg) 
+![](https://i.ormos.uk/30/b3/30b3954645dc921a51a14c96b0e80dddce6dc5dd1e3865895d9eab02deb3a661.jpg)
 
   
 
@@ -222,7 +222,7 @@ Joe was clearly ready for my deck when his first three plays of Game 1 saw him S
 
 He had actual Glint Hawks that did not come down as early as he would have hoped. When they did come down in Game 2, thanks to a Myr, I saw just how good Arc Trail is going to be in this format. He also had Heavy Arbalest, which would have been a nightmare if I did not have the ability to tie up his mana by tapping the creatures when he tried to equip them. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw109_match2Header.jpg) 
+![](https://i.ormos.uk/b4/fa/b4fa084e2f8ae2f1c09d2a798559773f9f74edd26446b7df9520769970a4cd0f.jpg)
 
   
 
@@ -232,7 +232,7 @@ Mark was playing a green-black infect deck, which is apparently his archetype of
 
 Mark led off the second game with Blight Mamba and followed up with another a turn later. He followed that up with Carrion Call and Tangle Angler. I was attacking in the air but he had me infected and clinging to life in very short order. I got as many as eight poison counters before I won the game in the air—thanks to bouncing the Tangle Angler and some well placed Tumble Magnets—but would have died on any turn that Mark drew an Untamed Might or even a Putrefax. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw109_match3Header.jpg) 
+![](https://i.ormos.uk/6d/b8/6db8fe7585d9d47a0816cb15f8e5ed53850d80bde41413d988121aa469e0ea0b.jpg)
 
   
 
@@ -248,7 +248,7 @@ I did win one game against him with my Screeching Silcaw by decking him—not re
 
 Despite having twelve artifacts in my main deck I still wanted more and probably should have played Liquimetal Coating which is a two card "combo" with either the Steed or the Relic since you already have two artifacts at that point and can turn anything else you control into that crucial third one. Metalcraft feels like some sort of hybridization of affinity and threshold and just like both of those keywords you will sometimes find yourself playing Limited cards that you might not otherwise in order for your deck to do all the things you want it to do. Liquimetal Coating is a great enabler that will certainly see play in my Limited decks that have metalcraft but are a little light on the artifact count. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw109_3Cards1.jpg) 
+![](https://i.ormos.uk/f0/40/f040409ec9a5fb54daa230c4fd85ac66176d6cb85bb52006a8ff14fd15f92007.jpg)
 
   
 

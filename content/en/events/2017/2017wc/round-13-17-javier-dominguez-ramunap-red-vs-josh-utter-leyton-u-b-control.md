@@ -58,7 +58,7 @@ Hall of Fame-elect Josh Utter-Leyton's resume includes five Pro Tour Top 8s, and
 
 No. 17 Javier Dominguez, one of Spain's most consistent players and a multi-year team captain for Spain in the World *Magic* Cup, had an excellent season involving a Grand Prix win, several deep Pro Tour finishes, and a 9th place finish at Pro Tour *Hour of Devastation* in particular. The Platinum Pro doesn't solely focus on competitive *Magic*—he also enjoys Commander, Cube, and retro 90s video games—but he is currently a full-time *Magic* player who tries to play as many European Grand Prix tournaments as possible. This was his first World Championship, so he was trying not to let the nerves get to him.
 
-![](https://media.wizards.com/2017/events/2017WC/r13_dominguez_wrapter.jpg)  
+![](https://i.ormos.uk/1c/f3/1cf3f380c7a5971e9e85e75c54930d1a2f752180b3bf45918bf539a1ca82f33e.jpg)\
 *Javier Dominguez and Josh Utter-Leyton face off. While Dominguez needs two wins for his shot at the Top 4, Utter-Leyton's hoping for just one more to ensure high chances.*
 
 The matchup was between Utter-Leyton's Blue-Black Control and Dominguez's Ramunap Red. Utter-Leyton did not feel favored in the matchup, as Ramunap Red was much faster than his deck. What's more, his Blue-Black Control deck did not have good ways of catching up if it fell behind. But the life gain from [Vraska's Contempt](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt) and [Essence Extraction](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Extraction) could prove to be essential.
@@ -71,7 +71,7 @@ Dominguez followed it up with an assortment of creatures and planeswalkers, but 
 
 Eventually, with Utter-Leyton still relatively safe at 13 life, [The Scarab God](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) came down. Several turns later, Utter-Leyton had added several eternals to his board, and Dominguez packed up his cards.
 
-![](https://media.wizards.com/2017/events/2017WC/r13_wrapter.jpg)  
+![](https://i.ormos.uk/8b/b7/8bb790316654616c880abc7d2bab51dc8b7da264ca1f8d53568877a0510ca6cc.jpg)\
 *Utter-Leyton steers his way for a first-game victory.*
 
 In Game 2, Dominguez curved out with [Bomat Courier](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) and [Earthshaker Khenra](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra), but Utter-Leyton replied with one of his sideboard cards: [Contraband Kingpin](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contraband+Kingpin).
@@ -84,7 +84,7 @@ In Game 3, Utter-Leyton had a hand full of answers, as is usual for Blue-Black C
 
 But then [Chandra, Torch of Defiance](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) and [Glorybringer](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) resolved, and several turns later, Utter-Leyton had a tough call to make.
 
-![](https://media.wizards.com/2017/events/2017WC/r13_dominguez.jpg)  
+![](https://i.ormos.uk/d9/99/d999c741e4afa08ffd97f21afaad833d013648afb718e2699682384be27f6a4c.jpg)\
 *Dominguez, comfortable with red decks, sleeved up a Hazoret-fueled powerhouse for this weekend.*
 
 At 9 life, he faced [Chandra, Torch of Defiance](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) on 6 loyalty and a tapped [Glorybringer](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer). Utter-Leyton had two options. The first was to eternalize a [Bomat Courier](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier), attack, and take down Chandra. The second was to hold back [The Scarab God](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) as a blocker in case Dominguez's hand was [Hazoret the Fervent](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) and a land. After some thought, Utter-Leyton went for the first line. "I figured that if Chandra stays in play, I probably can't beat Hazoret anyway," he said after the match.

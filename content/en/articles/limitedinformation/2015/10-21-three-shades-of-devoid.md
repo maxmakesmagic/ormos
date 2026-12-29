@@ -139,7 +139,7 @@ I've also been impressed by [Sludge Crawler](https://web.archive.org/web/2015102
 
 Once you have some good ingesters in your pile, you can start picking up the various Processors in these colors.
 
-![](http://media.wizards.com/2015/images/daily/LI20151021_UB-Devoid.png)
+![](https://i.ormos.uk/d3/57/d3572de47622bf9ce51804538f90a874d21df8a4d77d7de3c9c7be27cc1a66b8.png)
 
 *[Murk Strider](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murk+Strider), [Ulamog's Reclaimer](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Reclaimer), [Oracle of Dust](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Dust), [Ulamog's Nullifier](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Nullifier), [Ruin Processor](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruin+Processor)*
 

@@ -78,7 +78,7 @@ render_recovery:
 ---
 Welcome to Things Are Not What They Seem Week. This week is all about taking a look at things that don't always match first impressions. I thought, for my article, I'd go back to an aspect that is one of the very first things players see when they approach a new card set and something that is often misunderstood early: the collector number. How exactly do we chose what order these numbers appear in? Why was a backslash chosen to separate the two numbers? Why did we chose to start at 1 rather than 0? All this and more will be covered in today's deep dive into the world of collector numbers.
 
-![](http://media.wizards.com/2014/images/daily/collectornumberexcitement_mm20141020.jpg)
+![](https://i.ormos.uk/df/65/df65b0b03f2ca18ef26abf94fab92dd58b60f02a56e8a5737949c37c7dd17041.jpg)
 
 To get things started, click here.
 
@@ -88,13 +88,13 @@ So let me set the scene. Previews are about to begin. R&D grab snacks and sit do
 
 What you're hoping for when you read the response is a loud gasp of interest and thunderous applause. That's not exactly what always happens. Yes, many times players are very excited, but sometimes we get a different response. Often, players don't know how they feel about a new mechanic. It's not a negative reaction, but more of a neutral one. The equivalent of "Hmmm." Other times, though, the reaction is not positive. Players hear a new mechanic and, at first blush, they don't like it.
 
-![](http://media.wizards.com/2014/images/daily/happysad_mm201401020.jpg)
+![](https://i.ormos.uk/47/36/4736cdc13914a1bdcaeb5f08b5af40a3e141e72bae77dfbd5ac0566c7ea3d45e.jpg)
 
 The first time you experience this it's pretty brutal. We pour our hearts and souls into each set and watching players be unhappy about something is tough, especially when, at times, they are very vocally unhappy about it. (Having a diehard, passionate fan base is a double-edge sword.) But here's the thing. Most sets have some component that is not met with universal praise. Why? Because of a decision we made long ago.
 
 You see, there are two different ways to experience *Magic* (or any game really, but as this column is about *Magic* design I'll stick talking about *Magic*.) One is by playing the game. The other is by looking at the game (in *Magic*'s case, this means looking at the cards or reading a spoiler list). What makes a game attractive between those two things is not always the same. Things fall into three camps. There are things that look fun and play fun. There are things that look fun and don't play fun. And there are things that don't look fun but play fun. (Okay, there is a fourth category—things that don't look fun and aren't fun but there's no reason to want those in your game.)
 
-![](http://media.wizards.com/2014/images/daily/catergories_mm20141020.jpg)
+![](https://i.ormos.uk/7d/e4/7de4067da319387e0514675a315fbf8e332ab6410dbac944f89a9d651c1ef786.jpg)
 
 Obviously, the Category 1 (Looks Fun, Plays Fun) is the best and we try to get as many mechanics and cards into it as we can. The issue is that there are numerous cards and mechanics in Categories 2 (Looks Fun, Doesn't Play Fun) and 3 (Doesn't Look Fun, Plays Fun). How many you make in each of these categories comes down to an essential game design issue: Which do you give preference to—things that look fun or things that play fun?
 

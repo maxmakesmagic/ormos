@@ -73,14 +73,14 @@ Because the next Pro Tour—Pro Tour 25th Anniversary—is a team tournament, th
 
 Sweden's Elias Watsfeldt secured the Draft Master half of that duo of distinction. He finished Pro Tour *Dominaria* with a sizable lead due to an impressive Draft record of 16-1-1 across three Pro Tours. You can read all about it [here](/en/events/2018/ptdom/the-201718-draft-master-elias-watsfeldt).
 
-![](http://media.wizards.com/2018/events/ptdom/watsfeldt.jpg)  
+![](https://i.ormos.uk/de/d5/ded57e3545ca2085e77d606640fa0b38edfc629d4e3015ff5e148afc8e7e9e91.jpg)\
 *The 2017–18 Draft Master: Elias Watsfeldt*
 
 # The 2017–18 Constructed Master: Matthew Severa
 
 The race for 2017–18 Constructed Master was much tighter than that. No fewer than three people held the lead at various points during Day Two, with the lead changing hands during the final round! Relive the [amazing race](/en/events/2018/ptdom/201718-constructed-master-matthew-severa) as Matthew Severa of MetaGame Gurus Sun held off MetaGame Gurus Moon's John Rolf to claim the title.
 
-![](http://media.wizards.com/2018/events/ptdom/severa2.jpg)  
+![](https://i.ormos.uk/59/61/59618d6f99602375b7c2717699f4a5d0c4b599e43c725eff243b7949be1b1519.jpg)\
 *The 2017–18 Constructed Master: Matthew Severa*
 
 # Team Series Standouts (and Looming Showdowns)
@@ -119,7 +119,7 @@ But sometimes *anything really happens*.
 
 [Glorybringer](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) off the top of Darby's library with an exactly lethal combination of attackers *and* an opponent caught without any removal spells—it's a moment etched into the incredible topdeck moments of *Magic* history.
 
-![](http://media.wizards.com/2018/events/ptdom/darbywinner.jpg)  
+![](https://i.ormos.uk/4c/a4/4ca413634aaa6d9dc0d24a0e2db7f39b75f764967b11ae89f2f63ddef2e6403e.jpg)\
 *Pro Tour *Dominaria* Champion Wyatt Darby*
 
 That little anything earned Wyatt Darby everything: the Pro Tour *Dominaria* trophy, $50,000, and a seat at the 2018 World Championship this September.

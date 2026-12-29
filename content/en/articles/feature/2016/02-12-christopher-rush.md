@@ -179,7 +179,7 @@ I met Chris at GP Vegas and he was wonderful. I was on a mission from the moment
 
 —Maria Bartholdi, Magic The Amateuring
 
-![](http://media.wizards.com/2016/images/daily/20160211_lotus-playmat.png)
+![](https://i.ormos.uk/02/88/0288b74b6b33fd5744a3de7b805d80a99f86ff656bd227ecb2e8382864a21004.png)
 
 * * *
 

@@ -60,7 +60,7 @@ There were only six players to make it through the Pro Tour *Magic Origins* draf
 
 Though Vieren said the blue commons he's happiest first-picking are [Claustrophobia](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claustrophobia) and [Separatist Voidmage](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Separatist+Voidmage), there was another card in the color that stood out to him. "My evaluation of [Scrapskin Drake](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapskin+Drake) really changed the more I tested," he explained. "Blue is very aggressive and tempo-based in the format. Usually [Cloud Elemental](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Elemental)s aren't where you want to be, but here it's different."
 
-![](http://media.wizards.com/2015/events/ptori/vieran_draft.jpg)  
+![](https://i.ormos.uk/3b/a5/3ba579e0dabe8b5d75bedc69fd21d3b5e1f9a7d651de49149ba721736a2fbd24.jpg)\
 *Peter Vieren, one of six 6-0 drafters this weekend, was rewarded by respecting all open colors.*
 
 When it came to his draft preparation, he couldn't have been happier. He and other fellow Belgians Amand Dosimont, Benjamin Dupont, and Branco Neirynck had a draft day that consisted of six drafts and a barbeque. Viernen smiled about this as he told me about it.
@@ -71,7 +71,7 @@ When it came to 6-0 American Mike Bryant's testing, it was fairly straightforwa
 
 Though his suggestion when it came to drafting *Magic Origins* was to "stay open if you can," his pods seemed to cut against his own advice. In his first draft, by Pick 6 he had three [Thunderclap Wyvern](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderclap+Wyvern)—settling him strongly in White-Blue—and in the second draft, by the end of Pack 1 he had three multicolored cards in [Reclusive Artificer](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclusive+Artificer), [Blazing Hellhound](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Hellhound), and [Zendikar Incarnate](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Incarnate). "Hey, they all share a color!" he implored. Bryant continued that though he doesn't like the shallowness of Green (which has been said before), but if you read the signals that come to you, you'll draft a quality deck.
 
-![](http://media.wizards.com/2015/events/ptori/bryant_draft.jpg)  
+![](https://i.ormos.uk/0f/d1/0fd1a3208fa2d3e0e6fface70b7ce72ca2e0c4ad17682ba356fba4425f2755d2.jpg)\
 *Mike Bryant also emphasized the same strategy of staying open to any colors.*
 
 And clearly keep an eye out for those multicolored uncommons; not only are they powerful, but they can be a great indicator that the people at the table aren't in a particular color combination.
@@ -82,7 +82,7 @@ Gottlieb said, "I used to play exclusively online, and I was known as a 'limited
 
 This method was instrumental in his second draft pod. After first-picking a [Disciple of the Ring](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Ring), a very strong, but particular build-around, Gottlieb knew he would need a certain amount of instants and sorceries. This particularity only grew after he picked up a [Willbreaker](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbreaker). Because Gottlieb could see the parts and the deck slots as he was picking the cards, he successfully built a weird little instant deck (with three [Send to Sleep](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Send+to+Sleep)s hanging around), and captured his second 3-0.
 
-![](http://media.wizards.com/2015/events/ptori/gottlieb_draft.jpg)  
+![](https://i.ormos.uk/9c/23/9c23f32e073b48fa85cce7bb3cb0084c19f00368c286b6de9f40faed77b09e6f.jpg)\
 *Bryant Gottlieb's strategy to 6-0 a Pro Tour weekend's drafts? Build your deck while you draft.*
 
 Gottlieb was thankful to be part of Team NYC with the New York locals; and something much have clearly worked well, as both he and Zvi Mowshowitz sailed through the draft rounds. "The funny thing, though," he explained, "was that we really didn't play that many games together. We all did our testing, and then reported back." As Gaudenis Vidugiris talked about yesterday, the team is mostly made up of people with jobs and families, so it was important to be able to work effectively. "We were very 'digitally efficient'," Gottlieb said.

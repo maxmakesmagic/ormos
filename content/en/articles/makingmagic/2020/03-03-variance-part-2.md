@@ -152,7 +152,7 @@ Flash forward to later in the day. My brownies were cooling when my sister Alys
 
 **Me**: So, you're saying they're no good?
 
-![Cookies with salt](https://media.wizards.com/2020/images/daily/idaT1MnJgo.jpg)
+![Cookies with salt](https://i.ormos.uk/25/4d/254df1f9f3d1f473c604c683cceace1e58912ae8e4ebebba0eaf2e8e7e567741.jpg)
 
 The lesson I learned that day is that some things do a lot with just a little bit of presence. Low-choice, high-variance cards fall into the same category, especially ones that have a larger impact on the game. This is why we tend to have low-choice, high-variance cards show up less frequently but have a larger impact when they do. The philosophy behind this is simple. Low-choice, high-variance cards don't need to exist in a very high volume to have a big impact. This means we skew them up in rarity and as-fan but are more willing to increase their effects (something that also ties into them being at a higher rarity).
 
@@ -198,7 +198,7 @@ I should note that I'm referring to the players who see high variance as a negat
 
 One of the ways we deal with the fact that different players want such different things from the game when it comes to variance is to be careful about what kinds of cards we make high and low variance, especially low-choice versions. This means, for example, that we tend not to put low-choice, high-variance effects on cards we think will be relevant in tournament play. Note that this includes Booster Draft, which means we're extra careful about low-choice, high-variance cards at common and uncommon.
 
-![Show art Timmy, powergamer](https://media.wizards.com/2020/images/daily/W5LYPaDOLT.jpg)
+![Show art Timmy, powergamer](https://i.ormos.uk/65/69/6569f481b97c317921f40fd246985422ba16d4142fbce7dc1e05b7986d1b2234.jpg)
 
 When we sometimes do them, we usually cost them such that they aren't Draft staples. What this ends up meaning is that we tend to do them at rare and mythic rare, usually at a rate that we don't think will draw the eye of tournament players. Also, this means that we're conscious of the psychographics when we make low-choice, high-variance cards. Spikes, on average, tend not to like them, while Timmies and Tammies lean toward being fans. The Johnnies and Jennies are a bit more exacting based on what the effect of the card is. They don't necessarily shy away from low-choice, high-variance cards but aren't inherently attracted to them either. It's more case by case. Knowing all this is yet another thing that dictates what kind of effects we use on the low-choice, high-variance cards.
 

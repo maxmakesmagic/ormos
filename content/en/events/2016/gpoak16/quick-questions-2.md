@@ -54,19 +54,19 @@ render_recovery: []
 ---
 ### What’s Changed the Most About Standard Since the Pro Tour?
 
-**![](http://media.wizards.com/2016/events/gpoak16/QQ---Lax.jpg)**
+**![](https://i.ormos.uk/ad/5c/ad5c502e629031c61b8ef2ed158c6403b83e8e0e3a748e729abb3bc13b01796b.jpg)**
 
 **Ari Lax** – “We’ve found a home for all the good stuff. All the stuff we thought were broken, people have made it work. There’s the best [Treasure Cruise](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) deck, the best [Siege Rhino](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) deck. We’ve optimized.”
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---Chapin.jpg)
+![](https://i.ormos.uk/53/6c/536c6e879887887c07978740c4e5d71ba9e36aa9431c9a57142a6e6b5cd8eeec.jpg)
 
 **(HoF) Patrick Chapin** – “Abzan, Jeskai, and Esper got streamlined. At the Pro Tour, very few people knew how to build them well. Now the metagame has warped around the tuned versions of those three. So there have been some weird decks showing up like Eldrazi and Rally doing well.”
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---Sperling.jpg)
+![](https://i.ormos.uk/1b/84/1b84595de1ca80738b8c6eb33f7df9befe927ab04d87ec40e5928de2f779af9a.jpg)
 
 **Matt Sperling –** “The impact of [Painful Truths](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) really is the story. At the Pro Tour, people properly predicted there would be a lot of red, and [Painful Truths](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) is bad against Red. But since then, the ecosystem has shifted away from that, and people have adjusted to losing three life for three cards.”
 
@@ -74,19 +74,19 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---%2824%29-Wescoe.jpg)
+![](https://i.ormos.uk/3c/00/3c001842aa5881a5e898da1ef9d502f052f453cb7bf343414d491d85661c4dba.jpg)
 
 **(24) Craig Wescoe – “**Green-White Megamorph completely dropped off the map. [Deathmist Raptor](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) isn’t what it used to be. [Anafenza, the Foremost](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) is a real problem, and other decks can keep up with its graveyard shenanigans. And [Rally the Ancestors](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) really started to do well. That’s because someone finally figured out the *good* Rally deck. At the Pro Tour it wasn’t there yet; it just took some time. “
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---%289%29-Hayne.jpg)
+![](https://i.ormos.uk/c9/2f/c92fef2ed55828291eb64a9824023c0890db93e33b4baf81381cbfafd2ac1d18.jpg)
 
 **(9) Alex Hayne – “**Ramp got real good. All the other decks have gotten grind-ier, and Ramp tries to go over the top of people who care about drawing three cards.”
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpoak16/QQ---Kibler-halved.jpg)![](http://media.wizards.com/2016/events/gpoak16/QQ---Ben-Rubin-halved.jpg)
+![](https://i.ormos.uk/46/8f/468fce6fa4214f94f064c2658cec8c95d5db918605b769d4f9b996e2f90c70f8.jpg)![](https://i.ormos.uk/df/10/df10ee7e5f83ece385e337c5af9b2444ec7cdfd4fc367e7fcdbaa7e4e131ac83.jpg)
 
 **(HoF) Brian Kibler** **& (HoF) Ben Rubin** –
 

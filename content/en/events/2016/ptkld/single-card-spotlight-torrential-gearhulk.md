@@ -68,7 +68,7 @@ There's a reason Elsik was digging deep into what control decks were playing on 
 
 "It has many advantages," Yasooka said. "You can draw cards or remove things, and it has flash. Many, many advantages."
 
-![](http://media.wizards.com/2016/events/ptkld/yasooka_gearhulk.jpg)  
+![](https://i.ormos.uk/2f/86/2f86c8b49a712708c238d1ee3b2dd9ea542ad2521c9ffbcdf4dcb7015c9d784d.jpg)\
 *Shota Yasooka has found success once again with blue control, thanks in part to [Torrential Gearhulk](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk).*
 
 Just how many advantages? What makes [Torrential Gearhulk](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) so exciting *are* the options you pair with it. With so many instants to choose from, you have a control player's dream of getting every answer you need twice over.

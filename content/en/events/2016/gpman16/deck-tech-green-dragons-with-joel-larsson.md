@@ -63,7 +63,7 @@ When we have a discussion on whether to call a deck "Green Dragons" or "Four-Col
 
 # The Player
 
-![](http://media.wizards.com/2016/events/gpman16/GPMan16_JoelLarsson.jpg)  
+![](https://i.ormos.uk/e2/fe/e2fe4c08192302968df83f88a8db5f5f56a351364fedb5b3cedc4e3ac717955b.jpg)\
 *Joel Larsson*
 
 Joel Larsson, currently ranked 11th in the Top 25, is a 24-year-old Swedish professional *Magic* player who is best known for his win at Pro Tour *Magic Origins*. Due to his hairstyle and appearance, he received the nickname of "Swedish Kibler" after he played in the finals of *Pro Tour Gatecrash* in 2013.

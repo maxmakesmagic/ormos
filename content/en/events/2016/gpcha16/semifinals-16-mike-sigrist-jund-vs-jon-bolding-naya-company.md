@@ -62,7 +62,7 @@ Bolding told a harrowing tale from round 15, “My [Scapeshift](https://web.arch
 
 “I once mulliganed to three in a game of Magic for $20,000, (referring to the finals of Pro Tour Magic Origins) it happens,” Sigrist has a strange sense of what *happens.*
 
-![](http://media.wizards.com/2016/events/gpcha16/sf_GPCharlotte_16Sigristt4.jpg)  
+![](https://i.ormos.uk/d2/13/d2133999781413a488d6762c919c5871f98ac39d0f06922a268ddf9168a610e0.jpg)\
 *Reigning Player of the Year Mike Sigrist is in his second Grand Prix Top 8 in as many weekends!*
 
 In the first game, Sigrist went down to six cards and got things started with a [Dark Confidant](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant).
@@ -107,7 +107,7 @@ Both players kept their opening hands for the third game and Sigrist used [Thoug
 
 [Tarmogoyf](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) came next and things were looking quite good for Sigrist.
 
-![](http://media.wizards.com/2016/events/gpcha16/sf_GPCharlotte_16BoldingT4.jpg)  
+![](https://i.ormos.uk/11/ca/11ca2193795e87dab3b45e47e4d1b34ebd05551422472a9012b256b141690aca.jpg)\
 *Jon Bolding is ready to prove that he's unstoppable in the Carolinas!*
 
 Then it happened. Just in time. On his third turn, Bolding drew [Blood Moon](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) and left Sigrist with lands that were unable to cast any relevant spells.

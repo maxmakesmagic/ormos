@@ -62,7 +62,7 @@ Riffert suspended [Search for Tomorrow](https://web.archive.org/web/201411160000
 
 Over the next couple of turns, Gerschenson cast a lot of spells: a couple of [Serum Visions](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions), more [Gitaxian Probe](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe)s, and one [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), but the only spell of real consequence was [Tarmogoyf](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), which brought Riffert to 9, before it was joined by a second [Tarmogoyf](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf).
 
-![](http://media.wizards.com/2014/events/gpmad14/f_riffert.jpg)
+![](https://i.ormos.uk/1b/af/1bafdf0482d78f9f36e0105f09bc56c8c9edd96b33b19323ad8537a3234702ad.jpg)
 
 *Till Riffert*
 

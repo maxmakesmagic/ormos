@@ -61,7 +61,7 @@ render_recovery:
 ---
 Sometimes Brad Nelson and Brian Braun-Duin can seem attached at the hip. This weekend was only further proof. “We flew together; we slept in the same King-size bed together; we win together.” This is what eighteenth-ranked Nelson said about he and two-time Grand Prix winner Braun-Duin, even right after they met in the last undefeated match of the tournament. Giving Braun-Duin his first loss changed nothing.
 
-![](http://media.wizards.com/2016/events/gpcos16/gpcos16_company_nelson-bbd-1.jpg)  
+![](https://i.ormos.uk/1c/28/1c280e7dd5d0efaca7e6c8218f01dfe52936e99d030fee85dd59fc86820f83f8.jpg)\
 *(18) Brad Nelson and Brian Braun-Duin*
 
 “We knew White-Black Control was going to be more popular, 4C Rite less popular; and White Weenie would also probably be more popular.” To them that spelled some form of Bant.
@@ -76,7 +76,7 @@ Nelson “won” the argument, and the two showed up with a 75-card mirror of tr
 
 That made [Bounding Krasis](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis) the odd man out. When it's good, it's real good. But when it's not, it's “just a creature.”
 
-![](http://media.wizards.com/2016/events/gpcos16/gpcos16_company_nelson-bbd-2.jpg)  
+![](https://i.ormos.uk/c6/1c/c61ce12b6a74736cce5bda9c7cee8cd5f66717fe8ba5ec34542fdf840bd83906.jpg)\
 *Brad Nelson with Brian Braun-Buin right behind*
 
 Nelson said there's a reason for that. “The last format was more about tempo. You were tapping [Siege Rhino](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and things, so [Bounding Krasis](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis) was great.” Nelson continued, “But now, all the Midranges deck are doing a ‘Wrath + Threat dance,' so tempo cards aren't the way to grind out long-game advantage.” [Bounding Krasis](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis) looks silly in the face of, say, [Sorin, Grim Nemesis](https://web.archive.org/web/20160605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Grim+Nemesis).

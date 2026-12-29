@@ -149,7 +149,7 @@ But first, a bit of historical background.
 
 Poison was like many other ways to win that didn't involve causing life loss: different, unique, and pretty difficult to pull off. Millstone was perhaps the first—in Millstone's case *milling* or moving cards from the library to the graveyard so that eventually the players would try to draw a card from an empty library. Poison was one of the ways that caught on after that.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf115_pitScorpion.jpg) 
+![](https://i.ormos.uk/af/38/af38dade3aaa8b9dc76a668ce807f219edc64712266f552e750411b115b50c73.jpg)
 
   
 
@@ -267,7 +267,7 @@ Both decks were designed under the circumstance of "This is what I have to work 
 
 I even got one story about how for a store owner's 40th birthday a bunch of players gave him the "worst" forty cards in **Magic** as a gag gift. Sabertooth Cobra was an early entrant in that listing.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf115_cobraBirthday.jpg) 
+![](https://i.ormos.uk/9a/79/9a798e4790c3f32d1257d031488c4e671a9d615786199c50f6844b9e5177a767.jpg)
 
   
 
@@ -329,7 +329,7 @@ Until there's some more infect, which if I was a gambling man I'd bet is coming 
 
 *Attack!* That's what this kind of poison deck wants to do. Each creature is meant to head across the table and tap the planeswalker opposing you. Complicating things beautifully are Untamed Might, for massive jumps in poison potential, and Bladed Pinions, which gives flying and a little first strike to boot.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf115_attack.jpg) 
+![](https://i.ormos.uk/f8/6a/f86a8f9d36469af2fe267add63e6662b008db12c79104641c1549ba9691da899.jpg)
 
   
 
@@ -341,7 +341,7 @@ In my case what happened to come up were some interesting games when I hit my lo
 
 It was a Thursday night and the usual crowd was in full bloom, about half either already neck-deep in [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem) or [Group Game Draft](/en/articles/seriousfun/2010/01-05-group-game-draft). After giving my deck a thorough shuffle I ran into Brian, a guy proud to pack one of the meanest black multiplayer decks I've ever seen.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf115_pic05.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pictured: Brian, Evil Genius, with unsuspecting masses. Not pictured: the entire other half of the store devoted to tabletop gaming.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/05/19/05197cd857b13f99b3b70d3975381a5b260dc24c337f6df336248d485f6e0dc2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pictured: Brian, Evil Genius, with unsuspecting masses. Not pictured: the entire other half of the store devoted to tabletop gaming.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -349,19 +349,19 @@ Since he didn't have a Standard legal deck his "green deck" would have to do. Kn
 
 Like most green decks, elves and mana-makers popped in early, including a Garruk Wildspeaker, which lead to a turn-four Primalcrux.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf115_pic02.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Yup. 60% of the time this happens every time.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e5/34/e534f58bfe51878693df3d888d1e1e71f2e6e70ff7dee0135af3f4b60ae150ae.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Yup. 60% of the time this happens every time.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 Fortunately, the Doom Blade I had in my hand let me respond to his Overwhelming Stampede on the follow turn. Dodging the +10/+10 bullet train to another game I fired my infectious salvo back with a Plague Stinger boosted by a +5/+5 Untamed Might.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf115_pic03.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Don't make it angry.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f2/c3/f2c3f9219649f7f957e116f281bc1409d2c6855ebedaf4d529b5baa966d61541.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Don't make it angry.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 Continuing the chain of a green deck doing absurd things, Desert Twister took care of the Stinger. However I had the follow-up to the follow-up in Corpse Cur to re-buy the Stinger.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf115_pic04.jpg">&#10;        </div>&#10;        <div>&#10;          <i>It's me again, Margaret!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/68/f7/68f7c4894cef36dcfcfb76f4019df6df48afa865a1de731b62e177e240a4891d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>It's me again, Margaret!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -377,13 +377,13 @@ Another buddy of mine, Josh, said he had "a new deck" to try out. What better wa
 
 Josh started off with a Wall of Omens and back-to-back Contagion Clasps for my Plague Stinger and Ichor Rats. I had double Ichorclaw Myr but Josh had a Journey to Nowhere for one. Hand of the Praetors let me take a stab with poison, however, and now the needle was moving.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf115_pic08.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Get IN there!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/44/5b/445bbeef2c6b2ac5dfba38dbdc12c8b3ed37ece78cb50381af7f4744c7197b09.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Get IN there!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 And in the game of all doubles, the follow-up Journey to Nowhere (on Hand of the Praetors, obviously) from Josh should have come as no surprise. Without batting an eye I laid out Skithiryx, the Blight Dragon and upped Josh's poison counter count to eight after he went for a Summoning Trap and whiffed.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf115_pic09.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Everybody just leave us alone.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/73/a2/73a22b36768abd54203a654e89eb537bbbac7a61583f0a9b6867262eb034da4d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Everybody just leave us alone.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -391,7 +391,7 @@ But Josh wasn't out of tricks yet when he leveled eight mana for a Genesis Wave 
 
 > Precursor Golem Elspeth Tirel Wall of Omens Overgrown Battlement Tectonic Edge
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf115_pic10.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Completely unreal, yet totally happened.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f6/ac/f6ac0792a1ed5db239f0549c14b9127d417f880569d12544ea3c6e01dc59d921.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Completely unreal, yet totally happened.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -399,7 +399,7 @@ I was both ecstatic that Genesis Wave was being used and terrified by the raw po
 
 We followed up with another game and my deck fired off on all cylinders, leading up for double Hand of the Praetors and a Putrefax crashing in. Even throwing away all of his Soldier tokens from Elspeth still put him up at nine poison counters.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf115_pic11.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Totally not fair, but insanely awesome in so many ways!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/68/0c/680c56a3bdf3c37264945b03156fa93d4ba29ac102a3023a4ed59d6b6e21fa1e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Totally not fair, but insanely awesome in so many ways!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

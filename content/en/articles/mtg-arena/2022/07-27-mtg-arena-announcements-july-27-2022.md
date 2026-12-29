@@ -114,7 +114,7 @@ To give Day 2 players more potential variety throughout the day, we are changing
 
 And don't forget, all participants will receive the Baldur's Gate Dragon sleeve!
 
-![Baldur's Gate Dragon card sleeve](https://media.wizards.com/2022/images/daily/7nbmrkurq4n.png)
+![Baldur's Gate Dragon card sleeve](https://i.ormos.uk/fc/0d/fc0ddc359f33e12abc53ee665d07337c0ab723924a930ff768754be002d9677d.png)
 
 # New and Returning Cosmetics in Summer Sale, August 4–17
 

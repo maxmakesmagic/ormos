@@ -72,7 +72,7 @@ render_recovery: []
 
 * * *
 
-![Inventors' Fair](http://media.wizards.com/2016/images/daily/c4rd4r7_L81Pau8YDN.jpg)
+![Inventors' Fair](https://i.ormos.uk/65/f3/65f34b274f30ae37b4daf9e8ffa0e06fdcd2d1edee319775ec53e81fecf4afdc.jpg)
 
 [Inventors' Fair](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventors%27+Fair) | Art by [Tyler Jacobson](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Tyler+Jacobson%22%5d)
 
@@ -84,7 +84,7 @@ Citizens in attendance can expect to be awed and amazed by quicksmith competitio
 
 * * *
 
-![Experimental Aviator](http://media.wizards.com/2016/images/daily/cardart_KLD_Experimental-Aviator.jpg)
+![Experimental Aviator](https://i.ormos.uk/44/12/441229e23cd331799c17758a9ebeccd2f7129a5071e85be6fa40bb638ef6d516.jpg)
 
 [Experimental Aviator](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experimental+Aviator) | Art by [Jesper Esjing](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jesper+Ejsing%22%5d)
 
@@ -102,7 +102,7 @@ We hope to see you there!
 
 * * *
 
-![Verdurous Gearhulk](http://media.wizards.com/2016/images/daily/cardart_KLD_Verdurous-Gearhulk.jpg)
+![Verdurous Gearhulk](https://i.ormos.uk/05/55/0555449b99a889824fb14026dc2ab5aca0a8d0f349bb33503f013187a6733d64.jpg)
 
 [Verdurous Gearhulk](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk) | Art by [Jaime Jones](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jaime+Jones%22%5d)
 
@@ -114,7 +114,7 @@ We encourage Fair attendees to voice their support for their favorite design; we
 
 * * *
 
-![Ovalchase Daredevil](http://media.wizards.com/2016/images/daily/cardart_KLD_Ovalchase_Daredevil.jpg)
+![Ovalchase Daredevil](https://i.ormos.uk/d0/ec/d0ec60dc44e565f140cfe1b9d70e820a1eba197aa02c8e2f892090018c79292b.jpg)
 
 [Ovalchase Daredevil](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ovalchase+Daredevil) | Art by [Winona Nelson](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 
@@ -122,7 +122,7 @@ This evening, Ovalchase will resound with the roar of engines and the cheers of 
 
 * * *
 
-![Ninth Bridge Patrol](http://media.wizards.com/2016/images/daily/cardart_KLD_Ninth-Bridge-Patrol.jpg)
+![Ninth Bridge Patrol](https://i.ormos.uk/a5/71/a57196da3b15e26a204af0c6c79187cd24706f9fe841c8cc217860affc2cb765.jpg)
 
 [Ninth Bridge Patrol](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninth+Bridge+Patrol) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -134,13 +134,13 @@ Citizens can rest assured that we at the Consulate are doing our utmost to appre
 
 * * *
 
-[![](http://media.wizards.com/2016/images/daily/FEAT1123_01.jpg)](https://i.ormos.uk/67/a5/67a573806827cb11c2c16d3d26a0aa11db8b9d1fa3f724688cc530bc9d0737c8.jpg)[![](http://media.wizards.com/2016/images/daily/FEAT1123_02.jpg)](https://i.ormos.uk/42/d7/42d787d9c2ca54bea53d23a4e86f261546b5fe80897072ea4761975a20b29220.jpg)[![](http://media.wizards.com/2016/images/daily/FEAT1123_03.jpg)](https://i.ormos.uk/8d/07/8d07ce4d28f0cdc94bf403f900269c4c05ebcc263ae1b5b02d1632e03a5a099b.jpg)[![](http://media.wizards.com/2016/images/daily/FEAT1123_04.jpg)](https://i.ormos.uk/42/c8/42c8eb709e549d5e9c790cee124580816e530e7788096118d110de344cc9b189.jpg)
+[![](https://i.ormos.uk/fa/18/fa18ff8ec64aeb4aa0a1fee3e77053c97469e6d13c423c9a5357eb949583c729.jpg)](https://i.ormos.uk/67/a5/67a573806827cb11c2c16d3d26a0aa11db8b9d1fa3f724688cc530bc9d0737c8.jpg)[![](https://i.ormos.uk/dd/40/dd400ac7f292dd354350c66ef776cae2aa88ad23e82c50fe91f70a09897013c9.jpg)](https://i.ormos.uk/42/d7/42d787d9c2ca54bea53d23a4e86f261546b5fe80897072ea4761975a20b29220.jpg)[![](https://i.ormos.uk/89/f5/89f5c184fd22f389c31cc93586d71334280bf05984c75ffd3b71dc6ca739efd9.jpg)](https://i.ormos.uk/8d/07/8d07ce4d28f0cdc94bf403f900269c4c05ebcc263ae1b5b02d1632e03a5a099b.jpg)[![](https://i.ormos.uk/1b/2a/1b2afc790b04bdd1c9676bcc32a8150fe834eca72fce3d5518648ce936088b0a.jpg)](https://i.ormos.uk/42/c8/42c8eb709e549d5e9c790cee124580816e530e7788096118d110de344cc9b189.jpg)
 
 We are all familiar with the way aether impacts the world around us. Who hasn't witnessed the sky light up in a brilliant aetheric lightning display, marveled at the delicate beauty of a flower's petals as they twist open to invite in aether breezes, or stood in awe of a herd of sky whales riding an aether squall? Aether is the most powerful force on our world. And now, thanks to the genius of Avaati Vya and the infrastructure provided by the Consulate, we can all safely use the power of refined aether in our daily lives. So how does aether get from the sky to your personal automaton or family cruiser? This informative diagram created by our Department of Instruction will take you on the exciting journey from collection through distribution!
 
 * * *
 
-![Highspire Artisan](http://media.wizards.com/2016/images/daily/cardart_KLD_Highspire-Artisan.jpg)
+![Highspire Artisan](https://i.ormos.uk/7d/e3/7de310f67222c844a2a39edc46fa6e7ad250340aa529d6065c6236a6943b12ea.jpg)
 
 [Highspire Artisan](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highspire+Artisan) | Art by [Anna Steinbauer](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anna+Steinbauer%22%5d)
 
@@ -152,7 +152,7 @@ The Consulate is proud to honor the work of an inventor who has brought joy and 
 
 * * *
 
-![Die Young](http://media.wizards.com/2016/images/daily/c4rd4r7_kj8xmpiVZy.jpg)
+![Die Young](https://i.ormos.uk/e5/fc/e5fc3b7e7887b121da974acf14b4d5a90bd5917aca7ca924017706debeb0baff.jpg)
 
 [Die Young](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Die+Young) | Art by [Ryan Yee](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Yee%22%5d)
 
@@ -166,7 +166,7 @@ The Consulate wants to reassure the public that our security forces are working 
 
 * * *
 
-![Demolish](http://media.wizards.com/2016/images/daily/cardart_KLD_Demolish.jpg)
+![Demolish](https://i.ormos.uk/0a/27/0a2718c7410aca8ae8806c3d007992200fba7422783381fb4fbcca566daec613.jpg)
 
 [Demolish](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish) | Art by [Steve Belledin](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steven+Belledin%22%5d)
 
@@ -187,7 +187,7 @@ Renowned gremlin exterminator Pav Pande recommends using drastic measures only i
 
 * * *
 
-![Commencement of Festivities](http://media.wizards.com/2016/images/daily/cardart_KLD_Commencement-of-Festivities.jpg)
+![Commencement of Festivities](https://i.ormos.uk/31/b2/31b21db156a7502e8e36847291cbdc727d0d3240ca9b7215437c5b6e76354273.jpg)
 
 [Commencement of Festivities](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commencement+of+Festivities) | Art by [Zack Stella](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zack+Stella%22%5d)
 
@@ -203,7 +203,7 @@ We look forward to hosting you at this wondrous celebration of innovation!
 
 * * *
 
-![Confiscation Coup](http://media.wizards.com/2016/images/daily/cardart_KLD_Confiscation-Coup.jpg)
+![Confiscation Coup](https://i.ormos.uk/47/89/47893dbf832a7c3af098b4c258f9058dcc6e46b199cc99156c42298054dc8c9c.jpg)
 
 [Confiscation Coup](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup) | Art by [Joseph Meehan](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Joseph+Meehan%22%5d)
 
@@ -221,7 +221,7 @@ This ordinance has been established for your safety and the protection of our ma
 
 * * *
 
-![Revoke Privileges](http://media.wizards.com/2016/images/daily/cardart_KLD_Revoke-Priviledges.jpg)
+![Revoke Privileges](https://i.ormos.uk/34/86/3486e89a308f82b90ae7456a0de656b708f683a975e6b2b1c589189377de49e9.jpg)
 
 [Revoke Privileges](https://web.archive.org/web/20161123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revoke+Privileges) | Art by [James Ryman](https://web.archive.org/web/20161123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Ryman%22%5d)
 

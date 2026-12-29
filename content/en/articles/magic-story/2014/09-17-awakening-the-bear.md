@@ -72,7 +72,7 @@ render_recovery: []
 
 *But the position of khan is not hereditary, and Surrak wasn't born into it. He was once just another young Temur warrior trying to make a name for himself. Until one wilderness encounter altered his destiny forever…*
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/clansheader_temur.jpg)
+![](https://i.ormos.uk/9e/48/9e481b72188c972cd365960601c461192200989a9a5e62106b7283e0e598f2ed.jpg)
 
 * * *
 
@@ -80,7 +80,7 @@ The youth hesitated at the entrance to the dark cave. He pulled the fur hood clo
 
 A sound reached from the darkness. Or was it a thought? He didn't know if he had heard anything. But it called him onward. It did not comfort. It spoke of fear. But it also whispered of strength.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cardart_1_bnxhyde32.jpg)
+![](https://i.ormos.uk/ee/71/ee71e6752249a221eadb4fd1ea42a8a173200349937b7abb82c9f417170f743d.jpg)
 
 Heir of the Wilds | Art by [Winona Nelson](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Winona%20Nelson%22])
 
@@ -120,7 +120,7 @@ He tightened his gloves. Crafted from the hide of some Abzan beast fallen long a
 
 He shouted a challenge. The words were ancient; he did not know their meaning. The Whisperers said the words once were screamed by dragons. Surrak knew only that they were full of fury and power. Then he hurled himself forward.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cardart_2_bnxhyde32.jpg)
+![](https://i.ormos.uk/7e/39/7e395bb91f56115714310399193627d8f0deecb0ac3266e19270815267170817.jpg)
 
 Bear token | Art by [Kev Walker](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Kev%20Walker%22])
 
@@ -132,7 +132,7 @@ Surrak shook his head, bearlike. He staggered to his feet and put a thick tree t
 
 The bear gathered itself to charge. Surrak roared and sprang at it, driving with his feet from the tree. His gauntleted fist drove into the bear's face like an axe blow. Stunned, the creature dropped to the snow.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cardart_3_bnxhyde32.jpg)
+![](https://i.ormos.uk/b1/2a/b12aa2a4b05b9537fa650a00aac5b0326086a659e09dc238dfed4bef8b22f1eb.jpg)
 
 Savage Punch | Art by [Wesley Burt](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Wesley%20Burt%22])
 
@@ -180,7 +180,7 @@ In a trampled clearing, they caught up to their prey: a huge group of scavengers
 
 The hunting party was badly outnumbered. But Temur strength does not come from mere numbers. The fury of the wild erupted from the warriors' breasts, and they fell upon their foes. Claws and axes slashed flesh. Their enemies hurled vile magic and spat venom. Although the stalwart mountain folk slew many, more of them began to fall.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cardart_4_bnxhyde32.jpg)
+![](https://i.ormos.uk/27/ef/27ef4aeff0bdd202769ca544604ed5fe6ab6be2756327f9e48e7d1b794d29c14.jpg)
 
 Roar of Challenge | Art by [Viktor Titov](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Viktor%20Titov%22])
 
@@ -208,6 +208,6 @@ He Who Whispers Twice spoke the invocation that marked Surrak as the First Fathe
 
  
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cardart_5_bnxhyde32.jpg)
+![](https://i.ormos.uk/9d/eb/9deb261c525dedef9da3bacbe95e0beae3b53fa452460cdb68ec1e51581c989c.jpg)
 
 Surrak Dragonclaw | Art by [Jaime Jones](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jaime%20Jones%22])

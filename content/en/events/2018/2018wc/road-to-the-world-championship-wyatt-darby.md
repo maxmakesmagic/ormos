@@ -61,7 +61,7 @@ Wyatt Darby has it all. The Iowa native won Pro Tour *Dominaria.* He is competin
 
 It wasn't that long ago he wasn't sure if he would have *Magic* at all.
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc_darbyfeature.jpg)
+![](https://i.ormos.uk/f7/f8/f7f820aa453936b354c4cc8398fd048615ab3a84846076054bce1254dc75a159.jpg)
 
 Darby started playing the game about six years ago, and quickly turned to the competitive scene, competing in *Return to Ravnica* Pro Tour Qualifiers and going on road trips with friends to chase the Pro Tour dream. He devoured *Magic* content and coverage, watching the Pro Tour and World Championship confident in his ability to make it there himself. He had a knack for the game and his drive to improve led to a few close calls, though the PT eluded him for several years as he focused his efforts on graduating college and beginning a career.
 
@@ -101,7 +101,7 @@ The rest is history. Darby ripped his way through the tournament, and when he ne
 
 [Glorybringer](https://web.archive.org/web/20180921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer).
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc_darbytrophy.jpg)
+![](https://i.ormos.uk/1e/df/1edf0c1d10c2dabda17e8e8534311a7dcfc21ba24b9d69dfe50fb84f1560c037.jpg)
 
 Life changed at that moment for Darby. He proved to the world—but also to himself—that he belonged at the pinnacle of the game. Fans began asking him to sign cards. One opponent even took a picture of the match slip after he defeated Darby at a Grand Prix ("If only he knew how much losing I do at GPs," the Pro Tour Champion laughed). He left his day job and is joining a pro team for the next Pro Tour season, and he's proved to the world—and to himself—that he belongs among the field here at the World Championship.
 
@@ -115,4 +115,4 @@ Darby can do more than that. Fourteen rounds and 22 other competitors stand betw
 
 "My first time watching high-level *Magic* was watching Reid Duke in the finals of Worlds," explained Darby, who now finds himself playing next to the luminary with a world title on the line. "I really respect him and what he does for the game, and this entire experience is just incredible. I'm loving it and I'm going to stay on the train for as long as I can. This is the dream I've been chasing since I started playing all those PTQs back in 2012, and I'm going to keep playing *Magic* until I can't anymore."
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc_darbyprofile.jpg)
+![](https://i.ormos.uk/71/2b/712bf4d7ad1d0a4fa68b7ec710e57aacaf2df07148559e3c853f0d83a5753964.jpg)

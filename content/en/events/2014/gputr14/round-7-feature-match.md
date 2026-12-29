@@ -64,7 +64,7 @@ Dickmann's prophecy held true here. Both players curved out perfectly, with [Clo
 
 **(23) Patrick Dickmann 0-1 Christian Seibold**
 
-![](http://media.wizards.com/2014/events/gputr14/fm7_seibold.jpg)
+![](https://i.ormos.uk/fb/85/fb8509c82ad2d5ffd6f23f8bf027024732fd76f041ca1a5817327684335a0c8a.jpg)
 
 *Christian Seibold* 
 

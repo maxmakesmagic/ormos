@@ -56,7 +56,7 @@ Learn more about Grand Prix Providence's Top 4 Teams—including who they are, w
 
 ### Martin Juza / Andrew Baeckstrom / Corey Burkhart
 
-### ![](https://media.wizards.com/2017/events/gppro17/Team-C.jpg)
+### ![](https://i.ormos.uk/d7/db/d7db1a484213496df62d61f7e561161cd06010f5adfd62175c8ae6819767e021.jpg)
 
 **Name:** Martin Juza
 
@@ -117,7 +117,7 @@ Learn more about Grand Prix Providence's Top 4 Teams—including who they are, w
 
 ### Lucas Muxi Li / Zile Yao / Haoran Ling
 
-![](https://media.wizards.com/2017/events/gppro17/Team-A.jpg)
+![](https://i.ormos.uk/78/1d/781dd95943f6c316b7642d9a56db49307d35479a47e3555a6f28206c73871d4c.jpg)
 
 **Name:** Lucas Muxi Li
 
@@ -207,7 +207,7 @@ PT. Lock for Bronze
 
 ### Owen Turtenwald / William Jensen / Reid Duke
 
-### ![](https://media.wizards.com/2017/events/gppro17/Team-D.jpg)
+### ![](https://i.ormos.uk/ce/46/ce46208f4f280ef8d77b4e4022544dd4176207b80b1ad9157edd8b7c1d6f7e19.jpg)
 
 **Name:** Owen Turtenwald
 
@@ -261,7 +261,7 @@ PT. Lock for Bronze
 
 ### Will Sullivan / John Twardowski / Cody Delpozzo
 
-### ![](https://media.wizards.com/2017/events/gppro17/Team-B.jpg)
+### ![](https://i.ormos.uk/a9/86/a986a92a8d0dd80af2f769bedc82780dd0b65712cb826b6a85b6527cc923b5e8.jpg)
 
 **Name:** Will Sullivan
 

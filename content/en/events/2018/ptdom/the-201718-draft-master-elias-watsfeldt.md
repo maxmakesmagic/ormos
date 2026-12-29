@@ -56,7 +56,7 @@ The race for the title of 2017-18 Draft Master hadn't been particularly close go
 
 This suited the newly-crowned 2017-18 Draft Master Elias Watsfeldt just as well. The unassuming Swede had quietly drafted his way to a truly spectacular 12-0 during the previous two Pro Tours. A 2-1 record on Friday then put him two full match wins ahead of Andrea Mengucci, and when Watsfeldt's Round 9 match went to time without a winner, it was no longer possible for anyone to catch up with him.
 
-![](http://media.wizards.com/2018/events/ptdom/watsfeldt_draftmaster.jpg)  
+![](https://i.ormos.uk/2b/d9/2bd964b755632cff3a17fb454b50745fd455f8be0df6f029b6513d49546338b4.jpg)\
 *Elias Watsfeldt, 2017-18 Draft Master*
 
 An unceremonious finish was exactly what Watsfeldt had been hoping for. A small group of Scandinavian players had gathered on the sidelines of the feature match area to watch him play, and there were some congratulations afterward. Sharing a little in-joke and a very little laugh with the decidedly cool Nordic players, Watsfeldt specifically mentioned getting a high five from Thomas Enevoldsen, but there was no big celebration, nothing which would suggest that Watsfeldt had just become the third player to qualify for this year's World Championship.

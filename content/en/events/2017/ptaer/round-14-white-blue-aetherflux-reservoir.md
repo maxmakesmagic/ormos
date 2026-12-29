@@ -77,7 +77,7 @@ A [Glint-Nest Crane](https://web.archive.org/web/20170204000000/http://gatherer.
 
 His opponent, Iurii Babych, was in trouble if he couldn't start applying pressure to Bai's growing life total. Luckily, Babych's recast [Tireless Tracker](https://web.archive.org/web/20170204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) was joined by a [Kalitas, Traitor of Ghet](https://web.archive.org/web/20170204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet), and a [Sylvan Advocate](https://web.archive.org/web/20170204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate).
 
-![](http://media.wizards.com/2017/events/ptaer/bai_decktech.jpg)  
+![](https://i.ormos.uk/f6/b0/f6b0ed0c4939fa0a31f2d78b2d1956d947b60394e7c878322149bdafb5311ef7.jpg)\
 *Bai Hualin fought as hard as he could with his interesting concoction. While he's coming up a bit short this weekend, his deck proves to be an excellent starting point for tinkerers worldwide.*
 
 Bai was out of gas. He held a [Cathar's Shield](https://web.archive.org/web/20170204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathar%27s+Shield), hoping to cast it on a turn with more than one spell to play, but his draw step continued to turn up only lands. Eventually, Bai had to cast the Cather's Shield alone, netting 3 life, to prevent himself from dying on the following turn.

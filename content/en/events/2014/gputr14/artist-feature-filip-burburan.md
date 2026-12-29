@@ -98,7 +98,7 @@ Burburan made a straight face and he replied: "I think when I started to walk", 
 
 It really depends on the subject. Sometimes it just takes me 2 days, but other pieces can take weeks.
 
-![](http://media.wizards.com/2014/events/gputr14/01-mascot-cologne.jpg)
+![](https://i.ormos.uk/d0/ae/d0aec14fb4e194173db57b584f3bfd6e3e29223aadd9d1ce14945b140fbb0f82.jpg)
 
 *Some players create unique playmats by requesting a sketch from the same motive from all the artists they see at the Grand Prix!*
 

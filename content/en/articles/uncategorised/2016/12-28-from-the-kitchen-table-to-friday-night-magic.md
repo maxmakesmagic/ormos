@@ -66,7 +66,7 @@ My first "kitchen table" was a cafe right next to the comic store where I picked
 
 When we arrived, I played a casual match before the tournament. I was building to an epic play on turn eight, but found myself looking at a [Llanowar Elves](https://web.archive.org/web/20161228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), [Elvish Archers](https://web.archive.org/web/20161228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Archers), [Erhnam Djinn](https://web.archive.org/web/20161228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erhnam+Djinn), then, oh yeah, an [Armageddon](https://web.archive.org/web/20161228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) for my troubles. I didn't know you could end games that fast!
 
-![](http://media.wizards.com/2016/images/daily/WtP20160809_fast.png)
+![](https://i.ormos.uk/34/4d/344d138438602e48a7762f92c97e15e4436279e37ed981958e466c502326c8f0.png)
 
 My immediate thought: *Wow, there is a lot about* Magic *that I don't know about yet.*
 
@@ -92,7 +92,7 @@ By "upgrade," I don't mean improving. I'm really talking about going deeper into
 
 Extending the kitchen table is all about playing more casual formats and extending the network of people you play with! With the expansion of FNM last year to include casual, unranked formats, stores can get creative and run noncompetitive events as well. Even dipping your toes in more competitive formats gives you a chance to play Commander in between rounds or after the tournament ends. I've seen a few casual groups born from folks who meet at FNMs.
 
-![Friday Night Magic](http://media.wizards.com/2016/images/daily/WtP20160809_FNM.jpg)
+![Friday Night Magic](https://i.ormos.uk/42/b5/42b587206a8a9b1aecab34473b78d57dae4f9c2879fdba240187bb5c98dd3b48.jpg)
 
 *Click [here](/en/articles/event-coverage/undated/friday-night-magic-event-types-events-2) for some more info on Friday Night* Magic*.*
 

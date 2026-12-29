@@ -56,7 +56,7 @@ Niklas Ramquist has one previous Grand Prix Top 8 finish under his belt, Valenti
 
 Ramquist came equipped with Temur Aggro as popularized by none other than Hall of Famer Brian Kibler who played the deck to a Top 16 finish at last week's Grand Prix in Los Angeles, where, as luck would have it, he beat one Valentin Mackl. Meanwhile Mackl had switched decks since last week and was now playing a rather controlling Jeskai build with a few card choices that, depending on who you ask, could be described as either weird or techy (let's say "unorthodox").
 
-![](http://media.wizards.com/2014/events/gpsto14/fm7_ramquist.jpg)
+![](https://i.ormos.uk/a9/f5/a9f56a72e02e78c4ac04853faa85204e62051c1dbe4effbe9a501aa90b2c6f1c.jpg)
 
 *Niklas Ramquist*
 

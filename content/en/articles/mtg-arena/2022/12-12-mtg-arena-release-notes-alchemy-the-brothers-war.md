@@ -66,11 +66,11 @@ render_recovery: []
 
 The war rages on, and more automatics and iconic characters are about to enter the fray! [*Alchemy: The Brothers' War*](/en/articles/mtg-arena/2022/12-05-alchemy-the-brothers-war-card-image-gallery-2) introduces 30 digital-first cards to *MTG Arena* for play in Alchemy and Historic formats, allowing you to bring new tricks to the Standard battlefield, or pick one of the five(!) legendary creatures to take command of a Historic Brawl.
 
-![Richlau, Headmaster card preview](https://media.wizards.com/2022/images/daily/fght6ne29cn6.jpg) 
+![Richlau, Headmaster card preview](https://i.ormos.uk/39/ca/39ca6c1da2ef093ddd7f2a0fb821101398bf01ec341e7423b67368a62400cd5f.jpg)
 
 Players will be able to collect *Alchemy: The Brothers' War* cards in all the ways you've come to expect: participating in Alchemy events, crafting them via wildcards, or purchasing packs in the store. And yes, *Alchemy: The Brothers' War* packs will also help fill in the Golden Pack tracker for those of you who prefer to build your collection that way!
 
-![Alchemy: The Brothers' War pack](https://media.wizards.com/2022/images/daily/yg63svygzph3.jpg) 
+![Alchemy: The Brothers' War pack](https://i.ormos.uk/a8/91/a89117e71443c92069c996d45f741ae26d7e17bb235354186c3e45320ce1ab4c.jpg)
 
 To celebrate the release, players will be able to claim six *Alchemy: The Brothers' War* packs from their player inbox (yes, this is new—more details below), with no code redemption or event participation required!
 
@@ -83,7 +83,7 @@ On a related note, we won't be holding a special Alchemy launch event for this s
 
 Explorer Anthology 2 introduces 25 new-to-*MTG Arena* cards from *Magic*'s recent(ish) history for play in Explorer and Historic formats. This latest anthology includes several Very Important Playables from the most popular Pioneer decks, including Nykthos, Shrine to Nyx and Soldier of the Pantheon, alongside other high-profile utility spells like Brave the Elements and Rending Volley.
 
-![Shrine of Nykthos card preview](https://media.wizards.com/2022/images/daily/8qwqp4cb36tm.jpg) 
+![Shrine of Nykthos card preview](https://i.ormos.uk/73/31/73316c4339bf7a2549cd301ee6864044a92703ce3a6d32ce096a3c22f86a8d27.jpg)
 
 You'll be able to purchase the "full" anthology, containing playsets (4x copies) of the 24 nonbasic land cards for 4,000 gems or 25,000 gold until March 7, 2023.
 
@@ -96,11 +96,11 @@ Alternatively, you can craft individual cards using a wildcard of the appropriat
 
 Player inbox is a new in-game feature that will allow us to better communicate with players, such as providing important news and updates, qualification reminders for special events, and receiving promotional items and rewards without the need for a code—like the aforementioned *Alchemy: The Brothers' War* packs or the Wastes card from Explorer Anthology 2.
 
-![Wastes card preview](https://media.wizards.com/2022/images/daily/q3rev9aq5599.jpg) 
+![Wastes card preview](https://i.ormos.uk/f6/61/f661a49cecbbcc88b90bdadeba3e341f654081c1e46cc37d10c227c8aaf65839.jpg)
 
 Players will be able to locate the inbox at the top right of their screen next to the "Learn More" button. The inbox will always display the number of unread messages, and messages within the inbox will have additional indicators such as "new" for unread, or a paperclip for messages that contain attachments.
 
-![Player Inbox in the MTG Arena client](https://media.wizards.com/2022/images/daily/weysaaxk686t.jpg) 
+![Player Inbox in the MTG Arena client](https://i.ormos.uk/1c/e7/1ce7c8be1e39a0e719ff58bdc3579daa8b9c510c422a0eb04915f1df3faa5d47.jpg)
 
 Each message will have a set expiration date, and messages will automatically be removed from the inbox once that date passes, with any unclaimed attachments added "silently" to your collection (you won't lose the items, however, you won't receive a notification that they've been redeemed). Currently, this feature is a one-way channel—you'll only be able to receive messages sent from someone at Wizards of the Coast.
 

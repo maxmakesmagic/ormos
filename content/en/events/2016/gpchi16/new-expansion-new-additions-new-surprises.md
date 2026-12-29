@@ -73,7 +73,7 @@ For example, [Thalia, Heretic Cathar](https://web.archive.org/web/20161126000000
 
 [Bedlam Reveler](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler) is also being christened "the new Treasure Cruise" and Blue-Red Delver attempts to make a resurgence. Used wisely, the 3/4 prowess body that draws you three cards should almost always cost you two mana. Last but not least, [Emrakul, the Promised End](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) is also seeing play in some Miracles decks as a trump against slower midrange decks as well as the mirror! In a deck containing instants, sorceries, creatures, enchantments, artifacts, lands and even planeswalkers, the possibility of an affordable Emrakul is real!
 
-![](http://media.wizards.com/2016/events/gpchi16/CN2-C16-Symbols.png)
+![](https://i.ormos.uk/63/7b/637bf20a9691acd56ac9f44751d38629cf38948e18308a9a10547720da83e639.png)
 
 However, that's not even the most exciting part about Legacy because we'd like to take a close look at two special releases that are not legal for Standard or Modern. I'm referring to *Conspiracy: Take the Crown* as well as *Commander 2016*. Both these expansions were designed for the less competitive crowd and offer great cards to enhance Commander decks, Cubes and casual decks. However, did you know that some of these cards have potential in Legacy as well?
 
@@ -85,7 +85,7 @@ Death and Taxes probably got the biggest luxury of choice. According to six-time
 
 [Sanctum Prelate](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Prelate) contests [Thalia, Heretic Cathar](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Heretic+Cathar) and [Recruiter of the Guard](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recruiter+of+the+Guard) and also [Flickerwisp](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickerwisp) for the three-drop slots and this means that Death and Taxes players will need to make some tough choices.
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpRDAM16_D1_SanctumPrelates.jpg)**
+**![](https://i.ormos.uk/7d/17/7d1787dab5fdd5e751465830d6d53b32ea38a6d88856ba4ca9296e40c018de4a.jpg)**
 
 In addition, there is also some talk about [Palace Jailer](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palace+Jailer) being a possible option. In a world where nobody can ever destroy The Monarch—since it isn't a permanent—the only way to steal it is to counterattack. Well, good luck trying to get past Death and Taxes though. Hall of Famer Kenji Tsumura said that "Palace Jailer is real and I believe many people are playing with it today. You can just play one copy and search it out with [Recruiter of the Guard](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recruiter+of+the+Guard)."
 

@@ -70,7 +70,7 @@ render_recovery:
 ---
 **Magic** is a game that lends itself to variation. When a game asks you to build your own deck with cards that can alter the rules of the game itself, it is not surprising that so many of us are willing to try variations of a basic **Magic** game. I try to feature variants here, but decks and the games themselves are often so much fun I put discussion of variants off to the side for too long. This variant demanded to be front and center.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/uriah_sf20140809.jpg)
+![](https://i.ormos.uk/05/5b/055bd8ae2029408dc11274f913dbd3198b91aabfa4334bd66497fba1629fc539.jpg)
 
 Uriah Oxford, Beast Cube stalwart
 
@@ -84,17 +84,17 @@ We liked the way this style played out, but it still suffered from mana screw to
 
 Emptying a person's library (milling) is not a valid win condition unless the combination allows for infinite milling. While each player uses a stack of cards from the Cube as his or her library, in actuality, the entire Cube is everyone's library. The stack of cards nearest each player is just a way to facilitate drawing cards.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/onepersonsboard_sf20140809.jpg)
+![](https://i.ormos.uk/a2/97/a2970ce1002d118281c7f929d3bf1fda5e427501170e9a6f76727f597526204b.jpg)
 
 The format is chaotic and leads to crazy board states like the one pictured above, but obviously the chaos is limited by what cards are in the Cube. But what if that wasn't a limitation? What if the next card you drew off your library could be any spell in **Magic**'s history? When you are down to your last draw and only one card in all of **Magic** could save you, what if you could draw it?
 
 Welcome to The Beast!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/thebeast_sf20140809.jpg)
+![](https://i.ormos.uk/03/04/0304b4307be7d55a651656aee38cc3b7cb628cb3ed3fea817c621def9b5fa0a5.jpg)
 
 The Beast is, in fact, one of every card in **Magic**. That's more than ***THIRTY THOUSAND*** cards! As Uriah described it to me, it includes "just about every card from every set, supplemental product, and promotional card ever printed. If it has an original expansion symbol, it goes in." The Beast is missing about twenty or thirty cards from hard-to-find **Portal Three Kingdoms** and a few judge foils. Rob Moffitt, owner/creator/curator of The Beast, gets a copy of every card from each new release and adds the cards to the ever-growing Beast.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/rob_sf20140809.jpg)
+![](https://i.ormos.uk/e9/91/e991b815744b78e089339411c883f2902a335f6bd1976210f8098c5a5ec9266f.jpg)
 
 Owner/Creator/Curator Rob Moffitt
 
@@ -104,7 +104,7 @@ As Uriah explained, a big part of the fun is The Beast itself:
 
 The thing that most players love about The Beast is seeing old cards that rarely see play. For fans of **Magic** who have been around a while, playing The Beast is a trip down memory lane. Almost any card can be drawn off your deck and used with any other card to create new combinations all the time.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/boardstate_sf20140809.jpg)
+![](https://i.ormos.uk/9c/b5/9cb53cf3b8d8e38682d16ccb5f62c45c854bb9127331c17f78f74841c8a89125.jpg)
 
 The Beast can be a bit tricky for newer players. With so many keywords and endless interactions between older cards and newer cards that most players have never seen, the learning curve can be steep. The battlefield, as seen above, can get very complex! It forces players to become better **Magic** players, since you are seeing those interactions much more often than you would in regular Standard or even Modern games.
 
@@ -114,7 +114,7 @@ Rob, Uriah, and three friends (Chris, Dale, and Dan) played a game recently that
 
 The early part of any game involving The Beast is all about mana development. You want to be able to cast the cards you draw, so getting access to all five colors is essential. Uriah had curved out nicely, using an early [Lotus Vale](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Vale) to give him access to mana in whatever color he might need. He played a third-turn [Mirran Crusader](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) using the [Lotus Vale](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Vale). That same [Lotus Vale](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Vale) helped put a [Troll Ascetic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) on the battlefield. Dan used a [Boomerang](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) he'd drawn off the Chaos deck to bounce the [Lotus Vale](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Vale) back to Uriah's hand, leaving his mana base hurting pretty badly. While [Lotus Vale](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Vale) really helps fix mana, losing it is a rough blow since you need to sacrifice two lands to get it onto the battlefield in the first place.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/dan_sf20140809.jpg)
+![](https://i.ormos.uk/95/4d/954d5b8900dc3e7d522f693aa28bffb17bb01a5ec8585073b9d918fbc11f2b71.jpg)
 
 Dan plays [Boomerang](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) and [Pyroclasm](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), and has been known to torment helpless babies while cackling wildly.
 
@@ -122,7 +122,7 @@ As the board positions evolved and creatures started appearing everywhere, Dan o
 
 This is where the sheer lunacy of playing every card in **Magic** really started to shine. Chris played a [Jade Mage](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Mage) and started making tokens for defense. The Mage and the tokens were small enough that they could untap with the [Meekstone](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meekstone) on the battlefield, and they started to clutter Chris's side of the board. Dale's board position included a number of small creatures as well, but no one was playing the beater that could really punch through since it wouldn't untap. That's when Dale played [Altar Golem](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar+Golem). It was a 31/31. With all the smaller creatures Dale controlled, he would be able to attack with the Golem and use them to untap it, getting around the soft [Meekstone](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meekstone) lock. A 31/31 trampler tends to blow games wide open.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/dale_sf20140809.jpg)
+![](https://i.ormos.uk/2c/7b/2c7b130717e3bbfe16e366482067c6b1a05e0791bf16747b98c4cc6fc925189a.jpg)
 
 Dale plays ridiculously sized [Altar Golem](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar+Golem)s that get tapped down for kicks.
 
@@ -130,7 +130,7 @@ Unfortunately, Dan had a [Puppeteer](https://web.archive.org/web/20140819000000/
 
 Dan had plans to try and break the game open in his favor: he put out a few bigger creatures with evasion and waited for an opening. When he saw his chance, he cast [Abrupt Decay](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) on the [Meekstone](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meekstone), with the hope of swinging for some big damage. Unfortunately before his next turn, and big attack, Dale cast his own [Meekstone](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meekstone)!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/chris_sf20140809.jpg)
+![](https://i.ormos.uk/94/ef/94eff3427845f8fd71b8b6090e256dcec9f2d14588d062a157ca392bee26e043.jpg)
 
 Chris, Guru of Spores.
 

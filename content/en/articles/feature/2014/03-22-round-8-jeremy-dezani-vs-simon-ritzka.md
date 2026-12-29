@@ -60,7 +60,7 @@ Early on in his career, Dezani had been famous as a pilot of Jund in Modern and 
 
 After a mulligan, Ritzka kept three Plains, [Oreskos Sun Guide](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide), [Mortal's Ardor](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal%27s+Ardor), and [Ghostblade Eidolon](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostblade+Eidolon). He wasn't happy about it but another mulligan was hardly going to increase his chances either. Neither did Dezani's [Thoughtseize](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) taking [Ghostblade Eidolon](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostblade+Eidolon). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/fm8_ritzka.jpg)
+![](https://i.ormos.uk/6b/ad/6badbd382e89c22c6183dd0e6cf4fd21e2eff5a59b87dabcedd258473055b924.jpg)
 
 *Simon Ritzka* 
 
@@ -76,7 +76,7 @@ This time, Ritzka led the way with [Flitterstep Eidolon](https://web.archive.org
 
 Fanatic and Servant returned to the battlefield and Ritzka cast his third spell of the game in [Phalanx Leader](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader). [Nessian Wilds Ravager](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Wilds+Ravager) tried to kill [Flitterstep Eidolon](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flitterstep+Eidolon) but Ritzka did [Hold at Bay](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hold+at+Bay) such a murderous attempt. Next turn, Ritzka double-blocked the 6/6, cast [Mortal's Ardor](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal%27s+Ardor) and [Retraction Helix](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix) on his [Phalanx Leader](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader), only lost his [Flitterstep Eidolon](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flitterstep+Eidolon) and returned [Snake of the Golden Grove](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+of+the+Golden+Grove) to Dezani's hand yet again. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/fm8_dezani.jpg)
+![](https://i.ormos.uk/39/a7/39a7c23b01eb96c27cb95aed245d2239d7922591dabcfbab560a52ddb75a5923.jpg)
 
 *Jérémy Dezani* 
 

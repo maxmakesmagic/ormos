@@ -52,7 +52,7 @@ Austrian Bernhard Wurmitzer got this far with a stock version of the green-red U
 
 The first game was marred by van der Vaart severe mana screw. While Wurmitzer wasn't particularly lucky either—his first five lands being Urza's Mine, [Grove of the Burnwillows](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows), Urza's Tower, [Ghost Quarter](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter), and [Eye of Ugin](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin)—van der Vaart never even found a second land after fetching [Steam Vents](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents). He got Wurmitzer down to about 10 with [Grim Lavamancer](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) and [Lightning Bolt](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s, but then lost his Lavamancer as well as a freshly-summoned [Delver of Secrets](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) to [Pyroclasm](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/fm13_vdvaart.jpg)
+![](https://i.ormos.uk/f7/f7/f7f76aa1851bb7375e836a25dfd53d5bfe21b976aa6546bc7ad5c2ba0ece3afa.jpg)
 
   
 *Martin van der Vaart* 

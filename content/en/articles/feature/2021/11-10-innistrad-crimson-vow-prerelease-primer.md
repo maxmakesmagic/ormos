@@ -163,7 +163,7 @@ You're all set to see what's going on at this wedding! Now it's time to open som
 
 What does a Prerelease Pack for *Innistrad: Crimson Vow* look like? Well, it's a little something like this:
 
-![Prerelease Pack](https://media.wizards.com/2021/images/daily/m0iL5TUMD0-en.png)
+![Prerelease Pack](https://i.ormos.uk/6b/a5/6ba53201c77e4040aeea76dda597cfc30df4432609fe2bb38a1b08a8b4c85104.png)
 
 But looking at the outside is not where the fun is—here's everything you'll get inside:
 
@@ -211,7 +211,7 @@ A good "mana curve" of creatures is crucial to a successful sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

@@ -215,7 +215,7 @@ render_recovery:
 ---
 Each time a new **Magic** set rolls around, players across the world begin tinkering with new decks. This is especially true with how *Return to Ravnica* block is structured and the advent of *Gatecrash*. I mean, did you hear the news that there are five new guilds?!? 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc231_guilds.jpg) 
+![](https://i.ormos.uk/6b/84/6b846bada9bb4f988da9f57dcf902b6701afaa6ece089726e5f64708f87f4c43.jpg)
 
 Guildscorn Ward | Art by [Ryan Barger](https://web.archive.org/web/20130122000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22ryan%20barger%22])
 
@@ -1132,7 +1132,7 @@ So I would consider something like:
 
 Hopefully you enjoyed this overview of the most recent Grand Prix Top 8, and how *Gatecrash* might impact it. These are just some examples, of course—there may be other cards worth exploring as well depending how the metagame shapes up. (For example, perhaps Merciless Eviction is a sweeper worth considering if Gideon, Champion of Justice picks up in popularity.) But while you're building your sweet new decks, these are some good updated stock lists for you to throw your new decks into. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc231_truefire.jpg) 
+![](https://i.ormos.uk/81/ba/81baeae2cf32507af222d43c57f2b36006b7473b67543828f2a4a94ced5c8811.jpg)
 
 Truefire Paladin | Art by [Michael C. Hayes](https://web.archive.org/web/20130122000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22michael%20c.%20hayes%22])
 
@@ -1164,6 +1164,6 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg) 
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20140425110854/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20140508181112/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg) [![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20140425110854/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg) ![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg) ![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg) [![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20140508181112/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

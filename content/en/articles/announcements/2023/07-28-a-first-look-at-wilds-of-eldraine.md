@@ -71,25 +71,25 @@ This fall, return to the land of fairy tales, knights, and witches in *Wilds of 
 
 While our full story won't be beginning just yet, we're excited to show you some of the first glimpses of art, cards, and story from this new set, releasing September 8. So, let's begin!
 
-![Wilds of Eldraine Art](https://media.wizards.com/2023/images/daily/nNjKmcrleh.jpg)
+![Wilds of Eldraine Art](https://i.ormos.uk/8e/ae/8eae4e4f11e2b7c472de583bce3fb953b68026f6b2a1168c0184863c52e9a9ea.jpg)
 
 ## Once Upon a Time …
 
 During our original visit to Eldraine, we focused on the Royal Courts and their role in the plane. This knightly image of Eldraine was a fan favorite. We're returning to this plane in *Wilds of Eldraine*, but it's a tad different. Eldraine is still a land of beauty and splendor, filled with enchanting prairies and valiant heroes.
 
-![](https://media.wizards.com/2023/images/daily/NvOASKalmH.jpg)
+![](https://i.ormos.uk/17/44/1744cebdce64ae1471e25b191b2467352ad5c446d4be53952556ac3314f8e106.jpg)
 
 Art by: [Alayna Danner](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Alayna]+[Danner])
 
 But now, we're venturing beyond the castle walls and into the wilds. These mysterious woods are full of strange creatures, wild beasts, and arcane magic. *Wilds of Eldraine* captures the mystique of these lands, inviting the player to discover what secrets may lie in the wilds.
 
-![](https://media.wizards.com/2023/images/daily/igZTPQcztj.jpg)
+![](https://i.ormos.uk/b6/95/b695cc6c2562984e56100d7c83f76bc4562a67ebbf8319e9d1d85f8d93c59618.jpg)
 
 Art by: [Kasia 'Kafis' Zielińska](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kasia%20%e2%80%98Kafis%27%20Zieli%c5%84ska%22])
 
 During the Phyrexian invasion, a curse called the Wicked Slumber fell upon the land. As the curse lulled the Phyrexian forces into a harmless sleep, this seemed to be the plane's salvation. However, it has now become their curse as the people of Eldraine have also begun to fall into a deep slumber.
 
-![](https://media.wizards.com/2023/images/daily/lZpaMFrKsV.jpg)
+![](https://i.ormos.uk/14/8a/148ae3af28cc37158d8146ae46d0c28fb947e19cde20a0959524c6b7b985fa02.jpg)
 
 Art by: [Nestor Ossandon Leal](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nestor%20Ossandon%20Leal%22])
 
@@ -129,17 +129,17 @@ Where there are nightmares, Ashiok is sure to be close by. With an entire kingdo
 
 We'll also be meeting some new faces during our visit. Kellan is a new character, one who will be taking up Talion's quest to end the Wicked Slumber. Kellan, Lord of the High Fae, has been tasked with bringing peace and salvation to his people.
 
-![](https://media.wizards.com/2023/images/daily/MKWsGBBQOd.jpg)
+![](https://i.ormos.uk/1b/9a/1b9a69558fa5e923e95af7c303111e78bf320986ca078943e0f9d7bde9119f46.jpg)
 
 Art by: [Anna Steinbauer](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anna%20Steinbauer%22])
 
 Will and Rowan make a return in this set, though under much different circumstances. During the Phyrexian invasion the twins lost both their parents. Following that, Will and Rowan have lost their sparks and are left to hold the kingdom together, a challenge that may push them beyond their limits.
 
-![](https://media.wizards.com/2023/images/daily/PiCatGsace.jpg)
+![](https://i.ormos.uk/5f/f9/5ff9413417ea7f332a8204c09a5eabaef7096955e27a11dfe4dc3ea3b4e641a4.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Pancoast%22])
 
-![](https://media.wizards.com/2023/images/daily/RXUdCZejGU.jpg)
+![](https://i.ormos.uk/e5/75/e57532bc4cb81b8dc1bb0548dfd1777b7c1de8a73bb62a9665b34b621d401cc7.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Magali%20Villeneuve%22])
 
@@ -159,7 +159,7 @@ As the curse of the Wicked Slumber seizes the people of Eldraine, tension escala
 
 Discover how this fairy tale is told when the five-part *Wilds of Eldraine* story begins on August 8—right here on DailyMTG!
 
-![](https://media.wizards.com/2023/images/daily/coaTCQJByy.jpg)
+![](https://i.ormos.uk/e4/6e/e46e8662f09c81079a402e6edd1220c5382015817e042af789664c7f5ed7cc75.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Magali%20Villeneuve%22])
 
@@ -167,15 +167,15 @@ Art by: [Magali Villeneuve](https://web.archive.org/web/20230728000000/https://g
 
 *Wilds of Eldraine* blends its fantastical characters with equally stunning artwork. Our team of artists worked to deliver an aesthetic that feels like it popped straight out of a book of fairy tales. You'll be able to find art depicting the many loveable heroes and dastardly villains of Eldraine.
 
-![](https://media.wizards.com/2023/images/daily/nDEuKeXkYg.jpg)
+![](https://i.ormos.uk/c3/0e/c30e6ac8a772beac58eb9e9f3cdb800eea5c0476be0a8eb31471ea5905ca8f3e.jpg)
 
 Art by: [Ekaterina Burmak](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ekaterina%20Burmak%22])
 
-![](https://media.wizards.com/2023/images/daily/yjeUsJKtSW.jpg)
+![](https://i.ormos.uk/22/fd/22fd0005ea3909eb531a1826617bfb2b18a10622fc3d09d01af9b4c975c83bbf.jpg)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Piotr%20Dura%22])
 
-![](https://media.wizards.com/2023/images/daily/xgvHgDGqfu.jpg)
+![](https://i.ormos.uk/53/d7/53d7b55054b103d1ba936a63a9ebeae4cb129734cd0de1270af15591588db449.jpg)
 
 Art by [Nino Vecia](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nino%20Vecia%22])
 
@@ -277,25 +277,25 @@ That's just the start of what to expect—we'll share even more during the *Wild
 
 When *Wilds of Eldraine* releases, there's plenty of ways to join in on the fairy-tale fun. *Wilds of Eldraine* Draft Boosters, Set Boosters, and Collector Boosters are all available to preorder now. Whether you're a Friday night drafter or a showcase art collector, there are plenty of ways to enjoy *Wilds of Eldraine*.
 
-![Wilds of Eldraine Set Booster Display](https://media.wizards.com/2023/images/daily/en_pJB7oTWrJrOU.png)
+![Wilds of Eldraine Set Booster Display](https://i.ormos.uk/06/1a/061a780304634632daf62278205a524ead718a7aaf203da72d576f03bcac619c.png)
 
 *Wilds of Eldraine* Set Booster Display
 
-![Wilds of Eldraine Collector Booster Display](https://media.wizards.com/2023/images/daily/en_kk0f7AcxFWlU.png)
+![Wilds of Eldraine Collector Booster Display](https://i.ormos.uk/79/d9/79d9250c42e62f4ddb4495c030984ec8676b436567b02ee4259adc87a33b2486.png)
 
 *Wilds of Eldraine* Collector Booster Display
 
-![Wilds of Eldraine Draft Booster Display](https://media.wizards.com/2023/images/daily/en_dQVFR4srSbx0.png)
+![Wilds of Eldraine Draft Booster Display](https://i.ormos.uk/b7/91/b791e7b66f4b9e1ee17814a9dc5b29c6db2b660c543a7d6cf2042c360001ba8c.png)
 
 *Wilds of Eldraine* Draft Booster Display
 
 There will also be two *Wilds of Eldraine*–themed Commander decks available, each with a unique 100-card Commander deck! These feature ten new-to-*Magic* cards, two legendary foil cards, and a Collector Booster Sample Pack. These decks, Fae Dominion and Virtue and Valor, release alongside *Wilds of Eldraine* on September 8, 2023.
 
-![Fae Dominion (Blue-Black) Commander Deck](https://media.wizards.com/2023/images/daily/en_EJ8LfYhQgcg4.png)
+![Fae Dominion (Blue-Black) Commander Deck](https://i.ormos.uk/a5/51/a5517ff46c3cc0ccf94a2054ce763f893b9259bb04a8e67926f6a77a8ed1816a.png)
 
 Fae Dominion (Blue-Black)
 
-![Virtue and Valor (Green-White) Commander Deck](https://media.wizards.com/2023/images/daily/en_qExkyBhoYerA.png)
+![Virtue and Valor (Green-White) Commander Deck](https://i.ormos.uk/74/86/7486fa7331a073e22c34d77386fef35a3f834cdaf65b846b9c0486f05bbdd387.png)
 
 Virtue and Valor (Green-White)
 
@@ -303,13 +303,13 @@ As a sidenote, we won't be releasing Jumpstart Boosters alongside *Wilds of Eldr
 
 ## *Wilds of Eldraine* Details
 
-![Wilds of Eldraine Set Logo](https://media.wizards.com/2023/images/daily/en_rN2rFy3zNX13.png)
+![Wilds of Eldraine Set Logo](https://i.ormos.uk/43/94/439499144b5b3cee8f2877a13ab45ab8b8c8edc48bfee19d8423249717f39796.png)
 
-![Wilds of Eldraine Set Symbol](https://media.wizards.com/2023/images/daily/do7z0w2MEE4H.png)
+![Wilds of Eldraine Set Symbol](https://i.ormos.uk/3f/9e/3f9e16546e60a778aa7571384f6dd562781922b18f2c44ca7fa0c547eb62a3aa.png)
 
 *Wilds of Eldraine*
 
-![Wilds of Eldraine Commander Set Symbol](https://media.wizards.com/2023/images/daily/sYzabEDuc2Jz.png)
+![Wilds of Eldraine Commander Set Symbol](https://i.ormos.uk/f2/c4/f2c4b8ea00e6e78f5112dd572a8b5ef55ee9b7d0e51fe871086dc6dddd422dee.png)
 
 *Wilds of Eldraine* Commander
 
@@ -321,7 +321,7 @@ As a sidenote, we won't be releasing Jumpstart Boosters alongside *Wilds of Eldr
 
 **Website**: [*Wilds of Eldraine*](https://web.archive.org/web/20230728000000/https://magic.wizards.com/products/wilds-of-eldraine)
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230728000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/oDSipyfgz)
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230728000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/oDSipyfgz)
 
 You can preorder *Wilds of Eldraine* now online at [Amazon](https://gtly.to/oDSipyfgz), at your [local game store](https://web.archive.org/web/20230728000000/https://locator.wizards.com/), and wherever *Magic* products are sold.
 

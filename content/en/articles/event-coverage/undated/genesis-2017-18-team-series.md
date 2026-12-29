@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Genesis_Team.jpg)
+![](https://i.ormos.uk/ab/ce/abce6407b96d50c75bb77257d598c6eab717a0038276d34e90238c3c64bb4432.jpg)
 
 Genesis is back after their 2nd-place finish in 2016–17 with a couple of changes. They have expanded to a second team in the form of Revelation, while Corey Baumeister and 2016 World Champion Brian Braun-Duin have joined the Genesis ranks.
 

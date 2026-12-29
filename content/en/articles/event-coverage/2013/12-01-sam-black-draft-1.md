@@ -46,7 +46,7 @@ render_recovery: []
 ---
 It seems like everywhere you go, people in the know are saying "Sam Black, so hot right now... Sam Black."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/black_draft.jpg)
+![](https://i.ormos.uk/11/eb/11ebe60d7204cd03d7e852bb74177d290236e42378a34b75acd2427da95055ec.jpg)
 
 The awed whispers have it right. Never mind that he's the Number 7 Ranked Player. In Black's last four major events, he's made Top 8 all four times. It's an incredible run, and Black shows no signs of slowing down. He came into Day 2 with a comfortable 8-1 record, and sat down to his first draft of the day.
 

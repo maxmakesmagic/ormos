@@ -82,7 +82,7 @@ render_recovery:
 
 I started talking about keyword counters last week as they were part of the story of how the mutate mechanic was created, but they have their own design story that I wanted to touch on today.
 
-![Punch-Out Counters](https://media.wizards.com/2020/images/daily/AKH_counters.png)
+![Punch-Out Counters](https://i.ormos.uk/8d/66/8d66bb6a1c2101c16993cfcc33b69dde121ff61d669716002e5249783050efeb.png)
 
 Ever since we'd done *Amonkhet* block with its punch-out cards, we were aware it was a tool that we could make use of again. In the R&D Hackathon on future design space, my mini team, which focused on "using other components," tested with keyword counters, and it was instantly clear that there was a lot of fun design space to play in. There were two big questions for the *Ikoria* Vision Design team. What keywords did we want to use? And how did we want to make use of them?
 

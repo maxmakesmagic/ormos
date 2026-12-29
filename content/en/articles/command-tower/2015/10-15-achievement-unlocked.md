@@ -76,7 +76,7 @@ render_recovery:
 ---
 Achievements feel great. Breaking through a barrier—whether small or tall—is a positive step. *Magic* is filled with moments to strive for, such as winning Friday Night *Magic* or qualifying for this weekend's Pro Tour *Battle for Zendikar*. Going the distance is a notable notch to make in one's belt.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Barrage-Tyrant.jpg)
+![](https://i.ormos.uk/d0/74/d074544935c7747a315343db4f087e12861e8e4cb0a6f164d4e0c66394d80795.jpg)
 
 [Barrage Tyrant](https://web.archive.org/web/20151015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrage+Tyrant) | Art by [Chris Rallis](https://web.archive.org/web/20151015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rallis%22%5D)
 

@@ -102,7 +102,7 @@ We certainly don't want to lose. That's bad enough. And we *definitely* don't wa
 
 So, like the clever drafting mafiosos we are, why not just put out a hit on it and make sure it never reaches its destination? Why not take it out of the draft?
 
-![Anguished Unmaking](http://media.wizards.com/2016/images/daily/cardart_SOI_Anguished-Unmaking.jpg)
+![Anguished Unmaking](https://i.ormos.uk/20/17/20170eaefc8730f330b223ffd9139ac03c4d4a9b17e8097e5e0920fa46fc37da.jpg)
 
 [Anguished Unmaking](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anguished+Unmaking) | Art by [Wesley Burt](https://web.archive.org/web/20160728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -144,7 +144,7 @@ The opposite is true with passing the Dragon. Perhaps it cements someone to your
 
 This doesn't just apply to powerful rares, either. Imagine you're a few picks down the road. You're still firmly blue-black, and you get passed this pack with these seven cards left in it.
 
-![](http://media.wizards.com/2016/images/daily/BB20160728_P9.png)
+![](https://i.ormos.uk/2a/60/2a602d50a63cd5a703f5a09db9d2f415205827105e521f166255cdb95ea565f6.png)
 
 There's nothing really here for this deck. The only on-color card is [Turn Aside](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+Aside), which is likely to be a sideboard option at best.
 

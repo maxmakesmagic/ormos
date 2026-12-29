@@ -72,7 +72,7 @@ render_recovery: []
 
 New Capenna was a blur. Elspeth held onto a pole in the train car as it jostled down the tracks, but doing so was unnecessary when she was packed so tightly alongside other commuters that it was impossible to move. With a lurch and a groan, the train came to a halt at the main station for the Mezzio—the beating heart of the city—and exhaled smoke and people.
 
-![](https://media.wizards.com/2022/images/daily/r9Dieo1ylV.jpg)
+![](https://i.ormos.uk/ac/21/ac210583ccaf5ab17c89007bd35e01929011a0a5f940ad4cfc3bcc88f742f1f0.jpg)
 
 Art by: [Muhammad Firdaus](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Muhammad%20Firdaus%22%5D)
 
@@ -214,7 +214,7 @@ It was a good question, one Elspeth had no doubt she'd be asking herself later w
 
 *The Maestros.* Elspeth knew little about the family other than that whenever they were mentioned by the citizenry, it was in the context of art or death, and their laundry always reeked with the metallic tang of blood.
 
-![](https://media.wizards.com/2022/images/daily/5jUThqvCsv.jpg)
+![](https://i.ormos.uk/c5/ea/c5eaf764d1f4950cac061f9914602a03b3ca3194ae5b39898f340477a00e0160.jpg)
 
 Art by: [Jodie Muir](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jodie%20Muir%22%5D)
 
@@ -346,7 +346,7 @@ His footsteps were hasty behind her. "No, *no*. . .anyone from New Capenna knows
 
 "It's all right!" He must have seen her expression as he kept up with her fast pace. "We all start somewhere. Why don't you start with the Maestros? We don't have an opportunity for new recruits from the outside ruins often—surprised anyone still lives out there, frankly—and if you're curious about the history of New Capenna, then you'll be thrilled to know that all young family members start in the museum up in Park Heights." The man came to a stop, holding out his hand. "Wait, where are my manners? Forgive me. I'm Anhelo."
 
-![](https://media.wizards.com/2022/images/daily/AwaCBjPSXO.jpg)
+![](https://i.ormos.uk/36/a5/36a5d79279cc966d2b62bfc49317721a4baa5458d07b158ef6155c731f5b3aa3.jpg)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aurore%20Folny%22%5D)
 
@@ -414,7 +414,7 @@ His expression was smug. He thought he had found the carrot she would blindly fo
 
 The Adversary sat in a mirrored room, its entrance hidden behind a barroom bookcase. To enter the establishment, one needed to know a secret knock and a magical touch. To enter this room, one had to be willing to gamble with their lives.
 
-![](https://media.wizards.com/2022/images/daily/x0FjlHGbkY.jpg)
+![](https://i.ormos.uk/d1/d3/d1d36f9944256e9dfdcf50c713de13e3e9228a5e5c23b36c9c2bef14c2cc78cf.jpg)
 
 Art by: [Vincent Proce](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Vincent%20Proce%22%5D)
 

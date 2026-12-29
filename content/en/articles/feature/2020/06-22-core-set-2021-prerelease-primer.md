@@ -127,13 +127,13 @@ Okay. So, let's say you've ended up with a Prerelease pack in your hands. What c
 
 Your box will look like this:
 
-![Box](https://media.wizards.com/2020/images/daily/en_NmGfB5n0SV.png)
+![Box](https://i.ormos.uk/72/8f/728f85dd356fce7c075ad50352c6e917f889e4cca657a6f067daa20cd6599878.png)
 
 Inside, you'll get six *Core Set 2021* boosters. . .plus, a random stamped rare or mythic rare card as your Prerelease foil that could be any rare or mythic rare in the set!
 
 Then, of course, you'll get a couple other goodies—like a spindown life counter to keep track of your life total. Actually, you know what? Let's just crack one open and take a look!
 
-![Everything you get inside](https://media.wizards.com/2020/images/daily/en_ggQHD09DAX.png)
+![Everything you get inside](https://i.ormos.uk/78/c3/78c3389aa2ad22022f2e4a1959444e1867205754b55c111c6f5074033bd92432.png)
 
 Excellent! Plenty of great stuff here.
 
@@ -173,7 +173,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![mana curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![mana curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 
@@ -235,7 +235,7 @@ And as a fun extra bonus, in addition to the Buy-a-Box card, if you buy a box, y
 
 ![Rin and Seri, Inseparable](https://i.ormos.uk/ba/bb/babbbad06ceb77d58f8b6f24495b3119d1cd868a3fa09bdafd803c1b456fda19.png)
 
-![JMP Boosters](https://media.wizards.com/2020/images/daily/jk6hi4xCIb.png)
+![JMP Boosters](https://i.ormos.uk/59/7c/597c6328657e5256a10a088e711909a08f54cc2aafbdc5cc219c76b435fff09b.png)
 
 This will give you a fun little taste of *Jumpstart*. (For more information on what that is, click [here](https://web.archive.org/web/20200622000000/https://magic.wizards.com/en/products/jumpstart?source=MX_Nav2020)!)
 

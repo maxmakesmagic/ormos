@@ -82,7 +82,7 @@ render_recovery: []
 
 Silumgar's court was not the busy place that Sidisi had imagined it in her youth, rising through the ranks of Naga in her attempts to gain power. She had imagined one day being a trusted advisor for the dragon, that she could use her influence to smite her enemies, making her the wealthiest of all Naga.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CustodianoftheTrove.jpg)
+![](https://i.ormos.uk/6b/57/6b57d49398b981e84b9afa7f274a1c70e735fc6c9f243455001b6d7cb774c8e3.jpg)
 
 [Custodian of the Trove](https://web.archive.org/web/20150408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Custodian+of+the+Trove) | Art by [Raoul Vitale](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raoul+Vitale%22%5d)
 
@@ -92,7 +92,7 @@ It was in those lulls that her mind drifted back to her last mortal moments, as 
 
 That was the ultimate punishment of the dark magic of necromancy—to remove the ability to experience the pleasures all around, but not their memory. The desire remained, but it was a hunger that could not be satiated. The memories that remained after Sidisi's transition, even ones as painful as that, were more pleasant than her existence as a sibsig.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SilumgarsCommand.jpg)
+![](https://i.ormos.uk/71/c6/71c68a8350483e515b8c6fef61f917cfe42e897dbb57b2c534ec0f5c8da48ab2.jpg)
 
 [Silumgar's Command](https://web.archive.org/web/20150408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Command) | Art by [Nils Hamm](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Nils+Hamm%22%5d)
 
@@ -106,7 +106,7 @@ Sidisi examined the gold medallion on the man's chest. A clear indication of wea
 
 Sidisi interrupted him. "I remember this human," she said. "It has been several years now, during my previous life. He also offered me jewels for favors with the dragon. They were very pretty. A bag of jewels for a mountain of gold…a very good exchange." Sidisi tucked the bag into her sleeves. "Follow me."
 
-![](http://media.wizards.com/2015/images/daily/cardart_BribersPurse1.jpg%20)
+![](https://i.ormos.uk/ba/f7/baf71e05e0cdef5573fd4870e52e7c3643098f0e8884513f76c138666cc712ca.jpg)
 
 [Briber's Purse](https://web.archive.org/web/20150408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briber%27s+Purse) | Art by [Steve Argyle](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steve+Argyle%22%5d)
 
@@ -114,13 +114,13 @@ Sidisi led the man inside. She approached Silumgar's throne, loudly making a pat
 
 "My lord," Sidisi said, barking in a low and gravelly language. Naga could not create the precise language of the dragons, but they could produce a weak imitation. It was the tongue the dragon enjoyed speaking in.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordSilumgar.jpg)
+![](https://i.ormos.uk/5b/bd/5bbd831ae1a39fcd23ff1389cfd41d77a19be69cbc6aaad4727b19385deaf716.jpg)
 
 [Dragonlord Silumgar](https://web.archive.org/web/20150408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) | Art by [Steven Belledin](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steven+Belledin%22%5d)
 
 The dragon lifted his head and turned it toward the procession of valuables carried into the room by two dozen of the man's servants. Gold coins, gold helms, relics from the fallen warriors of Dromoka's protectorate—Silumgar eyed this bounty, but his monstrous head provided no insight. When the last servant had emptied his treasure, the dragon turned his head away.
 
-![](http://media.wizards.com/2015/images/daily/cardart_HedonistsTrove.jpg)
+![](https://i.ormos.uk/02/18/021801fb5455c632dec2c1b9a36d7f7364dce06f4322cedc004738b2a3bc6be5.jpg)
 
 [Hedonist's Trove](https://web.archive.org/web/20150408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedonist%27s+Trove) | Art by [Peter Mohrbacher](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Peter+Mohrbacher%22%5d)
 
@@ -142,7 +142,7 @@ Sidisi closed the distance between her and the man. "And why not revere him? In 
 
 The man leaned close to Sidisi. "What if it wasn't futile? In my pocket, I hold three vials of poison made from the Jrung Orchid. A mere quarter of one was enough to fell one of Dromoka's regents. Allow me to approach the dragon, and I can end his reign."
 
-![](http://media.wizards.com/2015/images/daily/cardart_HandofSilumgar.jpg)
+![](https://i.ormos.uk/83/13/83133add6fd611a59996853df14dee5a128a27d50661ae02b8a22cd27948712e.jpg)
 
 [Hand of Silumgar](https://web.archive.org/web/20150408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Silumgar) | Art by [Lius Lasahido](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Lius+Lasahido%22%5d)
 
@@ -154,7 +154,7 @@ Sidisi reached her tail around the man's midsection, but he wrestled an arm free
 
 "The dragon breathes poison," Sidisi said tightening the grip on the man. "Did you believe your oil would have any effect on his magnificence?"
 
-![](http://media.wizards.com/2015/images/daily/cardtart_DamnablePact.jpg)
+![](https://i.ormos.uk/d1/ef/d1ef9580a249ad7f247e5f3ca5ad22c27d139877e3f0c84e8d0580136dd0cfed.jpg)
 
 [Damnable Pact](https://web.archive.org/web/20150408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnable+Pact) | Art by [Zack Stella](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zack+Stella%22%5d)
 
@@ -166,7 +166,7 @@ The man was not sibsig. His flesh held no resistance to the vapors.
 
 The dragon barked more orders. Sidisi grabbed the man by the neck and dragged him out of the throne room, to the edge of a sibsig pit.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Corpseweft.jpg)
+![](https://i.ormos.uk/c7/a7/c7a7ed42c7469c7e961d21c49605861dd4bf9670fb3cd2e5840f0368a8126292.jpg)
 
 [Corpseweft](https://web.archive.org/web/20150408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpseweft) | Art by [Nils Hamm](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Nils+Hamm%22%5d)
 
@@ -180,7 +180,7 @@ The dragon barked more orders. Sidisi grabbed the man by the neck and dragged hi
 
 Sidisi unceremoniously tossed the man's near-lifeless body into the pit. Her kin would have their feast, and nothing would be left of him to be returned. She lifted the ornate plate covering her midsection to reveal a large gash—the gaping hole where her heart once beat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_UndeadVizier.jpg)
+![](https://i.ormos.uk/98/2c/982c72336e043fd270e4b4998a5e144ad5e7192ea2ed50a395962ba2cdbc5df7.jpg)
 
 [Sidisi, Undead Vizier](https://web.archive.org/web/20150408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Undead+Vizier) | Art by [Min Yum](https://web.archive.org/web/20150408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Min+Yum%22%5d)
 

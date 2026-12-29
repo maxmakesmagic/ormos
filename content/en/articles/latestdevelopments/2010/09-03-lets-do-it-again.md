@@ -151,4 +151,4 @@ This Week's Poll
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20100903000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists-2)
+[![](https://i.ormos.uk/20/89/20896c6a6a44bd6e130315e1f60396d36b8987d29e5bb737871c28e499fe00eb.jpg)](https://web.archive.org/web/20100903000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](https://i.ormos.uk/b9/34/b934d9cbea45b575874a2b89c4143d74f5a8e68fe45e9d3b4414fca5996280ea.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists-2)

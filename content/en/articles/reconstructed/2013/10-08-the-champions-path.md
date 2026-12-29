@@ -405,7 +405,7 @@ Dissolve is the hot new counterspell from *Theros*. With *Theros*, you, too, can
 
 However, between Verdict, Sphere, and Jace, this deck tends to tap out a lot early. And even with many of its instants, it doesn't really want to leave mana up to counter something—Azorius Charm demands to be cast on a creature before the postcombat main phase, and both Helix and Sphinx's Revelation are mana intensive. Dissolve conflicts with this deck a bit too much. While cutting them does weaken you a little to control, the sideboard can be used to help even the odds. In this deck, Dissolve is going to, well... *dissolve*. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc268_dissolvingdissolve.jpg) 
+![](https://i.ormos.uk/49/0e/490e92e9856864ba72e06fcce7ce95ae4522406bb5f6427d557df9faf6a88fad.jpg)
 
   
 
@@ -455,7 +455,7 @@ Not quite.
 
 Instead of Celestial Flare, in a deck with access to both red and blue, Turn & Burn, serves a similar role while also carrying other versatility. It can kill off mana Elves on turn two, deal the last little bit to Planeswalkers, and even make Master of Waves loses his lord ability. The fuse instant nabs the last spot here for me. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc268turnburn.jpg) 
+![](https://i.ormos.uk/35/cf/35cf46c22ef625421f3b4d86c8a3f43cca1bb28f3dc070c349e18898e107f57c.jpg)
 
   
 
@@ -1378,12 +1378,12 @@ I'll be back next week with a *Theros*-inspired Modern deck. Talk with you then!
 Gavin  
 [@GavinVerhey](https://twitter.com/GavinVerhey)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_PTPre_Details_Static.png)](/en/events/2013/theros13/pro-tour-theros-event-information) 
+[![](https://i.ormos.uk/a2/62/a262cbd00ba6b4b1110837c9ce311f8c8ee2076427edd36e13a124c251c3b534.png)](/en/events/2013/theros13/pro-tour-theros-event-information)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

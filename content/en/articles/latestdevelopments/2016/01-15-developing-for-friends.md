@@ -75,7 +75,7 @@ As Commander became more popular, one of the things we started doing in regular 
 
 *Time Spiral* was the first set that had competitive play using Two-Headed Giant. What I enjoyed about *Time Spiral*, for Two-Headed Giant, was how complicated the set was and how well the mechanics worked in the format. Though, technically, the block had around 60 mechanics, so finding more than a few that worked well would be hard. In particular, storm worked great when combined with suspend to create huge and dramatic turns. This wasn't always the most balanced thing, but it was much more fun than losing to things like infect or extort that were just undercosted for what they were doing in the format.
 
-![](http://media.wizards.com/2016/images/daily/cardart_TSP_Two-Headed-Sliver.jpg)
+![](https://i.ormos.uk/d5/1e/d51e7d11aba340c2b16b08b12a7b8c31db15d22212c5336cb01e9963e30301b1.jpg)
 
 [Two-Headed Sliver](https://web.archive.org/web/20160115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Two-Headed+Sliver) | Art by [Dany Orizio](https://web.archive.org/web/20160115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dany+Orizio%22%5D)
 

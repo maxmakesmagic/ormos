@@ -75,7 +75,7 @@ render_recovery:
 ---
 *The Lord of the Rings: Tales of Middle-earth™* arrives June 20! If you haven't yet, check out the cards in the set in [*The Lord of the Rings: Tales of Middle-earth* Card Image Gallery](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-card-image-gallery). Ten new *Jump Into Middle-earth* packets also arrive with the set, expanding possibilities for strategies and synergies as you mix and match packets for fast and exciting *Jump Into Middle-earth* games.
 
-![Jump Into Middle-earth splash showing Samwise and Gollum with a lightning bolt separating them diagonally](https://media.wizards.com/2023/images/daily/ko3ufredl1ec.jpg) 
+![Jump Into Middle-earth splash showing Samwise and Gollum with a lightning bolt separating them diagonally](https://i.ormos.uk/4a/40/4a40cc79a17c019f5071fa584ad05d0a9f68df7b351899a4fa24f9e4e8b4ce17.jpg)
 
 In *Jump Into Middle-earth*, you select themed packets to build a ready-to-play deck. There are hundreds of potential combinations, and the card contents of each packet have built-in variety, so you never know what to expect next!
 

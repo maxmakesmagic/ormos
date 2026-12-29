@@ -69,7 +69,7 @@ render_recovery:
 ---
 So, what did well last weekend? Are there any particular decks I should talk about?
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Thought-Knot-Seer.jpg)
+![](https://i.ormos.uk/54/0a/540a36385867ddfd2dde97119c0853093d0867b1e2b93cf91fe8c2a23b859638.jpg)
 
 [Thought-Knot Seer](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) | Art by [Svetlin Velinov](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -330,7 +330,7 @@ The last Eldrazi list of the three was the most different, and was constructed u
 
 Once again, I want to highlight the differences, because all of the Eldrazi decks play the same core of lands plus broken Eldrazi.
 
-![](http://media.wizards.com/2016/images/daily/TD20160212_Lepore.png)
+![](https://i.ormos.uk/35/15/3515cbdc9e29a78b4efc9b111d2bd6ea711bf74bcca92eed0d2b6f81f07ced1e.png)
 
 This list is certainly more controlling, trading in speed for value with the addition of all the Processors. Having six one-mana cyclers also makes the deck more consistent, especially in combination with the 25th land.
 

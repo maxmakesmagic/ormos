@@ -76,7 +76,7 @@ Kaya sat with her back to a corner, legs up on a chair, eyes on the door. Of cou
 
 It was good tea, dark and cold and thick with honey. *Not* the sort of thing you could buy in a place like this. The place was called the Wasp's Nest, and it was a certain sort of place, perfect for meeting up with unsavory characters. The man she was there to meet was respectable, a nobleman, which she supposed meant she was the unsavory one in the arrangement. Though you never could tell.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_Pcj30zGHoQ.jpg)
+![](https://i.ormos.uk/54/35/54351ea5cd33d8a85981bb94f02a6092e9496ddae2bf37f04e8b600b95de23fb.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -86,7 +86,7 @@ Kaya had tossed the barkeep a coin to cover the drinks she wasn't buying and ano
 
 Kaya herself had told them to look for her jacket, a distinctive style in the city. The place was warm, and Kaya had the jacket unbuttoned all the way to reveal a loose blouse beneath, but the man with the brooch caught her eye and walked straight toward her. So discreet!
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_MEwVHRZSxo.jpg)
+![](https://i.ormos.uk/7d/db/7ddb7c9c6b027c86c4eb871448dda380f335cff5a4331fe5ca91c926760e33a5.jpg)
 
 Art by [Josu Hernaiz](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Josu%20Hernaiz%22%5D)
 
@@ -158,7 +158,7 @@ He nodded, red-faced.
 
 "I have reason to suspect," he said, "that my mother...has refused to depart the premises."
 
-![](http://media.wizards.com/2016/images/daily/cardart_AVR_Homicidal-Seclusion.jpg)
+![](https://i.ormos.uk/ac/06/ac063be7f4f669222e5a310f865db17c60ab4d432eb8c5b614d499580e131aff.jpg)
 
 [Homicidal Seclusion](https://web.archive.org/web/20160803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homicidal+Seclusion) | Art by [Cliff Childs](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 
@@ -236,7 +236,7 @@ She donned her jacket, checked that her two rondel daggers were well oiled, and 
 
 She examined herself in the looking glass and saw a well-rested, fully prepared ghost hunter. Perhaps a bit cocky. Perhaps.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_KOpRH2iYzm.jpg)
+![](https://i.ormos.uk/bd/ef/bdef606b24032526f0cfc03df605fc80df0b59e40ec331ff22bb39f4c9af2c07.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -254,7 +254,7 @@ She thanked the barkeep with a copper coin and walked out the door with a spring
 
 She arrived at the manor as twilight gave way to full dark. One of Revari's pages unlocked the gate and the house doors for her, then fled the grounds as quickly as he could. The mahogany double doors swung open with a loud creak. She shut them behind her with heavy finality, then withdrew the wax plugs from her pockets and worked them into her ears. Call it a hunch.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Moorland-Haunt.jpg)
+![](https://i.ormos.uk/3f/03/3f039fbf9c39a6ff8d29760e640e9d6b61d1fb04fe4b48f80e04a94989e5187c.jpg)
 
 [Moorland Haunt](https://web.archive.org/web/20160803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moorland+Haunt) | Art by [James Paick](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -284,7 +284,7 @@ Most spirits hated the living, and almost all of them hated being mocked.
 
 A spectral form appeared most of the way down the hallway, as though a curtain had blown open. She looked like an old woman, glowing and translucent, her features distorted by death and rage. Her frail arms ended in slashing claws, and her shawl trailed off into something like a tail. Her sweet-old-lady face was split by a maw full of needle-sharp teeth. She hovered not by the double doors at the end of the hallway, but outside one of the doors along its length. Kaya took note of which one.
 
-![](http://media.wizards.com/2016/images/daily/cardart_FUT_Patiricians-Scorn.jpg)
+![](https://i.ormos.uk/43/8a/438a2aa2ce5e7a7263239f17aa0fce643ff5ce2be760171ad7260e327e026da5.jpg)
 
 [Patrician's Scorn](https://web.archive.org/web/20160803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patrician%27s+Scorn) | Art by [John Avon](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Avon%22%5d)
 
@@ -302,7 +302,7 @@ Oh well. That almost never worked, but Kaya felt like she had to give them the c
 
 The hallway wasn't wide enough to dodge the ghost's raking claws. Kaya imagined the blueprints, walking her fingers across them, counting steps. Left: library. No good. Too many loose objects a poltergeist-inclined spirit could send flying at her. To the right, then. Servants' passage. Tight squeeze.
 
-![](http://media.wizards.com/2016/images/daily/cardart_M11_Howling-Banshee.jpg)
+![](https://i.ormos.uk/fb/10/fb10d267753db30a21a3e754a5da9ef6edd8fde26574749c638bdc80e8bf7742.jpg)
 
 [Howling Banshee](https://web.archive.org/web/20160803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Banshee) | Art by [Andrew Robinson](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Andrew+Robinson%22%5d)
 
@@ -376,7 +376,7 @@ Keeping her eyes on the ghost, Kaya pushed aside the detritus, jammed her dagger
 
 There, in the crawlspace, was the withered corpse of an old woman. The ghost wailed, and this time it sounded more like grief than anger. Kaya looked at the corpse, then back up at the ghost. The resemblance was striking.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Ghoulcallers-Accomplice.jpg)
+![](https://i.ormos.uk/ec/f0/ecf0f29262249557b9e21771dce8a5cc5302905835fb8af7e4161117569ffd88.jpg)
 
 [Ghoulcaller's Accomplice](https://web.archive.org/web/20160803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulcaller%27s+Accomplice) | Art by [Dave Kendall](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dave+Kendall%22%5d)
 
@@ -418,7 +418,7 @@ It wasn't a long walk, but Revari opted to use a carriage, with a driver and a b
 
 What Kaya did was seen as blasphemous by some, a disruption of the natural order of life beyond death. But in other belief systems it was the ghosts themselves who were disrupting the natural order, and Kaya who was setting things right. She'd been showered with blessings some places and run out of town in others, all for doing the same thing. Whatever the ultimate destiny of the dead on any given world, it was Kaya's personal conviction that they weren't fulfilling it by hanging around being a nuisance to the living.
 
-![](http://media.wizards.com/2016/images/daily/cardart_DKA_Harrowing-Journey.jpg)
+![](https://i.ormos.uk/51/ae/51ae4309a6f11c2e82b58b76fa023d847841668790070767cb4e72b4031c3b3e.jpg)
 
 [Harrowing Journey](https://web.archive.org/web/20160803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrowing+Journey) | Art by [James Paick](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -476,7 +476,7 @@ Revari's face was red, his veins bulging.
 
 Dear Mother had appeared, sorrowful and timeless, behind her wayward son. Revari turned. Kaya covered her ears.
 
-![](http://media.wizards.com/2016/images/daily/cardart_DKA_Hollowhenge-Spirit.jpg)
+![](https://i.ormos.uk/b1/e6/b1e6f27a6230acee82572dffc4911db8f404ea60fd613dc69597566a1697ad81.jpg)
 
 [Hollowhenge Spirit](https://web.archive.org/web/20160803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollowhenge+Spirit) | Art by [Lars Grant-West](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&artist=%5b%22Lars+Grant-West%22%5d)
 

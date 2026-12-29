@@ -48,11 +48,11 @@ render_recovery: []
 
 Here in America, Thursday was our most gluttonous holiday of the year. Thanksgiving is a time to reflect on all the things in your life that make it worth living. That's usually family, shelter, friends, and a crap-ton of food. The traditional Thanksgiving turkey is sliced and diced (full price, no cycling), and infinite side dishes come from all corners of the family to make for a belt-popping meal. What food do the players look forward to the most at this annual meal?
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Brandon%20Nelson.jpg)
+![](https://i.ormos.uk/6c/b0/6cb096b9eb528d6b9b5e3c25f7354872714257637c1f3e3e721a3f056d4a7c87.jpg)
 
 ***Grand Prix Salt Lake City winner, Brandon Nelson** – Candied Yams. I love the yams, the marshmallows, the nuts on top. It's got everything you need—sugar, vegetables, and ... whatever nuts have.* 
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Brian%20Kibler.jpg)
+![](https://i.ormos.uk/39/7d/397d9d19af47ea2b079c03150fb2d96de9d78080df3e3d5ba41fee315603134a.jpg)
 
 ***Pro Tour Hall of Fame member, Brian Kibler** – Mashed potatoes. I was born in Idaho, so I think it's genetic. Oh, and lots of butter.* 
 
@@ -62,11 +62,11 @@ Here in America, Thursday was our most gluttonous holiday of the year. Thanksgiv
 
  
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Tom%20Ross.jpg)
+![](https://i.ormos.uk/4e/3e/4e3e81ccfd0320a98d500493ff21cc3f0a55460d7d629209bde2d81060893a75.jpg)
 
 ***Pro Tour Honolulu Top 8 finisher, Tom "The Boss" Ross** – Man, I'm just a turkey guy. I have tons of helpings of that. All white meat.* 
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Marcelino%20Freeman.jpg)
+![](https://i.ormos.uk/18/4f/184f0c45963f8f7c847d677d81f2674696ad6fc1131ad5a7703cb114715a9892.jpg)
 
 ***World *Magic* Cup Mexico Team Captain, Marcelino Freeman** – Two years ago, after Grand Prix San Diego my friend invited me to Tijuana for an American Thanksgiving dinner, it was great. In Mexico, our Christmas is very close to America's Thanksgiving. Lots of thanks, and we cook turkey too. My favorite dish at Christmas is pierna. It's a roast pork slab that each family makes in their own way. It's great.* 
 
@@ -80,11 +80,11 @@ Here in America, Thursday was our most gluttonous holiday of the year. Thanksgiv
 
  
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Paul%20Cheon.jpg)
+![](https://i.ormos.uk/d9/ee/d9eeb81d301b7f7fef56733be1f30a4df08354e09f9bb53cd7505d0b786150cf.jpg)
 
 ***Seven-time Grand Prix Top 8 finisher, Paul "Empty the" Cheon** – Pumpkin Pie. I've got a sweet tooth and turkey makes me sleepy.* 
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Roberto%20Berni.jpg)
+![](https://i.ormos.uk/12/73/1273880547ce0805626cd9fd894f2923f844a94ce787cb441be6cac0408cff2a.jpg)
 
 ***Grand Prix Phoenix winner & Texas *Magic* Representative, Roberto Berni** – Old school Mashed Potatoes. There's nothing like home cooking.* 
 

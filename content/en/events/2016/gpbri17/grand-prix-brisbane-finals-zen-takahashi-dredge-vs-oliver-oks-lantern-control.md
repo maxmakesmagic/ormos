@@ -77,7 +77,7 @@ Takahashi began Game 2 with a [Faithless Looting](https://web.archive.org/web/20
 
 Takahashi dredged a [Stinkweed Imp](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) during his upkeep, finding a [Narcomoeba](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba), and in response to the trigger, played [Abrupt Decay](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) on the Cage. He then played a land to bring back a [Bloodghast](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast), and at the end of his turn, the [Prized Amalgam](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam) joined them on the battlefield. Oks played the [Spellskite](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) and another Shredder and passed it back.
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_Finals_Oks.jpg)  
+![](https://i.ormos.uk/ed/a6/eda62f6162a405a153a9c95761b93133a0c95230a713a5ca89ecec1ab537227a.jpg)\
 *Oliver Oks is looking for a Bridge to hide under.*
 
 Takahashi went for the throat, dredging frantically and attacking Oks while Oks tried to find a Bridge to hide under. However, the top of Oks' library came up short, they were soon off to Game 3.
@@ -86,7 +86,7 @@ Takahashi went for the throat, dredging frantically and attacking Oks while Oks 
 
 Oks began game 3 with a land, a [Mox Opal](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), a Mishra's Bauble, a Grafdigger's Cage, and [Inquisition of Kozilek](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), denying Takahashi a [Faithless Looting](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) and revealing that Takahashi had kept a one land hand. Takahashi played his land and passed it back, only to see Oks cap off his absurd first turn with a second land and an [Ensnaring Bridge](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge).
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_Finals_Takahashi.jpg)  
+![](https://i.ormos.uk/e0/98/e098ea640dcb3503c59cfa7e001d1305849ab1340656b373b20c34a5eb03a0e2.jpg)\
 *Zen Takahashi tries to dredge up a plan of attack.*
 
 Takahashi found a second land of his own, but the Grafdigger's Cage made following his [Conflagrate](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) plan noticeably difficult. A few turns later, with a [Lantern of Insight](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) in play, Oks played [Lost Legacy](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+Legacy) on Takahashi and named "Ancient Grudge”, earning an immediate concession from the New Zealander and leaving Oks stunned.

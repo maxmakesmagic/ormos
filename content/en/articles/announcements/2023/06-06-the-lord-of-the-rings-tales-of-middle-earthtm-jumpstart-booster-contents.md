@@ -69,7 +69,7 @@ render_recovery:
 
 *The Lord of the Rings: Tales of Middle-earth* Jumpstart Boosters will put you and your Fellowship on an epic journey fast, with five new-to-*Magic* rares designed specifically for *Jumpstart*!
 
-![The Lord of the Rings: Tales of Middle-earth Jumptart Booster display box](https://media.wizards.com/2023/images/daily/en_4hu6qXmgj7ve.png) 
+![The Lord of the Rings: Tales of Middle-earth Jumptart Booster display box](https://i.ormos.uk/93/ac/93acec6c71522bbd6787b47b8514dcf1de7cc8975ed22018fae90faddd586973.png)
 
 Playing *Jumpstart* is easy: just open two Jumpstart Boosters, shuffle them together, and start playing—the deck-building process is done for you. You're not limited to using only Jumpstart Boosters from a single set, either. Try mixing in Jumpstart Boosters from other sets like [*March of the Machine*](/en/articles/announcements/2023/04-07-march-of-the-machine-jumpstart-booster-themes-and-card-lists) or [*Jumpstart 2022*](/en/articles/feature/2022/11-23-jumpstart-2022-booster-themes-and-card-lists) to brew up new deck synergies, because Jumpstart Boosters are compatible with each other regardless of the set they're from!
 
@@ -104,7 +104,7 @@ The contents of all Jumpstart Boosters are detailed below. *The Lord of the Ring
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/qAVeR4fOV) [![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230606000000/https://locator.wizards.com/) 
+[![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/qAVeR4fOV) [![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230606000000/https://locator.wizards.com/)
 
 * * *
 

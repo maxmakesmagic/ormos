@@ -106,7 +106,7 @@ While I had seen pictures of the warehouse where we discovered these *Legends* b
 
 ![Jasmine Boreal of the Seven Box Topper](https://media.wizards.com/2022/dmu/en_ej8ty1qL5c.png)
 
-![Foil-etched Jasmine Boreal of the Seven photo](https://media.wizards.com/2022/images/daily/YaJxf8ZWjN.jpg)
+![Foil-etched Jasmine Boreal of the Seven photo](https://i.ormos.uk/75/c1/75c14f5f1d0dad26bd021f0346c6c9d8c756f249a4f75624c4c672de8658e5eb.jpg)
 
 With Dominaria's rich history of legendary characters, we wanted to take the opportunity to reimagine some of *Legends* classic characters. Senior Game Designer Ethan Fleischer used his expansive knowledge of the characters of *Legends* to design 19 new legendary creatures and one new legendary planeswalker. These 20 cards are designed for Commander play and featured in a traditional foil treatment in one-card Box Topper boosters included with Set, Draft, and Collector Booster displays of *Dominaria United*.
 
@@ -118,7 +118,7 @@ Lastly, as I mentioned above, these Legends Retold cards are focused on Commande
 
 # Showcase Stained Glass
 
-![Showcase stained-glass basic lands](https://media.wizards.com/2022/images/daily/723SB2yeby.jpg)
+![Showcase stained-glass basic lands](https://i.ormos.uk/12/84/1284dccf9bbd81b4fd2ee447f55c8bfbfff9cb332b49d402bb3bf16db65fe867.jpg)
 
 To start our look at the stained-glass opportunities in *Dominaria United*, we begin with Magali Villeneuve's first series of basic lands. Her take on these is stunning. You can find these stained-glass full-art basic lands in Draft, Set, Collector, and *Dominaria United* Jumpstart Boosters. Each Collector Booster is guaranteed to have one of these five in traditional foil. The *Dominaria United* Jumpstart Booster is guaranteed to have a non-foil version. The Draft and Set Boosters have both stained-glass full-art basic lands as well as three additional versions of each basic land type. The Set Booster's dedicated basic land slot will be a foil basic land in 21% of boosters.
 
@@ -168,7 +168,7 @@ There are six rare dual lands in *Dominaria United*. They can be found in Draft,
 
 # Extended-Art Rares and Mythic Rares
 
-![Extended-art Temporal Firestorm photo](https://media.wizards.com/2022/images/daily/72nsyWeyee.jpg)
+![Extended-art Temporal Firestorm photo](https://i.ormos.uk/43/d4/43d4350e00c70bd6e1d7464eced58b33a43bd542ccc103d08c449736effbe1b9.jpg)
 
 Extended-art rares and mythic rares are found in *Dominaria United* Collector Boosters, with a subset being included in the Collector Booster Sample Packs as well. For *Dominaria United*, you can find non-foil and foil extended-art cards from the rare and mythic rares in the *Dominaria United* set that don't have a variant treatment elsewhere in the set. Additionally, in non-foil, we have included the five new cards made for *Dominaria United* *Jumpstart* in an extended-art version, as well as creating non-foil extended-art versions of the non-planeswalker Commander cards from the Commander decks.
 

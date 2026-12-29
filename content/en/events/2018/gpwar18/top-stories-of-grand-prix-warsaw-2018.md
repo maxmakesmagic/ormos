@@ -65,7 +65,7 @@ Ok, you might have seen the numbers already. You've heard that this Grand Prix h
   
  Well, since the previous largest event was last GP Warsaw, with about 1,200 players, that is what the tournament was expecting this time as well. But when almost 2,000 enter the main event, and an additional 500 show up to play side events, the tournament halls were packed. I mean literally packed with people. There were so many players in the hall that the judges had to seize the feature match area. They needed “every chair possible” for the main event. Side events even had to put a cap on how many could enter, since there were plenty of Magic hungry players who wanted to participate in Chaos drafts, Legacy events, Standard tournaments and everything else this weekend had to offer.
 
-![](http://media.wizards.com/2018/events/gpwar18/Warsaw2018_Opener.JPG)
+![](https://i.ormos.uk/18/6c/186c5fa180267b0eaebc00c48f15093da3abf0a4ad663e6b51a8ca2a5d263374.jpg)
 
 People were playing Magic everywhere. I saw people testing their sealed deck builds sitting on the floor playing out their games. It was great. The atmosphere just couldn't breath more Magic than it did on Friday morning. And the staff in charge of logistics did an excellent job. People were just eating, living and breathing Magic all weekend. And one of the loudest cheers on Friday was when there was an announcement about an additional MagicFest in Poland next year - in Krakow. And who knows, maybe the record for Poland's largest Magic tournament only lasts until then.
 
@@ -141,14 +141,14 @@ Hammers were dropped in Warsaw as well, but among the undefeated sealed decks li
   
  When the numbers were in after the first draft I took a look at the 3-0 decklists from 29 of the pods. That is all players who started the day at 7-2 or better. Quite the chaotic pile to sort through.
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_decklists.jpg)  
+![](https://i.ormos.uk/09/a6/09a6ca9c1603befa4168e97594c07b573f27e6a7f9fdfa7a1d512f8059bd70c1.jpg)\
 *Decklists, decklists everywhere, and all the sideboards did shrink.*
 
 <table><tbody><tr><td>Draft 1</td>&#10;			<td>#</td>&#10;		</tr><tr><td>Golgari (1 with Blue)</td>&#10;			<td>9</td>&#10;		</tr><tr><td>Dimir</td>&#10;			<td>7</td>&#10;		</tr><tr><td>Boros</td>&#10;			<td>6</td>&#10;		</tr><tr><td>Izzet</td>&#10;			<td>5</td>&#10;		</tr><tr><td>Selesnya</td>&#10;			<td>2</td>&#10;		</tr></tbody></table>
 
 As it turned out - quite the spread, and it seemed like Golgari did best. And among them there was one player, who had a deck that certainly stood out, Eduardo Sajgalik.
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_Eduardo.JPG)  
+![](https://i.ormos.uk/66/22/66229c049762687a2bd5283df94e045e54149bf46e7509d20abebd39db72f55e.jpg)\
 *Eduardo Sajgalik couldn't believe his luck after the first draft*
 
 <section class="archive-deck" data-deck id="eduardo_sajgalik_-_golgari_-_draft_one_at_grand_prix_warsaw_">
@@ -210,7 +210,7 @@ Put yourself in the following scenario: You have managed to go undefeated on Day
   
  Pascal Vieren Dimir deck was looking strong as well, with three copies of [Darkblade Agent](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblade+Agent), a bunch of Surveil cards and both [Doom Whisperer](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Whisperer) and [Lazav, the Multifarious](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lazav%2C+the+Multifarious). So the feeling of the pod final of the highest seeded pod had the feeling of more than just another swiss round. The winner would also be almost guaranteed to make the Top 8, as a 12-2-1 record usually get there.
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_Vieren%20vs%20Berteaux.JPG)  
+![](https://i.ormos.uk/f9/51/f951c4e61a239e698723d6cc2b2c8f85b40998cb21fe65a66661d7eb8543813a.jpg)\
 *Only two undefeated remained after round 11 as they played out the final of their pod.*
 
 <section class="archive-deck" data-deck id="julien_berteaux_boros_draft_deck_-_-_at_grand_prix_warsaw_">
@@ -270,14 +270,14 @@ Put yourself in the following scenario: You have managed to go undefeated on Day
 
  
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_T8_Berteaux.JPG)  
+![](https://i.ormos.uk/6f/cd/6fcd234a89416cbc126181c292522bbf4d6a784dda8aed328f729e5d6d54a786.jpg)\
 *Julien Berteaux was more relieved than shocked that his Boros deck delivered a 3-0 record.*
 
 # A Familiar Face from the Past
 
 There might be an almost infinite number of Grand Prix winner in the history of Magic. And almost as many Pro Tour Winner. Well, maybe not as many, but there still are plenty, and you will run into quite a few of them at any given Grand Prix. What there aren't that many of however, are world champions. You know - actual world champions, from before the days of Players Championships, World Magic Cup and all the tournaments that somehow have replaced the classic event simply called the World Championship. Personally I have never won the World Championship. Sure, I was third back in 1996, but who's counting? Someone who has actually won a World Championship and was a player that I was both surprised to see here in Warsaw, and even more surprised to see do well was 2004 world champion Julien Nuijten.
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_Julien%20Nuijten.JPG)  
+![](https://i.ormos.uk/ea/09/ea09dcd302c6d8584cfc9d7e2195951a994e458febeee77f21122a9d54a04edb.jpg)\
 *2004 World Champion Julien Nuijten had quite a deep run in Warsaw.*
 
 Someone mentioned his name during on Day One, but it wasn't until the middle of Day Two that someone tipped me off that he was doing well.  
@@ -292,7 +292,7 @@ Someone mentioned his name during on Day One, but it wasn't until the middle of 
   
  His run ended in the quarter-final against Pascal Vieren, but it was a delight to see the Dutchman in action, and reminiscing back memories of his victory at the World Championships at the age of 15 all those years ago.
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_nuijten.JPG)  
+![](https://i.ormos.uk/9e/ab/9eab33701496bac0fbf4694669f54580edf2d1db4a371b491fc5e8fcba5dc5d0.jpg)\
 *The way most people are used to see Julien Nuijten*
 
 # A Happy Winner
@@ -301,7 +301,7 @@ After two days, 15 rounds of swiss, three drafts, and endless hours of preparati
 
 “I can finally take one of these home," said the happy winner.
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_Winner.JPG)  
+![](https://i.ormos.uk/1a/3b/1a3b8d726ca6db1270c394fb8f088e34887ef5a919d193bdd81f66b7649726fe.jpg)\
 *Eduardo Sajgalik could finally lift a trophy as winner.*
 
 And it had been a joy following him all weekend. From his latest stories as a community consultant to his insane draft deck in the first draft of the day. Grand Prix Warsaw couldn't have a more deserving winner. And for the champ - exciting times await, as he is flying straight to Japan for the Legacy Grand Prix next weekend and then to Liverpool for Modern team trios there. Make sure to keep an eye on coverage the upcoming weekends to see how he fares there!

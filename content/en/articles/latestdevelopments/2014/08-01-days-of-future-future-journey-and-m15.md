@@ -71,7 +71,7 @@ Welcome again to the Days of Future Future, where I share some of the decks we c
 
 As usual, I want to add this disclaimer that many of the cards in the decks you will see are different from the final version that saw print—in some cases, the versions in our decks were more powerful, in some cases, they were less powerful.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_chordofcalling.jpg)
+![](https://i.ormos.uk/80/0a/800a6f8574d3cbce0e74283cf3fe82d725832c2f17d0f77b61a1eb95584b04b4.jpg)
 
 [Chord of Calling](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) | Art by [Karl Kopinski](https://web.archive.org/web/20140801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl%20Kopinski%22%5D)
 

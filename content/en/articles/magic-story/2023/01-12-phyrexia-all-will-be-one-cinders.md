@@ -67,7 +67,7 @@ render_recovery:
 ---
 Neyali looked over her resistance cell and took inventory of what she saw. Mentally, she noted whose shields were chipped or dimmed and whose swords were pitted or cracked. As she did, she took stock of her allies, too: which of them limped, which of them could no longer favor their dominant arm, whose breath rattled wetly as they walked through the wasteland on the edges of the Quiet Furnace.
 
-![](https://media.wizards.com/2022/images/daily/uK2d6ksRuriU.jpg)
+![](https://i.ormos.uk/c1/f6/c1f63233a42138a4f549146986f08acb8642c83500ffdbc657f58ac56f29cb1d.jpg)
 
 Art by: [Bryan Sola](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Bryan%20Sola%22])
 
@@ -253,7 +253,7 @@ The gathered Mirrans exchanged looks, but no one spoke until Saheena at last sai
 
 "Do you want to waste time or should we begin checking the perimeter?"
 
-![](https://media.wizards.com/2022/images/daily/Ey1Q15AROas5.jpg)
+![](https://i.ormos.uk/16/c0/16c03d649c10599312f1247c7c7f14842748f26d73ac24347e171d3c56a53fea.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marta%20Nael%22])
 
@@ -301,7 +301,7 @@ With care, she turned Reyana over onto her back. The Auriok, despite her stillne
 
 The Auriok woman blinked once, lashes long and black as oil. Her gaze focused. The agony in her expression strengthened. "I'm sorry, Neyali. I was just so exhausted."
 
-![](https://media.wizards.com/2022/images/daily/I0FCYXA10ii0.jpg)
+![](https://i.ormos.uk/36/c7/36c776590864467c16f53a01e33baa2bab7aa66f5b367c0a19b2965696af1620.jpg)
 
 Art by: [Josh Hass](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Josh%20Hass%22])
 
@@ -327,7 +327,7 @@ No. Impossible. The only way Phyrexia would have Otharri was as a corpse, and th
 
 She whirled around to see Slobad on the edge of the pit. Neyali had seen him once before, but only from afar, and thought little of him then: just another Phyrexian horror in an army of millions. Now, she was close enough to wince at the full truth of him. His small, goblin form was embedded in a massive construct of cables and sheafs of metal plating, one shoulder bearing an epaulet adorned with a triptych of shrieking goblin heads, and Neyali could *see* where Slobad's limbs had been shorn off, where they'd been amputated at the joint and soldered to the exoskeleton of his golem-like Phyrexian body.
 
-![](https://media.wizards.com/2022/images/daily/KWxu3JaWRCgn.jpg)
+![](https://i.ormos.uk/9e/5f/9e5f448f1fb00b78bf6be9884d1562cfd6a589715a5edda2fc66e9da58955c7a.jpg)
 
 Art by: [Chris Seaman](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Seaman%22])
 
@@ -413,6 +413,6 @@ That was that then. Neyali swallowed. What she would have given for time to argu
 
 Now, she had to lead her people away.
 
-![](https://media.wizards.com/2022/images/daily/HGWINGJnwbbN.jpg)
+![](https://i.ormos.uk/bb/4f/bb4fa0c82237914a999a1ce111207ce692dc97c599a26218705bc7dca82dbab4.jpg)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lie%20Setiawan%22])

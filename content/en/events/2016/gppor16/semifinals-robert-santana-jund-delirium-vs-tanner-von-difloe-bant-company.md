@@ -62,7 +62,7 @@ Across the table, Seattlite Tanner von Difloe shuffles up Bant Company, a deck h
 
 But by fate, luck, or the undeniable draw of Magic, he did show up. He carved a path through day two, taking down every opponent between himself and the Top Eight. He now looks to continue his Sunday winning streak through the semifinals.
 
-![](http://media.wizards.com/2016/events/gppor16/SF---Santana.jpg)
+![](https://i.ormos.uk/ec/3e/ec3ebec2860a8139b9e1d558e8af67347fdf3fd5182b79b9d50877096f4fce29.jpg)
 
 “Who has the higher seed here?” Santana asks.
 
@@ -84,7 +84,7 @@ A pair of [To the Slaughter](https://web.archive.org/web/20160814000000/https://
 
 When van Difloe's [Tireless Tracker](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) meet its demise at the hands of two [Fiery Impulse](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse)s, he was left with nothing between himself and the aggressive Ashaya, which proceeded to take the game for Santana.
 
-![](http://media.wizards.com/2016/events/gppor16/SF---von-Difloe.jpg)
+![](https://i.ormos.uk/24/8f/248f7a399eb9eff5d635ecbb6f9aab5ce6eb42d3b373c4931b7eea59947881c5.jpg)
 
 “I'll play,” van Difloe said as the two players got ready for game two.
 

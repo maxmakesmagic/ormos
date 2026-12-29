@@ -79,7 +79,7 @@ The players also discussed their deck lists. Mengucci specifically asked Vieren 
 
 The matchup between the two decks slightly favored Five-Color Humans on paper. Vieren told me that he expected things would get better for him after board when he could replace some of his countermagic (which is fairly useless against a deck with both [Æther Vial](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) and [Cavern of Souls](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls)) with game-winning sweepers in [Anger of the Gods](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods), but he didn't like in chances in the pre-board games.
 
-![](http://media.wizards.com/2018/events/ptrix/qf_mengucci_vieren.jpg)  
+![](https://i.ormos.uk/d2/c9/d2c9b3aba3963aab44166a077cd66195904060bfce9226c88fd5b60636d78be2.jpg)\
 *Andrea Mengucci may have earned his third Pro Tour Top 8, but he'd have to get through Pascal Vieren—the sole player in the event who had yet to lose a match—if he wanted to continue onward.*
 
 Mengucci told me that [Æther Vial](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) was one of the key cards in the matchup. A turn one [Æther Vial](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) could indeed make all the difference, both in terms of speed and as a way to dodge Vieren's countermagic. [Æther Vial](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) on two counters could also allow Mengucci to flash in [Thalia's Lieutenant](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) at instant speed to potentially save his [Mantis Rider](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) from a [Lightning Bolt](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt).
@@ -102,7 +102,7 @@ Out of habit, Vieren reached for his deck box after picking up his cards, but Me
 
 "Oh, yeah," Vieren groaned, still not quite used to playing a best-of-five match where sideboards are only allowed for Games 3, 4, and 5.
 
-![](http://media.wizards.com/2018/events/ptrix/qf_vieren.jpg)  
+![](https://i.ormos.uk/a2/3d/a23dcdb0066df04c4351ce304ecfb4ec88919752c84369b997b5f84476c64fdc.jpg)\
 *Vieren's success has propelled him to a level in the Pro Club alongside his brother Peter.*
 
 For Game 2, Mengucci got to be on the play, but he had to mulligan down to six and, after some deliberation, kept a one-lander without any one-mana spells. He scried to the bottom, missed, and failed to play anything on turns two or three.
@@ -115,7 +115,7 @@ The Freebooters managed to take [Roast](https://web.archive.org/web/201802040000
 
 It seemed like there was no way out for Vieren. [Meddling Mage](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)s prevented him from casting his most important interactive spells, and [Kitesail Freebooter](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitesail+Freebooter) had exiled his other removal spells. He merely had a tapped [Young Pyromancer](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and two Elemental tokens. And yet, he found a way out.
 
-![](http://media.wizards.com/2018/events/ptrix/qf_mengucci.jpg)  
+![](https://i.ormos.uk/5e/30/5e30e9bce3dcae36edff235a858a370759df681e0ee8577f52f01b744a08ee58.jpg)\
 *While Mengucci's 5-Color Humans had ways to battle through countermagic, he knew that post-board games could present more hurdles to clear.*
 
 It started with an [Opt](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opt) that produced a surprise blocker, allowing Vieren to take down the [Meddling Mage](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) naming [Cryptic Command](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) in a triple block. On the next turn, he cast [Cryptic Command](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to tap Mengucci's board, bringing him one turn closer to casting his suspended [Ancestral Vision](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s.

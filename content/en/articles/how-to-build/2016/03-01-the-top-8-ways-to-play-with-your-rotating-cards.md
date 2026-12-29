@@ -76,7 +76,7 @@ What does this mean for you? Well, when *Shadows over Innistrad* releases, *Khan
 
 Now, I'll admit: rotation is always a little sad. It's hard at first. Like sending your kid off to college or watching your favorite Doctor regenerate, it's hard to search through your Standard decks and set aside your favorite [Anafenza, the Foremost](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost)s and [Monastery Mentor](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor)s. You had such good times together!
 
-![](http://media.wizards.com/2016/images/daily/cardart_KTK_Siege-Rhino.jpg)
+![](https://i.ormos.uk/1d/02/1d02e912ee7c651716386ebc2f256e7de2013ca8777622703b8084692a5ec5f8.jpg)
 
 [Siege Rhino](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) | Art by [Volkan Baga](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -100,7 +100,7 @@ A great question to ask! After all, the more cards in a format, the harder it is
 
 Many *Khans of Tarkir* and *Fate Reforged* cards made a big splash in Modern. All five of the *Khans of Tarkir* fetch lands—[Flooded Strand](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand), [Polluted Delta](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta), [Bloodstained Mire](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire), [Wooded Foothills](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills), and [Windswept Heath](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath)—which you likely picked up for your Standard mana bases, are cornerstones of the Modern format.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KTK_Savage-Knuckleblade.jpg)
+![](https://i.ormos.uk/1b/bd/1bbdeeef5518c77578a558aacdbc88c61cf08f8c6f264214b41729f040a693ac.jpg)
 
 [Savage Knuckleblade](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) | Art by [Chris Rahn](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -138,7 +138,7 @@ Once described to me as a cross between Commander and Legacy, Tiny Leaders is ve
 
 This makes it quite interesting. A lot of format staples are right out the window, and sweepers become very scarce. It's a whole new ball game!
 
-![](http://media.wizards.com/2016/images/daily/cardart_FRF_Alesha-Who-Smiles-At-Death.jpg)
+![](https://i.ormos.uk/35/61/3561c6365f0f8b320c1e9975338b98eb6cbe9fa7acb7c7cde579af18b87c56d1.jpg)
 
 [Alesha, Who Smiles at Death](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alesha%2C+Who+Smiles+at+Death) | Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anastasia+Ovchinnikova%22%5d)
 
@@ -184,7 +184,7 @@ Duel Decks are some of my favorite releases: they're two decks engineered to pla
 
 My brother doesn't play a ton of *Magic* these days—but ever since *Elves vs. Goblins*, when a new Duel Deck comes out, we try and find time to play it. And this way you can have a Duel Deck of your very own to tweak over time—and to provide a unique game for you and your friends.
 
-![](http://media.wizards.com/2016/images/daily/cardart_FRF_Dromoka-the-Eternal.jpg)
+![](https://i.ormos.uk/b0/56/b0563c209ea86928772e7dc60cb6209a1ea73958b16840f4713db2fc0e50308c.jpg)
 
 [Dromoka, the Eternal](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%2C+the+Eternal) | Art by [Eric Deschamps](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 

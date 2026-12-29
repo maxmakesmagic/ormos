@@ -56,7 +56,7 @@ render_recovery: []
 
 After 9 rounds of contest, there are three 9-0 players, namely Anthony Lee from Australia, Marcus Oh from Singapore, and Mark Lawrence Tubola from the Philippines.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_Undefeated.jpg)  
+![](https://i.ormos.uk/ab/11/ab11390f321cbb50ede3ff44d05f20f571a212f7cf634957086157a74f2fd1da.jpg)\
 *From left: Lee, Oh, and Tubola – the trio leading the pack.*
 
 For the trio, it was an exhilarating day culminating in reaching at the top with the pristine record. That wasn't to say that their journey had come to an end, because there were six more rounds tomorrow and to break the Top 8 they would need to pick up at least three more wins for their chance to shine.

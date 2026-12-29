@@ -94,7 +94,7 @@ He wasn't afraid of heights, not more than the average person. But he knew how h
 
 He didn't look down.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Looming-Spires.jpg)
+![](https://i.ormos.uk/ed/0d/ed0d45ee2afc9ba75d9350383d2ac0b88da9f076bc4287f4471ad864671e05ee.jpg)
 
 [Looming Spires](https://web.archive.org/web/20151014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Spires) | Art by [Florian de Gesincourt](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian+de+Gesincourt%22%5d)
 
@@ -106,7 +106,7 @@ Inch by inch, handhold by handhold, Jace pulled himself up the rock face. At las
 
 It was small, as Eldrazi went—perhaps as big as he was—and its blank, bone-white face was just a few feet from his. He stumbled backwards but caught himself, one boot dangling out over the abyss. He rolled sideways and got to his hands and knees out of easy reach of the thing.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Salvage-Drone.jpg)
+![](https://i.ormos.uk/3d/a1/3da1200eef44b77eef084f6a4780e2901de23f197c4e1e549e64bef1615fd629.jpg)
 
 [Salvage Drone](https://web.archive.org/web/20151014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salvage+Drone) | Art by [Slawomir Maniak](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -126,7 +126,7 @@ The Eldrazi swiveled its bony face to look—or the eyeless equivalent—just as
 
 Jace peeked around the rock next to him to see a squat goblin grinning from ear to ear. Like most of the goblins he'd seen since his return, she had a heavy metallic growth on the top of her skull. She had a heavy basket on her back and a stone club—no, not a club, he realized, and not a basket. A pestle and a mortar. The goblin stood only as tall as his waist, but she had to be monstrously strong to lug those around.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_mp9vR4xNwb.jpg)
+![](https://i.ormos.uk/bb/11/bb1129e773ceeae680c1f3418f0526f36ee231a8edea556115699f43dff9cda0.jpg)
 
 [Zada, Hedron Grinder](https://web.archive.org/web/20151014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zada%2C+Hedron+Grinder) | Art by [Chris Rallis](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -212,7 +212,7 @@ She bounded away over the rocks, and Jace turned to the ominous, angular mouth o
 
 He descended carefully, picking his way among enormous fallen hedrons. The place was silent, lifeless, devoid of the thrumming power that had suffused it on his last visit. His illusionary light threw strange shadows through the vast and ruined space. If the Eye was dead, if whatever power had animated it was now gone, he might not learn anything after all.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Sanctum-of-Ugin.jpg)
+![](https://i.ormos.uk/74/38/74382391d2f4fed88962b523f14ce0e459f6040def2727e23403d8f40d263818.jpg)
 
 [Sanctum of Ugin](https://web.archive.org/web/20151014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+of+Ugin) | Art by [James Paick](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -244,7 +244,7 @@ The dragon smiled, keeping his teeth hidden.
 
 Jace had assumed Ugin was long dead, if indeed Ugin had ever been a person at all. Yet here he was, in the luminous flesh. Jace tried to read the great being's mind, to verify his story, but found it as smooth and dazzling as a wall of crystal.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FRF_PRO_Ugin-the-Spirit-Dragon.jpg)
+![](https://i.ormos.uk/e5/c8/e5c81a20065f51e722a0e3cfcc14a5de0a65f0e1b2e0b46a2fdc2e1bb5d2cdce.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20151014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) | Art by [Chris Rahn](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -310,7 +310,7 @@ Jace began to gather mana, a sensation like the rush of knowledge and a deep, co
 
 "And how did that work out last time?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ-Hedron-Archive.jpg)
+![](https://i.ormos.uk/91/7d/917d458fef3739a6a4a213dcc23a78f6f1ddfe2e293bf199f53af671875cd73c.jpg)
 
 [Hedron Archive](https://web.archive.org/web/20151014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive) | Art by [Craig J Spearing](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 
@@ -340,7 +340,7 @@ Then it changed. Nodes drifted; some vanished. The curves of the leylines—cert
 
 More change. Order. The network reasserted itself. Nodes arranged themselves back into curves, then into lines. What had been gentle, looping, a sort of cosmic finger-trap, became rigid, binding, strong. Jace stood rooted in one spot, unable to turn away from the abstract vision of a nightmare.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Island-233.jpg)
+![](https://i.ormos.uk/78/38/783867ec7889a854fd9d3023e4250842e3bbfaf2cdea4812164faf9e56009afc.jpg)
 
 [Island](https://web.archive.org/web/20151014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=205932) | Art by [Vincent Proce](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 
@@ -356,7 +356,7 @@ Jace gritted his teeth. Enough of this. Enough.
 
 He fired off a counterspell to tear through Ugin's illusion, and sent up a few of his own. Sea Gate at its height, when Jace had visited it shortly after the Eldrazi rose. The survivors' camp when he'd been there weeks ago, where the same scholars, now diminished in number and in hope, huddled around campfires. Gideon, standing tall, inspiring people. Nissa communing with the land.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Dispel.jpg)
+![](https://i.ormos.uk/9e/41/9e419ae6664943e5664f9af55e2857dcacd1e8d8270e6d16a719ca62e2d26f88.jpg)
 
 [Dispel](https://web.archive.org/web/20151014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) | Art by [Chase Stone](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -394,7 +394,7 @@ Then it was gone. Ugin's illusions, Jace's, all of it. Only the chamber and the 
 
 "I said earlier that you weren't who I was expecting," said Ugin. "My allies, the two who helped me imprison the Eldrazi thousands of years ago . . . are not here. One is missing. I sent the other after her. I've heard from neither since. They are needed here, urgently. Have you heard of a Planeswalker named Sorin Markov?"
 
-![](http://media.wizards.com/2014/images/daily/3hnueij4kd_storyshot.jpg)
+![](https://i.ormos.uk/db/49/db49a4df623f27a9004313401c05f83c80ebaf8bce9d0b3ddbd2ac4617b8ac6a.jpg)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -486,7 +486,7 @@ Jace ran a hand through his hair.
 
 "All right," he said. "That's enough information. I'll present your plan to my friends at Sea Gate. I'll try to convince them that imprisoning Ulamog is the right course of action."
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_CXAtiVtVvz.jpg)
+![](https://i.ormos.uk/97/df/97dfc8eb11683511c2250c422124560353dbb8b60503b8c4752a565faf09f28f.jpg)
 
 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20151014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) | Art by [Michael Komarck](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 

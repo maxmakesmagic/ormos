@@ -86,7 +86,7 @@ Saturday, August 29, 4–7 p.m.
 
 Before the preview show, you can join the battle and help save Zendikar from the Eldrazi! All afternoon, an army of celebrity Spellslingers—including Wil Wheaton, Felicia Day, the crew from LoadingReadyRun, and more—will be battling on the side of the Eldrazi. Challenge them to a duel in the name of the Zendikari and receive sweet prizes! Plus, our Spellslingers will be revealing preview cards throughout the day.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150817_BFZ_Logo.png)
+![](https://i.ormos.uk/d0/2a/d02a9bc2801fd29ba5608568dac27ae1d4c2aeb8052c9a81803714372acd1b76.png)
 
 # PARTY
 
@@ -104,7 +104,7 @@ Join us at the Hydra Theater and on [Twitch](http://www.twitch.tv/magic) as we c
 
 Thursday, Friday, and Sunday
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150817_MTG_World-Champs.png)
+![](https://i.ormos.uk/5c/69/5c699b27c421b86a48fcc086bb6aea5cd86d18e1240eae784d7f0e5a5c8d5bf5.png)
 
 Amidst all of the other incredible things going on, we also happen to be hosting the *Magic* World Championship that very same weekend. This tournament is the most prestigious event of the year, featuring 24 of the best players competing across three days and multiple formats for a $50,000 first-place prize and the title of *Magic* World Champion! We will be streaming live at viewing areas in the main level of the Annex, and online at our [Twitch](http://www.twitch.tv/magic) channel as well.
 

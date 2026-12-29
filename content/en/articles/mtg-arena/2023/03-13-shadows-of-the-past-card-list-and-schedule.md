@@ -60,7 +60,7 @@ archive_source:
   sha256: 360ab7bf7c0fc54cce2560378c4db86e6f755729784b79e7fdc36d32fae16ca3
 render_recovery: []
 ---
-![Shadows over Innistrad Remastered logo](https://media.wizards.com/2023/images/daily/en_hero_sir.jpg) 
+![Shadows over Innistrad Remastered logo](https://i.ormos.uk/dc/16/dc166b02142a1c5e38afaf26514180bccf880ce1dd0b777fc31c320c9bdd2cc4.jpg)
 
 *Shadows over Innistrad Remastered* brings together cards from *Shadows over Innistrad* and *Eldritch Moon* to *MTG Arena*. But that's not all—*Shadows over Innistrad Remastered* also brings with it [cards from a special collection called Shadows of the Past](#cardlist). 
 
@@ -254,7 +254,7 @@ These themes will be used for one week on the following schedule:
 
 <table>&#10;            <tbody><tr>&#10;                <th>&#10;                    <h3>Theme</h3>&#10;                </th>&#10;                <th>&#10;                    <h3>Dates</h3>&#10;                </th>&#10;            </tr>&#10;            <tr>&#10;                <td>Creature Type Terror!</td>&#10;                <td>March 21–28</td>&#10;            </tr>&#10;            <tr>&#10;                <td>Fatal Flashback!</td>&#10;                <td>March 28–April 4</td>&#10;            </tr>&#10;            <tr>&#10;                <td>Morbid and Macabre!</td>&#10;                <td>April 4–11</td>&#10;            </tr>&#10;            <tr>&#10;                <td>Abominable All Stars!</td>&#10;                <td>April 11–18</td>&#10;            </tr>&#10;        </tbody></table>
 
-![](https://media.wizards.com/2023/images/daily/dread.png) 
+![](https://i.ormos.uk/16/15/1615ebf1bd42643425eadd39fb116e03dc1620cbc21a7adf721b411d6c9640d4.png)
 
 This schedule applies to all Sealed and Draft *Shadows over Innistrad Remastered* events. This includes a [Midweek *Magic*](/en/articles/announcements/2022/03-16-this-week-in-midweek-magic) Phantom Sealed event running March 28–30 and an Arena Open on April 1–2, both of which will use the Fatal Flashback! theme version of Shadows of the Past.
 
@@ -274,7 +274,7 @@ Wildcards will never replace a Shadows of the Past card, only the base *Shadows 
 
 Innistrad fans get ready! You can [purchase a preorder bundle of *Shadows over Innistrad Remastered*](/en/articles/mtg-arena/2023/03-06-mtg-arena-announcements-march-6-2023#sirpreorder) until the launch. Then, start playing with the new set and Shadows of the Past cards beginning Tuesday, March 21!
 
-![Shadows over Innistrad Remastered Store pack](https://media.wizards.com/2023/images/daily/jxdphkh7mqhg.png) 
+![Shadows over Innistrad Remastered Store pack](https://i.ormos.uk/fa/a5/faa5cb1084c3acb9c0bb3b61117b8062a31083e24695afb0ce68846449763b92.png)
 
 ## Shadows of the Past Complete Card List
 

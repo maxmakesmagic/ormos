@@ -71,7 +71,7 @@ The semifinals featured four powerhouse teams, each captained by a member of the
 
 # ISRAEL DEFEATS HONG KONG
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Israel-2018.jpg)  
+![](https://i.ormos.uk/b9/68/b968012f844eedd07f4ad3b3baf5c9f47cf83d1835f07747d98fb70593d0a2f1.jpg)\
 *Team Israel 2018: (left to right) Yuval Zuckerman, Amit Etgar, Shahar Shenhar*
 
 Team Hong Kong, headlined by recently minted Hall of Famer Lee Shi Tian, were on a roll. They were the sole team who hadn't dropped a single match yet throughout the event. But all runs have to come to an end eventually, and Team Hong Kong eventually found their match in Team Israel, captained by two-time World Champion Shahar Shenhar.
@@ -104,7 +104,7 @@ In the A seat, Israel's Yuval Zuckerman, playing Boros Aggro, defeated Wu Kon Fa
 
 # FRANCE DEFEATS ITALY
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-France-2018.jpg)
+![](https://i.ormos.uk/5c/3a/5c3ab644910f37288f67196c6109c586fe5862712bbd594abe6ec81a82ec2987.jpg)
 
 *Team France 2018: (left to right) Timothée Jammot, Arnaud Hocquemiller, Jean-Emmanuel Depraz*
 

@@ -60,7 +60,7 @@ We'll start with three Black-Green Delirium players, followed by three White-Blu
 
 ### **Platinum pro (15) Joel Larsson: "I think it's favorable for Black-Green Delirium"**
 
-![](http://media.wizards.com/2016/events/gpmad16/GPMadrid16_JoelLarsson-%281%29.jpg)
+![](https://i.ormos.uk/be/2f/be2f8b31e2ddb2d4f4e8b1e88e0797906423b402afd54e0d332de420bfc43f77.jpg)
 
 "It's hard to play against White-Blue Flash, but it's also hard for them to play against a good opponent who knows what their deck can do. In my experience, it's only their nut-draws that beat you, like when they curve into [Gideon, Ally of Zendikar](https://web.archive.org/web/20161203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar).
 
@@ -70,7 +70,7 @@ For my sideboard, I'm interested in bringing in 2 [Natural State](https://web.ar
 
 ### **Platinum pro (12) Ondřej Stráský: "Black-Green Delirium is slightly favored, but it's close and the better player should win."**
 
-![](http://media.wizards.com/2016/events/gpmad16/GPMadrid16_OndrejStrasky-%281%29.jpg)
+![](https://i.ormos.uk/97/af/97af0f04d062f2dece4eb9b9868c8b5440d0348ce0a08a8d4a93e2a91f29f997.jpg)
 
 "I think that Black-Green Delirium just has better cards, and you have [Emrakul, the Promised End](https://web.archive.org/web/20161203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) which is the biggest end-game. You can also jam [Grim Flayer](https://web.archive.org/web/20161203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer) on turn 2, and you'll win most of those games."
 
@@ -80,7 +80,7 @@ When sideboarding, I always take out 2 [Grapple with the Past](https://web.archi
 
 ### **Platinum Pro (20) Petr Sochůrek: "It's 50-50, super skill intensive, and it comes down to who plays better."**
 
-![](http://media.wizards.com/2016/events/gpmad16/GPMadrid16_PetrSochurek-%281%29.jpg)
+![](https://i.ormos.uk/4c/46/4c46be788074117e56b097e6aad53830fd990761ba43adad854f92b812a88c00.jpg)
 
 "If the White-Blue Flash player is better, he's going to crush Black-Green Delirium, and it's the same the other round. I like the matchup because I often feel I can play it better than my opponent, but in my completely honest opinion, if players are equally good then it's 50-50 and can come down to individual card choices.
 
@@ -90,7 +90,7 @@ I usually board in 2 [Natural State](https://web.archive.org/web/20161203000000/
 
 ### **Gold pro Aleksa Telarov: "Green-Black Delirium has a small edge in Game 1, but White-Blue Flash has a bigger edge in Game 2 and 3."**
 
-![](http://media.wizards.com/2016/events/gpmad16/GPMadrid16_AleksaTelarov-%281%29.jpg)
+![](https://i.ormos.uk/33/7d/337d023fe5d3c91d11009f6bbce85b995e89ac0487cb43c08a6be44fbf41d99a.jpg)
 
 "As a White-Blue Flash player, I feel slightly favored overall, but I think the matchup is pretty close. Especially if they spend their early turns on [Vessel of Nascency](https://web.archive.org/web/20161203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Nascency), then they are too slow, and you should be advantaged. In Game 1, it's hard to deal with [Ishkanah, Grafwidow](https://web.archive.org/web/20161203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow). In Games 2 and 3, the countermagic in my sideboard gives me an edge.
 
@@ -100,7 +100,7 @@ While sideboarding, I plan to add [Spell Shrivel](https://web.archive.org/web/20
 
 ### **Steve Hatto, 9-1 at Pro Tour *Kaladesh* with White-Blue Flash: "Pre-board, it's pretty even. Post-board, the advantage should be with White-Blue Flash."**
 
-![](http://media.wizards.com/2016/events/gpmad16/GPMadrid16_SteveHatto-%281%29.jpg)
+![](https://i.ormos.uk/47/f0/47f0d5083c854152a3149948eff0976e19aab5ab84ff9668afad11d3fa15c589.jpg)
 
 "I think the controlling sideboard of White-Blue Flash matches up very well against the grindy Black-Green Delirium strategy, but it's a lot about the specific configurations of the decks.
 
@@ -110,7 +110,7 @@ My sideboard strategy is usually to board in the Angel package ([Thalia's Lancer
 
 ### **Gold level pros Mattia Rizzi and Javier Dominguez: "The matchup is much closer than it looks, but it's slightly unfavorable for Blue-White Flash."**
 
-![](http://media.wizards.com/2016/events/gpmad16/GPMadrid_DominguezAndRizzi-%281%29.jpg)
+![](https://i.ormos.uk/28/2d/282dc00a419009fe05c443b057adde39eb3f97b224ee90b42a7b97470d787b90.jpg)
 
 "It's funny you ask about this matchup, we were just talking about it!" they agreed when I found them in the feature match area. "Game 1 depends on [Gideon, Ally of Zendikar](https://web.archive.org/web/20161203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar). Our deck is built to have turn-four Gideon, but if you don't have Gideon, then you have a pile of cards. Meanwhile, if they are on the play, then a turn-two [Grim Flayer](https://web.archive.org/web/20161203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer) is really good for them. Post sideboard, it goes slightly in our favor because of [Jace, Unraveler of Secrets](https://web.archive.org/web/20161203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Unraveler+of+Secrets) and counterspells."
 

@@ -82,7 +82,7 @@ render_recovery:
 ---
 Seven years ago, almost to the day, Zvi Mowshowitz previewed a multicolor green two-drop from the original *Ravnica: City of Guilds*. He entitled his preview "[It Speaks for Itself](https://web.archive.org/web/20120906000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/zm10)." Why? Because the card was so obviously good on its face, Zvi—considered by many of his peers as the greatest deck designer of all time, as well as one of the best-regarded strategy authors and ambassadors of the game—found the card [Watchwolf](https://web.archive.org/web/20120906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) obvious almost to a fault (at least for purposes of a preview article).
 
-![](http://media.wizards.com/images/magic/daily/td/td211_ruf9x9kwpg.jpg)
+![](https://i.ormos.uk/5d/9b/5d9b426e6868fd379d017a82885ae792475d81615945d2826e18456561d63d8c.jpg)
 
 [Watchwolf](https://web.archive.org/web/20120906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=83625) | Art by [Kev Walker](https://web.archive.org/web/20120906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Kev%20Walker%22%5D)
 
@@ -166,7 +166,7 @@ So, elephant in the room: The two lands have to be kind of specific. A black and
 
 This is the kind of thing that is worth mentioning, especially for newer readers, early and up front: Because, if the game bears out anything like it did the last time we had a *Ravnica* block, even if there are a lot of mostly one-color decks at the beginning of the new year's cycle, three-color decks are going to be the default, even outside of green, by the time the metagame catches up with the set's available technology.
 
-![](http://media.wizards.com/images/magic/daily/td/td211_f6yxumpzjr.jpg)
+![](https://i.ormos.uk/77/2c/772cae30eb878da913fd4084bd1890f1d3687840787513c967558333f9c44f3e.jpg)
 
 Abrupt Decay | Art by [Svetlin Velinov](https://web.archive.org/web/20120906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Svetlin%20Velinov%22%5D)
 
@@ -194,4 +194,4 @@ I can't wait to see where this goes... and what gets killed along the way.
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_leftOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Button_Static.jpg)](https://web.archive.org/web/20120906000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtg/event/mcelebration-facts)![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_rightOfButton.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Bottom.jpg)
+![](https://i.ormos.uk/f9/77/f977e1ddb122588e5504c46159f75ad501c19edbb7375751b569aed31dffbf85.jpg)![](https://i.ormos.uk/de/c0/dec08f4852663f7ebe1cd4d14348176f447644abc7aaf97eb11c3b772f996933.jpg)[![](https://i.ormos.uk/39/a4/39a47e7da414fc065c683c60a910160f4ae991166884aaabf28875dc5cfa237c.jpg)](https://web.archive.org/web/20120906000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtg/event/mcelebration-facts)![](https://i.ormos.uk/63/2f/632ff1b8ec4da21f76193aea326d255bebc25eab19b357e35e1380da809572f0.jpg)![](https://i.ormos.uk/63/c1/63c1097764d586bdf1ff7e7702bd86011f2e353f6329a0ab98795fdbd28d66b2.jpg)

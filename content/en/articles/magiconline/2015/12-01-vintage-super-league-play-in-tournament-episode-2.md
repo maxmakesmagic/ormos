@@ -68,7 +68,7 @@ render_recovery:
 ---
 The Vintage Super League is back tonight with Week 2 of the Play-In tournament that will determine the new tenth member of the league.
 
-![](http://media.wizards.com/2015/mtgo/VSL_S4_Teaser.jpg)
+![](https://i.ormos.uk/31/db/31dbf16336ea5a4ecd6b19b5a9e05ef3ff6e8cd44bb623df976de68a5cf412ae.jpg)
 
 There was some great *Magic* last week, and we even had a first-turn kill from Reid Duke!
 
@@ -76,6 +76,6 @@ First-turn kills are actually pretty rare in Vintage, though multiple players ch
 
 Tonight marks the second of three weeks for the Play-In tournament. Four players will get eliminated and four will come back for the final week. You can see all the decklists [here](/en/articles/magiconline/2015/11-24-vintage-super-league-play-in-decklists).
 
-![](http://media.wizards.com/2015/mtgo/VSL_S4_LCQ_Wk2_Bracket.jpg)
+![](https://i.ormos.uk/6b/ba/6bba3698afdbcc7d9f2db7c51a131d14a74bb9130408773c06318167bec6719e.jpg)
 
 Tune in tonight at 6 p.m. PT on [twitch.tv/magic](http://www.twitch.tv/magic)! For more information about *Magic Online*, please visit [mtgo.com/signup](http://mtgo.com/signup).

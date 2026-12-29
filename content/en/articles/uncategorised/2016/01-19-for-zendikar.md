@@ -83,7 +83,7 @@ All will be lost. That is, unless we can stop them.
 
 You are part of the last line of defense. Get ready, Planeswalker. Take your oath. Because it's time to retake this world.
 
-![](http://media.wizards.com/2016/images/daily/WkrSeoBmCN.jpg)
+![](https://i.ormos.uk/90/4b/904b8f9d3237e349bf166c9743905824502ada51cef1014bbc08d61c44f4df46.jpg)
 
 [Call the Gatewatch](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Gatewatch) | Art by [Yefim Kligerman](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yefim+Kligerman%22%5d)
 

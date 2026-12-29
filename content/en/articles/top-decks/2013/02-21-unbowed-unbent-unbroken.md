@@ -203,7 +203,7 @@ render_recovery:
 ---
 Pro Tour *Gatecrash* is in the books and Tom Martell, innovator of Lingering Souls and iconic multiple superteam veteran, is [our Pro Tour champion](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour). Tom didn't disappoint; once again, he packed four Lingering Souls in his seventy-five. And the Top 8 as a whole didn't disappoint, either. Pro Tour *Gatecrash* showed us all manner of Boros Reckoners. We saw the resurgent return of Esper Control and another take at Bant Control with an off-color utility land... and Bant's pilot was herself a history-maker. Pro Tour *Gatecrash*—thanks to Melissa DeTora—gave us our first Top 8 appearance in a Pro Tour by a female player. 
 
-![](http://media.wizards.com/images/magic/daily/td/td235_protour.jpg)
+![](https://i.ormos.uk/f4/5a/f45a17117b57062ec18c4e8bc37f2da5241a7548e2a89721b19e82a7e7a5ca2f.jpg)
 
 Just wow.
 
@@ -211,7 +211,7 @@ Wows all around.
 
 Here's how Pro Tour *Gatecrash*'s Top 8 lined up: 
 
-![](http://media.wizards.com/images/magic/daily/td/td235_chart.jpg) 
+![](https://i.ormos.uk/7e/10/7e1058f23681de92f2cf022b383182c4d455eea2469904650bffa5640df0dfe9.jpg)
 
   
 

@@ -64,7 +64,7 @@ The 2016-17 annual season for professional *Magic* featured some big twists, tur
 
 # Player of the Year – Paulo Vitor Damo da Rosa
 
-![](http://media.wizards.com/2017/events/pthou/pv_studio2.jpg)  
+![](https://i.ormos.uk/d4/79/d479137d4829b90cccae08994d870ae6954fa743b1d2ac2b35ed6b06bb930ac4.jpg)\
 *Paulo Vitor Damo da Rosa, Pro Tour Hour of Devastation Champion and 2016-17 Player of the Year*
 
 For the third time in a row, the Player of the Year was decided in the final Pro Tour Top 8 of the season. Further, within the last three matches of the Pro Tour. This year, it was decided in the very last match!
@@ -87,7 +87,7 @@ It's true, Paulo, it's true. This year, you did the best.
 
 # Rookie of the Year – Ben Hull
 
-![](http://media.wizards.com/2017/events/pthou/hull_studio2.jpg)  
+![](https://i.ormos.uk/53/53/535363b4bc4960129d64ebffd9a73e9dc89232b5102c09bc76eb520c88d82824.jpg)\
 *Ben Hull, 2016-17 Rookie of the Year*
 
 "I expect I'll look back and be quite proud of this," Vancouver native Ben Hull said while looking at his Rookie of the Year plaque.

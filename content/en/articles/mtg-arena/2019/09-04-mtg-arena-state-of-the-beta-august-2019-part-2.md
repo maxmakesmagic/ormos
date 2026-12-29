@@ -86,7 +86,7 @@ There is no entry fee, you can swap your deck anytime between matches, and each 
 
 Also, remember those Standard 2020 events we talked about last week?
 
-![](https://media.wizards.com/2019/images/daily/renewalrewards2.jpg)
+![](https://i.ormos.uk/ed/93/ed93bcad8b6ab3a1ed4d67eef51268a99e2b600c7f17caf9fa87f705e3638f99.jpg)
 
 When we said "Play with decks only using cards from *Guilds of Ravnica* forward," that *technically* includes *Throne of Eldraine*. So yes, you will be able to use your *Throne of Eldraine* reward cards in Standard 2020 events, and you can only earn those cards by playing in the Courtside Brawl event. You won't be able to craft them or find them in booster packs until the set officially releases on September 26.
 
@@ -94,7 +94,7 @@ When we said "Play with decks only using cards from *Guilds of Ravnica* forward,
 
 Yes, but we figured most people would've stopped reading to go play Brawl by this point. So, uh, yeah! *MTG Arena* is officially removing the Open Beta tag on September 26! Play now to earn your Open Beta participation reward Fblthp player avatar and card sleeve while you can.
 
-![Garruk](https://media.wizards.com/2019/images/daily/RWDA9E8B95.jpg)
+![Garruk](https://i.ormos.uk/b2/c8/b2c8032d41645236b3388a8ee5c783454c7fe028dcf018f38ab48d3ba1db78dc.jpg)
 
 *(Garruk, Cursed Huntsman avatar acquired separately)*
 

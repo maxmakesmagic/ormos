@@ -56,13 +56,13 @@ With nearly four thousand players in the main event, and likely another thousand
 
 I started my mid afternoon walk in front of the stage.
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0326.JPG)
+![](https://i.ormos.uk/0d/9b/0d9bf6e4e23ad0fbe4cb2c187fb791eaaf00a1009cded6491715a1284fc73e82.jpg)
 
   
 
 I made my way beyond the feature match area.
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0328.JPG)
+![](https://i.ormos.uk/e8/b6/e8b6b228b18b7e8be38b9a582842ed3d2d92421223f0445842934c3c08ef28ca.jpg)
 
   
 
@@ -74,19 +74,19 @@ I made my way beyond the feature match area.
 
 Could the side event area be this crowded? Yes, it could. 
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0330.JPG)
+![](https://i.ormos.uk/87/d5/87d51e796b63b5d3dcff8a185bb7a13f6de2b961c9ad2fc19bbb6f23423195e8.jpg)
 
   
 
 I looped around to the higher numbered tables. 
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0331.JPG)
+![](https://i.ormos.uk/8a/2d/8a2d01b0e44b98c54c42fe02e40feb184cf0ee418389544bcd0aebeaec496f69.jpg)
 
   
 
 Then I walked back toward the stage. 
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0333.JPG)
+![](https://i.ormos.uk/62/46/6246b4644b5eac4f9511ce2cc6094a4b075c33a6b501d48a1d8bb6067c4178c5.jpg)
 
   
 

@@ -144,7 +144,7 @@ Even though the Abzan are more of a defensive, grind-you-out type of people, the
 
 When you are drafting your Abzan deck, try to lean it one direction or the other. You either want the high toughness, shields-up type cards or the cheap, aggressive ones. As it turns out, a 0/4 on turn one is pretty great at enabling raid cards thieved from Mardu, for example.
 
-![](http://media.wizards.com/2014/images/daily/cardart_AbzanAscendancy.jpg)
+![](https://i.ormos.uk/4c/13/4c133ea8a8ce24472af131e5e371ac866f64cbe80af13a26a1b04ac0371ed382.jpg)
 
 [Abzan Ascendancy](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Ascendancy) | Art by [Mark Winters](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mark+Winters%22%5d)
 

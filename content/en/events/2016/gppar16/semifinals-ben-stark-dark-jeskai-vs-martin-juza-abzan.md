@@ -60,7 +60,7 @@ To avoid his own departure from the tournament, Stark had enlisted the help of D
 
 Playing first, thanks to his higher standing after the Swiss rounds, Stark was able to turn [Jace, Vryn's Prodigy](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) into [Jace, Telepath Unbound](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) as early as turn three. He was also able to dismantle Jůza's early offense and everything was looking great for the Hall of Famer. Except he just couldn't find a fourth land, even after drawing three extra cards via [Painful Truths](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths).
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_sf1_stark.jpg)  
+![](https://i.ormos.uk/4b/b6/4bb68b2f164898aef3cd48d3391fe021d70a9b61956f823d1d875b157fabcb0d.jpg)\
 *Ben Stark*
 
 Still he was able to keep Jůza's creatures under control, not least because [Jace, Telepath Unbound](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) allowed him to cast things like [Roast](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast) and [Crackling Doom](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) multiple times. He even found a fourth and fifth land.
@@ -73,7 +73,7 @@ Stark simply killed off all of Jůza's creatures once again, however, and also s
 
 Jůza's turn-two [Duress](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) left Stark with [Roast](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast), [Dig Through Time](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), [Disdainful Stroke](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke), and three lands in hand. Neither these nor the one Stark had played on turn one could produce blue mana, however.
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_sf1_juza.jpg)  
+![](https://i.ormos.uk/d7/0d/d70dcbe6054a0ea0041a3d104ec01db852e4a02b48df797cdf0f54f9fab3ab98.jpg)\
 *Martin Jůza*
 
 So this time around, Jůza was able to get some offense going, in the form of the one-man army [Gideon, Ally of Zendikar](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar). Stark had his own 4-mana token producer in [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet), Jůza had [Siege Rhino](https://web.archive.org/web/20160320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).

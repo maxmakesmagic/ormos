@@ -146,7 +146,7 @@ Kiora stumbled to her feet. She was still dazed after a massive magical battle, 
 
 She looked around.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_tsAaRPTRmF.jpg)
+![](https://i.ormos.uk/a6/17/a617d0980c1199b598d2a143ac90c6b0ebfc3a092512d914f2810bdacfc99f3d.jpg)
 
 [Island](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) | Art by [Noah Bradley](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 
@@ -178,7 +178,7 @@ But the Eldrazi weren't the only things out there. She couldn't sense them, but 
 
 Kiora swam away from the lifeless shore and turned northward to follow the coast, looking for any sign of habitation.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_0qEtP7Uja1.jpg)
+![](https://i.ormos.uk/85/96/85964a8a6d04ca1cb8c2cefb099e13f34dc303a6ad6c995a8d45a2603ada9000.jpg)
 
 [Kiora, Master of the Depths](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+Master+of+the+Depths) | Art by [Jason Chan](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -192,7 +192,7 @@ As the sun sank low in the sky, she found a cave high on a cliff face to stay th
 
 Beyond the narrow opening was an open cavern lit by a skylight. The chamber was worked stone, and at the far end stood an altar to the Three.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_2JCi2nUz4x.jpg)
+![](https://i.ormos.uk/55/51/5551e6bb9915982cc8797cbe31a2b224271ba2739b85f7ddc7e473f2bf58390f.jpg)
 
 [Shrine of the Forsaken Gods](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+the+Forsaken+Gods) | Art by [Daniel Ljunggren](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 
@@ -232,7 +232,7 @@ She saw the Eldrazi first, swarming in the water and swooping down from the sky.
 
 Kiora gripped the bident and sped up.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_YuewlGdgee.jpg)
+![](https://i.ormos.uk/56/22/562279cacd9918f5028f7b7c6e2a4252f7a6326c93daf9572265d18b960052ff.jpg)
 
 [Drowner of Hope](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tomasz+Jedruszek%22%5d)
 
@@ -248,7 +248,7 @@ One of her octopuses fell, too many of its arms worn through. Another grappled w
 
 It needed help. She swam toward shore, channeling power through the bident. It glowed pleasingly. She felt the octopus surge, filled with the strength of the deep. She felt her way through the murky waters to shore and stood, triumphant, as the octopus squeezed the last trace of false, unsettling life out of the big Eldrazi.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_b2uCZ3ALuh.jpg)
+![](https://i.ormos.uk/e4/d0/e4d0f780e8be85b7bd0d2259469d3c7a6a72c85b7799a25cbe07ffff6d711466.jpg)
 
 [Tightening Coils](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tightening+Coils) | Art by [Tyler Jacobson](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -264,7 +264,7 @@ A young woman shouldered her way past groups of survivors, eyes bright. She was 
 
 Turi!
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_mIvLXGoPuS.jpg)
+![](https://i.ormos.uk/9f/0d/9f0d394e05555e2e69ed39b97c2b44a0049889caef5f575c39606af62b06c43e.jpg)
 
 [Coralhelm Guide](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coralhelm+Guide) | Art by [Viktor Titov](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Viktor+Titov%22%5d)
 
@@ -282,7 +282,7 @@ Turi held her at arm's length and grinned.
 
 Kiora shuddered at that memory, years distant. Turi made light of it now, but it had been the most horrible moment in their young lives. They'd been exploring too far out, at Kiora's urging—past the edge of the continental shelf—when a serpent had cruised up out of the darkness to swallow them. Kiora had darted out in front of it, got its attention, and shouted for her sister to swim hard and not look back.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Shoal-Serpent.jpg)
+![](https://i.ormos.uk/92/2f/922f4792e50e8f8d5cc66a3e8b10a87b35a52edeccd57f04b3d0f70fc17672fd.jpg)
 
 [Shoal Serpent](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shoal+Serpent) | Art by [Trevor Claxton](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Trevor+Claxton%22%5d)
 
@@ -350,7 +350,7 @@ Kiora hadn't meant it to sting, but Turi flinched.
 
 "The Eldrazi," said Turi. Her eyes were distant. "They overran the place. I was lucky to get away. Not . . . not everyone did. I joined up with this group to try to get home. On our way out of Sea Gate, we saw Ulamog in the distance."
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_OTQBwlQeRf.jpg)
+![](https://i.ormos.uk/48/26/4826b921c16354bed3abc9576c556763c335f12668fe1ba50cc3445c175eb4b8.jpg)
 
 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) | Art by [Michael Komarck](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -374,7 +374,7 @@ Kiora put her hands on Turi's shoulders.
 
 "Nowhere on Zendikar is safe," said Kiora. "Not now. That's why I'm not concerned about finding the tribe. That's why I'm headed for Sea Gate. If nobody stops Ulamog, everyone will die, no matter where they are."
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_7ziyOorHiy.jpg)
+![](https://i.ormos.uk/36/21/36214fd7c3b542b332d0ef6c0787a55e726dcfcbf2626777abb1dd9fabfbf4d5.jpg)
 
 [Titan's Presence](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Presence) | Art by [Slawomir Maniak](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -390,7 +390,7 @@ Kiora disentangled herself from Turi and turned to the stranger. He was old and 
 
 "I am Yenai," said the old merfolk. "Thank you for your assistance."
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Sea-Gate-Loremaster.jpg)
+![](https://i.ormos.uk/dd/20/dd20c66b1da11fbd9fd582970ba13b9643743aba15f66d36b27da9033bcd77e5.jpg)
 
 [Sea Gate Loremaster](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Loremaster) | Art by [Dave Kendall](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dave+Kendall%22%5d)
 
@@ -418,7 +418,7 @@ He climbed onto a rock, letting his voice grow louder.
 
 He turned and looked out over the great, wide ocean. What an idiot.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Island-258.jpg)
+![](https://i.ormos.uk/b1/98/b198a11927bf77c901c87445556385c3211390388a71042dc16d851d79e0f7ee.jpg)
 
 [Island](https://web.archive.org/web/20150930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=401924) | Art by [Vincent Proce](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 

@@ -67,7 +67,7 @@ render_recovery: []
 
 ## *Phyrexia: All Will Be One* Mastery Pass
 
-![Phyrexia: All Will Be One Mastery details featuring Elesh Norn](https://media.wizards.com/2023/images/daily/7nuazj6repr92.png) 
+![Phyrexia: All Will Be One Mastery details featuring Elesh Norn](https://i.ormos.uk/14/62/146295e0b269543a02547e0680f032d206cd4988fda84fad0ccc79fc6f5be969.png)
 
 ## Avatars
 

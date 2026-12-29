@@ -100,7 +100,7 @@ So what does "life after Caw-Blade" look like?
 
 From the 2011 China National Championship:
 
-![](http://media.wizards.com/images/magic/daily/td/td150_chart.jpg)  
+![](https://i.ormos.uk/36/0c/360c375f4d105538b33162f40b2f9f11b6386e1aa3a4167082663a16fed2657b.jpg)
 
 Blue-Black Control Variants
 
@@ -190,7 +190,7 @@ Especially [Valakut](https://web.archive.org/web/20110707000000/https://gatherer
 
 The meat of the deck comes out of, largely, what you might expect: The best cards in black and blue. Four copies of [Preordain](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) and four copies of [Mana Leak](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) survived the June 20 cullings, and echo the standard Standard Blue-Red-Green numbers (as well as many Caw-Blade counts). [Inquisition of Kozilek](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) returns as one of the most efficient options a deck like this can run, allowing Blue-Black to take the teeth out of a beatdown draw or set itself up against another control deck while obtaining near-perfect information.
 
-![](http://media.wizards.com/images/magic/daily/td/td150_manaLeakCard.jpg)  
+![](https://i.ormos.uk/4f/87/4f87acb6a38a89d8687b9fc5896945c1ad018f02849017c581ede87cab5e94ef.jpg)
 
 Chen's version had some key differences relative to other Blue-Black Control decks, including both creature mix and control capabilities / mix:
 
@@ -558,14 +558,14 @@ Lei's spice came from a very different new creature: [Urabrask the Hidden](https
 
 Lei's only other creatures were Titans, so the advantages that Urabrask can give are all Titan-centric here. Obviously forcing opposing Titans to come in tapped gives Lei the opportunity to crash with his with less (if any) defensive opposition.
 
-![](http://media.wizards.com/images/magic/daily/td/td150_urabraskArt.jpg)  
+![](https://i.ormos.uk/f3/e9/f3e9ee5c8937d9c0378e3bce604f0bafb4bb7fd7b412a6fa510d6aad4ccd9ff3.jpg)
 
 But the real high end here is the Titan-haste, which is actually more dramatic than it might seem initially.
 
 > *   [Inferno Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan): You actually get 3 points when [Inferno Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) hits the battlefield and another with the first swing. That is 6 in one turn (before any 6/6 smashie-smashie and / or red mana application), meaning that with Urabrask on the payroll, an [Inferno Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) can not only hit for 12-plus damage immediately, it can take out opposing (and / or presumably tapped) Titans and / or Persecutors.
 > *   [Primeval Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan): I used to joke that you basically never lose when you attack with a [Primeval Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) (unless you are attacked back with a [Primeval Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)), and Urabrask helps ensure that you are attacking with a [Primeval Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). The ability to bring four or even five lands down in one turn gives you quite a bit of potential [Valakut](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut) setup in addition to your 6/6 crashie-crashie, and really hammers the opponent for options, even when that opponent does live through the turn and / or has a reasonable counter-plan.
 
-![](http://media.wizards.com/images/magic/daily/td/td150_2CardsX.jpg)  
+![](https://i.ormos.uk/f0/38/f038a40663ea6cd965e7d673b0cc53cc1136a45ad1443003fa351eabf5d3ad5d.jpg)
 
 In the post-Caw-Blade world, awesomeness potential on Urabrask is high.
 
@@ -648,7 +648,7 @@ And now for the deck many of you have been clamoring for for months, if not your
 
 Li's Swiss performance was a superb 6-0, in addition to his appearance in the Top 8; this might be the list (or at least the basis for the list) that make many an FNM dream come true.
 
-![](http://media.wizards.com/images/magic/daily/td/td150_b.jpg)  
+![](https://i.ormos.uk/f8/d5/f8d5bbc2fe24a62bc50240a884859ea0106b446050d13914bc9609a6830968d4.jpg)
 
 If articles-response forums are to be believed, we are all excited by the possibility of playing Mono-Black Control. So instead of talking about the potential cool features of playing a mono-black deck, let's look at some of the limitations, and how Li chose to approach them.
 
@@ -775,7 +775,7 @@ Like the Blue-Black Control decks, Xu's White-Blue has the land disrupting eight
 > *   [Venser, the Sojourner](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner)
 > *   [Karn Liberated](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated)
 
-![](http://media.wizards.com/images/magic/daily/td/td150_2Cards1.jpg)  
+![](https://i.ormos.uk/60/ef/60ef32a7103401d59ff56d8de389a595eb27f527a8028c27275ef113fbb7ad98.jpg)
 
 ...all on the battlefield at once, and hiding behind a [Leyline of Sanctity](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity)?
 
@@ -783,7 +783,7 @@ Amazingly, this deck can actually put that board together!
 
 It has quite a few internally coordinated synergies, but some of them are thin. For example we have the [Sun Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) + [Wall of Omens](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens), or [Sun Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) + [Jace Beleren](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren), or the [Valakut](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut)-stalling [Sun Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) + [Tectonic Edge](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) one-two punches... but only one [Sun Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) (and fewer than four copies of [Wall of Omens](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens) and [Jace Beleren](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren)).
 
-![](http://media.wizards.com/images/magic/daily/td/td150_2Cards2.jpg)  
+![](https://i.ormos.uk/f6/63/f66334b5cfe9689e22ebe8059f82f5b2f2e5f502badc84de0f7b3dd2d67fc0a3.jpg)
 
 It also seems the Venser-enabled "enters the battlefield" subtheme could be more developed... but it is also possible that Xu wanted to have a very eclectic threat mix, preemptively defending against [Surgical Extraction](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction).
 

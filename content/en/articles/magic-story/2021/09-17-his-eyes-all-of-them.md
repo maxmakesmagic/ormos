@@ -80,7 +80,7 @@ The Plane was peaceful in the dark. The moon was a waning crescent, overcome by 
 
 He didn't love to be so far from his lighthouse tower in Nephalia—nor his charts and his studies, nor his easel, nor his spouse—but he had responsibilities as one of the most preeminent astronomancers in Innistrad that simply couldn't be avoided. With Jenrik gone, there was far more work to do. He missed his old friend.
 
-![Vadrik, Astral Archmage](https://media.wizards.com/2021/images/daily/JWPlBZE12I.jpg)
+![Vadrik, Astral Archmage](https://i.ormos.uk/71/47/7147c8ebe4bf812b8c03c676d35d0ab4c6088ff7afbfc48b88ed455c02f33d13.jpg)
 
 Vadrik, Astral Archmage | Art by: [Kieran Yanner](https://web.archive.org/web/20210917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -152,7 +152,7 @@ A group of ten women sat in a semicircle of chairs at the entrance to the hall. 
 
 Arrogance upon arrogance.
 
-![Rem Karolus, Stalwart Slayer](https://media.wizards.com/2021/images/daily/210QSiWhmp.jpg)
+![Rem Karolus, Stalwart Slayer](https://i.ormos.uk/d3/f8/d3f8911afd6ac3ef68160b8ea563a480d481fbde3b9ea0a2cd0c70f47ad6c3ec.jpg)
 
 Rem Karolus, Stalwart Slayer | Art by: [Francisco Miyara](https://web.archive.org/web/20210917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Francisco%20Miyara%22%5D)
 
@@ -212,7 +212,7 @@ Well, two dead people and one dead werewolf, the latter reverted to human form o
 
 All three of the victims were male, all three of them young, all three of them unarmed and unarmored. Two were wounded from the front, one was wounded from the back and was a few paces away. Likely, the youngest of the group had been run through after turning to flee. There was no reason for anyone to know that, ever. No reason for the man's family to know he'd run.
 
-![Abandon the Post](https://media.wizards.com/2021/images/daily/8vfdUHjdQ9.jpg)
+![Abandon the Post](https://i.ormos.uk/85/81/8581d96539fc52fad243fcf65e6a93f03c80dece29b1f8923f83df6ea5e3d809.jpg)
 
 Abandon the Post | Art by: [Zoltan Boros](https://web.archive.org/web/20210917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zoltan%20Boros%22%5D)
 
@@ -280,7 +280,7 @@ Old Stickfingers lived up to his name. Thin as an alder, taller than a man, skin
 
 He was made of fear, like nothing Vadrik had ever seen. No wonder the villager had run. The other two must have simply been killed before they'd had the chance themselves.
 
-![Old Stickfingers](https://media.wizards.com/2021/images/daily/v8z47BQ2pk.jpg)
+![Old Stickfingers](https://i.ormos.uk/cc/f0/ccf0b2071f4b4847b92eddd9bf85c7a0f9bd2b8b78f04c43b177221bae560238.jpg)
 
 Old Stickfingers | Art by: [Jehan Choo](https://web.archive.org/web/20210917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jehan%20Choo%22%5D)
 
@@ -538,7 +538,7 @@ The ritual itself was rather simple, almost crude, as folk magic tended to be. A
 
 "*Tall man, long man, will you guard this home?*" she sang, as she spun it. "*Protect the one who calls, who dwells here all alone?*"
 
-![Novice Occultist](https://media.wizards.com/2021/images/daily/KSBcfHCQnm.jpg)
+![Novice Occultist](https://i.ormos.uk/46/30/46306ddeddc8f2e326205b59e4c448950d1c6f59d8bda7d96554f9946a9821e6.jpg)
 
 Novice Occultist | Art by: [Zara Alfonso](https://web.archive.org/web/20210917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zara%20Alfonso%22%5D)
 

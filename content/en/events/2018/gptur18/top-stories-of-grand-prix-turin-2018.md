@@ -58,7 +58,7 @@ With 1,032 players on Day 1, about 220 on Day 2, and a new Limited format to boo
 
 I talked to a couple of notable players about their take on *M19* Booster Draft. Platinum pro and current No. 8 Andrea Mengucci said, "I very much like blue. There is very little to mitigate mana flood, and blue is the best at it, with cantrips and deck manipulation and so on. I drafted blue twice and my Sealed Deck was blue as well. All three decks also had [Arcane Encyclopedia](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Encyclopedia)."
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_topstories1.jpg)  
+![](https://i.ormos.uk/ae/bd/aebd9b280ddbb2fff5514dd52e13e4c8c9a5373aa6b8196e2a6a28f9877051b2.jpg)\
 *(8) Andrea Mengucci*
 
 Mengucci also specifically called out [Sift](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift) and [Tormenting Voice](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) as important tools to stem the flood. Gold pro Simon Nielsen echoed the sentiment regarding blue and credited Lee Shi Tian with getting him on the blue bandwagon.
@@ -67,7 +67,7 @@ There was little disagreement too when it came to the top common in each color. 
 
 Four-time GP Top 8er, one-time winner Florian Koch agreed with Bonds, Caress, and [Electrify](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrify), although he briefly flirted with the idea of ranking [Angel of the Dawn](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+the+Dawn) above the removal spell. For blue's top common, Koch decided on [Dwindle](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwindle), essentially for the same reason that others chose [Essence Scatter](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter). Only in green did he go with a creature, with [Druid of the Cowl](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid+of+the+Cowl).
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_topstories2.jpg)  
+![](https://i.ormos.uk/47/b0/47b0495f6381d5d2e46958d54e95b60be89cb8a52fd2e755d8295490c1864567.jpg)\
 *Florian Koch*
 
 "Although I don't actually carry a list of my draft pick order around," Koch pointed out. "In this format, I'm rarely tempted to first pick a common anyway, and later on in the draft it's much more important to identify what your deck is missing."
@@ -80,7 +80,7 @@ Mengucci may have been on to something here. In total, the 3-0 decks from the fi
 
 Green-blue was the only color combination that no one drafted to a 3-0 record. Just one black-green deck went undefeated and two white-blue decks. Other than that, every color pair provided at least three players with a 3-0, blue-black, black-red, and red green even four.
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_topstories3.jpg)
+![](https://i.ormos.uk/0e/a5/0ea5bbcf3a5ad4e38bc6fce3f88fe3928de22932c2d3ad5bcffd8af00175dd23.jpg)
 
 It's almost a moot point to make: Draft decks always tend toward the more aggressive, the more streamlined, the less colorful. But the extent to which this proved true for *M19* left me baffled. The average converted mana cost of creatures in these undefeated lists came in at 3.3! Eight copies alone of [Rustwing Falcon](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustwing+Falcon), seven [Goblin Motivator](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Motivator)! A bunch of [Novice Knight](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Novice+Knight), [Leonin Vanguard](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Vanguard), and [Diregraf Ghoul](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diregraf+Ghoul) too.
 
@@ -96,7 +96,7 @@ It was the middle of summer which meant it wasn't just the weather that was heat
 
 Looking forward to Worlds? I asked current No. 6 and last year's finalist Javier Dominguez. "Yes, absolutely!"
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_topstories4.jpg)  
+![](https://i.ormos.uk/a1/3e/a13eed99cc56b915e8604f7311cb80bf5aebe92106b180f2e58391d6f22e64a6.jpg)\
 *(6) Javier Dominguez*
 
 Worried about jinxing it, Dominguez added, "Although I shouldn't speak to loudly. The math is tricky this year because of the upcoming Team Pro Tour. If people who're within reach win that thing, for example, it's three players instead of one who jump ahead."
@@ -109,7 +109,7 @@ It was [Heroic Reinforcements](https://web.archive.org/web/20180729000000/https:
 
 Michael Kundegraber started off fast into Game 1 with [Goblin Instigator](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Instigator), [Knight's Pledge](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight%27s+Pledge), and [Hostile Minotaur](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostile+Minotaur), whereas all Joao Choca cast in the meantime was [Elvish Rejuvenator](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Rejuvenator). Then, however, the Elf blocked, took down a 3/3 attacker, and found another land—all thanks to [Abnormal Endurance](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abnormal+Endurance). And Choca made optimal use of his six lands, summoning [Goreclaw, Terror of Qal Sisma](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goreclaw%2C+Terror+of+Qal+Sisma) and [Bristling Boar](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Boar). All of a sudden, he was the one winning the race!
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_topstories5.jpg)
+![](https://i.ormos.uk/6b/80/6b8035803753272b6109b50658382ce7aea5b60b1d50c8a3d00ac8772843e444.jpg)
 
 Kundegraber tried to catch his second wind, and actually drew into [Angel of the Dawn](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+the+Dawn) and [Heroic Reinforcements](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heroic+Reinforcements) with [Tormenting Voice](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice), but didn't have enough mana afterward to cast any of them just yet. He passed the turn back to Choca, who summoned [Vigilant Baloth](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigilant+Baloth) and attacked for 10. Kundegraber attempted a block plus [Mighty Leap](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Leap). Choca smoothly thwarted such plans with bloody [Murder](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder). This left Kundegraber nowhere to go. Other than move to Game 2.
 
@@ -123,11 +123,11 @@ This would allow him to attack for, uh, 13 points of damage. With Choca at 14, n
 
 Choca attacked with all of his creatures. Kundegraber declared blocks that would leave him at 2 after figuring in all trampling and Goreclaw bonuses. Choca cast [Abnormal Endurance](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abnormal+Endurance) to seal the deal.
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_topstories6.jpg)
+![](https://i.ormos.uk/9c/88/9c889453979d2786aa1bcc8129eba3d58b4aaec2c0948ceeec893c3012defa65.jpg)
 
 This was a victory a long time in the making. A frequent guest to the feature match area of European GPs for years, it was getting kind of embarrassing that commentators could never list any big results. Choca, Joao. Known for: multiple Top 16 finishes. But mostly just generally known.
 
 Now: Joao Choca, champion of Grand Prix Turin 2018, posing for the final photo of the weekend, while his Axion teammates chant, "Do the Goreclaw! Do the Goreclaw!"
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_topstories7.jpg)  
+![](https://i.ormos.uk/8f/68/8f68ca84830f13aa3a115dc6131c594f955b32ff683984fba697f6741bbee703.jpg)\
 *"I'm not 'doing the Goreclaw.'"*

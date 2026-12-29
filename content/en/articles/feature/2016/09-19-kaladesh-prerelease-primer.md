@@ -129,7 +129,7 @@ You're all set! Now it's time to actually go and open up some of those cards!
 
 When you head into the Prerelease and sit down to play, you'll be handed a quite, well, *inventive* new deck box containing everything you need to build your deck. Check out this marvel of engineering!
 
-![](http://media.wizards.com/2016/images/daily/TAlDtfIrNa.png)
+![](https://i.ormos.uk/d4/0c/d40cca18e1fea5667cc62fd2cc434683b205408f056ab7149967c7960f53a85c.png)
 
 Our product designers here at Wizards have been working to come up with some really interesting twists on a normal deck box, and I love how the *Kaladesh* one turned out! It gets even better in person too.
 
@@ -137,7 +137,7 @@ Everything you will be playing with comes right in the box—plus a few bonus pe
 
 For example, you'll find this lovely spindown D20 you'll get to walk away with:
 
-![](http://media.wizards.com/2016/images/daily/h2vlOQKoVY.png)
+![](https://i.ormos.uk/6c/31/6c3118288834f6b2a1ac39280910f6b4012fdabd3e656eb462ec6e673f9d0292.png)
 
 Now, there's still one major element I haven't covered yet, which may actually be the most crucial: deck building! So prepare yourself, because it's time to...
 
@@ -181,7 +181,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana: 3 creatures
 *   6+ mana: 1–2 creatures
 
-![](http://media.wizards.com/2016/images/daily/sealed-curve.png)
+![](https://i.ormos.uk/69/18/6918e7a212384a6bca350ea897f7a32c7bc390d4b65fbcf563bb12ecdb719127.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

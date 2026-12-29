@@ -70,7 +70,7 @@ The result is a format showcasing the greatest hits of *Magic*'s 22 year history
   
  Want a few examples of both camps? Let's take a look at some of this weekend's competitors. 
 
-![](http://media.wizards.com/2015/events/gpsea15/gpsea15_dol_lossett.jpg)  
+![](https://i.ormos.uk/55/8e/558e47fc2b2116eed04e097fdb80ec6eb5736b1dd75c787ee0b4ebbbc9031cf0.jpg)\
 *Joe Lossett, Miracles Master* 
 
 Joe Lossett has built quite a reputation as a Miracles player. Known for his success with the archetype on the StarCityGames.com Open Series circuit, the Miracle aficionado continues to champion the deck as not only one of the more powerful options in the room, but also because of his long time familiarity with the deck's functionality.
@@ -164,7 +164,7 @@ Lossett hasn't been shy about his choice of deck either. As a regular content pr
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpsea15/gpsea15_dol_cheon.jpg)  
+![](https://i.ormos.uk/c9/58/c958ab5cb783b95ad7871ceb774f73456fd559cf9f7ef3e8f16b6eb3b10472f3.jpg)\
 *Paul Cheon, Emptying the Cheons this weekend.* 
 
 Also one to willingly stream his deck choice in preparation for this weekend, Paul "[HAUMPH](http://www.twitch.tv/haumph)" Cheon has been an active participant on *Magic Online* as he tests in front of an audience of fans on Twitch. His deck choice for the weekend, Storm (also known as "ANT", an acronym for "[Ad Nauseam](https://web.archive.org/web/20151107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=174915) [Tendrils](https://web.archive.org/web/20151107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383125)"), gives Paul more than a few opportunities to Empty the Cheons in each of his rounds…or more realistically, end things with one big [Tendrils of Agony](https://web.archive.org/web/20151107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony). 
@@ -248,7 +248,7 @@ That said, Cheon represents the other side of the Legacy spectrum compared to Jo
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpsea15/gpsea15_dol_sawatari.jpg)  
+![](https://i.ormos.uk/a1/b1/a1b13fafbe2e94bacbca3466f1397c6aa8ff77b9f1d1cb7bef906042f3392fa5.jpg)\
 *Kai Sawatari, Grand Prix Kyoto 2015 semifinalist, is assembling big storms again this weekend.* 
 
 Another player who is casting some storm spells—albeit without the [Ad Nauseam](https://web.archive.org/web/20151107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=174915)—is Kai Sawatari from Japan. Unlike Cheon, Sawatari has been playing cheap spells and storm effects for a while. In fact, he played Storm to a Top 4 finish at Grand Prix Kyoto 2015, and also piloted the same general archetype to a 17th place finish. Sawatari is a huge fan of Legacy and has been making the trek to every Legacy Grand Prix he can go to, making new friends and playing the cards he enjoys the most in different continents.
@@ -331,7 +331,7 @@ Against those decks, [Ad Nauseam](https://web.archive.org/web/20151107000000/htt
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpsea15/gpsea15_dol_bjorge.jpg)  
+![](https://i.ormos.uk/1f/c8/1fc8350508789a453549c484b464927a3a9cd82dcd40e1d0b096bdc750dfe34f.jpg)\
 *Jack Bjorge represents one of the many local players who learned Legacy when the Grand Prix was coming to their home region.* 
 
 And finally, some players make the dive into Legacy just to try something new when it becomes local. That was the case for local player Jack Bjorge, who picked up Merfolk as his deck of choice when he started learning Legacy. "I enjoy tribal decks," he said with regards to the reasoning behind his deck choice. Turns out, Legacy is a format that has some powerful tribal options too, as Merfolk, Elves, and even Goblins in days long past have been deck staples in the Legacy metagame.

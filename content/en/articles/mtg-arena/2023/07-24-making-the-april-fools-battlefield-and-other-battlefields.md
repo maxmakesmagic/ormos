@@ -67,7 +67,7 @@ render_recovery:
 ---
 We'd agreed on a card sleeve. We had our April Fool's meeting, and folks talked about which teams had bandwidth and which didn't, discussed some ideas and options, and agreed it was a good time to finally do the weathered card back sleeve we'd been joking about for a few years. The plan was locked, and we started signing off the meeting.
 
-![Magic Anniversary weathered card back sleeve](https://media.wizards.com/2023/images/daily/sleeve_weathered_cardback.png) 
+![Magic Anniversary weathered card back sleeve](https://i.ormos.uk/43/ea/43ea643b8bebee8cc047b4266676a8e6256282c57f8b284712dafa895ce85115.png)
 
 Then right at the end, Kevin Moy, who does most of our sleeves and card styles, spoke up. "Y'know, I could probably put together an LGS \[local game store\] table battlefield really quick. Something super simple."
 
@@ -86,7 +86,7 @@ With that in mind, Kevin managed to pull this thing off in an admirable way. See
 
 Kevin's first stop was the art team's producer, Xib, who was assured this was going to be simple. They wouldn't even model anything. It would be a picture of a real table. Part of the joke would be how simple it was. Xib agreed, and then Kevin proceeded to, obviously, do significantly more.
 
-![Local game store battlefield sketch listing elements: Pizza slice on a paper plate, D&D dice, Lightning Bolt cola, Mox berry fruit snacks, card binder or D&D book/module, Sol Rings onion flavored snacks, Goblin Balloon Brigade cassette recording](https://media.wizards.com/2023/images/daily/sketch_4awrlh06umlz.jpg) 
+![Local game store battlefield sketch listing elements: Pizza slice on a paper plate, D&D dice, Lightning Bolt cola, Mox berry fruit snacks, card binder or D&D book/module, Sol Rings onion flavored snacks, Goblin Balloon Brigade cassette recording](https://i.ormos.uk/ee/06/ee0614a58351b286b627c4d6dd121afbc57943f9f1950f51f3c5d24dec438f73.jpg)
 
 The normal process for making a battlefield (that's what we call them) on *MTG Arena* takes six to eight weeks in total. First, Adam Chandler, one of our art directors, sits down with the world guide to make sure the battlefield's aesthetics fit that set and plane, and then comes up with a handful of pitches. We discuss the options, give feedback, and we pick one for Paul Chou, our senior 2D artist, to start a greyscale rough on. Once Paul's sketched that out, Adam creates a simple 3D layout to help with getting perspective correct, and Paul moves to a color rough.
 
@@ -98,7 +98,7 @@ Shockingly, the April Fool's LGS battlefield did basically none of that.
 
 Instead, Kevin came back from his "I'll just take a picture of a table" with this:
 
-![In-development battlefield showing cards and red unskinned shapes representing elements such as the can of cola, dice, snacks, etc.](https://media.wizards.com/2023/images/daily/graybox_4awrlh06umlz.jpg) 
+![In-development battlefield showing cards and red unskinned shapes representing elements such as the can of cola, dice, snacks, etc.](https://i.ormos.uk/d4/2d/d42dcd0669a60cfc8dbd09c187ae131c97230c63f367ca637206ba5f98425f6b.jpg)
 
 Which you'll notice is 3D models and *not* a picture of a table. Kevin had been given five days, and he was confident that in five days he could slap some quick textures on things and get this thing looking a little nicer than a photograph of a table. Failing any of that, it was all modular, so anything he couldn't finish was easy to pull out, and everything had simpler alternatives.
 
@@ -120,4 +120,4 @@ P.S. To cover the three things I expect to hear the most in advance:
 *   Yes, this battlefield will return, but we want to keep it special, so it won't be in the regular rotation.
 *   Yes, you will be able to buy the *Magic* Anniversary weathered card back sleeve—as a matter of fact, look for it in the Happy Birthday *Magic* Bundle for 300 gems or 3,000 gold beginning August 1.
 
-![Happy Birthday Magic Bundle with the weathered card back sleeve](https://media.wizards.com/2023/images/daily/bundle_weathered_sleeve_3.jpg)
+![Happy Birthday Magic Bundle with the weathered card back sleeve](https://i.ormos.uk/94/e1/94e1d76cc2d7640fca4d16d29e865c0e84d46f818a86f35d4b828fb3945245ff.jpg)

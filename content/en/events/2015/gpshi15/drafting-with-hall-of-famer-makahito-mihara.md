@@ -61,7 +61,7 @@ render_recovery:
 ---
 Freshly minted Hall of Famer Makahito Mihara, who has five Pro Tour Top 8s to his name, is one of Japan's greats. At the start of the second draft of the day, he is sitting at a 10-2 record, which means that he is still live for Top 8. Let's see his picks!
 
-![](http://media.wizards.com/2015/events/gpshi15/Mihara-makes-his-picks.jpg)  
+![](https://i.ormos.uk/f9/ee/f9ee4202d1919a4ff8867454ce9150fcc7961e40887039597512c516e35f0339.jpg)\
 *Mihara makes his picks.* 
 
 # Pack 1
@@ -84,12 +84,12 @@ Early on in the second pack, Mihara stuck to his guns and couldn't be swayed int
 
 [Abzan Falconer](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer) was good enough to sway Mihara into a third color. His subsequent picks were made with his deck in mind: While [Ruthless Ripper](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper), [Dragonscale Boon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon), and [Savage Punch](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) are high picks for most decks, they didn't fit his deck very well. After all, he would kill his own [Ruthless Ripper](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper) with [Death Frenzy](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Frenzy); he already had a [Dragonscale Boon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) and wouldn't enter combat all that often; and he didn't have many big creatures for [Savage Punch](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch). Instead, Mihara added [Mer-Ek Nightblade](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mer-Ek+Nightblade), [Tranquil Cove](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Cove), and [Abzan Battle Priest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Battle+Priest) to his deck, offering a stronger late-game presence and a mana-fixer for a late-pick [Abomination of Gudul](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul).
 
-![](http://media.wizards.com/2015/events/gpshi15/Mihara-builds-his-deck.jpg)  
+![](https://i.ormos.uk/13/d6/13d68b7162410a73343cb02c00ba4be9d3d9db0a80ea61a9e3472ce7bf22d741.jpg)\
 *Mihara builds his deck.* 
 
 In the end, Mihara built a deck that aimed to assemble the combo of [Disowned Ancestor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor) or [Archers' Parapet](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archers%27+Parapet) plus [Kin-Tree Invocation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Invocation) early on:
 
-![](http://media.wizards.com/2015/events/gpshi15/Miharas-final-deck.jpg)  
+![](https://i.ormos.uk/10/08/1008823bc2ac2f53b92e6a3269db5e31a9192e01e4ce245b4e0cede721f442ec.jpg)\
 *Mihara's final deck.* 
 
 <section class="archive-deck" data-deck id="makahito_mihara__abzan_draft_deck_grand_prix_shizuoka_">

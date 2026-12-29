@@ -219,11 +219,11 @@ The attention isn't what Barnello anticipated. "I expected nobody to pay attenti
 
 To answer the question "Are [Goblin Chainwhirler](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) decks still the best decks in Standard?" is beyond the range of one tournament—and Pittsburgh's Day 1 undefeated results reflected a room full of people on—and against—the plan. Of the nine undefeated players on Day 1, four played [Goblin Chainwhirler](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler). The rest leaned hard into control.
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-2018-day1-feature-undefeated-aaron-barich.jpg)
+![](https://i.ormos.uk/63/af/63af6d0ef98197a0bee700b76c86133dadcac8129a7dd3e3b1b9b5b35c2e02e2.jpg)
 
 Aaron Barich, a Grand Prix Top 8 contender earlier this year, was among the first to become undefeated in Pittsburgh. He made the run to Steel City despite a recent move to Orlando, FL. Why was he playing Mono-Red Aggro? "It's the deck I won the SCG Invitational with."—A pretty good reason indeed.
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-2018-day1-feature-undefeated-players2.jpg)  
+![](https://i.ormos.uk/90/ee/90eecf6b50ccbcf90604714e594218399bdb1f0f51aa765fec2f42daa6c18c8c.jpg)\
 *Grand Prix Pittsburgh Day 1 undefeated players, left to right: Jack Kiefer, Justin Terpening, Nicholas Brown, Xiaozhe Ma, Zach Allen, Alexis Ostrander, Tyler Hill, Ralph Betesh*
 
 Alexis Ostrander was another early-to-finish undefeated player. Hailing as a hometown here from Pittsburgh, she brought Black-Red Aggro because she felt "red-black was the best deck." She "loves red and aggro, and played a lot to test."—And her effort paid off.
@@ -250,7 +250,7 @@ With nine sprinting out of the gate for Day 2, the race for Top 8 in Pittsburgh 
 
 If you're going to join the [Goblin Chainwhirler](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) army, you can still make it better. 25th-ranked Corey Burkhart knew exactly what to do.
 
-![](http://media.wizards.com/2018/events/gppit18/gppit18-burkhart.jpg)
+![](https://i.ormos.uk/e1/8e/e18e789b562fe2fed49562675c9daa1ec993966e3783bc5e5ebc73494b1d651e.jpg)
 
 "I played red-black at the Pro Tour and went 4-6." he said. "I found I didn't like the cheap cards—[Bomat Courier](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier), [Soul-Scar Mage](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage) and [Heart of Kiran](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran). By now, people have figured out the answers to red decks and the format's adapted but not enough. People are still playing 1 toughness creatures in decks."
 
@@ -340,7 +340,7 @@ If you're going to join the [Goblin Chainwhirler](https://web.archive.org/web/20
 
 Imagine a Standard where you don't care if your opponent plays [Goblin Chainwhirler](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler). For Tim Wu of team Massdrop, they were living it already.
 
-![](http://media.wizards.com/2018/events/gppit18/gppit18-wu.jpg)
+![](https://i.ormos.uk/5b/86/5b867c1680d3d36bd4818ec702c8e4473f837f13e53aa358a68090749c7c9f30.jpg)
 
 Armed with a big green Dinosaur deck, headlined by [Ghalta, Primal Hunger](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghalta%2C+Primal+Hunger), Wu paved a path with flattened Goblins. "The only 1 toughness creatures in the deck are [Llanowar Elves](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)," Wu said. "If you have a first turn Elf you're going to be able to deploy your three-drop before their Chainwhirler hits. When we were testing for the Pro Tour we assumed it was going to be a bad matchup. It *is* bad if they have [Soul-Scar Mage](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage) and Chainwhirler and can just nerf a bunch of your guys—but if they don't have that combo we found we were winning a lot of games."
 
@@ -419,7 +419,7 @@ Armed with a big green Dinosaur deck, headlined by [Ghalta, Primal Hunger](https
 
 Some decks claim a good matchup again the Standard frontrunner red decks. When an elite Standard player like Corey Baumeister claims a deck is "supposed" to it, ears perk up.
 
-![](http://media.wizards.com/2018/events/gppit18/gppit18-baumeister.jpg)
+![](https://i.ormos.uk/f0/45/f045907eff2016512f8aa5efbbe8ff3d5f5ee9fb0533016c2e3292149e368ae5.jpg)
 
 "Leading up to Pittsburgh, I played Zac Elsik's [God-Pharaoh's Gift](https://web.archive.org/web/20180623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) list he made Top 8 with at the SCG Invitational." he said. "When I played it online I played against five red decks in a row—the deck it's supposed to beat. After testing some control matchups with \[my brother\] Brad Nelson, it felt fine against everything but Blue-Black Midrange. I felt confident—and Brad found some tech to put in too."
 

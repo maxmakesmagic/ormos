@@ -75,7 +75,7 @@ But the sheer depth that *Magic* provides as a game is unequaled. If your intent
 
 Many talented gamers fall victim to hubris in the early stages of their development, after they see that they are quicker to pick up fundamental concepts than their counterparts. This leads to overconfidence and can stunt development while more patient, harder working players eclipse them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Hubris.jpg)
+![](https://i.ormos.uk/b2/ce/b2ce80034316474f2911df73239ae7e787b71a171530c257938a76b07615b806.jpg)
 
 [Hubris](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hubris) | Art by [Seb McKinnon](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb%20McKinnon%22%5d)
 
@@ -95,7 +95,7 @@ It's funny to see the difference in reactions to certain plays while talking to 
 
 What's the big deal? It's only 2 damage.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BragosRepresentative.jpg)
+![](https://i.ormos.uk/2f/97/2f9799c21189c5a655c8419e41130bd8373ab8fc71608458c8fcb728b0b1b338.jpg)
 
 [Brago's Representative](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brago%27s+Representative) | Art by [Anthony Palumbo](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Anthony+Palumbo%22%5D)
 

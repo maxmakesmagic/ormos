@@ -54,23 +54,23 @@ render_recovery: []
 ---
 **Who would you most like to see elected to the Magic Hall of Fame this year?**
 
-![](http://media.wizards.com/2014/events/gpbos14/Craig_WescoeQQ.jpg)
+![](https://i.ormos.uk/5e/13/5e1316d055435c0db15a09d9326e38f8c05f8799e7515496a818a786d31ca502.jpg)
 
 ***Craig Wescoe, Pro Tour Dragon's Maze Champion**: Paul Rietzl, because I think he embodies the qualities that make a Hall of Famer beyond play skill.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Joel_LarssonQQ.jpg)
+![](https://i.ormos.uk/c1/66/c166066eaf293f59ab1663e92fc10796e63a25fe63643257ddee50bf63d9a399.jpg)
 
 ***Joel Larsson, Pro Tour Gatecrash Finalist**: Makihito Mihara. He's incredible, but nobody knows him because he never speaks.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Stanislav_CifkaQQ.jpg)
+![](https://i.ormos.uk/84/aa/84aaff7afd8dacad27b05b05fcad2a707e9185f598469da224fb4260241ca18b.jpg)
 
 ***Stanislav Cifka, Pro Tour Return To Ravnica Champion**: Guillaume Wafo-Tapa. He's just an insane player.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Martin_JuzaQQ.jpg)
+![](https://i.ormos.uk/62/01/6201328928ac320a7f248b869b9d2f8785d6221ef33260874b77dbf5175a2ac1.jpg)
 
 ***Martin Juza, Two-Time Pro Tour Top 8'er**: Am I supposed to say me? That's not going to happen. Let's go with Marijn Lybaert, because he's my friend.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Frank_KarstenQQ.jpg)
+![](https://i.ormos.uk/cf/45/cf45369fa9379b85c62ee7844e7da6f01a961ad9a9a20f61ec2a0bd67de7658f.jpg)
 
 ***Frank Karsten, Hall of Famer**: Shouta Yasooka. I think he is the greatest player right now in terms of pure skill.* 
 

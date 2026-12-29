@@ -274,4 +274,4 @@ Probably [Heart of Kiran](https://web.archive.org/web/20180513000000/https://gat
 
 Three of the above folks gave thanks (or at least "thanks") for disseminating free tech to Matthew Foulkes. Foulkes himself couldn't play the Grand Prix because of a wedding, but he showed up in time for the Top 8 photos anyway and snuck in among the quarterfinalists:
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/gpbir18_t8_foulkes.jpg)
+![](https://i.ormos.uk/f7/b0/f7b07ff804504435b6b06fd81c46a55c239f914aaa76ed5b3d789e9098fa7a33.jpg)

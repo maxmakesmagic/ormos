@@ -65,7 +65,7 @@ Sadly, our practice Sealed pool has no such Freighters, and precious little valu
 
 Throughout the morning I'll be talking with *Magic* pros about how they would build this paltry-powered pool, but you have a leg up. I'm giving you the pool now. How would you build this? 
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_riki.jpg)  
+![](https://i.ormos.uk/c6/5e/c65ed8b50fea93825fce17d9c785e48d3779f817423ae8fcd2239838f66e4c61.jpg)\
 *Head Judge Riki Hayashi can't seem to make heads or tails of it either!* 
 
 The rares don't really draw you in too much, and the commons and uncommons want you to split. How about Green-White? It's a few cards short, but seems consistent. The [Unlicensed Disintegration](https://web.archive.org/web/20161210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) and [Whirler Virtuoso](https://web.archive.org/web/20161210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) pull you to Red, but there are not many good red cards to go around. And Black brings us two—count em', two—[Midnight Oil](https://web.archive.org/web/20161210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Oil) for sweet, sweet card advantage.

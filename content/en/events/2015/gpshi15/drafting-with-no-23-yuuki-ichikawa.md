@@ -113,7 +113,7 @@ With the third pack, Ichikawa rounded out his mana base and creature count. And 
 
  
 
-![](http://media.wizards.com/2015/events/gpshi15/Drafting-with-Yuuki-Ichikawa.jpg)  
+![](https://i.ormos.uk/d8/a4/d8a472f0fe36ed420ee3cba9225b6959f861f4789437b51731a22aa4e9c2a47f.jpg)\
 *No. 23 Yuuki Ichikawa building the mana base his 5-color draft deck.*
 
  

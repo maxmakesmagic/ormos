@@ -60,7 +60,7 @@ We begin where all things must, with Emrakul. The promised end has invaded Innis
 
 From werewolves chomping at the bit in aggressive decks to the Eldrazi slowly emerging in the big-mana decks, *Eldritch Moon* proved itself to be a format that can go big or small with equal ease, and players found success across all ends of that spectrum. As we head into the Pro Tour next week, the Limited format seems ripe for creativity.
 
-**![](http://media.wizards.com/2016/events/gpmon16/m_GP_Mont16_Open2.jpg)**
+**![](https://i.ormos.uk/ad/56/ad56576e33e6dedd411bc2d5a9fd4612973f4d4dbe58a9dac79b3375175d8efa.jpg)**
 
 * * *
 
@@ -80,7 +80,7 @@ Four players finished Day 1 with perfect 9-0 records, and three of them converte
 
 That wasn't the case in Montreal, where Philippe Gareau, Felix Tse and Jamie Madill all pulled off the feat, proving their Saturday success was no fluke.
 
-**![](http://media.wizards.com/2016/events/gpmon16/m_GP_Mont16_Undefeated1.jpg)**  
+**![](https://i.ormos.uk/a5/db/a5db50e0f9d8fd389c3f43b027e9fcd17d761d96d84a488b3d901d1563c7669d.jpg)**\
 *John Severin, Felix Tse, Philippe Gareau and Jamie Madill, the Day 1 undefeated players.*
 
 * * *
@@ -89,7 +89,7 @@ That wasn't the case in Montreal, where Philippe Gareau, Felix Tse and Jamie Mad
 
 Philippe Gareau was understandably excited when he made the Top 8 in Montreal and earned a spot on the Pro Tour. But he may not even be the most excited person in his own house about the whole ordeal.
 
-**![](http://media.wizards.com/2016/events/gpmon16/gpmontreal2016_maynardpost.png)**
+**![](https://i.ormos.uk/4c/f7/4cf74881b1db2fabfc7463117b1e96b2c2dfc0c68b4fc94b5e89c22f70276be9.png)**
 
 We can't say it better than Maynard (No. 22 in the world) so we won't try.
 
@@ -107,4 +107,4 @@ The topdeck of the weekend was waiting for Cochran, who couldn't play the [Tirel
 
 He counted his lands… and came up just one short. By the narrowest of margins Cochran defeated Demers and was crowned the champion of Grand Prix Montreal!
 
-**![](http://media.wizards.com/2016/events/gpmon16/GP_Mont16_TrophyTwitter.jpg)**
+**![](https://i.ormos.uk/51/48/514870160e3e40c4362e6262ba3bb302c6349cb40e080b87bf619c1c7f9cf612.jpg)**

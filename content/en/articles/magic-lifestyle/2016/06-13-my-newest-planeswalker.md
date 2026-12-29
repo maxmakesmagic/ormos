@@ -86,7 +86,7 @@ It's a long way from writing about magical Planeswalkers in exotic far-away loca
 
 I wouldn't have it any other way.
 
-![](http://media.wizards.com/2016/images/daily/ML20160613_Corbin-Ben.jpg)
+![](https://i.ormos.uk/5b/3a/5b3ad636c1109f13c636e9c799b98c3deb71d868a8334ec2e7864e22bfb66d4c.jpg)
 
 *My son, Ben, planeswalked his way into my world on May 6, and since then I've traded late-night drafts for late-night diapers.* 
 

@@ -1159,19 +1159,19 @@ archive_source:
 <tr id="b27-339"><td>Viscera Seer</td><td>PRM</td><td>+50</td></tr></tbody></table></div><p><small><a href="#chest-page">Back to top</a></small></p>
 <h2 id="b28">Treasure Chest Avatars</h2>
 <p id="b29">The following Treasure Chest avatars can currently be found in the Bonus Slot. Each has a Relative Drop Rate of 1, meaning that each has an absolute 1% chance to appear and they will never appear together in the same Treasure Chest.</p>
-<img src="https://media.wizards.com/2020/images/daily/420789_typ_van_sty_040.jpg" alt="Nevinyrral, Urborg Tyrant" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/420790_typ_van_sty_040.jpg" alt="Rograkh, Son of Rohgahh" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/420791_typ_van_sty_040.jpg" alt="Belbe, Corrupted Observer" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/420792_typ_van_sty_040.jpg" alt="Blim, Comedic Genius" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/420793_typ_van_sty_040.jpg" alt="Esior, Wardwing Familiar" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/420794_typ_van_sty_040.jpg" alt="Falthis, Shadowcat Familiar" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/420795_typ_van_sty_040.jpg" alt="Anara, Wolvid Familiar" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/420796_typ_van_sty_040.jpg" alt="Radiant, Serra Archangel" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/420797_typ_van_sty_040.jpg" alt="Kwain, Itinerant Meddler" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/420798_typ_van_sty_040.jpg" alt="Jeweled Lotus" width="256" height="210">
-<img src="https://media.wizards.com/2020/images/daily/znr-avatar-3.png" alt="Lotus Cobra avatar" width="1200" height="395">
-<img src="https://media.wizards.com/2020/images/daily/znr-avatar-4.png" alt="Canyon Jerboa avatar" width="1200" height="395">
-<img src="https://media.wizards.com/2020/images/daily/znr-avatar-5.png" alt="Fearless Fledgling avatar" width="1200" height="395">
+<img src="https://i.ormos.uk/c6/c7/c6c7ba86eb881347fbfb8fb245d465b86b6776f9e82a47484663b63e20f38fbc.jpg" alt="Nevinyrral, Urborg Tyrant" width="256" height="210">
+<img src="https://i.ormos.uk/1a/3b/1a3b8a3dc7c93b1ef56d18faf18091f15846dd6e57022f6efa650dfb04ce131b.jpg" alt="Rograkh, Son of Rohgahh" width="256" height="210">
+<img src="https://i.ormos.uk/d9/f0/d9f0999a14b91d4bd13efc920b6c803d6bc26374e0835006f53932301ddcee43.jpg" alt="Belbe, Corrupted Observer" width="256" height="210">
+<img src="https://i.ormos.uk/20/ba/20bace9b844d582f16789a49383d7c22b55c94ea3561eed5b9829dca7f96a489.jpg" alt="Blim, Comedic Genius" width="256" height="210">
+<img src="https://i.ormos.uk/eb/4d/eb4df10d607c63dc332f4c362eedbcca5239ffc4d197409e295e911b9374ad3a.jpg" alt="Esior, Wardwing Familiar" width="256" height="210">
+<img src="https://i.ormos.uk/25/44/254443835716b18b3fa90df415f327c1073f25efe708fa45b443094410986f59.jpg" alt="Falthis, Shadowcat Familiar" width="256" height="210">
+<img src="https://i.ormos.uk/c7/fb/c7fbcc5cf887733f08552e5a75d6e17e08f37f16127aa7b5f2bde188360ca45e.jpg" alt="Anara, Wolvid Familiar" width="256" height="210">
+<img src="https://i.ormos.uk/d1/e5/d1e5dc3a5255f7daf855b139697b867f6bc993b5bdddf1ee2a7c61e22e454ca9.jpg" alt="Radiant, Serra Archangel" width="256" height="210">
+<img src="https://i.ormos.uk/e5/32/e53277948945fa78f5be24ab70da47d8d8aacb163d5295d03325c607bc100006.jpg" alt="Kwain, Itinerant Meddler" width="256" height="210">
+<img src="https://i.ormos.uk/a1/45/a145e61f404630f023a53cbb1a67bc4cef65bc7e2e63524da47b76954555c6f8.jpg" alt="Jeweled Lotus" width="256" height="210">
+<img src="https://i.ormos.uk/1a/12/1a1212e56b2771eb011be323eade390b804ce67b768f2fa0bdf805897bd67c20.png" alt="Lotus Cobra avatar" width="1200" height="395">
+<img src="https://i.ormos.uk/04/60/046038762e70998cde027b1e9d18c6894b1dfd5d694960ae8a4dde15a63feeeb.png" alt="Canyon Jerboa avatar" width="1200" height="395">
+<img src="https://i.ormos.uk/79/37/7937d4667b778ae7ce6d6cec36d62996fd8ab5eb321e5405016035ccd7e4d521.png" alt="Fearless Fledgling avatar" width="1200" height="395">
 </div>
 <p><a href="/en/articles/treasure-chests/2020/09-14-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2020">All 2020 lists</a> · <a href="/en/articles/treasure-chests/2021/02-02-card-list">Later →</a></p>
 </div>

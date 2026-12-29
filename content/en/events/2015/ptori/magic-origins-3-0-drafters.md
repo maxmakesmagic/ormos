@@ -58,14 +58,14 @@ At the round's end, Lipp, Thompson, Zatlkaj, and Mowshowitz were the chosen feat
 
 Overall, everyone's quite happy about drafting the set (I mean, what else would 3-0 players say, really?), and Mowshowitz put it the best when he said, "It's a cross between a normal core set and *Modern Masters*." He continued, "There are ten color pairs with distinct archetypes, and you have to figure out which one you're in; but after that, it's 'good ol' fashion *Magic*—my favorite kind." Mowshowitz smiled that big grin of his.
 
-![](http://media.wizards.com/2015/events/ptori/zvi_draft.jpg)  
+![](https://i.ormos.uk/37/ed/37edcae00d3e4c8fbd9c38c2d5337e50a07498904557c4d6462f673f47ebc307.jpg)\
 *Hall of Famer Zvi Mowshowitz loves the blend of classic Magic and distinct archetypes in the new Limited format.*
 
 Gerry Thompson agreed with the drafting the set overall. "I actively *love* drafting this format, and I don't actively love drafting generally," he explained. Part of that has to do with the balance of colors—note that each 4–0 drafter was in a different archetype. Thompson said that even though there was a distinct color-ranking order for him (Red, White, Black, Blue, Green), the worst two colors combine to make one of the top-three best archetypes. "Neither \[Blue nor Green\] work too well with other colors, but together you can make something really good." He admitted that part of this is likely how under-drafted each color is, but part of it is how well the cards work together as a unit.
 
 Green was also Zatlkaj's his least-favorite color; he called it the most "shallow." But his results didn't bear that out. In Round 3, he was up against Shaun McLaren, who was seated next to him, and they were *both* green. McLaren even said he was basically mono-green. It is hard to call a color shallow when two 3-0 decks can be built right next to each other, both using the shallow color. Big Z admitted that there were three green drafters in his pod and they all performed well, but he reiterated, "In our testing, green was winning the least, by far." Remember kids, results-oriented thinking only gets you so far.
 
-![](http://media.wizards.com/2015/events/ptori/zatlkaj_draft.jpg)  
+![](https://i.ormos.uk/56/d8/56d87569f369032ca9e5b9cc52e58c3cf5332d6f8f98a8f9bf7d7fbdac69f704.jpg)\
 *Matej Zatlkaj certainly wasn't looking for green cards, but he did just fine despite ending up with a lot of them*.
 
 That discovery was not the only one made by Zatlkaj's team, "Team Thommo" (ironically named, as the team's namesake isn't qualified for this event). Zatlkaj said, "a little late in testing we discovered how good two-drops were; and how good cheap combat tricks were." In his 3-0 Red-Green deck, he ran two [Might of the Masses](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+the+Masses) and a [Titanic Growth](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth). "All six games they won it for me." (Yes, that meant the Slovakian went 6-0 in games as well.)
@@ -76,7 +76,7 @@ But lest you think *Magic Origins* is a second-coming of *Zendikar*, where every
 
 "Well pick one, pack one I took [Languish](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), so I kind of fell into it from there." Thompson admitted that such a big controlling deck was unfamiliar ground for him in the set, so he had to talk to teammate Michael Majors after he'd built his deck, as Majors was the proponent of the color combination in the group. "He said I mis-built by at least three cards," Thompson shrugged. But he still got the 3-0, so that's something.
 
-![](http://media.wizards.com/2015/events/ptori/thompson_draft.jpg)  
+![](https://i.ormos.uk/3e/a9/3ea9907835564eec2785cb0bfa92b64205721deade61f3438197ef6d5d8857a3.jpg)\
 *While Thompson agrees that the format is fast, it's not blistering fast, as his control deck proved this morning.*
 
 The last key to *Magic Origins* drafting came from Zvi Mowshowitz. His favorite color was white, and not just because the cards are the strongest, but because the cards don't lead to "forking," as in splitting into different archetypes. He said, "All the best black cards go in specific decks—like White-Black Enchantments, or Black-Green Sacrifice. But the good white cards go in *all* the white decks." Knowing this, the Team NYC member first-picked [Cleric of the Forward Order](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleric+of+the+Forward+Order) over two better black cards, most notably [Cruel Revival](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival). He said, "My next two picks were mediocre white cards over better black cards. Not only did I keep myself open, but I also was setting my neighbor solidly in black."

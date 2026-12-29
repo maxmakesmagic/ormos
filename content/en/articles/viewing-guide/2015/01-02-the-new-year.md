@@ -80,7 +80,7 @@ render_recovery: []
 
 Welcome to 2015! It's a new and exciting year full of a ton of *Magic* to watch. And we're wasting no time, diving right into the Grand Prix schedule!
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Denver-Black.png)
+![](https://i.ormos.uk/1e/ef/1eef71685a178fc1adef7dca96ebac57e7776ed0d6d5d3818d2b88e802fceba6.png)
 
 Denver plays host to North America's first Grand Prix of 2015. Players bring their best Standard decks to battle for the trophy, Pro Points, and the lion's share of the minimum $35,000 prize pool in the scant few weeks before Standard shifts to the new goodies found in *Fate Reforged*.
 
@@ -88,7 +88,7 @@ Coverage for this event is brought to you by ChannelFireball on [their Twitch ch
 
 You can catch all the action starting Saturday at 9:15 a.m. local time (MT)/8:15 a.m. PT/11:15 a.m. ET/4:15 p.m. GMT. The action resumes Sunday at the same times.
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 New year, new format. The StarCityGames.com Open Series begins a brand new year with a refreshed tournament structure matching *Magic* Grand Prix, revamped prizing, and a whole lot more. The year kicks off in Columbus, Ohio, where players will compete in nine rounds of Swiss on Saturday. Players in the Top 64 of Day One or 21+ match points (whichever is greater) will return on Day Two to compete in six more rounds of Swiss, before a cut to the Top 8.
 

@@ -100,7 +100,7 @@ Lightning flashed. A burst of hot rain slammed through, hissing as it struck the
 
 Lightning flashed in a long chain of bolts that traced a path across the entire arc of the heavens. It splintered into a vast architecture of antlers wreathed in fire. A roar like the crash of a hundred thunderclaps drove Naiva to her knees, where she gasped for breath. Darka also fell, barely catching himself on a hand. Only Grandmother remained upright, unbowed, grasping her staff.
 
-![Fearsome Awakening](https://media.wizards.com/2018/images/daily/cardart_FRF_Fearsome-Awakening.jpg)
+![Fearsome Awakening](https://i.ormos.uk/a8/f1/a8f1a5c89b2b32febdaaa345dbcbce9b27df6cbcdc5031ad18d1351d72f44806.jpg)
 
 [Fearsome Awakening](https://web.archive.org/web/20180718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fearsome+Awakening) | Art by: [Véronique Meignaud](https://web.archive.org/web/20180718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BV%C3%A9ronique%5D+%5BMeignaud%5D)
 
@@ -166,7 +166,7 @@ Very well. She was up to the challenge!
 
 But the thought of turning him over to Atarka grated. He wasn't wrong for pointing out that the rule of the dragonlords was harsh and uncompromising, that it made the people more like servants than proud hunters. She did not want to become one of those spineless tale-tellers who scraped and wheedled in Ayagor to try to win the favor of Atarka, as if the dragon cared anything for her mortal subjects except that they brought her meat and more meat.
 
-![Dragon Whisperer](https://media.wizards.com/2018/images/daily/cardart_DTK_Dragon-Whisperer.jpg)
+![Dragon Whisperer](https://i.ormos.uk/c1/62/c162fad0f745e06e911479c18e15b1319eb2d6a079adb75f3bb283e872753b0d.jpg)
 
 [Dragon Whisperer](https://web.archive.org/web/20180718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whisperer) | Art by: [Chris Rallis](https://web.archive.org/web/20180718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChris%5D+%5BRallis%5D)
 
@@ -222,7 +222,7 @@ Grandmother did not move, keeping herself between the dragon and Darka's kinsman
 
 Atarka raised her head and tested the air. The pungent odor of the tempest still lingered, woven in with the smell of grass, of dirt, of drying blood and old rock.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Dragonlord-Atarka.jpg)
+![](https://i.ormos.uk/e4/5d/e45d4014a2914705bfe2b70c86cd3209333c84622d08ae99c577e4dcbd9bbefd.jpg)
 
 [Dragonlord Atarka](https://web.archive.org/web/20180718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) | Art by: [Karl Kopinski](https://web.archive.org/web/20180718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Karl%20Kopinski%22%5D)
 
@@ -286,7 +286,7 @@ Dragon killers.
 
 Atarka raised her head, sinew and flesh dripping from her jaws, and fixed a hot, golden gaze upon Tae Jin. The air snapped with anticipation. He had her attention now, and that was not a good thing.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Student-of-Ojutai.jpg)
+![](https://i.ormos.uk/5a/1d/5a1db003005092c3ced9d3bf913a66f6c7602166cc8e777c9c5a734c7149abd7.jpg)
 
 [Student of Ojutai](https://web.archive.org/web/20180718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Student+of+Ojutai) | Art by: [Jason A. Engle](https://web.archive.org/web/20180718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJason%5D+%5BA.%5D+%5BEngle%5D)
 
@@ -338,7 +338,7 @@ He blasted flame in a ring around them, not to trap them—since they could easi
 
 Like their progenitors, they were belligerent and small-minded. Yet even a dragon as magnificent as himself could not defeat them alone. But he was not alone. He had subjects who sang his praises with poems that asked for no higher honor than a chance to prove themselves worthy of his regal generosity and noble perspicacity. He had armies of eager warriors and an academy packed with clever sorcerers he had taught, all seeking to challenge their skills against the mightiest of foes. He possessed the weapons of the long-dead dragon killers.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_gJpsNyBqPV.jpg)
+![](https://i.ormos.uk/c2/f9/c2f92e3a9349b2713343b1989ca07acba1f8f88cfc0d42982e4e02046f48c323.jpg)
 
 Art by: [Yongjae Choi](https://web.archive.org/web/20180718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BYongjae%5D+%5BChoi%5D)
 
@@ -380,7 +380,7 @@ The young dragon king ordered the ballistae to draw up, using the long stretch o
 
 So their bolts struck true, time and again. Rubra took a bolt to the eye. Though the shot did not kill him outright, the numbing venom seeped into his brain. He struggled away toward the barrier wall, perhaps hoping to take refuge on one of the pinnacles, but lost consciousness and fell to earth just beyond the baggage train. The rear guard raced with swords and spears to wreak havoc upon his sluggish body, shouting and dancing with glee. The young dragon king was too busy dodging the fire-breath of his cousins to reprimand his soldiers when they triumphantly bathed themselves in the dead behemoth's hot blood.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_B4eZwgpAa.jpg)
+![](https://i.ormos.uk/0a/53/0a53a7688fe4f4676fbd2acceccad360f413f06473560af0277e998edbfd534f.jpg)
 
 Art by: [Scott Murphy](https://web.archive.org/web/20180718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BScott%5D+%5BMurphy%5D)
 
@@ -418,7 +418,7 @@ A shadow darkened the canyon as Ravus dropped down from the sky.
 
 Working in concert, the sorcerers flung the disintegration spell at the dragon overhead. It hit like an invisible wave pouring through him. Ravus splintered like rock heated until it explodes. Scales hailed down in deadly discs upon his troops. Half the sorcerers were killed outright, punctured by sharp bone fragments or smashed by slabs of raining flesh.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_2vksT9Pldu.jpg)
+![](https://i.ormos.uk/ce/7c/ce7c43c33b524f425be46ff36097ad91dc1fd84cff63fb3fc56d19a21f3af94c.jpg)
 
 Art by: [Even Amundsen](https://web.archive.org/web/20180718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BEven%5D+%5BAmundsen%5D)
 
@@ -476,7 +476,7 @@ Dragons turned their gaze upon the fields and herds of the humanoid settlements.
 
 No cage can confine greed. No chains can bind envy. As they grow, they are lashed by desire and anger, and so the dragons were not sated. Their hunger did not abate.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_2OKmRYJEqx.jpg)
+![](https://i.ormos.uk/f9/8d/f98d6b4226db325ad9746fb31a0a2a1979c3cb9ef8e8df767ab82e51fe2fb638.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20180718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BAdam%5D+%5BPaquette%5D)
 
@@ -524,7 +524,7 @@ Again, he rubbed his eyes, then cautiously rose as if unsure his legs would hold
 
 Grandmother stood. "This is an ominous turn of events. Once before, a whispering voice sought to alter the events on Tarkir. To my shame, I listened. Ugin's death is partly to be blamed on me. Maybe the visions your master and the windfolk received didn't come from Ugin. But if they did, it's more important than ever that we reach Ugin's grave quickly. First, we must honor Darka for his hunting prowess in life and his unflinching acceptance of death."
 
-![](https://media.wizards.com/2018/images/daily/cardart_KTK_Ainok-Tracker.jpg)
+![](https://i.ormos.uk/90/7e/907e6380c119a13f794aefff83fab97627a877bb06df3de8eab62fc259096db9.jpg)
 
 [Ainok Tracker](https://web.archive.org/web/20180718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386472) | Art by: [Evan Shipard](https://web.archive.org/web/20180718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BEvan%5D+%5BShipard%5D)
 

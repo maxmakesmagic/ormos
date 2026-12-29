@@ -70,7 +70,7 @@ And it's far from an easy responsibility. That was the first lesson Thomas Dodd 
 
 "I grew up in an underserved community and still live there, so I wanted to create the experience that I always wished I could have locally," he explained. "Once we decided to open, there was about a six-month planning process with a 90-day buildout before we even began. We wanted to make sure things were done right and were ready for the community."
 
-![](http://media.wizards.com/2016/images/daily/ML20160222_Interior.jpg)
+![](https://i.ormos.uk/cf/a0/cfa081793a823a1bd0b3e4c2813946d7da57390b4abe4ba06f86abc854531c27.jpg)
 
 *Thomas Dodd opened Card Advantage in 2015 with nothing but a few boxes of cards and  
  the drive to provide a home for the Athens* Magic *community.*
@@ -79,7 +79,7 @@ There were certainly some growing pains along the way; after all, there is no in
 
 "I take my role as a TO very seriously, because I've learned from watching some of the best companies in the world run Grand Prix all over America," Dodd said. "My number-one goal is professionalism and providing a safe, clean, and respectful environment for the players. We take our player feedback very seriously and do our best to accommodate *Magic*'s diverse player base."
 
-![](http://media.wizards.com/2016/images/daily/ML20160222_Dodd.jpg)
+![](https://i.ormos.uk/4d/38/4d386bb24915f4ef823b4ce4bfad334c204c2004a7fb86b9703cffefeb979697.jpg)
 
 *Today, Dodd (left, pictured here with his brother, Phillip) runs dozens of* Magic *events a month for the active Athens community.*
 
@@ -93,7 +93,7 @@ The core concept of Mason-Grant's brainchild was simple: empower gamers to help 
 
 It was a novel idea, and one that took some working out. But its promise helped overcome all roadblocks, and today the program exists across every event the store hosts. Players interested in running a tournament or special event apply for the program, receive training on how to host an event, coordinate the schedule with store employees, and then host the event. A rewards program helps to draw interest, but Mason-Grant said the biggest reason he's seen players step up to the challenge is simply a desire to take a leadership role and improve their chosen community. It's a program that has allowed the average player to accomplish the same thing that led people like Dodd and Mason-Grant to open stores in the first place: provide a better gaming community.
 
-![](http://media.wizards.com/2016/images/daily/ML20160222_BKG.jpg)
+![](https://i.ormos.uk/b2/b0/b2b071a8a14b1d9fd4e208da22afaa023836bce0bd5f4f4c82116eddc8f2c492.jpg)
 
 *Black Knight Games in Hamilton, Ontario.*
 

@@ -92,7 +92,7 @@ Play Design isn't the adversary of competitive *Magic* players. They don't strug
 
 Instead, Play Design simply ensures that all possible metagames that could arise from each new set are fun and balanced. Well, "simply" may not be the best word for it. This task is incredibly complicated and challenging, but at least it's possible. And Play Design has more than a couple tricks up its collective sleeves when it comes to this work.
 
-![](https://media.wizards.com/2019/images/daily/cardart_MH1_Collected-Conjuring.jpg)
+![](https://i.ormos.uk/fa/c5/fac5193aae346f8dcd1955ca12137c8f7418dc488e14b9a663611b853c9b569c.jpg)
 
 [Collected Conjuring](https://web.archive.org/web/20190607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Conjuring) | Art by: [Steve Argyle](https://web.archive.org/web/20190607000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steve%20Argyle%22%5D)
 

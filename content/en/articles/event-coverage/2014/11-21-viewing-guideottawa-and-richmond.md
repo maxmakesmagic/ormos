@@ -87,19 +87,19 @@ We are less than two weeks away from a very big week of *Magic* coverage. Have y
 
 Get ready for five days of the year's best *Magic* players battling for national pride, big prizes, and *Magic*'s greatest title!
 
-![](http://media.wizards.com/2014/images/daily/graphic-MTG-WorldsWeek.png)
+![](https://i.ormos.uk/c6/33/c633f619f475052bb71c2943bea314cb81c1643ca3f091ce79ccfe726b196d2a.png)
 
 Coverage of 2014 Worlds Week starts on Tuesday, December 2, at 9 a.m. local time/12 a.m. PT/3 a.m. ET/8 a.m. GMT with the first day of the 2014 World Championship. Day Two continues at the same stream start times on December 3, and the Top 4 will be played out on Sunday, December 7.
 
 Meanwhile, the 2014 World *Magic* Cup kicks off on Friday, December 5, at 10 a.m. local time/1 a.m. PT/4 a.m. ET/9 a.m. GMT with Day One, featuring all 72 countries facing off to make it into the second day of competition. Day Two starts at the same times on Saturday, December 6, and the World *Magic* Cup Top 8 matches begin on December 7 at 9 a.m. local time/12 a.m. PT/3 a.m. ET/8 a.m. GMT.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Ottawa-Black%202.png)
+![](https://i.ormos.uk/76/a1/76a1ad6f4eef069dc6579945923efc662c2680e74375f2a5c8da292ccbccb745.png)
 
 *Khans of Tarkir* Limited returns to the spotlight this weekend in Canada's capital, as players from all over the world converge in Ottawa for two days to show off what they know about the set's Sealed Deck and Booster Draft formats.
 
 Join Marshall Sutcliffe, Hall of Famer Ben Stark, Brian David-Marshall, Rashad Miller, and Rusty Kubis for two days of live video coverage from GP Ottawa. Coverage begins at 2 p.m. local time (ET)/11 a.m. PT/7 p.m. GMT on Saturday, and resumes at 9 a.m. local time (ET)/6 a.m. PT/2 p.m. GMT on Sunday.
 
-![](http://media.wizards.com/2014/images/daily/vg20140926_openseries.jpg)
+![](https://i.ormos.uk/2f/dd/2fdd6a5d16be1d67b66cb6c8b3e59b5dd5a63967f300c45ef173b0d028617b14.jpg)
 
 The [StarCityGames.com](http://www.starcitygames.com/) Open Series heads to Richmond, Virginia, this weekend for plenty of Standard and Legacy action. Join hosts Matthias Hunt and Cedric Phillips as they bring you live coverage from both Open Series tournaments on Saturday and Sunday.
 

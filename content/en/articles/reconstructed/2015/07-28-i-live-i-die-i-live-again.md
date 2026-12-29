@@ -78,7 +78,7 @@ Life. And Death. And more life.
 
 Such is the path of a necromancer.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_LilianaDefiantNecromancer.jpg)
+![](https://i.ormos.uk/53/25/5325df083a146a3bd62fa641384135f6e3341155a4c982eeccae8f4eec3118d8.jpg)
 
 [Liliana, Defiant Necromancer](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Defiant+Necromancer) | Art by [Karla Ortiz](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla%20Ortiz%22%5d)
 

@@ -69,7 +69,7 @@ Probably a great deck but far from being a breaking story.
 
 Unsurprisingly, Shota Yasooka is running Grixis Control but he has minor updates to his Pro Tour winning list. For example, an undisclosed number of [Void Shatter](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Shatter) has made way for [Scatter to the Winds](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+to+the+Winds). He has professed that it wouldn't hurt to have one or two more win conditions in his deck.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_Yukuhiro1.jpg)  
+![](https://i.ormos.uk/ef/a0/efa073ce70612e7888a71881c7cc2ba6075997d6923ce6a59485a870505c3601.jpg)\
 *Ken Yukuhiro*
 
 That leaves us with Pro Tour *Eldritch Moon* Top 8 competitor Ken Yukuhiro, who is here in Kuala Lumpur with yet another design of his own. Yukuhiro is an amazing deck-builder with a reputation for conjuring excellent brews as well as the courage to experiment when others shy away from innovation.
@@ -112,7 +112,7 @@ Really?
 
 While [Tireless Tracker](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker)s are missing entirely, Yukuhiro maintains that it is probably better to entirely blank an opponent's "small removal", such as [Galvanic Bombardment](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Bombardment) and [Harnessed Lightning](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning). In addition, while the deck has the ability to grind it out in long games, what it really wants to do is to quickly close them instead and Nissa will do a great job in achieving that, along with the full playset of [Grim Flayer](https://web.archive.org/web/20161022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer)s in the sideboard.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_Yukuhiro2.jpg)
+![](https://i.ormos.uk/dd/b4/ddb4ef7611896f6782b809149b64d721c5bffb6aa3c82f76beb6cfda552541e4.jpg)
 
 As we speak, Yukuhiro is 5-0 and getting ready to engage in Round 6. I think it's safe to say that we'll be seeing more of him and his Sultai Control deck tomorrow!
 

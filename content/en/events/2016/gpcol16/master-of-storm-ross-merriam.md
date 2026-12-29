@@ -65,7 +65,7 @@ Decks get better and worse, but a slight format shift is rarely reason enough to
 
 Ross Merriam knows his way around Legacy Storm. Last year, Merriam Top 4ed two separate Star City Games Legacy Opens playing Storm and there wasn't much that could convince him to play anything else this weekend. Merriam knows the deck and understands how to win with it.
 
-![](http://media.wizards.com/2016/events/gpcol16/gpcol16_storm_merriam.jpg)  
+![](https://i.ormos.uk/06/ac/06acad5360cb40332b7aeb587ca94d06d7f3c26652231069187da7d8e8aebe91.jpg)\
 *Ross Merriam*
 
 Why is Storm a powerful strategy? What are the best and worst matchups for Storm? How has the deck changed in the last year? I sat down with Ross Merriam to learn all about a classic Legacy combo deck with someone that knows their way around a ritual.

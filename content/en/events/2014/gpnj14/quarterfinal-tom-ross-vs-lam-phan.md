@@ -60,7 +60,7 @@ Lam Phan earned his first Grand Prix Top 8 almost a decade ago at Grand Prix Phi
 
 Of course, Ross had lands of his own. The [Wasteland](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)s Phan played beside it all would need to be ready.
 
-![](http://media.wizards.com/2015/events/gpnj14/qf_phan.jpg)
+![](https://i.ormos.uk/cd/f0/cdf08a470924fc70a3c40d2c5a802057e4e7c0fb13355a7030a0a4e14b6b3814.jpg)
 
 **The Games**
 
@@ -74,7 +74,7 @@ The second game was paced more favorably for Ross. Despite Ross’s best effort 
 
 The final game of their match started with Ross taking a mulligan and keeping a hand without any creatures to infect with. When Phan cast a third turn [Standstill](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill), Ross used [Crop Rotation](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crop+Rotation) in response to grab [Inkmoth Nexus](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus). Using his own [Wasteland](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) against Phan’s tapped on to protect it, [Inkmoth Nexus](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) began to chip away as Phan passed back turn after turn behind the blue enchantment.
 
-![](http://media.wizards.com/2015/events/gpnj14/qf_ross.jpg)
+![](https://i.ormos.uk/8c/9b/8c9b8d08f8d84343b527da89cb0d7e60b25c6387dde653a72d35086fbd2a3fe1.jpg)
 
 Finally, Phan broke his own [Standstill](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) at the end of Ross’s turn to try and kill the Nexus with [Lightning Bolt](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) but [Invigorate](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorate) beefed it up for Ross, who was overloaded with cards in hand. [Noble Hierarch](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) pumped the Nexus next turn to put Phan at eight poison counters. Ross extended his position with a [Blighted Agent](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent). Again Phan tried to kill the Nexus with [Lightning Bolt](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) but again [Invigorate](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorate) saved it.
 

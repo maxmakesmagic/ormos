@@ -73,13 +73,13 @@ Now that you know a bit about me, please allow me to introduce the teams.
 
 **Erik Lauer (Lead)**
 
-![](http://media.wizards.com/2015/images/daily/MM20150504_devigner_lauer.png)
+![](https://i.ormos.uk/cc/a4/cca4e35e8ac2617da42797ce4b645f2a3f261dafab9a84858b82195a5e44e371.png)
 
 Erik is the head developer in *Magic* R&D. Where the design team has Mark Rosewater, we have Erik Lauer. He oversees the development of each set as well as having led many sets himself, including *Innistrad, Return to Ravnica, Theros, Khans of Tarkir,* the upcoming *Battle for Zendikar*, and the original *Modern Masters.* Because much of the unique challenge associated with the design of a product like *Modern Masters 2015 Edition* is centered around building a Limited environment that feels right and plays well. Erik is exceptional when it comes to doing those things—it made sense for him to lead this design team.
 
 **Ken Nagle**
 
-**![](http://media.wizards.com/2015/images/daily/MM20150504_devigner_nagle.png)**
+**![](https://i.ormos.uk/04/9a/049a6733c9ce81877aa01b12e2cfef423b8ad35194227bb80e8ac873ac9cdb8c.png)**
 
 Ken is a senior designer in *Magic* R&D, most recently leading *Return to Ravnica, Born of the Gods,* and *Fate Reforged.* Ken was our design muscle on the team. Because of the natures of the two jobs and all the work associated with them, designers and developers tend to have different ideas and perspectives when it comes to making *Magic* sets. With myself and Erik coming from the development team, it was crucial to have Ken there with his wealth of design team experience, bringing different perspectives and ideas than what might come more readily to us.
 
@@ -89,7 +89,7 @@ Ken is a senior designer in *Magic* R&D, most recently leading *Return to Ravnic
 
 **Tom LaPille (Lead)**
 
-**![](http://media.wizards.com/2015/images/daily/Feature20150504_TomLaPille.jpg)**
+**![](https://i.ormos.uk/6c/90/6c9032032dedc7de7bcee53274f60468beab3abaef32832c83dc6a904e599374.jpg)**
 
 Tom was a senior developer in *Magic* R&D and has since moved to another game design job with a different company. In his time at Wizards, Tom led the development of many sets including *Magic 2012,* *Dark Ascension, Born of the Gods, Dragons of Tarkir* (co-lead), and this set. Tom was also an early pioneer in the advancement of Cube design, which meant he had plenty of experience working on Draft formats outside the norm and was a great fit to lead this team.
 
@@ -99,7 +99,7 @@ Max was a digital game designer in *Magic* R&D and, like Tom, has also moved on 
 
 **Adam Prosak**
 
-**![](http://media.wizards.com/2015/images/daily/Feature20150504_AdamProsak.jpg)**
+**![](https://i.ormos.uk/99/df/99dfd9ddb24bab4332c22a6f2ebd825f1240f528c32efe69941bfb63690c21aa.jpg)**
 
 Adam is a developer in *Magic* R&D and former writer of Daily Decks on this website. Adam was the lead designer of *Tempest Remastered*, and was on the development teams for *Vintage Masters*, *Khans of Tarkir,* and this set. Adam joined the team after Max left, to help us close out development, and was a valuable fresh perspective.
 
@@ -125,7 +125,7 @@ Once most elements of the set had been nailed down, I made it my mission to find
 
 In modern Limited development, we like to have some rares and uncommons that have strong synergy with what a specific color pair is trying to accomplish. This helps give people more direction during a draft. For instance, the black-green archetype in this set is all about making tokens and sacrificing them for value. For most of development, the rare black card we had in the set for that archetype was this guy:
 
-![](http://media.wizards.com/2015/images/daily/PhyrexianPlaguelord_RedX.png)
+![](https://i.ormos.uk/13/ff/13ff05cd3163bc737fbbc57f74b136b658c98b8238057e98752b127566810b77.png)
 
 As it turns out, having your big payoff be killing all of your opponent's creatures for the rest of the game was pretty obnoxious to play against. And honestly, it wasn't even that fun to do more than once. We tried a few alternatives but they all had problems of their own. So we kept coming back to the Plaguelord. During development the black-green deck was one of my favorites to draft, and so I ended up on the right side of quite a few Plaguelords. That made me all the more motivated to find a replacement when I saw the expressions on my opponents' face, match after match; when they had to face down the card. Eventually, thankfully, my search led me to this card:
 

@@ -85,7 +85,7 @@ Takimura's [Unlicensed Disintegration](https://web.archive.org/web/2018060300000
 
 Takimura used Karn to crew [Heart of Kiran](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), and from there he picked apart the Scroungers on Carvalho's side while attacking in the air. Carvalho couldn't keep creatures alive, and Takimura turned the table to take the first game.
 
-![](http://media.wizards.com/2018/events/ptdom/takimura_qf.jpg)  
+![](https://i.ormos.uk/eb/1d/eb1d198359a220f8269aa13bd2b38d10c2145629619df362cf018001713afcc4.jpg)\
 *Team Kusemono's Kazuyuki Takimura seems well-dressed for a red-black showdown.*
 
 For the second game, Carvalho again had [Scrapheap Scrounger](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) on the second turn—but this time followed it up with [Goblin Chainwhirler](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) on the third. Takimura used [Pia Nalaar](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) to slow the damage down a turn, looking for answers to the rising threats.
@@ -96,7 +96,7 @@ Carvalho wasn't having it and cast Rekinding Phoenix to force Takimura into find
 
 "You're at 5 life?" Carvalho asked. Takimura nodded before the next attack—with [Abrade](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) to boot—ended the game not five minutes after it started.
 
-![](http://media.wizards.com/2018/events/ptdom/carvalho_qf.jpg)  
+![](https://i.ormos.uk/12/de/12dedfb3715e7122be015f9f16ffae18d4d782bcad0589f540293eb166650565.jpg)\
 *Márcio Carvalho moves to block during quarterfinal action.*
 
 With the score even, Carvalho and Takimura went to their sideboards before the third game. This time Takimura had the second turn [Scrapheap Scrounger](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) to attack early, and Carvalho had a [Pia Nalaar](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) to slow it down. Such is the tit for tat exchanges between red-black decks.  
@@ -117,7 +117,7 @@ Carvalho played first again, and Takimura started with a mulligan. Second turn [
 
 Takimura tried [Hazoret the Fervent](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent), but with [Soul-Scar Mage](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage) out a [Chandra's Defeat](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Defeat) from Carvalho cleared that threat. Takimura's [Rekindling Phoenix](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix) met a delay from [Unlicensed Disintegration](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) as Carvalho added [Kari Zev, Skyship Raider](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider) to his full battlefield.
 
-![](http://media.wizards.com/2018/events/ptdom/carvalhobattlefield.jpg)  
+![](https://i.ormos.uk/83/bf/83bfa0ef0cfc7cc8ee9c373be07e1649a5c487d3f8b41f1cdd2a2a8a8dcc72b4.jpg)\
 *The two red-black decks filled the battlefield as quickly as they could clear it.*
 
 Takimura's [Cut // Ribbons](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cut+%2F%2F+Ribbons) on [Pia Nalaar](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) was enough to hold Carvalho back—though the [Rekindling Phoenix](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix) continued Carvalho's creature march. They passed back and forth, neither in a position to attack, until Carvalho had a second [Goblin Chainwhirler](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) and the -1/-1 counters it gave creatures thanks to [Soul-Scar Mage](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage).
@@ -126,7 +126,7 @@ Takimura's defensive options diminished, and Carvalho struck in with his fleet: 
 
 Márcio Carvalho defeated Kazuyuki Takimura, three games to two.
 
-![](http://media.wizards.com/2018/events/ptdom/carvalhohandshake.jpg)  
+![](https://i.ormos.uk/1d/44/1d44184b28345913a4a50ae19fc621b51fcb82037e0587bfc01ed27fe3188110.jpg)\
 *After a deciding game five and a handshake, Márcio Carvalho (right) looked upward and onward.*
 
 <section class="archive-deck" data-deck id="mrcio_carvalhored-black_aggro">

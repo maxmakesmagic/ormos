@@ -64,7 +64,7 @@ However, you're not limited to green. According to No. 17 Ranked Player Paul Rie
 
 When the consistently fast heroic decks are not something you need to fear as often, a [Nessian Asp](https://web.archive.org/web/20131201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) or a [Keepsake Gorgon](https://web.archive.org/web/20131201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keepsake+Gorgon) can do a lot more damage.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/rietzl_gptoronto.jpg)
+![](https://i.ormos.uk/58/26/5826cb3ff45b91c239ad33e441061f06fb7d8e78bff82e0004decb45a2df13e6.jpg)
 
 *No. 17 Ranked Player Paul Rietzl is an advocate for playing any creatures with monstrosity that you can in Sealed Pack, as their size can quickly dominate a game.*
 

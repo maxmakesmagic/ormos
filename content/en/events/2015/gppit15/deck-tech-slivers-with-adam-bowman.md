@@ -79,7 +79,7 @@ That flexibility was on full display in a late Day 1 match against an Abzan Comp
 
 Not exactly what you'd expect from an [Æther Vial](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) deck.
 
-**![](http://media.wizards.com/2015/events/gppit15/gppit15_dt_bowman-01.jpg)**  
+**![](https://i.ormos.uk/15/0b/150bf2a0d46dbc6809177192783b25ae122e4a780415db6247d072bed2911e24.jpg)**\
 *Adam Bowman's Slivers served him well in Pittsburgh, sending him into Day 2 with just a single loss.*
 
 Even the deck's land form a seamless package. [Sliver Hive](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Hive) and [Cavern of Souls](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) allow the deck to cast its Slivers regardless of color, while [Mutavault](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) provides a much-needed attacker.
@@ -92,7 +92,7 @@ It may not be the most abstractly powerful deck in Modern — combo still gives 
 
 “I just love this deck,” he said. “I've been playing it for months and just working on the matchups one at a time. I think it's pretty well-positioned in Modern right now.”
 
-![](http://media.wizards.com/2015/events/gppit15/gppit15_dt_bowman-02.jpg)
+![](https://i.ormos.uk/bf/50/bf50274183560dcd32d5a72b6d8e71c601595a76590901b07a49e27017e65c04.jpg)
 
 <section class="archive-deck" data-deck id="adam_bowman__slivers">
 <h2>Adam Bowman — Slivers</h2>

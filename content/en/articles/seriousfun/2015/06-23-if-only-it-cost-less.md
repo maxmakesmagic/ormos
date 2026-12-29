@@ -99,7 +99,7 @@ The big difference with the cost is the ability. Adding a single mana to the cos
 
 When looking at cards like Flameshadow Conjuring, it is easy to forget the hasty part of things when looking at everything else the card can do. In a way, Flameshadow Conjuring now gives all your creatures haste.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_gg7lojtkmg.png)
+![](https://i.ormos.uk/f2/e1/f2e19b99351506f7ad50429faa95cd1e90be19ffd58a73f6ffedcefe08c55b8c.png)
 
 Flameshadow Conjuring | Art by [Seb McKinnon](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Seb+McKinnon%22%5D)
 

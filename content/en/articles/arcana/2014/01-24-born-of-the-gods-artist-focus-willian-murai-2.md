@@ -78,7 +78,7 @@ First up, we have his depiction of an enchanted commander of the Akroan army. He
 
   
 
-![](http://media.wizards.com/images/magic/daily/arcana/bqrtkrcjrt_arc1415_aoc.jpg) 
+![](https://i.ormos.uk/cc/89/cc891ece6cb82742558e3ab64f3e7b9aba8b16b8c4859b3a2fe4aab7029b99e2.jpg)
 
 Archetype of Courage | Art by [Willian Murai](https://web.archive.org/web/20140124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22willian%20murai%22])
 
@@ -88,7 +88,7 @@ For Divination, he depicts Cymede (Queen of the Akros) in a temple dedicated to 
 
   
 
-![](http://media.wizards.com/images/magic/daily/arcana/bqrtkrcjrt_arc1415_d.jpg) 
+![](https://i.ormos.uk/44/91/4491883edc1e5d18f1be0d6e6b0399f4049501f736aff5b219e9786459fb7b9d.jpg)
 
 Divination | Art by [Willian Murai](https://web.archive.org/web/20140124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22willian%20murai%22])
 
@@ -98,7 +98,7 @@ Here is a male warrior priest of Iraos, who is the god of combat and victory.
 
   
 
-![](http://media.wizards.com/images/magic/daily/arcana/bqrtkrcjrt_arc1415_hoi.jpg) 
+![](https://i.ormos.uk/4f/6c/4f6cbaca0157e841379fd600dfd6c5fc2846329daf0254a24e43821e7cd9f4ff.jpg)
 
 Hero of Iroas | Art by [Willian Murai](https://web.archive.org/web/20140124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22willian%20murai%22])
 
@@ -108,12 +108,12 @@ And lastly, he did the art for the Heroes' Podium, which depicts Anax, Cymede, a
 
   
 
-![](http://media.wizards.com/images/magic/daily/arcana/bqrtkrcjrt_arc1415_hp.jpg) 
+![](https://i.ormos.uk/76/2a/762a8ca012c94d6ecbbf1068588499039039e6159b140d42ea8d6608315d15cf.jpg)
 
 Heroes' Podium | Art by [Willian Murai](https://web.archive.org/web/20140124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22willian%20murai%22])
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

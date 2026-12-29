@@ -72,7 +72,7 @@ A Seat: Gabriel Fehr (Red-White Tokens)
 
 Brazil knew they faced an uphill battle here, and Captain Edel put it in stark terms: "Basically, we have one pretty good match-up, one even match-up, and one impossible match-up, so it doesn't look good. Anything can happen, of course." I asked if his team did any preparation the night before. "No, we just made sure to rest and be ready for today."
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_brazil_england.jpg)
+![](https://i.ormos.uk/9e/ba/9ebaf9f2ce4d1f1728e8c19e096c2566ac0f1a4e5a430b690bae38c2d6189c0e.jpg)
 
 *With one match-up seemingly impossible, Brazil understands the risks going into their quarterfinal match against England.* 
 
@@ -82,7 +82,7 @@ Action was fast in the C-Seat, where Francesco Giorgio answered Willy Edel's [Sy
 
 Over in A, Fabrizio Anteri had resolved an early [Ashiok, Nightmare Weaver](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) before Gabriel Fehr could establish a board presence. The first activation revealed [Goblin Rabblemaster](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster), and when Fehr spent a turn on [Hordeling Outburst](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) Anteri was free to put it into play.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_england.jpg)
+![](https://i.ormos.uk/97/81/9781984aef32678e5cc76c38a4061efa495150c964d8ebeafe6dca3f4bceb32d.jpg)
 
 *Giorgio, along with coach Rosseto, attempt to close a first game against Brazil's team captain.* 
 
@@ -108,7 +108,7 @@ In the B Seat, Saporito led off with [Heir of the Wilds](https://web.archive.org
 
 Back in A, Anteri was under pressure from [Hordeling Outburst](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst), taking damage while he answered Fehr's next few plays. On turn six he was able to cast [Drown in Sorrow](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) and leave three mana open, pulling the game in his direction.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_edel.jpg)
+![](https://i.ormos.uk/6a/4e/6a4ea1159efff7a248534404cfea08c3150f08333601a50a1de66c0ba3aa67fe.jpg)
 
 *While Edel was battling to stave off elimination, Saporito was enveloped in a rough match-up.* 
 

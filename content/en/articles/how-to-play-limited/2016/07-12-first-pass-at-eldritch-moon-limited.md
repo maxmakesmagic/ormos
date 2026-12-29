@@ -126,7 +126,7 @@ For example, this card jumped off the preview page at me:
 
 Ol' Captain Hammy has been poking around Innistrad since, well, *Innistrad*. But the thing about this card that is really important to note is that it cares a lot about Humans, and how many you have. That is a major clue left by Wizards R&D! Once we start down this path, you'll find a lot of Human-centric cards in *Eldritch Moon*.
 
-![](http://media.wizards.com/2016/images/daily/2PL20160712_GW.png)
+![](https://i.ormos.uk/22/6c/226c7c814e628f3b07ddf3b0223e50183f6c176646f9797a1cd7168945228f26.png)
 
 And that's to say nothing of the sheer number of Humans in the set. From what I can see here, Humans as a tribe are very real in this new set, and there are still the Humans in *Shadows over Innistrad* as well.
 
@@ -160,7 +160,7 @@ Besides how much I just really want to be the first person to call this "Mill Gi
 
 Cards like these make me hopeful that a self-mill deck is the real deal as well:
 
-![](http://media.wizards.com/2016/images/daily/2PL20160712_UB.png)
+![](https://i.ormos.uk/c0/d4/c0d425800be7bb742354f3e4e163e4380587f82e3d581638b4453f78ef897a1d.png)
 
 # Going Forward
 

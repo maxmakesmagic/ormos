@@ -92,19 +92,19 @@ Okay, now that we've gotten rid of the timid and weak of mind, we can continue. 
 
   
 
-![](http://media.wizards.com/images/magic/daily/arcana/822_kindercatch.jpg) 
+![](https://i.ormos.uk/00/f0/00f0d7053454500c3e061cb6a595400248a0da1d174a12a783a8ab33a9a3e5a6.jpg)
 
 Kindercatch | Art by [Terese Nielsen](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22terese+nielsen%22])
 
 That's pretty cool, right? Well, let's zoom in and take a closer look.
 
-![](http://media.wizards.com/images/magic/daily/arcana/822_kindercatch_zoomin_2.jpg) 
+![](https://i.ormos.uk/78/92/7892efdbe5fe9b0bbd12807ca22b9991dde4b417a7803aa242b7556878cf70c2.jpg)
 
   
 
 Oh, hey! A bag full of children! Creepy! However, that's not what we're here to look at. Let's try again.
 
-![](http://media.wizards.com/images/magic/daily/arcana/822_kindercatch_zoomin_1.jpg) 
+![](https://i.ormos.uk/66/68/6668b2eb57815914d684d34715364e3cdc80c0408c37499e9c157b6dbabe9280.jpg)
 
   
 

@@ -63,13 +63,13 @@ The first day of Grand Prix Santiago 2018 came and gone. While the players in Ma
 
 A total of 262 teams - 786 brave explorers - showed up at Hotel Gran Palace Convention Center. Situated in the heart of Santiago and just a five minutes walk from the La Moneda Palace (the seat of the President of Chile), it was an excellent setting for a Premier Event.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_header.jpg)
+![](https://i.ormos.uk/87/e8/87e82d08f954e729038baceadd0eb2862dd4efa3270de3e53793710f8871acc5.jpg)
 
 ## Trios On Our Watchlist
 
 As with any Latin American Grand Prix, we first seek out the most notable player in the region. It's a little game I like to call “Where's Paulo?".
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_merjamromaopv.jpg)  
+![](https://i.ormos.uk/1a/db/1adb689d9ca2a202ee041ee77c360dd2460db5396b17b542209714586cd42d53.jpg)\
 *Guilherme Merjam, Carlos Romão, and Paulo Vitor Damo da Rosa*
 
 As a pillar of the community, (1) Paulo Vitor Damo da Rosa was not only the winningest player on the entire continent but also a Pro Tour Hall of Famer and a double Pro Tour Champion. Teaming up with Carlos Romão and Guilherme Merjam, that was pretty much a winning recipe.
@@ -78,14 +78,14 @@ A World Champion himself, Romão also had 10 Grand Prix Top 8s with five wins, a
 
 Good chance! The trio finished 7-1 and remained in contention for the Top 4 tomorrow.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_pozzosalvattoberthoud.jpg)  
+![](https://i.ormos.uk/3b/48/3b485b09cb61a3552e2cd5add469bfdc812da3b633cb50f8b549deccd611114c.jpg)\
 *Sebastian Pozzo, Luis Salvatto, and Lucas Esper Berthoud*
 
 After [lightning the way in Bilbao](/en/articles/event-coverage/undated/pro-tour-rivals-of-ixalan), (3) Luis Salvatto was now a household name. Winning Pro Tour *Rivals of Ixalan* a month ago, he teamed up with [Pro Tour Aether Revolt](/en/articles/event-coverage/undated/pro-tour-aether-revolt) Champion Lucas Esper Berthoud and [2016-2017 Standard Master](/en/articles/event-coverage/undated/2016-17-standard-master-standings) Sebastian Pozzo. The three stalwarts of the community have been friendly foes for years, and they joined forces this weekend as teammates of Hareruya Latin. Their congregation resulted in the creation of one of the biggest powerhouse teams in the hall today.
 
 Sneaking into Day 2 at 6-2, they can still make it through to the playoffs if they win out tomorrow!
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_edelgennarisaporito.jpg)  
+![](https://i.ormos.uk/ef/97/ef97c562209ebba42c4f7cb06a2ef9b90783888cb257a8e5572649e96e9159c0.jpg)\
 *Willy Edel, Juliano Souza, and Thiago Saporito*
 
 Last but not least, we'd also like you to meet Pro Tour Hall of Famer Willy Edel, Juliano Souza, and Platinum Pro Thiago Saporito.
@@ -94,7 +94,7 @@ Edel might have taken a break from competitive *Magic* to focus on his business 
 
 Saporito, whose most recent achievement was winning [Grand Prix Las Vegas 2017](/en/articles/event-coverage/undated/grand-prix-las-vegas-2017-4) (Limited), was also fresh off an 11th place finish at the 2017 *Magic Online* Championship! As for Souza, he was a team member of Team Brazil at the 2012 World *Magic* Cup and a very well-respected player of the Brazilian community. That same season also saw his best Grand Prix finish, 9th on tiebreakers at Grand Prix Sao Paulo. Hopefully, he will find a breakthrough this weekend!
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_hand.jpg)
+![](https://i.ormos.uk/ac/95/ac950ece715ca44986b31d38747d659c09142bbcc124d804d4949df25dea7430.jpg)
 
 ## An Overview of *Ixalan* Block Team Sealed
 
@@ -108,7 +108,7 @@ For example, while you're not likely to get four copies of [River Heralds' Boon]
 
 Although, with the inclusion of *Rivals of Ixalan*, many players will jokingly argue that the best tribe was the Chupacabra! It is a ridiculous card!
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_chupacabra.jpg)  
+![](https://i.ormos.uk/39/2b/392bb7b8a38aa40b4ea50b138da7ad15efe8c4f8a59897fd0d5bc71135f44578.jpg)\
 [](https://web.archive.org/web/20180311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Daarken%22%5D)*[Ravenous Chupacabra](https://web.archive.org/web/20180311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Chupacabra) by Daarken*
 
 Mana fixing improved significantly, and it was now easier to splash a third color. With [Evolving Wilds](https://web.archive.org/web/20180311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), [Traveler's Amulet](https://web.archive.org/web/20180311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveler%27s+Amulet), Treasure tokens, and uncommon dual lands, a light touch for a third color to house a treasured bomb was made possible.
@@ -147,7 +147,7 @@ If both of your teammates decide to build two aggressive decks and you're a [Sai
 
 “We have a Blue-Green Merfolk deck and a White-Black Vampires deck. Instead of a Red Dinosaurs or Pirates deck, we decided to build a Blue-White Ascend deck." The deck consisted triple [Squire's Devotion](https://web.archive.org/web/20180311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squire%27s+Devotion), triple [Slippery Scoundrel](https://web.archive.org/web/20180311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Scoundrel), as well as [Snubhorn Sentry](https://web.archive.org/web/20180311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snubhorn+Sentry), Resplendent Griffon and [Secrets of the Golden City](https://web.archive.org/web/20180311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secrets+of+the+Golden+City)!
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_ascend.jpg)  
+![](https://i.ormos.uk/47/88/4788b493f1274a827ddcd78f80f44df39cf053c1f23a86ca7f006603791b873b.jpg)\
 *Pro Tour Champion Luis Salvatto's White-Blue Ascend deck.*
 
 With aggro, midrange, and control decks made viable; the environment was undoubtedly full of thrilling twists and turns!
@@ -160,21 +160,21 @@ What resonates when I hear this, is that to experience continued success in *Mag
 
 To build a winning team, it is crucial to create a suitable environment for it. Not only should a unit be provided with all the tangible things to be successful, such as awesome *Magic* cards and killer decks, but members should also aim to cultivate a culture where all team members have well-defined roles and are encouraged to communicate honestly with each other.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_team1.jpg)  
+![](https://i.ormos.uk/5a/9a/5a9af06e04a46c50955f8a6bda7489f41b19455905d2a7a8e8c9dbddfbdf83f5.jpg)\
 *Grand Prix Santiago 2017 Champion, Mauro Sasso (right), assists his teammate between shuffling time.*
 
 Leading by example. Being a good role model for others. Handling conflict in times of crisis. Working amidst time pressure. These are all issues which competitors face in this weekend's tournament. However, a problem shared is a problem solved, if everybody is in it together.
 
 Developing a sense of team spirit increases tournament experience and satisfaction, and can even improve motivation and productivity!
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_team2.jpg)  
+![](https://i.ormos.uk/f7/19/f7194d61025b0055ddbfff0e56201f1d68d2ab7e12654f4d959be5e7a437e5f9.jpg)\
 *Two-time Chile Team Captain Patricia Roman (center) supports his teammate at a crucial juncture.*
 
 Not only are the skills as mentioned earlier crucial, but trust is also another integral factor within teams. Renowned novelist Ernest Hemingway also once said that “the best way to find out if you can trust somebody is to trust them." Regardless of how long you've known each other, showing up at the tournament site together for a team tournament is a sign of commitment.
 
 It is also tricky in traditional sports for every team member to have the honor of scoring the winning goal. However, in *Magic*, teams win (or lose) together. There is no need to accept any degree of a personal loss for the team to gain. As long as you do your best, you won't have to worry about letting your beloved friends down. If you try your best to win a match, but you don't, you can still revel in the fact that your two teammates won theirs!
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_team3.jpg)  
+![](https://i.ormos.uk/9b/24/9b24804c3380b065dd5e5ff9fc493196f2be83dc0066f2c8017be481e17ece9d.jpg)\
 *"Teamwork makes the dream work."*
 
 Building a competent winning team is never an accident. It's always the by-product of excellent planning, enthusiasm, and a shared vision. This weekend, we celebrate solidarity as well as unity in diversity through *Magic*. Regardless of the eventual results, the *Magic* community had become more closely-knitted than before.
@@ -187,7 +187,7 @@ However, who was returning tomorrow at the top of the pack?
 
 Well, only one team achieved the perfect 8-0 record, and they were none other than Willy Edel, Juliano Souza, and Thiago Saporito! The trio stuck to one another, trudged on, and successfully entered Day 2 alone at the top of the standings. Since we introduced them earlier, let's just take a look at their 8-0 decklists before calling it a day!
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_d1h_80players.jpg)  
+![](https://i.ormos.uk/7a/c2/7ac288b7a9576b1765c297eb5485cdf75f88d27edb13fd817e34054d4d4e1652.jpg)\
 *The only 8-0 team at Grand Prix Santiago 2018!*
 
 <section class="archive-deck" data-deck id="willy_edels_red-white">

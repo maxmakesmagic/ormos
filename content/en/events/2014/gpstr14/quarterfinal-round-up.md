@@ -66,7 +66,7 @@ Both players were missing one color in the second game, but whereas Dagen, lacki
 
 **Oleg Plisov 2-0 Pierre Dagen** 
 
-![](http://media.wizards.com/2014/events/gpstr14/qf2.jpg)
+![](https://i.ormos.uk/6e/ce/6ece31c8f9f63b4375d9422337ef69d5c0ee5fcc0a5ff79c149840e212e51da2.jpg)
 
 *Kentarou Yamamoto (Jeskai plus green) vs. Max Pritsch (Mardu)* 
 
@@ -80,7 +80,7 @@ In the deciding game, Yamamoto unmorphed a pair of [Efreet Weaponmaster](https:/
 
 **Kentarou Yamamoto 2-1 Max Pritsch** 
 
-![](http://media.wizards.com/2014/events/gpstr14/qf3.jpg)
+![](https://i.ormos.uk/d4/37/d437ab043fd7dd70ad68ea131f9e413ef390574bc15879a5debb816079bfae19.jpg)
 
 *Tamás Nagy (Sultai) vs. Kees van Montfoort (Abzan)* 
 
@@ -92,7 +92,7 @@ Van Montfoort went off to a blisteringly fast start in the second game: [Bloodso
 
 **Tamás Nagy 2-0 Kees van Montfoort** 
 
-![](http://media.wizards.com/2014/events/gpstr14/qf4.jpg)
+![](https://i.ormos.uk/41/ef/41ef6a093b23a6f4dfc49d420dd1640fcfdfdb81141246187e0c6840b516791c.jpg)
 
 *Martin Jůza (Blue-Red with two green cards) vs. Daan Pruijt (Mardu)* 
 

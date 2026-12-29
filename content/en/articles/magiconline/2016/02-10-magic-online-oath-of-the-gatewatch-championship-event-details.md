@@ -71,9 +71,9 @@ render_recovery: []
 ---
 The *Oath of the Gatewatch* Championships are coming soon to *Magic Online*, beginning with Limited Qualifiers on Wednesday, February 17!
 
-![](http://media.wizards.com/2015/images/daily/qo6zt8dtty_EN.png)
+![](https://i.ormos.uk/cd/ca/cdca08818da072b66cfadb41ce928fb488c177da63ce3f6b2f2b8bcb0d329df2.png)
 
-![](http://media.wizards.com/2015/images/daily/D5np80NlZx.png)
+![](https://i.ormos.uk/d3/48/d348633f9a812c74b06e0bac5a5124995a72da2bf0d3167466d48633d0680f58.png)
 
 ***Oath of the Gatewatch* Championship Qualifiers**
 

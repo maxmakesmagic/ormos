@@ -78,7 +78,7 @@ If you do well at your local Game Day and finish in the Top 8 of your store, you
 
 Win the whole thing, and you'll get one of these:
 
-![](http://media.wizards.com/2015/images/daily/B6jEBKtvKL.png)
+![](https://i.ormos.uk/61/76/617698e1537ccafb4877093145efa61407e3520afcb3a454882b052839cc0b4c.png)
 
 Game Days are a blast, offering a competitive local tournament to scratch your itch to battle right after the Pro Tour takes place. So be sure to find a store near you and show your local scene what you've got to bring to battle!
 
@@ -86,7 +86,7 @@ Game Days are a blast, offering a competitive local tournament to scratch your i
 
 Also following the Pro Tour are two Grand Prix, each showcasing different formats on different continents.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Beijing-Black%202.png)
+![](https://i.ormos.uk/68/44/68446784938799c28d08355ffa5e96ef9ff4100d7ca9eb5ea8531a2be8e05186.png)
 
 The first of these is Grand Prix Beijing, featuring the *Battle for Zendikar* Team Limited formats in action. Asia's top players and *Magic* fans will get together in teams of three and tackle Team Sealed Booster Draft, where they build three decks out of twelve *Battle for Zendikar* booster packs. The Top 4 teams will be able to try out the Team Booster Draft format.
 
@@ -94,13 +94,13 @@ Each team that competes in the Grand Prix Beijing main event gets three event-ex
 
 If you're not going to be at GP Beijing, we'll have veteran reporter and Silver-status pro Chapman Sim reporting on the latest from the tournament floor, from the top teams and their strategies to the sights and sounds of the Grand Prix. Check back over the weekend for updates!
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-QuebecCity-Black%202.png)
+![](https://i.ormos.uk/a0/f2/a0f27525ebea026bb73f9e074ea0ebc8c33b9a4233156fe84a77d1c56cc04f16.png)
 
 Also going on this weekend is Grand Prix Quebec City, a Standard continuation from last weekend's Pro Tour Constructed format. What sorts of innovations and metagaming will take place in the Standard Constructed main event in Quebec, and how will players adjust to the top-performing archetypes of the Pro Tour?
 
 All players who participate in the Grand Prix Quebec City main event will receive six *Battle for Zendikar* boosters, a [Griselbrand](https://web.archive.org/web/20151023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) promo, a coupon for a discount on any on-demand event, and a sweet event-exclusive playmat featuring art from the *Battle for Zendikar* card [Veteran Warleader](https://web.archive.org/web/20151023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Warleader).
 
-![](http://media.wizards.com/2015/images/daily/GP-Quebec-2015-Mat.png)
+![](https://i.ormos.uk/de/d9/ded9aea3efbeff288423970c932e2ed97f3776705d0cf9dc1517bb30a484855a.png)
 
 Not able to make it out to Quebec City? You can tune in this weekend to our live coverage: live video reporting featuring Marshall Sutcliffe, Frank Karsten, and Kenji Egashira along with articles from showrunner Adam Styborski and coverage veteran Josh Bennett.
 
@@ -136,17 +136,17 @@ Not able to make it out to Quebec City? You can tune in this weekend to our live
 
 The line-up for the next few days of coverage across various channels is as follows...
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-QuebecCity-Black%202.png)
+![](https://i.ormos.uk/a0/f2/a0f27525ebea026bb73f9e074ea0ebc8c33b9a4233156fe84a77d1c56cc04f16.png)
 
 First up is Grand Prix Quebec City, which features the Standard follow-up from the Pro Tour. Join Marshall Sutcliffe, Frank Karsten, Kenji Egashira, Rashad Miller, RichCastle, and Matt Mendoza for two days of Standard action on the *Magic* Twitch Channel starting Saturday at 1 p.m. local time (ET)/10 a.m. PT/5 p.m. UTC. Coverage of Day Two begins on Sunday at 9 a.m. local time (ET)/6 a.m. PT/1 p.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/OP20151023_SLC.jpg)
+![](https://i.ormos.uk/a1/fa/a1fab0da3ab7e97efff8fc369b146c057f0e3023c83336bbe69f2707c6c8e966.jpg)
 
 The Super League Championship kicks off on Tuesday, featuring the eight competitors in the first of a three-wee- long Group Stage, where players will be divided into random groups after they submit Standard decklists on Monday.
 
 Who will be crowned the Super League champion? Join Randy Buehler and the rest of the Super League crowd to find out! It all starts on the [*Magic* Twitch Channel](http://www.twitch.tv/magic) Tuesday at 6 p.m. PT/9 p.m. ET/1 a.m. UTC.
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Looking for a little Legacy action before Grand Prix Seattle-Tacoma? Then check out the StarCityGames.com Open Series event taking place live in St. Louis this weekend! Join Patrick Sullivan and Cedric Phillips for two days of Legacy on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive) starting Saturday at 8:30 a.m. PT/11:30 a.m. ET/3:30 p.m. UTC. Coverage of Day Two begins at 7 a.m. PT/10 a.m. ET/2 p.m. UTC.
 

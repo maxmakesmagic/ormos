@@ -48,7 +48,7 @@ Raymond Tan of Kuala Lumpur, Malaysia, is on a roll! After reaching the top 8 of
 
 Look out Pro scene! This self-effacing (he attributes his performance to pure luck) master of both Limited and Constructed formats has set his sights on the big stage. It would be his first trip to Worlds and to the Pro Tour and he wants to make an impact.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/d1_tan.jpg)
+![](https://i.ormos.uk/d7/1e/d71ecab6c24eb8e075074903dfc7201192071101574902b11b185e56ee277383.jpg)
 
 *Raymond Tan* 
 

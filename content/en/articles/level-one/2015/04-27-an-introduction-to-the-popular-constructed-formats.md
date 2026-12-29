@@ -79,7 +79,7 @@ Up to this point in *Level One,* we've discussed both Limited and Constructed, b
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_ElvishMystic.jpg)
+![](https://i.ormos.uk/d6/99/d6999f6b809a17f2444fa89925ff1018643ba60d7808acc96019a3a525ddfdb0.jpg)
 
 [Elvish Mystic](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) | Art by [Wesley Burt](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -218,7 +218,7 @@ Historically, the Modern banned list has been adjusted about once per year, and 
 
 Despite the banned list, Modern has a card pool many times the size of Standard's. As you might expect, decks in Modern are much more powerful and can be much faster. There are many, many strategies that can win on turn four against an unprepared opponent.
 
-![](http://media.wizards.com/2015/images/daily/cardart_pathtoexile.jpg)
+![](https://i.ormos.uk/74/6c/746c4103a146b6434857be82040b83158bc5c9aa54614244de7d2731a72548e8.jpg)
 
 [Path to Exile](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) | Art by [Todd Lockwood](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd%20Lockwood%22%5d)
 

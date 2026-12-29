@@ -105,7 +105,7 @@ Just for participating, you can receive this super awesome version of Steel Leaf
 
 And if you win the whole thing, well, we have a special playmat just for you!
 
-![](https://media.wizards.com/2018/images/daily/2fTnVWjOKD.png)
+![](https://i.ormos.uk/2f/45/2f45aa7aab31db78de0627960d14b48595065bc01779a32faf77b18f86b44d67.png)
 
 # Open House
 
@@ -145,13 +145,13 @@ And, hey, Zahid looks just as terrifying in non-promo form.
 
 Last but certainly not least, we've got booster packs, booster boxes, and bundles, oh my!
 
-![](https://media.wizards.com/2018/images/daily/7BPKHqojQe.png)![](https://media.wizards.com/2018/images/daily/29n1q9z9Yy.png)![](https://media.wizards.com/2018/images/daily/rf1fpyaAvI.png)
+![](https://i.ormos.uk/f8/6a/f86a62511bbefde3e0ec3e49f55338e335906d5f8d99a9654f18d61e9c4aad0b.png)![](https://i.ormos.uk/54/8e/548e411b3d0666bd0ff576e9c2dcdb66a947deb55d7a4598002c59bc19df6fab.png)![](https://i.ormos.uk/91/a9/91a926db1146235006ddc72fd9f858385c7f3b6cc5863d53b28016564809985a.png)
 
-![](https://media.wizards.com/2018/images/daily/sgIlo5hyse.png)![](https://media.wizards.com/2018/images/daily/Jj3a1gZuyv.png)
+![](https://i.ormos.uk/71/91/71911b0a0b7e0a28965c27cff49721ef916c7b37c95ecdcce4fb751c562515bb.png)![](https://i.ormos.uk/6c/99/6c99e2006b760d800964ed249b94307a694052589958b76bf85331758a2edcfb.png)
 
-![](https://media.wizards.com/2018/images/daily/cslm3YTiLj.png)
+![](https://i.ormos.uk/70/07/7007bc63c03a0ceaa1f25b4fad7ea743222648f9fd4b1df9e0e461d9a3322daf.png)
 
-![](https://media.wizards.com/2018/images/daily/j3OpPZyGdY.png)
+![](https://i.ormos.uk/5f/0d/5f0dd67cb1dbbc9ca119c2fab9e41d643e09626199dfec0c91ef8a0b696c19fd.png)
 
 And don't forget that if you preorder a booster box now through your local game store, you can pick it up Prerelease Weekend, April 21–22! Check [here](/en/articles/feature/2018/03-21-dominaria-buy-a-box-pre-order-promotion) for more details, or check with your [local game store](https://web.archive.org/web/20180322000000/http://locator.wizards.com/).
 

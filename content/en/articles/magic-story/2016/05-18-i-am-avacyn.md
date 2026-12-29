@@ -74,7 +74,7 @@ Previous Story: [Stories and Endings](/en/articles/magic-story/2016/05-11-storie
 
 * * *
 
-![Avacyn's Judgment](http://media.wizards.com/2016/images/daily/cardart_SOI_Avacyns-Judgment.jpg)
+![Avacyn's Judgment](https://i.ormos.uk/58/ec/58ec4a7c7a9581faa5c465f7a4fde8adcad6c30ad25dc5229ac810a3a1e85f74.jpg)
 
 [Avacyn's Judgment](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Judgment) | Art by [Victor Adame Minguez](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Victor+Adame+Minguez%22%5D)
 
@@ -100,13 +100,13 @@ I call to the light, and it obeys. A cold flickering manifests in my hand, and t
 
 Something stirs up on the roof. I look up to see the skylight explode, a man crashing through it feet first. Tinted shards rain down into the cathedral. The glass bounces off my skin as the demons shield their heads.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Story-5B.jpg)
+![](https://i.ormos.uk/37/1b/371bcdba3a3714000f6ea7ce69870c3e3e7288eca30ce5cd00cec5d3c07a7cd7.jpg)
 
 Art by [Wesley Burt](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wesley%20Burt%22%5D)
 
 The man crashes onto his feet, sword in hand. He stands straight, his boots grinding glass. He is unhurt, his white hair barely ruffled.
 
-![Clue Token](http://media.wizards.com/2016/images/daily/cardart_SOI_Clue-6.jpg)
+![Clue Token](https://i.ormos.uk/7e/1a/7e1a73dc3f2cbb446988d450bbb3e062a4b999f61bf2c6d0c7335b86880602da.jpg)
 
 Clue Token | Art by [Franz Vohwinkel](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Franz%20Vohwinkel%22%5D)
 
@@ -144,7 +144,7 @@ I find myself wondering something. An angel is made of goodness—but is goodnes
 
 "I warn you, vampire," I say. "These invaders are the foulest threat on Innistrad, but you are in danger of becoming the greater evil in my sight. Begone, or I and my host will strike you down."
 
-![Always Watching](http://media.wizards.com/2016/images/daily/cardart_SOI_Always-Watching.jpg)
+![Always Watching](https://i.ormos.uk/93/be/93be980c4aa1b8380d3ecd3709433265ca722f7ab73835b1670372cb376194db.jpg)
 
 [Always Watching](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Always+Watching) | Art by [Chase Stone](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase%20Stone%22%5D)
 
@@ -300,7 +300,7 @@ When we slam to a halt, we lie in the cellar of Thraben Cathedral, a ragged hole
 
 I touch the cold stone floor, pawing for my spear, but it's missing. It must still be upstairs. Instead I touch a dark shape, a burn scar on the floor, the remains of some mighty spell. It is shaped like wings. Angel's wings.
 
-![Vault of the Archangel](http://media.wizards.com/2016/images/daily/cardart_DKA_Vault-of-the-Archangel.jpg)
+![Vault of the Archangel](https://i.ormos.uk/9a/dc/9adc66dc2957b792a0ab991947b491a84fd576b75bcee2d2df849d00e7ae6dc6.jpg)
 
 [Vault of the Archangel](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+of+the+Archangel) | Art by [John Avon](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22John%20Avon%22%5D)
 
@@ -330,7 +330,7 @@ I gather my strength. "You are my creator. You must know the way of this world. 
 
 Markov unsheathes his sword from the stone floor. His words are quiet. "But Avacyn...you can be destroyed."
 
-![Anguished Unmaking (Game Day Promo)](http://media.wizards.com/2016/images/daily/cardart_PRM_Anguished-Unmaking.jpg)
+![Anguished Unmaking (Game Day Promo)](https://i.ormos.uk/df/a5/dfa5e4df8ffe716a152702fbee1e7a8b917763d0a21adffe6fa4cac3a5c1cfbb.jpg)
 
 [Anguished Unmaking](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anguished+Unmaking) (Game Day Promo) | Art by [Viktor Titov](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Viktor%20Titov%22%5D)
 
@@ -342,27 +342,27 @@ I am Avacyn. I am to protect.
 
 * * *
 
-![Holy Justiciar](http://media.wizards.com/2016/images/daily/cardart_AVR_Holy-Justiciar.jpg)
+![Holy Justiciar](https://i.ormos.uk/15/f5/15f5be0a400393389c7c075858c6e507e328a9d8545f478bfaf3117b6ae6f030.jpg)
 
 [Holy Justiciar](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Justiciar) | Art by [David Rapoza](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22David%20Rapoza%22%5D)
 
-![Selfless Cathar](http://media.wizards.com/2016/images/daily/cardart_ISD_Selfless-Cathar.jpg)
+![Selfless Cathar](https://i.ormos.uk/b7/9b/b79b8443f0a343a6c38d5dc0f867f1d848bf8fbde49a2a0c4da462c454871bf2.jpg)
 
 [Selfless Cathar](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Cathar) | Art by [Slawomir Maniak](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir%20Maniak%22%5D)
 
-![Lunar Mystic](http://media.wizards.com/2016/images/daily/cardart_AVR_Lunar-Mystic.jpg)
+![Lunar Mystic](https://i.ormos.uk/e9/f6/e9f68a5a3309b986ab38760d193d4c72aeeaeb54f5e9358751eb3e0037c2a4ad.jpg)
 
 [Lunar Mystic](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lunar+Mystic) | Art by [Wesley Burt](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wesley%20Burt%22%5D)
 
-![Geist of Saint Traft](http://media.wizards.com/2016/images/daily/cardart_DDQ_Geist-of-Saint-Traft.jpg)
+![Geist of Saint Traft](https://i.ormos.uk/d6/cf/d6cfae179a799c6192cba89d0f064fc89553cacbefd661461ed9ad66290b5a4c.jpg)
 
 [Geist of Saint Traft](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) | Art by [Daarken](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daarken%22%5D)
 
-![Banners Raised](http://media.wizards.com/2016/images/daily/cardart_AVR_Banners_Raised.jpg)
+![Banners Raised](https://i.ormos.uk/62/81/62814169250e49a08c2de98042aa0f5282695d6cbfc610e45eabc894b62d2927.jpg)
 
 [Banners Raised](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banners+Raised) | Art by [Mike Bierek](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mike%20Bierek%22%5D)
 
-![Increasing Devotion](http://media.wizards.com/2016/images/daily/cardart_DKA_Increasing-Devotion.jpg)
+![Increasing Devotion](https://i.ormos.uk/2e/58/2e58b02b0350a844f06131022a3d9411f8e517e34c3fdce12ced193a3e70b69d.jpg)
 
 [Increasing Devotion](https://web.archive.org/web/20160518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Devotion) | Art by [Daniel Ljunggren](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daniel%20Ljunggren%22%5D)
 

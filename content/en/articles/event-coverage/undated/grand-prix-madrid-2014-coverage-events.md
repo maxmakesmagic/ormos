@@ -1109,7 +1109,7 @@ DAY ONE   [1](https://web.archive.org/web/20221006155946/https://magic.wizards
 
 DAY TWO    [10](https://web.archive.org/web/20221006155946/https://magic.wizards.com/node/313486) [11](https://web.archive.org/web/20221006155946/https://magic.wizards.com/node/313511) [12](https://web.archive.org/web/20221006155946/https://magic.wizards.com/node/313531) [13](https://web.archive.org/web/20221006155946/https://magic.wizards.com/node/313556) [14](https://web.archive.org/web/20221006155946/https://magic.wizards.com/node/313581) [15](https://web.archive.org/web/20221006155946/https://magic.wizards.com/node/313601) 
 
-[![](http://media.wizards.com/2014/events/gpmad14/gpmad14_twitter.png)](https://twitter.com/search?q=%23gpmadrid) 
+[![](https://i.ormos.uk/15/54/155400565bbcb3cb7e299e43d6f5b6d773a5084b2cd66aefad0a171c46766c0f.png)](https://twitter.com/search?q=%23gpmadrid)
 
 ## FULL COVERAGE ARCHIVE
 

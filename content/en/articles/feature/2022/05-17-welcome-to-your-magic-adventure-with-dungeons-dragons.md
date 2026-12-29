@@ -108,9 +108,9 @@ It's designed for group play with the [Commander](https://web.archive.org/web/20
 
 [Commander](https://web.archive.org/web/20220517000000/https://magic.wizards.com/en/formats/commander) is an incredibly popular way to play *Magic* that typically starts with four players, each building a deck around a legendary creature—their "commander"—and battling in a turn-based, free-for-all showdown. You might think of building a commander deck a little like building your D&D character, with your commander as your hero and the spells and creatures you choose representing all the little choices that make up that character.
 
-![CLB Commander Deck 1](https://media.wizards.com/2022/images/daily/en_01_7nweywebte.png)![CLB Commander Deck 2](https://media.wizards.com/2022/images/daily/en_02_7nweywebte.png)
+![CLB Commander Deck 1](https://i.ormos.uk/c2/94/c294b2c0bc355669ae4c569ab62f85408d6702624748b429521d8f5402947d71.png)![CLB Commander Deck 2](https://i.ormos.uk/14/fa/14fa89e39e2839f84fa19e3233c4b330535a4e1d89148711921ea116890137f0.png)
 
-![CLB Commander Deck 3](https://media.wizards.com/2022/images/daily/en_03_7nweywebte.png)![CLB Commander Deck 4](https://media.wizards.com/2022/images/daily/en_04_7nweywebte.png)
+![CLB Commander Deck 3](https://i.ormos.uk/8c/72/8c7238a74281a3e1339d162f61016f84885740e081bd26a697f36049a1ff443a.png)![CLB Commander Deck 4](https://i.ormos.uk/36/23/3623b6e3f5c58f1928c7bd3810dd6f76a51d681748964ed30b5a97114a3ee698.png)
 
 Not sure where to begin with your deck? You can jump straight into the mix with a *Commander Legends: Battle for Baldur's Gate* Commander deck that is ready to play right out of the box and includes multiple options for your commander. Even prebuilt options are packed with potential for your own customization and choices.
 
@@ -118,7 +118,7 @@ Not sure where to begin with your deck? You can jump straight into the mix with 
 
 In Draft, each player builds their deck on the fly by picking cards one at a time from fresh boosters. [Commander Draft](https://web.archive.org/web/20220517000000/https://magic.wizards.com/en/formats/commander-draft) takes this a step further, letting you pick two cards at a time to build a 60-card deck around the commander you've drafted to lead your forces.
 
-![CLB Draft Booster Display](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_draft_display.png)
+![CLB Draft Booster Display](https://i.ormos.uk/2b/36/2b367e8627abfc4c844feb8277ab620d017e4adf65e811e30994dd41cdd26a84.png)
 
 Looking to get started? One Draft Booster Display of *Commander Legends: Battle for Baldur's Gate* is enough for eight players to draft and play together. Once you get one game in, mix up the groups and play again! How everything plays out will vary game to game, especially as different decks face each other.
 

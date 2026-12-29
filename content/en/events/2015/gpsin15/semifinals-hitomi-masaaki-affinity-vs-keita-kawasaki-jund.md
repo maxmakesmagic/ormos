@@ -60,7 +60,7 @@ However, before Kawasaki could get too carried away, Masaaki added a [Steel Over
 
 **Masaaki 1 – Kawasaki 0**
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T4_Masaaki.jpg)  
+![](https://i.ormos.uk/b0/50/b05076c3d17ef67ee4342afc317163ddeb1f12772ac79d4d6b5df249c778a09c.jpg)\
 *Hitomi Masaaki got off to a slow start, but soon had the momentum needed to take game 1.*
 
 [Inquisition of Kozilek](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) from Kawasaki took a [Spellskite](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) out of Masaaki's hand, while Masaaki in turn played out a [Vault Skirge](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), a [Blinkmoth Nexus](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), and some disruption of his own, taking a [Scavenging Ooze](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) from Kawasaki's hand with a [Thoughtseize](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize).
@@ -73,7 +73,7 @@ Masaaki began the decider with a [Vault Skirge](https://web.archive.org/web/2015
 
 Kawasaki pointed an [Ancient Grudge](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) at the Ravager, who spilled its counters onto the Skirge, which in turn earned the other half of the Grudge. Kawasaki played a [Tarmogoyf](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and passed back the turn.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T4_Kawasaki.jpg)  
+![](https://i.ormos.uk/07/e1/07e15ad4a337cf821bfd276dbef738dca033792edce78cffd18c93e1151a6830.jpg)\
 *Keita Kawasaki can't hold a Grudge, because there are too many tasty targets in play.*
 
 Masaaki played a [Thoughtseize](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), but found only two land left in Kawasaki's hand. Masaaki activated a [Blinkmoth Nexus](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), and the Overseer started sharing counters with that, too. Kawasaki considered attacking back, but found his life total dwindling under the [Blinkmoth Nexus](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), and Masaaki was soon flying over for the win.

@@ -63,7 +63,7 @@ How often do you really want to just completely "greed out" in *Magic*? I'm talk
 
 Look, we know it happens. Team Massdrop West's Mark Jacobson feels your pain—in fact, he's one of you. At Pro Tour *Hour of Devastation*, Jacobson played an ambitious (to say the least) ramp deck that spouted out all types of mana, and often required double mana symbols too. It was like he was on Supermarket Sweep, trying to clean out the canned goods.
 
-![](http://media.wizards.com/2017/events/gpden17/Mark-Portrait.jpg)  
+![](https://i.ormos.uk/19/ce/19ce79374b7e2294362a696951129cad3425f7545fc8e60df23cd0049eef60cb.jpg)\
 *Mark Jacobson*
 
 But Jacobson wasn't content—no no. He said, "I *need* this other stuff. I don't care what it costs!" And so, as they say in France, "Et voilà!" Here were are at Grand Prix Denver. He's currently 5-0.
@@ -149,7 +149,7 @@ But Jacobson wasn't content—no no. He said, "I *need* this other stuff. I don'
 
 "I usually don't have the time to go deep like this. In this case I just wanted to see what a ramp deck could do. Turn-five Ulamog is still really good." He added, "Maybe my subconscious was still thinking about [Aetherworks Marvel](https://web.archive.org/web/20170819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel)..."
 
-![](http://media.wizards.com/2017/events/gpden17/The-deck.jpg)
+![](https://i.ormos.uk/10/24/102424ddb941cc00466c4d4ece6257093acb89ea5f2567ccfed38814017bcb7b.jpg)
 
 When Jacobson came across [Gift of Paradise](https://web.archive.org/web/20170819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Paradise), he realized it did two different things the ramp deck needed. Against aggressive decks it gained you precious life while ramping out the boomers, and against grinding match-ups, it allows you to splash the back half of aftermath cards like [Spring // Mind](https://web.archive.org/web/20170819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spring+%2F%2F+Mind) or even [Cut // Ribbons](https://web.archive.org/web/20170819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cut+%2F%2F+Ribbons).
 
@@ -161,7 +161,7 @@ Though the deck performed adequately at the Pro Tour, Jacobson was sure it could
 
 "It's hard because almost every single card in the deck either interacts with your opponent, or finds you more cards to interact with your opponent." Jacobson was almost frustrated at his own design.
 
-![](http://media.wizards.com/2017/events/gpden17/Mark-Fan.jpg)
+![](https://i.ormos.uk/9a/a4/9aa41d0b56c9561db60b6a2f5085c27d3516f2799216e5223e411879862c5a77.jpg)
 
 ... Apparently not frustrated enough that he didn't add [Cast Out](https://web.archive.org/web/20170819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Out) to the sideboard, changing the manabase even more. But he implored, "The [Cast Out](https://web.archive.org/web/20170819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Out) is necessary ... normally you guess what transformation will come out of the sideboard. If you guess wrong, your just sideboarded completely wrong. With [Cast Out](https://web.archive.org/web/20170819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Out), it kills anything, and if it's bad, just cycle it!"
 

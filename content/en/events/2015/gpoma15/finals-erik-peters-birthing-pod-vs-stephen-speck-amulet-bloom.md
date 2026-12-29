@@ -74,7 +74,7 @@ Falling to 14 then 12 life, Peters repeated his fetch-shockland play to pay 2 mo
 
 A third [Amulet of Vigor](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) came down, but Peters keep plodding along fine. [Birds of Paradise](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) became [Scavenging Ooze](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) as Speck drew nothing that would help him. Without any lands beyond his first two, [Gavony Township](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township) and one more attach was enough for Speck to take it to the second game.
 
-![](http://media.wizards.com/2015/events/gpoma15/finals-speck.jpg)
+![](https://i.ormos.uk/bd/8f/bd8f625ba044a93f0d9f79f33cb1f41465faafa19e306c7f2207864580c345d5.jpg)
 
 The second game was a stronger start for Speck, resolving [Amulet of Vigor](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) then [Chalice of the Void](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) for one. [Abrupt Decay](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) came out for Peters, but it was [Amulet of Vigor](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) that took the fall. That meant Speck’s own Chalice locked out part of his own combo. He did have [Summer Bloom](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom) with [Gruul Turf](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf) and [Selesnya Sanctuary](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary) on the following turn, powering out Hive Mine the turn thereafter.
 
@@ -86,7 +86,7 @@ That was the critical mistake for the match.
 
 “Thank you for not doing that,” Peters said. It was the last banter they would share.
 
-![](http://media.wizards.com/2015/events/gpoma15/finals-peters.jpg)
+![](https://i.ormos.uk/cf/66/cf6606eb4091e29a7a0e34d7c99e3957b60039bae9260f39ef73acbdaf0d8e44.jpg)
 
 Peters made his attack with [Voice of Resurgence](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) before converting it into [Reclamation Sage](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation+Sage) to destroy Speck’s enchantment. Now out of options, Speck was forced to cast [Simian Spirit Guide](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) in its [Gray Ogre](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre) mode for defense, but it was woefully undersized. Peters had [Siege Rhino](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) to easily overrun Speck’s meager resistance.
 

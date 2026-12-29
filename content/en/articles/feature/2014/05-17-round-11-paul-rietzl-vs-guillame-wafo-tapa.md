@@ -73,13 +73,13 @@ Similarities even went down to their choice of one of their colors for their dec
 
 "I agonized between [Gray Merchant of Asphodel](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) and [Reaper of the Wilds](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds)," Rietzl said, describing his first pick from *Theros* in his draft. I took the [Reap](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap)er but it's stronger, right? The next pack shipped me one too." Flashing [Pharika, God of Affliction](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%2C+God+of+Affliction)s and more in his deck promised plenty of power would appear in the match. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r11_rietzl2.jpg)
+![](https://i.ormos.uk/7a/86/7a864947f347368b3d26c3d5ab7dd67854000f7e96ed6969fb59c17ad2830229.jpg)
 
  *No. 19 Ranked Player Paul Rietzl boasts an impressive career, including a Pro Tour victory and a Top 8 at Pro Tour *Theros*...* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r11_wafotapa2.jpg)
+![](https://i.ormos.uk/4d/06/4d06ad02807a11047c8dfbad6156419d45c9f9de8ecf609b50b8563640cf012b.jpg)
 
  *...however, Guillaume Wafo-Tapa, Rietzl's Round 11 opponent, boasts a similar career, including a Top 8 finish at the same Pro Tour last October!* 
 
@@ -113,7 +113,7 @@ But the 7 to 31 life advantage for Wafo-Tapa was too much and Wafo-Tapa's Thunde
 
 [Ravenous Leucrocota](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Leucrocota) faced down [Scourge of Skola Vale](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Skola+Vale), then [Pheres-Band Thunderhoof](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Thunderhoof) from Rietzl, but Wafo-Tapa's 3/5 [Supply-Line Cranes](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supply-Line+Cranes) was something that Rietzl had no blockers for. Though [Brain Maggot](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) plucked [Boon Satyr](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) from Wafo-Tapa's hand, [Hopeful Eidolon](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) on the flying Cranes kept the race close. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r11_rietzl.jpg)
+![](https://i.ormos.uk/ee/86/ee86bc039ba08d1b980265b165869d1062babbb9d376f6e0577694bb7c142b61.jpg)
 
  *Rietzl's draft deck has some powerful threats.* 
 

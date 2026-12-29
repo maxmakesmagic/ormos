@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/FinalLastSamerai_Team.jpg)
+![](https://i.ormos.uk/78/73/78732e8f0f4de957b1940e939d2067df9729e47a0942af6b8bc95e949ff6a225.jpg)
 
 A continuation of last season's Last Samurai squad, Final Last Samurai features multiple Hall of Fame competitors from Japan alongside longtime and new-era players from the region.
 

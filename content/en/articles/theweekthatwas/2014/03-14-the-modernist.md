@@ -86,7 +86,7 @@ render_recovery: []
 ---
 It has been a couple of good weeks for twenty-four-year-old Iowan student Josh McClain. He burst onto the Top 25 Rankings [last week](https://web.archive.org/web/20140314000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/top25/20140306) courtesy of a Top 16 finish at [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia). [This week](/en/articles/feature/2014/03-13-top-25-rankings-march-13-2014), he nudged three players down a peg with his Top 8 finish at the staggeringly large [Grand Prix Richmond](/en/events/2014/gprich14/liu-shatters-the-richmond-record) as he climbed into No. 16 in the Pro Rankings. McClain is no stranger to the Grand Prix Top 8 bracket, having been there twice before—once [losing somewhat improbably to Reid Duke](/en/events/2013/gpmia13/duke-draws-blood-in-miami) before besting Duke [the next time they met in the finals](/en/events/2013/gpdet13/mcclains-pod-plays-cop-in-detroit). McClain's Grand Prix win came in Modern, as did his Pro Tour Top 16 and his most recent Top 8. In fact, all three of those finishes came playing Melira Pod—a deck that many more established players have vocally eschewed because of how hard it is to play optimally.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk10_290_player_mcclain.jpg)
+![](https://i.ormos.uk/a2/fe/a2fe3c109686579f304648730715f65001232a7eb4c8bc5a66bf00175801f90e.jpg)
 
 *Josh McClain*
 
@@ -138,7 +138,7 @@ What advice does he have for the young Josh McClain reading this article and wan
 
 ### February Player of the Month (#[MTGPoM](https://twitter.com/search?q=mtgpom))
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk10_290_player_mclaren.jpg)
+![](https://i.ormos.uk/33/b2/33b250df7a944660e3cbd4d6c11981fb8e71d73c4b35a6409467f6bf1be09516.jpg)
 
 *Shaun McLaren, February Player of the Month*
 

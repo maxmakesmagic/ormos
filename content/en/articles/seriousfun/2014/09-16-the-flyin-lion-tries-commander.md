@@ -83,7 +83,7 @@ Describing this game by jumping right to the game play...just doesn't do it just
 
 It was Sunday afternoon at [Grand Prix Boston](/en/articles/event-coverage/undated/grand-prix-boston-worcester-2014-coverage-events). Our group of gamers enjoyed a morning, and now afternoon, of casual games before everyone headed home. Andrew, Adam, and I had just finished a game and drafted Becca in to make up a foursome for a promising Commander game. The four of us had spent a good portion of the Grand Prix together, with a handful of other Commander players, setting up at various side tables, out of the way of the main event, playing one game after another. I had only met my new friends in person for the first time that weekend. I'd had varying contact with each online before the weekend, but that was our first face-to-face encounter. 
 
-![](http://media.wizards.com/2014/images/daily/cardart_krondthedawnclad.jpg)
+![](https://i.ormos.uk/28/9a/289a00bfdd9241910491564eb3ffb5a3874253dc8559abb26bdd49d72b2d9918.jpg)
 
 [Krond the Dawn-Clad](https://web.archive.org/web/20140916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krond+the+Dawn-Clad) | Art by [Zoltan Boros](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zoltan+Boros%22%5D) 
 

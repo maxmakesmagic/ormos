@@ -65,7 +65,7 @@ With one Pro Tour Top 8 and five previous Grand Prix Top 8s (including one win) 
 
 When I spoke to him, however, Blohon wasn't just on track to reach this modest goal. He was in fact still undefeated and sat at the very top of the standings with a record of 10-0!
 
-![](http://media.wizards.com/2016/events/gpman16/MAN16_DTsultai.jpg)  
+![](https://i.ormos.uk/5c/d5/5cd5558fc41cc6e2dfcdda23b3f4c1f6752991dbe9a51a56fcc69df47dfa0013.jpg)\
 *Lukas Blohon*
 
 The deck that got him this far was an interesting take on the control decks based in black and green, first seen at the Pro Tour. Blohon retained [Languish](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) as well as the engine of [Dark Petition](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Petition), [Nissa's Renewal](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Renewal), and [Seasons Past](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seasons+Past). But his list also included a sizable blue component in a full set of [Jace, Vryn's Prodigy](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy), a pair of [Dragonlord Silumgar](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar)s, and a [Silumgar's Command](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Command), to make it a proper three-colored Sultai deck. How did that come about?

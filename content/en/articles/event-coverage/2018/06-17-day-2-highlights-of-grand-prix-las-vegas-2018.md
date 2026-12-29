@@ -65,29 +65,29 @@ Just ask the Harps, who are starting to make a habit of family trips to Grand Pr
 
 Families playing *Magic* together is a heartwarming testament to the game’s longevity, and if the Harps are any indication it’s a trend that’s only going to continue.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gp_vegas18_harps.JPG)
+![](https://i.ormos.uk/6a/b5/6ab5836aa9330199a5fab2f0b176fb631e28330e4e28b632eba3db3d84aa8f33.jpg)
 
 # Rosewater opens up at Anniversary Panel
 
 Perhaps more than any other event on the schedule, Grand Prix Las Vegas is a true *Magic* convention, not just a tournament. That was underscored with a superb panel of Wizards of the Coast leaders on Saturday afternoon, as they explained some of their favorite parts about the last 25 years of *Magic,* looked ahead to the next 25 and took audience questions.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gp_vegas18_maropanel.JPG)  
+![](https://i.ormos.uk/12/58/1258b26b1bd73ab6c811913608a8f99310f2e6b4312c7c2ddc4a50b61edaa5b7.jpg)\
 *Lead Designer Mark Rosewater was undoubtedly one of the highlights of the 25th anniversary panel Wizards of the Coast hosted Saturday at GP Vegas.*
 
 Among the more interesting tidbits of the panel included some perspective on recent developments in the game – Senior Design Director Aaron Forsythe highlighted how R&D now better understands how to design and develop cards aimed at the many diverse audiences that enjoy *Magic* – and senior editor Matt Tabak predicted that *Magic* is open to crossover opportunities, especially continuing the popular crossover events with other Wizards products like Dungeons and Dragons. But the prediction that drew the most applause was that 25 years from now, *Magic* players will still be interacting face-to-face as they play the game.
 
 Of course, what is a Wizards of the Coast panel without booster packs to throw out?
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gp_vegas18_throw1.JPG)  
+![](https://i.ormos.uk/56/9f/569f09024f83300e4eb3584fe9ea4ee6d46b2e7a3ccfd62bcd48bd205e534283.jpg)\
 *Designer Ethan Fleischer had a lot of fun tossing *Dominaria* booster packs into the excited crowd at the GP Vegas panel.*
 
 But nothing could top the excitement as Tabak revealed a deckbox filled with one very item to give one of the guests after she shared a touching story of playing *Magic* with her mother growing up.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gp_vegas18_booster3.jpg)
+![](https://i.ormos.uk/d2/c4/d2c4110a4fcfb94b1b4e52b2878992cb0d2ba576f442bd7b969115902691fd54.jpg)
 
 A sealed *Unlimited* booster pack. The crowd went wild as the deckbox was opened, and it was definitely one of the highlights of the day.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gp_vegas18_booster5.jpg)
+![](https://i.ormos.uk/c1/d5/c1d512ab423ca2e6577430c478d6d059d88b97ed2d8760d17196124c0fbe19f7.jpg)
 
 # Modern Continues to Evolve – and Thopter-Sword Makes a Run
 
@@ -194,4 +194,4 @@ You can up that record to 36-6 after his third consecutive Modern Grand Prix Top
 
 Congrats to Matt Nass, the winner of the Modern Grand Prix Las Vegas!
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gp_vegas18_trophy.jpg)
+![](https://i.ormos.uk/8a/46/8a467693a132f29b87945e13773a8915dd2f8d550a68f43f8ce585a42eeb59cc.jpg)

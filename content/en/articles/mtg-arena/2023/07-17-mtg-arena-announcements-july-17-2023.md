@@ -73,7 +73,7 @@ render_recovery: []
 
 ## Tomorrow: Historic Anthology 7 and Explorer Anthology 3
 
-![](https://media.wizards.com/2023/images/daily/haswesw5xifa.jpg) 
+![](https://i.ormos.uk/08/f9/08f9b7bb1b2a766ff2b115e75d6d2e118bdecd814d9d87daa7591d4a0793a11f.jpg)
 
 Tuesday, July 18—that's tomorrow!—50 new-to-*MTG Arena* cards arrive to expand the Explorer and Historic formats. Start making plans for new deck possibilities by checking out the [Historic Anthology 7 Card Image Gallery](/en/articles/card-image-gallery/2023/06-30-historic-anthology-7-comes-to-mtg-arena) and the [Explorer Anthology 3 Card Image Galleries](/en/articles/card-image-gallery/2023/06-30-explorer-anthology-3-arrives-on-mtg-arena), and then pick up yours tomorrow.
 
@@ -105,13 +105,13 @@ Both events bring with them gold and pack prizes. You can win *The Lord of the R
 
 ## 2023 Rotation and Renewal Is Coming
 
-![Graphical representation of sets that will be rotating in Standard and Alchemy](https://media.wizards.com/2023/images/daily/67ljephudutr.jpg) 
+![Graphical representation of sets that will be rotating in Standard and Alchemy](https://i.ormos.uk/71/bf/71bf06100128ca7c60c2344ee86bff0094223ce85719146bfd13ff29ac16c99e.jpg)
 
 It's hard to believe, but we're already closing in on the 2023 Standard rotation and Renewal in *MTG Arena*, and this year introduces changes to how rotation will work going forward. Check out the [Renewal for *MTG Arena*'s 2023 Standard Rotation article](/en/articles/mtg-arena/2023/07-17-renewal-for-mtg-arenas-2023-standard-rotation) for complete details on what to expect as we near September, the release of *Wilds of Eldraine*, and rotation for Standard and Alchemy.
 
 ## Special *Kamigawa: Neon Dynasty* Premier Draft Happening Now!
 
-![](https://media.wizards.com/2023/images/daily/t4ugemospoyl.jpg) 
+![](https://i.ormos.uk/36/c2/36c2383d9f72338c0080f7f63df40a9a123574d30cc99db675a3c19a0bc82c86.jpg)
 
 In case you missed it, there's a *Kamigawa: Neon Dynasty* Premier Draft going on right now until July 24. Relive the excitement of drafting one of *Magic*'s most popular sets, add cards to your collection, and win gem and pack rewards!
 
@@ -184,11 +184,11 @@ The June 2023 Ranked Season begins June 30 at 12:05 p.m. PT and ends on July 31 
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 
-![Shadow Summoning card style card style](https://media.wizards.com/2023/images/daily/cardstyle_84918_ShadowSummoning.png) 
+![Shadow Summoning card style card style](https://i.ormos.uk/97/4a/974a4378a628be8112117857a82e9552adee80d1b7bc54ae81e4b598d04d1fec.png)
 
  
 
-![Press the Enemy card style](https://media.wizards.com/2023/images/daily/cardstyle_84757_PressTheEnemy.png) 
+![Press the Enemy card style](https://i.ormos.uk/78/e5/78e5671a6fc8ec1ebb7b7bbbddae524a707ee9bf7964829ccab98d85efd0feea.png)
 
 * * *
 

@@ -93,7 +93,7 @@ The second is if you fear a certain reaction from your opponent. In particular, 
 
 Let's go over some examples of such situations, and the categories of spells for which proper timing is particularly valuable.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Gideons-Phalanx.jpg)
+![](https://i.ormos.uk/46/12/46122c649b52391e6cab56455f6e6ce913f8e55f2aa099b701c7cc6193f12274.jpg)
 
 [Gideon's Phalanx](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Phalanx) | Art by [James Ryman](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James%20Ryman%22%5D)
 
@@ -115,7 +115,7 @@ Now consider a case where one of your future actions depends on the success or f
   
 Your opponent attacks his or her [Watercourser](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watercourser) into your [Timberpack Wolf](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberpack+Wolf) with three Islands untapped. You want to block and cast [Titanic Growth](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth), but fear things might go wrong. If you suspect that your opponent has [Negate](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) or [Calculated Dismissal](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calculated+Dismissal), you should cast [Titanic Growth](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) before you block. If you block first, and your [Titanic Growth](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) gets countered, you will also lose your creature. If you cast [Titanic Growth](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) first, and your opponent counters it, you can decline to block with [Timberpack Wolf](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberpack+Wolf), since taking two damage is a small price to pay for keeping your creature in play.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Titanic-Growth.jpg)
+![](https://i.ormos.uk/76/13/761302759e08e513404cbd1e5ff919a588c96629396e5f762c1117836d45ed7a.jpg)
 
 [Titanic Growth](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) | Art by [Ryan Pancoast](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan+Pancoast%22%5D)
 
@@ -147,7 +147,7 @@ Putting your [Fleecemane Lion](https://web.archive.org/web/20150831000000/https:
 
 The theory behind timing each of these types of spells is the same. Simply think clearly about the consequences of the spell, and about the common ways your opponent might react to it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_War-Oracle.jpg)
+![](https://i.ormos.uk/71/4b/714b708df3f4ed2cdc7b37dff7e8dc46776772430f7ab19c64a59ead7a3b4865.jpg)
 
 [War Oracle](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Oracle) | Art by [Steve Prescott](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve%20Prescott%22%5D)
 
@@ -179,7 +179,7 @@ Protection spells, like [Center Soul](https://web.archive.org/web/20150831000000
 
 All of the above concepts still apply. Sometimes you can make things inconvenient for your opponent by forcing them to spend mana on their own turn. However, be careful about giving your opponent an extra draw step, or allowing all of your plans to be undone if your opponent can save his or her creature.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Bone-to-Ash.jpg)
+![](https://i.ormos.uk/46/b2/46b2cbd8dba4c32cd29f04a286a611ce2be03679faad74bf48dede60f9008298.jpg)
 
 [Bone to Ash](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+to+Ash) | Art by [Clint Cearley](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Clint%20Cearley%22%5D)
 

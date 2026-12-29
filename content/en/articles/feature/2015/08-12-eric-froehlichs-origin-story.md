@@ -69,7 +69,7 @@ Eric Froehlich, a long-time *Magic* player who vividly remembers when he was fir
 
  
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_froehlich.jpg)  
+![](https://i.ormos.uk/ab/fc/abfc2d7e0db4bfa1b361d02dec25f68967c38d09d299d1c7b4b10cb7fc81a092.jpg)\
 *2015 World Championship Competitor Eric Froehlich*
 
  

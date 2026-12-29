@@ -69,7 +69,7 @@ render_recovery:
 ---
 With 24 of the 2016–17 season's very best *Magic* players, a $100,000 prize for the newly crowned World Champion, and the conclusion of the inaugural Pro Tour Team Series, we saw the pinnacle of competitive *Magic* this weekend. The following ones are our picks for the things to remember from the 2017 World Championship.
 
-![](https://media.wizards.com/2017/events/2017WC/jensen_undefeated.jpg)
+![](https://i.ormos.uk/cf/e6/cfe6e44a714379a29d6cf5a7ccdefc550fac1bd3cf4f30cb5a071886896725da.jpg)
 
 # William "Huey" Jensen Starts the Tournament at 7-0, then 12-0
 
@@ -257,7 +257,7 @@ Now, there were good reasons behind all these plays. For instance, gaining enoug
 
 Yet, to veterans, these plays didn't even feel all that unusual. They had all done it numerous times before, and they made their decisions with the confidence and authority that resides with the true masters of the game.
 
-![](http://media.wizards.com/2017/events/2017WC/ts3_winner.jpg)
+![](https://i.ormos.uk/9e/5d/9e5d5e477e672cb945c010ce6422dafe1f33b529c419b4746a27433beb6b72e4.jpg)
 
 # Musashi Becomes the Inaugural Team Series Champion
 
@@ -277,7 +277,7 @@ With both teams taking one match each, a tiebreak match was needed to decide who
 
 [Click Here to See Clip!](https://clips.twitch.tv/GoldenTiredVanillaPicoMause)
 
-![](https://media.wizards.com/2017/events/2017WC/jensen_winner.jpg)
+![](https://i.ormos.uk/d4/16/d416f7e3b86ec303c57a7370f93ffaae2d3c0336db677527772e1314c1a961d1.jpg)
 
 # William "Huey" Jensen Wins the 2017 *Magic* World Championship
 

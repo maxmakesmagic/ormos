@@ -94,7 +94,7 @@ I'd mention Theros, but it is one of the few planes that doesn't seem to have go
 
 On Tarkir, there are two distinct types of goblins, Mardu and Temur. Let's take a look at the worldbuilding guide and see what they look like.
 
-![](http://media.wizards.com/2014/images/daily/goblins_mardu.jpg)
+![](https://i.ormos.uk/a1/f3/a1f37494a20b3066fa1ab76dcf9c8ee9e221c88cc0ab3573d84767a6ae6e5c06.jpg)
 
 The Mardu goblins' fur colors and skin tones can vary.
 
@@ -106,7 +106,7 @@ The Mardu goblins' fur colors and skin tones can vary.
 
 In the Mardu clan, they are a good representation of the speed that their warriors strive for. As Doug Beyer said in the [*Khans of Tarkir* Worldbuilding Panel](http://youtu.be/7YrnMYZsnBA), "They attack first, ask questions never."
 
-![](http://media.wizards.com/2014/images/daily/goblins_temur.jpg)
+![](https://i.ormos.uk/64/3d/643d157d51933d6ec449b73a483112752e11a7f643db93fd05f348b705192376.jpg)
 
 Temur goblins are really furry. They have evolved to adapt to the cold and usually have white fur, although the skin tones can vary.
 
@@ -114,7 +114,7 @@ Temur goblins are really furry. They have evolved to adapt to the cold and usual
 
 My favorite Goblin in the set, that you might not have noticed, is the Intro Pack promo version of [Ankle Shanker](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ankle+Shanker).
 
-![](http://media.wizards.com/2014/images/daily/cardart_ankleshanker_prm.jpg)
+![](https://i.ormos.uk/f5/4b/f54bbf79f45e8fcbc5b32663aca71da951e51ac40d29715b7210316c04c65ad3.jpg)
 
 [Ankle Shanker](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ankle+Shanker) Promo | Art by [Steven Belledin](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Steven%20Belledin%22])
 

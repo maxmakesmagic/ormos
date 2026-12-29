@@ -92,14 +92,14 @@ Yuuya Watanabe will be headed for the World Championships in two weeks time, so 
 
 His argument was that there was an off-chance for [Possessed Skaab](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Skaab) to table, allowing him to play a Blue Green deck with a Black splash, or a Black Green deck with a Blue splash. "If I am lucky, [Rhox Maulers](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Maulers) may even table," Watanabe explained, fanning out seven other cards that the other players are likely to pick.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Yuuya_Watanabe.jpg)  
+![](https://i.ormos.uk/4c/7f/4c7f9d598987de38005bf10e1df88b3937d535fdac2bd35d464b91abec3d192a.jpg)\
 *Yuuya Watanabe*
 
 Saito's reasoning for picking [Undercity Troll](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undercity+Troll) was plain and simple.
 
 "It is a two drop that is powerful in both the early and late game. The only other very powerful card I will consider is [Harbinger of the Tides](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbinger+of+the+Tides), but it is double blue and I didn't want to pass [Claustrophobia](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claustrophobia) as the wrong signal. Risky!"
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Tomoharu_Saito.jpg)  
+![](https://i.ormos.uk/a3/97/a397de45b55a77fc83f3f5b1bd7244a72b7b77397a3dc356c3913083bd2258a9.jpg)\
 *Tomoharu Saito, kissing Nissa*
 
 I was also taken aback when a rare visitor was sighted at the Day 2 draft tables. 2009 World Champion André Coimbra was here on his honeymoon with his lovely wife, and wisely chose to coincide the joyous occasion with a visit to a local Grand Prix.
@@ -112,7 +112,7 @@ Coincidentally, Li Bo happened to wander by and I motioned for him to come over.
 
 "Oh yes, you're André Coimbra! You lost so much weight!", Li was clearly surprised that both World Champion's paths have crossed in an unlikely city.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Coimbra_Li.jpg)  
+![](https://i.ormos.uk/77/62/7762b062804d4a87173ebf19f4000bedb99fd9ff3fc16edc1ef358bfdf9a7ae6.jpg)\
 *André Coimbra and Li Bo, World Champions 2009.*
 
 Anyway, I held on to Coimbra's Starbucks cup, while he thought hard about his first pick. Minutes later, he reduced his options down to just [Lightning Javelin](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Javelin) or [Unholy Hunger](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Hunger).
@@ -139,5 +139,5 @@ Kuo initially wanted to go with [Topan Freeblade](https://web.archive.org/web/20
 
 Kuo attributes a lot of his success to Chen. "I trust Chen Liang and he has always built many great format-defining decks for me. His judgement is usually more correct than mine, so I will pick [Harbinger of the Tides](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbinger+of+the+Tides) too!"
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Kuo_Chen.jpg)  
+![](https://i.ormos.uk/59/c1/59c11956345bf128d55784f00c50a615b35ca8fff7a58ded2cd7114e43588b91.jpg)\
 *Tzu Ching Kuo and Chen Liang*

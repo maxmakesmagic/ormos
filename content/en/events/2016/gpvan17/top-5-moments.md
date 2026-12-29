@@ -77,7 +77,7 @@ We also got to meet this group of travelers from the small Alberta town of Grand
 There were plenty of exciting games on camera this weekend, but few packed quite as much punch as our Round 13 feature match between longtime Amulet Titan player Bobby Fortanely and Tron enthusiast Michael Lee. These two "big-mana" decks were designed to make big plays, and Game 2 saw Ugin, Karn, and multiple [Primeval Titan](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s hit the battlefield. Twitch chat went wild, particularly when Lee's [Chromatic Star](https://web.archive.org/web/20170219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star)s (or "Chromatic Tutors," as our commentators called them) found another one of his haymakers.
 
   
-![](http://media.wizards.com/2017/events/gpvan17/m_gpVan17_FortanelyvLee.jpg)
+![](https://i.ormos.uk/2a/f8/2af81e27a439e49b3f2aa7ad52fb5907997c3fc7a8743ef1afa15ed056237401.jpg)
 
 # 2\. Merfolk Resurfaces
 

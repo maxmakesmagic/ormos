@@ -79,7 +79,7 @@ render_recovery: []
 ---
 Booster Fun is building an impressive history of design and artistry. Each set pushes the boundaries of what we expect from a *Magic* set, from the mechanical and aesthetic designs of frames to the innovative art that fills the card space. *Streets of New Capenna* adds to that history with its own exciting contributions. Here, you'll get a look at the work that went into the card treatments and learn about the talented people who bring them to life.
 
-![Spara's Headquarters by Dominik Mayer](https://media.wizards.com/2022/images/daily/zsw236gy4tp.jpg)
+![Spara's Headquarters by Dominik Mayer](https://i.ormos.uk/02/0f/020fee9b68a39eea260192f9a8899b4392ac3ede6543646878a3c6fafb045227.jpg)
 
 Artist: Dominik Mayer
 
@@ -107,7 +107,7 @@ These include Olga Tereshenko, Erin Vest, Yoshi Yoshitani, Serena Malyon, Samy H
 
 "Tom Roberts was one of our main inspirations due to his Metropolis poster from his portfolio," said Sarah. Tom did the striking artwork for Elspeth Resplendent (seen below) and Ob Nixilis, the Adversary that you'll see among the borderless planeswalkers later on.
 
-![Elspeth Resplendent](https://media.wizards.com/2022/images/daily/9XIWyoVUdB.jpg)
+![Elspeth Resplendent](https://i.ormos.uk/ea/bf/eabf6309bdc37340347e77dbc24f8f528e237629f5a250e694128b43382ce3f9.jpg)
 
 Artist: Tom Roberts
 
@@ -223,7 +223,7 @@ On top of this treatment, a printing technique is being introduced that brings a
 
 "3D hot stamp is a technique that *Magic* has not used on cards before," said Lisa Hanson, the senior creative art director who works with the Print Innovation team to bring cutting-edge printing techniques to *Magic*. "What is exciting about this foiling technique is that it also adds dimension to what you're foiling. You'll notice that the foil is slightly raised from the card surface and has a highly reflective gold finish."
 
-![Gilded card gif showing visual shininess and slightly raised surface](https://media.wizards.com/2022/snc/n2usdywebb.gif)
+![Gilded card gif showing visual shininess and slightly raised surface](https://i.ormos.uk/09/e7/09e7c6d6dab02674312ee9fd40cdd7559b028fb4c187649fc8eb1a90388b2937.gif)
 
 We've witnessed advances in print treatments for Booster Fun cards over the past couple of years, and Streets of New Capenna offered some unique opportunities in this area. "The golden age showcase treatment was really the inspiration for the gilded frames," said Lisa. "The design really captured the ornate style that you associate with art deco, and I really wanted a treatment that played up the elegance of the frame."
 

@@ -150,7 +150,7 @@ But why, you might ask, do I like [Vendilion Clique](https://web.archive.org/web
 
 A lot of creatures are very intuitive to play with—they're basically bodies that attack or block. You have a choice of when to cast [Tarmogoyf](https://web.archive.org/web/20180227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), and whether you want to attack with it or not, but that's it; the play pattern is always the same. With [Vendilion Clique](https://web.archive.org/web/20180227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique), things are different.
 
-![Vendilion Clique](https://media.wizards.com/2018/images/daily/c4rd4r7_LpMYevjq1O.jpg)
+![Vendilion Clique](https://i.ormos.uk/63/0d/630d3b18a98c759c7c6706da8a40156a984f53ed95f527f16a00b98597db65b4.jpg)
 
 [Vendilion Clique](https://web.archive.org/web/20180227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) | Art by [Willian Murai](https://web.archive.org/web/20180227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Willian+Murai%22%5d)
 

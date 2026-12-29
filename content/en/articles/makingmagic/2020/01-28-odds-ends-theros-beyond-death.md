@@ -93,7 +93,7 @@ As always, I'll try to answer as many questions as I can, but here's why I might
 
 Per tradition, I'm going to start with the most asked question:
 
-![@Miss_Played](https://media.wizards.com/2020/images/daily/Rjmx3hefEN.jpg)
+![@Miss_Played](https://i.ormos.uk/b3/2f/b32f56940c72ea4eed2505c71a0a91b9277199eba1d37226bde994b19623f9b2.jpg)
 
 I got this question quite a bit, so I wanted to call in someone from our Franchise team with firsthand knowledge of our long-range story plans. For those who don't know, we reorganized a bit in late 2018, and part of that reorganization was the creation of the Franchise team, which leads our story expressions and how they get to you. Jeremy Jarvis is our Franchise Creative Director, which makes him a great one to answer this question once and for all:
 
@@ -109,7 +109,7 @@ I got this question quite a bit, so I wanted to call in someone from our Franchi
 
 -Jeremy Jarvis
 
-![@mtg_tony](https://media.wizards.com/2020/images/daily/5HH9Nu1Cat.jpg)
+![@mtg_tony](https://i.ormos.uk/c5/83/c58393a1749a16984a9a4aaef8f9ba462c60abfd2651240fb4bbb8c28eb1909c.jpg)
 
 With any return, we want to make sure that the set feels like you're going back to the world, which means mechanically, we want to have some connection with what happened last time we were there. Usually, what that entails is early in vision design (and sometimes during exploratory design), we write up every single mechanic and theme that showed up in previous visits. For sets that we last visited in a block, especially a three-set block like *Theros*, that's a lot of stuff. We then go through all the items and break them into three categories. One—things the audience loved and would expect to be there in a return. Two—things the players hate and would not be happy to see return. And three—things that players liked and wouldn't mind seeing again, but wouldn't cause great distress if we left out.
 
@@ -121,11 +121,11 @@ With Theros, we decided that the three most important things were Gods, devotion
 
 This is one of the hardest things to do when designing a return. Knowing what needs to be there versus recognizing what you simply want to be there can cause many hours of work and discussion.
 
-![@varygoode](https://media.wizards.com/2020/images/daily/GS8NZ36InI.jpg)
+![@varygoode](https://i.ormos.uk/1e/f2/1ef21987d5c5a96208a2cff8b2ad98ce8e4d30aa94344080284591aa58072763.jpg)
 
 Elspeth's eventual escape was built into the decision to kill her in the original *Theros* block story. Because we were trying to tell a very Greek mythology-style story, we knew that Heliod had to kill her, but the existence of an underworld allowed us the ability to do that without permanently losing Elspeth. It just meant we'd be taking her out of the story for a while. Though there never was a time where we thought that she'd stay dead. You might note in the Theros novella, we went to great lengths to explain how the Underworld worked and had Elspeth die specifically on Theros (unlike Xenagos who died in Nyx and thus didn't go to the Underworld).
 
-![@ArgenCR](https://media.wizards.com/2020/images/daily/5uDy0KyLP6.jpg)
+![@ArgenCR](https://i.ormos.uk/02/3d/023dd2068729975b7db490cc9950d702905fe692924df62008faba181702c667.jpg)
 
 As I explained above, we knew we couldn't return to Theros without having Gods. We also knew that fifteen Gods would be too many. There was a lot of discussion during *Journey into Nyx* design, at the end of the block, that we'd bitten off a little more than we could handle, and that if we had the whole block to do over again, we'd have less than fifteen Gods. If we had trouble fitting them in three sets, they for sure weren't going to fit in one. The question was how many could we fit?
 
@@ -133,7 +133,7 @@ From a story perspective, we needed Heliod and Erebos, and we knew we'd have to 
 
 Klothys came about because the previous story made a big deal about the missing red-green God. It's the slot Xenagos took when he ascended to godhood. The players had focused a lot on it, and we realized it would be the opportunity to make a desired card. The idea of having Klothys trapped in the Underworld thematically fit the set and explained the absence in the previous block. That was seven Gods. We were confident that would feel like enough.
 
-![@5colordinomage](https://media.wizards.com/2020/images/daily/1S7qwbMrgI.jpg)
+![@5colordinomage](https://i.ormos.uk/47/72/47729036dc2a1c92777483ba9e2a706acc13dd7c7f8017ea08744b4334817ee7.jpg)
 
 A couple of reasons:
 
@@ -141,7 +141,7 @@ One, we had just come off a year where we'd stayed on a plane for three consecut
 
 Two, you have to gauge the mechanical space available to play with when you return. Because all the sets are now drafted by themselves, each set has to stand on its own. Yes, we can have some overlap if we stay on-world, but each set would have to have its own identity and we didn't feel we had two good choices for the return to Theros. Yes, we could divvy up all mechanics we like (and get more Gods printed), but we didn't have a clean mechanical focus that would separate the two in a way we felt would lead to two great sets. We did toy briefly with the idea of an above-ground set and one in the Underworld but realized that one that mixed the two would be stronger.
 
-![@leobocca7901](https://media.wizards.com/2020/images/daily/y5b96BPNX0.jpg)
+![@leobocca7901](https://i.ormos.uk/cd/35/cd356934cff0c7b99d67dd4d6431ce206d690b8f940bfe071a62fd07890e2b25.jpg)
 
 Let me start by addressing a couple things that are presumed in this question. Yes, there are more than two titans trapped in the Underworld. No, we haven't specified exactly how many. The titans were added in vision design by Ethan Fleischer (although slightly different as escape didn't happen until set design) as he was trying to tap into some Greek mythology that we hadn't hit in the original block. Due to the popularity of the titan cycle in *Magic 2011*, titans had some equity in the game, and Ethan thought it would be fun to make Theros versions of the titans.
 
@@ -149,17 +149,17 @@ They were first designed as a cycle of monocolored creatures. Because they didn'
 
 It was not the intent to make them specifically a cycle, but their multicolorness combined with the acknowledgement that there are definitely more does push in that direction as *Magic* does so love to make things in cycles. Whether we make more has a lot to do with the reception of the two in the set. If the players like them and request we make more, I bet we'll find places to put them. As I'm fond of saying—*Magic* is a hungry monster. The game needs a constant influx of new designs. Cards that the audience wants usually find a home eventually.
 
-![@NBen2001](https://media.wizards.com/2020/images/daily/QnSVdDE72Z.jpg)
+![@NBen2001](https://i.ormos.uk/3b/fd/3bfd6e0b7a063a654f2ba532ab81fcbc1999830db271e5f62dd3784c63de75ae.jpg)
 
 One of the truisms of *Magic* is that everything is always in flux. What's good one day might be bad the next, and vice versa. This is true of deck strategies, themes, mechanics, cards, and, yes, even colors. For example, when *Throne of Eldraine* was in play design, Pro Tour *Guilds of Ravnica* occurred. In the Top 8, six of the eight decks were primarily white, and zero green cards were played. At the same time, on *Magic: The Gathering Arena*, mono-white, and primarily mono-white decks, were dominating high-level play (which should be noted were Best-of-One matches) while green decks weren't doing so well. R&D likes to "push the pendulum" (aka keep the game in flux), so they pushed green and pulled a bit back on white. Yes, with 20/20 hindsight, they pushed a little too hard on green and pulled back a little too much on white. *Theros Beyond Death* is again pushing the pendulum, but it's very easy to spot the cards that reinforce the current metagame versus seeing the things that will push the game to new places.
 
-![@SomewhatHandsom](https://media.wizards.com/2020/images/daily/iIc8PYC2Np.jpg)
+![@SomewhatHandsom](https://i.ormos.uk/b4/87/b48780e0f71a271fb572f7604a0ac7d26372d7bf494a962163e30df90e9bccff.jpg)
 
 The short answer is yes, you will. I'll even argue some great mono-white cards might be sitting in *Theros Beyond Death*. (We'll have to see how those shake out.) That said, while some of what's going on is the pendulum swinging, R&D does recognize that white could use some attention. First up, white has some issues in Commander as the format naturally weakens some of white's strengths while highlighting white's biggest weakness. As a result, white is behind the other colors in how much it's played. We are taking care to explore what we can do with white that will help make it better in Commander.
 
 Second, white has been on the weaker side in many of the recent Limited formats. Play design is working to figure out what choices being made are causing that to happen. Third, white is not seeing much representation in the new Pioneer format. We are also examining Pioneer to figure out why that is happening. Interestingly, early exploration is showing that problems in each of the formats is not stemming from the same thing, meaning that finding solutions is going to require thinking format by format. R&D is dedicated, though, to figuring out what is going on and tweaking white accordingly. As always, we work far ahead, so it will take some time to see what we're currently working on (although you will see a few things we'd previously been working on come out in 2020).
 
-![@EvanDM](https://media.wizards.com/2020/images/daily/9OTigDK5iD.jpg)
+![@EvanDM](https://i.ormos.uk/f1/29/f1299703f64ad54c328b87f3daebe8e9b25eed803339b2fa6f0da1e569fe81f6.jpg)
 
 You have to remember we work far ahead. We committed to what was in *Theros Beyond Death* before *Throne of Eldraine* was released. That means there is nothing we can do to change *Theros Beyond Death* based on information we got from the public on *Throne of Eldraine*.
 

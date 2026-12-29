@@ -117,7 +117,7 @@ This UK-based YouTube channel is all about Cube and is slickly produced. If that
 
 It's very experienced team drafters (Gamers Helping Gamers) against extremely experienced *Amonkhet* drafters (Limited Resources) tonight on Team Draft Super League. Here's a helpful graphic with everything you need to know:
 
-![](http://media.wizards.com/2017/images/daily/20170530TDSL.jpg)
+![](https://i.ormos.uk/4c/39/4c39c40d97b1488088878acc946a224fbb1f525b7b48ae9b81e2eee22c4b9796.jpg)
 
 # Deck of the Day
 

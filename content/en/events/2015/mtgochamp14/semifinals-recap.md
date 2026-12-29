@@ -62,7 +62,7 @@ The first match of the semifinals pitted Jasper De Jong's Green-White Devotion d
 
 In the first game, De Jong had a solid start with [Mastery of the Unseen](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) into [Courser of Kruphix](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), but Del Moral León's aggressive start with a [Fleecemane Lion](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and a [Dromoka's Command](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) made his creature a 4/4, ensured the Courser hit the graveyard, and gave him a sizable clock to go with his fourth-turn [Siege Rhino](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochamp14sf_delmoralleon.jpg)  
+![](https://i.ormos.uk/f3/61/f361be7576330fd1427cc7d1866e15fee3bcbb8010f0089fd3e5cd40230aca2f.jpg)\
 *Antonio Del Moral León fired forward with an aggressive start.*
 
 However, on the back of multiple Coursers and a [Whisperwood Elemental](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental), as well as a second [Mastery of the Unseen](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) and a [Den Protector](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector), De Jong was able to gain enough life and keep enough action flowing that he could grind the game to a halt.
@@ -73,7 +73,7 @@ However, the win for De Jong left him with only 11 minutes on his 25-minute cloc
 
 However, Game 2 was played and won at a blistering pace by Del Moral León, ensuring that the clock factor would likely not play a factor.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochamp14sf_dejong.jpg)  
+![](https://i.ormos.uk/74/de/74de713b07d95d270a758cb36057e794466a20528642b4f0eaff63bd685a302a.jpg)\
 *Jasper De Jong spent a lot of time on the first game, but that wasn't the case for the post-board games.*
 
 And sure enough, it didn't. In the third and final game, Del Moral León's keep in the third game left him on a mulligan, a weak keep, and unfortunately couldn't find enough lands to cast his expensive spells as De Jong quickly ran over his opponent.
@@ -86,7 +86,7 @@ The first game of the semifinal match between Magnus Lantto and Aleksa Telarov f
 
 Ultimately Telarov left Lantto with a threat-heavy hand after multiple [Thoughtseize](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s, then he answered Lantto's multiple [Whisperwood Elemental](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental)s via a [Murderous Cut](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) as well as a [Thoughtseize](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) returned off of a [Den Protector](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector). The play left Lantto with only a [Genesis Hydra](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra). [Dragonlord Atarka](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) from Telarov left Lantto with the Hydra as his only option.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochamp14sf_lantto.jpg)  
+![](https://i.ormos.uk/88/69/88698de54631babdd72914052850a7c9af48fddf1ed5f88ae6282091d5382818.jpg)\
 *Lantto was left with little in the way of options for the first game.*
 
 That [Genesis Hydra](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) only found Lantto a [Courser of Kruphix](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), and [Dragonlord Atarka](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) crunched over a couple of times to move the match to Game 2.
@@ -97,7 +97,7 @@ However, the manifests were relative blanks. While one turned up to reveal a [Ho
 
 However, [Xenagos, the Reveler](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) left Lantto with a bit of gas. And when Telarov made a greedy attack at Lantto, leaving the Xenagos on the table, Lantto had enough mana on the next turn when he top-decked [Den Protector](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) to play it as a morph, turn it face-up, cast [Nissa, Worldwaker](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker), and use the green Planeswalker's ability to animate a land. This left Telarov having to chump-block the 4/4 trampling land with a [Courser of Kruphix](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) to stay alive.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochamp14sf_telarov.jpg)  
+![](https://i.ormos.uk/e5/90/e5909c903a97cc47f50fe7765cd1ad4baa4a3e31f8e2b6c0037982d88bb09277.jpg)\
 *Aleksa Telarov's choice of what to attack with [Dragonlord Atarka](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) was a decision that would come back to haunt him.*
 
 While Telarov had a second [Dragonlord Atarka](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) in hand, he did not have enough blockers, a [Plummet](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet) off the top sent Telarov crashing back down into reality, with a limited amount of time left on his clock and a move into a third game that he may well have prevented with a different attack.

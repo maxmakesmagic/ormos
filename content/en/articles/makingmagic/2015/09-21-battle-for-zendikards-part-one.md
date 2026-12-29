@@ -102,7 +102,7 @@ An Eldrazi spell can do almost anything if a side effect of casting it is you ge
 
 The Eldrazi are all colorless, so an easy way to feel "Eldrazi" is to help out colorless permanents and/or spells. As we'll see, different color combinations help out different things.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_Lo4hSRTjWW.jpg)
+![](https://i.ormos.uk/db/d2/dbd2498303589654a187de5ee630975a9a83b2a4efaf24ee1a42b29b81e767e7.jpg)
 
 Herald of Kozilek | Art by [Johannes Voss](https://web.archive.org/web/20150921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johannes+Voss%22%5d)
 
@@ -232,7 +232,7 @@ Join me next week for more card-by-card design stories.
 
 Until then, may you have as much fun playing *Battle for Zendikar* as we did making it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_NissasExpedition.jpg)
+![](https://i.ormos.uk/63/f2/63f26e17df123cfc8d85a48b5acb3153d90de719bef28dc356a4c611aeb37834.jpg)
 
 [Nissa's Expedition](https://web.archive.org/web/20150921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Expedition) | Art by [Dan Scott](https://web.archive.org/web/20150921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 

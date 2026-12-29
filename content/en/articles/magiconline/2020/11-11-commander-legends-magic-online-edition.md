@@ -75,13 +75,13 @@ Which brings us to the next topic: coming with the release of *Commander Legends
 
 There's no shortage of fantastic art in *Commander Legends*, so we thought we'd make some of the choice pieces available for use as player avatars. Each of these can be found in Treasure Chests, in Slot 4 where they don't compete with any cards or Play Points.
 
-![Nevinyrral, Urborg Tyrant](https://media.wizards.com/2020/images/daily/420789_typ_van_sty_040.jpg)![Rograkh, Son of Rohgahh](https://media.wizards.com/2020/images/daily/420790_typ_van_sty_040.jpg)![Belbe, Corrupted Observer](https://media.wizards.com/2020/images/daily/420791_typ_van_sty_040.jpg)
+![Nevinyrral, Urborg Tyrant](https://i.ormos.uk/c6/c7/c6c7ba86eb881347fbfb8fb245d465b86b6776f9e82a47484663b63e20f38fbc.jpg)![Rograkh, Son of Rohgahh](https://i.ormos.uk/1a/3b/1a3b8a3dc7c93b1ef56d18faf18091f15846dd6e57022f6efa650dfb04ce131b.jpg)![Belbe, Corrupted Observer](https://i.ormos.uk/d9/f0/d9f0999a14b91d4bd13efc920b6c803d6bc26374e0835006f53932301ddcee43.jpg)
 
-![Blim, Comedic Genius](https://media.wizards.com/2020/images/daily/420792_typ_van_sty_040.jpg)![Esior, Wardwing Familiar](https://media.wizards.com/2020/images/daily/420793_typ_van_sty_040.jpg)![Falthis, Shadowcat Familiar](https://media.wizards.com/2020/images/daily/420794_typ_van_sty_040.jpg)
+![Blim, Comedic Genius](https://i.ormos.uk/20/ba/20bace9b844d582f16789a49383d7c22b55c94ea3561eed5b9829dca7f96a489.jpg)![Esior, Wardwing Familiar](https://i.ormos.uk/eb/4d/eb4df10d607c63dc332f4c362eedbcca5239ffc4d197409e295e911b9374ad3a.jpg)![Falthis, Shadowcat Familiar](https://i.ormos.uk/25/44/254443835716b18b3fa90df415f327c1073f25efe708fa45b443094410986f59.jpg)
 
-![Anara, Wolvid Familiar](https://media.wizards.com/2020/images/daily/420795_typ_van_sty_040.jpg)![Radiant, Serra Archangel](https://media.wizards.com/2020/images/daily/420796_typ_van_sty_040.jpg)![Kwain, Itinerant Meddler](https://media.wizards.com/2020/images/daily/420797_typ_van_sty_040.jpg)
+![Anara, Wolvid Familiar](https://i.ormos.uk/c7/fb/c7fbcc5cf887733f08552e5a75d6e17e08f37f16127aa7b5f2bde188360ca45e.jpg)![Radiant, Serra Archangel](https://i.ormos.uk/d1/e5/d1e5dc3a5255f7daf855b139697b867f6bc993b5bdddf1ee2a7c61e22e454ca9.jpg)![Kwain, Itinerant Meddler](https://i.ormos.uk/e5/32/e53277948945fa78f5be24ab70da47d8d8aacb163d5295d03325c607bc100006.jpg)
 
-![Jeweled Lotus](https://media.wizards.com/2020/images/daily/420798_typ_van_sty_040.jpg)
+![Jeweled Lotus](https://i.ormos.uk/a1/45/a145e61f404630f023a53cbb1a67bc4cef65bc7e2e63524da47b76954555c6f8.jpg)
 
 # Climbing the Phase Ladder to the Next Level
 
@@ -93,7 +93,7 @@ Well, we've made a significant step forward with the multiplayer turn flow, and 
 
 Before a game begins, you can head on over to the Account Scene (the gear icon on the right side of the navigation bar) and check your In-Duel Settings.
 
-![Account Scene](https://media.wizards.com/2020/images/daily/look%20at%20my%20stops%20account%20scene.png)
+![Account Scene](https://i.ormos.uk/25/f9/25f97c73b7c026ab4c4eddf21dd5733aece3dfa0a4a5aafd98051664e247f956.png)
 
 At the top, you can set stops just as we've all been doing for years now: when will it be important to respond to your Legacy League opponent? A check in the box means what it's always meant: by default, I want to get priority during this step or phase.
 
@@ -103,7 +103,7 @@ But, you ask, what if you don't want those to be your default stops? What if you
 
 Glad you asked, hypothetical questioner. Let's look at some screenshots from the middle of a multiplayer game.
 
-![Phase Ladder](https://media.wizards.com/2020/images/daily/Multiplayer%20Battlefield%20with%20Phase%20Ladder.png)
+![Phase Ladder](https://i.ormos.uk/b4/a7/b4a7576e175659d0fa7c94bae91282dacc6484b1aba704d0c68c2bad22604362.png)
 
 The big change that you'll see here first is *four* arrows on the phase ladder. The one on the bottom is you, of course, and the three on top represent each of your opponents in turn. You can set stops just as you do now, either by clicking the arrow or right-clicking the step or phase and using the context menu that appears. And you can use the same "yield until here" functionality that already exists.
 
@@ -119,7 +119,7 @@ You'll be grouped with seven other humans waiting to draft, and the Draft Scene 
 
 After the draft completes, you'll be put into the Limited Deck-building Scene, slightly modified for *Commander Legends*. Drag your choice of commander (or two partners) into the commander section—it's where the sideboard is located when you're building Constructed decks, just to the right of the main deck. If you want to add the Prismatic Piper to your deck, you just need to click "Add Prismatic Piper," a button just above the commander section.
 
-![Limited Deck Building w/ commanders](https://media.wizards.com/2020/images/daily/Limited%20Deckbuilding%20CMR_2uS8Dow0.jpg)
+![Limited Deck Building w/ commanders](https://i.ormos.uk/c2/42/c2420c92777c3e33bd516d7bb34c2c575f12e36bd16314c1dbec3f2a12bf4b4e.jpg)
 
 Note that on *Magic Online*, you aren't limited to adding Prismatic Pipers to be your commander(s). If you want to add five to your main deck because you need legendary colorless [Sea Snidd](https://web.archive.org/web/20201111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Snidd)s (a term for a five-mana 3/3), you can do it. You could, if the mood strikes you, go *Snidd-finite*, packing your deck full of basic lands and Pipers.
 
@@ -129,9 +129,9 @@ Once you've built your deck, you'll see a big "Play" button in the League Detail
 
 When you're done with your League, you'll earn prizes based on how many votes you accrued. That will look like this dialog box. But that's really a topic that deserves its own section for us to go into the philosophy of how we're approaching multiplayer events.
 
-![It's time to vote](https://media.wizards.com/2020/images/daily/It%27s%20Time%20to%20Vote%20window_82DueDu.jpg)
+![It's time to vote](https://i.ormos.uk/e2/b8/e2b82f5bad752ffe38c79eb4c0185267d27e3828310d5f3d307ea1d9544cbb32.jpg)
 
-![Voting results](https://media.wizards.com/2020/images/daily/Voting%20Results%20window_uYs83Uds.jpg)
+![Voting results](https://i.ormos.uk/51/1b/511be1d85963c39214c6a65f424a9b7516125493562bb112115adc0dd0cc9ad7.jpg)
 
 # Multiplayer Events
 

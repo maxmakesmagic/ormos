@@ -70,7 +70,7 @@ render_recovery: []
 
 So I am home again. I look out over the ragged hills and the smoking steppes. This world roars life and screams death, a panorama of struggle and violence. It could be so strong. Yet it is so full of pain. It is damaged, just as I am.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/v7sjemk1k2_1.jpg)
+![](https://i.ormos.uk/7e/b5/7eb5081a5bd818b2d4b056c88df2603328ef8d744982c8a63de5aabd02a60f3f.jpg)
 
 Art by [Eytan Zana](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eytan%20Zana%22%5D)
 
@@ -82,7 +82,7 @@ And yet...I hear something. Echoes of thought. What do they say? Do they call my
 
 Who are you, unwelcome voice? You have whispered in my brain for so long, but now you shout. Are you an echo from the past? A now that never was? Or perhaps I am mad, just as Bolas said.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/v7sjemk1k2_2.jpg)
+![](https://i.ormos.uk/bd/28/bd28ac83e77d26a0c1743d9e41437774239163b1b2251d8b71d3d27d54d16122.jpg)
 
 Art by [Volkan Baga](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan%20Baga%22%5D)
 
@@ -110,7 +110,7 @@ Still, I had a killer's way. Talent with battle magic, and natural ferocity, mad
 
 The hinterlands. We scorched their clans.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/v7sjemk1k2_3.jpg)
+![](https://i.ormos.uk/29/c6/29c635c871582992152e303ae573888affc09191336fc2dacc5c182a31cbc836.jpg)
 
 Art by [Wayne Reynolds](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wayne%20Reynolds%22%5D)
 
@@ -126,7 +126,7 @@ Then one night, under the rainbow curtain, I found a strange thing, like a woven
 
 The figure vanished, and I faced a youth seated on the ice, unclothed but for the shell-like headgear covering his face. He rose and draped himself in a bearskin. Then he silently gestured. I followed him into the trees.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/v7sjemk1k2_4.jpg)
+![](https://i.ormos.uk/24/d1/24d135028333b024fd13852073bff376d95efc3f6fabdd68f76c3db2889d9e5b.jpg)
 
 Art by [Ryan Barger](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan%20Barger%22%5D)
 
@@ -152,7 +152,7 @@ I returned to my clan to the welcome of my warriors but not of my hordechief. Zu
 
 "To rule is to bleed. So the Edicts say. You will bleed for the Horde."
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/v7sjemk1k2_5.jpg)
+![](https://i.ormos.uk/47/24/4724239015929c63d859f29fc4775b6ab37060b49fdc8ee09821275a279417fb.jpg)
 
 Art by [Todd Lockwood](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Todd%20Lockwood%22%5D)
 
@@ -186,7 +186,7 @@ I spent the next years watching and following, learning all I could about the dr
 
 Years passed, and I sought ever larger, older, and more cunning individuals. I tracked them. I learned their names. I marked their roosts. And I saw them all meet their end. But the death of each only spurred me to find one even more powerful, one who was fit to honor as a true king.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/v7sjemk1k2_6.jpg)
+![](https://i.ormos.uk/55/0c/550c7830aa4e3eb02a65fe0edf3adcc4a8769b7c3d28c8f1f2af4d04d4613e63.jpg)
 
 Art by [Jaime Jones](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jaime%20Jones%22%5D)
 
@@ -228,6 +228,6 @@ I hear your voice. I will seek again the whisperers of the mountaintops. Maybe t
 
 I will make us strong again.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/v7sjemk1k2_7.jpg)
+![](https://i.ormos.uk/02/58/025859229d6e8ff0069c286dd05ae3603a6cecdb1950d688490b3b742a6bd137.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daarken%22%5D)

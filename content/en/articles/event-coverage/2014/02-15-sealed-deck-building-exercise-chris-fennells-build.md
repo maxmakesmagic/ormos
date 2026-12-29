@@ -61,7 +61,7 @@ When I jokingly offered him the Sealed Deck that I had opened for this exercise,
 
 I just shrugged and told him we'd see about that before letting him meander past me to go play some decidedly miserable practice games against teammates Seth Manfield, Craig Wescoe, and Marc Lalague. A few rounds later, Fennell hadn't lost a match and found himself without about thirty minutes left in the round after a blazingly fast win. I offered him the deck that he said he would "snap take" earlier and told him to give it a whirl.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/sde_fennell.jpg)
+![](https://i.ormos.uk/58/d4/58d41e79c8f5abb29f00d68d5ca252b2f2d1ff3d94899a5d02c7e0a48d81939d.jpg)
 
 *Team TCGPlayer's Chris Fennell takes a crack at a difficult Sealed Deck pool*
 
@@ -77,7 +77,7 @@ After hunting through for his best cards, he quickly began to lay out a skeleton
 
 "I'm pretty sure that you have to go red/white with this pool," he said after glancing through everything as he laid it out before him. "The green is abysmal outside of those gold cards. You don't have enough blue cards to play blue/white, and the mana is miserable for the black/white deck. It does have removal, though, so...I don't know. Maybe I should give it a look."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/sde_ub.jpg)
+![](https://i.ormos.uk/58/70/587044781005d5384addd7b2bb8687911b75716604bcc13a676a3c541756cf89.jpg)
 
 *Time to give the blue/black a look*
 
@@ -91,7 +91,7 @@ This is especially true considering he mused aloud, "how am I going to win with 
 
 He thought for a minute more about which of the decks he liked the best before finally coming to a decision.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/sde_rw.jpg)
+![](https://i.ormos.uk/48/e2/48e28bd9e0402461b0fcf4db338ce512627a621b8d8b8fd077b6ee53eecfac7f.jpg)
 
 *The final decision*
 

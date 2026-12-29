@@ -87,7 +87,7 @@ As with any quiz of this nature, we're just going to pretend changelings and [Mi
 10.  In 1999, Kai Budde won the World Championship with four copies of what Dragon in his main deck? (2 points)
 
   
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordOjutai.jpg)
+![](https://i.ormos.uk/67/39/67393add27cd2f216157b10ef540c41a9efa91404db6285ab48428daabc2e875.jpg)
 
 [Dragonlord Ojutai](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) | Art by [Chase Stone](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chase+Stone%22%5d)
 

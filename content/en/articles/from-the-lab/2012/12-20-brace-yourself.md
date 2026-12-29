@@ -71,7 +71,7 @@ Hello and welcome to the lab! I'm Mike Cannon, the new mad scientist in town. I'
 
 # Introductions Are in Order
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl228_rkf22n1hsg.jpg)
+![](https://i.ormos.uk/93/b5/93b54dd7820073c20e76bf529f56e54b220deee1b6664801cc270a4dbfee9976.jpg)
 
 [Introductions are in Order](https://web.archive.org/web/20121220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Introductions+are+in+Order) | Art by [Nils Hamm](https://web.archive.org/web/20121220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Nils%20Hamm%22])
 
@@ -85,7 +85,7 @@ Equipment is one of my favorite things in **Magic**, and although a far cry from
 
 When I read this card, my mind immediately jumped to [Aphetto Alchemist](https://web.archive.org/web/20121220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Alchemist). Under normal circumstances, the Alchemist can untap itself over and over again, but it won't do much of anything. With [Illusionist's Bracers](https://web.archive.org/web/20121220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionist%27s+Bracers), however, you can untap another artifact or creature as well. This means that any tap ability that doesn't cost mana to activate can be repeated an arbitrarily large number of times. Although there are literally hundreds of suitable cards to choose from, I eventually settled on [Blightspeaker](https://web.archive.org/web/20121220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightspeaker), since it's a black card and it costs two mana. Why is this important? Well, I'll give you three good reasons:
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl228_q0mzdj3n57.jpg)
+![](https://i.ormos.uk/b8/3a/b83ad20cd70b9c9e75da8776e767e594262ef8f07cb2c878b2f6cf6b20363a0a.png)
 
 *[Muddle the Mixture](https://web.archive.org/web/20121220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muddle+the+Mixture), [Dimir Infiltrator](https://web.archive.org/web/20121220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Infiltrator), [Shred Memory](https://web.archive.org/web/20121220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shred+Memory)* 
 

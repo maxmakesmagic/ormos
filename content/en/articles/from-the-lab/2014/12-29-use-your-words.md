@@ -76,7 +76,7 @@ render_recovery:
 ---
 Welcome back to From the Lab! Now that the excitement of the holiday season is winding down, it's time for a different kind of excitement. Preview season! Today I get to give you a little sneak peek at *Fate Reforged*, and show off a card that encourages some unusual deck building. Say hello to Soulflayer. 
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/fthzo885pr_cardart.jpg)Soulflayer | Art by: [Seb McKinnon](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Seb+McKinnon%22]) 
+![](https://i.ormos.uk/ff/47/ff4700592aabb1d89534e503d4a64f2bf4f47326d78fdc1498ecc4385de92993.jpg)Soulflayer | Art by: [Seb McKinnon](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Seb+McKinnon%22])
 
 ![](http://media.wizards.com/2014/ujehvsbfrf153/en_8l76ajvx6s.png)
 

@@ -66,7 +66,7 @@ His opponent, eighteen-year-old Martin Müller, recently put up a tremendous res
 
 Both players sat quietly as they shuffled up for the first game, mostly because of the language barrier, but at least partially due to the gravity of the situation. Müller's strong finish in the Swiss rounds of the tournament meant that he would be on the play.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_muller_takimura.jpg)  
+![](https://i.ormos.uk/cb/e8/cbe8733104c17f0e085db32722b33efd05ebccadde898d92a05877f996f31758.jpg)\
 *Kazuyuki Takimura and Martin Müller clash in their first Pro Tour Top 8.*
 
 # The Games
@@ -79,7 +79,7 @@ The players traded hits and advanced their board states, with [Hordeling Outburs
 
 Müller had [Gideon, Ally of Zendikar](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) as a follow-up play and quickly made a 2/2 before passing the turn back to Kazuyuki, who seemed to be in quite the bind against Müller's board of six tokens and a Planeswalker. [Anafenza, the Foremost](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) and [Warden of the First Tree](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) tried to pressure Müller's Gideon, but the young master simply chump blocked with a pair of goblins.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_muller.jpg)  
+![](https://i.ormos.uk/ea/be/eabe703ec4a90df16d056cd6bdba7ba6a61ab114aec7c4d12662449e39a4e362.jpg)\
 *Despite being so young, Martin Müller has already established himself as one of Europe's greats.*
 
 Müller's start was ideal, but Kazuyuki had a [Siege Rhino](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), one of the best cards against Müller's deck.
@@ -88,7 +88,7 @@ Müller's start was ideal, but Kazuyuki had a [Siege Rhino](https://web.archive.
 
 Kazuyuki found himself deep in thought, trying to find the best line of action. He came out of the tank and successfully dealt with Müller's Gideon by attacking with both of his creatures. [Den Protector](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) came down as a morph, and it appeared that Müller was out of gas.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_takimura.jpg)  
+![](https://i.ormos.uk/95/80/9580993d224c605a5f8e9882684b32ad12ce3f8f38decf92f9e95e009b95ba2a.jpg)\
 *Takimura's play was methodical and calculated.*
 
 [Den Protector](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) got flipped up and Kazuyuki sent his team into the red zone for what threatened to be a lethal attack. Müller threw a few goblins in the way where he could and, when he couldn't find anything useful on the following turn, he was forced to concede and move on to a second game.

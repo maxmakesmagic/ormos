@@ -90,7 +90,7 @@ Why wait a month to play with [*Theros Beyond Death*](https://web.archive.org/we
 
 *The Game Awards After Party* is a powerful and crazy **three-day event** in *MTG Arena* that brings together old and new iconic cards. We've never tried anything like this before, combining some of the most iconic cards in *Magic*'s history with brand-new *Theros Beyond Death* cards.
 
-![Black Lotus on Theros battlefield](https://media.wizards.com/2019/images/daily/zNiU7sAynH.jpg)
+![Black Lotus on Theros battlefield](https://i.ormos.uk/78/11/78117a2d8aca53b2eccf6af21606c8ff73afd6ac351780f6e8696483583cd344.jpg)
 
 Here are the details:
 

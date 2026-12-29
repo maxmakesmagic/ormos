@@ -108,13 +108,13 @@ Remember [a couple of weeks ago](/en/articles/arcana/2010/07-28-dryads-favorite-
 
 Let's take a look at [Chandra's Outrage](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage) (from a safe distance):
 
-![](http://media.wizards.com/images/magic/daily/arcana/511_chandrasoutrage.jpg)
+![](https://i.ormos.uk/05/9e/059ed80e28184e34e60af647002dae02d1f067901e11802d04d094fe88aa1d8a.jpg)
 
 [Chandra's Outrage](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage) | Art by [Christopher Moeller](https://web.archive.org/web/20100809000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22christopher+moeller%22])
 
 Something seems to have incurred her anger. And that something is ...
 
-![](http://media.wizards.com/images/magic/daily/arcana/511_snappingdrake.jpg)
+![](https://i.ormos.uk/b5/09/b5098610a35759d3a834232f6ac9368154c1bf68c8fcbcf87cee147f4533bd91.jpg)
 
 [Snapping Drake](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake) | Art by [Todd Lockwood](https://web.archive.org/web/20100809000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22todd+lockwood%22])
 

@@ -98,7 +98,7 @@ Let me introduce you to the newest piece of this legacy:
 
 Hmmm, what's going on in that art and flavor text? Is that a Kiran Nalaar reference I see? I'll leave that one to the [magnificent story team](https://web.archive.org/web/20160908000000/http://magic.wizards.com/en/articles/archive/magic-story/torch-defiance-2016-09-05)...
 
-![Lost Legacy](http://media.wizards.com/2016/images/daily/c4rd4r7_ilaJmdkXIH.jpg)
+![Lost Legacy](https://i.ormos.uk/4d/d4/4dd4be120317a68c18bedd5ee06cbd27874db4972337547e6256edf7cbb0e659.jpg)
 
 Lost Legacy | Art by [Greg Opalinski](https://web.archive.org/web/20160908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Opalinski%22%5d)
 
@@ -148,7 +148,7 @@ Their entire game plan is cycling cards like [Deadshot Minotaur](https://web.arc
 
 If you Lost Legacy them for [Living End](https://web.archive.org/web/20160908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), their deck suddenly fails to work. It's pretty unlikely a team of [Monstrous Carabid](https://web.archive.org/web/20160908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monstrous+Carabid)s is going to take you down in Modern.
 
-![](http://media.wizards.com/2016/images/daily/BB20160908_Sad-end.png)
+![](https://i.ormos.uk/2f/96/2f96382311317a62cddfa42ce7e1d8760c644985f4af03dcc09b2c382b5e4be4.png)
 
 In this kind of case, any cards you give them back with Lost Legacy are irrelevant. The fact you didn't get any board or card advantage with your play is irrelevant. You just entirely ruined their game plan, and now there's very little they can do against you. You've picked up the most important kind of advantage: game advantage!
 

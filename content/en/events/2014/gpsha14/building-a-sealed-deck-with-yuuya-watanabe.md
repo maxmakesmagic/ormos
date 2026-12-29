@@ -144,7 +144,7 @@ Balancing the number of Delve cards are also important. "I don't think I will ev
 
 "I'm such a bad player and I misbuilt my deck! I can't believe I didn't include [Crater's Claws](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) in my maindeck. I have [Bloodfell Caves](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfell+Caves) and two Rugged Highlands in the sideboard for the splash. I think you should always play [Crater's Claws](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) in Sealed Deck because the format is so slow. But I'm happy with 7-2, my deck isn't very good." 
 
-![](http://media.wizards.com/2014/events/gpsha14/Possible-Rebuild.jpg)
+![](https://i.ormos.uk/d7/18/d718acfaeb564dcc91d4e5748678530935b23a69af37741fc031c0668ce2cd1e.jpg)
 
  *Watanabe-san tweaks his deck in between rounds.* 
 

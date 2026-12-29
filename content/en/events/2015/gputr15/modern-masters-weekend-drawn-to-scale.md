@@ -54,14 +54,14 @@ render_recovery: []
 ---
 Modern Masters Weekend is set to be one of the most memorable *Magic* events to take place worldwide. In fact, it's so special that words can't summarize what you can expect from this weekend on their own. So this weekend, the *Magic* design team decided to put the big picture into perspective for you...with pictures, as well as words.
 
-![](http://media.wizards.com/2015/events/gpchi15/MMW_InfoGraphic_01.jpg)
+![](https://i.ormos.uk/32/8b/328bdc7c5d7e0e1fc37dc949d5dc0e2bef0c55224ab44112df92d6f142f14f15.jpg)
 
-![](http://media.wizards.com/2015/events/gpchi15/MMW_InfoGraphic_02.jpg)
+![](https://i.ormos.uk/cd/62/cd626ad812d7b36a7cbb6eb633315aa0a159327e082151d5e2b4dd78dc88b3b0.jpg)
 
-![](http://media.wizards.com/2015/events/gpchi15/MMW_InfoGraphic_03.jpg)
+![](https://i.ormos.uk/1e/83/1e83bf8c826a2064efc0890030a7027e68ddffe29e01e2ca4e3e3ffa4b84f15e.jpg)
 
-![](http://media.wizards.com/2015/events/gpchi15/MMW_InfoGraphic_04.jpg)
+![](https://i.ormos.uk/a5/ae/a5ae466e0e9b6a7045e91856510b63f1c3e16f2cfe22d9ea1d7c4c9272d742ad.jpg)
 
-![](http://media.wizards.com/2015/events/gpchi15/MMW_InfoGraphic_05.jpg)
+![](https://i.ormos.uk/da/f8/daf8ced1dc685f17abe6cb548f5cf79ae59986ba5aaf3944a0062abcbf080702.jpg)
 
 *   [Coverage of Modern Masters Weekend](https://web.archive.org/web/20150530000000/http://magic.wizards.com/node/335796)

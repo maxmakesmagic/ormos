@@ -58,7 +58,7 @@ Ryoichi Tamada, known for a pair each of Japan Nationals and Grand Prix Top 8s, 
 
 His heat might be just was he needed to put the chill on Lantto.
 
-![](http://media.wizards.com/2015/events/ptbfz/r8_lantto_tamada.jpg)  
+![](https://i.ormos.uk/a4/42/a4428f8121bc7796dbcf944fa4ae5ecdbbd70ef26c9b8e047aaff4a9f8480ec6.jpg)\
 *Sweden's Magnus Lantto has recently seen success in the last year, while Japan's Ryoichi Tamada is looking for his breakthrough on the global stage.*
 
 # The Decks
@@ -73,7 +73,7 @@ Both players took the early turns of the first game to set up, Lantto playing la
 
 Lantto's [Tasigur, the Golden Fang](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) was met by [Jeskai Charm](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) and Tamada went into beatdown mode. [Mantis Rider](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) joined in, dropping Lantto to 8 life in the next attacks. Just [Hangarback Walker](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) set to one blocked Gideon's next strike as Murderous Cut—cast at full rate—cleared the skies for Lantto.
 
-![](http://media.wizards.com/2015/events/ptbfz/r8_lantto.jpg)  
+![](https://i.ormos.uk/71/2e/712e1e70f5e51b8c64a44026fe4b53874eca4bf00aaf80c1c9bd893b6a662048.jpg)\
 *Lantto's Esper deck seeks advantage through Planeswalkers rather than dragons.*
 
 Lantto dug again with [Painful Truths](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) for two cards, and made a [Tasigur, the Golden Fang](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) appear again. [Fiery Impulse](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) cleared the Thopter token for Tamada before he attacked with another [Mantis Rider](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), and [Jeskai Charm](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) burned through the last life Lantto had left.
@@ -82,7 +82,7 @@ In the second game blue mana appeared early for Lantto, leading to a second turn
 
 [Mantis Rider](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) crashed in for Tamada, after digging with Jace, but Lantto kept the pressure on with [Sorin, Solemn Visitor](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) making creatures hit harder. A second [Mantis Rider](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) was enough for Tamada to take out the Gideon and drop Sorin to just two loyalty.
 
-![](http://media.wizards.com/2015/events/ptbfz/r8_tamada.jpg)  
+![](https://i.ormos.uk/80/29/8029f1fccbfe9cb3c7365d17dc47157b3fb1fa1443aa8b47fc67e1cadac8f920.jpg)\
 *Tamada's Jeskai spells can put most opponents on a very fast clock.*
 
 Lantto went digging with [Painful Truths](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) for three cards, falling to 18 but rising back to 21 on the next attack. Tamada's [Mantis Rider](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s cleared Sorin and started chipping away at Lantto next, being joined by a [Hangarback Walker](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) with two +1/1 counters. [Hangarback Walker](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) for three counters was hit by Tamada's [Silkwrap](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) and things started to fall apart for Lantto.

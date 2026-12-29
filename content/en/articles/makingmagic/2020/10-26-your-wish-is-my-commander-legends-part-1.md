@@ -146,31 +146,31 @@ A little time went by, and the Vision Design team officially started up. The tea
 
 **Ethan Flesicher**
 
-![Ethan Flesicher on CMR Symbol](https://media.wizards.com/2020/images/daily/CMR-Ethan-Flesicher.png)
+![Ethan Flesicher on CMR Symbol](https://i.ormos.uk/07/58/0758e06d7058e33d94fc70fc82f9bb52794de4701d97672f53b6ddc75f6c1167.png)
 
 Ethan (along with Shawn Main) was one of the first people to ever try out my very first Commander Draft prototype—and I was so happy to bring him on board as my strong second on this team. Not only is he truly a great designer, but his deep lore knowledge ended up being incredibly useful when working on *Commander Legends*, and there are a number of deep story cuts he is responsible for. As a huge Commander player, he also managed to finally get a few pet effects onto cards that I think you will all really enjoy.
 
 **Robert Schuster**
 
-![Robert Shuster on CMR Symbol](https://media.wizards.com/2020/images/daily/CMR-Robert-Schuster.png)
+![Robert Shuster on CMR Symbol](https://i.ormos.uk/06/dd/06dd2ae09e57e6e4852266d412f2feffb21eb0ca455ebff4b4ebcd0583629381.png)
 
 Before the official team started and the project was greenlit, it was part of a Hackathon—a weeklong period where we pause other work to explore new projects. The Hackathon ultimately produced three projects that got made more or less as conceived: *Modern Horizons*, *Jumpstart*. . .and *Commander Legends*! Rob was one of my two other teammates on that team, and since he was integral to getting the product greenlit, I wanted him here as a designer. Rob really embodies the spirit of Commander and has been an advocate of the format pretty much since the get-go. On top of it all, he's a very kindhearted and hard worker, and always put in the extra effort on the project: I love working with Rob.
 
 **Andrew Veen**
 
-![Andrew Veen on CMR Symbol](https://media.wizards.com/2020/images/daily/CMR-Andrew-Veen.png)
+![Andrew Veen on CMR Symbol](https://i.ormos.uk/db/6f/db6f1223eaf43eb9c2898b2e5b8633b4eb585fc3c4bdde681f21bbbf796173ec.png)
 
 Andrew is a player who not only knows how to destroy you in a competitive game of *Magic* but also how to have a very fun, social game of *Magic*. He has a background in the kind of skills Play Design would offer and offered a lot of balance insight to the process. He also has a penchant for being willing to push the boundaries and submit some really out-there ideas, which definitely helped add some spice to the set. Andrew has unfortunately since left Wizards to go elsewhere in the gaming world, but I'm very glad I got to work with him on this project.
 
 **Noah Millrod**
 
-![Noah Milrod on CMR Symbol](https://media.wizards.com/2020/images/daily/CMR-Noah-Millrod.png)
+![Noah Milrod on CMR Symbol](https://i.ormos.uk/1f/25/1f2569dcac8330b5683b8f5f3748501943d60823a843b2f3c02277961c509357.png)
 
 Something really important to me about Commander is that when we're making the product, we're pulling in diverse perspectives because Commander has a very broad playerbase. As a result, I often try to have someone who is not a game designer on a Commander team to offer their insights. Noah is someone from outside of game design at Wizards who I felt really had a budding passion for design and great insight on Commander. Noah did a fantastic job, and since then, his design spark ignited, and he has gone on to be a part of many other design teams.
 
 **Gavin Verhey (lead)**
 
-![Gavin Verhey on CMR Symbol](https://media.wizards.com/2020/images/daily/CMR-Gavin-Verhey.png)
+![Gavin Verhey on CMR Symbol](https://i.ormos.uk/b5/08/b508a4259d1a1c1d40843bcd2fceb205c1cdef2ce8daede4bda65f9eff007c4c.png)
 
 Hey, it's me! I led the vision design for the team. I'm sure you all will be hearing plenty from me around *Commander Legends* (and check out [Good Morning *Magic*](https://www.youtube.com/channel/UCvE8Mza7uRuiYlwiSDyJi9A) for a new episode every weekday of *Commander Legends* previews!), so I'll just say this: imagine what you were doing six years ago. Have it in your head? Well, that's not too far from the time I first came up with the idea for *Commander Legends*. It's been a very long path to this moment, and I really hope you all enjoy the set!
 

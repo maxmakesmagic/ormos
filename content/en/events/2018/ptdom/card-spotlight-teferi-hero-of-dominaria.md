@@ -71,7 +71,7 @@ A veteran of eighteen Top 8s at the Grand Prix level and three at the Pro Tour l
 
 "Approach was bad before because all the midrange decks had access to [Negate](https://web.archive.org/web/20180602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate). Now they have [Duress](https://web.archive.org/web/20180602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) instead," he explained. "Also, more decks try to win based on card advantage and slowly developing a board presence. If a black-green deck attempts to grind you out with its big threats and puts you under [Duress](https://web.archive.org/web/20180602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), they've got everything covered. Except for Approach. Then they play right into your game plan."
 
-![](http://media.wizards.com/2018/events/ptdom/nelson_teferi.jpg)  
+![](https://i.ormos.uk/2b/5d/2b5d8cd71e8e9f939f58a870c4bd3d13b0e98f0dcde703626b0b8ad4c1eb42f4.jpg)\
 *Pro player Brad Nelson is suddenly serious about control decks.*
 
 Of course, those same points applied to the ubiquitous red-black decks as well. Curiously, Nelson approached the white-blue mirror with [Approach of the Second Sun](https://web.archive.org/web/20180602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) too.
@@ -160,7 +160,7 @@ Enevoldsen especially liked Teferi in the wider context of the format and the sp
 
 Untapping lands enables [Essence Scatter](https://web.archive.org/web/20180602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter), [Negate](https://web.archive.org/web/20180602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Blink of an Eye](https://web.archive.org/web/20180602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blink+of+an+Eye), or [Seal Away](https://web.archive.org/web/20180602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+Away) in the same turn cycle that the planeswalker hits the battlefield, Enevoldsen pointed out, so even the first ability was protecting its loyalty in a way. "This untapping also takes you straight from five to something like eight mana."
 
-![](http://media.wizards.com/2018/events/ptdom/enevoldsen_teferi.jpg)  
+![](https://i.ormos.uk/95/ec/95ec45f0d98b868e3abf80a8aa5c59b0ccb6eabbc5d2dccae5de19e78871a78d.jpg)\
 *Thomas Enevoldsen exerts control using a White-Blue Teferi build.*
 
 Enevoldsen was worried a bit about losing game one, since the Teferi-only version wasn't able to finish games quickly. "Then again, White-Blue is so great in game one against so many decks," he mused. "What I'm less worried about is not finishing the first game at all. 50 minutes is plenty for Teferi to take full control and then put itself into the library repeatedly, to deck the opponent. People usually concede long before that becomes relevant."

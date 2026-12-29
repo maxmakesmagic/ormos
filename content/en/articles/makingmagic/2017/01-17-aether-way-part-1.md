@@ -80,7 +80,7 @@ render_recovery:
 
 **The Automaton Cycle**
 
-![](http://media.wizards.com/2017/images/daily/5OjP6C7jFw_auto.png)
+![](https://i.ormos.uk/d0/25/d025c7fa66a791a68c898844c09828a2c31bcb146c525877528254cc816716ba.png)
 
 This is an artifact creature cycle in *Aether Revolt*. Each is an artifact creature able to be cast with generic mana that has an activated ability which requires colored mana and does an effect within that color's part of the color pie. This cycle exists for a few reasons. First, *Aether Revolt* has a slightly stronger "artifacts matter" theme than *Kaladesh*, and as such there are more reasons for wanting to get more artifacts into your deck. In Limited, where you only get so many noncreature slots, artifact creatures do a good job of helping you increase your artifact count.
 
@@ -100,7 +100,7 @@ Note that the cards say "Enchant creature or Vehicle" because we wanted to make 
 
 **Aether Inspector / Swooper / Poisoner / Chaser / Herder**
 
-![](http://media.wizards.com/2017/images/daily/9RaQKGidyP_tokens.png)
+![](https://i.ormos.uk/8e/09/8e0981ada89d16bc516f74bb02f5e68e8436eff1dbd57de99d8ea616095f5766.png)
 
 Once the decision was made to not use Fabricate in *Aether Revolt*, there was a problem. *Aether Revolt* has a strong "artifacts matter" theme, especially with the mechanic improvise, which requires a threshold of artifacts to be efficient. One of the ways *Kaladesh* made its "artifacts matter" theme work was creating a lot of artifact creature tokens. That meant that *Aether Revolt* would have to find a flavorful way to create its own artifact creature tokens. This cycle was one such way to do this.
 

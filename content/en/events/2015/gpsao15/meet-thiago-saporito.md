@@ -56,7 +56,7 @@ Brazil is home to Paulo Vitor Damo da Rosa and Willy Edel, two of the greatest p
 
 Many fabled stories have already been written about PV and Edel, so I thought I'd spend a little time getting to know the delightful young man that is Thiago Saporito.
 
-![](http://media.wizards.com/2015/events/gpsao15/Thiago-Saporito.jpg)  
+![](https://i.ormos.uk/f0/03/f00316f0f7b64c817786fd87a1ad702cb115e52dc9cd04e9fa987f434051b5bc.jpg)\
 *Gold Pro (39 Pro Points), Pro Tour* Khans of Tarkir *Top 4, Thiago Saporito* 
 
 # Humble Origins
@@ -111,7 +111,7 @@ The format was Extended and his deck choice was Black Green Death Cloud. While i
 
 In fact, the entire tournament was dominated by Elf Ball, an supremely powerful deck that put six players in the Top 8, including Martin Jůza, Matej Zatlkaj and Tomoharu Saito. When the dust settled, Hall of Famer Luis Scott Vargas was the one who went home with the Champion trophy.
 
-![](http://media.wizards.com/2015/events/gpsao15/LSV-Berlin.jpg)  
+![](https://i.ormos.uk/5b/cd/5bcd8e157482ec4c190faefa855580aa320628f806802f9f4968445cab810882.jpg)\
 *Pro Tour Berlin 2008 Champion, Luis Scott-Vargas* 
 
 His deck was not as good as he thought and quickly crashed out of the tournament (2-4). Saporito ended up visiting the Berlin Zoo, and he was enthusiastic enough to point out that he saw a polar bear. I guess that is kind of a big deal for a South American considering that polar bears are not naturally found in the Southern Hemisphere.
@@ -124,7 +124,7 @@ Saporito was not about to be discouraged just like that. He started to learn abo
 
 In 2010, he unlocked the achievement of "Pro Tour Qualifier Win" and found himself on his way to Puerto Rico. Pro Tour San Juan may have been Paulo Vitor Damo da Rosa's weekend, but Saporito quietly finished in the Top 64. In just his second attempt, he had managed to finish in the money, a sign of great things to come.
 
-![](http://media.wizards.com/2015/events/gpsao15/PV-San-Juan.jpg)  
+![](https://i.ormos.uk/cc/c7/ccc7052c740098111dfea7e48ce0eb56fc0c9ddfac75d232b72741ff1ee8a381.jpg)\
 *Pro Tour San Juan 2010 Champion, Paulo Vitor Damo da Rosa* 
 
 He followed that up with a Pro Tour Qualifier win on Magic Online and attended his third Pro Tour that very same year. After 14 Rounds, he found himself playing for the big bucks once again. Unfortunately, he went from 9-5, to 9-6, to 9-7 to finish outside the money. "My expectations had started to increase then, and this tournament was a huge disappointment."
@@ -141,7 +141,7 @@ Only playing in his 4th lifetime Pro Tour, he had broke into the Top 4 against a
 
 However, he did manage to dispatch (now two-time Pro Tour Top 8 competitor) Ondrej Strasky before falling in the semi-finals to eventual Champion Ari Lax. "It felt like a dream come true and everything I ever wanted. I never expected my success to come so early, I guess I was having a really good weekend."
 
-![](http://media.wizards.com/2015/events/gpsao15/Saporito-PT-Honolulu.jpg)  
+![](https://i.ormos.uk/c3/06/c306bf7e8e8a033047c0b8c2cd10c3a34bcf593991107e6aca542b2fb1f09b85.jpg)\
 *Thiago Saporito at Pro Tour* Khans of Tarkir *in Honolulu* 
 
 When asked if he thinks he is better at Constructed or Limited, he claims that the latter was his stronger suit. "I went 6-0 at the Draft Tables at Pro Tour KTK, so perhaps I am better at Limited. This is the reason why I spend most of my time practicing Standard on *Magic Online*."

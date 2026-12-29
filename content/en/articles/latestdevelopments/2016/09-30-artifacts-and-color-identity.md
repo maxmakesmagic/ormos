@@ -73,7 +73,7 @@ One of the challenges of an artifact set for Limited is color balance. One of th
 
 Here is the dirty little secret of artifacts: they tend to break a lot of the rules we set up for the color pie. It's just true. I remember a discussion about a card in *Commander (2015 Edition)*, [Sandstone Oracle](https://web.archive.org/web/20160930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandstone+Oracle), that started off as a white card, but was killed for color pie reasons. So it became an artifact instead, which was fine. Now, admittedly, artifacts tend to get a little bit worse rate, but when you have a lot of them in the set, you can't make them all that way. You can create a six-mana artifact that taps and sacrifices to destroy a creature, and while it may not be unbalanced in itself, too many cards like that and all of a sudden a green-blue deck can get around the inherent weakness of its removal. No matter what the cost, if you create an artifact that can blow up other artifacts or enchantments, you risk giving black access to something we have kept from it for this long. We needed to find a way to create a ton of artifacts without damaging the color identity of the Limited environment.
 
-![Whirlermaker](http://media.wizards.com/2016/images/daily/cardart_KLD_Whirlermaker.jpg)
+![Whirlermaker](https://i.ormos.uk/7e/18/7e18c568fc63f5401f0bbe23ee8f69ca6110fb6a1b37870664464671e5da9cbf.jpg)
 
 [Whirlermaker](https://web.archive.org/web/20160930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirlermaker) | Art by [Victor Adame Minguez](https://web.archive.org/web/20160930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 

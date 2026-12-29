@@ -75,7 +75,7 @@ No one is going to break Modern. These words rang over and over again across con
 
 Well consider me surprised. Team MTG Mint Card, made up of some of Asia's biggest **Magic** talent, found a new way to attack the format, one that was particularly well suited to deal with the return of [Wild Nacatl](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl). Playing a deck called Blue Moon, the team of Asian superstars are tearing the tournament up, with seven of the eight players on the team making it to Day Two (sorry Kuo!). The deck is based off of the deck that Japan's Ken Yukuhiro played in Pro Tour *Return to Ravnica*. When Yukuhiro began to work with MTG Mint Card, he pitched the idea of playing the deck to them, and the team loved it. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/mtgmintcard.jpg)
+![](https://i.ormos.uk/9d/a5/9da5b5d9e73e5dae4187f778181dc5ad1866d7881d94a59c9c2f709ff27d2843.jpg)
 
  *Team MTG Mint Card brought the greatest innovation to Pro Tour *Born of the Gods* with Blue Moon, a powerful deck that punishes the format's nonbasic mana bases with [Blood Moon](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) and controls the game with blue spells.* 
 

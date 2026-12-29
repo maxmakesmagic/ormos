@@ -68,7 +68,7 @@ You see, Taghoy was only play with 2 counterspells in his entire maindeck. Two [
 
 [Retraction Helix](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix) was used to return [Savage Knuckleblade](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) to Taghoy's hand, and that practically spelt doom for Lee. A defensive [Retraction Helix](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix). Not a good sign at all.
 
-![](http://media.wizards.com/2014/events/gpman15/QF-Taghoy.jpg)  
+![](https://i.ormos.uk/c5/18/c5181f6f187e53d2efa1c462314ba9cba31701e0776c9bde10adf4e59986afb3.jpg)\
 *Double [Stubborn Denial](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial)s do great work for Taghoy Arnulfo Jr.*
 
 **Lee Shi Tian 0 - Taghoy Arnulfo Jr. 1**
@@ -89,7 +89,7 @@ If you understood all of that, you should know that Lee had infinite mana and co
 
 Since he didn't have a creature that could attack, he bounced both of Taghoy's creatures and summoned a pair of [Nyx-Fleece Ram](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx-Fleece+Ram)s. On the next turn, he executed the combo for 699 loops to attack for lethal.
 
-![](http://media.wizards.com/2014/events/gpman15/QF-Lee-Shi-Tian.jpg)  
+![](https://i.ormos.uk/3e/17/3e17b7ec54aa547e524ffacb67e4bba6489415961b3ee586b70bf18d0e4cbac5.jpg)\
 *"If you understood the combo, may I draw my entire deck?"*
 
 **Lee Shi Tian 1 - Taghoy Arnulfo Jr. 1**

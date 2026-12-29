@@ -84,7 +84,7 @@ It's *Modern Masters 2017 Edition* preview week, which means I get to show you a
 
 [Marsh Flats](https://web.archive.org/web/20170228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Flats) hangs out with his friends, so I guess I could show you a few more preview cards.
 
-![](http://media.wizards.com/2017/images/daily/n0K7fqEw4e_fetch.png)
+![](https://i.ormos.uk/9b/8b/9b8b45efce628bd1f5af6d08c1f87704e755c8fd09bcb21b9b32ef69a76f6078.png)
 
 Yes, the *Zendikar* fetch lands are finally back, and you'll be able to get them in *Modern Masters 2017 Edition*.
 

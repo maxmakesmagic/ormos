@@ -73,7 +73,7 @@ I listen to other people. It's a habit I developed a while ago and it has served
 
 I've found that most people who want to tell you something have a reason for it, especially if it falls under the category of advice. Don't get me wrong; I don't take all advice I get, I just listen to it. There is a big difference between listening to what someone tells you and acting on it. I acknowledge that there are wiser people than I in this world, but I also don't sell myself short.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_nightswhisper.jpg)
+![](https://i.ormos.uk/d5/c6/d5c655dd53a937fcdc84fc151c7114d0b326d78187d2fd45cdc5795bce7eafbc.jpg)
 
 [Night's Whisper](https://web.archive.org/web/20140820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night%27s+Whisper) | Art by [John Severin Brassell](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22John%20Severin%20Brassell%22%5D)
 
@@ -87,7 +87,7 @@ BWong
 
 The person I get to listen to the most when it comes to Limited, though, is my [podcasting](http://lrcast.com/) cohost, Brian Wong. For those who don't know him, Brian is a bit of an enigma from the Pacific Northwest **Magic** scene. He's a world-class Limited player but doesn't enjoy traveling to tournaments, so he stays relatively unknown on the professional **Magic** circuit.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/player_wong.jpg)
+![](https://i.ormos.uk/c4/24/c4240beeb4f66c91d9fc45d809175afddb85ff751a5003a0426cd09f900c45eb.jpg)
 
 Brian Wong
 
@@ -103,7 +103,7 @@ The first thing to understand is that in Limited, board state is queen: 99% perc
 
 Not so in Limited.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_chordofcalling.jpg)
+![](https://i.ormos.uk/80/0a/800a6f8574d3cbce0e74283cf3fe82d725832c2f17d0f77b61a1eb95584b04b4.jpg)
 
 [Chord of Calling](https://web.archive.org/web/20140820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) | Art by [Karl Kopinski](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Karl%20Kopinski%22%5D)
 
@@ -124,7 +124,7 @@ If you see a card that is bad in all quadrants, you have yourself an unplayable.
 
 1.  **Opening or Developing**. Cards that are good in the opening stages of a game are usually just cards that you can cast during this part of the game. Two-drop creatures are the bread-and-butter of this stage, but it goes all the way up to five mana or so. Tempo plays and combat tricks flourish here, as well as cheap removal. Cards like this let you get ahead, and stay ahead.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_triplicatespirits.jpg)
+![](https://i.ormos.uk/3a/98/3a989856d6a1df2a139677059638f0adeea08ac6e5e748c2b03af4109d64c3d3.jpg)
 
 [Triplicate Spirits](https://web.archive.org/web/20140820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits) | Art by [Izzy](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Izzy%22%5D)
 
@@ -140,7 +140,7 @@ Opening and developing is really just about making board impact, and being casta
 
     [Amphin Pathmage](https://web.archive.org/web/20140820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amphin+Pathmage) can also be a game-breaker on a stalled board. Just start making your team unblockable and the game ends quickly.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_amphinpathmage.jpg)
+![](https://i.ormos.uk/2b/1b/2b1bdfabd0791c82cd03c2fec3b6ef1061ec872fc54d8800de17858eb1460447.jpg)
 
 [Amphin Pathmage](https://web.archive.org/web/20140820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amphin+Pathmage) | Art by [Mark Winters](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Mark%20Winters%22%5D)
 
@@ -152,7 +152,7 @@ A card that breaks parity does so by being a really big stick or by being a sile
 
     Generally speaking: any spell. If a card is good enough to go in your deck, it's going to affect the board and help push you onto victory. Sure, you'd prefer your big five- and six-drops at this point, but really anything would help turn this great start into a victory.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_lavaaxe.jpg)
+![](https://i.ormos.uk/de/b7/deb76dd35bd0d7ada64c057a2c1faf8001b7fd67dfc4c0ccd12a172bf56c2314.jpg)
 
 [Lava Axe](https://web.archive.org/web/20140820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) | Art by [Brian Snoddy](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Brian%20Snoddy%22%5D)
 
@@ -167,7 +167,7 @@ The best cards here are the ones that slam the door as quickly as possible on th
 
     There are other types of cards, but remember we are focusing on board states here. The come-from-behind cards have to affect the board in a major way.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_hornetqueen.jpg)
+![](https://i.ormos.uk/15/b3/15b3bfa34867d8cf653d9acdf7fd222adcdea020754487212d2d767a3ea3275d.jpg)
 
 [Hornet Queen](https://web.archive.org/web/20140820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) | Art by [Martina Pilcerova](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Martina%20Pilcerova%22%5D)
 

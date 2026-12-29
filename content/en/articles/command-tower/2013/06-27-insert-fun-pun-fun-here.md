@@ -97,7 +97,7 @@ Commander is about experiences. While [crafting a communal](/en/articles/command
 
 Commander is a communal experience, with rules and intention geared to help everyone sit down to fun games. But Commander is also a personal experience, one where your personality and style is on display with ninety-nine card decks and a commander to lead the way. It's also why I asked you an innocuous question two weeks ago: What's the most fun part of building a Commander deck?
 
-![](http://media.wizards.com/images/magic/daily/ct/ct253_thoughtflare.jpg) 
+![](https://i.ormos.uk/31/d8/31d85392f0cdd2d0ac557f001ee6b4c74004cc8ffbdb73a0e1c2c7f86e1d9797.jpg)
 
 Thoughtflare | Art by [David Rapoza](https://web.archive.org/web/20130627000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&artist=[%22david%20rapoza%22])
 
@@ -133,7 +133,7 @@ Those "subtle connections" of creativity and realization can make it tricky to d
 
 In the newspaper-blackout words of Austin Kleon, "[Creativity is subtraction](http://austinkleon.com/2010/01/19/creativity-is-subtraction/)." It can be mindlessly easy to pile up awesome cards that make you smile. It can be devilishly difficult to pare them down. But players like Mike love that experience of switching in and out the minutia of a deck, striking the perfect balance. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct253_cutcard.jpg) 
+![](https://i.ormos.uk/bc/2a/bc2ad76839bb3be7cce92a4e90188e033784c59d841e6f0dc4978ca9b9516fb9.jpg)
 
   
 
@@ -158,7 +158,7 @@ I hear playing **Magic** is pretty neat in of itself, too. Jeffery sees the card
 
 > The most fun part of building a Commander deck has to be the building and tuning process. For me, I start picking all the best cards of the colors I am in and, while exciting to see all the cards that I would love to play with, I then tune and tune and tune. I tune until the functionality of the deck is to my satisfaction and then I compare it to my playgroup to ensure that I have created a deck that will not make my group unfriend me.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct253_unfriend.jpg)
+![](https://i.ormos.uk/28/9f/289f74ee339a0f73639fe9555cf05e89d17c6d23942a1ce3cee97951dda88a45.jpg)
 
 A deck that you *and your friends* enjoy is the bees knees of Commander. Since it's a social format, ensuring that all sides of the battlefield are having fun is a consideration that's hard to define but easy to understand in action. Players like Jeffery do more than understand there's a balance to be struck, but instead actively seek it out so more games end on a fun note.
 
@@ -213,9 +213,9 @@ Join us next week when we look at a very peculiar card in **Magic** 2014. See yo
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/63/32/63329f40b4ec9bc443762265e8ab19a9a9a3f334663ee7949b9d47d704fc8085.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20140219062636/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130830003104/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2014) 
+![](https://i.ormos.uk/e2/67/e267cb4309b67523d26136c040a9c84772ddbc7efc2bcccaef163f5263a76ac5.jpg) [![](https://i.ormos.uk/af/74/af742e3e2559ac24cfd5c31a4919e2dd979d4529b9eedfba7ef28cdeac761d25.jpg)](https://web.archive.org/web/20140219062636/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) ![](https://i.ormos.uk/0e/60/0e600f68496088b48ff98cee8bbe8823927afca66d04f7614342c80d3a1781d4.jpg) ![](https://i.ormos.uk/bb/40/bb40de021b6748aabcd277f4ac997bb999e81525fe569cde1abceeef2ea11960.jpg) ![](https://i.ormos.uk/1c/ba/1cbab1691336e5bc3382524715316a5963c77b920940cc0475783b9c1c16afc3.jpg) [![](https://i.ormos.uk/08/f6/08f6e62c26c24d5bf4a78c0d7e8f7c8bdab40137bde5f836905ebc6d85345ecc.jpg)](https://web.archive.org/web/20130830003104/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2014)
 
   
   
@@ -223,7 +223,7 @@ Join us next week when we look at a very peculiar card in **Magic** 2014. See yo
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

@@ -109,7 +109,7 @@ The game update for this Thursday brings adjustments to cards in Alchemy and His
 
 # Qualifier Play-In Best-of-One This Weekend
 
-![Qualifier Play-In logo](https://media.wizards.com/2022/images/daily/play-in.jpg)
+![Qualifier Play-In logo](https://i.ormos.uk/5e/66/5e66ba6682cb77805d42837d4b53325549fde6f6f80d46cbdbd6903d007790de.jpg)
 
 The [Best-of-One Qualifier Play-In event](https://magic.gg/events/qualifier-play-in) is set for this weekend. This is your opportunity to claim a spot in the August Qualifier Weekend—the final way to qualify for the pinnacle of *MTG Arena* competitive play, the Arena Championship 1!
 
@@ -121,7 +121,7 @@ We're closing in on [this fall's first Arena Championship](https://magic.gg/stan
 
 Early Access returns to the plane where *Magic: The Gathering* began. Join your favorite streamers and content creators in the first experience of *Dominaria United* in *MTG Arena* (and in the first attempts at cracking a new meta with the start of this year's rotation)! The event starts August 30 at 10 a.m. PT and runs through August 31 at 10 a.m. PT.
 
-![Early Access information splash](https://media.wizards.com/2022/images/daily/dmu_early_access.jpg)
+![Early Access information splash](https://i.ormos.uk/6e/26/6e26e28d7ac58443d5e41e7ab1e4612f03623998d483a35f5d24ddbfe881599f.jpg)
 
 Are you a streamer or creator interested in Early Access for *Dominaria United*? We may have room for you to join in the fun. Here are a few ways to get in touch with the right folks for your location to let them know you're available for Early Access:
 

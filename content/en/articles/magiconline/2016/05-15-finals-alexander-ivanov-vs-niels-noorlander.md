@@ -72,7 +72,7 @@ Ivanov, as the top seed of this match, chose Standard as the first format in the
 
 The first game was decided as soon as Ivanov was able to wipe Noorlander's board with [Kozilek's Return](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) and [Fall of the Titans](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Titans), as the reload from Noorlander was answered by [Chandra, Flamecaller](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) when it went down by three loyalty.
 
-![](http://media.wizards.com/2016/events/mtgochamp15/f_ivanov.jpg)  
+![](https://i.ormos.uk/b5/c4/b5c400f0db2fb4ec213d1a16571ef466ac6cbeb697a68dbf9acdc9f89b36c638.jpg)\
 *Alexander Ivanov*
 
 Sitting at 10 life and facing down Chandra, Noorlander was able to stave off the inevitable but ultimately succumbed.
@@ -85,7 +85,7 @@ The third game was won off the back of [Reality Smasher](https://web.archive.org
 
 The first game of Legacy went quickly, as an early [Sneak Attack](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) ensured Niels Noorlander would be able to play a hasty [Griselbrand](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) *and* a hasty [Emrakul, the Aeons Torn](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) in the same turn. Ivanov, as expected, did not survive on the onslaught.
 
-![](http://media.wizards.com/2016/events/mtgochamp15/f_noorlander.jpg)  
+![](https://i.ormos.uk/2b/37/2b37e305ad3902accc3d228f43f6d91f7002830607a37b4044d95d6f74203464.jpg)\
 *Niels Noorlander*
 
 In the second game, Noorlander managed an early [Blood Moon](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), along with a backup copy. This locked Ivanov down to just casting spells from [Mox Diamond](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond), but before Ivanov was able to surmount a real offense, a [Show and Tell](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) from Noorlander allowed him to put [Griselbrand](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) into play, barricading any offense from his opponent for a turn.
@@ -94,5 +94,5 @@ With a second [Griselbrand](https://web.archive.org/web/20160515000000/http://ga
 
 The resulting attack won him the game, the match, and the championship title.
 
-![](http://media.wizards.com/2016/events/mtgochamp15/winner_web.jpg)  
+![](https://i.ormos.uk/51/c8/51c89cc607ca5497508b08b175815fc137f09a9fb061b57486fd3752dff66539.jpg)\
 *Congratulations to Niels Noorlander, this year's *Magic Online* champion!*

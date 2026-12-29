@@ -64,7 +64,7 @@ Lévy started with [Lightning Berserker](https://web.archive.org/web/20150419000
 
 Lévy attacked and brought Hayne down to 11, then made a second [Eidolon of the Great Revel](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) and lost both to [Bile Blight](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight). This got Hayne to 9, sacrificing [Flooded Strand](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) took another point, but that was all the life Hayne would lose this game. He summoned [Dragonlord Ojutai](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) which blocked the incoming [Flamewake Phoenix](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamewake+Phoenix) and then went on offense itself.
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_r10fm_hayne.jpg)
+![](https://i.ormos.uk/33/03/3303a324a8b5761c5acfa8b06cdffe394fde9e8efffb6ec37849c841dac887e9.jpg)
 
 Thanks to [Wooded Foothills](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills) and [Eidolon of the Great Revel](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel)—although Lévy's Big Red was typically very good at not taking too much damage from Eidolon—the 5/4 Dragon only needed to attack three times. It almost didn't come to that, as Lévy cast a pair of [Wild Slash](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash)es to kill it. However, Ojutai teamed up with Silumgar—in the form of [Silumgar's Scorn](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn), that is—and that was it.
 
@@ -76,7 +76,7 @@ Over the next couple of turns, Golems and other creatures traded with Hayne's re
 
 The Golems grimly marched toward victory. They got Hayne all the way to 1, but many were lost along the way to Hayne's never ending barrage of removal spells. Finally, Hayne managed to stabilize with [Tasigur, the Golden Fang](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) and [Foul-Tongue Invocation](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) and even went back to 5.
 
-![](http://media.wizards.com/2015/events/gpkra15/fm10_levy.jpg)
+![](https://i.ormos.uk/8e/25/8e25d7cb91830c10f70ec9b508b1648d12a6dc6013a62cb63f8715487428b01a.jpg)
 
 Soon Tasigur was recurring cards, was turned sideways to attack,was joined by [Dragonlord Ojutai](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai), later by [Dragonlord Silumgar](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar), and was instrumental in delivering the final points of damage.
 

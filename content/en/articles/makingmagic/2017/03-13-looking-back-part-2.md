@@ -120,7 +120,7 @@ I began by figuring out what it would cost to draw each number of cards from fou
 
 I then spent a bunch of time trying to come up with a nice simple name. Back in the day, it was commonplace to leave a name alone and let it go to print if the playtest name felt solid enough. I remember trying a bunch of different names before settling on [Opportunity](https://web.archive.org/web/20170313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity). I made the effect targeted, because it's been my belief that draw effects should be targeted as a default (you can read my argument on the point [here](/en/articles/makingmagic/2012/03-26-point-counterpoint-targeted-card-draw), and a rebuttal [here](/en/articles/latestdevelopments/2012/03-30-point-counterpoint-targeted-card-draw)), and I also felt like there were times you could use it to mill out your opponent.
 
-![Opportunity](http://media.wizards.com/2017/images/daily/cardart_UL_Opportunity.jpg)
+![Opportunity](https://i.ormos.uk/80/79/807905a4a8ee1ccbb18bf399b325b23cbdae7e8afc16294e23b1d6d20a9bd89e.jpg)
 
 [Opportunity](https://web.archive.org/web/20170313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=12822)| Art by [Ron Spears](https://web.archive.org/web/20170313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ron+Spears%22%5d)
 
@@ -200,7 +200,7 @@ One of the conceits of the design was that there was a temporal event that was p
 
 Zur is probably best known for an Orb he made known as the [Zuran Orb](https://web.archive.org/web/20170313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=212628). The [Zuran Orb](https://web.archive.org/web/20170313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=212628) was quite powerful and ended up getting banned. The card that most endeared me to Zur though was a card called [Zur's Weirding](https://web.archive.org/web/20170313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=83343).
 
-![](http://media.wizards.com/2017/images/daily/MM20170313_Zur.png)
+![](https://i.ormos.uk/38/c6/38c60306a8de75d8d2dcda68a94f0c132483d7696446f3717187209b6ab44848.png)
 
 I've told the story of my job interview, where I played Joel Mick to prove I was a worthy hire. (The story is [here](/en/articles/makingmagic/2016/02-23-untold-tales) if you've never read it.)
 

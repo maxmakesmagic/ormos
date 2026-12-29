@@ -74,7 +74,7 @@ Commander design and development teams typically assign one player to each deck,
 
 **Ben Hayes** (lead)
 
-![](http://media.wizards.com/2016/images/daily/Des-Dev_C16_Hayes.png)
+![](https://i.ormos.uk/41/51/415174030457f3141e91b16e3822e4faabc9c5cba5a9342ff543b697e4bbc402.png)
 
 Ben was the lead developer for *Commander (2015 Edition)* and decided to run it back for *Commander 2016*. I worked with Ben as an editor during his previous lead, *Conspiracy: Take the Crown*, and found him to be one of R&D's most excellent collaborators (no small compliment). The whole team reaped the benefits of Ben's experience helming our previous *Commander* product.
 
@@ -82,7 +82,7 @@ Ben tinkered with the white-blue-black-red deck and the theme of artifice.
 
 **Dan Helland**
 
-![](http://media.wizards.com/2016/images/daily/Des-Dev_C16_Helland.png)
+![](https://i.ormos.uk/4f/18/4f18a689d81c206b8a693f8716871d4139c0ee1ded800393153ce044367ddb44.png)
 
 A Swiss army knife of sorts, Dan is a beloved member of *Magic* R&D and responsible for an incredible amount of our efficiency behind-the-scenes. Dan's card designs always play in unique spaces, and that talent for originality made him an excellent addition to our team. My favorite Dan Helland special is [Humble Defector](https://web.archive.org/web/20161025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Defector) from *Fate Reforged*, though a close second exists in *Commander 2016*.
 
@@ -90,7 +90,7 @@ Dan worked on the green-white-blue-black deck and the theme of building up your 
 
 **Yoni Skolnik**
 
-![](http://media.wizards.com/2016/images/daily/Des-Dev_C16_Skolnik.png)
+![](https://i.ormos.uk/5d/b5/5db5738bf6cd67c46c81c4f391f9f9f46393414384ceebdea65d1ffe55a99bf0.png)
 
 Like Ben, Yoni's primary role in *Magic* R&D is as a developer. Yoni's one of our best deck builders in the Future Future League, but he's also got a knack for identifying synergies that might be strong or exploitable. He's a prolific contributor to every team I've seen him on, and a real pleasure to work with—especially since the reduction in his daily punning. Yoni beats me at *Magic* more often than not—more often than anyone, in fact—which I only bring up to demonstrate how great he must be if this is how a saltmonger like myself talks about him.
 
@@ -98,7 +98,7 @@ Yoni wrangled the blue-black-red-green deck and the theme of chaos.
 
 **Ken Nagle**
 
-![](http://media.wizards.com/2016/images/daily/Des-Dev_C16_Nagle.png)
+![](https://i.ormos.uk/c5/eb/c5ebd110d3c53c791ea33351ef31efda6476bf760a3a28f90ae9c36c90547470.png)
 
 Ken served on both the design and development teams for *Commander 2016*, as we always make sure the team has one constant member. Ken's passion for the Commander format exceeds even my own, and he was a font of ideas throughout development whenever we needed to tweak or replace cards. In addition to his own design skills, Ken helped communicate the vision of the design team to us throughout development.
 

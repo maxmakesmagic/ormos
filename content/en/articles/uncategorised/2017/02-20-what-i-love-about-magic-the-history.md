@@ -74,7 +74,7 @@ Fellow Hall of Famer Olle Råde had previously made the finals—and won a Pro T
 
 And that remains true today. Rubin finished 11th at Grand Prix Pittsburgh, is coming off a 19th-place finish at [Pro Tour *Aether Revolt*](/en/articles/event-coverage/undated/pro-tour-aether-revolt), and had two Grand Prix Top 8 finishes last season. Barely at the midpoint of his thirties, I expect that there are still plenty of chapters to be written in his *Magic* history.
 
-![Sylvan Library](http://media.wizards.com/2017/images/daily/cardart_EMA_Sylvan-Library.jpg)
+![Sylvan Library](https://i.ormos.uk/8a/41/8a41d8db02030158390fff2117468f4dda01a66dbdbd443177afaf4145d3e85f.jpg)
 
 [Sylvan Library](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library) | Art by [Yeong Hao-Han](https://web.archive.org/web/20170220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d)
 

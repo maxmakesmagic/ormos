@@ -67,31 +67,31 @@ The Development Team
 
 In [Aaron's article last week](/en/articles/feature/2014/06-23-magic-2015its-in-there), he talked about the design team, and I wanted to give a similar highlight to the development team of the set.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ld20140704_moreno.jpg)
+![](https://i.ormos.uk/af/f5/aff5cfa26d89ff1ad973989834f09112135ee3a126f6ac1bfcf0f9de30d79529.jpg)
 
 **Billy Moreno**
 
 *Magic 2015* marked Billy Moreno's first and only lead of a *Magic* expansion set, although he gained experience working on the development teams for *Avacyn Restored*, *Return to Ravnica*, and *Born of the Gods*, as well as leading the *Commander* (2013 Edition) development. Billy has since left Wizards to return to his home state of Texas and start a family, but many of his contributions to R&D's thinking (as well as the Billy-rule modification to the R&D role) remain in R&D today.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ld20140704_lapile.jpg)
+![](https://i.ormos.uk/ec/19/ec1904f40d1adf2612519d0a2ab52c9b9fdce1abd8ae19bcdb0a584e54327dee.jpg)
 
 **Tom LaPille**
 
 Tom was the senior-most developer on the set, having led *Magic 2012*, *Dark Ascension*, and *Born of the Gods*. When Billy left the company, Tom stepped up to take over the *Magic 2015* file for the last few months of its life, making any of the later FFL changes needed, as well as the final Limited tweaks to the set after our two days of intense drafting. Tom brought a wealth of experience to the set and helped things move as smoothly as possible, as well as helping us all learn from mistakes others had run into in the past.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ld20140704_stoddard.jpg)
+![](https://i.ormos.uk/9c/00/9c006bf165fc5620606f681e718d02049777a36b6b26fc0dfd3d1d76defdf7d5.jpg)
 
 **Sam Stoddard**
 
 That's a-me! *Magic 2015* was my third development team (after *Dragon's Maze* and *Conspiracy*), and the only set I was on for the Theros-year. I also worked on the player pool and campaign content for *Magic 2015—Duels of the Planeswalkers*, using my knowledge of *Magic 2015* to best highlight the most fun cards in the set and to adjust to the ever-changing set in development.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/7hdtdgfasx_mm20140623_main.jpg)
+![](https://i.ormos.uk/3b/0f/3b0f7ea6ef88240243aab690345a2bb4b1207834e14615f81e20065e6ea6bcbd.jpg)
 
 **Shawn Main**
 
 Shawn served two roles on *Magic 2015*—to act as the design rep on the set, and to act as the carry-over member of the design team on the *Magic 2015* development team. Well, actually, Shawn had three-roles—he also was in charge of the fifteen outside-designer cards and keeping in contact with the external designers. He was tasked with facilitating the communication between us and making sure that both sides were happy with [the final cards](https://web.archive.org/web/20140704000000/https://magic.wizards.com/articles/archive/working-some-best-minds-gaming-2014-06-30) that were printed.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ld20140704_lee.jpg)
+![](https://i.ormos.uk/9c/2e/9c2e137f9fb53b44984b728a8094686bc55b30df729c69f274f6ccb279a21f20.jpg)
 
 **Adam Lee**
 
@@ -119,9 +119,9 @@ Nissa, Worldwaker
 
 As you may have seen, Garruk has gone to the evil side, becoming a black-green Planeswalker. Garruk had been our standby green 'walker, but his change meant we needed a new pure-green 'walker to take over Garruk's spot. That meant we would need to use Nissa in similar spots that we would previously use Garruk.
 
-![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_5g4q7v368j.png%0A)
+![](https://i.ormos.uk/7a/e1/7ae105650d162658adb921a35662ddeab9606d8b41be5e8860c8723dd086d2fc.png)
 
-![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_sc088ng6un.png%0A)
+![](https://i.ormos.uk/1f/de/1fde7341fdf5a3f972d583fea6a3a26b3f1318fe3c0529fc9dbb6618ca53f08d.png)
 
 This, in turn, meant Nissa needed to be less Elf-centric [than her first incarnation](https://web.archive.org/web/20140704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane)—both to make her more diverse and because we have worlds without Elves that we go to now and then (such as Theros and Innistrad). Nissa needed to do something different from Garruk, who is a Beastmaster and focused on large creatures. The right space that was hit upon was Nissa being a Druid-type Planeswalker, and dealing with lands, which lines up with [how Nissa has evolved in the storyline](https://web.archive.org/web/20140704000000/https://magic.wizards.com/articles/archive/uncharted-realms/nissa-worldwaker-2014-06-25) This is a space that green is clearly front and center in, and let us easily use Nissa without the needs of Elf-tribal to work where her Planeswalker card showed up.
 
@@ -129,7 +129,7 @@ This change is a lot different from [Liliana of the Dark Realms](https://web.arc
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana%20of%20the%20Dark%20Realms)
 
-![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_kpxi1dpib1.png%0A)
+![](https://i.ormos.uk/0f/11/0f11135ab5fea9b9724b0ff0410e748713e58f44bd6b004fd1712350e08e0b60.png)
 
 One of the great things that Dan's work on the Planeswalkers highlighted to design and development is the need to make our Planeswalkers feel different from each other, something that in the past would sometimes fall by the wayside in the desire to make individually interesting cards. As we continue to make new Planeswalkers, we keep finding that we need to find new mechanical spaces to make these 'walkers feel like their own characters, rather than just re-skinned versions of other characters. There will be some time period, I'm sure, where some overlap exists because of us being more cavalier in assigning abilities in the past, but going forward, I think you will also appreciate how each Planeswalker feeling distinct from others improves their presence in the game.
 
@@ -137,17 +137,17 @@ Slivers
 
 The reaction to the change of the look and feel of Slivers in *Magic 2014* was heard loud and clear and was something we wanted to address in *Magic 2015*. The creative view of the Slivers was that they could appear in a variety of shapes and sizes—and the Slivers in this set run the gamut between the *Tempest*-era insect-like Slivers (best shown on Sliver Hive and [Sliver Overlord](https://web.archive.org/web/20140704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord)) and *Magic 2014*'s more humanoid Slivers, with the majority falling somewhere in the middle.
 
-![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_0a9csysita.png%0A%0A)
+![](https://i.ormos.uk/fc/ef/fcef8aca0a32bcbd6a8203e5955b44241d4a7f97595c59ede6c58dfe507a99f5.png)
 
 ![](https://i.ormos.uk/2b/b4/2bb4cf0286fcfc3b6e9726707a3dd7c7c277e81cd37e008f76cf127412dcde60.jpg)
 
 One of the goals of *Magic 2015* was to give Slivers the opportunity to really shine in Constructed, and we chose the abilities of these Slivers in an attempt to do this. Diffusion Sliver was meant to give the deck more resilience against decks with a ton of spot removal, like Mono-Black Devotion; Belligerent and Venom Slivers give the decks a better matchup against green decks with [Courser of Kruphix](https://web.archive.org/web/20140704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Sylvan Caryatid](https://web.archive.org/web/20140704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) to block; and Leeching Sliver gives the deck another powerful two-drop to help it race other decks.
 
-![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_5g7w2quw19.png%0A)
+![](https://i.ormos.uk/a6/35/a63543ac166400b6c8ec8682b463fc9a2a88e21ac9e83062e24ba8812c447f26.png)
 
-![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_ezogrk0byp.png%0A)
+![](https://i.ormos.uk/3e/f4/3ef48f62eb5f082b95a4f53b24806b0c806350a8e59c98f94566a9bf3fc394a7.png)
 
-![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_y4759599px.png%0A)
+![](https://i.ormos.uk/33/9c/339c9e0cc0a6de5bc60c932e74b7cf0c1e0be8622e63b205b77015d9ec60060e.png)
 
 I don't know if Slivers will make much of an impact at Pro Tour *Magic 2015*, but I do know that the deck that exists for it in Standard is very close to being competitive, so the real question will come down to whether or not Slivers are able to find their spot in the metagame. The variety of abilities the different Slivers offer should provide the deck the ability to combat almost any deck in the metagame and give the deck the tools to be relevant. Only time will tell how close our vision of the deck and the real world end up being to each other.
 

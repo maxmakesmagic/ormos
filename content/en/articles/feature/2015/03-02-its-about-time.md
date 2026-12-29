@@ -148,7 +148,7 @@ I want to give mad props to Ken Nagle, the lead designer of *Fate Reforged*, for
 Did I mention that change is good?
 
 Did I mention that this set was super, super fun to design?  
-![](http://media.wizards.com/2015/images/daily/cardart_dF4BEx30Wj.jpg)
+![](https://i.ormos.uk/62/62/62628233f50dbd9f7436081927384101737447369f7320eaf38b39ef3c594d74.jpg)
 
 Dragonlord Silumgar | Art by [Steven Belledin](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven+Belledin%22%5D)
 
@@ -190,6 +190,6 @@ Oh, hey, there's that blue-black "Ruthlessness" keyword that plays well with del
 
 In just two preview cards, you get a good picture of what has happened to the Sultai clan, and what this New World Order may portend for the rest. This is a cruel world, dominated by five brutal Elder Dragon legends and their Dragon lineages. Watch the skies. Watch the skies and roar!
 
-![](http://media.wizards.com/2015/images/daily/cardart_5adsfjkaREXeZSBsx.jpg)
+![](https://i.ormos.uk/dc/37/dc37e46b72f23b73cf370fbc72ebd967e5b63c3ba3a07ae3fc71f79ea8d61cc6.jpg)
 
 Sidisi, Undead Vizier | Art by [Min Yum](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Min%20Yum%22%5D)

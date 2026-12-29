@@ -66,12 +66,12 @@ They’re far from the only team that decided to make Mexico City their pit stop
 
 If the Europeans traveled a long way, the members of Team MTG Mint Card traveled, literally, half a world away. Led by 18th-ranked Lee Shi Tian and Pro Tour *Dragons of Tarkir* Top 8 competitor Jason Chung, the group decided to forgo the closer trip to Nagoya to acclimate themselves to the region in which they’ll battle in next week’s Pro Tour. Temper the jet lag and play a Grand Prix all in one? Sold.
 
-**![](http://media.wizards.com/2016/events/gpmex16/GPMexicoCity_16_Lee.jpg)**  
+**![](https://i.ormos.uk/e1/30/e130e0039f57e26c84ff096afe8a2d2f49e9c24be90e259d85eeb23f67d9dcaf.jpg)**\
 *18th-ranked Lee Shi Tian and most of Team MTG Mint Card decided to head to Mexico City ahead of next week’s Pro Tour.*
 
 While the teams are a huge part of Mexico City’s narrative, they aren’t the only part of the story. Pascal Maynard was back in Mexico to try and defend his title from a year ago, while several other individuals are here with some personal goals. That includes Chris Pikula — looking for a deep run to earn another shot at the Pro Tour — as well as No. 23 Craig Wescoe, battling without the rest of Team Ultra Pro but looking for his third Grand Prix Top 8 in as many months.
 
-**![](http://media.wizards.com/2016/events/gpmex16/GPMexicoCity_16_Maynard.jpg)**  
+**![](https://i.ormos.uk/1e/ae/1eae3dd0150b502952f1a9c120caea87e49fd9aec3d308cabb950449fe7c2a2c.jpg)**\
 *Pascal Maynard opted for Mexico City rather than the much-closer Vancouver to try and defend his Grand Prix title there.*
 
 With so many of the game’s top players in town for the event, the Grand Prix looks quite a bit like next week’s Pro Tour will look. Luckily for us, that means a lot of great *Magic.*

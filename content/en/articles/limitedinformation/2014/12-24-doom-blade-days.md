@@ -73,7 +73,7 @@ When I came back to the game, removal was everything. You prioritized it over ev
 
 The Doom Blade Days.
 
-![](http://media.wizards.com/2014/images/daily/doombladedays.jpg)
+![](https://i.ormos.uk/f3/9f/f39ff05e23bb2bc1de031ddc49ed37f0b6bca8572a08f6c2c0945b2e6a246bb1.jpg)
 
 For years, people preached of the theory of B.R.E.A.D.
 

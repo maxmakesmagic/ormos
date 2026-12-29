@@ -104,7 +104,7 @@ Head on over to our shiny new event calendar at [MTGO.com/Calendar](https://web.
 
 The *Magic: The Gathering Online* Championship Series, also known as MOCS, is a series of events in which the top *Magic Online* players can earn an invitation to the annual in-person *Magic Online* Championship event, where they compete for a prize pool of $116,000.
 
-![](http://media.wizards.com/2016/mtgo/MTGO_Championship_Black_v2.png)
+![](https://i.ormos.uk/8a/55/8a55724c27c0a8a48f373e85de931c29f968d664247a366d7047f8828cb1450d.png)
 
 After a week of fierce competition, Niels Noorlander emerged triumphant with the title of *Magic Online* Champion! If you missed the live coverage, check out a recap of the events of last weekend on the [coverage page](/en/articles/event-coverage/undated/2015-magic-online-championship).
 

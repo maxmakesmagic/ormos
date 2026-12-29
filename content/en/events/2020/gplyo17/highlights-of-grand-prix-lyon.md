@@ -64,7 +64,7 @@ This was just too good not to share. Thanks to the tireless efforts of cosplayer
 
 Thanks to the work of Nissa Cosplay, Atlas Cosplay and Manju Adventures, the world of Ixalan and Amonkhet came together at Grand Prix Lyon, and the trio spent the weekend taking photos with fans who appreciate what they brought to the community.
 
-![](https://media.wizards.com/2017/events/gplyo17/GP_Lyon17_Cosplay2.jpg)
+![](https://i.ormos.uk/0c/1e/0c1e968db5227e9df1ee95e24dd4168a4f62f945a1979d8795b0702636f6de72.jpg)
 
 # National Teams Warm Up Ahead of World *Magic* Cup
 
@@ -74,7 +74,7 @@ But, in the end, it was a pair of smaller countries that did the best. Before th
 
 "Yeah, this was a good warmup," Kwanchaitunya laughed as they filled out the match slip on their final round.
 
-![](https://media.wizards.com/2017/events/gplyo17/GP_Lyon17_Thailand.jpg)
+![](https://i.ormos.uk/ad/dd/adddaa039f2ee6063ad40beeb5675fdee9bff420fd6b710ed06709146e13f4c0.jpg)
 
 Team Bulgaria wasn't the only squad to finish just below Thailand. Led by Hao-Shan Huang and joined by Cheng Yu Chang and Bo Ruad Chin, Chinese Tapei finished 10-4, as did the Mexican national team of Marcelino Freeman, Jose Daniel Garcia Rosas and Emmanuel Ramirez.
 
@@ -92,7 +92,7 @@ It sure did. Prinzell and Angelin build three decks on their own and played the 
 
 By the way, they finished the tournament 10-4, good enough to pick up Pro Points on the weekend. Talk about overcoming adversity.
 
-![](https://media.wizards.com/2017/events/gplyo17/GP_Lyon17_AngelinTeam.jpg)
+![](https://i.ormos.uk/e4/23/e423d520cf97f025322ad6961c841e5f9845afb2e4b4d8d74625c6b40a92c13d.jpg)
 
 # The Best on Display in Lyon
 
@@ -114,10 +114,10 @@ Twelve wins later and that 0-2 start was a distant memory. The Danish trio just 
 
 All the way to the finals, where they squared off against fellow countrymen Alexander Pasgaard, Kasper Nielsen and Marcus Hensing in a team draft that Larsen – an avid team drafter – described as the moment that his entire *Magic* career to this point had built to. Once there, Larsen took down Nielsen in a tense third-game thanks to a Kinjalli's Sunwing that slowed Nielsen down enough for Larsen's team to crash in for enough to put his team up a match.
 
-![](https://media.wizards.com/2017/events/gplyo17/finals-in-progress.jpg)
+![](https://i.ormos.uk/db/08/db08d607960acb7fced376f1477fc51fcb634f21be4d79637fc1e988553c4def.jpg)
 
 But both Larsen's teammates still faced an uphill battle. Enevoldsen couldn't quite stabilize against Pasgaard's green-blue Merfolk deck before falling to fliers in the first game, and that sent things over to Bonde and Hensing – locked in a tight game three – to possibly decide things.
 
 Bonde and Larsen exchanged a high-five before the final game, and there was never a doubt. Bonde's army of Vampires started the beatdown early, and when [Anointed Deacon](https://web.archive.org/web/20171126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Deacon) arrived to begin powering up [Skyblade of the Legion](https://web.archive.org/web/20171126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyblade+of+the+Legion), things ended in short order – all the excuse Larsen needed to rush to Enevoldsen and wrap him up in a giant bearhug as the trio celebrated becoming the champions of Grand Prix Lyon.
 
-![](https://media.wizards.com/2017/events/gplyo17/LYO_d2closing.jpg)
+![](https://i.ormos.uk/2f/e6/2fe6f79e4a865c4419dcbc2022bf18cc5557aa43bada791aa938579ce55a18b5.jpg)

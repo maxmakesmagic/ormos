@@ -77,7 +77,7 @@ All of this can only mean one thing:
 
 It's a brand-new Brawl format!
 
-![](https://media.wizards.com/2018/images/daily/BlQ6b9GEoo.png)
+![](https://i.ormos.uk/38/8a/388a8a80cb9f5adcf3554cbe3fa1464bf9aad2a49ab15cead676d5c4f628d718.png)
 
 . . . What? You thought I was gonna say something else?
 

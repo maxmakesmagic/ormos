@@ -114,7 +114,7 @@ Jace's consciousness toured Jori's mind, swimming through imagery of goblins str
 
 Unfortunately, Jace also saw the memory of Jori putting her hand on Kendrin's forehead as the dead woman's body crumbled into brittle ribs of gray dust. She had died to the Eldrazi slaughter before she could pass on enough of what she knew.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_WakIySb2h4.jpg)
+![](https://i.ormos.uk/a9/33/a9338d643664193d123f32c10ad6fca4747619db1544b652c0a14e0fd30a15c1.jpg)
 
 Art by [Cynthia Sheppard](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
@@ -152,7 +152,7 @@ Gideon was aghast. "What? Why?"
 
 "I *am* focusing on life and death," said Gideon stonily. "This place is life and death, every minute. I can't—we can't afford another refugee death. I'm not leaving to protect you on a cross-country mission." Gideon nodded at the merfolk. "You have Jori's account. Can't you solve it here, together?"
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_xBBBP3Rc8j.jpg)
+![](https://i.ormos.uk/df/d3/dfd395856c9fc6ec20d447f66d6b3456327167cb3c3b9cb6de7d0d6510827d46.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -188,7 +188,7 @@ He had thought about it, yes. One quick spell, and he could have "convinced" Gid
 
 "Not sure I'd have the same restraint you do," she said. "Seems like there'd always be possibilities *he* would never consider."
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Mind-Sculpt.jpg)
+![](https://i.ormos.uk/f0/9b/f09b404e56757470ae9acb215f99b1114ab6dcc681f137ceef25be4d20ad2849.jpg)
 
 [Mind Sculpt](https://web.archive.org/web/20150902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sculpt) | Art by [Michael C. Hayes](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+C.+Hayes%22%5d)
 
@@ -210,7 +210,7 @@ It was days until they encountered any Eldrazi. They rambled past hedron-studded
 
 When the swarm of Eldrazi spawn crested the hill and scrambled toward the two travelers, the sun was behind them, and light glinted off all the angular elbows and framed the blank cranial faces.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_0XjrBUvvkU.jpg)
+![](https://i.ormos.uk/c5/cf/c5cfbdf97bc54ca2afff0552abf329c50b82b12e8cc298582db8891ae3640cc2.jpg)
 
 Art by [Todd Lockwood](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd+Lockwood%22%5d)
 
@@ -248,7 +248,7 @@ Jace and Jori leapt down from the coach and ran after her, Jori grabbing a halbe
 
 The kor woman had already deployed her lines and was rappelling down into the fissure. "Down here! Quickly!"
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_fILiRuMMOt.jpg)
+![](https://i.ormos.uk/92/9e/929e9df04217db2f43394fa262b5ad60513e3c5333e74ad02898c2ff37850f44.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -268,7 +268,7 @@ Jace's gaze arced up from Jori, who had stopped dead in her tracks—to the kor 
 
 Ulamog.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_OTQBwlQeRf.jpg)
+![](https://i.ormos.uk/48/26/4826b921c16354bed3abc9576c556763c335f12668fe1ba50cc3445c175eb4b8.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -298,7 +298,7 @@ In a flash, Jace perceived the pattern that would develop. The peoples of Zendik
 
 That's why Sea Gate was being attacked by the scions of the Eldrazi. They were the farthest tendrils of Ulamog's spread, reaching out, sensing for the concentrations of population, sensing concentrations of energy.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_7ziyOorHiy.jpg)
+![](https://i.ormos.uk/36/21/36214fd7c3b542b332d0ef6c0787a55e726dcfcbf2626777abb1dd9fabfbf4d5.jpg)
 
 Art by [Slawomir Maniak](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -406,7 +406,7 @@ She stopped hiking. What had she just been saying to herself?
 
 *"Wait, Jace, no?"*
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_WgVLGdHlKz.jpg)
+![](https://i.ormos.uk/c8/4c/c84c4d7cfd06e5f0111ed3d9fdb86315919ddb92b23852c7bfeed3a90e5bec2b.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 

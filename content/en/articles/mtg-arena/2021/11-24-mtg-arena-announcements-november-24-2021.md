@@ -92,11 +92,11 @@ The Gathering is an All-Access Singleton event with no entry! Build a 60-card St
 
 Your first win earns you the Cathartic Reunion sleeve:
 
-![](https://media.wizards.com/2021/images/daily/euy77k89ewt6.png)
+![](https://i.ormos.uk/cc/9f/cc9f4d7fa24ad60630e011418b3adc3001567c903b1e4917363c64d5e99fab05.png)
 
 Your second win earns you the Halana and Alena avatar:
 
-![](https://media.wizards.com/2021/images/daily/c6uuzywfuk3j.png)
+![](https://i.ormos.uk/06/f1/06f155bcc1bb61c4ec4675e4e0389eeab78e3fb54939faeb076c8211deb7596c.png)
 
 Play as much as you want until the event ends, and enjoy!
 

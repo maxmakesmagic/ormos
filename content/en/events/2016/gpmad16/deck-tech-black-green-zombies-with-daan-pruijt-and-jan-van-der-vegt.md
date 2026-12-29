@@ -63,7 +63,7 @@ Most of the players here at Grand Prix Madrid showed up with established archety
 
 # The Players
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_van-der-Vegt-Pruijt.jpg)  
+![](https://i.ormos.uk/81/1d/811dafc5514ae41c16bd1412a2f474866cf635fb1bd31caba75620a5c41f78e5.jpg)\
 *Jan van der Vegt (left) and Daan Pruijt (right)*
 
 Jan van der Vegt is perhaps best known for [streaming](https://www.twitch.tv/dzyl) *Magic Online* on a daily basis, but nowadays he is studying again and working on machine learning. Due to that change in focus, his streams are more sporadic and shorter, but despite his reduced preparation time, he told me that he was having a great time as always at the Grand Prix.

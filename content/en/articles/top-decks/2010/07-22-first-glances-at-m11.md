@@ -222,7 +222,7 @@ Are you ready for your first big tournament featuring the all-new (or all-return
 
 After reading this article you will ... well, you *might* be, let's say. There have been some cool implementations of the new (and "comeback") cards, and in some cases spawning new, different, and expansively diverse archetypes. So don't be surprised when a Mythic Conscription opponent can suddenly defend himself, or crumple—*too* depressed—when the Flashfreeze you've been sandbagging doesn't actually stop Jund's six-drop.
 
-![](http://media.wizards.com/images/magic/daily/td/td100_wooden.jpg)  
+![](https://i.ormos.uk/bc/78/bc7898f8664ba8f9f319c03c37376399de08d574690d479a79e913fd0cf635ed.jpg)
 
   
   
@@ -308,7 +308,7 @@ These first two decks come from an Amsterdam Pro Tour Qualifier held in Chiba, J
 
 Pro Tour Qualifier winner Sakurai Taiki enhanced his Mythic Conscription deck with what will probably be the most played M11 card overall, Mana Leak; additionally, he deftly navigated the shifting metagame by making his creature deck more resistant to Mana Leak itself.
 
-![](http://media.wizards.com/images/magic/daily/td/td100_manaLeak.jpg) 
+![](https://i.ormos.uk/0d/11/0d1126bdf9cbeaa78998b0c5168061aa62d0937a1f017bf5138911a3f8044d36.jpg)
 
   
 
@@ -322,13 +322,13 @@ Make no mistake, the tools and the card choices look similar, but this is a comp
 
 We mentioned that Taiki's deck not only plays Mana Leak, but seems more prepared for Mana Leak itself. 
 
-![](http://media.wizards.com/images/magic/daily/td/td100_trap.jpg) 
+![](https://i.ormos.uk/7e/80/7e80812210ff73121dfb41f45d1c1323acf9a8726c745130885e6e850fa9bda3.jpg)
 
   
 
 Note those three Summoning Traps. When he goes for a Lotus Cobra second turn and the opponent smugly shows him a brand-spanking-new Mana Leak, Sakurai might just freebie out that Summoning Trap.
 
-![](http://media.wizards.com/images/magic/daily/td/td100_3Cards1.jpg) 
+![](https://i.ormos.uk/62/a2/62a2cfa40e981897b828285c65f62ee8b53ccd2553cb5a6038e217d1206661ec.jpg)
 
   
 
@@ -406,7 +406,7 @@ The PTQ finalist was also a Mana Leak miser.
 
 With this deck we see essentially a wholesale return to the permission-based White-Blue decks from the Tap-Out / Planeswalker builds we have been used to for the past several months. Does Junichiro's deck ultimately win with planeswalkers? Yes. But the process of getting into a winning position is quite different.
 
-![](http://media.wizards.com/images/magic/daily/td/td100_3Cards2.jpg) 
+![](https://i.ormos.uk/30/31/30310b20df322e6c457ea7f152d77979e807be52f52417230224ff35915a31ee.jpg)
 
   
 
@@ -488,7 +488,7 @@ Jumping from a White-Blue regression to a radically different take on the colors
 
 Siira's deck is extraordinarily disruptive. Yes, he added Mana Leak like almost every other blue mage. But in addition we have Duress, Inquisition of Kozilek, and, conditionally, the great Esper Charm!
 
-![](http://media.wizards.com/images/magic/daily/td/td100_3Cards3.jpg) 
+![](https://i.ormos.uk/cb/2b/cb2bb923073b119ede7d5da56a17bb78c88f56ac3671a078a864b83bee9f7caf.jpg)
 
   
 
@@ -496,7 +496,7 @@ So what did he cut?
 
 Well there is not one Spreading Seas in either the starting sixty or the sideboard. Even more unusual: All manner of board-sweepers—a combination of not just Day of Judgment but All Is Dust, too—are in the sideboard. 
 
-![](http://media.wizards.com/images/magic/daily/td/td100_graveTitan.jpg) 
+![](https://i.ormos.uk/94/a6/94a6eca83d19805f1aeb72e9f91007f3fbd2d5fea128002c04531d8288e1fc1f.jpg)
 
   
 
@@ -575,7 +575,7 @@ Speaking of Grave Titan, the bad guys have also adopted M11's biggest threat.
 
 A superficial comparison might be Grave Titan versus Broodmate Dragon. At the same mana cost, Grave Titan offers more power, across three bodies (instead of two). As a top deck, it is probably stronger, giving the opponent less value on a Gatekeeper of Malakir or Consuming Vapors. In addition, the ongoing 2/2 production is quite synergistic with Sarkhan the Mad.
 
-![](http://media.wizards.com/images/magic/daily/td/td100_vs.jpg) 
+![](https://i.ormos.uk/1f/bb/1fbb7acbe6ceba6292fcac7135524141925235a482acc5866450f32679558496.jpg)
 
   
 
@@ -659,7 +659,7 @@ Pearson's deck is from a Midwest Masters Qualifier held by [Professional Event S
 
 This is a nice implementation of Fauna Shaman as a toolbox + card advantage engine. Obviously the deck can start dumping Vengevines with the ability to re-buy them at any point for free cards. Subtly, Robert could also go and get a Ranger of Eos, which is basically like tutoring for a 3/2 Concentrate (or more, with Vengevine).
 
-![](http://media.wizards.com/images/magic/daily/td/td100_fauna.jpg) 
+![](https://i.ormos.uk/35/f6/35f6cf6d14950e52a24075bd97a0e9e07164aabafc8955a09888a04bc735017b.jpg)
 
   
 
@@ -749,7 +749,7 @@ The same organizer, Professional Event Services, also ran a Pro Tour Qualifier t
 
 This is a straightforward hybridization of Next Level Bant and Mythic Conscription, only this time, with feeling.
 
-![](http://media.wizards.com/images/magic/daily/td/td100_3Cards5.jpg) 
+![](https://i.ormos.uk/6b/1a/6b1ac5a0badd92ec0ac24bd72e09440489867bb5a0eede085a1864e5adb5c79a.jpg)
 
   
 

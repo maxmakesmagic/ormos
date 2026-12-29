@@ -65,7 +65,7 @@ Head to a [store near you](https://web.archive.org/web/20180807000000/http://loc
 
 [Yesterday](/en/articles/how-to-build/2018/08-06-personalizing-commander-2018-exquisite-invention) I showed you how to personalize "Exquisite Invention," the blue-red artifacts deck from *Commander (2018 Edition)*. In that article I covered a few of the reasons why you might want to swap out cards from your brand-new preconstructed deck, so lets just jump right into how I'd go about making "Adaptive Enchantment," the green-white-blue (Bant) enchantments deck, my own.
 
-![Arixmethes, Slumbering Isle](https://media.wizards.com/2018/images/daily/cardart_C18_Arixmethes-Slumbering-Isle.jpg)
+![Arixmethes, Slumbering Isle](https://i.ormos.uk/c5/80/c58070e9a8076d8e6e3d921584b628d13178ee0ceccb34581cfaae5ac0869cc5.jpg)
 
 [Arixmethes, Slumbering Isle](https://web.archive.org/web/20180807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arixmethes%2C+Slumbering+Isle) | Art by: [Dimitar Marinski](https://web.archive.org/web/20180807000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDimitar%5D+%5BMarinski%5D)
 

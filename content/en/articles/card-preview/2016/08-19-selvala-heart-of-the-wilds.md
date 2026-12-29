@@ -76,7 +76,7 @@ This is not a desire that easily translates to card form, though, which is why I
 
 From a character perspective, Selvala is both interesting and unusual. She's a member of the Paliano high court, a beloved champion of the common people, and one of Brago's closest friends and allies. During Brago's reign, Selvala spent a lot of her time exploring the wilderness in search of interesting animals that she could bring back to the High City. When last we left her, she had been thrown in prison for killing Brago in an act of mercy. Grenzo released Selvala in hopes that she'd kill Muzzio for him, but she escaped into the wilderness instead.
 
-![W](http://media.wizards.com/2016/images/daily/c4rdar7_bDZbfsjC3b.jpg)
+![W](https://i.ormos.uk/b2/6f/b26f61ea34b7ee8e7a8159edd1d5d40266de74897701f6cf93f8fc46331830ce.jpg)
 
 [Worldknit](https://web.archive.org/web/20160819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldknit) | Art by [Adam Paquette](https://web.archive.org/web/20160819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bAdam%5d+%5bPaquette%5d)
 

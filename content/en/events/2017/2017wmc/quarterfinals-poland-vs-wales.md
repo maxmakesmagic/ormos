@@ -69,7 +69,7 @@ It was there they met Poland, a team that a few months ago most wouldn't have gi
 
 While most people were looking at the super-teams from Japan, the United States, and Brazil as the teams worth watching, this quarterfinals meeting proved that the World *Magic* Cup has talented teams up and down the roster. By making the Top 8, all six players involved were guaranteed a Pro Tour invite to further make their mark on the game.
 
-![](http://media.wizards.com/2017/events/2017wmc/qf_poland_wales.jpg)  
+![](https://i.ormos.uk/96/d1/96d1cc7ed0f89d50cde35e7c638c3d311ff7fd61316296fc4c31a0549b24d364.jpg)\
 *While neither Poland or Wales were expected favorites coming in to the weekend, both teams have consistently impressed in Friday and Saturday's rounds, rightfully earning their spot on Sunday.*
 
 But first, there was the business of this Top 8 to settle. And only one—the Polish or the Dragons—would advance to the semifinals.
@@ -82,7 +82,7 @@ Undoubtedly the one that promised the most action immediately was the red-on-red
 
 The first game was a demonstration of exactly that, as Griffiths fended off an early assault with removal spells, all while ticking up his [Treasure Map](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Map) for a payoff later. Both players traded resources until both sides were looking for gas—and Griffiths's life total suffered—but he turned the corner with an explosive turn of his own: transforming [Treasure Map](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Map) and using the Treasure Tokens to cast [Glorybringer](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) and [Sand Strangler](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sand+Strangler), swinging the board totally in his favor and putting his team up a game.
 
-![](http://media.wizards.com/2017/events/2017wmc/qf_wales.jpg)  
+![](https://i.ormos.uk/e4/0b/e40b19233efe8e8ab5693ae0cc8dd2fed12f9fa5d7ac8f2167ee1809c002950f.jpg)\
 *Wales won the hearts of many with their outfits at the World *Magic* Cup, but by Sunday, they had also won the respect of many with their incredibly good play.* 
 
 However, on the next table over, Poland's Grzegorz Kowalski found [The Scarab God](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) to tilt the Energy mirror in his favor against Aaron Boyhan.
@@ -93,7 +93,7 @@ As expected, first blood came in the red matchup, with the key moment coming on 
 
 It didn't last long. Boyhan resolved [Nissa, Steward of Elements](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Steward+of+Elements), but a disastrous River's [Rebuke](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuke) from Kowalski was enough to end the match and send things to Game 2 between Glogowski and Rolph, where the Polish were up a game thanks to a seemingly endless supply of Drake tokens that eventually broke through Rolph's grip of removal.
 
-![](http://media.wizards.com/2017/events/2017wmc/qf_poland.jpg)  
+![](https://i.ormos.uk/f0/80/f080102c06c7c622fa60865151babbb26e48fe72552f60c909fc788f9a164832.jpg)\
 *With Pro Tour mainstays at the helm, Poland piloted their way to the Top 8 and were looking to take down the whole thing.*
 
 Things were looking much better in the second game. Rolph had a board full of creatures, with Liliana, Death's Mastery providing a stream of tokens. If Glogowski couldn't find an answer soon, there wouldn't enough Drakes in Amonkhet to save him from Death's Majesty, though the turn Liliana reached seven loyalty, he did create a pair of fliers from double [Drake Haven](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Haven) to try and claw back into the game. [The Scarab God](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) looked to end that plan, and suddenly Poland was right back on the back foot looking desperately for a way to stem the bleeding.

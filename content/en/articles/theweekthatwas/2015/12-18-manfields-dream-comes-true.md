@@ -70,7 +70,7 @@ Seth Manfield just had one of the greatest weekends in competitive *Magic* histo
 
 That was all fine for Manfield, who proceeded to end Day One of the event with a 6-1 record—including two wins against former Player of the Year Yuuya Watanabe—as the tournament frontrunner. He would not lose again on the weekend. He went 7-0 the rest of the way in the Swiss, and proceeded to take down both Sam Black and former Player of the Year Owen Turtenwald. Manfield, who had been a bundle of nerves throughout the Top 8, seemed to burst with emotion as all his preparation culminated in a $50,000 check and the title of World Champion. It was also marked the first time an American had won that title since Hall of Fame pro Jon Finkel won it more than a decade and a half ago.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150904_Manfield.jpg)
+![](https://i.ormos.uk/9d/15/9d15d9a350d7269dc443dc4c75f177f7ec68e976576aaabf02a6f8682a73a5ec.jpg)
 
 *Seth Manfield, 2015* Magic *World Championship Winner*
 
@@ -82,7 +82,7 @@ Manfield would connect with a collection of players that have been called Team L
 
 "A good friend of mine, Steve Rubin, was called the dark horse going into the event, and I was very much a dark horse as well. I haven't put up the kind of results that some of the other household names of the tournament have, but I knew that I had the ability to put up the performance I did," said Manfield of his mentality heading into the World Championship. "I tried not to buy into the hype around which players were expected to do well and which weren't, because if I did I would have lost confidence—I wasn't a high pick when fellow players started fantasy drafting the people they expected to do the best. I feel like now I have proved that I can compete with any *Magic* player, on any stage, and that is a great feeling."
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150904_Manfield-Team.jpg)
+![](https://i.ormos.uk/34/a5/34a57dbf0482bba8add4f69686a7848bbb19c7cac09c2bc3d7553924352339d2.jpg)
 
 *Seth Manfield and members of his team*
 
@@ -100,7 +100,7 @@ Perhaps the turning point of Manfield's season came just days before he went to 
 
 Nobody goes to a *Magic* tournament and expects to go 15-1 on the weekend, especially against a field like the one that competed for the World Championship. Manfield more than exceeded his own personal goals at the tournament, which included showing the world he was as good as he believed himself to be at the game.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150904_Manfield-Nelson.jpg)
+![](https://i.ormos.uk/d6/eb/d6eb7c6e987ad75778152b274a84fe6d1c4b1cba261500716660f248c94fac67.jpg)
 
 *Brad Nelson congratulates new World Champion Seth Manfield*
 

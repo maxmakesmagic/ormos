@@ -150,7 +150,7 @@ render_recovery:
 ---
 Pro Tour Nagoya is [this weekend](/en/events/2011/nagoya11/magic-weekend-nagoya-event-information). Some of the finest players in the world will get a chance to show off their skills at *New Phyrexia/Mirrodin Besieged/Scars of Mirrodin* booster draft and their newest concoctions for the relatively unexplored *Scars of Mirrodin* block constructed format. 
 
-![](http://media.wizards.com/images/magic/daily/li/li146_nph.jpg) 
+![](https://i.ormos.uk/b2/5a/b25a8d5293b84538b8a2483a47a408d9ac81f0011fe9e2cead14bbd884971dab.jpg)
 
   
 
@@ -274,7 +274,7 @@ But if you stay sharp on your feet, and you read your signals as carefully as po
 
 It's important for your limited deck to have a real game plan at every stage of the game, and the ability to excel at one (or more) stages of play. At the very least, you need to stay competitive during the early-middle stages of the game, and a way to win should the game go long. Even if you end up drafting a hyper-aggressive deck, you're going to want some direct damage, some evasion creatures, or some other way to close out the game should your opponent survive your initial onslaught.
 
-![](http://media.wizards.com/images/magic/daily/li/li146_maul.jpg) 
+![](https://i.ormos.uk/90/9c/909c2d1a73fb63e8234bf78eb2fa6097c20351b3bb99e394c3234fa8e658ec3d.jpg)
 
   
 
@@ -302,7 +302,7 @@ While they don't serve exactly the same function, dinosaurs like Alpha Tyrranax 
 
 A card is considered good when it has a very powerful effect for its cost. Porcelain Legionnaire is considered a strong card because you can play it on turn two. If Porcelain Legionnaire cost as much to cast as a Thundering Tanadon then it would be borderline unplayable. Why? Because there are plenty of far more powerful things to do for 4-6 mana than simply play a 3/1 first striker.
 
-![](http://media.wizards.com/images/magic/daily/li/li146_legionaire.jpg) 
+![](https://i.ormos.uk/5f/53/5f531898f66495447621aa70a7a43557abfa34124019893ed7d8be5b0fb75006.jpg)
 
   
 

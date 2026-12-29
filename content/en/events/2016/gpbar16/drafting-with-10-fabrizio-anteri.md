@@ -61,7 +61,7 @@ render_recovery:
 ---
 Fabrizio Anteri, currently ranked 10th in the Top 25 Rankings, is, among other things, pretty good at new Limited formats. The last time a new Limited format debuted at a Grand Prix the weekend before a Pro Tour, [he won the whole thing!](/en/articles/event-coverage/undated/grand-prix-mexico-city-2016)
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_anteri1.jpg)
+![](https://i.ormos.uk/3c/d9/3cd9cec2749223df0eb1870fa661c3f83908beca610a0cc8d4b18d52c91dbb16.jpg)
 
 Here in Barcelona, he went into the second draft with eleven wins and one loss, which meant that he might be able to keep this streak alive.
 
@@ -83,7 +83,7 @@ After the first booster, the packs had indeed led Anteri into a black/green dire
 
 **Pack 2**
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_anteri2.jpg)
+![](https://i.ormos.uk/57/58/575818a1e04399cf46925d698e48fcb2a2b1dab8bb2a1877027a5dddaa084cf3.jpg)
 
 Once the boosters were opened, everyone again held up the double-faced cards they had. Kazanskis showed Gatstaf Arsonist (which would be passed to Anteri but would be useless for him), Anteri himself opened Hinterland Logger (a decent card, but not something that he would be happy to first-pick), and Vila revealed both Westvale Abbey and Aberrant Researcher (and quickly took Westvale Abbey).
 
@@ -165,4 +165,4 @@ Double-faced action for the third time! Anteri opened Gatstaf Arsonists, Vila re
 
 After two rounds, Anteri had gone 1-1 with his deck, which meant that he would have to win his last round to have another chance at Top 8 glory …
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_anteri3.jpg)
+![](https://i.ormos.uk/8b/c6/8bc6827ec90fabc850e41cbd7201e3e444f844932246621f1f5c6f8434ea823c.jpg)

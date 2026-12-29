@@ -84,7 +84,7 @@ But the entire picture isn't quite complete without dipping our toes into the mu
 
 Well, hold your breath and snap on your goggles, because we're diving in!
 
-![Inkfathom Infiltrator](http://media.wizards.com/2017/images/daily/cardart_SHM_Inkfathom-Infiltrator.jpg)
+![Inkfathom Infiltrator](https://i.ormos.uk/d7/88/d78873c4bd0bfc07d86fab1f446762490d820716f3489c7cd99c858143af6c3b.jpg)
 
 [Inkfathom Infiltrator](https://web.archive.org/web/20170316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=154401) | Art by [Jesper Esjing](https://web.archive.org/web/20170316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jesper+Ejsing%22%5d)
 
@@ -142,7 +142,7 @@ Additionally, in this particular example, the fetch lands significantly fix your
 
 But there is something to watch out for here. And that's about the weight of too many life loss cards.
 
-![Weight of the Underworld](http://media.wizards.com/2017/images/daily/cardart_BNG_Weight-of-the-Underworld.jpg)
+![Weight of the Underworld](https://i.ormos.uk/20/d9/20d9d95bb8c628217848d1292a1894fadcdfb594612e58310701fa455c0ad3f0.jpg)
 
 [Weight of the Underworld](https://web.archive.org/web/20170316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weight+of+the+Underworld) | Art by [Wesley Burt](https://web.archive.org/web/20170316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -158,7 +158,7 @@ The matchup you're playing also *really* matters when it comes to how much life 
 
 In a control mirror match, you can often pay life with little regard for the results. I've taken damage from putting my [Hallowed Fountain](https://web.archive.org/web/20170316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain)s onto the battlefield untapped just to bluff cards more times than I can count. This is the matchup where you can fire off all the [Painful Truths](https://web.archive.org/web/20170316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) for three cards you want and you're likely going to be okay until you're at the point where you would either certainly win or lose anyway.
 
-![Promise of Power](http://media.wizards.com/2017/images/daily/cardart_MIR_Promise-of-Power.jpg)
+![Promise of Power](https://i.ormos.uk/08/2f/082f7a1f4891e82bab7ac24a1e7a40e61b2351b094a80bfbd166dedbf4c03fb2.jpg)
 
 [Promise of Power](https://web.archive.org/web/20170316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power) | Art by [Kev Walker](https://web.archive.org/web/20170316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 

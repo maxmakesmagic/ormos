@@ -84,7 +84,7 @@ It's *Tempest Remastered* Week! Which means we're going to be talking all about 
 
 My father Gene lives in Tahoe City, California. Back in the early days, R&D used to fly to my dad's house and go on skiing trips (and occasionally even work on *Magic* sets—the initial design for *Invasion*, for instance, was done at my dad's house). We'd ski by day and play *Magic*, and other games, by night. My dad is a longtime game player and I had gotten him into *Magic*, so he really enjoyed our visits. I remember one trip, pretty much everyone working on *Magic* was all on one plane heading to my dad's and we realized if the plane went down *Magic* would be in big trouble.
 
-![](http://media.wizards.com/2015/images/daily/cardart_QalSismaBehemoth.jpg)
+![](https://i.ormos.uk/be/09/be09643f5fa35febc64b24ec5f58e423315aa6f4de725d0e2c4644d69680ad46.jpg)
 
 [Qal Sisma Behemoth](https://web.archive.org/web/20150427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qal+Sisma+Behemoth) | Art by [Evan Shipard](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Evan+Shipard%22%5d)
 
@@ -270,7 +270,7 @@ I designed Scragnoth because I was sick of playing against control decks, and fe
 
 This is the card Watchdog. Now while I'm happy with its design, I want to talk about something that I've found almost everyone misses. Look closely at the art. Do you see [Tahngarth](https://web.archive.org/web/20150427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tahngarth) sneaking by the Watchdog? You see he jumped aboard the Predator as it was leaving after its attack on the Weatherlight and is now sneaking in to rescue [Karn](https://web.archive.org/web/20150427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn), [Sisay](https://web.archive.org/web/20150427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sisay), and [Takara](https://web.archive.org/web/20150427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takara). He would later get caught but in this art he's actually being effective. I find that very few people ever notice Tahngarth.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Watchdog.jpg)
+![](https://i.ormos.uk/a5/c3/a5c3000392d68a52f588e319147c01eaf55404afcde9bb78ba259de5f1604b7d.jpg)
 
 [Watchdog](https://web.archive.org/web/20150427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchdog) | Art by [Richard Kane Ferguson](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Kane+Ferguson%22%5d)
 

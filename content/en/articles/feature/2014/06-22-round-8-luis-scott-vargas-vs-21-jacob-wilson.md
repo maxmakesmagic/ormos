@@ -87,7 +87,7 @@ Another [Master of Waves](https://web.archive.org/web/20140622000000/https://gat
 
 **Jacob Wilson 1 - 0 Luis Scott-Vargas** 
 
-![](http://media.wizards.com/2014/events/gpchi14/r8_wilson.jpg)
+![](https://i.ormos.uk/6b/eb/6beb32ccee634972df74c8919cefedfa7398bc70446a63134568b79576a4f6f2.jpg)
 
 *No. 21 Ranked Player Jacob Wilson* 
 

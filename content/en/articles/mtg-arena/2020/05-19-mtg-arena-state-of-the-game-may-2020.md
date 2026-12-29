@@ -72,11 +72,11 @@ If you happened to miss both our [announcement stream](https://www.twitch.tv/vid
 
 It's even got an Eldrazi!
 
-![](https://media.wizards.com/2020/images/daily/Ulamog-Arena.jpg)
+![](https://i.ormos.uk/8f/39/8f399fdaa60c7e1a4000043ca118973cdf64bf2d107d77f2e2a26c9700e0e80d.jpg)
 
 Purchasing the Historic Anthology III bundle will add playsets of all 27 cards to your collection and will be available for 4,000 gems or 25,000 gold. You'll also have the option to craft individual cards using Wildcards of the appropriate rarity (1:1).
 
-![](https://media.wizards.com/2020/images/daily/ha3_new.jpg)
+![](https://i.ormos.uk/60/25/6025aa45b4d6ddb12abb28334f0334faff3cbadf425ea608604421491840480a.jpg)
 
 This is the last Historic Anthology bundle we have planned for this year, as between Standard card sets, *Jumpstart*, *Amonkhet*, and other Pioneer-focused set remasters, we'll be adding a bunch of additional cards to this format from a variety of different places. We've said it before, and we'll say it again—we'll be continuing to support Historic as we expand our Eternal format offerings, both with cards that fall outside the realm of Pioneer and Standard and through various Historic-focused events and play queues.
 
@@ -92,7 +92,7 @@ And before you ask—you'll receive full play rewards for Historic Ranked, inclu
 
 Now that Player Draft is so last month's game update, it's time to bring another fan-favorite format to *MTG Arena*—Cube Draft!
 
-![](https://media.wizards.com/2020/images/daily/arena_cube_draft.jpg)
+![](https://i.ormos.uk/83/5b/835babef8a5edb777552074b2fd67cd09b4cc233aca0f66605ffdf611c161dde.jpg)
 
 Our cube consists of 555 cards pulled from everything that's available in *MTG Arena*—including both *Ikoria: Lair of Behemoths* and Historic Anthology III cards. You'll open three "booster packs" that contain 15 cards and draft them against your fellow players. Each pack may contain multiple exciting rares and mythic rares, so don't let the card on the top left distract you from the rest of the pack! It's also important to note that like Cube Sealed, Cube Draft will be a "phantom" event, which means the cards will *not* be added to your collection.
 
@@ -102,7 +102,7 @@ But wait! There's still time for one more new event we're adding to *MTG Arena*,
 
 # Introducing: The Arena Open
 
-![](https://media.wizards.com/2020/images/daily/arena_open_1.jpg)
+![](https://i.ormos.uk/ef/0b/ef0b2bff83cd7e73549d957dbe92397d91cc09e29cbc783e1035a2bd41fa0fa6.jpg)
 
 In the April State of the Game, we briefly mentioned a new type of competitive experience with a short duration and high skill cap, providing ways to win significant rewards beyond gold, gems, and booster packs in *MTG Arena*. We also mentioned that, given the circumstances surrounding us, this is something we've decided to fast track a bit to provide even more ways for you to compete from the safety of your home. We are now ready to share more about it, as we prepare for the (first) Arena Open!
 

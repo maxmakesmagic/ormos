@@ -71,7 +71,7 @@ render_recovery:
 
 Here's a rhetorical question: How did you learn the rules of Commander?
 
-![](http://media.wizards.com/2014/images/daily/cardart_carefulstudy.jpg)
+![](https://i.ormos.uk/a8/e1/a8e1ee46a49451a145ebd5e16c0f57b5f92b54e6063b9da94db489aba5b4ec93.jpg)
 
 [Careful Study](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) | Art by [Scott M. Fischer](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Scott+M.+Fischer%22])
 

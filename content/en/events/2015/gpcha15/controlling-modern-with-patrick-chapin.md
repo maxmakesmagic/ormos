@@ -81,7 +81,7 @@ To hear Chapin tell it, control decks are here to stay. And, watching him march 
 
 "In the past control hasn't been the color combination with the best cards, but right now Grixis is the color combination with the stuff it's gotten recently," he explained. "The format is going to adapt some, but as long as these cards are legal Grixis is going to be a tier one deck."
 
-![](http://media.wizards.com/2015/events/gpcha15/Chapin-EDITED.jpg)  
+![](https://i.ormos.uk/bd/ad/bdadb1082b5aa3ac2cd60833367c900f01868a662b1f062661a6e3acaf048043.jpg)\
 *Patrick Chapin* 
 
 <section class="archive-deck" data-deck id="patrick_chapin__grixis_control">

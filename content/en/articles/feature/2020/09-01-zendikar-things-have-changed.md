@@ -81,7 +81,7 @@ Before we get to changes, let's talk about the biggest thing that's stayed the s
 
 # THE ROIL
 
-![Into the Roil](https://media.wizards.com/2020/images/daily/7Zpx4xvo2K.jpg)
+![Into the Roil](https://i.ormos.uk/15/7e/157ef87e485273e3cbf1ab6bd9665eb741a638a456cb80c5846fbc15c3a7962b.jpg)
 
 [Into the Roil](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) | Art by: [Campbell White](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Campbell%20White%22%5D)
 
@@ -93,7 +93,7 @@ While the Roil maintains its course down below, something peculiar has occurred 
 
 # THE SKYCLAVES OF THE ANCIENT KOR
 
-![Skyclave Colonnade](https://media.wizards.com/2020/images/daily/WCuhso1eyk.jpg)
+![Skyclave Colonnade](https://i.ormos.uk/e5/7e/e57e6d51742549aeb20dfbdf31ef19a920045305280c65e03e8d8e969554854b.jpg)
 
 Skyclave Colonnade | Art by: [Johannes Voss](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -103,7 +103,7 @@ The great capital city of Makindi, which gave its name to this kor empire, was i
 
 # THE FALL OF THE SKYCLAVES
 
-![Emeria, Shattered Skyclave](https://media.wizards.com/2020/images/daily/6sNWrpFJhp.jpg)
+![Emeria, Shattered Skyclave](https://i.ormos.uk/bc/52/bc5236b85ad608083b4a6fcb4bde44426fa37adce02b06299272825ad8bd213c.jpg)
 
 Emeria, Shattered Skyclave | Art by: [Matt Stewart](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Matt%20Stewart%22%5D)
 
@@ -119,7 +119,7 @@ As the world endured centuries under the kor's oppressive rule, the empire's iro
 
 # THE RISE OF THE SKYCLAVES
 
-![Skyclave Treasure](https://media.wizards.com/2020/images/daily/Gx7Axu8nyv.jpg)
+![Skyclave Treasure](https://i.ormos.uk/78/9d/789d2481529a5ee1ea32dbfd29012872e3036c8760314b6e938f6adeb6fa0ad0.jpg)
 
 Skyclave Treasure | Art by: [YW Tang](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22YW%20Tang%22%5D)
 
@@ -135,7 +135,7 @@ The discovery of the Skyclaves has set off an excited furor among the expedition
 
 # SKYCLAVE CREATURES
 
-![Skyclave Shadowcat](https://media.wizards.com/2020/images/daily/bSUUsAAK4W.jpg)
+![Skyclave Shadowcat](https://i.ormos.uk/cb/40/cb40970140128b0eb82522b26f6489d9b3cd97c1a7e3a43ce52d10dcd24741fd.jpg)
 
 Skyclave Shadowcat | Art by: [Simon Dominic](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Simon%20Dominic%22%5D)
 
@@ -147,19 +147,19 @@ As you can see, quite a bit is going on in the skies above Zendikar. Let's move 
 
 # THE RECONSTRUCTION OF SEA GATE
 
-![Sea Gate, Reborn](https://media.wizards.com/2020/images/daily/WSD2c8sKam.jpg)
+![Sea Gate, Reborn](https://i.ormos.uk/10/01/10012a1fda6b5aa31c301f77d0d25f1e3df3393831893315a8875d088f8c1fc7.jpg)
 
 Sea Gate, Reborn | Art by: [Adam Paquette](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
 In the battle against the Eldrazi, the shining city of Sea Gate was completely annihilated. The largest center of commerce and culture on Zendikar, a plan was needed to rebuild swiftly and efficiently. Unfortunately, the Sea Gate Reconstruction Project found itself with a few plans too many. Each of the five expeditionary houses presented their vision for a wonderful new city—a vision that, coincidentally, favored their house above all others. Fed up with the houses' infighting, Commander Tazri (freshly promoted due to her efforts in the war and, as she is happy to remind people, not due to Gideon leaving *thank you very much*) drafted a plan of her own.
 
-![General Tazri](https://media.wizards.com/2020/images/daily/fXjo0qGgHf.jpg)
+![General Tazri](https://i.ormos.uk/79/55/79559f2c2b4daf31858021dc64ab5fe141ebb6e0c8e604c03cfb27c1e17e91f3.jpg)
 
 [General Tazri](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=General+Tazri) | Art by: [Chris Rahn](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
 Surprisingly, Tazri was as good of a city planner as she was a military leader. Her proposal clearly outshone any offered by the expeditionary houses, and she quickly got a large portion of the populace on board. The money, however, lay with the houses, and she needed to get a majority of them on her side. It seemed like Tazri needed help from above.
 
-![Linvala, the Preserver](https://media.wizards.com/2020/images/daily/MDbgg7FzV0.jpg)
+![Linvala, the Preserver](https://i.ormos.uk/20/1d/201d74ba6c95d245d268cb219f7b09c4937251cf6b82ba32b543ee3832a728d0.jpg)
 
 [Linvala, the Preserver](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+the+Preserver) | Art by: [Magali Villeneuve](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -169,7 +169,7 @@ Within a year, the city was restored. Tazri's plan was a success, and Linvala's 
 
 # THE SEA GATE EXPEDITIONARY HOUSE
 
-![Skyclave Squad Leader](https://media.wizards.com/2020/images/daily/4JNp2M3pBq.jpg)
+![Skyclave Squad Leader](https://i.ormos.uk/9c/b9/9cb9330526a2c818acd3eaa15f14693306dd1419a936458529360539cb113b24.jpg)
 
 Skyclave Squad Leader | Art by: [Ekaterina Burmak](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ekaterina%20Burmak%22%5D)
 
@@ -181,7 +181,7 @@ It was founded by a kor woman named Kesenya, a veteran explorer who led the ﬁr
 
 Unknown to virtually anyone, that benefactor is Nahiri.
 
-![Nahiri, Heir of the Ancients](https://media.wizards.com/2020/images/daily/bL5T6EInsH.jpg)
+![Nahiri, Heir of the Ancients](https://i.ormos.uk/90/26/9026e44cb0ad822e9c9156bb9ff8ae1d10307f499d2664eae2e464c56fab1d92.jpg)
 
 Nahiri, Heir of the Ancients | Art by: [Anna Steinbauer](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 
@@ -193,7 +193,7 @@ Other places in Zendikar were less successful in rebuilding.
 
 # THE LAST BLOODCHIEF
 
-![Drana, Liberator of Malakir](https://media.wizards.com/2020/images/daily/xbyqie6QfJ.jpg)
+![Drana, Liberator of Malakir](https://i.ormos.uk/21/96/2196fa22a4b913ff953b232c24176bf30034c46a736adc0d56e9280901ca958a.jpg)
 
 [Drana, Liberator of Malakir](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drana%2C+Liberator+of+Malakir) | Art by: [Mike Bierek](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mike%20Bierek%22%5D)
 

@@ -90,7 +90,7 @@ That means it gets the whole championship treatment.
 
 What does that entail? First, just for playing, you'll walk away with this exclusive playmat featuring [Adeliz, the Cinder Wind](https://web.archive.org/web/20180814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adeliz%2C+the+Cinder+Wind):
 
-![Adeliz Playmat](https://media.wizards.com/2018/images/daily/HEt2CABFT3.png)
+![Adeliz Playmat](https://i.ormos.uk/d5/c6/d5c601a9cb9b9a649ff5409af602f6bc711a3ff7e616ac5de7565ca24f406c76.png)
 
 Adeliz is a legendary creature, perfect to helm your Wizard deck, and now you can get a playmat to match!
 

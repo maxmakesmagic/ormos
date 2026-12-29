@@ -72,7 +72,7 @@ Looking back to the past, Matt Tabak unearthed both [old and new mechanics arriv
 
 Prototype is a new mechanic coming to *Magic*. Prototype cards include two sets of characteristics that allow players to choose from a default first set of characteristics (the default mana cost, power, and toughness) or a second set (an alternate mana cost, power, and toughness) of characteristics.
 
-![Prototype example for Steel Seraph](https://media.wizards.com/2022/images/daily/q9gk9xxmxcz.jpg) 
+![Prototype example for Steel Seraph](https://i.ormos.uk/75/f2/75f2f8d44a6a17271f1f9cc041f01684b37b145b9945a4763d08361bc766315e.jpg)
 
 In *MTG Arena*, the card in hand looks the same as a physical card would. However, we represent the choice of characteristics like the above, and the card holds this appearance if it is on the battlefield to represent that it keeps those characteristics until it leaves the battlefield (yes, including if it were to be copied). If the card is in your library, hand, or exile, it retains its non-prototype characteristics and original look.
 
@@ -80,7 +80,7 @@ In *MTG Arena*, the card in hand looks the same as a physical card would. Howeve
 
 The next set mechanic is a returning *Magic* mechanic: meld. Meld allows specific pairs of cards (meld pairs) to combine into a single permanent. In each of these meld pairs, there is a card that explains how to meld the two cards. Melded permanents are considered single permanents, but if a melded permanent leaves the battlefield, both cards go to where the permanent was headed. As a reminder, you can only meld cards if you both own and control them, and only if they're the actual named cards (no copies or tokens).
 
-![Example of meld in MTG Arena](https://media.wizards.com/2022/images/daily/n3ndvc6r4wy.jpg) 
+![Example of meld in MTG Arena](https://i.ormos.uk/4e/ae/4eae2e0e9a6c19831234e962c5933dc07c23d63af39fa69812f85d1b50c93741.jpg)
 
 Even though meld is a returning *Magic* mechanic, it is new to *MTG Arena*! The only major callout here is that a melded permanent is the same size as every other card (sorry, no double-sized monstrosities).
 
@@ -88,7 +88,7 @@ Even though meld is a returning *Magic* mechanic, it is new to *MTG Arena*! The 
 
 Unearth is a returning mechanic that can only be activated while the unearth card is in the graveyard, and only as a sorcery. The unearthed card gains haste and is exiled at the beginning of the next end step (or if it would leave the battlefield before then).
 
-![Example of unearth in MTG Arena](https://media.wizards.com/2022/images/daily/gh7kfavjhm6.jpg) 
+![Example of unearth in MTG Arena](https://i.ormos.uk/53/0b/530b0b9f76a9bc8d757606c420431398c9e59ca221edfa519cd4b57d727141e9.jpg)
 
 Unearth is returning to *MTG Arena*, but above is a refresher for how the mechanic will appear in the client—like any other cards that can be played from graveyards!
 
@@ -128,7 +128,7 @@ In cases where text instructions replicate the function of either of these keywo
 
 To provide more flexibility when using auto-tap with cards like Clay Champion and Bladecoil Serpent that care about the type of mana spent to cast them, auto-tap will always pause the casting to display the mana choices it plans to use. 
 
-![Example of flexible auto-tap functionality in MTG Arena](https://media.wizards.com/2022/images/daily/wk67c3evszm.jpg) 
+![Example of flexible auto-tap functionality in MTG Arena](https://i.ormos.uk/78/98/7898f679b64d96f0eeef879315571b3e161f33c4d603509375437e95d47f5ecc.jpg)
 
 Auto-tap in these situations isn't making strategic decisions for you, so be sure to check that the mana being spent—and thus the bonuses you will receive once they're spent—are the ones you want to use.
 
@@ -136,7 +136,7 @@ Auto-tap in these situations isn't making strategic decisions for you, so be sur
 
 We've updated the way we represent effects that allow you to place cards on the top or bottom of your library. The interface for these effects will now look very similar to the scry effect for improved clarity.
 
-![Example of how placing cards on the top or bottom of your library](https://media.wizards.com/2022/images/daily/7jt7pbpmc56.jpg) 
+![Example of how placing cards on the top or bottom of your library](https://i.ormos.uk/0a/5a/0a5a7c90bde76fcdbb0a2757a4963b8cc761bf15d0dfdac1a9a3d040b900ad43.png)
 
 ## Change to Release Timing
 
@@ -168,13 +168,13 @@ After a new set is released, we know some players want to dive right into deck b
 
 For this release, each *The Brothers' War* Store pack you purchase, including Mythic Packs, will advance the Golden Pack Progress meter (see the image below) one step. Ten packs will fill the meter, and you'll receive a Golden Pack. The meter will reset and begin counting down your next ten packs. Pack bundles will move the meter the number of steps equal to the number of packs in the bundle.
 
-![Golden Pack meter](https://media.wizards.com/2022/images/daily/7v7d2w57ep7.jpg) 
+![Golden Pack meter](https://i.ormos.uk/c2/57/c2570e77124d1d1f58e19a30a2f6ef0f786f31d18c9830498dcda435b8da29ed.jpg)
 
 Golden Packs you receive will appear in the Packs scene and can be opened from there. A Golden Pack will contain six cards, all of which are duplicate protected, Standard-legal rares or mythic rares.
 
 [Read more on Golden Pack collation](/en/articles/mtg-arena/2022/10-27-introducing-mtg-arena-golden-packs).
 
-![Golden Pack on the Packs scene about to be opened](https://media.wizards.com/2022/images/daily/k9f4perjxdp.jpg) 
+![Golden Pack on the Packs scene about to be opened](https://i.ormos.uk/ce/79/ce79c49cb782715b89f3be5adf5f51f807924273fc1ee2aea5bbea9da501c8a8.jpg)
 
 This change brings the rate at which you earn cards from pack purchases more in line with the rate you can earn cards from drafting. While we're only applying this change to *The Brothers' War* packs at this time, we'll evaluate the results and consider expanding this to pack purchases from other sets in the future.
 
@@ -204,7 +204,7 @@ Explorer Anthology 2 will be coming to *MTG Arena* in December! Like Explorer An
 
 #### *Shadows over Innistrad Remastered*
 
-![Shadows over Innistrad Remastered logo](https://media.wizards.com/2022/images/daily/en_sxASF67ZUF.png)
+![Shadows over Innistrad Remastered logo](https://i.ormos.uk/8a/b3/8ab34aa7814088e228f69efff88ccdd92f66395897ddb574d4d7191816a56627.png)
 
 *Shadows over Innistrad Remastered* contains cards from *Shadows over Innistrad* and *Eldritch Moon.* Like *Kaladesh Remastered* and *Amonkhet Remastered* before it, both Store packs and Limited events will be available for *Shadows over Innistrad Remastered*.
 

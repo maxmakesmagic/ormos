@@ -53,16 +53,16 @@ archive_source:
   sha256: 46b64aed9e08fc772aca9a869db775ae0a1faae06cb506c24ffa20a0e9cb1eb0
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/gpkyo15/QQ-Kenji-Tsumura.jpg)  
+![](https://i.ormos.uk/86/85/8685041988aad1c856280b1a4360a3b88a76c303d1e2d98d139acbd6e003d762.jpg)\
 **Hall of Famer and Player of the Year, Kenji Tsumura:** Sultai and Jund!
 
-![](http://media.wizards.com/2015/events/gpkyo15/q2Shouta-Yasooka.jpg)  
+![](https://i.ormos.uk/db/f8/dbf8250e9a60556d11b1c54f4ecf4de54a81dc032047fa1782d7a2a1b6bdfb34.jpg)\
 **Pro Tour Champion and Player of the Year, Shouta Yasooka:** Omni Tell, because the Delver decks have weakened.
 
-![](http://media.wizards.com/2015/events/gpkyo15/q2Ken-Yukuhiro.jpg)  
+![](https://i.ormos.uk/e3/a7/e3a7ddbb1d75802719e87260afb6200d2459d130295ab49d02b08f8149b1dbe9.jpg)\
 **Pro Tour Avacyn Restored Top 4 Competitor and Gold Pro, Ken Yukuhiro:** All the decks with [Dig Through Time](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time).
 
-![](http://media.wizards.com/2015/events/gpkyo15/q2Tomoharu-Saito.jpg)  
+![](https://i.ormos.uk/15/22/1522abd975b8dcc45607502547682d8d1a280ecc0ca2a99f7b07b01591ac78a2.jpg)\
 **Five-Time Pro Tour Top 8 Competitor and Pro Tour Champion, Tomoharu Saito:** The Delver decks are still very good.
 
 *   [Complete coverage of Grand Prix Kyōto](https://web.archive.org/web/20150418000000/http://magic.wizards.com/node/378321)

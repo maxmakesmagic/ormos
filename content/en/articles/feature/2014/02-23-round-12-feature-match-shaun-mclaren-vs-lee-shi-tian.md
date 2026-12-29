@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Shaun McLaren has been having a very good day. After dropping a lone match during yesterday's play, he ran a perfect 3-0 record off during the opening Draft rounds today to surge to the top of the standings. Now that things have transitioned to Modern, McLaren has returned to a U/W/R deck reminiscent of the deck Shahar Shenhar used to win the World Championship last year. Thanks to his excellent run, McLaren came into this round as the King of the Hill, an honor complete with his very own feature match table. Sitting across from him was Lee Shi Tian of Team MTG Mint Card, who had, earlier in the day, been the one sitting at the big boy table. He was running the clever Blue Moon control deck that has been one of the biggest innovations at this Pro Tour. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r12_lee_mclaren.jpg)
+![](https://i.ormos.uk/8d/43/8d430b5927c9b9f781008acb2615da25bd5079f8a05fe2140e7fe09a4c1a25ab.jpg)
 
 *Both Shaun McLaren and Lee Shi Tian have spent a lot of time at the top tables, battling it out for a seat at the King of the Hill table in this weekend's event.* 
 
@@ -75,7 +75,7 @@ This match between two glacial control decks promised to be long and grinding, s
 
 McLaren began to try to end the game himself, using [Snapcaster Mage](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and Ajani to throw burn at Lee's head, dropping him down to 6. Lee used a [Threads of Disloyalty](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty) to steal McLaren's defending Snapcaster, clearing the way for him to finish off Ajani, protecting his life total. McLaren still held a tremendous amount of potential damage, though, attempting to use a [Lightning Helix](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) to finish Lee off. Lee was able to [Cryptic Command](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) it, but there were still a tense few moments while he and McLaren postured over the spell's resolution. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r12_mclaren.jpg)
+![](https://i.ormos.uk/f1/55/f155edf9003e877bf85f1111d7e1bec2f6afe608da64b2d1572b808e1ca0493b.jpg)
 
 *Mclaren's burn spells favor draw-go game play.* 
 

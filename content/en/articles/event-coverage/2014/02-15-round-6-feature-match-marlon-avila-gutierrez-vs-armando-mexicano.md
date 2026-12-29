@@ -56,7 +56,7 @@ While Gutierrez was sporting a red-black deck with multiple bestow creatures, [F
 
 Gutierrez started off with a mulligan to six on the draw, but regardless was first onto the board with a [Burnished Hart](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burnished+Hart) on the third turn, with Mexicano's [Nessian Courser](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser) showing up a turn late on the fourth turn. An attack from the Courser on the next turn got a block and a sacrificed Hart from Gutierrez, and Mexicano followed that attack up with [Chorus of the Tides](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+the+Tides). [Searing Blood](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) from Gutierrez quickly roasted the flying creature, and [Opaline Unicorn](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn) gave Gutierrez a creature to add to his empty board.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r6_marlon.jpg)
+![](https://i.ormos.uk/26/8b/268bb9dbcb02ec44f784a6707d8f1f7761cc0f89709ee990fdbfb89b9c091bd2.jpg)
 
 *Winner of Grand Prix Dallas-Fort Worth 2013 - Marlon Avila Gutierrez*
 
@@ -68,7 +68,7 @@ A bestowed [Nimbus Naiad](https://web.archive.org/web/20140215000000/https://gat
 
 When nothing was waiting for Mexicano on top of his deck, he picked up his cards for the second game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r6_mexicano.jpg)
+![](https://i.ormos.uk/3a/3e/3a3ea09093e316710ae8fc641ed878347bda572f2176f31537e665253aa2d57b.jpg)
 
 *Armando Mexicano*
 

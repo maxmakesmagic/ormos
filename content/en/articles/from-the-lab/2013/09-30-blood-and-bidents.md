@@ -91,7 +91,7 @@ render_recovery:
 ---
 Greetings, my lovely pupils! Today we're kicking off Enchantment Week here on DailyMTG, and I've got a couple exciting enchantment-based brews to show you all. As a lover of odd combos, enchantments are one of my favorite card types. Many of the craziest abilities in **Magic** can be found on enchantments, and some can even meddle with the basic rules of the game. With hundreds of enchantments to choose from, the variety of interesting combos you can put together is staggering. To start off with, I'll take a look at a combo that uses three enchantments in combination to quickly drain your opponent's life away. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl267_bidentofhtepoppet.jpg)
+![](https://i.ormos.uk/88/f6/88f6857c854a4bac92502ced5547cf043097cc25d66ebb32e96179005e3b34e6.jpg)
 
   
 
@@ -310,12 +310,12 @@ Next week, I'll finally be taking a look at some of the creative decks you all c
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_Details_Static.png)](https://web.archive.org/web/20130930000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_BottomButton_Static.png)](https://web.archive.org/web/20130930000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/82/4f/824f5312efdbb2f3045f8eb8a8a843639dbe9b74b4d1f1c2f1e06b22e47527bd.png)](https://web.archive.org/web/20130930000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=events/magic/fnm)[![](https://i.ormos.uk/d2/58/d25868cfcdf49f837f0afec4a125a594793c26567ecc9eb683910d2a2540a7db.png)](https://web.archive.org/web/20130930000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  

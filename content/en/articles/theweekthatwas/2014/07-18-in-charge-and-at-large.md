@@ -82,7 +82,7 @@ Quite literally madness.
 
 The remaining four rounds of Day One will be Standard. Day Two will start with *Khans of Tarkir* draft and end with four rounds of Modern. The Top 4 players will advance to Sunday and play best-of-five matches in Modern. With 24 of the most accomplished players from the past season playing four formats for a $50,000 first prize, an exclusive outlet for Pro Points in the upcoming season, and a berth at the next World Championship, it is easy to see why even the most even-keeled and pragmatic of *Magic* players find their minds wandering into fantasy scenarios where they score one of those precious berths in the last week of the season.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_dezani.jpg)
+![](https://i.ormos.uk/24/16/2416230c5ee072e01aba74a76ec3ef3387f08b201adc2d48b5f8d2d202e66d97.jpg)
 
 Jérémy Dezani, current leader in the Player of the Year race
 
@@ -109,7 +109,7 @@ He would love to join the small club of multiple–Pro Tour winners, but failing
 
 Of course, anyone who gets close will find themselves in the mix for one of those at-large bids, but Patrick Dickmann is focused on the more immediate task of finding 2 extra points to ensure he hits Platinum for next season. The [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia) Top 8 competitor will be making a pit stop in Boston en route to Portland to put his mastery of the Modern format to the task of finding at least 1 of those much-needed points.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_dickmann.jpg)
+![](https://i.ormos.uk/1b/9f/1b9f804e02bed9de7d8eedabeb42ef79ddb7a074b5529d2108771f008aa383ba.jpg)
 
 Patrick Dickmann, Modern master
 
@@ -125,7 +125,7 @@ If everyone were to remain in the same Player of the Year positions this is what
 
 [Player of the Year](https://web.archive.org/web/20140718000000/http://archive.wizards.com/Magic/magazine/events.aspx?x=protour/standings/poy201314)—whether it is Reid Duke or Jérémy Dezani—is going to add another berth to the at-large category, as it will leave the player on top of the appropriate Regional standings as well. Right now, that means there are eight at-large berths and a logjam of players within reach of those spots. Tiebreakers, which look at Pro Tour Top 8s and then GP Top 8s, will determine who is ahead between the players currently tied at 44, but [Ben Stark](https://web.archive.org/web/20140718000000/http://magic.wizards.com/en/top-players/hall-of-fame/ben-stark) would love to remove any uncertainty from the equation.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_stark.jpg)
+![](https://i.ormos.uk/bc/9f/bc9ff4ad8e4ec6d234ffd2b217b408b319f21b6b3c3bd3c92c0850669da6fa59.jpg)
 
 Pro Tour Hall of Famer Ben Stark
 
@@ -149,7 +149,7 @@ Whether or not Jensen qualifies for an at-large bid—or wins it outright by bec
 
 Jared Boettcher is all but certain to have the Rookie of the Year title this year and will become the first player winning that title to be given a seat at this event.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk20_300_boettcher.jpg)
+![](https://i.ormos.uk/4a/a4/4aa4591235e5e60cbd4bed822046a4ba2fb320af9466717140830c71ffce5e2c.jpg)
 
 Jared Boettcher, Rookie of the Year race leader
 

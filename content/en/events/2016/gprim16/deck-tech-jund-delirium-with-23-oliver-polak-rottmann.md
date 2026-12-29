@@ -63,7 +63,7 @@ Some players frantically switched decks in the week leading up to this Grand Pri
 
 # The Player
 
-![](http://media.wizards.com/2016/events/gprim16/Oliver-Polak-Rottmann.jpg)  
+![](https://i.ormos.uk/7c/27/7c273e144480beea093e9c7ac45ea44d8af804b5c8238d839dbe4c2fdcd4825e.jpg)\
 *Oliver Polak-Rottmann*
 
 Oliver Polak-Rottmann is a 28-year old professional trader and team EUreka member from Vienna, Austria who had an excellent season with deep finishes at multiple events. Chasing Platinum level and his country's World Magic Cup captaincy, he needed a good finish at Pro Tour *Eldritch Moon*. It was a close call, but with a crucial victory in the very last round, he clinched both of his goals. This meant a lot to him, in part because it enabled him to focus on Magic even more in the 2016-2017 season.

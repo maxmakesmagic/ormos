@@ -84,37 +84,37 @@ As always before I jump into the story, I like to start by introducing you to th
 
 **Jules Robbins**
 
-![Jules Robbins](https://media.wizards.com/2018/images/daily/MM20180910_Robbins.png)
+![Jules Robbins](https://i.ormos.uk/26/e6/26e6144f8eab032fb39582c9373fdb9fbe59a0f4757e626989f916320cd3816e.png)
 
 Jules first landed on our radar as one of the people that was helping out on the *Great Design Search 2*. Part of the competition was working with members of the community who were designing cards requested by various candidates. Jules then got involved in Goblin Artisans, a website dedicated to *Magic* card design. Years later, he was one of the names for a summer internship, and I gave a good word for him because I had read several of his Goblin Artisan articles and was impressed by how he thought about the game and card design. That internship would turn into a full-time job. Jules was my "strong second" on the Vision Design team, meaning he was in charge of keeping up the card file. This was Jules's first time in that role, and he did an amazing job.
 
 **Jackie Lee**
 
-![Jackie Lee](https://media.wizards.com/2018/images/daily/MM20180910_Lee.png)
+![Jackie Lee](https://i.ormos.uk/ef/29/ef29d8fc8c73cfc0f454cf7678f781ca5b9b1ab6c99f6cd820069d456046afa8.png)
 
 I first learned about Jackie on the Pro Tour. She had originally joined R&D as a developer (the role former pros usually joined as—nowadays it would be on the Play Design team), but after talking with her, I was interested in having her do some design work for me. Jackie thought about *Magic* design in a very different way, and I like having team members who approach problems from unique vantage points. Jackie always asked questions that made me think about things I hadn't questioned before, making her the most mentally stimulating member of the team.
 
 **Ari Levitch**
 
-![Ari Levitch](https://media.wizards.com/2018/images/daily/MM20180910_Levitch.png)
+![Ari Levitch](https://i.ormos.uk/e8/29/e829f41a0a070c1db3e1e0c4d2907cfec16725983c7b05bfa71d41f25496344a.png)
 
 Ari was the creative team representative. Previous Ravnica blocks had been a little light on story, but as this year was the third act in what we internally had called the "Bolas Arc," I knew we were going to need an expert. Because the story adds an extra layer to how we approached the guilds (more on this in a moment), I appreciated that Ari was always around reminding us about how this version of the guilds was a little different. He made sure we took that into account as we were building each guild's mechanical identity.
 
 **Sam Stoddard**
 
-![Sam Stoddard](https://media.wizards.com/2018/images/daily/MM20180910_Stoddard.png)
+![Sam Stoddard](https://i.ormos.uk/bb/70/bb7020746679716800b7804d5d0036a4a216e0b4bf834afd9d6833b3acb97246.png)
 
 The set design lead for *Dominaria*, Dave Humpherys, had also been on the Vision Design team for that set, and everyone liked how that worked out, so we decided to start having the set design lead on the Vision team. Erik Lauer, the set design lead for *Guilds of Ravnica*, had a schedule that was too full to do this, but Sam, who was leading set design for *Ravnica Allegiance*, was luckily able to join us. Sam has a good grasp on what makes mechanics and themes viable for Constructed and, thus, did a good job of always making sure we were thinking ahead with the mechanics we were designing.
 
 **Bryan Hawley**
 
-![Bryan Hawley](https://media.wizards.com/2018/images/daily/MM20180910_Hawley.png)
+![Bryan Hawley](https://i.ormos.uk/ac/0a/ac0aa0316eea217ca6f70c02ce3e2c8f4b3e9b176ed234048bbb1d2167ca6c2f.png)
 
 Part way through, Sam got pulled off on another project, and Bryan stepped in to fill what we would now call the play designer role. This person helps balance the cards and is always keeping an eye out for the tournament viability of whatever we do. Bryan came in part way but caught up quickly and was a valuable addition to the team.
 
 **Mark Rosewater (lead)**
 
-![Mark Rosewater](https://media.wizards.com/2018/images/daily/MM20180910_Rosewater.png)
+![Mark Rosewater](https://i.ormos.uk/e1/dd/e1dd8c25c8e4123d66f9fcf32e52a8022596a535657be92baa0da1150b21388b.png)
 
 And finally, there's me. You guys know me. The challenge of this design was that we were doing *Guilds of Ravnica* and *Ravnica Allegiance* in one combined six-month vision design period. That meant we had a lot on our plate and, as you will see, there were many balls to keep in the air.
 

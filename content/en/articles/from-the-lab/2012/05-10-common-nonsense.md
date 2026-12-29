@@ -98,7 +98,7 @@ My, I'm quite jolted at the moment. Look how clipped my paragraphs are! Look how
 
 So what's on the docket today? I have NO IDEA! Okay, I actually have, yes, ideas. Perhaps some decks? Combos with quirky cards from *Avacyn Restored*? Sure! They should probably all be doused in the zany cloud that currently envelops me.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl194_kru.jpg)
+![](https://i.ormos.uk/cd/39/cd395260d020ce0a91876368a08ddfb13680591814188cf8a143a2d4db5faaf4.jpg)
 
 [Kruin Striker](https://web.archive.org/web/20120510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruin+Striker) | Art by [Christopher Moeller](https://web.archive.org/web/20120510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Christopher+Moeller%22%5D)
 
@@ -116,7 +116,7 @@ Competent Components
 
 I'll begin today with [Amass the Components](https://web.archive.org/web/20120510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amass+the+Components), a card that tickles my sense of mad science. The art basically describes me at the moment: A deranged person with armfuls of stuff to accomplish and/or complete. Plus, I like saying this card's name a lot.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl194_ama.jpg)
+![](https://i.ormos.uk/ef/1b/ef1b552d9d286a29d7098fe333849ced8157692a63ebd4e28b4172e96724e944.jpg)
 
 [Amass the Components](https://web.archive.org/web/20120510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amass+the+Components) | Art by [Matt Stewart](https://web.archive.org/web/20120510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Matt+Stewart%22%5D)
 
@@ -198,7 +198,7 @@ Another singleton to go for would be [Defy Death](https://web.archive.org/web/20
 
 What does [Driver of the Dead](https://web.archive.org/web/20120510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Driver+of+the+Dead) actually drive? A hearse chariot thing, apparently. Oh, and also an infinite combo, a fact I called instantly upon reading this card. Any effect that returns things from the graveyard back to the battlefield singes my nostrils with the addictive odor of brokenness.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl194_dri.jpg)
+![](https://i.ormos.uk/85/fb/85fb398ae87cfc7f042f385a8641c9d5acc95a35c41e1f248a2e24f6736a99d1.jpg)
 
 [Driver of the Dead](https://web.archive.org/web/20120510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Driver+of+the+Dead) | Art by [James Ryman](https://web.archive.org/web/20120510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22James+Ryman%22%5D)
 

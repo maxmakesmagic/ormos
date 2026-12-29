@@ -56,12 +56,12 @@ Face-to-Face is a team that should be on everyone’s radar. Formerly a group of
 
 Mike Sigrist, Nathan Holiday, and Andrea Mengucci had a chance to chat a bit about *Oath of the Gatewatch* Limited and Pro Tour *Oath of the Gatewatch* in Atlanta next weekend.
 
-![](http://media.wizards.com/2016/events/gpvan16/Sigrist-GPVan.jpg)  
+![](https://i.ormos.uk/b7/a3/b7a387a94d632029ebbbacd923764c95dff789e028d9423a6ed2b61b8f48c4ef.jpg)\
 *(9) Mike Sigrist*
 
 Mike Sigrist needs no introduction. He’s our reigning Player of the Year and is currently ranked 9th in the Top 25 rankings. His teammates Andrea Mengucci and Nathan Holiday aren’t quite as accomplished as Mike but they have plenty of noteworthy tournament finishes to their name. Mengucci has a Pro Tour Top 8 from Pro Tour *Journey into Nyx.* Holiday has four Grand Prix Top 8s but his claim to fame is winning Grand Prix San Diego 2013 with the hard-to-pilot Eggs deck. He’s currently a Platinum Pro in the Pro Player’s Club.
 
-![](http://media.wizards.com/2016/events/gpvan16/Holiday-GPVan.jpg)  
+![](https://i.ormos.uk/66/3c/663c6d948f72e671cdb33c4adf20fae7e39b518e5d59e97ed299a9d1090a5948.jpg)\
 *Platinum Pro Nathan Holiday*
 
 Generally, Team Face-to-Face likes the new Limited format. “It’s interesting with the extra color added to the format.” says Sigrist. “The limited format wasn’t too hard to figure out.” The team already has a dozen drafts under their belt that were done at their testing house in Vancouver.
@@ -88,9 +88,9 @@ The team prepared by assigning two decks to each team member and they playtested
 
 “You never want to play reactive control cards like [Mana Leak](https://web.archive.org/web/20160131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). If you want to play control, [Thoughtseize](https://web.archive.org/web/20160131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) is much better,” adds Mengucci.
 
-![](http://media.wizards.com/2016/events/gpvan16/2Mengucci-GPVan.jpg)  
+![](https://i.ormos.uk/ae/84/ae8417d81a92b3cd7bac43a6a444038c249ffcf8bc86d70ae7134ed43b179a1b.jpg)\
 *Andrea Mengucci*
 
 Team Face-to-Face did most of their testing here in Vancouver and took a break this weekend to play in the Grand Prix. The whole team is in attendance today except for Josh McClain who couldn’t make it. They're heading to Atlanta on Wednesday to meet up with ChannelFireball to finish their preparation for Pro Tour *Oath of the Gatewatch*.
 
-![](http://media.wizards.com/2016/events/gpvan16/DSC_0009.jpg)
+![](https://i.ormos.uk/d4/be/d4be67ca9186f5c31b02fdd02025deb0136426ed2bf18ec6646bfdd606a60502.jpg)

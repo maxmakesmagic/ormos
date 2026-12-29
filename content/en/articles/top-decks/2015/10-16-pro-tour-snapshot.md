@@ -95,7 +95,7 @@ The core of Dark Jeskai looks something like this:
 
 Astute readers will notice that is only 20 cards, and to be honest, less astute ones probably will, too.
 
-![](http://media.wizards.com/2015/images/daily/TD20151016_Abacus.png)
+![](https://i.ormos.uk/34/fc/34fc852bd31a5a4c3cbc3b869a77988aed1a8f62e9c5461823923e7c23e5e501.png)
 
 *Not included in the Deckbuilder’s Toolkit*
 

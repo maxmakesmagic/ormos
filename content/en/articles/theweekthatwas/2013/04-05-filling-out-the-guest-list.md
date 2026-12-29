@@ -115,7 +115,7 @@ Allow me to introduce you to these players, find out their reactions to getting 
 
 Daniel Unwin is a twenty-eight-year-old **Magic** "grinder" who had two close calls during the *Dragon's Maze* qualifier season. He lost in the quarterfinals of [Grand Prix Sydney](/en/events/2013/gpsyd13/zhang-shreds-sydney) and also got as far as the finals of one of the few PTQs on his entire continent. It was the third Grand Prix Top 8 of his career, which has also seen him go to the Pro Tour four previous times. He felt good as he was heading into the Top 8 but ran afoul of the returning Tomoharu Saito, who won the match and earned his way back onto the Pro Tour. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw241_unwin.jpg) 
+![](https://i.ormos.uk/fe/32/fe326fa45e360381ef9f7ea156d038d8d2513349b7d85e17f0f6271be8906d59.jpg)
 
 *Daniel Unwin* 
 
@@ -131,7 +131,7 @@ Now that the cat is out of the bag, Unwin has access to a talented group of coun
 
 "A lot of my good friends are qualified: Isaac Egan, Jeremy Neeman, Justin Cheung, Wilfy Horig, and Sam Loy," said Unwin, who along with Neeman and Horig, has come with some very successful decklists in the past few years. "I will be working with them and a couple of other Aussies; I think we have a strong, motivated group and that we will be able to learn a lot about the Block and Limited formats. I hope I can build a good deck and play it well. Every PT is an amazing opportunity and I hope to make the most of it."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw241_mclaren.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Dean McLaren</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/8f/1f/8f1f85f9502b83b5c8714522e210e7275f358025633ffb6c933d2c76221cfcea.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Dean McLaren</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -147,7 +147,7 @@ McLaren had already turned his attention to getting a blue envelope for Dublin s
 
 Caleb Durward is a twenty-five-year-old Chicago player who writes for [ChannelFireball.com](http://store.channelfireball.com/landing) and is credited with getting Survival of the Fittest banned in the Legacy format. He had made the Top 8 of a Grand Prix three times and played on the Pro Tour a handful of times—including a previous Sponsor's Exemption for [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory). 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw241_caleb.jpg) 
+![](https://i.ormos.uk/19/62/19620d9fb842f6be81d9a0c5c1484c86d2c8089eb1c95e42e6c686d28c961d07.jpg)
 
 *Caleb Durward* 
 
@@ -195,7 +195,7 @@ Troy Thompson is a twenty-four-year-old player from Centerville, Minnesota, who 
 
 Twenty-four-year-old German PhD student Christopher Passow traveled all over Europe for his PTQ season and ended up with five Top 8 finishes in five different countries.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw241_passow.jpg) 
+![](https://i.ormos.uk/89/32/8932761692ffe0aec40bfa5347a52f386fe407e48ad4d9ee2bd588f4ee395936.jpg)
 
 *Christopher Passow* 
 
@@ -211,7 +211,7 @@ Passow hopes to work with the other qualified German players and explained that 
 
 Dave Williams has been a recipient of a Special Invitation in the past, and with good reason. The recent [Grand Prix San Jose](/en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose) champion is a World Series of Poker bracelet winner and famously reached the finals of the main event years ago to launch his career as a poker celebrity. He is featured on telecasts of the WSOP, the WPT, and has appeared on the NBC Heads Up Championship. If there is a camera at a poker event, rest assured that it will seek out the charismatic Williams, who has always been vocal about his love for **Magic** both on and off camera. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw241_williams.jpg) 
+![](https://i.ormos.uk/6d/11/6d1106362bda2dce5d1a68bc80dc758f0e15a6247279d569b642cc0b8b3675fc.jpg)
 
 *Dave Williams* 
 
@@ -235,7 +235,7 @@ Williams worked with the [StarCityGames.com crew](http://www.starcitygames.com/)
 
 The final invite was handed out to Sean "Day\[9\]" Plott, who is a wildly popular e-sports commentator and professional StarCraft player. He has a daily webshow called [Day\[9\]TV](http://day9.tv/), which peers into the world of competitive StarCraft. He has also covered other games in Day\[9\]'s Day Off and has been playing more **Magic**, including a recent foray into paper **Magic** at Grand Prix San Jose. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw241_plott.jpg) 
+![](https://i.ormos.uk/d8/f3/d8f3ce78b2bcb35140602242e4b87f7d2639a24db9512170baf8a9b6548d86fd.jpg)
 
 *Sean Plott* 
 
@@ -263,9 +263,9 @@ He looked back at his Grand Prix experience as important exposure to high-level 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/34/73/347328f66bffbdde1fe683201f4a65da6e30303a4b7bf473827e196b3f6d296e.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130405000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130405000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig) 
+[![](https://i.ormos.uk/64/40/6440694adb8ea0012bb1ec3193d43d43dfaafee8d41ea0b7a14f2563c4638912.jpg)](https://web.archive.org/web/20130405000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](https://i.ormos.uk/ca/3a/ca3a38cfcd067c0c81d2c94852517ce6ef6b833d1fe0abe32a41e9e5e08eb14f.jpg)](https://web.archive.org/web/20130405000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig)
 
   
   
@@ -274,7 +274,7 @@ He looked back at his Grand Prix experience as important exposure to high-level 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

@@ -91,7 +91,7 @@ Starting with *Innistrad: Midnight Hunt*, we've been including more Commander co
 
 *Kamigawa: Neon Dynasty* Set Boosters contain:
 
-![NEO Set Booster contents](https://media.wizards.com/2022/images/daily/en_qkixzKwLq3.jpg)
+![NEO Set Booster contents](https://i.ormos.uk/1c/22/1c229e1b5733fe41d680707e7a758ecf2fd4af6bf43edcbec2a462a84d3981a4.jpg)
 
 *   At least 1 rare or mythic rare card (approximately 27% of Set Boosters contain 2 rares or mythic rares, 3% contain 3, and less than 1% contain 4.)
 *   1 Traditional foil card of any rarity, including Booster Fun cards
@@ -116,7 +116,7 @@ Draft Boosters are perfect for the classic Draft or Sealed *Magic* experience. T
 
 *Kamigawa: Neon Dynasty* Draft Boosters contain:
 
-![NEO Draft Booster contents](https://media.wizards.com/2022/images/daily/en_uV6TSNyNy6.jpg)
+![NEO Draft Booster contents](https://i.ormos.uk/dc/10/dc1012ae3f0ae386bc87e4c2fcced2bb34369c02af56548d8d3af5e7d4dee102.jpg)
 
 *   1 Rare or mythic rare card
 *   1 Double-faced common or uncommon card
@@ -135,7 +135,7 @@ Collector Boosters are the best way to collect the hottest cards in *Kamigawa: N
 
 Each *Kamigawa: Neon Dynasty* Collector Booster contains:
 
-![Collector Booster contents](https://media.wizards.com/2022/images/daily/en_2wdbtwerR4.jpg)
+![Collector Booster contents](https://i.ormos.uk/5e/c9/5ec967e4ab1c303dcb70ea6359fd56d04c1f2d1c485a1471beca9c7741edc572.jpg)
 
 *   1 Foil Booster Fun rare or mythic rare. Usually this is a traditional foil card with a borderless, Ninja, Samurai, Phyrexian, soft glow, or extended-art treatment, but occasionally you'll open a foil-etched rare or mythic rare, or even a neon ink foil.
 *   1 Non-foil borderless, Ninja, Samurai, Phyrexian, or soft glow rare or mythic rare
@@ -166,7 +166,7 @@ Bundles are a great way to dip your toe into collecting *Kamigawa: Neon Dynasty*
 
 ![NEO Bundle](https://i.ormos.uk/1e/3a/1e3a5d8c54a705dd8d9cf5adfc0f2d746b02c8c07d6970a2b63045af7c2f1ba3.png)
 
-![NEO Bundle oversized spindown die](https://media.wizards.com/2022/images/daily/T7uEW28E34.png)
+![NEO Bundle oversized spindown die](https://i.ormos.uk/c6/5b/c65bf366c7ad54b925196a40ad802dc45d709581696358ffa4afa16c748f1315.png)
 
 ![Invoke Despair bundle promo](https://media.wizards.com/2021/neo/en_YY2HsM7FxD.png)
 
@@ -183,9 +183,9 @@ The first chance to play *Kamigawa: Neon Dynasty* is at the Prerelease. At each 
 
 ![NEO Prerelease Pack](https://i.ormos.uk/a3/a9/a3a905884011f2c3b21bc10313403c906f4976c79fac3410907c7a42ec98cce1.png)
 
-![White spindown](https://media.wizards.com/2022/images/daily/P7q55xIjvv.png)![Blue spindown](https://media.wizards.com/2022/images/daily/c1K0YFPxtJ.png)![Black spindown](https://media.wizards.com/2022/images/daily/MZ53Bp518Q.png)
+![White spindown](https://i.ormos.uk/d9/ba/d9bacb89139f76fb7e88cc8cb49714b688d3e1ced6d21ae57750d43a633fc206.png)![Blue spindown](https://i.ormos.uk/30/98/3098877638c6a17aa16f98d0320fbae2c3ed6a5addfb82c7323da7ba29493d0a.png)![Black spindown](https://i.ormos.uk/5f/30/5f30844f27c696ad51dcb5721aa6b52e61b50ed014590c6c0afa0de5d7c4731a.png)
 
-![Red spindown](https://media.wizards.com/2022/images/daily/fXzu6wrDnI.png)![Green spindown](https://media.wizards.com/2022/images/daily/EuFnepaytP.png)
+![Red spindown](https://i.ormos.uk/a4/86/a486e7a53a0b43d64969d7a975ba63aa527167846ee09ba717857e23a8cbad51.png)![Green spindown](https://i.ormos.uk/6d/61/6d6193e3a966149d4eb959828100fef3551420104f12bf9ca55c121c35f4c36f.png)
 
 Each Prerelease Pack contains:
 
@@ -205,7 +205,7 @@ Theme Boosters are a great way to add a few new cards to your deck. You can get 
 
 New *Magic* players in North America can visit their local WPN store to receive a Welcome Booster.
 
-![NEO Welcome Booster pack](https://media.wizards.com/2022/images/daily/uUw27nBywe.png)
+![NEO Welcome Booster pack](https://i.ormos.uk/3e/e6/3ee65c77e6f1065bc7af31ccae2ed22246a8cf96a4091ffa7f264436b5116ca7.png)
 
 * * *
 

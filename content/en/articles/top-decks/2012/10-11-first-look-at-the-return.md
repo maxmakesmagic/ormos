@@ -215,7 +215,7 @@ This past weekend showed us our first look at Standard with *Return to Ravnica* 
 
 The first Top 8 from the StarCityGames Standard Open in Cincinnati might be giving us a glimpse of just such a format: a wide variety of decks doing well, from straightforward green or white aggro, to little folk playing in the graveyard, to bigger—really big, actually—folk playing in the graveyard, to pure control on the backs of some powerful Planeswalkers.
 
-![](http://media.wizards.com/images/magic/daily/td/td216_chart.jpg) 
+![](https://i.ormos.uk/64/09/64092c8dcfdb86e8352ba2e9693bbbfbe09f5de1f7c5667e2b3940842407723a.jpg)
 
   
 
@@ -905,7 +905,7 @@ Rancor can make even a lowly Arbor Elf into a significant powerhouse.
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td216_jace.jpg) 
+![](https://i.ormos.uk/7a/81/7a8167a6b5a41ac76462aa9e3f93dc6e66a0e140cda5866a002bbf3152b524ec.jpg)
 
 Jace, Architect of Thought | Art by [Jaime Jones](https://web.archive.org/web/20121011000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jaime+jones%22])
 

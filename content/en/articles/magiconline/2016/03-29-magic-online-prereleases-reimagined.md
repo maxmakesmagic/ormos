@@ -93,7 +93,7 @@ Wait...Prerelease League? Yes! You read that correctly. Sealed League technology
 
 How this will work is both the Prerelease Sealed League and Draft queue will begin at the usual time, Friday, April 15, at 10 a.m. PT. You can join both through Monday, April 18, at 10 a.m. PT, and at that time the Prerelease Draft will end and the Prerelease Sealed League will close to new entries. Courses in progress will have until Wednesday, April 20, at 10 a.m. PT to finish matches. You can see the full event details at the bottom of this article.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Thing-in-the-Ice.jpg)
+![](https://i.ormos.uk/a8/24/a82491a0f3102f76081c6061ab3d8a1b18800ec520ed23f6ec557b7a3d01f023.jpg)
 
 Thing in the Ice | Art by [Svetlin Velinov](https://web.archive.org/web/20160329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 

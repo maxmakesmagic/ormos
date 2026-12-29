@@ -62,7 +62,7 @@ What a difference a year makes.
 
 "I've never even played a tournament bigger than Friday Night *Magic,*" Salazar marveled after his team squared off against one of the favorites to win the entire tournament. "And then I get here and that's who we play. Can you imagine that? All we could do was laugh when we saw the pairings."
 
-**![](https://media.wizards.com/2017/events/2017wmc/2017wmc_panamamatch.jpg)**  
+**![](https://i.ormos.uk/1f/1e/1f1e3046eafd2db0d8e2af40da9fceb07b31e7aca5fbb2d197092eded6966547.jpg)**\
 *Panamá is back after a storybook 2016 run in the World Magic Cup, and joining two veterans is newcomer Jaime Soriano Salazar. (Left to Right: Jaime Soriano Salazar and Manuel Succari)*
 
 Salazar joined Panamá World *Magic* Cup regulars Manuel Succari and Saul Alvarado—both veterans of last year's Top 8 run—in Nice, France for the tournament that brings together 73 countries from across the globe, and his first experience with premier-level competition was as tough as it could get. If Salazar couldn't imagine playing against the United States, it's safe to say he never dreamed of actually *defeating* the Americans.
@@ -77,5 +77,5 @@ Will that be enough for a repeat run to the Top 8? Time will tell, but Panamá i
 
 "Yeah, I guess I could use to this," he laughed, a slow grin spreading across his face.
 
-**![](https://media.wizards.com/2017/events/2017wmc/Panama.jpg)**  
+**![](https://i.ormos.uk/5f/c0/5fc0022d3fb0cce04d6021cffa8dc0809a8cc4672d8ac9c274b6728479392ff9.jpg)**\
 *Team Panamá (Left to Right: Saul Alvarado, Manuel Succari, Jaime Soriano Salazar*

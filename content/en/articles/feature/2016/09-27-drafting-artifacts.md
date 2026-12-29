@@ -92,7 +92,7 @@ But which card is typically stronger isn't the question—the question is which 
 
 And that, wonderful reader, is what makes this interesting.
 
-![Fact or Fiction](http://media.wizards.com/2016/images/daily/cardart_C15_Fact-or-Fiction.jpg)
+![Fact or Fiction](https://i.ormos.uk/59/61/5961407528b102d7a2cc6c5408fc3d9967d753a35607ee5d50dff71722685b93.jpg)
 
 [Fact or Fiction](https://web.archive.org/web/20160927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=405223) | Art by [Matt Cavotta](https://web.archive.org/web/20160927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Cavotta%22%5d)
 
@@ -112,7 +112,7 @@ All colorless artifacts have a secret hidden ability. It's not spelled out on th
 
 The secret is all in the mana symbol.
 
-![](http://media.wizards.com/2016/images/daily/BB20160929_4-Mana.png)
+![](https://i.ormos.uk/90/cb/90cb56589f33b8d0a9335f40e29b5f0e9661adb17f7261d50f41306828872388.png)
 
 No matter what colors you end up in, you can always play your artifacts. ([Verdurous Gearhulk](https://web.archive.org/web/20160927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk) and other unusual colored artifacts aside.) Taking one early is a safe pick: it puts a card you can always play into your deck while giving you time to see how the signals of the draft evolve.
 

@@ -60,10 +60,10 @@ archive_source:
   sha256: 1b13e71721602d81ef11b71262995cbfd40d0130c85b25f189741bdb857476d4
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/HYbiGQQ5Tn.png)
+![](https://i.ormos.uk/6e/e2/6ee213f7a74b16d5bba5d520fa2c0577e8e8808357607fccd05c90faadb42a6f.png)
 
 ![](http://media.wizards.com/2017/hou/en_qPxIgzMnkU.png)
 
-![](http://media.wizards.com/2017/images/daily/Oqf92UegRW.png)
+![](https://i.ormos.uk/2b/df/2bdfc1c1cfb9c264410ae3088c3a7c0dbf965f3f0646cf046075537c690239c4.png)
 
 ![](http://media.wizards.com/2017/hou/en_28ghbzrFQ7.png)

@@ -67,7 +67,7 @@ Welcome again to the Days of Future Future, where I share some of the decks we c
 
 As usual, I want to add a disclaimer that many of the cards in the decks you will see are different from the final version that saw print—in some cases the versions in our decks were more powerful, in some cases they were less powerful.
 
-![](http://media.wizards.com/2014/images/daily/cardart_monasteryswiftspear.jpg)
+![](https://i.ormos.uk/07/83/07832eda8707e1ccbceac9516326c4bf946812e4b6bd9dbbb5225966937ffcce.jpg)
 
 [Monastery Swiftspear](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) | Art by [Steve Argyle](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Argyle%22%5d)
 

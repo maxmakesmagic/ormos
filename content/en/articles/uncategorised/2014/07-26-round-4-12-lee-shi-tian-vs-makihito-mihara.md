@@ -96,7 +96,7 @@ When both players reached 5 mana, they presented matching [Rotfeaster Maggot](ht
 
 With only [Gravedigger](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) on his side, Mihara tapped the table with his fingers and did the math. At a mere 7 life, the attack from [Shaman of Spring](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Spring), [Satyr Wayfinder](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder), [Rotfeaster Maggot](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotfeaster+Maggot) and [Carnivorous Moss-Beast](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnivorous+Moss-Beast) would be lethal. Mihara thought long and hard, before dropping Servant Generator to chump but Lee's freshest additions of [Runeclaw Bear](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) and a 4/4 [Undergrowth Scavenger](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undergrowth+Scavenger) proved too much for the ex-World Champion to handle. 
 
-![](http://media.wizards.com/2014/events/gptai14/01_R4_Mihara.jpg)
+![](https://i.ormos.uk/e5/1d/e51dfc57a38b515d677a9dc9e6c0fb1b4ff43bb3b3c26dfe0bdefa2bb1dfaa4c.jpg)
 
  *Mihara folds to the pressure with a creature-light draw.* 
 

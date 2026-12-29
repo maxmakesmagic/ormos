@@ -88,13 +88,13 @@ render_recovery: []
 
 This weekend features plenty of Standard action—including the first Grand Prix since *Fate Reforged* to highlight the format—as well as a little Vintage. Let's dive in!
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-Seville-Black.png)
+![](https://i.ormos.uk/42/c2/42c2ccf8b92f454dc2c7b69ffa81c8137d3ac86cee7780422e64e630a321c25e.png)
 
 Pro Tour victory lap, anybody? Following Spain's first Pro Tour victory thanks to Antonio Del Moral León, Grand Prix Seville is sure to be abuzz with energy and excitement. The format is Standard, and it's the first time the *Fate Reforged* format is showcased at a Grand Prix, meaning we'll be seeing a ton of new deck innovations and potentially even some new decks this weekend.
 
 Join Riley Knight, Marijn Lybaert, Simon Görtzen, Steven Leeming, Neil Rigby, and Rich Hagon as they bring you live coverage of GP Seville on [the *Magic* Twitch Channel](http://www.twitch.tv/Magic/) starting Saturday at 1 p.m. local time (CET)/4 a.m. PT/7 a.m. ET/12 p.m. GMT. Coverage of Day Two begins on Sunday at 9 a.m. local time (CET)/12 a.m. PT/3 a.m. E/8 a.m. GMT.
 
-![](http://media.wizards.com/2015/images/daily/MatchupsSlide_week3.jpg)
+![](https://i.ormos.uk/7e/b5/7eb52ebed24ffe39c6e0df168be879dbcfd0454fc815821d063ca84c4c694f6c.jpg)
 
 Did someone say Budde versus LSV?
 
@@ -106,7 +106,7 @@ It's the last week before players switch up their deck choices, and you can see 
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 If you can't get enough Standard to watch this weekend, the [StarCityGames.com Open Series stops in Houston](http://www.starcitygames.com/events/140215_houston_fact_sheet.html) this weekend will give you even more! What innovations are players bringing to the SCG Open Series tournament circuit? What deck will win it all?
 

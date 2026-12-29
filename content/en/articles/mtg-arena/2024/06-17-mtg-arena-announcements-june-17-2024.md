@@ -79,7 +79,7 @@ render_recovery:
 
 ## *Modern Horizons 3* Out Now on *MTG Arena*!
 
-![Modern Horizons 3 logo with bare-chested leonin warrior with an axe hefted to his shoulder](https://media.wizards.com/2024/images/daily/splash_mh3.webp) 
+![Modern Horizons 3 logo with bare-chested leonin warrior with an axe hefted to his shoulder](https://i.ormos.uk/58/42/58426d0ff6e3eeca4580be0f95e91dd396506bf3ed9c6622e07c9d5513df5905.webp)
 
 The new set is available now, along with new events and new rewards with the opening of [Psychic Frog's Horizons Hideaway](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-otj&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-otj&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fnews%2Fmtg-arena%2Fpsychic-frogs-horizon-hideaway-on-mtg-arena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fnews%2Fmtg-arena%2Fpsychic-frogs-horizon-hideaway-on-mtg-arena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fnews%2Fmtg-arena%2Fpsychic-frogs-horizon-hideaway-on-mtg-arena)! The [cards from *Modern Horizons 3*](https://web.archive.org/web/20240617000000/https://magic.wizards.com/products/modern-horizons-3/card-image-gallery) are playable in Historic, Timeless, and Brawl formats (with the exception of [a few pre-bans](https://web.archive.org/web/20240617000000/https://magic.wizards.com/news/mtg-arena/mtg-arena-announcements-june-3-2024#mh3prebans)), so there are lots of ways to enjoy the set.
 
@@ -99,13 +99,13 @@ Quick Draft is a great way to build your collection of *Modern Horizons 3*, take
 
 ## Arena Open: *Modern Horizons 3* This Weekend
 
-[![Arena Open: Modern Horizons 3, June 22–23](https://media.wizards.com/2024/images/daily/hero_mh3_arena_open.webp)](https://web.archive.org/web/20240617000000/https://magic.wizards.com/news/mtg-arena/arena-open-modern-horizons-3-june-22-23) 
+[![Arena Open: Modern Horizons 3, June 22–23](https://i.ormos.uk/0d/96/0d96bb5589bae2b7b1d291cefb234636099d1c660ad14f22ecec896471b7d26f.webp)](https://web.archive.org/web/20240617000000/https://magic.wizards.com/news/mtg-arena/arena-open-modern-horizons-3-june-22-23)
 
 There's power in the new *Modern Horizons 3* set—if you haven't yet, [see the cards in the card image gallery](https://web.archive.org/web/20240617000000/https://magic.wizards.com/en/products/modern-horizons-3/card-image-gallery)—and you can wield that power June 22–23 to win an invitation to the July Qualifier Weekend and as much as $2,000 in the [Arena Open: *Modern Horizons 3*](https://web.archive.org/web/20240617000000/https://magic.wizards.com/news/mtg-arena/arena-open-modern-horizons-3-june-22-23)!
 
 Every entrant receives the Powerbalance sleeve:
 
-![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://media.wizards.com/2024/images/daily/sleeve_power_balance_steve_ellis.webp) 
+![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://i.ormos.uk/dd/2d/dd2d58fee86f97e4a5797a0774bf0cbd296ccdcf0549b79facec6bfef8842da8.webp)
 
 The two-day Arena Open begins with Day 1 Sealed events, both Best-of-One and Best-of-Three. Perform well to earn an invitation to Day 2's series of Draft events that lead all the way to top prizes of $500, $1,000, and $2,000, plus invitations to the July Qualifier Weekend!
 
@@ -123,7 +123,7 @@ There's a full roster of Pro Tour *Modern Horizons 3* invitees, some of the best
 
 If you'll be attending MagicCon: Amsterdam, don't forget to get your party ticket for a fantastic night of dancing and karaoke with your fellow *Magic* fans at our after-hours party, [Night of the Living End](https://mcamsterdam.mtgfestivals.com/en-us/experience/night-of-the-living-end-a-magiccon-emo-party.html)!
 
-[![](https://media.wizards.com/2024/images/daily/AMST_15_notle_1920x1080.webp)](https://mcamsterdam.mtgfestivals.com/en-us/experience/night-of-the-living-end-a-magiccon-emo-party.html) 
+[![](https://i.ormos.uk/5e/63/5e63bf66149641d135768f9b93a8dbeeabf36de706e10d1ae49e6891163db311.webp)](https://mcamsterdam.mtgfestivals.com/en-us/experience/night-of-the-living-end-a-magiccon-emo-party.html)
 
 Still need a badge for MagicCon: Amsterdam? There are [limited Friday and Sunday badges](https://mcamsterdam.mtgfestivals.com/en-us/badges/buy-badges.html) remaining for our European adventure. Get yours today, and we will see you at the show in a few weeks!
 
@@ -131,7 +131,7 @@ Still need a badge for MagicCon: Amsterdam? There are [limited Friday and Sunday
 
 ## *Modern Horizons 3* WPN Rewards in *MTG Arena*
 
-[![Draft three times in WPN stores, get one Draft token on MTG Arena, June 14–July 14, plus score a bonus card style and sleeve](https://media.wizards.com/2024/images/daily/MH3_wpn_arena_cross_promo_social_1920x1080.jpg)](https://web.archive.org/web/20240617000000/https://magic.wizards.com/news/announcements/play-on-the-modern-horizons#wpnmh3promo) 
+[![Draft three times in WPN stores, get one Draft token on MTG Arena, June 14–July 14, plus score a bonus card style and sleeve](https://i.ormos.uk/d4/87/d4877c248f9174edfdab30d241e7e3c3381470c5648e8d689a2187879737c72f.jpg)](https://web.archive.org/web/20240617000000/https://magic.wizards.com/news/announcements/play-on-the-modern-horizons#wpnmh3promo)
 
 Play in Draft and Sealed events at [your local WPN game store](https://web.archive.org/web/20240617000000/https://locator.wizards.com/) from now until July 14, and you can pick up rewards in *MTG Arena* for each time you participate, up to three times!
 
@@ -215,7 +215,7 @@ The Arena Open Day One entry window begins at 6 a.m. PT and closes to new entrie
 
 Entry reward:
 
-![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://media.wizards.com/2024/images/daily/sleeve_power_balance_steve_ellis.webp)  
+![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://i.ormos.uk/dd/2d/dd2d58fee86f97e4a5797a0774bf0cbd296ccdcf0549b79facec6bfef8842da8.webp)\
  **Powerbalance Sleeve** 
 
 ### Arena Championship
@@ -238,9 +238,9 @@ The June 2024 Ranked Season begins May 31 at 12:05 p.m. PT (UTC-07:00) and ends 
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_ruthless_lawbringer.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/4b/c2/4bc202b8c03cc58b50e73ba28a21ecb14974a7b9602e60b99339e297f161679a.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_slickshot_show-off.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/38/1c/381cf3e977d62cd821c7f4659ed4480de1bbc6bd43bcd3a0f7f6e46fd906ce08.webp)
 
 * * *
 

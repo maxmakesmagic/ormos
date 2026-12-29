@@ -166,7 +166,7 @@ Daniel Jordan took his signature Blue-Red-Green deck all the way to the finals a
 
 The main difference between this deck and the previous winning list was Jordan's moving three [Goblin Ruinblaster](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ruinblaster)s to the main—over [Avenger of Zendikar](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar), [Deprive](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive), and [Volition Reins](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volition+Reins). [Goblin Ruinblaster](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ruinblaster) is a much-storied threat that can hit the 'field on turn three via [Lotus Cobra](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) or [Explore](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore)—rather than a card like [Avenger of Zendikar](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar), which is only great when you have already gotten [Oracle of Mul Daya](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) online. 
 
-![](http://media.wizards.com/images/magic/daily/td/td116_chart1.jpg)  
+![](https://i.ormos.uk/09/c2/09c242a8eaefc46bda37d0c137c1e2cf0ebfcd112b9645ebaf7a9b2a7b8d83f4.jpg)
 
 *Almost* eight different decks!
 
@@ -392,7 +392,7 @@ Blue-Black Mimic Vat
 
 This is a new take on Blue-Black Control, largely credited to superstar deck designer / Grand Prix winner Gerry Thompson.
 
-![](http://media.wizards.com/images/magic/daily/td/td116_mimicTitan.jpg)  
+![](https://i.ormos.uk/7d/18/7d18c580304dc921ad6a8a3a193c89918557ae1b63e7fd45e5205c1b9c95b666.jpg)
 
 The hot new tech is [Mimic Vat](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat). You have lots of [Doom Blade](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)s to kill their stuff (maybe a [Primeval Titan](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) if you are super lucky), and [Mimic Vat](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) can spit it out turn after turn. The creatures in this deck are obviously quite strong; though you will see [Frost Titan](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) more often than (just) [Grave Titan](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan). [Abyssal Persecutor](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Persecutor) is mitigated by the "[Unsummon](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon)" ability on [Jace, the Mind Sculptor](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), of course.
 
@@ -689,8 +689,8 @@ Impressed by Jordan's back-to-back wins, I decided to try my own hand at Blue-Re
 
 I played about eight rounds of two-man queues on **Magic Online**, all running the more recent, three-[Goblin Ruinblaster](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ruinblaster) build.
 
-![](http://media.wizards.com/images/magic/daily/td/td116_match1Header.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_strobe.jpg)
+![](https://i.ormos.uk/37/43/374397aa28a41e5cbd280540eff89af68515a31f53266b6b6e3690d19e5e2114.jpg)\
+![](https://i.ormos.uk/51/a1/51a1bc3c024c587ecf660df1944bf754a03dd73ba18dc3692d636f0bfd413630.jpg)
 
 Honestly this deck seemed a bit unfocused. So the first round of this trial was a bit of a freebie.
 
@@ -714,9 +714,9 @@ But when I did, [Flashfreeze](https://web.archive.org/web/20101111000000/https:/
 
 The deciding second game went just about how you might expect.
 
-![](http://media.wizards.com/images/magic/daily/td/td116_match1Footer.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_match2Header.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_stoneforge.jpg)
+![](https://i.ormos.uk/11/c0/11c0caf7f60fe6d0837b8bc9934d1fb5699e8abbc6a3c337f110465c1263b83e.jpg)\
+![](https://i.ormos.uk/18/36/1836f42b829d9fffcb660017728df58e080113cf64f75086fed173f4756d6bd6.jpg)\
+![](https://i.ormos.uk/22/eb/22ebf11aac6a5f4bdd62a3f9481214bd53ecb380b27793f5314f17f284f610c0.jpg)
 
 I have heard a bit about this strategy making a comeback, even in the absence of [Ranger of Eos](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) (the former [Goblin Bushwhacker](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bushwhacker) enabler). This version ran on a heavy Equipment sub-theme facilitated by [Stoneforge Mystic](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic).
 
@@ -735,9 +735,9 @@ Obviously this time I didn't want [Flashfreeze](https://web.archive.org/web/2010
 
 The second game I got completely blown out by 100 sac lands. Everything from [Arid Mesa](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) to [Marsh Flats](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Flats) to even [Evolving Wilds](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) got me. I had the removal but the large number of sac lands helped him or her to keep [Steppe Lynx](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx)es and [Plated Geopede](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede)s alive. I also stalled on lands a bit, but the fact is my opponent beat me with just a few spells—thanks to his or her highly synergistic mana base.
 
-![](http://media.wizards.com/images/magic/daily/td/td116_match2Footer.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_match3Header.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_pulse.jpg)
+![](https://i.ormos.uk/a0/ae/a0ae6fe33ed91b046b56af2c4a68f21af4092d802fea19319e84cfc0bb28c709.jpg)\
+![](https://i.ormos.uk/91/3e/913ea0764e8ac9b24b652a0afdc9b45ddd46781bd2137595f7ce49c72006a4a5.jpg)\
+![](https://i.ormos.uk/cf/f3/cff3c80e6e6d4eda8bf14092ffc6e9b2621f6759a265b70571e7149ed0e1fe5c.jpg)
 
 My opponent looked to be playing a highly aggressive Vampires deck list similar to what we saw from Caleb Durward—[Pulse Tracker](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+Tracker)s, [Blade of the Bloodchief](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Bloodchief), and so on.
 
@@ -760,9 +760,9 @@ The second game I just drew a bunch of sideboard cards and swept the opponent mu
 
 The third game was the most interesting. Basically I let my opponent get a 14/13 [Bloodghast](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast) with two copies of [Blade of the Bloodchief](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Bloodchief). However that creature can't block and I got my opponent quite low. The question was whether I could afford to activate my [Raging Ravine](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine). I had a [Mana Leak](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), *but if his or her one card were [Doom Blade](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)*... I would be dead in two swings. I decided to chump with [Obstinate Baloth](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth) and then skillfully top deck [Frost Titan](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) to keep his or her good man down!
 
-![](http://media.wizards.com/images/magic/daily/td/td116_match3Footer.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_match4Header.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_frost.jpg)
+![](https://i.ormos.uk/96/26/9626dbd499ab295a0186ade06eb54a71d980cb49471011e00b61fbb7cb89916b.jpg)\
+![](https://i.ormos.uk/dc/24/dc249ffa8340afaaf8a085c1ed5874c7abc0eec355eef133f0e50963c2fa7b05.jpg)\
+![](https://i.ormos.uk/68/14/68144c14bec8a31b10ab5d7a67afae624824916bc05210d50467151fd0f4dc1d.jpg)
 
 It looked very much like a "same 75" situation this match. 
 
@@ -814,9 +814,9 @@ Oh well ...
 
 I should have paid more attention to that Nick Spagnolo article I linked to [last week](/en/articles/top-decks/2010/11-04-anything-but-standard) RE: how to cast [Preordain](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain).
 
-![](http://media.wizards.com/images/magic/daily/td/td116_match4Footer.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_match5Header.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_wave.jpg)
+![](https://i.ormos.uk/39/47/3947ebd18b676d2df59eecc4314cbaa234f41cbfe3fe418f84e1ded916746a1e.jpg)\
+![](https://i.ormos.uk/c8/0e/c80e66d24c361a732add14d6c27634bd092a39682112d842a0d267385d3d35f3.jpg)\
+![](https://i.ormos.uk/b7/66/b7665452114bb7e573c15a11e05996dd3ae17b18a46b1b9c8aa82449adf2e0c1.jpg)
 
 In case you don't know it this deck has tons of mana acceleration ([Lotus Cobra](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) headlining) with the goal of firing off a [Genesis Wave](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) for [Ob Nixilis, the Fallen](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+the+Fallen) + a bunch of lands. Theoretically it can kill you from nowhere with a large enough resolved [Genesis Wave](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave).
 
@@ -830,9 +830,9 @@ The game was pretty ho-hum. My opponent doesn't have direct damage aside from a 
 
 I had to bounce [Ob Nixilis](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis) once or twice to manage the battlefield, but as long as I could keep my opponent off of [Genesis Wave](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave), no problem.
 
-![](http://media.wizards.com/images/magic/daily/td/td116_match5Footer.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_match6Header.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_sumTrap.jpg)
+![](https://i.ormos.uk/c5/6b/c56b790d86dce38149578ed3dcdf1e7f966cc6bc3419b7afcf99b07254334202.jpg)\
+![](https://i.ormos.uk/61/4b/614b3554d8aca5a5b007f78dd64adcb938e7a148ac3d3b4afa73f6cdec720dc3.jpg)\
+![](https://i.ormos.uk/b0/b5/b0b5ed4c8499037379ecabce856bbe5b7f119734b19817334b1f2efb9a7a2287.jpg)
 
 My hand was pretty wired for a non-interactive Ramp match-up. I had two [Explore](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore) and hit consecutive [Frost Titan](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan)s ahead of the curve. 
 
@@ -857,9 +857,9 @@ The [Ulamog](https://web.archive.org/web/20101111000000/https://gatherer.wizards
 
 But thanks to Frosty ... won anyway!
 
-![](http://media.wizards.com/images/magic/daily/td/td116_match6Footer.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_match7Header.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_kuldotha.jpg)
+![](https://i.ormos.uk/b4/19/b419cd393495a7423c2331b0282d7f7dd726a520ea8675e62fcffe436c54ccc5.jpg)\
+![](https://i.ormos.uk/19/71/1971d0b96860fb9edbd0d017930bf0e5da4787a3347d078418d031d38d75f59f.jpg)\
+![](https://i.ormos.uk/29/9b/299bf802a651984ff78057ef83cbf97cdf481e4c1d50f663300e192a668ee4e9.jpg)
 
 I was initially frightened of this match up, despite the fact that I knew Jordan beat it in the finals to win the SCG Open two weeks ago, just because it is so aggressive and fast.
 
@@ -884,7 +884,7 @@ My opponent opened up the second game with [Chimeric Mass](https://web.archive.o
 
 I actually made an error with my [Preordain](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) that is kind of obvious, but also very easy to make. I saw a [Raging Ravine](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine) and a second [Preordain](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain); obviously I wanted to keep both cards, and with my next draw I would have both cards. The right play is to put the [Raging Ravine](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine) on top and keep the [Preordain](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain); not thinking about it—remember I "should" get both by the next draw—I kept the [Raging Ravine](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine) and put the [Preordain](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) on top.
 
-![](http://media.wizards.com/images/magic/daily/td/td116_preordainRaging.jpg)  
+![](https://i.ormos.uk/cb/7a/cb7a49d57e84e1a83ca802e6603fb9f1fc07ded59ade63f16788fb8c0c0e6d1b.jpg)
 
 See where this is going?
 
@@ -892,9 +892,9 @@ My opponent cast [Goblin Guide](https://web.archive.org/web/20101111000000/https
 
 But like I said, I had the [Pyroclasm](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) on turn two, which was awesome. I cast [Jace, the Mind Sculptor](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), drew three cards, and set up the second green mana for [Obstinate Baloth](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth).
 
-![](http://media.wizards.com/images/magic/daily/td/td116_match7Footer.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_match8Header.jpg)  
-![](http://media.wizards.com/images/magic/daily/td/td116_vat.jpg)
+![](https://i.ormos.uk/56/78/5678599e7da714a67f1d1acdf0a79e238604d6e5614ce55f07efaecb5ba7109f.jpg)\
+![](https://i.ormos.uk/ad/a7/ada7b4df41be5f929fcc208e40febd07b14a24289179c1177ebdf978b8a0ef99.jpg)\
+![](https://i.ormos.uk/23/cb/23cba927b7bb249f77a48f988e5820091421e89686b6d4bdfea25454075b9d7a.jpg)
 
 So for the last match of the evening I got to play against the other big, respectable, blue deck in the format, Blue-Black Control.
 
@@ -904,7 +904,7 @@ The first one kind of got away from me. I had multiple active [Frost Titan](http
 
 Both the second and third games went similar directions. I had [Lotus Cobra](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) and/or [Explore](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore) and had much more explosive starts than my opponent did, or could. He or she had [Disfigure](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disfigure) and [Doom Blade](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) both games, but I had enough of a lead to hit Jace and [Mana Leak](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) ... eventually locking down with [Frost Titan](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan).
 
-![](http://media.wizards.com/images/magic/daily/td/td116_match8Footer.jpg)  
+![](https://i.ormos.uk/75/13/7513bd531302275ff3a91e912600cf3dcd9febfa74377f2dc5680b0e81e8f1f0.jpg)
 
 So that was a great run!
 
@@ -912,6 +912,6 @@ So that was a great run!
 
 All in all, this deck has some of the highest card quality in Standard, and a mana base that genuinely adores you. 
 
-![](http://media.wizards.com/images/magic/daily/td/td116_ruinblaster.jpg)  
+![](https://i.ormos.uk/c6/a8/c6a870090715feae0177365417ba9bab945d74538e270c094701487656814d07.jpg)
 
 The one thing I found interesting—and maybe this doesn't matter, it's not like eight matches is some kind of super high *n*—I sided out [Goblin Ruinblaster](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ruinblaster) a huge amount of the time. I know the defining feature of *this build* is the main deck addition of the Ruinblasters ... but it might be the case that being flexible on their inclusion (or maybe exclusion) is the way to go.

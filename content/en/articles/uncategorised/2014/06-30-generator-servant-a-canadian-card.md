@@ -92,7 +92,7 @@ I am not a talented tournament player like Alexander Hayne or gifted Limited spe
 
 In multiplayer casual games? Oh, we have a winner here! Multiplayer games are all about playing the big game changers. Spells that cost six mana or more make the battlefield shift dramatically, and promise all sorts of fun. Mana accelerators show up in plenty of decks, whether as sorceries ([Cultivate](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate)), artifacts ([Signets](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[Signet])), or creatures ([Solemn Simulacrum](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) is a regular here). Generator Servant only offers up a one-time, two-mana bonus, but often, that is all the push you need. 
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/dgt6sx5xxs_cardart1.jpg)
+![](https://i.ormos.uk/46/47/46478cfb8e772e7199d9894bec9e83bb76718fed83e65801922c08b0d0ec9924.jpg)
 
 Generator Servant | Art by [Mathias Kollros](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Mathias+Kollros%22]) 
 

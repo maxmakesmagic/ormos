@@ -83,7 +83,7 @@ Jay Parker has many tales to share with his fellow adventurers. Some tales known
 
 We've got [new cards](/en/articles/card-image-gallery/2019/09-20-throne-of-eldraine), [new mechanics](/en/articles/feature/2019/09-04-throne-of-eldraine-mechanics) . . . you know what? Let's make it a whole new Plane! Welcome to Eldraine—a storybook land of castles and cauldrons, of chivalrous knights and trickster faeries. Mark your calendars if you haven't already, because the new set releases on *MTG Arena* on September 26.
 
-![Kenrith](https://media.wizards.com/2019/images/daily/kenrith_gif.gif)
+![Kenrith](https://i.ormos.uk/0c/17/0c179afc89651c12498755c501d02c3d9ad3008fbcc81437b1ed9ec5115e6278.gif)
 
 # Giant Opportunity
 
@@ -101,7 +101,7 @@ Oh yeah, you read that right too.
 
 On October 6, we'll be holding a 36-hour follow-up event where you can *also* build and ***play with* any *deck in Standard***. If you manage to earn twelve wins before receiving two losses, you'll walk away with a prize that includes ***one copy of every Standard card*** for your collection (and yes, this includes *Throne of Eldraine)*. Be warned, you only have one shot (or one opportunity!) to participate in both events.
 
-![Celebrate](https://media.wizards.com/2019/images/daily/Arena_Launch-Celebration.png)
+![Celebrate](https://i.ormos.uk/a1/c0/a1c0a667e84756c183459b271aa0ba2297dcd42ac471aec57b16384234ba5d17.png)
 
 **Play Any Deck – Standard**
 
@@ -140,17 +140,17 @@ Now, back to *Throne of Eldraine*. We will be launching a new Set Mastery with t
 
 Purchasing the *Eldraine* Mastery Pass will earn you even *more* rewards, starting with the Garruk, Primal Hunter avatar, the Fae Fox pet, and a *Throne of Eldraine* card sleeve based on the beautiful key art by Seb McKinnon:
 
-![ELD Mastery](https://media.wizards.com/2019/images/daily/eld_mastery_pass.PNG)
+![ELD Mastery](https://i.ormos.uk/58/03/5803fdd01a81b9e1a47c8f2ea986c47e7249eee843eea91c148c34b086b2ef3f.png)
 
 Okay, but seriously—*that face*!
 
-![Fae](https://media.wizards.com/2019/images/daily/fae_fox_gif.gif)
+![Fae](https://i.ormos.uk/e5/49/e549ac556296eb3a0d533e14f14fa45713f9245529cc51171bb1bd3efbe690b1.gif)
 
 # Seasonal Ritual
 
 Yes, this is your faerie guidemother reminding you *again* that with the release of *Throne of Eldraine* comes our Standard rotation. While *Ixalan*, *Rivals of Ixalan*, *Dominaria*, and *Core Set 2019* will still be available in *MTG Arena*, cards from those sets will no longer be playable\* in Standard formats or events:
 
-![Rotation](https://media.wizards.com/2019/images/daily/StandardRotation_V2.jpg)
+![Rotation](https://i.ormos.uk/bc/e2/bce211b2292fb282e67f7174d5694f25824db21572ac4df553b017dae931550c.jpg)
 
 *\*Unless they also appear in those sets, e.g., [Luminous Bonds](https://web.archive.org/web/20190920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminous+Bonds) appears in both* Rivals of Ixalan *and* Guilds of Ravnica*, so both versions are still playable in Standard.*
 
@@ -183,7 +183,7 @@ September 26 also means that renewal is here! This means it's *almost* time for 
 *   4 Standard booster packs (GRN, RNA, WAR, M20)
 *   10 uncommon ICRs
 
-![Renewal](https://media.wizards.com/2019/images/daily/RenewalRewards_v3.png)
+![Renewal](https://i.ormos.uk/5e/c1/5ec1f3f3cbd3b92fad601fd30363e32481bf4bf2133f56e0e905f7a3fb9811cf.png)
 
 All players who create their account prior to the fall set rotation (September 26) will be eligible, so don't let the clock strike midnight scheduled maintenance time [before playing *MTG Arena*](https://web.archive.org/web/20190920000000/https://magic.wizards.com/en/mtgarena)!
 
@@ -195,7 +195,7 @@ While this marks the official start of our story, it's just one beginning—and 
 *   **In Development**: Turning ideas into reality. Items listed here are in active development, with dedicated developer resources and task lists to complete.
 *   **In Concept**: Putting pen to paper (or fingers to keyboards). This is our planning stage, where we decide which ideas become features, but also which ideas must stay ideas for now. Once decided, features are scoped out, iterated on, reworked, and reiterated as we start to figure out exactly how to bring ideas to digital life.
 
-![Dev Roadmap](https://media.wizards.com/2019/images/daily/DevRoadmap.jpg)
+![Dev Roadmap](https://i.ormos.uk/25/df/25df29e2b89efb4c2f53eb6af5c7582e976dae1316f4264b98bfa9937fdc6bf1.jpg)
 
 As you can see, there are plenty of stories we still want to tell! Our next chapter brings us to the month of October, where we will bring some of our most requested features to the Realm—Friends List and Constructed Brawl.
 
@@ -213,7 +213,7 @@ What we're sharing in today's roadmap is only the start of what we'll bring to y
 
 Oh, and before we forget—this does mean this is your last chance to [earn your gift for participating in our Open Beta](https://web.archive.org/web/20190920000000/https://magic.wizards.com/en/mtgarena)! Create your account before September 26, or your present will get totally lost.
 
-![Beta Reward](https://media.wizards.com/2019/images/daily/Beta%20Reward.jpg)
+![Beta Reward](https://i.ormos.uk/e1/46/e146b6c744936d7143bf2130e9b601a091789792729dec2477df564ed79482af.jpg)
 
 # Rally for the Throne
 
@@ -221,4 +221,4 @@ Oh, and before we forget—this does mean this is your last chance to [earn your
 
 Not soon enough? Well, be sure to tune in on September 24 as some of your favorite content producers and streamers show off proper court etiquette (or how to live on the Wilds side) in our *Throne of Eldraine* Early Access event.
 
-![Early Access](https://media.wizards.com/2019/images/daily/early_access_event.png)
+![Early Access](https://i.ormos.uk/81/b3/81b3a2d67ea7508ba8042f87b6c55da5959bf8421e2da46aa4c7b70e53f0feab.png)

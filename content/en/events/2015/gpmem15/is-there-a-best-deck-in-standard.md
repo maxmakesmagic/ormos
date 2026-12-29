@@ -56,7 +56,7 @@ The first Grand Prix with *Fate Reforged* in Standard saw a diverse Top 8, featu
 
 “There's definitely not a best deck,” said Pro Tour *Khans of Tarkir* Semifinalist Mike Sigrist. After testing and discarding every other potentially viable archetype, he settled on a build of White-Red Aggro for the Grand Prix, where he's looking for a strong finish to earn the last three points he needs to secure Gold status in the wake of his Pro Tour finish.
 
-![](http://media.wizards.com/2015/events/gpmem15/sigrist.jpg)  
+![](https://i.ormos.uk/90/dd/90dddf7c31aed2f366e18c7d0b27dccffa731a23c6bc5813aa6489ac4e4fb789.jpg)\
 *In a format with no clear best option, Pro Tour *Khans of Tarkir* Semifinalist Mike Sigrist, focused on tuning his deck of choice, White-Red Aggro, for an open metagame.* 
 
 “All the decks in the format are pretty close,” agreed Ross Merriam, who finished 54th in at the recent Pro Tour *Fate Reforged* and tested with Sigrist in preparation for today's Grand Prix. He joined Sigrist in sleeving up White-Red, as he shoots for a Top 8 finish to earn Silver status and another Pro Tour invite.
@@ -69,7 +69,7 @@ Merriam has been playing White-Red for several weeks, and wanted to stick close 
 
 Having settled on White-Red, Sigrist and Merriam set about tuning their lists, preparing especially for the new Red-Green monster in the room. Since there is no clear best deck, “the key to this Standard format is sideboarding,” Merriam said.
 
-![](http://media.wizards.com/2015/events/gpmem15/merriam.jpg)  
+![](https://i.ormos.uk/31/6c/316c534a3cedd7340433f72d7c66c8f99bb7c93931f7c169ce875518cbeb3039.jpg)\
 *In this Standard format, Merriam said learning to properly sideboard into an open metagame is of utmost importance.*
 
 They started by adding more copies of *Fate Reforged*'s [Valorous Stance](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance), a flexible instant that could smite many of the high-toughness creatures out of devotion-based strategies. They also deduced that a likely ripple effect of Green-Red Devotion's rise would be a corresponding increase in controlling strategies, whose access to board-clearing spells like [End Hostilities](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) and [Crux of Fate](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) meant they had a strong match-up against devotion decks.

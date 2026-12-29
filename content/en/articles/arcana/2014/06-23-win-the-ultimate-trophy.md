@@ -105,7 +105,7 @@ The oversized Garruk Planeswalker card is a key component of *Magic 2015*'s expe
 
 You see, every store is also getting an eight-foot-tall Garruk standee that looks like, well, this:
 
-![](http://media.wizards.com/images/magic/daily/arcana/6dgdt23asm_en_arc20140623_2.jpg)
+![](https://i.ormos.uk/02/eb/02eb4e80a10def0033eb27cc04bd40818e4fba9793f61bf3e077d54bbdf0aaf0.jpg)
 
  
 

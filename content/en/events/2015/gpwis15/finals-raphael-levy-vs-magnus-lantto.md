@@ -60,7 +60,7 @@ Both players were in Wisconsin for a swing through the Badger State that began w
 
 Their decks occupied opposite ends of the *Battle for Zendikar* spectrum. Lévy had assembled a three-color aggressive deck full of Landfall creatures and combat tricks, while Lantto tried to go big with a deck full of Devoid creatures and Eldrazi.
 
-**![](http://media.wizards.com/2015/events/gpwis15/finals_GP_MADISON_15_LEVY.jpg)**  
+**![](https://i.ormos.uk/9e/ce/9ece87f5209ad50237ad0df597d9d2be8647bd0b1115dbe2bd760377e9fcedd3.jpg)**\
 *Hall of famer Raphaël vy arrived in Madison in search of his fifth Grand Prix title.*
 
 # The Games
@@ -71,7 +71,7 @@ That was enough to keep the hall of famer back on defense, but that plan was dea
 
 He wasn’t completely out of the woods, but it was enough to stymie Lantto’s next attack, and [Stone Haven Medic](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Haven+Medic) began to pull his life out of the danger zone. As Lantto failed to find a way to push through the remaining points of damage, Lévy built his board up and then unleashed it on one huge [Resolute Blademaster](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resolute+Blademaster)-fueled attack to take down the first game of the match.
 
-**![](http://media.wizards.com/2015/events/gpwis15/finals_GP_MADISON_15_LANTTO2.jpg)**  
+**![](https://i.ormos.uk/d0/44/d044bbcc1509047504852cde6b6a3b7693768374a52fbe616b21c9d299f07d69.jpg)**\
 *After a nailbiter of a semifinals match, Lantto was looking to pull out one more win to capture his second Grand Prix victory.*
 
 After Lantto’s fast start in the first game, the pair switched roles completely in the next bout. Lévy led out fast with [Cliffside Lookout](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cliffside+Lookout) into [Shadow Glider](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Glider) and then a massive 5/5 [Woodland Wanderer](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Wanderer) on the fourth turn. It was a lightning-quick start and even [Herald of Kozilek](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Kozilek) wasn’t enough to stem the early bleeding for Lantto.

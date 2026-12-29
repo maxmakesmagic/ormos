@@ -84,7 +84,7 @@ Where does that lead us? Very quickly to sideboard sessions. Tournaments are inh
 
 Preparation for tournaments nearly always comes down to trying to hedge against some degree of risk. One makes informed predictions about the state of the metagame and then builds a deck to attack that field. Success and failure is often predicated on those conceptions of a metagame and the choices made to respond to it.
 
-![Nimble Obstructionist](http://media.wizards.com/2017/images/daily/cardart_HOU_Nimble-Obstructionist.jpg)
+![Nimble Obstructionist](https://i.ormos.uk/2a/85/2a858f9974e5946b8c95a28c38d29c07ae411e0901b7e378220ef53896f047f1.jpg)
 
 [Nimble Obstructionist](https://web.archive.org/web/20170811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Obstructionist) | Art by [Shreya Shetty](https://web.archive.org/web/20170811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Shreya+Shetty%22%5d)
 
@@ -122,6 +122,6 @@ When we started the Play Design team, one of the goals we had was to travel to m
 
 On Day Two of the Grand Prix, Melissa was paired with Maria Bartholdi in the booth and *Magic* history was made. This was the first time two women were paired together in both coverage commentator slots, with Maria on play-by-play and Melissa on color commentary. They did an excellent job, and we're looking forward to sending Melissa out to more events!
 
-![Melissa DeTora (left) and Maria Bartholdi made Magic coverage history at Grand Prix Minneapolis!](http://media.wizards.com/2017/images/daily/PD20170811_GPMN.jpg)
+![Melissa DeTora (left) and Maria Bartholdi made Magic coverage history at Grand Prix Minneapolis!](https://i.ormos.uk/42/ae/42ae31be0d14fd953151f2e1db3cf7aa3ad4c4b6cf689043050d3b54ac03fe69.jpg)
 
 *Melissa DeTora (left) and Maria Bartholdi made* Magic *coverage history at Grand Prix Minneapolis!*

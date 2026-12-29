@@ -87,7 +87,7 @@ Though Caw-Blade showed up multiple times in each National Championship Top 8, t
 
 Both Top 8s we will look at today ([Great Britain](/en/events/2011/gbnat11/daniel-royde-crowned-king-of-great-britain) and [Canada](/en/events/2011/canat11/anderson-reigns-in-the-great-white-north)) featured six different decks, with Caw-Blade and Red Deck variants doubling up in each. Let's see how they bore out!
 
-![](http://media.wizards.com/images/magic/daily/td/td157_chart1.jpg)  
+![](https://i.ormos.uk/d8/b0/d8b0c7b6d158a22ebd4471c2ff908007d6302a4d4e3efbb9deb92d803d11498a.jpg)
 
 Eldrazi Ramp
 
@@ -167,7 +167,7 @@ Eldrazi Ramp
 
 The first thing that jumps out at us in this Top 8 is champion Daniel Royde's Mono-Green Eldrazi Ramp deck. Though we have seen a fair amount of action from [Valakut, the Molten Pinnacle](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) since the bannings of [Jace, the Mind Sculptor](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and [Stoneforge Mystic](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic), performances by onetime [Primeval Titan](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) peer Mono-Green Ramp have been fewer and farther between.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_ulamog.jpg)  
+![](https://i.ormos.uk/92/51/92519c324e9b6da1ca4add3374483306bb89fcb4530c05dd0f1dc12bc68e0cd8.jpg)
 
 Royde's deck is absolutely chock full of mana: 28 of his 60 cards are lands, and he has a fair number of [Joraga Treespeaker](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker)s and [Overgrown Battlement](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement)s (and to a lesser extent, [Green Sun's Zenith](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith)s) to boot.
 
@@ -272,7 +272,7 @@ Caw-Blade
 
 Eduardo's Caw-Blade is more conventional relative to the current card pool. [Phantasmal Image](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) is finding quite a bit of adoption in Caw-Blade lists, doing everything from copying the opponent's [Squadron Hawk](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) to pulling Caw-Blade players out of mana screw by pilfering a [Solemn Simulacrum](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)'s abilities.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_hawk.jpg)  
+![](https://i.ormos.uk/52/cf/52cf8ae4c9ebf446a0b73e230c1449a40700c4014a7e289accfb286d2e0054cf.jpg)
 
 This sort of Caw-Blade has some respect for higher-end threats—[Emeria Angel](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria+Angel) as well as some six-drops—but still runs main-deck [Timely Reinforcements](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements) as a deterrent to Red Decks from the main. Note the presence of the near-ubiquitous [Dismember](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) main, and the continued use of [Sword of Feast and Famine](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) as the main-deck Equipment; Sajgalik supplements from the sideboard with a solo [Sword of War and Peace](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace).
 
@@ -689,7 +689,7 @@ Green-Blue Aggro-Control
 
 William played arguably the most unique deck in either Top 8, a green-blue "good stuff" aggro-control deck combining. William's deck is basically good spells and better creatures, featuring mana acceleration and much the same Equipment advantage we see Caw-Blade trying to maintain, but also strange nuts like second-turn [Beast Within](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Within)... your land.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_skinshifter.jpg)  
+![](https://i.ormos.uk/e6/22/e622cd70756a4b6a55d432a1f7a6838bd8bf46aa0ba8c726a3828e676ebddf05.jpg)
 
 [Skinshifter](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinshifter) is a card that has been getting rave reviews from Hall of Famer Brian Kibler, and we see that in the Dunn deck; note that [Skinshifter](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinshifter) is a superb blocker even against Red, because you can always get the block in before going 0/8, even if the opponent has the burn spell. [Skinshifter](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinshifter) in Rhino mode has trample, making it a fine Swordsman, and Bird mode is actually bigger than a [Squadron Hawk](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk).
 
@@ -783,7 +783,7 @@ The main innovation in this deck is the inclusion of [Nantuko Shade](https://web
 
 Across the Atlantic, the Canada National Championship showed us a Top 8 that looked like this:
 
-![](http://media.wizards.com/images/magic/daily/td/td157_chart2.jpg)  
+![](https://i.ormos.uk/c5/64/c56431628ec8643004f2a110a6e0f01bad20454f4347e2653d9d8800a80a859e.jpg)
 
 Twin Pod
 
@@ -872,7 +872,7 @@ Twin Pod
 
 Marc played what can be considered the default blue-red-green [Birthing Pod](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) deck, Twin Pod. This deck, highly reminiscent of Aaron Nicoll's [Australia National Championship](/en/events/2011/aunat11/nicoll-nails-it) deck, features both a standard [Birthing Pod](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) engine, and also the [Deceiver Exarch](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) + [Splinter Twin](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) infinite combo.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_birthing.jpg)  
+![](https://i.ormos.uk/7b/19/7b1925e63c95bf18818b18847d32f96508183ffd60029c332305ece4dd05e247.jpg)
 
 The advantage of this build relative to most other decks in the field (let alone other [Birthing Pod](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) decks) is the presence of a turn-three infinite kill (turn one [Birds of Paradise](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), turn two [Deceiver Exarch](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), turn three [Splinter Twin](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) the [Deceiver Exarch](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), make lots of 1/4s, etc.); the downside relative to some other blue-red-green lists (notably, the one advocated by Patrick Chapin and Michael Jacob) is that Twin Pod offers a generally inferior [Birthing Pod](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) strategy.
 
@@ -880,7 +880,7 @@ The advantage of this build relative to most other decks in the field (let alone
 
 As you can see, Marc only has one copy of most of his creature cards: one [Acidic Slime](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime), one [Frost Titan](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) at six, one [Sea Gate Oracle](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle), and so on. This is because he is taking up eight of his deck slots with combo pieces. So on the one hand, he can just come out and kill the opponent with a super sick two-card combination, but on the other hand, he doesn't have the elegant [Hero of Oxid Ridge](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Oxid+Ridge) out-of-nowhere alpha strike kills, or the ability to lean on multiple [Inferno Titan](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan)s in a creature mirror.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_3Cards1.jpg)  
+![](https://i.ormos.uk/30/ed/30eda240a4f77226b87923047d21524509301f12da7c95956618024aa7329e3a.jpg)
 
 Both strategies have their incentives—and the Exarch Twin combination is a big one!—so I think it is fair to say that neither blue-red-green Pod build is objectively superior to the other.
 

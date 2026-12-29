@@ -69,7 +69,7 @@ render_recovery:
 ---
 The Phyrexians are coming, and more of the Great Work is delivered unto *MTG Arena* on Tuesday, February 28.
 
-![Alchemy: Phyrexia logo](https://media.wizards.com/2023/images/daily/en_94qp88ychwad.png) 
+![Alchemy: Phyrexia logo](https://i.ormos.uk/9e/52/9e52d93612a9180b2bd6249b08b8cd87a37c75ec632246fdfa66dff058f53894.png)
 
 *Alchemy: Phyrexia* adds 30 cards that expand your strategies and your collection!
 

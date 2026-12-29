@@ -54,7 +54,7 @@ render_recovery: []
 ---
 While my colleague Oliver Gehrmann took care of the finals match between Amit Cohen and Rosario Maij, I tried to follow the other two matches. This, by the way, means there were a total of eight Magic players from Berlin in the feature match area, including both reporters.
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_f_1.jpg)  
+![](https://i.ormos.uk/f7/04/f704697918dff3613fac3d0830a4acbaf0234c993671f1b4ba6844213e40bc75.jpg)\
 *Left to right: Adrian Rosada, Rosario Maij, Frank Schäfer, Amit Cohen, Jasper Grimmer, Robin Steinborn*
 
 Artist credit for the banner in the above picture, by the way, goes to Iris Schwarz and Anna Tosenko, two players from Berlin who have enjoyed some success on the GP and PTQ level and played in Pro Tours, but failed to make the second day here. Just so you know, the players in the finals of this Grand Prix would never declare Berlin "the Limited capital of the world." At least not in words, though one might make a case that they did so on the battlefield.
@@ -69,14 +69,14 @@ Robin Steinborn 0-1 Adrian Rosada
 
 For the second game, Steinborn again led with a bunch of morphs and eventually turned two of them into Dragons via [Descent of the Dragons](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descent+of+the+Dragons) and into 5/5 Dragons via [Stormwing Dragon](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormwing+Dragon). Sadly, once again [Deathbringer Regent](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathbringer+Regent) reared its head on Rosada's side and spoiled all the fun.
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_f_steinborn.jpg)  
+![](https://i.ormos.uk/3e/79/3e7946e05a7584f8eb7fe837861b1d202c26cb6a42eeef1c70e42e0aa8dd6e9c.jpg)\
 *Robin Steinborn*
 
 Nevertheless, Steinborn was able to recover remarkably thanks to [Tormenting Voice](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) and evened the score with [Fierce Invocation](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fierce+Invocation) and some dashers.
 
 Robin Steinborn 1-1 Adrian Rosada
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_f_rosada.jpg)  
+![](https://i.ormos.uk/9f/54/9f54de04ce92cf741e1055dd522d4f5a1176d84abd4966583a08cafa8ecf249f.jpg)\
 *Adrian Rosada*
 
 Steinborn kept a somewhat "loose" hand of [Descent of the Dragons](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descent+of+the+Dragons), [Enduring Victory](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Victory), [Kolaghan Stormsinger](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan+Stormsinger), [Break Through the Line](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Break+Through+the+Line), and two lands. He managed to find lands, but was lacking creatures and soon found himself under attack by [Hooded Assassin](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Assassin), [Silumgar Monument](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar+Monument).
@@ -93,12 +93,12 @@ Grimmer fought back with [Sandblast](https://web.archive.org/web/20150517000000/
 
 Jasper Grimmer 0-1 Frank Schäfer
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_f_schaefer.jpg)  
+![](https://i.ormos.uk/6e/1b/6e1b8530295ccfbd75225301f0e3e8f6740ce4b8d1888131f64be3e174061e8f.jpg)\
 *Frank Schäfer*
 
 This time, Grimmer brought the beats: [Lightform](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightform), [Goblin Heelcutter](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter), [Dromoka Dunecaster](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka+Dunecaster), [Crater Elemental](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater+Elemental). However, the first two died to [Flatten](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flatten) and [Reach of Shadows](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows), respectively, and the other two, well, were literally powerless. Schäfer soon took over with [Reckless Imp](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Imp), [Dragon Bell Monk](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Bell+Monk), and [Lightwalker](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightwalker), and even managed to kill [Crater Elemental](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater+Elemental) with [Hooded Assassin](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Assassin). (The Elemental retaliated, of course, and killed Schäfer's Imp.)
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_f_grimmer.jpg)  
+![](https://i.ormos.uk/47/d5/47d50268ef95990cb573582b1c8e143e38643ac2531911a9571a046c78eeee82.jpg)\
 *Jasper Grimmer*
 
 In a sudden turn of events, Grimmer was able to get back into the game thanks to [Sprinting Warbrute](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprinting+Warbrute) providing a powerful attacker. It became considerably more powerful thanks to [Artful Maneuver](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artful+Maneuver) and [Temur Battle Rage](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage), and forced a third..

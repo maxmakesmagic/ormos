@@ -56,7 +56,7 @@ render_recovery:
   - wizards@hasbro.co.uk
   occurrences: 1
 ---
-![](https://i.ormos.uk/06/88/06886de31221b6ffb122461668b0b6b51905f2d6f811c0150504af57843634ba.jpg) ![](http://media.wizards.com/images/magic/daily/events/fnm/FNMHeader_Right_January.jpg)  
+![](https://i.ormos.uk/06/88/06886de31221b6ffb122461668b0b6b51905f2d6f811c0150504af57843634ba.jpg) ![](https://i.ormos.uk/43/8e/438ebcc5af4cf037ecea732ebea27843f0f6436e395afa8b22a822330f175e9a.jpg)
   
   
   

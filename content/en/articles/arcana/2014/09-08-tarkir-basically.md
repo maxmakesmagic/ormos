@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Today, [Erik Lauer showed of the common dual-land cycle](https://web.archive.org/web/20140908000000/http://magic.wizards.com/node/264931) meant to smooth out Limited play. Lucky for me, I also get to show off some lands. Unlucky for me, they're not "new" in very many senses of the word. In fact, the only thing new about these lands is the art.
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_jalsdas.jpg)
+![](https://i.ormos.uk/e9/88/e9889697b0ef1dfbb668bdc1ec00688cabf78f33d0e57ff1ba3acba9fca3186b.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Adam+Paquette%22%5D)
 
@@ -112,13 +112,13 @@ All told, there are 20 new pieces of art for the basic lands, four for each land
 
 Something very cool that you might not catch at first glance is that many of the lands depict areas that are meant to evoke a clan. The top art in this article, for instance, shows off what appears to be a Sultai jungle palace. And this Island below is meant to show off the harsh, icy land the Temur call home.
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_gasfasd.jpg)
+![](https://i.ormos.uk/ef/bc/efbcf1d6f05229598a2829aab4b2d94bdaa3c425de6a5e1a8914da04134b8db6.jpg)
 
 Art by Titus Lunter
 
 Likewise, you can clearly see an Abzan fortress in this Plains.
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_quoweuq.jpg)
+![](https://i.ormos.uk/16/99/169991382c36ea298dbe805c783a8edadec96b37066ddae6b6e5ad51a058fef8.jpg)
 
 Art by [Sam Burley](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Sam+Burley%22%5D)
 

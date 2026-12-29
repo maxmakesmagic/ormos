@@ -89,15 +89,15 @@ Year of the Rat is being published in English.
 
 They look a little something like this:
 
-![Marrow-Gnawer](https://media.wizards.com/2019/images/daily/FdZtAY014u%5B3%5D.png)
+![Marrow-Gnawer](https://i.ormos.uk/11/2f/112f1cb6a236e76c00ac7ae291cfed74249a29d721780f0ec0b4dca0b6b4099c.png)
 
-![Pack Rat](https://media.wizards.com/2019/images/daily/CPkW0Cj1yz%5B5%5D.png)
+![Pack Rat](https://i.ormos.uk/ad/ba/adba82e6a71d6ab9ab1220d013e0ab7814c6b802ec320386e66c390b79c874f6.png)
 
-![Ink-Eyes, Servant of Oni](https://media.wizards.com/2019/images/daily/ga3MwQ6wIe%5B4%5D.png)
+![Ink-Eyes, Servant of Oni](https://i.ormos.uk/b6/3b/b63bea5a98e38edb1d0fb08cf73ffbabc3699a566de6141acc1b422aedc707bb.png)
 
-![Rat Colony](https://media.wizards.com/2019/images/daily/BKLanqIEhv%5B6%5D.png)
+![Rat Colony](https://i.ormos.uk/00/b4/00b4eb3030b93d507c41ae9bebdb2e1894dd3bb8e1db5e9d4056c046814aca20.png)
 
-![Secret Lair](https://media.wizards.com/2019/images/daily/wrHWhJUdgh%5B6%5D.png)
+![Secret Lair](https://i.ormos.uk/30/fd/30fd4a62286d73fb3b7cd1f7a8d19c0bdbee74a45b6e4016f36c3e17d3cae132.png)
 
 Now that you've fallen head over heels in love, hear a little bit from the art director of the drop, Meris Mullaley, about how the drop came to be.
 

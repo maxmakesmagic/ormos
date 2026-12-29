@@ -89,7 +89,7 @@ Imagine you're standing in a room.
 
 There are some paintings on the walls, books on the shelves, a place to sit. It's a cozy little room, and you'd be quite content to stay there a while. The room also has several exits, each of which leads into another room, much like—but not exactly like—this one, with different books, different wallpaper, perhaps other people to chat with or something to eat. If you're going to see those rooms too, then you won't want to dawdle too long in this one.
 
-![Cryptic_Gateway](http://media.wizards.com/legacy/magic/images/cardart/ons/cryptic_gateway.jpg)
+![Cryptic_Gateway](https://i.ormos.uk/38/b3/38b3231dd5c72d0c09db94663466580f6e90c1295ec113158770b67b549ed91d.jpg)
 
 Each of these other rooms also has several doors. Right now, those doors are closed, but occasionally they open, as one of the other people in this labyrinth passes through them. When they do, you glimpse yet more rooms, with yet more things to do and yet more doors to open.
 
@@ -111,7 +111,7 @@ So when someone's just starting out, it's important to make sure that those firs
 
 If you're not familiar with intro packs, allow me to, ah, introduce you. Friends, this is intro pack. Intro pack, this is ... friends.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67_intropack1.jpg)
+![](https://i.ormos.uk/4c/75/4c7500996f3927b22015eb857bc54b2f400c812f0bc98a4807cdf1d006c908cf.jpg)
 
 There are five intro packs for every new expansion set, each showcasing a different aspect of the set—landfall, say, or Vampires. Between the five intro packs, you'll generally get cards of all five colors and a good overview of the set's themes.
 
@@ -131,7 +131,7 @@ There are a lot of rules. Most of them are completely irrelevant to any given ga
 
 Again, intro packs help with this by minimizing the number of rules that will come up during any given game. Rather than pausing to explain new concepts every few minutes, as you might be if you grabbed random decks, you'll get to focus on a few key concepts and get on with the playing. And the playing—I can't stress this enough—is the important part. Knowing the rules is a means to an end, and that end is playing fun and engaging games of *Magic*. The sooner you get them doing that, the more likely they are to keep doing it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67_intropack2.jpg)
+![](https://i.ormos.uk/2b/05/2b0582a927ef9ef6ea998bbabfa5600b0add5d83c7b3dfbd2f6d29ebdac87a1a.jpg)
 
 I like to play the first few games with both players' hands face up on the table. That way, you can discuss the merits or flaws of various plays as much as your student wants to. Your goal at this juncture shouldn't be winning, but demonstrating the flow of the game.
 
@@ -147,7 +147,7 @@ To go back to our door analogy, imagine that all the doors in the first room are
 
 Generally, you're not going to have to work very hard to make sure that your student sees just how big *Magic* can be. But after an afternoon with a few intro packs, he or she will hopefully start to get comfortable with the scope of things. That's when it helps to crack the door a little.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67_intropack3.jpg)
+![](https://i.ormos.uk/9c/2a/9c2ac02821d2d31a6bed156c304253467132e96215a98042128383281d28ec16.jpg)
 
 There are many different ways to do this. One of them is to open a booster, conveniently provided with the intro pack, and introduce your new *Magic* player to the idea of deck construction.
 
@@ -161,7 +161,7 @@ Don't worry about swapping cards out—at 40 cards, the intro decks start out sm
 
 If you want to introduce the idea of trimming decks down, you could try taking two 40-card intro packs (either two of the same one or two different ones that share colors), mashing them together, and having your student work the resulting 80-card pile down to 60 cards. This is an advanced maneuver—again, because your student doesn't know yet which cards are less than stellar—but budding Spikes will appreciate it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67_intropack4.jpg)
+![](https://i.ormos.uk/dc/42/dc42e72d2cbd67c1824a9daca525f26042ad28df34fa39682206f15a9768c0d3.jpg)
 
 ### Teaching Tools
 

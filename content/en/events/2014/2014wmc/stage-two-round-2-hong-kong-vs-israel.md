@@ -78,7 +78,7 @@ C Seat: Lee Shi Tian
 
 Captain and fan-favorite Lee Shi Tian put his team ahead of himself in the weeks leading up to Worlds Week, making sure they would be ready for the big dance. This meant less preparation for World Championships, and his last-place 4-10 record was a heavy price to pay. However, his team have exceeded expectations with their Top 16 appearance. A win here would be the first step towards the Top 8. A loss would mean going home proud.
 
-![](http://media.wizards.com/2014/events/2014WMC/r12_israel_hongkong.jpg)
+![](https://i.ormos.uk/92/39/92399ee1d2794bcf58b12e4cfc7eb2d1212ba6abb9fef0f8211d782cff479d1f.jpg)
 
 *While Israel was playing to stave elimination, Hong Kong was battling to remain live going into the final round.* 
 
@@ -94,7 +94,7 @@ In the middle seat, Shenhar's Abzan Whip had resolved [Siege Rhino](https://web.
 
 Things were even more bleak for Ip, who had watched Brener resolve [Jace's Ingenuity](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) and [Dig Through Time](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time). He did have [Rakshasa Deathdealer](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) in play, slowly working Brener's life total, but it was hard to imagine a positive outcome.
 
-![](http://media.wizards.com/2014/events/2014WMC/r12_israel.jpg)
+![](https://i.ormos.uk/b3/85/b385105bb8d8f9118ac0fd9acc42e682e0b07d197655423d1b49659a6075669b.jpg)
 
 *Team Israel, captained by Shahar Shenhar, attempts to even up game counts across the matches.* 
 
@@ -118,7 +118,7 @@ Ip evened the score against Brener quickly when his turn-three Anafenza, the for
 
 Meanwhile, Lee's deciding game against Bassan was advancing quickly. Bassan tried to [Erase](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erase) an early [Jeskai Ascendancy](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), but Lee was ready with [Retraction Helix](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix) for his Caryatid to return it to his hand. A turn or two later he had again assembled the combo.
 
-![](http://media.wizards.com/2014/events/2014WMC/r12_hongkong.jpg)
+![](https://i.ormos.uk/a7/38/a7381dbba8632c5e552e884bcc47babfbaa1de5395b2a6435eabbce5fd1c22a6.jpg)
 
 *Team Hong Kong, captained by Lee Shi Tian, takes a match lead thanks to Lee's signature Jeskai Ascendancy combo.*
 

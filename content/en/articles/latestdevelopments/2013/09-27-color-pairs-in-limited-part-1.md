@@ -274,14 +274,14 @@ Sam ([@samstod](https://twitter.com/@samstod))
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_Details_Static.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_BottomButton_Static.png)](https://web.archive.org/web/20140515230337/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros) 
+[![](https://i.ormos.uk/82/4f/824f5312efdbb2f3045f8eb8a8a843639dbe9b74b4d1f1c2f1e06b22e47527bd.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](https://i.ormos.uk/d2/58/d25868cfcdf49f837f0afec4a125a594793c26567ecc9eb683910d2a2540a7db.png)](https://web.archive.org/web/20140515230337/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

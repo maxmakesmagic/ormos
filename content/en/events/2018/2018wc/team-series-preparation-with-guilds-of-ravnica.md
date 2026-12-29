@@ -56,7 +56,7 @@ When Hareruya Latin and Ultimate Guard Pro Team sat down earlier this week to pr
 
 It came as quite a surprise, then, when former World Champion Carlos Romão suddenly broke out into song.
 
-![](http://media.wizards.com/2018/events/2018wc/Team-Hareruya-Latin.jpg)  
+![](https://i.ormos.uk/61/8f/618f974db3fce7bc2ba34a307cbd62c35be86869c56de287c4e6de5699a52a56.jpg)\
 *Hareruya Latin kept things upbeat as they explored the* Guilds of Ravnica *Sealed format.*
 
 "Yeah, that's actually a common thing," explained Romão's teammate Lucas Esper Berthoud with a laugh. "He usually has his own sound box and sings it all himself. At Pro Tour *Aether Revolt*, our team split into two houses. My house played for 8–10 hours a day, had dinner and went to bed. It was quiet, professional, all that. One day I visited the other team's house and it was midnight and they were all singing Britney Spears and comparing her to Taylor Swift and arguing about who was better."
@@ -67,7 +67,7 @@ But that's what works for this team. A side of serious, a side of fun—that apt
 
 It was a different story from Ultimate Guard Pro Team, as the collection of many of the world's most accomplished longtime professionals got down to business. There was still plenty of fun—you can thank Paul Rietzl for that—but the crew came in determined to accomplish their goal of getting through as many practice pools and matches as possible.
 
-![](http://media.wizards.com/2018/events/2018wc/Team-Ultimate-Guard-Pro.jpg)  
+![](https://i.ormos.uk/f5/ae/f5ae6c0096e977fe64045c6dd1ff5ef935d5dce7a84715899669bad51332525a.jpg)\
 *Ultimate Guard Pro Team was all business as they tested their Sealed builds for* Guilds of Ravnica*.*
 
 They certainly did that. They split into teams of three—the "Peach Garden Oath" of Reid Duke, Owen Turtenwald, and Huey Jensen along with the Jon Finkel–Andrew Cuneo–Paul Reitzl trio—and worked through as many games of the new format as they could. That translated to four complete Team Sealed practice pools with three rounds of play for each on Wednesday, and another round on Thursday.

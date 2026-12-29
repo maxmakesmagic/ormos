@@ -80,7 +80,7 @@ We assembled a team of intelligent, attractive, and charming designers who all h
 
 In our first couple of meetings, I reassured everyone that I wasn't *actually* bound and determined to do four-color *Commander* decks and that we should discuss it as a group and explore all of the options. We talked about all of the different options and angles we could think of. Still, I felt it in my bones that 2016 was the right year to do four-color decks, and presented a compelling case.
 
-![](http://media.wizards.com/2016/images/daily/oyWHrnJsIh_CMDR.png)
+![](https://i.ormos.uk/b4/52/b452403e2a57b80e782d302e483cccd09dfa8d7d93a341507456b710a0eacc4b.png)
 
 I talked about where the *Commander* product line had been (we'd done three-color wedge decks, three-color shard decks, monocolor decks, and enemy color decks) and where I imagined it would go (we're going to REDACTED, REDACTED, and perhaps even REDACTED). I talked about how four-color legendary creatures were one of the things most frequently requested by our fans, and that a *Commander* product was the best venue to print such cards. We decided that four-color decks were the way to go.
 
@@ -98,7 +98,7 @@ Or, exalted was in Bant in *Alara* block and in white-black in *Magic 2013*. We 
 
 This seemed like a fine way to go, so we built decks along these lines, and started working on making commanders for them. I knew we wanted to make some "Nephilim-style" commanders, which were regular multicolor cards. These were named after the only four-color cards in *Magic* thus far, [the Nephilim from *Guildpact*](https://web.archive.org/web/20161024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&subtype=+%5b%22Nephilim%22%5d&set=+%5b%22Guildpact%22%5d). These were the most straightforward executions of four-color commanders.
 
-![](http://media.wizards.com/2016/images/daily/MM20161024_Nephilim.png)
+![](https://i.ormos.uk/07/3d/073d13aa36ce6c5442ecd4a5531a1cb329e10f9c3da4c472290da5d232ea47f0.png)
 
 One of the quirks of the Commander rules is that if a mana symbol appears in the casting cost *or in the text box* of a card, the color of that mana symbol contributes to the card's "color identity." So if you used [Ishkanah, Grafwidow](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow) as your commander, you could include green or black cards in your deck. Or if you used [Alesha, Who Smiles at Death](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alesha%2C+Who+Smiles+at+Death) as your commander, you could include red, white, or black cards in your deck. And even though [Memnarch](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) is a colorless artifact creature, his color identity is blue because of his blue activated abilities.
 
@@ -126,19 +126,19 @@ Traditional multicolor or "gold" cards fall into a few categories. Let me lay 'e
 
 These cards take an effect that would be appropriate for Color A and one that would be appropriate for Color B and crudely glue them together onto one card. An example is [Prophetic Bolt](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt), which combines the effects of the red card [Lightning Blast](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Blast) with those of the blue card [Impulse](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse).
 
-![](http://media.wizards.com/2016/images/daily/Izzet_Impulse.png)
+![](https://i.ormos.uk/51/07/510751bc09cf3e4c063d3c471e0de5a3b962194dcf6efbfc42fa131b0833b51e.png)
 
 **"Venn Diagram" Designs**
 
 These are cards that we could print as either color. These days, we try to reserve these types of designs for hybrid mana cards. An example is [Boros Swiftblade](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Swiftblade); white creatures and red creatures can both have double strike.
 
-![](http://media.wizards.com/2016/images/daily/Boros_Doublestrike.png)
+![](https://i.ormos.uk/0c/29/0c29fbdb4ec8a92557f5a3e364e6e72fb5e1bb5885b20ff68d3232827c3df45f.png)
 
 **"Roll Call" Designs**
 
 These cards specifically call out their colors (or associated basic land types) in their text box. An example is [Tolsimir Wolfblood](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood), which gives your other white creatures +1/+1 and your other green creatures +1/+1.
 
-![](http://media.wizards.com/2016/images/daily/Selenya_Anthems.png)
+![](https://i.ormos.uk/0c/36/0c36fe86d8cd01130444f887371db85c864b3c91869f7773200e47e3ca304aa1.png)
 
 **"Shiny and New" Designs**
 

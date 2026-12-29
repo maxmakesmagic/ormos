@@ -63,7 +63,7 @@ Many players opted for more traditional strategies here at Grand Prix Manchester
 
 # The Player
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_u-prison_muller.jpg)  
+![](https://i.ormos.uk/1c/a8/1ca8f301abba34658f37b981c8b3dd5a393e668ea7c37ab6e26678c52b7360d0.jpg)\
 *Martin Müller*
 
 Martin Müller is 18 years old and hails from Denmark. Despite his youth, his list of **Magic** accomplishments is already quite long: He won the 2014 World Magic Cup as the captain of the Danish national team, made it to the Top 8 of Pro Tour *Battle for Zendikar*, and has two Grand Prix Top 8s.

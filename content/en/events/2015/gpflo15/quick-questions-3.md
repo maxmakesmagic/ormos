@@ -56,32 +56,32 @@ We had a number of questions on our collective mind that we wanted to ask some o
 
 # Where will you be on May 30th?
 
- **![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_qq_strasky.jpg)  
+ **![](https://i.ormos.uk/6f/06/6f067afee09eadbad2ca97857945baea56d2893904d83fc807e70cef43bc86ac.jpg)\
  Ondřej Stráský, two time Pro Tour Top 8 competitor:** "Probably at Grand Prix Utrecht, but I'm not a hundred percent sure yet." 
 
 * * *
 
- **![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_qq_duke.jpg)  
+ **![](https://i.ormos.uk/40/d4/40d410aa5d08943d94d70c7a7ca22d7c146bf13e8b31c0212e68340a01e7138b.jpg)\
  Reid Duke, No. 21 in the Top 25 Rankings:** "Las Vegas!" 
 
 * * *
 
- **![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_qq_juza.jpg)  
+ **![](https://i.ormos.uk/c9/ab/c9ab7e45f8b6165719a20fe0b4a0c6f1bfc958f27e4bd08974f60ddfd562433f.jpg)\
  Martin Jůza, 22 Grand Prix Top 8s:** "Utrecht." 
 
 * * *
 
- **![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_qq_sajgalik.jpg)  
+ **![](https://i.ormos.uk/dc/4a/dc4afbbebfc18ace0c3a665181f7a0f8a2b2ca98eb5159ae904df5c5af74449e.jpg)\
  Eduardo Sajgalik, Top 8 at Grand Prix Milan 2015:** "Las Vegas, actually! I'm staying there for a little longer." 
 
 * * *
 
- **![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_qq_mackl.jpg)  
+ **![](https://i.ormos.uk/00/c5/00c59d40610fe941ea118d7a4d1e43528f6c493bdc7172e53a70ddb0fc6df8d6.jpg)\
  Valentin Mackl, five Grand Prix Top 8s:** "Chiba! I've been to America a million times, so I decided to go to Chiba instead and some friends decided to join me." 
 
 * * *
 
- **![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_qq_krautmann.jpg)  
+ **![](https://i.ormos.uk/fe/8e/fe8e7a7a940cb273188d8d76557633ad33b26aa59efc7529c8918d39ac133a25.jpg)\
  Wenzel Krautmann, champion of Grand Prix Warsaw 2013:** "Chiba. Japan is an awesome country!" 
 
 * * *

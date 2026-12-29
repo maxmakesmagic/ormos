@@ -62,7 +62,7 @@ Matej Zatlkaj brought [Slippery Bogle](https://web.archive.org/web/2014111500000
 
 After mulligans on both sides, neither deck worked as it was supposed to. The first play was Zatlkaj's [Kor Spiritdancer](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Spiritdancer) on turn two, closely followed by Tobiasch's [Lightning Bolt](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). Zatlkaj replaced it with [Dryad Arbor](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) and immediately enchanted it with [Hyena Umbra](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hyena+Umbra) and [Rancor](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor). [Spider Umbra](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Umbra) joined the pile of cards and over the next couple of turns Tobiasch fell all the way to 8.
 
-![](http://media.wizards.com/2014/events/gpmad14/fm6_tobiasch.jpg)
+![](https://i.ormos.uk/57/cb/57cb2c758aa6a780be30d199ffac603c9742a3b3f292ff7c955e89f69213148a.jpg)
 
 *Marc Tobiasch*
 

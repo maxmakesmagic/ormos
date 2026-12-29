@@ -118,7 +118,7 @@ I think in Commander, the Construct's value will be heavily influenced by your g
 
 As you may have guessed, I think this card was ready-made for Standard. Cataclysmic Gearhulk can occupy many roles in the format, and so can fit into any number of decks. Anywhere you saw [Tragic Arrogance](https://web.archive.org/web/20160912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance) could be a home for Cataclysmic Gearhulk. But also there are some new potential homes for it as well.
 
-![](http://media.wizards.com/2016/images/daily/CP20160912_Control.png)
+![](https://i.ormos.uk/b2/2f/b22f039a9d99a9a8446c430936e7e0001ba2dab46c63e49b9d1dcc650fd2d85b.png)
 
 White-Black Control is losing [Languish](https://web.archive.org/web/20160912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), but keeps [Planar Outburst](https://web.archive.org/web/20160912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Outburst), spot removal, and big threats. The Gearhulk supplements that strategy with removal to catch you up while serving as a threat and blocker.
 

@@ -94,7 +94,7 @@ Enjoy a weekend of *MTG Arena* with the opportunity to win rewards—up to $2,00
 
 Plus, claim the Lair of the Hydra card sleeve just for participating!
 
-![Lair of the Hydra card sleeve](https://media.wizards.com/2021/images/daily/LCvi478FE0.png)
+![Lair of the Hydra card sleeve](https://i.ormos.uk/71/75/7175e216f13daec9119c97d97b031e02c58c23df6de942a2fc6cc0c765043eb3.png)
 
 **Day 1, Saturday July 31**: Best-of-One and Best-of-Three matches with rewards, including a qualification token for entry to the Day 2 event.
 

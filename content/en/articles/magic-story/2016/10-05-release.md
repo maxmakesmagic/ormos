@@ -242,7 +242,7 @@ They had to make the rule just for him, when he was it. But he was the littlest 
 
 He opened his eyes to the bright library, sun shining warm and gold through the paper screens, falling on stacks of books and rustling piles of scrolls. "Ready or not, here's I come!" he hollered. The first thing he did was step through the sliding door to the porch, looking to the cheaty pond and squinting against the light.
 
-![Oboro, Palace in the Clouds](http://media.wizards.com/2016/images/daily/cardart_SOK_Oboro-Palace-in-the-Clouds.jpg)
+![Oboro, Palace in the Clouds](https://i.ormos.uk/39/58/39582bcc45093eba40d7b1d1f32164a13ec7d2282f03fe817aa5ea83a1737af9.jpg)
 
 [Oboro, Palace in the Clouds](https://web.archive.org/web/20161005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oboro%2C+Palace+in+the+Clouds) | Art by [Rob Alexander](https://web.archive.org/web/20161005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Rob%20Alexander%22%5D)
 
@@ -532,7 +532,7 @@ He closed his eyes. Pushed away from the knothole. Shuffled backward in the dark
 
 *A crash. Mama stomps to a halt. He peers over her arms. The huts have collapsed. The way out is blocked. There's fire behind them. It rises up on two legs, bellowing at the stars. Roofs burst into flame as it stalks through the lane, trailing sparks.*
 
-![Fire Elemental](http://media.wizards.com/2016/images/daily/cardart_M13_Fire-Elemental.jpg)
+![Fire Elemental](https://i.ormos.uk/61/f8/61f8ae9651012822d133e20a4dc49e217d4f12610ded88892e38eadb9b83ca55.jpg)
 
 [Fire Elemental](https://web.archive.org/web/20161005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Elemental) | Art by [Slawomir Maniak](https://web.archive.org/web/20161005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -584,7 +584,7 @@ They were on the edges of Kujar, in a bustling marketplace that divided it from 
 
 He had a pounding headache. The musical device installed on the opposite side of the square had been piping and blapping madly since they arrived, its lights throwing lurid colors across the cobblestone. The tinny high notes and gut-quivering bass hurt his ears.
 
-![Panharmonicon](http://media.wizards.com/2016/images/daily/cardart_KLD_Panharmonicon.jpg)
+![Panharmonicon](https://i.ormos.uk/ea/f5/eaf56e65cbffe98ae898047a72933cf3ca5d001a7044093033001b8c245da364.jpg)
 
 [Panharmonicon](https://web.archive.org/web/20161005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panharmonicon) | Art by [Volkan Baga](https://web.archive.org/web/20161005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -762,7 +762,7 @@ The wind kicked up, making the porch chimes clatter and clack. "I...don't know."
 
 Ajani picked up the white cloak in both hands. There were faded patches on it, off color, pink like cherry blossom petals. He pulled it to his face and breathed in, deeply.
 
-![](http://media.wizards.com/2016/images/daily/storyart_JOU_Ajani-and-Cloak.jpg)
+![](https://i.ormos.uk/3d/3b/3d3b59bcfacaa488138c8d662940894da93f24b21b58d9dff0c1d01d8075cff8.jpg)
 
 Art by Volta Creation
 
@@ -908,7 +908,7 @@ Ajani slid his foot, changing the angle of his axe-blade's fall.
 
 It smashed across the guard's chestplate, scattering twisted metal shards across the marble floor. He tumbled to the ground, spinning from the force of the blow.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KLD_Impeccable-Timing_B.jpg)
+![](https://i.ormos.uk/fe/2b/fe2b46217171810be1b1de35f5e1722c5a6a3b4791f8a791db19023d92989e6e.jpg)
 
 [Impeccable Timing](https://web.archive.org/web/20161005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impeccable+Timing) | Art by [Chris Rallis](https://web.archive.org/web/20161005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris+Rallis%22%5D)
 

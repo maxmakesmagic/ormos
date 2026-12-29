@@ -89,7 +89,7 @@ There's nothing quite so satisfyng as slamming down a giant creature on the tabl
 
 Oh man, *this card*. I started playing **Magic** the week before *Ice Age* released so I have lots of fond memories for that set. This card is one of them. I loved this card. Sure, I had to let it eat my lands, but it was an 11/11 with trample! To be fair, I don't recall ever winning a game with it, but I remember the dreams quite well.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1362_1111.jpg) 
+![](https://i.ormos.uk/db/1a/db1a80e3ced0b2ba9110193745de65d0c711a91d7d1db6ddbdb9da0ceacafb03.jpg)
 
 Polar Kraken | Art by [Mark Tedin](https://web.archive.org/web/20131112000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22mark%20tedin%22])
 
@@ -105,7 +105,7 @@ So what is 11 x 11? 121, which is, it turns out, the first three numbers of 12/1
 
 The Polar Kraken required you to sacrifice lands every turn to keep him in play, which if it doesn't win you the game quick is quite the drawback. There's no such draw back for Kozilek. In fact, he's all upside. Oh how times have changed.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1362_1212.jpg) 
+![](https://i.ormos.uk/de/d5/ded51c1fb64c4de2163ced329effe6898ce0041b34975736db87347596619d9d.jpg)
 
 Kozilek, Butcher of Truth | Art by [Michael Komarck](https://web.archive.org/web/20131112000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22michael%20komarck%22])
 
@@ -115,17 +115,17 @@ There are only four cards which come up when you search Gatherer for 13 power an
 
 Thirteen is a special number and it was fairly prevalent in the horror-trope-laden *Innistrad* block. I love both of these creatures for the way you get them, the Abomination hatches and Withengar Unbound is a demon blade that comes alive with blood.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1362_1313L.jpg) 
+![](https://i.ormos.uk/e0/8c/e08cd5556b298adbf0a175140cc5a9ecc7bb13c2d6267c9318381a4c4866145f.jpg)
 
 Withengar Unbound | Art by [Eric Deschamps](https://web.archive.org/web/20131112000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22eric%20deschamps%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1362_1313R.jpg) 
+![](https://i.ormos.uk/23/6c/236cfa7dbadb0dd5b909bd77dbe116b2f2b163e0eb67c0f5bece4968f26895d7.jpg)
 
 Ludevic's Abomination | Art by [Nils Hamm](https://web.archive.org/web/20131112000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22nils%20hamm%22])
 
   
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

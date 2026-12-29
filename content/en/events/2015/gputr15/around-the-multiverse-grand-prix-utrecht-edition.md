@@ -58,7 +58,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Freyalise, Llanowar's Fury](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freyalise%2C+Llanowar%27s+Fury)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Freyalist.jpg)  
+![](https://i.ormos.uk/54/55/545599f7ea90f179ca71ea428af98fead8953716132fcca0482f6f03d223a74e.jpg)\
 *"My daughter is named after an MTG character! Her name is Freya. My partner doesn't play—she just thinks it's a good name. Freya is a versatile name from lots of stories, but it always makes me think of Magic."*  
   
 
@@ -66,7 +66,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Giant Fan](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Fan)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Giant%20Fan.jpg)  
+![](https://i.ormos.uk/91/30/9130dc0f823b746a7219b60202ad64fb3df8bae0d0cd215185d740eb25e10668.jpg)\
 *"It's windy up here, but the view is great!"*  
   
 
@@ -74,7 +74,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Travel Preparations](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Travel+Preparations)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Travel%20Preperations.jpg)  
+![](https://i.ormos.uk/20/2f/202fdbf4f3de0e45dcdc5731642ff47486b73589f7b1b047262760de50e36b9a.jpg)\
 *"I drove a thousand miles to get here from Oslo, Norway, in my Lomax kit car. It doesn't have a roof or seatbelts, it broke down once along the way (alternator belt snapped), and I got severely sunburned on my nose ... but I'm super happy to be here with all my friends now!"*  
   
 
@@ -82,7 +82,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Common Cause](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Common+Cause)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Common%20Curse.jpg)  
+![](https://i.ormos.uk/fe/ee/feeeaa66ba952277962fad790fa8ebc8a7ff10c6b63f967a9b4cd2f408ab2815.jpg)\
 *"I am a very active judge. After I moved from my small town to Paris I met so many new friends through Magic."*  
   
 
@@ -90,7 +90,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Otherworldly Journey](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Otherworldly+Journey)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Other%20Wordly%20Journal.jpg)  
+![](https://i.ormos.uk/d2/e0/d2e0ae18127a5bb6c484486dcbc36060bce3dc0ba2d312971e5212acc13a0393.jpg)\
  "I traveled all the way here from South Africa with my friend to compete!"  
   
 
@@ -108,7 +108,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Big Game Hunter](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Big+Game+Hunter)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Big%20Game%20Hunter.jpg)  
+![](https://i.ormos.uk/42/82/4282ebcf547739d23b2d09a021573bb8f1e27e8df5be94743774aafe605b780d.jpg)\
 *"It's our first GP. We heard this was a big one, and they were right!"*  
   
 
@@ -116,7 +116,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Common Bond](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Common+Bond)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Common%20Bond.jpg)  
+![](https://i.ormos.uk/c5/e4/c5e4e1d77450e3f588858bc745b84661c093a301e7c4fbd38bc4307d55cdbf03.jpg)\
 *Maximilien and Natalia met at a Magic tournament in Paris a few years ago. They are now married and both playing at Grand Prix Utrecht.*  
   
 
@@ -124,7 +124,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Signal the Clans](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+the+Clans)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Signal%20the%20Clans.jpg)  
+![](https://i.ormos.uk/15/dd/15ddb6e1af6e81b0c21f459fcef4ec2832bc20fc719ebd1dd7d2d454c088dd52.jpg)\
 *"It's so my friends can find me easier."*  
   
 
@@ -132,7 +132,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Wirewood Pride](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Pride)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Wirewood%20Pride.jpg)  
+![](https://i.ormos.uk/5b/93/5b93560df89073c4c7b937166649fa15800985fd13fb4b4f6c3843ae4847909b.jpg)\
 *"I do have a Grand Prix Top 8 myself, but my proudest Magic achievement is that I taught my husband how to play two and half years ago. Since then, he's made the Top 8 of two Grand Prix!"*  
   
 

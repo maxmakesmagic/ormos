@@ -58,7 +58,7 @@ Hampton is the definition of raw talent. This is his second Pro Tour Top 8 and, 
 
 His opponent, Eric Froehlich, is widely considered the best *Magic* player in the world by other professionals. With this Top 8, Froehlich has, astoundingly, already locked up Platinum status in the Pro Players Club for the coming year. This Top 8 all but secures Froehlich's Hall of Fame berth in the coming year. Coming off a Grand Prix victory last weekend in San Jose, Froehlich is white hot and very capable of proving his talents on the game's biggest stage.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf1_froehlich_hampton.jpg)  
+![](https://i.ormos.uk/1a/c3/1ac35972dcd0d1123fb381b8479df60d66735b820794f2cbf5facb53b7ead92f.jpg)\
 *While eleventh-ranked Eric Froehlich earned his fourth Pro Tour Top 8, Jesse Hampton proved his raw skill at the game coming in to his second Pro Tour Top 8 with little preparation.*
 
 # The Games
@@ -73,7 +73,7 @@ Froehlich started attacking without resistance and added another copy of [Tarmog
 
 [Gavony Township](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township) on the following turn put Hampton in an awkward spot. Froehlich's army of spirits and [Tarmogoyf](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s would start growing with each turn. All Hampton could do was activate [Stirring Wildwood](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood) and use [Path to Exile](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) to deal with one of Froehlich's [Tarmogoyf](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf1_froehlich.jpg)  
+![](https://i.ormos.uk/ca/d2/cad266724f7710b14f776244558e533694cecd36daeb7958801bfebf09e77d8f.jpg)\
 *Gleaming information from Froehlich's expressions is nearly impossible.*
 
 Hampton couldn't find the necessary [Maelstrom Pulse](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) to stay alive and Froehlich made a lethal attack on the following turn.
@@ -94,7 +94,7 @@ Again, [Gavony Township](https://web.archive.org/web/20150208000000/http://gathe
 
 It was Hampton's turn to be lucky as he found the perfect card, [Maelstrom Pulse](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse), on the top of his deck. The versatile removal opting cleared Froehlich's board and left only Hampton's [Siege Rhino](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) in play.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf1_hampton.jpg)  
+![](https://i.ormos.uk/c8/d5/c8d554837ea90f924563deb196625f4d0c52ae4aedf1569a766702b56c7ca64a.jpg)\
 *Hampton may seem like all smiles, but when it comes to the game, his plays are calculated and his goals are strong.*
 
 Hampton advanced his board-state further with Tasigur, The Golden Fang. Suddenly, things were looking very good for Hampton.
@@ -117,7 +117,7 @@ Hampton settled in his chair. "This happened in testing. We had one game that we
 
 Hampton had [Dismember](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) for [Scavenging Ooze](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) and it seemed as though he was able to pull ahead when he returned [Batterskull](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) to his hand to recast with a fresh germ token.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf1_froehlich2.jpg)  
+![](https://i.ormos.uk/d7/8d/d78d7106a31a6601ad82a16f4ecbb669063406c1c9c65b320e7bf6e5c92cac33.jpg)\
 *Froehlich stares down his opponent, not dropping his stone cold expression for even a moment.*
 
 Froehlich was able to equip [Noble Hierarch](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) with his own [Batterskull](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) to win the race, but Hampton found [Lingering Souls](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) and quickly latched his [Batterskull](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) on to a Spirit token.

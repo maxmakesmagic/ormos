@@ -60,7 +60,7 @@ Against the aggressive Hwang (in the deck sense only!), Villela had lots of earl
 
 You may be wondering what Hwang was doing through all this durdly green white excitement. The truthful answer? Plenty, but none of it especially noteworthy. Yes he got to turn up a couple of morphs, yes he got to use [Debilitating Injury](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury) to kill a [Kin-Tree Warden](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Warden), and, yes, [Ponyback Brigade](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade) brought along some friends for the ride. None of it was really doing anything. 
 
-![](http://media.wizards.com/2014/events/gporl14/Top%204%20-%20Artur.jpg)
+![](https://i.ormos.uk/3a/f3/3af36cc4103bc2c6be9f65a825bec9e43d8bd11dbd83ce65316af14ec4411421.jpg)
 
   
 

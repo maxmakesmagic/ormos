@@ -60,7 +60,7 @@ The deck matchup looked to favor Wu. Without two-drops Craddock wasn’t aggress
 
 **The Games**
 
-**![](http://media.wizards.com/2016/events/gpalb16/Finals----Trophy-Shot.jpg)**
+**![](https://i.ormos.uk/1d/a5/1da5857ea457ddd573f4a72d3f02bb387f97b9da4c50ef26532e5fbf85b3c543.jpg)**
 
 The two had dueling two-drops, both of which were antithetical to their overall deck’s goals in the match. Craddock cast [Sanguinary Mage](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanguinary+Mage), a 1/3, when he was clearly the aggressor. And Wu cast [Furtive Homunculus](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furtive+Homunculus), an evasive 2/1, when his deck was aiming to get delirium and control the game. *C’est la vie*.
 
@@ -70,7 +70,7 @@ Eventually Craddock committed to the combat step after casting [Markov Dreadknig
 
 Wu continued to control the board, especially with his new 4/4, and was taking Craddock down in tiny bits. But Craddock had been getting huge chunks out of Wu with the [Sin Prodder](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Prodder). Three different four-drops had hit the bin off the little Devil. Though no creatures of Craddock’s provided any combat damage, over half of Wu’s life was already gone. It was 11-8 in Craddock’s favor.
 
-![](http://media.wizards.com/2016/events/gpalb16/Finals---Allen-Wu.jpg)
+![](https://i.ormos.uk/88/59/885936046756c5fe7a80112713c33bfe820207f3f4f810ac40631ae2f7555ebe.jpg)
 
 After a huge, board-clearing attack from Craddock, the battlefield was suddenly empty. It was a lone [Sin Prodder](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Prodder) against a few piddling creatures from Wu. His [Harvest Hand](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harvest+Hand) transformed into a [Scrounged Scythe](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrounged+Scythe) to make things a little less paltry. But flash exists, and Wu became the aggressor thanks to [Stormrider Spirit](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormrider+Spirit).
 
@@ -90,7 +90,7 @@ That is, until Craddock made a move.
 
 He emptied his hand to one card, and filled his side with as many creatures as he could muster. On his next turn, into six untapped lands from a blue-black deck, Craddock cast his last card, a [Magmatic Chasm](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magmatic+Chasm), with lethal on the board.
 
-![](http://media.wizards.com/2016/events/gpalb16/Finals---Craddock.jpg)
+![](https://i.ormos.uk/df/21/df21fa7f2cb8ba78cbc3d90eb477d141bab97ca34295a49302b7f55c217f04c8.jpg)
 
 “All in, boys,” Craddock says as he pushed his creatures sideways, hoping for the best.
 

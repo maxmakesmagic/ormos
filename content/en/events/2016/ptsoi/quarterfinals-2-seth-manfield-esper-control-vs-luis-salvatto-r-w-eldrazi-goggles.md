@@ -74,7 +74,7 @@ For that reason, Manfield had to feel pretty good about this pairing. The World 
 
 There are other reasons for Manfield to be positive as well. He went 8-2 with his Esper Control deck, a deck that was on no one's radar coming into the tournament. Salvatto's deck was also full of cards like [Fiery Impulse](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) and [Lightning Axe](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe) that were literal blanks in the first and second game.
 
-![](http://media.wizards.com/2016/events/ptsoi/qf_manfield_salvatto.jpg)  
+![](https://i.ormos.uk/c6/4b/c64b014a94d3efca66ed1f2827dc3f5b5b0b27225f9ffb664b2e7807736e8d62.jpg)\
 *Reigning World Champion Seth Manfield faced Luis Salvatto, and the very enthusiastic DEX Army that supported their Argentinian teammates in his first Pro Tour Top 8.*
 
 According to Manfield, their team's testing had shown that he was slightly favored, and that things got even better post-board. There were definitely deck advantages Salvatto would have to overcome.
@@ -83,7 +83,7 @@ Oh, and Manfield is also the World Champion, the No. 2 ranked player in the worl
 
 # The Games
 
-![](http://media.wizards.com/2016/events/ptsoi/qf_salvatto1.jpg)
+![](https://i.ormos.uk/fb/e3/fbe3e16c7e5506f527ffcfb8868a96e84e0f0d0b604d15ec1270d24efa1c95ad.jpg)
 
 Salvatto might have had an army at his back, but Manfield brought some pretty powerful friends to fight right on the front lines.
 
@@ -103,7 +103,7 @@ Salvatto, meanwhile, was stuck with useless [Fiery Impulse](https://web.archive.
 
 There were a few more turns while Manfield ramped up loyalty and drew a ton of cards, but with his shields up and more planeswalkers joining the fray, it was only a matter of time before Manfield took the lead in the match.
 
-![](http://media.wizards.com/2016/events/ptsoi/qf_manfield1.jpg)  
+![](https://i.ormos.uk/3a/ad/3aada5358721202abafd4ae75ff9f6cdd6d95129dfd111ca0355509ff3e3d07c.jpg)\
 *Manfield leverages a powerful match-up advantage in the first game.*
 
 The second game got off to a much better start for Salvatto, as a [Matter Reshaper](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper) and a madness-induced [Fiery Temper](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) (from [Tormenting Voice](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice)) put pressure on the World Champion early. There was even a [Thought-Knot Seer](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) briefly in play!
@@ -114,7 +114,7 @@ Look, no one said it was a *good* use, but that was the nature of the pre-sidebo
 
 Salvatto did manage to land a Chandra, damaging Narset and keeping it off its ultimate ability, but Sorin once again escorted the fiery planeswalker off the battlefield. A second Chandra met a [Ruinous Path](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path), and that was enough to send Salvatto scrambling for his sideboard where, hopefully, help awaited.
 
-![](http://media.wizards.com/2016/events/ptsoi/qf_salvatto2.jpg)  
+![](https://i.ormos.uk/b6/9c/b69c8acae8b0bdcdd084fbb350f5e1d3d5a91cc6cf160b8cbb642d51e697fe70.jpg)\
 *Salvatto has shown his skills at the top of the game, but now he needed to show his sideboarding chops if he wanted to get out of the quarterfinals.*
 
 Where help didn't await, however, was the top of Salvatto's deck. He kept a hand with no red mana save [Pyromancer's Goggles](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles), and, unfortunately for him, missed on the red sources he needed to put on any kind of early pressure. He found a Mountain eventually, but by then, Manfield had worked through the awkward early phase of his game and already started utilizing a [Narset Transcendent](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset+Transcendent). Narset died, but it served its purpose.

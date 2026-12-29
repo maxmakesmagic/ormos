@@ -61,7 +61,7 @@ render_recovery:
 ---
 Red players rejoice and control players despair, because according to Donald Smith, his new take on Mono-Red breaks some of the fundamental rules of *Magic*, very much to its advantage.
 
-![](https://media.wizards.com/2017/events/2017WC/smith_game.jpg)  
+![](https://i.ormos.uk/74/37/743765104abd794abbb188cbd072ba5077a17c4415ba2b52202fe48e8df9b094.jpg)\
 *Donald Smith had limited prep time, so he opted to explore more of what Standard's red cards could do.*
 
 Smith's preparation for the World Championship happened during a bit of a time crunch.

@@ -71,7 +71,7 @@ archive_source:
   sha256: 063df5425812c4e24c097ab169cdbce794bfb34b99d4c461f31683d8af7e8e26
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/features/GDS2_jonathonLoucksSmall.jpg)
+![](https://i.ormos.uk/09/77/0977688ac63163992f6e5d79ddb406954019988e85e45cc76e58a134f4c19e74.jpg)
 
 ### Jonathon Loucks
 

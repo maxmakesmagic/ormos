@@ -87,7 +87,7 @@ To preorder *Unfinity*, check with [your local game store](https://web.archive.o
 
 Starting with this set, we're retiring silver borders as the way to communicate that a card doesn't quite follow the normal rules and isn't intended for competitive play. In its place, we've created the acorn symbol.
 
-![Acorn security seal](https://media.wizards.com/2021/images/daily/anqprYWzr1.png)
+![Acorn security seal](https://i.ormos.uk/3c/b1/3cb1bc0b2e1adc727332fc19215fa4f412013a1d25a47f0a479c21619d0732f4.png)
 
 On cards that get a security stamp (usually rares and mythic rares), the acorn symbol will be that security stamp. On cards that don't get a security stamp (usually commons and uncommons), the acorn will be a printed stamp where the security stamp would have been. Acorn cards aren't legal in Constructed formats unless specifically allowed. They often do things that aren't covered by the [Comprehensive Rules](https://web.archive.org/web/20220920000000/https://magic.wizards.com/en/rules).
 

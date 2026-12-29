@@ -61,7 +61,7 @@ render_recovery:
 ---
 It's been two years since the previous Grand Prix Nagoya, and the crowd was thrilled to return to this beautiful and picturesque city. There was a lot of *Guilds of Ravnica* action going on this weekend, and here are some of the biggest highlights from Nagoya!
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2017_Day1Highlights.jpg)
+![](https://i.ormos.uk/ca/2a/ca2a1680ce2cacb680525ea6958d176a1d80588e0082ee6d22ac4981cab8a252.jpg)
 
 # *Guilds of Ravnica*, For Three!
 
@@ -88,7 +88,7 @@ For additional reading, you might also want to check out these two exciting piec
 
 The biggest challenge of Team Sealed is to maximize your card pool and assemble three powerful decks. *Guilds of Ravnica* Team Sealed was no different, and teams needed to harness the power of the guilds to succeed. However, not all guilds were made equal, and some guilds seemed to be a little more potent than others.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D1_DeckBuilding.jpg)
+![](https://i.ormos.uk/f9/03/f903c6b5131267e4c3bcf855f8deab1e26e74b68961aa6a23b0ea87e9dfbc09a.jpg)
 
 The common consensus was that you'd begin by building a Boros deck, and then a Dimir deck, and then the "remainders" would form Deck #3.
 
@@ -96,7 +96,7 @@ However, not every team conformed to these guidelines and two of the top teams i
 
 20th-ranked Yuuya Watanabe and 23rd-ranked Shota Yasooka teamed up with Hajime Nakamura, a close friend of about fifteen years. Together, they made the Top 4 at Grand Prix Shizuoka last year, and this year they returned for a potential second helping.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D1_HajimeNakamura_Watanabe.jpg)  
+![](https://i.ormos.uk/e3/90/e39080d2a0c56eee07e6f9f13225df715c6e900a9d3c3ea942bdacb7c47da6c7.jpg)\
 *Hajime Nakamura and Yuuya Watanabe show off their best bombs in their pool while shoving white to the side.*
 
 As I peered over Yasooka's shoulders, Watanabe got ready to showcase the most powerful cards in their pool. "Today, our strategy is to avoid playing white. White wasn't good enough. We threw all our white cards away, and we may only use them for the sideboard."
@@ -113,7 +113,7 @@ On the other hand, 18th-ranked Kelvin Chew, as well as Pro Tour Hall of Fame ind
 > 
 > — Magic Pro Tour (@magicprotour) [October 13, 2018](https://twitter.com/magicprotour/status/1050988723238625280?ref_src=twsrc%5Etfw)
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D1_Chew_Lee_Saito.jpg)  
+![](https://i.ormos.uk/f7/c7/f7c7e035882547ea1ecad2f647685df6e0a721cb3e19e71ac0cfb86906e05a45.jpg)\
 *Kelvin Chew, Lee Shi Tian, and Tomoharu Saito decided to stow away their green cards this weekend.*
 
 After toggling between a few configurations, Saito ended up with a Boros deck, and Lee had assembled an Izzet deck, while Chew took all the Dimir cards.
@@ -128,7 +128,7 @@ No two card pools are ever the same, and no three decks from a team will ever be
 
 #### Shintaro Ishimura, Kazuyuki Takimura, and Yuuki Ichikawa
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D1_Ishimura_Ichikawa_Takimura.jpg)
+![](https://i.ormos.uk/a7/a8/a7a82d4795f226909a2e1d5347771c5d934d6640799ddc55e709f42e9e0b8281.jpg)
 
 The trio of Ishimura-Takimura-Ichikawa has a total of 17 Grand Prix Top 8s including five wins among them.
 
@@ -138,7 +138,7 @@ The trio put together a Selesnya deck, an Izzet deck, and a Golgari deck, eschew
 
 #### Ken Yukuhiro, Rei Sato, and Kentaro Yamamoto
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D1_Yukuhiro_Sato_Yamamoto.jpg)
+![](https://i.ormos.uk/2a/38/2a38d1901c2c6704f2e12cd2b91e3a0047fd883870f1c0c93cff0c15bd737981.jpg)
 
 This team was one of the very elite teams to be comprised of three Grand Prix Champions. Ken Yukuhiro clinched his title at Grand Prix Singapore 2013, while Kentaro Yamamoto and Rei Sato lifted their trophies at Grand Prix Chiba 2016 and Grand Prix Hong Kong 2017 respectively.
 
@@ -146,7 +146,7 @@ The trio was looking to take down Grand Prix Nagoya to each claim a second Grand
 
 #### Yuki Matsumoto, Shuhei Nakamura, and Yoshihiko Ikawa
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D1_Matsumoto_Nakamura_Ikawa.jpg)
+![](https://i.ormos.uk/c8/3b/c83b59445b7edc1ebb0ff7bac1502ddecad49a2f344d3387f327f276a319f44b.jpg)
 
 Pro Tour Hall of Famer Shuhei Nakamura needs little introduction, but I'll do a quick recap regardless. As the most successful player on the Grand Prix Circuit, Nakamura has 29 Grand Prix Top 8s with seven wins, as well as six Pro Tour Top 8s to his name.
 
@@ -156,7 +156,7 @@ With a wealth of experience among the three, we expect a great result from them 
 
 #### Huang Hao-Shan, Tzu Ching Kuo, and Cheng Tung Yi
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D1_TzuChingKuo_ChengTungYi.jpg)  
+![](https://i.ormos.uk/d3/58/d358817e80449f21d9368fe565e48c96931dd277128aba0265c033674b14fdb2.jpg)\
 *World* Magic *Cup Champions Tzu Ching Kuo and Cheng Tung Yi team up with eternal globetrotter Huang Hao-Shan.*
 
 In the inaugural World *Magic* Cup, Team Chinese Taipei shocked the world by taking down the whole show, solidifying themselves as one of the most significant forces to be reckoned with. Tzu Ching Kuo who led his team to victory did so with the help of a certain "Bonfire-flipping" Cheng. The two World *Magic* Cup champions picked up six-time Grand Prix Top 8 competitor, Huang Hao-Shan and the three old friends got to work.
@@ -165,7 +165,7 @@ Despite have a rather lackluster pool, the wealth of experience was in their fav
 
 #### Christian Calcano, Petr Sochůrek, and Yam Wing Chun
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D1_Calcano_Sochurek_Yam.jpg)  
+![](https://i.ormos.uk/c2/6d/c26d61289c38be504b19b55e150fac2d726f6653cb8c2710b8f5f4667161c58e.jpg)\
 *Christian Calcano, Petr Sochůrek and Yam Wing Chun demonstrate that* Magic *was indeed a global game.*
 
 Not all teams in the room were homogenous, and the trio of Calcano-Sochůrek-Yam was probably one of the very few teams - if not the only team - to be comprised of players from three different continents! Yam shared with me that Sochůrek would also be playtesting with them for the upcoming Pro Tour *Guilds of Ravnica* in Atlanta. Talk about international magic cooperation!
@@ -178,7 +178,7 @@ Just like all the teams mentioned above, we expect the trio to do great things t
 
 After eight rounds of intense competition, the field of 664 teams was reduced down to just 83. Among those were two 8-0 teams, namely the trios of Salvador-Kanegawa-Tomizawa and Umeno-Shiki-Katou!
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D1_Undefeated.jpg)  
+![](https://i.ormos.uk/89/d6/89d6694cbde499c2ef1bcaf1d9feb0c46fc182bb0385ea0d7e86ebf61edac6fc.jpg)\
 *(From left to right) Guillem Salvador, Toshiya Kanegawa, Shin Tomizawa, Umeno Kengo, Kazumasa Shiki, and Kazuki Katou*
 
 You might recognise Guillem Salvador because he won Grand Prix Chiba three months back, and he teamed up with newfound friend Toshiya Kanegawa and "business partner" Shin Tomizawa. Respectively, they piloted Izzet, Abzan, and Dimir to achieve the pristine record!

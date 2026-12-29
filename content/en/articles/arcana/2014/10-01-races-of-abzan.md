@@ -61,7 +61,7 @@ But because it's Abzan Week, we're going to focus on the races (in the way Gobli
 
 *Muscular and savage, orcs are well suited to Tarkir's harsh environment. The Mardu clan includes many orc warriors...including its khan. Orcs also share the wild lands of the Temur. The Abzan sometimes adopt orphaned orcs into the clan as "krumar," who are among its most dedicated defenders.* 
 
-![](http://media.wizards.com/2014/images/daily/cardart_mereknightblade.jpg)
+![](https://i.ormos.uk/d9/60/d9608584fa4746e41c1b1fcf3f5a6c7e8f2cdfee530348d6cf565cd711e01fc2.jpg)
 
 [Mer-Ek Nightblade](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mer-Ek+Nightblade) | Art by [Lucas Graciano](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Lucas+Graciano%22]) 
 
@@ -69,7 +69,7 @@ But because it's Abzan Week, we're going to focus on the races (in the way Gobli
 
 *Aven are numerous in Tarkir's skies. Their keen eyes and tireless wings make them ideal scouts for the Abzan and Jeskai clans. Among the Sultai, and to a lesser extent the Abzan, vulture-aven scavenge the dead. Aven shamans guide Temur humans in the clan's elemental whisperi* 
 
-![](http://media.wizards.com/2014/images/daily/cardart_watcheroftheroost.jpg)
+![](https://i.ormos.uk/12/d3/12d360a67afe0e0c36f912fab9d355c7b34722832cabe74060cd249939712052.jpg)
 
 [Watcher of the Roost](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watcher+of+the+Roost) | Art by [Jack Wang](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jack+Wang%22]) 
 
@@ -81,7 +81,7 @@ Additionally, from the [Planeswalker's Guide](/en/articles/feature/2014/09-03-pl
 
 *The Abzan have become very insular and distrusting of those outside the clan. The only exception to this general rule is the status of ainok, a race of canid humanoids. It has been many generations since the ainok nomads helped the Abzan survive. They are still tolerated in Abzan cities, although they typically live on the fringes of the human-dominated society.* 
 
-![](http://media.wizards.com/2014/images/daily/cardart_longshotsquad.jpg)
+![](https://i.ormos.uk/3c/0e/3c0ede1e9bff071e4d1d456cf51480bd2b3b6c8ca5378f11dcf463e56e6c7ef4.jpg)
 
 [Longshot Squad](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad) | Art by [Wesley Burt](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Wesley+Burt%22]) 
 
@@ -95,7 +95,7 @@ But not all spirits are so friendly.
 
 *When disowned Abzan die, their spirits have no place to go. Some Abzan mages seek out these lost spirits. This is a taxing feat because these spirits are vengeful and malicious. However, in times of war, the malevolent spirits are channeled by Abzan mages to be unleashed against the enemy.* 
 
-![](http://media.wizards.com/2014/images/daily/cardart_kintreeinvocation.jpg)
+![](https://i.ormos.uk/4a/26/4a267d15ac6b12ba46d6984debe3740e1bbf22e780d4ef52755751e357397e56.jpg)
 
 [Kin-Tree Invocation](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Invocation) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Ryan+Alexander+Lee%22]) 
 

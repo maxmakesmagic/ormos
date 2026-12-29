@@ -67,7 +67,7 @@ Let's take a closer look at these interesting humans in larger-than-card form, a
 
 # Winota, Joiner of Forces
 
-![](https://media.wizards.com/2020/images/daily/Winota-Joiner-of-Forces_cardart.jpg)
+![](https://i.ormos.uk/af/7a/af7a44c0d72f34224aef43a1fd257147e59c773d151ab2062cf4abe797226ac7.jpg)
 
 [Winota, Joiner of Forces](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winota%2C+Joiner+of+Forces) | Art by: [Magali Villeneuve](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -83,7 +83,7 @@ Somewhere nearby, her companion monster (the raccoon-panda-dillo) bounds along b
 
 # Rielle, the Everwise
 
-![](https://media.wizards.com/2020/images/daily/Rielle-the-Everwise_cardart.jpg)
+![](https://i.ormos.uk/28/32/2832c80206ab137f8e292b10a9fdefb830a816c0174c0c4753aab63482390b92.jpg)
 
 [Rielle, the Everwise](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rielle%2C+the+Everwise) | Art by: [Yongjae Choi](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -96,7 +96,7 @@ Somewhere nearby, her companion monster (the raccoon-panda-dillo) bounds along b
 
 # Chevill, Bane of Monsters
 
-![](https://media.wizards.com/2020/images/daily/Chevill-Bane-of-Monsters_cardart.jpg)
+![](https://i.ormos.uk/69/cb/69cbc45e662340e087fb9d567110be4c7fa69bc103d1e0f04c9514bb20092a88.jpg)
 
 [Chevill, Bane of Monsters](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chevill%2C+Bane+of+Monsters) | Art by: [Yongjae Choi](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -109,7 +109,7 @@ Somewhere nearby, her companion monster (the raccoon-panda-dillo) bounds along b
 
 # General Kudro
 
-![](https://media.wizards.com/2020/images/daily/General-Kudro-CardArt.jpg)
+![](https://i.ormos.uk/cc/ec/ccecebd541e68e228cac259980be6639c7c3f72d38b3e2d2318e37c6fb18a0eb.jpg)
 
 [General Kudro](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=General+Kudro) | Art by: [Ryan Pancoast](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -125,7 +125,7 @@ He's a man in his early 60s who never smiles, and he believes that the only good
 
 # Fight as One
 
-![](https://media.wizards.com/2020/images/daily/Fight-as-One_cardart.jpg)
+![](https://i.ormos.uk/c4/42/c4426c4798146c35f4f59784a2199652e51f6e938de6bc3c976e244e043d8073.jpg)
 
 [Fight as One](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+as+One) | Art by: [Bryan Sola](https://web.archive.org/web/20200515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 

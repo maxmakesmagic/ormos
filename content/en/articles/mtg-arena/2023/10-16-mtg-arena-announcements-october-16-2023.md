@@ -76,13 +76,13 @@ render_recovery: []
 
 There are new cosmetics in the *MTG Arena* Store celebrating the season and two of your favorite movies: *The Evil Dead* and *The Princess Bride*! Stop in to see how you can add some fun new coolness to your games!
 
-![The Princess Bride sleeves in MTG Arena](https://media.wizards.com/2023/images/daily/cosmetics_princess_bride.jpg) ![The Evil Dead sleeves in MTG Arena](https://media.wizards.com/2023/images/daily/cosmetics_evil_dead.jpg) 
+![The Princess Bride sleeves in MTG Arena](https://i.ormos.uk/d6/0e/d60e49369350ce137c4e0b5269c0d345afab8fc5129c260736423c38daff142c.jpg) ![The Evil Dead sleeves in MTG Arena](https://i.ormos.uk/a1/70/a1705d296a557685a02aa0ec1b67f509ed089aa3f9998101f395f0d0ac20d8c3.jpg)
 
 * * *
 
 ## *Shadows over Innistrad Remastered* Fatal Flashback Returns
 
-![Always Watching card art by Chase Stone](https://media.wizards.com/2023/images/daily/event_sir_fatal_flashback.jpg) 
+![Always Watching card art by Chase Stone](https://i.ormos.uk/51/68/516871941b2219faa27f2095bccfc27f8705dc4128479a3e9d28438a71f01663.jpg)
 
 Get into the late-October season with the return of *Shadows over Innistrad Remastered* Limited events beginning tomorrow, October 17, and continuing until November 1!
 
@@ -136,7 +136,7 @@ Unburial Rites
 
 ## Interview with Shinya Saito, Arena Championship 4 Winner
 
-![Winner of Arena Championship 4: Shinya Saito](https://media.wizards.com/2023/images/daily/fethobupho7a.jpg) 
+![Winner of Arena Championship 4: Shinya Saito](https://i.ormos.uk/90/0f/900f741e77404b3344354f397d2f6347ce56d91c61e9b5b1ecaae461ef8949e0.jpg)
 
 Shinya Saito took the Arena Championship 4 title last weekend, and Corbin Hosler talked with him about his experience with *Magic* leading up to the win and his future plans in the article, "[The Week That Was: Digital Dreams Come True](https://magic.gg/news/the-week-that-was-digital-dreams-come-true)."
 
@@ -144,7 +144,7 @@ Shinya Saito took the Arena Championship 4 title last weekend, and Corbin Hosler
 
 ## This Weekend: Best-of-Three Qualifier Play-In and Qualifier Weekend
 
-![](https://media.wizards.com/2023/images/daily/playin_bo3_2023_october.jpg) 
+![](https://i.ormos.uk/49/5e/495e51078efd84586c3380b16e2cb88b39e709df191a832097073b62ff4b732b.jpg)
 
 This weekend is the October Premier Play double-header with the Best-of-Three Qualifier Play-In and the Qualifier Weekend events taking place.
 
@@ -156,11 +156,11 @@ Immediately following will be the [Qualifier Weekend](https://magic.gg/events/qu
 
 ## Arena Open *Wilds of Eldraine* Limited, October 28–29
 
-![Monstrous Rage artwork by Borja Pindado](https://media.wizards.com/2023/images/daily/cardart_woe_monstrous_rage.jpg) 
+![Monstrous Rage artwork by Borja Pindado](https://i.ormos.uk/c0/6e/c06e53857d795e18dc91fed08e5418c86c19cda6c786a1d73d86371b8a886f66.jpg)
 
 Keep exercising those *Wilds of Eldraine* Limited skills, because the [Arena Open returns October 28–29](https://web.archive.org/web/20231016000000/https://magic.wizards.com/news/mtg-arena/arena-open-wilds-of-eldraine-limited-october-28-29). Compete on Day 1 in *Wilds of Eldraine* Sealed matches for your invitation to Day 2 events—and claim the Mak Fawa sleeve just for participating! 
 
-![Mak Fawa sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_mak_fawa.png)
+![Mak Fawa sleeve in MTG Arena](https://i.ormos.uk/c6/c4/c6c41b14db1091d9f023382472a19c2d0e68ab517a4171d9c8034ba6c809cd89.png)
 
 Entry Reward: Mak Fawa Sleeve
 
@@ -172,7 +172,7 @@ Perform well on Day 1, get your invitation, and return on Day 2 for the high-sta
 
 Today we announced the new Play Boosters in tabletop *Magic* as well as *MTG Arena*. For complete details, check out "[What Are Play Boosters?](/en/articles/makingmagic/2023/10-16-what-are-play-boosters)" from Mark Rosewater and "[Play Boosters in *MTG Arena*](/en/articles/mtg-arena/2023/10-16-play-boosters-on-mtg-arena)."
 
-![](https://media.wizards.com/2023/images/daily/en_QfQxBy2NA3lj.jpg) 
+![](https://i.ormos.uk/f1/cf/f1cf53273279bd4d76f59411ad9ef62f9d7e22da73b6144a99eb8839d9cb4bae.jpg)
 
 * * *
 
@@ -244,9 +244,9 @@ The October 2023 Ranked Season begins September 30 at 12:05 p.m. PT and ends Oct
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 
-![Glass Casket card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_glass_casket.png) 
+![Glass Casket card style](https://i.ormos.uk/ac/32/ac325de47f1feff5c0c107c4ae7c397ceeb7550f754ea6548da2e53378f1dd6e.png)
 
-![Bramble Familiar card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_bramble_familiar.png) 
+![Bramble Familiar card style](https://i.ormos.uk/a1/88/a188dfff167d28b6a24e2862285f9fcff5f7e8618f07605bbfa3788d08474006.png)
 
 * * *
 

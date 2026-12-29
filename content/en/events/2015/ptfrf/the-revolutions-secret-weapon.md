@@ -62,7 +62,7 @@ I started by asking Dickmann what commons he would be happy to first pick out of
 
 He smiled. "That's not really how this format works. It's not about how powerful a card is by itself so much as it is about how well a card works in the deck you're drafting. [Whisperer of the Wilds](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds) may be the best common, but I generally want to avoid green unless I'm being passed rares and strong uncommons. [Harsh Sustenance](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Sustenance) is probably my favorite common, but it's still unlikely that I'll be first picking it. In *Fate Reforged*, the uncommons and rares are powerful enough that they will likely be dictating what players take with their first pick."
 
-![](http://media.wizards.com/2015/events/ptfrf/dickmann-ptfrf-feature.jpg)  
+![](https://i.ormos.uk/04/d7/04d7a7d2e1912666c3f67ff8b9b67858243b2739a03ac19098c411d3c2c01865.jpg)\
 *Patrick Dickmann surprised his team with some unique draft strategies. Armed with a lot of Limited experience and a specialization for Modern, the Pro Tour* Born of the Gods *Top 8 competitor was poised to impress this weekend.* 
 
 Most of the players I've had a chance to discuss the new Limited format with have strongly favored green strategies. I asked Dickmann why he was avoiding that color. "I avoid green because it's simply trying to play creatures while hoping they're good enough to win the game. With the other colors, I can assemble strong synergies and make a deck with a clear plan."

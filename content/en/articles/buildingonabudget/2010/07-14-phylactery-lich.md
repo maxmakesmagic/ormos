@@ -157,7 +157,7 @@ Now that we're playing with Sword of Vengeance it makes sense that we take a loo
 
 Another artifact I'd like to give a try is Crystal Ball. I've seen the card in action and I've been really impressed with the things it's capable of. I wouldn't be surprised if one-of Crystal Balls became a relatively common thing in the new Standard. It's pretty amazing when you think about it. You actually draw exactly what you need to at all times. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://media.wizards.com/images/magic/daily/boab/boab99_heart2.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="http://media.wizards.com/images/magic/daily/boab/boab99_lich2.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ab/9a/ab9a8e2287e5d5c95086746f42dfc98732246c55e24f449aec7b86bd4ddb9589.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/3f/71/3f71e2728e88614ce4e8756bcde9da7f32e6f73d3499bbde8f40bea6253009a3.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

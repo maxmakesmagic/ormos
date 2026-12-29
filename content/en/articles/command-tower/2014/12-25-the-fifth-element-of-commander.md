@@ -69,7 +69,7 @@ render_recovery:
 ---
 Commander isn't like other formats, and I don't mean just the nuts and bolts of deck requirements and cards included.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_actonimpulse.jpg)
+![](https://i.ormos.uk/ea/5e/ea5e7146e6ec0f4fc89b283287933f994a0378c47bad8c1d10a8f95f88953c1f.jpg)
 
 [Act on Impulse](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+on+Impulse) | Art by [Brad Rigney](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Brad+Rigney%22%5D)
 
@@ -83,7 +83,7 @@ At the beginning of the year, [we caught up with one of the members of the Comma
 
 This week, it's time to get to know Toby Elliot, with questions from both myself and the community.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct20140717_tobyelliott.jpg)  
+![](https://i.ormos.uk/61/64/6164578539ad2b79cd80d92c1907d30328bcf5fbd5c7785b9a7280188e6d90a5.jpg)\
 *Toby Elliot, Level 5 judge and Commander Rules Committee member*
 
 **Who are you and how did you get into Commander?**
@@ -130,7 +130,7 @@ There's a card from the original *Commander* precons called [Acorn Catapult](htt
 
 It's not the most broken thing ever, but it has a surprising number of uses. Defensively, it's a repeatable source of the best creature in the game. It can be used politically to make friends, and provides consolation prizes to players whose things you've had to kill.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_cnssquirreltoken.jpg)
+![](https://i.ormos.uk/c4/4a/c44ad45978a69a2e80e9fd3c2e8254bf0b521f741434e5dc0e82606bd88a2ca8.jpg)
 
 Art by [Daniel Ljunggren](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%Daniel+Ljunggren%22%5D)
 

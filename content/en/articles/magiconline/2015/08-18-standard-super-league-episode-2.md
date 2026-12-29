@@ -70,7 +70,7 @@ render_recovery:
 ---
 Standard Super League continues tonight with the second week of Group Stage play. Last week we saw some awesome games and some awesome decks. The standings are really going to start taking shape tonight as everyone plays the second of the three other players in their group.
 
-![](http://media.wizards.com/2015/mtgo/SSL_S2_Wk2_Schedule.jpg)
+![](https://i.ormos.uk/1f/a3/1fa3e9317424810b55bdeacec45e611d8fc7a7664e89cb4b5e9fc5065a02c145.jpg)
 
 * * *
 
@@ -299,8 +299,8 @@ While we’re here I have to give props to Andrew Cuneo for bringing by far the 
 
 Tune in tonight to see how these storylines (and more) continue to develop! Note that there will not be a Super League show next week as we’re taking off Tuesday August 25th due to the *Magic* World Championship.
 
-![](http://media.wizards.com/2015/mtgo/SSL_S2_Wk2_Standings.jpg)
+![](https://i.ormos.uk/43/5f/435f96f54c9885869db3d37dabb8df5fb99e1ff8cfa9e561cb1bd79d59d0a537.jpg)
 
-![](http://media.wizards.com/2015/mtgo/SLC_Teaser_Final.jpg)
+![](https://i.ormos.uk/f6/87/f68799e5e17089f3250c2668705a26841f289f7b213a4c458df5a6f578d9e36a.jpg)
 
 For more information about *Magic Online*, please visit [mtgo.com/signup](http://mtgo.com/signup).

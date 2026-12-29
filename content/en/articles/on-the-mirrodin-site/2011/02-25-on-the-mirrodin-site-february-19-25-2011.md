@@ -53,7 +53,7 @@ render_recovery: []
 ---
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20110228151411/http://www.wizards.com/magic/mirrodin/).
 
-![](http://media.wizards.com/images/magic/daily/activity/da655_image1.jpg)  
+![](https://i.ormos.uk/4e/36/4e36cfbc5b6a1adf7ee46ae29dfc3d07d5801935b83c59faa73e82aea0f3433f.jpg)
 
 On the Mirran side, a new blog entry has appeared in the Mountains. Farris of the Anvil, a Vulshok leader, tells the tale of a clash with Phyrexian forces.
 
@@ -61,4 +61,4 @@ On the Mirran side, a new blog entry has appeared in the Mountains. Farris of th
 
 And over on the Phyrexian side, in the Forest, there's a new wallpaper: Vorinclex, Voice of Hunger.
 
-![](http://media.wizards.com/images/magic/daily/activity/da655_image2.jpg)
+![](https://i.ormos.uk/6d/4a/6d4a0854d7e1e2be835413e871c76ce4ea53b3bdabffa40369f1c837afd3732c.jpg)

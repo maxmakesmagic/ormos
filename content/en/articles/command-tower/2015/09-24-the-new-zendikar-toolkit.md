@@ -69,7 +69,7 @@ render_recovery:
 ---
 Exactly one hundred cards seems like a tall order to fulfill for building a deck. When you start to consider how cards will work together, where they fit into your mana curve, and the lands you need to use them, it's easy to feel overwhelmed. The last thing you want is a deck without good tools to use when things go wrong.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ-Horribly-Awry.jpg)
+![](https://i.ormos.uk/79/1a/791a44453053b15c9dd83f220d81631acf12d093d752d417b2afa1eb59f315e5.jpg)
 
 [Horribly Awry](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horribly+Awry) | Art by [Clint Cearley](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Clint+Cearley%22%5D)
 
@@ -81,7 +81,7 @@ These are the new tricks you'll need for Commander.
 
 Every Commander deck needs great lands. For monocolored decks as well as more colorful ones, the lands have the lead in making a deck work well.
 
-![](http://media.wizards.com/2015/images/daily/whatever-these-are-called-this-week.png)
+![](https://i.ormos.uk/cc/f7/ccf7f5640aa77f791e66db6a388d5b6f4039c2b0dce0fd1e55654279cd9434d2.png)
 
 The new nonbasic lands with basic subtypes are excellent little additions. Many Commander decks fall prey to using too few basic lands in the pursuit of getting the mana right. Cards like [Cinder Glade](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinder+Glade) seem weak early in the game, almost assuredly entering the battlefield tapped, but that's precisely when you want to play your lands tapped anyway in Commander. Later, when you have a handful of basics in play, these new nonbasic lands function just as well as the original dual lands like [Tundra](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tundra), unlike the *Ravnica* versions like [Hallowed Fountain](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain).
 
@@ -118,7 +118,7 @@ Artifact creature decks like those built around [Bosh, Iron Golem](https://web.a
 
 [Scour from Existence](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scour+from+Existence) won't win any efficiency awards, but decks already running [Spine of Ish Sah](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spine+of+Ish+Sah) probably appreciate a one-time instant version of colorless removal to surprise opponents. Speaking of removal, [Aligned Hedron Network](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aligned+Hedron+Network) is a great stopgap to either slow down bigger decks or reset your oversized utility creatures. It's a double-edged sword since both your and opponents' [Duplicant](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant), [Woodfall Primus](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus), and more may get a second shot if the Network goes down.
 
-![](http://media.wizards.com/2015/images/daily/Colorless-BFZ.png)
+![](https://i.ormos.uk/4f/85/4f8503a459124fd4405e040a9032d5121dc7b6c0ce841d4a4d5afa108a97dec4.png)
 
 Among the more innocuous cards for Commander is [Hedron Archive](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive). [Sisay's Ring](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sisay%27s+Ring) and [Ur-Golem's Eye](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ur-Golem%27s+Eye) were never as flashy as [Worn Powerstone](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worn+Powerstone) or [Thran Dynamo](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+Dynamo). Now there's a real alternative with a powered-up [Mind Stone](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone) (or powered-down [Dreamstone Hedron](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamstone+Hedron)) that both gives you a mana boost and trades out for more cards when it's no longer needed. It was potent in *Battle for Zendikar* Limited—at least as [I recall from giving it a first go at the Community Cup last weekend](https://web.archive.org/web/20150924000000/http://magic.wizards.com/en/content/2015-magic-community-cup)—and putting it into a format where the average card is stronger and having more mana is almost always better is just plain smart.
 

@@ -70,7 +70,7 @@ Matthew Nass was playing one of the breakout combo decks of the weekend: [Aether
 
 As explosive as the deck was, it wasn't a surprise to many in the room. That included Romao, whose Jeskai Control deck was built with that in mind. Based primarily around the raw power of [Torrential Gearhulk](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), a glut of counterspells and removal meant that Romao had the answers needed to address any deck in the field, including the one piloted by Nass. Of course, coming up empty just one time meant that Nass had the potential to end the game on the spot.
 
-![](http://media.wizards.com/2016/events/ptkld/qf2_nass_romao.jpg)  
+![](https://i.ormos.uk/5f/af/5faf985596ee15d62f25f4859b8e9a52b4d1158d4d40fff6a3308fdfd1cb1071.jpg)\
 *Matthew Nass was looking to make his breakthrough Top 8 a successful venture, while Carlos Romao was aiming at a second Pro Tour title.* 
 
 # The Games
@@ -93,7 +93,7 @@ His threats thoroughly answered by Romao, Nass conceded the first game as the Ge
 
 The second game went much like the first, as [Attune with Aether](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) into [Contingency Plan](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contingency+Plan) for Nass built up his energy while he dug for [Aetherworks Marvel](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel). [Glassblower's Puzzleknot](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glassblower%27s+Puzzleknot) followed, but again as the game wore on, Nass was closer to casting the Emrakul in his hand than finding the Marvel to try and cheat one into play.
 
-![](http://media.wizards.com/2016/events/ptkld/qf2_nass.jpg)  
+![](https://i.ormos.uk/3a/81/3a81b9eb0ec78203dcd3d9ca462b2a6c3de24f936c360cd5c56d010f591fd511.jpg)\
 *Nass looks at all options at his disposal when his deck's namesake card fails to materialize.* 
 
 Facing down so little pressure, Romao cast [Torrential Gearhulk](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) on the sixth turn just to cast an [Anticipate](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate) and began the long process of whittling down Nass' life total, which was inflated thanks to [Woodweaver's Puzzleknot](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot)s.
@@ -108,7 +108,7 @@ And Nass was finally ready to try and win the game. But when [Emrakul, the Promi
 
 Now able to play with sideboarded cards, Nass had access to [Dispel](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) to try and protect his key cards, while Romao was able to tweak his own suite of counters.
 
-![](http://media.wizards.com/2016/events/ptkld/qf1_romao.jpg)  
+![](https://i.ormos.uk/17/1c/171cb196f7252b10f2f6ad195e9b443c99925bc86c11df89af0337016cbec9a4.jpg)\
 *Romao puts his opponent under some torrential pressure.* 
 
 Again, Nass spent the early times building up his energy, but all he had on the fourth and fifth turn was [Glimmer of Genius](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) to dig deep into his deck while Romao sat back, playing lands and passing the turn.

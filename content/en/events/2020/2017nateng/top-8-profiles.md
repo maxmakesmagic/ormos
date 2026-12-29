@@ -58,7 +58,7 @@ After twelve Swiss rounds, the field of 390 has been reduced down to just 8! Who
 
 ### Peter Ward
 
-![](http://media.wizards.com/2017/events/2017nateng/T8Profile_PeterWard.jpg)
+![](https://i.ormos.uk/c2/59/c25964b53e4eccc4a51f08c7120a9b1d55f310cfa991aa8470ec97df10c1947b.jpg)
 
 **Age:** 20
 
@@ -92,7 +92,7 @@ Just everything.
 
 ### Quentin Martin
 
-![](http://media.wizards.com/2017/events/2017nateng/T8Profile_Martin.jpg)
+![](https://i.ormos.uk/88/13/88131de1207934bd4c2ecff8f4e29323ad689ff8c65728b8d3ff619d87f35395.jpg)
 
 **Age:** 33
 
@@ -126,7 +126,7 @@ Everything. I've been wanting to do this since 1999! 2nd only to winning a PT.
 
 ### Brendan Edwards
 
-![](http://media.wizards.com/2017/events/2017nateng/T8Profile_Edwards.jpg)
+![](https://i.ormos.uk/70/a2/70a22563f21d60f0ee7f91010776b0dc54e4f1b874ed96306b4c01cbe82acb84.jpg)
 
 **Age:** 23
 
@@ -158,7 +158,7 @@ Awesome – would love to represent England!!!
 
 ### Niels Molle
 
-![](http://media.wizards.com/2017/events/2017nateng/T8Profile_Molle.jpg)
+![](https://i.ormos.uk/6a/b9/6ab90163eb68bab2c446891923ba3b911ce6203612a89188517dce6593787e2a.jpg)
 
 **Age:** 30
 
@@ -190,7 +190,7 @@ Would mean a double.
 
 ### Autumn Burchett
 
-![](http://media.wizards.com/2017/events/2017nateng/T8Profile_Burchett.jpg)
+![](https://i.ormos.uk/3b/4e/3b4ee799b756c9d28446e33f56075ecd29558ee68cece28e243f656b71a123eb.jpg)
 
 **Age:** 25
 
@@ -218,7 +218,7 @@ Excitement to play in one of the most prestigious tournaments. Happy to make the
 
 ### Michail Dimakos
 
-![](http://media.wizards.com/2017/events/2017nateng/T8Profile_Dimakos.jpg)
+![](https://i.ormos.uk/c6/51/c6514c7e5f86c169b1313ce5aaab5ce7a5aa9f0523717cf8156e93ca06a490d0.jpg)
 
 **Age:** 35
 
@@ -248,7 +248,7 @@ Great Honor and that I will have fun at the highest level!
 
 ### Ross Broxup
 
-![](http://media.wizards.com/2017/events/2017nateng/T8Profile_Broxup.jpg)
+![](https://i.ormos.uk/85/35/8535a5fa707cc568886d442271a82d19fa7a1d6c7e4ce8279e88a256a369de83.jpg)
 
 **Age:** 26
 
@@ -278,7 +278,7 @@ A great deal! It would be fantastic to represent England.
 
 ### Daniel Gardner
 
-![](http://media.wizards.com/2017/events/2017nateng/T8Profile_Gardner.jpg)
+![](https://i.ormos.uk/3d/8e/3d8e333277b77ecd13970776e7ee721ce20bcedca109ccd9c1839f6d8d89f9f4.jpg)
 
 **Age:** 26
 

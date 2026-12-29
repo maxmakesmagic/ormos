@@ -54,7 +54,7 @@ render_recovery: []
 ---
 It's the end of the day and it's time to unmorph a mystery pro. And it's the highly experienced Hall of Famer Raphaël Lévy.
 
-![](http://media.wizards.com/2015/events/gpliv15/raphaellevy.jpg)  
+![](https://i.ormos.uk/42/ac/42accf7e91f0629aecb95a2f482d190ab3218b5a51bf64085375b71ccaf3f290.jpg)\
 *Raphaël Lévy*
 
 Despite claiming his pool was underpowered, Levy charged to a 7-0 record before being buried in [Wingmate Roc](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc)s by fellow Hall of Famer Nicolai Herzog. He went on to win the last round to leave him ending day one with a solid 8-1 record.

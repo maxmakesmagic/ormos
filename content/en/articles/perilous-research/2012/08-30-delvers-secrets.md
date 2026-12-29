@@ -228,7 +228,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, a column where I take a look at the **Magic Online** metagame and do my best to offer up unique insights on card changes and performance variance. This week, we're going to discuss White-Blue Delver's reestablished dominance in Standard and then we will take a quick look at **Magic Online**'s growing Legacy scene.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr210_blade_splicer.jpg) 
+![](https://i.ormos.uk/44/bb/44bbf693a50101cebcbea4bc6580b0fa0b8ce923bf7a1582dab152ffd2b97281.jpg)
 
 Blade Splicer | Art by [Greg Staples](https://web.archive.org/web/20120830000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22greg+staples%22])
 
@@ -238,7 +238,7 @@ The current Standard metagame is Delver-centric, but there are a lot of tiny cha
 
 Things change quickly these days. This week, Zombies had terrible numbers. Delver pilots in the know started playing three or four copies of Blade Splicer in their main decks. Blade Splicer offers a unique defense against the Zombie deck that is difficult to race in either direction. This small change in Delver was enough to push Zombies out of the limelight and back into obscurity. When the dust settled, we were once again left with a metagame that's dominated by 3/2 flyers for one mana. Let's take a look at the decks that went 4–0 in last Saturday's Standard daily events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr210_standard_chart.jpg) 
+![](https://i.ormos.uk/3d/c7/3dc7b2b5c882dcedc950536f7dcfe6d415edb048a9037c913ded33ae11306e98.jpg)
 
   
 
@@ -708,7 +708,7 @@ Once you have Heartless Summoning online, an array of hard-to-deal-with fatties 
 
 Standard is defined by Delver at this point. I recommend playing Talrand, Sky Summoner in your Delver list this weekend in an effort to stay in competition with the mirror. Naya Bonfire decks ([popularized by Martin Juza](/en/events/2012/gpmla12/watanabe-snags-his-sixth-win#0a)) seem to be off the radar at this point, but I wouldn't be surprised if we saw these decks make a big comeback. Bonfire of the Damned is particularly well positioned right now in a world of Talrand, Sky Summoner. Red Delver might also be well positioned in the coming week. Having access to the Delver shell while being able to play Bonfire of the Damned seems like an incredible formula to solve the given format.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr210_runescarred_demon.jpg) 
+![](https://i.ormos.uk/b9/e5/b9e58e544f0723876e9e4622bf4eac718cdea89f58d8b2f8944b5985b87d07c2.jpg)
 
 Rune-Scarred Demon | Art by [Michael Komarck](https://web.archive.org/web/20120830000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22michael%20komarck%22])
 
@@ -716,7 +716,7 @@ Rune-Scarred Demon | Art by [Michael Komarck](https://web.archive.org/web/201208
 
 Legacy is still in its infancy on **Magic Online**. The format seems to be dominated by combo at this point. Last Saturday, all three 4–0 decks were of the combo variety. The combo-centric nature of **Magic Online** Legacy leaves a huge space for someone to come in and play a powerful aggro-control strategy like RUG Delver or Merfolk. Here's a breakdown of the decks that went undefeated in last Saturday's Daily Events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr210_legacy_chart.jpg) 
+![](https://i.ormos.uk/92/07/9207e5376f54234e2fe460ebff2ab8efc4a3259b0c1cbc68307792c8efbc1538.jpg)
 
   
 
@@ -792,7 +792,7 @@ I've always been a combo player, and storm decks are probably my favorite kind o
 
   
 
-![](http://media.wizards.com/images/magic/daily/pr/pr210_lotus_petal.jpg) 
+![](https://i.ormos.uk/40/51/40519e547318e67a4163664dc187e5323e354b28a4af2a49128b5fd233956329.jpg)
 
 Lotus Petal | Art by [April Lee](https://web.archive.org/web/20120830000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22april%20lee%22])
 

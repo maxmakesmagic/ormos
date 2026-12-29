@@ -64,7 +64,7 @@ Baumeister started Game 1 with a mulligan while Syed kept his opening seven. Bau
 
 On his fourth turn, the Naya player sent a [Shaman of the Great Hunt](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Great+Hunt) straight to the red zone, along with the Heir and a Goblin token. The Lion and Shaman traded, but the board soon grew cluttered once again as Baumeister added a [Whisperwood Elemental](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) and began cranking out 2/2 colorless creatures.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami_qf_baumeister.jpg)  
+![](https://i.ormos.uk/82/0b/820b0ee39fae7ae9612370c569ca0e5328642a75cc744cedd62e46b05f1249ae.jpg)\
 *Baumeister turned to [Mastery of the Unseen](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) to start recouping his lost life points.*
 
 While Baumeister clogged the ground, Syed took to the skies, summoning a hasty [Stormbreath Dragon](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) to fly right over the stalled board. He dropped Baumeister to 7, but a quick flip of a manifested [Sylvan Caryatid](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and [Elvish Mystic](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) sent the Green-White player right back to 12 and then 18 courtesy of his [Mastery of the Unseen](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen).
@@ -77,7 +77,7 @@ Baumeister 1 – Syed 0
 
 Syed started on a mulligan to four in Game 2, and after laying his first two lands he began to sputter. With no more land and no castable spells, he could only pass the turn as Baumeister accelerated  out of the gates with two [Sylvan Caryatid](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)s and a [Voyaging Satyr](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr).
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami_qf_syed.jpg)  
+![](https://i.ormos.uk/75/11/75119adf96654f999b49cd28216e6fc0b63bd7c6dabe6a7180e4f4f7f71f1a54.jpg)\
 *Things looked grim for Syed after a mulligan to four in Game 2.*
 
 A fourth-turn [Genesis Hydra](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) for 5 added a beefy threat and a [Mastery of the Unseen](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) to the board, while Syed could manage only a morph after a finding a third land. With that, Baumeister went off. Using Nykthos, he cast [Fleecemane Lion](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and immediately made it monstrous, untapped the Nykthos with [Voyaging Satyr](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) and continued right on deploying threats. Syed grimaced, drew for the turn, and conceded.

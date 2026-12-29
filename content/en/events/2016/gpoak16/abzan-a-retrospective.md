@@ -139,7 +139,7 @@ Black decks based around [Thoughtseize](https://web.archive.org/web/201601100000
 
 The quintessential midrange deck, Lax's Abzan build could hold its own in the early game with a steady stream of blockers in removal. As it entered the midgame, planeswalkers and [Courser of Kruphix](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) provided enough value to stabilize the board, and the endgame of [Elspeth, Sun's Champion](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) meant that there was almost no position the deck couldn't pull out of.
 
-![](http://media.wizards.com/2014/events/ptktk/ari_winner.jpg)  
+![](https://i.ormos.uk/f4/79/f479cd6d7430500f7b3b65c9470f7c23d9ad3f808ea38261fc2d72ebbb666988.jpg)\
 *Ari Lax was the first to find high-level success with [Siege Rhino](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), but he would be far from the last.*
 
 As Standard evolved over the next year, Abzan evolved with it. While there were always aggressive variants, it was the control shell that found the most success. The card advantage offered by its planeswalkers — eventually joined by [Ugin, the Spirit Dragon](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) — meant that no deck in the format could match the pure late-game power of Abzan's topdecks – topdecks that were helped by the selection power of Courser.
@@ -376,7 +376,7 @@ What did it do well? Attack, for one. [Warden of the First Tree](https://web.arc
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gpoak16/gpoak16_abzan_sperling.jpg)  
+![](https://i.ormos.uk/21/b2/21b20436c007c81c147ea5cb62102cd022c1f6ba95b438d7b0858b54fa3ae00d.jpg)\
 *Matt Sperling has tested all variants of Abzan, perhaps Standard's most defining deck over the last 18 months.*
 
 “Gideon is really the card that changed things,” Sterling explained. “Because it's so much better when you're on the attack, it's really pushes you to be more aggressive when you can. Everything you do works with Gideon, and allows you to end the game quickly. I ultimately decided on Hangarback over the Gnarlids just because it's so powerful, but I can see why people went with the more aggressive builds. I wouldn't be surprised to see it do very well this weekend.”

@@ -91,7 +91,7 @@ One of the things that makes **Magic** such a skill-testing game is the lack o
 
 The two players in this match are both experts at using that information to their advantage, and they're playing decks that enable them to frequently acquire it. Patrick Chapin, Hall of Famer and deck-building mastermind, came to fight with an Orzhov Midrange deck of his own design, packed to the brim with discard spells and spot removal. This incredibly disruptive deck carried both him and Paul Rietzl to near the top of the standings after one day of play, and they have both started strong again today. Chapin's opponent, Grand Prix Champion Christian Calcano, came with the most-played deck in the tournament: Esper Control. This new iteration of Esper Control plays out much like the old one did, using an incredible amount of disruption, removal, and permission to extend the game, closing things out with high-powered threats and crushing opponents under the card advantage of [Sphinx's Revelation](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r13_calcano_chapin.jpg)
+![](https://i.ormos.uk/fa/0e/fa0e2e19b3aa714e1f34681af5433771b1cf7d0f231e0258e4bed002ae28b490.jpg)
 
   
 *Christian Calcano and Patrick Chapin both have access to discard tools that give them accurate intel on their opponent's hands, making their sequencing of plays much better.*
@@ -104,7 +104,7 @@ The early part of the first game was dominated by immediate answers to potent th
 
 After losing such an abrupt Game 1, Calcano was obviously displeased to have to mulligan to six to begin the second. Normally taciturn during play, he became even more stoic than usual, especially after a first-turn [Thoughtseize](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) revealed the following hand:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/hand.jpg)
+![](https://i.ormos.uk/17/97/179795d3eee562b4aff707f2ad7a16beed257bfb3f1a60c03b3b21c53d409f9e.jpg)
 
   
 *Thoughtseizex2, Plains, Swamp, Hero's Downfall, Sin Collector, Desecration Demon,*
@@ -115,7 +115,7 @@ In a vacuum, this hand would be considered quite powerful. Against an opponent w
 
 Calcano did manage to find himself a ray of sunshine when he resolved a [Sphinx's Revelation](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) on a following turn, but it was only for three, and he was up against the remnants of Chapin's monstrous hand. A [Thoughtseize](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) a turn later revealed the following hand:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/hand2.jpg)
+![](https://i.ormos.uk/1a/d7/1ad7a60b49f1d4116a54905da9f6e29894955875a32ab93913a789668fe307d4.jpg)
 
   
 *Obzedat, Ghost Councilx2, Blood Baron of Vizkopa , Desecration Demon, Underworld Connections,Hero's Downfall*
@@ -126,7 +126,7 @@ Calcano made the interesting decision to take the [Hero's Downfall](https://web
 
 "Scrying is so easy in the Esper deck," Chapin joked. "Do I need a land? No? Is it a [Sphinx's Revelation](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)?Revelation is like a more dishonest [Cruel Ultimatum](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum)."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r13_calcano.jpg)
+![](https://i.ormos.uk/fa/8d/fa8d6a6acef2c0c8d3175e35f4879f72748329bcc5ec45b1a1c1fe1a571c486a.jpg)
 
   
 *Calcano has been championing Sphinx's Revelation decks in Standard for a while, and Pro Tour *Theros*gave him no reason to change.*
@@ -141,7 +141,7 @@ Chapin chose the Far & Away, not willing to lose his [Desecration Demon](https
 
 Sphinx's Revelation was at one point considered the best card in Standard, and it utterly defined the format for over a year. Since the printing of *Dragon's Maze*, however, it has seen a downswing in its popularity, as the set contained many cards that are capable of fighting unfairly against the once-mighty Revelation, cards like the Sin Collectors in Chapin's deck. Still, if this second game proved anything, it's that Revelation is still capable of changing the fortunes of players in an instant, extending the game and drawing into valuable answers, as happened for Calcano. Without those Revelations, there was no Game 3.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r13_chapin.jpg)
+![](https://i.ormos.uk/a3/03/a303e2b5fa73c34e5519c2a85326f2214e2671fc48980789a7a591c4093979c5.jpg)
 
   
 *Chapin's Orzhov deck is packed with plenty of disruption and some powerful mid-game threats such asObzedat, Ghost Council.*

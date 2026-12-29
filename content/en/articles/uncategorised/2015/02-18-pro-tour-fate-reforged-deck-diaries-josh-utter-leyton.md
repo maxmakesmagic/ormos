@@ -69,7 +69,7 @@ render_recovery:
 ---
 *Among the candidates selected for the Pro Tour* Fate Reforged *Deck Diaries was twenty-fifth-ranked Josh Utter-Leyton. He and the rest of the ChannelFireball team started down a similar route as that of eighth-ranked Ari Lax. However, the results were far from the same. Take a look at Utter-Leyton's process from the Banned & Restricted List announcement to the day before the Pro Tour below!*
 
-![](http://media.wizards.com/2015/images/daily/ptfrf_wrapter.png)
+![](https://i.ormos.uk/2f/9b/2f9bbcb0eb07cbad6e5a1658a3f6949fc51876ad8da09377061452af4ac25b19.png)
 
 *Twenty-fifth-ranked Josh Utter-Leyton*
 

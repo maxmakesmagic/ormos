@@ -91,7 +91,7 @@ render_recovery:
 ---
 This weekend marks the first of a series of events over the next five weeks that make up the bulk of the second quarter of the 2011 Pro Tour season. The festivities will kick off with [Grand Prix Prague](https://web.archive.org/web/20110520000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/prague11) and the *New Phyrexia*–infused Limited format. The first thing the coverage team will do once the Sealed product is handed out is to see where Martin Juza is sitting to get his take on building a Sealed Deck in the new format. Talking to Juza is something every **Magic** player can appreciate—a two-for-one. Not only is he the most high-profile **Magic** player from the Czech Republic, but he is widely considered to be one of the game's elite Limited players.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_martin1.jpg)  
+![](https://i.ormos.uk/dd/58/dd5808010467678d12c24064775132e2e6ae378cfb9dc5015d8bc8efb851f0a9.jpg)
 
 Juza has become one the game's most recognizable faces, but despite his playing on and off the Pro Tour since 2003, the **Magic-**playing world only started to take notice of him when he finally broke through into the Top 8 of [Pro Tour Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion) with Elves. For players a little closer to home, his skill was evident on the European Grand Prix circuit and during his domination of the Czech National Championships.
 
@@ -101,7 +101,7 @@ Joining Juza in a debut on the Sunday stage at Pro Tour Top 8 in Berlin was Mate
 
 "I was wandering the top tables and I saw a young Czech kid I have never seen before there," recalled Zatlkaj. "I followed **Magic** a lot at that time and I was thinking it must have been a one-time fluke if I had no info on him. But I was actually surprised how decent he seemed to be playing. Since then, he's only been on the rise."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_tooth.jpg)  
+![](https://i.ormos.uk/fb/85/fb850a757cd653da0bc63310d71516ea841a72d08b741d0a5cb3a74e06db2b34.jpg)
 
 Juza finished that long-ago Grand Prix in 12th place, but there is nary a mention of him in the [coverage](https://web.archive.org/web/20110520000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbru04/welcome) save for the [Tooth and Nail](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck list he played in that Standard tournament.
 
@@ -177,7 +177,7 @@ It was not until the 2008 season and his amazing Day One run at [Pro Tour Kuala 
 
 "My Pro Tour finishes were 10th, 19th, 6th, and 50th, and I was always in contention for Top 8 in the last rounds," said Juza of his 2008 season in a previous interview. "People started to notice and I felt like my game was finally getting good enough to play at this level."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_martin2.jpg)  
+![](https://i.ormos.uk/38/e1/38e1d4a1c543f01f77491a4a285d97728200b8a763d859e6195ed761d2156f43.jpg)
 
 According to Pro Tour Statistician Rich Hagon, Juza's success on the Pro Tour was just a matter of the Czech player taking his game to the next level—a level where people are always on the lookout for a hot new player.
 
@@ -187,7 +187,7 @@ Like most people who follow such things, Japanese superstar Kenji Tsumura first 
 
 "I noticed him at PT Berlin when he made Top 8. Then I played some drafts against him and his deck was always good," said the six-time Pro Tour Top 8 competitor. "I realized that he was a great drafter like Rich Hoaen or Anton Jonsson. Some Pros might disagree but I'm sure he is the best drafter right now."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_martin3.jpg)  
+![](https://i.ormos.uk/9a/82/9a823124c279709006418bde86b29277d0ea92aeb21328ad030112aaf1c356ec.jpg)
 
 Patrick Chapin was sitting in the front row to watch Luis Scott-Vargas win Pro Tour Berlin, but he took notice of the rising Czech star. By the time the second Pro Tour of the following season had occurred, Juza had entered into the inner circles of the elite playtest groups.
 
@@ -201,7 +201,7 @@ Anyone who was lagging behind the Juza bandwagon caught up to it by the time he 
 
 "Martin made an impression on me with his remarkable success in Limited GPs over the summer of 2009, when I'd just gotten back on the Pro Tour," said Kibler, who would end up winning in Austin, where both he and Juza made the Top 8. "I wasn't surprised to see him alongside me at the top tables in Austin—if anything, it was more surprising that I was there!—and although we didn't play, I got the sense that he was a talented and thoughtful player just by watching his games."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_martin8.jpg)  
+![](https://i.ormos.uk/f8/1a/f81a4d43253c5811dd3d9831631a9cf4faf8a6422b9fcf1f4550c812dd5a2218.jpg)
 
 Since breaking out in 2008 Juza has been in the Player of the Year mix every season with 48 points in '08, 64 points in '09, and 52 points last season. With the 19 points he has picked up this season that means the bulk of his 208 career Pro Points have come over the last four seasons, with just a little over two dozen coming from 2003 through 2007. I asked Juza's contemporaries about the qualities that have enabled him to become one of the game's dominant players. Patrick Chapin compared him to one of the game's all-time greats.
 
@@ -215,7 +215,7 @@ Something that came up time and time again when talking about what makes Juza so
 
 "Martin is a very thoughtful and deliberate player, which can pay enormous dividends in Limited formats. A lot of players will just run out their best threats, or use their removal at the first opportunity to get good value, but Martin will spend an entire game maneuvering for the best opportunity to play his cards," Kibler explained. "I was watching his game for Top 8 at [GP Portland](/en/events/2010/gppor10/juza-reigns-in-northwest) along with Ben Stark, and Ben and I were whispering to each other how we would have made different plays each turn, but Martin's extremely cautious play went on to see him win that game and then the entire tournament."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_martin4.jpg)  
+![](https://i.ormos.uk/6b/61/6b619de2e8ae20e9dd010d28a54792fab6009cb43e2233e234c23adace663776.jpg)
 
 Ben Stark, who is one of the players jockeying with Juza for the Player of the Year lead, cited a combination of patience and persistence with his rival's rapid ascension to the 200 point club.
 
@@ -237,7 +237,7 @@ While everyone I spoke to agreed that Juza was hands-down among the best Limited
 
 Chapin found the news of Juza moving toward best deck technology to be bittersweet but necessary.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_martin5.jpg)  
+![](https://i.ormos.uk/34/b7/34b7c7b909980f799ce644a90727efc24693f14d27a2d70f75af660fd351bc09.jpg)
 
 "I love a rogue deck more than most, but even I have been trying to get Juza to play less crazy decks sometimes," admitted the long-time advocate of deck innovation. "He loses a little of his advantage in creativity, but he is such a strong player, it will probably be a net positive, especially when he gets comfortable enough to find the balance between 'best decks' and 'rogue decks.'"
 
@@ -255,7 +255,7 @@ As much as players wanted to talk about the skills of Martin Juza there were sto
 
 "But why?! Don't you want to Level 8 or win Player of the Year?""
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_martin6.jpg)  
+![](https://i.ormos.uk/24/fa/24faa9dfb66c2a20a3f33b9c3aa019f10c07fd5be3244ac0249819b33339db68.jpg)
 
 The other story comes from another Player of the Year who was struck by Juza's generosity during a rough time in Japan. Kenji Tsumura explained that after the tragic earthquake that rocked his country, many players offered their sympathy and checked to see if he and other players they knew were okay. The outpouring of concern was something that he and the rest of the Japanese **Magic** community were grateful for, but Juza went a step beyond, urging Japanese players to come stay with him in the Czech Republic until it was determined that it was safe to be in Japan.
 
@@ -267,8 +267,8 @@ Martin Juza will become eligible for the Pro Tour Hall of Fame in 2013—ten yea
 
 On the other side of the ballot you have the selection committee, which is made up of the likes of judges, tournament officials, and my webcast boothmate Rich Hagon, who also made some lofty Hall of Fame comparisons.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_martin7.jpg)  
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw143_prague.jpg)](https://web.archive.org/web/20110520000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/prague11)
+![](https://i.ormos.uk/e2/09/e2092b45eae52675d9bbecd4d34df5e868a828bb65132474deea808d2fba0e90.jpg)\
+[![](https://i.ormos.uk/c2/cc/c2ccff3dff18f37d9eb3298277452ecd0cfaa6ec31fd94112fc7448996dbe9bb.jpg)](https://web.archive.org/web/20110520000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/prague11)
 
 "He has a lot in common with Frank Karsten," said Hagon before rattling off a litany of Hall of Famers. "Unbelievable consistency puts him into a position where, if things go right, he's in the Top 8. If things go wrong, he's Top 32. Probably only Jon Finkel, Kai Budde, Raphael Levy, Frank Karsten, and Gary Wise have that level of consistency."
 

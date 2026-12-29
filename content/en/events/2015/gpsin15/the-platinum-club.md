@@ -82,7 +82,7 @@ Part of me knew I should probably tell Chung that Yasooka had fallen to 6-1, but
 
 "Not yet Jason, no. I have no idea how to pronounce it, anyway."
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D1_Platinum-Club.jpg)  
+![](https://i.ormos.uk/78/0e/780e111c36841ea40dec588cf248818c7081eb175edbb8524364dc7ed9d60365.jpg)\
 *Looking to join the Platinum Club: Jason Chung, Reid Duke, Alexander Hayne, William Jensen, and Martin Jůza.* 
 
 Martin Jůza had further to go, with 39 points to his name. "I'm off to Grand Prix Lille after this, but that's it. I don't know anything about Legacy, but my friends assure me they have a good deck for me."

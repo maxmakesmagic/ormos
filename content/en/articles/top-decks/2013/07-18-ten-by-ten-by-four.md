@@ -116,7 +116,7 @@ As I said last week, this will be the final edition of Top Decks. If we had gone
 
 /mic drop
 
-![](http://media.wizards.com/images/magic/daily/td/td256_micdrop.jpg) 
+![](https://i.ormos.uk/d1/6a/d16a7ec1083909f38f8b074ab3b14b36bb1207f05d73dbfb129071a302104286.jpg)
 
   
 
@@ -136,7 +136,7 @@ Anyway, this sorta goodbye will be a retrospective of ten big things you could h
 
 2. Quick quiz... Top 8; seven Goblins decks and one Psychatog. What archetype is likely to win the tournament? The answer might surprise you. [Dan Paskins's Worst Nightmare](/en/articles/swimmingwithsharks/2005/03-24-dan-paskinss-worst-nightmare). 
 
-![](http://media.wizards.com/images/magic/daily/td/td256_psychatog.jpg) 
+![](https://i.ormos.uk/83/5e/835e3f14ec2b6114497b86d9e1d9731f3adbc208996cb770933abc8a6116208b.jpg)
 
   
 
@@ -220,7 +220,7 @@ You may have noticed, but I love thinking about **Magic** as much as I love play
 
 Speaking of which, "How to Think About **Magic**" is the most explicit "thinking" article I did working on Top Decks—also a lot of fun to both read and write. If there is a \*\*\*\*\* article on this page, I think "How to Think About **Magic**" is one. "You Asked Because I Asked" may have been the most fun to write, but "How to Think About **Magic**" is my pick for the actual best by me of the last nine years. 
 
-![](http://media.wizards.com/images/magic/daily/td/td256_thinkaboutmagic.jpg) 
+![](https://i.ormos.uk/20/2f/202ff84ae47965377925885e7ede9b8a3bf4baa794527744d7592b30233724a4.jpg)
 
   
 
@@ -291,7 +291,7 @@ P.P.S. Don't send 'em to me or anything. New column name ideas to my editor-in-c
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

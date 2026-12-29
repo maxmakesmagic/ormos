@@ -76,7 +76,7 @@ render_recovery:
 ---
 Whether you rocked it at a Prerelease last weekend or you're looking forward to finally getting your hands on it, *Khans of Tarkir* is upon us in all its glory. 
 
-![](http://media.wizards.com/2014/images/daily/cardart_DragonThroneofTarkir.jpg)
+![](https://i.ormos.uk/a6/31/a6315d50da2c4d91e57bb33db8a2cd8e7c92912b1cd335fae3141804bf38ad86.jpg)
 
 [Dragon Throne of Tarkir](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Throne+of+Tarkir) | Art by [Daarken](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Daarken%22]) 
 
@@ -250,7 +250,7 @@ Do you like free stuff? With the right attention to detail and deck construction
 
 I mean, who doesn't want to play with [Caribou Range](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caribou+Range)? 
 
-![](http://media.wizards.com/2014/images/daily/ct20140925_howlcaribou.jpg)
+![](https://i.ormos.uk/f0/87/f0874413fc32b1cfa640366835f1c6150465c45473497bc89fdd9b1942d3a6fa.jpg)
 
   
 

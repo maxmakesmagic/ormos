@@ -209,7 +209,7 @@ And I want you to see exactly how it happens. Let's crack open what's trapped in
 
 While the humans of Innistrad probably feel the return of Avacyn is a genuine miracle, the Helvault's inner workings aren't so mysterious.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf189_name2.jpg) 
+![](https://i.ormos.uk/48/eb/48eb0cbfb6a93a8ae83f075cea4457b10ee0ed717dbc9c249fc812c2059c7e61.jpg)
 
   
 
@@ -257,7 +257,7 @@ Momentary Blink comes with a flashback cost in blue, which reminded me that ther
 *   Evacuation
 *   Whitemane Lion
 
-![](http://media.wizards.com/images/magic/daily/sf/sf189_gra.jpg) 
+![](https://i.ormos.uk/85/81/8581b0b275d6eebbcb37b839429f95b2e277028f81a6fc034f0c47f5f26d9df4.jpg)
 
 Grand Arbiter Augustin IV | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22gabor%22]+[%22zoltan%22])
 
@@ -286,7 +286,7 @@ All of these options provide something upon entering the battlefield, and many o
 *   Fiend Hunter and Phyrexian Ingester combine well with straight recycling, but are particularly brutal if we use a flicker effect while their ETB trigger is still on the stack! (The target doesn't come back at all!)
 *   Having all the Clone guys seems smart. Need to copy something else? We're already packing ways to do that!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf189_phy.jpg) 
+![](https://i.ormos.uk/d3/ca/d3ca07b1f6583024eef464c0415b6ed1c3f626b166be70f06a7232392dbf412e.jpg)
 
  Phyrexian Ingester | Art by [Chris Rahn](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chris+rahn%22])
 
@@ -326,7 +326,7 @@ No introductions are needed for these. They all do their jobs well, and are amon
 
 In my excitement, I left my options uncapped. This doesn't work for Commander: the ninety-nine card requirement isn't a suggestion or minimum. So how do I trim the excess? I have a few simple ideas to help me:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf189_gil.jpg) 
+![](https://i.ormos.uk/c1/0f/c10f0d492022fbc5a79ad41f10169719eb67e5de0f5323eb2e2e7bcffa255e22.jpg)
 
 Gilded Drake | Art by [Bob Eggleton](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22bob+eggleton%22])
 

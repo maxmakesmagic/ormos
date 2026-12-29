@@ -61,7 +61,7 @@ archive_source:
   sha256: 3d8d2b9c4f36a7414766f32937d295751f5074632dace37cf3a1e3796447642a
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/GDS3_Siegel-Stechler.png)
+![](https://i.ormos.uk/ce/15/ce15c575bcbb91e5f941dfbb2bd3bb46cdc25f584eff1f652fac7e6af68c5cfa.png)
 
 ## Trial 2
 
@@ -71,23 +71,23 @@ Scored 75/75
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800515_Fleischer.png)
+![](https://i.ormos.uk/b9/2f/b92f00e2f5d2db62f538db49c9064a6fa261bdb439f416b219c13cc3ba5197bf.png)
 
 Guest judge Ethan Fleischer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -277,23 +277,23 @@ You were very middle-of-the-pack for me. You neither excelled nor failed at any 
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800517_Janson.png)
+![](https://i.ormos.uk/8a/50/8a50e56d4f041b8157244a457b9f2a0d95728c72f796020cefa51c5760f78164.png)
 
 Guest judge Alexis Janson
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -465,23 +465,23 @@ Ryan, you made it through to the next challenge—barely. Your back is up agains
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800522_Forsythe.png)
+![](https://i.ormos.uk/e0/b6/e0b6d488d5b0318a06f43fa3824d616043ea5e2fb5b747cd946d941d0ea21175.png)
 
 Guest judge Aaron Forsythe
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -672,23 +672,23 @@ Ryan, the trick now is to figure out what you did this week and replicate it for
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800523_Robins.png)
+![](https://i.ormos.uk/9b/a7/9ba7e5fa1a8ce50065d59a8ad01ded844159f887df1fb0d2045d042ea7314ef2.png)
 
 Guest judge Jules Robins
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -873,23 +873,23 @@ Ryan, the judges picked you as the winner for this challenge. I'm not sure where
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800528_Helland.png)
+![](https://i.ormos.uk/a6/36/a636862046d712aca83d30534e3c0c0c4e16a8f91b0f7417a75547cce7446e55.png)
 
 Guest judge Jenna Helland
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -909,7 +909,7 @@ Some individual card notes:
 
 **Augmented Strike** (uncommon)  
  1W  
-![Hammer](https://media.wizards.com/2018/images/daily/B_Hammer.jpg)  
+![Hammer](https://i.ormos.uk/d9/45/d945151ac643b23242a9e39b02ed73ed5af4637d5fcb72b5fcda0c611d7d4c1d.jpg)\
  Instant  
  Creatures you control get +1/+1 until end of turn. Equipped creatures you control get an additional +1/+1 and gain lifelink until end of turn.
 
@@ -927,7 +927,7 @@ This design is a good match to the art. I like the tie between the hammer in the
 
 **Temple Guardian** (rare)  
  WW  
-![Stairs](https://media.wizards.com/2018/images/daily/K_Stairs.jpg)  
+![Stairs](https://i.ormos.uk/9d/e4/9de4f2489ff6be0cfd902fe665650fb1c93b9465b36df262f190b33745f17563.jpg)\
  Creature — Beast  
  2/2  
  Players can't pay additional or alternative costs when casting spells.  
@@ -947,7 +947,7 @@ The match to the art is a bit of a strain for me. I don't buy the Beast as a 2/2
 
 **Muck River Soothsayer** (common)  
  3U  
-![Snakes](https://media.wizards.com/2018/images/daily/A_Snakes.jpg)  
+![Snakes](https://i.ormos.uk/b2/7f/b27fd81d749029ea2d5c70354e1d82b75d94ba5d3fa7524a1bebbe54c810e13f.jpg)\
  Creature — Merfolk Shaman  
  2/4  
  When Muck River Soothsayer enters the battlefield, you may exile a creature card from your graveyard. If you do, draw a card.  
@@ -965,7 +965,7 @@ The art match is fine. As Erik pointed out, the ability is black or green, not b
 
 **Stolen Future** (mythic rare)  
  5UUU  
-![Elf](https://media.wizards.com/2018/images/daily/C_Elf.jpg)  
+![Elf](https://i.ormos.uk/b0/0b/b00b78d1480a9bc5b79d237b36c4aeb7a779ff3b77c714b89e60f7e4ae734507.jpg)\
  Enchantment  
  When Stolen Future enters the battlefield, exile the bottom half of target opponent's library, rounded down, in a face down pile.  
  Play with the top card of the pile revealed.  
@@ -986,7 +986,7 @@ The art is a total miss for me. The art neither shows the spell getting cast (th
 
 **Psychosis Weaver** (common)  
  2B  
-![Wisps](https://media.wizards.com/2018/images/daily/L_Wisps.jpg)  
+![Wisps](https://i.ormos.uk/55/1b/551b4df660ddd74b26063342b373dcb99e4868436a84e9ca65a06fa38fa7121b.jpg)\
  Creature — Human Wizard  
  3/1  
  3BB, T, Sacrifice Psychosis Weaver: Target green or white creature deals damage equal to its power to its controller.
@@ -1003,7 +1003,7 @@ I find the mechanic a bit of a disconnect from the art. I can believe the caster
 
 **Hollow Demon** (mythic rare)  
  5BB  
-![Huge](https://media.wizards.com/2018/images/daily/F_Huge.jpg)  
+![Huge](https://i.ormos.uk/45/30/4530381ffe0380432ad916a00d05c4c4156961dbfc4481e3f310c66ba1b737fa.jpg)\
  Creature — Demon  
  7/7  
  Flying  
@@ -1022,7 +1022,7 @@ The art is a great match to the mechanic and the mechanic is a good match for th
 
 **Wormtongue Hellion** (uncommon)  
  4RR  
-![Teeth](https://media.wizards.com/2018/images/daily/D_Teeth.jpg)  
+![Teeth](https://i.ormos.uk/37/0a/370a0ab1db01a66a4c2c67a927356f10516ba3ed58875df72c9bbb9b54a45fbc.jpg)\
  Creature — Hellion  
  6/6  
  Reach  
@@ -1041,7 +1041,7 @@ The art is a good match. The mechanic seems okay, but not particularly enthralli
 
 **Bombardment** (rare)  
  R  
-![Ship](https://media.wizards.com/2018/images/daily/I_Ship.jpg)  
+![Ship](https://i.ormos.uk/25/4f/254f00afb2ffee1bc5dd4de6ebddafb4ef9f8c2bd7a0518ef43848aceee98801.jpg)\
  Sorcery  
  Until end of turn, cards you own that aren't on the battlefield lose all card types, costs, names, and abilities and become red sorceries that cost R named Missile with "This deals 2 damage to any target."
 
@@ -1059,7 +1059,7 @@ The art match seems good. I'm not sure this is a good Johnny/Jenny spell. A good
 
 **Moxie** (common)  
  1G  
-![Leap](https://media.wizards.com/2018/images/daily/G_Leap.jpg)  
+![Leap](https://i.ormos.uk/bc/0e/bc0e9bcff3012f8c561a73d1fab651cf980077d743bcf4f993085b4d8507d829.jpg)\
  Instant  
  Put a +1/+1 counter on target creature. It gets +2/+2 until end of turn.  
 *Ghrall woke up feeling like he was ready to take on anything.*
@@ -1076,7 +1076,7 @@ The art is a good match and the design is simple but interesting, a Giant Growth
 
 **Blessing of Fertility** (uncommon)  
  G  
-![Mask](https://media.wizards.com/2018/images/daily/J_Mask.jpg)  
+![Mask](https://i.ormos.uk/b1/e0/b1e0e6a5c7d63021e6727c3d22c7eb2165e9c51532d3a4f1f82caaa6d89eb010.jpg)\
  Enchantment — Aura  
  Enchant creature or land  
  Enchanted permanent has "T: Add one mana of any color."  

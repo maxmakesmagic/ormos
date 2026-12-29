@@ -69,7 +69,7 @@ Is it a coincidence that our hottest promos come during some of the coldest mont
 
 ![](http://media.wizards.com/2015/images/daily/c4rd_09b1vGHdZs.png)
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_pAtmwPHvaG.jpg)
+![](https://i.ormos.uk/74/1e/741efc2c43d3773517ebdb13871ea95a5b502de1bd7fa5d46c67a31733bbf793.jpg)
 
 [Roast](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast) Promo | Art by [Zoltan Boros](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Zoltan+Boros%22%5D)
 
@@ -79,7 +79,7 @@ For many, December is a highly anticipated month full of holidays, presents, the
 
 ![](http://media.wizards.com/2015/images/daily/uzwNQRWP2V.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_OTRZfmm0Lz.jpg)
+![](https://i.ormos.uk/98/52/985255733f1fde31f223f98cc1311d94fe535aeb474c36ac8ea22fd1f703e12e.jpg)
 
 [Anticipate](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate) Promo | Art by [Volkan Baga](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Volkan+Baga%22%5D)
 
@@ -89,6 +89,6 @@ It's a new year, which means it's time for a journey to find yourself...and mayb
 
 ![](https://i.ormos.uk/71/69/7169017fead03d4a040e60d5d4031aeffbe6db5181981bc4f17cab539260e7fd.png)
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_DpA9wFU4aU.jpg)
+![](https://i.ormos.uk/ff/50/ff50d99a166a5b91624c15700e653af6b88d7cbe792cad4174faefdb77ceb391.jpg)
 
 [Nissa's Pilgrimage](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage) Promo | Art by [Christine Choi](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Christine+Choi%22%5D)

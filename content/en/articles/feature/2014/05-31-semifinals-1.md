@@ -77,7 +77,7 @@ Bulnes: White-Blue Heroic
  Farnung: Black-White Control  
  Berrios: Green-Red Ramp 
 
-![](http://media.wizards.com/events/2014/gpsao14/Semis_Table2.jpg)
+![](https://i.ormos.uk/c0/50/c0509c6eefed7fd3ac1269cc5e867cf4230fb6a2ed82b6f98f8f1d4f69ab4288.jpg)
 
   
 
@@ -89,7 +89,7 @@ Game one started out strangely, as the only offense on either side of the table 
 
 Still, Vieira fought to stay in the game. His Harpy tokens gave him time to build up a force of [Erebos's Emissary](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary) and a 5/5 [Squelching Leeches](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squelching+Leeches). These he gave a [Grisly Transformation](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grisly+Transformation) to start pressuring Berrios. Berrios summoned [Arbor Colossus](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus) and then went for a big play with a bestowed [Noble Quarry](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Quarry), but Vieira stopped it with a timely [Retraction Helix](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix). Then he untapped and dropped [Sudden Storm](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Storm) on Berrios's only two blockers, and before he knew what was happening Berrios had taken lethal! 
 
-![](http://media.wizards.com/events/2014/gpsao14/Semis_Berrios.jpg)
+![](https://i.ormos.uk/4a/1c/4a1c8a76b99a67d6d7b21736b2938c4696db5542aeb4ba0bde0a77d8e9654017.jpg)
 
   
 
@@ -101,7 +101,7 @@ Choji/Brandt/Vieira 1 - Bulnes/Berrios/Farnung 0
 
 Brandt accelerated into an early [Centaur Battlemaster](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Battlemaster) with [Font of Fertility](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Font+of+Fertility) and was soon attacking past Farnung's lowly [Scholar of Athreos](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scholar+of+Athreos). Farnung dug with [Read the Bones](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones) but couldn't find a solution to the monster creatures knocking on his door. Brandt added a pair of [Golden Hind](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind)s and a [Snake of the Golden Grove](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+of+the+Golden+Grove), and a turn later the first game was over. 
 
-![](http://media.wizards.com/events/2014/gpsao14/Semis_Farnung.jpg)
+![](https://i.ormos.uk/65/ef/65ef743d0a7b014d68056f53c6106a8701271c6c76b36a287ebfaf693fec1bf0.jpg)
 
   
 
@@ -115,7 +115,7 @@ Choji had mulliganed in the first game, but busted out a strong opening of [Favo
 
 They shuffled quickly and headed to game two. The pace of this one seemed to favor Bunles. The only early pressure was a lone [Impetuous Sunchaser](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impetuous+Sunchaser), and as soon as that put on a dragon Mantle it was removed with [Excoriate](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Excoriate). The troublesome [Akroan Line Breaker](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Line+Breaker) fell to [Dissolve](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve). The board stabilized with just [Ill-Tempered Cyclops](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Cyclops) and 0/4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lagonna-Band+Trailblazer) for Choji, and Bunles sitting behind [Sigiled Starfish](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish) and [Breaching Hippocamp](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breaching+Hippocamp), pecking overhead with [Eagle of the Watch](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eagle+of+the+Watch). 
 
-![](http://media.wizards.com/events/2014/gpsao14/Semis_Choji.jpg)
+![](https://i.ormos.uk/3a/3e/3a3e80fa0a8c7daed84ceb7ea2f886637ab2be2acd53a40a54117a7f46bcdbef.jpg)
 
   
 

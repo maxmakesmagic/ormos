@@ -83,13 +83,13 @@ render_recovery:
 ---
 This is one of the longest weeks of the year. I just want the Pro Tour *Avacyn Restored* to get here already and I don't want to have to wait seven more days to go on the air. There is a brand new draft format to explore, the *Innistrad* Block Constructed format gets a 244-card infusion, and—of course—the best and the brightest players will be gathered in Barcelona, Spain, to put all those cards through their paces. It will be a full seven days from the time this article goes live until we can see what those players will do with those cards, and until then, we are left to our own devices...
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw193_logo.jpg)
+![](https://i.ormos.uk/32/33/32334a3ac000efadace7c20e4c63d17a956968ed5d4c4254d1e11fadec8a5652.jpg)
 
 *Pro Tour* Avacyn Restored*[May 11 – 13, 2012](https://web.archive.org/web/20120504000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12)*
 
 ...or to the devices of Facebook. The [Fantasy Pro Tour is back](/en/articles/arcana/2012/05-03-fantasy-pro-tour-avacyn-restored) for a second go-round and you can make your educated guesses about which cards from the *Innistrad* block will have the most success in the Constructed rounds at Pro Tour *Avacyn Restored*. There are going to be ten rounds of *Innistrad* Block Constructed to play before the cut to the Top 8, and if you can figure out which cards are going to appear most frequently in the top decks—those with at least 18 points in the first ten rounds—you could appear on the leaderboard of the Top 100 players in the contest. You can also see how you do against your group of **Magic**-playing friends.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw193_screen2.jpg)  
+![](https://i.ormos.uk/8b/b7/8bb7018fd80da98c27f80bbd806a209d7efb38937efbd504e838650df40e866b.jpg)
 
 Let's cruise through the different categories and look at some of the new cards vying for spots on your fantasy roster—of course, cards from *Innistrad* and *Dark Ascension* are perfectly viable.
 
@@ -139,4 +139,4 @@ The final card slot comes down to a heated mana-fixing battle between [Evolving 
 
 Like I said, it is a loooong week as we wait for the event itself to get here and see which cards rise to the top and which ones get dusty at the dealer's tables. Don't forget to tune in all weekend long to the live coverage as we see which decks dominate the format and which players—the tiebreaker in the Fantasy Pro Tour standings—are playing them.
 
-[![](http://media.wizards.com/images/magic/daily/arcana/964_FantasyPTAVR_CTA_Static.jpg)](http://apps.facebook.com/magicfantasyprotour/)
+[![](https://i.ormos.uk/e7/bc/e7bc0032aa0843893b25f336de61b2f3075e929a511d5452173c1221401a561a.jpg)](http://apps.facebook.com/magicfantasyprotour/)

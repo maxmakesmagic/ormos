@@ -118,7 +118,7 @@ Not just the top pros had banner years. Simone Aiken's [Play It Forward initiati
 
 So Aiken's Play It Forward campaign looked to flip the script. At [Grand Prix Denver one year ago](/en/events/2016/gpden16/simone-aiken-pays-it-forward), she tried to entice anyone she could to compete, hoping to increase the odds one well-qualified woman could convert that great finish into a Pro Tour invite. She offered a bounty with a big prize for the top-finishing woman. It seemed like a great way get the "left-handed" a few more troops.
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_Simone-Aiken.jpg)
+![](https://i.ormos.uk/48/cd/48cd473c7c7857a5685d175c5b05d25a1c111edcec2394db7e9ffe71863ccba5.jpg)
 
 But we all know about the best laid plans of mice and women..., and the attendance in Denver was disappointing. But when a plan doesn't work, just change the plan. Quickly Aiken realized that Play It Forward was gaining traction online, despite the in-person first showing. The more women she talked to, the more she discovered that travel and schedule was just a bit tougher for them. She would have to make some changes if her campaign were to flourish.
 
@@ -126,7 +126,7 @@ But we all know about the best laid plans of mice and women..., and the attendan
 
 "So I was thinking, how do I find them? I know they exist, even though other people don't seem to know that, but I do." She began making individual playmats for every Grand Prix that would be awarded to the top-finishing woman at each event. Immediately, women from all over began coming up to her at tournaments saying, "That playmat's mine."
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_Playmat-it-Forward.jpg)
+![](https://i.ormos.uk/d1/e1/d1e1f029c3f3f1ca327bb8d53d61e7bdc24d43755749da92ab6aa474d63486be.jpg)
 
 "There's a lot of negative stress placed on women specifically and other underrepresented *Magic*-playing groups," Aiken said. "There's impostor stress, stereotyping stress, and confirmation bias ... basically, when you're worried about what other people are thinking, you're not playing your best." Aiken worried that all the well-intentioned aims at women in *Magic* were hurting rather than helping.
 
@@ -140,7 +140,7 @@ Aiken looked to help all these problems by getting more competitive-minded women
 
 All those women realized that there were other women better than them. "We're no longer trying to beat the guy across from us, now we're trying to beat the woman over there," and in Aiken's mind, that will lead to increased positive results.
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_Simone-Aiken-2.jpg)
+![](https://i.ormos.uk/a0/56/a05646fabe9a6a002d8c7af616d47f23d8254760a1843c8617e480e776176cbf.jpg)
 
 Aiken caveated, "There's a tremendous amount of internalized sexism in the fact that we are more comfortable playing with each other, I know that. But it works. It allows us to relax, and it allows us to play at our best." And that is after all, her aim.
 
@@ -162,7 +162,7 @@ Only four players out of the 1,135 were able to navigate the waters perfectly an
 
 *David Schnayer*
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_-David-Schnayer.jpg)
+![](https://i.ormos.uk/ed/b2/edb21b06a2c77a0aed845b97f34b97ca4045bde036e81258c7b9b496bf28075a.jpg)
 
 David Schnayer hails form Montreal, Canada, a good six-hour's drive away. He travels to Grand Prix whenever he can, but caveated, "Personally, I don't want to get on a plane to go to a Grand Prix—it's just a feel-bad for me."
 
@@ -172,7 +172,7 @@ He's really looking to qualify again. "I had a great experience, and I just want
 
 *Eric Severson*
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_Severson.jpg)
+![](https://i.ormos.uk/ef/63/ef635741a8c234c4d928d474146d8917bb9a144eb930052a90a5b782eef19bea.jpg)
 
 Team Massdrop West's Eric Severson has been going through a transition in his *Magic* career. He's been attending fewer Grand Prix, and was looking to go to fewer still next year. "I've been really getting ready for real life—I'm getting married next summer, grad school's finishing up," but something's keeping a hook in him. "I just keep doing well enough," he explained.
 
@@ -182,7 +182,7 @@ Last time he was here, he finished 9-0, but then went 0-6 on the second day. So 
 
 *Malcolm Kim*
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_-Malcolm-Kim.jpg)
+![](https://i.ormos.uk/06/6b/066b8e94b95970f01d9111f74a247fc036275aa91f4ba6de60885b3b213c8707.jpg)
 
 Hailing from Brooklyn, by way of San Francisco and Buffalo, Malcolm Kim is the only undefeated player with zero byes—he had to defeat the other zero-bye'd 8-0 Alex Hauser in the last round to do it.
 
@@ -192,11 +192,11 @@ When Kim's not slinging spells, he's lawyering it up in New York, which I hear c
 
 *(16) Mike Sigrist*
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_Sigrist.jpg)
+![](https://i.ormos.uk/4e/04/4e046c4b1f3e617fa61dbe4f34c1b9f849ce18b7722536ebbde161453ac89d9b.jpg)
 
 This photo of sixteenth-ranked Mike Sigrist is clearly incomplete. He did not get to his perfect record without ...
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_Heather-and-Mike.jpg)
+![](https://i.ormos.uk/55/31/55315b57af268bfa186677d6ddd191c9e7d9251141430dae6fd74ba8d141567e.jpg)
 
 ...his wife Heather—the couple is currently celebrating their sixth anniversary! Now, though she might not help directly in matches (at least, I sure hope she doesn't), Sigrist has lost a total of three matches when she was in the room, ever. This weekend is no exception.
 
@@ -204,6 +204,6 @@ In fact, Heather was also attending when Sigrist 9-0ed in this building in 2016 
 
 In 2016 Sigrist converted his 9-0 first day to a Top 8, and he's hoping to do the same here.
 
-![](https://media.wizards.com/2017/events/gpnj17-2/gpnj17_9-0-Group.jpg)
+![](https://i.ormos.uk/89/e2/89e231fbbbf986586d7ba2af9f36e668fbb381132b854d0c9f0215e3f920671f.jpg)
 
 Those are the players to beat tomorrow! We'll see if anyone is up to the task.

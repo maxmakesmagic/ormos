@@ -79,7 +79,7 @@ render_recovery:
   - Elder Dragon
   occurrences: 2
 ---
-![Michael Robles Dossier](http://media.wizards.com/images/magic/daily/arcana/671_dossier.jpg "Michael Robles Dossier")
+![Michael Robles Dossier](https://i.ormos.uk/6c/da/6cdad162489e94b94194cf8557d506c548ad4307eb7b3afad33593cb881f3d8e.jpg "Michael Robles Dossier")
 
 **Name:** Michael Robles
 

@@ -164,7 +164,7 @@ If the Golgari ever recorded a thrash metal album, I would be beside myself. As 
 
 So it makes perfect sense that Death's Presence is tinged with a bit of Golgari flavor. But whether you are battling on Ravnica or not, this enchantment can definitely tip the scales in your favor. It bears many of the hallmarks of a classic Johnny card: it hinges upon a death trigger that happily recognizes the death of tokens as well, and it is costed at a slightly expensive level to prevent shenanigans from blasting off too early in the game. Of course, there are ways around everything. But Death's Presence is a welcome piece of my revolving combo card complex, and I'd like to show off some of the many deck skeletons that incorporate it.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl211_whr9skb41q.jpg) 
+![](https://i.ormos.uk/a7/1c/a71c2ad9f7994851fc7d6d6f9f9d4c5085499dfb8ac68e3f19c1d162f0f76583.jpg)
 
 Death's Presence | Art by [Ryan Barger](https://web.archive.org/web/20120903000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22ryan%20barger%22])
 

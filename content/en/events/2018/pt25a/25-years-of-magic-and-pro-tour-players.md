@@ -60,14 +60,14 @@ I found seven-time Pro Tour winner Kai Budde on the tournament floor and we shar
 
 "I never really quit!" he protested. "It was just that I ended up in a job where I had to work weekends. I like being here with everyone, but when I have to take a week's worth of vacation and then have to spend 40 hours of that on a plane, it gets quite difficult."
 
-![](http://media.wizards.com/2018/events/pt25a/01_25years_BuddeMerkelCasadei.jpg)  
+![](https://i.ormos.uk/bf/89/bf895c17a63c53aeea94a8f7ed4622968b33af9dc7c6de089c0eb3042bb55f55.jpg)\
 *Kai Budde with his teammates Jan-Moritz Merkel and Luca Casadei.*
 
 Events in Europe are definitely still tempting for Budde, but it turns out adult life can cause a shift in your priorities. Speaking of adult life, I had another long time *Magic* luminary I wanted to track down: The [Meddling Mage](https://web.archive.org/web/20180804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=26591) himself, Chris Pikula.
 
 Pikula was hugely influential in the early *Magic* community as an advocate for sportsmanship and fair play, and someone many of us looked up to. While he and I have chatted on twitter for years about our overlapping musical tastes, this was again our first time talking in person. I felt like I knew him well enough that I could ask about the elephant in the room, his dwindling chances at a Pro Tour Hall of Fame induction.
 
-![](http://media.wizards.com/2018/events/pt25a/02_25years_DarbyLockePikula.jpg)  
+![](https://i.ormos.uk/19/36/1936e79471213abf71717c00805adfc3ec78208f17802268bd7a976affa11f9f.jpg)\
 *Chris Pikula with his teammates Wyatt Darby and Steve Locke to the left, and fans to the back.*
 
 "I've made peace with the idea," he said. "There was a year where all I had to do to stay on the ballot was attend a Grand Prix or something and I just didn't do it, so I think it can't really happen now, so when I'm not trying to get one more finish to make my case for the Pro Tour Hall of Fame stronger, the answer to what keeps me coming back to the Pro Tour is the same as everyone else. It's to spend time with friends."
@@ -80,7 +80,7 @@ While Quinn Kiefer isn't technically the youngest person to ever play on the Pro
 
 "At first we thought my brother (Jack Kiefer) and I would be teaming together, but after his Top 4 finish at GP Pittsburgh he started getting offers from other teams, and it just made sense. If we were on the same team we'd probably just fight anyway," Quinn Kiefer admitted with a grin. "I think people underestimate me because of my age. They think I'm not capable of bluffing, that I wouldn't have the control over my emotions to be able to do that, so I take advantage of that."
 
-![](http://media.wizards.com/2018/events/pt25a/03_25years_DeJesusFreitasKieferEdel.jpg)  
+![](https://i.ormos.uk/5b/fc/5bfcd4b2b84048477f2fa51d18346a3d121857714b9123695dc622e8b1708db6.jpg)\
 *Quinn Kiefer surrounded by his teammates Marcos Paulo de Jesus Freitas and Willy Edel.*
 
 For some people, their first time at the Pro Tour comes after a fortunate finish at a Pro Tour Qualifier, but Kiefer's been grinding out a handful of PTQ near-misses in the last few months alone, so it was only a matter of time before he would be allowed to compete on the big stage.

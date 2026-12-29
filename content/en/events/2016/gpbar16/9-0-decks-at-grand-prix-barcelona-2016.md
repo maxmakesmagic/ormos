@@ -61,7 +61,7 @@ render_recovery:
 ---
 After nine grueling rounds of *Shadows over Innistrad* Sealed Deck, seven players took their spot at the top of the standings with pristine records of 9-0 still intact: Platinum pros Marcio Carvalho and William Jensen (pictured below), GP champions Damien Bouillot and Brian Braun-Duin, as well as Geoffrey Martinelle, Ferran Vila, and Francisco Rubio.
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_9-0s.jpg)
+![](https://i.ormos.uk/8a/9d/8a9d56d104176c2c292758a32384aac0b688ebf28c43d4f185f34139fd7bef64.jpg)
 
 Check out the lists of their decks and pools here. You can load them up on Magic Online too if you want to try building your own decks from this source material!
 

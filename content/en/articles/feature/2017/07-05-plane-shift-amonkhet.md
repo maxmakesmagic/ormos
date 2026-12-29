@@ -73,7 +73,7 @@ render_recovery: []
 
 —*The Accounting of Hours*
 
-[![](http://media.wizards.com/2017/images/daily/zU07nKYVKG_AKH_Button.png)](http://media.wizards.com/2017/downloads/magic/plane-shift_amonkhet.pdf)
+[![](https://i.ormos.uk/f9/47/f947febd23fa350e9896ff18938200f2c1bc45309c47392c41eeb92a2980cd78.png)](http://media.wizards.com/2017/downloads/magic/plane-shift_amonkhet.pdf)
 
 Five deadly Trials await every initiate on the plane of Amonkhet. Can you enter the Trials and prove yourself worthy of a place in the God-Pharaoh's afterlife? Perhaps you will take on the role of a vizier, serving the gods and maintaining the social order of Naktamun. Or will you become a dissenter, turning against the city, the gods, and the will of the God-Pharaoh? If [*The Art of Magic: The Gathering—Amonkhet*](/en/articles/feature/2016/11-02-announcing-the-art-of-magic-the-gatheringamonkhet) sparked your interest in the wasted desert and thriving city of this plane, you can experience it yourself in these pages. Author James Wyatt leads the way through the Trials of the five gods with a set of rules to bring your *Dungeons & Dragons* adventures to life in Amonkhet, including new races, new monsters, new backgrounds, and cleric domains for each of the five gods.
 

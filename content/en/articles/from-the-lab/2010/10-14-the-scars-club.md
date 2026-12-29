@@ -154,7 +154,7 @@ Welcome to another edition of From the Lab! I should start off by mentioning tha
 
 So what shall we expect today, on yet another auspicious non-theme week at From the Lab? There are so many themes riddled throughout *Scars of Mirrodin*, after all, so I could focus on one of those (effectively creating my own theme week. Ha!) The problem with this is I run the risk of short-changing myself when that theme becomes an actual theme week down the road (Negative Ha: Ah!)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl112_club2.jpg) 
+![](https://i.ormos.uk/de/2a/de2ab31e81dfcc1bfa69d15c8b407a9940ccf3d6cda34069fd6578d39310df69.jpg)
 
   
 
@@ -166,7 +166,7 @@ I was wondering how to proceed for this week while watching TV, and happened to 
 
 So, Elspeth gets a new card in *Scars of Mirrodin*! The last time we saw her, she was one of the eagerly awaited planeswalkers of *Shards of Alara*, as a Knight-Errant. I've been very enthralled with her recent web comic, which smartly deals with how all three of the planeswalkers of *Scars* managed to make it to Mirrodin. This time, we see a slightly different side of her.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl112_elspeth.jpg) 
+![](https://i.ormos.uk/f7/27/f727b880b8e8011a61cf66589415eeb3e3b438f9eb9b51a663e47cf481e02122.jpg)
 
   
 
@@ -188,7 +188,7 @@ Ajani Goldmane! No wonder he and Elspeth are friends in that web comic! *They wo
 
 "-1: Put a +1/+1 counter on each creature you control. Those creatures gain vigilance until end of turn." It's like a line-by-line link! This combines perfectly with Elspeth's second ability! Make three tokens, and then promptly give them all +1/+1 counters (oh, and vigilance too!)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl112_soldiers.jpg) 
+![](https://i.ormos.uk/7a/66/7a66db36323daa57aad161542fcec9542018d33f874e9691388224ddbfe4201a.jpg)
 
   
 
@@ -300,7 +300,7 @@ In fact, here's another build of the deck I attempted, this time cutting the pro
 
 I gotta say, Tunnel Ignus is one of the sneakiest looking Elementals in all of **Magic**dom. Everything from his curious feet to the dark smoke circulating his head to his flavor text says, "I will cause chaos!" In play, the Ignus can act as a pretty viable answer to landfall. You know, the mechanic that was prominently featured last block? Simply laying a Tunnel Ignus will cause all players of fetch lands to grimace. Worse yet will be players of the mighty Primeval Titan. But you know what? I'm going to use Tunnel Ignus proactively! Wacky, huh?
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl112_ignus.jpg) 
+![](https://i.ormos.uk/f7/d1/f7d1181a50bd4167c91768693af69088fc4305e5ed5bf388c4b19d49f3a519f2.jpg)
 
   
 
@@ -375,7 +375,7 @@ Modifiable, as always. I thought Chandra Nalaar would be fun as a singleton, tic
 
 Livewire Lash is just one of many interesting Equipment to come out with the release of *Scars of Mirrodin*. I could spend a section on each of them (especially the bombastic Sword of Body and Mind, which I was happy to pull at the Prerelease), but for now, I'll indulge my wacky side. Livewire Lash acts as a Bonesplitter (or a non-indestructible Darksteel Axe), while tacking on a nifty ability that triggers whenever the equipped creature becomes the target of a spell. Note, not an ability, only spells.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl112_lash.jpg) 
+![](https://i.ormos.uk/b0/bd/b0bd5c6589b93cc88f86eeaa8b2dffc57123f080e1d32e9de89c09d824d947d4.jpg)
 
   
 

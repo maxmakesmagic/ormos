@@ -74,7 +74,7 @@ render_recovery:
 
 Ah white. How I doth adore thee. Thou art as heavenly, and as powerful, as the most illustrious cards of all time. In multiplayer, thou dost shinest the most, beyond all other colors.
 
-![](http://media.wizards.com/2014/images/daily/cardart_avacynangelofhope.jpg)
+![](https://i.ormos.uk/9f/ba/9fba7bc9daf4a27ad09ea5859bb34dea7270677bba11fb2ce386ad159569e0fd.jpg)
 
 [Avacyn, Angel of Hope](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Angel+of+Hope+) | Art by [Jason Chan](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Chan%22%5D)
 

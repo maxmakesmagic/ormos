@@ -76,7 +76,7 @@ render_recovery:
 ---
 "Power tends to corrupt, and absolute power corrupts absolutely." Lord Acton's words ring true in many respects today as they did over 100 years ago.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DiabolicTutor.jpg)
+![](https://i.ormos.uk/36/e4/36e458915f1ad4f52a15661b96a76126c829a377f64615632039b36db304a434.jpg)
 
 Art by [Greg Staples](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[Greg]+[Staples])
 
@@ -378,7 +378,7 @@ As someone who's not the biggest fan of [Counterspell](https://web.archive.org/w
 
 Patrick's Melek plan isn't unusual or new, and adding [Eye of the Storm](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) isn't an earth-shattering revelation. But the way the two plans interact is something much more, and a rare treat in the circle of Commander players I've shared games with. I also appreciate that Patrick is aware how antagonistic [Eye of the Storm](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) can be. That self-awareness is exactly the prescient thought needed for great Commander games.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EyeoftheStorm.jpg)
+![](https://i.ormos.uk/59/e9/59e9313bec522559f17698533d6140fdb51b67f512618d231274e1772a7ec64b.jpg)
 
 [Eye of the Storm](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) | Art by [Hideaki Takamura](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Hideaki%20Takamura%22])
 
@@ -513,7 +513,7 @@ Oftentimes, I'll play the Lumberjack on turn one or two, with ramp the turn afte
 
 Cards that exchange one resource (such as land drops or life) for another (like mana or cards) are generally powerful cards. [Orcish Lumberjack](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Lumberjack) won't trip the alarms of too many players early on, like [Sol Ring](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) and similar cards do, but when it shines it's absolutely dominant.
 
-![](http://media.wizards.com/2015/images/daily/cardart_OrcishLumberjack.jpg)
+![](https://i.ormos.uk/5a/1c/5a1cd835018be75531a6103f58f2cbfa32ce413942b7307e6ddfdee4005ccb2b.jpg)
 
 [Orcish Lumberjack](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Lumberjack) | Art by [Steve Prescott](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Steve%20Prescott%22])
 
@@ -657,7 +657,7 @@ I actually relived my "Nekusar moment" with this [Anafenza, Kin-Tree Spirit](htt
 
 William's choice is all about utility and best functionality in a slot. Shutting down nearly any creature without sending it to the command zone or graveyard is already great, but putting it alongside ways to use it to one's advance is brilliant. On offense or defense, the humble [Darksteel Mutation](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Mutation) shines for William. Adding in things like [Cathars' Crusade](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathars%27+Crusade) or [Mindless Automaton](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindless+Automaton) could amplify what extra creatures and +1/+1 counters can do.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DarksteelMutation.jpg)
+![](https://i.ormos.uk/4b/c9/4bc9328e672207ba6cc8d7fcb31cd8b992321d29d84c9128e57020507d056915.jpg)
 
 [Darksteel Mutation](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Mutation) | Art by [Daniel Ljunggren](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Daniel%20Ljunggren%22])
 

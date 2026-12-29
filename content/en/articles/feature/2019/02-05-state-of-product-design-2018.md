@@ -78,7 +78,7 @@ So, taking a page out of Mark Rosewater's yearly [State of Design article](/en/a
 
 And maybe if things go really well, I'll get some kind of state of the union picture of myself photoshopped below, just like Mark.
 
-![](https://media.wizards.com/2019/images/daily/OUtwMPtDa3.jpg)
+![](https://i.ormos.uk/17/b1/17b13111f96418e55ed253256e2405053acabac79b77fbe596bbd463ec2f5eaf.jpg)
 
 One thing I'll note out of the gates: this does not cover every single product we released this year. Ones where I didn't really have a lot to say because they stayed similar, like Deck Builder's Toolkit, aren't listed here. But it does cover a *vast* majority.
 
@@ -86,7 +86,7 @@ Ready? There's a lot to cover, and I'll be hopping around a lot because I want t
 
 # *Masters*
 
-![Masters 25](https://media.wizards.com/2019/images/daily/dtS9iy5ck5.png)![Ultimate Masters](https://media.wizards.com/2019/images/daily/qBHLdh74lL.png)
+![Masters 25](https://i.ormos.uk/fe/0c/fe0cbf2136a675e8677be318369650efdb7f0ab5838e02d96011867a11b23832.png)![Ultimate Masters](https://i.ormos.uk/ab/e7/abe7b22d7dd1959ce315e514547d442ca0ae536a8c835866fe27a0acb26a1caa.png)
 
 Let's start with a bang, shall we?
 
@@ -120,7 +120,7 @@ Phew. That was quite a one to start with. But it's an important one, and hopeful
 
 # Welcome Decks and Planeswalker Decks
 
-![M19 Planeswalker Deck](https://media.wizards.com/2019/images/daily/WiThT504mI.png)
+![M19 Planeswalker Deck](https://i.ormos.uk/cf/e2/cfe2316a0625ee36e313f2adcd23a0a103251738335f5e609d31973afbf6e23b.png)
 
 Moving from something many of you have talked a lot about to something much less discussed, but still incredibly important, I want to talk about these products and some of the big strides we made this year.
 
@@ -140,7 +140,7 @@ What do you think? Do you have any stories or thoughts about this? Let me know!
 
 # Spellslinger Starter Kit
 
-![Spellslinger Starter Kit](https://media.wizards.com/2018/images/daily/coMWUMtMwr.png)
+![Spellslinger Starter Kit](https://i.ormos.uk/fb/85/fb85ba40a96a979eeefa1df81aa7abfa49602093254bb602bb7b9724a453a31e.png)
 
 Here's another teaching product. *Magic* was missing a two-player starter set, so we crafted this as an answer. Especially in mass-market stores (your Walmarts, Targets, and the like), which don't have the ability to hand out Welcome Decks or someone behind the counter to teach you, a lot of people come in wanting to learn but don't know where to start.
 
@@ -150,7 +150,7 @@ The result? It did totally fine. It didn't blow the doors off, but signs seem to
 
 # *Magic* Game Night
 
-![Game Night](https://media.wizards.com/2018/images/daily/HNJSJDrDXn.png)
+![Game Night](https://i.ormos.uk/a7/e6/a7e6b99092e3ce0a6e640964a761b2ef3c42c54afcd3de2c127d6fa9b1a00bc8.png)
 
 *Magic* Game Night was conceived as a sort of "board game" version of *Magic*, where you could buy five decks in a box and then have a replayable experience ready to go. Maybe your friends don't play much *Magic*—well, Game Night is a fine social experience, without all the complexities that something like Commander brings for a new player. It's an excellent place to get started, and can live on your shelf to be played time and time again.
 
@@ -160,7 +160,7 @@ So how is it doing? It's doing all right so far, though, it's too early to tell.
 
 # Challenger Decks
 
-![2018 Challenger Decks](https://media.wizards.com/2018/images/daily/l2GBfeq7dF.png)
+![2018 Challenger Decks](https://i.ormos.uk/77/05/77059aebb75e93949374123d9f2fbadf71bf29df6a3ba6898a16b51176726897.png)
 
 Well, given we announced the second round of these recently, it's probably no secret that these did great. These 75-card decks ready for competitive tournament play sold well, and players loved them. I know I heard so many stories of people coming into Standard and doing well at local events with them! This next round is built with the same philosophies as the original in mind. We wanted to make sure to have a mix of archetypes and that they were plenty competitive.
 
@@ -168,7 +168,7 @@ There's still room to improve. I wish we could get the time down on when we have
 
 # *Battlebond*
 
-![Battlebond Box](https://media.wizards.com/2019/images/daily/ScxEeCfRJY.png)
+![Battlebond Box](https://i.ormos.uk/6b/cb/6bcb9c55f90860de1e19ba5dd5f20b5ae8bcc61c9aac4131fd722cf677f3a94b.png)
 
 My baby. *Battlebond*. After a very long time to finally get it made, and many, many, *many* hours working on the set and selecting reprints, it finally got out there.
 
@@ -182,7 +182,7 @@ While it may take a little bit before we do another [Two-Headed Giant](https://w
 
 # *Commander (2018 Edition)*
 
-![C18 Deck](https://media.wizards.com/2019/images/daily/kOLOGXNA7N.png)
+![C18 Deck](https://i.ormos.uk/3c/86/3c86201ad00741a29d4c6a41e35e36da4f89c7472aaf27052c7d575a0ffe4342.png)
 
 *Commander 2018* is full of great learning lessons.
 
@@ -224,7 +224,7 @@ Lastly, these were another in the line of our "annex" products that started with
 
 # *Duel Decks: Elves vs. Inventors*
 
-![Duel Deck](https://media.wizards.com/2019/images/daily/hI9yMMSdS2.png)
+![Duel Deck](https://i.ormos.uk/6b/a4/6ba4bd33c508ede8882dbbb4f37806438333a9a7a92bd31ed27ae993de516c2b.png)
 
 I remember the first time I ever held a Duel Deck. I was about seventeen years old, part of a *Magic* podcast, and as a holiday thank you, I got *Duel Decks: Elves vs. Goblins* in the mail from Wizards. I sat down and played with my brother, and we had a blast!
 
@@ -244,7 +244,7 @@ In the end, Duel Decks have done a ton of good. They paved the way for where we 
 
 # San Diego ComicCon Product
 
-![2018 SDCC Product](https://media.wizards.com/2019/images/daily/ojtdq6X90u.png)
+![2018 SDCC Product](https://i.ormos.uk/9d/c3/9dc380abf172ec4c3bc072ffd6b844737bfe2b92234597f68981bebbf301ec3c.png)
 
 Our annual product that launches at San Diego ComicCon and then shows up in various other places (like the HasbroToyShop website) went over about as well as expected. After 2017's version with the Nicol Bolas poster only did all right, we returned to a lower price and a familiar model we knew would work.It all sold, and the art was absolutely gorgeous.
 
@@ -252,7 +252,7 @@ With that said, the SDCC product has been pretty step-and-repeat for a while. We
 
 # Theme Boosters
 
-![RNA Theme Booster](https://media.wizards.com/2019/images/daily/RfCSHiAkYp.png)
+![RNA Theme Booster](https://i.ormos.uk/bd/d5/bdd534e161e8d9e21a288f8a456c66c0a02c393190d4e2248211f92ef035ab6d.png)
 
 Back toward the beginning of 2018, I introduced theme boosters and [the feedback era](/en/articles/feature/2018/05-03-a-new-era), and that we were testing a small number of them out in Walmart with *Dominaria*. That article can tell you a lot more about them and why we wanted to try them.
 
@@ -276,7 +276,7 @@ Flash forward a few months later, and the *Ravnica Allegiance Mythic Edition* sa
 
 # *Signature Spellbook: Jace*
 
-![Signature Spellbook: Jace](https://media.wizards.com/2018/images/daily/d3piESj2ib.png)
+![Signature Spellbook: Jace](https://i.ormos.uk/55/40/55401d6d678c579c2d20dccca2f57f7c0b646b69b84f222704fb04a0854a1125.png)
 
 As I recently announced in my [interview with the Professor](https://youtu.be/0DUGg9PDnIY), *Signature Spellbook* is returning this year—and that's always a good hint at how the product performed. It was conceived as a spiritual successor to *From the Vault*, that could use unique frames to make cool, awesome versions of cards people want. People love cards like [Counterspell](https://web.archive.org/web/20190205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)—let's provide them an awesome one to bling out their decks.
 
@@ -284,7 +284,7 @@ While the first *Signature Spellbook* wasn't a sold-out-everywhere release, it w
 
 # *Commander Anthology Vol. II*
 
-![Commander Anthology](https://media.wizards.com/2019/images/daily/8BfcbGOPyU.png)
+![Commander Anthology](https://i.ormos.uk/51/a4/51a4f07906180e63f788ae6ba75b0b9094d56c620c14fee7edbbc85861769a8c.png)
 
 Despite architecting this product, I don't have a ton to say about this one: it is a bunch of old *Commander* decks in a box, and a way to help get those decks, cards, and reprints out there.
 
@@ -292,7 +292,7 @@ There are two main items I want to mention here. The first is that the Commander
 
 # *Global Series: Jiang Yanggu & Mu Yanling*
 
-![Global Series](https://media.wizards.com/2018/images/daily/rvU3ePsXtL.png)
+![Global Series](https://i.ormos.uk/28/9a/289af5982c9a2ffc31e78f25d4e5e7b3694e178e4ddec11a686df6f84a71184c.png)
 
 This was the first attempt at something really different and brand new: a region-specific product. The short and sweet version of how this came to be is that we felt there was a big opportunity for *Magic* in China, and not a great introductory product for that audience.
 
@@ -316,7 +316,7 @@ At this time, there are no plans for another *Global Series* in the works. But m
 
 # *Heroes of Dominaria*
 
-![Heroes of Dominaria](https://media.wizards.com/2018/images/daily/GCAjkcsmsy.png)
+![Heroes of Dominaria](https://i.ormos.uk/f8/e0/f8e0c0783f1a2e2e21c8ebca6c6a18e66c7182eb0a68d49ff82aaef1c19795a7.png)
 
 While released a bit later than originally anticipated, this was *Dominaria*'s annex. It was an attempt at trying something new and radical: what if we did something *Magic* related, but that wasn't actually the card game *Magic*?
 

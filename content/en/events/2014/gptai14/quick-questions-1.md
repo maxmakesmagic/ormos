@@ -54,7 +54,7 @@ render_recovery: []
 ---
 What's the best common in *Magic 2015* sealed deck?
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Bo.jpg)
+![](https://i.ormos.uk/bd/b1/bdb11d22ca91ea85107804466697bfdb111d6c6a6abeb96f1938b22cdfa6aa78.jpg)
 
 ***Li Bo:** – [Triplicate Spirits](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits).* 
 
@@ -64,21 +64,21 @@ What's the best common in *Magic 2015* sealed deck?
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Nam.jpg)
+![](https://i.ormos.uk/8f/a0/8fa006559ab26754cd7969f41df797cedb8e7522e40ee2563a0230a96b0e97f5.jpg)
 
 ***Nam Sung Wook:** – [Triplicate Spirits](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits).* 
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Yasooka.jpg)
+![](https://i.ormos.uk/7f/8a/7f8a35c5d716c1fabcfb7999c26994c3e746c37b4f9c11ee3791fb41018934c5.jpg)
 
 ***Shota Yasooka:** – [Triplicate Spirits](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits).* 
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Mihara.jpg)
+![](https://i.ormos.uk/e3/81/e381bd9cbc65881122bbc2fe8709c25f1a2c766d23dda5c2a2c28ed536b0bcbf.jpg)
 
 ***Makihito Mihara:** – [Triplicate Spirits](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits).* 
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Lee.jpg)
+![](https://i.ormos.uk/60/98/6098d36783da569962cb46b3ef36325d55416a04083c0abf506f00e738d93ec9.jpg)
 
 ***Lee Shi Tian:** – [Plummet](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet).* 
 

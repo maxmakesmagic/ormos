@@ -80,7 +80,7 @@ He lay on his back, looking up through a canopy of delicate green toward the dar
 
 Something snapped a twig to the man's left. He startled and spun his head searching for the source of the sound, then froze.
 
-![Art by Jonathan Kuo](http://media.wizards.com/2017/images/daily/c4rd4r7_J0qlFK7pVJ.jpg)
+![Art by Jonathan Kuo](https://i.ormos.uk/1f/bd/1fbd5bae72021552b0f339f7ae77ec72657de9122bff89c9b45ff13d90408c77.jpg)
 
 Art by Jonathan Kuo
 
@@ -114,7 +114,7 @@ He did not know how he had gotten here. He did not know his own name. He did not
 
 An image of an unfamiliar place flashed through the man's mind—color and light and the idea of *away.* The man felt a tingle run down the back of his neck—and in a refreshingly cool rush of energy, he felt his entire body attempt to break apart from itself, particles flickering and vanishing, his physical form wavering between one place and another. It was pleasant, familiar . . . comforting. He had done this before. His body was dissolving and breaking apart—it should have felt terrible, but instead it felt like *him.* He pushed toward the feeling, praying that if more of his body vanished, then more of his mind would return—only to feel himself *yanked backward, pulled by some massive force back through whatever metaphysical door he had begun to walk through. Away and away and down and down until he smashed* back together on the same beach he tried to depart. He fell to the ground with the shock of it.
 
-![Art by Chase Stone](http://media.wizards.com/2017/images/daily/c4rd4r7_vP462P3e8Z.jpg)
+![Art by Chase Stone](https://i.ormos.uk/d1/ca/d1ca7b7328d18b3baf084704eee1e9df6cd41180d0db187e88229cbb830fff86.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20170906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -178,15 +178,15 @@ The man awoke with the sun the next morning and, still having no idea who he was
 
 He began by familiarizing himself with his new home.
 
-![Art by Titus Lunter](http://media.wizards.com/2017/images/daily/c4rd4r7_qxhbKJxEiL.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/cf/66/cf66b42f28e941a5831fcac731d7186bc10249a17ab96c23a916243842ea815d.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20170906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
-![Art by Titus Lunter](http://media.wizards.com/2017/images/daily/c4rd4r7_mTh2zcb3yH.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/4c/36/4c365af1b5a5725d1ad2bca4f79e93abf653c8d1126bf75d6ecc89d607550a01.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20170906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
-![Art by Titus Lunter](http://media.wizards.com/2017/images/daily/c4rd4r7_R8yHnP2oVR.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/34/7a/347ab0cbcde49d90e2cd6c35958b450897ed290cd5751ec3983ccf97f193ddd1.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20170906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -690,7 +690,7 @@ He locked eyes with a regal woman he could only assume was the captain of the sh
 
 She was remarkable.
 
-![Art by Chris Rahn](http://media.wizards.com/2017/images/daily/c4rd4r7_NA5MRIoJMJ.jpg)
+![Art by Chris Rahn](https://i.ormos.uk/61/f4/61f42ab84a7f9e676800e0d3f432b514526be16415a357f6b03f637ea3ce5ca0.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20170906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 

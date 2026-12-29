@@ -138,7 +138,7 @@ And then she remembered what her job was.
 
 She closed the distance and lurched forward. Adriana did not know the nature of her foe, but she knew the physics of her king. She drew her sword and swung it directly through the face of King Brago in an attempt to slice through his assassin. Adrenaline and fear stretched the seconds. In the instant of her swing Adriana locked eyes with the assassin. As her sword passed harmlessly through the face of Brago, she watched as the flesh of the assassin became translucent violet, the stranger's eyes boring into Adriana's.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_vsbmjCPJ6w.jpg)
+![](https://i.ormos.uk/f2/e9/f2e9e911cec7ad7478bd1af7928cc926d203ccc26bcffd4850ba44fac26fbff4.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20160810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -156,7 +156,7 @@ Where her king once lay was now a pile of abandoned, shimmering garments, gliste
 
 The assassin looked down at Adriana with a look of slightly bored accomplishment.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_blsq4usCzg.jpg)
+![](https://i.ormos.uk/05/b1/05b1df0b384174a5891605649364a4002f54eabb3ce88e4bad58886276bcfa4f.jpg)
 
 Kaya, Ghost Assassin | Art by [Chris Rallis](https://web.archive.org/web/20160810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -204,7 +204,7 @@ The castle started to stir in realization. Banners bearing a thorny rose were un
 
 Adriana's fingers grazed the hilt of Brago's sword. She supposed it would be safest in her hands.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_atasxkdkj4.jpg)
+![](https://i.ormos.uk/cc/68/cc68ad524304b0560317335970008dd8a46afddd8144092aed9f153aeb9d0bce.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20160810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -226,7 +226,7 @@ Marchesa, the Black Rose, stood in the middle of it all, the dazzling conductor 
 
 As soon as the spirits were finished with the coronation and the ghostly crown of Paliano sat on Marchesa's head, Adriana moved quickly to follow her to the royal chambers. She walked upstairs and behind the new queen, past a sea of averted eyes, followed by a gaggle of handmaidens in her wake. As they walked, Adriana began to realize how much *money* must have gone into this endeavor. Bribes to pay off the Custodi. Money to pay off the staff. Payment for the assassin. And then there was the matter of the heaps upon heaps of rose-embroidered textiles that adorned the walls, bodies, horses of the castle.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_sJjpCbTjwe.jpg)
+![](https://i.ormos.uk/59/77/59779488044e3d3d96d78649764d42681587da3fb58a92bbd3e08501e892bfbe.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20160810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -336,7 +336,7 @@ Adriana hadn't slept in days. She had been listening. Listening to her guard, li
 
 Reaching her destination, Adriana quietly rapped on an ornate door built of sturdy foreign wood. The door creaked, and she was let inside by a face anyone in Paliano would know instantly.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_pFs49VlID4.jpg)
+![](https://i.ormos.uk/36/08/3608df541610a2a9302eee1fc7384b7b31de0518aae2e2b5809de994c7fff652.jpg)
 
 Art by [Jesper Ejsing](https://web.archive.org/web/20160810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jesper+Ejsing%22%5d)
 

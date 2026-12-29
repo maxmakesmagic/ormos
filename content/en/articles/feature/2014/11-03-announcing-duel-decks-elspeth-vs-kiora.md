@@ -63,11 +63,11 @@ render_recovery: []
 ---
 *Announcing Duel Decks: Elspeth vs. Kiora*
 
-![](http://media.wizards.com/2014/c14/aakdfnppleih2/thao3q9rp0_logo_ddo_en.jpg)
+![](https://i.ormos.uk/94/6a/946a7f84c0bc054a958eb917eb845c2858c3668b1adb897637c0c8405aa09e4e.jpg)
 
 *The knight Planeswalker Elspeth Tirel sees herself as the protector of the Multiverse. She has pledged her sword and shield to all who suffer, and she summons forth impressive armies to assist her. The merfolk Planeswalker Kiora calls upon the creatures of the deepest oceans to fight at her side. She is the master of the world beneath the waves, her true power only now beginning to surface.* *How will these Planeswalkers measure up when they meet in battle?*
 
-![](http://media.wizards.com/2014/c14/aakdfnppleih2/thao3q9rp0_symbol_ddo.jpg)
+![](https://i.ormos.uk/3e/87/3e8730567fd6695c73057bec5ad51affbe1240c18f9de0a271632e1991b6f60a.jpg)
 
 Deck Design and Deck Development:
 
@@ -89,4 +89,4 @@ February 27, 2015
 
 $19.99
 
-![](http://media.wizards.com/2014/c14/aakdfnppleih2/thao3q9rp0_product_ddo_en.jpg)
+![](https://i.ormos.uk/c3/a0/c3a0dc757c855af274f079be17ec992d589578b1f4f7198780baedb5215f6bf5.jpg)

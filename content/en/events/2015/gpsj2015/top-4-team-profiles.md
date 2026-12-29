@@ -52,12 +52,12 @@ archive_source:
   sha256: c8b404b6201a1296a7bfde89a54f23bab5448ff97f1ccaad6382025c3275523e
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/gpsj15/700-t4-smith-gifford-blum.jpg)
+![](https://i.ormos.uk/07/2b/072be8e0894561105b6da14a53bb64f74b0de7736811d5ef7e04b837347754a2.jpg)
 
 ### Sean Gifford, Tyler Blum, Robert Smith
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4blum.jpg)
+![](https://i.ormos.uk/62/a2/62a2b479043b217a720760f2624a83fac34a1bebf189d547bd93867b7d7fc292.jpg)
 
 ### Tyler Blum
 
@@ -86,7 +86,7 @@ Sean took an [Alabaster Kirin](https://web.archive.org/web/20150201000000/http:/
 Well, Rob went 13-1 in matches, pretty helpful.  Sean booked the hotel room and is the luckiest man alive.
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4gifford.jpg)
+![](https://i.ormos.uk/3e/d0/3ed08052a0f21f16c044eb5cef2aea6be2043377c60c0b0a23f3820e6829960d.jpg)
 
 ### Sean Gifford
 
@@ -117,7 +117,7 @@ I got it all!
 2\. Carried me on their backs.
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4smith.jpg)
+![](https://i.ormos.uk/ba/87/ba87f36048570a006f7dec714f1a43d7faf93dde97d104aed5280a18985ed182.jpg)
 
 ### Robert Smith
 
@@ -145,12 +145,12 @@ Blue-Red splash Green and White, 5-0. [Flying Crane Technique](https://web.archi
 
 Gave me the best deck both times.
 
-![](http://media.wizards.com/2015/events/gpsj15/700-t4-lax-fennell-wescoe.jpg)
+![](https://i.ormos.uk/1d/b2/1db2e7bbef8b3841469fb04d5d7cadf0bf29d5d65d41df2ddc7e2ef0ba82bf1d.jpg)
 
 ### Craig Wescoe, Chris Fennell, Ari Lax
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4wescoe.jpg)
+![](https://i.ormos.uk/da/75/da752e8effa48c27c29eb61c8b114ba178179ebb3ea52b6c03a610b8a42d60ef.jpg)
 
 ### Craig Wescoe
 
@@ -179,7 +179,7 @@ Boros, 5-0. [Barrage of Boulders](https://web.archive.org/web/20150201000000/htt
 Won enough of their matches.
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4fennell.jpg)
+![](https://i.ormos.uk/e9/ff/e9ffb0b2bc84231ff279502a25283a3425f26043f731d3224e4efc629062bfde.jpg)
 
 ### Chris Fennell
 
@@ -208,7 +208,7 @@ I got everything I needed; I play the leftovers.
 Kept me from tilting off and gave me snacks.
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4lax.jpg)
+![](https://i.ormos.uk/1b/cf/1bcf9e8726e9f010fd8b4da66f919e701bd968cc97bfa11d8b4f2d3c8a27f9ad.jpg)
 
 ### Ari Lax
 
@@ -236,12 +236,12 @@ Abzan, 2-3. [Daghatar the Adamant](https://web.archive.org/web/20150201000000/ht
 
 Told me to play [Siege Rhino](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) on turn four.
 
-![](http://media.wizards.com/2015/events/gpsj15/700-t4-froehlich-cheon-lsv.jpg)
+![](https://i.ormos.uk/ac/16/ac16c0952999111c10b4f82943a66e495d2e3cc4f52dcf10afca6b57cc1a6e88.jpg)
 
 ### Eric Froehlich, Paul Cheon, Luis Scott-Vargas
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4froelich.jpg)
+![](https://i.ormos.uk/f4/e3/f4e38f32ba28cad38f8d9e64e1fcafcbb65c4931024bea6eb08ac6d20159e245.jpg)
 
 ### Eric Froehlich
 
@@ -270,7 +270,7 @@ Any of the good cards Day 1, but that’s \[gosh-darn\] teamwork.
 One of them won each round #humblebrag; LSV got the Uber to the site.
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4cheon.jpg)
+![](https://i.ormos.uk/bd/44/bd4472e9e78c3c5e2679e97c8845e3e536e311e27972ea83a88f45d90752d938.jpg)
 
 ### Paul Cheon
 
@@ -299,7 +299,7 @@ Both times we opened [Citadel Siege](https://web.archive.org/web/20150201000000/
 EFro never lost a match.  Luis . . . 
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4lsv.jpg)
+![](https://i.ormos.uk/bf/de/bfde1e1ffdc4e768c66873a4f8b298a7ae4a05effd3b9f6d49002d2e95f305a4.jpg)
 
 ### Luis Scott-Vargas
 
@@ -327,12 +327,12 @@ My second Sealed was Blue-Red. I went 3-2, and my best card was [Jeskai Runemark
 
 Paul arranged multiple times for food to be brought and EFro won all his matches.
 
-![](http://media.wizards.com/2015/events/gpsj15/700-t4-rietzl-williams-sperling.jpg)
+![](https://i.ormos.uk/dd/da/dddad9bcf0e766c17da30a62dd7d09c69eb6d7017a8453b13d46d56dfae27c80.jpg)
 
 ### David Williams, Matt Sperling, Paul Rietzl
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4rietzl.jpg)
+![](https://i.ormos.uk/2c/16/2c1673f100a73d58b93b7520e714c0a67c4446b189060a6c2f757105bd91fd68.jpg)
 
 ### Paul Rietzl
 
@@ -361,7 +361,7 @@ None, we agreed 100%.
 Let me have the best deck everytime.
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4williams.jpg)
+![](https://i.ormos.uk/b5/95/b5954e12e67957b145936f0faf7edefd5c7af95bf7ee38776f2ccb6d31442977.jpg)
 
 ### David Williams
 
@@ -390,7 +390,7 @@ There is no “I” in “team.
 Win matches.
 
   
-![](http://media.wizards.com/2015/events/gpsj15/t4sperling.jpg)
+![](https://i.ormos.uk/e6/4d/e64da58fc8ed5e30ce4977cd5144090cfde52aa71a19da4456d480c44378de96.jpg)
 
 ### Matt Sperling
 

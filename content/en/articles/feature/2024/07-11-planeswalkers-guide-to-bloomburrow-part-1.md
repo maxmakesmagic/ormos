@@ -73,7 +73,7 @@ Speaking of welcoming all visitors, I have a special treat! Just step through th
 
 *You look around in every direction: lively raccoons and mice mid-toast; a frog whose cheeks are swelled up in what you can only assume is a belly-shaking laugh; and a rabbit standing tip toed on a ladder set on the side of a large pot, so full it nearly bubbles over, stirring it methodically. The crowd is silenced as they notice you come in. They look around and among themselves, throwing wordless glances your direction until … they erupt in a chorus of jubilation! I squeeze you through the crowd as you're barraged by salutations. By the time we're through and next to the rabbit stirring the pot, you must have made ten new friends.*
 
-![Ms. Bumbleflower, a rabbitfolk, descends stairs holding a plate full of cakes](https://media.wizards.com/2024/images/daily/ms_bumbleflower_vlf971yf5fdv.webp) 
+![Ms. Bumbleflower, a rabbitfolk, descends stairs holding a plate full of cakes](https://i.ormos.uk/7c/4c/7c4c4cdc1c2b01e6faa4a22a4fcceda5671d0fb9cd5f11233ab293be20476959.webp)
 
 Art by: [Marta Nael](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marta%20Nael%22]) 
 
@@ -105,7 +105,7 @@ However, their pact had another consequence. The land was now a wellspring of en
 
 Powerful as weaving was, the Calamity Beasts would not succumb to their terrible new powers. For two generations, battles raged throughout Valley. Animalfolk fought back in kind, slaying the weakest among the Calamity Beasts when the opportunity presented itself. It was then that the greatest among the Calamities appeared: Wildsear, the Season of Flames, the Primordial Fire, the Scouring Maw who burns through the seams of this plane and the next.
 
-![A stylized painting in an old style like a tapestry depicting rabbitfolk fleeing a fiery wolf and a serpent](https://media.wizards.com/2024/images/daily/cardart_seasonofloss_od9y3npc04oe.webp) 
+![A stylized painting in an old style like a tapestry depicting rabbitfolk fleeing a fiery wolf and a serpent](https://i.ormos.uk/cb/13/cb138966e980ac362e38a19dc8c222072c9f390b5688a22391d908212811f02e.webp)
 
 Art by: [Dominik Mayer](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dominik+Mayer%22%5d) 
 
@@ -151,7 +151,7 @@ The first thing a visitor might notice is the scale of nature here. Foliage towe
 
 ### Meadows
 
-![A meadow in the distance, the view framed by tall grasses and dandelions](https://media.wizards.com/2024/images/daily/cardart_plains_piotr_dura_81z5v9q80mcb.webp) 
+![A meadow in the distance, the view framed by tall grasses and dandelions](https://i.ormos.uk/3f/ae/3fae3b153bf4debb60149ce664dc1f5b53748dc888c69f6642ceceaaa8aad9c9.webp)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Piotr%20Dura%22]) 
 
@@ -161,7 +161,7 @@ Animalfolk farms are common in meadows, entwined delicately with the surrounding
 
 ### Ponds
 
-![An old arching dead tree in a pond serving as an island residence with a small mouse atop in the distance](https://media.wizards.com/2024/images/daily/cardart_island_lorenzo_lanfranconi_c4vyvb2pb4af.webp) 
+![An old arching dead tree in a pond serving as an island residence with a small mouse atop in the distance](https://i.ormos.uk/e6/77/e677fd27e7c10ff16dd545c657aa2e1436e0d35344b6178afd7842b8336c9a71.webp)
 
 Art by: [Lorenzo Lanfranconi](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lorenzo%20Lanfranconi%22]) 
 
@@ -173,7 +173,7 @@ The largest pond in all of Valley is home to Fountainport, a marvel of craftsman
 
 ### Marshes
 
-![A leaf boat floating in a pool of water in a bog](https://media.wizards.com/2024/images/daily/cardart_swamp_thomas_stoop_q87v9syokkas.webp) 
+![A leaf boat floating in a pool of water in a bog](https://i.ormos.uk/54/e2/54e2369a3deb95535212bb200f7cf6218606f89dc57a65e3cbe72b392cd60cac.webp)
 
 Art by: [Thomas Stoop](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Thomas%20Stoop%22]) 
 
@@ -183,7 +183,7 @@ This place teems with life, though it's often hidden beneath the surface. The ri
 
 ### Hills
 
-![An enormous stone with many nooks carved into the side from which glow tiny torches](https://media.wizards.com/2024/images/daily/cardart_mountain_samuele_bandini_u0c8omeh32gg.webp) 
+![An enormous stone with many nooks carved into the side from which glow tiny torches](https://i.ormos.uk/09/93/09930491c494deaa23ec0bfabfd1e029f07f63ad7d7605144671ccd8ec255d90.webp)
 
 Art by: [Samuele Bandini](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Samuele]+[Bandini]) 
 
@@ -193,7 +193,7 @@ It is difficult to see the tops of these hills from the bottom, engendering a se
 
 ### Thickets
 
-![A bucolic scene through green foliage, at the center a colorful line of tapestries](https://media.wizards.com/2024/images/daily/cardart_forest_alayna_danner_mbnafwf84ber.webp) 
+![A bucolic scene through green foliage, at the center a colorful line of tapestries](https://i.ormos.uk/b0/de/b0de58db0c7af8e41bccc8a499158aaddcfeb81f66e783da87aa03bd9809d1eb.webp)
 
 Art by: [Alayna Danner](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alayna%20Danner%22]) 
 
@@ -203,7 +203,7 @@ At the edge of the large forest along the river is the crowning achievement of a
 
 ### Three Tree City
 
-![Three Tree City, a quaint small city scene built into large, twisting trees and spreading out around their bases](https://media.wizards.com/2024/images/daily/93301367a5.jpg) 
+![Three Tree City, a quaint small city scene built into large, twisting trees and spreading out around their bases](https://i.ormos.uk/b7/d7/b7d75d2c5dfa67dfd31d97ccfd2627b2a72e4794ef93586a8fbacdd191cae5bf.jpg)
 
 Art by: [Grady Frederick](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Grady%20Frederick%22]) 
 
@@ -241,7 +241,7 @@ The sun is said to never set on the highest hill in Valley. The hill is so tall 
 
 ### Calamity Graveyard
 
-![Chittering Skullspeaker, a squirrelfolk necromancer casts a spell among the skulls and bones of the Calamity Graveyard](https://media.wizards.com/2024/images/daily/cardart_chittering_skullspeaker_christina_kraus_p3c9q0iblmh0.webp) 
+![Chittering Skullspeaker, a squirrelfolk necromancer casts a spell among the skulls and bones of the Calamity Graveyard](https://i.ormos.uk/d7/32/d732ad601b3025cc93f04afc132f0e0be93d554b3261939dcfd24ee8e8b07ef9.webp)
 
 Art by: [Christina Kraus](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Christina%20Kraus%22]) 
 
@@ -289,7 +289,7 @@ A source of many of the seeds that grow in Valley, the seed bed is an untamed an
 
 ### Sunflower Sanctum
 
-![Two armored mousefolk leap along the blooms of sunflowers, the lead mousefolk with a sword extended before them, the second wielding a bident-style weapon](https://media.wizards.com/2024/images/daily/cardart_flowerfoot_swordmaster_aaron_miller_tpu2734bsqnd.webp) 
+![Two armored mousefolk leap along the blooms of sunflowers, the lead mousefolk with a sword extended before them, the second wielding a bident-style weapon](https://i.ormos.uk/01/3f/013f427101e3e62ca0944053203f499b4636c7e59ec346caf6c83c2422274386.webp)
 
 Art by: [Aaron Miller](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aaron%20Miller%22]) 
 
@@ -303,7 +303,7 @@ Not all Calamity Beasts are carnivorous—some are simply so huge that their ver
 
 ### Powers
 
-![Beza, a Calamity Beast, appears as an elk made of foliage and yellow blossoms with horns made of fruit tree branches heavy with ripe yellow fruit, striding through a field of flowers](https://media.wizards.com/2024/images/daily/cardart_beza_bounding_spring_martin_wittfooth_lxxie6cryhn3.webp) 
+![Beza, a Calamity Beast, appears as an elk made of foliage and yellow blossoms with horns made of fruit tree branches heavy with ripe yellow fruit, striding through a field of flowers](https://i.ormos.uk/9d/7c/9d7c4553ab6a65c8900bccd2d519461cc7606a4bdaed071eeec2a3831230e2fe.webp)
 
 Art by: [Martin Wittfooth](https://web.archive.org/web/20240711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Martin]+[Wittfooth]) 
 
@@ -323,4 +323,4 @@ Bloomburrow has no natural seasons. Instead, seasons are brought on by the appea
 
 [*Bloomburrow*](https://web.archive.org/web/20240711000000/https://magic.wizards.com/products/bloomburrow) arrives August 2, and you can preorder products now through [your local game store](https://web.archive.org/web/20240711000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/4grc4IiEu), and where *Magic: The Gathering* products are sold. 
 
-[![](https://media.wizards.com/2024/images/daily/button_new_en_yourlocalgamestore_2.webp)](https://web.archive.org/web/20240711000000/https://locator.wizards.com/) [![](https://media.wizards.com/2024/images/daily/button_new_amazon_2.webp)](https://gtly.to/4grc4IiEu)
+[![](https://i.ormos.uk/54/92/54929ebf782be07b9b827c44c64b7fb4525fc09791370242435e7aee725574b8.webp)](https://web.archive.org/web/20240711000000/https://locator.wizards.com/) [![](https://i.ormos.uk/14/eb/14ebf6bef50b0bad2fbc84de14f9f43a9a0a5e7e6ce4c67f5542cecdbc9b5bcf.webp)](https://gtly.to/4grc4IiEu)

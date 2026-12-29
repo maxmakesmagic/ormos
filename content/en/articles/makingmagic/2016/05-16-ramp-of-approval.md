@@ -90,11 +90,11 @@ Let's take a look at our existing lineup of products so I can show the space we 
 
 **First Product—Sample Decks and/or *Magic Duels***
 
-![](http://media.wizards.com/2016/images/daily/w4Qra2vHQF.png)
+![](https://i.ormos.uk/ca/37/ca3797c4dda22b030cf487d7d39955b423e2407be52a37af7f07ce412ced46f8.png)
 
 Sample decks are 30-card monocolor decks built around a Planeswalker. They're given away for free (usually from stores but also at certain events) and are designed to be a simple first-time play experience. Each deck has a light theme and includes commons, uncommons, and a single rare (which is usually splashy and fun but not a tournament staple that would make non-beginners want the decks). The cards in the decks are Standard-legal and you can combine any two sample decks to make a deck legal at a Standard tournament.
 
-![](http://media.wizards.com/2016/images/daily/2gLEXOgAO5.jpg)
+![](https://i.ormos.uk/95/0b/950b7b41132c3eb626604895ccea9e93c3fc7ccfbf2aa2ec60ab34bf16f101d5.jpg)
 
 *Magic Duels* is a digital way to play *Magic* and is available on a number of platforms (Xbox, ioS, and Steam on PC). It has a built-in tutorial and various campaign adventures, and allows you to build your own deck to play against either the computer or other players. There is the basic game and then add-ons for various expansions.
 
@@ -111,13 +111,13 @@ This was the area we needed to fill. Core sets were supposed to fill this slot b
 
 **Third Product—Deck Builder's Toolkit**
 
-![](http://media.wizards.com/2016/images/daily/Q3KNL3UNHL.png)
+![](https://i.ormos.uk/bc/b7/bcb7de27aac0b2fb20eb7a39439527bb0017e68a3956277de787d6dbf0ac714d.png)
 
 Once players have the basics, we've found the best way to help them start deck building is to give them access to a bunch of cards. The Deck Builder's Toolkit is designed to be that product. It gives players a volume of cards (285 total, mostly loose but a few in booster packs of recent product) along with some deck themes to help get them started. Notice that deck building doesn't happen until the third product in the line, because it's one of the more complicated aspects of the game.
 
 **Fourth Product—Expansion Boosters**
 
-![](http://media.wizards.com/2016/images/daily/whanE9z6Zk.png)
+![](https://i.ormos.uk/bf/d6/bfd633b6df665aeedd517270175a960f0f0154c3c7ec988764c7f116dbee4c77.png)
 
 Finally, it's time to introduce the bread and butter of the game to the new players: the expansion boosters. This is obviously the focus of the game, and it is the thing new players will always be driven to by other invested players because it's where the most excitement lies.
 
@@ -147,7 +147,7 @@ We didn't want this product to be something established players felt obligated t
 
 That's a lot of restrictions, but we were determined to find something that addressed them all. I'm happy to say we did. So, it's time for me to introduce you to the new product that will be replacing Intro Packs, and then walk you through what it contains and our thoughts behind it.
 
-![](http://media.wizards.com/2016/images/daily/IrggBCBQsN.png)
+![](https://i.ormos.uk/f5/55/f555fd6e19c162cf76b0fca22de6f58a741de63ec4382d352a749ecea317307b.png)
 
 Here's how they're going to work. Each set will have two Planeswalker Decks, each built around a different Planeswalker. Those Planeswalkers will be characters relevant to that block. Each Planeswalker Deck will be a preconstructed 60-card deck and will be packaged with two booster packs from that block with an MSRP of $14.99. The Planeswalker Decks will be released in each of the eleven languages that *Magic* is published in.
 

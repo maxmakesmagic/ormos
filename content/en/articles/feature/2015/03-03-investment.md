@@ -83,7 +83,7 @@ Along those lines, there's the risk that the game might be decided—or perhaps 
 
 This is not to say that you should blow all of your resources in a game of *Magic* right away, or that you should spend all your money the second you finish reading this article! However, it does mean that you should recognize the cost of waiting, and strike the right balance between forcing the action and being patient.
 
-![](http://media.wizards.com/2015/images/daily/cardart_jjmnMU0u2a.jpg)
+![](https://i.ormos.uk/11/89/118923a4816016479e960c22588169f348f61bb63ecb54bea3f71b0373a741f0.jpg)
 
 Art by [Tomasz Jedruszek](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Tomasz+Jedruszek%22%5D)
 
@@ -99,7 +99,7 @@ Let's look at an example.
 
 # The Sieges
 
-![](http://media.wizards.com/2015/images/daily/5Card_Siege.png)
+![](https://i.ormos.uk/f7/4c/f74c8cc654cbbd6c485339c2a668795b6cb300f0daad3b5d22ee7a2a6bedfce6.png)
 
 *[Citadel Siege](https://web.archive.org/web/20150303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citadel+Siege), [Monastery Siege](https://web.archive.org/web/20150303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Siege), [Palace Siege](https://web.archive.org/web/20150303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palace+Siege), [Outpost Siege](https://web.archive.org/web/20150303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege), and [Frontier Siege](https://web.archive.org/web/20150303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frontier+Siege)*
 

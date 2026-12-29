@@ -56,7 +56,7 @@ Coming off an unconventional win for his Infect Deck, a [Noble Hierarch](https:/
 
 Across from him, after muscling out his Jeskai Miracles mirror match opponent, Philipp Schönegger looked set for the semifinal match. [Terminus](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) is one of the many enemies to Ross’s Infect deck, and given how happy Schönegger was with his deck it was obvious he felt comfortable on his side.
 
-![](http://media.wizards.com/2015/events/gpnj14/sf_semi_ross.jpg)
+![](https://i.ormos.uk/a5/58/a5585884059ae01ecb089651e01307c396a62cbd6a8da4fe75fc38fdb105acf7.jpg)
 
 **The Games**
 
@@ -66,7 +66,7 @@ Another [Glistener Elf](https://web.archive.org/web/20141116000000/https://gathe
 
 It was a blink-and-miss it game win, as Infect sometimes finds.
 
-![](http://media.wizards.com/2015/events/gpnj14/sf_Schonegger.jpg)
+![](https://i.ormos.uk/c6/34/c634fc8d51c6c55868b5bbdf22ccf6375dac97eabc37508f63b9e65bf8c6f133.jpg)
 
 Ross’s second game featured early [Glistener Elf](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf) and [Noble Hierarch](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), putting four poison counters onto Schönegger before the second [Glistener Elf](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf) went away. [Inkmoth Nexus](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) carried on the campaign to six poison counters, though [Terminus](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) during Ross’s turn stopped it at that.
 

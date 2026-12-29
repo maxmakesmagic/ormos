@@ -54,12 +54,12 @@ render_recovery: []
 ---
 mtg\_tcg\_main\_slider\_regionalized
 
-[![](http://media.wizards.com/images/magic/tcg/products/ddm-jvv/DDM_JaceVsVraska_Slider.jpg)](https://web.archive.org/web/20080812000000/https://magic.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/jacevsvraska/productinfo)
+[![](https://i.ormos.uk/11/f5/11f5dbba0f8d354ed85b390ebd50a0dee1a3d802e7122b427a7c4f81e4e58377.jpg)](https://web.archive.org/web/20080812000000/https://magic.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/jacevsvraska/productinfo)
 
 [![](http://wizards.com//mtg/images/slider/en/events_05.jpg)](https://web.archive.org/web/20080812000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm)
 
-[![](http://media.wizards.com/images/magic/digital/d14/Sliders/EN_D14_Slider_TryTheGame.jpg)](https://web.archive.org/web/20080812000000/https://magic.wizards.com/magic/digital/DuelsOfThePlaneswalkers.aspx)
+[![](https://i.ormos.uk/66/a5/66a52fabb34a3074dfdf876becc4358cf55ce7913abd645ef85d5fe5b89ffbd1.jpg)](https://web.archive.org/web/20080812000000/https://magic.wizards.com/magic/digital/DuelsOfThePlaneswalkers.aspx)
 
 [![](http://wizards.com//mtg/images/slider/en/digital_01.jpg)](https://web.archive.org/web/20080812000000/https://accounts.onlinegaming.wizards.com/)
 
-[![](http://media.wizards.com/images/magic/tcg/slider/ths/EN_THS_Slider_SetInfo.jpg)](https://web.archive.org/web/20080812000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/1f/1c/1f1c4b95d51d4ed8cdcc101bb70f8b67329b0277a66d67ffd4e1b64c7c87b827.jpg)](https://web.archive.org/web/20080812000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/theros)

@@ -56,7 +56,7 @@ render_recovery: []
 
 ### 5. Phil Napoli & His Bestie Osyp Re-Qualify for the Tour in Back-to-Back Events
 
-![](http://media.wizards.com/2016/events/gpdfw16/GP-DFW16_napoli3.jpg)
+![](https://i.ormos.uk/8d/d7/8dd7de4654d2a105e4955f56f2f2bcc6a36e354567af53e0df4f1f90a4c04847.jpg)
 
 We've been seeing both old-school East-Coasters Phil Napoli and Osyp Lebedowicz more and more frequently at Grand Prix lately. It's been a concerted effort by the two to "give it one last real go."
 
@@ -94,7 +94,7 @@ As powerful as Dredge might be, unbeatable it is not. Player after player fell b
 
 That would be World Champion Brian Braun-Duin, who put in countless hours of practice with Dredge over the past few weeks. It's not easy to navigate through a field with some extremely dedicated hate cards, but Braun-Duin proved that with practice, it's possible.
 
-![](http://media.wizards.com/2016/events/gpdfw16/u-Braun-Duin.jpg)
+![](https://i.ormos.uk/af/21/af213974aad6d3317c09275964200200f0ec2617e417f21919440d08c7892b9d.jpg)
 
 * * *
 
@@ -102,13 +102,13 @@ That would be World Champion Brian Braun-Duin, who put in countless hours of pra
 
 There were so many storylines in Dallas, but one of the most fun was following Corey Burkhart. The three-time Grand Prix Top 8 competitor made a return to his roots and sleeved up Grixis Control for this tournament—after a disappointing run with a more standard archetype. What followed was one of the most impressive runs in Grand Prix history.
 
-![](http://media.wizards.com/2016/events/gpdfw16/m-QF-Burkhart-1.jpg)
+![](https://i.ormos.uk/12/42/124268f8af50920b09f05a882cd5a9cd8215074f72c6c12eaa3245f71f0996ca.jpg)
 
 Playing an [archetype and deck that few considered viable](/en/events/2016/gpdfw16/deck-tech-grixis-control-with-corey-burkhart), let alone well-positioned, Burkhart won early. And kept winning. He won his first 14 matches of the tournament before drawing with Brian Braun-Duin in Round 15 to secure his preferred spot in the bracket heading into the Top 8. 
 
 He defeated Phil Napoli's Infect deck in the quarterfinals, then repeated the feat in the semis against Michael Mei piloting the same deck. In the end he finally fell to Kevin Mackie in the finals, but Burkhart won 16 of the 17 matches he played this weekend, marking one of the best Grand Prix weekends in recent memory.
 
-![](http://media.wizards.com/2016/events/gpdfw16/u-Burkhart.jpg)
+![](https://i.ormos.uk/f6/e3/f6e3ed10f415fb8465763a04396e9d50976722630772be63db4bdf84fcdee5c2.jpg)
 
 * * *
 
@@ -118,10 +118,10 @@ He defeated Phil Napoli's Infect deck in the quarterfinals, then repeated the fe
 
 A deck many considered a relic of another era, or of no era ever, Mackie [tweaked his build](/en/events/2016/gpdfw16/skred-red-with-kevin-mackie) for a few weeks, had it pay off in spades. 
 
-![](http://media.wizards.com/2016/events/gpdfw16/dfw16-mackie_3.jpg)
+![](https://i.ormos.uk/be/bd/bebd15e40b88bf52ae2ccbb9ae9ea664c6b0279ca48b8f9f710aaf3b5a13e6cd.jpg)
 
 Its mix of strong removal and hard-to-answer threats paid off in an exciting finals against Corey Burkhart's Grixis Control. After trading resources in the early game, Mackie set up a board state where he was able to resolve the powerful planeswalker.
 
 Protecting it from Burkhart's [Tasigur, the Golden Fang](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) with a well-timed [Skred](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred), Mackie made Koth go ultimate in Texas, sealing the game, the match and the title for Austin native Kevin Mackie, your Grand Prix Dallas champion!
 
-![](http://media.wizards.com/2016/events/gpdfw16/m-DSC-0071.jpg)
+![](https://i.ormos.uk/ee/0f/ee0f006814fa4ba66eba9289a5d546d3ad72fb51aefeedd3b7cd6ed3d56fce55.jpg)

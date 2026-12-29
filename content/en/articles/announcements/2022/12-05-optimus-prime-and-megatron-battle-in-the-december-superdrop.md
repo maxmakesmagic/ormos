@@ -60,7 +60,7 @@ archive_source:
   sha256: 3d1e3e12a003090abd658e06dc6b557405b08c5d07e3833f2a6d1a2cd046dda8
 render_recovery: []
 ---
-![Secret Lair December 2022 Superdrop with Optimus Prime and Megatron](https://media.wizards.com/2022/images/daily/hw3w2qn8j6r.jpg) 
+![Secret Lair December 2022 Superdrop with Optimus Prime and Megatron](https://i.ormos.uk/96/d3/96d3b75cf162a1a17c20d36ba8bbfcafca932c7ce499fe499a173398f4bcf164.jpg)
 
 Everyone's favorite battle-ready bots have taken on an exciting new form: *Magic: The Gathering* cards! Transformers cards have assembled into three exciting *Secret Lair* drops—from the battle for the AllSpark between Megatron and Optimus Prime to the lands of Cybertron itself, you'll find awesome artwork in each as part of the December 2022 Superdrop.
 
@@ -92,7 +92,7 @@ Hot on the heels of [our TRANSFORMERS team-up in *The Brothers' War*](/en/articl
 
 ## *Transformers: Roll Out or Rise Up*
 
-![Secret Lair Transformers: Roll Out or Rise Up box and cards](https://media.wizards.com/2022/images/daily/gk92xxmczw6.png) 
+![Secret Lair Transformers: Roll Out or Rise Up box and cards](https://i.ormos.uk/90/40/90408fe813c803831a29106733e7828dbb193e4b08eb23cd4fd72a0fe82036ed.png)
 
 ![True Conviction](https://media.wizards.com/2022/images/daily/r3hbmpj9ute.png) ![Dramatic Reversal](https://media.wizards.com/2022/images/daily/qgt2aue58q6.png) ![Fabricate](https://media.wizards.com/2022/images/daily/5fahdjykfmj.png)
 
@@ -119,7 +119,7 @@ Demonstrate the heroism of the Autobots and the villainy of the Decepticons with
 
 ## *Transformers: Optimus Prime Vs. Megatron*
 
-![Secret Lair Transformers: Optimus Prime Vs. Megatron box and cards](https://media.wizards.com/2022/images/daily/3n7dvcxr4y4.png) 
+![Secret Lair Transformers: Optimus Prime Vs. Megatron box and cards](https://i.ormos.uk/e0/b5/e0b5e1504c2173d2571e92ba943020c9d141c8caad8a8691a0e11b94e29001ca.png)
 
 ![Megatron](https://media.wizards.com/2022/images/daily/jd9e8kk37gf.png) 
 
@@ -151,7 +151,7 @@ Optimus Prime. Megatron. The ultimate rivals take their battle to your *Magic* c
 
 ## *Transformers: Non-Foil Bundle*
 
-![Secret Lair Transformers: Non-Foil Bundle](https://media.wizards.com/2022/images/daily/jt7psb9mc6t.png) 
+![Secret Lair Transformers: Non-Foil Bundle](https://i.ormos.uk/93/69/936949f13e47accb231c6b20e60348edc2f153b8c37650106f62c1708d4211f2.png)
 
 After the recent guest appearance in *The Brothers' War*, Transformers cards return with a bundle any fan will want to combine with their collection. This bot bundle is built out of all three non-foil *Secret Lair* drops in the December Superdrop, united in their matte finish and resolved to defend the planet Cybertron.
 
@@ -168,7 +168,7 @@ After the recent guest appearance in *The Brothers' War*, Transformers cards ret
 
 ## *Transformers: Foil Bundle*
 
-![Secret Lair Transformers: Foil Bundle](https://media.wizards.com/2022/images/daily/jta5nwek8z5.png) 
+![Secret Lair Transformers: Foil Bundle](https://i.ormos.uk/72/69/7269eb4ca0a738cb9846a4db7d1c14cf94cd57fb6d236c3f65949588629ecd98.png)
 
 Save the planet Cybertron in style with the combined power (and reflective surfaces) of all three Transformers traditional foil drops in the December Superdrop. Shine bright like the AllSpark and add these shimmering cards to your decks and collection today!
 

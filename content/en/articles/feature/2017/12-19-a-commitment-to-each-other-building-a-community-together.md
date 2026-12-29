@@ -71,7 +71,7 @@ With input from players, retailers, tournament organizers, fans, and staff, this
 
 To that end, expect to see this hanging in play spaces soon.
 
-![](https://media.wizards.com/2017/images/daily/EN_CommunityCommitment.jpg)
+![](https://i.ormos.uk/dd/10/dd10d5d2403a8cb36cffe1180e40ec6a7a29f9581d45a9bafcbd2d472b1dc63d.jpg)
 
 This is our commitment to each other. Think of it as evoking the spirit of our [Code of Conduct](https://web.archive.org/web/20171219000000/https://company.wizards.com/legal/code-conduct), but by the community and for the community.
 

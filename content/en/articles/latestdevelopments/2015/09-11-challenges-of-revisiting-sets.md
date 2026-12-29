@@ -71,7 +71,7 @@ As I mentioned earlier, that meant combining two very different Draft environmen
 
 The Eldrazi proved to be the most difficult part of *Battle for Zendikar*. Part of the problem with them was that they were defined by their size in *Rise of the Eldrazi*, and we didn't feel we could easily make another set where they went even bigger. We also needed this to feel like a real war between the Eldrazi and the plane of Zendikar, which meant having soldiers other than just the titans and some mammoth Eldrazi supported by some spawn. Mark Rosewater quickly hit upon colorlessness to be the "thing" to define the Eldrazi this time, and we went forward with it, creating the devoid mechanic as a way to make the Eldrazi feel like a cohesive group of characters, even if they were inscrutable. By creating a group of Eldrazi that was all over the curve, we could create Eldrazi control or beatdown decks that functioned in a way that was different than the Zendikar decks, but still could be intermixed with cards from the Zendikari side of the conflict.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_18nqULPwEy.jpg)
+![](https://i.ormos.uk/0a/4c/0a4c900e09dfe54f1fcccaec45a294143514e59477d233c8a2c11e2d4f053216.jpg)
 
 Art by [James Zapata](https://web.archive.org/web/20150911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Zapata%22%5d)
 
@@ -85,7 +85,7 @@ Figuring out the Zendikari was pretty straightforward, although still challengin
 
 We knew that the thing that kept landfall in check the first time was just how strong all of the removal was when the original *Zendikar* set came out. Although we are trying to swing the pendulum a little further along the "strong removal" axis than we were in *Theros* block, we still did not fill the environment with the kinds of cards needed to deal with the turn-one [Steppe Lynx](https://web.archive.org/web/20150911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx), turn-two [Plated Geopede](https://web.archive.org/web/20150911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede) draws—and we would rather not have had those kinds of games defining what Standard can look like. Having some period of time where that was a thing was fine, just not the entire lifespan of the set.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_erDyfK4HqD.jpg)
+![](https://i.ormos.uk/ad/0f/ad0fff6ba18958d389bcf0e12b1f33d2d472fa312ccdd825e5589e1f49d9ce4a.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20150911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 

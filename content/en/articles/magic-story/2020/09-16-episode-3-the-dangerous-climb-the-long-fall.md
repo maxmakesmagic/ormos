@@ -68,7 +68,7 @@ archive_source:
   sha256: 99d349e27797fcd43ea17e6fe274dfea0a4b4a7d8234d4bd63967f3913a7a6fd
 render_recovery: []
 ---
-![Sea of Clouds](https://media.wizards.com/2020/images/daily/Sea-of-Clouds_cardart.jpg)
+![Sea of Clouds](https://i.ormos.uk/98/ca/98caf9cc1aac0ef1759c4078e3e12412dcb16418bc15bf1e79aaf829ebf6f363.jpg)
 
 Sea of Clouds | Art by: [Sam Burley](https://web.archive.org/web/20200916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 
@@ -158,7 +158,7 @@ Moments later, the party found themselves standing before a grand cavern.
 
 * * *
 
-![Lithoform Engine](https://media.wizards.com/2020/images/daily/Lithoform-Engine_cardart.jpg)
+![Lithoform Engine](https://i.ormos.uk/cc/c2/ccc28b21688dc72813dc016d022b29f5811cbb6ab3939f4a5ee7d2b676a62f68.jpg)
 
 Lithoform Engine | Art by: [Colin Boyer](https://web.archive.org/web/20200916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Colin%20Boyer%22%5D)
 
@@ -206,7 +206,7 @@ Years of line-slinging had taught Akiri when to push forward. And when to hold b
 
 With her breath caught in her throat, Akiri watched as Nahiri raised a palm under the Lithoform Core, curled her fingers around it, and slowly pulled it toward her.
 
-![Image from Trailer – Nahiri reaching for lithoform core](https://media.wizards.com/2020/images/daily/zrn-nahiri-trailer1.jpg)
+![Image from Trailer – Nahiri reaching for lithoform core](https://i.ormos.uk/15/41/15419c7b9dca7806245194d7fabbb92d7f44cec3866ba2f62ea967d586b42e35.jpg)
 
 For a moment, there was only silence. Just long enough for Akiri to release her breath. Just long enough for her to hope.
 
@@ -250,7 +250,7 @@ Because all they could do now was try to get out of the Skyclave alive.
 
 * * *
 
-![Akiri, Fearless Voyager](https://media.wizards.com/2020/images/daily/Akiri-Fearless-Voyager_cardart.jpg)
+![Akiri, Fearless Voyager](https://i.ormos.uk/fa/df/fadf9341363fe2ae08e8704fcd26befa132201846a3af1ffb6f6c6110dad093a.jpg)
 
 Akiri, Fearless Voyager | Art by: [Ekaterina Burmak](https://web.archive.org/web/20200916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ekaterina%20Burmak%22%5D)
 
@@ -268,7 +268,7 @@ So, she ran behind Akiri and Zareth, anger coiling inside her.
 
 They hit a dead end. Before them, islands of tree-covered ruins floated with nothing between but empty sky and a few hedrons. With a masterful throw, Akiri flung her rope and latched onto a drifting ledge.
 
-![Image from Trailer – Akiri Zareth Nahiri dead end](https://media.wizards.com/2020/images/daily/zrn-nahiri-trailer2.jpg)
+![Image from Trailer – Akiri Zareth Nahiri dead end](https://i.ormos.uk/65/2d/652d5e394fed8d1695077ef8b325d474730feac748209afc036c3b3e02324c23.jpg)
 
 "Quick!" she said, before swinging over to the massive tilted platform below them. Zareth threw another rope, and Nahiri readied hers, but a huge swirling vortex of winds in the distance caught her attention.
 
@@ -304,7 +304,7 @@ It sprang up without warning in a space through the floor of the floating ruin. 
 
 Nahiri turned, and with legs braced, arms outstretched, she grimaced and faced the vortex.
 
-![Image from Trailer – Nahiri facing the vortex](https://media.wizards.com/2020/images/daily/zrn-nahiri-trailer3.jpg)
+![Image from Trailer – Nahiri facing the vortex](https://i.ormos.uk/0a/d7/0ad7aecfa5fc68af06b580236a65a4a89cdbd06b76ae7b8359820006016203e8.jpg)
 
 *I will bend you to my will*, she thought. Like she did to the Roil in Akoum, like she did with Sorin and so many other enemies in the past. She stretched out her fingers and let her rage and her guilt pour out of her with her magic.
 
@@ -334,7 +334,7 @@ The Core in her satchel was whispering again, but Nahiri wasn't listening. She w
 
 * * *
 
-![Cinderclasm](https://media.wizards.com/2020/images/daily/Cinderclasm_cardart.jpg)
+![Cinderclasm](https://i.ormos.uk/d9/e1/d9e12c4b9babb329daf0a5ff34944d2f00f79e38d941510c2cf3df2238e8e13b.jpg)
 
 Cinderclasm | Art by: [Campbell White](https://web.archive.org/web/20200916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Campbell%20White%22%5D)
 
@@ -376,7 +376,7 @@ She heard Akiri cry out from a distance, and Nahiri shifted her glance toward th
 
 In the same instant, the elemental growled at Nahiri and lunged.
 
-![Image from Trailer – Nahiri facing the elemental](https://media.wizards.com/2020/images/daily/zrn-nahiri-trailer4.jpg)
+![Image from Trailer – Nahiri facing the elemental](https://i.ormos.uk/6b/ee/6bee2ed003336f6ed43a5b0e5791ef2e8b766f02ed8368976f04e37e05cb6786.jpg)
 
 That was when Nahiri decided.
 
@@ -396,7 +396,7 @@ Akiri's agonized voice broke the silence. "Zareth!"
 
 * * *
 
-![Wasteland](https://media.wizards.com/2020/images/daily/znr-wasteland_cardart.jpg)
+![Wasteland](https://i.ormos.uk/27/3e/273e3e5e20a0016f18b526dc50d4a5022b0bd9d022613ce3f2876b7c309338b7.jpg)
 
 Wasteland | Art by: [Adam Paquette](https://web.archive.org/web/20200916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -436,7 +436,7 @@ The hedron sparked and dark energy reached out from it, coursing through her, an
 
 And closer.
 
-![Image from Trailer – Akiri Frozen](https://media.wizards.com/2020/images/daily/zrn-nahiri-trailer5.jpg)
+![Image from Trailer – Akiri Frozen](https://i.ormos.uk/ce/06/ce067a54f1a8cde99f4b968791218e9e623a5671d38dc661c9ab0ab69bc6c960.jpg)
 
 Calmly, Nahiri took the Lithoform Core from her nerveless hand.
 
@@ -454,4 +454,4 @@ The last thing Akiri saw was Nahiri standing, with a cold, calculated look in he
 
 Then there was only sky. Endless and cruel.
 
-![Image from Trailer – Nahiri looking down at Akiri](https://media.wizards.com/2020/images/daily/zrn-nahiri-trailer6.jpg)
+![Image from Trailer – Nahiri looking down at Akiri](https://i.ormos.uk/23/ef/23ef0317e4128d4bb51fbcf303ea53a6a1bdfb69d3ad7ddd9433e8cb561dfbcd.jpg)

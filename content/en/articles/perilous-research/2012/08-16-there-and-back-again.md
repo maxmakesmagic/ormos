@@ -229,7 +229,7 @@ Welcome to the latest edition of Perilous Research. Last week, an examination of
 
 By last Saturday, Delver had once again found itself on top of the metagame. New decks, like Infect, emerged and punished non-Delver archetypes. Here's the breakdown of the 4–0 decks from last Saturday's Daily events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr208_chart_2.jpg) 
+![](https://i.ormos.uk/7c/ec/7cecf3c026ea7cff125c56f3a504185dcb3ade686bc7c8eec1bb8c5bcb1e10e9.jpg)
 
   
 
@@ -668,7 +668,7 @@ Standard is becoming more diverse, but the formats age has a lot of people playi
 
 Pauper has been gaining a lot of popularity in the last few weeks. The format is more diverse than any point I can remember and the tournaments offer the same prizes, but the decks are significantly less expensive than those of other formats. Bushwhacker Storm, the most degenerate deck in the current format, continues to perform well, but this week we see that Infect and Eight Post are starting to make some waves. Here's a breakdown of the decks that went 4–0 in last Saturday's Pauper Dailies.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr208_pauper_chart_2.jpg) 
+![](https://i.ormos.uk/25/97/25979e27d6c984d13b6e3eda335af7bf965f0b8696b7c8848ec239d6ef807ca9.jpg)
 
   
 

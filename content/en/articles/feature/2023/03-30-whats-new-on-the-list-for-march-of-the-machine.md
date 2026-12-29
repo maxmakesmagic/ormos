@@ -93,7 +93,7 @@ Cards from *The List* can be found in Set Boosters, appearing about 25% of the t
 
 You can identify a card from *The List* by looking for the Planeswalker symbol in the lower left corner of the card, similar to [Mystery Booster cards](/en/articles/feature/2019/11-12-mystery-booster-revealed):
 
-![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://media.wizards.com/2023/images/daily/list_symbol.png) 
+![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://i.ormos.uk/c2/4d/c24d387c194f18ec73b74c0938ca803642afdf83ad93270a46ee01e0a39f3456.png)
 
 Below you'll find the cards that have been added to *The List*, and those that are dropping off to make room for the new additions. Finally, you'll also find a complete list of all the cards currently on *The List*.
 

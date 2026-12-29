@@ -118,7 +118,7 @@ Now, these plays you're making—they're not random chance. Every decision you m
 
 Consider going to the grocery store. You don't just grab an item every five feet and toss it haphazardly into your cart. (Well, unless you're on Supermarket Sweep.) No: everything you put in your cart has a purpose. You buy bread because you want it for sandwiches. You buy eggs because you intend to bake a cake sometime before those eggs go bad. And, if you're me, you buy three containers of hummus to ensure you don't accidentally run out.
 
-![](http://media.wizards.com/2016/images/daily/BB20160602_Food.jpg)
+![](https://i.ormos.uk/fd/7d/fd7d956c87ff3ea4cb34569dd63520f7924c776e7e3888bca67708697b7e51e3.jpg)
 
 Those are all decisions with intent—and to your intent, it doesn't matter at this moment if you actually do end up baking a cake with those eggs, or if you really need that third container of hummus, because at the time you definitely believed you did.
 
@@ -206,7 +206,7 @@ The first is just how the game would often proceed. But imagine, for a moment, w
 
 *What does* Mark *playing a [Westvale Abbey](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey) mean?*
 
-![](http://media.wizards.com/2016/images/daily/BB20160602_Abbey.png)
+![](https://i.ormos.uk/5f/2c/5f2ca727929d044f4a550dc555282231c9e84df5f02192d0f8f23179c4c76d54.png)
 
 Why would Mark lead with [Westvale Abbey](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey)?
 
@@ -226,7 +226,7 @@ You're playing *Shadows over Innistrad* Limited against Jimmy and are in the lat
 
 Let's ask ourselves our fundamental question here: *What does that mean?*
 
-![](http://media.wizards.com/2016/images/daily/BB20160602_Prophet.png)
+![](https://i.ormos.uk/8b/1d/8b1d5675bbbe58733d80d344fd3f7ea1f5666e618144b8b2b36ec5afaf8db0e7.png)
 
 Well, let's run through it.
 
@@ -240,7 +240,7 @@ This could mean a couple things. Maybe he drew a mediocre spell and wants to mak
 
 Madness!
 
-![](http://media.wizards.com/2016/images/daily/BB20160602_Madness.png)
+![](https://i.ormos.uk/0e/69/0e69ef78c6ac3e09088579b1abe453a6bf4cc6c4d06de5e382f79fcb202b460b.png)
 
 You can cast anything with madness at instant speed when you discard it. This play makes by far the most sense if he drew a madness card, so it's reasonable to conclude that is what your opponent has.
 
@@ -254,11 +254,11 @@ Here's a good example.
 
 Once again, back to *Shadows over Innistrad* Limited. Your opponent, Kimberly, has been playing well all match, and is playing green-white. She untaps, plays a [Thraben Inspector](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector), and attacks you with her creatures.
 
-![](http://media.wizards.com/2016/images/daily/BB20160602_Board1.png)
+![](https://i.ormos.uk/6f/34/6f34c861831846662cd788a4528d23cb6434927099ad31934380ff26535c870c.png)
 
 *What does this attack mean?*
 
-![](http://media.wizards.com/2016/images/daily/BB20160602_Thraben.png)
+![](https://i.ormos.uk/c9/fe/c9febf9b00f267e213204ce4914e54f14e40eb485167c46315ff46d12965a725.png)
 
 If the gigantic [Thraben Inspector](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) with a question mark above didn't *Clue* you in (har har), here's the weird thing: Kimberly cast [Thraben Inspector](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) precombat. Normally in *Magic*, it is strategically correct to wait as long as possible to cast your spells—so creatures are often cast in the second main phase. The break from the norm here is that she cast it *before attacking*.
 
@@ -300,7 +300,7 @@ I'll end with one of my favorite *Magic* stories, illustrating how this kind of 
 
 It was years ago, during *Time Spiral* block Constructed. Hall of Famer Luis Scott-Vargas and Paul "Paul" Cheon were playing a control mirror match.
 
-![](http://media.wizards.com/2016/images/daily/BB20160602_LSVFFs.jpg)
+![](https://i.ormos.uk/75/7b/757b0746a504c977e8d00a1f5804e17303a9dc6f0fe7259ed39391cb2e40e6f1.jpg)
 
 This deck, built around [Mystical Teachings](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings), featured tons of reactive spells and ways to counter each other's plays.
 

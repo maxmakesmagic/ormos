@@ -60,7 +60,7 @@ Floch had built a green-blue-red Temur deck, Patarca brought Jeskai with mostly 
 
 In the first game, Floch launched a relentless assault: [Smoke Teller](https://web.archive.org/web/20141129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoke+Teller), morph, another morph, [Bring Low](https://web.archive.org/web/20141129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low). Also being brought low—on life—was Patarca.
 
-![](http://media.wizards.com/2014/events/gpstr14/fm5_patarca.jpg)
+![](https://i.ormos.uk/b5/4d/b54d5135c513821881c029b1063dbcaa5a6c87803c7228fbd92b907e8413123e.jpg)
 
 *Humberto Patarca*
 

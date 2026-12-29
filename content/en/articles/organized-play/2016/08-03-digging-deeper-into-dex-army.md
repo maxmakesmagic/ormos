@@ -74,7 +74,7 @@ Edel's ability to gather the very best from Brazil—and soon the rest of Latin 
 
 Today, DEX Army features many of the greatest players from around the world, including Artur Villela (finalist of last year's [Grand Prix San Diego](/en/articles/event-coverage/undated/grand-prix-san-diego-2015)), Thiago Saporito (with back-to-back Platinum years after making Top 8 at both a Pro Tour and a World *Magic* Cup), Javier Dominguez (a Spaniard with multiple Grand Prix Top 8s), Dan Ward (an American with multiple Grand Prix Top 8s), and many emerging competitors such as Marcos Frietas (a new-to-Silver player after several Pro Tours) and Santiago De Paoli (an Argentinian attending just his second Pro Tour with *Eldritch Moon*).
 
-![DEX Army](http://media.wizards.com/2016/images/daily/OP20160803_DEX.jpg)
+![DEX Army](https://i.ormos.uk/7a/6a/7a6a1419ee9c05d9c6d5d4922ac1e48c1eb8855dda4f85d47a2f642fec6c0c06.jpg)
 
 *Members of DEX Army pose for a team photo at Pro Tour* Shadows over Innistrad*, with their leader Willy Edel front and center.*
 
@@ -96,7 +96,7 @@ Edel, as the ultimate leader of the ever-changing group, found communication and
 
 The high turnover rate—staying on the Pro Tour is difficult even for some of the game's greatest—is one of the biggest differences for DEX Army: over 50% of the members change between each Pro Tour. Still, Edel is endlessly optimistic each time. "That's our big disadvantage since our roster always changes a lot," he said. "We are still \[at\] the point of trying several methods to better playtest. Constructed usually goes a bit better and more organized, but we are still crawling \[with regard\] to organized Limited testing. We are improving quickly. Having two Draft Master contenders (Marcio Carvalho and Thiago Saporito) in the team helps a lot!"
 
-![Collective Effort](http://media.wizards.com/2016/images/daily/cardart_EMN_Collective-Effort.jpg)
+![Collective Effort](https://i.ormos.uk/76/af/76af29a400c3282f5c37e330dab8a3bcff7da375fd0cfcfd0aa66c27e20da1f3.jpg)
 
 [Collective Effort](https://web.archive.org/web/20160803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Effort) | Art by [Eric Deschamps](https://web.archive.org/web/20160803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 

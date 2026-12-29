@@ -86,7 +86,7 @@ render_recovery: []
 ---
 Vronos, Elite Inquisitor, steadied his silver-chased crossbow and took aim. The blessed bolt snapped away and dove with a spray of gore into the heart of the accursed one. The woman dropped without a sound. Beside her wailed a child barely old enough to walk. It crawled over to the still breast of its mother, whose life blood still mingled with the village mud.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_eliteinquisitor.jpg)
+![](https://i.ormos.uk/84/39/843911a9ad874ea598bf65290ad9f530456f37e041406dfe9a1fecdff9b187e5.jpg)
 
 [Elite Inquisitor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Inquisitor) | Art by [Jana Schirmer & Johannes Voss](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Jana%20Schirmer%20&%20Johannes%20Voss%22%5D)
 
@@ -114,7 +114,7 @@ Vronos rarely dreamed. But that night his slumber was troubled by terrible visio
 
 Vronos roared and threw himself upright, knocking the monster off him. His own blood drowned his vision. He could hear it scrabbling, readying another attack, but Vronos found the hilt of his sword and brought it up in a scything arc. The blade shivered as it cut into flesh, and the weight of the brute fell away.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_mercilesspredator.jpg)
+![](https://i.ormos.uk/b7/17/b717ea26a7e19bc82ce5594535e5e43ff22d9ebd805878bcba4e76fa7c9c671d.jpg)
 
 [Merciless Predator](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Predator) | Art by [Michael C. Hayes](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michael+C.+Hayes%22%5D)
 
@@ -138,7 +138,7 @@ The world went dark.
 
 * * *
 
-![](http://media.wizards.com/2014/images/cardart/cardart_arcanesanctum.jpg)
+![](https://i.ormos.uk/6a/a8/6aa8877eeff4ca44437f7b00a1e5eea0de2e09ff225134c9876f5c22a1de8e62.jpg)
 
 [Arcane Sanctum](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Sanctum) | Art by [Anthony Francisco](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Anthony+Francisco%22%5D)
 
@@ -154,7 +154,7 @@ It scrutinized him wordlessly for a few seconds and then turned toward the other
 
 The blue one returned its gaze to him and blinked, once, twice. "This one is new to its abilities. This one might be of value. We have not seen one such since the Knight."
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_140109.jpg)
+![](https://i.ormos.uk/8b/fb/8bfbb1f1e97b5d2cb3697d2d147dd8e6620c1fa4a8cd1dba0fa432fb93744014.jpg)
 
 Art by [Chippy](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chippy%22%5D)
 
@@ -176,7 +176,7 @@ He pledged himself anew to her service. He begged her to task him with the most 
 
 * * *
 
-![](http://media.wizards.com/2014/images/cardart/cardart_maskofavacyn.jpg)
+![](https://i.ormos.uk/1c/0d/1c0d384a574f357885dc720db7c60e0dff0e9eea9fe5dd096f21149d9db66a5a.jpg)
 
 [Mask of Avacyn](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Avacyn) | Art by [James Paick](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Paick%22%5D)
 
@@ -190,7 +190,7 @@ One morning, a warrior angel appeared. She spread her shining wings over Vronos 
 
 * * *
 
-![](http://media.wizards.com/2014/images/cardart/cardart_avacynangelofhope.jpg)
+![](https://i.ormos.uk/9f/ba/9fba7bc9daf4a27ad09ea5859bb34dea7270677bba11fb2ce386ad159569e0fd.jpg)
 
 [Avacyn, Angel of Hope](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Angel+of+Hope) | Art by [Jason Chan](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Chan%22%5D)
 

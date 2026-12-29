@@ -76,7 +76,7 @@ Bob Maher
 
 How many copies of [Jace, Architect of Thought](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) does it take to get to the bottom of your opponent's life total? It took Pro Tour Hall of Famer Bob Maher six copies across three games with his [Bant](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) Control deck to defeat Pro Tour *Gatecrash* Top 8 competitor and fellow longtime player Eric Froehlich with his Jace-laden Esper Control.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r5_froehlich_maher.jpg)  
+![](https://i.ormos.uk/ca/6b/ca6b3fa6cbdeec0a137d3443fb176b42381d57d875ff546804ea3c3a67f7f9f5.jpg)\
 *Eric Froehlich and Hall of Famer Bob Maher both made Pro Tour Top 8 appearances a decade ago. For these two veterans, the age-old game of draw-go and [Fact or Fiction](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)s is familiar territory.* 
 
  
@@ -87,7 +87,7 @@ Maher's last Pro Tour Top 8 appearance was also a decade ago at Houston in 2002.
 
 The shorthand for [Jace, Architect of Thought](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought)'s second ability is "mini [Fact or Fiction](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)", a spell both players were once well-versed with a decade ago. Then, like now, the ability to pull ahead in cards determines the winner in control mirrors. It was an important component to these decks. "I was just never able to cast a Jace on time," Froehlich said at the end of the match. "He had the advantage the whole game," referring back to Maher's steady dominance on the back of his early Jace.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r5_maher.jpg)  
+![](https://i.ormos.uk/dd/2a/dd2a140d3d4b34a27a06941581135a810c596eb008c65c23bee0176d8ff74a5b.jpg)\
 *Maher moves quickly through Game 1 on the back of [Jace, Architect of Thought](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought)'s powerful card drawing.* 
 
  
@@ -102,7 +102,7 @@ Despite playing control decks, about half the time was left in the round. A judg
 
 But even the third game was tilted from the start. Maher took an aggressive start with a turn three [Loxodon Smiter](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) into a turn four [Jace, Architect of Thought](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought). Froehlich was quick to use the [Away](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Away) side of [Far & Away](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Far+%26+Away) to send the [Smite](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite)r packing, but Jace was beginning to put in the work for Maher, drawing extra cards most turns. Maher protected his Jace with [Cancel](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel), stopping Froehlich's [Detention Sphere](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), allowing Froehlich to resolve [Blood Baron of Vizkopa](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa) which Maher wasted no time in destroying with [Supreme Verdict](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). Froehlich then tried to kill Jace again by playing his own copy. The ensuing [Cancel](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)-[Dispel](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel)-[Dispel](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) counterspell war was won by Maher, who went on to play [Ætherling](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) with plenty of mana to back it up.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r5_froehlich.jpg)  
+![](https://i.ormos.uk/cb/4d/cb4d3aa36fe2c7b88f34d3565c229d959e1013483d1d3667e01f25813077deaf.jpg)\
 *Froehlich evened things up in the second game, but ultimately succumbed to Maher's Jace advantage in the third game.* 
 
  

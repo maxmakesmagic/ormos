@@ -108,7 +108,7 @@ Maybe they had just a little *too* much fun…
 
 And, of course, what’s a Grand Prix without an appearance from some of your favorite planeswalkers?
 
-**![](http://media.wizards.com/2017/events/gpsa17/m_GP_SA17_Planeswalkers.jpg)**
+**![](https://i.ormos.uk/56/d4/56d45979ac10c36b530584f1453789726660b82766ca36e4d3f3e65c467b936a.jpg)**
 
 * * *
 
@@ -118,7 +118,7 @@ A week after a run to the semifinals of Grand Prix Orlando – his first Top 8 i
 
 Still, it proved that last weekend was no fluke for Pikula, who will find himself back on the Hall of Fame ballot later this year after making his return to *Magic* over the past two years. The journey back hasn’t been easy for Pikula, but as he demonstrated in Texas, he’s back. And players who have eagerly rooted for him along that journey couldn’t be happier.
 
-**![](http://media.wizards.com/2017/events/gpsa17/m_GP_SA17_Undefeated.jpg)**
+**![](https://i.ormos.uk/a5/4f/a54fa3db98ebac19c3243ed1a2915b88634a2131d5fc3084942386b8dec78081.jpg)**
 
 * * *
 
@@ -134,4 +134,4 @@ But Prost – celebrating his 25th birthday in style – found quite the string 
 
 Congrats to Orange, Jansen and Prost, the champions of Grand Prix San Antonio!
 
-**![](http://media.wizards.com/2017/events/gpsa17/m_GP_SA17_WinnerTwitter.jpg)**
+**![](https://i.ormos.uk/33/8e/338eac5a0189080b28fa5979b4f5e5acf01851db39fabb6e9fc5a7ca13e5997a.jpg)**

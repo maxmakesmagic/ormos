@@ -63,9 +63,9 @@ render_recovery: []
 ---
 Brad Nelson finally put together some wins in Week 6. The Standard superstar has been dominant in recent years at the Grand Prix level, but only managed to win one match in the first half of the Standard Super League season. Last week he crushed everyone with a Green Devotion deck that splashes red for [Dragonlord Atarka](https://web.archive.org/web/20150609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) and [Xenagos, the Reveler](https://web.archive.org/web/20150609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) and now finds himself one good week away from playoff contention.
 
-![](http://media.wizards.com/2015/mtgo/6-9-2015_img1.jpg)
+![](https://i.ormos.uk/7a/a5/7aa5b4e4148d4775b65a7755eb94fd815342674213fe4134f9df003f7f38b796.jpg)
 
-![](http://media.wizards.com/2015/mtgo/6-9-2015_img2.jpg)
+![](https://i.ormos.uk/fc/3f/fc3f9bd2cd619d824da76b3e6daa7a12f79e386bef4c40714ba52a7e00aaa1a7.jpg)
 
 * * *
 
@@ -83,4 +83,4 @@ Mathematically speaking, everyone is still alive, though it will be pretty tough
 
 Tune in Tuesday at 6:00 p.m. Pacific Time (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic) to watch this crucial week of games! Check [MTGO.com](https://web.archive.org/web/20150609000000/http://magic.wizards.com/en/game-info/products/magic-online) at the same time to see the [decklists](/en/articles/magiconline/2015/07-01-standard-super-league-decklists) that players will be using in the upcoming episode.
 
-![](http://media.wizards.com/2015/mtgo/6-9-2015_img3.jpg)
+![](https://i.ormos.uk/60/30/6030bae720f985cf8ca8aa949b735bf847b856d607d450dd041def7d30599a34.jpg)

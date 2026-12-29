@@ -80,13 +80,13 @@ Previous story: [Bloody Instructions](/en/articles/magic-story/2016/08-17-bloody
 
 Party planning takes time. Why, the last time we held an event at the embassy, I spent a week doing nothing but negotiating with interior designers and patissiers to ensure that our decorative emblems were correct and complementary shades of blue. The queen claims that Brago left a will naming her his heir, which is laughable enough (I don't mean to disparage the spectrally advanced, but *estate planning* rarely enters into their concerns), but let's talk about the true proof of her deception—on the *very day* that she announces her ascension, the throne room is immediately decorated in Black Rose tapestries, the guards all have Black Rose emblems on their shields, there are Black Rose flags flying over the capital. The citizens are openly wondering how she managed to convince the Custodi to legitimize her crowning, but I just want to know how she managed to commission this much embroidery from every seamstress and tailor in the city without anyone noticing.
 
-![Art by Titus Lunter](http://media.wizards.com/2016/images/daily/c4rd4r7_enWP15Oens.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/c3/54/c354f6816849efdf4f86735bb4421a6ee138bc51970ca6dd7cd32ce8db504cff.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20160824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
 Now to the matter of Brago's death. (Second death? Additional death? I didn't know we needed a term for this, but apparently we do.) My access to the new queen's court has been limited, but the best picture I can piece together from rumor and innuendo is as follows: an assassin infiltrated the palace, by some accounts walking through stone walls, in order to reach Brago's chambers. Exactly how you kill (permanently kill? Extra kill? I'm going to task a writer to come up with a term for this, or it will drive me mad) a ghost remains unknown, but visitors to court say that the new queen's crown seems to glow with the same spectral energy that used to be associated with the visage of Brago himself.
 
-![Art by Kieran Yanner](http://media.wizards.com/2016/images/daily/c4rd4r7_x74VOPOYip.jpg)
+![Art by Kieran Yanner](https://i.ormos.uk/f6/a2/f6a213cb710efe3267e9dac08aed4fb5d402a222000ae32088a11ea7ab609f53.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20160824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -102,7 +102,7 @@ A delightful young woman whose taste in hats is beyond compare, Selvala has twic
 
 I spoke to Selvala at a riverside cafe and extended our hand in friendship—did you know that she still has cousins in Trest with whom she corresponds regularly? (A summary of those correspondences has been made available through the State Security Act, and are available for review.) We spoke at length of her current predicament—the newly minted queen will not entertain Selvala's presence in court, and she has little interest in allying with Captain Adriana, due to the latter's indifference to issues that she holds dear.
 
-![Art by Tyler Jacobson](http://media.wizards.com/2016/images/daily/c4rd4r7_fzw8E78S3K.jpg)
+![Art by Tyler Jacobson](https://i.ormos.uk/94/e1/94e15fb3c222055b6a429ec7fcf09573d757842d11875e5b1ff524cb702bb543.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20160824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -120,7 +120,7 @@ Alas, poor Adriana. Her love for the city is firm and unyielding, yet when Brago
 
 Before that end comes, however, she seems to have her heart set on causing as much unrest in the name of righteousness as possible. I reached out to her via messenger, but the messenger returned with a broken nose and a completely ruined shirt. The nose will heal, but alas, I believe there is nothing to be done for the shirt.
 
-![Art by Chris Rallis](http://media.wizards.com/2016/images/daily/c4rd4r7_kQEDKSesWJ.jpg)
+![Art by Chris Rallis](https://i.ormos.uk/b8/e9/b8e99ee17b53af98ba9e061bc619bf444f71b27dc99b02fa01d664a616fbee03.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20160824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -146,7 +146,7 @@ In the streets, some call her usurper. I've heard scoffing references to her "po
 
 She intends to rule.
 
-![Art by Daniel Ljunggren](http://media.wizards.com/2016/images/daily/c4rd4r7_HQi1zbUywS.jpg)
+![Art by Daniel Ljunggren](https://i.ormos.uk/44/a6/44a6e8ca0cdff96843f6f3866a31eac69a05977aaf754837ad96ad7af0985a22.jpg)
 
 Art by [Daniel Ljunggren](https://web.archive.org/web/20160824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 
@@ -162,7 +162,7 @@ Leovold
 
 I love goblins. I know what you're thinking, but it's true! A goblin, by his nature, helps us understand ourselves. A goblin is everything we are not: aggressive, savage, uncouth, and loud. When a goblin truly embraces his nature, and becomes the pinnacle of what he is capable of, I cannot help but find him endearing. This would be the case with Grenzo, if I were not somewhat concerned that he and his rabble will murder me in the night alongside everyone I hold dear.
 
-![Art by Svetlin Velinov](http://media.wizards.com/2016/images/daily/c4rd4r7_82kpW9ggkn.jpg)
+![Art by Svetlin Velinov](https://i.ormos.uk/7b/2b/7b2b7db62f11e34153c25460d199711c9d071dba020af241eceba6fc8ce7f923.jpg)
 
 Art by [Svetlin Velinov](https://web.archive.org/web/20160824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -170,7 +170,7 @@ Grenzo was content to be part of the machinery of Paliano; he had maneuvered him
 
 In the absence of Brago's patronage (and it is entirely unclear what the inciting event was that led the former king to tolerate and encourage Grenzo's operations), Grenzo has adopted a different tactic, one that simultaneously surprises me more and less than the ones he has employed before—open rebellion. He incites mobs to violence, not directed at the new queen per se, but at the idea of the city itself. He has twice now taken advantage of large gatherings assembled by Captain Adriana, infiltrating them, turning a peaceful demonstration into a violent mob. His goals are now completely opaque to me—he is certainly not establishing himself in a position of power, unless you consider attempting to bring about the downfall of *all* positions of power a means to that end.
 
-![Art by Steve Prescott](http://media.wizards.com/2016/images/daily/c4rd4r7_7lD70Yjxl8.jpg)
+![Art by Steve Prescott](https://i.ormos.uk/83/8c/838c6596d200bae3a5283af36b3266745fc7b6e038e62872f6f6847b8c4931c1.jpg)
 
 Art by [Steve Prescott](https://web.archive.org/web/20160824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Prescott%22%5d)
 
@@ -188,7 +188,7 @@ To Her Majesty Queen Marchesa, the Black Rose, first of her name, head of the co
 
 Per your instruction, I have gathered the following information regarding the recently appointed ambassador from the city-state of Trest. He has been making his presence known in the city by hosting elaborate parties, banquets, and other displays with the express intent of "cultural exchange."
 
-![Art by Howard Lyon](http://media.wizards.com/2016/images/daily/c4rd4r7_Qq8SfNSgNX.jpg)
+![Art by Howard Lyon](https://i.ormos.uk/f3/0b/f30b0f0ef68c44ccaefee11f6fde37819da73ae7c184d379ad8ae3b4c04abf20.jpg)
 
 Art by [Howard Lyon](https://web.archive.org/web/20160824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 
@@ -196,7 +196,7 @@ The Trestians seem to struggle with our cultural norms, and opt for a display of
 
 The embassy does retain a small armed contingent of guards; given the size of the embassy staff, this is unsurprising, and while the guards seem well-trained, they are certainly not on any sort of aggressive footing, seemingly happy to wonder at the sights and sounds of the greatest city in Fiora.
 
-![Art by Anthony Palumbo](http://media.wizards.com/2016/images/daily/c4rd4r7_IqpQgxdbx8.jpg)
+![Art by Anthony Palumbo](https://i.ormos.uk/58/0d/580d9f06e4d102c47dba1acbd9a4ec2a0b5d91aeba9fea5a9e43829fc9c9540b.jpg)
 
 Art by [Anthony Palumbo](https://web.archive.org/web/20160824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anthony+Palumbo%22%5d)
 

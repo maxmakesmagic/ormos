@@ -64,7 +64,7 @@ In the battles to achieve a truly astonishing 9-0 Day 1 finish, five emerged fro
 
  
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_reyes-jeskai.jpg)
+![](https://i.ormos.uk/65/b2/65b276fafe841d859ea630bf69657e69f0a846ebb128bc0a9bf423aa031a6a89.jpg)
 
  
 
@@ -72,7 +72,7 @@ In the battles to achieve a truly astonishing 9-0 Day 1 finish, five emerged fro
 
  
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando-southworth-mardu.jpg)
+![](https://i.ormos.uk/b9/86/b986bfbc6e31615045f8469a1c3367cef0857b7b185c85d3d9b111cea386fe70.jpg)
 
  
 

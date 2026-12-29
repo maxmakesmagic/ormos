@@ -93,7 +93,7 @@ render_recovery:
 ---
 As [in-store play becomes available again at more and more locations](https://web.archive.org/web/20210824000000/https://locator.wizards.com/) around the world, we're excited to share our new [Pioneer Challenger Decks](https://web.archive.org/web/20210824000000/https://magic.wizards.com/en/products/pioneer-challenger-decks) with players on October 15! While [April's Challenger Decks are focused on the Standard format](/en/articles/feature/2021/02-12-challenger-decks-2021), these decks are built to battle in Pioneer!
 
-![Pioneer Challenger Decks 2021](https://media.wizards.com/2021/images/daily/1o5XsDXBas.png)
+![Pioneer Challenger Decks 2021](https://i.ormos.uk/db/15/db1552d0c8de3f619ca3ca29505a79cb3ffa69b3f066934d66ca81048e3ae6c4.png)
 
 Four different 75-card decks—each featuring a different strategy—are ready to play out of the box. Each Challenger Deck comes with a complete 60-card main deck and a 15-card sideboard, perfect for the next event at your local game store.
 

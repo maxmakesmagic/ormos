@@ -84,7 +84,7 @@ It was the same in every military camp—or that's how it seemed to Oret for the
 
 He was a cartographer for Commander Faiso, one of the few humans Dragonlord Dromoka and her scalelords respected enough to consult in matters of war. As such, Oret had leave to come and go as he needed. He had ridden through the night, and as he passed through the camp, he was being tugged in opposing directions by hunger and weariness. There were pockets of soldiers huddled around cookfires, and the smell of meat cooking in fat tipped the odds in favor of hunger.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SaltRoadQuartermasters.jpg)
+![](https://i.ormos.uk/bb/5f/bb5ff85399b07c21dd1e993e086d7734b53f6b133ba68186b12a6b115efdc4d6.jpg)
 
 [Salt Road Quartermasters](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salt+Road+Quartermasters) | Art by [Anthony Polumbo](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anthony+Palumbo%22%5d)
 
@@ -108,7 +108,7 @@ The younger soldier turned to her comrade on her left. "Yeffa! *You* were there!
 
 Yeffa waved a hand dismissively at him. To Oret, it seemed a practiced gesture, and he watched as the veteran leaned in closer to the others. Yeffa was whispering, clearly reveling in the thrill of the forbidden. "Though I was across the battlefield, I know what I saw. From nowhere, their shrieks came, followed by riders beyond count, all charging into our left flank."
 
-![](http://media.wizards.com/2015/images/daily/cardart_PitilessHorde.jpg)
+![](https://i.ormos.uk/37/24/3724e83f8e7f30da38d078806b16ebb9ade904b840db555b6e15ee3820552682.jpg)
 
 [Pitiless Horde](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitiless+Horde) | Art by [Viktor Titov](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Viktor%20Titov%22%5d)
 
@@ -140,7 +140,7 @@ The soldiers clung to every one of Oret's words that followed.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Mountain.jpg)
+![](https://i.ormos.uk/b5/be/b5be262ba0977504b3467461c0a9319b632c78ee01b1f312fbc50b2f2e5bdaee.jpg)
 
 [Mountain](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394630) | Art by [Noah Bradley](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Noah+Bradley%22%5D)
 
@@ -156,7 +156,7 @@ The captain wheeled about so suddenly that Oret was almost thrown from his saddl
 
 Oret saw him, his scalelord, the dragon to whom he was bonded. The scalelord had a smaller, four-winged dragon pinned beneath his massive arms. As Oret watched, lightning erupted from the smaller dragon's mouth. His scalelord tumbled backward as the other dragon flew away.
 
-![](http://media.wizards.com/2015/images/daily/cardart_StormwingDragon.jpg)
+![](https://i.ormos.uk/c0/c1/c0c141c6c2583416c0fd5d3c501ec6045ce75592915160611363385dc7472281.jpg)
 
 [Stormwing Dragon](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormwing+Dragon) | Art by [Svetlin Velinov](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Svetlin%20Velinov%22%5d)
 
@@ -184,7 +184,7 @@ The orc roared once more, this time forming a sound that Oret could discern. "Gv
 
 Oret knew the name. Gvar, the orc who led the attack on Sandsteppe Gateway. Beneath the shadow of Kolaghan dragons, Gvar stormed the walls, dislodged its Dromoka defenders, and drove the survivors into the wilderness.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Warbringer.jpg)
+![](https://i.ormos.uk/3a/9a/3a9ab5f7e3a833981c999924f7d658e21408f46e43a04d5322434a44843842be.jpg)
 
 [Warbringer](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warbringer) | Art by [Raymond Swanland](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raymond%20Swanland%22%5d)
 
@@ -262,7 +262,7 @@ Gvar, the shamans, all of the Kolaghan raiders—they didn't stand a chance.
 
 During the carnage, the storm clouds overhead swelled. As Anafenza caught, and cut down the last of Gvar's warriors, lightning split the sky, thunder shook the canyon, and the clouds spilled out their contents. Dragons of Kolaghan's brood descended from the sky.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonTempest.jpg)
+![](https://i.ormos.uk/d7/ec/d7ec8fac8914e4315a4eaa191eb113094685b1ec24c2e8c7337b96499d1f5948.jpg)
 
 [Dragon Tempest](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Tempest) | Art by [Willian Murai](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Willian+Murai%22%5d)
 
@@ -270,7 +270,7 @@ Oret was stuck between the horror composed of spirits and death before him, and 
 
 The lead dragon tucked its four feathered wings back and fell into a dive at Oret's spirit-shrouded captain. There was no hesitation, no moment of panic or fear. Anafenza simply looked skyward, and all at once, the spirits within her streaked up toward the clouds to meet the dragon. They moved as a massive bolt of golden light, and at its advance the dragon tried to reverse course. Too late, though, for the bolt tore through scales and flesh and bone.
 
-![](http://media.wizards.com/2015/images/daily/cardart_RadiantPurge.jpg)
+![](https://i.ormos.uk/14/ab/14aba3c4d2e03262cb4018a63fe09c9c23f73ce97661a8e6d07453994c4568aa.jpg)
 
 [Radiant Purge](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Purge) | Art by [Igor Kieryluk](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Igor%20Kieryluk%22%5d)
 
@@ -306,7 +306,7 @@ A sudden gust riled the sand, and they felt the air in their ears compress. Wing
 
 "Captain, please," Oret said. "Not now." But Oret knew, as he was sure Anafenza knew. The cost of calling upon spirits, of practicing necromancy, was death. Their scalelord would open his mouth, and out would pour a blast of scouring light that would peel away all the layers of her being until there was nothing remaining. Not even a spirit.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EnduringScalelord.jpg)
+![](https://i.ormos.uk/c0/42/c0428e8adec05396a78490c88bb7ffafe7664ebb0e1bbdb65d8999e537f507a8.jpg)
 
 [Enduring Scalelord](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Scalelord) | Art by [Clint Cearley](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Clint%20Cearley%22%5d)
 
@@ -338,7 +338,7 @@ Taram spat into the fire. "Justice served. Now I've heard enough. If you're goin
 
 "I did," Oret said, "and I was honored for it. Blood was pooling around my captain's lifeless body, and I knelt before my scalelord to receive his favor."
 
-![](http://media.wizards.com/2015/images/daily/cardart_ScaleBlessing.jpg)
+![](https://i.ormos.uk/20/54/205462973b1cc359291a83afae95b44060d3bf537b5e6ec57e45a57472ea8fca.jpg)
 
 [Scale Blessing](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scale+Blessing) | Art by [Matt Stewart](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Matt%20Stewart%22%5d)
 
@@ -350,7 +350,7 @@ Oret drained the last of his water. "The cartographer of Commander Faiso has the
 
 "Where the trunk disappeared into the sand, I shoveled the sand away. With my knife, I carved her name into the living wood, and when I finished, I pushed the sand back into place. It was to be Anafenza's tree. One that would not be splintered, or burned, or uprooted. It would be her anchor."
 
-![](http://media.wizards.com/2015/images/daily/cardart_AnafenzaKinTreeSpirit.jpg)
+![](https://i.ormos.uk/55/31/55312448680a6009eda789bc6d07182c39ab193608f538b899dec33f91bbb309.jpg)
 
 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit) | Art by [Ryan Yee](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan%20Yee%22%5d)
 
@@ -364,6 +364,6 @@ Oret drained the last of his water. "The cartographer of Commander Faiso has the
 
 "Believe what you will. The success of my journey did not become apparent to me until tales like Yeffa's began to crop up. For Anafenza, it had always been about the clan. In death, her fervor has refused to wane. I now travel our territory to share the truth. She is, as Yeffa said, a guardian."
 
-![](http://media.wizards.com/2015/images/daily/cardart_EchoesoftheKinTree.jpg)
+![](https://i.ormos.uk/6f/c9/6fc9dc0f67cce8b159d16124435d0b839bb4cb7a8e72aa543b97120559c92c88.jpg)
 
 [Echoes of the Kin Tree](https://web.archive.org/web/20150402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoes+of+the+Kin+Tree) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan%20Alexander%20Lee%22%5d)

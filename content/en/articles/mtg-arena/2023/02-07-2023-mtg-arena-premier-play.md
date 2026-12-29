@@ -81,7 +81,7 @@ render_recovery:
 
 Back in April of last year, we announced [*MTG Arena* Premier Play in 2022](/en/articles/mtg-arena/undated/mtg-arena-premier-play-in-2022), which brought new events called Qualifier Play-Ins and Arena Championships (alongside our existing Qualifier Weekends and Arena Opens) to a path that looks like this:
 
-![MTG Arena Premier Play paths showing progression through Qualifier Play-Ins, Qualifier Weekends, the Arena Championship, and paths into tabletop competitive Pro Tours and the Magic World Championship](https://media.wizards.com/2022/images/daily/pU38snweyD.jpg) 
+![MTG Arena Premier Play paths showing progression through Qualifier Play-Ins, Qualifier Weekends, the Arena Championship, and paths into tabletop competitive Pro Tours and the Magic World Championship](https://i.ormos.uk/a6/d8/a6d8106b46231106b237b4e1650dfbcc94ad4af35b20bc04ab3cf8ea8b7e2fe1.jpg)
 
 Throughout 2022, we ran nine Best-of-One (Bo1) and eight Best-of-Three (Bo3) Qualifier Play-Ins (one each month from May through December, plus an extra Bo1 Play-In). We had twelve Qualifier Weekends, one each month, and we held our first Arena Championship in September, which had a total of $200,000 in prizes.
 
@@ -93,7 +93,7 @@ This brings us to *MTG Arena* Premier Play in 2023, where we will continue to ha
 
 ### Qualifier Play-Ins
 
-[![Qualifier Play-In logo](https://media.wizards.com/2022/images/daily/logo_play-in_blue_850.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In logo](https://i.ormos.uk/5e/66/5e66ba6682cb77805d42837d4b53325549fde6f6f80d46cbdbd6903d007790de.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 [Bo1 and Bo3 Qualifier Play-Ins](https://www.magic.gg/events/qualifier-play-in) are the best entrances into Premier Play for players looking to skip the monthly ranked ladder, and they will continue to be a mix of Constructed and Limited events. Complete the win track in either event to earn that month's Qualifier Weekend token, which grants entry into that month's Qualifier Weekend.
 
@@ -107,7 +107,7 @@ We will continue with Play-Ins throughout the rest of the year! Stay tuned for m
 
 ### Qualifier Weekends
 
-[![Qualifier Weekend logo](https://media.wizards.com/2022/images/daily/logo_qualifier_weekend_blue_850.png)](https://magic.gg/events/qualifier-weekend) 
+[![Qualifier Weekend logo](https://i.ormos.uk/aa/e8/aae8940636cc78a6fdc354d2a1b2c60e149ee434dc2faafc057ac352c1511da4.png)](https://magic.gg/events/qualifier-weekend)
 
 Immediately following the Play-Ins and in the same formats, [monthly Qualifier Weekends](https://magic.gg/events/qualifier-weekend) gather *Magic* players from the ranked ladder, Arena Opens, and Qualifier Play-Ins to participate in a weekend-long event.
 
@@ -125,7 +125,7 @@ Qualifier Weekends feed into each Arena Championship:
 
 ### Arena Championships
 
-[![Arena Championship logo](https://media.wizards.com/2022/images/daily/logo_arena_championship_blue_850.jpg)](https://magic.gg/events/arena-championship-2) 
+[![Arena Championship logo](https://i.ormos.uk/78/65/7865e3dbdbd1432de98fa2b6046dd5322790d8b7ad8a0517504c1089f99de778.jpg)](https://magic.gg/events/arena-championship-2)
 
 These are the pinnacle of competition in *MTG Arena*. There will be three [Arena Championships](https://magic.gg/events/arena-championship-2) with 32 players each over the course of 2023. Players will compete for their share of a $200,000 prize pool, and each winner and runner-up of an Arena Championship will earn a seat at the *Magic* World Championship.
 
@@ -137,7 +137,7 @@ Upcoming Arena Championship schedule:
 
 ### Arena Opens
 
-![Arena Open with Planeswalker symbol and prize dollar signs](https://media.wizards.com/2023/images/daily/hero_arena_open_2.jpg) 
+![Arena Open with Planeswalker symbol and prize dollar signs](https://i.ormos.uk/71/46/71464a4db867b55e3de8f378e770cb84d8cabd74dbbcb1565d08321e76637985.jpg)
 
 Throughout 2023, all Arena Opens will be Limited events (Bo1 and Bo3 Sealed on Day 1 and a two-part draft on Day 2). Arena Opens are the height of open competition in *MTG Arena*—show up, sign up, and sling spells to compete for the $2,000 top prize. In 2022, we awarded over 1,000 players a total of more than $2,000,000!
 

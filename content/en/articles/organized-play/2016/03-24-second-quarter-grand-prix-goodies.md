@@ -68,7 +68,7 @@ First up is this. Every season, a new T-shirt becomes available at Grand Prix wo
 
 These shirts have been a mainstay at Grand Prix since last year with Ugin and *Fate Reforged*, and they make a great souvenir of your time at a Grand Prix. The seasonal shirt that you'll find at GPs in April, May, and June features none other than the good-gone-maniacal Angel herself, Avacyn.
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Shirt.png)
+![](https://i.ormos.uk/c7/f9/c7f971b900b36a2f221aee0770c4133dc46be318ec189c1e8ff8b145d6b7ce50.png)
 
 Oh, Avacyn. You've changed so much in the last few years.
 
@@ -80,7 +80,7 @@ In this case, *Shadows over Innistrad* kicks off the "story through playmart art
 
 Toronto carries the theme into another story moment, where Avacyn...well, paints the town red, in a way. All players who register for the [Grand Prix Toronto](/en/events/2016/gptor16/fact-sheet-grand-prix-toronto-2016) main event receive this specialty.
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Toronto.png)
+![](https://i.ormos.uk/99/5f/995fcfbd000cd27be73796e98fd2ee075fc7c56c03ebeb6d2d442b11df7b98c2.png)
 
 It's a remarkable and twisted piece from Johannes Voss, embodied through the latest reprint of Fiery Temper.
 
@@ -94,9 +94,9 @@ The month of May features six Grand Prix spanning North America, Europe, and Asi
 
 All players who register for the Grand Prix Tokyo or New York main events will receive a playmat featuring Jace deciphering some clues out of the cryptoliths.
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Tokyo.png)
+![](https://i.ormos.uk/55/6b/556b1a41e0cfa1c14aca361d544a5bb9ae3f5296711d57b30bfaac4297733a90.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_NY.png)
+![](https://i.ormos.uk/18/a4/18a42f8c2af93a0b8662505c8a85b5f48d0622d16ffc48a350d92c7b785bf972.png)
 
 The art is from Magali Villeneuve, and can be found on the *Shadows over Innistrad* card Pieces of the Puzzle.
 
@@ -110,9 +110,9 @@ Grand Prix madness begins two weeks later with a weekend of Modern excitement Ma
 
 Players who register for the main events in Los Angeles or Charlotte will receive a very Jace-y playmat, this time with the blue Planeswalker deciphering the contents of Tamiyo's journal.
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_LA.png)
+![](https://i.ormos.uk/96/1c/961c107aded4c2793f3b5c2c77e3df9a56b2d2a3fa7ca67778e8954ef5d7cae8.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Charlotte.png)
+![](https://i.ormos.uk/ea/d9/ead93ac49cffe3044162efe1d1e5003a2482a8fdf3c1af10253cc1011d74e400.png)
 
 Folks who picked up *Duel Decks: Blessed vs. Cursed* may recognize the card as Pore Over the Pages, featuring another art piece from Magali Villeneuve.
 
@@ -124,9 +124,9 @@ Full info on Grand Prix Charlotte can be found over on the StarCityGames.com [GP
 
 The month of May closes with [Grand Prix Manchester](/en/events/2016/gpman16/fact-sheet-grand-prix-manchester-2016) and Grand Prix Minneapolis May 27–29. Players who register for either of these events will receive a playmat featuring a pretty pivotal moment from the upcoming set. When Jace meets a very mad Angel, what happens?
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Manchester.png)
+![](https://i.ormos.uk/e0/e9/e0e91cf0c46dfc1b9e2953e9820c30577a9044884e9f12b79b0a0c76b05fd658.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Minneapolis.png)
+![](https://i.ormos.uk/28/e6/28e64d7b7ebea88389a1fe510d772d665c992db5573bfd5222df76de66739b31.png)
 
 The card, Avacyn's Judgment, features artwork from Victor Adame Minguez.
 
@@ -140,7 +140,7 @@ The month of June features five Grand Prix across three regions and the best Sta
 
 Things kick off June 3–5 with [Grand Prix Costa Rica](/en/events/2016/gpcos16/fact-sheet-grand-prix-costa-rica-2016). All players who register for this main event will receive a playmat featuring the artwork from Neck Breaker, a piece by Victor Adame Minguez.
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Costa-Rica.png)
+![](https://i.ormos.uk/5b/9c/5b9c5b1c468e864457b8e2141244c1707de741429bb6b825af911e5bfd9c4507.png)
 
 ![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_pW6aViO6eP.png)
 
@@ -150,9 +150,9 @@ Following that weekend are two Grand Prix filled with Legacy fun, as [Grand Prix
 
 The official Grand Prix playmat for both Prague and Columbus features art from a card not from *Shadows over Innistrad*, but from the original beloved set. That art belongs to [Geist of Saint Traft](https://web.archive.org/web/20160324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=247236), a classic with artwork from Igor Kieryluk.
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Prague.png)
+![](https://i.ormos.uk/e6/bd/e6bd2804be100215fc1011d0e6340379515723ad9ab15f1240db20cb3467dc4f.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Columbus.png)
+![](https://i.ormos.uk/ad/a5/ada5539db9425181d7a651c86bb52f0b5ec293e0914580f280267967cd299bf3.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=247236)](https://web.archive.org/web/20160324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=247236)
 
@@ -160,9 +160,9 @@ Initial info for these events can be found on the [GP Prague](/en/events/2016/gp
 
 And finally, June closes out this quarter of GPs with events in Taipei and Pittsburgh. The official Grand Prix playmat for these two Standard main event GPs features Tyler Jacobson's artwork for Descend upon the Sinful.
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Taipei.png)
+![](https://i.ormos.uk/dc/5c/dc5c8d016be4b285615331780cf0b9a4e20e6eb0be1c879c1ed23342c32e05c9.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160324_Pittsburgh.png)
+![](https://i.ormos.uk/a5/5a/a55a9187edd3f8f948a05cf0442bb7e42539e1149fdd24a1eba19c693450e8ac.png)
 
 ![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_0q7UNnq0Lk.png)
 

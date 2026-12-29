@@ -137,7 +137,7 @@ Once we had a purpose behind the cards, it was all about making them look right 
 
 One thing I've seen mentioned that I wanted to explain is why we use the keyword devoid instead of just a colorless color indicator (and yes, we did use that mouthful in development to discuss the feature). Double-faced cards and things like Pacts or some of the uncastable suspend cards from *Time Spiral* have a small dot that tells you the card's color without needing text that says "This card is blue."
 
-![](http://media.wizards.com/2015/images/daily/LD20151023_Ancestral-Vision-Card-Type-Slice.png)
+![](https://i.ormos.uk/38/21/382192188af76651dc6590cfeacb96b258288fcd0ba1da8d2c7de2ec38fe7744.png)
 
 This was a cool advancement from *Innistrad* that we are more than willing to put into greater use if we have the spot—we just felt that this wasn't the right place. Technically, we could write a quick rule, leave the frames the same, and cut out the color indicator, and the cards would work the same way, but they would likely play much worse, making their status much harder to understand. We could've given them a colorless frame with the colored mana symbols and the dot, which would be a little better, but still would be very hard for a new player to figure out. Besides, if that clear dot for the colorless indicator happened to fall over a tree or the sky in a piece of art, it might look like a color it wasn't. All these factors meant that writing it out on the cards was our ideal implementation. While newer or less-enfranchised players may not immediately get what is cool about devoid when they open up their first pack of *Battle for Zendikar*, at least they will understand what the cards do.
 

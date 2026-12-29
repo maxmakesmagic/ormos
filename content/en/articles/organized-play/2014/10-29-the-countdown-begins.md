@@ -70,7 +70,7 @@ But before we jump into that, let's take a quick look at what's coming up this w
 
 We talked a bit about the two Grand Prix taking place this weekend. Up first is GP Santiago, which features Standard Constructed.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Sanitago-Black.png)
+![](https://i.ormos.uk/3e/c4/3ec4b6fd10586deaf90c3c9aa604be5de30e4266e522793484ddb4ab1c7e5fcf.png)
 
 By now, you've likely made the decision to go or not already. However, if you are planning to go, I highly suggest visiting the [Grand Prix Santiago website](http://www.grandprixchile.com/#!english/cazx), managed by the tournament organizer. Not only will it provide you the rundown on what the Grand Prix is all about, but it also includes information on travel info (passport/visa requirements, transportation suggestions, etc.) and on what you should check out while visiting Chile's capital city.
 
@@ -78,7 +78,7 @@ For this event, veteran reporter Josh Bennett will be joined by veteran host Ric
 
 Running the same weekend as Santiago in North America is Grand Prix Nashville, which features the *Khans of Tarkir* Team Limited format. Aside from featuring some power-packed teams and what is likely to be some absolutely insane games all weekend, the venue is also a short walk away from a lot of restaurant and entertainment options. As it is Halloween weekend, Grand Prix attendees looking to enjoy Nashville's festivities won't be disappointed.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Nashville-Black.png)
+![](https://i.ormos.uk/5f/16/5f165bf53dcdbb134b5323f9eedaf36de10fcf2612518faa2d89b581fdce94c8.png)
 
 Tournament organizer Donnie Noland has put together an intro video as well as all the information you'll need if you are attending this event over at the [GP Nashville website](http://www.gpnash.com/), so head over there if you're planning to go this weekend.
 
@@ -90,7 +90,7 @@ Note that bolded time. As a reminder to competitors as well as viewers at home: 
 
 Worlds Week kicks off with the 2014 World Championship on December 2 in Nice, France. That means we're less than five weeks out before this event begins, where we'll see 24 of the world's best players battle it out in a variety of formats. The World *Magic* Cup begins December 5 and also takes place in Nice, [and as we've witnessed last year](https://www.youtube.com/watch?v=u7i70OaChZE&list=PL3rP64NRtmbhD-bF2CV_XbCirWaeNsmZg&index=19), these events are explosive, exciting, and full of emotion and passion from all competitors.
 
-![](http://media.wizards.com/2014/images/daily/graphic_MTG-WorldChampionship.jpg)
+![](https://i.ormos.uk/9d/48/9d48d6f514c1826c262cd5c0a72395b6eb96d47bdcc72be3cb924ef2d771fe5e.jpg)
 
 Each weekday leading up to 2014 Worlds Week, associate community manager and fellow former text-coverage reporter Nate Price and I will be bringing you a quick look at each of the 24 competitors for this year's World Championship. This started on Monday with a look at Hall of Famer Patrick Chapin and how he found himself playing in the World Championship.
 

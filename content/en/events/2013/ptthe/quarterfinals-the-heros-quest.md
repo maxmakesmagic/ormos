@@ -98,7 +98,7 @@ Frenchman Pierre Dagen came into this match the underdog, not necessarily becaus
 
 Guillaume Wafo-Tapa, also of France, is such a large presence he has an informal deck archetype named after him and him alone. If you're playing "the Wafo-Tapa" or "Mono-Wafo-Tapa" it's shorthand for "the most controlling deck possible in the given format." Though Wafo-Tapa had to win a PTQ to get here, his Esper Control deck, sporting only one creature, is the only undefeated constructed deck in the Top 8. Considered and concerted, Wafo-Tapa makes deliberate plays with the appropriate amount of thought at every turn. And you can bet it's the right one. This Pro Tour Top 8 makes a full hands' worth for him, and is eligible for the Hall of Fame, which makes this fifth Top 8 all the more important for him to pick up some extra votes.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_dagen_wafotapa.jpg)
+![](https://i.ormos.uk/8d/65/8d652db2c8ceb0fd2c00acab710a368b50f7249b4972fb6b7c1d9c669f23b056.jpg)
 
   
 *Relative newcomer Pierre Dagen began his hero's quest, hoping to overcome his first big challenge in the Top 8. His opponent? The legendary control player Guillaume Wafo-Tapa.* 
@@ -115,7 +115,7 @@ Throughout the match, Dagen wisely questioned every one of his spells. Rather th
 
 As the game wore on, and the [Bident of Thassa](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa), which resolved, became a problem. Though Dagen was only plinking away with a Judge's Familiar, unlike other Esper decks, Wafo-Tapa's featured only one main deck [Detention Sphere](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), so there were fewer ways to remove the card-advantage machine. Dagen also had two [Mutavault](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s available in case Wafo-Tapa cast a board sweeper.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_wafotapa1.jpg)
+![](https://i.ormos.uk/01/a6/01a6653289046e41814ab6bc60ad507e3622edec9d30e34644c9fc4bc516bf34.jpg)
 
   
 *Wafo-Tapa fights to take a first game, knowing how hard the match may get once sideboarding takes place.* 
@@ -130,7 +130,7 @@ The next turn Dagen made his move. [Supreme Verdict](https://web.archive.org/web
 
 Dagen played his aggressive role seriously. He knew his best chance was to keep posing questions requiring specific answers. And with the Bident and the Planeswalker keeping Dagen up on cards, he wasn't planning to stop with the interrogation anytime soon.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_dagen1.jpg)
+![](https://i.ormos.uk/83/7f/837f5b5d3a44916102f5efa03d7b4898565f2bddceb62efb7643cfd894378341.jpg)
 
   
 *Dagen pushes his advantages, with his Mono-Blue Devotion deck containing a variety of difficult threats.* 
@@ -147,7 +147,7 @@ In the second game, though Dagen had to mulligan, he again posed early questions
 
 By this time Wafo-Tapa had taken damage well into digits. The pivotal turn came when Dagen emptied his hand with two mediocre creatures – [Frostburn Weird](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) and Judge's Familiar – still unable to turn on Thassa again. Wafo-Tapa tapped out to Hero's Demise the Judge's Familiar on Dagen's draw step. This allowed him to play around any counterspell-like shenanigans from the owl. However, this also meant that [Frostburn Weird](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) turned into a 4/1 and smacked Wafo-Tapa down to just 1 life. But I couldn't count on a the hands of a [Hundred-Handed One](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Handed+One) how many times Wafo-Tapa has won the game on 1 life. He had a full grip of cards, and a resolved [Jace, Architect of Thought](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) blanked any of Dagen's one-power weenies from being of any use.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_wafotapa2.jpg)
+![](https://i.ormos.uk/f1/a6/f1a68f6181b6cc64f7eef5b6186de8b0d276f532d9fba688ead58feb946e7747.jpg)
 
   
 *Wafo-Tapa carefully looks at plays he must make to get into the late game.* 
@@ -164,7 +164,7 @@ His early [Tidebinder Mage](https://web.archive.org/web/20131013000000/https://g
 
 And soon after a flurry of removal and counterspells, Wafo-Tapa tapped out to cast AEtherling into an empty board. Dagen excitedly used his own Jace to reveal the top three cards, and his foot began lightly shaking under the table when one of the three cards revealed was [Cyclonic Rift](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift). But it only delayed for a turn. And Dagen would need more than just one turn to get himself back in this match. Wafo-Tapa was still on 17 life and had the most unkillable creature in Standard on the table.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_dagen2.jpg)
+![](https://i.ormos.uk/30/66/3066904258b858c8170236c357a4f6a5d8251ee108aae9f3b7296191db342fdd.jpg)
 
   
 *Dagen struggles to find relevant plays in the third game.* 

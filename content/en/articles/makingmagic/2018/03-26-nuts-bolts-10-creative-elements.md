@@ -156,7 +156,7 @@ The key here is that we let the flavor drive the goals for the set but then used
 
 Once you have a sense of what you want mechanically, you have to start asking yourself, what kind of a world would the mechanics make sense in? I'll use original *Zendikar* as my example for this section. We started by focusing on land mechanics. We eventually settled on landfall as our main focus, along with various other ways to reference or care about lands. We then had to ask ourselves, what kind of world would allow us to focus on lands? We also knew that caring about lands meant you would have more lands in total in the set, putting another restriction on the setting.
 
-![Kabira Crossroads](https://media.wizards.com/2018/images/daily/cardart_ZEN_Kabira-Crossroads.jpg)
+![Kabira Crossroads](https://i.ormos.uk/a6/da/a6da5d5b057860049e71726aace687aad02c467c1161fcbd792670d1cfac2478.jpg)
 
 [Kabira Crossroads](https://web.archive.org/web/20180326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Crossroads) | Art by [James Paick](https://web.archive.org/web/20180326000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -210,7 +210,7 @@ While many of you might not be putting art on your cards, going through the exer
 
 **Be stingy with "25 cent" words** – That's the R&D slang for words that the average player doesn't know. A few at high rarities are okay, but it's an element that works best in small volume.
 
-![Rules Lawyer](https://media.wizards.com/2018/images/daily/cardart_UST_Rules-Lawyer.jpg)
+![Rules Lawyer](https://i.ormos.uk/be/81/be818eb2ab60d1aee408729d570c394a1e9d50168c41a944eaf711576de7129e.jpg)
 
 [Rules Lawyer](https://web.archive.org/web/20180326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439409) | Art by [Sean Murray](https://web.archive.org/web/20180326000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sean+Murray%22%5d)
 

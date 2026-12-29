@@ -129,7 +129,7 @@ Note: Now that [Suppression Bonds](https://web.archive.org/web/20160311000000/ht
 
 **OUT:** [Gatecreeper Vine](https://web.archive.org/web/20160311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatecreeper+Vine)
 
-![](http://media.wizards.com/2016/images/daily/MD20160311_OGW-tapped.png)
+![](https://i.ormos.uk/fa/0c/fa0c506a2d0a2676777a45378be019700a418e8028fcc77dacc8888e593d27ce.png)
 
 ![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_lQd6YPTSqt.png)![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_10mQjXuOem.png)![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_H1FrKoi1G1.png)
 

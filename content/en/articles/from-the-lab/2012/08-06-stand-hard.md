@@ -213,7 +213,7 @@ Reader Ian Samuels sent me a deck legal in Standard that tickled my fancy. For s
 
 *Shadows have of late tempted me. The portals of darkness that pool at all corner types: rooms, faces, buildings, bodies. Within them, nothing but the unknown, nothing but those things not known. The abrupt absence of light will extinguish all sight. No pre-notions can float in shadows.* 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl207_bolas.jpg) 
+![](https://i.ormos.uk/e7/20/e720d92592c33e341c876f475361afa17996ff8b35fbad86ff623961e83563f0.jpg)
 
 Disciple of Bolas | Art by [Slawomir Maniak](https://web.archive.org/web/20120806000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22slawomir+maniak%22])
 
@@ -297,7 +297,7 @@ As I searched Standard for fitting inclusions, I kept stumbling into green and b
 
 I thought we had our Smaug two years ago, when Hoarding Dragon was released as a unique red artifact tutor. But Slumbering Dragon might just top its Hoarding friend. It's an interesting card from any viewpoint, being a flying 3/3 for ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) that can potentially attack for 8 or more! Of course, it all depends on whether your opponent will help you wake it up. Fortunately, it's possible to build a Slumbering Dragon deck with a built-in alarm clock constructed out of five +1/+1 counters.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl207_slumber.jpg) 
+![](https://i.ormos.uk/93/e2/93e2b02dd67075cb0455f04508dd9180905e5775abcd18f48b70e4f9195ad874.jpg)
 
 Slumbering Dragon | Art by [Chris Rahn](https://web.archive.org/web/20120806000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chris+rahn%22])
 
@@ -369,7 +369,7 @@ Their letter contained a detailed account of how to pilot the deck:
 > 
 > Turn 4: Mountain, Increasing Savagery, attack with 10/10 Slumbering Dragon.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl207_gamestate1.jpg) 
+![](https://i.ormos.uk/95/89/9589bf292a2a4520c81bb3847d1bf8371be5701cc13be2d87afd4e1b0ca28027.jpg)
 
   
 
@@ -377,7 +377,7 @@ Their letter contained a detailed account of how to pilot the deck:
 > 
 > Turn 5: Forest, Ring of Kalonia, equip to Slumbering Dragon, attack with 10/10 trampling Slumbering Dragon. Game Over.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl207_gamestate2.jpg) 
+![](https://i.ormos.uk/ba/13/ba13a029d8eff5187071d960b643b4da33b4c934794efc4b40ec27beed622022.jpg)
 
   
 

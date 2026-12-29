@@ -56,7 +56,7 @@ Bulgaria is a small country in southeastern Europe, home to a small but dedicate
 
 Led by captain Hristiyan Ivanov, that all changed last year. Team Bulgaria not only made their first Day Two, but went on a deep run to finish all the way up the leaderboard to 12th place, and with that run came an unmistakable change back home.
 
-![](http://media.wizards.com/2017/events/2017wmc/2017wmc_Bulgaria.jpg)
+![](https://i.ormos.uk/84/ee/84ee0910939fe6ad71b1f0c4bd2615ca1dd72daba971ea307482b56f21970cc8.jpg)
 
 "There has been a rise in Bulgarian players in tournaments after that, and people were very excited when we went home," Ivanov explained. "Last week we went to the team Grand Prix in Lyon before this event, and there was another team there that went from Bulgaria. That was a big surprise and shows how it's changed."
 

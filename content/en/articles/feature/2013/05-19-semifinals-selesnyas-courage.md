@@ -78,7 +78,7 @@ The [Unflinching Courage](https://web.archive.org/web/20130519000000/https://gat
 
 "Yeah. Turn three: you're dead," Utter-Leyton confirmed. "I think on the play with the best draw I'm favored, but if you mulligan to five cards I'm only a slight favorite."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/sf_leyton_wescoe.jpg)  
+![](https://i.ormos.uk/fc/37/fc377cefcc1a2afcd216fabca7172fff7e1b839144a7faf4418eb75720c2e012.jpg)\
 *Josh Utter-Leyton's Boros Blitz deck was fast, but he knew that his red creatures would have a ton of problems against Wescoe's Selesnya Aggro deck, especially after sideboarding.* 
 
  
@@ -97,7 +97,7 @@ Mana turned the tables on Wescoe in the third game, where drawing far too many f
 
 "Lands for five draw steps," confirmed Wescoe, and they shuffled for the final battle where Wescoe's [Unflinching Courage](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage) would carry [Experiment One](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One) to victory for him.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_leyton.jpg)  
+![](https://i.ormos.uk/72/d8/72d8f87a1a2a9798351405ebd127874854448811e4591655a7aa1f8e3ef79815.jpg)\
 *Utter-Leyton received a breather when his opponent drew all lands in the third game.* 
 
  
@@ -108,7 +108,7 @@ Like some of his teammates, Utter-Leyton had chosen a hyper-aggressive deck for 
 
 Game 1's blistering pace set the tone for the match, with Wescoe's [Judge's Familiar](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar), [Selesnya Charm](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Charm) for a 2/2 Knight, and [Call of the Conclave](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Conclave) for a 3/3 Centuar raced against Utter-Leyton's [Rakdos Cackler](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler) and pair of [Gore-House Chainwalker](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore-House+Chainwalker)s. Though Utter-Leyton cast [Mizzium Mortars](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) twice, once for [Loxodon Smiter](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) and another for a 3/3 Centaur, his [Battlefield Medic](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Medic) and [Foundry Street Denizen](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen) couldn't hold off Wescoe's 5/5 token from [Advent of the Wurm](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Advent+of+the+Wurm).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_wescoe.jpg)  
+![](https://i.ormos.uk/c2/6a/c26a150aa9fd81edeb4525d692c2368146d90e206448d1425bb9ce605414e98b.jpg)\
 *Wescoe's 3/3 creatures and 5/5 wurm tokens steamrolled past Utter-Leyton's 2/2 army.* 
 
  

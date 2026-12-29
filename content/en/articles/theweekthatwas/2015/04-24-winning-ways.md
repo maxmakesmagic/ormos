@@ -78,7 +78,7 @@ It is hard to win a *Magic* tournament. I already mentioned that Cuneo's still l
 
 Winning any major event is a huge accomplishment in any Pro career, but there have been a handful of players who have been able to not only achieve that but to repeat it—sometimes more than once. Only two players have won the Player of the Year title more than once, and they are both tied atop the Grand Prix winners list with seven titles apiece. With Yuuya Watanabe's next GP win he will move ahead of Pro Tour Hall of Famer Kai Budde to become the winningest player at that level. Of course, he has a way to go to catch up to Budde in the Pro Tour win category. Watanabe has yet to win at that level, while Budde has seven wins at that level as well.
 
-![](http://media.wizards.com/2015/images/daily/Player_YuuyaWatanabe.jpg)![](http://media.wizards.com/2015/images/daily/Player_KaiBudde.jpg)
+![](https://i.ormos.uk/8b/96/8b968135dc985fb478faafa8a217a08400016817368cbe94fe28fd4b4f0aa66f.jpg)![](https://i.ormos.uk/2e/a3/2ea3733bebf0e26b8715c40c37079bfce8932502fc060eb52e45c7f70d701290.jpg)
 
 *Yuuya Watanabe | Kai Budde*
 
@@ -92,7 +92,7 @@ While most voters focus primarily on Pro Tour success, if you look at the player
 
 Why the rumination on winning—and winning multiple—Grand Prix this week? Well, by the time the finals of Grand Prix Krakow were taking place, we were guaranteed of having two Grand Prix Champions with multiple wins take home a title from the weekend. Yuuta Takahashi took home his third Grand Prix title at the 1900-person GP Kyoto, playing Legacy. While it was not the Blue-Black Fairies deck that had carried him to victory in the past, his Counter Top deck did contain multiple copies of [Vendilion Clique](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique). (Also in the Top 8 was the suddenly red-hot Shota Yasooka on the heels of his Top 8 at Pro Tour *Dragons of Tarkir*.). With his third victory, Takahashi joins a club that includes: Owen Turtenwald, Brian Kibler, Reid Duke and Bob Maher and—at the time of Takahashi's victory—Alexander Hayne.
 
-![](http://media.wizards.com/2015/images/daily/Player_YuutaTakahashi.jpg)
+![](https://i.ormos.uk/fd/e8/fde8094c4234f250e1b7724deb08212ad90bbd18dfc1ae0d2232f4738b9c0bc3.jpg)
 
 *Grand Prix Kyoto Champion Yuuta Takahashi*
 
@@ -106,7 +106,7 @@ Instead we had Hayne cruising into the finals without dropping a game while awai
 
 # Interview with GP Krakow Champion Alexander Hayne
 
-![](http://media.wizards.com/2015/images/daily/Player_AlexanderHayne.jpg)
+![](https://i.ormos.uk/7b/1a/7b1af9e3b45736664bfe49b8a17b52bd6554a8ffff3337895a6d31c979cbdccc.jpg)
 
 *Grand Prix Krakow Champion Alexander Hayne*
 
@@ -182,7 +182,7 @@ I only play him in one of my Commander decks, but I have so much love for this c
 
 But, specifically, this one:
 
-![](http://media.wizards.com/2015/images/daily/card_powerSink.jpg)
+![](https://i.ormos.uk/fb/ac/fbac1237cf9c134833a58ac6428141c51128e1142b5b28a9efa918b62ea667f7.jpg)
 
 * * *
 

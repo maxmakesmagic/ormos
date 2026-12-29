@@ -114,7 +114,7 @@ As each borderless card has new alternate art, they give us a chance to show off
 
 Lead art director for *Zendikar Rising*, Taylor Ingvarsson added, "This time around, we wanted to deliver on a risen lost civilization that provided the characters in the story and players to engage in the high risk, high reward of daring adventure into these lost Skyclave ruins." This Planeswalker art really captures the spirit of Zendikar so well that we turned them into posters and shared them with stores.
 
-![Nahiri Poster](https://media.wizards.com/2020/images/daily/ZNR_Poster_Nahiri.jpg)
+![Nahiri Poster](https://i.ormos.uk/60/c8/60c82297c7a18ebc560ba5594f65e84bab8a01e3015c32bd7a7bd55723af74de.jpg)
 
 Taylor continued about the borderless Pathways: "Something that has always been amazing about Zendikar is that the path you need to follow is not always linear. We strived to really show how precarious and challenging following a path could be on this plane." The six borderless Pathways being double-sided means that we get to show off two additional pieces of stunning landscapes in a new borderless double-sided frame.
 
@@ -136,7 +136,7 @@ The Buy-a-Box promotion for the set is a foil extended-art Orah, Skyclave Hierop
 
 # Collector Booster Contents
 
-![Collector Booster Contents](https://media.wizards.com/2020/images/daily/YkRNUYpbES.jpg)
+![Collector Booster Contents](https://i.ormos.uk/77/9d/779d9df91df6d940728bf0d2261fc148b147ac983a18185efea763c759c9090c.jpg)
 
 The Collector Booster is packed with all the treatments we have talked about above! Let's take a look at the contents of the Collector Booster and have a breakdown of each slot.
 

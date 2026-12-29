@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/mox_box_bowl.jpg)
+![](https://i.ormos.uk/76/0c/760c8356865a09b47885ffecedd8bc0db3c75cf6b7ebbde7e0dbc1defa945c80.jpg)
 
 The final part of the former East West Bowl has reformed as Mox Box Bowl, representing many long-time *Magic* veterans alongside some up-and-comers who have posted some big finishes in the last two seasons.
 

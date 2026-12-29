@@ -65,7 +65,7 @@ Christian Calcano hopes that today will be that day. Determined to test new brew
 
 “[Ancestral Vision](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) seemed like a great fit for the deck,” he says. “Playing a Turn 1 [Ancestral Vision](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) into a Turn 2 [Bitterblossom](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) is an ideal start.”
 
-![](http://media.wizards.com/2016/events/gpla16/gpla16_fairies_calcano.jpg)  
+![](https://i.ormos.uk/f8/86/f886cc6e5f633a9f0fbf2ea911bf8a93dd76b68513e67757b4bc7b5bc45bc3be.jpg)\
 *Christian Calcano*
 
 After a bit of testing, Calcano found that the deck was better-positioned than he initially thought. His match-ups against Abzan Company, Jeskai Harbinger, and Jund seemed excellent. Games against Burn and Zoo can be rough, he says, but he's hoping that the popular Jeskai build will help keep creature decks at bay. However, Calcano is prepared to play many difficult matches this weekend. “The format is so wide open right now,” he observes. “There will always be one or two bad match-ups.”

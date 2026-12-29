@@ -64,7 +64,7 @@ render_recovery: []
 
 The World *Magic* Cup challenges teams comprising four members—the country's top Pro Point earner from the 2015–16 season and the three winners from each country's World *Magic* Cup Qualifiers—as they take on three rounds of *Kaladesh* Team Sealed before diving into the debut of Team Unified Modern for the rest of the weekend. And we'll be bringing you it all live on [twitch.tv/magic](https://www.twitch.tv/magic) and this website!
 
-![Era of Innovation](http://media.wizards.com/2016/images/daily/cardart_KLD_Era-of-Innovation.jpg)
+![Era of Innovation](https://i.ormos.uk/bf/9e/bf9e99ff487d62e2713cea48286f3d194d00d522af01c53c7ab8608a44709ec0.jpg)
 
 [Era of Innovation](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Era+of+Innovation) | Art by [Jason Rainville](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Rainville%22%5d)
 

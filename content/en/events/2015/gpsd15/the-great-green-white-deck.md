@@ -67,12 +67,12 @@ With a look across top players in San Diego it was clear that switching from Mou
 
 World Champion and No. 15-ranked Shahar Shenhar was one to move over to new basics.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd_gw-shenhar-gw.jpg)  
+![](https://i.ormos.uk/92/3a/923a765deb2f9f43cfc25d6ec0b82ea991eb0e2dca0303c777c8e384b9033ca5.jpg)\
 *No. 15-ranked Shahar Shenhar had the World Championship to defend looming, and his move to Green-White for San Diego looked savvy so far.*
 
 “Both Matt Nass and Jacob Wilson are also playing Green-White Megamorph this weekend, two guys I'm staying with,” Shenhar said. “They were on the deck coming here and I decided last night. It's a deck that's good against Red Aggro and Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact), and it's not bad against Abzan.”
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd_gw-shenhar-playing.jpg)  
+![](https://i.ormos.uk/39/fa/39fa7c2fa9bc1893e0f81cb34499d2c582f9f9f84319a542877b6f21aee0a907.jpg)\
 *Shahar Shenhar was successful under the cameras in his Round 6 feature match against an Abzan deck.*
 
 What makes it such a good choice this weekend? “The biggest card, and the reason it's so good, is [Dromoka's Command](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command). It plays four in the main deck,” Shenhar explained. “It's great against not just Red Aggro but it gets [Ensoul Artifact](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) – both their main game plan, but also their regular game plan of making flyers. It prevents damage from [Shrapnel Blast](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) and handles [Ensoul Artifact](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) on [Darksteel Citadel](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) because they have to sacrifice. It's just a really strong card in the deck, and is great against any aggressive deck with artifacts and enchantments.”
@@ -81,7 +81,7 @@ What makes it such a good choice this weekend? “The biggest card, and the reas
 
 The defending World Champion wasn't alone in making the jump: Canadian standout Jon Stern made the jump from Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) to the Green-White deck made to defeat his Pro Tour choice.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd_gw-stern-gw.jpg)  
+![](https://i.ormos.uk/00/52/00525b1c36e1851c54866bcc5d021e13f549c049b67467febb424d734f9ee4c6.jpg)\
 *Jon Stern was one of the many players that brought Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) to Pro Tour Magic Origins. Now he was ready to demolish it.*
 
 Why did Stern switch over? “There's a few reasons. The decks coming out the Pro Tour were Red Aggro and Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact). White-Green Megamorph has a great matchup against both those decks,” he explained. “It's a naturally strong strategy against burn decks, and the Thopter deck is all-in on plans foiled by cards like [Valorous Stance](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) and [Dromoka's Command](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command).”

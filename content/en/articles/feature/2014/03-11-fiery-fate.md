@@ -73,7 +73,7 @@ Maybe you met your significant other by total coincidence at a party—but it wa
 
 It's all action and reaction. You don't just have to let life happen to you—you can let *yourself* happen to life.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk10_290_traveling-philosopher.jpg)
+![](https://i.ormos.uk/5f/1d/5f1da0c1f679c63f8387796a9192177dfff7356ca3f8d54556b409ba35952509.jpg)
 
 [Traveling Philosopher](https://web.archive.org/web/20140311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveling+Philosopher) | Art by [James Ryman](https://web.archive.org/web/20140311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Ryman%22%5D)
 

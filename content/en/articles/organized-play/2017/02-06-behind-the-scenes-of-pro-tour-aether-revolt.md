@@ -68,97 +68,97 @@ Without further ado (though I do love my ado)—this is Pro Tour *Aether Revolt*
 
 *Photos by Craig Gibson* 
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170202-0213.jpg)  
+![](https://i.ormos.uk/00/2f/002fcc7578bb0171cc6b7c30a66c5a37ebebe8816c48f8d07a736ce80ed4e739.jpg)\
 *Welcome to the Pro Tour! Take lots of pictures.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170202-0559.jpg)  
+![](https://i.ormos.uk/e5/e8/e5e83e3135f4dd0921b8eaea074bc77c7b67344c3909671cac6f5dcac70b0175.jpg)\
 *There are many helpful judges available to answer all your questions. The ones in the red shirts are the ones that die on away missions. I think that's how it goes. Or maybe they're in charge. I get confused sometimes.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170202-0680.jpg)  
+![](https://i.ormos.uk/56/f2/56f263bff389643290c0a37f8e8cf12c413f41aa30f7a063a50bff580f5565a3.jpg)\
 *We want everyone to feel welcome, so one of the first things we do is have all the players playing on their first Pro Tour stand. For Paulo Vitor Damo da Rosa on the right (sitting), this wasn't even his first Pro Tour Top 8, so he doesn't get to stand.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170202-0693.jpg)  
+![](https://i.ormos.uk/3c/8f/3c8fb7e692dde989253a557c59eb3a13cf0c3be0be292872915b6e9452a507de.jpg)\
 *There are hundreds of players at every Pro Tour—425 at this one, to be exact. Here we see them in their natural habitat—drafting.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170202-DexArmy-LigaMagic-0082.jpg)  
+![](https://i.ormos.uk/e2/28/e228d2c2e0ab69e27c115dc881a6bcb3ffde8818119b8ad3ce14d8a89dff5c35.jpg)\
 *Pro Tour* Aether Revolt *was the launch of the Pro Tour Team Series. We had 32 teams show up, but the Brazilian teams are always way more excited about pretty much everything. And rightfully so—there were two Brazilians and another member of DEX Army in the Top 8. DEX Army is the team in yellow. Liga Magic is the team in green.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170203-1653-2.jpg)  
+![](https://i.ormos.uk/5e/f8/5ef8e30d9a341b1460fd8a898bfc65232db73ca8ed2d3394453ba63cb183791a.jpg)\
 *Once the tournament gets started, all bets are off. See how purposefully she plays her card? Pros don't mess around.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170203-2031-2.jpg)  
+![](https://i.ormos.uk/e3/96/e3967d08b76d6aa65373889cd7c84566cce064de9d8db1310a962cbcc13ef351.jpg)\
 *This is what everyone is playing for—the trophy naming them champion of Pro Tour* Aether Revolt*. Well, that and thousands of dollars. But trophy!* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170204-2106.jpg)  
+![](https://i.ormos.uk/a7/d8/a7d85964e58da8f767a78a4f5943316775dd5b4c906802f57a48d68538e4408d.jpg)\
 *The spectator's gallery was full all weekend as players and fans lined up to watch their favorites battle it out in the feature match area. Despite my new haircut, they were probably not there to see me stand nearby their favorite players. But maybe.* 
 
 *More likely, they were there to see...* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170204-2110.jpg)  
+![](https://i.ormos.uk/cb/90/cb90c8f65c7be0c5d4a35d5e6dfc4d9cf3aca3de3679ced682068a43eb183357.jpg)\
 *Some of the best players ever to play the game duking it out with tons on the line? Pro Tour Hall of Fame players Jon Finkel and Gabriel Nassif have battled many times over the years, but it never gets old—especially with the added twist that Finkel was representing Team Puzzle Quest and Nassif was playing on behalf of Team Opportunity.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170204-2117.jpg)  
+![](https://i.ormos.uk/af/aa/afaafef2e0505bd567b6456add6cff7840936c0a03c3107a11dec6cf7f4f6558.jpg)\
 *Every round, players gathered around these cool screens to figure out where they were sitting for the next round. We've come a long way from the days of taping paper to the wall.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170204-2123.jpg)  
+![](https://i.ormos.uk/4b/7a/4b7a21548314333669f0e0016bbd25c89e665556727d36bb6c67a19a32f98a3a.jpg)\
 *And bringing you all of the action is our capable coverage team, broadcasting over the internets from this here fancy desk. I'm just a words guy, but our commenter team has to talk* and *look good while doing it. How do they manage?!* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170204-2136.jpg)  
+![](https://i.ormos.uk/0c/d8/0cd8daee8cde5ae05f12ff320cf572330f809ebb2c228d7811e3ae4ed8998af1.jpg)\
 *Oh. I see.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170204-2296.jpg)  
+![](https://i.ormos.uk/80/9b/809b9b516b886a33e1cdda3d4892da20bfe480f9f7354909bb1d9d9271adc0be.jpg)\
 *Though I guess that job isn't all glamour. Being on the coverage team comes with its own risks—like necromancers wanting to suck out your life force. Mondays, am I right?* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170204-2593.jpg)  
+![](https://i.ormos.uk/93/3f/933fae17f801eca745e36fb601ccd2c948c9db589958d74ee9c0068dd30d2e46.jpg)\
 *Eventually, we make it through 16 rounds and two days and get to the Top 8 announcement. I'll confess—it's my favorite part. The pure joy from friends and teammates for those who make the Top 8 is, well...* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170204-2562.jpg)  
+![](https://i.ormos.uk/c8/43/c84361bc10ac8e9861b7adede1d8c30abe0e9de93388f58816ad754263057707.jpg)\
 *I'm not crying...you're crying.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170204-2558.jpg)  
+![](https://i.ormos.uk/bf/28/bf28d330c27fba152b98cd63136f7219f4bddbdce99ef1eb49acdbec1dbde6ba.jpg)\
 *Ok, maybe I'm tearing up a little.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170205-3291.jpg)  
+![](https://i.ormos.uk/ad/fa/adfa03cca3a098db0417650a77f556d2a5177f5e76702905ae5ac435744c6bed.jpg)\
 *Once we get to the Top 8, everyone tends to focus on one thing at a time. Like, precisely one thing. And a ton of people. There are a lot of people that go into making a match of* Magic *beam from wherever we are to wherever you are.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170205-3303.jpg)  
+![](https://i.ormos.uk/4c/2f/4c2f1a03e223e82e657b38c964f863765e913ea32e9d8fd26340a1200865a957.jpg)\
 *Things get even serious-er once we get to the Top 8. Headphones are needed to block out the crowd. And don't ever try to distract a Top 8 player. They will stare you down.* 
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170205-3396.jpg)  
+![](https://i.ormos.uk/1f/32/1f329722dbfe144026c41900a66c19df2048df0f2f4a5b533af55497a801fbe3.jpg)\
 *And your winner of Pro Tour* Aether Revolt *is Lucas Esper Berthoud playing, despite his name, Mardu Vehicles. Congratulations Lucas and to everyone else in the Top 8! See you next time!*

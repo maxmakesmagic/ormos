@@ -175,7 +175,7 @@ render_recovery:
 ---
 We are one week away from a weekend that will feature coverage of U.S. Nationals, U.K. Nationals, and German Nationals. The American tournament will be taking place in Minneapolis, Minnesota and there will be a whole gaggle of dailymtg.com columnists heading there for the weekend—although hopefully most of us will not have to write anything while we are there.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw103_nats.jpg) 
+![](https://i.ormos.uk/af/e3/afe3c54f4b54a3cfec6f862b4d8c44faf9e719834ae9c0078ac377e7132f5cc9.jpg)
 
   
 
@@ -366,7 +366,7 @@ Mike has been playing in Nationals for years with a heart-breaking 9th place fin
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw103_mike.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Flores</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5c/29/5c29300e4808cb32954291eaef6cad62749fb513e3da42270add1b36c8b0065b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Flores</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Mike has been grinding away non-stop on **Magic Online** since ***Magic** 2011* became available and I look forward to seeing exactly what deck we end up playing.
 
@@ -378,7 +378,7 @@ Whether it was the debut of Momentary Blink decks the week before Nationals in 2
 
 But a funny thing happened on the way to Nationals ... 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw103_persecute.jpg) 
+![](https://i.ormos.uk/ca/b6/cab67ab60facf49c10d16693a7a069b271ce20d0958039f5130d7e5f7cbdadf2.jpg)
 
   
 
@@ -390,7 +390,7 @@ I asked Mike to explain his rules for building a deck and adapting to changes in
 
 "For any kind of premiere event—and this has always been my algorithm—I try to choose the best deck and figure out how to build the deck to beat the mirror match. A lot of players want to avoid mirrors but I always try to treat the mirror match as a real match-up," Mike explained. "I'll always play a deck that I don't need to work for the mana to come out. That is why I have played too many green decks. I have a new rule that I have developed in the last two years—not to play green. But I really like green even though we don't get along well." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw103_forest.jpg) 
+![](https://i.ormos.uk/25/a3/25a34ba0995a6559d95e1f64f805149e88aad56cb4aa8a83918c29aa69372e59.jpg)
 
   
 
@@ -398,7 +398,7 @@ Barring something unusual being added to the mix from China, Mike estimated that
 
 "I think there will be 10+% Jund but certainly not the 30% Jund fields we have seen," said Mike of the one-time public enemy number one of the Standard format. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw103_steve.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Steve Sadin</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e7/80/e7803ef00791e6685ea3234b5f52cae8f82239db2c3a6e670d3d32414933aa25.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Steve Sadin</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Steve Sadin has had some success at the Nationals draft tables. [During Nats in 2007](/en/events/2007/usnat07/magic-weekend-blog-2#5) he ran the draft tables along with a then-unknown Brad Nelson and Jim Davis. It was one of a handful of strong Limited finishes, which include a Top 16 at Pro Tour–Kuala Lumpur and another Top 16 at Grand Prix–Melbourne, that led to him becoming the expert on all things germane to 40-card decks here at dailymtg.com.
 
@@ -408,13 +408,13 @@ I asked Steve what the trick was to attacking the draft tables at Nationals, whe
 
 "One thing that I usually do for Limited at Nationals is to identify a color or color combination that is being under-drafted and sit down at the table with the intention of forcing it," he explained about his approach to the draft. "If people don't see a normally under-drafted color or strategy coming to them they will ignore it and you will have a lot of opportunities to get paid off in that color. A lot of people will fight over the most popular strategies." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw103_colorPicked.jpg) 
+![](https://i.ormos.uk/65/69/65698c922cfd991368582d388608260e7f5db932297e1a48c637bf2775216d16.jpg)
 
   
 
 "If there is no bias that is evident by the time I get to the event site, I will just draft reactively," he continued. "That means I will wait to see what color is very available. I try to remain flexible for the first few picks and see what high quality cards are coming to me with the fourth- and fifth-picks. My fourth pick means a lot more to me than my first one." 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw103_mikepaul.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Flores and Paul Jordan.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/eb/99/eb998d4a6d5705a61bc6dd2583a43697915cfb69806a387f2403a4350e198863.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Flores and Paul Jordan.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

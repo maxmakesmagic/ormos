@@ -56,7 +56,7 @@ Today, 2,471 challengers converged in Chiba to also try their hand at *Core Set 
 
 Grand Prix Chiba also marked the final of five 25th Anniversary weekends, after circumnavigating the globe and making stops in Las Vegas, Singapore, Sao Paulo, and Barcelona. Let's take a quick look at the top highlights of the day before we cross over to Day 2!
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_CoreSet0.jpg)
+![](https://i.ormos.uk/e2/3e/e23ed88ba564a754919d0f6aa71893d53e6d41f2f8112ed64d9ef0e878dec6ad.jpg)
 
 # Fond Memories of the Core Set
 
@@ -68,14 +68,14 @@ Core sets have ranged from 249 cards (*Magic 2010*) to 449 cards (*Fifth Edition
 
 Toshiya Kanagawa
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_ToshiyaKanegawa.jpg)  
+![](https://i.ormos.uk/b7/35/b735e23398fffd147c5f96f17a45964725ab8cde3c42a9ec02801d6395b785f3.jpg)\
 *Toshiya Kanegawa*
 
 "The first remembrance which comes to mind was Grand Prix Shangai 2012, where the format was *Magic 2013* Limited. I beat Yuuya Watanabe in the Swiss Rounds, and since I had much less experienced than Nabe-san (who was known the Core Set master), he taught me how to rebuild my deck and gave me many tips for the rest of the tournament. We were acquaintances at that time, so when Watanabe spent the time to help me out, I felt touched that he was willing to advise me. Motivated and better equipped with a better understanding of the format, I started to win more. In Round 15, I even beat Shota Yasooka to make the Top 8. That was a great Core Set experience for me."
 
 Shuhei Nakamura
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_ShuheiNakamura.jpg)  
+![](https://i.ormos.uk/42/a9/42a900ed6d2319d9aca1fea101cac2063dce8f52d7388b12b1b22abc80073943.jpg)\
 *Shuhei Nakamura*
 
 As for grizzled veteran and Pro Tour Hall of Famer Shuhei Nakamura, he fondly remembers the first time he purchased a *Chronicles* booster pack.
@@ -86,7 +86,7 @@ All cards in reprinted Chronicles were from the *Arabian Nights*, *Antiquities*,
 
 Tzu Ching Kuo
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_TzuChingKuo.jpg)  
+![](https://i.ormos.uk/bd/60/bd606f0f00970360b75c0767b333adf00827be76f49f3f3cd761b18087390587.jpg)\
 *Tzu Ching Kuo*
 
 World *Magic* Cup 2012 Champion and eleven-time Grand Prix Top 8 competitor Tzu Ching Kuo has a career which spanned two decades. His fondest memory was his crowning achievement at the inaugural World *Magic* Cup.
@@ -95,11 +95,11 @@ World *Magic* Cup 2012 Champion and eleven-time Grand Prix Top 8 competitor Tzu 
 
 That's double [Vampire Nighthawk](https://web.archive.org/web/20180721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk), double [Searing Spear](https://web.archive.org/web/20180721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear), along with a phoenix and a dragon. Pulling off the clean sweep with this great deck, Kuo's team eventually made it through to the Top 8, before steamrolling through the elimination rounds to clinch the trophies! Things can't go any sweeter than that!
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_TzuChingKuoWMC2012Deck.jpg)
+![](https://i.ormos.uk/1b/e4/1be4f69377fdc2f0dce0f33137546314a5f358005f2c5840be6ea9d7fb025577.jpg)
 
 Kentaro Yamamoto
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_KentaroYamamoto.jpg)  
+![](https://i.ormos.uk/78/c8/78c8b59b65ce8ff94eb1823215627299c74ffb5779454bb9ebb363350e9085dc.jpg)\
 *Kentaro Yamamoto*
 
 As for nine-time Grand Prix Top 8 competitor Kentaro Yamamoto, his favorite Core Set story dated back to Grand Prix Niigata 2009.
@@ -108,11 +108,11 @@ As for nine-time Grand Prix Top 8 competitor Kentaro Yamamoto, his favorite Core
 
 Also, Yamamoto fondly recalls a product he purchased during the infancy of his career. "The Starter 2000 Game Box was released one year after Sixth Edition. I know I loved that product and had to own it because there was a very awesome-looking card on the front of the box. I later learned that it was Rhox!"
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_Starter2000Rhox.png)
+![](https://i.ormos.uk/65/f6/65f6ad14e540469c916207e6c50c7f061552ad8046a366d49109ca49c5550eea.png)
 
 Tomoharu Saito
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_TomoharuSaito.jpg)  
+![](https://i.ormos.uk/b8/b5/b8b506fce886ff63eae20de2907cad9b6e79f875bfaa1f369ab60ce89343e252.jpg)\
 *Tomoharu Saito*
 
 As for Pro Tour Champion and eternal road warrior Tomoharu Saito, he started playing *Magic* because he watched someone play a "really cool-looking card". With that distinct moment etched in his mind, he developed enough curiosity to learn the game and transform into one of the game's greatest players after two decades.
@@ -127,9 +127,9 @@ Each *Magic* player walked a slightly different path to get to where they were t
 
 As part of the 25th Anniversary celebrations, Mark Rosewater was present at Grand Prix Chiba - but not in a form you'd usually expect. As quickly as tournament goers flooded into the tournament hall, large standees - in a variety of poses, bearing everyone's favorite *Magic* designer - greeted enthusiastic fans.
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_MaroCollage.jpg)
+![](https://i.ormos.uk/51/d5/51d5e59f88d7e8447832eef8d7700fc40afdca77a04ec5e4c18bbf5a70c5437d.jpg)
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_GFG.jpg)
+![](https://i.ormos.uk/f0/c0/f0c01d89c431ca25eb01d4a5fa605c5f79706d78d528313d56492e94dd29dfce.jpg)
 
 Together with these "photo points", *Magic: The Gathering* Japan also organized a "God-Pharaoh's Gift Giveaway". Thirty [Black Lotus](https://web.archive.org/web/20180721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) playmats, together with a bunch of coveted boosters (Arabian Nights, Legends, Antiquities, or Revised Edition), were to be awarded to a total of thirty winners who posted their well-wishes and selfies on Twitter using the "#gpchiba" and "#王神からの贈り物" (that's Japanese for God-Pharaoh's Gift). Props and shiny foil balloons - because everybody loves balloons - were also provided.
 
@@ -167,11 +167,11 @@ With so many awesome prizes to be fun and so many awesome moments to be captured
 
 The year was 1993, and I was 8. In that year, Kenichi Fujita won Grand Prix Tokyo 1997 and became the first Japanese Grand Prix Champion in the history books. Twenty-five years later, we've had 65 Grand Prix in this nation with around 100 Grand Prix around the world won by players from Japan. As one of the most dominant forces in our *Magic* world, the Japanese *Magic* scene is accompanied by a deep and rich history.
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_Chronology1.jpg)
+![](https://i.ormos.uk/e5/09/e509b276bbb0b1d6443a27de0b4936866b5cef3f36daaf3d04d9e7bdd05bc7c7.jpg)
 
 This weekend at Grand Prix Chiba, a special exhibition titled "25th Anniversary Chronology" was held at the Makuhari Messe. This attraction captured events which took place in Japan since the very beginning all the way through to the present day. This wall told the story of every major event to take place in Japan, ranging from Pro Tours Grand Prix, National Championships, and also prestigious local events such as The Finals.
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_Chronology2.jpg)
+![](https://i.ormos.uk/3c/30/3c303c92cbd7a35d7bef98fe598b0aa26a8b7084a830badcff9e39aa143a4d0f.jpg)
 
 Tournament attendees were also invited to participate in the creative process and join us on a cherished trip in learning more about how *Magic* came to be. Thinking about yesterday and yesterday - marking down the year I began playing *Magic* - I couldn't help but get a little nostalgic.
 
@@ -183,14 +183,14 @@ Nostalgia, most sincerely and most meaningfully, is the experience - always mome
 
 In that little moment - even if just for a few minutes - you relate. Even though I didn't understand all of the Japanese words, I enjoyed the trip down memory lane, immersing myself in the sea of recollections as I reminisced the good old times. This unique exhibition, stretching no more than a hundred feet, may only take fifteen minutes to peruse, but it took me twenty-five years back in time.
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_Chronology3.jpg)
+![](https://i.ormos.uk/8d/e9/8de9800152006ba850a875e10f3b047cbbb7f1937c2454b4b91b57382efacb13.jpg)
 
 # The 9-0 Players
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_Venue.jpg)
+![](https://i.ormos.uk/6a/ee/6aeee718d5c3cf27c5c7e90b23604b83e714bdb7dd6831bd10b0941ce44a03f2.jpg)
 
 2471 players arrived at Grand Prix Chiba to partake in eight rounds of *Core Set 2013* Sealed Deck. All players who scored 6-2 or better advanced to Round 9, where they played one additional round of Sealed Deck. When all was said and done, a total of 461 would return tomorrow for six rounds of Booster Draft, while there were a total of eight 9-0 players. These players were Naoya Nanba, Noriyuki Hagiwara, Kazuyuki Takimura, Yusuke Arai, Kazushige Shimamura, Hiroaki Mukai, Jun Takahashi, and Shozoburo Notake!
 
 As the tournament came to a close, we witnessed captivating fireworks in the distant sky as part of Japan's summer celebrations, putting a wonderful end to our first day at Chiba. Thanks for staying with us all day and we hope you'll be back tomorrow as we crown a new Grand Prix champion!
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day1_Fireworks.jpg)
+![](https://i.ormos.uk/e5/c1/e5c1b591e26844229368e5eed907d7fc036b26b5c0ff4eb323bdef8c964227f3.jpg)

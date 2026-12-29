@@ -92,7 +92,7 @@ Our goal, above all else, is to welcome people into the wider world of *Magic* a
 
 What does this new, more flexible approach do for us? The biggest change is that it lets us broaden our content and add new faces to the site without pushing anyone out. Over the next few weeks (including today!), you'll start seeing content from some new writers. This is the first batch of new faces, and there may be more to come here and there.
 
-![](http://media.wizards.com/2016/images/daily/NEWS20160111_authors.png)
+![](https://i.ormos.uk/f9/d7/f9d7bb40d9ead4e1f6ff2269fac3c78e3cfa8ca042b01b6c7517ae7579a4d464.png)
 
 *Left to right: Meghan Wolff, Gaby Spartz, Quinn Murphy, Kenji Egashira, Melissa DeTora, Maria Bartholdi, and Corbin Hosler.*
 

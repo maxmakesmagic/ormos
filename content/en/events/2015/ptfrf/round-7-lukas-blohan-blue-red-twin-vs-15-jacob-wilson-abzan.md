@@ -63,7 +63,7 @@ Jacon Wilson was no stranger to the Pro Tour or Modern. With plenty of Grand Pri
 
 Lukas Blohan was looking for his second Pro Tour Top 8 too. After making the Sunday cut for Pro Tour *Dark Ascension*, Blohan fell off the qualification train. Adding his third Grand Prix Top 8 in Stockholm last year, Blohan found himself back on the big stage. Matching Wilson's solitary loss, he had earned the right to return for Day Two.
 
-![](http://media.wizards.com/2015/events/ptfrf/r7_blohan_wilson.jpg)  
+![](https://i.ormos.uk/3a/4b/3a4bf7dce239c4e63d3491adc3709c0f18ad70d15f49c2645a0896e31f4fd659.jpg)\
 *Lukas Blohan was looking for Blue-Red Twin to keep him alive for another Pro Tour qualification. Seventeenth-ranked Jacob Wilson was just looking to top last year's 2nd-place Pro Tour performance.*
 
 Finding a win would keep Blohan on the path to Pro Tour *Dragons of Tarkir* and so much more.
@@ -88,7 +88,7 @@ Copies of [Cryptic Command](https://web.archive.org/web/20150206000000/http://ga
 
 Whether that was a boast or not, Blohan didn't have a response either way.
 
-![](http://media.wizards.com/2015/events/ptfrf/r7_blohan.jpg)  
+![](https://i.ormos.uk/31/f3/31f3aa2cb4735434d3b42cd33fb510fef58640e6f0570a328a485632dc76d72a.jpg)\
 *Blohan's focus was stone cold in his match.*
 
 The second game featured Wilson leading the plays again, with [Birds of Paradise](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) on turn one. Blohan wanted nothing to do with that and battered the Birds down with [Lightning Bolt](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), but Wilson just replaced them. Blohan peeked at Wilson's hand with [Vendilion Clique](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique): [Siege Rhino](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) was his choice to send away, leaving behind [Qasali Pridemage](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage) and [Kitchen Finks](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks).
@@ -99,7 +99,7 @@ Wilson chose to put [Cryptic Command](https://web.archive.org/web/20150206000000
 
 Wilson, however, got to use those turns having his creatures tapped down by pumping his army with [Gavony Township](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township). When it looked like Blohan had run out of copies of [Cryptic Command](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), he cast one from his hand. With only six lands in play, Blohan needed to find a seventh to try for his combo all in one turn...assuming, of course, he could assemble it too. Exhausting his last [Cryptic Command](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) from his graveyard, after casting the spell a total of five times off of three cards to keep Wilson's army in check, Blohan had run out of time.
 
-![](http://media.wizards.com/2015/events/ptfrf/r7_wilson.jpg)  
+![](https://i.ormos.uk/ae/b7/aeb73f09dbbf1a561aa4e69cfe6570a06a4583a6fb4e8bea45bfd3dc1450bb00.jpg)\
 *Wilson keeps the pressure coming.*
 
 Blohan used [Vendilion Clique](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) on himself to cycle away [Dispel](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) and dig one card deeper, but it wasn't the one he needed. On Wilson's next attack, Blohan extended his hand.

@@ -89,7 +89,7 @@ As a final noteworthy stat: Turbo Fog's record against R/B Chainwhirler in Day 2
 
 Despite only being 7.9% of the Day 2 metagame, three Esper decks managed to advance to the Top 8. Their pilots were all familiar faces: Pro Tour Hall of Famer Guillaume Wafo-Tapa, Pro Tour champion Jérémy Dezani, and Gold-level pro Arne Huschenbeth.
 
-![](http://media.wizards.com/2018/events/gpbru18/gpbru18-esper_control.jpg)  
+![](https://i.ormos.uk/b8/71/b8716f99eeb2fe80d0840cddab5acc1f1591ae15ab60fec70d59c06dab77df4f.jpg)\
 *Guillaume Wafo-Tapa, Jérémy Dezani, and Arne Huschenbeth (left to right).*
 
 While no one was surprised that renowned control master Wafo-Tapa stuck with his trusty [Disallow](https://web.archive.org/web/20180812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disallow)s and card draw spells, I was more surprised to see the deck in Huschenbeth's hands, so I asked him about his deck choice. "I played red-black at the Pro Tour and went 5-9, so I disappointed my teammates there," Huschenbeth told me. "But one round I was paired against Oliver Tiu, who played Esper, and he crushed me. So I messaged him, copied his list, played a bit, and went like 14-1 on Magic Online, beating red-black and Turbo Fog left and right. I think the deck was the best deck for this tournament."
@@ -98,7 +98,7 @@ Indeed, this Grand Prix suggests that Esper Control is the perfect choice for a 
 
 # SULTAI GIFT BREAKS THROUGH
 
-![](http://media.wizards.com/2018/events/gpbru18/gpbru18_porat_castro.jpg)  
+![](https://i.ormos.uk/c9/33/c933e7d4623fbd5802f8c8fad6e6a8fe4a6f0295565f64c0c1b6380d9c75b9ad.jpg)\
 *Nils Gutierrez Von Porat (left) and Ivan De Castro (right)*
 
 Earlier on Saturday, teammates Nils Gutiérrez Von Porat and Ivan De Castro entered the tournament with nearly the same Sultai Gift deck. They kept pristine 7-0 records until they were paired together in Round 8. Expecting that a 12-2-1 record would be enough for Top 8, they agreed to an intentional draw in an attempt to maximize the probability that they could both make Top 8 together. While that dream did not come to fruition—De Castro finished 28th—one out of two teammates in the Top 8 is still a pretty good conversion rate.
@@ -258,7 +258,7 @@ Let's take a closer look at their deck choices.
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpbru18/gpbru18-alexstok.jpg)
+![](https://i.ormos.uk/85/be/85beb33f3f878995fb8cc9ab5d0b18117276bfd0083cf1b44f0fa686c760333a.jpg)
 
 Alex Stok, who has a Top 8 at Grand Prix Utrecht 2014 to his name, entered the tournament with four copies of [Cabal Stronghold](https://web.archive.org/web/20180812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Stronghold). His deck, largely developed by his friend Andy Cooman, previously brought him to a 5-1 Standard record at Dutch Nationals, and this weekend it carried him to a Day 2 finish in Brussels.
 
@@ -341,7 +341,7 @@ In terms of matchups, Stok felt that his mix of discard spells, planeswalker rem
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpbru18/gpbru18_muijen.jpg)
+![](https://i.ormos.uk/d0/f9/d0f9c05e1446728a5d18c2f117f6f3b7fdca031313f6f5ccceda731a1bebb90d.jpg)
 
 Glenn Muijen has always liked green midrange strategies, and he has tried to make some kind of red-green Monsters deck work since *Amonket*: “When I saw Rhonas the Indomitable, I thought ‘I want to build the best Rhonas deck.’ The first iterations weren’t great, but after Rekindling Phoenix was released, it all came together.”
 
@@ -425,7 +425,7 @@ As commentator Riley Knight promised, here is van der Burgh's decklist.
 
 Pro Tour Theros champion Jérémy Dezani is no newcomer to a Grand Prix finals, as he already owned two Grand Prix trophies. Earlier this season, he had made it to two Grand Prix finals in an attempt to score his third. While he wasn't able to get there in Seattle or Shizuoka, this weekend he emerged triumphant.
 
-![](http://media.wizards.com/2018/events/gpbru18/gpbru18-trophy.jpg)
+![](https://i.ormos.uk/48/71/487108f8353e77917b9865fb2a28571445cc3d0cbae1b4889aa8e3d07326d33d.jpg)
 
 "I think the key match was definitely the quarterfinals," he told us. In that match, he had to dispatch his compatriot Guillaume Wafo-Tapa in a marathon Esper mirror. Game 1 was particularly memorable, and well worth checking out in the [Twitch archives](https://www.twitch.tv/magic/video/296270969) if you like control decks. It's hard to appreciate it without seeing the whole game, but it all came down to a point where Wafo-Tapa had to resolve 2 [Torrential Gearhulk](https://web.archive.org/web/20180812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk)s to win before he would run out of cards, leading to one of the greatest counter-wars ever witnessed.
 

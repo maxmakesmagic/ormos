@@ -71,23 +71,23 @@ It's customary to open these articles with a list of my teammates and their effo
 
 ## Meet the designers
 
-![](https://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg) Bryan Hawley
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg) Bryan Hawley
 
-![](https://media.wizards.com/2019/images/daily/authorpic_scottlarabee.jpg) Scott Larabee
+![](https://i.ormos.uk/8e/4e/8e4ecb15d10bf89f59ae8b0cd6ea9beef7e46aefbe6e0ff60d2350db641a0c58.jpg) Scott Larabee
 
 ![](https://i.ormos.uk/36/2b/362b9b8902548d4692f09924d01f0429d5ba1494d3c33b8acce1eeff05988df7.jpg) Max McCall
 
-![](https://media.wizards.com/2019/images/daily/authorpic_davidmcdarby.jpg) David McDarby
+![](https://i.ormos.uk/ab/60/ab601b5c4d449d386866933c93c89583cdf37dceff3b9f2d0983d7dddab738ca.jpg) David McDarby
 
-![](https://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) Chris Mooney
+![](https://i.ormos.uk/82/03/8203e54721fc4f012b32f121c1bbfb3c79d07e591c5e1d71d45433029e629cc1.jpg) Chris Mooney
 
 ![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) Ken Nagle
 
 ![](https://i.ormos.uk/4d/df/4ddf17870927d1fa29f7c99e3b74f59ad7b39456776c837fd321939967d75c7b.jpg) Mike Turian
 
-![](https://media.wizards.com/2019/images/daily/authorpic_gerrittturner.jpg) Gerritt Turner
+![](https://i.ormos.uk/31/f1/31f140b10e0323fc5586d828f5b1e7639b92453ac5fdf23509cb575ccb4744f9.jpg) Gerritt Turner
 
-![](https://media.wizards.com/2018/images/daily/authorpic_andrewveen.jpg) Andrew Veen
+![](https://i.ormos.uk/51/aa/51aa2e9958b47d78a992a5980d1d517432ec548b1682adc045d48830f8382a78.jpg) Andrew Veen
 
 A major unexpected benefit of rotating team members so much was that no one ever really left the team. Former team members continued to check in on our progress, review designs, and volunteer for extra playtests. As a first-time lead, having such a dedicated group supporting me meant more than I can express.
 

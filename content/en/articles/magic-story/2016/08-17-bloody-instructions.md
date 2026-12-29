@@ -91,7 +91,7 @@ It was a sweltering night, but the fireworks on the streets kept Paliano aglow. 
 
 The sentry, however, had neither song nor drink. He considered abandoning his post, but no, he remained steadfast, guarding the home of an old buffoon of a man from the fallen Academy. Royal decree had recently dissolved the institution, long considered the seat of knowledge and study. Stripped of his professional stature, the academic was now simply a citizen. A very old and very paranoid citizen. Night after night he stood here. And night after night the academic told him to remain alert. And it annoyed the guard. He knew the academic had been instrumental in bringing cogwork to Paliano, back before it was outlawed. But who would care about some forgotten relic of a dead institution?
 
-![Art by Jason A. Engle](http://media.wizards.com/2016/images/daily/c4rd4r7_lRsjJcQu2N.jpg)
+![Art by Jason A. Engle](https://i.ormos.uk/40/d0/40d081eae5d4ad77fc39bc54ad25501fc359c66b0440c1ee429395eb1fe55f01.jpg)
 
 Art by [Jason A. Engle](https://web.archive.org/web/20160817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jason%20A.%20Engle%22])
 
@@ -109,7 +109,7 @@ From the shadows of an adjacent alleyway, another missile came hurtling toward h
 
 Then from behind him, he heard something else. He spun around again to see a glass bottle sailing through the night air in his direction. It landed at his feet with a burst of liquid that erupted instantly in flames. He stumbled backward, flames burning on the street. He looked around and spotted the mob. They smiled back at him. Some held torches, some weapons, one had a cart full of rotting vegetables. Weapon raised, he raced for them. The mob turned and scattered, tripping over themselves and abandoning their cart to get away from his wrath, laughing all the while.
 
-![Art by Jason A. Engle](http://media.wizards.com/2016/images/daily/c4rd4r7_LDSecvOtDB.jpg)
+![Art by Jason A. Engle](https://i.ormos.uk/f7/93/f793aec5ff29363bcad71fa5b314aeaaed2a2dc44425b197f71a1f4a9970f2d4.jpg)
 
 Art by [Jason A. Engle](https://web.archive.org/web/20160817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jason%20A.%20Engle%22])
 
@@ -133,7 +133,7 @@ The crowd of goblins flooded into the foyer, covering the pristine Trestian blue
 
 Daretti entered more cautiously, maneuvering his chair around the fallen door. "Perhaps, old man, perhaps, but also consider: who could sleep through all this?"
 
-![Art by Jason A. Engle](http://media.wizards.com/2016/images/daily/c4rd4r7_gZta0AHnFj.jpg)
+![Art by Jason A. Engle](https://i.ormos.uk/e4/aa/e4aab89694178632bfa5f1faedecc61b8d0443769787cbdb0501ea75f01df306.jpg)
 
 Art by [Jason A. Engle](https://web.archive.org/web/20160817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jason%20A.%20Engle%22])
 
@@ -143,7 +143,7 @@ Once. Once those heralds had trumpeted his approach. Once he'd commanded crowds 
 
 Until it all came crashing down...
 
-![Art by Svetlin Velinov](http://media.wizards.com/2016/images/daily/c4rd4rt_Vt9A9ArtkU.jpg)
+![Art by Svetlin Velinov](https://i.ormos.uk/14/44/14448e888db1b12667f3fdb8c0df55dc83a0d3e4828ca0e7a9c2b1389fa27604.jpg)
 
 Art by [Svetlin Velinov](https://web.archive.org/web/20160817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -199,7 +199,7 @@ Daretti stared blankly. Grenzo tapped his chair with the staff. Daretti shook hi
 
 Daretti's chair extended its mechanical legs, hoisting itself off from its wheels and raising him up to nearly the height of the ceiling. In the flickering lights from the street, Daretti was like some vast spider descending upon its prey.
 
-![Art by Victor Adame Minguez](http://media.wizards.com/2016/images/daily/c4rd4r7_PdFO3tHOzW.jpg)
+![Art by Victor Adame Minguez](https://i.ormos.uk/07/14/07140bf7d5bb2880b8e04ec872f47243d404d5a0007cd708eaab0f19ad6d3ff6.jpg)
 
 Art by [Victor Adame Minguez](https://web.archive.org/web/20160817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -235,7 +235,7 @@ Grenzo held up the pot. It was stuffed full of refuse. Daretti picked up the pag
 
 "One last step." Grenzo hoisted the pot to the window. Burning garbage rained down onto the Paliano street. Somewhere in the city, the fireworks had begun again.
 
-![Art by Steve Prescott](http://media.wizards.com/2016/images/daily/c4rd4r7_3uIqLMOy4x.jpg)
+![Art by Steve Prescott](https://i.ormos.uk/1f/a9/1fa94cf7af988ea145be30397d5bb3d9873fa29ca90980063694864b6facf8f8.jpg)
 
 Art by [Steve Prescott](https://web.archive.org/web/20160817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Prescott%22%5d)
 

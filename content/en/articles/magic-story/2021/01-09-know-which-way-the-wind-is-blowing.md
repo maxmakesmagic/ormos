@@ -88,7 +88,7 @@ render_recovery: []
 
 Seal fat, salted meat, and cook smoke permeated the air of the longhall, sheltering at least a hundred warriors of stone and sea. There was no sun or moon in Kaldheim, and its nights were growing longer. The faint light from staves carved like oars or shark fins, runestone charms, and the banked glow of brazier fires glinted off Niko Aris's new breastplate and pauldrons—as though the athlete carried the summer sky with them even in this frozen place.
 
-![Card name not yet previewed](https://media.wizards.com/2020/images/daily/Bh72Ud80Ds.jpg)
+![Card name not yet previewed](https://i.ormos.uk/47/31/473158a5873ecb7f274adcf97fff37a9fa8a4ae32f86a04c01c01d0bdbcedb52.jpg)
 
 Art by: [Eric Deschamps](https://web.archive.org/web/20210109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 
@@ -144,7 +144,7 @@ Niko twitched their metallic blue hair out of their eyes. "Which is true?"
 
 "Both. Eat quick, then we'll see to the bears."
 
-![Card name not yet previewed](https://media.wizards.com/2020/images/daily/n3Yd49DssU.jpg)
+![Card name not yet previewed](https://i.ormos.uk/5f/5b/5f5b0296ab910ee2a7a6d7f9d9821452ed7f5944e86d308f0d68b9bcf6277bf1.jpg)
 
 Art by: [Eric Deschamps](https://web.archive.org/web/20210109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 
@@ -174,7 +174,7 @@ Niko held the mirror out for the cat to sniff. The cat purred, curled its lip ba
 
 The cat looked from the bare ground to Niko, betrayed.
 
-![Card not yet previewed](https://media.wizards.com/2020/images/daily/Jww82DsDs8.jpg)
+![Card not yet previewed](https://i.ormos.uk/8f/26/8f2648f597ea6508a7b9ada2e538479aa3b68f92d95bc7850eb6a44daf3b477b.jpg)
 
 Art by: [Raoul Vitale](https://web.archive.org/web/20210109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raoul%20Vitale%22%5D)
 
@@ -244,7 +244,7 @@ Kjell's playful demeanor covered a constant state of watchfulness in the service
 
 The two of them followed Birgi out of the hall and into the frozen twilight.
 
-![Card name not yet previewed](https://media.wizards.com/2020/images/daily/dH39Ssa0Ds.jpg)
+![Card name not yet previewed](https://i.ormos.uk/92/bf/92bf209eb66d0f2953b7cf3e431bd7ee713f14892d7faa5b579c33d122264f3d.jpg)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20210109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -318,7 +318,7 @@ Niko slid through the slush under blows, pirouetting around axes and daggers. On
 
 Niko's palm opened, and fragments of silver coalesced into shards of mirror-glass, trailing a faint blue glow as they spun around Niko like an aura. Niko grabbed a shard in each hand, stretching each into a dagger, and threw with unerring accuracy, one after the other. One after the other, Kjell's assailants were hit in the chest. The mirror trap absorbed its target entirely, leaving a mirrored illusion of their form to shatter into a thousand pieces of glass. To the onlooker, each weapon had decimated its victim; but Niko knew they were safely and painlessly held within the daggers as they struck—each of these spinning harmlessly off into snowbanks at either side.
 
-![Card not yet previewed](https://media.wizards.com/2020/images/daily/Hs710UdsaS.jpg)
+![Card not yet previewed](https://i.ormos.uk/50/85/5085060f6859709f3ee065265b251d02819a454ae0490593e9d052cce3506433.jpg)
 
 Art by: [Aaron Miller](https://web.archive.org/web/20210109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aaron%20Miller%22%5D)
 
@@ -338,7 +338,7 @@ Perched on the roof behind them, a winged being stood, tall, beautiful, terrible
 
 . . .*For only death draws the attention of the Valkyries.*
 
-![Card name not yet previewed](https://media.wizards.com/2020/images/daily/y2Y8s9dOsd.jpg)
+![Card name not yet previewed](https://i.ormos.uk/3f/2b/3f2b9c78332633b59738254da2ad645f4f924834e1831a9859faa86697da178d.jpg)
 
 Art by: [Campbell White](https://web.archive.org/web/20210109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Campbell%20White%22%5D)
 
@@ -440,7 +440,7 @@ A lifetime of training. An unwavering devotion not to the javelin, but to the pr
 
 Niko remembered the tournament, the oracle, and what it felt like to choose a different path. "I never miss."
 
-![Behold the Multiverse](https://media.wizards.com/2020/images/daily/cardart_KHM-Behold-the-Multiverse.jpg)
+![Behold the Multiverse](https://i.ormos.uk/c0/9f/c09f911fcd9308290cfae072d495f77ae99ef9215db7a0125d7548dfcb3b93ee.jpg)
 
 Behold the Multiverse | Art by: [Magali Villeneuve](https://web.archive.org/web/20210109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -544,6 +544,6 @@ The Omenpath closed behind them, deep twilight replaced by a bright, pre-dawn sk
 
 Again.
 
-![Niko Aris Alternate Art](https://media.wizards.com/2020/images/daily/cardart_KHM-Niko-Aris-altart.jpg)
+![Niko Aris Alternate Art](https://i.ormos.uk/d1/97/d1977ed7f91145ed01d18770e7cc93e1534186a96f5ba4c9f1cb3d871d3772fc.jpg)
 
 Niko Aris | Art by: [Sara Winters](https://web.archive.org/web/20210109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sara%20Winters%22%5D)

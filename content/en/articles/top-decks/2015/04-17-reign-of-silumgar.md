@@ -69,7 +69,7 @@ render_recovery:
 ---
 Pro Tour *Dragons of Tarkir* lived up to its name. Almost every deck in the Top 8 had Dragons (or in the case of the winner, followed [Atarka's Command](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command)s faithfully), and the breakout deck of the Pro Tour is as Dragon-focused as it gets. That deck is what I want to talk about today, because our Dragon overlords have landed, and they are ready to take over.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordSilumgar.jpg)
+![](https://i.ormos.uk/5b/bd/5bbd831ae1a39fcd23ff1389cfd41d77a19be69cbc6aaad4727b19385deaf716.jpg)
 
 [Dragonlord Silumgar](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) | Art by [Steven Belledin](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven%20Belledin%22%5d)
 
@@ -77,7 +77,7 @@ Pro Tour *Dragons of Tarkir* lived up to its name. Almost every deck in the Top 
 
 Before we address the [Dragonlord's Prerogative](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord%27s+Prerogative)s, let's take a look at what all made it to the Top 8.
 
-![](http://media.wizards.com/2015/images/daily/TD20150417_Top8Graph.png)
+![](https://i.ormos.uk/83/1b/831b5f8eac639a5ce2f416cd03af406a0345aa0538c3f835afa01dba619aa640.png)
 
 As promised, that's a lot of Dragons. Most notably, the deck with the largest number of copies is Blue-Black Control, which coincidentally is the deck I think emerged looking best from the Pro Tour. There are two distinct builds of the deck in the Top 8, and I want to start from the least number of Dragons and work my way up.
 
@@ -410,7 +410,7 @@ Here are three different takes on the deck, two from the Top 8 and one that Team
 
 These three lists are all based around a similar engine, one that would not have been possible prior to *Dragons of Tarkir*.
 
-![](http://media.wizards.com/2015/images/daily/TD20150417_cardfan.png)
+![](https://i.ormos.uk/c7/8b/c78b7f782e361f0dee67b7188d5549ee254b7b9334341bb01f7531f5959a47f1.png)
 
 If you look at what these cards do when the Dragon cost is paid, they are absurd. [Counterspell](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) is a card that hasn't been legal in Standard for over 10 years, and [Diabolic Edict](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict) plus gain 4 life is incredibly crushing against aggro, so figuring out how many Dragons you can play and you want to play is the real question. It is important to note that both [Silumgar's Scorn](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn) and [Foul-Tongue Invocation](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) work without a Dragon, and I'd expect Scorn to counter most things up until turn five or so without any incident, which plays a key role in making sure this deck functions even when Dragons are absent.
 

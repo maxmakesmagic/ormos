@@ -131,13 +131,13 @@ BZZZZZZZZZZZZZZZZZZZZZZZZZTTTTTTT!!!
 
 And all is darkness again.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl159_darkness.jpg)  
+![](https://i.ormos.uk/23/e6/23e678e4bb2c3ec1790e7dd7d8682b0f237f32267f709807da45b648027c0fce.jpg)
 
 When I come to, a mottled blue hand is extended above me. I grasp it without thinking, without trusting. The world before, filled with duality and dizziness, had no other hand to hold.
 
 The hand is cold and clammy to the touch, but I do not reject it. As it helps me into a sitting position I begin to scan my surroundings. A darkened, cavernous room stretches through my vision and beyond. Scattered tables and desks litter the floors, their legs hidden by blue wisps of clouded air. Black doors of a variety of peculiar shapes line the horizon, some without doorknobs, some located mid-wall, with no feasible way to enter.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl159_hand.jpg)  
+![](https://i.ormos.uk/80/e2/80e2e178f2767a7a3408b84bc19f1f675fd74e3024204da838f7c372c7ab2484.jpg)
 
 I turn my gaze upward to see sprawling screened walls and windows, some thrust wide open to reveal the sky, peppered with infinite stars and cosmos.
 
@@ -175,7 +175,7 @@ Garl's voice seems to tap me on the shoulder in response. "The Lab."
 
 "The very same."
 
-![](http://media.wizards.com/images/magic/daily/ftl/tefsdfghnyimujkhsyhdfsvzbd.jpg)
+![](https://i.ormos.uk/73/36/73367f55a2d24b1701a32c22df52d821e9e439010f4d01854cc72d92e6415f57.jpg)
 
 Deranged Assistant | Art by [Nils Hamm](https://web.archive.org/web/20111229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Nils+Hamm%22%5D)
 
@@ -320,7 +320,7 @@ My brow furrows. And then I see the jigsaw fall into place in my mind's eye. The
 
 Finally I say, "All my world-hopping, all my time shuttled between here and home, it really has caused me to slowly lose my mind. Yet at the same time, I've always felt I've been gaining something as well. Now I think I realize. All this time... I've been edging closer to a victory?"
 
-![](http://media.wizards.com/images/magic/daily/ftl/uytdcbrnthjghfnvshdfvsbhdj.jpg)
+![](https://i.ormos.uk/8c/69/8c692029cf5ad275e8660807a57580676262f07c8d9846a40518db3541599150.jpg)
 
 Laboratory Maniac | Art by [Jason Felix](https://web.archive.org/web/20111229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Felix%22%5D)
 

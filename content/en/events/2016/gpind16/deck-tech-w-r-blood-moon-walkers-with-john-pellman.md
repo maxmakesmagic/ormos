@@ -65,7 +65,7 @@ render_recovery:
 
 Yesterday, John Pellman went 8-1 with a Modern deck that may not be a lot of fun to play against, but that will certainly keep creature decks and/or ambitious mana bases in check.
 
-**![](http://media.wizards.com/2016/events/gpind16/gpind16_moonwalkers_pellman.jpg)**
+**![](https://i.ormos.uk/30/a6/30a64035b9395992abec0fd76a373324e8b2b36b246b6a8b9b7dc068fda3f9a8.jpg)**
 
 The 28-year old mortgage officer from Kentucky has a good track record when it comes to Modern events in Indianapolis. Earlier this year, Pellman made the Top 8 of the StarcityGames Open with an initial build of his red-white hate-filled control deck. This weekend, he has updated his list and is hoping to take it to another Top 8 in Indianapolis, now at a Grand Prix.
 

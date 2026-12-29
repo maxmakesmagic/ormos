@@ -100,7 +100,7 @@ Wilbur scowled, chasing after her. "What is that, another quote from your brilli
 
 "Too busy to deal with the whining delusions of small-minded townsfolk!" Mia whipped around, brandishing her crook. "Look around, Wilbur. None of this matters. This village doesn't matter. *We* don't matter. This stupid little hamlet isn't even *big* enough for real terrors to haunt it! We're just a no-name nowhere mountain town slowly driving itself to madness through runaway imaginations."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_JN8JKcnuov.jpg)
+![](https://i.ormos.uk/22/88/2288186651bb9dc02901b8f8ae88f5dcd4355ceb6941e76e8083b799847c901a.jpg)
 
 Art by [Andreas Rocha](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Andreas+Rocha%22%5d)
 
@@ -144,7 +144,7 @@ Lehren shook his head, letting out a sigh. "Haven't spent much time on the water
 
 "It's dangerous all right," croaked a voice. "And not just due to fog. Wise fishermen are staying off the lake."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_5fKdRSymow.jpg)
+![](https://i.ormos.uk/89/74/8974a012c163711a1bef59fba7f7413bcf9aaac2e7b236e2c07dbe0642bd539c.jpg)
 
 Art by [John Stanko](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJohn%5d+%5bStanko%5d)
 
@@ -216,7 +216,7 @@ Mia continued eating, trying not to grind her teeth. Wilbur didn't seem to notic
 
 "But—I mean, this is what he does, right? Slay monsters?"
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_MTKnJ0jzrr.jpg)
+![](https://i.ormos.uk/eb/e0/ebe048238c2d21e89b1e4734cf702f5c03d379d09bae0095ddd23c1ecd7a868c.jpg)
 
 [Midnight Guard](https://web.archive.org/web/20160323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Guard) | Art by [Jason A. Engle](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+A.+Engle%22%5d)
 
@@ -266,7 +266,7 @@ Mia hesitated. Wilbur looked at her with the same seriousness as that moment in 
 
 "You're right," she sighed. "I'm not saying I'm convinced," she interjected, catching Wilbur's excitement out of the corner of her eye. "But there's enough reason for doubt. There's the possibility. And the moment we move from improbable to possible, we must stand watch. Now, vigilance and diligence is demanded—if you're on watch, no noise is harmless and no shadow can be ignored."
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Mausoleum-Guard.jpg)
+![](https://i.ormos.uk/2d/84/2d84a4dcc610b5082d11b9f0acfcbef6c27416b7c28b51e53e4d8cc9377abd16.jpg)
 
 [Mausoleum Guard](https://web.archive.org/web/20160323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mausoleum+Guard) | Art by [David Palumbo](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David+Palumbo%22%5d)
 
@@ -288,7 +288,7 @@ Mia pushed aside some old parchment and books in the cabinet, still searching. "
 
 "Weapons heighten tension and danger, even if there's none present before." Mia took out the quiver of bolts, counting through them. "Only have your arms at ready when necessary. Only draw them when you must."
 
-![](http://media.wizards.com/2016/images/daily/cardart_DKA_Wolfhunters-Quiver.jpg)
+![](https://i.ormos.uk/40/25/4025e3be989aafb0ab2c81edd1461358e7916f25c5f797d573be24a4b3b2f14c.jpg)
 
 [Wolfhunter's Quiver](https://web.archive.org/web/20160323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfhunter%27s+Quiver) | Art by [Daniel Ljunggren](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daniel+Ljunggren%22%5d)
 
@@ -338,7 +338,7 @@ After that, she had finally given in and hired the local carpenter to help her r
 
 Through it all, it appeared that Wilbur was right when he promised his father would do something. As winter deepened, armed men and women began patrolling the streets, some wielding torches and blades, but many armed with only a pitchfork or meat cleaver. They always wore heavy cloaks with the hoods drawn up—to guard against the creeping chill, but also as uniforms. Mia wondered what a baker with a bread knife could do against the Gitrog. It gnawed at her until one afternoon, she made the mistake of asking Wilbur.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Sharpened-Pitchfork.jpg)
+![](https://i.ormos.uk/bf/b7/bfb767b604cc038837793719b1302b42100061d5b13e84af21ba766e04158777.jpg)
 
 [Sharpened Pitchfork](https://web.archive.org/web/20160323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sharpened+Pitchfork) | Art by [Winona Nelson](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 
@@ -386,7 +386,7 @@ Mia paused, sweating despite the cold. This was the third time today she'd had t
 
 Two hours later, Mia watched the flurry of white slowly overtake the scenery through the window. Of course. What a perfect end to a cold and miserable birthday.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_MpBVXP2XsR.jpg)
+![](https://i.ormos.uk/e4/c0/e4c0c4f25d6c646ad32c33a49a93b376f2be28228dfc7e2ce24ad835128cc55a.jpg)
 
 Art by [Florian de Gesincourt](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bFlorian%5d+%5bde%5d+%5bGesincourt%5d)
 
@@ -418,7 +418,7 @@ An entire side of the pen was in tatters, the fence posts ripped clean from the 
 
 Slowly, Mia crept closer, praying and hoping, even though she already knew. As she quietly crossed into the pen, her fears were confirmed.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_EhUBb4UHQo.jpg)
+![](https://i.ormos.uk/c1/32/c132eb49d4b9bceab4b9235464aa31b111fcf2163e9ae7bb8f311994a3093dde.jpg)
 
 To the Slaughter | Art by [Christine Choi](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChristine%5d+%5bChoi%5d)
 
@@ -478,7 +478,7 @@ She wasn't sure how long she held onto the side of that ship. The temperature dr
 
 "Brothers and sisters, tonight we bring sacrifice in the hopes that it brings peace. Tonight, we offer that which was unwillingly given, from a nonbeliever. Tonight we gift the Gitrog with the sheep of the slayer's daughter."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ZNvAVHexYz.jpg)
+![](https://i.ormos.uk/b8/48/b84846812e0337bfaef6b7ee91bf572314f86454fb135cad69ea06d28e97e94e.jpg)
 
 Welcome to the Fold | Art by [David Palumbo](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDavid%5d+%5bPalumbo%5d)
 
@@ -540,7 +540,7 @@ She scoffed.
 
 Veryl ran up to her, pushing back his hood. He grabbed her shoulders before she could swing her crossbow up and shook her violently, a look of sheer terror in his eyes.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_GagCaoBH8L.jpg)
+![](https://i.ormos.uk/42/09/4209dad1f5cac1179ba6911482586c322b947959c59ba34ee5d63c174b991711.jpg)
 
 Art by [David Gaillet](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDavid%5d+%5bGaillet%5d)
 
@@ -590,7 +590,7 @@ A burst of splinters rained down on the pair. They looked up—just in time to s
 
 "I—I don't know!" Mia looked out at the chaos surrounding her. With each swing of the Gitrog's tongue, more villagers were knocked into the water or grabbed and swallowed whole. Some just cowered in the boat, trying to hide. A few had dived into the water and were now trying to swim away. Mia considered jumping overboard as well—until she saw one swimmer (*Elder Ethan's son*) disappear beneath the water, leaving nothing but a trail of bubbles in his wake.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_1fpBdIUaFc.jpg)
+![](https://i.ormos.uk/73/c6/73c64b46bdaa1a2ac4d4e67eeccd4755794301baa187bff13f9209bdfd61f00c.jpg)
 
 Art by [James Paick](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJames%5d+%5bPaick%5d)
 
@@ -658,7 +658,7 @@ His final letter carried him to a small cabin on the hill. As he rode up, he cou
 
 Mia smiled.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_AtzPs1LxSh.jpg)
+![](https://i.ormos.uk/04/c7/04c74f079dc318bac7b6100cc9f0b5fece998d72b8352f2fb5ef38b7817bfd83.jpg)
 
 The Gitrog Monster | Art by [Jason Kang](https://web.archive.org/web/20160323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Kang%22%5d)
 

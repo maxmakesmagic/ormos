@@ -127,7 +127,7 @@ Grand Prix Houston is sure to be an exciting event to watch and to play in. Best
 
 # January 2016 Player of the Month: Reid Duke
 
-![](http://media.wizards.com/2016/images/daily/OP20160225_Duke.jpg)
+![](https://i.ormos.uk/30/ab/30ab6ada83d622c3c7e5e4d338104bf7d874dafdaac1fda11bdf352bc1f713e3.jpg)
 
 Last week I called for support behind either of the two players who won their fourth Grand Prix titles in January (Team Reid for [Grand Prix Oakland](/en/articles/event-coverage/undated/grand-prix-oakland-2016), Team Fabrizio for [Grand Prix Mexico City](/en/articles/event-coverage/undated/grand-prix-mexico-city-2016)), and there was support drummed up for both players.
 

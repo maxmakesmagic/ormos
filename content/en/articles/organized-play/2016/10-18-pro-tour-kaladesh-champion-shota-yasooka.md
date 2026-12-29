@@ -74,7 +74,7 @@ After an incredible weekend in Honolulu, Yasooka can add one more accolade to th
 
 His run through the [Pro Tour *Kaladesh*](https://web.archive.org/web/20210503002314/https://magic.wizards.com/en/events/coverage/ptkld/) field was dominant. He was the first to lock up a place in the Top 8, and the last to lose. His 3-1 victory over Carlos Romão in the finals capped off a nearly perfect run through an unknown field that included decks from across the spectrum. He defeated aggressive, midrange, and combo decks alike throughout the weekend, and he finished off the tournament with a masterclass in the control mirror, using his innovative Grixis Control deck to shine bright under the sun in Hawaii.
 
-![](http://media.wizards.com/2016/events/ptkld/f_yasooka2.jpg)
+![](https://i.ormos.uk/24/b6/24b6673e8c05c6a7bef316a9265700ddea5349a7d96b532168b16a489bb13c00.jpg)
 
 In true Yasooka fashion, he did it himself. The Hall of Famer built his career on the back of blue-black control decks, and in an age when large pro teams and multi-week stays in Pro Tour locations have become the norm, Yasooka stands in stark contrast. He works alone, testing all the decks he's considering for the Pro Tour and leaving it until the last minute to finally make up his mind.
 
@@ -88,6 +88,6 @@ With another Pro Tour title under his belt, there doesn't seem to be much left f
 
 There's also that small matter of winning the World Championship.
 
-![](http://media.wizards.com/2016/events/ptkld/a_PTKLD-20161016-888.jpg)
+![](https://i.ormos.uk/9b/04/9b04cdfc99bb748fb6c5f4b14c94910975b668e520d22ca4609d1918a7cebc7f.jpg)
 
 "That's what is left for me," he said. "I came close in 2012 and last year, but I want to take that next step," he explained. "This weekend was great—I really take joy in seeing the happiness that winning brings my friends and the fans—but what is really left for me is to win the World Championship."

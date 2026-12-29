@@ -113,19 +113,19 @@ When we come up from tomorrow's downtime, the Treasure Chests will be updated wi
 
 With Wednesday's deployment, we're adding a new feature to *Magic Online*: the ability to hide game chat while leaving your game log visible. In fact, chat will be hidden by default now. If you get a message during a game, however, the chat button will turn yellow to let you know. If you want to see the message, you can click the button and "Show Chat."
 
-![](https://media.wizards.com/2018/images/daily/message-notification.png)
+![](https://i.ormos.uk/5a/bb/5abb8d3bdf501f749f6dcca70b1aa0c86ba3ee57252056e39897f9bec106b568.png)
 
-![](https://media.wizards.com/2018/images/daily/show-chat-button.png)
+![](https://i.ormos.uk/39/04/3904c4a45d7cfe8a5ff9e2a03b779ce6e9c7c1e5b088f8c7f484597aef65a3cb.png)
 
 If you would like to opt out of these notifications altogether, you can select "Ignore Chat" instead. This will prevent you from getting any chat notifications at all. Of course, if you change your mind, you can reverse your selections at any time using the chat options.
 
-![](https://media.wizards.com/2018/images/daily/ignore-chat.png)
+![](https://i.ormos.uk/83/d6/83d67a54700b96b694f0d5883ce7e41055113f2fedf0a92f2b7c149b3520a470.png)
 
 If you've opted to show your chat, you can hide it again by clicking the chat button and selecting "Hide Chat." We've also given you the ability to show and hide your Game Log from this menu as well.
 
 Finally, if you'd rather not be bothered by opponents who aren't are on your buddy list, you can go into your Account settings, and, in the "Buddies, Clan, and Chat" section, select the "Game Chat: Allow Only Buddies" option. This will disable your chat automatically for all future matches, unless you are battling someone on your buddies list.
 
-![](https://media.wizards.com/2018/images/daily/account-hide-chat.png)
+![](https://i.ormos.uk/12/0e/120ed9d406eba30aa4632960993dfe7b20682b5fcfd04e9f7f877f7027eb254d.png)
 
 We hope this feature lets you better tailor MTGO to how you like to play. Happy gaming!
 

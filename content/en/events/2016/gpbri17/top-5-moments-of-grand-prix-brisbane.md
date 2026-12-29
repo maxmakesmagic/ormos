@@ -75,7 +75,7 @@ Glancing over at the Shredders, Lee dredged a [Life from the Loam](https://web.a
 
 Oks laughed heartily as Lee flashed back the Grudge to take out the [Ensnaring Bridge](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge), and extended his hand to congratulate his opponent.
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D1_OksLee.jpg)  
+![](https://i.ormos.uk/3f/6d/3f6dfb5902a4275a299bced4f9f3646fee1e3a67af5535e9d899d110cf93e905.jpg)\
 *Digging to the very bottom of his deck, Lee Shi Tian pulls out the win against Oliver Oks.*  
   
 
@@ -93,7 +93,7 @@ Prior to Pro Tour *Aether Revolt*, like many of the other teams, MTG Mind Card t
 
 Lee thinks Jason Chung was probably the first person to try building the deck in Modern, or maybe the idea came to Chung from Ondřej Stráský first. "Jason and Ondřej are always the first to try something weird, it's what they do.
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D2_AnthonyLee.jpg)  
+![](https://i.ormos.uk/7d/52/7d5213dcc5dd1d1b7acfe2f881194cd86a95189efa6c030793ed1c2948f90302.jpg)\
 *Anthony Lee thinks the Standard Copy Cat Combo is better suited for Modern.*
 
 "You need to be proactive with this deck, it's almost more Midrange than Combo. You advance your board until you get to 6 lands and you can play Guardian, exiling a land, and then Saheeli. I think it's a mistake to play it reactively or to try to play cards like [Cryptic Command](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)."
@@ -197,7 +197,7 @@ I've known Dylan for some time now, and he always knows how to get my attention.
 
 "I haven't lost a game against Abzan at all, and I think I'm running into all of those now that I'm in the X-2 bracket. One of my opponents accidentally dropped a [Twilight Mire](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twilight+Mire) out of their deck while shuffling for Game 1 and I was like, yes a bye!"
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D2_DylanBrown.jpg)  
+![](https://i.ormos.uk/bc/4f/bc4f0c1cb633cbee9b4065a7f4cb7eb5de3021ebeb1f9ab66a8d7104bd6bc556.jpg)\
 *Dylan Brown and his trusty Planeswalker chums.*
 
 I asked Brown what the deck was weak against. "It is not good against Tron or Valakut Combo. Anything that cares about its lands, really. But the field seems so varied this weekend that it shouldn't be too hard to dodge them. I'm going to keep winning man, I'm going to make it to the Top 8."
@@ -303,7 +303,7 @@ It's a long standing tradition that at least one if not more of the side events 
 
 While the Grand Prix Top 8 was getting started, I tracked down the winner of the Mox, Richard Owen, who did so with his Blue-Black Storm Combo deck.
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D2_RichardOwen.jpg)  
+![](https://i.ormos.uk/45/68/4568bcdeaf8ed330f3ccba0a58aa89e51c89930a83d2adfef38cd69434d82b92.jpg)\
 *Richard Owen won a [Mox Emerald](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Emerald) in a side event earlier today*.
 
 <section class="archive-deck" data-deck id="richard_owens_blue-black_storm__st_place_win_a_mox_tournament">
@@ -431,7 +431,7 @@ Earlier this week, Zen Takahashi was convinced he was going to play a Red Burn d
 
 Lee entered the Top 8 in first place this weekend, and Takahashi wasn't far behind in fourth place. The pair faced off in the Semifinals and Takahashi emerged victorious to advance to the Finals, where he succumbed to Oliver Oks' Lantern Control deck, which *did* include at least *some* sideboard cards against Dredge.
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D2_LeeTakahashi.jpg)  
+![](https://i.ormos.uk/27/83/27830746f8664f11b4b85c2df3973292e6c3c63fb74454833ee95854ff045e25.jpg)\
 *Playing Dredge worked out very well for Zen Takahashi and Lee Shi Tian.*
 
 The only difference between Lee and Takahashi's decklists were the Red fetchlands. Lee had 4 [Wooded Foothills](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills) and 3 [Bloodstained Mire](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire), while Takahashi had 2 [Wooded Foothills](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills), 2 [Bloodstained Mire](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire), and 3 [Arid Mesa](https://web.archive.org/web/20170219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa). Considering all of their fetchable lands were Mountains, it seems silly to call that a difference at all!
@@ -507,7 +507,7 @@ Oliver Oks has been no stranger to the Australian Magic scene for as long as I'v
 
 Congratulations Oli, you've earned it!
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D2_OksTrophy.jpg)  
+![](https://i.ormos.uk/27/28/2728c78714defe2cb8a9576e558f9d265efd44ccd7690507d9a0c833d10894fd.jpg)\
 *Get you someone who looks at you the way Oliver Oks looks at his GP trophy.*
 
 <section class="archive-deck" data-deck id="oliver_oks_lantern_control__winner_grand_prix_brisbane_">

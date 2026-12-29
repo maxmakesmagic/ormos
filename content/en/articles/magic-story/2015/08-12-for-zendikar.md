@@ -80,7 +80,7 @@ Previous story: [Chandra Nalaar—Offers to the Fire](/en/articles/magic-story/2
 
 *It has been many years since the world of Zendikar first reached out to Nissa Revane, sending her visions, entreating her to help remove the dark monster that was trapped inside its mountains. Though Nissa bravely faced the Eldrazi monstrosity then, she was not able to destroy it . . . nor its brothers. Since that first encounter, Nissa has devoted her life to fighting the swarms of Eldrazi that plague her world. She has met with many missteps and failures, but it seems that Zendikar still has faith in her; the world sends its power to her when she calls, and it manifests as a giant, tree-like elemental to aid her in battle. So Nissa continues to fight, all the while hoping that Zendikar was right to choose her.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Nissa-Sage-Animist.jpg)
+![](https://i.ormos.uk/a1/43/a1433e623a080ed5dc2bb0c168927db19473d7ac637a571893aff2eeee9ad66c.jpg)
 
 [Nissa, Sage Animist](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist) | Art by [Wesley Burt](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley%20Burt%22%5d)
 
@@ -88,7 +88,7 @@ Previous story: [Chandra Nalaar—Offers to the Fire](/en/articles/magic-story/2
 
 Nissa stood alongside Zendikar's towering elemental on a ridge overlooking the Vastwood Forest. From their height it was almost possible—if she relaxed her focus and squinted just a bit—to perceive only the greens and browns, the natural colors of the forest.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Animists-Awakening.jpg)
+![](https://i.ormos.uk/60/58/60583eff16097bdda4def507b76b00dcea7851f3724c398b89c6deee6a1e417f.jpg)
 
 [Animist's Awakening](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animist%27s+Awakening) | Art by [Chris Rahn](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris%20Rahn%22%5d)
 
@@ -108,7 +108,7 @@ She had tried to interpret its meaning, but each time she guessed she seemed to 
 
 "That was some good work back there." Nissa nodded over her shoulder indicating the section of the forest they had just cleared. Two Eldrazi corpses lay behind them, and the elemental at Nissa's side was responsible for ripping four of the tentacles off the largest one.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Ulamogs-Crusher.jpg)
+![](https://i.ormos.uk/39/12/391281684606dfc393e6925f57fb57b68043edfb0094ebc9f9a66a7d0ec34c46.jpg)
 
 [Ulamog's Crusher](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Crusher) | Art by [Todd Lockwood](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd%20Lockwood%22%5d)
 
@@ -130,7 +130,7 @@ The elemental did not seem to resist the notion.
 
 "Then how about Ashaya?" Nissa said. "Ashaya, the Awoken World." She had gotten the idea for the name from Hamadi. The first time Nissa had summoned the elemental, Hamadi had called Nissa "Shaya," which he said meant "Worldwaker." If she was the Worldwaker, then it only made sense that the elemental was the awoken world.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Gaeas-Revenge.jpg)
+![](https://i.ormos.uk/72/97/7297ea91c1e64d7130d910b80afa14348163291f07a5825542c5a485943fde13.jpg)
 
 [Gaea's Revenge](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge) | Art by [Kekai Kotaki](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kekai%20Kotaki%22%5d)
 
@@ -154,7 +154,7 @@ And Nissa had tried to help it.
 
 But she had failed.
 
-![](http://media.wizards.com/2015/images/daily/cardart_NissasRevelation.jpg)
+![](https://i.ormos.uk/8a/6c/8a6c904fe8ffc78e5984846ce4f79b47eeb16fc812ff3ded6432b74c3b2d3229.jpg)
 
 [Nissa's Revelation](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Revelation) | Art by [Izzy](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -206,7 +206,7 @@ From what Nissa could see, it looked as though the Eldrazi had just invaded a sm
 
 Three figures had the Eldrazi surrounded; one looked like it was a kor, the other two might have been elves. The Eldrazi seemed to have trapped a fourth figure—maybe a human—under one of its bony elbows. The human cried out again.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Regress.jpg)
+![](https://i.ormos.uk/59/99/5999524d74f3896ac5c67c02137f06b0bc700d06e0c55240276c379b364a0f95.jpg)
 
 [Regress](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regress) | Art by [Izzy](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -226,7 +226,7 @@ The brush was thick and there was no clear path to take. Though Nissa was profic
 
 Once on level ground, Nissa oriented herself by the sun and pressed through the trees, urging Ashaya along with her. Branches slapped her face and brambles bit at her ankles, but she let each scratch remind her of the forest's strength, the strength she would wield against the Eldrazi.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Forest-159391.jpg)
+![](https://i.ormos.uk/eb/52/eb52b16ce1c658187bf71d380f06996d39dee97e120aa6fc8bc57dd4a91a8cf6.jpg)
 
 [Forest](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398454) | Art by [Jonas De Roe](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jonas+De+Ro%22%5d)
 
@@ -242,7 +242,7 @@ With one Eldrazi down, Nissa pivoted, alert for the other two . . . but too l
 
 A thick, red tentacle closed around Ashaya's leg. The tentacled Eldrazi, now with only three tentacles—the Zendikari at the camp must have managed to sever three others—pulled itself toward the elemental.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Spawnsire-of-Ulamog.jpg)
+![](https://i.ormos.uk/e9/dd/e9ddbd98daf420a9123ae4512d2f9ee0248b767fbd45900e23305c64efbd6dc7.jpg)
 
 [Spawnsire of Ulamog](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire+of+Ulamog) | Art by [Izzy](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -256,7 +256,7 @@ It had come from above. A kor—the one Nissa had seen from the ridge—was high
 
 The kor slashed at the nearest appendage with her hook, taking off three of the fingers at their fourth joint, but she winced in pain as she did so and collapsed on the nearest branch. She had been injured, most likely in the struggle Nissa had witnessed before. She needed help.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SVC_Kor-Hookmaster.jpg)
+![](https://i.ormos.uk/42/da/42dac01c2fe82eca830bf5b6246565783e9dd16f482acf1aa202ebd4f7f6cd49.jpg)
 
 [Kor Hookmaster](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Hookmaster) | Art by [Wayne Reynolds](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wayne%20Reynolds%22%5d)
 
@@ -270,7 +270,7 @@ Nissa's heart raced. She looked from Ashaya to the kor. She couldn't be in two p
 
 She thrust all of her power into Ashaya, willing the elemental to pivot on its trapped leg and stomp down on the Eldrazi's tentacles with its other massive foot—once, twice, and again.
 
-![](http://media.wizards.com/2015/images/daily/cardart_WWK_Stirring-Wildwood.jpg)
+![](https://i.ormos.uk/c1/9a/c19a05e4c6b94be74d9bda564ef7b2d914c436628e9010cbd290f5bec0d4e81e.jpg)
 
 [Stirring Wildwood](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood) | Art by [Eric Deschamps](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric%20Deschamps%22%5d)
 
@@ -298,7 +298,7 @@ She crossed a trail of corruption on her way, most likely left behind by the mai
 
 Soon she saw that she was right; the small clearing had been lost to Eldrazi corruption. Nissa counted five corpses, but there was no knowing how many more had already disintegrated.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Contaminated-Ground.jpg)
+![](https://i.ormos.uk/81/0d/810d85c723372c960ef9b714a5a5b19939c5409bf5d359c7eaf1175ad9fdd3cb.jpg)
 
 [Contaminated Ground](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contaminated+Ground) | Art by [Christine Choi](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine%20Choi%22%5d)
 
@@ -310,7 +310,7 @@ The sight of a vampire caring so tenderly for another living being was bewilderi
 
 "Don't worry, she's not in pain," the vampire murmured. "I have made sure of that. She will pass shortly and then she can be buried," he surveyed the other chalky corpses, "with the rest." He stood, taking a step toward Nissa.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Malakir-Cullblade.jpg)
+![](https://i.ormos.uk/1e/ab/1eab66d0809f03c11d363beb8ea2f97c571df7814d9831b31b268f5431484dc4.jpg)
 
 [Malakir Cullblade](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malakir+Cullblade) | Art by [Igor Kieryluk](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor%20Kieryluk%22%5d)
 
@@ -340,7 +340,7 @@ Trust? A vampire? This creature was just as likely to be a servant of Ulamog as 
 
 Nissa shivered; she hadn't heard the old vampire's name in a very long time. She searched the shadows. Had he found her again? Was this an ambush?
 
-![](http://media.wizards.com/2015/images/daily/cardart_WWK_Anowon-the-Ruin-Sage.jpg)
+![](https://i.ormos.uk/5c/24/5c244656c79e5f7760ff19a31ab0d9e949b38370a03c60b852715365d4816eb1.jpg)
 
 [Anowon, the Ruin Sage](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anowon%2C+the+Ruin+Sage) | Art by [Dan Scott](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan%20Scott%22%5d)
 
@@ -372,7 +372,7 @@ Nissa narrowed her eyes, studying the vampire. She was having trouble understand
 
 The accusation stung. The vampire was wrong. Nissa didn't think this was the end. Zendikar was still fighting. There was still a chance. "You're wrong," she said. "These are troubled times, yes. But there are many of us who are willing to stand up and go to battle. And the land itself fights back too. You've experienced the Roil."
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Zendikars-Roil.jpg)
+![](https://i.ormos.uk/73/68/73687ff3b7f3b7e0668421152c9532926b4e9e96adcd5dacff3a05b358e4ff1a.jpg)
 
 [Zendikar's Roil](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar%27s+Roil) | Art by [Sam Burley](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam%20Burley%22%5d)
 
@@ -422,7 +422,7 @@ As it began a third repetition, Nissa pushed on it, willing it to return back to
 
 But the elemental did not heed Nissa's direction. Its roots did not twist into the ground, its branches did not buckle.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_TOK_Ashaya-the-Awoken-World.jpg)
+![](https://i.ormos.uk/a2/0a/a20a293b1937d74c5514ab476f2a6f68a385c91577d89d23fa25248fc2f6a031.jpg)
 
 Ashaya, the Awoken World | Art by [Raymond Swanland](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -442,7 +442,7 @@ Not daring to breathe, Nissa unfurled her second finger. Another line appeared. 
 
 Three more fingers, three more powerful connections. The world opened up before Nissa, glowing green and radiating power. These were the leylines; Nissa had heard of their power, the power of the land, of Khalni Heart, the power that flowed through the whole world.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Khalni-Heart-Expedition.jpg)
+![](https://i.ormos.uk/a5/25/a5258748ae72b5815059f6504ea854e78dfaa48f8f76dae6dd9dac35afe70e40.jpg)
 
 [Khalni Heart Expedition](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition) | Art by [Jason Chan](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Chan%22%5d)
 
@@ -474,7 +474,7 @@ As long as Zendikar was in danger, so too was Nissa. And as long as the world wa
 
 The whole world lit up, reflecting Nissa's intensity as she charged into the forest.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M11_Leyline-of-Vitality.jpg)
+![](https://i.ormos.uk/fb/a7/fba7677dee18df7a6ecd5afcbdbff6db9731b6bceef419e506efc1d9234161dd.jpg)
 
 [Leyline of Vitality](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Vitality) | Art by [Jim Nelson](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jim%20Nelson%22%5d)
 
@@ -502,7 +502,7 @@ No more.
 
 Nissa rushed forward. Pieces of the rock face—the land along with the brambles and moss that grew on it—came along with her, tracing the glowing leylines that flowed through her arms, aligning themselves with her movements, becoming extensions of her own form.
 
-![](http://media.wizards.com/2015/images/daily/cardart_WWK_Vastwood-Zendikon.jpg)
+![](https://i.ormos.uk/76/da/76da45679c99c8d68419f1c6f9963d28016f5c1051a6abe523a8cfbfe8a949a1.jpg)
 
 [Vastwood Zendikon](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Zendikon) | Art by [Rob Alexander](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Rob%20Alexander%22%5d)
 
@@ -526,7 +526,7 @@ They were on the hunt . . . and their prey was an Eldrazi titan.
 
 Nissa spread her arms wide, sending a call down the lines that ran out from her fingers.
 
-![](http://media.wizards.com/2015/images/daily/cardart_WWK_Groundswell.jpg)
+![](https://i.ormos.uk/63/a3/63a3fa80703cecea01de9883f7da58480cae939a6611e23dd296ab008aa35b2c.jpg)
 
 [Groundswell](https://web.archive.org/web/20150812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groundswell) | Art by [Chris Rahn](https://web.archive.org/web/20150812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris%20Rahn%22%5d)
 

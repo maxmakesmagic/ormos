@@ -86,7 +86,7 @@ Before we can do anything else with battles, we've got to get to a place where w
 
 At this point, we have a permanent, it has counters, it has effects upon entering the battlefield, it has unique language relevant to it, and it can be cast from exile. Once we update the combat manager to handle you attacking a permanent you control and a designated opponent blocking for that permanent, we're at a point where battles can at least kind of be played with, right?
 
-![Battlefield screenshot showing the mouse hover expanded display of Invasion of Tarkir and it's back face, Defiant Thundermaw](https://media.wizards.com/2023/images/daily/screen_battles_battlefield.png) 
+![Battlefield screenshot showing the mouse hover expanded display of Invasion of Tarkir and it's back face, Defiant Thundermaw](https://i.ormos.uk/23/59/2359703b59cf739c877888d5bc6b01c9f74f724a5050a57da67a4508844dd35a.png)
 
 No, of course not! *Magic* always has at least a couple more layers of complexity.
 
@@ -120,7 +120,7 @@ But after playtesting, it became clear that in many cases the Examined (that's t
 
 The good news is that a permanent being horizontal is so unique and distinctive that even being horizontal *pretty* often is enough to make them feel like The Special Horizontal Ones.
 
-![Battlefield screenshot showing the Invasion of Ikoria examined in the player's hand](https://media.wizards.com/2023/images/daily/screen_battles_hand.png) 
+![Battlefield screenshot showing the Invasion of Ikoria examined in the player's hand](https://i.ormos.uk/39/57/3957500ea52226d4425d5efa94d0fa4d300181adb6d97a3142cde45a6d989334.png)
 
 Even having sorted that out, we were immediately hit with a lot of complications. Battles all have a back face, which means that we need a hanger with the back-face image so they're not just wide but wide *with an additional card hanging off the side*. Making the hanger look right on a sideways card with a vertical card hanging off of it took iteration, as did making it physically fit on all the different deck-building and drafting scenes.
 
@@ -143,7 +143,7 @@ Canny readers will note that this is exactly what we knew going into the tests.
 
 Fortunately, additional testing, including some sessions in which people switched halfway through the playtest, a pattern emerged: people were able to get comfortable with either side, but combat feeling right consistently ranked as the priority, and we had our answer.
 
-![Screenshot showing of Invasion of Tarkir placement on the battlefield, in this situation on the opponent's side, in the upper-right area of the battlefield](https://media.wizards.com/2023/images/daily/screen_battles_general.png) 
+![Screenshot showing of Invasion of Tarkir placement on the battlefield, in this situation on the opponent's side, in the upper-right area of the battlefield](https://i.ormos.uk/82/e7/82e7a1891ca959fe42c517598ff049b17e76403d79eeea82bb4aba50bf58af3e.png)
 
 Now all we had to do was rebuild the planeswalker zone to make sure that putting a battle onto your opponent's side of the battlefield doesn't immediately cause their planeswalkers to page off the screen. (I say that like it was easy, but Autumn and Warren did fantastic work in very short order getting this done, and Jeremy turned the designs around amazingly fast.)
 

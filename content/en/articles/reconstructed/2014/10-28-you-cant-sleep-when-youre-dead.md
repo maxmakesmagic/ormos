@@ -132,7 +132,7 @@ However, considering this is Commander preview week, where better to show off th
 
 Wake the Dead fits right into Commander. Commander is a format where crazy things can happen, games go long, and you don't need to be as concerned about being hyper-efficient with all of your cards like in a one-on-one competitive 60-card Constructed format. You have time to set up shenanigans, and then let them roll.
 
-![](http://media.wizards.com/2014/images/daily/cardart_rc20141029.jpg)
+![](https://i.ormos.uk/bb/1b/bb1bf181aa1aa40d9df035dd2a5329d08c488fafbae6eaefbeeb8a5707fc7727.jpg)
 
 Wake the Dead | Art by [Christopher Moeller](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Christopher%20Moeller%22%5D)
 

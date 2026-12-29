@@ -200,7 +200,7 @@ I want to talk about when the dust settles, after the draft, when there's nothin
 
 From the maelstrom to [an ecumenopolis](/en/articles/arcana/2012/09-06-pax-prime-2012), we can wander anywhere with friends. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_primal_surge.jpg) 
+![](https://i.ormos.uk/b4/2c/b42c4861b93a4552d06a08978fffbe8f4649effae1bd47ffd3a23fd3e5c7236e.jpg)
 
 Primal Surge | Art by [David Raposa](https://web.archive.org/web/20121009000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22david+raposa%22])
 
@@ -343,7 +343,7 @@ I went last, but as ringleader for the soiree of Commander it was good enough fo
 
 Battling three other tuned and well-tread decks was a great way to see what I could change.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_01cmdr.jpg)  
+![](https://i.ormos.uk/0f/aa/0faaf736ee59f22ba775b15de9c16710d1fc0775e62de1b246b910762e5e9c26.jpg)
 
 Our game began like most Commander games: Turns of lands being played. While none of us would whiff for some time, things did get interesting on the second turn:
 
@@ -366,11 +366,11 @@ The fifth turn is when the gloves came off:
 *   Greg used a kicked Orim's Thunder to knock out both Andrew's Braid of Fire and Nin, the Pain Artist before adding Sword of Fire and Ice. (I wasn't silent about that either.)
 *   Thanks to my third-turn discard of Genesis to Anvil of Bogardan before evoking a Mulldrifter, I was able to pay the trigger to return the card-drawing elemental to hand before casting Coiling Oracle (revealing Thundermaw Hellkite).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_02opening.jpg)  
+![](https://i.ormos.uk/31/4a/314a9994c62f006937a47fd94ed687b7418ec70db1c3bc7abb89b63c7c3ad34f.jpg)
 
 The game was afoot with everyone unloading their haymakers. Andrew made a face-down morph before his latest enchantment, Soothsaying. Brendan had a Mulldrifter of his own before using Elspeth to gain 4 life. Greg's ramping seemed endless with the addition of Gilded Lotus, which led to a Puppeteer Clique that returned a discarded Vesuvan Doppelganger that entered the battlefield as a Puppeteer Clique that snapped up a discarded Stormtide Leviathan. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_03copy.jpg)  
+![](https://i.ormos.uk/85/61/85612966db4e5edbc37d75340c4128b0c7f1d30b1eef27a26c13e754077ff188.jpg)
 
 Questionable grammar of the previous sentence aside, Greg used the haste-laden Stormtide Leviathan to run over Brendan's Elspeth Tirel before being exiled at the end of the turn. However, Andrew's Unstable Shapeshifter remained as a copy of the great fish, leaving it up to me to solve the situation. 
 
@@ -386,7 +386,7 @@ Greg led his turn with Vish Kal, Blood Arbiter that ended up killing and dying t
 
 With my seventh turn I hit my magic quota of mana and cast Maelstrom Wanderer as fast as I could. "Cascade, cascade," baby!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_04flop.jpg)  
+![](https://i.ormos.uk/c5/f6/c5f6b258d089a16d2ae7ecd6511b5fc054fc37558fd4ef27afdc889a943e3be0.jpg)
 
 While Gilded Drake and Wood Elves aren't that exciting, stepping ahead in land count while swapping the Drake for Brendan's World Queller was. So was dealing some damage with my haste-laden army. Greg took the brunt of it, dipping to 25 with 7 Commander damage from Maelstrom Wanderer. 
 
@@ -394,11 +394,11 @@ Andrew's business was all serious as he dumped his mana into activating Soothsay
 
 Without much else to work with, the Craterhoof Behemoth for that turn's draw became my immediate play. Brendan, without hesitation, responded with Desertion. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_05desert.jpg)  
+![](https://i.ormos.uk/40/82/4082b257d2ac4ddefa035d53480b4e1abe8efaa6ae6309fa88c436a62f81b896.jpg)
 
 Since I had my just deserts, I took a stab at the only guy I could attack. Andrew untapped with less life and looked me right in the eyes when he played Dominus of Fealty. However, it was not to be as Brendan decided to set things back with a battlefield-clearing Akroma's Vengeance. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_06vengeance.jpg)  
+![](https://i.ormos.uk/bb/43/bb430cbd7ed98548b4bcc0186fa7f8c3765811d904d6a8cc7da69f263b04ac4e.jpg)
 
 The picture says it all: Just about everything nonland was sent packing into graveyards. It wasn't a total joy for Brendan, who, after putting things into graveyards, asked aloud "Why didn't I attack first?" We chuckled as Greg's Puppeteer Clique persisted, and he decided that my deck full of creatures could go without a Genesis in the graveyard. His turn proper was just to poke Brendan to back under 40 life. 
 
@@ -406,15 +406,15 @@ I drew my card for the turn quickly—no *Avacyn Restored* miracles here—but f
 
 Everyone looked through their hands and lands in play. That quick check confirmed that Primal Surge wasn't to be stopped. So I surged. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_07surge.jpg)  
+![](https://i.ormos.uk/d5/07/d507f2f76c6447515850b266db37eebdb6643a81c0f70c281aadc7396822aba7.jpg)
 
 Thanks to Deadwood Treefolk, I was able to return Craterhoof Behemoth to hand and use a bunch of other triggers to steal and copy all sorts of creatures. When Craterhoof Behemoth entered the battlefield my pile of hasty guys were boosted a healthy +40/+40. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_08combo.jpg)  
+![](https://i.ormos.uk/58/9c/589cd11539ec9befb2a3d20cc11e9083efdff141ae571c3540cb2eaeba47c3da.jpg)
 
 Getting to hit everyone with almost all of my deck for an Urzaton of damage (yes, that's a real unit of damage measurement) was the best possible outcome for its first game. In an uncommon showing, it's me featured in the victory shot:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf216_09victory.jpg)  
+![](https://i.ormos.uk/f4/8e/f48eb7b3a8549456198c0c314904f3280987636da8703b88d6cbe1def2d31348.jpg)
 
 Since everyone had seen my deck, and knew it was without ways to force it to happen, we all had a good laugh at the ridiculous movement of picking up all but five cards of my library and flipping the rest over face up on the battlefield.
 
@@ -468,4 +468,4 @@ I'll reveal the pick next week when we're gearing up for [the showdown in Seattl
 
 * * *
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Top_2.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_RightOfButton.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Bottom.jpg)
+![](https://i.ormos.uk/8e/ce/8ece3149d9ccfe8bba7af4f8cd62c098b6cd922b2f45a1a65ed239dc707166fc.jpg) ![](https://i.ormos.uk/6f/53/6f53e43ba9e54ba4dc56735a15cf36772847783f2fcc56443e3c4f38e44b1623.jpg) [![](https://i.ormos.uk/83/55/83558896f937dd5697039250b65439718a41c2954cf95a7c401671b343a85f5e.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/d3/c2/d3c2f2ad9f87eacc5fe8ee64fc49d287f97dbdb175c9c64593c583d58e2d54c8.jpg) ![](https://i.ormos.uk/42/14/4214ac2c49b31e4b503eaf7a29c84431218e2258b1729a7a4cb07ea0ca36d456.jpg)

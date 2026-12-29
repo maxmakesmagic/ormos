@@ -94,7 +94,7 @@ That means you really need to budget how you're using your cards. For example, i
 
 If you could build a sideboard completely omnisciently, your goal would be to have exactly enough cards for each matchup so that you win without sideboarding a single extraneous additional card. And while we may not be omniscient, we can at least try and get close.
 
-![Omniscience](http://media.wizards.com/2016/images/daily/cardart_M13_Omniscience.jpg)
+![Omniscience](https://i.ormos.uk/4c/59/4c59edccee1d46ee28b7e6a5fca5e9e8437d093ad3dadbbfa7fc68ee4f0029c4.jpg)
 
 [Omniscience](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) | Art by [Jason Chan](https://web.archive.org/web/20161209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -128,7 +128,7 @@ You go to a tournament. And, just like you drew it up, you smash [Aetherworks Ma
 
 What happened here?
 
-![Paradoxical Outcome](http://media.wizards.com/2016/images/daily/cardart_KLD_Paradoxical-Outcome.jpg)
+![Paradoxical Outcome](https://i.ormos.uk/49/1d/491de4589784b274a64a7f40fcf6a9c02043264a10eb9c1c6887b25371787f07.jpg)
 
 [Paradoxical Outcome](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradoxical+Outcome) | Art by [Nils Hamm](https://web.archive.org/web/20161209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 

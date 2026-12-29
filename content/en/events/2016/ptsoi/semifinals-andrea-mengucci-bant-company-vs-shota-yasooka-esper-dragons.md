@@ -67,7 +67,7 @@ On the opposite side of the table, there was nothing but controlled, quiet confi
 
 This matchup, Bant Company and Esper Dragons, is a battle of attrition. If Bant Company can get the better end of the early removal of Esper Dragons and stay efficient to not overextend into [Languish](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), it can take the game out from underneath. But if Esper can establish a strong board presence without being disrupted, the planeswalkers and Dragons will brute-force a victory, backed up by countermagic and removal.
 
-![](http://media.wizards.com/2016/events/ptsoi/sf_mengucci_yasooka.jpg)  
+![](https://i.ormos.uk/1e/ac/1eac8d8bbb875d4fc573db1ec42f5c108f1e731538a5a6e410515b3f6be9ce86.jpg)\
 *The difference in poise was clear, as Andrea Mengucci sat down against Hall of Famer Shota Yasooka for their semifinals.*
 
 # The Games
@@ -78,7 +78,7 @@ It was into an empty board where Yasooka cast his [Dragonlord Ojutai](https://we
 
 Yasooka had shifted the tempo of the matchup, putting a clock on Mengucci. And from his body language, he was projecting [Languish](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), unconcerned when Mengucci both added more creatures to the board and bounced Yasooka's Dragon with [Reflector Mage](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage).
 
-![](http://media.wizards.com/2016/events/ptsoi/sf_mengucci1.jpg)  
+![](https://i.ormos.uk/99/94/9994302db7841f37aa15d0d38b734d1b24ed412ae249f5150bc84cd7bd337484.jpg)\
 *Mengucci's nervous energy was clear in the match, but it did not diminish his concentration.*
 
 The [Languish](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) cleared the board, but Mengucci had been precise about keeping a number of cards in his hand. Yasooka would have to do more than that to get this game. The Italian flashed back a [Collected Company](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) via [Jace, Telepath Unbound](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound), and along with a spell for his turn, he passed back with a whole litany of creatures. It was like the [Languish](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) never happened. Mengucci had two [Sylvan Advocate](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), a [Tireless Tracker](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), and a [Lumbering Falls](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumbering+Falls) awaiting animation.
@@ -87,7 +87,7 @@ Yasooka thought hard. With more than six lands in play, Mengucci would be swingi
 
 Between games, because Mengucci was so preoccupied with playing optimally, he immediately reached for his sideboard. He was about 20 seconds into changing up his cards before Yasooka reminded him that he couldn't alter his deck yet.
 
-![](http://media.wizards.com/2016/events/ptsoi/sf_yasooka1.jpg)  
+![](https://i.ormos.uk/10/a7/10a76daf8f2659827ad6bad22b7f279e90d54a5985a8aa5fcb68cbf962b899a3.jpg)\
 *Yasooka maintained his calm, stoic nature under the lights of Sunday.*
 
 Slightly embarrassed, Mengucci tried not to let it show, but he apologized profusely, if stone-faced. He was, again, just looking for a nervousness outlet.
@@ -104,7 +104,7 @@ But while Mengucci was scrapping to keep it together, Yasooka was in the lap of 
 
 Each step of the way, Yasooka had enough to quell any uprising. Yasooka had turned the corner.
 
-![](http://media.wizards.com/2016/events/ptsoi/sf_mengucci2.jpg)  
+![](https://i.ormos.uk/40/4a/404a257e8730dff5679c60e0d21d6998dc3fae8edded5e7951da57d326e21405.jpg)\
 *Mengucci's impressive play got him this far. He wasn't about to let up now.*
 
 As a last effort, Mengucci cast an [Ojutai's Command](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%27s+Command). He began announcing his modes. "Draw a card, and then..." but Yasooka interrupted him by laying a counterspell on the battlefield. Without missing a beat, Mengucci continued his sentence. "...concede the game."
@@ -127,7 +127,7 @@ Mengucci untapped with a [Krallenhorde Howler](https://web.archive.org/web/20160
 
 Over the next few turns, Mengucci kept his hand size up and eliminated the Ojutai, thanks to [Declaration in Stone](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone). But that was only one of his problems. The other was managing all the removal and keeping up some form of pressure. Mengucci had solved the former, but did nothing to change the latter.
 
-![](http://media.wizards.com/2016/events/ptsoi/sf_yasooka2.jpg)  
+![](https://i.ormos.uk/0e/06/0e06d3336862e64025efb5d640efd2387009c9c02e22efb9a7f0f13776434169.jpg)\
 *Yasooka observes, taking in info as quickly as he plays.*
 
 Yasooka still had his Jace, and a [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) joined it, making a bunch of Zombie friends. Mengucci had no ability to attack into a Vampire-led Zombie army. I have no clue why Jace would be helping these apocalypse-bringers, but you know, his motives are mysterious sometimes.
@@ -150,7 +150,7 @@ Mengucci started slight furtive movements, betraying his nervousness. He could s
 
 When he saw that Yasooka couldn't save himself and extended his hand, Mengucci shook it vigorously. He knew what he'd accomplished and he was proud of it.
 
-**![](http://media.wizards.com/2016/events/ptsoi/sf_handshake1.jpg)  
+**![](https://i.ormos.uk/b3/c3/b3c39deb358e05021e25eee5e3bea3e5377a8d9c02ccd42a3bd83deeadf49ec2.jpg)\
 *Andrea Mengucci defeats Shota Yasooka 3-2 and advances to the finals!***
 
 <section class="archive-deck" data-deck id="andrea_mengucci_bant_company">

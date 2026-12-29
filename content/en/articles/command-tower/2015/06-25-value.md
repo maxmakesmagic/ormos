@@ -76,7 +76,7 @@ render_recovery:
 ---
 In *Magic*, more is better. While there are exceptions, such as the combat damage you're about to take or the number of creatures you have to sacrifice, it's safe to say that getting a bigger bang for every buck spent is a good thing.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ArmamentofNyx.png)
+![](https://i.ormos.uk/bb/90/bb9013a335fae3750b8b23d6fed71d4d61d5388a83e41a1cfa6eb2131e304c00.png)
 
 [Armament of Nyx](https://web.archive.org/web/20150625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armament+of+Nyx) | Art by [Slawomir Maniak](https://web.archive.org/web/20150625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir%20Maniak%22%5d)
 
@@ -102,7 +102,7 @@ Drawing cards is among the most powerful tools a Commander deck can have. Everyt
 
 Extra life and extra cards led me to one commander I had been planning to follow up on for a long time: [Oloro, Ageless Ascetic](https://web.archive.org/web/20150625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oloro%2C+Ageless+Ascetic).
 
-![](http://media.wizards.com/2015/images/daily/cardart_OloroAgelessAscetic.jpg)
+![](https://i.ormos.uk/62/be/62be2a0c82c8c7034c023e6f5840968b52a3637e9e4734f2dc3d203f291d3076.jpg)
 
 [Oloro, Ageless Ascetic](https://web.archive.org/web/20150625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oloro%2C+Ageless+Ascetic) | Art by [Eric Deschamps](https://web.archive.org/web/20150625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric%20Deschamps%22%5d)
 

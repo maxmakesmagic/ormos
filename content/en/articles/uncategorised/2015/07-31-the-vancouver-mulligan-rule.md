@@ -72,7 +72,7 @@ Here is the exact rule from [Hélène Beregot's article](/en/articles/feature/20
 
 The scuttlebutt from the pros is overwhelmingly positive. Despite (23) Shota Yasooka saying it rewards aggressive strategies more than control, "and I always play control," he laughed, Pro Tour Hall of Fame member Shuhei Nakamura—just coming off his seventh Grand Prix win in Dallas-Fort Worth last weekend—was all for it. And (20) Mike Sigrist gave me a gigantic thumbs up.
 
-![](http://media.wizards.com/2015/events/ptori/sigrist_thumbsup.jpg)  
+![](https://i.ormos.uk/ac/77/ac77fe0a36f9828aa8658a190c2e420d3a9debb5d67ba251b35755cd8ffaf2ef.jpg)\
 *We literally mean that Mike Sigrist gave this mulligan rule the thumbs up.*
 
 He said though the change might only slightly affect how many people mulligan down to six, and specifically from six cards to five cards, it just *feels* better. That sentiment's unsurprising, because that's just what the rule was meant to do.

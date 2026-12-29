@@ -88,10 +88,10 @@ Earlier this week, we looked at [the *Return to Ravnica* tokens](/en/articles/ar
 
 Because this is Arcana, you've probably already realized there's something interesting about these two cards. Right? Well, how about now? Because there is! They're actually standing back to back, so the Precinct Captain is in the background of the Soldier token, and vice versa!
 
-![](http://media.wizards.com/images/magic/daily/arcana/1065_captain.jpg) 
+![](https://i.ormos.uk/cd/8a/cd8a6eaca5cfffb3d8e9cc7bfa756a0a14ecddb37fe4dc5dd7caea3a70680f15.jpg)
 
 Precinct Captain | Art by [Steve Prescott](https://web.archive.org/web/20120921000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22steve%20prescott%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/1065_soldier.jpg) 
+![](https://i.ormos.uk/2b/16/2b160ffb598d1d32c8658550cef1c6c4bc60174a46489c39c63a806b1c2c50d6.jpg)
 
 *Return to Ravnica* Soldier Token | Art by [Steve Prescott](https://web.archive.org/web/20120921000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22steve%20prescott%22])

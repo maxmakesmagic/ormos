@@ -62,7 +62,7 @@ Streamer Kenji Egashira is piloting Carvalho's list, which he found interesting 
 
 This flavor of UR Fevered Burn develops the board with two-drop creatures like [Thing in the Ice](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) and [Thermo-Alchemist](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) and then feeds their love of instants and sorceries with cards that keep the board fairly clean. What kinds of instants and sorceries?
 
-![](http://media.wizards.com/2016/events/gppor16/Kenji-Egashira.jpg)  
+![](https://i.ormos.uk/67/d0/67d0b12df28b6b2fe9ef7fb95440b71cd1fb6918615bbea439ffb3d24e147815.jpg)\
 *Kenji Egashira* 
 
 "Mainly burn burn burn burn burn," Egashira said. "Sometimes you counter something, but mostly it's just burn." 
@@ -95,7 +95,7 @@ The deck is highly synergistic, including eight ways to enable madness - four co
 
 The deck's dream opening is a turn-two [Thermo-Alchemist](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) followed by a [Fevered Visions](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions), but playing a [Tormenting Voice](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) or [Collective Brutality](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Brutality) and discarding a card with madness isn't a shabby way to start either.
 
-![](http://media.wizards.com/2016/events/gppor16/gppor16-Dan-Ward.jpg)  
+![](https://i.ormos.uk/25/87/258779ee0a9368edb29cac09177d9e6bc61e486a1e717f09a632cafec7c5a1c1.jpg)\
 *Dan Ward* 
 
 In a match-up against Bant [Collected Company](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), an early [Collective Brutality](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Brutality) can be a particularly key play, snagging a [Dromoka's Command](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) from their hand and ensuring that [Fevered Visions](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions) will stick around.

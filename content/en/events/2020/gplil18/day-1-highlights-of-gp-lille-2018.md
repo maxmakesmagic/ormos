@@ -131,7 +131,7 @@ In Round 7, Hall of Famer Guillaume Wafo-Tapa was very nearly dead, at a risk of
 
 # Javier Dominguez Plays His First GP As World Champion
 
-![](http://media.wizards.com/2018/events/gplil18/Javier-Dominguez-at-GP-Lille.jpg)
+![](https://i.ormos.uk/ff/a0/ffa0e09ac1f0bc5e48e433b4752862bc59bdb843e3773e093f91fa76219a0c34.jpg)
 
 At the age of 14, Javier Dominguez was taught the game by his cousin Pedro at a family reunion, after which they started going to a local game store together. But none of Javier's family members could have expected that 17 years later, they would be sending him congratulatory messages as the 2018 Magic: the Gathering World Champion.
 
@@ -155,7 +155,7 @@ His Magic Arena preparation worked out well, as Dominguez ended the day with a 7
 
 # Eleven 8-0 Players In The Lead
 
-![](http://media.wizards.com/2018/events/gplil18/GP-Lille-8-0-players.jpg)
+![](https://i.ormos.uk/08/c5/08c59ba02a6df2a0df9719624d932416f1b3a7850ce486f455424883ec1b8c95.jpg)
 
 Eleven players reached the end of Day 1 with undefeated 8-0 records. Congratulations to Florian Trotte, Renato Spinelli, Francesco Giorgio, Rob Catton, Harry Garbett, Michael Blanc (back row left to right), Carlos Moral, Peter Vieren, Thomas Diedic, Alexandre Darras (front), and Thomas Angel (not pictured)!
 

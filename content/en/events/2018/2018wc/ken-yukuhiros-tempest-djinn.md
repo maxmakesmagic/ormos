@@ -141,7 +141,7 @@ When I asked why he thinks that pros don't often search those crevices for value
 
 "I never bring any deck I don't have fun playing. \[With this deck\] I have to think about whether to counter, or draw cards all the time, and I can also go all-out aggressive. It's everything I want to do in *Magic*!"
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-Ken-Yukuhiro.jpg)
+![](https://i.ormos.uk/6a/4e/6a4e928ecd6cfe0c1f4f26c071bc6d5775a0947dda4bdc37eff608f3b602e624.jpg)
 
 Not content with just having fun here, Yukuhiro also had an eye to the future. Even though this format is all but over, Yukuhiro believes that Blue [Tempest Djinn](https://web.archive.org/web/20180922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Djinn) could still be a playing in the incoming Standard with *Guilds of Ravnica*. When I asked him about whether the deck would survive rotation, his tone become really inquisitive, and he was clearly re-brewing the deck right in front of me. After a minute or so he said, "You only really lose the [Slither Blade](https://web.archive.org/web/20180922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slither+Blade) and Baral, and [Slither Blade](https://web.archive.org/web/20180922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slither+Blade) is easily replaceable with [Mist-Cloaked Herald](https://web.archive.org/web/20180922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist-Cloaked+Herald) ... With all the multicolor in *Guilds of Ravnica*, it's likely there will be a lot of big control decks. So a monocolored aggro deck like this might survive."
 

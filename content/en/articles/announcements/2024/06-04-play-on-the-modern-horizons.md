@@ -91,7 +91,7 @@ Wurmcoil Engine Token Card Sleeve
 
 Finally, play in three Sealed or Draft events during the promotional window to earn a Draft token, which you can redeem to play in a Draft event on *MTG Arena*!
 
-![MTGA Draft Token Image](https://media.wizards.com/2024/images/daily/mtgadrafttoken_28YuYYtgg.png)
+![MTGA Draft Token Image](https://i.ormos.uk/79/df/79df1c6ac41a51b3898cc30049159d640de1eed364c8a73ef01286a83662269d.png)
 
 Please note that players are only eligible to receive each reward once, for up to three Draft or Sealed events played in at a WPN store. Draft *or* Sealed will count toward the total, regardless of whether you participated in three Draft events, two Draft events and a Sealed event, one Draft event and two Sealed events, or three Sealed events. And yes, playing in a Sealed Regional Championship Qualifier (RCQ) that takes place at a WPN store counts toward the total.
 

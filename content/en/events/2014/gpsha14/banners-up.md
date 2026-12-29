@@ -54,7 +54,7 @@ render_recovery: []
 ---
 A picture is worth a thousand words. So this article is around five thousand words long. \*wink\* Five players show off their impressive draft decks as we enter the last round of competition before the Top 8 is born.
 
-![](http://media.wizards.com/2014/events/gpsha14/Banners-Han-Bing.jpg)
+![](https://i.ormos.uk/18/97/18971f73fadfcea9bc3b0d9ab3767c2d8d894e145c4ed8cac960dd1132baaf27.jpg)
 
  *Han Bing* 
 
@@ -70,7 +70,7 @@ A picture is worth a thousand words. So this article is around five thousand wor
 
 **The Temur Frontier** is backing up Joe Soh! Playing his win-and-in match against Tamada Ryoichi, he is glad to have [Hooded Hydra](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Hydra), [Kheru Spellsnatcher](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Spellsnatcher) and [Meandering Towershell](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meandering+Towershell) on his side. [Bear's Companion](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear%27s+Companion), [Snowhorn Rider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) and [Trap Essence](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trap+Essence) are also Temur's signature cards. 
 
-![](http://media.wizards.com/2014/events/gpsha14/Banners-Yuuki-Ichikawa.jpg)
+![](https://i.ormos.uk/04/cc/04ccf0f172e0f761295a5e8e931530bd64b760323238ac80c6cd7c8f1e7d5f5c.jpg)
 
  *Yuuki Ichikawa* 
 
@@ -78,7 +78,7 @@ A picture is worth a thousand words. So this article is around five thousand wor
 
 **The Abzan Houses** would be proud of Yuuki Ichikawa. His Green White Black deck contains signature cards such as [Siege Rhino](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and [Duneblast](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast), complemented by a pair of [See the Unwritten](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+the+Unwritten)! 
 
-![](http://media.wizards.com/2014/events/gpsha14/Banners-Huang-Hao-Shan.jpg)
+![](https://i.ormos.uk/9a/5f/9a5fc2b4e685c55a25f57cbda24af3e3e7063470d5716f4c13a6c2e94067ac06.jpg)
 
  *Huang Hao Shan* 
 
@@ -86,7 +86,7 @@ A picture is worth a thousand words. So this article is around five thousand wor
 
 **The Jeskai Way** is the best way! Huang Hao Shan shows off his [Mantis Rider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), [Kheru Spellsnatcher](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Spellsnatcher) and [Thousand Winds](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand+Winds), complemented by a pair of [Efreet Weaponmaster](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Efreet+Weaponmaster)s and the backbreaking [Jeskai Charm](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm). 
 
-![](http://media.wizards.com/2014/events/gpsha14/Banners-Ken-Yukuhiro.jpg)
+![](https://i.ormos.uk/71/e2/71e26cd8dd0fca752938a6707e54a73d0259e97fb3e2f8e97c11859627214a7f.jpg)
 
  *Ken Yukuhiro* 
 

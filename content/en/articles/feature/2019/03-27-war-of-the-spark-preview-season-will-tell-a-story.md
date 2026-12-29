@@ -67,7 +67,7 @@ What it's the end of you'll have to wait and see (Ravnica? The Gatewatch? Bolas?
 
 First, the official *War of the Spark* story by Greg Weisman will be available in book form at the end of April. You can [check out the novel and see how to preorder it here](https://www.penguinrandomhouse.com/books/595014/ravnica-magic-the-gathering-by-greg-weisman/9781984817457/). Cards paint a picture, but the official canon version of events during *War of the Spark* is contained within the pages of the book.
 
-![Cover Art](https://media.wizards.com/2019/images/daily/J5rNZHnu5K.jpg)
+![Cover Art](https://i.ormos.uk/97/64/9764b0269b2f0418f613f9a34ea5984df22e5eef031769d5a141fc953307aaf7.jpg)
 
 *Cover art by Magali Villeneuve*
 

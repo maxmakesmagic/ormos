@@ -103,7 +103,7 @@ We're offering these in mass market stores as a way to help out players who don'
 
 They look like this:
 
-![](http://media.wizards.com/2016/images/daily/zpC0aoHbbK.png)
+![](https://i.ormos.uk/f0/03/f003d3a93f81bc064d42e95e9101b4df133f392c3401c8dd0a8a9e04fe8ce86b.png)
 
 Look for Booster Battle Packs in mass market stores starting April 29 with an MSRP of $9.99.
 

@@ -60,7 +60,7 @@ A) Dias - Green-Blue
  B) da Costa - Black-Blue Control  
  C) Cabral - White-Red Aggro
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/Rd5_table.jpg)  
+![](https://i.ormos.uk/a9/a9/a9a9582deacb8f9e8a4390fb5a8024ce68ea74841a1599004b9c0512914947ee.jpg)\
 *Left side, bottom to top: Romao, Martins, Chaud  
  Right side, bottom to top: Dias, da Costa, Cabral* 
 

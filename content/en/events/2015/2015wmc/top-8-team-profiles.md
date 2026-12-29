@@ -58,7 +58,7 @@ render_recovery: []
 
 The players on this year's Team Austria have had their taste of success before, but mostly at the Grand Prix level. Team captain Valentin Mackl made it into the Top 8 on six separate occasions, while Nikolaus Eigner and Christoph Aukenthaler both have a Grand Prix title to their name. The Austrians had been near the top of the standings all weekend long and they were looking to keep it that way.
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_nikolaus.jpg)
+![](https://i.ormos.uk/6e/11/6e111839001e530f38e7ad7d7ccfda77321ac51b997f641e5b35b16ab91f2395.jpg)
 
 ### Nikolaus Eigner
 
@@ -78,7 +78,7 @@ World Champions—sounds awesome right?
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_aukenthaler.jpg)
+![](https://i.ormos.uk/e1/b0/e1b08d00e79ac0f20747a7a5a36059c1f411513cb1cd565cb2e83da90b2d0eae.jpg)
 
 ### Christoph Aukenthaler
 
@@ -98,7 +98,7 @@ It's already a great experience for me. A lot of fame and glory for all players 
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_valentin.jpg)
+![](https://i.ormos.uk/40/5b/405bd1b7ae175de7cd66c043562c06caaa8ab6d9364e9212ab3fa64a1e461802.jpg)
 
 ### Valentin Mackl
 
@@ -118,7 +118,7 @@ My first trophy. Also, the first with Austria as World *Magic* Cup champions wou
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_sebastian.jpg)
+![](https://i.ormos.uk/d1/0a/d10a61aea0d7d3376b028f0beb7887a55cb662553229fccef993708de2d09b71.jpg)
 
 ### Sebastian Fiala-Ibitz
 
@@ -144,7 +144,7 @@ A lot. I was working really hard this year to be qualified for anything. Having 
 
 The Danes were an easy pick as one of the favorites this year. Not only did they go into the weekend as the reigning World *Magic* Cup champions, several members of their team had been doing extremely well on the Pro Tour over the course of the past year. Team captain Martin Dang had won Pro Tour *Dragons of Tarkir* and No. 17 Martin Müller had placed in the Top 8 at Pro Tour *Battle for Zendikar*. Now they only needed to win three more rounds to become the first repeat champions.
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_christoffer.jpg)
+![](https://i.ormos.uk/81/dd/81dd677a3bbfb63a880fdbcac7f13c2347a7ea739dafdb14e1b040547107dff6.jpg)
 
 ### Christoffer Larsen
 
@@ -164,7 +164,7 @@ BIGGER TV!!
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_daniel.jpg)
+![](https://i.ormos.uk/3f/61/3f615b8dfe5283232a8aa4b68c3150469df88273fc18b605fd7f4a5586421e75.jpg)
 
 ### Daniel Lind
 
@@ -184,7 +184,7 @@ A step in the right direction.
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_mueller.jpg)
+![](https://i.ormos.uk/65/45/654542d5ce89e35c181feff0cecafefe04800cc53e93e481b387987f38959383.jpg)
 
 ### Martin Müller
 
@@ -204,7 +204,7 @@ First country to go back-to-back would be a really nice achievement.
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_dang.jpg)
+![](https://i.ormos.uk/48/02/4802c4e1fcbea4aadf33cfccab93e21ab4085339e3ebc45429786b361285d76b.jpg)
 
 ### Martin Dang
 
@@ -230,7 +230,7 @@ The perfect ending for a great personal *Magic* year, and also much closer to th
 
 France won the World *Magic* Cup in 2013, so this year the country is fighting for the trophy once more, but with a different squad. Although most of the players on the French team are relatively unknown, Pro Tour Theros finalist Pierre Dagen is a household name, and the country has a rich *Magic* history.
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_pierree.jpg)
+![](https://i.ormos.uk/d3/e5/d3e5aef0d309dfe47044069f952d8890e57155876bb047dbdc3682b9ac66baa7.jpg)
 
 ### Pierre Dagen
 
@@ -250,7 +250,7 @@ Huge pride for becoming the first two-time winners as a country. On a more perso
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_hitchem.jpg)
+![](https://i.ormos.uk/e5/66/e56638802a9ce1527094de75d46e0e523ac160a3ef960562c02bad45622cb62e.jpg)
 
 ### Hichem Tedjditi
 
@@ -270,7 +270,7 @@ A second title for France, a great achievement, and a car.
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_fathi.jpg)
+![](https://i.ormos.uk/7b/d2/7bd287abf180b42cb60748df7e94aa49c62c846a88e1b12321c98dc060c31f59.jpg)
 
 ### Fathi Ben Aribi
 
@@ -290,7 +290,7 @@ It would be a once-in-a-lifetime achievement, and it would be an honor to claim 
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_arnaud.jpg)
+![](https://i.ormos.uk/59/8d/598d6b394534eb896ff1ae9f1fb9b4794b2a34b05746122fbbf6636b696fa60b.jpg)
 
 ### Arnaud Soumet
 
@@ -316,7 +316,7 @@ A crazy dream come true and a great pleasure! Thanks to all our supporters!
 
 Here's one of the famous wild cards we so often see at the World *Magic* Cup. Guatemala made it to the Top 8 largely on the back of their strong Limited game, going 4-1-1 across the two Team Sealed portions, compared to a meager 3-2-2 in Standard. They would clearly need to do better if they wanted to make it past the quarterfinals.
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_fernando.jpg)
+![](https://i.ormos.uk/ce/71/ce71a1e0f4df5189f88d7c6e019f6eae9b955066bacfc0899f2b9f7092ca0d0e.jpg)
 
 ### Fernando José Juárez Oliva
 
@@ -332,7 +332,7 @@ It will bring me closer to being a pro player, my dream since I started playing.
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_jose.jpg)
+![](https://i.ormos.uk/0a/d4/0ad48ec41317016ea6bc4d70e0612cde8319df61a433a762031398dbbd807747.jpg)
 
 ### José Andrés Martínez Figueloa
 
@@ -350,7 +350,7 @@ Reaching the Top 8 at my first World *Magic* Cup and sharing that experience wit
 
 To make a dream become real. For Guatemala, it will bring the community closer together and it will be a new challenge.
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_christopher.jpg)
+![](https://i.ormos.uk/e9/57/e957a1f3affad81dfe9689a3b16b8f3c0a3e6e5c7cbfc7679f51f3135fdcbf00.jpg)
 
 ### Christopher Andrés Virula Martinez
 
@@ -370,7 +370,7 @@ It's a dream for me to be a World Champion and to become a professional *Magic* 
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_wilfredo.jpg)
+![](https://i.ormos.uk/25/22/252291b5b99d94ab3c94eb559bbca0dc9c5fdd779d77c6175047013cf8afe125.jpg)
 
 ### Wilfredo Bojorquez Castillo
 
@@ -396,7 +396,7 @@ To become a professional *Magic* player. For Guatemala, it would bring together 
 
 Italy's captain is headlined by team captain Marco Cammilluzzi and WMCQ winner Andrea Mengucci, who both have a Pro Tour Top 8 to their name. This tournament marks Italy's best performance as this event to date, and all four players were feeling confident in Unified Standard.
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_william.jpg)
+![](https://i.ormos.uk/a3/ca/a3ca36dbf095f934f30b2472ae4a3b1a1682822aa4544839dbfdb7c366a88e27.jpg)
 
 ### William Pizzi
 
@@ -416,7 +416,7 @@ Living the dream with all Italians that follow us and also helping to make Itali
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_marco.jpg)
+![](https://i.ormos.uk/20/9e/209eb3dcf58f94379df7c1d4930a1ffe3757d41da3418b9c8e7231ebad9f79a0.jpg)
 
 ### Marco Cammilluzzi
 
@@ -436,7 +436,7 @@ Just the best of the best!
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_fracesco.jpg)
+![](https://i.ormos.uk/b0/e2/b0e289f0c9b560cacb4d71927261af05351aeab2432d10c6c399fcdcf7538953.jpg)
 
 ### Francesco Bifero
 
@@ -456,7 +456,7 @@ It would be the first time for Italy and so it would be making Italian *Magic* h
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_andrea.jpg)
+![](https://i.ormos.uk/b9/4b/b94b9dd4b5cec322d68de310eefd1a82c3762efd7bf25601f4a55e70e73d909a.jpg)
 
 ### Andrea Mengucci
 
@@ -482,7 +482,7 @@ Reliving 2006, when Italy won the World Cup in Football but this time living it 
 
 Going by previous accomplishments, Japan clearly had one of the strongest teams in attendance this year, with No. 16 Yuuya Watanabe, Hall of Famer Kenji Tsumura, and Pro Tour *Battle for Zendikar* finalist Ryoichi Tamada. However, it looked quite different if one concentrated on previous results specifically at the WMC. Although the Japanese often had had strong teams in the past, they never even made it to Day Two before. This year's team already proved different and made it further than ever. So really there was no reason for them to stop winning now.
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_kenji.jpg)
+![](https://i.ormos.uk/e4/88/e4889fe23a204356e03dfe187af71e5ebe239c6de139acaa8a284fb8be54b4a6.jpg)
 
 ### Kenji Tsumura
 
@@ -502,7 +502,7 @@ A dream come true.
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_ryoichi.jpg)
+![](https://i.ormos.uk/fe/d5/fed5b8a3f7b4d15b705850f342284a25a1ddaff5d5e4cab190f82673655e05d6.jpg)
 
 ### Ryoichi Tamada
 
@@ -522,7 +522,7 @@ A dream. This is the first Top 8 for Japan at the WMC.
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_yuuya.jpg)
+![](https://i.ormos.uk/8e/ab/8eabc03fa64151e24221f6c328033d0107de55c7b25d243fa9e0f2f9b94cf907.jpg)
 
 ### Yuuya Watanabe
 
@@ -542,7 +542,7 @@ A dream (I've had for four years!) come true.
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_soyo.jpg)
+![](https://i.ormos.uk/66/ac/66acad5cb1f81825ba640ee1d3bcae0212441f23e69292141db92859d3fdefce.jpg)
 
 ### Soyo You
 
@@ -568,7 +568,7 @@ A dream comes true for Japan.
 
 Scotland always does well at the World *Magic* Cup, having never missed Day Two at this event. Wearing traditional Scottish kilts and under the leadership of the experienced captain Stephen Murray, who is playing his third World *Magic* Cup and has competed in 13 Pro Tours, the spirited Scots defeated Greece in the final match of Saturday to make it to the Top 8.
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_ray.jpg)
+![](https://i.ormos.uk/58/1a/581adfc2046b4b9318a8d429a5a2ab8e3a08b947f59ae92a9431074ab4b46c4b.jpg)
 
 ### Ray Doyle
 
@@ -588,7 +588,7 @@ It would mean that again Scotland shows its team spirit, determination, and that
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_stephan.jpg)
+![](https://i.ormos.uk/cc/da/ccda9502855bfec86bf78aff89caafe50ce86eebdd780c36634c953c227c02a5.jpg)
 
 ### Stephen Murray
 
@@ -608,7 +608,7 @@ Punching above our weight class is something Scotland loves doing, and everyone 
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_grant.jpg)
+![](https://i.ormos.uk/df/22/df22530ef89b4ca8721ab934e37e6d730f4f3cdcbb2ab6622987a82e67725381.jpg)
 
 ### Grant Hislop
 
@@ -628,7 +628,7 @@ Scots have always believed that we are the best nation at *Magic*. This would be
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_martin.jpg)
+![](https://i.ormos.uk/15/80/1580ef94cf48637e3cc05ba741959ba43e6a91583d81f052348d1bcbd8883b0a.jpg)
 
 ### Martin Clement
 
@@ -654,7 +654,7 @@ After starting 1-3 and being 0-2 in the last stage of Day Two, to complete the c
 
 The squad from Thailand may not hold as much premier event experience as some of the other teams in the Top 8, but they made up for that with a desire to put up a good performance at this event. Led by captain Veerapat Sirilertvorakul, who has played at 11 Pro Tours, this tournament marks the first Top 8 success for the Thai team.
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_aekarash.jpg)
+![](https://i.ormos.uk/d9/6f/d96f77d08243da47c18b0fc5f76e0c0eba1029b1473fd61c4c5d13846f72f05b.jpg)
 
 ### Aekarash Sorakup
 
@@ -674,7 +674,7 @@ Hope to see more competitive *Magic* players in Thailand.
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_sutti.jpg)
+![](https://i.ormos.uk/17/f7/17f73a393cbbd094fe2f69ea6bf4b1842375bd9d692549dcd2903b372eab50f6.jpg)
 
 ### Suttipong Popitukgul
 
@@ -694,7 +694,7 @@ I hope it will create an opportunity for a big tournament like a Grand Prix or P
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_veerapat.jpg)
+![](https://i.ormos.uk/a7/39/a739452f7f34f30c9233482088354c6fd0fb716e8506c065dcf35bb286ff8622.jpg)
 
 ### Veerapat Sirilertvorakul
 
@@ -714,7 +714,7 @@ All Thai *Magic* players can have hope to compete in a big tournament.
 
 * * *
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_chom.jpg)
+![](https://i.ormos.uk/ac/99/ac9954261d42c9d6c58a97b1ba33b170fd272acdae6962b05f8ab6d676b6b05f.jpg)
 
 ### Chom Pasidparchya
 

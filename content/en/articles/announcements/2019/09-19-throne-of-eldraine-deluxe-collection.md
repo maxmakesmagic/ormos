@@ -76,7 +76,7 @@ render_recovery:
 ---
 Introducing the *Throne of Eldraine* Deluxe Collection.
 
-![ELD Deluxe Collection](https://media.wizards.com/2019/images/daily/G6mnUHeKnD.png)
+![ELD Deluxe Collection](https://i.ormos.uk/e0/97/e097373c0c2d1648cd446c4b7f2ed8251d3e1be03a97cf0fbcc7234e9d26a12e.png)
 
 We unboxed and explained the product a bit on [Weekly MTG](/podcasts/67959cbfcf9ffef7b1df5894b4f7fcedcb8822586b7ff48170b09a72b342aab0). Check out the video below to see what this collectible, premium product contains.
 

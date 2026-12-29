@@ -62,7 +62,7 @@ Mihara had his work cut out for him. His opponent, Jiang Li, had run the tables 
 
 Jiang began the game with a second turn [Dragon Fodder](https://web.archive.org/web/20150516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder), while Mihara had a slow start with just a [Thoughtseize](https://web.archive.org/web/20150516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). Mihara's [Thoughtseize](https://web.archive.org/web/20150516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) took away a [Hordeling Outburst](https://web.archive.org/web/20150516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) but Jiang peeled a [Goblin Rabblemaster](https://web.archive.org/web/20150516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) off the top of his library.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_FM9JiangLi.jpg)  
+![](https://i.ormos.uk/de/bf/debfcffed41b2c8aade70bcd5a8e69936c95f7ff6748c4f439ada476a01b8389.jpg)\
 *Jiang Li* 
 
 All Mihara could muster up was a morphed [Deathmist Raptor](https://web.archive.org/web/20150516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor). When Jiang removed it with a [Lightning Strike](https://web.archive.org/web/20150516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), he quickly dropped Mihara to 5 life. With no way to deal with the army of Goblins, Mihara went looking to his sideboard in preparation for game 2.
@@ -77,7 +77,7 @@ Dealing with the 5/7 lifelinker was a tall order, but Jiang had an idea. He cast
 
 Mihara attacked in with Dromoka and went up to 12, he then used a [Foul-Tongue Invocation](https://web.archive.org/web/20150516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) to make his way back up to 16.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_FM9MakihitoMihara.jpg)  
+![](https://i.ormos.uk/3b/5b/3b5be5914745cad0e007281c8c32f8854271a4e171c3bac51455ba0cefbeb97f.jpg)\
 *Makihito Mihara* 
 
 Unable to deal with Mihara gaining 5 life a turn, Jiang looked towards the third game.

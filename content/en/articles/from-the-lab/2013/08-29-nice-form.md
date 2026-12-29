@@ -65,7 +65,7 @@ render_recovery:
 Helcome to the Lab, friends! Today I have the pleasure of helping kick off *Theros* previews, and I've got a sweet card to share with you all. I know most of you are just going to scroll right down to it if you haven't already, so without further ado, I present to you Artisan of Forms. 
 
 ![](https://i.ormos.uk/bd/0c/bd0c62c0aa913694e04d3b19b1d8546080252e063fc7c171862bc6c7cf90a8cb.jpg)  
-![](http://media.wizards.com/images/magic/daily/ftl/ftl263_tryfughjajbdf.jpg)  
+![](https://i.ormos.uk/02/9b/029b01dd17f023b18b97b5f044ad1ce58d38e32222cb53e9a50b19a5abc0ee01.jpg)
 
 The first thing that occurs to me when I look at this card is that it's the exact opposite of [Phantasmal Image](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image). Both have the ability to copy things, but [Phantasmal Image](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) will die if it's targeted, whereas Artisan of Forms needs to be targeted to use its ability. Although the Artisan doesn't come pre-packaged as a copy of another creature, it does allow you to change your mind about what creature you want to copy later on. Since it only costs two mana, the ability to change it again and again as larger and more threatening creatures enter the battlefield is quite valuable. 
 
@@ -254,13 +254,13 @@ I hope you enjoyed this brief peek into *Theros*. Be sure to come back next week
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20130829000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20130829000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/18/f5/18f52ef2554fdb34287a19560a100b834233667bf3758320f81b0c4fe4803b12.png)](https://web.archive.org/web/20130829000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](https://i.ormos.uk/dc/ea/dcea57a3302af9bc26084178e0203cc27eaa7475c09614b8e6aadff81e8dfccf.png)](https://web.archive.org/web/20130829000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  

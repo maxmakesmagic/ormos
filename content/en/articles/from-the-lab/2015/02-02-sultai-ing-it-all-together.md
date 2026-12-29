@@ -69,7 +69,7 @@ render_recovery:
 ---
 Hello laboratorians! It's Sultai Week, and that means it's time to take a closer look at some of the more interesting Sultai cards in both *Khans of Tarkir* and *Fate Reforged*. I already built a pair of Sultai decks back in [September](/en/articles/from-the-lab/2014/09-22-library-shmibrary), but there's plenty left to explore.
 
-![](http://media.wizards.com/2015/images/daily/cardart_tasigurthegoldenfang.jpg)
+![](https://i.ormos.uk/45/f6/45f6f090d0e677c68937c99f4353883048c9b31f17fee20744db64a003277ede.jpg)
 
 [Tasigur, the Golden Fang](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) | Art by [Chris Rahn](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=rarity-&action=advanced&artist=%20%5B%22Chris%20Rahn%22%5D)
 

@@ -135,7 +135,7 @@ The middle section of the pyramid represents the fans, people who have seen the 
 
 The top section of the pyramid represents superfans. These are people who have seen the films and read the books, most likely more than once. The top section has the details you know if you're really into *The Lord of the Rings*. For *The* *Lord of the Rings* knowledge pyramid, we vertically divided it into three sections: characters and creatures, moments and events, and places and things.
 
-![Knowledge Pyramid](https://media.wizards.com/2023/images/daily/Anvil%20Pyramid_428B2yyU2dbY.jpg)
+![Knowledge Pyramid](https://i.ormos.uk/fd/5e/fd5e17d5562870e1cbe7e71d3e83934dd8aaa032434bc642b288572fc34c19dd.jpg)
 
 The pyramid is important because we wanted to prioritize the bottom to make sure we got all of that in the set. It's what most of *The Lord of the Rings* fans would recognize. We did want many things from the medium and top sections, but those would likely go at higher rarities. Over the years, we've learned that having resonant elements at common and the deepest cuts at rare and mythic rare usually works best. (Note we don't do legendary creatures below uncommon.) For example, *Theros*, based on Greek mythology, needed Minotaurs, Pegasuses, Centaurs, and Nymphs at common, whereas figures like the Hundred-Handed One worked best at rare. Spelling it all out in the pyramid helped us allocate story elements.
 

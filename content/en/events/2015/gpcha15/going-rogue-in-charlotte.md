@@ -62,21 +62,21 @@ While it undoubtedly feels awesome to may Day 2 of the Grand Prix wit a unique d
 
 # Adrian Throop – [Emeria, the Sky Ruin](https://web.archive.org/web/20150614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria%2C+the+Sky+Ruin) Control
 
-![](http://media.wizards.com/2015/events/gpcha15/Adrian-EDITED.jpg)  
+![](https://i.ormos.uk/27/d7/27d7cd992a119d0ff2959e85f10fdd624aeead93e3a55f169bb24fb61489316d.jpg)\
 *Adrian Throop* 
 
 "They say you should play a deck you know, and I know this deck very well; I've been playing it forever. There are a lot of fair decks in Modern, and I feel like I can beat all the fair decks with this."
 
 # Zac Elsik – Lantern Mill
 
-![](http://media.wizards.com/2015/events/gpcha15/Zac-EDITED.jpg)  
+![](https://i.ormos.uk/c6/9d/c69d5ed18bdd80708520b4e302afc85a50305b9ff7b04549d99015542474bf04.jpg)\
 *Zac Elsik* 
 
 "For me one of the best part of *Magic* is building your own deck. I love homebrews. Tier decks are great, and they're great for understanding *Magic*. I feel like I have a good understanding of the tier decks, and most of the decks win with creatures. [Ensnaring Bridge](https://web.archive.org/web/20150614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) stops creatures, and [Pithing Needle](https://web.archive.org/web/20150614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) takes care of most of the rest. I've worked a lot on this deck and I felt comfortable playing it against what I expected the metagame to look like." 
 
 # Darien Elderfield – Ad Nauseam combo
 
-![](http://media.wizards.com/2015/events/gpcha15/Darien-EDITED.jpg)  
+![](https://i.ormos.uk/08/45/0845643c157af13002daadea9f4fe2283f962720b2782722afc0607b17055842.jpg)\
 *Darien Elderfield* 
 
 "Basically, I just think this deck is really good. My deck is really good against the [Splinter Twin](https://web.archive.org/web/20150614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) decks today, and I've added [Spoils of the Vault](https://web.archive.org/web/20150614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spoils+of+the+Vault), which is really good at helping me find the card I need to go off. It's a really good deck, and mostly I just like it."

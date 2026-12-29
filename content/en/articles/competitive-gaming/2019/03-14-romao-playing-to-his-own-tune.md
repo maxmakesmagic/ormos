@@ -78,7 +78,7 @@ Streaming is a new challenge for Romão, but it's been a natural fit for the jov
 
 "I didn't even expect to enjoy streaming, but the reception has been amazing," he explained. "But I started having fun with it, and now every day I'm excited to start."
 
-![alt text](http://media.wizards.com/2016/events/ptkld/sf_romao.jpg)
+![alt text](https://i.ormos.uk/00/13/0013d494f7da1c2650f79e6bc40fb1568d4811e036292af9ae5b33c7f4767618.jpg)
 
 *Romão has three Mythic Championship Top 8s, including a win at Worlds in 2002.*
 
@@ -96,4 +96,4 @@ As for how that money might change his own life if he were to win, Romão hasn't
 
 "Let's just say I'll definitely be flying business class for the rest of the year," he said with a grin.
 
-![](https://media.wizards.com/2019/images/daily/CG20190315_Ramao.jpg)
+![](https://i.ormos.uk/fa/0b/fa0bf6648df9ba2662589ce46726a8e14809f1c44af4ebde9fb756f0d468f3da.jpg)

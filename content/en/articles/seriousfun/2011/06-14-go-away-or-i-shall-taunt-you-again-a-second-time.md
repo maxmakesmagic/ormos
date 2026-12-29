@@ -93,7 +93,7 @@ Going Down in a Blaze of Glory
 
 I'm continuing to try something a little different this week. [Last's week doozy of a card](/en/articles/seriousfun/2011/06-07-we-need-mana-charged-power-now), Mana-Charged Dragon, prompted my brain into looking giving everyone mana and lands, as well as ways to take advantage of getting tons of extra lands into play.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf147_basandraArt.jpg)
+![](https://i.ormos.uk/7d/be/7dbeea0a1a823ab6e31dc4b8a92e22c5dba9d87a05766cbf51723bed188c4952.jpg)
 
 Basandra, Battle Seraph | Illustration by [Terese Nielsen](https://web.archive.org/web/20110614000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Terese%20Nielsen%22%5D)
 
@@ -101,11 +101,11 @@ Deck lists for the Commander format are a bit unwieldy. As assembling the requis
 
 It's keeping things open-ended, for you to decide what you want to use or not, that led me to break out options last week and create just a bare-bones module for our Dragon. This week I'll push this idea a little further, with the exciting ideas I have for Basandra, Battle Seraph.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf147_basandraCard.jpg)  
+![](https://i.ormos.uk/27/36/27367d2bd605d77b94d460deab09521bbdc943982ac6671822b64c7f7642a783.jpg)
 
 Basandra is the type of commander I've been looking for: someone to help run combat steps and let me play the colors that I fell in love with during the era of *Ravnica*. She has two abilities that work together for the common good.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf147_basandraCloseUp_1.jpg)  
+![](https://i.ormos.uk/51/b6/51b65b270c1926765a09502b0abfaf2222fa90e2032416771e5335f9ecc82a4e.jpg)
 
 Her first ability stops many combat shenanigans cold. We're all familiar with the classic multiplayer maneuver: set attackers at who they're going at, then *Pow!* with the [Doom Blade](https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) or kicked [Rout](https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rout). Basandra forces everyone to call their shots in advance. Worried about an oversized *something* (like, say, Mana-Charged Dragon) crashing in? You'll have to deal with it before it's time to rumble.
 
@@ -113,7 +113,7 @@ This doesn't mean old tricks don't work. The classic "I know you're blocking wit
 
 And the normal shortcuts to get around "you can't cast spells" effects—[Rule of Law](https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rule+of+Law) and [Erayo, Soratami Ascendant](https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erayo%2C+Soratami+Ascendant) and friends, I'm looking at you—are still on the table. Abilities, no matter how much they feel like spells, *aren't* affected. Things like morph and activated abilities can help us continue to make the most of combat phases.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf147_basandraCloseUp_2.jpg)  
+![](https://i.ormos.uk/c4/89/c489666f426a2544f2d277d7dc6d80353a8df54e72b14a6d0d646a222a7196a8.jpg)
 
 Her second ability certainly feeds into keeping games exciting. [Bullwhip](https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bullwhip) is a pretty neat effect, and repeatable whipping (without the sting) can be incredible. (Pro Tip: I'm putting [Bullwhip](https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bullwhip) into my Basandra deck.)
 
@@ -136,7 +136,7 @@ And I believe red-white is the perfect color pair for this. Let's look at a few 
 <table><tbody><tr><td><b><b>Card</b></b></td><td><b><b>Effect(s)</b></b></td></tr><tr><td><a href="https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage">Boros Guildmage</a></td><td>We can give creatures haste (so they can attack) or first strike (when we, or other players, block).</td></tr><tr><td><a href="https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Liberator">Aven Liberator</a></td><td>A morph that flips up to grant a creature protection from a color until end of turn.</td></tr><tr><td><a href="https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel">Exalted Angel</a></td><td>A morph that flips up to gain life for however much damage you deal with it.</td></tr><tr><td><a href="https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironfist+Crusher">Ironfist Crusher</a></td><td>A morph that, when face up, can block any number of creatures.</td></tr><tr><td><a href="https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weathered+Bodyguards">Weathered Bodyguards</a></td><td>A morph that, when face up, redirects all combat damage from unblocked creatures from you to it.</td></tr><tr><td><a href="https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warbreak+Trumpeter">Warbreak Trumpeter</a></td><td>A morph that when flipped up makes a whole platoon of Goblins.</td></tr><tr><td>Crescendo of War</td><td>Makes attacking and blocking more intense very round.</td></tr><tr><td>Vow of Duty, Vow of Lightning</td><td>Makes attacking better, but keeps the blade pointed away from you.</td></tr></tbody></table>
 
   
-![](http://media.wizards.com/images/magic/daily/sf/sf147_2Cards1.jpg)  
+![](https://i.ormos.uk/7a/e2/7ae28617d5f040fb3b24279b911cf9cf8c740fba0fe324992d20eda6e6c4ae80.jpg)
 
 All of these cards can influence and adjust combat for us, as well as set up a few combos (see below). The creatures with morph let us do some strange things in the middle of combat, with granting protection from a color being perhaps the saltiest (see [Shelter](https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter) and [Apostle's Blessing](https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apostle%27s+Blessing) for the usual suspects there). [Boros Guildmage](https://web.archive.org/web/20110614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage) can be a great card for "helping" other players attack and block, in addition to its normal use in enhancing your troops.
 

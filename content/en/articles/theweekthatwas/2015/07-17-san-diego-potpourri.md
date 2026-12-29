@@ -104,7 +104,7 @@ Earlier that day, I skipped out on Comic-Con to hit up a *Magic Origins* Prerele
 
 A few months back I had the chance to be a guest on [The Command Zone](http://www.rocketjump.com/podcasts#thecommandzone), a podcast about all things Commander, to discuss my [Sidisi, Brood Tyrant](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) deck. It was my first interaction with Jimmy Wong and Josh Lee Kwai, and I had a great time talking about *Magic* with them. We have stayed in touch through social media since then, so I finally had a chance to meet them in person to get our collective Prerelease on. It was also my first opportunity to meet Alex Kessler, who co-hosts the [Masters of Modern](http://www.rocketjump.com/podcasts#the-masters-of-modern) podcast, which is also on the Rocket Jump site. We were joined for our short road trip to the store by none other than R&D's own Gavin Verhey—who was at Comic-Con as a fan—who also wanted to do a little field research and see the new cards in action.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150717_PreRe.jpg)  
+![](https://i.ormos.uk/a6/a6/a6a67bab23670f8b6e7791a7644676e70dcf336b9b0834a9c605f48c600f3173.jpg)\
 *Would you Prerelease with these guys?*
 
 I picked blue for my Prerelease experience and ended up with a [Thopter Spy Network](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Spy+Network) as my promo card. My deck was torn between two directions, with just enough artifact-related cards in blue to keep one foot in that strategy, and plenty of Auras to play with an enchantment theme from the white end of my card pool. Sadly, the deck got lost in the shuffle between the venue, the convention, and coming home, but that may be for the best as it was not my finest showing at a Prerelease. I was paired against Jimmy Wong in round one, and although I got the better of him, things went downhill from there. Despite the poor results, I had a great time and was very excited for a chance to draft with some of the new cards later that night, as several of the players in our group had won packs. Alex Kessler was the big winner for our draft, with a pretty savage little red deck that did not drop a single game throughout the tournament.
@@ -119,7 +119,7 @@ Tim Shields of Cascade Games was running *Magic* side events all weekend long at
 
 One of the first big-ticket items to go was a sheet of foil mythic rares from *Modern Masters*, but the item I had my eye on—and will be looking for in future Cascade Games prize walls—was an uncut premium foil sheet of *Magic Origins* planeswalkers. Yes there would be some logistical issues with properly displaying a double-sided premium foil sheet, but it would be totally worth the hassle. Not only did it feature all the Origins Five, it featured them in all the languages in *Magic*'s Tower of Babel. I am not normally wowed by uncut sheets, but this one was something special and it is still out there waiting to be won—perhaps during PAX?
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150717_PWSheet.jpg)
+![](https://i.ormos.uk/27/e5/27e5d6163ba25fb72a7bc0ad296d1fc2613ff36e8f9001b940e214fb553b1cd9.jpg)
 
 I did not get to play as many events as I would have liked, but I did manage to walk away with some Funko figures, one of last year's black-on-black planeswalkers as a gift for a friend, and plenty of packs.
 
@@ -131,7 +131,7 @@ I did not get to play as many events as I would have liked, but I did manage to 
 
 With *Magic Origins* front and center, I drafted what may well be my last ever *Dragons of Tarkir* deck for the foreseeable future. I wanted to have fun, so I started with one of my favorite cards in the set: [Mirror Mockery](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Mockery)—not something you would want to do in an RTQ Top 8, but for a fun goodbye to the format it seemed perfect. I got passed another of my favorite cards in [Assault Formation](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Formation). You will find pictured below the best turn-three board position I have ever had in a game of Limited.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150717_Formation.jpg)
+![](https://i.ormos.uk/1b/77/1b7758b346c42b90e50c5a7895331c14a6e5406fd250bb2a7aaf325fe910b773.jpg)
 
 [Back to top](#top)
 

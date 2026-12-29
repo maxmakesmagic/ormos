@@ -82,7 +82,7 @@ Pauper fans have spoken, and we have heard you! Your favorite format is now sele
 
 After several sprints' worth of work, I'm happy to deliver today a significant improvement to our navigation that will ensure a smoother experience with *Companion*. Your bottom navigation now persists throughout the app and will look something like this:
 
-![Bottom Navigation](https://media.wizards.com/2020/images/daily/Bottom%20Navigation.jpg)
+![Bottom Navigation](https://i.ormos.uk/59/28/592858597480ca3d7f7b3a4c7176ba3322ad7e10c75854644cf79e7080a24e7a.jpg)
 
 How does this impact *Companion*? It means we can persist the state of data between the different features within *Companion*. Now you can join an event, track your life total, hop out of the app to check in on your favorite social media app, and hop right back into your game without losing your place. Your life totals will remain the same, you'll still be in your event, and the world will work just as you expect it to. This was an important feature because of the improved experience it offers you now while enabling us to roll out a future feature I'm excited about: launching life tracker directly from a match slip, ready to track life totals based on the tournament's settings. More to come on that particular feature at a later date!
 

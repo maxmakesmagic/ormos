@@ -747,7 +747,7 @@ Knowledge is power!
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
 ![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  

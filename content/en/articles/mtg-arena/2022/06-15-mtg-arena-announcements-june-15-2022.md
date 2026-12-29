@@ -120,7 +120,7 @@ There will be two value-packed bundles available for preorder starting next week
 
 Did you enjoy Early Access for *Streets of New Capenna*? It's back, and for the first time showing off an Alchemy release! Fans and friends can watch their favorite streamers and content creators share the first *Alchemy Horizons: Baldur's Gate* gameplay from July 5 at 10 a.m. PT though July 6 at 10 a.m. PT.
 
-![Alchemy Horizons: Baldur's Gate Early Access begins at 10 a.m. PT July 5](https://media.wizards.com/2022/images/daily/EASOSXqYFheZSO_1080x1080.png)
+![Alchemy Horizons: Baldur's Gate Early Access begins at 10 a.m. PT July 5](https://i.ormos.uk/89/78/8978b0a9dc7708fd9699d12c9c4efa74377d9e80fd4cc489fc38c3b6ed75aaab.png)
 
 Are you a streamer or creator interested in Early Access for *Alchemy Horizons: Baldur's Gate*? We may have room for you to join in the fun. Here are a few ways to get in touch with the right folks for your location to let them know you're available for Early Access
 

@@ -87,7 +87,7 @@ Nothing showcased the raw power and resiliency of the deck quite like Maynard’
 
 In one of the more exciting storylines of the day, the team of Caleb Scherer, Nathan Steuer and Quinn Kiefer made an unprecedented run. With 14-year-old Steuer and 11-year old Kiefer on the team, they were undoubtedly the youngest in the room.
 
-**![](http://media.wizards.com/2017/events/gpsa17/GP_SA17_Kids.jpg)**
+**![](https://i.ormos.uk/72/5d/725dd5c0b0475e88dbbbf490bdb1032d98e7cdd1f8955cdda25712beb1f33eb6.jpg)**
 
 But that didn’t stop them from making plenty of waves. After knocking off the superteam of Martin Juza, Shuhei Nakamura and Joel Larsson (who won Grand Prix Orlando last weekend) in Round 4, they continued their impressive run with a Round 5 feature match, winning in three tight matches to push their record to 5-0.
 
@@ -99,7 +99,7 @@ Team events are more than just an opportunity for friends to compete together in
 
 At the top of that list is the Brakefield brothers: Brett, Konstantin and Erik.
 
-**![](http://media.wizards.com/2017/events/gpsa17/GP_SA17_Brakefields.jpg)**
+**![](https://i.ormos.uk/ac/57/ac574d057405007785d0fe8d5b8a95b602daee4f62f7d797666e32c58697972f.jpg)**
 
 Traveling for Grand Prix isn’t something the three brothers do often, if at all. But when they found out that San Antonio was a Team Modern, the happily hopped a plane from Minneapolis, Minnesota to Texas.
 
@@ -107,11 +107,11 @@ Traveling for Grand Prix isn’t something the three brothers do often, if at al
 
 Good enough for me. And they weren’t the only ones to attend the event with family. All three Kiefer brothers were playing, and Texas *Magic* fixture Jeff Zandi competed in the event with his son Lawson.
 
-**![](http://media.wizards.com/2017/events/gpsa17/GP_SA17_Zandis.jpg)**
+**![](https://i.ormos.uk/49/55/4955ea7cf0aef2053dac63db01ca6bb0a459efd43797a61d7bfbc4af0e1979ca.jpg)**
 
 While Quinn Kiefer may have been the youngest competitor in the tournament, there was someone even younger with a DCI number. Say hello to Avery Nelson, whose parents Brandon and Melissa signed him for a DCI number just weeks after his birth. Talk about getting a head start.
 
-**![](http://media.wizards.com/2017/events/gpsa17/GP_SA17_Nelsons.jpg)**
+**![](https://i.ormos.uk/97/a8/97a8565fe5a86ba7607152f9c0b1a56ddb9c8cb28066c1a3ce440a51a3b63427.jpg)**
 
 **Pikula Does It Again**
 
@@ -121,4 +121,4 @@ Along with teammates Jarvis Yu and Ben Seck, he proved in San Antonio that it wa
 
 That is, as they jokingly put it, what the kids call momentum.
 
-**![](http://media.wizards.com/2017/events/gpsa17/GP_SA17_Undefeated.jpg)**
+**![](https://i.ormos.uk/af/82/af825f7a129c8de965da9fdfbb6558ba1bc87a56c6d20701e1b88ad49057011f.jpg)**

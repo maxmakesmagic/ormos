@@ -73,7 +73,7 @@ Surprising no one, the games went long and came down to a series of several draw
 
 Between [Underworld Connections](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) triggers and [Gray Merchant of Asphodel](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel)s, Cecchetti fell to a precariously-low six life in the final game, which gave Utter-Leyton a chance to steal the match with the [Whip of Erebos](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) in his hand and the [Desecration Demon](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) in his graveyard. But when Utter-Leyton failed to find the eighth land he needed to play and activate the Whip in the same turn, it was Cecchetti who took the match and will take Mono-Black Devotion into Day 2.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/IMG_0961.jpg)  
+![](https://i.ormos.uk/13/6a/136a43c35fcea9100dad5618eb327f1773042e78133056a98f46a8fbb534caf0.jpg)\
 *No. 8 Josh Utter-Leyton stares down his opponent's board in the Mono-Black Devotion mirror. Utter-Leyton had a window to win the game but couldn't find the final land he needed to seal the match.* 
 
 **Chris Pikula vs. Christoph McKinney**
@@ -82,7 +82,7 @@ Everyone's favorite [Meddling Mage](https://web.archive.org/web/20140322000000/h
 
 McKinney assembled an impressive board state that included [Brimaz, King of Oreskos](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) and [Obzedat, Ghost Council](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council). Unfortunately for the white-black player neither of those could block [Ætherling](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling), which turned itself unblockable and then sideways to power Pikula into Day 2.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/IMG_0956.jpg)  
+![](https://i.ormos.uk/98/4a/984ac7f1710ad8507a9f330e657a9b88454268d4012b79b364426c19cfb04c6a.jpg)\
 *Chris Pikula's [Ætherling](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) carried him past a tricky matchup against Christoph McKinney's White-Black Midrange deck and into Day 2.* 
 
 **Christian Calcano vs. Jeff Champagne**
@@ -95,5 +95,5 @@ Settling in for the Esper Control mirror was Neal Oliver and James Bower, who di
 
 In the end, it was Grand Prix Las Vegas champion Oliver who came out on top, thanks to a ready suite of counterspells designed specifically for the mirror. Between the maindeck [Syncopate](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) and [Dissolve](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) and the [Gainsay](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) and [Dispel](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) in the sideboard, Oliver was able to win the all-important battle over every Sphinx's Revelation, giving him the edge to pull away in the final game even as he struggled to find blue mana.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/IMG_0954.jpg)  
+![](https://i.ormos.uk/69/0e/690e7d2d8648173203be126854ac63760b3834cf723313dfb7b8d0434d2a8f9a.jpg)\
 *Settling in for the long mirror, Neal Oliver looks at his opening hand as he faces off against James Bower with a place in Day 2 on the line.*

@@ -63,7 +63,7 @@ While 11th-ranked Yuuya Watanabe is considered to be one of the better players t
 
 Lax has already defeated Watanabe once this weekend, beating him 2-1 during a *Khans of Tarkir* draft in Round 10. This time he'd be pitching his Abzan midrange deck against Watanabe's Jeskai Wins deck. 
 
-![](http://media.wizards.com/2014/events/ptktk/qf_lax_watanabe.jpg)
+![](https://i.ormos.uk/c2/37/c23790f6ff91da19faea5089fcf5996520ac42a841bc9c6d1fb6b75de21aebdc.jpg)
 
 *While Ari Lax is looking to make his first long-overdue Pro Tour Top 8 a memorable one, 11th-ranked Yuuya Watanabe was hoping his third Top 8 would lead to his first win.* 
 
@@ -81,7 +81,7 @@ Watanabe was the first to open fire, playing an early [Goblin Rabblemaster](http
 
 A smile began to spread across Lax's face as he noted Watanabe had failed to draw a land that could produce blue mana, and it turned into an uncontrollable grin as his Coursers bumped his life total up to 24 and revealed a [Wingmate Roc](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) on top of his library. 
 
-![](http://media.wizards.com/2014/events/ptktk/qf_lax.jpg)
+![](https://i.ormos.uk/db/b8/dbb82a99aea63090494d62967734b5b20688456e023a52a29fbeb3d9ad3d1c75.jpg)
 
 *The many faces of Ari Lax.* 
 
@@ -117,7 +117,7 @@ Funny story: before the match, Lax told us backstage that they had tried every c
 
 Watanabe played a land and passed. Lax played another Courser and another [Thoughtseize](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). Watanabe had drawn a second Sarkhan, which Lax binned. The first Sarkhan came down and threw some of its loyalty at a Courser, the other attacking back to take the rest of it. 
 
-![](http://media.wizards.com/2014/events/ptktk/qf_watanabe.jpg)
+![](https://i.ormos.uk/60/92/6092a9ef15ae442bc242cd769031c8631cde6b67976601f5e87f78b59d90db59.jpg)
 
 *Yuuya Watanabe on the other hand, has only one face, and it's a Game Face.* 
 
@@ -139,7 +139,7 @@ Lax was down to just 11 life, largely thanks to his [Thoughtseize](https://web.a
 
 Lax gave his team +1/+0 and lifelink and attacked, one of the vampires falling to a [Stoke the Flames](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames), but the other putting Lax back up to 14 and Watanabe down to 5. Watanabe summoned a [Mantis Rider](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) and moved to attack Sorin. Lax showed him a [Bile Blight](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), and Watanabe could only laugh, bow, and offer the congratulatory handshake of a man defeated. 
 
-![](http://media.wizards.com/2014/events/ptktk/qf_laxwins.jpg)
+![](https://i.ormos.uk/d9/18/d9183e796d5ddab816257c89f8775faffcbfd1ba5ea10388519518c6e715c6ae.jpg)
 
 *Yuuya Watanabe is always gracious in defeat, it just doesn't come up all that often.* 
 

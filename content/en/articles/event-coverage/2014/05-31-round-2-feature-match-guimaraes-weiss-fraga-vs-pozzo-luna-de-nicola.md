@@ -58,7 +58,7 @@ A) Guimaraes, White-Red aggro
  B) Weiss, Green-Red midrange  
  C) Fraga, Blue-Black control
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/Rd2_table.jpg)  
+![](https://i.ormos.uk/3a/ee/3aee89fb9bed602d48445117035f02a0cb3451f99bd8fc8122bd43adf17bda24.jpg)\
 *Left side, bottom to top: Guimaraes, Weiss, Fraga  
  Right side, bottom to top: Pozzo, Luna, de Nicola* 
 

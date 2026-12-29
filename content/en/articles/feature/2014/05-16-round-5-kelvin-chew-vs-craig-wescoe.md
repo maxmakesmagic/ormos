@@ -99,7 +99,7 @@ Wescoe reloaded with a [Favored Hoplite](https://web.archive.org/web/20140516000
 
 Chew was working on an engine of his own. [Eidolon of Blossoms](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms) started kicking up the cards as Chew dug for ways to answer [Favored Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite). [Brain Maggot](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) didn't provide much disruption, but it did effectively cycle with Eidolon in play, clearing the way for [Banishing Light](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) on the Hoplite to push Chew even further ahead. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r5_wescoe.jpg)
+![](https://i.ormos.uk/64/f0/64f05634e0e12ef7490675313e4c26fa1acafceb22928b4c294372d6b2cbb457.jpg)
 
  *Wescoe, to the surprise of nobody, is attacking with white creatures at this Pro Tour.* 
 
@@ -115,7 +115,7 @@ Wescoe got a very Wescoe-esque start in Game 2, curving [Favored Hoplite](https:
 
 But in a deck full of tricks, he didn't have to wait long to find another, pushing his [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite) into an [Ordeal of Thassa](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa), dropping Chew all the way to 12 before he even hit a third land. The fact that many of the Singaporean's lands came into play tapped didn't help much either. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r5_chew.jpg)
+![](https://i.ormos.uk/cc/fb/ccfb87bce7dc7c3ff41355aa0ce9d2a982d0614d3b8762140539c92fcc88415f.jpg)
 
  *Chew's Junk Constellation deck is able to keep the cards flowing thanks to the powerhouse [Eidolon of Blossoms](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms).* 
 

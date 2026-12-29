@@ -89,7 +89,7 @@ Black is my favorite color in **Magic**, and although I'm not a big fan of Zombi
 
 Take a look:
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1435_greymerchantofasphodel.jpg) 
+![](https://i.ormos.uk/f4/19/f4190835d337147d71aea01f082efe0b44ba58e4207918374bc78a839ce48a59.jpg)
 
 Gray Merchant of Asphodel | Art by [Robbie Trevino](https://web.archive.org/web/20140221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Robbie+Trevino%22])
 
@@ -103,7 +103,7 @@ Moving on to *Born of the Gods*, let's start with the art description:
 
 Creepy.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1435_forlornpseudama.jpg) 
+![](https://i.ormos.uk/b1/67/b167a22fd8b79b93bcc8e51c2ce83d514d59bb93e221a1156e48d5232d555cae.jpg)
 
 Forlorn Pseudamma | Art by [Winona Nelson](https://web.archive.org/web/20140221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Winona+Nelson%22])
 
@@ -114,7 +114,7 @@ And, yes, there's a story that talks a bit about the pseudamma as well: Jennifer
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

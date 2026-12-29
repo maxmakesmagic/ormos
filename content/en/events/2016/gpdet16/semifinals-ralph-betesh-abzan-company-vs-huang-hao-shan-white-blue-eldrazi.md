@@ -58,7 +58,7 @@ That meant that the Philadelphia native, who had arrived on his Abzan company de
 
 That could come to an end in the semis. His opponent, Huang Hao-Shan, was piloting the ubiquitous White-Blue Eldrazi deck, and had quietly steamrolled his way through the tournament. While the other three players at the table were jovially celebrating their Top 4 appearances, Hao-Shan was carefully studying Betesh’s decklist, intent on finishing off the tournament.
 
-![](http://media.wizards.com/2016/events/gpdet16/SF---Huang.jpg)  
+![](https://i.ormos.uk/e4/1f/e41fce4f7d3590ceb61220c11c22a85b6d7cc970905f4333361da8150034871a.jpg)\
 *Huang Hao-Shan*
 
 **The Games**
@@ -75,7 +75,7 @@ After the exciting start it quickly turned into a game of trading big plays. [Ki
 
 Hao-Shan kept its foot on the pedal with [Oblivion Sower](https://web.archive.org/web/20160307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower) on the next turn, though it netted only a [Verdant Catacombs](https://web.archive.org/web/20160307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Catacombs) from Betesh. That was still enough to follow up with [Drowner of Hope](https://web.archive.org/web/20160307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope), all the while inching toward the mana to activate [Eye of Ugin](https://web.archive.org/web/20160307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) to seal up the game.
 
-![](http://media.wizards.com/2016/events/gpdet16/SF---Betesh.jpg)  
+![](https://i.ormos.uk/de/aa/deaa984767236699d18efef00b0a2fe84c799bcb5b65a3ac20115ee11f2fe774.jpg)\
 *Ralph Betesh*
 
 But he never got that chance. Betesh found [Chord of Calling](https://web.archive.org/web/20160307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) to fetch [Melira, Sylvok Outcast](https://web.archive.org/web/20160307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast) and activate his infinite life combo with Melira, [Kitchen Finks](https://web.archive.org/web/20160307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and [Viscera Seer](https://web.archive.org/web/20160307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer). That also allowed him to scry [Murderous Redcap](https://web.archive.org/web/20160307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) to the top of his deck and repeat the combo — with direct damage this time — to even up the match at one game apiece.

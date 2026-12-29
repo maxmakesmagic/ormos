@@ -73,7 +73,7 @@ Let's start with the Planeswalker Decks. We'll be revealing the unique cards fou
 
 And here are the two packages:
 
-![](http://media.wizards.com/2017/images/daily/ED2YTzoNpa.png)
+![](https://i.ormos.uk/3f/1d/3f1d972264e64c86545c1f60a5d81163171b11188521ad3c687969db98c77d8d.png)
 
 And here are those two cards on their own!
 
@@ -101,6 +101,6 @@ If you make it to the Top 8 of your Game Day, you could receive this, um, adorab
 
 And if you somehow win the whole darn thing? Boom—here's a playmat only for your troubles.
 
-![](http://media.wizards.com/2017/images/daily/qgxCUm9cYE.png)
+![](https://i.ormos.uk/61/84/61840545715ea8573d36cbe1a5ecccd676d113cdc5fe46cddc8e4745d92c158d.png)
 
 That's all for today! Be sure to check with your [local game store](https://web.archive.org/web/20170617000000/http://locator.wizards.com/) to check on availability for these promos and times the events are scheduled!

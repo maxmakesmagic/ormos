@@ -74,7 +74,7 @@ Makihito Mihara needed all five games to snag victory, but he was finally able t
 
 "Before we begin, I just want to say that I have a great amount of respect for you as a player, and no matter who wins, I will be happy," Zatlkaj offered, showing his reverence for Mihara's tremendous accomplishments.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_mihara_zatlkaj.jpg)  
+![](https://i.ormos.uk/5b/1f/5b1f6789093d7369540d88f960d4d3d1b4ac8a7e73eee0f8cf65f7dfa82b029f.jpg)\
 *Makihito Mihara bested Matej Zatlkaj in the fifth game, after both players traded blows in the form of great top-decks in the fourth and fifth games.* 
 
  
@@ -89,7 +89,7 @@ While mana flood defined the first game, mana screw would decide another. Zatlka
 
 Instead, he was forced to stay on only four lands and try and make do. [Azorius Charm](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) and [Devour Flesh](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh) combined to offer the hope of Jace surviving the turn. but Mihara had [Dispel](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) to stop the [Devour Flesh](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh), keeping his [Sin Collector](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) alive and attacking Jace. The next turns continued their downward trend, as Zatlkaj continued to be mana deprived. Mihara slowly pulled away, eventually putting Zatlkaj away.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_zatlkaj.jpg)  
+![](https://i.ormos.uk/e0/22/e022758cfc4368403a588b08d1da2d5a2c18720c5e11c62cd83bbcd4dffe31bc.jpg)\
 *Zatlkaj tried to stay ahead in the first few games, but his deck refused to cough up the right ratio of lands and spells.* 
 
  
@@ -100,7 +100,7 @@ The decks weren't always cruel. In Game 3, Zatlkaj found himself in a stall with
 
 "Hah, okay," was all Mihara could say as he watched Zatlkaj fill his hand up. It was the turning point in the game, giving Zatlkaj the [Ætherling](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) that he dropped onto the table two turns later, wininng him the game in short order.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_mihara.jpg)  
+![](https://i.ormos.uk/75/c3/75c3abb438d1b070a1193ecfb120050e59c4467a8cab569e9aab4c6e5f0f40e6.jpg)\
 *Mihara dropped a game to a fortunate [Sphinx's Revelation](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) draw in the fourth game from his opponent, but he returned the favor in the fifth game.* 
 
  

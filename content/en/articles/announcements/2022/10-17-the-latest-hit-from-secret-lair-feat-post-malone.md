@@ -72,11 +72,11 @@ Notable *Magic: The Gathering* enthusiast (and award-winning recording artist) P
 
 These two *Secret Lair x Post Malone* drops are available only for a limited time, so whether you're a Posty fan, *Magic* fan, or both [preorder them now before they're gone](https://web.archive.org/web/20221017000000/https://secretlair.wizards.com/#post-malone?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=october-superdrop-2022)!
 
-![Secret Lair x Post Malone banner](https://media.wizards.com/2022/images/daily/05jdaeoqt5k.jpg)
+![Secret Lair x Post Malone banner](https://i.ormos.uk/fe/f8/fef892d3cd922da4ca4f89ad191d54e2f406ea6194a8adb1e7f8072184985c44.jpg)
 
 # *Secret Lair x Post Malone: Backstage Pass*
 
-![Secret Lair x Post Malone: Backstage Pass product image](https://media.wizards.com/2022/images/daily/6m3gyyfnmzp.jpg)
+![Secret Lair x Post Malone: Backstage Pass product image](https://i.ormos.uk/bb/8f/bb8fed8d99aabdd1fd9411a9d1186e6edc97b371a037d6724d48852718e03645.jpg)
 
 ![K'rrik, Son of Yawgmoth as Post, Son of Rich](https://media.wizards.com/2022/images/daily/w0o890988yt.png)![Bolas's Citadel as Post's Citadel](https://media.wizards.com/2022/images/daily/wslm8bgz97y.png)
 
@@ -100,7 +100,7 @@ In *Secret Lair x Post Malone: Backstage Pass*, he joined us in the tandem drive
 
 # *Secret Lair x Post Malone: The Lands*
 
-![Secret Lair x Post Malone: The Lands product image](https://media.wizards.com/2022/images/daily/6gyekm7kp2g.jpg)
+![Secret Lair x Post Malone: The Lands product image](https://i.ormos.uk/c0/c4/c0c41327467eb263b4109c951be60fe98a61e9737197a26fa30c610c5cabf4c2.jpg)
 
 ![Retro frame Plains](https://media.wizards.com/2022/images/daily/a9skf22p3xv.png)![Retro frame Island](https://media.wizards.com/2022/images/daily/hg1a4g6wrre.png)![Retro frame Swamp](https://media.wizards.com/2022/images/daily/rn2enn9l1k6.png)
 

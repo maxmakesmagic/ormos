@@ -88,7 +88,7 @@ Mythic Packs for all Standard-legal sets will be available in the Store under th
 
 When browsing an event from the Play blade, you won't have to take the extra step of navigating to Home to get back to the events list in the Play blade—just click the back arrow and you're there!
 
-![Back arrow when browsing events in MTG Arena](https://media.wizards.com/2022/images/daily/n79g2y5aqmu.jpg)
+![Back arrow when browsing events in MTG Arena](https://i.ormos.uk/22/30/22303048078ba05aef1f2c5d92d3c53d8c7f00e7edf355717aff4d186178f400.jpg)
 
 ## Hotswapping Rebalanced Cards
 
@@ -102,13 +102,13 @@ The same swapping will happen when entering an Alchemy event with a Standard car
 
 To help prevent accidents when selecting Craft All and Delete buttons, we've restyled and rearranged these.
 
-![Redesigned and rearranged Craft All and Delete buttons](https://media.wizards.com/2022/images/daily/qq3dg9ht6sq.jpg)
+![Redesigned and rearranged Craft All and Delete buttons](https://i.ormos.uk/79/89/7989c139fac1e1d2ac1679ba14cdfd665f92a97e4976f2e3d37a8cb0f36201d3.jpg)
 
 ## Starter Deck Folder
 
 There will be two folders in the Decks scene beginning with the June 2 update: My Decks and Starter Decks.
 
-![My Decks and Starter Decks folders](https://media.wizards.com/2022/images/daily/ma43f99vdmp.jpg)
+![My Decks and Starter Decks folders](https://i.ormos.uk/2e/08/2e089c40eaeef44968252abf4d72b60af0278b246dd417f94baa4fbc8db189b4.jpg)
 
 The Starter Decks folder holds the decks you receive when you first start playing and for completing tasks like the Color Challenge. This folder will keep these starter decks separate from the decks you've created or modified (these are stored in the My Decks folder). The folder includes fifteen starter decks (multicolor decks will appear when they are earned during the Color Challenge). These can be played like any other deck in your collection.
 
@@ -121,7 +121,7 @@ The 30-card *Alchemy: New Capenna* set hits *MTG Arena* June 2, and beyond exten
 *   The distribution of rarities in *Alchemy: New Capenna* has changed with more uncommons and fewer rares.
 *   Alchemy cards get a fresh look to make the "A" for Alchemy visually distinct from the *MTG Arena* "A" logo.
 
-    ![New Alchemy logo on the front of an Alchemy pack](https://media.wizards.com/2022/images/daily/28bm62zwrew.jpg)
+    ![New Alchemy logo on the front of an Alchemy pack](https://i.ormos.uk/80/6d/806dde30fa39ffffed40c3818345c487c87afe40782252042da3df73ddbd8c1c.jpg)
 
 *   There will be two Alchemy events that accompany the release!
 
@@ -160,9 +160,9 @@ The format is Alchemy Singleton with Best-of-One matches, and each player starts
 
 You can add these golden age card styles to your collection for playing:
 
-![Spara's Adjudicators card style](https://media.wizards.com/2022/images/daily/qfz7ma92hry.png)![Disciplined Duelist card style](https://media.wizards.com/2022/images/daily/dycxnc6a3f4.png)![Lagrella, the Magpie card style](https://media.wizards.com/2022/images/daily/c4tm57qrcdy.png)
+![Spara's Adjudicators card style](https://i.ormos.uk/00/49/0049eb2b725e6f9f5feabbbdf88a9157dbf9161d68731e35a409e02927399644.png)![Disciplined Duelist card style](https://i.ormos.uk/cb/72/cb72d5865fd3546b2a7ffc29c296fd60ccd24275218d841b52b2f4a7871f02ae.png)![Lagrella, the Magpie card style](https://i.ormos.uk/ad/7c/ad7cfb63b474f1587bcc4b28d2aae805e1504b48923a2dbc2d5674c3bf54dfb6.png)
 
-![Endless Detour card style](https://media.wizards.com/2022/images/daily/2p3sdzcdxp8.png)![Brokers Ascendancy card style](https://media.wizards.com/2022/images/daily/34ehwpy6mru.png)
+![Endless Detour card style](https://i.ormos.uk/48/82/4882c005908f04a5dd491753b3e108146ac564f1cc3574833cbd628af8df76bb.png)![Brokers Ascendancy card style](https://i.ormos.uk/40/ff/40ffbbb1ebc76a1d147fb82e6457ad1abc29e53939a06279e20e7b0cfb51bf36.png)
 
 For these events only, as long as you participate in an event, you’ll be granted all golden age card styles for that event—even if you don’t make it to five wins! This is only for the Rise of the Five Families Festival events.
 
@@ -172,13 +172,13 @@ Find complete [details on the Rise of the Families Festival events page](https:/
 
 Simmering tensions between the families boil over into the final Festival event: [Turf Brawls](https://web.archive.org/web/20220525000000/https://magic.wizards.com/mtga-snc-turf-brawls)! May 27–June 2, compete in Best-of-One Brawl matches using preconstructed decks unique to each family and claim skyscraper showcase card styles!
 
-![Skybridge Towers card style](https://media.wizards.com/2022/images/daily/card_style_skybridge_towers.png)![Racer’s Ring card style](https://media.wizards.com/2022/images/daily/card_style_racers_ring.png)![Jetmir’s Garden card style](https://media.wizards.com/2022/images/daily/card_style_jetmirs_garden.png)
+![Skybridge Towers card style](https://i.ormos.uk/e6/01/e6010ebfc72df34adec27b900c4c4b6b281090d14fd75c9c06684af4ac11e164.png)![Racer’s Ring card style](https://i.ormos.uk/b0/d3/b0d3bad4fc8f6c6683f0a83fa2d26e98f9f357e593977bcc2204689f40790c4e.png)![Jetmir’s Garden card style](https://i.ormos.uk/90/1c/901cf73e122400c6378f811a19100b879fddc87075a2306357f4400f594c5707.png)
 
-![Botanical Plaza card style](https://media.wizards.com/2022/images/daily/card_style_botanical_plaza.png)![Ziatora’s Proving Ground card style](https://media.wizards.com/2022/images/daily/card_style_ziatoras_proving_ground.png)![Xander’s Lounge card style](https://media.wizards.com/2022/images/daily/card_style_xanders_lounge.png)
+![Botanical Plaza card style](https://i.ormos.uk/ac/85/ac85b5ea018e9afff0fa58355324ce0a43b0d514a8200ae87128230950f05048.png)![Ziatora’s Proving Ground card style](https://i.ormos.uk/23/de/23deb74be89ac15c266f67481cec1493de0f1f564c2dce8897f379f63f839de0.png)![Xander’s Lounge card style](https://i.ormos.uk/bf/e2/bfe23c3e9e92f47c202c572851f3d5087c3d8d67dba5c98a6f4e115ff20aa4f8.png)
 
-![Tramway Station card style](https://media.wizards.com/2022/images/daily/card_style_tramway_station.png)![Rafine’s Tower card style](https://media.wizards.com/2022/images/daily/card_style_raffines_tower.png)
+![Tramway Station card style](https://i.ormos.uk/64/a0/64a05e897cbc242e132583acff06c61d2cce081204099537e85181130e41d2d1.png)![Rafine’s Tower card style](https://i.ormos.uk/8f/57/8f57d2300666e5c2141d0e5257faa5ebdf95aa23737141907537854dc7f665e7.png)
 
-![Waterfront District card style](https://media.wizards.com/2022/images/daily/card_style_waterfront_district.png)![Spara’s Headquarters card style](https://media.wizards.com/2022/images/daily/card_style_sparas_headquarters.png)
+![Waterfront District card style](https://i.ormos.uk/9b/53/9b53340d91487b3ffb5328f2ddf9fffcede0f7a3057e724308d1d66ab8037334.png)![Spara’s Headquarters card style](https://i.ormos.uk/5a/75/5a75c7e60ea97f7bd17c8e208b9141d6641473e210cdb55a2c829780403680db.png)
 
 Check out [the Turf Brawls event page](https://web.archive.org/web/20220525000000/https://magic.wizards.com/mtga-snc-turf-brawls) for complete details!
 

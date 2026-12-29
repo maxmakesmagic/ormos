@@ -71,7 +71,7 @@ render_recovery: []
 
 Two players meet in Round 1 of a *Magic* tournament and are sent on different trajectories. The one who wins sets up residence at the top tables, faces the metagame they expected, and cruises into a Top 8 finish. Meanwhile, the loser plays against some rogue deck in Round 2 and takes an incomprehensible loss; followed by staying in the tournament one round too long—just to get the bad taste out his or her mouth—and mulligans into oblivion one game and keeps a sketchy hand in Game 2 before dropping. Of course that is followed by waiting all afternoon for one or more car-mates who are still in contention for pack prizes.
 
-![](http://media.wizards.com/2015/images/daily/player20150501_MikeFlores.jpg)
+![](https://i.ormos.uk/bf/c2/bfc29e0d1b02fc71f850abaa4830a3fbf2fb2576f8ecdf1359de4e06aa7b0ecd.jpg)
 
 *Mike Flores*
 
@@ -83,7 +83,7 @@ That was not the story of Round 1 at the Regional Pro Tour Qualifier in Utah thi
 
 Padilla has been playing the game for two decades, after his sports card hobby lead to a [Craw Wurm](https://web.archive.org/web/20150501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm) obsession—he recently had [Craw Wurm](https://web.archive.org/web/20150501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm) atop his Top 8 *Magic* cards list. It eventually lead in to the competitive *Magic* scene in Utah, courtesy of the Muranaka brothers: Aaron and Robert. Over the next two decades, *Magic* would be the backdrop for most of his lasting memories—both the joyous and the sad.
 
-![](http://media.wizards.com/2015/images/daily/player20150501_TravisPadilla.jpg)
+![](https://i.ormos.uk/1b/f2/1bf27236cad6882cd7b2c70cca2bcd22f3e8d726d8f38e6b45f0181e48b2573b.jpg)
 
 *Travis Padilla*
 
@@ -109,7 +109,7 @@ It was time to start thinking about what to play on the RPTQ weekend and Padilla
 
 One of the interesting aspects of the RPTQ weekend was players from more densely populated areas expecting larger turnouts for their local qualifiers traveling to events expected to have lower turnouts. With such a tightly knit community in Utah I wondered what the reaction was to outsiders like Flores and Chris Pikula coming to "steal" their invites.
 
-![](http://media.wizards.com/2015/images/daily/player20150501_ChrisPikula.jpg)
+![](https://i.ormos.uk/2a/c3/2ac380bd641ba61d642e28cc0134bc29835946f4d10b04a754b557d292c51479.jpg)
 
 *Chris Pikula, [Meddling Mage](https://web.archive.org/web/20150501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=26591)*
 
@@ -145,7 +145,7 @@ It is hard to budge a Pro Tour Champion off of the title of Player of the Month,
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/player20150501_ShotaYasooka.jpg)
+![](https://i.ormos.uk/95/80/95802a419e7690f1b7f82dd9c2d1bda87cbd0d850414f1de33aecbcb78975e16.jpg)
 
 *Martin Dang — Pro Tour Dragons of Tarkir Champion*
 
@@ -153,7 +153,7 @@ Martin Dang was nominated for Player of the Month in March after his win at Gran
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/player20150501_MartinDang.jpg)
+![](https://i.ormos.uk/e7/08/e7082c7cca272f72fca4190514ea2864a4b40f8c854579046c8717058b1eafcd.jpg)
 
 *Shota Yasooka*
 
@@ -161,7 +161,7 @@ Shota Yasooka was Dang's opponent in the finals, and the former Player of the Ye
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/player20150501_YuutaTakahashi.jpg)
+![](https://i.ormos.uk/d3/39/d339b82de32d470090660a80fb1640413938d31ce2e909b68c60b4b41866b0be.jpg)
 
 Yuuta Takahashi — Grand Prix Kyoto Champion
 
@@ -169,7 +169,7 @@ Yasooka got knocked out in the Top 8 of the Legacy Grand Prix, but Yuuta Takahas
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/player20150501_AlexanderHayne.jpg)
+![](https://i.ormos.uk/46/9d/469da2932cb4c74c993e1ca56b198f3802402e23473c5145fe381654e246ba75.jpg)
 
 *Alexander Hayne — Grand Prix Kraków Champion*
 

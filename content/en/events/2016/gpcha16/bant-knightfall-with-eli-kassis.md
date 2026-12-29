@@ -79,7 +79,7 @@ Kassis described the deck as very situational. Good match-ups include any deck t
 
 Match-ups like Tron depend heavily on Bant Knightfall's opening hand and whether or not it contains the deck's namesake card.
 
-![](http://media.wizards.com/2016/events/gpcha16/Eli-Kassis.jpg)
+![](https://i.ormos.uk/26/19/26197736dfe75e7dca4efbc1ae893fd8fb26f1a5d2bb55f00f56dee639349ca2.jpg)
 
 “You'll find everybody has a fair shot against you, but you feel like a slight favorite against most of the field,” Kassis said.
 

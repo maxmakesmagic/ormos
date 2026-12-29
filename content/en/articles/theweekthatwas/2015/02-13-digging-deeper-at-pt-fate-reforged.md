@@ -697,6 +697,6 @@ It seems only fitting that in a column where we look a little deeper in the stan
 
 Sperling followed it up with a Top 16 finish at Grand Prix Omaha (where, it should be noted, Pascal Maynard continued his incredible run at recent Grand Prix with his Top 8 finish) before closing out the month with another 2nd place finish at GP San Jose. That same weekend, Maynard would win Grand Prix Mexico City while Sperling's team would lose to Cheon's in the finals of San Jose. It was a close race with abundant pleas for Maynard and a chorus of #Pauls for Cheon. It was literally too close to call and I was trying to figure out how to adjudicate when the deciding vote—for me—came in over Twitter from Paul Cheon.
 
-![](http://media.wizards.com/2015/images/daily/CheonSpeaks.jpg)
+![](https://i.ormos.uk/ad/1d/ad1d1750ac3d42e461cb4b4d28438a94c4a8c6713ee8dbfda02e11e621bb08f1.jpg)
 
 Congratulations to Matt Sperling, the January Player of the Month...although something tells me we have not heard the last of Pascal Maynard or Paul Cheon, who both seemed poised for great years.

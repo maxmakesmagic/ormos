@@ -67,7 +67,7 @@ These two are very familiar with one another. In fact, they've worked together f
 
 The two chatted and joked as the feature match area was being prepped for the round.
 
-![](http://media.wizards.com/2016/events/ptogw/r5_efro_lsv.jpg)  
+![](https://i.ormos.uk/9f/17/9f17d3f8ce0baeb004e07424431510c1bcb219f5f41486439ece8e92f831cf93.jpg)\
 *Two friends, Hall of Famers, and titans of the game square off in Round 5.*
 
 "Maybe we should just have them cancel this round so we can find different opponents," Froehlich suggested.
@@ -80,7 +80,7 @@ Neither player liked their opening hand. Six cards were good enough for Froehlic
 
 With smaller hands and less options at their disposal, both players developed slowly. Froehlich's [Courser of Kruphix](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) was the first play of the game, and Scott-Vargas used [Dismember](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) to kill it on his following upkeep to get a peek at the top card of Froehlich's library, an interesting trick that provided a bit of extra information. Froehlich developed with a few mana creatures to ramp into a [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) that then traded with another [Dismember](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) from Scott-Vargas. [Reality Smasher](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) from Scott-Vargas came smashing through on the following turn.
 
-![](http://media.wizards.com/2016/events/ptogw/r5_lsv.jpg)  
+![](https://i.ormos.uk/81/a1/81a1e67b97dcb6549a13ca61ad1c7f758012ef4f2684328a1ffa842eb5fcf210.jpg)\
 *Luis Scott-Vargas is known for his acronym of LSV, or Luck, Skill, Victory. Luck, Smasher, Victory may be a better choice this weekend for him.*
 
 Froehlich had [Restoration Angel](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), but his life total was under serious pressure and he'd need to find an answer to Scott Vargas's smashing in his next few draw steps. [Horizon Canopy](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Canopy) helped him dig a bit deeper. He found [Chord of Calling](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) and used it to find [Eternal Witness](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness), which picked up the fallen [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker).
@@ -89,7 +89,7 @@ On the following turn, Froehlich cast Kiki-Jiki Mirror Breaker and tapped it tar
 
 Scott-Vargas had a better hand for the second game, and Froehlich went searching for a better six.
 
-![](http://media.wizards.com/2016/events/ptogw/r5_efro.jpg)  
+![](https://i.ormos.uk/4f/da/4fdaa32af0468071c43bb2359d00ad33b94b9ee51f81fb1e9dfe780ea051de6c.jpg)\
 *Eric Froehlich concocted a Kiki-Chord deck for the Modern portion of this Pro Tour.*
 
 Scott-Vargas led things off with [Eye of Ugin](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin), and a [Wastes](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wastes) on the following turn let him play [Matter Reshaper](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper), which was quickly followed up with [Thought-Knot Seer](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer).

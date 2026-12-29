@@ -130,7 +130,7 @@ render_recovery:
 ---
 I received a lot of positive feedback for [my column on Standard infect](/en/articles/buildingonabudget/2011/05-11-all-in-fect-redux) with *New Phyrexia* last week. This week, I'd like to discuss another overlooked card from *New Phyrexia*. Fresh Meat is card that got a bit of attention when it was originally revealed, but the hype seems to have died down.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab143_fresh.jpg) 
+![](https://i.ormos.uk/b1/f2/b1f268c29ca5865be37854168bdd58efb5d97100c6a97e3e8ef377757f67517f.jpg)
 
   
 
@@ -140,7 +140,7 @@ This week, I'd like to build a deck that gets maximum value out of the *New Phyr
 
 That wasn't quite what I was looking for, though. I can't build a deck around a sideboard card, and it doesn't even seem like a good sideboard card in modern beatdown decks. Leaving four mana open is a difficult task, and most decks that would have Day of Judgment are also packing Spell Pierces and Mana Leaks.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab143_eldraziIntoSpawn.jpg) 
+![](https://i.ormos.uk/5b/8d/5b8d927a63101521f9a1e660a638171263c70a56c6a33d4f41575549123e4419.jpg)
 
   
 
@@ -168,7 +168,7 @@ I want the deck to play a lot of creatures that accelerate my mana, allowing me 
 
 Llanowar Elves, Birds of Paradise, and Arbor Elf all seem like pretty obvious inclusions. One-mana accelerators are an excellent way to assure that the majority of our hand is on the table on the earliest turns of the game. Birds of Paradise used to be difficult to trade for, but it has been reprinted enough times that there seem to be plenty around these days. Birds are also a nice card to have in your **Magic** collection. I still own a playset of *Fourth Edition* Birds of Paradise that I acquired when I was in junior high. I don't think I've gone a single year without sleeving them up at some point.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab143_3Cards1.jpg) 
+![](https://i.ormos.uk/37/3c/373c176604133829181e6b6aed866a39e4ee600f360dab5788f0031195e564d1.jpg)
 
   
 
@@ -248,10 +248,10 @@ The list looks really solid. I want a sideboard plan that lets me board out my B
 
 I played a few matches with the deck to see how it performed against some of the most popular decks in Standard.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab143_match1Header.jpg) 
+![](https://i.ormos.uk/39/78/39785531c20e263d9b49a41a1cfd7d2641709fe7d00f3dd17c6ce9fc3a584160.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab143_jace.jpg)
+ ![](https://i.ormos.uk/be/50/be5091f3a9e8acf600408f641ccc38aabde04df120fd610206a6ff4c19ca3b95.jpg)
 
 I lost the roll and kept Forest, Tectonic Edge, Llanowar Elves, 2 Awakening Zone, Birds of Paradise, and Beastmaster Ascension. My opponent played a Darkslick Shores and cast Inquisition of Kozilek. I was forced to discard the Beastmaster Ascension. I drew a Fresh Meat, played my Forest, cast Llanowar Elves, and passed the turn. My opponent cast a Go for the Throat targeting my Elf and passed the turn back to me. I drew a Forest, played my Tectonic Edge, cast Birds of Paradise, and passed the turn. My opponent played a third land and passed. I drew a Llanowar Elves, cast it, played my land, cast Awakening Zone, and passed the turn. My opponent cast a Jace, the Mind Sculptor, Brainstormed using Jace's 0-loyalty ability, and passed the turn back.
 
@@ -262,14 +262,14 @@ I made an Eldrazi Spawn token, drew a Fresh Meat, cast Awakening Zone, used Tect
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab143_deceiver.jpg)
+ ![](https://i.ormos.uk/5c/4b/5c4bd39efca7a9349f0b5a26dcfbaff5ec0f603bca5d3210128df160bb99c509.jpg)
 
 I kept 3 Forest, Arbor Elf, Beastmaster Ascension, Kozilek's Predator, and Brutalizer Exarch. My opponent played a Creeping Tar Pit and passed the turn. I drew a Tectonic Edge, played a Forest, cast Arbor Elf, and passed the turn. My opponent cast a Disfigure on the Arbor Elf and passed the turn. I drew a Nest Invader, played my Tectonic Edge, cast Nest Invader, and passed the turn. My opponent played a Blackcleave Cliffs and passed the turn. I drew an Arbor Elf, played my land, cast Beastmaster Ascension, and attacked for two quest counters and 2 damage. My opponent cast a Deceiver Exarch on my end step and tapped one of my lands, then untapped and cast a Splinter Twin on Deceiver Exarch. My opponent then made a billion hasty Deceiver Exarchs and attacked me for a billion damage, and we were off to Game 3.
 
 ![](https://i.ormos.uk/20/da/20da81bdbb56c4d4a8c87c5625ebf20d1ccb6e93edef5bb54849607b6178d3fc.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab143_tarPit.jpg)
+ ![](https://i.ormos.uk/d0/43/d0431c4dbf30434030bd71df7cc400ccfd648ab59045d5831380b491dd27c63e.jpg)
 
 I kept Forest, Tectonic Edge, Joraga Treespeaker, Nest Invader, Acidic Slime, Beastmaster Ascension, and Kozilek's Predator. I played my Forest, cast Joraga Treespeaker, and passed the turn. My opponent fetched up an Island and cast Preordain. I drew a Birds of Paradise, leveled my Joraga Treespeaker, cast Nest Invader, and passed the turn. My opponent cast another Preordain, played a Lavaclaw Reaches, and passed the turn. I drew a Forest, played it, cast Acidic Slime destroying my opponent's Lavaclaw Reaches, attacked for two, and passed the turn. My opponent played a Creeping Tar Pit and passed the turn. I drew a Forest, played it, cast Beastmaster Ascension, attacked with three creatures, put three counters on the Ascension, cast Birds of Paradise, and passed the turn. My opponent played a Darkslick Shores and passed the turn. I drew a Nature's Claim and attacked with my team, and my opponent shrugged and told me my deck was cool.
 
@@ -277,10 +277,10 @@ I kept Forest, Tectonic Edge, Joraga Treespeaker, Nest Invader, Acidic Slime, Be
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab143_match2Header.jpg) 
+![](https://i.ormos.uk/17/be/17bef497f4b6ea1b61ab9df578f92b4ab0989bd7c1364f171d943c269aafbf82.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab143_captivating.jpg)
+ ![](https://i.ormos.uk/5e/34/5e345e28eb1d8305b170b34c2cdb0b29ddd07b68d759340135e58190977b8661.jpg)
 
 I won the roll and kept Forest, Forest, Llanowar Elves, Arbor Elf, Kozilek's Predator, Fresh Meat, and Eldrazi Monument. I played the Forest, cast Arbor Elf, and passed the turn. My opponent cast a Pulse Tracker and passed the turn back. I drew a Nest Invader, played my land, cast Nest Invader, cast Llanowar Elves, and passed the turn. My opponent cast a Bloodghast and passed the turn. I drew a Tectonic Edge, played it, cast Eldrazi Monument, attacked for 3 in the air with my Nest Invader, and passed the turn. My opponent cast a Captivating Vampire and attacked with both creatures, and I blocked the Bloodghast and took 3. I sacrificed my Spawn token, drew a Forest, attacked with my team, played my land, cast Kozilek's Predator, and passed the turn. My opponent drew for the turn and conceded to the lethal damage I had on the board for the next turn.
 
@@ -289,7 +289,7 @@ I won the roll and kept Forest, Forest, Llanowar Elves, Arbor Elf, Kozilek's Pre
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab143_gatekeeper.jpg)
+ ![](https://i.ormos.uk/5f/08/5f08e3e3df374269a49557766bf6942cd72f954994030748d6ea7456d7cada5e.jpg)
 
 I kept 3 Forest, Nest Invader, Awakening Zone, Fresh Meat, and Kozilek's Predator. My opponent played a Lavaclaw Reaches and passed the turn. I drew a Beastmaster Ascension, played a land, and passed the turn. My opponent cast a Bloodghast and passed the turn. I drew Obstinate Baloth, played my land, cast Nest Invader, and passed the turn. My opponent cast an Arc Trail to deal with both parts of the Nest Invader, attacked for 2 with Bloodghast, and passed the turn. I drew a Tectonic Edge, cast Awakening Zone, and passed the turn. My opponent played a third land, cast Captivating Vampire, attacked for 3, and passed the turn. I drew Brutalizer Exarch, played my fourth land, cast Obstinate Baloth, and passed the turn. My opponent cast another Bloodghast and passed the turn back.
 

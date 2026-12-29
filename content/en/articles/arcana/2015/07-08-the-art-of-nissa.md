@@ -65,7 +65,7 @@ Nissa first appeared in the original *Zendikar* block. We've seen [some of her a
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_NissaRevane.jpg)
+![](https://i.ormos.uk/b1/de/b1deda9f041ae5e8c95d7ebb9b192453d120c1299e8de4fb9473fb44badc4ee6.jpg)
 
 [Nissa Revane](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane) | Art by [Jaime Jones](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jaime+Jones%22%5D)
 
@@ -73,7 +73,7 @@ When we first met Nissa, she was primarily concerned with her tribe on Zendikar.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_NissasExpedition.jpg)
+![](https://i.ormos.uk/63/f2/63f26e17df123cfc8d85a48b5acb3153d90de719bef28dc356a4c611aeb37834.jpg)
 
 [Nissa's Expedition](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Expedition) | Art by [Dan Scott](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dan+Scott%22%5D)
 
@@ -81,7 +81,7 @@ Since then, she has journeyed quite a bit.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_AnimistsAwakening.jpg)
+![](https://i.ormos.uk/e9/19/e91909e78a3050ee4cf41051a88af2ec2ca11fe64bc52707ab7a0ac8696864e5.jpg)
 
 [Animist's Awakening](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animist%27s+Awakening) | Art by [Chris Rahn](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D)
 
@@ -89,7 +89,7 @@ She went through Zendikar . . .
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_NissasPilgrimage.jpg)
+![](https://i.ormos.uk/6e/9e/6e9e876b076b14c4baf91d71300c017ab646dd2412ba07cf811978b6684f67f2.jpg)
 
 [Nissa's Pilgrimage](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage) | Art by [Matt Stewart](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Matt+Stewart%22%5D)
 
@@ -97,7 +97,7 @@ She went through Zendikar . . .
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_NissasRevelation.jpg)
+![](https://i.ormos.uk/8a/6c/8a6c904fe8ffc78e5984846ce4f79b47eeb16fc812ff3ded6432b74c3b2d3229.jpg)
 
 [Nissa's Revelation](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Revelation) | Art by [Izzy](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Izzy%22%5D)
 

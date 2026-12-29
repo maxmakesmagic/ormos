@@ -134,7 +134,7 @@ Looking beyond even this weekend...
 
 We're less than three weeks away from the start of the [2014 World Championship](https://web.archive.org/web/20141112000000/http://magic.wizards.com/en/content/world-championship-event-types-events), which begins an epic week with five days of coverage featuring the best *Magic* that you can watch all year.
 
-![](http://media.wizards.com/2014/images/daily/graphic-MTG-WorldsWeek.jpg)
+![](https://i.ormos.uk/86/08/8608783119d511a65b419fb8355227c92720cacadedae5fa78744503257ea6fb.jpg)
 
 Coverage of the World Championship takes place on December 2, 3, and 7. The World *Magic* Cup coverage takes place on December 5, 6, and concludes alongside the World Championship on December 7.
 

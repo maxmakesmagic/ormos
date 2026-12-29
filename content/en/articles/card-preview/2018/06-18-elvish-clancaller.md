@@ -121,7 +121,7 @@ We have Marwyn and Rishkar, who both like to generate mana in their own way.
 
 Getting 4GG for an Elf is pretty darn easy:
 
-![Summoning Elvish Clancaller](https://media.wizards.com/2018/images/daily/CP20180618_Combo_Elf.png)
+![Summoning Elvish Clancaller](https://i.ormos.uk/3f/24/3f24151b0e2082d818b522a30f11c31feb7c8a8ff8604816c67088f45570118b.png)
 
 Elvish Clancaller and Marwyn are clearly part of one happy family. Each Elf you find with the Clancaller ups Marwyn's power and toughness by 2 and doesn't need to be drawn. The Clancallers tap to activate their ability, but the trick with Marwyn and the Clancallers will be the use of frighteningly effective untap effects:
 

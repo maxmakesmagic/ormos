@@ -64,7 +64,7 @@ Even Tom Ross, the creator of the White-Blue deck, thought that it was poorly po
 
 In the first game, Scullin's job was to keep his life total high, and the big guys off the board. He took out [Favored Hoplite](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) and a [Battlewise Hoplite](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite), and kept himself at 17 for a good long while.
 
-![](http://media.wizards.com/2014/events/gpsna14/Finals%20-%20Swift.jpg)
+![](https://i.ormos.uk/b7/0f/b70f800e975717f8d8a8dcaa3f6c0ebc1cf98adfc970f62e07fd2f7f33b63cfc.jpg)
 
 *Orry Swift*
 
@@ -90,7 +90,7 @@ Scullin gained a lot of life while dealing the final points of damage to Swift t
 
 In the second game Swift admitted that he was keeping an extremely greedy hand. And woah-lordy was it greedy. The hand was [Lightning Strike](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), [Lightning Strike](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), [Lightning Strike](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), [Temple of Triumph](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Triumph), [Hordeling Outburst](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst), [Crackling Doom](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom), and [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker).
 
-![](http://media.wizards.com/2014/events/gpsna14/Finals%20-%20Scullin.jpg)
+![](https://i.ormos.uk/dc/b3/dcb3ee47b90f330257bb0524175e893b4285796e4bd95f398a8aaa8586b92d70.jpg)
 
 *Ryan Scullin*
 
@@ -108,7 +108,7 @@ Swift, who now had only a 1/2 Heliod's Pilgrim, attacked with it, paused and sai
 
 Swift, who was now out of cards, was taking refuge in the fact that his 1/2 Heliod's Pilgrim was at least larger than the 1/1 Goblin tokens Scullin made from [Hordeling Outburst](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst). Take pleasure in the small things.
 
-![](http://media.wizards.com/2014/events/gpsna14/Finals%20-%20Swift%20and%20Scullen.jpg)
+![](https://i.ormos.uk/33/ea/33ea914309e9de19ef3a83bc4de7db62a76c49aaf1593e22aa4493492aff9a95.jpg)
 
  
 

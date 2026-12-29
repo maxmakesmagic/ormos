@@ -70,7 +70,7 @@ Morales ramped into a [Rhox Maulers](https://web.archive.org/web/20150829000000/
 
 **Edel 0 - Morales 1**
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_r4fm-article.jpg)  
+![](https://i.ormos.uk/de/0d/de0d64c653cd84db1c745cb789853ebcf08fbc2be6cce138d64bd50f4ab102d4.jpg)\
 *Willy Edel’s Boros deck and Nicolas Morales’ Golgari deck face of during Round 4 of GP Santiago*
 
 **Game 2**

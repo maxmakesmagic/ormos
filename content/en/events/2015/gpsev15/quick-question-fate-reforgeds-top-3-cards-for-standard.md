@@ -56,22 +56,22 @@ render_recovery: []
 
 We found a couple of well-known players and asked them to name the top three cards from *Fate Reforged* with regards to Standard. Here's what they had to say... 
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-juza.jpg)  
+![](https://i.ormos.uk/10/27/1027d6adf534e327b67b4ba8a002384767a16ad3435200e2ae65dc4425a1fbe0.jpg)\
 **Martin Jůza:** [Valorous Stance](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) because Abzan was so dominant before. Also [Wild Slash](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash). It's really nice to have these cheap interactive cards that fuel stuff like [Treasure Cruise](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) or [Monastery Mentor](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) or what have you. But my favorite is [Outpost Siege](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege), definitely one of the sleeper cards of the set. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-anteri.jpg)  
+![](https://i.ormos.uk/f5/8e/f58ecf5eaa46eef5004fed44131dbccd86c70fddfeeecac6197707a2c93e199d.jpg)\
 **Fabrizio Anteri:** Definitely [Ugin, the Spirit Dragon](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon). Also [Shaman of the Great Hunt](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Great+Hunt) and [Outpost Siege](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege). 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-lemoine.jpg)  
+![](https://i.ormos.uk/24/60/246081b113e0b7c18d4444db4a607e15a2c701350ff3fbdaf87140a8b1230e35.jpg)\
 **Vincent Lemoine:** [Tasigur, the Golden Fang](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) is number one for sure. Such a good and cool card. Then there's [Valorous Stance](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) and [Ugin, the Spirit Dragon](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon). 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-hatto.jpg)  
+![](https://i.ormos.uk/9b/77/9b77b0527786dc880da8a558e6231a29dab51f18441cb46b1ba009862f238289.jpg)\
 **Steve Hatto:** Definitely [Wild Slash](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash). Definitely not Ugin. I'd also pick [Tasigur, the Golden Fang](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) and [Shaman of the Great Hunt](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Great+Hunt). 
 
 * * *

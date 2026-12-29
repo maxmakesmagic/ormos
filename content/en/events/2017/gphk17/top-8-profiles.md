@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The Top 8 of Grand Prix Hong Kong was represented by players from six different countries, including two players from Hong Kong, two players from Japan, and one of each from Canada, Australia, Singapore, and Vietnam. Let's get to know everyone from this truly multi-national Top 8!
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_T8_Group.jpg)  
+![](https://i.ormos.uk/b0/f2/b0f256d16403bf66f743e44b508909ff7999bd1e0f45b62b771ff0e5706f970a.jpg)\
 *Congratulations to the Top 8 of Grand Prix Hong Kong 2017!*
 
 * * *

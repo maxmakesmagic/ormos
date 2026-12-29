@@ -77,7 +77,7 @@ God-Pharaoh Gift decks have littered the Standard scene ever since *Hour of Deva
 
 How about Blue-Black? Toshiya Kanegawa wanted to try something new.
 
-![](http://media.wizards.com/2017/events/gpsha17/Day2_ToshiyaKanegawa.jpg)  
+![](https://i.ormos.uk/73/09/730940b26866fc5c32ec0992d977d75a401622ce8ba7129083a41566a185fc30.jpg)\
 *Toshiya Kanegawa*
 
 Not only does he has four Grand Prix Top 8s, he also attended the 2014 World *Magic* Cup as a member of Team Japan. Within the local community, he was also a very popular streamer who was not afraid to share his wisdom.
@@ -107,7 +107,7 @@ Kanegawa explained that it might not always be possible to attack through agains
 
 By the way, he also considered [Spell Swindle](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Swindle) but the mana cost was more prohibitive in the current metagame. He went for solid options such as [Duress](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), [Fatal Push](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push), [Hostage Taker](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostage+Taker), [Contraband Kingpin](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contraband+Kingpin), and [The Scarab God](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God), resulting in an all-rounded deck which he felt had the tools to beat the field!
 
-![](http://media.wizards.com/2017/events/gpsha17/Day2_ToshiyaKanegawa2.jpg)
+![](https://i.ormos.uk/bf/02/bf029fc959200174b87d598bfff186d1291c0998f51e624e81f25490c88a3457.jpg)
 
 <section class="archive-deck" data-deck id="toshiya_kanegawas_blue-black_marionette">
 <h2>Toshiya Kanegawa's Blue-Black Marionette</h2>
@@ -183,22 +183,22 @@ By the way, he also considered [Spell Swindle](https://web.archive.org/web/20171
 
 As the best competitors rose to the top, as did the number of heavyweight matchups increase. There were numerous big-name players paired against one another, all trying to battle their way to the top.
 
-![](http://media.wizards.com/2017/events/gpsha17/Day2_ChewYam.jpg)  
+![](https://i.ormos.uk/39/7e/397ea308ab9a1a760f3de8adf745f2bafe732a2e0a154d2f012336f7ac658f7d.jpg)\
 *(8) Kelvin Chew versus Yam Wing Chun*
 
 As early as Round 10 - which was the first round of Day 2 - fellow MTG Mint Card team members (8) Kelvin Chew and Yam Wing Chun were paired against each other. Chew opted to go with the perceived best deck of the format, Temur Energy, while Yam naturally showed up with Ramunap Red, a deck he played to a Top 4 finish at Pro Tour *Hour of Devastation* and also a Top 16 finish at Pro Tour *Ixalan*.
 
-![](http://media.wizards.com/2017/events/gpsha17/Day2_WatanabeMorifuji.jpg)  
+![](https://i.ormos.uk/1c/eb/1ceb47b422b11f7519cf718a43df64af232e3a91e6366d896ac0efdc65e2718b.jpg)\
 *(12) Yuuya Watanabe versus Takuma Morifuji*
 
 Then, in Round 13, Takuma Morofuji drew (12) Yuuya Watanabe at table one. As the lone 12-0 remaining, Morofuji decided to further his lead by attempting to take down the strongest threat in his way. Despite putting up his best efforts, Watanabe lost and Morofuji was bumped up to 13-0.
 
-![](http://media.wizards.com/2017/events/gpsha17/Day2_SaitoWatanabe.jpg)  
+![](https://i.ormos.uk/6a/b3/6ab3797cfcafd35de46e962cef0f4ee43101b32591bd2274ee540efa2f18f1d0.jpg)\
 *Tomoharu Saito versus (12) Yuuya Watanabe*
 
 Then, Watanabe had yet another hurdle in his way in Round 14. In yet another win-and-in match, he was paired against Tomoharu Saito, who was running Ramunap Red as well. Not wanting to lose two in a row, he managed to take out Saito to advance to 12-2 and took an ID to make his 28th Top 8. Oh, by the way, Morofuji defeated former China National Champion Han Bing in Round 14 to go 14-0!
 
-![](http://media.wizards.com/2017/events/gpsha17/Day2_TakaoChewLiuYam.jpg)  
+![](https://i.ormos.uk/46/cd/46cdfed87fac4f7fba1c6c7d8a145b1df0e8249e2af18c26ef4a29e155c117eb.jpg)\
 *Background: (8) Kelvin Chew versus Liu Yuchen*  
 *Foreground: Shota Takao versus Yam Wing Chun*
 
@@ -218,12 +218,12 @@ While these were great cards in Kaladesh Limited, nobody had really expected the
 
 Naoya might not be famous internationally but he was well-known in Japan for winning The Finals 2011, an invitation-only tournament which attracted hundreds of players from all over the Land of the Rising Sun. After making Day 2 with his deck, he was happy to share it with us.
 
-![](http://media.wizards.com/2017/events/gpsha17/Day2_OkadaNaoya.jpg)  
+![](https://i.ormos.uk/62/52/625214ee8dd799df5f9398467d1a30f915ce5e7b8acadc4487a59b38e3787a37.jpg)\
 *Okada Naoya*
 
 "With 3 [Animation Module](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animation+Module)s and [Whirler Virtuoso](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso), that is infinite Thopter tokens. It does not happen often, but it could. Even if it is just two [Animation Module](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animation+Module)s, that is still a lot of energy and a lot of tokens which Temur Energy and Mono Red cannot handle," Naoya shared. [Animation Module](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animation+Module) also bounced [Maverick Thopterist](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maverick+Thopterist) - which can be recast cheaply - to generate even more tokens and energy. More importantly, he was able to use these resources to take advantage of the improvise mechanic fully. Aside from [Maverick Thopterist](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maverick+Thopterist), he also played with [Reverse Engineer](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverse+Engineer), [Metallic Rebuke](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Rebuke), and Battle of the Bridge.
 
-![](http://media.wizards.com/2017/events/gpsha17/Day2_OkadaNaoya2.jpg)
+![](https://i.ormos.uk/a8/19/a819a4fc2ef5e7929099acd403c79778fcae9c22138eda547d13049a98d69360.jpg)
 
 Opening with Inventor's Googles and [Aether Swooper](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Swooper), that created a 3/3 flying creature. Following up with [Whirler Virtuoso](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) or [Aethersphere Harvester](https://web.archive.org/web/20171112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester), that's a great offense and defense as early as turn three. Naoya said that the deck was capable of fast wins with the correct draw. If that was not possible, the deck still had a very strong late game. With a recursive engine, he could outgrind and win attrition wars if they arose.
 
@@ -309,7 +309,7 @@ Opening with Inventor's Googles and [Aether Swooper](https://web.archive.org/web
 
 # Morofuji's 15-0 Run
 
-![](http://media.wizards.com/2017/events/gpsha17/gpShanghai2017_Day1_TakumaMorofuji.jpg)  
+![](https://i.ormos.uk/34/79/34794663cb0ab5195dff3567ad5d677ae85a3614ab2458806514509e576e8273.jpg)\
 *Takuma Morofuji*
 
 Continuing the saga, Morofuji's perfect run with his trusty Ramunap Red deck was the talk of the town all weekend. After clinching his match in Round 14, he was paired against World *Magic* Cup 2012 Champion Tzu Ching Kuo.
@@ -326,5 +326,5 @@ As a grizzled veteran of nearly two decades, Song Huachao made his first Top 8. 
 
 As a *Magic* player of nearly twenty years, he professed that it was like a dream come true. It's been a few years since a Chinese player successfully protected the trophy from ending up on foreign hands and Song was glad to do it for his country!
 
-![](http://media.wizards.com/2017/events/gpsha17/gpShanghai2017_T8_TrophyShotTweet.jpg)  
+![](https://i.ormos.uk/65/02/65024acf9aa90e464d7f0c0a792c16abf845b45c073865415347f45e63144166.jpg)\
 *Congratulations to Song Huachao, the Grand Prix Shanghai 2017 Champion!*

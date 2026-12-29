@@ -112,7 +112,7 @@ The concentration of three sets into two has allowed us to focus our efforts and
 
 Another big change was how we were handling story. The goal was twofold. First, we wanted more continuity. We wanted a sense that the story was more ongoing and connected. To do that, we created a stable cast of characters (the Gatewatch) and have started interlinking the story of the blocks more closely together. Second, we wanted the story more integrated into the cards and the design. We needed the story to be part of the gameplay, to allow players to experience elements of the story as they played *Magic*. This was accomplished in numerous ways. From a design standpoint, we worked hard to make sure that what you, the player, were doing when you played with the set dovetailed into what the characters were doing in the story.
 
-![Zendikar Resurgent](http://media.wizards.com/2016/images/daily/cardart_OGW_Zendikar-Resurgent.jpg)
+![Zendikar Resurgent](https://i.ormos.uk/3d/dc/3ddc17a46014fb421368a12c9edf5354803c22b37f0382ceb8e877879408de20.jpg)
 
 [Zendikar Resurgent](https://web.archive.org/web/20161227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Resurgent) | Art by [Chris Rallis](https://web.archive.org/web/20161227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -156,7 +156,7 @@ The full-art lands started in the *Un*\- sets but made their way into expansion 
 
 We tried something new in *Battle for Zendikar* block with having older cards in new form show up at a rarity higher than mythic rare. The vast majority of you were quite excited by them.
 
-![Godless Shrine](http://media.wizards.com/2016/images/daily/cardart_EXP_Godless-Shrine.jpg)
+![Godless Shrine](https://i.ormos.uk/af/83/af83f97b2ae2130c624dad7a1429dfb5f92aca416244ff9dce9d95c1429f8454.jpg)
 
 [Godless Shrine](https://web.archive.org/web/20161227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) | Art by [Noah Bradley](https://web.archive.org/web/20161227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 
@@ -212,7 +212,7 @@ It is liberating, when you do something wrong, to then watch yourself do it righ
 
 *Shadows over Innistrad* got right another thing *Battle for Zendikar* got wrong. Original *Innistrad* block also took a sharp turn in its third set to allow a mechanical reset. But instead of making this block return to *Avacyn Restored*, we correctly made it a return to *Innistrad*. Players wanted to see monsters running amok, not righteous Angels cleaning up the world.
 
-![Conduit of Emrakul](http://media.wizards.com/2016/images/daily/cardart_EMN_Conduit-of-Emrakul.jpg)
+![Conduit of Emrakul](https://i.ormos.uk/c6/29/c629c26a803ab0cba3905074994a428aff33dc646207107a86112d1a59b33a25.jpg)
 
 [Conduit of Emrakul](https://web.archive.org/web/20161227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conduit+of+Emrakul) | Art by [Raymond Swanland](https://web.archive.org/web/20161227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 

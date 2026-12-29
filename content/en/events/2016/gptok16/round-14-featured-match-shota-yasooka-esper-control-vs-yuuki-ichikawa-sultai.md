@@ -55,7 +55,7 @@ render_recovery: []
 ---
 As the Swiss rounds approach its final throes, two of the best players at the top tables have clashed. On one side of the table was Hall of Famer, Shota Yasooka, and on the other, two-time Pro Tour Top 8 competitor Yuuki Ichikawa.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_R14Players.jpg)  
+![](https://i.ormos.uk/08/f8/08f83ad22e6a2f20dc28f38e6b763f2d8df3219b4f4ac62bf715c33c3bfa2a13.jpg)\
 *Shota Yasooka (left) and Yuuki Ichikawa (right)*
 
 We've previously featured Ichikawa's Sultai [Seasons Past](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seasons+Past) in a Deck Tech, and the fact that he was playing for the Top 8 is solid proof that his deck was working like a charm. However, to secure a spot, he would need to get past the "Control Master", and then win his next match as well.
@@ -68,7 +68,7 @@ Not that [Seasons Past](https://web.archive.org/web/20160508000000/https://gathe
 
 Ichikawa dropped a topdecked [Nissa, Vastwood Seer](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer), recovering from the mulligan he took. Yasooka could only bemoan his ill fate. Not only did his discard spell fail to work, he also failed to find his third land, or any Blue mana at all.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_R14Ichikawa.jpg)  
+![](https://i.ormos.uk/2a/a8/2aa8b5b4a73babbd3d37c6627ce260b76ed40b3887cb7950e0fcc209ec49dcc2.jpg)\
 *Yuuki Ichikawa assumes the role of the beatdown player.*
 
 Discarding [Painful Truths](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) was... painful, especially when Ichikawa pressed the advantage with [Jace, Vryn's Prodigy](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) which allowed him to filter through a couple of cards to solidify his lead. When Yasooka finally found his third land, he pointed [Ruinous Path](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) at [Sylvan Advocate](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) now that Ichikawa was approaching his sixth.
@@ -97,7 +97,7 @@ As a matter of fact, the first war started as quickly as both players reached th
 
 "Oh dear, oh dear, this is painful, that's three cards"
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_R14Yasooka.jpg)  
+![](https://i.ormos.uk/21/81/218110fc5ebee64a0a4aec240ce815284d3a11f7ea14ae05893dd91d803f009f.jpg)\
 *Shota Yasooka refills his hand.*
 
 The usually-silent Yasooka simply smiled and went ahead to draw three cards, but found little action. Using that window, Ichikawa resolved [Nissa, Vastwood Seer](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) which forced Yasooka to deal with it quickly before it could transform into a more problematic [Nissa, Sage Animist](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist).

@@ -80,7 +80,7 @@ The friendship was more than just having fun. Together they quietly grew in skil
 
 "That started everything," Cheon said. "After that success we thought 'Maybe we can do well at the PT.' We started going to Grand Prix and had success. We rattled off a bunch of Top 8s, but I never did well at the Pro Tour at first. It took a few years but I made it back on the Nationals team and won Team Worlds in 2008."
 
-![](http://media.wizards.com/2015/events/ptfrf/cheon_team_worlds.jpg)  
+![](https://i.ormos.uk/91/a5/91a56de60299e41dd5071bfba60110608dcd17bb99f7893d74459e145d4e3478.jpg)\
 *Cheon's skill quickly grew, leading to one of his top accomplishments: a win while on the United States National team at Team Worlds 2008.*
 
 "After I won that tournament, I took a job in the Caribbean." Cheon took a different path than his fellow rising star Scott-Vargas. Unlike the Hall of Famer, who spent next several years building a Hall of Fame-worthy career, Cheon focused on other things. "There's five years where I'm just not playing *Magic*. I basically didn't play competitive Magic," he said. His skill, however was still lurking: "I played one Grand Prix in between, Grand Prix Denver, and Top 8'd that one. I had a great Sealed pool but I didn't know the Limited format. I was like ‘Luis, how do I draft?' *Magic* was a smaller part of my life. I didn't even have the Internet for a year! I got married. I had a child."
@@ -93,7 +93,7 @@ It wasn't meant to be a serious name but they were still serious competitors to 
 
 They played together at Grand Prix Providence in 2013 and made it to seventh place, but it was in Portland where things turned. "Of course, Grand Prix Portland comes around. I am fortunate enough to be teamed with two of the best players on the planet and it qualified me for Pro Tour *Khans of Tarkir*," Cheon said. Despite his team's finish in both Providence and Portland, Cheon hadn't earned an invitation to Pro Tour *Fate Reforged*. The week before left just one option: earn enough Pro points for Silver. "I had to win Grand Prix San Jose last weekend to book a flight for this weekend. It wasn't a very likely thing but, again, my teammates carried me."
 
-![](http://media.wizards.com/2015/events/ptfrf/cheon_feature.jpg)  
+![](https://i.ormos.uk/7a/9b/7a9bb0de7791fdb5ca33e1946672afa50c13a3bb162a77370b25e046c7f24e05.jpg)\
 *Humble of his own skill at the game, Cheon was quick to thank his teammates for carrying him to the only way he could qualify for Pro Tour *Fate Reforged*.* 
 
 Part of what makes Cheon so affable is his quick humility and honesty. While he credits his team with carrying him, his performance under pressure counts as well. "It's kind a funny because leading up to the finals I didn't feel a lot of pressure," he said. "I knew we had a good team and I just took it one match at a time. I had to win the finals so what are the odds? I had felt a lot more comfortable playing more *Magic*. The whole thing of feeling like a liability to my team went away. But when I got to the finals I felt it. I was playing against Paul Rietzl, a Hall of Famer and one of the best players on the planet."

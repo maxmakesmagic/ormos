@@ -51,7 +51,7 @@ archive_source:
   sha256: 40b3ca83591583505e68140060f148b4ce34fd6e70820998b7c945d032754658
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/tcg/products/dgm/dgm_logo_en.jpg)  
+![](https://i.ormos.uk/ed/cb/edcb97ed63c15026c00329536aca799367bd3c6545140d5bbf82d3c4ee3b894e.jpg)
 
 **Prerelease Events**: April 27-28, 2013  
 **Release Date**: May 3, 2013  
@@ -60,7 +60,7 @@ render_recovery: []
 **Game Day**: May 25-26, 2013  
  **Pro Tour *Dragon's Maze***: May 17-19, 2013 
 
-![](http://media.wizards.com/images/magic/tcg/products/dgm/dgm_expsym.jpg)  
+![](https://i.ormos.uk/4e/8d/4e8d38ecaadd1125a7437cac5dd27263d10f4a38140ceff9528e4e22a733f6d2.jpg)
 
 Ten Guilds, One Destination!
 
@@ -81,9 +81,9 @@ Ten Guilds, One Destination!
 
 Illustration by [Eric Deschamps](https://web.archive.org/web/20130108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Eric%20Deschamps%22%5D)
 
-[![](http://media.wizards.com/images/magic/tcg/products/dgm/EN_DGM_InsideHeader_ProductInfo.jpg)](https://web.archive.org/web/20130108000000/http://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/dragonsmaze)
+[![](https://i.ormos.uk/82/13/8213232936fcee782b9d3068cb9de5a0d2b6d134a1b0442d6ec7f60e6c5f6db1.jpg)](https://web.archive.org/web/20130108000000/http://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/dragonsmaze)
 
-![](http://media.wizards.com/images/magic/tcg/products/dgm/dgm_expsym.jpg)  
+![](https://i.ormos.uk/4e/8d/4e8d38ecaadd1125a7437cac5dd27263d10f4a38140ceff9528e4e22a733f6d2.jpg)
 
 ### Set Information
 

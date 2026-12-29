@@ -106,7 +106,7 @@ Finally, speaking of meeting players' needs, we are currently finalizing the ina
 
 We've looked at the past and the present, so now let's discuss what the future holds for *Magic Online*. With our latest batch of infrastructure changes done, our technology goal for the rest of the year is to address outstanding issues and deliver more quality-of-life updates. So what does that mean?
 
-![](http://media.wizards.com/2016/mtgo/6-21-2016_art_1.jpg)
+![](https://i.ormos.uk/50/25/5025118aa3ccd5c2bbb024c95206e80b1b28f010e37447ab80125f50c54285c0.jpg)
 
 [Fork in the Road](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork+in+the+Road) | Art by [Jung Park](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Jung%20Park%22%5D)
 

@@ -86,7 +86,7 @@ The God-Pharaoh's return had occupied little thought for her. There was still so
 
 But still her heart quickened when the gate to paradise had opened. To know that *someday* was now, that eternity was *here*. She craned her neck, eager to witness divine bliss . . . but there was no bliss revealed behind those gates, only horror.
 
-![God-Pharaoh's Faithful](http://media.wizards.com/2017/images/daily/cardart_HOU_God-Pharaohs-Faithful.jpg)
+![God-Pharaoh's Faithful](https://i.ormos.uk/1c/69/1c69f4dced1acb6a85dd6f28c01cc5f13910003de0d4e6baf414d004efe18529.jpg)
 
 [God-Pharaoh's Faithful](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Faithful) | Art by [Bastien L. Deharme](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Bastien+L.+Deharme%22%5d)
 
@@ -108,7 +108,7 @@ The word thrummed in her heart. *Worthy*.
 
 Several angels in the sky, all of whom had overseen the chaos and violence without interference, suddenly threw their heads back and spread their arms and wings, their eyes ablaze with a sickly green glow as they shouted in unison, "The Eternals come!"
 
-![Angel of the God-Pharaoh](http://media.wizards.com/2017/images/daily/cardart_HOU_Angel-of-the-God-Pharaoh.jpg)
+![Angel of the God-Pharaoh](https://i.ormos.uk/5c/fc/5cfc20de7e3a862ffc197bb11cf6f02467edaff7e103ea48ce1a0955ef65dba6.jpg)
 
 [Angel of the God-Pharaoh](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+the+God-Pharaoh) | Art by [E.M. Gist](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22E.+M.+Gist%22%5d)
 
@@ -116,7 +116,7 @@ She was standing next to the entrance of the central mausoleum, the repository o
 
 A dread figure, tall as a god, cloaked in darkness and shaped in the likeness of a scarab beetle, came striding through the open gates. And behind him, in the wake of his implacable dark divinity, came an army.
 
-![Hour of Eternity](http://media.wizards.com/2017/images/daily/cardart_HOU_Hour-of-Eternity.jpg)
+![Hour of Eternity](https://i.ormos.uk/f3/8c/f38c23a5c36c5c62771c142abb69d71b4a2b9c9e1ba2da81ab7cc001b0e21e4c.jpg)
 
 [Hour of Eternity](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Eternity) | Art by [Tyler Jacobson](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -178,7 +178,7 @@ Asenue saw one, two, three more people make it through a broken wall in front of
 
 *One more breath. One more breath. One. More. Brea*—
 
-![Act of Heroism](http://media.wizards.com/2017/images/daily/cardart_HOU_Act-of-Heroism.jpg)
+![Act of Heroism](https://i.ormos.uk/b1/1e/b11eb4f31008e9ff980a2008cd8b213f814de88b9edc48b7656b5655def86fc5.jpg)
 
 [Act of Heroism](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Heroism) | Art by [Magali Villeneuve](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -200,7 +200,7 @@ And now she was gone. After Oketra had fallen, someone shouted that there was an
 
 Then someone screamed, and the Eternals rushed their street from every side with raised swords, axes, and scythes. One leaped directly in front of Genub and Makare, a naga, smooth and sinuous, casting a spell of blue fire that disintegrated several people behind them.
 
-![Spellweaver Eternal](http://media.wizards.com/2017/images/daily/cardart_HOU_Spellweaver-Eternal.jpg)
+![Spellweaver Eternal](https://i.ormos.uk/cf/ea/cfeaaf2839b0f2c32c754249d578764a1ff1ffb20adaae54ead6fd2708786269.jpg)
 
 [Spellweaver Eternal](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Eternal) | Art by [Jason Felix](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -218,7 +218,7 @@ She raised her axe, and Genub knew this could not be, knew he could reach her to
 
 Her swing did not slow as it came. Hers was not the only blade that punctured his flesh, but it was the first. As it fell the last thing Genub saw was the smile on his true love's face.
 
-![Threads of Disloyalty](http://media.wizards.com/2017/images/daily/cardart_HOU_INV_Threads-of-Disloyalty.jpg)
+![Threads of Disloyalty](https://i.ormos.uk/bc/a5/bca590759d101c4aa18a29ef7ddf6aff94f6cd437a7655576e611b699ce41770.jpg)
 
 [Threads of Disloyalty](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty) | Art by [Yongjae Choi](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yongjae+Choi%22%5d)
 
@@ -238,7 +238,7 @@ She was a devoted warrior of Oketra, proud and powerful, and she would see her g
 
 A thunderous clacking sound grew behind her and she turned to see a minotaur Eternal charging toward her at full speed, its long-bladed axe raised high. Kawit had time only to brace with her new-found spear against the charge.
 
-![Without Weakness](http://media.wizards.com/2017/images/daily/cardart_HOU_Without-Weakness.jpg)
+![Without Weakness](https://i.ormos.uk/0c/aa/0caa6d1d0ffd8cd99d4173079e13ecc609ac56566da744ab55cd89d9298d682f.jpg)
 
 [Without Weakness](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Without+Weakness) | Art by [Alex Konstad](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Alex+Konstad%22%5d)
 
@@ -252,7 +252,7 @@ It was the horns she saw first, the long curved shape so intimately familiar to 
 
 It was the God-Pharaoh himself.
 
-![Omniscience](http://media.wizards.com/2017/images/daily/cardart_HOU_INV_Omniscience.jpg)
+![Omniscience](https://i.ormos.uk/98/b9/98b9a1617919e02e2e46a08afca9afe372d9a31ef209f0a31a0141f4f641c1d0.jpg)
 
 [Omniscience](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) | Art by [Josh Hass](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josh+Hass%22%5d)
 
@@ -272,7 +272,7 @@ And Oketra did. A glowing, pulsing shield formed around Kawit, a tangible expres
 
 *Oketra, help me strike true*. Kawit launched the spear into the air and it flew with speed and accuracy she knew she could never have achieved alone. It shone in the air as though launched directly from Oketra's bow as it hurtled toward the side of the unsuspecting dragon's neck.
 
-![Oketra's Avenger](http://media.wizards.com/2017/images/daily/cardart_HOU_Oketras-Avenger.jpg)
+![Oketra's Avenger](https://i.ormos.uk/fc/9b/fc9b3dc950194402f7053210c49ac0e613764a1ef1d3532363e963aadbe9cd9d.jpg)
 
 [Oketra's Avenger](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oketra%27s+Avenger) | Art by [Anthony Palumbo](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anthony+Palumbo%22%5d)
 
@@ -288,7 +288,7 @@ She knelt there nearly senseless as her shield began flickering. Flickering, and
 
 The Eternals closed in, and Kawit did not have strength enough left to scream.
 
-![Merciless Eternal](http://media.wizards.com/2017/images/daily/cardart_HOU_Merciless-Eternal.jpg)
+![Merciless Eternal](https://i.ormos.uk/a2/63/a263fb04399e3b197192bdc2dede8c4d2e3ab8eee429f4b3b78deb3096656965.jpg)
 
 [Merciless Eternal](https://web.archive.org/web/20170712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Eternal) | Art by [Mathias Kollros](https://web.archive.org/web/20170712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mathias+Kollros%22%5d)
 

@@ -95,7 +95,7 @@ Will asks:
 
 From a game design perspective, this is really a question about narrative arc. Every game of **Magic** is like a little story. There are certain beats that we want to hit in each game, with a rising action, a satisfying midgame in which both players get to contribute, and a climax that decides the winner, hopefully happening just before the actual end of the game. The right speed of that arc depends on the format; players who want faster games with crazier things happening tend to play older formats, in which cards like [Hive Mind](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) or [Tendrils of Agony](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony) can end a game as early as turn two. In Standard and Limited, though, we tend to keep the arc of a game a little longer, and most games last at least until turn four or five. In the end, there's no hard and fast answer to this question; as long as the ending of the game is satisfying to both players and the process that got to the end was enjoyable, then it lasted the right amount of time.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld156_hivemind.jpg)  
+![](https://i.ormos.uk/d5/38/d538643967c1cedaa3948ec9e9faa4d0ec6ade19db70719e53cbc07326184022.jpg)
 
 Now, off to Twitter.
 
@@ -105,7 +105,7 @@ Now, off to Twitter.
 
 Very early on. Design doesn't usually think about it a whole lot, but development usually has a good idea of what it wants to do almost immediately based either on the set's mechanics or on how fast the sets surrounding it are. As soon as I knew bloodthirst was in ***Magic** 2012*, for example, I knew that the format would need to be fast, and I was already leaning that way in order to contrast both ***Magic** 2011* and *Scars of Mirrodin* block. I also knew how fast I wanted *Innistrad / Dark Ascension* Limited to be about a month into drafting triple *Innistrad*, although I can't tell you any details about that yet.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_01.jpg)
+> ![](https://i.ormos.uk/7d/6f/7d6fe8bd1e3c772df09df41edf184fe50e8266b9724990e164c555e446dda1d0.jpg)
 > 
 > [benfrenchman](http://www.twitter.com/benfrenchman) Is there such a thing as 'too much development'? What would that look like?
 
@@ -115,7 +115,7 @@ The other form that overdevelopment takes is adding random text to a card that i
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver"><img alt="" src="https://i.ormos.uk/3d/d7/3dd7daa8697cceef7ad8cd53314e19817cc1c8a7c447665ab0f4d423740c45ff.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Psychatog"></a></div></div></td></tr></tbody></table>
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_02.jpg)
+> ![](https://i.ormos.uk/0c/98/0c9821308ab1922922f1bbd1b4d7f1bb110f6cb8770d5f521cff11f22e6870af.jpg)
 > 
 > [JoshuaBDelaney](http://www.twitter.com/JoshuaBDelaney) How do you decided where you want a sets power level to be? A blocks? How do you decide what cards to push power wise?
 
@@ -123,13 +123,13 @@ We try to keep the power level of sets fairly consistent across time. Remember t
 
 When deciding what cards to push in power, we do our best to push things that are fun to be good. We often ask ourselves whether a world in which a card was very powerful would be a fun world. With something like [Lightning Bolt](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), we decided it would be a fun world, but we have avoided making extremely powerful [Fog](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) effects, as playing a bunch of mirror matches between [Fog](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) decks at Friday Night **Magic** sounds really awful. Yes, this means that we have to make qualitative judgments about what's fun and what isn't, but that's secretly our job anyway.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_03.jpg)
+> ![](https://i.ormos.uk/22/aa/22aa9e9ee3b5fef8478abccf0a5975409bb773fb8e0c9ccf3efb582297f84cb9.jpg)
 > 
 > [drsylvan](http://www.twitter.com/drsylvan) How does Ramp;D see repeatable tapping on commons? As a drafter, it's unfun to play against, but it does help fight bombs.
 
 A straw poll I just ran among the people sitting around me indicates that we don't feel very good about it, but we print things like [Gideon's Lawkeeper](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Lawkeeper) and [Blinding Souleater](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Souleater) often enough that I'm not sure we all agree. Personally, I think common tappers are something that we should have around some of the time, but that we shouldn't have around all the time. [Gideon's Lawkeeper](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Lawkeeper) was just so perfect for Gideon that I couldn't resist, for example.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_04.jpg)
+> ![](https://i.ormos.uk/81/11/8111ef8c4f92f90a1b50a13de99f8e834483ae9c3a4657388c52b9e09639baac.jpg)
 > 
 > [MTGOacademy](http://www.twitter.com/MTGOacademy) How frequently does development shelf a card design because of difficulties programming it for online play?
 
@@ -137,7 +137,7 @@ I can think of only one example of doing this, and it was on a card that we'd li
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonspine+Whip"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Demonspine+Whip"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helix+Pinnacle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Helix+Pinnacle"></a></div></div></td></tr></tbody></table>
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_05.jpg)
+> ![](https://i.ormos.uk/56/8c/568cd1fcefd96eecb53bf98f2f2ef3fff692b3b29f81c50fa5f4a32fdfaa633f.jpg)
 > 
 > [RyDevlin](http://www.twitter.com/RyDevlin) How has your time at WOTC affected the way you design your cube, if at all?
 
@@ -145,15 +145,15 @@ It has given me more trepidation about giving people really good mana fixing. Th
 
 I've also gained more respect for building weird Constructed subthemes like reanimator into colors and making sure that each color and color pair has a distinct identity, but I think cutting the signets and bounce lands was by far the more important change. If you have a cube, you should try cutting them too!
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_06.jpg)
+> ![](https://i.ormos.uk/dc/62/dc62bb07d3795909b220efbe6f73145b13dbb4fe72e8b950b9de9d9f18355664.jpg)
 > 
 > [MBPhilpott](http://www.twitter.com/MBPhilpott) Has a deck ever gotten Ramp;D worried in the FFL, but players just never stumbled across it? (Opposite of "we never saw it.")
 
 Yes. The most recent example of this was white-blue [Mass Polymorph](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mass+Polymorph), which we had as a very good deck upon the release of ***Magic** 2011*. Zac Hill brought it to US Nationals last year and only lost a single game out of around twenty he played with it during spellslinging the whole weekend. Zac has since remarked that he thinks that of the decks in the top eight of that tournament, only Josh Utter-Leyton's winning deck was stronger.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld156_masspoly.jpg)  
+![](https://i.ormos.uk/87/27/8727347381d6ab33ef686a50c74e8e25dcb83da6d93a2e4f904ab67ec5639a80.jpg)
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_07.jpg)
+> ![](https://i.ormos.uk/c3/ef/c3ef603e202f337d46099a283ae038516abceab8c632c38eb77c3f982bf53f2e.jpg)
 > 
 > [hienisms](http://www.twitter.com/hienisms) cards with multiple tweakable stats (cost/P/T/loyalty/etc.) which do you tweak first?
 
@@ -163,31 +163,31 @@ That depends on what we want to do. If we want to take a card completely out of 
 
   
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_08.jpg)
+> ![](https://i.ormos.uk/0c/72/0c72e4b31293fa99b9e89080ffd2e848c255fb5cfb97402f95a88da4b785a0f2.jpg)
 > 
 > [MagicShoebox](http://www.twitter.com/MagicShoebox) When testing, are you all serious or chatty? Especially say... during a Draft?
 
 That depends on the timing. Early drafts are very casual, as we're always throwing opinions about cards around. We build the last few drafts of each set to include very strong players in order to simulate a Pro Tour or **Magic Online** draft, and at those drafts our competitive juices get flowing quickly enough that we tend to be pretty serious.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_08.jpg)
+> ![](https://i.ormos.uk/0c/72/0c72e4b31293fa99b9e89080ffd2e848c255fb5cfb97402f95a88da4b785a0f2.jpg)
 > 
 > [MagicShoebox](http://www.twitter.com/MagicShoebox) How do you decide if a card is too strong or too weak in Draft? Do you ever analyze by numbers, or just compare notes?
 
 We mostly just compare notes. We don't draft so many times that analyzing by the numbers makes much sense. We're all pretty experienced drafters, though, so we usually don't have trouble figuring out when things are off kilter and what we need to do to fix it.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_09.jpg)
+> ![](https://i.ormos.uk/6d/2f/6d2f7d5afe2b46b3ebf51ba6b84824e63bc313d17ad30923bb5d4228d7514a57.jpg)
 > 
 > [geraintdmorgan](http://www.twitter.com/geraintdmorgan) how embarrassing is it to accidentally redesign a card that was printed 10 years ago and have someone point it out?
 
 That depends on the kind of set you're working on. For example, early in ***Magic** 2012* development Bill Rose made an offhand comment that it would be nice to have an uncommon dragon that is not creatively a baby dragon that we could put into ancillary products. I cleverly designed [Volcanic Dragon](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Dragon), then discovered that it had already been made. That was fine with me, as I could just put [Volcanic Dragon](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Dragon) in the set. We've been more willing to put straight reprints in expansion sets lately, though, and you should expect to see a little more of that as time goes on.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_10.jpg)
+> ![](https://i.ormos.uk/64/2e/642ef9d0e714e1ecaa78a212cb223160263f79a9c398bb80506e5b4f015d9b00.jpg)
 > 
 > [OwenLeskovar](http://www.twitter.com/OwenLeskovar) What's one power everyone assumes devs have but that they really don't? What's one you wish you could have?
 
 People often assume that we control the creative elements of the card. While we can influence them, they are not our domain. I don't decide whether [Lurking Crocodile](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Crocodile) is a Crocodile or a Hippopotamus, for example, but I usually don't care much.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld156_crocodile.jpg)  
+![](https://i.ormos.uk/d9/48/d948dde7600ef782b6112f20e8c6e496532e68204b9b865386a1d6f39f6740a7.jpg)
 
 In terms of powers I wish I had, I wish I had the superpower to always know what everyone around me actually wanted from me at any given time. That would be really useful! With regard to **Magic** Ramp;D related powers, I can't think of any.
 
@@ -197,7 +197,7 @@ In terms of powers I wish I had, I wish I had the superpower to always know what
 
 Just after a set enters Future Future League playtesting, quite often. Near the end of a set's development, quite rarely. As you might expect, we are more adventurous when we have more time to playtest before things become final. Changes we make later on tend to be conservative.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld156_11.jpg)
+> ![](https://i.ormos.uk/f3/0f/f30f236ad336d12dcac02758e90c48555535110ae0ddddb29934e9b26be761dc.jpg)
 > 
 > [Fenaris](http://www.twitter.com/Fenaris) @TomLaPilleMagic @mtgaaron Valid question RE: Modern -- Are Commander unique cards legal?
 
@@ -205,7 +205,7 @@ No. The whole card frame definition is kind of misleading, so let's reframe it e
 
 Okay, we're at the end. I guess I haven't shown you any dragon emperors yet, though. Luckily, I found one anyway! Here he is:
 
-![](http://media.wizards.com/images/magic/daily/ld/ld156_empires.jpg)  
+![](https://i.ormos.uk/1f/b6/1fb673fc4346de57a22e388336ed2bd8b202a51be90f9292ce3a8c012e58f6aa.jpg)
 
 Thanks for all the questions. As always, you can find me on Twitter at @[tomlapillemagic](http://twitter.com/#!/tomlapillemagic) and via email at the bottom of this article.
 

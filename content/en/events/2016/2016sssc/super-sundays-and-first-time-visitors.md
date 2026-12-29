@@ -64,7 +64,7 @@ One such player here this weekend is Hyuma Ishiwata. Hailing from Japan, Ishiwat
 
 "It \[Chiba\] was my first time playing in a Grand Prix," Ishiwata said. While Ishiwata had won a Grand Prix Trial for Shizuoka 2015, a Grand Prix that took place back in January last year, new commitments prevented the Japanese player from attending the show, making Chiba his very first GP. While he did not make it to Day Two, the Super Sunday Series offered a second opportunity to play in something with a memorable prize attached. Ishiwata managed to take the whole thing down, earning his flight to Washington and his first trip to the USA.
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_ishiwata.jpg)  
+![](https://i.ormos.uk/36/16/36162fcff4064b66f7b1cccf53970cdcc4dfdc80c1f42c17867409fe99167ccb.jpg)\
 *Hyuma Ishiwata*
 
 However, this trip isn't about sightseeing for him. Ishiwata was just here for *Magic*. "I am looking to draft with people I don't know and to try out the new Standard format," Ishiwata explained.

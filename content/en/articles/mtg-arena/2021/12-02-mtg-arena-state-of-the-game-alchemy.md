@@ -138,7 +138,7 @@ Since these rebalanced versions are now digital-only cards, any future balance a
 
 Whenever we create these rebalanced versions of cards, we will grant all players a number of rebalanced cards equal to the normal versions they have collected. If you have three copies of Esika's Chariot, you will also receive three copies of A-Esika's Chariot. After that, whenever a player collects one version of a rebalanced card, they will also receive the other version as well. This applies in all circumstances, whether receiving the card from a store pack, individual card reward, wildcard crafting, from a Limited pool, or any other way. It's all built to make it as easy as possible for players to go back and forth between Standard and Alchemy however they like.
 
-![Alchemy pack opening with a Standard Goldspan Dragon and Alchemy rebalanced version](https://media.wizards.com/2021/images/daily/fm23uz7h2bmq.jpg)
+![Alchemy pack opening with a Standard Goldspan Dragon and Alchemy rebalanced version](https://i.ormos.uk/75/e6/75e68d3466824525e961b3fb8751d16fcc5abc5fba2fdc112e6c6c99560c60a7.jpg)
 
 Going forward, we will regularly evaluate the Alchemy metagame and release additional balance adjustments to keep things diverse, fair, and fun. Since all of these rebalanced cards are now digital only, they will only be used in digital-only formats like Alchemy and Historic. Formats that are also played in tabletop *Magic*, like Constructed Standard or Limited formats with Standard sets, will continue to use the normal, printed versions of these cards.
 
@@ -154,7 +154,7 @@ We'll be previewing more cards from *Alchemy: Innistrad* throughout the week, so
 
 All of these cards can be found in the new *Alchemy: Innistrad* packs, which you'll find in the *MTG Arena* Store alongside packs for *Innistrad: Crimson Vow*:
 
-![Packs in the MTG Arena Store](https://media.wizards.com/2021/images/daily/3c4db9cerqmh.jpg)
+![Packs in the MTG Arena Store](https://i.ormos.uk/f0/f1/f0f176fa0b9215338a592cd87d5326dd89fe28c2ed3604d841308e8df2e75bb4.jpg)
 
 These packs work just like normal store packs, but because *Alchemy: Innistrad* doesn't have any commons, those slots are filled with *Innistrad: Crimson Vow* commons. Duplicate protection has been extended a bit in these packs as well; once you have collected a playset of all rare cards in *Alchemy: Innistrad*, the rare slot will provide uncollected *Innistrad: Crimson Vow* rares. Once you've collected four copies of all rares for *Innistrad: Crimson Vow*, you'll receive 20 gems as usual. This process applies to mythic rares as well; once you have complete play sets of *Alchemy: Innistrad* mythic rares, you'll receive *Innistrad: Crimson Vow* mythic rares and then 40 gems.
 
@@ -178,15 +178,15 @@ With this release, it will get a long-awaited makeover. This has been in the wor
 
 Let's walk through the new features and flow:
 
-![Events tab](https://media.wizards.com/2021/images/daily/play_blade_events.jpg)
+![Events tab](https://i.ormos.uk/9d/63/9d63c4a9de5e579887df2bed1b53e9fbe689ed9a46e238b9de8f30d41f6d6281.jpg)
 
 Under the flag icon, the Events tab now shows visual panels for each event, and any events you are actively playing will automatically display at the top.
 
-![Find Match tab](https://media.wizards.com/2021/images/daily/play_blade_find_match.jpg)
+![Find Match tab](https://i.ormos.uk/3c/1e/3c1e195628f0453a54932cdc56d254e28f65afe0b6580b5f5fe5f74ea1a089aa.jpg)
 
 Under the table icon, the Find Match tab lets you easily find the Constructed match you're looking for. Select ranked, unranked, or Brawl via the tabs, adjust Best-of-One or Best-of-Three, and choose the format you want. These are all the same options and queues as before (plus the additions from this update), but now rearranged for easier access.
 
-![Last Played tab](https://media.wizards.com/2021/images/daily/play_blade_last_played.jpg)
+![Last Played tab](https://i.ormos.uk/35/03/3503af8a765b5c32b19524f6cf6f72fa2ab8bb3c89f274f832683fbb5c96f288.jpg)
 
 Finally, under the bookmark icon, the Last Played tab will let you requeue in an instant for the mode you last played.
 

@@ -62,7 +62,7 @@ What really happened was less about being prepared and more that most players th
 
 Corey Burkhart, a perennial Grand Prix contender and one of the 6-0 drafters this weekend, takes that dedication seriously. "I try to do my own set review." he explained. "You can listen to *Limited Resources* and others that do their own ranking. I make my own spreadsheet and rank them A, B C, D, F. Where do these cards fall in rankings?"
 
-![](http://media.wizards.com/2018/events/ptdom/burkhart_draft.jpg)  
+![](https://i.ormos.uk/0e/e3/0ee3f521fb4bbe0fb961f08c33c7d0176b6f27b539168268ecde2e75f6caffe0.jpg)\
 *Corey Burkhart of Face to Face Games had success in both days of Pro Tour *Dominaria*'s Booster Draft, going undefeated across all six rounds.*
 
 His preliminary analysis has been confirmed by the popular consensus among pros. "I did that and I saw the format was not going to be fast," he said. "So I asked myself 'Why aren't these 2/2s good?' Because there's a lot of 2/2s and 2/3s in the format, cards like [Short Sword](https://web.archive.org/web/20180602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Short+Sword) and [Jousting Lance](https://web.archive.org/web/20180602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jousting+Lance) were good. There aren't many ways to destroy equipment like [Fiery Intervention](https://web.archive.org/web/20180602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Intervention) and [Broken Bond](https://web.archive.org/web/20180602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broken+Bond), and they aren't always going to be in the main deck."
@@ -89,7 +89,7 @@ But it's not just about the legendary creatures Burkhart said. There's more to t
 
 Burkhart wasn't the only excellent drafter on both Day One and Day Two. Team Massdrop East's Timothy Wu, one of the most consistent draft performers on the team for two years, approached things differently.
 
-![](http://media.wizards.com/2018/events/ptdom/wu_draft.jpg)  
+![](https://i.ormos.uk/73/25/73251d87edfcd630e139a5543bafbe7191dc86e4000c2bec6193364936522b71.jpg)\
 *Timothy Wu of Massdrop East tends to specialize in aggressive draft decks, but even despite the pace of *Dominaria* Limited, he has still boasted an excellent track record in the 40-card format at the Pro Tour.*
 
 "Before sets were out online immediately we'd get eight strong players together a week before release and draft." Wu explained. "Now I play a lot more drafts online, but I feel less prepared. I only did like fifteen drafts."

@@ -85,7 +85,7 @@ M*asters Edition III* and *Masters Edition IV* are two of the more interesting p
 
 When **Magic Online** was released, the most recent blocks were *Invasion* and *Odyssey*. Every paper set since *Invasion*, then, was released online. Later, we released *Mirage* online, and began moving forward from there. We are now all the way up to *Urza's Legacy*. We have not, however, released online any paper sets that came before *Mirage*. What gives?
 
-![](http://media.wizards.com/images/magic/daily/ld/ld125_mastersArt.jpg)  
+![](https://i.ormos.uk/a9/6e/a96e83262d51565f210d45563cc33233d267bbd6ff50b9ccdd3b587256406eb3.jpg)
 
 Let's talk for a moment about one of the realities of **Magic Online**. In paper **Magic**, many players buy packs and open them for cards. The **Magic Online** audience, however, prefers to get cards by playing Limited. That's not a huge surprise, as **Magic Online** is the perfect venue for drafting whenever you want and over and over again if desired. However, this puts some restrictions on what kind of sets we can release online.
 
@@ -103,7 +103,7 @@ There Aren't Any Instants
 
 I said just above that creature combat is one of the most important pieces of modern Limited. One of the keys to creature combat being fun is not knowing exactly how a given creature combat will go, and the key to surprises during combat is instants. We include tons of cards that can screw up a combat step so that surprises can happen, and we try to spread those cards around all the colors. For example, ***Magic** 2011* contains [Mighty Leap](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Leap), [Diminish](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diminish), [Stabbing Pain](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stabbing+Pain), [Thunder Strike](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunder+Strike), and [Giant Growth](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth). Not all of these are strong enough that you play them in every deck, but I've lost combat steps to all five of them. Pre-*Mirage* sets just don't have very many cards like this, likely because no one was drafting.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld125_noInstants.jpg)  
+![](https://i.ormos.uk/1b/a2/1ba2ad2ed84985f0faa3cbabce64e3625114bec5680664cf5023e83236ddfbcb.jpg)
 
 White and Green Are Terrible
 
@@ -113,7 +113,7 @@ The Rares Are Not Good Enough in Limited
 
 Rares in Limited do two very important jobs. One of those jobs is giving players direction. On a basic level, when you open up a [Shivan Dragon](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon), you want to play red. That will give you a different experience from the time you opened [Mahamoti Djinn](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn), which made you want to play blue. Rares can also give you even more direction by encouraging you to build a unique deck. For example, [Overwhelming Stampede](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Stampede) is a powerful card that you would be hard pressed not to first pick.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld125_3Cards1.jpg)  
+![](https://i.ormos.uk/24/00/24003c5b9602eefe563137fc84e580ea2dd86cd0b0aff510c68c6bef88858ff7.jpg)
 
 However, it encourages you to play tons of creatures in your deck, and starting with an [Overwhelming Stampede](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Stampede) may cause you to take [Sacred Wolf](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Wolf) over [Giant Growth](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) when you would otherwise have made the opposite pick. The last thing that rares can do is cause games to end. Often, when a game threatens to grind on forever, an enormous rare bomb will show up and put the game out of its misery. All three of these functions are important.
 
@@ -165,7 +165,7 @@ We had to reach deep into the bucket for cards that would matter in Limited. Onc
 
 The drive to put in Limited game-ending cards sometimes caused us to have two cards that feel very similar; for example, [Overwhelming Forces](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Forces) and [Rain of Daggers](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Daggers) are both big and dumb cards that can put a game away. We would avoid this in a paper set, but we couldn't make new cards here. Even so, these two cards push you in different directions. [Overwhelming Forces](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Forces) points you toward a control deck with lots of mana that stalls until you cast it, while [Rain of Daggers](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Daggers)' life loss encourages you to lean a little more aggressively. This kind of subtle difference exists in many pairs of similar *Masters Edition IV*, and drafters would do well to adjust for them.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld125_me4Logo.jpg)  
+![](https://i.ormos.uk/86/e9/86e9cd9b4e5334bfaef30ec8120b570672957a68c6efb5f372703fa62a4dc6fa.jpg)
 
 Erik and I had a ton of fun working on *Masters Edition III* and *Masters Edition IV*. *Masters Edition IV* release events started two days ago, so there's still plenty of time to go and play. Next week, though, attention turns back to the broader as we begin *Mirrodin Besieged* previews. I hope you've enjoyed this little side trip, and I'll see you next Friday.
 

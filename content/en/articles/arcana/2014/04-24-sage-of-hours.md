@@ -83,7 +83,7 @@ Some of you may already be familiar with this Meletian fellow, he's definitely g
 
 ![](https://i.ormos.uk/0b/f1/0bf16dbfebac0ff8f17311921545dd0fd5f7b47a27b02aa8513a9aa9fe836cdc.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1479_art.jpg)
+![](https://i.ormos.uk/e4/e1/e4e1ee0c5f5e477641054208f97ec063990d9cf3be495b6d63eb4ee4330c563d.jpg)
 
 Sage of Hours | Art by [Matt Stewart](https://web.archive.org/web/20140424000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22matt%20stewart%22%5D)
 
@@ -93,7 +93,7 @@ Thematically, the presence of the Antikythera speaks to Sage of Hours's interest
 
 Something I didn't notice until I looked at the art at a larger resolution is that if you look over the sage's shoulder you can see a statue of [Ephara, God of the Polis](https://web.archive.org/web/20140424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%2C+God+of+the+Polis)!
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1479_sketch.jpg)
+![](https://i.ormos.uk/e2/ee/e2eecd5fd5776c8144877b09bfc22c398899fbaedb366c1dcde937918fa145d3.jpg)
 
 Sage of Hours (concept sketch) | Art by [Matt Stewart](https://web.archive.org/web/20140424000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22matt%20stewart%22%5D)
 

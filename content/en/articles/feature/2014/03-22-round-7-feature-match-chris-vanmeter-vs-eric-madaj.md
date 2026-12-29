@@ -83,7 +83,7 @@ Both players began flooding the board with creatures, an Elf and [Scavenging Ooz
 
 His Ooze, now a 5/5, met a [Hero's Demise](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Demise), but much of the damage was done. Eleven damage, to be precise. That rendered [Underworld Connections](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) pretty much moot and left the Detroit native open to being run over by [Polukranos](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater). [Pack Rat](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) offered some way to chump block, but with few cards in hand and very little life, it was more a stop-gap and less of a solution.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/r7_madaj.JPG)  
+![](https://i.ormos.uk/be/4a/be4a2482e05ea722df6044e42655fbd05658a2e07c73364ec18e75ababb2b60d.jpg)\
 *Eric Madaj really regretted blocking that [Scavenging Ooze](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze).* 
 
  
@@ -106,7 +106,7 @@ The first, [Stormbreath Dragon](https://web.archive.org/web/20140322000000/https
 
 And the thing about Jund Monsters is that, when it gets back in a game, it doesn't let up on the pedal. Given an inch, it will run over you at a thousand miles per hour.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/r7_vanmeter.JPG)  
+![](https://i.ormos.uk/23/90/23905afc19ae7218ed8f7c8cfb871034a0a07c72265cc158f49570749027b120.jpg)\
 *Pro tip: Don't let Chris VanMeter and Jund Monsters back in the game. Or they'll make you regret it.* 
 
  

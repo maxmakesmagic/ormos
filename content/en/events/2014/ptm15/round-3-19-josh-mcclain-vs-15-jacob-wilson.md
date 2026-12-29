@@ -56,7 +56,7 @@ Jacob Wilson, currently 15th in the Top 25 Player Rankings, has long been touted
 
 Josh McClain (Ranked 19th) is still chasing his first PT Top 8, and actually came within a match win of getting there at that same Pro Tour, finishing 11th overall. McClain is best known as a Modern Constructed specialist. In fact, both he and Wilson are Modern Grand Prix Champions. Today they crossed paths in *M15* Limited, McClain with a perfect 2-0 start, and Wilson saddled with an unfortunate draw. McClain had a fast Blue-Black deck featuring multiple [Frost Lynx](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Lynx)es, while Wilson was playing a Black-Green deck that took advantage of numerous graveyard synergies and plenty of ways to get value out of the mighty [Roaring Primadox](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roaring+Primadox). Oh, and [Nissa, Worldwaker](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker). 
 
-![](http://media.wizards.com/2014/events/ptm15/r3_mcclain_wilson.jpg)
+![](https://i.ormos.uk/b7/23/b72314ae63770ae83103b2fbda695b2848c741c262cc549f7857a4ebaec0b8d3.jpg)
 
 *Both No. 19 Ranked Player Josh McClain and No. 15 Ranked Player Jacob Wilson had Platinum locked up, but now both players had their eyes set on bigger accomplishments.* 
 
@@ -84,7 +84,7 @@ McClain had to go down to six cards for the second game, but he stayed on six an
 
 Wilson passed on five mana and used [Flesh to Dust](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh+to+Dust) to get rid of the Vampire, but he still had no flying defenses to stop against the Paragon / Aeronaut combo. Worse, McClain had [Stab Wound](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stab+Wound) for his enhanced Familiar. Wilson untapped, already down to 9. He thought hard, then put McClain to a dilemma with [Nissa, Worldwaker](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker), using her untap forests ability to summon [Invasive Species](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Species) as well, picking up the Familiar and saving himself further [Stab Wound](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stab+Wound) damage. 
 
-![](http://media.wizards.com/2014/events/ptm15/r3_wilson.jpg)
+![](https://i.ormos.uk/3f/2d/3f2d4c2ddffbbc6e8789ad796690f8c7376b9c939d897ea0dddf533dbb07ac19.jpg)
 
 *Wilson's deck is capable of waking up the world.* 
 

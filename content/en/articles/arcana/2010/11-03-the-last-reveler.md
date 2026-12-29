@@ -82,13 +82,13 @@ The *Lorywn* card Final Revels portrayes a kithkin and a boggart dancing while u
 
 According to the flavor text, *One whiff of the sweet, pungent scent leads to euphoria—or to an early grave.* And as the dancers seem pretty cheerful, they're presumably experiencing the euphoria of a temporary +2/+0. But what about the -0/-2? There ought to be some kind of reference to something dying! Study the art and see if you can detect its presence.
 
-![](http://media.wizards.com/images/magic/daily/arcana/573_finalrevels.jpg) 
+![](https://i.ormos.uk/09/1f/091fb514beddd3530e8e89d846c4c91a6bdfa99e36cd420293dc089aefae5571.jpg)
 
 Click here 
 
 Final Revels | Art by [Omar Rayyan](https://web.archive.org/web/20101103000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22omar+rayyan%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/573_finalrevels_1.jpg) 
+![](https://i.ormos.uk/0e/10/0e10180c609253ebd9bcd0925b408a365c382aa145b38213d56486e967483210.jpg)
 
 Click here 
 

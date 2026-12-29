@@ -69,7 +69,7 @@ The sapient creatures of Valley call themselves animalfolk. Their lives are larg
 
 ### Communities
 
-![Lightshell Duo, a ratfolk and otterfolk friends press cheeks together happily while staring at a magical blue shell-like orb held out before them by the ratfolk](https://media.wizards.com/2024/images/daily/cardart_lightshell_duo_mariah_tekulve_a5zk2lzhkgw3.webp) 
+![Lightshell Duo, a ratfolk and otterfolk friends press cheeks together happily while staring at a magical blue shell-like orb held out before them by the ratfolk](https://i.ormos.uk/cf/7c/cf7c763e7c7d2f7ce30ecb931c7d31646b92f916664a551fadc619a6fe86c919.webp)
 
 Art by: [Mariah Tekulve](https://web.archive.org/web/20240716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[mariah]+[tekulve]) 
 
@@ -85,7 +85,7 @@ Spellcasting in Valley is known as weaving and is commonplace, something any ani
 
 ## The Cuisine of Valley
 
-![Bakersbane Duo, a raccoonfolk and a squirrelfolk look excitedly through an open cottage window at a delicious pie cooling on the sill, the raccoonfolk licking their lips hungrily and the squirrelfolk pointing excitedly at the pie](https://media.wizards.com/2024/images/daily/cardart_bakersbane_duo_raluca_marinescu_t1noarrb0ki8.webp) 
+![Bakersbane Duo, a raccoonfolk and a squirrelfolk look excitedly through an open cottage window at a delicious pie cooling on the sill, the raccoonfolk licking their lips hungrily and the squirrelfolk pointing excitedly at the pie](https://i.ormos.uk/d5/37/d53731093fb48fa13f11cc47647204e5bd8946b45ed2d45fc9ab832d50383d5b.webp)
 
 Art by: [Raluca Marinescu](https://web.archive.org/web/20240716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Raluca%20Marinescu%22]) 
 
@@ -103,9 +103,9 @@ The metals of Valley are harvested from trees, melted down, and cast into molds 
 
 Fabrics in Valley are primarily made from leaf leather or fabric woven from natural materials like fur or plants and dyed with natural colors. Every species of animalfolk has their own technique for fabric making, though some types of hands make quicker work of the job than others.
 
-## Birdfolk ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+## Birdfolk ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
-![Plumecreed Mentor, a regally armored black-headed bird holding a staff speaks grandiloquently to an array of birds and a single mousefolk with a leaf kite attached to her back](https://media.wizards.com/2024/images/daily/cardart_plumecreed_mentor_henry_peters_x88i9dx7nqs8.webp) 
+![Plumecreed Mentor, a regally armored black-headed bird holding a staff speaks grandiloquently to an array of birds and a single mousefolk with a leaf kite attached to her back](https://i.ormos.uk/86/cb/86cbad7b10277aa7565b158ea3db375dee334595ffac4c217a97ca923b1e23be.webp)
 
 Art by: [Henry Peters](https://web.archive.org/web/20240716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Henry%20Peters%22]) 
 
@@ -143,9 +143,9 @@ Birdfolk magic is primarily for aiding and supporting their allies on adventures
 
 Birdfolk houses are known as Perches. Typically, they are found either high up in trees or on stilts that rise high above the grass, providing good sightlines onto the world below. A home is often passed around between many different birdfolk and their doors are left open to provide immediate shelter for any animalfolk in danger.
 
-## Ratfolk ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+## Ratfolk ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
-![Nightwhorl Hermit, a night scene with a full moon, a ratfolk sits among mussels painted with purple circles dressed in purple and dark robes holding a jagged bone sword wears a mask and peers with glowing yellow eyes](https://media.wizards.com/2024/images/daily/cardart_nightwhorl_hermit_valera_lutfullina_i4ta4dndk83n.webp) 
+![Nightwhorl Hermit, a night scene with a full moon, a ratfolk sits among mussels painted with purple circles dressed in purple and dark robes holding a jagged bone sword wears a mask and peers with glowing yellow eyes](https://i.ormos.uk/ee/99/ee9942add71df9fa82bbd8aafc90c40164deeb1c965d575e09a4ffc280af02fe.webp)
 
 Art by: [Valera Lutfullina](https://web.archive.org/web/20240716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Valera%20Lutfullina%22]) 
 
@@ -185,9 +185,9 @@ Ratfolk are skilled in hypnotic magic, using snail shells as conduits to trick a
 
 Subterranean ratfolk homes are more akin to undecorated barracks. Their villages might appear simple at ﬁrst, primarily made up of rows and rows of capsule-like rooms along the walls where anyone can sleep. However, their plazas and main streets are full of ratfolk culture and artistic expression, reﬂecting their unique way of life.
 
-## Lizardfolk ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+## Lizardfolk ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
-![Gev, Scaled Scorch, a lizardfolk hero wielding flaming maces](https://media.wizards.com/2024/images/daily/baf4e7af7c.jpg) 
+![Gev, Scaled Scorch, a lizardfolk hero wielding flaming maces](https://i.ormos.uk/fd/ae/fdae0ac40c123c2eb93abbcf83cd0d03cd6893fffae4ccf37fb8d609f832aedf.jpg)
 
 Art by: [Mark Zug](https://web.archive.org/web/20240716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Mark%20Zug%22]) 
 
@@ -229,9 +229,9 @@ Lizardfolk magic typically revolves around the use of ﬁre, from lighting torch
 
 Lizardfolk homes are built into cliffs or hewn from stone and metal, with flat roofs to encourage sunbathing. No lizardfolk home is ever undecorated, and homes are frequently built around works of art rather than art pieces being created after the fact as decoration. Their most basic decoration can simply be scale-like tiling along the outside of their homes, while their interiors can be lavish, with massive metal sculptures that dwarf the inhabitants.
 
-## Raccoonfolk ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+## Raccoonfolk ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
-![Keen-Eyed Curator, a raccoonfolk casting a spell with a variety of items floating in the air around him, including a beetle, a skull, a flower, a pinecone, a plate, a shell, a fish, a ribbon, an acorn, and a mug](https://media.wizards.com/2024/images/daily/cardart_keen-eyed_curator_pindurski_egxtp3twpcu9.webp) 
+![Keen-Eyed Curator, a raccoonfolk casting a spell with a variety of items floating in the air around him, including a beetle, a skull, a flower, a pinecone, a plate, a shell, a fish, a ribbon, an acorn, and a mug](https://i.ormos.uk/0e/27/0e27d40a8d92effcdc41ab0f7fb5916fc6b820924f298d713d95731aab639f20.webp)
 
 Art by: [PINDURSKI](https://web.archive.org/web/20240716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22PINDURSKI%22]) 
 
@@ -269,9 +269,9 @@ Raccoonfolk magic typically involves manipulating discarded materials many would
 
 Raccoonfolk homes tend to be built into the bases of trees, with big round doors and a warm ﬁreplace that fills the room with its glow whenever they are home. Though these homes can appear haphazardly constructed to other animalfolk, in reality they are sturdy structures that can last for generations. Frequently, these houses are less "dwellings" and more "storage units" where raccoonfolk hoard the countless trinkets and trophies they've gathered from their travels. Clutter is expected, and raccoonfolk moving into a new home will "break it in" by scattering piles of junk around. Raccoonfolk will reuse a house after its current owner has abandoned it, leaving their previous owner's decorations up and adding their own.
 
-## Rabbitfolk ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+## Rabbitfolk ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
-![Finneas, Ace Archer, a rabbitfolk hero wielding a bow with a pinecone-tipped arrow between his teeth](https://media.wizards.com/2024/images/daily/a50f2e8a33.jpg) 
+![Finneas, Ace Archer, a rabbitfolk hero wielding a bow with a pinecone-tipped arrow between his teeth](https://i.ormos.uk/56/35/563522d2b4c06e8b7f9669a025600e5a27e9cacb9a220c44aa3a78de027d439b.jpg)
 
 Art by: [Victor Adame Minguez](https://web.archive.org/web/20240716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Victor%20Adame%20Minguez%22]) 
 
@@ -317,4 +317,4 @@ Rabbitfolk houses are often built directly into the ground, with long burrows un
 
 [*Bloomburrow*](https://web.archive.org/web/20240716000000/https://magic.wizards.com/products/bloomburrow) arrives August 2, and you can preorder products now through [your local game store](https://web.archive.org/web/20240716000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/4grc4IiEu), and where *Magic: The Gathering* products are sold. 
 
-[![](https://media.wizards.com/2024/images/daily/button_new_en_yourlocalgamestore_2.webp)](https://web.archive.org/web/20240716000000/https://locator.wizards.com/) [![](https://media.wizards.com/2024/images/daily/button_new_amazon_2.webp)](https://gtly.to/4grc4IiEu)
+[![](https://i.ormos.uk/54/92/54929ebf782be07b9b827c44c64b7fb4525fc09791370242435e7aee725574b8.webp)](https://web.archive.org/web/20240716000000/https://locator.wizards.com/) [![](https://i.ormos.uk/14/eb/14ebf6bef50b0bad2fbc84de14f9f43a9a0a5e7e6ce4c67f5542cecdbc9b5bcf.webp)](https://gtly.to/4grc4IiEu)

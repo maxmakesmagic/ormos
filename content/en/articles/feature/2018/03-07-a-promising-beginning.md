@@ -77,7 +77,7 @@ That's not to say that in those early days I didn't see any of those powerful ca
 
 But none of that is what drew me in. Instead, it was a 1/1 for one with a name I couldn't pronounce. Why exactly I never quit when I was continually killed on turn three or four, to this day, I can't say, but I know that I saw something in that funny little Human Druid.
 
-![Promised Kannushi](https://media.wizards.com/2018/images/daily/cardart_SOK_Promised-Kannushi.jpg)
+![Promised Kannushi](https://i.ormos.uk/27/30/27307c230789825f28ba90ca326b48f41492f1694fdcb2234ad60487716198db.jpg)
 
 [Promised Kannushi](https://web.archive.org/web/20180307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promised+Kannushi) | Art by [Matt Thompson](https://web.archive.org/web/20180307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Matt+Thompson%22%5d)
 

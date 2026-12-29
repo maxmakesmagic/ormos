@@ -100,7 +100,7 @@ And my reasons why would go something like this:
 
 **[Karn Liberated](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated)** is the sole planeswalker populating *New Phyrexia*. As we know from documentation aplenty, one of the chief purposes of planeswalkers is to be awesome. Even the smallest of the stock has proven to be, consistently, close to the best card in at least the Standard format, and even the sixes and eights have contributed to productive decks in formats from Block to Extended. Ergo. As the lone representative in the new set, chances are... Yadda yadda yadda.
 
-![](http://media.wizards.com/images/magic/daily/td/td141_karn.jpg)  
+![](https://i.ormos.uk/76/24/7624f57da73d81aa0f5b9e60bc555d773667e564cc40b6b8502a06ab8a02fede.jpg)
 
 Karn may even be the great silver hope of the great big green. Eldrazi Green decks have never lacked for awesome big ends (on the Top 8 Magic podcast my daughter Bella once commented that "fifteen"—that is, [Emrakul, the Aeons Torn](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn)—was so good it might as well have been a planeswalker), but the strategy has never really embraced a planeswalker proper.
 
@@ -116,7 +116,7 @@ And...
 
 We know from [Sword of Body and Mind](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Body+and+Mind) that Swords are so exciting that mages will play whichever ones are legal... Even if all they do is nothing and/or making a Wolf (and despite the season, not even a dire wolf).
 
-![](http://media.wizards.com/images/magic/daily/td/td141_sword.jpg)  
+![](https://i.ormos.uk/a7/59/a7595823fd212e441e8d135d3fbd877e98e2d862522ad2a6f99f29540aaad9a6.jpg)
 
 So **[Sword of War and Peace](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace)** should almost automatically end up a staple. I mean if [Sword of Body and Mind](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Body+and+Mind) can find space in more than half of the Caw-Blade decks in the field, then a Sword that can not only tighten up the race but, in large part, tag in for onetime main-deck staple [Sylvok Lifestaff](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Lifestaff) seems like a no-brainer... Especially when it guarantees being able to run past the ubiquitous [Squadron Hawk](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk).
 
@@ -146,7 +146,7 @@ Pow.
 
 Lifelink*and* vigilence?
 
-![](http://media.wizards.com/images/magic/daily/td/td141_batterskull.jpg)  
+![](https://i.ormos.uk/d4/64/d4644266843bfe03a5cb8acadbd5d0046859e175577343c7f2eb72fd7b2be7eb.jpg)
 
 Superficially, [Batterskull](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) is expensive (essentially [Baneslayer Angel](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) in cost, and [Baneslayer Angel](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) every time you want to equip), but the fact that you only *plan* to pay ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg) to put it onto the battlefield with [Stoneforge Mystic](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) (as a free card), and that the [Batterskull](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull)'s Germ has 5 big toughness means that you will often have no call to move it from creature to creature anyway.
 
@@ -164,7 +164,7 @@ But if this *were* meant to be a regular old set review or Rop 10 list, that's w
 
 Cards like...
 
-![](http://media.wizards.com/images/magic/daily/td/td141_card01a.jpg)![](http://media.wizards.com/images/magic/daily/td/td141_card01b.jpg)
+![](https://i.ormos.uk/64/57/64577d5ee5a94a39e6c5b75d1c69fb363e6c1d87db7bbbfa5a8c81ca1cd2f123.jpg)![](https://i.ormos.uk/19/cf/19cf5851f5d8803aee1c83d2098f7a39b7c0411f0939969b81f9a5aa7986698e.jpg)
 
 Yeah, yeah, yeah, [*Deceiver* Exarch](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch). Yes, [Deceiver Exarch](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) is like an even better [Pestermite](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) for purposes of combo-killing your opponent. All the flash; four times the toughness. [Deceiver Exarch](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) and oldie-but-goodie [Splinter Twin](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) will set up countless fourth turn kills in Standard. Obviously great there.
 
@@ -180,7 +180,7 @@ Until now?
 
 A [Shock](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) might not seem like much, but this isn't really a [Shock](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock). [Inquisitor Exarch](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisitor+Exarch) causes *loss of life,* not regular damage; and of course, in a pinch, you can gain 2 life instead.
 
-![](http://media.wizards.com/images/magic/daily/td/td141_card02a.jpg)![](http://media.wizards.com/images/magic/daily/td/td141_card02b.jpg)
+![](https://i.ormos.uk/3c/a7/3ca76e8c9095f9ae9304d2e789a94c0f0ed145281980c3796095a1ebca69faa8.jpg)![](https://i.ormos.uk/48/7c/487cba960587fb22a85d43a24086107da004d565dca4336281d7407025a11763.jpg)
 
 In the vein of two-mana white spells (and we have said many a time that **Magic** is a game largely built on awesome two-mana spells), we move on to [Due Respect](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Due+Respect).
 
@@ -206,7 +206,7 @@ If [Due Respect](https://web.archive.org/web/20110505000000/https://gatherer.wiz
 
 But then again... Maybe not. I think the card is just awesome.
 
-![](http://media.wizards.com/images/magic/daily/td/td141_card03a.jpg)![](http://media.wizards.com/images/magic/daily/td/td141_card03b.jpg)
+![](https://i.ormos.uk/a9/3d/a93d0bc2fdffa30a2f9b67ac25d525c7c5086a96af044c4652056de75d6055cb.jpg)![](https://i.ormos.uk/73/5a/735a7ee4b56ccedfe6e9c151db6fef7c6596e56e10154eff0de2498651cf66c1.jpg)
 
 Okay, I know we just got done talking about [Due Respect](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Due+Respect), and how it can possibly make life miserable for expensive, green, Ramp-ish stuff, but [Chancellor of the Tangle](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chancellor+of+the+Tangle) has its own angle on awesome.
 
@@ -226,7 +226,7 @@ Why?
 
 Long story short, this is kinda, sorta, a [Dark Ritual](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) that doesn't actually cost you a card.
 
-![](http://media.wizards.com/images/magic/daily/td/td141_card04a.jpg)![](http://media.wizards.com/images/magic/daily/td/td141_card04b.jpg)
+![](https://i.ormos.uk/c1/02/c10243ba30bd7865957205cee75f92e1fa25c49f226ab3cefa7546e593bcecdb.jpg)![](https://i.ormos.uk/dc/58/dc58b8bac1a1afb47e21131d19479551fe80e1a10246d6b82d7145191c1958cd.jpg)
 
 Remember [Divination](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination)? [Tezzeret's Gambit](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%27s+Gambit) can do a fair [Divination](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) impression. Now I know that when it was legal in Standard, [Divination](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) wasn't exactly an automatic four-of in decks that could play it (in fact, it was often just a two-of), and in fact, it was often running up against a certain [Mr. Beleren](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) in terms of curve point and functionality.
 
@@ -238,7 +238,7 @@ In the past, only blue even got to ask questions like this.
 
 That said, you can't discount the proliferate on [Tezzeret's Gambit](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%27s+Gambit). To date, proliferate has been costed similarly to drawing a card (four mana on [Contagion Clasp](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp), for example; three mana and a card on [Steady Progress](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steady+Progress)). On [Tezzeret's Gambit](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%27s+Gambit), proliferate comes bundled seemingly as a bonus. Keep an eye out, though. Proliferate might end up being as significant as the spell's attractive costing.
 
-![](http://media.wizards.com/images/magic/daily/td/td141_card05a.jpg)![](http://media.wizards.com/images/magic/daily/td/td141_card05b.jpg)
+![](https://i.ormos.uk/15/2f/152f3a3eab5d2861a6cc5d90468bd7fba9773f10c8198071752b74ae9260dfa3.jpg)![](https://i.ormos.uk/c6/84/c684a1b1c6e1080dd218da975a5f03c6b018ca1dca399faf8ba17139de853252.jpg)
 
 Speaking of Phyrexian mana, [Dismember](https://web.archive.org/web/20110505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) is probably a card you have already been thinking about... but if you haven't been (yet), you probably should give it a go.
 

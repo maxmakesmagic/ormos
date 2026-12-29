@@ -1199,9 +1199,9 @@ sources:
 <tr id="b27-340"><td>Whispersteel Dagger</td><td>ZNC</td><td>+50</td></tr></tbody></table></div><p><small><a href="#chest-page">Back to top</a></small></p>
 <h2 id="b28">Treasure Chest Avatars</h2>
 <p id="b29">The following Treasure Chest avatars can currently be found in the Bonus Slot. Each has a Relative Drop Rate of 1, meaning that each has an absolute 1% chance to appear and they will never appear together in the same Treasure Chest.</p>
-<img src="https://media.wizards.com/2020/images/daily/znr-avatar-3.png" alt="Lotus Cobra avatar" width="1200" height="395">
-<img src="https://media.wizards.com/2020/images/daily/znr-avatar-4.png" alt="Canyon Jerboa avatar" width="1200" height="395">
-<img src="https://media.wizards.com/2020/images/daily/znr-avatar-5.png" alt="Fearless Fledgling avatar" width="1200" height="395">
+<img src="https://i.ormos.uk/1a/12/1a1212e56b2771eb011be323eade390b804ce67b768f2fa0bdf805897bd67c20.png" alt="Lotus Cobra avatar" width="1200" height="395">
+<img src="https://i.ormos.uk/04/60/046038762e70998cde027b1e9d18c6894b1dfd5d694960ae8a4dde15a63feeeb.png" alt="Canyon Jerboa avatar" width="1200" height="395">
+<img src="https://i.ormos.uk/79/37/7937d4667b778ae7ce6d6cec36d62996fd8ab5eb321e5405016035ccd7e4d521.png" alt="Fearless Fledgling avatar" width="1200" height="395">
 </div>
 <p><a href="/en/articles/treasure-chests/2020/07-27-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2020">All 2020 lists</a> · <a href="/en/articles/treasure-chests/2020/11-18-card-list">Later →</a></p>
 </div>

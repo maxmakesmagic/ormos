@@ -56,7 +56,7 @@ Considered to be one of the best in Asia Pacific, it would seem that Tzu Ching K
 
 It seemed like a great opportunity to have a quick chat with Kuo about the state of Standard, as well as the story of how he became the player that he is today.
 
-![](http://media.wizards.com/2014/events/gpman15/002-Kuo.jpg)  
+![](https://i.ormos.uk/44/1d/441dc421cbc06ecd420baadd0e41d9fcefebf0ca0367cf9f291ba60c25712e6e.jpg)\
 *Tzu Ching Kuo*
 
 Kuo's resume is more than startling. World *Magic* Cup 2012 Champion. Ten Grand Prix Top 8s. Top Pro Points in Asia Pacific. Most Nationals Top 8s and most National Champion titles. Level 50 Archmage.
@@ -91,19 +91,19 @@ Most of his victories at that time were all on local soil. His second and third 
 
 After a couple of quiet years in addition to crashing out at Pro Tour Nagoya 2005, he was disheartened to the point where he shared with some of his friends that he wanted to quit the game, and drown his sorrows in online gaming.
 
-![](http://media.wizards.com/2014/events/gpman15/002-Chen-Liang-VS-Kuo-Tzu-Ching-Yokohama-2012.jpg)  
+![](https://i.ormos.uk/3a/12/3a122a1621be577779623c0d4a0c4cd1d588a1b42bff0b3669dedc7c6a5acaf7.jpg)\
 *Old friends meet each other in the Featured Match Area at Grand Prix Yokohama.*
 
 Under the encouragement and inspiration of Chen Liang, Kuo decided to stay in the game but it was not until 2009 that he decided to give this whole "Pro Player" affair his best shot. Unknown to the rest of the world, this confidant and good friend of Kuo's was actually the brains behind most of Kuo's winning Constructed decks. A Grand Prix Top 8 competitor himself, Chen often built and tuned Kuo's weapons of choice and they playtested together regularly.
 
 The road was not easy for him and it was a few seasons of wrenching misses. He ended his very first professional season at 29 points, one point short of achieving the Gold Level equivalent. Despite being a brilliant attempt for a first-timer, Kuo was disgruntled. How typical of a Spike!
 
-![](http://media.wizards.com/2014/events/gpman15/002-Kuo-09.jpg)  
+![](https://i.ormos.uk/f3/d3/f3d356e70a0a513cd17e676689c6455b5f34ee76dbff8e1f738c0538a290c854.jpg)\
 *Tzu Ching Kuo at Grand Prix Kobe 2009, making his sixth Grand Prix Top 8. He lost to eventual champion Tomoharu Saito in the elimination rounds.*
 
 His next season was similarly impressive, but equally heartbreaking. Kuo finished with 38 points, two points short of the Platinum equivalent. Regardless, his consistency on the Pro Tour is not something to be sneezed at, finishing two seasons at Silver, three at Gold and the 2012 season at Platinum in the past six seasons.
 
-![](http://media.wizards.com/2014/events/gpman15/002-WMC-2012.jpg)  
+![](https://i.ormos.uk/c2/f8/c2f841a6fc8af9e49abbe96772c723e52d877d839287c6bc3dc685d6708efb86.jpg)\
 **Magic* World Cup Champions 2012*
 
 2012 also happened to be the pinnacle of his career. He scored his highest lifetime Pro Tour finish at Pro Tour *Avacyn Restored*. That event was miraculous, literally. Kuo started off 1-4 and was on the brink of elimination. He went on to rattle off 11 straight wins to finish 10th and locked up Platinum for that season. That year, he also won the very first *Magic* World Cup.

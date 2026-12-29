@@ -66,7 +66,7 @@ Could Utter-Leyton even the score here, or would the Limited master march onward
 
 [Ainok Bond-Kin](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Bond-Kin) and [Jeskai Student](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Student) led the way for Stark, though Utter-Leyton's Tuskgaurd Captain was a promising start to defend. With four mana Stark revealed one of his trumps: [High Sentinels of Arashin](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Sentinels+of+Arashin). Undaunted, Utter-Leyton struck back with [Mardu Warshrieker](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Warshrieker) into [Bloodfire Expert](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert), promising a powerful counterattack, at least until Stark's [Debilitating Injury](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury) took the latter out. 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-semi-stark.jpg)
+![](https://i.ormos.uk/e0/8a/e08a796d0897d70f914d705caf411ec52a975549855ff7b24b83fb208d22a673.jpg)
 
   
 

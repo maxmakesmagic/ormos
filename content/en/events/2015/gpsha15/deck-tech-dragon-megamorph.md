@@ -61,7 +61,7 @@ render_recovery:
 ---
 When *Dragons of Tarkir* came out, the dragons of the format really shifted the format. The Dragonlord creatures were the first that players decided to build around. And, here at Grand Prix Shanghai 2015 there has come another Dragonlord based deck.
 
-![](http://media.wizards.com/2015/events/gpsha15/DeckTech_Kanegawa&Mihara_1.jpg)  
+![](https://i.ormos.uk/5e/59/5e59771c0def1fff8dd7d1359047e4117125ceb3f4328c2824eec0997f7ccf9f.jpg)\
 *Toshiya Kanegawa and Makihito Mihara*
 
 Japanese World *Magic* Cup representative, Toshiya Kanegawa, and Hall of Famer, Makihito Mihara came up with a new spin on a Dragon deck. It's almost as if they took all of the good dragon cards from Dragons of Tarkir and threw them into a green-based megamorph deck
@@ -149,7 +149,7 @@ Kanegawa was the first to discuss the origins of the deck: "About two weeks ago 
 
 "As soon as you added black, the mana base needed some help," Kanegawa explained
 
-![](http://media.wizards.com/2015/events/gpsha15/DeckTech_Kanegawa&Mihara_2.jpg)
+![](https://i.ormos.uk/5b/32/5b325c757aac8acb1a1c9822c075cfbd19802fddb83cc639551e13bee805409b.jpg)
 
 "In the early game [Satyr Wayfinder](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) and [Deathmist Raptor](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) lay the groundwork for an early defense. In the late game you unleash a dragon barrage," Mihara mentioned with glee.
 

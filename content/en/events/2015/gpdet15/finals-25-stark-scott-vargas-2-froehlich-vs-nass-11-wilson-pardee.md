@@ -62,7 +62,7 @@ Not that the young bloods had gotten there in the expected way. Sam Pardee was o
 
 Luckily for Wilson, Detroit was a team event. And his team was playing for the title.
 
-![](http://media.wizards.com/2015/events/gpdet15/GPDetroit_finals1.jpg)  
+![](https://i.ormos.uk/5a/ec/5aecedab1dfcc2ae99ef3c851ddd79083a7a56af6dc018ccc0f027f8fae7f9ba.jpg)\
 *These two teams had fought past all competitors in Detroit, and met in the finals with the title — and a possible undefeated run for Sam Pardee — on the line.*
 
 **The Games**
@@ -71,7 +71,7 @@ Stark and Nass squared off quickly, and while it looked like Stark was falling b
 
 The innocuous flier was deadly effective in the game. Stark never found his fifth land to pay the tax, and died to attacks a few turns later.
 
-![](http://media.wizards.com/2015/events/gpdet15/GPDetroit_Finals2.jpg)  
+![](https://i.ormos.uk/11/57/11572733a3bd2ea9b2dfec7637209513ff8ff6be7cf6b1b4dca93104a378e2cf.jpg)\
 *The three hall of famers were the final undefeated team at Grand Prix Detroit, and they hoped to finish the tournament as the final team standing.*
 
 On the other end of the table Froehlich was trying to finalize the match over Pardee. Already leading on board, he was trying to fight through a [Guardians of Meletis](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardians+of+Meletis) that Pardee had found to steady the ground. When Pardee landed [Blessed Spirits](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Spirits) and declined to block with it on Froehlich’s next attack, it was clear he was ready to climb back on board in the next turn. Aware of the danger of waiting, Froehlich opted to cast [Mighty Leap](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Leap), going for lethal damage but opening himself up to a [Disperse](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse) or [Celestial Flare](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Flare) from Pardee’s hand.
@@ -84,7 +84,7 @@ Nass did his part to pull them out. He flooded the board with creatures and used
 
 Pardee wasn’t far behind. His army of fliers dispatched Froehlich quickly in the next game and sent them into what could be a Grand Prix-deciding match even as Scott-Vargas pulled ahead in his second game against Wilson.
 
-![](http://media.wizards.com/2015/events/gpdet15/GPDetroit_finals3.jpg)  
+![](https://i.ormos.uk/26/99/2699c806b878c62dae92171db99410632dbbebdd356677d60492b9c570727cae.jpg)\
 *Facing off against three legends of the game, Pardee, Wilson and Nass showed no fear playing for the title.*
 
 It looked like the final game might end prematurely when Froehlich failed to find a third land, but hope wasn’t lost considering Pardee had drawn three [Guardians of Meletis](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardians+of+Meletis) himself. With no pressure to apply, Froehlich had some time to dig out of the whole, and he worked to do that with a pair of [Citadel Castellan](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citadel+Castellan).

@@ -110,9 +110,9 @@ render_recovery:
 
 *Commander Legends: Battle for Baldur's Gate* introduces four new Commander decks. Each Commander deck includes a legendary "face" Commander as well as an alternate legend, plus a Background to use as Commanders. In total, each deck contains ten new-to-*Magic* cards.
 
-![CLB Commander Deck 1](https://media.wizards.com/2022/images/daily/en_01_7nweywebte.png)![CLB Commander Deck 2](https://media.wizards.com/2022/images/daily/en_02_7nweywebte.png)
+![CLB Commander Deck 1](https://i.ormos.uk/c2/94/c294b2c0bc355669ae4c569ab62f85408d6702624748b429521d8f5402947d71.png)![CLB Commander Deck 2](https://i.ormos.uk/14/fa/14fa89e39e2839f84fa19e3233c4b330535a4e1d89148711921ea116890137f0.png)
 
-![CLB Commander Deck 3](https://media.wizards.com/2022/images/daily/en_03_7nweywebte.png)![CLB Commander Deck 4](https://media.wizards.com/2022/images/daily/en_04_7nweywebte.png)
+![CLB Commander Deck 3](https://i.ormos.uk/8c/72/8c7238a74281a3e1339d162f61016f84885740e081bd26a697f36049a1ff443a.png)![CLB Commander Deck 4](https://i.ormos.uk/36/23/3623b6e3f5c58f1928c7bd3810dd6f76a51d681748964ed30b5a97114a3ee698.png)
 
 Each deck also contains a Collector Booster Sample Pack. Each Sample Pack contains two cards:
 

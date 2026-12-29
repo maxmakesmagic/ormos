@@ -94,7 +94,7 @@ Let's look into this today.
 
 # Against All Odds
 
-![](http://media.wizards.com/2016/images/daily/BB20161020_Quote.jpg)
+![](https://i.ormos.uk/8d/78/8d789a1e6c1a8cf0f64de47d0bbdfff4e8073f1c868485d194232bf3afd32213.jpg)
 
 I have won countless games where I stuck things out through a seemingly-insurmountable position and come back to win. I have also played countless games where I won because my opponent conceded before they should have, and who knows what might have happened if they held on.
 
@@ -138,7 +138,7 @@ Remember: the *default* is that you should never concede in a tournament. Howeve
 
 There are three major reason to do so that I'll cover today. The first is time.
 
-![Time Walk](http://media.wizards.com/2016/images/daily/cardart_VMA_Time-Walk.jpg)
+![Time Walk](https://i.ormos.uk/bf/8f/bf8fb11c3adb725c987f75ae1c654ef26999c9a75d97a020a09174838dee6218.jpg)
 
 [Time Walk](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) | Art by [Chris Rahn](https://web.archive.org/web/20161020000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 

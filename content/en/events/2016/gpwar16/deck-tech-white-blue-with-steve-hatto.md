@@ -149,7 +149,7 @@ Many people had argued that the metagame had moved on, that white-blue wasn't a 
 
 He concluded with some anecdotal evidence: "I tested the matchup against Florian Koch yesterday. We split the preboard games, but after sideboarding I absolutely crushed him. So much so that he didn't win a single game and wanted to play no more."
 
-![](http://media.wizards.com/2016/events/gpwar16/WAR_whitebluehatto.jpg)
+![](https://i.ormos.uk/66/d8/66d83a70e14194f4e68c9c591f791ee816f9daafaa842ca926821dcb301c6409.jpg)
 
 Hatto had no doubts that white-blue would remain a pillar of the metagame, saying, "Obviously you lose some percentage points because people know exactly what you're doing, but the deck, as long as it's being played, will dictate what other decks are viable. Before the Pro Tour every deck needed to pass the Copter test, now they need to pass the [Reflector Mage](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage), [Spell Queller](https://web.archive.org/web/20161029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) test as well."
 

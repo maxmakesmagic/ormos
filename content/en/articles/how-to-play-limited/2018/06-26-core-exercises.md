@@ -82,7 +82,7 @@ Here's a good mana curve to strive for:
 *   3 creatures that cost four mana
 *   2 creatures that cost five or more mana
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 Spells aren't usually counted as part of the curve, though cheap removal can make up for a lack of early drops.
 

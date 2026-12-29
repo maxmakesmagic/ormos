@@ -60,7 +60,7 @@ Across from him, after muscling out his Jeskai Miracles mirror match opponent, P
 
 After he kept his hand quickly, Ross led with a first turn [Glistener Elf](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf) into a second turn [Noble Hierarch](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch). With two poison counters on the board, [Swords to Plowshares](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) was the first answer from Schönegger. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_semi_Scho%CC%88negger.jpg)
+![](https://i.ormos.uk/56/b3/56b347cafa94f4fa93810f7316179a606e0fa555e3050ea5ea3d82ecf52dd58e.jpg)
 
 *Philipp Schonegger* 
 
@@ -74,7 +74,7 @@ Ross's second game featured early [Glistener Elf](https://web.archive.org/web/20
 
 Schönegger fought to keep Ross in check every step of the way.
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_semi_ross.jpg)
+![](https://i.ormos.uk/d5/21/d521ae9895a6c6983f1f38ffca3b0307e372fcc1d1928a011652b5f2797f9e57.jpg)
 
 *Tom Ross* 
 

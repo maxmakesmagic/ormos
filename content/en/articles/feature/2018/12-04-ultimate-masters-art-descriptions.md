@@ -75,7 +75,7 @@ Let's take a closer look at a few of these in larger-than-card form, along with 
 
 # Bitterblossom
 
-![](https://media.wizards.com/2018/images/daily/kgmFdgZXJN.jpg)
+![](https://i.ormos.uk/0c/47/0c47509cf0fd07b03ded365f23c415f5cda5b99c033364462ab72d0043f9fc81.jpg)
 
 [Bitterblossom](https://web.archive.org/web/20181204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) | Art by: [Jesper Ejsing](https://web.archive.org/web/20181204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jesper+Ejsing%22%5d)
 
@@ -89,7 +89,7 @@ Let's take a closer look at a few of these in larger-than-card form, along with 
 
 # Dark Depths
 
-![](https://media.wizards.com/2018/images/daily/Sy6msClCw5.jpg)
+![](https://i.ormos.uk/84/39/843932c0e644ae42205bc163198efcb62e9e9d17eed46ebfe72b905aa8950ee9.jpg)
 
 [Dark Depths](https://web.archive.org/web/20181204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) | Art by: [Mathias Kollros](https://web.archive.org/web/20181204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mathias+Kollros%22%5d)
 
@@ -101,7 +101,7 @@ Let's take a closer look at a few of these in larger-than-card form, along with 
 
 # Frantic Search
 
-![](https://media.wizards.com/2018/images/daily/3vqn4sZJ7K.jpg)
+![](https://i.ormos.uk/6b/35/6b35a5faf1a87243e465e0dea0e70a104bc86a163f69843e30439efe133fe6c3.jpg)
 
 [Frantic Search](https://web.archive.org/web/20181204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search) | Art by: [Mitchell Malloy](https://web.archive.org/web/20181204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mitchell+Malloy%22%5d)
 
@@ -114,7 +114,7 @@ Let's take a closer look at a few of these in larger-than-card form, along with 
 
 # Life from the Loam
 
-![](https://media.wizards.com/2018/images/daily/nnP0SKUH4j.jpg)
+![](https://i.ormos.uk/ab/5c/ab5cbbc0c4a3b8617e59796db945466bf6c941c0beb69c2217b217c58d4d8d64.jpg)
 
 [Life from the Loam](https://web.archive.org/web/20181204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) | Art by: [Sung Choi](https://web.archive.org/web/20181204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sung+Choi%22%5d)
 
@@ -127,7 +127,7 @@ Let's take a closer look at a few of these in larger-than-card form, along with 
 
 # Slippery Bogle
 
-![](https://media.wizards.com/2018/images/daily/8l7jGnJNV2.jpg)
+![](https://i.ormos.uk/4a/e5/4ae50cef3380633665b018e1e912feb413d91f8047f5d7d61ca5b5ded3c04f6c.jpg)
 
 [Slippery Bogle](https://web.archive.org/web/20181204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) | Art by: [Jesper Ejsing](https://web.archive.org/web/20181204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jesper+Ejsing%22%5d)
 
@@ -142,7 +142,7 @@ We've sent this card's original art for reference, but you can deviate from it s
 
 # Through the Breach
 
-![](https://media.wizards.com/2018/images/daily/6XaiMU69A1.jpg)
+![](https://i.ormos.uk/1f/02/1f02eaf39fef96cd094de20fbee2723735aabff6b4f125f6c01b05d3d1897693.jpg)
 
 [Through the Breach](https://web.archive.org/web/20181204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) | Art by: [Randy Vargas](https://web.archive.org/web/20181204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Randy+Vargas%22%5d)
 

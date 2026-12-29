@@ -67,7 +67,7 @@ We recently [caught up with Winona Nelson](/en/articles/feature/2017/10-17-the-a
 
 **Bruna, Light of Alabaster**
 
-![Bruna, Light of Alabaster](https://media.wizards.com/2017/images/daily/c4rd4r7_osRWRV9cRX.jpg)
+![Bruna, Light of Alabaster](https://i.ormos.uk/ec/60/ec60258472ad912bdd760e4c9ff506561adb9e584bab1ffba8d4b4e8c4b1c1f9.jpg)
 
 [Bruna, Light of Alabaster](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bruna%2C+Light+of+Alabaster) | Art by [Winona Nelson](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 
@@ -109,7 +109,7 @@ We recently [caught up with Winona Nelson](/en/articles/feature/2017/10-17-the-a
 
 **Migratory Route**
 
-![Migratory Route](https://media.wizards.com/2017/images/daily/c4rd4r7_FLa9C5MTkl.jpg)
+![Migratory Route](https://i.ormos.uk/98/94/989480e323d347d4e6853cf6175511578320046de1954db1dc0a85e9eaae8d0b.jpg)
 
 [Migratory Route](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Migratory+Route) | Art by [Winona Nelson](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 
@@ -124,7 +124,7 @@ We recently [caught up with Winona Nelson](/en/articles/feature/2017/10-17-the-a
 
 **Whirler Rogue**
 
-![Whirler Rogue](https://media.wizards.com/2017/images/daily/c4rd4r7_LPqZNwiuxU.jpg)
+![Whirler Rogue](https://i.ormos.uk/06/6a/066a6f07a560395ad2cc8b980d80508abfd7222d3b6df0e2ec08ad19e1105ee7.jpg)
 
 [Whirler Rogue](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue) | Art by [Winona Nelson](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 

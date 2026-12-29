@@ -62,7 +62,7 @@ Which are the top three trios to watch this weekend? In particular, we're highli
 
 # From the American Front
 
-![](http://media.wizards.com/2015/events/gpbej15/WescoeHronHoaen.jpg)  
+![](https://i.ormos.uk/04/c3/04c3bb555de7b70b26d6251850b05b7591220e1da57d6ebc62fd6b8084222473.jpg)\
 *Craig Wescoe, Rich Hoaen, and Mike Hron* 
 
 Despite Grand Prix Quebec City taking place this very same weekend, these three players have decided to hop on board a trans-Pacific flight to arrive in Beijing this weekend.
@@ -75,7 +75,7 @@ Hron was also part of "Triple H" which won Kyoto, but let's not forget that he a
 
 # The Hareruya Pros
 
-![](http://media.wizards.com/2015/events/gpbej15/SaitoTsumuraTakahashi2.jpg)  
+![](https://i.ormos.uk/fa/56/fa563ed642b513fcba0e3e8df048bc1632e5d8dbc6f0046759a537411a8122fb.jpg)\
 *Tomoharu Saito, Tomoharu Saito, and Yuta Takahashi* 
 
 Word on the street is that there're nearly thirty all-Japanese teams present in Beijing. Perhaps the most star-studded one is formed by the three pillars of the Hareruya Pros.
@@ -92,7 +92,7 @@ With so much experience between them, this is one of the deadliest teams on the 
 
 # The Asia Pacific Guard
 
-![](http://media.wizards.com/2015/events/gpbej15/LiKuoChoo.jpg)  
+![](https://i.ormos.uk/84/91/8491f516ae31844d511178b59f3972de2d006544bac1c2c882102d71d4de1d07.jpg)\
 *Li Bo, Tzu Ching Kuo, and Choo Yong Han* 
 
 It is never a pleasant feeling for the trophy to leave the country, much less the continent. In particular, Asia Pacific's finest players are attempting to give the foreigners a run for their money.

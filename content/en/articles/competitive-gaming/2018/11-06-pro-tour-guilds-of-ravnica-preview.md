@@ -80,7 +80,7 @@ Speaking of Friday morning, and Saturday morning come to that, we'll be featurin
 
 But for me, and for many fans around the world, the biggest highlight of the first Pro Tour of the new season is the start of the Team Series. Squads of six players will battle across five events—Pro Tour *Guilds of Ravnica*, Pro Tour Cleveland, Pro Tour London, Pro Tour Dallas-Fort Worth, and Pro Tour Barcelona—with the top five finishes at each event contributing to their end-of-season total. Then the Top 2 will go at it head-to-head to decide the 2018–19 Team Series title. The 2017–18 title was won so thrillingly at Las Vegas last month by Ultimate Guard Pro Team.
 
-![](https://media.wizards.com/2018/images/daily/CG20181106_UGPT.jpg)
+![](https://i.ormos.uk/d1/23/d1239787348be13867b5f6f6caab631f70a9a828ba506810d6cebc85009bc7a8.jpg)
 
 *Ultimate Guard Pro Team, 2017–18 Team Series Champions*
 
@@ -134,7 +134,7 @@ And so, these five look primed to battle it out at the Top of the standings. But
 
 Yes, that's nine teams that will at least expect to reach the Top 8. Welcome to math, and high-level competition. We're going to be talking about Hareruya a lot this season—the question is for which team(s)? Hareruya Axe features truly one of the most global lineups. Tomoharu Saito and Kenji Tsumura are both from Japan, while Asia-Pacific is also represented by New Zealand's Jason Chung. France's Raphaël Lévy and Czech master Petr Sochůrek fly the European flag, while Christian Calcano plays out of New York, New York, USA. They'll need to gel as a testing unit, but if they can, there's a lot to be optimistic about.
 
-![](https://media.wizards.com/2018/images/daily/CG20181106_HA.png)
+![](https://i.ormos.uk/f2/3e/f23e73fb11eb0eed0a5ecb6367eb5a20dd8a248e1d069756143d32f61e5f95d3.png)
 
 From the same camp, you can argue that Hareruya Sword should be battling right alongside the biggest and best, and it would be no surprise if they did. Remember, the step up from Top 8 to finals can be very small indeed—just ask ChannelFireball. Sword has a great lineup, with both Champion and Finalist from the World Championships (Javier Dominguez and Grzegorz Kowalski), Pro Tour Champion Jeremy Dezani, World *Magic* Cup winner Andrea Mengucci, World Championship 2017 Top 4 member Kelvin Chew, and new Hall of Famer Lee Shi Tian. There's not a weak spot in there.
 
@@ -168,7 +168,7 @@ And what about Ultra PRO? There are lots of team dynamics spread across the Team
 
 Everyone in this group has a shot at the Top 8 for sure, and if you have that kind of a season, then the finals become possible too. Baguette has three stars of the past in Hall of Famers Antoine Ruel and Guillaume Wafo-Tapa, and former World Champion Guillaume Matignon. Their success demands that at least one of Julien Berteaux, Davy Loeb, and Florian Trotte become stars of the present. Belgic Magic by Hareruya starts the season fresh from seeing Christophe Gregoir, Branco Neirynck, and Thomas Van Der Paelt reach the Top 4 of Pro Tour 25th Anniversary. EUreka is an all-European squad with plenty of experience, but that means they need to find a way to somehow go up a level. FacetoFaceGames.com doesn't necessarily have their best-ever squad, but they do have Hall of Famer Gabriel Nassif, and control-master Shaheen Soorani on the roster. Final Last Samurai is headlined by Hall of Famer Makihito Mihara, but his best days were a decade ago, and there doesn't look to be a ton of support from a solid but unspectacular squad. Greater Good is absolutely stacked with talent, and if *Magic* was their only focus, they'd be prime candidates for the Top 8. At best, however, that's true for exactly one of them (Black), which is likely a major issue. Hareruya North America features the three Champions from Pro Tour 25th Anniversary: Greg Orange, Ben Hull, and Allen Wu. They proved their worthiness at the subsequent World Championship, and it wouldn't be a surprise to see the quietest team in the field make some noise this season. Kusemono looks like one of the stronger Japanese units, with Pro Tour *Battle for Zendikar* Champion Kazuyuki Takimura, perennial favorite Yuta Takahashi, and Hall of Famer Shuhei Nakamura amongst them. Legion is tough to judge, because they have talent—what's unclear is the application, *i.e.*, how much time they'll be spending trying to turn that talent into success. So, they could make the finals, or go nowhere fast. Massdrop MTG features the other Kiefer brother, Jack, alongside a team with vast experience. Their big question mark is how to take the next step. The Comic Book Store is a team I'm pretty excited about, because there's a ton of upside to the "lower" part of their roster—Hunter Cochran and Jonathan Sukenik aren't household names yet, but they could soon be. If they start the season well, they could go a very long way in the Team Series.
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_TheComicBookStore.png)
+![](https://i.ormos.uk/49/44/4944aff3309c5eaeb3b79cc34f451d1be06c407e4cd6a0961ba5b0486220047e.png)
 
 **End-of-Season Interviews**:
 

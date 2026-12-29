@@ -66,7 +66,7 @@ Returning Grand Prix Team champions, "Peach Garden Oath," No. 1 Owen Turtenwald,
 
 The bubble matches were intense. In addition to the Top 25 matches, Antonino De Rosa, Gerard Fabiano, and Alex Lieberman were playing for their lives after starting 1-2; and David Ochoa, Andrew Cuneo, and Brock Parker had rattled off two straight wins to still be in contention.
 
-![](http://media.wizards.com/2014/events/gpnas14/Brock%20Parker,%20Andrew%20Cuneo,%20David%20Ochoa.JPG)
+![](https://i.ormos.uk/88/fc/88fcc361bdcd3b287cc69c9bbc1db06bf59821c5928443030db2325c95c240d5.jpg)
 
 *Brock Parker, Andrew Cuneo, David Ochoa* 
 
@@ -78,7 +78,7 @@ As I passed Ben Stark, I heard his opponent say to no one in particular, 'Oh, th
 
 A few tables down, after a quick 2-0 from Brad Nelson, and a morph kerfuffle put Zac Hill up a game, Team "Bear's Companions" made their way into the winner's circle.
 
-![](http://media.wizards.com/2014/events/gpnas14/Lieberman,%20Fabiano,%20and%20De%20Rosa.JPG)
+![](https://i.ormos.uk/0a/42/0a4258b1b63d4adc4129f2477caa5b45bc5358c151a0dfda0b4731c0dd0ed257.jpg)
 
 *Lieberman, Fabiano, and De Rosa* 
 
@@ -100,7 +100,7 @@ But the Grand Prix Portland finalists are! Luis-Scott Vargas and Paul Cheon went
 
 Froehlich's opponent was a very aggressive deck, so off a fourth-turn [Bitter Revelation](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation) he kept two lands over two creatures. Well, it was also because Froehlich's hand was [Wingmate Roc](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), [Rite of the Serpent](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+the+Serpent), and [Duneblast](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast). All EFro needed was land to cast the gigantic spells. 
 
-![](http://media.wizards.com/2014/events/gpnas14/Paul%20Cheon,%20Luis%20Scott-Vargas,%20and%20Eric%20Froehlich.JPG)
+![](https://i.ormos.uk/84/48/84489770464f3d4f44a2064a695210a9907c08a13d923917e41c35c707b15fe6.jpg)
 
 *Paul Cheon, Luis Scott-Vargas, and Eric Froehlich* 
 

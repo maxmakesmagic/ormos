@@ -86,7 +86,7 @@ At the News Desk, I'll be joined by fellow anchor Brian David-Marshall to take y
 
 Meanwhile, at the beating heart of the Pro Tour, our Feature Match coverage team will bring you all the action from the very best matches each round has to offer. Marshall Sutcliffe, Randy Buehler, Ian Duke, Tim Willoughby, and Luis Scott-Vargas (Sunday commitments permitting) will walk you through every turn in glorious 1080p HD (meaning your two-inch smart watch screen will never have looked crisper), while Neil Rigby, Maria Bartholdi, and Rashad Miller will help keep the Feature Match wheels turning behind the scenes. Some of you will no doubt have thoughtlessly volunteered to go to "work" on Friday, before your weekend of relentless coverage watching kicks in. That's okay, because there'll be a ton of written content right here on DailyMTG. Our text team of Corbin Hosler, Marc Calderaro, Jake Van Lunen, Blake Rasmussen, and Mike Rosenberg will bring you reports from standout Feature Matches, great articles on the new Draft format, our exclusive Draft viewers, plus all the Modern decklists and analyses you can shake a stick at (which has been proven scientifically to be "a lot").
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Flaying-Tendrils.jpg)
+![](https://i.ormos.uk/10/e8/10e880d0fc50fcd3884db0b8d19a090db089758a6825de39de8e5696a412a2bb.jpg)
 
 [Flaying Tendrils](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils) | Art by [Slawomir Maniak](https://web.archive.org/web/20160201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -122,7 +122,7 @@ But let's go back a bit. I can honestly say that it has been a while since I was
 
 **Red-Green Landfall becomes Lands Matter Midrange**—Slowing down a notch, the new red-green decks absolutely do care about lands (look for [Embodiment of Fury](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embodiment+of+Fury) and [Embodiment of Insight](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embodiment+of+Insight) to be solid players this weekend), but you're going to see a lot fewer [Makindi Sliderunner](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Sliderunner)s and [Valakut Predator](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Predator)s, and not just because there's only one pack of *BFZ*.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Embodiment-of-Insight.jpg)
+![](https://i.ormos.uk/9e/2b/9e2b6584f7befa0b40ab679124f4a4e401fb16d511e1a51cd33e591c9e00b31c.jpg)
 
 [Embodiment of Insight](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embodiment+of+Insight) | Art by [Marco Nelor](https://web.archive.org/web/20160201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Marco+Nelor%22%5d)
 

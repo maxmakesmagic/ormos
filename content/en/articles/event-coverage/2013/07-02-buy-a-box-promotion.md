@@ -44,7 +44,7 @@ archive_source:
   sha256: 29f35d19b4c9146536ef600710dbb7c4516c7944da6b846f45c53cbdac98f23c
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/tcg/products/m14/EN_M14_BuyaBox_Booster_Display.jpg)
+![](https://i.ormos.uk/2f/b0/2fb0b959f0ade187361fb1cf1501581c787c4a380bfacba9ac7acc57398408f6.jpg)
 
 Here's an offer that is sure to appeal to every player: The first 20 (for Core locations) or 30 (for Advanced locations) people that preorder or purchase a **Magic: The Gathering** *Magic 2014 CORE SET* booster box in your retail store, will get an Alternative Art Premium Ratchet Bomb promo card! But hurry, this offer is limited to only the first 20 or 30 people per store who eithre preorder or purchase a full booster box before July 19!
 

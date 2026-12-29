@@ -120,6 +120,6 @@ There's one more thing coming soon to *compleat* your collection: Phyrexian-lang
 
 These card styles for [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20210517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite); [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20210517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur); [Sheoldred, Whispering One](https://web.archive.org/web/20210517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sheoldred%2C+Whispering+One); [Urabrask the Hidden](https://web.archive.org/web/20210517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urabrask+the+Hidden); and [Vorinclex, Voice of Hunger](https://web.archive.org/web/20210517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorinclex%2C+Voice+of+Hunger) will be available through an upcoming *Secret Lair* drop as well as the *MTG Arena* in-client store.
 
-![Secret Lair logo](https://media.wizards.com/2019/images/daily/V28pO3oDii.png)
+![Secret Lair logo](https://i.ormos.uk/b2/45/b24598b4413c9e218becb4f4b446e5b92754c2ce10a463498e669bbbc403afcb.png)
 
 We'll share details on each way to acquire these card styles in the future. For now, enjoy all the new cards and get ready to update your Historic decks on May 27!

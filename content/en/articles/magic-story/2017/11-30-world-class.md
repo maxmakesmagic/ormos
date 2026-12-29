@@ -94,13 +94,13 @@ render_recovery: []
 
 "Hello, my name is Anabelle and I'm going to be talking about the structure of the government, or more technically the meta-government. Bablovia is currently what is known as a pentarchy. A pentarchy comprises five distinct organizations, each with its own ruler or government, that are grouped together. The five organizations that make up Bablovia are the Order of the Widget, the Agents of S.N.E.A.K., the League of Dastardly Doom, the Goblin Explosioneers, and the Crossbreed Labs. Interestingly, each organization has a different form of government.
 
-![](https://media.wizards.com/2017/images/daily/wPW2Hu5h2z.png)
+![](https://i.ormos.uk/29/fd/29fd49cf386322b9131895fd5a0add8ef8d65210498964c460533cc8836b3222.png)
 
 "The Order of the Widget is a technocracy, or a government ruled by technology. Their leader is the Grand Calcutron, a machine that runs the Order with absolute authority. Every decision about how that organization is run is determined by the Grand Calcutron. According to their constitution, if a person, machine, or technology of greater ability ever reveals itself, it will immediately be designated as leader. No person or object has yet challenged the Grand Calcutron for leadership of the Order of the Widget.
 
 "The Agents of S.N.E.A.K. are a kleptocracy, or a government ruled by thieves. Their current leader, as of last week, is Phoebe, the self-proclaimed Head of S.N.E.A.K. According to their by-laws, whoever is in possession of the Golden Ruler becomes leader of the organization. This has led to a large number of government turnovers, sixteen in the last year, although most of those were the same three people. The majority of the changes are attributed to a shadowy figure known only as X, who's constantly paid by different sources to steal the Golden Ruler.
 
-![X](https://media.wizards.com/2017/images/daily/cardart_UST_X.jpg)
+![X](https://i.ormos.uk/39/6c/396cac869c502f1939b8494b91b0ad249fa7ebb834fabea732144fd3ed17de7c.jpg)
 
 X | Art by Dmitry Burmak
 
@@ -176,7 +176,7 @@ X | Art by Dmitry Burmak
 
 "The Agents of S.N.E.A.K. started out as a job-share board. People would post tasks they needed done and other people would do them for money. This is Bablovia, so people started designing gadgets to help them do the tasks better and it kind of got out of control. People were spending far more money on their gadgets than they were getting paid to do the tasks. This led people to start committing crimes to support their gadget habit. Once people realized that other people on the board were willing to commit crimes, people began posting crazier and crazier asks on the job board, and before you knew it, the job board was the center of organized crime in the city."
 
-![S.N.E.A.K. Dispatcher](https://media.wizards.com/2017/images/daily/cardart_UST_SNEAK-Dispatcher.jpg)
+![S.N.E.A.K. Dispatcher](https://i.ormos.uk/ac/0a/ac0a189a82caf03d9d927e5b2c62c5054324a21e79fd8da9f21898720bae539f.jpg)
 
 S.N.E.A.K. Dispatcher | Art by John Thacker
 
@@ -254,7 +254,7 @@ S.N.E.A.K. Dispatcher | Art by John Thacker
 
 "Dr. Rodriguez and Dr. Tanaka saw this as a great defeat, but Dr. Jameson realized they had stumbled upon something profound. Their technique could allow people to graft elements of other animals onto themselves. His colleagues didn't understand the ramifications, but Dr. Jameson realized that they had made a discovery that could reshape humanity—not even just humanity, but all species. What if science gave an individual the power to become whatever they wanted?
 
-![Clever Combo](https://media.wizards.com/2017/images/daily/cardart_UST_Clever-Combo.jpg)
+![Clever Combo](https://i.ormos.uk/76/2e/762e16a2802656678f7373a8d0c0223e8d874804e56f5f682c20f714a9499984.jpg)
 
 Clever Combo | Art by [Kev Walker](https://web.archive.org/web/20171130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 

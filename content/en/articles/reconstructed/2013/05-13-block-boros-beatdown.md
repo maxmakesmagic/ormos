@@ -77,7 +77,7 @@ If [Mark Rosewater](https://web.archive.org/web/20130513000000/http://archive.wi
 
 But that isn't to say there's a complete lack of information on the format. If you've been keeping your ear to the ground, you'll have seen some decklists. Block Constructed is in full swing on **Magic Online**, and there's quite a few decklists you can check out by poring through the tournament results [featured on MTGonline.com](https://web.archive.org/web/20130513000000/http://archive.wizards.com/Magic/digital/magiconline.aspx?x=mtg/digital/magiconline/whatshappening). 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc247_viashinofirstblade_large.jpg)
+![](https://i.ormos.uk/95/89/9589d24f09c5707eb67667145d9cc22acde666c53665d3ce0ec66b1e960c881a.jpg)
 
 [Viashino Firstblade](https://web.archive.org/web/20130513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Firstblade) | Art by [Matt Stewart](https://web.archive.org/web/20130513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Matt%20Stewart%22%5D)
 
@@ -873,13 +873,13 @@ Gavin
 
 [@GavinVerhey](https://twitter.com/GavinVerhey)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_leftOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Button_Static.jpg)](https://web.archive.org/web/20130513000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_RightOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Bottom_Static.jpg)](https://web.archive.org/web/20130513000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
+![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg)![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg)[![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](https://web.archive.org/web/20130513000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg)[![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20130513000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
 ![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  

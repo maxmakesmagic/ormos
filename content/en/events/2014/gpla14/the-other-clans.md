@@ -78,7 +78,7 @@ He's currently sitting 8-0, already clinched for Day Two. Yeah, it's pretty good
 
 On the Mardu plan, Brad Nelson, Patrick Dickmann, and Valentin Mackl are all on the same crazy little Mardu Midrange deck, and their combined win-loss record going into Round 8 was 23-1 (14-1 if you don't count byes). The deck's not "crazy" in the sense of wacky, but it's crazy because people hadn't been building their Mardu quite like it yet.
 
-![](http://media.wizards.com/2014/events/gpla14/Mackl,%20Nelson,%20Dickmann.jpg)
+![](https://i.ormos.uk/a5/f5/a5f5d1243c1800a7645815707004ba135332f5ec90019438a65d4ee6ac18181e.jpg)
 
 *Valentin Mackl, Brad Nelson, and Patrick Dickmann(left to right)*
 
@@ -100,7 +100,7 @@ Nelson, at 7-0, said "I still don't know if the deck's any good." But he's just 
 
 Speaking of solid home, Grand Prix Orlando winner Eugune Hwang has started in the King of the Hill feature match, and is yet to leave it, playing Sidisi Whip. We're going to name it after him pretty soon. Like Kibler's Temur Aggro, this deck also showed up at Pro Tour *Khans of Tarkir*, but today it's shining stronger than at any point during the weekend in Hawaii. Harnessing the power of [Sidisi, Brood Tyrant](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) and [Whip of Erebos](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos), Hwang played the deck because of how it fairs against Jeskai and Abzan, and it's yet to disappoint.
 
-![](http://media.wizards.com/2014/events/gpla14/Eugene%20Hwang.jpg)
+![](https://i.ormos.uk/b8/03/b803d50b21a7fc6d116701b1d0637bcd7bb12157e26886e5ca75c930efa42de3.jpg)
 
 *Eugene Hwang*
 

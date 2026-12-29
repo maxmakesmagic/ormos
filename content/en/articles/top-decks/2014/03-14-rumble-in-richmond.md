@@ -90,7 +90,7 @@ Last week we saw the biggest Constructed tournament in Magic's history take plac
 
 Ok, maybe that wasn't my *only* goal, but now that we're here, I have to at least mention the deck I played, especially since it was one of five [Birthing Pod](https://web.archive.org/web/20140314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) decks in the Top 8 (and one of four Melira Pod decks). I actually want to look at some of the interesting decks that didn't make Top 8, especially since the cutoff was mainly tiebreaker-based, but first let's see what the Top 8 looked like:
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td_wk10_290_chart.jpg)
+![](https://i.ormos.uk/f2/a3/f2a33d6164434b3d90a4235725e237e8d0e8b4641d356afdded8f9fb20b7d6e9.jpg)
 
 GP Richmond truly was the return of the Pod people, with twenty [Birthing Pod](https://web.archive.org/web/20140314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod)s in the Top 8, four of which were in the winning deck.
 
@@ -472,7 +472,7 @@ I'm not in love with the [Mana Leak](https://web.archive.org/web/20140314000000/
 
 One of the biggest reasons to play a Colonnade deck is the sideboard. If you can accurately predict the metagame, white has access to probably three out of the best five sideboard cards in the format:
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td_wk10_290_cards.jpg)
+![](https://i.ormos.uk/b2/de/b2de368a003f4c161ed8be837de4f8c255bebdacfc4e0eba122c321d7c9d38f3.jpg)
 
 Locking out Storm, graveyard decks, and Affinity, respectively, I love being able to side in such swingy cards. I'm not saying that you always want these cards, or that you necessarily want four of each, but that these are among the highest-impact cards available. Playing any of these on turn two against the appropriate deck just ends the game unless removed, and not many sideboard cards can say the same.
 
@@ -480,7 +480,7 @@ Besides a mix of those three, Shaheen played some other awesome cards, with [Ave
 
 I actually think GP Richmond demonstrated the diversity of Modern more than the reverse, and before we go, just take a look at the list of decks with 13–2 records or better (which paints a more accurate view than just drawing the line at Top 8):
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td_wk10_290_chart_2.jpg)
+![](https://i.ormos.uk/cf/b4/cfb48bf53c31dbdb267f79812b38563f8c4bc82604f5a53a6e3120f775d12378.jpg)
 
 Those numbers look a lot more balanced. Yes, there are more Affinity/Pod decks than anything else, but there's nothing wrong with having some best decks, and I wouldn't expect Affinity to have quite this level of success moving forward. It is the sort of deck that can be hated out, and now people should realize that they have to. Pod is a bit trickier to hate, which is actually one of the reasons I played it, but four Melira Pod decks and one Kiki Pod deck out of eighteen decks is not a terrible balance. There are also ways to take advantage of a Pod-heavy field, whether that's to play combo decks like RG Tron (it's worst matchup) or to adjust your control deck to deal with Finks and Voice, which Shaheen did.
 

@@ -59,7 +59,7 @@ But they persisted, and a quick cursory glance around the event confirmed it: [C
 
 Zac Elsik has heard it all. At Grand Prix Oklahoma City, he silenced all the critics.
 
-![](http://media.wizards.com/2015/events/gpokc15/gpokc15_elsik1.jpg)  
+![](https://i.ormos.uk/97/23/9723043042c326c85846349792455cb5d466251d41260cb9708c8908abfa148d.jpg)\
 *Zac Elsik*
 
 “My goal for Oklahoma City is to Top 8 with this deck,” he said shortly after moving to 11-1 for the tournament. “I knew in Charlotte I could have won the thing if I played a little better; my two losses were to myself. I practiced a ton for this event, and it has definitely played off.”
@@ -70,7 +70,7 @@ So far, it has. Elsik ran the table on Saturday, finishing the day 9-0 with the 
 
 After his success in Charlotte, Elsik’s *Magic* world changed. Suddenly pros like Luis Scott-Vargas and Sam Black were picking up the deck to try out, and people Elsik had never met began to approach him for advice.
 
-![](http://media.wizards.com/2015/events/gpokc15/gpokc15_elsik2.jpg)  
+![](https://i.ormos.uk/82/83/8283dce41bcd392de638e1ba410cbcdb77e9cadce7fd7acfae1951b307f62c0c.jpg)\
 *Zac Elsik introduced Lantern Control to the world, and today he’s trying to ride it all the way to the Top 8.*
 
 Elsik takes it all in stride, happy to share his deck with others and contribute to his favorite format.

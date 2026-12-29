@@ -122,7 +122,7 @@ The Oracle of Kruphix was a beautiful woman with long, black hair. She was looki
 
 The oracle turned to face her, and smiled.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk23_303_cardart_prophetofkruphix.jpg)
+![](https://i.ormos.uk/49/62/4962a2005034d7e432b1089447f8c03d79457ed5723f0294b6c6030d28f83ad5.jpg)
 
 [Prophet of Kruphix](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix) | Art by [Winona Nelson](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Winona+Nelson%22%5D)
 
@@ -170,7 +170,7 @@ The oracle turned to stare out the window again, eyes fixed on the distant horiz
 
 From her perch within the great branches of Kruphix's Temple, Kydele saw it all happen. She braced herself against the living wood with her living hands, and against the starry night with the two misty, insubstantial arms that Kruphix had given her when she awakened as his oracle.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk23_303_cardart_templeofmystery.jpg)
+![](https://i.ormos.uk/ac/3e/ac3ef3c230343510992b4be9efe96f3fbd87de51d84b9cea4410bb668a0ac2b8.jpg)
 
 [Temple of Mystery](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Mystery) | Art by [Noah Bradley](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D)
 
@@ -200,7 +200,7 @@ It was not, uncharacteristically for the god of mysteries, a question.
 
 Kydele turned to face the starry, four-armed outline of Kruphix on the horizon.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk23_303_cardart_kruphixsinsight.jpg)
+![](https://i.ormos.uk/30/f0/30f0f766b47d45c6e941c114883dae44fd335c6d60b63a749f0767ef02b5c1a7.jpg)
 
 [Kruphix's Insight](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruphix%27s+Insight) | Art by [Igor Kieryluk](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor+Kieryluk%22%5D)
 
@@ -236,7 +236,7 @@ Kruphix regarded her for a long moment before he spoke, inscrutable.
 
 *I am the oldest*, said Kruphix. *But even I do not predate mortal belief. The first time a mortal of Theros looked up into the night sky and said "I wonder...," some part of me came into existence. I am the unknown, the unknowable. I am what sits beyond the far horizon.*
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk23_303_cardart_kruphixgodofhorizons.jpg)
+![](https://i.ormos.uk/40/65/40653dfb0978d0ce696bb3b402fbb11779d6a26f85ba7216c4d258c4bb529341.jpg)
 
 [Kruphix, God of Horizons](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruphix%2C+God+of+Horizons) | Art by [Daarken](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daarken%22%5D)
 
@@ -300,7 +300,7 @@ If an oracle of Kruphix flinched from the truth, what did she have left?
 
 *Do not be*, said Kruphix. *Knowledge is cruel. It will break your heart and test your allegiances. Are you certain you want this curse?*
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk23_303_cardart_dictateofkruphix.jpg)
+![](https://i.ormos.uk/a7/8b/a78b3809a6e2253a07d0f303b8a0004c79c9e3545d51f895c6ba35c857f29d45.jpg)
 
 [Dictate of Kruphix](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+Kruphix) | Art by [Daarken](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daarken%22%5D)
 
@@ -344,7 +344,7 @@ Kydele thought for a moment about everything she had heard and seen from her per
 
 *And so*, he continued, *was Xenagos.*
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk23_303_cardart_xenagosthereveler.jpg)
+![](https://i.ormos.uk/a5/0f/a50f31f27c21ad60e5409d62ff42f3f192f3a7e29e4c80654d92a4044e104ce8.jpg)
 
 [Xenagos, the Reveler](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) | Art by [Jason Chan](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Chan%22%5D)
 
@@ -378,19 +378,19 @@ There it was. The dark, ragged edge around which they'd been tiptoeing.
 
 *The merfolk Kiora*, said Kruphix, *came here from a world whose existence was threatened by something called the Eldrazi. They are vast and terrible, the equal of any god. And they eat worlds, My Oracle. Strip the flesh from the bones of the earth and leave a dead husk, moving on to the next.*
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk23_303_cardart_itthatbetrays.jpg)
+![](https://i.ormos.uk/3b/61/3b6126814bbf170f27fe99ffba1bf1e4b561f7f85fb712c55e1565d61a82ab5f.jpg)
 
 [It That Betrays](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=It+That+Betrays) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Tomasz+Jedruszek%22%5D)
 
 *The leonin Ajani has faced an immensely powerful foe, a fellow world-walker and a dragon. He is unfathomably ancient, even to me. He seeks infinite power and immortal life. His plots span worlds and centuries, and he will spare nothing and no one who stands in his way.*
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk23_303_cardart_cruelultimatum.jpg)
+![](https://i.ormos.uk/a2/0f/a20f5b4ba363fb5879b768cbf5585b802d20546ed7b187090d33265e58dbb0d9.jpg)
 
 [Cruel Ultimatum](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) | Art by [Todd Lockwood](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Todd%20Lockwood%22%5D)
 
 *And the human Elspeth...she came here from a place called Phyrexia, an entire world of flayed skin and twisted metal, ruled over by vicious, monstrous beings who style themselves gods. It is an affront to nature, a dark parody of life that corrupts all it touches and touches everything in time. And it has already made its way from one world to others.*
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk23_303_cardart_rout.jpg)
+![](https://i.ormos.uk/f5/34/f534c5d43a5ccced43fd0701a2a4059f81cbcb6d9213f353835d695fecc29617.jpg)
 
 [Rout](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rout) | Art by [Igor Kieryluk](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor+Kieryluk%22%5D)
 

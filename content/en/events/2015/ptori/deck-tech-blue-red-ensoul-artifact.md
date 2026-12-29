@@ -79,7 +79,7 @@ Holiday nodded. "Being able to multiply by five was very important in playtestin
 
 "But it was all about making sure your non-Ensoul draws weren't embarrassing."
 
-![](http://media.wizards.com/2015/events/ptori/holiday_tech.jpg)  
+![](https://i.ormos.uk/72/95/729530d6c70ca5a3468eb2de990387d0a147ef7ff0577723dec98e2bbb16057e.jpg)\
 *Nathan Holiday was just one of the many players on the ChannelFireball / Face-to-Face team-up that brought Blue-Red Ensoul Artifact with them to battle this weekend.* 
 
 The deck does a good job of making sure the draws where it has Ensoul are gangbusters, thanks to eleven main deck artifacts costing zero or one mana, including four [Ornithopter](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter)s, three [Springleaf Drum](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)s, and four [Ghostfire Blade](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade)s. It was these last that I wanted more information on. McClain was happy to oblige.

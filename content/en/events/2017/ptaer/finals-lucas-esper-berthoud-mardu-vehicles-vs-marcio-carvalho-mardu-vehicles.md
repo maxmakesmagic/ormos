@@ -73,7 +73,7 @@ As for things Berthoud and Carvalho didn't have in common: For Carvalho, this wa
 
 Berthoud, meanwhile, had but one Grand Prix Top 8 to his name and had entered the weekend with literally zero Pro Points in the season so far, qualifying via Regional Pro Tour Qualifier. The Pro Points he already secured now would get him to Silver, sure, but he obviously wanted the trophy and the immediate advancement to Platinum that came with it.
 
-![](http://media.wizards.com/2017/events/ptaer/f_berthoud_carvalho.jpg)  
+![](https://i.ormos.uk/4e/f4/4ef4f30f1e2bd90d5730d3025408712a4458126fad2dcce40349706d10d5caaf.jpg)\
 *The finals of Pro Tour Aether Revolt came down to two players from two different countries that had two distinct bonds: A shared language, and a shared squad of cheerleaders out in the crowd.*
 
 # The Games
@@ -84,7 +84,7 @@ Two turns later, Berthoud summoned a [Thraben Inspector](https://web.archive.org
 
 For the second game, Berthoud kept a hand with three lands, three Vehicles, and [Gideon, Ally of Zendikar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar). For a while, Carvalho looked to be in a position to take advantage of Berthoud's potentially slow draw, with [Scrapheap Scrounger](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), [Thraben Inspector](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector), and [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran).
 
-![](http://media.wizards.com/2017/events/ptaer/f_berthoud.jpg)  
+![](https://i.ormos.uk/fd/2d/fd2da57c40c08445b1a7119f094df247782522ef142f24cdcd6b3950c61ba51a.jpg)\
 *Berthoud was only one game away from a lot of money and a lot more Pro Tours to play in.*
 
 But Berthoud drew creatures to crew his own [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) and [Aethersphere Harvester](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) soon enough, and successfully stalled the game. Eventually, his Heart and two [Aethersphere Harvester](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester), helped along by a Gideon emblem, ended a game which had been over in all but name for a long time.
@@ -93,7 +93,7 @@ Down two games now, Carvalho found himself with his back against the wall, and s
 
 Here, in true mirror fashion, one [Shock](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) apiece killed each player's first creature. Following that, both summoned [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) and [Pia Nalaar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar). Carvalho had [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) and got back the [Scrapheap Scrounger](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) which had been his first creature. Berthoud on the other hand was very much out of gas. He simply activated and attacked with [Needle Spires](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Spires). To make matters worse, an end-of-turn [Shock](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) even got rid of his [Pia Nalaar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar). Carvalho was moving in for the kill and reached his goal soon after.
 
-![](http://media.wizards.com/2017/events/ptaer/f_carvalho.jpg)  
+![](https://i.ormos.uk/5c/4a/5c4adc6b9f504d926f0b4d1df46e02d2e43099650e10da264fd2048111fef77d.jpg)\
 *Carvalho has been this close before to a trophy this season. He was unwilling to stop now.*
 
 The fourth game began with a series of trades: Carvalho's [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) versus [Release the Gremlins](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Release+the+Gremlins), Berthoud's Heart versus [Fragmentize](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fragmentize), [Pia Nalaar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) and token versus [Pia Nalaar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) and token, [Shock](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s versus various creatures. Eventually, however, Carvalho got [Gideon, Ally of Zendikar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) going and buried Berthoud in 2/2 Ally Knights, forcing a fifth and final game.
@@ -106,12 +106,12 @@ But it didn't last long, as Berthoud had the perfect answer yet: [Release the Gr
 
 Naturally, Carvalho was disappointed, especially since he could probably lay claim to having gotten the short end of the variance a couple of times throughout the match. But he still was happy for Berthoud.
 
-![](http://media.wizards.com/2017/events/ptaer/f_handshake.jpg)  
+![](https://i.ormos.uk/6b/20/6b200e51105ea2a0514639d1e4818ada7da3a3ba08e62b351a36df88be5f70cb.jpg)\
 *There is no bitterness among friends and testing partners.*
 
 There was a high five, and I heard the word "Platinum" and the phrase "no hard feelings" in between the Portuguese.
 
-**![](http://media.wizards.com/2017/events/ptaer/f_PTATR-20170205-34192.jpg)  
+**![](https://i.ormos.uk/08/df/08df06eb07bd76be0b71acc132fb2867171c5acbf307c0e743c3ab37fbb7eff0.jpg)\
 *Congratulations to Lucas Esper Berthoud, who defeated Márcio Carvalho 3-2 in the finals to become champion of Pro Tour Aether Revolt!***
 
 <section class="archive-deck" data-deck id="carvalho_marcio_-_mardu_vehicles">

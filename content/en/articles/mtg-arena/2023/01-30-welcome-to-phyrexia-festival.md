@@ -64,7 +64,7 @@ render_recovery: []
 
 New Phyrexia: a place of techno-organic perfection, where the weary, fleshy failures of the Multiverse are relieved of their burdens of self-determination to embrace the bliss of unified purpose, free of moral—and mortal—dilemmas.
 
-![Welcome to Phyrexia festival, February 13–28](https://media.wizards.com/2023/images/daily/one_festival_k9x8cxmcz648.jpg) 
+![Welcome to Phyrexia festival, February 13–28](https://i.ormos.uk/f7/7c/f77c08c6b1fa7f1c98e7f163a5849a978962482c585ead25f0ec2f2b8b6a6b14.jpg)
 
 Conduct reconnaissance of this layered plane of the Phyrexians, celebrate the latest set to come to *MTG Arena*, and grab ichor card styles through the Welcome to Phyrexia Festival!
 
@@ -95,7 +95,7 @@ Whenever you discard one or more nonland cards, you may exile one of them from y
 
 <table>&#10;      <tbody><tr>&#10;        <td><strong>Wins</strong></td>&#10;        <td><strong>Rewards</strong></td>&#10;      </tr>&#10;      <tr>&#10;        <td>5 Wins</td>&#10;        <td>Solphim, Mayhem Dominus<br>ichor card style</td>&#10;      </tr>&#10;            <tr>&#10;        <td>4 Wins</td>&#10;        <td>Capricious Hellraiser<br>ichor card style</td>&#10;      </tr>&#10;            <tr>&#10;        <td>3 Wins</td>&#10;        <td>Slobad, Iron Goblin<br>ichor card style</td>&#10;      </tr>&#10;            <tr>&#10;        <td>2 Wins</td>&#10;        <td>Urabrask's Anointer<br>ichor card style</td>&#10;      </tr>&#10;            <tr>&#10;        <td>1 Win</td>&#10;        <td>Sawblade Scamp<br>ichor card style</td>&#10;      </tr>&#10;    </tbody></table>
 
-![Solphim, Mayhem Dominus ichor card style](https://media.wizards.com/2023/images/daily/cardstyle_ichor_solphim.png) 
+![Solphim, Mayhem Dominus ichor card style](https://i.ormos.uk/5f/00/5f000a05a258cc54b2816c5243e2b1d80d0621b9ed1c55334bfb37c014d671e3.png)
 
 ## The Hunter Maze
 
@@ -116,7 +116,7 @@ Whenever a creature with power 4 or greater enters the battlefield under your co
 
 <table>&#10;      <tbody><tr>&#10;        <td><strong>Wins</strong></td>&#10;        <td><strong>Rewards</strong></td>&#10;      </tr>&#10;      <tr>&#10;        <td>5 Wins</td>&#10;        <td>Zopandrel, Hunger Dominus<br>ichor card style</td>&#10;      </tr>&#10;            <tr>&#10;        <td>4 Wins</td>&#10;        <td>Tyrranax Rex<br>ichor card style</td>&#10;      </tr>&#10;            <tr>&#10;        <td>3 Wins</td>&#10;        <td>Evolved Spinoderm<br>ichor card style</td>&#10;      </tr>&#10;            <tr>&#10;        <td>2 Wins</td>&#10;        <td>Cankerbloom<br>ichor card style</td>&#10;      </tr>&#10;            <tr>&#10;        <td>1 Win</td>&#10;        <td>Rustvine Cultivator<br>ichor card style</td>&#10;      </tr>&#10;    </tbody></table>
 
-![Zopandrel, Hunger Dominus ichor card style](https://media.wizards.com/2023/images/daily/cardstyle_ichor_zopandrel.png) 
+![Zopandrel, Hunger Dominus ichor card style](https://i.ormos.uk/13/bb/13bbe00e977912f285a84aa372eb307a1c3333d60007952f75fe9a108aef694f.png)
 
 ## The Surgical Bay
 
@@ -137,7 +137,7 @@ If you would proliferate, proliferate twice instead.
 
 <table>&#10;            <tbody><tr>&#10;                <td><strong>Wins</strong></td>&#10;                <td><strong>Rewards</strong></td>&#10;            </tr>&#10;            <tr>&#10;                <td>5 Wins</td>&#10;                <td>Tekuthal, Inquiry Dominus<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>4 Wins</td>&#10;                <td>Venser, Corpse Puppet<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>3 Wins</td>&#10;                <td>Unctus, Grand Metatect<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>2 Wins</td>&#10;                <td>Thrummingbird<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>1 Win</td>&#10;                <td>Quicksilver Fisher<br>ichor card style</td>&#10;            </tr>&#10;        </tbody></table>
 
-![Tekuthal, Inquiry Dominus ichor card style](https://media.wizards.com/2023/images/daily/cardstyle_ichor_tekuthal.png) 
+![Tekuthal, Inquiry Dominus ichor card style](https://i.ormos.uk/87/d3/87d32de297db045070c633325d803bd71f9b2c103fc35dea0a01df2b86064b76.png)
 
 ## The Dross Pits
 
@@ -158,7 +158,7 @@ If a creature dying causes a triggered ability of a permanent you control to tri
 
 <table>&#10;            <tbody><tr>&#10;                <td><strong>Wins</strong></td>&#10;                <td><strong>Rewards</strong></td>&#10;            </tr>&#10;            <tr>&#10;                <td>5 Wins</td>&#10;                <td>Drivnod, Carnage Dominus<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>4 Wins</td>&#10;                <td>Phyrexian Obliterator<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>3 Wins</td>&#10;                <td>Geth, Thane of Contracts<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>2 Wins</td>&#10;                <td>Bonepicker Skirge<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>1 Win</td>&#10;                <td>Blightbelly Rat<br>ichor card style</td>&#10;            </tr>&#10;        </tbody></table>
 
-![Drivnod, Carnage Dominus ichor card style](https://media.wizards.com/2023/images/daily/cardstyle_ichor_drivnod.png) 
+![Drivnod, Carnage Dominus ichor card style](https://i.ormos.uk/17/be/17be0990f68ed66087bae44e4a158da94e03926a584075d1230f82c133365e9d.png)
 
 ## The Fair Basilica
 
@@ -179,7 +179,7 @@ If a permanent entering the battlefield causes a triggered ability of a permanen
 
 <table>&#10;            <tbody><tr>&#10;                <td><strong>Wins</strong></td>&#10;                <td><strong>Rewards</strong></td>&#10;            </tr>&#10;            <tr>&#10;                <td>5 Wins</td>&#10;                <td>Elesh Norn, Mother of Machines<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>4 Wins</td>&#10;                <td>Mondrak, Glory Dominus<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>3 Wins</td>&#10;                <td>Skrelv, Defector Mite<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>2 Wins</td>&#10;                <td>Bladed Ambassador<br>ichor card style</td>&#10;            </tr>&#10;            <tr>&#10;                <td>1 Win</td>&#10;                <td>Sinew Dancer<br>ichor card style</td>&#10;            </tr>&#10;        </tbody></table>
 
-![Elesh Norn, Mother of Machines ichor card style](https://media.wizards.com/2023/images/daily/cardstyle_ichor_mondrak.png) 
+![Elesh Norn, Mother of Machines ichor card style](https://i.ormos.uk/d4/87/d4877fa4eeae0ebdbf115e76fa926d43ee610d8d3887d2ba007d6b77d6adc13e.png)
 
 ## Compleatly Outmatched Event, February 7–13
 

@@ -224,7 +224,7 @@ Feel free to share your power rankings with me on Twitter. I can be found as [@T
 
 Speaking of Twitter, you can always interact with me on Twitter to talk about which player should be the Player of the Month using the #MTGPoM hashtag. This month is a steep battle for everyone not named Antonio Del Moral León, the Pro Tour *Fate Reforged* Champion.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150306_winner.jpg)
+![](https://i.ormos.uk/04/a0/04a0225b35d00e3741b96a17adad1564fae6695c3784b80838f18f5b1aeca104.jpg)
 
 *Pro Tour Fate Reforged Champion Antonio Del Moral León*
 

@@ -78,7 +78,7 @@ Ryoichi quickly upgraded [Ainok Bond-Kin](https://web.archive.org/web/2014100500
 
 This two-for-one blowout was as devastating as the [Arc Lightning](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) in Game One, made more apparent when Soh passed his fifth turn with no action. Ryoichi wasted no time summoning [Alabaster Kirin](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin) and [Sultai Scavenger](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger). [Raiders' Spoils](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raiders%27+Spoils) put the game to a premature end. Soh's [Snowhorn Rider](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) and [Hooded Hydra](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Hydra) hit the battlefield, but were no good against the opposing flyers.
 
-![](http://media.wizards.com/2014/events/gpsha14/FM15-Ryiochi.jpg)
+![](https://i.ormos.uk/fc/f4/fcf4a7e257c958ed5efbebea0af80cb0ecc6aaef9c2a9cec020e7c8740875d58.jpg)
 
 *Yamada Ryoichi takes an eye for an eye and clinches Game Two with alarming speed.* 
 

@@ -499,13 +499,13 @@ Noah's deck was (again) quite a bit different: different creature configuration 
 
 Caw-Blade in the post–[Jace, the Mind Sculptor](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) Standard era is a bit of a different beast than Caw-Blade at its height. The mulligan decisions are different; current Caw-Blade only has one kind of nuts two-mana offensive creature (though [Squadron Hawk](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) remains awfully good). If you want to equip a Sword, you need to spend the full five mana to cast and equip it (though if you get a hit in with it, you will typically more than make that action up).
 
-![](http://media.wizards.com/images/magic/daily/td/td155_timely.jpg)  
+![](https://i.ormos.uk/db/72/db7233a46d23f42c830faa0a7bca0c262759d926e9db62f2e12b277011045fc5.jpg)
 
 Generally, Caw-Blade has the ability to play aggro-control (creature, possibly Sword up, defending the lead with countermagic backup)... but it can also play a kind of true control. All these decks play a variety of planeswalkers, so they can go planeswalker control, especially leaning on two or three copies of [Gideon Jura](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) per deck as defense. While none of them specialized in defense in particular, [Day of Judgment](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) was a part of all their sorcerous vocabularies. Expect access to this breaker if you are thinking about swarming the table.
 
 The Top 8 in total:
 
-![](http://media.wizards.com/images/magic/daily/td/td155_chart.jpg)  
+![](https://i.ormos.uk/c9/4b/c94b2fe5639551f130a01c409113db02ab7b4f644f068d0b512caaffa9053820.jpg)
 
 <section class="archive-deck" data-deck id="james_mcleods_pyromancer_ascension">
 <h2>James McLeod's Pyromancer Ascension</h2>
@@ -577,7 +577,7 @@ The printing of [Gitaxian Probe](https://web.archive.org/web/20110811000000/http
 
 From that point, winning is relatively simple. Every spell you run—say a [Preordain](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)—doubles up by itself, so one-mana draw spells turn into major-league digging and card advantage, and [Lightning Bolt](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Burst Lightning](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning) become lethal very quickly (it doesn't take too many turns once your [Burst Lightning](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning)s start hitting for 8).
 
-![](http://media.wizards.com/images/magic/daily/td/td155_pyromancer.jpg)  
+![](https://i.ormos.uk/05/99/0599444ebb733f278b50523d80694b5f8c68b10d8ba650bdf6d8adbdb6debe2c.jpg)
 
 I mentioned previously the presence of [Consecrated Sphinx](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx). One of the potential problems with [Pyromancer Ascension](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) is that configured like this, it is very dependent on actually having the Ascension in play. Especially in sideboarded games, keeping Ascension on the table is anything but automatic. [Celestial Purge](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge), [Vampire Hexmage](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage), even [Nature's Claim](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim) can make winning... inconvenient.
 
@@ -691,7 +691,7 @@ So... What next?
 
 It seems pretty clear that Caw-Blade is going to continue to prove an über-popular deck despite the recent bannings. [Karn Liberated](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated)'s Blue-Black Control, on the radar via Gerard Fabiano and Reid Duke since approximately the TCGPlayer.com event in NYC (prior to the bannings), is going to pick up in popularity if simply because of Ali's win.
 
-![](http://media.wizards.com/images/magic/daily/td/td155_sphinx.jpg)  
+![](https://i.ormos.uk/9e/60/9e6030ebe168861e3408e5c5f84da1e0b49eccfdc6d9f83c194e6aa1bd62dc04.jpg)
 
 [Preordain](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) continues to help people draw lands early and spells late. Make sure that you can handle two [Consecrated Sphinx](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx)es, because just about everyone has a pair nowadays.
 

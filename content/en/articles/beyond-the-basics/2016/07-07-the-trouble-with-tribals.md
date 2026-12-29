@@ -195,7 +195,7 @@ Let's create a very simplified situation as an example of what I mean.
 
 You are playing tribal Elves, and your opponent is playing a green midrange deck. Your opponent plays a turn-two [Runeclaw Bear](https://web.archive.org/web/20160707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear). You play a turn-two [Cylian Elf](https://web.archive.org/web/20160707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cylian+Elf). Your opponent attacks on turn three. Do you block and attempt to trade?
 
-![](http://media.wizards.com/2016/images/daily/BB20160707_Bear-derdome.png)
+![](https://i.ormos.uk/46/57/4657f0a6433929b8c8e893f63afec0e5b635948a2586bfff0282c8c9cbb794d8.png)
 
 If you're playing tribal, generally you should not block here.
 

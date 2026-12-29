@@ -54,7 +54,7 @@ render_recovery: []
 ---
 “I just want to be qualified for like one or two Pro Tours a year; I'm not asking for much.” These were Ohioan Dan Musser's remarks on his *Magic* ambitions. But you wouldn't think that if you look at the standings after Round 12 of Grand Prix Atlanta.
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_musser_points.jpg)
+![](https://i.ormos.uk/9f/29/9f291b9eda3faeab0033420e543daca6c0dfcd2b767918369e69daf81416059b.jpg)
 
 Musser is the only undefeated player left at Grand Prix Atlanta—above both the most famous Pro Tour Hall of Fame member ever, Jon Finkel, and a shoe-in eventual Hall of Famer, second-ranked Owen Turtenwald. But although he's clearly excited, he does a good job of not letting it show.
 
@@ -64,7 +64,7 @@ He Sealed deck, he said, was “definitely not a 9-0 deck.” And if you [look b
 
 Musser has been around the *Magic* scene for a long time. He's been a perennial PTQ winner in the Ohio Valley, won a Star City Open, and even played on the Pro Tour frequently over the last five years, but he's yet to truly break through. Perhaps we'll see that change.
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_musser_musser.jpg)  
+![](https://i.ormos.uk/27/2a/272a21169a273a3ae45f05fd0428ef220c6878f2eeb37d1d62aa8292b5c52ae5.jpg)\
 *Dan Musser*
 
 His friends seem to believe that breakthrough is coming. Stu Somers, who was seated next to Musser along with recent Grand Prix SeaTac winner Jarvis Yu, said that as far as the Ohio Valley goes, Musser is one of the best. He even compared Musser to last year's breakout (15) Steve Rubin. And Musser often travels to the Grand Prix events with Adam Yurchick. It looks like he's got pretty good company.
@@ -81,7 +81,7 @@ It's got power for sure. With [Quarantine Field](https://web.archive.org/web/201
 
 However nothing is “easy” when you to shuffle up and stare down Jon Finkel. The Jon Finkel. That was his Round 13 opponent.
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_musser_finkel-musser.jpg)  
+![](https://i.ormos.uk/d0/fe/d0fe7090d6df3f0207b832dbc50c80ea8606d048f8309f7f8615dd39500948e4.jpg)\
 *Jon Finkel and Dan Musser*
 
 Just one more win and maybe Dan Musser, already a household name to some, might become one to the rest. Maybe, maybe not. But either way Musser's got his priorities in check. And he's taking things one step at a time.

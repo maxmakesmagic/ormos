@@ -86,7 +86,7 @@ render_recovery:
 
 ## *Murders at Karlov Manor* Arrives Next Week
 
-![Murders at Karlov Manor logo](https://media.wizards.com/2024/images/daily/logo_mkm.png) 
+![Murders at Karlov Manor logo](https://i.ormos.uk/bd/de/bdde6b3498d81bbba13a64424ccbd033633345189347753a3594acd572297d04.png)
 
 On February 6, crack the murder mysteries rocking Ravnica with the release of *Murders at Karlov Manor* on *MTG Arena*! There's just one week left to get your preorders in before launch next Tuesday, so don't delay.
 
@@ -110,7 +110,7 @@ $49.99/€54.99
 
 *   Massacre Girl sleeve
 
-![Massacre Girl preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_mkm_massacre_girl_ue7psfwuhd9j.png) 
+![Massacre Girl preorder sleeve](https://i.ormos.uk/76/9f/769f6bcd8fd76f11a55f1650140ad2145157e377e688c5aa85bc6710eeafa1d6.png)
 
 ***Available at release (February 6)**:* 
 
@@ -130,9 +130,9 @@ $24.99/€27.49
 *   Forensic Thopter companion
 *   Alquist Proft sleeve
 
-![Forensic Thopter preorder companion](https://media.wizards.com/2024/images/daily/companion_mkm_forensic_thopter.png) 
+![Forensic Thopter preorder companion](https://i.ormos.uk/ec/ed/eced9cec1fdb75de26d90ef6e5612f8cd47ea93f0f9988f4f833919972193429.png)
 
-![Alquist Proft preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_mkm_alquist_proft_m59jrgu7dx5a.png) 
+![Alquist Proft preorder sleeve](https://i.ormos.uk/e2/18/e218f05296d9f901bfc22cb6e0a0da1d25cf3652aa9a76f0e0365916ec5c7b8a.png)
 
 ***Available at release (February 6)**:* 
 
@@ -152,7 +152,7 @@ $14.99/€16.49
 
 *   Kaya sleeve
 
-![Kaya preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_mkm_kaya_c4rhvk99xu2x.png) 
+![Kaya preorder sleeve](https://i.ormos.uk/fc/36/fc3670e511e5f8b2bcffbd0d57649f0e2d653ad1a17ad78b31d3e184c260668a.png)
 
 ***Available at release (February 6)**:* 
 
@@ -166,7 +166,7 @@ $14.99/€16.49
 
 ## A Note on Last Week's Update
 
-![Workshop Warchief card art by Zoltan Boros](https://media.wizards.com/2024/images/daily/update_maintenance_workshop_warchief.jpg) 
+![Workshop Warchief card art by Zoltan Boros](https://i.ormos.uk/5d/44/5d442edb77714542b314c0e93bea76df5e01f25b7a71737575158afd20e87138.jpg)
 
 Last week we released an update with a large download. This was part of upgrading Unity, our underlying client engine, and it sets us up to deliver future upgrades and improvements. It touched most every part of the client, which is part of why the download was so large.
 
@@ -178,7 +178,7 @@ We're still working to deliver a fix for the Sparky bug some players are hitting
 
 ## Experience *Murders at Karlov Manor* through Story Decks
 
-[![Novice Inspector card art by Fajareka Setiawan](https://media.wizards.com/2024/images/daily/hero_novice_inspector.jpg)](https://web.archive.org/web/20240129000000/https://magic.wizards.com/news/mtg-arena/murders-at-karlov-manor-story-decks-and-festival-event) 
+[![Novice Inspector card art by Fajareka Setiawan](https://i.ormos.uk/a1/93/a1931740ec487ac5b43c0e5a290251ea9cf3f4b3341a61f9bcef68218d637fcb.jpg)](https://web.archive.org/web/20240129000000/https://magic.wizards.com/news/mtg-arena/murders-at-karlov-manor-story-decks-and-festival-event)
 
 Play out the murder cases of *Murders at Karlov Manor* with five new story decks—plus a bonus non-event Brawl deck—and win showcase treatment card styles! February 27 until March 5, [join the Festival: *Murders at Karlov Manor* Story Decks event](https://web.archive.org/web/20240129000000/https://magic.wizards.com/news/mtg-arena/murders-at-karlov-manor-story-decks-and-festival-event) and play any of the five themed decks:
 
@@ -190,27 +190,27 @@ Play out the murder cases of *Murders at Karlov Manor* with five new story decks
 
 There are six card styles you can earn in the festival event:
 
-![Call a Surprise Witness showcase magnified card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_magnified_call_a_surprise_witness.png)
+![Call a Surprise Witness showcase magnified card style](https://i.ormos.uk/ee/04/ee04392a4d3dd5e7e8795d061bbbe14178ab2d644856d4f29083e5d083e77dee.png)
 
 **Call a Surprise Witness** 
 
-![Demand Answers showcase magnified card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_magnified_demand_answers.png)
+![Demand Answers showcase magnified card style](https://i.ormos.uk/49/ec/49ecf0a51d942807d9bdbdae15cae0e4eb87ee38d10c999d9f147b46fc87c361.png)
 
 **Demand Answers** 
 
-![It Doesn't Add Up showcase magnified card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_magnified_it_doesnt_add_up.png)
+![It Doesn't Add Up showcase magnified card style](https://i.ormos.uk/58/01/580103f0920092a74aaf6c8ed1253093d1dafa8265ccc503d957cc19cc2c3c95.png)
 
 **It Doesn't Add Up** 
 
-![Teysa, Opulent Oligarch showcase dossier card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_dossier_teysa_opulent_oligarch.png)
+![Teysa, Opulent Oligarch showcase dossier card style](https://i.ormos.uk/79/eb/79ebcc63370f94f10263c235fb0f89419edd5d16a296bc803a7b2558c93fdc05.png)
 
 **Teysa, Opulent Oligarch** 
 
-![Etrata, Deadly Fugitive showcase dossier card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_dossier_etrata_deadly_fugitive.png)
+![Etrata, Deadly Fugitive showcase dossier card style](https://i.ormos.uk/e0/68/e068e2c676ad7e8ce14b73989b92f079718002868f99f4646633c2ed05f15146.png)
 
 **Etrata, Deadly Fugitive** 
 
-![Trostani, Three Whispers showcase dossier card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_dossier_trostani_three_whispers.png)
+![Trostani, Three Whispers showcase dossier card style](https://i.ormos.uk/f1/59/f159abba57bf46022b539b050ea9b46e9b91efe2b9ad7b704ee43194b79ad0e9.png)
 
 **Trostani, Three Whispers** 
 
@@ -220,7 +220,7 @@ Check out the event details and decklists for [all five event decks, plus the bo
 
 ## Play with Power in *Arena Cube*
 
-[![The Arena Cube Draft, August 21–September 5, 2023](https://media.wizards.com/2022/images/daily/h2d9de8kk7g.jpg)](https://web.archive.org/web/20240129000000/https://magic.wizards.com/news/mtg-arena/arena-cube-draft) 
+[![The Arena Cube Draft, August 21–September 5, 2023](https://i.ormos.uk/29/e7/29e78ada64ecbdc9f9cfa60f66e61f5869402de0cf81b9cf0e8e296cc233554a.jpg)](https://web.archive.org/web/20240129000000/https://magic.wizards.com/news/mtg-arena/arena-cube-draft)
 
 The most powerful cube on *MTG Arena* is here, but there are only a few days left in the event! Cards in this cube are selected from among the strongest in *MTG Arena* for exciting drafting and unique play. [Read up on the strategies for *Arena Cube*](https://web.archive.org/web/20240129000000/https://magic.wizards.com/news/mtg-arena/arena-cube-draft#strategies) and [take a look at the cards you can draft](https://web.archive.org/web/20240129000000/https://magic.wizards.com/news/mtg-arena/arena-cube-draft#cardlists). Then, jump in and play before the *Arena Cube* event closes on February 5!
 
@@ -314,9 +314,9 @@ The January 2024 Ranked Season begins December 31 at 12:05 p.m. PT and ends Janu
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Cenote Scout card style + Dire Flail card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Cenote Scout card style + Dire Flail card style
 
-![Cenote Scout card style](https://media.wizards.com/2024/images/daily/cardstyle_lci_cenote_scout.png) 
+![Cenote Scout card style](https://i.ormos.uk/26/b3/26b333342eb0d208d8d57fe25af388225408d808a5e4dc2f1499a4b906d54333.png)
 
-![Dire Flail card style](https://media.wizards.com/2024/images/daily/cardstyle_lci_dire_flail.png) 
+![Dire Flail card style](https://i.ormos.uk/4b/12/4b1223d41879ace20fd80c4844169a9b863cecc0b72f7bc3cdbb8e43602e10d8.png)
 
 ## February 2024 Ranked Season
 
@@ -329,9 +329,9 @@ The February 2024 Ranked Season begins January 31 at 12:05 p.m. PT and ends Febr
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 
-![Lightning Helix card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_lightning_helix.png) 
+![Lightning Helix card style](https://i.ormos.uk/6f/ef/6fefc9bd8fa2ed205b767b76b449756fc90a4938fc1bd1a99b91357915c10ec4.png)
 
-![Steamcore Scholar card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_steamcore_scholar.png) 
+![Steamcore Scholar card style](https://i.ormos.uk/ba/c1/bac1a706daf747ebd72c469fa2f19b7a8494993e81997d67c40e9d6998fe1de5.png)
 
 * * *
 

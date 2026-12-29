@@ -98,7 +98,7 @@ I cannot wait to play with Felhide Spiritmender in drafts, Block Constructed, St
 
 ###  Player of the Month: December ([#MTGPoM](https://twitter.com/search?q=%23MTGPoM))
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/ewuqqqzhcn_twtw_wk02_potm.jpg)
+![](https://i.ormos.uk/f0/86/f086a85034e20193b98b89172f87b77916c7985db11296b8355df71266655db6.jpg)
 
 Pro Tour Hall of Famer William "Huey" Jensen is the December Player of the Month, based on his two Grand Prix Top 4 finishes during the month. He edged out Seth Manfield, who made the Top 8 of the same two Grand Prix but finished one rung lower in each of the brackets. Leading up to and continuing on after his Hall of Fame induction, Jensen has been playing Magic at the rate of players half his age. He played in more matches of December Magic than multiple permutations of Hall of Famers played in the entire year.
 

@@ -77,7 +77,7 @@ render_recovery:
 ---
 Welcome to Choose Two Week here on DailyMTG! While this is an indirect way to talk about the Commands from *Dragons of Tarkir*, the Commands themselves are representative of the idea of options in *Magic*. [Murder](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) does one thing, and it does it well, but you are limited. The card simply kills a creature and nothing else. [Dreadbore](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) offers a little variety! Charms gave you more options but, to keep the casting cost low, their abilities weren't generally all that exciting. Then Commands came along, and the idea of a versatile card that can affect a game in big way, in a variety of ways, was truly born.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DromokasCommand.jpg)
+![](https://i.ormos.uk/6b/73/6b73abdb57deeaaa16c116bc01cee6a1dad771a416942335e43f13931a990a26.jpg)
 
 [Dromoka's Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) | Art by [James Ryman](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James%20Ryman%22%5d)
 

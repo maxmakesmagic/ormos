@@ -63,9 +63,9 @@ render_recovery: []
 ---
 The *Shadows over Innistrad* Championships are coming soon to *Magic Online*, beginning with Limited Qualifiers on Wednesday, May 4!
 
-![](http://media.wizards.com/2015/images/daily/uSXmso6JbG_EN.png)
+![](https://i.ormos.uk/af/b7/afb713b052a74ee4ee61e02da09d2ebf2eb1794557edcc3d9e8fbaba985da91e.png)
 
-![](http://media.wizards.com/2015/images/daily/kAekVN1Ydr.png)
+![](https://i.ormos.uk/33/cd/33cdba687b8c1856063ab10bd448c295fc4b88811ee39b3a4c9c1ce23f354d13.png)
 
 ***Shadows over Innistrad* Championship Qualifiers**
 

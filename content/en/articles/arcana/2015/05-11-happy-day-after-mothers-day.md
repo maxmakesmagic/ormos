@@ -73,7 +73,7 @@ So Happy Mother's Day to all of our mothers, all of the mothers in the *Magic* c
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonBroodmother.jpg)
+![](https://i.ormos.uk/93/4b/934b0ef511bb45ec5b89437ab7a6ee846163a7e4ec40b3641bd36e626a28a319.jpg)
 
 [Dragon Broodmother](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Broodmother) | Art by [Jamie Jones](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jamie%20Jones%22%5d)
 
@@ -89,7 +89,7 @@ So Happy Mother's Day to all of our mothers, all of the mothers in the *Magic* c
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_SakikoMotherofSummer1.jpg)
+![](https://i.ormos.uk/24/0e/240e7a371251c654b1b623898912465be6db444ab3bd2da63352bcd3957b710b.jpg)
 
 [Sakiko, Mother of Summer](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakiko%2C+Mother+of+Summer) | Art by [Michael Sutfin](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael%20Sutfin%22%5d)
 
@@ -107,7 +107,7 @@ Orochi Shaman
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_MotherofGoons.png)
+![](https://i.ormos.uk/98/6d/986d86145a560ff94939c6ebf7b46bbc2d53a313f78aaaf3b6bf7ad348bfbdb4.png)
 
 [Mother of Goons](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Goons) | Art by [Darrell Riche](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Darrell%20Riche%22%5d)
 

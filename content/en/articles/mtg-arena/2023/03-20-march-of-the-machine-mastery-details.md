@@ -67,7 +67,7 @@ render_recovery: []
 
 ## *MARCH OF THE MACHINE* MASTERY PASS
 
-![Earn sleeves, packs, and more by completing quests to defend the Multiverse and ascend the Mastery track!](https://media.wizards.com/2023/images/daily/mom_set_mastery_nifrlflto4ln.jpg) 
+![Earn sleeves, packs, and more by completing quests to defend the Multiverse and ascend the Mastery track!](https://i.ormos.uk/74/3c/743cfc72c2d6acac806a37f4881b9c21e4f799d98b29ab3fe6c2db5c866ba603.jpg)
 
 ### AVATARS
 

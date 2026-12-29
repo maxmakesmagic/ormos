@@ -80,7 +80,7 @@ You could see the gears working in his head for a couple of seconds as it sudden
 
 Three of the people waiting for Joel Larsson were *Magic Online* Champion Magnus Lantto, World *Magic* Cup Champion Martin Müller, and Pro Tour *Dragons of Tarkir* Champion Martin Dang, who will all be playing in the event as well and will be playtesting with Larsson, just like they did for this event—as members of Team Thommo. We have talked about a lot of the super teams throughout this season, but Team Thommo has been putting up winner after winner throughout the year. They have now had team members win the last two Pro Tours with hyper aggressive (but very different) red decks. When Magnus Lantto won the *Magic Online* Championship, he did so with some very innovative and effective decks in each format. Martin Müller will be one of the youngest players in the field, but he proved himself unflappable in last year's World *Magic* Cup, when his team managed to pull off one of the greatest comeback victories in recent memory with the timeliest of [Duneblast](https://web.archive.org/web/20150807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast)s.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150807_Larsson.jpg)
+![](https://i.ormos.uk/1a/e6/1ae676bbcbe11a0ff37df80b6db4e042fd280437a484847a86d28e0e48a6e226.jpg)
 
 *Joel Larsson*
 
@@ -94,7 +94,7 @@ Normally we would be focused on members of Pantheon, ChannelFireball, or—more 
 
 In this current elite-field incarnation of the *Magic* World Championship, only one player will have appeared in all four tournaments. Yuuya Watanabe of Japan won the Player Championship in 2012. The tournament was renamed the World Championship one season later and he has been qualified for the tournament every single year since. Josh Utter-Leyton ended the season a couple of Pro Points shy of joining him in this elite club, so now only Watanabe remains.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150807_Watanabe.jpg)
+![](https://i.ormos.uk/99/ce/99cea4bfeb3ca1daf4626cabf0b43f0df06be4ae464532f9e2880c3b1ca4a7d2.jpg)
 
 *Yuuya Watanabe, the only four-time World Championship competitor.*
 
@@ -110,7 +110,7 @@ When you look at this elite field and see the experience level of the players, w
 
 Obviously, this is the predominant storyline going into the World Championship in Seattle. Can Israel's Shahar Shenhar win his third World Championship in three seasons? For the last two years, the now 21-year-old Shenhar has won the tournament in dream-crushing fashion. During the 2013 tournament, the storybook ending had Reid Duke winning the whole tournament after finishing dead last the year before. Duke was unstoppable throughout the event and his Boggles deck (an unexpected Green-White Auras strategy) seemed poised to help him write the final chapter. Still a teenager at the time, Shenhar was unfazed by talk of storybooks and took down the title even after falling into a two-game hole in the best-of-five finals.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150807_Shenhar.jpg)
+![](https://i.ormos.uk/0d/96/0d9659d49cf0069722419135d13cf8f9016e191c4a54114117bdc3bb0bd404c6.jpg)
 
 *Shahar Shenhar, two-time World Champion*
 
@@ -126,13 +126,13 @@ Is it time for Shenhar's own storybook run in this tournament to come to an end,
 
 By advancing to the finals of Pro Tour *Magic Origins*, Mike Sigrist managed to squeeze past Player of the year frontrunner Eric Froehlich for not only the PoY title but also the captaincy of the US National team at the World *Magic* Cup later this year. Froehlich was gracious in defeat and very complimentary of Sigrist, an old-school player for whom he professes tremendous respect. It's hard to be anything but respectful considering Sigrist's season, which saw him win a pair of Grand Prix and make the Top 8 in two Pro Tours after being away from the competitive *Magic* spotlight for several years.
 
- ![](http://media.wizards.com/2015/images/daily/TWTW20150807_Sigrist.jpg)
+ ![](https://i.ormos.uk/cd/e5/cde583578510b35b10849e6558cbe3619c1e785b7253a4fbed7586d8e9faa435.jpg)
 
 *Mike Sigrist*
 
 Eric Froehlich, who was just elected to the Pro Tour Hall of Fame, won a GP and played in the fourth Pro Tour Top 8 of his career this season. The two players ended up ranked No. 1 and No. 2 going into the new season, and they will have a chance to jockey for that top position with their finishes at the World Championship. They are teammates on the ChannelFireball/Face2Face Games conglomerate, and will almost certainly work together to prepare—which makes any potential matchups between them more interesting.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150807_Froehlich.jpg)
+![](https://i.ormos.uk/f0/ca/f0ca63580bc02357cdf4709ae10be1a5fceb4a5641f35a829a9908680fd89373.jpg)
 
 *Eric Froehlich*
 

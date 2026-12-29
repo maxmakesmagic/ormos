@@ -96,7 +96,7 @@ A lot of the earliest theory in *Magic* is barely even visible for newer players
 
 Good theory, in keeping with the language metaphor, doesn't add rules or vocabulary to the language; it instead directs the mind to the why of the words and grammars you use, showing you new patterns of usage.
 
-![Brainstorm](http://media.wizards.com/2017/images/daily/cardart_EMA_Brainstorm.jpg)
+![Brainstorm](https://i.ormos.uk/61/97/6197e40fd4c21f4118724836867c1e0231310155767b38fb114afcaebaf001e7.jpg)
 
 [Brainstorm](https://web.archive.org/web/20170217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) | Art by [Willian Murai](https://web.archive.org/web/20170217000000/http://gathererstage.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian+Murai%22%5d)
 

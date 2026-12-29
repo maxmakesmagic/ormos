@@ -95,11 +95,11 @@ As we showed you [two weeks ago](/en/articles/arcana/2012/01-09-dark-ascension-p
 > 
 > Mood: Your sacrifice will complete me, servant.
 
-![](http://media.wizards.com/images/magic/daily/arcana/892_ravenousdemon.jpg) 
+![](https://i.ormos.uk/a2/1d/a21df2a0545a429603b1154616703871076daf3ff39500c62cf03eac89cb582f.jpg)
 
 Ravenous Demon | Art by [Igor Kieryluk](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22igor+kieryluk%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/892_ravenousdemonpre.jpg) 
+![](https://i.ormos.uk/6b/cf/6bcf9e034de75df8a5d97d7d4c127258e52c9f66b090372eb5c9bedfc1c6c3d3.jpg)
 
 Alternate-Art Prerelease Ravenous Demon | Art by [Kev Walker](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev+walker%22])
 
@@ -115,11 +115,11 @@ Alternate-Art Prerelease Ravenous Demon | Art by [Kev Walker](https://web.archiv
 > 
 > Mood: He strikes fear into the hearts of even those who worship him.
 
-![](http://media.wizards.com/images/magic/daily/arcana/892_archdemonofgreed.jpg) 
+![](https://i.ormos.uk/f3/a2/f3a243b0bd222f432fd041c13e8d4ef80466c30794e2ab65e8ef5d0cb0ed5cb2.jpg)
 
 Archdemon of Greed | Art by [Igor Kieryluk](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22igor+kieryluk%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/892_archdemonofgreedpre.jpg) 
+![](https://i.ormos.uk/dc/62/dc62fee92937e6e0181cfba9cb36bf0e5fcbd8c6ac77dc61dd014416aef14330.jpg)
 
 Alternate-Art Prerelease Archdemon of Greed | Art by [Kev Walker](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev+walker%22])
 

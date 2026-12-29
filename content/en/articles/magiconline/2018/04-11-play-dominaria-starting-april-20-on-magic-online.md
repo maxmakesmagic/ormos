@@ -95,13 +95,13 @@ Redemptions will be guaranteed to be available for fifteen weeks, starting when 
 
 Earn trophies in Constructed and *Dominaria* Limited Leagues to earn prestige avatars! Here are the avatars for *Dominaria*: Jhoira, Weatherlight Captain is the silver prestige avatar, the *Weatherlight* itself is the gold prestige avatar, and Jaya Ballard is the mythic orange prestige avatar!
 
-![](https://media.wizards.com/2018/images/daily/P3QzgQyCmd.png)![](https://media.wizards.com/2018/images/daily/YbxuExMvgR.png)![](https://media.wizards.com/2018/images/daily/eF947oSG7r.png)
+![](https://i.ormos.uk/65/6b/656b559e3f3b85b6992849b78d0b057ec5be77fb85b9654b1ae738357cc52b37.png)![](https://i.ormos.uk/19/26/19269f6b9c8f2cd0b81d4a44d7c78dad6f9a41093d5cdab63b9069f62b16fa58.png)![](https://i.ormos.uk/53/67/53679d2152ce4f907c46e0f94dad157412b1214f5a3f84ccbc46e6e73771218d.png)
 
 # TREASURE CHEST UPDATES
 
 As is tradition, *Magic Online* Treasure Chests are being updated for *Dominaria*. The updated version will take effect starting Monday, April 23. We'll be adding a new Treasure Chest avatar (and boosting the chances of getting one instead of a Standard common or uncommon): Squee, the Immortal! Everyone likes Squee, right? You get to squee! And it's a red card! Anyway, here's the avatar:
 
-![](https://media.wizards.com/2018/images/daily/vTqgFMIIC7.png)
+![](https://i.ormos.uk/ea/8a/ea8ac77b5a6d6c4035148a10b76a39e157cb6033f30ed653be951ec6bc6ddb11.png)
 
 The curated list is going through some changes as well, of course. You can see the changes here:
 

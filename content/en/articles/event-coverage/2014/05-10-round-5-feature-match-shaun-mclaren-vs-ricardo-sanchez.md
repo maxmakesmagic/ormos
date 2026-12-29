@@ -61,7 +61,7 @@ While McLaren led off in the first game, it was Sanchez who stormed the battlefi
 
 [Mana Leak](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)s and [Lightning Bolt](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) kept [Steel Overseer](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer)s and [Arcbound Ravager](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) from unleashing an ironworks of counters, but Sanchez's existing aerial force, joined by [Inkmoth Nexus](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), kept the pressure on the Pro Tour champion.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/r5mclaren.jpg)
+![](https://i.ormos.uk/65/0c/650c6308bfc6cd239e05a13f8ff601fa1b473052deac926119f47c41b5e31fae.jpg)
 
 *Maintaining control was Shaun McLaren's plan. It wasn't successful in the first game.*
 
@@ -73,7 +73,7 @@ Sanchez didn't roar out of the gates in the second game, which gave McLaren time
 
 However, McLaren's answers began to run dry when [Etched Champion](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) appeared. Using his removal on other targets kept him in the game however, with [Restoration Angel](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) racing a potentially winning run against Sanchez's Champion – at least until the second appeared.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/r5sanchez.jpg)
+![](https://i.ormos.uk/82/a9/82a9980a23614331a1bbc7d31b7ea510e4e5672847b43cb3ee0b5078e47e6d13.jpg)
 
 *Ricardo Sanchez was racing for a victory, but ran into a wall of exact answers to force a third game.*
 

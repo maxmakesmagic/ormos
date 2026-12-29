@@ -70,7 +70,7 @@ Whether pros made it to the MPL by being a Limited master like Carvalho or by vi
 
 "I'm so excited preparing for the Invitational, I almost forgot there was a Mythic Championship in Cleveland," joked Carlos Romão. "The prize money is outrageous—it's life-changing money—and it's going to be a hell of a show."
 
-![alt text](https://media.wizards.com/2019/images/daily/fFnpVW5ila.jpg)
+![alt text](https://i.ormos.uk/71/95/7195c8e131369f4058c2f3e7eab4ae0b73fa1e2378d10e31fa3c80013dee2a0e.jpg)
 
 *Romão could barely contain his excitement for the upcoming Mythic Invitational.*
 

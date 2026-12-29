@@ -65,7 +65,7 @@ Even before the actual main event had begun, the deck was already well represent
 
 However, the changing face of Standard also allowed for other blue decks and red decks to rise to the top, not just for the deck combining the two. When we were scouting at the top tables for interesting brews earlier today, we were particularly impressed with one mono-blue and one mono-red deck.
 
-![](http://media.wizards.com/2016/events/gprim16/rim_UR.jpg)
+![](https://i.ormos.uk/69/5c/695c2713f11b4cfdf6a4153ea4db6ce258b7e278fabeebeb7b3e28aa60702f48.jpg)
 
 Paolo Pidutti started 5-0 into the tournament playing something which, admittedly, wasn't entirely new. His deck was an updated version of the combo deck based on the engine of [Jace's Sanctum](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Sanctum), [Day's Undoing](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day%27s+Undoing), and [Part the Waterveil](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Part+the+Waterveil), mainly relying on [Prism Ring](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prism+Ring) and [Engulf the Shore](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engulf+the+Shore)s for defense, with [Thing in the Ice](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) out of the sideboard.
 

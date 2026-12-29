@@ -93,7 +93,7 @@ The last piece of the puzzle people were looking for during preview week for *Co
 
 *Commander (2016 Edition)* releases November 11, but if that isn't enough to take care of your multiplayer cravings, we have the ultimate multiplayer experience coming out November 25. We announced it a while back, but we haven't yet shown you what it's going to look like. How about we do that now?
 
-![](http://media.wizards.com/2016/images/daily/eHRDguLdF8.png)
+![](https://i.ormos.uk/bc/18/bc184b9a3d6c9966c9d014a164ed82f27f9bac5132a03f7546beba25c7064425.png)
 
 # What You Might Have Missed this Weekend
 

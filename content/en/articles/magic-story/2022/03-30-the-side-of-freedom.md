@@ -86,7 +86,7 @@ Tezzeret had been known to look after himself foremost, which meant that there w
 
 Vivien adjusted her grip on her bow, holding it out for balance as they dropped down onto a lower girder suspended across the seemingly endless abyss of red smoke and industry that was the underbelly of New Capenna. Tezzeret glanced back as she landed lightly behind him, silent compared to the heavy metallic clang every time he fell to a lower rung. His long coat concealed most of his body, but given the noises, Vivien suspected a good portion of him was encased in metal of some kind. She was already trying to figure out the best place to shoot him if it came to that.
 
-![](https://media.wizards.com/2022/images/daily/3wXDKgkC8L.jpg)
+![](https://i.ormos.uk/8d/ec/8dec0647409d2a4ab9a9a5cbba3ea3a15f9c4ea144b8365cc6e029f4402c66ae.jpg)
 
 Art by: [Jake Murray](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jake%20Murray%22%5D)
 
@@ -106,7 +106,7 @@ She was still wary, but not on alert: despite his brevity, she didn't feel animo
 
 A steel web of titanic girders tightened around them, slowing their pace. Rebar, easily four times thicker than her thigh crossed between them, coated with dirt and grime that had collected into mountains over what must have been centuries. The filtered light turned faint and rusty, casting everything in an ominous hue.
 
-![](https://media.wizards.com/2022/images/daily/BOdGEBIJWl.jpg)
+![](https://i.ormos.uk/67/ba/67baab771974303f66a38e7caf3ca7c8ff7b1c0d13afa13b9321bcfc85df217f.jpg)
 
 Art by: [Christian Dimitrov](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Christian%20Dimitrov%22%5D)
 
@@ -176,7 +176,7 @@ They continued their descent through the tunnels. At once, the space opened to a
 
 "Vivien, meet Urabrask," Tezzeret said. "Praetor of the Quiet Furnace."
 
-![](https://media.wizards.com/2022/images/daily/PjnyNfWISp.jpg)
+![](https://i.ormos.uk/d2/f7/d2f77dd58a787c0eaa05dd3e63abe1a7e5f6ebffd2ca6739871d3526645e284f.jpg)
 
 Art by: [Simon Dominic](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Simon%20Dominic%22%5D)
 
@@ -250,7 +250,7 @@ Park Heights was all forced growth and carefully manicured nature. But there wer
 
 Sandwiched between them, she might have thought the Mezzio would find the balance of both worlds. But it had neither. It had all the commotion of the Caldaia, but none of the soul. Indulgence and overconsumption of others' labors reigned supreme. And everyone moved far too fast to stop and appreciate a dandelion springing, as determined as hope, from a sidewalk crack.
 
-![](https://media.wizards.com/2022/images/daily/dcxOq1kZAD.jpg)
+![](https://i.ormos.uk/c2/43/c2431ad22ff72a06368d3ae1155e7434c07b3a9b284ef2ea9833d8f802ffa190.jpg)
 
 Art by: [Sam Burley](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 
@@ -322,7 +322,7 @@ And if Elspeth didn't come, Vivien could at least find some additional Halo for 
 
 Vivien sat at the counter, a sickening purple glow turning everything plum colored, her drink included. They had offered her Halo—an overt display of power to have so casually on the menu—but Vivien had refused. She'd tried Halo once for her own curiosity and information gathering, and after it went straight to her head with a rush of wild magic, she didn't need any more. It was a false strength that risked making her overconfident. A surplus of confidence led to mistakes, and Vivien needed her better senses about her.
 
-![](https://media.wizards.com/2022/images/daily/xZaTgsoQsB.jpg)
+![](https://i.ormos.uk/2f/f1/2ff1f03cafa95a694550b2e8de630c663ab3e4bebce0de82b44d05950d03ba9d.jpg)
 
 Art by: [Scott Murphy](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Scott%20Murphy%22%5D)
 
@@ -398,7 +398,7 @@ It was harder to move freely following the incident at the lounge. The Adversary
 
 None of her previous haunts were as safe as they once were. She couldn't even enjoy the trees of Park Heights. Not when there were enemies lurking in the shadows. Keeping her head low, Vivien consulted the note she'd taken from Navy's pocket.
 
-![](https://media.wizards.com/2022/images/daily/AyF3NG5WV7.jpg)
+![](https://i.ormos.uk/ac/21/ac210583ccaf5ab17c89007bd35e01929011a0a5f940ad4cfc3bcc88f742f1f0.jpg)
 
 Art by: [Muhammad Firdaus](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Muhammad%20Firdaus%22%5D)
 
@@ -500,6 +500,6 @@ Urabrask dipped his long head. "The Planar Bridge will destroy my body when I re
 
 But, first thing's first, she needed to get to Elspeth, and the Crescendo would be her best shot. . .and Vivien never missed her mark.
 
-![](https://media.wizards.com/2022/images/daily/o1lwcJGTlK.jpg)
+![](https://i.ormos.uk/93/bd/93bdc612aed6b1999d6ff7a5d88f153ebe60624c5a023b5ad91a4630d84e244b.jpg)
 
 Art by: [Remi Jacquot](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Remi%20Jacquot%22%5D)

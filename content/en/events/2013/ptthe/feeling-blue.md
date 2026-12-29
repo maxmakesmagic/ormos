@@ -72,7 +72,7 @@ Early this morning and even yesterday, there was a lot of talk about devotion. D
 
 Earlier I spoke with Kai Budde, member of Team StarCityGames which features fellow Hall of Famers Jon Finkel, Zvi Mowshowitz, Gabriel Nassif, Patrick Chapin, as well as new inductee William Jensen, and a number of other well-respected, formidable players and deck-building masterminds. Budde, like some (but not all) of his teammates, is running a version of Mono-Blue Devotion and seemed to be pretty convinced of that deck choice. "I think [Thassa, God of the Sea](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) and [Bident of Thassa](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) are the two biggest cards to have come out of *Theros*," said the German Juggernaut. He didn't want to go into any more detail then, but now the cat is out of the bag, so let's look at some of the ways to show one's devotion to the color blue.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/budde.jpg)
+![](https://i.ormos.uk/4b/e1/4be1d148b797bc69c2091228558080c2f6239e0cb782c7bd559c88de66c7b9f3.jpg)
 
   
 *Kai Budde and the rest of Team StarCityGames saw the power of Thassa and her Bident, choosing to make great use of both cards in their decks for the Pro Tour.* 

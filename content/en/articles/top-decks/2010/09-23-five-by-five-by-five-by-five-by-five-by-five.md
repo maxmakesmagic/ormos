@@ -82,13 +82,13 @@ render_recovery:
 ---
 At the point that you're reading this, the *Scars of Mirrodin* Visual Spoiler will already be complete, and the time for new card previews will be over ... but the conversation over this powerful new set will have just begun.
 
-![](http://media.wizards.com/images/magic/daily/td/td109_somLogo.jpg)  
+![](https://i.ormos.uk/59/33/5933a8607603766754cca1e405c301250afe0a5d30b8bf0cb15a45c06eedb679.jpg)
 
 I decided to pore over the list of new *Scars of Mirrodin* cards—all five colors—and pick about five from each to talk about. With just a couple of exceptions I tried to avoid cards that already had preview articles attached to them; I am not really intending to pick "the best" cards this time around (though some of these are certainly among the best ... and one of them looks to *be* the best). Instead these cards are ones I feel to be super interesting.
 
 Last, I pulled another five preexisting cards to discuss how their fates might fare with the addition of this mighty artifact-centered set.
 
-![](http://media.wizards.com/images/magic/daily/td/td109_w.jpg)  
+![](https://i.ormos.uk/29/c1/29c1114615d3af0feeac23da5c4d858aa070e33d629f8daa030054a8e3dd49ba.jpg)
 
 In picking some candidates for white, I wanted to avoid just grabbing at ostensibly efficient metalcraft beaters. Auriok Edgewright and Auriok Sunchaser could scar a stack of opponents for life ... But *Scars of Mirrodin*—even if it provides a goodly number of sick white attackers—has a lot of interesting things to say about white.
 
@@ -120,7 +120,7 @@ Superficial stuff: A 3/3 for four mana isn't good enough for Constructed. A 3/3 
 
 However the [Turn to Mist](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Mist)-like ability attached to this card changes quite a few things. 
 
-![](http://media.wizards.com/images/magic/daily/td/td109_glimmerpoint.jpg)  
+![](https://i.ormos.uk/0b/5b/0b5b77e435740e1bbdcaf10e0baa894dd13496135012d5000a547f957a49f86d.jpg)
 
 Need a couple of life points? You can flip on and off [Kabira Crossroads](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Crossroads). You can reset a planeswalker, or move around a [Journey to Nowhere](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Nowhere).
 
@@ -150,7 +150,7 @@ I know it's early but this might be the answer to [Finest Hour](https://web.arch
 
 Can you imagine clocking someone with [Primeval Titan](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) with one of these on the 'field?
 
-![](http://media.wizards.com/images/magic/daily/td/td109_u.jpg)  
+![](https://i.ormos.uk/45/42/4542bffda9f76f93f4c5b9909c0a5f8981cc5ef41988fd0a22cbdfd5c5e2412a.jpg)
 
 Unsurprisingly, blue had a wide variety of "interesting" cards to discuss, ranging from surefire utility staples to potential game-enders (and in the case of Volition Reins, sometimes both). 
 
@@ -192,7 +192,7 @@ This card is going to be around as good as [Confiscate](https://web.archive.org/
 
 Unlike the last time [Confiscate](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate) was a decent-sized deal in Standard, now we have planeswalkers to steal. Some of them will have sizable counter tallies! Can you imagine stealing a near-Ultimate 'walker? Goodness gravy!
 
-![](http://media.wizards.com/images/magic/daily/td/td109_b.jpg)  
+![](https://i.ormos.uk/15/27/15271c794950afa7b27f1d746fa90caa2a151a201bb37be3450a979fe8ff451a.jpg)
 
 Coming into combing the spoiler, I really wanted to focus on infect / poison for a black analysis, but on initial inspection the card support doesn't seem to be there in just *Scars of Mirrodin*, alone.
 
@@ -244,7 +244,7 @@ This card is one of the biggest question marks in the set. At its best, the Blig
 
 Big upside, but again, biggest question marks.
 
-![](http://media.wizards.com/images/magic/daily/td/td109_r.jpg)  
+![](https://i.ormos.uk/cb/94/cb947f98b43f8bffcb5b0391628437be620f688d48963bb93ae4e1246a784039.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furnace+Celebration)](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Celebration)
 
@@ -254,7 +254,7 @@ I don't know that I anticipate Furnace Celebration being hella popular because i
 
 For one thing, Furnace Celebration is cheap enough that you cast play it for significant value with very little cost beyond the devotion of your third turn's mana. It makes a simple [Arid Mesa](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) even more attractive (and [Arid Mesa](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) is already a heck of a card). If Furnace Celebration is good enough, you might even see mono-red using [Evolving Wilds](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds)!
 
-![](http://media.wizards.com/images/magic/daily/td/td109_furnace.jpg)  
+![](https://i.ormos.uk/7e/09/7e09fe31f079c534ceb7a13076f33a007e52c90514a26644f50d387b86cc77e2.jpg)
 
 Other, already "good enough" threats like [Ember Hauler](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Hauler) start looking really fantastic, particularly in race situations.
 
@@ -292,7 +292,7 @@ Or ... you have [Hill Giant](https://web.archive.org/web/20100923000000/https://
 
 In short: very strategic for red, but also potentially a gamble in the grand scheme of risk and reward, at least as a main deck go-to.
 
-![](http://media.wizards.com/images/magic/daily/td/td109_g.jpg)  
+![](https://i.ormos.uk/75/1e/751e9f417eb25d61a80adfb4a517ba4c6988857759c3123555151ad91e2f54a9.jpg)
 
 Green has a number of different themes, unlike some of the other colors: creature enhancement, poison, absurdly powerful [Tinker](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)-like effects. I think that the heavy play will be concentrated to a few cards, but they may become pillars of the metagame.
 
@@ -342,7 +342,7 @@ Worse due to its cost (a bit more expensive); worse because artifacts don't just
 
 But still, [Compost](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compost) was a dominator, unavoidable for anyone playing black. If all Viridian Revel does is make your copious removal even more attractive ... Well, no. If that's *all* it does, not that exciting. But if it does just a little bit more ... hella exciting.
 
-![](http://media.wizards.com/images/magic/daily/td/td109_pre.jpg)  
+![](https://i.ormos.uk/83/e7/83e7f144f2cc5ddf7978539f4e683db984dbc13d7070586a8094a826930a9d00.jpg)
 
 Finally I wanted to spend a moment on some "already there" cards. How do these also-rans get better with a huge influx of artifacts?
 

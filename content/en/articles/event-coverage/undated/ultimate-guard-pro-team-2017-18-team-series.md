@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/UltimateGuard_Team.jpg)
+![](https://i.ormos.uk/d7/38/d7381661e814f735ce233b56326edd3e0563539269735b35bc823dcccac1235c.jpg)
 
 Featuring four Pro Tour Hall of Famers—including 2017 World Champion William Jensen—Ultimate Guard Pro Team is one of the early favorites in this season's Pro Tours.
 

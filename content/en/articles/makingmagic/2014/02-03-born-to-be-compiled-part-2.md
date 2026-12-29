@@ -173,7 +173,7 @@ Meanwhile, we were looking for ways to help fix mana. As this wasn't a set with 
 
 Okay, it was three birds.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm_wk05_285_cardheader_temples.jpg)  
+![](https://i.ormos.uk/8f/c7/8fc7b007c459095d864ad4bdbddd60629fafb2f6ad5a614706a4aeca8af3dc3d.jpg)
 
 Development was interested in having [scry dual lands](https://web.archive.org/web/20140203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5Bscry%5Damp;type=+%5B%22Land%22%5Damp;format=+%5B%22Theros+Block%22%5D). Over the last five years, Ramp;D has made a big shift in how we think about ally and enemy colors. While we still like some cards that help allies or hurt enemies, we've shifted our thoughts about the mana for two-color decks.
 
@@ -272,12 +272,12 @@ My second podcast this week is a look at how we design when we start from the fl
 
 * * *
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Launch_Details_Static.png)](https://web.archive.org/web/20140203000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Launch_BottomButton_ComingSoon_Static.png)](https://web.archive.org/web/20140203000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/16/2d/162d96148bf35a8c9b90868040395f19da6d6efc26d5921f0be7155f654da104.png)](https://web.archive.org/web/20140203000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)[![](https://i.ormos.uk/d9/e7/d9e79b7e2ab7efabd46a18707863be60e71b21dea495c0e58471451a7d784845.png)](https://web.archive.org/web/20140203000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Mark Rosewater](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_markrosewater.jpg)**Mark Rosewater**  
 [@maro254](https://twitter.com/maro254)  

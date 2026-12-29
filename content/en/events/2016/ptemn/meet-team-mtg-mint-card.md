@@ -58,7 +58,7 @@ After Tzu Ching Kuo captained the Chinese Taipei team to a win at the World *Mag
 
 "Throughout the whole of *Magic* history there has never been any Asian teams outside of Japan, and we thought we could do better than that," Lee said. He and Kuo partnered with a well-known *Magic* store in Asia to form Team MTG Mint Card, and they've since tallied countless great finishes around the world, including a further three Pro Tour Top 8s for Lee.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160804-814.jpg)  
+![](https://i.ormos.uk/8b/7d/8b7d0313fef47648db51e8d624ead77060acdd110ef794931c3043e2515457bf.jpg)\
 *Lee Shi Tian has four Pro Top 8s to his name.*
 
 The team has grown rapidly since 2012, picking up players throughout the Asia-Pacific region and recently as far away as Europe and the United States. New Zealand's Jason Chung and Australia's Paul Jackson were perfect fits for the team after Chung's Top 8 finish at [Pro Tour *Dragons of Tarkir*](/en/articles/event-coverage/undated/pro-tour-dragons-of-tarkir) and Jackson's Top 4 at [Pro Tour *Magic Origins*](/en/articles/event-coverage/undated/pro-tour-magic-origins).
@@ -69,7 +69,7 @@ Given it's been fourteen years since the Pro Tour was last in Australia, it also
 
 "I love it; I don't have to travel far. But I'm in Perth (Western Australia), so I still have to travel the farthest. Jason's flight was shorter than mine, which is crazy, and he's flying from New Zealand. It would mean the world to me to Top 8 this Pro Tour. Any Pro Tour, really, but if you can Top 8 one in your own country, it's special."
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160804-864.jpg)  
+![](https://i.ormos.uk/4b/78/4b7866bbedbfcd86d7657c5097671af9c7b4c7656197188da740b8f134a41f43.jpg)\
 *From left: Lee Shi Tian, Paul Jackson, Zen Takahashi, Andrea Mengucci, and Jason Chung*
 
 Earlier this week Hélène Bergeot announced that the 2017–2018 season would include the launch of the *Magic* Pro Tour Team Series, which was very exciting to professional *Magic* teams around the world, and MTG Mint Card is no exception.

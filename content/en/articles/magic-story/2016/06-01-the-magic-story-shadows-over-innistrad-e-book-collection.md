@@ -81,6 +81,6 @@ The files below are in ePUB and mobi formats and require a compatible e-reader
 
 Enjoy!
 
-[![](http://media.wizards.com/2016/images/daily/EBOOK_SOI_ePUB.png)](https://media.ormos.uk/fe/f5/fef5d4ed13efe210d315f2203adaf4980e0025442f9ba54e10530bcde8666df4.epub)
+[![](https://i.ormos.uk/f3/8d/f38d210cd95e1d25e173a7f11b23f15238a0ba475b9b8e0bc5ab00531bf3a33a.png)](https://media.ormos.uk/fe/f5/fef5d4ed13efe210d315f2203adaf4980e0025442f9ba54e10530bcde8666df4.epub)
 
-[![](http://media.wizards.com/2016/images/daily/EBOOK_SOI_MOBI.png)](https://media.ormos.uk/bf/72/bf724bd76c01b1857981c7ac4b0dfc1668ce628da9edafd4fdaff72a21924f45.mobi)
+[![](https://i.ormos.uk/5d/aa/5daa08e335bfa619b3e863c29814f91a7004735151a034506f2d9947ac837067.png)](https://media.ormos.uk/bf/72/bf724bd76c01b1857981c7ac4b0dfc1668ce628da9edafd4fdaff72a21924f45.mobi)

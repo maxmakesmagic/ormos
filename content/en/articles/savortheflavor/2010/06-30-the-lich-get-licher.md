@@ -79,7 +79,7 @@ render_recovery: []
 ---
   
   
-![](http://media.wizards.com/images/magic/daily/stf/stf97_t.png)
+![](https://i.ormos.uk/4c/68/4c6891eec18570dfdd9477d0468f90e522939d4fa8161293fdc0e89d7c4c2317.png)
 
 his is to testify that \_\_\_\_\_\_\_, Dark Mage (hereafter SIGNANT), on this \_\_\_the day of \_\_\_\_ (year), hereby agrees to the terms, rules, and conditions specified in this and all associated documents (hereafter COVENANT). SIGNANT agrees to assume, to the furthest extent of all applicable legal and/or mystical jurisdiction, all responsibility for the property and services rendered by the providing party (hereafter DARK FORCES).
 
@@ -125,7 +125,7 @@ Signed,
 
   
 ![](https://i.ormos.uk/48/4d/484d02ab2e0287b1c8a417fba1069995bb9f9b226d902aa46f4883dead5e3766.png)  
-![](http://media.wizards.com/images/magic/daily/stf/stf97_parchmentFooter.jpg)
+![](https://i.ormos.uk/af/e1/afe1255342977c3c7a4e3568bca22a789e52473f000002eda49e4db14bb055b3.jpg)
 
   
   
@@ -145,7 +145,7 @@ CONTRACTUAL STIPULATIONS that may be FREQUENTLY ASKED
 > *   Phylactery Lich's last ability checks your permanents for any phylactery counters, not just the specific one that it caused you to put on an artifact. For example, say you put a phylactery counter on a [Demon's Horn](https://web.archive.org/web/20100630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demon%27s+Horn) as Phylactery Lich enters the battlefield. Then you put a phylactery counter on a Crystal Ball as another Phylactery Lich enters the battlefield. Then Crystal Ball is destroyed. Since you still control the [Demon's Horn](https://web.archive.org/web/20100630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demon%27s+Horn), the last ability of neither Phylactery Lich triggers.
 > *   The game continually checks whether you control a permanent with a phylactery counter on it. The moment you don't, Phylactery Lich's last ability triggers. The ability doesn't check again, so you'll have to sacrifice Phylactery Lich when it resolves even if you wind up controlling a permanent with a phylactery counter on it by then.
 
-![](http://media.wizards.com/images/magic/daily/stf/stf97_parchmentFooter.jpg)
+![](https://i.ormos.uk/af/e1/afe1255342977c3c7a4e3568bca22a789e52473f000002eda49e4db14bb055b3.jpg)
 
   
   

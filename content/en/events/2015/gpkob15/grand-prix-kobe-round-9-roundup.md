@@ -56,7 +56,7 @@ At the end of day one there are multiple storylines coming to a close: who will 
 
 # Shuhei Nakamura (Esper Dragons) vs. Ryosuke Masuno (5 Color Aggro) - playing to be 9-0
 
-![](http://media.wizards.com/2015/events/gpkob15/R9_nakamura_masuno.jpg)  
+![](https://i.ormos.uk/5f/ba/5fbae337d6dbd5625a6d229c02193030c7dcb4fd5c3944c61027db9a3aa52818.jpg)\
 *Shuhei Nakamura (left) and Ryosuke Masuno (right)*
 
 In the first game, Shuhei quickly fell to 9 life but started powering out heavy hitters such as [Dragonlord Ojutai](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and [Ob Nixilis Reignited](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited). When Ryosuke tried to cast [Skyrider Elf](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyrider+Elf) for 5, Shuhei was forced to let it resolve. While Shuhei didn't have an initial answer, he used a pair of [Dig Through Time](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time)s to find a [Silkwrap](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) for the elf. Ryosuke was out of gas and Shuhei took a commanding lead, finally closing the game out with [Dragonlord Silumgar](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar).
@@ -65,7 +65,7 @@ The second game went exact way Shuhei drew it up. Shuhei was able to remove and 
 
 # Makihito Mihara (Abzan) vs. Takaaki Kitaoka (U/B Aristocrats) - playing for 8-1
 
-![](http://media.wizards.com/2015/events/gpkob15/R9_mihara_kitaoka.jpg)  
+![](https://i.ormos.uk/b9/5b/b95b6e6e0a0dd5d9126bb870871ac018a84d970a8f0c22af82ed6aa4273d58aa.jpg)\
 *Makihito Mihara (left) and Takaaki Kitaoka (right)*
 
 Game 1 started off with a quick transformed [Liliana, Defiant Necromancer](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Defiant+Necromancer) from Kitaoka. Mihara could not find an answer to Liliana and it quickly began taking over the game. When Mihara did finally find an answer to the planeswalker, Kitaoka's army lead him to victory.
@@ -74,7 +74,7 @@ The second game began with an early start of [Nantuko Husk](https://web.archive.
 
 # Yuuki Ichikawa (Esper Tokens) vs. Takehiro Fujimoto (Atarka Red) - playing for 8-1
 
-![](http://media.wizards.com/2015/events/gpkob15/R9_fujimoto_ichikawa.jpg)  
+![](https://i.ormos.uk/51/a6/51a6956b31e2aa261bc45a5c334ed7ac2603f46eb21dcaee21bcda66d830ddeb.jpg)\
 *Takehiro Fujimoto (left) and Yuuki Ichikawa (right)*
 
 Game 1 was over in a flash: Fujimoto began with a super aggressive start dropping Ichikawa down to 12 by the third turn. From there Ichikawa could not grab a foothold on the game and perished a few turns later.
@@ -83,7 +83,7 @@ Game 2 looked better for Ichikawa. He had early removal for Fujimoto's creatures
 
 # Yuta Takahashi (Dark Jeskai) vs. Hiroki Endo (Atarka Red) - playing for Day 2
 
-![](http://media.wizards.com/2015/events/gpkob15/R9_takahashi_endo.jpg)  
+![](https://i.ormos.uk/b6/b2/b6b206a1743a54da5f3f8463a6b4c24d33bbcc072b102345c11a4abb54b11ec7.jpg)\
 *Yuta Takahashi (left) and Hiroki Endo (right)*
 
 Takahashi was able to stabilize against the Atarka Red deck game 1 quickly with [Mantis Rider](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) and a Tasigur. The game stalled out from there, but Endo was able to use the combination of [Become Immense](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) and [Temur Battle Rage](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) to force Takahashi to block with all of his creatures to stay alive. Takahashi stabilized for a second time, but again Endo forced him to block with everything and used [Temur Battle Rage](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) again to wipe the board. Takashi stabilized for the third time in the game and Endo was finally out of gas; Takahashi was finally able to close out the first game.

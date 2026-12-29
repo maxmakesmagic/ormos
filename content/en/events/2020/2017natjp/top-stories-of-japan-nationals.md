@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_TopStories_Trophy.jpg)
+![](https://i.ormos.uk/c1/e3/c1e35aad1f752b3f367c2b9822f2635aa87f3b0604c4538a4a280e7f043da093.jpg)
 
 Japan Nationals is in the books! The Japan National Team was set and the Japan National Champion was crowned. After fifteen rounds of intense competition, what were the top stories which defined this amazing weekend?
 
@@ -67,34 +67,34 @@ Japan Nationals is in the books! The Japan National Team was set and the Japan N
 
 Napoleon once said. "A good sketch is better than a long speech." If you'd like a quick feel of how Japan National was like, let's start you off with some pictures!
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay01.jpg)  
+![](https://i.ormos.uk/8c/87/8c876d43a8272feab21b8d0ccc60635fd4c13c5b5be249a6b8703316d6157968.jpg)\
 *619 players attended Japan Nationals 2017, making it the largest Japan Nationals in *Magic* history. Players will play six Standard Constructed rounds and six Booster Draft rounds before the Top 8 cut. The top two finishers qualify for the World *Magic* Cup, while the winner walks home with the coveted title of Japan National Champion.*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay02.jpg)  
+![](https://i.ormos.uk/a3/03/a3031434a6356f0df06ca8ca281bd40ae176480f9e0ecb592ee7075b70e84a92.jpg)\
 *Pro Tour Champion Tomohiro Kaji & Associate BrandManager Hiromi Iwasaki check in with Rintaro Funabiki after he won Round 1. Aged 13, Funabiki is the youngest competitor at Japan Nationals.*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay03.jpg)  
+![](https://i.ormos.uk/70/c4/70c4a3c724dacc42543e4e35cf150945d099e7e4d89ebc00e21601f2256a2fad.jpg)\
 *The tough battles started as early as Round 2 for even the best players in the room. Early in the day, we saw Pro Tour Hall of Famers Kenji Tsumura and Shuhei Nakamura paired against each other in an Energy mirror match.*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay04.jpg)  
+![](https://i.ormos.uk/be/fd/befdeee4008a7e5dc5b4d69a539caf488b969900d4079a261834e15d8611dffa.jpg)\
 *Nationals is an important event where even the most accomplished of veterans cannot pass up a shot at being the National Champion or qualifying for the World *Magic* Cup. Pro Tour Kobe 2004 Champion Masashiro Kuroda was sighted having a great time winning with White-Green Ramp! He was one of 41 4-0 players by the end of Round 4.*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay05.jpg)  
+![](https://i.ormos.uk/52/1f/521f7678566b30606fb09db50976a23d4b2e5c88dffaa0acc4a1b5923b88ef6d.jpg)\
 *For the comfort of all attendees, a catering service is usually provided at major Japanese events. Rich Hagon poked fun at the standee, causing Rashad Miller and myself to chuckle. "You can only eat here? Oh no, we're going to die in the booth."*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay06.jpg)  
+![](https://i.ormos.uk/2a/f2/2af235569edf649d980417e8b662ea942f2ff14be5d6c18c89b3203c9ad075b2.jpg)\
 *This is face you make when your God-Pharaoh's Gift gets [Dispossess](https://web.archive.org/web/20170910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispossess)ed. Naturally, Yuuki Ishikawa lost his match in Round 4 proceeded to the Booster Draft rounds with a hilarious frown.*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay07.jpg)  
+![](https://i.ormos.uk/3d/60/3d60c703b193bc5352697ab65d1dccdf2891f3c4fbdb41a59aeec55d43c6f1f5.jpg)\
 *As the rounds progressed, the titans quickly rose to the top. Picture is Pod 2 of Draft 1, where Kazuyuki Takimura, Kentaro Yamamoto, Riku Kumagai, Yuuya Watanabe, and Keita Kawasaki will be pitted against one another.*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay08.jpg)  
+![](https://i.ormos.uk/db/d8/dbd88b158642ccb9e6122ed605f05876aa8399325c6e356289b19f92c363275a.jpg)\
 *You know that you're in good shape when you've got a nice White-Black Zombies base before even heading to Pack Three!*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay09.jpg)  
+![](https://i.ormos.uk/03/b3/03b3224179d35812a4ecf9b6eff96244b59d77f1b88e5b3daa1e6561077bf303.jpg)\
 *Shota Yasooka lost out against Yuuya Watanabe in the race to become Japan Team Captain. However, he shrugged it off by steamrolling through the Swiss Rounds to make the Top 8.*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_PhotoEssay10.jpg)  
+![](https://i.ormos.uk/a0/3e/a03e63f5251e58f2b0f341eae82e9e5708ded95680286dcb366332c662f0785d.jpg)\
 *Shota Yasooka, Ryoichi Tamada, Yuki Matsumoto, and Riku Kumagai are the the four players to take an intentional draw and lock up a spot in the Top 8. Four other win-and-in matches will determine who joins them.*
 
 # Walking Down the Nationals Memory Lane
@@ -105,7 +105,7 @@ To get a few perspectives, we've decided to speak to a judge, a coverage comment
 
 ### Judge: Kensaku Otake
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_TopStories_Otake.jpg)
+![](https://i.ormos.uk/90/a2/90a2521df02fa9350aa726e51a9ebefa61bf51b62fd6ba6cdd508c4a3dabf2b5.jpg)
 
 Kensaku Otake had been a Level 2 judge and scorekeeper. As one who frequented Premier Events, Otake was certainly no stranger to Nationals. In fact, during the previous Japan Nationals in 2011, he judged in the main event.
 
@@ -117,7 +117,7 @@ Well, the only thing that is constant is change, right? Organized Play has const
 
 ### Coverage Commentator: Tsuyoshi Fujita
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_TopStories_Fujita.jpg)
+![](https://i.ormos.uk/02/46/024664c746527838121b997bc739d360c688de87d432800ec4fd9bcaa19cf18c.jpg)
 
 Tsuyoshi Fujita won Japan Nationals in 2004, solidifying himself as one of Japan's greats. After that, he continued to excel in the professional scene and became the first Japanese player to be elected into the Pro Tour Hall of Fame.
 
@@ -133,7 +133,7 @@ He also thought that the barrier to enter Nationals should be set higher, becaus
 
 ### Pro Player: Tomoharu Saito
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_TopStories_Saito.jpg)
+![](https://i.ormos.uk/69/f6/69f67c12405045d934f27d29616f837aa2f95ef5a8e344c29c38ef0e8493a02f.jpg)
 
 "I'm really glad to see Nationals coming back. It is a big event for us and everyone is really excited about it. We are passionate about our own country and there is no other event that we feel so strongly about."
 
@@ -247,7 +247,7 @@ Nonetheless, here's Yukuhiro's decklist for your viewing pleasure. He's won our 
 
 I try to steer clear of sensationalistic claims but wouldn't you also agree that this weekend's Top 8 goes down in history as one of the most stacked ever?
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_TopStories_Top8Group.jpg)  
+![](https://i.ormos.uk/e0/ec/e0ec5af0583613804abbeb7fa3a6368a0400a7c9aaf48349ba0bb03c1c078c60.jpg)\
 *(Clockwise from top left) Yuki Matsumoto, Yuuya Watanabe, Yuuta Hirosawa, Takesi Hattori, Riku Kumagai, Kenta Harane, Ryoichi Tamada, and Shota Yasooka!*
 
 Yuuya Watanabe was already qualified for the World *Magic* Cup as the Team Captain. Shota Yasooka lost his spot to Watanabe on tiebreakers but decided it wasn't too difficult to crack the Top 8 anyway. Ryoichi Tamada's placed second at Pro Tour Battle for Zendikar, and has six Grand Prix Top 8s with a win in Manila earlier this year.
@@ -266,8 +266,8 @@ When the dust settled, it was Harane who emerged victorious but his work was not
 
 Regardless, the line-up of Watanabe, Yasooka, and National Champion Harane gave the entire Japanese community great hope at the upcoming World *Magic* Cup. Once again, congratulations to Yasooka for making the team and also Harane for winning it all!
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_JapanNationalTeam.jpg)  
+![](https://i.ormos.uk/4a/e5/4ae533a6748bb81bb49451bad919a5433a01e92ae8ee15e94dedb58e924703e5.jpg)\
 *Japan National Team 2017: Kenta Harane, Yuuya Watanabe, and Shota Yasooka.*
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_TrophyShot.jpg)  
+![](https://i.ormos.uk/83/65/836571667dc975bbaea54c056f47a60256c4b21bf7b2433b60a6c855e2d4b663.jpg)\
 *Congratulations to Kenta Harane, the 2017 Japan National Champion!*

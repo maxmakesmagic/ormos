@@ -70,7 +70,7 @@ Both of these players came into Grand Prix New York with three byes. The fourth 
 
 Head Judge Damian Hiller picked up his microphone, “Feature matches for round four! Brad Nelson vs. Jon Finkel...”
 
-![](http://media.wizards.com/2016/events/gpny16/gpny16_clash_nelson.jpg)  
+![](https://i.ormos.uk/b1/bc/b1bcc7121fc08273e7db9d6fa7bc2fe6a485ea025108a209eeee1fcc022d1e76.jpg)\
 *Brad Nelson*
 
 The entire hall murmured and the two giants of the game made their way to the feature match.
@@ -83,7 +83,7 @@ Nelson won the roll and tried to apply pressure but Finkel's [Reflector Mage](ht
 
 Things seemed stagnant for the next few turns, but the combination of [Eldrazi Displacer](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) and [Brood Monitor](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Monitor) with [Cryptolith Rite](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptolith+Rite) on the table soon meant that Finkel would be able to produce a massive army and repeatedly bounce Nelson's entire army. Nelson picked up his cards and was ready for a second game.
 
-![](http://media.wizards.com/2016/events/gpny16/gpny16_clash_finkel.jpg)  
+![](https://i.ormos.uk/f5/ff/f5ff2229a337541ad13de4793da811d47551e3fa62d7e2765843e7c5fc1a90d0.jpg)\
 *Jon Finkel*
 
 The second game seemed to be a bit closer, but soon [Eldrazi Displacer](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) came to the party for Finkel and things got awkward again. Nelson tried to manuever his way to victory and was even able to counter a [Collected Company](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) with [Dispel](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Dispel).

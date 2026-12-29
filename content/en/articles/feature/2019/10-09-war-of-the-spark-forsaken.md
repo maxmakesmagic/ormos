@@ -61,7 +61,7 @@ archive_source:
   sha256: 3b352f175d9028e4587a1e2e96107980cbc648410e0bbcafa47b323b5bbec335
 render_recovery: []
 ---
-![<em>Forsaken</em> book cover](https://media.wizards.com/2019/images/daily/CrX3a3NyRI.jpg)
+![<em>Forsaken</em> book cover](https://i.ormos.uk/fa/f0/faf0e236be55c427f816bd87a7d9c3061aecb0e8e09fd1a6787a9d870d2f40e7.jpg)
 
 The war is over and Nicol Bolas has been defeated, but the story goes on. In *War of the Spark: Forsaken*, the next thrilling *Magic: The Gathering* adventure, uncertainty reigns. In the new novel written by Greg Weisman, learn more about what comes next for the heroes of the Multiverse.
 

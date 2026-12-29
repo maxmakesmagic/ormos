@@ -52,13 +52,13 @@ Game 1 was a thrilling exchange of massive tempo swings and evasive creatures.
 
 After mulligans on both sides of the table, the players had different but equally effective routes to draw out of early mana woes. Hideki with [Ordeal of Thassa](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa) on [Omenspeaker](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker) and Terry with [Warriors' Lesson](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warriors%27+Lesson) on a pair of [Wingsteed Rider](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider)s.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r5_tsujimoto.jpg)
+![](https://i.ormos.uk/e9/b5/e9b580f701e8c41e5f726a83cb5dc7eb344106e4137df14d86f442a0d4f82bef.jpg)
 
 *Hideki stuck on Islands*
 
 [Griptide](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) netted Hideki the first tempo advantage in the race between the Thassa favoured and unblockable ([Aqueous Form](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form)) [Omenspeaker](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker) and Terry's pair of 3/3 [Wingsteed Rider](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider)s.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r5_soh.jpg)
+![](https://i.ormos.uk/5c/94/5c94b3179be74bda6c98e5b08e18eee5ca65d4bfbc6cd85c6870a1aa8a5503e3.jpg)
 
 *Terry pondering the impact of the Tempo Swing*
 

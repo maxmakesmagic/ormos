@@ -73,7 +73,7 @@ render_recovery:
   - Decklist
   occurrences: 16
 ---
-![Celebrity Cup Logo](https://media.wizards.com/2019/images/daily/GUJ7lr9PsT.png)
+![Celebrity Cup Logo](https://i.ormos.uk/08/70/087083e0f1c0fe1586e2745c170d685315b94b1d05cf56d7f21144d66852316d.png)
 
 The *Magic* Celebrity Cup will pit 36 influencer celebrities and *Magic* experts from France, Germany, and the United Kingdom head to head in intense (but very friendly) competition on behalf of their countries! There's no prize on the line, just sweet, sweet pride and glory.
 

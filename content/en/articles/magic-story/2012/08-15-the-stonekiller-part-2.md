@@ -99,7 +99,7 @@ Lia bit the hand that pulled the bag off her head. Something yelped, but didn't 
 
 "I'm Nira," it said softly. "And I'm sorry we had to meet this way."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_sunstriker.jpg)  
+![](https://i.ormos.uk/ff/83/ff834d1fc775d627248baadf4d4253fc08976256af174d0906fa2773ee7c64b3.jpg)
 
 Lia stared up at a cat-like person and decided it was a girl. Three more of cat-people stood warily by, as if they felt threatened by the tiny girl glowering at them. Boys, she decided. They had manes.
 
@@ -111,7 +111,7 @@ Lia stared up at a cat-like person and decided it was a girl. Three more of cat-
 
 "Haven't you seen a nacatl before?" Nira seemed surprised. "We're Sunstrikers. Our pride is loyal to the great teacher, Ajani. It's our sworn duty to keep his lands safe."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_souls_magesty.jpg)  
+![](https://i.ormos.uk/9f/40/9f405ce043baed97a78b3d01191038a90c1bd5664857dbb0a805bb27f172162c.jpg)
 
 "These aren't his lands," Lia said petulantly.
 
@@ -129,7 +129,7 @@ The Sunstriker looked over her shoulder, as if hoping her companions could make 
 
 "To the ruins here in the mountains," Nira told her. "If you don't help us, they will die. I wish you didn't have to hear that, but it's the truth."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_dragonskull_summit.jpg)  
+![](https://i.ormos.uk/60/2a/602a2ff1ca25479cf9cc7f6594f81a8e528b44f58a746e23e685d77b71cece85.jpg)
 
 Lia thought of her father and how tall he was. She couldn't imagine anything that could hurt him. "Let's go see my father. And my mother is a mage. She helps people all the time."
 
@@ -151,7 +151,7 @@ Lia stared at her with awe. *Lia galloped by on her white horse, and Eos Castle 
 
 Nira unsheathed her sword. With the tip of the blade, she hurriedly drew in the red dirt. Lia watched her curiously.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_greatsword.jpg)  
+![](https://i.ormos.uk/bc/67/bc67745a91eb0a3bed9bb57e89895dbf2062ad654fb81c81693672ffc581b021.jpg)
 
 "Like you, a dragon has a spine," Nira told her. "But unlike you, some dragons have a large plate that connects to every rib. It's also where the wings attach. We call it the keystone."
 
@@ -175,7 +175,7 @@ Lia nodded. She couldn't believe what she was hearing. Her, a warrior?
 
 "In my language, *kaa* means 'power,' Nira said. "You are now the warrior, Kaa-lia. You will kill the keystone. And you will bring your family home."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_blood_cultist.jpg)  
+![](https://i.ormos.uk/0c/6d/0c6dbba5f53d5d9b3e46e11641e7d5d36d37289b0fa5b676b924371badcc8d76.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kaalia+of+the+Vast)](https://web.archive.org/web/20120815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaalia+of+the+Vast)
 
@@ -197,7 +197,7 @@ Kaalia whimpered, but Nira didn't move. She was watching the scene below intentl
 
 As the sun disappeared behind the dark mountaintops, a line of black-clad people shuffled silently into the arena. Strips of black cloth crisscrossed around their throats. Kaalia didn't see her family, or anyone from the village either.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_demons_herald.jpg)  
+![](https://i.ormos.uk/b8/dd/b8ddbb62717783195deb02af21c6b12e3fd1bafbb0d569ca43409fa230bf42f4.jpg)
 
 "Those are his servants," Nira whispered.
 
@@ -213,7 +213,7 @@ During an earlier reconnaissance mission, Nira had discovered pockmarks along th
 
 As Kaalia climbed, the rough surface scratched her hands. The servant's chants grew louder and more demanding. A thunderous boom shook the earth, and the servants shrieked in pain. Their palms had simultaneously split open. Droplets of blood began to cascade upward into the sky. Kaalia looked down at Nira in horror. *Skin couldn't rip open on its own. Blood didn't rain up*.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_servant_of_nerfarox.jpg)  
+![](https://i.ormos.uk/e5/20/e52081ea422db69324456c8abf34c439ba40bf2dea88229b26b87bfc7d4bc8ce.jpg)
 
 "If you destroy the keystone, the bones will fall," Nira encouraged her. "All this madness will end."
 
@@ -225,7 +225,7 @@ Nira drew her sword. "Do it now!"" she ordered Kaalia.
 
 Kaalia crouched in front of the keystone. Her feet kept slipping between the gaps in the spine. *I'm going to fall.* Just inches below her, the hanging bones undulated with magic she couldn't comprehend, fusing together and then falling apart. It was hypnotizing. Kaalia didn't want to look away. *If I look away, I'll fall.*
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_bone_splinters.jpg)  
+![](https://i.ormos.uk/70/92/7092a94c03c1abc5e0356b9b4bda709ce61ea56e797bb28c9b68194089a633fa.jpg)
 
 "Kaalia!" Nira shouted. She pounced at the bald man, but he dodged her strike and countered. Nira raised her sword to block, but the force of his blow almost knocked her off the walkway. For a leathery scrap of a man, he was unnaturally strong.
 
@@ -249,7 +249,7 @@ With cat-like grace, Nira leapt after her. In mid-air, she encircled Kaalia in h
 
 A blast of energy radiated out of the ground, which split open and left a jagged scar across the arena. Bones and bodies flew like feathers in the wind. Kaalia slammed against the arena wall, frantically shielding her face from the debris that tumbled around her. *He* arose from the rift that now cut across the floor. His wings cracked and snapped as he ascended slowly into the night sky.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_nefarox.jpg)  
+![](https://i.ormos.uk/20/e6/20e64a90b28c7e336d45a4766a777d7a745264751865f7858f3a68ea04ada097.jpg)
 
 It was as if the entire world has narrowed to a single point—him. He whipped his blade through the air, and the screams of the dying echoed through the valley. Fighting for consciousness, Kaalia glimpsed an image of the Sunstriker's face swirling in the smoke above her, and then the world went black.
 
@@ -257,7 +257,7 @@ When Kaalia awoke, a weak sun was rising in the east, casting a white pall over 
 
 She knelt beside the last place Nira had laid. Kaalia felt empty. Like her insides had been ripped out, and there was just shadows left instead. *I'll kill the demon. I don't know how yet, but I'll find a way to make him suffer.* Out in the vast wilderness, that is where she would find her revenge.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur208_kaalia.jpg)  
+![](https://i.ormos.uk/1d/10/1d105d57684fc773c0b648a0a512542b77774f0789604f85e8ad387c2477fccb.jpg)
 
 * * *
 

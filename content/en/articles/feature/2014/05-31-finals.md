@@ -77,7 +77,7 @@ Merjan: Blue-Red Midrange
  Esteves: Blue-Green Midrange  
  Jaudy: Red-White Aggro 
 
-![](http://media.wizards.com/events/2014/gpsao14/Final_Draft.jpg)
+![](https://i.ormos.uk/cd/01/cd0166b25f110f82af949ba83a86a7c512ca23b3e3adcc4f723de2d4d0e22e8d.jpg)
 
   
 
@@ -87,7 +87,7 @@ Merjan: Blue-Red Midrange
 
 The two wasted no time getting down to business, and Choji got an early advantage thanks to [Pain Seer](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain+Seer). First he cleared a path for it with [Nyx Infusion](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx+Infusion), and then Esteves's replacement creature was [Karametra's Acolyte](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%27s+Acolyte), unable to kill it in combat. Choji continued on the path of the slow blade with [Akroan Horse](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Horse). Esteves summoned an [Arbiter of the Ideal](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbiter+of+the+Ideal) that threatened to blow the game wide open, but Choji was ready with [Silence the Believers](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers). 
 
-![](http://media.wizards.com/events/2014/gpsao14/Final_Choji.jpg)
+![](https://i.ormos.uk/60/a5/60a517cc093ad967f59e17fa36082f8fde72dae606d5115d40c8b66370fd879a.jpg)
 
   
 
@@ -99,7 +99,7 @@ When Estevez last looked over, it seemed like Brandt was building a solid defenc
 
 I don't know if you've ever had the pleasure of working with Big Ol' Iroas, but let me assure you, he is a treat. Not even [Dictate of Erebos](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+Erebos) could slow down the tide of Jaudy's forces, and he took the first game. 
 
-![](http://media.wizards.com/events/2014/gpsao14/Final_Iroas_Jaudy.jpg)
+![](https://i.ormos.uk/dd/a2/dda2bb184b03dc598167541c815fececb18dc020f6d76ad819ab0aa40408a732.jpg)
 
   
 
@@ -115,7 +115,7 @@ The first game had proceeded strangely. Merjan had stumbled on mana and was forc
 
 He started to assemble an army. Vieira saw the game slipping away from him and went for a desperate plan. With [Hubris](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hubris) and [Sudden Storm](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Storm) he cleared a path for his attackers, dropping Merjan down to just three life. In his hand he had [Gods Willing](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing). If Merjan couldn't field two creatures of different colors, the game would be his. However, Merjan wasn't going to fall into that trap. [Borderland Minotaur](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Minotaur) and [Deepwater Hypnotist](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepwater+Hypnotist) made sure that the path was blocked, and from there a manifest Keranos made short work of Vieira. 
 
-![](http://media.wizards.com/events/2014/gpsao14/Final_Keranos_Merjan.jpg)
+![](https://i.ormos.uk/73/7e/737eda3bf4ff7c70c8ee1252152d35401f95d65ce8b2a08ce255d22335a0c65c.jpg)
 
   
 

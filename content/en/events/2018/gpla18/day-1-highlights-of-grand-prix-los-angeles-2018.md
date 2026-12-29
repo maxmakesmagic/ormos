@@ -60,7 +60,7 @@ From new play choices to the Player of the Year race, here are the moments that 
 
 Mark Herberholz is a name you may not have heard in recent years – at least not outside of the Pro Tour Hall of Fame conversation – but he’s one the more pivotal figures in the history of deckbuilding in *Magic.* With his renowned deckbuilding prowess and strong-but-not-slam-dunk resume, “Heezy” is often a topic of discussion in the Hall of Fame voting process every year.
 
-![](http://media.wizards.com/2018/events/gpla18/GP_LA18_Heezy1.jpg)
+![](https://i.ormos.uk/58/e4/58e408e74dede3a3f843aed22d2d5cb773188a0bf4874c023e81d70b898d09d9.jpg)
 
 “When the Hall of Fame first started I was still on the Pro Tour – I had three Top 8s and I thought definitely going to get in because my career was still doing," he explained. “But it didn’t happen and eventually I was off the tour with a family and a full-time job. I saw people with resumes similar to my own getting in, and I thought that would be when I would make it. But it never happened."
 
@@ -86,7 +86,7 @@ Now Herberholz is back on the Pro Tour, and he’s determined to make the most o
 
 “The plan is to hook up with the old crew and get back to the old days of brewing," he explained. “I love the Hall of Fame conversation, and anyone who wants to talk about it can hit me up – and I’m coming back to put up another finish."
 
-![](http://media.wizards.com/2018/events/gpla18/GP_LA18_Heezy2.jpg)
+![](https://i.ormos.uk/c2/83/c283ceb2a60f61444c29e68a54f7a5f74130537f2999e39e1f98d203c5e1831a.jpg)
 
 # Innovations in Standard
 

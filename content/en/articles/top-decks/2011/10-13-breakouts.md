@@ -194,7 +194,7 @@ As I might have mentioned last week, I got to spend this past weekend in Nashvil
 
 Additionally and in other news, I got to see, first-hand, some of the breakout decks of the upcoming Standard. Here is how the Top 8 bore out (and more on that in a moment):
 
-![](http://media.wizards.com/images/magic/daily/td/td164_chart1a.jpg) 
+![](https://i.ormos.uk/09/f7/09f709d9c99722fb11b6b6e980b1f6f2d73bc80a4c57a2ab93368a36ed37d5b6.jpg)
 
   
 
@@ -273,7 +273,7 @@ Brian Sondag's Wolf Run Green deck was the winner of the Open, and probably the 
 
 *How does this deck work?* 
 
-![](http://media.wizards.com/images/magic/daily/td/td164_kessig.jpg) 
+![](https://i.ormos.uk/87/6b/876b63cf3ef19b55bff8b592c9cf235a658ac1a829d9b83e9974ca73f3e6d136.jpg)
 
   
 
@@ -406,7 +406,7 @@ It looks like many other Blue-Black Control decks... until you realize it doesn'
 
 This deck features all different kinds of one-for-one removal spells—Dismember, Doom Blade, Go for the Throat... even Victim of Night, but not too many of any one kind—the main theme between them being instant-speed access and synergy with Snapcaster Mage.
 
-![](http://media.wizards.com/images/magic/daily/td/td164_snapAndFriends.jpg) 
+![](https://i.ormos.uk/02/dd/02ddced94acf73ad90244c660ae6787242fbc943502c4016cfe1c7932dcbc69c.jpg)
 
   
 
@@ -422,7 +422,7 @@ How does the returning Divination work in this deck?
 
 Essentially Divination is a two-for-one for only three mana; Think Twice is a two-for-one but costs five total mana. There are lots of arguments you can make for one draw spell or the other (they are both Constructed playable), but for the purposes of this deck it is more useful to focus on what is great about this card in this deck.
 
-![](http://media.wizards.com/images/magic/daily/td/td164_vs1.jpg) 
+![](https://i.ormos.uk/70/48/704812fa5c6f92813be63140dff128f71e14e23b9ab695e300a46b0edd5dae43.jpg)
 
   
 
@@ -842,7 +842,7 @@ Solar Flare is powerful (as is, admittedly, getting a Phantasmal Image and expla
 
 You can take away a deck's Stoneforge Mystic, rotate its Squadron Hawk, and deprive it of the best planeswalker in the history of cardboard... but apparently you can't keep a good Sword down.
 
-![](http://media.wizards.com/images/magic/daily/td/td164_feastSword.jpg) 
+![](https://i.ormos.uk/cf/20/cf2071571304170b1cdf36a60ea58725de8991e4042257bdcb4ade74954a6a90.jpg)
 
   
 
@@ -926,7 +926,7 @@ RDW did not follow up on [last week's](/en/articles/top-decks/2011/10-06-innistr
 
 If you feel, at this week's 2011s, that you are stabilizing against RDW, and are about to tap out for a big six to take over, look at your life total, ask your opponent how many cards he or she has, refer to your own mana and possible countermagic access... and think (at least) twice before doing anything rash. Because I saw Nick drop the solo Traitorous Blood squarely into the center of the table against a tapped-out Sun Titan in the feature match area, and it was absolutely filthy. If memory serves, his opponent had attacked the previous turn with Gideon Jura. Respeck.
 
-![](http://media.wizards.com/images/magic/daily/td/td164_bloodyTitan.jpg) 
+![](https://i.ormos.uk/72/94/72946bf94ed960bb5b72a25d4c7794009ca75d086ea5a4f5d691ee978e5c2835.jpg)
 
   
 

@@ -140,13 +140,13 @@ Okay. So let's say you've ended up with a Prerelease pack in your hands. What ca
 
 Your Prerelease pack will look like this:
 
-![Prerelease Pack](https://media.wizards.com/2020/images/daily/en_w6YNwWaJU8.png)
+![Prerelease Pack](https://i.ormos.uk/c7/d8/c7d8a50013943689ec0f3de39bd19737a630f4480220d75e1aba249844f790b0.png)
 
 Inside, you'll get six *Zendikar Rising* boosters . . . plus, a random stamped rare or mythic rare card as your Prerelease foil that could be any rare or mythic rare in the set!
 
 Then, of course, you'll get a couple other goodies—like a spindown life counter to keep track of your life total. Actually, you know what? Let's just crack open a Prerelease pack and take a look!
 
-![Everything you get inside](https://media.wizards.com/2020/images/daily/en_ZquU988efI.png)
+![Everything you get inside](https://i.ormos.uk/cf/b7/cfb7fb21c36deba39b75208fe2de7b71f6df1d2b15ba6fd1cb9b588116d4f9f9.png)
 
 Excellent! Lots of cool stuff for your adventure there.
 
@@ -186,7 +186,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 
@@ -288,7 +288,7 @@ While you're at your store to pick up Prerelease packs, you can also buy other t
 
 *Zendikar Rising* also has two Commander decks! Be sure to talk with your store about these as well.
 
-![ZNR Commander Decks](https://media.wizards.com/2020/images/daily/en_kjs2QYUIVN.png)
+![ZNR Commander Decks](https://i.ormos.uk/74/13/7413801f4e0872d172e469eff083286a1ecfa5c809b8cf5562ef9aa3da3dc370.png)
 
 # The Mechanics of *Zendikar Rising*
 

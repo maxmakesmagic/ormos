@@ -74,7 +74,7 @@ So what gives you the best chance to change a loss into a win?
 
 The problem is that this question is often very difficult to answer. We use concepts like card advantage, tempo, inevitability, and investment to break things down into smaller, easier to understand pieces. However, it's crucial to remember the not-so-simple "simple question" that underlies it all.
 
-![](http://media.wizards.com/2015/images/daily/cardart_turnthetide.jpg)
+![](https://i.ormos.uk/f6/3d/f63dc554510331f30495e421bacc502a4639a30fc7fa42f760c375b409ca49fc.jpg)
 
 [Turn the Tide](https://web.archive.org/web/20150420000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+the+Tide) | Art by [Jason Felix](https://web.archive.org/web/20150420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Felix%22%5d)
 

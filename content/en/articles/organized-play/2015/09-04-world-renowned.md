@@ -96,7 +96,7 @@ Seth Manfield's win lets him follow in his father's footsteps shortly after beco
 
 Two Grand Prix also took place last weekend.
 
-![](http://media.wizards.com/2015/images/daily/GP-Prague.png)
+![](https://i.ormos.uk/06/77/0677fc78999b78ab7e7c05468c4669ce2d5cc281f0f80badb9623e9fba11e2a4.png)
 
 Grand Prix Prague brought out 1,464 players from all over Europe (and elsewhere!) to compete in a two day Standard tournament in the Czech Republic. At the end of the weekend, it was Eliott Boussaud who hoisted the trophy with his Black-Red Dragons deck, winning his first Grand Prix title in his third Top 8.
 
@@ -114,7 +114,7 @@ Grand Prix Prague brought out 1,464 players from all over Europe (and elsewhere!
 
 [Green Devotion with Patrick Dickmann](/en/events/2015/gppra15/green-devotion-with-patrick-dickmann)—Coverage reporter Tobi Henke talked to Patrick Dickmann about his deck selection for Grand Prix Prague.
 
-![](http://media.wizards.com/2015/images/daily/GP-Santiago.png)
+![](https://i.ormos.uk/93/21/93211643a9252ec4b3980c8eae30c56ee47ccad0d172940db98a46681778ebf7.png)
 
 Meanwhile, 799 players converged in Santiago, Chile for two days of *Magic Origins* Limited. After the dust settled, only two players remained: hometown hero Rodrigo López and Tomoharu Saito, the visiting team. While Saito had made quite a run in the tournament to take the trophy out of Chile, López managed to dispatch him in two games in the finals, keeping Santiago's Grand Prix trophy within its borders.
 
@@ -186,12 +186,12 @@ We've also got some decklists for you today from some of World *Magic* Cup Quali
 
 The next few days have a couple of things lined up, including a Modern Open Series event and the season finale of the Standard Super League before Super Tuesdays move into Modern as well!
 
-![](http://media.wizards.com/2015/images/daily/OP20150904_SSL-Playoffs.jpg)
+![](https://i.ormos.uk/71/3f/713f87aa3d81cfcd71bec54557f9f9dd9cb417e4b108d383281200c88f161269.jpg)
 
 The Standard Super League playoffs have been set! Six players will be returning to the playoffs next week with new Standard decks in tow. The Top 4 players lock up their seats in the Super League Championship, which ensures that Paul Cheon and Gaby Spartz will be returning to the championship due to their performances in their pods this season. Joining them will be Gerard Fabiano, Owen Turtenwald, Paul Rietzl, and Josh Utter-Leyton.
 
 Who will make it through to the Super League Championship at the end of this round of the Standard Super League? And who will win this round overall? Join Randy Buehler and the rest of the Standard Super League crew on the [*Magic* Twitch Channel](http://www.twitch.tv/magic) for the conclusion on Tuesday at 6 p.m. PT/9 p.m. ET/1 a.m. UTC to find out!
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 And if you're looking for some Modern action, you won't want to miss the StarCityGames.com Open Series stop in Cincinnati this weekend, which will showcase two days of Modern and all of the great decks that come with it! Join Cedric Phillips and Patrick Sullivan for live video coverage of this event on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive) starting Saturday at 7:30 a.m. PT/10:30 a.m. ET/2:30 p.m. UTC. Coverage of Day Two will begin Sunday at 6 a.m. PT/9 a.m. ET/1 p.m. UTC.

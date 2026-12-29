@@ -90,7 +90,7 @@ The countless hours that go into preparing for a large event are where a lot of 
 
 And that's where the people you surround yourself with come in!
 
-![Drawn Together](https://media.wizards.com/2017/images/daily/cardart_UHG_Drawn-Together.png)
+![Drawn Together](https://i.ormos.uk/98/1f/981fb80d85b922740a45a8517cb822c5d07aaf4716a223d7538bb5ec91d4a3e3.png)
 
 [Drawn Together](https://web.archive.org/web/20171117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74325) | Art by [Pete "Fear Me" Venters](https://web.archive.org/web/20171117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Pete+Venters%22%5d)
 
@@ -120,7 +120,7 @@ The key things you're looking for are:
 
 Once you've identified some people you think would be good fits, it's time to move to the next step: setting up communication!
 
-![Keeper of the Sacred Word](https://media.wizards.com/2017/images/daily/cardart_UHG_Keeper-of-the-Sacred-Word.jpg)
+![Keeper of the Sacred Word](https://i.ormos.uk/0b/3e/0b3e975ee5288601ea25349d4eb2b106d3a86d3f8cf8352c3fe8294477ed4b8f.jpg)
 
 [Keeper of the Sacred Word](https://web.archive.org/web/20171117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=73971) | Art by [Dany Orizio](https://web.archive.org/web/20171117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dany+Orizio%22%5d)
 

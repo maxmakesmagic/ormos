@@ -83,7 +83,7 @@ Earlier this week, on [ChannelFireball.com](http://www.channelfireball.com/artic
 
 The most obvious route for the Warrior deck is straight white-black. By playing two colors, we get to reliably cast [Chief of the Edge](https://web.archive.org/web/20140918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Edge) and [Chief of the Scale](https://web.archive.org/web/20140918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Scale) on the second turn while still being able to cast our one-drops on the first turn. Also, by keeping the deck straight white-black, we massively increase the power of [Athreos, God of Passage](https://web.archive.org/web/20140918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Athreos%2C+God+of+Passage). Athreos is one of the more powerful cards in the new Standard format thanks to its newfound devotees in *Khans of Tarkir*. We can experiment with a third color later, but the two-color version of the deck should give us the cleanest and most consistent game plan available.
 
-![](http://media.wizards.com/2014/images/daily/cardart_athreosgodofpassage.jpg)
+![](https://i.ormos.uk/cc/2d/cc2d0fb3cc60709b20f9d21a5bc2cf1620478660eaf60334b40b84097843e17c.jpg)
 
 [Athreos, God of Passage](https://web.archive.org/web/20140918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Athreos%2C+God+of+Passage) | Art by [Ryan Barger](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Barger%22%5d)
 

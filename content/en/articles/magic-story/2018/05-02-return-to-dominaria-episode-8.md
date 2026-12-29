@@ -74,7 +74,7 @@ render_recovery: []
 
 Chandra walked across the planes to Regatha. She stepped through a storm of fire into existence again on the rocky ground below the broad stone steps of Keral Keep. The sun was setting over the mountains, the smoke from the nearest volcano turning the sky a brilliant red streaked with orange. The heat of the day sank into her bones, a comfort after the dank cold of the Dominarian swamp. She took a deep breath of warm air tinged with a crackling energy like the aftermath of a lightning strike and felt all her tense muscles relax.
 
-![Mountain](https://media.wizards.com/2018/images/daily/cardart_ORI_Mountain-267.jpg)
+![Mountain](https://i.ormos.uk/d7/10/d710409b41ddf3153b8d4dda4abd33243faf13581d6b471072f48eef95586c3c.jpg)
 
 [Mountain](https://web.archive.org/web/20180502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398412) | Art by [Sam Burley](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -98,7 +98,7 @@ Once past the court she was in the lesser-used area of the keep and it was easy 
 
 This was where the monastery kept its sacred relics, but there was only one thing here Chandra was interested in. She crossed the room to the plinth where Jaya's goggles sat. The light gold metal was just a little discolored, but the leather strap and buckle showed obvious wear. *She'll want these back*, Chandra thought, *and they'll prove I come from Keral Keep*. The gift would get Jaya to listen to her long enough for Chandra to explain how important the fight against Nicol Bolas was. And it wasn't stealing when you were giving something back to the person who had originally owned it.
 
-![Pyromancer's Goggles](https://media.wizards.com/2018/images/daily/cardart_ORI_Pyromoancers-Goggles.jpg)
+![Pyromancer's Goggles](https://i.ormos.uk/94/f3/94f357dffc006d6b14780a19c864870f3244b7de4d66633663e1f12f1eba6987.jpg)
 
 [Pyromancer's Goggles](https://web.archive.org/web/20180502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles) | Art by [James Paick](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -142,7 +142,7 @@ Fortunately, the crowd wasn't panicked and parted around Chandra and the woman l
 
 She said, "Oh, it's the kobolds of the Kher Ridges again, and that horrible god-dragon of theirs, Prossh. They're going to attack the city, but Steward Baird's got a troop of soldiers and a powerful pyromancer to settle them. Hopefully this time it'll be permanent."
 
-![Prossh, Skyraider of Kher](https://media.wizards.com/2018/images/daily/cardart_C13_Prossh-Skyraider-of-Kher.jpg)
+![Prossh, Skyraider of Kher](https://i.ormos.uk/95/29/952948dd7aa6f460eb1646e40f80a2326d3a001c2ae673e71041b8453405cc28.jpg)
 
 [Prossh, Skyraider of Kher](https://web.archive.org/web/20180502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prossh%2C+Skyraider+of+Kher) | Art by [Todd Lockwood](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd+Lockwood%22%5d)
 
@@ -176,7 +176,7 @@ Someone or something had just pushed the trunk of a fallen tree across the road 
 
 There wasn't a lot of brush between the towering trees, but she still couldn't see who was up there moving around. She finally found a vantage point by climbing up among the trees at the top of a low hill. From there, she saw the kobolds.
 
-![Kobolds of Kher Keep Token](https://media.wizards.com/2018/images/daily/cardart_M25_Kobolds-of-Kher-Keep.jpg)
+![Kobolds of Kher Keep Token](https://i.ormos.uk/05/58/0558ec7376eabcdeec632bfe36828d601da09dad1fe15a9f80a36e81d0974b1c.jpg)
 
 Kobolds of Kher Keep Token | Art by [Paolo Parente](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Paolo%20Parente%22%5D)
 
@@ -202,7 +202,7 @@ Crossbow bolts landed in the ground near her feet. She spun and spotted three ko
 
 Chandra drew on her power and held out her hands toward the makeshift barrier. One clean blast down the middle, she told herself, focused and controlled. And she thought wryly, *Just like Mother Luti always tells you and you never listen.*
 
-![Chandra, Bold Pyromancer](https://media.wizards.com/2018/images/daily/c4rd4r7_e0hhamYG1q.jpg)
+![Chandra, Bold Pyromancer](https://i.ormos.uk/dd/55/dd5594ce7532553f54c62205f04b10fddc9049b80961c479869383e32aef07ec.jpg)
 
 [Chandra, Bold Pyromancer](https://web.archive.org/web/20180502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Bold+Pyromancer) | Art by [Zack Stella](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -224,7 +224,7 @@ A young woman hurried up to her and said, "Steward Baird would like to thank you
 
 But when the soldier led her to where the steward stood beside his horse, there was no one who looked like Jaya. Chandra managed to contain herself and accept Baird's formal thanks without looking too impatient, but at the first opportunity she said, "I was looking for the pyromancer who's supposed to be traveling with you. Is her name Jaya Ballard?"
 
-![Baird, Steward of Argive](https://media.wizards.com/2018/images/daily/c4rd4r7_CQAX7R2V8q.jpg)
+![Baird, Steward of Argive](https://i.ormos.uk/1b/a7/1ba70c3346b4d232453a6d2c846b7b779fe5fe2774f292c401814bc65fa5de44.jpg)
 
 [Baird, Steward of Argive](https://web.archive.org/web/20180502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baird%2C+Steward+of+Argive) | Art by [Christine Choi](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Christine%20Choi%22%5D)
 
@@ -252,7 +252,7 @@ Chandra traveled for five days, out of the forest and past the end of the road, 
 
 Going up what her map assured her was the last ridge, the trail became harder to see, and Chandra found herself climbing more than walking. Finally, she reached the top and stopped, breathing hard. The sea spread out below from a beach at the bottom of the ridge, the water serene under blue sky and white clouds. Directly across from her, maybe only a mile or two away, was another coast, so thickly covered with trees that the shore looked like a nearly solid wall of intense green. This had to be Yavimaya.
 
-![Forest](https://media.wizards.com/2018/images/daily/c4rd4r7_ntqguatvge.jpg)
+![Forest](https://i.ormos.uk/0a/1e/0a1e6a8667a549ed7bdbbfafa5d627b13750aae3c6231a4378cd6b5563da70fe.jpg)
 
 [Forest](https://web.archive.org/web/20180502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443154) | Art by [Jonas De Ro](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -276,7 +276,7 @@ Chandra hesitated, but they couldn't be after her; they were facing the wrong wa
 
 The leaves and branches tossed like a harsh wind had passed through them. Creatures that looked like animate trees walked out of the shadows into the valley. *No, wait, those* are *animate trees*, Chandra thought, impressed.
 
-![Verdant Force](https://media.wizards.com/2018/images/daily/c4rd4r7_HSIhvGSuU9.jpg)
+![Verdant Force](https://i.ormos.uk/10/4d/104d70d3d79f63376b6b4bd8b88bd985a5292f3458923d50ad1373681600d301.jpg)
 
 [Verdant Force](https://web.archive.org/web/20180502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) | Art by [Viktor Titov](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -296,7 +296,7 @@ The automaton braced to meet the charge. "They're animated trees, created and se
 
 Then the automaton lunged past her. Chandra whipped around and saw a tree had crept up and was just about to slam its branches down on them. The automaton punched it in the trunk, over and over again, and splintered the heavy wood into fragments.
 
-![Fiery Intervention](https://media.wizards.com/2018/images/daily/c4rd4r7_neuDzqS8Dz.jpg)
+![Fiery Intervention](https://i.ormos.uk/5b/2e/5b2e5445dd479cf98039c1e6cb47c2366e3c8e6c2a1ca5639a9eb49f736a917c.jpg)
 
 [Fiery Intervention](https://web.archive.org/web/20180502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Intervention) | Art by [Adam Paquette](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -320,7 +320,7 @@ Chandra spun around. Mother Luti stood there, wearing a leather and metal jerkin
 
 Mother Luti lifted a brow, and pointed to Jaya's goggles hanging from Chandra's belt. She said, "I believe those are mine."
 
-![Jaya Ballard](https://media.wizards.com/2018/images/daily/c4rd4r7_v1tp2eGjGq.jpg)
+![Jaya Ballard](https://i.ormos.uk/9b/d1/9bd16570ae8a1b837b75826e713ada391e86c747cf13edd3c2a4f77af7e0dc55.jpg)
 
 [Jaya Ballard](https://web.archive.org/web/20180502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya+Ballard) | Art by [Magali Villeneuve](https://web.archive.org/web/20180502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 

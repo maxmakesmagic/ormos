@@ -76,7 +76,7 @@ render_recovery:
 ---
 Part of what makes Commander so amazing is how diverse decks are. Not "can be" or "have the potential for," but truly how wild and varied the cards and combinations we use turn out. Seeing something new in a game is a regular occurrence, particularly for me as I travel and play Commander with as many different players as I can.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CulturalExchange.jpg)
+![](https://i.ormos.uk/6b/79/6b791cb3a4f48f002fdfcc9556cf199784d527833076db3f38022f0951337310.jpg)
 
 [Cultural Exchange](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultural+Exchange) | Art by [Daren Bader](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=[%22Daren+Bader%22])
 

@@ -76,6 +76,6 @@ Jůza wasn't the only name to find success at that Grand Prix. Brazilian Hall of
 
 Even scarier? The Top 16. Eric Froehlich, Ben Stark, Shuhei Nakamura, Christian Calcano, and Gerry Thompson were all in the Top 16. That's a lot of incredible players marking the Top 16, and a lot of them just happen to be on [Team ChannelFireball](http://www.channelfireball.com/team-channelfireball/).
 
-![](http://media.wizards.com/images/magic/daily/arcana/9th-14th.png)
+![](https://i.ormos.uk/26/8c/268c9206f059732d636950c40d85fe50965b1eeb5af9f4edd924f4a4b1c87b2b.png)
 
 Does this bode well for the ChannelFireball squad? Can they dominate in Portland once again with core set cards in their hands? Tune in tomorrow for [three days' worth of coverage](https://web.archive.org/web/20140731000000/http://magic.wizards.com/en/content/fact-sheet-pro-tour-magic-2015) to see if history can repeat itself, or if things get weird in Portland one more time.

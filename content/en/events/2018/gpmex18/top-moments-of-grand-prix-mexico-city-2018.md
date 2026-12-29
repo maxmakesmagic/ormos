@@ -104,25 +104,25 @@ The eight spots at the top of the rankings all weekend were tremendous, challeng
 
 Jason Chan, the content creator known as “Amaz," has been a huge fan of *Magic* for a while but hadn't quite pushed through. He was holding his own at Pro Tour events and lost a win-and-in and Grand Prix Sydney (the irony being he actually beat Yuuya Watanabe that round, but the rest of his team did not win). So to a few cynics Chan's interest and skill were lower than his “fame status." But boy did he prove those haters wrong this weekend.
 
-![](http://media.wizards.com/2018/events/gpmex18/amaz.JPG)
+![](https://i.ormos.uk/3a/c7/3ac713b83da072fcdd4d406c80f2a87945533af936dedd58bad580d5bccd1075.jpg)
 
 He got off to a rocky start, and limped into Day 2 needing to 5-0 through two insane draft pods to have a shot—and that's exactly what he did.
 
 Though Chan's Boros deck only took him to the semifinals this weekend, there is plenty on the horizon for the Youtuber, and it's exciting to watch him succeed!
 
-![](http://media.wizards.com/2018/events/gpmex18/t8chan.jpg)
+![](https://i.ormos.uk/c3/83/c383209f71b3e71879e4b91456a7f1170d5b8f13c39e9082b5d81d17f1f6788e.jpg)
 
 # Carlos Pal Truly “Comes Back”
 
 Years back, Carlos Pal was a regular on the Grand Prix grind. A former Costa Rican National Champion, and multi-time Top 16 finisher, but he never quite hit the stride he knew he could. He left the game for about four years, and many of us thought we wouldn't see Carlos again.
 
-![](http://media.wizards.com/2018/events/gpmex18/Pal.JPG)
+![](https://i.ormos.uk/b7/45/b7454ef48e660a80639feda50017715b7dba11fc5b202415e9d992c87f06cf3a.jpg)
 
 But he came back this year and was looking to right the missed opportunities of the past. After solid, if-unremarkable finishes, he locked up captaincy for Costa Rica's World *Magic* Cup team after a whirlwind trip to Grand Prix Stockholm. It seemed like he was at least back to pal, I mean, par.
 
 And then this weekend, he finally broke through and got that first Grand Prix Top 8. He went 8-0, then lost to Sam Black for the undefeated slot at the end of Day 1. On Day 2, he just hung in there. He was in the pod of death both times, and grinded the rails winning his last match—and fading the nail-biter tiebreaker Top 8 announcement.
 
-![](http://media.wizards.com/2018/events/gpmex18/t8pal.jpg)
+![](https://i.ormos.uk/e2/f6/e2f6ac781618c0bbb6b2e4ddd1bcdcc7c0ca4dfe5716b9fc632ae1a2b73bb6df.jpg)
 
 Now he's not only attending the World *Magic* Cup, but the Pro Tour as well. Expect Pal to pop up in your pairings pretty soon.
 
@@ -130,13 +130,13 @@ Now he's not only attending the World *Magic* Cup, but the Pro Tour as well. Exp
 
 It feels like just yesterday that we were talking about famed *Magic Online* player “Jaberwocki” making the successful transition to paper tournaments. Oh yeah, that was basically yesterday, when he won Grand Prix Los Angeles—his first individual Top 8.
 
-![](http://media.wizards.com/2018/events/gpmex18/LoganPlaying.JPG)
+![](https://i.ormos.uk/7b/e5/7be541a45c9859ff27e0406b369c9278271251572ffcec38d488d71fe5f261e5.jpg)
 
 Now he's made back-to-back finals appearances, losing only to eventual champion Mark Jacobson in the finals. Even though he lost, he was all smiles afterwards. He had been toiling with trying to make a late-night flight throughout the Top 8, and once he made the final round, he gave up the ghost.
 
 He chuckled desleeving his cards after the match saying, “Oh, I'm doing fine. After the draft I was like ‘Man, I'm gonna make my flight.'" His deck was one of the four Boros decks that were all sharing the limited resources.
 
-![](http://media.wizards.com/2018/events/gpmex18/t8nettles.jpg)
+![](https://i.ormos.uk/14/39/14399f2b456cc9e54e03059d392dc86149fb73697b6d30e12f439f8e2785cb75.jpg)
 
 # Sam Black's Rollercoaster
 
@@ -144,13 +144,13 @@ It was a heck of a weekend for Sam Black. Extreme highs to extreme lows, back to
 
 Black was the sole undefeated player at the end of the first day.
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_SamBlack9-0.JPG)
+![](https://i.ormos.uk/b7/35/b7356830c36cbd363a7c381c7761254988a33d037edc2f64088f3b6ed4b6b4b8.jpg)
 
 After the day was finished he joked that because the tournament was so small, he could 0-3 the first draft and still make the Top 8. Well, that's exactly what he did.
 
 But being Sam Black, he bounced back and won the first two in his second Draft to make it to a win and in. He was paired down against Lance Austin who wasn't in contention for Top 8. Black was certainly in an advantageous position with a lot on the line, but Austin was also playing for something—he's two points away from his first ever Silver status. A win in Round 15 would get him halfway there.
 
-![](http://media.wizards.com/2018/events/gpmex18/blackdrafting.JPG)
+![](https://i.ormos.uk/0d/68/0d68c63c86f8d5c5d16a28da7eb5b1ebd6a7b8ba20735b89c3ae94be393c152d.jpg)
 
 After a hard-fought round, Austin won and kept Black out of the Top 8. Black wasn't feeling great afterwards, but he still admitted that it was an interesting weekend.
 
@@ -230,7 +230,7 @@ Check out Peruvian two-time Grand Prix–Top 8er Francisco Sifuentes's 3-0 Dimir
 
 Sifuentes saw three [Dimir Spybug](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Spybug)s in the first pack, which pretty clearly solidified his direction. But don't think that's all reading signals—he first-picked one too.
 
-![](http://media.wizards.com/2018/events/gpmex18/Sifuentes.JPG)
+![](https://i.ormos.uk/ea/b1/eab198bc38438f66472cffa663309c196ff43fa016128c3d53ca56eec7bf9547.jpg)
 
 Or even Izzet, piloted by Las Vegas's Rob Pisano. He called his deck “Five great four drops and the roleplayers that make them work." Pisano loves Jump-Start in general, and this deck capitalizes on that in spades. “I love the idea of turning excess land into additional spells," he said.
 
@@ -294,7 +294,7 @@ For the more consistent spell-centered midrange deck, like the one Pisano has, [
 
 Contrasting to that is the all-out Izzet. “The *very*-fast one is where [Sonic Assault](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sonic+Assault) is great—the one that loves [Beamsplitter Mage](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beamsplitter+Mage)," he continued, “you take all the [Maximize Altitude](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maximize+Altitude) and [Sure Strike](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sure+Strike)s, and run over them ... there [Sonic Assault](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sonic+Assault) is the perfect card."
 
-![](http://media.wizards.com/2018/events/gpmex18/Pisano.JPG)
+![](https://i.ormos.uk/05/58/0558df5abeaedcb4d95def7b9af2ecaafe6c4916811cb05b94c5aa8c6a0f8d9b.jpg)
 
 “Oh, I've definitely turn-four'd people with that deck before," Pisano said on whether the archetype plays. But it's not without its struggles. “The deck's harder to come together," he said. Even though much of your deck is made up of cards few other drafters take, the key cards—premium red removal for example—is at, well, a premium. “Also, this deck *needs* two drops. That's why the [Beamsplitter Mage](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beamsplitter+Mage) is so key."
 
@@ -429,7 +429,7 @@ I sat down with both to talk about the underloved undergrowth guild. Though they
 
 Though he still isn't sold on the guild after one 3-0, he changed his drafting and building strategy to keep its weaknesses in mind. “I took a lot of strong sideboard cards, and also changed my main deck to not be as soft to a few specific strategies.
 
-![](http://media.wizards.com/2018/events/gpmex18/t8jacobson.jpg)
+![](https://i.ormos.uk/cb/bb/cbbb311d8f44f02433619324c2e2207662dd699bae928512d799f34d8a74eb29.jpg)
 
 He went on to say, “the three specific types of weakness I was looking out for: hyper-aggression, flying creatures, and decks trying to go over the top of me."
 
@@ -451,7 +451,7 @@ Burkhart continued, "\[Players\] are avoiding it like the plague, and I think it
 
 On tips for playing the deck, Burkhart's biggest piece of advice was clear: “Be willing to play into combat tricks." See, this is another area of slightly counter-intuitive play, where week-one analysis might not quite reach. “And every time you can block, you probably should ... because even if they do play their trick, you get a little smile as you bin your creature, knowing that it traded for like, a [Sure Strike](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sure+Strike) or something, and you're still adding to your long-term strategy."
 
-![](http://media.wizards.com/2018/events/gpmex18/corey.JPG)
+![](https://i.ormos.uk/09/62/0962ca7a2253f584f0f49bc0c096a169a057b0243eb361af49d4ae45b8f083e6.jpg)
 
 Now, these Golgari decks is still not without its caveats. Both Jacobson and Burkhart first-picked [Izoni, Thousand-Eyed](https://web.archive.org/web/20181008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izoni%2C+Thousand-Eyed). And though Jacobson hedged picks into Dimir, trying to stave off the inevitability of his Golgari alliance, Burkhart had a more measured thoughts. “Look, it is definitely the \[guild\] most dependent on the actual cards opened—sometimes the good rares and uncommons just aren't there," so there is a risk in taking that first big Golgari goodie. But, Burkhart explained, that risk is at least partially mitigated because no one else (currently) is playing Golgari. So if the cards are there, you'll get them.
 
@@ -465,7 +465,7 @@ Perhaps as Golgari deck builders learn to shore up their weaknesses like Jacobso
 
 Speaking of Mark Jacobson, he did something else pretty awesome this weekend. He won the whole kit and caboodle. The Californian has been integral to every team he's been a part of. He's meticulous, he's articulate, and he's good. But until today trophy-level success eluded him.
 
-![](http://media.wizards.com/2018/events/gpmex18/Jacobson.JPG)
+![](https://i.ormos.uk/67/15/6715a8dadee9b85ac11fe8a6faeaf46849c880822ff490527d9c8322e2c0f472.jpg)
 
 But on his sixth time to the Grand Prix Top 8, he finally finished higher than third—a spot he's achieved three times. And he did it in style too.
 
@@ -473,4 +473,4 @@ His awesome Dimir deck, with barely a win condition to its name, surveiled the s
 
 Mark always has a sly smile on his face, but there's some real depth to it now. He's extremely happy. And he should be.
 
-![](http://media.wizards.com/2018/events/gpmex18/MarkJacobsonwinner.jpg)
+![](https://i.ormos.uk/7c/29/7c29ec166d820ff8ee3e166b897f35bc4a2f2b7c016194cfe736b02365fa5de7.jpg)

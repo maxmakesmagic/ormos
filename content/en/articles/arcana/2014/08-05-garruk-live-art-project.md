@@ -56,6 +56,6 @@ One of the cool side programs at [Pro Tour Magic 2015](/en/articles/event-covera
 
 Here is a look at the piece as it progressed from initial sketch to final piece:
 
-![](http://media.wizards.com/2014/events/ptm15/Garruk_PROCESS.gif)
+![](https://i.ormos.uk/ce/d6/ced6c332d4fd5c11368a11ace826b89a9c8925a692fc0cb53282abe606bdda7e.gif)
 
 To find out more, [read Adam Styborski's full write-up](/en/events/2014/ptm15/the-garruk-live-art-project)!

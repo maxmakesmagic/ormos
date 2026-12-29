@@ -64,7 +64,7 @@ Special thanks to Corbin Hosler and Marc Calderaro for their contributions to th
 
 ### 5\. Team East West Bowl—Still Humming
 
-![](http://media.wizards.com/2016/events/gppit16/m-T5-Team-East-West-Bowl.jpg)
+![](https://i.ormos.uk/25/d7/25d7ea72b90cf1fda746af32316cf86fd15bbd1dca067eeb946aefc811b4705a.jpg)
 
 First-ranked Seth Manfield finished 9-0 after Day One, Jarvis Yu locked Gold, and Pascal Maynard Top 8ed his 11th Grand Prix and finished in 2nd place. (And Ben Friedman had that wonderful 4.5-Color Dragons deck.) No matter the coast, the team puts their members in winning positions.
 
@@ -76,7 +76,7 @@ Team East West Bowl exploded like a rocket, but have sustained their push well i
 
 ### 4\. The Race for Grand Prix Master Kicks into High Gear
 
-![](http://media.wizards.com/2016/events/gppit16/m-Reid-Duke-Brian-Braun-Duin-Seth-Manfield.jpg)
+![](https://i.ormos.uk/09/85/0985a673f1338dc63fc23146d865b00791c489b30391dba9e0f5853345a6d67d.jpg)
 
 Since the untimely exit of its leader, the race for the World Championship slot for to the person with the most points at Grand Prix has been at a fever pitch. Though both 13th-ranked Reid Duke and top-ranked Seth Manfield are in the running, it's Brian Braun-Duin and Tomoharu Saito who lead the race—they are tied. One of those two will likely get the slot.
 
@@ -88,7 +88,7 @@ Both Braun-Duin and Saito earned 2 Pro Points, which means they are still tied. 
 
 ### 3\. Aleksa Telerov Vindicates His North American Trips
 
-![](http://media.wizards.com/2016/events/gppit16/m-T8-Telarov.jpg)
+![](https://i.ormos.uk/65/ac/65ac782929ca0728bc40d7aa7e5156bd3f46a2c31bfc1957339fd018fc5f384f.jpg)
 
 Serbian Aleksa Telerov had never traveled to the United States for a Grand Prix before a couple months ago. But he took the plunge to try and earn the last couple points to hit Gold. He came away from Charlotte and Minneapolis with 4 more points to his name, but he was still short. He went back to Serbia with only hope to show for it.
 
@@ -100,7 +100,7 @@ It was an emotional weekend for Telerov, made all the more so by the lengths he 
 
 ### 2\. Steve Rubin Closes *Shadows over Innistrad* Standard in His Hometown
 
-![](http://media.wizards.com/2016/events/gppit16/m-Steve-Rubin-is-a-Happy-Camper.jpg)
+![](https://i.ormos.uk/3c/3e/3c3e36b851c4f8a80a67a527fdb2b3fb5bdf51d4267c5f0257d826cc51fea83f.jpg)
 
 Third-ranked Steve Rubin finished in the Top 8 of the last *Shadows over Innistrad* Standard Grand Prix playing the same deck he'd piloted to win the Pro Tour in Madrid. Green-White Tokens, since his initial win, has become a true leader in the format over the course of months. And this Top 8 was a victory lap for him.
 
@@ -110,7 +110,7 @@ Of course, it was a leisurely lap, because he didn't have to travel that far to 
 
 ### 1\. Petre Cuts Path through Pros to Grand Prix Glory
 
-![](http://media.wizards.com/2016/events/gppit16/m-GP_Pitt16_PetreTrophy.jpg)
+![](https://i.ormos.uk/20/d0/20d009597363d83d7dd9d5f5fffd5ed111237d0c3e26a19f3d4fc59320b00682.jpg)
 
 Evan Petre is not a Grand Prix veteran. The 24-year-old is relatively new to the competitive *Magic* scene, but he's had one heck of a start. A Top 16 finish at Grand Prix Los Angeles a month ago only whetted his appetite for more, and he certainly found that in Pittsburgh.
 

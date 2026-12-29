@@ -81,13 +81,13 @@ With that, let's head through the roster of each of our known spark-active Plane
 
 ## Ajani Goldmane
 
-![](http://media.wizards.com/2015/images/daily/cardart_JOU_Ajani-Mentor-of-Heroes.jpg)
+![](https://i.ormos.uk/76/e6/76e60a14653cc53b24c05202fcc630de2ee5bd6cdfd58dd254bd8d708bf7daeb.jpg)
 
 [Ajani, Mentor of Heroes](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Mentor+of+Heroes) | Art by [Aaron Miller](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aaron+Miller%22%5d)
 
 **Seeking new beginnings.** Since his early days on the Naya shard of Alara, [Ajani](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/ajani-goldmane) has been both a [warrior](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=266299) and a [healer](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=205957). As a warrior, he proudly fights to represents his causes. But he also carries the weight of these conflicts—most recently the death of his close friend (and fellow Planeswalker) [Elspeth Tirel](https://web.archive.org/web/20150819000000/http://magic.wizards.com/en/story/planeswalkers/elspeth-tirel). He now proudly wears the cloak of his fallen friend and seeks to honor her memory as a champion for the weak. Though he has always healed others, Ajani has slowly begun to heal himself.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Ajani-Steadfast.jpg)
+![](https://i.ormos.uk/50/40/5040bf8f87c4cbbb42f50d84502e8cccf245300ca566e9d42e5d571ce8441ad3.jpg)
 
 [Ajani Steadfast](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Steadfast) | Art by [Chris Rahn](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -95,7 +95,7 @@ With that, let's head through the roster of each of our known spark-active Plane
 
 ## Ashiok
 
-![](http://media.wizards.com/2015/images/daily/cardart_THS_Ashiok-Nightmare-Weaver.jpg)
+![](https://i.ormos.uk/45/28/4528fa0bdc04781d3317e50bea1631f9f992448160fc07df9cf2d1124dfe251d.jpg)
 
 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) | Art by [Karla Ortiz](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla+Ortiz%22%5d)
 
@@ -105,7 +105,7 @@ With that, let's head through the roster of each of our known spark-active Plane
 
 ## Chandra Nalaar
 
-![](http://media.wizards.com/2015/images/daily/cardart_LRW_Chandra-Nalaar.jpg)
+![](https://i.ormos.uk/63/83/6383bb7504000d5c8c01d99206bcf700f579298de2a44630e89be9e00d619ffe.jpg)
 
 [Chandra Nalaar](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar) | Art by [Aleksi Briclot](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -115,7 +115,7 @@ With that, let's head through the roster of each of our known spark-active Plane
 
 ## Dack Fayden
 
-![](http://media.wizards.com/2015/images/daily/cardart_CNS_Dack-Fayden.jpg)
+![](https://i.ormos.uk/fc/55/fc5576fbba62f41a001edaa8b45abb369522bbef553bf4622767041b9d73e141.jpg)
 
 [Dack Fayden](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dack+Fayden) | Art by [Eric Duschamps](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -125,7 +125,7 @@ With that, let's head through the roster of each of our known spark-active Plane
 
 ## Daretti
 
-![](http://media.wizards.com/2015/images/daily/cardart_C14_Daretti-Scrap-Savant.jpg)
+![](https://i.ormos.uk/1d/22/1d222c6a19d4789c42c32a7610e73310a05c8864e794accd8c06325e784a25b0.jpg)
 
 [Daretti, Scrap Savant](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daretti%2C+Scrap+Savant) | Art by [Dan Scott](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -135,7 +135,7 @@ With that, let's head through the roster of each of our known spark-active Plane
 
 ## Domri Rade
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Domri-Rade.jpg)
+![](https://i.ormos.uk/6f/65/6f659692d887a2f156db7c02f384d092b199d34b7e42c15d69a5831c880a86b2.jpg)
 
 [Domri Rade](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) | Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -145,13 +145,13 @@ With that, let's head through the roster of each of our known spark-active Plane
 
 ## Elspeth Tirel
 
-![](http://media.wizards.com/2015/images/daily/cardart_THS_Elspeth-Suns-Champion.jpg)
+![](https://i.ormos.uk/88/f7/88f762506199a38ecf042565d43e2ae528c95c0305d70030b161a6237e2939e3.jpg)
 
 [Elspeth, Sun's Champion](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) | Art by [Eric Deschamps](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Eric%20Deschamps%22%5D)
 
 **Wandering the Underworld of Theros.** [Elspeth Tirel](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/elspeth-tirel) has always defined herself by honor. It was honor that lead her to [accept a role as Heliod's champion](/en/articles/arcana/2014/06-20-the-champion) to defend the plane of Theros from the threat of the upstart Planeswalker-god, Xenagos. But honor does not hold the same meaning for everyone. In fear of Elspeth's power, Heliod struck her down with her own sword, [banishing her to wander Theros's Underworld](/en/articles/makingmagic/2014/05-26-journeys-end). Here, most ordinary humans would be doomed to dwell in the eternal gray realm or to surrender their identities and become the Returned. But Elspeth is no ordinary human. Despite her tragic end, she still holds her reasons for upholding her honor close to her heart: her deep love for Theros, her companions, and the innocents that she has sworn to protect.
 
-![](http://media.wizards.com/2015/images/daily/storyart-_The-Betrayal-of-Elspeth.jpg)
+![](https://i.ormos.uk/75/fc/75fc5b571153804f85d849bd16c3af8bda8ea836463b57e242eaa90857aa546e.jpg)
 
 Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -159,7 +159,7 @@ Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gather
 
 ## Freyalise
 
-![](http://media.wizards.com/2015/images/daily/cardrt_C14_Freyalise-Llanowars-Fury.jpg)
+![](https://i.ormos.uk/3f/9b/3f9b3df93188d5199f19973440560c0d19b17894f6c76b4038fc48d0cac52a0f.jpg)
 
 [Freyalise, Llanowar's Fury](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freyalise%2C+Llanowar%27s+Fury) | Art by [Adam Paquette](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -169,13 +169,13 @@ Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gather
 
 ## Garruk Wildspeaker
 
-![](http://media.wizards.com/2015/images/daily/cardart_ISD_Garruk-the-Veil-Cursed.jpg)
+![](https://i.ormos.uk/46/ff/46ffdc18ee3e7e51a6377b5e911574917785a404ea522aef1c44fb7549655daa.jpg)
 
 [Garruk, the Veil-Cursed](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+the+Veil-Cursed) | Art by [Eric Deschamps](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
 **More monster than human.** [Garruk Wildspeaker](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/garruk-wildspeaker) has always been a fierce, predatory hunter. But under the curse of the Chain Veil, placed on him by the necromancer Liliana Vess, he has devolved into some . . . thing far more ominous. Over time, the curse twisted his mind to murderous bloodlust. Soon he [no longer hunted animals, but Planeswalkers](/en/articles/magic-story/2014/07-16-the-hunter-cannot-pity). Garruk's threat became so great that Ravnica's Living Guildpact, the Planeswalker Jace Beleren, was forced to intervene. Though Jace could not reverse the Veil's curse, he was able to slow Garruk's cursed transformation into a demonic entity by embedding a hedron into Garruk's body. Despite the hedron's containment effects, Garruk remains a threat that continues to [stalk the Multiverse](/en/articles/magic-story/2014/08-20-monster).
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_In-Garruks-Wake.jpg)
+![](https://i.ormos.uk/55/95/5595eda8572d0be704d25c5da9a72a260b1ae3369d9abe929a565ec41b96d6cb.jpg)
 
 [In Garruk's Wake](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Garruk%27s+Wake) | Art by [Brad Rigney](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Brad+Rigney%22%5d)
 
@@ -183,7 +183,7 @@ Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gather
 
 ## Gideon Jura
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Gideon-Champion-of-Justice.jpg)
+![](https://i.ormos.uk/d2/32/d232736158ca8d1638b83736c4e6451e13db48086c46f7fc9435dc93d37a2bc7.jpg)
 
 [Gideon, Champion of Justice](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Champion+of+Justice) | Art by [David Rapoza](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Rapoza%22%5d)
 
@@ -193,13 +193,13 @@ Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gather
 
 ## Jace Beleren
 
-![](http://media.wizards.com/2015/images/daily/cardart_LRW_Jace-Beleren.jpg)
+![](https://i.ormos.uk/f8/f7/f8f727ec067f5faa9ae2f9a190e5334a09153017e2886d5ff6788a04fb1b709a.jpg)
 
 [Jace Beleren](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) | Art by [Aleksi Briclot](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
 **Keeping watch over the Multiverse**. Although he hesitantly agreed to uphold his role as the Living Guildpact, the enforcer of peace on the dense urban plane of Ravnica, [Jace Beleren](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/jace-beleren) has always felt driven to study and explore the Multiverse. When his watchful eye located the cursed Planeswalker Garruk's murderous rampage across planes, Jace was able to help quell this threat by implanting a hedron into the hunter, which slowed his cursed transformation. But Jace's motives for monitoring the Multiverse are not just altruism or curiosity—he himself bears some of the [responsibility for the releasing some of its greatest threats](/en/articles/event-coverage/2010/03-25-awakenings), the Eldrazi titans, onto the plane of Zendikar. Jace's worst fears are confirmed by the appearance of the Planeswalker Gideon, [who brought back grim tidings](/en/articles/magic-story/2015/07-22-catching-up) from the Zendikar's desperate survivors.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Jace-the-Living-Guildpact.jpg)
+![](https://i.ormos.uk/75/49/754987b6a54c23c95c0e6de2391d254ba8c898d21ecdd8943c64c19ab8d98060.jpg)
 
 [Jace, the Living Guildpact](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Living+Guildpact) | Art by [Chase Stone](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -207,7 +207,7 @@ Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gather
 
 ## Karn
 
-![](http://media.wizards.com/2015/images/daily/cardart_NPH_Karn-Liberated.jpg)
+![](https://i.ormos.uk/8c/17/8c173dbaa557f2ec0cb4f0c00c7089dfd521c30c74eff7dd8614afc34cede16d.jpg)
 
 [Karn Liberated](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) | Art by [Jason Chan](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -217,13 +217,13 @@ Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gather
 
 ## Kiora
 
-![](http://media.wizards.com/2015/images/daily/cardart_BNG_Kiora-the-Crashing-Wave.jpg)
+![](https://i.ormos.uk/38/ad/38ad8361df7b1c0468fc483bee4bb2d348e9913e63b7c70b48f79233c1272d71.jpg)
 
 [Kiora, the Crashing Wave](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=378521) | Art by [Scott M. Fisher](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott+M.+Fischer%22%5d)
 
 **Armed and reinvigorated with new power.** The merfolk Planeswalker [Kiora](https://web.archive.org/web/20150819000000/http://magic.wizards.com/en/story/planeswalkers/kiora) departed from her home plane of Zendikar for the plane of Theros, seeking the means to fight the escalating Eldrazi threat. In her quest to lure away Theros's massive sea monsters, she found herself in a fierce clash against the plane's sea god, Thassa. Planeswalker and god fought to a standstill, both summoning the mightiest creatures of the deep to their sides. In the end, Kiora escaped the fight without forming a bond with the kraken of Arixmethes—but she did not leave Theros empty-handed. In the last moments before she planeswalked away, [she stole Thassa's divine weapon](/en/articles/magic-story/2015/05-20-drop-for-drop): a bident infused with the sea god's power over the ocean and its creatures. Kiora's new location is currently unknown, but wherever she is, she's quite pleased with her newest "acquisition."
 
-![](http://media.wizards.com/2015/images/daily/cardart_EVK_Kiora-the-Crashing-Wave.jpg)
+![](https://i.ormos.uk/c4/c7/c4c7ca60febf2c50f05d2d44200d0f318cf46a3e71bc35981ab74aac9767ef45.jpg)
 
 [Kiora, the Crashing Wave](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave) | Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -231,7 +231,7 @@ Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gather
 
 ## Koth
 
-![](http://media.wizards.com/2015/images/daily/cardart_SOM_Koth-of-the-Hammer.jpg)
+![](https://i.ormos.uk/b3/4c/b34cb835f626eb6c6876d0411ca0dfbac8f3d165a25ee63e7747c833e47f8e08.jpg)
 
 [Koth of the Hammer](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer) | Art by [Jason Chan](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -241,14 +241,14 @@ Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gather
 
 ## Liliana Vess
 
-![](http://media.wizards.com/2015/images/daily/cardart_LRW_Liliana_Vess.jpg)
+![](https://i.ormos.uk/75/1c/751c2dfec35011219232ef332dd51255cbe78aae4cd4ff3eef5c5917d8a651d4.jpg)
 
 [Liliana Vess](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) | Art by [Aleksi Briclot](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
   
 **Haunted by her past, hunted by a ruthless killer.** All the necromancer [Liliana Vess](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/liliana-vess) ever wanted was eternal life and control over death. She was never one for servitude. Yet she finds herself subject to those who have promised her power: the Chain Veil, the four demons of [her pact](/en/articles/feature/2015/06-17-lilianas-origin-the-fourth-pact), the dragon Planeswalker Nicol Bolas, and [the enigmatic Raven Man](/en/articles/magic-story/2015/07-29-unkindness-of-ravens). Meanwhile, the murderous hunter, Garruk, has tracked her across planes from Shandalar to Innistrad, intent on removing—or simply avenging—the Veil Curse placed on him. Overall, the situation is so dire that she's even [brought herself to ask for help](/en/articles/magic-story/2015/07-22-catching-up) from her old . . . *friend*, Jace Beleren.
 
-![](http://media.wizards.com/2015/images/daily/cardart_D16_Liliana-Interstitial-8.jpg)
+![](https://i.ormos.uk/aa/52/aa52edcdeed6a1a9937b492255f2ac60269a6089b25e858a4ed5b725263327a2.jpg)
 
 Art by [Adame Minguez](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398681)
 
@@ -256,7 +256,7 @@ Art by [Adame Minguez](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Narset
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Narset-Enlightened-Master.jpg)
+![](https://i.ormos.uk/38/8d/388ded2234a74528734076c89ed46b649e7befd8cbc8b32da999a322925c0f8c.jpg)
 
 [Narset, Enlightened Master](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset%2C+Enlightened+Master) | Art by [Magali Villeneuve](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -266,13 +266,13 @@ Art by [Adame Minguez](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Nahiri
 
-![](http://media.wizards.com/2015/images/daily/cardart_C14_Nahiri-the-Lithomancer.jpg)
+![](https://i.ormos.uk/57/4c/574cb39182c7d8ae544f8b9619834225be1c31cbde1efaef77e313e41d61a09b.jpg)
 
 [Nahiri, the Lithomancer](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Lithomancer) | Art by [Eric Deschamps](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
 **Whereabouts unknown for nearly a thousand years**. The kor Planeswalker [Nahiri](https://web.archive.org/web/20150819000000/http://magic.wizards.com/en/story/planeswalkers/nahiri-lithomancer), called the Lithomancer, was one of the [three Planeswalkers who first imprisoned the Eldrazi](/en/articles/magic-story/2014/10-29-the-lithomancer) on her home plane of Zendikar over six thousand years ago. For thousands of years she silently watched over her plane, even spending some of her time with her own kor people. The most recent account of Nahiri is nearly a thousand years old now, as she singlehandedly defended her plane from a temporary re-emergence of the Eldrazi titans. But she was forced to do so alone, despite a distress call to her original Planeswalker companions and pledged guardians of the planes—the vampire Sorin Markhov and the Spirit Dragon Ugin. We last saw her planeswalking away nearly a millennium ago, [in search of her mysteriously absent ally and old friend, Sorin](/en/articles/magic-story/2015/05-13-stirring-from-slumber). . .
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150819_The-Three.jpg)
+![](https://i.ormos.uk/9f/29/9f295de398659dc1ec080460f47243bbbf63b885dd308113433b75a808226250.jpg)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -280,13 +280,13 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Nicol Bolas
 
-![](http://media.wizards.com/2015/images/daily/cardart_CON_Nicol-Bolas-Planeswalker.jpg)
+![](https://i.ormos.uk/61/ff/61ffd51ff92a33cbfe62d7bc5c3f01cc88c3e566f2a737ddc712480decb91d50.jpg)
 
 [Nicol Bolas, Planeswalker](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) | Art by [D. Alexander Gregory](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22D.+Alexander+Gregory%22%5d)
 
 **A stolen victory on Tarkir.** The elder dragon Planeswalker, [Nicol Bolas](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/nicol-bolas), enjoys nothing more than the seamless manipulations of his pawns on planes throughout the Multiverse. He has long delighted in [tormenting his unwilling vassal](/en/articles/magic-story/2014/08-27-the-madness-of-sarkhan), the dragon shaman Planeswalker Sarkhan Vol. On the plane of Tarkir, Bolas attempted to use the power of the Yasova Dragonclaw to defeat his hated enemy, the Spirit Dragon Ugin. The two dueled on Tarkir, and though Yasova afforded Bolas a great advantage, Ugin (and the dragons of Tarkir) were saved by Sarkhan's intervention. Now, unbeknownst to Bolas, Ugin lives on and Sarkhan is free from Bolas's grasp. Will these changes on Tarkir impact Bolas's grand designs? Only time will tell. . . .
 
-![](http://media.wizards.com/2015/images/daily/cardart_FRF_Crux-of-Fate.jpg)
+![](https://i.ormos.uk/12/cd/12cd7bc97f22d1707f0497815684b49c82206f95b3ac77e279345e0413539f4b.jpg)
 
 [Crux of Fate](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) | Art by [Michael Komarck](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -294,13 +294,13 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Nissa Revane
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Nissa-Revane.jpg)
+![](https://i.ormos.uk/96/f8/96f86a6f416a19c936552e3137d09fb224e43a98cbca73136a7af1627baa0f0c.jpg)
 
 [Nissa Revane](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane) | Art by [Jaime Jones](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
 **An unending struggle against otherworldly enemies**. The elf Planeswalker [Nissa Revane](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/nissa-revane) has felt the looming threat of the Eldrazi titans trapped inside of her home plane of Zendikar [since she was a child](/en/articles/feature/2015/07-08-nissas-origin-home). As the hedron magic that held the Eldrazi weakened, Nissa watched increasing numbers of their brood emerge onto her beloved homeland. Convinced that the titans and their brood would leave Zendikar once released, Nissa herself had helped set them free from the Eye of Ugin. The titans emerged, and with them new swarms of their brood. But instead of leaving, they appeared to remain on Zendikar, slowly regaining their strength after their long slumber. Now, Nissa continues her relentless fight against tides of these monsters and their broodlings. Her mastery of elemental magic has allowed her to command Zendikar's land against the Eldrazi threat and earned her the title of "Shaya" ("Worldwaker") [from her Zendikari allies](/en/articles/magic-story/2014/06-25-nissa-worldwaker). Her fierce dedication to the land and its people [gives her strength](/en/articles/magic-story/2015/08-12-for-zendikar), but will it be enough to defeat a titan?
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Animists-Awakening.jpg)
+![](https://i.ormos.uk/60/58/60583eff16097bdda4def507b76b00dcea7851f3724c398b89c6deee6a1e417f.jpg)
 
 [Animist's Awakening](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animist%27s+Awakening) | Art by [Chris Rahn](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -308,7 +308,7 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Ob Nixilis
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Ob-Nixilis-Unshackled.jpg)
+![](https://i.ormos.uk/55/37/55373d3b31e3cb63a9d472659f69cc6868459625feb6ee6802ee038771c60ab9.jpg)
 
 [Ob Nixilis, Unshackled](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+Unshackled) | Art by [Karl Kopinski](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -318,13 +318,13 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Ral Zarek
 
-![](http://media.wizards.com/2015/images/daily/cardart_DGM_Ral-Zarek.jpg)
+![](https://i.ormos.uk/38/0e/380ebe78d5fec3745682861f6428b637547989898c57f821b9292c9cc88d39ac.jpg)
 
 [Ral Zarek](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ral+Zarek) | Art by [Eric Deschamp](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
 **Guarding secrets from the Izzet guild.** The storm mage [Ral Zarek](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/ral-zarek) is as impulsive and brilliant as the lightning he summons. Ral faced a difficult path despite his talents, growing up in a small district where he was ridiculed for his skills as a storm mage. He set his sights on the one place where he knew he could find others like him—the esteemed Izzet League of mages on the plane of Ravnica. After years of hard work, Ral was able to leave his district and achieve his dream of becoming an Izzet guildmage. But Ral is determined to fit in there as a talented mage, not as a Planeswalker anomaly, and holds his planeswalking abilities a close secret. In a strange twist of fate, he discovered another with the same secret: his old rival and Ravnica’s Living Guildpact, Jace Beleren. The two former rivals from the Implicit Maze find themselves in an unlikely alliance, concealing their identities from the watchful eye of the Izzet Leagues guildmaster, the dracogenius Niv-Mizzet.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DGM_Blast-of-Genius.jpg)
+![](https://i.ormos.uk/9f/80/9f80b54ce2acbe426d9e69fe5306dec9fcfaf164066a7f75de2793f3c02d0684.jpg)
 
 [Blast of Genius](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blast+of+Genius) | Art by [Terese Nielsen](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Terese+Nielsen%22%5d)
 
@@ -332,13 +332,13 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Sarkhan Vol
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Sarkhan-the-Dragonspeaker.jpg)
+![](https://i.ormos.uk/5a/0e/5a0ea962a68b3ab42b3e3774cd35a73cd2b002078d0691f3cf9e6d630d343eef.jpg)
 
 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) | Art by [Daarken](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
 **An "orphan of time" reborn into freedom.** The shaman [Sarkhan Vol](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/sarkhan-vol) has always been enthralled by dragons. In his youth, he was fascinated by the majestic beasts, which were at that time extinct on his home plane of Tarkir. His devotion lead him to pledge servitude to the Multiverse's mightiest dragon, Nicol Bolas. Bolas sent Sarkhan to Zendikar, allegedly to keep watch over the Eye of Ugin chamber, but secretly to help [unlock the Eye itself](/en/articles/feature/2010/04-22-enter-the-eldrazi) and free the Eldrazi titans imprisoned within. At the Eye, Sarkhan began to hear voices in his mind. Draconic voices, not of his master Nicol Bolas, but of the chamber's Spirit Dragon guardian, Ugin. Ugin's voice led Sarkhan to planeswalk from Zendikar back to his home plane of Tarkir, in order to "[find the doorway](/en/articles/magic-story/2014/08-27-the-madness-of-sarkhan)." On Tarkir, Sarkhan's travels brought him to Narset and to the Nexus—a "doorway" through time. Sarkhan entered the Nexus, and was hurled a thousand years into the past. He emerged to witness a fateful battle between Ugin and Nicol Bolas, and realized that Ugin's death would be the key moment that changed Tarkir from a glorious world of dragons to a contentious wasteland. With this realization, Sarkhan came to the aid of the Spirit Dragon and was able to save Ugin and Tarkir's dragons, as well as his own sanity. Though his actions have altered the stream of time on Tarkir, the flow of history in the Multiverse has remained unaltered. Sarkhan is reborn in this new timeline, though in it he was never born at all.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Sarkhan-Unbroken.jpg)
+![](https://i.ormos.uk/0d/c7/0dc78d90333dc48461981ebba22b94e595dca9e25e21786684f12558205ff132.jpg)
 
 [Sarkhan Unbroken](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Unbroken) | Art by [Aleksi Briclot](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -346,13 +346,13 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Sorin Markov
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Sorin-Markov.jpg)
+![](https://i.ormos.uk/fc/60/fc604a57f84d2b874033fd7dd7fc05b0806ef3191aac346586e6d957ea564ed9.jpg)
 
 [Sorin Markov](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov) | Art by [Michael Komarck](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
 **Pulled into the affairs of the Multiverse.** The vampire Planeswalker [Sorin Markov](https://web.archive.org/web/20150819000000/http://magic.wizards.com/story/planeswalkers/sorin-markov) was last seen far from his home plane of Innistrad, gathering key allies to address an interplanar threat: the release of the Eldrazi titans from their hedron prison on the wild plane of Zendikar. Sorin knows well the danger that these titans pose—he was one of the three Planeswalkers who originally [trapped them on Zendikar](/en/articles/magic-story/2014/10-29-the-lithomancer). But that was thousands of years ago. Recently, the Planeswalker Nissa freed the titans in an attempt to eliminate the source of Zendikar’s pain. The Eldrazi emerged to wreak destruction over Zendikar, and Sorin fears this may be just the first of the planes they will consume. In his last [encounter with the Spirit Dragon Ugin](/en/articles/magic-story/2015/03-27-sorins-restoration), Sorin was asked by the dragon to find the Lithomancer Nahiri, so that the power of the three combined can once again contain the titans. Things had been so much simpler when he had only one plane to protect.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Sorin-Solemn-Visitor.jpg)
+![](https://i.ormos.uk/a1/77/a177fd20f6ad42768db05b998701ad591489216d96fa314d2378814680b15154.jpg)
 
 [Sorin, Solemn Visitor](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) | Art by [Cynthia Sheppard](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
@@ -360,7 +360,7 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Tamiyo
 
-![](http://media.wizards.com/2015/images/daily/cardart_AVR_Tamiyo-the-Moon-Sage.jpg)
+![](https://i.ormos.uk/34/78/3478c376cb4e407c21102ec7e382d813f8071edb1a84593884d88555bcae7382.jpg)
 
 [Tamiyo, the Moon Sage](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+the+Moon+Sage) | Art by [Eric Deschamps](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -370,7 +370,7 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Teferi
 
-![](http://media.wizards.com/2015/images/daily/cardart_C14_Teferi-Temporal-Archmage.jpg)
+![](https://i.ormos.uk/d7/82/d782bc08ea802c429d2e15bdb5fe5b20688d5568a13dae23b0840f5477aec7f5.jpg)
 
 [Teferi, Temporal Archmage](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Temporal+Archmage) | Art by [Tyler Jacobsen](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -380,7 +380,7 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Tezzeret
 
-![](http://media.wizards.com/2015/images/daily/cardart_MBS_Tezzeret-Agent-of-Bolas.jpg)
+![](https://i.ormos.uk/59/82/5982891de2eea95c6d3c334a7bf046042337cf9f169f1a741d2ab29d0fb7eb2c.jpg)
 
 [Tezzeret, Agent of Bolas](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Agent+of+Bolas) | Art by [Aleksi Briclot](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -390,7 +390,7 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Tibalt
 
-![](http://media.wizards.com/2015/images/daily/cardart_AVR_Tibalt-the-Fiend-Blooded.jpg)
+![](https://i.ormos.uk/b3/4b/b34b0ee68b04d0115420c4648227a9fe5c3f4a41aaa43d1677c9b4c10b5a632d.jpg)
 
 [Tibalt, the Fiend-Blooded](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tibalt%2C+the+Fiend-Blooded) | Art by [Peter Mohrbacher](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter+Mohrbacher%22%5d)
 
@@ -400,13 +400,13 @@ Art by [Igor Kieryluk](https://web.archive.org/web/20150819000000/http://gathere
 
 ## Ugin
 
-![](http://media.wizards.com/2015/images/daily/cardart_FRF_Ugin-the-Spirit-Dragon.jpg)
+![](https://i.ormos.uk/e5/c8/e5c81a20065f51e722a0e3cfcc14a5de0a65f0e1b2e0b46a2fdc2e1bb5d2cdce.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) | Art by [Chris Rahn](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
 **Awoken after many years of slumber**. The enigmatic Spirit Dragon [Ugin](https://web.archive.org/web/20150819000000/http://magic.wizards.com/en/story/planeswalkers/ugin-spirit-dragon) has only recently risen from his hedron cocoon after nearly a thousand years. There he lies, slowly healing and regaining his strength, saved by the hand of Sarkhan Vol after a [nearly fatal battle with the elder dragon Nicol Bolas](/en/articles/feature/2015/01-22-the-reforged-chain). But Ugin knows that another great power has awoken as well: [the Eldrazi titans](/en/articles/magic-story/2015/03-27-sorins-restoration). Ugin himself helped imprison the titans and keep them slumbering six thousand years ago, with the aid of Nahiri the Lithomancer and the vampire Sorin Markhov. He knows that he must find the truth of what has happened in his long absence, and attempt to restore the delicate balance that he created so long ago.
 
-![](http://media.wizards.com/2015/images/daily/storyart_Sarkhan-Saves-Ugin2.jpg)
+![](https://i.ormos.uk/26/11/26114c0fd70173161e73dd66b7e32e037d64cbdec3e4dbdb50ccc0793c7f0831.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -414,7 +414,7 @@ Art by [Daarken](https://web.archive.org/web/20150819000000/http://gatherer.wiza
 
 ## Venser
 
-![](http://media.wizards.com/2015/images/daily/cardart_SOM_Venser-the-Sojourner.jpg)
+![](https://i.ormos.uk/be/5c/be5c806dceecd6095782f97573b19cdc8844cd830a1e4e4f1426d71686a86d99.jpg)
 
 [Venser, the Sojourner](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner) | Art by [Eric Deschamps](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -424,7 +424,7 @@ Art by [Daarken](https://web.archive.org/web/20150819000000/http://gatherer.wiza
 
 ## Vraska
 
-![](http://media.wizards.com/2015/images/daily/cardart_RTR_Vraska-the-Unseen.jpg)
+![](https://i.ormos.uk/b9/66/b966976e6b542761efee3108131c181172b4daa8129594c10c5646e96cfa4a65.jpg)
 
 [Vraska the Unseen](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska+the+Unseen) | Art by [Aleksi Briclot](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -434,7 +434,7 @@ Art by [Daarken](https://web.archive.org/web/20150819000000/http://gatherer.wiza
 
 ## Xenagos
 
-![](http://media.wizards.com/2015/images/daily/cardart_THS_Xenagos-the-Reveler.jpg)
+![](https://i.ormos.uk/b1/fc/b1fc6bb8316fb58f9947936726358ef9f736b716dee722e7c201e47352c90496.jpg)
 
 [Xenagos, the Reveler](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) | Art by [Jason Chan](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 

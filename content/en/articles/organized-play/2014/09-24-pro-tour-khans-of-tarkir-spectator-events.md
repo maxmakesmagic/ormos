@@ -64,7 +64,7 @@ The first Pro Tour of the [2014–2015 Premier Play season](https://web.archive.
 
 What sorts of decks will the game's biggest pro players bring to the tables in Honolulu next weekend? What kinds of draft strategies will emerge? You can witness all the action, all the new decks, and all the pros under one roof at Honolulu yourself.
 
-![](http://media.wizards.com/2014/images/daily/cardart_island_FloriandeGesincourt.jpg)
+![](https://i.ormos.uk/2b/7a/2b7a490bcf3192ff478b2d7a9b949113b13e51e558e19bc8991067eb92fa8074.jpg)
 
 [Island](https://web.archive.org/web/20140924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386565) | Art by [Florian de Gesincourt](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Florian%20de%20Gesincourt%22%5D)
 
@@ -80,7 +80,7 @@ On Sunday, the feature match area will be blocked off, but we'll be busting out 
 
 Be sure to stop by, because nothing makes some of the weekend's biggest and best games more epic than watching them with a whole lot of people who also love *Magic*.
 
-![](http://media.wizards.com/2014/images/daily/op20140924_crowdshot.jpg)
+![](https://i.ormos.uk/f5/67/f56784fa0722f014c8ca879b85b645cc5550e3cb0c5a823471501135179c34c0.jpg)
 
 *Catch all the action of Pro Tour *Khans of Tarkir*'s Top 8 matches with many of *Magic*'s top pros and biggest fans. We'll be setting up the tournament hall for spectators to enjoy all the action on the big screen.* 
 
@@ -94,7 +94,7 @@ On-demand events will begin at 10 a.m. and scheduled events begin at 11 a.m., wi
 
 Our merchandise booth will be set up and operational during all three days of Pro Tour *Khans of Tarkir*. Aside from a supply of booster packs, single cards, accessories, T-shirts, Funko Pop! *Magic* figures (including the Limited-edition purple-eyed Garruk!), you'll also be able to pick up a Pro Tour-exclusive playmat.
 
-![](http://media.wizards.com/2014/images/daily/op20140924_honoluluplaymat.jpg)
+![](https://i.ormos.uk/46/63/4663445c69de1bb4f634401b5d11a375f0a921224dd33ccaf96611b5c0dbaafa.jpg)
 
 *This Limited-edition exclusive playmat is only available at Pro Tour *Khans of Tarkir*!* 
 

@@ -163,7 +163,7 @@ Clearly there's something going on with blue-black and blue-red. MPL Player Reid
 
 "There's powerful payoffs in these colors," Duke explained. "[Ral's Outburst](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ral%27s+Outburst), [Spellgorger Weird](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellgorger+Weird), and [Cyclops Electromancer](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclops+Electromancer) are in my deck. These are slower to pay off of Planeswalkers and removal spells."
 
-![](http://media.wizards.com/2019/events/2019MC2/2019-MCII-London-Reid-Duke-D1-Draft-Feature.jpg)  
+![](https://i.ormos.uk/37/01/3701a75a640c9b2a196f1435d75364dace077d0724a369884383831338371bca.jpg)\
 *Reid Duke's methodical plan took advantage of all the ways he could generate extra advantages. The result was… advantageous for him.*
 
 Duke, wasn't alone in thinking the format was favorable to decks that take a little more time to get moving. Fellow MPL player Brian Braun-Duin's Dimir deck echoed the slower-to-play out plan.
@@ -256,7 +256,7 @@ Duke, wasn't alone in thinking the format was favorable to decks that take a lit
 
 "The format *seems* slower," Braun-Duin agreed. "Prioritizing removal and card advantage seems valuable."
 
-![](http://media.wizards.com/2019/events/2019MC2/2019-MCII-London-Brian-Braun-Duin-D1-Draft-Feature.jpg)  
+![](https://i.ormos.uk/c9/f9/c9f9a12009f93f19bbef9722cfee14ea9adfb5374500ade3aaeb5cfc2944a422.jpg)\
 *Brian Braun-Duin cast a long shadow over his games, just like the Davriel, Rogue Shadowmage he played.*
 
 Braun-Duin shared that it was [Narset, Parter of Veils](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset%2C+Parter+of+Veils) that "generated some card advantage while denying my opponent draws."

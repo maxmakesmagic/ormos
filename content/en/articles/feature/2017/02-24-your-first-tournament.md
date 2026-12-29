@@ -144,7 +144,7 @@ Always double-check with the store, of course. Sometimes you will see things lik
 
 Ah, good ol' Swiss.
 
-![](http://media.wizards.com/2017/images/daily/BB20170223_Swiss.png)
+![](https://i.ormos.uk/bf/1d/bf1ddcb8658d5d57eca20e42a0d83f46d8ae2ef4f87b5ac87ea66852906111e9.png)
 
 What does a round consist of? A round is one best-of-three-games match against one opponent. You'll sit across from another participant and play at least two games, maybe three.
 
@@ -160,7 +160,7 @@ What next? Begin playing!
 
 After the first game, you'll have a chance to dip into your sideboard.
 
-![](http://media.wizards.com/2017/images/daily/BB20170223_Sideboard.png)
+![](https://i.ormos.uk/6b/9f/6b9f9fcbac2488f06edbe8ca73e82e0c09122ce631d65855165ab9499ba4a951.png)
 
 No, not *that* kind of sideboard. A *Magic* sideboard!
 
@@ -176,7 +176,7 @@ First, a simple one: I always recommend using pen and paper to keep track of lif
 
 However, in a tournament, having access to your opponent's life total on your piece of paper is a really good idea. You don't need to be asking your opponent about it over and over again. It also lets you take any notes if you want to, such as what you saw in your opponent's hand when you cast your [Harsh Scrutiny](https://web.archive.org/web/20170224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Scrutiny). If there's ever any kind of life total dispute, having pen and paper to look back on is wonderful—whereas a die can be easily bumped.
 
-![](http://media.wizards.com/2017/images/daily/BB20170223_Writing.png)
+![](https://i.ormos.uk/27/bf/27bf99fdff50f4066ed94db8436cf4add3a52bde9a955380d74970ea7b391685.png)
 
 Second, if you ever have any kind of dispute about *anything*, please, I urge you, call a judge. Raise your hand, call out "Judge," and somebody will come over to help you out.
 

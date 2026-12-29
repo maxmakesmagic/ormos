@@ -65,7 +65,7 @@ The quad of Chester Swords, Huang Hao Shan, Zen Takahashi and Jason Chung (unpic
 
 With over 3,300 players at the biggest Standard Japanese Grand Prix ever, they'd better have a good product if they want to make it to the elimination rounds! More importantly, since Jason Chung and Huang Haoshan have already locked up Gold for the upcoming season, both have made the trip in a bid to achieve Platinum.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_DeckTechGroup.jpg)  
+![](https://i.ormos.uk/93/80/9380868bb9b42726d5cf7b18cdf15fbed1e46d324ed671b13db8c5abc70554ef.jpg)\
 *Chester Swords, Huang Hao Shan, and Zen Takahashi*
 
 The Japanese community's reputation for their affinity for a "certain style" of decks was not something that the four players were about to disregard. Two-time Grand Prix Top 8 competitor as well as the "lead innovator" of this juicy brew, Zen Takahashi shares fervently.

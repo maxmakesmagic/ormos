@@ -64,7 +64,7 @@ Both Ondřej Stráský and Sebastian Thaler are two-time Pro Tour Top 8 competit
 
 But now he's back to look for another chance at glory. "I took a bit of a break after playing my last Pro Tour in 2011," Thaler told me. "Now, my son is three years old, so it's okay to play more Grand Prix events again. I would like to play another Pro Tour if I qualify!"
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_r6fm_thaler.jpg)  
+![](https://i.ormos.uk/58/61/5861049135052a959d11e22c56e165ad44defffd51b78ec332c6a5b1a45e7d63.jpg)\
 *Sebastian Thaler*
 
 Both Stráský and Thaler are undefeated at pristine 5-0 records. Stráský registered the popular Green Mardu deck, whereas Thaler entered the tournament with a more unusual choice: Blue-Black Aristocrats. The deck, which aims to repeatedly sacrifice [Bloodsoaked Champion](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion) to [Nantuko Husk](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), broke out at Pro Tour *Battle for Zendikar*, but failed to make a big impact afterwards.
@@ -79,7 +79,7 @@ Stráský then switched from the plan of removing Thaler's creatures to blocking
 
 By then, Stráský had gotten down to a dangerously low life total, but no game is over when you can still add a pack of angry rhinos to the battlefield. [Siege Rhino](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s number 2 and number 3 came down soon enough, and they made the game into a close race.
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_r6fm_rhino.jpg)  
+![](https://i.ormos.uk/ed/3c/ed3c086943e2542bfe6bcc4ac3175edef8d1a00998dfec8fb851253b94b91b03.jpg)\
 *The players had a good laugh when [Siege Rhino](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) number 3 came down*
 
 However, after a timely [Whirler Rogue](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue) topdeck, Thaler was able to set up a lethal attack.

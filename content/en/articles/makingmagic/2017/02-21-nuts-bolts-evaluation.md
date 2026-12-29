@@ -154,7 +154,7 @@ Once it's clear your set is about one specific vision, the next question is whet
 
 Another common mistake of novice designs is to include things not because they serve the set, but because you like them in a vacuum. It's such a cool card, who cares if it doesn't fit in with what the set's doing? The answer is *you* have to care because in a trading card game, you don't control the order in which your audience is going to see your set. Any card could be the introduction. And every card has the potential to play with each other card in your set, so any card in your set could shape how the other cards are viewed.
 
-![Cogwork Assembler](http://media.wizards.com/2017/images/daily/cardart_AER_Cogwork-Assembler.jpg)
+![Cogwork Assembler](https://i.ormos.uk/d0/78/d0787d22e0e862dde271326638f7a4175c30d8967cafdb7416531c5d4d3ddee3.jpg)
 
 [Cogwork Assembler](https://web.archive.org/web/20170221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cogwork+Assembler) | Art by [Joseph Meehan](https://web.archive.org/web/20170221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 
@@ -194,7 +194,7 @@ This next question wants to evaluate your set on a different vector, so let me t
 
 A lot of us liked the idea, but didn't understand how you would do that. She used as an example a famous Japanese movie called *Rashomon*. While most of you have probably not seen the original movie, the type of story it created has become a staple of modern story telling. A "Rashomon" story is one where you keep hearing parts of it from different people's perspective, and with new perspectives you start to reevaluate previous information you had.
 
-![Mind Rot](http://media.wizards.com/2017/images/daily/cardart_KLD_Mind-Rot.jpg)
+![Mind Rot](https://i.ormos.uk/13/8e/138e6ab9f462cdcacc78fddd2297866aec78c0bebd38fd8344dc7124959442a1.jpg)
 
 [Mind Rot](https://web.archive.org/web/20170221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) | Art by [Seb McKinnon](https://web.archive.org/web/20170221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 

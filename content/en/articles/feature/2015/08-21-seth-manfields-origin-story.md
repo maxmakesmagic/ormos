@@ -65,7 +65,7 @@ A quiet performer at the Grand Prix level for years, Seth Manfield did not reach
 
 Now a Platinum Pro, and as a content provider for TCGPlayer.com, Manfield has moved into the realm of playing *Magic* full-time, supporting himself and his family—including his recently born daughter—through his expertise in the game.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_manfield.jpg)  
+![](https://i.ormos.uk/9a/72/9a72cba1566e84c5eff1d6968d8fa53458a6d8efec90ba8322a0d1f4d18a3608.jpg)\
 *2015 World Championship Competitor Seth Manfield*
 
 "I began playing *Magic* way back in the fourth grade, which was around the time *Planeshift* was released," Manfield remembered. "The only card I remember from the first booster I opened was [Death Bomb](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Bomb), because it was the card I thought was the best and coolest at the time. I played *Magic* casually with friends, though I certainly wasn't playing by the correct rules, and I collected the cards. For one of my birthday parties, I invited a bunch of friends and bought a number of booster boxes, and we even had a *Magic* themed birthday cake. In fact, Wizards of the Coast sent me a free booster box when they heard about my birthday party! We probably did about five or six drafts, and it was a great time."

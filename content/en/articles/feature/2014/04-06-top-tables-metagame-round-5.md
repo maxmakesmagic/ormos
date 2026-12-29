@@ -71,7 +71,7 @@ Five rounds into the showdown at Phoenix, this is what was among the top twenty-
 
 Or, summarized by percentages:
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Rd5%20Meta%20Pie.png)
+![](https://i.ormos.uk/c6/6c/c66c2b6ea45ef7f680c81b2096c5b9743339ba601c01c61274517f1e1ce229b9.png)
 
   
 

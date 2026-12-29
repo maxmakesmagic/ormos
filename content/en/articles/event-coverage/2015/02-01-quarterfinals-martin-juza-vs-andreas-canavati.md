@@ -52,7 +52,7 @@ It’s only the inability to be in two places at once that keeps Martin Jůza fr
 
 You’d have to cast Canavati as the underdog here. This is just his first big finish. What he lacks in experience, he more than makes up for in heart. He drafted a sweet Sultai deck packed with delve enablers.
 
-![](http://media.wizards.com/2015/events/gpmex15/qf-JuzaCanavati.jpg)
+![](https://i.ormos.uk/b5/98/b5986d9641793d7248dc76afeb7182ef117ba40223aef488d5eef18c60d9dc80.jpg)
 
 # The Games
 

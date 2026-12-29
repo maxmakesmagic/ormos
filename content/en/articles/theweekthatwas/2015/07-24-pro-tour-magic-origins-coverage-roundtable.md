@@ -66,7 +66,7 @@ The season started in Hawaii with the well-deserved induction of Makihito Mihara
 
 There is just one major event left on the calendar, and it's going to determine so much more than a winner. There are National Championships, World Championship berths, Player and Rookie of the Year titles, and Pro Player's Club levels all to be determined, along with the not-so-small matter of handing someone a check for $40,000 and entering their name into the history books as the Pro Tour *Magic Origins* Champion. We will be streaming all the action live, starting on Friday at 9 a.m. PT/12 p.m. ET/4 p.m. UTC on [twitch.tv/magic](http://www.twitch.tv/magic). I caught up with some of the people I will be working alongside to make that coverage happen and sat them down to talk about what to expect next weekend in the closing act of the 2014-15 Pro Tour Season.
 
-![](http://media.wizards.com/2014/images/daily/articles_roundtable_bdm.jpg)![](http://media.wizards.com/2014/images/daily/articles_roundtable_hagon.jpg)![](http://media.wizards.com/2014/images/daily/articles_roundtable_willoughby.jpg)![](http://media.wizards.com/2014/images/daily/articles_roundtable_buehler.jpg)![](http://media.wizards.com/images/magic/daily/twtw/2014/roundtable_sutcliffe.jpg)
+![](https://i.ormos.uk/dc/f6/dcf60a5a0a3f4848fd63b89e151e8a2f647f41f7ceb1bbc9e53ebd97f80bd08b.jpg)![](https://i.ormos.uk/8b/69/8b69d197540896b4e3f19922754cbea9805de0d201eb7bd829c698587a1a9a6f.jpg)![](https://i.ormos.uk/a8/4d/a84d5fe959981c69b3b327aabee631f9fe8caab9d6cf4d5e7e5e034cd24576c2.jpg)![](https://i.ormos.uk/32/6d/326d642069c6279cb1c61e1c1ab30b1274e8211782284c4235d940cc5c22e0a9.jpg)![](https://i.ormos.uk/8b/3b/8b3b22ac443a91cc2e4c8f56f19f61e5584aec18157a5e5ba7a758a3e280818a.jpg)
 
 *BDM, Hagon, Willoughby, Buehler, and Sutcliffe*
 
@@ -114,7 +114,7 @@ There is just one major event left on the calendar, and it's going to determine 
 
 **Randy:** My favorite common right now might actually be [Topan Freeblade](https://web.archive.org/web/20150724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Topan+Freeblade). There aren't a surplus of high-quality cheap creatures, but this one is great and white is a fairly deep color as well. That said, I am disappointed when I have to take a common pack 1, pick 1. The uncommons tend to be a notch more powerful and a lot more interesting to try to build around.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Shaman-of-the-Pack.jpg)
+![](https://i.ormos.uk/12/6e/126e654d5cc65c241a8309e98daa8d21e2e84bf2ca09c27c4ef965f600d854c9.jpg)
 
 [Shaman of the Pack](https://web.archive.org/web/20150724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Pack) | Art by [Dan Scott](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dan+Scott%22%5d)
 
@@ -164,7 +164,7 @@ That said, because I actually do lie awake at night thinking of stuff like this,
 
 **Rich:** I voted for Eric Froehlich, Justin Gary, and Willy Edel, but I'd be surprised if any of those—other than Eric—make it in. In fact, I'd be surprised if anyone other than Eric makes it in, period. This is not a "bang down the door" year for the HOF. It's more a chance for many players, who may well end up in the Hall over the next few years, to have be meaningful part of the discussion without being "drowned out" by the hype over the three or four "mortal locks" that we get some years. So, Eric alone is my best bet.
 
-![](http://media.wizards.com/2015/images/daily/Player_Froehlich.jpg)
+![](https://i.ormos.uk/10/26/10264b5700feca022501bb4fcf812ba743f8ed9048d32e2bee37d33a2013d252.jpg)
 
 *Eric Froehlich*
 
@@ -190,7 +190,7 @@ That said, because I actually do lie awake at night thinking of stuff like this,
 
 **Randy**: Shota makes his second Top 8 in a row and makes a bunch of people who didn't vote for him for Hall of Fame feel bad for about 11 months.
 
-![](http://media.wizards.com/2015/images/daily/Player_Yasooka.jpg)
+![](https://i.ormos.uk/31/32/313227dd401d75848a01ab97bb60088a78bcafbce1841a634337369f24a8fec9.jpg)
 
 *Shota Yasooka*
 

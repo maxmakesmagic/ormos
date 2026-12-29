@@ -85,7 +85,7 @@ First, this card has flash. Flash is a powerful and flexible ability to have on 
 
 And then we get to the cool part of this Wall. There is a lot to cover here, but let's just get right into it.
 
-![](http://media.wizards.com/2015/images/daily/LI20150107_2amh96fvcn.jpg)
+![](https://i.ormos.uk/0a/27/0a27dd103b69dbee39fc8b4ec497f7ce330cd231f2b60874db70e6d9f0b576e3.jpg)
 
 The first thing to note here is that there is *zero* downside. The ability is a "may" ability—it's completely optional. If you just want to play your Jeskai Barricade as a 0/4 defender with flash, go right on ahead.
 
@@ -99,7 +99,7 @@ While not particularly mana-efficient, this road does lead to value town. A few 
 
 Along similar lines, you can also bounce a face-up morph that has a triggered ability associated with it being turned up. Cards like [Icefeather Aven](https://web.archive.org/web/20150107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icefeather+Aven) and [Ruthless Ripper](https://web.archive.org/web/20150107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper) can be reused in this manner. Again, not a particularly mana-efficient way to go, but if you want big effects and have a lot of mana this card will get it done.
 
-![](http://media.wizards.com/2015/images/daily/ca7dart_9notw25h5g.jpg)
+![](https://i.ormos.uk/39/91/3991e2e7583707395b809b158a65abe9a1432e17d3b5a981715231aedae8ec1f.jpg)
 
 Jeskai Barricade | Art by [Noah Bradley](https://web.archive.org/web/20150107000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D)
 
@@ -123,7 +123,7 @@ It's important to remember that while the Vanilla Test is a good tool for gettin
 
 Back to the Big Bug. So we aren't super thrilled with a 5/5 trampler for six mana in this environment. I'm looking to the rules text box hoping to get some upside to push this card over the top.
 
-![](http://media.wizards.com/2015/images/daily/LI20150107_sntubd3uyw.jpg)
+![](https://i.ormos.uk/5d/b5/5db56b8a6a7aab8e1e8a48fbf094f318972d47e6b14b95becfb3cdae82770af7.jpg)
 
 At first blush, this reminds us of the Barricade we just talked about. But upon closer inspection we note that one little three-letter word is missing: "may." This is where things can get a bit sticky. You *must* return another creature you control when Big Bug enters the battlefield. This is more drawback than bonus. Sometimes you really need the other creatures to stay on the battlefield to block or to be able to attack the next turn for lethal damage.
 
@@ -143,7 +143,7 @@ Here's where the Vanilla Test really shines. Ugin's Construct has phenomenal sta
 
 And Ugin's Construct has one:
 
-![](http://media.wizards.com/2015/images/daily/LI20150107_aadkemuka9.jpg)
+![](https://i.ormos.uk/06/a2/06a2d6d75668ab119bd819ada527e6c2b1eb635e5f919d7d2547efb6d1d48660.jpg)
 
 The first thing you'll notice is that we are no longer in the fun value land of *bouncing* our creatures back to our hand. No, this Construct means business; we are now sacrificing permanents. And when I say "permanent" I do so intentionally to remind you that Ugin's Construct cares about colored permanents, which may include some noncreature cards.
 
@@ -155,7 +155,7 @@ I've come up with the most obvious line: Turn one tapped land, turn two tapped l
 
 How good is this card, really? I like the idea of the curve I outlined above, and it's entirely possible to make that happen. You can also get around the sacrifice effect by not casting any colored permanents before casting this. What you'll find is that you'll craft your game plan in the early stages of the game around this card if it's in your hand. If it's not, you won't, and sometimes you'll draw it and be slightly unhappy. Until you read it again and probably just decide to play it on turn four anyway. It's huge!
 
-![](http://media.wizards.com/2015/images/daily/ca7dart_1pq0n1ou2z.jpg)
+![](https://i.ormos.uk/6a/fe/6afe2fd32284576ea79ea251ba56f1538644f473e37eeebf587a5fd8e2762c40.jpg)
 
 Ugin's Construct | Art by [Peter Mohrbacher](https://web.archive.org/web/20150107000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Peter+Mohrbacher%22%5D)
 

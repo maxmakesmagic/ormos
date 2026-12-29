@@ -54,7 +54,7 @@ render_recovery: []
 ---
 # Pascal Vieren Takes the Title!
 
-![](http://media.wizards.com/2019/events/gppra19/winner.jpg)  
+![](https://i.ormos.uk/b3/43/b343a8bf91e7b760771e53cacc5d6f7ea12722bf72c31e604acec8ae2d9d4ec8.jpg)\
 *Belgian Pascal Vieren - champion of the Grand Prix at MagicFest Prague.*
 
 In the end, the huge tournament ended up being only the third largest in Europe so far, but the winner was still one of the most well deserving. Belgian Pascal Vieren dominated the sealed deck portion, and in the draft he only fell to Alexander Rosdahl. In the final he got his rematch and took it in style - deciding the last game with a [Kozilek, Butcher of Truth](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+Butcher+of+Truth) from his sideboard, but not only by attacking with it, with an empty library he ended up using a Shiekmaw to kill his own Eldrazi so he could shuffle his entire graveyard back in. Alexander Rosdahl could only laugh and extend his hand.
@@ -69,7 +69,7 @@ But Vieren saw it, and became the first champion of a European MagicFest. So we 
 
 I have done coverage since 2014 and have both played and covered the previous Masters formats. But I can say that *Ultimate Masters* is without a doubt the most synergistic format I have come across. This weekend I have seen decks make enough Spider tokens with [Spider Spawning](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) to run the feature match area out of tokens. I have seen giant [Wingsteed Rider](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider)s with numerous auras and turn four kills via [Wild Mongrel](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), [Reckless Wurm](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Wurm) and [Double Cleave](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Cleave) and [Reckless Charge](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge). And I've seen reanimation decks putting [Reya Dawnbringer](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reya+Dawnbringer) in play as early as turn four or five. It does seem like the set makes up for it's name as the ultimate synergistic set. Just look at some of the draft decks from the highest seeded pod in the first draft. All good drafters and all good decks proved that these people really had grasped what the format was all about - it's almost like you're drafting a constructed deck!
 
-![](http://media.wizards.com/2019/events/gppra19/toffel.jpg)![](http://media.wizards.com/2019/events/gppra19/alexander-rosdahl.jpg)![](http://media.wizards.com/2019/events/gppra19/marc-tobiasch.jpg)  
+![](https://i.ormos.uk/ab/5f/ab5f084387cbd31c3b605b994b1f1973e7cc3ab52690788a5fd6a75bda8e3efc.jpg)![](https://i.ormos.uk/ee/99/ee99bdd2747702391966f7f5ec2d1a1cdcbf759e79a5984343b972b389923b45.jpg)![](https://i.ormos.uk/8b/65/8b659491608db8fa75754305edbd739182a8797622570f8b1438da5c986b2a43.jpg)\
 *Or, how about Sebastian Ziller's deck with THREE copies of [Sublime Archangel](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sublime+Archangel)?*
 
 > [#whitelisted](https://twitter.com/hashtag/whitelisted?src=hash&ref_src=twsrc%5Etfw) [#uma](https://twitter.com/hashtag/uma?src=hash&ref_src=twsrc%5Etfw) [#mtgprague](https://twitter.com/hashtag/mtgprague?src=hash&ref_src=twsrc%5Etfw) [#draft](https://twitter.com/hashtag/draft?src=hash&ref_src=twsrc%5Etfw) [#TeamMagicBlogsDe](https://twitter.com/hashtag/TeamMagicBlogsDe?src=hash&ref_src=twsrc%5Etfw) [pic.twitter.com/nor8oWDU7L](https://t.co/nor8oWDU7L)
@@ -100,11 +100,11 @@ Another player explained how he was on the opposing end of a third turn [Woodfal
 
 A card that truly spotlights the combo potential of the format is [Laboratory Maniac](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laboratory+Maniac), that Arne Huschenbeth managed to draft a deck around in the second draft of the day. A Green-Blue deck with a ton of ramp spells like [Kodama's Reach](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) and card drawing spells like [Treasure Cruise](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) and [Urban Evolution](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urban+Evolution) enabled him to quickly draw through his deck and winning by [Laboratory Maniac](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laboratory+Maniac)'s ability. He even had multiple copies of [Pulse of Murasa](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+Murasa) to gain life and bring back his Maniac if it would die to opposing removal. Another deck that clearly caught our eye and lead Arne Huschenbeth all the way to the Top 8.
 
-![](http://media.wizards.com/2019/events/gppra19/huschenbeth.jpg)
+![](https://i.ormos.uk/9d/3a/9d3a8f3d2af58d962aa95c44b180de5296cad8586b6bd463520376ca03b66355.jpg)
 
 # Player Spotlight: Pascal Vieren - Headed for the MPL?
 
-![](http://media.wizards.com/2019/events/gppra19/Pascal-Vieren.jpg)
+![](https://i.ormos.uk/a1/6a/a16a3a4c46b7dc78c5cc6ffd3c440d817cc65cc026fb9ce680b74715bde6aefd.jpg)
 
 While he may not be that well known to the broader audience, someone who has stood out for me the last years is 30-years-old Belgian Pascal Vieren. He put up an impressive 9-0 in sealed this weekend, as well as a few months ago at Grand Prix Warsaw. That time he ended up losing to eventual winner Eduardo Sajgalik in the semi-finals, but this time he took his draft skills all the way to winning the title.
 
@@ -132,7 +132,7 @@ His accomplishments lately doesn't stop there though. He made his first ever Pro
 
 And he seemed to be on fire this weekend as well. After 9-0 in sealed deck he won the first draft with a Red-Green deck featuring three copies of [Spider Spawning](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning). In one match he even created so many spiders that the feature match area ran out of spider tokens.
 
-![](http://media.wizards.com/2019/events/gppra19/Pascal-Vieren-deck.jpg)  
+![](https://i.ormos.uk/3e/86/3e865711d969d03f019d30eac129371f2b854088554ccbd82aaf919700ab8c0c.jpg)\
 *Vieren said he favored green and red in the format, and proved that it worked in the first draft of Day Two.*
 
 "The three [Spider Spawning](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) made the deck invincible in the late game, but the [Satyr Wayfinder](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder)s is what really put the deck together. I also liked the ability to win with direct damage from [Hissing Iguanar](https://web.archive.org/web/20190113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hissing+Iguanar) or Vengeful Rebirth", he explained.

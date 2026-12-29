@@ -116,7 +116,7 @@ Early *Magic* didn't have a separate sheet for basic lands like we do today. Ins
 
 One of the most iconic illustrations in *Alpha* was this one for [Stasis](https://web.archive.org/web/20160620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis):
 
-![](http://media.wizards.com/2016/images/daily/cardart_LEA_Stasis.jpg)
+![](https://i.ormos.uk/17/11/1711da802589f75b7ab3b566df6131c247aac5411b9aeadd6e2de88fbb95aa54.jpg)
 
 [Stasis](https://web.archive.org/web/20160620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) | Art by [Fay Jones](https://web.archive.org/web/20160620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Fay+Jones%22%5d)
 
@@ -236,11 +236,11 @@ The original name in Japanese for the card translated as "Yawgmoth's Day Planner
 
 A number of years ago, Wizards realized it would be beneficial for *Magic* to have its own font for cards. We hired a professional font maker and spent many months fine-tuning the font. The font is officially called Beleren, named after popular Planeswalker Jace Beleren.
 
-![](http://media.wizards.com/2016/images/daily/MM20160620_Beleren.png)
+![](https://i.ormos.uk/a8/9a/a89a2114e45f31fdd3f7b8e5abcf5307486f522fa261a95c5aa2754129207625.png)
 
 1.  **There are two different *Magic* cards that have only ever been printed once.**
 
-![](http://media.wizards.com/2016/images/daily/MM20160620_cards.png)
+![](https://i.ormos.uk/c5/b1/c5b11f7ff5bc8a52b01ffc4902517258b94981660abd2e8bae12f87dc15fb5a3.png)
 
 There are rare *Magic* cards and then there are RARE *Magic* cards. The two rarest each have only a single copy in existence. The first is a card called 1996 World Champion. It was embedded in the trophy of the winner of the 1996 World Championship (the one held at the corporate offices I talked about above). There was, in fact, an entire sheet made of the card. We made a video of us destroying all the cards but one, which we then showed ourselves putting into the trophy.
 

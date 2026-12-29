@@ -154,7 +154,7 @@ The last time we had one of these Pro Tour-ish thingies, the 2011 World Champion
 
 This year's [Pro Tour *Dark Ascension*](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour) was nothing if not *memorable.* First of all, it took place in paradise (my favorite Pro Tour ever, by the way, was Mark Herberholz's Pro Tour Honolulu... if you've ever been to one of these, in Hawaii, you would know why); secondly, Pro Tour *Dark Ascension* marked the beginning of a whole new level of online coverage for the million-dollar [Black Lotus](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)**Magic: The Gathering** Pro Tour. If you appreciated the nonstop video coverage by Pro Tour Historian Brian David-Marshall; the never-ending enthusiasm of the voice of the Pro Tour, Rich Hagon; and the steady authority of Sheldon Menery (and every other awesome coverage person) *make sure to let Wizards know.*
 
-![](http://media.wizards.com/images/magic/daily/td/td182_commentators.jpg)  
+![](https://i.ormos.uk/08/df/08df421fe78246c21e8ac920009ef25071e05dd2c356d73a035902fe8e0e79b4.jpg)
 
 I, for one, was devotedly glued to the feature matches by some of the game's legends (\*cough\* Jon Finkel \*cough\*) with every available second.
 
@@ -172,7 +172,7 @@ I personally think a handful of Top 8s (at least) outdo the awesomeness of Pro T
 
 If there is anything to be taken away, I think, it is less the content of the coverage itself but more in how spectacularly the presentation was delivered. We had more deck techs than you can shake a stick at (see below) and got to live the tense moments of Jon topdecking the [Drogskol Captain](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain) or Kibler topdecking the second [Whipflare](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipflare). We saw Brian's snap-keep in the fifth game of the finals, knowing almost before seeing how his hand would play out that it was going to be the nigh-insurmountable fourth on the play: a double-accelerated [Primeval Titan](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan).
 
-![](http://media.wizards.com/images/magic/daily/td/td182_titan.jpg)
+![](https://i.ormos.uk/a2/b4/a2b40289b16ffd84a3950bd5f84be14b96394d046a586907d9c79be49b4e61d5.jpg)
 
 [Primeval Titan](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) | Art by [Aleksi Briclot](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Aleksi+Briclot%22%5D)
 
@@ -186,7 +186,7 @@ This leaves us with character.
 
 What about that Samuele Estratti?
 
-![](http://media.wizards.com/images/magic/daily/td/td182_sam.jpg)
+![](https://i.ormos.uk/5f/d7/5fd775c3c9965164ab5e360b7a370df463a546f9b66ca7cab573b47f4ff1b8e3.jpg)
 
 Before Pro Tour *Dark Ascension*, Estratti—despite being a Pro Tour champion—was not particularly feared or revered by opponents or fans.
 
@@ -200,7 +200,7 @@ And how about how that narrative evolved as the performing numbers narrowed? How
 
 Finkel against Kibler was almost a David and Goliath tale... With Finkel cast as the unlikely undersized shepherd, Kibler as the muscle-bound giant warrior. Finkel—generally considered the most talented **Magic** player of all time—was in "a bad matchup," with his back against the wall before the first spell was cast.
 
-![](http://media.wizards.com/images/magic/daily/td/td182_fk.jpg)  
+![](https://i.ormos.uk/92/7b/927b623e8cfbf725ea403e5f774fc57a06bcbf760d5615241a17839cff90f9b6.jpg)
 
 Then, unexpectedly, Jon took the lead... only to be thwarted by Kibler's topdeck.
 
@@ -408,7 +408,7 @@ You know what time it is?
 
 The Pro Tour *Dark Ascension* ChannelFireball deck differs from earlier builds (this one is based in large part on the deck Jun'ya Iyanaga used to beat so many ChannelFireball members back at Worlds) in a couple of ways:
 
-![](http://media.wizards.com/images/magic/daily/td/td182_slag.jpg)
+![](https://i.ormos.uk/0d/91/0d9119261eff060cc394444c8901c8a4159e971c1217c314c974037d926a8d5c.jpg)
 
 1.  More sweep—The ChannelFireball deck plays five main-deck sweep cards: all four [Slagstorm](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slagstorm)s and a [Whipflare](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipflare) (with an additional [Whipflare](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipflare) in the sideboard). Sweep cards are powerful in a format so largely defined by small creatures like [Delver of Secrets](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) or [Champion of the Parish](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish). That second [Whipflare](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipflare) was the defining topdeck of Pro Tour *Dark Ascension*, staving off Kibler's elimination and setting up the eventual win over Finkel in the Top 4.
 2.  [Huntmaster of the Fells](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells)—This card is the major addition to Wolf Run from *Dark Ascension*, and it is a doozy. Not only is [Huntmaster of the Fells](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) like [Loxodon Hierarch](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) (4 total power and 4 toughness plus life gain for four mana), but it spreads that over two bodies (to make for better blocking). In addition, [Huntmaster of the Fells](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) is a Werewolf that flips into [Ravager of the Fells](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravager+of+the+Fells) (which is awesome). What is odd for this card is that you often *want* to see [Ravager of the Fells](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravager+of+the+Fells) transform back into [Huntmaster of the Fells](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells). You get more life, you get a Wolf, and you can skip your next turn to transform it back into beast mode (with its complimentary ping and ping).

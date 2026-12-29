@@ -64,7 +64,7 @@ As the players shuffled up their decks, Nielsen cheekily marked his life sheet w
 
 "So I take 7 damage, down to 53," Nielsen said as he kept his opening 7.
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_fm8_nielsen.jpg)  
+![](https://i.ormos.uk/40/60/40602753e0463bbddbb3946fea8c3108c1e5ebb930e9dc77a0d54b8dc31fa117.jpg)\
 *Simon Nielsen*
 
 Glogowski had to mulligan twice. As he was shuffling his deck, the players debated the merits of taking a mulligan down to zero. They still agreed that potentially starting with a key card like [Codex Shredder](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder), [Academy Ruins](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Ruins), or [Pithing Needle](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) was more valuable than starting the game with a larger library, but the fact that the thought of going down to zero cards even crossed their minds indicated the bizarre nature of this matchup.
@@ -79,7 +79,7 @@ Simon Nielsen 1 - Piotr Glogowski 0
 
 The game started with both players destroying or nullifying each other's cards via [Nature's Claim](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim) and [Abrupt Decay](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay). There was even a [Leyline of Sanctity](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity) to stop [Codex Shredder](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder).
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_fm8_nielsen-glogowski.jpg)  
+![](https://i.ormos.uk/cc/52/cc524086a0b9284010442011140977cdd4e8897b080694a6008ccdb0a8084fba.jpg)\
 *Simon Nielsen and Piotr Glogowski*
 
 So the players seemed to be in for a long game, but that changed when Glogowski drew [Tezzeret, Agent of Bolas](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Agent+of+Bolas). The planeswalker turned his artifacts into 5/5 attackers, which Nielsen was vulnerable to because he had boarded out most of his [Ensnaring Bridge](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge)s. A few combat steps later, Glogowski had won the game. The actual life totals did matter after all!
@@ -90,7 +90,7 @@ Simon Nielsen 1 - Piotr Glogowski 1
 
 Early on, Nielsen was able to use [Lantern of Insight](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) and [Ghoulcaller's Bell](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulcaller%27s+Bell) to control Glogowski's draws. In particular, he did his best to keep Glogowski stuck on a [Blackcleave Cliffs](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackcleave+Cliffs) and a [Welding Jar](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) as his only permanents. Nielsen even shut down that [Welding Jar](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) with a [Pithing Needle](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle).
 
-*![](http://media.wizards.com/2016/events/gpbol16/gpbol16_fm8_glogowski.jpg)  
+*![](https://i.ormos.uk/6c/07/6c0763be3d65a06d1be5b18f2f22c6b122fa8e53677e82eb8030cf9c237a6b66.jpg)\
  Piotr Glogowski*
 
 But eventually, Nielsen had to sacrifice [Lantern of Insight](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) to prevent Glogowski from drawing [Pithing Needle](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle), and the game slipped out of his hands. Several turns later, Glogowski had found the mana to cast [Tezzeret, Agent of Bolas](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Agent+of+Bolas), and Nielsen was once again defenseless. His board of Bells, Jars, and Leylines could not beat 5/5 artifact creatures, and the game was decided in the combat step once more.

@@ -119,13 +119,13 @@ I shared an abridged diary of game play from one of the ***Magic** 2011* Prerele
 
 ### 1) Big Events are Transformers
 
-[![](http://media.wizards.com/images/magic/daily/sf/sf101_fnm.jpg)](/en/articles/event-coverage/undated/friday-night-magic-6)
+[![](https://i.ormos.uk/7f/c3/7fc3a2568c12d7f6ad2f7a9a5f65281401aa5cffc662ea9ee04377e720f90555.jpg)](/en/articles/event-coverage/undated/friday-night-magic-6)
 
 When I talk about "a big event" I mean something a little larger than your usual group of gamers. Events like [Pro Tour Qualifiers](/en/articles/event-coverage/undated/magic-the-gathering-pro-tour-qualifiers-2) (PTQs), Prerelease and Launch Party Events, [Grand Prix Events](https://web.archive.org/web/20120614110652/https://wizards.com/default.asp?x=grandprix), and [Friday Night Magic](https://web.archive.org/web/20130628150834/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) (FNMs) are all draws for players to come together outside their kitchen tables and basement boardrooms.
 
 Events like these are both "more than meets the eye" as well as an open door to the bigger **Magic** world. One of the most common frustrations readers have shared with me is stagnation. The group is a small cluster of friends who, for a variety of reasons, choose to play **Magic** one or two ways. While consistency is a great feature of any group gathering, inflexibility to trying new things or willingness to change up the routine every once in awhile are deadly.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf101_undiscovered.jpg) 
+![](https://i.ormos.uk/4b/ae/4baecbf94467ce4c6c195a262bd7d610f6981a5493c904385efa09ef9b3d5838.jpg)
 
   
 
@@ -139,7 +139,7 @@ And like an infomercial salesman, I say "You, too, can experience these amazing 
 
 ### 2) A Man, A Plan, Phelddagrif
 
-[![](http://media.wizards.com/images/magic/daily/sf/sf101_gencon.jpg)](/en/articles/arcana/2010/07-22-magic-at-gen-con)
+[![](https://i.ormos.uk/4f/46/4f46728a62d258f17176d2e85bedc05e52a9bfd6cc6581c423543aefbb6a0a49.jpg)](/en/articles/arcana/2010/07-22-magic-at-gen-con)
 
 Something that I've taken for granted is that other players plan as far in advance as I do. While there are certainly things that I *don't* do a very good job of, adequately preparing for the big events and getting out there for them isn't one of them.
 
@@ -153,7 +153,7 @@ The overlap between those who enjoy casual staples like [EDH](/en/articles/serio
 
 ### Man vs. Deck—A Community Challenge
 
-[![](http://media.wizards.com/images/magic/daily/sf/sf101_nationals.jpg)](/en/articles/event-coverage/undated/2011-united-states-national-championship)
+[![](https://i.ormos.uk/96/2f/962f7a46d5618bad5101baff5accee8d5c29fe140223bc49ee690921b23050fc.jpg)](/en/articles/event-coverage/undated/2011-united-states-national-championship)
 
 I advocate planning ahead. It would be poor form to immediately ignore trying to plan ahead. I have been given an amazing opportunity to head to U.S. Nationals, taking place August 19-22. While I'll be the first to admit I'm *not* heading there to compete, I will be taking in the slices of **Magic** on the side—the fun games, multiplayer shenanigans, putting on my best hero/villain outfit for [*Archenemy*](/en/articles/feature/2010/05-17-archenemy-rules-revealed), and the not-too-serious side of a serious event.
 
@@ -179,7 +179,7 @@ Take a look over the basic premises of the different emerging decks. There are f
 
 These decks each reach out to me in different ways and, of course, I'm always open for something completely off the wall—these are just firestarter ideas so you'll know what I'm thinking about. Playing off ***Magic** 2011* seems like the order of the day and, just so you know, I have a full set of my favorite titan: Frost Titan (wink wink).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf101_frost.jpg) 
+![](https://i.ormos.uk/cb/6b/cb6bfb3c6ac76183f2a670fdd789009fc9c87fe9b1bf8ac4e7d5e63b125c44fc.jpg)
 
   
 
@@ -189,7 +189,7 @@ Multiplayer is a world where anything can happen. Last week was a trip down memo
 
 The classic combination of Teferi's Puzzlebox and Underworld Dreams is a mainstay among a few members of my local troupe. Megrim has made appearances and the deliciously cost-shaved Liliana's Caress looks like a promising upgrade (which, incidentally, partners well with Liliana's Specter).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf101_3Cards1.jpg) 
+![](https://i.ormos.uk/d8/41/d841bffcf206d4b5ccc0460ff1425d7a010ef41f938b62f002726765258af7a1.jpg)
 
   
 
@@ -231,7 +231,7 @@ If you've got some deck ideas or have something you think is the cat's meow you 
 
 ### TweetMTG: Tweeting the Way You Always Wanted
 
-[![](http://media.wizards.com/images/magic/daily/sf/sf101_tweet.jpg)](http://twitter.com/TweetMTG)
+[![](https://i.ormos.uk/f8/99/f899a3c98216d0e0a96644c0221276187c37a4fe66c6534edb824e11fac4500b.jpg)](http://twitter.com/TweetMTG)
 
 As the final order of business this weekend is the [TweetMTG](http://twitter.com/TweetMTG) party on Twitter—and you're invited! If you like [Planar **Magic**](/en/articles/seriousfun/2009/09-01-just-plane-fun) (*Planechase*) and the old school staple [Chaos **Magic**](/en/articles/seriousfun/2007/12-11-mixing-it-up), [TweetMTG](http://twitter.com/TweetMTG) is something you should tune in for.
 
@@ -247,7 +247,7 @@ And that's all there is to it!
 
 Like its paper-based forerunners, [TweetMTG](http://twitter.com/TweetMTG) promises to be both random and exciting. I plan to be playing **Magic** much of the weekend and I hope you'll take the time to join in on the fun.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf101_pw.jpg) 
+![](https://i.ormos.uk/7c/55/7c5569f4c8aba855fcc7ad8f2bc9602d7af61f577dc59a255a8627e00a02fb13.jpg)
 
   
 

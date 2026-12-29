@@ -62,7 +62,7 @@ In true mirror-match fashion, both players began the game with [Elvish Mystic](h
 
 However, Dominguez's own [Hornet Queen](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) followed, as did [Whisperwood Elemental](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental). Suddenly the tables had turned: Not only was Del Moral León facing an ever-growing army of creatures; there was also the little matter of [Polukranos, World Eater](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) which, with the help of [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) and [Voyaging Satyr](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), would likely grow truly monstrous soon and take a large part of Del Moral León's team with it to the grave.
 
-![](http://media.wizards.com/2015/events/gpsev15/fm8_dominguez.jpg)
+![](https://i.ormos.uk/5b/68/5b684040d6ac5e1c0b399e045c158a0e04cbf07b33e095c5dfab0508bcdbe79f.jpg)
 
 Del Moral León didn't stick around to watch this fate play out; he conceded and proceeded to game two.
 
@@ -86,7 +86,7 @@ While Del Moral León manifested another [Whisperwood Elemental](https://web.arc
 
 Del Moral León wanted to have some part of such wackiness as well and cast [Genesis Hydra](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) for about a third of his library, found another [Hornet Queen](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen), and activated [Nissa, Worldwaker](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker)'s ultimate ability. He controlled more than thirty permanents now, and among them well enough fliers to take the game, when Dominguez's next turn still didn't provide him with an answer.
 
-![](http://media.wizards.com/2015/events/gpsev15/fm8_delmoralleon.jpg)
+![](https://i.ormos.uk/d3/5e/d35e1f1d4b3d245a6b24b0446ef5cba55550e688f4576f11b777608adcfd6aa9.jpg)
 
 Javier Dominguez 1 – 2 Antonio Del Moral León
 

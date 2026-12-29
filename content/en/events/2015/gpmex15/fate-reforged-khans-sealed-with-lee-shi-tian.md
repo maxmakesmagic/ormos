@@ -60,7 +60,7 @@ When I first approached him during his build, Lee was shaking his head at the ca
 
 “Yeah the pool is not great. Not many strong gold cards. No real big bombs. No red lands so the mana is a little tough.”
 
-![](http://media.wizards.com/2015/events/gpmex15/LSTsealed.jpg)  
+![](https://i.ormos.uk/81/36/81367939fa35946d0def2f21ce2b4a4d6eab5a269bdba2379764357b7752ab4a.jpg)\
 *Lee Shi Tian*
 
 His first tack was a sleek Boros build, heavy on the two-drops and looking to capitalize on the slower pace of Sealed. The all-stars of the build were a pair of [Goblin Heelcutter](https://web.archive.org/web/20150131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter)s, whose Dash ability can ruin an opponent’s defensive plans. Unfortunately, his overall creature quality was low, and the deck seemed to lack finishing power.

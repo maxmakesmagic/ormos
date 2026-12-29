@@ -73,7 +73,7 @@ Now that he has had his taste of victory, he is back in Beijing to show that he 
 
 A logistics manager by profession, he has also furthered his own passion by opening a card store in Shanghai, aptly named the Champion Card Store. Quickly becoming a huge part of the Chinese community, he was glad to share with me that he will soon be hosting a Pro Tour Qualifier at his store.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/quan14.jpg)
+![](https://i.ormos.uk/4c/6c/4c6c05c47840a8efcbe30b529f8529a1c4aa6f8c53f81ea135cc394dba2e6329.jpg)
 
 *Zhou Quan, possible winner of Grand Prix Beijing 2014?* 
 

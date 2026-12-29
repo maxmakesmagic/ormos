@@ -150,7 +150,7 @@ To make things even better, Lavan had joined his parents on their trip to Stockh
 
 # NINE 8-0 PLAYERS IN THE LEAD
 
-![](http://media.wizards.com/2018/events/gpsto18/80players.jpg)
+![](https://i.ormos.uk/86/a7/86a76d5407461dc446e4b7e526bbbc95581100af995d388b490b20bc2c1f43b6.jpg)
 
 Nine players reached the end of Day 1 with undefeated 8-0 records. Congratulations to Karl Oscar Persson, Julian Felix Flury, Thomas Enevoldsen, Joel Larsson, (3) Luis Salvatto, Oliver Moon, Gonçalo Pinto, and Ivan Floch (pictured above, left to right) and Erlend Hegni (not pictured)!
 

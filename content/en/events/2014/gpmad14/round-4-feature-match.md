@@ -56,7 +56,7 @@ Facing each other in round 4 are the two Germans Till Riffert and Patrick Dickma
 
 Till Riffert on the other hand has come close a number of times, but so far, he had never been able to make the crucial last step and secure himself a spot in the Top 8 of a major event. Naturally, he wanted today to be the exception to the rule and finally advance to the knock out portion of an event, but it would still be a very long way to go.
 
-![](http://media.wizards.com/2014/events/gpmad14/till-riffert.jpg)
+![](https://i.ormos.uk/67/79/6779db6be7b72aae6ed6fec0f024193ed9e80755dd1ca507a613f96a9f0f501f.jpg)
 
 *Till Riffert had to go up against one of the most accomplished players!*
 
@@ -86,7 +86,7 @@ While Riffert was now able to set up his follow-up plays, Dickmann pulled furthe
 
 Another [Vendilion Clique](https://web.archive.org/web/20141115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) resolved and Dickmann now had a pretty good idea of what his opponent was holding on to. The following turn, Dickmann cast a [Deceiver Exarch](https://web.archive.org/web/20141115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) for game, causing both players to empty their hands and cast their respective counters, but when Dickmann also had a [Snapcaster Mage](https://web.archive.org/web/20141115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) for yet another counter, Riffert extended the hand.
 
-![](http://media.wizards.com/2014/events/gpmad14/finish-game-2.jpg)
+![](https://i.ormos.uk/30/f1/30f12b43c85aeae859ec1a2d347736cb697049945a898f36943b2a8434ebc983.jpg)
 
 *Both players emptied their hands at the end of the second game!*
 

@@ -98,7 +98,7 @@ We realize that changing a culture is a lengthy process and might have limited i
 
 Additionally, [the revised Top 8 bracket that was announced before Pro Tour *Eldritch Moon*](/en/articles/feature/2016/08-02-pro-tour-eldritch-moon-organized-play-announcement) will become effective at Pro Tour *Kaladesh*, which we expect to limit the number of concessions in these rounds.
 
-![](http://media.wizards.com/2016/images/daily/NEWS20160802_Bracket.png)
+![](https://i.ormos.uk/4b/0a/4b0a736ea5e20d435c39b39337c6a636f3bf4e4cc4d917027c96757f96351ef0.png)
 
 # Revised Pro Tour Players Club Thresholds
 

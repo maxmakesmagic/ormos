@@ -67,7 +67,7 @@ On the other side you have the very model of consistency, twentieth-ranked Utter
 
 So it was the new gun versus the standard bearer with both players at 4-2 and angling for a spot near the top of the standings as we round the halfway point of the World Championship.
 
-![](http://media.wizards.com/2014/events/2014WC/r7_ichikawa_utterleyton.jpg)
+![](https://i.ormos.uk/bc/40/bc40eb1461f11f64adc6d67b3d5bcbdab46f374ab40adb6b604da5f523083e7f.jpg)
 
  *While Yuuki Ichikawa looks to improve upon the first day of his first World Championship, Utter-Leyton's got his sights on making sure his third consecutive World Championship showing ends with a win.* 
 
@@ -87,7 +87,7 @@ Ichikawa started exactly like he wanted, flipping a [Delver of Secrets](https://
 
 It appeared he was choosing the former, as he used [Izzet Charm](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Charm) to draw and discard rather than kill the 3/2 flier clocking him. That set up his hand, but also pumped [Tarmogoyf](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). 
 
-![](http://media.wizards.com/2014/events/2014WC/r7_ichikawa.jpg)
+![](https://i.ormos.uk/19/ac/19ace7399cbbe0bad29a752244c7c8299bbf076a214198ccf578df65ca29815f.jpg)
 
  *Ichikawa's Delver deck can have some back-breaking starts.* 
 
@@ -109,7 +109,7 @@ Now with a [Fatestitcher](https://web.archive.org/web/20141202000000/http://gath
 
 Once again Ichikawa started on the play for the final game with a [Delver of Secrets](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) into a [Tarmogoyf](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), but this time his Delver declined to transform on the first flip. Nor did it flip on the second. 
 
-![](http://media.wizards.com/2014/events/2014WC/r7_utterleyton.jpg)
+![](https://i.ormos.uk/d5/d2/d5d24d89d01b3aba84689f4e9e387aaaf494a49bd1a275592bc5b0613f5fdf19.jpg)
 
  *Utter-Leyton's [Jeskai Ascendancy](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) deck, with its ability to go off without a creature in play at the start of the turn, can create some downright scary scenarios.* 
 

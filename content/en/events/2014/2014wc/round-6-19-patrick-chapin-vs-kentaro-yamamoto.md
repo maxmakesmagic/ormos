@@ -65,7 +65,7 @@ There are few who can match Patrick Chapin when it comes to sheer passion for th
 
 His opponent for this round was rising Japanese star Kentaro Yamamoto. In 2007 he quietly finished in second at the Two-Headed Giant Pro Tour alongside Yuuta Takahashi, and since then in Japan he's been known as a player to watch. His progress has been steadily leading him to his breakout Top 8 at Pro Tour *Theros* in Dublin. A quiet and meticulous player, he stacked up Pro Points to earn himself an at-large qualification for the World Championship. For Modern he pinned his hopes on Temur Delver, dipping into green for [Tarmogoyf](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), and naturally taking full advantage of [Treasure Cruise](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise). Yamamoto was sitting at 4-1. 
 
-![](http://media.wizards.com/2014/events/2014WC/r6_chapin_yamamoto.jpg)
+![](https://i.ormos.uk/0f/41/0f41e8aadd6023ca26f0b38f382923329a77e64b2bbbc24bf7f5046cbbd9227b.jpg)
 
 *While Hall of Famer Patrick Chapin pursued his sixth win, Yamamoto was seeking his fifth, with both players sporting stellar starts to the tournament.* 
 
@@ -77,7 +77,7 @@ Chapin took 3 to fetch out a [Steam Vents](https://web.archive.org/web/201412020
 
 Yamamoto Probed back on his turn, then fetched a basic island and played [Delver of Secrets](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets). Chapin was happy to use his [Izzet Charm](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Charm) to clear that out of the way and hit for 2 more damage. Yamamoto helped his cause when he took 3 to get an untapped green source for [Tarmogoyf](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). 
 
-![](http://media.wizards.com/2014/events/2014WC/r6_yamamoto.jpg)
+![](https://i.ormos.uk/2b/88/2b888c9f69c8cb0838a55f5aec44e4177f5824fb376d320b84ab833406dea5d7.jpg)
 
  *Yamamoto's Temur Delver deck had both speed as well as big creatures, courtesy in large part to the splashed [Tarmogoyf](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s.* 
 
@@ -89,7 +89,7 @@ Yamamoto's defenses were ready in the second game. [Magma Spray](https://web.arc
 
 His position looked strong despite being locked out of green mana. Chapin untapped and engineered a quick reversal of fortune thanks to [Young Pyromancer](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and [Vapor Snag](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) to get back his traitorous Delver. Now he was ahead on board and Yamamoto simply spent his turn on another [Treasure Cruise](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise). Chapin brought out another Swiftspear and dropped Yamamoto to 9 life, then replayed his Delver. 
 
-![](http://media.wizards.com/2014/events/2014WC/r6_chapin.jpg)
+![](https://i.ormos.uk/6e/c9/6ec97a001b63f6e1aa2fd29b8c5622a8806be3e4ff3d257a3dfa91279ab23ddb.jpg)
 
  *Chapin displays just how deadly a resolved [Treasure Cruise](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise)r can be.* 
 

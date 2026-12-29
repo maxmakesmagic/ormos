@@ -107,11 +107,11 @@ While this round of Preliminary and Regional Pro Tour Qualifiers has closed, the
 
 Are you ready for some Legacy action? Good, because thousands of Legacy aficionados will be out in force in both Prague and Columbus this weekend. While many decks and archetypes in the format remain eternal, a number of new contingencies have helped shake up the Legacy metagame, and these Grand Prix will be our first opportunity to really see what effects the last few sets have truly had.
 
-![](http://media.wizards.com/2016/images/daily/20160609_Columbus.png)
+![](https://i.ormos.uk/65/17/65179770fb98634d5fc9d66f6f0170576fdda3e19a1240d145b4c392e3367169.png)
 
 [Grand Prix Columbus](/en/events/2016/gpcol16/fact-sheet-grand-prix-columbus-2016) will be North America's big Legacy event, and it's sure to attract some great players and exciting decks to showcase. We'll be bringing you the latest updates on the *Magic* website and on Twitter via [@magicprotour](https://twitter.com/magicprotour), as reporters Corbin Hosler and Jacob Van Lunen bring you articles, decklists, photos, and more.
 
-![](http://media.wizards.com/2016/images/daily/20160609_Prague.png)
+![](https://i.ormos.uk/bc/fd/bcfd5aa5be70a4367986bb38eeda76b7935fae7878c71f8ad6213997434997b7.png)
 
 [Grand Prix Prague](/en/events/2016/gppra16/grand-prix-prague-2016) will also be going on as Europe's big Legacy Grand Prix, and we'll be bringing you the latest with live video coverage, alongside articles, deck tech, and much more.
 

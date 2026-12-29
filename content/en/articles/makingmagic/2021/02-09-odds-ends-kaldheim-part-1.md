@@ -99,7 +99,7 @@ As always, I'll try to answer as many questions as I can, but here's why I might
 
 That said, on with the questions:
 
-![@Imnotanerd](https://media.wizards.com/2020/images/daily/K6fZteR0q7.jpg)
+![@Imnotanerd](https://i.ormos.uk/78/98/78988cdda2365ce61d4b46bd3808c74f5b7b3c660d05d60077fba01647a80a8c.jpg)
 
 Before I answer this question, I need to clarify some terminology. When talking about design potential for a mechanic or tool, there is what I would call available space and practical space. Available space is the totality of what could possibly be designed. Practical space is what I believe would be realistically usable in a future set. Being "realistically usable" hits upon many facets. Does the totality of the design feel cohesive? Would it play well? Does it fit on a card? Is it something that we can properly convey through text? Does it work within various design constraints like color pie and rarity?
 
@@ -107,11 +107,11 @@ For example, Sagas have a much bigger available space than a practical space. Ma
 
 Modal double-faced cards (MDFCs) have a narrower gap between the available and practical space. The bigger problem MDFCs have is that it's much easier to have one MDFC feel like another one. This can be solved by spreading them out over time so there's less comparison. They also fight with other mechanics that play in a similar space (like Adventurer cards). With all those caveats, I believe MDFCs have a larger practical design space than Sagas. And DFCs (double-faced cards, of which MDFCs and TDFCs are subsets), as a whole, have a huge available design space.
 
-![@edubious](https://media.wizards.com/2020/images/daily/xOclxb6oha.jpg)
+![@edubious](https://i.ormos.uk/18/4e/184eeb17002b286714300e3e825f88fba39d2f3c3bd24c2024bcc35db2223cc1.jpg)
 
 I guess that would be foretell, as an element of it came from layaway, a mechanic that was inspired by the *Star Wars Trading Card Game* (which came out in 2002). The mechanic created the longest ago that shows up in the set would be the snow "mechanic," which first appeared in *Ice Age* in 1995. I should note that while snow-covered basic lands and cards caring about them were in *Ice Age*, the snow supertype and snow mana didn't show up until *Coldsnap* in 2006.
 
-![@RyanCam07400669](https://media.wizards.com/2020/images/daily/oc1c0Jych1.jpg)
+![@RyanCam07400669](https://i.ormos.uk/c4/0f/c40f9c0f2e2873ded00edd62f5e50846fd6989de109d407ceb47e7d544677dcd.jpg)
 
 One of *Magic*'s many tensions is the number of creature types we support. Support too many, and there aren't enough cards to make up a tribal deck. Support too few, and the game lacks flavor. For example, in *Weatherlight*, we tried an experiment where we labeled every undead thing (save Zombies, for some reason) as creature type Undead. Players didn't like it. They preferred having the undead types spelled out.
 
@@ -119,15 +119,15 @@ The stance that I've been advocating concerns us being more proactive about grou
 
 I am on your side here. I do think there's a big future in creating deck design constraints that mix and match existing game components (and not just creature types), so I'll say I'm optimistic that this type of thing will happen more often.
 
-![@IamEzalor](https://media.wizards.com/2020/images/daily/GykrzsA1eu.jpg)
+![@IamEzalor](https://i.ormos.uk/49/8a/498a1a7ea460e78a2897fc5a27bc2b903f1b0b04dae1cfdc519b5e892aee5f78.jpg)
 
 One of the challenges of creating a *Magic* world inspired by a real-world source is finding ways to add our own touch to it. One of the things we'll do is take fantasy creatures that aren't from the source material but feel very much at home in it. For example, leonin are not part of Greek mythology, but their aesthetic felt right for Theros. There's a similar thing going on here. We're making a world with a heavy snow influence. A Yeti or a mammoth (creature type Elephant) feel very at home in that setting. Another reason is a flavor monotony issue. Tribal themes push us to want a lot of the same creature types, but if we collapse the available pool too much, it gets a bit repetitious.
 
-![@HairlessThoctar](https://media.wizards.com/2020/images/daily/dQa5IIrPkC.jpg)
+![@HairlessThoctar](https://i.ormos.uk/7b/d1/7bd1bf56da9de17938dd042d8b0433d4b2d9372d71f0de45e1e91560982f9ce2.jpg)
 
 I did not. My main responsibility was making sure a legendary Squirrel ended up in the set, but I got no resistance, so it wasn't the most daunting of tasks.
 
-![@MylesorKazi](https://media.wizards.com/2020/images/daily/51mPdv72yv.jpg)
+![@MylesorKazi](https://i.ormos.uk/ee/71/ee71307cef2cf512913729b7af7f64ab6eb080438073fdb4ee4aa5b95b4d0c4f.jpg)
 
 The short answer is no.
 
@@ -137,29 +137,29 @@ Originally, *Kaldheim* was going to be in the slot that later became *Zendikar R
 
 ***Q:*** ***Why are there 12 gods in the set instead of an 'even' cycle of 10 or 15?***
 
-![@Batlawrence1554](https://media.wizards.com/2020/images/daily/ejSwKEnIBc.jpg)
+![@Batlawrence1554](https://i.ormos.uk/31/ba/31ba97cac835fd2a4366793b3f23cec76ef9a328db17198075bcec604a5636db.jpg)
 
 We've done that. Actually, we've done it twice. One of the cool things about *Magic*'s constant creation is that we have the opportunity to try executing things differently. Yes, Gods could always be hard-to-kill creatures appearing in cycles, but why limit them to only being that? Yes, we have to make sure they feel like gods, but there are different ways we can do this. Another big factor was that Norse gods are very different than Greek and Egyptian gods. They had a little more humanity to them. They were superhuman, but they weren't immortal or invulnerable.
 
 In addition, we designed these Gods in more of a top-down way. Both the *Theros* and *Amonkhet* block Gods had bottom-up designs. What would a Greek god of each color or color combination do? We did tap into trope space ("the blue one can be like Poseidon"), but it came from trying to view a pantheon through the *Magic* color wheel. For *Kaldheim*, there was much more "I'm designing Thor" or "What should Odin do?" This technique led us to make as many cool designs as we felt we had without pressure to fill out a cycle. We did make sure that every color got at least two Gods, but anything beyond that was at the mercy of the designs.
 
-![@JamesDMonaghan](https://media.wizards.com/2020/images/daily/Y2V1uo2MO5.jpg)
+![@JamesDMonaghan](https://i.ormos.uk/90/3d/903d668f5c771dcb4e25a25f277fa9b389feebb8c5a8c6001424c8bf688a87ad.jpg)
 
 It's possible we had some Shaman at some point. I assume it fell victim to the need to support Cleric and Wizard for the party mechanic from *Zendikar Rising*. In general, sets that have mechanical tribal weight, either from their own themes or those of sets around them, tend to have trouble creating as much creature type variety as sets that don't have any of those issues.
 
-![@JonPaulCardenas](https://media.wizards.com/2020/images/daily/tIGeoKNPIP.jpg)
+![@JonPaulCardenas](https://i.ormos.uk/fd/85/fd85a96ec8522d30d5ab91fc11a29daf2416d50cc01372f9ebcda24f5910b6b6.jpg)
 
 When I originally sketched out MDFCs in *Kaldheim* (before vision design even started), I tagged them as having a creature on the front side and another nonland permanent on the back. We did a small amount of design in the advanced design team (Aaron had me put together a mini design team to create some cards to help him sell the idea of a year of MDFCs to upper management) to show the type of cards *Kaldheim* might make, so we did explore the space a little. However, the idea to do the Gods as MDFCs happened so early in vision design that we never really explored any other implementations. I do believe there was one God at uncommon during vision design at one point, but it got removed before we handed over the file for set design.
 
-![@AetherVortexPod](https://media.wizards.com/2020/images/daily/EbksfwQBTm.jpg)
+![@AetherVortexPod](https://i.ormos.uk/e9/c6/e9c631a36fe71c4b9b565a9215eccbf240540224a0a68d8595e3493ead852f29.jpg)
 
 The word "giant" has two different meanings. As a noun, it's a type of fantasy creature, and as an adjective, it means large. Obviously, the two definitions are connected in their root as they both convey bigness. The creature type Giant is referring to the noun. The "Giant" in Giant Ox's name is the adjective. It's a very large ox. Being big doesn't make it creature type Giant. It's only a Giant if it's of the fantasy race giant. The rule about the creature type matching the name only applies if the word in the name is specifically referencing a race or class. That's why, for example, [Giant Spider](https://web.archive.org/web/20210209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider) is also not a Giant.
 
-![@LindsayHuntress](https://media.wizards.com/2020/images/daily/eAOi4fuK8J.jpg)
+![@LindsayHuntress](https://i.ormos.uk/ab/e4/abe47c41000356f1e1fafda4561be21e5c2cbcd797aff7457787cc9bbd822b31.jpg)
 
 I wouldn't call caring about power level cowardice. If the snow duals entered the battlefield untapped, they'd be as good (and some might argue better) than the *Alpha* dual lands. R&D considers the *Alpha* dual lands too powerful. They make it easier than we want to access other colors. You can tell that from every other dual land we've ever printed.
 
-![@element_n82o](https://media.wizards.com/2020/images/daily/nzCwJypZaO.jpg)
+![@element_n82o](https://i.ormos.uk/98/27/9827ab73470892b36942a385ea54fa28b78af25b98c79a3e871800bbbc0448d7.jpg)
 
 One of the cool things that can happen in design is that you get a new problem to solve and that problem leads you to a design that you hadn't thought of before. For example, Runes wanted to enchant Equipment, but it ended up being too narrow of a use case to be playable. The solution was to make an Aura that can double as a creature Aura to make it useful enough to see play (in Limited and casual Constructed; we'll have to see about tournament Constructed). However, now that we have this technology, we can apply it to future things.
 

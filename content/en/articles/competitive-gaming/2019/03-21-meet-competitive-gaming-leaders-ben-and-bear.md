@@ -66,7 +66,7 @@ Ben Drago and Bear Schmiedicker are two of the newest faces on *Magic*'s Competi
 
 # Ben Drago – Tabletop Competitive Gaming
 
-![Ben Drago](https://media.wizards.com/2019/images/daily/CG20190321_Drago.jpg)
+![Ben Drago](https://i.ormos.uk/fc/aa/fcaa875aa0678b0a75f988cdcabc4dba9a8211df2bd0c4500d0d278bf3518dae.jpg)
 
 Ben has been playing *Magic* since *Limited Edition (Alpha)* after demoing of the game at Origins Game Fair in 1993. He was a level 3 judge, then moved behind the scenes to run competitive play for Upper Deck TCGs, got his MBA, and was the product manager for *Hearthstone* esports at Blizzard Entertainment before coming to Wizards.
 
@@ -78,7 +78,7 @@ One thing that certainly won't change is the presence of tabletop *Magic* within
 
 # Bear Schmiedicker – Digital Competitive Gaming
 
-![Bear Schmiedicker](https://media.wizards.com/2019/images/daily/CG20190321_Bear.jpg)
+![Bear Schmiedicker](https://i.ormos.uk/cd/fe/cdfe806ec114cfb266c21350591b4683b66989aa5548892b9250b5ebad0f2b39.jpg)
 
 Bear has been involved in and passionate about esports since the days of CAL and Xfire. He spent the last eight years at Riot Games where he led the League Championship Series team and supported a number of esports initiatives. He's particularly invested in pro player health and development and the long-term sustainability of esports leagues. He's new to *Magic* but has fallen hard for the game—he spent some time grinding the best-of-one ladder this month and hit Mythic!
 

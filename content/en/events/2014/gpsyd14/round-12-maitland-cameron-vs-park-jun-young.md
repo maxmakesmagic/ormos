@@ -56,7 +56,7 @@ render_recovery: []
 
 Game one was truly a match of mirrors, as Park summoned a [small blue bird](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383437) plus an [underwater myriad of genetically identical polyps](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383216) and their cephalopod companion to his side. Meanwhile Cameron hired a [Research Assistant](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Research+Assistant) to study his own myriad of genetically identical polyps while [stabbing](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383396) his opponent's . While Park slowly bled out, his island hopping squid companion and tiny bird continued to harass Cameron. Eventually Park formed a [covenant](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383217) with the blood he had lost, [signed](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383383) his name to it , and threw both at Park's face to take the game. 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_R12_Cameron.jpg)
+![](https://i.ormos.uk/2e/0e/2e0efbd8fdc9c6ef5c7b9022faffdca0da6efc1dd821dc3a23c6c51b47270330.jpg)
 
 *Maitland Cameron researches his options.* 
 

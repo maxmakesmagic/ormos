@@ -108,7 +108,7 @@ Right now, more than 30 teams have one Pro Tour result to count toward the end-o
 
 **1\. Genesis – 1st place, 52 Pro Points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Genesis.png)
+![](https://i.ormos.uk/21/20/2120727e12d8ee4f748596c56d3e69b66c881d8666febd29cf6be73eaeb787ac.png)
 
 *Corey Baumeister, Lukas Blohon, Brian Braun-Duin, Seth Manfield, Martin Müller, and Brad Nelson*
 
@@ -116,7 +116,7 @@ It's not entirely coincidental that the early leaders in the Team Series can als
 
 **2\. ChannelFireball – 2nd place, 51 Pro Points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_ChannelFireball.png)
+![](https://i.ormos.uk/cc/e6/cce6a90b6972378932dc0efb759c0ffbfb907c32702906e0628761ed269b0060.png)
 
 *Paulo Vitor Damo da Rosa, Martin Jůza, Luis Scott-Vargas, Mike Sigrist, Ben Stark, and Josh Utter-Leyton*
 
@@ -124,7 +124,7 @@ The joke coming in to Pro Tour *Ixalan* was that five Hall of Famers ran out of 
 
 **3\. Team Ultra PRO – 3rd place, 50 Pro Points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_UltraPro.png)
+![](https://i.ormos.uk/2d/55/2d5541f95d4c68a30c703989a400317f58dafce3fa7f8c826710a16ef1c72ad0.png)
 
 *Sam Black, Ivan Floch, Alexander Hayne, Matthew Nass, Samuel Pardee, and Steve Rubin*
 
@@ -132,7 +132,7 @@ With the top five from each team counting toward their final score for the event
 
 **4\. Ultimate Guard Pro Team – 4th place, 47 Pro Points**
 
-![](https://media.wizards.com/2018/images/daily/OP20180129_UGPro.png)
+![](https://i.ormos.uk/0f/09/0f098e2142f0f7bf8c6f3b4316c4cc63228181d4593c839ab37ea1b3fdc37205.png)
 
 *Andrew Cuneo, Reid Duke, Jon Finkel, William Jensen, Paul Rietzl, and Owen Turtenwald*
 
@@ -140,7 +140,7 @@ I'm bored of telling you how great this lot is. Three ranked in the Top 10 world
 
 **5\. Revelation – 8th place, 37 Pro Points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Revalation.png)
+![](https://i.ormos.uk/9a/b4/9ab43697f75f21ff91f052d0687d16b6309865da7dcabf7983cea02a226de327.png)
 
 *Martin Dang, Paul Dean, Thomas Hendriks, Christoffer Larsen, Joel Larsson, and Petr Sochůrek*
 
@@ -148,7 +148,7 @@ With Genesis in first place, it's reasonable to think of Revelation as "Genesis 
 
 **6\. MTG Mint Card – 12th place, 32 Pro Points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_MTGMintCard.png)
+![](https://i.ormos.uk/f4/ca/f4ca17f0388e925b5d40900bc815dbbb4116347823c4e5cfa046e4ad61171628.png)
 
 *Kelvin Chew, Jason Chung, Huang Hao-Shan, Lee Shi Tian, Eduardo Sajgalik, and Yam Wing Chun*
 
@@ -156,7 +156,7 @@ As MTG Mint Card were right in the thick of things down the stretch last season,
 
 **7\. Connected Company – 14th place, 31 Pro Points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_ConnectedCompany.png)
+![](https://i.ormos.uk/68/b5/68b5ba0de7c0255166de150807f818f6c4f763d80d3bb5fa28c9d2dbdd9d4b24.png)
 
 *Christian Calcano, Jeremy Dezani, Javier Dominguez, Raphaël Lévy, Andrea Mengucci, and Tomoharu Saito*
 
@@ -164,7 +164,7 @@ Another truly global configuration, Connected Company features North America (Ca
 
 **8\. Musashi – 15th place, 30 Pro Points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Musashi.png)
+![](https://i.ormos.uk/10/0d/100d729452f6a28b674b6f1dba7870907f1f7309ffc783cce1989f0feb28e3d5.png)
 
 *Yuuki Ichikawa, Teruya Kakumae, Yuuya Watanabe, Kentaro Yamamoto, Shota Yasooka, and Ken Yukuhiro*
 
@@ -172,7 +172,7 @@ And here's the big shock from our opening Pro Tour salvo this season. The reigni
 
 **9\. Final Last Samurai – 17th place, 29 Pro Points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_FinalLastSamurai.png)
+![](https://i.ormos.uk/5b/ce/5bce161bcb5683fec607f095e351a97299fe1b3ba755249189b8fd9f30be2f77.png)
 
 *Tsuyoshi Fujita, Yuuta Hirosawa, Yuki Matsumoto, Makihito Mihara, Ryoichi Tamada, and Kenji Tsumura*
 
@@ -180,7 +180,7 @@ Last season, this team was Last Samurai. Whether they are indeed Final Last Samu
 
 **10\. Hareruya Latin – 21st place, 24 Pro Points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_HareruyaLatin.png)
+![](https://i.ormos.uk/fd/34/fd344c50e4510aa12a12f0834548d29cbaffe5a483ab1e713bef1d0bf8ea7ac9.png)
 
 *Lucas Esper Berthoud, Márcio Carvalho, Sebastian Pozzo, Carlos Romão, Luis Salvatto, and Thiago Saporito*
 

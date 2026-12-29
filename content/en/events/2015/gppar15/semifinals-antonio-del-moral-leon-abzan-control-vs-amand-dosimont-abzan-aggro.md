@@ -73,7 +73,7 @@ Several turns and removal spells later, Del Moral León had found a new [Den Pro
 
 However, this sequence of plays was mana-intensive, and in the meantime Dosimont had managed to summon a monstrous [Fleecemane Lion](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and a [Rakshasa Deathdealer](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) with regeneration mana up. They were putting on the pressure. Del Moral León's [Den Protector](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector)s were not the blockers he needed against those creatures, and he never found [Elspeth, Sun's Champion](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) as an out. A few attacks later, Dosimont's resilient 2-drops attacked for lethal damage.
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_sf1_delmoralleon.jpg)  
+![](https://i.ormos.uk/57/cb/57cbfd2d41cd021c8592861d7d74861d2ac1cc5fd1244ba6be9e13b1746b86ad.jpg)\
 *Antonio Del Moral León*
 
 Antonio Del Moral León 1 - Amand Dosimont 0
@@ -86,7 +86,7 @@ However, Dosimont was stuck on three lands, and that lack of mana would come bac
 
 [Elspeth, Sun's Champion](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) came down on the next turn, and Dosimont, still stuck on three lands, saw no way out. Without a good answer to the planeswalker or the Lion, he scooped up his cards and prepared for the last game.
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_sf1_dosimont.jpg)  
+![](https://i.ormos.uk/57/b8/57b8f8783bfaaff6a8f18d5eb8d9a7a781209e73c94bd892e4be5a2db8b3eef9.jpg)\
 *Armand Dosimont*
 
 Antonio Del Moral León 1 - Amand Dosimont 1

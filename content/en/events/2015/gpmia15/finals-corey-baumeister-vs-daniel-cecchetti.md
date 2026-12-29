@@ -62,7 +62,7 @@ During the Swiss rounds the Green-White Devotion deck had led to drawn match aft
 
 Both players started with early mana accelerants. Baumeister with a [Sylvan Caryatid](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and [Voyaging Satyr](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), Cecchetti with a trio of [Elvish Mystic](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic)s. That means Cecchetti played the first [Whisperwood Elemental](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) of the game, and got an early lead in the race to see who would make the most 2/2 colorless creatures over the course of the match. Baumeister, however, was right behind with his own.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami-finals-cecchetti.jpg)  
+![](https://i.ormos.uk/40/24/4024e6d48125cd2870531222ca604d5ce21e1706dccae03585e067667a3f3a99.jpg)\
 *Cecchetti tries to find a way to break the mirror with his lone copy of [Temur Sabertooth](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth).*
 
 On his sixth turn, the board teeming with 2/2s, Cecchetti landed a [Temur Sabertooth](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth), and began returning non-creature manifest tokens to his hand. First up: [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx). Baumeister, with no access to the Limited all-star in his decklist, had to settle for a second [Whisperwood Elemental](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) and simply keep churning out tokens.
@@ -71,7 +71,7 @@ Cecchetti began flipping up [Sylvan Caryatid](https://web.archive.org/web/201503
 
 The creatures piled up and piled up. Each player found a second copy of [Mastery of the Unseen](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen). Life totals hit 50, then 100, then All-But-Meaningless.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami-finals-boardstate.jpg)  
+![](https://i.ormos.uk/21/82/2182c7c9d63a766a276f6b77da6a7f955960a2ea37bc5337a03e1501fe0ca218.jpg)\
 *One of the less-complicated board states in Game 1.*
 
 Cecchetti took his best shot at breaking the stalemate. He began using [Temur Sabertooth](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth) to repeatedly return Polukranos to his hand, and Nykthos to repeatedly re-cast it and have it fight Baumeister's creatures. Would he be able to whittle them away faster than his opponent's copies of the [Mastery of the Unseen](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen)s would be able to spit them out?
@@ -88,7 +88,7 @@ Cecchetti took his best shot at breaking the stalemate. He began using [Temur Sa
 
 Baumeister started off with a pair of [Sylvan Caryatid](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)s, Cecchetti with a [Voyaging Satyr](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) and Courser. Baumeister landed the first legitimate threat of the match with a turn-three Polukranos that went monstrous and killed a [Voyaging Satyr](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), while Cecchetti responded with two copies of Mastery.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami-baumeister-finals.jpg)  
+![](https://i.ormos.uk/b6/61/b661ae067ee84eb56ce715aa8820fd74f040e45aa9183e0b0ceaf89551506396.jpg)\
 *Baumeister applied early aggression with [Polukranos, World Eater](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) in Game 2.*
 
 The Courser had revealed an [Elvish Mystic](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) atop Cecchetti's library, so we was able to cast [Genesis Hydra](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) for one to play it for free and rebuild his mana. Cecchetti then found a threat of his own—a [Nissa, Worldwaker](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker)—and began trying to assemble a defense against the 7/7 World Eater that kept crashing in for Baumeister, dropping him as low as 9 life.

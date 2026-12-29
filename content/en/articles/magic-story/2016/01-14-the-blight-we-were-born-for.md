@@ -98,7 +98,7 @@ But she hadn't counted on Gideon. Just minutes ago, Tazri and her troops had wat
 
 Until Kozilek had risen. Until the god of tricksters had played the biggest trick of all. He had waited for Tazri to experience hope before destroying everything.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Aligned-Hedron-Network.jpg)
+![](https://i.ormos.uk/c1/1f/c11f0bc4f26f7fa2d664e4cb100a87414b70f79e2860896eefd95cc296e935d9.jpg)
 
 [Aligned Hedron Network](https://web.archive.org/web/20160114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aligned+Hedron+Network) | Art by [Richard Wright](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -108,7 +108,7 @@ They fled down the desiccated slope outside of Sea Gate, her soldiers keeping th
 
 A loud rumbling bellowed behind them. Tazri and the soldiers turned to see what the rumbling announced. The towering obsidian figure of Kozilek filled the horizon. Impossibly gigantic, the titan ate up the light from the sky. It hurt to look at him directly for more than a few seconds, causing a sharp jab of pain behind the eyes for any who dared. Kozilek was striding at an angle toward them, and Tazri was relieved to see he would miss them by a few hundred feet.
 
-![](http://media.wizards.com/2016/images/daily/QxjSHc9Dvr.jpg)
+![](https://i.ormos.uk/ae/01/ae0175ea77d5541c723697badb55cce2ccb06a75103e523ff210d76ba773c5ed.jpg)
 
 Kozilek, the Great Distortion | Art by [Aleksi Briclot](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -116,7 +116,7 @@ But as Kozilek moved over the horizon, a shimmering wave of *something* roamed o
 
 Time slowed. Insanity blossomed. Romoe's skin inverted itself, ripping and shredding on the sides of his body as he turned inside out, screaming only for a moment before mercifully dying. As the wave passed over Magain, he visibly became younger, transforming into a young stripling, then a child, then a baby, and then a small mote before vanishing, all in the space of several seconds. Debins turned to run and suddenly the left side of his body was gone. Half of him sheared away in a flat square pressed to the ground, a bloody stain where some invisible force had ground him into the bare earth. The other half of Debins floated free in the air, seemingly no longer tethered to the ground or reality. The half of his face that had not been squished had a look of profound surprise and horror, even as it floated higher into the air.
 
-![](http://media.wizards.com/2016/images/daily/0chvVZ4TcT.jpg)
+![](https://i.ormos.uk/14/6a/146a2d9fe1713d3c43f9b3272509267970fa54766481b5959a01e49df04c9100.jpg)
 
 Reality Hemorrhage | Art by [Chris Rallis](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -132,7 +132,7 @@ The wave hit Tazri. The angel's halo around Tazri's collar glowed with golden he
 
 The middle of the Tazeem run was usually the easy part. The merfolk mostly kept to themselves, and while vampires made raids on the coast of Tazeem over from Guul Draz, they rarely came this far inland. Usually the only excitement in this part of the run was a rampaging baloth or the ground falling away into a pit cave. But the crows knew something exciting was happening. Or had already happened. Tazri ignored the acid in her stomach and pressed on.
 
-![](http://media.wizards.com/2016/images/daily/sLsKy0WZOA.jpg)
+![](https://i.ormos.uk/9c/ed/9ced746b14604d2c8864cf72d8200646a753ec87e9e38652ccaeddeb12f8631f.jpg)
 
 Needle Spires | Art by [Jonas De Ro](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -186,7 +186,7 @@ Tazri kept her head down, waiting to be called. She didn't expect to be here lon
 
 But she hated even more the thought of not getting the work. Of being alone.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Fortified-Rampart.jpg)
+![](https://i.ormos.uk/43/a2/43a2ebee11a3a08bac522c3e9f4dea6366496c94ada179d6024968fb8f17d8f7.jpg)
 
 [Fortified Rampart](https://web.archive.org/web/20160114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortified+Rampart) | Art by [David Gaillet](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Gaillet%22%5d)
 
@@ -222,7 +222,7 @@ Each time Vorik spoke the word, it was like a sword through her chest. *Hope*. W
 
 And he had saved her. She had worked for him for fifteen years. Fifteen good years where she had risen to truly be his right hand. She would never again be the leader she was back when she was young and everything was easy. Back before the angel. But with Vorik's help, and Vorik's patience, and Vorik's trust, she had found other ways of being valuable. Of being valued.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_UK9JpEUCfp.jpg)
+![](https://i.ormos.uk/a0/90/a0906e77676ac3549a4167368587252237ca1a51fd07c8f378f685dadad0c878.jpg)
 
 [Stone Haven Medic](https://web.archive.org/web/20160114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Haven+Medic) | Art by [Anna Steinbauer](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 
@@ -246,7 +246,7 @@ The horrifying thought warmed her, filling her emptiness, if only for a moment.
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/Dru6wVOJZ2.jpg)
+![](https://i.ormos.uk/bd/7f/bd7f753fe8a44747eee5cae4d2fe3b1f6ba578859b6080a748f810fad27e8dea.jpg)
 
 Spatial Contortion | Art by [Daarken](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -258,7 +258,7 @@ Tazri screamed as reality crumbled. Each memory, no, the *actual living* of her 
 
 Tazri smiled widely as her master held Gideon in the clench of his fist. Gideon screamed, and a golden shield flickered into existence briefly around him before failing. Her master was the lord of time and space, and he would not permit such improprieties.
 
-![](http://media.wizards.com/2016/images/daily/WkrSeoBmCN.jpg)
+![](https://i.ormos.uk/90/4b/904b8f9d3237e349bf166c9743905824502ada51cef1014bbc08d61c44f4df46.jpg)
 
 Call the Gatewatch | Art by [Yefim Kligerman](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yefim+Kligerman%22%5d)
 
@@ -266,7 +266,7 @@ The corpses of the other interlopers lay nearby. Here they had decided to make t
 
 *Kozilek*. The name filled her mind, filled her emptiness, had finally made her complete. She could barely recall the shimmering translucent wave that had hit her, that had killed all her false friends but left her alive, remembering nothing. All she had known as she regained consciousness was the name pealing like the sweetest bells in her mind. *Kozilek. Kozilek. Kozilek*. Everything had become so clear. She had fought for Kozilek and watched as her master's army had swept before them, culminating in this victorious day.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_eOaPvhAUEI.jpg)
+![](https://i.ormos.uk/c7/57/c7574c2a46025164fc28825c9cb2e66f2672b5109de3cac354bbdbd63da106dc.jpg)
 
 Kozilek's Return | Art by [Lius Lasahido](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -298,7 +298,7 @@ For the first ten thousand years after Kozilek's disappearance, Tazri had used h
 
 At first she thought it was just a problem of talent, of improvement. Of course she couldn't re-create every detail of Zendikar the first time. It was impossible. But the hundredth time? The thousandth? If she kept improving each time, eventually, inevitably, she would create Zendikar, perfectly, utterly.
 
-![](http://media.wizards.com/2016/images/daily/dJSQRtT8Yu.jpg)
+![](https://i.ormos.uk/54/b4/54b4f9a6685b31959ea82c0bda14c90c04aae296531cf8238d571fd8864ec8d3.jpg)
 
 Wastes | Art by [Raymond Swanland](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -310,7 +310,7 @@ Eventually she came to realize the flaw in her logic. She was still too human, e
 
 Humans should never aspire to ambitions of the gods.
 
-![](http://media.wizards.com/2016/images/daily/ySS086J4oN.jpg)
+![](https://i.ormos.uk/e3/1d/e31da1272de89204fccd23235ce1c89665293e653e6caff83d2261a7ed2058b8.jpg)
 
 Essence Depleter | Art by [Chase Stone](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -366,7 +366,7 @@ Memories retreated from her mind. There had been a future, something...horrific.
 
 A small part of the endless white in front of her *wrinkled*, coalesced. She saw a face first, a perfect face, and then below the face a body formed with arms and legs and four wondrous wings, two on a side, unfurled and wide.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Angelic-Gift.jpg)
+![](https://i.ormos.uk/fa/2d/fa2d0e518a09854111aae95094e2c5f8c503d237f23bd1be358d0c6408cfe1cd.jpg)
 
 [Angelic Gift](https://web.archive.org/web/20160114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Gift) | Art by [Josu Hernaiz](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josu+Hernaiz%22%5d)
 
@@ -406,7 +406,7 @@ Twenty years ago, Tazri had killed an angel and something had broken inside. Now
 
 "Kozilek's field is passing through you, Tazri. Time will resume. You will resume."
 
-![](http://media.wizards.com/2016/images/daily/kqDsXtUtZl.jpg)
+![](https://i.ormos.uk/62/3b/623b0250ed0da85d49c05b8fc906fc88beef9d2394876a5f5b9115297c2cd9fd.jpg)
 
 Make a Stand | Art by [Magali Villeneuve](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -426,13 +426,13 @@ The voice was starting to fade, as was the white light pervading her senses. Rea
 
 Lightning and fire struck from the skies into hordes of Eldrazi surrounding the ruined dam of Sea Gate. Everywhere Tazri looked she saw dead friends, corpses that a second ago were alive and running; now they were strewn like debris in the wake of a storm. Tazri couldn't understand what had happened. She had been running away from catastrophe, and turned to see the dread figure of Kozilek...and then there was a blank space, a momentary blink, and now her soldiers were dead, and only she was alive. She scanned for Kozilek, but he was already far in the distance walking away from them, as if he had somehow teleported a great distance in an instant.
 
-![](http://media.wizards.com/2016/images/daily/5WIZ2XJr6W.jpg)
+![](https://i.ormos.uk/37/c9/37c925637b8b33aa9fe062a516d17eeb9fba3dceb0107682ea401aaeb8511a24.jpg)
 
 Witness the End | Art by [Igor Kieryluk](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
 The fire and lightning were joined by ambuscades of earth, rising up out of once-even ground to crush and pulverize Eldrazi. Tazri saw four figures behind her, with the lead figure a familiar merfolk. *Noyan Dar*. Noyan raised his arms and wind-funneled fire swept from surrounding infernos, channeled into incinerating blasts against large Eldrazi. One of the large Eldrazi twitched and a shimmering field interposed between itself and the earth's fury. The sweeping earth and fire disappeared into the shimmering field only to reappear from another shimmering gateway that sprang into existence behind Noyan and his roilmages. Tazri didn't have time to shout a warning as the fire and earth swept through the roilmages, obliterating them.
 
-![](http://media.wizards.com/2016/images/daily/gjKUCeofy4.jpg)
+![](https://i.ormos.uk/d0/3f/d03f808a15d6a5419ac0f2541e1f8b855161d38e28a98f11dd6c0e9288e54152.jpg)
 
 Maw of Kozlikek | Art by [Daarken](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -440,7 +440,7 @@ Obliterating them all except one. A spur of rock and earth launched up from the 
 
 With the dark figure came hundreds more, waves of troops flying and running, slaughtering Eldrazi spawn in scores. Tazri could make out the terrifying figures of vampires, but also humans, kor, elves, and merfolk. She saw Munda and several others she recognized. And the flying figure who had saved Noyan was...
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_OxtvU7d6tk.jpg)
+![](https://i.ormos.uk/2c/a4/2ca4428607591609b9b15c20bae78edc36162bf973676068f3d7997f1383dd2d.jpg)
 
 [Drana, Liberator of Malakir](https://web.archive.org/web/20160114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drana%2C+Liberator+of+Malakir) | Art by [Mike Bierek](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mike+Bierek%22%5d)
 
@@ -474,7 +474,7 @@ Drana looked at her and said nothing, either still stunned at the events of toda
 
 Munda did not hide his anger or anguish. "You cannot..."
 
-![](http://media.wizards.com/2016/images/daily/ORBbiVIdoI.jpg)
+![](https://i.ormos.uk/c7/08/c70826707e91843cd984df12bca1da47356290a658e475bbc5e64aa8b488633a.jpg)
 
 Allied Reinforcements | Art by [Matt Stewart](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Stewart%22%5d)
 
@@ -516,7 +516,7 @@ Tazri thought about all of it, and discarded it. *This is where I want to be. Th
 
 The battle for Zendikar had not been lost. The battle for Zendikar was now truly beginning. And Zendikar was going to win. She heard the beautiful voice of an angel sing, and General Tazri smiled.
 
-![](http://media.wizards.com/2016/images/daily/z0fuoL1hEF.jpg)
+![](https://i.ormos.uk/ca/e1/cae1c60f3d2e6525574fe998b3f02e3bbb70c4a1ef2d0c1bc1a66b6b4e7d5d9a.jpg)
 
 General Tazri | Art by [Chris Rahn](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 

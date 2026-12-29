@@ -87,29 +87,29 @@ Now, without further ado, we present *Secret Lair Drop Series*: Wizards of the C
 
 What, you can't just take our word for it? All right, that makes sense. Here's each card in all its newfangled glory—along with some completely unnecessary behind-the-scenes insights from the biggest brains in *Magic* R&D.
 
-![Goblin Snowman](https://media.wizards.com/2020/images/daily/HSL6lOOucY.jpg)
+![Goblin Snowman](https://i.ormos.uk/54/c8/54c84a4b48677d85a3d1ce0723280df34909eadc9ed0214e08c0baba8776954b.jpg)
 
 Seven-time R&D Deck-Building Champion Lažno Immee: "One of the major blind spots in a typical Goblin deck's plan is the lack of mid-to-late-game defensive plays. [Goblin Snowman](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Snowman) is just the tool you need to go shields-up against opposing midrange and aggro decks while your tokens go on the aggressive."
 
 Senior Associate Game Designer Ann Breagach: "Every Goblin deck is in need of the perfect [Basilisk Collar](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar) target, and that's where [Goblin Snowman](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Snowman) is really gonna shine."
 
-![Squire](https://media.wizards.com/2020/images/daily/UNuJf6WaqF.jpg)
+![Squire](https://i.ormos.uk/09/32/0932f20adef36967f5d2bdcaaa12585c227a16f399a153359565d68be425a761.jpg)
 
 Junior Communications Director Rake Blasmussen: "Nothing feels better than attacking with a 1/2 on turn three."
 
-![Mudhole](https://media.wizards.com/2020/images/daily/hYGHPSFrkg.jpg)
+![Mudhole](https://i.ormos.uk/33/60/33609e93629f313e0312d6c4c3f99bbafacad81ccb611ce9b233db1be637671f.jpg)
 
 Principal R&D Assistant Hamish Név: "[Ramunap Excavator](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramunap+Excavator)? [Life from the Loam](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)? [Crucible of Worlds](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)? Not today, losers!"
 
 Vice President of Play Design Pasde Bonnom: "[Mudhole](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mudhole) represents the kind of open-ended deck-building puzzle that defines *Magic*. Will you use it to punish delve strategies by emptying their graveyards? Give yourself fuel for your [Blight Herder](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Herder)? Really blow out that [Splendid Reclamation](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splendid+Reclamation) play from your opponent? The options are quite possibly endless."
 
-![Storm Crow](https://media.wizards.com/2020/images/daily/ji3TkRhslz.jpg)
+![Storm Crow](https://i.ormos.uk/b9/99/b999027d2e289860312d4fddf33d44b9b1cd41c17faf8cb16852d0d027563c92.jpg)
 
 Junior Communications Director Rake Blasmussen: "Wait, this 1/2 can attack on turn three with *evasion*?! EVEN BETTER!"
 
 Mid-Level Game Balancer Davin Derhey: "It's an [Omega Myr](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omega+Myr) that can't be [Shatter](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)ed. A [Hushbringer](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushbringer) that doesn't turn off your abilities. A [Stoneforge Mystic](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) that doesn't risk turning on your opponent's [Archive Trap](https://web.archive.org/web/20200401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap) after your search. Need I say more?"
 
-![All Together](https://media.wizards.com/2020/images/daily/5pAeIpulaZ.jpg)
+![All Together](https://i.ormos.uk/ef/13/ef13863b35215b4f5841bdba05a144387bcd18313e67e286fa66e920eb3a4ef1.jpg)
 
 # Availability
 

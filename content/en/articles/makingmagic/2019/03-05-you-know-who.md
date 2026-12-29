@@ -107,7 +107,7 @@ As always, I'm going to answer as many questions as I can, but there are reasons
 
 With that out of the way, on with the questions!
 
-![](https://media.wizards.com/2019/images/daily/U4YYs3vXvA.jpg)
+![](https://i.ormos.uk/5a/4d/5a4d3547a1e67052b373b4e445a838e3237065e2fac45b83390169b0118893ab.jpg)
 
 Where is Ashiok? That's a question for next week.
 
@@ -119,7 +119,7 @@ Will we ever learn more about Ashiok? I assume so. There are things to learn. Wi
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/lm81M3pZ2q.jpg)
+![](https://i.ormos.uk/90/4d/904d6a82ef64546bae951deff36abee2c29616e38d06fd8ead6808337c8fbe14.jpg)
 
 For most of the time the character has existed, Jace didn't know who his mother was or where she was or anything about her really. His past had been wiped away, so it was as much a mystery to him as it was to us. At the end of the *Ixalan* story, Jace got his memories back. We don't know if they were all his memories or some subset of them. For example, were there things wiped away that weren't hidden in his mind to recover? That means that Jace may or may not know who his mother is. We, the audience, don't know.
 
@@ -127,13 +127,13 @@ I believe one day we'll visit Vryn (it was visited briefly in *Magic Origins*), 
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/gmXiBjNabe.jpg)
+![](https://i.ormos.uk/20/90/2090efac132f9f875f108ac422fb54fa66362372535cb95ef40e7d76411b92db.jpg)
 
 This is going back quite a ways, but I think a Leshrac Planeswalker, printed in a supplemental product like *Commander* decks, would be pretty cool.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/uBGsJoLMVP.jpg)
+![](https://i.ormos.uk/64/68/6468319ec6722eb6155fc0f369c34a25a0c4deca2af5919fca9e7e76acd0e33d.jpg)
 
 That depends on what kind of support you're looking for.
 
@@ -147,7 +147,7 @@ So, as you can see, there are many different groups in R&D who can contribute to
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/XoyLqI1q8e.jpg)
+![](https://i.ormos.uk/9f/c1/9fc103769a5237e4509de77be2174b1f1e73605c7d7bf3779f945db0fb89373d.jpg)
 
 Each set has a person assigned to it who is responsible for overseeing names and flavor text. In the past, this was a single person who oversaw all the names and flavor text of all the sets, but a number of years ago, we began switching to different people from set to set. That person, known as the creative lead, works with a collection of writers (both internal and external to Wizards) who make up the Creative Writing team for the set. Each card is put into a special database with the information of what is needed from the writers. Every non-reprint needs a name and certain cards need flavor text. The creative lead will make notes if the names or flavor text have to serve some secondary need. (For example, five cards are part of a cycle and want names that link to one another.)
 
@@ -157,7 +157,7 @@ I used to write flavor text, however, except for contributing to *Unstable*, I h
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/E1IswX7Zd2.jpg)
+![](https://i.ormos.uk/30/9c/309cbb7b5596bfd611af991c82a1905864f1bb3b7fdb62f094ebfe52fcc9b721.jpg)
 
 My favorite piece of flavor text is on [Lhurgoyf](https://web.archive.org/web/20190305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=2576) from I*ce Age*: *"Ach! Hans, run! It's the lhurgoyf!" —Saffi Eriksdotter, last words*
 
@@ -173,7 +173,7 @@ The question is who wrote it? I honestly have no idea, but I'll take an educated
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/dGzOpQDIPp.jpg)
+![](https://i.ormos.uk/91/a1/91a143d265cdb03bae04bbddb41f1f679098849c20ea02eff981e63b808bf8e3.jpg)
 
 It depends how you define it. If you count time spent working at TSR (the company that created *Dungeons & Dragons*, which was purchased by Wizards of the Coast) as well as time spent at Wizards of the Coast, the answer is Dawn Murin. She started working at TSR in August of 1992. Dawn is one of *Magic*'s art directors and has art directed many *Magic* sets. I had the pleasure to work with her very closely on *Unstable*.
 
@@ -185,13 +185,13 @@ Another name a lot of you might know is Bill Rose, the vice president of tableto
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/v1ML2oHD1W.jpg)
+![](https://i.ormos.uk/44/35/4435041b5cad932ac98605501c7f04de26539e20439f56d6cd8f47474bf21cea.jpg)
 
 The representative for red is Jules Robins. White is Andrew Veen. Blue is Ethan Fleischer. Black is Gavin Verhey. Green is Ken Nagle. Colorless is Corey Bowen.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/nEB5bKQhdr.jpg)
+![](https://i.ormos.uk/4d/79/4d79d45a02834fd6031ad87d5aecabe40ab98c93b33c27bfe23137a1d61bf946.jpg)
 
 That would be me. I'm the person who pushed the hardest during the *Magic 2010* rules change to get rid of mana burn. Interestingly, I'm also the person who fought the hardest to keep it when we almost took it out during the *Classic* *Sixth Edition* rules changes. I obviously had a change of heart. Why was that? What made me come to believe it was a good idea?
 
@@ -203,13 +203,13 @@ The reason mana burn kept getting looked at was because it was a concept you ten
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/SeuVZcYWAS.jpg)
+![](https://i.ormos.uk/18/64/186427e34847f6c4ca2811120b664db32c159c5234404e17874cf9a7890cf4b0.jpg)
 
 The player psychographics are the items we use to psychologically define the types of people who play *Magic* (Timmy/Tammy, Jenny/Johnny, and Spike). (You can read more about them [here](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4).) Each has their own challenges to design for, but the one that's probably the hardest is Jenny/Johnny. Jenny and Johnny like to use *Magic* cards as a means to express themselves, so they tend to appreciate cards that are a bit quirkier, and those tend to be trickier to design. The next hardest is Spike, as Spike wants cards that allow them to demonstrate what they're capable of—and that requires a nuance that can be difficult at times. The easiest is Tammy and Timmy, but that doesn't mean individual cards can't be complicated to make.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/T05r5f3r6L.jpg)
+![](https://i.ormos.uk/1e/0a/1e0a1cbd65dd11b733c3a3521c0e88f8c0d8481177a953cb2ef37c9d9b3c31c7.jpg)
 
 Up until *Unstable* was printed, the answer was pretty easy—Urza. (And even now, we get requests for a black-bordered Urza.) Here are the characters I get requests for most often:
 
@@ -231,7 +231,7 @@ A number of these characters, by the way, are currently in files in upcoming pro
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/DEzhX8hcLI.jpg)
+![](https://i.ormos.uk/16/d6/16d6329f6a3e3c2866dea47de2732f85eed930f99153b64617e79e2b415e9118.jpg)
 
 The first Planeswalker chronologically (in real time) was Urza. He's mentioned by name on two cards in *Limited Edition (Alpha)*—[Glasses of Urza](https://web.archive.org/web/20190305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glasses+of+Urza) and [Sunglasses of Urza](https://web.archive.org/web/20190305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunglasses+of+Urza)—and is one of the main characters in the first *Magic* story, the Brothers War, first told through the cards of *Antiquities* (*Magic*'s second expansion).
 

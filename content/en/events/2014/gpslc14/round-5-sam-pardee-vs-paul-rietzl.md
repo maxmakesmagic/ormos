@@ -116,7 +116,7 @@ He extended his hand, and about ten minutes into the round, both players were he
 
 Rietzl advances to 5-0, Pardee drops to 4-1.
 
-![](http://media.wizards.com/2014/events/gpslc14/R5%20Feature%20Pardee.jpg)
+![](https://i.ormos.uk/a3/4b/a34b375ff6a67e1603ad6dbfcd9302e5983f70d0ea8ccbff82ba797ebb06cb3e.jpg)
 
 *...and Sam Pardee fleeing the scene after his loss* 
 

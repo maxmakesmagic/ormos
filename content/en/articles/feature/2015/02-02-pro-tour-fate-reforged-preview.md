@@ -69,11 +69,11 @@ Fortunately for us, fellow *Magic* fans, we don't actually need to work out the 
 
 So what might we see on display in those opening *Fate Reforged* packs? Well, for a start, there's this lot:
 
-![](http://media.wizards.com/2015/images/daily/EN_FRF_5DragonCycle.png)
+![](https://i.ormos.uk/61/af/61af5cc9a6f01a1f76c182a3a2e6cdfa4f13e1b3c88e6685fc030596fec83edc.png)
 
 Whether or not it's the best of the bunch I'll leave for others to observe, but to my mind the brooding menace of the artwork by Steven Belledin, coupled with an outrageously flavorful name, makes [Silumgar, the Drifting Death](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death) a creature I wouldn't want to meet on a dark night. Or on the streets of Washington, DC, on a Thursday afternoon, come to that. If such an eventuality did ever come to pass, I'd feel a little more confident with one of these by my side:
 
-![](http://media.wizards.com/2015/images/daily/EN_FRF_5KhansCycle.png)
+![](https://i.ormos.uk/b4/a5/b4a5a820328c19a9e1b3ab7f4894af66e50189ff3768749710e55c909b3ca7a8.png)
 
 Every bit as flavorful as their flying counterparts, the khans are pretty awesome on the *Magic* battlefield too. As the three rounds of Draft unfold on Friday morning, watch out for long, drawn-out games featuring the Abzan on both sides of the battlefield. Those are the games where [Daghatar the Adamant](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daghatar+the+Adamant) can get utterly filthy, and just in case you didn't read the card really carefully at the Prerelease (you did go to the Prerelease, didn't you???), this seems a good moment to point out that those counters come from anywhere. Good times.
 
@@ -162,7 +162,7 @@ I mentioned a couple of things had changed since Milan, didn't I? Well, *Fate Re
 
 What is clear, however, is that whoever wins this supreme test of *Magic* skill and perseverance will be someone who truly understands the format. Modern has shown us, both at the Pro Tour and Grand Prix level, that a deep understanding of the format is rewarded, arguably more than anywhere else in Constructed *Magic*. Here are just six players you might want to keep an eye on over the weekend:
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150202_Dezani-Duke-Edel.png)
+![](https://i.ormos.uk/f0/39/f039421d57c5912e786d1584bfc2ff1f469cb8a81427eaf5d65d24132523398c.jpg)
 
 *Willy Edel, Jérémy Dezani, and Reid Duke*
 
@@ -176,7 +176,7 @@ Remember that list of Day Two archetypes in Milan? There was no Jund among them.
 
 So that's three players who might have benefitted from [Birthing Pod](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) going away. Now here are three more:
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150202_Pardee-Wilson-McClain.png)
+![](https://i.ormos.uk/43/cc/43cc4c272f02395f71a99ac203cbc10de8861a7983f65ba7da26d75d6c8effb2.jpg)
 
 Sam Pardee, Jacob Wilson, Josh McClain
 

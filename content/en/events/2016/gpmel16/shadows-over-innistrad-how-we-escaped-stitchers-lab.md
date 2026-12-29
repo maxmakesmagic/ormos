@@ -58,7 +58,7 @@ A man dressed as if a dentist, or perhaps a doctor, welcomed us inside. We follo
 
 In the room stood an operating table on which lay a single sheet of paper. As my eyes scanned the room, I took in a desk and book case, some cabinets, and a basket filled with disembodied legs.
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_D1_SOI_01.jpg)  
+![](https://i.ormos.uk/19/2d/192d3ee5035b595574d0429bce6d62a0bdd18f41948e4448cbbb47bfb82de7fc.jpg)\
 *Now wait a minute, I don’t think any restaurant is going to pass a health inspection looking like this!*
 
 The blood drained from my face as other grisly items became apparent. A jar of eyeballs on the table, some ears under the desk, and a bottle of brains on a sideboard. “Hey, um,” one of our group said, before we all heard the door behind us slam shut and a lock click into place. I grabbed my wife and daughter and held them close, or perhaps they held me close as I whimpered, I can’t quite recall.
@@ -69,7 +69,7 @@ What followed was a bloody blur as we muddled through the assorted body parts an
 
 Eventually, we had assembled a… monster, of sorts, on the operating table. Nobody could bring themselves to look anyone else in the eye. “Very good!” came the man’s voice through an air vent, “very good. For your reward, a glimpse at my latest creation, a Magic card!”
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_D1_SOI_02.jpg)  
+![](https://i.ormos.uk/52/54/52548f75d9d8ba316096f2e122b377b3adebd685269b056cb63c203cac0fcb3d.jpg)\
 *Our special Shadows over Innistrad preview card lay encased in that small wooden box and only viewable with a magnifying glass.*
 
 We all gathered around a magnifying glass on a cabinet to marvel at it, when one gentleman piped up, “Do you think we should try to escape now, maybe?”
@@ -92,7 +92,7 @@ We gathered around the scales on the desk, tentatively shifting weights from one
  “Urrgghh ‘ellcommme.”  
  “Not at all.”
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_D1_SOI_03.jpg)  
+![](https://i.ormos.uk/db/67/db6731259942fb2b24ea31ec88b44ec6252b60b086ac786a7d5a09a21cacb640.jpg)\
 *They key to our escape, but which key?!*
 
 We’d done it, my wife plucked the key from the scales and strode over to the door. We crowded around her as she wiggled it in the lock for what seemed like an eternity. Suddenly, the first door swung open. “Thaaaat’s time! Who wants to do some SCIENCE?!” the doctor bellowed. My wife’s key finally clicked into place. The second door swung open and as one, we fled into the cool, welcoming night.

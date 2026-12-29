@@ -60,7 +60,7 @@ His opponent, Hu Jin, had a different take on the color combination with Green R
 
 Devsharan came out of the gates quickly in the first game with a third turn [Thunderbreak Regent](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) and a fourth turn [Ashcloud Phoenix](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix). All Hu could muster was a pair of [Courser of Kruphix](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix)es.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_SemiHuJin.jpg)  
+![](https://i.ormos.uk/97/a4/97a48771b8da315b9bc221fa71c362168ddf0f363e05e0c81571739b900c99ce.jpg)\
 *Hu Jin* 
 
 When Devsharan attacked on the following turn with his two flyers, he made it 12 damage by Bestowing [Thunderbreak Regent](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) with [Boon Satyr](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr), leaving Hu at 8 life.
@@ -73,7 +73,7 @@ Devsharan untapped and found a 6th land. With it, he unmorphed his Phoenix and t
 
 Again, Devsharan had an aggressive start to the game: [Thunderbreak Regent](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) into [Stormbreath Dragon](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon). Hu had only an [Ashcloud Phoenix](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix) at his disposal.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_SemiSinghDevsharan.jpg)  
+![](https://i.ormos.uk/e8/2b/e82bfde8670088ae71c14c409f61b4ab0046c39434cf792682625618b507bbf2.jpg)\
 *Devsharan Singh* 
 
 Hu made the decision to trade blows back and forth, putting Devsharan dead on the following turn, but leaving himself tapped out and at 10 life.

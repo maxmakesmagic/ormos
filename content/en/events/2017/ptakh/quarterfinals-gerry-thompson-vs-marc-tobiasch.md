@@ -99,7 +99,7 @@ On turn five, Tobiasch cast the key card of his deck: [Aetherworks Marvel](https
 
 The first spin merely provided [Chandra, Torch of Defiance](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance). She didn't do much and quickly succumbed to a swarm of attacking Zombies. The second spin, after Tobiasch had rebuilt his energy reserve with [Whirler Virtuoso](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso), hit [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger).
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170514-2240.jpg)  
+![](https://i.ormos.uk/de/1c/de1c4799e500e219ed7551fb5c987f758d12f5918db4d47e4eca846589915945.jpg)\
 *Gerry Thompson stared down the Eldrazi titan, but could do nothing to stop its assault.*
 
 The Eldrazi came down during Thompson's attack step, exiling [Relentless Dead](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Dead) and [Liliana's Mastery](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Mastery) before blocking a Zombie token. It was enough to swing the advantage bar in the opposite direction, and several attacks later, Ulamog had devoured Thompson's library.
@@ -113,7 +113,7 @@ The early turns of the third game featured the usual exchanges of creatures and 
   
  Moving into the mid-game, Tobiasch had not found an [Aetherworks Marvel](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) yet, and it showed. The energy creatures and spells in his deck were simply less powerful than the tribal synergies in Thompson's deck, as became clear when Thompson cast [Dark Salvation](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Salvation) to kill [Servant of the Conduit](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) while getting two extra Zombies out of the deal. He then tapped the tokens along with [Cryptbreaker](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptbreaker) to draw a card.
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170514-2248.jpg)  
+![](https://i.ormos.uk/08/45/08455f4171e9f639dff528ccc838eaeed83bc5d2901720eb93f37ea5a1862969.jpg)\
 *Marc Tobiasch looks on as Thompson's Zombie tribal synergy crawls away with the game.*
 
 Outmatched in the synergy department and without a way to deal with the horde of Zombies, Tobiasch kept falling more and more behind, and several turns later Thompson attacked for lethal.
@@ -128,7 +128,7 @@ But as it turned out, was already too late! At 8 life and facing five Zombies, a
 
 "If they hit Ulamog, let it be on turn six when I have a big enough board," Thompson told me before the match, and looking back, that seems like a called shot because that was pretty much what happened. Ulamog wasn't good enough, and a critical mass of Zombies overwhelmed the Eldrazi titan.
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170514-2259.jpg)
+![](https://i.ormos.uk/92/ba/92bab7f9f747f5d9b76a30c27114cce3b2a1d3308e72db5d4c835e3bba73f5f4.jpg)
 
 **Gerry Thompson defeated Marc Tobiasch 3-1 and advanced to the semifinals!**
 

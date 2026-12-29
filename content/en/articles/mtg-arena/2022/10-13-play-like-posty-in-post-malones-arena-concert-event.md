@@ -85,15 +85,15 @@ render_recovery:
 ---
 By now, [you might have heard about](/en/articles/feature/2021/12-21-magic-the-gathering-and-post-malone-team-up-for-a-year-long-celebration-of) or seen [Make Your Friday Night *Magic*](https://www.youtube.com/watch?v=MQUEtJ7NO7g) and Post Malone's collaborations with *Magic: The Gathering*. On top of announcing our *Secret Lair x Post Malone* drop (more details on this coming soon!), we at *MTG Arena* are excited to announce our partnership with Post Malone!
 
-![Post Malone's Arena Concert Event October 20–24](https://media.wizards.com/2022/images/daily/azgz6wielt9.jpg)
+![Post Malone's Arena Concert Event October 20–24](https://i.ormos.uk/79/d0/79d002db4c364950f3e682f79b63c5397f7c259dccbd4d32dfef45b7a44bcfd9.jpg)
 
 Post Malone's *Arena* Concert event, running October 20–24, is a no-entry-fee event. All fans will have the opportunity to attend Post Malone's show-stopping concert by playing five preconstructed Historic Brawl decks! Not only do the decks carry the flavor to join this star, but players and fans will also enjoy other aspects of Post throughout the event with avatars, sleeves, and stickers. You can earn the sleeves during the event, and the stickers will be available in the *MTG Arena* Store.
 
-![Squee rim shot sticker](https://media.wizards.com/2022/images/daily/squeerimshot.gif)![Karn crowd surfing sticker](https://media.wizards.com/2022/images/daily/karncrowdsurf.gif)![Radha head bang sticker](https://media.wizards.com/2022/images/daily/radhaheadbang.gif)
+![Squee rim shot sticker](https://i.ormos.uk/bd/09/bd09212be90bc0ddd8c43bd6f03dd07ee27f218e233a1e24bf6abcb720146fd9.gif)![Karn crowd surfing sticker](https://i.ormos.uk/bc/6d/bc6d9667d9e05d35e4e317972062d6f1c17cfa4e522d16b3784cb3501a87e960.gif)![Radha head bang sticker](https://i.ormos.uk/6e/12/6e123bd0ffdafca37fbb80a5e4e1f7ff6c857f5b702d1aa0bcea9851604225bb.gif)
 
 Check out the event details and rewards below to find out how you can play like Posty!
 
-![Post Malone wizard avatar](https://media.wizards.com/2022/images/daily/92aptnwbk8z.png)
+![Post Malone wizard avatar](https://i.ormos.uk/6a/71/6a7100de473b31894ab904eadea6db436e832e9275e056d77be0eadda3294d8f.png)
 
 # Post Malone's *Arena* Concert Event
 
@@ -115,29 +115,29 @@ Check out the event details and rewards below to find out how you can play like 
 | 2 wins | Posty Island sleeve |
 | 1 win | Posty Plains sleeve |
 
-![Posty Forest sleeve](https://media.wizards.com/2022/images/daily/posty_forest_e9g4m60lxdd.png)
+![Posty Forest sleeve](https://i.ormos.uk/5d/12/5d120834f0b5dd043a6f7580c47ff96188a17f397e94f41d3268486e8e3805ef.png)
 
 *Posty Forest sleeve*
 
  
 
-![Posty Mountain sleeve](https://media.wizards.com/2022/images/daily/posty_mountain_9dfallk7n9z.png)
+![Posty Mountain sleeve](https://i.ormos.uk/c1/ab/c1abc65a254fad230ea136713305040d2181c5f218ebbd4e5d640f5eb8addb71.png)
 
 *Posty Mountain sleeve*
 
  
 
-![Posty Swamp sleeve](https://media.wizards.com/2022/images/daily/posty_swamp_5liniggbemf.png)
+![Posty Swamp sleeve](https://i.ormos.uk/57/dd/57dddd76e98fa9d7b84abb64e549007e0035af37531e1ea625ba57bd3e05f7b9.png)
 
 *Posty Swamp sleeve*
 
-![Posty Island sleeve](https://media.wizards.com/2022/images/daily/posty_island_dwuu63l5976.png)
+![Posty Island sleeve](https://i.ormos.uk/dd/2d/dd2dc3c636613b37ef8cd4675d476b43b00a2b2afc2c4e6b06851e43ccc966d3.png)
 
 *Posty Island sleeve*
 
  
 
-![Posty Plains sleeve](https://media.wizards.com/2022/images/daily/posty_plains_9ko014zaini.png)
+![Posty Plains sleeve](https://i.ormos.uk/e7/cd/e7cd177c3424258610dc0f2cf04ea729c8856b65304fe8bd8fbcc255aedf84a5.png)
 
 *Posty Plains sleeve*
 
@@ -151,14 +151,14 @@ Each decklist below has a Post Malone avatar that appears during matches:
 *   [Spells Da Capo](#spellsdacapo)
 *   [A Song of Sun and Fire](#asongofsunandfire)
 
-![Post Malone avatar 1](https://media.wizards.com/2022/images/daily/post_avatar_1.png)
+![Post Malone avatar 1](https://i.ormos.uk/3d/99/3d99302e1290d48365a5f9dc16fc3a236ca73983c40422abf6700fa09bf09a37.png)
 
  
 
 *   [The Devil's Interval](#thedevilsinterval)
 *   [Green and Blue Scales](#greenandbluesscale)
 
-![Post Malone avatar 2](https://media.wizards.com/2022/images/daily/post_avatar_2.png)
+![Post Malone avatar 2](https://i.ormos.uk/d8/fa/d8fac1a8bb5fb44f79698e48bd75b41542b40ab2ec6371ab8820422c80e3b497.png)
 
 ## Avant-Garde Bard
 
@@ -878,4 +878,4 @@ Each decklist below has a Post Malone avatar that appears during matches:
 
 The stage is set! Don't miss your chance to play like Posty October 20–24 in *MTG Arena*!
 
-![Post Malone full avatar 1](https://media.wizards.com/2022/images/daily/45d0pn8ic4j.png)
+![Post Malone full avatar 1](https://i.ormos.uk/d7/3d/d73de88a0986b8f5c82ef9f7643480194cfb363869e0fcfeb740458d6eccb864.png)

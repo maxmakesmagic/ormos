@@ -125,19 +125,19 @@ Prestige Avatars are chosen to promote and highlight the most epic characters an
 
 The first one you might open is this **Ragavan, the Monkey Avatar**.
 
-![](https://media.wizards.com/2018/mtgo/prestige-avatar_ragavan.png)
+![](https://i.ormos.uk/4e/72/4e725dcd54a67eadd4da9c03f9af9cf0046982114ffe55a1fd0b1641a7b08644.png)
 
 Who doesn't love a Monkey? Kari Zev might create the token, but it goes away at end of turn. Open a Ragavan avatar, and you can have the Monkey represent you in your games forever.
 
 The second is a **[Gishath, Sun's Avatar](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gishath%2C+Sun%27s+Avatar) Avatar**.
 
-![](https://media.wizards.com/2018/mtgo/prestige-avatar_gishath.png)
+![](https://i.ormos.uk/ca/18/ca186c00a540d6e0a2bcb48aca37acd2d0c55f5f27be1c9eb457458dd3aeb5d9.png)
 
 It's an avatar of an Avatar. More importantly, it's a Dinosaur. Rawr.
 
 The third and final in the initial batch is a **[Dead Man's Chest](https://web.archive.org/web/20180306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Man%27s+Chest) Avatar**.
 
-![](https://media.wizards.com/2018/mtgo/prestige-avatar_dead-mans-chest.png)
+![](https://i.ormos.uk/9b/57/9b57d1c400a16bf9471f779ae3f84254d4c0fb1258018df2e9d9763fdf0da2ec.png)
 
 Yo dawg, I heard you like treasure chests. So I put treasure chests in your Treasure Chests and even threw in a little treasure chest symbol.
 

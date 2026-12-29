@@ -82,7 +82,7 @@ Our upcoming set, *Streets of New Capenna*, will be available April 29, 2022—w
 
 We're exploring different release cadences, and so for this set only, we'll be aligning our digital release with the tabletop release. This means your first chance to experience *Streets of New Capenna* will be with your local game store for Prereleases starting April 22, followed by the digital release on *Magic: The Gathering Arena* and *Magic: The Gathering Online* April 28.
 
-![SNC logo](https://media.wizards.com/2021/images/daily/OcqyP7ahOU.png)
+![SNC logo](https://i.ormos.uk/eb/3c/eb3cdc4289087f81521230415a0753809a169dfe1f9d49adfbd2af582bde49c5.png)
 
 While we can't share too much more just yet, *Streets of New Capenna* will be set in a new plane, the sprawling metropolis of, you guessed it, New Capenna. Stay tuned for more information in the coming weeks about this city full of grit, glamour, and intrigue.
 

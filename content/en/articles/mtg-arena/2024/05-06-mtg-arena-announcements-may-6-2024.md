@@ -72,7 +72,7 @@ render_recovery: []
 
 ## *Alchemy: Thunder Junction* Launches Tomorrow
 
-![](https://media.wizards.com/2024/images/daily/hero_y24-otj.webp) 
+![](https://i.ormos.uk/5e/ac/5eacccdcaa1f74f87fcfc79eb91789f97a9c1f1966c0cedffe7e85ddd3c437e6.webp)
 
 The companion Alchemy set for *Outlaws of Thunder Junction* comes to *MTG Arena* tomorrow, Tuesday, May 6! Previews are done, and now you can see all 30 cards in the [*Alchemy: Thunder Junction* Card Image Gallery](https://web.archive.org/web/20240506000000/https://magic.wizards.com/news/card-image-gallery/alchemy-thunder-junction).
 
@@ -82,7 +82,7 @@ Also starting tomorrow is the *Alchemy: Thunder Junction* Premier Draft event, r
 
 ## Earn *MTG Arena* Goodies Playing in WPN Store Events
 
-[![](https://media.wizards.com/2024/images/daily/otj_wpn_arena_cross_promo_social_1920x1080_en_yemgw38xg3h1.webp)](https://web.archive.org/web/20240506000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena) 
+[![](https://i.ormos.uk/b3/27/b3274bfb0bc2e4fbf3c85dfd45691a49c462194027d2d2ac95bccf1486d70921.webp)](https://web.archive.org/web/20240506000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena)
 
 Play in up to three WPN events at [your local game store](https://web.archive.org/web/20240506000000/https://locator.wizards.com/) between now and June 2, and you can earn *MTG Arena* rewards. Draft once to get a card style for High Noon, draft twice for a Goblin card sleeve, and draft three times during the promotional period to score a Draft token!
 
@@ -92,7 +92,7 @@ Play in up to three WPN events at [your local game store](https://web.archive.or
 
 ## Flashback Limited Events Start May 14
 
-![Jubilant Skybonder card art from IKO, art by Jesper Ejsing](https://media.wizards.com/2024/images/daily/hero_flashback.webp) 
+![Jubilant Skybonder card art from IKO, art by Jesper Ejsing](https://i.ormos.uk/fe/4f/fe4f91b61116a3fced3fa78443e23faf690c83ebacce30a9b85aace4fc2420d2.webp)
 
 We're opening a pair of portals and soaring back to sets of times gone by, beginning May 14. Join in Sealed and Draft events for *Theros Beyond Death* and *Ikoria: Lair of Behemoths* to relive epic times of gods and monsters—while winning gems and packs!
 
@@ -188,9 +188,9 @@ The May 2024 Ranked Season begins April 30 at 12:05 p.m. PT (UTC-08:00) and ends
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_beastbond_outcaster.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/c2/e4/c2e42e441a8b5f498d3985a236952385bf769ede729cf19f2b558b05f3a45940.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_stoic_sphinx.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/fc/c9/fcc97f9ca6b579f93ad4c667d6ed0a4bc061db21a0fc900be952565eec3febc8.webp)
 
 * * *
 

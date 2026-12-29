@@ -73,7 +73,7 @@ render_recovery: []
 
 *Signature Spellbook: Chandra* will be available in English exclusively at [local game stores](https://web.archive.org/web/20200603000000/https://locator.wizards.com/) beginning June 26, 2020.
 
-![SS3 Packaging](https://media.wizards.com/2020/images/daily/46JQ8S8fUl.png)
+![SS3 Packaging](https://i.ormos.uk/0c/d5/0cd51b80edae119a8b59e08585d7aabbe6c6ebcb3ac34ef019830ab22b9306b8.png)
 
 ![Chandra, Torch of Defiance](https://i.ormos.uk/38/0a/380a98aa36423eb075951640120e21744fe6ca03a2e889c7d4b95e265baaf018.png)![Cathartic Reunion](https://i.ormos.uk/8b/e4/8be479a67a71e624d0381f71dcf3730db756d78d9865f9ad81c575cb5e64a1d1.png)![Fiery Confluence](https://i.ormos.uk/0c/89/0c89c810c80d95c25410c9b5147d9ff8a70fac5c15a0c260269e5aa620e4126b.png)
 

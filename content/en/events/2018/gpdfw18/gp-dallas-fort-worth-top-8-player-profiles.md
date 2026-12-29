@@ -54,11 +54,11 @@ render_recovery: []
 ---
 After nine rounds of Sealed and two drafts, eight players topped the standings, ready to battle for the trophy in the GP Top 8. Congratulations to the GP DFW Top 8 competitors!
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_t8_group.jpg)
+![](https://i.ormos.uk/16/f5/16f52081d0e3814d8bd12ce176251b3e38d26e07fe0aa1a82f77bfd94457360d.jpg)
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_t8_rubin.jpg)
+![](https://i.ormos.uk/3d/eb/3deb0ed04620791d5ed498f8a7f8881b5f6dce8b3d6c4e5e5e7e67b30205c6c6.jpg)
 
 **Name:** Aaron Rubin
 
@@ -90,7 +90,7 @@ I really just wanted to qualify for the PT. This is gravy. But it would be a fan
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_t8_brown.jpg)
+![](https://i.ormos.uk/3a/38/3a38a980dd1a45f432c8ba04d03d1c6043ab6efb58de2e4d52156cd33b5da074.jpg)
 
 **Name:** Robert Brown
 
@@ -122,7 +122,7 @@ Hard to parse at this point, but it would mean a lot more toward our first house
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_t8_craddock.jpg)
+![](https://i.ormos.uk/e5/9d/e59dbfaf260048a7904ac3fc6b23cfa089d7e88fd412bcaa0359287b4e900b6e.jpg)
 
 **Name:** Will Craddock
 
@@ -156,7 +156,7 @@ Money for more GPs
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_t8_kudva.jpg)
+![](https://i.ormos.uk/12/be/12bea2c96406cd5041dfdc8413db3830bce255aea396067cc4a73ee92aea7782.jpg)
 
 **Name:** Vikram Kudva
 
@@ -188,7 +188,7 @@ I haven't won a GP yet. It would be pretty sweet.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_t8_elenbogen.jpg)
+![](https://i.ormos.uk/a7/66/a766d1e088ba12fe512e661bfcf74afad08bd3724a55b48b96dcff42dcc4e323.jpg)
 
 **Name:** Andrew Elenbogen
 
@@ -222,7 +222,7 @@ I'm back on the PT, I'm not washed out. I'm not the worst player on Delta Flyers
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_t8_rosas.jpg)
+![](https://i.ormos.uk/8f/64/8f64b22c7d3c00ff330abb4432c46198888e84d609fbccb54b36eb76c19ebf0a.jpg)
 
 **Name:** José Daniel Garcia Rosas
 
@@ -254,7 +254,7 @@ Pride for my country and state.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_t8_stankey.jpg)
+![](https://i.ormos.uk/48/bb/48bbe7350b43131da46fcd3719d586de1ad4bdcdeaa29ae252437a0e89aab80d.jpg)
 
 **Name:** Matt Stankey
 
@@ -288,7 +288,7 @@ All the hard work paying off, it's been a dream of mine for a long time
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_t8_hahn.jpg)
+![](https://i.ormos.uk/fe/35/fe35f6eaa1a9676994fd793ea5c72665a1ea48fbfba4495f962c88680606a0f9.jpg)
 
 **Name:** Billy Hahn
 

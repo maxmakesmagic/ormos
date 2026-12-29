@@ -396,7 +396,7 @@ Some of us have a go-to color in every situation—a color that's always the sto
 
   
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk19_299_cardart_eureka.jpg) 
+![](https://i.ormos.uk/54/f8/54f8452265dcac1b218e3da6fdd9871b03663cb02516abb6004ec08623bf6ad3.jpg)
 
 Art by [Ryan Pancoast](https://web.archive.org/web/20140515000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22ryan+pancoast%22])
 
@@ -972,12 +972,12 @@ While I can't promise to ever try a busted blue deck myself, sharing how Command
 
 Join us next week when we unlock the power of a new machine. See you then!
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_PTPre_Details_Static.png)](https://web.archive.org/web/20140515000000/https://accounts.onlinegaming.wizards.com/) 
+[![](https://i.ormos.uk/e2/ee/e2eec093b84e2e7ae28e0f04dd5d4ee91dad5f9330f8787ce316fa65d0465623.png)](https://web.archive.org/web/20140515000000/https://accounts.onlinegaming.wizards.com/)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

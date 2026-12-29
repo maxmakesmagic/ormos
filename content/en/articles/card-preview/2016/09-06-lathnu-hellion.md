@@ -72,7 +72,7 @@ It all started here.
 
 Since then, we've had a number of variants on the fragile-but-fast red creature that acts somewhat like a burn spell, somewhat like a creature.
 
-![](http://media.wizards.com/2016/images/daily/CP20160906_Burnious.jpg)
+![](https://i.ormos.uk/65/b1/65b1bde069620f7844a36eb6e30c06b2f85043a5fd891a779627528df68655ff.jpg)
 
 These creatures vary in power level. Ball Lightning was one of the most feared cards in early burn decks. Giant Solifuge left its mark on tournaments, as did Blistering Firecat and Hell's Thunder. Impetuous Devils and Viashino Sandstalker? Less so.
 

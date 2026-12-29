@@ -60,7 +60,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive *Magic Online* column. Over the last two months, we've seen the Modern format evolve through the [Pro Tour Qualifier season](/en/articles/uncategorised/2014/06-10-qualifiers-for-pro-tour-khans-of-tarkir-in-honolulu). Decks like Jund, [Splinter Twin](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), and [Birthing Pod](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) variants have remained major players in the format. Recently, a number of less-known archetypes have begun putting up great finishes in *Magic Online* Daily and Premier Events. Today, we'll take a look at Modern's latest tech and discussing the recent changes that tier-2 decks have adopted to gain an edge on the top dogs of the format.
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/cardart_bitterblossom.jpg)
+![](https://i.ormos.uk/bf/98/bf98788feb50fe77f8b2a96ebeef078bf94860a29933aa1a21a42815ecc91654.jpg)
 
 [Bitterblossom](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) | Art by [Rebecca Guay](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Rebecca+Guay%22])
 

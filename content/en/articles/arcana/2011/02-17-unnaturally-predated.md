@@ -83,13 +83,13 @@ You may be familiar withe the *Mirrodin Besieged* card Unnatural Predation. Then
 
 This card represents a creature being made slightly larger by Phyrexian means. See the black oil coming out of its mouth?
 
-![](http://media.wizards.com/images/magic/daily/arcana/649_unnaturalpredation.jpg) 
+![](https://i.ormos.uk/5b/9d/5b9d87fb7620b85a8d552bf3197653a7c73f0e4237b98e208f68b59a9ca49423.jpg)
 
   
 
 Oh, and as long as we're here, do you recognize the creature in the art? Click here to see it a little more clearly!
 
-![](http://media.wizards.com/images/magic/daily/arcana/649_putrefax.jpg) 
+![](https://i.ormos.uk/6e/b5/6eb515bf384296bf788e20422f2c9e3fd95a476b5a2aaf13112728ccf4848c41.jpg)
 
   
 

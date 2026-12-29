@@ -63,7 +63,7 @@ Starting at the Prerelease, there's been one burning question just about every *
 
 And while *Guilds of Ravnica* is an excellent way to get an introduction to five guilds, it's only part of the story of Ravnica. We've visited the plane twice before, meeting many more of its pivotal leaders and experiencing more than one way the guild is represented in games.
 
-![Guild Kits](https://media.wizards.com/2018/images/daily/LEcBRkU2Sk.png)
+![Guild Kits](https://i.ormos.uk/b4/02/b4021f9ec6fbc61d9de8db3c6b7d521e01f715e2cf2581f77e7d9927f261eab3.png)
 
 When [Blake introduced the *Guilds of Ravnica* Guild Kits](/en/articles/feature/2018/09-25-guilds-of-ravnica-guild-kits)—guild-themed decks covering a wide swath of new and reprinted cards for each of the five guilds—it was clear what they were meant to do: provide an easy way to get more of what makes each guild amazing in *Magic*.
 

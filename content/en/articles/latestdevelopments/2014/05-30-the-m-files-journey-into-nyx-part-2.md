@@ -112,7 +112,7 @@ But first, the cast of characters:
 
 And now, on to the cards.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_devouringlight.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devouring%20Light)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring%20Light)
+![](https://i.ormos.uk/06/a0/06a05ba62bced3ffd473dca8fe85322336529e0d2048142b6e8e1b5d1c567a61.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devouring%20Light)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring%20Light)
 
 AF 11/18: Down from uncommon.  
  Max 11/30: Lots of exiling at white common.  
@@ -121,7 +121,7 @@ AF 11/18: Down from uncommon.
 
 One thing we often try with core sets is moving around the rarities on cards. [Devouring Light](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Light), as it turned out, was more than we wanted for a common removal spell to have to constantly play around. It has been much more interesting as an uncommon.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_emhemeralshields.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ephemeral%20Shields)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephemeral%20Shields)
+![](https://i.ormos.uk/e8/71/e871b4424601e115ae8c6aa0b573b1fba8a06a02816d814c1914fbc80942ff21.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ephemeral%20Shields)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephemeral%20Shields)
 
 AF 11/17: Might be only instance of protection in the set, which kind of bugs me. Could be a damage prevention spell.  
  Max 11/26: We should figure out how much protection we want to be doing in core sets. M13/M14 had similar issues  
@@ -129,7 +129,7 @@ AF 11/17: Might be only instance of protection in the set, which kind of bugs me
 
 Core sets attempt to be more simple than most sets, to give new players a better foothold in the game. Protection really goes against that, since many new players simply can't figure out what protection does without reading the rulebook—and many forget some of the implications. Giving your own creature protection and your Auras falling off, as an example. As a result, we have tried to move away from it
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_hushwinggryff.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hushwing%20Gryff)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing%20Gryff)
+![](https://i.ormos.uk/5f/c0/5fc083382eb1c444ff84129644e53b14a4c6ad49be29775638dc13704208c26b.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hushwing%20Gryff)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing%20Gryff)
 
 KEN 4/15/2013: Commander needs [Torpor Orb](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torpor+Orb) redundancy bad.  
  AF 4/22: Needs stats. I'd like him to have some difference from [Aven Mindcensor](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor), unless we're really going to sell the link.  
@@ -150,13 +150,13 @@ BM 12/15/12: 2W → 3W for Limited
 
 As always, getting sets to work for Limited involves a lot of fine tuning and work to get the set to the right point. Things will often move up and down in power not based on the card itself being broken, but getting the environment as a whole to work better.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_pillaroflight.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pillar%20of%20Light)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar%20of%20Light)
+![](https://i.ormos.uk/80/50/80506f3590129192dc24120f8d0aa3d409bb8ad03802c6f6fd04b0d9c49cf3a0.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pillar%20of%20Light)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar%20of%20Light)
 
 BM 8/12/13: Replacing [Smite the Monstrous](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous) to break through cards like [Wall of Swords](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Swords) and [Wall of Frost](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Frost), while still dealing with most bombs.
 
 A new thing we are trying out with white—hating big numbers! White has done this before, with cards like [Reprisal](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reprisal), but trying it out with toughness gives us some new ways for white to get interesting removal and to better tweak balancing for Limited.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_spiritbonds.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirit%20Bonds)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit%20Bonds)
+![](https://i.ormos.uk/87/a6/87a6941647763db170ac72e755b71e1e3831d273a0613ee0505377b8cf523410.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirit%20Bonds)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit%20Bonds)
 
 ID 3/25: Super cool design!  
  BM 4/8/13: Now makes 1/1 white Spirit to consolidate tokens while maintaining power level.  
@@ -170,7 +170,7 @@ ID 3/25: Super cool design!
 
 When we started working on the outside-designer cards for *Magic 2015*, we knew we would have to do some tweaking for them—we wanted cards that were fun and interesting, but wouldn't be over the line for how we usually print cards.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_aeronauttinkerer.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aeronaut%20Tinkerer)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeronaut%20Tinkerer)
+![](https://i.ormos.uk/f1/b3/f1b37c4eaeb028a83e8915b7ae3d9de503a41ff150968fb30cf0b4f6c6ced0c1.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aeronaut%20Tinkerer)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeronaut%20Tinkerer)
 
 Max 11/30: This is a C to A upgrade if you turn it on.  
  DH 12/17: It is our definition of a B so guessing it's not a C→A. :P  
@@ -180,7 +180,7 @@ Max 11/30: This is a C to A upgrade if you turn it on.
 
 Getting rewards to work properly on build-around commons is hard.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_chasmskulker.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aeronaut%20Tinkerer)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeronaut%20Tinkerer)
+![](https://i.ormos.uk/ce/53/ce533064159998e3850c9f0f30034d23fcb100b729a938c3432a434b7993ef87.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aeronaut%20Tinkerer)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeronaut%20Tinkerer)
 
 BM 1/25/13: Designer card from Mike Neumann. Cthulhu-inspired ancient horror that explodes into a pile of nastiness.  
  BM 1/25/13: Moved to blue to line up with Neumann's request. Replacing Submerging Leviathan as intro pack/Prerelease rare.  
@@ -202,14 +202,14 @@ BM 1/25/13: Designer card from Mike Neumann. Cthulhu-inspired ancient horror tha
 
 [Chasm Stalker](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chasm+Stalker) is one of several cards in *Magic 2015* that was made "weaker" by removing colored mana symbols, which is usually the opposite of how things work. Devotion does weird things.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_encrust.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Encrust)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Encrust)
+![](https://i.ormos.uk/3d/75/3d751d24f7696b771144f926b78993ce4a2c91c9cfcfb0c2b5d315287ff52bd5.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Encrust)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Encrust)
 
 AF 8/7: This [Assassinate](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) feels a little similar.  
  BM 8/12/13: Replacing [Assassinate](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate).
 
 We want the removal in our sets to feel different from each other. Aaron rightfully pointed out that this and [Assassinate](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) are rewarding the same thing—attack me, I take one hit then keep you locked down. Separating how blue and black killed creatures means that we can make the decks feel different. [Assassinate](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) changed because of how much easier it is to find satisfying removal in black and because [Encrust](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Encrust) was doing good work against all the artifacts in the set.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_ensoulartifact.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensoul%20Artifact)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul%20Artifact)
+![](https://i.ormos.uk/e5/d9/e5d9494d3b2071074d3a5841bf5c693a8502610e2141f53efb5f87b9b87d3ddd.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensoul%20Artifact)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul%20Artifact)
 
 Max 10/1: [Ornithopter](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) earns his paycheck in this set.  
  TML 11/6/2012: I adore this, but I would be ready to throw it out if we had to use the [Animate Artifact](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Artifact) template.  
@@ -221,7 +221,7 @@ Max 10/1: [Ornithopter](https://web.archive.org/web/20140530000000/https://gathe
 
 Here we see the base power and toughness template helping out make cards like this make more sense to newer players.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_frostlynx.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frost%20Lynx)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost%20Lynx)
+![](https://i.ormos.uk/3a/2c/3a2ca5b5700e4241c7f946fa88cbb176206a3ca37ef7172c7a1b724bde0a68a2.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frost%20Lynx)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost%20Lynx)
 
 BM 8/22/13: 2/2 → 2/3 to try to move into top 3.  
  TML 9/5/2013: Back to 2/2 to try to let aggro back in.
@@ -230,7 +230,7 @@ Part of the process for balancing Limited that we do is making sure that the top
 
 For [Frost Lynx](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Lynx), we tried a stronger version, but found that it pushed blue too hard. So we moved him back to a 2/2 (and now a mirror of [Kor Hookmaster](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Hookmaster)), which is still plenty strong, but made it so blue no longer totally brick-walled all of the Aggro decks in the format, which we knew was a problem with *Magic 2014*.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_glacialcrasher.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial%20Crasher)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial%20Crasher)
+![](https://i.ormos.uk/f2/61/f2612dd52b3c11c58f714d0d37b77159f7e11cc9e8cc7ae44dd2b2e06dd25be2.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial%20Crasher)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial%20Crasher)
 
 \[Playtest name was Reclusive Yeti\]  
  TML 11/29/2012: I called, but you ran to the forest.  
@@ -245,20 +245,20 @@ Tom LaPille, ever the fan of
 
 Bad Lip Reading videos.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_illusoryangel.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusory%20Angel)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusory%20Angel)
+![](https://i.ormos.uk/0a/e4/0ae441df58ead9d4c32b509ae5d3a7af0e3ff85af81731480eafa4a35c5cc7f5.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusory%20Angel)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusory%20Angel)
 
 AF 10/16: Was [Phantasmal Dragon](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Dragon). Wanted something that rewarded cheap attackers.  
  KEN 1/15/2013: Combo with [Ornithopter](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter).
 
 The secret of M15—everything combos with [Ornithopter](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter).
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_polymorphistsjest.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polymorphist%27s%20Jest)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorphist%27s%20Jest)
+![](https://i.ormos.uk/f8/0e/f80ebc4a0c385be535f88e8b9771332942368616bd85a0818d9fc7025755042e.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polymorphist%27s%20Jest)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorphist%27s%20Jest)
 
 AF 9/13: *(Horses aren't creatures.)*
 
 Well, duh.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_turntofrog.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Turn%20to%20Frog)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn%20to%20Frog)
+![](https://i.ormos.uk/c0/a5/c0a5b0d7a235498b9524f869e30e8a51cdb22350405566b1b6c6d55c02b36c80.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Turn%20to%20Frog)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn%20to%20Frog)
 
 ID 10/17: There's been talk of now associating "lose all abilities" on cards like this with a creature type change. It's a shame that [Ovinize](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ovinize) proper doesn't make it a Sheep.  
  TML 11/6/2012: We made [Turn to Frog](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Frog) to try to do this correctly.  
@@ -268,7 +268,7 @@ ID 10/17: There's been talk of now associating "lose all abilities" on cards lik
 
 The original version of [Polymorphist's Jest](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorphist%27s+Jest) was called Mass Turn to Frog in a very D&D way of having both the single-target and hitting-everything version of the spell. We are also much happier with the template of "base power and toughness" moving forward to help people understand what this class of cards do. Hooray!
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_bloodhost.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood%20Host)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Host)
+![](https://i.ormos.uk/d2/02/d20214f7c14616ef7fb91b7efbd17b13f44728849cd6eab2e7092ebeab6422c9.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood%20Host)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Host)
 
 AF 11/6: I like this guy, but I want it on record that we should revisit [Fallen Angel](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Angel) someday.  
  TML 11/6/2012: HAUMPH  
@@ -276,7 +276,7 @@ AF 11/6: I like this guy, but I want it on record that we should revisit [Fallen
 
 Fortunately, [Black Cat](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Cat) survived all the way through the development process, so the above comments make sense. Hooray!
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_carrioncrow.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carrion%20Crow)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion%20Crow)
+![](https://i.ormos.uk/37/45/3745388029a5eed1b70620a4e5992ac3974b8f7028cb4042cbbd051bb6748704.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carrion%20Crow)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion%20Crow)
 
 BM 12/15/12: 3B → 1BB, ETB tapped for Limited curve.  
  BM 1/11/13: 1BB 2/3 → 2B 2/2 to ding black  
@@ -286,7 +286,7 @@ BM 12/15/12: 3B → 1BB, ETB tapped for Limited curve.
 
 Time is a flat circle, etc.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_caustictar.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caustic%20Tar)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caustic%20Tar)
+![](https://i.ormos.uk/f6/b8/f6b80dfab1e20225fd6d5c11888de7a18a43fb96a8f216d524142d8d56063330.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caustic%20Tar)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caustic%20Tar)
 
 TML 1/22/2013: Our rhyming couplet reminder text count is pretty low without this.  
  AF 3/7: I will Pilgrim for this!  
@@ -294,7 +294,7 @@ TML 1/22/2013: Our rhyming couplet reminder text count is pretty low without thi
 
 Sorry, Tom. We can't rhyme all the time.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_covenantofblood.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Covenant%20of%20Blood)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covenant%20of%20Blood)
+![](https://i.ormos.uk/6d/77/6d7713a1f127e1ee48c5a983e12b58234887b7c5eddae767460eac2473273ef4.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Covenant%20of%20Blood)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covenant%20of%20Blood)
 
 SM 9/6: Love this.  
  AF 11/30: Will you love it more now that it is 8 mana? (was 7) This was too good a finisher in creature-light control decks.  
@@ -310,14 +310,14 @@ SM 9/6: Love this.
 
 Trying this at less mana but extra black mana symbols made it more powerful, but much less appealing. People just couldn't grasp how much easier the card was to cast with their black creatures, and that the ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) or ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) just didn't keep them from casting it as much as they thought it would. In the end, we moved it to a higher casting cost, but fewer ![Black mana](/assets/mana/black.svg)s to make the card work better.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_ulcerate.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ulcerate)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulcerate)
+![](https://i.ormos.uk/fe/9b/fe9b4f6ba4a9c56897fd1512773f5867b667c8fd61d06a59073e9641d31e9be8.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ulcerate)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulcerate)
 
 TML 11/6/2012: Somehow this works better for me as a concept if it's an additional cost, but the words are worse that way.  
  SM 3/15: Dude, I got acid all over me! Sure am clumsy.
 
 This looks painful.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_unmakethegraves.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unmake%20the%20Graves)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unmake%20the%20Graves)
+![](https://i.ormos.uk/0e/c8/0ec857c45959900c9fb085a6bdde3b1c01f043eb7e0709573ebb85535de71a5d.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unmake%20the%20Graves)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unmake%20the%20Graves)
 
 BM 1/21/13: 1B → B  
  BM 2/6/13: Zombie → black to line up with new color lords as tertiary cycle of themes.  
@@ -329,7 +329,7 @@ BM 1/21/13: 1B → B
 
 Ultimately, we need to be okay making better or worse versions of cards to fit the Limited environment, but this card was a bit too much. Originally, it was ![Black mana](/assets/mana/black.svg), instant, with convoke, and if you returned a Zombie, your opponent lost 2. Being better than [Disentomb](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disentomb) isn't a problem, but we have to make cards for a long time in the future, and we could easily do the [Disentomb](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disentomb) where an opponent loses 2 life as a different card that is also interesting. Putting all of these on the same card just reduces design space in the future. Ultimately, we changed this even further to meet the Limited requirements of the set, and getting two creatures.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_walloflimbs.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall%20of%20Limbs)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall%20of%20Limbs)
+![](https://i.ormos.uk/fc/2d/fc2db8bf4c8a3347fadd1397fb96e0dfa23e2dca43cda63f392769e9fc127784.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall%20of%20Limbs)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall%20of%20Limbs)
 
 BM 8/12/13: Changing from "B, Pay 2 life: +2/+2 until EOT" → new ability. Looking for another straight upside draw into the WB archetype.  
  BM 8/22/13: Added new proactive ability to pay off lifegain work.

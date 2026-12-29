@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Round 12 featured the rise of Blue Devotion decks – both mono-colored and white-splash takes – in an expected field of Black Devotion and Esper Control. With two rounds to go for the Top 8, this is what the field of players in striking distance looked like:
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Rd14%20Meta%20Pie.png)
+![](https://i.ormos.uk/e8/3c/e83c6c94a0559ce0e4bf775d002c4ca198257b5e325dfcd4d52c065e487f4bf5.png)
 
   
 

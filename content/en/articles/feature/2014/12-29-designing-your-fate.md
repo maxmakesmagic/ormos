@@ -130,7 +130,7 @@ Creature—Wall
 0/1  
 When CARDNAME dies or is exiled from your graveyard to delve a spell, draw a card.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/feat20141229_9pr1s3crz0.jpg)
+![](https://i.ormos.uk/80/aa/80aaf32af70eecd85a9e4cc29fd8d45f717df5bfdf90aeb191be3e809447fb7e.jpg)
 
 While it was a clever reward when played alongside the myriad delve cards in *Khans of Tarkir*, it became too blank during the later draft format. I killed this card. I still wanted some innovative delve-matters cards, however, and Gavin Verhey helped design this card:
 
@@ -141,7 +141,7 @@ Creature—Naga
 Delve  
 If you delved a blue or green card to cast CARDNAME, it enters the battlefield with a +1/+1 counter on it and has hexproof.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/feat20141229_sxuh1wihgf.jpg)
+![](https://i.ormos.uk/b9/5f/b95f12aad324df65a7c4649c2247642d21e5007a58f1c14f607f8a91e26334cf.jpg)
 
 This card shows an evolution of delve that a clever player can draft or build around without being forced to load up on other delve cards like the Egg required. It also manages to be a "fake wedge" card, which is another theme in *Fate Reforged*. While this design didn't survive intact, there's something like it in the set!
 
@@ -159,13 +159,13 @@ The Siege cycle of rare enchantments shows a spectacular battle between a clan a
 
 This "modal enchantment" cycle uses new technology written into the comprehensive rules specifically for them, allowing the Khans/Dragons ability words to decide the enchantment's mode. The design's structure remained intact since going into the file.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/feat20141229_1jgfbozxv0.jpg)
+![](https://i.ormos.uk/e9/9d/e99d75cca30f1f1f95ffa51f68700354de7727ea5e250ad685e4f95d50afad0e.jpg)
 
 As you can see, you were originally going to choose "which red clan will win?" We also hadn't named the legendary Dragons, like Kolaghan, yet. Moreover, we were trying to make first ability work with raid (and cards like [Ponyback Brigade](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade) and [Bloodsoaked Champion](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion)) while the second ability worked better with dash. One ability is better in the early game while the other is better in the late game, ensuring the enchantment is always impactful.
 
 Let's see a big beautiful version of that art!
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_0eicbgyrjs.jpg)  
+![](https://i.ormos.uk/70/01/7001f4f1eb2f3c8c2861676f50b9a8b1bbfb551a0cac91413a72eb8c66c0d25e.jpg)\
 Outpost Siege | Art by [Daarken](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daarken%22%5D)
 
 # What the Future Holds

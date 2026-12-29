@@ -102,7 +102,7 @@ She flopped back on her bed in her abbot's robe, staring up at the ceiling of he
 
 She had made a promise. No matter what was happening on Zendikar, no matter how much they might need her, no matter how *freeing* it might be to be part of that battle. This was her role now.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Mountain-268.jpg)
+![](https://i.ormos.uk/fd/5f/fd5f9b9ea155635e47a7c7e8094a5e7b18528a125e9e65d3db4a0399a413965b.jpg)
 
 [Mountain](https://web.archive.org/web/20151203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398425) | Art by [Sam Burley](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -126,7 +126,7 @@ She crouched instinctively. It had been hundreds of days, maybe a thousand, sinc
 
 Her heart pounded. She wiped her palms on her ceremonial robe. She felt suddenly unprepared, ill-equipped for Zendikar's vast danger. It stole her breath away.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Skyline-Cascade.jpg)
+![](https://i.ormos.uk/49/e3/49e34de1175816aa713b74b4fc92dbe6f3edd428e022aceba59f17b6602278d3.jpg)
 
 [Skyline Cascade](https://web.archive.org/web/20151203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyline+Cascade) | Art by [Philip Straub](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Philip+Straub%22%5d)
 
@@ -154,7 +154,7 @@ Chandra made an involuntary fist-swipe of pride—causing her to stumble with ve
 
 Chandra ducked down between two curving trees, glancing her head against a bough, and looked up. Overhead flew a scout: a sky-manta's broad body gliding through the air, with an elf woman at the reins. The manta pivoted sharply, and the scout peered down across the area where Chandra hid.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_ysegoN5BHr.jpg)
+![](https://i.ormos.uk/0b/d5/0bd53c22930d77b56de596931855a6a67e3bbce5923b250a0c2d740bd61ef4bd.jpg)
 
 [Skyrider Elf](https://web.archive.org/web/20151203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyrider+Elf) | Art by [Dan Scott](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -168,7 +168,7 @@ Chandra dashed down the trail she had climbed up, half-skidding down the slope. 
 
 When she stopped herself, she was face-to-faceplate with a trio of angular, meaty-ribbed, bony-headed creatures. They had the unsettling impression of wearing their insides as their outsides.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Eyeless-Watcher.jpg)
+![](https://i.ormos.uk/b4/66/b4663ba095d0d14137d2e2cda571a0b5d623a1465262d5afd7f55d462318ebba.jpg)
 
 [Eyeless Watcher](https://web.archive.org/web/20151203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeless+Watcher) | Art by [Yohann Schepacz](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yohann+Schepacz%22%5d)
 
@@ -194,7 +194,7 @@ The sky manta passed over her. Had the scout seen her? The elf scout whistled, a
 
 There was no time. Chandra eyed the Eldrazi creatures, and felt her skin prickle with heat. She tucked and spun her body, and the spin became rage, and the rage became fire.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M14_Flames-of-the-Firebrand.jpg)
+![](https://i.ormos.uk/81/75/81757d568bc25237da4da9c4f75981e8cd0b8c2025b3c037b86b0f236b6e97c2.jpg)
 
 [Flames of the Firebrand](https://web.archive.org/web/20151203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Firebrand) | Art by [Steve Argyle](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Argyle%22%5d)
 
@@ -220,7 +220,7 @@ It wasn't just looming. It was *approaching*. It was heading toward Sea Gate, to
 
 The creatures she had fought—those were insignificant compared to this monstrosity. This—Ulamog—*this* was what the true battle was about. *This* was what caused that death-dust smell that was new to the world, and what her compatriots were risking their lives to confront.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_OTQBwlQeRf.jpg)
+![](https://i.ormos.uk/48/26/4826b921c16354bed3abc9576c556763c335f12668fe1ba50cc3445c175eb4b8.jpg)
 
 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20151203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) | Art by [Michael Komarck](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -288,7 +288,7 @@ Some of the monks slowly stood. Heads nodded. She saw the sparkle of a few smile
 
 Many monks shook their heads, mouths curved in disappointment. But a few others cheered and threw up their fists. She felt them come alive, saw their eyes awaken, in ways she hadn't seen in weeks of routines and metaphors.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Chandra-Roaring-Flame.jpg)
+![](https://i.ormos.uk/61/c6/61c6549601a9b5d744bd99f844d11aae19315d87e5381c3506f76870644afcd9.jpg)
 
 [Chandra, Roaring Flame](https://web.archive.org/web/20151203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Roaring+Flame) | Art by [Eric Deschamps](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -390,7 +390,7 @@ Around her, cheers quieted to murmurs of concern.
 
 The tips of the hedrons were aimed at the demon now. The hedron prison had become some new form of hedron device, a vortex of power with the demon at its apex. Veins of dark energy slashed forth from the hedrons, converging on the demon. His body arched, taking in the power, and his head was flung back. He laughed a deep, satisfied laugh, floating there in the air above Ulamog's skull.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Ob-Nixilis-Reignited.jpg)
+![](https://i.ormos.uk/3b/e7/3be772fa8a5f8908ffa0ab3e4b2bb6330432abd45e1a333a46f9741e674582f7.jpg)
 
 [Ob Nixilis Reignited](https://web.archive.org/web/20151203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) | Art by [Chris Rahn](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -424,7 +424,7 @@ This was not merely an additional Eldrazi creature to fight. This was the advent
 
 A second Eldrazi titan had entered the battle.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_NhORRpG3i5.jpg)
+![](https://i.ormos.uk/c7/57/c7574c2a46025164fc28825c9cb2e66f2672b5109de3cac354bbdbd63da106dc.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 

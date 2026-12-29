@@ -353,7 +353,7 @@ render_recovery:
 ---
 This weekend, we'll have our first opportunity to play Modern Pro Tour Qualifiers. Modern is one of the most exciting PTQ seasons. Given the current state of the format, it seems as if we may see completely different archetypes enjoying success from week to week. Today, we'll be taking a look at the most successful Modern decks from the last week's **Magic Online** events. 
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/pr_wk22_302_cardart_melirasylvokoutcast.jpg) 
+![](https://i.ormos.uk/cc/3d/cc3d4d9df95efe6695520071284d9e3f9a56199b52f267b29a1fcbe2c59820ca.jpg)
 
 Melira, Sylvok Outcast | Art by [Min Yum](https://web.archive.org/web/20140605000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22min%20yum%22])
 
@@ -1533,14 +1533,14 @@ Knowledge is power!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_GameDay_Details_Static.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx) 
+[![](https://i.ormos.uk/fe/79/fe798c8645624bb7c1aa8128282c982ceea524957fd37f10e3d8baafd2297166.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](https://i.ormos.uk/55/57/5557284db71c0595e850460e01336f2a9a8003c5db750175d73a5c198a4f7231.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

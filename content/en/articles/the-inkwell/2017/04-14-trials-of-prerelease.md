@@ -60,4 +60,4 @@ archive_source:
   sha256: e7c13b9d3758256b4549fdca93ba9d092c91c1ea155ab9030bb7ab7b8419cae9
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/JODOJAulua.png)
+![](https://i.ormos.uk/96/f4/96f4f152fd82be51e3d74aff7e222b158155dc1142b5da6579ad5a3acff19c89.png)

@@ -74,7 +74,7 @@ As for No. 19-ranked Lukas Blohon, he was hungering for a second Pro Tour Top 8.
 
 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) was the sole creature on the board. No matter, since it was not a fast clock in Turtenwald's eyes. However, an emblem was a different story. Dutifully ticking up [Liliana, the Last Hope](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope) for the past few turns, Blohon arrived at her ultimate ability—which could help him overpower an incoming Emrakul, just like within the story line.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160806-924.jpg)  
+![](https://i.ormos.uk/c8/2d/c82d33661c8a6fc4d0c45507c613b12d8c9da7ed23b7b1a8e51b5162acc28322.jpg)\
 *Owen Turtenwald may not consider Kalitas a threat, but Liliana on 6 loyalty sure is.*
 
 To Turtenwald's dismay, he found two copies of [Ruinous Path](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) in Blohon's hand and was unable to expend both due to a lack of targets. Naturally, Blohon used it on Emrakul, awakening a land in the process. Despite having two copies of [Elder Deep-Fiend](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend), Turtenwald succumbed to the incremental horde of relentless zombies.
@@ -93,7 +93,7 @@ Blohon had no choice but to take Emrakul, which meant that Turtenwald was able t
 
 Well, he didn't, so Turtenwald summoned another Emrakul and sent another [Shambling Vent](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Vent) into suicide. If you ask me, that was a rather elaborate plan just to remove two lands, but it worked like a charm! Blohon found no untapped lands, drawing [Infinite Obliteration](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infinite+Obliteration). Despite the 13/13 being lethal, he wasn't about to concede without reviewing Turtenwald's deck, and that is exactly what he did before moving on to Game 3.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160806-927.jpg)  
+![](https://i.ormos.uk/f4/5b/f45b94e7c2d89e6c832c45a82524417fa486d5b15cc45619d849008fbc3e99a9.jpg)\
 *Even without a real out, Lukas Blohon wasn't about to turn down free information.*
 
 Both players decided that their initial seven weren't keepers, and quickly exchanged those cards for a fresh six each. Blohon tried [Duress](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), but Turtenwald stopped it with [Invasive Surgery](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Surgery), protecting [Grapple with the Past](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapple+with+the+Past). The follow-up [Transgress the Mind](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) resolved, plucking away [Emrakul, the Promised End](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End).

@@ -137,7 +137,7 @@ This led us to work with the creative team to purposefully create a mechanical-c
 
 This would convey the idea that Bolas has manipulated the world in a way that the players could sense.
 
-![Art by Joseph Meehan](http://media.wizards.com/2017/images/daily/cardart_IVC_Diabolic-Intent.jpg)
+![Art by Joseph Meehan](https://i.ormos.uk/af/38/af3839ab51bb22bb8b142a0fc7708cac3a3c283b78308415b40ef8e344929b18.jpg)
 
 [Diabolic Intent](https://web.archive.org/web/20170417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Intent) | Art by [Joseph Meehan](https://web.archive.org/web/20170417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Joseph+Meehan%22%5d)
 
@@ -175,7 +175,7 @@ The Trials began as non-legendary enchantments and with a design similar to the 
 
 So, we tried a different version where the reward from completing the Trial was getting the associated Cartouche out of your deck. It was more flavorful but didn't play well. So, we (and at this point "we" becomes development rather than design) then tried a version where each Trial had an enters-the-battlefield effect and a Cartouche entering the battlefield returned the Trial to your hand—allowing it, and its effect, to be played again. I believe the earliest version required the proper-color Cartouche to be played, but we ended up lowering the requirement to any Cartouche to allow more interaction.
 
-![](http://media.wizards.com/2017/images/daily/bQ7u2jjv8h_Rhonas.png)
+![](https://i.ormos.uk/09/cf/09cf1e1162735e63f52a9cef7bd113083eea555a900be2b1aede7abeaebc9235.png)
 
 The Gods, Monuments, Trials, and Cartouches were designed to be synergistic with one another. Let's take the green God Rhonas as an example. I start by playing Rhonas's Monument on turn three. Then on turn four, I can play Trial of Strength. When it enters the battlefield, I get a 4/2 green Beast creature token. On turn five, I can cast both Rhonas the Indomitable and Cartouche of Strength. I cast Rhonas first for one mana cheaper because of his Monument. Rhonas is a creature, so he triggers the Monument, allowing me to turn the 4/2 Beast into a 6/4 creature that I can then attack with. The Beast also turns on Rhonas, who is now allowed to attack and block.
 

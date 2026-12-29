@@ -70,7 +70,7 @@ Challenger Decks will be available April 6, 2018, and will have an MSRP of $29.9
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/EQtzKFzQyo.png)  
+![](https://i.ormos.uk/35/8a/358a7e7157cce88ad45768ede5ef1034b3801e5dfab25c95c50463e572a92c54.png)
  <section class="archive-deck" data-deck>
 <h2>Hazoret Aggro</h2>
 <p class="archive-deck-subtitle">Standard</p>
@@ -117,7 +117,7 @@ Challenger Decks will be available April 6, 2018, and will have an MSRP of $29.9
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/M9CCO6sbrO.png)  
+![](https://i.ormos.uk/c3/c4/c3c459b20d6140fe7faf2d547bb164a193b2c9a5956cd319488096868c29aaf5.png)
  <section class="archive-deck" data-deck>
 <h2>Vehicle Rush</h2>
 <p class="archive-deck-subtitle">Standard</p>
@@ -172,7 +172,7 @@ Challenger Decks will be available April 6, 2018, and will have an MSRP of $29.9
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/tejE6aEoRB.png)  
+![](https://i.ormos.uk/85/bf/85bf349baa6bd08135319a01d50d141ef7a1533765cc7ab82f98eca8ad96714e.png)
  <section class="archive-deck" data-deck>
 <h2>Second Sun Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
@@ -221,7 +221,7 @@ Challenger Decks will be available April 6, 2018, and will have an MSRP of $29.9
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/XhFjD8WbiP.png)  
+![](https://i.ormos.uk/9f/76/9f76bcf6dda2295725599596501d0b12be70c8d1629ec55d6a9668e33cb06dd6.png)
  <section class="archive-deck" data-deck>
 <h2>Counter Surge</h2>
 <p class="archive-deck-subtitle">Standard</p>

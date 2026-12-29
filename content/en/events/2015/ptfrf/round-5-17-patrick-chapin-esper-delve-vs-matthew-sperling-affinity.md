@@ -69,7 +69,7 @@ He and Rietzl are both on the proactive Affinity plan, but have mutated the deck
 
 Though Game 1 favors Sperling, and Chapin said it's clearly his worst Game 1, Affinity can be hated out of the sideboard. With [Kataki, War's Wage](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kataki%2C+War%27s+Wage) for Chapin, he was prepared. But staring at Sperling's [Rest in Peace](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) in his 75, it was safe to say he was worried about delve strategies of all kinds.
 
-![](http://media.wizards.com/2015/events/ptfrf/r5_chapin_sperling.jpg)  
+![](https://i.ormos.uk/16/1d/161da31a49d6ddaec890fdf20b31ca6f4c7ffb00bffc1d1c8a4fe51d8cbd1b7d.jpg)\
 *Both Patrick Chapin and Matthew Sperling have had stellar years in *Magic*.*
 
 Both players were sitting at 3-1. They shuffled up and readied themselves for the match.
@@ -84,7 +84,7 @@ But it wasn't necessarily as bad as it looked. Chapin's crazy little build aimed
 
 When Chapin laid a [Mishra's Bauble](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Bauble), Sperling said, "Two people that play zero-mana artifacts; that's cool." On Sperling's turn he attacked in with his [Memnite](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) and [Arcbound Ravager](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). Chapin was at 13 when he got the turn back. Just like he wanted, Chapin had found a big threat, a [Gurmag Angler](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler), that he cast for two mana (after delving his baubles, fetch lands, and probes away), leaving one mana up.
 
-![](http://media.wizards.com/2015/events/ptfrf/r5_chapinb.jpg)  
+![](https://i.ormos.uk/9e/6d/9e6d87512523efae35f610cbae78e3e9740f32834fa3e7f49a9e10ae62687769.jpg)\
 *Chapin tackled the Modern format from a completely different angle.*
 
 Sperling went for an end-step [Dispatch](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispatch) on the 5/5 zombie fish, but [Stubborn Denial](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial) was ready and waiting. Thanks to a three-mana Tasigur and the fish, Chapin all but stabilized.
@@ -99,7 +99,7 @@ The hate came in, and Chapin hoped to shore up his percentages for the rest of t
 
 In the second game, Sperling did the usual Affinity start with [Vault Skirge](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), [Memnite](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite), and [Arcbound Ravager](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). Chapin's [Lingering Souls](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) slowed Sperling to a crawl, but Sperling's [Rest in Peace](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) blanked Chapin's entire engine (including removing the [Lingering Souls](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) that was in the graveyard). He had been worried about Chapin's silver bullets, but now the shoe was on the other foot.
 
-![](http://media.wizards.com/2015/events/ptfrf/r5_sperling.jpg)  
+![](https://i.ormos.uk/e1/bd/e1bd803ffd6c2b4cdf4bec5be4409c5177c9fc3f6d7f551a31073591458b56be.jpg)\
 *Sperling certainly wasn't sick of winning games of *Magic*.*
 
 After hamstringing his opponent, Sperling mounted an offensive, attacking with all his 1/1s. He was happy to trade the Ravager and Skirge to the flying Spirit tokens because Sperling had a back-up plan in his hand that Chapin hadn't seen in the first game—[Etched Champion](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) plus [Cranial Plating](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating).

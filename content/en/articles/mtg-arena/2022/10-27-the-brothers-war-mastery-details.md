@@ -75,7 +75,7 @@ render_recovery: []
 
 ## *THE BROTHERS' WAR* MASTERY PASS
 
-![BRO Mastery Pass](https://media.wizards.com/2022/images/daily/82nDyweny1.png)
+![BRO Mastery Pass](https://i.ormos.uk/82/72/8272a6589319b9dad144704ff7158317d848144379920da326390efc01ff5528.png)
 
 ### AVATAR
 

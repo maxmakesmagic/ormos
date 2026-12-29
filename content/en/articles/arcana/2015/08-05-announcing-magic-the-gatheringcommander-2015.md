@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Many will play, one will rise.
 
-![](http://media.wizards.com/2015/images/daily/C15_Logo_ENG.png)
+![](https://i.ormos.uk/6c/e4/6ce4049896107935f8233b89f63c03585612574f9208ba24feeea28895111d59.png)
 
 Choose your commander for this unique multiplayer *Magic* format. New cards offer new play options, and experience counters will make your commander grow in power during the course of each game. Two-color decks allow for surprising synergies and opportunities to devastate your foes.
 
@@ -71,7 +71,7 @@ The set will feature five two-color—enemy pair—100-card Commander decks, alo
 
 Cards from *Magic: The Gathering—Commander (2015)* will be featured and distributed with a new event offering on *Magic Online*—the Legendary Cube! For more on the Legendary Cube, see the [announcement also posted today](/en/articles/magiconline/2015/08-05-announcing-the-legendary-cube).       
 
-![](http://media.wizards.com/2015/images/daily/C15_Set-Symbol-Common.png)
+![](https://i.ormos.uk/dd/7e/dd7e9b2bc8722b4429a2ad6d66ce8ac826d41695336a4d8d01ee83613043e15f.png)
 
 **Release Date:** November 13, 2015
 

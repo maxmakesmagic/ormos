@@ -473,7 +473,7 @@ A rock tumbles in the distance, and Jace sees Vraska as she carries their prize 
 
 He's alive, impossibly. They had suspected he would be in a state of suspended animation but didn't expect him to be so young. Vraska carries him now, roly-poly as a toddler, and the boy (Tamiyo's text said it was a boy) seems all too happy to take in the world around them. He holds onto her desperately, and Jace wonders if he cannot remember his own parents.
 
-![Loot](https://media.wizards.com/2024/images/daily/oLB26BDY2dwd.jpg) 
+![Loot](https://i.ormos.uk/44/65/4465820de2777541e3b54e274d7bfc786ebee6e0f1a64d9efc19fc2f7f04505f.jpg)
 
 Art by: [Gaboleps](https://web.archive.org/web/20240402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Gaboleps]) 
 

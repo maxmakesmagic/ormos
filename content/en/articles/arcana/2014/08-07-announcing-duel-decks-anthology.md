@@ -61,7 +61,7 @@ archive_source:
   sha256: 926810e006cb6492a6a8e7602edd06abb1660b1ed69a06c846f494b82819534c
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/arcana/arc20140806_DD3.jpg)
+![](https://i.ormos.uk/03/25/0325ec19cd8e879fb58d4120b3bb9efd5f524ce55031a18988f2a2855c61f0bc.jpg)
 
 **Never before have so many gathered in one place. These will be fights to remember.**
 

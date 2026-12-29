@@ -186,7 +186,7 @@ I get a lot of requests for specific characters to get legendary cards. One of t
 
 # Finale Cycle
 
-![Finale Cycle](https://media.wizards.com/2019/images/daily/en_10jeFFKEc0.png)
+![Finale Cycle](https://i.ormos.uk/d3/fb/d3fb22eb262fbe737e082b79698e68cafc1cec75fda95246f9d1c3431bd47807.png)
 
 This mythic rare cycle was created in set design as a means to capture the grandiosity of the war. Each was designed as an XMM sorcery (M meaning whatever the color of the card was) that did a scalable effect that kicked into overdrive if you spent ten or more mana on X (and thus twelve or more on the whole spell). The idea behind this cycle was that each spell was useful at any point in the game, but got better the more mana you had.
 

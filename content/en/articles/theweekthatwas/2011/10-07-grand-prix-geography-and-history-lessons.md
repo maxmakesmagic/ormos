@@ -119,7 +119,7 @@ The most famous event in Austin's history is, of course, Brian Kibler [winning h
 
 **Standard** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_orlando.jpg) 
+![](https://i.ormos.uk/5d/7d/5d7d61a1e0529eb2f24eb9fa19b5be6245f7846b0af96c53fe0bc031a6da881d.jpg)
 
   
 
@@ -133,7 +133,7 @@ The Grand Prix circuit will wind down for a couple of weeks as we have the *Dark
 
  ***Innistrad / Dark Ascension* Sealed Deck with Booster Draft Day Two** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_kobe.jpg) 
+![](https://i.ormos.uk/87/7c/877cb90ef140f3cfd6d937070636decb483cdad17f9272f65069b3cd55e89c05.jpg)
 
   
 
@@ -155,7 +155,7 @@ So let's see... the Grand Prix Kobe champions roster is Itaru Ishida, Yuuta Taka
 
 **Modern** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_lincoln.jpg) 
+![](https://i.ormos.uk/60/0a/600a15c62778da7bcbd890e78c2aff8564cd98d7b4f876861593159da1e2e9ed.jpg)
 
   
 
@@ -165,7 +165,7 @@ I got nothing for Lincoln, as the Grand Prix circuit will be rolling through the
 
  ***Innistrad / Dark Ascension* Sealed with Booster Draft Day Two** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_madrid.jpg) 
+![](https://i.ormos.uk/19/f3/19f3b4d16e3b20779ada17e3c05e0a54ad5ad90b06e28abac5f2de90bb6a62bd.jpg)
 
   
 
@@ -189,7 +189,7 @@ Two Hall of Famers in Steve OMS and Kai Budde, and three lesser known names. Who
 
 **Standard** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_blatimore.jpg) 
+![](https://i.ormos.uk/15/0a/150a61fb056bb1965fce3ba9139b3985ebed39f1bbffcbea3817bf97709a2446.jpg)
 
   
 
@@ -199,7 +199,7 @@ You can expect multiple events taking place on the same date with the new expand
 
 **Standard** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_lille.jpg) 
+![](https://i.ormos.uk/d4/93/d493ae58f1bda6de606ad887795d66febf581fcee8b5d9496ad2d9f0e07ec92e.jpg)
 
   
 
@@ -209,7 +209,7 @@ The last time the Grand Prix circuit came to Lille the format was Legacy—about
 
  ***Innistrad / Dark Ascension* Sealed Deck with Booster Draft Day Two** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_seattle.jpg) 
+![](https://i.ormos.uk/9b/a3/9ba3a6dce7c64b003b0844ca3e5970dcbb9c72e72ef7afbe4b3bccff7ed2b092.jpg)
 
   
 
@@ -225,7 +225,7 @@ Seattle was the site of the World Championships for many years and also hosted a
 
 **Legacy** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_indy.jpg) 
+![](https://i.ormos.uk/49/d8/49d875a22db57280658b217ae4217c47edfc1ccc4d23f9da6514d118c3f1193f.jpg)
 
   
 
@@ -237,7 +237,7 @@ There have only been two Grand Prix in Indy, and you have to go back to 1998 for
 
  ***Innistrad / Dark Ascension* Sealed Deck with Booster Draft Day Two** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_nashville.jpg) 
+![](https://i.ormos.uk/48/8d/488d8de40f3f151ad8d1035c4dc98f2cda337a40bb820c0411f4b606210bac6e.jpg)
 
   
 
@@ -247,7 +247,7 @@ The one and only time there has been a GP in Nashville, the locals made the most
 
 **Standard** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_kuala.jpg) 
+![](https://i.ormos.uk/3a/21/3a21e65c7c53e32b85ef8047e06f7d62b6d0db3961d7739489925d93f573d7bd.jpg)
 
   
 
@@ -267,7 +267,7 @@ Ding Leong returned to the scene of the crime in 2010 and annihilated another Ma
 
  ***Innistrad / Dark Ascension* Sealed Deck with Booster Draft Day Two** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_mexico.jpg) 
+![](https://i.ormos.uk/e4/80/e480ad7d83bef245de7602bf2161e7736a75cfdf854f4522b2f817036cdeacd6.jpg)
 
   
 
@@ -277,7 +277,7 @@ It is another weekend with two Grand Prix on the same weekend with two different
 
  ***Innistrad / Dark Ascension* Sealed Deck with Booster Draft Day Two** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_melbourne.jpg) 
+![](https://i.ormos.uk/02/a9/02a9fae79676aa27f5873d42f3196a6cf179ffbd243bd44ae6198407b4536dd3.jpg)
 
   
 
@@ -297,7 +297,7 @@ James Zhang took the trophy in 2005 playing Extended. In 2009 Melbourne saw anot
 
 **Standard** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_saltLake.jpg) 
+![](https://i.ormos.uk/81/25/812525208bf1c005054b8b73d0f93e51516e6d1d34df2c6870f2931a15895147.jpg)
 
   
 
@@ -307,7 +307,7 @@ The second of three events taking place this weekend on three different continen
 
 **Modern** 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw163_turin.jpg) 
+![](https://i.ormos.uk/fb/ec/fbecc0fbbd097839046fd4fc6273ab005e87e9b6c97a9b20b3521dd0331adeef.jpg)
 
   
 
@@ -325,7 +325,7 @@ Under the new [Planeswalker Points](https://web.archive.org/web/20130906164406/h
 
 Last-chance Grand Prix Trials at GPs will be the only exception, and will be run at a 3x multiplier. 
 
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw163_pwPoints.jpg)](https://web.archive.org/web/20130906164406/http://www.wizards.com/Magic/PlaneswalkerPoints/Information) 
+[![](https://i.ormos.uk/d4/5e/d45e6f1651e0ecf846281e1dca88ece419edee7f6db457be47869247a088ab51.jpg)](https://web.archive.org/web/20130906164406/http://www.wizards.com/Magic/PlaneswalkerPoints/Information)
 
   
 

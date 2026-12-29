@@ -76,7 +76,7 @@ render_recovery: []
 
 Long ago and worlds away, a young Liliana Vess had slipped through the trees of a dark forest while a battle raged around her. The croaking of ravens and the screams of the dying had accompanied her into the woods, and the course of her life had altered. The streets of Ghirapur were about as different from the Caligo Forest of Dominaria as the Liliana of today was from that naive, hopeful, desperate girl.
 
-![Liliana, Heretical Healer](http://media.wizards.com/2017/images/daily/cardart_ORI_Liliana-Heretical-Healer.jpg)
+![Liliana, Heretical Healer](https://i.ormos.uk/cc/9a/cc9a94891708431db7f22314101547cc5bcf3ca3204ce7c04e7c33bee01fafb3.jpg)
 
 [Liliana, Heretical Healer](https://web.archive.org/web/20170126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Heretical+Healer) | Art by [Karla Ortiz](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Karla+Ortiz%22%5d)
 
@@ -92,7 +92,7 @@ Liliana had been working for the dragon then, turning Jace against Tezzeret in a
 
 She sighed, looking around at the chaos wrought by Ghirapur's angry renegades. Everything was already complicated enough, and she had plenty of unresolved issues. Tezzeret and Jace. Garruk and the Chain Veil. Bolas and her demonic pacts. The damned Raven Man. Even the events of the Caligo Forest had left certain questions unanswered. One tangled mess after another, each with its own loose ends. She paused and looked at the body of a hapless renegade, lying limp and broken in the wreckage of a small copter. She waved a hand in its direction, and a new zombie struggled to its feet.
 
-![Cemetery Recruitment](http://media.wizards.com/2017/images/daily/cardart_EMN_Cemetery-Recruitment.jpg)
+![Cemetery Recruitment](https://i.ormos.uk/ae/ff/aefff720de18c37c8f83e6c5ac8aeb10566c19d2cdd9ff51e70186b3d0ad8242.jpg)
 
 [Cemetery Recruitment](https://web.archive.org/web/20170126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Recruitment) | Art by [Kieran Yanner](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 
@@ -118,7 +118,7 @@ Fortunately Liliana didn't have much farther to go because her new friend drew a
 
 But she knew it couldn't last; sooner or later, some Consulate soldiers would decide that she and her zombie were a threat to their precious order and put themselves between her and the Aether Spire. So she covered the remaining distance as quickly as she could manage, until at last she reached a barricade across the street and a dozen or so Consulate soldiers blocking her way. An unnatural wind, no doubt stirred up by the swirling energy vortex above, drowned out the sound of the dwarf captain's challenge, but her meaning was clear: Stop. Turn back.
 
-![Bastion Enforcer](http://media.wizards.com/2017/images/daily/c4rd4r7_GeXNDII6EK.jpg)
+![Bastion Enforcer](https://i.ormos.uk/79/84/7984f12e5a2f8255d163b9cd8022540c78207410a4f960f09c276098988ff71d.jpg)
 
 [Bastion Enforcer](https://web.archive.org/web/20170126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bastion+Enforcer) | Art by [Matt Stewart](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Matt+Stewart%22%5d)
 
@@ -142,7 +142,7 @@ But she sighed, let her own hand fall to her side, and watched the sentry slump 
 
 And then she was inside. It was a vault of a room, dominated by the huge ring of Tezzeret's planar portal. More accurately, the portal was a ring within a ring, set within a vaguely ring-like structure made of whorls and glowing pipes and what looked like purely decorative filigree. Tezzeret stood just beneath the inner rings, his back to her, manipulating some piece of machinery. Beyond, a shattered glass wall left the room open to the gusting winds, with an orange sunset staining the sky.
 
-![Planar Bridge](http://media.wizards.com/2017/images/daily/c4rd4r7_FaWJdeOViq.jpg)
+![Planar Bridge](https://i.ormos.uk/5f/43/5f434f45788b2cf51498b3cfa36e72feb7763ce7216c241bdb475911abef41a7.jpg)
 
 [Planar Bridge](https://web.archive.org/web/20170126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Bridge) | Art by [Chase Stone](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chase+Stone%22%5d)
 
@@ -154,7 +154,7 @@ Only then did Tezzeret turn around, his flesh-and-bone hand finishing up some ki
 
 "Vess," he said. His voice echoed in the enormous room. "Did *he* send you? What, to check up on me?"
 
-![Art by Daarken](http://media.wizards.com/2017/images/daily/st0ry4r7_egr55XQ8VO.jpg)
+![Art by Daarken](https://i.ormos.uk/ae/8a/ae8a67a33a8a2c450fefca71c5c04db35eb16dc5a8cfb6af6879d89f67f2af96.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 
@@ -196,7 +196,7 @@ Blue light shimmered in the air between them, and her magic vanished into tiny a
 
 "It's too bad he didn't come with you." Tezzeret spread his arms wide, and two streams of metallic shards like the one that had torn into her zombie rose up behind him, snakelike. "We could have had quite a reunion."
 
-![Battle at the Bridge](http://media.wizards.com/2017/images/daily/c4rd4r7_dUNgbvmgDF.jpg)
+![Battle at the Bridge](https://i.ormos.uk/20/c4/20c4647f80b49417de03d8547f457313e444bdca751c6e61d707e01ea09b5723.jpg)
 
 [Battle at the Bridge](https://web.archive.org/web/20170126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+at+the+Bridge) | Art by [Chris Rallis](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 
@@ -212,7 +212,7 @@ Liliana's zombie was doing a pretty good job of dismantling the junk hulk, but s
 
 "I think he's *softened* you, Vess. The necromancer I knew four years ago would have marched in here at the head of a zombie army. And she might have lived to tell about it." Tezzeret pointed his real hand at a pile of construction materials, and something stirred to life.
 
-![Tezzeret's Touch](http://media.wizards.com/2017/images/daily/c4rd4r7_eh3lTAtMGR.jpg)
+![Tezzeret's Touch](https://i.ormos.uk/e3/87/e3872446db418633a24f488a3e5c7ff31f6a7901411d27616c7e43acad15f8ab.jpg)
 
 [Tezzeret's Touch](https://web.archive.org/web/20170126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%27s+Touch) | Art by [Chris Rallis](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 
@@ -254,7 +254,7 @@ She laughed. "You have grand plans to turn the tables on him? On Nicol Bolas? I'
 
 That was not a pleasant thought. She answered it with a barrage of necrotizing energy—enough to rot the flesh from his bones, drink his soul dry, and leave him a crumpled husk on the ground, if she had been able to get through his defenses. But another stream of metallic shards, like a swarm of bees, caught some blasts. His counterspells negated others, and one blast went wild when a thopter drove itself into her gut, knocking the wind out of her. Even so, Tezzeret was forced to his knees, choking and gasping, and what was left of the zombie managed to pin him to the floor.
 
-![Metallic Rebuke](http://media.wizards.com/2017/images/daily/c4rd4r7_850EOPvWT8.jpg)
+![Metallic Rebuke](https://i.ormos.uk/d1/c2/d1c243d67c946ebba85ae31f1ef3815cbeeaa91ffc754bfb40202bcb7c810f23.jpg)
 
 [Metallic Rebuke](https://web.archive.org/web/20170126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Rebuke) | Art by [Eric Deschamps](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eric+Deschamps%22%5d)
 
@@ -328,7 +328,7 @@ Chandra's fist was a birthing star, searing hot against Gideon's chest despite t
 
 She gave the slightest nod and the heat grew even more intense.
 
-![Art by Chris Rallis](http://media.wizards.com/2017/images/daily/st0ry4r7_uy7rCdnX3k.jpg)
+![Art by Chris Rallis](https://i.ormos.uk/ba/ad/baad71ab30dbb9d03e2ef76ba0b9ce51a4ca064b8a8f6f2aa28ed388ce33a89f.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 
@@ -388,7 +388,7 @@ In silence, the three Planeswalkers gazed around the wreckage for a long moment.
 
 "Where's Jace?" Liliana said at last. "We *really* need to talk."
 
-![Art by EEEE](http://media.wizards.com/2017/images/daily/c4rd4r7_FA0LOVg09f.jpg)
+![Art by EEEE](https://i.ormos.uk/a7/10/a710a580f5da04c32f4ed01d87297bac950744f1abdc0a546d71e0f276794f21.jpg)
 
 [Dark Intimations](https://web.archive.org/web/20170126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Intimations) | Art by [Chase Stone](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chase+Stone%22%5d)
 

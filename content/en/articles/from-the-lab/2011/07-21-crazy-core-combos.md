@@ -184,13 +184,13 @@ With such a wide palette to choose from today, I thought I'd start out by delive
 
 Now, though, **Magic** has gone through a sudden warp and emerged from the other side as a sleek (or sleeker) machine with the same game mechanics nestled within. In other words, a reboot. I certainly don't imply any heavy negative connotations here. Only light ones. Reboots are great when implemented effectively (example: *Casino Royale*). However, too much rotating of the formula can knock the rebooted subject off of its new hinges (in a bad way; example: *Quantum of Solace*). While the next Bond movie still exists only in the Infinite (and it better deliver, but no pressure), I'm happy to say that **Magic** has for the most part continued on a steady and fun course.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl152_spider.jpg) 
+![](https://i.ormos.uk/ef/0b/ef0b69bd95cca3ee408965c3ed08532de95af9d37e6de7cf36029d119fe4aef0.jpg)
 
   
 
 Of course, **Magic** has gone through many changes and evolutions. In many ways, it's never finished. Through all the core sets in the game's entire history, though, one card has outlasted the rest of the pack. I speak of course of Giant Spider, dubbed the "[Core Set Survivor](/en/articles/arcana/2011/05-25-core-set-survivor-magic-2012)." This simple green 2/4 with reach for four has been hyped up a ton by Wizards and has gone through the talk show gauntlet. It's a great underdog story (make that underspider story), rivaling even the Hoosiers. Giant Growth was the rival, the clearly favored opponent. Then... Arachnus Spinner suddenly exists! Spiders are needed! And Giant Spider buries the jump shot to win the showdown.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl152_survivorBattle.jpg) 
+![](https://i.ormos.uk/dc/a5/dca5f169f7e349221779a4b8f32fca055c32ae41b375648daa64902260464d27.jpg)
 
   
 
@@ -202,7 +202,7 @@ Whew, a long introduction. Still, I managed to reference core sets in general wi
 
 Seriously. Now that Lord of the Unreal exists, Illusions everywhere must be used. I almost demand it. This is a tribal lord that can give every creature you control hexproof! I can barely believe it. Of course, this amazing bonus goes only to Illusions, a sly wink if I've ever seen one. You see, Illusions commonly have the unfortunate drawback of fading into the æther whenever they are targeted. It's like they weren't even there!! Lord of the Unreal spices up any Illusion deck, and has some *Inception*-worthy flavor text to boot.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl152_lord.jpg) 
+![](https://i.ormos.uk/25/6e/256e863f7d14892e3d32d16be26bf6eb51017d752df83f7a7e0ba1986c07fbd9.jpg)
 
   
 
@@ -272,7 +272,7 @@ Three Adaptive Automatons round out the deck as back-up lords, and since I knew 
 
 Despite popular sentiment, people generally tend to invade the personal space of others. How do you think we got this far as a race? Hmm... I've already alienated half my readership with that joke. Let's go for the other half: Why the hell doesn't mine get invaded? There we go, I'm alone. Still.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl152_bubble.jpg) 
+![](https://i.ormos.uk/e7/79/e77986c21e39f3105f6151e008be9a596f8de1a32169f3239ac75d6045897a26.jpg)
 
   
 
@@ -341,7 +341,7 @@ Pretty straightforward, I suppose, if a red and white Goblin slash damage preven
 
 The three artifacts that make up the Empire's Toolkit (as I now apparently call it) come from a long line of cards that reference other cards by name. When you control all of them at once, something really special can happen! It's that kind of awe that (I think) the ***Magic** 2012* designers wanted to invoke in the core set, the set designed (in part) for the new player. Other triads of cards that achieve this, just because I like being a **Magic**al know-it-all (not really, I just have access to [Gatherer](https://web.archive.org/web/20110721000000/http://gatherer.wizards.com/Pages/Default.aspx). What? You do too!?), include the Urzatron, the Kaldra Equipment from *Mirrodin* Block, Sift Through Sands and the other two matching Arcane spells from Kamigawa (which lead into The Unspeakable), and the three Nightstalkers of *Mirage* Block (which can team up to find Spirit of the Night.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl152_3Cards1.jpg) 
+![](https://i.ormos.uk/97/02/970253b21b18514d221225631fd7f487c9763fa44b4f5d0d0043901d494a6e94.jpg)
 
   
 

@@ -63,7 +63,7 @@ render_recovery:
 
 Entering Day Two, and [looking across the Standard metagame](/en/events/2018/ptgrn/pro-tour-guilds-of-ravnica-metagame-breakdown-day-two), few decks outperformed the expected conversion rate. One deck that *did* was Selesnya Tokens, and it was firmly in the hands of Ari Lax.
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181109-374.jpg)  
+![](https://i.ormos.uk/02/6b/026b9ffba345f1b907a8a79d42b9e169e3166f8d6890a9f5656c708bff6f9922.jpg)\
 *Ari Lax (right) faces off against Yuuya Watanabe at Pro Tour *Guilds of Ravnica** 
 
 Battling Standard at Grand Prix New Jersey led Lax to one conclusion ahead of the Pro Tour: If you can't beat them, join them. Selesnya Tokens was the tech he arrived at.

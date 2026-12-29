@@ -63,7 +63,7 @@ A glance at the top tables at the start of Round 8 indicated that Naya Midrange 
 
 # The Player
 
-![](http://media.wizards.com/2016/events/gpman16/GPMan16_MagnusLantto.jpg)  
+![](https://i.ormos.uk/62/be/62beb522b0a6735cc5360f865248607bd8ed6c5d07acdd21c52643a0a4120762.jpg)\
 *Magnus Lantto*
 
 Magnus Lantto is a 25-year old professional *Magic* player from Malmö, Sweden. He is best known for winning last year's *Magic Online* Championship and is a member of team EUreka. He tends to take preparation for tournaments seriously and regularly chairs meetings for that team.

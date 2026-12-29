@@ -50,28 +50,28 @@ The *Battle for Zendikar* spoilers are in full spring, and *Magic’s* return to
 
 **Pascal Maynard**
 
-**![](http://media.wizards.com/2015/events/gpokc15/qq2_GP_OKC_MAYNARD.jpg)**  
+**![](https://i.ormos.uk/f7/5d/f75d20b32b31e31120d9e2c5081c018b4e59f40ee14f6891d68f615c0af4188b.jpg)**\
 *Pascal Maynard*
 
 “Ob Nixilis Reignited. Black lost [Thoughtseize](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) but Abzan it’s still going to be a strong choice, and Ob Nixilis is probably the best follow-up to [Siege Rhino](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).”
 
 **William “Huey” Jensen**
 
-**![](http://media.wizards.com/2015/events/gpokc15/qq2_GP_OKC_JENSEN.jpg)**  
+**![](https://i.ormos.uk/46/27/46279e2e6309e51bb2e29202c125d8d1fc182f1905bbb0b44111b4e6e67c7be5.jpg)**\
 *William “Huey” Jensen*
 
 “Gideon, Ally of Zendikar. I lost to [Xenagos, the Reveler](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) a lot with control decks. It’s nice to have a similar planeswalker who can also fit in control decks.
 
 **Corey Burkhart**
 
-**![](http://media.wizards.com/2015/events/gpokc15/qq2_GP_OKC_BURKHART.jpg)**  
+**![](https://i.ormos.uk/a7/ba/a7ba731682da79522f91f0c088cbcdd2aec767a632893c3f0301b17bd982da75.jpg)**\
 *Corey Burkhart*
 
 “From Beyond. [Awakening Zone](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone) was a good card that people liked, and this one is just as good. From a design standpoint, I actually really like Kiora, Master of the Depths. I think it’s one of the best-designed planeswalkers in a while; it’s exactly what blue and green want to be doing.”
 
 **Eric Centauri**
 
-**![](http://media.wizards.com/2015/events/gpokc15/qq2_GP_OKC_CENTAURI.jpg)**  
+**![](https://i.ormos.uk/6a/8a/6a8a80a632203a43c7c79b850cea5d6f47dbd07accb5c9f918d2057fbccfe7f8.jpg)**\
 *Eric Centauri*
 
 “It may not be the most exciting answer, but the full-art lands are gorgeous. It’s sweet that anyone can get them for their decks, and it’s really exciting to know you might be able to pull an Expedition.”

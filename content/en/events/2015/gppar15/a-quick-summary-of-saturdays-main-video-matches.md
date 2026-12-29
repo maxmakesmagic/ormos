@@ -54,32 +54,32 @@ render_recovery: []
 ---
 Most of Saturday's rounds were streamed live on Twitch. To give you a quick impression of the players, decks, and matches that we've seen throughout the day, here is a quick summary of all the main video matches. Be sure to check in to the stream ([www.twitch.tv/magic](http://www.twitch.tv/magic)) tomorrow for more!
 
-![](http://media.wizards.com/2015/events/gppar15/fm4.jpg)  
+![](https://i.ormos.uk/f7/06/f70605f335e8fe1f1b14b94f8ebe3f6b85facb6339590f64ab167ac440ff0c98.jpg)\
 *Round 4: Nicolas Vanderhallen (Sidisi Megamorph) vs. Marco Cammilluzzi (Abzan Control)*
 
 Belgian National champion Vanderhallen defeated Pro Tour *Dragons of Tarkir* Top 8 competitor Cammilluzzi 2-0. It wasn't close, as the Abzan deck couldn't beat the value [Deathmist Raptor](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) and [Den Protector](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) generated in the late game.
 
-![](http://media.wizards.com/2015/events/gppar15/fm5.jpg)  
+![](https://i.ormos.uk/8e/5d/8e5d095086e1100502da3fd82567dc2c5f3cf746537c6d7f762537752bebebbe.jpg)\
 *Round 5: Antonio Del Moral León (Abzan Control)* vs. *Javier Dominguez (Green/White Company)*
 
 Champion of Grand Prix Paris 2014 Dominguez triumphed over Pro Tour *Fate Reforged* champion Del Moral León 2-0. [Den Protector](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) looked to be everywhere this round.
 
-![](http://media.wizards.com/2015/events/gppar15/fm6.jpg)  
+![](https://i.ormos.uk/de/f6/def61958fa672789355c27cc805c6a6a8ea258e4e128fe748cb86d73145c0648.jpg)\
 *Round 6: Jérémy Dezani (Mardu Dragons) vs. Gonzague Allouchery (Abzan Control)*
 
 Dezani beat Allouchery 2-0 on the back of [Stormbreath Dragon](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) and [Thunderbreak Regent](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent). Allouchery's [Drown in Sorrow](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) and [Thoughtseize](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) were too awkward against a deck that attacked his life total so aggressively with haste creatures.
 
-![](http://media.wizards.com/2015/events/gppar15/fm7.jpg)  
+![](https://i.ormos.uk/06/66/0666400a076ac12b965e68376d2c9d18ad4f1d551949611087c755469c8ae51e.jpg)\
 *Round 7: Javier Dominguez (Green/White Company) vs. Ondřej Stráský (Esper Dragons)*
 
 This match between two players at 5-1 records was a slaughterfest, and it was over in, like, five minutes, with Dominguez winning 2-0 over Stráský. The highlight was when [Hidden Dragonslayer](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Dragonslayer) slayed [Dragonlord Ojutai](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai).
 
-![](http://media.wizards.com/2015/events/gppar15/fm8.jpg)  
+![](https://i.ormos.uk/85/b9/85b921759ad11769b4b4a2002721558d29f712dddef55a19252e10180cde8bc3.jpg)\
 *Round 8: Julien Nemeghaire (Mardu Dragons vs. Yohan Dudognon (Four-Color Company))*
 
 We got to see an absolute masterpiece of a deck here. [Mantis Rider](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), [Savage Knuckleblade](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade), and [Collected Company](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company)? Yes please! Dudognon used these cards to defeat Nemeghaire 2-0, advancing to 8-0 and leaving behind a flustered opponent.
 
-![](http://media.wizards.com/2015/events/gppar15/fm9.jpg)  
+![](https://i.ormos.uk/9d/f4/9df49773d1fde7cdb303c8e4616241a459d11d2bf8de224da5b112113fee1655.jpg)\
 *Round 9: Robin Dolar (Esper Dragons) vs. Yohan Dudognon (Four-Color Company)*
 
 After winning Round 8, Dudognon now faced Grand Prix Kraków finalist Robin Dolar in a battle of the undefeateds. Dolar took game one by stealing [Goblin Rabblemaster](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) with Ashiok, [Nightmare](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) Weaver. Dudognon then won game two by making the flavor-dubious but effective play of countering [Dragonlord Ojutai](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) with [Ojutai's Command](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%27s+Command). And then, out of all creatures in the four-colored [Collected Company](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) deck, it was a 1/1 Goblin token provided by [Goblin Rabblemaster](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) that saved Dudognon from [Foul-Tongue Invocation](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) and carried him toward the perfect 9-0!

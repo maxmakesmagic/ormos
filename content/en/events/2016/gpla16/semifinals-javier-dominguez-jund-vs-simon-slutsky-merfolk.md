@@ -60,7 +60,7 @@ For his opponent, Simon Slutsky, this Top 8 meant something else entirely. Haili
 
 Dominguez was Junding against Merfolk. Though it’s easy to say infinite removal should be a deck that needs to attack with small fish, it’s not that simple. Though Dominguez has pinpoint removal, it’s almost all one-for-one, so he’d have to pick his spots wisely, because it would only take one turn for the fish to wiggle their way to Dominguez’s heart—and then rip it to pieces.
 
-![](http://media.wizards.com/2016/events/gpla16/SF---Slutsky.jpg)
+![](https://i.ormos.uk/cd/c1/cdc1fb12da03671bb00a393e8a6c6fab195e9f08bce59463f57eaf71e8b9789e.jpg)
 
 **The Games**
 
@@ -76,7 +76,7 @@ On the next turn, Slutsky splayed the cards from his hand again, only this time 
 
 Dominguez was fighting hard to winnow his opponents’ resources before his life got to zero. He played fatalistically. Every reaction garnered a “What-else-could-I-do?” response. When his only creature, a [Scavenging Ooze](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) was killed, the “sure” hand motions became feverish.
 
-![](http://media.wizards.com/2016/events/gpla16/SF---Dominguez.jpg)
+![](https://i.ormos.uk/50/8e/508e583d53c162d74a4a865988004e2c3422fbd679ace7a0dbe0f6267183e76f.jpg)
 
 There were no cards in his hand and Dominguez was living off the top of his deck. But he just needed something, anything of substance. A [Lightning Bolt](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to two staved off death, but only for a couple extra turns.
 

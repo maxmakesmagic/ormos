@@ -97,9 +97,9 @@ You squint your eyes trying to make out what sort of cards these are, and the fi
 
 Perhaps you're a talented *Magic* player, or a total novice with nothing else to do on a rainy afternoon in a town where you're just passing through, but either way, if you're going to play, you're going to need the right cards. The tavern owner has everything you could need behind the bar, so here's some information to help you make your next move.
 
-![CLB Set Logo](https://media.wizards.com/2022/images/daily/en_KCZ0HSIi42_v3.png)
+![CLB Set Logo](https://i.ormos.uk/59/ea/59ead6ae1eb910ab8c4996e5a93ee05c90545a04f91fe0051ad51eaf5874dd28.png)
 
-![CLB Set Symbol](https://media.wizards.com/2022/images/daily/cbl_8OlZuUVD9K.png)
+![CLB Set Symbol](https://i.ormos.uk/0a/26/0a268836204179c96780168fa0a1ecce8aaf1c4c335db224792757a5a1a20163.png)
 
 [*Commander Legends: Battle for Baldur's Gate*](https://web.archive.org/web/20220517000000/https://magic.wizards.com/en/products/commander-legends-battle-baldurs-gate) arrives June 10, available at [your local game store](https://web.archive.org/web/20220517000000/https://locator.wizards.com/), online retailers such as [Amazon](https://gtly.to/22pN8lf4L), and beyond. This is what you'll discover.
 
@@ -107,7 +107,7 @@ Perhaps you're a talented *Magic* player, or a total novice with nothing else to
 
 If you want to get a head start on your opponent, your quickest path toward obtaining the cards needed to play a game of *Magic* with the stranger is a Prerelease Pack. The *Commander Legends: Battle for Baldur's Gate* Prerelease is a Draft event—everyone will draft their own Commander decks! Prerelease for *Commander Legends: Battle for Baldur's Gate* will take place on June 3, 2022, so sign up now to get your hands on these cards as early as possible.
 
-![CLB Prerelease Pack](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_prerelease_pack.png)
+![CLB Prerelease Pack](https://i.ormos.uk/8b/b5/8bb5dc63c4666111144aa6ffeef00f039f7a69252327ea28795fb55c7e81a102.png)
 
 Each Prerelease Pack contains:
 
@@ -121,7 +121,7 @@ Each Prerelease Pack contains:
 
 If you're familiar with card games already (we see you rogues!), you can obtain a display box of 24 Draft Boosters. These boosters, which are also available as single boosters, are optimized both for drafting and playing Commander.
 
-![CLB Draft Booster Display](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_draft_display.png)
+![CLB Draft Booster Display](https://i.ormos.uk/2b/36/2b367e8627abfc4c844feb8277ab620d017e4adf65e811e30994dd41cdd26a84.png)
 
 Every *Commander Legends: Battle for Baldur's Gate* Draft Booster contains at least one legendary creature or planeswalker and at least one legendary Background card. Each Booster contains a total of 20 cards:
 
@@ -133,7 +133,7 @@ Every *Commander Legends: Battle for Baldur's Gate* Draft Booster contains at le
 *   1 Traditional foil card of any rarity
 *   1 Token, ad card, or dungeon card
 
-![Draft Booster collation graphic](https://media.wizards.com/2022/images/daily/en_nyry237ere.jpg)
+![Draft Booster collation graphic](https://i.ormos.uk/3f/9e/3f9e27e185c1ea5e495757162c94899cc2e407625e61bfe90176a46b2f6b7e99.jpg)
 
 When you're drafting *Commander Legends: Battle for Baldur's Gate*, you'll take two cards at a time and build a Commander deck containing a minimum of 60 cards. You can add Faceless One to use as your Commander if you can't find a Commander that fits the color you drafted. And, because you're drafting your deck, you don't have to obey the Singleton rule!
 
@@ -145,7 +145,7 @@ If you purchase a display, you may be eligible for this special foil Buy-a-Box p
 
 Just like selecting the perfect set of dice to roll for your character, crafting a deck to be uniquely you can make all the difference. Set Boosters give you more options to build the deck you want.
 
-![CLB Set Booster Display](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_set_display.png)
+![CLB Set Booster Display](https://i.ormos.uk/0f/55/0f55edac26be9ef8e0b886ee49481dfc97335b277281cf6570c7b1cabd471b02.png)
 
 *Commander Legends: Battle for Baldur's Gate* Set Boosters contain more loot than a normal Set Booster. Each Set Booster contains fifteen cards, with plenty of opportunities for opening multiple rares and mythic rares, including multiple legends:
 
@@ -162,7 +162,7 @@ Just like selecting the perfect set of dice to roll for your character, crafting
 *   1 Art card or foil-stamped art card
 *   1 Token, ad card, helper card, or a card from *The List*
 
-![Set Booster collation graphic](https://media.wizards.com/2022/images/daily/en_2duw27dbYw.jpg)
+![Set Booster collation graphic](https://i.ormos.uk/bb/eb/bbebd567cffa991fca4fbb79686071c5dcc58a312754c10c077105c1d4f63bdf.jpg)
 
 Set Boosters are available individually and in displays of 18 boosters. If you purchase a display, you may be eligible for this special foil Buy-a-Box promo—ask your local store!
 
@@ -174,7 +174,7 @@ Set Boosters are available individually and in displays of 18 boosters. If you p
 
 Imagine that you've just fought your way through a particularly difficult dungeon. As the last enemy falls, a passage appears where the illusion of a wall once stood. Stepping through the door, you find a room filled with gold, jewels, and treasure chests bursting with magically enchanted weapons and armor. Collector Boosters are kind of like that—but with the shiniest, coolest *Magic* cards.
 
-![CLB Collector Booster Display](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_collector_display.png)
+![CLB Collector Booster Display](https://i.ormos.uk/34/3b/343b473d2bb2e66c207f02bf4991de73bd327c59d9a5390ee646edb045a487e9.png)
 
 Collector Boosters are the best place to get rare and mythic rare Booster Fun cards. *Commander Legends: Battle for Baldur's Gate* Collector Boosters contain a total of six rares and mythic rares:
 
@@ -192,15 +192,15 @@ Collector Boosters are the best place to get rare and mythic rare Booster Fun ca
 *   3 Traditional foil commons
 *   1 Traditional foil double-sided token
 
-![Collector Booster collation graphic](https://media.wizards.com/2022/images/daily/en_28dfbhWYte.jpg)
+![Collector Booster collation graphic](https://i.ormos.uk/76/6f/766f5bd68d7dad8431c5f2bedce145ecb97fa4c88cf77990e885aa1edc3475b7.jpg)
 
 # Commander Decks
 
 No Commander deck? No problem! *Commander Legends: Battle for Baldur's Gate* features four Commander Decks to choose from. Each Commander Deck includes a legendary face Commander as well as an alternate legend plus a Background to use as Commanders. In total, each deck contains ten new-to-*Magic* cards.
 
-![CLB Commander Deck 1](https://media.wizards.com/2022/images/daily/en_01_7nweywebte.png)![CLB Commander Deck 2](https://media.wizards.com/2022/images/daily/en_02_7nweywebte.png)
+![CLB Commander Deck 1](https://i.ormos.uk/c2/94/c294b2c0bc355669ae4c569ab62f85408d6702624748b429521d8f5402947d71.png)![CLB Commander Deck 2](https://i.ormos.uk/14/fa/14fa89e39e2839f84fa19e3233c4b330535a4e1d89148711921ea116890137f0.png)
 
-![CLB Commander Deck 3](https://media.wizards.com/2022/images/daily/en_03_7nweywebte.png)![CLB Commander Deck 4](https://media.wizards.com/2022/images/daily/en_04_7nweywebte.png)
+![CLB Commander Deck 3](https://i.ormos.uk/8c/72/8c7238a74281a3e1339d162f61016f84885740e081bd26a697f36049a1ff443a.png)![CLB Commander Deck 4](https://i.ormos.uk/36/23/3623b6e3f5c58f1928c7bd3810dd6f76a51d681748964ed30b5a97114a3ee698.png)
 
 Each *Commander Legends: Battle for Baldur's Gate* Commander Deck also contains a Collector Booster Sample Pack. Each Sample Pack contains two cards:
 
@@ -213,7 +213,7 @@ Your Collector Booster Sample Pack might contain a special version of one of the
 
 Some things are universal, like how useful casting Lightning Bolt can be at just the right moment. Or like the tingle of fear a Mind Flayer can send up and then back down your spine with one look at its face. Oh, the joy of coming across a particularly useful magical artifact during a game. The shock when a Dragon appears on the battlefield out of nowhere. The importance of accessorizing your gameplay!
 
-![CLB Bundle](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_bundle.png)
+![CLB Bundle](https://i.ormos.uk/d3/5d/d35da52e06c211c2eaa3451d55025bd9a684d53086fe645a9a2d3d1370f322b7.png)
 
 A Bundle is the perfect gift for a current *Magic* player or someone who is just starting their *Magic* journey. Each Bundle contains eight Set Boosters and a great box to store your cards in, plus more loot:
 

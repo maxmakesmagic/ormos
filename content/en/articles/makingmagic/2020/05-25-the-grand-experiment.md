@@ -88,7 +88,7 @@ Only by testing things can we get the data we need to guide us into the future. 
 
 When you boil everything down to its core, *Magic* design is about making a fun game for all its players. The biggest challenge is that the players want and need different things, and every premier set must deliver something for everyone. The focus on complexity as I mentioned above is about finding the right middle ground where the game is simple enough for new players to learn the gameplay and complex enough for ample exploration by the experienced players. Make the floor too high, and the game becomes too challenging to learn. Make the ceiling too low, and the game becomes too boring for the experienced players.
 
-![](https://media.wizards.com/2020/images/daily/Drannith-Magistrate_CardArt.jpg)
+![](https://i.ormos.uk/13/84/13843bbef8674d88cc08d9bc8e063d70a1a85d1578b577a115841b8430cab889.jpg)
 
 [Drannith Magistrate](https://web.archive.org/web/20200525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drannith+Magistrate) | Art by: [Kieran Yanner](https://web.archive.org/web/20200525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -116,7 +116,7 @@ There are many takeaways, but here's the most important one to this topic. Playe
 
 I bring these two changes up because it's made us re-evaluate where exactly the floor has to be, and more important to today's conversation, where the ceiling could be.
 
-![](https://media.wizards.com/2020/images/daily/Survivors-Bond_CardArt.jpg)
+![](https://i.ormos.uk/b6/54/b654afc84b29896cf1d803d7dacd01b2e84501e253350d0ec2c056a837a6c025.jpg)
 
 [Survivors' Bond](https://web.archive.org/web/20200525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survivors%27+Bond) | Art by: [Randy Vargas](https://web.archive.org/web/20200525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Randy%20Vargas%22%5D)
 
@@ -136,7 +136,7 @@ But as I mulled over all the information I shared about above, I realized that m
 
 I do want to get into one related issue before moving on. When looking at complexity, we make a firm division between what I'll call practical rules issues and theoretical rules issues. The former are things that should actually come up in expected gameplay in relevant formats. The latter are combinations of cards that we need to have rules answers to but aren't something that should normally happen all that often. For example, it's important for most players to understand how mutate interacts with cards in *Ikoria* as you might have that interaction happen in Limited. It's less important for most players to understand how mutate interacts with morph. I'm not saying the information shouldn't be made available, but when we worry about complexity, we're much more focused on practical rules issues than theoretical ones. *Magic* has over 20,000 cards. Most new things are bound to act weirdly with something from *Magic*'s past. That's not a reason not to make new, interesting cards and mechanics.
 
-![](https://media.wizards.com/2020/images/daily/Lurrus-Dream-Den_cardart.jpg)
+![](https://i.ormos.uk/2f/d3/2fd3a918a2a9e769bfc1e8b75c739fdfefae90703f0f49df9fbe216659d659ad.jpg)
 
 [Lurrus of the Dream-Den](https://web.archive.org/web/20200525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurrus+of+the+Dream-Den) | Art by: [Slawomir Maniak](https://web.archive.org/web/20200525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Slawomir%20Maniak%22%5D)
 
@@ -160,7 +160,7 @@ Usually, the issue with multiple factors is if the interaction between them comp
 
 Players are more invested in figuring things out when they organically make sense to the set. Keyword counters and companion were both good fits for a monster plane.
 
-![](https://media.wizards.com/2020/images/daily/Luminous-Broodmoth_CardArt.jpg)
+![](https://i.ormos.uk/14/8e/148e2f212dc6d715a61f3c59e48e8261d0de9ec269e7972c32db2f7da7102669.jpg)
 
 [Luminous Broodmoth](https://web.archive.org/web/20200525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminous+Broodmoth) | Art by: [Lie Setiawan](https://web.archive.org/web/20200525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 

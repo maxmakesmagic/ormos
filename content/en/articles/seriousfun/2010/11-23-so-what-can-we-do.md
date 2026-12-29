@@ -89,7 +89,7 @@ The Most Critical Skill in Creating Fun is Flexibility
 
 No ifs, ands, or buts. You *have* to be willing to try something new. I don't like using words like "must" and "have" but in this case it's called for: changing what you do is an impetus for entertainment and, quite often, the only path to discovering something entirely refreshing.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf118_dragonclaw.jpg)  
+![](https://i.ormos.uk/c0/2b/c02b88c0410d5dcd673b01c3650e71cee217327a950c145270fbf9471a949a00.jpg)
 
 We all have favorites and habits. It's a powerful thing in our human experience. I prefer cold pizza, Chinese takeout, and cheese paired with every meal. In the wider world, however, you are faced with far more choices than just what you know is safe. Thanks to the real life magic of "Hey. Try *this*." I've discovered Indian, Peruvian, Salvadoran, Korean, and Japanese cuisine (among others). Some of it I truly enjoyed and will go out of my way to get again.
 
@@ -177,7 +177,7 @@ You have just cast a ton of mana-making spells, like [Rite of Flame](https://web
 
 If that sounds exciting, *great*! However, I can guarantee that some of the other players in your game will not take kindly to a bevy of Dragons slipping into play so easily. In fact, seeing four, five, six, *or more* Dragons drop down like that will be terrifying.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf118_dragonstorm.jpg)  
+![](https://i.ormos.uk/29/ea/29ea405632ed4311e7b80b1c1de19a4773f78647012d068bcae822c8fe3f301a.jpg)
 
 And if you're dropping Dragons thusly you're probably more than aware of how you can use them to win games.
 

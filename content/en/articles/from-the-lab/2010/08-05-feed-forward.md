@@ -131,7 +131,7 @@ render_recovery:
 ---
 Hello and welcome to the Lab once again. As you know, it's Feedback Week here under the big top, and I for one am excited. Not only am I stoked to share some crazy ideas from my readers, I want to take some time to share my thoughts on feedback as it pertains to the column.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_pinball2.jpg) 
+![](https://i.ormos.uk/e3/5f/e35f80446d3d84c840ff81a0b19647c45b5c52043a17b8129373f4fa92a4b047.jpg)
 
   
 
@@ -151,7 +151,7 @@ A regular emailer, Travis Froggatt, had a kooky take on my contest poll. (See [l
 > 
 > 01100001=97, so, for this example, you could only use cards whose collector # is 97 & whose name started with a lowercase a. Hmm. Better example: capital W is 01010111, which numerically translates as 1+2+4+16+64=87; so, so long as it starts with "W" & has a collector # of 87, you're good.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_equation.jpg) 
+![](https://i.ormos.uk/a8/80/a88076885a274c60f4ad03ad77712b9f9f20d9eaf6d70e3ce409691a26fec654.jpg)
 
   
 
@@ -165,7 +165,7 @@ Reader Eric Chase liked my [remedied](/en/articles/from-the-lab/2010/07-29-midsu
 > 
 > Instead of a planeswalker following a player during each mind swap, they remain on the battlefield under the same "physical player's" control, but their abilities cannot be activated (Pithing Needle style) because they know something's up with the guy or girl who summoned them. When the player that summoned them returns to their "body," their abilities can be used again.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_lilianasCaress.jpg) 
+![](https://i.ormos.uk/ea/89/ea89ce33f343acfe0d234367b96c389f5d64f2b43f6a4f68197b84528c9fa275.jpg)
 
   
 
@@ -179,7 +179,7 @@ Also, I love the line in Eric's email: "I like to imagine that the Mind Swap doe
 
 I got a mixed bag of feedback in regards to my '[**Magic** World Cup](/en/articles/from-the-lab/2010/07-08-magic-world-cup)' article, in which I succumbed to a strong case of soccer fever and mixed two of my favorite games. Of these, my favorite one came from Frank de Azevedo, who clearly stands close to me in the intersecting parts of the Soccer and **Magic** Venn Diagram.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_vennDiagram2.jpg) 
+![](https://i.ormos.uk/f6/68/f668ed6bb5cfde821912e434226407e22fe90c7d291617a3923d7245f9a10c1c.jpg)
 
   
 
@@ -190,7 +190,7 @@ I got a mixed bag of feedback in regards to my '[**Magic** World Cup](/en/articl
 > 
 > Besides, you could use different formations you know, like 3-5-2, 4-2-3-1 or 4-3-3...
 > 
-> ![](http://media.wizards.com/images/magic/daily/ftl/ftl102_judge.jpg)
+> ![](https://i.ormos.uk/e0/b8/e0b8f575f68a7985f09aa69f2b66e4bc82dd9cc76d2bed3f488e2147b9ffffd4.jpg)
 > 
 > Yeah, I know that this doesn't have anything to do with the article, but I love football (soccer), and I have nothing better to do."
 
@@ -264,13 +264,13 @@ Douglas McManis was a fan of my [Planeswalker Contest](/en/articles/from-the-lab
 
   
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_nissa2.jpg) 
+![](https://i.ormos.uk/e4/80/e480f5b2514fe844fb498d2f483df68f16754100bc731ae0287bf956dcba4020.jpg)
 
   
 
 > "Nissa Revane hated her time in Mirrodin, curse her need to EXPLORE. She was captive and cold in this land of metal and death. OVERRUN with a longing to feel NATURE'S SPIRAL again, she lay on the cold cell floor she couldn't help but remember her beloved Zendikar and the other planes she visited. She swore she could hear the JORAGA WARCALLER's jubilation as the annual ELVISH PROMENADE began. She missed the ELVISH ARCHDRUIDs and even the jesting TAUNTING ELFs she knew would antagonize the IMMACULATE MAGISTRATE and her trusted IMPERIOUS PERFECTs. But she couldn't dwell on her distant loyalties. She swore a VENDETTA against her captors that day, and she vowed to return to this lifeless plane with those who've proved their worth. From the shabby WIREWOOD LODGE to the unsettling GILT-LEAF PALACE and the reliable LLANOWAR ELVES, there would be a GROUNDSWELL of NISSA'S CHOSEN who would bring the MIGHT OF THE MASSES down upon her captors.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_nissaAndChoosen.jpg) 
+![](https://i.ormos.uk/2e/82/2e829a3489f1c511cda5e507e61cbb3e042efe4f025fe2a38470afb36a6bad86.jpg)
 
   
 
@@ -286,7 +286,7 @@ Douglas McManis was a fan of my [Planeswalker Contest](/en/articles/from-the-lab
 > 
 > Now for the flavor, I tried to keep the cards to planes that Nissa has visited. So Zendikar, Lorwyn and Ravnica are all present but NOTHING from Mirrodin because Nissa was disgusted by her visit there. She also famously studied with the Gilt-Leaf to develop her usage of black mana in secret. I kept the use of this black magic to kill spells that 1. wouldn't affect kill elves because of Nissa's deep loyalty to her people, and 2. those that would give life while taking it, a classic elf move. I also used all the green cards I could find with Nissa Flavor Text (Rampaging Baloths, Groundswell, Nissa's Chosen, Tanglesap).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_flavor.jpg) 
+![](https://i.ormos.uk/b5/03/b503a931775e78111973bb05f958418662645a03795feb020e4d1a6a423973f3.jpg)
 
   
 
@@ -345,25 +345,25 @@ Alright, here's a blue and green combo deck that is one of the best ways I've se
 
   
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_ascensionWithCounters2.jpg) 
+![](https://i.ormos.uk/6e/08/6e08ad42ebff3c0793046b9b6b6ffd419f2edce1ee5c0c08ed9799c8b2c21cc0.jpg)
 
   
 
 The deck is simple. Once you power up your Archmage Ascension and gain super-tutoring power, you can bounce Manamorphoses all day long. Two mana into two mana, and the card draw into the other Manamorphose. But how to keep them all from settling in the graveyard? Wheel of Sun and Moon comes to the rescue. Generate an arbitrarily large storm count, then tutor up a Grapeshot and hit 'em big.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_manaWheel.jpg) 
+![](https://i.ormos.uk/6d/af/6daf6fe8f023290b4bb99e3b25d15c2e5c9e09a48bdfccc20a13f2263053d74e.jpg)
 
   
 
 Of course, the hard part is simply questing for the Ascension's full power. Gilder Bairn definitely helps, and gets tapped down by the potentially busted Shared Discovery. With Plant tokens and quick creatures, you should hit four at the perfect time. Cantrips are galore as well, and don't forget about the eight Looters. Well, technically four Looters and four Scholars, but who's counting?
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_gilderShared.jpg) 
+![](https://i.ormos.uk/ee/d6/eed6461f7c504dc28ef8f7d7cd4463fe410b0f542d2a7be5a06dcfe45fd4d8b9.jpg)
 
   
 
 Finally, we have Brian Stroud coming up big with infinite mana in Standard. "There has to be a spell in Standard that can untap permanents to copy with Echo Mage ... maybe with a Reality Spasm to untap more than two permanents at once, I can generate an arbitrarily large amount."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl102_echoReality.jpg) 
+![](https://i.ormos.uk/7d/ba/7dba54fd5192da1fe01eaf0ef6bd04235a3ce2ac00a2b298661b7edaf729c05f.jpg)
 
   
 

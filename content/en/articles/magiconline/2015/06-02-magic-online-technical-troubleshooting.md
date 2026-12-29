@@ -99,7 +99,7 @@ It is important that you follow these steps in order (including restarting your 
 3.  Click “OK”  
 4.  This will pull up a list of installed programs. Scroll down to the “M”s and you should see one or more programs that start with “*Magic the Gathering Online*." It should look similar to this:
 
-    ![](http://media.wizards.com/2015/mtgo/Resources_Technical_Troubleshooting_img1.jpg)
+    ![](https://i.ormos.uk/64/9f/649f11634ee545683ac5155508b781ea6f7164dbc8aa6ab94368c14bcd25ff86.jpg)
 
 5.  Right click the “*Magic the Gathering Online*” version and then select “Uninstall/Change” and follow the prompts.  
 6.  Repeat this process until all of the *Magic Online* programs have been uninstalled.

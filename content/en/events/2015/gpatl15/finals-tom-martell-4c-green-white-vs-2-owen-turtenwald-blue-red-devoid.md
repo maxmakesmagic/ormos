@@ -66,7 +66,7 @@ Owen Turtenwald’s deck, in the other corner, was a sleek-looking blue-red mach
 
 On paper, Turtenwald’s deck looks stronger, but you have to take into account Martell’s called shot. That’s gotta count for something, right?
 
-![](http://media.wizards.com/2015/events/gpatl15/Finals-BIG---Martell.jpg)
+![](https://i.ormos.uk/a6/72/a67248d0135e8d199316cb7a2ae79a63ede5f0ebb2e6de7af8b3953d69f290ad.jpg)
 
 **The Games**
 
@@ -92,7 +92,7 @@ Though he got Turtenwald to 8, a fresh [Ruin Processor](https://web.archive.org/
 
 The best hope for Martell was that Turtenwald was drawing land after land. Even though that would add to the ping count of Hellkite, it would be better than more significant spells. And as the game wore on, it looked like that hope was becoming a reality. Tom’s board was shrinking, but Turtenwald wasn’t sealing the deal.
 
-![](http://media.wizards.com/2015/events/gpatl15/F-BIG---Owen.jpg)
+![](https://i.ormos.uk/24/65/2465a41f68ae9745181262aa49f0f6d3456ab1d93e0bc9d676bafcc118ff45e6.jpg)
 
 Then, Martell went for it. He cast an awakened [Boiling Earth](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boiling+Earth), adding counters to his already-awakened land making it an 8/8. He attacked with that, two Eldrazi Scion, an [Eyeless Watcher](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeless+Watcher), and a Beastcaller Savant—all his creatures. Now Tom had something that could take on the [Ruin Processor](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruin+Processor), and that made all the difference.
 

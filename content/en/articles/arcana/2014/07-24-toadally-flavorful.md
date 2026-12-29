@@ -73,7 +73,7 @@ First is the obvious:
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Turn%20to%20Frog)](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn%20to%20Frog)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_turntofrog.jpg)
+![](https://i.ormos.uk/20/20/2020f05ee5b3abc0187a5315f8f70835caa02d8af20ba237554819c925f56d54.jpg)
 
 [Turn to Frog](https://web.archive.org/web/20140724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Frog) | Art by [Warren Mahy](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Warren%20Mahy%22%5D)
 
@@ -83,7 +83,7 @@ Then we have [Turn to Frog](https://web.archive.org/web/20140724000000/https://g
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polymorphist%27s%20Jest)](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorphist%27s%20Jest)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_polymorphistsjest.jpg)
+![](https://i.ormos.uk/fb/5c/fb5c101fa51b3066d22280eef2d6690ab262501ab73c38fac138a5d7bde42e5f.jpg)
 
 [Polymorphist's Jest](https://web.archive.org/web/20140724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorphist%27s+Jest) | Art by [Craig J Spearing](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Craig%20J%20Spearing%22%5D)
 
@@ -93,7 +93,7 @@ And lastly, unless I missed one—tweet at me if I missed one!—although techni
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Witch%27s%20Familiar)](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witch%27s%20Familiar)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_witchsfamiliar.jpg)
+![](https://i.ormos.uk/39/e9/39e9096e2cc7d03cbb764edda52b7f2625cda01a87891c1562b8e5aa5389436d.jpg)
 
 [Witch's Familiar](https://web.archive.org/web/20140724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witch%27s+Familiar) | Art by [Jack Wang](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jack%20Wang%22%5D)
 

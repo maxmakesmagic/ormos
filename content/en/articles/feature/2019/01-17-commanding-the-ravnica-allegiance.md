@@ -239,7 +239,7 @@ Losing focus and setting up too many experiments has been many a scientist's dow
 
 *Ravnica Allegiance* is packed with ways to start up Commander for any of these five guilds (Get a refresher on [getting started with the format](/en/articles/feature/2016/10-28-an-introduction-to-commander) if you need it first!), but it's just the start. *Guilds of Ravnica* won't add multicolor options for your new guilds, but tools like [Conclave Tribunal](https://web.archive.org/web/20190117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Tribunal) and [Vivid Revival](https://web.archive.org/web/20190117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Revival) still work wonders all the same.
 
-![](https://media.wizards.com/2019/images/daily/Dwtepgup5f.png)
+![](https://i.ormos.uk/e0/3e/e03ee947455f03f51f52ba4a305f23a78287e1d8484f75a6d6de7aa0e99ea6d6.png)
 
 [New guild kits](/en/articles/feature/2019/01-15-ravnica-allegiance-guild-kits) specifically for the five "new" guilds hit stores in a few more weeks, just in time to add another wave of classic commanders and powerful cards to use.
 

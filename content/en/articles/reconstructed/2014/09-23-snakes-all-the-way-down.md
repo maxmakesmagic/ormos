@@ -71,7 +71,7 @@ In the history of *Magic*, some of the most powerful decks of all time have been
 
 The moral of the story: Whenever a new graveyard-focused strategy rolls into town, you'd best pay attention.
 
-![](http://media.wizards.com/2014/images/daily/cardart_becomeimmense.jpg)
+![](https://i.ormos.uk/2a/d7/2ad75bbecadab6daef4c18bca4a0a01a75edee495f7513c7eb44d132f74e9726.jpg)
 
 [Become Immense](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) | Art by [Jaime Jones](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jaime%20Jones%22])
 

@@ -78,7 +78,7 @@ render_recovery: []
 ---
 Save the date! The pleasure of your company is requested to the most lavish vampire wedding in ages. And because this is 2021, of course this celebration is going digital!
 
-![Sorin battles Olivia](https://media.wizards.com/2021/images/daily/s8qylrrval4e.jpg)
+![Sorin battles Olivia](https://i.ormos.uk/d2/cc/d2cc910119b916c029f00744ef9e8b8efd6d1f397c2022971bf2cdaa0aae402d.jpg)
 
 The ceremony begins on November 11, and we made sure there are plenty of things for you to sink your teeth into. Without further "I do's," here's an overview of how we'll be commemorating this sanguine celebration on *MTG Arena*.
 
@@ -88,21 +88,21 @@ In addition to the return of daybound, nightbound, and disturb from *Innistrad: 
 
 ## Training
 
-![Training](https://media.wizards.com/2021/images/daily/ng42e8yjwjzg.jpg)
+![Training](https://i.ormos.uk/17/cb/17cb3728fdabff9e0156775218a860c2d034445bce468bd4d2cc376315edffdb.jpg)
 
 With the vampires of Innistrad ready to party, those of us with warm blood flowing through our veins may want to reconsider skipping leg day. Better yet, bring a friend! Cards with the new training ability make creatures stronger when attacking. Whenever a creature with training attacks alongside a creature of greater power, put a +1/+1 counter on the creature with training.
 
-![Training mechanic in action in MTG Arena](https://media.wizards.com/2021/images/daily/zfnrj23jkgrj.jpg)
+![Training mechanic in action in MTG Arena](https://i.ormos.uk/41/23/41236b6d6418c8d6780221867f6b9cdc004683cc1d4ec53359fbdb0da5e47239.jpg)
 
 Be sure to mark "plus one" on your reservation!
 
 ## Cleave
 
-![Cleave](https://media.wizards.com/2021/images/daily/r7ha7mgczet2.jpg)
+![Cleave](https://i.ormos.uk/6a/7d/6a7dae2f1190501d512c859fc9cc1dbb3c0c0bd18fb27c4ca0013acd71e2f631.jpg)
 
 Ah, words. You either love them or cleave them. Literally, in this case. This new keyword ability cleave allows you to pay an alternate cost when casting a card, and in exchange, you get to rid the rules text of certain words and phrases contained within square brackets that may stand in the way of your fun, like "\[At the beginning of that turn's end step, you lose the game\]." Talk about a killjoy.
 
-![Cleave in action with the card Dig Up](https://media.wizards.com/2021/images/daily/dpjjm5229yqf.jpg)
+![Cleave in action with the card Dig Up](https://i.ormos.uk/7b/76/7b7665983826665e242f2d3566fd16f0806b114cf3ec7b677e3728c7f22c7e72.jpg)
 
 When playing on *MTG Arena*, the game will automatically take care of certain editorial duties when using this ability—if you cast a card for its cleave cost, the words will automatically be removed.
 
@@ -114,11 +114,11 @@ Well, we all knew this event was going to be a bloody good time! And here's the 
 
 ## Exploit
 
-![Exploit](https://media.wizards.com/2021/images/daily/2uph8mpngdd7.jpg)
+![Exploit](https://i.ormos.uk/27/a0/27a0edeb4a3fef387ec4002261054363c666210c4635dcc106fca7ed929505cc.jpg)
 
 While exploit is not a new mechanic per se, it is new to *MTG Arena*, so we figured we should give a quick overview of this triggered ability. When a creature with exploit enters the battlefield, you may sacrifice a creature. What happens next depends on the card.
 
-![Exploit in action with the card Rot-Tide Gargantua](https://media.wizards.com/2021/images/daily/vrz44bjrz9ub.jpg)
+![Exploit in action with the card Rot-Tide Gargantua](https://i.ormos.uk/24/6c/246c460277656e912a948f0cc4fc11325d8e7f2a2ee2f9b3d3f82a9e41d2c0e6.jpg)
 
 As you can see here, if you choose exploit when Rot-Tide Gargantua enters the battlefield, each opponent must also sacrifice a creature.
 
@@ -137,7 +137,7 @@ Speaking of drafts, we do want to call out that when participating in *Innistrad
 
 # Announcing the Arena Open – Draft Edition
 
-![Arena Open Draft](https://media.wizards.com/2021/images/daily/2w8yjxm8tjsg.jpg)
+![Arena Open Draft](https://i.ormos.uk/23/08/2308965e198ed04725fba9d007533b861b8b946a40d46892ec14604dc94d8b4e.jpg)
 
 First things first, you know the drill:
 
@@ -152,7 +152,7 @@ Our full announcement article will go over everything in depth soon, but for tho
 
 # *Jump In!* to *Innistrad: Crimson Vow*
 
-![Jump In! event image](https://media.wizards.com/2021/images/daily/f9v4xyfjc2ua.jpg)
+![Jump In! event image](https://i.ormos.uk/5f/a4/5fa4e64c01449e57860259f17603b2e0ae43d401605cd31f8a8f754ab8c7d8fa.jpg)
 
 Who leaves a wedding before the ceremony has even begun? Not *Jump In!*, that's for sure! This event continues to be popular with our players, so Olivia was generous enough to extend an invitation to allow this format to partake in the festivities—assuming we paid the proper blood tithe of course. And by blood tithe, we mean ten new *Innistrad: Crimson Vow*-themed packets. This is all a fancy way of saying we're extending and updating the *Jump In!* event with the release of *Innistrad: Crimson Vow*, and we'll periodically check in to ensure this format hasn't overstayed its welcome.
 
@@ -162,7 +162,7 @@ Just as the sun has set on *Innistrad: Midnight Hunt*, we have decided it's time
 
 We will continue to support Midweek *Magic* for the foreseeable future and have instead revamped the rewards to extend to three wins, including a cosmetic reward in addition to the rare individual card rewards players have been receiving in-game. So, while Innistrad gives us plenty to fear, removing Midweek *Magic* as our no-entry weekly event is not on the menu.
 
-![Midweek Magic](https://media.wizards.com/2021/images/daily/3sskpbm3hw9x.jpg)
+![Midweek Magic](https://i.ormos.uk/96/e8/96e8288bcecbb74058e7ed1eef7b3a7d70dcae3561a82674c2158741d7273c66.jpg)
 
 And no—your eyes do not deceive you! Our November 16 Midweek *Magic* event will be a special *Innistrad: Crimson Vow* Phantom Quick Draft, allowing you to try out the Quick Draft format with no entry fee!
 
@@ -170,7 +170,7 @@ And no—your eyes do not deceive you! Our November 16 Midweek *Magic* event wil
 
 Last, but not least—as we head from wedding season into the holiday season, we want to keep spirits high and joy in the air. From November 24–28, enjoy an All-Access Standard Singleton event, where you can build and play with decks even if the cards are not in your collection. The event will have no entry fee and will feature special rewards to remind us all to spend time with the people we love.
 
-![The Gathering](https://media.wizards.com/2021/images/daily/ckhpw7dyc7x9.jpg)
+![The Gathering](https://i.ormos.uk/ae/2d/ae2da80cf6424b4bc1fa6928ebcfb19e4e85ebb442401781e16ab4a4a8d10173.jpg)
 
 # You're Invited
 
@@ -178,4 +178,4 @@ Let's raise a glass to the beauty and power of our latest card set, all our exci
 
 Thanks for reading, and we'll see you in-game!
 
-![Innistrad: Crimson Vow MTG Arena preorder ad](https://media.wizards.com/2021/images/daily/wxxm2ujhj944.jpg)
+![Innistrad: Crimson Vow MTG Arena preorder ad](https://i.ormos.uk/48/ef/48ef52e2777fed831fc520ad89970486e80e4e04a9e231ca19315ca1e6ec4eee.jpg)

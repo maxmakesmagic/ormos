@@ -66,7 +66,7 @@ After each Pro Tour, I try to look below the cutoff at the next eight players. O
 
 **9th place—Gerard Fabiano**
 
-**![](http://media.wizards.com/2017/images/daily/OP20170517_Fabiano.jpg)**
+**![](https://i.ormos.uk/03/e0/03e09988897c7373a0ed3d3a6a32b98d27a874a9309143cc8bd70177d0d80d80.jpg)**
 
 At the front of the line of players with a 12-4 record—which was identical to the 7th and 8th place finishers after the Swiss—was the iconoclastic Gerard Fabiano. Fabiano thought there was a slim chance he would make the Top 8 when he pulled off an incredible win in the last round but needed some help from other tables.
 
@@ -80,7 +80,7 @@ Fabiano was playing in his 51st Pro Tour this weekend, nearly fifteen years remo
 
 **10th place—Timothy Wu (Massdrop East)**
 
-![](http://media.wizards.com/2017/images/daily/OP20170517_Wu.jpg)
+![](https://i.ormos.uk/2f/e2/2fe27fcbe2d25d187847f6dbaa9573bb6209022256b89a1a8deb40cc4e752f71.jpg)
 
 Tim Wu has been playing Magic for a long time. His Pro Tour debut came at PT New York in 1999 and he played on a handful of Pro Tours around that time without much success. He never retired fully from the game—there was always some drafting to be done on MTGO once or twice a month—but it was not until a nearby Grand Prix in Washington, D.C., rolled around that he felt that competitive spark fire again.
 
@@ -98,7 +98,7 @@ Jon Stern, Pascal Maynard, and Massdrop West's JC Tao all came to stay with him 
 
 **10th Place—Ryan Cubit (Team Tapas)**
 
-**![](http://media.wizards.com/2017/images/daily/OP20170517_Cubit.jpg)**
+**![](https://i.ormos.uk/c2/34/c234d5c7eab75a5012bf275467ad81db4cc624dad6858cf50502354f7fa7dbe3.jpg)**
 
 Ryan Cubit has been playing *Magic* for almost sixteen years, split between his time in Melbourne and his current home in Tasmania. He picked the game up as a teenager when he was playing video games at a friend's house and saw a stack of cards on a bookshelf.
 
@@ -120,7 +120,7 @@ Cubit was keeping a keen eye out for more Australian players doing well and hope
 
 **12th Place—Tyrell Wheeler**
 
-**![](http://media.wizards.com/2017/images/daily/No_Photo_Available.png)**
+**![](https://i.ormos.uk/bc/23/bc2364d5151de599d997dae991989463bb3712b4cb19627b397fd14565ac9f77.png)**
 
 After winning a slot for this Pro Tour at his local Regional Pro Tour Qualifier, Canadian *Magic* player Tyrell Wheeler reached out to some Canadian *Magic* royalty for coaching advice: Jeff Cunningham. He was urged to reach out to other players, including Rookie of the Year hopeful Ben Hull. Cunningham worked with Wheeler for more than two months to get him in fighting shape and urged Wheeler to switch up decks at the last minute as the Zombie deck became more prevalent online.
 
@@ -134,7 +134,7 @@ While he is qualified for Kyoto and Pro Tour *Hour of Devastation*, this has bee
 
 **13th Place—William Jensen (Puzzle Quest)**
 
-**![](http://media.wizards.com/2017/images/daily/OP20170517_Jenson.jpg)**
+**![](https://i.ormos.uk/d2/a8/d2a8facb7473b2ed070ca498ae01697d0a8b42dcd0db1d4140e591ed59caa181.jpg)**
 
 While Team PuzzleQuest has not put anyone into the Top 8 of a Pro Tour yet during the two events in this team series, they head into Pro Tour *Hour of Devastation* in 5th place in the overall standings. That is because of strong finishes like the one from Hall of Famer William Jensen who led the team in 13th place but had Reid Duke and fellow Hall of Famer Owen Turtenwald also finish in the Top 25 in the field.
 
@@ -150,7 +150,7 @@ With two members of Team Musashi making the Top 8—and finishing 2nd and 3rd in
 
 **14th Place—Daniel Grafensteiner**
 
-**![](http://media.wizards.com/2017/images/daily/OP20170517_Grafensteiner.jpg)**
+**![](https://i.ormos.uk/f1/b0/f1b0d7ff669b9f4b94b40913ba101a495c4c2a9754750f305903bfcecbec83a1.jpg)**
 
 Pro Tour *Amonkhet* was a great showcase for German *Magic* with three players in the Top 16. For Grafensteiner, it is his second Top 16 in as many Pro Tours played this season. Between the invite for finishing 11-5 or better and achieving Silver, he will be able to continue to play on the Pro Tour, but he couldn't help but look back and think maybe there was a missed opportunity or two along the way.
 
@@ -158,7 +158,7 @@ Pro Tour *Amonkhet* was a great showcase for German *Magic* with three players i
 
 **15th Place—Patrick Dickmann (Team EUreka)**
 
-**![](http://media.wizards.com/2017/images/daily/OP20170517_Dickmann.jpg)**
+**![](https://i.ormos.uk/ab/06/ab0676817b458458f40d1ebafe523fc4f0190f39f9f1129ebdb14187d70a0bf1.jpg)**
 
 Germany's Patrick Dickmann came into the tournament looking for double digit Pro Points to ensure himself Gold by the end of the season. He was also looking to keep Team EUreka within striking distance of the Top 2 heading into Japan—the same country where his PT career began.
 
@@ -174,7 +174,7 @@ His Top 16 finish combined with Marc Tobiasch's Top 8 finish put their team into
 
 **16th place—Michael Majors (Genesis)**
 
-**![](http://media.wizards.com/2017/images/daily/OP20170517_Majors.jpg)**
+**![](https://i.ormos.uk/d3/e0/d3e0492dd9e85b8e27284e7d3e0ba8e0af328e678e4874ee7316ad28861ca47c.jpg)**
 
 Between a Martin Müller Top 8 finish and Michael Majors's Top 16, Team Genesis clawed their way up into the second spot on the Pro Tour Team Series leaderboard. With Masashi pulling away from them with a 23-point lead alone in first place, everyone else's sights will be on Majors' team heading into Kyoto. This was the third Top 16 in a seventeen Pro Tour career, but he may need to do a smidge better in Japan if they are going to fend off the horde of teams chasing them down for one of the two spots for teams at the World Championship.
 

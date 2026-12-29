@@ -100,7 +100,7 @@ A hundred or more pairs of eyes watched him from behind elegant masks as he made
 
 At last, one of the vampires lowered her mask, a porcelain thing built in mockery of Avacyn's heron. She tossed it aside, and with as much effort as it took to blink, she rose into the air, a demonstration of the power that flowed in her ancient blood.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Olivia-Voldaren.jpg)
+![](https://i.ormos.uk/df/0a/df0aaf8b8abae444cd15ea812aaa0443b04937ece9510ad28ea6130ea0f92e24.jpg)
 
 [Olivia Voldaren](https://web.archive.org/web/20160413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) | Art by [Eric Deschamps](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eric+Deschamps%22%5d)
 
@@ -114,7 +114,7 @@ That was all he would tolerate.
 
 Sorin's own sword flicked out in a succession of flashes that left five of his escorts writhing on the ground, curls of black vapor billowing from deep wounds. Only one remained—the duelist—but Sorin looked past him to Olivia to make sure she was taking this in. She was. Then he raised his hand, and as the duelist lunged for him, Sorin curled his fingers into a fist, and suddenly, his assailant's body burst apart in a scattering of ashes.
 
-![](http://media.wizards.com/2016/images/daily/cardart_JUDGE_Vindicate.jpg)
+![](https://i.ormos.uk/ea/ef/eaef43ce5841cac363d05efec5404b19433e1df952fbb16fa90bbd731572401e.jpg)
 
 [Vindicate](https://web.archive.org/web/20160413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) Judge Promo | Art by [Karla Ortiz](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKarla%5d+%5bOrtiz%5d)
 
@@ -128,13 +128,13 @@ Sorin knew she would relish this, but he was growing impatient.
 
 The pair of ancient vampires made their way through a succession of rooms that were each filled with party guests.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Vampire-Noble.jpg)
+![](https://i.ormos.uk/c3/2b/c32b9610b5ed462846753e69d260bad8b0749871f2ad3b186acbc0182e1bec55.jpg)
 
 [Vampire Noble](https://web.archive.org/web/20160413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Noble) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bRyan%5d+%5bAlexander%5d+%5bLee%5d)
 
 In a dim study, Sorin observed a handful of vampires huddled at one end of the chamber where a weak whimper, barely strong enough to garner attention, rose from their center. One of the vampires faced Sorin and, blood running down his chin, hissed his irritation at the intrusion. Beyond him, Sorin glimpsed an outstretched arm with ribbons of red running down its length.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Vampiric-Fury.jpg)
+![](https://i.ormos.uk/25/a4/25a4e112474f9f76c2db5b369d36e877105680185f66701cd57c71502f23cc64.jpg)
 
 [Vampiric Fury](https://web.archive.org/web/20160413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Fury) | Art by [Matt Stewart](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Matt+Stewart%22%5d)
 
@@ -154,7 +154,7 @@ Olivia laughed, and it was less melodic than Sorin had expected.
 
 "I'm going to let that go, Olivia, because I need you to listen carefully to what I'm going to say." He rose from his seat and leaned on his knuckles. "I have just come from Markov Manor. Know this—it did not meet the same end as Castle Falkenrath. I came to you because the ruin of Markov Manor marks the beginning of something terrible for this world."
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Merciless-Resolve.jpg)
+![](https://i.ormos.uk/59/5a/595ae7b326d1875547d01b836a25c8b1f9d7a286e57c8e05ae7dc7f7d69ebd6a.jpg)
 
 [Merciless Resolve](https://web.archive.org/web/20160413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Resolve) | Art by [Chase Stone](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChase%5d+%5bStone%5d)
 
@@ -174,7 +174,7 @@ Why not both? It was indeed terrible for him. But that didn't preclude danger to
 
 *Another burst of smoke, and Sorin materialized in the shade of a gnarled tree whose twisting branches ended in clusters of red leaves. From his vantage, the curtain of gray clouds served as a backdrop against which a rough, angular, monolithic chunk of silver rested upon a promontory at the edge of a sheer cliff. In the dim light, the silver mass appeared almost black. The Helvault—it had come from the plane's silver moon, and it had taken great effort for Sorin to bring it here.*
 
-![](http://media.wizards.com/2016/images/daily/cardart_DKA_Helvault.jpg)
+![](https://i.ormos.uk/0b/5d/0b5d0f66bce3842ab3d99579744269c70abbe5df6db16772b9b2366e22b3dda2.jpg)
 
 [Helvault](https://web.archive.org/web/20160413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault) | Art by [Jaime Jones](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jaime+Jones%22%5d)
 
@@ -254,7 +254,7 @@ Olivia clicked her tongue as Sorin sniffed at the blood in the glass before sett
 
 *With a sound like snapping bones, Sorin watched as Nahiri's pillar rumbled into motion, carrying the lithomancer slowly toward him. The stones parted before her, and as she passed an elongated slab, she plunged her hand into it as easily as reaching into a pond. After a moment, the whole stone grew red, and then shattered into a million pieces until all that remained was a fully formed sword in Nahiri's grasp. The blade still glowed, fresh from its stone-forge, and Sorin found himself facing off against its white-hot point.*
 
-![](http://media.wizards.com/2016/images/daily/4RcI794lvy_Nahiri.jpg)
+![](https://i.ormos.uk/48/eb/48eb894cf829a46d6efd1fb239f6d9d4115d92223584bd9ebd2b206c3949e398.jpg)
 
 Art by UDON
 
@@ -272,7 +272,7 @@ Art by UDON
 
 *When at last the two figures stopped tumbling, it was Avacyn who recovered first. She raised her spear, and light bloomed along its twin points, growing in intensity until it became almost too bright to behold.*
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Avacyn-Angel-of-Hope.jpg)
+![](https://i.ormos.uk/d1/c5/d1c525489c530893809ac24d818434682be69dce110f9d93fb51c861a7761671.jpg)
 
 [Avacyn, Angel of Hope](https://web.archive.org/web/20160413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Angel+of+Hope) | Art by [Jason Chan](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Chan%22%5d)
 

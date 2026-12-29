@@ -69,7 +69,7 @@ Granted, some of those tournaments were held in the mid to late 90s, but still.
 
 Zheng, meanwhile, was playing in his third Pro Tour, but given his calm demeanor and talent displayed thus far, you could hardly tell.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r14_rivera_zheng.jpg)
+![](https://i.ormos.uk/7e/7c/7e7cb8fa8b23b78ad43f21cc3778582c66798641061dbc4eb24d05d889fa0322.jpg)
 
 *Both Tim Rivera and Jingwei Zheng have been hovering in the top tables all weekend long, skillfully dodging too much attention from the Pro Tour cameras...well, at least until this round.* 
 
@@ -107,7 +107,7 @@ The [Spellskite](https://web.archive.org/web/20140223000000/https://gatherer.wiz
 
 And there they sat for several turns, Rivera's Angel and Walls staring down [Geist of Saint Traft](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) while their controllers built up mana. Occasionally they fought over a [Spellskite](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) here or a [Cryptic Command](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) there, but mostly creatures stayed on their side of the field. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r14_zheng.jpg)
+![](https://i.ormos.uk/59/4d/594d3e2d8f23437cfbbdd4682acb6177e1a3ce48408f02b032f617ffe8750d9f.jpg)
 
 *Zheng slows the match to the pace of play that his deck prefers.* 
 

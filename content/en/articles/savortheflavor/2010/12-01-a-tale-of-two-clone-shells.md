@@ -242,7 +242,7 @@ Here's another quick one, because I enjoyed it so much, and because it resembled
 > 
 > --Rob
 
-[![](http://media.wizards.com/images/magic/daily/stf/stf119_viper3.jpg)](https://web.archive.org/web/20101201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=107549)  
+[![](https://i.ormos.uk/f5/c7/f5c71641c69b54b265ccf807d92ae714248a1ad8b5bb087ba7b8564b7f11432b.jpg)](https://web.archive.org/web/20101201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=107549)
   
 
 Ho-lee crap. That's amazing. As far as I know, [Patagia Viper](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper) was conceived of independently of *Chrysopelea paradisi.* The art description just asks for a snake that is flying thanks to "undulating fins that run down either side of its body," and as far as I'm aware, artist Chris Moeller developed the look of [Patagia Viper](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper) out of his own head. But clearly we've got nothing on the imagination of Nature.

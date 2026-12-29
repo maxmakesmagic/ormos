@@ -99,7 +99,7 @@ The first step of the creation of a card's art is its art description. The art d
 
 With that art description to work with, John submitted a sketch to **Magic**'s creative team with a few notes:
 
-![](http://media.wizards.com/images/magic/daily/arcana/514_sketch.jpg) 
+![](https://i.ormos.uk/cb/4d/cb4dc2ff8f1b735230fcca15e6b5fd7af712372cc25a6b94be3ac4264e43a7c7.jpg)
 
 Brittle Effigy | Sketch by [John Avon](https://web.archive.org/web/20100812000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22john%20avon%22])
 
@@ -107,7 +107,7 @@ With an artist like John Avon, the creative team is happy to accept a note like 
 
 ### Final Art
 
-![](http://media.wizards.com/images/magic/daily/arcana/514_final.jpg) 
+![](https://i.ormos.uk/57/e7/57e7564923a902428a1e61b3a8d392fdb7a1ef45f37a6a0a275111fdeb84cb7f.jpg)
 
 Brittle Effigy | Art by [John Avon](https://web.archive.org/web/20100812000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22john%20avon%22])
 

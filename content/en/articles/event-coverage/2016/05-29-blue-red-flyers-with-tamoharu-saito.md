@@ -71,7 +71,7 @@ Standard is wildly diverse these days. Over twenty unique archetypes were repres
 
 One of the most interesting decks to show up this weekend was a Blue-Red Flyers deck designed and played by Tamoharu Saito. Saito saw that versions of the deck had gone undefeated in Standard leagues on Magic Online. Excited by the opportunity to play something new, Saito went to work and changed the deck so that it matched up well against his expected metagame.
 
-![](http://media.wizards.com/2016/events/gpmin16/gpmin16_ur-flyers_saito.jpg)  
+![](https://i.ormos.uk/96/88/968893a31c608fa0159c5ee88bc2cd3cc6bd850c52b91876637a4808cc53b041.jpg)\
 *Tamoharu Saito*
 
 The concept is simple: Stick an inexpensive flyer, start attacking, and counter every important spell the opponent plays.

@@ -63,9 +63,9 @@ render_recovery: []
 ---
 *We conclude our exploration of the plane of Bloomburrow with part three of the Planeswalker's Guide! Be sure to check out [part one](https://web.archive.org/web/20240717000000/https://magic.wizards.com/news/feature/planeswalkers-guide-to-bloomburrow-part-1) and [part two](https://web.archive.org/web/20240717000000/https://magic.wizards.com/news/feature/planeswalkers-guide-to-bloomburrow-part-2) for even more details about the plane and it's animalfolk residents.*
 
-## Batfolk ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+## Batfolk ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
-![Zoraline, Cosmos Caller, a batfolk hero flying and casting a spell, her head in an aura of glowing magical rings](https://media.wizards.com/2024/images/daily/fdd807bcb6_justin_gerard.jpg) 
+![Zoraline, Cosmos Caller, a batfolk hero flying and casting a spell, her head in an aura of glowing magical rings](https://i.ormos.uk/78/db/78dbd51a6162e3b0ecb283ea8720aaa63e2a2ce170d3dcf57b33a6d00ddbb4fe.jpg)
 
 Art by: [Justin Gerard](https://web.archive.org/web/20240717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Justin%20Gerard%22]) 
 
@@ -105,9 +105,9 @@ Batfolk magic is related to the stars and night sky that they worship, leading t
 
 Batfolk homes are elaborate and intricate structures that hang from and are built into trees, smooth swooping shapes decorated with hanging star lights and intricate spires. They draw upon the firmament for inspiration, with grand sweeping architecture that resembles the phases of the moon and interiors decorated with astrolabes.
 
-## Otterfolk ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+## Otterfolk ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
-![Daring Waverider, an otterfolk gleefully surfs a river on a shell with gleaming gems in his paw trailing colorful fish windsocks and kites from his other paw](https://media.wizards.com/2024/images/daily/cardart_daring_waverider_wisnu_tan_j78x8n8y9jpl.webp) 
+![Daring Waverider, an otterfolk gleefully surfs a river on a shell with gleaming gems in his paw trailing colorful fish windsocks and kites from his other paw](https://i.ormos.uk/4c/22/4c223516a519526f19dea88e2a29a38c362599eeb0af5bf387c2b779891d703d.webp)
 
 Art by: [Wisnu Tan](https://web.archive.org/web/20240717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Wisnu%20Tan%22]) 
 
@@ -145,9 +145,9 @@ Otterfolk capture magic in bottles and trinkets to preserve for later, storm and
 
 Otterfolk live in groups called Rafts, which are collections of linked houseboats. Otterfolk will periodically detach their houseboat from a raft whenever they feel like living in solitude, but eventually they’ll join back up. Once a season, each raft has a Roping, where members of a raft link up in a large circle to share news, trade, restock supplies, and engage in seasonal competitions. The open water in the middle of the linked houseboats forms a safe central area where their pups can romp and play.
 
-## Squirrelfolk ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+## Squirrelfolk ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
-![Camellia, the Seedmiser, an imperious masked squirrelfolk ascends floating stairs while glowing green fanned tree seeds scatter from her paws](https://media.wizards.com/2024/images/daily/cardart_camellia_seedmiser_steve_prescott_85hxfcvjedtv.webp) 
+![Camellia, the Seedmiser, an imperious masked squirrelfolk ascends floating stairs while glowing green fanned tree seeds scatter from her paws](https://i.ormos.uk/bd/77/bd77bf6201fcaeb0dfdbf818a4c537f728ea7cb6ee2f5314977a3d6751bba024.webp)
 
 Art by: [Steve Prescott](https://web.archive.org/web/20240717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Steve%20Prescott%22]) 
 
@@ -185,9 +185,9 @@ Squirrelfolk have the power to raise the dead and control bones. Practicing this
 
 Squirrelfolk homes are large and isolated structures scattered through the thickets and swamps on stilts or decaying trees. Many squirrelfolk villages are built around Calamity Beast bones that serve as the base for thin branches to wrap around.
 
-## Mousefolk ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+## Mousefolk ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
-![Mabel, Heir to Cragflame, a mousefolk hero dressed in adventurer's garb of autumn-colored leaves adorned with two daisies, wields a flaming sword](https://media.wizards.com/2024/images/daily/47f9183522.jpg) 
+![Mabel, Heir to Cragflame, a mousefolk hero dressed in adventurer's garb of autumn-colored leaves adorned with two daisies, wields a flaming sword](https://i.ormos.uk/7f/e3/7fe35c27694f50826539f4eaeafb060856ad79e3ea11efcc1fb0ff0e781df9a6.jpg)
 
 Mabel, Heir to Cragflame | Art by: [Aurore Folny](https://web.archive.org/web/20240717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aurore%20Folny%22]) 
 
@@ -225,9 +225,9 @@ Mousefolk are expert at using spells to augment their speed and strength. When t
 
 Mousefolk homes are multilevel structures made of woven grasses and leaves. Designed for multiple families, the interiors are small and cozy with a nest-like feeling. Inside you’ll find fluffy beds made from pampas grass and round windows to look out in every direction.
 
-## Frogfolk ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+## Frogfolk ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
-![Clement, the Worrywort, a frogfolk weaver wearing green grasses on his head wields a staff and commands water that swirls around him](https://media.wizards.com/2024/images/daily/cardart_clement_worrywort_ekaterina_burmak_lftf7s82iej6.webp) 
+![Clement, the Worrywort, a frogfolk weaver wearing green grasses on his head wields a staff and commands water that swirls around him](https://i.ormos.uk/a4/8c/a48cc892d1fc2a8a2abf2c785f464efd493f81eb44535c33c843dad5eb0e9e2e.webp)
 
 Art by: [Ekaterina Burmak](https://web.archive.org/web/20240717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ekaterina%20Burmak%22]) 
 
@@ -267,7 +267,7 @@ Frogfolk have round homes that are clustered together on the edges of the water.
 
 ## Other Animalfolk
 
-![Three Tree Rootweaver, a molefolk wields a staff surrounded by green foliage and flowers full of energy](https://media.wizards.com/2024/images/daily/cardart_three_tree_rootweaver_chris_seaman_6kew4qk3bb9r.webp) 
+![Three Tree Rootweaver, a molefolk wields a staff surrounded by green foliage and flowers full of energy](https://i.ormos.uk/c2/6a/c26a9b26b6a20e53671320ed441c51fa5ea52f8788ba859dfe17179c7588229c.webp)
 
 Art by: [Chris Seaman](https://web.archive.org/web/20240717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Seaman%22]) 
 
@@ -283,4 +283,4 @@ Bloomburrow is bound by a powerful plane-wide enchantment. When creatures from a
 
 [*Bloomburrow*](https://web.archive.org/web/20240717000000/https://magic.wizards.com/products/bloomburrow) arrives August 2, and you can preorder products now through [your local game store](https://web.archive.org/web/20240717000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/4grc4IiEu), and where *Magic: The Gathering* products are sold. 
 
-[![](https://media.wizards.com/2024/images/daily/button_new_en_yourlocalgamestore_2.webp)](https://web.archive.org/web/20240717000000/https://locator.wizards.com/) [![](https://media.wizards.com/2024/images/daily/button_new_amazon_2.webp)](https://gtly.to/4grc4IiEu)
+[![](https://i.ormos.uk/54/92/54929ebf782be07b9b827c44c64b7fb4525fc09791370242435e7aee725574b8.webp)](https://web.archive.org/web/20240717000000/https://locator.wizards.com/) [![](https://i.ormos.uk/14/eb/14ebf6bef50b0bad2fbc84de14f9f43a9a0a5e7e6ce4c67f5542cecdbc9b5bcf.webp)](https://gtly.to/4grc4IiEu)

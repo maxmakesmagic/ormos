@@ -83,7 +83,7 @@ Some cubes contain 720 cards. A 720-card cube can support two eight-player draft
 
 Another rule of thumb for building a cube is that you want it to be singleton, or only containing a single copy of each card. A singleton cube is more balanced than a cube that contains many four-ofs. It's no fun for everyone else when one player ends up with all of the copies of [Tendrils of Agony](https://web.archive.org/web/20161228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony) and is the only player drafting Storm while the other drafters are fighting over colors and the important four-ofs are split among them. We do want the decks to have little variance, but having many copies of the same card can get degenerate in some cubes. However, Cube is a casual format and there are no clear-cut rules. If your playgroup prefers a non-singleton cube, then you have every right to build it that way!
 
-![](http://media.wizards.com/2016/images/daily/cardart_C15_Mystic-Snake.jpg)
+![](https://i.ormos.uk/fa/84/fa84fe3b7a01654fdbd90f5df8ad406636730c89398f8033b2f92d35ece79b8b.jpg)
 
 [Mystic Snake](https://web.archive.org/web/20161228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) | Art by [Daren Bader](https://web.archive.org/web/20161228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daren+Bader%22%5d)
 
@@ -128,7 +128,7 @@ Here's another template, this time with multicolored cards included.
 
 Artifacts are tricky because some of them either have a colored activation cost or reference a certain color. For example, [Vedalken Shackles](https://web.archive.org/web/20161228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) should be counted as a blue card and [Shrine of Burning Rage](https://web.archive.org/web/20161228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Burning+Rage) as a red card. Don't count artifacts as colorless artifacts if they are only for one specific color.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOM_Etched-Champion.jpg)
+![](https://i.ormos.uk/47/dd/47dd46182f13f8daafce3451b912d16c59f6aab0de4cb448f411f4a062263ff2.jpg)
 
 [Etched Champion](https://web.archive.org/web/20161228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=215099) | Art by [Matt Cavotta](https://web.archive.org/web/20161228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Cavotta%22%5d)
 

@@ -99,13 +99,13 @@ The only time we would change the mana cost of a card is with an X spell on the 
 
 Power and toughness is an area where we currently don't do any styling in the Wide Beta client. I'd like to move to a world where the power/toughness is shown in a blue font color whenever it's different from the printed power/toughness. Similarly, if a creature card is no longer a creature, making the P/T gray would also help communicate this change. For example, here's an early prototype from one of our cardset developers:
 
-![](http://media.wizards.com/images/magic/daily/features/feat278g_levelers.jpg)  
+![](https://i.ormos.uk/42/ed/42ed619759c1dd8e497c168cf7caffe84fedef17fe18030774272a643db3f06c.jpg)
 
 It's much easier to tell which level a [level-up creature](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5Blevel%5D+%5Bup%5D) is currently on when the non-levels are in gray text. It's also easier to see that the creature on the left (with a +1/+1 counter on it) has a power/toughness that is different than its printed power/toughness. 
 
 Lastly, the type line is another place we want to communicate text changes. [I talked about the impact this had on Gods and bestow cards in a previous article.](/en/articles/feature/2013/09-30-putting-the-r-d-in-theros) For example, here's [Heliod, God of the Sun](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun) in the Wide Beta client when he's not a creature: 
 
-![](http://media.wizards.com/images/magic/daily/features/feat278g_heliod.jpg)  
+![](https://i.ormos.uk/0f/2b/0f2b219e2a04c0aae2fb0acd1e49ad40cc0fe6d8995512b1f80c8ca92677724a.jpg)
 
 Rules Box Rules Rule
 
@@ -113,7 +113,7 @@ Once we get inside the actual text box of a **Magic** card, there's a lot going 
 
 First, the text needs to be sorted intelligently. Currently, almost all blue text is listed on one line, separated by commas:
 
-![](http://media.wizards.com/images/magic/daily/features/feat278g_abilitybluetext.jpg)  
+![](https://i.ormos.uk/eb/53/eb537aad5a439247a06fe71afb4f865657783f0c24f095bb903b9b21764951f8.jpg)
 
 This tends to work for the current level of blue text in the game, but as we start representing more and more abilities in blue text, such as gained activated abilities, it becomes trickier. Here's the defined order:
 
@@ -142,7 +142,7 @@ When a permanent changes color, we change the frame along with it. This is great
 
 Card text style isn't just for permanents. Spells often have different modes that need to be communicated while they're on the stack. If you cast a spell from your graveyard with flashback, it should say "cast with flashback." Or if you evoke a [Mulldrifter](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), it could say "Evoked" while it's on the stack. Maybe an [Everflowing Chalice](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) says "kicked three times." 
 
-![](http://media.wizards.com/images/magic/daily/features/feat278g_bluepithingneedle.jpg)  
+![](https://i.ormos.uk/0e/66/0e66cb4dad3089ecccff65a3b023afe2252c4c2eaf553aa793ab1e643d14d7a3.jpg)
 
 I'll admit it, sometimes I can be really nit-picky. What [Pithing Needle](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)'s blue text should *really* say is, "The named card is [Mutavault](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)." It especially doesn't want a colon, since blue text is treated like rules text, and colons always mean activated abilities. It's all about increasing consistency over time. 
 
@@ -154,7 +154,7 @@ One of our goals with Cube releases is to improve a handful of old mechanics wit
 
 The last example I want to talk about is an exciting new design space we've been exploring with the cardset team: in-line blue text. Imagine if [Electrickery](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrickery)'s rules text changed while it was on the stack if it was cast with overload. It could literally make the replacement that overload calls for. I've even got a mockup! 
 
-![](http://media.wizards.com/images/magic/daily/features/feat278g_electrickeryblue.jpg)  
+![](https://i.ormos.uk/b7/e0/b7e056ea76842cc23c2fb1d7ce5747552e5bbfe689a5f23ad0913a45838cf1bc.jpg)
 
 This type of design excites me because it opens up a lot of possibilities. We could display the value of X in-line. Or imagine a [Fling](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) that sacrificed a 2-power creature with the rules text "[Fling](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) deals damage equal to the sacrifice creature's power (2) to target creature or player." Maybe a card with devotion to green shows it as "devotion to green (#)" in all zones. It's a new world to explore, so I can't make any promises as to where it will lead, but I'm enjoying the possibilities. 
 
@@ -173,13 +173,13 @@ Thanks for reading,
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131217000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131217000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20131217000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20131217000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Jon Loucks](https://i.ormos.uk/da/17/da179b5f953285a0f2f37278c48e7e822dbfb180a957c96700eb287c41d36110.jpg)**Jon Loucks**  
 [@JonLoucks](https://twitter.com/jonloucks)  

@@ -58,7 +58,7 @@ Of course, even he faces challenges that are a tall order: To maintain his Plati
 
 For Melissa DeTora, she had been relatively quiet since her breakthrough Top 8 at Pro Tour *Gatecrash*. For her, a Top 100 this weekend would earn her Silver status for next season though Top 25 is her goal. "If I get Top 25 I'll be invited to two Pro Tours next year," she said, sagely looking to maximize her ability to earn Pro Points next season. 
 
-![](http://media.wizards.com/2014/events/ptm15/r7_detora_finkel.jpg)
+![](https://i.ormos.uk/10/fb/10fb4e28a8ccd7153386910fb0a7516b5ed3007a2c3f4c08c54a4d70fcd0ebb9.jpg)
 
 *Everybody was playing for something this weekend.* 
 
@@ -82,7 +82,7 @@ It remained to be seen, however, if speed would be enough to pull a fast one on 
 
 DeTora began in a hurry, attacking with [Legion Loyalist](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legion+Loyalist) and [Firefist Striker](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Striker) early, with another Loyalist and [Mutavault](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) to back them up. While Finkel slowed things down with [Bile Blight](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), he fell to just 8 life before playing two copies of [Pack Rat](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) to defend with. 
 
-![](http://media.wizards.com/2014/events/ptm15/r7_finkel.jpg)
+![](https://i.ormos.uk/3f/eb/3febe928ffc9d21289283a91b17788f724aa4a02114e8cb613cb035caab2ace3.jpg)
 
 *Finkel's back was quickly put against the wall in Game 1.* 
 

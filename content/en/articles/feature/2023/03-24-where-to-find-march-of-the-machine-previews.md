@@ -91,11 +91,11 @@ And if you just want to see all the cards that have been officially previewed in
 
 For the most up-to-date listings, bookmark this page and check back regularly for all the latest previews from *March of the Machine*!
 
-[![March of the Machine Key Art](https://media.wizards.com/2023/images/daily/xpQZfUOp00jw.jpg)](https://web.archive.org/web/20230324000000/https://magic.wizards.com/products/march-of-the-machine)
+[![March of the Machine Key Art](https://i.ormos.uk/01/1b/011b897b1b02b7f3d4b57b3bcf7540c9e271b040b23df07f9e7626514f7c9424.jpg)](https://web.archive.org/web/20230324000000/https://magic.wizards.com/products/march-of-the-machine)
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/XkWuLY3ab) [![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230324000000/https://locator.wizards.com/) 
+[![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/XkWuLY3ab) [![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230324000000/https://locator.wizards.com/)
 
   
 

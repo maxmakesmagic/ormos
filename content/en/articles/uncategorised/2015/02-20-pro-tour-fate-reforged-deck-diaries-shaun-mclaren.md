@@ -71,7 +71,7 @@ render_recovery:
 
 *Known for his love of Jeskai colors, his diary entries should come as no surprise.*
 
-![](http://media.wizards.com/2015/images/daily/ptfrf_mclaren.png)
+![](https://i.ormos.uk/3f/a1/3fa1811a6413932dd5c4fbf0c86977c24f7c04f97c8e0195b021831d02a329a5.png)
 
 *Fifth-ranked Shaun McLaren*
 

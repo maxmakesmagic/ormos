@@ -985,7 +985,7 @@ All silliness aside, here's a breakdown of how *Vanguard* works if you're not fa
 
 The biggest draw for *Vanguard* for me is the same that draws me to EDH: building around a central focus. With the always on or accessible ability the chosen avatar provides it's natural to grab at it for deck building.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf112_gix.jpg) 
+![](https://i.ormos.uk/3d/ea/3dea73c09f23b7b43de226d7b849165cafa0038b51b6686775e1432569060aac.jpg)
 
   
 
@@ -1122,7 +1122,7 @@ Mirri opens up a world of multicolor casting, essentially turning every basic la
 
 Creatures like Grixis Grimblade and Coiling Oracle give you something to do as early as turn two and it exploded from there: Sprouting Thrinax and Woolly Thoctar as well as a split decision of every "charm" I like. Knight of New Alara pumps our already strong team, which includes a short list of color-dense powerhouses like Maelstrom Archangel and Cromat.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf112_asura.jpg) 
+![](https://i.ormos.uk/b8/a7/b8a7360e5737c6ea721ffcee8f8713ea346ad0b95012b699b8bd1009a79b4769.jpg)
 
   
 
@@ -1140,19 +1140,19 @@ There are dozens more avatars that can be used, built around or not, and having 
 
 We set the turn order up and I was going first meaning that I would pick my avatar last; choosing in reverse turn order seemed fine. Troy was very pleased to be going last and readily scooped up one of his favorites, [Barrin](https://web.archive.org/web/20101012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=4957).
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf112_01_Troy.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The look of pure excitement.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b4/27/b427a8c7a2ba14c7bd80e9635b8e2c90bb499e2439836e7154f63c3118c356bf.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The look of pure excitement.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 Kevin hadn't seen *Vanguard* before so he took a long time to filter through everything before he finally settled on [Oracle](https://web.archive.org/web/20101012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=12141).
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf112_03_Kevin.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The look of pure, pure menace and doom.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/18/2a/182a66ca106035b53fcb89137bf512f2e27b646b96465700dd78d93f2eb21d63.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The look of pure, pure menace and doom.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 John did take nearly as long as Kevin to find his avatar. While we didn't specifically share what our decks were, John's grab of [Sliver Queen, Brood Mother](https://web.archive.org/web/20101012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=12143) was a giant neon sign pointing in one direction.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf112_02_John.jpg">&#10;        </div>&#10;        <div>&#10;          <i>John was under remote control of Slivers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8d/b7/8db7bd7a9ff6352ab652d3f423cab70c76794c0c39af94a153c65fae7388b293.jpg">&#10;        </div>&#10;        <div>&#10;          <i>John was under remote control of Slivers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -1170,13 +1170,13 @@ When the turn wheeled back to me my upkeep found my third counter for the quest!
 
 John added a Telekenetic Sliver as I showed everyone a Deep-Sea Kraken. And Kevin's Sakura-Tribe Elder was tiny compared to the second Deep-Sea Kraken I put on to the battlefield. Troy, however, found a Root Greevil—the days of Quest for Ula's Temple were numbered.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf112_04_Slivers%201.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Slivers doing what they do best: grow in number and share powerful abilities.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/70/b4/70b4b71a0cd35e6fc0ba880e5906be803a9c656641c03e2f15837889143af17f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Slivers doing what they do best: grow in number and share powerful abilities.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 With my turn primed I immediately went to start swinging. John used his handy Telekinetic Sliver ability and tapped both of my Deep-Sea Krakens but it didn't stop him from having everything else sent his way. Troy jumped in and bounced Wrexial and John took a paltry 13 damage. I recast Wrexial at the end of my turn.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf112_05_UlasAttack.jpg">&#10;        </div>&#10;        <div>&#10;          <i>&amp;quot;Send in the clowns.&amp;quot; is exactly what I said.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7d/f4/7df4e8f7304e847cdd0e47c7c83e44343b2562c3c9414e5d9e1401d7bb89215b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>&amp;quot;Send in the clowns.&amp;quot; is exactly what I said.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -1188,7 +1188,7 @@ Troy held the Greevil to pop on demand. On my turn John tapped both of my unbloc
 
 John drew his card for the turn and started counting the power of his creatures: 18. His play was Shifting Sliver, which let him swing in at me for exactly 18 life. That's one way to do it.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf112_06_Slivers%202.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Murder in the Sliver degree.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/53/ce/53cea5e353e9ebc38d06af8423db988e92a33538afa7b9714f193b85c029332b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Murder in the Sliver degree.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -1200,13 +1200,13 @@ But the game was firmly under the control of John who added a Gemhide Sliver but
 
 With his army readied John pummeled Kevin for 17 damage, one more than Kevin's 16.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf112_07_Slivers%203.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Just taking a stroll. Don't mind us!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2e/84/2e84aaf6f9baa394a3bfed8a8558a8299f2a2c9f2389ddb4d39ec3c040168bbc.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Just taking a stroll. Don't mind us!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 Troy, with only a few lands out, drew for his turn and said, "You win!" to John. The Slivers had marched to victory.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf112_08_SliverVictory.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The tools of victory.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f2/e3/f2e3d93a40c356d4f5b5d4ae3fca5ea4042bef42ea2805e8dfc8246b2d154486.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The tools of victory.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -1216,7 +1216,7 @@ While *Vanguard* won't light up everyone's engine it is something to consider wh
 
 That said I also can't wait to pile the rules into the sky with *Planechase* *Vanguard* *Archenemy* where the villain avatar is the namesake archenemy and a planar battle ensues with the team of heroes assembled to handle it. Potentially confusing as all get out? You bet. Dripping with juicy flavor? One hundred times over.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf112_serra2.jpg) 
+![](https://i.ormos.uk/57/09/5709e5c0e1a9a6f1f70a12952d19f437fb9acae64af9e227da3eb998834cfd4b.jpg)
 
   
 

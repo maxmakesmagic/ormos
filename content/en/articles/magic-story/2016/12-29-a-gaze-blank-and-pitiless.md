@@ -86,7 +86,7 @@ Previous story: [Under the Silver Moon](/en/articles/magic-story/2016/12-22-unde
 
 The prayers of ten thousand souls washed over Avacyn like a misty rain, a pleading susurrus of hope and fear. *Avacyn watch over my children, Avacyn make my crop strong, Avacyn the pain make it stop, Avacyn grant him a clean death, Avacyn...*
 
-![](http://media.wizards.com/2016/images/daily/cardart_AVR_Avacyn-Angel-of-Hope.jpg)
+![](https://i.ormos.uk/25/f2/25f262434eff328c3b9cd2ecf95f6f94157dcd09668d4a2d6cb44ff8a12437c2.jpg)
 
 [Avacyn, Angel of Hope](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Angel+of+Hope) | Art by [Jason Chan](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Chan%22%5d)
 
@@ -98,7 +98,7 @@ The prayers were always present, a constant insistence in the back of her mind. 
 
 From the beginning of Avacyn's existence had been the word PROTECT. Even now, thinking of it triggered the cascade of images that had accompanied her first moments of existence. A flash of a world draped in autumn and blood, and the numerous predators poised to ravage it. Vampire and werewolf. Demon and zombie. Geist and devil. Each one seared into Avacyn's mind, into her very identity, as a threat to be fought and scoured. And the images of the mortals in all their shapes and sizes, their humanity defined by their frailty and their devotion. PROTECT. And over time, Avacyn's understanding of the word grew, became more nuanced. PROTECT THEM. This concept was Avacyn's essence.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_1cV68y6XOr.jpg)
+![](https://i.ormos.uk/00/58/0058cf9bfc1d60a6d4a6b0617e5e0bfe6d639e64a99566d146665eb2bea37327.jpg)
 
 Archangel Avacyn | Art by [James Ryman](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJames%5d+%5bRyman%5d)
 
@@ -110,7 +110,7 @@ Avacyn sped through the lower mountain valleys of Stensia, tracing an unerring p
 
 It was a new era for the humans. It was a new era for the world. And Avacyn would be there, continuing to protect the humans and protect the world, as she always had. Avacyn did not like smiling—she had never understood the point of it—but she suspected this is what humans felt when they smiled. A deep and abiding satisfaction. It felt...correct.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_bNQoBYIcDk.jpg)
+![](https://i.ormos.uk/9a/3c/9a3cbe85dc5ae608bb0cb6a8f66fff9fd70df71c565d73fd2793b07f04065f5a.jpg)
 
 Art by [Andreas Rocha](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bAndreas%5d+%5bRocha%5d)
 
@@ -122,7 +122,7 @@ Avacyn noted the wan light from the sun, soon to fall below the forested horizon
 
 Such a matter would have been trivial if the child had been praying to Avacyn. But as Avacyn turned her focus to the hundreds of prayers currently whispering in her head, none of them were from a child lost in a forest. Still, there were other ways to find the child.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_PuyzNJVWpY.jpg)
+![](https://i.ormos.uk/8b/f9/8bf96e1b68c612bbf7503a8e877d2630832551a02fb597eae390868c362f877c.jpg)
 
 Art by [Andreas Rocha](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bAndreas%5d+%5bRocha%5d)
 
@@ -148,7 +148,7 @@ The two humans still huddled in front of her, clutching each other, seemingly im
 
 She looked back to the mother, that angry face already softening and seeking to reassure her wailing child. *These mortals travel from anger to guilt and back again, and what is ever accomplished?* Avacyn looked at the child, its wailing unabated. *How short these mortals live.* Today this was the small form of a child. Tomorrow it would be a man, dirty, uncouth, prone to anger and cruelty. The day after its flesh would be wriggling worms, worms writhing in the dust...
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_shgJojj4Rs.jpg)
+![](https://i.ormos.uk/05/0d/050d0c80ce8049e45514427df57c114b84e82980056d065b82a41d65deada5d7.jpg)
 
 Art by [Steven Belledin](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSteven%5d+%5bBelledin%5d)
 
@@ -170,7 +170,7 @@ Macher had no doubt Avacyn existed, of course. He had seen her, had seen her ang
 
 Those thoughts he could not escape.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_AhigHOQxTp.jpg)
+![](https://i.ormos.uk/74/a2/74a2dae80b3ec47b6cfcc27af3aa4723bcd1e822b3a196ffdf6ba86d1212e9b3.jpg)
 
 Art by [Christine Choi](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChristine%5d+%5bChoi%5d)
 
@@ -216,7 +216,7 @@ She continued, ignoring him. "The more interesting question is..." she paused, a
 
 Even through his fear and closed eyes, he could sense a luminescence drawing close. A chill shook his spine and he screamed. The scream subsided, and he heard a whispered "Soon," as a light, feathery touch brushed his face. A flapping of wings, and the luminescence vanished. It was a long time before he opened his eyes. He lay there huddled through the night, cloaked in terrifying certainty about the nature of his god.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_Dt8mafr3Ih.jpg)
+![](https://i.ormos.uk/f4/d4/f4d4458171bbe0ea3fa88353a884065c3c0084031ba6fa1925c79d4c8039b731.jpg)
 
 Art by [Vincent Proce](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bVincent%5d+%5bProce%5d)
 
@@ -230,7 +230,7 @@ His business was booming—never had his smithing been in more demand. He was at
 
 The Cursemute. Everything had changed with the Cursemute, a blessing wrought by Avacyn's magic. Some werewolves had been transformed into wolven servants of Avacyn, the wolfir. But Liont had been cured entirely, and he said his blessings to Avacyn every day. He was back with his family, back in his home. Able to travel to the town, and look people in the eye, and know no fear. The absence of fear was wonderful, the absence of dread and worry and weight, no more constant gnawing clutching at his insides. No more staring up at the moon, wondering if night would bring the darkness, the true darkness. All dissipated into the light, thanks to Avacyn's benevolent power. He had a *life* again. A life with his family.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_H4BkTzKYL9.jpg)
+![](https://i.ormos.uk/62/a7/62a743c3af67b34a493e1f057f807a6d2c26b4a9adb3c3a31b4f61046ab123f3.jpg)
 
 Art by [Howard Lyon](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bHoward%5d+%5bLyon%5d)
 
@@ -286,7 +286,7 @@ Liont opened the door. Suppressed reality burst forth into vision. He saw what w
 
 *Who had done this?* He knew who had done this. Feverish images rose in his mind. The snarling, the screams, the claws raised high in the moonlight...he lifted his head and howled his agony into the cold winter sun, the sun that followed the hunter's moon.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_A6LT8AmdaY.jpg)
+![](https://i.ormos.uk/d8/e6/d8e66987bc71856344bb750fb4ea05a16cf902f6220ccb7f381a60c3fc4d5ad2.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDaarken%5d)
 
@@ -298,7 +298,7 @@ Liont looked up, staring at the figure hovering above him, a figure with wings a
 
 His voice croaked with pain, the words barely able to form, "Please...please." The angel, perhaps it was Avacyn herself, did not respond, did not even seem to hear him speaking. She pointed her spear at him, and the tip grew bright, brighter, brighter than the sun overhead, and a lancing energy struck him in the chest, burning away clothes and skin.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_T78MpUS8nZ.jpg)
+![](https://i.ormos.uk/cd/b3/cdb3b2d68ac4677df545df7f789a303dfb58b6f87a8a9b26b2a3c5f87e0657cb.jpg)
 
 Art by [Greg Staples](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bGreg%5d+%5bStaples%5d)
 
@@ -316,7 +316,7 @@ The angel pointed her spear at him again. Her lips turned up as she spoke the la
 
 *A storm is coming*, Sigarda thought. Lightning flashed in the dark gray sky, but no thunder ever came. It was unusual to see a storm in the middle of the cold winter, the season dominated by the hunter's moon. The air had hung heavy for days, the gray clouds unmoving, and now there was lightning without thunder, a storm without rain. Sigarda looked out over large swaths of the forest and was uneasy.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_P0rlvsPu4q.jpg)
+![](https://i.ormos.uk/d0/52/d052cf1b8e6cf4a9d930db8f27c7097b03379664314afdb73e1b197345b21c4b.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -328,7 +328,7 @@ A lightning flash lit the dark sky, and another, and in between the flashes of l
 
 Slight Bruna, dressed in blue and white light armor with a flowing silk cloak trimmed in red lace. She wielded her staff, and its tip was already glowing with power, as if to strike down an enemy. Tall Gisela, cloaked in the red and white of her Goldnight flight, her twin blades already out of their sheaths. *They are prepared for battle*, Sigarda thought. She thought then of their other sister, the one who had died a thousand years ago, and she shivered.
 
-![](http://media.wizards.com/2016/images/daily/cardart_AVR_Bruna-Light-of-Alabaster.jpg)
+![](https://i.ormos.uk/44/e8/44e80d8a3e0f31f3fe3e275c741e7594f389dc1e0cfb42bc39c1d893767d0600.jpg)
 
 [Bruna, Light of Alabaster](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bruna%2C+Light+of+Alabaster) | Art by [Winona Nelson](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 
@@ -352,7 +352,7 @@ When the two angels had landed in her solar, they had stood very close together,
 
 The two angels continued to move to her sides, each one on the edge of her peripheral vision. Sigarda could not believe her sisters would attack her, but the only rational explanation for their tactics was in preparation for an attack. Sigarda had never fought either of her two sisters, but she was confident she could handle Bruna as long as she could get to her scythe. Bruna was not especially skilled in direct combat. Her strengths lay in other areas. Gisela, on the other hand...Gisela would be a problem.
 
-![](http://media.wizards.com/2016/images/daily/cardart_AVR_Gisela-Blade-of-Goldnight.jpg)
+![](https://i.ormos.uk/b8/e5/b8e5a64ff8844d929fd8f5acdb10633cdd0af8c077e46da8d185c96a4864a81f.jpg)
 
 [Gisela, Blade of Goldnight](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gisela%2C+Blade+of+Goldnight) | Art by [Jason Chan](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Chan%22%5d)
 
@@ -408,7 +408,7 @@ At the mention of their names, her two sisters spoke.
 
 "Everlasting light," said a voice behind her, though she could not tell which angel said it. Or perhaps both said it at the same time.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_MkPi3K9BtS.jpg)
+![](https://i.ormos.uk/2c/51/2c51c20c4e475e6ef0260df928ac9917c60cd6b55f38229d181aff166b75ec3a.jpg)
 
 Art by Zezhou Chen
 
@@ -436,7 +436,7 @@ She could not describe it, could not explain it. In a moment all her love and ca
 
 But after Avacyn left them on that dark meadow, so had the anger. And it had never come back, and ultimately all Kelse cared about was that she had her child back, her wonderful joy. *Now I just need to find him again.*
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_9y5HIzDmTS.jpg)
+![](https://i.ormos.uk/f7/a0/f7a0d97a68298abccf3acf0ccb5965a06e0e9a444acda52ab03c96a29dc427a8.jpg)
 
 Art by [Cliff Childs](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bCliff%5d+%5bChilds%5d)
 
@@ -450,7 +450,7 @@ The torch lights suddenly all died, their flames extinguished. It was not the wi
 
 Angels flew above them.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ofc6hlDKZb.jpg)
+![](https://i.ormos.uk/40/f7/40f73ae45acd352cd6bcb6a2689419701898086f35ba5819c17ddb273a536cb2.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bTyler%5d+%5bJacobson%5d)
 
@@ -472,7 +472,7 @@ Kelse looked up, and noticed the angel who had begun the destruction staring bac
 
 "You do not need to pray your lies to me, creature. I'm right here in front of you." Kelse heard the voice just above her. She looked up, and saw an angel dressed in black, her wings steeped in blood red, her eyes dark and pitiless, nothing like the loving eyes she had seen just a few months back. The voice was familiar and strange together, with some type of accent marring her words.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_JKW38cUCxR.jpg)
+![](https://i.ormos.uk/d0/3d/d03d7e7f38e58dd5dcba201d5076f8fb926ddae2a200662eeb4b19ab11d75635.jpg)
 
 Avacyn, the Purifier | Art by [James Ryman](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJames%5d+%5bRyman%5d)
 
@@ -504,7 +504,7 @@ The sky whispered to her. The rivers, the trees, the grass, the moon. All whispe
 
 She looked at the moon, and the moon whispered such beautiful words. *All will burn. All will bleed.* Avacyn repeated the words to herself, a soothing song filling her head with joy. *All will burn. All will bleed.* She laughed and smiled as her angels continued the great work in the burning village.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ExRPnMojKR.jpg)
+![](https://i.ormos.uk/51/14/51145bd12866082f206ae3314d4e92543762980bbef22ed2d2eab7a8dfcc9d9a.jpg)
 
 Art by [Johannes Voss](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJohannes%5d+%5bVoss%5d)
 

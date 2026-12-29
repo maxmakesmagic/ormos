@@ -53,13 +53,13 @@ render_recovery:
 ---
 The first Grand Prix of the weekend here in Shizuoka is in the books! Without further ado, let's take a quick look at the key moments which defined this Legacy Grand Prix!
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day2_Delver.jpg)
+![](https://i.ormos.uk/ab/36/ab3605656eec58e4bad2e3a49431a5f5779ed3c5a6fbdf34aacacfa4b835e800.jpg)
 
 # Top 100 Metagame Breakdown
 
 It's not very often we get a Legacy Grand Prix so we'd like to provide an overview of the metagame while we can! When Day 2 started - in Round 9 - we took a look at the top 50 tables and found out what the top 100 players were playing. By doing so, we have the archetypes for everyone with a 6-1-1 record or better, as well as about 20 players who made the Day 2 cut with a 6-2 record (they were also more likely to make the Top 8 than the other 6-2 players considering their tiebreakers were higher).
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day2_Opening.jpg)
+![](https://i.ormos.uk/63/82/63821b29866ff7cfed13c2fcca41fa1eff3ad16751f6c9301db9365305e261c3.jpg)
 
 Anyway, here's the Top 100 after Round 9…
 
@@ -193,7 +193,7 @@ What this also meant is that Dragon Stompy is no more (because the Dragons have 
 
 Chinese Taipei competitor Huang Ta Chi piloted Blue-Red Wizards to a perfect 8-0 record in Day 1, and he thanked [Risk Factor](https://web.archive.org/web/20181201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Risk+Factor) for providing him with a steady stream of damage and spells to trigger prowess with. "It's 8 damage or 6 cards, or half of each of those, in exchange for one [Risk Factor](https://web.archive.org/web/20181201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Risk+Factor) and a useless land. Overall, I think that's a pretty good deal. Since Prowess is also a theme in Blue-Red Wizards, I'm appreciating the triggers too!"
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day2_Huang.JPG)  
+![](https://i.ormos.uk/34/05/34052cf79fd0607fb347163591b7b25c206941e2436943d59074cccb0d394fad.jpg)\
 *Huang was the only non-Japanese player to achieve the perfect 8-0 record in Day 1, thanks to [Risk Factor](https://web.archive.org/web/20181201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Risk+Factor)!*
 
 <section class="archive-deck" data-deck id="huang_da_chis_blue-red_wizards">
@@ -354,7 +354,7 @@ However, that was not all. Tsumura's old friend and teammate, Yuuta Hirosawa, al
 
 Both Tsumura and Hirosawa have been friends for over a decade, having first participated in Pro Tour San Diego together. It was a Two-Headed Giant Pro Tour, and that collaboration eventually flourished into a lifelong friendship. Since then, they’ve always teamed with each other, and playtested with each other. Now, they’ll finally be back to attend the next Pro Tour together just like the good old days.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day2_TsumuraHirosawa.jpg)
+![](https://i.ormos.uk/ba/eb/baeb8bada0f6fc3c53c0fb20dcca2f806c9f4d8aabf36d29988a9a040f632d86.jpg)
 
 For additional reading, check out [this piece](/en/events/2016/gpkyo16/longtime-friends) about this pair of Lifelong Friends and be inspired by this tale of a lifetime.
 
@@ -368,6 +368,6 @@ What’s a genuinely all-rounded player Kakumae was, to be adept is any format h
 
 Piloting Eldrazi Stompy, he had to defeat Akihiko Shiota in the quarterfinals, and then Takahiro Ishikawa in the semifinals, followed by Hiroyuki Kaga in the finals. After stomping through the competition, all he had left to do was lift his trophy and smile for the camera once more.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_TrophyShot2.jpg)
+![](https://i.ormos.uk/e1/f9/e1f97d647bdfa6e38074434130810e43a6c5b052bbf2968e8ab81ef488164905.jpg)
 
 Congratulations to Teruya Kakumae, for winning Grand Prix Shizuoka (Legacy) 2018!

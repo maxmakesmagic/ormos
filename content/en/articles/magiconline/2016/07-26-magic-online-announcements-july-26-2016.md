@@ -88,7 +88,7 @@ Check in weekly for the latest updates!
 
 *Eldritch Moon* Prerelease comes to *Magic Online* July 29 at 10:00 a.m. PT/5:00 p.m. UTC! Play in Leagues and Drafts up until the conclusion of Prerelease festivities on August 1, 10:00 a.m. PT. After that, *Eldritch Moon* will be available in the *Magic Online* store as well as scheduled events, Leagues, and queues!
 
-![](http://media.wizards.com/2016/images/daily/en_AHg3NcDQsi.png)
+![](https://i.ormos.uk/05/51/05511dad194acbd3f0b08a7c6d938465fc66259fab4f8cb2881d9ee10c10f253.png)
 
 Get the full event details and a crash course on *Magic Online* Prereleases [here](/en/articles/magiconline/2016/07-25-eldritch-moon-digital-prerelease).
 

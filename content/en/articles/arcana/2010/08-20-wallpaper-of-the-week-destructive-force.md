@@ -74,7 +74,7 @@ This week's wallpaper features Jung Park's Destructive Force artwork from *[**Ma
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/f7/f5/f7f5c78e3607887a33043ae34d0196947f4e441412ef48c34219a13d80f52663.jpg"><img alt="Destructive Force" src="http://media.wizards.com/images/magic/daily/arcana/520_thumb.jpg" title="Destructive Force"></a>
+    <a href="https://i.ormos.uk/f7/f5/f7f5c78e3607887a33043ae34d0196947f4e441412ef48c34219a13d80f52663.jpg"><img alt="Destructive Force" src="https://i.ormos.uk/53/63/53638c222466541ba6db9cf46548cd6f662a0d8e46a58f6353f3c1c8356c485f.jpg" title="Destructive Force"></a>
     <ul>
       <li><a href="https://i.ormos.uk/af/95/af954f3ae98f1ff7e6d4626e310f716db7f9cee039bad432a17c2a7d419311f8.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/f7/f5/f7f5c78e3607887a33043ae34d0196947f4e441412ef48c34219a13d80f52663.jpg">1280x960 pixels</a></li>

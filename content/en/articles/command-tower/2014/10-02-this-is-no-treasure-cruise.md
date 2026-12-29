@@ -69,7 +69,7 @@ incomplete_deck_download_links:
 ---
 When *Return to Ravnica* rolled around I was annoyed: It wasn't until *Gatecrash* that I could celebrate the return of my guild, the Boros. Learning about *Khans of Tarkir* and taking [the clan quiz](https://web.archive.org/web/20141002000000/http://promos.wizards.com/chooseyourclan/) confirmed I had a new group of heroes to play as: the Abzan.
 
-![](http://media.wizards.com/2014/images/daily/cardart_abzanwarrior_tok.jpg)
+![](https://i.ormos.uk/f6/a8/f6a834280c6d0f3d720d84454f746348e48df41420a095a5d5b968e9b6ef77d4.jpg)
 
 Warrior Token | Art by [Ryan Barger](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Ryan%20Barger%22])
 

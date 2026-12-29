@@ -91,13 +91,13 @@ It was the final round of day one at [Grand Prix–Nashville](/en/events/2010/gp
 
 The game had been looking rough for me for a while, I had dealt some early blows, but Osyp had [Arrest](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)ed or [Grasp of Darkness](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness)ed all of my best creatures—including my [Steel Hellkite](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite). 
 
-![](http://media.wizards.com/images/magic/daily/li/li119_hellkite.jpg)  
+![](https://i.ormos.uk/17/e2/17e2610fab0d04c4328000772835f96ab1fa4645d4af31d38e829357d8ace064.jpg)
 
 However, when I drew a [Slice in Twain](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+in+Twain) to free my [Steel Hellkite](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite) I started feeling pretty good about my chances. I attacked in with my 5/5 flyer and it ate one of Osyp's smaller creatures. A couple more turns and Osyp would surely be dead.
 
 He untapped, then cast [Sunblast Angel](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblast+Angel)—nuking my [Steel Hellkite](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite) and adding a pretty scary 4/5 flyer to his side of the board.
 
-![](http://media.wizards.com/images/magic/daily/li/li119_sunblast.jpg)  
+![](https://i.ormos.uk/74/11/7411464ec982d5b0e03ebabf3a97c04f27014a50f195bf2dbb5d60d57bf1f50c.jpg)
 
 I was out of evasion creatures at this point, but I did have a [Galvanic Blast](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) (with metalcraft). So, I attacked with all of my remaining creatures into Osyp's board of [Sunblast Angel](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblast+Angel) and [Clone Shell](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone+Shell)—hoping to trade one of my creatures and my [Galvanic Blast](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) for his 4/5 flyer.
 
@@ -105,7 +105,7 @@ But that was not to be. Osyp blocked my largest creature with his [Clone Shell](
 
 The [Clone Shell](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone+Shell) hit the bin and Osyp revealed a [Glimmerpoint Stag](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmerpoint+Stag).
 
-![](http://media.wizards.com/images/magic/daily/li/li119_cloneAndStag.jpg)  
+![](https://i.ormos.uk/ff/56/ff56e0c45f80ba8eeb7d16535128c6b880ac68a730e992ddd1e2ef89c4a7f229.jpg)
 
 That [Glimmerpoint Stag](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmerpoint+Stag) removed Osyp's [Sunblast Angel](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblast+Angel) from the game, only to return a few moments later to leave me without a board.
 
@@ -115,7 +115,7 @@ A Shell Game
 
 Let's start our tour through the imprint cards in *Scars of Mirrodin* by taking a closer look at [Clone Shell](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone+Shell)!
 
-![](http://media.wizards.com/images/magic/daily/li/li119_clone.jpg)  
+![](https://i.ormos.uk/57/e6/57e6beb0eaf3c99a7b83035deca68581975962015f609daa4e76b31b657f6967.jpg)
 
 There are, of course, times when [Clone Shell](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone+Shell) is absolutely devastating. When you flip up that [Glimmerpoint Stag](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmerpoint+Stag) to remove your [Sunblast Angel](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblast+Angel) from the game after your opponent attacked with every one of his creatures, then you are going to feel pretty good.
 
@@ -143,7 +143,7 @@ The one big plus to [Clone Shell](https://web.archive.org/web/20101130000000/htt
 
 Like a Vat out of Hell
 
-![](http://media.wizards.com/images/magic/daily/li/li119_vat.jpg)  
+![](https://i.ormos.uk/6d/a1/6da1c84338598622cd306eeb00a422bae6b9025ec9195c76ffd1178d801f4af8.jpg)
 
 When I first saw [Mimic Vat](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) I didn't know what to make of it. 
 
@@ -165,13 +165,13 @@ Prototype Portal
 
 [Prototype Portal](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype+Portal) has gotten very mixed reviews. I know some players who absolutely swear by it and will first-pick it over all but the best cards in the set. I know other people who won't even play it unless they are struggling for cards.
 
-![](http://media.wizards.com/images/magic/daily/li/li119_portal.jpg)  
+![](https://i.ormos.uk/06/e3/06e30d4e1b60195ed4ef96d50e88d842e10f3d5a0d04b503726e1dd0e6c2be70.jpg)
 
 There are the pipe dream scenarios, where you imprint something like a [Mindslaver](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) onto your [Prototype Portal](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype+Portal) and then your opponent never enjoys another turn for the rest of the game.
 
 Or you imprint a fantastic creature like a [Wurmcoil Engine](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine), or a [Myr Battlesphere](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere), onto it and quickly bury your opponent under a mass of bomb rares.
 
-![](http://media.wizards.com/images/magic/daily/li/li119_3Cards1.jpg)  
+![](https://i.ormos.uk/dd/06/dd062b131c95145402559e660757ed1f5fac5247bfa1229cf73dd4611e68d48f.jpg)
 
 Or, a bit more mildly, you could imprint something like a [Saberclaw Golem](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saberclaw+Golem) and over the course of a few turns develop an army that your opponent simply cannot deal with.
 
@@ -181,7 +181,7 @@ If you play a [Prototype Portal](https://web.archive.org/web/20101130000000/http
 
 In order to get any sort of value out of your [Prototype Portal](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype+Portal), you will need to activate it at least twice (or activate it once and have your opponent use a [Shatter](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) effect on it).
 
-![](http://media.wizards.com/images/magic/daily/li/li119_14.jpg)  
+![](https://i.ormos.uk/cb/67/cb672aaea5cfd1bd190407e2d8abe7b3a7fde847e33d97165d2fbd346430f79a.jpg)
 
 And even if your opponent doesn't have a way to deal with your [Prototype Portal](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype+Portal) when you cast it (or chooses not to deal with it because he or she is expecting to beat you quickly), if you imprint a [Saberclaw Golem](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saberclaw+Golem), you are going to need to spend a total of fourteen mana. This effectively uses up the entirety of your fourth, fifth and sixth turns before you've gotten an advantage in cards—and that's to say nothing about how far behind you are on time after having spent those critical turns just trying to pump out [Saberclaw Golem](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saberclaw+Golem)s.
 
@@ -197,11 +197,11 @@ Imprinting a [Tumble Magnet](https://web.archive.org/web/20101130000000/https://
 
 Imprinting one of the [Spellbombs](https://web.archive.org/web/20101130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;name=+%5BSpellbomb%5Damp;set=%5B%22Scars+of+Mirrodin%22%5D) is a pretty good way to extract value from your [Prototype Portal](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype+Portal) as you will be able to rip through your deck without tying up too much of your mana.
 
-![](http://media.wizards.com/images/magic/daily/li/li119_spellbombs.jpg)  
+![](https://i.ormos.uk/a9/8e/a98e379abfeaf4a659f3a1ef7498a712180834d5ad427acd516a4e2f67c1f445.jpg)
 
 A [Perilous Myr](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr) is an excellent card to imprint on a [Prototype Portal](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype+Portal). [Sylvok Replica](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Replica) and [Rust Tick](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rust+Tick) both go nicely with the copy-generating artifact. And even [Wall of Tanglecord](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Tanglecord) can be a pretty great card to duplicate time and time again. I mean, a board full of 0/6 creatures that can gain reach is pretty tough to get past.
 
-![](http://media.wizards.com/images/magic/daily/li/li119_lotsOfTanglecord.jpg)  
+![](https://i.ormos.uk/5d/81/5d81216e3f57cc8499c650edcde27078666bb9a77584a60ca66a9cb21f854074.jpg)
 
 Especially when you are able to play spells pretty much as normal.
 
@@ -211,7 +211,7 @@ Strata Scythe
 
 I'm not usually the biggest fan of Equipment, especially slower pieces of Equipment, but [Strata Scythe](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strata+Scythe) is pretty hot.
 
-![](http://media.wizards.com/images/magic/daily/li/li119_strata.jpg)  
+![](https://i.ormos.uk/c7/06/c706762f616f58bd89a7fb07b39c83ece2d2d6cf80692c50a158786ee6426676.jpg)
 
 A single hit with a [Strata Scythe](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strata+Scythe) equipped creature can be pretty painful. If your opponent doesn't have any removal / [Tumble Magnet](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet)s on hand—allowing you to get in multiple hits with [Strata Scythe](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strata+Scythe) equipped creatures, then you are probably going to walk away with a win.
 
@@ -227,7 +227,7 @@ Semblance Anvil
 
 I once tried playing [Semblance Anvil](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Semblance+Anvil) in a [Golem Foundry](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Foundry) deck that featured twenty-one artifacts. The only times I ever used it were to power up my Golem Foundries (or to sacrifice to [Throne of Geth](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Geth)). 
 
-![](http://media.wizards.com/images/magic/daily/li/li119_anvil.jpg)  
+![](https://i.ormos.uk/d9/c2/d9c2c98d5a3cc8fc5d2f118282a385743e46a12d089ebb6517d16c7256a8805e.jpg)
 
 There are certainly plenty of opportunities to do nutty things with a card like [Semblance Anvil](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Semblance+Anvil) in Constructed. There you can choose the perfect set of sixty cards to abuse the ability to cast deeply discounted spells. You just can't do that in Limited. 
 

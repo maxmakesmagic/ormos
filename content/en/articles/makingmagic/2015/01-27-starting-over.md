@@ -121,7 +121,7 @@ I pull out my iPhone and pull up my list. Richard starts staring intently at my 
 
 "Okay, I'm doing a really bad job of hiding the future."
 
-![](http://media.wizards.com/2015/images/daily/cardart_timereversal.jpg)
+![](https://i.ormos.uk/2e/f1/2ef1fe374a6962820ecc1ebfd888aae830d36e9d313e5e9eac656463a1d33c0d.jpg)
 
 [Time Reversal](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Reversal) | Art by [Howard Lyon](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Howard+Lyon%22%5D)
 
@@ -195,7 +195,7 @@ Richard keeps staring.
 
 "Yes. That was one of our inspirations. Most humanoid creatures have a race they belong to—we added in Human—and a class representing the role they fill. So, Human Wizard or Goblin Warrior."
 
-![](http://media.wizards.com/2015/images/daily/cardart_goblinrabblemaster.jpg)
+![](https://i.ormos.uk/04/44/0444523f5a8e2cc975566d4a6b098271a096230fc3fa1153f322f2e856d639bb.jpg)
 
 [Goblin Rabblemaster](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) | Art by [Svetlin Velinov](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Svetlin+Velinov%22%5D)
 
@@ -227,7 +227,7 @@ Richard keeps staring.
 
 "I'm not done yet. It has been over twenty years. We also have keyworded a bunch of abilities. The [Serra Angel](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) ability is now called vigilance. Being able to attack the turn you play is called haste. The [Thicket Basilisk](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thicket+Basilisk) ability is called deathtouch, although without the wall rider. The [Giant Spider](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider) ability is called reach. Intimidate is kind of like fear except the color that can block it is whatever matches the color of the creature it's on. There's also a few abilities from cards you haven't made yet. Lifelink allows you to gain life for every damage you deal. Double strike allows you to have first strike damage and still have normal damage. Indestructible, well, can't be destroyed."
 
-![](http://media.wizards.com/2015/images/daily/cardart_serraangel.jpg)
+![](https://i.ormos.uk/60/cf/60cf57f645d22d061301520a903b3b245d83cfe8ce49cd78dbe2f13693d5342a.jpg)
 
 [Serra Angel](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) | Art by [Greg Staples](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Greg+Staples%22%5D)
 
@@ -245,7 +245,7 @@ Richard keeps staring.
 
 "Be careful with the art. Got it."
 
-![](http://media.wizards.com/2015/images/daily/cardart_bloodartist.jpg)
+![](https://i.ormos.uk/2b/2c/2b2c2f594677a26184b5b6770aad18a1ddc2c4fc002a05a8af5c8e777df008a6.jpg)
 
 [Blood Artist](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) | Art by [Johannes Voss](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Johannes+Voss%22%5D)
 
@@ -293,7 +293,7 @@ I showed Richard an example of the *Future Sight* card frame on my phone.
 
 "Yes, if I was starting all over, I would make more of a mechanical break between artifacts and enchantments. I would make all global effects the domain of enchantments. Artifacts just wouldn't do it. In exchange, I would make one use per turn the domain of artifacts. It already has the tap symbol—well, it eventually does—and I wouldn't make any enchantments that are effectively items with effects that you use once per turn, although once-per-turned triggered effects would be fine. I tried to make this change during *Mirrodin* block but the problem was there were too many famous and beloved cards that could never be brought back. It was decided to be too big of a cost, but if we just started from the beginning players would know those cards through this lens. [Howling Mine](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) would just be a blue enchantment, flavored correctly, and the public wouldn't know a world with anything different."
 
-![](http://media.wizards.com/2015/images/daily/cardart_howlingmine.jpg)
+![](https://i.ormos.uk/b1/60/b160c1937089816de859471fd0905f7927fd7c170b0fe2ff363f9b6d529df979.jpg)
 
 [Howling Mine](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) | Art by [Ralph Horsley](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Ralph+Horsley%22%5D)
 
@@ -323,7 +323,7 @@ I showed Richard an example of the *Future Sight* card frame on my phone.
 
 "You've obviously thought a lot about this."
 
-![](http://media.wizards.com/2015/images/daily/cardart_thoughtflare.jpg)
+![](https://i.ormos.uk/78/02/7802d4d4feda3ddcec3188a711f8be64f9e16a6da619dd6cedb22e8a00820f64.jpg)
 
 [Thoughtflare](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtflare) | Art by [David Rapoza](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22David+Rapoza%22%5D)
 
@@ -355,7 +355,7 @@ I showed Richard an example of the *Future Sight* card frame on my phone.
 
 I pull out the memory-wipe stick.
 
-![](http://media.wizards.com/2015/images/daily/cardart_vanishintomemory.jpg)
+![](https://i.ormos.uk/23/14/231456780dd2ca76eba81abad206c45ab94ed2866526e93a3479b5be15052f5a.jpg)
 
 [Vanish into Memory](https://web.archive.org/web/20150127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vanish+into+Memory) | Art by [Rebekah Lynn](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=270831)
 

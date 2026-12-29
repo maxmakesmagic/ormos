@@ -87,7 +87,7 @@ Pikula, having missed induction by a mere handful of votes, stood at 133.
 
 Now you know why Pikula is signing playmats at Grand Prix Mexico City.
 
-**![](http://media.wizards.com/2016/events/gpmex16/GPMexicoCity_16_Pikula1.jpg)**  
+**![](https://i.ormos.uk/50/de/50de0e04f9758db5f72501e5f0fbdef406694cce88ff439681f9629013c24ec3.jpg)**\
 *Chris Pikula got off to a hot start at Grand Prix Mexico City, and was matched against No. 18 Lee Shi Tian at the undefeated table in Round 7.*
 
 That’s the baggage that sits down at the table every time Pikula plays a competitive match of *Magic,* and it’s what has made the game that’s been a part of his life for more than 20 years suddenly so complicated.
@@ -100,5 +100,5 @@ Pikula started out Grand Prix Mexico City undefeated at 6-0. Could this be the w
 
 We’ll see what the cards hold.
 
-**![](http://media.wizards.com/2016/events/gpmex16/GPMexicoCity_16_Pikula2.jpg)**  
+**![](https://i.ormos.uk/a4/ae/a4ae3a5b1edf55cbdff4533d97e7abd1afeae6e82d714ce3a6c3fdf3a1f18849.jpg)**\
 *Chris Pikula*

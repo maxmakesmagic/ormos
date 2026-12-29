@@ -96,7 +96,7 @@ render_recovery:
 ---
 Greetings, humans! As my dwarven skalds would no doubt have told you, were they not eaten on the road by trolls, I am Ethan Mitchellson, the God of Vision Design. It occurred to me that, isolated as you are in the backwater realm of Bretagard, you may not know the saga of how the ten realms of Kaldheim were created, and how I was instrumental in that creation!
 
-![World Tree](https://media.wizards.com/2020/images/daily/c4rd4r7_wN0ncGhEfd.jpg)
+![World Tree](https://i.ormos.uk/98/65/9865dc1ff35db09ab4112371041f027298cf0a51ee294f51ce49e456375c6116.jpg)
 
 Art by: [Anastasia Ovchinnikova](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anastasia%20Ovchinnikova%22%5D)
 
@@ -104,7 +104,7 @@ When building a universe from scratch, it doesn't pay to reinvent the wheel. Cer
 
 Lifting my dry erase marker, which was the size of a mighty oak and was fashioned for me as a gift by the dwarves of Axgard, I made a series of marks upon the whiteboard, each as wide as three oxen lined from nose to tail. The marks formed runes, which translated thusly: "NINETEN REALMS, EACH HOME TO A RACE." The old Norse gods had nine realms. We would do them one better. The old Norse races were a tad ambiguous. Were the Vanir the same thing as the light elves? Were dark elves the same thing as dwarves? Who knows? Our races would be clearly defined by the type lines on their cards. Very neat and tidy. NEAT AND TIDY?! That wouldn't do at all! Glory demands conflict, so we set the ten realms to crash into each other occasionally, enabling bands of mighty warriors from one realm to invade another, leading to battles worthy of song and saga.
 
-![Reckless Crew](https://media.wizards.com/2020/images/daily/c4rd4r7_%20405eOzUJ3q.jpg)
+![Reckless Crew](https://i.ormos.uk/c4/c4/c4c481fe80660fe69ee57592b08a18ac0c7731c8ed5586b49c92e2f2611c5afd.jpg)
 
 Reckless Crew | Art by: [Izzy](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Izzy%22%5D)
 
@@ -251,7 +251,7 @@ Were I to gather a mighty host to invade one of the ten realms, I could do no be
 
 A mono-white deck can be challenging to play in Commander, but songs aren't sung about the mighty frost giant who defeated the human infant in combat. Challenges must be overcome if one is to be worthy of being immortalized in a saga! This deck will enable you to charge into glorious combat. An army of large flying creatures can rarely be blocked, and Lyra's ability to grant your Angels lifelink ensures that you can attack without fear of dying to a counterattack.
 
-![Starnheim Unleashed](https://media.wizards.com/2020/images/daily/c4rc4r7_DzXSp163p3.jpg)
+![Starnheim Unleashed](https://i.ormos.uk/c9/13/c913c8af1a9a7952e9567f1250f4a247a3c2889a4cf536ac650d888db2caefb9.jpg)
 
 Starnheim Unleashed | Art by: [Johannes Voss](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 

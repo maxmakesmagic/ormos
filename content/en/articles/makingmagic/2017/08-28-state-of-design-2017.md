@@ -137,7 +137,7 @@ One of the highlights of last year was that we got better integration between th
 
 # *KALADESH*
 
-![Art by Adam Paquette](http://media.wizards.com/2017/images/daily/bookart_KLD_Paquette.jpg)
+![Art by Adam Paquette](https://i.ormos.uk/09/a5/09a56a5afc99de281b4690b82a0a3bd4731c3a5b89e5ae2609ac2bf1a3028de9.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20170828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bAdam%5d+%5bPaquette%5d)
 
@@ -199,7 +199,7 @@ Above I said four out of five of the block's mechanics were popular. The one tha
 
 # *AMONKHET*
 
-![Art by Titus Lunter](http://media.wizards.com/2017/images/daily/bookart_AKH_Lunter.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/dc/58/dc58d437046f67f4534fe767e2b8e93d96a65d06701056363395caa4b8c22440.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20170828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bTitus%5d+%5bLunter%5d)
 

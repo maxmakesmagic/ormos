@@ -61,7 +61,7 @@ archive_source:
   sha256: 15971927a0ad1e4be606e265311ede79e031f7dbb1ed678d9200bc082da097c1
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/GDS3_Mooney.png)
+![](https://i.ormos.uk/14/38/14383aaf185a00d23e52b3121d7f00e3e94c46ca9ac6bbf83e9f26ea903d7a3d.png)
 
 ## Trial 2
 
@@ -71,23 +71,23 @@ Scored 73/75
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800515_Fleischer.png)
+![](https://i.ormos.uk/b9/2f/b92f00e2f5d2db62f538db49c9064a6fa261bdb439f416b219c13cc3ba5197bf.png)
 
 Guest judge Ethan Fleischer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -297,23 +297,23 @@ One of the things I monitored in the design tests was how many cards would lead 
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800517_Janson.png)
+![](https://i.ormos.uk/8a/50/8a50e56d4f041b8157244a457b9f2a0d95728c72f796020cefa51c5760f78164.png)
 
 Guest judge Alexis Janson
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -486,23 +486,23 @@ Chris, you're one of the designers to improve this week over last. You have a wo
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800522_Forsythe.png)
+![](https://i.ormos.uk/e0/b6/e0b6d488d5b0318a06f43fa3824d616043ea5e2fb5b747cd946d941d0ea21175.png)
 
 Guest judge Aaron Forsythe
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -681,23 +681,23 @@ Chris, you have great ideas, but they're often overly complicated, or fidgety, o
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800523_Robins.png)
+![](https://i.ormos.uk/9b/a7/9ba7e5fa1a8ce50065d59a8ad01ded844159f887df1fb0d2045d042ea7314ef2.png)
 
 Guest judge Jules Robins
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -872,23 +872,23 @@ Chris, I can see you focused this week on having more playable designs (although
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800528_Helland.png)
+![](https://i.ormos.uk/a6/36/a636862046d712aca83d30534e3c0c0c4e16a8f91b0f7417a75547cce7446e55.png)
 
 Guest judge Jenna Helland
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -909,7 +909,7 @@ Mark Rosewater
 
 **Glimpse the Void** (Uncommon)  
  1WW  
-![Elf](https://media.wizards.com/2018/images/daily/C_Elf.jpg)  
+![Elf](https://i.ormos.uk/b0/0b/b00b78d1480a9bc5b79d237b36c4aeb7a779ff3b77c714b89e60f7e4ae734507.jpg)\
  Enchantment  
  When CARDNAME enters the battlefield, exile two target creatures. At the beginning of the next end step, return those cards to the battlefield under their owner's control.  
  Whenever a permanent is exiled by a spell or ability you control, you gain 1 life.  
@@ -929,7 +929,7 @@ This art is a total disconnect for me. The creature doesn't seem white, so it ca
 
 **Mist-Shaper Monk** (Rare)  
  1W  
-![Hammer](https://media.wizards.com/2018/images/daily/B_Hammer.jpg)  
+![Hammer](https://i.ormos.uk/d9/45/d945151ac643b23242a9e39b02ed73ed5af4637d5fcb72b5fcda0c611d7d4c1d.jpg)\
  Creature — Human Monk  
  2/2  
  As long as CARDNAME is tapped, noncreature spells your opponents cast cost 1 more to cast.  
@@ -947,7 +947,7 @@ I don't think you get dinged for a mismatch with the art, but you don't score ma
 
 **Amphin Shaper** (Common)  
  3U  
-![Snakes](https://media.wizards.com/2018/images/daily/A_Snakes.jpg)  
+![Snakes](https://i.ormos.uk/b2/7f/b27fd81d749029ea2d5c70354e1d82b75d94ba5d3fa7524a1bebbe54c810e13f.jpg)\
  Creature — Salamander Shaman  
  3/3  
  When CARDNAME enters the battlefield, until your next turn, target creature loses all abilities and becomes a blue Turtle with base power and toughness 1/1.  
@@ -966,7 +966,7 @@ The art seems a decent fit for your mechanics, although I would have turned the 
 
 **Terraformation** (Mythic rare)  
  4UUU  
-![Wisps](https://media.wizards.com/2018/images/daily/L_Wisps.jpg)  
+![Wisps](https://i.ormos.uk/55/1b/551b4df660ddd74b26063342b373dcb99e4868436a84e9ca65a06fa38fa7121b.jpg)\
  Enchantment  
  Whenever you play a land, you may have it enter the battlefield as a copy of any creature on the battlefield, except it's still a land.  
 *Few possess the ego required to wish the world remade in their image. Even fewer possess the mind necessary to make it so.*
@@ -985,7 +985,7 @@ I like this card. I liked it when Scott submitted it for his design test. In the
 
 **Gobbling Goo** (Common)  
  2B  
-![Blob](https://media.wizards.com/2018/images/daily/H_Blob.jpg)  
+![Blob](https://i.ormos.uk/e0/15/e0151f03c8648db82b2f936a4ce2d877d29e1fc1bfc6e20f7a0625cdd4df4491.jpg)\
  Creature — Ooze  
  2/2  
  Deathtouch  
@@ -1006,7 +1006,7 @@ Oozes can definitely be black and this creature is a fine Ooze design. (I person
 
 **Kellmoth, Sower of War** (Mythic rare)  
  4BBB  
-![Huge](https://media.wizards.com/2018/images/daily/F_Huge.jpg)  
+![Huge](https://i.ormos.uk/45/30/4530381ffe0380432ad916a00d05c4c4156961dbfc4481e3f310c66ba1b737fa.jpg)\
  Legendary Creature — Demon Avatar  
  6/4  
  Flying, trample  
@@ -1029,7 +1029,7 @@ The art is a decent match-up. The art shows a giant Demon and the card is a gian
 
 **Intrusive Armasaur** (Uncommon)  
  3R  
-![Stairs](https://media.wizards.com/2018/images/daily/K_Stairs.jpg)  
+![Stairs](https://i.ormos.uk/9d/e4/9de4f2489ff6be0cfd902fe665650fb1c93b9465b36df262f190b33745f17563.jpg)\
  Creature — Dinosaur  
  2/2  
  When CARDNAME enters the battlefield, target tapped land an opponent controls doesn't untap during its controller's untap step for as long as you control CARDNAME.  
@@ -1047,7 +1047,7 @@ This is another card where the tie between the art and the mechanic is tentative
 
 **Self Infliction** (Rare)  
  1R  
-![Cauldron](https://media.wizards.com/2018/images/daily/E_Cauldron.jpg)  
+![Cauldron](https://i.ormos.uk/79/c2/79c238145fa56df5957577fa408237297d2421ec1fe1750e3b18efd9389805e1.jpg)\
  Sorcery  
  Choose any target. Until end of turn, whenever a source you control deals damage to you or a permanent you control, CARDNAME deals that much damage to the chosen target.  
  CARDNAME deals 2 damage to you.  
@@ -1067,7 +1067,7 @@ The art match isn't strong, but its serviceable. I'm more focused on the mechani
 
 **Tracker's Trail** (Common)  
  1G  
-![Mask](https://media.wizards.com/2018/images/daily/J_Mask.jpg)  
+![Mask](https://i.ormos.uk/b1/e0/b1e0e6a5c7d63021e6727c3d22c7eb2165e9c51532d3a4f1f82caaa6d89eb010.jpg)\
  Sorcery  
  Reveal the top five cards of your library. You may put a land card from among them into your hand and/or a creature card from among them on top of your library. Put the rest on the bottom of your library in any order.  
 *"I know this path well, so stay close. The beast should be just up ahead."*
@@ -1084,7 +1084,7 @@ This does a good job of matching its art and mechanical constraint. I agree with
 
 **Swallow Whole** (Uncommon)  
  3G  
-![Teeth](https://media.wizards.com/2018/images/daily/D_Teeth.jpg)  
+![Teeth](https://i.ormos.uk/37/0a/370a0ab1db01a66a4c2c67a927356f10516ba3ed58875df72c9bbb9b54a45fbc.jpg)\
  Enchantment — Aura  
  Enchant creature you control  
  When CARDNAME enters the battlefield, exile target creature with toughness less than or equal to enchanted creature's toughness until CARDNAME leaves the battlefield.  
@@ -1114,23 +1114,23 @@ Chris, we're down to the final challenge. You've had a few challenges where you 
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800530_Nagle.png)
+![](https://i.ormos.uk/e6/3e/e63e7a649a77f5f161d041ad926b85a9fdfa45b58f5d443ff880a5e6cb24f2a1.png)
 
 Guest judge Ken Nagle
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 

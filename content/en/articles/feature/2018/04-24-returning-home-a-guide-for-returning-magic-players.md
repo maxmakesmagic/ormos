@@ -79,7 +79,7 @@ Or just read it all and take a trip down memory lane with the rest of us. There'
 
 Welcome home.
 
-![Magic](https://media.wizards.com/2018/images/daily/gcYrmy5q9f.png)
+![Magic](https://i.ormos.uk/46/fe/46fe55e1e9c4612808c24d319d7fe879644b4a1145c4b050890c1f935f2cb1ea.png)
 
 # For Everyone
 

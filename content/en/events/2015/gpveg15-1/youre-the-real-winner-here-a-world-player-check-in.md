@@ -58,7 +58,7 @@ The first up was Ryuuichi Shirakihara, who flew here from Japan. You might ask w
 
 Even though Shirakihara is still playing in the main event, he almost sees that as secondary to signature-collecting pursuits. He wasn’t half as interested talking about his draft deck (which had three, *THREE* [Indomitable Archangel](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Archangel)s), as he was to talk about what he scored from Artists Alley.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15_realwinner_ryuuichi-shirakihara.jpg)  
+![](https://i.ormos.uk/62/c5/62c586881332d522ed86b796b181c77a31e55f84e0ea25082175ecfce37b41ef.jpg)\
 *Ryuuichi Shirakihara*
 
 “I have 500 signatures, and ten alters! 500!” Part of those 500 signatures is his artists’ playmat he’s gotten signed. He’s only missing five artists marks and between rounds he’s trying to get the last few. His favorite artists are rk post and Anson Maddocks, and was waiting on a drawing from post as we spoke. He couldn’t wait to get his hands on it.
@@ -69,7 +69,7 @@ The same could be said for two Swiss travelers, Michael Meier and Julian Felix F
 
 Though they are both in the second day and very much in contention, for them, this trip is much more than *Magic*. “I mean, one reason I came here was just to be a part of all this!” Flury said. Though there will be *Magic*-event chaining soon, as Flury is currently seeking to be the captain of the Swiss National Team for the World *Magic* Cup, this trip has already been a rousing success.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15_realwinner_meier-flury.jpg)  
+![](https://i.ormos.uk/e5/35/e5355eda6537b21bc6d966ff3d4abbddc03c07d96dcf35ada98b85064774fa46.jpg)\
 *Michael Meier and Julian Felix Flury*
 
 Meier said the highlights of his trip so far were San Diego, Monument Valley, and the Grand Canyon. “This country is really big,” he said, quite matter-of-fact. Many of Meier’s dreams of the trip have already been fulfilled, and he was sitting at 9-1 to boot.
@@ -92,7 +92,7 @@ Then, Padierna said, something happened that changed everything for him. Somethi
 
 After that moment, everything went off without a hitch. Padierna went into Round 9 on the bubble, but said to his opponent, “Just so you know, I’m going to concede no matter what. I’m going to go get married.” This event was already what Padierna wanted it to be. He went back to his hotel, and suited up.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15_realwinner_wedding.jpg)  
+![](https://i.ormos.uk/98/39/983975ce2a47d39c4d30d1ea97624c80cb08597fdb8dc37285082ab2521c65ac.jpg)\
 *Jorge Padierna, his new bride Lucy, Judges Jorge Lopez and Alejandro "Vaquero" Reynoso, Erika Orozco, and Judge Hector Fuentes*
 
 As Hector Fuentes recounted to me, the wedding was amazing. “The chapel was perfect. Tons of singing. Elvis was singing; everybody had to sing at least a little bit too. Some great cheesy phrases like ‘Do you promise to love her tender?’” He continued, “It was everything we thought it’d be. I mean, who doesn’t want a sweet wedding like that?” Maybe that is the most American experience ever—getting married by Elvis.

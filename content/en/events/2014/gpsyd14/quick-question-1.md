@@ -54,7 +54,7 @@ render_recovery: []
 ---
 **In *Magic 2015* sealed deck, would you prefer to play or draw?**
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_JakeHart.jpg)
+![](https://i.ormos.uk/3e/8d/3e8d597fe4f5ee37b3ca93d3ceddfbbff952667891f0904b1d0df75b603972a7.jpg)
 
 ***Jake Hart:** Play. It's a fast format and this allows the ability to convoke first.* 
 
@@ -62,11 +62,11 @@ render_recovery: []
 
 ***Huang Hao-Shan:** Draw, provided you have enough removal.* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_ChapmanSim.jpg)
+![](https://i.ormos.uk/28/f2/28f2bfa495f9f22c4f6f98d811942023e600ee72329feef8ba25b5363e88b6c8.jpg)
 
 ***Chapman Sim:** Usually draw, unless your deck is aggressive enough.* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_SohWengHeng.jpg)
+![](https://i.ormos.uk/4a/b5/4ab54d28143e4a4608fdfc6dfec16a5ca0a264cd1f8a02164a93380c5cd4d7c9.jpg)
 
 ***Soh Weng Heng:** Play if your cards are fast, draw is you have 6 to 8 removal spells.* 
 
@@ -74,7 +74,7 @@ render_recovery: []
 
 ***Kelvin Chew:** Draw. It allows me to get my lands to play my bombs.* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_PatSullivan.jpg)
+![](https://i.ormos.uk/ff/2e/ff2ea7cdb694d459f6d88b47a2d8716266f55578e8bf8f95090a2a284ac3eb3e.jpg)
 
 ***Patrick Sullivan:** I have a bias towards drawing, but it's deck dependant.spells.* 
 

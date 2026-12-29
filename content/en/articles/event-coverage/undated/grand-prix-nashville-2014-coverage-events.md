@@ -408,7 +408,7 @@ DAY TWO    [10](https://web.archive.org/web/20161127080738/http://magic.wizard
 
 [Grand Prix Nashville 2014 Final Match](#) [Grand Prix Nashville 2014 Semifinals](#) 
 
-[![](http://media.wizards.com/2014/events/gpnas14/gpnas14_twitter.jpg)](https://twitter.com/search?q=%23gpnashville) 
+[![](https://i.ormos.uk/ea/59/ea59d9afa0bd6bbf420317e26ad99bf7455949158814dc95206d4e3e3d7696d8.jpg)](https://twitter.com/search?q=%23gpnashville)
 
 ## FULL COVERAGE ARCHIVE
 

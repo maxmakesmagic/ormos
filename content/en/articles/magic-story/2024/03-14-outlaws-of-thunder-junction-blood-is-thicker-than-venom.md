@@ -232,7 +232,7 @@ Jody's hand connects with Annie's sternum, nearly knocking the wind out of her a
 
 Sliding on its gold-plated belly, skin like thick armor, an enormous rattlewurm slithers through the streets of Saddlebrush. It opens and closes its mouth, flashing giant teeth. Annie's hand tightens around her weapon, muscles tensing for a fight she doesn't want but won't back down from.
 
-![](https://media.wizards.com/2024/images/daily/np0qRvVbbDAx.png) 
+![](https://i.ormos.uk/ea/6d/ea6db813a78d4cf95009706554691c9bb8a5626309aa53b8bc3de696c16260f5.png)
 
 Art by: [Filip Burburan](https://web.archive.org/web/20240314000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Filip]+[Burburan]) 
 

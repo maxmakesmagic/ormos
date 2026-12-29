@@ -63,7 +63,7 @@ The Top 8 of Grand Prix Hong Kong 2013 was a star-studded one. Shuhei Nakamura w
 
 A lesser-known Singapore also made the Top 8 that event, and happens to be lurking at the top of the standings today. Introducing Ng Soon Lye, one of the Top 8 competitors of Grand Prix Hong Kong 2013.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Ng_Soon_Lye.jpg)  
+![](https://i.ormos.uk/4c/b2/4cb27697c5a19eef8d643f92a88cf99227c65bd4ace5c794e0fc1b19ff7d41f0.jpg)\
 *Ng Soon Lye made Top 8 at Grand Prix Hong Kong 2013, and is well-positioned for a repeat performance.*
 
 Ng's *Magic Origins* dates back over a decade and is considered a veteran of Singapore's *Magic* community. In fact, I've had the honor of playing against Ng at the Top 8 of Singapore Nationals 2009.
@@ -147,7 +147,7 @@ However, the power level of the cards for Blue and Black started to decline afte
 
 Ng likes his deck and thinks he should be able to go at least 2-1, and with a little push, perhaps even win out.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Ng_Soon_Lye_Draft.jpg)
+![](https://i.ormos.uk/df/bf/dfbf46ee0ca806e2f57148f530d13500c403be24b48f7cd6bf8ce6469620fe41.jpg)
 
 <section class="archive-deck" data-deck id="ng_soon_lyes_day__draft__blue_black">
 <h2>Ng Soon Lye’s Day 2 Draft 1 (Blue Black)</h2>

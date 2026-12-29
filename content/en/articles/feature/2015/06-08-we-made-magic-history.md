@@ -83,7 +83,7 @@ Although based in Vegas, I stayed in close contact with the rest of the team in 
 
 There were 3,551 players in Chiba, 3,613 in Utrecht, and 7,551 in the Vegas main events, along with thousands of additional players enjoying side events. There was so much positive energy on the floor. There were cosplayers, artists, vendors! Many of you asked me if I was happy; as I said, I wish I could have captured this amazing energy in bottles.
 
-![](http://media.wizards.com/2015/images/daily/bergeot-vegas.jpg)
+![](https://i.ormos.uk/e1/af/e1af5827dfb5a70d9da798ccd1b5a9394a005e028c934c8957a3716d44e95329.jpg)
 
 *A photo from the catwalk in the Las Vegas Convention Center.*
 

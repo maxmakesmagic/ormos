@@ -78,4 +78,4 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 **Plains** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/activity/da665_eleshnorngrandcenobite.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Elesh Norn, Grand Cenobite</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/64/6d/646df509dd7213ba740bc3358ba1771e5059727ee4a9b6713bb91f608153d2e0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Elesh Norn, Grand Cenobite</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>

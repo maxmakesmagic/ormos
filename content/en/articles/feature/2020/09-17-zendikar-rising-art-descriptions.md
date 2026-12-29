@@ -65,7 +65,7 @@ render_recovery: []
 
 # Felidar Retreat
 
-![](https://media.wizards.com/2020/images/daily/felidar-retreat_cardart.jpg)
+![](https://i.ormos.uk/72/b3/72b3a4603527c209f8e7384c73fbe5969acc6023f52b1efaf83f10ecad770598.jpg)
 
 Felidar Retreat | Art by: [Ralph Horsley](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ralph%20Horsley%22%5D)
 
@@ -76,7 +76,7 @@ Felidar Retreat | Art by: [Ralph Horsley](https://web.archive.org/web/2020091700
 
 # Canyon Jerboa
 
-![](https://media.wizards.com/2020/images/daily/canyon-jeroba_cardart.jpg)
+![](https://i.ormos.uk/78/b6/78b693a7e90a27d7a6d126e5aef1b4ffc952b67634aac68afaa5187173241cf0.jpg)
 
 Canyon Jerboa | Art by: [Antonio José Manzanedo](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BAntonio%5D+%5BJos%c3%a9%5D+%5BManzanedo%5D)
 
@@ -89,7 +89,7 @@ Canyon Jerboa | Art by: [Antonio José Manzanedo](https://web.archive.org/web/20
 
 # Charix, the Raging Isle
 
-![](https://media.wizards.com/2020/images/daily/charix-the-raging-isle_cardart.jpg)
+![](https://i.ormos.uk/e3/94/e394740494d1405b78900636a864349211b86143a4980ccd12fa4045fbecf688.jpg)
 
 Charix, the Raging Isle | Art by: [Viktor Titov](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 
@@ -102,7 +102,7 @@ Charix, the Raging Isle | Art by: [Viktor Titov](https://web.archive.org/web/202
 
 # Confounding Conundrum
 
-![](https://media.wizards.com/2020/images/daily/confounding-conundrum_cardart.jpg)
+![](https://i.ormos.uk/9a/92/9a9214102d8f45c48dec1d3a0bac29aaf09873c0bf4e772e370d89b0fc241d7f.png)
 
 Confounding Conundrum | Art by: [Bryan Sola](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 
@@ -115,7 +115,7 @@ Confounding Conundrum | Art by: [Bryan Sola](https://web.archive.org/web/2020091
 
 # Skyclave Shade (Showcase)
 
-![](https://media.wizards.com/2020/images/daily/skyclave-shade-showcase_cardart.jpg)
+![](https://i.ormos.uk/c1/df/c1df33a05383b70d62a83396909ce23c580afd15646b2269dbecbf6bdd17606c.png)
 
 Skyclave Shade | Art by: [Dominik Mayer](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dominik%20Mayer%22%5D)
 
@@ -128,7 +128,7 @@ Skyclave Shade | Art by: [Dominik Mayer](https://web.archive.org/web/20200917000
 
 # Soul Shatter
 
-![](https://media.wizards.com/2020/images/daily/soul-shatter_cardart.jpg)
+![](https://i.ormos.uk/12/a5/12a5971215c553ac98ee968d4c5bb118fbec9e38e90780984dc445d08692c529.jpg)
 
 Soul Shatter | Art by: [Wylie Beckert](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wylie%20Beckert%22%5D)
 
@@ -141,7 +141,7 @@ Soul Shatter | Art by: [Wylie Beckert](https://web.archive.org/web/2020091700000
 
 # Akoum Hellhound (Showcase)
 
-![](https://media.wizards.com/2020/images/daily/akoum-hellhound-showcase_cardart.jpg)
+![](https://i.ormos.uk/e3/c8/e3c87caabbc1b208c7b791de1f349e43d2de080892574d6f3516ed702e8c8e7c.jpg)
 
 Akoum Hellhound | Art by: [Pascal Blanche](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Pascal%20Blanche%22%5D)
 
@@ -154,7 +154,7 @@ Akoum Hellhound | Art by: [Pascal Blanche](https://web.archive.org/web/202009170
 
 # Spitfire Lagac (Showcase)
 
-![](https://media.wizards.com/2020/images/daily/spitfire-lagac-showcase_cardart.jpg)
+![](https://i.ormos.uk/7b/27/7b2717822fb933056d44a99993d91deec07411f12d0254371247306f24df2e40.jpg)
 
 Spitfire Lagac | Art by: [Dominik Mayer](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dominik%20Mayer%22%5D)
 
@@ -167,7 +167,7 @@ Spitfire Lagac | Art by: [Dominik Mayer](https://web.archive.org/web/20200917000
 
 # Nahiri's Lithoforming
 
-![](https://media.wizards.com/2020/images/daily/nahiris-lithoforming_cardart.jpg)
+![](https://i.ormos.uk/22/65/2265114dc9308888cb5670ee473b90c537d8bbcd0dfd1a6a033eaa388bb8f62b.jpg)
 
 Nahiri's Lithoforming | Art by: [Campbell White](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Campbell%20White%22%5D)
 
@@ -181,7 +181,7 @@ Nahiri's Lithoforming | Art by: [Campbell White](https://web.archive.org/web/202
 
 # Ashaya, Soul of the Wild
 
-![](https://media.wizards.com/2020/images/daily/ashaya-soul-of-the-wild_cardart.jpg)
+![](https://i.ormos.uk/58/54/585420862f1bc5c60632645a860b2ac0e45ee6e7ac5c7880f0e777e83febfdd1.jpg)
 
 Ashaya, Soul of the Wild | Art by: [Chase Stone](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -194,7 +194,7 @@ Ashaya, Soul of the Wild | Art by: [Chase Stone](https://web.archive.org/web/202
 
 # Lotus Cobra (Showcase)
 
-![](https://media.wizards.com/2020/images/daily/lotus-cobra-showcase_cardart.jpg)
+![](https://i.ormos.uk/04/ad/04adaaaf29d441952127e8750a18414b5b519d4ab127809ff7c574dc932858bc.jpg)
 
 Lotus Cobra | Art by: [Bastien Grivet](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bastien%20Grivet%22%5D)
 
@@ -207,7 +207,7 @@ Lotus Cobra | Art by: [Bastien Grivet](https://web.archive.org/web/2020091700000
 
 # Phylath, World Sculptor (Showcase)
 
-![](https://media.wizards.com/2020/images/daily/phylath-world-sculptor-showcase_cardart.jpg)
+![](https://i.ormos.uk/ad/3c/ad3c84f4eef5a2c44b088c461b26a4f109896ece242a76266a2da1a8c715fb2d.jpg)
 
 Phylath, World Sculptor | Art by: [Pascal Blanche](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Pascal%20Blanche%22%5D)
 
@@ -220,7 +220,7 @@ Phylath, World Sculptor | Art by: [Pascal Blanche](https://web.archive.org/web/2
 
 # Omnath, Locus of Creation (Showcase)
 
-![](https://media.wizards.com/2020/images/daily/omnath-locus-of-creation-showcase_cardart.jpg)
+![](https://i.ormos.uk/1a/75/1a75cca1f2bdfdbf930d6b5e74addcc2b560af31210c7fcc3de596bb648d4d56.jpg)
 
 Omnath, Locus of Creation | Art by: [Bastien Grivet](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bastien%20Grivet%22%5D)
 
@@ -233,7 +233,7 @@ Omnath, Locus of Creation | Art by: [Bastien Grivet](https://web.archive.org/web
 
 # Forsaken Monument
 
-![](https://media.wizards.com/2020/images/daily/Forsaken-Monument_cardart.jpg)
+![](https://i.ormos.uk/af/23/af238f9e1e0026fe0bee1f567f874039745df3e39b704fe41d43d2557dfeb9c0.png)
 
 Forsaken Monument | Art by: [Piotr Dura](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Dura%22%5D)
 
@@ -246,7 +246,7 @@ Forsaken Monument | Art by: [Piotr Dura](https://web.archive.org/web/20200917000
 
 # Cavern of Souls (Expedition)
 
-![](https://media.wizards.com/2020/images/daily/cavern-of-souls-expedition_cardart.jpg)
+![](https://i.ormos.uk/f7/c3/f7c3859a1d4b5605ebf9c2853b4b5ab501c09b242c1634329f2d53ced4956452.jpg)
 
 Cavern of Souls | Art by: [Sam Burley](https://web.archive.org/web/20200917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 

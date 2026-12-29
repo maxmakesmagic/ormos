@@ -71,13 +71,13 @@ I remember when Standard was a land of Dragons, but the advance of technology is
 
 First off, which sets are rotating?
 
-![](http://media.wizards.com/2016/images/daily/LD20160915_KLDBLK.png)
+![](https://i.ormos.uk/5e/e9/5ee9ecf89a42cbdc48d52ff7f6ffb8b1994a2a7c31777ae12c4f1dbbf60cdc24.png)
 
 *Kaladesh* rotates in.
 
-![](http://media.wizards.com/2016/images/daily/LD20160915_DTKBLK.png)
+![](https://i.ormos.uk/c1/0a/c10a20cbfedc45f3cadf675ee9c1e1e7bd0c18cb32ec5dd3cd4ab98b7a343900.png)
 
-![](http://media.wizards.com/2016/images/daily/LD20160915_ORIBLK.png)
+![](https://i.ormos.uk/e2/33/e233572cfebe3dbb14ba531ce806d7935ce1846bc2f9fe25fc8a4a192edff225.png)
 
 *Dragons of Tarkir* and *Magic Origins* rotate out.
 

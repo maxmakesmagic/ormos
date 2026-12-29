@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand Prix Tokyo is set! Learn more about this event’s Top 8 competitors, their history at the top tables, and more by taking a look through the Top 8 profiles.
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_All8Players.jpg)
+![](https://i.ormos.uk/61/32/61324671bd08b76e677c9c0eb02e50e8cbb64fb6e90b80a0e840f96622210de9.jpg)
 
 * * *
 

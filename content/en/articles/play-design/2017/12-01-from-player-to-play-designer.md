@@ -78,13 +78,13 @@ This summer, Todd Stevens (a content producer for StarCityGames.com) and I someh
 
 Then it came time to face the long drive myself. No detour for a Grand Prix. This time I traveled with Dan Musser, my future roommate and coworker, in a two-car caravan.
 
-![I never want to do this again.](https://media.wizards.com/2017/images/daily/PD20171201_Trip.jpg)
+![I never want to do this again.](https://i.ormos.uk/06/25/0625ea721e6eb22a30436d36a1ce056c75be7664fd14d0e28a93d1f72033bb81.jpg)
 
 *I never want to do this again.*
 
 The trip began at dawn on Wednesday and ended at dusk on Saturday, just in time to get the keys to my new apartment before the office closed. Other than a minor treacherous snowstorm that slowed traffic to ten miles per hour for 2 hours, the journey went smoothly.
 
-![There isn't much of this in Louisiana.](https://media.wizards.com/2017/images/daily/PD20171201_Snow.jpg)
+![There isn't much of this in Louisiana.](https://i.ormos.uk/b9/8e/b98ea10488579c219ab26f31ee93ee26b5d999c46dd86b56b66a49719a225386.jpg)
 
 *There isn't much of this in Louisiana.*
 

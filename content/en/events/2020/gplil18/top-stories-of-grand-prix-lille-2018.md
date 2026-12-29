@@ -436,7 +436,7 @@ The standout card in this list is [Disinformation Campaign](https://web.archive.
 
 # Vraska Graced Artist Booth with Her Presence
 
-![](http://media.wizards.com/2018/events/gplil18/GPLille18_Vraska.jpg)
+![](https://i.ormos.uk/fd/29/fd299b5316ddd916b65cc240a1c6d9d0ebd711d192063b1e7de5f3388330e885.jpg)
 
 There is always more to a Grand Prix than just the main event and the pro players. The community has made them about fun Magic gaming in all its forms: side events, artist booths, cosplay, and so on. In recognition of this, the whole experience will be called [MagicFest](/en/articles/competitive-gaming/2018/10-04-2019-schedules-pro-tour-qualifying-and-magicfest) next year.
 
@@ -444,7 +444,7 @@ This weekend, we saw a huge interest for the artist booths of Magali Villeneuve 
 
 # The Champ for A Reason
 
-![](http://media.wizards.com/2018/events/gplil18/GPLille2018_Javier-Dominguez-Top8.jpg)
+![](https://i.ormos.uk/7d/52/7d521ceb400651cddda577993796cb7201dcb998350e57a3450fe841696a73ad.jpg)
 
 In his first Grand Prix since his victory at the 2018 World Championship, Javier Dominguez was among the first players to lock up a Top 8 berth. Playing a Golgari Midrange deck featuring 3 [Carnage Tyrant](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant) and 3 [Find // Finality](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Find+%2F%2F+Finality), which he combined to great effect throughout the tournament, he had a great start to the 2018-2019 season. Although he fell to eventual winner Etienne Busson in the semifinals, his strong performance underlined that he's the World Champion for a reason.
 
@@ -452,7 +452,7 @@ Interestingly, Dominguez did a large part of his Standard preparation on Magic A
 
 # The Yellow Hat Is Back in Business
 
-![](http://media.wizards.com/2018/events/gplil18/gplille2018-yellow%20hat2.jpg)
+![](https://i.ormos.uk/cb/42/cb424d01c82f5e3ea1738ab7998fcaecba0913b2df1f5ac7019bfb6b6de28f27.jpg)
 
 Despite being one of the game's all-time greats with 9 Pro Tour Top 8s to his name, Hall of Famer Gabriel Nassif hadn't made a Grand Prix Top 8 in a while. His last one was [nine years ago](https://web.archive.org/web/20200918103310/https://magic.wizards.com/en/events/coverage/top-players/statistics/gp-top-8-by-event). But in the week leading up to Grand Prix Lille, he dedicated himself and tested a variety of decks on his [Twitch stream](https://www.twitch.tv/yellowhat). He shared his favorites in his [ChannelFireball article](https://www.channelfireball.com/articles/all-of-the-standard-decks-im-considering-for-grand-prix-lille/) last Thursday, out of which he eventually chose Mono Blue.
 
@@ -534,7 +534,7 @@ He ran four copies of the instant in his Mono-Blue Tempo deck, although he admit
 
 # Etienne Busson Takes the Trophy with Experimental Frenzy
 
-![](http://media.wizards.com/2018/events/gplil18/GPLille2018_Trophy-Shot.jpg)
+![](https://i.ormos.uk/10/ba/10ba359c2f2119e0cad10a18772cbd51d45ee0a27d4984dc60546f6c2184c773.jpg)
 
 In a finals between basic Island and basic Mountain, Etienne Busson emerged triumphant. The 25-year-old [*Magic* streamer](https://www.twitch.tv/theoracle888) and aspiring pro from Switzerland, in his second Grand Prix Top 8, took the trophy with Mono-Red.
 

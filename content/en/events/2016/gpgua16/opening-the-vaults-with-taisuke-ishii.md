@@ -63,7 +63,7 @@ Most may not be able to recall specifics of Grand Prix Kitakyushu 2009. To be ho
 
 Yuuya Watanabe, Ken Yukuhiro, Masashi Oiso, Katsuhiro Mori, Jun'ya Iyanaga, Sugaya Hironobu. To illustrate how stacked that particular Top 8 was, these six players have a combined of 62 Grand Prix Top 8s and 16 wins as of today. However, when the dust settled, it was relative unknown and underdog Taisuke Ishii who lifted the Champion trophy, displaying his mastery in *Zendikar* Limited.
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D1_TaisukeIshii2009.jpg)  
+![](https://i.ormos.uk/07/61/076117d996a550d7a1af1876aa0c08cdc135ca1dc2a5b213f28389ae6b858f4d.jpg)\
 *Taisuke Ishii, Grand Prix Kitakyushu 2009 Champion*
 
 Despite his win, Ishii doesn't consider himself a pro player but a "grinder" who strives to enjoy the game every step of the way. He's never really stopped playing, often finding time amidst his busy schedule to enjoy a well-natured weekend with old friends. Since he has never attended a Grand Prix in Guangzhou (and neither has anyone else), he decided to make the trip and has showed up with a rather interesting brew of his own.
@@ -116,7 +116,7 @@ Other interesting inclusions are a lone copy of each [Codex Shredder](https://we
 
 [Fabricate](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate) allows Ishii to tutor for his singletons as well as other cards that he don't want to play additional copies of. For example, additional copies of [Sword of the Meek](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Meek) are as good as mulligans and one copy is all your need. [Tezzeret the Seeker](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret+the+Seeker) works like [Fabricate](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate), except that it can also serve as a win condition.
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D1_TaisukeIshii.jpg)  
+![](https://i.ormos.uk/7d/9f/7d9fce4beb430bc37e0a98cccbe32e8d495a4d8edc8f3fbedffccd23540f217e.jpg)\
 *Taisuke Ishii tries to shoot the* Eldritch Moon *and is eyeing a second Grand Prix trophy!*
 
 Ishii is heading into Round 8 at the time of press and is sitting at a respectable 5-2 record. He will just need to win one more match to secure his spot in Day 2.

@@ -84,7 +84,7 @@ After two weeks in the States, his idols are no longer just names on a Top 8 dec
 
 "It's been absolutely great," he gushed even after falling out of Day Two contention. "It's been an amazing experience, and I can't wait to get back here."
 
-![](http://media.wizards.com/2018/events/ptgrn/CFBSeymour.jpg)
+![](https://i.ormos.uk/bd/a4/bda4a0197006cd662b5ccbb8c86937b85b99685c1c98b28acf6548b31441f2a3.jpg)
 
 But he hasn't been alone. Anne has been there through it all, from the wonder of those first games to the heartbreak of the stolen collection, to the joy of qualifying for the Pro Tour. Through the highest of highs and the lowest of lows, she's watched every game and ridden the rollercoaster right next to her youngest son.
 
@@ -96,4 +96,4 @@ What's next for Hamish after the Pro Tour? As you might expect from the dungeon 
 
 The entire Seymour family will be there.
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181109-363.jpg)
+![](https://i.ormos.uk/22/8e/228ef13cbfa3410b44a3bf0cfe00916489d15a9260f62b5720106b0e06d89bd6.jpg)

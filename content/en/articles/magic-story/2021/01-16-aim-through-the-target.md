@@ -104,7 +104,7 @@ Stone menhirs stood sentry at the base of the stairway, their concentric carving
 
 Every step was like the last stretch of road to safety. The warmth radiating from its heart carried the same promise as a dozen hands sharing the work of a feast. Music and chatter hummed through the air, ready at any moment to burst into welcome. Blue and violet light swam over Niko's brown skin as their throat tightened. Tears of relief squeezed behind their eyes, and like an embrace, the doors opened. The moment Niko crossed the threshold, they understood what every mortal on Bretagard yearned for. It was more than the relief of journey's end, more than celebration—Starnheim was home.
 
-![Card name not yet previewed](https://media.wizards.com/2020/images/daily/Hyw18Uad89.jpg)
+![Card name not yet previewed](https://i.ormos.uk/a6/e2/a6e2ecf70ae38cc2dd5497144b118dc4d3e1102225e0d054962fd24f2d032171.jpg)
 
 Art by: [Jonas De Ro](https://web.archive.org/web/20210116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -166,7 +166,7 @@ Thura pounded the table. "Ha! See? The Storyteller herself tells Beskir tales to
 
 The other three listened while Niko told their tale. The powerful oracle who decreed that Niko would become an unbeatable champion, never miss, and never lose. Ceaseless training brought victory, and victory, fame—but it was meaningless. What was the point of fate without purpose? At the last Akroan games, where the jewels of every polis gathered to compete, Niko threw their javelin, spat in the face of destiny, and intentionally lost.
 
-![Niko Defies Destiny](https://media.wizards.com/2020/images/daily/c4rd4r7_KHM-Niko-Defies-Destiny.jpg)
+![Niko Defies Destiny](https://i.ormos.uk/00/8e/008e577593f26b89bc96581dece70aecc0de4d9ff0bbd19db3557585bce9689d.jpg)
 
 Niko Defies Destiny | Art by: [Bastien L. Deharme](https://web.archive.org/web/20210116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bastien%20L.%20Deharme%22%5D)
 
@@ -184,7 +184,7 @@ Thura waved the Omenseeker off. "The gods aren't always right, the boats in the 
 
 Over Thura's shoulder, Niko caught sight of a huge, fluffy cat whose fur mirrored the storm clouds that hung over the feast. It was at least twice the size little Threat had been, and like Starnheim itself, the cat's eyes and the edges of its fur shimmered with polar light. The same light that sparked off Valkyries' wings.
 
-![Gods' Hall Guardian](https://media.wizards.com/2020/images/daily/c4rd4r7_KHM-Gods-Hall-Guardian.jpg)
+![Gods' Hall Guardian](https://i.ormos.uk/39/72/397230538f40be37126ead7908ecc55ab8140fa92f731e231fff5f6bb4789c5f.jpg)
 
 Gods' Hall Guardian | Art by: [Sidharth Chaturvedi](https://web.archive.org/web/20210116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sidharth%20Chaturvedi%22%5D)
 
@@ -228,7 +228,7 @@ Another Valkyrie, white-gold hair and pale skin in sharp relief against the blac
 
 The gray cat leapt onto the blonde's shoulder, nuzzling her snowy wing.
 
-![Stalwart Valkyrie](https://media.wizards.com/2020/images/daily/c4rd4r7_KHM-Stalwart-Valkyrie.jpg)
+![Stalwart Valkyrie](https://i.ormos.uk/3e/29/3e296221d5ea4d056f1ec2e978da820147e9454555e93e8e796f88a4e3f9d2de.jpg)
 
 Stalwart Valkyrie | Art by: [Jason Rainville](https://web.archive.org/web/20210116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Rainville%22%5D)
 
@@ -284,7 +284,7 @@ Niko's hands over their ears went numb from fear.
 
 "Koma," Avtyr breathed, "The Cosmos Serpent."
 
-![Koma, Cosmos Serpent](https://media.wizards.com/2020/images/daily/c4rd4r7_KHM-Koma-Cosmos-Serpent.jpg)
+![Koma, Cosmos Serpent](https://i.ormos.uk/7b/f2/7bf26c698c92f70bdcb3d3b44f35a6faf8d82f45c707f0e21d6659c754dd2d65.jpg)
 
 Koma, Cosmos Serpent | Art by: [Jesper Ejsing](https://web.archive.org/web/20210116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jesper%20Ejsing%22%5D)
 
@@ -374,7 +374,7 @@ Without safety or certainty, Niko chose.
 
 Avtyr blew the horn, and the last squad of Valkyries mobilized, roaring for battle, blazing with light, and drawing the serpent to follow.
 
-![Starnheim Unleashed](https://media.wizards.com/2020/images/daily/c4rd4r7_KHM-Starnheim-Unleashed.jpg)
+![Starnheim Unleashed](https://i.ormos.uk/5c/65/5c6565d631af88b9342a21c5a9591ccb978606c6f9890d5af0eb3735f21942bb.jpg)
 
 Starnheim Unleashed | Art by: [Johannes Voss](https://web.archive.org/web/20210116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 

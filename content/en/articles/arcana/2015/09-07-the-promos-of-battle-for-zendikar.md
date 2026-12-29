@@ -97,6 +97,6 @@ And if you're able to finish in the Top 8 of your Game Day, you'll receive this 
 
 Additionally, the winner of *Battle for Zendikar* Game Day at each store will receive an exclusive playmat.
 
-![](http://media.wizards.com/2015/images/daily/B6jEBKtvKL.png)
+![](https://i.ormos.uk/61/76/617698e1537ccafb4877093145efa61407e3520afcb3a454882b052839cc0b4c.png)
 
  

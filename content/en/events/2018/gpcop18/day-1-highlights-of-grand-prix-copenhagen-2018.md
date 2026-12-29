@@ -121,7 +121,7 @@ But the removal spell that Grand Prix competitors praised the most for the curre
 
 # Beat Them With Their Own Hazoret
 
-![](http://media.wizards.com/2018/events/gpcop18/gpcop_severin.jpg)  
+![](https://i.ormos.uk/97/ac/97ac3a1486abc920ffd301b6672ca8497f28a488baa5c86cc7036f3399358c71.jpg)\
 *Thoralf Severin was retelling the story of Nicol Bolas' death and resurrection.*
 
 One of the sweetest decks to come out of Day One here in Copenhagen revolved all around [The Eldest Reborn](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Eldest+Reborn). For three-time Grand Prix Top 8 competitor Thoralf Severin, it was clear that he wanted to play 4 copies in his main deck: "I think it's just an insane card. It removes, it kills, it's a win condition. And nothing feels better than getting their [Hazoret the Fervent](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) or [Teferi, Hero of Dominaria](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Hero+of+Dominaria)."
@@ -206,7 +206,7 @@ He included the card in a red-black control shell that looked unlike anything el
 
 # Ignore Their Board and Combo Off
 
-![](http://media.wizards.com/2018/events/gpcop18/gpcop_tobiasch.jpg)  
+![](https://i.ormos.uk/55/bb/55bbfdcd8a84f36349d284e7f6768122ed1ee712708af547fd632879dff30679.jpg)\
 *Gold pro and Pro Tour *Ixalan* Top 8 competitor Marc Tobiasch is one of the best deck builders in the game right now.* 
 
 Marc Tobiasch never disappoints when it comes to sweet brews. He played [Mono-Red Flame](https://www.twitch.tv/videos/268214761) at the Pro Tour, and this weekend his deck was even crazier: He registered a combo deck that aimed to exploit a bunch of zero-mana artifacts, including *Dominaria*'s [Mox Amber](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Amber), with [Paradoxical Outcome](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradoxical+Outcome) and [Inspiring Statuary](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiring+Statuary). Eventually, he would win the game with [Aetherflux Reservoir](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherflux+Reservoir).
@@ -285,7 +285,7 @@ Tobiasch previously found success with this strategy in the Magic Online Champio
 
 # Go Undefeated
 
-![](http://media.wizards.com/2018/events/gpcop18/gpcop18_80players.jpg)
+![](https://i.ormos.uk/bd/79/bd797d34a7bc3153953d0df59553b2fbaed5cfc79b332ed3b5ee421ab5bc5717.jpg)
 
 Although we've seen several ways to attack the [Goblin Chainwhirler](https://web.archive.org/web/20180609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) decks, the best strategy is simply to win every single match. At the end of the day, 7 players reached the finish line with undefeated 8-0 records. Congratulations to Jakob Kirkebjerg, Christian Aahlstroem, Love Rask, (10) Javier Dominguez, Markku Anttila, Lukas Blohon (pictured above, left to right) as well as Tobias Maurer (not pictured)!
 

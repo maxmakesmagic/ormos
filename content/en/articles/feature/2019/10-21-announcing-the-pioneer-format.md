@@ -107,7 +107,7 @@ But there's a gap. A sizeable one. The oldest Modern set came out in 2003—sixt
 
 Before we go further down the Pioneer trail, let's make one thing crystal clear: Modern isn't going anywhere. We love Modern, and players do as well. Pioneer isn't a replacement in any sense. It is, instead, a recognition of a diverse, growing, and stratified player base. As we discussed when we [launched our updated esports programs](https://www.magic.gg/news/the-future-of-magic-esports), tabletop play is growing, and that growth means we need to provide not just more opportunities to play, but more *ways* to play. We view Pioneer as additive.
 
-![Pioneer Infographic](https://media.wizards.com/2019/images/daily/wpzaFLGZet.jpg)
+![Pioneer Infographic](https://i.ormos.uk/82/72/827269116d94dc514bd205b2aca682e1918246b17532aefc2acc27695b6a58f8.jpg)
 
 Pioneer will utilize sets from *Return to Ravnica* forward. One goal in creating Pioneer was for the format to be large enough to have cross-block synergies to give the format its own unique characteristics. Starting with RTR gives the format that is the most different from Modern, since Modern launched right before RTR. For more on why that set was used as the format's inception point, be sure to tune in to the Weekly MTG stream on October 24.
 

@@ -68,11 +68,11 @@ For those who bring along a Fellowship of their own, you *and* your friends will
 
 What precious rewards? We're glad you asked! At participating WPN locations, the first 30 players will receive one of three different collectible dice sets featuring three d6 in the same color tucked safely inside a burgundy bag with a golden Planeswalker fork.
 
-![Collectible Dice](https://media.wizards.com/2023/wpn/w19/qbri8utd3v.jpg)
+![Collectible Dice](https://i.ormos.uk/61/8c/618c09fd2beacdb38ddae80438cd189bc6e9f6c78fbfacda152cac0af7faf489.jpg)
 
 Collectible Dice
 
-![Collectible Dice Set](https://media.wizards.com/2023/wpn/w19/iy2clann68.jpg)
+![Collectible Dice Set](https://i.ormos.uk/37/82/37825de751f6b463b0f862f79cd683e6d867c7fbdbc85e7d8a5c2857663578c4.jpg)
 
 Collectible Dice Set & Bag
 
@@ -82,7 +82,7 @@ Plus, if you're in a region where *Magic: The Gathering Arena* codes are valid, 
 
 By joining the celebration at a WPN Premium location near you, you'll take a souvenir photo that will be placed into a photo frame to become a usable 1/1 Human token. Now *you* will be able to join the fight for Middle-earth!
 
-![Become a 1/1 Human Token](https://media.wizards.com/2023/wpn/w22/qfjzq721cm.png)
+![Become a 1/1 Human Token](https://i.ormos.uk/d9/d7/d9d787730c8df732c2a7d3a8e4c50ba9a96d28f62a6575a578a45e964aed24c8.png)
 
 Participating WPN Premium stores will also have enough dice sets to support the first 90 players at the *Magic* Celebration Event, so don't miss the opportunity to sign up.
 

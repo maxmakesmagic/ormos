@@ -130,7 +130,7 @@ Erik has since taken over responsibility for the Future Future League, which tes
 
 ### Tom LaPille
 
-![](http://media.wizards.com/images/magic/daily/ld/ld126_tom.jpg)
+![](https://i.ormos.uk/61/90/619093fb433dff53f59b8ee42b7cbcf676079a561cea7320176d1b0829488da7.jpg)
 
 You've seen Tom's work on **Magic** a few times before, as he was on the development teams for ***Magic** 2010*, *Worldwake*, and ***Magic** 2011*, and he was the lead developer of *Masters Edition III*, *Archenemy*, and *Masters Edition IV*. You will continue to see his work in the near future, as he was on both *Mirrodin Besieged* and "Action" on the path to his first set lead on ***Magic** 2012*. He is also very handsome. Finally, he writes this column, and likely should move on before further embarrassing himself. If you wish to learn more about him, you have only to read the [archives](https://web.archive.org/web/20130518010405/http://www.wizards.com/magic/magazine/Archive.aspx?tag=Latest%20Developments&description=Latest%20Developments) of this column.
 
@@ -144,7 +144,7 @@ Mike has since moved from R&D to Organized Play, where he is putting his several
 
 ### Ryan Dhuse
 
-![](http://media.wizards.com/images/magic/daily/ld/ld126_ryan.jpg)
+![](https://i.ormos.uk/3b/d1/3bd161acada8038ef950987f8b262ff23283aa3139d0c22fc4fb060a02dd2132.jpg)
 
 Ryan is a software architect for **Magic Online**, and has worked on **Magic Online** in various capacities for quite a while. He is also one of the more avid drafters I know who has no lifetime Pro points, and that's what earned him his spot on this development team. The *Mirrodin Besieged* team was Ryan's first, and although **Magic Online** occupied much of his time during our development cycle, we were glad to have the guidance we got from his love of Limited play.
 
@@ -170,7 +170,7 @@ I said two weeks ago that "Action" was Zac's first development team. I was wrong
 
 As a developer, it's my job to get nervous when we print a bunch of powerful colorless cards. One of the important ways that we balance the game is color requirements. Let's travel now to a hypothetical world one month from now in which a black-based infect deck is very strong in Standard. Between Inkmoth Nexus, Phyrexian Crusader, and Phyrexian Vatmother (all from the [Visual Spoiler](https://web.archive.org/web/20130701194030/https://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler)), such a deck has plenty of new options coming in, but let's pretend that all twelve (4 copies of each of the three previously listed cards) end up being correct in that deck. Because the deck's black requirements are so heavy, it's tricky to sneak other colors into the deck. It may be possible to add blue thanks to Drowned Catacomb, Darkslick Shores, and Creeping Tar Pit, but adding white is going to be tough because the format only has Marsh Flats to offer. This keeps the deck heavily based in black so that it can cast its early-game cards that cost two black mana.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld126_3Cards1.jpg) 
+![](https://i.ormos.uk/f5/5c/f55c01a71d613c88a3a95b66ad6c175f6910b4a6ff9153b735e4af38b0a2391c.jpg)
 
   
 
@@ -178,7 +178,7 @@ If that deck is strong, one way to attack it is to play a bunch of cards that ar
 
 Imagine instead that Phyrexian Crusader and Phyrexian Vatmother are artifacts. If that were true, an infect deck containing them would have very easy mana requirements and have little trouble going to any color necessary to adjust to metagame problems. That's trouble, because then that deck, if too powerful, will sit monolithically on top of everything else with no chance for something to move it off the top of the mountain.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld126_steel.jpg) 
+![](https://i.ormos.uk/2d/88/2d8826c7017bd435a2e01940ca66be3c92bbdf81fe7882fb8c92618918ae1523.jpg)
 
   
 
@@ -260,7 +260,7 @@ That time has passed. Here are the codes.
 
 I don't have any particularly awesome development stories about this card. We realized that we needed a mass artifact destruction effect, decided that it should go in green instead of red because it makes more sense for Phryexians to be going after Mirran artifacts than for red Mirrans to be sabotaging themselves, and typed the card into Multiverse. Erik's playtest names are known for their directness; for this card, he chose the name "Crush." Unfortunately, he chose a name so well that that name ended up on a different *Mirrodin Besieged* card. This caused no end of problems for us within R&D during FFL meetings, when no one was certain which "Crush" anyone was talking about. It was even worse that the cards had similar purposes!
 
-![](http://media.wizards.com/images/magic/daily/ld/iuyftryghsfgf.jpg) 
+![](https://i.ormos.uk/00/e7/00e7233b4a5df16c4e879135753dc644a614648753cbce8837f17e024054ca33.jpg)
 
   
 

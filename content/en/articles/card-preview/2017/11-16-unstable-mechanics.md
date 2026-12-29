@@ -78,7 +78,7 @@ Here's how this is going to work: We're not going to show you everything right a
 
 *Unstable* isn't just random wackiness. It's very well-structured wackiness. There are five distinct factions fighting for your attention and deck slots. Each has a festive watermark to identify cards associated with that faction. The five factions are:
 
-![](https://media.wizards.com/2017/images/daily/wPW2Hu5h2z.png)
+![](https://i.ormos.uk/29/fd/29fd49cf386322b9131895fd5a0add8ef8d65210498964c460533cc8836b3222.png)
 
 *   Order of the Widget – Its watermark looks like a gear and castle;
 *   Agents of S.N.E.A.K. – Its watermark looks like a combination key and umbrella;
@@ -122,7 +122,7 @@ Now that you know how to build a Contraption deck, let's talk about assembling a
 
 Several cards in the set will instruct you or a creature you control to assemble a Contraption. Let's take a look at the back of the Contraption cards:
 
-![](https://media.wizards.com/2017/images/daily/h60frTZsqn.png)
+![](https://i.ormos.uk/7e/98/7e983862a38fc591a4df8b18841eaf3c9aab3a53ba46663f54a06a00f26f89ba.png)
 
 Several cards instruct you or a creature you control to assemble a Contraption. To do this, turn the top card of your Contraption deck face up. Then, put it onto the battlefield under one of your Contraption deck's three sprockets, helpfully labeled Sprocket 1, Sprocket 2, and Sprocket 3. If your Contraption deck is empty, don't worry, you won't lose the game or anything.
 
@@ -144,7 +144,7 @@ Host is a new supertype found on several creatures in this set. On their own, ho
 
 Creature cards with augment are quite remarkable. For starters, there's no mana cost. Creature cards with augment can't be cast. How to get them onto the battlefield then? Why, augment, of course. Augment is an activated ability you activate from your hand. To do so, reveal the card and pay its augment cost. This is usually mana but can vary. Choose a host creature as a target. In this example, I'll target Pickles. (I named the Cat Pickles.) Once the ability resolves, combine the two cards into one creature, like this:
 
-![](https://media.wizards.com/2017/images/daily/NPofKBH3Si.png)
+![](https://i.ormos.uk/48/6d/486d10bb9d2eae8f671c2ff9274e94595429e40c8eaa7a35fab779325d7e920b.png)
 
 Augmenting a creature does all kinds of things. One way to think about it is just ignore everything that gets covered up. This roughly means everything to the left of the metallic bar in the art of the host creature. The combined creature will have a new name, type line, and text box. Notably, it changes the [enters-the-battlefield](/en/articles/play-design/2017/07-14-the-m-files-hour-of-devastation-part-1#enters-the-battlefield-effects) ability by giving it a new, repeatable condition. And if sci-fi movies have taught us anything, being infused with another creature's DNA strengthens you. The power/toughness box of augment cards contains an adjustment to the host's values. Pickles the Monkey-Kitten is a 3/3 creature.
 

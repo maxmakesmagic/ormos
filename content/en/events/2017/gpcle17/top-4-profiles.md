@@ -56,9 +56,9 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 ## Chris Ferber / Nick Neill / Josh Sellers
 
-![](http://media.wizards.com/2017/events/gpcle17/article_FerberTeam1.jpg)
+![](https://i.ormos.uk/7b/ff/7bffcaa60bf93cea4daabff0228fc1d2aeb5468f59cb4a4366774405c1c4c6de.jpg)
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_ferber.jpg)Name**: Chris Ferber
+**![](https://i.ormos.uk/7c/d1/7cd17c5aa3d192ecb6292de59a26127ab6f163648af27682e64f79a806362fde.jpg)Name**: Chris Ferber
 
 **Age**: 27
 
@@ -76,7 +76,7 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_neill.jpg)Name**: Nick Neill
+**![](https://i.ormos.uk/ed/23/ed23ab2196821592de9493ac4d7bf6248d1a4f047a207c35f9f4cbd03924e282.jpg)Name**: Nick Neill
 
 **Age**: 32
 
@@ -94,7 +94,7 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_sellers.jpg)Name**: Josh Sellers
+**![](https://i.ormos.uk/3d/a4/3da4bb36e7af04d246dbf00cdffe7f30d4ea8bdc43994b34e421cbdb9dc80581.jpg)Name**: Josh Sellers
 
 **Age**: 36
 
@@ -114,9 +114,9 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 ## John Rolf / Brandon Ayers / Nathan Smith
 
-![](http://media.wizards.com/2017/events/gpcle17/article_SmithTeam.jpg)
+![](https://i.ormos.uk/11/6b/116bde1a9ab4ff30ed71c2874d10a3f8843140cbd4f20d6c8083af562bdc7ef5.jpg)
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_rolf.jpg)Name**: John Rolf
+**![](https://i.ormos.uk/92/68/92683a286a7e0de2f13a64b36927317d7865c773661fb806849bcdd35194efc0.jpg)Name**: John Rolf
 
 **Age**: 28
 
@@ -134,7 +134,7 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_ayers.jpg)Name**: Brandon Ayers
+**![](https://i.ormos.uk/91/e1/91e107ff1e3ddcc3190a7a2823e3252a881fda9eaeca0529052c6d9e4c8f287d.jpg)Name**: Brandon Ayers
 
 **Age**: 26
 
@@ -152,7 +152,7 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_smith.jpg)Name**: Nathan Smith
+**![](https://i.ormos.uk/c1/f6/c1f656c1729e1488a9e75f9e3939fdc6a0bdc96e36b1a012d578ec31738bca4b.jpg)Name**: Nathan Smith
 
 **Age**: 22
 
@@ -172,9 +172,9 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 ## Shuhei Nakamura / Corey Burkhart / Martin Juza
 
-![](http://media.wizards.com/2017/events/gpcle17/article_ShuheionFire.jpg)
+![](https://i.ormos.uk/e1/5f/e15f99439b7660ca141b5a8780fa30081ec53344e1c01416cbbdefc2632b5ab2.jpg)
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_nakamura.jpg)Name**: Shuhei Nakamura
+**![](https://i.ormos.uk/6b/b0/6bb054aee07544584d913532806f3fb9b3af8beac7daeca0baac3e587a6242c0.jpg)Name**: Shuhei Nakamura
 
 **Age**: 35
 
@@ -192,7 +192,7 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_burkhart.jpg)Name**: Corey Burkhart
+**![](https://i.ormos.uk/cc/5a/cc5af91c5fd30bbfbd92463358134316d8d2174611faab4c52dcdc88dd1a4f53.jpg)Name**: Corey Burkhart
 
 **Age**: 25
 
@@ -210,7 +210,7 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_juza.jpg)  
+**![](https://i.ormos.uk/42/c6/42c6fdd49d18a182d595f201fa15ff406ded01b6bc870d1ece74af46cbbd3d04.jpg)\
  Name**: Martin Juza
 
 **Age**: 30
@@ -231,9 +231,9 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 ## Reid Duke / William “Huey” Jensen / Owen Turtenwald
 
-![](http://media.wizards.com/2017/events/gpcle17/article_PeachGardenOath1.jpg)
+![](https://i.ormos.uk/a8/80/a880979c9af5197a773617255f3dbccc3b5289e996fed0f62c7667479e2e1aa9.jpg)
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_duke.jpg)Name**: Reid Duke
+**![](https://i.ormos.uk/31/36/3136ac81890e84cfad50b2d776fd163958bcd2c83fd31fc6852559626a03fe47.jpg)Name**: Reid Duke
 
 **Age**: 27
 
@@ -251,7 +251,7 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_jensen.jpg)Name**: William “Huey” Jensen
+**![](https://i.ormos.uk/3e/21/3e217dba658cb980104c30f059e867fa82a76955cbf89de810bf199f7dfb6cad.jpg)Name**: William “Huey” Jensen
 
 **Age**: 34
 
@@ -269,7 +269,7 @@ Learn more about Grand Prix Cleveland's Top 4 teams—including who they are, wh
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcle17/t4_turtenwald.jpg)Name**: Owen Turtenwald
+**![](https://i.ormos.uk/3f/80/3f80808c59ec95efa7b967d35c1348a5dd0b87f4ff1bf855e9b4a4ffe9894802.jpg)Name**: Owen Turtenwald
 
 **Age**: 28
 

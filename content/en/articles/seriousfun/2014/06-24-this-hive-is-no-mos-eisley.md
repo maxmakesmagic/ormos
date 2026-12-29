@@ -90,7 +90,7 @@ So before we go any further, I want to discuss the art. Recently, [meaning last 
 
 The art on Sliver Hive offers up the old Sliver look and I love it. The old-school Slivers are perched on the edge of the wall and it looks great! I can't tell you if this means that all Slivers will now look like the Slivers of old, or if old and new will share the spotlight. Just count me among the players who are happy to see the return of an older style of Sliver.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/wntnljypkb_sf25_cardart_1.jpg)
+![](https://i.ormos.uk/ad/a1/ada1be7910b97fb15adddb862970045463f8f42d94bb016abb89b89807b3a1e9.jpg)
 
 Sliver Hive | Art by [Igor Kieryluk](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor+Kieryluk%22%5D)
 

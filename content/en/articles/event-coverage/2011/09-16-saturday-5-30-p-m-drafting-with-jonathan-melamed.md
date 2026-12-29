@@ -72,7 +72,7 @@ It looked as if most players at the table were picking cards they knew they were
 
 With that first pick [Djinn of Wishes](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+of+Wishes) now comprehensively abandoned, Melamed went to work building a nice green-white deck. After [Arbalest Elite](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbalest+Elite) got things going in pack two, he was delighted to be passed [Day of Judgment](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) from Reinaldo, who was comfortably in red-black at this point. Both colors flowed consistently through the second pack, with a second [Gideon's Lawkeeper](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Lawkeeper) at six probably the highlight. The deck was shaping up fine without being anything extraordinary. It could do with a few more flyers, and probably lowering the curve a little.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/table%20one.jpg)
+![](https://i.ormos.uk/a9/28/a9280e3a2189f05e94f741943d483c1d29593f88194f0ea6ac3db348bbbcb108.jpg)
 
 *Table One*
 

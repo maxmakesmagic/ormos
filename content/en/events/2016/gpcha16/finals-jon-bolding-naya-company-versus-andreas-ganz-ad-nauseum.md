@@ -62,7 +62,7 @@ In back-to-back rounds.
 
 Bolding took the play in Game 1, and both players kept their opening hands. Though Bolding was playing the more aggressive deck of the two, it was Ganz who made two plays on turn one, suspending a [Lotus Bloom](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) and casting a [Serum Visions](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions). Bolding made no plays until turn three, when he cast a [Tireless Tracker](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker).
 
-![](http://media.wizards.com/2016/events/gpcha16/f_Andreas-Ganz-Semifinals.jpg)  
+![](https://i.ormos.uk/fe/c0/fec0d6cada7b8005d35849313813ed08ef9c2cb7749086b75e06271176676f2e.jpg)\
 *Andreas Ganz* 
 
 Bolding's [Tireless Tracker](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) went unchecked, picking up Clues for Bolding and +1/+1 counters for itself. A [Knight of the Reliquary](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) and a [Tarmogoyf](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) joined it, though Ganz had a buffer between himself and defeat in the form of two copies of [Phyrexian Unlife](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Unlife).
@@ -77,7 +77,7 @@ But Ganz cast a [Spoils of the Vault](https://web.archive.org/web/20160523000000
 
 "In Game 1?" Ganz replied. "Yeah, I was too slow."
 
-![](http://media.wizards.com/2016/events/gpcha16/f_Andreas-Ganz-Finals.jpg)
+![](https://i.ormos.uk/f8/53/f853cc46bd6726cff4731f8fa568ba9bf680bd818308d7b43732bceac447ff3f.jpg)
 
 Things looked like they might be off to a rough start for Bolding in Game 2 as he mulliganed to five, but on turn two he played a [Thalia, Guardian of Thraben](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben), one of his deck's few ways of interacting with Ganz's combo.
 

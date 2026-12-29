@@ -65,23 +65,23 @@ I'm Erik Lauer, the head developer of *Magic*. I was the lead developer on *Khan
 
 First, let's meet the development team for *Khans of Tarkir*.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/askl67dfue_beyer.jpg)
+![](https://i.ormos.uk/36/9f/369fd54cbe41daab82a4ddfd09c9b7f31de170216b3ac3a9e01bcb3627b87945.jpg)
 
 Doug Beyer was the creative team member assigned to *Khans of Tarkir*. In addition to making sure the set plays well, he was responsible for making sure the alignment of the card file and the creative vision improves as the set was developed.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/askl67dfue_humpherys.jpg)
+![](https://i.ormos.uk/c2/ce/c2cef2dd53e74c2391f66d42dff9e82f1453409185bfc72378c2b2ae400c409f.jpg)
 
 Dave Humpherys is the senior development manager and was the lead developer of*Journey into Nyx*, *Gatecrash*, and *Avacyn Restored*.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/askl67dfue_lapille.jpg)
+![](https://i.ormos.uk/84/d7/84d7e37d94bce89c56264d5671cd651d969f08c0766091f7a0bed020f92b9802.jpg)
 
 Tom LaPille is an experienced developer, having led development of *Born of the Gods*, *Dark Ascension*, and *Magic 2012*.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/askl67dfue_prozak.jpg)
+![](https://i.ormos.uk/f0/7b/f07b9121171ae39f982d37cff7c351bee5ad9dc799f5cf7f3efb2dde622f9d3c.jpg)
 
 Adam Prosak is a developer who writes Daily Decks and was on the *Vintage Masters* development team.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/askl67dfue_main.jpg)
+![](https://i.ormos.uk/d5/ef/d5efa6e9de2d5eb6a0001f983ebb225d0562d305ced19d35a0195e7cfe736626.jpg)
 
 Shawn Main was the design team member assigned to *Khans of Tarkir*. In addition to the play of the set, he was in the meetings explaining why design made certain choices. That way, development can balance the design goals for the card with the development goals at hand.
 
@@ -91,7 +91,7 @@ Design works on a set. Then there is a "devign" period—where design continues 
 
 One of the big topics for devign was making the three-color structure work. Mark Rosewater and I discussed how much of the play of the set should be three-color. For a draft, I thought the ideal would be if five or six people drafted three-color decks (one per wedge), one or two people drafted two-color decks, and sometimes someone drafted more than three colors. There was no expectation that this exact distribution would occur frequently. Rather, it would be more of a target of what a draft would look like on average if the set themes were working. Mark agreed that was a healthy mix.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/cardart_jfkaeesdf.jpg)
+![](https://i.ormos.uk/70/2f/702fba948387a7f5c950abbaa993b2628b0029db95912a60b46876ca9add7477.jpg)
 
 Art by [Eytan Zana](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eytan+Zana%22%5D)
 
@@ -109,7 +109,7 @@ At first, the mana was abundant. While designers tended to play three colors in 
 
 We had a playtest where the designers thought the lands were too weak to play. The developers thought it was better to play these than to play a three-color deck without them. But, on top of that, the developers played lots of the "weak" lands in their five-color decks. By the end of the playtest, designers generally agreed they should have played the lands that had all three colors of their wedges.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/cardart_87ejbsdf.jpg)
+![](https://i.ormos.uk/33/67/3367402a94c17894693ad3234a147b88a80f60729f3197c9e1c5a6a8d5071205.jpg)
 
 Art by [Eytan Zana](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eytan+Zana%22%5D)
 
@@ -168,7 +168,7 @@ Ken Nagle created the "return three lands you control to their owner's hand" cos
 
 We tested this Djinn and it was fun. However, the mechanic of casting a spell to make your 6/7 creature slightly stronger seemed out of place to some people. We removed it, and resumed testing. About a week later, we had games between control decks where each player had an Enlightened Djinn on the battlefield, but nothing was happening; the 6/7 bodies created a stalemate. We tried the same games with the Djinns once again having prowess. Soon enough, there were two Djinns on the table, and a flurry of spells ensued. While seemingly out of place, prowess was a lot of fun on a 6/7!
 
-![](http://media.wizards.com/images/magic/daily/features/2014/cardart_jfkajbsdf.jpg)
+![](https://i.ormos.uk/c3/09/c309146b7d28669d8da20f1cc838f43f7d1262ac416bd1c35e407c834f6b495d.jpg)
 
 Art by [Richard Wright](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Richard+Wright%22%5D)
 

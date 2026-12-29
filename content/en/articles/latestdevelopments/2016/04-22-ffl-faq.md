@@ -79,7 +79,7 @@ The story goes that when Randy Buehler first showed up at Wizards, sets had some
 
 Sets tend to be in the FFL for about six months total. Much like how we release four sets a year, we also have similar FFL periods relating to those sets. The idea is that whenever a set is released, we are finalizing the next year's set in the same time frame. For instance, when *Khans of Tarkir* came out, we were looking at the real-world results of the first few weeks of Standard and the Pro Tour to see if there was anything major that we missed as we were finalizing *Battle for Zendikar*.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KTK_Dig-Through-Time.jpg)
+![](https://i.ormos.uk/82/3e/823e6853b73157d35232c210d8aa8b62ba28abbb7786d865de02821bfd73f922.jpg)
 
 [Dig Through Time](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) | Art by [Ryan Yee](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 
@@ -119,7 +119,7 @@ There are a lot of reasons a posted FFL decklist doesn't contain a card—it cou
 
 Similarly, we often try out a lot more cards than end up being in the final decks in the real world. That means we might have tried something out to see if it was good enough, but ended up not thinking it was. Or, we might have changed something in the metagame such that a card filling an important role was suddenly without a home. Take all of the individual cards in decks with some grains of salt, since they are often different than the final versions.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Skeleton-Key.jpg)
+![](https://i.ormos.uk/43/ba/43ba22e5acafc638a7709cc3fa33753947cb05ef8305a7d40b1d989bb59afa61.jpg)
 
 [Skeleton Key](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Key) | Art by [Daniel Ljunggren](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 

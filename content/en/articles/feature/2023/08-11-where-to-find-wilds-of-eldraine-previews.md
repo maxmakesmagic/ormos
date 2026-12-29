@@ -78,9 +78,9 @@ And if you want to see all the cards in one place, you can check out the [*Wilds
 
 For the most up-to-date fairy-tale facts, bookmark this page and check back each day during *Wilds of Eldraine*'s preview season! The set releases on September 8, 2023. You can preorder *Wilds of Eldraine* now through [your local game store](https://web.archive.org/web/20230811000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/oDSipyfgz), and elsewhere *Magic* products are sold.
 
-![Wilds of Eldraine Art](https://media.wizards.com/2023/images/daily/nNjKmcrleh.jpg)
+![Wilds of Eldraine Art](https://i.ormos.uk/8e/ae/8eae4e4f11e2b7c472de583bce3fb953b68026f6b2a1168c0184863c52e9a9ea.jpg)
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230811000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/oDSipyfgz)
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230811000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/oDSipyfgz)
 
 ## *Wilds of Eldraine* Previews 
 

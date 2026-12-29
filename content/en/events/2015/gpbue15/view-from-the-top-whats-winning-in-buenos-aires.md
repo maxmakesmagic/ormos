@@ -62,7 +62,7 @@ There’s a Green Devotion player also currently sitting at 8-0. The player is c
 
 Speaking of Sidisi Whip, there’s another copy of the deck also playing for an undefeated record against a Mardu opponent. Sidisi Whip strategies were all but forgotten less than ten days ago and now they represent a third of the decks in contention for an undefeated record here on Day 1.
 
-![](http://media.wizards.com/2015/events/gpbue15/view_from_the_top.jpg)
+![](https://i.ormos.uk/82/ac/82acd965a7f40c7f2fc49b7bf3636fba15371e7a9e40d1bac6360fb6d52b0901.jpg)
 
 The lone undefeated Mardu player is packing multiple copies of Kolaghan’s Command and at least some number of Hidden Dragonslayer, proving that there’s still a ton of room for innovation and improvement in this Standard environment.
 

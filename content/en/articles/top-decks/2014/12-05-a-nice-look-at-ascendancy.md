@@ -67,7 +67,7 @@ deck_sources:
 ---
 We finally get to see what in the worlds is going on this week, as all the [Standard](https://web.archive.org/web/20141205000000/http://magic.wizards.com/en/events/coverage/2014WC/standarddecklists) and [Modern](https://web.archive.org/web/20141203152658/http://magic.wizards.com/en/events/coverage/2014WC/moderndecklists) decklists from the [World Championship](/en/events/2014/legacy-daily-2014-11-22/legacy-daily) are out. Seeing what these 24 players chose to take into battle is very interesting, and there are definitely a few standouts in the lists. The Worlds metagame isn't that different from a normal metagame, now that there are 24 players invited instead of 16. Adding 50% more competitors makes the field that much harder to predict, and you can no longer rule out decks with quite as much confidence. As a result, these decks are pretty "real," which has not always been the case in small-attendance events. Among these decks, there were more decks based on ascending than I thought there'd be, with Ascensions and Ascendancies of both the Pyromancer and Jeskai variety making an appearance.
 
-![](http://media.wizards.com/2014/images/daily/cardart_jeskaiascendancy.jpg)
+![](https://i.ormos.uk/bc/bd/bcbde948aecec72cb4852dcb7b8c71fe133b46b57caf32564d66555f17d730f4.jpg)
 
 [Jeskai Ascendancy](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) | Art by [Dan Scott](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dan+Scott%22%5d)
 

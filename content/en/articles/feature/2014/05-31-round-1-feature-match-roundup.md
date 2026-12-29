@@ -63,7 +63,7 @@ render_recovery: []
 ---
 We started things in style here in São Paulo, with the powerhouse team of Hall of Famer Paulo Vitor Damo da Rosa, 23rd ranked Willy Edel, and Edel's 2013 World **Magic** Cup teammate Allison Abe as our Kings of the Hill. Easily the most experienced team in the field, they represent three of the first names that pop into your head when you think of Brazilian **Magic**. Facing them down and looking to be the first trio to dethrone the Kings of the Hill are Daniel Pareto Gomes, Felipe Costa Rocha, and Helquer Sales de Miranda.
 
-![](http://media.wizards.com/events/2014/gpsao14/Rd1_table.jpg)
+![](https://i.ormos.uk/1f/61/1f6147cd7499c3fb979cbcf7442f472ff29fb1b1e5d0e36dc745468a9d967697.jpg)
 
 *Gomes, Rocha, and de Miranda have their work cut out for them against da Rosa, Edel, and Abe.*
 
@@ -89,7 +89,7 @@ Da Rosa started the game off with a fairly aggressive opening. [Swordwise Centau
 
 The second game was a different story, however. No early removal from Gomes let da Rosa's green army build unhindered. [Nessian Courser](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser), [Nylea's Disciple](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple), and [Raised by Wolves](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raised+by+Wolves) gave him an impressive number of troops. In the end, Gomes's removal began to appear a bit too late. Though he managed to buy a couple of turns with [Asphyxiate](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asphyxiate) and [Triton Tactics](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics), Gomes was soon overrun by da Rosa's overwhelming number of creatures.
 
-![](http://media.wizards.com/events/2014/gpsao14/Rd1_PV.jpg)
+![](https://i.ormos.uk/77/67/7767041f13493911001b21183a740db956a2ce4fb48083474bede68676b62b67.jpg)
 
 *Hall of Famer Paulo Vitor Damo da Rosa assumes control.*
 
@@ -99,7 +99,7 @@ Gomes stalled on three lands in the early stages of Game 3, but he still had an 
 
 Game one did not go well for Willy Edel. Rocha's highly aggressive green/white heroic deck did exactly what it was supposed to, putting a bunch of enchantments on a [Favored Hoplite](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) and going to work. [Nyxborn Shieldmate](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Shieldmate), [Hopeful Eidolon](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon), and [Mortal Obstinacy](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal+Obstinacy) gave him a massive 7/9 lifelinking creature that utterly dominated Edel's mostly red deck. Edel managed to get a [Xenagos, God of Revels](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+God+of+Revels), into play late into the game, but it was more for show than anything. He conceded just a couple of brutal turns later.
 
-![](http://media.wizards.com/events/2014/gpsao14/Rd1_Rocha.jpg)
+![](https://i.ormos.uk/d1/4e/d14e44587f24e120ad57a3aa69d45b7e48951c977f39d97d609e9ff9a6a13f92.jpg)
 
 *Felipe Costa Rocha's massive lifelinker proved quite problematic for Willy Edel.*
 
@@ -115,7 +115,7 @@ And just like that, the walls came crashing down. [Hero of Leina Tower](https://
 
 The final match between Abe and de Miranda was a tale of two different styles of **Magic**. On one hand was Abe's grinding blue/white control deck, which looked to stall the ground up and win through the air with fliers and [Hour of Need](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Need). On the other was de Miranda's green ramp deck, which used cards like Burinshed Hart and [Font of Fertility](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Font+of+Fertility) to ramp into massive late-game monsters. In the first game, things were clearly in de Miranda's favor.[Market Festival](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Market+Festival) and [Voyaging Satyr](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) created a stupid early-game combination for de Miranda, allowing him to cast a laughably early [Vulpine Goliath](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulpine+Goliath) and even a [Tromokratis](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tromokratis) with no Islands in play! Needless to say, Abe couldn't come close to dealing with this and was crushed under de Miranda's tide of fatties.
 
-![](http://media.wizards.com/events/2014/gpsao14/Rd1_de_Miranda.jpg)
+![](https://i.ormos.uk/28/d4/28d44e4c382fdeb019c4b2703ca29d34cb243fc6ba3c5179b2787eaa795a4f07.jpg)
 
 *Islands? Islands?! Helquer Sales de Miranda don't need no stinking Islands!*
 

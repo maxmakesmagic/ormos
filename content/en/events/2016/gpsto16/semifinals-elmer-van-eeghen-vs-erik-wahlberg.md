@@ -58,7 +58,7 @@ Van Eeghen had drafted a green and blue emerge deck, while Wahlberg was on White
 
 In the first game, van Eeghen went first, but it was Wahlberg who actually cast the first spells: [Olivia's Dragoon](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia%27s+Dragoon), [Guardian of Pilgrims](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardian+of+Pilgrims), and [Olivia's Bloodsworn](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia%27s+Bloodsworn). But van Eeghen kept up nicely with [Ingenious Skaab](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ingenious+Skaab), [Reckless Scholar](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Scholar), [Bloodbriar](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbriar), and [Prey Upon](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) taking down Wahlberg's pesky flier.
 
-![](http://media.wizards.com/2016/events/gpsto16/sf1_wahlberg.jpg)
+![](https://i.ormos.uk/d1/d9/d1d97112747f9d75ee8ee47ac12c1d4ed5365ed36245450f9446b1a806c0a718.jpg)
 
 Wahlberg summoned [Reaper of Flight Moonsilver](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+Flight+Moonsilver), van Eeghen unsummoned it with [Drag Under](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drag+Under), and [Ingenious Skaab](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ingenious+Skaab) took the lead in the damage race.
 
@@ -84,7 +84,7 @@ Van Eeghen decided attacking was the best defense, cast another [Drag Under](htt
 
 However, nothing could have been further from the truth. Postcombat Wahlberg cast [Distended Mindbender](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distended+Mindbender). This meant Wahlberg still only had one creature on the battlefield, but when he saw van Eeghen's hand and made the latter discard [Lashweed Lurker](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lashweed+Lurker) the trade-up was definitely worth it.
 
-![](http://media.wizards.com/2016/events/gpsto16/sf1.jpg)
+![](https://i.ormos.uk/c5/1b/c51b4d0aff73aeac6525f78d79f7cd043f160329926269cb41006c5fc4d6f254.jpg)
 
 In fact, it didn't take long for the Mindbender to take the game and to even the score, alongside Thraben Foulblood and [Angelic Purge](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Purge).
 
@@ -96,7 +96,7 @@ In fact, it didn't take long for the Mindbender to take the game and to even the
 
 "Yeah, I would definitely have lost that game if I had waited."
 
-![](http://media.wizards.com/2016/events/gpsto16/sf1_vaneeghen.jpg)
+![](https://i.ormos.uk/7d/53/7d537cd4b1fe504f6013998eca7eb4e557f4a8497103a2e0128fd8217dca3a3e.jpg)
 
 In the third game, it was finally time for van Eeghen's deck to show what kind of speedy starts it was actually capable of: By turn three, he had already cast [Ulvenwald Captive](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Captive), [Tattered Haunter](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattered+Haunter), and [Noose Constrictor](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor), [Bloodbriar](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbriar) and [Backwoods Survivalists](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Backwoods+Survivalists) soon followed.
 

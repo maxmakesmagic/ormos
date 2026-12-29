@@ -48,7 +48,7 @@ Ken Yukuhiro is a master deckbuilder. I've had the honor of working with him in 
 
 Today, he is armed with an eye-raising concoction of his own and he has aptly named it the "Blue Black Heroic Draft Deck", to the amusement of anyone hearing about it.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/ken_yukuhiro.JPG)
+![](https://i.ormos.uk/aa/68/aa68080f2ca9e97bb5d5f580b3de5a1a60807346fb87f79d8db1a389e42f35b9.jpg)
 
 *Always bubbly and always smiling!* 
 
@@ -58,7 +58,7 @@ Playing with [Mizzium Skin](https://web.archive.org/web/20140821000000/http://ga
 
 "I was inspired by a Blue Red White Heroic deck which I saw on **Magic Online**, but I could not accept a shaky three-color manabase that also needs to support [Mutavault](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). I experimented with Blue Red, Blue White but eventually settled on Blue Black." 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/ken_action.jpg)
+![](https://i.ormos.uk/22/80/22801c3c6030b2b21844c65cddf3b0869157a2d29348c21835404d50f1855f3d.jpg)
 
 *Yukuhiro, performing shenanigans with an assortment of odd cards never seen before in the Standard environment.* 
 

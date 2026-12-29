@@ -76,7 +76,7 @@ render_recovery:
 ---
 How often do you win games of Commander? Like a spiritual awakening through a thoughtful master, answering the question isn't the purpose of asking it.
 
-![](http://media.wizards.com/2015/images/daily/CommandTower_6_11_15_ContradictArt.jpg)
+![](https://i.ormos.uk/b0/6b/b06bdc0edcd3dcc806626e94f949750015ab9ac3b40fed11c87ea5f25d6ff198.jpg)
 
 [Contradict](https://web.archive.org/web/20150611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contradict) | Art by [Steve Prescott](https://web.archive.org/web/20150611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve%20Prescott%22%5d)
 

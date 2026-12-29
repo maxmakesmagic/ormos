@@ -76,7 +76,7 @@ There are crucial Pro Points and thousands of dollars on the line at a Grand Pri
 
 Speaking of special Grand Prix moments that go beyond the tournament, no one embodies the role of community ambassador more than the world’s 11th-ranked player and 2010 Player of the Year Brad Nelson. It was a small act on his part that left quite a large impression on one group of kids this weekend and demonstrated exactly why Nelson is respected for his goodwill and graciousness.
 
-**![](http://media.wizards.com/2017/events/gppit17/m_GP_Pitt17_Nelson1.jpg)**  
+**![](https://i.ormos.uk/4c/7f/4c7fb32eea6d5a1e4e377078c9f412f842a3b85cbd83cef6908b8098183ffecd.jpg)**\
 *Brad Nelson made time in his tournament weekend to spend it with the kids of Yellow Breeches, a special education facility a few hours out of Pittsburgh.*
 
 As fun as it is to follow the competitive aspect of the Grand Prix, it's important to remember that these events are a lot of different things to different people. You don't have to look any further than Dan Cannaday for proof of that. Cannaday works with the Yellow Breeches Education Center, which aims to provide a "life-altering special education for secondary school-aged students with emotional support needs."
@@ -87,7 +87,7 @@ Nelson — celebrating the six-year anniversary of his playoff victory over Guil
 
 “It’s great to be able to give back," he explained simply.
 
-**![](http://media.wizards.com/2017/events/gppit17/M_GP_Pitt17_KidsGroupPhoto.jpg)**
+**![](https://i.ormos.uk/ca/e4/cae4f471b14b7bf265ad8f6a396c3595d403ba1ad1aecb828427b938609b1b4e.jpg)**
 
 * * *
 
@@ -95,7 +95,7 @@ Nelson — celebrating the six-year anniversary of his playoff victory over Guil
 
 Anand Khare is on quite the streak. He’s been been jetsetting across the country and making the most of it. Two weeks ago the New Jersey native advanced to the Top 8 of Grand Prix San Jose, displaying his prowess in the *Aether Revolt-Kaladesh* Limited environment.
 
-**![](http://media.wizards.com/2017/events/gppit17/m_Khare.jpg)**  
+**![](https://i.ormos.uk/bb/f3/bbf34caca43f57137a87a57d749039a07002cc32ff758e4b6720d5be359317b4.jpg)**\
 *Anand Khare*
 
 But Khare proved in Pittsburgh he’s not a one-format master. His run to the Top 8 here with Black-Green Delirium showed that he’s a force to be reckoned with, and a name that Grand Prix and Pro Tour players would do well to familiarize themselves with.
@@ -128,4 +128,4 @@ And did Hare’s ever deliver, with a [Verdurous Gearhulk](https://web.archive.o
 
 Sometimes, dreams come true.
 
-**![](http://media.wizards.com/2017/events/gppit17/m_DSC_0065.jpg)**
+**![](https://i.ormos.uk/c8/ed/c8ed17436b9acc90f2810dd7aad103d0ca01e54f68c11461f7fa3ffdb7e208ac.jpg)**

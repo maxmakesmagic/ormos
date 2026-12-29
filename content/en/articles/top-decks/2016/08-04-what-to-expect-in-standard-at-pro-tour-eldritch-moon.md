@@ -71,7 +71,7 @@ render_recovery:
 
 The [StarCityGames.com Standard Open in Columbus, Ohio](http://www.starcitygames.com/events/230716_columbus.html), was the first large tournament to showcase *Eldritch Moon* Standard. The Pro Tour is a much different environment and will feature some of the best players in the world working as teams to find the perfect deck for the weekend. Still, there's a lot to be learned from Columbus, and the most successful decks there will give us a better idea of what we'll be seeing in Sydney this weekend.
 
-![Ishkanah, Grafwidow](http://media.wizards.com/2016/images/daily/cardart_EMN_Ishkanah-Grafwidow.jpg)
+![Ishkanah, Grafwidow](https://i.ormos.uk/4c/8c/4c8c99de61a8c514c71e5c571532fad750d0fca5216b6931384803f5937147da.jpg)
 
 [Ishkanah, Grafwidow](https://web.archive.org/web/20160804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow) | Art by [Christine Choi](https://web.archive.org/web/20160804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 

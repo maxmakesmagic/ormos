@@ -92,7 +92,7 @@ Every day there was something new, something Zendikar taught Nissa that surprise
 
 She would never have guessed that the giant mantises secreted a scent meant to simulate the odor of fresh worms and thus attract small song birds—but not for the mantises to prey on, rather for the purpose of enjoying the birds' melodies. The songs were one of the few things capable of lulling the mantises into an easy sleep.
 
-![](http://media.wizards.com/2015/images/daily/UdeR7EjjL0.jpg)
+![](https://i.ormos.uk/96/cf/96cf6f46eb93040d2840fdb669f524d0ed43f3507e248d6b0bfce328464a0d57.jpg)
 
 Art by [Lake Hurwitz](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 
@@ -102,7 +102,7 @@ These trees were linked forever; they mated for life.
 
 And the gnarlids, the silly, beastly, sneaky gnarlids; they had a ritual that they managed to keep hidden from most everyone else on Zendikar. On the darkest nights, when there was no moon but the skies were clear, the gnarlids scaled the tallest trees, poking their heads above the canopies, and they laughed at the stars. Little breathy snickers that to anyone else listening sounded like nothing more than the leaves of the highest branches rustling in the wind. It was an inside joke meant only for them.
 
-![](http://media.wizards.com/2015/images/daily/GX9WacRXBY.jpg)
+![](https://i.ormos.uk/5c/3c/5c3c30d9ec6f503252a878c6abff47406f901e3914dccebf4ae26259ffeaf312.jpg)
 
 Art by [Kev Walker](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 
@@ -126,7 +126,7 @@ They followed the sloth chatter back toward the source, running together stride 
 
 Ashaya slowed for just long enough to offer Nissa one massive branch-like hand, lying it open on the forest floor before the elf. Nissa took hold of Ashaya's thumb and climbed into the elemental's palm. A chill of power, of belonging, of Zendikar, rushed through her as Ashaya lifted her up to the top saddle-like cleft of her branches.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_TOK_Ashaya-the-Awoken-World.jpg)
+![](https://i.ormos.uk/a2/0a/a20a293b1937d74c5514ab476f2a6f68a385c91577d89d23fa25248fc2f6a031.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -164,7 +164,7 @@ Ashaya raced down the hill toward the hamlet. In a matter of moments, they reach
 
 The twin Eldrazi loomed above, and the humans were making their stands in the trees, brandishing their weapons—their swords and spears, bows and daggers—weapons that would never be enough for such enormous foes. But Nissa could face the Eldrazi; with Zendikar at her side, she could face them.
 
-![](http://media.wizards.com/2015/images/daily/H3eURMvTnq.jpg)
+![](https://i.ormos.uk/f9/90/f990559167c1bea666538087b2ed33ed48e7ffacf2e45870940a6229c4504dcf.jpg)
 
 Art by [Jack Wang](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jack+Wang%22%5d)
 
@@ -208,7 +208,7 @@ With only slight hesitation, they let go of their holds on the tree and dropped 
 
 "Go!" Nissa gestured for the woman to run, and when she had joined the others behind the rock, Nissa reached out through the leylines that passed through the soil around it.
 
-![](http://media.wizards.com/2015/images/daily/VLhlYyv07G.jpg)
+![](https://i.ormos.uk/7e/c8/7ec8750c0f595ce021ddc560a4774fd373d00df9cef099eeea27216d4ca209ab.jpg)
 
 Art by [Wesley Burt](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -300,7 +300,7 @@ The thicket was no longer a thicket; it was a corrupted wasteland. All that rema
 
 And now the third Eldrazi was perched up in one of the two remaining heart trees, its tentacles wrapped around the tree's trunk, about to siphon the life out of it.
 
-![](http://media.wizards.com/2015/images/daily/0d8O1NlYYi.jpg)
+![](https://i.ormos.uk/87/e8/87e84a916fbef3e0a8b4806f34d5acae6ed1603214ba7687792413f74ee35f46.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -358,7 +358,7 @@ Ashaya joined her in the feeling of peace.
 
 This pocket of Zendikar was lucky. It had not known hurt yet. And Nissa promised that she would do all she could to ensure that it never would.
 
-![](http://media.wizards.com/2015/images/daily/tcbK7jSl71.jpg)
+![](https://i.ormos.uk/77/89/77899d5674e52033205d45a9bd14fdd26754f49dc03e62632fec2de0d9871038.jpg)
 
 Art by [Andreas Rocha](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Andreas+Rocha%22%5d)
 
@@ -478,7 +478,7 @@ Nissa staggered into the mass of Eldrazi. They gnashed and scraped all around he
 
 She tried reaching into the land again, but there was nowhere to ground herself; there was so much corruption, so many crisscrossing trails of it—was there anything of Zendikar left at all?
 
-![](http://media.wizards.com/2015/images/daily/aUYWCmHEKX.jpg)
+![](https://i.ormos.uk/2f/02/2f021d1348b9fcb0abc8d8a8c29fe925f54dc269042e549217374996638e95d3.jpg)
 
 Art by [Jung Park](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -530,7 +530,7 @@ A crashing tentacle cut through Nissa's despair.
 
 A long purple Eldrazi hauled itself into her path.
 
-![](http://media.wizards.com/2015/images/daily/4AfWZrTMSp.jpg)
+![](https://i.ormos.uk/a9/fc/a9fc47b040c46af2e1cab9760f18164be03f56fe0c049a684e9ba4752289df96.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -612,7 +612,7 @@ Below was the jungle of Eldrazi they were leaving behind, with its boney carapac
 
 The rope lurched and Nissa followed the merfolk's horrified expression upward. An Eldrazi the size of a large leviathan had launched itself from the edge of a second floating rock. It crashed onto the rock where the kor and his companions stood. Three of the Zendikari were crushed under the giant, writhing monstrosity—and one tumbled over the lip of the rock, plummeting past Nissa and the merfolk. There was nothing they could do to stop his fall.
 
-![](http://media.wizards.com/2015/images/daily/tQ4SrkPza6.jpg)
+![](https://i.ormos.uk/7e/2f/7e2fc2459d0df80bed9340627aae3219c5d7575c70b64a7c3586af3abbc5cb30.jpg)
 
 Art by [Clint Cearley](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
@@ -680,7 +680,7 @@ Nissa could see the place, not too far in the distance, where the plague of Eldr
 
 As they made their way through the trenches, they only had to face three Eldrazi. Nissa watched Gideon the Planeswalker during battle; his whip-like weapon glowed when he lashed the monstrosities, and light beaded on his skin when a tentacle or appendage came too close. This man was powerful.
 
-![](http://media.wizards.com/2015/images/daily/ldhrbw81ua.jpg)
+![](https://i.ormos.uk/aa/4e/aa4e201cdfc50c56a18cbb19ec821e40424cd24d14290fd5d670f3e36df2a804.jpg)
 
 Art by [Dan Scott](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 

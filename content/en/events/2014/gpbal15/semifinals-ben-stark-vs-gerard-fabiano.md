@@ -62,7 +62,7 @@ Fabiano was never much for convention, and headed in undeterred.
 
 Stark was off to a slow start against Fabiano in the first game, losing an early morphed [Ponyback Brigade](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade) as [Sultai Flayer](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Flayer) and a morph built up across from him. [Debilitating Injury](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury) killed Fabiano's morph, and Raiders Spoils let Stark go to town with a few card-drawing triggers. 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-semi-fabiano.jpg)
+![](https://i.ormos.uk/bb/2a/bb2af6256b65ee3310dfc5116899913e0852610896c1ff8e7908be439d700165.jpg)
 
   
 
@@ -72,7 +72,7 @@ Without a way to stop all of Fabiano's creatures, Stark fell shortly thereafter.
 
 Like the first, their second game was fast as well. [Disowned Ancestor](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor) and [Kheru Bloodsucker](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Bloodsucker) was Stark's opening, again slightly slower than during his quarterfinal, with Fabiano fending behind Archer's [Parapet](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parapet) and a morph. Raiders' Spoils made its appearance – and stuck – for Stark, but [Disdainful Stroke](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) was waiting in Fabiano's hands for the [Sorin, Solemn Visitor](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) that followed. 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-semi-stark.jpg)
+![](https://i.ormos.uk/e0/8a/e08a796d0897d70f914d705caf411ec52a975549855ff7b24b83fb208d22a673.jpg)
 
   
 

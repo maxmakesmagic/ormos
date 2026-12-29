@@ -69,7 +69,7 @@ render_recovery:
 ---
 The end of the year is closing in and it's easy to get wrapped up in everything else that's going on. Between travel plans and celebrations welcoming 2016, everything seems to speed up for a leap into the new even as we take time to look back.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Ugins-Nexus.jpg)
+![](https://i.ormos.uk/7a/c7/7ac7436ab19cba303ddfef3368528962f977cc0d6acba72d7588c096867c22ce.jpg)
 
 [Ugin's Nexus](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%27s+Nexus) | Art by [Sam Burley](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Sam+Burley%22%5D)
 
@@ -81,7 +81,7 @@ From changing history to seeing it for the first time, these are the standout mo
 
 The year was off to a Commander bang with ten new legendary creatures: more wedge-color awesomeness *and* ally color Dragons. Aside from the double cycle of leaders, *Fate Reforged* included a nonbasic land in every pack. While rare lands are obviously exciting and powerful, the benefit of having the dual lands you need for any multicolor Commander deck can't be overstated.
 
-![](http://media.wizards.com/2015/images/daily/CT20151210_FRF-dual-cycle.png)
+![](https://i.ormos.uk/2b/68/2b68a355a8bb6d3db2c0e2696e2022516a3688c1c19432185e09b6f3696a0841.png)
 
 One of the decks I enjoyed from the start of year was based around [Tasigur, the Golden Fang](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang). The tournament staple is a powerhouse in any deck that can run him in Commander, and took the Sultai Brood to the height of popularity—at least for a while.
 
@@ -227,7 +227,7 @@ Get greedy and he'll pay off for you in spades.
 
 *Dragons of Tarkir* had yet more legendary awesomeness, but also introduced us to powerful staples. [Den Protector](https://web.archive.org/web/20151210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector), the cycle of Commands named after the Dragonlords of Tarkir, and more topped off a set packed with Commander fun.
 
-![](http://media.wizards.com/2015/images/daily/CT20151210_commands.png)
+![](https://i.ormos.uk/ce/87/ce87b025f2c7e5914a0cfffa8ee6da20c606dd04f6a8c7da545d9d89a2a89edf.png)
 
 This deck built around fighting with Atarka and tools stood out as a new consideration for me:
 
@@ -531,11 +531,11 @@ But above all, *Battle for Zendikar* gave us great lands. The new cycle of lands
 
  
 
-![](http://media.wizards.com/2015/images/daily/Common-Color-Utility.png)
+![](https://i.ormos.uk/89/d1/89d1edde0aa65da401238bfb839742cd0814b67c9bcd37f121853a79ff07122f.png)
 
-![](http://media.wizards.com/2015/images/daily/CT20151210_Blighted-Cycle.png)
+![](https://i.ormos.uk/2f/13/2f13fba5d251ec267510835ed9ae1380d521bc2965471593df2cd9b950a784e0.png)
 
-![](http://media.wizards.com/2015/images/daily/whatever-these-are-called-this-week.png)
+![](https://i.ormos.uk/cc/f7/ccf7f5640aa77f791e66db6a388d5b6f4039c2b0dce0fd1e55654279cd9434d2.png)
 
 And thanks to you, we recently covered just what the highest highs were. If you're catching up on Commander this year, [our look at the latest tools and tricks from *Battle for Zendikar*](/en/articles/command-tower/2015/10-01-hitting-big-time) is where you'll want to start.
 

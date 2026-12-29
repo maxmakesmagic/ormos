@@ -93,7 +93,7 @@ Casatti opened with [Goblin Guide](https://web.archive.org/web/20151101000000/ht
 
 Stuck on 1 land, De Jesus Freitas was forced to use [Path to Exile](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)s on the [Goblin Guide](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), as well as a freshly-summoned [Wild Nacatl](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl). After baiting out the removal, Casatti finally felt safe to drop [Grim Lavamancer](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer), which he had been sandbagging for a few turns.
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppoa15_finals_casatti.jpg)**  
+**![](https://i.ormos.uk/49/83/4983ec3244fecc74e8d511bd6a1b088d2f452f3406c2e73cb57adc84a1a8659b.jpg)**\
 *Vagner William Casatti evens the score!*
 
 When De Jesus Freitas drew [Noble Hierarch](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), Casatti killed it with [Rift Bolt](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) to keep him stuck on one mana. [Eidolon of the Great Revel](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) was the final nail in the coffin and De Jesus Freitas acknowledged that it was over.
@@ -126,7 +126,7 @@ When [Voice of Resurgence](https://web.archive.org/web/20151101000000/http://gat
 
 However, he failed to calculate the [Unflinching Courage](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage), which joined forces with [Knight of the Reliquary](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) for the life cushion and the title of Grand Prix Porto Alegre Champion!
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppoa15_finals_de-jesus-freitas.jpg)**  
+**![](https://i.ormos.uk/e9/3c/e93c93c7336a5a4e4dff0adfd0787a6550deea6242de367b7b1779d293d1563e.jpg)**\
 *[Unflinching Courage](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage) for the win!*
 
 **Marcos Paulo De Jesus Freitas 2 - Vagner William Casatti 1**

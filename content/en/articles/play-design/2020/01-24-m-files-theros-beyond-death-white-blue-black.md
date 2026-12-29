@@ -60,7 +60,7 @@ archive_source:
   sha256: 6aeacafa223ab0dac58368dc1486726c4a7925104616ccd6217eb776d8f22333
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/Mfiles2018.jpg)
+![](https://i.ormos.uk/fa/f7/faf79626a378410ba865c72ccca355ae4ee29d8e8d0c3380b5f181e2b713999e.jpg)
 
 Welcome to the M-Files! I'm Jadine Klomparens, here for the first time to bring you your regularly scheduled behind-the-scenes look at how the cards in *Theros Beyond Death* came to be.
 
@@ -71,25 +71,25 @@ Click below to put faces to the monikers and meet our commenters.
 ## Cast of Characters
 
 **![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg) MAGO** – Mark Gottlieb, THB lead designer\
-**![](http://media.wizards.com/2019/images/daily/Authorpic_Paul-Cheon.jpg) PC** – Paul Cheon, former play designer (now esports manager)  
+**![](https://i.ormos.uk/38/4d/384d54b425483f8dec5ab2f5eade8939ef8377f5add7bcf7260b1674c5ac7335.jpg) PC** – Paul Cheon, former play designer (now esports manager)\
 **![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP** – Adam Prosak, play designer  
-**![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
-**![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) ELI** – Eli Shiffrin, rules manager  
+**![](https://i.ormos.uk/ae/44/ae44f5efd1b347b79dac49271ca1bb3fe5f3043d0369f06e99b86aa894d36fc6.jpg) ABRO** – Andrew Brown, play designer\
+**![](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg) ELI** – Eli Shiffrin, rules manager\
 **![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) DGH** – Dave Humpherys, game design architect\
-**![](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg) DSJ** – Donald Smith, Jr., play designer  
+**![](https://i.ormos.uk/39/86/3986c2b117d52443524155fb683f803dfed074d3c8a6a7b491c36c132f752b92.jpg) DSJ** – Donald Smith, Jr., play designer\
 **![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF** – Aaron Forsythe, director of R&D\
 **![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer  
-**![](https://media.wizards.com/2018/images/daily/authorpic_andrewveen.jpg) VEEN** – Andrew Veen, former set designer  
-**![](http://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg) MDT** – Melissa DeTora, play designer  
+**![](https://i.ormos.uk/51/aa/51aa2e9958b47d78a992a5980d1d517432ec548b1682adc045d48830f8382a78.jpg) VEEN** – Andrew Veen, former set designer\
+**![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg) MDT** – Melissa DeTora, play designer\
 **![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL** – Del Laugel, principal editor\
 **![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg) ID** – Ian Duke, technical lead of play design\
-**![](http://media.wizards.com/2020/images/daily/authorpic_LukasLitzsinger.jpg) LL** – Lukas Litzsinger, game designer  
+**![](https://i.ormos.uk/ca/01/ca01ed7115faaefc80c21470738f354bc7b85eea1ffd1480d0f8e85d6cb6ac76.jpg) LL** – Lukas Litzsinger, game designer\
 **![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg) SPS** – Sam Stoddard, former set designer and early THB lead designer\
-**![](http://media.wizards.com/2020/images/daily/authorpic_JadineKlomparens.jpg) JK** – Jadine Klomparens, play designer  
-**![](http://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) HINDERM** – Michael Hinderaker, play designer  
-**![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg) NKM** – Nat Moes, editor  
-**![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg) YS** – Yoni Skolnik, set designer  
-**![](http://media.wizards.com/2019/images/daily/Authorpic_Michael-Majors.jpg) MMAJ** – Michael Majors, play designer  
+**![](https://i.ormos.uk/25/48/2548a1de3dd63596a4436ec7e9e29a6e38749c28f1a8ebfc9302001e6b410597.jpg) JK** – Jadine Klomparens, play designer\
+**![](https://i.ormos.uk/82/03/8203e54721fc4f012b32f121c1bbfb3c79d07e591c5e1d71d45433029e629cc1.jpg) HINDERM** – Michael Hinderaker, play designer\
+**![](https://i.ormos.uk/58/18/58182c8f04c91d292b0c044d72c2c3a5c48f40a95f28905aeed0ac4f507059d4.jpg) NKM** – Nat Moes, editor\
+**![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg) YS** – Yoni Skolnik, set designer\
+**![](https://i.ormos.uk/44/dc/44dc0a28fb6dea9bc6ea51b9658e59d37a67cdc136d2cbc373593a3451223e50.jpg) MMAJ** – Michael Majors, play designer\
 **![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg) DOUG** – Doug Beyer, worldbuilding designer
 
 Now, let's get to the cards!

@@ -88,7 +88,7 @@ I also talk a lot about the human need for comfort. That is, that people have a 
 
 So, we want the ability for players to make a personal connection to the game. The brain does that when it sees things that look like itself, so it's clear that as a game designer, you want to make sure that every player has the potential to see themselves in your game. It increases their ability to form emotional bonds which makes them more likely to start playing and more likely to keep playing.
 
-![](https://media.wizards.com/2018/images/daily/cardart_C17_Teferis-Protection.jpg)
+![](https://i.ormos.uk/c6/3a/c63a4d6e28b96c30fdb079036c0b6c282a91ec09c472ebf81404357b589346ba.jpg)
 
 [Teferi's Protection](https://web.archive.org/web/20190819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Protection) | Art by: [Chase Stone](https://web.archive.org/web/20190819000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chase+Stone%22%5d)
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The thing is, you really shouldn't need convincing. It's *Magic*, it's a Pro Tour, and there's a vast amount of text and video coverage coming your way across three days in Portland this weekend. So, can we just agree that you'll all be there to watch and read, and I can go back to checking the math on the Bolivian World *Magic* Cup captaincy race? (I think Carlos Torrico's got this.)
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_m15pt.jpg)
+![](https://i.ormos.uk/2d/b0/2db0a2719e981c822debc39d337843a2e255673fac14178a3808db16ce3d84a0.jpg)
 
 No? You actually want me to tell you why you should be joining us? Huh. Okay then, here's what exactly 60 seconds of thinking about it gets me:
 
@@ -72,25 +72,25 @@ Happy now? Wow, tough crowd.
 
 All right, I'll explain….
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_dezani.jpg)
+![](https://i.ormos.uk/a7/73/a7732ce2411e508e65d867de46edc006a805ab759b2e2afe255de4d11f39ef18.jpg)
 
 Jérémy
 
 This is Jérémy Dezani, the French champion of [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) back in Dublin last year, and, at the time of writing (before the final Grand Prix of the season in Boston-Worcester and Taipei), the leader in the Player of the Year race. As someone who gets to sit and watch every single European Grand Prix in person—something I've had the privilege to do since 2006—I can honestly say that Jérémy Dezani is one of the most compelling *Magic* players I've ever seen. When Dezani sits down to play *Magic*, it isn't a game, it isn't a "battle of wills"—it's *war*. Take no prisoners, stuff the Geneva convention, *war*. To watch him pulverize incredibly smart people into the dust, round after round, is simply enthralling theatre. If, as I suspect, he wins Player of the Year in Portland, there will be many matches we can point to through the season and privately acknowledge that not only would we have lost those matches, but that almost *anybody* would have lost those matches. There simply isn't a tougher "out" in the field. He's an utter monster.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_duke.jpg)
+![](https://i.ormos.uk/85/88/8588c92831573999e74255370fa92b19bd96d4f0012823cfc88a813062fe96b5.jpg)
 
 Reid
 
 This is Reid Duke, and, until Dezani came up with the only possible result at [Grand Prix Milan](/en/articles/event-coverage/undated/grand-prix-milan-2014-coverage-events) last month that would see him take over the lead in the Player of the Year race (you know, winning the whole event), Reid Duke held that lead. It seems a long time ago now, but Reid was the proverbial inches away from being the reigning [World Champion](/en/events/2013/wc13/youth-served-in-a-flash), holding a lead over Israel's Shahar Shenhar, all the way back in the Summer of 2013 (remember?). With a Grand Prix win in Miami, and an emotional first Pro Tour Top 8 at [Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events) in Atlanta, the season has been a spectacular success for The Duke. If he can overcome Dezani by the end of the week, he will richly deserve to join the ranks of some of the greatest players who have ever turned a card sideways.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_boettcher.jpg)
+![](https://i.ormos.uk/a4/d8/a4d88b1971ca4e98514097f3dc3ef0515ef83595bb9724b4a16e9ea237e3a712.jpg)
 
 Jared
 
 This is Jared Boettcher (pronounced something close to "betcha," making me fervently wish for a Feature Match against Ben Yu, for what I hope are obvious reasons). While the Player of the Year race is almost certainly a head-to-head between Dezani and Duke, the Rookie of the Year reduces that to a "head to…nobody" race. Frankly, Boettcher has been dominant in this category. He already has Platinum Pro Club status locked up for next season, and although it's not yet an absolute certainty that the Rookie title is his, four of his five notional rivals need to *win the Pro Tour* to catch him, and very possibly also need it to be Christmas next Wednesday. Will he take the title? Yu/Boettcher.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_wc.jpg)
+![](https://i.ormos.uk/5f/b7/5fb726f276b939e00d1b197b33369c1b56deb656db677982f43c157485b02a64.jpg)
 
 WC
 
@@ -107,7 +107,7 @@ A total of 24 players will go toe to toe across multiple formats. Technically sp
 
 Add in the two worst *Magic* players ever, and you'd still have an amazing lineup. Fortunately, we came up with a better idea, and you'll see the top players from each of five regions, plus the Rookie of the Year, the Pro Tour *Magic 2015* champion, and the remaining slots filled by the highest-placed finishers in the Player of the Year race. This is the kind of event where Players of the Year, Hall of Famers, and Pro Tour champions struggle to get camera time.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_wmc.jpg)
+![](https://i.ormos.uk/b2/a0/b2a0813158988201157184df0df691597da1320e0b2fac069498f70f8039f7d3.jpg)
 
 WMC
 
@@ -128,7 +128,7 @@ Add one letter, get a whole other tournament for Worlds Week. A record 72 countr
 
 And, in case you're wondering, Reid Duke *ought* to end up as the World *Magic* Cup captain for USA, since only Top 8s and better can help his pursuers. Except, his pursuers have two Hall of Fame rings, two Player of the Year titles, four Pro Tour victories, and *24* Pro Tour Top 8s.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_m15.jpg)
+![](https://i.ormos.uk/15/89/15898171d4a5089b2675c432e6e95586ac0e1c208d7c4fd9dca4587b294cf1ea.jpg)
 
 M15
 
@@ -136,13 +136,13 @@ Or, to give it the proper title, *Magic 2015*. There's something fantastically p
 
 *Magic 2015* is a fine addition to the core set tradition, but, while it's clear to us mere mortals what most of the cards do, it's in the hands of the pros that a core set really gets to set out a stall and say "Here's what I can really do." We will start both days in Portland with three rounds of *Magic 2015* Draft, and I can't wait to dive into this Limited format. Right from the start of our live coverage, when we'll be showing you two featured drafters in action, *Magic 2015* will be putting the fun into fundamentals.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_std.jpg)
+![](https://i.ormos.uk/7c/b1/7cb150645512e0c521eaf4f6e25c9f692b7094139c6b8179b52f09dfe6d12134.jpg)
 
 Std
 
 This stands for…well, never mind. It also stands for Standard. All right, we should be honest with each other and admit that not everybody is entirely, er, Devoted to Standard right now, and many players who spend each [Friday Night *Magic*](/en/articles/event-coverage/undated/friday-night-magic-event-types-events-2) in the proverbial trenches will be anxiously hoping for a massive shift in what 60-card decks people are bringing to the table. Without breaking any confidences, it's fair to say the outlook is mixed. There's a powerful force of inertia at work—pros may well have been playing Black and Blue Devotion decks for close to a year now, and *Magic 2015* won't necessarily persuade them to switch decks for this most important of examinations. However, the rewards for players who do manage to make the first shifts in the Standard metagame could be huge. As usual, Brian David-Marshall will lead the team bringing you all the best decks throughout the three days.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_goldplat.jpg)
+![](https://i.ormos.uk/0a/97/0a97475262e5d9a765badf38c2299f2bc66520cfd6301c33a2665617d3349752.jpg)
 
 Gold/Platinum
 
@@ -150,19 +150,19 @@ It's not going to be easy keeping track of everything that moves, but we're cert
 
 Platinum, though, is where the true elite ply their trade. Three byes at Grand Prix; invitations to every Pro Tour; sleep-in specials at Grand Prix; $250 appearance fee at Grand Prix; free airfare and hotel for each Pro Tour; $1,000 for competing in the World *Magic* Cup; $3,000 appearance fee for each Pro Tour. Put simply, hitting Platinum is a guarantee of somewhere in the region of $20,000, and that's before you earn a single cent in prize money. On Saturday afternoon in Portland, there are going to be multiple matches with Platinum on the line, and it's going to be great.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_hof.jpg)
+![](https://i.ormos.uk/22/b6/22b6cbef28bf5ceb5263d48173fdb30a3434c90118f355d83ee66b6399005ce9.jpg)
 
 HOF
 
 Stands for Hall of Fame. Pro Tour Historian Brian David-Marshall will be a busy man in Portland, but no duty will give him more satisfaction than bringing you the announcement of the results of the ballot for the *Magic* Pro Tour Hall of Fame. The selection panel of the great and the good have been casting their votes, and you'll get to hear exactly who will be joining the storied ranks of *Magic* Legends in the Hall. You won't have long to wait, either, as we'll be making the announcement during our Friday lunchtime show.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_gppt.jpg)
+![](https://i.ormos.uk/92/20/9220ea5a91ae5b95a87b8afea1b0d563916abf291765b4f481191c8a9ec27ef7.jpg)
 
 PT&GP
 
 The Hall of Fame isn't the only announcement this weekend. While most of you would be happy to qualify for a Pro Tour just about anywhere, anytime, we're going to spend part of Saturday lunchtime filling in those blanks in your diaries for 2015. We'll tell you all the dates and locations for each and every Pro Tour in 2015, and we'll also run through a comprehensive guide to the Grand Prix coming to your region next year. Number of events you'll be wanting to attend : a lot.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_anteri.jpg)
+![](https://i.ormos.uk/c6/5f/c65f2b135969eb803f9e4d70ff07e20b0ca285ceb7730f8e8d69e159a918be3f.jpg)
 
 Fabrizio
 
@@ -176,7 +176,7 @@ Team
 
 While there are multiple teams (and "super teams") busily prepping for Portland as we speak, the team here at the home of *Magic* is also getting itself in shape for the big finish to the season. On the text team, you'll get insights from the likes of Josh Bennett, Adam Styborski, Jacob van Lunen, Mike Rosenberg, Blake Rasmussen, and Nate Price. Craig Gibson, who has been chronicling the action since the earliest days of the Pro Tour, will be on hand as usual to click his shutter on anything and everything. Nate and Shawn will be busy away from the live action, shooting footage for another Pro Tour special Walking the Planes episode. And, on the live video coverage—which, as you've come to expect will deliver more than 35 hours of live content to you across the three days—features a team of Marshall Sutcliffe, Brian David-Marshall, Rashad Miller, Zac Hill, Tim Willoughby, Randy Buehler, and me—your host—Rich Hagon.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_race.jpg)
+![](https://i.ormos.uk/30/0e/300e8254bd3586103b1fc2af6b6f478afa305ef5151fe902a703442d9136053e.jpg)
 
 Crossrace
 
@@ -194,7 +194,7 @@ All Sunday
 
 It might seem really obvious now, but it's still great to think that you won't be missing out on anything that the final day of the season has to offer. All four quarterfinals will be shown one after the other, guaranteeing that you'll get to cheer on your pick through every turn of his or her Sunday showdown. That makes for a lot of *Magic*, which, among other things, means…
 
-![](http://media.wizards.com/images/magic/daily/features/2014/hagonfeature20140728_lsv.jpg)
+![](https://i.ormos.uk/08/73/0873fce2e0f63ce6297eb7ef5040f4f8411f4dc9d997f43464423c9cc690130e.jpg)
 
 LSV
 

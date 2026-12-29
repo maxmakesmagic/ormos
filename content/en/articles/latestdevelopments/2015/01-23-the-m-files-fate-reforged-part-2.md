@@ -71,7 +71,7 @@ But first, our cast of characters.
 
 **![](https://i.ormos.uk/24/06/2406e2ec701d1bd5594d048381f2906d3921a5ff21cc2a17f605b56c8828a458.jpg)AL:** Adam Lee—*Magic* creative designer
 
-**![](http://media.wizards.com/2015/images/daily/ALLISON%20MEDWIN%202.JPG)AM:** Allison Medwin—*Magic Online* editor
+**![](https://i.ormos.uk/6a/80/6a80d803ac55f825bfbbbe4c88c478598a330914ffc498d5341dfddc34f475ad.jpg)AM:** Allison Medwin—*Magic Online* editor
 
 **![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)AP:** Adam Prosak—*Magic* developer
 
@@ -89,7 +89,7 @@ But first, our cast of characters.
 
 **![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)ID:** Ian Duke—*Magic* developer
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_jamessooy.jpg)JS:** James Sooy—UI designer
+**![](https://i.ormos.uk/7f/82/7f82c12d21888d98f4b1bacce004711c832de13227d4c1fa72a03be980e9664f.jpg)JS:** James Sooy—UI designer
 
 **![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)KD:** Kelly Digges—*Magic* creative designer
 
@@ -423,7 +423,7 @@ KEN 11/4/2013: Mystery Hydra.
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=391960&type=card)
 
-![MysteryHydra.jpg](http://media.wizards.com/2015/images/daily/MysteryHydra.jpg)
+![MysteryHydra.jpg](https://i.ormos.uk/9a/8a/9a8a271aa4ffb269b3b53f3f59f079bdcf9c79e333f37a5d85ac7999f5bb0c55.jpg)
 
 # Atarka, World Render
 

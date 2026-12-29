@@ -84,7 +84,7 @@ She had to find the Raven Man. She had to find answers.
 
 Above the trees ahead, ravens wheeled in the air, then dove to spiral into a dark whirlwind just above the ground. The rapid flap of their wings coalesced into a black mass, as if they had all joined together into one creature. Out of that mass stepped the Raven Man.
 
-![Art by Chris Rahn](https://media.wizards.com/2018/images/daily/c4rd4r7_tplplTTmqt.jpg)
+![Art by Chris Rahn](https://i.ormos.uk/40/0d/400dfb5f45b3df275e3e910aee89c68cee65b9b71f3aed837aad008acaa6b8c7.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20180322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -110,7 +110,7 @@ She paced hard, sending snakes and the foul little creatures of the Morass fleei
 
 How could she help Josu? It wasn't just Belzenlok using her brother as a servant that rankled every bone in her body. It was her own healing work that went so terribly wrong all those years ago. The Raven Man had manipulated her, tricked her into performing the work, yes, but she was the one who had done it, the one who had turned Josu into a mindless undead remnant. And somehow it left his remains vulnerable to Belzenlok's magic, allowing Belzenlok to raise Josu from the grave once more, enslaving him, but with his wits and military knowledge intact.
 
-![Art by Daarken](https://media.wizards.com/2018/images/daily/c4rd4r7_t3GMmI9ljo.jpg)
+![Art by Daarken](https://i.ormos.uk/04/cb/04cb2447496db7b2250f738962da8158a23d78261cc34d78b4209911cbbe8836.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20180322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -196,7 +196,7 @@ Rael hesitated, and in her expression hope warred with resignation. Gideon watch
 
 While Liliana prepared for her spell, Gideon spent the rest of their day with Rael, gathering the Benalish forces left in Caligo. When the next day dawned, they were at the high ground around Vess Manor with a small force of Benalish soldiers, knights, and aven scouts.
 
-![Art by Mark Zug](https://media.wizards.com/2018/images/daily/c4rd4r7_uFudgw4qny.jpg)
+![Art by Mark Zug](https://i.ormos.uk/1e/61/1e6107c7e7ee9987a2a6be7af3447156134907fd064f439df092286048352a00.jpg)
 
 Art by [Mark Zug](https://web.archive.org/web/20180322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Zug%22%5d)
 
@@ -282,7 +282,7 @@ It was the Cabal force, a legion of the undead. Shambling corpses, the revenants
 
 It stood easily twice Gideon's height, a gray figure naked to the waist, its body like a muscular, desiccated corpse. Its chest had been ripped open collar to waist, revealing an empty cavity that glowed with spectral light, below a pointed face with a wide fanged jaw.
 
-![Art by G-host Lee](https://media.wizards.com/2018/images/daily/c4rd4r7_x5Qt64jrzu.jpg)
+![Art by G-host Lee](https://i.ormos.uk/ce/da/ceda0ffb541ccbc26dbf8aebf8e55350d1f00e5e467185964505a32f634fd26b.jpg)
 
 Art by [G-host Lee](https://web.archive.org/web/20180322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22G-Host+Lee%22%5d)
 
@@ -368,7 +368,7 @@ She shook her head. He must be confused, his memory affected by Belzenlok's spel
 
 And he was gone.
 
-![Art by Eric Deschamps](https://media.wizards.com/2018/images/daily/c4rd4r7_4N9xvojnfr.jpg)
+![Art by Eric Deschamps](https://i.ormos.uk/ed/5b/ed5bf36677041f47c0820a09d809e67f45ee1aa8d35b7762cb1d88c2690c8873.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20180322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 

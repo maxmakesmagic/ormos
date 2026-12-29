@@ -79,7 +79,7 @@ Many parallel evolutions were seeming to spontaneously generate throughout the c
 
 The short answer to the second question is “Whirler Virtuoso.” It basically does everything—as Pro Tour *Shadows over Innistrad* winner, ninth-ranked Steve Rubin put it. “But you have to actually test it to find that out,” he said.
 
-![](http://media.wizards.com/2016/events/gpden16/Temur---Rubin.jpg)
+![](https://i.ormos.uk/67/35/6735c0e3aeeb5db0c759d8f2926b2a13114f092185bbe1c36d55a2bd1e8e5af7.jpg)
 
 Its main function: “It adds to the board while giving you energy ... I know, that sounds silly.” Rubin laughed. “But you rarely make Thopters with it. I mean, sometimes, for chump blockers, but it gets on the board, and it gives you energy. You need both in the early game.”
 
@@ -87,7 +87,7 @@ Perez disagreed a bit when he talked about testing the deck. He didn’t 5-0 wit
 
 It was these humble creatures that took the it over the edge. Somehow, by taking *out* Kozilek’s Return, the aggro match got better. Sideboarding into *more* creatures made the White-Blue Flash match better. However Sigrist had no illusions about how good the Flash match-up could get. “I wouldn’t say it’s a *good* match-up ... If you draw at least as many [Harnessed Lightning](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) as they draw [Spell Queller](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller), it’s good.” He gave me the Siggy serious eye, then laughed.
 
-![](http://media.wizards.com/2016/events/gpden16/Temur---Sigrist.jpg)
+![](https://i.ormos.uk/32/17/3217de471c4950d6d1bb00eb40fec019530e05c9c96dcff8f194be9d38632c8d.jpg)
 
 The last part of the case for Blue is the counterspells. That was what sold Perez before he trusted the innocuous Virtuoso. Now, you can go toe-to-toe better against decks where disruption is paramount—especially other Aetherworks decks.
 
@@ -103,7 +103,7 @@ To the first question: How was it that this deck had made the rounds so complete
 
 There are two answers. But only one of them is in attendance this weekend—Lance Austin.
 
-![](http://media.wizards.com/2016/events/gpden16/Temur---Lance-Austin.jpg)
+![](https://i.ormos.uk/5a/c5/5ac58a218061f2d09affdab073ebb8829c654477caaf9d33efbd72f74f267da4.jpg)
 
 Austin is a *Magic* player with a long history in the game, but his 22 years with the Air Force (so far) has made it difficult to keep a community of players, as he’s bounced around the country from base to base, deployment to deployment. But lately, he’s returned and is stronger than ever. He just went X-2 at Grand Prix Dallas-Fort Worth to finish 10th, and he’s already passed that and looking to go higher, with a first-ever Pro Tour qualification in tow. Austin was an avid athlete in his youth, and since getting back into *Magic* he’s used it as an outlet for his competitive streak, and when he commits to something, he’ll be damned if it doesn’t happen.
 
@@ -121,7 +121,7 @@ As the Grand Prix approached, players started asking about Standard. Sigrist’s
 
 From McLaren it went to Austin; from Austin to Sigrist; from Sigrist to Turtenwald, and there the paths split into two traceable paths. But wait, aren’t we missing one? Well, actually we’re missing a few. But the missing one in this article is “The Once and Future Pro” Ray Perez, Jr.
 
-![](http://media.wizards.com/2016/events/gpden16/Temur---Ray.jpg)
+![](https://i.ormos.uk/d5/d9/d5d9b0ba833a2b7807d89c96b9e0737ed5b69082f2f46b61d9e910f911c875fb.jpg)
 
 How does he fit into all this?
 
@@ -135,7 +135,7 @@ Those are the roots of this new tree.
 
 Steve Rubin was explicit when he said Temur Aetherworks will be a new mainstay in Standard after this weekend. It’s the whirler that caused a whirlwind.
 
-![](http://media.wizards.com/2016/events/gpden16/Temur---Lance-Austin-2.jpg)
+![](https://i.ormos.uk/cd/77/cd778c0d677590c4e831bc4bf19a18305fa9a78ee391e190adc7c73705bffa39.jpg)
 
 All this because Lance Austin, with yet a Grand Prix Top 8 to his name, was watching streams and reading articles, putting in the work, and reaching out to a person in the community he respected. It’s a cool story that many of us dream about as deck hounds. Austin will only keep going up from here.
 

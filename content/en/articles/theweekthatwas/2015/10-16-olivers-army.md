@@ -76,7 +76,7 @@ He continued to try and qualify for Brussels and Vancouver via the old PTQ syste
 
 "When they announced the new Preliminary Pro Tour Qualifier system, I was pretty excited, since winning a 200-person PTQ felt nearly impossible. I managed to win a PPTQ to qualify me to the first-ever RPTQ," said Tomajko of his continued efforts to qualify. "The week before the RPTQ, I ended up winning SCG Providence. Looking back on it, winning that tournament might have given me some sort of boost, because it showed me that the work that I was putting into practicing and metagaming was not going to waste. Sadly though, this boost did not really help me in the RPTQ, where I ended up losing in my Top 8 win-and-in."
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Felidar-Cub.jpg)
+![](https://i.ormos.uk/be/ba/bebabe31154fcc8c3cf771b4e2f63439f6bad3db692d452c15a4327f3811f614.jpg)
 
 [Felidar Cub](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Cub) | Art by [Steve Prescott](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steve%20Prescott%22%5D)
 

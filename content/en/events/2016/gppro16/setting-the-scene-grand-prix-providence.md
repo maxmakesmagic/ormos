@@ -62,7 +62,7 @@ Heading into the Pro Tour, it was Red-White Vehicles that dominated the early St
 
 But by the time the dust cleared, it was certain that the vehicles were just spinning their wheels. Control decks — led by Yasooka's win with Grixis Control — clearly gained an upper hand, grounding the Copter and taking the tournament by storm.
 
-![](http://media.wizards.com/2016/events/ptkld/a_PTKLD-20161016-888.jpg)  
+![](https://i.ormos.uk/9b/04/9b04cdfc99bb748fb6c5f4b14c94910975b668e520d22ca4609d1918a7cebc7f.jpg)\
 *Shota Yasooka piloted Grixis Control to a win at Pro Tour* Kaladesh*.*
 
 # Can Combo survive?

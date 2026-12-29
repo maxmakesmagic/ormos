@@ -54,7 +54,7 @@ render_recovery: []
 ---
 # Day 1 Highlights
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_TS01_FlightDelayNotice.JPG)
+![](https://i.ormos.uk/12/46/1246b2cea6aebbc5f554fa4c7ce853f1a39e7fc3c6c2d5ced049c61a107debb0.jpg)
 
 Ahem.
 
@@ -64,7 +64,7 @@ It's the nightmare of players, judges and coverage staff alike. You have everyth
 
 While I was in transit over the Atlantic on Saturday, 997 players battled it out in the Standard format. After 8 rounds of hard-fought action, 198 made it through to Day 2, and 7 of them managed to end the day with perfect 8-0 records.
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_8-0%20Players.jpg)
+![](https://i.ormos.uk/97/f6/97f677c85583f467f67f08a18524a17d8c0e4c8e08693b44ae275ef1ea12cc5d.jpg)
 
 They were Andrew Calderon, Luke Feeney, Jacob Tilk, Jonathan Vale, Vincent Daniels, Patrick Tilsen, and Kyle Cooper (not pictured). Red was well represented among them with 4 RB Aggro decks and 1 Mono-Red Wizards deck. Standard is not all about Chainwhirlers, though, as Calderon and Feeney managed their perfect records with Esper Control and Mono-Blue Storm respectively.
 
@@ -82,13 +82,13 @@ As expected, a fair few foggers got heavily Insult-ed this weekend, including tw
 
 The other subtext to the Grand Prix was the Player of the Year race. Before the Grand Prix, the top of the leaderboard looked like this:
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_TS03_PoYLeaderboard.jpg)
+![](https://i.ormos.uk/44/68/44687c53985b222e8f1619c9874f52f17289d67060854c8673e69b7f04f3768e.jpg)
 
 The relevant columns in this case are on the righthand side. Only the best 6 Grand Prix finishes count. The leader, Seth Manfield, who didn't play Grand Prix Orlando, did not have much room to improve his score. Nothing less than a Grand Prix Top 8 (Or a 13-2 record at a Grand Prix large enough for that to be not good enough to make Top 8) would add anything to his 79 points.
 
 Reid Duke had a little more wriggle room. His two 2-pointers could be upgraded with a 12-3 record or better.
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_TS04_ReidDuke.JPG)
+![](https://i.ormos.uk/fc/cc/fccc16cb83248a4210924e883122f9c1e811156b40bd3575e1b15f0c5af89314.jpg)
 
 He was running the Fog deck with [Nexus of Fate](https://web.archive.org/web/20180813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nexus+of+Fate) at Grand Prix Orlando, as were a lot of other pros. This surprised me as I thought the deck would be less effective now it was a known quantity. Players were prepared for it and Duke confirmed he had been Insult-ed once.
 
@@ -96,7 +96,7 @@ He also told me it had been a while since he'd last played a match of sanctioned
 
 At the time I spoke to him, that seemed to be borne out by his results. With ten rounds played, his only losses had been to RB and twice to the mirror. I caught the end of that second loss in the feature match area, when Duke ended up on the wrong side of a Karn Construct assault after struggling to find blue mana.
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_TS05_FM10.JPG)
+![](https://i.ormos.uk/71/dd/71ddfedc10cd40607c3f336ef7c0a9f9038c66a068d20856c301501043edda52.jpg)
 
 Unfortunately, a third loss left Duke needing to win all his remaining rounds to tie Manfield at the top of the leaderboard.
 
@@ -104,13 +104,13 @@ Below Reid Duke and third on the leaderboard was Luis Salvatto. Paradoxically, t
 
 I caught up to him in Round 11 doing disgusting things with [Rashmi, Eternities Crafter](https://web.archive.org/web/20180813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter) in play.
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_TS06_Rashmi.JPG)
+![](https://i.ormos.uk/37/fe/37fec0a9e3c8f3b08f77ac6d2a0b25cb7f5290f494ae99de02280b625ae33b1c.jpg)
 
 This, as he told me later, was tech he'd been given by a Chilean player. Most opponents board in cards like [Negate](https://web.archive.org/web/20180813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) against Turbo Fog. So Salvatto boards in Rashmi, gets her to stick on turn four and then buries the opponent in card advantage.
 
 The game I saw had Salvatto take many extra turns, ultimate a Teferi, and then exile their permanents one by one. It was kind of like watching someone tear the legs and wings off a fly and very appropriate for a player that took down a Pro Tour with Lantern Control.
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_TS07_LuisSalvatto.JPG)
+![](https://i.ormos.uk/b3/00/b3002f574fdcb10cb0bd2b8491dfd3af6d8f53b932a15b9ba2dbe41fca4eba3d.jpg)
 
 In the end, the weekend saw the top 3 of the Player of the Year race remain unchanged. Reid Duke didn't get the 12-3 record he needed and remained on 78 points. While Salvatto's 10-5 record was only good enough to pull him one point closer to both Duke and Manfield.
 
@@ -140,7 +140,7 @@ In contrast to the Standard Grand Prix earlier in the year, the Top 8 of Grand P
 
 Kyle Cooper quickly burnt his way to the final up one half of the bracket, while Gabriel Joglar had a tough slog on the other side, which included a long semifinal versus Adam Fox.
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_TS08_TheFinal.JPG)
+![](https://i.ormos.uk/db/75/db75f3b7ad598aee4a342ce680ec99ea7786f91190e1d815d7b1aedf9c3563c1.jpg)
 
 The final was also quick, but this time it did not favour Kyle Cooper. He got Joglar down to one life in the first game. He had a lot of possible outs to end the game, but didn't hit and Joglar eventually took control of the game thanks to Teferi and a lot of counterspells.
 
@@ -148,4 +148,4 @@ The second game saw Cooper's fiery deck finally blow out of steam in that cruel 
 
 The champion of Grand Prix Orlando 2018 was Gabriel Joglar with his UW Approach deck!
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_TS09_Champion.JPG)
+![](https://i.ormos.uk/18/4d/184d2f5126ed74f41412ee2e39181dceb44418c03592cd21f2a1efe7caa83843.jpg)

@@ -97,7 +97,7 @@ The ability to take measure of the opposition and bring a deck built to pick the
 
 Summarizing by archetype revealed the clusters of choices:
 
-![](http://media.wizards.com/2014/events/2014WC/modern_metagame.png)
+![](https://i.ormos.uk/2f/ef/2fefd2a332d658445c9a503b4e2d1c262566994a35b1b7b84d9fa53f1716d956.png)
 
 | Archetype | Percentage | Count |
 | --- | --- | --- |

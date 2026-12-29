@@ -96,7 +96,7 @@ The merchants, ever wary of such madness, would have immediately alert the guard
 
 As the merchants in their stalls formulated their plans to curry the man's favor and thieves drew their daggers in dark alleys, a young woman bumped into the raving man. She wore a leather outfit, outdated in style from a nobleman's perspective, but refined enough in a beggar's eyes.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_jaliramasterpolymorphist.jpg)
+![](https://i.ormos.uk/d8/e1/d8e18b30f2f66cc2b8736f5fedf9c9382ba00366d33465b5654ecbb9146aca12.jpg)
 
 [Jalira, Master Polymorphist](https://web.archive.org/web/20140709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jalira%2C+Master+Polymorphist) | Art by [Steve Prescott](https://web.archive.org/web/20140709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve%20Prescott%22%5D)
 
@@ -114,7 +114,7 @@ As the merchants in their stalls formulated their plans to curry the man's favor
 
 Another man stopped to address the pair. He had longer black hair and wore a leather patch over his right eye. His brown leather clothes were detailed with the chitin of an albino insect, similar to the insectoid parts that made up the lyre he wore on his back.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_yisantheweandererbard.jpg)
+![](https://i.ormos.uk/62/5a/625a1b7db92f6b71bd4f89ac315480d568ef3fb39f35a1667cc32070602cb740.jpg)
 
 [Yisan, the Wanderer Bard](https://web.archive.org/web/20140709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yisan%2C+the+Wanderer+Bard) | Art by [Chase Stone](https://web.archive.org/web/20140709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase%20Stone%22%5D)
 
@@ -170,7 +170,7 @@ Five panicked horses reared up, throwing three riders to the ground, and bolted 
 
 "The flies were bothering me," Jalira replied, smiling.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_polymorphistsjest.jpg)
+![](https://i.ormos.uk/fb/5c/fb5c101fa51b3066d22280eef2d6690ab262501ab73c38fac138a5d7bde42e5f.jpg)
 
 [Polymorphist's Jest](https://web.archive.org/web/20140709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorphist%27s+Jest) | Art by [Craig J Spearling](https://web.archive.org/web/20140709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Craig%20J%20Spearling%22%5D)
 
@@ -222,7 +222,7 @@ Eventually, through no small effort, the pair found themselves near the area mar
 
 The buzz rang in their ears. Yisan and Jalira pushed their way through brush, finding themselves facing a cliff with a cave. Above, along the cliff and into the cave, hung the slivers, similar to Hastric's maddened sketches. Hastric called them the "less brood," although they were still close to Jalira and Yisan's size. They slithered and hung from the rocks above them with their tails and singular clawed arms in the centers of what Jalira discerned to be their chests.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_sliverhive.jpg)
+![](https://i.ormos.uk/31/52/3152f456aa85edc08f351a6f868d73c2e642473ec336d62bbb677370eff33ad4.jpg)
 
 [Sliver Hive](https://web.archive.org/web/20140709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Hive) | Art by [Igor Kieryluk](https://web.archive.org/web/20140709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor%20Kieryluk%22%5D)
 
@@ -254,7 +254,7 @@ The pair, still moving as slivers, came to a larger chamber with alcoves lining 
 
 After some amount of time they could not fathom, they arrived at the central chamber, the hub of the hive's activity. The sliver hivelord towered in the chamber, a massive creature twenty times their size. Hastric had mentioned it was the source of the slivers, their liege. The bones of the dead—and, more importantly, their gold and possessions—laid at the edges of the chamber, remnants of the hivelord's feasts.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_sliverhivelord.jpg)
+![](https://i.ormos.uk/eb/85/eb85e43c25e5623bda4a545adf96143bd907841c0173e0d312d86e90280c1850.jpg)
 
 [Sliver Hivelord](https://web.archive.org/web/20140709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Hivelord+) | Art by [Aleksi Briclot](https://web.archive.org/web/20140709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi%20Briclot%22%5D)
 

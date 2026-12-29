@@ -98,7 +98,7 @@ You're suddenly...a drafter, with a hard decision to make.
 
 You've created a fork in time itself.
 
-![](http://media.wizards.com/2016/images/daily/BB20160633_Paradox.jpg)
+![](https://i.ormos.uk/12/c4/12c433c731fa0dadcd8ddc186625c61800e4a8f9a095ae821f30e5590dbde422.jpg)
 
 But it's okay. Breathe. There are ways to figure this out. We can make this work without creating a temporal paradox.
 
@@ -184,7 +184,7 @@ Opportunity cost, a term borrowed from economics, is defined by the *Oxford Engl
 
 Or, in the context I'm going for here, more simply the question of: "What are you giving up by making this choice?"
 
-![](http://media.wizards.com/2016/images/daily/BB20160623_Ponder.jpg)
+![](https://i.ormos.uk/a5/02/a502e6515a3ef898adf8be28df6177ecf87d500fd95ce12b9c8a1ba299a36362.jpg)
 
 The opportunity cost of taking the Avacyn here essentially means that you aren't taking another card instead.
 

@@ -93,9 +93,9 @@ At Wizards, we prioritize inclusion and diversity in our games and our teams and
 
  
 
-![Magic Pride Logo](https://media.wizards.com/2022/images/daily/FLaFb4i9La.png)
+![Magic Pride Logo](https://i.ormos.uk/63/e0/63e0cb6b90fb4d26d45f63b0b764ed8c451dd2715bc68c046b549c8ae185e8cd.png)
 
-![Trevor Project Logo](https://media.wizards.com/2022/images/daily/q0iqVHNxaj.png)
+![Trevor Project Logo](https://i.ormos.uk/ce/99/ce99bf80c07d5f5fa9d5b6f3c67ac69708bab9ffd5e4c431d48db77b546b63a8.png)
 
 # A Word from Art Director Stephanie Cheung
 
@@ -107,7 +107,7 @@ At Wizards, we prioritize inclusion and diversity in our games and our teams and
 
 *"Each card in* Pride Across the Multiverse *tells its own story of love, struggle, resilience, joy, and community. Stories are how we practice hope, and I think it's so important to hope, to really be in the practice of holding fast and remaining true. It is our triumph, and we will shape the future with our ferocious resilience. I am so proud of what we were all able to accomplish in this set and thrilled to accompany you on this journey."*
 
-![Packaging box art](https://media.wizards.com/2022/images/daily/hi1IQLVcJ3.png)
+![Packaging box art](https://i.ormos.uk/50/e0/50e01c149d72effec161e50c9add2eb71c1e2857bf8af5c63b16cd88f3e85b90.png)
 
 # What's in the Drop?
 
@@ -163,7 +163,7 @@ Want to know more about the artistic inspiration behind these cards? We've assem
 
 Can't get enough of the artwork? Each *Secret Lair* Pride purchase also includes codes for some beautiful *MTG Arena* sleeves.
 
-![Arena Art Sleeves](https://media.wizards.com/2022/images/daily/pGGKVEmL59.png)
+![Arena Art Sleeves](https://i.ormos.uk/c9/cf/c9cf7f0e7c0c888da66a612f7fe737ed6d043491a76fbfba428ac28e4b0a57c3.png)
 
 [This *Secret Lair* drop](https://web.archive.org/web/20220502000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=pride-2022) represents the cumulative effort of so many LGBTQIA2S+ employees who poured their hearts into this drop.
 

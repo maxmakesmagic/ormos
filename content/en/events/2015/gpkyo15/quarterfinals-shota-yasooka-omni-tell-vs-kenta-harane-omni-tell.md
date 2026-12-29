@@ -89,7 +89,7 @@ It resolved, and things started to go downhill for Yasooka.
 
 Receiving [Firemind's Foresight](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemind%27s+Foresight) (tutoring up [Flusterstorm](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flusterstorm), [Impulse](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse), and C[unning Wish](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=unning+Wish)), Harane proceeded to counter both of Yasooka's [Dig Through Time](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) with [Flusterstorm](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flusterstorm).
 
-**![](http://media.wizards.com/2015/events/gpkyo15/QF-Kenta-Harane.jpg)**  
+**![](https://i.ormos.uk/28/7b/287bd1a1ed7c81ad38a17bf16e793ad3d32380cbf08106ede3d5ff365b3fefd8.jpg)**\
 *Kenta Harane has the last say with [Firemind's Foresight](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemind%27s+Foresight).*
 
   
@@ -118,7 +118,7 @@ Firstly, he used [Pyroblast](https://web.archive.org/web/20150419000000/http://g
 
 Of course, this forced him to sacrifice all of his six lands, but why did he need any of them as long as [Omniscience](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) remained in play? For insurance, Yasooka even popped a second copy onto the battlefield.
 
-**![](http://media.wizards.com/2015/events/gpkyo15/ShoutaYasookaBoard.jpg)**  
+**![](https://i.ormos.uk/10/ea/10ea19d9d1ba9f567e8400680e33b6858bf9f00a0534fefb72e423398e22b2df.jpg)**\
 *Yasooka seemed to be in firm control, albeit the very interesting board. Yuuta Takahashi giggles from behind.*
 
 Still holding on to triple [Force of Will](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), it seemed like Yasooka was simply waiting to draw a relevant spell. However, as misfortune would dictate, Harane had drawn way more relevant spells than he did.

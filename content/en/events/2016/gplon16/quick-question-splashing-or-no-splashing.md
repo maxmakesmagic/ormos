@@ -56,22 +56,22 @@ As always with a new Limited format, in the early days, you get some wildly diff
 
  
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_qq_carvalho.jpg)
+![](https://i.ormos.uk/8f/d5/8fd5f504decf75ca95d561cc7e3ab6fea927a804079a3aa4bc9ca865af12f71f.jpg)
 
 **2016 World Championship finalist Márcio Carvalho:** It depends. If I got Prophetic Prism, I'll splash a Cloudblazer or Welding Sparks. In a green deck, with Wild Wanderer and Attune with Aether, anything is possible.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_qq_snepvangers.jpg)
+![](https://i.ormos.uk/c8/a8/c8a86b891e1d2746286c0aaed82a6263509a5108c10baef3b9fcf93737b067ac.jpg)
 
 **Hall of Famer Bram Snepvangers:** Obviously, it depends on the deck. If possible, I usually splash something.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_qq_martin.jpg)
+![](https://i.ormos.uk/10/cf/10cf5e0a353fa224c66e0ec6f7f133246a29d2e6dd6b04b5f6963944690c2f44.jpg)
 
 **Pro Tour Prague 2006 quarterfinalist Quentin Martin:** In Sealed Deck, pools are deep enough and the format is so aggressive. I wouldn't splash if I could help it.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_qq_juza.jpg)
+![](https://i.ormos.uk/c0/93/c0935e0186817cd7274169d8e503443d936aa0bcd2efbc281eda2e302264d615.jpg)
 
 **24-time Grand Prix Top 8er Martin Jůza:** Absolutely splashing. I mean, if you can afford it. But splashing's often worth it. Usually, you need to be green, but any deck can do it with Prophetic Prism/Aether Hub. I like that R&D made it so that you can't splash Gearhulks though!
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_qq_huschenbeth.jpg)
+![](https://i.ormos.uk/1f/cb/1fcb9ddc302e0bb3b4a08c8386e0d4e834fe0b4a1b3afcd1ac767f697fe54938.jpg)
 
 **Grand Prix Rimini 2016 champion: Arne Huschenbeth:** Splashing, yes definitely. There are so many super strong uncommons like Restoration Gearsmith or Cloudblazer. Plus, the format isn't super aggressive.

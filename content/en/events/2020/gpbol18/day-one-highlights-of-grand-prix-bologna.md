@@ -67,7 +67,7 @@ Italian home turf hero, (11) Andrea Mengucci was the first ranked pro that I ran
 
 "I like the format a lot. Every color combination looks viable and you can pretty much do whatever you want. I only wish there was more mana fixing because it is hard to splash, for example when you first pick a good two-colored legend in draft and end up only playing one of the colors", he said.
 
-![](http://media.wizards.com/2018/events/gpbol18/Andrea-Mengucci.jpg)  
+![](https://i.ormos.uk/bd/19/bd1969b84029a0c3910148f430dad71d7a573bbedacb8126b9e670461411fb0f.jpg)\
 *Italian pro Andrea Mengucci is famous not only for his *Magic* skills, but also for his love of food, often posting his latest creations on Twitter.* 
 
 When asked for a favorite archetype, Mengucci said he liked the Green-Black saproling based deck the best. With cards like [Spore Swarm](https://web.archive.org/web/20180428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Swarm) fuelling up [Thallid Omnivore](https://web.archive.org/web/20180428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid+Omnivore). And even though the format is quite new, he had gotten enough practice in to be considered an expert among his friends who turned to him for advice the week before the Grand Prix.
@@ -82,7 +82,7 @@ Another limited expert in attendance was Sweden's Joel Larsson, who had quite a 
 
 "It's a complex format with a lot of subtle synergies. There are some obvious archetypes, but the format is a lot deeper than one might think. The obvious once are stuff like kicker spells with cards that favor them, or Blue-White with a lot of synergies with historic cards. But there are a lot of ways to build the archetypes. Some decks remind me of the [Spider Spawning](https://web.archive.org/web/20180428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) archetype in Innistrad. I had a deck with two copies of [The \[autocard\]Mirari](https://web.archive.org/web/20180428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+%5Bautocard%5DMirari) Conjecture\[/autocard\], which allowed me to copy spells like Soul Savage and reuse the Saga with [Sentinel of the Pearl Trident](https://web.archive.org/web/20180428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel+of+the+Pearl+Trident). Add a [Phyrexian Scriptures](https://web.archive.org/web/20180428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Scriptures) to the mix and things got really interesting", he said.
 
-![](http://media.wizards.com/2018/events/gpbol18/Joel-Larsson.jpg)  
+![](https://i.ormos.uk/88/57/885737bf39a4b6618598a2238e7533896b0e303c3c13b66223fb053e803ee8f2.jpg)\
 *Joel Larsson summarized *Dominaria* limited as "very complex with many subtle synergies".* 
 
 In general Larsson said he dislikes small creatures, like 2/2:s for two mana, since a lot of the creatures in the format has three toughness. He explained how that makes it hard to get through for damage with ground creatures without evasion. When asked for specific colors or cards he liked more than others, the Swedish pro didn't hestitate.
@@ -91,7 +91,7 @@ In general Larsson said he dislikes small creatures, like 2/2:s for two mana, si
 
 The third limited aficionado was last seasons Pro Tour draft master, portugese Marcio Carvalho, who admitted being quite new to the format and was sure he'd be wrong about a lot of things with his early predictions.
 
-![](http://media.wizards.com/2018/events/gpbol18/Marcio-Carvalho.jpg)  
+![](https://i.ormos.uk/fc/1e/fc1e83ebe5b8bb93a8dc0c2ec3e6dea595f149be57aa70b907d5172fe92ccdca.jpg)\
 *Last seasons draft master Marcio Carvalho usually favors aggressive archetypes in draft, and so far he's been doing well with them in *Dominaria* as well.* 
 
 "In sealed deck I think you should always draw first. In draft people say that two drops are bad, but I don't agree. I've drafted a lot on *Magic Online* and I win a lot of games by going second turn two drop into third turn [Dub](https://web.archive.org/web/20180428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dub) and just keep attacking. The format seems to be slow, but mostly so in sealed deck."
@@ -114,7 +114,7 @@ I might as well say it - I'm usually not the biggest fan of cosplay, but when so
 
 And like an alien from the movie "Mars Attacks!" he walked the aisles and people were both impressed and a little intimidated by the 7 feet high Silver Golem. Many were also quick to pick up their phones and get their pictures taken with the friendly legend.
 
-![](http://media.wizards.com/2018/events/gpbol18/Karn-photo.jpg)
+![](https://i.ormos.uk/1c/60/1c60460f113b8a3896f6fcb77341ef60efe1cc9fa174f21bb915d66eafc825d3.jpg)
 
 Some were even lucky enough to get one taken with both Karn and Grand Prix regular and excellent cosplayer [Nissa\_cosplay](https://www.instagram.com/nissa_cosplay/):
 
@@ -130,7 +130,7 @@ Nothing brings together old friends from *Magic*'s rich history like team limite
 
 "It's the only reason he even plays again, that we can travel together and play these events as a team. We played in Rotterdam and Nice last year and Bologna marks the third time we're playing team limited together," he said.
 
-![](http://media.wizards.com/2018/events/gpbol18/Mattias-Jorstedt.jpg)  
+![](https://i.ormos.uk/ef/a3/efa34e97bc92ed5404c9c8d88a01df276738fab2a83b9c6cd7a7adc2b090d4e7.jpg)\
 *Mats Neumann, Mattias Jorstedt and Mattias Kettil, formed a team that even veteran pro Martin Jůza was excited to see in Bologna.*
 
 And even though it's been 15 years since Jorstedt won his Pro Tour, his love for the game is as big as ever.
@@ -141,7 +141,7 @@ Another familar old face that took time to visit Italy and get a peek at the new
 
 "We got together in Hungary to do a trip together and as it turned out this Grand Prix was happening we drove down to both play and experience some good food and good company," he said .
 
-![](http://media.wizards.com/2018/events/gpbol18/Nicolai-Herzog.jpg)  
+![](https://i.ormos.uk/92/c8/92c83cc6fadc90c8c07683fc41ba52a2a16e5b4d5986887d7a55f6758ec5f771.jpg)\
 *Tamas Glied, Tamas Nagy and Nicolai Herzog, good friends and familiar old time faces from both Pro Tours and the European Grand Prix circuit.*
 
 His teammate, eight time Hungarian national champion Tamas Nagy was quick to give his thoughts on the new *Dominaria* limited format.
@@ -152,7 +152,7 @@ His teammate, eight time Hungarian national champion Tamas Nagy was quick to giv
 
 Fast forward a decade and you find Samuele Estratti, who won the very first Modern Pro Tour in Philadelphia in 2011. He's no stranger to limited though and teamed up with fellow Italians Alessandro Lippi and Matteo Versari in Bologna.
 
-![](http://media.wizards.com/2018/events/gpbol18/Samuele-Estratti.jpg)
+![](https://i.ormos.uk/ac/74/ac7418d78eee3f4e40d4ef94c3ac783bf4b1659bd9bf34a5a94cd39006782b26.jpg)
 
 #### Pro Tour winners in attendance in Bologna:
 
@@ -170,7 +170,7 @@ Fast forward a decade and you find Samuele Estratti, who won the very first Mode
 
 At the end of the day no team managed to clinch a perfect 8-0 record. However four teams ended the day undefeated with seven wins and a draw.
 
-![](http://media.wizards.com/2018/events/gpbol18/BOL_undefeated.jpg)  
+![](https://i.ormos.uk/cc/44/cc441f9dca5d5d3ddfa76af273bf1c1d30f62593076500dbfd38b9a649f76eb1.jpg)\
 *David Besso/Matteo Cirigliano/Giovanni Gesiot and Panagiotis Papadopoulos/Aleksa Telarov/Stjepan Sučić (pictured above, left to right in the back) as well as Sveinung Bjørnerud/Andreas Nordahl/Espen Nordahl and Enrico Russo/Francesco Giorgio/James Allingham (left to right in front).*
 
 Here are the decklists of the undefeated players:

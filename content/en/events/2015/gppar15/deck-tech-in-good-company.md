@@ -61,7 +61,7 @@ render_recovery:
 ---
 Many players brought [Goblin Rabblemaster](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) and [Stoke the Flames](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) this weekend. Others registered [Mantis Rider](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) and Seeker of the Way. And yet another group of players went with [Fleecemane Lion](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and [Collected Company](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company). But there was only one brave soul who chose to put all of them in the same deck.
 
-![](http://media.wizards.com/2015/events/gppar15/GPPAR15_company_dudognon.jpg)  
+![](https://i.ormos.uk/c9/5c/c95c323c10cd6b1633744fb4223786451371927bb53ab0e1ec609b68cef63a64.jpg)\
 *Yohan Dudognon* 
 
 Yesterday, Yohan Dudognon scored a perfect 9-0 record, and today I looked to find out a little more, sitting down with him to get the lowdown on where his deck came from and how he thinks his card choices will stack up against the field. For reference, here's his list.

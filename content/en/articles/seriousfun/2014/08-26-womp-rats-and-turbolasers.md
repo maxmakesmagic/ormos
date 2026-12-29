@@ -83,7 +83,7 @@ Welcome to Wedge Week! Wedge Antilles has been a favorite Star Wars character of
 
 However, when I look at Wedge, his traits strongly suggest a particular wedge of *Magic* colors. His participation with the Rebel Alliance suggests a military leaning, along with a sense of morality. The Rebels are fighting to overthrow a tyrannical leader. This is all very Boros, so I associate Wedge with white and red. The expanded universe shows Wedge to be a little more self-serving. He tracks down enemies and kills them as acts of vengeance. He initially joins the Alliance as a way to stay close to a woman he is interested in. This streak of self-serving suggests black. Wedge fits nicely with the RWB Mardu Horde!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/mardumana_sf20140826.jpg)
+![](https://i.ormos.uk/0d/41/0d41c5120e4bc691d52aa1cb2dc0fbded9a7274c6a1b0f1d4c6ce0e41eec8bdc.jpg)
 
 When you start trying to build a deck using the wedge colors, you start to see the limitations, assuming you want to run all three colors. Setting up a deck that simply put Boros, Rakdos, and Orzhov together in one deck is easy enough, but I wanted the three-color wedge to have its own personality. I hope *Khans of Tarkir* defines those personalities.
 
@@ -154,7 +154,7 @@ This left me with [Tariel, Reckoner of Souls](https://web.archive.org/web/201408
 
 When I started to build, the idea was to build around Tariel. Everyone uses Kaalia in their builds, but I thought Tariel would make a far more interesting challenge. Tariel costs seven mana, so you need ways to get her to the battlefield quickly. You also want to protect her. You don't want to get her on the battlefield and have her killed immediately, leaving you to find another copy and pay seven more mana. This led me to find ways to get her on the field faster and give her protection.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_tarielreckonerofsouls.jpg)
+![](https://i.ormos.uk/7d/41/7d417f3197600be533e795139f2ce8c1e50b1940f440565bd3a73e2ac140c34c.jpg)
 
 [Tariel, Reckoner of Souls](https://web.archive.org/web/20140826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tariel%2C+Reckoner+of+Souls) | Art by [Wayne Reynolds](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wayne+Reynolds%22%5D)
 

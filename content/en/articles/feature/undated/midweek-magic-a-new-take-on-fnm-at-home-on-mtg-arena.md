@@ -59,7 +59,7 @@ We first launched FNM at Home in March of 2020 because players around the world 
 
 With this in mind, we want FNM to go back to being a unique in-store experience, but we also want to continue the fun of *MTG Arena*'s FNM at Home event.
 
-![Example of a Midweek Magic event, this one a Phantom Quick Draft](https://media.wizards.com/2021/images/daily/3sskpbm3hw9x.jpg)
+![Example of a Midweek Magic event, this one a Phantom Quick Draft](https://i.ormos.uk/96/e8/96e8288bcecbb74058e7ed1eef7b3a7d70dcae3561a82674c2158741d7273c66.jpg)
 
 Example of an *MTG Arena* Midweek *Magic* event
 

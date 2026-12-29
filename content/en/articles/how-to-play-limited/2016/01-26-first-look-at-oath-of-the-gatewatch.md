@@ -150,7 +150,7 @@ I had one land that produced colorless mana, and two creatures. I figured I'd gi
 
 And then the twinge of guilt magically transformed into a twinge of regret whenever I drew the Reshaper and thought about the lonely three cards in my library that could cast it.
 
-![](http://media.wizards.com/2016/images/daily/HB20160126_Reshaper.png)
+![](https://i.ormos.uk/04/1d/041d518ba3b9973f9fd02d8326b67ef87a0de53d78bb2837abc13c9249403deb.png)
 
 I knew better, but sometimes you just have to try it out for yourself, you know?
 

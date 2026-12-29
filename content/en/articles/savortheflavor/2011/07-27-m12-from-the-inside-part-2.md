@@ -83,7 +83,7 @@ render_recovery:
 ---
 A fortnight ago, we were nibbling on the freshly-baked batch of cards from the ***Magic** 2012* Core Set, and I was opening up my recipe box to [tell you the tales](/en/articles/savortheflavor/2011/07-13-m12-from-the-inside-part-1) of what went into each one. Today we complete our review of this year's core set from the point of view of a flavor-obsessed M12 designer .
 
-![](https://i.ormos.uk/38/b9/38b95ce0d003250b014d4a758a22afdc019baabdf10285bf673ee1dde9ced08e.jpg)![](http://media.wizards.com/images/magic/daily/stf/stf153_card01b.jpg)
+![](https://i.ormos.uk/38/b9/38b95ce0d003250b014d4a758a22afdc019baabdf10285bf673ee1dde9ced08e.jpg)![](https://i.ormos.uk/05/c0/05c04ded624bb83fee1eb480b65b26f7ee02170dc39d31e98ed90311a70dee39.jpg)
 
 Did you know that Sorin has a *sword?* You can see it in the [original art](https://web.archive.org/web/20110727000000/http://archive.wizards.com/Magic/Multiverse/planeswalkers.aspx?x=mtg/multiverse/planeswalkers/sorin) of his [planeswalker card](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov). It's an ornate longsword that hangs at his side. How exactly is that fair? He's a vampire who's untold thousands of years old—old enough to have seen the Eldrazi rise and threaten Zendikar the *first* time out. He's a blood-sucker without peer. And yet he has a *sword?*[Sorin's Vengeance](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%27s+Vengeance) depicts him ramming said blade into the heart of a victim—a would-be swordsperson himself—and causing the victim's blood to flow up the blade and into his own body.
 
@@ -91,14 +91,14 @@ Did you know that Sorin has a *sword?* You can see it in the [original art](http
 
 The art of [Sorin's Vengeance](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%27s+Vengeance) is a good close-up of Sorin's eyes; note that unlike many vampires, Sorin has light-colored pupils and black scleras (the sclera is the outer covering of the eye, often called the "white" of the eye, except Sorin's are black). It's an easy detail for our artists to miss, so every time Sorin gets illustrated, we have to do a "sclera check" when the art comes in. "Sclera check"? Sounds like a police detective on a hard-boiled cop show. "Where is Sclera check? I'll have his badge, that no-good Sclera check! Sclera check—your ass, my office, NOW!" In other news: sclera check.
 
-![](https://i.ormos.uk/66/c1/66c19cb9ae441194c6c0d5dcb9ae8d05ec80aff97ca32830e5573c36f2abe979.jpg)![](http://media.wizards.com/images/magic/daily/stf/stf153_card02b.jpg)
+![](https://i.ormos.uk/66/c1/66c19cb9ae441194c6c0d5dcb9ae8d05ec80aff97ca32830e5573c36f2abe979.jpg)![](https://i.ormos.uk/2d/3d/2d3d858cd4259c32f1138de85d8ce420a88f6a4ea82b0f6bd560325ef713dde6.jpg)
 
 Speaking of bloodsuckers, this aristocratic vampire warlord commands a legion of other vampiric thralls in a benighted land known as Vaasgoth. Vaasgoth is a region, not a plane—it's one of those locations, like the [kingdom of Thune](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Priest+of+Thune) or the [uncivilized forests of Kalonia](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Behemoth), that is presumed to lie somewhere on one of the infinite planes of the Multiverse. It may turn out that more than one of these far-flung core set locations happen to occur on the same world—that's yet to be seen.
 
 In the meantime, take my advice: don't stay the night in Vaasgoth. Your horses can rest in the morning. If you value and enjoy the way your blood stays *inside your own veins* on a typical evening, just keep going until you leave the borders of Vaasgoth. That's all I'm saying.
 
   
-![](https://i.ormos.uk/3a/f5/3af569146af6ab946d9086ad82f07ecf1e66e26d90cf8ed507acfe3f90172a04.jpg)![](http://media.wizards.com/images/magic/daily/stf/stf153_card03b.jpg)
+![](https://i.ormos.uk/3a/f5/3af569146af6ab946d9086ad82f07ecf1e66e26d90cf8ed507acfe3f90172a04.jpg)![](https://i.ormos.uk/25/97/259772f5bafe9e596f76eeac9f31c3cdbc82929694236dca30f1ae210cb53262.jpg)
 
 > *"Good ol' rock. Nothing beats rock."  
 > —Rhirhok, goblin archer* ([Rock Slide](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rock+Slide))
@@ -106,7 +106,7 @@ In the meantime, take my advice: don't stay the night in Vaasgoth. Your horses c
 Goblins loves rocks. Rocks heavy. Rocks dent skull. Rocks renewable resource. Not have arrow? Not have crossbow bolt? Not have problem. Rocks plentiful. Bend down, get weapon. Easy. What better than rocks? Nothing. You think so. But get ready to blow mind. Rock on *fire*. Yes. Put in sling. Hit head with fire rock. Crunch skull and burn face. Effective. Get blood on ground. [Ogre](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Ogre) smell, get hungry. But careful. Sometimes fire rock hit self. Fate fickle mistress. Sometimes fire rock burn other goblin, too. Kind of funny. But don't do too much. Aim at human. Hit skull. Win battle. Rock not good. Rock best.
 
   
-![](https://i.ormos.uk/98/74/9874ef88174deb92c00a7ce57271c923a79f6006cb5622b14816462a19abcf19.jpg)![](http://media.wizards.com/images/magic/daily/stf/stf153_card04b.jpg)
+![](https://i.ormos.uk/98/74/9874ef88174deb92c00a7ce57271c923a79f6006cb5622b14816462a19abcf19.jpg)![](https://i.ormos.uk/37/bf/37bf9a45080fb31fd6baf06e7340388cef94ec71a1b694461bf0b193de4ebde8.jpg)
 
 The Minotaur creature type is part of a personal crusade of mine—call it the "3/3 zone."
 
@@ -120,12 +120,12 @@ And [Gorehorn Minotaurs](https://web.archive.org/web/20110727000000/https://gath
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant"><img alt="" src="https://i.ormos.uk/e7/db/e7dbde8a30d10c4e4f9c5195994c5b703edf922171ac0535c54c006c10137da0.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Canyon+Minotaur"></a></div></div></td></tr></tbody></table>
 
-![](https://i.ormos.uk/14/7c/147c309d42e102ebb4cb83e08ed90b329a847a70065cbf224886c9b75df1db4b.jpg)![](http://media.wizards.com/images/magic/daily/stf/stf153_card05b.jpg)
+![](https://i.ormos.uk/14/7c/147c309d42e102ebb4cb83e08ed90b329a847a70065cbf224886c9b75df1db4b.jpg)![](https://i.ormos.uk/af/eb/afeb9702bcdaabfc01517f83f18fcf25946e62413d72286ef18a852877cab50e.jpg)
 
 All colors have their own particular strengths, but green's main strength is STRENGTH. It is not about countering your spells. It is not about death magic that rots away your minions. It's about being *bigger than you*. I want core set players to see how green can be clever, but to me green should be clever by being HUGE. Green's cleverness should be about being the mage who has the monstrous creatures and for piling on the [Monstrous Growth](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monstrous+Growth)s. [Hunter's Insight](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunter%27s+Insight) is that style of card. It takes green's mighty hugeness and turns it into delicious cards. The bigger your monster, the more the cards. That's my kind of card-drawing spell. (Pro tip: Cast it on [Crumbling Colossus](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Colossus). You'll think you had a golem made of *Christmas*.)
 
   
-![](https://i.ormos.uk/ff/d9/ffd9fcd0b7af09e13be2ce8b88b2a4b69f9b1e67e57062ecca55e85e1a6d6199.jpg)![](http://media.wizards.com/images/magic/daily/stf/stf153_card06b.jpg)
+![](https://i.ormos.uk/ff/d9/ffd9fcd0b7af09e13be2ce8b88b2a4b69f9b1e67e57062ecca55e85e1a6d6199.jpg)![](https://i.ormos.uk/a8/f5/a8f5ab970087918ecdb37ea8e00975692b60fa9a61d17997939badd9be9678b5.jpg)
 
 [Skinshifter](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinshifter) is a form of beastmaster, a nature mage who can alter his appearance and become one of the living creatures belonging to the forest he reveres. He's a kind of wild-man who can become a wild beast. We played with various creature types and power/toughness combinations—this one felt like a pleasing range of options. Creature types are a powerful means of delivering flavor, and when a card can get multiple creature types into its text box, it can tell quite a pleasing story.
 
@@ -136,12 +136,12 @@ M12 lead designer Mark Globus was looking for "multiple-card tropes" for the set
 
 ![](https://i.ormos.uk/d5/38/d538017996faf6a2766bde32084f990d493cc51c9fa6ec8e2500d36b8055dcd3.jpg)  
   
-![](https://i.ormos.uk/ae/eb/aeeb53dcbc3746249d5ff306423713d3db55d07308341ab7a2c3949960222fdf.jpg)![](http://media.wizards.com/images/magic/daily/stf/stf153_card08b.jpg)
+![](https://i.ormos.uk/ae/eb/aeeb53dcbc3746249d5ff306423713d3db55d07308341ab7a2c3949960222fdf.jpg)![](https://i.ormos.uk/51/cb/51cb90316e7ad88719a1881e6fa27d94d80c42419e95ff392e93ea26d84d7fe9.jpg)
 
 This is a card that has been submitted for multiple sets. I'm happy it found a home in M12, giving a "lord" to all of those creature types that haven't had a creature to lead them into battle. I'm excited to hear what nutty tribes you build decks around thanks to this universal soldier. We asked artist Igor Kieryluk to paint a humanoid construct that had seams and interlocking pieces, suggesting that it could rearrange its metallic plates to take another form and become the leader of some other race or creature type. Its eyes, nose, and mouth are all on different moving pieces—I just dig that. It's the Mr. Potato Head of magically animated military constructs. #sentencesthathaveneverbeensaidbefore
 
   
-![](https://i.ormos.uk/bf/09/bf094db420807e4762719da4511a6bd12ac6a92bd2eabbbd34927e272e74cf78.jpg)![](http://media.wizards.com/images/magic/daily/stf/stf153_card09b.jpg)
+![](https://i.ormos.uk/bf/09/bf094db420807e4762719da4511a6bd12ac6a92bd2eabbbd34927e272e74cf78.jpg)![](https://i.ormos.uk/8f/45/8f45cf9c0b2b3a6e90a9abb3baefaf6ad2f718f337bcb7cd0d9f85c33fc491a6.jpg)
 
 I had always wanted a card to emulate a "bag of tricks," where you get some random trinket every time you go rooting around in it. But interestingly, the rules of **Magic** have precious few methods that can generate a random-ish result. The rules allow a player to flip a coin, such as on cards like [Goblin Bangchuckers](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bangchuckers). Some cards call for rolling a die, but so far that's [been restricted](https://web.archive.org/web/20110727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;text=+%5Bsix%5D+%5Bsided%5D) to silver-bordered *Un-* sets—at this point we don't actually require any dice to play with any tournament-legal cards. (Although many people use d20s or other dice to track life totals, to determine who goes first, or to keep track of counters, those things can all be done without dice.)
 
@@ -149,7 +149,7 @@ But there's another way to randomize a result, and it's built into a card game s
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle"><img alt="" src="https://i.ormos.uk/01/69/01697972ceea82ab2ebf67a089fb9eb5a18ee2d1572c4a95aa900af0d88dc62b.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Adept"><img alt="" src="https://i.ormos.uk/c5/ff/c5ffd9f642e37bb348b431aa55f32d0558a075484ec39f254e7940b8209c6bcd.jpg"></a></div></div></td></tr></tbody></table>
 
-![](https://i.ormos.uk/88/ba/88ba5d3478a5c251a8573b46e8fa1566657b9b662756edaa6c80959bb071e48b.jpg)![](http://media.wizards.com/images/magic/daily/stf/stf153_card10b.jpg)
+![](https://i.ormos.uk/88/ba/88ba5d3478a5c251a8573b46e8fa1566657b9b662756edaa6c80959bb071e48b.jpg)![](https://i.ormos.uk/e9/9d/e99d2b1e41e33a2a3887e2fbe750432d56c6c311638833f8d4a7a111e6762ace.jpg)
 
 We like it when sets have nonbasic lands that do interesting little utility tricks beyond just supplying mana. Plus there's tremendous flavor in lands—we could easily design a handful of new lands in every core set and not run out of fantasy-resonant locations worth showcasing. So we set out to try some new land designs. Development thought it was important to keep M10's [Glacial Fortress](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Fortress) cycle around for Standard's sake, so we only had room to add [Buried Ruin](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Ruin). [Buried Ruin](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Ruin) is an archaeological dig site that takes a little digging to reveal its treasures—a kind of bridge between the flavor of Zendikar and the artifact-laden mechanical identity of Mirrodin.
 

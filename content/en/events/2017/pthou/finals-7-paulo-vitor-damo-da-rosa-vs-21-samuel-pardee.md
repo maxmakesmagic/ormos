@@ -65,7 +65,7 @@ Both (7) Paulo Vitor Damo da Rosa and (21) Samuel Pardee were already Platinum f
 
 In addition, if Damo da Rosa won this match, he would also surpass Márcio Carvalho to become the 2016-17 Player of the Year, and also become the tenth ever player to win multiple Pro Tours, as well as the seventh ever player to win multiple individual Pro Tours.
 
-![](http://media.wizards.com/2017/events/pthou/f_pv_pardee.jpg)  
+![](https://i.ormos.uk/68/7b/687bc8ffe39745cd799c009f1dea0637d937735e7d1aeea64660983196f7b127.jpg)\
 *Paulo Vitor Damo da Rosa and Samuel Pardee clashed in one in the final match of the weekend to see which of the two friends would ultimately earn the title of Pro Tour* Hour of Devastation *champion.*
 
 # The Decks
@@ -82,7 +82,7 @@ From that point, winning was but a formality for Damo da Rosa. After sneaking 1 
 
 In Game 2, Damo da Rosa led with [Bomat Courier](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier), [Kari Zev, Skyship Raider](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider), and [Village Messenger](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Village+Messenger), but Pardee answered with *triple* [Winding Constrictor](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) and [Liliana, the Last Hope](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope). Thereafter, [Nissa, Voice of Zendikar](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) putting *four* +1/+1 counters on each [Winding Constrictor](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) allowed Pardee to attack for lethal.
 
-![](http://media.wizards.com/2017/events/pthou/f_pardee.jpg)  
+![](https://i.ormos.uk/f5/74/f574e52b4b3d8873fe7197b389a64df4eecb951af082aa6dd3b54b6d1da2d063.jpg)\
 *Pardee trades blows with his friend and testing partner in the first few games.*
 
 Pardee's fifth-turn kill, along with Damo da Rosa's fourth-turn kill, elevated the excitement of the match significantly as they proceeded to sideboard for their next game.
@@ -95,7 +95,7 @@ Bracing himself, Pardee used [Blooming Marsh](https://web.archive.org/web/201707
 
 Thereafter, Pardee summoned a 3/3 [Walking Ballista](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista), which was extremely annoying against Damo da Rosa's trio of one-toughness creatures. Calling upon [Nissa, Voice of Zendikar](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar), it looked like Pardee was in firm control of the game, still at a rather healthy 12 life. However, an exerted [Glorybringer](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) took down both Nissa and [Walking Ballista](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista), which gave Pardee delirium to summon [Ishkanah, Grafwidow](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow). Unable to do much, Damo da Rosa simply eternalized [Earthshaker Khenra](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra) to prevent the 3/5 from blocking, so Pardee offered it a 0/1 Plant.
 
-![](http://media.wizards.com/2017/events/pthou/f_pv.jpg)  
+![](https://i.ormos.uk/35/aa/35aa4fa24612f1eebec8c79872feaf72688c4a6f63ea13068bdcfecd2143ed6d.jpg)\
 *Damo da Rosa was only match away from his second Pro Tour title, and the first Player of the Year title for South America.*
 
 [Verdurous Gearhulk](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk) was the next bombshell, and the distribution of four +1/+1 counters engorged a lowly 1/2 Spider into a 4/5, while making Ishkanah herself a 4/6, both good enough to survive against [Glorybringer](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer). [Fatal Push](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) on the eternalized token forced Damo da Rosa to block with [Glorybringer](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer), and the next all-out attack from Pardee equalized the score!
@@ -116,7 +116,7 @@ When Damo da Rosa reached for [Earthshaker Khenra](https://web.archive.org/web/2
 
 Pardee, having exhausted all his options, extended his hand in gracious defeat. Damo da Rosa was now officially our 2016 – 17 Player of the Year, as well as the Pro Tour *Hour of Devastation* Champion, further solidifying himself as one of the three best *Magic* players to have ever walked this Earth.
 
-**![](http://media.wizards.com/2017/events/pthou/pv_winner.jpg)  
+**![](https://i.ormos.uk/5a/ee/5aeeb53d1cbdab3fd63816e7cba9dc085eccaac6b3a6b7c1e39ba20a6141303f.jpg)\
 *Congratulations to Paulo Vitor Damo da Rosa, Pro Tour Hour of Devastation winner and two-time Pro Tour champion!***
 
 <section class="archive-deck" data-deck id="damo_da_rosa_paulo_vitor_-_ramunap_red">

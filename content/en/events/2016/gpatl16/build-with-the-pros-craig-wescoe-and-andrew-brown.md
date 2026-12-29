@@ -84,9 +84,9 @@ Brown then proceeded to fill out his curve with creatures and removal from the p
 
 He ended with the following deck, which made him make the following face:
 
-![](http://media.wizards.com/2016/events/gpatl16/gpatl16-build_brown1.jpg)
+![](https://i.ormos.uk/4b/14/4b1465bb7cf12dcfb5d1fc6ef47c57486e7417e8f588c39976cb26bd817b0a47.jpg)
 
-![](http://media.wizards.com/2016/events/gpatl16/gpatl16-build_brown2.jpg)
+![](https://i.ormos.uk/89/1c/891cd53e43d0768524b9dfeb2bef897db407280ecdaccb93e2613051649d5f26.jpg)
 
 “This deck is medium,” he said. “It's serviceable. Solid five out of seven.”
 
@@ -107,9 +107,9 @@ In the end, Wescoe's deck differed from Brown's by only one card.
 
 Below is Wescoe's deck, and his more enthusiastic take on it:
 
-![](http://media.wizards.com/2016/events/gpatl16/gpatl16-build_wescoe1.jpg)
+![](https://i.ormos.uk/9b/4a/9b4a0fdfba47551ee5c9cdc18326980ebda98100aa93d587fa0c2c6796e48d0a.jpg)
 
-![](http://media.wizards.com/2016/events/gpatl16/gpatl16-build_wescoe2.jpg)
+![](https://i.ormos.uk/82/5b/825bd622d6b15987c047a236535b4264f94b1640d3b391c1bdf9160c535c58fc.jpg)
 
 “Renegade Freighter is a strength,” Wescoe said when he assessed the deck, “and it has a strong curve. It has a few cards I'm not super excited to play, but it has some high power level cards as well.”
 

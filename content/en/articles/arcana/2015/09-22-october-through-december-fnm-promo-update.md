@@ -69,7 +69,7 @@ The spookiest month deserves a spooky [Ultimate Price](https://web.archive.org/w
 
 ![](http://media.wizards.com/2015/images/daily/EN_td6tixlmi4.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_i436uu3dc2.jpg)
+![](https://i.ormos.uk/86/3a/863a0b964495a8bb74f648c080253640f30bc69ce735686d710dc42a47317584.jpg)
 
 [Ultimate Price](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) Promo | Art by [Scott Murphy](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott%20Murphy%22%5d)
 
@@ -79,7 +79,7 @@ Is it a coincidence that our hottest promos come during some of the coldest mont
 
 ![](http://media.wizards.com/2015/images/daily/c4rd_09b1vGHdZs.png)
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_pAtmwPHvaG.jpg)
+![](https://i.ormos.uk/74/1e/741efc2c43d3773517ebdb13871ea95a5b502de1bd7fa5d46c67a31733bbf793.jpg)
 
 [Roast](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast) Promo | Art by [Zoltan Boros](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zoltan+Boros%22%5d)
 
@@ -89,6 +89,6 @@ For many, December is a highly anticipated month full of holidays, presents, the
 
 ![](http://media.wizards.com/2015/images/daily/uzwNQRWP2V.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_OTRZfmm0Lz.jpg)
+![](https://i.ormos.uk/98/52/985255733f1fde31f223f98cc1311d94fe535aeb474c36ac8ea22fd1f703e12e.jpg)
 
 [Anticipate](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate) Promo | Art by [Volkan Baga](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)

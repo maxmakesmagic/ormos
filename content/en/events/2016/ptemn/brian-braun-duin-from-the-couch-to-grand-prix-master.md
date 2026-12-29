@@ -70,7 +70,7 @@ The steps toward change started later that year—sans his plastic bag.
 
 "And then, I was talking to \[2011 US National Champion\] Ali Aintrazi. He had lost a lot of weight doing keto. For some reason, I just decided that I was going to do it too. I'm not going to think about it; I'm not going to talk myself out of it. I'm just going to do it." And he did. "In the next year, I lost 115 pounds."
 
-![](http://media.wizards.com/2016/events/ptemn/Grand-Prix-Master-BBD.jpg)  
+![](https://i.ormos.uk/77/dc/77dce7bca64d4a749c961de2da06d1af17a369b80dd57b17db2f15a7fd2b17aa.jpg)\
 *Brian Braun-Duin's transformation has been the result of hard work and sheer determination.* 
 
 It was around that time he started to get better at *Magic*. "There's no real consensus about what the relation was \[between the weight loss and the *Magic* success\]. I mean, I know it wasn't a coincidence." He laughed. Achieving something so significant so swiftly surely had some effect on his confidence inside and outside the game, but actually defining it was difficult. 
@@ -87,7 +87,7 @@ He was frustrated with himself, but—as he's consistently shown since 2012—he
 
 Braun-Duin's face gleamed brighter as he talked through this next step in his process. "It was risky, but I quit my job, and devoted myself to *Magic* full-time." It still didn't come quickly, or easily. It wasn't until late 2015 when he'd learn his biggest tricks in yet in *Magic*—tricks that gave him the tools to win Grand Prix Master. 
 
-![](http://media.wizards.com/2016/events/ptemn/BBD-and-Brad.jpg)  
+![](https://i.ormos.uk/0e/e3/0ee36400b612f8f2622d00e7fd5ac38a015ac41963e20e9e765c98425c3084e7.jpg)\
 *BBD and Brad Nelson both worked hard to make it to the Pro Tour—but as Brad will attest, BBD worked harder.* 
 
 "There were two big improvements that I saw. (1)"—Yes, he spoke in parenthetical titles—"(1) Upping My Mental Game. I just don't worry about what happens anymore." This is from game to game within a tournament. "If I savagely punt Game 1, I just win Games 2 and 3." He's learned to brush it off.

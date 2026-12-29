@@ -99,13 +99,13 @@ While there are certainly artifact cards ahead, there is much more to metalcraft
 
 Metalcraft is to *Scars of Mirrodin* as affinity is to *Mirrodin*: it gives you a reason to play lots of artifacts. In fact it isn't a reason but a demand; whether it's the original champion of affinity—[Broodstar](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodstar)—or modern Limited players like [Rusted Relic](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rusted+Relic), these two abilities truly require artifacts to be exciting.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_relic.jpg)
+![](https://i.ormos.uk/2b/0c/2b0cfdc58506c46d413240f4ad2c0714274b26031084d91a336f094c4e8cea8d.jpg)
 
 Of course, I'm excited just fine by individual artifacts alone but I'll come back to this later.
 
 If you had a chance to dive into things with a draft or sealed deck run at one of the Prerelease Events or Launch parties then you've most likely already tasted the tangy deliciousness of metalcraft yourself. There's little reason to ignore metalcraft when you happen to be opening a ton of artifacts anyway.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_pack.jpg)
+![](https://i.ormos.uk/df/a7/dfa7f89f83f3aaf97626815bfe0e8bca7a7ec06240d675d4fe2d430bf38530f6.jpg)
 
 But what if we were to go farther? What if instead of just looking at metalcraft and the three artifacts it wants, let's ask ourselves: How far can we go? What if we went *all the way*?
 
@@ -175,7 +175,7 @@ For further fun resulting from throwing together purely artifact-based decks, I 
 
 The answer is yes. In fact there are so many options available I finally decided to follow through and make one of the most popular type of singleton decks: [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem). My general, of course, would be [Karn, Silver Golem](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_karn.jpg)
+![](https://i.ormos.uk/27/93/2793cdf9764eabd1c201fd9da6a99d18fd9b708052cea0c6d78ea81f848d0e03.jpg)
 
 **About Colorless Generals**
 
@@ -323,7 +323,7 @@ Ninety-nine unique cards and Karn: it's a truly epic conglomeration. While new f
 > *   [Magewright's Stone](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magewright%27s+Stone) works well when paired with Karn's ability to make noncreature artifacts creatures
 > *   [Arcbound Reclaimer](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Reclaimer) seems amazing with most of the deck being artifact cards
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_3Cards1.jpg)
+![](https://i.ormos.uk/f5/cb/f5cb061b2c1ac5044a5d995fa640336ccca4d0ae3843f30ca4ffdd0cf30fa9c1.jpg)
 
 While I could spend a lot of time digging through every card to figure out if I could change anything else up front, I instead like to give things a try and see how it works first: a trial by fire with a few friends. There's nothing quite like the reaction friends give when you sit down and say "Hey guys! I just built a new deck!"
 
@@ -333,29 +333,29 @@ While I could spend a lot of time digging through every card to figure out if I 
 
 Yes, you're reading that right. Brendan just happened to already have a colorless EDH deck so he set about fishing it up for our game. Double the colorless, double the fun—or something like that.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_brendan.jpg)
+![](https://i.ormos.uk/d3/10/d310719dfe2ec3d05c5b4f9eca90f47730cf6815dde4a29955dbb739450a94ec.jpg)
 
 James was someone I had seen around but never really played any games with. I wasn't sure what was in his [Lyzolda](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyzolda) deck since I hadn't seen it before. It was the second deck that I wasn't going to have much knowledge about.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_james.jpg)
+![](https://i.ormos.uk/6d/58/6d58d6b9bad4a3d2a2bd76c8ecbde4e71c5e3e2145dd62ff5331748f2bf6e316.jpg)
 
 Troy was one of the first people to show me EDH and his [Treva](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treva) deck is full of interesting and strong cards, as well as wacky and "Oh, cool!" type effects. It's one of the most balanced decks I've seen and I always love playing against it.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_troy.jpg)
+![](https://i.ormos.uk/53/23/5323a18560e25c4f8e5b28a7af7822ef8dfb7c343906b778e2f1ba478fa100f3.jpg)
 
 While most first turns are a little slow and empty in EDH I had some incredible action in my opening hand: [Ancient Tomb](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb), [Mind Stone](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone), and [Expedition Map](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map). All three dropped onto the battlefield for me. And while everyone continued to drop a random thing here or there I had managed to mass quite the board by turn three!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_turn3.jpg)
+![](https://i.ormos.uk/78/ab/78abd73be6e48aefc23eddd80754157031b962da5ceb9a6ca6d91c527a29fef3.jpg)
 
 What made much of the following turns so solid what that Troy played [Horn of Greed](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horn+of+Greed) on his third turn, giving everyone with land an extra card draw every turn. He followed it on this fourth turn with [Privileged Position](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Privileged+Position).
 
 My turn was no less provocative: I played my land for the turn and drew [Mana Vault](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault) which I used to power out and equip [Loxodon Warhammer](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) on my [Etched Champion](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) and promptly took a bite out of Brendan. He didn't mind much as his [Sun Droplet](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet) promised he'd get the life back. Despite that, I refilled my hearts after taking a pounding from using [Ancient Tomb](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_otherColorless.jpg)
+![](https://i.ormos.uk/4d/2e/4d2eea77bb92cbb185b89ed818c9f087e6cb99ea35faba68486f3f018113cc96.jpg)
 
 We continued to wheel out the good stuff, Troy leading the way with his flying Dragon general [Treva, the Renewer](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treva%2C+the+Renewer). My sixth turn found me with a full board that looked like this:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_turn6.jpg)
+![](https://i.ormos.uk/c4/05/c405cc3c0d70bed42609ccff4c8edeeeb090cc1e27cbf5ce7b89a58dd551df21.jpg)
 
 Since it's hard to tell just from looking, there were *nine* charge counters on [Chimeric Mass](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Mass). And I had equipped [Sword of Light and Shadow](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Light+and+Shadow) to [Etched Champion](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) that turn as well. Troy, however, used a [Pollen Lullaby](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollen+Lullaby) to keep me off the extra life and creature recursion.
 
@@ -363,7 +363,7 @@ Brendan plopped down a [Wurmcoil Engine](https://web.archive.org/web/20101019000
 
 With Troy off limits and Brendan being untouchable with Wurmcoil chilling in the way, I turned my attention to James. After dropping a [Gemini Engine](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemini+Engine) I sent in my triple-equipped [Etched Champion](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion). Without missing a beat James played [Grab the Reins](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins) on [Gemini Engine](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemini+Engine), sacrificed his [Homura, Human Ascendent](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homura%2C+Human+Ascendent) to [Viscera Seer](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer), and pumped the Engine by one to force the trade with my Champion.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_wham.jpg)
+![](https://i.ormos.uk/37/9b/379b1723598fb77ea356c3106fe099ac76e1a30754b255386db191f1442477d5.jpg)
 
 I get my Champion back thanks to [Sword of Light and Shadow](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Light+and+Shadow) and replay it before letting Brendan have his turn. Without the faintest sense of falsehood he asked me "Do you want to be friends?" as he pointed to his now ready-to-attack [Wurmcoil Engine](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) and [Nemesis Mask](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemesis+Mask).
 
@@ -373,7 +373,7 @@ James continued to puzzle us a bit by playing odd creatures such as [Reassemblin
 
 Make a note of that for later.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_insurrection.jpg)
+![](https://i.ormos.uk/12/c5/12c51a116d32611bfd16a9f678c35c2b0aefc9705184f2c98181db697e75415d.jpg)
 
 Then, it happened. With everyone sitting on a board full of creatures James pulled the trigger on [Insurrection](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insurrection). Troy was fresh out of countermagic and Brendan used his [Tumble Magnet](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet) to tap down my super-powered [Etched Champion](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) after James took it. We all took damage equal to our own creatures swinging back at us before he popped them all to [Viscera Seer](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer).
 
@@ -383,11 +383,11 @@ I equip my activated [Chimeric Mass](https://web.archive.org/web/20101019000000/
 
 But all this changing was for naught as James untapped for his turn and laid out [Living Death](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death). How many creatures are in this picture?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_livingDeath.jpg)
+![](https://i.ormos.uk/98/d6/98d6ce0ac2d903a7e5c01a8e1b31dc86a01610b8f2d33937fc01c5aeaec052d3.jpg)
 
 [Conquering Masticore](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conquering+Masticore) took a [Wurmcoil Engine](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine). A sacrifice of [Anger](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger), [Wurmcoil Engine](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine), and [Homura, Human Ascendant](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homura%2C+Human+Ascendant) later and James wiped us out of the game.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf113_victoryByDeath.jpg)
+![](https://i.ormos.uk/10/74/1074befa305213ac26f4a7f352f1fbeb7ac2821d01f514579fb19de1b83e4dfc.jpg)
 
 I guess I shouldn't have milled so many cards against James. My bad.
 

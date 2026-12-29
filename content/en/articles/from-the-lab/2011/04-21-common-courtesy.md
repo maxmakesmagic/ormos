@@ -126,7 +126,7 @@ Commons are great. As Mark Rosewater has said in multiple design articles, commo
 
 I decided to give myself a challenge this week. As always, the challenge manifested in the form of: Build a Johnny deck. This week, though, I decided to give myself two key restrictions. First, I must use only commons. Second, I must stay in the Standard card pool. This harkens back to the old days of this website, in which Nate Heiss [underwent a similar challenge](/en/articles/buildingonabudget/2004/12-31-common-combo). At the time, the Standard card pool was mid-*Mirrodin* (the original one, kids), with *Onslaught* block around as well. Nate noted the affinity for basic land cards (namely Tangle Golem and Spire Golem) had naturally high converted mana costs. *Scourge* (the third set in *Onslaught* block) happened to have a miniature theme of cards that cared about converted mana costs. Namely, Rush of Knowledge, which could draw six or seven cards at a time. Hopefully you drew into more Golems and Rushes, and finished off a giant turn of these antics with a Temporal Fissure, returning tons of your opponent's permanents to their hand. It was a quirky specimen of a deck that stuck in my mind at the time.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl139_3Cards1.jpg) 
+![](https://i.ormos.uk/68/ee/68ee922a436bfd31037aa56ee9b8e1f8f5337667ba085591aa6ca4b1e6f726ed.jpg)
 
   
 
@@ -134,7 +134,7 @@ Inspired by the challenge, I decided to undertake it as well. As of now, Standar
 
 I love spending time on [Gatherer](https://web.archive.org/web/20110421000000/http://gatherer.wizards.com/Pages/Default.aspx). Whenever a new set comes out, I basically download the whole thing into my brain. It's not a foolproof process by any means; it's rather like eating cereal out of your hands. No matter what, some milk spills, and the same goes for some cards. But I like to think I have a decent command of card names and functions. Commons are ironically the hardest cards to memorize for me, because it's simply easier to remember exciting uncommons and rares. So strolling through the commons of Standard was a bit tedious to start out.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl139_overgrown.jpg) 
+![](https://i.ormos.uk/a6/25/a625d63811c1f6a4e2e18c9cea09571bf56ccf277f49382fc5104780e2188072.jpg)
 
   
 
@@ -174,7 +174,7 @@ So, now I have infinite green mana. Now what? They generally don't print ![X Man
 
 However, the deck's going to need lots of support, as this combo isn't exactly easy to cobble together in a game. I didn't want Corpse Cur to be useless half the time, and I also needed an early spark. Ichorclaw Myr was the perfect linking card. It's a great attacker and blocker, and reCurring it seems like a good play.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl139_ichorclaw.jpg) 
+![](https://i.ormos.uk/a8/89/a889a4d82b3da93ebf3bbab29db07f5444cbffc2e30df256156291c17df18d32.jpg)
 
   
 

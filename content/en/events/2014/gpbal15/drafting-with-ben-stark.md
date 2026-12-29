@@ -61,7 +61,7 @@ render_recovery:
 ---
 Hall of Famer Ben Stark has made a career out of mastering Limited formats, with a preference for remaining open to a variety of archetypes for as many picks as possible and an uncanny ability to read the signals sent by his fellow drafters. Sitting at 8-1 heading into Day 2 of Grand Prix Baltimore, Stark would need to bring all that skill to bear, as the color of his first few draft picks quickly stopped flowing, forcing him to adapt his strategy on the fly.
 
-![](http://media.wizards.com/2014/events/gpbal15/drafting-ben-stark-1.jpg)
+![](https://i.ormos.uk/bb/cd/bbcdc6349be45ae02d5eeeae342638d98483112dbe5e825c2e56707c46561a48.jpg)
 
  *Limited master and Hall of Famer Ben Stark was forced to bob and weave through a tricky draft that forced him to abandon his first several picks.* 
 
@@ -77,7 +77,7 @@ However, a first-pick [Icy Blast](https://web.archive.org/web/20141214000000/htt
 
 Stark led off pack three with a second [Savage Punch](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch)—he would end up with three—and had his hunch that blue would be flowing proved correct when he picked up a fourth-pick [Dig Through Time](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time). He rounded out that pack with some curve-filling creatures in [Smoke Teller](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoke+Teller) and [Jeskai Windscout](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Windscout), and thought long and hard about a tough ninth-pick choice between [Kheru Lich Lord](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Lich+Lord) and [Treasure Cruise](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), ultimately opting for the 4/4 creature that would enable his ferocious spells. 
 
-![](http://media.wizards.com/2014/events/gpbal15/drafting-ben-stark-2.jpg)
+![](https://i.ormos.uk/a6/35/a63566215c75604a9c108ff89176bb66bca3c8785b5e472f9e7c119e5fa16222.jpg)
 
  *"I'm pouting to show I'm not super happy with how the draft went," said Stark.* 
 
@@ -89,7 +89,7 @@ During deck construction Stark decided to stick to straight Blue-Green, with thr
 
 The draft overall was a bit rough, as forcing to abandon his first few picks left him a bit short on strong, playable creatures, forcing him to instead play two [Cancel](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) and two [Tusked Colossodon](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tusked+Colossodon) in his main deck. "If I could turn those [Cancel](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)s into some copies of [Alpine Grizzly](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly), that would be so much better," he said, though he added that [Cancel](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) may be a bit underrated by drafters in general. The 3-mana counterspell is a solid card, but it suffers from the same problem as a card like [Arrow Storm](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrow+Storm), in that its color-intensive mana cost means a deck ideally needs 10 sources of that color to cast it reliably. 
 
-![](http://media.wizards.com/2014/events/gpbal15/drafting-ben-stark-3.jpg)
+![](https://i.ormos.uk/0c/2e/0c2e550a7b3e44ac0d7fbe8ec2e691b00a2c67e06c409241bb06a407f135cf00.jpg)
 
  *After abandoning white and black, Stark would have to rely on the power of [Savage Punch](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) and the ferocious mechanic to carry him through the pod.* 
 

@@ -60,7 +60,7 @@ I caught up with four players on the hunt for additional points this weekend.
 
 **Raphael Levy:**
 
-![](http://media.wizards.com/2014/events/gpbos14/Levy.jpg)
+![](https://i.ormos.uk/97/34/97347d6fa723bae118e3f13149127b188ea96221132340ffa50bf972f60cfa31.jpg)
 
  
 
@@ -72,7 +72,7 @@ This weekend Raphael is playing Burn. While other players around him laughed at 
 
 **Martin Juza:**
 
-![](http://media.wizards.com/2014/events/gpbos14/Juza.jpg)
+![](https://i.ormos.uk/82/e1/82e1c38c4ee0aa900391fe60bfdf81b3db71a121441e34eefd61ccd4e8706640.jpg)
 
  
 
@@ -84,7 +84,7 @@ This weekend Juza is playing Merfolk. "I wanted to play jund," Juza mentioned, "
 
 **Neal Oliver:**
 
-![](http://media.wizards.com/2014/events/gpbos14/Oliver.jpg)
+![](https://i.ormos.uk/1c/7f/1c7fa950090473dcedfeb05050db0be943ce0a2da7888c800a69d54be0664454.jpg)
 
  
 
@@ -96,7 +96,7 @@ Neal is playing Melira Pod this weekend. Having played the deck for over a year 
 
 **Matej Zatlkaj:**
 
-![](http://media.wizards.com/2014/events/gpbos14/Zatlkaj.jpg)
+![](https://i.ormos.uk/0d/9e/0d9e7e0a1c505b41891465910c218a768851a26fff22a3189fd68b8cc9e468da.jpg)
 
  
 

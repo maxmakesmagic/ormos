@@ -88,7 +88,7 @@ render_recovery: []
 
 "The Abzan promote stability and trade, patrolling the roadways. The Mardu range far and wide, killing dragons that might otherwise grow to menace the other clans. The Temur are hardy folk with deep spiritual roots, and their shamans warn the other clans of dangers lurking unseen. Even the Sultai, untrustworthy although they may be, keep the pests and horrors of the swamplands under control. And the Jeskai, above the rest in their mountain monasteries, serve as Tarkir's memory, keeping records of the tales, secrets, and truths that might otherwise pass into the tumult of history."
 
-![](http://media.wizards.com/2015/images/daily/cardart_ShuYuntheSilentTempest_FRF.jpg)
+![](https://i.ormos.uk/a1/12/a1124424bdd7f65ffa678ceb526edcd42522f8a020ce9954d9895dfdafd8619e.jpg)
 
 [Shu Yun, the Silent Tempest](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shu+Yun%2C+the+Silent+Tempest) | Art by [David Gaillet](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22David+Gaillet%22%5D)
 
@@ -120,7 +120,7 @@ The initiate hurried out, and Shu Yun turned to his most trusted scribe, Quan. W
 
 He walked to the window. The air was cold on his bare shoulder, but he noticed it only distantly, as one might notice clouds on the horizon. That shoulder had been bare for many decades, ever since he had slain his first dragon and been marked with the winding dragon tattoo of a ghostfire warrior.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Island254_KTK.jpg)
+![](https://i.ormos.uk/be/74/be744889e59b557e720ac9d7afb91ca4bef5e36b8af49b4e3444e4a4c9f83933.jpg)
 
 [Island](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386565) | Art by [Florian de Gesincourt](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Florian%20de%20Gesincourt%22%5D)
 
@@ -130,7 +130,7 @@ Shu Yun stared out the window in standing meditation, losing himself in the whis
 
 The first arrival was the Mardu khan Alesha, who swept in with only two guards in tow—a towering male orc and a lean, sharp-eyed human woman. Alesha's head was bare, her long hair flowing loose. She was young, and proud, and Shu Yun wondered whether she would understand his perspective. She flashed him a predatory grin.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AleshaWhoSmilesAtDeath.jpg)
+![](https://i.ormos.uk/42/97/42979a2662a3dfbfb56c233d85358482c138a4529e37b1b6f1c1ae32b02acaef.jpg)
 
 [Alesha, Who Smiles at Death](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alesha%2C+Who+Smiles+at+Death) | Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Anastasia+Ovchinnikova%22%5D)
 
@@ -148,7 +148,7 @@ Alesha looked back at him, her smile fading.
 
 After that came Reyhan, a stout woman, armed and armored, who styled herself khan of the Abzan. Daghatar, longtime khan of the Abzan and a formidable leader, had been bent to a dragon's service, and had taken most of his clan with him—a shocking turn that had led Shu Yun to propose this unprecedented meeting. Reyhan was half a khan with a tenth of a clan, and Shu Yun knew the others would not take her seriously.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonscaleGeneral.jpg)
+![](https://i.ormos.uk/60/85/608540e59e10bb8c89f7163d85c490f48f2a0eab12fad567eaabf0dd507c98d9.jpg)
 
 [Dragonscale General](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+General) | Art by [Volkan Baga](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan+Baga%22%5D)
 
@@ -160,7 +160,7 @@ Reyhan bowed to Shu Yun and Alesha, exactly proper. Her honor guard of four Abza
 
 Next to arrive was Yasova, khan of the Temur. Shu Yun had met her once, years before, before she was khan. Now she looked weary beyond her years, leaning on her long, claw-tipped staff. She came alone. Shu Yun bowed in greeting, and Yasova bowed back.
 
-![](http://media.wizards.com/2015/images/daily/cardart_YasovaDragonclaw.jpg)
+![](https://i.ormos.uk/0a/e8/0ae8a25ff21e17f5c9a00c33918eb349f11f17cc69142c1c5a26bb89e764b5eb.jpg)
 
 [Yasova Dragonclaw](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391965) | Art by [Winona Nelson](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Winona+Nelson%22%5D)
 
@@ -178,7 +178,7 @@ Reyhan's eyes narrowed.
 
 "Welcome, all of you," said Shu Yun. In the corner, Quan brushed quiet calligraphy on a fresh scroll. "This meeting is unprecedented, and I'm afraid the protocol is rather vague. But I expect all of us to treat one another with the deference due our station."
 
-![](http://media.wizards.com/2015/images/daily/cardart_tasigurthegoldenfang.jpg)
+![](https://i.ormos.uk/45/f6/45f6f090d0e677c68937c99f4353883048c9b31f17fee20744db64a003277ede.jpg)
 
 [Tasigur, the Golden Fang](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) | Art by [Chris Rahn](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D)
 
@@ -216,7 +216,7 @@ Yasova slumped. She looked tired. Defeated. Shu Yun found that far more dispirit
 
 There was murmuring. Everyone knew the name Ugin, even if no one understood exactly what he was. The Jeskai knew him as a font of wisdom, the source of the magic that concealed them against the predations of dragons.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MasteryoftheUnseenUGINFRF.jpg)
+![](https://i.ormos.uk/24/db/24db23dd8b96e384adc51918f17ccb6ac68b8353dcc813a9892881d50f9dd4e4.jpg)
 
 [Mastery of the Unseen](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) | Art by [Daniel Ljunggren](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Daniel+Ljunggren%22%5D)
 
@@ -236,7 +236,7 @@ Yasova shook her head.
 
 "I led the spirit to him," she said. "I showed it the way. In the skies above the tundra, the two dragon spirits fought. The world shook."
 
-![](http://media.wizards.com/2015/images/daily/cardart_cruxoffate.jpg)
+![](https://i.ormos.uk/a2/a2/a2a2fdb4c559bf7ad2eec8ccb32856dd7ef0f38222a8b773b64f7ee4321e4f67.jpg)
 
 [Crux of Fate](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) | Art by [Michael Komarck](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michael+Komarck%22%5D)
 
@@ -246,7 +246,7 @@ Yasova shook her head.
 
 "Ugin's body struck the earth, and in that moment I knew that the sar-khan was right. Ugin was dying, and a vital force in the world was dying with him. The storms were dying with him. For a moment, everything was still. The sar-khan was wounded. I healed him, thinking to interrogate him, certain I had won, no longer certain I was right to. But he…he used some kind of magic I've never seen before. He encased Ugin in a great stone cocoon inscribed with draconic runes. The stillness ended. The tempests returned fourfold, the sky howling with fury at my presumption. And the sar-khan was gone, vanished back into whatever spirit world he came from.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CrucibleoftheSpiritDragon.jpg)
+![](https://i.ormos.uk/66/56/66563d53779acbb10616c2736feb8eeb7a6ab282090ef7d9e06b2cabcd484829.jpg)
 
 [Crucible of the Spirit Dragon](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+the+Spirit+Dragon) | Art by [Jung Park](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jung+Park%22%5D)
 
@@ -296,7 +296,7 @@ The voices of the khans fell silent, and everyone could hear what she heard: a l
 
 He moved quickly to a window on the east wall, not quite running. Out above the lake, heavy shapes on short wings slid over the water in a V formation, their shadows rippling beneath them. There were dozens of them. At the head of the formation was the biggest, a malevolent smear of darkness against the sky.
 
-![](http://media.wizards.com/2015/images/daily/cardart_silumgarthedriftingdeath.jpg)
+![](https://i.ormos.uk/2c/fb/2cfb135e4535c58cce2131ff463244dc7f919c57884939876409c0113bda10ef.jpg)
 
 [Silumgar, the Drifting Death](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death) | Art by [Steven Belledin](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven+Belledin%22%5D)
 
@@ -308,7 +308,7 @@ Then came more bells. To the north.
 
 Shu Yun crossed to a north-facing window. Ojutai himself skidded along the surface of the lake, ice-flecked waves swirling in his wake. Behind him came at least twenty dragons of his brood, as graceful as Silumgar's were ponderous. Shu Yun had fought Ojutai, once. He'd been lucky to survive, and he didn't relish the thought of facing the great dragon again.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157168.jpg)
+![](https://i.ormos.uk/56/c3/56c3b2f523b361af56382261379dd9c89d3e6a4ce4e21892802d4e545a79c002.jpg)
 
 [Ojutai, Soul of Winter](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%2C+Soul+of+Winter) | Art by [Chase Stone](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 
@@ -358,7 +358,7 @@ Shu Yun slipped off to the side, keeping one eye on the battle.
 
 "I'll take them there," said Quan. He started packing them up, frowning as he smudged the still-wet ink.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ScrolloftheMasters.jpg)
+![](https://i.ormos.uk/b5/bf/b5bf5b113f2af3564f5a8f99f77f62fbfb5db17068d0b4b5f55d07372db6ba35.jpg)
 
 [Scroll of the Masters](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+of+the+Masters) | Art by [Lake Hurwitz](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lake%20Hurwitz%22%5D)
 
@@ -386,7 +386,7 @@ Shu Yun glanced out the window. The skies around the tower were thick with drago
 
 Wind rushed past him. Then a surface slammed into his feet—the scaly, slippery hide of one of Silumgar's dragons. He crouched low, unbalanced by the bulky scrolls. It had been much like that, his first kill. No ropes, no assistance, just a foolhardy young man and a very unlucky dragon. His dragon tattoo flashed with magical energy, and he slammed his palm into a very particular spot on the dragon's skull.
 
-![](http://media.wizards.com/2015/images/daily/cardart_PressurePoint_KTK.jpg)
+![](https://i.ormos.uk/71/16/7116c9bd7ee1a34e2447bfbbf55bb207a1c853df2122dadada82b9374cf97b8a.jpg)
 
 [Pressure Point](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pressure+Point) | Art by [Chase Stone](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 
@@ -404,7 +404,7 @@ He blinked in the sunlight. There were many more humanoid corpses, and only a fe
 
 A shadow passed over him, and then a massive form settled gracefully to the ground in front of him: Ojutai himself, looming above him, elegant head cocked to one side.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MonasterySiege.jpg)
+![](https://i.ormos.uk/2d/3c/2d3c540c103ad18aa9cf700ed634b0097f953e5d0e6007a01d5c2d085e6c3866.jpg)
 
 [Monastery Siege](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Siege) | Art by [Mark Winters](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mark+Winters%22%5D)
 
@@ -446,7 +446,7 @@ Ojutai spoke again in Draconic.
 
 "You," said the aven, pulling Quan to his feet. "You're a scribe?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_AvenSurveyor.jpg)
+![](https://i.ormos.uk/3f/3d/3f3d28ed2871f08363ec31d954384c17ab0df978585d1175c66434f34bbc4c50.jpg)
 
 [Aven Surveyor](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor) | Art by [David Gaillet](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22David+Gaillet%22%5D)
 
@@ -464,7 +464,7 @@ Tasigur trembled with fury.
 
 Silumgar had squeezed his heaving bulk into the palace, smashing down walls where he had to. The dragon had carried the throne—Tasigur's throne!—back to its rightful place in the great hall, then curled around it and fallen asleep. Drool oozed from Silumgar's jaws, dribbling down the throne and eating away at its ornate decorations. Being carried back from Dirgur in one of those great scaled hands had been bad enough. Seeing a dragon ruin his most prized possession, in his own palace, without even bothering to wake up—that was too much.
 
-![](http://media.wizards.com/2015/images/daily/cardart_palacesiege.jpg)
+![](https://i.ormos.uk/f5/cb/f5cb2280f0b70ed61e0c5d51841d20c0ee05bd4b6248487ce447d160318057b5.jpg)
 
 [Palace Siege](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palace+Siege) | Art by [Slawomir Maniak](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir+Maniak%22%5D)
 
@@ -486,7 +486,7 @@ The dragon opened one eye and rumbled in Draconic. Shidiqi answered back, and Si
 
 He turned, but three zombie servants had surrounded him. Two grabbed his arms, and the other clapped a heavy collar around his neck, inlaid with gold. It was attached to a chain, gold plated, that trailed around, and away…to the other end, which Shidiqi presented to Silumgar.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SibsigMuckdraggers.jpg)
+![](https://i.ormos.uk/01/11/011159a5d97e7db1df9293a5092f956a63e3826ed0e726986559df54dcbebd1d.jpg)
 
 [Sibsig Muckdraggers](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sibsig+Muckdraggers) | Art by [Zack Stella](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zack+Stella%22%5D)
 
@@ -514,7 +514,7 @@ Daghatar finished reading the letter. He read it again, just to be sure, then fo
 
 Reyhan was dead, fallen at some last-ditch summit of the five khans. The Temur khan Yasova, of all people, had decided Daghatar needed to know that Reyhan had died saving the lives of two other khans.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ValorousStance.jpg)
+![](https://i.ormos.uk/c6/a1/c6a1c0422fbfae011ab803484c31ffe51b3aa10513f96e410bc192c22a5ee265.jpg)
 
 [Valorous Stance](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) | Art by [Willian Murai](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)
 
@@ -556,7 +556,7 @@ The clans weren't dying. They were changing.
 
 Jagun Wingmate, her orc bodyguard, turned in his saddle.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BattleBrawler.jpg)
+![](https://i.ormos.uk/46/6e/466ea7504cb5d6322ff889291e6af8e2bb599f297c330300dc29da59d6794f97.jpg)
 
 [Battle Brawler](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Brawler) | Art by [Karl Kopinski](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl+Kopinski%22%5D)
 
@@ -586,7 +586,7 @@ The great dragon loomed ever larger. She rolled as she approached, peering down 
 
 Their eyes met. For a very brief instant, time seemed to stand still.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KolaghantheStormsFury.jpg)
+![](https://i.ormos.uk/f7/ac/f7ac47489f817e09ce7ca3ec0ab723dbaf101db115b0657f05b93fdab36a764b.jpg)
 
 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%2C+the+Storm%27s+Fury) | Art by [Jaime Jones](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jaime+Jones%22%5D)
 
@@ -626,7 +626,7 @@ The krushoks pulling the sledge wheezed and snarled, uneasy in the presence of r
 
 The valley of Ayagor opened around them. At the far end was an enormous pile of charred bones. Then a shadow passed over the sun, and Atarka's enormous bulk dropped to the ground in front of them like an avalanche. Her body radiated heat, her antlers glowed with internal warmth, and her mouth hung half open, ready to breathe fire on all of them. Anchin growled.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AtarkaWorldRender.jpg)
+![](https://i.ormos.uk/a1/a7/a1a784f8109175deeacdad53d3cd6c974cdd05489dc9f22157330aefaf250cde.jpg)
 
 [Atarka, World Render](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%2C+World+Render) | Art by [Karl Kopinski](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl+Kopinski%22%5D)
 
@@ -660,7 +660,7 @@ She finished her work and held the piece of mammoth-ivory up to the firelight. I
 
 "The future isn't yet written," she said. "It's up to us to write it, together. One day at a time."
 
-![](http://media.wizards.com/2015/images/daily/cardart_ShamanicRevelation.jpg)
+![](https://i.ormos.uk/c4/3e/c43e43f867c7cb927ca3911f61720b94c709ae29a50e354f7d4df55f2f9af7a9.jpg)
 
 [Shamanic Revelation](https://web.archive.org/web/20150219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391918) | Art by [Cynthia Sheppard](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Cynthia+Sheppard%22%5D)
 

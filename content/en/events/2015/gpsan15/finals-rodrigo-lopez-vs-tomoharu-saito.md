@@ -58,7 +58,7 @@ Rodrigo López couldn't of expected a harder end-boss; Tomoharu Saito. Although 
 
 López had a very aggressive start ,with a [Caustic Caterpillar](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caustic+Caterpillar) into [Undercity Troll](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undercity+Troll). There was nothing on the board for Saito. López equipped a [Sigil of Valor](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Valor) onto the green, hairy monster and swung in. No response from Saito meant the troll became renowned. Next turn, with López tapped out, Saito used the opportunity to reave the troll's soul.
 
-![](http://media.wizards.com/2015/events/gpsan15/Finals_Lopez_v_Saito1.jpg)  
+![](https://i.ormos.uk/cc/d6/ccd63d76c28479ef88629e3d780cadd1fbd32649618198ed7d3165ea5b07f1e3.jpg)\
 *Saito fought hard against his aggressive opponent.*
 
 The two went back and forth for a few turns, until a [Zendikar Incarnate](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Incarnate) equipped with the [Sigil of Valor](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Valor) started posing real problems for Saito. Saito intended on slowing down the attack with a [Fetid Imp](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fetid+Imp), so López shifted gears. He whistled for a [Somberwald Alpha](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somberwald+Alpha), protecting it from another [Reave Soul](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reave+Soul) with a [Veteran's Sidearm](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran%27s+Sidearm). López then shifted the [Sigil of Valor](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Valor) around less precious creatures until Saito ran out of resources to block with. Eventually the living land swung in for lethal.
@@ -73,12 +73,12 @@ López, seeing Saito tapped out, played a [Sigil of Valor](https://web.archive.o
 
 López again played the attrition game until Saito was left with no choice but to concede.
 
-![](http://media.wizards.com/2015/events/gpsan15/Finals_Lopez_v_Saito2.jpg)  
+![](https://i.ormos.uk/d8/55/d855b9d353fb2126f1846fcb26e6c0e9055170708a72399b86fd82e99aa29e12.jpg)\
 *Rodrigo López and Tomoharu shake hands.*
 
 Having beaten the end boss, López was the winner of Grand Prix Santiago!
 
-![](http://media.wizards.com/2015/events/gpsan15/finals_winner.jpg)  
+![](https://i.ormos.uk/87/9c/879c35e687101b4941f0993b3c548ec37302043ec194785f87931db38b26c6b3.jpg)\
 ***Rodrigo López, the Grand Prix Santiago Winner and local hero!***
 
 López 2 - Saito 0

@@ -54,11 +54,11 @@ render_recovery: []
 ---
 **What’s the most unexpected card you’ve seen this weekend?**
 
-![](http://media.wizards.com/2014/events/eternalweekend14/QQDuke1.jpg)
+![](https://i.ormos.uk/74/92/74926a539c73ddf779a0ffeb9609fdabdd06d67f7b67eda06ddd86471afa14f9.jpg)
 
 ***Reid Duke:** "[Fireblast](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast) out of Delver, I was at four life and I was definitely going to win the game, then I got [Fireblast](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast)ed by a Delver deck."* 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/QQFabiano1.JPG)
+![](https://i.ormos.uk/04/ea/04ea95c266dd745130ff43b329e786197e012d1d9139b87c518f3e43325ba6aa.jpg)
 
 ***Gerard Fabiano:** "[Treasure Cruise](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise). I thought it was a myth."* 
 
@@ -68,11 +68,11 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/2014/events/eternalweekend14/QQJones1.jpg)
+![](https://i.ormos.uk/4c/dc/4cdcab6715be317e066abbdd690e11277534367efbcd44fcad6c961e27612488.jpg)
 
 ***Kevin Jones:** "[Fireblast](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast) from my Blue/Red Delver opponent. I never saw it coming and it almost cost me the match."* 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/QQShenhar1.JPG)
+![](https://i.ormos.uk/12/23/12233b8cec30c5fcf367995e83b6cb587bb0443356300f59a23abb26512d790a.jpg)
 
 ***Shahar Shenhar:** "[Helm of Obedience](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Obedience). I was playing against Reanimator and I had Grafidigger's Cage in play. I wanted to play around [Echoing Truth](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth), so I decided to play [Rest in Peace](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace). My opponent had [Helm of Obedience](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Obedience) and, suddenly, I no longer had a deck."* 
 

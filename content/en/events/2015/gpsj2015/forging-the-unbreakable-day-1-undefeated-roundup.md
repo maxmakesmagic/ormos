@@ -56,14 +56,14 @@ Where do undefeated teams come from? It would be easy to say “the best” and 
 
 At Grand Prix San Jose at least, they entered the last round playing for it.
 
-![](http://media.wizards.com/2015/events/gpsj15/gpsj-d1-lsv-cheon-efro-2.jpg)  
+![](https://i.ormos.uk/57/ea/57eaef735ad6c64732e162a4215b98b232256b7ae3ac1cabf9a7b9227957babc.jpg)\
 *Pro Tour Hall of Fame player Luis Scott-Vargas, Paul Cheon, and top ranked Eric Froehlich (left to right) had history together under the Grand Prix spotlight.*
 
 The well-documented trio had formed a partnership in team events long before this weekend, and with their continued success as a triumvirate of game greatness they’ll continue as such for the foreseeable future.
 
 Undefeated teams aren’t just the rock stars of the game that take names and shuffle *en masse*. Opposing the all-stars from Northern California were a group of players… also from Northing California. Animated and thrilled about their record, Jenny He, Jonathan Betts, and Daniel Wong hadn’t expected their position going into the end of Day 1.
 
-![](http://media.wizards.com/2015/events/gpsj15/gpsj-d1-he-betts-wong-2.jpg)  
+![](https://i.ormos.uk/c2/e3/c2e3958dcfc2cae4b356f36cfe06ef61901cf19de3b7bad7e6a37cd2ec4d4150.jpg)\
 *Daniel Wong, Jonathan Betts, and Jenny He (left to right) didn’t have to journey far to rise up.*
 
 “I’ve never made Day 2 before,” He said with a grin.
@@ -76,14 +76,14 @@ Undefeated teams aren’t just the rock stars of the game that take names and sh
 
 “We practiced with the team that made second at Grand Prix Portland,” Betts explained, referring to finalist team Eric Severson, Benjamin Weitz and Josiah Skallerup. It’s likely no coincidence that great players play together.
 
-![](http://media.wizards.com/2015/events/gpsj15/gpsj-d1-undefeated-2.jpg)  
+![](https://i.ormos.uk/a1/d8/a1d85760521159d20a8233207af1a68206f0cd0f62dee16274993091e86a5017.jpg)\
 *The top tables are always where the crowds form, and some of the best Magic happens.*
 
 The team was excited to have secured a solid start – win or lose – for Day 2. Their adventure into the wilds against the all stars fell short, however, as the mighty trio found themselves on top of the standings for Sunday.
 
 But if you weren’t careful parsing the pairings you’d miss the *third* team that was aiming for a record without losses: Will Sampson, Andy Lee, and Perry Steever. The three had ended their first round with a tie, but won every one after that through to the ninth round. They, too, were local heroes out for the battle.
 
-![](http://media.wizards.com/2015/events/gpsj15/gpsj-d1-sampson-leee-steever-2.jpg)  
+![](https://i.ormos.uk/75/68/7568fc3a25427e873862ad51c75035ebc47c9d981cd55d9426491a60e43d9e13.jpg)\
 *Will Sampson, Andy Lee, and Perry Steever (left to right) looked to avoid a loss going into Day 2.*
 
 “We’re from Sunnyvale,” Sampson said.

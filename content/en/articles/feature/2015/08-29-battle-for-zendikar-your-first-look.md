@@ -74,13 +74,13 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-![](http://media.wizards.com/2015/images/daily/en_Set_logo_BFZ.png)
+![](https://i.ormos.uk/23/7d/237d2c7502a5c340f03b6ea1b0e5b177bacb318f391ee848a1f0c792cdacc170.png)
 
 Ahead of the set's October 2 release and September 26–27 Prerelease events, this weekend we hosted a spectacular *Battle for Zendikar* event at PAX Prime. Special guests Wil Wheaton and Ashly Burch (ably assisted by *Magic* R&D's Mark Rosewater and friends) unveiled a range of tantalizing titbits of information about the set. This included storyline details; a look at the set's mechanics and key cards; the return of Gideon, Ulamog, and full-art basic lands; plus an *extremely* special inclusion you'll find in some *Battle for Zendikar* boosters.
 
 Are you ready to face unnatural disaster and save Zendikar from the Eldrazi?
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150901_Key-Art.jpg)
+![](https://i.ormos.uk/24/d0/24d0e47dc97d842d2f57097808fb8f25e32bbfadb8b8646bfc4d9090b0aee124.jpg)
 
 # Story
 
@@ -90,7 +90,7 @@ Now, Gideon returns to find Zendikar on the brink of annihilation, with the Eldr
 
 With Zendikar's future hanging by a thread, a group of Planeswalkers joins the Zendikari people—and even the land itself—to rise up against this alien threat.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_CXAtiVtVvz.jpg)
+![](https://i.ormos.uk/97/df/97dfc8eb11683511c2250c422124560353dbb8b60503b8c4752a565faf09f28f.jpg)
 
 Ulamog, the Ceaseless Hunger | Art by [Michael Komarck](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -158,7 +158,7 @@ Join the *Battle for Zendikar* and play with this exciting new *Magic* set first
 
 Plus, look out for more official card previews starting Monday, September 7!
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_uLPTZz78Hf.jpg)
+![](https://i.ormos.uk/36/21/36214fd7c3b542b332d0ef6c0787a55e726dcfcbf2626777abb1dd9fabfbf4d5.jpg)
 
 Titan's Presence | Art by [Slawomir Maniak](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 

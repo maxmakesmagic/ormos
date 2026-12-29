@@ -102,19 +102,19 @@ We also decided as these three Gods are a bit different in the story than the fi
 
 Let's talk about the Gods' designs one by one:
 
-![The Scorpion God](http://media.wizards.com/2017/images/daily/cardart_HOU_The-Scorpion-God.jpg)
+![The Scorpion God](https://i.ormos.uk/09/9f/099f1960a00617218fc9ee80ec19fc9fed5acdc0a0e3f25705dd2fd59dec009d.jpg)
 
 [The Scorpion God](https://web.archive.org/web/20170717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430835) | Art by [Lius Lasahido](https://web.archive.org/web/20170717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
 **The Scorpion God** – The challenge of [The Scorpion God](https://web.archive.org/web/20170717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430835) was that it had to kill indestructible Gods. How exactly do you mechanically do that? By playing into the weakness of indestructible. You see, indestructibility stops destruction effects but can't save a creature that has 0 toughness. *Amonkhet* block conveniently gave us the perfect tool to accomplish this: -1/-1 counters. So the activated ability could put -1/-1 counters on creatures. That meant the triggered ability had to care about -1/-1 counters in some way. As [The Scorpion God](https://web.archive.org/web/20170717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430835)'s shtick is killing, we thought it would be nice to reward you for using the activated ability to kill things. It also combos well with other elements of the set that put -1/-1 counters on creatures. To keep it simple, we chose to have the reward be card drawing.
 
-![The Scarab God](http://media.wizards.com/2017/images/daily/cardart_HOU_The-Scarab-God.jpg)
+![The Scarab God](https://i.ormos.uk/88/9e/889ea46fc1bbba86c52fca6f0e5953bf844ee4b35ae21befdefc5246313c13c4.jpg)
 
 [The Scarab God](https://web.archive.org/web/20170717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430834) | Art by [Lius Lasahido](https://web.archive.org/web/20170717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
 **The Scarab God** – We knew we wanted to tie [The Scarab God](https://web.archive.org/web/20170717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430834) to the Eternals. Luckily, we had a mechanic all about reanimating Eternals: eternalize, *Hour of* *Devastation*'s riff on embalm. I believe the earlier version of this card tried to grant eternalize to creature cards in a graveyard, but it didn't quite work, so the ability was changed to mimic eternalize without technically being eternalize, with the assumption that everyone will get the obvious connection. The triggered ability was then tribally connected to Zombies, as all the "eternalized" creatures are Zombies.
 
-![The Locust God](http://media.wizards.com/2017/images/daily/cardart_HOU_The-Locust-God.jpg)
+![The Locust God](https://i.ormos.uk/96/00/9600d93a552edd4f8b19b2da09bff1e6b8a86056f610390b734f800acea56944.jpg)
 
 [The Locust God](https://web.archive.org/web/20170717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430828) | Art by [Lius Lasahido](https://web.archive.org/web/20170717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -136,19 +136,19 @@ When we started this design, we knew a few things:
 1.  We wanted him to be expensive but powerful. It might take a while to get him onto the battlefield, but if you do, we wanted him to be a dominant force. One of the themes of this set was reestablishing how powerful a foe Bolas was, so we wanted his planeswalker card to be equally intimidating.
 2.  We wanted to capture the "disaster movie" vibe we had built the set around. Bolas is here to destroy Amonkhet, and his planeswalker card needed to feel equally destructive.
 
-![](http://media.wizards.com/2017/images/daily/MM20170717_Bolas_01.png)
+![](https://i.ormos.uk/be/9a/be9af4a23b8271091d4251382b68842e557daa3a273eef3e9ea32d9f2d795ea6.png)
 
 Bolas is a puppet master, and we wanted the card to capture that aspect of him. This first ability allows Bolas to both have a win condition through milling (removing every card from a player's library) and gaining control of the opponent's spells. Exiling the card made for an easier template and allowed us to have an exiling theme woven through the card.
 
-![](http://media.wizards.com/2017/images/daily/MM20170717_Bolas_02.png)
+![](https://i.ormos.uk/00/eb/00eb55199fe67b99d9aa7dcf7f128fef894ed920250c3b71d8e94181bc9f2504.png)
 
 Bolas loves to mentally mess with opponents, so a discard effect felt like a good fit. The original [Nicol Bolas](https://web.archive.org/web/20170717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1672) card in *Legends* also forced the opponent to discard.
 
-![](http://media.wizards.com/2017/images/daily/MM20170717_Bolas_03.png)
+![](https://i.ormos.uk/9b/04/9b04a2e8819706b4f79d65773c5edebed078657890428c22a1806cebc4604322.png)
 
 Bolas's third ability allows him to deal with creatures and gives him a different win condition with damage. It being 7 damage ties into both his original *Legends* creature and his [*Conflux* planeswalker](https://web.archive.org/web/20170717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=179441). Thematically, we would have exiled the damaged creature if it died to have all four abilities connect to exiling, but it wasn't worth the additional text it would have required.
 
-![](http://media.wizards.com/2017/images/daily/MM20170717_Bolas_04.png)
+![](https://i.ormos.uk/09/bb/09bb9fdea33016ed5b4c253032ec1ac6b9b22617144c20ccff1f6151d64fe4d5.png)
 
 I believe this was the first ability we made for the card. In the story, Bolas shows up and destroys everything, so we wanted his ultimate to be equally destructive. When you add all the abilities together, you get the feeling that Bolas is powerful, manipulative, and destructive—exactly the feeling we were shooting for.
 

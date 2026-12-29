@@ -78,7 +78,7 @@ We spoke about their performance on Day One.
 
 "But we had three draws in Day One, and scraped into Day Two," replied Auramionak. "We've never been with five wins at the end of Day One before. At the end of yesterday I read our pool in Skype, and our community has been surprised at how unbelievable it is. So it is pretty encouraging."
 
-![](http://media.wizards.com/2015/events/2015wmc/belarus_build.jpg)  
+![](https://i.ormos.uk/06/e1/06e1e8769cc1b3d3563f2dad22b42e1db63642ce431f10d705be0d991c88582f.jpg)\
 *Team Belarus, at work on Day Two's Team Sealed decks*
 
 I asked how they felt about going into Day Two, having opened their Team Sealed pool already.

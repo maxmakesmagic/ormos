@@ -85,7 +85,7 @@ The other option for white as a main color is to group it with its enemy colors:
 
 If we go around the wheel, we see that we get five different three-color pieces of the pie, which are called wedges because of the shape they make if you draw a line connecting the three colors.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ktkwedge.gif)
+![](https://i.ormos.uk/94/db/94db4cffa8d289e12bf024bdcd8ce7301c1ca1a18c62b37441692857f253314b.gif)
 
 Rewind
 
@@ -141,7 +141,7 @@ In Grixis (this is the blue-black-red shard), for example, the question was, "Wh
 
 As it turns out, pretty nasty. With no green mana to produce life and vitality, everything rotted into skulking corpses, zombies, and slithering poisonous things. With no white mana to bring order, the world became a barren landscape of deception and terror. Not a good vacation spot in any case.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/cardart_li20140827uyt34wfe.jpg)
+![](https://i.ormos.uk/0d/6d/0d6d3c241d770d0ba81e58d106727a9f49fea70942272f6e37cc43ee7ade0986.jpg)
 
 Art by [Noah Bradley](https://web.archive.org/web/20140827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D)
 

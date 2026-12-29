@@ -92,7 +92,7 @@ render_recovery:
 ---
 Have you ever been overwhelmed by options? Say, for example, you sit down in a diner. It's a 24-hour joint, so you can order breakfast, lunch, dinner, or dessert any time of day. Let's also say you're traveling to a **Magic** event (perhaps for [Grand Prix Minneapolis](https://web.archive.org/web/20120515000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/minneapolis12) this weekend, or [Grand Prix Anaheim](https://web.archive.org/web/20120515000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/anaheim12) next weekend, as I am) so you won't be back again. You have one chance to sample something you might never see again.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf195_gis.jpg)
+![](https://i.ormos.uk/6b/6e/6b6e23af41d680b6da9374cd2f91db9645684155290a717b3ded57fc3c3b1fe9.jpg)
 
 [Gisela, Blade of Goldnight](https://web.archive.org/web/20120515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gisela%2C+Blade+of+Goldnight) | Art by [Jason Chan](https://web.archive.org/web/20120515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D)
 
@@ -122,11 +122,11 @@ Let's look at [Gisela, Blade of Goldnight](https://web.archive.org/web/201205150
 
 You know what this heavenly creature reminds me of?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf195_fur3.jpg)  
+![](https://i.ormos.uk/b2/93/b29379ab4a9cd76403ad0485aa6dc783c4e17ecbfc45d928f00a8ba3854c51a6.jpg)
 
 Yeah. I've seen Angel-themed Commander decks before, but Gisela isn't your usual type of Angel. She's a battle-hardened killing machine who empowers the Planeswalkers who summon her (that is, *us*) to create a cataclysm for our foes. Note her wording:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf195_cut1.jpg)  
+![](https://i.ormos.uk/35/38/35380b97dc6e28309b158b1f776379ddedb293dba997f11e688c78f75e95df01.jpg)
 
 This is the same type of wording as featured on a very different enemy-colored commander: [Edric, Spymaster of Trest](https://web.archive.org/web/20120515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edric%2C+Spymaster+of+Trest).
 
@@ -477,7 +477,7 @@ You've asked for it, so there it is in all its glory: mana, *beautiful* mana. Th
 
 It slices. It dices. It drains a ton of life, draws a ton of cards, and makes the most of the big-mana style that Commander is famous for. While [Exsanguinate](https://web.archive.org/web/20120515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate) can nail everyone at once, [Drain Life](https://web.archive.org/web/20120515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life) and [Consume Spirit](https://web.archive.org/web/20120515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) can function just as well for life-absorbing spell blasting. Of course, it wouldn't be Commander without a few extra options added at the last minute:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf195_gri.jpg)
+![](https://i.ormos.uk/5f/a9/5fa935eb0494460fa4d3bc373c23d3cfa3a622feef4bc88f388a7f457f6b2219.jpg)
 
 [Griselbrand](https://web.archive.org/web/20120515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) | Art by [Igor Kieryluk](https://web.archive.org/web/20120515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Igor+Kieryluk%22%5D)
 

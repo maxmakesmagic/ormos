@@ -71,7 +71,7 @@ If you missed it in the digital wave that overtook us last week, *Commander (201
 
 I like exploring new things and dislike waiting. Tough stuff.
 
-![](http://media.wizards.com/2015/images/daily/cardart_C15_Oresko-Explorer.jpg)
+![](https://i.ormos.uk/09/44/094420745c689362cd1c0495a99e4eb8257828ac4406fd859e3a2ba93ab01625.jpg)
 
 [Oreskos Explorer](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Explorer) | Art by [Winona Nelson](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Winona+Nelson%22%5D)
 
@@ -131,7 +131,7 @@ It's the only way I can keep up with things, at least.
 
 Many of the new cards fall into a generalist bucket of useful effects. While specialist cards stand out in each deck's themes, and the staple cards are on everyone's radar, the wide selection of utility cards means picking up any of the decks with a color you enjoy will give you plenty of new tools to work with.
 
-![](http://media.wizards.com/2015/images/daily/CT20151119_Confluence-Cycle.png)
+![](https://i.ormos.uk/04/77/04777b3c3cd0b5018a136ae2fa189b8e1ea9353dfa081057aef724226ae98c5f.png)
 
 *   The Confluence cycle—[Righteous Confluence](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Righteous+Confluence), [Mystic Confluence](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Confluence), [Wretched Confluence](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Confluence), [Fiery Confluence](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Confluence), and [Verdant Confluence](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Confluence)—provides flexible tools for a wide range of situations. Like the [Command cycle from *Lorwyn*](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&set=+%5b%22Lorwyn%22%5d&name=+%5bCommand%5d), they give you useful options anytime.
 
@@ -147,7 +147,7 @@ Many of the new cards fall into a generalist bucket of useful effects. While spe
 
 *   One new legendary creature fits into the utility space: [Meren of Clan Nel Toth](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meren+of+Clan+Nel+Toth). Getting back a creature at the end of each of your turns—whether it goes straight to the battlefield or not—is a useful function in any black-green deck.
 
-![](http://media.wizards.com/2015/images/daily/CT20151119_Myriad-Cycle.png)
+![](https://i.ormos.uk/45/a3/45a34d61ea2d8aebb220ebe973125caa4d37f694c8ce8c0b1c89018f7dbf0877.png)
 
 *   The cycle of myriad creatures ([Herald of the Host](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+the+Host), [Broodbirth Viper](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodbirth+Viper), [Banshee of the Dread Choir](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee+of+the+Dread+Choir), [Warchief Giant](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warchief+Giant), and [Caller of the Pack](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+the+Pack)) isn't flashy in any regard, but is ultimately serviceable for multiplayer. In particular, [Broodbirth Viper](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodbirth+Viper) and [Banshee of the Dread Choir](https://web.archive.org/web/20151119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee+of+the+Dread+Choir) have bonus "saboteur" effects when you hit with them.
 

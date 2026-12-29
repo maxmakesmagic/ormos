@@ -84,7 +84,7 @@ A number of years ago, we needed to come up with an idea for the 2019 innovation
 
 **Mark Globus (co-lead vision designer and co-lead set designer)**
 
-![Mark Globus](https://media.wizards.com/2019/images/daily/MM20190520_Globus.png)
+![Mark Globus](https://i.ormos.uk/55/7b/557bc1fd394152d52810e10896bdfb8411c381b20ffc98c251f374d6b4e31f52.png)
 
 Mark Globus owes his job at Wizards to airline ticket pricing. You see, he was in the top five of the first [*Great Designer Search*](/en/articles/greatdesignersearch/2006/08-21-the-great-designer-search) but got cut before the Top Three (who we flew out to Wizards for a day of interviews). Because ticket prices skyrocket as you get closer to the travel day, it was cheaper for us to buy tickets for the Top Five than wait and find out who the Top Three were. We ended up flying Mark Globus out for some interviews, because we'd already bought the ticket and he looked like a good candidate. Obviously, the job interviews went well.
 
@@ -96,7 +96,7 @@ Ethan Fleischer, meanwhile, gave Globus a similar pitch—"Time Spiral 2." (I wa
 
 **Ethan Fleischer (co-lead vision designer)**
 
-![Ethan Fleischer](https://media.wizards.com/2019/images/daily/MM20190520_Fleischer.png)
+![Ethan Fleischer](https://i.ormos.uk/e3/08/e308a4ea1af56c06a49a61ed9716f5e5e9d1f5c073b1d841805fdd90b624b988.png)
 
 Ethan is probably best known as the winner of the second *Great Designer Search*. He's been on numerous design teams and has led (or co-led) the design/vision design for *Journey into Nyx*, *Commander (2014 Edition)*, *Oath of the Gatewatch*, *Commander (2016 Edition)*, *Amonkhet*, and *Core Set 2019*. He also lead the vision design for "Baseball" and "Equestrian," two future sets that you all know nothing about. Ethan is an amazing designer and has only gotten better over the years since joining R&D. He was the lead of the Hackathon team and the co-lead of the Vision Design team for *Modern Horizons*.
 
@@ -104,13 +104,13 @@ Globus called me and Ethan into his office and informed us that he was going to 
 
 **Alli Medwin**
 
-![Alli Medwin](https://media.wizards.com/2019/images/daily/MM20190520_Medwin.png)
+![Alli Medwin](https://i.ormos.uk/a1/33/a1337846449680b6af707fdc7ed4f6a0397abd7d05394051bd55a98303483e44.png)
 
 Alli has worked mostly on *Magic* digital products, but she enjoys designing cards and will do so whenever she's given an opportunity. Alli has a wonderful energy and was one of the biggest cheerleaders for "Decadence," volunteering for our team the second she heard what we were up to. Alli has played the game for a long time and loves diving deep into *Magic* nostalgia. I can be a bit of a firehose when I get going, but Alli had no problem keeping up and often surpassing my output. Alli would not only be on the Hackathon team but was also a member of the *Modern Horizons* Vision Design team.
 
 **Nat Moes**
 
-![Nat Moes](https://media.wizards.com/2019/images/daily/MM20190520_Moes.png)
+![Nat Moes](https://i.ormos.uk/61/c2/61c2b1f9cf04aa1cfa6a44b53d0d2457bca186b08837be0c9b8f5f735889edf9.png)
 
 Nat is a big fan of Vintage. He's also been playing *Magic* for many years and has a good memory for *Magic*'s past. He was on our Delta team as one of the editors for *Magic*. The editors had too much work to take the Hackathon week off, but Nat joined our meetings whenever he had free time. His designs were always fun and excellently templated.
 
@@ -139,7 +139,7 @@ Globus understood that this was going to be a tricky product to move through the
 
 **Mike Majors**
 
-![Mike Majors](https://media.wizards.com/2019/images/daily/MM20190520_Majors.png)
+![Mike Majors](https://i.ormos.uk/c5/dc/c5dcc9dff6595aeec3270ae161edf8236b95c0f738c65c94393d30fa67afd7ee.png)
 
 Mike is a former pro player (he has four Grand Prix Top 8s, including a win at GP San Diego 2015, and three Pro Tour Top 16s) known for his deck-building skills. He was recruited by the Play Design team shortly after it was formed. Mike was added to the *Modern Horizons* Vision Design team to be the authority on what Modern needed. He and the contractors were responsible for playtesting and providing the team with notes about what cards would help support Modern, including ones that would prop up decks a little below the top tier. This was my first time working with Mike on a team, and he was amazing. The team had very little tactical information on Modern, and Mike's expertise on the format was crucial to the product's success.
 
@@ -147,7 +147,7 @@ Globus came to me to ask about the final slot of the Vision Design team. The Sta
 
 **Mark Rosewater**
 
-![Mark Rosewater](https://media.wizards.com/2019/images/daily/MM20190520_Rosewater.png)
+![Mark Rosewater](https://i.ormos.uk/91/f8/91f88953d7f0756436d326c467c2998763869c4a0141d0bc912078ed4dcfebec.png)
 
 This October will mark my 24th year working on *Magic*, and *Modern Horizons* was something like my 70th design team. (You tend to lose count somewhere in the 30s.) *Modern Horizons* was a blast to design. Metaphorically, it's as if I'm used to driving 55 miles per hour on the freeway and then, one day, I get to the Autobahn and I'm told I can go as fast as I want. The freedom of *Modern Horizons* design was exhilarating. It's also cool to say "I'm going to use this mechanic and this mechanic and this mechanic." If it's not clear, I had a lot of fun working on *Modern Horizons*.
 

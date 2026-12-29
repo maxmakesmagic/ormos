@@ -152,7 +152,7 @@ Well, let me introduce you to my good friend Master of Waves.
 
 For four mana, Master of Waves creates 4 points of power (2 from himself, and 2 from the token). That's nice for blue, but nothing crazy. But think about what happens if you have just a single additional blue mana symbol on the board. That's 6 points of power for four mana! Pretty good... and that's just getting started with what you can do.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc263_ertyfugihfsd.jpg) 
+![](https://i.ormos.uk/d5/d5/d5d5a277887114ac641509c2b9663b1067bf52a65bf2096336981489ad480521.jpg)
 
 Master of Waves | Art by [Karl Kopinski](https://web.archive.org/web/20130903000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&artist=[%22karl%20kopinski%22]])
 
@@ -329,7 +329,7 @@ Well, there's one part of Master of Waves I haven't even mentioned yet. Take ano
 
 *He's a Merfolk!* 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc263_retyfughndjf.jpg) 
+![](https://i.ormos.uk/f2/df/f2df3a4678a8944905e0039adb6be4e73c8cf950e516dff99c5c8b7bce3708b3.jpg)
 
   
 
@@ -443,14 +443,14 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros) 
+[![](https://i.ormos.uk/18/f5/18f52ef2554fdb34287a19560a100b834233667bf3758320f81b0c4fe4803b12.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/dc/ea/dcea57a3302af9bc26084178e0203cc27eaa7475c09614b8e6aadff81e8dfccf.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

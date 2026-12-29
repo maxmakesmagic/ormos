@@ -70,7 +70,7 @@ Our mad scientist in this match is Pierre Dagen, a former Pro Tour runner-up (Pr
 
 Our daredevil is Ben Hull, piloting a—pun intended—White-Red Vehicles deck. He already avoided crashing and burning in a near-mirror in the first quarterfinals stage against Lee Shi Tian, but racing into a tower of lightning is a completely different story. Especially since there's a bit of a gap in experience between these two players.
 
-![](http://media.wizards.com/2016/events/ptkld/qf2_dagen_hull.jpg)  
+![](https://i.ormos.uk/e9/52/e952c5dff1dcea9994289ae8c8120784bd94c2029152b294e622f145789450d5.jpg)\
 *[Dynavolt Tower](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) manager Pierre Dagen faces off against Vehicular expert Ben Hull.*
 
 Hull bills himself as largely a Limited player. He plays less than he used to, due to school commitments, but qualified via a Regional Pro Tour Qualifier for this Pro Tour. He said that illness kept him from testing properly for this Pro Tour, so he chose White-Red Vehicles as a way to get aggressive in the format. This is his first Pro Tour.
@@ -95,7 +95,7 @@ But Hull had a garage full of Copters, deploying two more and a [Fleetwheel Crui
 
 Tower did manage to crash and burn the third [Smuggler's Copter](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter), but [Gideon, Ally of Zendikar](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) showed up to crash the party, and there wasn't enough mad scientist lightning left to toss his direction.
 
-![](http://media.wizards.com/2016/events/ptkld/qf1_hull.jpg)  
+![](https://i.ormos.uk/75/96/7596b9bc0c4e00b03533d5936723d891cb7898d566bc664ef803861405d263a8.jpg)\
 *Hull came out of the garage with both engines blazing.*
 
 In the second game, Dagen climbed into his mad scientist tower as soon as turn three, giving him far more time to charge up the diabolical device.
@@ -108,7 +108,7 @@ Eventually, [Gideon, Ally of Zendikar](https://web.archive.org/web/2016101600000
 
 In the third game, now with sideboard strategies engaged, Dagen looked less mad scientist and more resigned. His first hand wasn't good enough, and he looked for help in his six. There, he found three lands and a pair of burn spells plus a [Torrential Gearhulk](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk). It wasn't pretty, but it had to be enough or he was going home.
 
-![](http://media.wizards.com/2016/events/ptkld/qf2_dagen.jpg)  
+![](https://i.ormos.uk/5e/0b/5e0bf1c88616f699ae0d5f334421656446ec8bf8dfc2f510a1ebb80650155899.jpg)\
 *Dagen does the best he can do against a deck that attacks at a blistering rate.*
 
 But this game had a different tone. Hull took his pedal off the medal and brought in some answers. Yes, he still had the same pilots ready to crash in, but he also dispatched two [Thing in the Ice](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) with [Declaration in Stone](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone), and took out the [Dynavolt Tower](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) with a [Fragmentize](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fragmentize). Hull had deftly sided in creature removal against a deck that, typically, did not have many creatures. It was an impressive move from a player who had been impressive all weekend. And it might have been the move that gave him the advantage he needed.

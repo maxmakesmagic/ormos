@@ -74,7 +74,7 @@ I asked Cunningham if he'd managed to get any.
 
 Ichikawa kept his opening seven. Cunningham was frowning at his, but after a long think he chose to keep. 
 
-![](http://media.wizards.com/2014/events/ptm15/qf_cunningham_ichikawa.jpg)
+![](https://i.ormos.uk/24/65/24650dc84c1b255d5db7bb2137257f938448d464c3da490e15618214e7022583.jpg)
 
  *While Jackson Cunningham aimed to make his first Pro Tour a memorable one, Ichikawa was within striking distance of World *Magic* Cup captaincy with a win here.* 
 
@@ -84,7 +84,7 @@ Ichikawa opened with [Temple of Malice](https://web.archive.org/web/201408030000
 
 Cunningham untapped and went over his options. He chose to send both his creatures directly at Ichikawa, ignoring the threat of Xenagos. Ichikawa blocked the Voice with his token and let the Smiter through. They went to damage, Ichikawa falling to nine and Cunningham getting a spirit token. Cunningham paid 2 life for another [Temple Garden](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden) and brought out [Sunblade Elf](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblade+Elf) and [Ajani, Caller of the Pride](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride). The Planeswalker buffed the Smiter to a 5/5. 
 
-![](http://media.wizards.com/2014/events/ptm15/qf_cunningham.jpg)
+![](https://i.ormos.uk/9d/55/9d5574b1b153e82801cc940744ce0d965e9c354822d8402ebf847626c8488716.jpg)
 
 *Despite it being his first Pro Tour, Cunningham's nerves were solid all weekend, as was his play.* 
 

@@ -54,7 +54,7 @@ When [Gray Merchant of Asphodel](https://web.archive.org/web/20140821000000/http
 
 However, Zhong was facing assault from triple Gray Merchants and without a good way to remove those vanilla 2/4 bodies, he quickly scooped up his cards.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r15_wang.JPG)
+![](https://i.ormos.uk/55/f5/55f5f055325c2bca7a51f40c44514a5f1429c118b1d386c0ce287780518ab45a.jpg)
 
 *Wang Shoupeng narrow escapes death with the help of triple [Gray Merchant of Asphodel](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel).*
 
@@ -68,7 +68,7 @@ Zhong used the temporary stalemale to resolve [Blind Obedience](https://web.arch
 
 [Lightning Strike](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), in addition to an extort trigger, reduced Wang from 16 to 12 life. [Skullcrack](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack) lowered that to 8. Double [Warleader's Helix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix) eventually made that a big fat zero, equalizing the score for Zhong.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r15_jian.JPG)
+![](https://i.ormos.uk/d9/70/d970539f7d143e3f5df67dec548e2473b4633be940a6dd3d5158a9c8c6cbce15.jpg)
 
 **Wang Shoupeng 1 – Zhong Jian 1**
 

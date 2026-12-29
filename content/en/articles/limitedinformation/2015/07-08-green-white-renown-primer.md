@@ -73,7 +73,7 @@ We are going to take a look at the green-white color pair today. If you are choo
 
 Let's dive in.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Knight-of-the-Pilgrims-Road.jpg)
+![](https://i.ormos.uk/d9/aa/d9aa674494778241ab8f0aef3bde983c26fce35cd1be513f4a9510d871afa026.jpg)
 
 [Knight of the Pilgrim's Road](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Pilgrim%27s+Road) | Art by [David Gaillet](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David%20Gaillet%22%5d)
 

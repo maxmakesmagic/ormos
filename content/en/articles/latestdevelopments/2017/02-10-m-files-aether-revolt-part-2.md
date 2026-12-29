@@ -61,7 +61,7 @@ archive_source:
   sha256: 91ec6279693cd84ca8b1f83b53c268b584b657df83bb14c6677a127befd94de0
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/Mfiles2016.jpg)
+![](https://i.ormos.uk/f3/01/f3018baa62f83fc23b4e59a6effc51f0b187d6cbb4a479da437621d08afa8e79.jpg)
 
 It's time once again to return to the M-Files! Frequent readers of this column will know that Drake is our internal database used to track *Magic* cards already printed, early in design, and everything in between. One of the duties of our designers and developers is making occasional passes on the cards in Drake and leaving comments. Looking back on the file a year later provides insights on the design and development processes, as well as a few laughs. You'll find both here.
 
@@ -69,13 +69,13 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ## Click to reveal
 
-![](http://media.wizards.com/2017/images/daily/authorpic_benhayes.jpg)**BH**—Ben Hayes, lead developer for *Aether Revolt*
+![](https://i.ormos.uk/f9/17/f9175b9fde0455c82dd97a8f2b968a1fde3248c9f84da6717727682fccd992e0.jpg)**BH**—Ben Hayes, lead developer for *Aether Revolt*
 
 ![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg)**MAGO**—Mark Gottlieb, lead designer for *Aether Revolt*
 
 ![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL**—Del Laugel, editor
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF**—Ethan Fleischer, designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg)**EEF**—Ethan Fleischer, designer
 
 ![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**SPS**—That's-a me!
 
@@ -87,11 +87,11 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV**—Gavin Verhey, designer
 
-![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR**—Jules Robins, designer
+![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg)**JDR**—Jules Robins, designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS**—Yoni Skolnik, developer
+![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg)**YS**—Yoni Skolnik, developer
 
-![](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg)**AM**—Alli Medwin, digital editor
+![](https://i.ormos.uk/af/ad/afad134c39a8069844fd333432659cc60d7d6b9581524321fb4ae35e443bbc9e.jpg)**AM**—Alli Medwin, digital editor
 
   
  With that, on to the comments.

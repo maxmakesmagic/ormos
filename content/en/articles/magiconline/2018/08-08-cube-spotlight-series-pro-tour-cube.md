@@ -85,7 +85,7 @@ The creation of the *Pro Tour Cube* started with [a tweet](https://twitter.com/S
 
 Most cubes have a theme, but usually not one that so tightly restricts which of the nearly 20,000 cards in *Magic* will find a spot among its ranks. Like winning the Pro Tour itself, earning a slot in the *Pro Tour Cube* is a tall order. There are some cards ubiquitous in tournament *Magic* that have racked up many Pro Tour Top 8s but have always fell short of winning, and some that were lucky that *one* time. That aspect is just a taste of what makes this cube special, though it's an important one. The question I get asked most often when playing this cube, even by pros themselves, is, "When did *that* win a Pro Tour?" So, while the cube contains many familiar inclusions found in the *Magic Online* *Vintage Cube* and *Legacy Cube*, there are plenty of long-lost favorites, and a few cards you've maybe never played in *any* cube.
 
-![](https://media.wizards.com/2018/images/daily/cardart_M10_Baneslayer-Angel.jpg)
+![](https://i.ormos.uk/e5/52/e552494a2096b2d2fc8f361b6bbb3aab0ba4f5c17ca6123cec42b10fc3b361ea.jpg)
 
 [Baneslayer Angel](https://web.archive.org/web/20180808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) | Art by: [Greg Staples](https://web.archive.org/web/20180808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BGreg%5D+%5BStaples%5D)
 

@@ -70,7 +70,7 @@ If you are reading this then it means the 2014 class of the Pro Tour Hall of Fam
 
 Congratulations to five-time Pro Tour Top 8 competitor, World Champion, and Team Worlds Champion Makihito Mihara; four-time Pro Tour Top 8 competitor and Pro Tour Amsterdam Champion Paul Rietzl; and five-time Pro Tour Top 8 competitor and Pro Tour Yokohama champion Guillaume Wafo-Tapa.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/noig8werj23jAScr/akjsdhfy32_c.jpg)
+![](https://i.ormos.uk/74/44/74449dcdcef4fcd048b40120afe8b677eec2ecdb0e75b713d644e5c5bac184ad.jpg)
 
 Makihito Mihara
 
@@ -102,7 +102,7 @@ When given the opportunity to thank the people who have supported him along the 
 
 "First, I have to thank my wife, Ryo Mihara. She has been so supportive all these years, letting me spend my weekends on *Magic*. She's also my frequent playtesting partner, helping me get ready for events," said the World Champion. "I also want to thank all the players from Hajime Nakamura's informal Pro Tour 'Boot Camps.' We would meet at his house the weekend before every Pro Tour and spend the whole weekend preparing. There were usually nine or ten of us, anyone who was qualified, and usually included Yuuya Watanabe, Shouta Yasooka, and Kentarou Yamamoto.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/noig8werj23jAScr/akjsdhfy32_b.jpg)
+![](https://i.ormos.uk/95/dd/95dda71ad15d86ed29c8d945b81c223ee6c6a457c7ed4d8a1c833a48d49e8438.jpg)
 
 Paul Rietzl
 
@@ -134,7 +134,7 @@ When given the opportunity to offer thanks, Rietzl named his parents, who always
 
 "My girlfriend Kat, of course, who is so supportive and understanding when I have to be away,'" he continued. "But I also want to thank my two grandfathers. My grandpa Cameron has advanced degrees in mathematics and strategy and is a man of impeccable integrity and with an incredible sense of humor. And my Opa is a man with a lifelong love of games, especially cards. He taught me to live life with joy every day and that how you do something is more important than winning or losing. I hope I've made them proud."
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/noig8werj23jAScr/akjsdhfy32_a.jpg)
+![](https://i.ormos.uk/18/22/1822333cd52bd9d3b96df6b0518b758a7253fa7af77bef8e81ad8ed130395259.jpg)
 
 Guillaume Wafo-Tapa
 

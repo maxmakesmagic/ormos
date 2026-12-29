@@ -96,7 +96,7 @@ I pretend to browse, ogling the dolls strung up by their necks. Even her generic
 
 "Can I help you?" she asks, eyes as dark as midnight and the red paint from last night's parties still clinging to half of her face.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_vW2BgrG2eb.jpg)
+![](https://i.ormos.uk/e7/49/e74963e8c1a67283e4027dd100479c7c8fe5e4681920451f86a52d294fcbaa85.jpg)
 
 Art by: [Randy Vargas](https://web.archive.org/web/20190124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Randy%20Vargas%22%5D)
 
@@ -112,7 +112,7 @@ She snatches the doll and stick from me. "Nuh-uh. You've been coming in here eve
 
 I nod, but then notice someone else has come into the store and has taken her attention. The smoky-sweet stench of void matter overwhelms me and shadows twist and mutate like they have forgotten how to behave. I turn to see a netherbeast—an interesting collection of blue-black limbs stretching out from a torso with a gnarled backbone prominent in both the front and the back. There's no head to speak of, but I can tell it's staring at me.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_rGiYu6ohMI.jpg)
+![](https://i.ormos.uk/5e/d2/5ed242b84e47e1537aefa867e292ce3148887d451faaa258a39c1319e6b25139.jpg)
 
 Art by: [Simon Dominic](https://web.archive.org/web/20190124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Simon%20Dominic%22%5D)
 
@@ -148,7 +148,7 @@ Maybe she can't risk sending him away, but I've got nothing to lose. I pull a sh
 
 Quickly, I sketch a picture of the man. My drawing skills are crude, but I can feel the magic bleeding from the parchment, tying the illustration and person together with invisible threads. The image begins to dance upon the page, motions mirroring the ones the man is making. I tap on the glass, and he turns around. I press the drawing to the window. He must not know about blight parchment because he doesn't react to the drawing. It's weak magic, mostly used by children to torment their siblings and sometimes their parents when they've failed to get their way. Just a minute or two of agonizing, mind-searing pain before the effects dissipate completely. Child's play.
 
-![](https://media.wizards.com/2019/images/daily/hOZEUbuWmn.png)
+![](https://i.ormos.uk/68/54/6854b3c6df0996fc9c84c623231267cb474a223135b9db7519130c366f75d9ec.png)
 
 Art by: [Wesley Burt](https://web.archive.org/web/20190124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -182,7 +182,7 @@ My smile broadens. "Olrich and me, we're like family. There's no way he'll say n
 
 "I'll call in a favor. I'll get you an audience at Rix Maadi!" I shout after him. He stops. Turns. Olrich's biggest dream is to perform in our Guildhall, but getting an act on stage there is all but impossible if your fans don't number in the thousands. He launches himself into my arms so we're eye to eye. Now I have his attention. "It's been a couple centuries since I performed there, but I still know a lot of the troupe. I can get you center stage at the Festival Grounds! Imagine the sweltering heat. The smell of fresh sulfur in your lungs. Please. . ."
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_oWuRh2Yz5t.jpg)
+![](https://i.ormos.uk/28/32/28327d48d23e5a7534c87086be0f821bf1a7002c4aa844b01164181804a1f7f6.jpg)
 
 Art by: [Deruchenko Alexander](https://web.archive.org/web/20190124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Deruchenko%20Alexander%22%5D)
 
@@ -256,7 +256,7 @@ I help Zita carry her bags back to her shop. It should be safe now with Ragefest
 
 "I guess," I say, kicking gravel with my hooves. We continue on our way, but a vice parade catches us. Meticulously decorated floats maneuver through the street, carried by massive demons that put my own girth to shame. Jesters move about the spiked wrought-iron pain wheels and torture cages, carefree and oblivious to the promise of death from a single misstep.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_HB0Liv8FCr.jpg)
+![](https://i.ormos.uk/f1/81/f1815ba967f93c0ecbd579629d42c8b093cbf152ec84ab341e1f4e71beebd399.jpg)
 
 Art by: [Jonas de Ro](https://web.archive.org/web/20190124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20de%20Ro%22%5D)
 
@@ -288,7 +288,7 @@ I wince, "But. . .!" And like that, Zita is gone out of my life. This time compl
 
 Everyone knows Udzec can't be breached from the outside, but Olrich claims to know someone who works within. . .or at least she *used* to work within. From the looks of things, her fall from the dignity of Azorius had been a steep one. This close to the docks, her hovel is indistinguishable from the fish shacks surrounding it. Thick incense wafting from the cracks in the siding keeps the worst of the reek at bay.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_vQttYWOSTG.jpg)
+![](https://i.ormos.uk/cb/a0/cba0126ed0654776ca2bcd4a39d7f017b3490b1ae9c220d4ca54ed27a3bc59b1.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20190124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -334,7 +334,7 @@ Runes spin outside Udzec, an enormous pillar jutting up into the sky. We get the
 
 The line slows to a halt. Olrich and I look at each other, then open up the box and stare at the contents: half a bottle of whiskey, a child's romper with autumn leaves on the bib and matching swaddling blanket, and a wrought iron amulet inset with a large amber stone bearing swirls of black that move like nether shadows. Bloodfray magic. . .I've seen it enough times during the last night of Ragefest. The Master of Ceremonies scales a five-story torture cage and cracks open the stone, unleashing a fiery burst of bloodfray magic on the crowd below, causing instant riots and mayhem. Always a crowd pleaser. At least for those who survive.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_A0zOlfUFZI.jpg)
+![](https://i.ormos.uk/64/e2/64e2c243b913349f33f1fccc3a705a031e55ef852154e0f475f6e927af98f427.jpg)
 
 Art by: [Johann Bodin](https://web.archive.org/web/20190124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johann%20Bodin%22%5D)
 
@@ -394,7 +394,7 @@ I breathe a heavy sigh of relief. "I'm glad to hear that. You hear the horror st
 
 Zita smiles, but her eyes remain distant. "Not at Udzec for sure. I'll serve my time in peace, taking it day by day so the future won't start to feel like an illusion."
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_vW2BgrG2eb_B.jpg)
+![](https://i.ormos.uk/4b/0a/4b0a16de3278c26cf2ccf9952d7df3cd4ae7dd2bad4c123ee1bba12395b2ac8f.jpg)
 
 Art by: [Randy Vargas](https://web.archive.org/web/20190124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Randy%20Vargas%22%5D)
 
@@ -446,7 +446,7 @@ Now, it's merely a frame of iron scaffolding jutting all the way up to the cloud
 
 The quartz block hits the ground with a thud. I take to it with my pickax, breaking off chunks. I'm fast and accurate, now. The first couple days, the soldiers whipped me for breaking stone into irregular shapes and for taking too long. Here, away from the constant scrutiny of nullmages, it's easier to use magic without getting caught, and there are plenty of shaman in our group that can heal broken skin. I've listened to their stories. Petty crimes, mistaken identity, and, in most cases, pre-crimes based on the whims of precognition mages locked up in their white stone towers.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_UWjQztibXq.jpg)
+![](https://i.ormos.uk/ae/a1/aea1a8925eabf7eb6cc39584470e9f7b5ab6391b536c52d0fe71a3e160d9d047.jpg)
 
 Art by: [Even Amundsen](https://web.archive.org/web/20190124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Even%20Amundsen%22%5D)
 

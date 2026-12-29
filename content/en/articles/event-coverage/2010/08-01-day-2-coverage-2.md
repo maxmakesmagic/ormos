@@ -688,7 +688,7 @@ Both kept, and Ross had no turn one play except to [Lightning Bolt](https://web.
 
 Right on cue, Durward had the turn two [Survival of the Fittest](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest), the card that makes his Blue-Green Madness deck far scarier in the early turns.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/tom%20ross%20round%2011.jpg"></div>&#10;&#10;			<div><i>Tom Ross</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/97/64/9764008d8023f0c18582e8cc7e78dd8e136d5ce47df94ac65bae257faf5e4c1e.jpg"></div>&#10;&#10;			<div><i>Tom Ross</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Ross kept increasing his clock with a [Knight of the Reliquary](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary), but had to watch as Durward's Survival engine came online. Ross attempted to get Durward in burn range, but two [Rootwalla](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla)s and a [Vengevine](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) jumped onto the battlefield at instant speed. Ross used a Bolt to keep his Knight alive after a double block. But with [Vengevine](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)s ready to go, even Ross' nearly empty board loomed.
 
@@ -774,7 +774,7 @@ Caleb Durward – 2 Tom Ross – 0
 
   
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/emanuel%20palmeri.jpg)
+![](https://i.ormos.uk/9c/25/9c25a54fe37c2c0f9a42b34bad6c2b7473887f469dd49faee7d8b07fc8784219.jpg)
 
 **Emanuel Palmeri**: We really haven't had all that many hard calls. Not more than in Standard.
 
@@ -888,7 +888,7 @@ Kassis' only play on turn two was a strong one, as he played the creature-slayin
 
 Yam paid for his Lackey and found a [Wasteland](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) to potentially stave off the Tabernacle, but had no attack into the [Mishra's Factory](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Factory).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/eli%20kassis%20round%2013.jpg"></div>&#10;&#10;			<div><i>Eli Kassis</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/66/2e/662ef87c44b570477223f9964b6de6bb7198bb6f675c35311f3b73f02e4ddf47.jpg"></div>&#10;&#10;			<div><i>Eli Kassis</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Kassis played [Tolaria West](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria+West) and then sacrificed to it [Glacial Chasm](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Chasm) before Loaming it back and passed the turn with no open mana. This opened to door for Yam's fourth [Wasteland](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) of the match, again on Kassis' only green source again, followed by an Aether vial. The Chasm, however, kept his Lackey from doing any work.
 

@@ -80,7 +80,7 @@ render_recovery:
 ---
 The World *Magic* Cup. It may very well be the most thrilling event to watch and be a part of each year. Fewer things compare to the comradery of countrymen when they work together in order to bring those four trophies back home with them.
 
-![](http://media.wizards.com/images/magic/daily/op/wmcq_op20140820.jpg)
+![](https://i.ormos.uk/a8/d3/a8d3d4f7335415fc6df049dc52e611345ab63a6aaf110f6fbbb2c193e255f79f.jpg)
 
 At the conclusion of [Pro Tour *Magic 2015*](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events) earlier this month, the national champions for this year's World *Magic* Cup were locked. These players are the top pro point earners of their countries, and they will have the honor of leading their teams this December.
 
@@ -98,7 +98,7 @@ The event featured a wide variety of top players who were battling for their slo
 
 In the end, it was Californian Isaac Sears who earned his slot on the World *Magic* Cup at the end of the day.
 
-![](http://media.wizards.com/images/magic/daily/op/isaacsears_player_winner_op20140820.jpg)
+![](https://i.ormos.uk/10/21/1021aa481710be540ea256d7e4ab23fab138d5b0e701623f6983655f92b6416b.jpg)
 
 The deck he used to earn his invitation?
 
@@ -179,7 +179,7 @@ Platinum Pro Martin Jůza made his way to 2nd place at the Czech Republic WMCQ, 
 
 Hall of Famer and official coverage reporter Olle Råde won Sweden's WMCQ last weekend. This is not only the second year in a row that Råde has won a WMCQ, but it is also the second time that he will be joining National Champion Joel Larsson on Sweden's World *Magic* Cup team. Another key player found in Sweden's WMCQ Top 8 is 2013 World *Magic* Cup competitor Kenny Oberg, who met his end in the quarterfinals in his attempt to return to the World *Magic* Cup.
 
-![](http://media.wizards.com/images/magic/daily/op/ollerade_player_op20140820.jpg)
+![](https://i.ormos.uk/9c/a4/9ca49089c19945373750122cb7cdff62cfd0202a4b248869f8faa1937b6411db.jpg)
 
 In addition to Råde , after our first round of WMCQs, the following 2013 World *Magic* Cup competitors will be returning this December to Nice, France, for a shot at representing their country once again:
 

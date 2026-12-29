@@ -105,13 +105,13 @@ It's a cat. And a dog. And they're best friends. BEST FRIENDS. I don't know if t
 
 # COLLECTOR BOOSTERS
 
-![Collector Booster Box](https://media.wizards.com/2020/images/daily/en_bHpI86yfnu.png)
+![Collector Booster Box](https://i.ormos.uk/ca/07/ca07391d6ccf66742cb14e5553661457053604ae2878e4853c099121be32ab27.png)
 
 Collector Boosters are jam-packed with special goodies. Since this article is about going in-depth, let's get real granular. I even have an image. I don't know how to make these images, but it turns out if you just type "make this an image" the person who converts documents into web pages will get an image made *for* you.
 
 **Collector Booster Contents**
 
-![Collector Booster Contents](https://media.wizards.com/2020/images/daily/M21-Collector-Booster.jpg)
+![Collector Booster Contents](https://i.ormos.uk/c8/4c/c84ce30d187e6322692d83d0bd9f2debab9b4d843eaae309a616218d667cd865.jpg)
 
 Each Collector Booster comes with 4–5 rares or mythic rares, 7–9 special-treatment cards, and 11 foils! These packs are perfect for players looking for the most exciting pulls possible.
 
@@ -125,11 +125,11 @@ You can [read more about Collector Boosters and where to find alternate versions
 
 Introducing Welcome Boosters!
 
-![Welcome Booster](https://media.wizards.com/2020/images/daily/en_paE4IvznCL.png)
+![Welcome Booster](https://i.ormos.uk/01/25/0125a21b6feea494bb00e4dc47dcfcc621ae3cc5df956bd48115b0244a1fd2c0.png)
 
 These boosters fill the slot previously occupied by Welcome Decks. Each M21 Welcome Booster is exactly the same and contains a little slice of what makes *Magic* awesome. They have legendaries, planeswalkers, showcase cards, and more. They also have double-sided helper cards that contain tips on how to get started, find stores, and learn a lot more about the game.
 
-![Niv-Mizzet, Parun. Meet Teferi beacon card.](https://media.wizards.com/2020/images/daily/en_ZrxqySEymn.png)
+![Niv-Mizzet, Parun. Meet Teferi beacon card.](https://i.ormos.uk/d1/b7/d1b78815817a34e15e1adf9329742195041f98672637111a3c9ab36c5c84b151.png)
 
 Welcome Boosters will be available to new players for free at WPN stores everywhere, while supplies last.
 
@@ -145,7 +145,7 @@ Let's meet Basri Ket.
 
 Basri joins Teferi, Liliana, Chandra, and Garruk as one of the five faces of the *Core Set 2021* Planeswalker Decks. These decks are perfect for anyone getting into *Magic* (and the perfect follow-up to Welcome Boosters in terms of article flow). Let's take a quick look at what each deck does:
 
-![M21 Planewalker Decks](https://media.wizards.com/2020/images/daily/en_6Tdv3rKV0b.png)
+![M21 Planewalker Decks](https://i.ormos.uk/67/0f/670f0738d60336ca9f6f10dce832ba672f8391e53649df1cc31f187687cb47a5.png)
 
 **Basri, Devoted Paladin**
 
@@ -175,11 +175,11 @@ Each of these decks are simple to play, and fun to master. We have one more way 
 
 # *MAGIC: THE GATHERING ARENA* STARTER KIT
 
-![Starter Kit](https://media.wizards.com/2020/images/daily/en_jc7wBEvSlD.png)
+![Starter Kit](https://i.ormos.uk/a0/7f/a07f6257a92e4943bb05d68ac63c6c21e1dc688ff990492f6286c7d066504670.png)
 
 Introducing the *Magic: The Gathering Arena* Starter Kit. If it looks familiar, that's because it's a follow-up to the Spellslinger Starter Kit. The contents are pretty similar, too.
 
-![Two Face Cards](https://media.wizards.com/2020/images/daily/en_h2Oisfs8Ep.png)
+![Two Face Cards](https://i.ormos.uk/2b/67/2b671a2334f9ee4f7f339b621ff2ec8781347dbc299580993661ec22d8c7c1c9.png)
 
 The Spellslinger Kits were designed to teach the game with inserts, but we've learned that sending brand-new players to the *MTG Arena* tutorial is a much better experience for them, and this product leans into that fact.
 
@@ -193,7 +193,7 @@ Inside, you'll find two fun, beginner-friendly decks. You also get a 16-page ref
 
 No set is complete without a Prerelease pack! *Core Set 2021*'s pack is pretty much what you're used to—6 boosters; 1 foil date-stamped card; and an insert. This insert has a timeline of Teferi's life, from his childhood at the Academy to the War of the Spark.
 
-![Prerelease Pack](https://media.wizards.com/2020/images/daily/en_46JQ8S8fUl.png)
+![Prerelease Pack](https://i.ormos.uk/e2/f3/e2f3bc1873b82c28d930bcbcd3587be00fa9e21f054e59f4af79806a01f7c90d.png)
 
 How do you get a Prerelease pack? Sign up for a prerelease at your local game store! It's a great way to get hyped for a new set and test out the physical cards as soon as possible. Don't know where your closest WPN store is? Check out our [store locator here](https://web.archive.org/web/20200605000000/https://locator.wizards.com/).
 
@@ -203,7 +203,7 @@ How do you get a Prerelease pack? Sign up for a prerelease at your local game st
 
 # BUNDLE
 
-![Bundle](https://media.wizards.com/2020/images/daily/en_3Mpf2LAGde.png)
+![Bundle](https://i.ormos.uk/64/5a/645af1f97e6011fb46208ac0cd0783ffe2f1ed89cbe72a8a34cb20b6e1d5956d.png)
 
 Just one product left: the bundle! Before bundles were invented, people could only carry two things at once. Wanted to carry three things? Get a third arm, buddy. With WotC's patented Bundle™ Technology™, you'll be able to carry way more than two things. Specifically, each bundle contains:
 

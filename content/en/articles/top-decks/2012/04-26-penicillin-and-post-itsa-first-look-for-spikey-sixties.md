@@ -82,7 +82,7 @@ render_recovery:
 ---
 I was all set to write the 999th edition of "[Delver of Secrets](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) is quite a good card in the Standard format," highlighting some of the newest innovations in flipping up [Insectile Aberration](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration) on the second turn, but then I realized this weekend is the *Avacyn Restored* Prerelease (which you should totally go to), reducing our PTQ count to "precious few."
 
-![](http://media.wizards.com/images/magic/daily/td/td192_spear.jpg)
+![](https://i.ormos.uk/72/dc/72dcee5d714d409fbaf30d9336a68fb60d90e8f9dad7a6ad4da0e1c99a82f6c8.jpg)
 
 *[Avacyn Restored Prerelease](https://web.archive.org/web/20120426000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) Promo Card*
 
@@ -118,7 +118,7 @@ Per [last week's preview article](/en/articles/top-decks/2012/04-19-end-of-the-l
 
 My favorite art in the set; that is all :)
 
-![](http://media.wizards.com/images/magic/daily/td/td192_com.jpg)
+![](https://i.ormos.uk/88/a6/88a62608dbaac71bef603acbbc0a5e79d3eaa3f0419a084034f3e3f0fc02bf7b.jpg)
 
 Commander's Authority | Art by [Johannes Voss](https://web.archive.org/web/20120426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Johannes+Voss%22%5D)
 
@@ -146,7 +146,7 @@ Yeah. Me too!
 
 This card (and the next one, Lone Revenant) would be played in a kind of deck we don't know about yet. Right now, most of the decks we recognize have lots of creatures in play... Fettergeist is obviously not going to get along in that camp. However, as a loner?
 
-![](http://media.wizards.com/images/magic/daily/td/td192_fet.jpg)
+![](https://i.ormos.uk/22/03/22037a289984285e7525be2273654ef17cc0d7958e78d31e5f0123772c605d72.jpg)
 
 Fettergeist | Art by [Izzy](https://web.archive.org/web/20120426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Izzy%22%5D)
 
@@ -296,7 +296,7 @@ Other
 
 If we are setting the bar for spice/sauce/set-naming with the quality of audaciously priced Angels, my preference is for Gisela over namesake Avacyn herself by a country mile. Gisela costs one fewer in a spot where a single mana can feel like 4–7, and I feel like she actually dies more while in play. Sure, no one is going to [Doom Blade](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) Avacyn... but she costs eight! Gisela is almost equally difficult to burn down while being essentially equally vulnerable to [Oblivion Ring](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) and what is really common creature control these days: the allegedly non-lethal [Vapor Snag](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag).
 
-![](http://media.wizards.com/images/magic/daily/td/td192_gis.jpg)
+![](https://i.ormos.uk/53/12/531295efc4f8dbcdf5e315b08353bc6b9a789bb2d3d4ac86f17ebed7ba97e0e2.jpg)
 
 Gisela, Blade of Goldnight | Art by [Jason Chan](https://web.archive.org/web/20120426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D)
 
@@ -314,7 +314,7 @@ Griselbrand is an eight that gets a Spike's inner Johnny infiltrating while Avac
 
 I am not usually one for flavor (Raphael Levy, a native French speaker, once asked me what "swath" in the flavor text of Kaervek the Merciless meant culturally/contextually and was horrified to learn I had never read the flavor text) but Sigarda makes even me wonder about the Easter Egg quotient on these cards. In Robert Jordan's storied storybook universe the mark of the heron goes only to consensus blade masters... and can you really think of a better bird to carry your [Sword of X and Y](https://web.archive.org/web/20120426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;name=+%5bSword%5d+%5bof%5d+%5band%5d) over the top of the battlefield and to victory? No one is shooting Sigarda down in response, no sir.
 
-![](http://media.wizards.com/images/magic/daily/td/td192_sig.jpg)
+![](https://i.ormos.uk/d3/14/d3147eaa52bc78b2dd791e2b215512bd59c5491169bce5a6a3ba4ff01212f863.jpg)
 
 Sigarda, Host of Herons | Art by [Chris Rahn](https://web.archive.org/web/20120426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Chris+Rahn%22%5D)
 

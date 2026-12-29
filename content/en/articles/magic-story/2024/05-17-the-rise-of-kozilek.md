@@ -122,7 +122,7 @@ The tricksters made sounds of disgust.
 
 "Our plan is to kill him if we can, and drive him off if we can't," said Kiora. "Fortunately for us, their plan and ours are compatible...to a point. We're going to hit Ulamog hard with everything we've got, and if that means we take advantage of their diversion, all the better. Tola, Inash, Runari—you stay here. Help the other world-walkers with their hedron trap, and pitch in on killing Ulamog if they come to their senses. If not...do what you have to do."
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Kiora-close.jpg)
+![](https://i.ormos.uk/51/b6/51b6c65356ac3a49c003094b0ac64d3a120e1d2799fe1a223c3f04342dabb447.jpg)
 
 [Kiora, Master of the Depths](https://web.archive.org/web/20240517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+Master+of+the+Depths) | Art by [Jason Chan](https://web.archive.org/web/20240517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -184,7 +184,7 @@ Yesha balked.
 
 Then he was there with them, a vast and churning darkness that blotted out what little sun filtered down to them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Lorthos-the-Tidemaker.jpg)
+![](https://i.ormos.uk/8c/bb/8cbbfb35f956db2dc9294be79ec7b6e79e340acd76824accb1571b95091f3136.jpg)
 
 [Lorthos, the Tidemaker](https://web.archive.org/web/20240517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorthos%2C+the+Tidemaker) | Art by [Kekai Kotaki](https://web.archive.org/web/20240517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kekai+Kotaki%22%5d)
 
@@ -228,7 +228,7 @@ The water grew shallower as they approached, and soon each of Lorthos's pushes l
 
 The other Planeswalkers' plan was working. Ula stood within a ring of hedrons, which glowed brightly with binding, blinding light. His arms and tentacles thrashed, batting at his assailants and his prison, but he seemed to be trapped.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_0rAfFxM1Qk.jpg)
+![](https://i.ormos.uk/67/64/6764d1fa9909889c8cf5018d2f1a8e17b00133ad7207ade580b1f2e695b3480c.jpg)
 
 Art by [Craig J Spearing](https://web.archive.org/web/20240517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 
@@ -252,7 +252,7 @@ Ula did not turn toward her, but away, to lumber along the sea wall, toward the 
 
 The water began to churn, turning choppy and violent. At first she thought it might be her own fury, channeled unconsciously through the bident. But no—no, this was something else. Something else was happening and she didn't know what it was and then she saw it and *oh gods and monsters—*
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_eOaPvhAUEI.jpg)
+![](https://i.ormos.uk/c7/57/c7574c2a46025164fc28825c9cb2e66f2672b5109de3cac354bbdbd63da106dc.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20240517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -306,7 +306,7 @@ Cosi blotted out the sun. No—not Cosi. *Kozilek*, massive and impossible, a tw
 
 She hit the water, and blackness claimed her.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_g7jaab0wd0.jpg)
+![](https://i.ormos.uk/f2/cf/f2cf234ee9c34e72dc9cf0ed67f5d9c82a4694599561f1b8502b38a2c37e6a38.jpg)
 
 Art by [Zack Stella](https://web.archive.org/web/20240517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 

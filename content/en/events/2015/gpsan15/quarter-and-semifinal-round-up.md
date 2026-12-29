@@ -58,7 +58,7 @@ render_recovery: []
 
 Sanchez was already on the back-foot for having received a Game-Loss during Deckbuilding. Things didn't improve as Lopez used [Joraga Invocation](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Invocation) to clear Sanchez's battlefield. Sanchez tried to recover but lost to a [Titanic Growth](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) for lethal damage.
 
-![](http://media.wizards.com/2015/events/gpsan15/GPSantaigo15_QF_Sanchez_v_Lopez.jpg)  
+![](https://i.ormos.uk/85/33/85334e9f33632943fa34313fbe85e83e4760317167fbf5081a964a97286c0fc7.jpg)\
  Sanchez, already on the back foot, loses his only game in the semifinals.
 
 Lopez (1-0) moves to the Semi-Finals.
@@ -67,7 +67,7 @@ Lopez (1-0) moves to the Semi-Finals.
 
 Game 1 was a lengthy affair, with both players building up a large army. Despite a one-sided [Eyeblight Massacre](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeblight+Massacre) by Truyol, Quiroga managed to rebuild and survive to Cast [Joraga Invocation](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Invocation), allowing him to decimate Truyol's team for the win. Game 2 Truyol turned the tide with a [Priest of the Blood Rite](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+the+Blood+Rite) and constant removal for Quiroga's monsters. Game 3 Quiroga once again found his [Joraga Invocation](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Invocation) and crushed his opponent.
 
-![](http://media.wizards.com/2015/events/gpsan15/GPSantiago15_QF_Esteban_v_Quiroga-Estaban.jpg)  
+![](https://i.ormos.uk/1b/5c/1b5c7f9bc92ca33985abb09feeb2720852e3678b289241587e7e56395b90268a.jpg)\
 *Quiroga's monsters monstered Truyol out of the Top 8.*
 
 Quiroga (2-1) moves to the semi-finals.
@@ -76,7 +76,7 @@ Quiroga (2-1) moves to the semi-finals.
 
 Guerra ran over Claudio in two quick games with is RW aggro deck. In the first Guerra used multiple [Cleric of the Forward Order](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleric+of+the+Forward+Order) and [Boggart Brute](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Brute)s to make Ochoa's defence useless. In the second an early [Thopter Spy Network](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Spy+Network) from Barrientos Ochoa was destroyed by [Enlightened Ascetic](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Ascetic) and shortly after Guerra took Ochoa down with a [Kytheon's Irregulars](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%27s+Irregulars).
 
-![](http://media.wizards.com/2015/events/gpsan15/GPSantiago15_QF_Barrientos_v_Guerra-Guerra.jpg)  
+![](https://i.ormos.uk/2e/0c/2e0cc775b72178f0df6802acd94da522cfc04414596929670ffbb7e3ce44c0eb.jpg)\
 *Guerra stayed cool under pressure throughout his match.*
 
 Guerra (2-0) moves to the semi-finals.
@@ -85,7 +85,7 @@ Guerra (2-0) moves to the semi-finals.
 
 Game 1, Flores had a very fast start with two drops, but soon after ran out of gas. Saito turned the game around with a [Soulblade Djinn](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulblade+Djinn) and killed him in the air over the next few turns. Game 2, Flores had a slower start, but Saito was stuck on two lands for two turns. However, Flores once again couldn't find creatures to cast and Saito started to come back. Finally, Flores found and cast [Gaea's Revenge](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge) and managed to drop Saito to nine. Saito eventually found enough creatures to trade for the giant Elemental. Shortly after Saito cast [Soulblade Djinn](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulblade+Djinn) again and proceeded to win the match.
 
-![](http://media.wizards.com/2015/events/gpsan15/GPSantiago15_QF_FloresvSaito-Flores.jpg)  
+![](https://i.ormos.uk/b1/62/b16295044e4a77355f85c7f278583250d447d9c9fd28caf64890280d550244a5.jpg)\
 *Flores showed no signs of being worried playing Saito*
 
 Saito (2-0) moves to the semi-finals.
@@ -96,7 +96,7 @@ Saito (2-0) moves to the semi-finals.
 
 The RG mirror match featured two players with near identical decks. Game 1 both started with [Mage-Ring Bully](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage-Ring+Bully), but Lopez opened up an advantage with a [Somberwald Alpha](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somberwald+Alpha). When Lopez found his [Rhox Maulers](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Maulers) a turn before Quiroga, Game 1 was all over. Game 2 both players mulliganed to four. Lopez struggled on four lands while Quiroga hit five and started dropping his [Rhox Maulers](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Maulers) and [Seismic Elemental](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Elemental) to close out the match. Game 3 Lopez hit a blistering start of [Goblin Glory Chaser](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Glory+Chaser) into [Subterranean Scout](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Subterranean+Scout) into [Dragon Fodder](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder). Quiroga appeared to stabilise with an early Jogara's Invocation, but Lopez re-built, stabilised, then hit with a lethal Jogara's Invocation of his own.
 
-![](http://media.wizards.com/2015/events/gpsan15/GPSantiago15_SF_Quiroga_v_Lopez---Quiroga.jpg)  
+![](https://i.ormos.uk/03/e5/03e59c8597e2a8662ec336650ce3e8ab487c5e0205d90f51d8aeb8b8546f2350.jpg)\
 *Lopez beat Quiroga in three tights games to reach the Finals.*
 
 Lopez (2-1) moves to the finals.
@@ -105,7 +105,7 @@ Lopez (2-1) moves to the finals.
 
 Game 1 Saito mulliganed to five cards, then was run over by perfect curve of [Cleric of the Forward Order](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleric+of+the+Forward+Order), [Knight of the Pilgrim's Road](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Pilgrim%27s+Road) and [Kytheon's Irregulars](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%27s+Irregulars). The next game Saito hit an Turn 3 [Angel's Tomb](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel%27s+Tomb) and proceeded to race the R/W Aggro deck. The game eventually turned on Saito using a [Gilt-Leaf Winnower](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilt-Leaf+Winnower) to kill Guerra's [Consul's Lieutenant](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consul%27s+Lieutenant) in order to win the damage race. Guerra hit a fast start in Game 3, but a double [Reave Soul](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reave+Soul) from Saito slowed him enough for Saito to stablise. A [Skaab Goliath](https://web.archive.org/web/20150831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skaab+Goliath) from Saito turned the game around and eventually Guerra fell to Saito's army.
 
-![](http://media.wizards.com/2015/events/gpsan15/GPSantiago15_SF_Guerra_V_Saito-Saito.jpg)  
+![](https://i.ormos.uk/52/ab/52ab4b37e2b54b0aba02903b4a36336abfb1c900dd509566780e0f08eca60221.jpg)\
  Saito manages to slow Guerra's aggro deck down enough to take the semifinal match.
 
 Saito (2-1) moves to the finals.

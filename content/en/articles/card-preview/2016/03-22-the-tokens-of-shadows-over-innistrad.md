@@ -84,7 +84,7 @@ But, of course, Jace's search for answers wouldn't be complete without Clue toke
 
 ![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_hFK9CuGyR3.png)![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_on2A5IZpXh.png)
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_vSUpQ1zjGM.jpg)
+![](https://i.ormos.uk/d1/6d/d16dac327219f7c9000bd553f267b124a7b65d3cfa9d62d8034b8f960889accd.jpg)
 
 Clue Token | Art by [Franz Vohwinkel](https://web.archive.org/web/20160322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Franz+Vohwinkel%22%5d)
 

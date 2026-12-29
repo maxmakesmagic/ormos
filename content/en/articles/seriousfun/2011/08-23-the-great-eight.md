@@ -88,7 +88,7 @@ I guess that's good news for you: next week starts three full weeks of *Innistra
 
 This week we'll be finishing off Feedback Week, answering a question that deserved a much bigger answer:
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf156_twitter.jpg)
+> ![](https://i.ormos.uk/7d/9f/7d9ffc8c70b5b377cd2dbe05502f263d8318fe699ba1331013eb6a600839df63.jpg)
 > 
 > [kaokun](http://twitter.com/#!/kaokun/status/101016810563977216) What's your top 8 funnest (sic) cards in all of **Magic**?
 
@@ -100,11 +100,11 @@ While I tried to grab a broad selection of the most awesome cards (including run
 
 What's important is that you know what excites you, and that you go after the opportunities to experience that. These are the experiences and opportunities many of us like to see; may you always see yours!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_card01a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf156_card01b.jpg)
+![](https://i.ormos.uk/51/2c/512cdc214be9f4cee372b68e58b80db8017dd99e716d6dbe8cf0c05965677ce1.jpg)![](https://i.ormos.uk/04/42/0442818055eaba19b3318acd5cbe2d1973eaffe6745ef2f6590ddba565dd23e7.jpg)
 
 [Rite of Replication](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) is a phenomenal card. It's not quite as versatile as [Clone](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) (as [Clone](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) doesn't actually target anything, and is thus harder to stop) and is a bit trickier to cast (requiring two blue mana rather than just one). So what makes this card so much fun?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_riteKicker.jpg)  
+![](https://i.ormos.uk/6e/1c/6e1c3270746532591a9a64b4bd7f153aba8386019ad57fa9fdbe145bd1d46298.jpg)
 
 *That* little bit of kicker goes a long, *long* way! I'm [not](http://twitter.com/#!/kellydigges/status/103965428245741568)[alone](http://twitter.com/#!/juzamjedi/status/103983133799628800) with this thought either. The only thing better than one copy of something is five, and when it's five copies of any creature, very wild things happen. Here is an abridged list of creatures I've seen copied with a kicked [Rite of Replication](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication):
 
@@ -123,7 +123,7 @@ You can get trickier by throwing the kicked version with any of the following ca
 
 Whether replicating with the rite is good or bad for you at the time, there's never a moment when it isn't a total blast. I could list many more cards, but I'm sure you'll find your favorite spot to put it.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_card02a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf156_card02b.jpg)
+![](https://i.ormos.uk/3a/3c/3a3c739a063997fe4b7f0e8c72316882e5cb409a58b88e0013d3eed91eaf2ad7.jpg)![](https://i.ormos.uk/04/5e/045e375644a9bbdf6711013487da9dae361c20f15deb386ad1ce00c135b45bb2.jpg)
 
 Many of us dream of dumping stuff onto the battlefield. [Elvish Piper](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper) and [Quicksilver Amulet](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Amulet) provide great ways to get a creature down in a hurry. [Show and Tell](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) sees play in the power-laden Legacy format. [Wild Evocation](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Evocation) is [similar](https://twitter.com/#!/zard/status/103971118154661889) to the Gate, but isn't random as it's from everyone's hands.
 
@@ -190,7 +190,7 @@ The real action is the bevy of entertaining options to load up for play. From [P
 
 Adding more copy effects, such [Clone](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) or [Phantasmal Image](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image), can let you take advantage of the awesome things other players might flop onto the battlefield. Feel free to changing things up as you'd like to see it!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_card03a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf156_card03b.jpg)
+![](https://i.ormos.uk/ad/9b/ad9b7207f61bb0c25c89775a0eeee1cd27ae9606565b82a5f1b242c6fe8bbefd.jpg)![](https://i.ormos.uk/03/a8/03a890b84094e9e96de9a74f83a46a00ad373835743e9f4ee7af68d38bc10b5f.jpg)
 
 [Howling Mine](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) (and its newer brother Front of Mythos) is a classic "fun in **Magic**" card. Games get going when cards get drawn. While something like [Gate to the Æther](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+%C3%86ther) just dumps things into play, not every card in **Magic** is a permanent for good reason. Things are more fun when there's a little variety.
 
@@ -260,7 +260,7 @@ While giving out a table full of extra cards just for the sake of it is often en
 
 It's still a madness and [Zombie Infestation](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation) deck at its core, but it takes things to a new level with [Howling Mine](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) and [Font of Mythos](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Font+of+Mythos). Drawing more cards feeds the discard engine, playing up a painless way to restock alongside [Graveborn Muse](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse). [Cemetery Reaper](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Reaper) not only gives us another way to make Zombies, but pumps up our shambling army while it's at it.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_card04a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf156_card04b.jpg)
+![](https://i.ormos.uk/c0/ae/c0ae92b39b7e75752369cf77faac19c88ab7a7b5d90651f8005a9632e78b4f61.jpg)![](https://i.ormos.uk/5a/a3/5aa3582fd6a0311a5d25547035de2ff2ce18e9559944b3d443f65a005a40faf0.jpg)
 
 [Collective Voyage](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Voyage) is a relative newcomer to cards in **Magic**, but it came with the pedigree of being part of the ***Magic: The Gathering** Commander* release. [I shared some thoughts around the Voyage](/en/articles/seriousfun/2011/06-07-we-need-mana-charged-power-now) when I previewed [Mana-Charged Dragon](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana-Charged+Dragon), and those thoughts still stand; [Collective Voyage](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Voyage) is a pretty stellar card.
 
@@ -270,7 +270,7 @@ Getting tricky with [Collective Voyage](https://web.archive.org/web/201108230000
 
 And if anyone points out the "problem" of your lands coming in untapped, remember that other players get to untap their lands on their turn. The Amulet makes things "more fair" if anything!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_card05a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf156_card05b.jpg)
+![](https://i.ormos.uk/9c/5e/9c5e4882ac6b3bb58fe2f22a6bc553705f968b336b715f2348300a9cf8e9dcdb.jpg)![](https://i.ormos.uk/b0/2f/b02f5745d1611879e01a42503d702c7f0647c430575d4c409e9d38bbc8b485f9.jpg)
 
 Did you think I could get through a list of fun card without including something amazing for Commander? While every card has its chances to shine, our surreal Hippo-maker features a special spot in the world of legendary commanders: [Group Hug](http://www.quietspeculation.com/2011/05/commander-deck-tech-phelddagrif/).
 
@@ -282,7 +282,7 @@ Also, there's no other place where you can talk about spreading goodwill through
 
 Getting tricky with [Phelddagrif](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phelddagrif) is pretty straightforward. Cards like [Mind's Eye](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Eye) and [Rhystic Study](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhystic+Study) let you play off of the extra cards drawn and spells cast. [Soul Warden](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden), [Soul's Attendant](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Attendant), and [Essence Warden](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden) let you stock up on life as you pass around Hippo tokens (though [Suture Priest](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suture+Priest) does the same thing while whittling away opponent's life totals). Anything that lets you cash in on others cashing in should work!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_card06a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf156_card06b.jpg)
+![](https://i.ormos.uk/eb/e7/ebe7b4384104d8bfa50bad3053ba5ce749ffb1cfc16e3102ffb15d7d49cd1558.jpg)![](https://i.ormos.uk/b2/2a/b22a987c1cee86a73c864872ab73b762cbe3f15e38d5f99376bbcc325a72a9e6.jpg)
 
 What's an old-school-made-new spell like [Polymorph](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph) doing here? *Everything*. [Polymorph](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph) lies on an extraordinary line between absolutely random and cleverly powerful. Stick it into a random deck with blue, and you can convert a creature that's blocking (or otherwise about to die) into something new. Tricks that make [Gate to the Æther](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+%C3%86ther) run smooth also work for [Polymorph](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph), but you can go much further: just playing token-producers with a sprinkling of fatties lets you find one on command.
 
@@ -290,7 +290,7 @@ What's an old-school-made-new spell like [Polymorph](https://web.archive.org/web
 
 [Polymorph](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph) isn't about being the biggest or splashiest fun card, but it finds plenty of powerful and wacky ways to be loved by everyone.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_card07a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf156_card07b.jpg)
+![](https://i.ormos.uk/78/7a/787a4a063a35fe4556d22fcb3d4462d5de1f3163e40c48f79808a73c6c0a9ac8.jpg)![](https://i.ormos.uk/d1/71/d1714af9d5222e6d27b37df1dde57943333e2e90c01054c2e5cdf929f81a05b2.jpg)
 
 [Doubling Season](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) is a fantastic card that many of you [already love](https://twitter.com/#!/ruralwillian/status/103975867629309953). It's a simple effect: double the counters and tokens coming onto everything. The result is a scaling complexity and requirement for assorted dice of all sizes and colors. Here is an abridged list of awesome things [Doubling Season](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) impacts:
 
@@ -309,7 +309,7 @@ That's a pretty good list of things, if I do say so myself. It doesn't take much
 
 Math can be fun too! (Disclosure: I have a degree in mathematics.)
 
-![](http://media.wizards.com/images/magic/daily/sf/sf156_card08a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf156_card08b.jpg)
+![](https://i.ormos.uk/b8/d6/b8d6d0c0e42ea06c5a250fdb0c6bb014c81e387e678dd2040611ed63f7db4c56.jpg)![](https://i.ormos.uk/f5/2b/f52b1fed2cd776e0335df62f1bb5bc776b33b1c7c1320e14c0ced0f8c8480100.jpg)
 
 Some of [you like](https://twitter.com/#!/Grantlycore/status/103970570605047808)[Hive Mind](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind). Others prefer [Warp World](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World). But above those two, the card I've seen and [heard](https://twitter.com/#!/bulkbinder/status/104024378521550849) cause the most fun in games in [Confusion in the Ranks](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks).
 

@@ -65,7 +65,7 @@ A lot of personal firsts for players came out of Pro Tour *Fate Reforged*, inclu
 
 More specifically, this Arcana was inspired by talk about this truthful viceroy from *New Phyrexia*:
 
-![](http://media.wizards.com/2015/images/daily/cardart_DeceiverExarch.jpg)
+![](https://i.ormos.uk/da/d3/dad35b04b8105c416ede7b4349baed4792a73eb8ec0ceb051d89a7023233a28c.jpg)
 
 [Deceiver Exarch](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) | Art by [Izzy](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Izzy%22%5D)
 
@@ -81,7 +81,7 @@ Mood: Devious, sadistic.
 
 Folks were talking about [Deceiver Exarch](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) because of its combination with this single-minded red enchantment from *Rise of the Eldrazi*:
 
-![](http://media.wizards.com/2015/images/daily/cardart_SplinterTwin.jpg)
+![](https://i.ormos.uk/a6/77/a677a26d5247847214edf94f8a9e10590caf24cfe477d7f6e993a6a29c272c7a.jpg)
 
 [Splinter Twin](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) | Art by [Goran Josic](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Goran+Josic%22%5D)
 
@@ -95,7 +95,7 @@ Mood: As though her suppressed emotions took on a life of their own.
 
 That potent combination brought Antonio victory at Pro Tour *Fate Reforged*! But wait, neither of those cards are from *Fate Reforged*, the set we're all most hungry to play with and know about. Don't worry, *Fate Reforged* got plenty of talk over the weekend. In particular, this fine upstanding gentleman:
 
-![](http://media.wizards.com/2015/images/daily/cardart_tasigurthegoldenfang.jpg)
+![](https://i.ormos.uk/45/f6/45f6f090d0e677c68937c99f4353883048c9b31f17fee20744db64a003277ede.jpg)
 
 [Tasigur, the Golden Fang](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) | Art by [Chris Rahn](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D)
 

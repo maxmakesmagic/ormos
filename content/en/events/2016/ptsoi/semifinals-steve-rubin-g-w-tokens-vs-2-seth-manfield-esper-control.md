@@ -65,7 +65,7 @@ Vying for the honor were Steve Rubin and Seth Manfield. They, along with Brad Ne
 
 Reigning World Champion Seth Manfield was running East West Bowl's planeswalker-centric version of Esper Control. Platinum pro Steve Rubin was on the Green-White Tokens deck chosen by most of Face to Face Games. While the matchup had clearly assigned roles with one player on the attack and the other on defense, their decklists shared quite a distinctive feature: with eight planeswalkers on either side, both came prepared to grind.
 
-![](http://media.wizards.com/2016/events/ptsoi/sf_manfield_rubin.jpg)  
+![](https://i.ormos.uk/9e/95/9e958a57c78109ebd62100c0f72269326bfa5fc814509717d54ad75d137506f4.jpg)\
 *The former Blitz team members were now two matches away from a Pro Tour title. There was just one problem: only one was going to advance.*
 
 # The Games
@@ -78,7 +78,7 @@ However, one 1/1 token per turn was hardly a match for Manfield's planeswalkers,
 
 In the second game, Rubin led with a pair of [Hangarback Walker](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker)s, which were both tapped for a second counter on subsequent turns, and both died at the hands of [Grasp of Darkness](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness), one in response, one later.
 
-![](http://media.wizards.com/2016/events/ptsoi/sf_rubin.jpg)  
+![](https://i.ormos.uk/19/3c/193ccbdc4ac7956ae11ed0e8fd0ef915ca863860f9fe1dd31a4d4a746b46b178.jpg)\
 *Steve Rubin has many things that can fall to Manfield's removal, but he also possesses the ability to reload very quickly.*
 
 Meanwhile, one [Gideon, Ally of Zendikar](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) ran into [Spell Shrivel](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Shrivel) and another resolved. [Languish](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) left Rubin with just that Gideon. But Gideon's attack already brought Manfield to low life, and Manfield didn't have an answer. [Secure the Wastes](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) secured a quick win for Rubin.
@@ -89,7 +89,7 @@ In the meantime, Rubin had been able to get a little offense going with [Sylvan 
 
 Still, Rubin's tokens and [Sylvan Advocate](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) remained, killed the planeswalker in combat, and brought Manfield to 10. Next, [Sigarda, Heron's Grace](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%2C+Heron%27s+Grace) and [Sorin, Grim Nemesis](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Grim+Nemesis) effectively traded. A 3/3 [Hangarback Walker](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) continued the pressure on Manfield just the same.
 
-![](http://media.wizards.com/2016/events/ptsoi/sf_manfield.jpg)  
+![](https://i.ormos.uk/06/45/0645868488d762eb41652d5b43f51a6d4edc7e4ef160b88574302eae8d761832.jpg)\
 *Now a World Champion, Seth Manfield was just two matches away from the Pro Tour title that has thus far eluded him.*
 
 In the end, two 0/1 [Plant](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plant) tokens from earlier, the [Hangarback Walker](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker), and two other creatures were sacrificed to [Westvale Abbey](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey), and Manfield conceded.

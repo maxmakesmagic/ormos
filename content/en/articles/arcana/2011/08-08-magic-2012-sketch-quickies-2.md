@@ -84,17 +84,17 @@ Sometimes we like to show a piece of art from the new set and follow the art's e
 
 Mouse over each image to see the final version. If you move your mose back and forth really quickly, it's like you're caught between the past and the present! Or, since these cards are reprints, it's like you're caught between the past and another, less recent, past!
 
-[![](http://media.wizards.com/images/magic/daily/arcana/771_sketch1.jpg)](#image)  
+[![](https://i.ormos.uk/1d/07/1d0717da8c554643a0869c323141246aaccbe5bd7579b5ec85ba38975e432e83.jpg)](#image)\
  *Levitation sketch & art by [Jim Murray](https://web.archive.org/web/20110808000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jim+murray%22])* 
 
-[![](http://media.wizards.com/images/magic/daily/arcana/771_sketch2.jpg)](#image)  
+[![](https://i.ormos.uk/12/22/1222ecca18633209c3d0cfcddb91f89b1d8d16ecb985b24f03c3fe23d0ed96e4.jpg)](#image)\
  *Shock sketch & art by [Jon Foster](https://web.archive.org/web/20110808000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jon+foster%22])* 
 
-[![](http://media.wizards.com/images/magic/daily/arcana/771_sketch3.jpg)](#image)  
+[![](https://i.ormos.uk/1b/75/1b753b8eb167f1a3230f930a3ab74294fb90e82ece08462d2c314d026200b862.jpg)](#image)\
  *Rites of Flourishing sketch & art by [Brandon Kitkouski](https://web.archive.org/web/20110808000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22brandon+kitkouski%22])* 
 
-[![](http://media.wizards.com/images/magic/daily/arcana/771_sketch4.jpg)](#image)  
+[![](https://i.ormos.uk/35/d1/35d1b15d1894b076dd72fe7e2b86c2f6ab1794782aa1584b2f8866be60048785.jpg)](#image)\
  *Incinerate sketch & art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20110808000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&artist=+[%22boros%22])* 
 
-[![](http://media.wizards.com/images/magic/daily/arcana/771_sketch5.jpg)](#image)  
+[![](https://i.ormos.uk/0f/19/0f19d78a041736ebc870c5fa9458f1c1067053bfd8f050ba48957136fbc3caaa.jpg)](#image)\
  *Archon of Justice sketch & art by [Jason Chan](https://web.archive.org/web/20110808000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jason+chan%22])*

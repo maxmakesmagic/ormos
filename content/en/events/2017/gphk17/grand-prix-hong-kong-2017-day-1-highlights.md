@@ -61,7 +61,7 @@ render_recovery:
 ---
 This triple Limited Grand Prix weekend began as hundreds of explorers dived down into the plane of Ixalan! 731 players converged in Hong Kong today but only 245 will return tomorrow for six rounds of *Ixalan* Booster Draft. What were some of the highlights on Day 1?
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day1_Pirates.jpg)
+![](https://i.ormos.uk/f3/dc/f3dcdabdacf0533497a8b160e0ff67d5d969c2456363ee972d12ec33d3831375.jpg)
 
 # The Varying Opinions of *Ixalan* Sealed
 
@@ -69,7 +69,7 @@ Pro Tour *Ixalan* was just around the corner (next Friday!) and it was safe to a
 
 Let's peer into the minds of some players headed for Albuquerque and listen to what they have to say about certain cards. Which were the most underrated and overrated cards of the format?
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day1_IchikawaKakumae.jpg)  
+![](https://i.ormos.uk/01/75/01759e6d4e080cdc9fa13c8d10ac7055ebf343b8684ef62661f4182d94368fb8.jpg)\
 *Yuuki Ichikawa and Teruya Kakumae*
 
 Let's kick off with two members of Musashi, the team who won the Pro Tour Team Series during the 2016 - 2017 season. Three-time Grand Prix Champion Yuuki Ishikawa and two-time Grand Prix Champion Teruya Kakumae were happy to share.
@@ -78,7 +78,7 @@ According to Ishikawa, "[Elaborate Firecannon](https://web.archive.org/web/20171
 
 Kakumae cited [Pirate's Cutlass](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pirate%27s+Cutlass) as the most underrated card this weekend. "I saw many players are leaving it in their sideboards. To me, I will always play it in Sealed because it is great. As for the overrated cards, I think anything more than 5 mana is not so good unless it is a bomb rare. The format is fast and I think building a fast deck is the way to go." The exception is white, because there was plenty of life gain and Kakumae said that you will reach the late game more often. For instance, [Shining Aerosaur](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Aerosaur) is great!
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day1_YamWingChunHuangHaoShan.jpg)  
+![](https://i.ormos.uk/14/4b/144b53eea586866b90b5de681368327efa119464245cf4ae64aa1f6d088cc8c8.jpg)\
 *Yam Wing Chun and Huang Hao-Shan*
 
 Moving on, we have two players from Team MTG Mint Card, who placed 3rd at the Pro Tour Team Series last season. Grand Prix Taipei 2014 Champion Huang Hao-Shan and Pro Tour *Hour of Devastation* Top 4 competitor Yam Wing Chun weighed in.
@@ -87,7 +87,7 @@ Huang said that [Crushing Canopy](https://web.archive.org/web/20171028000000/htt
 
 Yam named [Siren Lookout](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+Lookout) as the most overrated card. "The card doesn't do what you need it to do, sometimes you want a land but you end up with a 2/3 flier and vice-versa. Other times, you want a 2/3 flier but end up with a 1/2 body and fall behind on the board. It's decent but nothing amazing." As for their most underrated, Yam chose [Paladin of the Bloodstained](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+of+the+Bloodstained). "As a common, four power for four mana on two bodies is a good deal. It's almost up there with [Territorial Hammerskull](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Territorial+Hammerskull) in terms of power level!"
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day1_TakimuraNakamura.jpg)  
+![](https://i.ormos.uk/a4/80/a4809b6a637568b1d7cd074dc4473164e6c42ee387738e949715114ee2f11f23.jpg)\
 *Team Kusemono's Kazuyuki Takimura and Shuhei Nakamura*
 
 Pro Tour Hall-of-Famer Shuhei Nakamura and Pro Tour *Battle for Zendikar* Champion Kazuyuki Takimura had other opinions. Takimura said that [Dire Fleet Interloper](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Fleet+Interloper) (and, by extension, other explore creatures) were very underrated in Sealed. "Explore is much better in Sealed than Booster Draft. [Dire Fleet Interloper](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Fleet+Interloper) is more than great and not that many people are playing it. On the other hand, players play bounce spells such as [Run Aground](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Run+Aground) and [Depths of Desire](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Depths+of+Desire) which are no good. This format is not so fast and players just need to cast that creature again. You don't gain much from the tempo."
@@ -100,7 +100,7 @@ The journey of discovery goes on!
 
 # Building Three Decks with (14) Lee Shi Tian
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day1_LeeShiTian1.jpg)  
+![](https://i.ormos.uk/1a/ec/1aec743118e86db0d76d97912abca640caebc7dce08c4485416e3c73950cde62.jpg)\
 *Lee Shi Tian*
 
 As one of the highest-ranked players in the room and also Hong Kong's most winningest player, we decided to check in with Lee Shi Tian for some insights on the format. However, within seconds of reviewing his card pool, Lee started shaking his head profusely. "My deck is all over the place. I'm also very low on spells. This could be bad."
@@ -244,11 +244,11 @@ Lee went on to explain that Black-White Vampire decks usually have small-sized c
 
 Despite already having two solid decks, Lee utilized the remainder of his time to build a third deck, White-Blue this time. "Sometimes, if your opponent is playing a fast deck and you might fall behind on the board. I'm just worried that I run into a truly aggressive deck, such as White-Red Dinosaurs or Blue-Green Merfolk. Just in case, I might want a White-Blue Control deck which gums up the board and wins with fliers."
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day1_LeeShiTian2.jpg)
+![](https://i.ormos.uk/da/9a/da9abdf2cbeea98930f022ba7619e07bb624534d0f2aa59a302b0afb8c482759.jpg)
 
 Sailer of Means and [Headwater Sentries](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Headwater+Sentries) never looked so good, and Lee even went on to add that if he had [Looming Altisaur](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Altisaur) in his card pool he would run it. As for cards like [Territorial Hammerskull](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Territorial+Hammerskull), [Watertrap Weaver](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watertrap+Weaver), [Bishop's Soldier](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bishop%27s+Soldier), and [Run Aground](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Run+Aground), they could fulfil the double duty of racing or defending, so you could switch gears if you wanted to. "Sometimes, I can open with [Duskborne Skymarcher](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskborne+Skymarcher), [Adanto Vanguard](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adanto+Vanguard), [Territorial Hammerskull](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Territorial+Hammerskull), and [Imperial Aerosaur](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperial+Aerosaur) to pressure and race with my bounce spells. Or, I can just play the defensive game and eventually win the game with [Storm Sculptor](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Sculptor), [Wind Strider](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Strider), and [Overflowing Insight](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overflowing+Insight). This deck is more flexible, but had less powerful cards than Red-Green Dinosaurs. [Cancel](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) is also quite good in the Sealed actually!"
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day1_LeeShiTian3.jpg)  
+![](https://i.ormos.uk/35/d0/35d08dfa51192f71519c50eb0ce439dad60df3f27dbce9462bd39fb2ad186980.jpg)\
 *Lee Shi Tian tried to make the best of his entire card pool.*
 
 Summing it all up, Lee was going into the battlefield with Red-Green Dinosaurs, and he had two decks to swap into depending on what he was up against. Overall, he was happy with his card pool and felt confident about his day. "None of my decks are powerful but at least I have options." If anything ,we have confidence that Lee will be able to outplay his opponents with some extremely transformational side boarding.
@@ -261,7 +261,7 @@ Midway during Round 9, he became the first player in the hall to cross the 9-0 l
 
 After nine rounds of trudging through the untamed wilds of Ixalan, only three explorers survived the ordeal unharmed. They were (14) Lee Shi Tian, Jacob Hart, and Tay Jun Hao, and all three of them were players who had prior Grand Prix Top 8s to their name. Seeing how they knew a thing or two about *Ixalan* Sealed Deck, let's check in with them and have them share some snippets of their amazing day with us! Lee's story was covered above, so let's meet the remaining two.
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day1_JacobHart.jpg)  
+![](https://i.ormos.uk/1c/1e/1c1ee9f12c95554c0f0fc56ee5910a87242a4e3e7445d2d30b17cabf9795b2cd.jpg)\
 *Jacob "Jake" Hart of Australia*
 
 Hart was an Australian veteran who had been playing *Magic* for a long, long time. His three Grand Prix Top 8s were from over a decade ago, namely Manila 2006, Sydney 2003, and Melbourne 2002. Since then, he's been preoccupied with his career but still attended Premier Events from time to time. With his 9-0 finish, he is well-poised for a fourth Top 8 tomorrow. His day was not without close shaves. During Round 9, time was called and he only had three turns to win. Thankfully, a timely [Waker of the Wilds](https://web.archive.org/web/20171028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waker+of+the+Wilds) made a couple of 7/7 lands to seal the deal!
@@ -379,7 +379,7 @@ Well, we'll let you be the judge of it. Let's check out Hart's deck!
 </div>
 </section>
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day1_TayJunHao.jpg)  
+![](https://i.ormos.uk/93/4a/934a74d6a3ca95ec6f3c2d9c60d0b094858b28fad335897d0d141ff552354caf.jpg)\
 *Tay Jun Hao of Singapore*
 
 Last but not least, we've got Tay Jun Hao from Singapore, who previously made Top 8 at Grand Prix Singapore 2015. As a proprietor of a local hobby store, he was very much in touch with the community and remained an avid and active *Magic* player. What were some of the reasons for his success today?

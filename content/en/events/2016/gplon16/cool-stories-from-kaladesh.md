@@ -64,7 +64,7 @@ One of the players who benefited from the power of the Swords was level one judg
 
 And she did just that, making her first ever GP Day 2 and she could barely contain her excitement.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_cool_woodrow.jpg)
+![](https://i.ormos.uk/15/65/15654986e70a1da0bb94f0d9ca531fe2c5fb2cb6acda80c9ac05b9061c78a464.jpg)
 
 It might not have been the intended purpose of the masterpieces, but it was still great to see.
 
@@ -76,13 +76,13 @@ Rizzi ran 14 and a half...
 
 A strategy that actively seeks cards no-one else wants is pretty much guaranteed to come together. Who else wants those last pick [Renegade Tactics](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Tactics) after all?
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_cool_rizzi.jpg)
+![](https://i.ormos.uk/6d/38/6d384474f3f509729977b2149ac49191bb319487d0df6c77360438bba02a8c27.jpg)
 
 But let's not talk about spoiling. This is a family-friendly fairground, full of nice things. Let's talk about some cool stuff instead.
 
 Andrew Quinn got cool stuff. He came up to me after the second draft with a “You have to see this.”
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_cool_combo.jpg)
+![](https://i.ormos.uk/a0/86/a0867b07390663bcf23bb5b41704de575ead0c25d190f5cd4a5c845339917b00.jpg)
 
 *These cards do very bad things together…*
 
@@ -94,10 +94,10 @@ Quinn managed a nice 3-0 and a lot of fun with his blue-red deck, including gene
 
 Yes, I believe that is sufficiently Kaladeshi.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_cool_quinn.jpg)
+![](https://i.ormos.uk/a4/d4/a4d46d1690c9d899119d30e19700de316fb7922fac2a9394493a14a6fb6d45e4.jpg)
 
 And finally, just what exactly is Pro Tour Kyoto 2009 Quarterfinalist Matteo Orsini Jones and friends doing here?
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_cool_conspiracy.jpg)
+![](https://i.ormos.uk/88/33/8833a945adda266d758a300bbfcce6753325a4d90a0acf791d1cb650b3458067.jpg)
 
 *I feel there is some kind of conspiracy going on…*

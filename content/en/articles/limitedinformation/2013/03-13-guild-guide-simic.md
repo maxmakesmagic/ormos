@@ -87,7 +87,7 @@ What is distracting me?
 
 This:
 
-![](http://media.wizards.com/images/magic/daily/li/LI238_cloudfin_raptor.jpg)
+![](https://i.ormos.uk/cc/5e/cc5e4dc40f4b183978f6ad21a86890a1c61e8ca534abf3f2cce21cbac34efef5.jpg)
 
 [Cloudfin Raptor](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) | Art by [Peter Mohrbacher](https://web.archive.org/web/20130313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Peter%20Mohrbacher%22%5D)
 
@@ -173,7 +173,7 @@ If those are all of the evolve creatures, what else makes this deck tick?
 
 Let's take a look.
 
-![](http://media.wizards.com/images/magic/daily/li/li238_combo01.jpg)
+![](https://i.ormos.uk/a2/93/a293298b94069870c7e5953999dc4f8273ef076bb53eb85caacfbe2c58016175.jpg)
 
 *[Zameck Guildmage](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zameck+Guildmage), [Frilled Oculus](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frilled+Oculus), [Disciple of the Old Ways](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Old+Ways), [Greenside Watcher](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenside+Watcher), [Metropolis Sprite](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metropolis+Sprite)*
 
@@ -183,7 +183,7 @@ I mentioned earlier that I was always aware of my two-drop slot in *Gatecrash* d
 
 [Disciple of the Old Ways](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Old+Ways) is a fine two-drop, even if you can't activate its ability. Not particularly exciting, but necessary nonetheless. Same goes for [Greenside Watcher](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenside+Watcher). [Metropolis Sprite](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metropolis+Sprite) is pretty good in the deck, although it often doesn't evolve much outside of a turn-one [Cloudfin Raptor](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) or [Experiment One](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One). 
 
-![](http://media.wizards.com/images/magic/daily/li/li238_combo02.jpg)  
+![](https://i.ormos.uk/0c/70/0c70cdd551a21780d3675a0251fd11b96321535ef5629f6663dd4be21d491881.jpg)
 
 All three of these are excellent three-drops for the Simic deck. It's close between [Slaughterhorn](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughterhorn) and [Drakewing Krasis](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drakewing+Krasis). On the battlefield, [Drakewing Krasis](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drakewing+Krasis) is stronger. But the versatility of [Slaughterhorn](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughterhorn) can push it over the top. 
 
@@ -211,7 +211,7 @@ Spells?
 
 If we run twenty creatures in this deck, what does that leave room for? Very few spells, it turns out. We have to be extra picky about which ones we run.
 
-![](http://media.wizards.com/images/magic/daily/li/li238_combo03.jpg)
+![](https://i.ormos.uk/d8/34/d8345df246400f50bed0e28de4de3be9da4c59a8b773d823063b931f8af501c9.jpg)
 
 *[Simic Charm](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Charm), [Hands of Binding](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hands+of+Binding), [Rapid Hybridization](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rapid+Hybridization), [Spell Rupture](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Rupture), [Gridlock](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gridlock), [Totally Lost](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Totally+Lost)*
 
@@ -262,7 +262,7 @@ I have seen people throw in a [Ghor-Clan Rampager](https://web.archive.org/web/2
 
 **Prioritize getting evolve triggered.** Even if you have to play a creature off-curve, make sure you are getting your evolve triggers going. Once they start rolling, your creatures will outclass theirs and you can start the beatdown.
 
-![](http://media.wizards.com/images/magic/daily/li/li238_prime_speaker_zegana.jpg)  
+![](https://i.ormos.uk/32/94/3294b726bd7fd8477cfc9e48431ac7e295b05a6bb6f2eed073f89f088891e410.jpg)
 
 **The rares and mythic rare rares are mostly very good in Simic.**[Gyre Sage](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gyre+Sage), [Master Biomancer](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Biomancer), [Prime Speaker Zegana](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prime+Speaker+Zegana), and [Simic Manipulator](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Manipulator) are all easy first picks. 
 
@@ -287,7 +287,7 @@ I hope you get a chance to draft this awesome deck in *Gatecrash*. With any luck
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
 ![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  

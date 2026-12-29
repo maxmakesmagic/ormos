@@ -48,7 +48,7 @@ With only six weeks until Pro Tour Born of the Gods in Valencia, the top Europea
 
 "Since I live in Paris I will play the Legacy Grand Prix there the weekend before the Pro Tour, and our entire team is meeting up in Paris a few days before it and we fly to Valencia the Monday after to continue testing," he says.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/dezani.jpg)
+![](https://i.ormos.uk/8c/9f/8c9ffdf4884884c334a8bc4fddff1faebd187ee75afe05d41fb8519348c98753.jpg)
 
   
 *Jeremy Dezani* 
@@ -61,7 +61,7 @@ The current Player of the Year, 4th ranked Shahar Shenhar, also has a substantia
 
 With that much traveling, and already Platinum Pro level status for this season and the next, one can't help but wonder, where does he find the fire to motivate him to play in all these events?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/shahar.jpg)
+![](https://i.ormos.uk/dd/23/dd23faed4d8504ca8b9d57544138a9c71d5b732c9668b0704356f883e0e8e464.jpg)
 
   
 *Shahar Shenhar* 

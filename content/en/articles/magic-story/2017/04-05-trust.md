@@ -68,7 +68,7 @@ archive_source:
   sha256: 4ae9c42ba6517d7945cf9344d94c58fa67a19df2773f82a50fb570eb03aace1b
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/AKH_Sun_Cd8uw.png)
+![](https://i.ormos.uk/78/30/7830d492d47cb81cc0699d2f71143dd625450219e1418c12d6e0d592c79a9a4a.png)
 
 **Previous story**: [Impact](/en/articles/magic-story/2017/03-29-impact)
 
@@ -90,7 +90,7 @@ He scowled at Liliana's back as she walked past him, smirking at the success of 
 
 He felt a cool hand on his arm, and he took a deep breath before looking down to smile at Nissa. The pressure on his brain eased a little, and without a word he and the elf resumed their trek through the sand.
 
-![Art by Volkan Baga](http://media.wizards.com/2017/images/daily/c4rd4r7_8XrPxCXzBD.jpg)
+![Art by Volkan Baga](https://i.ormos.uk/d8/87/d887f2353c3c369cfe981d297e7ea2a2000772a2fb0770c6112303497dc9980c.jpg)
 
 Art by [Volkan Baga](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -116,7 +116,7 @@ And Liliana would do whatever she wanted in any case.
 
 What was *not* messy was their work as a team once they reached the shimmering magical veil. Liliana and Chandra cleared a path through the zombies, Jace and Nissa put their heads together and cast a spell, and a hole a little wider than Jace's outstretched arms opened to admit them. Gideon was the first one to step through the hole and enter a city that once again defied all his expectations of what Bolas's lair would be.
 
-![Art by Tyler Jacobson](http://media.wizards.com/2017/images/daily/c4rd4r7_RRcWuHToCj.jpg)
+![Art by Tyler Jacobson](https://i.ormos.uk/18/f1/18f1ba807c7ef3e9aab216831ebd33897c3a667721e04351f467fcb69e3e5909.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -138,7 +138,7 @@ Before he could finish his sentence, Jace let his hands fall to his sides, and t
 
 "What are you *wearing*?" the aven said.
 
-![Art by Jakub Kasper](http://media.wizards.com/2017/images/daily/c4rd4r7_KT0CYzMcQl.jpg)
+![Art by Jakub Kasper](https://i.ormos.uk/b9/f2/b9f2f3cbb50402bcb3b8bf8d3460623dff3f067a4bfd67972697caf12efdb279.jpg)
 
 Art by [Jakub Kasper](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jakub+Kasper%22%5d)
 
@@ -184,7 +184,7 @@ Nissa pointed in the direction the aven had flown off. "That must be Temmet," sh
 
 He was young—probably closer to sixteen, Gideon figured—but he carried himself with poise and confidence. *And the balance of a well-trained soldier,* Gideon thought. *Or maybe a dancer,* he amended.
 
-![Art by Anna Steinbauer](http://media.wizards.com/2017/images/daily/c4rd4r7_M3qBH8gJ4C.jpg)
+![Art by Anna Steinbauer](https://i.ormos.uk/5b/02/5b02448cca4949e433fddf1789d4d58a7ab08ef4278b6625078be4d8d73ba3ac.jpg)
 
 Art by [Anna Steinbauer](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 
@@ -226,7 +226,7 @@ At last, Temmet nodded. "Of course. But I believe you will find things haven't c
 
 "I'm very glad to hear that," Liliana said with a smile.
 
-![Art by Jonas de Ro](http://media.wizards.com/2017/images/daily/c4rd4r7_4V2ztLZBeH.jpg)
+![Art by Jonas de Ro](https://i.ormos.uk/69/fc/69fce01ae4b063cccf9dd6cb1b29009ccde35f11a0a980448fcb4b1b586d86af.jpg)
 
 Art by [Jonas de Ro](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+de+Ro%22%5d)
 
@@ -252,7 +252,7 @@ Indeed, Liliana couldn't keep the enjoyment from her voice as she observed, "I h
 
 "I can't imagine a better one," Liliana said, shooting a grin over her shoulder at Gideon.
 
-![Art by Florian de Gesincourt](http://media.wizards.com/2017/images/daily/c4rd4r7_utZsNDU6PY.jpg)
+![Art by Florian de Gesincourt](https://i.ormos.uk/e7/5d/e75db2a05fca8a34667888fd6da3233566f3b352c91c9f4dc89b6f655baf3208.jpg)
 
 Art by [Florian de Gesincourt](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian+de+Gesincourt%22%5d)
 
@@ -270,7 +270,7 @@ Gathered before her were a group of young children, no more than ten. Each one h
 
 "Oketra will know what to do with you," Temmet said, starting down the avenue toward the god. His voice suggested a threat, but Gideon could feel no threat in her presence.
 
-![Art by Chase Stone](http://media.wizards.com/2017/images/daily/c4rd4r7_dFxyXeYajG.jpg)
+![Art by Chase Stone](https://i.ormos.uk/8a/b2/8ab211084fe2ba5aa0cd66254cf146a48012d3ac3b7b2a32d9cc9c65add7ccaf.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -290,7 +290,7 @@ Then she looked away and he almost lost his balance. She cast her gaze over his 
 
 She was finished. With perfect, smooth grace she rose to her feet, and as one Gideon and all the people around her fell to the ground and worshiped her—not out of fear or obligation, but because love for her swelled in their hearts.
 
-![Art by Cliff Childs](http://media.wizards.com/2017/images/daily/c4rd4r7_t7Ay8p8trc.jpg)
+![Art by Cliff Childs](https://i.ormos.uk/11/31/1131ee4d8655b92ff4eaeaaf941284e6c250a971c565c577267ef7ec7c2a2a24.jpg)
 
 Art by [Cliff Childs](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 
@@ -304,7 +304,7 @@ Temmet led them to a nearby building. He pointed out a sort of mess hall or refe
 
 Liliana swept into one of the rooms and closed the door without a word. Jace, Nissa, and Chandra went into the other, Jace protesting loudly. Gideon, still half-dazed, stayed on the balcony, looking out over the city. His heart leaped at the sight of Oketra walking down the street. The people parted to let her pass, but some of them threw flowers at her feet while others shouted her name. For a second time, Gideon watched until she entered her temple and the great doors closed to block his view.
 
-![Art by Wesley Burt](http://media.wizards.com/2017/images/daily/c4rd4r7_8UW5GHQtSZ.jpg)
+![Art by Wesley Burt](https://i.ormos.uk/1a/b7/1ab76da0f407012bbc61c4c055d23a5c4da82680f716aac8e573f2467fabe185.jpg)
 
 Art by [Wesley Burt](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -356,7 +356,7 @@ Gideon nodded. That's what the Gatewatch was—an acknowledgement that being a P
 
 Their eyes met, then she looked away and Gideon was struck once again by how complicated, how confusing, how messy people could be.
 
-![Art by Grzegorz Rutkowski](http://media.wizards.com/2017/images/daily/c4rd4r7_z2xKrKYe3Z.jpg)
+![Art by Grzegorz Rutkowski](https://i.ormos.uk/e4/44/e444426215ad24439657729e0bf41c87023f09010fe468ff389437b438c14199.jpg)
 
 Art by Grzegorz Rutkowski
 
@@ -386,7 +386,7 @@ One of the pursuers managed to hook a curved staff around the woman's foot, and 
 
 "You'll see!" she shouted. "The return will bring only devastation and ruin!" Then the minotaur's hand clamped over her mouth and her shouting ceased.
 
-![Art by Aleksi Briclot](http://media.wizards.com/2017/images/daily/c4rd4r7_oAZ23SiCe5.jpg)
+![Art by Aleksi Briclot](https://i.ormos.uk/bc/f6/bcf698d12144b94118b35f0bbb345fc5e9e443c9aa3a2b8d07d922edfc5ad9d2.jpg)
 
 Art by [Aleksi Briclot](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -454,7 +454,7 @@ Chandra flopped face-down on one of the three beds in the room.
 
 Gideon shrugged and sat down in a corner, leaving the third bed for Jace.
 
-![Art by Noah Bradley](http://media.wizards.com/2017/images/daily/c4rd4r7_Msz4xk0aJd.jpg)
+![Art by Noah Bradley](https://i.ormos.uk/f4/4e/f44edf1821b4b4c6cbf90334a6319b00ff7b892ca586ab4c0fa56dcd579ab11b.jpg)
 
 Art by [Noah Bradley](https://web.archive.org/web/20170405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 

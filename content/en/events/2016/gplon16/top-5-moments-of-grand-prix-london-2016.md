@@ -60,7 +60,7 @@ I feel we're going to hear a lot of stories about *Masterpieces*, the *Kaladesh 
 
 But we're not there yet, so let's have fun while we can! At Grand Prix London the most memorable tale of *Masterpiece* action came courtesy of none other than 2016 World Championship finalist Márcio Carvalho. He found himself facing [Verdurous Gearhulk](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk) on turn two thanks to a turn-one [Mana Vault](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault). Said Carvalho, "How do you beat an 8/8 with trample on turn two?"
 
-![](http://media.wizards.com/2016/events/gplon16/m_lon_t5moments5.jpg)
+![](https://i.ormos.uk/5a/6e/5a6eec99caad7800270d9958325effe1ab709fb79b3354cfca166527df95fa77.jpg)
 
 He didn't and lost the game and match. But the Draft Master still made it to the draft portion of the tournament and proved quite unbeatable there. Interestingly enough, neither the Top 32 undefeated decks from the first draft or the Top 8 decks at Grand Prix London featured any *Masterpieces*.
 
@@ -72,7 +72,7 @@ A recurring theme throughout the weekend, *Kaladesh* Limited turned out to be so
 
 On the other hand, some players went really deep, using multiple colors and several artifacts without any immediate board impact, and did so succesfully too! Andrew Quinn managed to create infinite Thopters with [Whirler Virtuoso](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) thanks to his [Panharmonicon](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panharmonicon) and three [Decoction Module](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decoction+Module)s. Or he would attack with, like, a 32/32 [Electrostatic Pummeler](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Pummeler) …
 
-![](http://media.wizards.com/2016/events/gplon16/m_lon_t5moments4.jpg)
+![](https://i.ormos.uk/1b/f8/1bf8514ff9a9222d491ec7be0b62f72c821cb683b34dccfd8b1e452529de6963.jpg)
 
 * * *
 
@@ -82,7 +82,7 @@ Neil Rigby had been a fixture in the Top 8 of Grand Prix events for a while now,
 
 Neil Rigby playing his way to the Top 8 of a Grand Prix wasn't really news though; rather olds. Some sixteen and eighteen years ago, a much younger Rigby had made it to the playoffs of Grand Prix Manchester and Grand Prix Birmingham, possibly setting a record for the longest time between Top 8s reached by the same person.
 
-![](http://media.wizards.com/2016/events/gplon16/m_lon_t5moments3_2.jpg)
+![](https://i.ormos.uk/d8/8e/d88e521b58d95e0c067dfe1f3e9445d26a77f599d6de2a1748011502a54c1628.jpg)
 
 He'll be sorely missed by all the rest of the coverage team at Pro Tour *Aether Revolt* where he sadly won't be able to be part of the staff. Congratulations on qualifying for the Pro Tour, Riggers!  
   
@@ -95,7 +95,7 @@ This was no figure of speech. Regarding his visual impairment Richard Wheatley s
 
 Now this is obviously a challenge when playing Magic. Wheatley's usual workaround involved a set of brailled sleeves. These enable him to know what's in his hand. The board state has to be memorized and maintained in memory, with the occasional query to the opponent to determine what's on the battlefield. That worked well enough for Wheatley to reach the requisite 6-3 record to qualify for Day 2. But how do you draft when you can't see the cards …?
 
-![](http://media.wizards.com/2016/events/gplon16/m_lon_t5moments2.jpg)
+![](https://i.ormos.uk/77/ab/77ab8c4f01b7ae4b7119475551db744e34d4639b1c71c973378cd3e20d1149f5.jpg)
 
 Well, you stand away from your actual draft table, you get a friendly ChannelFireball staff member to run back and forth and deliver the cards from which you draft your deck, you get another friendly member of the staff to whisper the card names to you out of earshot of the other drafters, and you get the whole system signed off on by the Head Judge. And, in fact, all involved wanted to be part of the solution, wanted to live in a world where *Magic* truly was a game for everyone. As ChannelFireball's Mashi Scanlan put it: "We had to make it work." And they did.
 
@@ -107,4 +107,4 @@ It clearly was fate that Draft Master Márcio Carvalho made it all the way to th
 
 Kocsis too seemed resigned to his fate, saying, "If I got to lose to someone, it might as well be Carvalho."
 
-![](http://media.wizards.com/2016/events/gplon16/m_lon_t5moments1.jpg)
+![](https://i.ormos.uk/f7/5c/f75cd3088a143fb4f4bcb0c36ac416fc292364e6a70ebb773f00bd4515cf8d3e.jpg)

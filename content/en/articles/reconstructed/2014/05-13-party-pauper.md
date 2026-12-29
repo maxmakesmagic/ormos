@@ -126,7 +126,7 @@ Mentally insert some kind of Sparta-related joke here, because it's time for som
  "I'm afraid so. You're entirely bonkers. But I'll tell you a secret. All the best people are."  
  —The Mad Hatter, asking Alice a question, *Alice in Wonderland*
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk19_299_madhatter.jpg)
+![](https://i.ormos.uk/8b/a7/8ba70794d9e20444384b4210ccad6cef04d05d70e6ac54c9ed96c4fe76b38165.jpg)
 
   
 *Original art by John Tenniel; modifications by Bonnie Bruenderman*

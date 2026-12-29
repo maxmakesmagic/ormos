@@ -71,7 +71,7 @@ The first change you'll notice is that there are a grand total of zero, ZERO, Mo
 
 The big winners so far today are Black Devotion and Azorius Control. But with only two decks at the top of the heap, there is certainly room for another deck to complete the Rock-Paper-Scissor format. Will the rise of Brimaz, King of Oreskos make a deck to fill that void? The Legendary Cat Soldier has been on the tips of everyone's' tongues since it was spoiled. Will it live up to the hype? The early thoughts are: yes, duh, why are you asking me?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/drafting.jpg)
+![](https://i.ormos.uk/08/55/0855ab42faf9d37954da27f069175b80c947b77bf46ef22e8a0309efc809ac4c.jpg)
 
   
 *Players Drafting* 

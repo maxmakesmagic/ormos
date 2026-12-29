@@ -77,7 +77,7 @@ Noting the advantage the Blue-Red Eldrazi deck has over his and his team's color
 
 It was an unfavorable match-up to be sure. Blue-Red was a bit faster and [Drowner of Hope](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope) and [Eldrazi Obligator](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Obligator) played spoilers to most of Floch's creatures. But Floch had four main deck [Ghost Quarter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter). This powerful utility land could take out the faux-[Ancient Tomb](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb)s on the other side, hampering any development Tao attempted.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_f_floch_tao.jpg)  
+![](https://i.ormos.uk/9b/29/9b2972dcac61c5d785c611da2b3fd17c81ac5d3ac9502a9b1c68b865b1c2bb12.jpg)\
 *Jiachen "JC" Tao knocked down one giant after another, until only one behemoth of the professional* Magic *community stood in his way: Ivan Floch.*
 
 Nakamura had beaten this deck before, and perhaps Floch could do it now. And the eighth-seed Tao was on the draw in the first game. Could he break serve again against Colorless Eldrazi? Could he beat the entire Top 8 super-team himself?
@@ -94,7 +94,7 @@ Floch, though he had to mulligan, had kept a triple-[Reality Smasher](https://we
 
 However, after missing a land drop, compiled by the loss of the sacrificed [Ghost Quarter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter), Floch watched Tao hit his Smasher first. And Floch's next-turn [Thought-Knot Seer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) caused him to widen his eyes when he saw a second Smasher and a [Drowner of Hope](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope) in Tao's grip. He removed the Drowner and figured that if he could find a land, he would even the Smasher war. But he had to find it.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_f_floch.jpg)  
+![](https://i.ormos.uk/43/ea/43ea2c60b7b00541d49210adcf3241cb001b64dea4ab5e5e2cc4b513eab7b167.jpg)\
 *Calm and composed under the lights of the finals, Floch was familiar with the setting, and he was not about to give up under pressure.*
 
 And on the next draw step, that he did. Tao had wisely left his latest Smasher back to block, but thanks to one additional copy in-hand and the [Eldrazi Mimic](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic), not only did the Slovakian even the war, he gained Smasher superiority. Tao had already lost life from the Mimic previously, and kept his 5/5 hasters back to block. But the Smashers kept smashing, and Tao had to submit.
@@ -121,7 +121,7 @@ Finally, Tao found an [Eldrazi Temple](https://web.archive.org/web/2016020700000
 
 In Tao's next draw step, Floch held and spun his [Ghost Quarter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) around his finger. He almost sacrificed it before saying, "Wait, you might have another Eye." He thought for another few seconds before deciding against it. Tao had been waiting for this moment the whole game. But again, Floch declined.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_f_tao.jpg)  
+![](https://i.ormos.uk/65/55/655591d6919eec760a62f9f49b56b7abdaea73f50867f9e95e84b0932fc981d2.jpg)\
 *Tao had the advantage, and he had the right deck. Now, he just needed cards to fall in the right order to secure the trophy.*
 
 However in the end, it didn't matter. Floch was far behind, had lost his [Reality Smasher](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher)s, and needed to top-deck something to stave off the tiny Eldrazi onslaught. But Flock drew an uncastable card, and Tao's Mini-drazi marched over for the victory.
@@ -142,12 +142,12 @@ Nothing would stop JC. Nothing.
 
 He was fastidious. He thought about every way he could possibly lose this game. And after he took the last relevant card from Floch's hand, he realized there was none.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_f_handshake.jpg)  
+![](https://i.ormos.uk/0e/a6/0ea686ad02dab0fd15d0f5976caa4d1b7c8d80a9348771961817bc531468700a.jpg)\
 *He turned his rag-tag group of draft warriors sideways and slayed the final dragon.*
 
 As his team, East West Bowl, hooted and hollered and joined him on the stage, JC The Giant Killer finally let out a huge smile. He knew this was his moment, and he wouldn't let it go to waste.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_f_eastwestbowlwin.jpg)  
+![](https://i.ormos.uk/30/79/30795598c69a0b55232bae6e3d4a6214f11da1f9d63d1e98bf4a6c711a6547b3.jpg)\
 *Jiachen Tao is your Pro Tour* Oath of Gatewatch *champion, defeating Ivan Floch 3-1.*
 
 <section class="archive-deck" data-deck id="ivan_floch_colorless_eldrazi">

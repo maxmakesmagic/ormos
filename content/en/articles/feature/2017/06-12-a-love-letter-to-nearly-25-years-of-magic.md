@@ -85,7 +85,7 @@ And yet here we are. You can still find Sullivan at a game store in Wisconsin, c
 
 Because it's been a long road to here. The game's initial popularity caused massive shortages as Wizards of the Coast struggled to keep up with demand. We've seen rules changes; bannings; power dips and spikes; the coming of winters filled with Combo and Eldrazi; card-frame changes; mythic rares; [Jace, the Mind Sculptor](https://web.archive.org/web/20170612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and [Tibalt, the Fiend-Blooded](https://web.archive.org/web/20170612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tibalt%2C+the+Fiend-Blooded); New World Order; and untold other developments that created real or perceived hurdles for *Magic* to overcome.
 
-![The years have not dulled the disdain for Magic's smallest planeswalker.](http://media.wizards.com/2017/images/daily/FEAT20170612_Tibalt.jpg)
+![The years have not dulled the disdain for Magic's smallest planeswalker.](https://i.ormos.uk/3b/39/3b39bcf354aee3248c727a594bd9cb732d40dd81172c4257099c3c1fb8ac1861.jpg)
 
 *The years have not dulled the disdain for* Magic*'s smallest planeswalker.*
 
@@ -95,7 +95,7 @@ It's that community that made David Windmiller realize he was going to be around
 
 "My uncle's wedding was in Seattle on the exact date of the *Magic* World Championship, and obviously I had to check it out," explained Windmiller, two decades later still slightly in shock about the turn of events. "The highlight of the trip was meeting Richard Garfield. I stood in line to get a free oversized [Black Lotus](https://web.archive.org/web/20170612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), which he signed, and we talked for a bit. He was very impressed that I was so young playing *Magic,* and he was very happy to hear that it was taking my elementary school by storm. To this day, I still have the oversized Lotus and one-day pass to the event."
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170612_lotus1.jpg)![](http://media.wizards.com/2017/images/daily/FEAT20170612_lotus2.jpg)
+![](https://i.ormos.uk/eb/2e/eb2e827a44a2cb84c34c21dbf08babea4a8460b1f1a55cf86c9c484e674a37f4.jpg)![](https://i.ormos.uk/16/68/1668ba9d944d9424251a725da825dca854df296c8326ba258fb2c988a09af2a7.jpg)
 
 We all have our own *Magic* story. 20 years before he was making the Top 8 of [Pro Tour *Eldritch Moon*](/en/articles/event-coverage/undated/pro-tour-eldritch-moon), Sam Pardee learned to read so he could play *Magic* with his dad. 2015 Player of the Year Mike Sigrist got into *Magic* on a whim when he and a friend found a $20 bill on the ground. Hall of Famer Paul Rietzl learned the game from a childhood babysitter trying to entertain their charge. R&D member Gavin Verhey was first introduced to *Magic* as a child when he took a wrong turn at computer camp and walked in on some college students playing the game.
 

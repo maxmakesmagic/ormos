@@ -140,7 +140,7 @@ But one that captured my imagination from the moment I heard of it years ago was
 
 Upon release, people started opening packs. They found plenty of reprints, but also things that were much wackier. Things you might find in this product line include calendar cards representing the months of the year, cards with a picture of a designer's dog, and even Jace, the Mind Sculptor!
 
-![Duel Masters Jace, the Mind Sculptor](https://media.wizards.com/2019/images/daily/cardart_JaceMindSculptor2.jpg)
+![Duel Masters Jace, the Mind Sculptor](https://i.ormos.uk/ab/61/ab611621f72adcb61a08b94e6ab8c08ac0c61a34d889576b6459a0a1fdd13bf8.jpg)
 
 For years, I've wanted to do a similar set for *Magic*: one where it seemed like truly anything could show up.
 

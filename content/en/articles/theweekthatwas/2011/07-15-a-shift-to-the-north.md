@@ -91,7 +91,7 @@ render_recovery:
 ---
 There was time early in Pro Tour history when Canada was a **Magic** powerhouse. Players such as Matt Vienneau and Gary Wise were succeeding—and writing compellingly about their success—and Pro Tour Dallas winner Paul McCabe looked like he was going to be one of the all-time greats. Canada dominated the end-of-season storylines in 1997, when McCabe was the second winner of the Player of the Year title and the team of Gary Krakower, Mike Donais, Ed Ito, and Gab Tsang were crowned World Team Champions. A new country had slammed its flag onto the **Magic** world map and it looked like nothing could dislodge it... 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw151_pt.jpg)  
+![](https://i.ormos.uk/22/1f/221fd663ab9aa29264a7c1b971e5f8f79f190fc8fc29f5b77060932e9b09dd3a.jpg)
 
 Except that it kind of just fell over. McCabe and Tsang drifted away from the game and, while Wise, Vienneau, the Donais brothers, and Krakower were successful, the players from Canada never seemed to live up to the promise that they held at the end of the 1997. There have certainly been some standout players in the years since then—Aeo Paquette, Rich Hoaen, Jeff Cunningham; Elijah Pollock, David Rood, and Steve Wolfman of Team 2020 fame; and Gab Tsang's triumphant return at Pro Tour Atlanta alongside Gab Nassif and David Rood as Team Nova all leap to mind—but throughout this millennium Canada has largely been an afterthought when discussing the world of **Magic**. 
 
@@ -101,7 +101,7 @@ Tournament organizer Rob Johnson recently started promoting a series of events�
 
 One of the players Johnson is hoping will ascend to greater heights is Pascal Maynard, a member of Canada's team at the 2010 World Championships and the winner of the third stop on the Canadian **Magic** Tour.
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/Canada.jpg)  
+![](https://i.ormos.uk/4e/3a/4e3a14eaf5d81998096c3ca62fd5c6fddf75ecb3c2c5ae0dabbac8c83ec74df7.jpg)
 
 Based on his Top 50 finish at Worlds with Steel Artifact, Maynard propelled his team to the precipice of the elimination rounds for the Team Championship before finishing in 5th place. He followed that up with another Top 50 finish in Nagoya and, of course, his win two weekends ago in Montreal. 
 
@@ -109,7 +109,7 @@ The 18-year old card shop employee from Quebec has been playing **Magic** since 
 
 Once he was exposed to the higher levels of competition, when someone told him about the Pro Tour, the hooks were in him for good. He has dreamt about playing on the Pro Tour since watching the webcast of Antoine Ruel's Hall of Fame-clinching win at [Pro Tour Los Angeles in 2005](https://web.archive.org/web/20110715000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/welcome).
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw151_ruel.jpg)  
+![](https://i.ormos.uk/06/4b/064b4df2a122481c0110640e72fa4859051855e914cafeb1914298f9abf98837.jpg)
 
 "I made the leap at that exact moment," recalled Maynard. "I was watching my first coverage, PT L.A. and saw Antoine Ruel winning it, the crowd, the money and the claps. That was where I wanted to be at. I've been trying to jump into the Pro Tour scene almost since I played my first FNM. Making the national team last year was the huge step that threw me into it."
 
@@ -217,7 +217,7 @@ Maynard recently displayed his own deck-building ingenuity when the bannings of 
 
 "I went 9-1 and won against two Red Deck Wins, two [Valakut](https://web.archive.org/web/20110715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut)s, two Twin, one blue-black, one Mono-Blue Architect, one Kuldotha Red," listed Maynard before 'fessing up to his one stumble in the event. "Oh ... and I lost to Mono-Blue Mill round 1 ... [Grindclock](https://web.archive.org/web/20110715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindclock)s, [Keening Stone](https://web.archive.org/web/20110715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Stone), [Archive Trap](https://web.archive.org/web/20110715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap), [Hedron Crab](https://web.archive.org/web/20110715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab)s ... I'm not even kidding." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw151_mill.jpg)  
+![](https://i.ormos.uk/8f/62/8f62525970021c34f3b66d1a5c7376af0b0a0dfb57223a1689611f173b348b1d.jpg)
 
 As a side effect of working in a card shop, Maynard did not have the chance to play in the ***Magic** 2012* Prerelease at Boutique Donjon. He was handing out packs of the new cards instead of opening them. Of course, that vantage can provide some insight into the cards that you can't always find when focused on building a deck. [Grim Lavamancer](https://web.archive.org/web/20110715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) was something Maynard had previously identified as an impactful Standard card he wanted to build with but a couple of the new cards in the set piqued his deckbuilder interest as well. 
 
@@ -231,7 +231,7 @@ As a side effect of working in a card shop, Maynard did not have the chance to p
 
 As for the future of Pascal Maynard, his goal is to lock up a minimum of Level 4 in the Pro Players Club of the season and be qualified for all the Pro Tours in 2012. Making the national team for the second year in a row would go a long way to making that happen. He also felt that the rising tide of the Canadian **Magic** scene was going to be a key to building upon his success. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw151_maynard2.jpg)  
+![](https://i.ormos.uk/b2/12/b2128d8970bfac85fad68838698f932940a6899e845a48d9548287c8ca8e9df5.jpg)
 
 "Canadian **Magic** has been growing during the last couple years, I've been travelling with different Canadians from different provinces during GPs/PTs and I've seen talented players and expect them to emerge in the next few years," said the young Quebecer before giving me a quick scouting report for Pro Tour Philadelphia in September. "Keep an eye on Justin Richardson. He's a shark here in Quebec province."
 

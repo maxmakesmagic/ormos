@@ -56,7 +56,7 @@ These are the players who battled through 15 rounds of Swiss to end up on top of
 
 Tamada Ryoichi (Abzan Aggro) - Denis Ulanov (Rabble Red)
 
-![](http://media.wizards.com/2014/events/gpla14/QF%20-%20Tamada.jpg)
+![](https://i.ormos.uk/25/bf/25bf92704c574f06d1cfdba20530de6d7d1fc77203fcd59d7d80cbb5bd5a9658.jpg)
 
 *Tamada Ryoichi* 
 
@@ -64,7 +64,7 @@ Tamada Ryoichi (Abzan Aggro) - Denis Ulanov (Rabble Red)
 
 In game one, Ulanov played [Foundry Street Denizen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen) on turn one, [Foundry Street Denizen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen) and [Firedrinker Satyr](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firedrinker+Satyr) on turn two, and [Goblin Rabblemaster](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) on turn three. With his back up the wall against such an amazing start, Tamada tried to claw back, but was unable to do so. "He plays 11 tap-lands, which really hurt him that game," Ulanov commented afterwards. 
 
-![](http://media.wizards.com/2014/events/gpla14/QF%20-%20Ulanov.jpg)
+![](https://i.ormos.uk/43/21/43210527bbe189900b2d07587d84f2fd3ebb1e41680945d72bcfd6d1cfe33e96.jpg)
 
 *Denis Ulanov* 
 
@@ -84,7 +84,7 @@ Game two was all about mulligans. Ulanov had a tough call when he looked at four
 
 Game one was over in lightning quick fashion. Scheid ramped into a turn-three [Xenagos, the Reveler](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) on the play and followed it up with [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker). "Too much heat," Goldsmith remarked as he packed up his cards. 
 
-![](http://media.wizards.com/2014/events/gpla14/QF%20-%20Goldsmith.jpg)
+![](https://i.ormos.uk/82/a8/82a84e97528f5a4dc4bc7a800cc88f425f042587f6f87d8858362cd8196d9ae7.jpg)
 
 *Christopher Goldsmith* 
 
@@ -96,7 +96,7 @@ In game two, both players had [Sylvan Caryatid](https://web.archive.org/web/2014
 
 **Brad Nelson (Mardu Midrange) - Carlo Falcis (Abzan Midrange)** 
 
-![](http://media.wizards.com/2014/events/gpla14/QF%20-%20Falcis.jpg)
+![](https://i.ormos.uk/39/d4/39d4e91549ec2c3b0227cbd2f118b27948bb253c6a20e63f04725a417850a91f.jpg)
 
 *Carlo Falcis* 
 
@@ -104,7 +104,7 @@ In game two, both players had [Sylvan Caryatid](https://web.archive.org/web/2014
 
 The first two games were quick. In game one, Falcis had a great draw, curving creatures into [Wingmate Roc](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), and Nelson was unable to answer them. In game two, Falcis had to mulligan down to five and didn't stand a chance, especially since Nelson killed off all of Falcis' creatures right away to prevent a [Wingmate Roc](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) trigger. 
 
-![](http://media.wizards.com/2014/events/gpla14/QF%20-%20Brad%20Nelson.jpg)
+![](https://i.ormos.uk/2b/2b/2b2b1fc54500f20c9355f8669d55fcb77c77d2bf555c43d2f649fc04e9b2bb44.jpg)
 
 *Brad Nelson* 
 
@@ -116,7 +116,7 @@ The third game was closer, with the two players trading resources one-for-one fo
 
 **Eric Pei (Boss Sligh) - Isaac Sears (Abzan Aggro)** 
 
-![](http://media.wizards.com/2014/events/gpla14/QF%20-%20Sears.jpg)
+![](https://i.ormos.uk/57/43/5743f972560060fb9485b3cf9c8c25431c01628e2ffc60724ed1de70e1acc40d.jpg)
 
 *Isaac Sears* 
 
@@ -124,7 +124,7 @@ The third game was closer, with the two players trading resources one-for-one fo
 
 Early on in game one, Pei seemed to have the upper hand as he amassed an army of red weenies with [Akroan Crusader](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader) and [Hordeling Outburst](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst). Sears had bigger creatures, but they were far fewer in number, and it looked like he wouldn't be able to line up enough blockers. And then [Sorin, Solemn Visitor](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) came down. In a single attack, Sears gained 25 life, and turned around the game completely. Although it took a while for him to actually win, the game was single-handedly decided by Sorin. 
 
-![](http://media.wizards.com/2014/events/gpla14/QF%20-%20Pei.jpg)
+![](https://i.ormos.uk/40/52/405226fa132317bfb8cc5459eb57fa1359974f5fcb5d0ad9c56cb2bb0ae6dbd7.jpg)
 
 *Eric Pei* 
 

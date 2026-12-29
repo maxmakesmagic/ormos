@@ -113,6 +113,6 @@ Yet he wears it proudly at night, when Peter tells them he has a surprise for th
 
 In the flickering candlelight, Kellan thinks he sees Ruby tear up. But she wipes them away the second he spots her, and the two of them say no more of this sacred moment.
 
-![](https://media.wizards.com/2023/images/daily/HQuacqilEI.jpg)
+![](https://i.ormos.uk/60/de/60ded85530c75cb3629658b016eb084b335477d70c3b2c55b8b4b41ddcd2467d.jpg)
 
 Art by: [Julie Dillon](https://web.archive.org/web/20230811000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Julie%20Dillon%22])

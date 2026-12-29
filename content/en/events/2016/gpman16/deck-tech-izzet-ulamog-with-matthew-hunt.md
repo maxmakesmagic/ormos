@@ -63,7 +63,7 @@ I had seen decks with [Ulamog, the Ceaseless Hunger](https://web.archive.org/web
 
 # The Player
 
-![](http://media.wizards.com/2016/events/gpman16/GPMan16_MatthewHunt.jpg)  
+![](https://i.ormos.uk/cb/8b/cb8b9a49563857bf4fac30b6580771ef54eaeb883d3c5ddce9b1f774af0e0c57.jpg)\
 *Matthew Hunt*
 
 Matthew Hunt is a 27-year old engineer from the UK. He currently lives just outside Manchester, so this Grand Prix could be considered to be on his home turf.

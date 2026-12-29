@@ -60,7 +60,7 @@ Likewise, Silva is a relative newcomer to the profession stage. Silva made Top 1
 
 ### **The Games**
 
-**![](http://media.wizards.com/2016/events/gpsan16/Semis_John_Chavarria.jpg)**
+**![](https://i.ormos.uk/74/ed/74eda2832f964a22fd00b13001874daa9a9fbba86221a8224ddf88be42433d80.jpg)**
 
 **Semifinals #2: Victor Silva (BG Delirium) vs John Chavarria (UW Flash)**
 
@@ -76,7 +76,7 @@ Silva sacrificed a Clue at end of Chavarria's turn, then added another with [Evo
 
 Chavarria casts a second [Reflector Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) on [Tireless Tracker](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) and attacked with Gideon once more. Silva used [Traverse the Ulvenwald](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) to tutor for [Noxious Gearhulk](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Gearhulk) to kill the [Reflector Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage). Chavarria used [Stasis Snare](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare) on the Gearhulk to remove it from the battlefield and attack once more with Gideon.
 
-![](http://media.wizards.com/2016/events/gpsan16/Semis_Victor_Silva.jpg)
+![](https://i.ormos.uk/43/ae/43ae167638bc8755a1712e3e12834be2ce2d2cc271f1011c0c4ddc16ea9556db.jpg)
 
 Silva cast an Inshkanah, Grafwidow with Delirium, gaining three little spiderlings. Chavarria, in turn cast [Bruna, the Fading Light](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bruna%2C+the+Fading+Light), reanimating an [Archangel Avacyn](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn), balancing the board. Silva recast his [Tireless Tracker](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), which Chavarria resumed his attack with Bruna.
 
@@ -92,7 +92,7 @@ Both Brazilian, the two have known each other for a while; in face, Melamed had 
 
 Dos Santos had chosen to battle with a relatively stock Black-Green Delirium deck. Melamed, as featured in a deck tech, was on a unique Blue-Red [Fevered Visions](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions) [deck](/en/events/2016/gpsan16/deck-tech-jonathan-melameds-blue-red-fevered-visions).
 
-![](http://media.wizards.com/2016/events/gpsan16/Semis_Jonathan_Melamed.jpg)
+![](https://i.ormos.uk/1f/fc/1ffcd6fa00073a0444eede3f4cfe3fd82ef96533c798cc52873597e805fefabc.jpg)
 
 ### **The Games**
 
@@ -112,7 +112,7 @@ Dos Santos cast [Ishkanah, Grafwidow](https://web.archive.org/web/20161030000000
 
 Both players kept their hands in Game 3, with Dos Santos on the play. He resolved a Turn 2 [Grim Flayer](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer), which Melamed chose to instantly kill with [Lightning Axe](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe). Dos Santos started to focus on building out his mana base to resolve a board stabiliser. Meanwhile Melamed resolved a [Thermo-Alchemist](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist), followed by a [Stormchaser Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage).
 
-![](http://media.wizards.com/2016/events/gpsan16/Semis_Eduardo_Dos_Santos.jpg)
+![](https://i.ormos.uk/7f/46/7f4624f330fe1119c6c495443a4db325e96d3060d8b10cb146b42e87b1241843.jpg)
 
 Dos Santos cast a second [Grim Flayer](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer). Melamed used [Collective Defiance](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Defiance) to kill the Flayer, deal three damage to his opponent, and trigger both the [Stormchaser Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage) and [Thermo-Alchemist](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist).
 

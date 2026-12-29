@@ -87,7 +87,7 @@ render_recovery:
 
 In *Jump In!*, you select themed packets to build a ready-to-play deck. There are hundreds of potential combinations, and each packet has some built-in variance, so you never know what to expect next!
 
-![Splash image with a werewolf and Jaxis, the Troublemaker](https://media.wizards.com/2022/images/daily/kq6ke4cevj4.jpg)
+![Splash image with a werewolf and Jaxis, the Troublemaker](https://i.ormos.uk/42/8c/428c3196cf5df797490b5c8c0895dcb8cc7a6a78434b5d15cd06e37a29ffaa86.jpg)
 
 # *Jump In!* Event Details
 

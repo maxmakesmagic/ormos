@@ -93,7 +93,7 @@ The Boros Legion tends to comes crashing out of the gates strong and proud—whi
 
 Pick up a sword and get ready for battle—it's Boros time!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc233_wojekhal.jpg)
+![](https://i.ormos.uk/a0/dd/a0dd6b98b8ccf1c63447e5ffc9ec1199c6700fdce048495d1e699841afd1c0d0.jpg)
 
 [Wojek Halberdiers](https://web.archive.org/web/20130205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wojek+Halberdiers) | Art by [Nic Klein](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Nic%20Klein%22%5D)
 
@@ -157,7 +157,7 @@ Boros is all about attacking—and that's exactly what this deck aims to do. It'
 
 The key element of Boros is to curve out, especially if you're playing with battalion cards. You want to get your battalion active as fast as possible by playing creatures on the first three turns of the game, and often you want to be sure to not trade off your creatures early on, so your battalion remains active. This deck only has one creature with battalion, so it's a little different, but even then, it's important to keep that goal in mind. The Boros Legion wants to stick together. They have power in numbers!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc233_assemblethelegion.jpg)
+![](https://i.ormos.uk/a3/47/a347a85d96ffdc01057d21b6eafcede5545ac9c8cc247222c0c7c7707bbe8856.jpg)
 
 [Assemble the Legion](https://web.archive.org/web/20130205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion) | Art by [Eric Deschamps](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Eric%20Deschamps%22%5D)
 
@@ -1231,10 +1231,10 @@ Talk to you next week!
 Gavin  
 [@GavinVerhey](https://twitter.com/GavinVerhey)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_TopLeft.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button01_Static.jpg)](https://web.archive.org/web/20130205000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13)
+![](https://i.ormos.uk/ea/cb/eacb654e76073237431714fe6b58b37145814a146262b1f986dd01ea56af3e23.jpg)[![](https://i.ormos.uk/9d/64/9d6449f9fa0b6d37b600b30f6f499b445e9ef67b2a23e7cee86cf501529b0abc.jpg)](https://web.archive.org/web/20130205000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Middle.jpg)
+![](https://i.ormos.uk/69/62/696213ba13874751e2994ddb112f8dbd067f83d1447cbe87212e44dea10d0f3c.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Right.jpg)
+![](https://i.ormos.uk/f2/53/f253cfa97eab327a47a796bc75a1195baee7be5b5aaa9948f31b72d5e578afbc.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button02_Static.jpg)](https://apps.facebook.com/magicfantasyprotour/)
+[![](https://i.ormos.uk/ac/b4/acb4c9bdb10e2a81581655fb6e3d482f14b02cf9ace40c5e53bcdfda20dea355.jpg)](https://apps.facebook.com/magicfantasyprotour/)

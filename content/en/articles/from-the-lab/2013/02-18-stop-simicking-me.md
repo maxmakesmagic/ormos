@@ -91,7 +91,7 @@ render_recovery:
 ---
 Welcome, Laboratorians! It's time for Simic Week, and I've got a pair of awesome decks for you today. The Simic may be the most combo-loving guild in all of Ravnica, and I had no shortage of suitable cards to work with. The hard part was paring down all the fun ideas into two decks. (In fact, you might see a few more Simic-based decks in the coming months.) Eventually, I managed to create two beautiful feats of biomancy, thanks to some help from an old graftmage's notebook.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl235_biovisionary.jpg)
+![](https://i.ormos.uk/91/44/9144ec0015a33ebd2c12af0bd3b8b5b7c76e6e508de062709adc56dbe180af39.jpg)
 
 [Biovisionary](https://web.archive.org/web/20130218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biovisionary) | Art by [Ryan Barger](https://web.archive.org/web/20130218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Ryan%20Barger%22%5D)
 
@@ -175,7 +175,7 @@ You Say You Want an Evolution
 
 For Simic Week, I couldn't resist coming back to one of my *Gatecrash* preview cards: [Ooze Flux](https://web.archive.org/web/20130218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ooze+Flux). Many people have noted [Ooze Flux](https://web.archive.org/web/20130218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ooze+Flux)'s awesome synergy with evolve, and what better deck for Simic Week than one taking their signature mechanic and cranking it up to eleven? 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl235_oozeflux.jpg)
+![](https://i.ormos.uk/92/b5/92b5d4b30029afe2fe3960d6058cf9dbca7ab4eca8313627941474b995658e34.jpg)
 
 [Ooze Flux](https://web.archive.org/web/20130218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ooze+Flux) | Art by [Zoltan Boros](https://web.archive.org/web/20130218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Zoltan%20Boros%22%5D)
 
@@ -250,7 +250,7 @@ Evolve or Die
 
 It's time for a Simic-on-Simic battle in the arena. On one side, we have a genius of biomancy, a true visionary in his field. On the other, we have... a big pile of living Ooze. It's survival of the fittest today, and all mutations are allowed.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl235_bioflux.jpg)  
+![](https://i.ormos.uk/be/19/be199b2ff0abb681b594b6895b0132bdf1840816da288b696d6255f5f172a1c6.jpg)
 
 Game 1
 

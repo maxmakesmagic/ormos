@@ -95,7 +95,7 @@ All I know is that I will need at least three copies of [the green Commander dec
 
 Matej Zatlkaj has been playing excellent *Magic* over the past several seasons with deep runs at multiple Pro Tours, including his second career Pro Tour Top 8 at [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour) and a Top 16 finish at [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour). It has been enough for him to remain comfortably at Gold in the [Pro Player's Club](https://web.archive.org/web/20141031000000/http://magic.wizards.com/en/content/pro-players-club), but with being a regular member of the video coverage team at European Grand Prix these past few seasons, the ability to transform that into Platinum has been challenging.
 
-![](http://media.wizards.com/2014/images/daily/player_trophy_gp_stockholm_zatlkaj.jpg)
+![](https://i.ormos.uk/6b/55/6b552a1cc0053fcfd52c2f446e7f62b1af05ac07c29e1bc48841ef6060ec0586.jpg)
 
 *Matej Zatlkaj, Grand Prix Stockholm champion*
 

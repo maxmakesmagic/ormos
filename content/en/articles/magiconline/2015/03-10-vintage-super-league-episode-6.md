@@ -73,14 +73,14 @@ View Vintage Super League decklists [here](/en/articles/magiconline/2015/02-25-v
 
 * * *
 
-![](http://media.wizards.com/2015/mtgo/img1_VSL_3-10.jpg)
+![](https://i.ormos.uk/67/85/6785a6754dc8326c09985472a0fd8fcc136ce90d77e980e3e93692960f5fb630.jpg)
 
 Our feature match this week spotlights a couple of guys who haven’t been full-time pros in well over a decade. Both are in the Hall of Fame, both have stayed associated with the game in non-playing roles and both also—of course—play a lot of Vintage. At 2-3 Bob needs a win to stay solidly in the playoff hunt, while Randy is just hoping that previous weeks are a good indicator of future performance because his last three opponents after Bob are the bottom three in the standings right now.
 
-![](http://media.wizards.com/2015/mtgo/img2_VSL_3-10.jpg)
+![](https://i.ormos.uk/ae/31/ae31ffadbda35ae4b1f503607dcd86be35d92cfcd5f4933590bed8d526205b4f.jpg)
 
 ![](https://i.ormos.uk/3a/3c/3a3c59cd798bea5fa81dc3bd71c973ab77e69b486a198890dfcaba509916fe14.jpg)
 
-![](http://media.wizards.com/2015/mtgo/img4_VSL_3-10.jpg)
+![](https://i.ormos.uk/e5/92/e592ff45e4598e189bbcd8bd86515a60d4cd6692ad2fd9787cc22e4ff7cdd76a.jpg)
 
 Watch the Vintage Super League Tuesday nights at 6:00 p.m. Pacific (UTC-8) on [twitch.tv/magic](http://www.twitch.tv/magic)!

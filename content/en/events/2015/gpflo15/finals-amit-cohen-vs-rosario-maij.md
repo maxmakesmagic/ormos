@@ -72,7 +72,7 @@ He did eventually find a [Conifer Strider](https://web.archive.org/web/201505170
 
 Cohen tried to stay in the game with [Hunt the Weak](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) and he found a second blocker, but strength in numbers ([Qarsi High Priest](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qarsi+High+Priest), [Ojutai Interceptor](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai+Interceptor), [Vulturous Aven](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Aven), a Morph creature, [Elusive Spellfist](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elusive+Spellfist), and [Dutiful Attendant](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Attendant)) eventually overwhelmed him the following turn, and that provided Maij with the lead!
 
-![](http://media.wizards.com/2015/events/gpflo15/finals_cohen.jpg)  
+![](https://i.ormos.uk/a2/44/a2443b21412f113e1d842374e04983d5934bddf6adb43aa1655a9ccacf0b8299.jpg)\
 *Amit Cohen*
 
 **Game 2**
@@ -87,7 +87,7 @@ This time around, Cohen went down to six while Maij kept his opening seven. Cohe
 
 Unfortunately for Cohen, Maij had a great defender with [Custodian of the Trove](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Custodian+of+the+Trove), and it held Cohen's attacker at bay. Things got worse for Cohen when his deck wouldn't provide him with a fourth land. With five cards in hand that all cost 4 mana or more, he was forced to watch Maij pull ahead and once again play the numbers game, flooding the board with creatures.
 
-![](http://media.wizards.com/2015/events/gpflo15/finals_maij.jpg)  
+![](https://i.ormos.uk/8a/44/8a447a6a36c86116861b26bf9cf20448f4d36820cf6f473b533fa6f534120f23.jpg)\
 *Rosario Maij*
 
 Cohen's deck added insult to injury, providing him with [Blossoming Sands](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blossoming+Sands), undoubtedly a land, but still not helping him to put up more of a board presence. At the same time, Maij picked apart Cohen's life totals with a [Lotus Path Djinn](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Path+Djinn) that flew over the few blockers Cohen had.

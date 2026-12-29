@@ -156,15 +156,15 @@ New stickers to express yourself during matches:
 
 *   Ellywick sticker
 
-    ![Ellywick sticker](https://media.wizards.com/2021/images/daily/1DT3eIJFLn.png)
+    ![Ellywick sticker](https://i.ormos.uk/57/fd/57fd1c984ffd9258921239888bd21915940d2e3bca051cba8d9c9cb7465e7ff6.png)
 
 *   Beholder sticker
 
-    ![Beholder sticker](https://media.wizards.com/2021/images/daily/E5hoX24yiA.png)
+    ![Beholder sticker](https://i.ormos.uk/d6/ab/d6abbf44d1a6c0953b43bcecd717432ef0dc60f318888c288740b617b0f2b1a1.png)
 
 *   Mind Flayer sticker
 
-    ![Mindflayer sticker](https://media.wizards.com/2021/images/daily/brbNsf5mJA.png)
+    ![Mindflayer sticker](https://i.ormos.uk/93/c0/93c03c1f182e349a297aedd1f0e9248d64991572f6b7f35344bbfe0fc10879f0.png)
 
 ## Beholder Bundle
 

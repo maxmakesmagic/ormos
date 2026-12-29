@@ -84,7 +84,7 @@ Let's take a look at Martial Law.
 
   
 
-![](http://media.wizards.com/images/magic/daily/arcana/1082_martiallaw.jpg) 
+![](https://i.ormos.uk/4f/3e/4f3ea9ce42d22538be05b8d12b2d4a937c7dfc09158bb9aff5e8ed921b90ca90.jpg)
 
 Martial Law | Art by [Tyler Jacobson](https://web.archive.org/web/20121016000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22tyler%20jacobson%22])
 
@@ -94,6 +94,6 @@ Now, where would you expect a card like Martial Law to take place? Do you see an
 
   
 
-![](http://media.wizards.com/images/magic/daily/arcana/1082_azoriusguildgate.jpg) 
+![](https://i.ormos.uk/b7/b5/b7b53c23220a64e284f14a6b5df71f7197744f3b482dd5828e55b2f94ea7e9e6.jpg)
 
 Azorius Guildgate | Art by [Drew Baker](https://web.archive.org/web/20121016000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22drew%20baker%22])

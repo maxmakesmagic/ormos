@@ -67,7 +67,7 @@ I played *Magic* back in 1997.
 
 I often have to remind myself of this fact, as my go-to answer when asked "When did you start playing *Magic*?" is usually "2008-ish." But the truth is that I did play back in the day. I just didn't play in the same way I do now. Back then I owned some cards, had a best friend who also played, but wasn't aware or interested in tournament *Magic*. Additionally, Limited wasn't nearly at the place it is now, so that particular hook wasn't quite ready to be set either.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SnakeBasket750pxby250px.jpg)
+![](https://i.ormos.uk/35/6c/356cf333e13114b50ff8fa44e23ff5902bd187621224164bc462ec531cf310d3.jpg)
 
 [Snake Basket](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+Basket) | Art by [Roger Raupp](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Roger+Raupp%22%5D)
 
@@ -101,7 +101,7 @@ It was in the downstairs of Jeh's parents' house that we sat on the floor and pl
 
 I frequented a weekly game night at a video game studio that Ryan worked at. By now, I had settled into a career as a software tester at a major telecommunications company. Ryan had bounced around to a few different jobs, but ultimately stuck in the field of game design.
 
-![](http://media.wizards.com/2015/images/daily/cardart_IncandescentSoulstoke750pxby250px.jpg)
+![](https://i.ormos.uk/36/bf/36bf502f994f7dca3c9c7cee0da54ea68746c8dec0c3f1c2840e649593789362.jpg)
 
 [Incandescent Soulstoke](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incandescent+Soulstoke) | Art by [Todd Lockwood](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Todd+Lockwood%22%5D)
 

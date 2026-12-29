@@ -93,13 +93,13 @@ Once you've joined the Brawlidays event, you'll have access to a Brawl queue tha
 
 But the event structure isn't the only thing we're experimenting with . . .
 
-![](https://media.wizards.com/2019/images/daily/Brawlidays.png)
+![](https://i.ormos.uk/c1/b1/c1b1bd601cf480a62f0da073dc2282ef741ee4c956feead0c83492d0fb998d8b.png)
 
 For our Commander aficionados out there, this is probably a familiar face—which is exactly why we're adding [Rhys the Redeemed](https://web.archive.org/web/20191210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) to *MTG Arena* for play in *both* Brawl and Historic. In Brawl, you'll be able to use [Rhys the Redeemed](https://web.archive.org/web/20191210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) as your commander *or* slot him into any deck that shares the appropriate color identity. We know this deviates from tabletop Brawl (which will remain Standard only), but just as we are with Historic, we're working closely with R&D to find ways that we can expand *MTG Arena*'s available card pool to bring more fun and exciting experiences to our game.
 
 Players who join Brawlidays will receive a copy of [Rhys the Redeemed](https://web.archive.org/web/20191210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) after earning their first win in the event, and Rhys will also be craftable using Wildcards for players looking to complete a playset for Historic play.
 
-![](https://media.wizards.com/2019/images/daily/Rhys.png)
+![](https://i.ormos.uk/ef/75/ef75748e548c2b2f141b2e233a56390fd2a955050172f01ae5fe12be5bcd463b.png)
 
 # Historic
 
@@ -132,7 +132,7 @@ We're bringing the Artisan format (common and uncommon cards only) to Historic n
 
 ***Dominaria* Ranked Draft**: January 3–January 16
 
-![](https://media.wizards.com/2019/images/daily/DOM%20Ranked.png)
+![](https://i.ormos.uk/a1/da/a1daafbf9fd8fa54204ad5480afecceb4e31512cb539a8ce686a9a83beb26ceb.png)
 
 Yes, *Dominaria* Draft will be returning with the new year and will follow the same entry fee, event structure, and rewards as our other Ranked drafts. We know that this has been one of the most popular Limited environments in recent years (if not, ever) and is also a great way for players to expand their Historic collection.
 
@@ -156,11 +156,11 @@ The event will cost 10,000 gold or 2,000 gems to enter, and players can play unt
 
 As we continue to expand on the variety of events and formats that *MTG Arena* is looking to support, we're aware that it has become quite daunting to keep track of which New Deck is your *new* New Deck versus the New Deck that is your *Brawl* New Deck, when actually the deck you were thinking of was Imported Deck (3).
 
-![](https://media.wizards.com/2019/images/daily/Naming.png)
+![](https://i.ormos.uk/d4/8e/d48e23d7b9d1ccfe9ce44c107c37349e1109ed64a0caabf7df17acca8e5ac465.png)
 
 Questionable decisions regarding deck naming aside, starting with the December game update, you'll be able to sort your decks by format, color identity, alphabetical or last modified, search for them by name—or a combination of the above.
 
-![](https://media.wizards.com/2019/images/daily/Decks.png)
+![](https://i.ormos.uk/45/7d/457d3e9692d931193f24be35b26d2bb2248f1611a6d311ad55791b2e45185fe9.png)
 
 While we have a few more quality-of-life improvements planned for the December game update, this is one we wanted to call out in particular because we know it's been something players have been requesting for quite some time!
 

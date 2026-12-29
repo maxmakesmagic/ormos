@@ -66,19 +66,19 @@ Wilson had early discard and early removal to take both starting creatures from 
 
 Josh Utter-Leyton had a similar soul-crushing set against Shaun McLaren. When I asked him about it, his only response was, "I had to discard in both games." And that's not discard to discard spells like Jensen in his match-up—like, discard-cause-you-don't-have-land discard. Gross. McLaren advances.
 
-![](http://media.wizards.com/2014/events/gpla14/Martin%20Juza%20and%20Miguel%20Gatica.jpg)
+![](https://i.ormos.uk/0b/20/0b20cf11c9021bba4572444654eddf784ae0df79d42bc0853d34a5db792cdd41.jpg)
 
   
 
 Martin Juza and Miguel Gatica squared off with opposing Jeskai decks. Juza thinks the match-up is pretty dead even (I mean, it is a mirror), and if you can get your stuff online first, the opponent is forced to react to you—which is a distinct advantage. Juza pulled out the set and will be here tomorrow.
 
-![](http://media.wizards.com/2014/events/gpla14/Ben%20Stark.jpg)
+![](https://i.ormos.uk/7d/c2/7dc2ddb2fffd1e5eb68602701dac67d6a4cd703265241329833aa01c0e516d56.jpg)
 
   
 
 Ben Stark was the next on the chopping block. When I had passed the match earlier, he was saying to his opponent, Joseph Pei, "I'm just going to kill myself for you." He was referring to the ridiculous amount of pain lands he was drawing in the match. But, for Stark, it was still meant to be. Though there was tons of early trading in all the games, Stark had the digging to keep the pressure up. When Pei ran out of stuff to do, Stark was still chugging along. Slow and steady wins the race, and earns a Day 2 seat.
 
-![](http://media.wizards.com/2014/events/gpla14/Stanislav%20Cifka%20and%20Sean%20Brickley.jpg)
+![](https://i.ormos.uk/eb/28/eb2813461d087366448950f70f6b4ccc23fa3a5b48097c02553716952b2166ba.jpg)
 
   
 
@@ -88,7 +88,7 @@ Against Abzan, if he can avoid things like [Anafenza, the Foremost](https://web.
 
 "I don't think the deck is that good, though," Cifka said. But as I learned from his partner in crime, Ivan Floch, even decks they call "not good" can make it to the Pro Tour Top 8. So who knows?
 
-![](http://media.wizards.com/2014/events/gpla14/Tom%20Martell%20versus%20Sam%20Pardee.jpg)
+![](https://i.ormos.uk/c0/9d/c09d66546fe07eb66af25888f52328d244d8f16ab3053ea1542f4203ef429954.jpg)
 
   
 
@@ -96,7 +96,7 @@ Tom Martell and Sam Pardee went to three games after some late-in-the-day, brain
 
 The last match to finish was Reid Duke's—which was extremely tense. There were tons of green flowing on both sides of the game. At a certain moment, there were a grand total of seven [Sylvan Caryatid](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)s between the players. 
 
-![](http://media.wizards.com/2014/events/gpla14/Reid%20Duke%20against%20Jordan%20Stoltz.jpg)
+![](https://i.ormos.uk/3a/fd/3afd7ff3f91cde788ce457809d9c45a59fbcad8293a0254cfaea956a01ade6f9.jpg)
 
   
 

@@ -62,7 +62,7 @@ However, with the release of *Ixalan* and the Standard rotation, Procession deck
 
 That's all changed at Pro Tour *Ixalan.* Up and down the tables, [Anointed Procession](https://web.archive.org/web/20171103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Procession) is making its presence known, as tokens swarm the board and [Hidden Stockpile](https://web.archive.org/web/20171103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Stockpile) spills its contents turn after turn. In a format loaded with powerful creatures like [Bristling Hydra](https://web.archive.org/web/20171103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra) and giant [Longtusk Cub](https://web.archive.org/web/20171103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub)s, a tokens strategy backed up by [Anointed Procession](https://web.archive.org/web/20171103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Procession) does a great job holding attackers at bay while building an overwhelming board.
 
-![](https://media.wizards.com/2017/events/ptxln/AP-boardstate.jpg)
+![](https://i.ormos.uk/ff/aa/ffaae1333ab8098bdf94e55c4637d9052651950bc2f2b7c3ae09b9db3d331c7e.jpg)
 
 *Living the dream*
 

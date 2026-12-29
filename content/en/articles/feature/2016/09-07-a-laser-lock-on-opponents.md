@@ -82,7 +82,7 @@ Aetherflux Reservoir is a card asking a simple pair of questions: Do you have mo
 
 All of the best alternate win conditions have been built on straightforward questions. [Door to Nothingness](https://web.archive.org/web/20160907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness) asks for a double rainbow of mana. [Mortal Combat](https://web.archive.org/web/20160907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal+Combat) asks for a well-stocked graveyard. Most appropriately, [Test of Endurance](https://web.archive.org/web/20160907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance) asks if you have 50 or more life.
 
-![](http://media.wizards.com/2016/images/daily/CP20160907_Banner.png)
+![](https://i.ormos.uk/4e/05/4e057f6416a6470b84c72a808e0dc4e2cd8156fd1c7374a7cb4e4fae8759b70f.png)
 
 (Pro tip: If you're excited by Aetherflux Reservoir, then [Test of Endurance](https://web.archive.org/web/20160907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance) is right for you. See your [local game store](https://web.archive.org/web/20160907000000/http://locator.wizards.com/) for details.)
 
@@ -246,7 +246,7 @@ Depending on what you need, [Thalia's Lancers](https://web.archive.org/web/20160
 
 Commander wouldn't be Commander without Aetherflux Reservoir and big, over-the-top spells. Both [Exsanguinate](https://web.archive.org/web/20160907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate) and [Debt to the Deathless](https://web.archive.org/web/20160907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debt+to+the+Deathless) are among the best plays to sequence into Atherflux Reservoir. By gaining life slowly over the game, staying ahead even if you're not really rocketing above the 40 you start with, you can afford to delay firing a deadly drain spell until the last moment. Even better, if opponents haven't seen the deck before, nobody will care about Aetherflux Reservoir hanging out if you're at 30 life—but you're in a position to fire it off after [Debt to the Deathless](https://web.archive.org/web/20160907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debt+to+the+Deathless) not only fills your life up but leaves others well below the 50-point threshold to survive a direct shot.
 
-![Aetherflux Reservoir](http://media.wizards.com/2016/images/daily/c4rd4r7_AN6AkSxNLQ.jpg)
+![Aetherflux Reservoir](https://i.ormos.uk/9a/56/9a56cf8b058bd3b4166f9c565cec12ad9433980a0a0b960acf792ebd9f16491e.jpg)
 
 Aetherflux Reservoir | Art by [Cliff Childs](https://web.archive.org/web/20160907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 

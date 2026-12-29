@@ -274,7 +274,7 @@ If you've ever wanted to flip your deck over, haphazardly spread it across the t
 
 But I'm getting ahead of myself. We can't just skip forward like that. First, let me zap you back in time to the beginning.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc216_counterflux.jpg)  
+![](https://i.ormos.uk/30/22/30222d071721f0dc599f8ea0b2279d8548a6300e1c47b3fbe8cd2897a6fdd65c.jpg)
 
 For this week, I asked for you to submit your favorite build-around strategies using *Return to Ravnica* cards. I received a lot of awesome submissions, with everything from Epic Experiment decks to Azor's Elocutors decks to Search the City decks to Fencing Ace decks and more. If you're looking for some *Return to Ravnica* inspiration (but not *Return to Ravnica* Inspiration) then you won't want to miss the end of this article. But in the meantime, there's a deck to tweak. There are creatures to cast. And, most importantly, there are libraries to flip onto the battlefield. 
 
@@ -489,7 +489,7 @@ This is the primary card you're ramping into. One awesome thing about this deck 
 Jace is fantastic in this deck because he's a permanent who draws you cards, and also has some versatility. Tamiyo has similar properties—and is usually even better. Why? Because of one little word on Tamiyo's middle ability:
 
   
- ![](http://media.wizards.com/images/magic/daily/rc/rc216_tamiyo_text.jpg)  
+ ![](https://i.ormos.uk/62/b6/62b63d82a5f35b40fdcf39ac8c25725f6c83341e46830f23747c228acc00e10f.jpg)
 
 Between all the mana elves, Axebane Guardians, and even Doorkeeper, Tamiyo's -2 can consistently be even more crazy than Jace's! Drawing two or three cards will often be the norm, and drawing four or more cards isn't that uncommon. She can dig you right to your gas. And, like Jace, her +1 ability helps protect you if you just need to buy time. 
 
@@ -1321,4 +1321,4 @@ Gavin
 
 * * *
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Top_2.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_RightOfButton.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Bottom.jpg)
+![](https://i.ormos.uk/8e/ce/8ece3149d9ccfe8bba7af4f8cd62c098b6cd922b2f45a1a65ed239dc707166fc.jpg) ![](https://i.ormos.uk/6f/53/6f53e43ba9e54ba4dc56735a15cf36772847783f2fcc56443e3c4f38e44b1623.jpg) [![](https://i.ormos.uk/83/55/83558896f937dd5697039250b65439718a41c2954cf95a7c401671b343a85f5e.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/d3/c2/d3c2f2ad9f87eacc5fe8ee64fc49d287f97dbdb175c9c64593c583d58e2d54c8.jpg) ![](https://i.ormos.uk/42/14/4214ac2c49b31e4b503eaf7a29c84431218e2258b1729a7a4cb07ea0ca36d456.jpg)

@@ -79,7 +79,7 @@ render_recovery: []
 ---
 From Beadle & Grimm's, known for their immersive, bespoke D&D products and as the team that launched the *Kamigawa: Neon Dynasty* Platinum and Silver Editions, comes the *Secret Lair x Beadle & Grimm's Here Be Dragons* limited-edition drop that combines seven epic Dragon cards with a coordinated set of must-have accessories in a presentation sure to surprise!
 
-![Here Be Dragons Secret Lair x Beadle & Grimm's drop showing Old Gnawbone Dragon card in rulebook treatment, B&G box, and metal dragon figurine life counter](https://media.wizards.com/2022/images/daily/3vmnty98rhb.jpg)
+![Here Be Dragons Secret Lair x Beadle & Grimm's drop showing Old Gnawbone Dragon card in rulebook treatment, B&G box, and metal dragon figurine life counter](https://i.ormos.uk/b0/a4/b0a4301c290715de52d33518de53de4af7b9e492d6b429c7200b1b03e83af660.jpg)
 
 **Contents**:
 

@@ -206,7 +206,7 @@ I wasn't sure whether to even list *Mirage* block as a faction block, but regard
 
 **Faction Letter Grade: D+**
 
-![](https://media.wizards.com/2018/images/daily/cardart_INV_Coalition-Victory.jpg)
+![](https://i.ormos.uk/cc/32/cc3234db7e8c1252cadae43640b520cf5e1909a217c52544645f87e8a152bc55.jpg)
 
 [Coalition Victory](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Victory) | Art by: [Eric Peterson](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Peterson%22%5D)
 
@@ -299,7 +299,7 @@ All the *Ravnica* sets take place on the city world of Ravnica, and the factions
 
 **Faction Letter Grade: A**
 
-![](https://media.wizards.com/2018/images/daily/cardart_DIS_Momir-Vig-Simic-Visionary.jpg)
+![](https://i.ormos.uk/f0/6f/f06f80855c7024411ba3b4057bd82c287500f42265dcf515986d268be7556105.jpg)
 
 [Momir Vig, Simic Visionary](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=107506) | Art by: [Zoltan Boros and Gabor Szikszai](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zoltan+Boros+%26+Gabor+Szikszai%22%5d)
 
@@ -336,7 +336,7 @@ This block takes place on the plane of Lorwyn. It's another tribal-based faction
 
 **Faction Letter Grade: B-**
 
-![](https://media.wizards.com/2018/images/daily/cardart_LOR_Amoeboid-Changeling.jpg)
+![](https://i.ormos.uk/e9/3a/e93a92c845c6032d01f1aeafdf9def06ac459bf7b38c39c8d8846f0cb7e715d2.jpg)
 
 [Amoeboid Changeling](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling) | Art by: [Nils Hamm](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Nils%20Hamm%22%5D)
 
@@ -380,7 +380,7 @@ This was another set I wasn't sure if I was supposed to include. It carried over
 
 **Faction Letter Grade: D-**
 
-![](https://media.wizards.com/2018/images/daily/cardart_EVE_Gilder-Bairn.jpg)
+![](https://i.ormos.uk/a5/ff/a5ff8e363b9e5298611f5f1b9dc2fb2203d047b1e843aae2beede458ab47ec8b.jpg)
 
 [Gilder Bairn](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilder+Bairn) | Art by: [Nils Hamm](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Nils%20Hamm%22%5D)
 
@@ -408,7 +408,7 @@ This block takes place on the world of Alara, but it has been split into five un
 
 **Faction Letter Grade: B**
 
-![](https://media.wizards.com/2018/images/daily/cardart_ALA_Rafiq-of-the-Many.jpg)
+![](https://i.ormos.uk/91/90/9190dddb0bdea1e2e6cc29fa731b02726271c08310e5d02280d377878b5936d0.jpg)
 
 [Rafiq of the Many](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=174948) | Art by: [Michael Komarck](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -431,7 +431,7 @@ This block takes place on the world of Mirrodin as the Phyrexian's invade it and
 
 **Faction Letter Grade: B+**
 
-![](https://media.wizards.com/2018/images/daily/cardart_NPH_Elesh-Norn-Grand-Cenobite.jpg)
+![](https://i.ormos.uk/9f/60/9f6020318c5efceda4a780d4240ef3aa00f968341e2b53f0a041da03b7ca27de.jpg)
 
 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite) | Art by: [Igor Kieryluk](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -459,7 +459,7 @@ This block took place on the Gothic horror plane of Innistrad, and its factions 
 
 **Faction Letter Grade: A-**
 
-![](https://media.wizards.com/2018/images/daily/cardart_ISD_Stromkirk-Noble.jpg)
+![](https://i.ormos.uk/89/8e/898e571a3851b2309d01a66d3649cbd1fee243a4ca11868a90a14b4bbd658db5.jpg)
 
 [Stromkirk Noble](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromkirk+Noble) | Art by: [James Ryman](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22James%20Ryman%22%5D)
 
@@ -487,7 +487,7 @@ This block takes place on the warlord world of Tarkir. The five factions are all
 
 **Faction Letter Grade: A-**
 
-![](https://media.wizards.com/2018/images/daily/cardart_KTK_Monastery-Swiftspear.jpg)
+![](https://i.ormos.uk/4a/07/4a074b5b711fc8861a83bc4ce74c020b6f92fd5cfe51e52ed08c3720decd066c.jpg)
 
 [Monastery Swiftspear](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) | Art by: [Steve Argyle](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSteve%5D+%5BArgyle%5D)
 
@@ -515,7 +515,7 @@ This set takes place on Tarkir, but in a divergent timeline. The clans still exi
 
 **Faction Letter Grade: B+**
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Kolaghans-Command.jpg)
+![](https://i.ormos.uk/f6/b9/f6b95b65e7a8d85e0940544db40e03cc172c59db9ccd682ddeca7688e31eecac.jpg)
 
 [Kolaghan's Command](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command) | Art by: [Daarken](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDaarken%5D)
 
@@ -538,7 +538,7 @@ The original visit to Zendikar wasn't faction based, but the return was, as we h
 
 **Faction Letter Grade: C+**
 
-![](https://media.wizards.com/2018/images/daily/cardart_BFZ_Ulamog-the-Ceaseless-Hunger.jpg)
+![](https://i.ormos.uk/21/07/2107cffb697fe49ff3e8f9f90db63551e06d5eb460f720283e581e553873a42d.jpg)
 
 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) | Art by: [Michael Komarck](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Michael%20Komarck%22%5D)
 
@@ -561,7 +561,7 @@ The first set in the block, *Kaladesh*, wasn't about conflict, but the second se
 
 **Faction Letter Grade: C**
 
-![](https://media.wizards.com/2018/images/daily/cardart_AER_Glint-Sleeve-Siphoner.jpg)
+![](https://i.ormos.uk/a1/9e/a19edc70599cfc6829775bcb79ad513c7bb45bd62e780f1e4a42de8d10477579.jpg)
 
 [Glint-Sleeve Siphoner](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Siphoner) | Art by: [Greg Opalinski](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Greg%20Opalinski%22%5D)
 
@@ -589,7 +589,7 @@ This block took place on the world of Amonkhet and revolved around the city of N
 
 **Faction Letter Grade: C-**
 
-![](https://media.wizards.com/2018/images/daily/cardart_AKH_Regal_Caracal.jpg)
+![](https://i.ormos.uk/e6/cb/e6cba1b8466cc69f6cae862f31dec9549f9712ad478fb6088aa9d3bde33a1eac.jpg)
 
 [Regal Caracal](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regal+Caracal) | Art by: [Filip Burburan](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Filip%20Burburan%22%5D)
 
@@ -615,7 +615,7 @@ This block takes place on the world of Ixalan, and it's another tribe-based fact
 
 **Faction Letter Grade: B-**
 
-![](https://media.wizards.com/2018/images/daily/cardart_XLN_Hostage-Taker.jpg)
+![](https://i.ormos.uk/09/ee/09ee18b82fe80d1c60266d638a70ece08144479dada2636062778e0944e7eca0.jpg)
 
 [Hostage Taker](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostage+Taker) | Art by: [Wayne Reynolds](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wayne%20Reynolds%22%5D)
 
@@ -643,7 +643,7 @@ The factions were all distinctive, and the three-color factions were designed so
 
 **Faction Letter Grade: A-**
 
-![](https://media.wizards.com/2018/images/daily/cardart_UST_Animate-Library.jpg)
+![](https://i.ormos.uk/99/f8/99f8a4490181f694e29900f7fc62d84477a9457b0d3b441148f836ca3a63fefc.jpg)
 
 [Animate Library](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Library) | Art by: [Raymond Swanland](https://web.archive.org/web/20181015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raymond%20Swanland%22%5D)
 

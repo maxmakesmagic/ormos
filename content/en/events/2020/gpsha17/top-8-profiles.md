@@ -58,7 +58,7 @@ These eight players fought hard all weekend and made it through to the eliminati
 
 ### Takuma Morofuji
 
-![](http://media.wizards.com/2017/events/gpsha17/T8_TakumaMorofuji.jpg)
+![](https://i.ormos.uk/05/b2/05b2d2223b256ae06665ef81542881a43108023bfd8776468e4400aac449906f.jpg)
 
 **City, Country:** Fukuoka, Japan
 
@@ -88,7 +88,7 @@ Going 15 - 0 in the Swiss Rounds.
 
 ### Yuuya Watanabe
 
-![](http://media.wizards.com/2017/events/gpsha17/T8_YuuyaWatanabe.jpg)
+![](https://i.ormos.uk/b1/96/b1963db64fbd5ec65dc685b16a89057666d54294fe2a732ce6f43f2cf52a19a3.jpg)
 
 **City, Country:** Tokyo, Japan
 
@@ -148,7 +148,7 @@ My teammate's company successfully got listed and we are getting a free dinner!
 
 ### Lee Wing Tat
 
-![](http://media.wizards.com/2017/events/gpsha17/T8_LeeWingTat.jpg)
+![](https://i.ormos.uk/51/94/5194895b722cd40fa38d3d9744d21931faf56298c291a5a6cac63c09ae508599.jpg)
 
 **City, Country:** Hong Kong
 
@@ -208,7 +208,7 @@ Making Top 8 together with Lee Wing Tat from my local playtesting group, HBD, an
 
 ### Kelvin Chew
 
-![](http://media.wizards.com/2017/events/gpsha17/T8_KelvinChew.jpg)
+![](https://i.ormos.uk/a1/24/a124284d6690e76e8850f3ee73f90fe0a1d28147bb62ad6f9bb0cccc5b5a3bae.jpg)
 
 **City, Country:** Singapore
 
@@ -238,7 +238,7 @@ Lost Round 10 against Yam Wing Chun and then making the Top 8 together with him.
 
 ### Okada Naoya
 
-![](http://media.wizards.com/2017/events/gpsha17/T8_OkadaNaoya.jpg)
+![](https://i.ormos.uk/d7/ba/d7ba4d386748f30d6863529d79f4e64190d70b9ba2ef8a931995de8683bbf57b.jpg)
 
 **City, Country:** Nagano, Japan
 

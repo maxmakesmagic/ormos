@@ -194,7 +194,7 @@ Between all of this, a few things were starting to become clear. Here's how we g
 
 1.  **Dragons!**
 
-![Broodmate Dragon](http://media.wizards.com/2017/images/daily/c4rd4r7_B8aQdRlTlj.jpg)
+![Broodmate Dragon](https://i.ormos.uk/6f/a4/6fa4e425cbcd7fa21be1fed3dcf18c0569e6f31bb747757715dca28db9580ea5.jpg)
 
 [Broodmate Dragon](https://web.archive.org/web/20170817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) | Art by [Vance Kovacs](https://web.archive.org/web/20170817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Vance+Kovacs%22%5d)
 
@@ -206,7 +206,7 @@ So Dragons were a slam dunk, our initial proof-of-concept test builds looked gre
 
 1.  **Vampires!**
 
-![Bloodlord of Vaasgoth](http://media.wizards.com/2017/images/daily/c4rd4r7_5o3WuvxSEa.jpg)
+![Bloodlord of Vaasgoth](https://i.ormos.uk/e6/c2/e6c26698eae178139a28c33f7c3cab3bb47a7dcd10c7b9cfdd853544ab65e966.jpg)
 
 [Bloodlord of Vaasgoth](https://web.archive.org/web/20170817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodlord+of+Vaasgoth) | Art by [Greg Staples](https://web.archive.org/web/20170817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Greg+Staples%22%5d)
 
@@ -220,7 +220,7 @@ At the same time, we wanted this Vampires deck to feel a little different than o
 
 1.  **Wizards!**
 
-![Inalla, Archmage Ritualist](http://media.wizards.com/2017/images/daily/c4rd4r7_bVskRYFRXY.jpg)
+![Inalla, Archmage Ritualist](https://i.ormos.uk/b9/4d/b94d42f1386f8b8a225a0d77a38a2c59ae469b8620c71d1a3414fb05cc6386b9.jpg)
 
 [Inalla, Archmage Ritualist](https://web.archive.org/web/20170817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inalla%2C+Archmage+Ritualist) | Art by [Yongjae Choi](https://web.archive.org/web/20170817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Yongjae+Choi%22%5d)
 
@@ -238,7 +238,7 @@ Jules Robins led the Wizards deck. As you may already know from elsewhere, we ha
 
 1.  **Cats**
 
-![Fleecemane Lion](http://media.wizards.com/2017/images/daily/c4rd4r7_LPA3NRYgsP.jpg)
+![Fleecemane Lion](https://i.ormos.uk/cb/fb/cbfb28b7e91c8fa2384da52e51c3d8475f505a76b545037d6c84e78a73019770.jpg)
 
 [Fleecemane Lion](https://web.archive.org/web/20170817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) | Art by [Slawomir Maniak](https://web.archive.org/web/20170817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSlawomir%5d+%5bManiak%5d)
 
@@ -470,7 +470,7 @@ Me: "Oh, right. That's why this is your job. I love it!"
 
 Simply amazing. What an awesome flavor fit. And the artwork turned out amazing, too. Just look at that!
 
-![Teferi's Protection](http://media.wizards.com/2017/images/daily/c4rd4r7_HZKwaCZ0af.jpg)
+![Teferi's Protection](https://i.ormos.uk/b0/51/b051f3929a784b2eaded9f1b0d07af841337777b0aac6f515a8e235b777ffb56.jpg)
 
 [Teferi's Protection](https://web.archive.org/web/20170817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Protection) | Art by [Chase Stone](https://web.archive.org/web/20170817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChase%5d+%5bStone%5d)
 

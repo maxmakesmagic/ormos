@@ -86,7 +86,7 @@ The variations go on. But the core premise is simple and always the same: *A* be
 
 And it's a hard choice. Because really, playing against a random opponent for the first time, you have no information to go on in rock-paper-scissors. Yes, you can say things like people are more likely to choose rock because it's the strongest-sounding one, or that a new player is most likely to choose scissors because it's the last one they heard, but for the most part, it's a mystery.
 
-![Scissors Lizard](https://media.wizards.com/2017/images/daily/cardart_UGD_Scissor-Lizard.jpg)
+![Scissors Lizard](https://i.ormos.uk/9c/d0/9cd02924ddcd7a0d2397fed638d1a3f264c06496a05bcdf2b56741b1b1641cf9.jpg)
 
 [Scissors Lizard](https://web.archive.org/web/20171102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=5698) | Art by [Heather Hudson](https://web.archive.org/web/20171102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Heather+Hudson%22%5d)
 
@@ -98,7 +98,7 @@ Sometimes, a metagame boils down to three primary decks. Each deck strong in its
 
 We saw a bit of this in the [2017 *Magic* World Championship](/en/articles/event-coverage/undated/2017-world-championship). Ramunap Red was advantaged against Blue-Black Control, which was advantaged against Temur Energy, which was advantaged against Ramunap Red.
 
-![](https://media.wizards.com/2017/images/daily/BB20171102_Balance.png)
+![](https://i.ormos.uk/71/e3/71e3de33bdf7cb14c6e380e36c6061ea0e4088d3840a4a5ccb8818f5a5103974.png)
 
 But there's a crucial word here: *advantaged*.
 
@@ -122,7 +122,7 @@ Sometimes, for example, the three decks in this circle will start spending all o
 
 This can work, and definitely has in the past at large events to solid effect. I'm a huge proponent of innovation, so you certainly don't need to sell me on trying. However, it absolutely does have some risks.
 
-![Rock Lobster](https://media.wizards.com/2017/images/daily/cardart_UGD_Rock-Lobster.jpg)
+![Rock Lobster](https://i.ormos.uk/a7/dd/a7dd95cd0273627b8a64739b41d4d934370c340eb41f66d75a900f7e9733cddc.jpg)
 
 [Rock Lobster](https://web.archive.org/web/20171102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=5648) | Art by [Heather Hudson](https://web.archive.org/web/20171102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Heather+Hudson%22%5d)
 
@@ -140,7 +140,7 @@ Okay, so you've hopped on board one of the main three. Perhaps the original deck
 
 Well, first things first: learn what's going on.
 
-![Face to Face](https://media.wizards.com/2017/images/daily/cardart_UNH_Face-to-Face.jpg)
+![Face to Face](https://i.ormos.uk/ba/c0/bac07b756e31d780a493d855bc80635a52725ed172045b7617f1a63124dae99d.jpg)
 
 [Face to Face](https://web.archive.org/web/20171102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=73966) | Art by [Randy Gallegos](https://web.archive.org/web/20171102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Randy+Gallegos%22%5d)
 
@@ -162,7 +162,7 @@ However, doing this can be very dangerous.
 
 Let's stretch that to its logical game theory extent and say that everybody does this. Okay. Well, suddenly you don't have anything for the deck you are supposed to be advantaged against . . . and they have several cards against you! Maybe this matchup starts slipping through your fingers. And you really don't want to lose that one.
 
-![Paper Tiger](https://media.wizards.com/2017/images/daily/cardart_UGD_Paper-Tiger.jpg)
+![Paper Tiger](https://i.ormos.uk/aa/a1/aaa1ab020b9034f11552af72549e62412ce71dfe9606ace6edd184468bc585a5.jpg)
 
 [Paper Tiger](https://web.archive.org/web/20171102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=5705) | Art by [Heather Hudson](https://web.archive.org/web/20171102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Heather+Hudson%22%5d)
 

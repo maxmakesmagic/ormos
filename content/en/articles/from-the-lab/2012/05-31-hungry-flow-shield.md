@@ -92,7 +92,7 @@ render_recovery:
 ---
 Hello and welcome back to the Lab! Fresh off the heels of the *Planechase* (2012 edition) previews (which snuck up on me with rather Ninja-like stealth (an appropriate comparison, considering [my preview of Sakashima's Student](/en/articles/from-the-lab/2012/05-24-plane-escapades))) I'm presented with yet another week to ramble on about the fun format. Let me warm up my rambling sprockets by first acknowledging a slight flavorful error that I made last week. Apparently, [Sakashima the Impostor](https://web.archive.org/web/20120531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakashima+the+Impostor) is one of those male-gendered beings. As someone in the forums pointed out, this is probably a testament to his immense disguising skills.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl197_sak.jpg)
+![](https://i.ormos.uk/86/48/8648f05591c11aa8fe4089edcd47c3652bd8cc8a42673a34b8819d30ceb9e698.jpg)
 
 ***MISTER***[Sakashima the Impostor](https://web.archive.org/web/20120531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakashima+the+Impostor) | Art by [rk post](https://web.archive.org/web/20120531000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22rk+post%22%5D)
 
@@ -104,7 +104,7 @@ Greedy Gulps
 
 Devour was first introduced in *Shards of Alara* and it quickly gained a cult following. The possible mischief that was present in a mass sacrifice of creatures was exemplified by cards like [Skullmulcher](https://web.archive.org/web/20120531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmulcher), [Tar Fiend](https://web.archive.org/web/20120531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tar+Fiend), and the über-Johnny insane-o-matic that is [Mycoloth](https://web.archive.org/web/20120531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycoloth). I'm glad devour is returning, if only briefly, and in such style! Thromok the Insatiable will cause memories around battlefields for years to come.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl197_pre.jpg)
+![](https://i.ormos.uk/de/9f/de9f7649702457833d05aff7a1c285427fd20fa7d2776c53f29997cc7d1b6b11.jpg)
 
 Preyseizer Dragon | Art by [Daarken](https://web.archive.org/web/20120531000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Daarken%22%5D)
 
@@ -168,7 +168,7 @@ Cascadence
 
 Cascade also hails from *Shards of Alara* block. Its inherent random nature combined with my curious affinity with the converted mana costs of cards (a weird pocket of analysis for me) makes cascade a personal favorite mechanic of mine. I've had fun with it on various occasions. However, nothing could prepare me for the bottled insanity that got spilled onto the card that is Maelstrom Wanderer.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl197_mae.jpg)
+![](https://i.ormos.uk/89/43/8943bedecd9fb7fa9435c3f470f65b60648f0986cd6ab76dc950fca77c34a297.jpg)
 
 Maelstrom Wanderer | Art by [Thomas M. Baxa](https://web.archive.org/web/20120531000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Thomas+M.+Baxa%22%5D)
 
@@ -235,7 +235,7 @@ Totemic
 
 Finally, onto the totem armor sect of *Planechase* (2012 Edition)'s new cards. Within this group I'm willing to include cards like Dreampod Druid, or basically any new card in the [Savage Auras deck](/en/articles/arcana/2012/05-28-planechase-2012-edition-decklists). The shining leader of this pack is Krond the Dawn-Clad, which is certainly worthy of a gasp or two.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl197_eld.jpg)
+![](https://i.ormos.uk/c9/14/c914c6d255d3e271d383774323d0c6426cc04fc7ed551264de3b5d212036739a.jpg)
 
 Elderwood Scion | Art by [Nils Hamm](https://web.archive.org/web/20120531000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Nils+Hamm%22%5D)
 

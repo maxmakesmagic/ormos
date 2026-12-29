@@ -514,7 +514,7 @@ This is going to be the first Professional Level event to exclusively feature th
 
 Many of the things that made *Theros* Limited tick return. There are two new cycles of bestow creatures to enhance your armies. The common cycle is a more extensive foray into the realm "non-square" statistics, something Ramp;D tried to avoid in *Theros*. 
 
-![](http://media.wizards.com/images/magic/daily/li/2014/rprrzvzcts_li_wk03_5cards_nyxborn_en.jpg)  
+![](https://i.ormos.uk/6b/f1/6bf1bad681cb60a8650cdb97abeef74337995858a0de09aa5bdd10975725280d.jpg)
 
 The uncommon cycle is another series of cards that grant a hallmark ability from each color. 
 

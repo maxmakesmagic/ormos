@@ -115,7 +115,7 @@ Development continued searching to find the perfect Pirate mechanic. They agreed
 
 Let me explain. Back in the late '80s, actress Daryl Hannah had mentioned to her agent that she had always been interested in being in a Woody Allen film. It came to her agent's attention a few years later that Woody Allen was casting the film *Crimes and Misdemeanors*, and one of the parts was described as a "Daryl Hannah type." Well, who better to play a Daryl Hannah type than Daryl Hannah? She obviously got the part.
 
-![Deadeye Tormentor](http://media.wizards.com/2017/images/daily/cardart_XLN_Deadeye-Tormentor.jpg)
+![Deadeye Tormentor](https://i.ormos.uk/63/7f/637fde55071fc6b543d9a9de45dd3f5ab0a3022086b0c57ef26ca9b0dc79c0d8.jpg)
 
 Deadeye Tormentor | Art by [Eric Deschamps](https://web.archive.org/web/20170918000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eric+Deschamps%22%5d)
 
@@ -151,7 +151,7 @@ The development team played around with mechanics in the monstrosity space (from
 
 The solution to the problem was solved in hole filling by a man named John Stone. What if the power of the Dinosaurs was that they didn't like being damaged? The mechanic, called enrage, triggers whenever the Dinosaur takes damage, which could happen in combat or when a spell or effect damages it. This makes Dinosaurs more challenging to deal with in combat and more troublesome to kill with damage. It also allows the Dinosaur's controller to damage their own Dinosaur with a small enough amount that it doesn't die but still generates the effect.
 
-![Ranging Raptors](http://media.wizards.com/2017/images/daily/cardart_XLN_Ranging-Raptors.jpg)
+![Ranging Raptors](https://i.ormos.uk/33/ef/33efdaabdf04b30fd52ea7c4625908270c1acbafa96a6f6dff5a5b9338a01701.jpg)
 
 Ranging Raptors | Art by [Simon Dominic](https://web.archive.org/web/20170918000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Simon+Dominic%22%5d)
 

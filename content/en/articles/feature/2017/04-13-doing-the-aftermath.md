@@ -100,7 +100,7 @@ Why is that? Let's dive into what makes aftermath tick.
 
 Aftermath comes from a storied lineage of *Magic* mechanics that, though they don't say so explicitly, secretly draw you a card.
 
-![](http://media.wizards.com/2017/images/daily/BB20170413_The-Secret.jpg)
+![](https://i.ormos.uk/ad/9c/ad9c62b9e4231c2ee03bb776d885a6a88bef014f5dc5f85467baff0d8e1dc0f0.jpg)
 
 Take flashback, one of the greatest *Magic* mechanics of all time. Flashback operates from your graveyard to be cast a second time. But what it really says in a lot of cases is, "The first time you cast this spell, draw another, more expensive copy of this card."
 
@@ -124,7 +124,7 @@ Aftermath, on the other hand, always gives you that wonderfully useful extra car
 
 Let's look at aftermath again.
 
-![](http://media.wizards.com/2017/images/daily/XBtqqjbzZj_Mind.png)
+![](https://i.ormos.uk/e9/ef/e9ef9d73e96316702623a568aceeda55292256e6b58be0ba4f90e22e0d700233.png)
 
 The big difference between aftermath and flashback is that with aftermath, you get a different card—or to extend the above analogy, "draw" a different card—than what you cast the first time. Is that good?
 

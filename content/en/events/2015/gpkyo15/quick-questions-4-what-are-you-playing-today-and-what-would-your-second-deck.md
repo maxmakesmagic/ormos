@@ -55,22 +55,22 @@ render_recovery: []
 ---
 # What are you playing today and what would your second deck choice be?
 
-![](http://media.wizards.com/2015/events/gpkyo15/QQ-Chikara-Nakajima.jpg)  
+![](https://i.ormos.uk/95/d4/95d499b60d21e0a61b8da4d30a9856d0d6367b97e63985fe3ffd58809257c678.jpg)\
 **Two-Time Pro Tour Top 8 Competitor, Chikara Nakajima:** Elves! My second choice is Sultai Delver.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkyo15/QQ-Yuuya-Watanabe.jpg)  
+![](https://i.ormos.uk/8e/d7/8ed740146b373c5b7c67c8f3b65231d809e8272a8c3dc33b70eb724c0e9f4dcd.jpg)\
 **Two-Time Player of the Year and Seven-Time Grand Prix Winner, Yuuya Watanabe:** I'm playing OmniTell, but my second choice wouuld be Temur Delver.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkyo15/QQ-Kenji-Tsumura.jpg)  
+![](https://i.ormos.uk/86/85/8685041988aad1c856280b1a4360a3b88a76c303d1e2d98d139acbd6e003d762.jpg)\
 **Hall of Famer and Player of the Year, Kenji Tsumura:** I'm on Sultai Delver today, otherwise I will play Infect or Grixis Delver.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkyo15/QQ-Yuuta-Takahashi.jpg)  
+![](https://i.ormos.uk/a3/e4/a3e4c7d9542ab0711d28032cf75d4acc71357be061dde7585ae19c999e3014d9.jpg)\
 **Pro Tour San Diego 2007 Finalist, Yuuta Takahashi:** I'm playing Miracles, if not I will choose OmniTell.
 
 *   [Complete coverage of Grand Prix Kyōto](https://web.archive.org/web/20150418000000/http://magic.wizards.com/node/378321)

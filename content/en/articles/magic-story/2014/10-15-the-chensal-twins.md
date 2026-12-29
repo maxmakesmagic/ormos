@@ -90,7 +90,7 @@ A handful of Jigme Village children were racing toward them along the far bank o
 
 "I know because—" Abruptly, the chubby boy slowed to a stop. "Wow." He pointed at Kela and Dar's foreheads in awe. "Look."
 
-![](http://media.wizards.com/2014/images/daily/cardart_dragonstyletwins.jpg)
+![](https://i.ormos.uk/1c/47/1c475ea538de5cd2c4d14c167e4cc7b111330daf015c4e2c821bf93527d07eae.jpg)
 
 Dragon-Style Twins | Art by [Wesley Burt](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Wesley+Burt%22])
 
@@ -168,7 +168,7 @@ Together, Kela and Dar ascended three shallow steps and came to stand on a low w
 
 The village elder, a woman with a tight, white braid running down to her ankles, bowed to them. A breathless quiet settled over the villagers.
 
-![](http://media.wizards.com/2014/images/daily/cardart_jeskaielder.jpg)
+![](https://i.ormos.uk/dd/23/dd236b24fc7e09e9f3a16925201e594c7b1d4615c2ffc52bfc08cdce74945cef.jpg)
 
 Jeskai Elder | Art by [Craig J Spearing](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Craig+J+Spearing%22])
 
@@ -222,7 +222,7 @@ That moment was supposed to be one of purest clarity, a moment only Arbiter Twin
 
 But the only thing she felt in her soul was the weight of deception. Her deception. It was what she always felt in every Tower of Innocence in every Jeskai village she and Dar had visited. She was a fraud.
 
-![](http://media.wizards.com/2014/images/daily/cardart_jeskaibanner.jpg)
+![](https://i.ormos.uk/f5/b6/f5b688dd7c765e1b212463f9abcaa9f12459b241c2e060ca31edc5eb3bc3276e.jpg)
 
 Jeskai Banner | Art by [Daniel Ljunggren](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Daniel+Ljunggren%22])
 
@@ -438,7 +438,7 @@ Their blades met in mid-air with a great clang.
 
 And so began their Combat of Clarity. It was an old, unused tradition of the Arbiter Twins. If ever they disagreed on a verdict they were to be set to single combat. It was said on the scrolls that so evenly matched as they were, the only thing that would set the twins apart would be the clarity of their judgment. The twin who was fighting for justice, defending truth, would have the edge, as slight as it was, and would therefore be victorious.
 
-![](http://media.wizards.com/2014/images/daily/cardart_dragoneyesavants.jpg)
+![](https://i.ormos.uk/19/84/19840ee4268be8a5425836ac0ce47742e9b242e81319143be161e0d116599078.jpg)
 
 Dragon's Eye Savants | Art by [Jason Rainville](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jason+Rainville%22])
 

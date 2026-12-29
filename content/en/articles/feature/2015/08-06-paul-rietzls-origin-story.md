@@ -67,7 +67,7 @@ The 2013-14 Premier Play season was a fruitful one for Hall of Famer and Paul Ri
 
 This season, Rietzl has not slowed down. Despite not putting up a Top 8 finish, the new Hall of Famer has continued to perform at the Pro Tour level with consistency, earning enough Pro Points to be part of the conversation of who would be Player of the Year in the 2014-15 Premier Play season. While he did not win that title, he did earn enough to earn one of the at-large Professional Point invitations to this year's World Championship at PAX Prime. And impressively enough, he's done all of that as a weekend warrior all while managing a demanding job as an executive recruiter in Scottsdale, Arizona.
 
-![](http://media.wizards.com/2015/events/ptori/2015wc_rietzl_article.jpg)  
+![](https://i.ormos.uk/db/24/db241446a5e801750a85b84537fe741b2219a48c03a2aecd0bcfd808269017a3.jpg)\
 *2015 World Championship Competitor Paul Rietzl*
 
 But that is the present Paul Rietzl, a *Magic* player who has gone through many lessons and who has moved on to life outside of where he grew up and has moved on to adulthood and the burden of maintaining a regular job and social life. But despite that, *Magic* has still remained a part of him. His origins in his hometown of Boston are a testament to that.

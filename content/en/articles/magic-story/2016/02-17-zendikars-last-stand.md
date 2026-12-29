@@ -96,7 +96,7 @@ Chandra slashed the air with arms ablaze, drawing the attention of a hundred-foo
 
 Chandra brought up the rear of one of two groups of Zendikari, the one assigned to Ulamog. As the crowd of kor, vampires, goblins, elves, and other allies marched toward the meeting point, they kept their eyes on the titan over their shoulders. She couldn't blame them. The plan involved being as noticeably, tantalizingly alive as possible, in front of a being made to ingest life.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Relief-Captain.jpg)
+![](https://i.ormos.uk/db/28/db284b8ed9b83a955df156d125e4a6c1ff67873e3f2ee8c2dd3072e39915f73e.jpg)
 
 [Relief Captain](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relief+Captain) | Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anastasia+Ovchinnikova%22%5d)
 
@@ -118,7 +118,7 @@ The Eldrazi swarm would intersect with the pyromancer's flank. At a tilt of the 
 
 "*Contained*," she thought back to Jace.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Overwhelming-Denial.jpg)
+![](https://i.ormos.uk/9c/04/9c0439e7a1ffab1c6d24960bb38f24cb46ee854be1799f13609c0756f98b8327.jpg)
 
 [Overwhelming Denial](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Denial) | Art by [Jama Jurabaev](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jama+Jurabaev%22%5d)
 
@@ -126,7 +126,7 @@ Kiora looked up at one of the landmasses that floated over the continent, an air
 
 The luring plan was working so far, but then, that was the easy part. The mind mage and elf had the crucial job—to gather Zendikar's leylines without the use of hedrons, and to bind the titans with them so that the leylines themselves would drain the colossi away. It was makeshift magic, unrehearsed and dangerously intangible.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Kozilek-the-Great-Distortion.jpg)
+![](https://i.ormos.uk/1a/9e/1a9ef436831e47bd725dfa2ee42c22cb5b9160f8846b3327ca2342aa7d715a4c.jpg)
 
 [Kozilek, the Great Distortion](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+the+Great+Distortion) | Art by [Aleksi Briclot](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Aleksi+Briclot%22%5d)
 
@@ -142,7 +142,7 @@ Nissa was the key to everything, and Chandra knew it. The two bait armies merged
 
 "*Chandra, Gideon—that's far enough. Disperse the army. The titans are in position!*"
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Witness_the_End.jpg)
+![](https://i.ormos.uk/58/f8/58f853c97f898ae6bd5e1b36c6d93b671d086e7dc171d1acdeb59e0094384191.jpg)
 
 [Witness the End](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witness+the+End) | Art by [Igor Kieryluk](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Igor+Kieryluk%22%5d)
 
@@ -160,7 +160,7 @@ A great wind picked up and the sky dimmed. Kiora could see the mind mage watchin
 
 All at once, the pattern fell into place. A tripartite glyph a hundred feet wide appeared on the floor of the valley in fierce green fire. Miles-long loops of pure mana blossomed from the glyph, lashed themselves around the titans, and pulled.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Bonds-of-Mortality.jpg)
+![](https://i.ormos.uk/a7/a7/a7a7a1b4eb1cce81a0958c25577f2a45f323208cc17c7734a23720ad47aac6c7.jpg)
 
 [Bonds of Mortality](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonds+of+Mortality) | Art by [Chris Rallis](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 
@@ -202,7 +202,7 @@ Chandra ran into the new Eldrazi throng, slashing with her forearms and cutting 
 
 She could see Gideon's sural sparkling and hear him commanding the Zendikari. There were battle roars as soldiers rushed forward to push back this new force of Eldrazi, and screams as the soldiers were torn apart.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Flaying-Tendrils.jpg)
+![](https://i.ormos.uk/10/e8/10e880d0fc50fcd3884db0b8d19a090db089758a6825de39de8e5696a412a2bb.jpg)
 
 [Flaying Tendrils](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils) | Art by [Slawomir Maniak](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Slawomir+Maniak%22%5d)
 
@@ -226,7 +226,7 @@ Kiora looked up at the tendril-dangling membrane the titans had become—and she
 
 But at the same time, the land of Zendikar was breaking as well, and far more rapidly. The air was a storm of broken gales. The sea was swirling into waterspouts. Kiora knew that the land under their feet would be the next to dissolve.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Grip-of-the-Roil.jpg)
+![](https://i.ormos.uk/41/66/416665fcc509d8d1abc6349349601b3b9260bc09e64c46db77559b33a3d3d551.jpg)
 
 [Grip of the Roil](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+the+Roil) | Art by [Volkan Baga](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Volkan+Baga%22%5d)
 
@@ -258,7 +258,7 @@ Chandra held out one hand, and it became white-hot fire. "Not if we make one spe
 
 As Kiora saw the floating landmass begin to tip and sink out of the air, her heart sank with it. It tumbled down, spinning its waterfall in a spiral, and collided with the chaotic sea, breaking into an explosion of whitewater. Kiora scanned the sky, and saw that other floating landmasses were also falling all around her. They fell in slow motion, rolling in asymmetrical somersaults, ramming into the ground and blasting up cataclysmic plumes of dirt.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Looming-Spires.jpg)
+![](https://i.ormos.uk/ed/0d/ed0d45ee2afc9ba75d9350383d2ac0b88da9f076bc4287f4471ad864671e05ee.jpg)
 
 [Looming Spires](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Spires) | Art by [Florian de Gesincourt](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Florian+de+Gesincourt%22%5d)
 
@@ -300,7 +300,7 @@ A broken landform spiraled in toward the outcropping, slamming into the basin ne
 
 The merfolk Kiora was breathing heavily. "You will drop the spell, elf," she said. She raised the bident high, and Chandra saw a tower of waves thundering up from the Halimar. "You shall set them free. And if you won't do so *willingly*..."
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Sweep-Away.jpg)
+![](https://i.ormos.uk/62/97/6297dd795d5483b9ca1a08e291fe01b5050a9ea30438538e3c81a6f99521b37b.jpg)
 
 [Sweep Away](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sweep+Away) | Art by [Winona Nelson](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 
@@ -346,7 +346,7 @@ Her hands burned white-hot. She looked up at the glowing green vines, the leylin
 
 Chandra unleashed the spell. Fire streamed into the sky—
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Fall-of-the-Titans.jpg)
+![](https://i.ormos.uk/1e/06/1e064dc1ee0cab4ef4654dc30bffab340d0970dcde1de4ee10c30781386c4d93.jpg)
 
 [Fall of the Titans](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Titans) | Art by [Chris Rallis](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 
@@ -364,7 +364,7 @@ Chandra felt a hand resting softly on her shoulder.
 
 And then she felt the mana of an entire world streaming into her.
 
-![](http://media.wizards.com/2016/images/daily/cardart_EXP_Mana-Confluence.jpg)
+![](https://i.ormos.uk/07/4b/074b0756e380947b3e1c75a0896f437b3e6abd607aba4194025064b64b851313.jpg)
 
 [Mana Confluence](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence) | Art by [Howard Lyon](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Howard+Lyon%22%5d)
 
@@ -386,7 +386,7 @@ There was thunder, and a hellish blast of heat, and an awful noise of the sky ri
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_WastesB.jpg)
+![](https://i.ormos.uk/62/f1/62f163518d137625d206b63bb0cacc30d413c9b6f1497d85346942976474da24.jpg)
 
 [Wastes](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wastes) | Art by [Jason Felix](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Felix%22%5d)
 
@@ -418,7 +418,7 @@ Heads were shaken, or nodded.
 
 Bandages were produced. Healing hands touched the wounded. Impromptu search parties were organized. Rescuers gathered around sinkholes or seawater-filled trenches. A few straggling Eldrazi were discovered and dispatched.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Affa-Protector.jpg)
+![](https://i.ormos.uk/b7/c1/b7c10d9d6e328e2f237427ee87aba7b5622f02730d5e28db5aac641b67cf2d5b.jpg)
 
 [Affa Protector](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Affa+Protector) | Art by [Izzy](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Izzy%22%5d)
 

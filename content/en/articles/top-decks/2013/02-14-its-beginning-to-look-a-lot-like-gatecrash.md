@@ -194,7 +194,7 @@ Pro Tour *Gatecrash* will soon be upon us!
 
 And half [that tournament](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information) is going to be Standard.
 
-Standard since *Return to Ravnica* has been a rollercoaster ride of different strategies: aggressive decks like Rakdos Zombies or Rakdos Red; midrange decks with and without Farseek; control decks![](http://media.wizards.com/images/magic/daily/td/td234_protour.jpg) topping up on Sphinx's Revelation; and even combo decks winning with big spells like Omniscience or Door to Nothingness. But like the name—Pro Tour *Gatecrash*—indicates, new set *Gatecrash* is set to challenge the status quo. We have seen a couple of weeks of big Standard tournaments care of the StarCityGames Open Series. 
+Standard since *Return to Ravnica* has been a rollercoaster ride of different strategies: aggressive decks like Rakdos Zombies or Rakdos Red; midrange decks with and without Farseek; control decks![](https://i.ormos.uk/fb/02/fb0296cfbccaa270bee0363b95f55feddfffa53366f355892868c0e2fb02f2cc.jpg) topping up on Sphinx's Revelation; and even combo decks winning with big spells like Omniscience or Door to Nothingness. But like the name—Pro Tour *Gatecrash*—indicates, new set *Gatecrash* is set to challenge the status quo. We have seen a couple of weeks of big Standard tournaments care of the StarCityGames Open Series.
 
 How have the Open players approached Standard with *Gatecrash*, and how might their innovations affect the pros (or not)? 
 
@@ -864,10 +864,10 @@ But as with every Pro Tour...*We shall see*.
 
 See for yourself [here on DailyMTG.com](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information#viewer) all weekend!
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_TopLeft.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button01_Static.jpg)](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information) 
+![](https://i.ormos.uk/ea/cb/eacb654e76073237431714fe6b58b37145814a146262b1f986dd01ea56af3e23.jpg) [![](https://i.ormos.uk/9d/64/9d6449f9fa0b6d37b600b30f6f499b445e9ef67b2a23e7cee86cf501529b0abc.jpg)](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Middle.jpg) 
+![](https://i.ormos.uk/69/62/696213ba13874751e2994ddb112f8dbd067f83d1447cbe87212e44dea10d0f3c.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Right.jpg) 
+![](https://i.ormos.uk/f2/53/f253cfa97eab327a47a796bc75a1195baee7be5b5aaa9948f31b72d5e578afbc.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button02_Static.jpg)](https://apps.facebook.com/magicfantasyprotour/)
+[![](https://i.ormos.uk/ac/b4/acb4c9bdb10e2a81581655fb6e3d482f14b02cf9ace40c5e53bcdfda20dea355.jpg)](https://apps.facebook.com/magicfantasyprotour/)

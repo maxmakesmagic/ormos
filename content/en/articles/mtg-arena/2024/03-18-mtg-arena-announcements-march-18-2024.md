@@ -73,7 +73,7 @@ render_recovery: []
 
 ## Scavenger Hunt Hint!
 
-![A fantastical copper magnifying glass with two lenses that are limned with blue magical energy](https://media.wizards.com/2024/images/daily/cardart_magnifying_glass_paolo_puggioni.webp) 
+![A fantastical copper magnifying glass with two lenses that are limned with blue magical energy](https://i.ormos.uk/b8/a8/b8a8187f79db52c886dde37941cdb5a3f3f6435b033e919b87e948b417fce9e4.webp)
 
 Thanks for checking out our Arena Announcements! If you're here from your player inbox message, we have sad news to report: Teysa Karlov has been tragically murdered! (Hint, hint!)
 
@@ -83,7 +83,7 @@ You can continue the scavenger hunt by joining this week's [Murders at Karlov Ma
 
 ## This Weekend: March Qualifier Weekend
 
-![A male, bearded warrior in silver armor trimmed with fur, wields an ornate two-handed sword and looks out beyond the right frame](https://media.wizards.com/2024/images/daily/play-in_bo3_mar_2024_1920x1080.webp) 
+![A male, bearded warrior in silver armor trimmed with fur, wields an ornate two-handed sword and looks out beyond the right frame](https://i.ormos.uk/23/4f/234f3e8b92ccdbe0b81b426a08396b3fe17f0a547f9769635da2736a20505e81.webp)
 
 Secure your place in Arena Championship 6 with a one-two punch set of wins this weekend!
 
@@ -99,7 +99,7 @@ Get [complete details on the Qualifier Weekend event](https://magic.gg/events/qu
 
 ## Updates Coming to *MTG Arena* Premier Play Structure
 
-![Premier Play Updates, tune in to WeeklyMTG March 19 at 10 a.m. PT](https://media.wizards.com/2024/images/daily/weeklymtg_premier_play_update.webp) 
+![Premier Play Updates, tune in to WeeklyMTG March 19 at 10 a.m. PT](https://i.ormos.uk/b8/ac/b8ac64987002e3a52d14b34c002af7f756edc5a6a1ef7447cd4b6914627520da.webp)
 
 You'll want to tune into tomorrow's [WeeklyMTG stream on Twitch at 10 a.m. PT](https://www.twitch.tv/magic), because we have some exciting announcements for our Premier Play structure to share. Join Billy Jensen and Kyle Knudson as they discuss what's coming soon to *MTG Arena*'s competitive scene!
 
@@ -107,7 +107,7 @@ You'll want to tune into tomorrow's [WeeklyMTG stream on Twitch at 10 a.m. PT](h
 
 ## *Outlaws of Thunder Junction* Preorders Start Next Tuesday
 
-![Outlaws of Thunder Junction logo](https://media.wizards.com/2024/images/daily/en_logo_otj_ub26hik88xxb.png) 
+![Outlaws of Thunder Junction logo](https://i.ormos.uk/d7/33/d733746eebef85f56721c5adb238cbcb8cc9e0aa2056c03b193e5874bc0c8843.png)
 
 It's outlaw versus outlaw in Thunder Junction, but Oko's assembled a posse of some of the orneriest miscreants and rogues in the Multiverse to beat them all to the greatest heist this side of the law! Stake your own claim starting next Tuesday, March 26, by putting in your preorder for *Outlaws of Thunder Junction.*
 
@@ -208,9 +208,9 @@ The March 2024 Ranked Season begins February 29 at 12:05 p.m. PT (UTC-08:00) and
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 
-![Scene of the Crime card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_scene_of_the_crime.png) 
+![Scene of the Crime card style](https://i.ormos.uk/8e/b9/8eb95fb567f1006d08c27fd6f528f82de4d4c925281f73007936fc117996944f.png)
 
-![Assassin's Trophy card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_assassins_trophy.png) 
+![Assassin's Trophy card style](https://i.ormos.uk/19/03/1903de04d2bdfc1d8300470d4251ba2934ec3fb018428e8dcf095db90b76fc13.png)
 
 * * *
 

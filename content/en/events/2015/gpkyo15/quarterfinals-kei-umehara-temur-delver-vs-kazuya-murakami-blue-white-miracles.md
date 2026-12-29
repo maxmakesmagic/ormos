@@ -67,7 +67,7 @@ Murakami received the right to play first. After a mulligan, he tried to resolve
 
 [Tarmogoyf](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) was countered by the [Stoneforge Mystic](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) sitting atop his deck. Umehara had to settle for [Nimble Mongoose](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose), the very last card in his hand. However, that was quickly outclassed by [Stoneforge Mystic](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Batterskull](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) and Umehara reached for his sideboard.
 
-![](http://media.wizards.com/2015/events/gpkyo15/QF-Kazuya-Murakami.jpg)  
+![](https://i.ormos.uk/de/6f/de6f289547105cc3e0207dec6ccf79d627dc618ecad0e29d2a0b01fe6eb7838a.jpg)\
 *Kazuya Murakami is up a game with the help of [Stoneforge Mystic](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Batterskull](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull).* 
 
 **Kei Umehara 0 – Kazuya Murakami 1** 
@@ -80,7 +80,7 @@ Umehawa replaced it with [Nimble Mongoose](https://web.archive.org/web/201504190
 
 When Murakami tapped out for [Monastery Mentor](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor), it provided a window for Umehara to resolve [Vendillion Clique](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendillion+Clique). With [Pyroclasm](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) removed, [Vendillion Clique](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendillion+Clique) was able to sneak in for the lethal blow. 
 
-![](http://media.wizards.com/2015/events/gpkyo15/QF-Kei-Umehara.jpg)  
+![](https://i.ormos.uk/30/aa/30aa6789c5258dd8e8757e45fd42de3c7a48aa51c177c9ec9ccb9f357a8716e6.jpg)\
 *Kei Umehara equalizes by playing the tempo game.* 
 
 **Kei Umehara 1 – Kazuya Murakami 1** 

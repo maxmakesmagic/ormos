@@ -71,7 +71,7 @@ Pinto and Carvalho posed for another selfie, like they did on Friday, before the
 
 Pinto's dream run would require him to defeat one of his homeland's best. Carvalho, dedicated to bringing the greatest trophy in *Magic* back home, would do no less than make it a battle the entire way.
 
-![](http://media.wizards.com/2018/events/ptdom/sf_carvalho_pinto.jpg)  
+![](https://i.ormos.uk/f3/dd/f3dd7a50b09ce6ac1f7d80ae51c380d8180567583b3123dc561da241aabb314a.jpg)\
 *Gonçalo Pinto and Márcio Carvalho met once before in this event, with Pinto coming out ahead. They met again in the semifinals, as the two players battle it out to see who will represent Portugal in the finals.*
 
 # The Decks
@@ -92,7 +92,7 @@ Pinto needed to catch up, and [Scrapheap Scrounger](https://web.archive.org/web/
 
 Carvalho upped the ante with [Chandra, Torch of Defiance](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) and a [Heart of Kiran](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) of his own. Pinto's [Abrade](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) dealt with Carvalho's Vehicle, but Pinto didn't have a play on his own turn. [Goblin Chainwhirler](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) forced Pinto to active his Heart before the trigger resolved, and Chandra cleared the path for Carvalho to drop Pinto to 6 life.
 
-![](http://media.wizards.com/2018/events/ptdom/sf_carvalho.jpg)  
+![](https://i.ormos.uk/ed/32/ed32a1326b1776099e60f4a0ea416794f051c73172dbaa88d3b4c3144841dec8.jpg)\
 *Carvalho contemplates his next move in a battle between two red decks capable of blisteringly brutal starts.*
 
 Five cards sat ready to Carvalho under his Courier, and with an empty hand he cashed it in before Pinto's [Goblin Chainwhirler](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) arrived. Finding a fresh [Abrade](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) in his hand, Carvalho finished Pinto on the next swing to even the wins.
@@ -111,7 +111,7 @@ The fourth game featured Carvalho's early [Soul-Scar Mage](https://web.archive.o
 
 [Doomfall](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomfall) from Pinto revealed two [Siege-Gang Commander](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)s and a [Glorybringer](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) in Carvalho's hand. At four lands, one would find its way down, but a top-decked [Rekindling Phoenix](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix) presented new problems for Pinto.
 
-![](http://media.wizards.com/2018/events/ptdom/sf_pinto.jpg)  
+![](https://i.ormos.uk/97/36/97368d93f6e5f0123c87f04c0f0a8700a9acf26fec9d996c0e928cc5a7b5b01d.jpg)\
 *After securing his first Grand Prix Top 8 in Birmingham in May, Pinto's performance at the Pro Tour followed up an already solid few weeks of *Magic*.*
 
 Pinto hit his own Commander, flooding the battlefield with Goblins, but still faced the problem to falling to 8 life. [Heart of Kiran](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) completed an army of fliers for Carvalho, threatening lethal over the next turns.

@@ -93,11 +93,11 @@ Of course, if you have multiple viable companions in your sideboard, then at the
 
 For those players who have been with us at least a year and a half, you may recall that we updated the [appearance of counters](/en/articles/magiconline/2018/09-05-counter-development) displayed on permanents. I'm not saying that was done specifically for *Ikoria*, but it was certainly inspired by the design discussions that were being had at the time. We were going from a world where you only ever really had one kind of counter on a permanent to something that . . . well, Crystalline Giant is a card now, okay? [Keyword counters](/en/articles/magiconline/2018/09-05-counter-development) are a thing now.
 
-![Many Counters](https://media.wizards.com/2020/images/daily/many%20counters.png)
+![Many Counters](https://i.ormos.uk/ae/25/ae25ee7f0d5443580c28cec490b5e36f27231d11385bfd4c935edc44b08a709f.png)
 
-![Many More Counters](https://media.wizards.com/2020/images/daily/many%20more%20counters.png)
+![Many More Counters](https://i.ormos.uk/d0/60/d060eacec2e6f3fad57786ab1ebef5cb335fccb5f4c919210a3b67258e5a6e1d.png)
 
-![Many More Counters Zoomed](https://media.wizards.com/2020/images/daily/many%20more%20counters%20zoom.png)
+![Many More Counters Zoomed](https://i.ormos.uk/ff/ca/ffcaad3df0d6d83c77022778751cbc0db6f5b8b3ebe00eaeeacb90e16203d2c4.png)
 
 We needed a way to be able to identify counters at a glance, not just for the people playing our game but also for the people *streaming* our game. (Our market research shows that people being able to recognize what's going on is important. Who knew?) So, we built this framework. You should read [developer Chris Bellach's article on the topic](/en/articles/magiconline/2018/09-05-counter-development), if you haven't already.
 
@@ -111,25 +111,25 @@ Interacting with all these counters won't be fundamentally different, though. Ca
 
 For all new accounts, and anyone who picks up an *Ikoria* Deck Builder's Essentials, there's the Monsters of Ikoria avatar.
 
-![Monsters of Ikoria Avatar](https://media.wizards.com/2020/images/daily/monsters%20of%20ikoria%20avatar.png)
+![Monsters of Ikoria Avatar](https://i.ormos.uk/e5/75/e575bff2e0ba821375360fdecee011f2d444f973156584c864a487f7a75a951f.png)
 
 Then we have the Prestige Avatars. As a refresher on how these work: every time you go undefeated in a League, either Limited or Constructed, you get a trophy object as part of your prize. Some are Competitive Trophies, some are Friendly Trophies, and you should check the league prizes to be sure which is available to be claimed. At the end of the season (i.e. when the next set is released), you can get these special untradeable avatars based on how many points you accumulate. Each Friendly Trophy is worth one point, and each Competitive Trophy is worth five.
 
 If you can get five or more points, you'll get this sweet Narset avatar.
 
-![IKO Uncommon Prestige Avatar](https://media.wizards.com/2020/images/daily/iko%20uncommon%20prestige%20avatar.png)
+![IKO Uncommon Prestige Avatar](https://i.ormos.uk/1c/e6/1ce6d376793f384eb27b3831f09eead0b2c5000fa1920ccb8119b3cfb71f3c86.png)
 
 At twenty points, you'll also get the Vivien prestige avatar.
 
-![IKO Rare Prestige Avatar](https://media.wizards.com/2020/images/daily/iko%20rare%20prestige%20avatar.png)
+![IKO Rare Prestige Avatar](https://i.ormos.uk/02/b9/02b90c78bca9b656070464405deba5b7ae9f6b8b47bd38c11274a669af8890cf.png)
 
 At forty points, you'll get the highest level of prestige avatar: this mythic rare avatar of *Magic*'s newest planeswalker, Lukka.
 
-![IKO Mythic Rare Prestige Avatar](https://media.wizards.com/2020/images/daily/iko%20mythic%20prestige%20avatar.png)
+![IKO Mythic Rare Prestige Avatar](https://i.ormos.uk/9d/f7/9df73952444aaa945300aa7bf6c3e91fdde3c4d7e599915cf6ef73905eafd511.png)
 
 And now we get to the best part. You've all seen the set by now. More importantly, you've all seen how *cute* some of the monsters in this set are by now. Typically, each non-Commander set has one or two avatars appearing in Treasure Chests, featuring the most adorable card in the set. Since that's an impossible choice here, we decided to mutate onto the way treasure chest avatars are made and offer you just about every adorable critter in the set.
 
-![IKO Avatars](https://media.wizards.com/2020/images/daily/mtgo-iko-avatars.png)
+![IKO Avatars](https://i.ormos.uk/29/da/29dac27766d0b3328e2cfb2ba8d6cb4147fcd8bd4c3eca90078b4136d4a66e01.png)
 
 # Alternative Play Calendar
 

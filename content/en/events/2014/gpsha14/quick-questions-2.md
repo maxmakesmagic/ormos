@@ -54,23 +54,23 @@ render_recovery: []
 ---
 What is the best Common, Uncommon and Rare/Mythic Rare for *Khans of Tarkir* Limited? 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Kuo-Tzu-Ching.jpg)
+![](https://i.ormos.uk/cc/7a/cc7a3c07bd3fc743cff615daa69fe575a64d721bb3c4f7d1308c16685eea3922.jpg)
 
  ***Kuo Tzu Ching:** [Feat of Resistance](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feat+of+Resistance), [Abzan Battle Priest](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Battle+Priest), and [High Sentinels of Arashin](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Sentinels+of+Arashin)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Lee-Shi-Tian.jpg)
+![](https://i.ormos.uk/f4/9f/f49feb637c59d6f7f5e05a92b524f701f92c1ef0ce415375fa4cb872fe2881c0.jpg)
 
  ***Lee Shi Tian:** [Leaping Master](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaping+Master), Tri-Colored Lands, and [Wingmate Roc](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Tomoharu-Saito.jpg)
+![](https://i.ormos.uk/90/cd/90cd641dbde2b025a3a3d8c9174e51c10460a45c694407f0a05d62a4a6d747b6.jpg)
 
  ***Tomoharu Saito:** [Sultai Scavenger](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger) or [Woolly Loxodon](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Loxodon), [Murderous Cut](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut), and [Ashcloud Phoenix](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Nam-Sung-Wook.jpg)
+![](https://i.ormos.uk/f2/de/f2de0f6e80cc50ea594978f46a3f3b2f8c097269228d159f76e9bef4e8f10f45.jpg)
 
  ***Nam Sung Wook:** [Feat of Resistance](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feat+of+Resistance), [Raiders' Spoils](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raiders%27+Spoils), and [Duneblast](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Ken-Yukuhiro2.jpg)
+![](https://i.ormos.uk/25/f1/25f15c8b12841670b5ec3300b7c6469fe30ddb4c1f219ae459ea4beea961567a.jpg)
 
  ***Ken Yukuhiro:** [Debilitating Injury](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury), [Murderous Cut](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut), and [Duneblast](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast)* 
 
@@ -78,11 +78,11 @@ What is the best Common, Uncommon and Rare/Mythic Rare for *Khans of Tarkir* Lim
 
  ***Tiago Chan:** [Treasure Cruise](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) for Sealed, [Ruthless Ripper](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper), and [Ghostfire Blade](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Park-Jun-Young.jpg)
+![](https://i.ormos.uk/2a/e1/2ae19c13356e1ed03b19d4c669beaae47e9d2ace4ccf0d2e57de8b8ee1ed3eaf.jpg)
 
  ***Park Jun Young:** [Mardu Hordechief](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hordechief) , [Suspension Field](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field), and [Flying Crane Technique](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flying+Crane+Technique)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Han-Bing.jpg)
+![](https://i.ormos.uk/28/eb/28eb21f79d76172b3277d995cf9356c83c86e0df45eee9249932f4f4e26f68da.jpg)
 
  ***Han Bing:** [Mardu Hordechief](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hordechief), Tri-Colored Lands, and [Sorin, Solemn Visitor](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor)* 
 

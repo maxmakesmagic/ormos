@@ -147,7 +147,7 @@ One plan for this deck, certainly, is just to fire off a string of huge creature
 
 However, there's there's another plan involving a big green sorcery that's quite literally a game-changer: [The Great Aurora](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora).
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_The-Great-Aurora.jpg)
+![](https://i.ormos.uk/dc/e5/dce5e3fa7b78311e5d3d2fee96693a52112b667ad440d41bad9b3b6bda356e64.jpg)
 
 [The Great Aurora](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora) | Art by [Sam Burley](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Sam+Burley%22%5D)
 
@@ -181,7 +181,7 @@ I definitely want all four of these.
 
 When it comes to choices to ramp out, [Gaea's Revenge](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge) is one of the harder ones to get off the board. Perhaps you can trade in a green mirror match, but otherwise it's a tricky one to fight back against. What makes it particularly win out as the card of choice here is that it is so good post-Aurora, since it can slam in and be very hard to react to. You want to draw one after you cast [The Great Aurora](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora), and it is your large creature of choice here, so I'll keep the four of them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Gaeas-Revenge.jpg)
+![](https://i.ormos.uk/72/97/7297ea91c1e64d7130d910b80afa14348163291f07a5825542c5a485943fde13.jpg)
 
 [Gaea's Revenge](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge) | Art by [Kekai Kotaki](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Kekai+Kotaki%22%5D)
 
@@ -223,7 +223,7 @@ It ramps you. It replaces itself. If you have spell mastery, it even nabs you an
 
 Additionally, this deck could use a couple more ramp spells to cast early. [Explosive Vegetation](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation) is just such a card. It pushes you from four to six, meaning if you have a land, you can cast [Gaea's Revenge](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge) the next turn, and it puts two lands onto the battlefield. I'll add two [Explosive Vegetation](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation)s to go alongside the four Pilgrimages.
 
-![](http://media.wizards.com/2015/images/daily/cardart_NissasPilgrimage.jpg)
+![](https://i.ormos.uk/6e/9e/6e9e876b076b14c4baf91d71300c017ab646dd2412ba07cf811978b6684f67f2.jpg)
 
 [Nissa's Pilgrimage](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage) | Art by [Matt Stewart](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Matt+Stewart%22%5D)
 

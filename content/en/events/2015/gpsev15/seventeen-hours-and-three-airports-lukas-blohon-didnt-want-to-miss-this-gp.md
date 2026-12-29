@@ -65,7 +65,7 @@ Recently, however, his passion for the game had rekindled. “I started to miss 
 
 “I decided that if I want to qualify for Brussels, then there are only 3 GPs before it: Seville, Cleveland, and Liverpool. I currently have 15 pro points, so I have to make either 5 points for Silver level or Top 8 in Seville. Those were basically my only options. I really wanted to qualify for Brussels, so I wanted to do the maximum for it.”
 
-**![](http://media.wizards.com/2015/events/gpsev15/mlb_17hrflight.jpg)**
+**![](https://i.ormos.uk/cb/20/cb20c2680c5438b5bcc6478a239e9661a81d9b1785db4b5ac7add369e428dc01.jpg)**
 
 “The only reasonably affordable ticket was a 17-hour flight which took me from Prague to Lisbon on Friday evening and from Lisbon to Seville on Saturday morning,” Blohon continued. “Since I arrived this morning at the airport at 10:50 am and only had 2 byes, it was kind of close, but it all worked out, and I got here before the start of Round 3 with 30 minutes to spare. I don’t think I have ever had to go to another country, and then fly in on the morning of the GP. Last night, I stayed in an airport hotel next to Lisbon, and I only slept for four hours, but I’m happy to be here.”
 

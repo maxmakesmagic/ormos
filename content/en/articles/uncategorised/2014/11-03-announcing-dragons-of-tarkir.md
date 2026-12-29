@@ -44,9 +44,9 @@ archive_source:
   sha256: 01e3cc39583dfdbda01a19112c72d4aa37152e029eaaa9f40a2b7823a410b81f
 render_recovery: []
 ---
-![](http://media.wizards.com/2014/c14/aakdfnppleih2/hdsysd7e3j_Logo_en.jpg)
+![](https://i.ormos.uk/7b/6b/7b6b3e4a990f55c5202eac015412992892a16878663ba145eb03f340dfd1f4d9.jpg)
 
-![](http://media.wizards.com/2014/c14/aakdfnppleih2/hdsysd7e3j_ExpSymbol.jpg)
+![](https://i.ormos.uk/6f/5b/6f5bf891acb8ee79d8bf5f892d49daf4a5fd6ca0fd04d17d35212aac2f981c39.jpg)
 
 Set Name:
 
@@ -145,6 +145,6 @@ Booster Packs, Intro Packs\*, Fat Pack\*, Event Deck\*
 
 (\* - Not available in all languages)
 
-![](http://media.wizards.com/2014/images/daily/hdsysd7e3j_KEYART.jpg)
+![](https://i.ormos.uk/ce/19/ce1980e7e4e61aa40f2581ad23a846a78ce4f225e8144bbe10c80283d3ee3b00.jpg)
 
 Art by [Jason Chan](https://web.archive.org/web/20141103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[%22Jason%20Chan%22])

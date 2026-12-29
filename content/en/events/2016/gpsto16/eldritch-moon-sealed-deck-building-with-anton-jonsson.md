@@ -77,7 +77,7 @@ Things were a lot more exciting with red as that color had the decent rares and 
 
 “There are about 10 red cards I want to play,” Jonsson said.
 
-![](http://media.wizards.com/2016/events/gpsto16/Anton-Jonsson.jpg)
+![](https://i.ormos.uk/61/7f/617fe656ad2654cd0ff6d92445091fe5c45ff3141c357180c260073bef328f22.jpg)
 
 The color had a good mix of removal, okay early creatures, and a couple of decent combat tricks, one of which I watched him wreck his opponent with in the first game of his 4th Round match (and I won't mention here to give him the opportunity to wreck more people with it over the day).
 

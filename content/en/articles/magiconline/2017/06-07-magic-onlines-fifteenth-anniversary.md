@@ -232,11 +232,11 @@ This change is designed to make it much easier to get in and out of trades, espe
 
 Trading in this new world is very simple. Just host or join a trade in the normal manner and your full trade list will automatically be displayed to your trade partner after the trade starts. The rest of the trade process is unchanged.
 
-![](http://media.wizards.com/2017/images/daily/3kKcbbTOtS.jpg)
+![](https://i.ormos.uk/0c/37/0c37f947613c86416b07eb34c345b1d2060b19abd33dcef963f1fb20bdbbae85.jpg)
 
 This new system is not replacing the binder system but is additive. If you want more control of the items you take into a trade, you can continue to create specific binders. If this is the case, when you start a trade, you'll be asked which binder you want to use as part of joining the trade. If you currently have trade binders but only plan on using the full trade list, deleting all your old binders will allow you to bypass the binder selection process.
 
-![](http://media.wizards.com/2017/images/daily/jTzSRXhLG6.jpg)
+![](https://i.ormos.uk/88/b5/88b55b929d50d9aae6d99451c947bfa20dbfb2c914f3dfa56fcca008b5cb9981.jpg)
 
 If you'd like to browse your full trade list, you can open it up and take a look like any other binder.
 
@@ -244,7 +244,7 @@ If you'd like to browse your full trade list, you can open it up and take a look
 
 Beyond trade, another long-standing target for improvement has been client performance. Often we're working on ways to prevent crashes or improve basic performance, but this year we've doubled down on improving how the client handles your connection to our servers—or more appropriately loss of connection. If you're a regular *Magic Online* player, this may look familiar to you:
 
-![](http://media.wizards.com/2017/images/daily/Kzi1ALAOTS.jpg)
+![](https://i.ormos.uk/63/d2/63d2bb623b5824dde33f44784e38baaabd5f9bef817c98e074a4dd4ff5fc179b.jpg)
 
 Historically, the *Magic Online* client has been very finicky with even the mildest connection fluctuations (that's a nice way of saying "drops your connection on the floor and stomps on it"), requiring players to restart the client with each disruption. In an increasingly wireless world, where a multitude of issues can cause brief connection interruptions, this can be especially frustrating for players—especially those in the middle of a draft or match.
 

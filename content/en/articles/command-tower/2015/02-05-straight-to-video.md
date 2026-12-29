@@ -76,7 +76,7 @@ render_recovery:
 ---
 Nothing is eternal, not even Eternal formats. The constant addition of new sets puts Commander in endless flux. While Vintage and Legacy, as well as Modern, generally hinge on what, if anything, is added to or removed from their banned lists, it's the piles of new cards and legendary creatures that make what once was a favorite deck into next week's pile of things for another.
 
-![](http://media.wizards.com/2015/images/daily/cardart_vivisection.jpg)
+![](https://i.ormos.uk/d2/c3/d2c36dd64064f14141e513dc2a8f789d6a062b5da876ca8e31c269db0a2cc691.jpg)
 
 [Vivisection](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivisection) | Art by [Anthony Francisco](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Anthony%20Francisco%22%5D)
 

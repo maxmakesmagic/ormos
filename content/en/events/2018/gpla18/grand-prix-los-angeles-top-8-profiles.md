@@ -56,7 +56,7 @@ The Top 8 is more than just a collection of decks – it's also the players who 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpla18/t8_tamblyn.jpg)
+![](https://i.ormos.uk/0a/12/0a12b699091f1072b8cc29ee7af2c50ebb7cca757c654ef48684076a5056f465.jpg)
 
 **Name:** Mitchell Tamblyn
 
@@ -77,7 +77,7 @@ The Top 8 is more than just a collection of decks – it's also the players who 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpla18/t8_nettles.jpg)
+![](https://i.ormos.uk/89/56/8956ad000d3165e5d8d1306ddbe4c9db6cdeac5bf0aa189d94e9dbb146db97c9.jpg)
 
 **Name:** Logan Nettles
 
@@ -101,7 +101,7 @@ The Top 8 is more than just a collection of decks – it's also the players who 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpla18/t8_solis.jpg)
+![](https://i.ormos.uk/90/95/909522f0762954066ea61c4eda47b7c75bbc4ec4795cdee4259d3d39f7da3dcf.jpg)
 
 **Name:** Steven Solis
 
@@ -125,7 +125,7 @@ The Top 8 is more than just a collection of decks – it's also the players who 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpla18/t8_ferber.jpg)
+![](https://i.ormos.uk/0a/26/0a262de18c2d133e1a949f65d5cf2a76bfa3df1cddf48063d65a380e76d849af.jpg)
 
 **Name:** Chris Ferber
 
@@ -148,7 +148,7 @@ The Top 8 is more than just a collection of decks – it's also the players who 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpla18/t8_li.jpg)
+![](https://i.ormos.uk/a7/37/a73757cfad904e0c4e2051d36edd0283844b21c432ddac4629b82261d5362e11.jpg)
 
 **Name:** Larry Li
 
@@ -172,7 +172,7 @@ The Top 8 is more than just a collection of decks – it's also the players who 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpla18/t8_bertoncini.jpg)
+![](https://i.ormos.uk/eb/c4/ebc4b62dfac3fbfc3d61f39d1c465331e959b6ef56b15f1b48119bc6c68f949f.jpg)
 
 **Name:** Alex Bertoncini
 
@@ -193,7 +193,7 @@ The Top 8 is more than just a collection of decks – it's also the players who 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpla18/t8_froehlich.jpg)
+![](https://i.ormos.uk/4b/ff/4bfff612f15c3e9769f732e498d988a9ef6c28746cb408eb38cbb5fe60b08046.jpg)
 
 **Name:** Eric Froehlich
 
@@ -217,7 +217,7 @@ The Top 8 is more than just a collection of decks – it's also the players who 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpla18/t8_friedman.jpg)
+![](https://i.ormos.uk/4d/96/4d96a79c1ab12e52253c3428bb751c79e6f12e27173332f72b63ffa52a44a341.jpg)
 
 **Name:** Ben Friedman
 

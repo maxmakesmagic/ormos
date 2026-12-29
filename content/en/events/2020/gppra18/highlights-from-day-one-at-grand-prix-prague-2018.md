@@ -78,7 +78,7 @@ Almost 2,000 players brought their best Modern decks to the tables in Prague tod
 
 Ever had the dilemma of having to choose between playing in Day Two at a Grand Prix or try your luck in the Sunday Pro Tour Qualifier? Your agonizing might be over, since recent Grand Prix have run a qualifier on the Friday leading up to the main event. Prague was no exception and over 500 players registered for six rounds of single elimination on Friday afternoon. At the end of the day four of them remained, among them German Mike Hoffman who was a mainstay at the Pro Tour a few years ago. Since the tournament was a combined PTQ and last chance qualifier all the top 4 players were also awarded two byes for the Grand Prix. So they could play the semifinals and final on Saturday morning as the first rounds of the Grand Prix were going on in the background. In the end however it was a newcomer who took the blue envelope and an invitation to Pro Tour Guilds of Ravnica. Frankfurter Edris Bakhtari said he had been close to making it to the Pro Tour many times, but had fell short every time. This time his Black-Red [Hollow One](https://web.archive.org/web/20180825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+One) deck took him over the final hurdle as he defeated Naya Burn in the finals. His list might look traditional, but one card stands out from the decklist - [Grafted Wargear](https://web.archive.org/web/20180825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Wargear).
 
-![](http://media.wizards.com/2018/events/gppra18/gppra18-bakhtari.JPG)  
+![](https://i.ormos.uk/4e/34/4e346425543ab858304e556a811e85c9c1e741582ec804646b83afc30ced7021.jpg)\
 *German Edris Bakhtari took his [Grafted Wargear](https://web.archive.org/web/20180825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Wargear) all the way to Pro Tour Guilds of Ravnica, despite this coverage reporter's lack of focus.*
 
 "It's actually my pet card and I put it in every deck. It feels great to finally qualify because playing at the Pro Tour is the achievment that everyone wants to do and this means that I finally get to do it", said the German.
@@ -167,7 +167,7 @@ Surely no one has missed the close race for the Player of the Year title this se
 
 Argentinian Luis Salvatto might be in third place, but since he has only a few points from Grand Prix finishes, where your best 6 count, he has a unique chance to take the lead if he manages a 12-3 record or better in Prague, Richmond, Detroit or Stockholm in the last tournaments of the season. That is of course, unless Seth Manfield or Reid Duke gets extra points for top finishes in one of them as well. Overly complicated? Perhaps, but Luis Salvatto knew the stakes coming in.
 
-![](http://media.wizards.com/2018/events/gppra18/gppra18-salvatto.JPG)*Luis Salvatto has been seen at pretty much every Grand Prix the last few weeks to fight for the Player of the year title.*
+![](https://i.ormos.uk/8f/99/8f99d467f88ec342202adf54d715e544d4ca7240755f917b6b33a9fde8ccf7d8.jpg)*Luis Salvatto has been seen at pretty much every Grand Prix the last few weeks to fight for the Player of the year title.*
 
 "Winning the player of the year title is one of the biggest things you can accomplish in *Magic*. Besides winning a Pro Tour or the World Championship it's the greatest, and I've already won a Pro Tour", he said. When I asked him if he was stressed about the race being so close and decided in the very last weeks of the season, the 29-year-old calmly smiled before he answered. "If you had asked me three weeks ago when I had no flights or hotels booked I would say I was in a state of panic. But now it's actually just exciting. I only managed to go 10-5 at the last two Grand Prix, but they were in Standard and now it's Modern both here and in Detroit, so I really like my chances", he said. He surprisingly credited Dane Michael Bonde for taking some of the stress away. "I spent a couple of days in Denmark at Michael's place which was super nice. He even cooked for me and I got a lot of games in with my deck and felt both relaxed and prepared because of it. Michael is great, and Denmark is great." And their preparations did look great:
 
@@ -223,7 +223,7 @@ To put that into perspective: Drawing three consecutive [Scapeshift](https://web
 
 After eight gruesome rounds in the 30 degrees heat in the halls of Grand Prix Prague 13 players stood undefeated. Among them names like (9) Javier Dominguez and (10) Grzegorz Kowalski and a player that when I ran into him yesterday I concluded couldn't look any more French, Louis-Samuel Deltour.
 
-![](http://media.wizards.com/2018/events/gppra18/gppra18-undefeated.JPG)  
+![](https://i.ormos.uk/6b/00/6b002007fdaa41aa248a48367f61c1d11069fa798e65d0c31faed19b61ac7e17.jpg)\
 *12 of the 13 undefeated players on Day One.*
 
 Without giving away too much info about who plays what deck, these were the 13 undefeated decks of Day One here in Prague:

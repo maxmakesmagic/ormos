@@ -67,7 +67,7 @@ I found Elsik about to go to time against a Jund opponent that had disrupted him
 
 Afterward, I asked Elsik how he went about building this new version of the Lantern Control deck.
 
-![](http://media.wizards.com/2016/events/gpcol16/gpcol16_lantern_elsik.jpg)  
+![](https://i.ormos.uk/38/95/389566ca7d109ebde70262169b8b82743d7200aab689900ede2ba63fe755a5e6.jpg)\
 *Zac Elsik*
 
 “There are a lot of powerful Modern decks that end up leaking into Legacy like Jund and Eldrazi. I felt like Lantern Control got enough from the bigger cardpool that it could compete in this format. I started with a Blue-Black-Green version of the deck, but I wasn't impressed. Soon after, I changed to White-Blue and shifted the focus of the deck to [Energy Field](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Energy+Field) and [Rest in Peace](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace). [Unexpectedly Absent](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unexpectedly+Absent) essentially functions as a two mana [Vindicate](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate); I put the card on top of my opponent's library and mill it away.”

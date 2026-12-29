@@ -69,7 +69,7 @@ With the Legacy Championship at stake for Eternal Weekend, players would bring w
 
 * * *
 
-![](http://media.wizards.com/2015/events/legacychamp15/eternalweekend15_holtQQ1_sml.jpg)  
+![](https://i.ormos.uk/9d/d7/9dd769232f3d46a644f37609f7276d61463ee321faf526daccaa6e46065ef883.jpg)\
 *The Wizard from* Walking the Planes *was a Philadelphia local with a love for Legacy.*
 
 **Nate Holt:** "Temur Delver. People tried to talk me out of it. It's not considered good in this meta. It's a blue deck that doesn't [Dig Through Time](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), and if you're nit playing that what are you doing? You're playing [Nimble Mongoose](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose)."
@@ -82,7 +82,7 @@ With the Legacy Championship at stake for Eternal Weekend, players would bring w
 
 * * *
 
-![](http://media.wizards.com/2015/events/legacychamp15/eternalweekend15_corveseQQ1-sml.jpg)  
+![](https://i.ormos.uk/bb/28/bb28d17547bc24b3d2ba91f79b49a478a1e2d8b8f4b66ab878086b84ecae1866.jpg)\
 *Harry Corvese was one of several pro players working the Legacy field.*
 
 **Harry Corvese:** "Shardless Sultai. I've been playing this deck for a long time. A lot of the Legacy matchups are important when you have a diverse field of 744. I feel it's very well-rounded and can be powerful when left unchecked. It's got the tools to answer problems and can turn the corner and amass an insurmountable amount of card advantage. Sideboard cards are more powerful since you can diversify it more as you're drawing so many cards. It makes for a powerful, midrange strategy against the good control decks like White-Blue Miracles and Esper Stoneblade. It's reasonable against combo, and never a huge underdog – except against Lands."
@@ -91,7 +91,7 @@ With the Legacy Championship at stake for Eternal Weekend, players would bring w
 
 * * *
 
-![](http://media.wizards.com/2015/events/legacychamp15/eternalweekend15_anQQ1_sml.jpg)  
+![](https://i.ormos.uk/5f/1a/5f1a1df62bc201252bb4238063e9d60e5616efd69898081dacdd621ded144df5.jpg)\
 *Kevin An was one of the many Eternal masters out to play Legacy and Vintage over the weekend.*
 
 **Kevin An:** "Temur Delver. I borrowed the deck from a friend two years ago and I loved the deck. I made Day 2. Last year [Treasure Cruise](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) happened, and then it unhappened, so I'm playing it again. It's the best tempo deck."
@@ -100,7 +100,7 @@ With the Legacy Championship at stake for Eternal Weekend, players would bring w
 
 * * *
 
-![](http://media.wizards.com/2015/events/legacychamp15/eternalweekend15_ravitzQQ1_sml.jpg)  
+![](https://i.ormos.uk/3d/e6/3de63109d8bdd0e43ec661744f486b5daf105c7b4cfc1149c822d404a26c5878.jpg)\
 *Josh Ravitz was using the Legacy Championship to both hone his skill with a favored deck and test the changes he wanted to make.*
 
 **Josh Ravitz:** Jeskai Miracles. I wanted to see if this version was better than the version I played at the StarCityGames Open DC a couple weeks ago. In that tournament I had a bad cold and just did ok but I wasn't really sure. I want to see if this deck is good enough for next weekend at the Invitational."

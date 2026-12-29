@@ -66,7 +66,7 @@ Three matches, and by the luck of the pairings board, all three matches featured
 
 With decks that looked so much the same, almost every game came down not to how the decks matched up against each other but how well the players manipulated any small advantage they were able to find. With so many powerful threats floating around in Team Sealed—but also so many powerful answers to those threats—games often come down to who is best able to craft a winning position from the margins. With so much on the line in this match, every competitor was looking to do just that.
 
-![](http://media.wizards.com/2014/events/2014WMC/r3_argentina_brazil.jpg)
+![](https://i.ormos.uk/87/dd/87ddec6a32cffa660b45878f8678b3c1935c81ee28fedebc0aa11e2d5def69a3.jpg)
 
 *The long-matched rivalry between Argentina and Brazil emerged in the third round of the 2014 World* Magic *Cup.* 
 
@@ -78,7 +78,7 @@ But the Captain never got a chance to get out of control, as it found itself on 
 
 To that extent, Nagy added [Heir of the Wilds](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) and a morphed creature to bolster his own racing position, though Edel matched the ground game with a [Bear's Companion](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear%27s+Companion) while maintaining air superiority. He maintained it thanks to a timely [Force Away](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) when Nagy tried to use [Savage Punch](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) to clear out the annoying 2/1 flier.
 
-![](http://media.wizards.com/2014/events/2014WMC/r3_brazil.jpg)
+![](https://i.ormos.uk/54/b8/54b8f94448350bb282fc42466f7a3ec5fef4d1f0927b1e19ad7c3ea9cdf99b50.jpg)
 
 *Team Brazil, captained by Willy Edel, seeks to improve their good start.* 
 
@@ -94,7 +94,7 @@ It was the latter that shined in a decisive Game 2. Nagy deployed the do-everyth
 
 A current of tension underlined the entire match, and that was kicked up to a 10 as the players shuffled up for the final game. And when the players on their sides split their matches and set the score at Brazil 1, Argentina 1, things amplified even more for Edel and Nagy.
 
-![](http://media.wizards.com/2014/events/2014WMC/r3_argentina.jpg)
+![](https://i.ormos.uk/b7/c9/b7c921f3df3898ff4c88cbe173cd6e996391f1a9aa7e7203511aa59d180a0464.jpg)
 
 *Team Argentina, captained by Demian Tejo, brings their match against Brazil down to the final game between the team.* 
 

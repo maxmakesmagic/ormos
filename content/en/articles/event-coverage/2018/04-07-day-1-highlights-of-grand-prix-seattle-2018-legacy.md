@@ -56,11 +56,11 @@ Of course, Legacy was far from the only thing happening in the convention hall, 
 
 Grand Prix are always full of fun opportunities for players who aren’t sure that the main event is for them, from side events to Marshall Sutcliffe sightings. This weekend, those opportunities include the chance to try out one of *Magic*'s newest formats against some bonafide Wizards.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/d1h_wizards1.jpg)
+![](https://i.ormos.uk/6d/99/6d99b28759e29a18df953d8e40cabdfae33212e239068b823c8742648270acd0.jpg)
 
 Wizards of the Coast headquarters is just a few miles south of Seattle, in Renton, Washington, and thanks to that proximity, GP Seattle is full of seldom-seen wizards responsible for bringing *Magic* sets from the very beginnings of ideas to the boosters, cards, and decks you see in your local game stores.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/d1h_basedlarabee.jpg)
+![](https://i.ormos.uk/b9/59/b9597eaa111e72e31b2e6cfa340efd811c192f4e855fd7e7aa39c75857733f5f.jpg)
 
 This weekend, they’re here playing Brawl, a brand-new *Magic* format that mashes up Standard and Commander for a multiplayer experience that’s super friendly for players who haven’t tried their hand at singleton formats, and super fun for those who have. You can read more about Brawl [here](/en/articles/uncategorised/2018/03-22-join-the-brawl).
 
@@ -74,19 +74,19 @@ Of course, if you’re not ready to Brawl, there are other formats and other spe
 
 We’re only a few weeks away from an exciting return to one of *Magic*'s most iconic and history-filled planes - Dominaria. With preview season for Dominaria in full swing, some ambitious cosplayers took the opportunity to craft some of the freshest creations possible.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/d1h_umezawa.jpg)
+![](https://i.ormos.uk/70/ee/70ee048a3a3e0aa7e07b6e2e0b3cd9afb4c11c5ac76118537a43e83d6794091d.jpg)
 
 Cosplayer MJ Scott had a particularly unique opportunity at GP Seattle – she was able to cosplay a card that, up until Friday morning, no one else knew about yet. Her cosplay for Tetsuko Umezawa, which Scott previewed this morning, was made possible in part by the fact that Scott wrote the flavor text on the card.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/d1h_umezawacard.png)
+![](https://i.ormos.uk/5a/6f/5a6f98e255815c226b94b0e9f59969e16437694a60e642ae6e0af9933d4eefed.png)
 
 “I was really excited about this card because the Umezawa clan is so important in *Magic*'s history. Tetsuko’s ancestor one time took down Nicol Bolas. Basically the entire Gatewatch just failed at that," Scott said of Tetsuko. “I think that’s a pretty awesome legacy, so it was basically taking a new spin on it, on having a woman representing the clan. We wanted her to be cool, we wanted her to be representative, and I think that, for me, as an Asian-American woman, it meant a lot to me, because she’s a really cool Asian character. And, you know, Umezawa’s Jitte is a really powerful card, and so it was really cool that they rebooted this and made it a fresh character."
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/d1h_jhoira.jpg)
+![](https://i.ormos.uk/0d/d6/0dd634e4f3919de4f7e87a95932c827c98b718293d220a60ba821afb06c9b188.jpg)
 
 Other cosplayers went with classic Dominarian favorites, some of them returning, like Jhoira, who’s captaining the Weatherlight on Dominaria, or [Hanna](https://web.archive.org/web/20180407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanna), who’s gone but certainly not forgotten.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/d1h_hanna.jpg)
+![](https://i.ormos.uk/b1/23/b123e168c798495aa48a0984b94feef92e94d736ccc79ce81d6028f6ab8060f6.jpg)
 
 # Dana Fischer Gets Her First Legacy Win
 
@@ -123,7 +123,7 @@ Among pro players, Four-Color Control was a popular deck choice, but Lands, Deat
 
 Day One of Grand Prix Seattle (Legacy Version) is in the books, and though over 1600 players entered the field at the start of the day, only eleven stood unscathed at the end of it.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/d1h_undefeated.jpg)
+![](https://i.ormos.uk/08/5e/085e46f179d1417b87be3f35bc3468ed0f5b1c5013987dc20105d389da2dad36.jpg)
 
 The Day One undefeated players were Kusakabe Kyohei from Japan, Luke Purcell from Washington D.C., Noah Walker from Massachusetts, Justin Gennari from Rhode Island, Keaton Wood from San Diego, Travis Hilley from Klamath Falls, Oregon, Michael Reed from St. Louis, Daniel Duterte from Seattle, John Mcdermott from South Bend, Indiana, Brian Braun-Duin from Richmond, Virginia, and Seth Manfield from Maryland.
 

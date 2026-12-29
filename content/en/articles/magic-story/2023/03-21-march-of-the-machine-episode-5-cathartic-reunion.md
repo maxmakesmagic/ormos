@@ -73,7 +73,7 @@ Chandra can't comprehend how tall the Invasion Tree is. The original on Kaldheim
 
 "Come now, we mustn't take root," is the only thing Wrenn says before she starts moving. The flames within her spit crackle against their containment. Fire is always eager to show how it feels.
 
-![](https://media.wizards.com/2023/images/daily/CR4AYUmQjWmB.jpg)
+![](https://i.ormos.uk/71/a5/71a524fa92f3ab17441aa84f75a90956ecf794d4cf8c3a7382d7d90b5d8e0b7c.jpg)
 
 Art by: [Grzegorz Rutkowski](https://web.archive.org/web/20230321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Grzegorz%20Rutkowski%22])
 
@@ -201,7 +201,7 @@ Koth drives his fist into the earth.
 
 The runes beneath their feet flash to life. An instant later they're shot straight into the air with only the stone beneath them as an anchor. Air whips across their faces; Chandra shields her eyes to keep them from tearing up.
 
-![](https://media.wizards.com/2023/images/daily/fVICqI4GTMrV.jpg)
+![](https://i.ormos.uk/ee/8c/ee8c928dd1891cfe8839fa51f5b788fde83a22f0c392a67818a5ee557b832aab.jpg)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20230321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Cristi%20Balanescu%22])
 
@@ -347,7 +347,7 @@ Chandra's flames flicker out.
 
 Nissa holds out her hand. "Please, come with us. I miss you."
 
-![](https://media.wizards.com/2023/images/daily/U5hOAOj8Fz3C.jpg)
+![](https://i.ormos.uk/2a/e5/2ae51478d0a33ed6be847b9331d0094e78888e008147d81e9250ca1eb447f4f7.jpg)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20230321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Cristi%20Balanescu%22])
 

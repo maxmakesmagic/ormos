@@ -58,7 +58,7 @@ At the border of Top 8, one foot across and one foot behind, Greece and Scotland
 
 Hislop came out swinging against the Greek captain with an early [Anafenza, the Foremost](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) against his opponent's [Jace, Vryn's Prodigy](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy). Chronopoulos was not daunted, however, casting a [Collected Company](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) into [Grim Haruspex](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Haruspex) and [Nantuko Husk](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk). Hislop continued to maintain pressure with a [Siege Rhino](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), while Anafenza locked out Chronopoulos' graveyard from being abused by [Rally the Ancestors](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors).
 
-![](http://media.wizards.com/2015/events/2015wmc/r13_greece_scotland.jpg)  
+![](https://i.ormos.uk/30/d6/30d610aba21cb76e4374058ba3459e31447293cd29fe37dc96d889af0dfba3e4.jpg)\
 *Greece and Scotland were down to their last match, with potential Top 8 chances on the line for both.*
 
 Chronopoulos carefully navigated his next few draws, using successive [Sidisi's Faithful](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%27s+Faithful) to continually bounce the Anafenza and draw cards off the Haruspex while filling his graveyard, thereby allowing him to flip [Jace, Vryn's Prodigy](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) into [Jace, Telepath Unbound](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound). Feeling confident, Chronopoulos also bounced the [Siege Rhino](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), allowing him to advance the counters on his Jace, thereby regaining access to the [Collected Company](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) in the graveyard. Chronopoulos snowed Hislop under continual card advantage and eventually combo'd out with [Rally the Ancestors](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors).
@@ -75,7 +75,7 @@ The two traded permanents, but while Kikidis struggled to rebuild, Clement found
 
 Which was fast, as Kikidis found the Atarka combo of [Become Immense](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) plus [Temur Battle Rage](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) while Clement, having started with six cards, was stuck on two lands.
 
-![](http://media.wizards.com/2015/events/2015wmc/r13_greece.jpg)  
+![](https://i.ormos.uk/8c/bd/8cbd610170bedc32dc28929a0324e162ded6fdd379aca89a7f4b51ad7827afa1.jpg)\
 *Greece fought hard, hoping to secure their second World Magic Cup Top 8 in a row.*
 
 For Game 3, the teams were moved over to the bright lights of the feature match area. Both Kikidis and Clement kept their hands. Kikidis had a turn 1 [Monastery Swiftspear](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and turn 2 [Dragon Fodder](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder). Clement, back in control mode, killed the Swiftspear with a [Kolaghan's Command](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command), and next turn gummed up the board with a [Hordeling Outburst](https://web.archive.org/web/20151212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst).
@@ -130,7 +130,7 @@ It was a critical one.
 
 With the Greek's manifest trigger on the stack, Murray sacrificed the kitty to kill his opponent's Mastery. The Greeks no longer had a way to gain life, and therefore, no longer had any way out. They extended the hand.
 
-![](http://media.wizards.com/2015/events/2015wmc/r13_handshake.jpg)  
+![](https://i.ormos.uk/a7/11/a711c2b302d5ed7200df5423d4b3fec0b116d90876e48d520bb198edf4435f28.jpg)\
 *Scotland completed the first phase: winning. Now, they needed an answer to one final question…*
 
 After shaking hands with their opponents, Clement shouted to the crowd.
@@ -141,7 +141,7 @@ After shaking hands with their opponents, Clement shouted to the crowd.
 
 "YES!"
 
-![](http://media.wizards.com/2015/events/2015wmc/scotland_wins.jpg)  
+![](https://i.ormos.uk/a1/61/a1618f40b8592c8c816957dea522e54255979df182680b2704d4318e597a2264.jpg)\
 *It was confirmed; and with that, Scotland was into the Top 8.*
 
 **Greece 1 – Scotland 2**

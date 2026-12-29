@@ -676,12 +676,12 @@ This podcast looks at the design of the first set in the *Kamigawa* block, the f
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_Details_Static.png)](https://web.archive.org/web/20130925000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_BottomButton_AvailableNow_Static.png)](https://web.archive.org/web/20130925000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/82/4f/824f5312efdbb2f3045f8eb8a8a843639dbe9b74b4d1f1c2f1e06b22e47527bd.png)](https://web.archive.org/web/20130925000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=events/magic/fnm)[![](https://i.ormos.uk/ab/a2/aba2dbda4fd386ffee01ff5b1c40270b7f370e8656690054dcd2f9f84e70eb1b.png)](https://web.archive.org/web/20130925000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Mark Rosewater](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_markrosewater.jpg)**Mark Rosewater**  
 [@maro254](https://twitter.com/maro254)  

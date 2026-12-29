@@ -66,50 +66,50 @@ render_recovery: []
 ---
 PAX Prime has closed its doors and the 2015 *Magic: The Gathering* World Championship is in the books. It's been an incredible adventure for a million reasons, and here are some of the highlights from the unforgettable weekend. They say a picture speaks a thousand words, so here's twelve thousand words' worth of photos!
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay01.jpg)
+![](https://i.ormos.uk/70/e6/70e69bf968b20f74ebbceab27463d906d0ff8339523e650b8e918d8e4f2fbb31.jpg)
 
 *Welcome to downtown Seattle and its beautiful coastline, a truly picturesque setting for PAX Prime and the highly anticipated 2015 World Championship!*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay02.jpg)
+![](https://i.ormos.uk/e9/bc/e9bce3255a1a24faae5c918d889698b40f7d53ab3f5f0e2359bb333a49d12bdd.jpg)
 
 *Ach! Run! The Eldrazi are loose and tearing down the city! Jacob Van Lunen attempts to escape from the swirling vortex of chaos, lest he risk being smashed to smithereens like that unfortunate police car.*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay03.jpg)
+![](https://i.ormos.uk/cf/44/cf4418d4e76046181ccd8ccc73c41b83bb4196a35c52b72c6823dea518623822.jpg)
 
 *Planeswalkers lend strength to any brave soul who is willing to step forth and assist in the* Battle for Zendikar*. Remember. You'll never walk alone, no matter how precarious the Multiverse can be.*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay04.jpg)
+![](https://i.ormos.uk/e0/c9/e0c93b13515f6193a4af5ccd88f35e089dbaf0440dc3f06a6da64fcc2d428e6e.jpg)
 
 *The* Battle for Zendikar *Preview Show stoked the flames of hundreds of attendees, as you can see from the radiating wave of excitement! Take a* [*First Look at* Battle for Zendikar](/en/articles/feature/2015/08-29-battle-for-zendikar-your-first-look)*. You wouldn't want to miss out on the tantalizing preview cards or the premium foil full-art* Zendikar Expeditions*!*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay05.jpg)
+![](https://i.ormos.uk/73/ed/73edf28b702eee229fe5a4f0c698a2df261d72273e3debeec27e55923712100e.jpg)
 
 Battle for Zendikar *is looking to be an excellent, excellent expansion. Wil Wheaton approves! The immensely-popular internet celebrity and much-revered TV personality shows off one of the biggest and baddest commons to be ever printed in* Magic*'s 22-year history!*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay06.jpg)
+![](https://i.ormos.uk/b0/58/b058ae2f9af3cab30e955de6eea07d6d1457295c8be5c7541fc42855871aae3b.jpg)
 
 *Ancient, rune-carved monoliths called hedrons are strewn across Zendikar and all over the Annex. In the booth are Rich Hagon, Jackie Lee, Luis Scott-Vargas, and Brian David-Marshall, giving us a thorough analysis of our World Championship competitors.*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay07.jpg)
+![](https://i.ormos.uk/4c/b8/4cb896f6b96f9d62a7d5a7b8137395870601eb98bcccde00568dd968dea90b76.jpg)
 
 *Our 24 superstars smile for the camera and get ready for their biggest tournament of the season. They'll pit their wits against each other to earn copious Pro Points, claim the lion's share of the $150,000 prize purse, and to ultimately clinch the prestigious World Champion title!*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay08.jpg)
+![](https://i.ormos.uk/c5/9f/c59fd19e584cb3be071d0f718b329a1f60af1981997aa078bd5fc717eac69179.jpg)
 
 *The World Championship kicked off with an intense* Modern Masters (2015 Edition) *Booster Draft, while the industrious coverage team worked around the clock to bring you live updates from the very source! Oh look, another hedron!*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay09.jpg)
+![](https://i.ormos.uk/62/3a/623a4ed9d54bfe5e4f5baf93f2a784c8386e345fb0064fcb108a22e28414d6bb.jpg)
 
 *Shattered glass and the looming threat of being mauled to death by rogue Eldrazi did not dampen the spirits of thousands of* Magic *fans, who showed up this weekend to revel in the festivities and enjoy a wonderful weekend of high-spirited competition.*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay10.jpg)
+![](https://i.ormos.uk/d0/9c/d09c8e829f79d2abb1e51a6cd2355aaadd08354e7772c410f548087849966e13.jpg)
 
 *Chandra Nalaar lends support to and ignites the spark within guest celebrity Felicia Day, who is mobbed by a long line of fans hoping to get in a game with the revered spellslinger.*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay11.jpg)
+![](https://i.ormos.uk/3e/ee/3eeea2073c1583ad0cdc77a3570edba25a2cc89fe277d3a08d3fde0024d2c8f5.jpg)
 
 *Samuel Black, Owen Turtenwald, Paul Rietzl, and Seth Manfield rose to the top after outlasting the star-studded field in fourteen rounds spread across four formats.*
 
-![](http://media.wizards.com/2015/images/daily/c-WCPAX-PhotoEssay12.jpg)
+![](https://i.ormos.uk/bb/a3/bba3c88e42de1102e877c2f44ce694105f0f8b677b6cda100cac70134f421c82.jpg)
 
 *When all was said and done, there could only be one. Winning $50,000 and picking up 17 Pro Points along the way, Seth Manfield proved that he was more than worthy to be crowned the World Champion. Dropping only one match and steamrolling past the competition all weekend, his stellar performance guarantees him a spot in next year's World Championship—an event that promises to be as epic as this one!*

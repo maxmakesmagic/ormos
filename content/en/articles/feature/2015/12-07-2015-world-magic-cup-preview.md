@@ -181,7 +181,7 @@ As is so often true with Limited play, *synergy* is a massive deal. For a super-
 
 **Allies**—An ability that is all about synergy, anyone who has played any amount of *BFZ* Draft knows how powerful some of the Ally triggers can be, whether that's double strike from [Resolute Blademaster](https://web.archive.org/web/20151207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resolute+Blademaster), +2+2 from [Tajuru Warcaller](https://web.archive.org/web/20151207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Warcaller), or menace from [Firemantle Mage](https://web.archive.org/web/20151207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemantle+Mage). In Team Sealed, there can often be a critical mass of Allies. And if you have a large group of cheap Allies, they can actually function as an aggro deck, not just a collection of suboptimal Ally triggers.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Tajaru-Warcaller.jpg)
+![](https://i.ormos.uk/e7/1f/e71f53f163fb22af08272534f84f25f90168c9dd00e0c790303b5e7473675821.jpg)
 
 [Tajuru Warcaller](https://web.archive.org/web/20151207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Warcaller) | Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20151207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Anastasia+Ovchinnikova%22%5D)
 

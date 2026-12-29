@@ -58,9 +58,9 @@ After fourteen rounds, only four teams of three remained in the running for the 
 
 ### Jonathan Anghelescu / Vidianto Wijaya / Logan Nettles
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Anghelescu-Nettles-Wijaya.jpg)
+![](https://i.ormos.uk/06/87/06872ffbad38c62bdfbfeaa5c319f6f0e7b22cac268ccc4b0b55f2148f973fc8.jpg)
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Jonathan-Anghelescu.jpg)
+![](https://i.ormos.uk/1b/f1/1bf1203f058256c4d86ec4d69e45af9f26b4d96ed804a71b806bda7bda1f782d.jpg)
 
 **Name:** Jonathan Anghelescu
 
@@ -98,7 +98,7 @@ A lot; the twelve-hour flight was worth it. Being able to play Legacy at PT 25 i
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Vidianto-Wijaya.jpg)
+![](https://i.ormos.uk/75/8a/758ac4e88ffbabb8795a96a943ae2583f4f93a0e302657f104a8695085ec1e10.jpg)
 
 **Name:** Vidianto Wijaya
 
@@ -134,7 +134,7 @@ This Top 4 means that I don't have to go to the RPTQ.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Logan-Nettles.jpg)
+![](https://i.ormos.uk/ce/51/ce51efdb7923e35842dbabf1ebb20d03c25780205189928029b1e125d11e8f9a.jpg)
 
 **Name:** Logan Nettles
 
@@ -170,9 +170,9 @@ It's just nice to have success in a game I've put a lot of time into.
 
 ### Joe Demestrio / Nathan Holiday / Ricky Sidher
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Demestrio-Sidher-Holiday.jpg)
+![](https://i.ormos.uk/dd/29/dd293a96f3bd7eace583a204e3c1cbff289f6313e2110c4277338822b24f70a4.jpg)
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Demestrio.jpg)
+![](https://i.ormos.uk/39/25/39251336faf799d9041631dcf481eeb6bf22975db699495d614bf457d74b3927.jpg)
 
 **Name:** Joe Demestrio
 
@@ -206,7 +206,7 @@ Christian Calcano and Ben Friedman will love me again.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Nathan-Holiday.jpg)
+![](https://i.ormos.uk/ea/8e/ea8e582dbeda4ea251d2c288df1e9ad960f27bc312fba97e220d7263aca1d747.jpg)
 
 **Name:** Nathan Holiday
 
@@ -240,7 +240,7 @@ Maybe win the tournament! Team PT should be fun.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Sidher.jpg)
+![](https://i.ormos.uk/2b/3b/2b3bf175609fc7cc5df8444ce49057c3a2c13f6bcdbc5e52dc99d56cdb63228b.jpg)
 
 **Name:** Ricky Sidher
 
@@ -276,7 +276,7 @@ A lot. Getting back on the PT is a relief.
 
 ![](https://i.ormos.uk/48/01/4801581f702ad2cd2fbe1c0eb9c32c28b56ec12fa0ad5780c4fd70b86c436e89.jpg)
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-William-Ho.jpg)
+![](https://i.ormos.uk/51/7b/517b37853222e59347632f65754957e4a4cd50939a7735dd13332ac136b5e832.jpg)
 
 **Name:** William Ho
 
@@ -308,7 +308,7 @@ More Standard mirrors...
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-John-Martin.jpg)
+![](https://i.ormos.uk/e7/17/e717cc63951a3e980e6aa4f1439dd18799641a8ad58e1b451556e1f03d66452d.jpg)
 
 **Name:** John Martin
 
@@ -340,7 +340,7 @@ Finally get to play at the Pro Tour with my best friends.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Jeremy-Frye.jpg)
+![](https://i.ormos.uk/c2/1d/c21d6b68a04561cadaf8e3366fa544d243d9ee88bb95edca8dde2873510ad041.jpg)
 
 **Name:** Jeremy Frye
 
@@ -376,9 +376,9 @@ I've been trying to get back here for years. It's super exciting to where I can'
 
 ### Galan Falakfarsa / Dan Mabee / Isaac Sears
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Mabee-Sears-Falakfarsa.jpg)
+![](https://i.ormos.uk/36/18/3618e8e6e05fe55216913a329b26a33451390ac8006ea54e5b679ef80075d839.jpg)
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Falakfarsa.jpg)
+![](https://i.ormos.uk/67/28/67287552901c58dda21ad5024ae6c01efafab87ad68e986097326b8debc2ee39.jpg)
 
 **Name:** Galan Falakfarsa
 
@@ -410,7 +410,7 @@ It means my first Pro Tour qualification after five years of grinding. Feelsgood
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Mabee.jpg)
+![](https://i.ormos.uk/6b/62/6b62e271a450053da758c6747421fdcd23d4c8fa505b4e49ed8293c161c61b12.jpg)
 
 **Name:** Dan Mabee
 
@@ -442,7 +442,7 @@ I get to go to Minneapolis with my two buddies!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Isaac-Sears.jpg)
+![](https://i.ormos.uk/96/b1/96b10326091cc4111c21e1ce2eebfe0e0c4e19e8f4bba10a4ce8c7412102235b.jpg)
 
 **Name:** "The" Isaac Sears
 

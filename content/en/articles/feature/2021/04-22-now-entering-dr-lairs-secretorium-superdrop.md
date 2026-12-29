@@ -85,11 +85,11 @@ Come one, come all! See the splendors of Dr. Lair's Secretorium Superdrop! Gasp 
 
 Ready to choose from new cadres of *Secret Lair* cards that delight? Look through the options below and join us at [secretlair.wizards.com](https://web.archive.org/web/20210422000000/https://secretlair.wizards.com/) between 9 a.m. PT April 26 and 9 a.m. PT May 28 to preorder all the wonders before you—and [there's an opportunity where you could receive a bonus, too](#promo)!
 
-![Dr. Lair's Secretorium Superdrop](https://media.wizards.com/2021/images/daily/Q9aDLBmWys.png)
+![Dr. Lair's Secretorium Superdrop](https://i.ormos.uk/17/21/172185df4f9d6f1b45883682a6bc57dd393b3985550eb1c37f088edb51d78ba3.png)
 
 # *CULTURE SHOCKS: BANT*
 
-![CULTURE SHOCKS: BANT graphic](https://media.wizards.com/2021/images/daily/Cl8ckGvE6L.jpg)
+![CULTURE SHOCKS: BANT graphic](https://i.ormos.uk/f7/e0/f7e0a13c3e9e043929c88949a531addb6f8dd08e223c6a9df8a25932da0a37a3.jpg)
 
 ![Hallowed Fountain](https://media.wizards.com/2021/images/daily/Hallowed%20Fountain_Gf0m49tEdn.png)![Breeding Pool](https://media.wizards.com/2021/images/daily/Breeding%20Pool_caOf5TEbnC.png)![Temple Garden](https://media.wizards.com/2021/images/daily/Temple%20Garden_EcaVVoG6Th.png)
 
@@ -108,7 +108,7 @@ The Multiverse of *Magic* is home to a wide variety of strange and beautiful pla
 
 # *CULTURE SHOCKS: ESPER*
 
-![CULTURE SHOCKS: ESPER graphic](https://media.wizards.com/2021/images/daily/cxYl7XZN1w.jpg)
+![CULTURE SHOCKS: ESPER graphic](https://i.ormos.uk/84/34/8434b3960a7c28b0631f1ea8561d129888903a56fd61ec85cf2439948a9a9572.jpg)
 
 ![Hallowed Fountain](https://media.wizards.com/2021/images/daily/Hallowed%20Fountain_Gf0m49tEdn.png)![Godless Shrine](https://media.wizards.com/2021/images/daily/Godless%20Shrine_KNvTCtozJ4.png)![Watery Grave](https://media.wizards.com/2021/images/daily/Watery%20Grave_2SY5JCMW1p.png)
 
@@ -127,7 +127,7 @@ The Multiverse of *Magic* is home to a wide variety of strange and beautiful pla
 
 # *CULTURE SHOCKS: GRIXIS*
 
-![CULTURE SHOCKS: GRIXIS graphic](https://media.wizards.com/2021/images/daily/z5Tov1FQ6S.jpg)
+![CULTURE SHOCKS: GRIXIS graphic](https://i.ormos.uk/d2/4e/d24e71dff25adb9a3ea69c4e31b1fd7ee3c0573e9b34e90c7c9714968c68daae.jpg)
 
 ![Blood Crypt](https://media.wizards.com/2021/images/daily/Blood%20Crypt_84FCTafWDz.png)![Steam Vents](https://media.wizards.com/2021/images/daily/Steam%20Vents_vqOwpNQPBT.png)![Watery Grave](https://media.wizards.com/2021/images/daily/Watery%20Grave_2SY5JCMW1p.png)
 
@@ -146,7 +146,7 @@ The Multiverse of *Magic* is home to a wide variety of strange and beautiful pla
 
 # *CULTURE SHOCKS: JUND*
 
-![CULTURE SHOCKS: JUND graphic](https://media.wizards.com/2021/images/daily/dB3qWiDWaB.jpg)
+![CULTURE SHOCKS: JUND graphic](https://i.ormos.uk/af/23/af23a3f0ac2fe408f365e6cc1dda27418f66aab9e1792ac0177843500daf4cb4.jpg)
 
 ![Blood Crypt](https://media.wizards.com/2021/images/daily/Blood%20Crypt_84FCTafWDz.png)![Overgrown Tomb](https://media.wizards.com/2021/images/daily/Overgrown%20Tomb_Fn6oyKVCUi.png)![Stomping Ground](https://media.wizards.com/2021/images/daily/Stomping%20Ground_ZGd3ltx7um.png)
 
@@ -165,7 +165,7 @@ The Multiverse of *Magic* is home to a wide variety of strange and beautiful pla
 
 # *CULTURE SHOCKS: NAYA*
 
-![CULTURE SHOCKS: NAYA graphic](https://media.wizards.com/2021/images/daily/7XxnNzIcmq.jpg)
+![CULTURE SHOCKS: NAYA graphic](https://i.ormos.uk/c6/56/c6563e586f406c814bba4b04b773183e913930c8f5f6ae58702ae3980d986996.jpg)
 
 ![Temple Garden](https://media.wizards.com/2021/images/daily/Temple%20Garden_EcaVVoG6Th.png)![Sacred Foundry](https://media.wizards.com/2021/images/daily/Sacred%20Foundry_yYfDQW10Cl.png)![Stomping Ground](https://media.wizards.com/2021/images/daily/Stomping%20Ground_ZGd3ltx7um.png)
 
@@ -184,7 +184,7 @@ The Multiverse of *Magic* is home to a wide variety of strange and beautiful pla
 
 # *THE FULL-TEXT LANDS*
 
-![THE FULL-TEXT LANDS graphic](https://media.wizards.com/2021/images/daily/sHuNGJrUCp.jpg)
+![THE FULL-TEXT LANDS graphic](https://i.ormos.uk/5c/8a/5c8aaafb95a1554a1ec033def6cddab875c7a786d41985f9fce0c04dd8ce6419.jpg)
 
 ![Plains](https://media.wizards.com/2021/images/daily/Plains_3WR3uyOCjW.png)![Island](https://media.wizards.com/2021/images/daily/Island_5Oc0bKpTkO.png)
 
@@ -210,7 +210,7 @@ The lands of *Magic* are known for their beautiful sweeping landscapes and awe-i
 
 # *OUR SHOW IS ON FRIDAY, CAN YOU MAKE IT?*
 
-![OUR SHOW IS ON FRIDAY, CAN YOU MAKE IT? graphic](https://media.wizards.com/2021/images/daily/jY52en8rqm.jpg)
+![OUR SHOW IS ON FRIDAY, CAN YOU MAKE IT? graphic](https://i.ormos.uk/5c/ac/5cac706d2e19c09c3ae588f94b2365ba16d7e47a83aac9b6f421f5650870a7f0.jpg)
 
 ![Nature's Lore](https://media.wizards.com/2021/images/daily/Nature%27s%20Lore_msPaTJhhFJ.png)![Wrath of God](https://media.wizards.com/2021/images/daily/Wrath%20of%20God_OCnvq1Pzzs.png)
 
@@ -233,7 +233,7 @@ Hey, dude. So, like, we have a show down at the Rakdos Carnarium this Friday, an
 
 # *SHOWCASE: STRIXHAVEN*
 
-![SHOWCASE: STRIXHAVEN bundle graphic](https://media.wizards.com/2021/images/daily/U04DaRstt7.jpg)
+![SHOWCASE: STRIXHAVEN bundle graphic](https://i.ormos.uk/93/99/93997252046db28175c56fbefc95afad790e7523fe9379ee8a42ad9980039fcc.jpg)
 
 ![Fire Covenant](https://media.wizards.com/2021/images/daily/Fire%20Covenant_dxb6izP4nG.png)![Fractured Identity](https://media.wizards.com/2021/images/daily/Fractured%20Identity_DhnJUuQu6V.png)![Fracturing Gust](https://media.wizards.com/2021/images/daily/Fracturing%20Gust_omYSZvoruV.png)
 
@@ -260,7 +260,7 @@ At the heart of Strixhaven University lies the Biblioplex, a massive library pac
 
 # *SUPERSHOCK BUNDLE*
 
-![SUPERSHOCK bundle graphic](https://media.wizards.com/2021/images/daily/fAu6UbMxvJ.jpg)
+![SUPERSHOCK bundle graphic](https://i.ormos.uk/cf/4a/cf4a43001badcf0c87813c8e2ecfcfd76e70f3214dd57b375647d9df5f092b06.jpg)
 
 **Contents**:
 
@@ -279,7 +279,7 @@ Explore countless corners of the Multiverse (okay, ten) with this bundle of all 
 
 # *VORACIOUS READER BUNDLE*
 
-![THE FULL TEXT LANDS bundle graphic](https://media.wizards.com/2021/images/daily/h3myfL075p.jpg)
+![THE FULL TEXT LANDS bundle graphic](https://i.ormos.uk/63/c2/63c2384ab0359ec79afc4f4886b5baee39d0120fa006dc02503a2dc676381f27.jpg)
 
 The *Voracious Reader Bundle* is available in both foil and non-foil.
 
@@ -297,7 +297,7 @@ Text lovers rejoice! Significantly increase the word count of your collection wi
 
 # *THE MAIN EVENT BUNDLE*
 
-![THE MAIN EVENT BUNDLE graphic](https://media.wizards.com/2021/images/daily/lYrJZDo9vW.jpg)
+![THE MAIN EVENT BUNDLE graphic](https://i.ormos.uk/6d/d2/6dd235d89f8188496873a53b230e4b0aa05d7830492d6a7fe2333fc594110b5b.jpg)
 
 Friends, this is what you've come to see: one of each of Dr. Lair's finest exhibits. This bundle has it all. Each drop, in both foil and non-foil (when available) for you to keep. Such splendors, available for your own home and collection! Behold:
 
@@ -321,7 +321,7 @@ Friends, this is what you've come to see: one of each of Dr. Lair's finest exhib
 
 *MTG Arena* Redemption: One (1) single-use code for one (1) "*Showcase: Strixhaven*" Themed Sleeve (may be available later for separate purchase in *MTG Arena*).
 
-![MTGA Showcase Sleeve](https://media.wizards.com/2021/images/daily/27dfh3hhsdfd.png)
+![MTGA Showcase Sleeve](https://i.ormos.uk/58/9e/589e1b0a7487eeb7865fe05d7e4ec2e65aa78e2fa1edfae70d5e77cdab6bb694.png)
 
 # Preorder with Your Wizards Account
 

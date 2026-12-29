@@ -77,7 +77,7 @@ Armando Bulnes: Blue-Red
  Stephen Berrios: Green-Black  
  Ian Farnung: White-Blue 
 
-![](http://media.wizards.com/events/2014/gpsao14/Rd10_table.jpg)
+![](https://i.ormos.uk/3c/eb/3ceb59c35fdcf501f83f30d5fcb01909ca4f7b52eeb5e3e32f2793a3d81aeb37.jpg)
 
  *Left side, bottom to top: Melichar, Matousek, Ristovsky  
  Right side, bottom to top: Bulnes, Berrios, Farnung* 

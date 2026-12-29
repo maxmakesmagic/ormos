@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/ptaer/teamchannelfireballice.jpg)
+![](https://i.ormos.uk/ba/50/ba50b777cad3d01a74e3f58ed7e62bcfe2e8b4d94630642caa5161d5184b82f4.jpg)
 
 The star-studded Channel Fireball Ice spans three continents and includes three Pro Tour Hall of Fame competitors. Half of their team have won Pro Tours in the past.
 

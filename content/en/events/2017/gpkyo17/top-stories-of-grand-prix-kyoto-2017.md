@@ -63,7 +63,7 @@ Grand Prix Kyoto 2017 was just as eventful as any other, if not more. With a hug
 
 What were some of the top stories of the weekend?
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_Kyoto.jpg)**  
+**![](https://i.ormos.uk/0b/43/0b43f629349f2b91d9b4cbf6891dfb4fde35d3613b70f98b8fda0c4a2653efe7.jpg)**\
 *Fushimi Inari Shrine of Kyoto, home to over 10,000 Torii Gates.*
 
  
@@ -94,7 +94,7 @@ What do you do with all that mana?
 
 Ideally, you want [Weaver of Currents](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weaver+of+Currents) to power out [Scaled Behemoth](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Behemoth), one of the strongest openings in the format. A 6/7 hexproof creature as early as turn four is almost always game-winning, especially when combined with [Cartouche of Knowledge](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartouche+of+Knowledge) or [Cartouche of Strength](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartouche+of+Strength). However, since we lost two Amonkhet booster packs, we have to turn to Hour of Devastation for new frontiers.
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_RiverHoopoe.jpg)**  
+**![](https://i.ormos.uk/9b/e7/9be733a6cda264c77e0e2a1de48667cf0df87cc6c0908817cf52c7b4e78416c5.jpg)**\
 *Did you know? The hoopoe is named after its call! Hoopoe!*
 
 This is where [River Hoopoe](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Hoopoe) comes in!
@@ -112,26 +112,26 @@ This strategy was not without weakness though, but at least it wasn't difficult 
 
 Indeed, powering out turn-five [Striped Riverwinder](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Striped+Riverwinder)s via [Oasis Ritualist](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oasis+Ritualist) was what Yuuki Ichikawa had been doing all of yesterday, while Mike Sigrist drafted Blue-Green deck which he piloted to a 2-1 finish.
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_MikeSigrist.jpg)**  
+**![](https://i.ormos.uk/42/40/42408763d74a6f7ccd652335e987cbceab29fd747a10882bd957782c52457606.jpg)**\
 *Mike Sigrist*
 
  
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_MikeSigristDeck.jpg)**  
+**![](https://i.ormos.uk/fb/42/fb42ac1dbc5caf2f4f1c3da802be9f22060fc539a333050208a193b6a72c35b5.jpg)**\
 *Mike Sigrist might not have the hoopoe, but his Draft deck showcased the Blue-Green Ramp strategy.*
 
 According to Magic Online Champion Magnus Lantto, “River Hoopoe is worthy of a first pick, even though most players are discouraged to pick a Gold card right at the beginning. Sometimes you can get it a little later but it should almost always never table."
 
 So, yes. [River Hoopoe](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Hoopoe) is as good as advertised!
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_JuzaNelson.jpg)**  
+**![](https://i.ormos.uk/71/1d/711df8726c2f2622dd5ea6b0a46909b07f80bda7c25c1f2d7a43dfff9ef480b7.jpg)**\
 *Martin Juza and Brad Nelson*
 
 If you're looking for more hoopoe stories, something interesting happened in Round 12 between Martin Juza and Brad Nelson. Nelson ramped ahead with [Naga Vitalist](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naga+Vitalist) and [Oasis Ritualist](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oasis+Ritualist) and was able to gum up the board. Then, he summoned [River Hoopoe](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Hoopoe) and proceeded to win the game with upwards of 25 life and a fist full of cards. Juza, who was playing White-Blue, had no solution and lost that match. This is a classic example of how an unchecked [River Hoopoe](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Hoopoe) can single-handedly win you the game.
 
 Another benefit of this deck is that you can also splash a third color easily to support bombs or removal that come your way. Since the entire deck has so many mana fixing options, it is not unreasonable to play a single Mountain so that you can splash [Samut, Voice of Dissent](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samut%2C+Voice+of+Dissent) and one or two burn spells, for example.
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_RiverHoopoe2.jpg)**
+**![](https://i.ormos.uk/a4/68/a468476c4407939537deb6ad5af268d4433d543830a51ae3e1c343a8a57f4d97.jpg)**
 
 The next time you encounter the majestic [River Hoopoe](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Hoopoe), do consider giving the Blue-Green Ramp archetype a try. It may not currently be the most powerful or dominant strategy in the format, but it is certainly one of the most fun!
 
@@ -158,7 +158,7 @@ Parker's deck was defined by two copies of [Fraying Sanity](https://web.archive.
 
 [Hour of Revelation](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Revelation) provided a board sweeper, while some spot removal such as [Sandblast](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandblast) and [Compulsory Rest](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsory+Rest) offered some interaction. To gum up the ground, he had three copies of [Seer of the Last Tomorrow](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seer+of+the+Last+Tomorrow), which could be activated in succession once he found [Fraying Sanity](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fraying+Sanity)! Two copies of [Sunset Pyramid](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunset+Pyramid) provided some card economy and card selection, while the single [Compelling Argument](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compelling+Argument) has never looked scarier!
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_BrockParker.jpg)**  
+**![](https://i.ormos.uk/1e/f0/1ef0d709f2e57f497e5a9a4c2a764b27db1add43873b8739b672c480218508c1.jpg)**\
 *Brock Parker*
 
 <section class="archive-deck" data-deck id="brock_parker">
@@ -235,7 +235,7 @@ Wow.
 
 Not to pile on the pressure but we certainly expected more from Muller. After all, he was a former World Magic Cup Champion and also a full-fledged Platinum pro. Anyway, 16 Pro Points isn't what you want to be at if you desired to pursue Magic as a career, especially when half of the 2016 – 17 season had passed and you only had a couple more Pro Tours to go. From that standpoint, one can understand why Muller was feeling a little desolate.
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_MartinMuller1.jpg)**
+**![](https://i.ormos.uk/36/05/3605f74d6099966add89ba8aa4c7f31e1c1e2ad68749667772dafadb406ac3d8.jpg)**
 
 Still, he persevered. Even constant dripping can hollow out a stone.
 
@@ -243,7 +243,7 @@ I've always believed that the universe gives you what you ask for, especially wh
 
 All of a sudden, he was back on the train for another year! As a matter of fact, his 3rd place finish this weekend was more than enough to lock him up for Platinum and now he even had a shot at the World Championships, which he qualified for in 2015 and 2016!
 
-***![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_MartinMuller2.jpg)***  
+***![](https://i.ormos.uk/c2/a3/c2a3ec6b67b2d30b7c808be34086bfb312c9cea04f589b065b3dbe5ff0ed0736.jpg)***\
 *Martin Muller*
 
 Going 13-0 this weekend, he was the first player to secure his berth in the Top 8! Men's best successes often come after their greatest disappointments. While there are always going to be ups and downs in life, Muller's story is a living reminder of one of Confucius's most famous teachings.
@@ -254,14 +254,14 @@ Going 13-0 this weekend, he was the first player to secure his berth in the Top 
 
 If there were a “Most Memorable (Individual) Grand Prix Top 8 of the Century” award in existence, Jon Finkel would bag that with utmost certainty. The biggest story of the weekend was Finkel making his first individual Top 8 – this century. While he did reach the Top 4 at Grand Prix Amsterdam 2003 and Grand Prix Washington D.C. 2004, both of them were Team Limited events.
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_JonFinkel1.jpg)**  
+**![](https://i.ormos.uk/9d/04/9d04abc964cba43fdb065b8f5aae5b00265e0b567025a13fcb55764a9a556d07.jpg)**\
 *Jon Finkel*
 
 It didn't mean that Finkel was “inactive” or having "slow seasons”. From 2001, he made eight Pro Tour Top 8s, but only two Grand Prix Top 8. Finkel also has more lifetime Pro Tour Top 8s than lifetime Grand Prix Top 8s, which is perhaps an indication that he doesn't travel as frequently for Grand Prix in recent years.
 
 But when he chooses to attend, you can be sure that he is working his Magic. He is the one and only Jonny Magic, after all.
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_JonFinkel2.jpg)**
+**![](https://i.ormos.uk/79/9f/799fbf1be121d2c92c3ade3b7b319f5a49a05303b7eefadcc7d1f7ef8bcf6d66.jpg)**
 
  
 
@@ -271,7 +271,7 @@ But when he chooses to attend, you can be sure that he is working his Magic. He 
 
 If you thought Jon Finkel's Top 8 appearance was the highlight, wait til you hear about William Jensen!
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_Cleveland2017Winners.jpg)**  
+**![](https://i.ormos.uk/1b/10/1b107c61b966f9f38ded7d2536708bc56f17d2500e811dd11f963a608ae26365.jpg)**\
 *Grand Prix Cleveland 2017 Champions, [Peach Garden Oath](https://web.archive.org/web/20170723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) (Owen Turtenwald, William Jensen, and Reid Duke)*
 
 After winning [Grand Prix Cleveland 2017](/en/articles/event-coverage/undated/grand-prix-cleveland-2017) last month alongside comrades (5) Owen Turtenwald and (2) Reid Duke. What was most amazing was that he had only 34 Pro Points before that. Picking up the full 6 Pro Points – Jensen only had three Grand Prix Pro Point finishes at that time - as well as one of three Champion trophies, he inched closer towards Platinum but was still pretty far away.
@@ -288,7 +288,7 @@ And he did.
 
 Cycling a card to put -1/-1 counters on all four of Finkel's creatures, he created four Insect tokens before drawing his next card. It happened to be yet another card with cycling, which was immediately cycled again to put four more -1/-1 counters and generating four more Insect tokens. This series of plays in a Limited environment is about as sick as it gets and it will forever be remember as part of Jensen's arduous path to victory.
 
-**![](http://media.wizards.com/2017/events/gpkyo17/m_gpKyoto2017_D2_TrophyShot.jpg)**  
+**![](https://i.ormos.uk/1d/9e/1d9e8f95f63c7d56545a228978ab794bc0ca157d7e42546b9daf358f590b1089.jpg)**\
 *William Jensen, Grand Prix Kyoto 2017 Champion.*
 
 This win puts him at 24 lifetime Grand Prix Top 8s and 6 wins, and is but one more win away from matching Kai Budde, Yuuya Watanabe, and Shuhei Nakamura for the highest number of Grand Prix wins. In addition, Jensen also unlocked the achievement of winning back-to-back Grand Prix, a feat of strength that even the best players in the world dream about.

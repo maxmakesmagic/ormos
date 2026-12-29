@@ -64,7 +64,7 @@ First up is Grand Prix Shanghai. Many of the Asia region's top players will be g
 
 Of course, if you aren't attending, then you probably aren't getting one of these bad boys, sporting some incredible artwork from Aleksi Briclot.
 
-![](http://media.wizards.com/2014/images/daily/op20140917_shanghaiplaymat2.jpg)
+![](https://i.ormos.uk/22/5a/225aafc8732913478b73fbdb038cd3d5089c7c133e6fbcb3a73451f5d2877cda.jpg)
 
 *Participants in the Grand Prix Shanghai main event will receive a very panda-rific playmat. Playmats are only available on a first-come, first-serve basis for GP main event competitors who check in on Friday.*
 
@@ -72,25 +72,25 @@ The artist behind the playmat, [Aleksi Briclot](https://web.archive.org/web/2014
 
 Shanghai will also be the same weekend as Grand Prix Orlando, hosted by [StarCityGames.com](http://www.starcitygames.com/). While Orlando's GP exclusives may feature fewer pandas, they do feature a lot of cool nods to the theme-park nature of the city.
 
-![](http://media.wizards.com/2014/images/daily/op20140917_orlandoplaymat3.jpg)
+![](https://i.ormos.uk/e5/cd/e5cd2b50346b512fe6d5fa2a4ee2c1509115af3a6905cb34ddf12bfa402b2ad9.png)
 
 *All participants at Grand Prix Orlando will receive this event-exclusive playmat.*
 
 Aside from receiving the playmat, featuring the a theme park map of the Dominaria Resort, all participants in the Grand Prix Orlando main event will get a pin of The Timetwister, the fictional roller coaster of the Dominaria Resort and a hat-tip to the Power Nine classic, Timetwister.
 
-![](http://media.wizards.com/2014/images/daily/time-twister.png)
+![](https://i.ormos.uk/28/f3/28f32078f2ec9be23f6851bdb4b4d5842681c65a834474c24f761504fc8fe2ac.png)
 
 In addition to that, attendees at Grand Prix Orlando can also collect five other pins featuring attractions from the Dominaria Resort: the Chaos Orbiter, the Phlying Phelddagrifs, the Squirrel Wrangler Stunt Spectacular, the Ferris Wheel of Fortune, and the Command Tower of Horror.
 
-![](http://media.wizards.com/2014/images/daily/squirrel-wrangler.png)
+![](https://i.ormos.uk/c4/16/c41668549729b74caf343348bfaa31009c0fb609bc1777816edb55a3b0fc15c7.png)
 
-![](http://media.wizards.com/2014/images/daily/phelddagrifs.png)
+![](https://i.ormos.uk/3e/4f/3e4f44a2c5069165465c5ea2e25a5b60beb702aedab8abad752cd9eec0f57887.png)
 
-![](http://media.wizards.com/2014/images/daily/ferris-wheel.png)
+![](https://i.ormos.uk/ab/c1/abc125d20e2692328188da032e02769f99e0c4e1f2054023360f9be95b28dfd9.png)
 
-![](http://media.wizards.com/2014/images/daily/command-tower.png)
+![](https://i.ormos.uk/da/68/da6859bf1a5ceefc028f5e96c459a373ada8008155e725e99ca0cb200dd687db.png)
 
-![](http://media.wizards.com/2014/images/daily/chaos-orbiter.png)
+![](https://i.ormos.uk/6c/9d/6c9df91b28c71a4b273dc3475d3ac5ddb4758203be9687d7765792129f9d83f9.png)
 
 You can find more details on how to earn these pins at the [GP Orlando web site](http://www.magicgp.com/GPOrlando/index.html).
 
@@ -118,7 +118,7 @@ It's going to be a busy month.
 
 Looking even further ahead, the playmat for Grand Prix Baltimore, taking place December 12–14, has been revealed.
 
-![](http://media.wizards.com/2014/images/daily/GPBaltimore_playmat.png)
+![](https://i.ormos.uk/23/8e/238e09da65fb3b5fdea10bf4daa33dc35745c9d9285f0908e66f44da005c4484.png)
 
 *Select participants at GP Baltimore this year will receive an event-exclusive playmat featuring the art from Sagu Mauler!*
 

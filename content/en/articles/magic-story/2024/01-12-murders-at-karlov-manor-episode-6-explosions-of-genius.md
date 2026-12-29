@@ -134,7 +134,7 @@ Proft moved to the center of the room, not saying a word. The crunch of glass un
 
 Thin blue lines spread outward from his feet, racing across the room to crawl up the walls and across the ceiling. They met there, knotting together in an elaborate network of delicate tangles. The space between them lit up blue-white, until the entire room was bathed in a magical glow, Proft at the center.
 
-![](https://media.wizards.com/2024/images/daily/fE1nxz3hGEak.png)
+![](https://i.ormos.uk/51/94/5194d60485c1f920ca3ff4568a6e636111a9121eeb6141b146860e73c31a6b0e.png)
 
 Art by: [Daarken](https://web.archive.org/web/20240112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Daarken%22])
 
@@ -268,7 +268,7 @@ The nearest robed figure lunged. Kaya danced back and kept moving as the other f
 
 Not in unison, but not in the convenient one-by-one pattern so many groups seemed to use, either. Three grabbed for Kaya, the other three lunging for Kellan. Kaya turned partially insubstantial, letting the first attacker charge right through her, his own momentum carrying him into the nearby wall. He impacted with a sickening crunch.
 
-![](https://media.wizards.com/2024/images/daily/8rdw5W9MHnqz.png)
+![](https://i.ormos.uk/99/c7/99c7cbf8f5e2822e1614971ffcffe8f9ec12e13954dc750678a8b38a7f5695dc.png)
 
 Art by: [Durion](https://web.archive.org/web/20240112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Durion%22])
 
@@ -368,7 +368,7 @@ Aurelia frowned at him. "*You* would advise *me*?"
 
 Aurelia closed her wings, still frowning. "Twenty-four hours, no more, and the assassin stays with us," she said. "If another prisoner is lost, heads will roll."
 
-![](https://media.wizards.com/2024/images/daily/tAJbP82rU4PP.png)
+![](https://i.ormos.uk/49/77/49771d22f8f723a06768d98cb341cb26ee1ad4f0a481a1a6509f4539aad13619.png)
 
 Art by: [Justyna Dura](https://web.archive.org/web/20240112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Justyna%20Dura%22])
 
@@ -414,7 +414,7 @@ Etrata moved to start untying Kylox, while Proft focused on Krenko. "What," he a
 
 Proft didn't have time to respond before the window smashed in and a bulky man in laborer's clothes crashed into the room. He charged for Krenko, swinging a dagger—and ran into Kylox first. There was a strangled gasp as the viashino fell out of the way and slid, motionless, to the floor. Proft moved to his friend while Etrata slashed at the curled grip of the attacker, knocking the dagger loose. She jumped onto his back, then, and wrapped an arm around his throat.
 
-![](https://media.wizards.com/2024/images/daily/E9vbg46XJ7I6.png)
+![](https://i.ormos.uk/ad/5b/ad5b03c803381136bb7076f1babeb75afe7b183d2e93bb95476d3bb0d3f05ce1.png)
 
 Art by: [Jason A. Engle](https://web.archive.org/web/20240112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jason%20A.%20Engle%22])
 

@@ -74,7 +74,7 @@ Hwang may have gone second, but his early [Ghostfire Blade](https://web.archive.
 
 [Arc Lightning](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) cleared the [Alpine Grizzly](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly), and Hwang dropped DeTora to 11 life on the next attack. [Smoke Teller](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoke+Teller), after drawing off [Temur Banner](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Banner), left DeTora with one card in hand. [Mardu Charm](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm) cleared the blocker for Hwang, and both [Force Away](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) and Bear's Companion on the turn after bought DeTora some time.
 
-![](http://media.wizards.com/2014/events/gporl14/Finals%20-%20Eugene.jpg)
+![](https://i.ormos.uk/75/31/753121fce6f39554cdef998196f66f3fd2b94fce71fe856996a7c51b0435a4da.jpg)
 
  
 
@@ -90,7 +90,7 @@ Facing two morphs and the Ripper, Showhorn Rider face up was her first play to d
 
 [Mardu Roughrider](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Roughrider)s promised to open up attacks for Hwang, but DeTora's steady stream of beefy creatures meant [Savage Punch](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) was more than an answer. A second [Snowhorn Rider](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) put DeTora firmly in command of the battlefield, though the lone [Ruthless Ripper](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper) continued to discourage the non-[Jeskai Windscout](https://web.archive.org/web/20141006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Windscout) creatures from attacking.
 
-![](http://media.wizards.com/2014/events/gporl14/Finals%20-%20Melissa.jpg)
+![](https://i.ormos.uk/07/27/0727d1b6549bae4cd057f87d497c83a5a694556d8b14f2bee3c66e311de65525.jpg)
 
  
 

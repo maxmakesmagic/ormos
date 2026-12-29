@@ -56,7 +56,7 @@ Brazil takes on Argentina in the semifinals here at Grand Prix Santiago. Dos San
 
 # Game 1
 
-![](http://media.wizards.com/2014/events/gpsan14/De-Nicola-%28left%29-and-Vieira-%28right%29.jpg)
+![](https://i.ormos.uk/38/45/3845cbfeff02414144c015ddeaed6cdedbc9b105d377d7af984f9349fb32cb66.jpg)
 
 *De Nicola (left) and Vieira (right)*
 

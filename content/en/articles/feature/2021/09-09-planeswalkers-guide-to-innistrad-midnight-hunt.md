@@ -106,7 +106,7 @@ Let's start by recapping what happened most recently:
 
 # PREVIOUSLY ON . . .
 
-![pwg1](https://media.wizards.com/2021/images/daily/Hwyy2723s1.jpg)
+![pwg1](https://i.ormos.uk/fb/5e/fb5e074b9e9ee0e3126ac856292b520cedb2b58c81d94852d3d8c8803695447e.jpg)
 
 Art by: [Jaime Jones](https://web.archive.org/web/20210909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jaime%20Jones%22])
 
@@ -122,7 +122,7 @@ This horrific series of events is now referred to by the populace as "The Travai
 
 ## AVACYN AND SIGARDA
 
-![pwg2](https://media.wizards.com/2021/images/daily/o7Hwyeydnw.jpg)
+![pwg2](https://i.ormos.uk/1e/83/1e83c7377b9d33a56a833c67205357475b61b35cbf3f46d336b376a3a836221c.jpg)
 
 Art by: [Howard Lyon](https://web.archive.org/web/20210909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Howard%20Lyon%22])
 
@@ -132,7 +132,7 @@ Some denizens of Innistrad have begun to direct their prayers to the archangel S
 
 ## AVACYN'S COLLAR, THE SYMBOL OF HER CHURCH
 
-![pwg3](https://media.wizards.com/2021/images/daily/Hy23sdhdye.jpg)
+![pwg3](https://i.ormos.uk/73/08/730875c9661bf63dc8984300a00a8849a334c5719d0bfc52c33b43ab4fe6ce50.jpg)
 
 All throughout the provinces, villagers have taken it upon themselves to do rough, handcrafted repairs of the twisted symbols of Avacyn. The elongated shapes of the warped stones have been shattered, their stone harvested for the repairs. Today, cemetery headstones, church shrines, and roadside monuments all display restored symbols of Avacyn. Each was mended by rough stonework by hand: broken and cemented back together or lashed together with wire and twine. These are symbols of hope and self-reliance—even when no angel came forward to fix the world, the people have come forward to fix what they can.
 
@@ -144,7 +144,7 @@ Innistrad's day-night cycle is darkening. Sunlight is waning, the nights are get
 
 ## TOVOLAR'S HOWLPACK
 
-![pwg4](https://media.wizards.com/2021/images/daily/k7dhyh83ds.jpg)
+![pwg4](https://i.ormos.uk/69/ef/69ef31da87c929012cc243d723e49bb5773c9299f736fdbf20c7ef3d5d907caf.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20210909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rahn%22])
 
@@ -152,7 +152,7 @@ The werewolf leader Tovolar once led the Mondronen howlpack. His and other howlp
 
 ## DIRE-STRAIN WEREWOLVES
 
-![pwg5](https://media.wizards.com/2021/images/daily/jw73ysdgwe.jpg)
+![pwg5](https://i.ormos.uk/f2/b8/f2b8d67c1ca90d64c0033d18be2cdb922086b0fa5b3114af52c4c32e1718ce62.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20210909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rahn%22])
 
@@ -166,7 +166,7 @@ When Avacyn was created, villagers turned to her for protection, and reliance on
 
 ## THE DAWNHART COVEN
 
-![pwg6](https://media.wizards.com/2021/images/daily/H72hstwegf.jpg)
+![pwg6](https://i.ormos.uk/e5/00/e500631d6ed094bfd4df8b35da2b8871e958c9f24a18f54476ba16a01e265635.jpg)
 
 Art by: [Bryan Sola](https://web.archive.org/web/20210909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Bryan%20Sola%22])
 
@@ -174,23 +174,23 @@ One of the smaller covens of hedgewitches was known as the Dawnhart Coven, a cab
 
 ## THE HARVESTTIDE FESTIVAL
 
-![pwg7](https://media.wizards.com/2021/images/daily/Jh27dhywe3.jpg)
+![pwg7](https://i.ormos.uk/6e/d3/6ed362daff24b6bccda3b9e8f9ce06b6c36553e4dbbc5f6b3ac41e3eb7aee655.jpg)
 
 On a world where survival is never a guarantee, life is to be celebrated. Harvesttide was an ancient harvest festival, an annual celebration of life and community in the years before the Avacynian Church. Villagers commemorated the yearly Harvesttide with feasting, dancing, songs, chants, mask-wearing, bonfires, and wicker effigies. The Dawnhart Coven believes the festival is crucial to performing a ritual that would restore the balance of day and night on Innistrad.
 
-![pwg8](https://media.wizards.com/2021/images/daily/s723hsdywe.jpg)
+![pwg8](https://i.ormos.uk/07/9a/079a3711f37689831671432b38e420b999cdfbfca5787fa315416fdbb0f931ef.jpg)
 
 The Ulvenwald's trees glimmer with candles, lanterns, and magical spark-lights. Streamers and ribbons decorate the branches. Travelers along the paths toward Harvesttide can also see wicker "floats" with effigies of werewolves, zombies, vampires, and other fearsome creatures, to be triumphantly and defiantly burned during the festival.
 
 ## THE CELESTUS
 
-![pwg9](https://media.wizards.com/2021/images/daily/SD23sfdfhy.jpg)
+![pwg9](https://i.ormos.uk/de/4e/de4ee1fe93fb68fd5e2326af82da201a9896fe0475d2dd96a854cc4a4eccfe03.jpg)
 
 Built by hedgewitches centuries ago, the Celestus is an astronomical mechanism in the heart of the Ulvenwald. Its purpose was to track the movements of stars and the moon. Katilda and the Dawnhart Coven believe she can use a spell to restore the day-night balance, but it's going to require activating the Celestus. To do that, a mechanism called the Sungold Lock in the center of the Celestus needs to be joined with an enchanted, blessed-silver item called the Moonsilver Key. Unfortunately, the Moonsilver Key has been lost for generations . . .
 
 ## THE RUINS OF THRABEN GISA'S GREAT ADVENTURE!
 
-![pwg10](https://media.wizards.com/2021/images/daily/H2ywgsdfe1.jpg)
+![pwg10](https://i.ormos.uk/c0/47/c047aac15b4de12960e5c85f0ff593922f098744248e9f6cdb174c87a6126009.jpg)
 
 Art by: [Karla Ortiz](https://web.archive.org/web/20210909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Karla%20Ortiz%22])
 

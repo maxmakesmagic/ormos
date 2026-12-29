@@ -256,7 +256,7 @@ Even against a creature that is dealing 3, it is possible for your Avenger to li
 
 I know the Wolfir represent some evolution of the Werewolves of *Innistrad* and *Dark Ascension*, but I am excited to play with this card in tandem with that mechanic. I'm going to go back to Ambush Viper for a second. If you have ever had a deck with a game-breaking double-faced card like Mayor of Avabruck or Daybreak Ranger, you know how important it is to have flash creatures like Ambush Viper, Nephalia Seakite, or Village Bell-Ringer, so you can pass on your turn to transform your creature and still be able to develop your board by playing the flash creature at the end of your opponent's turn.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw191_wnbtejijds.jpg) 
+![](https://i.ormos.uk/dd/bd/ddbdb6f84af4201de094b98ccf249c75d1d3466863952ce41ebb1599e6d44f5f.jpg)
 
 Wolfir Avenger | Art by [Daniel Ljunggren](https://web.archive.org/web/20120420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Daniel+Ljunggren%22])
 

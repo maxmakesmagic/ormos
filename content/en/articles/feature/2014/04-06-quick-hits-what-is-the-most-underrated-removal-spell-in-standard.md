@@ -61,7 +61,7 @@ archive_source:
   sha256: a5a63ab4eb464fe07124fffb83329465cca8191349efaf13e553d2f3be04bada
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/woods_qh.JPG)
+![](https://i.ormos.uk/5b/5c/5b5c10102b4f2ccb26f1a6b5263fcee4a158840d3e50fadf6056ebb4909c0ea9.jpg)
 
 ***2011 World Championship Semifinalist Conley Woods:** "Turn & Burn. I would play more if I wasn't playing five colors. If I was just Blue-Red Green or Blue-Red I'd play two or three right now. It kills [Mutavault](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s, deals with [Blood Baron of Vizkopa](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa)s, and sets up a lot of two-for-ones.* 
 
@@ -75,7 +75,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/kibler_qh.jpg)
+![](https://i.ormos.uk/dd/87/dd878e5473b8852d83fbecb6e7f6cef7ba1759ba9995ebcc1f6ef9e85c293d03.jpg)
 
  
 
@@ -83,7 +83,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/lundquist_qh.jpg)
+![](https://i.ormos.uk/49/b5/49b5d202c91dc524166e00d38c3769e2f6b6d22be6b830bf8dd84b925ca25bf4.jpg)
 
  
 

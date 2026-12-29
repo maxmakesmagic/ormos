@@ -56,7 +56,7 @@ The Round 8 feature match at GP Sydney saw homegrown Patty Robertson, who recent
 
 Robertson won the die roll and immediately elected to play. Saito eyed his opponent's two open Islands and a single Swamp and took the calculated risk of running out a [Heliod's Pilgrim](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Pilgrim). With no counterspell from Robertson, Saito fetched out a [Spectra Ward](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward), but also found himself stuck on 4 land. Robertson held cards in hand and kept open mana to respond to the [Spectra Ward](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward), but instead Saito kept developing his board, unable to find the mana he needed for the powerful enchantment.
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R8_Saito.jpg)
+![](https://i.ormos.uk/4b/93/4b9329f2eb7559d6c2f077cbc25ba42c042d029649e04aed5c3f282e707517ca.jpg)
 
 *Tomoharu Saito would love to draw a land.*
 
@@ -70,7 +70,7 @@ The board stalled, both building up the ground troops, but eventually Saito foun
 
 Game 2, both players kept their starting seven with Patty playing first. Unfortunately for Robertson, Saito had an endless supply of 2-drops, while Robertson's first play was a Turn 4 [Haunted Plate Mail](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Plate+Mail). Saito read the card, noted the lack of flying, and sent in his two Sunburst Pegasii. Robertson tried to stabilise with a [Soul of Ravnica](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Ravnica) and [Typhoid Rats](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats), but Saito Mass Calcified the board, leaving only the two Pegasii and the [Haunted Plate Mail](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Plate+Mail) behind.
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R8_Robertson.jpg)
+![](https://i.ormos.uk/16/bc/16bcd239382511b463733299c76e46df578c9b9e49b460e2ac64b4075cebecd9.jpg)
 
 *Patty Robertson's been Calcified.*
 

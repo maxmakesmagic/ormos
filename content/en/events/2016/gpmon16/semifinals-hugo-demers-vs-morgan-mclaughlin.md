@@ -64,7 +64,7 @@ Those aggressive creatures traded in the early game, and a flurry of combat left
 
 It began with [Borrowed Hostility](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borrowed+Hostility) pumping the Foulbloods. Next came [Uncaged Fury](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncaged+Fury), triggering Delirium and boosting the Foulbloods to eight power and, crucially, double strike. With [Menace](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Menace) to beat, Demers was able to swing in for 16 damage and end the game in one wildly unexpected shot.
 
-**![](http://media.wizards.com/2016/events/gpmon16/sf_GP_Mont16_McLaughlin.jpg)**  
+**![](https://i.ormos.uk/51/c3/51c374d6c6c1a177edde9a680a40af57dc60c4986ea3dd54aaa32e53221efe1c.jpg)**\
 *Morgan McLaughlin made his way to the semifinals with an aggressive white-red deck, while opponent Hugo Demers featured a fast black-red deck of his own.*
 
 No one but Demers had seen the lightning-fast ending to the first game coming, and all McLaughlin could do was chuckle softly as he gathered himself after the game.
@@ -73,7 +73,7 @@ No one but Demers had seen the lightning-fast ending to the first game coming, a
 
 Now aware of the danger in not having blockers, McLaughlin wasn't likely to be taken by surprise again. Not wanting to take extra damage, he traded his early creatures off and followed up with [Gatstaf Arsonists](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatstaf+Arsonists) to take control of the board. Once it flipped he had the biggest creature on the board, and Demers needed an answer. He found it in [Vildin-Pack Outcast](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vildin-Pack+Outcast), which was able to trade with the Arsonists and leave both players without a major presence.
 
-**![](http://media.wizards.com/2016/events/gpmon16/sf_GP_mont16_Demers.jpg)**  
+**![](https://i.ormos.uk/67/f2/67f2c77ddc2dea11f47d6fa05b1e5b1cbad2488111bc0ff0cf79596b63e6fad2.jpg)**\
 *Hugo Demers' black-red deck had the power to end games out of nowhere, an attribute he proudly showed off in the first game.*
 
 Fortunately for Demers, [Hanweir Garrison](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Garrison) brings a presence along with it, and the ensuing attack dropped McLaughlin to 2 life as the human tokens came crashing in. That was within range of a lethal [Incendiary Flow](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Flow), and Demers had it to finish off the match in shocking fashion and earn his spot in the finals of Grand Prix Montreal.

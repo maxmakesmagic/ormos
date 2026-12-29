@@ -60,7 +60,7 @@ In contrast to Lévy's staggering career, Jacob Wilson's in still in its early d
 
 Both had drafted white-black decks with an aggressive base of creatures, but Wilson's tilted more towards late-game power. Lévy was pure aggression with two of the deck's marquee common [Battle Screech](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech).
 
-![](http://media.wizards.com/2014/events/2014WC/r3_levy_wilson.jpg)
+![](https://i.ormos.uk/4d/fd/4dfd70d6d3aafdf682d5c719ae585ae6dce5e1b8529dbb87edb8e38e6a6f1f22.jpg)
 
 *The longtime Pro Tour competitor and Hall of Famer squares off against the young rising star.* 
 
@@ -70,7 +70,7 @@ In the first both rolled out beatdown draws with first- and second-turn plays. W
 
 Lévy spilled more creatures onto the board. He was down to one card in hand but had the advantage. Wilson meanwhile had gone thin on action. Facing lethal he tried to buy an extra turn by tapping [Stoic Champion](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Champion) instead of [Dauthi Mercenary](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauthi+Mercenary), bluffing [Exile](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exile), but Lévy called it and Wilson scooped up his cards.
 
-![](http://media.wizards.com/2014/events/2014WC/r3_levy.jpg)
+![](https://i.ormos.uk/fb/13/fb13ed2bd44e01ad01262a2f1ebd1ba5a435249e3234b18cb4e23e566a92ac26.jpg)
 
 *Few players can say they have close to the amount of top-level *Magic* experience as Hall of Famer Raphaël Lévy.* 
 
@@ -80,7 +80,7 @@ He started to draw out of things and soon had [Teroh's Faithful](https://web.arc
 
 Lévy came off the blocks fast in the third game with [Soltari Trooper](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Trooper) into [Pianna, Nomad Captain](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pianna%2C+Nomad+Captain). [Death's-Head Buzzard](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s-Head+Buzzard) from Wilson would have been the perfect rejoinder if not for [Swords to Plowshares](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares). Lévy also had Benalish [Tracker](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tracker) to keep pesky blockers at bay.
 
-![](http://media.wizards.com/2014/events/2014WC/r3_wilson.jpg)
+![](https://i.ormos.uk/41/54/4154388c6deae1986390b690f8d741dd463ad10a1bd9c3dbbf7b3afe9449da22.jpg)
 
 *Twelfth-ranked player Jacob Wilson has proven himself to be one of *Magic*'s best young pros.* 
 

@@ -68,7 +68,7 @@ archive_source:
   sha256: 2ab6a72182d3a307bfc1af1d98b4a55af71cff842f8c4bfb655aa0cda027df75
 render_recovery: []
 ---
-![Artwork for Emrakul, The Promised End by Jaime Jones](https://media.wizards.com/2023/images/daily/vih2q22roswi.jpg)
+![Artwork for Emrakul, The Promised End by Jaime Jones](https://i.ormos.uk/ca/f9/caf951fc69a917a831f0e5cd518c0789eecbdfad4ab5af08d5b911b0f9c4dff7.jpg)
 
 Emrakul, the Promised End | Art by: [Jaime Jones](https://web.archive.org/web/20230320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jaime%20Jones%22])
 
@@ -102,7 +102,7 @@ As doubtful as I was, this is why we try to account for discretionary time when 
 
 Obviously, this didn't stop anyone, and a few weeks later one of our tech leads, Scott Ward, submitted work dealing with the unique phrasing of Emrakul's extra turn ability. Controlling another player was working in *theory*, but without the card fully parsing through *MTG Arena*'s game engine, we couldn't test it.
 
-![Artwork for Epiphany at the Drownyard by Titus Lunter](https://media.wizards.com/2023/images/daily/yeniphlflwr0.jpg)
+![Artwork for Epiphany at the Drownyard by Titus Lunter](https://i.ormos.uk/a3/89/a38978d3d91671441c9433f2f0a6efeda9743fe6ded70b1bd463edb8b23a6695.jpg)
 
 Epiphany at the Drownyard | Art by: [Titus Lunter](https://web.archive.org/web/20230320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Titus%20Lunter%22])
 

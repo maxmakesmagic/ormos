@@ -74,7 +74,7 @@ Castellan nearly came back from a 0-2 deficit on the sturdy back of [Sire of Ins
 
 But not without making Ochoa work for it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_castellon_ochoa.jpg)  
+![](https://i.ormos.uk/df/57/df57cedbae9f076dff3bf0c284454605040a89f3b6cda404cae4dd00b5991be3.jpg)\
 *Rob Castellon had an excellent run at Pro Tour *Dragon's Maze*, but Dusty Ochoa's Esper Control prevailed.* 
 
 "I'm not sure how it works, but it works perfectly. Your deck looks kind of like a pile of good cards, but it works," Ochoa said. "You have a good deck."
@@ -93,7 +93,7 @@ In his entire life, not just this tournament.
 
 In fact, Jace was so dominant that Castellon, despite a stated preference for getting rid of [Ætherling](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) as soon as possible, used [Slaughter Games](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Games) to remove them later on in the match.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_castellon.jpg)  
+![](https://i.ormos.uk/ab/fe/abfef9894b14146518a9483ff408d9c5fa00c8a1c1a3f001f18c72789fa9aa1b.jpg)\
 *Normally one to [Slaughter Games](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Games) away [Ætherling](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling), Castellon was under such pressure from [Jace, Architect of Thought](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) that he exiled away the planeswalker during this match.* 
 
 Despite the early bad beats, Castellon stayed calm and methodically evened the match over the next two games. He used some slight mana troubles for Ochoa to work his way into a position to resolve [Sire of Insanity](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sire+of+Insanity) in both games with Ochoa's side of the board empty, and won from there, even with Ochoa at high life totals. In the fourth game, Castellon actually killed two [Obzedat, Ghost Council](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council)s before Sire put the final nail in the coffin.
@@ -110,7 +110,7 @@ Additionally, [Selesnya Charm](https://web.archive.org/web/20130519000000/https:
 
 "I can beat a [Sphinx's Revelation](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for ten. I can't beat an [Ætherling](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling)," Castellon said.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_ochoa.jpg)  
+![](https://i.ormos.uk/1f/fb/1ffba21422cb591e0ba13e0b848014eaa054a82e4401ee6a4a02ffe9f2178583.jpg)\
 *Ochoa's land-heavy deck actually went down in lands to bring in more spells in this matchup.* 
 
 Ochoa recognized that fact and made an interesting sideboard decision. He sided out a single [Sphinx's Revelation](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) and a land, reasoning that he already played more land than other Esper decks (28) and that he could afford to lose one land if he sided out a single [Revelation](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation), which he did to lessen the impact of [Slaughter Games](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Games).

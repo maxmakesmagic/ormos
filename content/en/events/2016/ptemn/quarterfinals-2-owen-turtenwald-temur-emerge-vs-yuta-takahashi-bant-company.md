@@ -88,7 +88,7 @@ The first confrontation between the duo occurred when Turtenwald tried [Vessel o
 
 Capitalizing on Turtenwald's plight, [Tireless Tracker](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) was Takahashi's next threat, investigating his way into three Clues and cashing in all of them. Staring down at a 6/5 and a 2/3, Turtenwald was still unable to acquire a third land. Takahashi mercilessly took Game 1.
 
-![](http://media.wizards.com/2016/events/ptemn/QF-Turtenwald.jpg)  
+![](https://i.ormos.uk/a8/e1/a8e111b0730380317bb72d112d6e3031169a8d7530e31280e60ad908adc7ac04.jpg)\
 *Owen Turtenwald struggled to find lands in Game 1.*
 
 Takahashi reached for his sideboard in preparation for Game 2, before remembering that new rules were in effect. Ever since Pro Tour *Shadows over Innistrad*, players would play best-of-five matches, but sideboarding was allowed only from Game 3 onward.
@@ -105,7 +105,7 @@ Thereafter, [Chandra, Flamecaller](https://web.archive.org/web/20160807000000/ht
 
 Turtenwald sent in all of Takahashi's creatures on a suicide mission, and then bounced [Emrakul, the Promised End](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) with [Reflector Mage](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) for a third helping! That was simply too much to handle, and both players moved on to the sideboarded games, tied at one apiece.
 
-![](http://media.wizards.com/2016/events/ptemn/QF-Takahashi-and-Turtenwald.jpg)  
+![](https://i.ormos.uk/68/dd/68dd46e82e1fd688fd0ed727c4aea7ff20521cd05444c63951367945e8a4d35f.jpg)\
 *Finally given access to their sideboards, both Turtenwald and Takahashi both hoped to take control of the match.*
 
 In Game 3, Takahashi kicked off with with [Duskwatch Recruiter](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter) (quickly transforming into [Krallenhorde Howler](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krallenhorde+Howler)). [Corrupted Grafstone](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupted+Grafstone), [Nissa's Pilgrimage](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage) and [Gnarlwood Dryad](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarlwood+Dryad) was an excellent start and Turtenwald also used [Kozilek's Return](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) to kill [Tireless Tracker](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) before Takahashi could sacrifice Clues to bolster it.
@@ -126,7 +126,7 @@ However, this time round, its trigger might as well be [Spy Network](https://web
 
 If Turtenwald failed to draw a relevant spell, Takahashi would take down this drawn-out Game 3. Well, [Elder Deep-Fiend](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) was the exact card Turtenwald needed, buying him just enough breathing room to cast [Emrakul, the Promised End](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) for the fourth time.
 
-![](http://media.wizards.com/2016/events/ptemn/QF-Takahashi.jpg)  
+![](https://i.ormos.uk/f4/48/f4484982253f74803360ce6fb1a0b39e158015987320833288d6c3fc4efac91a.jpg)\
 *Four cast triggers from [Emrakul, the Promised End](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) took their toll on Yuta Takahashi.*
 
 "Well, that's a first. I've never needed that many before. Takahashi played really well to survive it all," Turtenwald mused.

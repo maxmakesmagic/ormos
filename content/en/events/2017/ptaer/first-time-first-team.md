@@ -58,7 +58,7 @@ If it's your first Pro Tour, it's probably helpful to have someone else along fo
 
 That's just what each member of Team NorCal has at Pro Tour *Aether Revolt*, plus five. Only one member of the team, captain Jason Smyth, has been to a Pro Tour before. They're all Regional Pro Tour Qualifier winners from Northern California (with one outlier from SoCal) here to play, to support one another, and to represent their state.
 
-![](http://media.wizards.com/2017/events/ptaer/PTATR-20170202-NorCal-0349_1.jpg)  
+![](https://i.ormos.uk/81/9b/819bc462627508b29a9e0d7ec9ec97373febb8ec3f12728f8e92f1cddf101088.jpg)\
 *Team NorCal (Left to Right): Huaxing Bai, Caleb Van Patten, Dan Besterman, Jason Smyth, Mike Mei, Harold Chow*
 
 "I think representing our local area is very important, because outside of us, we have a whole community of players at the local level who strive to make the Pro Tour," said team member Mike Mei. "If we can represent them and do well, I think it's a win not only for us, but for everyone in our area."

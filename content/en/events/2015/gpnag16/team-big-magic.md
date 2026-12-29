@@ -56,12 +56,12 @@ Big *Magic* is one of the premier *Magic* brand names in all of Japan. Their mas
 
 Behind every team is a story, and this one is about two particularly talented men who will be representing Big *Magic* at Pro Tour *Oath of the Gatewatch*.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_BigMagic_MatsumotoTakimura.jpg)  
+![](https://i.ormos.uk/91/84/918492c04f128474031bb90a7339a76b8def6c706b58e6d0591cb4933def435d.jpg)\
 *Team Big Magic's Yuuki Matsumoto and Kazuyuki Takimura* 
 
 Both "Yukis" have transitioned from "good Japanese *Magic* players" into international superstars. For those of you who need a recap, Yuuki Matsumoto was the winner of Grand Prix Chiba, a Modern Masters event that saw him ascend to the throne from amongst 4000 players. (24) Kazuyuki Takimura's win at Pro Tour *Battle for Zendikar* in Milwaukee has also made him world famous.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_BigMagic_GPChibaMatsumoto.jpg)  
+![](https://i.ormos.uk/d6/08/d6086c3e275c82e07eda14b765dff521be70961d2387006e906aaa063d3dc708.jpg)\
 *Yuuki Matsumoto, Grand Prix Chiba 2015 Champion*
 
 Despite their achievements, the general public knows little about these two unsung heroes. For one, Yuuki Matsumoto has a reputation for not only being a great player, but also an excellent deck designer. His most recent success story was masterminding the Esper Mentor deck that took Grand Prix Kobe 2015 by storm. The archetype was popularized by Shota Takao and Shuhei Nakamura who made the Top 8, but the roots of the powerful archetype featuring [Monastery Mentor](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) was a product of Matsumoto.
@@ -72,7 +72,7 @@ The reason I use the word "roots" is because he previously designed a Modern ver
 
 As a matter of fact, Team Cygames' Yuuki Ichikawa won that very tournament with the exact same deck as Matsumoto, allowing Ichikawa to retain the title of "Modern God". It was only then that it was brought to light that some of Ichikawa's winning masterpieces were the works of Matsumoto.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_BigMagic_PTBFZTakimura.jpg)  
+![](https://i.ormos.uk/c0/89/c0899932db4c0ce2e7792296e89ff54331a8adb6b084c5f39cbf5e05ee69bebe.jpg)\
 *Kazuyuki Takimura, Pro Tour* Battle for Zendikar *Champion* 
 
 Even before winning Pro Tour Battle for Zendikar, Kazuyuki has long been considered one of the most underrated players by the Japanese community. This well-deserved victory instantly bumped him up to Platinum status, pretty much assuring him invites for at least the next eight Pro Tours. He credits Yuuki Ichikawa, Yuuya Watanabe and Yuki Matsumoto for helping him prepare, and the story of how he promised his fiancé (now wife!) to achieve a Top 8 performance is yet another delightful dream come true. Making the Top 4 at Grand Prix Beijing the week after winning the Pro Tour is simply a testament of his consistency, or a unabashed display of a hot streak that he promises to continue.

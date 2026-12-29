@@ -66,7 +66,7 @@ With the end of one round of events, another begins for both Preliminaries as we
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/PPTQ_logo.png)
+![](https://i.ormos.uk/fa/41/fa412e65ec8b9a9870cc61b2985ea46a92cf2360807b788c8944cf17acb3266a.jpg)
 
 # The New Preliminary Pro Tour Qualifier Season
 
@@ -76,7 +76,7 @@ And if you're looking for something in your area, check out the [schedule](https
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_logo.png)
+![](https://i.ormos.uk/e0/3b/e03b2ede592e30dec07b1ae7fe828882907e8e05796f3145afb902aeb9723691.png)
 
 # The New Grand Prix Season Commences!
 

@@ -82,7 +82,7 @@ The nezumi had never made it a secret they didn't like visitors; using the poiso
 
 But the key to finding Tezzeret was with the nezumi.
 
-![Tezzeret, Betrayer of Flesh](https://media.wizards.com/2022/images/daily/AJ27sndywe.jpg)
+![Tezzeret, Betrayer of Flesh](https://i.ormos.uk/29/96/29968092c1f27bd2f70786d002a8282d339d01af0c87695364ff31049a8b1469.jpg)
 
 Art by: [Bryan Sola](https://web.archive.org/web/20220125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 
@@ -326,7 +326,7 @@ Kaito held his cup between his palms, letting the warmth move through him. "Tell
 
 Tamiyo started to reply when her demeanor shifted abruptly. Her eyes landed somewhere behind Kaito, and her face softened into a smile. "I believe you know of my son, Nashi."
 
-![Nashi, Moon Sage's Scion](https://media.wizards.com/2022/images/daily/mn237sndyw.jpg)
+![Nashi, Moon Sage's Scion](https://i.ormos.uk/b0/c9/b0c967b7ab09f1a953884fe3cd34537468b9357ea2de8c496160f83869881c30.jpg)
 
 Art by: [Valera Lutfullina](https://web.archive.org/web/20220125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Valera%20Lutfullina%22%5D)
 
@@ -468,7 +468,7 @@ He left the room, pulling the door shut behind him, and hurried for the exit. Bu
 
 The monster who murdered Tameshi.
 
-![Jin-Gitaxias, Progress Tyrant](https://media.wizards.com/2022/images/daily/sn237bdsyw.jpg)
+![Jin-Gitaxias, Progress Tyrant](https://i.ormos.uk/eb/d8/ebd8392c825f08fda836524b73459feca9b1791f9355d85b8299b5f00bbce02b.jpg)
 
 Art by: [Chase Stone](https://web.archive.org/web/20220125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -510,7 +510,7 @@ Kaito raced for the lab doors without looking back.
 
 He ran from the compound, cold air catching in his throat. He didn't know where he was running, only that he had to get away as fast as possible. Streetlights followed the glowing road, but Kaito leapt over a low wall and took a path through the buildings instead. Jin-Gitaxias was almost certainly aware Kaito had fled with the Reality Chip by now. If they weren't on his tail, they would be soon.
 
-![Reality Heist](https://media.wizards.com/2022/images/daily/En237sndy2.jpg)
+![Reality Heist](https://i.ormos.uk/b6/2e/b62eecd66441bd69fe22d93eafcdf50c3485fb75547edacf187b42027d7e3d39.jpg)
 
 Art by: [Mila Pesic](https://web.archive.org/web/20220125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mila%20Pesic%22%5D)
 
@@ -544,7 +544,7 @@ The last time he'd seen the Emperor of Kamigawa, she was still a child. But the 
 
 *The Wanderer.*
 
-![The Wandering Emperor](https://media.wizards.com/2022/images/daily/2DNN28wndy.jpg)
+![The Wandering Emperor](https://i.ormos.uk/76/02/7602bd8f3a657a04a2d4cb4dad05d3a72f6f91052be9dbf44ff6b885bbcdb15d.jpg)
 
 Art by: [William Arnold](https://web.archive.org/web/20220125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tommy%20Arnold%22%5D)
 

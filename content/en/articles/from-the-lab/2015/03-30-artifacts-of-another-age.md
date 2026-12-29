@@ -69,7 +69,7 @@ render_recovery:
 ---
 Welcome back to From the Lab, folks. With *Dragons of Tarkir* just hitting store shelves on Friday, there are still plenty of interesting cards I haven't had the chance to use yet. Today I'll be digging a bit deeper into the set, as well as taking a look at a combo I've been meaning to talk about for a while now.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AncestralStatue.jpg)
+![](https://i.ormos.uk/76/13/7613d9f7ad00d1b17829b97d23b8d2ce1212fcc2c6dae72c649b96fbe15b73a8.jpg)
 
 [Ancestral Statue](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Statue) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tomasz%20Jedruszek%22%5d)
 

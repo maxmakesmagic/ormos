@@ -166,7 +166,7 @@ One way to gain virtual card advantage is to *blank* one or more of your opponen
 
 Once you put a [Netcaster Spider](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Netcaster+Spider) onto the battlefield, your opponent's 1/1 and 2/2 creatures can no longer profitably attack. That [Netcaster Spider](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Netcaster+Spider) can serve to blank essentially any number of small would-be attackers, providing the potential for virtual card advantage.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/eeekaspider_lo20140825.jpg)
+![](https://i.ormos.uk/cb/af/cbaf84f2a84ab76a8f54717ceab567d050b3b0a1fc0e2e721de7b4c6321f585b.jpg)
 
 If your opponent has cards like [Thoughtseize](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) or [Mind Rot](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) in his or her deck, you can employ a strategy where you play out all of your cards right away and never have anything sitting in your hand. If you do, you've blanked any future discard spells your opponent might draw off the top of his or her library.
 
@@ -178,7 +178,7 @@ On the other hand, you can also earn virtual card advantage by finding a creativ
 
 Imagine a game that's dragging on and on. Maybe it's gone fifteen turns, maybe it's gone twenty. Neither player can get much benefit from any land beyond the sixth or seventh. However, while Johnny is sitting there getting frustrated with every useless land he's inevitably drawing, Jenny is using her [Rummaging Goblin](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rummaging+Goblin) to discard all of her extra lands and low-impact cards, giving her more fuel and digging toward the cards that actually matter.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/rummage_lo20140825.jpg)
+![](https://i.ormos.uk/6b/f7/6bf79d1a68e9c633178aa9a6b5bf952ab0dc4e94d3d2055a744b1da3dc4fc476.jpg)
 
 The [Rummaging Goblin](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rummaging+Goblin) has never technically given Jenny card advantage, it's simply changed her old cards into new cards. Nevertheless, it's given her virtual card advantage by turning her otherwise-useless cards into something helpful.
 

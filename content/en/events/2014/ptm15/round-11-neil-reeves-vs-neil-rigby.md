@@ -60,7 +60,7 @@ Richard – better known by Neil – Reeves was once considered one of the best 
 
 Across from him sat another longtime player that had just qualified again through a PTQ: Neil Rigby. While his record isn't as flashy as Reeves's, Rigby was similarly carrying well over a decade of *Magic* experience. Fighting his way to at least Top 25 would ensure he'd have another chance to prove he still compete with the best. 
 
-![](http://media.wizards.com/2014/events/ptm15/r11_reeves_rigby.jpg)
+![](https://i.ormos.uk/6e/e8/6ee844b6cb57d45e45f13247f487765c111cb1129f255b551083344f63fc9ae3.jpg)
 
  *Both Neil Reeves and Neil Rigby have a long history with *Magic*, as the battle of the Neils quickly got underway.* 
 
@@ -78,7 +78,7 @@ Mirroring Mountains and [Krenko's Enforcer](https://web.archive.org/web/20140802
 
 Paragon of the Fierce Defiance added to Rigby's impressive battlefield, but a Forest from Reeves turned his [Kird Chieftain](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Chieftain) into a powerhouse of pumping. [Hunt the Weak](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) bumped Reeves's Enforcer up but [Stoke the Flames](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) from Rigby cleared the Chieftain. 
 
-![](http://media.wizards.com/2014/events/ptm15/r11_reeves.jpg)
+![](https://i.ormos.uk/c4/df/c4dfb2d2a759dff663f87330f2254d52ef3d78345e1fc3b8c4c16ae10458a534.jpg)
 
 *Reeves fights through a field of goblin-made landmines.* 
 

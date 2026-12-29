@@ -81,7 +81,7 @@ render_recovery: []
 ---
 For much of Kamigawa's history, power was concentrated in the hands of the elite: the Imperials who ran the Plane with Kyodai's blessings, various warlords, and those who could channel the power of the kami. More recently, however, Kamigawa has found itself facing significant disruption to this status quo as new innovations have made access to power more widely and cheaply available to all. Key among these innovations were two: enhancers invented by the akki artisans of Sokenzanshi, and the method invented by the Saiba Futurists of drawing power directly from the spirit realm.
 
-![The Modern Age](https://media.wizards.com/2022/images/daily/DM23usndyw.jpg)
+![The Modern Age](https://i.ormos.uk/d0/ad/d0adc01bff0891e529734779b5b7ff76baa8d972a8782db342ebf9652ea9739e.jpg)
 
 The Modern Age | Art by: [Anastasia Ovchinnikova](https://web.archive.org/web/20220121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anastasia%20Ovchinnikova%22%5D)
 

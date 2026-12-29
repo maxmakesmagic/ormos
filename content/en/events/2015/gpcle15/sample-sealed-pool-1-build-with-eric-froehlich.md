@@ -134,7 +134,7 @@ In two matches I had won just one game: Surrak Dragonclaw, Whisperwood Elemental
 
 The question as I was left asking myself was “Was this a fluke, or did things go wrong here?” I turned to the number three-ranked player, Eric Froehlich, to take a shot at building and see what I could learn.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-d1-froehlich.jpg)  
+![](https://i.ormos.uk/e9/e4/e9e405055841415f311c51a2a33f13560f180c2c698db57a1c04350b814b8691.jpg)\
  No. 3-ranked Eric Froehlich had no trouble breaking down our powerful pool of *Fate Reforged* and *Khans of Tarkir* cards.
 
 “White is looks unplayable, but there’s a Duneblast.” Froehlich began. His piles moves in similar ways, setting aside colors like white and black and looking through red and green carefully. “Red is the deepest and strongest color: theres rares, and pretty close to the best uncommon in the set. Green helps to cast these five-drops.”
@@ -203,7 +203,7 @@ It didn’t take long before a familiar-yet-different deck took shape:
 
 “I think this is pretty close to the deck I’d build. You have two [Swiftwater Cliffs](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftwater+Cliffs) so it’s pretty easy to splash blue,” Froehlich explained.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-d1-froehlich-build.jpg)  
+![](https://i.ormos.uk/8f/bf/8fbff6a96d25b90fbd454e54bfe2234df6e26db420381cca15fbd4cdf163dcaa.jpg)\
 *While similar to what I had done on my own, Froehlich’s plan pushed the deck firmly into two color-but-just-splashing-a-third territory.*
 
 What Froehlich shared matched up to our expectations at the outset. “This deck lets you play your best rares, Pyrotechnics, and Burn Away,” he said. “It plays five rares which is really nice. I wish it had more early drops, but I think this deck gives you your best chance to win.”

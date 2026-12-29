@@ -60,7 +60,7 @@ Yasooka would be a slam dunk for the Hall of Fame if it wasn't for a surprisingl
 
 This morning might also be a struggle as Yasooka wasn't too pleased with how his deck turned out, with a couple of the boosters providing slim pickings at best. The matchup pitched his aggressive red-green deck versus Lee's removal heavy blue-black deck.
 
-![](http://media.wizards.com/2015/events/ptdtk/r9_lee_yasooka.jpg)  
+![](https://i.ormos.uk/46/da/46da08e4a4b68e345a8b7ada1ed176fbbe46ea46138b5fb21ceb8674e7f959c6.jpg)\
 *The remaining 8-0 player, Rick Lee, faces off against one of the 7-0-1 players, Shota Yasooka, in the first round of Day Two.*
 
 # The Games
@@ -73,7 +73,7 @@ Lee had time to drop the first dragon bomb of the match with [Necromaster Dragon
 
 When the fifth land did show up, the Japanese player summoned [Warbringer](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warbringer) instead. He already had a Warbrute in hand, and now he could threaten an explosive counterattack on the following turn.
 
-![](http://media.wizards.com/2015/events/ptdtk/r9_lee.jpg)  
+![](https://i.ormos.uk/51/0d/510df27831517d6bb7186c55b56f66046bed298b762fb7ae776b1b01888ec2d0.jpg)\
 *Lee doesn't let up.*
 
 But it was not to be. The [Warbringer](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warbringer) blocked one of the Necromaster's Zombies, and [Hooded Assassin](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Assassin) despatched it afterwards to remove even that small chance to salvage the game.
@@ -92,7 +92,7 @@ Yasooka flipped it over at end of turn to reveal a large [Segmented Krotiq](http
 
 In the third game, Yasooka finally hit his curve, with turn two [Glade Watcher](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glade+Watcher) and then [Colossodon Yearling](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossodon+Yearling). Lee attempted to slow him down with [Defeat](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defeat) on the Yearling. Yasooka replaced the 2/4 with a 3/4 [Aerie Bowmasters](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerie+Bowmasters) on his fourth turn. Things got ugly on the following turn as Yasooka dashed in a Warbrute, turning on formidable for the [Glade Watcher](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glade+Watcher), as everything came in to smash away half of Lee's life total.
 
-![](http://media.wizards.com/2015/events/ptdtk/r9_lee_yasooka.jpg)  
+![](https://i.ormos.uk/46/da/46da08e4a4b68e345a8b7ada1ed176fbbe46ea46138b5fb21ceb8674e7f959c6.jpg)\
 *Yasooka's red-green deck chose to cooperate in the third game.*
 
 Lee had manifested the top card of his library with [Cloudform](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudform), and when he passed the next turn with mana open, Yasooka decided to stay back and add to his forces with [Dragon-Scarred Bear](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon-Scarred+Bear) and [Atarka Beastbreaker](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka+Beastbreaker). He was now threatening a devastating attack on the following turn.

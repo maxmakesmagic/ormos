@@ -80,7 +80,7 @@ render_recovery: []
 
 Ulf was, he reluctantly admitted to himself, a better researcher than a mage. His practical magic was rudimentary at best, and he almost never inscribed a rune properly—but perhaps that would come with time. Until it did, he tried to keep his head down in his Tolarian classes, not drawing too much attention to himself, making himself useful by mucking out the stables and taking on the other menial tasks that nobody wanted to do. Meanwhile he studied desperately, hoping for a breakthrough.
 
-![](https://media.wizards.com/2022/images/daily/aqzz5sxdn3w.jpg)
+![](https://i.ormos.uk/8a/0d/8a0d8e8d2e18f7772503a1fddfee9fe56dbbb85e2d9f132ce6bbbd4b067e7689.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20220815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Adam%20Paquette%22])
 
@@ -310,7 +310,7 @@ But the end did not come. Instead, with a crash, the wall beside him burst apart
 
 But the viashino had turned away. Glaring at Brotten, he hissed and sprang forward. The student stepped between him and Brotten, and with a bellow, the viashino batted her away.
 
-![](https://media.wizards.com/2022/images/daily/VAlkEFAbPG.jpg)
+![](https://i.ormos.uk/bd/2b/bd2b40d8e4f0882df291cbc762d16fcdbfbd5810343bf5fd67a0511b08f8bd61.jpg)
 
 Art by: [Joshua Raphael](https://web.archive.org/web/20220815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Joshua%20Raphael%22])
 
@@ -460,7 +460,7 @@ They made their way through the door into the vestibule, only to find someone aw
 
 Jared cast Ulf a quick glance, and Ulf saw something different in it this time, a measure of curiosity. "You can't have the boy and you can't have me," Jared said. And he drew his sword.
 
-![](https://media.wizards.com/2022/images/daily/3av3ng2w9u9.jpg)
+![](https://i.ormos.uk/28/0d/280deb0601b4345fba18aaa78f37efe872f88fdfac081c11e2d6c2f91fa279a5.jpg)
 
 Art by: [Manuel Castañón](https://web.archive.org/web/20220815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Manuel%20Casta%C3%B1%C3%B3n%22])
 
@@ -514,6 +514,6 @@ Deep within the Lat-Nam academy, behind the locked doors of his quarters, the ar
 
 "Yes," she said. "How *lucky* you found the book, Jared. Once you've played the hero here yet again, Corondor will be waiting for you."
 
-![](https://media.wizards.com/2022/images/daily/hgfs68qvr5j.jpg)
+![](https://i.ormos.uk/ce/88/ce889496785ce91d1b1524e76d675b74e299d35e1b2665a8f469cca48bac4b6e.jpg)
 
 Art by: [Nestor Ossandon Leal](https://web.archive.org/web/20220815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nestor%20Ossandon%20Leal%22])

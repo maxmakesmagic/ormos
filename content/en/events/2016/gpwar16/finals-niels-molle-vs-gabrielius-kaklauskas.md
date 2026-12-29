@@ -62,7 +62,7 @@ If there were two decks destined to face of in the finals of it was these two. W
 
 ### The Games
 
-![](http://media.wizards.com/2016/events/gpwar16/f_WAR_kaklauskas.jpg)
+![](https://i.ormos.uk/03/a0/03a08dd82d563385f4420841b36ce9ad25a18fff8ba5e80e8de83655f91d8b1a.jpg)
 
 On his way to the final Gabrielius Kaklauskas had already taken down Hall of Famer Ben Stark, also on Green-Black and he quickly showed that he knew exactly what plan was needed to dispatch the boogeyman of the format – [Thalia, Heretic Cathar](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Heretic+Cathar). In the first game it stopped Molle from casting his spells on time, and when the Dutchman found an answer for it Kaklauskas added his second copy and along with quick beats from [Selfless Spirit](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit) and a pair of [Spell Queller](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller)s could easily fly past both [Ishkanah, Grafwidow](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow) and it's fellow spiders as they came into play tapped because of Thalia's ability.
 
@@ -76,7 +76,7 @@ The Dutchman dug for Grafwidow, but could only muster threats like Midwrack Demo
 
 Not even his last hope, a \*drumroll\* [Liliana, the Last Hope](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope), bringing back an [Emrakul, the Promised End](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) could do much work, as Kaklauskas answered with a second [Spell Shrivel](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Shrivel), and taking control of the Lithuanians turn didn't accomplish much as he saw [Gideon, Ally of Zendikar](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and two copies of [Archangel Avacyn](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) in the soon to be Grand Prix winner's hand.
 
-![](http://media.wizards.com/2016/events/gpwar16/f_WAR_molle.jpg)
+![](https://i.ormos.uk/e7/78/e778960f62df8d825ae60346a46f62420e6a7179e757cddf0b69b5beba5c169f.jpg)
 
 On his last turn Molle summed two last blockers in [Mindwrack Demon](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindwrack+Demon) and [Pilgrim's Eye](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye). But Avacyn came down as expected and a [Reflector Mage](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) saved the audience thirty seconds and they could start celebrating with their Lithuanian friend early.
 

@@ -85,7 +85,7 @@ I love the new Master of Waves, though he boosts Elementals and not Merfolk, he 
 
 If you look at the art, the waves that are cresting around him are actually shaped like creatures; those are his Elementals that he created when he entered the battlefield!
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1322_waves.jpg) 
+![](https://i.ormos.uk/47/b8/47b8c7103f1b94052c96b35ee79027d2f62bc97c0970b533ef7e3536e055c1ab.jpg)
 
   
 
@@ -98,7 +98,7 @@ In fact, check out the Elemental token in *Theros*!
 And the flavor going on here is awesome. These are waves he has stirred up to be powerful weapons but as soon as he is gone, the force controlling those waves disappears and those waves fall back to the flat sea - a temptestuous ocean becomes calm and tranquil once more.
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

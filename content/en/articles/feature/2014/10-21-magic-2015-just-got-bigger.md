@@ -67,7 +67,7 @@ It's time to turn the tables, Planeswalkers, and Garruk is ready for you to help
 
 Playing through four new campaign nodes and one exploration node, you take on the role of Garruk, using his deck to battle your way through even more challenging foes, as Garruk's deck improves with each victory. Earn cards from Alara to later modify your own decks as you hunt your prey across the planes.
 
-![](http://media.wizards.com/2014/images/daily/cardart_ingarrukswake.jpg)
+![](https://i.ormos.uk/4b/7f/4b7feaf9f6f689af5496e495c08fdaa91226600302de777b33b77758bf854187.jpg)
 
 [In Garruk’s Wake](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Garruk%E2%80%99s+Wake) | Art by [Chase Stone](https://web.archive.org/web/20141021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Chase%20Stone%22%5D)
 

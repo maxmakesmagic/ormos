@@ -73,7 +73,7 @@ Introducing: The New Path to the Pro Tour
 
 The new path to the Pro Tour will be a two-tier series of events that will lead players to their invitations and airfare to the Pro Tour. In this new structure, players will compete in local-level Preliminary PTQs, which begin in December of 2014; winners of these events will move on to Regional PTQs, which will earn top players invitations and airfare to the Pro Tour starting with the July/August 2015 Pro Tour.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/NewPath4.jpg)
+![](https://i.ormos.uk/17/52/1752b605ba462517d8956fde3b8ad6b8859ab8b3af30fd399985451108ef1561.jpg)
 
 The First Step: Preliminary PTQs
 
@@ -89,7 +89,7 @@ Players will start their road to the Pro Tour at Preliminary PTQ events. Prelimi
 
 **The first round of Preliminary PTQs will begin in December of 2014 and will run until February of 2015**. These Preliminary PTQs will be the start of the journey toward qualifying for the July/August 2015 Pro Tour.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/Timeline7.jpg)
+![](https://i.ormos.uk/f0/9f/f09f9f139e59bd592915f48944ec33fc2f33766539cfd87a60607b20e113ded8.jpg)
 
 Stores may run a Preliminary PTQ on any weekend during the season (except for Prerelease weekends). Sanctioning for the July/August 2015 Pro Tour Preliminary PTQs will open up to stores in September, and will remain open until late November.
 

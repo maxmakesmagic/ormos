@@ -55,11 +55,11 @@ render_recovery: []
 ---
 [原文を読む](https://web.archive.org/web/20150216000000/https://magic.wizards.com/node/346121)
 
-![](http://media.wizards.com/2015/images/daily/MTGV15_Logo_Aracana.png)
+![](https://i.ormos.uk/f5/d4/f5d4315cbe833d18cb1c878466e70808d4cff046a7e308b32bcdd5fe18c3a7c2.png)
 
 　激戦のさなか、戦場の上空にその姿を現す天使。その比類なき力と畏怖すべき激情は、多元宇宙全体に知れ渡っています。この限定版ボックス・セットには、マジック：ザ・ギャザリングに優雅さを与え続けてきた、優秀極まりない翼の戦士たちのカードが15枚収録されています。
 
-![](http://media.wizards.com/2015/images/daily/FTVangels_symbol.png)
+![](https://i.ormos.uk/b6/6c/b66c705c534da112a14953f5d979e42b74d2997b252fd1422f40adc5e28bf45f.png)
 
 **内容と詳細**
 
@@ -72,7 +72,7 @@ render_recovery: []
 
 　この商品についてのツイッターでの会話には、ハッシュタグ #MTGANGELS をご利用ください！
 
-![](http://media.wizards.com/2015/images/daily/ARC20150216_Keyart.jpg)
+![](https://i.ormos.uk/4d/ba/4dbac4ba8f4a4aba957e9b356457cc14079508c2e93d6d280a5e9803ff304e70.jpg)
 
 **製品コンセプトおよびデベロップ**：Gavin Verhey, Jeremy Jarvis, Mark Purvis（協力）  
 **発売日**：2015年8月21日  

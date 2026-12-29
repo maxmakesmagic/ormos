@@ -75,7 +75,7 @@ A real struggle for each *Masters* set is how we make it something that has stra
 
 I believe a lot of what this adds to *Modern Masters 2017* is a very robust Draft environment that rewards players for knowing when to stay open and keep taking good-stuff cards and when to focus in on a more singular deck and go for high synergy. Because it is a gold set and there are plenty of strong individual cards and mana fixing, playing a good-stuff strategy is a totally open option, but not necessarily the strongest thing to do. While we believe there's even more room to explore the format, I believe it is going to be a lot of fun, and I look forward to drafting quite a lot of it on *Magic Online*.
 
-![Call of the Conclave](http://media.wizards.com/2017/images/daily/c4rd4r7_zEQMlCz0ax.jpg)
+![Call of the Conclave](https://i.ormos.uk/d4/b9/d4b93cbffa5595ba0b5001e019beaa8f635b0e9441742d52185a5f75ab89c0b4.jpg)
 
 [Call of the Conclave](https://web.archive.org/web/20170303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Conclave) | Art by [Terese Nielsen](https://web.archive.org/web/20170303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Terese+Nielsen%22%5d)
 

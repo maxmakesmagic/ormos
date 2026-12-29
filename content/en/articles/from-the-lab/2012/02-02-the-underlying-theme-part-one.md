@@ -99,7 +99,7 @@ Enough chatter? Okay, let's begin.
 
 Films!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl180_memento.jpg)
+![](https://i.ormos.uk/56/7b/567b193602cd4f4c5ece7a2609ea3b3fd9ea356c8e9adfd136d617fa8089db29.jpg)
 
 Many submissions were based on films. Nick Sorensen sent in a great deck based around the film *Memento*. 
 
@@ -176,7 +176,7 @@ In game, [Megrim](https://web.archive.org/web/20120202000000/https://gatherer.wi
 
 Music!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl180_abbey.jpg)
+![](https://i.ormos.uk/73/d7/73d72aef8ea85197b15528045db11682e714d9f65ddd9fa0970132fc5f6cba89.jpg)
 
 I was delighted to receive a couple music-themed submissions. My radar for quirkiness twisted happily after reading Paul Bileci's deck based entirely around the song "Octopus's Garden" by the Beatles. If you haven't heard it, it's a joyful tune off of *Abbey Road*, a fine record that somehow, though, is only my third-favorite Beatles album.
 
@@ -186,7 +186,7 @@ Paul says, "It's a mana-ramp deck that builds up to casting [Lorthos, the Tidema
 
 How it's relevant to the song:
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl180_lorthos.jpg)
+![](https://i.ormos.uk/0b/16/0b168ab264257d4209329af39f1464d2c1be48c5912526b6992b9594437987b8.jpg)
 
 > *   The Octopus—[Lorthos, the Tidemaker](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorthos%2C+the+Tidemaker).
 > *   The Garden—[Khalni Garden](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Garden), [Wall of Kelp](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Kelp), [Avenger of Zendikar](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) all make plant tokens. [Overgrown Battlement](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) and [Sprouting Vines](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Vines) suggest plant growth.
@@ -262,7 +262,7 @@ Awww.
 
 Characters!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl180_sherlock.jpg)
+![](https://i.ormos.uk/99/b5/99b5b4d30859c83a16b424c7e64c3e76751aa170df73679edb9e8d33fa363788.jpg)
 
 Well, one D.C. Morgan decided to build a deck around Sherlock Holmes, the fictional detective.
 
@@ -341,7 +341,7 @@ I like it! A [Booby Trap](https://web.archive.org/web/20120202000000/https://gat
 
 Anime/Manga!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl180_fma.jpg)
+![](https://i.ormos.uk/05/27/05271b7de0374834bb26622e4c3bac9769bcd7aff4bf5e46b5f7ffd844c8230f.jpg)
 
 Hold your horses. Only one deck came in under this category. Don't freak out. I don't possess an expert knowledge of anime or manga stories, but one I am familiar with is the saga of *Fullmetal Alchemist*. Robert Richey submitted this one.
 
@@ -448,7 +448,7 @@ A couple ambitious readers built two thematic decks pitted against each other in
 
 Here are explanations for the Jedi deck:
 
-![](http://media.wizards.com/images/magic/daily/ftl/flt180_rafiq.jpg)
+![](https://i.ormos.uk/30/75/3075ff8e0db33ac2124383796a8784af2dce7ab4f2bf2ef892547bb9c03a040c.jpg)
 
 > *   [Seaside Citadel](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seaside+Citadel)—It really looks like the Jedi Temple.
 > *   [Temple Garden](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden)—The Jedi temple has a beautiful garden, apparently.
@@ -552,7 +552,7 @@ Here are explanations for the Jedi deck:
 
 And... the Sith:
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl180_knight.jpg)
+![](https://i.ormos.uk/e2/c5/e2c5c55d5aba475f8b129fa82cc94f6cdfe95ff8ba1b62c67a60a50d7b4d3aab.jpg)
 
 > *   [Black Knight](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight)—"[Black Knight](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight)," as in "Dark Jedi." Also great early defense (protection from white) against all the Knights the other deck has.
 > *   [Sleeper's Robe](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleeper%27s+Robe), [Blind with Anger](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+with+Anger)—Fear is the path to the dark side. Fear leads to anger.

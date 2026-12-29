@@ -89,7 +89,7 @@ Here are the key points to know about Pro Tour *Rivals of Ixalan* if you're new 
 
 Pro Tour *Rivals of Ixalan* has a ton packed in it, and if you're looking for someone from #teamcoverage who is much better at flexing a high word count about all things Pro Tour related, [Rich Hagon's preview](/en/articles/organized-play/2018/01-29-pro-tour-rivals-of-ixalan-preview) will give you even more.
 
-![Pride of Conquerors](https://media.wizards.com/2018/images/daily/cardart_RIX_Pride-of-Conquerers.jpg)
+![Pride of Conquerors](https://i.ormos.uk/b2/cb/b2cb77bc982810df7e1d5c4938aca500142723462b25f3d5ffbc5428823974ab.jpg)
 
 [Pride of Conquerors](https://web.archive.org/web/20180201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pride+of+Conquerors) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20180201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Tomasz+Jedruszek%22%5d)
 

@@ -69,7 +69,7 @@ render_recovery: []
 
 This weekend features two *Magic* tournaments for you to watch, and then later next week you'll be able to catch something special on the *Magic* Twitch channel. Let's dive right in.
 
-![](http://media.wizards.com/images/magic/daily/vg/2014/GP-City-Only-SaltLakeCity-Black.png)
+![](https://i.ormos.uk/41/7e/417ecc20ee4c3fcca5d304e2ca7fdcfdbf9116824a7980280ea753919b9b576d.png)
 
 Catch live coverage of Grand Prix Salt Lake City, brought to you by [ChannelFireball](http://store.channelfireball.com/landing)! Join Hall of Famers Luis-Scott Vargas and Ben Stark, along with Paul Cheon, as they bring you live video coverage of all the *Magic 2015* Limited action taking place in Utah this weekend!
 
@@ -77,7 +77,7 @@ Live coverage begins at [Twitch.TV/ChannelFireball](http://www.twitch.tv/Channel
 
 * * *
 
-![](http://media.wizards.com/images/magic/daily/vg/2014/wk3_vg20140905.jpg)
+![](https://i.ormos.uk/ed/76/ed765c053ea384b8c8aba2f255707d1b6e5be879de5d71be846f4753bb450c1c.jpg)
 
 Wizards of the Coast is also excited to announce that the Vintage Super League's first season will be streamed on [Twitch.TV/Magic](http://twitch.tv/Magic) starting next Tuesday! The VSL, hosted and run by Hall of Famer Randy Buehler, is moving into week three of an eight-week, round-robin competition. It features ten avid Vintage fans, ranging from Hall of Famers to Eternal Weekend champions, battling it out with some of *Magic*'s most powerful and famous cards.
 
@@ -87,7 +87,7 @@ Match-ups and records can be seen in the graphic above. All the action starts on
 
 * * *
 
-![](http://media.wizards.com/images/magic/daily/vg/2014/banner_vg20140905.jpg)
+![](https://i.ormos.uk/fa/a1/faa1e0ef81f1e40e9112c34b2dc9ad91adc2205e4fe4e9629c757b8c11e553ca.jpg)
 
 The [StarCityGames.com](http://www.starcitygames.com/) Open Series begins its fourth season in their road to the Players' Championship this weekend in St. Louis, featuring the Standard Open on Saturday and the Legacy Open on Sunday.
 

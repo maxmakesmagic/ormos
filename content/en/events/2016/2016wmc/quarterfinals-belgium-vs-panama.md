@@ -63,7 +63,7 @@ Team Belgium was having a seemingly unstoppable run all weekend. Not only did th
 
 In seat A, we had Bastogne with [Goryo's Vengeance](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance); in seat B was Neirynck piloting Naya Burn; and in seat C, Captain Peter Vieren himself tried to win with Infect while his brother, Pascal Vieren, acted as the coach and stood by to provide insights in time of need. Wouldn't it be nice to be able to take down the entire World *Magic* Cup with not just friends but also family?
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-2296.jpg)
+![](https://i.ormos.uk/57/94/57944ac226df947b07ccbec62e655e34203c3672dceb0a5365d2480e5f7d757c.jpg)
 
 While Belgium was one of the most hyped teams prior to this weekend, Panama was far from being on the radar. However, under the leadership of Panama's National Champion and top pro Saul Alvarado, Sergio Bonilla, Manuel Succari, and Cesar Segovia steamrolled right into the Top 8 despite never making it through Day Two in the four previous World *Magic* Cups!
 
@@ -77,7 +77,7 @@ This was a largely uninteractive race because neither player had many cards to d
 
 In Game 1, Bonilla quickly assembled a team of [Ornithopter](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter), [Vault Skirge](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), and [Arcbound Ravager](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), but Bastogne kept things in check with [Anger of the Gods](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods). After some modular moves, all that remained was a 2/4 [Ornithopter](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter). However, Bonilla empowered it slightly with [Cranial Plating](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating).
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-2303.jpg)  
+![](https://i.ormos.uk/33/ad/33ad2ef1449d1ddaac5f55608f517c935720155cc57df97aa7234840cada4419.jpg)\
 *Coach Pascal Vieren (center) offered advice to Sergio Bonilla (right) in the face of Jerome Bastogne's [Anger of the Gods](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods).*
 
 Having bought himself sufficient time to set things up, Bastogne binned [Borborygmos Enraged](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borborygmos+Enraged) with [Faithless Looting](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) and reanimated it with [Goryo's Vengeance](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance). That enabled him to attack for 7 damage and find two lands to finish off [Ornithopter](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter). Next turn, [Through the Breach](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) and [Worldspine Wurm](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldspine+Wurm) ended things abruptly.
@@ -86,7 +86,7 @@ In Game 2, Bastogne took the first step toward victory by using [Faithless Looti
 
 However, discard spells are no good against what is lying at the top of your opponent's deck, and Bastogne savagely ripped a replacement [Goryo's Vengeance](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) during his next draw step!
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-2305.jpg)  
+![](https://i.ormos.uk/f6/36/f63661a9a2f092456256ff2733a0681187c5e00566692176ecb131ff23c3655b.jpg)\
 *Jerome Bastogne considered his next move against Sergio Bonilla.*
 
 After using [Goryo's Vengeance](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) to bring back [Griselbrand](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) and attacking with it, Bastogne paid 21 life to draw 21 cards. [Nourishing Shoal](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nourishing+Shoal) (exiling [Worldspine Wurm](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldspine+Wurm)) gave him 15 more life, which only translates to two more activations from [Griselbrand](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand).
@@ -99,7 +99,7 @@ Pitching two [Simian Spirit Guide](https://web.archive.org/web/20161120000000/ht
 
 With Bonilla down, the pressure was on Alvarado and Succari to both win their matches for Panama. In Game 1, Alvarado had [Noble Hierarch](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), which allowed him to use [Ancient Stirrings](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Stirrings) and cast [Spellskite](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) on turn two. That put an abrupt stop to Infect's game plan, which relied heavily on pump spells such as [Become Immense](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) and [Vines of Vastwood](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vines+of+Vastwood). With only one copy each of [Twisted Image](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Image) and [Dismember](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) in Vieren's main deck as solutions to the annoying [Spellskite](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite), Game 1 was pretty much a lost cause.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-2308.jpg)  
+![](https://i.ormos.uk/d7/66/d76678baf8d8ea64f90ffd510f0705e7d7d5a048224859ff7aca09594179ba52.jpg)\
  Peter Vieren (right) and his brother Pascal (left) hoped to find a way around Saul Alvarado's [Spellskite](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite).
 
 To makes matters worse, Vieren had been forced to mulligan a couple of times, and even passed turn one without playing a land. By the time Vieren found two lands for [Blighted Agent](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent), he was unable to race [Reality Smasher](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher).
@@ -112,7 +112,7 @@ With players tied at one game apiece, this match was held for us to view the mat
 
 Game 1 was rather brutal for Succari—and because he was on the draw, he was suffering severely in the tempo department. Since most of Neirynck's creatures cost one mana to Succari's two mana, Succari was quickly swarmed by a pair of [Goblin Guide](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)s and [Wild Nacatl](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)s. He only managed to cast [Serum Visions](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) by the time he was down to 14 life.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-2337.jpg)  
+![](https://i.ormos.uk/f1/e3/f1e370df1bb1503266d95c2f154d90e64c20ef14e17271e7455f6152f386efe9.jpg)\
  Branco Neirynck consulted with teammates to find the right play against Manuel Succari.
 
 A 1/2 [Kiln Fiend](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) was not the kind of defense you desired against a pair of 2/2s and a 3/3, especially not when Naya Burn could easily get it out of the way. Crashing in with all his creatures and unleashing a couple of burn spells, Neirynck put the Belgians up one game just like that.
@@ -133,7 +133,7 @@ At 1 life, Neirynck attacked with [Wild Nacatl](https://web.archive.org/web/2016
 
 However, he topdecked another copy the following turn for exactly lethal damage!
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-2340.jpg)  
+![](https://i.ormos.uk/23/15/2315a0526d0ae7e86dd93eb309348efea60c811a8b74a9af6fe7294bc9ee6b26.jpg)\
 *Manuel Succari never let the pressure dampen his sense of humor.*
 
 It was all down to Game 3, and both teams were sitting at the edges of their seats. Would Team Panama be able to stop the seemingly unstoppable Team Belgium? Well, they were certainly going to try! Succari killed both of Neirynck's [Eidolon of the Great Revel](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel)s with a pair of [Lightning Bolt](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s, but was left vulnerable to [Grim Lavamancer](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer). However, he had [Young Pyromancer](https://web.archive.org/web/20161120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and a single Elemental token on the board with the promise of more to come.

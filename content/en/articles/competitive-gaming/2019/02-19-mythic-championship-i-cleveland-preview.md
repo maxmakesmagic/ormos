@@ -110,7 +110,7 @@ Mythic Championship Cleveland marks the second event of this season's Team Serie
 
 **8th Place with 32 Points – Final Last Samurai**
 
-![](http://media.wizards.com/2018/events/teamseries/ProTour_Leaderboard_FinalLastSamurai.png)
+![](https://i.ormos.uk/b4/2e/b42ebf801291a7b0f2c97151c9b9d93b0608a64e8073ec89e06ddbf2a19c1a79.png)
 
 *Atsuki Kihara, Yuki Matsumoto, Makihito Mihara, Takuma Morofuji, Kazutaka Naide, and Ryoichi Tamada.* 
 
@@ -120,7 +120,7 @@ Mythic Championship Cleveland marks the second event of this season's Team Serie
 
 **7th Place with 33 Points – Baguette**
 
-![](http://media.wizards.com/2018/events/teamseries/ProTour_Leaderboard_Baguette.png)
+![](https://i.ormos.uk/a3/05/a305522cece8b772ab51847dca8bcd7b33628878e62817110b73c9ee99d085be.png)
 
 *Julien Berteaux, Davy Loeb, Guillaume Matignon, Antoine Ruel, Florian Trotte, and Guillaume Wafo-Tapa.*
 
@@ -130,7 +130,7 @@ Hall of Famer Wafo-Tapa finished 11th on 12-4, with both 2010 World Champion Gu
 
 **6th Place with 35 Points – Legion**
 
-![](http://media.wizards.com/2018/events/teamseries/ProTour_Leaderboard_Legion.png)
+![](https://i.ormos.uk/da/54/da54754b3b039c2c8f65aac8c833592b73c793d3743013fdf06180c635e8f87f.png)
 
 *Ben Friedman, Gerry Thompson, Oliver Tiu, Oliver Tomajko, Noah Walker, and Jacob Wilson.*
 
@@ -140,7 +140,7 @@ Solid consistency here, with both Tiu and Friedman going 11-5 in Atlanta, and Wi
 
 **5th Place with 40 Points – Grey Ogre Games**
 
-![](http://media.wizards.com/2018/events/teamseries/ProTour_Leaderboard_GreyOgre.png)
+![](https://i.ormos.uk/32/57/3257cf56c95f7ca777613489c3dd8fc58249cae1cbb7c54cf0be858b04b618ac.png)
 
 *Thirawat Chaovarindr, Tay Jun Hao, Ernest Lim, Christian Wijaya, Yam Wing Chun, and Lim Zhong Yi.* 
 
@@ -150,7 +150,7 @@ A fantastic start to the Series for one of the smaller Asia-Pacific teams, headl
 
 **4th Place with 43 Points – ChannelFireball**
 
-![](http://media.wizards.com/2018/events/teamseries/ProTour_Leaderboard_ChannelFireball.png)
+![](https://i.ormos.uk/3b/6e/3b6efecebd7680a964e848fc8488d2c5f845b18dbfa81ace40004fe481b2b975.png)
 
 *Paulo Vitor Damo da Rosa, Martin Jůza, Luis Scott-Vargas, Mike Sigrist, Ben Stark, and Josh Utter-Leyton.* 
 
@@ -160,7 +160,7 @@ They were only one match away from the Team Series finals last time round, and t
 
 **3rd Place with 50 Points – Musashi**
 
-![](http://media.wizards.com/2018/events/teamseries/ProTour_Leaderboard_Musashi.png)
+![](https://i.ormos.uk/3b/1d/3b1db6b7378b87eb386e932ff46167bea01dd0a84794bd4f1d47ee0c5a6ea1cd.png)
 
 *Yuuki Ichikawa, Teruya Kakumae, Yuuya Watanabe, Kentaro Yamamoto, Shota Yasooka, and Ken Yukuhiro.*
 
@@ -170,7 +170,7 @@ The 2016-17 Team Series Champions put themselves in trouble early in the 2017-18
 
 **2nd Place with 51 Points – Hareruya Sword**
 
-![](http://media.wizards.com/2018/events/teamseries/ProTour_Leaderboard_HareruyaSword.png)
+![](https://i.ormos.uk/81/6f/816ffb19192e17906eceab69edd7ab2f4be342919f1b0dd44578a4ca6b30e8ab.png)
 
 *Kelvin Chew, Jérémy Dezani, Javier Dominguez, Grzegorz Kowalski, Andrea Mengucci, and Lee Shi Tian.*
 
@@ -180,7 +180,7 @@ The most consistent Team of all in Atlanta. Their player not scoring, Grzegorz K
 
 **1st Place with 55 Points – Cardboard Live**
 
-![](http://media.wizards.com/2018/events/teamseries/ProTour_Leaderboard_CardboardLive.png)
+![](https://i.ormos.uk/ea/a0/eaa0d64f14b5d77096e172b274b606a8c3a14c7a0f8683fec2c92d6012621255.png)
 
 *Andrew Elenbogen, Marcus Luong, Maxwell Mick, Rob Pisano, Vidianto Wijaya, and Bradley Yoo.*
 

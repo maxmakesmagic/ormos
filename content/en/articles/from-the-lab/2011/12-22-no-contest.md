@@ -196,7 +196,7 @@ Lots of decks try to win by depleting the opponent's life. My favorite decks are
 
 This deck has a ton of game plans. Since I've buttered up the big one long enough, its coming quite soon.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl132_ds.jpg) 
+![](https://i.ormos.uk/50/47/5047e366ef04beeb2aa68d87370ec990ce2445d98a7f8d969d819be644f9b03f.jpg)
 
   
 
@@ -244,7 +244,7 @@ Mirrorweave's optimal role in the deck is obviously the super combo, but it's pr
 
 But then I ripped Mirrorweave, and ...
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl132_cool.jpg) 
+![](https://i.ormos.uk/3d/e4/3de4d5cb5d4e43437244383bf729e38fe8c1776405a7b54d2bd68be1c1fbabe5.jpg)
 
   
 
@@ -258,7 +258,7 @@ Another fun play is Phyrexian Rebirth. It's a great sweeper with a cool aftereff
 
 This was an interesting game, in which I'd only managed a Nature's Revolt in the face of my opponent's constant thievery (including a nasty Vesuvan Shapeshifter that threatened my legendaries.) But everything changes once a drop of oil hits the field ....
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl132_after.jpg) 
+![](https://i.ormos.uk/25/47/2547509bf1c8ac1a4c36b2d1d1fe4c5e1c335b0fc9ce9113e96d30eb9d0765bc.jpg)
 
   
 
@@ -272,7 +272,7 @@ Finally, I was really hoping to get some good pictures of Venser, the Sojourner 
 
 The rest of the deck that I didn't discuss is the all-important mana fixing. Most of my early game was casting Rampant Growths and Farhaven Elves. With double colored requirements on all three colors, color screwage can occur. I find color screwage a tad more amusing than straight-up mana screwage, so that's another fun thing this deck does for me.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl132_3Cards2.jpg) 
+![](https://i.ormos.uk/d5/72/d57299cad8525519a2da8b2b40a10d978c7d9d29d05e125c468b83a8e6fa75b4.jpg)
 
   
 

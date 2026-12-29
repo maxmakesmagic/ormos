@@ -67,13 +67,13 @@ Now it's time to reveal the rest of the packaging.
 
 One of the reasons we couldn't show you all of the packaging was that one of the pieces of art on the front of some of the packs you'll be cracking is from today's preview card in [Making Magic](https://web.archive.org/web/20150504000000/http://magic.wizards.com/en/articles/archive/making-magic/mining-past-2015-04-17).
 
-![](http://media.wizards.com/2015/images/daily/MTGMM2_EN_BstrBx_02_01.png)
+![](https://i.ormos.uk/b2/50/b25029250b8c49be39fbbb8837b372253ae35a3162e5bd29f00ce593916c61b7.png)
 
 Whew, with that major reveal out of the way, how about we show you the rest of the packaging?
 
-![](http://media.wizards.com/2015/images/daily/MTGMM2_EN_BstrBx_01_01.png)![](http://media.wizards.com/2015/images/daily/MTGMM2_EN_BstrBx_03_01.png)
+![](https://i.ormos.uk/b4/57/b457cf7f4901f93138dc1e064967e136f5d2d964848656611d5dad27c484c03b.png)![](https://i.ormos.uk/7d/a1/7da17e42927ce5f4ac381c5280cd0833146c760efc628d875e71efe8a178051b.png)
 
-![](http://media.wizards.com/2015/images/daily/New_BOX_SHOT.png)
+![](https://i.ormos.uk/71/45/71455e9927cb4c1ac6228d9522ce1285ae54bd28e8757198c5c67f56705a010d.png)
 
 Please note that these packs are for English only. Chinese (Simplified) and Japanese product will be sold in the traditional flow wrap.
 

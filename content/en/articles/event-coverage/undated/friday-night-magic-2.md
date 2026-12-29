@@ -44,7 +44,7 @@ render_recovery:
   - wizards@hasbro.co.uk
   occurrences: 1
 ---
-![](http://media.wizards.com/images/magic/daily/events/fnm_m13/EN_M13_FNMHeader_Left.jpg) ![](http://media.wizards.com/images/magic/daily/events/fnm/FNMHeader_Right_02_February.jpg)  
+![](https://i.ormos.uk/c4/c4/c4c4ee58d1605adc90c79e9a4654380be27b019a10e9a9a954200a9adb05ebbc.jpg) ![](https://i.ormos.uk/bb/14/bb14a69794d984a19d44e8e9339c17ee43cff9c60159420826e782caf5e01afa.jpg)
   
   
   

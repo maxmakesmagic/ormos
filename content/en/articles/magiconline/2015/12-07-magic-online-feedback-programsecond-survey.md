@@ -70,7 +70,7 @@ render_recovery:
 ---
 Welcome to the second survey in our new Feedback Program! The first survey asked you about *Magic Online* Prerelease events, if you missed it, you can see the results of the first survey [here](/en/articles/magiconline/2015/11-23-magic-online-feedback-resultssurvey-one).
 
-[![](http://media.wizards.com/2015/mtgo/Survey_Inline_Button.png)](http://www.surveygizmo.com/s3/2438180/MTGO-Monthly-Survey-2)
+[![](https://i.ormos.uk/75/73/75737fc62347e5a0ce6b8861ae953209e0f87b6d43e28b0256f16e394b5540ba.png)](http://www.surveygizmo.com/s3/2438180/MTGO-Monthly-Survey-2)
 
 This month’s survey dives in to Play Points and Leagues. The introduction of Play Points on August 12th created a big change for many *Magic Online* players. Now that players have had several months to use Play Points, we want to hear your thoughts! Have we met our [goals](/en/articles/magiconline/2015/07-20-july-2015-event-changes) with the introduction of Play Points?
 

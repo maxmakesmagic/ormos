@@ -63,7 +63,7 @@ With the recent rise of Abzan, which again is the most popular deck in Day 2 of 
 
 The deck put many copies in Day 2, but most notably, six players from Team Cabin Crew—Lukas Blohon, Robin Dolar, Ivan Floch, Martin Jůza, Thomas Hendriks, and (16) Ondřej Stráský—who played the deck to a combined 29-7-1 record on Day 1. That's a 76% win rate!
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_dragons.jpg)  
+![](https://i.ormos.uk/d8/45/d8452bb7f41853585c60691a41f4db225d5231d564970c39bb6341ef5a786f02.jpg)\
 *Left to right: Ivan Floch, Ondřej Stráský, Martin Jůza, Thomas Hendriks, Robin Dolar, and Lukas Blohon*
 
 Lukas Blohon had the best result of them all overnight, scoring a pristine 9-0 record with the following version.

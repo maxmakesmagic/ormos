@@ -153,7 +153,7 @@ Alright, on to some decks. My experiments today involve both cards new to the co
 
 I'll start today with Gilded Lotus, an auspicious reprint and excellent mana-ramping device. Tapping for three mana is quite the powerful effect. I wonder what strategies the Lotus will facilitate in Standard. Luckily enough, a recent email from reader Devon Murphy outlined a bunch of combos in Standard that are enabled by ***Magic** 2013* cards. One of his ideas involved the previously mentioned Deadeye Navigator. In his words: "Soulbonded Deadeye Navigator and Zealous Conscripts + Gilded Lotus. Infinite mana, untaps, enters the battlefield effects, and steal all of your opponents permanents for a turn!"
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl203_three.jpg) 
+![](https://i.ormos.uk/46/f7/46f75da3c5481c77b91935caaac125a20e0fb78434ffbf29533b1e076eebe579.jpg)
 
   
 
@@ -209,7 +209,7 @@ That's pretty wacky. Minus the permanent thievery, Deceiver Exarch acts as a cap
 
 Gilded Lotus isn't the only combo card to come back from the original *Mirrodin* block. It's joined by the tinkling Clock of Omens, a card I have used many times in the past. Its seemingly innocent text box is actually a gateway to many infinite combos, and its inclusion in the core set is an injection of insanity for aspiring Johnnies.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl203_clock.jpg) 
+![](https://i.ormos.uk/ae/cc/aecc9a26fd73c730775b0a9ca694dd111c9737b89a88f5d60a22523547b48343.jpg)
 
 Clock of Omens | Art by [Ryan Yee](https://web.archive.org/web/20120709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Ryan%20Yee%22])
 

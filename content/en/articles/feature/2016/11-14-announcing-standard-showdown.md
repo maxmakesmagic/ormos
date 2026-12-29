@@ -80,4 +80,4 @@ The Standard Showdown will be available to stores around the world.
 
 Talk to your [local game store](https://web.archive.org/web/20161114000000/http://locator.wizards.com/) about hosting a Standard Showdown, and prepare your Standard deck for November 26!
 
-![](http://media.wizards.com/2016/images/daily/XxWxqjmUwO.png)
+![](https://i.ormos.uk/1d/f7/1df7cded2354f9d5ecab556fa3bc82a59331a02dfaef6f1c5bd4abcd45a178f1.png)

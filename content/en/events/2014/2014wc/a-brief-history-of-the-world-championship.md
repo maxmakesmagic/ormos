@@ -60,7 +60,7 @@ He's also someone that understands the fundamental nature that make *Magic* so g
 
 So what is the history of the World Championship? As one of its most ardent fans, Rosewater had an oral history at the ready.
 
-![](http://media.wizards.com/2014/events/2014WC/rosewater_worlds.jpg)
+![](https://i.ormos.uk/4d/b5/4db54df1ad3f38078887be346f40acb01fff94c5d4cdfcf5eba51706fcb743bd.jpg)
 
  **Magic* Lead Designer Mark Rosewater has been to all but one *Magic* World Championship. His tenure in the game makes him a valuable source of historical recollection.* 
 

@@ -137,7 +137,7 @@ Get ahead on your Standard deckbuilding: watch deck techs CovertGoBlue and Ashli
 
 ## Standard Showdown Continues This Weekend
 
-[![An opened Omenpath, appearing as a huge triangular portal of blue light on a plain with a city-like structure blurred in the background and the text, Murders at Karlov Manor Standard Showdown Weekly Tournaments Feb 9–Apr 11](https://media.wizards.com/2024/images/daily/splash_standard_showdown.jpg)](https://web.archive.org/web/20240212000000/https://magic.wizards.com/en/play-events/standard-showdown)
+[![An opened Omenpath, appearing as a huge triangular portal of blue light on a plain with a city-like structure blurred in the background and the text, Murders at Karlov Manor Standard Showdown Weekly Tournaments Feb 9–Apr 11](https://i.ormos.uk/df/f3/dff3918da846f25cfd5a7c6b52d1c308215ca49beef7c89e4904074cbb8a9335.jpg)](https://web.archive.org/web/20240212000000/https://magic.wizards.com/en/play-events/standard-showdown)
 
 How's your Standard game now that *Murders at Karlov Manor* is in the mix? [Standard Showdown](https://web.archive.org/web/20240212000000/https://magic.wizards.com/en/play-events/standard-showdown) is a weekly program hosted by WPN retailers for local *Magic* community Standard players and is a great place to try your decks in a local setting for fun and maybe even a few prizes.
 
@@ -247,9 +247,9 @@ The February 2024 Ranked Season begins January 31 at 12:05 p.m. PT and ends Febr
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 
-![Lightning Helix card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_lightning_helix.png) 
+![Lightning Helix card style](https://i.ormos.uk/6f/ef/6fefc9bd8fa2ed205b767b76b449756fc90a4938fc1bd1a99b91357915c10ec4.png)
 
-![Steamcore Scholar card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_steamcore_scholar.png) 
+![Steamcore Scholar card style](https://i.ormos.uk/ba/c1/bac1a706daf747ebd72c469fa2f19b7a8494993e81997d67c40e9d6998fe1de5.png)
 
 * * *
 

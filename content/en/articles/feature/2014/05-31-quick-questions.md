@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ### Between your two decks, which card has been the best for you this weekend?
 
-![](http://media.wizards.com/events/2014/gpsao14/QQ_Edel_da_Rosa_Abe.jpg)
+![](https://i.ormos.uk/87/62/8762b36ae46c12173311afbe97d933f0c3ad48a4b9d22878b06bee6bb95fbc90.jpg)
 
 **Paulo Vitor Damo da Rosa/Willy Edel/Allison Abe**
 
@@ -73,7 +73,7 @@ render_recovery: []
 
 **Abe:** [Prognostic Sphinx](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx). It's so hard to deal with.
 
-![](http://media.wizards.com/events/2014/gpsao14/QQ_Farnung_Berrios_Bulnes.jpg)
+![](https://i.ormos.uk/51/c8/51c87948fbcb2b6c44716cf418e8cc80848be1297e272335335fe23b3b8a1e10.jpg)
 
 **Armando Bulnes/Stephen Berrios/Ian Farnung**
 
@@ -83,7 +83,7 @@ render_recovery: []
 
 **Farnung:** [Observant Alseid](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid). The card's just really powerful in a focused heroic deck. All of the *Theros* bestow creatures are.
 
-![](http://media.wizards.com/events/2014/gpsao14/QQ_Berthoud_Cortez_Perez.jpg)
+![](https://i.ormos.uk/60/71/60712c9c54c739dbaed787e97f55d6a19b70c72d276ea4eb82d5a3652618b30d.jpg)
 
 **Lucas Esper Berthoud/Paulo Ricardo Cortez/Walter Perez**
 

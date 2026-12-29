@@ -60,7 +60,7 @@ Meanwhile, it's a three-man dance among the Peach Garden Brothers for captaincy 
 
 Now let's look at how things stand for the World Championship.
 
-![](http://media.wizards.com/2014/events/ptm15/boetccher_wc.jpg)
+![](https://i.ormos.uk/5f/55/5f55b9805e023e40f3761d52de472220a05e29934c4632d681677ee8feeb1bcc.jpg)
 
 Jared Boettcher can finally breathe easy and claim the Rookie of the Year title that was still up for grabs this weekend. Even as late as Round 12 on Day 2 he was still sweating, as both Dimitriy Butakov and Raymond Perez, Jr were hanging around the top of the standings and on-pace for a Top 8 appearance. If either had made Top 4 Boettcher would have been undone. Their Top 64 and Top 32 finishes are nothing to sneeze at, but Boettcher's great season gives him the much-deserved title.
 
@@ -72,7 +72,7 @@ The Top 2 APAC players going into this weekend managed to hold on to their invit
 
 ![](https://i.ormos.uk/a3/91/a391e5d170f5396cee9467dabed74205b9970c4a127c842837c3a8fdf468577b.jpg)
 
-![](http://media.wizards.com/2014/events/ptm15/top8_paulo.jpg)
+![](https://i.ormos.uk/49/98/4998b624d88c38c8e298147f12884500e84bc34dfaace5ec7c4bb0ab254c48ce.jpg)
 
 A disappointing Day 1 left Willy Edel on the sidelines for Day 2, but his big lead in the Latin America race held firm. More interesting was the duel between Hall of Famer Paulo Vitor Damo da Rosa and Macelino Freeman from Mexico, separated by just five points. Da Rosa managed a strong end to what had been a disappointing season for him, finishing 27th to lock up his World Championships invite.
 
@@ -84,13 +84,13 @@ Now, Player of the Year Jeremy Dezani had already guaranteed himself occupancy o
 
 ![](https://i.ormos.uk/12/c7/12c7aa5833708cba0f50f6b45ad68a0409ac837d8f90a9f0e14bbc7efc13ebbf.jpg)
 
-![](http://media.wizards.com/2014/events/ptm15/watanabe_wc.jpg)
+![](https://i.ormos.uk/9c/b9/9cb9c3bd3464f6235c794b63eb59c9a573c04a628b5872530ff1a7cd66ebec7f.jpg)
 
 The race for the Top 2 players from Japan has been decided in all but order. Yuuya Watanabe had a disappointing tournament, but only Top 8er Yuuki Ichikawa managed to challenge his lead.
 
-![](http://media.wizards.com/2014/events/ptm15/owen_feature.jpg)
+![](https://i.ormos.uk/82/3a/823a94f1b2306153dda3ad044590ff6bea9e7a5f010b69344b1dead2bca1ca23.jpg)
 
-![](http://media.wizards.com/2014/events/ptm15/jensen_draft.jpg)
+![](https://i.ormos.uk/a0/6e/a06e2e01c4896b43d6ad3cc096df33512d5c0e7435ccad4dbe587ea9007c66b2.jpg)
 
 We knew Reid Duke would make it to the World Championship, either as one of the Top 2 North Americans or with an At-Large invite thanks to a 73-point season. We also knew that the race to the Top of the North America standings was hotly contested, and packed with talent. The Peach Garden Brothers would not be denied this weekend, and with their Top 8s William Jensen and Owen Turtenwald are guaranteed spots at Worlds, again either as Top 2 players or At-Large on Pro Points.
 
@@ -98,13 +98,13 @@ Now add those names to the impressive roster of those who had already guaranteed
 
 ![](https://i.ormos.uk/c2/e1/c2e1333a7204d6927e8617467b58d8c16de82096f3781309216660c194c5040d.jpg)
 
-![](http://media.wizards.com/2014/events/ptm15/martell_draft.jpg)
+![](https://i.ormos.uk/5e/4d/5e4d6efffb180bb99669ea0da077366e33d652d5eeacef440e8aa025888fc86b.jpg)
 
-![](http://media.wizards.com/2014/events/ptm15/rietzl_hof.jpg)
+![](https://i.ormos.uk/b7/c1/b7c121eeeb14c17f9de6b10a2b1836ef7192bc74859311521b52087e9ebc9fc1.jpg)
 
-![](http://media.wizards.com/2014/events/ptm15/black_feature.jpg)
+![](https://i.ormos.uk/a0/e1/a0e16eeb84f3ea1d9a037174db11952641a9b01b0c060c27c33024090c8d68aa.jpg)
 
-![](http://media.wizards.com/2014/events/ptm15/wilson_feature.jpg)
+![](https://i.ormos.uk/67/5f/675fc77f255c7b4733a8c7dee76999a9e9c03ee217cc5c234e849ebe5fc60660.jpg)
 
 That's an impressive array of misers. 2013 Player of the Year Josh Utter-Leyton, Pro Tour *Gatecrash* Champion Tom Martell, newly-inducted Hall of Famer Paul Rietzl, two-time Pro Tour semifinalist Sam Black, and Pro Tour *Born of the Gods* Finalist Jacob Wilson. But who gets the last slot? One of five people.
 

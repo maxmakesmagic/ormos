@@ -73,7 +73,7 @@ All the best cards, of course, meant Planeswalkers. "The idea was not wanting to
 
 Having literally zero targets for targeted creature removal also meant that they wouldn't be facing any of that in the post-sideboard games. Which is exactly when they would bring in little [Jace, Vryn's Prodigy](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) and [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet).
 
-![](http://media.wizards.com/2016/events/ptsoi/brown_walkers.jpg)  
+![](https://i.ormos.uk/bb/38/bb38b5244078c2fac3d6a1120d5bd1d797c02d6b77b19c0a6350b4dcb601d293.jpg)\
 *Andrew Brown and his team, the East West Bowl, came to the conclusion that Planeswalkers were critical for a control deck that provided the perfect [Languish](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) shell along with a way to sidestep the format's plentiful removal.*
 
 Not relying on any creatures of their own, meanwhile, provided additional incentive to maximize [Languish](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish). Brown mentioned that the main strength of the deck was consistently enabling a turn-four [Languish](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish). "We have [Anticipate](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate), and our mana base is geared toward hitting two and four, to go tapped land, untapped land, tapped land, untapped land," explained Brown.
@@ -88,7 +88,7 @@ Meanwhile, deck designer extraordinaire and Hall of Famer Patrick Chapin and Pro
 
 Sperling, like Brown, mentioned that there was an arms race going on in the format. "Bant Company is so good at generating card advantage that you can't just rely on your [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) or whatever."
 
-![](http://media.wizards.com/2016/events/ptsoi/sperling_walkers.jpg)  
+![](https://i.ormos.uk/3a/c5/3ac56d16d98154163de4d355839d5212a75cdc2fea8f87656ca19664c30b497e.jpg)\
 *Matthew Sperling, along with Ultra PRO teammate Patrick Chapin, was an advocate for plentiful Planeswalkers.*
 
 He also specifically called out [Sorin, Grim Nemesis](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Grim+Nemesis) as being "really important" to make up for life lost to [Painful Truths](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) and [Read the Bones](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones). "Gideon is also great because it's fast enough to be a relevant threat against Ramp."

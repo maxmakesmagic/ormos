@@ -94,7 +94,7 @@ I'm just gonna let that sink in.
 
 Reveal an Emrakul? Put it onto the battlefield. How about a [Craterhoof Behemoth](https://web.archive.org/web/20190807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craterhoof+Behemoth)? Put it onto the battlefield. Literally anything Naya and chonky? Put it onto the battlefield.
 
-![Picture of Naya Chonky Peanut Butter](https://media.wizards.com/2019/images/daily/H5UgqNALw2.jpg)
+![Picture of Naya Chonky Peanut Butter](https://i.ormos.uk/8e/65/8e65643c21c126157f1e8aa9ec4d0a45c1fa9b4f3ec333228d289bf73f08096b.jpg)
 
 *Try my new food that I just invented!*
 

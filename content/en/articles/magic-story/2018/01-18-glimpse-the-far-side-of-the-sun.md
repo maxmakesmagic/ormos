@@ -68,7 +68,7 @@ render_recovery: []
 
 # HUATLI
 
-![Radiant Destiny](https://media.wizards.com/2017/images/daily/c4rd4r7_b3Q3e9zKrL.jpg)
+![Radiant Destiny](https://i.ormos.uk/74/cf/74cfad7ad1c6e7589fa46075eb4041af6dcf9de94407be89e0eae9014e65252b.jpg)
 
 [Radiant Destiny](https://web.archive.org/web/20180118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Destiny) | Art by [Emrah Elmasli](https://web.archive.org/web/20180118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Emrah+Elmasli%22%5d)
 
@@ -122,7 +122,7 @@ Huatli bit her lip. She wasn't sure if being a voice on a mountaintop was what s
 
 * * *
 
-![Blood Sun](https://media.wizards.com/2017/images/daily/c4rd4r7_nB8TNlUjEs.jpg)
+![Blood Sun](https://i.ormos.uk/a3/98/a398fec75098aaa2cf5fd272f8cb4261104c3e0089d024f379aaeffcfc692c09.jpg)
 
 [Blood Sun](https://web.archive.org/web/20180118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Sun) | Art by [Emrah Elmasli](https://web.archive.org/web/20180118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Emrah+Elmasli%22%5d)
 
@@ -210,7 +210,7 @@ Angrath motioned for her to look through a portal in front of him. The minotaur 
 
 She looked through the window sliced in the air.
 
-![Skybreen](https://media.wizards.com/2017/images/daily/PLC_PL_Skybreen.jpg)
+![Skybreen](https://i.ormos.uk/b7/a0/b7a09003e95d19d3ef8b5c9ecf5a59d7d651a27355fcf8ae8be661d0bafa83df.jpg)
 
 [Skybreen](https://web.archive.org/web/20180118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skybreen) | Art by [Wayne England](https://web.archive.org/web/20180118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wayne+England%22%5d)
 
@@ -272,7 +272,7 @@ Huatli immediately, silently cast a spell to summon the nearest dinosaur. Her he
 
 Huatli's panic vanished as the figure walked into the light, and her jaw dropped in awe.
 
-![Elenda, the Dusk Rose](https://media.wizards.com/2017/images/daily/c4rd4r7_lhHgKPFBYp.jpg)
+![Elenda, the Dusk Rose](https://i.ormos.uk/a0/64/a064e2835e33b69d4d90d0e8ffa45c30265a0728860b127e2b665611be7456b0.jpg)
 
 [Elenda, the Dusk Rose](https://web.archive.org/web/20180118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elenda%2C+the+Dusk+Rose) | Art by [Chris Rahn](https://web.archive.org/web/20180118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -423,7 +423,7 @@ Vraska looked toward the staircase they had just climbed and gasped.
 
 An immense dinosaur's head towered over the city.
 
-![Zetalpa, Primal Dawn](https://media.wizards.com/2017/images/daily/c4rd4rd_yVsnZbHFTO.jpg)
+![Zetalpa, Primal Dawn](https://i.ormos.uk/16/56/1656a98c876ef09a0a31a5df2266475d854b8beb9c6296140d2d7ab4c34534b8.jpg)
 
 [Zetalpa, Primal Dawn](https://web.archive.org/web/20180118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zetalpa%2C+Primal+Dawn) | Art by [Chris Rallis](https://web.archive.org/web/20180118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -479,7 +479,7 @@ Jace started to trace the solution to the maze, a line of blue magically trailin
 
 "Rolls right off the tongue."
 
-![Azor's Gateway](https://media.wizards.com/2017/images/daily/c4rd4r7_iyxItToeI4.jpg)
+![Azor's Gateway](https://i.ormos.uk/dc/ff/dcfff0cfa73f9d99e31d48b5cf4e282d2f0210ea22814e4f133509188080fa7b.jpg)
 
 [Azor's Gateway](https://web.archive.org/web/20180118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azor%27s+Gateway) | Art by [Yeong-Hao Han](https://web.archive.org/web/20180118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d)
 
@@ -517,7 +517,7 @@ He pushed the door and watched it creak open, sifting dust down as it revealed t
 
 The room was long and covered in vines. An immense throne was at the far end, and a massive glowing disc was embedded in the ceiling above. Dried grass and cloth was littered at the base of the throne, and as Jace and Vraska opened the door, they saw a massive figure lift its bearded head.
 
-![Azor, the Lawbringer](https://media.wizards.com/2017/images/daily/c4rd4r7_c1YITWhaL7.jpg)
+![Azor, the Lawbringer](https://i.ormos.uk/a5/89/a5899da877671212257d4b0523d0fa437d2e24204615a789dc52e3a673725e9c.jpg)
 
 [Azor, the Lawbringer](https://web.archive.org/web/20180118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azor%2C+the+Lawbringer) | Art by [Ryan Pancoast](https://web.archive.org/web/20180118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Pancoast%22%5d)
 

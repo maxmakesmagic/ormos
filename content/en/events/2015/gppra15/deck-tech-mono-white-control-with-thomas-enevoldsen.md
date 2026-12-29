@@ -71,7 +71,7 @@ When I caught up with Enevoldsen he was 3-1 on the day after two well-earned bye
 
 "It seems really, really powerful. Although it has had problems with the five copies of [Stormbreath Dragon](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) that I've faced. Other than that it seems like a good deck and I think it has a game against the whole format."
 
-![](http://media.wizards.com/2015/events/gppra15/Enevoldsen.jpg)  
+![](https://i.ormos.uk/78/6e/786edd93d337b5eae336c4ef51db0446ab1fcf5399aed9acadc8f2a22177ea65.jpg)\
 *Thomas Enevoldsen, Mono White aficionado posing with his favorite Plainswalker.* 
 
 The goal of the deck is to put a lot of White mana symbols on the battlefield and use [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) to fuel up [Mastery of the Unseen](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen). It also plays the full four copies of [Wingmate Roc](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), which according to Enevoldsen is a really good card in the format right now. 

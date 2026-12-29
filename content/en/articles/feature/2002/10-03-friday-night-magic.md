@@ -57,7 +57,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-![](http://media.wizards.com/images/magic/daily/events/fnm/EN_M14_FNMHeader_Left.jpg)![](http://media.wizards.com/images/magic/daily/ads/FNM2014/M14_FNMHeader_Right_March.jpg)  
+![](https://i.ormos.uk/dc/e9/dce9d11b011700fe4d5b3a0c88589dd4d7c3b801759f1cc679e241d51661e992.jpg)![](https://i.ormos.uk/65/e7/65e76f6b728fbebc804bbbbc8aea26d5c92a997e4dba2b041900983094778c9f.jpg)
   
   
   

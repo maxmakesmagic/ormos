@@ -91,7 +91,7 @@ Ahem.
 
 Moving on.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-NewJersey-Black%202.png)
+![](https://i.ormos.uk/90/a3/90a3fb488682f80a62f65ee6c50f1f3e4153abd1f37ec6afb8ebd7cf44145605.png)
 
 Grand Prix New Jersey is set to be one of the largest Grand Prix of all time, and is already a lock for the largest Legacy tournament ever. That's a lot of [Show and Tell](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)s, [Brainstorm](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s, [Fireblast](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast)s, [Mother of Runes](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes)es, [Stoneforge Mystic](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)s, [Underground Sea](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+Sea)s, [Dark Ritual](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual)s, [High Tide](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide)s, [Karakas](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karakas)es, [Exploration](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration)s, [Æther Vial](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial)s, [Wasteland](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)s, and a whole lot more.
 
@@ -99,13 +99,13 @@ If you're not one of the expected 3,000+ players who will be playing in the main
 
 Coverage begins on the [SCGLive Twitch channel](http://www.twitch.tv/scglive) Saturday at 10:30 a.m. local time/7:30 a.m./2:30 p.m. GMT. Coverage resumes on Sunday at 9 a.m. local time/6 a.m. PT/1 p.m. GMT.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Madrid-Black%202.png)
+![](https://i.ormos.uk/07/03/0703edbcfe2f6a950ea471d7915818b870969fcfb198ddc87ebebc6e0d37106d.png)
 
 While players in North America battle each other in one of *Magic*'s Eternal formats, the competitors in Europe will be settling in for two days with a format that's a little bit more Modern. Grand Prix Madrid will be Modern's first time in the spotlight since the release of *Khans of Tarkir*, and that the set has shaken up the Eternal formats, the impact it is expected to have on Modern is huge. Will the hype for the new cards be proven correct, or will the impact of the new set be regulated merely to tweaks to everyone's mana, thanks to the ally-colored fetch lands?
 
 Join Rich Hagon, Marijn Lybaert, Hall of Famer Raphaël Lévy, Simon Görtzen, and Steven Leeming as they bring you live video coverage from Madrid all weekend! Coverage can be found on the [*Magic* Twitch](http://www.twitch.tv/magic) channel starting Saturday at 1 p.m. local time/4 a.m. PT/7 a.m. ET/12 p.m. GMT. Coverage resumes on Sunday at 9 a.m. local time/12 a.m. PT/3 a.m. ET/8 a.m. GMT.
 
-![](http://media.wizards.com/2014/images/daily/vsl_finals.jpg)
+![](https://i.ormos.uk/bb/6d/bb6dbfce7020757c4bba6dcc83633bc978c7b4e63be413e9daceb346edb86cde.jpg)
 
 The finale to the first season of the [Vintage Super League](http://vintagesuperleague.com/) is fast approaching! After an absolutely brutal semifinal victory over Eric Froehlich, Hall of Famer Luis Scott-Vargas will be heading into the finals against former Vintage Champion Steve Menendian in a best of five *matches* bout between two polarizing archetypes: a Sultai [Fastbond](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond) deck against Blue-Red Delver.
 

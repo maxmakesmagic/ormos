@@ -62,7 +62,7 @@ Pro Tour Champion Mike Hron (left) is up against Charles Law from Singapore (rig
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/2.JPG)
+![](https://i.ormos.uk/fd/7e/fd7ee11cbf526093ff93dc4d211fba68bc6ec2f256250ed20c0c4c83739d222c.jpg)
 
  
 
@@ -70,7 +70,7 @@ Former World Champion, Makihito Mihara (left), seems to be having a rather rough
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/3.JPG)
+![](https://i.ormos.uk/11/4d/114d4ec2e272b193f468d439874113b8509fa56e3508bd107a45baaace0ec2d6.jpg)
 
  
 
@@ -78,7 +78,7 @@ Former World Champion, Makihito Mihara (left), seems to be having a rather rough
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/4.JPG)
+![](https://i.ormos.uk/45/df/45dfa09b68edc2775f6604d619380e271b493a93b07baeb02787eaf9f7f6fab7.jpg)
 
  
 
@@ -88,7 +88,7 @@ Just a few tables down, Huang Hao-Shan (left) was paired, against fellow country
 
 Similarly, Pro Tour Journey to Nyx Top 8 competitor Nam Sung Wook has decided to take a draw with Zheng Zuo to advance into Day 2 rather than risking elimination. Fellow Korean teammate and Grand Prix Minneapolis Champion, Park Jun Young, has also decided to ID with Adam Yen, ensuring that we'll have at least two Korean players tomorrow.
 
-![](http://media.wizards.com/2014/events/gptai14/5.JPG)
+![](https://i.ormos.uk/0a/aa/0aaa1d844eb2819f565980fa1ff03e2089f28b181d474edc126a6973f3c680a4.jpg)
 
  
 
@@ -96,7 +96,7 @@ World *Magic* Cup Champion Kuo Tzu Ching (right) narrowly defeated Xiao Yong-Yu 
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/6.JPG)
+![](https://i.ormos.uk/1d/2b/1d2b2d5932c095d3a34d8d4461e899c56f8d45c6b3b892424ebd40525fac8ae6.jpg)
 
  
 

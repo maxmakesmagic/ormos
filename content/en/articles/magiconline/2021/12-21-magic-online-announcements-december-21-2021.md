@@ -115,7 +115,7 @@ Check in weekly for the latest updates!
 
 All paid accounts on file as of last week's downtime have been given a Vintage Point—good for a free entry into the *Vintage Cube* Draft League during this three-week run.
 
-![Vintage Cube Entry](https://media.wizards.com/2021/images/daily/img_vintagecubeentry.png)
+![Vintage Cube Entry](https://i.ormos.uk/7c/e9/7ce9048fd34a1925924c0681b88520377119caa3ca3260f434a787d4ea7eba39.png)
 
 *Note: Unused Vintage Points will be removed from accounts on January 12.*
 
@@ -152,7 +152,7 @@ Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/
 
 Did you go 3–0 in any of the Convention Preliminary events held on MTGO for PAX West, Gen Con, Origins, or PAX Unplugged? If so, you have a Wizards Ticket on your account—your ticket to compete in the Convention Championship event on New Year's Day at 7:00 a.m. Pacific time (15:00 UTC Saturday, January 1)!
 
-![Wizards Ticket](https://media.wizards.com/2021/images/daily/img_wizardsticket.png)
+![Wizards Ticket](https://i.ormos.uk/f1/1b/f11b6449e1f2e0eb370bfc6198ce2fe5c5c73325f0cb4c1fada853d60dc20f92.png)
 
 The format will be *Modern Horizons 2* Sealed Deck with Top 8 Draft. The winner will receive 4 copies of each digital set in Modern, and the Top 8 each walk away with at least 1 copy of each digital set in Modern. There are also booster prizes down to 64th place.
 

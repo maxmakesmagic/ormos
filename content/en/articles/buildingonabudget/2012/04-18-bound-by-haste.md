@@ -115,7 +115,7 @@ Today's card, however, rewards patience. It's a curious situation: a card named 
 
 Sure, you can slam down Lightning Mauler after your one-drop and crash in for an extra 2 damage, but a 2/1 haste for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) isn't exactly the cream of the crop in Constructed. To get full value out of Lightning Mauler, you'll want to wait for a particularly juicy sidekick to give haste.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab191_x0cg7j48ly.jpg) 
+![](https://i.ormos.uk/bc/3a/bc3a620e52c3e8aa17e716805508e1dde1a0679d2294382f6c7cfb0e594a7fbc.jpg)
 
 Lightning Mauler | Art by [Dave Kendall](https://web.archive.org/web/20120418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Dave+Kendall%22])
 
@@ -140,7 +140,7 @@ In Limited, Lightning Mauler will create situations that reward thoughtful playe
 
 It was the third game of the third round of the first draft at the World Championships in 2008. I had managed to get my opponent down to 5 life with some early aggression, but I drew a lot of land and my opponent was able to kill my creatures and was starting to assemble an army of his own. My opponent attacked with all his creatures, cast another creature, and passed the turn. I would be dead in two more attacks. I drew Bull Cerodon, feigned resignation, and passed the turn back. My opponent attacked with everything and passed the turn again. I cast Bull Cerodon the next turn and attacked my opponent for lethal damage. My opponent could have easily left back a blocker, but he hadn't seen Bull Cerodon from me and I didn't give him a reason to believe he was about to get the horns.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab191_abtpddo9a6.jpg) 
+![](https://i.ormos.uk/c8/ca/c8cad8b4ddc98a4df001d15532ebded9a83de212b4153eb4058b742bedf78382.jpg)
 
 Restoration Angel | Art by [Johannes Voss](https://web.archive.org/web/20120418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Johannes+Voss%22])
 
@@ -168,7 +168,7 @@ Strangleroot Geist and Phyrexian Metamorph will finish our creature base. Metamo
 
 Brimstone Volley allows this deck to finish games out of nowhere. Its 5 damage is 25% of the game. It won't be difficult to turn on morbid when you're attacking with all your creatures every turn.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab191_tzrhj5z640.jpg) 
+![](https://i.ormos.uk/e2/5d/e25d12243eec2a780acb9840372fa163a36223dcd40c4f5d30fc412b5bd8a0c0.jpg)
 
 Thunderous Wrath | Art by [Adam Paquette](https://web.archive.org/web/20120418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Adam+Paquette%22])
 

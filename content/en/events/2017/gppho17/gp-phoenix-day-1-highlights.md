@@ -73,13 +73,13 @@ Pro Tour *Amonkhet* winner Gerry Thompson didn't quite have the banner day, but 
 
 Though some people have said that Sealed is better than Draft for the slow ramp or control decks, Thompson was still looking for the defined archetypes. "Yeah, \[slower decks\] are ok, but hopefully there's a Draft deck waiting for me at the Sealed table," Thompson said. Sadly, this time there wasn't, and Thompson had to make do.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Gerry-Thompson-face.jpg)
+![](https://i.ormos.uk/3a/51/3a51b22bd37e76d69dbbd471f65493e48b5144f845c14ef7087f865f1d6b738b.jpg)
 
 Looking at a couple suboptimal builds, he tried to pick the best of some bad options. His Black didn't have the creatures; his Red was just not there at all. And an otherwise-good-looking Green-White configuration sorely lacked tricks. "It's just a pile of creatures," he said. "And these two [Commune with Dinosaurs](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+Dinosaurs) are basically just two more of them."
 
 He did have two [Pious Interdiction](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pious+Interdiction), and tried a Green-Blue with a splash for the powerful removal spells, but the solid two-color strategy, though unexciting, was a more consistent look.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Gerry-Thompson-deck.jpg)
+![](https://i.ormos.uk/37/af/37af6c170076df7fe4c21fd73b5834523cf97ec98753e5bcdefc09444858b9d3.jpg)
 
 The format can be fast, with Vampires and Merfolk leading the charges into the combat zone. If you don't get yourself a foothold, you can crash and burn. With a deck like Gerry's, cheap combat tricks are the name of the game. And the Pro Tour champ had none. He hoped he could beat the odds.
 
@@ -99,7 +99,7 @@ Brian Braun-Duin and Brad Nelson started off the party talking about [Mark of th
 
 Bishop's Soldier specifically was a surpise, the former World Champion said. As racing is critical in the format, just a few extra life can be the difference. Add to the mix a combat trick or two to unexpectedly save the soldier, and the life total lead can become insurmountable.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_QQ-Joel-Larsson.jpg)
+![](https://i.ormos.uk/d9/5a/d95aae52e6eabe3f0be61fb0d9d8bfcaffee515605d0cdad425f2fcdb5b33707.jpg)
 
 *Pro Tour* Magic Origins *champion Joel Larsson said [Blight Keeper](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Keeper) and [Skittering Heartstopper](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Heartstopper) have been better than expected.*
 
@@ -117,7 +117,7 @@ But now with more time, he's found a way to balance both board presence and defe
 
 Speaking of playing slower cards despite the uphill battle, Pro Tour *Aether Revolt* Top 8 finisher Eduardo Sajgalik built a crazy deck out of his Sealed pool that would make the most stalwart of us weak in the knees.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Eduardo-Close-Up.jpg)
+![](https://i.ormos.uk/df/f5/dff5cf66b39a039b064c5c891922e3d0b26c43cbbaaae96aecce135b56658af6.jpg)
 
 <section class="archive-deck" data-deck id="eduardo_sajgaliks_five-color_ramp__gp_phoenix">
 <h2>Eduardo Sajgalik's Five-Color Ramp – GP Phoenix</h2>
@@ -238,13 +238,13 @@ It's a crazy five-color deck, eerily reminiscent of his [Gift of Paradise](https
 
 But getting those payoffs was exactly what Sajgalik did. In fact, the judge who deck-checked him didn't believe it. Everything was coming up Sajgy.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_R5-Eduardo-Sajgalik.jpg%20)
+![](https://i.ormos.uk/3d/f3/3df3a91a9d5f03ed4018f6552519f6f383fe75d2c397543b350b70b2ebbf1e71.jpg)
 
 "Oh, and you need some draw spells, because you need to actually draw into your bombs." Sajgalik explained. "On camera against Brad Nelson I started to flood, and then I drew [Overflowing Insight](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overflowing+Insight) and the game just ended."
 
 How Sajgalik figured out such a build was playable was different than during *Kaladesh*. "Last time it was Zen posting it overnight, and me shifting quickly and adapting." Contrastingly this time, "Michael Jacob streamed a lot of Sealed and posted a spreadsheet with his win rates and 4-5 color over-performed."
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Eduardo-Sagjalik-2.jpg)
+![](https://i.ormos.uk/0c/e4/0ce40b4149ae9bb359e7334195a066fd6b1c4a34bdec45bcc88b789c553102e2.jpg)
 
 *It was still a mess during and after the build process*
 
@@ -256,13 +256,13 @@ Well done, Eduardo!
 
 First debuted at the *Magic* World Championship this year, the demo for the upcoming *Magic: The Gathering Arena* digital game was live on display at the Grand Prix, and you could catch people from the main event between rounds checking it out.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Arena-Wide.jpg)
+![](https://i.ormos.uk/04/54/0454120f327a751e0f335ba25e5dce8bfab84f7eb1780f867f6cc4f39a742f1e.jpg)
 
 Every single person I talked to said it was exceeding their expectations in terms of smoothness and ease of play. People have high hopes for *Arena*, and so far those hopes are being met in spades.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Arena-1.jpg)
+![](https://i.ormos.uk/b2/06/b206bc94457662526e55076a68a9e1d92b7e868b3c91d2860cdbfb7ea6a803dc.jpg)
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Arena-2.jpg)
+![](https://i.ormos.uk/80/89/80894a1f1242d59c51e44e53eecdf7e6fbbb4ee58575e960c3635f45b50a6bb5.jpg)
 
 As if we needed another great *Magic* experience to make us want to go to Grand Prix.
 
@@ -270,19 +270,19 @@ As if we needed another great *Magic* experience to make us want to go to Grand 
 
 Just because there is a high-value *Magic* tournament going on, doesn't mean it's more important than the best holiday of the year—Halloween. And some of the players here certainly agree with me. It was spooky, I tell you. Just look at how spooked out World *Magic* Cup Team Austria captain Oliver Polak-Rottman is!
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Oliver-Polak-Rottman.jpg)
+![](https://i.ormos.uk/d7/5e/d75ea2ae45fa3e431188b2756d409edb5f709b689808493e8d0c59ad780061dc.jpg)
 
 Pro Tour winner Alex Hayne is representing the dinosaur tribe, posing with coverage extraordinaire Corbin Hosler and Canadian Ryan Gosling, Paul Dean.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Corbin-Hosler,-Alex-Hayne,-Paul-Dean.jpg)
+![](https://i.ormos.uk/32/e0/32e0865b4ebdf5406182637163f6d93c048875a0a5bae06032a3bb96a5e1bb2b.jpg)
 
 Perennial cap-wearer Ben Friedman exchanged his usual cowboy hat for something with a distinctly more seafaring air.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Ben-Friedman-Pirate-Hat.jpg)
+![](https://i.ormos.uk/f0/6f/f06fa090c205d70bd02f43e70f564bb2a2c534d732873dfbec8e9955774ea642.jpg)
 
 But though both these were good, the clear winner goes to a group of players from Los Angeles who dressed up as the "Beach Garden Oath" sponsored by "Muscle Quest"—a parody of Team Puzzle Quest and the famed team of Reid Duke, Owen Turtenwald, and William Jensen, [Peach Garden Oath](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath).
 
-![](https://media.wizards.com/2017/events/gppho17/Beach-Garden-Oath-flexing.jpg)  
+![](https://i.ormos.uk/3c/6c/3c6c2006cc03a20dc4037f91f966aebf8b4f5b2d2627a11477d763bc5dc19dea.jpg)\
 *Ray Gordon, Christian Fagan, Tony Desangeles , Nicholas Schoonover, Vlad Paraschiv*
 
 # Howard Lyon Art
@@ -299,7 +299,7 @@ It might be puzzling and cryptic for some, but for a subset of the community at 
 
 Inspired by Jake Parker's "Art Drops," Shari and Howard have begun hiding art in various cities, creating a scavenger hunt, and the finder keeps the art! They've been at it for a few years now, and Howard is quick to credit his wife with the inventive hiding spots and engagement. The items are usually prints or artist proofs, but from time to time they'll hide an original Howard Lyon sketch or two.
 
-![](https://media.wizards.com/2017/events/gppho17/Shari-and-Howard-Lyon.jpg)
+![](https://i.ormos.uk/85/d1/85d14c0203725cfc94be7608b7b07eff63bcc3f7867687724f4f43a46b809efe.jpg)
 
 The crowd is growing and fierce in competition. Shari said she needs to start paying people to hide the art for her, because their fans have caught on to following her as she scouts the next spot.
 
@@ -327,7 +327,7 @@ Negotiating all these activities and format considerations takes tons of thought
 
 *Sean Miller*
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Sean-Miller.jpg)
+![](https://i.ormos.uk/3c/ae/3cae37787b36ed1ae8870446ad7835608cfbf23cf7d1d0794d94fa1460973e9a.jpg)
 
 First up is Sean Miller. A Navy vet from Los Angeles, Miller seriously picked up the game relatively recently—and his pace of improvement sky-rocketed after his friends convinced him to start playing online.
 
@@ -335,7 +335,7 @@ He attributes his first 9-0 partially to his online practice, and partially to h
 
 *Christopher Finley*
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Christopher-Finley.jpg)
+![](https://i.ormos.uk/50/a0/50a0692891b50d86bfb77899e75019fe1476d25834e1346149d67f2ff3d76c7c.jpg)
 
 Like Miller, this is also Portland Oregon's Chris Finley's first 9-0. "I've had 8-1 before, but, yeah ... running a little hot here," he said, smiling.
 
@@ -343,7 +343,7 @@ He's only been playing a couple years, but this performance today is just the be
 
 *Jacob Nagro*
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Jacob-Nagro.jpg)
+![](https://i.ormos.uk/e5/15/e51595ea84914535a98b16d0d1423c209858ab81119fad9de05ceb67e69be31d.jpg)
 
 Jacob Nagro's name is familiar, it's because this Silver Pro has played on three Pro Tours already, and just 9-0'ed at Grand Prix Kyoto this summer. He's gearing up for his fourth Pro Tour appearance next week because New Mexico is his home turf.
 
@@ -351,13 +351,13 @@ Nagro has done exceptionally well in his first three showings, with 8-8 being hi
 
 *Shahar Shenhar*
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Shahar-Shenhar.jpg)
+![](https://i.ormos.uk/9d/22/9d22f8de51aeaf95d48eee0b80a031a0d50aa77c454c17a7501b826b767ed8cb.jpg)
 
 Lastly is a name undoubtedly you all know. Back-to-back World Champion Shahar Shenhar has been laying low in the *Magic* scene for a while, but now he starts roaring back with a vengeance. This time I guess it's for all the people who thought he was winning due to "little kid luck" in the *Enter the Battlefield* documentary featuring him.
 
 Since the Pro Tour in Japan, Shenhar has been traveling around Israel with his family, and has been back in the country for less than a week. What a welcome-home party! But Shahar isn't celebrating yet. It won't be a victory for him unless he converts this into the Top 8 tomorrow.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_D2-Closing.jpg)
+![](https://i.ormos.uk/26/2d/262dd62cf0acc03e6db670656ae116c7f2b2099f5f7ceb8c3885694982ae9641.jpg)
 
 Those were the stories of the first day of competition and fun! They'll be plenty more tomorrow, so tune in to see just what *Ixalan* Draft has in store heading into the Pro Tour in Albuquerque.
 

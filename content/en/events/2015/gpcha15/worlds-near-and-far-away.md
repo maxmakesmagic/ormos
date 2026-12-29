@@ -63,12 +63,12 @@ The clock is ticking, and for many pros it's a sound heard around the world. Wit
 
 That's what brought several members of team MTGMintCard to Charlotte, half the world away from Nam Sung Wook.
 
-![](http://media.wizards.com/2015/events/gpcha15/gpcharlotte15_day1-wook.jpg)  
+![](https://i.ormos.uk/6c/75/6c7587d3e277aa1d05ba5a0b7a4077f8d89e8bf083e615ea2fcb476796ee46d2.jpg)\
 *Nam Sung Wook was a leader in the growing South Korea Magic community, captain of the 2014 World Magic Cup team and Top 8 contender at Pro Tour* Journey into Nyx.
 
 Wing Chun Yam, Hao-Shan Huang, and new teammate Patrick Dickmann were in attendance alongside Nam, who has easy explanations for their long travel. "I need points this month and there's only Grand Prix in America," he said. "I'm at 26 Pro Points so I had to got go America for more because I'd like to be Platinum again. My teammates are looking for it too."
 
-![](http://media.wizards.com/2015/events/gpcha15/gpcharlotte15_day1-hao-shan-huang.jpg)  
+![](https://i.ormos.uk/cc/7f/cc7f8fc344f518d7be2b724ec644be935077f0ca7083760e4fbabb9d3b72b39c.jpg)\
 *Hao-Shan Huang, like his teammates, appeared under the feature match lights of Grand Prix Charlotte to battle.*
 
 Of course, traveling the world over isn't done on a whim. Nam had a straightforward plan to tackle opponent's decks. "Any deck is 50/50 I think," he explained, "but I think my best hate card is [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). I sideboard it in against many decks and it's advantageous in a dangerous matchup. I think Modern has two dangerous things: Boros Burn and [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). So I chose Jund to sideboard in [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)."
@@ -77,7 +77,7 @@ The cadre from across the ocean wasn't the only group chasing the Pro Points the
 
 "It's a little bit of an arms race," Hayne explained. "There's some others in contention \[for the World Championship slot\] too and there's enough Grand Prix for any to catch up. I'm hoping to put some distance between the people behind me. Maynard's Top 4 in Las Vegas put him right up with me."
 
-![](http://media.wizards.com/2015/events/gpcha15/gpcharlotte15_day1-hayne.jpg)  
+![](https://i.ormos.uk/0b/42/0b42898cb95b0fd21b0701bcf6caa11851d53bb70abd65ad398ea62ee262219c.jpg)\
 *Alexander Hayne was the narrow leader in a tight Grand Prix points race for the World Championship.*
 
 While there was relatively little time left to lock in qualifications it was still a full schedule for the Canadian contenders. "I haven't decided if I'm going to Singapore or Buenos Aires – they're the same weekend – but I'm definitely at Providence and Montreal. Dallas too. I know Maynard's also playing all the remaining Grand Prix," Hayne said. "I'm also one Pro Point away from locking up Platinum so I need a Top 8, but a Worlds slot is definitely more important to me than Platinum."

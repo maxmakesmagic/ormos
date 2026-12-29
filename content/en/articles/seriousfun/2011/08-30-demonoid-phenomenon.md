@@ -85,7 +85,7 @@ render_recovery:
 Welcome to *Innistrad*. Today's weather is cloudy, with a chance of death. I mean, have you *seen* some of the locals?
 
   
-![](http://media.wizards.com/images/magic/daily/sf/trwerdtfghjoiuse765t56sy7uhj.jpg)  
+![](https://i.ormos.uk/d1/0b/d10b04e1cbe631954f3004d3788245014733b95e0c9a4baf3794eb961aa6fe6b.jpg)
 
 Yeah. *That* guy there is who we're meeting today. As Doug Beyer explained in [last week's Savor the Flavor](/en/articles/feature/2011/08-24-a-planeswalkers-guide-to-innistrad-introduction), the archangel Avacyn seems to be MIA, leaving Demons (and other agents of darkness) to step up into the spotlight. And this guy isn't going to be subtle about asking you to change allegiance.
 
@@ -109,7 +109,7 @@ Demons are almost always a double-edged sword. Many require sacrificing creature
 
 The keys to maximizing our demonic indulgence are right there. Look a little closer at this conditional trigger:
 
-![](http://media.wizards.com/images/magic/daily/sf/uytsretyfghjkdfgffdfdfdf.jpg)  
+![](https://i.ormos.uk/ae/d4/aed48f5fab3d63ca13f8f0083a5a8a5b7b52a7c39978f119b845c2e49bcdd31f.jpg)
 
 > *   It triggers at the beginning of every end step, working somewhat like an end-of-turn reverse Verdant Force.
 > *   It triggers if any creature died (the whole 'morbid' shtick), not just yours or your opponent's.
@@ -227,7 +227,7 @@ Demons Are in the Details
 
 Last week I ran down [some of the most fun cards in **Magic**](/en/articles/seriousfun/2011/08-23-the-great-eight). While the math that makes millions of Golems appear through [Precursor Golem](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem) and a kicked [Rite of Replication](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) caused some of our heads to melt, I wanted to answer the other questions I had posed around [Doubling Season](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)—each one assuming you had that enchantment parked in play.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf158_season.jpg)  
+![](https://i.ormos.uk/d3/e5/d3e541c25dc5a9512ae4da8e12839f7ebbe64507c83af9f0bee217289a115feb.jpg)
 
 *How can you spend three mana to get a 10/10 that eventually results in 10* more *total power and toughness?*
 

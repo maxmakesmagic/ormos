@@ -76,6 +76,6 @@ It's time to return to the adventures of Koth of the Hammer; Venser, the Sojourn
 
 [](https://web.archive.org/web/20110416014842/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/125a)
 
-[![](http://media.wizards.com/images/magic/daily/features/feature125comic_thumb.jpg)](https://web.archive.org/web/20110416014842/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/125a) 
+[![](https://i.ormos.uk/a2/6c/a26cc67c0f08e786a7d75f2e2106ec5dcbe54fc69ed660fd25d431a27a6e898f.jpg)](https://web.archive.org/web/20110416014842/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/125a)
 
 [](https://web.archive.org/web/20110416014842/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/125a)

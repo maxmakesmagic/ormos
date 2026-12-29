@@ -67,7 +67,7 @@ The fourth and latest release in the ongoing series of hardcover editions featur
 
 *The Art of Magic: The Gathering—Amonkhet* will offer readers insights about the people of Amonkhet, whose lives are a series of trials meant to prepare them for the great God-Pharaoh's return. The glorious hope and desolate despair of Amonkhet awaits readers as the final hours draw near!
 
-![](http://media.wizards.com/2016/images/daily/V3dx6xXBER.png)
+![](https://i.ormos.uk/f1/c8/f1c8eb01b6d30c788892b7f7bf8e592217ea16dc4fa9571c750f5fb13ac025fb.png)
 
 **Title**: *The Art of Magic: The Gathering—Amonkhet*
 

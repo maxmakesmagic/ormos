@@ -72,7 +72,7 @@ This crazy deck that aims to get creatures in the graveyard to pseudo-eternalize
 
 ChannelFireball Fire’s Corey Burkhart talked a little about why the deck works, and why it’s working now.
 
-![](http://media.wizards.com/2017/events/gpden17/h_Corey-Burkhart.jpg)
+![](https://i.ormos.uk/74/e9/74e9896f8d19f321fda09f28387c4a6b16701b7593ad95496fe3c84c10bbe784.jpg)
 
 “One of the biggest \[factors in its success\] is that the deck has a pro-active game plan ... I’m trying to fill my graveyard up, then activate [Gate to the Afterlife](https://web.archive.org/web/20170819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Afterlife). It’s very hard for your opponent to win after that."
 
@@ -102,7 +102,7 @@ The run-of-the-mill versions are Red-Green, and though it’s effective, there a
 
 Here’s the [article](/en/events/2017/gpden17/5-5color-ramp-with-mark-jacobson) about the deck \[with decklist to be added Sunday morning\], and it’s a spicy brew indeed. It shares more in common with the [Gift of Paradise](https://web.archive.org/web/20170819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Paradise) Draft decks in *Amonkhet* and *Hour of Devastation* Limited than it does a regular ol’ Constructed deck.
 
-![](http://media.wizards.com/2017/events/gpden17/Mark-Fan.jpg)
+![](https://i.ormos.uk/9a/a4/9aa41d0b56c9561db60b6a2f5085c27d3516f2799216e5223e411879862c5a77.jpg)
 
 The 1/2 color is the colorless mana required for just a few Eldrazi spells out of the sideboard. It’s an extremely difficult deck to play, but it’s the only deck that splashes double-off-color Aftermath cards and regularly casts them—[Spring // Mind](https://web.archive.org/web/20170819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spring+%2F%2F+Mind) is nothing for this deck.
 
@@ -112,7 +112,7 @@ And it’s not the only spicy Ramp brew....
 
 Massdrop teammate Paul Dean brought his own version of the Ramp deck too. For him it obviates lots of the problems he’s always had with the other builds.
 
-![](http://media.wizards.com/2017/events/gpden17/h_Paul-Dean.jpg)
+![](https://i.ormos.uk/31/f6/31f6aaf1d72e3792a148d2df9dcee9a14e5269258024bbe7f2d4d1e811da1f44.jpg)
 
 His Temur version has counterspells and card draw that blue loves to provide.
 
@@ -126,7 +126,7 @@ Though the Pro Tour *Hour of Devastation* signaled the end of the *Magic* seaso
 
 Here at Grand Prix Denver, plenty of World Championship competitors were in attendance—including one in the commentary booth!
 
-![](http://media.wizards.com/2017/events/gpden17/h_Reid-and-Marshall.jpg)  
+![](https://i.ormos.uk/be/20/be20705ee9a6875424c9dc68c2458c4a42635fecab5635dbe97ca9bc8983666d.jpg)\
 *Third-ranked Reid Duke took the weekend off, in a sense, and joined Marshall Sutcliffe in the booth.*
 
 (4) Sam Pardee, (7) Brad Nelson, (9) Seth Manfield, (10) Owen Turtenwald, (T-15) Sam Black, (T-15) Donald Smith, (18) Steve Rubin, (19) Gerry Thompson, and (24) Eric Froehlich were out and in full force.
@@ -135,7 +135,7 @@ I caught up with a few of them to talk about the upcoming, very difficult tourna
 
 ***(4) Sam Pardee***
 
-![](http://media.wizards.com/2017/events/gpden17/h_WC---Sam-Pardee.jpg)
+![](https://i.ormos.uk/6e/e7/6ee7eaf0b375680e290e431c036d2c918ef7c18f10eac0fe1ce2000374032fb1.jpg)
 
 “I feel good. I do." Pardee said. “I played really well the second half of the season, and things just came together."
 
@@ -147,7 +147,7 @@ I caught up with a few of them to talk about the upcoming, very difficult tourna
 
 ***(19) Gerry Thompson***
 
-![](http://media.wizards.com/2017/events/gpden17/h_WC---Gerry-Thompson.jpg)
+![](https://i.ormos.uk/30/e7/30e7253d45100643961f635e2a70744511f60acbdace25f0ba6a00d58f25621e.jpg)
 
 This small metagame that Pardee talked about was something Thompson was quite familiar with, and felt prepared for—despite this being his first modern-era World Championship appearance.
 
@@ -159,7 +159,7 @@ He took a moment, then summed it all up saying, “It’s gonna be a tough tourn
 
 ***(7) Brad Nelson***
 
-![](http://media.wizards.com/2017/events/gpden17/h_WC---Brad-Nelson.jpg)
+![](https://i.ormos.uk/54/d2/54d29faed757ead466cda87789726c477fc79b8cfd1696539f5c37d56516852d.jpg)
 
 For Nelson, he was seemingly more excited for the Team Championship Finals, where his team—Genesis—will be competing against Musashi to decide the first ever Team World Champion!
 
@@ -171,7 +171,7 @@ And not just the finals itself, Nelson was excited at how his team performed ove
 
 ***(15) Sam Black***
 
-![](http://media.wizards.com/2017/events/gpden17/h_WC---Sam-Black.jpg)
+![](https://i.ormos.uk/13/61/136170242d93c9f9306a8e3ae779cf5f5b952889e01e73fed45545efe2094376.jpg)
 
 When I asked Madisonian Sam Black, he said one of the most Sam Black things I’ve heard in a while. He looked back at me, thought for a moment, and said, “I have no feelings about it."
 
@@ -183,7 +183,7 @@ This time around, despite almost 1,200 players, there were only four undefeated 
 
 ***Charles League***
 
-![](http://media.wizards.com/2017/events/gpden17/h_gpden17_Charles-League.jpg)
+![](https://i.ormos.uk/44/23/44231bf4285ded7210711df81843bddd5b3d8e187a8fd9ded18725e31e71d5f0.jpg)
 
 Charles League hails from Richmond, Virginia. He’s currently a Bronze-level pro and was Silver last season. He Top 8’ed Grand Prix D.C., beating another 9-0 player Brian Braun-Duin during a win and in.
 
@@ -205,7 +205,7 @@ League said he was tons more ways he manipulates his luck like that. He also co-
 
 ***Collin Rountree***
 
-![](http://media.wizards.com/2017/events/gpden17/h_gpden17_Collin-Rountree.jpg)
+![](https://i.ormos.uk/f2/9b/f29b5347532f0ed53b64750f8d7fff601c8950379adf8d274b2a26025fadcf7d.jpg)
 
 Collin Rountree hails from Houston, Texas and just turned 21 last week. His gaggle of Houstonian friends who all made the trip were excited about that. The whole time I talked to him and his friends, it felt like there was some secret about him they weren’t telling me. It was a bit intriguing.
 
@@ -219,7 +219,7 @@ This time, he’s out for glory, even if it means crushing his Houston buddy, Jo
 
 ***Jonathan “JP” Coleman***
 
-**![](http://media.wizards.com/2017/events/gpden17/h_gpden17_Jonathan-Coleman-1b.jpg) ![](http://media.wizards.com/2017/events/gpden17/h_gpden17_Jonathan-Coleman-2b.jpg)**
+**![](https://i.ormos.uk/8b/9d/8b9db7813814d4d91431612b9d71d66a6fec1d839c4cda040a030276d69b84b6.jpg) ![](https://i.ormos.uk/24/04/2404910e4903131505a4a033a918dec3bbb7fab92c08d65757e88c7e4eee01c3.jpg)**
 
 JP Coleman’s also from Houston and his winding way here was much different than Rountree’s. Coleman is a self-described “retired” player. He only plays now when his friend Tom Guan gives him a deck and drags him across the country.
 
@@ -231,7 +231,7 @@ Now, for Coleman, that great time has turned into not only his first Day 2, but 
 
 ***Brian Braun-Duin***
 
-![](http://media.wizards.com/2017/events/gpden17/h_gpden17_Brian-Braun-Duin.jpg)
+![](https://i.ormos.uk/19/fd/19fd659fb5dcfb128cb0568a66fb8ca9a4b5d7585c5633b7b1b98c52423a17ef.jpg)
 
 Last but not least was the Roanokan, current World Champion, Brian Braun-Duin. BBD didn’t have the best year, but it looks like he’s trying to kick off the new *Magic* season right. 9-0 is a pretty sweet place to be.
 

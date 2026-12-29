@@ -69,7 +69,7 @@ render_recovery:
 ---
 Welcome to Modern Week here at Perilous Research, DailyMTG.com's exclusive *Magic Online* column! Modern has been rapidly evolving since the release of *Dragons of Tarkir*. Powerful new tools like [Kolaghan's Command](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command) are finding their way into a lot of existing strategies while entirely new engines, like [Collected Company](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), are spawning entirely new archetypes inspired by some great strategies from the past. All the moving and shaking has opened the floodgates and we're seeing a more versatile Modern metagame than we have in years. Today, we'll be taking a look at the latest Modern developments from the *Magic Online* Championship and *Magic Online* Daily Events alike.
 
-![](http://media.wizards.com/2015/images/daily/cardart_slim_CollectedCompany.jpg)
+![](https://i.ormos.uk/28/74/2874ebccf97c8fafcf7ab4e51dd84b1cd8bb83a39dad01fec78d0236a5640bb2.jpg)
 
 [Collected Company](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) | Art by [Franz Vohwinkel](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Franz%20Vohwinkel%22%5d)
 

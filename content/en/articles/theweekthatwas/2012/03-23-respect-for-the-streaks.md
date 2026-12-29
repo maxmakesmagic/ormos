@@ -118,7 +118,7 @@ render_recovery:
 
 How do you measure your Grand Prix success? Talk to a hundred different players and you might very well get a hundred different answers. Players want to just play well. They want to learn something. They want to play against their idols they see play on the Pro Tour. Some want to just make Day Two. Others just want to get into the Top 4 and qualify for the Pro Tour. Few players, if any, can envision emerging from a scrum of more than a thousand other **Magic** players without taking a single loss over eighteen rounds of play.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw187_pd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Parker and Reid Duke</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/45/b3/45b367ebdcfdc5a4ce694b990f8a4325352c0f50ea66f4d9de865c327de80e44.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Parker and Reid Duke</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -126,7 +126,7 @@ Yet in the past few weeks, two players have managed to do just that. Armed with 
 
 Parker, who will be playing in his fourth Pro Tour when he arrives in Barcelona, had been working on his Zombie deck for some time both on **Magic Online** and on his local tournament scene. After taking only one loss with the deck at Game Day, it was one of two decks that he was considering for the GP. In the end, it was the length of the tournament that tilted the scales in favor of the undead.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw187_park.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Parker, GP Lille 2012 Champion</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8b/e6/8be6daf1ffaa5fe4fadee597b9f3c26a7e478b3d451b46789a1d74b6d624415c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Parker, GP Lille 2012 Champion</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -204,7 +204,7 @@ Parker, who will be playing in his fourth Pro Tour when he arrives in Barcelona,
 
 In a wrap up about [The Top 5 Cards of Grand Prix Lille](/en/events/2012/gplil12/parker-perfect#5cards), Pro Tour Hall of Famer Frank Karsten likened the Zombie deck's ability to finish an opponent to the classic Red Deck Wins. Parker explained the deck's synergies—and how players might have underestimated his deck's reach throughout the weekend:
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw187_ger.jpg) 
+![](https://i.ormos.uk/26/71/2671a3f97f2ef70e8dc28711d6ba11053ae10aeaaa118a97ab2ca7eb6700d5a8.jpg)
 
 Geralf's Messenger | Art by [Kev Walker](https://web.archive.org/web/20120323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Kev+Walker%22])
 
@@ -226,7 +226,7 @@ With two rounds that consisted of nothing more than signing two match result sli
 
 "I had plenty of time to think about the Top 8," said Parker, who was mostly focused on getting past that first round of the elimination bracket and earning a qualification for Barcelona. "I pretty much walked around the venue repeatedly and tried not to think about my luck running out in the quarterfinal. Eventually I concluded that I had beat my quarterfinal opponent 2–0 already in Round 14 of the Swiss, so whatever pressure I was feeling, it must have been exponentially magnified for him, which eased things for me slightly.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw187_grave.jpg) 
+![](https://i.ormos.uk/26/a2/26a24d6df4491921b5295a1838e1479141cc8ea48cdefb011d24009563b2ed83.jpg)
 
 Gravecrawler | Art by [Steven Belledin](https://web.archive.org/web/20120323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Steven+Belledin%22])
 
@@ -236,7 +236,7 @@ Parker, who is looking forward to a week of playtesting in Barcelona, had a sugg
 
 Reid Duke has been a PT regular for the last two seasons and had different goals than Richard Parker coming into his GP weekend in Nashville. Since winning the **Magic Online** Championship during Worlds in San Francisco, expectations for the **Magic Online** standout have been high in offline **Magic** events, and he was looking for a strong finish.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw187_duke.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Reid Duke, GP Nashville 2012 Champion</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ad/06/ad06960eba699f45507aeb1b183e09d0a065aec82412c60afc1d0dad39d92b4f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Reid Duke, GP Nashville 2012 Champion</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -248,7 +248,7 @@ Duke had cashed multiple events throughout the first part of 2012 but grudgingly
 
 Part of that determination came in the form of getting out of the habit of being able to see what cards he had previously selected during drafts. When you draft in the Top 8 of a PTQ, Grand Prix, or Pro Tour, you cannot look at your cards in between picks. You place the cards face down in front of you and have a review period in between each pack. On **Magic Online**, you see your cards on display the whole time, and in an interview with Rich Hagon, Duke explained this was a handicap when it came to playing live.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw187_slay.jpg) 
+![](https://i.ormos.uk/9c/49/9c49e3e962580b856f5857cea98a1e04767bc2599bf767be7201a474e9f62cb1.jpg)
 
 Slayer of the Wicked | Art by [Anthony Palumbo](https://web.archive.org/web/20120323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Anthony+Palumbo%22])
 
@@ -264,7 +264,7 @@ Things did go his way, though, and he headed into Day Two without a loss. There,
 
 "One of the reasons it was so great was that I had a ton of card selection," said Duke. "I got to see a lot of my deck, and therefore had a lot of options every game, and I was rarely mana flooded or screwed. Having consistency like that is a great way to go undefeated, because as long as you can survive the early turns, you know you'll always be in the game."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw187_burn.jpg) 
+![](https://i.ormos.uk/14/79/14793acf6c907af91089dd00e1d0fa17364c50e26d7a557ccab651a00fe55209.jpg)
 
 Burning Vengeance | Art by [Raymond Swanland](https://web.archive.org/web/20120323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Raymond+Swanland%22])
 

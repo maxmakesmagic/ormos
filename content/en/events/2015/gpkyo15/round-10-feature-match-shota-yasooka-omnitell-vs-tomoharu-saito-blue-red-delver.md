@@ -59,7 +59,7 @@ A juggernaut of the Japanese Magic community, Tomoharu Saito, came into Sunday w
 
 Between the two players there are 38 Grand Prix Top 8s, 7 Pro Tour Top 8s, and 2 Player of the Year titles. At the end of this match, however, only one of them will remain undefeated.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r10_saitoVSyasooka.jpg)
+![](https://i.ormos.uk/11/84/118421bc35bff769a18da359d1aa48b3e2ce8526d7c3f20246752a75206385f1.jpg)
 
 # The Games
 
@@ -71,7 +71,7 @@ Yasooka had the combo in his hand, but thanks to [Gitaxian Probe](https://web.ar
 
 This put Saito in an awkward position. If Saito cast his [Force of Will](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) he would win if Yasooka didn't have a second counterspell. If Yasooka did have a second counterspell, however, he would have a free turn to combo off. Saito thought about it and decided to let his burn spell get countered; he figured that his [Monastery Swiftspear](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) could deal lethal damage over the next two turns.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r10_saito.jpg)  
+![](https://i.ormos.uk/dd/a3/dda313fe02e27670e1f212f143a3af37ff9c38246c9a5b92688052d73fd9d261.jpg)\
 *Tomoharu Saito* 
 
 This strategy paid off: when Yasooka attempted to cast [Show and Tell](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) the following turn, Saito used his [Force of Will](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). Without access to another copy of [Show and Tell](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell), [Monastery Swiftspear](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) attacked for the final two points of damage.
@@ -86,7 +86,7 @@ Saito then stocked his hand with a [Dig Through Time](https://web.archive.org/we
 
 Yasooka went for it again on the following turn, casting [Show and Tell](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) with two mana up. [Force of Will](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) from Saito got countered by Yasooka's [Flusterstorm](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flusterstorm), but Saito simply used his [Spell Pierce](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) to counter Show and Tell.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r10_yasooka.jpg)  
+![](https://i.ormos.uk/d9/a7/d9a76115e627688e0ffa7c9422976d5bbc01cd243ce25c3beb3d522501b17fd0.jpg)\
 *Shota Yasooka* 
 
 By this time, Saito had amassed an army of elementals. Without access to a third [Show and Tell](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell), Saito quickly found his way to a victory over his teammate and remained undefeated at Grand Prix Kyoto.

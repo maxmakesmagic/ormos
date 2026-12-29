@@ -77,7 +77,7 @@ render_recovery:
 ---
 There are dozens upon dozens of creature types in *Magic*, but there are a few that stand above the rest.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/asjfhzjohp_cardart_0.jpg)
+![](https://i.ormos.uk/d3/1e/d31e5ce18ae6b942d404593a20e2fe9a286d23fa69c316d7fa717749f6f1c824.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl+Kopinski%22%5D)
 
@@ -111,7 +111,7 @@ But there's one key difference that isn't apparent in the mix of abilities betwe
 
 Avacyn, Guardian Angel doesn't create the frightening oppression of giving your cadre of permanents indestructible. It also doesn't set up a *de facto* lock against targeting your permanents with spells and effects when you have enough mana hanging around. Her abilities somewhat intersect with these abilities, and they aren't immediately apparent in their power.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/lethjjheko_cut.jpg)
+![](https://i.ormos.uk/07/ce/07cee1b4eed4d265009d2e012452d02a2d5dba1cc09de87113fb3efe9eeb00bd.jpg)
 
 Looking closer, you can see a crucial change in wording: It's missing "you control" as a rider on the abilities. Avacyn, Guardian Angel can obviously win combat and protect you against effects like [Bonfire of the Damned](https://web.archive.org/web/20140626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned). But it can also protect *others and their creatures* against the same things.
 
@@ -125,7 +125,7 @@ Avacyn, Guardian Angel is a strong "basic" Commander that wears powerful Equipme
 
 I'm looking forward to making it happen at [Gen Con this year](http://www.gencon.com/).
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/asjfhzjohp_cardart_1.jpg)
+![](https://i.ormos.uk/d2/f7/d2f7e5a24875efad0d0a406ea8f8878daaf6c70c89558ed4d465ddbddff40520.jpg)
 
 Avacyn, Guardian Angel | Art by [Winona Nelson](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Winona%20Nelson%22%5D)
 

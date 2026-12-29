@@ -58,7 +58,7 @@ Though the *Magic* World Championship is just a few short days away, five Worlds
 
 Proving once again that they aren't just pretty faces, Pro Tour Hall of Famer Damo da Rosa finished 15th, former Player of the Year Mike Sigrist 18th, and Seth “Unstoppable” Manfield 22nd. They were right in it until the end.
 
-![](http://media.wizards.com/2016/events/gpind16/m_gpindianapolis16_%2814%29-Paulo-Vitor-Damo-da-Rosa.jpg)
+![](https://i.ormos.uk/99/5b/995bcb60bad0884a4f87df9fdd9ebb6a98a0f81bef4c441eaf293a89438d0893.jpg)
 
 Though they missed the Top 8, oh well, I guess they'll have to go play for some bigger stakes in a few days!
 
@@ -66,7 +66,7 @@ Though they missed the Top 8, oh well, I guess they'll have to go play for some 
 
 ### **4\. Valakuts Abound!**
 
-**![](http://media.wizards.com/2016/events/gpind16/m_Through-the-Breach.jpg)**
+**![](https://i.ormos.uk/a9/43/a94372439cb0e38234127121aa0ef63337c722f2bb4db88cb58d13fceed005ee.jpg)**
 
 Of the many playable archetypes in Modern, one that never seems to get respect these days is Red-Green Valakut. There's no good reason for that—the deck is “the nutter butters,” to put it in popular *Magic*-player vernacular. Who doesn't want to cheat out [Primeval Titan](https://web.archive.org/web/20160829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) and lob molten lava at people via [Valakut, the Molten Pinnacle](https://web.archive.org/web/20160829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle)?
 
@@ -84,7 +84,7 @@ But between the two of them, Mr. Prime Time, the 6/6 that could, is making his p
 
 ### **3\. Scott Lipp Runs Back His Top 8 and Apes an Amazing Play Once There**
 
-**![](http://media.wizards.com/2016/events/gpind16/m_Lipp.jpg)**
+**![](https://i.ormos.uk/04/6b/046b7ea704d31d01687b21ad2b315f2998b56dc370fa2e3fb4b2d05c53afe0dd.jpg)**
 
 Speaking of Scott “Spanky” Lipp, the Team East West Bowl member has had a busy month. Thanks to this and Sydney, he's doubled his lifetime Grand Prix Top 8s.
 
@@ -104,7 +104,7 @@ Spanky's star has been on the rise for a while now, and with plays and finishes 
 
 Yo. Check out this pie chart.
 
-![](http://media.wizards.com/2016/events/gpind16/GP-Indy-Top-100.jpg)
+![](https://i.ormos.uk/c2/64/c264e835ba65a53726f9bdafc15b9510729dfc4156ae90d71657bf553efdc04f.jpg)
 
 That percentage, 43% “Other,” is pretty amazing. Here's the entire [Day 1 Top 100 Metagame Breakdown](/en/events/2016/gpind16/day-1-top-100-metagame-breakdown). If that percentage of “Other” were on a food label, you wouldn't eat that food, but if that's in your Modern format, we'll gobble it all up.
 
@@ -124,7 +124,7 @@ Modern's sweet.
 
 ### **1\. Brandon Burton Takes It Down**
 
-**![](http://media.wizards.com/2016/events/gpind16/m_Burton.jpg)**
+**![](https://i.ormos.uk/1e/d7/1ed77007f33d13200b6e7a0f107faa951730c2ce834a4d5b7c0a86a8abf051f7.jpg)**
 
 Most North American grinders on the Grand Prix circuit have known about Brandon Burton for a while. He's an incredibly skilled player, and with his mother assisting his plays, they're a duo for the ages.
 
@@ -142,4 +142,4 @@ Burton always knew he had it in him, he just had to prove it to everyone else.
 
 Consider it proven, Brandon. The world is still listening.
 
-![](http://media.wizards.com/2016/events/gpind16/m_gpindianapolis16_Brandon-Trophy-1.jpg)
+![](https://i.ormos.uk/92/be/92be43d14c5ac963d2cd49f498b6094a105ac1fab719c0b1bcdba4bb4b921b6d.jpg)

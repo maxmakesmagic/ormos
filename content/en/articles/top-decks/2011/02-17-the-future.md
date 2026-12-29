@@ -228,7 +228,7 @@ render_recovery:
 ---
 Last week I had reason to revisit probably my favorite article from my second or third run at The Dojo (Sci-Fi Channel version, Chris Senhouse's), which was entitled "The Rogue Theory." It opened with this imaginary vignette:
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/td/td130_bob.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bob Maher, Jr.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0e/4f/0e4f89f060a1759ceedf10c53c62f04fcff16a73e9ebf38151275ecf8e9e1e62.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bob Maher, Jr.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 > *"Picture This:*  
 >  *'You are sitting across the table from a pair of 3/1 high flyers, controlled by Bob Maher, Jr., reigning Pro Tour Player of the Year, winner of last year's PT Chicago, incredibly nice guy, incredibly unstoppable. There is no one you would like to play less, except maybe Finke l ... or that Finkel-slaying, Teva-wearing, Rith-Awakening, Underground mizer, Kibler. Nice-guy-Bob is calm and cool and holding three cards.* 
@@ -262,7 +262,7 @@ I wonder if we won't be talking about Paris 2011 in a similar way ten years from
 
 No, there is no Budde (busy making Top 8 of the Grand Prix, actually), nor Finkel in the Paris Top 8, but it seemed like a flag had been planted and something had changed in the world over the course of the first **Magic** weekend. If Paul Rietzl—who missed Top 8 of the concurrent Grand Prix *by one Swiss point* (the result of having to play one of his Pro Tour Top 8 matches)—had won maybe two more total games of **Magic** in Paris, he would probably be a lock for the Hall of Fame this year. Can you imagine how mighty?
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/td/td130_paul.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Rietzl</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/78/11/78116e05be57c624c3ed7fe2de89f07de514b929605090e552c13c4bd961bed0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Rietzl</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -270,7 +270,7 @@ The last time Paul did this well we got the best tournament report in ten years;
 
 Ben Stark has long been regarded one of the game's elite players; I think the win in Paris—while it certainly doesn't lock him into the Hall of Fame—it certainly does get the [ChannelFireball](http://channelfireball.com/) contributor into the conversation.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/td/td130_ben.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Stark</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/41/90/4190cc7226490dea881feda8c8ec6440bee2846617f90cade1a90f904a3abbfa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Stark</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -355,13 +355,13 @@ This deck is the opening salvo for what we can only assume to be about two years
 
 The deck revolves around mana acceleration and powerful planeswalkers. There are four copies of Everflowing Chalice, three copies of Sphere of the Suns, and a pair of Mox Opals. The Tezzeret deck works very hard to untap with one of the four-mana planeswalkers on the battlefield on turn three, at which point *it's on*.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl128_tezupclose.jpg) 
+![](https://i.ormos.uk/5e/0c/5e0c9aa61c3f050c64fcc66d64ad10068b7d501958f88c17fde76bff64d641f0.jpg)
 
   
 
 Tezzeret can Impulse through the deck, generating card advantage while making spells like Galvanic Blast better. It locks down groups of creatures with Pyroclasm and Slagstorm, and forces the opponent to commit to the board with Tumble Magnet. 
 
-![](http://media.wizards.com/images/magic/daily/td/td130_3cards1.jpg) 
+![](https://i.ormos.uk/fe/ae/feae2a5ee62bd025dca2e3fcaff0a76758d76f6053c7d717e86ef5d51918297a.jpg)
 
   
 
@@ -453,7 +453,7 @@ There are three huge cards that the Forgemaster finds:
 > *   Myr Battlesphere
 > *   Mindslaver
 
-![](http://media.wizards.com/images/magic/daily/td/td130_3cards2.jpg) 
+![](https://i.ormos.uk/fb/37/fb3770357d5b15c5c72c5f3b621568e848a134bb50245dc24f02ba4bcef5bf68.jpg)
 
   
 
@@ -538,7 +538,7 @@ Despite our detour to Tezzeret-land (and some deck lists and features with some 
 
 Nakada's version of CawBlade—we certainly can't call it Caw-Go for reasons that will become immediately obvious—was the sole deck to post 28 points in the Swiss, leading all Constructed players prior to the Top 8.
 
-![](http://media.wizards.com/images/magic/daily/td/td130_cawGo.jpg) 
+![](https://i.ormos.uk/e9/81/e98144e4329c343e23347280f06e1acf0df066ccd16e584596cca113cd164935.jpg)
 
   
 
@@ -560,7 +560,7 @@ So if he didn't have countermagic, what *did* he have?
 
 Nakada played a veritable Planeswalker family. He had Jace and Gideon like everybody else, but involved Elspeth Tirel in the main deck ... and Venser, the Sojourner, too! He played Tumble Magnets and Spreading Seas and Sun Titan to win the game. 
 
-![](http://media.wizards.com/images/magic/daily/td/td130_4cards1.jpg) 
+![](https://i.ormos.uk/3a/31/3a31560f8923c6aab1f270ee8165faea3dab21d37ef872bd073b55bafc8b6c71.jpg)
 
   
 
@@ -707,7 +707,7 @@ Oh yeah, and their deck both locked Player of the Year and won the motherloving 
 
 CawBlade is an update and an upgrade to Caw-Go, the Squadron Hawk-splashing White-Blue Control variant played by Brian Kibler and Brad Nelson at the World Championships. The deck finds remarkable improvement via the inclusion of Stoneforge Mystic, or more precisely Sword of Feast and Famine from *Mirrodin Besieged*.
 
-![](http://media.wizards.com/images/magic/daily/td/td130_sword1.jpg) 
+![](https://i.ormos.uk/d0/ce/d0ce6b7efdde999f003123d996279e3827cfd5382d5860371c5b9694de5681af.jpg)
 
   
 
@@ -735,7 +735,7 @@ In this deck, Squadron Hawk serves three core purposes. The first one is as an e
 
 In this second function, you play a Squadron Hawk, get more Squadron Hawks, and then put some back into your deck with Jace, the Mind Sculptor. Then you can play a Squadron Hawk, draw back the Squadron Hawks you put back, and get a free shuffle with your deck. 
 
-![](http://media.wizards.com/images/magic/daily/td/td130_jaceHawk.jpg) 
+![](https://i.ormos.uk/38/ac/38acea4a3d166f30cfe6e2736a2840522033cb985f9405e346459e70c47b5b53.jpg)
 
   
 
@@ -897,7 +897,7 @@ What might seem odd for a deck that is almost wholly focused on aggression is th
 
 However, not only does Paul have a fairly expensive high end with Hero of Oxid Ridge and Koth of the Hammer, he has a ton of landfall triggers from Steppe Lynx to Plated Geopede to Adventuring Gear ... So the extra lands give the deck function as much as they do mana.
 
-![](http://media.wizards.com/images/magic/daily/td/td130_pile.jpg) 
+![](https://i.ormos.uk/2f/f4/2ff4b92b069d2ada98894bcdd938a1a4f88f1c5fb6e1effc42658533de6ba16a.jpg)
 
   
 
@@ -1051,7 +1051,7 @@ Any Quest for the Holy Relic deck can just play super-aggressive.
 
 First turn Razorverge Thicket, Quest for the Holy Relic, Memnite, Ornithopter.
 
-![](http://media.wizards.com/images/magic/daily/td/td130_4cards2.jpg) 
+![](https://i.ormos.uk/31/cd/31cdb7c486c9c9cce370fca7b2da1e3e53b46f86982ad1d033218f664924ea01.jpg)
 
   
 

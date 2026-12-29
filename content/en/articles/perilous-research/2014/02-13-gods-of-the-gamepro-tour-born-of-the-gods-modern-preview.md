@@ -99,7 +99,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20140213000000/https://accounts.onlinegaming.wizards.com/) column. Pro Tour *Born of the Gods* is just nine days away. We'll all be tuning in to [the live coverage here](https://web.archive.org/web/20140213000000/https://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14#viewer), but we can get a lot more out of our viewing experience if we have a strong understanding of the format. [Last week](/en/articles/perilous-research/2014/02-06-modern-love), we discussed the changes to the Modern banned list and their implications. Today, we'll be taking a look at the Modern format in its final iteration before the new Pro Tour format. 
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/pr_wk06_286_cardart_cruelultimatum_c13.jpg)
+![](https://i.ormos.uk/61/14/61142c55a59b9137ac094b499d0fd174b87722519f84ac0d9614eeb475750438.jpg)
 
 [Cruel Ultimatum](https://web.archive.org/web/20140213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) | Art by [Todd Lockwood](https://web.archive.org/web/20140213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Todd%20Lockwood%22%5D)
 
@@ -615,12 +615,12 @@ We're inching closer to Pro Tour *Born of the Gods* with each passing day. We sh
 
 Knowledge is Power!
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_MTGOPre_Details_Static.png)](https://web.archive.org/web/20140213000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)
+[![](https://i.ormos.uk/e2/27/e2278b96846b78a5f6f31cd81513c7427852f86af249285626dd07cc6a327eab.png)](https://web.archive.org/web/20140213000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  

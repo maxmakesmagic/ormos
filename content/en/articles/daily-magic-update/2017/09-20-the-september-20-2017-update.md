@@ -111,7 +111,7 @@ Starting later today, you can submit decklists made exclusively with cards from 
 
 Remember that poster we said you could win by participating in events at [your local store](https://web.archive.org/web/20170920000000/http://locator.wizards.com/) during [Dino-Sized Weekend](/en/articles/feature/2017/09-18-announcing-dino-sized-weekend-and-ixalan-mid-season-league)? Remember how we said the brand-new artwork would be revealed soon? Well, the time is now! Movie-poster artist [Kyle Lambert](http://www.kylelambert.com/) created this gorgeous piece, and we couldn't be happier with how it turned out.
 
-![](https://media.wizards.com/2017/images/daily/xDiVbALlf0.jpg)
+![](https://i.ormos.uk/d5/53/d55358d7f674a15cb207244d519fbb0ed477eded67a8fee2e10e5d0332a00397.jpg)
 
 If you want one of these sweet posters with which to pretty-up your own walls, be sure to head to a store near you to celebrate the great new Dinosaurs (and Pirates, and Merfolk, and Vampires) in *Ixalan* at Dino-Sized Weekend, October 28–29!
 

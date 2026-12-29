@@ -126,12 +126,12 @@ The following showcase card styles can be earned in this event. Each is equally 
 *   Liara of the Flaming Fist
 *   Minthara of the Absolute
 
-![Baba Lysaga, Night Witch](https://media.wizards.com/2022/images/daily/m2yfm8q2pvb.png)![Cloak of the Bat](https://media.wizards.com/2022/images/daily/eu46a389ert.png)![Goggles of Night](https://media.wizards.com/2022/images/daily/8t5vgatzk2g.png)
+![Baba Lysaga, Night Witch](https://i.ormos.uk/f3/89/f389a7368c133b4a0b87d637388d0ed519e4c15261fd90583995b346e9aad315.png)![Cloak of the Bat](https://i.ormos.uk/4c/1b/4c1b1a844eac3eb1ad77fb4579bc4cb932c819a4c96cbf75667cd19a580c3a0f.png)![Goggles of Night](https://i.ormos.uk/50/35/503544770af3c766d3be45ec206b0294986811bb2b26d53cae1c1cbdde7fb3cd.png)
 
-![Gorion, Wise Mentor](https://media.wizards.com/2022/images/daily/2q6agxmqt34.png)![Jan Jansen, Chaos Crafter](https://media.wizards.com/2022/images/daily/gydyevpbt5p.png)![Kagha, Shadow Archdruid](https://media.wizards.com/2022/images/daily/pn5wx49jspm.png)
+![Gorion, Wise Mentor](https://i.ormos.uk/c3/95/c395b281d5d116e4551e9d123075c4b09084abd8cff16e11609141d4014f638e.png)![Jan Jansen, Chaos Crafter](https://i.ormos.uk/ef/1d/ef1dfad70e0f0cd628091542ea069258a6c0586d7a1d15f72636581b6cf4462d.png)![Kagha, Shadow Archdruid](https://i.ormos.uk/3a/59/3a59556c65cd66a60fa48398a8f2ae489594ae45bc09ddec7820af846916be5e.png)
 
-![Neera, Wild Mage](https://media.wizards.com/2022/images/daily/vw7jhv88jjh.png)![Oji, The Exquisite Blade](https://media.wizards.com/2022/images/daily/cf6u273uqdc.png)![Raggadragga, Goreguts Boss](https://media.wizards.com/2022/images/daily/u2we63j4uz8.png)
+![Neera, Wild Mage](https://i.ormos.uk/71/e6/71e685641c45068eeacf8bf164727c1318c6bd8f7846d8708636291965f9ae13.png)![Oji, The Exquisite Blade](https://i.ormos.uk/fe/0d/fe0d5e8b08c56515d660dc5732d5949ed0eb4fbb32a7471b2bb2f404e8f7fe7c.png)![Raggadragga, Goreguts Boss](https://i.ormos.uk/97/55/975539460649ecad2c0d981d4567af061cc7b9ee3e3dc8bff4afcfa094dfff4a.png)
 
-![Raphael, Fiendish Savior](https://media.wizards.com/2022/images/daily/3f5jtevgpep.png)![Mazzy, Truesword Paladin](https://media.wizards.com/2022/images/daily/deyewz9nkhc.png)![Ulder Ravengard, Marshal](https://media.wizards.com/2022/images/daily/sh483expcmm.png)
+![Raphael, Fiendish Savior](https://i.ormos.uk/9f/e3/9fe31632b8782d8bd81a087c0cafd42f16e8ff4f1c95d6bd66ee25896c613b69.png)![Mazzy, Truesword Paladin](https://i.ormos.uk/a0/61/a06122749a5c71d7cf19cc4fa0fa12622baa81c5376af8c92ae9db849e2bda21.png)![Ulder Ravengard, Marshal](https://i.ormos.uk/fc/8e/fc8e41068a9596a6e7e090cef22ffa4c80119ed1aa4811477377b72c1eab8347.png)
 
-![Jon Irenicus, the Exile](https://media.wizards.com/2022/images/daily/3wrz5zx6k72.png)![Liara of the Flaming Fist](https://media.wizards.com/2022/images/daily/p8euq3s7rqd.png)![Minthara of the Absolute](https://media.wizards.com/2022/images/daily/zj3656sjphz.png)
+![Jon Irenicus, the Exile](https://i.ormos.uk/14/51/1451dd62f6a6c8631a72848f8f108517772048aa7015d2c2efa5a52abc08b8bc.png)![Liara of the Flaming Fist](https://i.ormos.uk/28/48/2848af4bf6e6f3e0b926c807adaa1289a0ffe99e3ccfce21844d02be0e4a1e3e.png)![Minthara of the Absolute](https://i.ormos.uk/bd/8f/bd8fa730b99008da293e8140ef7dce5c7ef1fa019c3fcfab52bb7cb85059bf1d.png)

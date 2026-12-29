@@ -205,7 +205,7 @@ render_recovery:
 ---
 This past weekend showed us the first glimpses of *Gatecrash* in Standard play. And *Gatecrash* has not disappointed thus far! Many notable decks at the most recent StarCityGames Standard Open in Atlanta, GA, featured new cards, both strategically and "just" as mana-base components. Yes—and this probably has nothing to do with beloved Boros Week—there were some Sacred Foundries (and company) kicking butt and burning down opposing defenses. For those who love a 5/5 for five mana, Obzedat, Ghost Council made its first—presumably of very many—Top 8s. But in Atlanta and abroad, the biggest impact, at least thus far, seems to be from Stomping Ground... Stomping Ground in a variety of not just creature decks, but combo ones too! 
 
-![](http://media.wizards.com/images/magic/daily/td/td233_stomping_ground.jpg) 
+![](https://i.ormos.uk/c5/02/c502af9f4992403c5ac881efd49992b573dba724e74f01623f9ed9c649a389d4.jpg)
 
 Stomping Ground | Art by [David Palumbo](https://web.archive.org/web/20130207000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22david%20palumbo%22])
 
@@ -275,7 +275,7 @@ Let's check out some of the new cards in new builds:
 
 ### New Cards:
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newboroscards.jpg) 
+![](https://i.ormos.uk/58/13/5813c9af382b02f457e3e0e2f71a7fd54bc2ffdec2f4879f5ad15a4746903e1f.jpg)
 
  *Boros Charm, Boros Reckoner, Sacred Foundry, Skullcrack* 
 
@@ -391,7 +391,7 @@ With its new *Gatecrash* tools, Boros might be the deck that most redefines the 
 
 ### New Cards:
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newespercards.jpg) 
+![](https://i.ormos.uk/0c/db/0cdb2bcf26838df0f06f478af2195c9e92acdf72cfcab7142e7b8662c191e7b1.jpg)
 
  *Blind Obedience; Devour Flesh; Obzedat, Ghost Council; Godless Shrine* 
 
@@ -492,7 +492,7 @@ Devour Flesh isn't *quite* Diabolic Edict... but it's the Diabolic Edict we have
 
 ### New Cards:
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newcombocard.jpg) 
+![](https://i.ormos.uk/b6/94/b694f25f1c7290a91bebcd3f495c3b814f1face0dac475cc69c78afd833acf5d.jpg)
 
  *Cartel Aristocrat, CARTEL ARISTOCRAT, CARTEL ARISTOCRAT!; (and Godless Shrine); Stomping Ground, of course!* 
 
@@ -602,7 +602,7 @@ Note Appetite for Brains in the sideboard. This deck can go truly infinite given
 
 ### New Cards:
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newnayahumans.jpg) 
+![](https://i.ormos.uk/67/aa/67aa69b6648c2dbf1b0c381b80597ae133de41515036ceb2766e15ca2ba5cd57.jpg)
 
  *Boros Charm, Frontline Medic, Sacred Foundry, Stomping Ground* 
 
@@ -644,7 +644,7 @@ And, of course, "deal 4 to you" is a solid ability at two mana... Patrick Sulliv
 
 Tomoharu Saito... Pro Tour Champion, Grand Prix Champion, Player of the Year, and one of the [Top 10 deck designers of all time](http://www.starcitygames.com/magic/misc/22469-innovations-the-10-best-deck%20builders-of-all-time-kibler-and-saito.html) takes us full circle this week. We started opening up the gates of *Gatecrash* with a Boros beatdown deck in part as a nod to Boros Week... Saito (in a completely different tournament, of course) Tweeted a different take on red-based beatdown, one that showcases the sweet science of Stomping Ground: 
 
-> ![](http://media.wizards.com/images/magic/daily/td/td233_twitpic.jpg)  
+> ![](https://i.ormos.uk/ca/cc/cacca1a81b928e5b2ff1135e2c7a739ceb882ada1078ba25c308d1ea3f956233.jpg)
 >   
 >  [**TomoharuSaito**](https://twitter.com/TomoharuSaito) 5-0, I won tournament with my mono-red + Green.
 
@@ -710,7 +710,7 @@ Tomoharu Saito... Pro Tour Champion, Grand Prix Champion, Player of the Year, an
 
 ### New Cards:
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newmonoredgreen.jpg) 
+![](https://i.ormos.uk/0d/04/0d044c28efcee691181de1a22c27e51c22ace0a1c98d6c9a6a1b99b7aee4eb95.jpg)
 
  *Boros Reckoner, Burning-Tree Emissary, Flinthoof Boar, Stomping Ground* 
 
@@ -803,7 +803,7 @@ Of all of these, Flinthoof Boar might be the most exciting new card of all. It's
 
 ### New Cards:
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newjundcards.jpg) 
+![](https://i.ormos.uk/b0/4b/b04b1cae5c6037f315d52871aa77525f3ee11f52a246ac7ea6d1cbbb4dc8b07e.jpg)
 
  *Experiment One, Ghor-Clan Rampager, Skullcrack, Stomping Ground (and Flinthoof Boar)* 
 
@@ -829,10 +829,10 @@ This is especially compelling in Experiment Jund, where the name of the game is 
 
 I hope you liked this showcase of Stomping Ground and other new cards from this exciting new set. It will be interesting to see how the Standard format continues to shape up as we approach the upcoming Pro Tour *Gatecrash*! 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_TopLeft.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button01_Static.jpg)](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information) 
+![](https://i.ormos.uk/ea/cb/eacb654e76073237431714fe6b58b37145814a146262b1f986dd01ea56af3e23.jpg) [![](https://i.ormos.uk/9d/64/9d6449f9fa0b6d37b600b30f6f499b445e9ef67b2a23e7cee86cf501529b0abc.jpg)](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Middle.jpg) 
+![](https://i.ormos.uk/69/62/696213ba13874751e2994ddb112f8dbd067f83d1447cbe87212e44dea10d0f3c.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Right.jpg) 
+![](https://i.ormos.uk/f2/53/f253cfa97eab327a47a796bc75a1195baee7be5b5aaa9948f31b72d5e578afbc.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button02_Static.jpg)](https://apps.facebook.com/magicfantasyprotour/)
+[![](https://i.ormos.uk/ac/b4/acb4c9bdb10e2a81581655fb6e3d482f14b02cf9ace40c5e53bcdfda20dea355.jpg)](https://apps.facebook.com/magicfantasyprotour/)

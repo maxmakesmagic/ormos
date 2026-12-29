@@ -94,19 +94,19 @@ render_recovery: []
 ---
 # *MTG Arena* Summer Sale!
 
-![](https://media.wizards.com/2022/images/daily/summer_sale.jpg)
+![](https://i.ormos.uk/c6/46/c646dc073ab43f80f7d5f150ba808ffd3844137a76d7bddf9537d1d74d4bb3b1.jpg)
 
 The *MTG Arena* Summer Sale begins tomorrow and continues through Wednesday, August 17! Personalize your decks, avatars, and stickers with cool new and returning cosmetics with bundles like these:
 
 ## Tokyo Lands Bundle
 
-![Tokyo Lands bundle](https://media.wizards.com/2022/images/daily/tokyo_lands.jpg)
+![Tokyo Lands bundle](https://i.ormos.uk/64/bb/64bb2989f6c669b9165d6a1db414159543445ff6eb8b78b17e27894c2d5b69db.jpg)
 
 *   Five Tokyo full-art basic lands
 
 ## Rule the Room Bundle
 
-![Rule the Room bundle](https://media.wizards.com/2022/images/daily/rule_the_room.jpg)
+![Rule the Room bundle](https://i.ormos.uk/45/99/45993aa7932d0e88b8967407dda5795cfe7d4786b01305a9bdf214d97eff8651.jpg)
 
 *   Arcanis, the Omnipotent sleeve
 *   Queen Marchesa sleeve
@@ -115,7 +115,7 @@ The *MTG Arena* Summer Sale begins tomorrow and continues through Wednesday, Aug
 
 ## Special Guest: Matt Jukes
 
-![Special Guest: Matt Jukes bundle](https://media.wizards.com/2022/images/daily/matt_jukes_lands.jpg)
+![Special Guest: Matt Jukes bundle](https://i.ormos.uk/db/61/db61848d9688327a58586b5fbf438296c178e522aad38bb84cb649f50da07f80.jpg)
 
 *   Glacial Fortress card style
 *   Drowned Catacomb card style

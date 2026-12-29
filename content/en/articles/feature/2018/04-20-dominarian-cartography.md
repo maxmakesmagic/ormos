@@ -125,7 +125,7 @@ It turned out that Pete Venters had created the globe back in the '90s. I had an
 
 *The Terisiare map actually existed as four versions, each for a different time period (thank god for Photoshop layers!): The* Antiquities*/Brothers' War version, the* Ice Age *version with its glaciers, the* Alliances *version with its rapid flooding due to the magical storms that ended the ice age, and finally the modern-day map that shows Terisiare broken into a number of smaller landmasses. The first of these iterations was given to Tom Wanerstrand to create a hand-drawn version for the calendar. Sadly, I believe the layered file was actually lost during one of my computer crashes.*
 
-![](https://media.wizards.com/2018/images/daily/oSHyRGiPmp.jpg)
+![](https://i.ormos.uk/dd/37/dd3751f34053a208cf134ebb81c2201400900d0b9e4716d9e01f7f47877adad7.jpg)
 
 Dominaria Map | Art by [Tom Wanerstrand](https://web.archive.org/web/20180420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tom%20W%c3%a4nerstrand%22%5D)
 
@@ -149,7 +149,7 @@ Dominaria Map | Art by [Tom Wanerstrand](https://web.archive.org/web/20180420000
 
 *The globe was left as black-on-white so it could be photographed and used as a Photoshop mask for creating images of the planet. I got to do one of these pieces as an accompaniment to one of my* Duelist *articles. I also hoped to one day be able to scan it for creating cool maps, but the technology just wasn't there at a reasonable price.*
 
-![](https://media.wizards.com/2018/images/daily/CWbHGUtONB.png)
+![](https://i.ormos.uk/e7/0e/e70e1ca9e7e39e06e1cad6955f3d1cca58f6090e4b30bfc852eb6c689dd4b520.png)
 
 Dominaria Globe (Digital Rendering) | Art by [Pete Venters](https://web.archive.org/web/20180420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Pete%20Venters%22%5D)
 
@@ -173,19 +173,19 @@ Terisiare was particularly interesting because it is perhaps the most storied re
 
 Of course I hit the books, but I also poked around the corners of the internet where Vorthoses gather. I found lots of great leads on sources I should look into, as well as scans of maps from magazines and calendars. Among them were three different maps of Terisiare.
 
-![](https://media.wizards.com/2018/images/daily/LMTlbNbFLB.jpg)
+![](https://i.ormos.uk/0c/8d/0c8d5de7122671deef1d6e842b6f903796c8102b6fdce98ff5cb49c98e94a6ef.jpg)
 
 Early Terisiare Map (1994)
 
 This is the first *Magic: The Gathering* map, published in the *Duelist Supplement* in 1994. It depicts the continent of Terisiare and the islands of Lat-Nam and Argoth offshore. This is the map that Pete Venters referred to as "the potato map" for its resemblance to that starchy tuber.
 
-![](https://media.wizards.com/2018/images/daily/uhtM0HL3ws.jpg)
+![](https://i.ormos.uk/94/51/94519e85f493bf204ca66779eb2cde4de2e4ae41a35a5f795c2d3d3b9ec0834d.jpg)
 
 Terisiare (Ice Age)
 
 Here's a map from centuries later, during the ice age, from *Duelist* #5. As you can see, the geographical features may have changed, but the Papyrus font lives on.
 
-![](https://media.wizards.com/2018/images/daily/lMDAS8PtEe.jpg)
+![](https://i.ormos.uk/92/7a/927aebbc34c92bb9eaddd69df2ed7134e3ff57d0df84356376c43e5e17e91ac8.jpg)
 
 Terisiare (1999)
 
@@ -193,13 +193,13 @@ This is where things start to get interesting. This map is from the 1999 *Urza's
 
 Part of the backstory related to the *Alliances* set is that, due to overmining, the effects of the [Golgothian Sylex](https://web.archive.org/web/20180420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgothian+Sylex)'s detonation, glacial action, and Viscerid engineering, huge areas of Terisiare were flooded out, turning the continent into an archipelago of four great islands and many smaller ones. The outer coastlines on the globe matched the coastlines on the map exactly. I had a sudden inspiration. I snapped a picture of Terisiare on the globe.
 
-![](https://media.wizards.com/2018/images/daily/gFcPOcVzbR.jpg)
+![](https://i.ormos.uk/fb/7f/fb7f6c3cc2452529b7104fe73da03bbac7bba4c271d964c03ab455338b8ce9c7.jpg)
 
 Terisiare (Dominaria Globe) | Art by [Pete Venters](https://web.archive.org/web/20180420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Pete%20Venters%22%5D)
 
 I put both pictures into Photoshop on different layers. I knocked out the black areas of the globe picture and adjusted things to line them up properly. Now I could see which parts of the continent were underwater in modern times, and which parts were still above water!
 
-![](https://media.wizards.com/2018/images/daily/eQfH3QLE2Z.jpg)
+![](https://i.ormos.uk/a5/cc/a5cc601585485b64b42a72556f6baa020cc3682359c646b638c3b3dadd4ddef3.jpg)
 
 Dominaria Globe (Digital Rendering) | Art by [Pete Venters](https://web.archive.org/web/20180420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Pete%20Venters%22%5D)
 
@@ -211,13 +211,13 @@ I went really deep with the research at this point, starting with the novel *Pla
 
 I performed a similar exercise with *Song of Time* by Teri McLaren, which is the only source detailing the island of Almaaz, and *Invasion* by J. Robert King, which gives detailed descriptions of Yavimaya's geography. Lat-Nam and New Argive required more synthesis on my part, tracking down details from a variety of sources. I sprinkled some throwaway place names a bit arbitrarily, and I had an ugly but serviceable map!
 
-![](https://media.wizards.com/2018/images/daily/ZzO8cab67u.jpg)
+![](https://i.ormos.uk/00/54/0054f5ca167aeb4164df166228cf3f192e251ac593862ed882a7600f1f4cdd8c.jpg)
 
 Dominaria Globe (Digital Rendering) | Art by [Pete Venters](https://web.archive.org/web/20180420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Pete%20Venters%22%5D)
 
 Serviceable, but not *that* serviceable. The map was pretty hard to read. I quickly made a nicer version by converting a photograph of the globe into a vector image and digitally painting in the mountains, deserts, etc. I marked the modern-day locations I'd discovered in the course of my research. I also made a few changes to bring the map into the "present day" of *Magic*'s storyline, most notably by adding the magnigoth mangals and the Yavimayan colonies on Almaaz and New Argive.
 
-![](https://media.wizards.com/2018/images/daily/VXJ1ZAMRCb.jpg)
+![](https://i.ormos.uk/f4/e6/f4e6a0fa17a03ccaa4e55b98c602e1320ef19c966aa76b3901f5628eb21aceb5.jpg)
 
 Terisiare | Art by Ethan Fleischer
 
@@ -233,13 +233,13 @@ My starting point was Pete Venters's globe. This was the foundation of the map w
 
 Here's an example of one of the photos:
 
-![](https://media.wizards.com/2018/images/daily/QLDYmUErd8.jpg)
+![](https://i.ormos.uk/3c/4b/3c4b89d5ad4355d96b4c35fbd07de5056ab631dda0152cef1a8bea44e51cdae2.jpg)
 
 Photograph of Dominaria Globe | by Nick Bartoletti
 
 For each photo, I cropped out the extraneous parts of the image, leaving a square image with the globe touching the middle of each edge. I also needed to rotate it a degree or two clockwise or counterclockwise. Though the photos were close to perfectly oriented, I knew that every degree would count for a project like this. The equator needed to be exactly level.
 
-![](https://media.wizards.com/2018/images/daily/4uDqhmoqqm.jpg)
+![](https://i.ormos.uk/52/86/5286ecfa30339380d61d3c5fe19ee82e40727c3bc13778f7b8de67d5d0d98878.jpg)
 
 Digitally Manipulated Photograph of Dominaria Globe | by Nick Bartoletti and Ethan Fleischer
 
@@ -247,13 +247,13 @@ While the equator was *level*, it wasn't *straight*. In each picture, the globe 
 
 I got on the NASA website and downloaded some great software that could unwrap the photos (assuming I provided accurate latitude numbers). I applied the software to each of my photos, giving me a series of images similar to the one below.
 
-![](https://media.wizards.com/2018/images/daily/TNukHAD5YI.jpg)
+![](https://i.ormos.uk/33/e0/33e02f6bd46487480f1c4e279d33040e539a41a32a4755d1ff72e2cc8676d739.jpg)
 
 Digitally Rendered Compression of Dominaria Globe | Art by Ethan Fleischer
 
 Stitching the images together into one big image was a relatively simple task for an experienced image manipulator such as myself. I now had a crude, messy map of Dominaria!
 
-![](https://media.wizards.com/2018/images/daily/5yOHfrhvbD.jpg)
+![](https://i.ormos.uk/b3/ef/b3ef7616edbe03f224508f4492cdd4db03698172a03d41c2c79420c3847a7d7c.jpg)
 
 Digitally Rendered Compression of Dominaria Globe | Art by Ethan Fleischer
 
@@ -267,13 +267,13 @@ The cleanup was quite tedious. It was a very manual process of painting black ov
 
 I wanted to change the projection to something a little more accurate and nicer looking. I didn't want it to look too modern, as I wanted it to be something that the people of Dominaria could have made without the aid of computers or advanced algorithms. I settled on the classic Mercator projection, which maintains the shapes of landmasses pretty well (though objects near the poles are overly large) and fills a rectangular space. My NASA software converted the map easily.
 
-![](https://media.wizards.com/2018/images/daily/HK5waGAOVN.jpg)
+![](https://i.ormos.uk/dc/3c/dc3c2e8c1b8e106426908b032bba29d405abefe82b31ce65d744da20059d6148.jpg)
 
 Dominaria Map | Art by Ethan Fleischer
 
 My image now had high enough contrast and was clean enough to convert to a vector format, which would make it easy to scale and use for various purposes. I put a few location tags on the map to indicate where various continents and nations were.
 
-![](https://media.wizards.com/2018/images/daily/GszeT706Nd.jpg)
+![](https://i.ormos.uk/ad/bc/adbc3fbeac31a826fb011122f21e077c39c5e52744b8f90bbdde9479f8878deb.jpg)
 
 Dominaria Map (Vector)| Art by Ethan Fleischer
 
@@ -299,7 +299,7 @@ There was only one problem: the continent *wasn't* a blank slate.
 
 Pete Venters had carefully rendered an area along the northern edge of the big bay that clearly matched the map included in the old *Magic* novel *The Prodigal Sorcerer.* As you can see on the map, this area included the nations of Tamingazin (site of the Institute of Arcane Studies mentioned in [Prodigal Sorcerer](https://web.archive.org/web/20180420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=416)'s original flavor text) as well as the nearby countries of Suderbod and Skollten.
 
-![](https://media.wizards.com/2018/images/daily/9P4Xgtuq4l.png)
+![](https://i.ormos.uk/b3/78/b378c8d2a42a9100b1fa664dea7780bf4eca66ce0de0319127341a5b6d9f4267.png)
 
 Map of the Valley of Tamingazin | Art by [Tom Wanerstrand](https://web.archive.org/web/20180420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tom%20W%c3%a4nerstrand%22%5D)
 
@@ -335,6 +335,6 @@ A few details for cartography nerds (or aspiring cartography nerds) who want to 
 
 I could go on and on about all of the details I incorporated into the map (and all of the details I left out!) but I think I covered all of the important stuff. It was a genuine pleasure to help bring the map to the fans, and do a little bit to better define the sprawling, glorious mess that is Dominaria!
 
-![](https://media.wizards.com/2018/images/daily/7UiWFNy1SI_%208TtRE0aGpX.jpg)
+![](https://i.ormos.uk/5e/13/5e1333e9f72191a768307477703a3cbfbe8a7bdab5ecee5ac97a38b581854a60.jpg)
 
 Dominaria Map | Art by Jared Blando

@@ -214,7 +214,7 @@ Worlds Week is upon us.
 
 The best players in all of **Magic** have convened in one central location to duke it out for the title of the best. Over the next few days, [the battling in Amsterdam](/en/articles/makingmagic/2013/07-29-the-greatest-show-on-earth) will crown a [World Champion](/en/events/2013/2013/2013-magic-world-championship-event-information) and a [World **Magic** Cup](/en/articles/event-coverage/undated/2013-world-magic-cup) champion. The next few days will highlight some absolute [must-watch **Magic**](http://www.twitch.tv/magic). 
 
-![](http://media.wizards.com/images/magic/daily/features/feat258a_worldweek.jpg) 
+![](https://i.ormos.uk/32/ee/32eee49d352a63b13b1c7c9564158b261d0167ca334f584f7bb113051594c206.jpg)
 
   
 
@@ -277,7 +277,7 @@ Today, let's dive into one of the decks just under the surface you might see. Le
 
 Green and white have some of the best price-to-size cards in the format. Between Call of the Conclave, Loxodon Smiter, and Advent of the Wurm, you can curve out with an array of above-the-curve creatures. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc258_smiter.jpg) 
+![](https://i.ormos.uk/4f/33/4f336c97b98e9a0724b662b5e18ebd3500606e6ad350964a5def3817de067e60.jpg)
 
   
 
@@ -971,7 +971,7 @@ I'll be back next week with a very special ReConstructed you definitely won't wa
 Gavin  
 [@GavinVerhey](https://twitter.com/GavinVerhey)
 
-![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Top.jpg) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button01_Static.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button02_Static.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup) 
+![](https://i.ormos.uk/e6/b5/e6b5f8a65ddf59698e97f8158591ca737034b7dd54fcd613888f38b683c07a9d.jpg) [![](https://i.ormos.uk/2b/e9/2be9efb4c4292ad02bf95954eaea74d29f2dbb6f2c90ef297c427bbb50819784.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](https://i.ormos.uk/72/b6/72b6a50614471baa0760c2810dc97b6f0e4e18d84f48041704f4433527041a2f.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup)
 
   
   
@@ -979,7 +979,7 @@ Gavin
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
  
 

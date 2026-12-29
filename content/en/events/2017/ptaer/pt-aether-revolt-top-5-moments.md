@@ -64,7 +64,7 @@ It also made for interesting sideboard card choices, as some Mardu Vehicles deck
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/topmoments4.jpg)
+![](https://i.ormos.uk/40/43/40436acc7a9c20cd57675d8fc7c106106a54159245037022be19d624c719f8b1.jpg)
 
 ### 4\. DEX Army, and Latin Players Cheer Their Top 8 Favorites Through to the Finals
 
@@ -73,7 +73,7 @@ The finals of Pro Tour *Aether Revolt* featured Márcio Carvalho and Lucas Esper
 
 * * *
 
-![](http://media.wizards.com/2017/images/ptlogos/mtgmintcard_logo.png)![](http://media.wizards.com/2017/images/ptlogos/musashi_logo.png)
+![](https://i.ormos.uk/8c/87/8c8795bf968acc2626f8463bcf7938494442e7584463e9807e20b9604a25f81d.png)![](https://i.ormos.uk/fe/83/fe830a744e8ff4e37258878718b5cd2542d108b350711f6f534d945c033c411f.png)
 
 ### 3\. Team Series Launches and Leaders Emerge
 
@@ -85,7 +85,7 @@ Now, the first leaders in the Team Series have emerged, led by MTG Mint Card and
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/topmoments2.jpg)
+![](https://i.ormos.uk/e1/cc/e1cc8e942f4c4d7fbf51b473fdb244cbc2765020e45289987593d63c34c691e7.jpg)
 
  
 
@@ -101,7 +101,7 @@ The fight paid off, and at the end of the Swiss rounds, Damo da Rosa squeaked in
 
 * * *
 
-![](http://media.wizards.com/2017/events/ptaer/topmoments1.jpg)
+![](https://i.ormos.uk/ee/1b/ee1bd6cd885d4d34a8bdbbac71159dddee2ee22266ff16924a0939a30b8859fd.jpg)
 
 ### 1\. Lucas Esper Berthoud Emerges as the Mardu Master at Pro Tour *Aether Revolt*
 
@@ -109,4 +109,4 @@ Lucas Esper Berthoud went from zero Pro Points this season to hero of Team DEXTh
 
 Berthoud qualified for Pro Tour Aether Revolt via a Regional Pro Tour Qualifier, and proceeded to never lose a single match of Standard all weekend. He went a perfect 10-0 in the Swiss, followed by a run through the semifinals and finals. He's now a Platinum player for the remainder of this season and the next, and has an invite to the 2017 *Magic* World Championship. Congratulations to Lucas, and to his truly incredibly performance at Pro Tour *Aether Revolt*!
 
-![](http://media.wizards.com/2017/events/ptaer/finalwinner.jpg)
+![](https://i.ormos.uk/fd/c4/fdc4cd2dfd55e8debd96c4d00eb4dbf5f59b25db3c13046ebab59c4157aba289.jpg)

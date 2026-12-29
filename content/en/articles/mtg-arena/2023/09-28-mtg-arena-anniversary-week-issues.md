@@ -74,7 +74,7 @@ Greetings *MTG Arena* players,
 
 Well, this last week sure hasn't gone as we planned. What was originally scheduled to be a celebration of five years of fun hasn't quite lived up to that promise, so today I wanted to apologize. We'll talk a little later about some of the "how," but one of the things that I emphasize with the team is that players don't care what's happening behind the scenes when their experience is bad, they just want to know when it will get better, so let's get to it.
 
-![Card art for Workshop Warchief by Zoltan Boros](https://media.wizards.com/2023/images/daily/cardart_snc_workshop_warchief.jpg) 
+![Card art for Workshop Warchief by Zoltan Boros](https://i.ormos.uk/70/69/70697f09e53bb28a9c375f97c71bfe4d048ecad6d24feca3b9801faacd5e7410.jpg)
 
 The short answer is, we're working on it but don't have an official timeline yet. For many, the game is fine, but there are certain areas that are still experiencing issues that we're troubleshooting. As a steward of this game that so many play each day, I know this isn't a fulfilling answer, but it is where we are right now, and for that we're sorry.
 
@@ -147,4 +147,4 @@ Good luck and have fun,
 
 **Chris**
 
-![Card art for Riveteers Confluence by Vladimir Krisetskiy](https://media.wizards.com/2023/images/daily/cardart_snc_riveteers_confluence.jpg)
+![Card art for Riveteers Confluence by Vladimir Krisetskiy](https://i.ormos.uk/f9/64/f96406c0930cd63853a2ad5f33d476b9d3b921129407c0aac455285dce72f987.jpg)

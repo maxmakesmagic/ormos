@@ -56,7 +56,7 @@ Take a look through the photos from Pro Tour *Khans of Tarkir*, courtesy of repo
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/1_Field.jpg)
+![](https://i.ormos.uk/76/f1/76f1c23e57501442f4d91754ae916bc2d666eb0d94e1c2b678f96931930dca2d.jpg)
 
   
 
@@ -64,7 +64,7 @@ A look across a sea of famous *Magic* players. Plus an accurate representation o
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/2_Queuing.jpg)
+![](https://i.ormos.uk/2c/b8/2cb81cb2fc5809da8d995db96e9d165dc0afb20ea6aafb9a8c64b5de7e02c2c4.jpg)
 
   
 
@@ -72,7 +72,7 @@ Competitors eager to battle and appear in photos queuing for registration on Fri
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/3_Trophy.jpg)
+![](https://i.ormos.uk/2e/8f/2e8fea87c8a6c6f9c316c9921c47cfc592a6e87245ccee13bd984ac1ddd51b0d.jpg)
 
   
 
@@ -80,7 +80,7 @@ And this is what they're queuing for this weekend.
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/4_Surf%20Board.jpg)
+![](https://i.ormos.uk/c7/37/c737ddca03cb61078e29cb4caaec0ddf0840c75ab549b73732d03cd165fa9966.jpg)
 
   
 
@@ -88,7 +88,7 @@ For players eliminated from the tournament, there's a silver lining: they can st
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/5_Backstage.jpg)
+![](https://i.ormos.uk/79/17/7917bb056de6fd8e7936d0b5e684435add5e5562ff1ecb5dbf0cbf7d0dbdbe01.jpg)
 
   
 
@@ -96,7 +96,7 @@ Oh right, because I'm back here helping bring this fantastic show to you, our be
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/6_Draft.jpg)
+![](https://i.ormos.uk/6f/15/6f1516ee3b794fe5b8b19ee293d6713938ef9a6d97d232026636fc83cfe956ca.jpg)
 
   
 
@@ -104,7 +104,7 @@ Here's us covering a draft for you. This is how we construct the draft viewer.
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/7_Scott.jpg)
+![](https://i.ormos.uk/3f/8c/3f8c0fdc562b684a87e86ce542701012717656abc3f2c324b9351fb24df8a38f.jpg)
 
   
 
@@ -112,7 +112,7 @@ This is Organized Play Programs Manager Scott Larabee, who is also working hard 
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/8_Judges.jpg)
+![](https://i.ormos.uk/eb/6b/eb6b2b8aa61c167081c9eb5ac2a0925c7597d93f719ff5fef81ecb850a06b733.jpg)
 
   
 
@@ -120,7 +120,7 @@ Here are some people who aren't messing around, our diligent judges lead by head
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/9_Feature%20Match.jpg)
+![](https://i.ormos.uk/6b/a9/6ba935ac7c93633edf6a4438310de25e80a1506b957ca59fad3fe25cf3764dae.jpg)
 
   
 
@@ -128,7 +128,7 @@ Here's a view of the feature match area you probably haven't seen, looking back 
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/10_Crowd.jpg)
+![](https://i.ormos.uk/86/4e/864e7bc2881b64edc9093193b432e0574104037f91a320f39ff2463fac4a7f7b.jpg)
 
   
 
@@ -136,7 +136,7 @@ This is what the matches you don't see look like.
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/11_CFB.jpg)
+![](https://i.ormos.uk/05/88/05889f754d0f65cfd0b25b239f917c8d93c667133d870707dac89ab365dae407.jpg)
 
   
 
@@ -144,7 +144,7 @@ When you're at the Pro Tour, you can hang around actual famous people like team 
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/12_French.jpg)
+![](https://i.ormos.uk/9a/df/9adf1f494b2ef3bc1758cbe81834ae931e100c65a89e4e408c62494a80119d3b.jpg)
 
   
 
@@ -152,7 +152,7 @@ And famous people from France.
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/13_Koreans.jpg)
+![](https://i.ormos.uk/ba/b7/bab78037c23cf74f705b084446457a82dd65bcd38f57081c61e32b75486298b0.jpg)
 
   
 
@@ -160,7 +160,7 @@ And famous people from Korea.
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/14_HODOR.jpg)
+![](https://i.ormos.uk/1f/86/1f86ff289c9945f04d912bdc69037290379b409377a71c5c9b74ad80fa4c1085.jpg)
 
   
 
@@ -168,7 +168,7 @@ And famous people from *Magic*'s storied past! (This is Adrian Sullivan, for you
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/15_Lounge%20Hagon.jpg)
+![](https://i.ormos.uk/17/72/1772a248a1b2a0f5a5d1f61ad092b6a5d80bad9c63763950570f0c2748bab55b.jpg)
 
   
 

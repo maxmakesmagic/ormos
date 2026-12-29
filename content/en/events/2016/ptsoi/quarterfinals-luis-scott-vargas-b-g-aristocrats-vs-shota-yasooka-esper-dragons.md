@@ -70,7 +70,7 @@ Only slightly less storied than Scott-Vargas is Japanese Hall of Fame legend, Sh
 
 Yasooka's Esper Dragons deck will likely give fits to Aristocrats. The endless removal and main deck [Languish](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) means Scott-Vargas will have to re-fill the board again and again if he wants to win. That's exactly what [Collected Company](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) is for, but Scott-Vargas will have to draw well to maintain that stream of threats to overwhelm Yasooka.
 
-![](http://media.wizards.com/2016/events/ptsoi/qf_lsv_yasooka.jpg)  
+![](https://i.ormos.uk/92/20/92203bde65910245ea061675f46dddd711c4a63c3d7fe5da9ec8c96816680f64.jpg)\
 *The first quarterfinal match was the only that pitted two Pro Tour Hall of Famers against each other.*
 
 "Let me see your hand," the spotter said to LSV.
@@ -97,7 +97,7 @@ LSV brought a fantastic hand into being the first game. He cast [Loam Dryad](htt
 
 Yasooka waited on his [Languish](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) as long as he could, but Scott-Vargas's tiny herd was gaining momentum. Though he cleared the board with -4/-4 and made Scott-Vargas try once again, this time Yasooka would start at 10 life.
 
-![](http://media.wizards.com/2016/events/ptsoi/qf_yasooka1.jpg)  
+![](https://i.ormos.uk/23/b7/23b783f5105d87230b82a78fcaa62c1d342e1267f6693e996f9242d53a65970f.jpg)\
 *Yasooka is renowned as one of the world's very best control deck builders.*
 
 And with this hand, Scott-Vargas was fine with that. He cast a [Collected Company](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) before his next turn, and found both [Nantuko Husk](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and [Zulaport Cutthroat](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat). Along with the Eldrazi Scion left over from the [Languish](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), and with the two more creatures in his hand, Scott-Vargas had enough to just swing with a big Husk, and take the remaining life from Yasooka.
@@ -110,7 +110,7 @@ In the next game, Yasooka was on the draw, and took "draw" quite literally. [Jac
 
 Scott-Vargas looked to have another aggressive hand, again with [Loam Dryad](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Dryad) helping to power out more creatures than can he could usually afford.
 
-![](http://media.wizards.com/2016/events/ptsoi/qf_lsv1.jpg)  
+![](https://i.ormos.uk/2a/ce/2ace76928b007930ef11b803d057fd6d38825a51241f76c934c661eb210a5a66.jpg)\
 *Scott-Vargas and his team brought a phenomenal deck to the tournament, and its power really shows with a start like the one he had in Game 1.*
 
 Yasooka tried to solidify his board against the [Nantuko Husk](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk). He snipped creatures off like flower stems with [Foul-Tongue Invocation](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation), and positioned dragon-shaped roadblocks in the avenues. But he had to work for every inch without a [Languish](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) in sight.
@@ -125,7 +125,7 @@ Almost cutting him off, Yasooka grasped, "Take 5?" He had planned for this attac
 
 Yasooka had done an incredible job this game of making each inefficient [Foul-Tongue Invocation](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) work for him. He gained life each time, and never let Scott-Vargas get more than just a single Cutthroat drain out of the deal. Thanks to those, [Jace, Telepath Unbound](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound), and a few other spells, Yasooka had effectively cleared Scott-Vargas's multiple creatures with simple one-for-one removal and counterspells. Yasooka knew exactly when trading an Invocation for a Scion token was correct, and when it wasn't.
 
-![](http://media.wizards.com/2016/events/ptsoi/qf_yasooka2.jpg)  
+![](https://i.ormos.uk/c7/00/c700bb9855e0735290d2c8b16ea404e8d906b5f1b9600d40ac1e87f9b9571aaa.jpg)\
 *Yasooka is poised and fast, all while piloting the more complicated decks of the format.*
 
 Scott-Vargas was handless, and began fiddling with his now-empty fingers. They gave the what-am-I-supposed-to-do feel, while Scott-Vargas slowly tried to fight out of this rut. But by this point, Yasooka had attacked four times with Ojutai, while adding [Ob Nixilis Reignited](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) and [Dragonlord Silumgar](https://web.archive.org/web/20160424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) to the board. Scott-Vargas was at 2.

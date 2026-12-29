@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Learn more about Grand Prix New Jeresey's Top 8 competitors—including who they are, what they've done in the game, and more—by taking a look through their profiles!
 
-![](https://media.wizards.com/2017/events/gpnj17-2/t8-weiser.jpg) **Name:** Daniel Weiser
+![](https://i.ormos.uk/9b/d0/9bd044dc35734fee0ac95ab6690c6d523f2c1a1df1a1014e1fcfba6663167d13.jpg) **Name:** Daniel Weiser
 
 **Hometown:** Minneapolis, MN
 
@@ -90,7 +90,7 @@ Became the World Champion of a different card game.
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpnj17-2/t8-manfield.jpg)Name:** Seth Manfield
+**![](https://i.ormos.uk/64/1d/641d203ef4f805fe639c6d38ce19bf7f99fc549ea3ef5a268b0d13c34d3f574e.jpg)Name:** Seth Manfield
 
 **Hometown:** Columbia, MD
 
@@ -126,7 +126,7 @@ Winning Pro Tour *Ixalan*
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpnj17-2/t8-sigrist.jpg)Name:** Mike Sigrist
+**![](https://i.ormos.uk/c5/c7/c5c76fdfb0545dd2983c726475694f6087467b98e56bcd6aa82bd42f1a09ac7f.jpg)Name:** Mike Sigrist
 
 **Hometown:** Foxboro, MA
 
@@ -162,7 +162,7 @@ Seeing Paulo and Sam P play for a Pro Tour title with the two decks we worked ha
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpnj17-2/t8-mohammed.jpg)Name:** Nicholas Mohammed
+**![](https://i.ormos.uk/e9/56/e956d08326ffb5fc98f4c148c9afae235aa251c4c274d75e6ea743e244aac404.jpg)Name:** Nicholas Mohammed
 
 **Hometown:** Floral Park, NY
 
@@ -198,7 +198,7 @@ This is definitely in the running!
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpnj17-2/t8-fabiano.jpg)Name:** Gerard Fabiano
+**![](https://i.ormos.uk/53/3b/533b30a50f9c79ba0201d4bff49bbb7d0d451f85c69c5164c5bd91b8fbe94bdd.jpg)Name:** Gerard Fabiano
 
 **Hometown:** Belleville, NJ
 
@@ -236,7 +236,7 @@ When I opened [Ancestral Recall](https://web.archive.org/web/20171217000000/http
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpnj17-2/t8-thompson.jpg)Name:** Kale Thompson
+**![](https://i.ormos.uk/d4/53/d453b032ee80bde06cb2e034ae2640a68e477d714aba781333861dc6db8a1641.jpg)Name:** Kale Thompson
 
 **Hometown:** Peterborough, Ontario, Canada
 
@@ -272,7 +272,7 @@ Winning Nationals for *Magic*, and my first anniversary for not-*Magic*.
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpnj17-2/t8-mackl.jpg)Name:** Valentin Mackl
+**![](https://i.ormos.uk/dd/ff/ddff76730c67af2a80d7c4ae8c2f02cb30de93aea871949d4c06125b3984abf3.jpg)Name:** Valentin Mackl
 
 **Hometown:** Vienna, Austria
 
@@ -308,7 +308,7 @@ Probably this 2k17 has not been kind to me *Magic*-wise. \[Eds.– What about no
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpnj17-2/t8-taylor.jpg)Name:** Josh Taylor
+**![](https://i.ormos.uk/66/73/6673799c0910a1a934cf97920dd731f5ac2da66882cd90cb5c34d7bf18c69f9e.jpg)Name:** Josh Taylor
 
 **Hometown:** Stroudsburg, PA
 

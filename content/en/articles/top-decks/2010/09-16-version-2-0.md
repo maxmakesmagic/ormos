@@ -84,7 +84,7 @@ Once upon a time, peeling back the pages more than ten years distant, there was 
 
 *Urza's Destiny* was the third chapter in a powerful block defined by very powerful cards. This was a block of [Time Spiral](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral)s and [Tinker](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)s, of [Memory Jar](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar)s and [Morphling](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling)s. To be noticed at a time like this, you had to boast at *least* a [Wildfire](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire), or make a ton of mana starting on turn two ... At this stage every kind of deck was firing on every piston of imagination and potential.
 
-![](http://media.wizards.com/images/magic/daily/td/td108_urza.jpg)  
+![](https://i.ormos.uk/9d/4e/9d4ed39915ca1647286aa266fa0c99d1b979576eb98acf66fcd1f6f972d6c0c1.jpg)
 
 At the time it was released—despite the pedigree of all the cards swirling in the metagame around it—*Urza's Destiny* still managed to come in as one of the most powerful **Magic** sets of all time. Even eleven years later, it is still the home to a good many icons, both fantastic creatures and magical spells. *Urza's Destiny* had everything. It had a powerful card-drawing enchantment that did nothing but spawn new archetypes for as long as it was legal to play in [Yawgmoth's Agenda](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Agenda). *Urza's Destiny*'s [Masticore](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore) was likely the most flexible kill-card ever, straddling archetypes from mono-green StOmPy to acting as the clean-up man for every mono-blue deck of the age; years later, [Masticore](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore) would pepper Extended archetypes, and even join forces with [Phyrexian Negator](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator) (another spicy *Urza's Desiny* hit) out of the Trix sideboardl *Urza's Destiny* also had its fair share of seemingly unfair (but actually simply-quite-advantageous) utility cards ... like [Plow Under](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under) or [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg).
 
@@ -94,7 +94,7 @@ Now that [Powder Keg](https://web.archive.org/web/20100916000000/https://gathere
 
 However the speed of [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) won out. The little two-mana artifact was fast enough to slip under [Counterspell](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) walls and fast enough to compete even with [Goblin Cadets](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cadets) and [Cursed Scroll](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll). [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) eventually grew into a bane for beatdown across many formats and a source of artifact defense for colors that had none.
 
-![](http://media.wizards.com/images/magic/daily/td/td108_kegAndDisk.jpg)  
+![](https://i.ormos.uk/68/e4/68e496cb3aa20afcbf06e4c0efd226bf403d240f0b47afb667ce0f1f90bc70c0.jpg)
 
 Eventually, [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) ended up getting played *next to*[Nevinyrral's Disk](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk) in Extended, but was a ubiquity in Standard. Blue decks played all four copies: Accelerated Blue, [Thieving Magpie](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie) decks, almost every blue mage wanted four copies of [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg). I remember how tricky [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) could be in the supposedly ponderous [Thieving Magpie](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie) decks. The best of the Magpie mages would pretend that StOmPy was the bad match-up for mono-blue deck—but secretly, between his Kegs and main deck [Seal of Removal](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Removal), the little green men were among blue's most likely victims. [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) was key to this unexpected success.
 
@@ -106,7 +106,7 @@ Of the transformative qualities of [Powder Keg](https://web.archive.org/web/2010
 
 It probably won't surprised you to learn that come *Scars of Mirrodin*, we have a brand new [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg)! Click here to light the fuse.
 
-![](http://media.wizards.com/images/magic/daily/td/jhds546dfuyighojmgs.jpg)  
+![](https://i.ormos.uk/96/08/96080c3a4814c67606743c569e26b7ad6172ef598bc767114213396537731d75.jpg)
 
 This is a card that very nearly speaks for itself.
 
@@ -125,13 +125,13 @@ On the other hand, that second difference is extremely significant. In most ways
 
 This card has numerous implications. For one thing, it will give control decks a new and potentially advantageous way of dealing with enemy planeswalkers. You can sit behind it with four or five counters (or the ability to spring to that many counters) and potentially force the opponent into a difficult corner. Lazy players who aren't thinking about Ratchet Bomb will get multiple planeswalkers sniped ... much as they do today when losing to [All Is Dust](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Is+Dust).
 
-![](http://media.wizards.com/images/magic/daily/td/64sdf6g7huijmgsgd.jpg)  
+![](https://i.ormos.uk/91/b8/91b8299c2d5b7920abd5ecc1e5745b35baaf64ca33d880069d68ee2a354c3ca9.jpg)
 
 The creatures have for the most part gotten better, but Ratchet Bomb should be no less the beatdown bane than [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) was those many years ago. Ratchet Bomb should help you save significant amounts of life, especially in the early game as you ramp towards your "real" strategy.
 
 And as for artifacts? The fact that this card—this descendant of that other card—can "still" destroy them seems more relevant than ever. The presence of metalcraft as a key element in *Scars of Mirrodin*-influenced deck construction means that there will be lots of (enemy) artifacts on the battlefield. This card may be able to get two or three at a time. Card advantage is one thing, but Ratchet Bomb will also shut down metalcraft. If it can do so mid-combat, combat shenanigans (and other hilarity) may follow.
 
-![](http://media.wizards.com/images/magic/daily/td/td108_metalcraft.jpg)  
+![](https://i.ormos.uk/9d/d8/9dd8a7fd572af889377c0f656b274fc5a471828b852745d11774915f10ef123a.jpg)
 
 But more than that, Ratchet Bomb is just a good artifact! That means that *you* can "passively" play Ratchet Bomb in decks that have artifact-driven or true metalcraft requirements as an enabler. Yes, you can blow it up for value or profit, lean on it for creature defense, or use it to collect proliferate counters. But the fact that this is "just" a good artifact that you can play—and play onto the battlefield as part of a larger scheme—makes for even more possibilities.
 
@@ -151,7 +151,7 @@ An Answer for Everybody, and Every Thing
 
 Just as [Powder Keg](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) was played across even unexpected archetypes (the sideboard of mono-green decks, redundancy in decks that you might think were already overflowing with sweepers) ... Ratchet Bomb can potentially be there. For example, in new (and soon to be even newer) Extended, Ratchet Bomb can give a Faeries deck (or any deck!) a legitimate answer to [Bitterblossom](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) (or, if appropriate, just the [Bitterblossom](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) tokens).
 
-![](http://media.wizards.com/images/magic/daily/td/yutsetrgvhbngsjdhfgdsfg0.jpg)  
+![](https://i.ormos.uk/af/d5/afd584b7be8feded1a6280791c7be93f6b5a6ea25c3017bcda509bcf327a9cc9.jpg)
 
 All in all, I expect Ratchet Bomb to be one of the most popular staples of the upcoming Standard environment, and for that matter, a cross-format option. It just does too much too well, while costing you so little mana for any other destiny. This is what it will say next:
 

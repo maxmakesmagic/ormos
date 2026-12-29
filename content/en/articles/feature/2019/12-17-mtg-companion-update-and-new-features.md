@@ -89,11 +89,11 @@ As of today, the Open Beta for Android users features functionality that allows 
 
 Previously in the Open Beta, a single player managed an event on their mobile device using *Companion*, adding all the players, inputting all the results, announcing to everyone what the pairings were, and managing the round clock. Now everyone participating in the event can accomplish this together more quickly and efficiently. A host still starts an event, but now each event comes with a unique code that looks like this:
 
-![](https://media.wizards.com/2019/images/daily/Companion%20App%20-%20Event%20Entry%20Code%20Player.jpg)
+![](https://i.ormos.uk/41/ff/41ff7c885be844f482edfc96c13269272e14dac742e12608754ac4c44e0b4bc0.jpg)
 
 The host can share that code with any of their players who are also using *Companion*. Those players simply "join" the event by putting the code into their app. Once the code is validated, the player is automatically included in the event with no additional registration needed by the host. When the event starts, players who joined using *Companion* will see their pairings automatically. They look like this:
 
-![](https://media.wizards.com/2019/images/daily/Companion%20App%20-%20Match%20Results.jpg)
+![](https://i.ormos.uk/e7/3a/e73a295a6082509560ad88470324efdc5fb7291d5b478e007b8f9f1b4e9bed86.jpg)
 
 No need to print pairings or yell names out! Now you can simply see who you play against from the comfort of your mobile device. Once you're seated, you'll also receive your match slip digitally, allowing you to submit your match results directly to the host instead of having a third party do it for you or filling out a match slip. You can view how much time is left in the round from your seat and check your standings too. Your home events are now super easy to manage for you and up to 16 total players through the simplicity of *Companion*.
 

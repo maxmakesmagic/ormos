@@ -78,7 +78,7 @@ It couldn't last.
 
 Yoni's got a head for numbers and a heart for taking chances. He always knows the odds. He keeps his head on a swivel, always looking around for opportunities. And he stumbled on a big one. Deep into the set design phase of *Theros Beyond Death*, Yoni emailed this chart to a trusted cabal of designers.
 
-![Word Count Table](https://media.wizards.com/2019/images/daily/yVqildSScx.jpg)
+![Word Count Table](https://i.ormos.uk/27/74/277484123b1300dafe9697d8477b6b3b55429b2f5e86e55ec252afe3d54474d4.jpg)
 
 If it's red, it's hot.
 
@@ -92,9 +92,9 @@ Yoni gave us a prime candidate for a takedown. But we needed more analysis. We n
 
 Gregg was the *Theros Beyond Death* editor. He took the lay of the land, crunched the numbers, and laid it all out for us.
 
-![Word Count Graph 1](https://media.wizards.com/2019/images/daily/vuwNHPvirj.jpg)
+![Word Count Graph 1](https://i.ormos.uk/82/58/825837a2a62687b0032845067a3baa4ba171f6c8b4fa4ed1856914205d60d6ea.jpg)
 
-![Word Count Graph 2](https://media.wizards.com/2019/images/daily/TFWLrhKDvV.jpg)
+![Word Count Graph 2](https://i.ormos.uk/71/e5/71e5db5c3fa78fc64fa2baa055e639c694c403a949c1fcfad85ee3d94e5110d5.jpg)
 
 Well, well, well. *Theros Beyond Death* was poised to break records! That set was a ripe plum. A fattened goose. An easy mark. It had more words than it knew what to do with.
 

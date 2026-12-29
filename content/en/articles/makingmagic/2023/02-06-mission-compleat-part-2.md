@@ -225,7 +225,7 @@ The next question: how do we make them different mechanically. We explored a lot
 
 The plan was to have the common dual lands be subtype Gate and have a handful of cards that cared about Gates so the cards would have some extra functionality. This was a bit controversial at the time, but it seemed like the cleanest execution, so we got everyone on board. Gates went on to be a success.
 
-![](https://media.wizards.com/2022/images/daily/aYEJyRGKk0.jpg)
+![](https://i.ormos.uk/ca/98/ca98ec5fa9672774be940fc469b6dec01db76b25feeaafaa6ff4e30b9b8e4ccd.jpg)
 
 Phyrexian Atlas | Art by: [Illustranesia](https://web.archive.org/web/20230206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Illustranesia%22])
 

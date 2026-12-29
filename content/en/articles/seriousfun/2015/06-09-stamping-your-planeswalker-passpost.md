@@ -70,7 +70,7 @@ render_recovery:
 ---
 I fancy myself as something of an experienced world traveler. Some of the wondrous places I've seen in include Moose Jaw, Head-Smashed-In Buffalo Jump, and Butte. In fact, I'm currently writing to you from the wondrous Land of Cleve! But rather than bore you with tales of my exotic travails, I thought we'd look at the worlds and planes of *Magic*. In fact there is a *Magic* variant that lets its players jump from one plane to another, bringing a new level of excitement to your casual multiplayer games: Planechase!
 
-![](http://media.wizards.com/2015/images/daily/cardart_KharashaFoothills.jpg)
+![](https://i.ormos.uk/57/58/5758791af84a710d4964de26fccf7b3951ce355b7484ec9141dedb98bba3618d.jpg)
 
 [Kharasha Foothills](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kharasha+Foothills) | Art by [Trevor Claxton](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&special=true&artist=+%5B%22Trevor%20Claxton%22%5D)
 
@@ -104,7 +104,7 @@ Unlike drafting or requiring each player to build a planar deck and deck to use 
 
 This variant takes the single, shared deck version and adds a little predictability. Instead of drawing blindly off the top of the deck of plane cards, arrange the top cards into a 3x3 pattern, with the cards on the corners being face down. The group starts on the plane in the middle. When someone rolls the die to planeswalk, they can choose to planeswalk to any of the eight other planes. Wherever the player goes, that card becomes the new center of the grid. For example, if Jesse were to planeswalk directly south, the cards to the north, northeast, and northwest remain, the cards to the east and west remain, but are exposed, and a new row of cards is arranged, creating a new south, southwest, and southeast. Since everyone has seen what are now the northern corners, they remain exposed. The original northern row is removed from the grid and placed in the discard pile. Check out the pictures below.
 
-![](http://media.wizards.com/2015/images/daily/Llanowar_map.png)
+![](https://i.ormos.uk/72/94/7294d62de22f4d8d39e2f88c57ad1210d14f81e066b8cc519d568ef2889da20c.png)
 
 *Hidden | [The Great Forest](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Forest) | Hidden*
 
@@ -114,7 +114,7 @@ This variant takes the single, shared deck version and adds a little predictabil
 
 In the picture above, we were in [Llanowar](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar), then in the picture below shows the jump to [Talon Gates](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talon+Gates). You are just rebuilding the map to represent your current location as the center of the map.
 
-![](http://media.wizards.com/2015/images/daily/TalonGates_map.jpg)
+![](https://i.ormos.uk/8b/1c/8b1c087895f118ca9f31e6b16263d0c266156ab9154310e59cb377c3a7ec6299.png)
 
 *Hidden | [Orochi Colony](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Colony) | [The Great Forest](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Forest)*
 

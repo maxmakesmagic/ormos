@@ -153,7 +153,7 @@ But before that (or you could scroll down, but whatever) I must attend to the de
 
 ### Will Fight For Brains
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl173_army.jpg) 
+![](https://i.ormos.uk/96/a8/96a87ee34ea2a7dae1109a642a6084c7f9873c7569072ff9f7773e30356f0568.jpg)
 
 Army of the Damned | Art by [Ryan Pancoast](https://web.archive.org/web/20111215000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22ryan+pancoast%22])
 
@@ -237,7 +237,7 @@ I wanted another way to potentially free-cast Army of the Damned in case the Hel
 
 ### Creeping... Birth?
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl173_creep.jpg) 
+![](https://i.ormos.uk/9b/96/9b96d7d1915ce253d73893bf8f1b9009f306a70629658954aa4587bc71c8a113.jpg)
 
 Creeping Renaissance | Art by [Tomasz Jedruszek](https://web.archive.org/web/20111215000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22tomasz+jedruszek%22])
 
@@ -324,7 +324,7 @@ The final additions were Life from the Loam (a useful spell for this deck), Gobl
 
 ### Cackle Clones
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl173_cackle.jpg) 
+![](https://i.ormos.uk/bc/ec/bceca66004128d78e6151e64ab1aa779fdd707ce71a762edb41b6b4a6c995c4e.jpg)
 
 Cackling Counterpart | Art by [David Rapoza](https://web.archive.org/web/20111215000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22david+rapoza%22])
 
@@ -340,7 +340,7 @@ Although Cackling Counterpart can flash itself back, I for some reason wanted mo
 
 Snee-hee-hee. Now that's a firecracker card. Returning spells randomly from my graveyard to my hand is something I can laugh at anyway, but to double in size for each spell cast? And returning a Cackling Counterpart each turn to copy them? Welcome to super bonkers land.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl173_devils.jpg) 
+![](https://i.ormos.uk/31/93/3193c0e973b6b81b9daf8a3fc9e0d0094d25fe30a3194d8a9d3b4dbac46167d2.jpg)
 
 Charmbreaker Devils | Art by [Dan Scott](https://web.archive.org/web/20111215000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22dan+scott%22])
 

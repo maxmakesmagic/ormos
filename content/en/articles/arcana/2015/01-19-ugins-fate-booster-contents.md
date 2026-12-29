@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Did you attend a *Fate Reforged* Prerelease this weekend? Did you and your compatriots manage to save Ugin as part of the Prerelease activity? Did you get to crack one of these little bad boys as a reward? 
 
-![](http://media.wizards.com/2015/images/daily/EN_Ugin_Booster_01.png)
+![](https://i.ormos.uk/d6/53/d653ec1f10dd92bd30b8046901b0261eeffa9d33b53a7a0bc726680253e1558a.png)
 
 Each of these boosters contained two alternative-art cards, one *Fate Reforged* land, and a token. There were 26 cards plus 10 possible basic lands you could have received. If you were very lucky, you might have opened this beauty: 
 

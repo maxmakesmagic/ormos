@@ -251,4 +251,4 @@ In becoming the second Japanese player to be inducted into the Pro Tour Hall of 
 
 That is your 2011 Pro Tour Hall of Fame Class from three different eras and three different continents. Good luck at Worlds, gentlemen, and congratulations!
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw156_proCross2.jpg)
+![](https://i.ormos.uk/8f/23/8f23584fb3c2d47c8e6c6873b46fa0f920510e6bbcd3bd9b6271c2cbdc38fede.jpg)

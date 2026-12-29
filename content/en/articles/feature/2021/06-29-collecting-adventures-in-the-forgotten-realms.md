@@ -143,7 +143,7 @@ Set Boosters are the most fun *Adventures in the Forgotten Realms* packs to open
 
 If you're drafting, then you'll want Draft Boosters. Collector Boosters are the best way to collect Booster Fun rares and mythic rares as well as foil cards, and they're the only place to collect extended-art cards.
 
-![AFR Collector Booster Graphic](https://media.wizards.com/2021/images/daily/en_jdye237dsh.jpg)
+![AFR Collector Booster Graphic](https://i.ormos.uk/5d/56/5d56079f4988a0fe5b11fa6c5149b84d3709bb2acf4f481e0897249f608d4b6c.jpg)
 
 About 10% of *Adventures in the Forgotten Realms* Set and Draft Boosters contain a rare or mythic rare with an alternate treatment.
 
@@ -165,4 +165,4 @@ You can also find most of these treatments as *MTG Arena* styles. Styles are acq
 
 **Dragon pets** – There will be five dragons, one for each of *Magic*'s colors. The black dragon will be available through the *Adventures of the Forgotten Realms* preorder, while the other four will be available through the Set Mastery.
 
-![Dragon Pets from MTG Arena](https://media.wizards.com/2021/images/daily/uw23FYnfdy.jpg)
+![Dragon Pets from MTG Arena](https://i.ormos.uk/7d/07/7d071da5892ab71630da5afb992f28420ef60e011a52549a2eb48f4d0e84167f.jpg)

@@ -86,7 +86,7 @@ Jacobson had the same concern, but found that the deck performed well against Ba
 
 “I was initially worried about playing this deck because I was worried that the [Reflector Mage](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) and [Dromoka's Command](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) deck with card advantage and tempo and [Wingmate Roc](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) and [Sylvan Advocate](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate)s would've been a rough time, but it's weird,” Jacobson says. “The way the games play out, I think we might actually be slightly favored. People were not boarding in anything against Bant and the kept winning, so that was surprising.
 
-![](http://media.wizards.com/2016/events/gphou16/Mark-Jacobson.jpg)
+![](https://i.ormos.uk/7c/72/7c720f7d979aeefd406f1148ad7e8037f6dacb985973ce25c11b8bb9e071418d.jpg)
 
 Players picking up the deck should also be wary of sideboarding too much and disrupting the deck's important synergies.
 

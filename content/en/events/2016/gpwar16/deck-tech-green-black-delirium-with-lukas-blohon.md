@@ -65,7 +65,7 @@ Blohon played Green-Black delirium not only at Pro Tour *Kaladesh* a few weeks a
 
 "I think it's the best choice right now, because the metagame is so defined and you really know which the big decks to beat are. Those being White-Blue, Green-Black and the Red-White or Mardu Vehicles decks," he explained.
 
-![](http://media.wizards.com/2016/events/gpwar16/gpwar16-Blohon.jpg)  
+![](https://i.ormos.uk/2c/0f/2c0fe7cc83ad2e591c86466b7033172c72c4e802f7f86a5f16bf886e5b533eb9.jpg)\
 *Lukas Blohon*
 
 His deck has also evolved from the tournament in Honolulu, where he only got to play four matches before being eliminated with a 2-5 record. He flew back to Europe, learned his lesson and changed the deck to adapt to the changes in the metagame.

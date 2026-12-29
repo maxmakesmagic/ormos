@@ -68,7 +68,7 @@ Zhang trumped Park's early stream of 1/1's with a turn three [Necrogen Scudder](
 
 **Park 1 – Zhang 1** 
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8_Park.jpg)
+![](https://i.ormos.uk/53/aa/53aad36921d57ac4186f9b62c65319729b33c43dc60f0276f30d222041eff770.jpg)
 
 *Park Jun Young is looking to stop James Zhang repeating his victory from 2006.* 
 

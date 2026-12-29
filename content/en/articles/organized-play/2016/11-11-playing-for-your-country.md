@@ -69,7 +69,7 @@ Today I'm speaking with players from this year's World *Magic* Cup who have had 
 **Paulo Vitor Damo da Rosa, Brazil**  
  Pro Tour Hall of Famer and Platinum Pro
 
-![Paulo Vitor Damo da Rosa](http://media.wizards.com/2015/events/2015wmc/2015wmc_o-captain_brazil.jpg)
+![Paulo Vitor Damo da Rosa](https://i.ormos.uk/98/d0/98d0fd9c7096fe61ed6f9cebd6d2b44d3febb946c132f7c356d1cbe3a2b14bb8.jpg)
 
 *Paulo Vitor Damo da Rosa (second from the left) stands with the 2015 Team Brazil.*
 
@@ -88,7 +88,7 @@ The other thing is that, to me personally, the WMC is the chance to get a title 
 **Owen Turtenwald, United States**  
  Pro Tour Hall of Famer, Platinum Pro
 
-![Owen Turtenwald](http://media.wizards.com/2014/events/2014WMC/CUPPE-06.jpg)
+![Owen Turtenwald](https://i.ormos.uk/6f/f7/6ff741eb992104ec9856f5007599c1b199a5a64a47c8a2033d8cb6a4afbf93f5.jpg)
 
 *Owen Turtenwald (back right) builds decks with his team.*
 
@@ -99,7 +99,7 @@ I represented the United States at the World *Magic* Cup in 2014, and we made it
 **Andrea Mengucci, Italy**  
  Platinum Pro
 
-![Andrea Mengucci](http://media.wizards.com/2015/events/2015wmc/22.jpg)
+![Andrea Mengucci](https://i.ormos.uk/1a/fc/1afc19ce49f9b5374d27575b92a2f9534b009d2d140c9f0d15ad996056981892.jpg)
 
 *Andrea Mengucci (right) celebrates victory with Team Italy in 2015.*
 
@@ -118,7 +118,7 @@ Even people who don't understand *Magic* understand what the World *Magic* Cup i
 **Joel Larsson, Sweden**  
  Platinum Pro
 
-![Joel Larsson](http://media.wizards.com/2014/events/2014WMC/r4_netherlands_sweden.jpg)
+![Joel Larsson](https://i.ormos.uk/32/50/325037ed2a29df8adc34f87028c1edcc5f230f993b1c041dc8ec27f7477b4334.jpg)
 
 *Joel Larsson (right) considers his next move.*
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The hallmark of the Standard format is change. New sets come out, new decks are created, and established decks receive major upgrades. Rotation happens once a year and everything changes. Cards that previously were looked at as interesting but not *quite* good enough have an opportunity to prove themselves again. Usually these changes are small and incremental, as decks will add a card or two, or a deck will come onto the fringes of the format.
 
-![](http://media.wizards.com/2018/events/pt25a/boardstate_reservoir.jpg)  
+![](https://i.ormos.uk/28/a2/28a203a664a00282acba69bf59d8ceaa2413db4684d6e37caff70f7c0cddcda7.jpg)\
 *Other times, that deck takes the Pro Tour by...storm.*
 
 Welcome to Mono-Blue [Aetherflux Reservoir](https://web.archive.org/web/20180804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherflux+Reservoir) combo, fueled by [Paradoxical Outcome](https://web.archive.org/web/20180804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradoxical+Outcome). Also known as "Standard Storm."

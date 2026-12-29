@@ -88,7 +88,7 @@ render_recovery: []
 
 Arena Open is back to test your skills with *Dominaria United* in Limited formats and give you the opportunity to win big prizes—including $2,500 and a coveted invitation to the upcoming [November Qualifier Weekend](https://magic.gg/events/qualifier-weekend)!
 
-![Arena Open Dominaria United Limited, October 1–2, 2022](https://media.wizards.com/2022/images/daily/arena_open_oct_DMU.jpg)
+![Arena Open Dominaria United Limited, October 1–2, 2022](https://i.ormos.uk/74/81/7481bc8377c68ba1070649e70a0ee5563376a071a837854565e32140a5a60a3d.jpg)
 
 Before we launch into the exciting details:
 

@@ -180,7 +180,7 @@ My first building block of cardboard structures is often a basic line of thinkin
 
 But let's amp up the situation further by considering Leyline of Anticipation (or its colorless counterpart, Vedalken Orrery). Sudden Disappearance becomes a lot more dangerous at instant speed. What if, during the time your nonland permanents are Disappeared, something... drastic... were to alter the board? Like, say, a Magus of the Disk blowing up the world? In response to the Magus's trigger, instant-cast Sudden Disappearance. All your stuff vanishes, including the Magus, even though its doomsday ability is still on the stack. By the time your nonland permanents reappear, the scales will be tipped in your favor.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl178_3Cards1.jpg) 
+![](https://i.ormos.uk/f9/c6/f9c6b6c9d219e3db8ddd7a8c8ccddf03df356d8142890c1c4f57b2e7ff8129a4.jpg)
 
   
 
@@ -309,7 +309,7 @@ Angelic Chorus, Words of Worship, and Elixir of Immortality rounded out the deck
 
 Obviously, that attempt is just a second offering of Sudden Disappearance's well of possibilities. Here comes another stab. See, I noticed that Sudden Disappearance could enable a situation in which my opponent controlled no creatures. Even if it was a temporary emptiness, a window of creaturelessness still existed.
 
-![](http://media.wizards.com/images/magic/daily/ftl/rfgfhjoidsgfbdshjnfyhjsgfhfd.jpg) 
+![](https://i.ormos.uk/46/af/46afb283b45576793735521a71e6bb6c2e537fd9653df9c2e989e93250566ac2.jpg)
 
 Sudden Disappearance | Art by [Cliff Childs](https://web.archive.org/web/20120119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Cliff+Childs%22])
 

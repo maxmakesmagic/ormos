@@ -99,7 +99,7 @@ There is no better feeling than having the entirety of a new set virtually laid 
 
 I am going to be headed to a local game store—New World Manga in Livingston, NJ—this weekend for my first chance to play with the cards. I played there for my first experience with *Innistrad* Sealed Deck and did very well with a super-aggressive red-white deck that curved from cheap creatures into efficient removal. We have seen that aggressive white approach win many byes over the past few months of Limited Grand Prix, but without six packs of *Innistrad* will there be enough creatures to fill out the roster?
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw179_guard.jpg)
+![](https://i.ormos.uk/a3/4f/a34f4789efe31bb588cea73dd623725dff27bae64f8b2b4b2f68644cbfd342b2.jpg)
 
 [Midnight Guard](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Guard) | Art by [Jason A. Engle](https://web.archive.org/web/20120127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+A.+Engle%22%5D)
 
@@ -121,7 +121,7 @@ While I was red-white at the start of the *Innistrad* format, my aggressive deck
 
 And look at the rest of the blue fliers there at common and uncommon! [Stormbound Geist](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbound+Geist) is a persistent pain for your opponents thanks to its undying ability. [Tower Geist](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Geist) is a really exciting compromise between the evoke and actual casting cost of a [Mulldrifter](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)—and is another candidate for first card drafted from *Dark Ascension* for me. One of the cards I am really excited about is [Saving Grasp](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saving+Grasp). I can see myself tearing through my deck with [Tower Geist](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Geist) and both ends of a [Saving Grasp](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saving+Grasp), but where I think the card really shines is with undying. The new mechanic is going to be at the center of many Limited Chess matches—and I am sure this is true in Constructed as well—as opponents attempt to parlay some combination of blocks and removal to deal with pesky undying creatures twice.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw179_grasp.jpg)
+![](https://i.ormos.uk/63/55/63555d689d70f20f0719831a25de73114ea7c02eb84fffc34f84b6d1ccbc04fa.jpg)
 
 [Saving Grasp](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saving+Grasp) | Art by [Matt Sterwart](https://web.archive.org/web/20120127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Matt+Sterwart%22%5D)
 
@@ -193,7 +193,7 @@ I know that I am 100% putting four copies of [Thought Scour](https://web.archive
 
 ...I am not going to curse...
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw179_cage.jpg)
+![](https://i.ormos.uk/d2/e7/d2e737744d413e608d2bc9ff143d1df3363bcae6d28db8c91ca1be7d799e733a.jpg)
 
 [Grafdigger's Cage](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafdigger%27s+Cage) | Art by [Daniel Ljunggren](https://web.archive.org/web/20120127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Daniel+Ljunggren%22%5D)
 

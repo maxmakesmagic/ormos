@@ -65,43 +65,43 @@ As we showed during our Comic Con panel, the *Dragon's Maze* guildgates feature 
 
 Click on the images to zoom out or zoom back in.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_az_close.jpg)
+![](https://i.ormos.uk/80/76/807646056ab37d0262f9d0c5ef0d51b546a2ba22f49fae68efa8a7c0738e3b86.jpg)
 
 Art by [Drew Baker](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22drew%20baker%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_bor_close.jpg)
+![](https://i.ormos.uk/13/9f/139fc4699fd752ccce158ab8485b7eeb7aad57977287264722db6a82a5b880aa.jpg)
 
 Art by [Noah Bradley](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22noah%20bradley%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_dim_close.jpg)
+![](https://i.ormos.uk/aa/15/aa15bcc882ee3600397c965df01703acc558c0d2f71de8139d39e029ea0660e5.jpg)
 
 Art by [Cliff Childs](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22cliff%20childs%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_gol_close.jpg)
+![](https://i.ormos.uk/42/7d/427d467431c45f24c5a40c50a76c9531d1ed48e101f4853eb31b8c3d8a32021e.jpg)
 
 Art by [Eytan Zana](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22eytan%20zana%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_gru_close.jpg)
+![](https://i.ormos.uk/4f/56/4f566e34083763540b583d4791f418574941a9e8a8a50b76a618cb72491f6f04.jpg)
 
 Art by [Randy Gallegos](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22randy%20gallegos%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_izz_close.jpg)
+![](https://i.ormos.uk/43/bc/43bc689e5d5380e228b2c1d4b9709b0f4447e67003213ae11b2db671baf14996.jpg)
 
 Art by [Noah Bradley](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22noah%20bradley%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_orz_close.jpg)
+![](https://i.ormos.uk/64/2c/642c84b3b711b4703c1cafc9f62e93644325944435de041fccde6d82abde6859.jpg)
 
 Art by [John Avon](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22john%20avon%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_rak_close.jpg)
+![](https://i.ormos.uk/2a/c5/2ac5272b135a0e293724524ab9bf164ba3468bfd8a524d358f8994239d8719ed.jpg)
 
 Art by [Eytan Zana](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22eytan%20zana%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_sel_close.jpg)
+![](https://i.ormos.uk/1d/81/1d8137fe55619d5c9b32bbe5222e1475952ffced2f213aa48189a01c3b23ce36.jpg)
 
 Art by [Howard Lyon](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22howard%20lyon%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1213_sim_close.jpg)
+![](https://i.ormos.uk/69/1b/691b663e2e5d4f05d51c9e16ba594f5f0b00ea23bb41bd9827d1edf431a72bf1.jpg)
 
 Art by [Svetlin Velinov](https://web.archive.org/web/20130417000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22svetlin%20velinov%22])
 
@@ -111,7 +111,7 @@ Art by [Svetlin Velinov](https://web.archive.org/web/20130417000000/http://gathe
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

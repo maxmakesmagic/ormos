@@ -58,7 +58,7 @@ That includes a loaded Team USA. With Joel Sadowsky, Neal Oliver and Tom Martell
 
 That's where 19th-ranked Shaun McLaren and No. 10 Alexander Hayne come in. Along with Hunter Platt and Justin Richardson they make up Team Canada, a strong group in their own right. They conspired with the Americans from the beginnings to form a North American alliance, and they formed the basis of a group furiously preparing for the World *Magic* Cup.
 
-**![](http://media.wizards.com/2015/events/gppit15/GP_PITT_15_USA.jpg)**  
+**![](https://i.ormos.uk/5a/ad/5aadf5f7b19bc86844aecca2aac5c39e72fe990313e1060d26e33b9b2ae5edb4.jpg)**\
 *Team USA captain Mike Sigrist, along with teammates Joel Sadowsky, Tom Martell, and Neal Oliver, talk to Brian David-Marshall at Grand Prix Pittsburgh about their World Magic Cup plans.*
 
 The team didn't stop there. Italy, with pros Marco Cammilluzzi and Andrea Mengucci, joined up next, followed by Brazil and its captain and hall of famer Paulo Vitor Damo da Rosa. It's a large team, but one Oliver believes will pay off for everyone involved.

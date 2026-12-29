@@ -66,7 +66,7 @@ For Gerson, the thrill of flexing his might abroad waned, but that doesn’t mea
 
 And Field, who runs a shop in Jo-burg called “Top Deck,” has his own interests as well. After the main event ends for him, he’ll be off the artist alley. “The artists here are great,” he said. And in particular, he wanted Kiernan Yanner to sign his Valakut, the Molten Pinnacle. “Valakut is a special card for me. I qualified for my first Worlds with in when it was back in Standard.” So he was off to unlock that achievement. The unparalleled amount of artists here gives everyone the opportunity to get sketches, a signature, or even just chat with their favorite artists.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/scotttheunssteve.jpg)
+![](https://i.ormos.uk/d9/c0/d9c0b567114a2b3c502a1d95041286e940e81e270a3f135938519b2a3520e881.jpg)
 
 After this week in Vegas, the four South Africans will continue their vacations in various ways. Some will head to Mexico, while Field will be heading back to collect his wife back home before the two whisk off to Southeast Asia. After playing in Grand Prix Singapore, the Field and his wife will head to Phuket. Balancing *Magic* travel and a family can be hard when the Grand Prix events are so far away, but when you plan it right, you get to have a “second honeymoon” with your wife—and Field is pumped about that.
 
@@ -80,7 +80,7 @@ The player known by most as the godfather of New Zealand *Magic*, Chris Williams
 
 Those days are long gone. *Magic* has thoroughly penetrated New Zealand, and this event for Williams serves as a look to the next generation of players. He always saw himself as a community builder, so this is nothing new. “I remember the days of the tournaments where someone couldn’t play because someone had to run the event. That someone was always me.” Williams always put the community first.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/chriswilliams.jpg)
+![](https://i.ormos.uk/50/c2/50c2ac4cc1cd844a856f4305446120eb3eb75fa16f4a6a4876b9a2cacc9f3dc1.jpg)
 
 He told me, “It’s not about where you travel; it’s who you meet along the way.” Rather than talk about himself, he was quick to point out all the other players who made the trek and represent his corner of the world. There’s Sarah Crisp who was able to join this Grand Prix together with a business trip; AJ Cross, who traveled here for the benefit of podcasting; and Tony Matthews, who despite not having traveled outside Oceania before for *Magic*, was 7-0.
 
@@ -94,7 +94,7 @@ Chung needs four more Pro points (counting the points from Pro Tour *Magic Origi
 
 “Staying with people you know, makes everything so much better,” Chung said. And that was surely a big factor in getting Harnden to tell his work his vacation had just doubled.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/jasonandsimon.jpg)
+![](https://i.ormos.uk/f2/78/f2787f1af4a36cd0bade845c10453944488d218655ac46824497fa60cc1e3fc5.jpg)
 
 What are the non-*Magic* activities of this vacation anyway? They’ve already been to an amusement park in LA—“even though I don’t like roller coasters” Chung chided—but Harnden has a unique want on this trip. “I’m here for burgers and more burgers,” he said. “My friend back in New Zealand and I love burgers, so I’ve been teasing him by posting pictures at every burger joint we go to and adding #burgerswithoutbrendan.”
 

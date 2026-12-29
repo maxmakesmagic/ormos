@@ -179,7 +179,7 @@ A deck that caught the coverage teams eyes early was an odd looking Blue-Black d
 "We had our nationals late in September, and after that I started building decks to test for the new Standard. I tested a bunch of decks but what I've come up with so far seems really good and we are three people playing it here in Warsaw this weekend", he explained.
 
   
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d2highlights_Roman.jpg)  
+![](https://i.ormos.uk/e6/d4/e6d42a7d380fd0a12c2b10d1f8d048ccaea1e894936c96151d2e96a851c28727.jpg)\
 *Valentin Roman looks happy after piloting his Blue-Black midrange deck to an 8-0-1 record on Day One.*
 
   
@@ -201,7 +201,7 @@ A deck that caught the coverage teams eyes early was an odd looking Blue-Black d
   
  While Day Two ended up being a rough ride for the Romanian captain, his deck sure looks sweet.
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d2highlightsRomansdeck.jpg)  
+![](https://i.ormos.uk/8d/51/8d51cf3f65963e2fa530264dad1469e50080a02da1dae6b678b2240fa26bc290.jpg)\
 *Black and Blue midrange cards combined with a sweet reanimation engine make up the core of Valentin Roman's deck.*
 
 <section class="archive-deck" data-deck id="valentin_romans_sultai_reanimator_st_place_grand_prix_warsaw">
@@ -333,12 +333,12 @@ A pretty sweet warm-up for the upcoming Grand Prix in Lyon, and for the World Ma
 
 We hinted at it already in the introduction to this article – this weekend had been a lot about energy. And not in the way of players have more mental stamina and high spirits, but rather than the energy based decks doing really well. The finals was no exception and in a classic battle between Four-Color Energy and the more classic Temur Energy deck Jean-Emmanuel Depraz took the title from Valerio Luminati. After switching gears from attacking with two copies of Long Tusk Cub in game one to building loads of energi and slowly grinding out the victory with Thopters from a [Whirler Virtuoso](https://web.archive.org/web/20171112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) in game three. Even carefully holding [The Scarab God](https://web.archive.org/web/20171112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) in his hard to play around [Confiscation Coup](https://web.archive.org/web/20171112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup) from his opponent. Impressive play and an impressive showing of Four-Color Energy!
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d2highlights_Handshake.jpg)  
+![](https://i.ormos.uk/df/39/df39d73b772d90a0a4bbeac198b6a8b8f694347209b4c284c5bfe66dcb5448ab.jpg)\
 *Nothing seals the deal after a long weekend of Magic as the handshake congratulating the winner of the tournament.* 
 
 Handshakes and hugs were all around after Depraz happily raised the trophy in a energetic manner. In a final between two young players with no previous top finishes it was the 22-year-old Frenchman who ended up having the most energy left after the match finished.
 
-![](https://media.wizards.com/2017/events/gpwar17/WAR_d2highlights_Winner.jpg)  
+![](https://i.ormos.uk/16/65/1665f8dc174e9dd4c9f03477ed94701fa2166c4cd9c0615961f432b552dd6186.jpg)\
 *Jean-Emmanuel. A happy, but tired winner with just enough energy left to lift the trophy.*
 
 Perhaps Martin Jůza summed up the weekend best with a tricky homework for the coverage team’s own mathematician Frank Karsten.

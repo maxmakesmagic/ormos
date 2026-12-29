@@ -63,7 +63,7 @@ render_recovery: []
 ---
 # Renewal Rewards and Events
 
-![Renewal](https://media.wizards.com/2019/images/daily/renewalrewards2.jpg)
+![Renewal](https://i.ormos.uk/ed/93/ed93bcad8b6ab3a1ed4d67eef51268a99e2b600c7f17caf9fa87f705e3638f99.jpg)
 
 With a new card set, on a new Plane, and a new Standard environment, we want to give you a warm welcome to*Throne of Eldraine*. This means special events and rewards leading up to its release on*MTG Arena*, and then we keep the party going with even more earnable rewards after September 26.
 

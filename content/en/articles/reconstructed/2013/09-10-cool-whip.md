@@ -97,7 +97,7 @@ Each of the five Gods in *Theros* wields a weapon.
 
 For Heliod, his mighty sun spear. For Thassa, her alluring bident. For Purphoros, his mountain-carving hammer. For Nylea, her steady bow.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc264_1_2qb18o42y5.jpg)
+![](https://i.ormos.uk/e7/85/e785d76f6e843247bd263eddde1244f5d8444c48e44cf1910b2c1257e20cb016.jpg)
 
   
   
@@ -132,7 +132,7 @@ To make everything even worse for your opponent, it even grants your creatures l
 
 In addition to aggressive mirrors, this can also certainly be a good tool in midrange decks against aggressive decks. Often, all you're trying to do is buy time—perhaps through gaining life—and exhausting the aggressive deck's resources. This deck does that admirably.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc264_2_09hjdd66g.jpg)
+![](https://i.ormos.uk/cf/6b/cf6bcdf0067cc44126500b2a020aeac4693a53f0575b2ca6ac000bd6ed3458d0.jpg)
 
 Whip of Erebos | Art by [Yeong-Hao Han](https://web.archive.org/web/20130910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Yeong-Hao+Han%22%5D)
 
@@ -389,13 +389,13 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20130910000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20130910000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/18/f5/18f52ef2554fdb34287a19560a100b834233667bf3758320f81b0c4fe4803b12.png)](https://web.archive.org/web/20130910000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](https://i.ormos.uk/dc/ea/dcea57a3302af9bc26084178e0203cc27eaa7475c09614b8e6aadff81e8dfccf.png)](https://web.archive.org/web/20130910000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  

@@ -114,7 +114,7 @@ This lesson takes us back to 2013 and the expansion *Gatecrash*, the second set 
 
 It was nothing special, a card designed to be played in Limited and maybe casual Constructed at most. Little did we know that this card would be one of the most influential in the set. Why? Because of this guy.
 
-![](http://media.wizards.com/2016/images/daily/cardart_GTR_Totally-Lost.jpg)
+![](https://i.ormos.uk/e5/0c/e50c9c2f4b133ca52e1980bdd91073ec4b459baade1abfe22061be8b12a7e41f.jpg)
 
 [Totally Lost](https://web.archive.org/web/20160606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Totally+Lost) | Art by [David Palumbo](https://web.archive.org/web/20160606000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Palumbo%22%5d)
 
@@ -124,7 +124,7 @@ His name is Fblthp. He was just a little Homunculus lost in the big city. Player
 
 As players explore their choices, they are searching for things to bond with. They want to find a piece of the game to call their own. In *Magic*, players bond over cards and characters, sometimes over a single image.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KTK_Savage-Punch.jpg)
+![](https://i.ormos.uk/0b/03/0b03e261a675b05ad4b1a620d2d5c234feb53df33791e2e6332f0e6e8e651f0f.jpg)
 
 [Savage Punch](https://web.archive.org/web/20160606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) | Art by [Wesley Burt](https://web.archive.org/web/20160606000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -194,7 +194,7 @@ Your players don't need to love everything, but they need to love something. Som
 
 Our next lesson takes us back to May 2012 and the expansion *Avacyn Restored*. In it, we had a devil planeswalker named Tibalt. Now, at the time we 'd made a number of planeswalkers, some costing three mana, some four, some five, and some six, but we'd never made one that cost two. What if we made Tibalt a two-cost planeswalker? It's important to note that costing two mana served nothing about the card or the character. We just did it to see if we could.
 
-![](http://media.wizards.com/2016/images/daily/cardart_AVR_TIbalt-the-Fiend-Blooded.jpg)
+![](https://i.ormos.uk/b3/4b/b34b0ee68b04d0115420c4648227a9fe5c3f4a41aaa43d1677c9b4c10b5a632d.jpg)
 
 [Tibalt, the Fiend-Blooded](https://web.archive.org/web/20160606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tibalt%2C+the+Fiend-Blooded) | Art by [Peter Mohrbacher](https://web.archive.org/web/20160606000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter+Mohrbacher%22%5d)
 

@@ -90,7 +90,7 @@ Not in the way Gideon meant it, not like the battle cry, but for the deepest par
 
 In her rush to planeswalk here to Bala Ged, Nissa hadn't thought about what she would find when she arrived—aside from Khalni Heart, where she was convinced the soul of Zendikar would be waiting for her.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Blighted-Woodland.jpg)
+![](https://i.ormos.uk/61/01/6101f8fb68acf68b9d27ebe9d077d0a824d5e81d2508de93ae8d42feae430418.jpg)
 
 [Blighted Woodland](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Woodland) | Art by [Jason Felix](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -108,7 +108,7 @@ Yet somehow it was real.
 
 The land wasn't ruined—it had been entirely consumed.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_6R0jNH68W2.jpg)
+![](https://i.ormos.uk/55/ea/55eafe26417f81d85333bc264b5edd6b577578e7016eb505753a65ad30241879.jpg)
 
 [Crumble to Dust](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumble+to+Dust) | Art by [James Paick](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -128,7 +128,7 @@ Nissa could see it all, she could hear it, she could even smell her mother's ste
 
 Nissa could see herself slipping off into the shadows. She turned away from the sight, from the elf she had been. She hadn't thought of that elf in a long while. In fact, she had done all she could to forget that elf. That elf had made so many mistakes—horrible mistakes—after leaving this village. Mistakes that still haunted Nissa, mistakes that would haunt her forever.
 
-![](http://media.wizards.com/2015/images/daily/s70ry4r7_kMb0Qu9sPY.jpg)
+![](https://i.ormos.uk/15/4d/154d5f09d60a960e9813dd39c546c0102d0bcc6ceda97ebb917452c60ed9e7f2.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -144,7 +144,7 @@ All the distance Nissa put between herself and her village didn't seem to matter
 
 Everything was suddenly familiar. Even though the land was a solid mass of monotonous white corruption, she knew exactly what path she was cutting through the Tangled Vales; she had hunted here countless times. She knew where to step to avoid the traps the packs of humans set for the gnarlids—and she skirted them even though they weren't there, even though she tried to stop her feet from responding to the unwelcome reminiscence. Her knees instinctively braced themselves to climb a hill that didn't exist. And when she had taken enough steps to have reached the hilltop, her mouth watered and her stomach growled, anticipating she would make a snack of the thick-growing mushrooms at the summit as she always did. Then, when she heard the shrill chatter of a gomazoa, she ducked to avoid it—the ghost of a memory of a deadly hunter.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Guard-Gomazoa.jpg)
+![](https://i.ormos.uk/d8/8c/d88ced00877d5b1bd90d32eaad23bcef680a0dce845fd0ea3c62d3ca2e57c945.jpg)
 
 [Guard Gomazoa](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guard+Gomazoa) | Art by [Rob Alexander](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Rob+Alexander%22%5d)
 
@@ -160,7 +160,7 @@ There was more force inside her. More power that she could—*no*. Nissa swallow
 
 She was not that elf. This was not that Bala Ged. And the thing in front of her wasn't a gomazoa. It was an Eldrazi.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_yjPnehkwMJ.jpg)
+![](https://i.ormos.uk/91/1d/911dac85a2cc2c5262bf07d0bb2e25da75520c626a46ba357e96ee056035e8c4.jpg)
 
 [Rush of Ice](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Ice) | Art by [Deruchenko Alexander](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Deruchenko+Alexander%22%5d)
 
@@ -184,7 +184,7 @@ This kind of tracking was effortless for Nissa—the ranger elf she used to be h
 
 When she realized that's where she was headed, Nissa slowed just slightly. A shiver ran down her spine at the thought of the territorial, reptilian beasts.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Surrakar-Marauder.jpg)
+![](https://i.ormos.uk/7e/c1/7ec17bb55acdf5de2a5ffe1777126b623ebba98b33970f3d500cb91191d7bae8.jpg)
 
 [Surrakar Marauder](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrakar+Marauder) | Art by [Kev Walker](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 
@@ -212,7 +212,7 @@ The narrow tunnel opened to reveal a cavern washed in a bluish glow. That was od
 
 Her breath caught and her mind reeled, trying to assemble the pieces of what she was seeing. The blue light was coming from a tight circle of hedrons linked together with a network of crisscrossing, glowing leylines of power. The leylines were arranged in a pattern she had never seen before—it was unnatural.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_pPT2qjNnun.jpg)
+![](https://i.ormos.uk/db/ef/dbefce4f5eb705f898949f80d68399f628fd1c0e031d893f30b121b9cb483a37.jpg)
 
 [Reclaiming Vines](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclaiming+Vines) | Art by [Bastien L. Deharme](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Bastien+L.+Deharme%22%5d)
 
@@ -248,7 +248,7 @@ Gasping to reclaim the breath that had been knocked out of her, Nissa pushed her
 
 She tumbled and rolled across the cave floor, landing on her back—looking straight up at a demon.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_VxY1TFS7My.jpg)
+![](https://i.ormos.uk/28/0f/280f80ef0d747dbed93d1e03a25f6e99ed978570ba247790fb2e2b815d20e309.jpg)
 
 [Ob Nixilis Reignited](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) | Art by [Chris Rahn](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rahn%22%5d)
 
@@ -264,7 +264,7 @@ As her blade clattered onto the rock, the demon threw the weight of his body at 
 
 Nissa struggled against his weight. He was nearly three times her size, so he would have the advantage—or at least he would believe he had the advantage. Elves were among the lightest of the races on Zendikar, but a well-practiced elf could take down any of the heavier races—or creatures—of the world. And Nissa was a well-practiced elf, or at least she had been. The elf she was before, the one who had lived here on Bala Ged, had once grappled with a spiked baloth and come out victorious.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M13_Spiked-Baloth.jpg)
+![](https://i.ormos.uk/a6/c7/a6c72671f33e81941b67c04144b916626043a5f6a606e9a4515b85a1ae3b2c87.jpg)
 
 [Spiked Baloth](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiked+Baloth) | Art by [Daarken](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -306,7 +306,7 @@ Nissa tensed. Was he a Planeswalker, too? He must be. She focused her senses on 
 
 "Perhaps it was because Nahiri was afraid to face me, worried that once this is done, I will wield more power than any single Planeswalker has controlled in a very long time." The demon glanced back at the flower, and Nissa followed his gaze, her heart beating for Zendikar. "The power of an entire world will all be mine."
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Ob-Nixilis-Unshackled.jpg)
+![](https://i.ormos.uk/55/37/55373d3b31e3cb63a9d472659f69cc6868459625feb6ee6802ee038771c60ab9.jpg)
 
 [Ob Nixilis, Unshackled](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+Unshackled) | Art by [Karl Kopinski](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -340,7 +340,7 @@ Nissa nodded past him to Khalni Heart, an excuse to survey the ring of hedrons. 
 
 "Yes," Nissa said. "Me." She charged.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Nissa-Revane.jpg)
+![](https://i.ormos.uk/96/f8/96f86a6f416a19c936552e3137d09fb224e43a98cbca73136a7af1627baa0f0c.jpg)
 
 [Nissa Revane](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane) | Art by [Jaime Jones](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -364,7 +364,7 @@ Now was Nissa's only chance. She saw what she had to do, and she tapped into her
 
 He lunged after her, but he hesitated between Nissa and the precariously teetering hedrons. She saw the doubt in his eyes and then the flash of decision as he launched himself at the nearest angular stone, wrapping his thick arms around it, straining to hold it up.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Khalni-Heart-Expedition.jpg)
+![](https://i.ormos.uk/a5/25/a5258748ae72b5815059f6504ea854e78dfaa48f8f76dae6dd9dac35afe70e40.jpg)
 
 [Khalni Heart Expedition](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition) | Art by [Jason Chan](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -404,7 +404,7 @@ But now she did.
 
 She had learned from Zendikar. She could see the patterns and connections, she could feel the bigger picture. This cave, these hedrons, the power of Khalni Heart, the draining essence of the demon. She could also see the whole of Zendikar, the Eldrazi, the other Planeswalkers, the camp of survivors. And she could see the Multiverse, all of the myriad worlds.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Blinkmoth-Nexus.jpg)
+![](https://i.ormos.uk/46/c1/46c1917b43ab6d0162ef9da602ec77215d56ee555470ada4f038afc1f9e0e889.jpg)
 
 [Blinkmoth Nexus](https://web.archive.org/web/20151007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) | Art by [Sam Burley](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -444,7 +444,7 @@ When she reached the surface, Nissa's feet touched down on a soft, lush carpet o
 
 Nissa looked up at her friend. Ashaya sent a surge of fervor down to Nissa, and Nissa sent her own essence back. They were one, and also they were each their own, stronger for the power they shared. Now it was time to use that power to save Zendikar.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_TOK_Ashaya-the-Awoken-World.jpg)
+![](https://i.ormos.uk/a2/0a/a20a293b1937d74c5514ab476f2a6f68a385c91577d89d23fa25248fc2f6a031.jpg)
 
 Ashaya, the Awoken World | Art by [Raymond Swanland](https://web.archive.org/web/20151007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 

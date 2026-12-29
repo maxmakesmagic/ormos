@@ -95,7 +95,7 @@ And if you're lucky or good enough to make the Top 8 of your Game Day, you get t
 
 Additionally, the winner of *Dragons of Tarkir* Game Day at each store will receive an exclusive playmat.
 
-![](http://media.wizards.com/2015/images/daily/playmat_i3xVVn6CM8.jpg)
+![](https://i.ormos.uk/5b/6b/5b6b3d7a12f585892d4eab6d4638ba3a447257d307736ce4a3b52d84cee31c58.jpg)
 
 # Buy-A-Box
 

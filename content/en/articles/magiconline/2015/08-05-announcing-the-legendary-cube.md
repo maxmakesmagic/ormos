@@ -69,11 +69,11 @@ render_recovery: []
 
 Commander is a blast and[the recently announced *Commander (2015 Edition)*](/en/articles/arcana/2015/08-05-announcing-magic-the-gatheringcommander-2015) is sure to be awesome. While there aren’t many things that are more fun than leading an army of creatures into battle with a Legend at the forefront, we’ve come up with a great new way to play on *Magic Online* for anyone who’s a fan of *Magic*’s most powerful creatures and game-changing spells, all wrapped up in one legendary package. Today, we’re happy to announce the *Legendary Cube*, coming to *Magic Online* on November 18, 2015!
 
-![](http://media.wizards.com/2015/mtgo/Legendary_Cube_Logo_v2.png)
+![](https://i.ormos.uk/86/cb/86cb2acf8df6611bdec322ddf79fb5493c30cb0f7837935b3e9a4d070a5fd5bd.png)
 
 You might have guessed it from the name, but for the initial run of the *Legendary Cube*, every creature will be legendary. When legendary creatures enter the battlefield, they are an immediate threat, possessing effects so powerful that they can alter the fundamental rules of *Magic*. In this Cube dominated by legendaries, a clash of titans—legendary against legendary—will be the most effective way to battle, comboing together huge splashy effects into an overwhelming onslaught against your opponent. The drastically different take on play style isn't the only thing that sets this Cube apart from our current Cubes in rotation—this time around you'll be able to win cards from the Cube for your collection.
 
-![](http://media.wizards.com/2015/mtgo/Legendary_Cube_Prize_Pack.png)
+![](https://i.ormos.uk/f3/e5/f3e5697a5ecfce49e7c9095962b552dc58ed1ba693c1f8de564c06e033736eb2.png)
 
 That’s the *Legendary Cube* Prize Pack. Traditionally, Cube Drafts have not awarded prizes outside of points that you can use as entry into another event. We’ll still be awarding Play Points with the *Legendary Cube*, but if you play well enough, you’ll also be rewarded with *Legendary Cube* Prize Packs that contains six cards from a selection of 149 cards. Many Prize Pack cards will be appear in the *Legendary Cube*, but there will be additional cards included that aren’t on the Cube list as well.
 
@@ -169,4 +169,4 @@ To show off the Legendary Cube, not only will we be releasing more information a
 
 **Available In:** *Legendary Cube* draft experience, *Legendary Cube* Prize Packs
 
-![](http://media.wizards.com/2015/mtgo/Legendary_Cube_Booster.png)
+![](https://i.ormos.uk/10/f2/10f274eb10edde1a17b6b58f42664d3895c771ccac151e8eb8b43be97747a91c.png)

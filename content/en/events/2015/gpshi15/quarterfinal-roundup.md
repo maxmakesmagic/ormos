@@ -56,7 +56,7 @@ Here’s a bite-sized look at all of the Quarterfinal matches. The odds-on favor
 
 # Yuki Matsumoto vs. Yuuki Ichikawa
 
-![](http://media.wizards.com/2015/events/gpshi15/QF_ichikawaVSmatsumoto.jpg)
+![](https://i.ormos.uk/a6/ad/a6ad12d96114d279aa83268753a7e3579e4e89e29d4f5b5fd4f05ce8d4b84086.jpg)
 
 This was set to be a match of tricky creature combat, with morphs and tricks on both sides.
 
@@ -70,7 +70,7 @@ The second game quickly became a creature standoff with [Disowned Ancestor](http
 
 # Akito Shinoda vs. Satoshi Yamaguchi
 
-![](http://media.wizards.com/2015/events/gpshi15/QF_shinodaVSyamaguchi.jpg)
+![](https://i.ormos.uk/4d/1d/4d1d4076aea883fcbdb6c5eb4d41363f8a3b91d77f3e43d72f3224b99a238b09.jpg)
 
 Yamaguchi drafted a hyper-aggressive red-green deck with [Valley Dasher](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valley+Dasher)s leading the charge. That put Shinoda’s Five-Color Goodstuff deck in the control role, and it seemed suited to it.
 
@@ -88,7 +88,7 @@ Again Yamaguchi mulliganed and this time he had nothing but lands to play for hi
 
 # Bo Sun vs. Shinji Nakano
 
-![](http://media.wizards.com/2015/events/gpshi15/QF_boVSnakano.jpg)
+![](https://i.ormos.uk/e9/61/e96153f5231210342115e961aba63b8762cf0dcabddda6fb94643cd08724be10.jpg)
 
 Two different takes on the Mardu Philosophy here. Bo’s deck is heavy on answers and has eyes on the late game, while Nakano looks to turn aggression into victory.
 
@@ -102,7 +102,7 @@ Nakano’s [Mardu Ascendancy](https://web.archive.org/web/20150111000000/http://
 
 # Junichi Yabuta vs. Chihiro Kawada
 
-![](http://media.wizards.com/2015/events/gpshi15/QF_kawadaVSyabuta.jpg)
+![](https://i.ormos.uk/43/93/4393807ca60f4a1f998bfc120adbf5284834d4c7288fda5522a553a2268ae75d.jpg)
 
 Yabuta’s deck was a Temur base packed with morphs and tricks. Kawada’s was a streamlined Abzan Warriors affair.
 

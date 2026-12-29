@@ -84,7 +84,7 @@ Once the clock strikes midnight—or rather, once the *Innistrad: Midnight Hunt*
 
 Upon reaching level 31, the Standard 2021 card sleeve:
 
-![Standard 2021 card sleeve reward](https://media.wizards.com/2021/images/daily/9cGp5PwRpLkJ.png)
+![Standard 2021 card sleeve reward](https://i.ormos.uk/76/4d/764df2e0872ceb2b34cdb631dc43597e5edc88b2dc166a3087617e5fa16fc94b.png)
 
 While the ten rare/mythic rare cards will be granted automatically when your shiny green renewal egg hatches for the hunt, the additional rewards are earned by leveling up your [Set Mastery—no additional purchase necessary—or Mastery Pass](/en/articles/uncategorised/2021/09-02-innistrad-midnight-hunt-mastery-details).
 
@@ -110,13 +110,13 @@ While we strongly recommend you checkout the aforementioned *Innistrad: Midnight
 
 As noted in the full mechanics article, when the game starts it's neither day nor night. When it becomes day, night, or day again (as these things tend to happen, in-game and otherwise) you will be shown a brief but impossible-to-miss visual indicator: a bright and golden sun for day, or a silvery full moon for night.
 
-![MTG Arena day indicator](https://media.wizards.com/2021/images/daily/nyGsTpdYJS85.jpg)
+![MTG Arena day indicator](https://i.ormos.uk/1b/70/1b7020608621b9eef897d0326c6de95b7878c3138bf5b080c52b1cd60485263a.jpg)
 
-![MTG Arena night indicator](https://media.wizards.com/2021/images/daily/keukDtCd3gYy.jpg)
+![MTG Arena night indicator](https://i.ormos.uk/56/6a/566a8b3b0bffe17e56838287206d364faa4dc2446c99c040106adda06993d5f3.jpg)
 
 And while our tabletop companions will equip you with a card that can be used to remind you of the rules for daybound/nightbound cards that can also be used to manually track the current game state, on *MTG Arena*, players need look no further than the icon to the left of their screen where our emblems enjoy watching the game unfold. Hover over (or tap and hold on mobile devices) the reminder image to display the full reminder text, as shown in the screenshot below.
 
-![MTG Arena night reminder text](https://media.wizards.com/2021/images/daily/9K5DnpR32YJ8.jpg)
+![MTG Arena night reminder text](https://i.ormos.uk/69/9e/699e4d6cfad0dc7fceb6b3fb1245383c57c041ebb667a3ec379550929e31f579.jpg)
 
 A few other important reminders:
 
@@ -127,11 +127,11 @@ A few other important reminders:
 
 The other mechanic to appear on transforming double-faced cards in our latest foray on Innistrad is disturb. Unlike daybound and nightbound, which dictate card transformations on the battlefield, disturb allows you to cast the card transformed from your graveyard by paying its disturb cost. On *MTG Arena*, cards in your graveyard with disturb will appear as a "near-hand castable" just to the right of the cards in your hand, similar to other mechanics like escape and flashback.
 
-![Disturb mechanic with near-hand castable](https://media.wizards.com/2021/images/daily/HqdVcJjN59aj.jpg)
+![Disturb mechanic with near-hand castable](https://i.ormos.uk/36/3d/363d11a1e84583448ef4e0319eeffb57b0dc7056dbf0785c176c0e54b317f973.jpg)
 
 When cast, the card will . . . well, transform as it's put on the stack, with a little extra spooky flare.
 
-![Disturb mechanic showing stack spooky flare](https://media.wizards.com/2021/images/daily/xnLu9CEWGX2y.jpg)
+![Disturb mechanic showing stack spooky flare](https://i.ormos.uk/ce/d7/ced78661815f4aaf9b532b2c79122504d40d2c5e6aeaa802c93a5a08691e6cc6.jpg)
 
 ## Coven
 
@@ -139,7 +139,7 @@ Coven is an ability word that's used to highlight abilities that get better if y
 
 Some coven abilities are triggered. Some coven abilities are activated. Some coven abilities let a card do more things as it resolves—but all require that you control three or more creatures with different powers. And on *MTG Arena*, we're never out of candles, as candles are what we use to designate a coven ability as it resolves.
 
-![Coven mechanic candle image](https://media.wizards.com/2021/images/daily/aFpA9Gi3OuUy.jpg)
+![Coven mechanic candle image](https://i.ormos.uk/31/8d/318da5de6ec7080bf463d47e44e2aaabdbbb39f844cc6692a06e9d0e0dbe0c1f.jpg)
 
 # Fall Cleaning
 
@@ -156,10 +156,10 @@ Both codes expire on Thursday, September 15 at 8 a.m. PT, so be sure to redeem t
 
 As featured in our *[Magic Showcase 2021](/en/articles/feature/2021/08-24-what-happened-in-magic-showcase-2021)*, there's a lot to look forward to in the upcoming year—and 2021 isn't over yet. We still have one more Standard set, *Innistrad: Crimson Vow*, for you to look forward to this year in addition to the four Standard sets we've announced for 2022.
 
-![Standard rotation graphic showing four announced 2022 sets](https://media.wizards.com/2021/images/daily/jjgJGDO870jvkg7.png)
+![Standard rotation graphic showing four announced 2022 sets](https://i.ormos.uk/b6/02/b60229b5d0b88403c3436485a839c533148bcb2ae8bdc915b7104c6230e8657a.png)
 
 And yes, we will be bringing some of the *Magic* from *Universes Beyond* to *MTG Arena*, starting with *The Lord of the Rings: Tales of Middle-earth*™ in 2023.
 
-![Gandalf artwork from The Lord of the Rings: Tales of Middle-earth(tm)](https://media.wizards.com/2021/images/daily/llHM3PBL8K.png)
+![Gandalf artwork from The Lord of the Rings: Tales of Middle-earth(tm)](https://i.ormos.uk/0a/41/0a4172b6634cd368967f3459298aba777d939012de3fbd58b3b2e42265707a3b.png)
 
 As for what else we have planned for 2022, well—that's a bit beyond the hunt we have planned for today. It's past midnight, somewhere!

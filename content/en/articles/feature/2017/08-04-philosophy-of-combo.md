@@ -103,7 +103,7 @@ There are lots of combos that are fun and powerful that can also be interacted w
 
 Healthy combos can be disrupted using cards that people commonly play, or require more than a turn, or give the opponent a window to do something.
 
-![Vizier of Remedies](http://media.wizards.com/2017/images/daily/cardart_AKH_Vizier-of-Remedies.jpg)
+![Vizier of Remedies](https://i.ormos.uk/65/82/6582c145616130aab67fae65c9b5237f7f59a664c28a033efdc264ccbface37c.jpg)
 
 [Vizier of Remedies](https://web.archive.org/web/20170804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) | Art by [Randy Gallegos](https://web.archive.org/web/20170804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Randy+Gallegos%22%5d)
 
@@ -133,7 +133,7 @@ We like combo existing in Standard, but we have to be careful with how strong an
 
 Part of what we do in Play Design is keep up with real-world Standard. This allows us to react to player feedback and solve potential problems with future sets. Pro Tour *Hour of Devastation* was last weekend, and many of us met at Play Design team member Andrew Veen's House for a Pro Tour viewing "party." Being in the same room together allowed us talk about decks and plays as they were happening on coverage. It was exciting to see the all the cool plays together as a group and discuss what cards players could draw to get out of certain situations or what plays we would have made differently. Viewing parties are my favorite way to watch coverage. Friends and community are part of what makes *Magic* one of the greatest games in the world.
 
-![From left to right: Ben Hayes, Michael Majors, Glenn Jones, Andrew Veen, Melissa DeTora, Bryan Hawley, and Pete Ingram](http://media.wizards.com/2017/images/daily/PD20170803_PT.jpg)
+![From left to right: Ben Hayes, Michael Majors, Glenn Jones, Andrew Veen, Melissa DeTora, Bryan Hawley, and Pete Ingram](https://i.ormos.uk/ac/c2/acc2dd9be51b10cd5166ca579d56192d974a250c35d902776f3208afac443c6e.jpg)
 
 *From left to right: Ben Hayes, Michael Majors, Glenn Jones, Andrew Veen, Melissa DeTora, Bryan Hawley, and Pete Ingram*
 

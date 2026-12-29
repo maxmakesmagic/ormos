@@ -85,7 +85,7 @@ Since his 9th place finish at Pro Tour *Theros* with Black White, Chapin has bou
 
 "This time around it's the big surge in RW Burn and RG Monsters, where Mono Black significantly better," Chapin said. "Grey Merchant is incredible where [Blood Baron](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa) is just ok. That and untapped lands."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/monob.JPG)  
+![](https://i.ormos.uk/50/18/5018658e83abc9851190373143d5726704c110cd76f16002a4ab8fb4e0986503.jpg)\
 *If you've been playing Standard any time in the last 6 months, this should be a pretty familiar sight out of Mono Black Devotion.* 
 
  
@@ -110,7 +110,7 @@ Well.
 
 Chapin wanted to play either Black White or Esper Control. Meanwhile, Luis Scott-Vargas was on Esper or Mono Black. No. 8 Josh Utter-Leyton and Eric Froehlich each had takes on the black deck as well. But in the end, Paul Rietzl—who made Top 8 at Pro Tour *Theros* with the same deck Chapin finished 9th with—cast the deciding vote.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/monob-chapin.JPG)  
+![](https://i.ormos.uk/62/8b/628bad201f94e0fcde65e7f477c637443f4c365631cc6e73a719dc5aa03a42aa.jpg)\
 *Hall of Famer Patrick Chapin stuck with Mono Black this weekend...and with very good reason.* 
 
  

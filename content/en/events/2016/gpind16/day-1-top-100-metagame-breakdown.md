@@ -56,7 +56,7 @@ The numbers are in, and Top 100 after the close of Day 1 at Grand Prix Indianapo
 
 <table><tbody><tr><td><strong>Archetype</strong></td>&#10;			<td><strong>Quantity</strong></td>&#10;		</tr><tr><td>Affinity</td>&#10;			<td>10</td>&#10;		</tr><tr><td>Abzan</td>&#10;			<td>8</td>&#10;		</tr><tr><td>Bant Eldrazi</td>&#10;			<td>8</td>&#10;		</tr><tr><td>Jund</td>&#10;			<td>8</td>&#10;		</tr><tr><td>Burn</td>&#10;			<td>7</td>&#10;		</tr><tr><td>Death's Shadow Zoo</td>&#10;			<td>6</td>&#10;		</tr><tr><td>Infect</td>&#10;			<td>6</td>&#10;		</tr><tr><td>Ad Nauseam</td>&#10;			<td>4</td>&#10;		</tr><tr><td>Other</td>&#10;			<td>43</td>&#10;		</tr></tbody></table>
 
-![](http://media.wizards.com/2016/events/gpind16/GP-Indy-Top-100.jpg)
+![](https://i.ormos.uk/c2/64/c264e835ba65a53726f9bdafc15b9510729dfc4156ae90d71657bf553efdc04f.jpg)
 
 A few things stand out here.
 

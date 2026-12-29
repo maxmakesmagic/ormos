@@ -58,20 +58,20 @@ StarCityGames celebrated the occasion by bringing in an all-star roster of Comma
 
 **Sheldon Menery** 
 
-**![](http://media.wizards.com/2015/events/gpatl15/GP_ATL_15_Sheldon.jpg)**  
+**![](https://i.ormos.uk/d8/59/d8597197a6c07a5c9864d599ba4167b7bd3cdf73f9a405e10cb434e2fc4ae334.jpg)**\
  “The Golgari one [*Plunder the Graves*](/en/articles/feature/2015/11-06-commander-2015-edition-decklists) is super sweet. I like what it does, which is all about making a bunch of beefy creatures and, if they’re killed, reanimating them.”
 
 **MJ Scott**
 
-**![](http://media.wizards.com/2015/events/gpatl15/GP_ATL_15_MJ.jpg)**  
+**![](https://i.ormos.uk/95/50/9550e2911ddb6e524818a6b24ed15415d523e37758f04e8e9d7e939ea792e028.jpg)**\
  “Meren of Clan Nel Toth. The Necromancer. I like to play black, but there wasn’t a mono-black deck so that’s the one I want. Then again, that’s the one my five-year-old wants, so they’ll probably win. That’s okay, Daxos The Returned has a better look and some spunk.”
 
 **Sam Reed**
 
-**![](http://media.wizards.com/2015/events/gpatl15/GP_ATL_15_Reed.jpg)**  
+**![](https://i.ormos.uk/87/ef/87ef8e3b6db409e3dcc8cfdd62e7e87214d47c42d5c73d797977d256a6aa6898.jpg)**\
  “The white-black [Daxos the Returned](https://web.archive.org/web/20151114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daxos+the+Returned) deck. It’s no the most powerful but it is the most flavorful. Plus my first Commander deck was white-blue Daxos, so I’m looking forward to playing with the new version.”
 
 **Bennie Smith**
 
-**![](http://media.wizards.com/2015/events/gpatl15/GP_ATL_15_Bennie.jpg)**  
+**![](https://i.ormos.uk/77/ab/77ab6ab1c3c6b54954291c05b41451bd3e9212fa6067153e79319208e91abda6.jpg)**\
  “The red-white deck (*Wade into Battle).* It makes you think outside of the Boros box. Usually the Boros commanders want you to play aggressive small creatures, but this one wants you to play big creatures. It’s got my wheels turning, plus it has [Blade of Selves](https://web.archive.org/web/20151114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+Selves).”

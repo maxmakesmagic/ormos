@@ -87,7 +87,7 @@ Josh Utter-Leyton, No. 13 Ranked Player and one of the many elite players of tea
 
 "I think that's true," Utter-Leyton said. "Block is always about brand new, fresh formats. It's really hard to come up with something new in explored formats. Block is great for figuring out something new – it's not about tuning the best decks against each other."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/wrapter.jpg)
+![](https://i.ormos.uk/55/8b/558bd862ab45afb68ededb3e6f2a4e33d9d34aaa466b3db77a8d354d3c7bfb5c.jpg)
 
 *No. 13 Ranked Player Josh Utter-Leyton feels that Block Constructed is, indeed, a brewer's paradise.* 
 

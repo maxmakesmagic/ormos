@@ -616,7 +616,7 @@ The judges have transformed from a herd of zebras into a black hole (as head jud
 
 Distraction for your opponent or not, the bunny ears are a nice touch.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/bunny%20ears.jpg)
+![](https://i.ormos.uk/31/17/3117064875890da36c42f6cc8a182ae4612fcde31a38d9d1eb903b95f3bbe4c7.jpg)
 
 What happens if someone can't read anymore?
 
@@ -724,7 +724,7 @@ Brad Nelson 2, Gabriel Nassif 0
 
     *by Bill Stark*
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/blogfriends.jpg"></div>&#10;&#10;			<div><i>Brad Stryczek, Bill Gagliardi, EJ Garvine, Kevin Gruber</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/bc/33/bc3327bc71663a1944d6fa1aaa912833d6e2c3617003883b9497b16624f59ae2.jpg"></div>&#10;&#10;			<div><i>Brad Stryczek, Bill Gagliardi, EJ Garvine, Kevin Gruber</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 *Magic* has always been a social game, and nothing brings that more into focus than a nearly 2,000 person Grand Prix featuring gamers from all over the world. It wouldn’t be a coverage weekend if we didn’t highlight one of those stories, and a good one popped onto the radar early in the day. Brad Stryczek is an Iowa native whose Iowan friends weren’t planning on attending the Grand Prix. What to do?
 
@@ -782,7 +782,7 @@ Blackman cast [Eldrazi Conscription](https://web.archive.org/web/20100522000000/
 
 Blackman 0 1 Kibler.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/fm9-kibler.jpg"></div>&#10;&#10;			<div><i>Brian Kibler</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/5d/c4/5dc4b545353c618baa8db960b132228ea1e7a891c786ed1fb1bec8fbb179bc15.jpg"></div>&#10;&#10;			<div><i>Brian Kibler</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Once again on the play, Blackman opened with [Noble Hierarch](https://web.archive.org/web/20100522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch). Kibler had [Birds of Paradise](https://web.archive.org/web/20100522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), but Blackman was setting the pace, with [Knight of the Reliquary](https://web.archive.org/web/20100522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) on turn two, and a second on turn three. Turn three for Kibler meant Jace, and the [Brainstorm](https://web.archive.org/web/20100522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) ability meant him digging deeper into his library. [Knight of the Reliquary](https://web.archive.org/web/20100522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) offed the Planeswalker, and Blackman added [Baneslayer Angel](https://web.archive.org/web/20100522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel), leaving him just two cards in hand, but with a ton of threats on board.
 

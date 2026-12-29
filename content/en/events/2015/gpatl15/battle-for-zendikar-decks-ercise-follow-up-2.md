@@ -63,7 +63,7 @@ For anyone who tried to attack the [dastardly Sealed Pool I posted earlier](/en/
 
 The pool even attracted various on-lookers and volunteer builders multiple times.
 
-![](http://media.wizards.com/2015/events/gpatl15/Sealed---All.jpg)  
+![](https://i.ormos.uk/7e/a0/7ea081bea419fa3464415e8dec364bac412ee837a2cb13643812a3940853548d.jpg)\
 *Josh Utter-Leyton’s build getting subsumed by (6) Sam Black and Adrian Sullivan*
 
 What made it so interesting, was although the White looked like a shoe-in, with at least 15 playables to start out, it almost became a trap because no other colors paired very well with it. But not playing the White would have been insane. In case you missed the pool, here it is again. If you want it by color breakdown, go [here](/en/events/2015/gpatl15/battle-for-zendikar-sealed-decks-ercise) to see the introduction.
@@ -189,7 +189,7 @@ Additionally, there was another wrinkle with White that Gerry Thompson highlight
 
 After building the unspectacular Blue-White deck, Calcano ended in Green-White, while Thompson begrudgingly built White-Red. As he was building it he said, “I don't know if this can actually win any games,” and when he was done he said, “This is my deck. But I cannot stress enough how *not* happy I am that this is my deck.”
 
-![](http://media.wizards.com/2015/events/gpatl15/Sealed-Gerry.jpg)  
+![](https://i.ormos.uk/47/eb/47eb14b2117c1fd16a725e470a41a8c10cc298e629d8e8c1163fd4f2802a9c1d.jpg)\
 *Gerry Thompson*
 
 Calcano was happy to add the [Oran-Rief Invoker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Invoker)s and [Snapping Gnarlid](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Gnarlid), along with the huge [Tajuru Warcaller](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Warcaller) to his pile. “This combo is busted,” he said while pointing to the Warcaller and the [Retreat to Emeria](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Emeria). “If you are even on board or ahead, this will make you win the game.” He wasn't thrilled with the final result, but emphasized, “Sometimes you can really just curve people out, even in Sealed.”
@@ -204,7 +204,7 @@ Josh Utter-Leyton went another direction. Though he had the same base white card
 
 It was around this time that Sam Black and Adrian Sullivan showed up on the scene. Earlier, Sullivan was cut short in his first go-around—but it was a doozy. Looking at it, Thompson snapped off, “Of course, Sullivan sits down and immediately builds a Green-White deck with [Fathom Feeder](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Feeder) in the two-drop slot!” That was 100% accurate, and it was going to get a little deep in here.
 
-![](http://media.wizards.com/2015/events/gpatl15/Sealed-Adrian.jpg)  
+![](https://i.ormos.uk/ae/da/aeda0ee2c3d0df8c69e54e74437c62f897aa10822ed5fe5d583ed063a3c8c944.jpg)\
 *Sully's first draft on fleek*
 
 Now, Black independently jumped in after Utter-Leyton and tried to figure out the puzzle for himself. Things got interesting. Black, with Sullivan goading him on, cycled through the previous White-based builds, but was unhappy with them. So the first outlandish solution attempted was the dreaded no-white build. Others had threatened it, but Black was the first to give it a whirl.
@@ -227,7 +227,7 @@ Eventually, Utter-Leyton said, “You know I'm coming around to this deck.” Pe
 
 We've talked enough about this thing. Here's the final deck:
 
-![](http://media.wizards.com/2015/events/gpatl15/The-Madison-Four-Color.jpg)
+![](https://i.ormos.uk/97/00/970051af08e73c48a058b55b54ef6ae811f5c8b0609cece91a8a8c4f72b47935.jpg)
 
 <section class="archive-deck" data-deck id="sam_blacks_madison_four-color__grand_prix_atlanta_sample_pool">
 <h2>Sam Black's Madison Four-Color – Grand Prix Atlanta Sample Pool</h2>

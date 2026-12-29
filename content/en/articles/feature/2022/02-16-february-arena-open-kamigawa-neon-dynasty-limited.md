@@ -98,7 +98,7 @@ You may enter Day 1 events as many times as you like, but winning multiple Day 2
 
 Everyone who enters will receive the Phyrexian Jin-Gitaxias, Progress Tyrant card style:
 
-![Phyrexian card style for Jin-Gitaxias, Progress Tyrant with Phyrexian script](https://media.wizards.com/2022/images/daily/bubpxmjd48gg.png)
+![Phyrexian card style for Jin-Gitaxias, Progress Tyrant with Phyrexian script](https://i.ormos.uk/51/b1/51b1f11202d40a1550cd5415e8f52ddfe8e3f30b21a212cbeea46bca7f9877db.png)
 
 ## Event Details
 

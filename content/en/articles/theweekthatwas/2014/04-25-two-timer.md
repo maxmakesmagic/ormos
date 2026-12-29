@@ -81,7 +81,7 @@ How does a person go from fledgling **Magic** player to a two-time Grand Prix ch
 
 Grand Prix Philadelphia Champion Frank Skarren, it all started with his admiration for the illustration of [Enormous Baloth](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth) from *Legions*. Now a twenty-three-year-old strategy writer with a day job, Skarren was once a middle school student who stumbled across **Magic** being played in the school library.
 
-![](http://media.wizards.com/images/daily/events/gpcharlotte-T8-Skarren.jpg)  
+![](https://i.ormos.uk/22/5a/225aa3432ec4ba8ea791419eeff4fb7427e546dd75a7694e00bd8f7e491c4d4f.jpg)\
 *Frank Skarren*
 
 "A bunch of kids would horde around the tables in the library to trade and battle late into the evening. For some reason, I was absolutely in love with the *Legions* version of [Enormous Baloth](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth) that one of the better players had in his binder. Since the law of the library required me to trade him for it, I promptly rushed home and begged my mom to buy me some booster packs. The next day, the kid and I worked out the deal that got me into **Magic** for the long haul: my [Polluted Delta](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta) for his [Enormous Baloth](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth)." Skarren laughed about the lopsided deal. "Best trade of my life."
@@ -116,7 +116,7 @@ In the half decade since Grand Prix Boston, Skarren has done a pretty good job o
 
 Grand Prix Charlotte last year, he was able to emphatically strikethrough the top item and, in turn, it led to crossing off more items.
 
-![](http://media.wizards.com/images/daily/events/Charlotte-Trophy-Shot.jpg)  
+![](https://i.ormos.uk/d5/19/d51938343387a5a62d82a3784fcf3a1d7a05e861082239ba3f8421297ec37bbd.jpg)\
 *Grand Prix Charlotte Champion, Frank Skarren*
 
 "I really wanted to get my name on the map, and a big win was the best way to do it," said Skarren of his GP Charlotte finals win over Gerard Fabiano. "I wanted to write for a top-level **Magic** site, get on a Pro Tour team, and gain the general respect of my fellow players. Thanks to GP Charlotte, I was able to land a job writing for

@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Mutility_Team.jpg)
+![](https://i.ormos.uk/b0/76/b07689e6f495f29ac76c89c3528371fe2682e004083ac9997325f6b5041a3304.jpg)
 
 Mutility brings together top finishes from various GPs and RPTQ winners in a bid to climb to the top of the standings.
 

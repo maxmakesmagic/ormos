@@ -60,7 +60,7 @@ He's rattled off seven straight wins with his Abzan Whip deck, only to find hims
 
 Both players are at 10-0, and this match will decide who will remain the lone undefeated player in the room.
 
-![](http://media.wizards.com/2014/events/gpman15/R11---Calcano.jpg)  
+![](https://i.ormos.uk/d4/f5/d4f59c7b87af1520772e4ff1ba4d9a4b9f5868274b6fc9e8b23161ac07f10e01.jpg)\
 *Christian Calcano*
 
 "I don't think we've ever played against each other. This is the first time, right?"
@@ -77,7 +77,7 @@ Calcano made the customary cut and (voilà!) Mihara flipped over [Nykthos, Shrin
 
 Polukranos fell to [Hero's Downfall](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), but that was an insignificant loss. Mihara had more than enough to summon [Hornet Queen](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) as replacement. [Whip of Erebos](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) hit the battlefield next and he was able to use his bunch of lifelinking insects to outrace Calcano's pair of [Siege Rhino](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s.
 
-![](http://media.wizards.com/2014/events/gpman15/R11-Mihara.jpg)  
+![](https://i.ormos.uk/d9/c4/d9c44ccbc55812ba996b817619aa7626f0d97276b4d05eaacc2bf5b73a902f0a.jpg)\
 *A timely [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) and [Hornet Queen](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) ensured victory for Makihito Mihara.*
 
 **Christian Calcano 0 – Makihito Mihara 1**
@@ -94,7 +94,7 @@ However, Mihara's backbreaking topdeck messed up with the entire plan.
 
 Drawing [Soul of Innistrad](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Innistrad) off the top, Mihara generated upwards of 15 mana with the aid of Nykthos and [Voyaging Satyr](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr). Using his well of mana, he resurrected [Doomwake Giant](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant), [Reclamation](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation) Sage and [Courser of Kruphix](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) from the graveyard. With all the resources at Mihara's disposal, it only took a matter of two turns for Calcano to throw in the towel.
 
-![](http://media.wizards.com/2014/events/gpman15/R11---Board-State.jpg)  
+![](https://i.ormos.uk/c7/e9/c7e938b845c3c7f4cdd0f075d3fc170095368faf3a94f450b6a0b0089949a981.jpg)\
 *Things go downhill for Calcano after Mihara topdecked [Soul of Innistrad](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Innistrad).*
 
 In Calcano's words, "I got smashed!"

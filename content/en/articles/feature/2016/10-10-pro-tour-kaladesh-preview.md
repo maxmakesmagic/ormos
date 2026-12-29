@@ -98,7 +98,7 @@ Away from the live webcast, there's a ton of awesome content coming your way. Ou
 
 But what are we going to see? What will these two new formats actually look like? Let's take a look through our [Prophetic Prism](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism), and start by taking a speculative look at the new Draft format. *Kaladesh* brings with it three new mechanics: fabricate, energy, and Vehicles. Of the three, fabricate is almost certainly the least "sexy," and is also going to be the mechanic that wins games most unobtrusively. As a rule of thumb, the suggestion seems to be that you're going to turn fabricate 1 into a 1/1 Servo approximately two-thirds of the time. However, the rule of thumb doesn't get you very far at the highest level, and watching for the occasions when players decide to pile the +1/+1 counter onto their base creature is going to teach us a lot. In particular, a lot of the breathtaking shenanigans available in the set come once those creatures have +1+1 counters on them; [Armorcraft Judge](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armorcraft+Judge) and [Fairgrounds Trumpeter](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fairgrounds+Trumpeter) are just two examples of cards that would much rather you didn't create Servos.
 
-![Fairgrounds Trumpeter](http://media.wizards.com/2016/images/daily/cardart_KLD_Fairgrounds_Trumpeter.jpg)
+![Fairgrounds Trumpeter](https://i.ormos.uk/44/e3/44e34c4b2cd96c27b45df74def0f59a065e73755437295bc7177b4e66c6d56e2.jpg)
 
 [Fairgrounds Trumpeter](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fairgrounds+Trumpeter) | Art by [Jesper Ejsing](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jesper+Ejsing%22%5d)
 
@@ -124,7 +124,7 @@ But which players? As I mentioned earlier, this is likely to be one of the large
 
 Whether there are 300, 400, or even 500 players on show in Honolulu, the best are still the best, and this Pro Tour is presenting them with challenges in both Limited and Constructed that are going to be fascinating to see play out. Luis Scott-Vargas took to social media to describe the new set as seriously complicated, and as a general rule, the more complicated the format, the more the best get to shine. If there was ever a Pro Tour to think that the pros are going to show just *why* they're the pros, this is it.
 
-![](http://media.wizards.com/2016/images/daily/FEAT20161010_Ocho.jpg)
+![](https://i.ormos.uk/24/f5/24f53702962d5bd80eb925140cbd43ff18ffbb91c301bdb7cde9de10b8297a15.jpg)
 
 # Unlimited Potential
 

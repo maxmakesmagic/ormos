@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Indianapolis' Top 8 competitors—including who they are, what they've done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2017/events/gpind17/t8_boggemes.jpg)Name:** Kyle Boggemes
+**![](https://i.ormos.uk/c0/e2/c0e202fed2d784a5d098aa7c7fbe3de79f6cce16f607b7f339ff318f06f37c79.jpg)Name:** Kyle Boggemes
 
 **Age:** 28
 
@@ -93,7 +93,7 @@ I wasn’t Silver for not showing up to Japan, so it’s cool to requalify. It�
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpind17/t8_cuneo.jpg)Name:** Andrew Cuneo
+**![](https://i.ormos.uk/78/f9/78f9975fb41dec243dcc9be2c9922a36c5806071cb0941216f2b856168d6f70f.jpg)Name:** Andrew Cuneo
 
 **Age:** 42
 
@@ -132,7 +132,7 @@ It means all the practice drafts paid off.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpind17/t8_richey.jpg)Name:** Richard Richey
+**![](https://i.ormos.uk/75/87/7587bd3c4bc27f8c1d8559b50077e0e62ab777270b2d68810a8d2a5bd59306d5.jpg)Name:** Richard Richey
 
 **Age:** 28
 
@@ -171,7 +171,7 @@ I’m finally better than Kyle Peters.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpind17/t8_mccord.jpg)Name:** Kris McCord
+**![](https://i.ormos.uk/a9/ef/a9ef458096863528f7d60f04112a8d0715dffeb6430a94f0dedf5f881df47c8b.jpg)Name:** Kris McCord
 
 **Age:** 26
 
@@ -208,7 +208,7 @@ Qualify for my second Pro Tour and Pro Points!
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpind17/t8_funkhouser.jpg)Name:** Andrew Funkhouser
+**![](https://i.ormos.uk/63/8a/638aa38b2e190842e854bdb125dc6e8285387ebd5bf4e432e40fc5e0bb1b83d6.jpg)Name:** Andrew Funkhouser
 
 **Age:** 29
 
@@ -247,7 +247,7 @@ It’s a huge deal, means joining my friends in Spain and back on the Pro Tour.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpind17/t8_kassis.jpg)Name:** Eli Kassis
+**![](https://i.ormos.uk/81/48/8148811ba1bf37cfa74af4e615fa7f9f857d8d71be24b829906ff27059714fb9.jpg)Name:** Eli Kassis
 
 **Age:** 33
 
@@ -298,7 +298,7 @@ Putting the 4th one in the books is nice. More validation that my choices have b
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpind17/t8_rubini.jpg)Name:** Steve Rubin
+**![](https://i.ormos.uk/32/1b/321bb7591c98d6b47770a16d4743b4cc5429d6790afa04566cad25ba8702dc4e.jpg)Name:** Steve Rubin
 
 **Age:** 25
 
@@ -337,7 +337,7 @@ Another draft! Limited is swell.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpind17/t8_peretz.jpg)Name:** Michael Peretz
+**![](https://i.ormos.uk/88/e9/88e98dfbeca5802f8b4bdde81dbc6387db712f4350a84c6ce4714ae836bcca60.jpg)Name:** Michael Peretz
 
 **Age:** 28 (29 tomorrow)
 

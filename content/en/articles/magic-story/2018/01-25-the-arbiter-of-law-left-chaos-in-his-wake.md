@@ -176,7 +176,7 @@ A distant noise caught her attention. In the grim overcast, she could just barel
 
 Her footsteps pattered a steady rhythm as she raced up the tower.
 
-![Metzali, Tower of Triumph](https://media.wizards.com/2017/images/daily/cardart_RIX_Metzali-Tower-of-Triumph.jpg)
+![Metzali, Tower of Triumph](https://i.ormos.uk/3c/08/3c08c49aae3ab7d98fc7605eefb95ff497a53dce66b903b15a4d8e02b5cdf860.jpg)
 
 [Metzali, Tower of Triumph](https://web.archive.org/web/20180125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metzali%2C+Tower+of+Triumph) | Art by [Victor Adame Minguez](https://web.archive.org/web/20180125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -232,7 +232,7 @@ Huatli froze, transfixed. She realized Vona had gone still as well, along with T
 
 The song was beautiful, enchanting in a way she couldn't place. She had to go to it. She had to be closer to its source. Huatli whipped her head around, stumbling out of Vona's clumsy grasp even as the vampire also began seeking the source of the song.
 
-![Siren Reaver](https://media.wizards.com/2017/images/daily/cardart_RIX_Siren-Reaver.jpg)
+![Siren Reaver](https://i.ormos.uk/a2/d0/a2d0dd420e1d74f5c9a3823e5b2effb519a8c1256512ce4e385b3ecf02132720.jpg)
 
 [Siren Reaver](https://web.archive.org/web/20180125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+Reaver) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20180125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tomasz+Jedruszek%22%5d)
 
@@ -254,7 +254,7 @@ Just then, the floor shuddered and Huatli heard a loud banging noise. Everyone i
 
 The golden doors to the room were lying flat on the ground, and standing above them, howling in rage, was Angrath.
 
-![Angrath, Minotaur Pirate](https://media.wizards.com/2017/images/daily/cardart_RIX_Angrath-Minotaur-Pirate.jpg)
+![Angrath, Minotaur Pirate](https://i.ormos.uk/4b/fe/4bfe56913fc704f77369af2a34d1234930d6e03aa876c06bc6731dca9cf937ba.jpg)
 
 [Angrath, Minotaur Pirate](https://web.archive.org/web/20180125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angrath%2C+Minotaur+Pirate) | Art by [Chris Rahn](https://web.archive.org/web/20180125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -278,7 +278,7 @@ The four of them gasped as an immense current of energy passed through them.
 
 Huatli laughed aloud at how wonderful it felt.
 
-![Huatli, Radiant Champion](https://media.wizards.com/2017/images/daily/cardart_RIX_Huatli-Radiant-Champion.jpg)
+![Huatli, Radiant Champion](https://i.ormos.uk/72/f5/72f55e4063cee975508261a8f62dc97be99e11eda659129a321e9aa306e0fe72.jpg)
 
 [Huatli, Radiant Champion](https://web.archive.org/web/20180125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huatli%2C+Radiant+Champion) | Art by [Chris Rahn](https://web.archive.org/web/20180125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -314,7 +314,7 @@ And then the floor gave out beneath them.
 
 # VRASKA
 
-![Azor, the Lawbringer](https://media.wizards.com/2017/images/daily/cardart_RIX_Azor-the-Lawbringer.jpg)
+![Azor, the Lawbringer](https://i.ormos.uk/a5/89/a5899da877671212257d4b0523d0fa437d2e24204615a789dc52e3a673725e9c.jpg)
 
 [Azor, the Lawbringer](https://web.archive.org/web/20180125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azor%2C+the+Lawbringer) | Art by [Ryan Pancoast](https://web.archive.org/web/20180125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Pancoast%22%5d)
 
@@ -338,7 +338,7 @@ Azor spread his wings and settled on all fours. His tail was swinging lazily beh
 
 Azor glanced up to the ceiling. Vraska's eyes followed, and the realization clicked.
 
-![The Immortal Sun](https://media.wizards.com/2017/images/daily/cardart_RIX_The-Immortal-Sun.jpg)
+![The Immortal Sun](https://i.ormos.uk/96/c1/96c14c7d526fb74ad943f8bb0484b963ce3fea3dc14a4393c418f3cf61c61307.jpg)
 
 [The Immortal Sun](https://web.archive.org/web/20180125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Immortal+Sun) | Art by [Kieran Yanner](https://web.archive.org/web/20180125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -506,7 +506,7 @@ Vraska recognized Jace's expression as the same one from the riverbank. She coul
 
 A brief image flashed in her mind.
 
-![Omniscience](https://media.wizards.com/2017/images/daily/cardart_MPS_Omniscience.jpg)
+![Omniscience](https://i.ormos.uk/58/37/58372895ce09ac9cf5c24ec5781ea1813a135e40239a62c118343e7c8e3a37ed.jpg)
 
 [Omniscience](https://web.archive.org/web/20180125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) | Art by [Josh Hass](https://web.archive.org/web/20180125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josh+Hass%22%5d)
 

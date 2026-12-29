@@ -81,11 +81,11 @@ Those spinny playground things.
 
 You know what I'm talking about—you pushed them around and then jumped on, often falling off or losing your lunch. They were amazing. Apparently, they're called "roundabouts," which I discovered after searching "spinny playground thing" (which was auto-completed, by the way).
 
-![](http://media.wizards.com/2016/images/daily/20160304_did-you-mean.jpg)
+![](https://i.ormos.uk/e6/e2/e6e29323df43ddb35ffbc54311cfe584d573b945c0d8becdd3d42cedfe030b4b.jpg)
 
 Much like a roundabout, *Magic* cards give me that same childlike rush of joy. They're also similar in another way: they rotate. Not quite in the same way, but still.
 
-![](http://media.wizards.com/2016/images/daily/20160304_Turnabout.jpg)
+![](https://i.ormos.uk/44/1f/441f93161d7414a96ef425459dcd28a51477f0ef577ed364dd17fe11b1a6c42b.jpg)
 
 Even if you didn't live through hundreds of harrowing hours on a roundabout, don't worry! You can still revel in the joy of rotation.
 
@@ -95,7 +95,7 @@ I'm glad you asked! With the release of every new large set, cards in *Magic* ro
 
 The Retirement Zone isn't as geriatric as its name implies, nor is it a new horror-twist-flick from M. Night Shyamalan. (Now that I think of it...call me, M. Night.) Lots of great things can happen in the Retirement Zone. Even if a card is no longer legal in Standard, that doesn't mean it won't be totally amazing in some other formats like Modern, Commander, Cube, or even Legacy or Vintage.
 
-![](http://media.wizards.com/2016/images/daily/TD20160304_retired.png)
+![](https://i.ormos.uk/2b/84/2b84af20ac84b972e405f7d00102d0e2066a10d35ca34cfaa5eaf30011ad4070.png)
 
 The next rotation cycle triggers when *Shadows over Innistrad* is released on April 8, 2016. Here's what happens:
 
@@ -105,7 +105,7 @@ The next rotation cycle triggers when *Shadows over Innistrad* is released on Ap
 
 But it's not the loss of a creature or even a spell that's bound to impact Standard the most during our upcoming rotation. The most impactful loss could very well be nothing more than a set of lands. Fetch lands, that is.
 
-![](http://media.wizards.com/2016/images/daily/PL20160301_sofetch.png)
+![](https://i.ormos.uk/1b/36/1b3669e1bdbdcd916247e9888e99860ed59110044483c454c378112ba6e8b0fb.png)
 
 *Fetch happened.* 
 
@@ -115,7 +115,7 @@ Well, no more! Playing five colors won't be as easy, and neither will stuffing y
 
 One creature that's sure to make a stir on its way out is none other than that card everyone loves to hate: [Siege Rhino](https://web.archive.org/web/20160304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). Thanks to its solid stats and a nice "gain and drain" ability, [Siege Rhino](https://web.archive.org/web/20160304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) was immensely powerful (and popular!) in Standard and showed up in many Top 8 decklists—making it something of a pariah. If you're like the cohost of my podcast, Meghan, then you're probably going to throw a party now that [Siege Rhino](https://web.archive.org/web/20160304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) is rotating out.
 
-![](http://media.wizards.com/2016/images/daily/20160304_Turnabout.jpg)
+![](https://i.ormos.uk/44/1f/441f93161d7414a96ef425459dcd28a51477f0ef577ed364dd17fe11b1a6c42b.jpg)
 
 *Promise me that you’ll always remember me this way.* 
 
@@ -786,13 +786,13 @@ A *Khans* block cube could be especially interesting given the emphasis on three
 
 Playing *Magic* with your *Magic* cards isn't the only way to have fun with them. Did you know that I used to do craft segments for a local television morning news show back in the day? Well, I did. I was known as the "Quirky Crafter" and once even made an Easter wreath out of a bunch of Peeps. I'm not going to make you do that. But I will let you in on a really fun craft you can do with some of your old bulk commons. Or your mythic rares, if you're a high roller.
 
-![](http://media.wizards.com/2016/images/daily/20160304_Marias-awesome-island-earrings.jpg)
+![](https://i.ormos.uk/9d/83/9d83183cc10c4b956145a8ebfe4c07a041115a5b9dc103333b6ac23fe092faa4.jpg)
 
 Turns out, making earrings out of *Magic* cards is incredibly easy and fun. Bonus: they look super fly. Just follow the directions [here](http://tallystreasury.com/2010/09/round-paper-earrings/) for some amazing-looking ear candy.
 
 If earrings aren't your bag, might I suggest something completely different? How about an entire *floor* made out of *Magic* cards?
 
-![](http://media.wizards.com/2016/images/daily/20160304_Floor.jpg)
+![](https://i.ormos.uk/64/dd/64dd57a35c477995b57a0df235936d0160a7f1901c237a61462aa9ddf2febed1.jpg)
 
 Incredible. It's not just the stuff of dreams! Mike Uloth, who owns [The Gamers' Niche](http://www.thegamersniche.com/) in Mandeville, Louisiana, decided he wanted to do something special when he opened his own local gaming store this past December. He enlisted the help of loyal customer Cameron McMillion to help with this huge task. After ten gallons of sealant and more money than he would've spent on marble, this incredible floor was born.
 

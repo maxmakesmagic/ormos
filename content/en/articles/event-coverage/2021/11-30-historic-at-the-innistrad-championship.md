@@ -772,8 +772,8 @@ As the popularity of creature-based decks in Historic has gone up, so has the in
 
 I feel like I've barely scratched the surface on a Historic format that feels fresh, healthy, and wide open. *Jumpstart: Historic Horizons* has impacted every deck in the, and I can't wait to see it on full display alongside the two newest Innistrad sets at the [Innistrad Championship](https://magic.gg/events/innistrad-championship).
 
-![](https://media.wizards.com/2021/images/magic/events/innchamp/1080x1080-Innistrad-Championship-Casters.jpg)
+![](https://i.ormos.uk/aa/b1/aab1a443c16641bdf9e669baa6f733874b4166eadd727474ee64b4e8245d6ac9.jpg)
 
 You can catch me and the rest of the commentary team this weekend at [twitch.tv/magic.](https://www.twitch.tv/magic) Join us as we watch the best players in the world kick off the new competitive season and begin their journey toward the next World Championship—all happening live December 3–5 beginning at 9 a.m. PST each day!
 
-![](https://media.wizards.com/2021/images/magic/events/innchamp/1080x1080-Innistrad-Championship-Broadcast-Schedule.jpg)
+![](https://i.ormos.uk/17/89/178935161db1480f274354abf81f9aec92ef4d0062d4cc2227b74f6cdde84b0f.jpg)

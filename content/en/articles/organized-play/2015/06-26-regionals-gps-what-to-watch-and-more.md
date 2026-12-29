@@ -73,11 +73,11 @@ The first wave of [Regional Pro Tour Qualifiers (RPTQs)](https://web.archive.org
 
 Last week, we teased that some of the sweet stuff that you will (or *can*) get at a Regional Pro Tour Qualifier. As Kytheon's Irregulars has been revealed, [courtesy of SvenskaMagic](http://www.svenskamagic.com/articles/index.php?ID=1834), we are excited to reveal that the art from this *Magic Origins* card is featured on both the deck box and the playmat for this round!
 
-![](http://media.wizards.com/2015/images/daily/en_riu4g361pa.png)
+![](https://i.ormos.uk/30/d7/30d7c7bd457cfc1ef950b8e21a191226d93cbfee90e9f7b1f91f2e7a97caf528.png)
 
 *Everyone who participates in a Regional Pro Tour Qualifier this round receives an event-exclusive deck box featuring the art from Kytheon's Irregulars (while supplies last).*
 
-![](http://media.wizards.com/2015/images/daily/en_k5hz3rvi57.png)
+![](https://i.ormos.uk/33/1c/331c8720b1ef34f5db171ab4b5e5f7b341b6f38160e7e0aa2cb8bb6b9529d11f.png)
 
 *The Top 16 finishers at Regional Pro Tour Qualifiers taking place this round receive an event-exclusive playmat featuring the art from Kytheon's Irregulars (while supplies last).*
 
@@ -95,13 +95,13 @@ Want one of these Liliana promos? Want a chance to compete in the Pro Tour featu
 
 While APAC and Latin America might not have any Regional Pro Tour Qualifiers in their region until next weekend, they *do* have two Grand Prix going on, which award invitations to Pro Tour *Battle for Zendikar*.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Singapore-Black%202.png)
+![](https://i.ormos.uk/f8/e0/f8e0440db8942eb46adda1a6a912bb013ff3d23e34f8297874820b4002ebca6d.png)
 
 [Grand Prix Singapore](https://web.archive.org/web/20150626000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-singapore-2015)'s main event is a two-day Modern bonanza that is sure to bring out Asia's Modern aficionados to show off what they've got.
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-BuenosAires-Black%202.png)
+![](https://i.ormos.uk/d8/2e/d82e5820ae7b77804ce759a362c49584a5277299074a4e31abd8c37a33245fb6.png)
 
 Meanwhile, [Buenos Aires](https://web.archive.org/web/20150626000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-buenos-aires-2015) will be playing host to Latin America's Grand Prix for this weekend. The format for the main event is Standard.
 
@@ -155,7 +155,7 @@ Who will win the title of Standard Super League Champion? Join hosts Randy Buehl
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/LOGO_spellslingers.png)
+![](https://i.ormos.uk/bf/11/bf11fc322417c69965920614c604ea91cc2870bd7f304c91009d21dedc6dac36.png)
 
 Rejoice, spellslingers! Season 3 of the popular web series by the same name—hosted by Sean "Day\[9\]" Plott—is coming, and you can catch the trailer below!
 
@@ -163,13 +163,13 @@ The exciting season premiere of Spellslingers takes place on Wednesday, July 1, 
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 The StarCityGames.com Open Series makes a stop in Baltimore this weekend, where you can watch two days of Standard action! Join Patrick Sullivan and Cedric Phillips as they bring you live coverage of the tournament, starting Saturday at 7:30 a.m. PT/10:30 a.m. ET/2:30 p.m. UTC on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive). Coverage of Day Two begins Sunday at 6 a.m. PT/9 a.m. ET/1 p.m. UTC.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 And of course, don't miss Downtime, the talk-and-games-and-more show starring Pro Tour host Rich Hagon, every Wednesday at 8 a.m. PT/11 a.m. ET/3 p.m. UTC on the [MTGRich Twitch Channel](http://www.twitch.tv/mtgrich)!
 
@@ -179,7 +179,7 @@ And of course, don't miss Downtime, the talk-and-games-and-more show starring Pr
 
 Last weekend featured two different Constructed formats across two GPs in Europe and North America.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Copenhagen-Black%202.png)
+![](https://i.ormos.uk/9a/f5/9af5692bb3c2652b5b9ffa1765a7105b199d764096f8ecdea90c2ad2d111609c.png)
 
 In Copenhagen, 1,345 Modern fans from Europe and even a few Professional Point chasers from North America traveled to Denmark to compete in GP Copenhagen's two-day Modern main event. After a cut to a Top 8 that showcased seven different archetypes, it was Merfolk that reigned supreme as Przemek Knocinski took home the trophy.
 
@@ -209,7 +209,7 @@ In Copenhagen, 1,345 Modern fans from Europe and even a few Professional Point c
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Providence-Black%202.png)
+![](https://i.ormos.uk/9a/90/9a908b8c730ea91006ccfe6988e7d0dd901f15f6b526f1ddaff84a3fed1528ad.png)
 
 While players were battling Modern in Copenhagen, 1,053 players made the trek to Providence, Rhode Island, to compete in a two-day Standard Constructed main event. Grand Prix Providence featured some close finishes for players chasing Pro Points and seats in the World Championship, with Sky Mason ultimately achieving victory and claiming the title of Grand Prix Providence champion.
 

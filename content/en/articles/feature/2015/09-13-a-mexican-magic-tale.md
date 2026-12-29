@@ -67,7 +67,7 @@ The private math tutor told us that more than 20 years ago, he was an avid fan o
 
 That's when one of his friends approached him and asked him whether he still remembered the game. "Of course!" he immediately replied, adding that he still had a couple of cards from back in the days put away somewhere. His friend explained to him that the game had changed a lot over all these years; that it now had a huge player base all over the world and that you could enroll in giant tournaments. Garcia Arcega had trouble believing this, so he went to a local game store to ask for a second opinion.
 
-![](http://media.wizards.com/2015/events/gpmad15/GPMAD15_mexican.jpg)  
+![](https://i.ormos.uk/c9/26/c92642de1d2a1fb1ac91f84983a1b91e81653f7bc382c06277b6a2345687856d.jpg)\
 *Guillermo Garcia Arcega (pictured right) with the friend who got him back into* Magic*.*
 
 The owner backed up his friend's claim, but Garcia Arcega was still not convinced yet. There, he also heard for the second time that he definitely should have another look and try to find his old cards.

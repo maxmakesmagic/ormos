@@ -65,7 +65,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20131010000000/https://accounts.onlinegaming.wizards.com/) column. *Theros* Release Events are in full swing on **Magic Online** and we're beginning to see the first results from Constructed Daily Events with *Theros*. This weekend, the best **Magic** players in the world will descend upon Dublin, Ireland, to battle it out for the title of [Pro Tour *Theros*](https://web.archive.org/web/20131010000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13) champion. I'm particularly excited about this Pro Tour. Why? Well, a few months ago I took a weekend off from coverage and my wife was out of town for work. I tested hard and made the trip down to Philadelphia, Pennsylvania, to play in a Pro Tour *Theros* Qualifier. After going 11–0–1 on the day with a [Blasphemous Act](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act) combo deck, I found myself with a free plane ticket to Ireland and the amazing opportunity to play on the Pro Tour for the first time since 2010.
 
-![](http://media.wizards.com/images/magic/daily/li/li268_pttheros.jpg)
+![](https://i.ormos.uk/61/e6/61e6160c3e74b2d8a22796ee57e0404c7a211d840dca6e802f97aafaced5c96d.jpg)
 
 Today, we'll be looking at the decks that went undefeated in the first Standard Daily Event on **Magic Online** since *Theros* was in the mix. Learning about these decks should give us a more solid understanding of the upcoming Standard format. I'm sure there will be a lot of new Standard tech after this weekend. Be sure to tune-in to all the coverage of Pro Tour *Theros*. Marshall Sutcliffe, Brian David-Marshall, Richard Hagon, Nate Price, Mike Rosenberg, and many others will be hard at work bringing you the best **Magic** coverage the game has ever seen. Coverage starts tomorrow morning and you can [catch all the action here](https://web.archive.org/web/20131010000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13#viewer).
 
@@ -540,12 +540,12 @@ Knowledge is power!
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_PTPre_Details_Static.png)](https://web.archive.org/web/20131010000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13)
+[![](https://i.ormos.uk/a2/62/a262cbd00ba6b4b1110837c9ce311f8c8ee2076427edd36e13a124c251c3b534.png)](https://web.archive.org/web/20131010000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13)
 
  
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  

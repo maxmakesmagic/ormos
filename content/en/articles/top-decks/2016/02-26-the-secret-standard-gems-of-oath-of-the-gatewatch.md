@@ -87,7 +87,7 @@ Well, today I'm going to show off a couple of decks that feature a plethora of c
 
 The first card up on the docket: [Dimensional Infiltrator](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimensional+Infiltrator)!
 
-![Dimensional Infiltrator](http://media.wizards.com/2016/images/daily/cardart_OGW_Dimensional-Infiltrator.jpg)
+![Dimensional Infiltrator](https://i.ormos.uk/28/d3/28d309b4175f8ddc3423dea0751c2be506a2e9108c735505d54ee7c7ade58833.jpg)
 
 [Dimensional Infiltrator](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimensional+Infiltrator) | Art by [Chase Stone](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 
@@ -196,7 +196,7 @@ But enough about Eldrazi. How about something on the other side of the Zendikar 
 
 That's right: it's time to zoom in on [Stoneforge Masterwork](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Masterwork)!
 
-![Stoneforge Masterwork](http://media.wizards.com/2016/images/daily/cardart_OGW_Stoneforge-Masterwork.jpg)
+![Stoneforge Masterwork](https://i.ormos.uk/a0/0d/a00d7c58aea102e5ffa4e627c0a3286270c5d7f989116519560edd8e78626c53.jpg)
 
 [Stoneforge Masterwork](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Masterwork) | Art by [Ben Maier](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ben+Maier%22%5d)
 

@@ -79,7 +79,7 @@ Focus: The barges of treasure
 
 Mood: Ostentatious wealth; spare no expense for our pleasure.
 
-![](http://media.wizards.com/2014/images/daily/cardart_treasurecruise.jpg)
+![](https://i.ormos.uk/fc/3b/fc3b7d8b396b5a5ced16f1aef268a251abe3d37dd870433fd2158bcb06cf2d99.jpg)
 
 [Treasure Cruise](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) | Art by [Cynthia Sheppard](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B)
 
@@ -95,7 +95,7 @@ Focus: The female centaur
 
 Mood: A mystical explorer of wild lands
 
-![](http://media.wizards.com/2014/images/daily/cardart_courserofkruphix.jpg)
+![](https://i.ormos.uk/07/22/07223e219ee823f2210be82daa0afb07cae3ce409cf3c05e2a0b2b81d8d01377.jpg)
 
 [Courser of Kruphix](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) | Art by [Eric Deschamps](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric%20Deschamps%22%5D)
 

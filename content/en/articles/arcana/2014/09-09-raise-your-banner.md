@@ -79,22 +79,22 @@ A banner like one of these:
 
 Want a closer look? Here you go!
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_qebzselczs.jpg)
+![](https://i.ormos.uk/d1/3b/d13bfe71db73351002d92c711a8a5102fdb481bb916c7ee4f44351b3173593b0.jpg)
 
 Abzan Banner | Art by [Daniel Ljunggren](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_lhrugrqggw.jpg)
+![](https://i.ormos.uk/c8/a8/c8a8ed66d8e5306cc4cb0be94cb0d9bd6663ee6454739340b50fb12247e17e6e.jpg)
 
 Jeskai Banner | Art by [Daniel Ljunggren](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_hnfwpcfsxg.jpg)
+![](https://i.ormos.uk/e2/65/e2652fb7b3958b3061672720ba8139140d8f2bcbff3a6d784a58b2a7899eb43d.jpg)
 
 Sultai Banner | Art by [Daniel Ljunggren](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_sztotzrbpy.jpg)
+![](https://i.ormos.uk/21/a5/21a504c7f83edda77028ec8c91a4efba2f98d8d2778f84e1b06902abb740ac30.jpg)
 
 Mardu Banner | Art by [Daniel Ljunggren](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/cardart_nzanunbauz.jpg)
+![](https://i.ormos.uk/30/7e/307e95fb6723f44a63f84b2c8196a1c946a864e429e3f86118d9cb21930cb88a.jpg)
 
 Temur Banner | Art by [Daniel Ljunggren](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daniel%20Ljunggren%22%5D)

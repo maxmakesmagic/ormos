@@ -79,7 +79,7 @@ Players from across Canada made the journey to Grand Prix Montreal, and, not con
 
 Team Badgers members Branden Nadeau and Jennifer Crotts, from Calgary, made multiple appearances in the feature match area on Saturday. Day One's undefeated players included three Candians – Shaun McLaren from Edmonton, Paul Dean from Toronto, and Maxime Auger from Quebec City.
 
-![](http://media.wizards.com/2017/events/gpmon17/m-Jennifer-Crotts.jpg)
+![](https://i.ormos.uk/ba/34/ba34699e109f7a4f7ea6d1df30954e1ef19300dcff86f0367ce89d0192465d1e.jpg)
 
 Round 14 saw four players from Toronto, including Daniel Fournier, Massimo Gordillo, Liam Kane Meilleur, and Paul Dean, battling for a place in the Top 8. Two rounds later, five Canadian players pushed through to the GP Montreal Top 8.
 
@@ -91,7 +91,7 @@ Blue-Red Control remained just out of the limelight at *Pro Tour Amonkhet*, putt
 
 Control decks can be difficult to build in the early phases of a Standard metagame. While a format's prevailing strategies are unknown, control decks are left to guess at the types of answers they'll need to their opponents' threats. But with a few weeks between the introduction of *Amonkhet* and GP Montreal, control enthusiasts were ready to bring their skills to bear on Standard. 
 
-![](http://media.wizards.com/2017/events/gpmon17/m-Shaheen-Soorani.jpg)
+![](https://i.ormos.uk/a3/0b/a30bc96f2d88c8e66923ab5332174fd5725c3fed3ec21a11f17af1a3b55bd8ae.jpg)
 
 Noted control aficionado Shaheen Soorani brought Blue-Black Control, a list built to make the best use of the powerful [Liliana, the Last Hope](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope). With Liliana, Yahenni's Expertise, and targeted removal like [Grasp of Darkness](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness), Soorani felt as though the decks match-up against Zombies was nearly perfect. Countermagic was his answer to Temur Marvel decks, a match-up he felt was close to even.
 
@@ -250,7 +250,7 @@ On day one, Pat Cox, piloting Blue-Red Control, won through an opponent's resolv
 
 Bradley Robinson, who ended the first day undefeated, with a record of 8-0-1, was similarly cornered by an Ulamog on day one, though his particular Ulamog was one of his own that Robinson's opponent turned against him with a [Confiscation Coup](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup). With another Ulamog in hand, Robinson drew a tenth land and was able to cast the titan, exile the treacherous Ulamog, and go on to win the match.
 
-![](http://media.wizards.com/2017/events/gpmon17/m-Max-McVety.jpg)
+![](https://i.ormos.uk/7a/81/7a81bc9babe2a85fb5a5ca0c6089a50a74a0fc7974b1d42c790d324d1f8c5a54.jpg)
 
 GP Minneapolis Top 8 competitor Max McVety almost didn't make it to GP Montreal after missing his flight from Ann Arbor. Determined to play in the tournament, he hopped in the car on Friday and drove nine and a half hours to Montreal, arriving at 4am on Saturday. With a only a few hours of sleep, Mcvety still managed to end day one with a record of 8-1. He returned on day two and, more well-rested than the day before, fought his way to a remarkable 4th place finish.
 
@@ -280,4 +280,4 @@ Jones once again got aggressive with his creatures, and pressured the land-light
 
 Kevin Jones took the match 2-0, adding a Grand Prix win to his first Grand Prix Top 8!
 
-![](http://media.wizards.com/2017/events/gpmon17/m-GP-Champion-Kevin-Jones.jpg)
+![](https://i.ormos.uk/b3/af/b3afa8bbc9af3d341f3abcf227b5ceb917c54f1c51de7cc1533cb6c0d6681b01.jpg)

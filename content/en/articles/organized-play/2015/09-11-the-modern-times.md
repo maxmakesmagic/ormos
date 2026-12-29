@@ -138,24 +138,24 @@ In the meantime, we have a number of Modern decks for you to look through from s
 
 We're back into Grand Prix business with September's two Grand Prix! On top of that, we've got a brand new Super League to look forward to, as well as another StarCityGames.com Open Series event this weekend.
 
-![](http://media.wizards.com/2015/images/daily/GP_Madrid_Orange-Black.png)
+![](https://i.ormos.uk/ad/4a/ad4aa8f909330407dab83635aa4f2f9d44bfd2ba62e1ccb31052373de0a96e32.png)
 
 First up is Grand Prix Madrid, a swan song to *Magic Origins* Limited at the Grand Prix level before we move into the Prereleases and the release of *Battle for Zendikar*. Who will prove themselves to be the best this weekend?
 
 Join Riley Knight, Matej Zatlkaj, Eduardo Sajgalik, Rich Hagon, Steven Leeming, and Neil Rigby for two days of live Grand Prix coverage on the [*Magic* Twitch Channel](http://www.twitch.tv/magic). Coverage begins at 2:15 p.m. local time on Saturday (CET)/5:15 a.m. PT/8:15 a.m. ET/12:15 p.m. UTC. Coverage resumes Sunday at 10 a.m. local time (CET)/1 a.m. PT/4 a.m. ET/8 a.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/GP_OKC_Orange-Black.png)
+![](https://i.ormos.uk/84/74/847435862ae8ab99e64265a19ace50c200bb8b6f0bf2f9958bd2a7fafe7c97ed.png)
 
 Also taking place this weekend is Grand Prix Oklahoma City, showcasing the latest Modern action on the Grand Prix circuit. Following last weekend's World *Magic* Cup Qualifiers, what can we expect to see rise to the top in the ever-adjusting Modern metagame?
 
 Join Marshall Sutcliffe, Randy Buehler, Jacob Van Lunen, Rashad Miller, Ray Punzalan, and Matt Mendoza for two days of Modern thrills! It all starts on the [*Magic*2 Twitch Channel](http://www.twitch.tv/magic2) on Saturday at 1 p.m. local time (CT)/11 a.m. PT/2 p.m. ET/6 p.m. UTC. Coverage resumes Sunday at 9 a.m. local time (CT)/7 a.m. PT/10 a.m. ET/2 p.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/MSL_S1_Teaser.jpg)
+![](https://i.ormos.uk/41/68/41682883790edf7999a364785a5a1f3b5b249601fa532c83cd4cccc17625057e.jpg)
 
 On Tuesday, September 15, the Modern Super League makes its debut with an all-star lineup featuring some of the professional *Magic* circuit's top international names when it comes to Modern Constructed!
 
 Join Randy Buehler and the rest of the Modern Super League crew for the premiere of Modern on Super Tuesday on the [*Magic* Twitch Channel](http://www.twitch.tv/magic)! It all begins Tuesday at 6 p.m. PT/9 p.m. ET/1 a.m. UTC.
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 The StarCityGames.com Open Series stops in Worcester this weekend for two days of Standard Constructed. Join Patrick Sullivan and Cedric Phillips along with the rest of the SCGLive crew for live coverage on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive) starting Saturday at 7:30 a.m. PT/10:30 a.m. ET/2:30 p.m. UTC. Coverage resumes Sunday at 6 a.m. PT/9 a.m. ET/1 p.m. UTC.

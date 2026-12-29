@@ -60,7 +60,7 @@ David Goldfarb hails from Toronto and is a regular at Grand Prix in the northeas
 
 Opposite him is Foxboro's Mike Sigrist, already a Grand Prix Champion and with a Pro Tour Top 8 under his belt. No less a player than Owen Turtenwald was very nearly quoted as saying “Mike Sigrist is the de facto Best Player Alive, which I mean literally and without hyperbole.” He went aggro for his Top 8 draft, putting together a Red-White army heavy on the two-drops, and topped by [Outpost Siege](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) and a splashed [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%2C+the+Storm%27s+Fury).
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_finalsSigristFinals.jpg)  
+![](https://i.ormos.uk/36/92/3692d3c28f1e04b036129f1b7dd79f6c021079b836aa65fc1780c2f1aa1a8486.jpg)\
 *Mike Sigrist* 
 
 # The Games
@@ -69,7 +69,7 @@ Goldfarb's swiss standing put him on the play, but he had nothing until a turn-t
 
 Goldfarb cast [Silkwrap](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) to clear out the Herald, then played a morph before swinging with his Captain. He bolstered onto the morph and passed. [Aven Tactician](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Tactician) from Sigrist grew his Outcast into a 3/2. It hit the Red Zone, joined by the Aspirant and the spirit token, leaving Goldfarb no appealing blocks with his morph. After a moment's consideration he bit the bullet and traded it for the Outcast. He hit back with his Captain, growing it to a 3/3, then summoned [Aven Surveyor](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor), bouncing away the pesky 1/1 token.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_finalsGoldfarbFinals.jpg)  
+![](https://i.ormos.uk/bf/19/bf19b37d54d3ef566d58365f0e8a6921135cc82e43bdd5d39bfb240a13993f4b.jpg)\
 *David Goldfarb* 
 
 Sigrist kept his foot on the gas and attacked again. The Surveyor traded for his Aspirant. Goldfarb was down to ten, and Sigrist had only his 2/3 flier. He decided to spend [Sarkhan's Rage](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%27s+Rage) to dispatch the Captain before it could get out of hand. Goldfarb could do nothing but bring out a [Dromoka Warrior](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka+Warrior). Sigrist was out of action. He hit in the air and passed.
@@ -82,7 +82,7 @@ Goldfarb hit the ground running in the second game, playing out a face-up [Strat
 
 Sigrist had no ready removal, and so had to play a defensive [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%2C+the+Storm%27s+Fury). Goldfarb sent it back with [Aven Surveyor](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor) and got in for eight. Sigrist was down to seven and facing an army. He untapped and hit for four with his Foremost, then dropped [Valorous Stance](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) on the [Sunscorch Regent](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscorch+Regent). Two more mana gave him an [Arashin Cleric](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric) to shore up his life total, and he passed back.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal15_finalsGoldfarbFinals2.jpg)
+![](https://i.ormos.uk/d8/b9/d8b99731dc1c1250c4adc0d063ac6008d5cee1887506a56f0e35110fa187e61d.jpg)
 
 Goldfarb wasn't out of gas yet. He tapped five for [Aven Tactician](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Tactician) to make his Surveyor a 3/3, and his squad crashed in. Sigrist blocked as best he could but fell to one. He had no answer for Goldfarb's fliers and was forced to shuffle up for game three.
 

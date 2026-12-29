@@ -81,7 +81,7 @@ Finding himself defeated at the en of the day, Jon Goss was thrilled to have ris
 
  
 
-![](http://media.wizards.com/2014/events/gpdc14/r9_4.jpg)
+![](https://i.ormos.uk/90/7b/907b709829329cc74f9636730fb75f7f86b01be926775760bd5ee2120bae7dff.jpg)
 
  
 
@@ -91,7 +91,7 @@ His most valuable card of the day was [Hour of Need](https://web.archive.org/web
 
 Pro Points hunter Christian Calcano also went undefeated, earning the top slot in standings for Day 2, with Blue-Green. His power card of choice was Course of Kruphix.
 
-![](http://media.wizards.com/2014/events/gpdc14/r9_6.jpg)
+![](https://i.ormos.uk/42/87/4287e8aec891987226270a9753fbc959be70055b914fd58afd0aec539f5ef95a.jpg)
 
  
 
@@ -101,7 +101,7 @@ Pro Points hunter Christian Calcano also went undefeated, earning the top slot i
 
 David Fulk was another to emerge victorious in the fight to remain undefeated, and played a White-Black deck that used [Grim Guardian](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Guardian) to great effect.
 
-![](http://media.wizards.com/2014/events/gpdc14/r9_5.jpg)
+![](https://i.ormos.uk/03/f4/03f4d58877f94875389808b76f905df79b6d6163004952e1a8b52da776483781.jpg)
 
  
 
@@ -111,7 +111,7 @@ David Fulk was another to emerge victorious in the fight to remain undefeated, a
 
 While not really a monstrous deck, Yam Wing Chun used Red-Green "Monsters" to advance as another undefeated player. His self-professed clutch card was [Flurry of Horns](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flurry+of+Horns).
 
-![](http://media.wizards.com/2014/events/gpdc14/r9_1.jpg)
+![](https://i.ormos.uk/f2/a0/f2a08c583dc4f27581c8295188b5fb704d878fb3a76798383254261dd367ab4e.jpg)
 
  
 
@@ -131,7 +131,7 @@ Conley Woods, a longtime feature of the Pro Tour, had earned an undefeated slot 
 
 The solitary 8-0-1 player was Patrick Hansen, squeezing out a tie in an earlier round to avoid tasting true defeat on Day 1. His White-Black deck was decidedly more aggressive than Fulk's, taking advantage of two copies of [Bloodcrazed Hoplite](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodcrazed+Hoplite).
 
-![](http://media.wizards.com/2014/events/gpdc14/r9_3.jpg)
+![](https://i.ormos.uk/6c/be/6cbed9a4b8524bec48ecc441252e966ee1c5fe017b829363ed8397e9b131cbbf.jpg)
 
  
 

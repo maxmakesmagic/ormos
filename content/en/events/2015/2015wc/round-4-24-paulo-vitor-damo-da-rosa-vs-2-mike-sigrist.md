@@ -64,7 +64,7 @@ After an excellent season comprised of a win at Grand Prix Montreal and Top 8s a
 
 Both players have managed 2-1 records at the draft tables and are now paired against each other where they will compete in Modern. At this point, both players are still in the dark as to what the other is playing.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r4_pv_sigrist.jpg)  
+![](https://i.ormos.uk/50/0a/500a169545732ac64b2cb2a46204a68f2f3ee5c73369f33cd91c1785b815f63a.jpg)\
 *Mike Sigrist was coming off of an incredible season, but this tournament is filled with big names, including nine-time Pro Tour Top 8 competitor and Hall of Famer Paulo Vitor Damo da Rosa.*
 
 But of course, we know. And we're about to share that information with you!
@@ -91,7 +91,7 @@ Sigrist turned up the heat with the customary opening of [Inkmoth Nexus](https:/
 
 When Sigrist tried to resolve [Mox Opal](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal) the next turn, Damo da Rosa decided to point [Lightning Bolt](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) at [Memnite](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) in response as a move to deny metalcraft. However, Sigrist was ready with a second [Inkmoth Nexus](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) to cast [Cranial Plating](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), allowing him to also use [Mox Opal](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal) to equip it on [Signal Pest](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest).
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r4_sigrist.jpg)  
+![](https://i.ormos.uk/85/15/8515e065ee55b1776111f079df59fdc603018b98412693e3b7aeae0750c1def2.jpg)\
 *Sigrist unleashes the robo rally.*
 
 Come turn three, [Vendilion Clique](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) jumped in [Signal Pest](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest)'s way and the coast was clear for [Etched Champion](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) to resolve unopposed. Suddenly, it looked like Damo da Rosa was in hot soup.
@@ -116,7 +116,7 @@ Now that the score was one apiece, things are becoming a little more intense. Si
 
 Sigrist used his second turn to summon [Signal Pest](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) and [Arcbound Ravager](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), so Damo da Rosa tried to set him back with [Pyroclasm](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm). This forced Sigrist to make the painful decision to sacrifice both [Signal Pest](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) and [Springleaf Drum](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) to [Arcbound Ravager](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager).
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r4_pv.jpg)  
+![](https://i.ormos.uk/7b/c5/7bc527c80cc9e3107f762e10ea6697f2a6c91f9d1bfe17e328ba058b55fc0cf3.jpg)\
 *Damo da Rosa keeps melts away the metalcraft.*
 
 Damo da Rosa's move was effective in denying Sigrist of any color mana, which left [Spell Pierce](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) and a pair of [Galvanic Blast](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast)s stranded in Sigrist's grip. He rebuilt with [Signal Pest](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) and [Etched Champion](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion), but Damo da Rosa managed to find a way out.

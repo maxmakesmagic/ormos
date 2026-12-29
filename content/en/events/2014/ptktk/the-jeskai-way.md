@@ -87,7 +87,7 @@ One of the players most invested in the archetype is your 2013 *Magic* World Cha
 
 "There's a lot of interaction with your opponent, and it allows you to plan out plays around what your opponent is doing," he explained. "It really doesn't have any truly bad match-ups. The green decks aren't easy, but it's definitely winnable. Really, this just fits my play-style."
 
-![](http://media.wizards.com/2014/events/ptktk/shenhar_jeskai.jpg)
+![](https://i.ormos.uk/f5/53/f55387a476856185443c561bc331fa73da680a2aefbca42e3c340044941c5f7e.jpg)
 
  *2013* Magic *World Champion Shahar Shenhar is one of many representatives of the Jeskai Way this weekend in Standard.* 
 

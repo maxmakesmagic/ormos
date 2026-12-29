@@ -71,7 +71,7 @@ Collect cards, build decks, and duel other players on your schedule. With the wi
 
  
 
-![](https://media.wizards.com/2021/images/magic/stx/mtgo/kGvEWGQ6F5_1200x350.png)
+![](https://i.ormos.uk/17/8d/178d5a973813b89d72efa7be68e3968d0bc158924a887ea3976d6087865a46e8.png)
 
 Refine
 
@@ -120,11 +120,11 @@ Every Tuesday, we round up all the biggest Magic Online news for the Weekly Anno
 
 See more archives
 
-[![](https://media.wizards.com/2020/images/magic/TSR/MTGO/Out_Now/EN/EN_cm0Rt8lfvI.png)](https://web.archive.org/web/20210508011716/https://magic.wizards.com/en/products/timespiral-remastered)
+[![](https://i.ormos.uk/dd/96/dd96bc7f83061a641c70b6604f9d6260aa78f959409e92d462d9a02f14d739c0.png)](https://web.archive.org/web/20210508011716/https://magic.wizards.com/en/products/timespiral-remastered)
 
 Follow *Magic Online*:
 
-[![](https://media.wizards.com/2018/mtgo/images/MTGO-Twitter.png)](https://twitter.com/MagicOnline) [![](https://media.wizards.com/2018/mtgo/images/MTGO-Tumblr.png)](http://wizardsmtgo.tumblr.com/)
+[![](https://i.ormos.uk/cc/ef/ccef56e035e9e4f0792d0a9e293b331e48e2e885ee8ed0a9094606d5f8ece91d.png)](https://twitter.com/MagicOnline) [![](https://i.ormos.uk/9a/09/9a09faba2f1a44336522249c3a1dd8aa39cc07f783cf0eabcd54786e43668e28.png)](http://wizardsmtgo.tumblr.com/)
 
 GET STARTED FOR FREE
 
@@ -158,7 +158,7 @@ GET STARTED FOR FREE
 *
 *   
 
-[![](https://media.wizards.com/2019/images/magic/mtgo/MTGO_Download_Button_250x40_v1.png)](https://web.archive.org/web/20210508011716/https://mtgoclientdepot.onlinegaming.wizards.com/setup.exe)
+[![](https://i.ormos.uk/71/50/7150d7c2900d222b63677974a314e8fc02736b3a5ab49ff0877eb87cbfba72ae.png)](https://web.archive.org/web/20210508011716/https://mtgoclientdepot.onlinegaming.wizards.com/setup.exe)
 
 Jump into the world of *Magic Online* and get a taste of what *Magic* has to offer. Your basic account is free to download and includes over 1000 Standard-legal cards to jumpstart your collection.
 

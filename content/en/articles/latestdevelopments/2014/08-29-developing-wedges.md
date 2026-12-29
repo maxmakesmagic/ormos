@@ -67,7 +67,7 @@ The Problem with Wedges
 
 One of the hardest parts of making a wedge set like *Khans of Tarkir* is that there isn't a ton of design space in many of the three-color combinations. The enemy colors are generally best defined by what they are not, as compared to each other, so putting one color with its two enemies doesn't lead to natural designs like shards do. Not that the shard cards were all perfect, but figuring out what one primary color has in common with two secondary colors is a much easier exercise than figuring out how to make wedge cards.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ktkwedge.gif)
+![](https://i.ormos.uk/94/db/94db4cffa8d289e12bf024bdcd8ce7301c1ca1a18c62b37441692857f253314b.gif)
 
 Creating wedge cards can quickly become a box-checking exercise, if you aren't careful. Want to make a wedge card? Take a creature with pretty regular stats and give it one keyword from each color. [Lightning Angel](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel), for example, falls into this category—a flying (blue), haste (red), and vigilance (white) 3/4 for four mana. Making a few cards like this is acceptable, but it's not something we wanted to build an entire set around. Development didn't want to get into a situation where we couldn't change the cards we were given from design, ether because no more keywords existed or because the design space was too limited.
 
@@ -81,7 +81,7 @@ Getting Khans to work required some planning for us beforehand. The cards I got 
 
 Unlike most sets, where our plants are focused around cards that can boost us synergies in the upcoming set, what we needed for *Khans of Tarkir* block was a way to print some cards that could make sure that people were able to cast their spells reliably. What we found in our initial testing of *Khans of Tarkir* Standard was that the [*Innistrad* duals](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+%5B%22Land%22%5D&set=+%5B%22Innistrad%22%5D&text=+%5Btapped%5D+%5Bunless%5D) were pushing people toward playing two-color decks instead of the wedge decks we were hoping for, because too many lands entered the battlefield tapped. We knew we would want to print a lot of powerful cards at costs like ![Red mana](/assets/mana/red.svg)![Blue mana](/assets/mana/blue.svg)![Green mana](/assets/mana/green.svg) and ![Green mana](/assets/mana/green.svg)![Black mana](/assets/mana/black.svg)![White mana](/assets/mana/white.svg), but if they couldn't be cast until turn four, they just weren't doing their job. The green decks in particular got some amazing turn-two plays, in theory—but actually casting their cards on turn two turned out to be way too hard, and if we tried to adjust the power level to make up for that, we were going to end up with creatures that would be far too frustrating to play against when they did enter on that turn.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_burley.jpg)
+![](https://i.ormos.uk/9c/54/9c5486bceab2491bf28dc3c3cac0d4f2d161efbc8df2b1644370f43c23cd863f.jpg)
 
 Art by [Sam Burley](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Sam%20Burley%22%5D)
 

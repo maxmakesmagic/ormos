@@ -62,7 +62,7 @@ There were no preliminaries and we got straight to it. Because of his standout p
 
 Ruel flipped his own first-turn Top in an attempt to find a blue card to go with the [Force of Will](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) he had in hand. He found one, but it was all moot anyway as Bonanni had [Daze](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) to make sure his enchantment stuck. This was the key moment of the game and Ruel knew it.
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_finals_ruel.jpg)  
+![](https://i.ormos.uk/db/15/db1536346a865733ab034595724a0fc3ae5b11fa655c7a4c9d7e9b2e86b81f34.jpg)\
 *Olivier Ruel*
 
 "That's trouble. If this wasn't a GP final I would have already conceded."
@@ -91,7 +91,7 @@ Ruel conceded. "It's yours."
 
 He already knew the top two cards of his library were either useless or wouldn't resolve past Bonanni's Counter/Top. That was too long for him to be able to get back into the game, especially when facing both the Counter/Top soft lock and the army-creating [Monastery Mentor](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor)
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_finals_bonanni.jpg)  
+![](https://i.ormos.uk/db/7c/db7cfb6106ee9e1f6b5fc0c21f68eebf707a51cbbf23f79882243d5e5ae163ed.jpg)\
 *Claudio Bonanni*
 
 There was no Grand Prix title for the illustrious French player this time. This time it was Claudio Bonanni who emerged victorious in the Miracles mirror and got to take home the title of champion of Grand Prix Lille 2015!

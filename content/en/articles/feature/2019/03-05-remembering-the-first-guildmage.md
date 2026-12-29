@@ -71,7 +71,7 @@ Recently, the *Magic* community joined Zandi's wife, Willa, and son, Lawson, in 
 
 A legacy.
 
-![alt text](http://media.wizards.com/2017/images/daily/ML20170321_BB.jpg)
+![alt text](https://i.ormos.uk/a6/80/a6809ba766a873b57565559f98ba856a143d80b59b8f433d3edecd84fef0312f.jpg)
 
 *Jeff Zandi loved to collect mementos commemorating the best* Magic *moments from throughout his life and from the lives of his friends.*
 
@@ -89,7 +89,7 @@ When Zandi passed, the outpouring of support was immediate and widespread. *Magi
 
 "In many ways he was a father figure to me. He was kind, wise, loved gaming, told corny jokes. I wished I had a dad like him. So, during one of our chats, I told him I thought he would be a great dad one day, and he told me that I would too. At seventeen, I didn't think much about being a father, but I always knew that when that day came, I would want to be like him. Now, 21 years later, he has an amazing son, Lawson, whom I've had the pleasure of seeing grow up thanks to modern technology, and I have a wonderful daughter, Liliana, who hopefully thinks I'm as awesome as I thought Jeff was."
 
-![alt text](http://media.wizards.com/2019/images/daily/FEAT20190305_Table.jpg)
+![alt text](https://i.ormos.uk/8a/e7/8ae72fbc50f48290c33af201e40f7bcf891a1ecd524fd1457ac96614c00c7908.jpg)
 
 *Zandi's friends and families gathered to celebrate his life and favorite hobbies. There will be a charity tournament hosted in his honor at MagicFest Dallas on June 28.*
 
@@ -97,6 +97,6 @@ There are hundreds of stories like Williams's, and Zandi always made sure to sta
 
 That goes one step further. The Zan-Man will forever be [the first Guildmage](/en/articles/magic-lifestyle/2017/03-21-the-first-guildmage), and his legacy will never be forgotten. How could it be, when he gave us so many mementos by which to remember him?
 
-![](http://media.wizards.com/2017/images/daily/ML20170321_Zandi.jpg)
+![](https://i.ormos.uk/ad/40/ad4064e06c29f5bf5f33d95e9dd2477f0fd4a49ced774fa672800800fe87af49.jpg)
 
 *Jeff Zandi*

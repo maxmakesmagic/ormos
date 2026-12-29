@@ -65,7 +65,7 @@ Robin Dolar was a player on the rise. With a string of three Grand Prix Top 8s a
 
 Twelfth-ranked Samuel Black was a renown competitor for several years. With Pro Tour Top 8s at both Pro Tour Philadelphia in 2011 (the first Modern format Pro Tour) and Pro Tour *Theros* in 2013, ten Grand Prix Top 8s (six between 2013 and 2014 alone), and a trip to Nice for the 2014 World Championship, Black has cross-crossed the globe as one of the game's top players.
 
-![](http://media.wizards.com/2015/events/ptfrf/r12_black_dolar.jpg)  
+![](https://i.ormos.uk/66/ad/66ad578414e7b3b275a57445eced6651b5723f251329a5eb62de0ff3fae3444c.jpg)\
 *While twelfth-ranked Samuel Black went for the unconventional choice of Amulet Bloom this weekend, Robin Dolar stuck with the color combination that won him Grand Prix Boston-Worcester last year: Abzan.*
 
 While winning a match is every player's plan, *losing* here would put making Top 8 out of reach. Neither could afford a mistake.
@@ -89,7 +89,7 @@ Black began his first turn with [Ancient Stirrings](https://web.archive.org/web/
 
 Black developed his mana as Dolar deployed more resistance, casting and using [Liliana of the Veil](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) to discard (Black: [Hive Mind](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind); Dolar: [Lingering Souls](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls)). [Thoughtseize](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) revealed a hand filled with [Primeval Titan](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s, another [Hive Mind](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind), and more lands, and Dolar chose [Pact of Negation](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation), locking out a potential combo from Black on the next turn.
 
-![](http://media.wizards.com/2015/events/ptfrf/r12_dolar.jpg)  
+![](https://i.ormos.uk/4e/93/4e93b4558619bd3f45234b0b65d639e718f3c6957913253361c50c68e19cf4ff.jpg)\
 *Dolar may have had to mulligan to five, but that doesn't change the quality of his cards.*
 
 Black cast [Primeval Titan](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) to pull [Radiant Fountain](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Fountain) and [Khalni Garden](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Garden) from his library, going to 8 life and getting a 0/1 Plant token.
@@ -108,7 +108,7 @@ While Dolar attacked and destroyed the first Amulet with the revealed Decay, Bla
 
 "I guess," Dolar agreed.
 
-![](http://media.wizards.com/2015/events/ptfrf/r12_black.jpg)  
+![](https://i.ormos.uk/fc/85/fc8543cdf2f246e5e43e02744551cfead8a0aa409a2ba26ba143e5439900cc0a.jpg)\
 *Some of Black's draws can get out of control quickly.*
 
 "I can play more lands this turn, but I'm not smart enough to do this," Black joked. He began by making the mana to cast [Primeval Titan](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) by bouncing and replaying [Simic Growth Chamber](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber). It brought out [Boros Garrison](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Garrison) and [Slay](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slay)ers' Stronghold that targeted his Titan to give it haste, attack for more bounce-lands, and give it double strike off [Sunhome, Fortress of the Legion](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome%2C+Fortress+of+the+Legion) to trample over the Blocking [Siege Rhino](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).

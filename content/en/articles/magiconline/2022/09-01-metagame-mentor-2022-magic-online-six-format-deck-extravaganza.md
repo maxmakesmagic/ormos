@@ -78,7 +78,7 @@ An analysis of six different formats is a rare treat. In future columns, expect 
 
 The [*Magic Online* Premier Play program](/en/articles/magiconline/undated/2022-magic-online-premier-play-program), for which I made a handy flowchart—please allow me some graphic design liberties—offers two paths to the Pro Tour.
 
-![](https://media.wizards.com/2022/images/daily/1280x720-Magic-Online-Premier-Play.jpg)
+![](https://i.ormos.uk/cf/d6/cfd620e2820b8156e646550bc84fe114bab30b99d8994e019ec5da510946998a.jpg)
 
 The first path is to place high enough at one of the many [Qualifiers or Super Qualifiers](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers). In September, five such events are scheduled, and they provide invitations to an upcoming tabletop [Regional Championship](https://www.magic.gg/pro-tour?section=regional-championships#pro-tour). At these Regional Championships, top finishers will qualify for the Pro Tour. The first set of Regional Championships will be held in late November or early December, depending on your region, and they feed the first Pro Tour at Charlotte, NC, USA in February 2023.
 

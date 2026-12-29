@@ -77,14 +77,14 @@ No single card could sum up the experience of playing in such a diverse metagame
 
 Everyone's favorite pint-sized Planeswalker, Dana Fischer, was on the scene this weekend – signing playmats, cosplaying as Nissa Revane, and playing her heart out in the main event. The seven-year-old joined Rich Hagon in the booth during Round 1 and told viewers that she's learned more playing *Magic* than she has in the first grade. You're too cool for school, Dana.
 
-![](http://media.wizards.com/2017/events/gpmin17/gpMinn17_DanaFischer.jpg)  
+![](https://i.ormos.uk/34/e5/34e5540a8255cd7140ec10a8466f8bc32197428d7716ead69a9d5960351afb8a.jpg)\
 *Dana Fischer*
 
 Temur Energy was Dana's weapon of choice this weekend. She loves drawing cards with [Rogue Refiner](https://web.archive.org/web/20170806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner) and said she likes her deck's chances in the current red-heavy meta. ("I always beat my dad when he plays Mono-Red against me!" she said.) Dana ended the day with a 3-6 record, but she'll continue to chase her goal of becoming the youngest player to make Day 2 of a Grand Prix.
 
 # DeTora's Debut
 
-![](http://media.wizards.com/2017/events/gpmin17/GP_Minn17_MarshallMelissa-.jpg)  
+![](https://i.ormos.uk/97/3e/973eab0a667771c010c5d627ad5835e50f7d5ba1a118968de4ded140653e4d11.jpg)\
 *Melissa DeTora and Marshall Sutcliffe*
 
 *Magic* Play Designer Melissa DeTora has been known to lend her writing talents to our text coverage team, and today, she joined Marshall Sutcliffe in the booth for the first time to commentate some matches and express her love for [Bear Cub](https://web.archive.org/web/20170806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear+Cub). Catch her and Maria Bartholdi tomorrow on [twitch.tv/magic](https://www.twitch.tv/magic) as they take us through Day 2!
@@ -93,7 +93,7 @@ Temur Energy was Dana's weapon of choice this weekend. She loves drawing cards w
 
 Of course, our top-finishing players will also be joining us for Day 2 tomorrow, and leading the pack are a trio of players bent on beating Ramunap Red. Eldrazi aficionado Jonathan Job claims to be the progenitor of the red deck, having finished sixth with a midrange version at SCG Cincinnati two weeks ago, and he hopes to bring his new Mono-White creation will be successful tomorrow. Joining him are Mono-Black Zombies player Steve Locke and Daniel Weiser, piloting B/G Constrictor. The midrange decks seem to have found the answers to stop Ramunap Red, but which will triumph above the rest in this shifting metagame? Join us tomorrow morning at [twitch.tv/magic](https://www.twitch.tv/magic) to find out!
 
-![](http://media.wizards.com/2017/events/gpmin17/GP_Minn17_Undefeated.jpg)
+![](https://i.ormos.uk/13/21/13217da9c92b02f0625bf17b0f62617a2cb245793e56f6d72838c2a41d0d1152.jpg)
 
 <section class="archive-deck" data-deck id="steve_lockes_mono-black_zombies__gp_minneapolis_-">
 <h2>Steve Locke's Mono-Black Zombies – GP Minneapolis, 9-0</h2>

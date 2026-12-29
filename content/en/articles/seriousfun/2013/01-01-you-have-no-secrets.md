@@ -88,7 +88,7 @@ render_recovery:
  When your usefulness reaches its end, don't bother crying. No one will remember you even existed.*  
 
   
-![](http://media.wizards.com/images/magic/daily/sf/sf228_72boxgvzlm.jpg)
+![](https://i.ormos.uk/97/ee/97eee03049a84da24be1c88b376c1226228f4918a839d98d81bb10dbda15d58a.jpg)
 
 Whispering Madness | Art by [Clint Cearley](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Clint%20Cearley%22%5D)
 
@@ -98,7 +98,7 @@ It's *Gatecrash* preview season, and I get to start with one of the most-anticip
 
 It doesn't look like this.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf228_girxgp38h7.jpg)  
+![](https://i.ormos.uk/fb/d8/fbd8eb1535cc44c5bc15029149e85b1b05665e92c51f6f14ea3f8e114a26b990.jpg)
 
 Lazav, Dimir Mastermind follows the formula for the guild leaders in *Return to Ravnica*: 
 
@@ -337,21 +337,21 @@ Creatures your opponents pack can and will be used against them, just not in the
 
 What makes Lazav really tricky is that you can't normally plan around what abilities he'll have. The black box that is an opponent's deck isn't something so easily penetrated.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf228_e0pydce5kh.jpg)  
+![](https://i.ormos.uk/bd/3b/bd3b104202587613262732dc249feba4b82e304f94e42f1827b2016230c8f9e5.png)
 
 Cards like [Praetor's Grasp](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Praetor%27s+Grasp) and [Surgical Extraction](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction) give us a way to look through what we're facing down, which helps cards like [Quash](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quash) do the most that they can. Knowing what's possible is only part of the problem. While it's tempting to be tricky with a [Blood Funnel](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Funnel) that you [Donate](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) to an opponent, there is one format where creatures appear with wonderful frequency: Commander. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf228_969174yfhz.jpg)  
+![](https://i.ormos.uk/bc/5d/bc5dfedf7175642b5e80f8d81b1de63407396ae6f0784f553cec048da2eb075d.jpg)
 
 If you choose Lazav to be your newest commander you're probably familiar with similarly colored options [Wrexial, the Risen Deep](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrexial%2C+the+Risen+Deep) and [Oona, Queen of the Fae](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae). Both of these graveyard-focused fiends pair well with Lazav: [Wrexial](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrexial), and it's spell-lookalike [Spelltwine](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spelltwine), takes advantage of players who avoid putting creatures into the graveyard, while Oona, and her Zombie-based buddy Geth, adds cards to the graveyard while providing other benefits. 
 
 The best part about moving up to a hundred cards from sixty with Lazav, Dimir Mastermind is that most Commander players have a suite of creatures they want to cast. Entire decks are built around abusing creatures put into the graveyard, which means Lazav can literally sit back and wait for the right moment.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf228_8kqb7udzy2.jpg)  
+![](https://i.ormos.uk/e6/85/e6850ce279f36d1b85a5e044acf580e2207e0074c13f1175726e569361713e37.jpg)
 
 Taking the idea of sitting back even further, Lazav will find good tools in [Shapesharer](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapesharer), which can be recycled as something else each turn; [Necrotic Ooze](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrotic+Ooze), which appreciates extra creatures that end up in graveyards; and [Thousand-Year Elixir](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir), which makes any abilities we uncover turn on immediately and come with a bonus use. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf228_77ghky9yji.jpg)  
+![](https://i.ormos.uk/b5/fc/b5fc3bb689f4d1c2bf987fb97e85a46101e2d55ece91703acaee70e1df4454fb.jpg)
 
 If we can reliably cast Lazav we can take advantage of his hexproof to do some damage. [Tricks of the Trade](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tricks+of+the+Trade), mentioned earlier, is certainly sweet, but I find Equipment gives me more flexibility, so non-Lazav creatures become options too. [Trepanation Blade](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trepanation+Blade) and [Sword of Body and Mind](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Body+and+Mind) have obvious interactions with an opponent's library. [Trailblazer's Boots](https://web.archive.org/web/20130101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trailblazer%27s+Boots) is a great way to always hit home in Commander. 
 
@@ -365,6 +365,6 @@ Join us next week when we get a little greedy in the second week of *Gatecrash* 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg)
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130101000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130101000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg)[![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130101000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg)![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg)![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg)[![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130101000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

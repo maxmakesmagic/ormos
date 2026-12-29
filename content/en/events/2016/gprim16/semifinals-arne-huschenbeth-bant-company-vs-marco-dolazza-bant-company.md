@@ -54,12 +54,12 @@ render_recovery: []
 ---
 With six Bant Company decks in the Top 8, it didn't come as a surprise that one of the semifinals was a mirror match. According to Arne Huschenbeth, one of the two Bant Company players in this semifinals, "the deck is extremely strong and, with a tuned sideboard, it can beat everything. I won a lot of games two and three."
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_semi_huschenbeth.jpg)  
+![](https://i.ormos.uk/c6/f9/c6f965c5abf05c2344d4d50ea9af4bd34668b3b8167ce83d97f204f3dc9d1274.jpg)\
 *Arne Huschenbeth*
 
 A 19-year old *Magic* grinder from Hamburg, Germany, Huschenbeth had made the Top 8 of Grand Prix Paris earlier this year. Here in another Top 8, he was quickly making a name for himself.
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_semi_dolazza.jpg)  
+![](https://i.ormos.uk/38/4e/384e4b40d155981fb8e0de12188fd9065f8c2139ae57f69cc09e20c63b7fa5af.jpg)\
 *Marco Dolazza*
 
 One the other side of the table sat Marco Dolazza, a 32-year old game store owner from Beragmo, Italy in his first Grand Prix Top 8. Having demonstrated his skills in the Bant Company mirror by dismantling Jaroslav Boucek (who had been playing at Table 1 as the sole undefeated for most of the day) in the quarterfinals, he had his eyes set on the trophy.

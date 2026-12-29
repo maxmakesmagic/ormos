@@ -90,7 +90,7 @@ In refining and updating existing online resources, our support specialists will
 
 This brings me to the biggest change in this update. Players who experience frequent issues and request multiple reimbursements will now be asked to complete a brief survey in order to provide us with better insight in their specific issue. This survey, combined with the player’s *Magic Online* history, will allow our team of support specialists to provide one-on-one technical support to determine the cause and resolution of their *Magic Online* troubles. While completing the survey will be prerequisite for receiving reimbursement for that request, the purpose of the survey is to provide us with assistance in troubleshooting repeated issues, not deciding if a reimbursement request is granted.
 
-![](http://media.wizards.com/2015/mtgo/6-15-2015_img1_v2.png)
+![](https://i.ormos.uk/66/09/66099216e40881ac445ca80a13891d855bdc455c789da84eea5fe4684648abb9.png)
 
 [Commune with Nature](https://web.archive.org/web/20150615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+Nature) | Art by [Lars Grant-West](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Lars%20Grant-West%22%5D)
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Every current *Magic* player, whether they realized it at the time or not, has probably taken a moment to admire the art of Magali Villeneuve during a game. Starting with *Theros* and *Commander (2013 Edition)*, Magali's art made an immediate and noticeable impact within the community. Her strong sense of portraiture combined with a deliberate, dramatic use of lighting and striking poses makes for iconic art.
 
-![Chandra, Torch of Defiance](http://media.wizards.com/2016/images/daily/c4rd4r7_8x2kqNGgiF.jpg)
+![Chandra, Torch of Defiance](https://i.ormos.uk/15/66/1566f5cfaf48a37c07ec7d092a973e29befba1986ea225dfb6f0c58796c5d52d.jpg)
 
 [Chandra, Torch of Defiance](https://web.archive.org/web/20170829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) | Art by [Magali Villeneuve](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -71,7 +71,7 @@ And *Magic* is no stranger to iconic art; Magali's contributions feel well at ho
 
 # Magali Villeneuve
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170829_Magali.jpg)
+![](https://i.ormos.uk/5b/86/5b862e30f2706485a3adc317083aa1d9b8eeaab92517313323feb7ab9ba8a85d.jpg)
 
 **Nicholas Wolfram (NW): Thanks for agreeing to this interview! To start things off, why do you like creating art for** ***Magic*****? What drew you to become an artist for the game?**
 
@@ -99,19 +99,19 @@ I often receive messages or comments from players who tell me they enjoy \[that\
 
 MV: At first, I think about it more than I doodle. In the years of my career before starting with *Magic*, I worked for companies that needed the artists to be as straightforward in their process as possible and able to produce a good number of pieces in a rather limited amount of time. I have strong remains of that time, the main one being that I don't send more than one sketch to Wizards' art directors.
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170829_01.jpg)
+![](https://i.ormos.uk/c4/b9/c4b9b8ee1417a2d22df487c47c1ff67d2ea49b1b6a39149d090bc5d8b6cda97b.jpg)
 
 From all the ideas I have in mind, I choose one and see how it works in real life. If it doesn't, I would try another one and so on until it looks satisfying to me. All other tries go to trash—which makes me the worst for work-in-progress-based articles!
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170829_02.jpg)
+![](https://i.ormos.uk/03/c7/03c7a8dd441af956c2210bb7f433b7b9a88990acdd4ce261bc7285f911a774c5.jpg)
 
 This sketching process can take me up to 10 hours—my sketches are pretty detailed at the end, mainly because very often there's some costume/character design involved in my assignments. As soon as the sketch is approved, I start the coloring phase. This phase takes around five days, with around 10 hours of work a day. Day one is always for finding the piece's color range and placing the lights. All four other days are used for painting itself. My pieces are very detailed, even up close, and I pay attention to everything.
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170829_03.jpg)
+![](https://i.ormos.uk/19/5d/195d741ffc55ac784c984f8f9ce567f8da3dd6a93aed9ac32177400ac0c2c6ea.jpg)
 
 And at the very end, before I send anything to Wizards, I show the illustration to my husband, who's an illustrator as well, and he helps me fix some things when need be. I think any illustrator would tell you that after spending hours looking at the image, you tend to lose some clarity! I count myself lucky to have a "professional eye" at home!
 
-![Narset Transcendent](http://media.wizards.com/2017/images/daily/cardart_DTK_Narset-Transcendent_Lg.jpg)
+![Narset Transcendent](https://i.ormos.uk/f5/8d/f58d8d8c97db57527884e78f09dee0d06f1e247d55d0dac0ce6dc3628e32feab.jpg)
 
 [Narset Transcendent](https://web.archive.org/web/20170829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset+Transcendent) | Art by [Magali Villeneuve](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -129,7 +129,7 @@ As for type, I'm mostly commissioned \[for\] (humanoid) creatures or spells, and
 
 MV: Without any hesitation, I would mention Start and Finish in *Amonkhet*. Both were all about storytelling, and I had such a blast working on them!
 
-![Start // Finish](http://media.wizards.com/2017/images/daily/cardart_AKH_Start.jpg)
+![Start // Finish](https://i.ormos.uk/81/5f/815fbad89284d9c3838b74f5877b79ccd5ec6c2de5ed55f2c9ebb8382dcf368e.jpg)
 
 [Start // Finish](https://web.archive.org/web/20170829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Start+%2F%2F+Finish) | Art by [Magali Villeneuve](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -141,7 +141,7 @@ In Start, I had to show in one image how good friends they were and how happy th
 
 I wanted those two pieces to be very meaningful, with a true narrative quality to them, including in the colors I used and the way I placed the light sources.
 
-![Start // Finish](http://media.wizards.com/2017/images/daily/cardart_AKH_Finish.jpg)
+![Start // Finish](https://i.ormos.uk/31/38/3138d15f755f85b9370dc82d725a2b1fd23dba0da725e2db6b7beda5106313d0.jpg)
 
 [Start // Finish](https://web.archive.org/web/20170829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Start+%2F%2F+Finish) | Art by [Magali Villeneuve](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -151,7 +151,7 @@ MV: I'm still very proud of [Chandra, Torch of Defiance](https://web.archive.org
 
 I'm always very enthusiastic each time I'm receiving a commission . . . I had a whole day of doing the dance of joy when I got this one! And even more recently, I'm still pretty happy with the [Mirri, Weatherlight Duelist](https://web.archive.org/web/20170829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri%2C+Weatherlight+Duelist) piece. Fun assignment, charismatic character, and a bit of a challenge as it's a non-human.
 
-![Mirri, Weatherlight Duelist](http://media.wizards.com/2017/images/daily/cardart_C17_Mirri-Weatherlight-Duelist.jpg)
+![Mirri, Weatherlight Duelist](https://i.ormos.uk/da/e9/dae9fe3852a3f7a5ede9882a534ab8b4890551f64b6fc35376de0ebdfe92b89e.jpg)
 
 [Mirri, Weatherlight Duelist](https://web.archive.org/web/20170829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri%2C+Weatherlight+Duelist) | Art by [Magali Villeneuve](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -159,7 +159,7 @@ I'm always very enthusiastic each time I'm receiving a commission . . . I had a 
 
 MV: I'd say [Leovold, Emissary of Trest](https://web.archive.org/web/20170829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leovold%2C+Emissary+of+Trest). The card's mechanics are very simple, yet the effect is powerful, to say the least! A group of players once told me the type of reaction they'd get whenever they'd put Leovold into play. It seems it was a safe way to become everyone's enemy instantly! The infuriated reaction they had as soon as the name "Leovold" came in the conversation, I thought it was hilarious!
 
-![Leovald, Emissary of Trest](http://media.wizards.com/2017/images/daily/cardart_CN2_Leovold-Emissary-of-Trest.jpg)
+![Leovald, Emissary of Trest](https://i.ormos.uk/43/a1/43a102e1c4c5ab1bf6f6444ea81861e14032b3b94c097575f53215f7580bab9c.jpg)
 
 [Leovold, Emissary of Trest](https://web.archive.org/web/20170829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leovold%2C+Emissary+of+Trest) | Art by [Magali Villeneuve](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 

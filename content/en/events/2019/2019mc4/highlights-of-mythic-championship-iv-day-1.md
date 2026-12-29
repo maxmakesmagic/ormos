@@ -173,7 +173,7 @@ That was just the tip of the iceberg. [Quest for the Holy Relic](https://web.arc
 
 Samuele Estratti will forever hold a special place in *Magic* history: he won the first-ever Pro Tour/Mythic Championship for Modern. The year was 2011 and the tournament was in Philadelphia. A brand-new format with endless possibilities, the top decks were comprised largely of cards that now reside on Modern's banlist. But the tournament proved that Estratti – and the format – had the chops.
 
-![](http://media.wizards.com/2019/events/2019MC4/MC_Barcelona19_Estratti.jpg)  
+![](https://i.ormos.uk/b4/d6/b4d6edc7e2ae142048ca518397d6aeeb0e2197de4f3267de255dce6c07a74150.jpg)\
 *Estratti was back in action in Barcelona, playing the format he helped to define with his 2011 Pro Tour Philadelphia victory.*
 
 Modern, of course, went on to become one of *Magic*'s most popular ways to play, and Estratti's victory also helped kick off the careers of Nate Holt and Shawn Kornhauser, who would eventually go on to create the [Enter the Battlefield documentary](https://www.imdb.com/title/tt5628044/) that was narrated by Wil Wheaton and aired on Netflix.
@@ -184,7 +184,7 @@ Estratti has since moved away from playing *Magic* professionally, but he was in
 
  
 
-![](http://media.wizards.com/2019/events/2019MC4/MC_Barcelona19_Milan.jpg)
+![](https://i.ormos.uk/fa/12/fa120b5f3513ca0b02d472401fee5ae7fa8d90e1d3aafcff7f45dd50e005a3f2.jpg)
 
 Estratti emerged victorious from their match, and Bhayana dropped soon afterward. But he considered his first Mythic Championship an unequivocal success.
 
@@ -198,4 +198,4 @@ It's hot in Spain, and the Mythic Championship is heating up as well. But that d
 
 After three rounds of *Modern Horizons* draft and five rounds of Modern play, two players emerged undefeated: France's Arnaud Hocquemiller (White-Blue Control) and Bernardo Santos (Hogaak) sit atop the leaderboard at 8-0 and 7-0-1, respectively. We'll be back tomorrow with eight more rounds of play as we march toward the Top 8 here at Mythic Championship IV!
 
-![](http://media.wizards.com/2019/events/2019MC4/MCIV-Day-One-Undefeated.jpg)
+![](https://i.ormos.uk/17/42/174218c4fa5d9281b5c026953687d3c07a43834257b7411fd861f77a1e1e2d86.jpg)

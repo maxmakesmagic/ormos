@@ -108,7 +108,7 @@ It was to the Zan-man that the Burtons entrusted full responsibility and tens of
 
 "I've run more than 100 PTQs and regional Prereleases, and I know how hard it is to create a standalone tournament to bring people in. I understood his parents wanted to do something, and I explained to them the risks and challenges it would bring," Zandi recalled of their first meeting in 2013. "Hunter was always very protective of his family when he played and largely kept them separate from his *Magic* career, so I didn't know how they would handle things. But they blew me away. They told me to stop talking to them about costs and start talking about what we could do to make this the best tournament possible and how we could give the proceeds to charity."
 
-![](http://media.wizards.com/2016/images/daily/ML20160411_Hunter-Zandi.jpg)
+![](https://i.ormos.uk/b6/e9/b6e9e883c75c6c99ba28f5087bd44544127da535c08b58ef66103e7cb210a37b.jpg)
 
 *From left: Hunter Burton and Jeff Zandi. Burton's parents turned to the "Zan-man" to make the tournament a reality.* 
 
@@ -116,7 +116,7 @@ There were 157 players in the first Hunter Burton Memorial Open in 2014, which t
 
 The tournament isn't about the money—it's about the memories. While the prize pool is generous and guaranteed, there's much more going on than simple attacks and blocks. Zandi and the Burtons pull out all the stops for this tournament, from commemorative dice and T-shirts, to a larger-than-life trophy, to a high-end watch that Hunter enjoyed and even a *Magic-*emblazoned Harley Davidson motorcycle. It's a dazzling display of items that all agree would have made Hunter proud.
 
-![](http://media.wizards.com/2016/images/daily/04162014zandi4.png)
+![](https://i.ormos.uk/ae/0f/ae0fdaf55c8660dc3bc99d9d7656b136e7d149687a80f6edce82a8b9ddc8f8f4.png)
 
 *Image courtesy of StarCityGames.com*
 
@@ -126,7 +126,7 @@ His death isn't forgotten, either. Proceeds from the tournament go to benefit th
 
 "This event has a message beyond expected value and how much money you can win," Zandi explained. "And that's one of the things that has impressed me most about the Burtons. Humans don't want to talk about death or cancer or all the bad things that can happen in life, but there is something healthy about not being afraid to confront these very human, very normal things that affect us, and suicide is one of those major issues."
 
-![](http://media.wizards.com/2016/images/daily/ML20160411_Top8.jpg)
+![](https://i.ormos.uk/8b/af/8baf3fad074a0f4507bb81f3c75b9c851f7c82466d656fc493cb0746aec229d5.jpg)
 
 *Dona Burton displays a painting of Hunter along with the Top 8 of the 2016 Hunter Burton Memorial Open.* 
 
@@ -138,6 +138,6 @@ The 2016 tournament was the biggest yet, and the Burtons have no intentions of s
 
 "We want this to keep going as long as *Magic* is played," Dona said. "This is what Hunter loved to do; what better way is there to remember him? When Greg and I are gone, his sister will pick up where we left off. In three years, I can't believe how much it's grown, and we want to keep going until it's the biggest tournament there is. We want this tournament to donate a ton of money to suicide awareness—if we can keep this from happening to even one family, good god that would be awesome."
 
-![](http://media.wizards.com/2016/images/daily/04162014zandi8.png)
+![](https://i.ormos.uk/27/5f/275fe7242366aacb88a4f2eb9b28f5ee9d401567861173c60a9644a058c685b4.png)
 
 *Image courtesy of StarCityGames.com*

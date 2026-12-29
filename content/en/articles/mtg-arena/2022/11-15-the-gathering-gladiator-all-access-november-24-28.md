@@ -64,7 +64,7 @@ The Multiverse is a big place, and finding the right people to adventure with is
 
 Putting together the right combination of cards can make for a perfect deck, and playing with your community of *Magic* players can make for a perfect holiday! This weekend, you can find both in Gladiator, a fan format using 100-card Singleton Historic decks. This *MTG Arena* event is All Access, meaning you can build with cards you may not even have in your collection!
 
-![Gladiator All-Access event, November 24–28](https://media.wizards.com/2022/images/daily/gladiator_hoplite.jpg) 
+![Gladiator All-Access event, November 24–28](https://i.ormos.uk/10/c7/10c7af056147a2644e69973eb38f8f5cea211601341ac5eae721d83540b29d3a.jpg)
 
 ## The Gathering: Gladiator All-Access Event Details
 
@@ -82,7 +82,7 @@ Putting together the right combination of cards can make for a perfect deck, and
 
 One win earns you the Dockside Chef card sleeve:
 
-![Dockside Chef card sleeve](https://media.wizards.com/2022/images/daily/75f2hmv9hpd.png)
+![Dockside Chef card sleeve](https://i.ormos.uk/b5/44/b5447f03fa936085eaf20095c63a1e81975e85c783a6f769ca63173dbbc36f79.png)
 
 ## What Is the Gladiator Format?
 

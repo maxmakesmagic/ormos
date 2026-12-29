@@ -125,7 +125,7 @@ render_recovery:
 
 Welcome to 2011's first installation of Building on a Budget. It's no secret that Rage Forger is one of my favorite cards to have been printed in the last few years. Rage Forger is a card that hits for a lot of damage out of nowhere. It provides extraordinarily aggressive starts that are nigh impossible to outrace. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab124_forger.jpg) 
+![](https://i.ormos.uk/9a/04/9a0431946f6281150322d1264db54d90f494dfa08cd3a80bc6800454ea41c290.jpg)
 
   
 
@@ -137,7 +137,7 @@ Rage Forger recently lost its position as "the best" Shaman. That title is now f
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Rage Forger" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Rage%20Forger&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Fauna Shaman" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Fauna%20Shaman&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/boab/boab124_theCardsHeader.jpg) 
+![](https://i.ormos.uk/94/5a/945a9e3ef52b6e01623b99d5b1f4c7a63d1bf561420312db85fd35db6a7f39c6.jpg)
 
   
 
@@ -147,7 +147,7 @@ Bosk Banneret lets you drop your hand onto the table. This is precisely what you
 
 Sensation Gorger is an interesting card. There was a lot of buzz around this card when it first got printed. People envisioned themselves refilling a hand of burn spells while their control opponent was forced to grab a random combination of lands and spells. That isn't how it worked out, though. Sensation Gorger requires players to pack a lot of creatures into their decks. It's impossible to play enough creatures to make the Sensation Gorger worthwhile and still have a burn plan. What about situations where creatures are burn spells, though? A Rage Forger deck makes this card look a lot more appealing. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab124_theCardsCross1.jpg) 
+![](https://i.ormos.uk/b9/5c/b95c004f0ffe78f52031bd68c99426e20a8c776fa3bb5c71205a2dd3f70f4d30.jpg)
 
   
 
@@ -155,7 +155,7 @@ Goblin Ruinblaster happens to be a Shaman. I'm a huge fan of this card in the cu
 
 Bloodbraid Elf is the most powerful card in the format. I've played four copies of this card in every Extended deck I've tested for the last two weeks. Playing less of this card is flat-out wrong. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab124_theCardsCross2.jpg) 
+![](https://i.ormos.uk/85/7b/857bcaa8888f4fe882395170db18b766b08ceadb957cfbd771225750c844e6a4.jpg)
 
   
 
@@ -229,10 +229,10 @@ The final list:
 
 I played a pair of matches on **Magic Online** to get a feel for the deck. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab124_match1Header.jpg) 
+![](https://i.ormos.uk/48/c6/48c67fe0ce0756ce87deb4b7f58c04fa15bd93429f7057f2dc46a68d37a4315b.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab124_bitter.jpg)
+ ![](https://i.ormos.uk/2b/a8/2ba82545fcf34fcf76fe8ddd379e46e51efc320e163078789553be5c423d852e.jpg)
 
 I won the roll and kept Flamekin Harbinger, Bosk Banneret, Rage Forger, Sensation Gorger, Goblin Ruinblaster, Copperline Gorge, Mountain. I played the Copperline Gorge, cast Flamekin Harbinger, fetched up a Rage Forger, and passed the turn. My opponent played a Mutavault and passed the turn. I drew Rage Forger, attacked for 1, cast Bosk Banneret, and passed the turn. My opponent played a Darkslick Shores, cast Bitterblossom, and passed the turn. I drew another Mountain, cast Goblin Ruinblaster with kicker, destroying the Shores, attacked for 4 damage, and passed the turn. My opponent went to 14 during his upkeep, made a 1/1 Faerie, played a Creeping Tar Pit, and passed the turn. 
 
@@ -243,7 +243,7 @@ Sideboarding: -4 Leaf-Crowned Elder, +3 Cunning Sparkmage, +1 Vithian Stinger
 ![](https://i.ormos.uk/d8/a0/d8a05e1e41aba7a9bdd6f9d071fc211f7d31a9e8b526cd6780626873bbf89484.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab124_clique.jpg)
+ ![](https://i.ormos.uk/8a/24/8a247560450686903703ae915b4e16a130356354108a21fd0c5686485fd83a87.jpg)
 
 I kept Wolf-Skull Shaman, Cunning Sparkmage, Bloodbraid Elf, Fauna Shaman, Forest, Forest, Mountain. My opponent led with a Creeping Tar Pit, I drew a Rage Forger, played a land, and passed the turn. My opponent played a land and passed the turn. I drew a Mountain, played it, cast Wolf-Skull Shaman, and passed the turn. My opponent played a third land and passed the turn. I revealed a Cunning Sparkmage for kinship and made a 2/2 Wolf.
 
@@ -257,10 +257,10 @@ I cast a Goblin Ruinblaster with kicker, destroying a Creeping Tar Pit. My oppon
 
 Recap: The Faerie match-up is obviously quite good for a deck like this. If you're worried about fighting a lot of Faerie decks and you happen to have an extra copy of Great Sable Stag, then I would strongly suggest adding it to the sideboard in place of the Vithian Stinger.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab124_match2Header.jpg) 
+![](https://i.ormos.uk/b5/88/b588d6cc784457b3cd36164c11ad0c8efe779dcaf154e21ce37850203d0ed2a7.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab124_wall.jpg)
+ ![](https://i.ormos.uk/be/ea/beeafa4d02e9e01004249aa94e376f03a144b7cd8fcd0f43cf954034ad9f08f0.jpg)
 
 I lost the roll and kept Flamekin Harbinger, Flamekin Harbinger, Rage Forger, Forest, Copperline Gorge, Forest, Mountain. My opponent played a Valakut and passed the turn. I drew a Bloodbraid Elf, played my Copperline Gorge, cast Flamekin Harbinger, searched up another Flamekin Harbinger, and passed the turn. My opponent played a Mystic Gate and passed the turn. I drew Flamekin Harbinger, cast both Flamekin Harbingers, found Rage Forger with the second copy, attacked for 1, and passed the turn. My opponent played a Razorverge Thicket, cast a Wall of Omens, and passed the turn. 
 
@@ -273,7 +273,7 @@ Sideboarding:
 ![](https://i.ormos.uk/d8/a0/d8a05e1e41aba7a9bdd6f9d071fc211f7d31a9e8b526cd6780626873bbf89484.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab124_day.jpg)
+ ![](https://i.ormos.uk/00/67/006785470d58ffad940f7227aaf11a95ff1ec9930ac13bfd6c85cf9212a937d3.jpg)
 
 I shipped my first hand and kept Flamekin Harbinger, Bosk Banneret, Leaf-Crowned Elder, Forest, Forest, Mountain. My opponent led with a Stirring Wildwood and passed the turn. I drew another Leaf-Crowned Elder, played a Mountain, cast Flamekin Harbinger, found a Rage Forger, and passed the turn. My opponent played an Island, cast Wall of Omens, and passed the turn. I drew Rage Forger, cast Bosk Banneret, and passed the turn. My opponent Explored into a pair of land drops (including a copy of Valakut, the Molten Pinnacle) and passed the turn. I attacked with both creatures, got in for 1 damage, cast Leaf-Crowned Elder, and passed the turn. My opponent played a land, cast Day of Judgment, and passed the turn. I drew a Mountain, cast another Leaf-Crowned Elder, and passed the turn. My opponent cast a Prismatic Omen, played a land, dealt me 3 damage, and passed the turn. 
 

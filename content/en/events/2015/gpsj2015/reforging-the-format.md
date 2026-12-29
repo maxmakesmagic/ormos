@@ -56,7 +56,7 @@ render_recovery: []
 
 At Grand Prix Nashville a couple of months ago, No. 22-ranked Tom Martell and No. 4-ranked Shahar Shenhar had played with Hall of Fame member Paulo Vitor Damo Da Rosa. With Da Rosa providing video commentary all weekend, the duo needed another standout to stand in.
 
-![](http://media.wizards.com/2015/events/gpsj15/shenhar-hayne-martell-team.jpg)  
+![](https://i.ormos.uk/48/47/48479091240c54027f1b3014bc7e8723a25707139586695e6c6f06b152152594.jpg)\
 *Champions Tom Martell (left) and Shahar Shenhar (right) wanted a great third teammate. Another champion in Alexander Hayne (middle) would have to do.*
 
 No. 23-ranked Alexander Hayne stepped up to the plate. Was it an upgrade? A substitution?
@@ -89,7 +89,7 @@ And emphatic “Yeah…” came from Hayne.
 
 Another set of returning heroes is the triumvirate of Pro Tour Hall of Fame member Luis Scott-Vargas, No. 12-ranked Eric Froehlich, and Paul Cheon. With years of friendship and play between them, they’ve gone on to consistent quality performances at team events.
 
-![](http://media.wizards.com/2015/events/gpsj15/efro-cheon-lsv-team.jpg)  
+![](https://i.ormos.uk/72/29/7229f96c9e1eaa49df19ee9c4d70d7951b687755016a445c41e3a025af751a84.jpg)\
 *Froehlich (left) and Scott-Vargas (right) flank the hungry core of the ‘Pork Bun Oath’ trio.*
 
 What had their experience thus far revealed about adding *Fate Reforged* to *Khans of Tarkir* Team Limited?

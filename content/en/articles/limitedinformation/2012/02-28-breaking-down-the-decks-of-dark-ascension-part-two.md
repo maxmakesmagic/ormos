@@ -133,7 +133,7 @@ To demonstrate this point, Yuuya took a [Reckless Waif](https://web.archive.org/
 
 While [Hanweir Watchkeep](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Watchkeep) and [Hinterland Hermit](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinterland+Hermit) are certainly better in dedicated Werewolf decks than elsewhere, these creatures can still serve as the backbone of a non-Werewolf deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li184_griz.jpg)![](http://media.wizards.com/images/magic/daily/li/li184_kral2.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li184_griz.jpg)![](https://i.ormos.uk/ca/8c/ca8c0612b63b735df518ac37f96418af42668904017a0d739d9b9b7cc3c25fcd.jpg)
 
 [Grizzled Outcasts](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzled+Outcasts) and [Krallenhorde Wantons](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krallenhorde+Wantons) | Art by [Randy Gallegos](https://web.archive.org/web/20120228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Randy+Gallegos%22%5D)
 
@@ -269,7 +269,7 @@ And in order to do that, you're going to need to aggressively draft cards like [
 
 Unless you end up with some [Stromkirk Captain](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromkirk+Captain)s or [Rakish Heir](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakish+Heir)s, there's really no reason for you to prioritize Vampires over non-Vampire creatures ([Vampiric Fury](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Fury) is fine if you have a critical mass of vampires, but it really isn't something you want to warp your deck for).
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li184_reck.jpg)![](http://media.wizards.com/images/magic/daily/li/li184_merc2.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li184_reck.jpg)![](https://i.ormos.uk/94/78/947815f0834c5ae6872c678e0696e59db43638b09d7ed15277911c5e7331f32c.jpg)
 
 [Reckless Waif](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Waif) and [Merciless Predator](https://web.archive.org/web/20120228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Predator) | Art by [Michael C. Hayes](https://web.archive.org/web/20120228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Michael+C.+Hayes%22%5D)
 

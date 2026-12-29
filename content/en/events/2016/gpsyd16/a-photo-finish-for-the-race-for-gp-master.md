@@ -56,7 +56,7 @@ The *Magic* World Championship is the pinnacle of professional *Magic* competiti
 
 This year the race ends at GP Sydney. Only four contenders are left standing at the end of the marathon; Brian Braun-Duin (53 points), Tomoharu Saito (52 points), Seth Mansfied (48 points) & Reid Duke (48 points). All four players are in attendance at GP Sydney so the race is still very much alive. For Mansfield and Duke, the chances of overtaking Braun-Duin and Saito are slim, as they both require winning the GP for any hope of taking the mantle of GP Master. However, with only a point between them, the battle between Braun-Duin and Saito is incredibly close.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_photofinish_backtoback.jpg)
+![](https://i.ormos.uk/43/97/4397944b79cf2c6df02f03741c4fc43e1d97b33d7a4290598c9c5b5ea75eaac1.jpg)
 
 “I’m a point ahead.” said Braun-Duin, “This is the decider. I feel okay. This whole race has been fun. I didn’t really think I had a chance in the race until recently, and it’s all coming down to this. I have worked really hard this year. I was just going to GPs to try to hit Gold (Pro Player Status), and try to further myself professionally, and the fact that I’m in this race and even have a lead is kind awesome, so whatever happens, happens. Obviously I want to win it, but I’m just happy to have been a part of it, either way.”
 
@@ -72,13 +72,13 @@ This season both players have clearly demonstrated their ability to extend thems
 
 “Practicing with the Face-to-Face team is really good. I’m definitely one of the worst players on the team, so I’m basically playing against people who are better than I am. I did a ton of drafts and I had an almost 50/50 record, which is good for me, playing against all these Platinum-Pro, Hall of Fame level players. It really helps improve you.”
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_photofinish_smooch.jpg)
+![](https://i.ormos.uk/8d/a1/8da12d22672c08791129b8b39d164344e67260eb71bee88838422d411c072d0b.jpg)
 
 Saito has changed his approach as well.
 
 “I’m spending more of my time on *Magic*.” explained Saito. “I have a card store, Hareruya, and now I have over 100 people working in my company. I used to do everything myself, before, but now I have a great staff and can use my time and brain to play *Magic*.”
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_photofinish_saitohayne.jpg)
+![](https://i.ormos.uk/ab/15/ab15c5172fc24c8c9c3d64c2b54a1534d9079b53f5e2fe9d371719dd02356594.jpg)
 
 Saito went on to explain his approach to the Race of GP Master this year.
 
@@ -96,6 +96,6 @@ Braun-Duin was a little more circumspect. “I know one thing next year is that 
 
 “I’m just going to try to hit Gold again, that’s my plan for next year. Stay on the Pro Tour, see how it goes in the beginning part of the season, and if things are going well I might try to hit Platinum. I’ll play in Grand Prixs where I’m prepared, and where the travel is not so ridiculous. Probably just most of the North American GPs; I’ll play in those. I’ll skip some of the ones I’m not prepared for. I’m not going to go to every single thing, and just kinda see where that takes me.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_photofinish_fight.jpg)
+![](https://i.ormos.uk/e5/3d/e53debf1f0688f86f4d7dab277b2b1a91eb87ae643603c7a68463cd8910f6649.jpg)
 
 For the next two days, all eyes are on these two adventurers as the Race for GP Master comes to a close. With both players off to a blistering start at GP Sydney, the top spot is still very much up for grabs. The thrilling conclusion will be revealed within the next 24 hours, and the title of GP Master will be claimed.

@@ -75,20 +75,20 @@ Here they are:
 
 **Breed Lethality**
 
-![](http://media.wizards.com/2016/images/daily/xnXfh0jP1c.png)
+![](https://i.ormos.uk/a4/83/a4832fc869c84a35113fdfa6805eac416fecf8c0574691cc3bffe36047382a30.png)
 
 **Open Hostility**
 
-![](http://media.wizards.com/2016/images/daily/ijxw3Ohc5L.png)
+![](https://i.ormos.uk/af/9f/af9fe1935b90862b40427a41edbc30ad4cd319a4ac6c7125c082dd238d3e6bbf.png)
 
 **Stalwart Unity**
 
-![](http://media.wizards.com/2016/images/daily/8hozu0V3n2.png)
+![](https://i.ormos.uk/5c/92/5c92e18952ea69823024c6c7b18dd655048aae84b2964a71e34c507442dcdc1a.png)
 
 **Entropic Uprising**
 
-![](http://media.wizards.com/2016/images/daily/8z6SoDHknQ.png)
+![](https://i.ormos.uk/dc/b5/dcb55cea9e5f41f23943cdf1b0b1e53a2c9b2760b3926a5194fbc566691b24bd.png)
 
 **Invent Superiority**
 
-![](http://media.wizards.com/2016/images/daily/KxwIyCop8f.png)
+![](https://i.ormos.uk/f0/14/f01409afa849676f892814401628f2c260a8a7b0c727b027568962d505597d0e.png)

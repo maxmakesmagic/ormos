@@ -79,7 +79,7 @@ This is the big week. On Tuesday and Wednesday, we witnessed the first two days 
 
 These four players will have their playoff matches on Sunday. But before that…
 
-![](http://media.wizards.com/2014/images/daily/graphic_WorldMagicCup.png)
+![](https://i.ormos.uk/0d/a4/0da4bed9786fc0a2f5ab4c979218e941afd1ba5173e30bc6ee27e7b18d8dd5db.png)
 
 The[2014 World *Magic* Cup](/en/articles/event-coverage/undated/2014-world-magic-cup) has already kicked off. Head on over to [Twitch.tv](http://www.twitch.tv/magic) to tune into coverage of the first day of this exciting event!
 

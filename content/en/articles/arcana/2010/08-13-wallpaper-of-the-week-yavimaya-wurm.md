@@ -74,7 +74,7 @@ This week's wallpaper features Steven Belledin's Yavimaya Wurm artwork from *[**
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/52/de/52dedc2bf9750ce3ae7bbf4053406ec5f6b30205d7b9011a99166932b46af1f9.jpg"><img alt="Yavimaya Wurm" src="http://media.wizards.com/images/magic/daily/arcana/515_thumb.jpg" title="Yavimaya Wurm"></a>
+    <a href="https://i.ormos.uk/52/de/52dedc2bf9750ce3ae7bbf4053406ec5f6b30205d7b9011a99166932b46af1f9.jpg"><img alt="Yavimaya Wurm" src="https://i.ormos.uk/59/47/594766cf8ee8c86452166fb0bb17bd08b3063a38173bc7eeb54cb6f5028d38b9.jpg" title="Yavimaya Wurm"></a>
     <ul>
       <li><a href="https://i.ormos.uk/77/a4/77a4ac24d8620bbf7c113740abad3fe4b057da84862b3c4361a9c078abc60628.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/52/de/52dedc2bf9750ce3ae7bbf4053406ec5f6b30205d7b9011a99166932b46af1f9.jpg">1280x960 pixels</a></li>

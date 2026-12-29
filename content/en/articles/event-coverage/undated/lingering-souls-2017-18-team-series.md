@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/LingeringSouls_Team.jpg)
+![](https://i.ormos.uk/89/8d/898d6ca9d87ac1df40f64090afdaf3e05161319860bd1aa9ffaa0e40f6c8c96c.jpg)
 
 Lingering Souls lives up to its name from last season, this time uniting an almost completely different crew under one banner alongside the sole returning member from last season: Andreas Ganz.
 

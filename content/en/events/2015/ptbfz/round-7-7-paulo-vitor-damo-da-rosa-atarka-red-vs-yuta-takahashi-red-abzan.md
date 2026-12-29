@@ -64,7 +64,7 @@ Hall of Famer and seventh-ranked Paulo Vitor Damo da Rosa is one of the greatest
 
 We checked in with Yuta Takahashi back in Round 4 and, three rounds later, he's still undefeated with his Red Abzan deck. Takahashi is a known Constructed master and him making it out of the draft portion with an untarnished record means that he'll be a dangerous force to be reckoned with here at Pro Tour *Battle for Zendikar*.
 
-![](http://media.wizards.com/2015/events/ptbfz/r7_pv_takahashi.jpg)  
+![](https://i.ormos.uk/8b/fd/8bfdd5f4318180c40ab6c585c715d51827d16f421f9ec5b80ef08a500b65574b.jpg)\
 *Two storied Pro Tour veterans face off. Would Hall of Famer Paulo Vitor Damo da Rosa's Atarka Red win in explosive fashion, or would Takahashi's Red Abzan out-muscle the competition?*
 
 # The Games
@@ -79,7 +79,7 @@ Takahashi got things started with [Warden of the First Tree](https://web.archive
 
 [Dragon Fodder](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder) helped Damo da Rosa start rebuilding his board, but Takahashi had another [Dromoka's Command](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) and started getting aggressive with his now 5/5 [Hangarback Walker](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker). Paulo got in for a decent hit with a dashed [Zurgo Bellstriker](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Bellstriker) and Goblin token, but Takahashi found his fourth land and was able to close the game out with another attack from [Hangarback Walker](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and a [Siege Rhino](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) trigger.
 
-![](http://media.wizards.com/2015/events/ptbfz/r7_takahashi.jpg)  
+![](https://i.ormos.uk/73/cd/73cd7f353e8ebc9a3c6f8497ec923ecb10759ce31a929ce1150d953deac7f4a6.jpg)\
 *Takahashi's always been known for his powerful Constructed deck building, and this tournament was no exception at showing that skill off.*
 
 Takahashi went to six cards at the beginning of the second game, but, thanks to the new mulligan rule, he was able to scry and try to assemble the necessary cards to beat red on the draw, which would not be an easy task.
@@ -90,7 +90,7 @@ Takahashi found a pair of running lands and stuck [Siege Rhino](https://web.arch
 
 [Warden of the First Tree](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) and [Monastery Swiftspear](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) started the third game, and [Silkwrap](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) from Takahashi was able to deal with Damo da Rosa's first threat. Damo da Rosa followed up with [Dragon Fodder](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder).
 
-![](http://media.wizards.com/2015/events/ptbfz/r7_pv.jpg)  
+![](https://i.ormos.uk/e9/62/e962ec8889eec3922d821b4263c693e3aaa6187167b4df3ca319ebc0bf7490e7.jpg)\
 *Damo da Rosa's deck choice packed a powerful one-two punch.*
 
 Takahashi had [Duress](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) to take [Become Immense](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) out of Damo da Rosa's hand, but [Warden of the First Tree](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) started to grow and put pressure on Damo da Rosa's life total.

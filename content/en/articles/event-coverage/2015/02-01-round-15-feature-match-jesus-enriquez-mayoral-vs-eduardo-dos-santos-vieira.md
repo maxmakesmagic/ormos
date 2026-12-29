@@ -62,7 +62,7 @@ Enriquez continued to pile on with a face-up [Sagu Archer](https://web.archive.o
 
 Enriquez 1 – Vieira 0
 
-![](http://media.wizards.com/2015/events/gpmex15/r15Enriquez_700.jpg)
+![](https://i.ormos.uk/86/98/86982dd433e56491ff186b5543b7dfc46d103c5f38dfe027dab12d7288dc28c4.jpg)
 
 Game two started off slowly, with tapped lands on both sides, and no play until Vieira’s [Gore Swine](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore+Swine) on turn three. Enriquez passed with three mana open including white. Vieira considered whether or not to play around [Kill Shot](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kill+Shot). He decided to hold back and played [Frontier Bivouac](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frontier+Bivouac). Enriquez passed again on four mana, and still Vieira held back. He summoned [Goblin Heelcutter](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter). Enriquez dispatched it with [Abzan Charm](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm).
 
@@ -77,7 +77,7 @@ Vieira ordered them Anafenza, [Pine Walker](https://web.archive.org/web/20150201
 
 Enriquez 1 – Vieira 1
 
-![](http://media.wizards.com/2015/events/gpmex15/r15Vieira-700.jpg)
+![](https://i.ormos.uk/95/94/95943de707864f16e9ff5638c90e94553fbd2901c5d5ab5bc911aba287b141f7.jpg)
 
 Enriquez led off with a morph. Vieira played [Gore Swine](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore+Swine). Enriquez added a second morph, and after [Goblin Heelcutter](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) came down, flipped up one to reveal [Kin-Tree Warden](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Warden). He untapped, then swung in with the other. Vieira declined to block. Enriquez tapped out to flip up Pinewalker, dealing five.
 
@@ -89,7 +89,7 @@ Vieira made the most of it. Four mana gave him [Savage Knuckleblade](https://web
   
  The Aftermath
 
-![](http://media.wizards.com/2015/events/gpmex15/r15EnriquezVieira_700.jpg)
+![](https://i.ormos.uk/d3/9d/d39d928d564b4bd4881f1b741a61a4c639b5b92d24a540b2be7630b8b7a7f488.jpg)
 
 It was a tough loss for Enriquez, but he showed class in defeat, wishing Vieira good luck in the Top 8. Vieira thanked him sincerely and exited the feature match to be mobbed by his cheering section.
 

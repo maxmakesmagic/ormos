@@ -77,7 +77,7 @@ But don't worry—I'm here to help! Each guild on Ravnica has its own unique per
 
 # The Izzet League
 
-![](https://media.wizards.com/2018/images/daily/pcsyu0mP3S.jpg)
+![](https://i.ormos.uk/d7/59/d759b869c18a862bb1c8763855801b7f6a0ae27fdeaf6acb2d2e2a516f1c1211.jpg)
 
 [Izzet Guildgate](https://web.archive.org/web/20181003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=453001) | Art by: [Kirsten Zirngibl](https://web.archive.org/web/20181003000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BKirsten%5D+%5BZirngibl%5D)
 
@@ -91,7 +91,7 @@ But while Niv-Mizzet is still the leader of the Izzet in name and spirit, he's t
 
 # The Boros Legion
 
-![](https://media.wizards.com/2018/images/daily/PBdKrFAacV.jpg)
+![](https://i.ormos.uk/31/d1/31d13ac6e4867abb1a3ebef6710880d85adf679c90cfb9872ba56d133b037aec.jpg)
 
 [Boros Guildgate](https://web.archive.org/web/20181003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=452993) | Art by: [Titus Lunter](https://web.archive.org/web/20181003000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 
@@ -105,7 +105,7 @@ These days, the angel Aurelia is the guildmaster of the Boros Legion. Unlike Raz
 
 # The Selesnya Conclave
 
-![](https://media.wizards.com/2018/images/daily/T5f1EXlnLy.jpg)
+![](https://i.ormos.uk/9e/a7/9ea78504e6e845c88a4386668714c19aa36fbae806d55cd1c063f8d61b789abe.jpg)
 
 [Selesnya Guildgate](https://web.archive.org/web/20181003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=453005) | Art by: [Dimitar Marinski](https://web.archive.org/web/20181003000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dimitar%20Marinski%22%5D)
 
@@ -121,7 +121,7 @@ Mat'Selesnya currently speaks through Trostani, a fusion of three Dryads who eac
 
 # The Golgari Swarm
 
-![](https://media.wizards.com/2018/images/daily/EQIOuYzSVN.jpg)
+![](https://i.ormos.uk/0d/e5/0de53936c8d694416aba72dd674bc4ae583b10c4484bfb79c7df3b141aa816e7.jpg)
 
 [Golgari Guildgate](https://web.archive.org/web/20181003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=452998) | Art by: [Eytan Zana](https://web.archive.org/web/20181003000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BEytan%5D+%5BZana%5D)
 
@@ -135,7 +135,7 @@ The Golgari are currently being led by Vraska, who got the job as part of the de
 
 # House Dimir
 
-![](https://media.wizards.com/2018/images/daily/1Rn5O27Vly.jpg)
+![](https://i.ormos.uk/0a/e0/0ae0b62377d90cfc3535b459834e5530df0443216ccece924aa0fc3e1a20ac11.jpg)
 
 [Dimir Guildgate](https://web.archive.org/web/20181003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=452995) | Art by: [Cliff Childs](https://web.archive.org/web/20181003000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cliff%20Childs%22%5D)
 

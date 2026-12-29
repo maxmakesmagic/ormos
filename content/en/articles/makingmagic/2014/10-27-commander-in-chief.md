@@ -87,7 +87,7 @@ The *Commander* decks were a giant hit. So big, in fact, that we realized we had
 
 *Commander* (2014 Edition) is a deck release, meaning that instead of selling it through booster packs, it's sold through preconstructed 100-card decks complete with one official commander and two supplemental commanders. The key to designing this product is figuring out what the theme of the decks is going to be. Usually, that theme revolves around color.
 
-![](http://media.wizards.com/2014/images/daily/cardart_armillarysphere.jpg)
+![](https://i.ormos.uk/46/97/4697f27314fc24951813e4aa5f4f413c731dfe07b5241fa21e9f3dc3c39a26ce.jpg)
 
 [Armillary Sphere](https://web.archive.org/web/20141027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armillary+Sphere) | Art by [Franz Vohwinkel](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Franz+Vohwinkel%22%5d)
 
@@ -159,7 +159,7 @@ Once they had their Planeswalkers and legendary creatures, it was time for Ethan
 
 The *Commander* design teams always have five designers. The product has five decks. Perhaps you see where this is going? For *Commander* designs, each designer is responsible for one deck. He does the initial work on compiling the deck and then the entire team helps iterate and improve upon it. I would now like to introduce you to the five members of the *Commander* (2014 Edition) design team (along with the deck each designed):
 
-![](http://media.wizards.com/2014/images/daily/c14devign_fleischer.png)
+![](https://i.ormos.uk/3d/51/3d513a6e41dd5d51606939e04ed2f79ed556fa1a60c106d774fdf0aa85a6c286.jpg)
 
 **Ethan Fleischer (lead)—Red**
 
@@ -169,7 +169,7 @@ One of the things I enjoy about Ethan's designs (and probably one of the big rea
 
 Ethan was in charge of building the red deck. (The decks, by the way, were self-chosen by the designers, with each choosing which he felt most comfortable designing. I assume Ethan had red because that's the one no one else wanted. Red's super tricky to get right in multiplayer formats.)
 
-![](http://media.wizards.com/2014/images/daily/c14devign_forsythe.png)
+![](https://i.ormos.uk/d1/cd/d1cded74c14840637632ae6a6fa4575b979dae1452866663e1689d831941d638.jpg)
 
 **Aaron Forsythe—Green**
 
@@ -179,7 +179,7 @@ The downside of Aaron's job is that he doesn't get as much hands-on time with th
 
 Aaron was in charge of putting together the green deck.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_emmons_u.png)
+![](https://i.ormos.uk/c0/01/c00185bd659f1af2b5cd7d29ee5a8229c7ad05bc99061a3944fb1cfecd4198e1.jpg)
 
 **Dan Emmons—Blue**
 
@@ -189,7 +189,7 @@ Dan also got pulled into doing exploratory design because both Ethan and Shawn h
 
 Dan worked on the blue deck.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_hata.png)
+![](https://i.ormos.uk/a6/19/a619a2ff8e443868465a0761a4b26cdd60368563cdadf958f0c53649d64fd95e.jpg)
 
 **James Hata—Black**
 
@@ -199,7 +199,7 @@ Because I have such a tight-knit group of designers, and we produce so many diff
 
 James was in charge of the black deck.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_rapkin.png)
+![](https://i.ormos.uk/93/4c/934c9f2daf58419571a481c061e5a76671233d3c8ee518437bc0d307d8c0bc85.jpg)
 
 **Charles Rapkin—White**
 

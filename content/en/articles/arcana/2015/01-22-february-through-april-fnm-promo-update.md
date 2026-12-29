@@ -62,7 +62,7 @@ This [Disdainful Stroke](https://web.archive.org/web/20150122000000/http://gathe
 
 ![](http://media.wizards.com/2015/images/daily/0002_EN_FNM.jpg)
 
-![](http://media.wizards.com/2014/images/daily/cardart_disdainfulstroke_prm.jpg)
+![](https://i.ormos.uk/5f/3f/5f3f586fdb0d29d303b337e3d891f84dbf9f69a835e9da10ffb1a5cd852fa4c9.jpg)
 
 [Disdainful Stroke](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) Promo | Art by [Svetlin Velinov](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Svetlin%20Velinov%22%5d)
 
@@ -72,7 +72,7 @@ This [Disdainful Stroke](https://web.archive.org/web/20150122000000/http://gathe
 
 ![](http://media.wizards.com/2015/images/daily/EN_9wl8exxaol.png)
 
-![](http://media.wizards.com/2014/images/daily/8yva236fns_cardart1.jpg)
+![](https://i.ormos.uk/2c/26/2c26d995ba6aa47f2853301c47505880924f5d0e98a0b5d03fa6810e20f40a18.jpg)
 
 [Hordeling Outburst](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) Promo | Art by [Zoltan Boros](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Zoltan%20Boros%22%5D)
 
@@ -82,6 +82,6 @@ Finally we come to April and this eerie rendition of [Suspension Field](https://
 
 ![](http://media.wizards.com/2015/images/daily/card_EN_SuspensionField_FRF-FNM-Promo.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_SuspensionField_FRF-Promo.jpg)
+![](https://i.ormos.uk/43/54/435498738888b515343cbb10eb8e20bbb70cffcbfef0b1db8f6421f3831dc621.jpg)
 
 [Suspension Field](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field) Promo | Art by [Seb McKinnon](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Seb%20McKinnon%22%5D)

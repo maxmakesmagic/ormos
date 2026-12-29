@@ -54,20 +54,20 @@ render_recovery: []
 ---
 # What card do you most want to see in your Sealed pool?
 
-![](http://media.wizards.com/2015/events/gpdal15/GPDFW_15_BBD.jpg)  
+![](https://i.ormos.uk/1b/47/1b47bb67a4b11b4ad76c8121902f7befb51a3ef5844f6535f0e4603c52b21891.jpg)\
 **Brian Braun-Duin:** [Hangarback Walker](https://web.archive.org/web/20150725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker). It’s not the most powerful card, but it will make every single deck you build; it’s good and you can play it no matter what.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpdal15/GPDFW_15_Stark.jpg)  
+![](https://i.ormos.uk/32/09/320919a4617036a87f14d7633e0e471143383a5734c2f4ddfa24b1d11432ba1b.jpg)\
 **Ben Stark:** [Tragic Arrogance](https://web.archive.org/web/20150725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance). With it you can win the game from any position. Sometimes you can leave their only creature as the one enchanted with [Suppression Bonds](https://web.archive.org/web/20150725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds). No matter how far behind you are you can win the game with this card.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpdal15/GPDFW_Nass.jpg)  
+![](https://i.ormos.uk/99/36/9936b1b32e97dd3dc8b93ca6b0da8af7318ca607b8f3dae3974f07546f4b9872.jpg)\
 **Matt Nass:** [Pia and Kiran Nalaar](https://web.archive.org/web/20150725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+and+Kiran+Nalaar). You can play Chandra’s parents on turn four, and even if they have removal it’s card advantage. Or you can wait until you have seven mana and cast it and sacrifice immediately. It’s crazy good.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdfw2015_Will-Craddock.jpg)  
+![](https://i.ormos.uk/ec/f2/ecf20b9e42ceeb9c9cbe6aebc8dd95651dee50e2b75ce0be86d8ea66f6843bc7.jpg)\
 **Will Craddock:** [Outland Colossus](https://web.archive.org/web/20150725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outland+Colossus). That card is basically just [The Abyss](https://web.archive.org/web/20150725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss). This is a low-removal set, and all the removal is expensive. You can just play this and win in one or two turns if they can’t answer it.

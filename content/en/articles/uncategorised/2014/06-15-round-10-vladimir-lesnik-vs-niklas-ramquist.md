@@ -64,7 +64,7 @@ On his third turn Ramquist revealed why he had kept playing Islands, rather than
 Lesnik couldn't find a fifth land for the two copies of [Stormbreath Dragon](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) in his had, but had a good alternative in [Reaper of the Wilds](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds), while attacking with just his [Scavenging Ooze](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze), Ramquist now at 10.  
  Ramquist draw of a [Judge's Familiar](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) clearly wasn't what he was hoping for, but he cast it and probably began planning for Game Two already. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm10-Board-state.jpg)
+![](https://i.ormos.uk/a6/8d/a68df9ead18b67db4a159269cf3cd92ecb84427dc5c98fcb0373478b38e5fb5d.jpg)
 
   
 
@@ -74,7 +74,7 @@ He didn't, however, and the [Stormbreath Dragon](https://web.archive.org/web/201
   
  Both players sideboarded confidently, proving their knowledge of both their opponent's decks, and how to prepare for it in sideboarding. Niklas opted to take out four [Judge's Familiar](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) and [Jace, Architect of Thought](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought), bringing in [Dissolve](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx), [Cyclonic Rift](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift) and an extra [Rapid Hybridization](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rapid+Hybridization). Vladimir took out his [Xenagos, the Reveler](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler), a [Domri Rade](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) and two [Stormbreath Dragon](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon)s, perhaps taunted by not being able to cast them on time in Game One. He brought in removal like [Doom Blade](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) and [Golgari Charm](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Charm) along with [Nylea's Disciple](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple). He also opted to leave his three [Mistcutter Hydra](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra) in the sideboard, explaining after the match that he only think they are good on the play. "I'm actually gonna keep", Niklas said to start things off in the second game. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm10-Vladimir-Lesnik.jpg)
+![](https://i.ormos.uk/33/8e/338e8ce24e69106c52d0e1904272cda47d65889722d1056e9e230f880e1f5644.jpg)
 
 *Vladimir Lesnik* 
 
@@ -93,7 +93,7 @@ His Island, go, was met by [Overgrown Tomb](https://web.archive.org/web/20140615
   
  Lesnik's response? An overloaded [Mizzium Mortars](https://web.archive.org/web/20140615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars), taking out Ramquist's creatures and devotion count. This turned Thassa off and left the Swede, once again, in a tough position. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm10-Niklas-Ramquist.jpg)
+![](https://i.ormos.uk/e7/94/e79478d7810171e96d606f61d110bb22e428e2a9f2fa367e1721504b84d5dfe2.jpg)
 
 *Niklas Ramquist* 
 

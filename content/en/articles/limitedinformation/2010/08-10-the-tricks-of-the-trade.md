@@ -85,7 +85,7 @@ If your opponent is attacking you with a [Grave Titan](https://web.archive.org/w
 
 Heck, even if you have that key trick that you need to deal with the attacking 6/6, you might not be able to overcome the four 2/2 creatures that your opponent made with his or her [Grave Titan](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan). 
 
-![](http://media.wizards.com/images/magic/daily/li/li103_gameState.jpg)  
+![](https://i.ormos.uk/1e/30/1e30608a4edaefc4aefd25920065b39baa1ce493514f3107c7b8c0641a2900fd.jpg)
 
 In the [Grave Titan](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) situation it doesn't really matter what kind of trick you have—you just have to have something, anything really, that can affect combat in a relevant way. The important thing is that you have one. But often times, the trick that you have, or don't have, can change the situation in a very big way.
 
@@ -99,13 +99,13 @@ Squawk!
 
 A lone [Squadron Hawk](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) isn't all that impressive. A 1/1 flyer for two mana is the kind of card that you might play if you are desperately searching for that last card to fill out your deck, you have a weak curve, or you have a ton of auras and equipment and you really want some more evasion creatures to put them on.
 
-![](http://media.wizards.com/images/magic/daily/li/li103_hawk.jpg)  
+![](https://i.ormos.uk/34/dc/34dc3f4ca08574f7420adb82ac7bb3e3b8e74384d374278bf16b132c1924f1ca.jpg)
 
 But when you are able to search up another copy of [Squadron Hawk](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), it becomes a very reasonable card to include. And once you can fetch up a second and a third copy of the 1/1 flyer, you will (usually) be very happy to have them in your deck.
 
 Once you have those three 1/1 flyers, you can comfortably trade them one at a time for [Stormfront Pegasus](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Pegasus)es (or is that Pegasi?) and [Goblin Piker](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker)s. If you have to trade two of your three [Squadron Hawk](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk)s for a [Vulshok Berserker](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker), you are still getting a fine deal because you only invested one physical card to get your three hawks. 
 
-![](http://media.wizards.com/images/magic/daily/li/li103_hawks.jpg)  
+![](https://i.ormos.uk/0b/6c/0b6cf6e9b905f1d401fbe124f3609109a1ce70d14d5af5f5650945d8ce2aa25e.jpg)
 
 Even if you use a [Mighty Leap](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Leap) to have one of your [Squadron Hawk](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk)s trade with a [Fire Servant](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Servant), you are still coming out pretty well in the exchange because you have only spent one-and-one-third of a card to deal with one of your opponent's best creatures. 
 
@@ -115,7 +115,7 @@ Inspired Charge
 
 [Inspired Charge](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspired+Charge) isn't always a great card. Yes, you can win multiple combats in a single turn with it, or overrun your opponents, or do any number of impressive things with it.
 
-![](http://media.wizards.com/images/magic/daily/li/li103_charge.jpg)  
+![](https://i.ormos.uk/12/04/1204b62a1a42908bd1722492c8ab55cf5fa390bf759e633ad288341dd3c1ebe2.jpg)
 
 But for four mana, you are paying quite a bit for your combat trick. You won't be able to leave the mana and the creatures up to make it effective without telegraphing it very loudly. 
 
@@ -125,7 +125,7 @@ But for four mana, you are paying quite a bit for your combat trick. You won't b
 
 It goes without saying that you should be aware of any opponent who leaves four mana open and an inordinate number of creatures on defense—there is probably a pretty devastating trick waiting in the winds.
 
-![](http://media.wizards.com/images/magic/daily/li/li103_bell.jpg)  
+![](https://i.ormos.uk/54/ae/54aef71bb0bc6c38554c415e86fd0220b657a55326229cc3abb2b8e7f472d8e5.jpg)
 
 If your curve is on the higher end of things, you might not even end up playing any of the [Inspired Charge](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspired+Charge)s that you see.
 
@@ -135,7 +135,7 @@ Condemn
 
 Like many tricks, [Condemn](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn)'s effectiveness can go way down if your opponent thinks that you have it in your hand. 
 
-![](http://media.wizards.com/images/magic/daily/li/li103_condemn.jpg)  
+![](https://i.ormos.uk/4f/dc/4fdc0e37f2208c8e49a8197172852572b80fb77c330a5f56e5c227ce9657f942.jpg)
 
 If you have a [Platinum Angel](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel), and you think your opponent has a [Condemn](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn), then it will make a lot of sense for you to hold back with your 4/4 flyer that protects you from losing. 
 
@@ -151,7 +151,7 @@ Safe Passage
 
 [Safe Passage](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safe+Passage) has the potential to create some of the biggest blowouts imaginable. Your opponent goes to cast [Destructive Force](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Force) to clear the board of everything other than his [Earth Servant](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Servant), which will just barely survive. But wait—you have the [Safe Passage](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safe+Passage) to save your army of creatures and practically end the game on the spot.
 
-![](http://media.wizards.com/images/magic/daily/li/li103_safePassage.jpg)  
+![](https://i.ormos.uk/d2/77/d27745c11ad862bee8874dae403a5e6dfe9503193882a972bf2d41367ee0419f.jpg)
 
 Then there are the times that [Safe Passage](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safe+Passage) is used to save one of your creatures in an innocuous combat—(actually, my [Canyon Minotaur](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) won't trade with your [Barony Vampire](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire), I'll [Safe Passage](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safe+Passage)).
 
@@ -167,7 +167,7 @@ Unsummon
 
 I love having an [Unsummon](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) in my deck. It's extremely easy to leave a blue mana open to keep your opponents best creature off the board for a turn, permanently deal with an aura, fizzle a [Giant Growth](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth), or save your best creature from a removal spell.
 
-![](http://media.wizards.com/images/magic/daily/li/li103_unsummon.jpg)  
+![](https://i.ormos.uk/c6/7e/c67e14b0e5e36b26d9cf55101730d8ef06a6e81dee79a2b09666b63edb64c8a2.jpg)
 
 You don't want to fill your deck up with too many [Unsummon](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon)s as they ultimately cost you a physical card, but if you can get one or two they should be more than welcome additions to your deck.
 
@@ -175,7 +175,7 @@ Lightning Bolt, Doom Blade and Chandra's Outrage
 
 It's hard to say too many good things about cards like [Lightning Bolt](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), [Doom Blade](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) and [Chandra's Outrage](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage). If you see one of these cards in your pack, you probably want to take it. 
 
-![](http://media.wizards.com/images/magic/daily/li/li103_3Cards1.jpg)  
+![](https://i.ormos.uk/92/1c/921c1018c8aee7c3a8b446b8a73bbf9cc5ec30005c14cb9daed079af1fa43e68.jpg)
 
 They're versatile and incredibly effective.
 
@@ -189,7 +189,7 @@ Fling
 
 When played correctly in the right deck, [Fling](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) is an extremely powerful burn spell that has the potential to do so much more than a [Lightning Bolt](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) ever could. 
 
-![](http://media.wizards.com/images/magic/daily/li/li103_fling.jpg)  
+![](https://i.ormos.uk/41/59/4159e8a81c913aa0b1172c885326eeec9a41b3252b679563f79c0c011f1de2a7.jpg)
 
 Have you ever cast [Act of Treason](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) on your opponent's best creature, attacked with it and then used a [Fling](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) to either kill your opponent's second best creature, or just kill your opponent outright? 
 
@@ -221,7 +221,7 @@ Fog
 
 At the rock-bottom price of a single green mana, [Fog](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) has been preventing a turn's worth of combat damage since *Alpha*. 
 
-![](http://media.wizards.com/images/magic/daily/li/li103_fog.jpg)  
+![](https://i.ormos.uk/90/d5/90d57b66dbc2610d98867424c692927b31a9c60d9a4517ba3e5b91a6ee5bbb93.jpg)
 
 While [Fog](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) isn't the kind of card that you usually want to main-deck, or even one that you will often want to sideboard in, if you think that you are going to get into some really tight races then it might be time for that old [Fog](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) to come out and shine again.
 
@@ -229,7 +229,7 @@ Giant Growth
 
 The most classic combat trick known to man, [Giant Growth](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) has been around for as long as **Magic** has. You need to be careful with your [Giant Growth](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth)s if you think that your opponent has a [Lightning Bolt](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), a [Doom Blade](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), or an [Unsummon](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon). But if you find a good opportunity to give your creature +3/+3, you can set yourself up for some very attractive combats.
 
-![](http://media.wizards.com/images/magic/daily/li/li103_growth.jpg)  
+![](https://i.ormos.uk/95/b5/95b52f44562ff52bbb8fce2e10816ca2f08e5149c21d560cb85c02ddcbaa2a60.jpg)
 
 And let's not even begin to get into what happens if your opponent has an [Ice Cage](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Cage) on one of your creatures and you are ready with a [Giant Growth](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth).
 

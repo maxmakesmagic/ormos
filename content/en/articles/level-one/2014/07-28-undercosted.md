@@ -70,7 +70,7 @@ render_recovery: []
 ---
 One of the most important tools that a deck designer can acquire is the identification and evaluation of undercosted cards. Many of *Magic*'s most powerful and most memorable decks have relied on undercosted threat, answer, and support cards. Many cards that seemed silly or scrubby on first glance later graduated to dominating *Magic* formats due to being undercosted; some required a little help, some flew in the face of [card advantage](/en/articles/makingmagic/2014/02-10-card-advantage), some were simply not obvious.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/lo20140728_sleepers.jpg) *[Necropotence](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), [Natural Order](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Order), [Tarmogoyf](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), [Delver of Secrets](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets)* 
+![](https://i.ormos.uk/8d/51/8d51c92a0859b197874fd73fb03476b712dbbf94ed70bde50d77798c566570a0.jpg) *[Necropotence](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), [Natural Order](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Order), [Tarmogoyf](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), [Delver of Secrets](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets)*
 
 What does it mean to be undercosted?
 
@@ -182,7 +182,7 @@ Notice how the re-buy on [Tinker](https://web.archive.org/web/20140728000000/htt
 
 [![](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
 
-![](http://media.wizards.com/2014/images/symbols/vs.png)
+![](https://i.ormos.uk/03/5d/035d16db464b76be0c38deb554bf195cf37524a0b0016db2c9ce52ae1351861f.png)
 
 [![](https://i.ormos.uk/67/15/6715947d5071d0d2c03e81cd4d7b9cf8144f7f7705686f4c56d1e053a0981f35.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape)
 
@@ -192,7 +192,7 @@ Like other effects, creatures have a market scale for how much they (should) cos
 
 Players achieve undercosted effects largely by manipulating the contexts in which those creatures appear.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/lo20140728_manipulate.jpg)
+![](https://i.ormos.uk/19/9f/199f3598b7517a87792c59a15a414d54a7a407092a5f874773cfb0b8b17e99cd.jpg)
 
 [Elvish Warrior](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) never really set the world on fire at ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg); it was not 100% evident that players with a wide variety of options should invest two mana for a 2/3 creature. But what about only one mana? It might not be clear what the fair price for a 2/3 creature should be, but one mana has consistently slid under that bar.
 

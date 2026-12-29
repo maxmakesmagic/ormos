@@ -89,7 +89,7 @@ I had the opportunity to play at [Grand Prix San Jose](/en/events/2012/gpsj12/sp
 
 We came into Day One with no byes and had to fight through each and every one of the eleven rounds if we had any hope of making Day Two. (Spoilers ? we didn't make Day Two) We made it to round 10 before we picked up the fatal third loss and headed back to the hotel for the night. Despite being at the tournament site from 8:30 in the morning until past 12:30 that night we had a great time. And for two players who had no idea what to expect from a tournament at this level of play they felt great about their play and their results ? rightfully so.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw217_protour.jpg)
+![](https://i.ormos.uk/c9/38/c9382bacc9fcf3cf12c0fd8ec28486328e3093dce7e08872179b4a7f04a9f06e.jpg)
 
 On Sunday, we took a *Magic* palette cleanser to watch NFL games before heading back to the tournament site to do some side drafting, hang out with friends, and watch the rest of the tournament ? that started out with close to 1800 players ? come to a conclusion with a three round playoff between the last six players standing. Once the event finally wound down we began a two hour drive back to the Sacramento area. It is highly unlikely that either of my teammates would have taken the tournament plunge for an individual Grand Prix. And I have to think this is true for plenty of the teams that played this weekend. I am pretty sure that some version of the conversation that broke our burger-full and sleepy-eyed silence took place in multiple cars driving in all directions away from San Jose.
 
@@ -117,7 +117,7 @@ With Pro Tour *Return to Ravnica* upon us ? it begins the same day this article 
 
 This is the most basic route to the Pro Tour, and they were put into place for the second ever Pro Tour that was held in Los Angeles. (Trivia -- the first ever PTQ was run at my old game store Neutral Ground and was won by StarCityGames's own Ben Bleiweiss.) The current PTQ season is Sealed Deck with a Booster Draft Top 8 and is for the first Pro Tour of next year, Pro Tour *Gatecrash* happening in Montreal, Canada. This season began in August and will continue through December 16th. These events are held in WPN locations and can range in attendance from 70 players to the mid-200's depending on the location and the population density.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw217_ptq.jpg)
+![](https://i.ormos.uk/42/85/4285e9654d102def8fde48f724945a0c79598ae03c05dc3fec1127b62f1dd4b7.jpg)
 
 Players take part in a fixed number of rounds determined by the number of players and then at the end of those Swiss rounds?which means everyone can play in every round regardless of record?the Top 8 players based on record advance to a single elimination bracket. If players are tied for 8th with the same record there are a series of tiebreakers that determine who gets the berth.
 
@@ -129,7 +129,7 @@ A few of the players taking part in Pro Tour *Return to Ravnica*, who won their 
 
 *Magic Online* runs a series of 16 qualifiers each season that function pretty much the same as a physical PTQ but they do not award airfare with the prize. Players who qualify via this method and show up will have a chance to play in 2-person events with a guaranteed payout of $1,000 for each player. The only difference between winning and losing is some booster pack prizes. The PTQ season for *Magic Online* started in September and also runs through December 16th with *Return to Ravnica* Sealed Deck and Top 8 Booster Draft as the format for the rest of the way.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw217_mtgo.jpg)
+![](https://i.ormos.uk/67/08/67089b047245c96fda4cd4b44da9f997d6eb44e812c1eb2ede8dc3adff418f26.jpg)
 
 Former UK National Team member Daniel Gardner is certainly going to be on Rich Hagon's list of players to watch (as well as mine since Dan is a long-time Top8Magic listener). I am eager to see what John Cuvelier brings to the event. He is an up and coming Florida *Magic* player who worked with Bronson Magnan on his Grand Prix Nebraska winning decklist. He is willing to go outside the box?way outside if need be?and he has made my deck tech checklist that I carry to each Pro Tour.
 
@@ -137,7 +137,7 @@ Former UK National Team member Daniel Gardner is certainly going to be on Rich H
 
 If you thought that Top 8 at a PTQ was harrowing how about that quarterfinal match at a Grand Prix? Grand Prix events start out with upwards of 1500 players?sometimes more than 2000?and are a great opportunity for regional players to rub elbows with the game's elite. Even the Pros don't go to a GP and just assume they will make Top 8. Fortunately the prizes pay out a little deeper than they do at other events. Money prizes and Pro Points are awarded as far down as the Top 64 finishers.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw_217_grand_prix.jpg)
+![](https://i.ormos.uk/31/37/31373769decfa1cbebde75ca226d652d60c99b9dcb7689f9e9a34d940e3f4fde.jpg)
 
 Some players get byes for a Grand Prix which you can earn based on your Player's Club level (more on that shortly, as well as Pro Points), your seasonal Planeswalker Points, or by virtue of having won a Grand Prix Trial. These events are held regionally but there is a flurry of them the day before the Grand Prix at the tournament site. If you are trying to qualify for the Pro Tour you REALLY want to have three byes. You can do it without them but having the byes gives you a lot more margin for error. Players with byes will have the most robust tiebreakers and are the most likely players to emerge on top of a scrum of players tied in the results.
 
@@ -157,7 +157,7 @@ Basically if you are playing hard, playing fair, and just missing in a series of
 
 This, like Special Invitations, is another category that will not include the person asking the titular question, but it is presented here for completeness. We have seen Kai Budde, Jelger Wiegersma, Nicolai Herzog, and Jon Finkel, all make Top 8s after their induction into the Hall of Fame. Players become eligible for the Hall after they have accumulated 100 Pro Points in their career and 10 years have passed since their first time playing on the Pro Tour.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw217_hall_of_fame.jpg)
+![](https://i.ormos.uk/d7/2b/d72b32a019b081ff0283c93adad3deffc0d3dddf74d43b369acad1db885e5b5d.jpg)
 
 If you tune into the Friday's webcast, prior to Round 1, you will get to watch me induct this year's class of the Hall of Fame live. The class for this year has: Patrick Chapin, Masashi Oiso, Kenji Tsumura, and Paulo Vitor Damo da Rosa.
 

@@ -66,7 +66,7 @@ Well, *another* Top 8, one should say. For Mihara, that would be his sixth, whil
 
 To help him do so, Damo da Rosa had brought a Blue-Black Control deck, dabbling in white for [Dragonlord Ojutai](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai), one of the standards of the new Standard. Meanwhile, Mihara, known for his unusual deck choices, had brewed up an interesting version of Green-Black Constellation featuring [See the Unwritten](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+the+Unwritten).
 
-![](http://media.wizards.com/2015/events/ptdtk/r12_pv_mihara.jpg)  
+![](https://i.ormos.uk/7c/fb/7cfb4a7e22ad316e4cf324bbd3c5351268e9dce0f89ef25c91635feca0299ba9.jpg)\
 *The two Hall of Famers from two different continents sought to keep their hopes of adding another notch to their Pro Tour Top 8 resumes alive.*
 
 # The Games
@@ -75,7 +75,7 @@ Mihara opened with the infamous duo of [Sylvan Caryatid](https://web.archive.org
 
 On his next turn, Mihara's Polukranos successfully attacked for 7. Damo da Rosa dug for answers via [Dig Through Time](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time). He found [Dragonlord Ojutai](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and passed the turn with three lands untapped. Mihara reanimated [Doomwake Giant](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant), attacked with both of his creatures, and lost Polukranos to [Hero's Downfall](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). He brought Damo da Rosa to 8, but also found himself without further attackers after that.
 
-![](http://media.wizards.com/2015/events/ptdtk/r12_mihara.jpg)  
+![](https://i.ormos.uk/86/40/8640c13490d754bb944ebfa8070017653f3fef872ac666db41ca89044c92032b.jpg)\
 *Mihara's Constellation deck has plenty of swingy cards to cast.*
 
 Damo da Rosa summoned another Dragon in [Silumgar, the Drifting Death](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death) which matched up nicely with the [Hornet Queen](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) Mihara cast next. On the following turn, Silumgar joined [Dragonlord Ojutai](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) on offense, wiping all Insects off the table. The race was on.
@@ -84,7 +84,7 @@ Between Ojutai and further [Dig Through Time](https://web.archive.org/web/201504
 
 Soon enough, Damo da Rosa attacked for lethal damage. Mihara nodded, picked up his cards, and said, "Very bad matchup."
 
-![](http://media.wizards.com/2015/events/ptdtk/r12_pv.jpg)  
+![](https://i.ormos.uk/4e/16/4e162132e0b1bd77e89c41ad9117e5760ec4948998d9a84b159a096c3108412f.jpg)\
  Damo da Rosa disposes of his opponent's threats with the power of some very legendary dragons.
 
 The second game began how the first had ended. In other words, it went badly for Mihara. He took one mulligan, a second, then a third, and finally kept [Thoughtseize](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), [Sylvan Caryatid](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), [Courser of Kruphix](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), and [Llanowar Wastes](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes).

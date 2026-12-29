@@ -85,7 +85,7 @@ While [ChannelFireball](http://store.channelfireball.com/landing) broadcasted al
 
 This weekend, be sure to catch live coverage of the 2014 *Magic Online* Community Cup, as this year's Community Team comes to Wizards of the Coast headquarters in an effort to keep the trophy for themselves. Meanwhile, Team Wizards aims to get their clutches on the Community Cup trophy, after what is undoubtedly going to be a gruesome marring of the Community Team fun and exciting three days of *Magic*. You'll be able to catch coverage of all the action on the [*Magic*](http://www.twitch.tv/magic) [Twitch](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twitch) channel starting Friday.
 
-![](http://media.wizards.com/images/magic/daily/op/2014/op20140910_MTGOCCa.jpg)
+![](https://i.ormos.uk/7b/c0/7bc06fda57177858c630342f1b60f15fdb439012e295f067dcb185c0f057e49a.jpg)
 
 Community Cup aside, the next two weekends are breaks from main-stage *Magic* events on our end, with the final round of World *Magic* Cup Qualifiers taking place this weekend and *Khans of Tarkir* Prereleases taking place the following weekend. To find a World *Magic* Cup Qualifier near you, check out the [WMCQ Fact Sheet](/en/articles/feature/2014/06-07-2014-world-magic-cup-qualifier-information).
 

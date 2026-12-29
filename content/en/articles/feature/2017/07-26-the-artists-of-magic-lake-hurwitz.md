@@ -67,7 +67,7 @@ Last month I had the pleasure of [sitting down with Noah Bradley](/en/articles/f
 
 Lake's *Magic* art first became public in 2015 with a single card in *Fate Reforged*. Since then, his art has appeared in nearly every Standard-legal and supplementary set that has gone to print. Those of you who were active in *Dragons of Tarkir* Limited (or even Standard) will likely recognize his art for the first iteration of [Anticipate](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394493).
 
-![Anticipate](http://media.wizards.com/2017/images/daily/cardart_DTK_Anticipate_Lg.jpg)
+![Anticipate](https://i.ormos.uk/60/13/6013296dd55de7c22d9c7dcdcdfc7825cfa9287a869f91b6cd65fde9fa0f0406.jpg)
 
 [Anticipate](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate) | Art by [Lake Hurwitz](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 
@@ -75,7 +75,7 @@ Now that we've built adequate *anticipation*, let's see what Lake had to say abo
 
 # Lake Hurwitz
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170726_Hurwitz.jpg)
+![](https://i.ormos.uk/bd/a8/bda892f6f123ee6e008bcf955d8c35d727150d747ad73cf85c11ad29e6732d3d.jpg)
 
 **Nicholas Wolfram (NW): Why do you like creating art for *Magic*?**
 
@@ -91,19 +91,19 @@ LH: Well . . . the [Nightmare](https://web.archive.org/web/20170726000000/htt
 
 LH: This depends heavily on the brief. I make sure I thoroughly understand what the card needs before I begin brainstorming.
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170726_Thumbnails.jpg)
+![](https://i.ormos.uk/44/69/4469f3511c95ba439d088ac252aebf3b58701df6385582c1db517298f4aaa4ae.jpg)
 
 The artwork starts with small doodles of half-thought ideas. Sometimes, I nail down what I want within the first three or four of these; other times it takes me upwards of 20. Then, I'll choose two that I want to work with and work up sketches.
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170726_Sketches.jpg)
+![](https://i.ormos.uk/a2/0d/a20d5e40aca3158f72244b26a781f1a642bb1c5ed43dad67ba7632cfcb3e30fb.jpg)
 
 I mostly complete my sketches in pencil, though occasionally I'll paint them in Photoshop. If the artwork contains man-made architecture, I'll usually use 3D software to mock-up the general forms (much like traditional illustrators would use a maquette). I also make sure to compile necessary photo references.
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170726_Render.jpg)
+![](https://i.ormos.uk/91/8f/918fd6b229f7784d786b3009dbe15fa8be2cfbbee7a1484c7a820d576b0e0099.jpg)
 
 Finishing the card takes one to three days, depending on complexity. I'll render any 3D architecture or props from the sketch for use in the final and paint everything in Photoshop. I'm always on the lookout for new software and tools, and I have occasionally finished card art in Procreate on my \[tablet\].
 
-![Call the Bloodline](http://media.wizards.com/2017/images/daily/cardart_SOI_Call-the-Bloodline_Lg.jpg)
+![Call the Bloodline](https://i.ormos.uk/15/f1/15f16a1409911a8e9bffed57acdf01b2b16cba8e716213c98a2fc27c3152473b.jpg)
 
 [Call the Bloodline](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Bloodline) | Art by [Lake Hurwitz](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 
@@ -119,7 +119,7 @@ LH: In terms of creature types, I'd like to take a crack at Demons, Fungus, and 
 
 LH: I have two answers for this question. The card art that I'm most proud of is [Call the Bloodline](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=409850). However, my favorite card that features my art is [Pyroblast](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast)—it was a real thrill to work on a card from my childhood.
 
-![Pyroblast](http://media.wizards.com/2017/images/daily/cardart_EMA_Pyroblast_Lg.jpg)
+![Pyroblast](https://i.ormos.uk/dc/aa/dcaa5330e8e1e917a4f49f4a4c053bd40bf95d019b94e40f1519ae24a70857cf.jpg)
 
 [Pyroblast](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast) | Art by [Lake Hurwitz](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 
@@ -127,7 +127,7 @@ LH: I have two answers for this question. The card art that I'm most proud of is
 
 LH: I created four pieces of artwork for two cards in *Amonkhet*—the cards and their embalmed tokens. [Oketra's Attendant](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oketra%27s+Attendant) was magnificently fun to work on since I got to run wild with architecture, anatomy, and materials. I'm quite happy with the quality of the light in that card art.
 
-![Oketra's Attendant](http://media.wizards.com/2017/images/daily/cardart_AKH_Oketras-Attendant_Lg.jpg)
+![Oketra's Attendant](https://i.ormos.uk/a1/50/a1505adba43f0c9d2151141820c62e89a0e7c9d0a1383de0dff1739707486d69.jpg)
 
 [Oketra's Attendant](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oketra%27s+Attendant) | Art by [Lake Hurwitz](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 
@@ -145,7 +145,7 @@ LH: My major advice would be to focus on skills first. Every artist who has ever
 
 LH: Here's to many more years of *Magic*!
 
-![Grip of Phyresis](http://media.wizards.com/2017/images/daily/cardart_C16_Grip-of-Phyresis_Lg.jpg)
+![Grip of Phyresis](https://i.ormos.uk/ca/36/ca360f7196c4445552d13b98c871612133eb1ca923b6d438d7f559cf1eb0062e.jpg)
 
 [Grip of Phyresis](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Phyresis) | Art by [Lake Hurwitz](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 

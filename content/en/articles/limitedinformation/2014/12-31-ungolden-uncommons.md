@@ -109,9 +109,9 @@ Attention, class!
 
 Vanilla Test! Let's examine this champion and see how the Human Monk stacks up to ye olde Vanilla Test.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/li20141231_8y4ittkrg9.jpg)
+![](https://i.ormos.uk/ab/79/ab79970e0356cc2bf3bb0d37399538f59a5174eca5469eca06d6703e028fa61a.jpg)
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/li20141231_n981976jmg.jpg)
+![](https://i.ormos.uk/b2/97/b2979f8a6cc57b6c075c6c1a0314909fec36398d4c075c1e219dad72d0e68807.jpg)
 
 1W for a 3/1.
 
@@ -129,7 +129,7 @@ Each of these cards shares a similar structure: It's a creature that ranges from
 
 Back to the champ.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/li20141231_1666zd5sli.jpg)
+![](https://i.ormos.uk/65/46/654690a2f7a317dca619851c38942e8c1cbf9e6a404d428952b39740be7d9714.jpg)
 
 Basically you get to "rummage" (named after [Rummaging Goblin](https://web.archive.org/web/20141231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rummaging+Goblin)) if you control a blue or red permanent and the Champion deals combat damage to a player.
 
@@ -155,7 +155,7 @@ Or can you…
 
 Inside the text box we see some good news, some bad news, and the Sultai watermark:
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/li20141231_mhxt4so7om.jpg)
+![](https://i.ormos.uk/47/78/47787d9f41024e3a053af58109c6a3c8a2f66b5bf276055574a601e3f718481c.jpg)
 
 First the good news: It can't be blocked! Getting in for 2 damage a turn forever is quite good.
 
@@ -185,7 +185,7 @@ A 2/2 for two mana is kind of the gold standard for the Vanilla Test. You know y
 
 Onto the text box:
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/li20141231_vupoa87aa2.jpg)
+![](https://i.ormos.uk/22/a6/22a601de1cd75f42685233c72918a9154a60564c834d7c07fc8a7001beb30c94.jpg)
 
 First, you'll notice that this is the Mardu version of this particular cycle. Which may make you want to beat down. And beat down you shall.
 
@@ -207,7 +207,7 @@ Like all average students, this Yeti skates by, unexciting but not terrible. A 4
 
 Text:
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/li20141231_48azolezdj.jpg)
+![](https://i.ormos.uk/0f/c3/0fc3e5ad98df34106b118a7800bd95de3e229681730d956b6467224e43182532.jpg)
 
 Now things get interesting. Flash, you say? As long as I control a green or blue permanent. This is really cool.
 
@@ -233,7 +233,7 @@ Still, it does make the cut.
 
 What about that sweet, sweet upside?
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/li20141231_b2s0xrw2r3.jpg)
+![](https://i.ormos.uk/6e/42/6e4206414bf182f954ff777c2d1349edaed0b5e98a561b26fe59fc91ad39c86a.jpg)
 
 This one is simple: it gets lifelink. Nice. [Abzan Guide](https://web.archive.org/web/20141231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) has proven an excellent card, and Abzan Kin-Guard looks to carry that tradition. It's very difficult for aggressive creature decks with a lot of small attackers to race a card like this.
 
@@ -249,7 +249,7 @@ This isn't enough reason to not play them; it's just something you need to consi
 
 # Takeaways
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/ggkcr68idt_cardart1.jpg)  
+![](https://i.ormos.uk/2a/ed/2aed40e1a0a3335862ad9adf1630e3f4d27d8b62d6d2dbd2b61363843b71d035.jpg)\
  Wandering Champion | Art by [Willian Murai](https://web.archive.org/web/20141231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)
 
 I think these cards are sweet. Wandering Champion doesn't need any help but gets it anyway. Battle Brawler starts off fine and gets great quickly. Hungering Yeti *may* have a place in some decks, but my guess is that it goes back and forth bit. Abzan Kin-Guard is probably solid enough as is, and the lifelink can be a huge deal in this format. Marang River Prowler is the topping on this particular dessert. It looks nice but perhaps doesn't have much substance.

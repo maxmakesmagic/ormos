@@ -72,7 +72,7 @@ Europe's finest will converge in Strasbourg, France this weekend to see who the 
 
 All players who sign up for the main event VIP package are also guaranteed a Strasbourg playmat, featuring original artwork from [Ryan Yee](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan+Yee%22%5D), who will be in attendance this weekend.
 
-![](http://media.wizards.com/2014/images/daily/strasbourg_playmat.jpg)
+![](https://i.ormos.uk/12/b7/12b74a6210ee21dcdf4a24b735a1b9fcae6718d95afe5d768969cf0974a4979a.jpg)
 
 Players can also receive this playmat by playing in a Last-Chance Trial on Friday, by winning an on-demand event during the weekend. You can also pick up the playmat from the GP Strasbourg Prize Wall.
 

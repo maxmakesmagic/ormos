@@ -55,7 +55,7 @@ render_recovery: []
 ---
 This quarterfinals pitted together two players who had made it here with their favorite style of deck. Mateus Batista de Melo mentioned that he is used to playing control, so he naturally ran Esper Dragons at this tournament. Claudio Barrientos Ochoa always plays "Rock" decks, and thus he chose Abzan Aggro. Sticking with a deck they are comfortable has certainly paid off for them.
 
-![](http://media.wizards.com/2015/events/gpsao15/QF4_Claudio-and-Mateus.jpg)  
+![](https://i.ormos.uk/16/61/16611079b6e797bb629813ada35f2c36b59df3cb08cea00c613c2b109e73c65b.jpg)\
 *Mateus Batista de Melo (left) and Claudio Barrientos Ochoa (right)*
 
 **Game 1**
@@ -64,7 +64,7 @@ Batista de Melo had Hero's Downfalls for Barrientos Ochoa's early threats, and B
 
 Amusingly, Batista de Melo went on the aggro plan with Silumgar, the Drifting Death. It's not the fastest clock, but it cannot be destroyed by Hero's Downfall, and it took Barrientos Ochoa down to a low life total before the Abzan Aggro player found his white mana.
 
-![](http://media.wizards.com/2015/events/gpsao15/QF4_Claudio-Barrientos-Ochoa.jpg)  
+![](https://i.ormos.uk/d4/c3/d4c3ef7739a90fc3232d894121223ff734fe9ea277df1f64ae986fac468bf11c.jpg)\
 *Claudio Barrientos Ochoa*
 
 [Siege Rhino](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) came down and, for lack of any better use, two copies of [Abzan Charm](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) quickly turned the Rhino into an 8/9 creature. But it was not enough: he had found his white mana one turn too late, and he lost the damage race to the 3/7 Silumgar.
@@ -77,7 +77,7 @@ The beginning of the game was marked by a lot of one-for-one trades. Multiple Th
 
 This situation greatly favored the Esper Dragon player. Generally speaking, when you are playing an aggro deck and lack the creatures to pressure the control player, then you will eventually lose in the late game. And that's indeed what happened in this game as well.
 
-![](http://media.wizards.com/2015/events/gpsao15/QF4_Mateus-Batista-de-Melo.jpg)  
+![](https://i.ormos.uk/4c/49/4c49a0c37bd1be9a69df7d463f28cc0291e9d9b775581d2b88034088f0e6034c.jpg)\
 *Mateus Batista de Melo*
 
 Mateus Batista de Melo found [Dig Through Time](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) to get ahead after all those one-for-one discard spells, and it didn't take him long to set up a hand full of cards. Barrientos Ochoa tried to do the same by drawing two cards with Abzan Charm, but his deck is not up to play the control game.

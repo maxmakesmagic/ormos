@@ -68,7 +68,7 @@ One million dollars.
 
 That's how much prize money we will be awarding during the biggest Pro Tour weekend in *Magic* history. Pro Tour 25th Anniversary's $850,000 prize pool and the Silver Showcase's $150,000 in prize money makes this *Magic*'s big million-dollar weekend, and I've got all the details that you need to know so you can tune in, sit back, relax, and enjoy the dozens of hours of live coverage we've got lined up for you.
 
-![Varchild, Betrayer of Kjeldor](https://media.wizards.com/2018/images/daily/EhaUiky4kY.png)
+![Varchild, Betrayer of Kjeldor](https://i.ormos.uk/86/6f/866f265205f535e2fde6d3a1a30370da163eafcf4d2d0afbcc2e85d2c67e913c.png)
 
 # PRO TOUR 25TH ANNIVERSARY BASICS
 

@@ -60,7 +60,7 @@ The players in the final match were Kayure Patel, who you might recognize as a m
 
 Both players found a hand with the all-important [Eye of Ugin](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin), and the two-mana land rapidly powered out a second-turn [Eldrazi Displacer](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) for Mattioli and an [Eldrazi Skyspawner](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner) for Patel.
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_finals_mattioli.jpg)  
+![](https://i.ormos.uk/d6/78/d678049f5c925d9b23fcfbfae6e70df9b1e0862de1a89d57c05379a743cbc608.jpg)\
 *Alberto Mattioli faces an onslaught of bigger and more numerous Eldrazi creatures*
 
 Several turns later, Patel found himself in the better board position, with 2 [Thought-Knot Seer](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), 2 [Eldrazi Skyspawner](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner), 2 Eldrazi Scions, a 3/3 [Endless One](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One), and an [Eldrazi Mimic](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic) (all cast in rapid succession off of just [Eye of Ugin](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin), [Adarkar Wastes](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Wastes), and [Hallowed Fountain](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain)) against Mattioli's [Eldrazi Skyspawner](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner), [Eldrazi Displacer](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer), and [Thought-Knot Seer](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer).
@@ -75,7 +75,7 @@ Mattioli kept his opening hand, which lacked a two-mana land but did contain [Di
 
 In response to its enters-the-battlefield trigger, Mattioli [Dismember](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)ed the 4/4, but Patel still got to exile a card from Mattioli's hand. Facing an opposing board of only [Adarkar Wastes](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Wastes) and [Flooded Strand](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand), Patel could choose between 2 [Reality Smasher](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher), [Oblivion Sower](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower), [Thought-Knot Seer](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), [Eldrazi Displacer](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer), and [Path to Exile](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile).
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_finals_choice.jpg)  
+![](https://i.ormos.uk/2c/9f/2c9f600b50af964b88040c9014c4dc3921ab5bf4ef09859f9556f52555ab4f1c.jpg)\
 *The second game featured a potentially important [Thought-Knot Seer](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) choice for Patel*
 
 After some deliberation, he exiled [Thought-Knot Seer](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), arguably Mattioli 's most impactful card if he would manage to draw more lands in the short term.
@@ -90,5 +90,5 @@ Several turns later, Mattioli still hadn't found a land, and Patel attacked to w
 
 **Kayure Patel is your Grand Prix Bologna 2016 champion!**
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_finals_team.jpg)  
+![](https://i.ormos.uk/38/1a/381a3163206efba7ffe084d8ab4cbeda659d4cd3b5b8b63645fb4eb3ae2c26f2.jpg)\
 *Kayure Patel celebrates with his team*

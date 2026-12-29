@@ -93,7 +93,7 @@ I can't talk about this card without diving into that art. I adore Willian Murai
 >  Focus: The magical vision.  
 >  Mood: Arcane magic linked to the gods.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1458_sketch.jpg)
+![](https://i.ormos.uk/f7/40/f7406dbb1eaf5de0f1f9cc2df196ed64e0f316eeaceed93da07e5aa711ff9a09.jpg)
 
 *Click to switch between Sketch and Final*
 

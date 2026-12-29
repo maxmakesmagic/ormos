@@ -265,7 +265,7 @@ You say you've been to Innistrad. You say you've drawn mana from its spooky fore
 
 But have you ever seen it like this?
 
-![](http://media.wizards.com/images/magic/daily/rc/rc193_blend.jpg) 
+![](https://i.ormos.uk/79/0b/790be032f8f6e9122e3155f9849e404dbaacedde258b4210c867488879929e23.jpg)
 
   
 
@@ -336,7 +336,7 @@ I've received a lot of requests to look at a Werewolf deck, and what better oppo
 
 While the Pro Tour is still a week and a half away, players on **Magic Online** have been relentlessly playing away at this format. I've been watching the online format for the past couple of weeks, and players have been adapting to changes very quickly. Sideboard tech calls for new sideboard tech, and some new archetypes vanish as quickly as they appear, while the core decks tend to stick around.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc193_gri.jpg) 
+![](https://i.ormos.uk/27/ac/27ac7c624e039c282ec27900cc1816b3656e6add43adebb473860001e3b1a16b.jpg)
 
 Griselbrand | Art by [Igor Kieryluk](https://web.archive.org/web/20120501000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Igor+Kieryluk%22])
 
@@ -344,7 +344,7 @@ The most interesting wrinkle to the format is one we can't account for online: *
 
 The format will likely end up looking a little different after high-impact cards like Terminus; Griselbrand; and Sigarda, Host of Herons worm their way into decks. But let's look over some of the most popular decks on **Magic Online** as they stand right now, starting with what most pro players feel is the current deck to beat...
 
-![](http://media.wizards.com/images/magic/daily/rc/rc193_01.jpg) 
+![](https://i.ormos.uk/b3/6b/b36b6b59a0a1f10a746137b65faa0b8d68465f5cd9fe8b1e3d6e361b5f88e4ae.jpg)
 
   
 
@@ -431,7 +431,7 @@ If you look down the **Magic Online** events, this deck is everywhere. The pros 
 
 It is crucial that our finished Werewolf deck has elements to fight against this deck. Full Moon's Rise and Kessig Wolf Run are both strong against them because of the trample, and Geistflame does a lot of strong work against Champion of the Parish and token generators. A board sweeper like Blasphemous Act can be highly effective against Tokens as well, though it's not something I'd really want to main deck.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc193_02.jpg) 
+![](https://i.ormos.uk/12/cd/12cdb383a8e2ba8ae1d28544007f6d7a515d236795ba58dc806ddc12a187e545.jpg)
 
   
 
@@ -508,7 +508,7 @@ Like most beatdown decks, you just want to play up the curve and push them towar
 
 It's worth noting that our Red-Green Werewolves deck is different from this one. It gains some power out of the tribal linear and also just has a different curve. Our Werewolves deck will likely end up looking fairly different from this deck, despite the same colors.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc193_03.jpg) 
+![](https://i.ormos.uk/a6/5f/a65fe6b425d7e03c739303201eb20810b0b44991c8ecf992cff4f0bbbbfe52f7.jpg)
 
   
 
@@ -593,7 +593,7 @@ This deck makes much better use of the card advantage elements such as Garruk Re
 
 From the results online, it seems like most of the straight red-green players are being pushed out of the format. The Tokens deck is faster, and this deck does a better job of having top-end control elements. This informs me that our Werewolves deck is going to need to be faster than the red-green deck to survive. If Red-Green Beatdown is already on the downtrend because of being stuck in the middle of two archetypes, we don't just want to fill that gap again!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc193_04.jpg) 
+![](https://i.ormos.uk/76/c5/76c502f1f02738cf4159d1108f5a66d70b600c8fbd226924ea5b419ea3797c1d.jpg)
 
   
 
@@ -678,7 +678,7 @@ Note that, while this deck is typically green-blue, there's a small splash of re
 
 In case you were wondering why the red-green deck above splashed Undead Alchemist... now you know! The Alchemist is a card this deck loathes to see, and practically shuts the entire engine down. Good to know in case we want to also adopt this trick!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc193_05.jpg) 
+![](https://i.ormos.uk/31/ac/31ac948c4a13dddecba79ed4b6178db70621dafa7e0b967bd4585ae3178a51c5.jpg)
 
   
 
@@ -760,7 +760,7 @@ Fortunately, my experience says that quick Red-Green Beatdown draws are favored 
 
 With all of this Block Constructed information in mind, let's take a look toward revising the Werewolves deck!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc193_ava.jpg) 
+![](https://i.ormos.uk/00/e2/00e239bb75def0a8202720035bee910dc708bba96684b87adcbd83c53808655b.jpg)
 
 Avacyn's Pilgrim | Art by [Jana Schirmer & Johannes Voss](https://web.archive.org/web/20120501000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Schirmer%22]+[%22Voss%22])
 

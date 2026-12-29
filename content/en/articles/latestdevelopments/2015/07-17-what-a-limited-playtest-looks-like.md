@@ -86,7 +86,7 @@ What we are looking for:
 
 These numbers weren't bad. The amount of white played was low, and red and green were a bit high, but nothing huge stands out. No one color was skipped entirely (which does happen sometimes). From here, the set's Lead sends an email out to all the people who were in the playtest, asking them to comment on the wiki. The responses are given below. Please note that many cards changed from this point, so some of these comments may appear puzzling at first.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ot3elptpo1.jpg)
+![](https://i.ormos.uk/c9/f8/c9f8d632f25e6992c2e30aed08285e8b2c8a24f7fe6a4e8e729899aae2d83c22.jpg)
 
 [Artificer's Epiphany](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificer%27s+Epiphany) | Art by [Kieran Yanner](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 
@@ -116,7 +116,7 @@ Allison Medwin
 *   Generic Burn and [Jagged Lightning](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Lightning) having the same mana cost seems weird to me, since I want both in the same deck, but then I almost don't.
 *   Woodrager was exciting to cast, even though I was never able to get a counter onto it. It's doing appropriate things for a rare.
 
-![](http://media.wizards.com/2015/images/daily/cardart_4n9f2jdzn6.jpg)
+![](https://i.ormos.uk/1b/db/1bdb3d4bba5f013226910e69b1170a3aad5953a185b58840617096abd93b55d5.jpg)
 
 [Thopter Engineer](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Engineer) | Art by [Steve Prescott](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steve+Prescott%22%5d)
 
@@ -157,7 +157,7 @@ Scott Van Essen
 
 So, during the next team meeting, my team took those notes and notes from another playtest—as well as some limited pointing numbers from various members of the development team—and set about making improvements to the set.
 
-![](http://media.wizards.com/2015/images/daily/cardart_dj3atm2ws0.jpg)
+![](https://i.ormos.uk/3a/d5/3ad5b4556d19e8e96293b02b112e57e4681ccce6f18f460b6942076223e4e271.jpg)
 
 [Sword of the Animist](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist) | Art by [Daniel Ljunggren](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 

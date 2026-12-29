@@ -71,7 +71,7 @@ archive_source:
   sha256: e0854de2bbcde6b419bf12e7ab16e47f57a99ca7b0d111744c894fe02aa26b8d
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/features/GDS2_ethanFleischerSmall.jpg)
+![](https://i.ormos.uk/e1/9e/e19e8ab1af0f4fb4244b289d99b4374716f861038af4ddcf07ca6b6a0cbc683f.jpg)
 
 ### Ethan Fleischer
 

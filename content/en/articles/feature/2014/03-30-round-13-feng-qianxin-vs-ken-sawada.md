@@ -73,7 +73,7 @@ Sawada was quick to dish out some quick damage with [Soldier of the Pantheon](ht
 
 Lyev Skynight was able to halt Elspeth's soldier production for but a turn, and threatened to chip away at Feng's life total. [Sphinx's Revelation](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) was able to bolster Feng's life totals for a while and gave him enough time to stabilize with [Jace, Architect of Thought](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) to eventually win with a bunch of soldier tokens.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r13_qianxin.JPG)
+![](https://i.ormos.uk/02/e3/02e3bfeb4708d61f0425308f8f0a7c8c6221eac0baef9b62428304acb220daf3.jpg)
 
 *Feng Qianxin takes over the first game with the aid of best friends, Elspeth and Jace.*
 
@@ -85,7 +85,7 @@ Kawada quickly opened with [Soldier of the Pantheon](https://web.archive.org/web
 
 That was exactly what happened, when Feng stumbled on his draws. When he failed to produce [Supreme Verdict](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), Feng fell into an even deeper rut when Sawada countered his [Jace, Architect of Thought](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) with [Negate](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate). Unable to cough up any other solutions, Feng quickly reached for his sideboard to prepare for the rubber game.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r13_sawada.JPG)
+![](https://i.ormos.uk/41/97/4197a34c413cdcf5eeaf387197c44c7dd095135257f5d348b479a00bd68403b8.jpg)
 
 *Sawada quickly equalizes the score with the mighty King of Oreskos.*
 

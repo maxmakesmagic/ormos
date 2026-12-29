@@ -87,7 +87,7 @@ Some flashy card you took out of a *Commander* deck? Almost certainly!
 
 But with great power comes a great conundrum. Buried in cards, where do you even start?
 
-![](http://media.wizards.com/2016/images/daily/WtP20160520_Help.jpg)
+![](https://i.ormos.uk/de/12/de12c2a6d0cdfe36f1fa369979e3244d7aea598cce72d3dcd2bf368ebb54bc7f.jpg)
 
 Today, my goal is to walk you through some of the building blocks of Legacy. It should give you an idea, at least, of where to start looking for treasure in this vast ocean of *Magic* cards. Many of the decklists below are just examples of what things could look like; treat them as jumping-off points for your own ideas.
 
@@ -203,7 +203,7 @@ With a bevy of strong one-drops and a curve consisting of several of the best co
 
 Speaking of aggressive decks, the deck that might be the root of it all is alive and playable in Legacy: Burn!
 
-![](http://media.wizards.com/2016/images/daily/WtP20160520_Burn.png)
+![](https://i.ormos.uk/ef/39/ef3923843b3565c857a754cecd3d5d4d55778fe0dd5c8f996ca9f46e0e2d04e4.png)
 
 All the strongest burn spells in *Magic*'s history are at your fingertips here.
 
@@ -602,7 +602,7 @@ But the real juice is something that the Lands deck only picked up in recent yea
 
 [Thespian's Stage](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage) along with [Dark Depths](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) creates a two-card combo that immediately creates Marit Lage! You use the Stage targeting [Dark Depths](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths)...and then suddenly Stage is a [Dark Depths](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) with zero ice counters. Time to tell your opponent the story of a 20/20 indestructible creature!
 
-![](http://media.wizards.com/2016/images/daily/WtP20160520_Lage-Combo.png)
+![](https://i.ormos.uk/30/cc/30ccf3fb32df717bd37d1395f8f5f9627b8d42163b8ebe4784f7af27e9755d68.png)
 
 The deck is full of wonky synergies and cards that don't see much play elsewhere. If you want to play something interesting, sideways, yet very powerful, Lands is right up your alley.
 
@@ -747,7 +747,7 @@ Does all that sound brain-bending? Well, on the other end of the spectrum is a c
 
 There are some cards that let you put creatures onto the battlefield and cheat their mana costs, such as [Sneak Attack](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) and [Show and Tell](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell). Combine these with cards like [Griselbrand](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) and [Emrakul, the Aeons Torn](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) and, well, your opponent's death quickly ensues.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160520_Sneak_Show.png)
+![](https://i.ormos.uk/2b/13/2b136ea3d9a17769e8fef931d74a80bfd87a90f6195ac69b1dded265eafada2e.png)
 
 Like the Storm deck, this strategy plays mana acceleration to combo out quickly. But unlike Storm, the core combo doesn't require as many pieces—so you can *also* efficiently play disruption like [Force of Will](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) of your own!
 

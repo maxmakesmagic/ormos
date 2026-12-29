@@ -124,13 +124,13 @@ Okay. So, you're going to sit down and play. What can you expect to get?
 
 Everyone will get a box that looks like this:
 
-![Prerelease box](https://media.wizards.com/2019/images/daily/YQPCq3JnW8.png)
+![Prerelease box](https://i.ormos.uk/7e/47/7e47d38760366e3c929059879093bc18c2ab1732301b478f0dc25c5c2524235f.png)
 
 Inside, you'll get six *Core Set 2020* boosters, plus a random stamped rare or mythic rare card as your Prerelease foil that could be any rare or mythic rare in the set!
 
 Then, of course, you'll get a couple other goodies, like a spindown life counter to keep track of your life total. Let's just crack one open and take a look!
 
-![Everything inside](https://media.wizards.com/2019/images/daily/FXLChmcGoe.png)
+![Everything inside](https://i.ormos.uk/99/3f/993fbeaa647b42d94a3334f3bf2bf2dac23d9c1ce133908470c674eeef8f1846.png)
 
 Excellent! Plenty of the supplies you need.
 
@@ -172,7 +172,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from set in stone, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 
@@ -210,7 +210,7 @@ You get a ready-to-play 60-card Planeswalker Deck and use it to do battle agains
 
 Not to mention, *Core Set 2020* has five different Planeswalker Decks to pick between—there's so much variety! Check them out!
 
-![PW decks](https://media.wizards.com/2019/images/daily/dlzY8YKOqJ.png)
+![PW decks](https://i.ormos.uk/19/e2/19e21dac4e6f0618e05cd6acacc3d6617973c43387b93386b298fcc694bb2968.png)
 
 Ask your local store about Open Dueling at the Prerelease, and prepare to battle!
 

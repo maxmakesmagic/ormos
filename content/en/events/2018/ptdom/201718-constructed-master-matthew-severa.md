@@ -66,7 +66,7 @@ I also caught up with Rolf and asked him how nervous he was. "I'm not super nerv
 
 Destiny gave Rolf a chance. He won Round 15 while Severa lost. The lead was again just two points. Rolf was watching Severa's feature match from the sideline and gave him the news afterward.
 
-![](http://media.wizards.com/2018/events/ptdom/rolfsevera.jpg)  
+![](https://i.ormos.uk/dd/2a/dd2ad9c44833a4e7084399e2d34a3f93d61e95e63d7ad80af703a5a93a385ab5.jpg)\
 *Jon Rolf (left) and Matthew Severa (right) jockeyed for position throughout the late rounds, seeking the title of Constructed Master.*
 
 "So, did you pass me now?" Severa asked.
@@ -87,7 +87,7 @@ In the end, Severa's match wasn't particularly close, a quick 2-0 win over Italy
 
 When Severa learned that the 2018 World Championship would take place in Las Vegas, on September 21–23, he gave a little fist pump. "Yay, domestic!" He explained, "That's much better for me, because I already spent so many of my vacation days."
 
-![](http://media.wizards.com/2018/events/ptdom/severa.jpg)  
+![](https://i.ormos.uk/97/46/974632b588cfb8aa1f6b3e4ec0680a54c276bf9feef47b86413479cd04e28c07.jpg)\
 *Severa stands atop the Constructed Mountain (and Swamp).*
 
 Severa asked whether we were doing shoutouts. We certainly were now.

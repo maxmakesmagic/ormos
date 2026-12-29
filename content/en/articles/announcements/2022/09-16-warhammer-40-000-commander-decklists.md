@@ -105,49 +105,49 @@ render_recovery:
 ---
 [*Warhammer 40,000* Commander decks](https://web.archive.org/web/20220916000000/https://magic.wizards.com/products/warhammer-40000-commander), an exciting new *Universes Beyond* collaboration for fans of *Magic* and *Warhammer* alike, hit stores worldwide on October 7, and we have four new Commander decks to show off, filled with powerful legends and all-new cards.
 
-![Tyranid Swarm](https://media.wizards.com/2022/images/daily/en_rme4p288ych.png)
+![Tyranid Swarm](https://i.ormos.uk/d8/aa/d8aa02ad2a07add2b279913934cc507d79fa543881c710ec64db9a0982fd387c.png)
 
 Tyranid Swarm
 
  
 
-![Tyranid Swarm Collector's Edition](https://media.wizards.com/2022/images/daily/en_5iJ7LoIZGJ.png)
+![Tyranid Swarm Collector's Edition](https://i.ormos.uk/11/ef/11ef075d7939297d178601d8279c81ba881dc4bdc30b4f53d16805c012979129.png)
 
 Tyranid Swarm Collector's Edition
 
-![The Ruinous Powers](https://media.wizards.com/2022/images/daily/en_35ah77jt27p.png)
+![The Ruinous Powers](https://i.ormos.uk/32/56/3256a848b735d587d5881c1884683ad6417894639f3220811e0019fa3a073ab0.png)
 
 The Ruinous Powers
 
  
 
-![The Ruinous Powers Collector's Edition](https://media.wizards.com/2022/images/daily/en_0lCaCSTUkY.png)
+![The Ruinous Powers Collector's Edition](https://i.ormos.uk/c0/76/c0767bf910622b1f261ee5393bb1767cd046bc8535cb1c45a89c57343bea1554.png)
 
 The Ruinous Powers Collector's Edition
 
-![Necron Dynasties](https://media.wizards.com/2022/images/daily/en_e9b6jnwxp4a.png)
+![Necron Dynasties](https://i.ormos.uk/2a/24/2a24f707cc6f5fb975ef46ed782fda6f6f7d989a08215f70f2e918c7d9effdaa.png)
 
 Necron Dynasties
 
  
 
-![Necron Dynasties Collector's Edition](https://media.wizards.com/2022/images/daily/en_IDPfvRg2yl.png)
+![Necron Dynasties Collector's Edition](https://i.ormos.uk/e6/3d/e63d2bf41a156b91a0cb76511566d3aaa1a305c5ae20d869c6846a96b55f498f.png)
 
 Necron Dynasties Collector's Edition
 
-![Forces of the Imperium](https://media.wizards.com/2022/images/daily/en_txds8wj9anw.png)
+![Forces of the Imperium](https://i.ormos.uk/d9/4b/d94b0f93f1afd3dfc29be1bcea11220769d362622a2ddbe3a2f0b51bef7d372a.png)
 
 Forces of the Imperium
 
  
 
-![Forces of the Imperium Collector's Edition](https://media.wizards.com/2022/images/daily/en_U9ojTgTEKs.png)
+![Forces of the Imperium Collector's Edition](https://i.ormos.uk/a0/77/a0773827c3e81fd3977ea61d0093e0d5f565b7163324bd9b06dbe751136ee0e6.png)
 
 Forces of the Imperium Collector's Edition
 
 You can check out the cards from the *Warhammer 40,000* Commander decks in the [Card Image Gallery](/en/articles/card-image-gallery/2022/09-16-warhammer-40-000-commander-decks-card-image-gallery). Note that the Collector's Edition versions of *Warhammer 40,000* Commander decks are English-only and include surge foil versions of cards and tokens.
 
-![Surge foil Abaddon the Despoiler](https://media.wizards.com/2022/images/daily/7YwyDbwDrr.jpg)
+![Surge foil Abaddon the Despoiler](https://i.ormos.uk/c0/25/c025f1b45863d96ab47b2894e1e46cd39997e1bd2be30097cf70d1ddd81d8d6b.jpg)
 
 Look for the *Warhammer 40,000* Commander decks at [your local game store](https://web.archive.org/web/20220916000000/https://locator.wizards.com/), [online through Amazon](https://gtly.to/PPb9Kv0es), and everywhere else you buy your *Magic: The Gathering* products.
 

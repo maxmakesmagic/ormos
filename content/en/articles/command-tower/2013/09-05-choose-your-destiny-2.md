@@ -241,7 +241,7 @@ render_recovery:
 ---
 Strength. Brutality. Monstrosity.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct263_gidenlujev.jpg) 
+![](https://i.ormos.uk/1e/e3/1ee35a3e05d40fcf46b273da38897266624c43230051bbe6e66adf10353067aa.jpg)
 
 Underworld Cerberus | Art by [Svetlin Velinov](https://web.archive.org/web/20130905000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22svetlin+velinov%22])
 

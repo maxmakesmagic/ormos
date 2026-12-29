@@ -72,12 +72,12 @@ First, we're going to do a week of *Vintage Masters* flashbacks December 13–20
 
 That's right, this one-week run of *Vintage Masters* lets you play with and collect the Power Nine featuring the original art and the classic *Magic* card frame! You can see all of them here:
 
-![](https://media.wizards.com/2017/images/daily/rl141bY9eO_power.png)
+![](https://i.ormos.uk/dc/31/dc312cdf8c4e575facd49ea5fd2b0325a5befa7b4afe25c0d9f8a6314b1f89f1.png)
 
   
  To be clear on how this works, there will be two *Vintage Masters* boosters: the original with the *Vintage Masters* art for [Time Walk](https://web.archive.org/web/20171205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk), and the new *Vintage Masters* (Alt.) with the [Lion's Eye Diamond](https://web.archive.org/web/20171205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond) art. The original [Time Walk](https://web.archive.org/web/20171205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) version (below left) is just how you remember it and will contain a chance to open the Power Nine with modern frames and newer art. The new alternate [Lion's Eye Diamond](https://web.archive.org/web/20171205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond) version (below right) gives you a chance to open Power Nine with the classic frame and original art. The Power Nine cards (both premium foil and non-foil versions) will appear at the same rate in both types of boosters, it's just a question of which version you can receive. Otherwise, the non–Power Nine cards use the same versions in both boosters.
 
-![](https://media.wizards.com/2017/images/daily/Sxebd59cgH.png)
+![](https://i.ormos.uk/f0/db/f0db7434603d9a39a6c3bdfe2bcd949ceadd3783b928e1b6796cd039b38ccccf.png)
 
 For the Intermediate Draft League, you can use three of either type of booster (plus 4 event tickets) to enter, though you must use three of the same type of booster. Regardless of which type you enter with, any Power Nine cards opened in the drafts come from the new alternate Lion's Eye Diamond version featuring the classic frame and original art. Any boosters earned as prizes will also be the new *Vintage Masters* (Alt.) boosters. Here are the full event details:
 

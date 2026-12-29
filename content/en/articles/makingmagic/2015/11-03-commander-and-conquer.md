@@ -94,7 +94,7 @@ Because the *Commander* decks are an annual product, we have to treat their desi
 
 For those unfamiliar with the *Commander* decks, let me quickly run through the basics of what the decks always offer. There are five 100-card singleton (meaning no repeating of any card other than basic land) decks. There is always a main commander that matches that year's color theme, is brand new, and is the featured card of the deck, appearing on the deck box usually through a window. The decks always have a second brand new alternate commander and a third legendary creature that traditionally has been a reprint. The decks have some number of brand new cards, including a new keyword and new cycles designed to be Commander-friendly, and a bunch of reprinted cards. Each deck has a mechanical theme tied to its main commander.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_Jc2OnOjn4f.jpg)
+![](https://i.ormos.uk/d6/69/d669960c9a985c7603da97e7a16864d5520fe95b6383d40619c237611cb17d86.jpg)
 
 [Aura of Silence](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aura+of+Silence) | Art by [D. Alexander Gregory](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22D.+Alexander+Gregory%22%5d)
 
@@ -204,7 +204,7 @@ Once they had their themes, Dan then had a second angle he wanted to take with e
 
 The trick was to find old elements that played into the mechanical themes they already had for the decks. Let me use Daxos as an example, since he's my preview card. The team liked having a primary theme of enchantments matter. Obviously Theros is the world to revisit if you want to care about enchantments—and Kelly realized that Daxos, as a returned, would now be white-black rather than white-blue and thus fit the deck. For those unfamiliar, Daxos was a character in the *Theros* story who got very close to Elspeth, but unfortunately died and got sent to the underworld. Daxos the Returned is a chance for us to check back in both on the character of Daxos and the world of Theros.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_EeHsRzUkg0.jpg)
+![](https://i.ormos.uk/b0/a0/b0a0d80bfa7e1033ed9af8a41a6b87d978ba01a9286e5cf2ed22101e6281e578.jpg)
 
 Daxos the Returned | Art by [Adam Paquette](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 

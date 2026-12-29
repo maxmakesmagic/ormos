@@ -60,10 +60,10 @@ Musashi and Genesis include an impressive suite of players familiar with competi
 
 The format for this Team Series Finals is two 3v3 *Ixalan* Team Sealed matches. The Thursday before the tournament, Musashi and Genesis sat down with two *Ixalan* Team Sealed pools apiece and built the six decks they used today to determine the first Team Series Champion. While all six players could help build the decks, the two card pools had to remain separate.
 
-![](http://media.wizards.com/2017/events/2017WC/teammusashi.jpg)  
+![](https://i.ormos.uk/1c/f7/1cf7766ea0f927f5d937d5a0d30ef20b60583f987caedee408693e472f6a8091.jpg)\
 *Left to Right, Top to Bottom: Teruya Kakumae, Yuuya Watanabe, Kentaro Yamamoto, Yuuki Ichikawa, Ken Yukuhiro, and Shota Yasooka*
 
-![](http://media.wizards.com/2017/events/2017WC/teamgenesis.jpg)  
+![](https://i.ormos.uk/96/da/96daa235a385a528e24044af39e8201a46d400d13c95af89def4d2cdc0620b06.jpg)\
 *Left to Right, Top to Bottom: Seth Manfield, Brad Nelson, Martin Dang, Thomas Hendriks, Lukas Blohon, Martin Müller*
 
 "What's your strategy?" Nelson asked as Genesis walked into the rooms set aside for the team Sealed build on Thursday morning.
@@ -76,7 +76,7 @@ As luck would have it, there wouldn't be any pack opening at all in this Sealed 
 
 Sealed pools in hand, the two teams stepped into separate rooms to build their decks.
 
-![](http://media.wizards.com/2017/events/2017WC/genesis_build.jpg)  
+![](https://i.ormos.uk/07/bb/07bb94c05cb70deca1e59cf7a742e78d219ce36176a38e8a42c45c45d51a2282.jpg)\
 *Genesis gets to work, breaking down the two Team Sealed pools given to them and what they can build for their two respective trios.*
 
 The teams had two full hours to build and register their six decks. It was double the usual amount of time teams are given to build Sealed pools at Grand Prix, but Genesis agreed that here the extra minutes meant time to account for everything they could think of.
@@ -101,7 +101,7 @@ At the end of the two hours, Nelson, Müller, and Dang had an aggressive red-whi
 
 Hendriks, Manfield, and Blohon built an aggressive red-white deck with quite a few Dinosaurs, a blue-green Merfolk deck, and a blue-black Pirates deck that tried to strike a balance between aggressive fliers and cheap creatures and more controlling cards like [Contract Killing](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contract+Killing) and [Overflowing Insight](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overflowing+Insight).
 
-![](http://media.wizards.com/2017/events/2017WC/musashi_build.jpg)  
+![](https://i.ormos.uk/ce/91/ce91b13c30edd16e35dcad013323398bb905ffcbc3f78439fd466c0b0abd3a74.jpg)\
 *Musashi gets to work, sorting their pools out by colors, then by tribes, to determine what to build.*
 
 In another room, Yamamoto, Ichikawa, and Yukuhiro laughed as they tossed one mediocre rare after another onto the table in front of them. They were facing the highest stakes yet seen in a *Magic* team event, but these three players were still enjoying the moment with their teammates, sharing the good and the bad that they opened with equal glee. Some of the rares weren't bad, but they could also be better. With the first Team Series Championship on the line, the rares could probably always be better.

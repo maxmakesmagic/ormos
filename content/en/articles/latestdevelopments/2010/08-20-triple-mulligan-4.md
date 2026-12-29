@@ -159,7 +159,7 @@ There is an opposite extreme as well, although it's a little harder to see. I'll
 
 This deck may look like a pile to you. In fact, it looked like a pile to me while I was building it. However, I entered the draft with some knowledge about how the format plays. Almost every deck is three or more colors, which means plenty of time setting up and deploying cards like [Azorius Chancery](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Chancery) and [Orzhov Signet](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Signet) to get the necessary mana to cast spells. Aggressive decks are rare because of how hard it is to come out quickly. This means that card-drawing cards like [Compulsive Research](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and [Consult the Necrosages](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consult+the+Necrosages) are very powerful because most games come down to wars of attrition. 
 
-![](http://media.wizards.com/images/magic/daily/ld/ld104_chancery.jpg)  
+![](https://i.ormos.uk/ee/be/eebebf582bf2207a59b4416ee8551099e87c645918307267cddc330f4d0a834a.jpg)
 
 Unfortunately, I didn't have any of those. What I had was a single [Train of Thought](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Train+of+Thought), two [Dimir Infiltrator](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Infiltrator)s to find it with, and an [Izzet Chronarch](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Chronarch) to use to get it back a for a second use. Those two uses of my one [Train of Thought](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Train+of+Thought) needed to be enough to power me into enough cards to actually put a game away ... with my single [Ratcatcher](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratcatcher). I had plenty of creature removal, so I guessed that I might have enough time to actually implement this crazy plan. 
 
@@ -173,7 +173,7 @@ I chose the most extreme examples I could think of for this section, and as you 
 
 Unhappy with this article? If you are, then you can...
 
-[![](http://media.wizards.com/images/magic/daily/ld/ld104_mulliganButton.jpg)](https://web.archive.org/web/20100820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/104amp;date=8/20amp;page=Mulligan)  
+[![](https://i.ormos.uk/1e/83/1e831d388baeed21a046e5a1fd32659d3e58c8df3f4442ed212108b7fdc42dd2.jpg)](https://web.archive.org/web/20100820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/104amp;date=8/20amp;page=Mulligan)
 
 Making Leylines
 
@@ -212,7 +212,7 @@ You might also point out that [Leyline of Vitality](https://web.archive.org/web/
 
 Still want to try again? You'll get less content, but you can still ...
 
-[![](http://media.wizards.com/images/magic/daily/ld/ld104_mulliganButton.jpg)](https://web.archive.org/web/20100820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/104amp;date=8/20amp;page=Mulligan2)  
+[![](https://i.ormos.uk/1e/83/1e831d388baeed21a046e5a1fd32659d3e58c8df3f4442ed212108b7fdc42dd2.jpg)](https://web.archive.org/web/20100820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/104amp;date=8/20amp;page=Mulligan2)
 
 How We Mulligan
 
@@ -224,7 +224,7 @@ As Mark said on Monday, during design we are more interested in finding out whet
 
 You're getting pretty low on paragraphs now, but I guess you still can ...
 
-[![](http://media.wizards.com/images/magic/daily/ld/ld104_mulliganButton.jpg)](https://web.archive.org/web/20100820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/104amp;date=8/20amp;page=Mulligan3)  
+[![](https://i.ormos.uk/1e/83/1e831d388baeed21a046e5a1fd32659d3e58c8df3f4442ed212108b7fdc42dd2.jpg)](https://web.archive.org/web/20100820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/104amp;date=8/20amp;page=Mulligan3)
 
 Last Week's Polls
 

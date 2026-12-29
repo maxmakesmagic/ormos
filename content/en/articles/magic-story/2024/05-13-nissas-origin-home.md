@@ -104,7 +104,7 @@ Next in *The Eldrazi Awaken* arc: "[The Battle of Fort Keff](/en/articles/magic-
 
 *It would end her.*
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_XIVN8ZLTQ2.png)
+![](https://i.ormos.uk/96/f1/96f1a4baa6593639b41b033410a6243ce404dd32d0ecef8bb1c968450e630149.png)
 
 Art by [Chase Stone](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -160,7 +160,7 @@ When her feet wanted to turn around, she reminded herself of why she was leaving
 
 Nissa didn't stop or even slow until she saw the first hint of deep, blue light through the trees. She had kept such a pace that she would be ahead of any Joraga trackers by at least half a day, and that's only if they could find her trail. But they wouldn't. She had been using her nature magic to cover it, putting every last blade of grass back in its place. She glanced over her shoulder to reassure herself. Her spell had worked flawlessly; there was no sign that she had travelled here. Not even the most skilled tracker would be able to find her.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_QXO5X9RSX6.jpg)
+![](https://i.ormos.uk/66/9d/669d077bc02f005a2d7c849b3feec5353fd20a598eb83029e912afe707d82862.jpg)
 
 Art by [Wesley Burt](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -202,7 +202,7 @@ She understood then. The glowing stream of light and life was the land's soul. A
 
 It eased her into a vision, guiding her gently into its thoughts, its memories, and its hopes.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_UGYRLY7JK1.jpg)
+![](https://i.ormos.uk/4e/85/4e85de3ba725fc44da10327bfebd1727340336ba55591c770e322e6a0f8d55cb.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -268,7 +268,7 @@ Nissa's heart soared at seeing it again. "Hello, Zendikar," she said.
 
 The stream trilled with excitement and shot up, whirling around her and Mazik like a funnel cloud. It blew their hair into the air and filled them with a feeling of enchantment. Before their hair even had a chance to settle, the light was tugging on their wrists, asking for them to follow.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_TS2JJNWHQ5.jpg)
+![](https://i.ormos.uk/50/6a/506a9b57e27b81751985d1c90cf6377b3dccd6cab669420e19ea8816b771b68c.jpg)
 
 Art by [Howard Lyon](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 
@@ -312,7 +312,7 @@ It twittered and shimmered and tugged her along as though it was completely unaw
 
 As they picked their way deeper into the marshland, Nissa formed a connection with it. She saw the beauty in the moss-laden trees, felt the magic in the mists that rose up from the brackish waters, and swayed to the song of the swarms of lion flies that circled them. She never would have believed a bog had so much to offer.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_3NLMJBCKOT.jpg)
+![](https://i.ormos.uk/ac/23/ac23334a40302d242a8ce4c790199ad9a754747b1ec2cda2dcd4843332997f8d.jpg)
 
 Art by Tianhua X
 
@@ -362,7 +362,7 @@ With a spiting hiss, two of the nearest vampires sprang up toward him, securing 
 
 "Get away from him!"
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_NATLHKV6MV.jpg)
+![](https://i.ormos.uk/16/b4/16b4f2473bc5debab3b0a491799ccbc88761dd2696e592c7755a939fa3ae360a.jpg)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -400,7 +400,7 @@ They broke free of the swamp just before dawn. Nissa missed it more than she tho
 
 Mazik encouraged Nissa to practice using her new powers. She agreed; it felt like the right thing to do. To hone her skills, she called together the detritus that littered the ground and lifted it to form a hovering canopy that shaded them, sending crevice miners and trench giants alike scattering away. She moved enormous boulders that blocked their path, and she made stairways and bridges out of the land so they could cross the deep canyons.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_OLOA6USPAS.jpg)
+![](https://i.ormos.uk/e0/28/e0289ece257e8f57c064fd484aaa606a7b215e619bae036c84a8f23d4c98aef8.jpg)
 
 Art by [David Gaillet](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David%20Gaillet%22%5d)
 
@@ -430,7 +430,7 @@ Nissa knelt, feeling around for her connection, for the glowing soul, but there 
 
 Nissa realized it in the same moment Mazik said it. "The Roil! It's happening!" He ran for the cover of a rocky outcropping that was protected by a large tree and Nissa followed.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_ZL2EGG9EKC.jpg)
+![](https://i.ormos.uk/43/fd/43fd42d963e9a2819612200e7b2ce1a2b109bf98d51a4125fe3bd9442273806a.jpg)
 
 Art by [Sam Burley](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -450,7 +450,7 @@ And then all at once it came to her, an overwhelming flood. It was cold and oppr
 
 She could see it then; the Roil wasn't an alien force; the Roil was Zendikar's reaction to the dark knot. It was the land rearing like a spooked horse. So horrified was it of the darkness that it had lost itself to fear.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_3XWXBVDL66.jpg)
+![](https://i.ormos.uk/76/89/768972a28c5654f429413444e8a4d05096c538c3850efc8d495d670241c1c59d.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -610,7 +610,7 @@ There was a flutter of relief that accompanied the realization; she was not in t
 
 Nissa woke to a circle of scowling faces and realized that she had been screaming, again. The faces were elf-like, but the beings had horns growing out of their heads and hooves instead of feet. Their swords and spears were leveled at her.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_TNQRW37EJ1.jpg)
+![](https://i.ormos.uk/75/c6/75c643fa895add31ac60e375aee6cb2208e28f0806ceb090fd013aaf673e4d4f.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -684,7 +684,7 @@ Galed didn't hear a word; he was lost in the heat of bloodletting, dispatching o
 
 "Galed! Stop!" Nissa ran for Galed as he cornered yet another one.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_3LN6379VOS.jpg)
+![](https://i.ormos.uk/db/b1/dbb1275e5e87ee9b1d068c8202b801f44e7a9ef3ba3d1524aa57013267dada59.jpg)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -710,7 +710,7 @@ Nissa followed his eyes and realized that her blade was poking his garment right
 
 "Get away from him!" Dwynen's voice cut through the woods. She stormed up to Nissa. "What are you doing?"
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_ONH007VSSR.jpg)
+![](https://i.ormos.uk/6a/bc/6abc81a85429edb19680b71042374b0cfb7acd6dc995c268dbcd2ad7d5582d50.jpg)
 
 Art by [Johannes Voss](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -754,7 +754,7 @@ Nissa didn't look back. She just kept running—she kept running and thinking of
 
 Nissa's steps slowed, but for just a heartbeat. She forced herself to press on; she was only barely avoiding the wall of shadow.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_Q5N10U0PM8.jpg)
+![](https://i.ormos.uk/17/68/1768350898b657f776d194b96ad71453a68daf4cbc392de0662097c4009ea306.jpg)
 
 Art by [Sam Burley](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -780,7 +780,7 @@ This was her path. It was the very thing that she had been searching for all her
 
 As she tumbled into the vast space, she saw her path unravel through the eternities. It would lead her many places, but for now it would lead her home.
 
-![](http://media.wizards.com/2015/images/daily/c4rdar7_S91CI4OVF5.jpg)
+![](https://i.ormos.uk/3b/c7/3bc7946518bd26c6e0625ca2c22a40278b09eee1e2dd5add4a8371ebadbffc3c.jpg)
 
 Art by [Wesley Burt](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 

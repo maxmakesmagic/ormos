@@ -81,7 +81,7 @@ render_recovery:
 ---
 Hello, friends! Welcome to the last portion of the How to Build Standard series. If you've been paying attention and following along, you'll know that it's time to talk about white! If you are not caught up to date with the other articles, go back and do so! White pairs nicely with any of the other colors; [blue](/en/articles/how-to-build/2016/11-28-how-to-build-with-blue), [black](/en/articles/how-to-build/2016/12-06-how-to-build-with-black), [red](/en/articles/how-to-build/2016/11-29-how-to-build-with-red), or [green](/en/articles/feature/2016/11-29-how-to-build-with-green). That being said, let's get to the good stuff.
 
-![](http://media.wizards.com/2016/images/daily/HB20161206_White.png)
+![](https://i.ormos.uk/0c/bc/0cbcf51a4c222a874145eac41f0a0bbf128eb64222841eb5914ad7ceebc58a9f.png)
 
 In *Magic*, the color white is often tied under the banner of harmony, purity, peace, and law. With regard to *Kaladesh*, white doesn't just embody these qualities—it exemplifies them. Many of white's best cards work when they can find harmony with other cards. Take, for example, [Toolcraft Exemplar](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar). A seemingly innocuous one-drop, the Exemplar becomes much more powerful when you have an artifact to synergize with it. That example leads us with a few expectations when playing with white in your decks.
 
@@ -135,7 +135,7 @@ I know this isn't *solely* a white card, but it has white in it! Unlike its frie
 
 **White-Blue Flash**
 
-![](http://media.wizards.com/2016/images/daily/HB20161206_Flash.png)
+![](https://i.ormos.uk/ae/1e/ae1ec1a49476a10d37ef3a080a6602a8e70cb75446bfe86e053f8b39d67d25d0.png)
 
 Joey Manner used a White-Blue Flash deck to help him make Top 8 at [Pro Tour *Kaladesh*](/en/articles/event-coverage/undated/pro-tour-kaladesh). Using almost exclusively white creatures that are aggressive and provide value upon entering the battlefield, this deck can quickly out-tempo and beat down. White-Blue Flash is probably the current boogeyman of the format, serving as a great litmus test for whether your deck is viable in Standard play.
 
@@ -213,7 +213,7 @@ Joey Manner used a White-Blue Flash deck to help him make Top 8 at [Pro Tour *Ka
 
 **Red-White Vehicles**
 
-![](http://media.wizards.com/2016/images/daily/HB20161206_Vehicles.png)
+![](https://i.ormos.uk/ac/da/acda1a6fbcdffddf676d144acad10cdfb3aaca4b19940515e9fcc1f3342a054e.png)
 
 Another powerful strategy is Red-White Vehicles. Looking to quickly flood the board with low-cost creatures and powerful Vehicles, this deck can kill in the blink of an eye. Turn-one [Toolcraft Exemplar](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar)s can hit for 3 on your second turn or can help crew one of the many artifacts such as [Smuggler's Copter](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) and [Fleetwheel Cruiser](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetwheel+Cruiser). Here's an example from Ben Hull's Top 8 performance at Pro Tour *Kaladesh*.
 

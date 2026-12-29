@@ -69,9 +69,9 @@ Also going on over the holidays, [*Vintage Cube*](/en/articles/magiconline/2015/
 
 That's for our entrenched fans. For those of you just starting out, we have another treat for you: the entire Level One course by Reid Duke in e-book form! Click below to download.
 
-[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-Kindle-Button.png)](https://media.ormos.uk/d4/6a/d46a42e2dec9331e016393318d8726e1e59579db0be54b4c2dbb004d4c9d14d8.mobi)
+[![](https://i.ormos.uk/38/80/38808fb00693394e3cbabda54fa9038a9a8ee6c672f9ec85961ef409608e7286.png)](https://media.ormos.uk/d4/6a/d46a42e2dec9331e016393318d8726e1e59579db0be54b4c2dbb004d4c9d14d8.mobi)
 
-[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-iPad-Button.png)](https://media.ormos.uk/c1/ae/c1ae490c52ee74e069a0070061032b3e138449bbe9b38bf934c3b753fc122e8b.epub)
+[![](https://i.ormos.uk/a5/66/a56611e13cc5a4c159eb932e97e2527057f613fa9b26af2fa7be404e747e2a74.png)](https://media.ormos.uk/c1/ae/c1ae490c52ee74e069a0070061032b3e138449bbe9b38bf934c3b753fc122e8b.epub)
 
 Additionally, there might be a few surprises, both on DailyMTG and around the internet. Tomorrow marks the start of the [World *Magic* Cup](https://web.archive.org/web/20151210000000/http://magic.wizards.com/en/content/2015-world-magic-cup-event-information), and with that will come some hints and surprises about what we've got in store for 2016, including, yes, some *Oath of the Gatewatch* information.
 
@@ -79,7 +79,7 @@ In fact, we might sneak a tidbit or two onto this very site along the way. We'll
 
 Today, fortunately for you, I'm in quite the giving spirit, so I thought we'd give you a taste of what's to come. When you visit your local store for the *Oath of the Gatewatch* Prerelease the weekend of January 16, you're going to get a Prerelease pack that contains, well, these:
 
-![](http://media.wizards.com/2015/images/daily/ARC20151210_screen.jpg)
+![](https://i.ormos.uk/23/b3/23b3f54b4fc894141014487599cdee29926a1c7b26871488a6814c14b1e39445.jpg)
 
 What will be inside those packs? Well, that you'll have to wait and see. 'Tis the season of surprises, after all.
 

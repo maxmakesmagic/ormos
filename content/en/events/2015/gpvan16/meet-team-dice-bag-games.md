@@ -62,7 +62,7 @@ Ben has been playing Magic for years and while his regular players come and go, 
 
 Ben was really excited when one of his store regulars qualified for *Pro Tour Oath of the Gatewatch*. It’s his first Pro Tour. He was streaming the PTQ on twitch.tv and happened to win the whole thing. “Our buddy James “The Cage” Stevenson drafted a [Shadows of the Past](https://web.archive.org/web/20160131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadows+of+the+Past) deck. I had never even seen that card played before in *Magic Origins* Limited,” he says. Many of the store regulars tuned in to the stream to offer their support.
 
-![](http://media.wizards.com/2016/events/gpvan16/DiceBagGames-GPVan.jpg)  
+![](https://i.ormos.uk/80/f4/80f4c4d98f7facab226ca2a9712e304d45644ac8f6ed0bd549a2038f0b33e7ff.jpg)\
 *From left to right: James “The Cage” Stevenson, Derek Simmons, Jason Dhaliwal, Taran Fairwell, Ben Winterbottom*
 
 By the middle of Day 2, two players from Dice Bag Games remained in the main event. Derek, after finishing Day 1 with a 7-2 record, didn’t do so well in the first draft. “There were so many pros in my pod. I took a game off 'Efro' but lost the match, and I lost the match against Costa. His deck matched up really well against mine,” he said. This is Derek’s first Grand Prix, and he is looking forward to attending more in the future if they aren’t too far away. “I’ll go to one if it’s limited. I think I do better in that format.”

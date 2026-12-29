@@ -70,7 +70,7 @@ Both players had drafted white cards, Verhulst pairing them with blue, Lévy wor
 
 The early game saw some trades (Lévy's [Nyxborn Wolf](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Wolf) versus Verhulst's [Crackling Triton](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Triton)) and some more drops to clog up the board ([Traveling Philosopher](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveling+Philosopher) with [Nyxborn Shieldmate](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Shieldmate) for Verhulst, [Nylea's Disciple](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple) for Lévy), but the action really got going only once the players took to the air. Lévy was first with [Setessan Griffin](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessan+Griffin) and [Loyal Pegasus](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Pegasus), gaining an early lead in the damage race by repeatedly pumping his Griffin. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/fm10_levy.jpg)
+![](https://i.ormos.uk/f2/04/f204d5eaa65d9e1eb0fb1ec5de078c23e458e831ea6af23c615ef7359e06a175.jpg)
 
 *No 22 Ranked Player Raphaël Lévy* 
 
@@ -86,7 +86,7 @@ With the help of [Battlewise Valor](https://web.archive.org/web/20140820000000/h
 
 Then Verhulst cast [Hundred-Handed One](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Handed+One) and [Chorus of the Tides](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+the+Tides), while Lévy played ... well, Lévy played more lands. He now had seven lands on the battlefield and had cast a grand total of three spells so far. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/fm10_verhulst.jpg)
+![](https://i.ormos.uk/80/30/80303e17e4685292db28945e688d4026c9669532ca7f22452bf4fc72dcb110b4.jpg)
 
 *Johan Verhulst* 
 

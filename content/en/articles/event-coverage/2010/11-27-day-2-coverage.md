@@ -407,7 +407,7 @@ A pair of [Plague Stinger](https://web.archive.org/web/20101127000000/https://ga
 
 As the focus shifted to the building area, Nakamura began to confront his big problem - whichever combination of the cards in his pool he chose to play, none of them seemed to solve the weaknesses that were apparent. Toying with a couple of different options - to include the [Ezuri’s Brigade](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%E2%80%99s+Brigade), [Molder Beast](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast) and [Tainted Strike](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Strike), or to throw his weight behind more Infect and play his [Carrion Call](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Call) and the third [Sylvok Replica](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Replica) - Shuuhei settled on his list. The Brigade stayed, the [Molder Beast](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast) left, and [Withstand Death](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withstand+Death), [Carrion Call](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Call) and [Wing Puncture](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Puncture) were all left on the side.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/shuhei_build.jpg)
+![](https://i.ormos.uk/c4/92/c4928f0b722c9399a43af9fa426a175eed2acea9beed7e291a30a04a1c089de1.jpg)
 
 Was he happy?
 
@@ -452,7 +452,7 @@ Faced with that apparent flood of early 2/1 creatures Nakamura turned to his sid
 
 Beginning his fightback Nakamura had a [Necropede](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropede) followed by a [Cystbearer](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cystbearer), while Reale played out some [Oxidda Daredevil](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Daredevil)s and a [Perilous Myr](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr). - neither of which seemed to want to block a [Necropede](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropede). Nakamura followed up with an [Ezuri’s Brigade](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%E2%80%99s+Brigade) while Reale seemed to have his usual endless supply of 2/1 creatures and played a [Dross Hopper](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Hopper) and a second [Oxidda Daredevil](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Daredevil).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm_rd10_nakamura.jpg)
+![](https://i.ormos.uk/3a/e5/3ae5096fc7b8435d44a1a649b1f820da049eed9e688d435e7cd5f969f4bbb62b.jpg)
 
 Nakamura struck, and despite the threat of a [Tainted Strike](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Strike) on [Ezuri’s Brigade](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%E2%80%99s+Brigade) Giuseppe Reale decided he had no choice but to let it through and take the risk. As it turned out Nakamura didn’t have [Tainted Strike](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Strike), and the Brigade dealt four ordinary damage, dropping Reale to 16.
 
@@ -532,7 +532,7 @@ The runner-up from German Nationals, Tobias Gräfensteiner, had a different stor
 
 Robert Jurkovic is on the Slovakian national team and has made similar plans: “I did research and testing on Magic Online, but so far nothing’s set in stone. I’ll be in Japan next week, and that’s when most of the testing is going to take place.” He himself only needs a Standard and an Extended deck. “No Legacy for me,” Jurkovic said with a sigh of relief.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/blog_preparing_dan%20gardner.jpg)
+![](https://i.ormos.uk/39/32/3932c8f908b655d24e673b7418954a0d039ce32960a35cadf05c3e2fdeffa1c6.jpg)
 
 England’s national team member Daniel Gardner is also still doing well in this Grand Prix, thanks to his extensive draft preparation. “I haven’t done all that much Constructed games. I spent more time just talking to people or watching others play. I always feel like when I’m playing myself I miss quite a lot,” he said. “Sometimes, playing isn’t the best option to learn about a format.”
 
@@ -601,7 +601,7 @@ Kazuya Mitamura 1 - 2 Martin Juza
 
     *by David Sutcliffe*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/photoblog---1.jpg)
+![](https://i.ormos.uk/84/f5/84f5b232bf2259ff4286722c01f9bcf1c9d0b8a01d75a9fb9114c0c67e08416d.jpg)
 
 *Players were greeted at the GP by this Mirran artifact, explaining the battle for Mirrodin*
 
@@ -629,7 +629,7 @@ Kazuya Mitamura 1 - 2 Martin Juza
 
 *Any table could be used to host a throwdown game*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/photoblog---8.jpg)
+![](https://i.ormos.uk/db/9f/db9f592f7c4f474263ef876cf0d024cf39ac2d56adadd01623c1432994e68018.jpg)
 
 *Or you could play against one of the gunslinging Pros*
 
@@ -686,7 +686,7 @@ P9: [Auriok Sunchaser](https://web.archive.org/web/20101127000000/https://gather
 
 We’ve seen him draft, and now it was time for some action. Mario Pascoli and his blue-white metalcraft deck were paired against Victor Rubio from Spain, who had drafted a green and black infect deck of questionable quality.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm_rd13_mario%20pascoli.jpg)
+![](https://i.ormos.uk/b8/62/b862a228c8af406dc96f7c07b91405f056114e9bd2cbb0fe766a4735ffd7d485.jpg)
 
 *Mario Pascoli*
 

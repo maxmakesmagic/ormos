@@ -99,7 +99,7 @@ Set down your blue magic, throw aside your law-abiding mentality, and hop on you
 
   
   
-![](http://media.wizards.com/images/magic/daily/rc/rc237_pitfight.jpg)
+![](https://i.ormos.uk/9d/47/9d4778eee0e8b4e44b9b54ad4177f424b301d29c1716daf4bba536a97b7ec297.jpg)
 
 [Pit Fight](https://web.archive.org/web/20130305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Fight) | Art by [Matt Stewart](https://web.archive.org/web/20130305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Matt%20Stewart%22%5D)
 
@@ -172,7 +172,7 @@ Before, the key to the Beastmaster was casting a ton of pump spells on her, atta
 
 *Gatecrash* changes everything! Now the plan is to attack, then cast a bunch of pump spells on her! 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc237_wildbeastmaster.jpg)
+![](https://i.ormos.uk/e2/8a/e28a354b4b7cd85e85011f2d4a3e0eb2361c3925626c8503ac840594730d791c.jpg)
 
 [Wild Beastmaster](https://web.archive.org/web/20130305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Beastmaster) | Art by [Kev Walker](https://web.archive.org/web/20130305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Kev%20Walker%22%5D)
 
@@ -921,7 +921,7 @@ Gavin
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
 ![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  

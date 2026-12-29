@@ -69,7 +69,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive *Magic Online* column. Standard has been in a state of constant change since the release of *Fate Reforged*. With each passing week, there seems to be a new format favorite. As the dust settles, it seems there are more competitive strategies popping up at a faster rate than archetypes are dying. In fact, this is shaping up to be one of the most, if not *the* most, diverse Standard environments in history. Today, we'll be taking a look at the most successful Standard strategies from the last week on *Magic Online*.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ValorousStance.jpg)
+![](https://i.ormos.uk/c6/a1/c6a1c0422fbfae011ab803484c31ffe51b3aa10513f96e410bc192c22a5ee265.jpg)
 
 [Valorous Stance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) | Art by [Willian Murai](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian%20Murai%22%5d)­
 

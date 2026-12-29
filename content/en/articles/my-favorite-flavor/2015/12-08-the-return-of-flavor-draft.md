@@ -94,7 +94,7 @@ Which brood lineage does this particular Wurm like to hunt? You'll have to pick 
 
 The storage counters on this should be able to be used to cast Ugin as well. After all, it's his crucible.
 
-![](http://media.wizards.com/2015/images/daily/MFF20151208_scions.png)
+![](https://i.ormos.uk/74/d1/74d127330b41c3a47287fd53e30390050e869c493c366aad9fce54056e216df9.png)
 
 Scions might be fairly mindless, but they're not going to consent to being sacrificed for, say, a copy of [Gideon, Ally of Zendikar](https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar). In Flavor Draft, you can only sacrifice these to cast an Eldrazi or Eldrazi-related spell.
 

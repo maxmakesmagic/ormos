@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/musashi.jpg)
+![](https://i.ormos.uk/8c/18/8c18153518915c4653c5163ebfe4ae47f819aa0696b08ea1001a4fba9cbe8233.jpg)
 
 Japan has brought another hyper-powered team into the 2016–17 Pro Tour Team Series, with Pro Tour Hall of Famers working alongside a stacked line-up of Japan's most prominent pros from the last few seasons.
 

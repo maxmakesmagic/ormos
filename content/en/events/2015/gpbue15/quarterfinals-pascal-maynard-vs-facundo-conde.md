@@ -56,7 +56,7 @@ Pascal Maynard has been on quite the tear recently. Earlier this year, Maynard m
 
 His opponent, Facundo Conde, doesn’t have much in the way of finishes yet, but, with a Top 8 at last year’s WMCQ for Argentina and another Top 8 here this weekend, it’s clear that Conde has a bright future ahead of him.
 
-![](http://media.wizards.com/2015/events/gpbue15/qf_fonde.jpg)
+![](https://i.ormos.uk/5b/37/5b3767fce7238a5e03963869ffc9fef39ee215bdcbc0da33033a4d8b88ac9707.jpg)
 
 Maynard and Conde traded removal spells with creatures and picked apart each other’s hands with [Thoughtseize](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). The trading continued, but Maynard was able to draw extra cards with Abzan charm and find threats on the top of his library while Conde drew a string of lands.
 
@@ -68,7 +68,7 @@ The second game played out similarly to the first in the early turns. Conde was 
 
 Maynard still had plenty of gas in his tank, though. [Siege Rhino](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and [Courser of Kruphix](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) came down and the game looked to be very tight.
 
-![](http://media.wizards.com/2015/events/gpbue15/qf_maynard.jpg)
+![](https://i.ormos.uk/9d/5a/9d5ab296547ebf662090d3b626fddaca81a7537ccc731d188aea841c1932d6a3.jpg)
 
 Maynard was confident. Conde had another [Siege Rhino](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), but [Dromoka's Command](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) and [Abzan Charm](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) represented enough damage to seal the deal. After pondering the possibilities, Maynard went for the kill and Conde extended his hand in defeat.
 

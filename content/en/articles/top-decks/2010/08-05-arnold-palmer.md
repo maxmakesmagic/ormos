@@ -306,7 +306,7 @@ This, dear readers, is the Arnold Palmer!
 
 **1 Part Legacy:** 
 
-![](http://media.wizards.com/images/magic/daily/td/td102_chart1.jpg) 
+![](https://i.ormos.uk/7f/26/7f26ec237849f343b6bdace0c41eff620dd0aef6ee6bc0ff3d6d1019f7fce988.jpg)
 
   
 
@@ -314,7 +314,7 @@ This Top 8 is clearly as insane as Caleb Durward's Madness deck.
 
 How great is seeing Tom Martell ("Hi, Mrs. Martell!") deep in the elimination rounds of a Sunday stage? Is there any more fitting champion of almost any tournament than Tomoharu Saito? Saito's continued enthusiasm for **Magic** is simply humbling. Has there ever been a player so consistently near the top for so long as Saito who—more often than not—was *also* the best deck designer in the world? (Okay, okay, Gabriel Nassif.) Saito is a layup on the Hall of Fame ballots this year—both of them, actually.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/td/td102_players.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tom Martell, Tomoharu Saito</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/96/3e/963e6791dc34e2ff15708998944409ff3b03f0e0759a617be6d27f1cd478ed21.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tom Martell, Tomoharu Saito</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -386,7 +386,7 @@ Top Decks investigates ... deck lists.
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td102_fish.jpg) 
+![](https://i.ormos.uk/d2/b6/d2b6b101a3a7b4b717c1f76142e743ba53e10bc49b8db9e44aeb853fda5ddf5c.jpg)
 
   
 
@@ -479,7 +479,7 @@ Instead of aggro-control we have almost a true control deck, all counterspells a
 
 One of the unique elements of Ford's deck is how he used Life from the Loam. Typically we see Loam decks with cards like Tranquil Thicket. Instead, he focused on blue card-drawing and used Life from the Loam to recycle dead Mishra's Factories and overload the opponent with Wastelands.
 
-![](http://media.wizards.com/images/magic/daily/td/td102_cunningWish.jpg) 
+![](https://i.ormos.uk/70/6e/706e93cd1b02f32ff9555aa24208fc72fda547b2370938276d700451ae90a31b.jpg)
 
   
 
@@ -573,7 +573,7 @@ Those physical copies of Jace, the Mind Sculptor have done nothing but crush tou
 
 What about the rest of his deck?
 
-![](http://media.wizards.com/images/magic/daily/td/td102_top.jpg) 
+![](https://i.ormos.uk/36/de/36de7e01d1299983e2eeb7495d7786eae7006b5d09a757d09f1c290cde715303.jpg)
 
   
 
@@ -585,7 +585,7 @@ His creatures included combo-breaker Vendilion Clique and optimal threat Tarmogo
 
 Tom's deck is unique in its many colors. He went four-color with red for Firespout and white for Swords to Plowshares. Tons of flexibility and—*chuckle, chuckle—*basic Mountain and Plains both! "Wasteland is too good."
 
-![](http://media.wizards.com/images/magic/daily/td/td102_tooGood.jpg) 
+![](https://i.ormos.uk/9e/00/9e00a85e19f84da7b3bc01c7e552be476e3891cebc4c6aa107bf7731eef898a1.jpg)
 
   
 
@@ -666,7 +666,7 @@ This time the availability of Tarmogoyf and Knight of the Reliquary make green t
 > *   Maze of Ith: Basically like tutoring for Condemn (but largely better).
 > *   Wasteland: Not singletons, but welcome redundancy in some match-ups.
 
-![](http://media.wizards.com/images/magic/daily/td/td102_5Cards1.jpg) 
+![](https://i.ormos.uk/4e/77/4e77c6faf3c14e408dd39277e2ff648010fc5716c3d26290f7c9bd5614bd219a.jpg)
 
   
 
@@ -760,13 +760,13 @@ In the video, Gosselin explained that depending on the match-up, you might get d
 > 4.  Emrakul, the Aeons Torn
 > 5.  Solitary Confinement
 
-![](http://media.wizards.com/images/magic/daily/td/td102_brainShelldock.jpg) 
+![](https://i.ormos.uk/0b/a8/0ba813b0c6b7f2958b9dfead01d865f77ba292f30c600beb50f17f46ef0a0d94.jpg)
 
   
 
 You cast the Brainstorm to get the Shelldock Isle and put the Emrakul under it. Then cast the Cloud of Faeries to untap the Shelldock Isle ... as you only have one card in your library at this point, you are well within the parameters of Shelldock Isle, so go ahead and cast that free Emrakul!
 
-![](http://media.wizards.com/images/magic/daily/td/td102_emrakulAttacking.jpg) 
+![](https://i.ormos.uk/72/10/7210acd1f0e2af5a1b7019c073c240cbed8c911f8255d1cfa3c38e6871c32d0f.jpg)
 
   
 
@@ -847,7 +847,7 @@ Age's deck also has several ways to get a free Emrakul, the Aeons Torn onto the 
 
 Sneaking Emrakul onto the battlefield is simply filthy ... and not at all slow. You can easily Lotus Petal an active Seething Song onto the battlefield on turn two, probably with Daze / Force of Will backup.
 
-![](http://media.wizards.com/images/magic/daily/td/td102_emrakul.jpg) 
+![](https://i.ormos.uk/73/b5/73b5a82eefe4db32a7d908fc48556ec3d3ebbbdf0ab2f7815e6bfb3320c85420.jpg)
 
   
 
@@ -930,7 +930,7 @@ The disappearance of Mystical Tutor did not deter Cook from playing one of Legac
 
 How does this deck work?
 
-![](http://media.wizards.com/images/magic/daily/td/td102_adArt.jpg) 
+![](https://i.ormos.uk/f7/a1/f7a127d84ab1fc9f290b7a775213c1a9114965f0a46866371a3b791b3c973c56.jpg)
 
   
 
@@ -1014,7 +1014,7 @@ Durward clearly had the most exciting deck in the Top 8. Stone Kold Blue-Green M
 
 Just imagine re-buying multiple Vengevines with free Basking Rootwallas!
 
-![](http://media.wizards.com/images/magic/daily/td/td102_free2.jpg) 
+![](https://i.ormos.uk/b5/b5/b5b52b88493f8ac48c3afabece109b2f1ef155b6ba22eef5d502627f358792cc.jpg)
 
   
 
@@ -1026,7 +1026,7 @@ One of the cards that you will see in a variety of decks, but is probably best h
 
 Despite being the most exiting of the eight, *fo sho,* I would still point out some possible areas of improvement:
 
-![](http://media.wizards.com/images/magic/daily/td/td102_fauna.jpg) 
+![](https://i.ormos.uk/77/74/7774f95a597ea356efc632eed21eadfa2d68ed45dadff8d608cc43c231e6379e.jpg)
 
   
 
@@ -1039,7 +1039,7 @@ Looking into Legacy is pretty fun, huh?
 
 It's almost a let-down to check in on "mere" Standard; but because of the ongoing importance of National Championships, let's get a bead on the format of record.
 
-![](http://media.wizards.com/images/magic/daily/td/td102_chart2.jpg) 
+![](https://i.ormos.uk/e9/c5/e9c5bbc0139be6e348a63b18bb89035c11106222ef6142519b90089b6114cd5e.jpg)
 
   
 
@@ -1112,7 +1112,7 @@ The most exciting aspect of this deck is main-deck Anathemancer.
 
 Can you imagine flipping that mere 2/2 over with Bloodbraid Elf on the assault, turn four? Ka-pow!
 
-![](http://media.wizards.com/images/magic/daily/td/td102_cascade.jpg) 
+![](https://i.ormos.uk/12/f6/12f64fe9ced04523906a4a29492b40512f023fd9a57209d3dabce24d82d43f99.jpg)
 
   
 

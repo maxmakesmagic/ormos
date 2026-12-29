@@ -56,7 +56,7 @@ render_recovery: []
 
 The Super Series was an amazing experience. There was lots of great food, plenty of drafts and Commander games, board games, bowling, and laughs. If you ask most players about their experience at the Super Sunday Series, you will hear nothing but great things.
 
-![](http://media.wizards.com/2016/events/gpmex16/Van-GPVan.jpg)  
+![](https://i.ormos.uk/12/b6/12b61b2981968106d7c1599d3cfc3dedd2810fbeadd6d2d46b3c8d06a501c80d.jpg)\
 *Van Nguyen in his natural habitat*
 
 However, things are not always great. Van experienced something extremely traumatic the day after the Super Sunday Series. Sometimes traumatic experiences are just that: traumatic. For Van, his strength, determination, and friends helped pull him out of it. And his perseverance still got him to the only place he wanted to go: Grand Prix Vancouver.
@@ -75,7 +75,7 @@ Van’s only means of communication at the hospital was Facebook. On Monday he p
 
 Jason Choe, Van’s best friend from back home, had planned on flying to Vancouver to meet up with Van and play in the Grand Prix, but when he heard the news his priorities changed. He flew to Seattle and stayed with Van at the hospital. “Jason did everything. He helped me walk; he got me snacks; he talked to me. He was a psychologist, a nurse, a friend, a best friend. He was everything!”
 
-![](http://media.wizards.com/2016/events/gpmex16/Van-Jason-Danny-GPVan.jpg)  
+![](https://i.ormos.uk/61/74/617469c7ba0c6f7e5b447b0596b748a285e033f4d0c1bc590002fdb63b49a57b.jpg)\
 *Van Nguyen with friends Jason Choe and Danny Goldstein*
 
 Another friend, Danny Goldstein, who used to live in Van’s hometown in Maryland but is now a Portland resident, also played a key role in Van’s recovery. He helped him out with transportation and hotels as well as provide moral support throughout the week.
@@ -90,6 +90,6 @@ Van has fixed seating in the tournament. He’s wheelchair bound and the judge s
 
 “The support I’ve been getting has been amazing. I didn’t even know him a week ago, and we hang out every round,” says Van, pointing to fellow SSS competitor, Alex Tamblyn.
 
-![](http://media.wizards.com/2016/events/gpmex16/Van-Alex-Jason-Danny-GPVan.jpg)
+![](https://i.ormos.uk/35/98/3598f598d98b647e34438fb8dd5d3ecb282684a09c520acf3a84ca11e69aa6dd.jpg)
 
 The Super Sunday Series Championship was one of the best and worst experiences that Van will never forget. The friends he made through playing Magic were there for him throughout the tournament and throughout the most difficult time in his life. Van’s determination to recover from a devastating accident let him to doing the only thing he wanted to do: play *Magic* with his friends.

@@ -96,7 +96,7 @@ We're one week away from *Dragons of Tarkir* Prereleases. But before then, we'll
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Cleveland-Black%202.png)
+![](https://i.ormos.uk/dd/6f/dd6f728417f678155bed8e11de388555b7214f50361d1d128b1c7d5446aa3616.png)
 
 First up is [Grand Prix Cleveland](https://web.archive.org/web/20150313000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-cleveland-2015), featuring our last look at the *Fate Reforged*/*Khans of Tarkir* Limited format before the world of all dragons and no khans. Who will be crowned the champion of the final Grand Prix featuring the wedge-centric *Khans of Tarkir* format?
 
@@ -104,7 +104,7 @@ Join Marshall Sutcliffe, Randy Buehler, Brian David-Marshall, Rashad Miller, Ric
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/vsl_week7.jpg)
+![](https://i.ormos.uk/c3/1f/c31fb74fae13bd0b50a43e0791c5948f44907f5ad74c805a9b541d333650b12a.jpg)
 
 Following the Grand Prix, on Tuesday, will be Week 7 of the [Vintage Super League](http://vintagesuperleague.com/). The ten competitors have finished playing the last three rounds with their deck selections. Week 7 means new decks, and for a few competitors, this comes with a big sigh of relief.
 
@@ -116,7 +116,7 @@ Join Randy Buehler and the rest of the Vintage Super League crew for Week 7 acti
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 While Cleveland focuses on the final *Fate Reforged*/*Khans of Tarkir* Limited Grand Prix, the [StarCityGames.com](http://www.starcitygames.com/) Open Series in [Dallas](http://www.starcitygames.com/events/140315_dallas_fact_sheet.html) will give us our final look at the pre-*Dragons of Tarkir* world of Standard. After last week's [Green-White Devotion explosion](/en/events/2015/gpmia15/finals-corey-baumeister-vs-daniel-cecchetti) in Grand Prix Miami, how will players adapt to the newly shaken metagame? Will [Mastery of the Unseen](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) be the dominant force, or will it follow its namesake and be a mere blip on the tournament radar?
 
@@ -126,7 +126,7 @@ Join Patrick Sullivan and Matthias Hunt along with the rest of the SCGLive crew 
 
 …and now, for something completely different.
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 Fans of *Magic Online* are all-too familiar with the term "downtime." It’s those few hours every Wednesday that feel like forever, where the game goes offline for routine maintenance, the time where the desire to jump into an 8-4 queue for a Booster Draft strikes the most painfully. It’s a necessary evil to improve on the client, but also a part of the week where drafting *Magic* on your computer has to be postponed for a few hours…
 

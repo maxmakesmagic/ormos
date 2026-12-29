@@ -83,7 +83,7 @@ archive_source:
 render_recovery: []
 display_byline: Roy Graham and Ethan Fleischer
 ---
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/53exFIZCN7_EN_1023x200.jpg)](https://web.archive.org/web/20220831000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/ea/1f/ea1f5fa0dde68e31f03177100b0f68325fd16834d5faf57c966fe4c3f3508515.jpg)](https://web.archive.org/web/20220831000000/https://magic.wizards.com/en/products/dominaria-united)
 
 ***(Editor's Note: In addition to Roy Graham and Ethan Fleischer, before moving on from Wizards of the Coast, Jenna Helland and Gerritt Turner also contributed to the Planeswalker's Guide to Dominaria.)***
 
@@ -227,4 +227,4 @@ Sheoldred does not intend to conquer Dominaria with brute force alone; across th
 
 That's all for now—to learn more about the fate of this ancient plane, check out [the story for *Dominaria United*](https://web.archive.org/web/20220831000000/https://magic.wizards.com/en/story)!
 
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/Gr4PfFVbJo_EN_1023x200.jpg)](https://web.archive.org/web/20220831000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/44/3d/443d3416d4e6915a6dbfd11885dca3a02ee34ca928caf621d63507ec76dc3393.jpg)](https://web.archive.org/web/20220831000000/https://magic.wizards.com/en/products/dominaria-united)

@@ -136,33 +136,33 @@ To understand what could make opening a booster pack more fun, we started by loo
 
 After much experimentation, what we ended up with was a pack that came with fourteen objects, twelve of which were *Magic* cards (in contrast with a Draft Booster, which comes with sixteen cards, fifteen of which are *Magic* cards).
 
-![Slide 6](https://media.wizards.com/2020/images/daily/en_YOoYrlmIJc.png)
+![Slide 6](https://i.ormos.uk/06/9b/069b53e4e8930c23df73c8eb518edeadff9a56609c83eeb730eecbebe44fde10.png)
 
 The goal was to create a booster that had a path that you went through as you opened it. Rather than just one excitement point, we designed the booster to have many excitement points. To do this, we've organized the booster into four sections that we're calling chapters (Welcome, Fireworks, Big Finish, and Epilogue), each with some number of cards that we're calling slots.
 
-![Slide 7](https://media.wizards.com/2020/images/daily/en_R9HJM3hymo.png)
+![Slide 7](https://i.ormos.uk/92/8c/928cf9a07504a4f947575fa674751fba6f49f04b5aa353ce2fed98bc017ee6d1.png)
 
 To introduce the Set Booster to you, I'm going to walk you through the booster one slot at a time just as you would experience it as you open it. With each slot, I'll explain what that slot holds.
 
 We begin with the Welcome section, which has eight slots. Its purpose is to welcome you to the booster.
 
-![Slide 8](https://media.wizards.com/2020/images/daily/en_O1qEqV5Cmw.png)
+![Slide 8](https://i.ormos.uk/cb/ba/cbbaeed3f3f6a629781b989dc8f4bcb670f012b6a04765481c1fc45dafc53e0d.png)
 
 **Slot 1 – Art Card Slot**
 
 In *Modern Horizons*, we introduced art cards. These were cards with full art on the front and card information on the back. They're not playable *Magic* cards, just fun objects to have around or collect.
 
-![MH1 Art Cards](https://media.wizards.com/2020/images/daily/MH_Artcards.png)
+![MH1 Art Cards](https://i.ormos.uk/d0/55/d0551d9185e97ade5c39205f53922f791a7c0b4a2ade70629deac484139f08a9.png)
 
 They were popular with many of the players (art fans, story fans, collectors, etc.), so we've decided to have them return. *Zendikar Rising* Set Boosters will have 81 different art cards (*Modern Horizons*, in contrast, had 54). As I explained above, we want every slot to have the potential for excitement, so here's what we've done with the art cards. Five percent of the time, rather than a normal art card, you'll get one with a gold-stamped signature of the artist. Every art card exists in both its normal version and its signature version. Art is a big part of what makes *Magic* such a fun game, so we're happy to have this opportunity to celebrate our amazing art and artists. It also adds another collectible to the game (and history shows us we have a lot of players who love collecting things).
 
-![Slide 10](https://media.wizards.com/2020/images/daily/en_f0KaM8dhqh.png)
+![Slide 10](https://i.ormos.uk/b3/d4/b3d46cf19d7343b5c9b45b3fd112ce55a6a833dcfbffbddf1a61578d998667a9.png)
 
 **Slot 2 – Land Slot**
 
 Continuing the immersive experience of the Welcome chapter, the second slot highlights the card type that best shows off the world—land cards. The default will be basic land cards in this slot, but that can change from set to set. *Zendikar Rising* has full-art basic lands, so we went with basic lands for this Set Booster. 15% of the time, the land in this slot will be foil. This slot being a foil does not prevent you getting a second foil in the booster. (We'll talk about foils in a later slot.)
 
-![Slide 11](https://media.wizards.com/2020/images/daily/en_vRDZu77s3b.png)
+![Slide 11](https://i.ormos.uk/80/f9/80f9daac2db8c8ae024e7ff3f84326d9b12033bcdfe48f4290bdfbac5c66fef3.png)
 
 **Slots 3, 4, 5, 6, 7, and 8 – Connected Commons and Uncommons**
 
@@ -179,13 +179,13 @@ Two, every Set Booster is guaranteed at least one uncommon in these six slots, b
 *   One common, five uncommons will happen 3.5% of the time.
 *   Zero commons, six uncommons will happen 2% of the time.
 
-![Slide 12](https://media.wizards.com/2020/images/daily/en_6YODpvcGj8.png)
+![Slide 12](https://i.ormos.uk/7d/af/7daf8d5f42a7adc2e14257503aab3fcf682438ed0d38a28f209653cb79e3dd98.png)
 
 **Slot 9 – Head-Turning Slot**
 
 Now we've ventured into the first slot of the Fireworks chapter. The goal of this chapter is to be splashy and exciting. You never quite know what might turn up here. Slot #9 is always going to be a visually interesting looking card. What that means will vary from set to set. For *Zendikar Rising* Set Boosters, that means you will get a common or uncommon that is either a showcase card or a card that's a cool element of the set that we haven't talked about yet.
 
-![Slide 13](https://media.wizards.com/2020/images/daily/en_GCcIMnMg7Q.png)
+![Slide 13](https://i.ormos.uk/e6/8b/e68b72113ce4f65269ca07e440bd0f555ec857b87dcf8df01053f0fe436a244b.png)
 
 **Slot 10 and 11 – Wildcard Rarity Slots**
 
@@ -200,7 +200,7 @@ These two slots can basically be anything from common to mythic rare. It is poss
 
 This means that 23.4% of the time (so just under one fourth of the time) you will open at least one extra rare or mythic rare in the Set Booster, and that's just from the wildcard slots. We have yet another way to get an extra rare coming up.
 
-![Slide 14](https://media.wizards.com/2020/images/daily/en_SRxyGAqMXF.png)
+![Slide 14](https://i.ormos.uk/cb/6d/cb6dbbbf3133cc5645b33f311cb652b4faefe435727b2a86c40259c93c6db707.png)
 
 **Slot 12 – Rare/Mythic Rare Slot**
 
@@ -208,13 +208,13 @@ Now we venture into the Big Finish Chapter. This chapter is about guaranteed goo
 
 Starting with *Zendikar Rising*, the mythic rares are changing their rate of drop. In the past, 1 in every 8 rares was a mythic rare. Starting with *Zendikar Rising*, that will be changing so that 1 in every 7.4 rares will be a mythic rare. This will also be true of Draft Boosters.
 
-![Slide 15](https://media.wizards.com/2020/images/daily/en_euvv44k7Bv.png)
+![Slide 15](https://i.ormos.uk/fa/99/fa9991e545489df367e52e12c428c61ced0dfca4b3d69b110f00302ebd57f12e.png)
 
 **Slot 13 – Foil Slot**
 
 A lot of players enjoy foils, so we decided to just make a slot where you get a foil in every pack. This slot can be any rarity, so yes, this is another place where you can get a rare or mythic rare.
 
-![Slide 16](https://media.wizards.com/2020/images/daily/en_i2hUcC3x6c.png)
+![Slide 16](https://i.ormos.uk/71/5f/715f888633b990dba78b79fb0a42dfda137a039e0279416fb51b883e2a99322e.png)
 
 **Slot 14 – Token/Ad Card**
 
@@ -242,7 +242,7 @@ Set boosters are going to come in 30 packs to a booster box display rather than 
 
 The Set Booster has been designed to look very different from Draft Boosters, so you'll be able to clearly tell them apart. Here's what the *Zendikar Rising* Set Booster will look like.
 
-![Zendikar Rising Set Booster image](https://media.wizards.com/2020/images/daily/en_kPmQwpwNS0.png)
+![Zendikar Rising Set Booster image](https://i.ormos.uk/4b/7f/4b7feaeb58df934216cc1d2a1e885dc3ac6441b3cbfd7e34bd971242b5ec400d.png)
 
 Set Boosters are starting as an English- and Japanese-only thing, but we have plans of expanding into other languages over time.
 
@@ -254,7 +254,7 @@ The big final point I want to make is this: *Zendikar Rising* Set Boosters are o
 
 We showed off the Set Booster image, so we might as well include the rest of the packaging. Here's what the packaging of *Zendikar Rising* will look like. And, yes, that means Jace, Nissa, and Nahiri are the three Planeswalkers in this set.
 
-![ZNR Family Shot](https://media.wizards.com/2020/images/daily/EMkHl6SKv4.png)
+![ZNR Family Shot](https://i.ormos.uk/cd/a4/cda43efafbf5df9af83e6974caebb4632fb1f2beaa649cf95a17ad06aeb57fec.png)
 
 # All Set
 

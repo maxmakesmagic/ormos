@@ -56,7 +56,7 @@ After earning a Top 8 at Grand Prix Prague and getting second at Grand Prix Vie
 
 **The Games**
 
-![](http://media.wizards.com/2014/events/gpbos14/Napoli-Dolar.jpg)
+![](https://i.ormos.uk/10/ab/10ab531a3bba1f76673b599fd4068e8bec083572b39a549f705cce460173a22a.jpg)
 
 *Robin Dolar and Phillip Napoli*
 
@@ -70,7 +70,7 @@ Without another infector from Napoli, he was left with attempting to win via nor
 
 **Robin Dolar 1 - 0 Phillip Napoli**
 
-![](http://media.wizards.com/2014/events/gpbos14/DolarT4.jpg)
+![](https://i.ormos.uk/07/58/0758a586d4357da6a8ac7556fa139a3769f8df843fc10642698bf3ccf7869c16.jpg)
 
 *Robin Dolar*
 

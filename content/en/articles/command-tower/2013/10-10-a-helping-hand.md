@@ -101,7 +101,7 @@ render_recovery:
 ---
 Commander is a daunting format to enter. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct268_dauntlessescort.jpg) 
+![](https://i.ormos.uk/ee/11/ee1101adda89a1a1deb64df8dcb72aed855c7d70ff5a28e1ab24f17d06102237.jpg)
 
 Dauntless Escort | Art by [Volkan Baga](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22volkan%20baga%22])
 
@@ -131,7 +131,7 @@ But there's a real danger to be avoided here as well.
 
 Helping players create their own decks is often confused with creating the deck for them. Commander is a format built for wacky exploration and wild choices. Players looking to expand their options might ask for ideas or tips, but rare is the one who wants someone else to handle all the details. Each player doesn't just have the right to choose whatever cards he or she wants but also the duty to respect others' choices of cards.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct268_oloro.jpg) 
+![](https://i.ormos.uk/94/5c/945cc0ccb7844ed11a38e684482584160b0fb34d29870892c30d3267de770aa7.jpg)
 
 [Oloro, Agless Ascetic](https://web.archive.org/web/20131010133656/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig) | Art by [Eric Deschamps](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22eric%20deschamps%22])
 
@@ -169,7 +169,7 @@ It's a bit counterintuitive coming from the duel side of **Magic**, but giving o
 > 
 > —Sam
 
-![](http://media.wizards.com/images/magic/daily/ct/ct268_lasersonthemoon.jpg) 
+![](https://i.ormos.uk/75/ef/75ef614ac6ff06b2c6cba1f9e96227a669b2365c98f8d11dc3be91b1411ede5d.jpg)
 
   
 
@@ -195,12 +195,12 @@ There's much more to *Theros* than the legendary creature rundown we've looked a
 
 Join us next week when we look at two of my most favorite things. See you then!
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_PTPre_Details_Static.png)](/en/events/2013/theros13/pro-tour-theros-event-information) 
+[![](https://i.ormos.uk/a2/62/a262cbd00ba6b4b1110837c9ce311f8c8ee2076427edd36e13a124c251c3b534.png)](/en/events/2013/theros13/pro-tour-theros-event-information)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

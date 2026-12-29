@@ -86,7 +86,7 @@ And if you want to discuss MagicFest on social media, we recommend using #MagicF
 
 The first two Pro Tours of 2019—Cleveland and London—are operating under the current qualification system. Nothing is changing there, as those qualification seasons are already underway. Starting with qualifiers for the Pro Tour in Dallas-Fort Worth (which will start near the end of March), things are going to look a little bit different.
 
-![](https://media.wizards.com/2018/images/daily/O3YINhBcWn.jpg)
+![](https://i.ormos.uk/b3/e4/b3e41a7b23033a6ac654093b85ef1750e11c40fbafbbf194e74cf54b86f11fd8.jpg)
 
 There will be three primary methods of qualifying for Pro Tours:
 

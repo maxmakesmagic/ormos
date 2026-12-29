@@ -88,7 +88,7 @@ I even put my own hat on, writing about playing the game for passion and friends
 
 Every day was something new.
 
-![Fact or Fiction](http://media.wizards.com/2017/images/daily/cardart_EMA_Fact-or-Fiction.jpg)
+![Fact or Fiction](https://i.ormos.uk/49/74/49741a7207fe68cec7b4ddbdc8919c9292e3a52e67ffa1b31770ecc60c7d6c4d.jpg)
 
 [Fact or Fiction](https://web.archive.org/web/20170215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) | Art by [Terese Nielsen](https://web.archive.org/web/20170215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Terese+Nielsen%22%5d)
 
@@ -108,7 +108,7 @@ How do I help someone express their passion for *Magic* in ways that delighted b
 
 Big questions led to bigger connections. [Alex Ullman](https://twitter.com/nerdtothecore), [Carlos Gutierrez](https://twitter.com/cag5383), and [Blake Rasmussen](https://twitter.com/blakepr) were three writers I connected with through editing a site. Now the former two help edit Gathering Magic, and the lattermost helps edit me in kind here on DailyMTG. All three have been influential to me as a content creator and as a person. I've been invited to weddings, invited them to gatherings of friends, and shared much more than what getting to the bottom of words about *Magic* cards requires.
 
-![Enlightened Tutor](http://media.wizards.com/2017/images/daily/cardart_EMA_Enlightened-Tutor.jpg)
+![Enlightened Tutor](https://i.ormos.uk/c8/c2/c8c2decb3b2e8960ffd5846f2a2af292fcd6376039a16972d24a0f161e888942.jpg)
 
 [Enlightened Tutor](https://web.archive.org/web/20170215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) | Art by [Howard Lyon](https://web.archive.org/web/20170215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 

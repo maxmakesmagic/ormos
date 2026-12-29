@@ -157,7 +157,7 @@ Nahiri sat down hard. Her whole body shook with exhaustion, and she had to swall
 
 As her eyes adjusted to the light, she saw her body for the first time. She'd known she was scarred, of course; she'd felt them in the dark. But it was one thing to feel, and another to see the puckered white lines that striped her skin: The diamond pattern of the Skyclaves seared into her where flesh had fused to metal, ripped free, then fused again, over and over. Overlaid against that coldly geometric precision were newer, harsher welts, where she herself had clawed the disgusting, beautiful touch of metal from her body.
 
-![](https://media.wizards.com/2023/images/daily/Ne34VjKDmx5a.jpg)
+![](https://i.ormos.uk/ac/aa/acaa4a0af68fa855dfbcce785aca5bf7a497c3c30a46c7a03fab3b667553baea.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20230502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marta%20Nael%22])
 
@@ -311,7 +311,7 @@ A look of fury suffused Ajani's face, and a full-throated snarl ripped him, an a
 
 She yanked on the stone around her, flinging it between the two of them. She'd only meant to form a wall, something to slow him down while she scaled the Skyclave's hull, but then stone buckled under her feet, and she realized she'd overestimated the strength she'd needed. She had the space of a breath to realize the mistake she'd made, and then the dome of the Skyclave collapsed beneath her feet.
 
-![](https://media.wizards.com/2023/images/daily/qzblhvIxdOQz.jpg)
+![](https://i.ormos.uk/2a/16/2a16b706734ae1c22c1a5af66860822fc872eac53db3c2e2be123412b0262e30.jpg)
 
 Art by: [Miguel Mercado](https://web.archive.org/web/20230502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Miguel%20Mercado%22])
 
@@ -363,7 +363,7 @@ She was done with hiding away in the dark. She might not wield the power she pre
 
 There were still things she could do. Still ways, perhaps, to close Zendikar off from outside forces who would do it harm.
 
-![](https://media.wizards.com/2023/images/daily/pzJ4IhtMp6pc.jpg)
+![](https://i.ormos.uk/45/c4/45c41f74bafdd206bb97483656306ffca3e313f857510816de2602b36dce41ce.jpg)
 
 Art by: [Alexey Kruglov](https://web.archive.org/web/20230502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alexey%20Kruglov%22])
 
@@ -373,6 +373,6 @@ Nahiri looked out over the wreck of her plane, her beautiful, blighted, broken h
 
 * * *
 
-![MAT Banner 2](https://media.wizards.com/2023/images/daily/aAnaKZMrSqZM.jpg)
+![MAT Banner 2](https://i.ormos.uk/e4/05/e40595884d2d8a513bbeccba6ded67b06b91dc46161d3482fa60e46d3e48b0c2.jpg)
 
 [Visit our *Magic Story* hub](https://web.archive.org/web/20230502000000/https://magic.wizards.com/en/story) to catch up on the latest stories, then learn more about [*March of the Machine*](https://web.archive.org/web/20230502000000/https://magic.wizards.com/products/march-of-the-machine) and [*March of the Machine: The Aftermath*](https://web.archive.org/web/20230502000000/https://magic.wizards.com/products/march-of-the-machine-the-aftermath) to start playing. You can purchase *Magic* from your [local game store](https://web.archive.org/web/20230502000000/https://locator.wizards.com/), online at Amazon (for both [*March of the Machine*](https://gtly.to/XkWuLY3ab) and *[March of the Machine: The Aftermath](https://gtly.to/God2e8cdO)*), and elsewhere *Magic* is sold.

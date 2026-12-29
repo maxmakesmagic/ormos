@@ -79,7 +79,7 @@ Welcome to Kings, Presidents, and Khans week!
 
 Across the Multiverse, there have been many different kinds of leaders. Khans led the clans of Tarkir. Praetors led the sections of New Phyrexia. Konda led the armies of Kamigawa. But lately, there have been new, very popular kinds of leader. And they look something like this:
 
-![](http://media.wizards.com/2015/images/daily/Cardfan_spread.png)
+![](https://i.ormos.uk/36/44/3644360f9b646986982011647996d45d03426f86c5fef07f595815dcb4ad453c.png)
 
 *[Geist of Saint Traft](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft); [Ezuri, Renegade Leader](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Renegade+Leader); [Slobad, Goblin Tinkerer](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slobad%2C+Goblin+Tinkerer); and [Sygg, River Cutthroat](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sygg%2C+River+Cutthroat)*
 
@@ -87,7 +87,7 @@ Yes, those are all legends—but don't think this is just Commander. No, the Tin
 
 Welcome to the Tiny Leaders format!
 
-![](http://media.wizards.com/2015/images/daily/cardart_GeistofSaintTraft.jpg)
+![](https://i.ormos.uk/84/69/8469019a8b418aca25fe12a25622efa2ae3453a77f211569edb5621551062f73.jpg)
 
 [Geist of Saint Traft](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) | Art by [Igor Kieryluk](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Igor+Kieryluk%22%5D)
 

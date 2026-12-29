@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](http://media.wizards.com/2017/images/daily/HB20170718_Ye_Gods.png)
+![](https://i.ormos.uk/29/ab/29abe874cf769794790d7eaf3f83edca0aee10b8f5d72bcde76d6779ee95b659.png)
 
 So, you've just cracked opened a booster pack of *Hour of Devastation* and you opened one of the new Gods. You are excited about getting one of these mythic rares, but you aren't sure where to start. What options do you have for deck building around these intriguing yet complex cards?
 

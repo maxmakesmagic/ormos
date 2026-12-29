@@ -47,21 +47,21 @@ render_recovery: []
 ---
 With the Modern PTQ season kicking off in just under a month, there's still enough time to pick up a deck and start to learn the Modern format. It's an incredibly rich format that rewards players for fully understanding a deck, sticking to it, and learning how to play it against the major players in the field. Here are a few suggestions from some of the Pros in the room for players looking to pick up a new deck to take their shot at getting to the Pro Tour.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qqdickmann.jpg)
+![](https://i.ormos.uk/d1/e0/d1e0650ce7eca8c08daa8c947f29c26a19257839074a7caee997b99108eac488.jpg)
 
 ***Patrick Dickmann**:*
 
 *"For the next month, I think the best plan is to pick one of the top three decks in the field (either Pod variant, UR or URG Twin, or Affinity), and practice it against the other decks in the field until you know it incredibly well. Modern is a format that really rewards players for understanding the inner workings of their decks and how they play against the field. While there is a large amount of variety in the format, it is essentially a known quantity, so it is possible to be very prepared on a week-to-week basis. Just pick one of these good decks, learn it inside and out, and you should be very good."*
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qqlsv.jpg)
+![](https://i.ormos.uk/aa/dd/aadd1b3293c27b96b878a7d1ba93d988ad29cc3fa12fc3ab1b3b6edfdc2e91ed.jpg)
 
 ***Luis Scott-Vargas**:*
 
 *"[Splinter Twin](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin). The deck is fairly straightforward, but it's still powerful, so I think it'd be a good deck to pick up and learn for PTQs. The deck isn't easy to play (no Modern deck really is), but you will still have games where you can just drop [Splinter Twin](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) on your [Deceiver Exarch](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) and win. I'd start with the UR version to learn the ins and outs of the deck, but, once you do, you can branch out and learn to play the URG version. It's a bit more difficult to play because it occasionally just wants to kill opponents with [Scavenging Ooze](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) and [Tarmogoyf](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), which can lead to some unexpected lines of play. But they've each got things that make them better in some situations than others, and having the flexibility will really help over a PTQ season."* 
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qqwoods.jpg)
+![](https://i.ormos.uk/6e/e7/6ee75b8a4951d2b1a64c929fe253e175366cb4550c0505366c0038100d2d77ab.jpg)
 
 ***Conley Woods**:*
 
@@ -70,7 +70,7 @@ With the Modern PTQ season kicking off in just under a month, there's still enou
 *Another reason decks like this are good is that they don't tend to have a lot of weaknesses, but the ones they have are incredibly powerful against them. Cards like [Stony Silence](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) are capable of beating Affinity on their own, but people aren't going to be playing it every week. If you're serious about trying to qualify for the Pro Tour, playing a deck that's a haymaker like that is a great way to get there. You might lose one week to a card like [Stony Silence](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence), but you'll eventually hit a week where no one is prepared, and you'll be in perfect position."* 
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qqwescoe.jpg)
+![](https://i.ormos.uk/a8/30/a830ff931240a4ce896cbea30e9ca9b235b89a77909f58706e384a9852067fa0.jpg)
 
 ***Craig Wescoe**:*
 

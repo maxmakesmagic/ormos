@@ -81,7 +81,7 @@ That said, while CliffsNotes can be great for a quick summary, I do recommend re
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-Seville-Black.png)
+![](https://i.ormos.uk/42/c2/42c2ccf8b92f454dc2c7b69ffa81c8137d3ac86cee7780422e64e630a321c25e.png)
 
 Following the week after the Pro Tour is a return to Standard Constructed with Grand Prix Seville. Taking place this weekend, players have a chance to dive into the post-*Fate Reforged* format to explore what old archetypes gained some new tools as well as what new archetypes have spawned from the new set.
 
@@ -91,7 +91,7 @@ All players who register for the Grand Prix Seville main event OR the Saturday M
 
 However, that isn't the only event-exclusive playmat available to attendees during the weekend. Mind Sports International is also offering an additional event-exclusive playmat for players who register for select side events, including the Sealed and Standard Last-Chance Trials on Friday and the Super Sunday Series on Sunday. This playmat also features art from Clint Cearley, but the subject matter is a tad more furry than the main event exclusive.
 
-![](http://media.wizards.com/2015/images/daily/gpseville_sideeventmat.jpg)
+![](https://i.ormos.uk/ab/70/ab7001a4d33b4f34dc1c0111930fe23941104fc7c57e1b8b5a5fc4bc3d3f46dd.jpg)
 
 Perhaps one of the few times in both fantasy and reality where rodent and amphibian join together to do battle.
 
@@ -99,7 +99,7 @@ Seville is sure to be a blast, and fittingly, with Antonio Del Moral León's vic
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Logo_ProTour_DTK.png)
+![](https://i.ormos.uk/7f/d7/7fd756ebb45daeb5ef040ef02deff45f3a7b68aa54f9f2513ced442beecad965.png)
 
 # Pro Tour *Dragons of Tarkir* Hotel Blocks
 

@@ -99,7 +99,7 @@ A very common thing to do when using a brainstorm to come up with new mechanics 
 
 Because of this, the first idea we explored was that of a mechanic that helped you help another player. Many years ago, *Unglued* was the first *Magic* set to ever play in this space, with a cycle of five cards that acknowledged players other than your single opponent.
 
-![](http://media.wizards.com/2015/images/daily/Unglued-help-cycle.png)
+![](https://i.ormos.uk/73/ed/73edda06d1950f77a554eed7a955c1359031a3417d57c483cfb9718d8f805039.png)
 
 *Magic* is a multiplayer game, but we've always worded black-border cards so that they made sense in a two-player game. As such, we've avoided putting words like "teammate" in rules text. But this was going to be a set all about a team coming together. Maybe we could bend the rules here to reinforce this theme.
 
@@ -119,7 +119,7 @@ I'm happy to say that when the dust settled, it was decided that design's instin
 
 The next place we started exploring was the idea of your creatures helping out one another. It was quickly pointed out that the Gatewatch was a collection of Planeswalkers, so maybe we could also find a way to help out planeswalkers. We knew that just helping out planeswalkers wasn't something we'd do at common, and we were interested in finding a mechanic we could use at common—which meant we also wanted to help out creatures.
 
-![](http://media.wizards.com/2015/images/daily/storyart_Sea-Gate-Allies.jpg)
+![](https://i.ormos.uk/2a/8e/2a8ef8a752c56fb1f56ec843182dfd5b372075c8c32256d8e76c9969e48fce88.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20160105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kieran+Yanner%22%5D)
 
@@ -143,7 +143,7 @@ Before I can continue on with my story, I must first explain another curveball t
 
 What is the number one most common request we've gotten about small sets over the years? Any ideas? The answer is that players really want to play more of it when the set comes out. We've altered how many packs you play with at the Prerelease, but the audience wanted something more substantial. Why couldn't drafts with a small set have two packs of the small set and just one of the large set? Why can't drafting have more of the new cards in it?
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Skitterskin.jpg)
+![](https://i.ormos.uk/0c/1f/0c1f1b3e549c67be2ae411ab7b59778c49f07dffc8a8f8581340aef7d14382bc.jpg)
 
 [Skitterskin](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skitterskin) | Art by [Michael Komarck](https://web.archive.org/web/20160105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michae+Komarck%22%5D)
 

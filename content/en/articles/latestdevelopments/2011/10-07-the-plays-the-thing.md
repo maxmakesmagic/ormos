@@ -140,7 +140,7 @@ render_recovery:
 ---
 From an internal perspective, the *Innistrad* preview season was a fascinating exercise in restraint. **Magic** players are full of opinions, and every time a new card is revealed, players share their opinions enthusiastically. A few of the things people said were interesting. Some seemed accurate. More did not. Most were fascinating. All, however, were uninformed.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld163_preyUpon.jpg) 
+![](https://i.ormos.uk/89/64/89644d25c21f16679e99f2e7eb71a2eac8267ab33a8aca9397bc2890407dbb71.jpg)
 
 Prey Upon | Art by [Dave Kendall](https://web.archive.org/web/20111007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Dave+Kendall%22])
 
@@ -160,7 +160,7 @@ Here in R&D, we're professional game designers who make **Magic** all the time. 
 
 Let me pause for a moment and ask you a question. You're reading the development column on the official **Magic** website, so you probably spend a lot of time thinking about **Magic**, reading about **Magic**, talking about **Magic**, interacting with **Magic** cards, and actually playing **Magic**. If I were to pick a random time that you were doing one of those things, what is the probability that I picked a time that you were actually playing **Magic** as opposed to just interacting with or thinking about cards?
 
-![](http://media.wizards.com/images/magic/daily/ld/ld163_thinkTwice.jpg) 
+![](https://i.ormos.uk/22/ab/22ab21d7b5ba75e767d1f7806cb5b4218516cfc9525bda699cf7536e09fe636b.jpg)
 
   
 
@@ -194,7 +194,7 @@ Now, I'll ask you a different question. During which **Magic**-related activitie
 
 I feel comfortable saying that because it happens to us inside **Magic** R&D as well. We're all intelligent people, so we like to debate anything and everything that can have even a small amount of rigor applied to it. While the "Another Day of R&D Productivity Lost" series in Mark Rosewater's "[Tales from the Pit](http://markrosewater.tumblr.com/tagged/Tales_from_the_Pit)" comic are all exaggerations, they are not gross exaggerations. We enjoy talking about goofy things, like who is the protagonist of *Jurassic Park*, whether dogs should be mechanically represented with loyalty counters, and what the correct average strength of a double-faced card in Limited is. Most of these arguments are frivolous, but some of them could be resolved if we just stopped talking and ran an experiment or two. Just like internet forum posters, though, we like talking a little too much, so I don't expect this pattern to change.
 
-[![](http://media.wizards.com/images/magic/daily/ld/ld163_comic.jpg)](http://markrosewater.tumblr.com/tagged/Tales_from_the_Pit) 
+[![](https://i.ormos.uk/3e/62/3e623d63776e97239f570d6dfd547c97367baff1340e179028701c83b9422526.jpg)](http://markrosewater.tumblr.com/tagged/Tales_from_the_Pit)
 
   
 
@@ -218,7 +218,7 @@ We're going to keep making things as complex as the Werewolves. Like it or not, 
 
 I promise I won't be insulted. That's what we made the cards for anyway.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld163_moonmist.jpg) 
+![](https://i.ormos.uk/d0/f3/d0f3396c88e0da669895b704531255b9c18b38c73662f9464453b489990cc94e.jpg)
 
 Moonmist | Art by [Ryan Yee](https://web.archive.org/web/20111007000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Ryan+Yee%22])
 

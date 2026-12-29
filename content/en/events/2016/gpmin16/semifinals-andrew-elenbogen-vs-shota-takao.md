@@ -60,7 +60,7 @@ Andrew finished at a higher seed in the Swiss rounds and elected to play first. 
 
 “I'm going to keep my seven,” said Andrew. Shota tanked for a while about his opening hand and then nodded in agreement. The game was underway.
 
-![](http://media.wizards.com/2016/events/gpmin16/gpminn16_takao.jpg)  
+![](https://i.ormos.uk/96/c5/96c5bcce39da375b69662f44c817d7875269b0cd089e3192e527197fe98d09de.jpg)\
 *Shota Takao*
 
 Shota began the action with a [Town Gossipmonger](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Town+Gossipmonger) to which Andrew answered with [Thalia's Lieutenant](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant). On turn two Shota played another one-drop in [Expedition Envoy](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Envoy) while dropping a tapped [Needle Spires](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Spires) as his land for turn. It was only the second turn and both players had plenty of permanents on the battlefield in anticipation of a quick game.
@@ -75,7 +75,7 @@ A second surged [Reckless Bushwhacker](https://web.archive.org/web/2016053000000
 
 **Shota Takao - 1, Andrew Elenbogen - 0**
 
-![](http://media.wizards.com/2016/events/gpmin16/GPMinn16_andrewE.jpg)  
+![](https://i.ormos.uk/72/7e/727edf13359da089b6c59efdaebf60f8a5cc21dfa05ab8bb0a500fb1b8054197.jpg)\
 *Andrew Elenbogen*
 
 “I'll be on the play, good luck once again,” said Andrew, to which Shota nodded in agreement.

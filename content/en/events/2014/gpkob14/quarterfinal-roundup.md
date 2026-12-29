@@ -60,7 +60,7 @@ As expected, the first game went to Sawada. When Akaboshi failed to assemble an 
 
 **Sawada 1 - Akaboshi 0** 
 
-![](http://media.wizards.com/2014/events/gpkob14/QF_sawada_akahoshi.jpg)
+![](https://i.ormos.uk/52/6f/526f4f16916119e2d702e447863782a794c4991d185a0f2ea503a03e0743389d.jpg)
 
   
 
@@ -80,7 +80,7 @@ The first game was something of a grind, as Yamada struggled to develop with a r
 
 **Mita 1 - Yamada 0** 
 
-![](http://media.wizards.com/2014/events/gpkob14/QF_mita_yamada.jpg)
+![](https://i.ormos.uk/fb/09/fb093b7f6710240a5926d800288f470ccb34b9be28a4b9545905e50677662268.jpg)
 
 Yamada got his revenge early in the second game by resolving a fast [Blood Moon](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) that completely locked Mita out of blue mana. His draw didn't have immediate pressure, but with Mita hamstrung he had ample time to draw a couple of [Tarmogoyf](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s and send them on a rampage. 
 

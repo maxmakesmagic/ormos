@@ -110,7 +110,7 @@ When looking at a B&R announcement, the first thing to identify are the winners 
 
  
 
-![](http://media.wizards.com/2015/images/daily/sad-show-and-tell.png)
+![](https://i.ormos.uk/a7/77/a7777478110dbe170f7412e1edfa16e33f43c85e2a11252f36795c90b9c90012.png)
 
  
 
@@ -271,7 +271,7 @@ This JPA93 individual plays *a lot* of Sneak and Show on *Magic Online*, so I to
 
 The game plan here is pretty simple: Get [Griselbrand](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) into play by any means necessary. [Sneak Attack](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) is ideal, as attacking lets you draw all the cards, but [Show and Tell](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) works too. If you don't have a [Griselbrand](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand), Emrakul is a worthwhile backup, though [Griselbrand](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) is certainly priority number one. Every card in the deck is a combo piece, a way to find combo pieces, or a way to protect you. It doesn't get more single-minded than that.
 
-![](http://media.wizards.com/2015/images/daily/Happy-Miracles.png)
+![](https://i.ormos.uk/aa/f9/aaf986b4e89cd06736b3d9f42af834a949e9bab9eab75758d59b0c3c8c8036fc.png)
 
 <section class="archive-deck" data-deck id="claudio_bonannis_miracleswinner_grand_prix_lille_">
 <h2>Claudio Bonanni's Miracles—Winner, Grand Prix Lille 2015</h2>

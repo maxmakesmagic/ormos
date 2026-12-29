@@ -69,7 +69,7 @@ render_recovery:
 ---
 Greeting, my fellow scientists! Today is one of those uncomfortable gaps between theme weeks when I'm left to figure out what to write about on my own. It's always a bit harder coming up with ideas from scratch, but it also opens the door to some odd decks that wouldn't quite fit anywhere else. For my inspiration this week, I decided to take a look at one of the more overlooked rares in *Dragons of Tarkir*. We didn't have too much time to explore the set before diving into *Modern Masters* madness, so there are still a few cards on my list of potential Johnny deck prospects. And by list I mean half a dozen yellow sticky notes scattered around my workspace.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Corpseweft.jpg)
+![](https://i.ormos.uk/c7/a7/c7a7ed42c7469c7e961d21c49605861dd4bf9670fb3cd2e5840f0368a8126292.jpg)
 
 [Corpseweft](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpseweft) | Art by [Nils Hamm](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils%20Hamm%22%5d)
 
@@ -97,7 +97,7 @@ You just need to have an enormous deck.
 
 In order to make the math a bit easier and provide plenty of room for error, I decided to build a 250-card deck with somewhere around 100 creatures in it. That leaves room for 100 lands and about 50 noncreature spells. Most of those will be ways to search your massive library for the cards you need.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BattleofWits.jpg)
+![](https://i.ormos.uk/c0/f4/c0f4234a3d603c4825e3683e7358f1f35697fe1bc125dcd799237310dedc79bf.jpg)
 
 [Battle of Wits](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) | Art by [Jason Chan](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Chan%22%5d)
 

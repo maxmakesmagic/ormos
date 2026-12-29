@@ -131,7 +131,7 @@ You can catch one major tournament that's showcasing the new Standard format thi
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/LOGO_spellslingers.png)
+![](https://i.ormos.uk/bf/11/bf11fc322417c69965920614c604ea91cc2870bd7f304c91009d21dedc6dac36.png)
 
 What's that? You're looking for a new episode of *Spellslingers*? And you'd like to watch it right now?
 
@@ -145,7 +145,7 @@ Sure.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/OP20150717_VSL-S3-Wk3-Bracket.jpg)
+![](https://i.ormos.uk/5b/ad/5bad13feae28cb49a6e400221ff4d9fafddedbd6431659ec6ef9d1e39d948ea7.jpg)
 
 Week 3 of the [Vintage Super League](http://vintagesuperleague.com/) takes place next Tuesday, following this season's first round of casualties of the season's double-elimination tournament. Bob Maher, Rich Shay, Luis Scott-Vargas, and Steve Menendian were all left on the sidelines at the end of the day, leaving only Chris Pikula, Eric Froehlich, Randy Buehler, and Tom Martell to square off next week.
 
@@ -155,7 +155,7 @@ Join Randy Buehler and the rest of the Vintage Super League to see the conclusio
 
 > * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 The StarCityGames.com [Open Series heads to Chicago](http://www.starcitygames.com/events/180715_chicago_fact_sheet.html), where players will take their first swing at the Standard Constructed format with *Magic Origins*. What new cards will set the tone for the format's development over the next several weeks? Which Planeswalker is going to make the big splash first?
 
@@ -163,6 +163,6 @@ Join Patrick Sullivan and Cedric Phillips as they bring you two days of live vid
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 And as always, don't miss Downtime, hosted by Pro Tour coverage mainstay Rich Hagon, every Wednesday at 8 a.m. PT/11 a.m. ET/3 p.m. UTC on the [MTGRich Twitch Channel](http://www.twitch.tv/mtgrich)!

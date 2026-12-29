@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/top_level.jpg)
+![](https://i.ormos.uk/4a/20/4a20d70628e59b22cdaa30b65ac6a44a0af75ea8e4ce89144b014f571bf114fd.jpg)
 
 Top Level—named after team member Patrick Chapin's podcast with Michael J. Flores—is a powerhouse team that combines great minds to form one solid configuration.
 

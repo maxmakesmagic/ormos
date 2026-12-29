@@ -124,7 +124,7 @@ The idea of "humans as Lays potato chips" stuck with me and inspired me to make 
 
 And that is how [Ravenous Demon](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Demon) / [Archdemon of Greed](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archdemon+of+Greed) got made.
 
-![](https://i.ormos.uk/07/ef/07efdfbd672ee1155fe7d8a0c6262fee6ccc99d783fae7e93f15795ca1dc6593.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card02b.jpg)
+![](https://i.ormos.uk/07/ef/07efdfbd672ee1155fe7d8a0c6262fee6ccc99d783fae7e93f15795ca1dc6593.jpg)![](https://i.ormos.uk/c1/d5/c1d5691999dfd4f1218576310b6663c2f09f936a92e327dddb2563b5eac5d546.jpg)
 
 It's time to play Ramp;D's favorite game show: "Find The Perfect Repeat."
 
@@ -134,13 +134,13 @@ Here's how it works: While working on a file, each member of the team tries to f
 
 The winner of one such contest was [Ray of Revelation](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation). *Dark Ascension* already had a flashback cycle with off-color kickers that went the opposite direction from the *Innistrad* cycle. The team also wanted to find decent enchantment removal. Then someone pulled out [Ray of Revelation](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation) from *Judgment* and everyone was "Done!" The name even had a nice flavor for white in the set.
 
-![](https://i.ormos.uk/4e/db/4edb441381832766ca372b549773f3a1f670f71f3ec6be81f703981004b55a28.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card03b.jpg)
+![](https://i.ormos.uk/4e/db/4edb441381832766ca372b549773f3a1f670f71f3ec6be81f703981004b55a28.jpg)![](https://i.ormos.uk/73/5c/735ce4884976156c474802ebee8ba8581f624377e46e2ba52d86c5bad27e571b.jpg)
 
 I'm a big fan of flashback Zombie token makers. *Innistrad* originally had a bunch more of them ([Moan of the Unhallowed](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moan+of+the+Unhallowed) and [Army of the Damned](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Army+of+the+Damned) were the two that stayed). *Dark Ascension* needed a black card with a blue flashback, due to the cycle I just talked about above, and a Zombie token maker seemed perfect as black and blue were the Zombie colors.
 
 To match the difference between black and blue Zombies, the flashback cost originally was cheaper but required exiling a creature card from your graveyard . The idea was that black got the Zombie it's way, raising the dead, and blue got the Zombie it's way, scientific experimentation on a dead body. Tom appreciated what we were doing but as exiling was the only non-mana flashback cost in the cycle, he thought it felt clunky and changed it to the current version. I do understand his concerns but I was a big fan of the earlier version.
 
-![](https://i.ormos.uk/bd/28/bd2838fc5c2aaeb7e123490ad3fc2a9bfa93494b8ef1e64bb5c6fc1c6535bb0b.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card04b.jpg)
+![](https://i.ormos.uk/bd/28/bd2838fc5c2aaeb7e123490ad3fc2a9bfa93494b8ef1e64bb5c6fc1c6535bb0b.jpg)![](https://i.ormos.uk/12/5f/125fafc38f71cab8a67003c79bf18fa2ac9e91815a6b3b01ce783c94a6028b77.jpg)
 
 At one point we had the following card in the *Dark Ascension* design file:
 
@@ -164,7 +164,7 @@ The mana cost could easily change but the other thing was key to the flavor, so 
 
 Little girl wearing red cape. Grandmotherly woman. Woodsman with ax. All three turn into a big bad wolf. Is something going on here? Maybe.
 
-![](https://i.ormos.uk/59/26/5926d67c4e47d479f8f7deb73ec6e44bfcaa65b26dc154aef42d2744c250fa6a.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card05b.jpg)
+![](https://i.ormos.uk/59/26/5926d67c4e47d479f8f7deb73ec6e44bfcaa65b26dc154aef42d2744c250fa6a.jpg)![](https://i.ormos.uk/b2/23/b223c28a7c5a944a21f4902bef693df621a9450ac0c9de154420a69803702abc.jpg)
 
 This card was created in the same meeting we created [Lost in the Woods](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Woods). The goal of the meeting was to create some rare top-down cards that oozed flavor. When I had asked Jenna (Helland, member of both the creative team and the design team) to come up with cool card names, one of the ones she listed was [Séance](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=S%C3%A9ance). The *Innistrad* design team had never made a card for the name but I felt like it was an evocative horror trope, so when we had our meeting to make some more top-down rares for *Dark Ascension*, we decided to make it.
 
@@ -198,7 +198,7 @@ The question was how could we get the undying creatures attacking and not blocki
 
 The solution to this problem was pretty straightforward. "Cannot block" is a normal black downside we use at common. We don't want the common black undying creature to block—there, done! For blue, we had to dig a little deeper into blue's bag of tricks. The answer rested with an ability we call "high flying" in Ramp;D. High fliers are fliers that can only block other fliers. This mostly gave the card "cannot block" while doing it with a blue ability.
 
-![](https://i.ormos.uk/c9/a0/c9a085db06496f8f8bbabd27977001c19c382f3f3acbba56e032ef7eb6c95a79.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card07b.jpg)
+![](https://i.ormos.uk/c9/a0/c9a085db06496f8f8bbabd27977001c19c382f3f3acbba56e032ef7eb6c95a79.jpg)![](https://i.ormos.uk/f6/ce/f6ce3cfd94c6547a1ab488500da6c8debd5c95dc20ca6303e17a857bbc6b3f82.jpg)
 
 Cards can be created from all sorts of inspirations. This card was the result of the work of a man named Richard Whitters. Richard is the creative team's concept illustrator. His job is to help figure out how elements of the world are going to look when the creative team is putting the world's look and feel together.
 
@@ -206,7 +206,7 @@ During the world creation of Innistrad, Richard drew a picture of a dryad.
 
 During *Dark Ascension*, Jenna commented that Richard had made this dryad in the style guide. The creative team liked it and had wanted to use on a card but that no card seemed appropriate in *Innistrad*. Could *Dark Ascension* make a card specifically to be this dryad? Yes, yes we could.
 
-![](https://i.ormos.uk/66/3a/663a6a5fa188869efb05b37090bab967f70489ac77c8e14283621bebb9850aed.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card08b.jpg)
+![](https://i.ormos.uk/66/3a/663a6a5fa188869efb05b37090bab967f70489ac77c8e14283621bebb9850aed.jpg)![](https://i.ormos.uk/55/fe/55febf85415625000b0b648e1ad7d0092bc4c4ff6f3a83f098f280f7fe7f58a3.jpg)
 
 The number one question I'm getting about Sorin is: "Why isn't he just mono-black?" Doug Beyer covered the flavor reasons for this in [his column on Sorin](/en/articles/savortheflavor/2012/01-11-sorins-homecoming). So I thought I'd answer the underlying question I feel is behind the question. ("Join me next week on another episode of The Question Behind the Question.") "Wouldn't Sorin be more useful and fit in more decks if he was mono-black?"
 
@@ -238,13 +238,13 @@ The first point is to refute part of the question. [Soul Seizer](https://web.arc
 
 In addition, power level is just one part of the game. [Soul Seizer](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Seizer) / [Ghastly Haunting](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Haunting) was created because it was a very flavorful way to use double-faced cards to make a ghost trope. It wasn't created to usurp [Mind Control](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control), but rather to be an alternative. **Magic** does that. There are a lot of effects in **Magic** that double up or triple up or even way-more-than-that-up in Standard. What's important is that each version has a reason for being. Making exactly [Mind Control](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control) for ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) doesn't make a lot of sense, but making an alternative that has very different play value is perfectly in line.
 
-![](https://i.ormos.uk/0c/bf/0cbf0d8f8e7dde6936cba39db5162de6ab694be438d47d87d234924962a41bf4.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card10b.jpg)
+![](https://i.ormos.uk/0c/bf/0cbf0d8f8e7dde6936cba39db5162de6ab694be438d47d87d234924962a41bf4.jpg)![](https://i.ormos.uk/58/c3/58c390a0c6bdf70fdc058d3578f34a971673e21149929c6c1b253f961c1499ba.jpg)
 
 The most popular question I've received on this card is: "Why is this card green?"
 
 Undying shows up in all the colors but white. As it's essentially a combination of regeneration and +1/+1 counters, two things in green's color pie, it seems like a fine fit for green. As for the haste—as I seem to explain every few months, haste is tertiary in green, which means green gets it every once in a while, but not in common and not usually with the ability to grant it. Development loves haste in green (as it functionally helps green do something it needs to do in constructed) so they tend to use it sparsely.
 
-![](https://i.ormos.uk/6a/4d/6a4df169e6b05f65eee03e79c21a9a9e6149a02e469f6488d41de54cf951f15d.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card11b.jpg)
+![](https://i.ormos.uk/6a/4d/6a4df169e6b05f65eee03e79c21a9a9e6149a02e469f6488d41de54cf951f15d.jpg)![](https://i.ormos.uk/e6/e0/e6e069aee91a8bf970b7782976076cfc66d4fa98acb8a6b8cb624f6061aafa22.jpg)
 
 This card came about because, for a *Zendikar* design playtest, I was assigned to make an Allies deck. If I remember correctly (and I might not), the deck was red-white. The deck worked well but it had a tendency to run out of gas in the long game. I designed the following card to fix this problem:
 
@@ -269,11 +269,11 @@ The final change actually happened in development. Someone played the card with 
 
 It took three years, but as time has shown, persistence is an important attribute of a designer.
 
-![](https://i.ormos.uk/cd/c0/cdc0966b5ba58a332f205857a26575ff6b0f6e4e01a31a994fdd55968649c964.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card12b.jpg)
+![](https://i.ormos.uk/cd/c0/cdc0966b5ba58a332f205857a26575ff6b0f6e4e01a31a994fdd55968649c964.jpg)![](https://i.ormos.uk/0a/6e/0a6e73f474af81d3b127ddde44bd9ed2ec36b0a29301d314a50f1dd69f2a0094.jpg)
 
 This card, as many have guessed, was called Silver Arrows in design.
 
-![](https://i.ormos.uk/66/7b/667b0a3f15b2d43545e00ba9eda286223630b2b9028dc6e8249ccf538686be01.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card13b.jpg)
+![](https://i.ormos.uk/66/7b/667b0a3f15b2d43545e00ba9eda286223630b2b9028dc6e8249ccf538686be01.jpg)![](https://i.ormos.uk/21/07/2107803c582a9ca8234962e8774f7d35b29b00f98b46a513db05a6b8178b467d.jpg)
 
 I get to save one of my favorite stories for last. The *Dark Ascension* team designed two cards:
 

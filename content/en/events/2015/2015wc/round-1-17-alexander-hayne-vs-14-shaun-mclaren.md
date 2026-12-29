@@ -62,7 +62,7 @@ Hayne's been on quite a tear in the past season, clocking an alarming 42 uncappe
 
 With that victory, it means that the upcoming World *Magic* Cup in Barcelona will mark the second time that both players will be representing Canada.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r1_hayne_mclaren.jpg)  
+![](https://i.ormos.uk/40/ec/40ec47e4e7b87119f255c5b53065cd2d535b48ecc61ea005dd2fc3ac8bd384f6.jpg)\
 *The two Canadian Pro Tour champions Alexander Hayne and Shaun McLaren faced off in the first round of the 2015 World Championship.*
 
 "This match kind of decides who calls the shots at the World *Magic* Cup!" exclaimed Hayne with his trademark smile.
@@ -89,7 +89,7 @@ With that, they proceeded to roll the die, and Hayne won the right to play first
 
 Hayne could only put up [Dragonsoul Knight](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonsoul+Knight) and [Lorescale Coatl](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorescale+Coatl), the latter which McLaren promptly killed with [Grim Affliction](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Affliction). At the cost of losing a couple of smaller dorks, McLaren attacked with his team on successive turns to reduce Hayne down to 2 life.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r1_mclaren.jpg)  
+![](https://i.ormos.uk/f9/b8/f9b8054b64148a493f0e8da4369cc692906199cc874aa50a354d4b3c2f2cfd59.jpg)\
 *McLaren offers up a start that leaves Hayne grim.*
 
 Hayne tried to restore balance to the board, creating a zoo on his side with [Bestial Menace](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bestial+Menace) and [Plaxcaster Frogling](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxcaster+Frogling). That's one Elephant, one Wolf, one Snake, and a Frog Mutant for those counting the variety of animals at home.
@@ -102,7 +102,7 @@ A Mountain helped Hayne cast [Burst Lightning](https://web.archive.org/web/20150
 
 Despite Hayne's creatures being very powerful, they were not numerous. His army of three was quickly outnumbered.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r1_hayne.jpg)  
+![](https://i.ormos.uk/0c/9f/0c9fd9ae0820195074902bc6bf6de0b92533d3da599d6c4791b595b89707cded.jpg)\
 *Hayne does his best to fight back against a small but sprawled army.*
 
 McLaren showed off how powerful convoke was, flooding the board with [Spectral Procession](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) and [Scatter the Seeds](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds). He pulled ahead with [Lodestone Golem](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Golem) and [Kozilek's Predator](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Predator).

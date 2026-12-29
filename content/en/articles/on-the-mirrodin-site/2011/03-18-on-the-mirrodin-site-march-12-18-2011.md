@@ -57,11 +57,11 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 **Forest** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/activity/da670_alloymyr.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Alloy Myr</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/49/ea/49eaa12182b1a42832b7ac1dae6dd3a8c4bdfdb79e8f6fceaa991ba301088af0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Alloy Myr</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/activity/da670_darksteelrelic.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Darksteel Relic</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/50/87/5087bd49b0289e039694d57e5e34e9bd33d5b071c08580389e73ce009f712117.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Darksteel Relic</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -77,4 +77,4 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 **Forest** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/activity/da670_brutalizerexarch.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brutalizer Exarch</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/14/fe/14fe90055564cb2447f9ebdae22b4d333752633534eb2c46b18631e1e47e9fac.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brutalizer Exarch</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>

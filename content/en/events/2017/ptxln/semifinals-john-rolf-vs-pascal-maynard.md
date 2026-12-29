@@ -75,7 +75,7 @@ One of the innocuous but important cards in the matchup was [Sacred Cat](https:/
 
 The Angel fell to [Lightning Strike](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), but a second Angel soon followed. It too fell to a removal spell, but the Servos left behind were enough to leave a mark. However, Hazoret and then an eternalized [Earthshaker Khenra](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra) forced chump blocks from the tokens, leaving Maynard on the back foot after an otherwise impressive start.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-2939.jpg)  
+![](https://i.ormos.uk/a8/0d/a80d1af34bf5ca9195ff06f649e6804156899f2a8518e2ba5cf1fb9a9d8f051a.jpg)\
 *John Rolf (pictured) hoped to get off to a quick start against Pascal Maynard.*
 
 But a [God-Pharaoh's Gift](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) changed all that, and when [Angel of Invention](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) returned bigger and badder and still with lifelink, Rolf had seen enough. He picked up his cards and the pair was off to Game 2.
@@ -90,7 +90,7 @@ The third game was when Rolf finally found a one-drop, in this case [Bomat Couri
 
 With no third land, a [Sacred Cat](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Cat) that couldn't gain life, and cards piling up underneath the [Bomat Courier](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier), Maynard found himself deep in the hole. A third land and [Champion of Wits](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+Wits) was his best attempt to dig out, but without a fourth land he was forced to concede as Rolf got on the board.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-2916.jpg)  
+![](https://i.ormos.uk/ed/46/ed46b4a64d24eb70c84a97b55d3711e53766cae334896710a86382f762b7224f.jpg)\
 *Pascal Maynard would look to seal the deal in Game 4.*
 
 Maynard had the play for Game 4, but he also didn't have anything to cast on the first or second turn, while Rolf curved [Soul-Scar Mage](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage) into [Kari Zev, Skyship Raider](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider). Champion of the Wits was his first action, though he wasn't able to discard either a creature or [God-Pharaoh's Gift](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) into the graveyard.
@@ -103,7 +103,7 @@ Still, it was enough for Maynard to take [Rampaging Ferocidon](https://web.archi
 
 [Angel of Invention](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) was the perfect response, though, as Maynard couldn't kill Chandra but was able to clear two of Rolf's creatures before following up with another [Champion of Wits](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+Wits) to continue sculpting his hand. Getting aggressive, the Canadian fired up [Hostile Desert](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostile+Desert) and served with most of his team, leaving just [Champion of Wits](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+Wits) and a token back to block. Rolf's last card in hand was [Abrade](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) to remove [Angel of Invention](https://web.archive.org/web/20171105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention), but when his draw step failed to get him back in the game, he extended his hand as Pascal Maynard advanced to the final of Pro Tour *Ixalan*.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-2962.jpg)  
+![](https://i.ormos.uk/8e/74/8e7416ef8e7a2c2d8ed00275e46f08139e977876201ba26d0af80718d1141a1a.jpg)\
 *John Rolf (right) offered Pascal Maynard (left) the handshake to congratulate him on his win.*
 
 As the players chatted after the match, while the cameras flashed and Maynard prepared to move on to the finals, he summed his day up succinctly.

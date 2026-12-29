@@ -70,7 +70,7 @@ Lipp started off curving out perfectly, summoning [Noose Constrictor](https://we
 
 At the end of turn Ksandr used the Skaab's discard ability to put [Emrakul, the Promised End](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) into the graveyard and then, clearly under Liliana's influence, used [Rise from the Grave](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) to zombify the enormous Eldrazi. Lipp held out another turn to witness Ksandr cast a follow-up [Tamiyo, Field Researcher](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+Field+Researcher), then Lipp conceded.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_finals_ksandr.jpg)
+![](https://i.ormos.uk/54/86/5486334291690fe3c727b526ad54ad47d30fdefd90d2a094848c49c7e230d169.jpg)
 
 **Ksandr 1 - Lipp 0** 
 
@@ -80,7 +80,7 @@ Lipp rushed the Bloodbrair and [Drogskol Captain](https://web.archive.org/web/20
 
 Ksandr cast a [Stitchwing Skaab](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitchwing+Skaab), a card that had been over-performing in the control deck. Lipp summoned an [Extricator of Sin](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extricator+of+Sin), sacrificing his soldier to upgrade it to a 3/2 eldrazi, then smashed his team in. Ksandr fell further and further behind until he conceded.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_finals_lipp.jpg)
+![](https://i.ormos.uk/2a/75/2a7521552ecd351e815dd5d73ae76a7c8a7c88fca6d67de1ae9f9c508522922c.jpg)
 
 **Ksandr 1 - Lipp 1** 
 
@@ -92,6 +92,6 @@ Ksandr cast Tamiyo, tapping down the Outrider and Shieldmate; however Lipp was h
 
 With Tamiyo dead and his battlefield clear, Ksandr was against the wall. He attempted to kill the [Lupine Prototype](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lupine+Prototype) with a [Root Out](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Root+Out), but Lipp used the [Lunarch Mantle](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lunarch+Mantle) to sacrifice it in response in order to prevent Ksandr from gaining a Clue Token. Ksandr passed the turn. Lipp attacked into Ksandr's empty board and it was all over; Lipp had won.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_finals_shake.jpg)
+![](https://i.ormos.uk/8b/3e/8b3ef3253bb53f50c310c84685df6f77b0772a54922a9c02b39c84505c4d76cd.jpg)
 
 **Ksandr 1 - Lipp 2**

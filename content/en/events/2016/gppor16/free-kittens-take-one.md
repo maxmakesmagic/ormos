@@ -65,7 +65,7 @@ At GP Portland, Botelho is still running [Demonic Pact](https://web.archive.org/
 
 "Now [Demonic Pact](https://web.archive.org/web/20160814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact) gets to be a huge amount of value, and your win condition, so the deck got even better," Botelho said. "And honestly, the art on [Harmless Offering](https://web.archive.org/web/20160814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harmless+Offering) made me want to see if I could bust it."
 
-![](http://media.wizards.com/2016/events/gppor16/gppor_kittens_pact.jpg)
+![](https://i.ormos.uk/14/65/1465f0da70ffeb50b060de2c4d254dfdfc938cedb5067dad5450455d64483651.jpg)
 
 Grixis Cat Pact - or Kitty Pact, as Botelho calls it - has a flexible game plan, but when facing an opponent playing an Emrakul, giving away a [Demonic Pact](https://web.archive.org/web/20160814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact) as quickly as possible becomes a top priority. That's because an opponent who takes Botelho's turn via and Emrakul can choose the "you lose the game" mode on [Demonic Pact](https://web.archive.org/web/20160814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact), no matter how many other modes are left.
 
@@ -91,7 +91,7 @@ Botelho has enjoyed playing the deck this weekend and is still learning some of 
 
 "I think it's a deck that requires a lot of practice, because there are loose hands you can keep, and bad hands you can keep, but it also mulligans well. Figuring out what I'm supposed to mulligan, and what I can afford to mulligan and what match-ups to do it in has been the biggest thing."
 
-![](http://media.wizards.com/2016/events/gppor16/gppor-kittens-botelho.jpg)  
+![](https://i.ormos.uk/ba/53/ba53b3c00976152b238a260095e305a45d6497a153b725a13f29bc7490b0299e.jpg)\
 *Chris Botelho* 
 
 Botelho's enjoying making not-so-harmless offerings at GP, and hopes to see more people doing the same in the coming weeks.

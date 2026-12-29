@@ -60,7 +60,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 4 teams for 
 
 **![](https://i.ormos.uk/c0/b9/c0b9a13977bc8c90a5f30261748969bd059ca8f86365255a62fee1959626da98.jpg)**
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_nass.jpg)**Matthew Nass
+### **![](https://i.ormos.uk/e8/18/e818bfa48f17e121ee72ef8df916f3f32beb0dcf8d7c576bb79c05ad7d9749cd.jpg)**Matthew Nass
 
 **Age:** 24
 
@@ -88,7 +88,7 @@ Forced me to splash [Baloth Null](https://web.archive.org/web/20160313000000/htt
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_pardee.jpg)**Samuel Pardee
+### **![](https://i.ormos.uk/4f/ee/4feea73e31bd7f6425354a150a4810cbe43bf007497d3da95f521333268c1fb5.jpg)**Samuel Pardee
 
 **Age:** 26
 
@@ -118,7 +118,7 @@ Help build great decks and give me the red deck both times.
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_wilson.jpg)**Jacob Wilson
+### **![](https://i.ormos.uk/c2/68/c268e5128ec467afd49b5e5fbc34ad0610fa6d276b7b0340d794b649b8f93126.jpg)**Jacob Wilson
 
 **Age:** 20
 
@@ -154,7 +154,7 @@ Win.
 
 **![](https://i.ormos.uk/27/40/274011213225348dcffc92ad9d81436ecea9b62fa9a0031722aeeee703cb85d7.jpg)**
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_severa.jpg)**Matt Severa
+### **![](https://i.ormos.uk/88/87/8887c8c66c6e6577eed1c1f57801de4886f6e40ce11650197639858163a47438.jpg)**Matt Severa
 
 **Age:** 36
 
@@ -181,7 +181,7 @@ Win matches.
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_cohen.jpg)**Justin Cohen
+### **![](https://i.ormos.uk/7c/e7/7ce7b7aaa8018c185e096872ca724c982d9ef38aab5928ded2e8018e2431d2d4.jpg)**Justin Cohen
 
 **Age:** 30
 
@@ -212,7 +212,7 @@ Win most of their matches.
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_hron.jpg)**Mike Hron
+### **![](https://i.ormos.uk/41/ab/41ab8f5841bff2bbc06364f7bd470b41d82078fa383719a7b4001e2e9355fa9d.jpg)**Mike Hron
 
 **Age:** 36
 
@@ -248,7 +248,7 @@ Build all the Sealed decks.
 
 **![](https://i.ormos.uk/ca/51/ca51c4a4373e4403de5ab5ec278a30c5b905d07ff8b2a250ee1e48d0de5b63f1.jpg)**
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_turtenwald.jpg)**Owen Turtenwald
+### **![](https://i.ormos.uk/c1/b8/c1b8ad779f8c120fe1589efcd2edfaea0374db3a3977f779b4ac206ec0a32a94.jpg)**Owen Turtenwald
 
 **Age:** 26
 
@@ -267,7 +267,7 @@ Build all the Sealed decks.
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_jensen.jpg)**William Jensen
+### **![](https://i.ormos.uk/44/c9/44c9eca7cdaa29764c80f849c912a50cc7d3fa52824e78848fd9fc04b6c51c88.jpg)**William Jensen
 
 **Age:** 33
 
@@ -286,7 +286,7 @@ Build all the Sealed decks.
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_duke.jpg)**Reid Duke
+### **![](https://i.ormos.uk/87/9d/879d5ede39621669f1b7b0b2d5f01233cbf0d7571fade5909ea4dd0d17121f0e.jpg)**Reid Duke
 
 **Age:** 26
 
@@ -308,7 +308,7 @@ Build all the Sealed decks.
 
 **![](https://i.ormos.uk/84/be/84bea5708e48179d3b5192d401a64713152bb73395b961e383797dda2ecddfa0.jpg)**
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_spaulding.jpg)**Ian Spaulding
+### **![](https://i.ormos.uk/cd/98/cd98ab56dc193216a3c8e2526af6dc16181353effb8638862e3f9f56f928e9f2.jpg)**Ian Spaulding
 
 **Age:** 36
 
@@ -327,7 +327,7 @@ Build all the Sealed decks.
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_hoaen.jpg)**Richard Hoaen
+### **![](https://i.ormos.uk/97/af/97af7c286ad5c45a3466ce123014b858462bb59933a4267af2291ba6358df9c6.jpg)**Richard Hoaen
 
 **Age:** 30
 
@@ -346,7 +346,7 @@ Build all the Sealed decks.
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdc16/t8_martell.jpg)**Tom Martell
+### **![](https://i.ormos.uk/bb/d0/bbd00065786aaec2c6baeb4e73f7d529f0f487882fd0ecaa4861340e3d6a4b7f.jpg)**Tom Martell
 
 **Age:** 33
 

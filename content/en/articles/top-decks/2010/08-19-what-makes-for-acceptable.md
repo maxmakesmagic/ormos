@@ -180,7 +180,7 @@ This is Opening Hand Week.
 
 I had a couple of different ideas about what I might write about for this week. One of them was a "gauntlet" or SWOT-type article leading into [U.S. Nationals](/en/articles/event-coverage/undated/2011-united-states-national-championship) (which is this weekend, and my "big event", personally, for the year); or I was thinking about maybe writing about the results from [China Nationals](/en/events/2010/chnat10/lu-crowned-champ-in-china).
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/td/td104_bill.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bill Stark</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/69/e2/69e2e91304fe4db577012525223b2fb14a8e63be35be64c6b1b9bd2ee90dd902.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bill Stark</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 But Bill Stark sent me a Facebook message about the deck he used to make the Top 8 of Grand Prix–Columbus, the Legacy event that Steve Sadin won a couple of years back. Because, of course, it's Opening Hand Week and Bill had something to say about opening hands.
 
@@ -348,7 +348,7 @@ Apprehension about what should be "clear" mulligans comes from this same level o
 
 ### 1\. The Basic Mulligan Model—Keep Hands With Two or More Lands
 
-![](http://media.wizards.com/images/magic/daily/td/td104_mountains.jpg) 
+![](https://i.ormos.uk/73/49/73490f9827d12a879ccea94aa48455b718d2e5f58c7b8663c0cf6d905c96ca2b.jpg)
 
   
 
@@ -360,7 +360,7 @@ Remember that the original (pre-Pro Tour–Paris 1997) mulligan rule was that pl
 
 Not only can you not play any of your cards, you are *nowhere near* being able to play any of your spells! If you lucksack into a black source you can play a Blightning (maybe on turn three, maybe not) ... but after that? 
 
-![](http://media.wizards.com/images/magic/daily/td/td104_blight.jpg) 
+![](https://i.ormos.uk/12/4f/124febfc5c361f5703a12d43d6b2253da078ad7b75df5d2214630124b383cab9.jpg)
 
   
 
@@ -518,7 +518,7 @@ I have played a lot of ramp the past few weeks. I think that in the current Stan
 
 The two most well-known general rules for evaluating opening hands include shipping the ones that don't have two lands and shipping the ones that don't fall into whatever strategic model your match-up requires, but there are loads that come with experience, or only have to do with particular decks. Additionally, there are decks that can theoretically operate without a particular element (similar to what we talked about in the previous point), but don't operate *as well.*
 
-![](http://media.wizards.com/images/magic/daily/td/td104_Fauna_Shaman.jpg) 
+![](https://i.ormos.uk/00/04/0004b8c75de1c2a6d3c5b69e31f3a3d06a5571131be07611a3aeb69fefcec9b0.jpg)
 
   
 
@@ -537,7 +537,7 @@ You might—depending on which two spells you've got—also mulligan many five-l
 
 ### Some Combo Decks—Keep Any Hand With Lands and Spells
 
-![](http://media.wizards.com/images/magic/daily/td/td104_sleight.jpg) 
+![](https://i.ormos.uk/7b/0d/7b0da6c232f35331a8262010c1553dfccd02994b37939849daa81820f4de5963.jpg)
 
   
 

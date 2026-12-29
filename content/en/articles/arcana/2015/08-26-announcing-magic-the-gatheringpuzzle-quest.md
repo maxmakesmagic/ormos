@@ -61,7 +61,7 @@ archive_source:
   sha256: 5dbe6cdedef3055213be7fd000978e884de3d09588cf1f8c0c5ffb2b68da95ae
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/MTG-PQ-LOGO-New.png)
+![](https://i.ormos.uk/17/b0/17b06ebf59b2ae5ac766c820ee4da4a20a107cff7b63953ad3712cc47a97a979.png)
 
 *Magic: The Gathering—Puzzle Quest* blends the hypnotic match-three puzzle elements of the popular *Puzzle Quest* franchise with the strategic gameplay and expansive lore of the groundbreaking *Magic: The Gathering* trading card game.
 
@@ -75,4 +75,4 @@ render_recovery: []
 
 For more information on the upcoming worldwide launch of *Magic: The Gathering—Puzzle Quest*, please follow us on Twitter [@MtGPuzzleQuest](https://twitter.com/MtGPuzzleQuest) or like us on Facebook at [facebook.com/MagicPuzzleQuest](https://www.facebook.com/MagicPuzzleQuest) for further updates and details.
 
-![](http://media.wizards.com/2015/images/daily/New-Puzzlequest-keyart.jpg)
+![](https://i.ormos.uk/28/00/28007ec892e959fe1bf0f4074e0dcb84a8acad9d856c0ea5ae489eaf1dd6df25.jpg)

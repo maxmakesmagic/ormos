@@ -101,7 +101,7 @@ As part of the April 7 game update, we are planning to rebalance a number of car
 
 The next Arena Open kicks off on Saturday, April 16. This two-day event will feature competition in the Historic format, and all participants will receive the Neon Samurai card sleeve:
 
-![](https://media.wizards.com/2022/images/daily/sleeve_neon_samurai.png)
+![](https://i.ormos.uk/66/28/66281170583101e13e819d807b93504b086127bb412dbe6b0d622c35f7ce76fd.png)
 
 Check out [the Arena Open page](/en/articles/feature/2022/03-30-april-2022-arena-open-historic) for details!
 

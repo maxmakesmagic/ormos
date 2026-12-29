@@ -58,7 +58,7 @@ It's a whole other level! My goal was only to make Day 2. Of course I wanted to 
 
 Yes just barely. Round 6 at 2-3 I played a match against the great William Jensen. It went three games but I won, that was a big victory for me. After that I thought 'Okay, I can do this'.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/Diaz_team.jpg)  
+![](https://i.ormos.uk/66/08/66088ae244c4c1b985e3c3d47d90f249b02751c0b68700f735f3f28b3b1850ce.jpg)\
 *Bruno Diaz, left, with teammates Paulo Cabral and Hugo da Costa* 
 
 **You ended the tournament 117th with a 9-7 record. What were your thoughts then?**

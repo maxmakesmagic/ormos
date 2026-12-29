@@ -64,7 +64,7 @@ Many of Europe's biggest stars had already embarked on their voyage across the s
 
 In fact, when I checked the attendance list of Grand Prix Liverpool for players with three byes, I saw one of the lowest numbers yet, with but four entries. No Hall of Famers and only two Platinum and Gold pros each decided to make a stop in England's northwest on their way to the wild west: (3) Márcio Carvalho and (13) Javier Dominguez, last year's and this year's runner-up at the World Championship; as well as Federico del Basso and Matteo Moure, members of the newly-founded team La Perla Nera.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_d1summary1.jpg)
+![](https://i.ormos.uk/a2/aa/a2aacf420801322618b3aba13e9ec76fb4b4f20ee6e312a9040b12f9edadb62b.jpg)
 
 Four pro players in a veritable sea of 1,209 competitors: that was an almost unprecedented low. But to be fair, only current pro levels figured into this. Grand Prix Liverpool wasn't lacking in talent, not really. I counted no less than fifteen former GP champions with at least seventeen GP trophies among them—David Brucker, Carmine D'Aniello, Thomas Enevoldsen, Daniel Gräfensteiner, David Larsson, Fabien Li, Rosario Maij, Mitchell Manders, Samuel Marti, Kayure Patel, Christian Seibold, Helmut Summersberger, Ricard Tuduri, Arjan van Leeuwen, Yusuf Kemal Vefa—plus Pro Tour champions Remi Fortier and Jan-Moritz Merkel!
 
@@ -76,7 +76,7 @@ So when Pro Tour *Aether Revolt* quarterfinalist Jan Ksandr suggested that this 
 
 "You mustn't try to build an *Ixalan* Draft deck," was the central piece of advice Christian Seibold had with regards to *Ixalan* Sealed Deck construction. The Pro Tour quarterfinalist, Grand Prix finalist, and Grand Prix champion stressed the difference in tempo between the two formats, which was probably even more pronounced than usual.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_d1summary2.jpg)  
+![](https://i.ormos.uk/c2/5d/c25de18566d79b3cbdff92da956825b48440dea667ddfd30133df31b2c991820.jpg)\
 *Christian Seibold*
 
 "You have to look for synergies specific to Sealed Deck where it's not so much about an aggressive tribal curve but rather about something like treasures," said Seibold. "To give an extreme example, you could have a blue-black deck heavy on treasures and splashing [Regisaur Alpha](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regisaur+Alpha).
@@ -87,7 +87,7 @@ So when Pro Tour *Aether Revolt* quarterfinalist Jan Ksandr suggested that this 
 
 "The biggest difference between Booster Draft and Sealed Deck is that the big cards are actually good here," said (13) Javier Dominguez. The Platinum pro came fresh off a second-place finish at the World Championship and was already winning again. His Round 4 feature match was a case in point, as he activated [Conqueror's Foothold](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conqueror%27s+Foothold) over and over again and succesfully buried his opponent in card advantage.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_d1summary3.jpg)  
+![](https://i.ormos.uk/a4/38/a438eda61b0b0418d463d1b1b9f2a07974209f43f6d1a99519cf6592d2706ee1.jpg)\
 *(13) Javier Dominguez*
 
 "[Conqueror's Galleon](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conqueror%27s+Galleon) is one of those cards I don't like in Draft. It's okay, maybe good in a few games," said Dominguez. "But it's actually awesome in Sealed!"
@@ -96,7 +96,7 @@ Dominguez also mentioned his fondness for treasure tokens, specifically in Seale
 
 "Sealed Deck is somewhat random. You want to open bombs and you want synergy and you don't want to be too slow either," said two-time GP Top 8er, and one-time winner, Mitchell Manders.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_d1summary4.jpg)  
+![](https://i.ormos.uk/f9/20/f9200410fd91c539bfffe701093cea985c7bf4680c3834d9ee56bcc34167ff12.jpg)\
 *Mitchell Manders*
 
 "You could say you want synergy and power. In Booster Draft, on the other hand, you want synergy and tempo. Auras and cheap tricks like [Skulduggery](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulduggery) are often better than removal," Manders continued, "while in Sealed Deck it's exactly the other way around."
@@ -105,7 +105,7 @@ One familiar card name was also mentioned by Manders: "[Contract Killing](https:
 
 Alessandro Lippi, who had three Grand Prix Top 8s to his name from a couple of years ago, had recently made his way back to the Pro Tour via a Regional Pro Tour Qualifier, and had just now defeated Manders in an early feature match, chimed in with: "[Bright Reprisal](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bright+Reprisal). [Bright Reprisal](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bright+Reprisal) is another one of these cards the value of which changes a lot between Draft and Sealed."
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_d1summary5.jpg)  
+![](https://i.ormos.uk/ab/c7/abc717d87cc42a1931065a529552286db6eb6cd8f13b80edce51f5145d6ab7cc.jpg)\
 *Alessandro Lippi*
 
 Manders was quick to concur, "Yes, I'll usually sideboard the card in Draft, but start it in Sealed." Gold pro Federico del Basso was skeptical and said, "I think [Bright Reprisal](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bright+Reprisal) is always unplayable in Draft."
@@ -114,7 +114,7 @@ Lippi didn't want to go that far, but stated, "There aren't many aggro decks in 
 
 Del Basso, meanwhile, wanted to stress that he simply adored the Limited format. "It's very beautiful. Really beautiful. When drafting the solution is to find the open tribal deck, but I also played a lot of Sealed and here it's more about the interaction of cards ..."
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_d1summary6.jpg)  
+![](https://i.ormos.uk/cd/10/cd10b3e827371309e28b1100f99fb35cc27c5daa0dc79ed932a881463011081a.jpg)\
 *Federico del Basso*
 
 Del Basso explained that Sealed Deck construction often came down to a mix and match between various tribes and their payoff cards. "And if you don't get enough in your colors, treasures allow you to splash something. This is definitely part of the beauty of the format."
@@ -129,7 +129,7 @@ To add insult to injury, and to complete the dream start, Coors gave his [Carnag
 
 And smiled.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_d1summary7.jpg)  
+![](https://i.ormos.uk/16/cf/16cf9e1da93c4a0f2a487ac3efe996b2d01a64abbc5d7c4e31b54483355cf783.jpg)\
 *Raphael Coors, [Carnage Tyrant](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant), [Mark of the Vampire](https://web.archive.org/web/20171028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+the+Vampire)*
 
 ### **THE CREW OF THE BLACK PEARL**
@@ -138,7 +138,7 @@ Most of the big pro teams had already departed for the States. But one rowdy cre
 
 Under this name, five of Italy's most succesful players of the past couple of years had recently banded together and signed up for the Pro Tour Team Series. Their sixth, Brazilian Carlos Alexandre dos Santos Esteves, was absent, but other than that the crew was complete:
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_d1summary9.jpg)  
+![](https://i.ormos.uk/8e/85/8e8506d27aa2f860a8df9656d4d490fa4f8d799ad5c2b5e73cf3c036bac29e74.jpg)\
 *Front: Gold pros Federico del Basso and Matteo Moure; back: three-time GP Top 8er Alessandro Lippi, five-time GP Top 8er and Pro Tour quarterfinalist Marco Cammilluzzi, and GP champion Carmine D'Aniello*
 
 And unlike some teams, these five also did all of their testing with each other. When I asked del Basso to this effect, he looked at me sideways and said, "Of course. I mean, come on, we're all Italians."
@@ -147,7 +147,7 @@ And unlike some teams, these five also did all of their testing with each other.
 
 With *Ixalan* around for about a month by now, it was time for players to take inventory, to re-evaluate what was working and what wasn't. I asked several of the more notable players for cards which had surprised them.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_d1summary8.jpg)  
+![](https://i.ormos.uk/61/37/613753d5eb4eaef312774d2cba338d3567e42ebcfdd50e863a2d9b4f1b5d0b5f.jpg)\
 *Jan Ksandr*
 
 "All the Auras are way better than I expected," said Pro Tour *Aether Revolt* quarterfinalist Jan Ksandr. "Overall, the removal is worse; it's so expensive! Good creatures often are more important than good spells."
@@ -182,7 +182,7 @@ Another recurring theme were the Auras ...
 
 After nine rounds, only three of the original 1,209 competitors still sported an undefeated record of 9-0. They were destined to lead the field, cut down to 360, into the second day. Learn more about them, their decks, and their day below!
 
-**![](https://media.wizards.com/2017/events/gpliv17/d1_un_bennett.jpg)Name:** Alfie Bennett
+**![](https://i.ormos.uk/f6/05/f6050c50d3b5317b68d4ede35c273d5c1a36d6a3c63ea3b18da9ed5ebfaacf5e.jpg)Name:** Alfie Bennett
 
 **Age:** 17
 
@@ -212,7 +212,7 @@ Killing someone with their own land using [Entrancing Melody](https://web.archiv
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpliv17/d1_un_purvis.jpg)Name:** Marc Purvis
+**![](https://i.ormos.uk/e2/4a/e24a31699021e84dc248dd51891e67ca63bc0003fc9ec5ea6fc974329941b65e.jpg)Name:** Marc Purvis
 
 **Age:** 25
 
@@ -242,7 +242,7 @@ Beating Márcio Carvalho to make it to 6-0 to make Day 2.
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpliv17/d1_un_sarap.jpg)Name:** Karl Sarap
+**![](https://i.ormos.uk/c2/7b/c27bbe02c298ce06253229b225ef85bc5e4e3e1fc0673461aca6e7162ba241c9.jpg)Name:** Karl Sarap
 
 **Age:** 26
 

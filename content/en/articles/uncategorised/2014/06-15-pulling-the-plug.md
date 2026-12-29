@@ -72,7 +72,7 @@ I wanted to know how hard it was for him to adapt to the different environment a
 
 "Oh, and I'm really looking forward to Vintage on **Magic Online**! It's gonna give me something new to do." 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/dmitryi-butakov.jpg)
+![](https://i.ormos.uk/f7/91/f7915571c1799de33ca631f936aa0119958995bc76dab0babd1d537430557e5c.jpg)
 
  *Dmitryi Butakov is taking the **Magic** World by storm!* 
 

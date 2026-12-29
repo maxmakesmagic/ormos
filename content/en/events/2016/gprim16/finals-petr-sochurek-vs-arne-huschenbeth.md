@@ -64,7 +64,7 @@ The matchup here was the dreaded Bant Company mirror, something that, curiously,
 
 # The Games
 
-![](http://media.wizards.com/2016/events/gprim16/f_huschenbeth.jpg)  
+![](https://i.ormos.uk/a7/d2/a7d28caa7bd8d720e3c96c910f0f0011889d86235ad367d6310e9a975dab90bc.jpg)\
 *Arne Huschenbeth* 
 
 As per the usual script, the board quickly filled with creatures. Something of a stalemate developed and it came down to various card advantage engines for anyone to get ahead. Huschenbeth had [Nissa, Sage Animist](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist) and [Jace, Telepath Unbound](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) active first, while Sochůrek did his best to keep up with his own Nissa and [Tireless Tracker](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker).
@@ -93,7 +93,7 @@ This meant Sochůrek could only really attack with his [Duskwatch Recruiter](htt
 
 At this point several spectators wandered off, with the intention to come back for the third game ...
 
-![](http://media.wizards.com/2016/events/gprim16/f_sochurek.jpg)  
+![](https://i.ormos.uk/86/c7/86c731c89f02261da8ced1620bb1bda5ae3728656c39ce0d462232e9b1232313.jpg)\
 *Petr Sochůrek* 
 
 Yet Huschenbeth was hanging on. He cast [Collected Company](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) from his graveyard, found [Sylvan Advocate](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) and Reflectror Mage, bounced [Spell Queller](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller), thus got to cast another [Collected Company](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), found another [Reflector Mage](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) ... and suddenly Sochůrek had no creatures at all on the battlefield anymore.
@@ -114,4 +114,4 @@ To summarize: Arne Huschenbeth resolved his first spell on turn five. He went to
 
 "I'm shaking all over," said the newly minted Grand Prix champion, moments before being lifted into the air by his friends and supporters ...
 
-![](http://media.wizards.com/2016/events/gprim16/f_end.jpg)
+![](https://i.ormos.uk/79/54/795422e29f9f77a748335973673c606a416fb7412e62516374b01a32b8586ca5.jpg)

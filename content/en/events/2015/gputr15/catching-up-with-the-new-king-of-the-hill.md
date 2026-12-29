@@ -63,7 +63,7 @@ For most of the first day in Utrecht, Patrick Dickmann had been the King of the 
 
 I caught up with the 26-year old Minsk native to talk about his Sealed deck, his expectations when building it, and how it performed on his way to becoming King of the Hill. As it turned out, this was not only his best performance at a Grand Prix but also the first Grand Prix he had ever played in.
 
-![](http://media.wizards.com/2015/events/gputr15/king_Vladimir-Makovski.jpg)
+![](https://i.ormos.uk/47/da/47da8192edcd57fe1f6d48c7ede0d7ec4210cb8bd084e28d3771a4f5471a4176.jpg)
 
 “I started playing *Magic* about two years ago, so this is my first big tournament. It feels incredible to do so well on the first day. It was very unexpected, but then again it was Sealed Deck, so anything could happen. If you open a good pool you can go a long way,” he said.
 
@@ -71,7 +71,7 @@ When Makovski isn't playing *Magic*, he's a project manager at a software compan
 
 “First I thought it looked like an average deck. I knew I had good removal spells, but I really thought I was lacking creatures. It had some good ones, like [Wilt-Leaf Liege](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege) and [Creakwood Liege](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creakwood+Liege), but cards like Overwhelming [Stampede](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampede) need a critical amount of creatures to be as good as possible,” he said.
 
-![](http://media.wizards.com/2015/events/gputr15/king_Vladimir-Makovski,-round-10.jpg)
+![](https://i.ormos.uk/89/9f/899f799389a4d7a20398eed25755d432bd8828bb7c1e8bdc8097d513a88baa7c.jpg)
 
   
  He had indeed misjudged it, and when he started racking up wins he quickly realized the deck was a lot better than he had originally thought. The lack of sweepers in the format and being paired up mostly against slower midrange decks made Overwhelming [Stampede](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampede) an almost unbeatable trump. Makovski recalled that it won more than 60 percent of his games.

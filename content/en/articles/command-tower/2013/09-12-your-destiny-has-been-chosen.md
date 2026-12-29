@@ -174,7 +174,7 @@ I don't believe in fate.
   
   
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_1_j1sfo99ud9.jpg) 
+![](https://i.ormos.uk/a3/f6/a3f68bde9bac5136aa9918e354ebd8e44ef6fa11384a9018e13186b21ad2d87c.jpg)
 
 Wheel of Fate | Art by [Kev Walker](https://web.archive.org/web/20130912000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev%20walker%22])
 
@@ -182,7 +182,7 @@ The idea that all choices are merely illusory is unsettling. That everything—f
 
 However, we don't live on Theros.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_2_j1sfov9ud9.jpg) 
+![](https://i.ormos.uk/9d/3c/9d3cde98d46b77a64ed6856a1a56c41aafbdbbfbcdb46914ba159995627ec303.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20130912000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daarken%22])
 
@@ -219,19 +219,19 @@ Building around a theme is a nebulous idea. There's no set recipe or fixed way t
 
 Triad of Fates is about one theme: controlling fate. I pivoted this into a straightforward goal: What are the things that interact with fate, in the **Magic** sense? 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_3_j1sfov9ud9.jpg) 
+![](https://i.ormos.uk/a4/ef/a4efdd78eb5a031871ad63f12e341823603722a0b01c00fadf85773fd5cf95ff.jpg)
 
   
 
 There's only one other card in the game that can put fate counters onto creatures: Oblivion Stone. It's already a handy way to wipe down the battlefield, but it now serves another purpose alongside the Fates. The usual activated-ability suspects of Illusionist's Bracers and Rings of Brighthearth also double up Triad of Fates's fate-counter settings. Since we're activating a creature, Lightning Greaves and Swiftfoot Boots speed fate along, although Ring of Valkas and Helm of Kaldra can do the same trick. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_4_2pdehtqikx.jpg) 
+![](https://i.ormos.uk/96/28/9628bf0a8d0b96a11e9ee7be9140f53679334173bc58b39fa1083a8a294cbbd1.jpg)
 
   
 
 Knowing the fate of all things is what the Fates do, so things that let us scry into the future fit perfectly. Crystal Ball and Viscera Seer are classics that will fit alongside new ways such as Temple of Silence. Scrying Sheets is a fascinating way to peek, and by going all-in on snow-covered basic lands, Terrain Generator lets us control our mana in ways opponents often can't. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_5_e7jhbo8j4g.jpg) 
+![](https://i.ormos.uk/e1/fa/e1fa5ad88ef93e9402ee411b80b5b889e9960956ef0d333716c3592fee5e99d7.jpg)
 
   
 
@@ -299,13 +299,13 @@ While Oren's picks overlaps somewhat with the others, grabbing at the fate-contr
 
 Who could forget Sun Titan? With its handy appearance in *Duel Decks: Heroes vs. Monsters*, the big titan that could is an excellent choice to getting back other things. I heard it's featured in [powerful combos](/en/articles/command-tower/2013/08-29-it-takes-two) too. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_6_f518kbh9a0.jpg) 
+![](https://i.ormos.uk/36/f4/36f4044b982c32ec33611ceeace91f76689a2f1c926b9795b382a0258a1d9f9a.jpg)
 
   
 
 Triad of Fates can flicker the lives of plenty of creatures, but having some help along the way to pull it off can't hurt. Flickerwisp is great offensively or defensively, and the applications available with Galepowder Mage and Restoration Angel are obvious too. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_7_rvb2xkuc8o.jpg) 
+![](https://i.ormos.uk/dc/c9/dcc9eccd7a7bbfd69d686d4b931a7956284614120388067eaad62adb321cf8a1.jpg)
 
   
 
@@ -313,7 +313,7 @@ Of course, there's more to controlling life than just creating. The fickle Fates
 
 Going beyond the Fates for more ways to end the lives of creatures quickly leads to cards like Martyr's Cause; Attrition; and Vish Kal, Blood Arbiter paired up with the quartet of death-deniers in Nether Traitor, Tenacious Dead, Reassembling Skeleton, and Bloodghast. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_8_ztqo2vyyu2.jpg) 
+![](https://i.ormos.uk/b8/ca/b8ca4950e0c0d2f587598ab9867b8e317adcbfdcb24f89ce0a501bec3232b9d5.jpg)
 
   
 
@@ -333,13 +333,13 @@ To make all of this life-ending business matter more, adding creatures that crea
 
 Grave Titan is another powerhouse token-maker to add to our mix, but creatures alone may not be enough. White Sun's Zenith; Increasing Devotion; Decree of Justice; Entreat the Angels; and even the new Elspeth, Sun's Champion will help us quickly bring life we control onto the battlefield (for all those *dying* effects we have thrown in). 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_9_d0d6zui5jv.jpg) 
+![](https://i.ormos.uk/b5/cb/b5cb850aa3a726e830c3d47cf0e6e1533b3cc0ff369357cf25db9d82c992457b.jpg)
 
   
 
 The ability to pull back that which has passed is also in the power of the Fates, and cards like Obzedat's Aid and Beacon of Unrest do it in style. Cashing in a creature that makes tokens, only to pull it back immediately, is a surprise opponents will learn to fear. More permanent ways to manipulate fate, such as Debtor's Knell and Cauldron of Souls, work well too. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct264_10_3ms90y0di9.jpg) 
+![](https://i.ormos.uk/fc/14/fc1436c6733ad7b3114d925e0fb51b4e96a40bec1674ade960222e2c42815e09.jpg)
 
   
 
@@ -483,14 +483,14 @@ Join us next week when we go for the Gods and all their fair minions. See you th
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140515230337/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros) 
+[![](https://i.ormos.uk/18/f5/18f52ef2554fdb34287a19560a100b834233667bf3758320f81b0c4fe4803b12.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/dc/ea/dcea57a3302af9bc26084178e0203cc27eaa7475c09614b8e6aadff81e8dfccf.png)](https://web.archive.org/web/20140515230337/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

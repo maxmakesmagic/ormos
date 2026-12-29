@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/ChannelFireball_Team2.jpg)
+![](https://i.ormos.uk/06/87/068725f1d70ad2a9d3a35a9c439663bf4724761b8f5cab977df66efc5ac61452.jpg)
 
 Already regarded as one of this season's super-teams, ChannelFireball is headlined by . . .well, everyone on the team, as by the time the next Pro Tour is under way, five out of six of the members of ChannelFireball will be Pro Tour Hall of Famers.
 

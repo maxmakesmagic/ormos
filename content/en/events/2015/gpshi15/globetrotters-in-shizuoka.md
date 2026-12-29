@@ -62,12 +62,12 @@ The *real* globetrotters, at least to me, are the players who came all the way f
 
 And so the 20-time Grand Prix Top 8 competitor from the Czech Republic did. He convinced his friends Ivan Floch and David Berka to book a ticket as well, and off they went.
 
-![](http://media.wizards.com/2015/events/gpshi15/Juza-Berka-Floch.jpg)  
+![](https://i.ormos.uk/14/56/1456f5fa3433f8212718a8aa8154312112174ef5c74e9dd329b725e29a9173ae.jpg)\
 *Martin Jůza (left), David Berka (middle), and No. 2 Ivan Floch (right)*
 
 In Manila, they met up with Christian Calcano, who had flown in from the opposite direction. “I have a friend in Manila where I could stay for several days, and I really like Japan: the people, the food, the culture, everything,” Calcano explained. “I probably wouldn’t be here if it was just one tournament, and back-to-back Asian GPs don’t happen all that often, but these tournaments allowed me to combine the two events in one trip. I am also playing my hundredth Grand Prix this weekend, so being able to do that at an awesome location was cool, too.”
 
-![](http://media.wizards.com/2015/events/gpshi15/Christian-Calcano.jpg)  
+![](https://i.ormos.uk/41/03/410364c9f04f07cdfca058e89b3b2510c3edb568e514aa7b52e640398653146e.jpg)\
 *A globetrotting Christian Calcano.*
 
 The Europeans and the American had a great New Year’s Eve celebration together in a bar in Manila with firework right in front of them, and then it was time for the Grand Prix. For Jůza and Calcano in particular, it worked out great, as both of them posted a Top 8 finish. But their finish wasn’t the only thing that stuck in their minds.
@@ -76,7 +76,7 @@ The Europeans and the American had a great New Year’s Eve celebration together
 
 After the Grand Prix, Calcano stayed for several days in Manila and visited a beautiful volcano before flying on to Japan. The European group, meanwhile, flew out to a different island. “After the GP, we left for Boracay, one of the Phillipine islands,” Martin continued. “It was really nice, with a beautiful beach. We stayed at a beach resort for three days. The weather was insane, too. I’m glad we did go.”
 
-![](http://media.wizards.com/2015/events/gpshi15/Borocay2.jpg)  
+![](https://i.ormos.uk/95/80/9580e4a43fa287560735ec259a75303a16ffb2a8ba7e74284400ba11efff942a.jpg)\
 *Boracay (picture credit Martin Jůza)*
 
 All of these locations sound great, but most of these players made the trip in a quest for pro points as well. Ivan Floch locked up Platinum for the next season with his money finish in Manila, while Calcano and Jůza increased their pro point totals in the hope of retaining their level in the pro player club: after Manila, Calcano went up to 19 points and Jůza hit 13 points.

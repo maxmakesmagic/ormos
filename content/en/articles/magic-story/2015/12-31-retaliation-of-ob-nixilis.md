@@ -97,7 +97,7 @@ Previous story: [Rise of Kozilek](/en/articles/feature/2015/12-09-the-rise-of-ko
 
 Standing on the floating rock next to Gideon, Nissa was at eye level with Ulamog's massive, bony faceplate. The impossibility of what they had just done threatened to send her off balance, but the cheers from the Zendikari below buoyed her up.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Aligned-Hedron-Network.jpg)
+![](https://i.ormos.uk/c1/1f/c11f0bc4f26f7fa2d664e4cb100a87414b70f79e2860896eefd95cc296e935d9.jpg)
 
 [Aligned Hedron Netwrok](https://web.archive.org/web/20151231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aligned+Hedron+Netwrok) | Art by [Richard Wright](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -115,7 +115,7 @@ But before she could make her advance, Jace pushed her attention toward the hedr
 
 She turned to face the land, looking to the rocky bluff, and she reached out for the soul of the world. She called, and Ashaya answered. The elemental rose with a determination Nissa had not yet seen in the world. With a hope that she had never before felt. Zendikar emerged ready, finally, for freedom.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_TOK_Ashaya-the-Awoken-World.jpg)
+![](https://i.ormos.uk/a2/0a/a20a293b1937d74c5514ab476f2a6f68a385c91577d89d23fa25248fc2f6a031.jpg)
 
 Ashaya, the Awoken World | Art by [Raymond Swanland](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -153,7 +153,7 @@ Nissa only saw the thick, pink tentacle after it had struck her. Ulamog.
 
 With the integrity of the prison compromised, he had been free to breach its border.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Ulamog-the-Infinite-Gyre.jpg)
+![](https://i.ormos.uk/4a/ec/4aeca024e7dc78446a664907b0990c6709d07e8812d19de9bb12b1d0c16edb64.jpg)
 
 [Ulamog, the Infinite Gyre](https://web.archive.org/web/20151231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Infinite+Gyre) | Art by [Aleksi Briclot](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -179,7 +179,7 @@ His anxiety didn't affect her. She stared at the water crashing below. It would 
 
 The demon...Nissa shook herself. The demon? All at once she felt him, felt the evil of the monster he was. He was here. She looked up. There he was. The demon she had faced back on Bala Ged, the one who had uprooted Khalni Heart, the one who had tried to destroy Zendikar. He had come back.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Ob-Nixilis-Reignited.jpg)
+![](https://i.ormos.uk/3b/e7/3be772fa8a5f8908ffa0ab3e4b2bb6330432abd45e1a333a46f9741e674582f7.jpg)
 
 [Ob Nixilis Reignited](https://web.archive.org/web/20151231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) | Art by [Chris Rahn](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -191,7 +191,7 @@ And something rose.
 
 Nissa turned to see a row of impossibly large, glistening black shards tearing through the ground. Even before the rest of the monster so much as breached the surface, Nissa knew she was looking upon a second titan. Kozilek. The demon had called yet another horror to ravage her world.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_NhORRpG3i5.jpg)
+![](https://i.ormos.uk/c7/57/c7574c2a46025164fc28825c9cb2e66f2672b5109de3cac354bbdbd63da106dc.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -207,7 +207,7 @@ She leapt down onto the thrashing seawall and raced toward the demon, her blade 
 
 As Kozilek rose, the seawall convulsed, the sea swelled, the land shook, and the Zendikari screamed. But that was all happening around Nissa, outside of her sphere of focus, beyond the rage that drove her forward. The only thing could see was the horrid demon, and the only thing she knew was that he was going to die.
 
-![](http://media.wizards.com/2015/images/daily/s70ry4r7_ePCPngt0pD.jpg)
+![](https://i.ormos.uk/e8/6a/e86a0054975c89356b0b2b94932cf50718a2c029a268ed963ed3515a004d4a63.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Lius+Lasahido%22%5D)
 
@@ -235,7 +235,7 @@ Nissa rolled away, tumbling across the ground as the rubble rained on her—blac
 
 "Alas," the demon said, "my plans must take priority. Zendikar falls." He gave a slight nod, and the spawn closed in on Nissa, driving chunks of rock up around her. "And Zendikar will die."
 
-![](http://media.wizards.com/2015/images/daily/s70ry4r7_MeLb2hvIL3.jpg)
+![](https://i.ormos.uk/82/12/8212e7db2d3e7622e7b9740e2f519b3aaff03dec19b5907fcdb2e8ebfb3fc755.jpg)
 
 Art by [Ryan Barger](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Ryan+Barger%22%5D)
 
@@ -269,7 +269,7 @@ Interesting. Someone was in my head. Unacceptable. Telepaths are the absolute wo
 
 I had a vague directional sense pointing me toward the intruder, hidden among the fleeing soldiers below. I hurtled to the ground like a comet and blasted away the Zendikari on impact with the muddy, brine-soaked ground. A blue-robed boy stood tall, unhurt but startled; he reflexively split into dozens of mirror images. Not a bad trick.
 
-![](http://media.wizards.com/2015/images/daily/VnlStEaAbl.jpg)
+![](https://i.ormos.uk/25/bd/25bdf45de22361a2257149d48ecba3d04f7847d63bc3f493f3328a34fb7a34c5.jpg)
 
 Art by [Victor Adame Minguez](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Victor+Adame+Minguez%22%5D)
 
@@ -283,7 +283,7 @@ I inclined my head to him slightly. "Ob Nixilis. A pleasure. Now, I would ask yo
 
 He interrupted me with a slash from his metal...quadruple...whip thing. Was he actually wielding a *sural*? Hadn't seen one of those in centuries, and never on Zendikar. Sural specialists tended to be extremely skilled, or entertainingly short-lived. I sidestepped the attack, annoyed.
 
-![](http://media.wizards.com/2015/images/daily/ldhrbw81ua.jpg)
+![](https://i.ormos.uk/aa/4e/aa4e201cdfc50c56a18cbb19ec821e40424cd24d14290fd5d670f3e36df2a804.jpg)
 
 [Gideon's Reproach](https://web.archive.org/web/20151231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Reproach) | Art by [Dan Scott](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -311,7 +311,7 @@ I used those seconds to get control of his right arm, locking it back behind my 
 
 I used my one good leg and my superior weight to pin him. He gritted his teeth, face splattered with the same mud that covered me, that covered all of us, that covered this miserable, doomed world. He channeled his focus to keep his shoulder from breaking. But I had him. I had him and he knew it.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_42DJIbUqFt.jpg)
+![](https://i.ormos.uk/b0/36/b036ef56258822a6b37d5ca7791267d100d209da6712a373dd4fda0628d01e4b.jpg)
 
 Art by [Cliff Childs](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 

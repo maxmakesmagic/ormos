@@ -48,7 +48,7 @@ Houston native Angel Solache got a bit of the short shrift after Day 1. With thr
 
 I sat down with Angel, who is sitting pretty with a good chance for Top 8, to see how this youngster (from a tournament-*Magic* perspective) is feeling.
 
-![](http://media.wizards.com/2014/events/gpsna14/Angel%201.jpg)
+![](https://i.ormos.uk/8f/2c/8f2c6a241e42aedbeea0642c1903c107404f9d9a3543413ddb717dad62afa69b.jpg)
 
  
 
@@ -66,7 +66,7 @@ As most of the players have discovered about Abzan Midrange, if you want a deck 
 
 "I tweak the sideboard and maindeck sometimes. I'll switch some cards, but mostly it's the same." For this event Angel added a [Liliana Vess](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) to the maindeck and loves it. "Most people play one [Ajani, Mentor of Heroes](https://web.archive.org/web/20141130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Mentor+of+Heroes), but Liliana's seemed real good." He said that against all the midrange and control decks, it just gives you some more inevitability. "If you're behind, you can tutor to catch yourself back up; if you're ahead, it can close out the game."
 
-![](http://media.wizards.com/2014/events/gpsna14/Angel%202.jpg)
+![](https://i.ormos.uk/96/e9/96e9f236a80736fe316885b16e40bdb6dbc5376dfde0399b94bc7cd220811009.jpg)
 
  
 

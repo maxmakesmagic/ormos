@@ -54,32 +54,32 @@ render_recovery: []
 ---
 # What's your best sideboard card all weekend?
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_QQ2_Nam.jpg)  
+![](https://i.ormos.uk/1c/4d/1c4d55fcefe5f4f628a05737a2908d21b7a352f4cf7b8e188e2c5e209ced805f.jpg)\
 **Nam Sung Wook (Pro Tour *Journey into Nyx* Finalist):** I am playing Jund and I love [Surgical Extraction](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction). I was able to surprise a few combo players by removing their key card.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_QQ2_van-Ravenzwaaij.jpg)  
+![](https://i.ormos.uk/20/55/2055810824b454fac42e5befd1f08d4a89c8f9368dbef6fa4a4ff53ac90f1bf5.jpg)\
 **Don van Ravenzwaaij (Australia Pro Point Leader):** [Cavern of Souls](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls). It was good against the sea of blue decks this weekend!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_QQ2_Yasooka.jpg)  
+![](https://i.ormos.uk/f8/cc/f8cc2a24a9d9fd62827eb2562c219de0e4063ac227ec7b1379446a716bab2c78.jpg)\
 **Shota Yasooka (Pro Tour Charleston Champion):** Jund. [Night of Souls' Betrayal](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal) is my best sideboard card.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_QQ2_Lee.jpg)  
+![](https://i.ormos.uk/0e/20/0e2022b71c324106c1e017e308e7f1d3d9f5c60db71ea3bda4fad430067e2048.jpg)\
 **Lee Shi Tian (4 Pro Tour Top 8s):** [Blood Moon](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), of course! It's like my trademark card now. I'm playing Grishoalbrand.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_QQ2_Leong.jpg)  
+![](https://i.ormos.uk/9e/c6/9ec636135d55fae97fee7ff5bc4414c608c2266a2cf199caada6344e999cb8a6.jpg)\
 **Leong Ding Yuan (World Championships 2005 Top 8):** I'm playing Boros Burn and the third [Grim Lavamancer](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) was awesome. I played against 4 Merfolk already!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_QQ2_Yukuhiro.jpg)  
+![](https://i.ormos.uk/09/b4/09b40cabcd2afa0e26ffc8b3779a30588a90132e94cb71cbcf65990f8da19fdd.jpg)\
 **Ken Yukuhiro (Pro Tour *Avacyn Restored* Top 8):** [Stain the Mind](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stain+the+Mind). I am playing Next Level Abzan and combo decks are bad matchups.
 
 * * *

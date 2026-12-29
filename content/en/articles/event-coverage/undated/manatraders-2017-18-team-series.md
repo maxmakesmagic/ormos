@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/ManaTraders_Team.jpg)
+![](https://i.ormos.uk/12/bf/12bfb898b250210866e25aa0a29f6dfd1275eb045f288f1de5469f3e1cc537bd.jpg)
 
 Longtime players from North America, Canada, and Lithuania join forces under the banner of new team ManaTraders in an effort to go from Silver to beyond in the 2017–18 season.
 

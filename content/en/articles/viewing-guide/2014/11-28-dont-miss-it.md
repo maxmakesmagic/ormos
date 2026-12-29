@@ -94,13 +94,13 @@ Five days; 24 of the world's greatest competing in four different formats; 72 co
 
 Coverage of 2014 Worlds Week begins on Tuesday, December 2, at 9 a.m. local time/12 a.m. PT/3 a.m. ET/8 a.m. GMT with the first day of the 2014 World Championship. You won't want to miss a minute, because the 24 players will start off the tournament with a real-life *Vintage Masters* draft, followed by three rounds with the decks drafted. Four rounds of Modern Constructed conclude Day One.
 
-![](http://media.wizards.com/2014/images/daily/graphic_MTGO-VintageChampionship-2.png)
+![](https://i.ormos.uk/b6/57/b657cdef947630be395ee3653e36f8e4bb9378eb1a142eeb3962e37d25f01672.png)
 
 Day Two continues at the same stream start times on December 3, with three rounds of *Khans of Tarkir*Booster Draft and then four rounds of Standard before a cut to the Top 4.
 
 The 2014 World *Magic* Cup begins two days after that, on December 5, at 10 a.m. local time/1 a.m. PT/4 a.m. ET/9 a.m. GMT. All 72 countries compete through three rounds of *Khans of Tarkir* [Team Sealed](https://web.archive.org/web/20141128000000/http://magic.wizards.com/en/gameinfo/gameplay/formats/teamsealeddeck) followed by four rounds of [Team Unified Standard Constructed](https://web.archive.org/web/20141128000000/http://magic.wizards.com/en/gameinfo/gameplay/formats/teamunified). The Top 32 teams will return on Day Two.
 
-![](http://media.wizards.com/2014/images/daily/graphic_WorldMagicCup.png)
+![](https://i.ormos.uk/0d/a4/0da4bed9786fc0a2f5ab4c979218e941afd1ba5173e30bc6ee27e7b18d8dd5db.png)
 
 Day Two of the 2014 World *Magic* Cup takes place December 6 at the same stream times from December 5. The 32 returning teams will compete in seeded pools (eight pools of four teams each). The format? *Khans of Tarkir* Team Sealed. The top two teams from each pool will advance to the second Team Pool competition of the day, where eight pools of four teams each compete in three rounds of Team Unified Standard.
 
@@ -114,7 +114,7 @@ Pro Tours are quite a production, but Worlds Week is something else entirely. Yo
 
 # Grand Prix Strasbourg
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Strasbourg-Black%202.png)
+![](https://i.ormos.uk/2e/30/2e303a2be8a05dbcdd0aa796c984cebf7e2e3ebe8aa84b76a0344695e7dc29ae.png)
 
 Of course, before all that begins, you've got some Grand Prix to watch this weekend! Grand Prix Strasbourg will pit players against each other in a test to see who the best is at *Khans of Tarkir* Limited.
 
@@ -122,11 +122,11 @@ Join Matej Zatlkaj, Hall of Famer Frank Karsten, Simon Goertzen, Rich Hagon, and
 
 # Grand Prix San Antonio
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-SanAntonio-Black%202.png)
+![](https://i.ormos.uk/26/40/2640cec4ff8b07f5937898ee92b7e835b836f9cc1853c3355bfe910e109c4d6d.png)
 
 While players in Strasbourg tackle Limited, players traveling to Grand Prix San Antonio will be competing in Standard Constructed. Live coverage is hosted by [ChannelFireball](http://www.channelfireball.com/) for this event, and the video kicks off on the [ChannelFireball Twitch channel](http://www.twitch.tv/channelfireball) on both Saturday and Sunday at 9:30 a.m. local time (CT)/7:30 a.m. PT/10:30 a.m. ET/3:30 p.m. GMT.
 
-![](http://media.wizards.com/2014/images/daily/vg20140926_openseries.jpg)
+![](https://i.ormos.uk/2f/dd/2fdd6a5d16be1d67b66cb6c8b3e59b5dd5a63967f300c45ef173b0d028617b14.jpg)
 
 The [StarCityGames.com](http://www.starcitygames.com/) Open Series heads to Atlanta, Georgia, this weekend, as they gear up for the final weekends leading up to the SCG Invitational in Seattle later in December.
 

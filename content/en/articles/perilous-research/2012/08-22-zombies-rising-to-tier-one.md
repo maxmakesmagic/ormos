@@ -92,7 +92,7 @@ Delver decks are becoming more refined for the mirror match and many list are be
 
 Here's a quick breakdown of the decks that went undefeated in last Saturday's Standard Constructed Daily Events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr209_chart_1_edit_no_key.jpg)  
+![](https://i.ormos.uk/66/bb/66bbff21aadea7ab9250881bb8118b8e39bdde2c9906dd0050934fe77c4148c2.jpg)
 
 It's finally looking like Delver has begun loosening its grip on Standard. Since the release of ***Magic** 2013*, Delver has managed to post daunting numbers every week. Last Saturday's results are a huge step away from the White-Blue Delver metagame. Delver became so popular last week that many Delver pilots started using [Talrand, Sky Summoner](https://web.archive.org/web/20120822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talrand%2C+Sky+Summoner) as a mirror-breaking four-drop. CharLy piloted an interesting White-Blue Delver list to an undefeated finish last Saturday. CharLy's list is packing four copies of [Gut Shot](https://web.archive.org/web/20120822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot), putting him way ahead in terms of tempo against the aggressive green decks in the format like Red-Green Aggro and Naya Pod. [Geist of Saint Traft](https://web.archive.org/web/20120822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) is the three-drop of choice these days, dishing out the most damage for the least mana. CharLy gets improved value out of his [Geist of Saint Traft](https://web.archive.org/web/20120822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) by playing two copies of [Feeling of Dread](https://web.archive.org/web/20120822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread). Delver wins a lot of its games by simply keeping the opponent out of the game entirely. Having access to a card like [Feeling of Dread](https://web.archive.org/web/20120822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) will, no doubt, make this version of Delver a nightmare for any deck that wants to tap out for creatures on the fourth and fifth turn. Here's a look at the latest version of Delver; don't be too surprised when your opponent blows you out of the game with [Feeling of Dread](https://web.archive.org/web/20120822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) this weekend:
 
@@ -554,7 +554,7 @@ It has been a few weeks since I've tackled Modern. Modern is quickly becoming on
 
 We'll start by breaking down the undefeated decks from last Saturday's daily events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr209_chart_2_no_key.jpg)  
+![](https://i.ormos.uk/61/dd/61dde42d72a415b7dc21a21815f02a68f292d4036265d268ff3f3210294f9263.jpg)
 
 Modern has been gaining a lot of popularity this last week. Modern forums have been abuzz and everyone seems to be networking to try and build the next format-defining archetype. It's difficult, though, as the format is so wide open that finding a single deck that beats everything seems like an impossible feat.
 

@@ -78,7 +78,7 @@ Commander is a titular format. Choosing your commander defines the rules of your
 
 That why before even a card is played, things can get tricky.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_timeofneed.jpg)
+![](https://i.ormos.uk/55/fa/55fa4e502a82b907d53cd082ae6d78c2e73f2c1d40c61ba6b0edf16a275b8311.jpg)
 
 [Time of Need](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) | Art by [Dany Orizio](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dany+Orizio%22%5D)
 

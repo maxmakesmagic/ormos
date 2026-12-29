@@ -61,7 +61,7 @@ archive_source:
   sha256: 020f674de222541a7748d21d6a6a5ab2648bc44cb9a8d40d9b887ffb37bb5427
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/Mfiles2015.jpg)
+![](https://i.ormos.uk/ef/17/ef17efec5fbf95a45c35414ef2edfc41c3593416561ae17d7c8055e0318094b2.jpg)
 
 It's time once again to return to the M-Files! Frequent readers of this column will know that the Multiverse is our internal database, used to track *Magic* cards already printed, early in design, and everything in between. Today, we are taking a look at the original *Zendikar* block, and getting an idea of what people in *Magic* R&D were thinking when those sets were being designed and developed—with a little commentary and a few years of hindsight.
 
@@ -77,35 +77,35 @@ But first, our cast of characters:
 
 ![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF—Aaron Forsythe
 
-![](http://media.wizards.com/2015/images/daily/RND_Greg-Marques.jpg) GM—Greg Marques
+![](https://i.ormos.uk/75/a8/75a8b1f84f94763118cb3f8c284f891a8013a2d8371c8a408bf71380c5210481.jpg) GM—Greg Marques
 
-![](http://media.wizards.com/2015/images/daily/RND_Jay-Shneider.jpg) JS—Jay Schneider
+![](https://i.ormos.uk/62/77/6277125d8ec97d0eece22a9e9916b082202e74885330c2de31573c65ffb495c7.jpg) JS—Jay Schneider
 
-![](http://media.wizards.com/2015/images/daily/RND_Scott-Johns.jpg) SJ—Scott Johns
+![](https://i.ormos.uk/04/3d/043d0bdddd15a8dfe6a1c1d2020d6b123f296345cbd56e844bbfded5eaecffa9.jpg) SJ—Scott Johns
 
-![](http://media.wizards.com/2015/images/daily/RND_Henry-Stern.jpg) HS—Henry Stern
+![](https://i.ormos.uk/8a/c2/8ac29131159fdb557b5f36c8089f0bf986bb53e8b3d8189fe4a3514c9b2efeaf.jpg) HS—Henry Stern
 
-![](http://media.wizards.com/2015/images/daily/RND_Mike-Turian.jpg) MT—Mike Turian
+![](https://i.ormos.uk/7c/a3/7ca32c8a54855f769625384620b6a11da246f12bd4a895de4da170d7be1e6154.jpg) MT—Mike Turian
 
-![](http://media.wizards.com/2015/images/daily/RND_Alexis-Janson.jpg) AJ—Alexis Janson
+![](https://i.ormos.uk/00/a0/00a03128262eb4890dc04da58dcc600f42cd492f0cce99ab77b4b74979371f93.jpg) AJ—Alexis Janson
 
-![](http://media.wizards.com/2015/images/daily/RND_Doug-Bayer.jpg) DB—Doug Beyer
+![](https://i.ormos.uk/16/c0/16c0b84e76f51231cf1cc3f2698c19df45725a369bb9070a32e38eb958e8ecc2.jpg) DB—Doug Beyer
 
-![](http://media.wizards.com/2015/images/daily/RND_Lee-Sharp.jpg) LS—Lee Sharpe
+![](https://i.ormos.uk/a1/09/a109155f455e1844fd360b2c019adaac46392ee53bff645b11ad35c832243f9b.jpg) LS—Lee Sharpe
 
-![](http://media.wizards.com/2015/images/daily/RND_Graeme-Hopkins.jpg) GTH—Graeme Hopkins
+![](https://i.ormos.uk/16/df/16df769cbde8113566cc50555a87d8b9d598d3039ab5d68f1e086745661eece1.jpg) GTH—Graeme Hopkins
 
-![](http://media.wizards.com/2015/images/daily/RND_Steve-Warner.jpg) SW—Steve Warner
+![](https://i.ormos.uk/dd/f2/ddf2bc3e556efd109a34e672c5b1b4b12adf18b2b26f5fbb3ac928992e534b27.jpg) SW—Steve Warner
 
 ![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg) KD—Kelly Digges
 
-![](http://media.wizards.com/2015/images/daily/RND_Brian-Tinsman.jpg) BT—Brian Tinsman
+![](https://i.ormos.uk/92/5e/925ebaf983a8e4ffd2ed22ceffa0c2e3dacefac10acdb229605d876cc1442f5a.jpg) BT—Brian Tinsman
 
-![](http://media.wizards.com/2015/images/daily/RND_Matt-Place.jpg) MP—Matt Place
+![](https://i.ormos.uk/02/be/02be5f13765e6d9f3fd2e77a9b34173f4843fa1775be2e948d2280fb30dec159.jpg) MP—Matt Place
 
-![](http://media.wizards.com/2015/images/daily/RND_Mark-Globus.jpg) MJG—Mark Globus
+![](https://i.ormos.uk/81/f0/81f04219edd1114ea826d6ad3db4c587a40860a1fc2c12c12037a847bb4a091a.jpg) MJG—Mark Globus
 
-![](http://media.wizards.com/2015/images/daily/RND_Brady-Dommermuth.jpg) CBD—Brady Dommermuth
+![](https://i.ormos.uk/ea/ab/eaabe5d8528af4e5977f139c93cee43683add9dab739f664254f266bb0cde246.jpg) CBD—Brady Dommermuth
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJ—Mons Johnson
 

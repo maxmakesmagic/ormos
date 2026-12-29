@@ -65,7 +65,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-![Secret Lair Spring Superdrop 2024 featuring one goblin affectionately kissing a second on the cheek, Tezzeret in Thunder Junction wearing a cowboy hat and holding a glowing white crystal in his mechanical hand, a barbarian with an axe hefted above his head and ready to strike, and Karona in a winged hat that covers the eyes pointing a glaive downward imperiously](https://media.wizards.com/2024/sld/spring-superdrop-2024/SL2024_Sale3Superdrop_DailyLandingCTA_1920x1080_rra7qjvxa84v.webp) 
+![Secret Lair Spring Superdrop 2024 featuring one goblin affectionately kissing a second on the cheek, Tezzeret in Thunder Junction wearing a cowboy hat and holding a glowing white crystal in his mechanical hand, a barbarian with an axe hefted above his head and ready to strike, and Karona in a winged hat that covers the eyes pointing a glaive downward imperiously](https://i.ormos.uk/aa/6d/aa6d46f044e3930d105f14e7191f2a80aef1f6ed626a553acb456756ef9738c1.webp)
 
 Spring is in the air, and *Secret Lair* is full of blossoming foils and non-foils. We have a bouquet of seven drops, including four that are flush with Thunder Junction flavor, and saddlebags full to bursting with bundles.
 

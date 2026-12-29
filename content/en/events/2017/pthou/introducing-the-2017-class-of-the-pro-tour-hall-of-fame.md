@@ -58,7 +58,7 @@ In the meantime, I caught up with the freshly elected class in the wake of Grand
 
 # Martin Jůza
 
-![](http://media.wizards.com/2017/events/pthou/MartinJuza.jpg)  
+![](https://i.ormos.uk/04/7c/047c18cf01ba9f56f811ddb1c9e9f9a65a30d4ca2c973722e50f592a9e40ea1b.jpg)\
 *Martin Jůza, 2017 Pro Tour Hall of Fame-elect*
 
 Martin Jůza becomes the first player from the Czech Republic to be elected to the Pro Tour Hall of Fame and is coming off of one his best seasons in recent memory, which includes a Top 8 finish at Pro Tour *Aether Revolt*. It was the third such finish of his career, and one that put him over the top for many voters. Jůza has been one of the most prodigious players at the Grand Prix level with 26 Top 8s and four wins. Along the way, he has racked up a staggering 534 Pro Points. During last year's election cycle, it became apparent to him that he needed a third Top 8 at the Pro Tour to finish high enough on the ballot to be enshrined among the game's all-time greats.
@@ -123,7 +123,7 @@ Jůza has always embodied the spirit of the road warrior when it comes to playin
 
 # Josh Utter-Leyton
 
-![](http://media.wizards.com/2017/events/pthou/JoshUtterLeyton.jpg)  
+![](https://i.ormos.uk/a1/07/a1079c5fee3bb1ffe55f24540367150f7e8d0155aaddd2d07bf786de08dbc86a.jpg)\
 *Josh Utter-Leyton, 2017 Pro Tour Hall of Fame-elect*
 
 While other people appearing on the ballot this year were nervous about the rules changes, Josh Utter-Leyton was a stone-cold lock to be elected this year. Every discussion about the Hall of Fame started with his five Pro Tour Top 8s, and he had by far the most impressive resume coming on to this year's ballot for the first time. Even the always modest Utter-Leyton fully expected to get the call from Scott Larabee telling him he would be joining several of his ChannelFireball teammates in the Hall of Fame.

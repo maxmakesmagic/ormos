@@ -72,7 +72,7 @@ It turns out I was far from alone. Many others my age had the same dino-laden ch
 
 Hence, Ixalan. A place where Dinosaurs roam the world.
 
-![Art by Zack Stella](https://media.wizards.com/2017/images/daily/c4rd4r7_XfG2AIhkJ1.jpg)
+![Art by Zack Stella](https://i.ormos.uk/4e/99/4e99f51ac7df21ded2714b32ef550053551d9684911ca78ea335b2d2a301f61c.jpg)
 
 Art by [Zack Stella](https://web.archive.org/web/20170907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -84,7 +84,7 @@ Especially after *The Land Before Time*, many would choose brontosaurus. A fine 
 
 But my pick? The noble triceratops.
 
-![Art by Jonathan Kuo](https://media.wizards.com/2017/images/daily/c4rd4r7_4wLr9kCjDx.jpg)
+![Art by Jonathan Kuo](https://i.ormos.uk/7d/e2/7de2f0300141168276f9a433d4181c684f9bdf3768042d141fb82547ad8ee1f7.jpg)
 
 Art by Jonathan Kuo
 

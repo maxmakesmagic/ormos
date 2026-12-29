@@ -62,7 +62,7 @@ render_recovery: []
 ---
 June is Pride Month, and your [local WPN store](https://web.archive.org/web/20240610000000/https://locator.wizards.com/) is celebrating with the *Magic* Presents: Pride Commander event, June 28–30! (If you're new to the format, [learn how to play Commander](https://web.archive.org/web/20240610000000/https://magic.wizards.com/formats/commander).) By participating, you can pick up a rainbow holographic art print that features Chandra and Embercat by artist Anh Nguyen:
 
-![Cute Chandra in a chibi-like art style, holding a spear with the LGBTQ+ flag and a flaming Embercat jumping over her](https://media.wizards.com/2024/images/daily/wpn_pride_2024_chandra_embercat_Anh_Nguyen_qlkecdaee63h.webp) 
+![Cute Chandra in a chibi-like art style, holding a spear with the LGBTQ+ flag and a flaming Embercat jumping over her](https://i.ormos.uk/f5/d1/f5d1116cc36d9cf4eb370c2cf483760c7b4ee8a0ef7f05f97591b2ce8504eaac.webp)
 
 Play in the special Pride Month Commander event, June 28–30, in which all commanders are treated as if they had the partner ability! Who's teaming up in your deck? A beautiful pairing of Huatli, Poet of Unity and Saheeli, the Sun's Brilliance; or maybe Ravnica's best with Ral, Monsoon Mage and Tomik, Wielder of Law? Perhaps allies and enduring paramours Jace, Vryn's Prodigy and Vraska, the Silencer? Or maybe you're bringing Xanathar, Guild Kingpin and Rashmi, Eternities Crafter just because they're neat together? This is your chance to show the power of a great partnership! You are still limited to two commanders and 100 cards in your deck, of course.
 

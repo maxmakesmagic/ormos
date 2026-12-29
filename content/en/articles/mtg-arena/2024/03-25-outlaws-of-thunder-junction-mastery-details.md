@@ -67,7 +67,7 @@ render_recovery: []
 
 ## *Outlaws of Thunder Junction* Mastery Pass
 
-![A board in Thunder Junction with wanted posters tacked to it](https://media.wizards.com/2024/images/daily/hero_otj_set_mastery.webp) 
+![A board in Thunder Junction with wanted posters tacked to it](https://i.ormos.uk/42/94/4294789e3a5702a8e3aab61bfd30f4bc6dbf773de73fd3860352ed38e01efcee.webp)
 
 ### Avatars
 

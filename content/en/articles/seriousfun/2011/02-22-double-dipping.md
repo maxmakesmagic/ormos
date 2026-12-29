@@ -98,7 +98,7 @@ render_recovery:
 
 *"Main board pin on. It's* you*!"*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_catOnMirrodin.jpg)  
+![](https://i.ormos.uk/f1/c6/f1c6c5e3f6517a2381e85a27787c7250fac0bdae72427d10018956789c9f1d2c.jpg)
 
 *"How are you players? All your Mirrodin are belong to us. You are on the way to awesome."*
 
@@ -122,7 +122,7 @@ While **Magic** is certainly played in a variety of forms and timeframes, many o
 
 And the War Leagues are simply that idea extended. Instead of bragging rights for a little victory, now it's glory for and progression of your faction within the store. It isn't a contest or competition—as there is no ultimate reward for one side or the other "winning" in the store or overall—but an emphasis to focus on for deck building and game playing.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_war.jpg)  
+![](https://i.ormos.uk/85/55/85557faeeacd8729212c59d948b92d83b9fcb70965e31ec01cdaf4f313a5d8dc.jpg)
 
 Last week I touched on [moving levels of deck aggression](/en/articles/seriousfun/2011/02-15-this-is-an-arms-race) down a peg. Engaging an entire community *simultaneously* is one way to help foster less "Pow!" and more "Wow!" in games. Even the *Mirrodin Besieged* Game Day events are factionalized, albeit with stricter rules and actual prizes, to levy some focus on your alignment as much as your competitive interest.
 
@@ -139,7 +139,7 @@ There are any number of ways to set up a system to align with the faction of you
 
 These are just broad strokes, though. We settled down to using only *Scars of Mirrodin* and *Mirrodin Besieged* cards, and making sure around two-thirds of our spells are the faction we represent. It's a blend of our desires to make it easier to get into deck building, using only recent (and therefore hopefully easier to acquire) cards, with some flexibility in picking from cards available, in that mixing Mirran and Phyrexian cards is okay.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_twoSymbolsfan.jpg)  
+![](https://i.ormos.uk/9c/a1/9ca1ad07191b3390492f087041ceeb1f5b8579b711790878c1245d68fed542d3.jpg)
 
 Any way you and your friends want to slice it is just fine too. Of course, multiplayer (and many other ways to play for that matter) is the feature of our fabulous troupe. With that in mind, I set about looking at both Mirran and Phyrexian decks.
 
@@ -284,7 +284,7 @@ A Well-Oiled Machine
 
 And while budding deck builders may be getting exciting about building for faction fun, there's the whole other side still considered: those of us with packs to be opened. And I mean "us" here because I happen to be one of those folk.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_grasp.jpg)  
+![](https://i.ormos.uk/da/87/da87eb927ab3463796dc02b6faf06ab5e9a30c78afa55405e6c0217f148019ca.jpg)
 
 Since I had enough packs of both *Scars of Mirrodin* and *Mirrodin Besieged*, I pulled in some friends for a little Two-Headed Giant action. Except there was one problem: it turned out there were five of us. Since two doesn't divide into five very evenly we opted to instead redistribute packs and end up with a five-way multiplayer Sealed shindig.
 
@@ -370,11 +370,11 @@ If you choose a card with additional costs you do have to pay those costs if the
 That's it!
 
   
-![](http://media.wizards.com/images/magic/daily/sf/sf131_store.jpg)  
+![](https://i.ormos.uk/8a/02/8a027391d70ea87c146b51c33a0712407d342b91e96d2cc2ddd7a053f756dede.jpg)
 
 While things started out as they usually do, with lands being played and a little poking with our cheap critters, Ian and Matt had other plans. Ian's revolved around racking up some life gain thanks a flock of [Glint Hawk](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk)s and a [Peace Strider](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peace+Strider).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_shenanigans.jpg)  
+![](https://i.ormos.uk/3d/5b/3d5b2444f5e40d602ea8367a64868124c818bb05616d787e2c59de7a4bcec5ed.jpg)
 
 Matt's ditty was to drop a [Bonehoard](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonehoard) after some early removal (much of it mine) was played. I wasn't alone in disliking where *that* was going. The [True Conviction](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True+Conviction) and [Argentum Armor](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argentum+Armor) Matt had to follow up put all eyes on him.
 
@@ -382,7 +382,7 @@ Sometimes the spotlight's not the place you want to be.
 
 In short order Ian, Moe, and Taghi took their turn to beat on the burgeoning board, and rapidly dipping life total, of Matt. And then that was that.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_mattout.jpg)  
+![](https://i.ormos.uk/25/47/2547d1196704b6cb8b622daad21146b0908b573da2c405ada87322d6d986bf18.jpg)
 
 Before he died I managed to sneak in my [Exsanguinate](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate), racking up a hefty 12 life and rumble points in the process. Ian, however, was the first to pass the 20 mark, and rewarded himself with a [Spine of Ish Sah](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spine+of+Ish+Sah) that took out my first (and at that moment only) creature, [Scourge Servant](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+Servant).
 
@@ -390,17 +390,17 @@ The tables were turning.
 
 But just as [Glint Hawk](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk)s were about to make me their prey, Moe decided to wake up and do some destruction of his own.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_deep.jpg)  
+![](https://i.ormos.uk/87/03/8703652a6f6d46ffc8fe0d9d959af59e366af060d3b820edc9ea569135bcf25c.jpg)
 
 After we all cajoled each other into attacking, Moe laid the [Sunblast Angel](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblast+Angel) bomb on us all, then followed it up with a [Psychosis Crawler](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychosis+Crawler) and some attacking into the 20+ rumble club. Without much in the way of flying resistance, I took my first opportunity to [Spread the Sickness](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spread+the+Sickness) to his Angel.
 
 It netted me a quick reminder why the rumble rule is so sweet.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_rumbled.jpg)  
+![](https://i.ormos.uk/7c/db/7cdb96a2c1aea3ee289803b2e940e2466ce8527f98419798cb0fa288df7928e3.jpg)
 
 With my plans scuttled I set about a different approach. I landed my [Mimic Vat](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) and waited for the next creature to die. Taghi, not through any direct altruism, helped me out and cast his [Putrefax](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefax). Thanks to some end-step finagling, I got to attack with *two*[Putrefax](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefax) tokens and turned Taghi into a juicy rumble bank.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_distance.jpg)  
+![](https://i.ormos.uk/55/54/5554ca431d2f47e6a8f717f7d4986d2da579ce4106287c6165eb6d0f9d4ed5d2.jpg)
 
 Since Taghi's efforts to "distance himself from it all" were less than inspired, he was the next to fall, thanks to some heavy lifting by Moe's [Sunblast Angel](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblast+Angel). It eventually netted Moe a second rumble card, this one to be revealed as [Blue Sun's Zenith](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blue+Sun%27s+Zenith).
 
@@ -410,7 +410,7 @@ Through my own rumble shenanigans (grabbing a [Bleak Coven Vampires](https://web
 
 I fell soon thereafter (as 5 life is usually a little precarious) and even Ian's bubble of life eroded away. Moe's [Praetor's Counsel](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Praetor%27s+Counsel) and [Fangren Marauder](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Marauder) made catching up pretty difficult, and getting to rumble a third time sealed the deal.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf131_victory.jpg)  
+![](https://i.ormos.uk/8b/bc/8bbcdca3abdf2074ef871322054e941a0a0c28454931f98129219b00cb8edf54.jpg)
 
 A Mirran took the win!
 

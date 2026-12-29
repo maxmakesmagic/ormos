@@ -76,7 +76,7 @@ Everything changed just a day later when the 9/11 attacks happened. I was very f
 
 It was also a powerful reminder that life is fleeting and we only have so much time to pursue the things we love. I loved *Magic* and gaming, but I realized I did not love what I was doing with it. I wanted to write comics, create games, and travel. We decided that Neutral Ground needed to either close or find a new owner. We were fortunate to find someone who was having a complimentary epiphany and I was able to announce in early 2002 that I was going to be moving on from the store to pursue more creative efforts.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SagesReverie.jpg)
+![](https://i.ormos.uk/18/b7/18b728a16423eb29c52a11c9ab4d5139f692ee08b4d5fa8e7449e35a326e87cb.jpg)
 
 [Sage's Reverie](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Reverie) | Art by [Jason Rainville](https://web.archive.org/web/20150605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Rainville%22%5D)
 
@@ -92,7 +92,7 @@ In 2005 I had the chance to sit in the booth for the first time and have not—w
 
 It was a classic Las Vegas picture. A young man, emotionally drained after several long days at the tables, holding a giant cup, with a bright red smudge of lips on his cheek, ends up holding all the chips. Classic picture, perhaps, but not the classic set up. This is not some tourist after a heater at the craps tables. This was Aaron Lewis after he won his half of Grand Prix Las Vegas, dropping just one match all weekend long. He explained the big red mwah-mark on his face throughout the Top 8.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/zfinalslewis.jpg)
+![](https://i.ormos.uk/ad/96/ad963adf02f77b72e1457c8bc6988133c480dc104dfa73f413d97e743f00a2ae.jpg)
 
 *Aaron Lewis, Grand Prix Las Vegas Champion*
 
@@ -120,7 +120,7 @@ Aaron Lewis was not the only winner at Grand Prix Las Vegas, as the tournament f
 
 Markeson has been playing the game for nearly a decade and a half, since he discovered the game as a kid with this brother and some other kids in the neighborhood. He jumped right into playing with some well-worn *Nemesis* and *Prophecy* pre-constructed decks that they would play endlessly against each other.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/vegaswinner2markeson.jpg)
+![](https://i.ormos.uk/87/09/87095a6195d1e0b46899ad73d64587db60288cfc4386f0b6bde4362c1a001d15.jpg)
 
 *Scott Markeson, Grand Prix Las Vegas Champion*
 
@@ -140,7 +140,7 @@ May was jam-packed with events, with three double-GP weekends and one notable qu
 
 > * * *
 
-![](http://media.wizards.com/2015/events/gpsao15/Finals-PV.jpg)
+![](https://i.ormos.uk/3e/9e/3e9e2c6f78d635ea2bafc3bb3b2ae021ec15f80542301852a959848767eafe24.jpg)
 
 *Paulo Vitor Damo da Rosa—Player of the Month?*
 

@@ -102,7 +102,7 @@ This match was slated to be an epic brawl, and it certainly lived up to expectat
 
 Rietzl's Orzhov Midrange deck is well-equipped to deal with Nykthos, though, as it simply attempts to kill everything. With an immense amount of spot removal, Rietzl was able to keep the board relatively free of creatures all weekend long, which is a sever hindrance for decks relying on devotion, as Mihara's certainly can. The one problem that Rietzl could have from Mihara's deck is the presence of so many powerful planeswalkers, especially after sideboarding. Though he has [Thoughtseize](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and [Hero's Downfall](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), an early Planeswalker could easily spell defeat for Rietzl.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_mihara_rietzl.jpg)
+![](https://i.ormos.uk/ba/5a/ba5a64d41c6ece49d91fa6581bfd0971368e07d1be9e67f985a187534f18ae67.jpg)
 
   
 *Makihito Mihara's Colossal Gruul deck has stomped through the Standard portion all weekend, but Paul Rietzl's Orzhov deck has also made an impressive showing in all ten Constructed rounds.* 
@@ -113,7 +113,7 @@ Rietzl's Orzhov Midrange deck is well-equipped to deal with Nykthos, though, as 
 
 Rietzl began the match with a play for information. His [Thoughtseize](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) revealed a very powerful, yet restricted hand for Mihara.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/hand3.jpg)
+![](https://i.ormos.uk/08/bf/08bf42a35e875967bd6dbfda6fc7b68d640190bde8d17dcdef1bb8b304264dbd.jpg)
 
   
 *[Domri Rade](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade), [Nylea, God of the Hunt](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%2C+God+of+the+Hunt), [Garruk, Caller of Beasts](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Caller+of+Beasts), [Sylvan Caryatid](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), [Scavenging Ooze](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze), [Stomping Ground](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)*
@@ -126,7 +126,7 @@ Before the match, Patrick Chapin, the deck's designer, told me that the hardest 
 
 As such it was surprising that Rietzl opted to stymie Mihara's development by taking the [Sylvan Caryatid](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) in his hand, looking to strand him on two mana. Two turns later, when Mihara dropped a [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx), into play, Reitzl grimaced a little, knowing that it had come from the top of Mihara's deck. With his third land, Mihara was able to begin filling his board with cards, beginning with [Domri Rade](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) and [Polukranos, World Eater](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater). Combined with all of the other threats Mihara had access to, like Domri's fighting, Nykthos's need for devotion, and the [Nylea, God of the Hunt](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%2C+God+of+the+Hunt), in his hand, Polukranos was the beginning of a very large problem.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_mihara.jpg)
+![](https://i.ormos.uk/f6/8b/f68b1a0c98d2b4fb674825feec9809e876a7528a54119506f56ab5d8fae76eab.jpg)
 
   
 *Mihara's Gruul deck is one best known for capitalizing well on [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) mana.* 
@@ -141,7 +141,7 @@ When Rietzl added a [Desecration Demon](https://web.archive.org/web/201310130000
 
 Mihara had been fairly lucky to draw into the Nykthos that had enabled him to explode as he had in Game 1, and it looked in the second game like he might continue that trend. Both games, Rietzl had seen Mihara's mana-light hands and opted to strip him of his mana producers as opposed to taking the powerful planeswalkers he held. His attempts to exacerbate Mihara's mana issues hadn't paid off in the first game, but worked brilliantly in the second, mostly due to his ability to follow it up immediately with a massive threat.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_rietzl.jpg)
+![](https://i.ormos.uk/84/4a/844aa8dd8bde0491ff5df2d1fa838ff3d6315df925162ef7f823b2791098effc.jpg)
 
   
 *Rietzl's disruption is the perfect Achilles heel.* 
@@ -158,7 +158,7 @@ With his stupidly large army of Soldiers and an [Obzedat, Ghost Council](https:/
 
 Against the wall, Mihara was yet to begin with a truly impressive opening draw. All of his keeps had been very good, but very fragile in the face of Rietzl's [Thoughtseize](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s. That wasn't the case in the fourth game of this match. Rietzl once again had the early [Thoughtseize](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), but Mihara's had had no obvious vulnerabilities.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/hand4.jpg)
+![](https://i.ormos.uk/d5/af/d5af993103e53b9b8f14f0c84f5f48e101fe4a04c92ebb433e9e1aecac4455f0.jpg)
 
   
 *[Polukranos, World Eater](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater), [Sylvan Caryatid](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)x2, [Domri Rade](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade), [Arbor Colussus](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colussus), [Forest](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)*

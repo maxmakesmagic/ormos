@@ -71,7 +71,7 @@ The release of *Throne of Eldraine* on September 26 heralds a new start for Stan
 
 *Throne of Eldraine*'s release is just around the corner and with it our Standard set rotation. Rotation is an exciting, once-a-year refresh of Standard where the environment is shaken up—when the fall set releases, the four oldest sets in Standard rotate out.
 
-![Rotation](https://media.wizards.com/2019/images/daily/rotation.jpg)
+![Rotation](https://i.ormos.uk/52/23/52234935390daad99f107ce40fdae1627c3d5191fa2dc519cf4de2bfbd7f48ae.jpg)
 
 This means that in a few short weeks, Standard will bid farewell to the *Ixalan*, *Rivals of Ixalan*, *Dominaria*, and *Core Set 2019* card sets, as we welcome *Throne of Eldraine* to the *MTG Arena* family.
 
@@ -88,7 +88,7 @@ With the 0.18.00.00 game update, we'll add more information in-game for players,
 
 # Renewal Rewards and Events
 
-![Renewal](https://media.wizards.com/2019/images/daily/renewalrewards2.jpg)
+![Renewal](https://i.ormos.uk/ed/93/ed93bcad8b6ab3a1ed4d67eef51268a99e2b600c7f17caf9fa87f705e3638f99.jpg)
 
 With a new card set, on a new Plane, and a new Standard environment, we want to give you a warm welcome to *Throne of Eldraine*. This means special events and rewards leading up to its release on *MTG Arena*, and then we keep the party going with even more earnable rewards after September 26.
 

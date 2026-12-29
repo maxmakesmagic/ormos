@@ -82,11 +82,11 @@ render_recovery:
 
 The very first thing we did in exploratory design was figure out how to make energy work. Once we were done with that task, I asked my team what they thought players were going to expect in *Kaladesh*. We had teased the world in *Magic Origins*, so you all had a hint of what was to come. We talked through numerous ideas. At one point, I suggested we take a look at the work the creative team had done on Kaladesh for *Magic Origins*. That's when we saw this:
 
-![](http://media.wizards.com/2016/images/daily/MM20160919_26.jpg)
+![](https://i.ormos.uk/fc/38/fc3829c7ae87264dc6ee40e31a46c65ac523af079f66d7e7d1508b0a4a200cde.jpg)
 
 Kaladesh (the plane) was going to have large flying skyships as well as numerous other vehicles. As part of my job as spokesperson, I interact a lot with the fan base to ensure I have a good sense of what kinds of things you all want to see. Whenever you make suggestions, I make a note. One thing that's come up again and again for years is the request to make vehicles. We've never acted on it, because designing vehicles would be tricky and we never really had a world where it seemed right to introduce them. Well, that was clearly about to change. Kaladesh was going to very loudly have vehicles. So I charged my exploratory design team (Shawn Main, Doug Beyer, Adam Prosak, Dan Emmons, and myself) with finding a way to make Vehicles (the card type) work. I didn't know if we were going to end up with a solution, but I felt like we at least had to try.
 
-![](http://media.wizards.com/2016/images/daily/MM20160919_27.jpg)
+![](https://i.ormos.uk/c6/bb/c6bbc9f2be916b24c7a5bd56b396ee02d7ae41ea7b93ca991760612d2f5922d5.jpg)
 
 We started by asking ourselves, what all was a Vehicle supposed to do? Well, for starters, creatures had to be able to "get in" Vehicles and "drive" them. We also liked the idea of the Vehicle having some relevance to combat. With this in mind, the team started trying to crack the problem.
 
@@ -113,7 +113,7 @@ With playtesting, we came to realize a few things. First, we didn't like that cr
 
 Our solution was to change the mana requirement to a tapping requirement. To board you now had to tap the proper number of creatures. This then allowed you to attack or block that turn. That meant Big Tank would now just say "Board 2," which meant in order to attack or block with the 5/5 trampler you had to first tap two untapped creatures you controlled.
 
-![](http://media.wizards.com/2016/images/daily/MM20160919_28.jpg)
+![](https://i.ormos.uk/e5/f4/e5f44ce0dfe630ab8d05b9003d9028e8943d6e9990bd5c4543adb65cae5a7452.jpg)
 
 # Driving the Vehicles
 

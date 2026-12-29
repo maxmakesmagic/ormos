@@ -102,7 +102,7 @@ And for those first few centuries, she had lived—really *lived*—among her ow
 
 She had trained the kor to keep watch over the Eldrazi prison, leading bands of them on long pilgrimages across the plane. She showed them the focal points of the hedron network's power, and taught the stoneforgers among them how to test the walls of the prison, to make sure the—she had called them "gods," to help the kor understand—to make sure the gods did not emerge to ruin the world.
 
-![](http://media.wizards.com/2015/images/daily/cardart_NomadsAssembly.jpg)
+![](https://i.ormos.uk/9f/45/9f458a2257fe8de7c93e854e658f79990fc128c3d96442dad0c467c09efc863b.jpg)
 
 [Nomads' Assembly](https://web.archive.org/web/20150513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomads%27+Assembly) | Art by [Erica Yang](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Erica%20Yang%22%5d)
 
@@ -124,7 +124,7 @@ It was all metaphor, of course. The Eldrazi weren't contained, they weren't phys
 
 But something had shifted, just slightly. She sensed restless movement from the titans, as though they were testing the strength of their bonds, and the seething motion of their broods bubbling into existence around them. The Spirit Dragon had explained, once, that these teeming throngs of lesser Eldrazi were like extensions of the three titans, sensory and digestive organs that all connected to the same extra-planar beings. When the titans had first been bound, their brood lineages continued swarming over the world but, with the titans in stasis, the lesser Eldrazi were like bodies spasming in the throes of death, their heads severed. Eventually, the people of Zendikar had finished them off. And as long as the prison had held, no new Eldrazi were created.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EmrakulsHatcher.jpg)
+![](https://i.ormos.uk/40/b6/40b6ca5e71fa29dc2cae0862a31a6e6cd95473bc700b559216c5889a6333f5bb.jpg)
 
 [Emrakul's Hatcher](https://web.archive.org/web/20150513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%27s+Hatcher) | Art by [Jaime Jones](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime%20Jones%22%5d)
 
@@ -138,7 +138,7 @@ Now, at last, it was time to summon Sorin.
 
 The Spirit Dragon had worked some magic in the [Eye of Ugin](https://web.archive.org/web/20150513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) that surpassed her understanding, forging a special connection between each of them and that place—a connection that spanned the Blind Eternities. Any of the three of them, standing in that place, could send a message to the others, amplified by the Eye's magic, seeking the others out no matter what planes they were on. This spell was intended for exactly this circumstance, so that Nahiri could summon the others if the Eldrazi ever slipped their bonds.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EyeofUgin.jpg)
+![](https://i.ormos.uk/b0/9f/b09fdbecc4025dcebc68a829f7de785fe7551a77e4a64a544a45766784c2f9be.jpg)
 
 [Eye of Ugin](https://web.archive.org/web/20150513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) | Art by [James Paick](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James%20Paick%22%5d)
 
@@ -166,7 +166,7 @@ Eldrazi teemed in the valleys below her, turning the ground to chalky dust in th
 
 The Eldrazi were there as well, but the city lay in rubble—dusty ruins, long abandoned, surely long before the Eldrazi emerged. With a wave of her hand, she closed the canyon to swallow the Eldrazi as she entered the city through a gap in its crumbling wall.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Demolish.jpg)
+![](https://i.ormos.uk/02/f6/02f69a1eb7ecd8918e74bd5b9b96d7d47c6a514dffb37fbd8322fde202d9d04b.jpg)
 
 [Demolish](https://web.archive.org/web/20150513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370621) | Art by [John Avon](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22John%20Avon%22%5D)
 
@@ -210,7 +210,7 @@ She strode toward the building, each step shaking the ground and causing trickle
 
 She paused in her advance, falling to one knee and reaching a hand into the earth beneath her. The advancing figures slowed, wary. Then, with a shout, she pulled a glowing-hot sword from the ground and charged.
 
-![](http://media.wizards.com/2015/images/daily/cardart_NahiritheLithomancer.png)
+![](https://i.ormos.uk/90/04/90040469d61196aad254010466407f7c699f83ba7cd2693c1b8af14e6b237796.png)
 
 [Nahiri, the Lithomancer](https://web.archive.org/web/20150513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Lithomancer) | Art by [Eric Deschamps](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric%20Deschamps%22%5d)
 
@@ -246,7 +246,7 @@ The pounding of footsteps on the surrounding ground broke her concentration and 
 
 "Do we have to do this?" she said. "It's getting tedious."
 
-![](http://media.wizards.com/2015/images/daily/cardart_GuulDrazAssassin.jpg)
+![](https://i.ormos.uk/b6/a9/b6a963426c676f1f3352b63960308920e8cc410f10bbfaf5140d329ed24d6fdc.jpg)
 
 [Guul Draz Assassin](https://web.archive.org/web/20150513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guul+Draz+Assassin) | Art by [James Ryman](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James%20Ryman%22%5d)
 
@@ -262,7 +262,7 @@ Perhaps she had been cocooned long enough and she was ready to emerge into a new
 
 At last the hedron was finished. Spreading her arms, she shattered the stone dome around her and took a deep breath of fresh air.
 
-![](http://media.wizards.com/2015/images/daily/cardart_PerilousVault.jpg)
+![](https://i.ormos.uk/0d/8a/0d8a7ceec04fba83e1b22c825e15a3887c37a258bc3c669e39cbaef72e49aa98.jpg)
 
 [Perilous Vault](https://web.archive.org/web/20150513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault) | Art by [Sam Burley](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam%20Burley%22%5d)
 

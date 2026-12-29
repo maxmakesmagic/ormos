@@ -120,7 +120,7 @@ Examples: Phasing, threshold, clash
 
 Examples: Storm, dredge, affinity for artifacts
 
-![](http://media.wizards.com/2016/images/daily/cardart_DGM_Lavinia-of-the-Tenth.png)
+![](https://i.ormos.uk/2d/b5/2db54e6eed66ac85d3050d2ad0880feb4fe3f542e702148aebc1b702ebf49b48.png)
 
 [Lavinia of the Tenth](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavinia+of+the+Tenth) | Art by [Willian Murai](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian+Murai%22%5d)
 

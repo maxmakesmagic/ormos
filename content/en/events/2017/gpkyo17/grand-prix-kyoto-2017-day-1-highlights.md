@@ -106,7 +106,7 @@ Shaheen Soorani weighed in on the increased number of board sweepers in the form
 
 Does this mean that [Hour of Devastation](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation) might just be the best card in *[Hour of Devastation](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation)*?
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_YuukiIchikawaYuuyaWatanabe.jpg)  
+![](https://i.ormos.uk/fb/53/fb53bf61000b93c023d3918fa9be96b686b4b11d7368d4e1ec9bb9a8e6be1815.jpg)\
 *Yuuki Ichikawa and Yuuya Watanabe*
 
 Also, according to two-time Pro Tour Top 8 competitor and three-time Grand Prix Champion Yuuki Ichikawa, splashing colors is not difficult and usually very rewarding.
@@ -115,7 +115,7 @@ Also, according to two-time Pro Tour Top 8 competitor and three-time Grand Prix 
 
 No. 3-ranked Yuuya Watanabe approved, as did Pro Tour Battle for Zendikar Champion Kazuyuki Takimura.
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_KazuyukiTakimura.jpg)  
+![](https://i.ormos.uk/0a/c3/0ac37e8df89835cdb2b764a493d9f7117edc0203107183fd770b2229c941989c.jpg)\
 *Kazuyuki Takimura*
 
 "I'm working on my mana base because I want to splash [The Locust God](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Locust+God) and two [Open Fire](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+Fire)s in my White-Blue deck. [The Locust God](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Locust+God) is such an annoying bomb to deal with and it is also very powerful. [Open Fire](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+Fire) is the best common in *[Hour of Devastation](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation)* and it will provide my deck with additional removal."
@@ -126,7 +126,7 @@ Pro Tour *[Hour of Devastation](https://web.archive.org/web/20170722000000/http:
 
 ### Jon Finkel
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_JonFinkel.jpg)
+![](https://i.ormos.uk/8b/f4/8bf46ce9a0e30d1bc304d681fbbfda0bd2fa1c334932ba5fae71f991572645cb.jpg)
 
 It is not an exaggeration to call Finkel a legend or an icon of Magic's professional scene. In 2005, Finkel was inducted into the Hall of Fame as the vote leader of the inaugural class. Naturally, his successes have spanned over two decades, with his Pro Tour debut taking place in 1996. Dominating for the next eight years or so, he took a temporary hiatus from the game, only to return back in 2008 to win Pro Tour Kuala Lumpur. "[The Magic is Back](/en/articles/event-coverage/undated/the-magic-is-back-2)" remains one of the most memorable headlines to this day.
 
@@ -134,7 +134,7 @@ To this day, Finkel remains an active player and is having him take this rare fa
 
 ### Alexander Hayne
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_AlexanderHayne.jpg)
+![](https://i.ormos.uk/39/7f/397f438be90f6f16eb87b5d80b88c038974fe63ea6aa6e78da6742f53a54cc19.jpg)
 
 Alexander Hayne defeated Finkel en route to winning Pro Tour *Avacyn Restored*. Despite being an unknown player at that time, Hayne proved that he was no fluke by putting up stellar results year after year. From there, he achieved Platinum four times in the last five years and quickly solidified himself as a force to be reckoned with, by also posting 11 Grand Prix Top 8 performances with 4 wins.
 
@@ -142,7 +142,7 @@ In fact, he took down Grand Prix Kyoto 2013, together with Rich Hoaen and Mike H
 
 ### Paulo Vitor Damo da Rosa
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_PauloVitorDamodaRosa.jpg)
+![](https://i.ormos.uk/c2/5d/c25d6db1d74564bdb19f0df11c45668b54d987cc1dfc90800ccbdc0024be8040.jpg)
 
 It is easy to lose count of how many times Paulo Vitor Damo da Rosa has made the Top 8 of a Pro Tour (FYI, it's 11!). To date he is player with the second most Pro Tour Top 8s behind "Jonny Magic". During the early days, Damo da Rosa first appeared on the world stage as the finalist of Pro Tour Charleston, which was won by Shota Yasooka, Tomoharu Saito and Tomohiro Kaji. After falling in the finals, he earned the title of Pro Tour Champion by taking down Pro Tour San Juan 2010.
 
@@ -150,7 +150,7 @@ A widely-regarded writer and influencer Damo da Rosa is consistently ranked the 
 
 ### Owen Turtenwald
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_OwenTurtenwald.jpg)
+![](https://i.ormos.uk/33/e8/33e82443c9e7a868250f34bb37906d93fa120d7117d5d184d27500c1c76903f2.jpg)
 
 Turtenwald was inducted into the Hall of Fame together with Japan's very own Yuuya Watanabe. Among a long list of accomplishments, Turtenwald is perhaps the most proud to be one of three players to have ever won two Player of the Year titles, after Kai Budde and Yuuya Watanabe.
 
@@ -158,7 +158,7 @@ In addition, he has also been Platinum for the past five seasons, a streak that 
 
 ### Marcio Carvalho
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_MarcioCarvalho.jpg)
+![](https://i.ormos.uk/ca/bc/cabcafc4d566e4850f534d16c8812453813965bf8a878111f25994ba5354316e.jpg)
 
 Marcio Carvalho might not be a Hall of Famer just yet, but he is one of the strongest contenders in the current ballot. Currently the top ranked player in the entire world, he has shown that he has the skills and aptitude to perform even under the brightest lights.
 
@@ -180,7 +180,7 @@ Several Japanese players are within reach of this achievement so we'd like to me
 
 ### Fumiya Matsumoto
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_FumiyaMatsumoto.jpg)
+![](https://i.ormos.uk/cf/2d/cf2d51dc1e553adf694c00bb7701dc492fbfacbecbea2d9439eae12f5cc4dbb6.jpg)
 
 Fumiya Matsumoto currently stands at 22 Pro Points and, like everybody else, needs to reach 35 to hit Gold level. He finished 3rd at Grand Prix Kyoto 2016, and then won Grand Prix Kuala Lumpur that very same year. His Pro Tour debut also took place during this season, that being Pro Tour *Aether Revolt*, and he was also qualified for Pro Tour *Amonkhet* and Pro Tour *[Hour of Devastation](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation)*.
 
@@ -188,7 +188,7 @@ Fumiya Matsumoto currently stands at 22 Pro Points and, like everybody else, nee
 
 ### Jun Ishihara
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_JunIshihara.jpg)
+![](https://i.ormos.uk/e4/e8/e4e8747137047622955331d72ccf34c4c99365296a7250ade1e87a894fa815c1.jpg)
 
 This season, Jun Ishihara achieved his best lifetime results thus far. At Pro Tour *Kaladesh*, he earned 10 Pro Points and then he earned 10 more at Pro Tour *Aether Revolt*. If he manages to repeat his performance for a third time this season, he will be a newly-minted Gold Pro.
 
@@ -198,7 +198,7 @@ In Ishihara's eyes, Gold is not an easy task but that's also why it is worth it.
 
 ### Keita Kawasaki
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_KeitaKawasaki.jpg)
+![](https://i.ormos.uk/ef/33/ef330f1fa0ec1d9358fccb6c48869b1be6a8c8e43a8971ef1e22f8641330ab67.jpg)
 
 Keita Kawasaki's most recent success was making the Top 8 at Grand Prix Beijing 2017. He currently stands at 19 Pro Points, which means that including the minimum of 3 Pro Points awarded at Pro Tour Kyoto, he will cross over the twenty-point threshold to become a Silver Pro. Since there is a huge distance between 19 and 35, he will need to crack the Top 8 of Pro Tour *[Hour of Devastation](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation)*.
 
@@ -206,7 +206,7 @@ Keita Kawasaki's most recent success was making the Top 8 at Grand Prix Beijing 
 
 ### Kazuaki Fujimura
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_KazuakiFujimura.jpg)
+![](https://i.ormos.uk/16/a7/16a7083352951dc48185e83fa827263ab971c186c2dbe97d78909deddf9aa1df.jpg)
 
 Currently at 23 Pro Points, Kazuaki Fujimura earned the bulk of his points by making the Top 8 of Grand Prix Nagoya 2016 and Grand Prix Beijing 2016. Despite that, he has yet to have huge success on the Pro Tour but he believes that his time is "arriving".
 
@@ -220,7 +220,7 @@ Always begin with the end in mind. That's one of the seven things highly success
 
 ### Riku Kumagai
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_RikuKumagai.jpg)
+![](https://i.ormos.uk/86/80/8680ae4e363acfb33e91a7b82d14747a09bb9d945271d2bc07a943809e5daab5.jpg)
 
 Last but not least, Riku Kumagai is the one Japanese player who is the closest to reaching Gold. At 30 Pro Points right now, he needs at least a 9-5-1 result at Pro Tour *[Hour of Devastation](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation)*, assuming he doesn't do well this weekend.
 
@@ -236,7 +236,7 @@ After nine rounds of intense competition, nine players managed to emerge unscath
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_d1_undefeated_martin.JPG)Name: Martin Müller
+![](https://i.ormos.uk/25/0e/250e372caf2feeacdb04c36231eb8f9b5b68b6ba5acf636a41fd79437bd55ca7.jpg)Name: Martin Müller
 
 Age: 19
 
@@ -256,7 +256,7 @@ I summoned [The Locust God](https://web.archive.org/web/20170722000000/http://ga
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_d1_undefeated_marcio.JPG)Name: Marcio Carvalho
+![](https://i.ormos.uk/4c/3e/4c3e702ea62714264735be216651f7b2cef9348dc0cb56d0e6dd851707a70125.jpg)Name: Marcio Carvalho
 
 Age: 31
 
@@ -276,7 +276,7 @@ Winning a game after my opponent played [Sifter Wurm](https://web.archive.org/we
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_d1_undefeated_steve.jpg)Name: Steve Carter
+![](https://i.ormos.uk/00/ae/00aec702104c51e20d0773cc842aca42c1be0a1d7d41775647643bb7dde296c6.jpg)Name: Steve Carter
 
 Age: 28
 
@@ -296,7 +296,7 @@ Getting very lucky and beating [Overwhelming Splendor](https://web.archive.org/w
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_d1_undefeated_jacob.jpg)Name: Jacob Nagro
+![](https://i.ormos.uk/5b/f4/5bf4017088945b069389c00226c217be55fa2d476d5778238758c5f90bc4160f.jpg)Name: Jacob Nagro
 
 Age: 22
 
@@ -316,7 +316,7 @@ I had [Angler Drake](https://web.archive.org/web/20170722000000/http://gatherer.
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_d1_undefeated_jensen.jpg)Name: William Jensen
+![](https://i.ormos.uk/5e/11/5e11e35dfe214af843827eae12ed7cc0835e50a62d9a962148a23eb03b309276.jpg)Name: William Jensen
 
 Age: 34
 
@@ -336,7 +336,7 @@ Playing a Nicol Bolas mirror Round 8.
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_d1_undefeated_kiefer.jpg)Name: Lucas Kiefer
+![](https://i.ormos.uk/b6/c2/b6c2524e602e6d195491792fcbb4ef448268956b1c83ced62b217fc1e3499a60.jpg)Name: Lucas Kiefer
 
 Age: 17
 
@@ -356,7 +356,7 @@ Playing both Samuts in the same game but getting squashed by [Glyph Keeper](http
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_d1_undefeated_kusanagi.jpg)Name: Tatsuya Kusanagi
+![](https://i.ormos.uk/53/6a/536ab3e455d1594190a4707a65d2a671b579f8a962d3969db416cac7d0ff5093.jpg)Name: Tatsuya Kusanagi
 
 Age: 27
 
@@ -376,7 +376,7 @@ My [The Scarab God](https://web.archive.org/web/20170722000000/http://gatherer.w
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_d1_undefeated_okai.jpg)Name: Toshiki Okai
+![](https://i.ormos.uk/d3/5c/d35c534ddaf3b23dbe4d0f3762f1fc5c232c4923628e899ee84a8ef5ff159310.jpg)Name: Toshiki Okai
 
 Age: 21
 
@@ -396,7 +396,7 @@ What was the most memorable moment of Day 1?
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_d1_undefeated_miyata.jpg)Name: Haruka Miyata
+![](https://i.ormos.uk/d6/3d/d63d120b37923d05fd2508ea20f61fe3ed712c0abc6223a5dd90b0dea56fc1f6.jpg)Name: Haruka Miyata
 
 Hometown: Toyama, Japan
 
@@ -418,32 +418,32 @@ I sideboarded in [Fling](https://web.archive.org/web/20170722000000/http://gathe
 
 A picture speaks a thousand words. So here's ten thousand words for you! Revel in the sights and sounds of Grand Prix Kyoto with this short tour!
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_PhotoEssay1.jpg)  
+![](https://i.ormos.uk/a8/49/a849c96c3d98493b7b4f069827eba0eafb54eb9eef0499012ed31ac441064df8.jpg)\
 *Welcome to Kyoto Pulse Plaza, a multipurpose facility with exhibition halls to house a few thousand enthusiastic* Magic *players.*
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_PhotoEssay2.jpg)  
+![](https://i.ormos.uk/04/44/0444690c378994dd084da8defb1e96201c277f4929ca1bad7a71ff6ca4b642b5.jpg)\
 *Nicol Bolas might have destroyed The Gatewatch but their spirit lives with us! Today, they're guarding the most precious prize of them all, the Grand Prix Kyoto 2017 Champion trophy!*
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_PhotoEssay3.jpg)  
+![](https://i.ormos.uk/8b/a9/8ba918894ddf5e07607259bc81ed60be909a9aa204a1b06c2ebf060ce8e6a56e.jpg)\
 *In case you were wondering how a large-scale Magic festival looks like, here's a bird's eye view of Grand Prix Kyoto!*
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_PhotoEssay4.jpg)  
+![](https://i.ormos.uk/de/e1/dee16e47c5b768696a05e86a96c9327f68c762a004f7a6fee9ca6786b78578e5.jpg)\
 *Participants receive two Amonkhet booster packs and four* Hour of Devastation *booster packs to build a forty card deck. How can you maximize the power of your card pool to assemble the best deck?*
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_PhotoEssay5.jpg)  
+![](https://i.ormos.uk/1b/c9/1bc9b0a9c01408a9a7a645236f69df0e4c4866bf3d085cf2238d7efcbc2ac5f3.jpg)\
 *Once you've figured it all out, head over to the neatly color-coded Basic Land Stations! This is a great idea for your home or hobby store as well!*
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_PhotoEssay6.jpg)  
+![](https://i.ormos.uk/19/c5/19c5daa9a007d110919ebafa5273de31cfb2448c0351195d6e9e9ed2da39f861.jpg)\
 *As Round 4 rolled along, titans begin to clash. Pictured is reigning World Champion Brian Braun-Duin facing off Hall of Famer Shuhei Nakamura in the Feature Match! Who do you think triumphed?*
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_PhotoEssay7.jpg)  
+![](https://i.ormos.uk/cd/5d/cd5d1185e8ba173566d776ec6e845cf6696a0ef1252f2c3b6bac2dcfae3465fd.jpg)\
 *In between rounds, explore the Magic marketplace various events are being held all day round. This is an "Magic Charades" event where you try to use nonverbal ways of communication to help your teammate guess what card you're trying to describe. This guy does a [Heart of Kiran](https://web.archive.org/web/20170722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) impression. We're not sure if he succeeded in conveying the message.<*
 
-![](http://media.wizards.com/2017/events/gpkyo17/gpKyoto2017_Day1_PhotoEssay8.jpg)  
+![](https://i.ormos.uk/2f/e5/2fe56c7f35ac073901077a90d523cfac008cabe3b67e376814d828f0a0501b6e.jpg)\
 *Hall of Famers William Jensen and Owen Turtenwald grab a hearty, healthy lunch in between rounds!*
 
-![](http://media.wizards.com/2017/events/gpkyo17/photo_9_edit.jpg)  
+![](https://i.ormos.uk/ce/a0/cea093981ea0288e992b8c903a364fb2a36e84f534e0edbd336ac39745e12efe.jpg)\
 *In between rounds, the Japanese coverage team delighted us with traditional Japanese snacks! That's (from left to right) me, Rashad Miller and Marc Calderaro with our bewildered faces. These things are incredulously delicious!*
 
-![](http://media.wizards.com/2017/events/gpkyo17/photo_10_edit.jpg)  
+![](https://i.ormos.uk/77/38/7738d6345ff4534f40c81e4db54156e02778103e8c00e38552cc15fdd4099258.jpg)\
 *Sorry for the long post, but that's Grand Prix Kyoto's Day 1 in a nutshell. Thanks for staying with us. We're fresh out of potatoes, but here's a giant Takoyaki ball! See you tomorrow!*

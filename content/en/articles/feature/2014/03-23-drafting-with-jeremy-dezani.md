@@ -65,7 +65,7 @@ The very first draft pod features the last 4 undefeated players remaining in com
 
 We'll now be looking the shoulder of the current leader of the Top 25 ranking, Jeremy Dezani and see how his draft will go.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/draft-feature-dezani.JPG)
+![](https://i.ormos.uk/7d/ae/7dae8a052d33ce247dc9eb10dcec77c44f4247eadc6238e72a134e9f1b934927.jpg)
 
   
 

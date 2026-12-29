@@ -58,7 +58,7 @@ And yet, here they were, sitting down across from each other on Sunday with the 
 
 Captaining Serbia was Aleksa Telarov, who was battling with the Red-Green Midrange deck that several teams turned to in Unified Standard to preserve the mana-bases for their other two decks. He faced off against the Blue-Black Control deck piloted by Denmark's Thomas Enevoldsen. Denmark captain Martin Müller would use Mardu Midrange to face Boris Bajgo's Abzan Midrange, while Simon Nielsen rounded out Denmark's roster with Abzan Whip against Milos Stajic's [Jeskai Ascendancy](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) combo list.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_denmark_serbia.jpg)
+![](https://i.ormos.uk/70/e2/70e21ae6cb852eb03175e1dafdadd1f03c69fe7704b6a6bfe58ff4656d32ed1b.jpg)
 
 *Both Denmark and Serbia impressed all weekend, battling past juggernaut countries to reach the quarterfinals.* 
 
@@ -74,7 +74,7 @@ At the first table was Stajic, who had a very simple plan: resolve a [Jeskai Asc
 
 That's exactly what he did in the first game, thanks to a [Sylvan Caryatid](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)-fueled curve that topped out at a pair of [Wingmate Roc](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc). With Stajic light on land, that was enough to put Denmark ahead early.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_serbia.jpg)
+![](https://i.ormos.uk/4e/77/4e77a1dc8e91d80ede8bd3c00630637f453bcbc0661802c4cb31d62033484212.jpg)
 
 *Team Serbia's unconventional split of decks allowed for an interesting trio of Unified Standard options.* 
 
@@ -84,7 +84,7 @@ Telarov got off to a much faster start in the next game, with his Red-Green Midr
 
 And that Ashiok went to work. After several turns of exiling cards from Telarov's deck Ashiok produced its own [Heir of the Wilds](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) for Enevoldsen. [Prognostic Sphinx](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) also hit the field, and when it was joined in the air by a traitorous [Stormbreath Dragon](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) (again courtesy of Ashiok), Denmark found itself up a match.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_denmark.jpg)
+![](https://i.ormos.uk/51/fd/51fdb30c1168c8dd8f621c56ed6d9fea485a532278f574e7bf29b097a9640054.jpg)
 
 *Denmark takes an early lead in their match against Serbia.* 
 

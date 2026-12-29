@@ -69,7 +69,7 @@ render_recovery:
 ---
 Whoa there, Speed Racer. I heard you got your license recently and you want to hit the racetrack. Well, you came to the right place! Vehicles in *Kaladesh* look super fun to play with, so today we're taking a look at three different ways to build Vehicle decks.
 
-![](http://media.wizards.com/2016/images/daily/HB20160927_Speed.png)
+![](https://i.ormos.uk/4a/03/4a03f571e0bab76fd679f847510eeec6d944287100168923a9ba398361dc4ffb.png)
 
 When looking at who's best suited to pilot a Vehicle, the red-white color combination jumps to mind first.
 

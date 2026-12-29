@@ -92,7 +92,7 @@ render_recovery:
 ---
 What do you want to hear first: a story about human kindness and national pride or look at a decidedly unkind preview card that will be appearing in **Duels of the Planeswalkers** 2013 as well as ***Magic** 2013*?
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw199_cradle.jpg)
+![](https://i.ormos.uk/45/25/4525d3a973972e5cf6b7234abcc0b4fe34edc016185848c7b2a9d55b67c74f8c.jpg)
 
 [Gaea's Cradle](https://web.archive.org/web/20120615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle) | Art by [Mark Zug](https://web.archive.org/web/20120615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Mark+Zug%22%5D)
 
@@ -174,7 +174,7 @@ This card is the actual beatstick talked about in hushed whispers at underground
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/twtw/twtw199_lgpmxs854x.jpg)
+![](https://i.ormos.uk/35/1f/351f7d8544bb988e8b5991e67cc7968302cef56102b290a92d86ee244f9d5862.jpg)
 
 [Rancor](https://web.archive.org/web/20120615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) | Art by [Kev Walker](https://web.archive.org/web/20120615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Kev+Walker%22%5D)
 
@@ -253,19 +253,19 @@ And now for the opposite of [Rancor](https://web.archive.org/web/20120615000000/
 
 I have been talking about the impending World **Magic** Cup [over the past couple of columns](https://web.archive.org/web/20120615000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=The%20Week%20That%20Wasamp;description=The%20Week%20That%20Was) and reporting on some of the rosters as they have been filling out. Last week, I interviewed Lucas Siow as he joined Alexander Hayne and Jamie Blanchette to form 75% of the Canadian National team. What I did not fully realize was that along his way to the slot, Siow had upended last year's Canadian National Champion, Marc Anderson, in the Top 8 to get there.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw199_three.jpg)
+![](https://i.ormos.uk/ff/a7/ffa7b807f41d3aa535119f6be83c1138ba8677d5e13c857b342e135b0dbef5ea.jpg)
 
 *Alexander Hayne, Lucas Siow, and Jamie Blanchette*
 
 Anderson broke out in 2011 with his [win at Nationals](/en/events/2011/canat11/anderson-reigns-in-the-great-white-north) and just missed the [Top 8 of Worlds](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again) on mere tiebreakers. His next two events did not go quite as well, but heading into [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) he was comfortably ahead of Alexander Hayne. Hayne needed a Top 25 finish to pass him and we all know how that turned out. Suddenly, Anderson found himself falling from potential National Champion to one of many faces in the crowd vying for a spot on the team. He admits to being a little dejected—he knew he could have played harder down the stretch of the 2011–12 season—at not playing in the first WMCQ. He snapped himself out of his funk with a little urging from his teammates and went to Toronto only to lose to Siow in the semifinals.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw199_hornet.jpg)
+![](https://i.ormos.uk/21/dc/21dce6254d07467c5b8dc490576cf918ddccb2214a338a67ef9c589f3a82b297.jpg)
 
 [Hornet Sting](https://web.archive.org/web/20120615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Sting) | Art by [Matt Stewart](https://web.archive.org/web/20120615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Matt+Stewart%22%5D)
 
 I have talked recently about the resurgent **Magic** community in Canada and the team captain Alexander Hayne knew there were some players he wanted to make the trip to Calgary for the final qualifier this past weekend.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw199_marc.jpg)
+![](https://i.ormos.uk/27/f7/27f751b1462b111010879b0e0ff98708cf95ce8d136823fab27c9303bdfcb5ce.jpg)
 
 "The following week, completely out of nowhere, Hayne posted a (Facebook) status asking if anyone would make donations to send people to Alberta," explained Anderson of an ad hoc Kickstarter by the National Champion. "I was very touched to find out that $250, plus cards, were waiting for me if I decided to make the trip."
 

@@ -95,7 +95,7 @@ No. 22 Ranked Player Alexander Hayne's deck is fast. Real fast. Like, playing-Br
 
 If Juza could stop the initial couple waves of damage and be at a high-enough life total to be out of [Shock](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) range, he could likely win. But that wasn't going to be easy.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r11_hayne_juza.jpg)
+![](https://i.ormos.uk/d3/03/d3033f666a1c67a0545b20167c50511a3111428a4145dab72358e7fd1878982e.jpg)
 
   
 *Alexander Hayne's aggressive red deck threatened to put the match out of reach for Martin Juza if the Czech pro did not have a good counter to fast starts.*
@@ -116,7 +116,7 @@ Staring down a [Voyaging Satyr](https://web.archive.org/web/20131012000000/http
 
 Despite the mana-accelerator's death, Juza was still able to curve out, and it seemed like he would be able to hold against the board of mostly little guys. Another [Dragon Mantle](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle) and a [Bronze Sable](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable) and some friends had joined for Hayne, but all looked silly next to green 3/3s and 5/5s like [Nessian Courser](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser),[Nemesis of Mortals](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemesis+of+Mortals), and [Nessian Asp](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp). Despite the green stop signs, Hayne beat with everyone in the next attack.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r11_hayne.jpg)
+![](https://i.ormos.uk/f8/6e/f86ed92b2c97717167b97cee5ef2c0b59dd74fc3da5acf4ff43bca9ac8aa9435.jpg)
 
   
 *Hayne relentlessly beats down, attempting to put Juza into range of 2 damage.*
@@ -137,7 +137,7 @@ With some key top-decks like [Mistcutter Hydra](https://web.archive.org/web/201
 
 After the match Hayne and Juza talked about the attack with the Champion; though Juza was down to one card, Hayne felt he should have read the Verdict because of how long it took his opponent to tap out a few turns ago. Hayne would probably point to that as the turning point in the power of the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r11_juza.jpg)
+![](https://i.ormos.uk/82/39/8239cb6f3d887c975d8462ffe78f3550759506b436f51262b365489e44decf5b.jpg)
 
   
 *Juza hangs on by a thread.*

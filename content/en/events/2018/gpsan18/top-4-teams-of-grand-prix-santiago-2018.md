@@ -58,9 +58,9 @@ Let's get to know them a little more!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_team1.jpg)
+![](https://i.ormos.uk/cf/f0/cff0b1ea6aa48525bdbf069e3bf608b8e8d79665aa02e377e1b393249bf29881.jpg)
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_pozzo.jpg)
+![](https://i.ormos.uk/12/f3/12f3833bb8fccc1f896208b4c28b27b5d178463dc91e212ad574632c326b7a62.jpg)
 
 **Seat:** A
 
@@ -90,7 +90,7 @@ They won when I lost. That felt great.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_salvatto.jpg)
+![](https://i.ormos.uk/3a/f1/3af10b882d3b5155b430d847708e71da5ec1664f3fb4ba9e13590b71dc26d421.jpg)
 
 **Seat:** B
 
@@ -120,7 +120,7 @@ Building all the decks properly and always giving me the White and Blue cards to
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_berthoud.jpg)
+![](https://i.ormos.uk/4c/99/4c99d11e6023d87b2c0dcdc3a38bf3349d837f6224cfdbc365d78986b04b58be.jpg)
 
 **Seat:** C
 
@@ -150,9 +150,9 @@ Salvatto is a beast, while Pozzo is an aggro deck expert. I learned a lot from t
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_team2.jpg)
+![](https://i.ormos.uk/1d/35/1d352a02959ad85d9a9099b456f6f5a3dbb68757ae9c18267d34a36a25c40869.jpg)
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_edel.jpg)
+![](https://i.ormos.uk/71/a8/71a8479861468841411c5a675b938b0b69aa0e3063d77b0335dd740e3074363b.jpg)
 
 **Seat:** A
 
@@ -182,7 +182,7 @@ Juliano cooked some very nice burgers. Bolivia washed the dishes afterward.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_gennari.jpg)
+![](https://i.ormos.uk/4b/e1/4be14ba33f36af031f14d4b54723309c117c6d79fe29698e647214ca51a2acd8.jpg)
 
 **Seat:** B
 
@@ -212,7 +212,7 @@ Thiago gave me some Booster Packs on *Magic* Online, so I could practice.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_saporito.jpg)
+![](https://i.ormos.uk/94/c1/94c1a0aad9861d4c46973781c3d46ef95501deca68608ed5e088d89431bc9c27.jpg)
 
 **Seat:** C
 
@@ -242,9 +242,9 @@ Being good and supportive friends even when we lost.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_team3.jpg)
+![](https://i.ormos.uk/25/d3/25d37fa23735685e0a6a6b0803f56da88e1391a2163a58d35c6d062bcb7e557f.jpg)
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_merjam.jpg)
+![](https://i.ormos.uk/95/ea/95ea620c249fa1b0f2b793c1e97430e1e62e4eb33aa42478331af8ab91858be4.jpg)
 
 **Seat:** A
 
@@ -274,7 +274,7 @@ Well, I was playing with a two-time World Champion (2002 World Champion and 2010
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_romao.jpg)
+![](https://i.ormos.uk/b2/fe/b2fe9dad014e90ceaf47ea6b95b303e831c17056a3270b2c44b7e65798290ab6.jpg)
 
 **Seat:** B
 
@@ -304,7 +304,7 @@ By not yelling at me.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_darosa.jpg)
+![](https://i.ormos.uk/1d/02/1d026f8ab97dad670aee5a3ccb3fcb95e900014e6fa61b1dc4ca250de6053751.jpg)
 
 **Seat:** C
 
@@ -334,9 +334,9 @@ By giving me all the bomb rares.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_team4.jpg)
+![](https://i.ormos.uk/f5/43/f5438c512e6bd5336e9c11f78dda5fe21935991de7358504d7509e19af2e89f7.jpg)
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_roca.jpg)
+![](https://i.ormos.uk/9d/31/9d3141b83a58a6e9ae9817744e45821d980bb9dfce04c6728252d8bc4f98ff5a.jpg)
 
 **Seat:** A
 
@@ -366,7 +366,7 @@ By practicing hard during their free time and by carrying all the cards! Haha!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_vargas.jpg)
+![](https://i.ormos.uk/ee/bb/eebb696d95713cf6c233512b267664b7d204bf3ccdd00556a90f075f34685105.jpg)
 
 **Seat:** B
 
@@ -396,7 +396,7 @@ Winning all the games whenever I lost!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsan18/gpsan18_mourik.jpg)
+![](https://i.ormos.uk/bb/90/bb90827f8755b095350ae6727d6c3e4c2ae745ac759f6c2c23febd8632e8f6ea.jpg)
 
 **Seat:** C
 

@@ -70,7 +70,7 @@ The other planes aren't taking this lying down, though. As New Phyrexia's forces
 
 ## THE STORY SO FAR
 
-![Breach the Multiverse](https://media.wizards.com/2023/images/daily/kapof4us3ha0.jpg)
+![Breach the Multiverse](https://i.ormos.uk/a0/a2/a0a236b011507bbc19fc6a1d66f299e4e59a84448b81dae60b2ad08c55afed70.jpg)
 
 Breach the Multiverse | Art by: [Liiga Smilshkalne](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Liiga%20Smilshkalne%22])
 
@@ -92,13 +92,13 @@ At the start of an invasion, the Machine Legion is composed solely of troops tha
 
 ### The Alabaster Host
 
-![Norn's Inquisitor](https://media.wizards.com/2023/images/daily/glzep5soweka.jpg)
+![Norn's Inquisitor](https://i.ormos.uk/fa/b9/fab9465d106d43b84ab335ce923ec2c01c1c13c0689c325f6f3bb5ba4b8dded9.jpg)
 
 Norn's Inquisitor | Art by: [Denis Zhbankov](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Denis%20Zhbankov%22])
 
 The Alabaster Host is the most unrelenting and fanatical host of the Machine Legion. As they invade, they sing hymns to the Machine Orthodoxy that are terrifying and discordant to non-Phyrexians but rapturous to their own ears.
 
-![Elesh Norn](https://media.wizards.com/2023/images/daily/cejisp54ibub.jpg)
+![Elesh Norn](https://i.ormos.uk/5d/56/5d562d21de07b9490bba47ca23b8461f567d986933973579671d5d54fb0e0419.jpg)
 
 Elesh Norn | Art by: [Magali Villeneuve](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Magali%20Villeneuve%22])
 
@@ -106,13 +106,13 @@ The Alabaster Host is led directly by Elesh Norn, who masterminds the deployment
 
 ### The Chrome Host
 
-![Change the Equation](https://media.wizards.com/2023/images/daily/wacrldix7bri.jpg)
+![Change the Equation](https://i.ormos.uk/a1/86/a186939dfd9143cb52acdd2f2b396faf31e78c444eee51d79def26e6345a8b33.jpg)
 
 Change the Equation | Art by: [Alix Branwyn](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alix%20Branwyn%22])
 
 The Chrome Host is deployed strategically to each plane to maximize efficiency of Jin-Gitaxias's forces, based on existing knowledge of that specific plane. This is both a blessing and a curse: on planes for which Jin-Gitaxias has accurate intelligence, the Chrome Host can strike with surgical precision, but on planes for which his information is off target or incomplete, they can find themselves severely outmatched.
 
-![Jin-Gitaxias](https://media.wizards.com/2023/images/daily/s9iz1wiru2hu.jpg)
+![Jin-Gitaxias](https://i.ormos.uk/61/e5/61e590503f868db003d2ec529598e9a4e075ffbfb68df9606f099b2929b5da18.jpg)
 
 Jin-Gitaxias | Art by: [Ekaterina Burmak](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ekaterina%20Burmak%22])
 
@@ -120,25 +120,25 @@ The Chrome Host is commanded by Jin-Gitaxias. As the first praetor to align with
 
 ### The Etched Host
 
-![Ichor Drinker](https://media.wizards.com/2023/images/daily/t40nusede9ig.jpg)
+![Ichor Drinker](https://i.ormos.uk/f1/cd/f1cdbdb27562917cb713c9409aa0c21df7013ea2457c2a26462231d756e6a810.jpg)
 
 Ichor Drinker | Art by: [Aurore Folny](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aurore%20Folny%22])
 
 After Sheoldred's failed coup, Elesh Norn divided control of the Etched Host among the remaining thanes, with promises of power and glory for the most successful. The competition spurs the thanes to drive their forces to ever greater depths of cruelty, each eager to gain Elesh Norn's approval. The Etched Host is the most vicious and brutal host of all the Machine Legion.
 
-![Sheoldred](https://media.wizards.com/2023/images/daily/wasw77hlswe3.jpg)
+![Sheoldred](https://i.ormos.uk/1e/50/1e50b15681efbd2b58c40f1fbbb5c3c59b74c05822de801eb85621030712c60b.jpg)
 
 Sheoldred | Art by: [Ryan Pancoast](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Pancoast%22])
 
 ### The Furnace Host
 
-![Furnace Gremlin](https://media.wizards.com/2023/images/daily/b9dosplwusw8.jpg)
+![Furnace Gremlin](https://i.ormos.uk/76/34/76349af2a2c9cede25a3783e1761026b6b5e0c6cb4f5e9a7e289840926dd53bd.jpg)
 
 Furnace Gremlin | Art by: [Tuan Duong Chu](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Tuan%20Duong%20Chu%22])
 
 Unlike the other hosts, the Furnace Host is not under any direct command. Instead, Elesh Norn simply sets them loose upon the Multiverse to wreak havoc and destruction as they please, with no plans or orders. The result is chaotic but ultimately effective.
 
-![Urabrask](https://media.wizards.com/2023/images/daily/p2ra5edr1dri.jpg)
+![Urabrask](https://i.ormos.uk/44/3d/443d8eb7d7020aa7f796d8f465a99f735f60391a49eac3dfe6ea354bfd8435ae.jpg)
 
 Urabrask | Art by: [Campbell White](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Campbell%20White%22])
 
@@ -146,13 +146,13 @@ Urabrask, the praetor of red-aligned Phyrexia, disagreed with Elesh Norn's visio
 
 ### The Copper Host
 
-![Copper Host Crusher](https://media.wizards.com/2023/images/daily/cruthazeqa3l.jpg)
+![Copper Host Crusher](https://i.ormos.uk/4c/6d/4c6d37dfe3134ce151e74892e56cef087ab452e6e6cbc398e78b42bdf73e6c50.jpg)
 
 Copper Host Crusher | Art by: [Nicholas Gregory](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nicholas%20Gregory%22])
 
 The Copper Host, commanded by Vorinclex, uses the invasion to "test" the strength of potential new Phyrexians. Those who prove themselves strong enough to be worthy of Phyrexia are rewarded with compleation; those who prove to be weak are torn apart. The Copper Host has the lowest compleation rate out of all the hosts, but those they do compleat are among the most savage and powerful of all converts.
 
-![Vorinclex](https://media.wizards.com/2023/images/daily/q1t4apu0ozen.jpg)
+![Vorinclex](https://i.ormos.uk/01/f6/01f62fb50e0524711cf06ac7174c214d46b37c9939a0b3922ab9f2a526c4b5c4.jpg)
 
 Vorinclex | Art by: [Daarken](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Daarken%22])
 
@@ -162,7 +162,7 @@ The Copper Host is commanded by Vorinclex, who has acknowledged Elesh Norn's sup
 
 ### Realmbreaker, The Invasion Tree
 
-![Realmbreaker, the Invasion Tree](https://media.wizards.com/2023/images/daily/ho17ef9eyedr.jpg)
+![Realmbreaker, the Invasion Tree](https://i.ormos.uk/1c/3c/1c3ccec82ec5d78e1d48997205cd94ad7a71b908e68d6dae0301ffbcd79e47f1.jpg)
 
 Realmbreaker, the Invasion Tree | Art by: [Kekai Kotaki](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kekai%20Kotaki%22])
 
@@ -170,7 +170,7 @@ Called the Invasion Tree by defenders and Realmbreaker by Phyrexian forces, this
 
 To the defenders, it's a terrifying sight. To Phyrexian forces, it's a glorious symbol of their might and inevitability.
 
-![Sunder the Gateway](https://media.wizards.com/2023/images/daily/7ibribrlriph.jpg)
+![Sunder the Gateway](https://i.ormos.uk/4a/2b/4a2b1bdbbe1ad6cd3a20f1ca8bac699f747eb9d3869e7129c5cf8c0b8faa05b2.jpg)
 
 Sunder the Gateway | Art by: [Titus Lunter](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Titus%20Lunter%22])
 
@@ -178,13 +178,13 @@ The branches of the Invasion Tree are terrifyingly destructive weapons that can 
 
 ### Seedpods
 
-![Incubator](https://media.wizards.com/2023/images/daily/phoco4ave0ak.jpg)
+![Incubator](https://i.ormos.uk/45/d9/45d9ad36c4d8fd9a1b950805d32a4c152c11d968ff09a116420edde9263c8613.jpg)
 
 Incubator | Art by: [Johann Bodin](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Johann%20Bodin%22])
 
 Each branch of the Invasion Tree is covered with thousands of seedpods, spiny vessels that transport the Machine Legion through the Blind Eternities. Some seedpods carry an entire regiment of centurions, while others might hold only a single, hulking behemoth. Still others might be filled with nothing but glistening oil, meant to rain down from the atmosphere to spread phyresis as widely as possible.
 
-![Gift of Compleation](https://media.wizards.com/2023/images/daily/g6phlth4yic6.jpg)
+![Gift of Compleation](https://i.ormos.uk/dc/52/dc5251d19bdc5477252edb6f151e6d34abcbcc07df180f9fda8cb82a28c4d12f.jpg)
 
 Gift of Compleation | Art by: [Artur Nakhodkin](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Artur%20Nakhodkin%22])
 
@@ -192,7 +192,7 @@ Some seedpods are specialized surgical compleation units called cocoons. Once a 
 
 ### Converter Beasts
 
-![Converter Beast](https://media.wizards.com/2023/images/daily/p2opi8obraf6.jpg)
+![Converter Beast](https://i.ormos.uk/e7/09/e709c8cb6b062e7c9840cf2dcc215cd01fa1946b0977a6790edbc5c13799eba0.jpg)
 
 Converter Beast | Art by: [Uriah Voth](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Uriah%20Voth%22])
 
@@ -204,7 +204,7 @@ As the invasion rolls out across the Multiverse, the denizens of each plane figh
 
 ### Arcavios
 
-![Invasion of Arcavios](https://media.wizards.com/2023/images/daily/ziwr2yenlthu.jpg)
+![Invasion of Arcavios](https://i.ormos.uk/d6/54/d654401bc46ecd9ea931c998eb3cfd8d232582f0f69caa1beba17ee49c4ae19f.jpg)
 
 Invasion of Arcavios | Art by: [Dmitry Burmak](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dmitry%20Burmak%22])
 
@@ -214,7 +214,7 @@ Now the salvation of the plane rests on the shoulders of the students, who pin t
 
 ### Dominaria
 
-![Invasion of Dominaria](https://media.wizards.com/2023/images/daily/frustu5uyoto.jpg)
+![Invasion of Dominaria](https://i.ormos.uk/23/00/23002e6281acb97419e97c64ff6df5b07891ab7ee419fdfc9ec076c413c306af.jpg)
 
 Invasion of Dominaria | Art by: [Denys Tsiperko](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Denys%20Tsiperko%22])
 
@@ -222,7 +222,7 @@ Fresh from the revelation of sleeper agents in their midst, Dominaria is well pr
 
 ### Eldraine
 
-![Invasion of Eldraine](https://media.wizards.com/2023/images/daily/frlr6s9lw0em.jpg)
+![Invasion of Eldraine](https://i.ormos.uk/06/c0/06c00bc92814de02e552aca4bf3590755b494e3a8f5467f1c387027d5dd1d4a1.jpg)
 
 Invasion of Eldraine | Art by: [Cristi Balanescu](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Cristi%20Balanescu%22])
 
@@ -232,7 +232,7 @@ But the fae folk, cunning and wily, know the tricks and dangers of the wilds lik
 
 Ikoria
 
-![Invasion of Ikoria](https://media.wizards.com/2023/images/daily/7aprirlp1chl.jpg)
+![Invasion of Ikoria](https://i.ormos.uk/99/ae/99ae9a208994b23d05472b8fe317826be5f30b02475239482665617045641f37.jpg)
 
 Invasion of Ikoria | Art by: [Antonio José Manzanedo](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Antonio%20Jos%C3%A9%20Manzanedo%22])
 
@@ -240,7 +240,7 @@ Phyrexia sends their largest juggernauts to go up against the gigantic monsters 
 
 ### Innistrad
 
-![Invasion of Innistrad](https://media.wizards.com/2023/images/daily/5is2l9rugigi.jpg)
+![Invasion of Innistrad](https://i.ormos.uk/c7/16/c7160fb717b72afc12a1f12f0f5699141c1ffc95a5d63e6ab7dcec76b8eb5ead.jpg)
 
 Invasion of Innistrad | Art by: [Alexey Kruglov](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alexey%20Kruglov%22])
 
@@ -248,7 +248,7 @@ Having been faced with multiple plane-wide threats before, Innistrad is more tha
 
 ### Ixalan
 
-![Invasion of Ixalan](https://media.wizards.com/2023/images/daily/nlme9usputhe.jpg)
+![Invasion of Ixalan](https://i.ormos.uk/32/46/32467bd2636855ef76ab1ce27d9d6f023ba589e840240bbd371345c0cfd49d49.jpg)
 
 Invasion of Ixalan | Art by: [Viktor Titov](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Viktor%20Titov%22])
 
@@ -258,7 +258,7 @@ Rather than wait for the Phyrexians to wear their forces down, they concoct a pl
 
 ### Kaladesh
 
-![Invasion of Kaladesh](https://media.wizards.com/2023/images/daily/thebophes7i4.jpg)
+![Invasion of Kaladesh](https://i.ormos.uk/a2/1e/a21ecdb9579e3d0e8851174f2d11dbca2c8ed9d5bbdccd7a4f6e2a5899ce365e.jpg)
 
 Invasion of Kaladesh | Art by: [Leon Tukker](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Leon%20Tukker%22])
 
@@ -268,7 +268,7 @@ To speed up compleation of the plane, the Machine Host races to the Aetherflux R
 
 ### Kaldheim
 
-![Invasion of Kaldheim](https://media.wizards.com/2023/images/daily/zenisw98tado.jpg)
+![Invasion of Kaldheim](https://i.ormos.uk/2d/93/2d93aeadc07fc3f3be0f3cb8cb3ab514f284cf69599c201d058c3bfc71e0abe9.jpg)
 
 Invasion of Kaldheim | Art by: [Bryan Sola](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Bryan%20Sola%22])
 
@@ -278,7 +278,7 @@ Against this backdrop of apocalypse, the denizens of Kaldheim do what they do be
 
 ### Kamigawa
 
-![Invasion of Kamigawa](https://media.wizards.com/2023/images/daily/jo0lt5ekoyad.jpg)
+![Invasion of Kamigawa](https://i.ormos.uk/02/53/0253481409c47cb0926a23e62b4f22e338048d8501e3440ad07dcd524194a8ef.jpg)
 
 Invasion of Kamigawa | Art by: [Kekai Kotaki](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kekai%20Kotaki%22])
 
@@ -286,7 +286,7 @@ The invasion begins in Towashi: The Invasion Tree breaks through around Boseiju 
 
 ### New Capenna
 
-![Invasion of New Capenna](https://media.wizards.com/2023/images/daily/m3chos1ona5r.jpg)
+![Invasion of New Capenna](https://i.ormos.uk/a3/0e/a30e2153ecc9036eb52a4d33c0b614c2d77cc3812d9d3905a423580e003c7ea4.jpg)
 
 Invasion of New Capenna | Art by: [Diego Gisbert](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Diego%20Gisbert%22])
 
@@ -296,7 +296,7 @@ Upon witnessing this, the rest of the crime families join forces to fight agains
 
 ### Ravnica
 
-![Invasion of Ravnica](https://media.wizards.com/2023/images/daily/slcraph4tlzl.jpg)
+![Invasion of Ravnica](https://i.ormos.uk/62/ee/62ee7fa90659bb3d7994efde8a51551513fe00499bb37e954643226422376dc0.jpg)
 
 Invasion of Ravnica | Art by: [Leon Tukker](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Leon%20Tukker%22])
 
@@ -306,7 +306,7 @@ The Phyrexian Golgari, however, find allies in two other guilds: the Izzet and t
 
 ### Tarkir
 
-![Invasion of Tarkir](https://media.wizards.com/2023/images/daily/zob7u2rlswif.jpg)
+![Invasion of Tarkir](https://i.ormos.uk/ec/a0/eca0277de99373856ece8e2d68558d5bb80f87b93575675730ef6e1b37117994.jpg)
 
 Invasion of Tarkir | Art by: [Darren Tan](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Darren%20Tan%22])
 
@@ -314,7 +314,7 @@ Though the Phyrexians get a strong start, the dragonlords quickly rally and push
 
 ### Theros
 
-![Invasion of Theros](https://media.wizards.com/2023/images/daily/puhobemlfa0r.jpg)
+![Invasion of Theros](https://i.ormos.uk/7b/40/7b4068c48324177f8c78e1662446313bca72aef33163b25b38fe642e0c514fb3.jpg)
 
 Invasion of Theros | Art by: [Johan Grenier](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Johan%20Grenier%22])
 
@@ -324,7 +324,7 @@ The city of Meletis now stands as the last bastion of resistance against an endl
 
 ### Zendikar
 
-![Invasion of Zendikar](https://media.wizards.com/2023/images/daily/frustawapr6f.jpg)
+![Invasion of Zendikar](https://i.ormos.uk/f6/00/f6004481156738ca4c37c2e4581d4e02f0b2968f13b767215005b80ead7d0035.jpg)
 
 Invasion of Zendikar | Art by: [Diego Gisbert](https://web.archive.org/web/20230411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Diego%20Gisbert%22])
 

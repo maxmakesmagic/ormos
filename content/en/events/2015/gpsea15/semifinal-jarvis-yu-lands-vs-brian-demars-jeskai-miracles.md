@@ -88,7 +88,7 @@ While Yu went first in the first game, Demars landed an Island into first turn [
 
 However, one Island was all Demars saw.
 
-![](http://media.wizards.com/2015/events/gpsea15/gpseatac15_Semi-Demars.jpg)  
+![](https://i.ormos.uk/0c/7a/0c7a4ea14326170108a09ec049297c3112c26cb36e92e7fa2f88bae5942bfd10.jpg)\
 *Brian Demars needed more than just an Island to fight a indestructible flying 20/20 token from Jarvis Yu.* 
 
 [Dark Depths](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) and [Thespian's Stage](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage) followed for Yu, and when Demars missed his land yet again—stuck on just a lonely Island—a 20/20 Marit Lage came crashing in immediately thereafter.
@@ -97,7 +97,7 @@ It was among the fastest game either deck had found all weekend.
 
 The second game was a blink-and-miss-it repeat with a quick [Dark Depths](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) and [Thespian's Stage](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage) for Yu, thanks to [Exploration](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration), while Demars had just two Islands in play. Digging with [Brainstorm](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Ponder](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), Demars played a Plains to represent the [Swords to Plowshares](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) needed to fight Marit Lage.
 
-![](http://media.wizards.com/2015/events/gpsea15/gpseatac15_Semi-Yu.jpg)  
+![](https://i.ormos.uk/ed/82/ed820c708454cbc80d3eafe184f5e798887233fc367edf9951a1b8a2f86a0860.jpg)\
 *Jarvis Yu took the bold decision to use his Marit Lage combo against Brian Demars's apparent [Swords to Plowshares](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares). It paid off.* 
 
 Yu checked the cards in Demars's hand—a helthy five—before he decided to push his combo through. Demars had no response up until Yu attacked with his 20/20 Marit Lage yet again.

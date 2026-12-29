@@ -85,7 +85,7 @@ One of our favorite cards to print for eternal formats are so-called "hate bears
 
 Some examples of this kind of card are [Gaddock Teeg](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg), [Samurai of the Pale Curtain](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+of+the+Pale+Curtain), [Ethersworn Canonist](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Canonist), and [Kor Firewalker](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Firewalker). In general, a 2/2 for two isn't nearly a large enough body to compete in eternal formats, but the extra "hate" text allows a deck that is much weaker on the surface to exploit some of the most "broken" strategies in older formats.
 
-![](http://media.wizards.com/2014/images/daily/ld20141031_4cards.jpg)
+![](https://i.ormos.uk/a9/44/a94487ba458c1f399a36cd6fc7f53728d78a490b8c03f9943fdc697a00656961.jpg)
 
 *[Gaddock Teeg](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg), [Samurai of the Pale Curtain](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+of+the+Pale+Curtain), [Ethersworn Canonist](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Canonist), [Kor Firewalker](https://web.archive.org/web/20141031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Firewalker)* 
 

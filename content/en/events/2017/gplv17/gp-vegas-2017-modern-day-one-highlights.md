@@ -100,37 +100,37 @@ There's also room for innovation, experimentation, and combo-based fun, like the
 
 Yesterday, we caught up with one of our favorite Planeswalkers, Dana Fischer, as she navigated the Limited Grand Prix. Today, she's taking an army of Black-Green Elves into the Modern tournament. Dana marked a milestone today when she took down her very first feature match in Round 1 of Modern. She handily defeated Burn two games to zero with her Elves deck, draining her opponent for 12 life with two [Shaman of the Pack](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Pack) off a single [Collected Company](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company).
 
-![](http://media.wizards.com/2017/events/gplv17/h_Dana-Fischer.jpg)
+![](https://i.ormos.uk/c3/e6/c3e64555b4f7b37e0dbaef850ed82eb74bcc2f8f93d4b92aae779360653f6d4e.jpg)
 
 The following round, Dana's place in the feature match area was taken by a player at least six times her size, as Seattle Seahawks linebacker Cassius Marsh took a seat under the cameras with his Blue Moon deck.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Cassius-Marsh.jpg)
+![](https://i.ormos.uk/0c/4e/0c4ea46879865978d97f43df4ac082d982fd7a9fae82bc692cb2930d3283604e.jpg)
 
 **Anything But Your Average Limited**
 
 Elsewhere in the hall, players enjoyed the slate of side events offered, including a number of unconventional ways to enjoy Limited.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Chaos-Sealed.jpg)
+![](https://i.ormos.uk/e9/a5/e9a52b680c88126eec297935130d5f5ca33439a77eb8df817c1b4f75445d8d43.jpg)
 
 A Chaos Sealed event offered event attendees the opportunity to build a Sealed deck out of six different boosters pulled from 24 different sets throughout Magic's history. Sealed deck is difficult enough when a set is fresh and players are familiar with all the cards, and Chaos Sealed had participants boring over card text and acquainting (or reacquainting) themselves with Magic's past spells and mechanics.
 
 The event also included "bounty" players, like Graham Stark of LoadingReadyRun who, if beaten, hand out additional prize tickets to their victorious opponents.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Graham-Stark.jpg)
+![](https://i.ormos.uk/96/c9/96c905c4f28a9a28195dcd8c599e0c6797a61244f018a15f8df521504731720d.jpg)
 
 There was also full-box Sealed, which challenged players to build their best 40-card deck from an entire box of Amonkhet boosters. The piles of cards resulting from those boosters were substantial, and the decisions of what to play and what to cut were as difficult as the resulting decks were powerful.
 
 "I'm just going to play every rare," one player said, fanning out all 36 of them.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Full-Box-Sealed-1.jpg)
+![](https://i.ormos.uk/f9/96/f996976aeae064ee190723413817a915b4abd62a556dd40ada05c9db7869405f.jpg)
 
-![](http://media.wizards.com/2017/events/gplv17/h_Full-Box-Sealed-2.jpg)
+![](https://i.ormos.uk/74/8e/748e892c66a0ef90523c16086d2c1806f059a17520d8495b4c055121dd7e29c6.jpg)
 
 Of course, there's plenty of constructed Magic excitement happening in the hall as well. Paper Vintage tournaments can be hard to find, but Grand Prix Vegas offered a scheduled Vintage event every day. Of course, Vintage aficionados like Vintage Super League creator Randy Buehler were quick to take advantage of the opportunity.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Vintage-Randy-1.jpg)
+![](https://i.ormos.uk/90/82/90824fc8f9bd1c4227c0cad8cc7497fce10a3a5a694205d00af7629811400aa8.jpg)
 
-![](http://media.wizards.com/2017/events/gplv17/h_Vintage-Randy-2.jpg)
+![](https://i.ormos.uk/bb/5b/bb5bd0f23f374263b3d15eb1e660f167007f34f6834abd697ae7135f03ac9765.jpg)
 
 ## Day 1 Deck Spotlights
 
@@ -142,7 +142,7 @@ The man who once took Lantern Control all the way to the winner's circle at Gran
 
 "The deck is similar to taking Affinity and merging it with Modern Death and Taxes, and then you make that deck mono-blue," Elsik said. "That's what it feels like. You have tax elements like your one-drops and [Lodestone Golem](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Golem). About half your deck is artifacts, and you're playing them cheaper than normal, so it feels like Affinity, and you can aggro people out."
 
-![](http://media.wizards.com/2017/events/gplv17/h_Zak-Elsik.jpg)
+![](https://i.ormos.uk/53/03/530345674f6943b473dac78d0c4696aa36fb156960ad1c31d46a8e26d41bd324.jpg)
 
 In addition to [Grand Architect](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect), which was once the deck's namesake card, the other Vedalkens like [Chief Engineer](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+Engineer) and [Etherium Sculptor](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherium+Sculptor) are the decks key cards, as they help convoke artifacts or cast them for less than their usual mana cost. The deck's best starts also include a one-drop like [Mausoleum Wanderer](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mausoleum+Wanderer) or Judge's Familiar, to tax opponent's spells and to add to the creature count for convoke spells during the next handful of turns.
 
@@ -221,7 +221,7 @@ Team EUreka member Marc Tobiasch has a completely different approach to Modern t
 
 "I like that there are so many little interactions that go into the deck," Tobiasch said. "Everything in the deck fits together very well. I think right now the metagame's in a place where everybody wants to trade cards, especially the Death's Shadow decks. They want to actively trade cards with you and draw out the game and then win with a big creature. But I have a lot of removal, so we trade, and at some point I'm going to get a [Griselbrand](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) or an Obzedat into play, and they just can't beat that."
 
-![](http://media.wizards.com/2017/events/gplv17/h_Marc-Tobiasch.jpg)
+![](https://i.ormos.uk/dd/73/dd7375df5b2a077e70c5cd82ae8d41c69314c3e2a8ba654edee9300f6baf66ea.jpg)
 
 While the deck's namesake card is obviously key to getting creatures out of the graveyard, Jace, Vryn's Prodigy also plays an important role. It puts giant creatures into the graveyard, and it flashes back Goryo's [Vengeance](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeance), while itself being a good target for the arcane instant.
 
@@ -321,7 +321,7 @@ Bartholdi has spent a lot of time in the past months tuning her list, adapting i
 
 "I think it's perfectly fine in this meta," she said. "It's got life gain, you have access to [Leyline of Sanctity](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), which is really important versus a lot of the decks like Death's Shadow, and a lot of great sideboard cards."
 
-![](http://media.wizards.com/2017/events/gplv17/h_Maria-Bartholdi.jpg)
+![](https://i.ormos.uk/5f/4f/5f4f9b286ed7cff4ca8afd6cff00051d0f6dba18f45560bef73bf86b381507f9.jpg)
 
 "I'm running four Leyland of Sanctity in the main, which is unusual, but I did it because there's so much discard running around out there. I'm also running two [Cartouche of Solidarity](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartouche+of+Solidarity), which gives you protection against sacrifice effects. I've got two [Silhana Ledgewalker](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Ledgewalker)s and only one [Kor Spiritdancer](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Spiritdancer), which is very unusual. I have the Ledgewalkers in there because if you have two hexproof creatures in your opening hand against a discard deck, they can't rip one away and ruin your whole game plan."
 
@@ -405,7 +405,7 @@ Besides: "It's just the best deck of all time, what can I say?"
 
 At the end of the Modern Grand Prix's first day, only thirteen players still held the perfect records with which they began the tournament. They lead the field as GP Vegas heads into its last six rounds of Swiss, and its final Top 8.
 
-**![](http://media.wizards.com/2017/events/gplv17/u_daniel.jpg)Name:** Daniel Wong
+**![](https://i.ormos.uk/e6/31/e6316528af3a5b2102aff7d5c62f91b9edc03c54b6ea8c94276c9968fc46d066.jpg)Name:** Daniel Wong
 
 **Hometown:** Berkeley, CA
 
@@ -421,7 +421,7 @@ Playing against Naya Burn, one of my toughest match-ups. I kept a one-land hand 
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_chloe.jpg)Name:** Chloe Beadell
+**![](https://i.ormos.uk/7d/03/7d0363d3d71a2dcf60b0ab437cbe132329b8b33951b8830eed704a2d1a4940a0.jpg)Name:** Chloe Beadell
 
 **Hometown:** Bognor regis
 
@@ -437,7 +437,7 @@ Round 8 versus Grixis Shadow, we had a very tight game 3 and unfortunately for h
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_kevin.jpg)Name:** Kevin Kingsley
+**![](https://i.ormos.uk/9a/9d/9a9d1b15d3a91f6430ac16c7ab82734d6599b65ff03a9ec17b629ad54a60a94d.jpg)Name:** Kevin Kingsley
 
 **Hometown:** Denver
 
@@ -453,7 +453,7 @@ Round 3 versus Eldrazi Tron, I needed to take an aggressive line and hope my opp
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_sam.jpg)Name:** Sam Rolph
+**![](https://i.ormos.uk/5d/18/5d18a7145a2a5cd85a17c6d0f00854583e29007df5752124d8a46e6c1f74f9b6.jpg)Name:** Sam Rolph
 
 **Hometown:** Cardiff
 
@@ -469,7 +469,7 @@ Abzan Company, Aaron Boynan had the cards.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_theau.jpg)Name:** Theau Mery
+**![](https://i.ormos.uk/ff/69/ff6987c9d6a7bcd1bdc0cba883beef12304952849399fd56551135ed495ee465.jpg)Name:** Theau Mery
 
 **Hometown:** Paris
 
@@ -485,7 +485,7 @@ The last round by far. All the games were really close and really interactive.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_craig.jpg)Name:** Craig Wescoe
+**![](https://i.ormos.uk/62/44/6244264b2a30ae82a7152dcd2636f7abc67275fa1377984deb1b4ce8012fa416.jpg)Name:** Craig Wescoe
 
 **Hometown:** The Mirran side of Mirrodin
 
@@ -501,7 +501,7 @@ Resolved [Collected Company](https://web.archive.org/web/20170617000000/http://g
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_robert.jpg)Name:** Robert Smith
+**![](https://i.ormos.uk/50/85/508529c2ff77091b79bb7ea1140dcb157ca50d8b59181cf2d06f01010fa18ce0.jpg)Name:** Robert Smith
 
 **Hometown:** Calgary
 
@@ -517,7 +517,7 @@ You have to topdeck with Burn a lot, and today I did.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_mani.jpg)Name:** Mani Davoudi
+**![](https://i.ormos.uk/66/3e/663e6f0a0b5f5162af6f5e337081affc2adbe7de6b71c29616bd6479513cb4da.jpg)Name:** Mani Davoudi
 
 **Hometown:** Vancouver, BC
 
@@ -533,7 +533,7 @@ I played against 8-Rack Round 7. Our game 3 came down to him destroying most of 
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_mason.jpg)Name:** Mason Linne
+**![](https://i.ormos.uk/3a/bb/3abbb524a2fab25d949cda55871beed69988a267ed22c1a06a11abd201f83a0c.jpg)Name:** Mason Linne
 
 **Hometown:** Madison, WI
 
@@ -549,7 +549,7 @@ I won a game against Elves where they played turn 2 [Stony Silence](https://web.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_hannu.jpg)Name:** Hannu Vallin
+**![](https://i.ormos.uk/2b/f4/2bf4ab9b2272dd9f14f7f065d385bbd91b510741d64d6d63c2a5df0594f10e97.jpg)Name:** Hannu Vallin
 
 **Hometown:** Vantaa, Finland
 
@@ -565,7 +565,7 @@ I played Burn, all games are close and non-exciting.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_jody.jpg)Name:** Jody Keith
+**![](https://i.ormos.uk/9d/0e/9d0ee2e937044d22e4aa054a63a661444d581e6d558069a1bc21157de8aefac1.jpg)Name:** Jody Keith
 
 **Hometown:** New Orleans
 
@@ -581,7 +581,7 @@ All my cards do the same thing, so most of the matches played out the same. I ju
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gplv17/u_Brian.jpg)Name:** Brian Braun-Duin
+**![](https://i.ormos.uk/b6/c5/b6c56420a6126bc2b9e0e06e478b0d19fe3810fd6ebb9ad5b56a2914c8575c6f.jpg)Name:** Brian Braun-Duin
 
 **Hometown:** Roanoke, VA
 

@@ -80,7 +80,7 @@ A year later, the team put four players into the Top 8 of the World Championship
 
 Now there are teams that descend on the Pro Tour city from all over the world. Team Thommo won back-to-back Pro Tours this past season with Martin Dang and Joel Larsson; the yet-to-be-renamed Team TCGPlayer had Ari Lax win a Pro Tour and Seth Manfield win the World Championship; and Team Ultra Pro has put up some of the gaudiest numbers of the Pro Tour all season long.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151002_lsv.jpg)
+![](https://i.ormos.uk/4d/24/4d24984a8f4978dc3c806b69b2d7ea8dbd1b4fc5c27abd3ae494a1269842f627.jpg)
 
 *Luis Scott-Vargas*
 
@@ -100,7 +100,7 @@ That pared-down roster leaves a lot of Hall of Fame talent normally associated w
 
 Hayne's team had collaborated with ChannelFireball for the last several Pro Tours during the previous season, but are moving in a different direction for this tournament.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151002_hayne.jpg)
+![](https://i.ormos.uk/c3/a3/c3a3ec33fe1177398446e93d1f13f830d88fe91378ee54f4aca86ece5295aee0.jpg)
 
 *Alexander Hayne*
 
@@ -120,7 +120,7 @@ Another ChannelFireball alum who is working with a different team these days is 
 
 Pro Tour *Khans of Tarkir* Champion Ari Lax, Chris Fennell, World Champion Seth Manfield, Steve Rubin, Brad Nelson, Brian Braun-Duin, Michael Majors, Austin Bursavich, Ross Merriam, Brian Kibler, Gerry Thompson, Matt McCullough, and Gabe Carleton-Barnes have all been team members at various points throughout the last season. They will be joined by first-time members Josh Cho, Corey Baumeister, Corey Burkhart, and Andrea Mengucci.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151002_lax.jpg)
+![](https://i.ormos.uk/33/22/33227fc2b84fe8e43c442c9681b27058aa3f797d5f34dd0157d8cfa9617ca1e6.jpg)
 
 *Ari Lax*
 
@@ -146,7 +146,7 @@ Pro Tour *Gatecrash* Champion Tom Martell has played with both The Pantheon and 
 
 "Tom's addition is the change that for me means Addepar will no longer be a company divided," said the recently married Matt Sperling of the team roster heading into the next Pro Tour. "Tom and I can once again prepare together like we have in years past. For the most part though, we have familiar faces trying to take a similar approach. We got into a rhythm last season and made roster decisions with a watchful eye on maintaining rather than disrupting that rhythm."
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151002_martell.jpg)
+![](https://i.ormos.uk/c5/06/c5060c3623ebfc874487581da8132517d82116d5521c0755154cdfd3c674c679.jpg)
 
 *Tom Martell*
 
@@ -166,7 +166,7 @@ While Team Ultra Pro consistently placed members deep into Day Two at events it 
 
 "We tried to keep the core players from Vancouver and build around the core of Gold and Platinum players, while adding quality and experience to reach our desired number of around twelve players," said Matej Zatlkaj of the team that is returning himself, Larsson, Lantto, Dang, Immanuel Gerschenson, Müller, Christian Seibold, and Simon Nielsen from the last Pro Tour. "Rounding out the team are Olle Rade, Fabrizio Anteri, Daniel Fior, and Pierre Dagen. We also have Wenzel Krautmann helping out, even though he is not qualified for the Pro Tour. We were very happy with the team chemistry, and were very careful in choosing new members that we felt would not only bring experience but also were able to commit to serious testing."
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151002_zatlkaj.jpg)
+![](https://i.ormos.uk/c6/9e/c69e9ad8c71c4badc0e41af70b3d132de28dc31cd864fe5be425e7d89f74b5ae.jpg)
 
 *Matej Zatlkaj*
 
@@ -182,7 +182,7 @@ Joining Karsten on the team are fellow Hall of Famer Raphael Levy, Martin Juza, 
 
 Geographic disparity is a huge challenge for TeamMTGMintCard, which is led by four-time Pro Tour Top 8 competitor Lee Shi-Tian. They have members from Korea (Nam Sungwook, Park JunYoung, and Oh JooHyun), Singapore (Kelvin Chew, Jeffery Chan, Steven Tan, Mark Tan, Tay JunHao, and Ray Wee), Taiwan (Huang Hao Shan and Huang Zangitan), Japan (Tomoharu Saito), and of course Hong Kong, with Shi-Tian representing his home country.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151002_lee-shi-tian.jpg)
+![](https://i.ormos.uk/89/e4/89e4d7afea217d54ba30c3ea0f041315f9bc83224c43d3848d6dda78e2a61d65.jpg)
 
 *Lee Shi-Tian*
 

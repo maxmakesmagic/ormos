@@ -54,7 +54,7 @@ Would blue-black take down their first pod, or would [Nylea's Presence](https://
 
 [Disciple of Phenax](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Phenax) revealed what was going on when Jensen revealed three of his five cards: [Pharika's Cure](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure), [Griptide](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide), and [Thoughtseize](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). "Nothing much," Jensen said.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r12_jensen.jpg)
+![](https://i.ormos.uk/bd/ba/bdba0a851dcb9a2c2c7a978a7e76cb409f9eb58675e3ea59194f7026cbf2f6ff.jpg)
 
 *William Jensen*
 

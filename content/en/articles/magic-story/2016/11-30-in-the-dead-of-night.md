@@ -80,7 +80,7 @@ Previous Story: [A Grateful Consulate](/en/articles/magic-story/2016/10-19-a-gra
 
 **I**
 
-![Art by Jonas De Ro](http://media.wizards.com/2016/images/daily/c4rd4r7_r3nrySITZG.jpg)
+![Art by Jonas De Ro](https://i.ormos.uk/c8/0a/c80a4fb1c914e0794b21a3b39afd8bef436f87038dc0e1dfdb9c310bd1e483e4.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -130,7 +130,7 @@ As I've grown older, I've slowly become more and more aware of the exactness of 
 
 The scent of tamarind grows stronger. I can see the walls of the Museum of Invention up ahead. It's been coated with dozens of Consulate banners in the last few weeks, but square on the front of the building is a bare patch where the banners had been ripped down. In its place is...something. I move closer, and through the dark I make out fresh paint glimmering in the starlight.
 
-![Spontaneous Artist](http://media.wizards.com/2016/images/daily/cardart_KLD_Spontaneous-Artist.jpg)
+![Spontaneous Artist](https://i.ormos.uk/c1/ad/c1ad80d3407fc981daaa3581b0d8f3aa003b67973cec69bb9a4f35510ac39d23.jpg)
 
 [Spontaneous Artist](https://web.archive.org/web/20161130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spontaneous+Artist) | Art by [Viktor Titov](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Viktor+Titov%22%5d)
 
@@ -176,7 +176,7 @@ Suddenly our space is flooded with empathic stench.
 
 How did I not sense them?! A massive Consulate enforcer ("The Honorable" my ass!) rounds the corner of the Museum alongside an armament automaton. Their eyes are locked squarely on Nived. "You are under arrest for defacement and vandalism!"
 
-![Art by Joseph Meehan](http://media.wizards.com/2016/images/daily/c4rd4r7_PX4LQQjYzg.jpg)
+![Art by Joseph Meehan](https://i.ormos.uk/c1/e5/c1e521ec8570e26af8efc06c72e8cd417f20fa880de5c4c13355d49ab5caf46b.jpg)
 
 Art by [Joseph Meehan](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 
@@ -222,7 +222,7 @@ Pulling from the last bit of strength I have, I rise up. My leg shivers on my on
 
 "He's my caterer."
 
-![Art by Jason A. Engle](http://media.wizards.com/2016/images/daily/c4rd4r7_cVNXxxMEvQ.jpg)
+![Art by Jason A. Engle](https://i.ormos.uk/19/5b/195b9ebc291ad0c631aad55a6b466cade69456f7a84f01717c549e97fca1ac65.jpg)
 
 Art by [Jason A. Engle](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+A.+Engle%22%5d)
 
@@ -274,7 +274,7 @@ Gonti.
 
 * * *
 
-![Gonti, Lord of Luxury](http://media.wizards.com/2016/images/daily/cardart_KLD_Gonti-Lord-of-Luxury.jpg)
+![Gonti, Lord of Luxury](https://i.ormos.uk/c8/27/c82762075525b337a34e5009640c38fd2f6032eab7264ffee5c1cc9acc787f73.jpg)
 
 [Gonti, Lord of Luxury](https://web.archive.org/web/20161130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gonti%2C+Lord+of+Luxury) | Art by [Daarken](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -292,7 +292,7 @@ At the end of this lavish maze is a foggy glass door. The security stands to the
 
 Gonti sits submerged, their face covered with a gilded mask. At the center of their chest is a curious metal lump.
 
-![Art by Vincent Proce](http://media.wizards.com/2016/images/daily/c4rd4r7_MuiJbR1hNp.jpg)
+![Art by Vincent Proce](https://i.ormos.uk/5e/c8/5ec85c86322b0ceaf5b9006b3bc8af8839940b1bd52e0bd7b80d831f17eafeef.jpg)
 
 Art by [Vincent Proce](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 
@@ -370,7 +370,7 @@ Our conversation lasted all of two minutes.
 
 * * *
 
-![Art by Kirsten Zirngibl](http://media.wizards.com/2016/images/daily/c4rd4r7_udTpUxMExC.jpg)
+![Art by Kirsten Zirngibl](https://i.ormos.uk/1c/83/1c83c94f62a96122189d03747f18580b85e6195e862e5aed4d50c81d6b8aa93e.jpg)
 
 Art by [Kirsten Zirngibl](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kirsten+Zirngibl%22%5d)
 
@@ -512,7 +512,7 @@ And I jump down.
 
 And I land on the hood of the vehicle.
 
-![Art by Lius Lasahido](http://media.wizards.com/2016/images/daily/c4rd4r7_azZ13YaVfK.jpg)
+![Art by Lius Lasahido](https://i.ormos.uk/03/06/030642e8f6ef27c6d7d7d00f677c50ea06ef3205e27eec44615345c32d8793cd.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 

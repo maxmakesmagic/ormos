@@ -88,7 +88,7 @@ Chandra put her hand behind her head. "I am not a great chanter," she said.
 
 "Then this will be the perfect challenge for you," said Serenok, and his slight smile wrinkled the skin around his eyes. As the abbot, the head teacher of Keral Keep, Serenok counseled the acolytes in the ways of fire magic. Like Mother Luti, the matriarch of the monastery, Serenok had pushed Chandra's talents in fire magic, prodding her to go further in her studies and her understanding of herself.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Mountain_160368.jpg)
+![](https://i.ormos.uk/8f/9b/8f9ba14459289f1bb2120f91d59f86d56f084b38b1920979aff1e27009a8258e.jpg)
 
 [Mountain](https://web.archive.org/web/20150805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398412) | Art by [Sam Burley](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -116,7 +116,7 @@ Chandra stopped and looked around. The other monks had stopped dancing and were 
 
 "You have to learn to *channel* that passion into the lessons," said Serenok. "Only together will the spell work and generate the strongest fire. You must dedicate yourself to it."
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Abbot-of-Keral-Keep.jpg)
+![](https://i.ormos.uk/2b/87/2b87dc89b9df6ff38ffd2eb39a2e7c189e6dcaffa9abf40d39199f62b009b644.jpg)
 
 [Abbot of Keral Keep](https://web.archive.org/web/20150805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) | Art by [Deruchenko Alexander](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Deruchenko+Alexander%22%5d)
 
@@ -146,7 +146,7 @@ A mound of molten rock rose from the lava plain, cutting them off from the direc
 
 Something gigantic burst forth from the lava bed. A toothy, scaly head ringed with stony tentacles rose high, followed by a long pillar of a neck with crawling spikes along its edges. The thing was the size of a wurm, but was clearly adapted to swimming through volcanic rock.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Embermaw-Hellion.jpg)
+![](https://i.ormos.uk/bf/63/bf632163adbf49007b37f354e0a3659a40925cb213d88b7c6253cb24a76a9417.jpg)
 
 [Embermaw Hellion](https://web.archive.org/web/20150805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermaw+Hellion) | Art by [James Paick](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Paick%22%5d)
 
@@ -206,7 +206,7 @@ Serenok looked to the acolytes, and nodded.
 
 The fire monks shouted, thrust their hands out, and unleashed a dozen separate fire spells at Chandra.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Ravaging-Blaze.jpg)
+![](https://i.ormos.uk/8e/62/8e62b1437d09fbf5f88ec3be8423ab950d68f55434547afecfbd5881aaa0b8ce.jpg)
 
 [Ravaging Blaze](https://web.archive.org/web/20150805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravaging+Blaze) | Art by [Aleksi Briclot](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Aleksi+Briclot%22%5d)
 
@@ -246,7 +246,7 @@ Chandra sat up finally. "Listen," she said, sighing the sleep out of her brain. 
 
 The abbot's memorial was short, held on the rocky clearing just outside the steps of Keral Keep. They were the same broad, stone steps Chandra had ascended when she first became a Planeswalker. Many of the fire monks gathered there were among those who welcomed her here as a perplexed young pyromancer.
 
-![](http://media.wizards.com/2015/images/daily/cardart_PC2_Mount-Keralia.jpg)
+![](https://i.ormos.uk/68/84/6884c15e5b8390b50219afb39fbd41f33b60eb7c6400357e3ee8fb2865fc67e6.jpg)
 
 [Mount Keralia](https://web.archive.org/web/20150805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mount+Keralia) | Art by [Franz Vohwinkel](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&special=true&artist=%5b%22Franz+Vohwinkel%22%5d)
 
@@ -298,7 +298,7 @@ That was kind to say, but they weren't actually listening to her. She could feel
 
 Some of the monks looked at each other.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Acolyte-of-the-Inferno.jpg)
+![](https://i.ormos.uk/16/fc/16fce86ddeaa6c886894332cbc1fa45f7a5fb1b65fdff837377e8af0761801ef.jpg)
 
 [Acolyte of the Inferno](https://web.archive.org/web/20150805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acolyte+of+the+Inferno) | Art by [Joseph Meehan](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Joseph+Meehan%22%5d)
 
@@ -330,7 +330,7 @@ As she stood before the table, trying to find words, two men—dressed in distin
 
 One of them was broad-chested and chin-bearded, in sturdy armor, and the other was slighter, smooth-cheeked, in a rune-covered blue hooded cloak.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Jace-Telepath-Unbound.jpg)
+![](https://i.ormos.uk/37/dd/37dda688936e5f4b373017c90c41031eb9bef9763991a8ab8ae0993dc6986d0a.jpg)
 
 [Jace, Telepath Unbound](https://web.archive.org/web/20150805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) | Art by [Jaime Jones](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jaime+Jones%22%5d)
 
@@ -362,7 +362,7 @@ Gideon tipped his head at Jace. "Met recently, on Ravnica."
 
 Gideon opened his mouth and closed it. In that silent moment, Chandra seemed to hear whispers of a world of tortures he had endured.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GTC_Gideon-Champion-of-Justice.jpg)
+![](https://i.ormos.uk/d2/32/d232736158ca8d1638b83736c4e6451e13db48086c46f7fc9435dc93d37a2bc7.jpg)
 
 [Gideon, Champion of Justice](https://web.archive.org/web/20150805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Champion+of+Justice) | Art by [David Rapoza](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David+Rapoza%22%5d)
 
@@ -384,7 +384,7 @@ Gideon clenched his hands together. "Chandra," he said, and his hands touched hi
 
 Gideon looked at Jace, and back to her. He tried to step toward her, to reach out and touch her arm. But Chandra glared at him and a ring of fire grew up around her, encircling her with a personal wall of flame.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Chandra-Roaring-Flame.jpg)
+![](https://i.ormos.uk/61/c6/61c6549601a9b5d744bd99f844d11aae19315d87e5381c3506f76870644afcd9.jpg)
 
 [Chandra, Roaring Flame](https://web.archive.org/web/20150805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Roaring+Flame) | Art by [Eric Deschamps](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eric+Deschamps%22%5d)
 

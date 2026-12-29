@@ -80,7 +80,7 @@ I remember sleep, of course. And I remember how it felt at first, my little cons
 
 In my youth, I thought myself invincible. I thought I had *proven* myself invincible. Conquering your first world is the hardest, after all. My power grew as I moved from world to world, taking anything that would make the next taking easier. When I heard of the Veil, it seemed too great a prize to refuse. I was a fool. Such a weapon can only destroy the one who wields it.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur20140806_chainveil.jpg)
+![](https://i.ormos.uk/81/2a/812a022d510ae5503d3143830933765855ab132d6f8da0c188bbe94ebe31cdc2.jpg)
 
 * * *
 
@@ -92,7 +92,7 @@ To know the freedom of the Multiverse, and to have it stripped away—it is a to
 
 When the fullest depth of that fact sunk in, that was the first time I wished for sleep. I wished to tire, to rest, to let the torment end, if just for a few fitful hours. That can never happen.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_akoum.jpg)
+![](https://i.ormos.uk/48/22/4822a6ebc506400e755978a1a5b972475fbb9c32c96905764563acceaccd8fc5.jpg)
 
 Akoum | Art by [Rob Alexander](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Rob%20Alexander%22])
 
@@ -120,7 +120,7 @@ In that moment, everything ceased.
 
 My curse was stopped. The call of that faraway place just vanished. But all my power vanished with it. When I could finally rise from the ground, the bones in my shoulders crumbled. My wings were useless—they fell off a few days later. The thing she put inside me made me small. Weak. That is not something I can ever forgive. And for that, one day, I will have my revenge.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_obnixilisthefallen.jpg)
+![](https://i.ormos.uk/d3/2e/d32ed6bab089565b52f6ddde2f85b08a6314d3fa5b1894683ff12d74d9d58ae2.jpg)
 
 Ob Nixilis, the Fallen | Art by [Jason Felix](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jason%20Felix%22])
 
@@ -152,7 +152,7 @@ The Eldrazi and their spawn rampage on. One can't help but admire the efficiency
 
 But I know what else they can be used for as well.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_obnixilisunshackled.jpg)
+![](https://i.ormos.uk/d4/3c/d43c177e04c963c0234c935c5389d1a38f3ed4361ce5e205c47d212a64411afe.jpg)
 
 Ob Nixilis, Unshackled | Art by [Karl Kopinski](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Karl%20Kopinski%22])
 

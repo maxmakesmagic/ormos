@@ -56,7 +56,7 @@ If you look at the top Europeans in this season's Pro Point Standings, then you 
 
 Clicking on any of those player's names will take you to a short interview from earlier this year. But just behind these heavyweights in this season's European Pro Standings is a player who, to most fans, may be relatively unknown.
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_sochurek.jpg)  
+![](https://i.ormos.uk/2e/4d/2e4d846e55dc1816a5f62c03b79ea58b8dbcc89e2c6bf3390546de6b33ff8dc3.jpg)\
 *Petr Sochůrek* 
 
 Who is Petr Sochůrek? Hailing from Prague, the 21-year old had decent runs at Grand Prix events this season and a 32nd-place finish at Pro Tour *Battle for Zendikar*, and as a result he has already racked up 18 Pro Points. He is also qualified for the next two Pro Tours, and Ondřej Stráský called him "one of the Top 3 players in Europe right now." More than enough reason to sit down with Sochůrek to learn more about his background, his rivalry with Stráský, and his ideas on improving as a player.

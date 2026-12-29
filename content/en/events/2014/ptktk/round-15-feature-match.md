@@ -67,7 +67,7 @@ When I got to the table, Orange was waiting as Floch finished a video interview 
 
 Floch was playing a Blue-Black control deck designed to prey on slower decks like Orange's Esper Planeswalker list. Short of a flurry of early [Thoughtseize](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s and Planeswalkers from Orange, Floch would be heavily favored in this match. 
 
-![](http://media.wizards.com/2014/events/ptktk/r15_floch_orange.jpg)
+![](https://i.ormos.uk/49/50/495037caec12d44a413b400075a383eb9880524ba80dcd579dad82e67ae7c55c.jpg)
 
 *Ivan Floch settles into his match against Greg Orange, both feeling fairly sure that Orange had an uphill battle.* 
 
@@ -79,7 +79,7 @@ To make matters worse, Floch started the game with some disruption of his own, i
 
 Both players continued to play lands, but Floch chained back to back [Dig Through Time](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time)s, and eventually drew into and played a [Prognostic Sphinx](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx). By now, Orange's hand was full of removal spells that would do little more than annoy the Sphinx for a turn and delaying the inevitable. Floch happily saved his [Dissolve](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve)s and [Disdainful Stroke](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke)s for anything Orange might play that would stick, and they were soon off to Game 2. 
 
-![](http://media.wizards.com/2014/events/ptktk/r15_orange.jpg)
+![](https://i.ormos.uk/18/73/1873255e4090416535b134b81cb93cd31c3c830b4b6f8b46dd1ca8d51da62fb4.jpg)
 
 *Orange does not like his chances in this match-up.* 
 
@@ -91,7 +91,7 @@ Floch had to mulligan in Game 2, but the general pace of play in this match mean
 
 A [Thoughtseize](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from Orange revealed a hand almost overflowing with counterspells on Floch's side of the table, and to make matters worse, Orange missed his fifth land drop, and was unable to stop Floch resolving a [Prognostic Sphinx](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx). 
 
-![](http://media.wizards.com/2014/events/ptktk/r15_floch.jpg)
+![](https://i.ormos.uk/38/f1/38f179e0ab1a85950a21f68aa237636d89c268e7992b467d1c6437e69d834d98.jpg)
 
 *Floch says no.* 
 

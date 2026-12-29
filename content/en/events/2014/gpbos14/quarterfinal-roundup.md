@@ -74,7 +74,7 @@ Things continued to roll Bertoncini's way as he was able to assemble [Cranial Pl
 
 **Pierre Dagen vs Robin Dolar**
 
-![](http://media.wizards.com/2014/events/gpbos14/Dagen-Dolar.JPG)
+![](https://i.ormos.uk/8a/23/8a23a9e1aad05ef5719ff160548b8bf98e2dada59e9df52adbff5ba29a9ce398.jpg)
 
 *Pierre Dagen and Robin Dolar*
 
@@ -100,7 +100,7 @@ Soon it was down to the top of their decks, and Dagen's had decided to make up f
 
 **Andrew Boswell vs Marc Tobiasch**
 
-![](http://media.wizards.com/2014/events/gpbos14/Tobiasch-Boswell.JPG)
+![](https://i.ormos.uk/1c/dd/1cdd2f215385dd516e64f75ae903f75be3d34e22cf3d35a0c86e4816b474c7d8.jpg)
 
 *Andrew Boswell and Marc Tobiasch*
 

@@ -64,7 +64,7 @@ Petre was armed with the preeminent deck of the format in Green-White Tokens. Ac
 
 **The Games**
 
-**![](http://media.wizards.com/2016/events/gppit16/f_GP_PITT16_PetreFinals.jpg)**
+**![](https://i.ormos.uk/54/98/549896f582ca55b6db0126d1b557155a0ef0b6fa2dda3f13535f7ee5095738c0.jpg)**
 
 Mindful of the main deck [Tragic Arrogance](https://web.archive.org/web/20160627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance) in Petre's deck, Maynard played carefully with his hand full of creatures and [Collected Company](https://web.archive.org/web/20160627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company). He showed practiced discipline in holding the Company in his hand while building his board with smaller creatures.
 
@@ -80,7 +80,7 @@ Hitting his fifth land drop, it was Petre who finally swung. Maynard fell to 17 
 
 That gave Petre the reins, and he didn't let up. His own [Dromoka's Command](https://web.archive.org/web/20160627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) removed Maynard's desperation [Eldrazi Displacer](https://web.archive.org/web/20160627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer), and a second and then *third* copy allowed him to close out the game.
 
-![](http://media.wizards.com/2016/events/gppit16/f_GP_PITT16_MaynardFinal.jpg)
+![](https://i.ormos.uk/aa/5a/aa5a9242d993de62ee08f4a83a3e3c1b0a8a243c3a2b0ee60b654dc354bae2ac.jpg)
 
 Fifteen rounds and a Top 8, and the Grand Prix Pittsburgh title all came down to one final game between the two. Back on the play, Maynard went down to six cards and then faced a difficult decision: he had a pair of [Thalia's Lieutenant](https://web.archive.org/web/20160627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) and a Plains, but no second land. After a lengthy debate he decided to keep.
 

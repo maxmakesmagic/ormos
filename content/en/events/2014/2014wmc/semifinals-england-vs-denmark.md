@@ -60,7 +60,7 @@ That's exactly what England did. Things looked dire after an 0-2 start on Friday
 
 Where Denmark awaited. The Danes, led by captain Martin Müller (a Top 25 finisher at Pro Tour *Born of the Gods*) and twelve-time Pro Tour competitor Thomas Enevoldsen, quickly tore through Serbia in the quarterfinals and were looking to play spoiler to England's improbable run.
 
-![](http://media.wizards.com/2014/events/2014WMC/sf_denmark_england.jpg)
+![](https://i.ormos.uk/00/5b/005b9dd3ee29ec7b1d6a24409e6f4c1fcc38d5959e9e375ae83d7e0a9325ed32.jpg)
 
 *Denmark and England, who crossed paths in the final round of Day One, met again for the last time in the semifinals.* 
 
@@ -78,7 +78,7 @@ But when Nielsen untapped he was ready to turn the tables yet again. A [Murderou
 
 Two exciting games were somewhat undone in the clincher when Giorgio was unable to find a third land in time to impact the board, and he quickly fell to the air force assembled by a pair of [Wingmate Roc](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), sending Denmark ahead 1-0 over England in matches.
 
-![](http://media.wizards.com/2014/events/2014WMC/sf_denmark.jpg)
+![](https://i.ormos.uk/d7/ed/d7ed5cb9eac5990ebb9cb3c592e3aac7324f555c1872272a553a5a00de0eef35.jpg)
 
 *Team Denmark's Nielsen gave his team some breathing room with a match win after three tight games.* 
 
@@ -90,7 +90,7 @@ It was a brutal sequence of threat-answer, and it left the Control player exactl
 
 That sent all eyes to Enevoldsen and Inglis, who were locked in a Game 3 of their own that would decide which team advanced to the finals.
 
-![](http://media.wizards.com/2014/events/2014WMC/sf_england.jpg)
+![](https://i.ormos.uk/d2/6e/d26e7904632511bfc8b981e16fec46a4e8279ea69cee67a9cd70e5fafe25ec46.jpg)
 
 *It was all down to the final game between England's Inglis and Denmark's Enevoldsen.* 
 
@@ -104,7 +104,7 @@ Polukranos, the World Eater finally took down the Ashiok, though it left behind 
 
 Like that, the bees began poking away at Inglis' life total, and when one final desperation [Whip of Erebos](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) was also countered, the English extended their hands in defeat and congratulated Team Denmark for advancing to the finals of the World *Magic* Cup.
 
-![](http://media.wizards.com/2014/events/2014WMC/sf_handshake.jpg)
+![](https://i.ormos.uk/cb/fb/cbfbc1db17dcc509714c75100c036761241d56e940a8bb0e82c8d8d5ae46090f.jpg)
 
 *England's run was done, as Denmark advanced to the finals.* 
 

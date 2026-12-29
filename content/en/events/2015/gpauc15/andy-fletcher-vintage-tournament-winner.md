@@ -61,7 +61,7 @@ render_recovery:
 ---
 Meanwhile, in the public events, William Henderson won the annual Andy Fletcher Vintage Tournament at GP Auckland today with Dredge.
 
-![](http://media.wizards.com/2015/events/gpauc15/William_Henderson.jpg)  
+![](https://i.ormos.uk/43/c0/43c0079168f2f796ab464fb8befb6f7e725717be75b9a45b4bb8dd647de45257.jpg)\
 *William Henderson* 
 
 <section class="archive-deck" data-deck id="gp_auckland_-_dredge_-_william_henderson">

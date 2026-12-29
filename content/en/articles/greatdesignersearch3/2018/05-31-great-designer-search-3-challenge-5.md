@@ -127,7 +127,7 @@ When the dust settled, these were the selections:
 
 Our guest job this week is a designer with an encyclopedic knowledge of past sets as well as *Great Designer Search* experience—Ken Nagle! I'll let Ken introduce himself.
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800530_Nagle.png)
+![](https://i.ormos.uk/e6/3e/e63e7a649a77f5f161d041ad926b85a9fdfa45b58f5d443ff880a5e6cb24f2a1.png)
 
 Salutations, I'm Ken Nagle and I've been a game designer at Wizards of the Coast since January 15, 2007, after participating in the first *Great Design Search*. It's now eleven years later and I've lead the design *Magic* sets like *Fate Reforged*, *Return to Ravnica*, *New Phyrexia*, *Eldritch Moon*, and *Ixalan* (foreshadowing this challenge's boosters) as well as the first *Commander* product and the next one, *Commander (2018 Edition)*. I'm leading the design of the newly announced *Transformers Trading Card Game*. More appropriately for this challenge, I've been on many teams making *Magic* cards to fit right into an already established design, mechanic, theme, role, or even returning set. That's why I'm guest judging this challenge—it's an important skill in *Magic* R&D to be able contribute to another's vision.
 

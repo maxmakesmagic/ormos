@@ -56,7 +56,7 @@ Here are your top 4 teams for Grand Prix Kyoto 2018!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpkyo18/TOP4_yotsumoto_endo_takeishi.jpg)
+![](https://i.ormos.uk/10/5e/105eef45b5141cb5363c69d4ae05aec896511465471f9d27ab0c29eb3ab07062.jpg)
 
 **Team 1**
 
@@ -130,7 +130,7 @@ Legacy. 4-Color Leovold. It’s an okay matchup against Delver, and I get to pla
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpkyo18/top4_yamamoto_matsubara_takamura.jpg)
+![](https://i.ormos.uk/09/45/094588ca24f59b6c23123698a6160534bd9c621d585e20c93dbbed36d811bef9.jpg)
 
 **Team 2**
 
@@ -206,7 +206,7 @@ I got the experience in playing high-level Magic.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpkyo18/top4_ichihara_uemoto_shibara.jpg)
+![](https://i.ormos.uk/95/1e/951e5e0383143eaee0b33b7be6c43d6518c840f52128fdea37b23d9d04d3efc2.jpg)
 
 **Team 3**
 
@@ -290,7 +290,7 @@ Thank you to my incredible teammates!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpkyo18/top4_kato_tanaka_suzuike.jpg)
+![](https://i.ormos.uk/7e/4c/7e4c3df569a531f5217a70c97010c6b1fb5d87adda1b88d58f337de9c70c46a3.jpg)
 
 **Team 4**
 

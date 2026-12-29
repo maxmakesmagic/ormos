@@ -67,7 +67,7 @@ This week we're headed into the [World *Magic* Cup](https://web.archive.org/web/
 
 # Alison Luhrs
 
-![](http://media.wizards.com/2015/images/daily/ARC20151207_alison.jpg)
+![](https://i.ormos.uk/7e/41/7e41360f7cdde9545e3fb5fdbbe814771f80de2b4e2cb20e569e11c924f7009e.jpg)
 
 *Alison Luhrs, Apex Predator*
 
@@ -114,7 +114,7 @@ Teach your mothers, sisters, friends, kids, and grandparents how to play! *Magic
 
 # Chris Peeler
 
-![](http://media.wizards.com/2015/images/daily/ARC20151207_chris.jpg)
+![](https://i.ormos.uk/4b/b4/4bb4e01cfd831a92d9c5f2d823ee939aae16547bad87124271d0968af39bec6c.jpg)
 
 *From left: [Prodigal Sorcerer](https://web.archive.org/web/20151207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) and Chris Peeler*
 
@@ -158,7 +158,7 @@ When I first started playing, I had a hard time getting to know some of the more
 
 # Nate Price
 
-![](http://media.wizards.com/2015/images/daily/ARC20151207_nate.jpg)
+![](https://i.ormos.uk/18/7b/187b9e3e2ec43c862c0b5d6b9e63a789d8987609f28e0be9de0a3bf8a57ea515.jpg)
 
 *Let Nate Price be your guide!*
 

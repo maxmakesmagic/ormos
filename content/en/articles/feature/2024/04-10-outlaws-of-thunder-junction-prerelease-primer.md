@@ -118,13 +118,13 @@ How exactly does this work? Let me walk you through it.
 
 When you sit down on Prerelease day, you're going to get handed an *Outlaws of Thunder Junction* Prerelease Pack.
 
-![Outlaws of Thunder Junction Prerelease Pack](https://media.wizards.com/2024/images/daily/en_ea8vrtr4nl71.png)
+![Outlaws of Thunder Junction Prerelease Pack](https://i.ormos.uk/79/31/793160d4edd93ba3c0696f61fe6c06b46d017d686a269ab85e68cabc09839702.png)
 
 *Outlaws of Thunder Junction* Prerelease Pack
 
 While there are many things in here, like a spindown life counter for tracking your life total and a fun little insert with some information and tips, the most important are these six Play Boosters:
 
-![Outlaws of Thunder Junction Play Boosters](https://media.wizards.com/2024/images/daily/en_9l82nBDy2bfY_v2.png)
+![Outlaws of Thunder Junction Play Boosters](https://i.ormos.uk/85/48/8548ee7a20899d4b4cf45e570155aff5ec49ba137804776a4bb02b0826575f15.png)
 
 Open them all and check out your new stack of cards. There will also be a foil-stamped rare or mythic rare inside that you can play—make sure to pull that one out.
 
@@ -152,63 +152,63 @@ You'll want to whittle your choices down to two colors. You can sometimes "splas
 
 Additionally, another huge element to look out for are good synergies and multicolor cards. Every two-color pairing in *Outlaws of Thunder Junction* has a theme, and knowing what those are can clue you in to which colors to play. These are detailed in an insert on the top of every Play Booster box, but here it is for easy reference as well:
 
-![Outlaws of Thunder Junction Draft Archetypes Insert](https://media.wizards.com/2024/images/daily/en_kPmskwuBYW24.png)
+![Outlaws of Thunder Junction Draft Archetypes Insert](https://i.ormos.uk/85/8e/858ebabb204b4c0d78843d3c9679b8f5ab4e2f0286f960563858d848a0239559.png)
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 **Take a Break**: Keep your guard up. Use the plot mechanic and cards with flash to pass your turn with mana available, ready for anything.
 
  
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 **Crimes**: Keep targeting your opponents and their stuff turn after turn. You're looking to play a long game, but your constant heists will leave your opponents less than prepared.
 
  
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 **Outlaws**: Assemble a crew of Assassins, Mercenaries, Pirates, Rogues, and Warlocks. This motley crew of outlaws will find ways to work together to wear down your opponents.
 
  
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 **Power 4+**: Big creatures are usually their own reward, but this set steps it up. Boost your forces with spells or Mercenary tokens and let the onslaught begin.
 
  
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 **Mounts**: There's a whole stable of Mounts eager to charge into battle. Every time a Mount attacks backed by some skilled riders, you'll reap more rewards. Saddle up!
 
  
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 **Attrition**: Your permanents are here for a good time, not a long time. Sacrifice shamelessly, block fearlessly, and attack aggressively. Every loss is another opportunity for a larger gain.
 
  
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 **Second Spell**: Sling your spells in one-two bursts. Low–mana value cards and plotted cards enable combinations of two or more spells in a turn, unlocking a flurry of bonuses.
 
  
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 **Creatures in the Graveyard**: You only live once? Hardly. Your cards can bring fallen creatures back to the fray or simply take advantage of the number of creature cards in your graveyard.
 
  
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 **Mercenary Aggro**: You might not have the biggest creatures, but you have the most aggressive ones. Mercenary tokens will pump the power of your creatures so you can keep making good attacks when opposition arrives.
 
  
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 **Plot**: Set your mastermind plans into motion with the plot mechanic. Your opponents may see them coming, but that doesn't mean they'll be able to stop them. Control the battlefield and strike when the time is right.
 
@@ -227,7 +227,7 @@ For Limited in general—and this is just a guideline—I'd look to play somethi
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 Once you have those figured out, go ahead and add in your noncreature spells. You will probably want to play all your removal spells to deal with your opponents' creatures. Beyond that, it's nice to have ways to pump up your creatures at instant speed and ways to draw cards. But you can season to taste depending on what you think might work well in your deck.
 

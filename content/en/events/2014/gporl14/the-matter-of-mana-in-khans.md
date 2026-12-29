@@ -94,7 +94,7 @@ With so many lands at common, each giving you life for playing them, does the li
 
 Of course, one player's opinion is just that: Theirs. We turned to another player and well-regarded Limited specialist: 24th-ranked Pro Tour Hall of Fame elect Ben Stark.
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_stark.jpg)
+![](https://i.ormos.uk/f1/d3/f1d3bd293addd0fee4bcb1b895999814a0fad16951ace0e5b3bfc7b07ae30474.jpg)
 
 *Ben Stark has more wins and Top 8 appearances at Grand Prix and Pro Tours than there's room for in this caption.* 
 
@@ -118,7 +118,7 @@ So two players form a set of anecdotes. These are believable anecdotes, but stil
 
 Neil Reeves, a two-time Limited Pro Tour Top 8 player recently returned to the *Magic* spotlight, is just the gentleman to enlighten us.
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_reeves.jpg)
+![](https://i.ormos.uk/82/c0/82c0713485a824a35e06514863790e43b94f9aa10fc0b693e2b5ae471ab5d7ed.jpg)
 
 *Neil Reeves is one of the many greats of the game finding their feet in the competitive world again.* 
 

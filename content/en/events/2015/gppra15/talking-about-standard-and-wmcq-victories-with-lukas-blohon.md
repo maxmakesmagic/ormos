@@ -58,7 +58,7 @@ As it turns out, the 26-year-old Czech has not only a Pro Tour and four Grand Pr
 
 "I chose Esper Dragons last weekend, and ended up winning the tournament. It wasn't looking good though after my first round bye, when I lost to Mono Red. I was pretty upset because I couldn't afford one more loss. But I won every match after that, so it worked out in the end," he said.
 
-![](http://media.wizards.com/2015/events/gppra15/Lukas-Blohon-Prague.jpg)  
+![](https://i.ormos.uk/d1/04/d1047e222e118bbca7b8fa88cc60745aea9188c732018dc7fb7570a797ea1834.jpg)\
 *Lukas Blohon* 
 
 When asked about his deck choice, Blohon explained that after Pro Tour *Magic Origins* he regretted that he hadn't played Esper Dragons, and decided to start testing it. In practice he started winning and winning and now he thought it might be the best deck for the field. At least when he's behind the wheel.

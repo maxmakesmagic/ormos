@@ -63,7 +63,7 @@ Craig Wescoe is no stranger to playing with green and white critters. His Selesn
 
 In contrast, Ben Friedman's team (which includes No. 25 Christian Calcano) was more uniform in their deck selection, with only two dissenting from the Abzan Control deck they decided to run. Friedman, who has racked up fifteen Pro Tour appearances despite still being at the young age of 22, likes the deck because it's better than 50/50 versus most of the field and is versatile enough to have answers for the harder matchups.
 
-![](http://media.wizards.com/2015/events/ptdtk/r7_friedman_wescoe1.jpg)  
+![](https://i.ormos.uk/89/a1/89a173c965c7220e194d28af547972f410ce193c712355f5a788bd0ad37d9ec1.jpg)\
 *While Ben Friedman's team were mostly uniform in their deck selection, Wescoe deviated from his team for something with a bit more personal flair*.
 
 # The Games
@@ -80,14 +80,14 @@ Wescoe's deck is set up to play that strategy. He rebuilt with a morph card, whi
 
 Against some draws, that might have been enough, but Friedman's Abzan deck was no way near done. He already had Elspeth on his side. Ojutai lost hexproof to attack her and that was enough of an opening for [Hero's Downfall](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to send him back to the graveyard. In the same attack step, an [Abzan Charm](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) sent the Raptor into permanent exile.
 
-![](http://media.wizards.com/2015/events/ptdtk/r7_friedman1.jpg)  
+![](https://i.ormos.uk/83/9f/839f681c2b099f62bef90636dc51c2b59f6aa6eedc749a664a9df4cd647976c8.jpg)\
 *Friedman has proven round after round that Abzan still has a lot of really great answers as well as threats.*
 
 Now, Wescoe was out of gas. His draw fizzled out, while Friedman used Elspeth to bring more soldiers to the board and then finished things off with a second [Siege Rhino](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).
 
 The second game was sadly anticlimactic, as Wescoe went down to five cards. He had two [Den Protector](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector)s that might have been able to claw back some of the lost card advantage. Unfortunately for him, Friedman nailed both with [Hero's Downfall](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall)s before Wescoe could turn either face-up.
 
-![](http://media.wizards.com/2015/events/ptdtk/r7_wescoe1.jpg)  
+![](https://i.ormos.uk/e9/9b/e99baee9f51acca699fb9b199794373ca3dcc8a40e132cd2f473e7cca5262385.jpg)\
 *Wescoe struggles to rebound from a bad draw.*
 
 The rest of Wescoe's hand was purely reactive. A [Valorous Stance](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) dealt with the first [Siege Rhino](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). A [Duress](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) from Friedman revealed he had two more in hand. He lost one and then the other to the [Liliana Vess](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) Friedman cast in the same turn.

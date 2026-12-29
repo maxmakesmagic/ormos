@@ -109,13 +109,13 @@ Playing *Jumpstart* in *MTG Arena* is as simple as: Join. Pick. Play!
 
 ## Join
 
-![](https://media.wizards.com/2020/images/daily/jmp_event_1.jpg)
+![](https://i.ormos.uk/84/cc/84cce19df934bb504136e3aa5ca56c070c82eaded3b4d1da6997f748e9a7e6b0.jpg)
 
 Like our Draft and Sealed events, *Jumpstart* will have its own landing page where you can join the event, inspect your deck, and track your win rewards.
 
 ## Pick
 
-![](https://media.wizards.com/2020/images/daily/pick_1.jpg)
+![](https://i.ormos.uk/ba/d1/bad12a0af983e9fb37f337082a61642623ff9f7a44cbd91a9618a39b6498bb73.jpg)
 
 After joining the event, you'll get to pick your themes in a two-step process. First, you'll be shown three possible themes pulled from the dozens of possible ones . . . and you pick one! Then, you'll be shown three new-ish ones . . . and you pick again! New-ish, because while you might see the same theme both times you pick, most themes have multiple possible card lists (and for more info on that, you can view the [tabletop decklists](/en/articles/feature/2020/06-20-jumpstart-decklists-2) here).
 
@@ -137,7 +137,7 @@ Additional details can be found in [our dedicated *Jumpstart* article](/en/artic
 
 # The Arena Open's Historic Return
 
-![](https://media.wizards.com/2020/images/daily/arena_open_tease.jpg)
+![](https://i.ormos.uk/24/ef/24efbf10f72a77d2fc425c5925fdb16570d3fcad1879d334b53a4988d485e8d9.jpg)
 
 Now, before we go any further . . .
 
@@ -222,7 +222,7 @@ We did add additional in-game information regarding these deadlines, and we'll b
 
 # FNM @ Home: Historic All Access
 
-![](https://media.wizards.com/2020/images/daily/fnm_all_access.jpg)
+![](https://i.ormos.uk/5c/50/5c5009a27a78eedebfe39dd26f4472903eb5f520a7543d5cf79e36577bfab5e6.jpg)
 
 On Friday, July 24—one week before the Arena Open—we'll be hosting a special FNM @ Home event where players can build decks and play games using every card available in Historic. Yep, full playsets of every Historic-legal card, even if they're not in your collection. Full access to the Historic card pool will only be available when playing through the FNM @ Home event for the week, though any deck you create will be saved to make it easier to craft and play with once the event ends.
 
@@ -230,7 +230,7 @@ Whether you're looking to try out some brews, test your deck against any possibi
 
 # Premier Draft: *Dominaria*
 
-![](https://media.wizards.com/2020/images/daily/dom_draft.jpg)
+![](https://i.ormos.uk/37/a8/37a8f7136257a8877de883d5e27552c4952f42721337dd09c8cff0a39fcd7c31.jpg)
 
 Yes, we're mixing the time streams on this one a bit, but you know what? It's a fan-favorite format, and Player Draft has only been around for a few months, so we're going to combine the old with the new because we know it's going to be fun.
 
@@ -242,7 +242,7 @@ P.S. For those of you who've been asking about *Throne of Eldraine* drafts . . .
 
 Last, but certainly not least—more events! For those of you wishing to complete your collection of the *Core Set* 2021 showcase card styles, the time is now! We kick-off the Festival of Time on July 25 by looking ahead, taking a step into the future with our updated, rotation-proof new-player decks . . .
 
-![](https://media.wizards.com/2020/images/daily/festival_time.jpg)
+![](https://i.ormos.uk/26/04/2604068ad8404746eb0416738e56e6157ed9251fac9a46454aae82820cd1de38.jpg)
 
 The following week, you'll need to bring the past into the present in a major way. Our Festival event starting on August 8 will feature Historic Singleton, but with so many new cards to play, we figured a little extra space in your decklist would be appreciated. While you can only use a single copy of any card that isn't a basic land, for this event, you'll need to bring 100 of them.
 
@@ -256,7 +256,7 @@ So, we're tabling these for now as we adjust to the new normal of events and for
 
 Alrighty. Now that we've covered everything coming in July 2020—let's look at what else we have on the roadmap for the rest of 2020 . . .
 
-![](https://media.wizards.com/2020/images/daily/roadmap.jpg)
+![](https://i.ormos.uk/18/78/1878c8a2c8fc07503a344fd35c119143441ac275ce4388328dc60f314d46b276.jpg)
 
 One thing that we do want to acknowledge is that some of our planned features have been bucketed in the "In Concept" column for some time now. To be clear: all of these features are still planned. 2020 has thrown us a few curveballs, and we've had to shift some of our priorities as a result. As we've transitioned a lot of our play to digital to ensure the health and safety of our fans and partners, expanding the available cards and formats has become a top priority.
 
@@ -270,7 +270,7 @@ Now, without further ado . . .
 
 Next month, we continue to shift through the sands of time and bring back *Amonkhet* and *Hour of Devastation* to *MTG Arena* in a combined set, the aptly called *Amonkhet Remastered*.
 
-![](https://media.wizards.com/2020/images/daily/akr_logo.png)
+![](https://i.ormos.uk/8b/24/8b245bc94abd5a65d8ef11fb5e434c06255d6a47605805ab9869fecd8e815353.png)
 
 This is the first time we're remastering sets for *MTG Arena*, and it will be more than a combined re-release. Expect *Amonkhet Remastered* to bring the set-defining cards and iconic mechanics you remember from both *Amonkhet* and *Hour of Devastation* but with updated gameplay to make this a fun and fresh experience for all of our players, even if you were able to experience this block in its original form during Closed Beta.
 

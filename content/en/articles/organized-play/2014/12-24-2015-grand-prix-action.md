@@ -92,7 +92,7 @@ However, this is expanding even further starting with [Grand Prix Milan](https:/
 
 First up is this snug bad-boy.
 
-![](http://media.wizards.com/2014/images/daily/GP15_Shirt.jpg)
+![](https://i.ormos.uk/8c/38/8c38a77187f410d3b89969803381bcbf166135686da70045eaeb0c50e8d90655.jpg)
 
 Starting with Baltimore and Milan, each Grand Prix in 2015 will be receiving 60 commemorative T-shirts in various sizes, and they will be available as additional prizes at each event. Also, if you take a close look at the back of the one above, you may notice that the schedule listed on the back of the shirt only goes up to the end of the first season of 2015 GPs. That's because this T-shirt design will change with each season of the 2015 Grand Prix schedule, with the design based around the *Magic* set that is released during that season. This one has a neat little tie to *Fate Reforged*, for example.
 
@@ -114,7 +114,7 @@ Do you like epic topdecks and [Duneblast](https://web.archive.org/web/2014122400
 
 First up…
 
-![](http://media.wizards.com/2014/images/daily/graphic_WorldMagicCup.png)
+![](https://i.ormos.uk/0d/a4/0da4bed9786fc0a2f5ab4c979218e941afd1ba5173e30bc6ee27e7b18d8dd5db.png)
 
 The World *Magic* Cup's Top 8 featured a spread of juggernaut teams as well as newcomers, with the finals pitting two unexpected countries against each other. While Denmark had to overcome England in the semifinals, Team Greece had to best Team USA (\*sniff\*) to earn their place in the final match.
 
@@ -128,7 +128,7 @@ Coverage can be found [here](/en/articles/event-coverage/undated/2014-world-magi
 
 [Meet Team Malaysia](https://web.archive.org/web/20141224000000/http://magic.wizards.com/en/events/coverage/2014WC/meetteammalaysia)—The country to emerge at the top of Day One was Team Malaysia, captained by Grand Prix Kitakyushu champion Raymond Tan. Reporter Corbin Hosler got a chance to talk to the team about their experiences at the event, as well as what kind of support they were getting from back home as they battled.
 
-![](http://media.wizards.com/2014/images/daily/graphic_MTG-WorldChampionship.png)
+![](https://i.ormos.uk/e6/28/e6287368adac220fc5faa482cb6c92b55fc0d7047de059c8753ff3a93324ae4c.png)
 
 Of course, it wouldn't be 2014 Worlds Week without the World Championship as well. Twenty-four of the world's best players competed across four different formats to see who would earn *Magic*'s greatest title.
 

@@ -70,7 +70,7 @@ So what informs a player's deck choice for a Modern tournament?
 
 Andrew Elenbogen has been practicing and playing R/G Tron for years. He earned his first Pro Tour invite at Grand Prix Boston-Worcester 2014 and made the Top Eight of Grand Prix Omaha in 2015, both times playing R/G Tron. This weekend, however, he's playing R/G Valakut.
 
-![](http://media.wizards.com/2016/events/gpcha16/gpcha16_to-meta_elenbogen.jpg)  
+![](https://i.ormos.uk/7a/c9/7ac93f51b6bef85f62b1012784eea17d8ebbb110f9abd496fbcb5eb1eef1a8cd.jpg)\
 *Andrew Elenbogen*
 
 Elenbogen's decision to change decks was a response to the anticipated tournament metagame. No matter how well-versed a player is in a deck, if it's bad against most of the field they're going to struggle to succeed.
@@ -83,7 +83,7 @@ In switching decks Elenbogen saw the opportunity to improve his bad match-ups wi
 
 While Greg Orange doesn't have as pronounced a deck preference as Elenbogen, he certainly prefers a certain 2/5 of the color pie. Orange made the Top Four of Grand Prix Minneapolis 2014 playing Jeskai Control and followed it up with placing 18th at Pro Tour Magic 2015 with U/W Control and 9th at Pro Tour Khans of Tarkir with Esper Planeswalkers.
 
-![](http://media.wizards.com/2016/events/gpcha16/gpcha16_to-meta_orange.jpg)  
+![](https://i.ormos.uk/88/31/88314da344f321e96c4aa4944c84b101ba4330a237710bb979c9b87b22e63917.jpg)\
 *Greg Orange*
 
 This weekend Orange is playing “Mom Spaghetti,” so named because the deck has four [Emrakul, the Aeons Torn](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn), along with a set of [Through the Breach](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) to get the notorious Eldrazi titan into play. Outside of this potent combo, the deck mirrors older [Splinter Twin](https://web.archive.org/web/20160521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) shells. For Orange, the recent Modern bannings were an opportunity to explore a different angle on a style of play he was already comfortable with.

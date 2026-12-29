@@ -95,7 +95,7 @@ The originals are of course "lightning rod" [Birds of Paradise](https://web.arch
 
 [Llanowar Elves](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) has, in some sense, less than one-fifth the functionality of a [Birds of Paradise](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). Not only does it only tap for green mana (rather than the full five colors like [Birds of Paradise](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)), but [Llanowar Elves](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) doesn't fly. While the flying ability of the generally noncombatant 0/1 Birds tends not to come up very often, memorable tales of "Bird Lightning" ([Birds of Paradise](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) + [Reckless Charge](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge)) and miraculous Bird topdecks staving off lethal flying attackers have grown into legend... for a reason.
 
-![](http://media.wizards.com/images/magic/daily/td/td159_elves.jpg)  
+![](https://i.ormos.uk/0e/2b/0e2bf247e73fbaefc66461ff4f7110fb40804d61365f5e961cbb03e5848b6eb0.jpg)
 
 While it doesn't fly; while it doesn't tap for black, or blue, or red, or white, [Llanowar Elves](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) has always had two things going for it, making it a compelling partner to [Birds of Paradise](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) in decks looking to break the Rule of Four, and a choice *over* the Birds in many a successful list: 1) [Llanowar Elves](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) is an Elf, and more importantly 2) that 1 point of power.
 
@@ -119,7 +119,7 @@ On balance, [Llanowar Elves](https://web.archive.org/web/20110908000000/https://
 
 Of all the different looks and familiar variations on [Llanowar Elves](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) to date, the most special, and different (without breaking the basic model) has always been, to me, [Elves of Deep Shadow](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow).
 
-![](http://media.wizards.com/images/magic/daily/td/td159_deepShadow.jpg)  
+![](https://i.ormos.uk/9f/e0/9fe0dec3b4b7b06c7f4bb58a5348c233ac897d716199e4b3fff7171e008a8682.jpg)
 
 First of all, [Elves of Deep Shadow](https://web.archive.org/web/20110908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow) (*The Dark* version, obviously) is kind of beautiful. Striking.
 
@@ -151,7 +151,7 @@ Sure, it makes less sense for ![White mana](/assets/mana/white.svg) to cost you 
 
 But let's pull back and look at this from a game perspective.
 
-![](http://media.wizards.com/images/magic/daily/td/nhg6rtghcfghnmujdfhjdnf.jpg)  
+![](https://i.ormos.uk/a6/39/a639398d0d5724d31412861f78545a4d07dc822b9287d2e83d37a187363baa01.jpg)
 
 Avacyn’s Pilgrim | Art by [Jana Schirmer amp; Johannes Voss](https://web.archive.org/web/20110908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Voss%22%5D+%5B%22Jana%22%5D)
 

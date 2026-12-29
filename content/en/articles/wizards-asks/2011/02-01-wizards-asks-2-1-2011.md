@@ -74,7 +74,7 @@ My deck was white-blue metalcraft, which I'm pretty sure was a mistake. The only
 
 My final record was 3-3, but I still consider the evening a huge success, due to this:
 
-![](http://media.wizards.com/images/magic/daily/activity/da637_achievements.jpg) 
+![](https://i.ormos.uk/3e/de/3ede0a3870c5075498e7efab138e03af2258da8ef3d9a8c7e88c8749c8f441e2.jpg)
 
   
 
@@ -82,7 +82,7 @@ That's a list of goals for the Prerelease. The Mirran side ranges from things li
 
 After I lost the first two rounds, I decided I wasn't trying hard enough. Not "hard enough to win," you understand. "Hard enough to get the achievements." I put in cards that aren't all that competitive, like Golden Urn, because it has the ability to give itself counters, which would help me get the "*Charged Up* – Control a permanent with five or more counters on it" achievement. I also loaded up with Equipment so I'd up my chances of getting "*Suit Up* – Control a creature with three Equipment attached to it." Here's the game state the turn before I hit both of those:
 
-![](http://media.wizards.com/images/magic/daily/activity/da637_cards.jpg) 
+![](https://i.ormos.uk/ec/e4/ece47a87ce9a534aa02f0b9acfcb6c1575e4a1d0632c4806e16fc4fdc4b65689.jpg)
 
   
 

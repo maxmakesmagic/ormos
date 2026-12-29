@@ -82,7 +82,7 @@ Welcome to the first week of *Dragons of Tarkir* previews. Sarkhan went back int
 
 As always I want to start this column by introducing the design team who created it:
 
-**![](http://media.wizards.com/2015/dftyuvbd564776rvf/mm20150303_devisnger_gottlieb.png)Mark Gottlieb (lead)**
+**![](https://i.ormos.uk/ce/bd/cebd278e15858639c9ebbaa94bcf41d2572c0ce0d42d58498dce5e2014efb19c.png)Mark Gottlieb (lead)**
 
 I first met Mark Gottlieb through a letter. Mark has always been a huge puzzle enthusiast and even spent some time as an editor of *Games Magazine*. He wrote to me many years ago asking if he could be of service helping me with my Magic: The Puzzling series that used to run in *The Duelist*, *Magic*'s in-house magazine back in the day. He had noticed a few mistakes and offered up his puzzle-editing services free of charge. I thanked him for the offer but declined.
 
@@ -94,7 +94,7 @@ Aaron then came back to me a few weeks later saying they thought they had found 
 
 I knew going into *Dragons of Tarkir* design that it was going to be a difficult design. There were a lot of moving pieces between *Khans of Tarkir* and *Fate Reforged*, and *Dragons of Tarkir* had to be able to adjust to complement what the rest of the block was doing. Mark was my first pick for the design lead and I was never disappointed in my choice. He understood all the factors in play and did a great job not only in overseeing *Dragons of Tarkir* but of making a lot of observations that helped *Khans of Tarkir* and *Fate Reforged*.
 
-**![](http://media.wizards.com/2015/dftyuvbd564776rvf/mm20150303_devisnger_emmons.png)Dan Emmons**
+**![](https://i.ormos.uk/ca/55/ca55290976aba0f7ec837cb3850de9577dbb1100bf9031dc9fcfca5071c71376.png)Dan Emmons**
 
 I first met Dan the day he started work at Wizards. He had just joined the game support team (what had previously been called customer service), but he came to talk to me because his real goal in coming to work at Wizards was to work in R&D. I explained to him that being inside the building would allow him to show us what he could do, although if he did not excel at his regular job none of it would matter. I had him join the hole-filling team, a group of non-R&D people interested in making *Magic* cards. Whenever holes get created in development, the hole-filling team is given first crack at trying to make cards to fill the holes.
 
@@ -102,25 +102,25 @@ Dan impressed us in hole filling, so we put him on a few mini teams—short-term
 
 Dan has since left Wizards to pursue other opportunities but in his time here he was on many design teams. Dan's positive energy never wavered from the first day I met him and he will be missed. He's not yet gone for you all, though, as you get to see his handiwork in *Dragons of Tarkir.*
 
-**![](http://media.wizards.com/2015/dftyuvbd564776rvf/mm20150303_devisnger_hopkins.png)Graeme Hopkins**
+**![](https://i.ormos.uk/c9/96/c99610f00f473377bf1500965181256d9d70855b612f2aa597a971e098df4f67.png)Graeme Hopkins**
 
 I first met Graeme when he was one of the three finalists for the first *Great Designer Search*. The final three were all flown to Renton to do what we called The Gauntlet, a series of three back-to-back intensive interviews as well as a final live competition. Graeme didn't win but he did score himself an internship in R&D. Graeme was able to turn that internship into a fulltime job in the company's digital department. Luckily, they let him occasionally serve on design teams.
 
 Graeme has been on numerous design teams, including several ones I have run. He is both inventive and prolific—two great assets to have in a design-team member. It is always a pleasure to work with Graeme and *Dragons of Tarkir* design was no exception.
 
-**![](http://media.wizards.com/2015/dftyuvbd564776rvf/mm20150303_devisnger_kawakami.png)Colin Kawakami**
+**![](https://i.ormos.uk/c6/ab/c6abac5225cc3f552dae56e64eec519dae19be4c5e60cc4fd60dd652699e9d63.png)Colin Kawakami**
 
 I first met Colin when he came in for his job interview. Just as Mark Gottlieb had become the design manager, Colin was brought in to be the creative team manager. *Dragons of Tarkir* was Colin's very first design team serving as the creative team representative. He got up to speed very quickly and was a fine addition to the team.
 
 We don't always have a creative team representative on the third sets, but *Khans of Tarkir* block had a complex creative and we wanted to make sure we were making all the connections. Colin stepped up with what was a very intricate web of story elements and made sure everything connected seamlessly.
 
-**![](http://media.wizards.com/2015/dftyuvbd564776rvf/mm20150303_devisnger_stoddard.png)Sam Stoddard**
+**![](https://i.ormos.uk/5c/55/5c550e6f84ed427d3602f2e2d66b2ec64527a5fcd17de3a0c055fdebc91fb253.png)Sam Stoddard**
 
 I first met Sam on the first day of his job. I had heard of Sam and had read things Sam wrote, but I had never met him previously. Sam had been on the Pro Tour but his time and mine did not overlap. Sam served on the *Dragons of Tarkir* design team as the development representative, but he quickly demonstrated that he was comfortable designing cards. As I explained during *Fate Reforged* previews, Sam and I each independently came up with the dash mechanic during the same homework assignment.
 
 Sam has a good eye for what a *Magic* set needs and always asked very pointed and helpful questions. This was the first team where I worked closely with Sam and it made me realize that I was watching another development heavy hitter in the making.
 
-**![](http://media.wizards.com/2015/dftyuvbd564776rvf/mm20150303_devisnger_rosewater.png)Mark Rosewater**
+**![](https://i.ormos.uk/92/40/9240b74fd8ef94aee38f6e2c81c6a66e8bd76dbb05688597d8e1fd9b674afed0.png)Mark Rosewater**
 
 I first met me…I don't remember. I think I was pretty young. Anyway, I have found the best way of keeping track of all the various design teams is to be on them, so as usual I was on *Dragons of Tarkir* design.
 
@@ -134,7 +134,7 @@ So we started *Khans of Tarkir* design knowing we needed a flawed world that wou
 
 Mechanically, the block structure meant a few things. We wanted the first and third sets to be very different. They needed to have some parallels to play up the fact that they were alternative timelines of the same place, but we wanted the draft experiences (as well as the overall themes) to be very different. Once we realized that *Khans of Tarkir* was going to be a wedge set, we then had to figure out what *Dragons of Tarkir* was going to be. *Fate Reforged* would be designed to plug into either set, thus sitting mechanically between the two.
 
-![](http://media.wizards.com/2015/images/daily/MM20150302_clans.png)
+![](https://i.ormos.uk/a3/bf/a3bf6138cfef14fbdefae5017ddab56080c514a3cd89c6ec597e54df3617fb67.png)
 
 *Khans of Tarkir* was three-color so that meant I didn't want *Dragons of Tarkir* to be three-color. Why not change it to shards (i.e., three colors next to each other on the color wheel)? The problem was that two three-color sets would end up being too similar. The way you need to structure a shard set is just not that different from how you structure a wedge set. Also, the basic draft strategy would change color combinations but the strategies would be very similar. No, the set had to be something other than three-color.
 
@@ -144,7 +144,7 @@ That left us with two-color options. Now, I wanted to make sure there were paral
 
 So, I looked over the options and I chose. *Dragons of Tarkir* was going to have an enemy-color theme. We had never made a cycle of enemy-colored legendary Dragons and the only enemy-color themed set we had ever done was *Apocalypse* from fifteen years ago. I also liked the idea that when the dragons took over, there was a lot of conflict, which the enemy colors helped portray. Now remember that *Dragons of Tarkir* had not yet started design. We had to figure out what we were doing to make sure that *Khans of Tarkir* wasn't covering mechanical territory *Dragons of Tarkir* needed.
 
-![](http://media.wizards.com/2015/images/daily/cardart_hunttheweak.jpg)
+![](https://i.ormos.uk/5b/66/5b66e21ff0231637275ddf710238bf976c8b2e002785e521c1a3d2cbc85d9019.jpg)
 
 [Hunt the Weak](https://web.archive.org/web/20150303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) | Art by [Lars Grant-West](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Lars+Grant-West%22%5D)
 
@@ -160,7 +160,7 @@ This meant that I had to center each wedge on one of the ally colors. Now, I kne
 
 This meant we bit the bullet and centered each clan on one of the allied colors. Then, when we went back to *Fate Reforged*, we pushed the focus even more, playing up the one dominant color of each clan. And that is why the wedge clans were structured the way they were.
 
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/cardart_159861.jpg)
+![](https://i.ormos.uk/68/2a/682a16ada8a9b14cb7abbfeb53f4f6bc006c931eb61590dcb3bd27c133ec76b7.jpg)
 
 Stratus Dancer | Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Anastasia%20Ovchinnikova%22%5D)
 
@@ -174,7 +174,7 @@ The second problem was at the time we were designing *Dragons of Tarkir*, the fa
 
 The first morph variant came out of exploratory design. It was called auramorph. All the auramorphs were Auras. When you turned it face up, it automatically got attached to the creature of your choice. This led to a very different style of gameplay. For example, I attack with a face-up creature and a face-down creature. With morph, you are more inclined to block the face-down creature because that is the one that could all of a sudden hit you for a huge amount of damage. With auramorph, you block the face-up creature because that's the one that now has the potential to do a lot of damage.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ManifestOverlay_FRF.jpg)
+![](https://i.ormos.uk/71/9b/719bb050a0a80e426499c5e227c64602b6c5712473fad2fe5e839a37c539e4f7.jpg)
 
 Manifest | Art by [Raymond Swanland](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Raymond+Swanland%22%5D)
 

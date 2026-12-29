@@ -76,7 +76,7 @@ render_recovery: []
 
 # HUATLI, ON KALADESH
 
-![Inspiring Vantage](https://media.wizards.com/2018/images/daily/cardart_KLD_Inspiring-Vantage.jpg)
+![Inspiring Vantage](https://i.ormos.uk/82/d5/82d5b104b2f077d760efaa6f3503a95ee93e14f8ebd7948baeeccdee74dfc9c8.jpg)
 
 [Inspiring Vantage](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiring+Vantage) | Art by [Jonas De Ro](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -110,7 +110,7 @@ The audience clapped enthusiastically, and the people to either side of Huatli t
 
 Huatli was awed. Her brain turned over trying to understand what the inventor had discussed, and she marveled at the fusion of science and empathy. She wanted to ask questions: How did it work? What was the aether cycle? How revelatory would this device be for a group of people she didn't know existed until a few minutes ago? Huatli felt a tug on her sleeve and turned to find a woman of about her age staring back at her.
 
-![Saheeli Rai](https://media.wizards.com/2018/images/daily/cardart_KLD_Saheeli-Rai.jpg)
+![Saheeli Rai](https://i.ormos.uk/e6/32/e632edc323b07391f8a29665c153076fa12d5908b8ea2606f1c5822a39159237.jpg)
 
 [Saheeli Rai](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saheeli+Rai) | Art by [Willian Murai](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Willian+Murai%22%5d)
 
@@ -212,7 +212,7 @@ It would have to wait until after she met with the dragon, of course.
 
 Ready to depart, she planeswalked through a slice of black in the air to the meditation plane.
 
-![Pools of Becoming](https://media.wizards.com/2017/images/daily/v4kIREZLFG.jpg)
+![Pools of Becoming](https://i.ormos.uk/80/09/8009c0f367b24229dea0cd293aa115835b68f6a49d53d29a5ef203064ef20755.jpg)
 
 [Pools of Becoming](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pools+of+Becoming) | Art by [Jason Chan](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -232,25 +232,25 @@ She watched internally as he looked over the entirety of her mind like a mural. 
 
 She remembered journeying upriver alone . . .
 
-![Highland Lake](https://media.wizards.com/2018/images/daily/cardart_RIX_Highland-Lake.jpg)
+![Highland Lake](https://i.ormos.uk/1c/4e/1c4eca539d266cd8b520977447b91839ae0cea58fcb4e7aac5a2f3fbbd1faf02.jpg)
 
 [Highland Lake](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highland+Lake) | Art by [Noah Bradley](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Noah+Bradley%22%5d)
 
 bravely diving into the river that ran through the city . . .
 
-![Resplendent Griffin](https://media.wizards.com/2018/images/daily/cardart_RIX_Resplenant-Griffin.jpg)
+![Resplendent Griffin](https://i.ormos.uk/01/59/0159b2117144712f987a6cfbfe9bce8261929e713c0e271c250ead860f99e9b4.jpg)
 
 [Resplendent Griffin](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resplendent+Griffin) | Art by [Sam Rowan](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sam+Rowan%22%5d)
 
 watching as a sphinx rampaged through Orazca . . .
 
-![Sphinx's Decree](https://media.wizards.com/2018/images/daily/cardart_RIX_Sphinxs-Decree.jpg)
+![Sphinx's Decree](https://i.ormos.uk/a7/8c/a78c968b50d4995eca34afe362fedab5d6eb27bc85ed5cfdfdb7fe2e1d2a2e94.jpg)
 
 [Sphinx's Decree](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Decree) | Art by [Daarken](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 
 and standing atop the Immortal Sun to turn said sphinx—along with dozens of other enemies—into gold.
 
-![Golden Demise](https://media.wizards.com/2018/images/daily/cardart_RIX_Golden-Demise.jpg)
+![Golden Demise](https://i.ormos.uk/ce/28/ce28af986f3fefd08630976dd5c34bcc402465f7c16f4d3bbd3d34c99eed34b3.jpg)
 
 [Golden Demise](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Demise) | Art by [Deruchenko Alexander](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Deruchenko+Alexander%22%5d)
 
@@ -340,7 +340,7 @@ The bright, brilliant goodness of Gideon shone across the Blind Eternities like 
 
 Jace felt his physical form shimmer and fade, and he stepped forward into the aether, accustomed to the sound and light that greeted him.
 
-![Omniscience](https://media.wizards.com/2018/images/daily/cardart_M13_Omiscience.jpg)
+![Omniscience](https://i.ormos.uk/72/cc/72cc1045429caec41a01d0468e2d0c14b8a968c9e28816a00b5ce625c68c71f2.jpg)
 
 [Omniscience](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) | Art by [Jason Chan](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -384,7 +384,7 @@ He saw Gideon lurching forward to hug him, but one of the other people in the ro
 
 * * *
 
-![Looming Altisaur](https://media.wizards.com/2018/images/daily/cardart_XLN_Looming-Altisaur.jpg)
+![Looming Altisaur](https://i.ormos.uk/c5/f0/c5f05a810dc9fd89295022d9b7e5da72babd690a429720da8fd73c61a463287d.jpg)
 
 [Looming Altisaur](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Altisaur) | Art by [Lars Grant-West](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lars+Grant-West%22%5d)
 
@@ -421,7 +421,7 @@ Apatzec felt the weight of his ancestors in his cloak. He felt the presence of a
 
 * * *
 
-![Rekindling Phoenix](https://media.wizards.com/2018/images/daily/cardart_RIX_Rekindling-Phoenix.jpg)
+![Rekindling Phoenix](https://i.ormos.uk/cb/f5/cbf5991a707c3947f9c0c36ec8a90526d62f15532a4070e5fb0216a1e26c582e.jpg)
 
 [Rekindling Phoenix](https://web.archive.org/web/20180215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix) | Art by [Jason Rainville](https://web.archive.org/web/20180215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Rainville%22%5d)
 

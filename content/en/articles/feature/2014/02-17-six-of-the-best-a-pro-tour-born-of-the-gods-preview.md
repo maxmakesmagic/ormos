@@ -73,7 +73,7 @@ Magic is a great game at any level. Whether it's around the kitchen table, at th
 
 Nothing, though, comes close to the Pro Tour. It truly is the Big Show. Each PT has something that makes special moments in Magic history. It might be the visceral thrill of a topdecked [Lightning Helix](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) or [Rakdos's Return](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return). It might be the unveiling of the ultimate combo deck or a control deck that simply has all the answers. It might be an assault on the history books, as win follows win follows win. Sometimes it's about single-game shootouts that are genuinely life-changing for both winner and loser. Make no mistake, everything at the Pro Tour is bigger, and that includes the stakes.
 
-[![](http://media.wizards.com/images/magic/daily/features/2014/feat_hagon_wk07_287_ptbng.jpg)](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14)
+[![](https://i.ormos.uk/1a/0d/1a0de580926cd17bdbfdbe3fd86b124a9b78d5c926d15c650f250d16e8a75543.jpg)](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14)
 
 So, as we head into another weekend of the best Magic has to offer, here are six reasons why Pro Tour *Born of the Gods*, coming to you from the beautiful Spanish city of Valencia, could be among the best ever...
 
@@ -89,7 +89,7 @@ Then came [ChannelFireball](http://store.channelfireball.com/landing), based aro
 
 **ChannelFireball: The Pantheon:** This CFB-sponsored squad features six Hall of Famers (Jon Finkel, Kai Budde, Patrick Chapin, Zvi Mowshowitz, Gabriel Nassif, and William Jensen), plus a collection of luminaries and fan favorites like Reid Duke, Brad Nelson, Sam Black, and Paul Rietzl—this list goes on and on, by the way!
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat_hagon_wk07_287_pantheon_hof.jpg)
+![](https://i.ormos.uk/c3/32/c332e29984c9007b84c7ea987ebcf77828c7457890822ab8553b7d6ab5107a37.jpg)
 
 *Jon Finkel, Kai Budde, Patrick Chapin, Zvi Mowshowitz, Gabriel Nassif, and William Jensen* 
 
@@ -127,7 +127,7 @@ For all that teams are critical, nobody else gets to play your matches for you, 
 
 Pro Tours *aren't* typical. Remember, the Pro Points accumulated during last season gradually decay, and that's most noticeable at a Pro Tour, where the largest number of Pro Points are given out. From Willy Edel of Brazil at No. 10 up to the current leader, Hall of Famer Ben Stark, there are just 12 points. It would be a bold prediction to suggest that none of the Top 10—Stark, Utter-Leyton, Duke, Shenhar, Dezani, Black, Martell, Nakamura, Watanabe, Edel—will make the Top 8 in Valencia, and any one of them who does make it to the elimination rounds could well find himself in pole position in the world rankings this time next week.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat_hagon_wk07_287_12th_1st.jpg)
+![](https://i.ormos.uk/b1/c4/b1c499db5c620321da41a794e4825a5e4aa1ae1bb082670ff67c55348adeb39c.jpg)
 
 *Willy Edel, Ben Stark* 
 
@@ -137,7 +137,7 @@ Of course, there are plenty of storylines away from the big names. As usual, the
 
 The show kicks off on Friday and Saturday with Draft, and that means more than 400 *Born of the Gods* packs getting cracked simultaneously. What Draft stories will they each begin? There's a lot of double- and even triple-colored mana requirements, and that could have a significant impact. Will players get greedy and try to force colors, or will they pass up power in order to stay open and feel their way more cautiously into the draft? Devotion is back, and although the Gods need more this time around, this could be the time where more is, in fact, less. Two-color decks are going to turn on their Gods a lot.
 
-[![](http://media.wizards.com/images/magic/daily/features/2014/feat_hagon_wk07_287_ptbng_2.jpg)](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14)
+[![](https://i.ormos.uk/62/bc/62bc393de7a4e7cf882cfffeada4e4bd0f7e7c24131f7c2ac31fa5d69c6c256a.jpg)](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14)
 
 Inspired makes its Pro Tour debut, and that's going to affect the way Limited games play out. Watch out for some apparently unusual attacks and for untap tricks that could lead to some bonus creature tokens on the battlefield. Monstrosity may be gone, but tribute presents opponents with some very difficult challenges. Sometimes, it really is "damned if you do, damned if you don't." And then there's bestow, offering players the chance to build their own monster to epic proportions, and sometimes not even heroes can stand up to that kind of assault. Marshall Sutcliffe will be keeping a roving eye on all things Limited as Draft takes center stage.
 
@@ -197,7 +197,7 @@ Finally, I can't wait to see how coverage members Frank Karsten and Luis Scott-V
 
 You might care about this Pro Tour because you have a friend on one of the superstar teams. You might be a fan of ChannelFireball because of LSV's puns, or David Ochoa's hat. You might love the fact that Owen Turtenwald keeps setting up winner interviews with Marshall Sutcliffe, and then winning the event. You might be a [Chromanticore](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore) dreamer, praying to see Jon Finkel open the five-color rare in his *Born of the Gods* opening pack, and then take it to a 3–0 record. You might long for the days when Japan dominated the global game and are tuning in to see if Valencia will be the setting for that reemergence. You might be a brewer, with notebook at the ready for all the latest off-the-wall ideas for a new Modern format. Or, you may just want to find out which amazing Magic player puts it all together, and takes home $40,000 just for spending the weekend playing our favorite game.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat_hagon_wk07_287_cardart_chromanticore.jpg)
+![](https://i.ormos.uk/8f/47/8f47b925fd1640a7b8c1611e12c4e75ba7e9208531e1ad3044aab0618f8b315c.jpg)
 
 [Chromanticore](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore) | Art by [Min Yum](https://web.archive.org/web/20140217000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22min%20yum%22%5D)
 

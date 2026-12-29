@@ -69,19 +69,19 @@ render_recovery:
 ---
 Three unlikely heroes. One nefarious archenemy. Are you up for the challenge?
 
-![Miracle Worker (White-Blue-Black)](https://media.wizards.com/2024/images/daily/en_kV0Ofw2mowjQ.png)
+![Miracle Worker (White-Blue-Black)](https://i.ormos.uk/60/0d/600dc1c6632df7341740c95da5fc61802b12df4cd6d5ff52b7e643ee9e967caa.png)
 
 Miracle Worker (White-Blue-Black)
 
-![Death Toll (Black-Green)](https://media.wizards.com/2024/images/daily/en_1VVqeQqmIePr.png)
+![Death Toll (Black-Green)](https://i.ormos.uk/2a/e3/2ae39efc4761b7f9183aca71af77fb7b389e245ffb8faae31a5f4e8b2dd8c9d0.png)
 
 Death Toll (Black-Green)
 
-![Jump Scare! (Green-Blue)](https://media.wizards.com/2024/images/daily/en_GITpwsK7Abc4.png)
+![Jump Scare! (Green-Blue)](https://i.ormos.uk/bd/e0/bde0fb5491c823a542c464b688b90810fb05f245e50b6060f32c9c6d8d11a471.png)
 
 Jump Scare! (Green-Blue)
 
-![Endless Punishment (Black-Red)](https://media.wizards.com/2024/images/daily/en_QaJPChLUiLcR.png)
+![Endless Punishment (Black-Red)](https://i.ormos.uk/04/ca/04ca05a09acf99f44802594c852a5441faa273425e54c87973e1870217923381.png)
 
 Endless Punishment (Black-Red)
 
@@ -105,7 +105,7 @@ But where to bring it back?
 
 Enter: Annie Sardelis. 
 
-![](https://media.wizards.com/2024/images/daily/AnnieSardelis%20500x600.jpg)
+![](https://i.ormos.uk/71/d6/71d605b71d37ca317b54a7aaf0cfa2b224bc1086c2c966e8aeee3fddfa33cfc4.jpg)
 
 This rising star of *Magic* design led the design of the *Magic: The Gathering® – Fallout®* Commander decks and *Bloomburrow* Commander decks, and her next task was *Duskmourn: House of Horror*. As a huge fan of the horror genre that inspired the setting, she really wanted to do something cool for the decks.
 

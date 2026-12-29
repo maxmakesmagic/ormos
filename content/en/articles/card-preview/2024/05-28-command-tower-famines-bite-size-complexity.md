@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Welcome back to the Command Tower! [It's been awhile](/en/articles/feature/2016/10-28-an-introduction-to-commander).
 
-![ALT](https://media.wizards.com/2024/images/daily/28N2dnsy239.jpg) 
+![ALT](https://i.ormos.uk/00/eb/00ebcc234bdd981d111c49c9ba75f8f91e91f1a6cc0e2c70e429fee555e4af53.jpg)
 
 Command Tower | Art by: [Ryan Yee](https://web.archive.org/web/20240528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Ryan]+[Yee]) 
 
@@ -133,4 +133,4 @@ Here's the kicker: These are just the obvious and quick synergies I could find l
 
 This is why cards like Shilgengar, Sire of Famine can find a home in decks you least expect: the synergies of making lots of one thing and turning it into something else will only find more and more opportunities in the long run. Keep your eyes on the 99 cards already in your decks—and [the *Modern Horizons 3* Card Image Gallery](https://web.archive.org/web/20240528000000/https://magic.wizards.com/en/products/modern-horizons-3/card-image-gallery)—for even more ways to surprise in your next game.
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240528000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/gRzlDraNz)
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240528000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/gRzlDraNz)

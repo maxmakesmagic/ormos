@@ -62,7 +62,7 @@ Not that it needed to. They've played *Magic* together for years, ever since mee
 
 That's exactly what they did in D.C., teaming with fellow friend and classmate Gregory Croke to play in their first-ever Grand Prix.
 
-**![](http://media.wizards.com/2016/events/gpdc16/GP_DC16_RyanRonnie.jpg)**  
+**![](https://i.ormos.uk/ad/35/ad351cd833dc0e2361db2f9d8e32b8e635756a2510ba77fabc7110abcd173ee1.jpg)**\
 *Ronnie Cuartero and Ryan Modica began playing* Magic *together in college, and along Gregory Croke they they played in their first Grand Prix as a team in Washington, D.C.*
 
 *Magic* is a complicated game, with complex rules, deep strategy, and no shortage of intricate decisions. All of these things are labored over by players worldwide — what hands to mulligan, what lands to play, how to build their draft deck — and they're the subject of intense and constant discussion that players spend hours thinking about.
@@ -99,7 +99,7 @@ Modica's answer took no words — spoken or signed — to understand.
 
 A fast-spreading smile and a big thumbs up.
 
-**![](http://media.wizards.com/2016/events/gpdc16/GP_DC16_Group2.jpg)**  
+**![](https://i.ormos.uk/14/dc/14dcb03e517b5ab5cbc7945f31b77a936c92329c59f517c4f39a78fa8406ef14.jpg)**\
 *Gregory Croke, Ronnie Cuartero, and Ryan Modica.*
 
 *Special thanks to Nicolette Apraez for translating.*

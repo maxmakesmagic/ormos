@@ -86,7 +86,7 @@ I can vividly remember researching the 9th- through 16th-place finishers at the 
 
 The nascent idea behind that long-ago column was to shine some more light on players who were posting incredible results but were falling short of the Top 8 mark. Ten Pro Tour Top 8s, a pair of Pro Tour trophies, and two Hall of Fame rings later I feel pretty good about that decision to peer deeper into the standings. Both 2006 World Champion Makihito Mihara and Pro Tour Yokohama Champion Guillaume Wafo-Tapa—along with Pro Tour Amsterdam Champion Paul Rietzl—were inducted into the Hall of Fame this weekend on the eve of [Pro Tour *Khans of Tarkir*](/en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events). While the players were giving their induction speeches I found myself wondering who we would be talking about from outside this Top 8 almost ten years later.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits-Orange.jpg)
+![](https://i.ormos.uk/3c/62/3c626af05253c19fd128489edb79ba4b168185d20f9c65698b5832aeae6cc41f.jpg)
 
 # Greg Orange
 
@@ -94,7 +94,7 @@ Greg Orange has quickly made himself a fixture at the top tables after just two 
 
 Orange veered from the blueprint of his previous deck and actually played main-deck creatures this time—a trio of Nyx Fleece Rams—but was once again relying on Planeswalkers to finish off his opponent. It seems to be working for him, as he finished 9th in a tie for the record needed for Top 8. Orange played in one Pro Tour earlier in his career with nothing to show for it, but he will now be playing in his third straight event at Pro Tour *Fate Reforged*, and you can pencil him in to be playing something similar. In just two events, he has managed to join Andrew Cuneo, Ivan Floch, and Guillaume Wafo-Tapa as the most stubborn champions for the archetype in the game.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits-Ikawa.jpg)
+![](https://i.ormos.uk/d2/f6/d2f6b5857d52ac1c591d70a1bc5fe4446e856c37b6fdfbb5139804aebe86ed64.jpg)
 
 # Yoshihiko Ikawa
 
@@ -173,7 +173,7 @@ If you are looking for something a little more aggressive to play in Standard, y
 
 We had a chance to watch him play in the last round of the main event when he was paired up against Pro Tour Hall of Famer Bram Snepvangers. The Hall of Famer was playing Abzan Midrange and was looking like he was going to take control of the final game of the match with Polukranos, the World Eater snacking on a token creature. [Ajani's Presence](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%27s+Presence) meant that not only was Ikawa able to save his unblocked token but it gave him the extra points of power he needed to win the match and lock up a nearly Top 8 finish.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits-Turtenwald.jpg)
+![](https://i.ormos.uk/b2/6d/b26d9b59660d32069daebf3dfb683a54154e2acedfec3964d70ff5caab0adad3.jpg)
 
 # No. 1 Owen Turtenwald
 
@@ -250,7 +250,7 @@ Just three seasons ago, Owen Turtenwald won the Player of the Year title without
 
 Watching Turtenwald play these last few seasons has been a rare opportunity to watch someone realize his potential and become one the game's most elite players. He lost in the final round to Yuuya Watanabe, to fall into the scrum of players tied with the same record for the eighth berth in the Top 8. I would not be surprised to see him hoisting multiple trophies this year, and he will have a shot at two this December in Nice, when he is the captain of a US National team and is also in the 24-person World Championship.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits-Rachid.jpg)
+![](https://i.ormos.uk/75/25/75255d2617a32dec2ffd7484a0b1dcc8d590f177929eee820b9e765f9bb917ad.jpg)
 
 # Denniz Rachid
 
@@ -258,7 +258,7 @@ Sweden's Denniz Rachid made every (aka both) Pro Tour Top 8 during the truncated
 
 Nelson used the suffix "MAC" on his deck registration sheet to describe his Boros build. The acronym stood for "Midrange/Aggro/Control" which were all the speeds the deck could be played at based on adjusting the sideboard dial. The deck, which was capable of attacking on turn one in its starting configuration, could add land, Planeswalkers, and [End Hostilities](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) to become an actual control deck. I am looking forward to seeing much more of Nelson and Rachid, two of the newest members of the successful Team Revolution, over the remainder of the season.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits-Jansen.jpg)
+![](https://i.ormos.uk/a0/57/a057de106eb8dd9841cc7a72309b5a677fee90c7e083751ca661fd42fce974d7.jpg)
 
 # Adam Jansen
 
@@ -338,7 +338,7 @@ Adam Jansen looked to strike a blow for MTGMoms and MTGDads everywhere by becomi
 
 You may remember Jansen from Pro Tour *Theros* last year on his way to a Top 50 finish, when he was featured for his [custom-drawn creature tokens](/en/events/2013/ptths13/photo-essay-pro-tour-theros) that were made by his eight-year old son.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits-VanRavenzwaaij.jpg)
+![](https://i.ormos.uk/51/58/5158c27f0d9ac185123811eb29b17f7c65f5233f0a8a3a34e222e2cc929f7175.jpg)
 
 # Don Van Ravenzwaaij
 
@@ -346,13 +346,13 @@ Don Van Ravenzwaaij was the last of the 12–4 players with a virtual Top 8 fini
 
 Rounding out the Top 16 were a pair of veteran players who drew in the last round to kick off their Pro Tour season with 11 Pro Points to show for the weekend.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits-Stark.jpg)
+![](https://i.ormos.uk/96/9d/969dc1ed508e5c31fc2c05f98d7af080b752c43d01b74fc8c8c4cea0ef806531.jpg)
 
 # Pro Tour Hall of Famer Ben Stark
 
 Pro Tour Hall of Famer Ben Stark played Jeskai Wins and jumped up the seven spots in the Top 25 rankings to land in 14th place after the first benchmark of the season. He was the highest-finishing player on the [ChannelFireball](http://www.channelfireball.com/team-channelfireball/) team.
 
-![](http://media.wizards.com/2014/images/daily/PlayerPortraits-Cuneo.jpg)
+![](https://i.ormos.uk/4f/df/4fdf518190ef783eb0fea5c9f1d372602a99f202f3ab907412d33df37e8f25ee.jpg)
 
 # Andrew Cuneo
 

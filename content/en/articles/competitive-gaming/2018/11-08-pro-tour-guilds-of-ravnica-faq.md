@@ -68,7 +68,7 @@ Of course, things actually get going *today* thanks to the [2017–18 Player of 
 
  
 
-![PTGRN](https://media.wizards.com/2018/images/daily/PT_GRN_Black.png)
+![PTGRN](https://i.ormos.uk/c8/8f/c88f3fb364d23b9e6974a8cab29a0535a3f95d4d51caa1856af2ba44c714041c.png)
 
 # PRO TOUR *GUILDS OF RAVNICA* BASICS
 

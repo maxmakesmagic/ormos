@@ -142,7 +142,7 @@ render_recovery:
 
 I knew weeks in advance that I was going to play in the StarCityGames.com Standard Open in Edison, NJ that took place this past weekend. I just had no idea what I was going to play. While covering [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) I was keeping two eyes peeled for interesting decks; one for potential deck techs and the other for 75 card lists I might want to adapt for one of my few chances a year to play in a competitive Standard event.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_crystal.jpg) 
+![](https://i.ormos.uk/47/79/477987fe54b416db760aa75fbea46cd62632718303a13a5f8f17d540abd6365f.jpg)
 
   
 
@@ -232,7 +232,7 @@ With Mike's ego sufficiently bruised (and his deckbuilding sensibilities offende
 
 I fired up **Magic Online** on Friday and began testing against just about every deck you can possibly imagine for Standard. Other than Vampires, I did well against everything and began to understand the sequencing of the deck. One of the reasons Mike was so "surprised" by the lack of Primeval Titan in Koska's list was that the card is basically your last accelerator before you start casting Genesis Wave. It is not uncommon for the deck to play a turn-three Primeval Titan and then cast Genesis Wave for six on the fourth turn. You even get to go three cards deeper into your deck—via Halimar Depths—to find either the ninth mana source or the Wave itself. It is literally the engine that gets the deck going and I cannot imagine this deck existing without it.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_titanX.jpg) 
+![](https://i.ormos.uk/49/4e/494e6df198e5c7706fd1e788b7b1e6cbf4209dbe3de46cbcfe8e90dd11d80095.jpg)
 
   
 
@@ -262,10 +262,10 @@ While there I checked in on Facebook and tagged the rest of our party as well. L
 
 With several days of amazing food, one crappy basketball game, good times with people from out of town, and six dozen cookies in tow, it was finally time to play some **Magic**. When I finally got to the tournament site and got my cards (huge thanks to Luis "Not Vargas" Nieman for loaning me the non-Jace, nonland, non-Wave portions of the deck!) there were close to 600 players signed up for the event, which meant ten rounds of play.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match1Header.jpg) 
+![](https://i.ormos.uk/47/3d/473d258e84b3a0013f97f7227461ad7faf3f39fc3ef93dafd3befcef36ea5df8.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_hawk.jpg)
+ ![](https://i.ormos.uk/7c/90/7c90d05d1559f5e0d54f7cc9716201eda5418a3af07480a325a474c47c03860d.jpg)
 
 I only had three copies of Jace and had to borrow the fourth. Ben Hayes procured one for me through local player Josh Harris. Of course as soon as pairings for round one went up I was facing Josh, who jokingly asked for his Jace back. Josh was playing a Caw-Blade deck, and he got in some early beats but his life total went 20, 14, scoop as I hit him with a Primeval Titan and followed up with enough of a Genesis Wave to lock down his white sources with Frost Titans and make sure he could not cast Day of Judgment the following turn. Josh mulliganed multiple times in Game 2 and I compounded that with turn three and four Acidic Slimes on his mana.
 
@@ -275,10 +275,10 @@ I only had three copies of Jace and had to borrow the fourth. Ben Hayes procured
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match2Header.jpg) 
+![](https://i.ormos.uk/6f/c7/6fc75ea3acecfa488d67090782c6fcdac730c8d55f814f1e3a47ff38ee45cd80.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_knight.jpg)
+ ![](https://i.ormos.uk/6c/d4/6cd4e0f1ed265281ae067bdd414c7f644128a38f94af1cb67d6b61b9608e03f0.jpg)
 
 In the second round I faced Matthew Bowes, who was playing a White Weenie deck with Knight Exemplar. I took Game 1, although I am pretty sure Matthew would have won had he not cast Day of Judgment. He cast turn-two Honor the Pure, turn-three Mirran Crusader, and then enchanted the Crusader with Armored Ascension on turn four. I had cast Jace, the Mind Sculptor the turn before the Aura, and he promptly killed the planeswalker. I was able to stave off the Crusader for one turn with Wall of Tanglecord, but it was threatening to eat me up in 14-point chunks on the next turn. I played out all my mana creatures and hoped for a wave or Frost Titan. Nervous about me having access to ten or more mana on the next turn, Matthew cast Day of Judgment, and I recovered more quickly than he did.
 
@@ -288,23 +288,23 @@ He took the next game on the back of multiple Knight Exemplars and what seemed l
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match3Header.jpg) 
+![](https://i.ormos.uk/be/6e/be6e3a5e843136983214396c0081f6aeb3f673fd91343984d185e3595f8f4079.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_inquisition.jpg)
+ ![](https://i.ormos.uk/cf/b5/cfb5b043a37e78007a8fdb3bbb47ae98c3d8c31b0e22bcc45e89e10cd56949a4.jpg)
 
 My Round 3 opponent was Vipin Chackonal playing blue-black control. In Game 1 he tapped out to Jace my Jace, and I was able to cast Primeval Titan to load up on Tectonic Edges. While I still had my Titan I was able to use three Edges at the same time on 75% of his mana base. In Game 2 he led off with Inquisition of Kozilek and saw two Joraga Treespeakers and two Overgrown Battlements. He took a Treespeaker, which made it seem to me like he was holding a spot removal spell. I cast my remaining Treespeaker but cast Battlements on turn two instead of trying to level up the Elf and cast the Wall. He had been sitting on Go for the Throat, but he was not able to keep me off of mana for a fourth-turn Titan, and I was quickly 3-0.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match3Footer.jpg) 
+![](https://i.ormos.uk/bc/45/bc45c66dbf8a4b2d82a0fc217c47aa082a7ca93879a5e8483714da3635413e1f.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match4Header.jpg) 
+![](https://i.ormos.uk/9a/f5/9af5f466c0b2ecd947ec70a15929ea204db82f3e9c268af118bf0d974d3aa978.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_oxidRidge.jpg)
+ ![](https://i.ormos.uk/7c/98/7c9827e99cdd7a90e4878c3137d75a2a988cef5fbb3fe78c363f5dacddd72d7f.jpg)
 
 The fourth round was a painful reminder of how hard it is to play **Magic** in a tournament setting. There had been a significant delay prior to the start of the third round and it was already well into the afternoon when I squared off against Jacob Padulsky and his Boros deck. The two of us split the first two games—he attacked past my defenses with a timely Hero of Oxid Ridge in Game 1, and I got off a huge Wave in Game 2. I double mulliganed to start Game 3 and was quickly facing off against a pair of Mirran Crusaders. Jacob had stumbled out of the gate as well, and while he had a Steppe Lynx and a pair of Plated Geopedes, they did not pull their weight and I was able to climb back into the game with Primeval Titan and Tumble Magnet.
 
@@ -314,59 +314,59 @@ I managed to compound the error of letting him take back his attack by mentally 
 
 There are so many things I could have done differently. First of all I should have eaten something and had a bottle of water after the long delay. I should have verbally confirmed life totals and made sure they were written down correctly. Finally I should have not conceded a game with the win on the table. I should have stared at the board until I could see what was obviously in front of me but instead I was so disheartened from the double mulligan to start the game and the willingness to let my opponent take something back after the window for such things had closed that I defeated myself.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match4Footer.jpg) 
+![](https://i.ormos.uk/aa/c4/aac48b1285a940f1bae94d1cf8eb6d7c17cd6d393b5aec0d5be7b48f141397bb.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match5Header.jpg) 
+![](https://i.ormos.uk/42/e9/42e9ed1d3b31abf09b3a6b4fedcf4dc16c6e8b88f361939f38a47b82a9f6fef5.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_distortion.jpg)
+ ![](https://i.ormos.uk/3a/da/3ada7edae46ce747acc6d241e311d21d70fced98382ff0ee9c3d00987144e646.jpg)
 
 I lost the following round to Clayton Carroll playing a very interesting green-blue poison deck with Distortion Strike and Vines of Vastwood. I think he won on turn three in Game 1 and got me in a close Game 2 past a pair of Tumble Magnets thanks to Vines again. With two losses I was knocked out of any shot of making the Top 8, but a Top 16 finish was still possible and I wanted to not walk away from the experience with a bitter taste from Round 4 still in my mouth.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match5FooterNew.jpg) 
+![](https://i.ormos.uk/80/29/8029fbc897093dca963686d2cd495aee12ce5f9c247d5239b63f67395a56627d.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match6Header.jpg) 
+![](https://i.ormos.uk/f8/51/f851d53e7f62ea2466ed08ea66ed74c9cef098af1551cd57f13ce641133a3a7d.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_kuldotha.jpg)
+ ![](https://i.ormos.uk/a0/5c/a05cf523d096b97d6cd2fdcf8e52b0b4ed4030f464abf6196893482ed3595105.jpg)
 
 I found myself facing one of my worst matchups in Round 6 when I played against Ross Hisert and his Kuldotha Red deck. I double mulliganed again and when my on-the-play opponent attacked me with a turn-one Goblin Guide I was ready to sign up for the four-player Commander queues. I managed to stabilize with walls and Jace and eventually his little red men could not find a path around two Titans.
 
 In Game 2 Ross crushed me with a first-turn Kuldotha Rebirth and second-turn Goblin Bushwhacker. Ross whittled me down in Game 3 with another first-turn Kuldotha Rebirth but no Bushwhacker this time. I ended up using Jace, the Mind Sculptor to bounce tokens and abundant Walls to hide behind before a huge turn that saw me Genesis Wave for thirteen cards with two Lotus Cobras in play and another Wave in hand. I did not get much from my first wave but the follow-up Wave for twenty-one—on that same turn—was enough to take down the match.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match6Footer.jpg) 
+![](https://i.ormos.uk/4c/c1/4cc1ec1c7ca2ea09f208e890e915da2602f38a9c36682b4af63536513e302027.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match7Header.jpg) 
+![](https://i.ormos.uk/12/8f/128f13b62353b94c68538a4224e188707b535d6e1809d3060ebe78723f7f9a97.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_tanglecord.jpg)
+ ![](https://i.ormos.uk/1e/e6/1ee68c272128fdfdacb41431e9f104dda4a147fc94eab61f3703e6faac2045e3.jpg)
 
 I got to play against Bing Luke the next round in a Wall of Tanglecord mirror match. I was not sure how my deck would fare against Valakut, but it turns out that Spreading Seas and Tectonic Edge with Acidic Slimes after board are pretty good against them. More importantly, the trump of Frost Titan over Primeval Titan is pretty huge.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match7Footer.jpg) 
+![](https://i.ormos.uk/16/e5/16e55641c75afdf2cdc17c98204a2e9cbd899ec6b4ffa61906f5810246186f0a.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match8Header.jpg) 
+![](https://i.ormos.uk/15/eb/15ebca06d5abbac81d9ce0819fe0952e70846745dd67d52be57125d566606280.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_vala.jpg)
+ ![](https://i.ormos.uk/2c/01/2c0108f14ce3a0a938145d730606898bce8484f37b744600d01ec3d7cb7636fb.jpg)
 
 I won the last three rounds playing against two Caw-Blade decks—played by Jonathan Ma and Anthony Miller—sandwiched around a match-up against Paulo Cesari's Valakut list. I honestly had no idea how strong the green-blue Genesis Wave deck would be against Caw-Blade, but it was quite a favorable match-up for the deck with all the mana denial between the main deck and sideboard. My notes for the last three rounds are quite spotty as my energy level was fading pretty quickly; it was well into the evening by that point.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match8Footer.jpg) 
+![](https://i.ormos.uk/60/65/6065537d44e15566569acb135382d1b9d51272dc7b1b276e75848ab2068eab40.jpg)
 
   
 

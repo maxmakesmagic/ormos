@@ -463,7 +463,7 @@ His deck choice worked out well for him with a 19th place finish. And apart from
 
 # SIMON NIELSEN CLINCHES GOLD
 
-![](http://media.wizards.com/2018/events/gpcop18/gpcop_simon.jpg)
+![](https://i.ormos.uk/d1/b8/d1b8941839f1514edf4a1ae6a669984e4820b0816f044fceb47980332cef7c00.jpg)
 
 As the [2017-2018 premier play season](https://web.archive.org/web/20201025164218/https://magic.wizards.com/en/events/coverage/top-players/statistics/2017-18-leaderboard) was nearing its end, several pros travelled to Copenhagen in an attempt to earn extra Pro Points. All players with [30 or more match points](/nob/events/2018/gpcop18/round-15-standings) received at least one Pro Point, and among them was Grand Prix Birmingham 2018 champion Simon Nielsen.
 
@@ -471,7 +471,7 @@ The extra Pro Points he picked up would secure Gold level in the [Pro Players Cl
 
 # TIM KERNKE HAS ONE OF THE BEST GRAND PRIX DEBUTS EVER
 
-![](http://media.wizards.com/2018/events/gpcop18/gpcop_kernke.jpg)
+![](https://i.ormos.uk/24/c4/24c4110caad9f3ec3df2880316df0346c0aa47423c1a2835c9d20d6ac8a4ba4d.jpg)
 
 Tim Kernke didn't expect much from the event. It was his very first Grand Prix ever, and he didn't get his hopes up after starting 3-2. But then he just kept winning.
 
@@ -479,7 +479,7 @@ After winning 10 straight matches in a row, he advanced to the Top 8, earning hi
 
 # TOBIAS MAURER TAKES THE TROPHY WITH MONO-RED AGGRO
 
-![](http://media.wizards.com/2018/events/gpcop18/gpcop_trophy.jpg)
+![](https://i.ormos.uk/11/2b/112bd2de375da332977e75cfec87663f35f1a1d774d633b70554832cceef11d8.jpg)
 
 Tobias Maurer, a 31-year-old project coordinator from Mannheim, Germany, took the trophy with Mono-Red Aggro. The overall strategy of the deck is well-known by now, and Maurer praised two cards in particular: “Goblin Chainwhirler is insane, and [Glorybringer](https://web.archive.org/web/20180610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) won me a lot of games."
 

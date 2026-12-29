@@ -67,7 +67,7 @@ However, even before his first successes in professional *Magic*, Black had long
 
 It wasn't until the 2013-14 Premier Play season, however, that Black's career as a professional *Magic* began to truly take off. After going on a tear in the Grand Prix circuit following his semifinals finish at Pro Tour *Theros*, Black was a quick favorite to be one of the 2014 World Championship competitors. There, he battled to a very close Top 4 cut. This season was hardly different, as Black put up consistent numbers all year and was one of the names in the Player of the Year race heading into Pro Tour *Magic Origins*.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_black.jpg)  
+![](https://i.ormos.uk/6e/ba/6eba684ea3c7f9057049ea259c65186675575bb242f00b97afe8cffde7f73764.jpg)\
 *2015 World Championship Competitor Samuel Black*
 
 Speaking of origins, Black's beginnings with *Magic* happened at a young age, long before his origins with the Pro Tour.

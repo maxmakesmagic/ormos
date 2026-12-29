@@ -55,32 +55,32 @@ render_recovery: []
 ---
 # What card are you most looking forward to playing at the Prerelease next weekend, and where will you be playing?
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Hau-Shan_Huang.jpg)  
+![](https://i.ormos.uk/96/9a/969a767493a624c0acb27b6c6aa1ee08720db8a8e015b0294e2981cd9e60b299.jpg)\
 **Huang Hao-shan:** [Dragonlord Atarka](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), at Fight for Fun in Taichung, Taiwan. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Patty_Robertson.jpg)  
+![](https://i.ormos.uk/b1/79/b1795a1fa8656639935f6f64bf4a8b240ef8c95d7de4176a41ef55de67cc346c.jpg)\
 **Patty Robertson:** [Dragon Fodder](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder), but I haven’t decided which store I’ll be playing at yet. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Joseph_Sclauzero.jpg)  
+![](https://i.ormos.uk/bc/39/bc39d43ec6934ae3abdd8c783d2fb1913b6822e02acacca9aba737d63beac6e6.jpg)\
 **Joseph Sclauzero:** [Dragonlord Silumgar](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar), at Infinity Games in Adelaide, South Australia. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Paul_Jackson.jpg)  
+![](https://i.ormos.uk/50/62/50621e8126cd5875ea162af5a90389d3d533ec58fe06ecdfd6d04ee69d57d68a.jpg)\
 **Paul Jackson:** [Pacifism](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), at Good Games Cannington, Western Australia. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Isaac_Egan.jpg)  
+![](https://i.ormos.uk/0a/bf/0abf830fb7400489baa2171ed864b2bf7f2810aa37415b8603df40500d376e2a.jpg)\
 **Isaac Egan:** Anything that’s good in 2-Headed Giant, and at Good Games Russell Alphey (officially known as Good Games Melbourne), in Melbourne, Victoria. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpauc15/QQ2_Don_van_Ravenzwaiij.jpg)  
+![](https://i.ormos.uk/d2/6e/d26e94f248a8754acf03e0f84c2f0e5fb6f550127a1895baa47bbe7b54de3631.jpg)\
 **Don van Ravenswaaij:** I’m flying out to The Netherlands to visit family before Pro Tour Brussels, so I suspect I won’t have time to attend a Prerelease, but I will play it on *Magic Online* before the Pro Tour. 
 
 *   [Complete coverage of Grand Prix Auckland](https://web.archive.org/web/20150314000000/http://magic.wizards.com/node/353206)

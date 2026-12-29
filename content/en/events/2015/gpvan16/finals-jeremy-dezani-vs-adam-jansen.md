@@ -60,7 +60,7 @@ Unlike many blue-red decks in Oath of the Gatewatch Limited, Jansen made a point
 
 Players shuffled in silence as Dezani was not one to say much. Jansen snap kept his seven card hand while Dezani took a mulligan after some thought. After keeping his six, the game was underway.
 
-![](http://media.wizards.com/2016/events/gpvan16/Finals---Jansen-&-Dezani.jpg)
+![](https://i.ormos.uk/09/63/0963efe2f22f00bb65759d9dc3facceed5ae33c8792a27cddd5e439e4ae8cbe4.jpg)
 
 **The Games**
 
@@ -70,7 +70,7 @@ Jansen continued to have two-spell turns and gained card after card from Jori En
 
 This time it was Jansen's turn to take a mulligan. After a keep of six cards and a scry to the bottom the second game was ready to begin.
 
-![](http://media.wizards.com/2016/events/gpvan16/Finals---Jansen.jpg)
+![](https://i.ormos.uk/98/e9/98e96ca6cb8ed1bdd95f54b8cd1e30d5ec743abb3a1db9753ab945eda88be07a.jpg)
 
 Dezani came out strong after electing to play. [Reckless Cohort](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Cohort) into [Kozilek's Sentinel](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Sentinel) was the start while Jansen could only play lands and pass for the first three turns. Finally he deployed a [Gravity Negator](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravity+Negator) but an [Expedition Raptor](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Raptor) from Dezani allowed him to push the attackers through. Jansen didn't have many options and was forced to use a [Press into Service](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Press+into+Service) on the Raptor just to put a counter on his Negator and attack for two. The new 3/4 Negator provided Jansen with some defense but it wasn't enough to stop Dezani from pushing everything into the red zone. Jansen only found lands on the top of his deck and soon they were on to Game 3.
 
@@ -80,7 +80,7 @@ Dezani was finally able to attack with his Commando but a turn later a 2/3 [Vala
 
 Jansen finally drew a spell, and a good one at that. [Eldrazi Skyspawner](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner) entered the battlefield which created another Scion token. The threat of activating [Valakut Invoker](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Invoker) was now there and Jeremy had to be careful if he were to play around it.
 
-![](http://media.wizards.com/2016/events/gpvan16/Finals---Dezani.jpg)
+![](https://i.ormos.uk/84/7e/847e43a77e4ef2a1f173b69a1f062a8d1897e5baf682996a039a2aa1a4a3bc3e.jpg)
 
 This didn't stop Dezani from attacking with his [Belligerent Whiptail](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belligerent+Whiptail). He triggered its landfall giving it first strike, and Jansen wasn't ready to throw away his Scions in order to activate the Invoker. Jansen wasn't out of it yet as he played his seventh land. The window was closing for Dezani. He had to close the game quickly or else he would just slowly lose his board to the Invoker. He made an attack with all of his creatures which included a pair of Ally tokens, the Whiptail, [Maw of Kozilek](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maw+of+Kozilek), [Makindi Aeronaut](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Aeronaut) and [Zada's Commando](https://web.archive.org/web/20160201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zada%27s+Commando).
 

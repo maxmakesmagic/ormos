@@ -72,7 +72,7 @@ Pity, because with *Eldritch Moon* entering the fray very soon, we'll be seeing 
 
 This weekend in São Paulo, we celebrate that largest Team event to ever have been held in Brazil. What is the primary force that drives the growth of the community, for it to grow into such strengths today?
 
-![](http://media.wizards.com/2016/events/gpsao16/m_gpSaoPaulo16_D2_T5Moments_M4.jpg)
+![](https://i.ormos.uk/cf/a0/cfa00fad6c295402f28dece73f337f3b4966b46953ec6385a7a700b12a9c059f.jpg)
 
 Being far away from home and on-site allows me to explore the close-knitted bonds and the diversity that we embrace to further widen our horizons. Not that this is my first time here, but this weekend was truly and eye-opening experience, because especially at a Team event, you see more about people and appreciate the bonds between them than you usually do, with every match being so high-spirited and engaging.
 
@@ -82,7 +82,7 @@ Grand Prix São Paulo also happens to be one of the biggest Brazilian Grand Prix
 
 ### 3\. Shaheen Soorani makes his first Grand Prix Top 8 and levels up together with Pascal Maynard.
 
-![](http://media.wizards.com/2016/events/gpsao16/m_gpSaoPaulo16_D2_T5Moments_M3.JPG)  
+![](https://i.ormos.uk/c1/88/c1882cc6a8bd86fed5a6164548394bd047ded2dff67934b9911a9debfce76d82.jpg)\
  Brian Braun-Duin and Pascal Maynard, giving Shaheen Soorani a hilarious glare of derision.
 
 Shaheen Soorani has been playing *Magic* for a long, long time. You've seen him around, you've seen his works and he's racked up so many achievements on the StarCityGames circuit. Despite being such a well-respected member of the community, he has never actually made the Top 8 of a Premier Event.
@@ -101,7 +101,7 @@ Two teammates leveling up at the same time. Ding! What could be sweeter? But wai
 
 This might be one of the most exciting moments of Grand Prix São Paulo, but I don't think Reid Duke will be super thrilled to hear that two of his biggest competitors in the race for Grand Prix Master have just widened the gap. Right now, Duke will need to come in at least second place at the final Grand Prix weekend, and still hope that Saito and Braun-Duin crashes out!
 
-![](http://media.wizards.com/2016/events/gpsao16/m_gpSaoPaulo16_D2_T5Moments_M2.jpg)
+![](https://i.ormos.uk/89/ed/89ed08728de101ee8f138f9c697d2a976218fd16ad9edb79a88baa034c63d279.jpg)
 
 Tomoharu Saito missed out on the Top 4 by a 0.02% margin on the tiebreakers, and the spot went to the eventual Champions. For his efforts, however, he picked up 3 Pro Points for finishing 11-3 and has teammates Michael Bonde and Thiago Rodrigues to thank for that. "Team Capybara is not just cute, it's also very good. I'm thankful for this weekend and I'll see everyone at Sydney. Just need to keep racing!"
 
@@ -113,7 +113,7 @@ However, Brian Braun-Duin went one up and cracked the Top 4! Despite being elimi
 
 Carlos Romao remains the only Brazilian World Champion to this day, and has always been a beacon of inspiration for the Brazilian *Magic* Community. He earned that honor in 2002, but has never really stopped playing since. This performance makes his 8th Grand Prix Top 8 and 4th Grand Prix win.
 
-![](http://media.wizards.com/2016/events/gpsao16/m_gpSaoPaulo16_D2_T5Moments_M1.jpg)
+![](https://i.ormos.uk/2c/8d/2c8d33a6f8ac691341f20c0495a3970e5cf7a404820a122dd11227c9882d8637.jpg)
 
 Still, he couldn't have done so without Eloi Pattaro and Francisco Barciella, who fought by his side all weekend. Winning a Grand Prix is great, but it is always sweeter when you achieve it with your lifelong friends. Ask anyone who has ever won a Team Event! Pattaro said that he chose Romao as a teammate not because of his *Magic* achievements (liar!), but because Romao and Barciella were the best possible company for going to Hawaii with.
 

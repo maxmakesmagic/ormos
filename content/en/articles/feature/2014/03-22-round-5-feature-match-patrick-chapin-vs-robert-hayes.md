@@ -95,7 +95,7 @@ Hayse may have made a mistake by trading off his [Lifebane Zombie](https://web.a
 
 Or was it? Hold that thought for a moment.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/r5_hayes.JPG)  
+![](https://i.ormos.uk/ea/5a/ea5acf0880715a90c8aeb86b5cadfa7824cba14596d98e6016f1488d05b270fe.jpg)\
 *Hayes started trading creatures for [Pack Rat](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) tokens early on. Mistake..or genius?* 
 
  
@@ -112,7 +112,7 @@ Now with more room to work, Hayes cast Obzedat to go with his [Desecration Demon
 
 Picking up where he left off in the first game, Chapin once again fired off a first turn [Thoughtseize](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), proactively stripping a problematic [Blood Baron of Vizkopa](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa), but spotting [Elspeth, Sun's Champion](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion), [Bile Blight](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) and [Desecration Demon](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) along the way. Two turns later a [Lifebane Zombie](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie)—now with no targets—revealed Hayes had simply drawn more land.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/r5_chapin.JPG)  
+![](https://i.ormos.uk/71/27/71273209274244f8e40e896be4701bb9a725b2070dc677b0348a5c4b8bfe8d33.jpg)\
 *The answer to [Blood Baron of Vizkopa](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa) was so close Chapin could touch it...if only he could actually use it.* 
 
  

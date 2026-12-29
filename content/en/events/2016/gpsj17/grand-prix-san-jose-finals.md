@@ -66,7 +66,7 @@ Both players were extremely jovial with each other, and all the happier for it.
 
 The two laughed, shuffled up, and played the final match of the weekend.
 
-![](http://media.wizards.com/2017/events/gpsj17/f_Finals---Asbach.jpg)
+![](https://i.ormos.uk/4b/69/4b69ee3f0a03bdca9f5a6e2546b4dc58e4e44112774c080883a26f707459eb26.jpg)
 
 **The Games**
 
@@ -92,7 +92,7 @@ As they shuffled for the second game, Hausman-Cohen mused, “You know, if you b
 
 “Oh man, you could be my nemesis. I’ve never had a nemesis before!"
 
-![](http://media.wizards.com/2017/events/gpsj17/f_Finals---Ari-Hausman-Cohen.jpg)
+![](https://i.ormos.uk/92/b1/92b19e58a0ab7b04b37f13a4db2e1a743447b84a399e50ecee50b7027cbe29f2.jpg)
 
 The two were both excited by this idea, then they readied for the second game.
 
@@ -116,6 +116,6 @@ It was a sad sight seeing at all Ari’s creatures on the ground, unable to help
 
 Hausman-Cohen fought valiantly, but it was death from above. In a few turns he extended his hand to Asbach in defeat. It looks like Ari Hausman-Cohen has a new nemesis.
 
-![](http://media.wizards.com/2017/events/gpsj17/f_Asbach-Trophy.jpg)
+![](https://i.ormos.uk/97/ba/97ba5fe6731b033b55e2b077b287ae56d3a1096a4341a9649922d2259dc34cc2.jpg)
 
 **John Asbach has won Grand Prix San Jose, defeating Ari Hausman-Cohen, 2-0!**

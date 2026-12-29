@@ -60,7 +60,7 @@ When Abou Omar summoned a second [Aven Battle Priest](https://web.archive.org/we
 
 Abou Omar himself had a couple of rarer cards up his sleeves too. First, [Nissa, Vastwood Seer](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) turned into [Nissa, Sage Animist](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist), then [Gideon's Phalanx](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Phalanx) finally gave him enough creatures to overwhelm Telarov's defenses.
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_s1_abouomar.jpg)  
+![](https://i.ormos.uk/f4/c8/f4c8bbbe4ddcc2cf69a2e3532477df2f3cd6b50906ba5917e3d609b2aa7ff1b9.jpg)\
 *Ashraf Abou Omar* 
 
 **Ashraf Abou Omar 1-0 Aleksa Telarov** 
@@ -71,7 +71,7 @@ Abou Omar took to the air with [Stalwart Aven](https://web.archive.org/web/20150
 
 When Abou Omar found his sixth land he already had to use his [Akroan Jailer](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Jailer) instead of developing his board. He might have still pulled out of his predicament if he had drawn another land right away to cast [Gideon's Phalanx](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Phalanx) with spell mastery, but he didn't.
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_s1_telarov.jpg)  
+![](https://i.ormos.uk/24/f2/24f28d99110e6fbcce51ed0dc028a829d67ed27c04fee63e7a12205353665710.jpg)\
 *Aleksa Telarov* 
 
 **Ashraf Abou Omar 1-1 Aleksa Telarov** 

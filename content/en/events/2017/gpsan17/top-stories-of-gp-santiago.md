@@ -87,7 +87,7 @@ Ultimately, Temur [Aetherworks Marvel](https://web.archive.org/web/2017052100000
 
 [Yesterday](/en/events/2017/gpsan17/gp-santiago-2017-day-1-highlights), Gold pro Pedro Carvalho showed up with an interesting Red-Green energy deck that, as he claimed, had a good matchup against Temur [Aetherworks Marvel](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel). Carvalho put up a lackluster, yet winning record, but Chile's Ignacio Saez played a similar deck to a performance deserving of Rhonas' favors.
 
-![](http://media.wizards.com/2017/events/gpsan17/m_Ignacio-Saez.jpg)
+![](https://i.ormos.uk/df/ac/dfac80b2e86d8865fdcdf4382fab6777683d4998c5ef19d609a5ae7c6ab0bdb8.jpg)
 
 Piloting one of the most unique decks in the Top 8, Saez had crushed [Aetherworks Marvel](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) decks all weekend, and he told me that the deck is a big favorite in that matchup. Given that he had been playing [Electrostatic Pummeler](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Pummeler) decks before *Amonkhet*, his judgment was backed up by a lot of relevant experience.
 
@@ -191,7 +191,7 @@ In his quarterfinals against Javier Luna, Guillherme Merjam showed the key behin
 
 Platinum Pro Thiago Saporito from Brazil missed Mother's Day because he was competing at Pro Tour *Amonkhet* in Nashville. But he made up for it by taking her on a trip to Santiago!
 
-![](http://media.wizards.com/2017/events/gpsan17/m_Saporito-family.jpg)
+![](https://i.ormos.uk/63/10/63100060e73b877308edfccb482effaea575638b94713888e8c3638b108a388e.jpg)
 
 While she went to visit the city with some newly made friends from the Grand Prix, Thiago posted a very respectable 12th-place finish. It was a good weekend for the family!  
   
@@ -211,18 +211,18 @@ Grand Prix events offer something for everyone. In the [Day 1 Highlights](/en/ev
 
 The Top 8 featured a mix between relative newcomers and veteran pros from five different countries.
 
-![](http://media.wizards.com/2017/events/gpsan17/m_Top-8-group.jpg)
+![](https://i.ormos.uk/24/53/2453a948999fee9771601395b83c094165656426981d79b68ac9026d904021d4.jpg)
 
 After several hard-fought matches, the finals featured a Temur Aetherworks mirror between Polish Gold level pro Grzegorz Kowalski and Argentina's Mauro Sasso in his first Grand Prix Top 8.
 
 To reach the finals, Kowalski had to reschedule his flight home, and he had bested Daniel Vega in a marathon semifinals by hitting a one-outer: [Rogue Refiner](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner) into [Aetherworks Marvel](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) into [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger). Sasso, meanwhile, had triumphed over Guillherme Merjam's Mono-Black Zombies in his semifinal match, and he was cheered on by a large group of countrymen who were watching from the sidelines.
 
-![](http://media.wizards.com/2017/events/gpsan17/m_Finals-match.jpg)
+![](https://i.ormos.uk/4c/7d/4c7d752cfd2696249ea21e37103c4b9cb0021046f7e760ed789ff9d6ab55df39.jpg)
 
 In the first game of the finals, both players had a bunch of energy generators ([Woodweaver's Puzzleknot](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot) for Kowalski; [Rogue Refiner](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner) and [Whirler Virtuoso](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) for Sasso) but only one of two players had the [Aetherworks Marvel](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) to use all that energy. Sasso spun the wheel, found [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) in his top six cards, and that was good enough to take the first game.
 
 In the second game, the first couple of turns saw a seemingly never-ending exchange of resources. Creatures traded for creatures and removal spells; [Aetherworks Marvel](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) traded for [Dissenter's Deliverance](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissenter%27s+Deliverance); [Negate](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) countered a [Glimmer of Genius](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius), and no player appeared to be getting an edge. But what did accumulate were energy counters—both players got into the double digits. When Sasso found [Whirler Virtuoso](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) as an energy sink, he made five Thopters and started attacking. Kowalski didn't have a good answer to deal with that aerial assault, and when [Woodweaver's Puzzleknot](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot) brought two more Thopters, Kowalski extended his hand in defeat.
 
-![](http://media.wizards.com/2017/events/gpsan17/m_Mauro-Sasso-and-friends.jpg)
+![](https://i.ormos.uk/0c/9b/0c9bf4d8120a49e24cb68736841374a5625f974166807d1e0ebe0fb80e6f9299.jpg)
 
 **Congratulations again to Mauro Sasso, your Grand Prix Santiago 2017 champion!**

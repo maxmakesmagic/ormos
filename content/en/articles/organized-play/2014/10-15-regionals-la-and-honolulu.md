@@ -76,7 +76,7 @@ A couple of reminders:
 *   The Preliminary PTQs and Regional PTQs for this round will put players on the path to qualify for the Pro Tour in Vancouver, BC, which takes place July 31–August 2, 2015. This will run during the regular Pro Tour Qualifier round that qualifies for the Pro Tour in Brussels, which takes place April 10–12, 2015. Information on that PTQ round will be available by the end of the week. For a refresher on how the seasons overlap, [please refer to the original announcement](/en/articles/feature/2014/07-29-the-new-path-to-the-pro-tour) for the new PTQ system.
 *   The promo for participating in a Regional PTQ during 2015 is [Liliana of the Veil](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil).
 
-![](http://media.wizards.com/2014/images/daily/op20141015_rptqpromo.jpg)
+![](https://i.ormos.uk/f6/51/f65122c2e21e02d56173a1c12bc9498a650695b5e64f728ea3603c27da20af08.jpg)
 
 Win a Preliminary Pro Tour Qualifier from December 6, 2014, through February 22, 2015, and when you compete in that round's Regional PTQ, you'll get one of these!
 
@@ -92,7 +92,7 @@ Public transit via bus is an alternative. You can get routes and directions via 
 
 Main event registration for GP Los Angeles is limited to 2016 players, so if you're thinking about going, we recommend you preregister as soon as possible to secure your spot. Remember, all players who register for the main event will receive this exclusive playmat!
 
-![](http://media.wizards.com/2014/images/daily/op20141015_GPLAPlaymat.jpg)
+![](https://i.ormos.uk/7f/75/7f75ddc7f3b9d9e561acf897883b644e13f3f268a8d96fbae28afb70ee3f416c.jpg)
 
 Now, where were we?...oh right, there was a Pro Tour last weekend!
 
@@ -116,5 +116,5 @@ If you missed last weekend's Pro Tour coverage, don't forget to check it out. Th
 
 And once again, congratulation to last weekend's Pro Tour winner: Ari Lax!
 
-![](http://media.wizards.com/2014/events/ptktk/ari_winner.jpg)  
+![](https://i.ormos.uk/f4/79/f479cd6d7430500f7b3b65c9470f7c23d9ad3f808ea38261fc2d72ebbb666988.jpg)\
 *PT Khans of Tarkir Winner Ari Lax*

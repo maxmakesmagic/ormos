@@ -67,7 +67,7 @@ This morning, Dean had his chance for revenge. Turtenwald struggled with mana is
 
 His opponent, Takimura Kazuyuki, has long dreamed of making it to the Sunday stage. Takimura made it to Silver last year, but this weekend catapults him into an entirely new realm of *Magic* success. Takimura is now determined to bring a trophy and $40,000 wedding present home to his fiancé.
 
-![](http://media.wizards.com/2015/events/ptbfz/sf_dean_takimura.jpg)  
+![](https://i.ormos.uk/6d/24/6d241251415de5b68d187de17d13dfaad47369d5ceae52802378c024425cd3e8.jpg)\
 *The two Pro Tour first-timers were excited to have made it thus far, but with just two more wins, a trophy would be their reward. Who would advance?*
 
 # The Games
@@ -84,7 +84,7 @@ Dean used [Dromoka's Command](https://web.archive.org/web/20151018000000/http://
 
 Takimura was still stuck on three lands and Dean seemed to be quickly pulling ahead, especially with a freshly cast [Gideon, Ally of Zendikar](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar). Takimura's [Warden of the First Tree](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) tried to pressure Gideon, but Dean could easily chump block indefinitely with tokens.
 
-![](http://media.wizards.com/2015/events/ptbfz/sf_dean.jpg)  
+![](https://i.ormos.uk/7b/4f/7b4f6591ee5d54e09b71d330c934955840116c27726b4310f212ce552cd0c495.jpg)\
 *Paul Dean was happy to be here after a near miss, as the Canadian played methodically through each of his games.*
 
 Dean's board state continued to advance with [Anafenza, the Foremost](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), but Takimura had just found a fourth land and played [Siege Rhino](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). Despite having [Siege Rhino](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), Takimura was still lacking double white to cast powerful cards that were stranded in his hand like [Gideon, Ally of Zendikar](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar).
@@ -103,7 +103,7 @@ The players quietly shuffled each other's decks before presenting and drawing se
 
 Dean was happier with his six, but Takimura deemed it necessary to go down to five, then four cards. Four were good enough to keep, but it seemed very unlikely that they would be good enough to win.
 
-![](http://media.wizards.com/2015/events/ptbfz/sf_takimura.jpg)  
+![](https://i.ormos.uk/e4/29/e429c2287d1e667d1e95e3e7c46f114a93fd220b032be3dc8d61f301630271d1.jpg)\
 *Kazuyuki Takimura was all smiles in between the games, but laser-focused once play began.*
 
 Neither player had any action for the first few turns of the game, but Dean finally did something by drawing two cards with [Abzan Charm](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm). He was unable to find a fourth land, but he did have a [Hangarback Walker](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker).

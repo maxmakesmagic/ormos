@@ -45,7 +45,7 @@ archive_source:
   sha256: 737bda289f7290908739bdfd27d8d55edae1f53eb4874b47b80c88b9acb37cb4
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/tcg/products/avr/EN_AVR_LeagueNow_InsideHeader_7ntazru2fn.jpg)
+![](https://i.ormos.uk/ba/e0/bae0539c304a81cdb31e090a7dbba7cf53032fe456d3dae5943fa7e523f3ddfc.jpg)
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <table>&#10;          <tbody><tr>&#10;            <td>&#10;              <hr>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>&#10;        <h3> Beginning May 4, 2012</h3>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox1560768560">&#10;    <img src="https://i.ormos.uk/d1/dd/d1ddf46ffb4dd4c739f30e908d859b412ae3f77eb403e693f9dc8bbf5f9d3bcf.png">&#10;    <div>Find a League Near You!</div>&#10;    <div>Find a League Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput1560768560">&#10;        &#10;        <div id="storelocatorsearchbutton1560768560"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div><hr></td>&#10;    </tr>&#10;  </tbody></table>
 

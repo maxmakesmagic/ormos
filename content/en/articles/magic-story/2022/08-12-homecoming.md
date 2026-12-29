@@ -100,7 +100,7 @@ Behind her was a man, apparently human, save for his eyes, which were a beaten g
 
 He looked like he hadn't aged a day since the first time he'd appeared to her, sweet lies in his mouth and false consideration in his words.
 
-![](https://media.wizards.com/2022/images/daily/feq4r62p7fj.jpg)
+![](https://i.ormos.uk/9e/fc/9efc0791e13e16435fce0586d684ba6a03f92c7018ed016d8c6b82adb53aaa01.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20220812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rahn%22])
 
@@ -186,7 +186,7 @@ She had no regrets. Nor would she allow them to seep into her mind as the corrup
 
 The house was unstable, she could see that clearly, and so she veered around it, moving toward the graveyard where generations of supplicants and Vess ancestors were buried.
 
-![](https://media.wizards.com/2022/images/daily/n7w82gucfn7.jpg)
+![](https://i.ormos.uk/e6/ec/e6ec9c90faad1fb86cd1e36f2681d38537008e1211c87441edceb69233fd9811.jpg)
 
 Art by: [Martina Fačková](https://web.archive.org/web/20220812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Martina%20Fa%C4%8Dkov%C3%A1%22])
 
@@ -252,7 +252,7 @@ Black smoke gathered around her hands as she focused on the place where she'd fe
 
 She was still pulling the magic to her when a figure stepped out of the trees. Her skin was the chalky white most common among the kor, and she had no hair, neither atop her head nor around her eyes, which wept constant streams of viscous black liquid. More of the liquid dripped from her left hand, seemingly seeping from her skin, and things that looked like tubes extended from her back, vanishing under her clothes.
 
-![](https://media.wizards.com/2022/images/daily/9nvp72scweg.jpg)
+![](https://i.ormos.uk/3b/33/3b332d323e10c4480014336abad8b363c4b28a1b095fad0e1904cdee931cd024.jpg)
 
 Art by: [G-host Lee](https://web.archive.org/web/20220812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22G-host%20Lee%22])
 
@@ -268,7 +268,7 @@ Death held no mysteries nor frights for Liliana: she had seen it in all its form
 
 The figures arrayed behind her had been somehow twisted out of true with their own natures, patched together from dead and living flesh at the same time, and the dead flesh did not kill the living, and the living flesh did not resurrect the dead. Connections of artificial tissue and that dripping, impossible oil held them together, silver sutures and gleaming wires, and the sight of them was repulsive and entrancing at the same time. They seemed to have been created from disparate sources, human and elf and kor and merfolk and others, dismantled and reassembled into something more efficient than the sum of its parts. All of them had claws, or fangs, or scythe-like blades where their forearms should have been. Some had extra limbs, or mandibles, and they were watching her with dispassionate eyes. Her life or death didn't matter to them. They would kill her without consideration, or regret.
 
-![](https://media.wizards.com/2022/images/daily/nf2cc9v87dv.jpg)
+![](https://i.ormos.uk/e5/b9/e5b9acee7ec735605be7e525db1bf8328b6077438de39ac70981dcb0cc938d5f.jpg)
 
 Art by: [Brock Grossman](https://web.archive.org/web/20220812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Brock%20Grossman%22])
 

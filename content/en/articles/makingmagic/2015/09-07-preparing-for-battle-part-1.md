@@ -81,7 +81,7 @@ That idea was that there was something trapped inside the plane, which was causi
 
 Yes, the *Zendikar* block ended on a cliffhanger. The Eldrazi were free. What did this mean for Zendikar and the Zendikari (the name for the inhabitants of Zendikar)? What did this mean for the Multiverse? Did the three titans stay? Did they go? Find out . . . sometime in the future. This is important, because when I was assigned the design for *Battle for Zendikar*, I knew, first and foremost, we had to resolve the cliffhanger.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_x30iUkiDp2.jpg)
+![](https://i.ormos.uk/7e/2f/7e2fc2459d0df80bed9340627aae3219c5d7575c70b64a7c3586af3abbc5cb30.jpg)
 
 [Sheer Drop](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sheer+Drop) | Art by [Clint Cearly](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
@@ -110,7 +110,7 @@ My feeling on this outcome is "been here, done that." The unsuspecting world slo
 
 **Outcome #4: The Eldrazi (or some portion of them) stayed and dominated. The Zendikari are on the verge of losing everything.**
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_ue1bN1HJym.jpg)
+![](https://i.ormos.uk/2f/02/2f021d1348b9fcb0abc8d8a8c29fe925f54dc269042e549217374996638e95d3.jpg)
 
 Art by [Jung Park](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -238,7 +238,7 @@ When he was done, Brian had brought the Eldrazi to life, but at a cost. As I sai
 
 The end result was the creation a Limited environment that was unlike any other. If you could figure out what was going on, there was all sorts of offbeat gameplay. But if you didn't, the Limited gameplay was filled with traps that would result in your deck disastrously not working. Putting a simple thing like a 2/2 creature for two in your deck, which normally was functional, became a mistake. The end result of all this is that the audience diverged greatly on *Rise of the Eldrazi*. The enfranchised Limited players *loved* it. It was different and quirky and rewarded skill. The less enfranchised players *hated* it. They didn't understand what was going on and would always lose with game states that were painfully unfun.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_NGtDLSKImk.jpg)
+![](https://i.ormos.uk/90/b9/90b9618fa23ab4f432ebf3cf0e6267e7cda2a42e0edc8669d59562477f1a53a0.jpg)
 
 [Ulamog's Crusher](https://web.archive.org/web/20150907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Crusher) | Art by [Todd Lockwood](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd+Lockwood%22%5d)
 

@@ -67,7 +67,7 @@ But only for a few seconds. At 4-2 so far on the weekend, there was still plenty
 
 The same was true for Kentaro Yamamoto, who entered the tournament looking for his fourth career Pro Tour Top 8 after his last run to the elimination rounds at Pro Tour *Magic Origins.* With four Grand Prix Top 8 appearances already in 2016—including a second-place finish at Grand Prix Kyoto—he came to Hawaii playing at the top of his game.
 
-![](http://media.wizards.com/2016/events/ptkld/r7_lax_yamamoto.jpg)  
+![](https://i.ormos.uk/93/16/9316d1c497000bef89903d87434143ca3b12a3f08e9b3f0024b09c3256b58690.jpg)\
 *While Ari Lax was looking for a repeat of his last Pro Tour in Honolulu, Kentaro Yamamoto was seeking his fourth Pro Tour Top 8 this weekend.*
 
 # The Decks
@@ -82,7 +82,7 @@ With interaction from both players low in the main deck, both knew it would be a
 
 Finally the attacks began, as Yamamoto used [Haunted Dead](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead) to bring back a [Prized Amalgam](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam) from the dead and started to apply pressure. Meanwhile, Lax was still furiously digging. He was up to 16 energy but hadn't found an [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) despite seeing 25 cards in his deck. As the beatdown continued from the zombies, he defending champion of Hawaii found his back against the ropes.
 
-![](http://media.wizards.com/2016/events/ptkld/r7_lax.jpg)  
+![](https://i.ormos.uk/d0/2f/d02fc305b58d848f15d84ade6057648376b93e7cadb4f080188a98e280388cb2.jpg)\
 *Lax looks for the fastest route to victory with his [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) deck.*
 
 That was when Marvel finally appeared. As Lax rolled the dice on his turn, [Emrakul, the Promised End](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) followed. That allowed him to trigger [Kozilek's Return](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) from his graveyard and clear Yamamoto's board as he threatened to end the game.
@@ -95,7 +95,7 @@ He had. It began with tapping both [Perpetual Timepiece](https://web.archive.org
 
 While the first game displayed the power of what a single activation of [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) could do, the second game belonged entirely to the graveyard deck. [Cathartic Reunion](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion) put [Prized Amalgam](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam) and [Advanced Stitchwing](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Advanced+Stitchwing) into the graveyard, Yamamoto returned them to play on the third turn, and a follow-up [Elder Deep-Fiend](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) kept Lax from casting anything as he died to the zombie army in a lightning-fast game.
 
-![](http://media.wizards.com/2016/events/ptkld/r7_yamamoto.jpg)  
+![](https://i.ormos.uk/db/bb/dbbb8ff20db03d7f4e384b9962f3c733167ef9986ed8c6fb0b06b14b512f4dfc.jpg)\
 *Yamamoto's deck is capable of starts so resilient that it leaves opponents with little wiggle room.*
 
 That sent the pair into a decider, one that kicked off in earnest when Yamamoto cast [Cathartic Reunion](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion) on the second turn. It was countered by a [Negate](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) from Lax, but the damage had already been done by the discard. [Haunted Dead](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead) returned along with [Prized Amalgam](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam), and the beatdown began. Again [Elder Deep-Fiend](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) [Time Walk](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk)ed Lax, and the next attack left the defending champ with just one turn to do something to claw back in.

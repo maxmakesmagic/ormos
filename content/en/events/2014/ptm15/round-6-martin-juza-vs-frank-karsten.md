@@ -66,7 +66,7 @@ I asked how it went.
 
 "Well... it turns out it's 50-50."
 
-![](http://media.wizards.com/2014/events/ptm15/r6_juza_karsten.jpg)
+![](https://i.ormos.uk/51/17/5117a81c42ee3116fb93ef9aca5973aedbecc454d6a805d8ed7838354b617bab.jpg)
 
 *Martin Juza and Hall of Famer Frank Karsten get saddled into the 75-card mirror match.*
 
@@ -88,7 +88,7 @@ Karsten led off with turn one [Sunblade Elf](https://web.archive.org/web/2014080
 
 Juza finally made up his mind and dropped Plains and [Soldier of the Pantheon](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon). Karsten hit for 2 and summoned a [Fleecemane Lion](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), hardly gangbusters in the situation. Juza played a [Temple Garden](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden) untapped and summoned [Experiment One](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One) with a shrug, earning him some gentle ribbing from Karsten about his cards being out of order.
 
-![](http://media.wizards.com/2014/events/ptm15/r6_juza.jpg)
+![](https://i.ormos.uk/a9/b2/a9b25b54beb28579647d58f035d6b3da18b0cfa9f202202ab5f164eed19d418d.jpg)
 
 *In desperate need of Pro Points, Juza hopes his deck choice will get him enough for Platinum.*
 

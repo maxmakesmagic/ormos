@@ -74,7 +74,7 @@ Without a doubt, the most memorable moment in the three-year history of the even
 
 Let's start with the defending champion country, which is led by Pro Tour *Dragons of Tarkir* Champion, Martin Dang. He will be joined on the team by last year's captain, Martin Müller, who won his way onto the team this year on the second weekend of World *Magic* Cup Qualifiers. The two players have worked together for the last two Pro Tours as members of Team Thommo—two Pro Tours that their team won, with Dang and Joel Larsson hoisting trophies.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150925_Martins.png)
+![](https://i.ormos.uk/53/ea/53ea0b93fb5595c65105fc02a05c3e386354bd65bd7ed31a23800ecd2952ff7c.png)
 
 *Martin Dang (left), Martin Müller (right)*
 
@@ -98,7 +98,7 @@ Japan, the United States, Canada, Italy, and the Netherlands were all countries 
 
 "There are a lot of very strong teams out there, with Kenji Tsumura, Alexander Hayne, Andrea Mengucci, Tom Martell, and Thomas Hendriks. All great players winning a WMCQ and joining their respective captains," said Dang before adding, "The Danes don't scare easy, so for all the teams out there, BRING IT!"
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150925_Tsumuhaynetell.png)
+![](https://i.ormos.uk/e2/8f/e28f9b8507fef879fab65b99b2805548500fa69bbb8acc736b7b099052fadc20.png)
 
 *Kenji Tsumura (left), Alexander Hayne (center), Tom Martell (right)*
 
@@ -122,7 +122,7 @@ If you were not watching the Community Cup last weekend, you missed a tournament
 
 It was an amazing event, highlighted by the players making their case before the panel of judges. All I will say is that in a *Magic* format based on a cooking show, Commander Cast co-pilot Jimmy Wong is a molecular gastronomist.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150925_Winners.jpg)
+![](https://i.ormos.uk/39/ca/39ca9f0feb4149040f31570899232635b1e4f84ad4da237819b602ff114c1b9c.jpg)
 
 The Community Cup was also the first chance we had to see *Battle for Zendikar* in action, as two of the formats were Limited using the new cards. Players got to open actual Sealed Decks on Saturday, and we had our first *Zendikar Expeditions* sighting when Gabe Reale cracked a premium foil [Hallowed Fountain](https://web.archive.org/web/20150925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) in his card pool. We also got to see the power of the awaken mechanic when Pro Tour champion Larsson opened a pair of [Planar Outburst](https://web.archive.org/web/20150925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Outburst)s in his *Battle for Zendikar* draft to close out the tournament.
 

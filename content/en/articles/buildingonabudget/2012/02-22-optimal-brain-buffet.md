@@ -129,7 +129,7 @@ Welcome to Undying Week here on **DailyMTG.com**. Undying is perhaps the best ke
 
 It might take some time, but I confidently expect cards like Strangleroot Geist to be Constructed staples for years to come. Mikaeus, the Unhallowed just made an appearance in the finals of Grand Prix Lincoln, a Modern tournament. Modern has the largest card pool of any non-eternal format, and it's clear that undying is a pretty powerful effect when a deck packing Mikaeus, the Unhallowed is good enough for a format with that kind of power level.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab183_geist.jpg) 
+![](https://i.ormos.uk/75/6d/756d0147dac4aea2d0381e05233cc9a5b862f0d63a5b4a94dbf7864dea08ba24.jpg)
 
 Strangleroot Geist | Art by [Jason Chan](https://web.archive.org/web/20120222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Chan%22])
 
@@ -259,10 +259,10 @@ Gruesome Discovery is awesome against the red-green ramp decks. I'd definitely p
 
 Tempered Steel is the most aggressive deck in the established Standard metagame. The deck managed to win the first Standard tournament where *Dark Ascension* was legal, the Star City Games Standard Open in Richmond, Virginia. Pro Tour *Dark Ascension* was not as kind to the robots, though. Many players expected a decent amount of Tempered Steel and it wasn't uncommon to see sideboards that included four Ancient Grudges. Some players even played Ancient Grudge in their main deck because of its strength against cards like Sword of War and Peace. Tempered Steel has begun to fall off the radar again and many players are cutting Ancient Grudges from their lists. This might give Tempered Steel an opportunity to come back and show everybody what the best nut draw in Standard looks like.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab183_game2.jpg) 
+![](https://i.ormos.uk/86/ce/86cedd4a1cdc0e29c257f370d9a419f60fc3ce9cb65d477b52926212cdcae0e1.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab183_memnite.jpg)
+ ![](https://i.ormos.uk/e8/87/e887030568b85cc6020d47b205509bd37962f9ac3755265a56603942be5140b9.jpg)
 
 My opponent won the roll and I kept Swamp, Swamp, Mortarpod, Geralf's Messenger, Geralf's Messenger, Lashwrithe, and Tragic Slip. My opponent played a land, then cast two Memnites and a Signal Pest. I drew a Swamp, played it, and cast Tragic Slip on the Signal Pest. My opponent attacked me for 2 and cast a Glint Hawk Idol. I drew another Swamp, played it, and cast Mortarpod. My opponent cast a Tempered Steel—I killed a Memnite in response—and followed up with an Ornithopter and attacked me for 7. I drew another Swamp, played it, and cast Geralf's Messenger. My opponent activated Glint Hawk Idol and attacked me for 9 before passing. I drew a Doom Blade and played my land. My opponent had a Dispatch on my endstep and I was dead, even with a Doom Blade in hand.
 

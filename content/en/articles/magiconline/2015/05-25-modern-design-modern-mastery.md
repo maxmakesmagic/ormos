@@ -90,15 +90,15 @@ Let me back up a step here and walk through this.
 
 When you’re presented with an optional ability in *Magic Online*, you often see a prompt that looks like this:
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img1.png)
+![](https://i.ormos.uk/f1/70/f170be3b30b8e5483e3ce73928f7610a4a2a3f1e24fdfae2d268495183600b69.png)
 
 You don’t have to use the ability. You don’t even always want to. If you have no cards in your library, for example, you *probably* don’t want to use [Abomination of Gudul](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul)’s ability. You can answer the question by clicking the appropriate button in the prompt box.
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img2.png)
+![](https://i.ormos.uk/21/84/2184aebac385cdb01b1870464d57df2ba715cd9a1675c22901ca18c032022195.png)
 
 But sometimes, like here, you always want to. If you put the [Soul’s Attendant](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%E2%80%99s+Attendant) in your deck, after all, it probably wasn’t because you wanted a 1/1 for one mana. You probably want the ability every time.
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img3.png)
+![](https://i.ormos.uk/b2/72/b27295bed37fede963e4d84b4a71acabce787eb56368bd52e2e4dc94b1e29cff.png)
 
 In situations when I always want to answer that question the same way, I can right click on the ability while it’s on the stack and select the “always yes” option. That way, when the trigger begins to resolve, I don’t even need to think about it and it’ll just happen. If you select “always yield” as well, you won’t even need to worry about your triggers except to put them onto the stack.
 
@@ -108,7 +108,7 @@ None of that is new, but it’s worth reviewing.
 
 And now we come back to the *Modern Masters 2015* change to graft. If you know that you’re always going to make the same decision, it’s worth considering the option to automate that. Normally, you don’t want to hand one of your opponent’s creatures a +1/+1 counter, but you might put them on your own. The problem in the current interface is that while both positions make sense, it’s both yes and no and you can only choose one. The new option lets you choose both:
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img4.png)
+![](https://i.ormos.uk/a6/e2/a6e2dde13bdf13c0899e95f54b0990aa7030c27142767a92b10a65a600d10582.png)
 
 Now you can automatically say no—selectively—to graft triggers that would move a counter to one of your opponent’s creatures. Combined with auto-yielding to the trigger, this can save you a lot of time on your round clock!
 
@@ -122,7 +122,7 @@ Five years ago, *Rise of the Eldrazi* introduced a new kind of token creature, p
 
 Previously on *Magic Online*, when you used any of those fourteen cards, you ended up with one of the three Spawn tokens at random. The goal was to make sure that playing with Spawn-generating cards was fun, and a little bit of randomness in the way that you see these tokens is certainly fun.
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img5.png)
+![](https://i.ormos.uk/83/90/8390acaa97b451fffa0a7d9eacb9c55d693a8d253d287f3d38798c206842b6e2.png)
 
 From left: Eldrazi Spawn of the Ulamog, Emrakul, and Kozilek lineages.
 
@@ -148,11 +148,11 @@ And not for nothing, it’s also more accurate to the rules of *Magic*, which is
 
 Two, the prompt box was updated to match the convention we use today: *Magic* instructions, followed by italic reminder text to describe the interface. Here’s that new prompt box *(this text speaks for itself)*:
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img6.png)
+![](https://i.ormos.uk/7f/d8/7fd81511b5d222591a888f52adbd0150eaa66da4273d2501a532576cede34ae4.png)
 
 Three, and saving the best for last, let me first paint a picture for you: You attack with a [Thrummingbird](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrummingbird). It’s a common in this set, so it’s probably going to happen once or twice.
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img7.png)
+![](https://i.ormos.uk/26/bf/26bf1eca5af8f9a6807f7c4db2e0aab0fff7b650dc8dc929d57cb3e2d25422f2.png)
 
 There are a number of indicators that it’s attacking, including that characteristic red glow indicating that the creature is attacking. It’s not the only sign, though. The creature also slides forward to partially be in the “red zone,” and an arrow appears on mouseover, indicating what player or planeswalker is being attacked. The client needs to be very clear what’s attacking, because that’s a portion of the game that can least afford ambiguity.
 
@@ -164,7 +164,7 @@ This isn’t just about proliferate, but it highlights the problem well by highl
 
 So here’s what that looks like now:
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img8.png)
+![](https://i.ormos.uk/a4/5b/a45b7758d583f297282caa584509cedf689c4359d5e0d0ce3c067013c3582db1.png)
 
 Selection has shifted from a red glow to a green glow. More than that, the intensity of the glow is pretty different, so our red-green colorblind fans will also be able to tell them apart. And that’s the important thing: allowing both states of highlighting to exist. The red carries the message that a creature is attacking through the combat phase, and the green is used only during the specific decision-making process. This applies to all selection steps, from proliferate to delve to resolving an opponent’s [Mind Rot](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) and discarding a few cards.
 
@@ -178,7 +178,7 @@ Here’s a riddle for you: How many abilities in a menu is too many?
 
 I think this is too many:
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img9.png)
+![](https://i.ormos.uk/ab/1b/ab1b4fcc9a906ab462b14a483c123e8de5e20d742ccc67defe5fc97b2ad9e9d6.png)
 
 There’s not a lot to say here about the design of this interface, except that searching large lists is frustrating and it’s hard for me to come up with a lot of scenarios in which it’s worth asking players to go through that process. (It doesn’t help that those aren’t in the right color pair order, but maybe that’s just me.)
 
@@ -188,7 +188,7 @@ To get around presenting a huge cluttered menu, we’ve updated the way that [Sm
 
 And the right-click menu is down to a single item: the same ability as on the card.
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img10.png)
+![](https://i.ormos.uk/b0/19/b0197981f277734b2a65864f6db947d19009ad3785161059b5b797ff9069cbec.png)
 
 * * *
 
@@ -196,11 +196,11 @@ And the right-click menu is down to a single item: the same ability as on the ca
 
 So “teeming with a lot of news” might be overstating things, but there are two small updates to the interface for [Incandescent Soulstoke](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incandescent+Soulstoke) to bring it in line with modern *Magic Online* design sensibilities: One, the prompt box text now specifies what you’re supposed to do when the ability resolves. You probably already wanted to put an Elemental creature card onto the battlefield, but this makes it explicit.
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img11.png)
+![](https://i.ormos.uk/ac/91/ac9186db3d809aa2ed2619f57df1a31c75fcb579661255dc06f3f1a1f5066270.png)
 
 Assume you say yes and click a [Smokebraider](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider) in your hand to put onto the battlefield. Previously, there was no indication which card was put onto the battlefield this way. Now, however, if you look in your Effects area, indicated by the shield icon, you (and your opponent!) might then see this waiting around reminding you which card is going to be sacrificed when that delayed trigger resolves. The blue text “haste” is helpful, but there are a lot of ways to put that word in blue text on a creature.
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img12.png)
+![](https://i.ormos.uk/4e/a5/4ea5db3dff419cdeddb847fa6b2d37a4c06f9b82351c9c2bae21fa26bb17cf19.png)
 
 This delayed trigger is unambiguous and clear about what’s going to happen to this [Smokebraider](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider). Poor [Smokebraider](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider).
 
@@ -212,7 +212,7 @@ Sometimes you just need to make the rhyme work. Sorry. I don’t have much on [K
 
 So I’ll just leave you with a screenshot of a [Groodion](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397818). [Groodions](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397818) are awesome. And look at those shiny targeting comments! It’s super clear what that lil’ guy is doing!
 
-![](http://media.wizards.com/2015/mtgo/5-25-2015_img13.png)
+![](https://i.ormos.uk/da/68/da68181f87da2755df28bf2ae88eaaa11f9142e137b6ee442c48b34d63752f85.png)
 
 Until next set, may your choices always be clear and your [Groodions](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397818) always be drooling.
 

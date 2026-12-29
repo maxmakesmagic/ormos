@@ -69,7 +69,7 @@ render_recovery:
 ---
 had the pleasure of spending a good deal of this past weekend with the infamous rogue deckbuilder Conley Woods. Conley was happy to show off his latest brew for Standard. I quickly noticed that the list could easily be made into a budget deck if I swapped a few cards in and out. The deck looked unique, fun, and competitive. It seemed like a perfect deck to showcase for the column.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab144_cross1.jpg)
+![](https://i.ormos.uk/00/b7/00b759caf8e13718527bdb089fc80f653e43a18f71b93d50dca5922997e6b6a4.jpg)
 
 Last summer a few players took U.S. Nationals by storm when they played an aggro life-gain deck known as Soul Sisters. The deck used Soul Warden and Soul's Attendant alongside cards like Serra Ascendant and Ajani's Pridemate. It seems strange, but an aggressive life-gain deck was probably the premier aggro deck of the tournament.
 
@@ -89,7 +89,7 @@ How do we gain an arbitrarily large amount of life? First we need a Suture Pries
 
 This combo has been discussed at length by amazing deckbuilders like Patrick Chapin. Most people have attempted to put the combo into Birthing Pod decks. However, our deck, like Conley's, is attempting to be as aggressive as we can possibly be. The combo is more of a Plan C. Conveniently, every piece of the combo is an excellent spell entirely on its own.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab144_exarch.jpg)
+![](https://i.ormos.uk/05/21/0521aba5249ab5fc42181cb30fa90d549c80851a349c28f7fc956673cc9dda31.jpg)
 
 Inquisitor Exarch serves double duty here. The life-gain ability can actually be used aggressively and the other ability gives white decks reach—in this context, the ability to close out a game even if the opponent stabilizes, something they've never really had access to. Reach usually refers to burn spells in an aggressive strategy. Once your opponent has successfully stabilized after your early creature onslaught they're usually at a very low life total. A card like Inquisitor Exarch allows us to go "over the top" and attack our opponent's life total without getting in the red zone.
 
@@ -185,14 +185,14 @@ Here's the final sideboard.
 
 I played a match with the deck to see how it fared against one of the most popular decks in the current standard format. *New Phyrexia* isn't quite on **Magic Online** yet, so getting in a lot of testing games is somewhat difficult.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab144_match1Header.jpg)
+![](https://i.ormos.uk/02/2e/022ece3bf323df4137c26c472c4de64db743ed4d4b62403426c2a481b98edcac.jpg)
 
 Before I begin, I'd like to explain why this is such a good match-up. Deceiver Exarch only has 1 power. This means your opponent cannot actually combo you when you have a Soul's Attendant or Suture Priest on the battlefield. Each Deceiver Exarch token that's made will net you a life. Your opponent can make thousands of 1/4s, but you're going to break even on life regardless. If you happen to have a Suture Priest, then your opponents will actually kill themselves if they attempt to combo.
 
-![](http://media.wizards.com/images/magic/daily/boab/gameOne.jpg)
+![](https://i.ormos.uk/b2/0b/b20b50a8985b1a4e93da73036f748cfe81ebf42c57e02a9876a13404c095a08a.jpg)
 
   
-![](http://media.wizards.com/images/magic/daily/boab/boab144_spellskite.jpg)
+![](https://i.ormos.uk/8c/56/8c563d97af645af3e287ee20c6d63d4f7c2677a2f1a9b91970c5d71676a80e47.jpg)
 
 I win the roll and keep 2 Plains, Glimmerpost, Soul's Attendant, 2 Ajani's Pridemate, and Leonin Relic-Warder. I played my Plains, cast Soul's Attendant, and passed the turn. My opponent played a Blackcleave Cliffs, cast Duress, whiffed, and passed the turn. I drew Divine Offering, played a Plains, cast Ajani's Pridemate, triggered my Soul's Attendant, went to 21, made my Pridemate a 3/3, attacked for 1 with the Attendant, and passed the turn. My opponent played a Darkslick Shores and cast a Spellskite before passing back. I went to 22, and my Pridemate became a 4/4.
 
@@ -203,7 +203,7 @@ I drew a Serra Ascendant, cast Ajani's Pridemate, went to 23 and made my first P
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg)
 
   
-![](http://media.wizards.com/images/magic/daily/boab/boab144_slagstorm.jpg)
+![](https://i.ormos.uk/92/17/9217117d5aad5694003b7829adb644ae8b801450714dac7bc01e648fbb4721f1.jpg)
 
 I kept Kabira Crossroads, 2 Plains, Glimmerpost, 2 Suture Priest, Leonin Relic-Warder. My opponent played a Creeping Tar Pit and passed the turn. I drew a Serra Ascendant, played my Plains, cast the Serra Ascendant, and passed the turn. My opponent cast an Inquisition of Kozilek, took a Suture Priest, played another Creeping Tar Pit, and passed the turn. I drew Brave the Elements, attacked for 1, played another Plains, cast Suture Priest, and passed the turn. My opponent cast Preordain, left one card on top, played Lavaclaw Reaches, and passed the turn. I drew another Serra Ascendant, cast it, played Kabira Crossroads, and attacked, going up to 26 and putting my opponent at 18. My opponent untapped, cast Preordain, played a Scalding Tarn, cracked it for a Mountain, and cast Slagstorm, I cast Brave the Elements naming red. My opponent passed. I drew an Ajani's Pridemate, cast Suture Priest, played Glimmerpost, cast Ajani's Pridemate, going to 30, making the Pridemate a 4/4, and attacked for 13, knocking my opponent to 5. My opponent had another Slagstorm, but it wasn't enough to deal with the gigantic monsters I had created with my life gain.
 

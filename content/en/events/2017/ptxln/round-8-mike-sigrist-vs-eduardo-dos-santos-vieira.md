@@ -65,7 +65,7 @@ Across from him sat Team ChannelFireball's Mike Sigrist. Two Pro Tour Top 8s, an
 
 Sigrist was on the Four-Color Energy deck that was omnipresent in the field, while Vieira was hoping to go under the bigger deck with a Green-White Aggro deck that he and fellow Brazilian Willy Edel called "*Ixalan* Zoo." It had Cats, Jackals, Merfolk, Dinosaurs, and Renegades. It's a Standard menagerie. Lots of the game would be determined by whether Sigrist could simultaneously stave off aggression, while putting enough pressure back on Vieira to threaten his life total—a difficult rope to walk.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171103-1530.jpg)  
+![](https://i.ormos.uk/a7/68/a7681f7e990d34cf810b0d2e2a30373d0ce6a2712c0ae0cf574a99a1503a0a65.jpg)\
 *Eduardo dos Santos Vieira needed to stay aggressive to stay in the game.*
 
 In the first game, Vieira was on the play and opened with two [Adanto Vanguard](https://web.archive.org/web/20171103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adanto+Vanguard)s. It was a strong offense against Sigrist, who's only early defense was [Abrade](https://web.archive.org/web/20171103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) and [Magma Spray](https://web.archive.org/web/20171103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray). And this all-out-attack plan was just what Vieira needed, as he was stranded on two lands without a Forest in sight—Vanguards, ho!
@@ -80,7 +80,7 @@ The board positions signaled how the game was going. A lonely [Sacred Cat](https
 
 Sigrist got his turn back and killed Rishkar, then loaded up with two extra creatures. Vieira knew the jig was up. Sadly, the [Glorybringer](https://web.archive.org/web/20171103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) only brings glory for one.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171103-1537.jpg)  
+![](https://i.ormos.uk/c0/79/c079f098a21db217ce8ab70843386264dfa55ccc296fe8d3be94f4d7ae5490cd.jpg)\
 *Mike Sigrist found glory with a Game 1 win.*
 
 The second game began similarly—[Adanto Vanguard](https://web.archive.org/web/20171103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adanto+Vanguard) facing off against [Servant of the Conduit](https://web.archive.org/web/20171103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit). But this time Vieira had the land he needed to make a concerted push into the red zone. His Rishkar and [Aethersphere Harvester](https://web.archive.org/web/20171103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) tested Sigrist's two red removals spells, asking how efficient he could make them.
@@ -99,7 +99,7 @@ But sadly, it didn't come before [The Locust God](https://web.archive.org/web/20
 
 Eduardo dos Santos Vieira extended the hand and would have to end his first day at 6-2, while Mike Sigrist could sleep soundly at 7-1.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171103-1659.jpg)
+![](https://i.ormos.uk/05/ba/05baa56ddf92d61a2e59fafc64264e100500d9baa5bb96bee532a0f99c5728f9.jpg)
 
 Mike Sigrist defeated Eduardo dos Santos Vieira to improve to 7-1!
 

@@ -124,7 +124,7 @@ Now back to your regularly scheduled smorgasbord of images.
 
 Oh yeah, if you happen to win Game Day, you'll get one of these!
 
-![](http://media.wizards.com/2017/images/daily/WLs5YzuMLC.png)
+![](https://i.ormos.uk/ea/ae/eaae02b2aa5f172980760f7b76939c99d12141d122b40cfb9cf96c30c3ddec48.png)
 
 Remember Game Day? We talked about it just up above all those rulesy things. That was a good time.
 

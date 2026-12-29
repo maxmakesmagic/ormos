@@ -74,7 +74,7 @@ For Game 2, Hendriks naturally chose to play first and once again faced a tough 
 
 He had both colors of mana and good removal for Yukuhiro's six-mana Dinosaurs, but his hand was slow and lacked early creatures. After first asking Seth Manfield for input, he went down all the way to Lukas Blohon to make sure that the collective insight of his team was applied to these difficult calls. Both of his teammates recommended a mulligan, and that's what he did. His six-card hand wasn't much better, so he had to go all the way down to five cards.
 
-![](http://media.wizards.com/2017/events/2017WC/ts3_genesis.jpg)  
+![](https://i.ormos.uk/7f/d7/7fd758eaa3640a7518cb93262a7a8647e78c2fd6f1b2bd68fdd1f0db6c7b0542.jpg)\
 *Genesis had surmounted an early lead in the Team Series Championship, but found themselves in a precarious situation after play moved to a tiebreaker match.*
 
 His five-card hand was surprisingly serviceable. After Yukuhiro flooded his board with relatively small creatures, Hendriks stabilized with the 4/4 [Glorifier of Dusk](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorifier+of+Dusk). The game turned into a board stall where no player could profitably attack, but Yukuhiro kept adding creatures. When Hendriks tapped out for [Ixalan's Binding](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixalan%27s+Binding) to deal with both [Colossal Dreadmaw](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossal+Dreadmaw), Yukuhiro no longer had to be afraid of any combat tricks, attacked with several of his creatures, and used [River Heralds' Boon](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Heralds%27+Boon) to kill [Glorifier of Dusk](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorifier+of+Dusk) in combat. He then freed his exiled [Colossal Dreadmaw](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossal+Dreadmaw) via [Crushing Canopy](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crushing+Canopy), his team of humongous creatures got Hendriks down to 1, and even though Hendriks managed to clear the board and stay alive at 1 life, Yukuhiro's [Jade Guardian](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Guardian) from the top attacked for the win.
@@ -93,7 +93,7 @@ That was good enough to clinch the first game. The second game was held to ensur
 
 The matchup between Manfield and Ichikawa was one between two decks with relatively small, yet aggressive creatures and various ways to boost them. Ichikawa was playing a tempo deck with [Pirate's Cutlass](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pirate%27s+Cutlass), while Manfield had River Herald's Boon and [Vineshaper Mystic](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vineshaper+Mystic) to boost his Merfolk.
 
-![](http://media.wizards.com/2017/events/2017WC/ts3_musashi.jpg)  
+![](https://i.ormos.uk/08/ce/08ceeff8eb7978786902b595dacbfb7c71e6b37fe5a54a375838134bc476a8ea.jpg)\
 *Musashi went from behind to being only one match away from leaving victorious.*
 
 In Game 1, after the early trades of creatures and removal spells, high-toughness creatures started clogging up the board. This meant that evasion was the name of the game. Manfield's [Wind Strider](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Strider) and [Storm Sculptor](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Sculptor) were left unanswered, and Ichikawa had no way of blocking them.
@@ -110,5 +110,5 @@ Manfield was unable to answer or trade for the Treasure-loving Pirate. Facing a 
 
 **Ichikawa 2 – Manfield 1**
 
-![](http://media.wizards.com/2017/events/2017WC/ts3_winner.jpg)  
+![](https://i.ormos.uk/9e/5d/9e5d5e477e672cb945c010ce6422dafe1f33b529c419b4746a27433beb6b72e4.jpg)\
 *Musashi, with a decisive victory in the third and final match, wins the title of 2016-17 Pro Tour Team Series champions!*

@@ -53,7 +53,7 @@ archive_source:
   sha256: a371ba2c6af90bb04fa33b293b84ad168c5a8525c08bfbe3b95a6f23676103d6
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/wc08/r17_damodarosa_parke.jpg)
+![](https://i.ormos.uk/c3/02/c30200a60e3916784b1cac4cc24f8460ba84b47a7f51f81e5b2ba27b4fd0d29e.jpg)
 
 ”Can you scoop him in?” former Player of the Year Gabriel Nassif asked Paulo Vitor Damo da Rosa from the crowd as the Brazilian sat down to his match against American Jamie Parke.
 
@@ -83,7 +83,7 @@ Jamie nodded. “I know, but if I draw I can't really make Top 8, so it's just n
 
 **Game 2**
 
-![](http://media.wizards.com/2015/events/wc08/r17_damodarosa.jpg)
+![](https://i.ormos.uk/3a/cf/3acf35f9b613d2de655ed16a3c32560b8ca884ef2e02e2bd16a96529f0f4bd4e.jpg)
 
 The American kicked off the second game of the match with a [Breeding Pool](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool) while his Brazilian counterpart opened on Blood Cryptand [Figure of Destiny](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny). When the 1/1 became a 2/2 during the game's first combat step, the score fell to 18-15 in Jamie's favor. Paulo's postcombat [Mogg Fanatic](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) was countered by [Spellstutter Sprite](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite).
 
@@ -101,7 +101,7 @@ Damo da Rosa 1, Parke 1
 
 **Game 3**
 
-![](http://media.wizards.com/2015/events/wc08/r17_parke.jpg)
+![](https://i.ormos.uk/65/0c/650c0b7683e2da4decf568779dd700959fe0c9dd0e258945f987601f485b3e57.jpg)
 
 Kicking the final game of the match off was a Mogg Fanaticfrom Damo da Rosa, followed by a [Seal of Fire](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire). As usual, Paulo's fetch lands and duals left him at an early life disadvantage. Trying to keep his opening army strong, used his third turn to play a Duergar Hedge-Mage, despite there being no legal targets in play to destroy.
 

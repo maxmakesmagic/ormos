@@ -94,7 +94,7 @@ Pro Tour *Dragons of Tarkir* is in the books, and Martin Dang's nearly-mono-red 
 
 If you go back fifteen years, Martin Dang and Lars Dam were young players hitting up every PTQ they could get to in an effort to get onto the Pro Tour. With precious blue envelopes on the line and coming from separate cities, they didn't start out as friends…but that changed by time Dang made his debut at Pro Tour Nice during the 2002 season. Suddenly, their local disparity had become global proximity.
 
-![](http://media.wizards.com/2015/images/daily/ProTour_TrophyWinner_MartinDang.jpg)
+![](https://i.ormos.uk/67/94/679484469336a3b0ec428609d6d138116b8857686fcb36d6d3656e6f361accae.png)
 
 *Martin Dang—Pro Tour* Dragons of Tarkir *Champion*
 
@@ -106,7 +106,7 @@ While Dam no longer lives in Denmark—he played last year in the WMC as the Tha
 
 Anyone who has ever fantasized about winning a Pro Tour knows that the dream is only as good as the epic end boss in the finals. And Dang found himself facing down against Pro Tour Champion and 2006 Player of the Year Shota Yasooka.
 
-![](http://media.wizards.com/2015/events/ptdtk/r5_yasooka.jpg)
+![](https://i.ormos.uk/59/93/5993697317a9c28cf062ac07959bf2d255a6ad0026262699ddd9c49a8503ad88.jpg)
 
 *Shota Yasooka—2nd Place Pro Tour* Dragons of Tarkir
 
@@ -122,7 +122,7 @@ As we were coming down the stretch on Saturday it became apparent that a player 
 
 [Back to Top](#top)
 
-![](http://media.wizards.com/2015/events/ptdtk/Daily_pics_4_16/ptdtk_boggemes.jpg)
+![](https://i.ormos.uk/2d/28/2d286a415d874a72e54a16fe83a58cce3651cf7bc1421086f5a44bc54f84de4e.jpg)
 
 *Kyle Boggemes*
 
@@ -210,7 +210,7 @@ Boggemes went 6-0 in Limited but only matched that win total in Standard with fo
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/Daily_pics_4_16/wescoe.jpg)
+![](https://i.ormos.uk/51/59/51598db32b3c9657c746f5d264209f0e657e30ea29d3c91ee25721656bd06861.jpg)
 
 *Craig Wescoe*
 
@@ -288,7 +288,7 @@ Wescoe, who propelled himself into the Top 25 Pro Rankings in the 18th spot, spl
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/Daily_pics_4_16/wrapter.jpg)
+![](https://i.ormos.uk/63/c2/63c2900dfb8c2c450cd33186e34a735133069c32fce2c82819d2db9a567a20fd.jpg)
 
 *Josh Utter-Leyton*
 
@@ -296,7 +296,7 @@ Draft was not kind to Josh Utter-Leyton as his 9-1 Standard showing was dragged 
 
 [Back to Top](#top)
 
-![](http://media.wizards.com/2015/events/ptdtk/Daily_pics_4_16/PV.jpg)
+![](https://i.ormos.uk/94/2e/942ebc420a2e1c1e4038888af2b8d02df132bfcea3428bfb203d1f0c1bdb91f1.jpg)
 
 *Paulo Vitor Dama da Rosa*
 
@@ -382,7 +382,7 @@ For Paulo Vitor Damo da Rosa it was nearly the 10th Pro Tour Top 8 of his Hall o
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/Daily_pics_4_16/black.jpg)
+![](https://i.ormos.uk/80/9b/809b7c99a4cd5f21b2954d1657c405632fcaa9abd3bc4b1f124d5212967e4dee.jpg)
 
 *Sam Black*
 
@@ -466,7 +466,7 @@ Another player who put himself in a deep hole after the first draft was Sam Blac
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/Daily_pics_4_16/Nelson.jpg)
+![](https://i.ormos.uk/da/6b/da6ba4082e3a9849fc27160c5f47f9b004bcdbf411610b07f9545d3a02b60349.jpg)
 
 *Brad Nelson*
 
@@ -540,7 +540,7 @@ Nelson, who was one of the new additions to Team TCGPlayer.com, propelled himsel
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/Daily_pics_4_16/mengucci.jpg)
+![](https://i.ormos.uk/4f/b8/4fb8016e8295e5278644b153aab1481cbd57d0bebd2904f3ffddf9891ec9ac82.jpg)
 
 *Andrea Mengucci*
 
@@ -623,7 +623,7 @@ Another team that did well this weekend was Day1MTG which has multiple players f
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/Daily_pics_4_16/2015_manfield.jpg)
+![](https://i.ormos.uk/0f/02/0f02f3a0cb81099fbaf61618d50e8e2870606db2e830a9dacd54c366fc0f373a.jpg)
 
 *Seth Manfield*
 

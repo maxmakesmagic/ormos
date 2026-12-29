@@ -187,7 +187,7 @@ You might be wondering: what exactly is inside of *Commander Legends* Collector 
 
 We've gone over a lot in this article, so I want to take a moment to recap where they can all be found so everybody here has a quick reference.
 
-![CMR Collector Boosters](https://media.wizards.com/2020/images/daily/Chevron_Where_to_Find_16x9_11_022jsyDeU.jpg)
+![CMR Collector Boosters](https://i.ormos.uk/99/4f/994f9366ce1d89ff58d9066fd152df3ab6587391ab36926b01bf0fddf22b174a.jpg)
 
 **Borderless planeswalker cards**: These can be found in Draft Boosters and Collector Boosters. Collector Boosters will only contain the foil version.
 

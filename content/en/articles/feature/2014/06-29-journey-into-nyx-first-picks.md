@@ -83,7 +83,7 @@ When I laid these cards out in front of Player of the Year and 4th-ranked Jost U
 
 Is that all there is to the pack? 1st-ranked Reid Duke, fresh off his Top 8 appearance at Pro Tour *Journey into Nyx*, seemed to agree. He immediately set aside [Golden Hind](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind) for the similar reasons Utter-Leyton explained. 
 
-![](http://media.wizards.com/2014/events/gpdc14/pickduke.jpg)
+![](https://i.ormos.uk/00/a8/00a860df76c72c57d7c90b9d6baa88e9e9e85fd3433d5c799cade857b451aba6.jpg)
 
  *We're pretty sure 1st-ranked Reid Duke could draft with his eyes closed. (Well, maybe not.)* 
 
@@ -101,7 +101,7 @@ Reid Duke's pick order for cards not named [Golden Hind](https://web.archive.org
 
 We quizzed one of the many Pro Points seekers of the weekend, Ari Lax, on what he's pull from the pack.
 
-![](http://media.wizards.com/2014/events/gpdc14/picklax.jpg)
+![](https://i.ormos.uk/b2/a5/b2a5b9b56f848b1a8f95a7a7e73ef326b8e7e3a2a2a5d9098749e93fd278c5e6.jpg)
 
  *Ari Lax values absolute power foremost for his pick.* 
 
@@ -111,7 +111,7 @@ We quizzed one of the many Pro Points seekers of the weekend, Ari Lax, on what h
 
 It is worth locking in on two colors like that immediately? Canadian standout and 16th-ranked Alexander Hayne didn't think so.
 
-![](http://media.wizards.com/2014/events/gpdc14/pickhayne.jpg)
+![](https://i.ormos.uk/d7/0a/d70ae6e8b71d6a13f61a425aced4639a3c0613adb5bf44ff86b70dc6ef348f77.jpg)
 
  *Hayne wanted to stay open in the first few picks of the first pack.* 
 

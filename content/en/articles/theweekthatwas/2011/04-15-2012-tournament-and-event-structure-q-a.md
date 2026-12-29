@@ -94,13 +94,13 @@ Those were the words that opened up an announcement from Wizards of the Coast re
 
 Wizards of the Coast has tinkered with their Organized Play programs since the very beginning of the game, and if there is one thing I have learned during that time it is that players are very wary of said changes. There is a lot to take in from this announcement—not to mention the myriad of questions it spawns. I sat down with Organized Play Programs Manager Scott Larabee to get some more detail about the things said in this announcement and to dig a little deeper into what it all means for us.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw138_scott.jpg)  
+![](https://i.ormos.uk/1d/4c/1d4c7da33c39cbb6257f7174686bb69c6a73134b95f273cf1c52fb3b66d46ef1.jpg)
 
 ***BDM:** Let's start by talking about all these new Grand Prix events. What is the breakdown for how the additional events will be set by region?*
 
 **Scott:** The actual breakdown will be determined at a later date. The number of Grand Prix per region (North America, Europe, Asia Pacific, Latin America, and Japan) will be based on the play population of each region. The largest portion will be in North America, the next largest portion in Europe, and so on. While the schedule has not been determined yet, we will be holding Grand Prix in each of those five regions in 2012.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw138_gp.jpg)  
+![](https://i.ormos.uk/e0/99/e0994cbf980f7cda1e03f807a552f48e5ae72bee04323b514ac25f33c39f1f02.jpg)
 
 ***BDM:** Do these changes affect the Pro Players Club?*
 
@@ -114,7 +114,7 @@ Wizards of the Coast has tinkered with their Organized Play programs since the v
 
 **Scott:** Those concerns are being addressed as we continue developing the new system, and details about that will be announced in the coming months.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw138_protour.jpg)  
+![](https://i.ormos.uk/25/0f/250f44e7c6a5dcbed0b1661fc7b500ba2aa0f8da8d87bef2ecdf650c8b0b3e5f.jpg)
 
 ***BDM:** "Private Pro Tour" means what, exactly? Can I not attend the event at all if I am not qualified?*
 
@@ -136,7 +136,7 @@ Wizards of the Coast has tinkered with their Organized Play programs since the v
 
 **Scott:** We plan to announce Pro Tour and Grand Prix dates and locations closer to when they actually occur. We think this is something we can do on a quarterly basis throughout the year with roughly a three-month lead time. That means that in the first week of 2012, I expect that you would know all the Pro Tour and Grand Prix events scheduled through June 2012. The full-year schedule would likely be completed and announced sometime in the summer of 2012.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw138_crowdPic.jpg)  
+![](https://i.ormos.uk/46/aa/46aab5a25b4dcee41ad1bdedc094a321eddeda61ac3161b4f0eec3e346095bfa.jpg)
 
 ***BDM:** You talk about moving away from North American Regional Prereleases in 2012—how successful have the WPN events been? How much have they contributed to the surge in the player base?*
 

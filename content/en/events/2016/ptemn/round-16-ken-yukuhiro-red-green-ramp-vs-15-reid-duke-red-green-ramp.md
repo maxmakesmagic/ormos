@@ -66,7 +66,7 @@ Emrakul reached into Duke's mind and left it in tatters, forcing his 10/10 Hydra
 
 Duke's Emrakul took hold of Yukuhiro, allowing Duke to play a pair of [Hangarback Walker](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker)s for 0, [World Breaker](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker) one of Yukuhiro's lands, and exile a [Kozilek's Return](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) from his graveyard. Duke declined to send Yukuhiro's Emrakul into his own.
 
-![](http://media.wizards.com/2016/events/ptemn/r16_PTEMN-20160806-056.jpg)  
+![](https://i.ormos.uk/54/7a/547ab9f009e365dabc3250dec83a00fd30625731104d09a82ed040973e5ac39b.jpg)\
 *Reid Duke and Ken Yukuhiro each manage to summon Emrakul to their side of the battle.*
 
 Yukuhiro resumed control and drew and played a [Goblin Dark-Dwellers](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers), which replayed a [Traverse the Ulvenwald](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) for a second Dark Dwellers. Yukuhiro attacked with Emrakul and Duke elected to take 13 to fall to 7.
@@ -79,7 +79,7 @@ Yukuhiro took control of Duke, forcing him to play a [World Breaker](https://web
 
 Duke untapped for his own turn and found himself down to just five mana. He had a pair of large creatures, but there was an even larger one across the table. He passed back the turn. Yukuhiro sent Emrakul into combat. Duke blocked with both to kill Emrakul, and Yukuhiro followed up with a [Chandra, Flamecaller](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) to finish off Duke's Atarka. He then played a [Hangarback Walker](https://web.archive.org/web/20160806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) for 2, and time in the round was called.
 
-![](http://media.wizards.com/2016/events/ptemn/r16_PTEMN-20160806-066.jpg)  
+![](https://i.ormos.uk/43/a9/43a9f60bab27e1af51b26f420bf99c75e32b10c7ba57302d55afce30c912ff30.jpg)\
 *The game went to final turns, meaning both players had very little time left to lock their bid for the Top 8.*
 
 Additional Turn 1: Duke could only draw and play a land for the turn.

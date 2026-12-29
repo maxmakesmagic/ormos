@@ -83,7 +83,7 @@ Now at this point, it's possible you're questioning why I'm the guy writing this
 
 Have you ever had that sinking feeling after you've built and tested a Standard deck that it just barely wasn't good enough for competitive play? You've executed on your build-around, or grown fond of an interaction, but they were just pushed out on rate or by the pressures of the format?
 
-![Art by Magali Villeneuve](http://media.wizards.com/2016/images/daily/c4rd4r7_70LrsPLsDh.jpg)
+![Art by Magali Villeneuve](https://i.ormos.uk/fc/3c/fc3cddfd31185bce4be9b5397ed615b99ce312eae6e6c5d2f7400eab4da7816e.jpg)
 
 [Rashmi, Eternities Crafter](https://web.archive.org/web/20180501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter) | Art by [Magali Villeneuve](https://web.archive.org/web/20180501000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 

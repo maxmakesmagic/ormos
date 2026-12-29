@@ -69,7 +69,7 @@ render_recovery: []
 
 * * *
 
-![Modern Horizons 3 logo](https://media.wizards.com/2024/images/daily/en_8Gi3cJr5I77Z.png) 
+![Modern Horizons 3 logo](https://i.ormos.uk/e8/70/e870a35578e192da35f12b3c0c9852db48b784dc7f2d77f1292ee48057f4ca69.png)
 
 ## *Modern Horizons 3* Launches Tomorrow on *MTG Arena*!
 
@@ -94,7 +94,7 @@ If you haven't yet, ***this is the last day to [put in your Modern Horizons 3 pr
 
 ## Explorer Qualifier Weekend This Weekend
 
-[![Qualifier Play-In Best-of-Three, June 14, Explorer format](http://media.wizards.com/2024/images/daily/June%20Bo3%20Play-In%20Explorer%20-%201920x1080.webp)](https://www.magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In Best-of-Three, June 14, Explorer format](https://i.ormos.uk/ef/8e/ef8eee1b8cba3a5e51597c6cdca72f681ac4f4db6eec6ff9e8647762b7233a29.webp)](https://www.magic.gg/events/qualifier-play-in)
 
 The June Qualifier Weekend is coming this weekend, kicking off with the [Best-of-Three Qualifier Play-In on Friday, June 14](https://www.magic.gg/events/qualifier-play-in), beginning at 6 a.m. PT. This Explorer event is the last one that can get you an invitation to the Qualifier Weekend event if you haven't secured one yet.
 
@@ -106,7 +106,7 @@ Premier Play structure changed a bit recently, so check out the [*MTG Arena* Pre
 
 ## *MTG Arena* Rewards for WPN Play in *Modern Horizons 3*
 
-[![Draft three times in WPN stores, get one Draft token on MTG Arena, June 14–July 14, plus score a bonus card style and sleeve](https://media.wizards.com/2024/images/daily/MH3_wpn_arena_cross_promo_social_1920x1080.jpg)](https://web.archive.org/web/20240610000000/https://magic.wizards.com/news/announcements/play-on-the-modern-horizons#wpnmh3promo) 
+[![Draft three times in WPN stores, get one Draft token on MTG Arena, June 14–July 14, plus score a bonus card style and sleeve](https://i.ormos.uk/d4/87/d4877c248f9174edfdab30d241e7e3c3381470c5648e8d689a2187879737c72f.jpg)](https://web.archive.org/web/20240610000000/https://magic.wizards.com/news/announcements/play-on-the-modern-horizons#wpnmh3promo)
 
 We have another opportunity for you to score *MTG Arena* rewards for playing at your local game store! Between June 14 and July 14, play in Booster Draft or Sealed events at [a WPN retailer](https://web.archive.org/web/20240610000000/https://locator.wizards.com/) using your [Wizards Account](https://web.archive.org/web/20240610000000/https://myaccounts.wizards.com/) connected to your *MTG Arena* account and pick up a Kozilek, the Broken Reality card style for participating in one Sealed or Draft event; a Wurmcoil Engine sleeve for your second Sealed or Draft event; and for your third you'll get a Draft token.
 
@@ -177,7 +177,7 @@ The Arena Open Day One entry window begins at 6 a.m. PT and closes to new entrie
 
 Entry reward:
 
-![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://media.wizards.com/2024/images/daily/sleeve_power_balance_steve_ellis.webp)  
+![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://i.ormos.uk/dd/2d/dd2d58fee86f97e4a5797a0774bf0cbd296ccdcf0549b79facec6bfef8842da8.webp)\
  **Powerbalance Sleeve** 
 
 ### Arena Championship
@@ -200,9 +200,9 @@ The June 2024 Ranked Season begins May 31 at 12:05 p.m. PT (UTC-07:00) and ends 
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_ruthless_lawbringer.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/4b/c2/4bc202b8c03cc58b50e73ba28a21ecb14974a7b9602e60b99339e297f161679a.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_slickshot_show-off.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/38/1c/381cf3e977d62cd821c7f4659ed4480de1bbc6bd43bcd3a0f7f6e46fd906ce08.webp)
 
 * * *
 

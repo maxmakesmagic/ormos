@@ -122,4 +122,4 @@ They didn't quite do that — they lost once in Round 13 — but it was an isola
 
 Congrats to the winners!
 
-![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_Trophy1.jpg)
+![](https://i.ormos.uk/4d/30/4d30080a9d5c75dd7601f712fe67d89c53f622e9e8f330d3ed42a30ddd9c45b6.jpg)

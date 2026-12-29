@@ -61,7 +61,7 @@ archive_source:
   sha256: 8b7a0a08a8806bba3c1b46c41ff89c09061125e05a7a0b5a4aed79c93c1efe4f
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/GDS3_Geist.png)
+![](https://i.ormos.uk/53/42/53420ea3edbdaf32c704ef933aacb5abe523fd13547f7f8b965ea6b9a2b9765f.png)
 
 ## Trial 2
 
@@ -71,23 +71,23 @@ Scored 75/75
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800515_Fleischer.png)
+![](https://i.ormos.uk/b9/2f/b92f00e2f5d2db62f538db49c9064a6fa261bdb439f416b219c13cc3ba5197bf.png)
 
 Guest judge Ethan Fleischer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -284,23 +284,23 @@ You had the third-best design test. You had a good mix of polish and innovation.
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800517_Janson.png)
+![](https://i.ormos.uk/8a/50/8a50e56d4f041b8157244a457b9f2a0d95728c72f796020cefa51c5760f78164.png)
 
 Guest judge Alexis Janson
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -469,23 +469,23 @@ Jeremy, your designs have been strong so far. I want you to keep that up while f
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800522_Forsythe.png)
+![](https://i.ormos.uk/e0/b6/e0b6d488d5b0318a06f43fa3824d616043ea5e2fb5b747cd946d941d0ea21175.png)
 
 Guest judge Aaron Forsythe
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -657,23 +657,23 @@ Jeremy, my advice is to keep doing what you're doing and I think the Top 3 is in
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800523_Robins.png)
+![](https://i.ormos.uk/9b/a7/9ba7e5fa1a8ce50065d59a8ad01ded844159f887df1fb0d2045d042ea7314ef2.png)
 
 Guest judge Jules Robins
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -844,23 +844,23 @@ Jeremy, you had a bad week. Shake it off. Don't let an off week disrupt the rhyt
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800528_Helland.png)
+![](https://i.ormos.uk/a6/36/a636862046d712aca83d30534e3c0c0c4e16a8f91b0f7417a75547cce7446e55.png)
 
 Guest judge Jenna Helland
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -880,7 +880,7 @@ Favorite card from this batch: Azazug's Whim.
 
 **Steel Sermon** (uncommon)  
  5W  
-![Elf](https://media.wizards.com/2018/images/daily/C_Elf.jpg)  
+![Elf](https://i.ormos.uk/b0/0b/b00b78d1480a9bc5b79d237b36c4aeb7a779ff3b77c714b89e60f7e4ae734507.jpg)\
  Sorcery  
  Create two 1/1 white Soldier creature tokens for each Cleric you control.  
 *"Azazug burned my forests, slaughtered my family, destroyed my civilization! Only in the ranks of the Steel Archangel shall you find the strength to avoid my fate!"*
@@ -902,7 +902,7 @@ This art is a mismatch for a few reasons, the two biggest being that the creatur
 
 **Spell-Sigil Quieter** (rare)  
  WW  
-![Hammer](https://media.wizards.com/2018/images/daily/B_Hammer.jpg)  
+![Hammer](https://i.ormos.uk/d9/45/d945151ac643b23242a9e39b02ed73ed5af4637d5fcb72b5fcda0c611d7d4c1d.jpg)\
  Creature — Human Cleric  
  2/1  
  Nothing can be the target of spells or abilities. Any player may pay 1 for that player to ignore this effect until end of turn.  
@@ -922,7 +922,7 @@ Unlike the last card, I can believe the person on this card is a white creature.
 
 **Amphin Soothsayer** (common)  
  2U  
-![Snakes](https://media.wizards.com/2018/images/daily/A_Snakes.jpg)  
+![Snakes](https://i.ormos.uk/b2/7f/b27fd81d749029ea2d5c70354e1d82b75d94ba5d3fa7524a1bebbe54c810e13f.jpg)\
  Creature — Salamander Shaman  
  2/3  
  You may have Amphin Soothsayer enter the battlefield tapped. If you do, scry 1.  
@@ -942,7 +942,7 @@ This matches the art well enough. The card trades a turn blocking for deck filte
 
 **Font of Eternities** (mythic rare)  
  5UU  
-![Stairs](https://media.wizards.com/2018/images/daily/K_Stairs.jpg)  
+![Stairs](https://i.ormos.uk/9d/e4/9de4f2489ff6be0cfd902fe665650fb1c93b9465b36df262f190b33745f17563.jpg)\
  Enchantment  
  At the beginning of your upkeep, you may choose a card you own from outside the game, reveal that card, and put it into your hand.  
 *"How long has this impossible magic lain here, treated by the amphin as a hole from which land-dragons occasionally spill?" —Scout's journal*
@@ -961,7 +961,7 @@ The art doesn't contradict the spell, but also doesn't feel like it reinforces i
 
 **Priest of Fear** (common)  
  1B  
-![Cauldron](https://media.wizards.com/2018/images/daily/E_Cauldron.jpg)  
+![Cauldron](https://i.ormos.uk/79/c2/79c238145fa56df5957577fa408237297d2421ec1fe1750e3b18efd9389805e1.jpg)\
  Creature — Human Cleric  
  2/2  
  T, put a -1/-1 counter on Priest of Fear: Target creature gains menace until end of turn. Activate this ability only when you could cast a sorcery.  
@@ -979,7 +979,7 @@ The art match is good. I like the use of -1/-1 counters as a way to limit the nu
 
 **Fear Tyrant Sireth** (mythic rare)  
  3BBB  
-![Wisps](https://media.wizards.com/2018/images/daily/L_Wisps.jpg)  
+![Wisps](https://i.ormos.uk/55/1b/551b4df660ddd74b26063342b373dcb99e4868436a84e9ca65a06fa38fa7121b.jpg)\
  Legendary Creature — Human Wizard  
  3/6  
  At the beginning of the game, before shuffling your deck, you may reveal Fear Tyrant Sireth. If you do, target opponent gets a fear counter. You may only reveal a creature named Fear Tyrant Sireth once per game.  
@@ -999,7 +999,7 @@ The art match seems good. I like the use of the face in the art to hint at a cre
 
 **Starving Hellion** (uncommon)  
  3RR  
-![Teeth](https://media.wizards.com/2018/images/daily/D_Teeth.jpg)  
+![Teeth](https://i.ormos.uk/37/0a/370a0ab1db01a66a4c2c67a927356f10516ba3ed58875df72c9bbb9b54a45fbc.jpg)\
  Creature — Hellion  
  5/5  
  When Starving Hellion enters the battlefield, it deals 5 damage to another target creature. Put a number of -1/-1 counters on Starving Hellion equal to that creature's power.  
@@ -1017,7 +1017,7 @@ The art is a great match for the card. I think I might have used fight and then 
 
 **Azazug's Whim** (rare)  
  XR  
-![Huge](https://media.wizards.com/2018/images/daily/F_Huge.jpg)  
+![Huge](https://i.ormos.uk/45/30/4530381ffe0380432ad916a00d05c4c4156961dbfc4481e3f310c66ba1b737fa.jpg)\
  Instant  
  Until end of turn, when a source you control would deal exactly X damage to a permanent or player, it deals double that damage to that permanent or player instead.  
 *"Violence is an art. Now, what brush shall I paint with today?" —Gore Tyrant Azazug*
@@ -1036,7 +1036,7 @@ First off, the art is a bit of a disconnect for me. It's not a total miss, but i
 
 **Ferocious Growth** (common)  
  2G  
-![Leap](https://media.wizards.com/2018/images/daily/G_Leap.jpg)  
+![Leap](https://i.ormos.uk/bc/0e/bc0e9bcff3012f8c561a73d1fab651cf980077d743bcf4f993085b4d8507d829.jpg)\
  Sorcery  
  Choose one –  
  \* Target creature gets +3/+3 and gains trample until end of turn.  
@@ -1055,7 +1055,7 @@ This card does a good job of having the art line up and hitting the mechanical r
 
 **Scavenger's Appetite** (uncommon)  
  1G  
-![Blob](https://media.wizards.com/2018/images/daily/H_Blob.jpg)  
+![Blob](https://i.ormos.uk/e0/15/e0151f03c8648db82b2f936a4ce2d877d29e1fc1bfc6e20f7a0625cdd4df4491.jpg)\
  Enchantment — Aura  
  Enchant creature  
  G, exile a card from your graveyard: Enchanted creature gets +1/+1 until end of turn. You gain 1 life.  
@@ -1085,23 +1085,23 @@ Jeremy, the end is in sight and you've been doing a great job. Stay the course a
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800530_Nagle.png)
+![](https://i.ormos.uk/e6/3e/e63e7a649a77f5f161d041ad926b85a9fdfa45b58f5d443ff880a5e6cb24f2a1.png)
 
 Guest judge Ken Nagle
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 

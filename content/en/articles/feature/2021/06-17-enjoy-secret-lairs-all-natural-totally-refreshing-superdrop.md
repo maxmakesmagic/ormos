@@ -86,11 +86,11 @@ On days like today, we like to crack open a nice, cool superdrop and watch the c
 
 Can you feel the warm breeze and smell the summer jasmine? With your favorite refreshing beverage in hand, take a leisurely look through the options below. Then, saunter over to [secretlair.wizards.com](https://web.archive.org/web/20210617000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=june_superdrop) between 9 a.m. PT June 21 and 9 a.m. PT July 23 to preorder your next delightful treat!
 
-![SL All-Natural, Totally Refreshing name logo graphic](https://media.wizards.com/2021/images/daily/wehfne23dj.jpg)
+![SL All-Natural, Totally Refreshing name logo graphic](https://i.ormos.uk/8b/14/8b1447b224e5f6bd075d8255b5cc215055e718efcb32ae15469a780caf7e510a.jpg)
 
 # *SATURDAY MORNING D&D*
 
-![SATURDAY MORNING D&D](https://media.wizards.com/2021/images/daily/T3l4Oz5TWg.jpg)
+![SATURDAY MORNING D&D](https://i.ormos.uk/91/43/91439dd8abced9da6d4f4c455c18444374287631d28fbafa6968ce82bece5412.jpg)
 
 ![Borderless Commander's Sphere](https://media.wizards.com/2021/images/daily/dnc5b0Xkjs.png)![Borderless Whir of Invention](https://media.wizards.com/2021/images/daily/UF0lHu0HEG.png)![Borderless Hero's Downfall](https://media.wizards.com/2021/images/daily/rqjWgySENn.png)
 
@@ -117,7 +117,7 @@ It's 1983. It's Saturday morning. You douse a bowl of sugary cereal with milk an
 
 # *ARTIST SERIES: MARK POOLE*
 
-![ARTIST SERIES: MARK POOLE](https://media.wizards.com/2021/images/daily/RUSqxO8jAB.jpg)
+![ARTIST SERIES: MARK POOLE](https://i.ormos.uk/19/bf/19bf1986fbaf9e3945125a7ba83d1b22b69781d488ab84010f8afbf7bd658922.jpg)
 
 ![Alternate-art Balance](https://media.wizards.com/2021/images/daily/7aLD1h2fR1.png)![Birds of Paradise](https://media.wizards.com/2021/images/daily/fpvaHiM7C7.png)![Alternate-art Brainstorm](https://media.wizards.com/2021/images/daily/R6GIIYXzC4.png)
 
@@ -144,7 +144,7 @@ Mark Poole is one of the all-time greats. He's been with the game since the star
 
 # *SPECIAL GUEST: FIONA STAPLES*
 
-![SPECIAL GUEST: FIONA STAPLES](https://media.wizards.com/2021/images/daily/ZiGvMRaRgW.jpg)
+![SPECIAL GUEST: FIONA STAPLES](https://i.ormos.uk/20/e2/20e20764f00707f31becee2d559727aca9468ebcfb7276b7f7424b9a3f74c9f3.jpg)
 
 ![Borderless Dryad of the Ilysian Grove](https://media.wizards.com/2021/images/daily/suxiCJexKY.png)![Borderless Metallic Mimc](https://media.wizards.com/2021/images/daily/uK3RMwW7bf.png)
 
@@ -170,7 +170,7 @@ You would not believe what Fiona Staples said when we asked her if she wanted to
 
 # *SPECIAL GUEST: JEN BARTEL*
 
-![SPECIAL GUEST: JEN BARTEL](https://media.wizards.com/2021/images/daily/B4qCVExIo3.jpg)
+![SPECIAL GUEST: JEN BARTEL](https://i.ormos.uk/9d/d4/9dd4fb030209f537904c4ffbf505bb638eac19e621ec9da8a6a1fe8b020eeee9.jpg)
 
 ![Borderless Archaeomancer](https://media.wizards.com/2021/images/daily/iPV4jeENFH.png)![Borderless Bloom Tender](https://media.wizards.com/2021/images/daily/ETj4ECkoS8.png)
 
@@ -195,7 +195,7 @@ Jen Bartel is here, and she means business. She honed her skills on the mean str
 
 # *PHYREXIAN PRAETORS: COMPLEAT EDITION*
 
-![PHYREXIAN PRAETORS: COMPLEAT EDITION](https://media.wizards.com/2021/images/daily/7n5UN0M3KV.jpg)
+![PHYREXIAN PRAETORS: COMPLEAT EDITION](https://i.ormos.uk/97/d9/97d94fa42c1fc6683755d6a5a39a1e072e9d77879391caf449e5e5127f4c53e2.jpg)
 
 ![Phyrexian Elesh Norn, Grand Cenobite](https://media.wizards.com/2021/images/daily/v55CY70k4b.png)![Phyrexian Jin-Gitaxias, Core Augur](https://media.wizards.com/2021/images/daily/hV89v7JIx5.png)
 
@@ -224,7 +224,7 @@ Glory to Phyrexia! Celebrate the Praetors' inevitable victory over the rest of t
 
 # *MOTHER'S DAY 2021*
 
-![MOTHER'S DAY 2021](https://media.wizards.com/2021/images/daily/NdW8NwbBd7.jpg)
+![MOTHER'S DAY 2021](https://i.ormos.uk/6e/b0/6eb0126914cef1c9d053eadd4c8c810f84c92006494c88fcca8703b04bbfe7d6.jpg)
 
 ![Borderless Mother of Runes 1](https://media.wizards.com/2021/images/daily/pBDfVh3vy5.png)![Borderless Mother of Runes 2](https://media.wizards.com/2021/images/daily/yRkC9z7JoU.png)
 
@@ -246,7 +246,7 @@ We're celebrating Mother's Day with a tribute to *Magic*'s favorite mom: Mother 
 
 # *DAN FRAZIER IS BACK: THE ALLIED SIGNETS*
 
-![DAN FRAZIER IS BACK: THE ALLIED SIGNETS](https://media.wizards.com/2021/images/daily/6oSuokr6DO.jpg)
+![DAN FRAZIER IS BACK: THE ALLIED SIGNETS](https://i.ormos.uk/f6/0a/f60a72cdcc7224a47750993b460df55ae50e02dd918a08eb4a6519749e57e462.jpg)
 
 ![Retro frame Azorius Signet](https://media.wizards.com/2021/images/daily/z2a4eRzhFM.png)![Retro frame Dimir Signet](https://media.wizards.com/2021/images/daily/FPrJAN5Iqn.png)
 
@@ -272,7 +272,7 @@ You can't spell "classic *Magic* art" without "Dan Frazier." Ok, you caught us. 
 
 # *DAN FRAZIER IS BACK: THE ENEMY SIGNETS*
 
-![DAN FRAZIER IS BACK: THE ENEMY SIGNETS](https://media.wizards.com/2021/images/daily/V6VTiOZReC.jpg)
+![DAN FRAZIER IS BACK: THE ENEMY SIGNETS](https://i.ormos.uk/cd/bb/cdbb3736671a38718daccec0cbe62c8786b47c939281fe8f4fbb33a9b1f29473.jpg)
 
 ![Retro frame Orzhov Signet](https://media.wizards.com/2021/images/daily/PyqDbOd7W2.png)![Retro frame Izzet Signet](https://media.wizards.com/2021/images/daily/pbqjZGE0kv.png)
 
@@ -298,7 +298,7 @@ You can't spell "classic *Magic* art" without "Dan Frazier." Ok, you caught us. 
 
 # *ALL-NATURAL FOIL BUNDLE*
 
-![ALL-NATURAL FOIL BUNDLE](https://media.wizards.com/2021/images/daily/gfKpinWnD4.jpg)
+![ALL-NATURAL FOIL BUNDLE](https://i.ormos.uk/0a/97/0a979503d8769895d4311d32b68415a634097745e99f60f1e55d3fe89f44e9ed.jpg)
 
 **Contents**:
 
@@ -320,7 +320,7 @@ Take a big sip of all the foil drops in the All-Natural, Totally Refreshing Supe
 
 # *TOTALLY REFRESHING NON-FOIL BUNDLE*
 
-![TOTALLY REFRESHING NON-FOIL BUNDLE](https://media.wizards.com/2021/images/daily/KtasnKMPJp.jpg)
+![TOTALLY REFRESHING NON-FOIL BUNDLE](https://i.ormos.uk/ab/6a/ab6a03973fb3c248a2b0a542250dc654ed8a7a3dfbcce05b8992a7f2ee826419.jpg)
 
 **Contents**:
 
@@ -342,7 +342,7 @@ Take a big sip of all the non-foil drops in the All-Natural, Totally Refreshing 
 
 # *ALL 4 U BUNDLE*
 
-![ALL 4 U BUNDLE](https://media.wizards.com/2021/images/daily/Hwydw7sd23.jpg)
+![ALL 4 U BUNDLE](https://i.ormos.uk/ab/b5/abb5a274dc536c38c7fa280bed36f49a37febd4868047c262e336b65192fd1c7.jpg)
 
 **Contents**:
 
@@ -376,19 +376,19 @@ You thought we were just here to refresh your decks? We've partnered with our fr
 
 **Playmats from Ultra PRO!**
 
-![Ultra PRO Playmat](https://media.wizards.com/2021/images/daily/7hwyf3dfhy.png)
+![Ultra PRO Playmat](https://i.ormos.uk/26/87/26872260434ae83fb68001fb823d1b2cea26f3365efdcc1fde3ee943f8181a25.png)
 
 Ultra PRO will have a delightful assortment of playmat options available, using art from Dan Frazier, Mark Poole, Jen Bartel, Fiona Staples, Tyler Walpole, Igor Kieryluk, and Livia Prima. Take a dip over to [shop.ultraPRO.com](https://shop.ultrapro.com/) to grab yours before it's too late!
 
 **Merch on MTG Proshop!**
 
-![Social Merch image](https://media.wizards.com/2021/images/daily/38f7sheyfe.jpg)
+![Social Merch image](https://i.ormos.uk/79/2e/792ed69c02a6feb8e89e727fbed820118ba605e80d0695b229cc603856744ff6.jpg)
 
 If relaxing with brand-new cards isn't enough for you, showcase your style with T-shirts and bags featuring eight amazing pieces of all-natural, totally refreshing art by all-time greats Dan Frazier, Mark Poole, and more! But act fast—this sweet swag will only be available at [MTGProshop.com](https://mtgproshop.com/) for the duration of the All-Natural, Totally Refreshing Superdrop!
 
 **Playmat by *Secret Lair***
 
-![](https://media.wizards.com/2021/images/daily/Lv1J6CBqeP.png)
+![](https://i.ormos.uk/dd/56/dd56b42ea486837497e0c2d8b12e5f5df016b33185393a530c513c4551187787.png)
 
 It's new. It's different. It's something a little special we're trying out. This *Secret Lair* playmat will be available in select European regions for a limited time. Visit [secretlair.wizards.com](https://web.archive.org/web/20210617000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=june_superdrop) for full details!
 

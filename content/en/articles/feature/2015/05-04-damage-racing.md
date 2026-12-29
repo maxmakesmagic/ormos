@@ -87,7 +87,7 @@ What does a discussion of damage racing make you think of? Is it the last minute
 
 It's easy for a race to come down to just a few life points in either direction. Winning a close race is about thinking ahead, squeezing every bit of value out of all of your resources, and planning things out to make sure you're on the winning side.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CarefulConsideration.jpg)
+![](https://i.ormos.uk/80/0c/800c2fc4de03dd9f92c61a66bf441965dcb1953e8d2c3f8c3dea0d5e4e9eb276.jpg)
 
 [Careful Consideration](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) | Art by [Janine Johnston](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Janine%20Johnston%22%5d)
 
@@ -119,7 +119,7 @@ However, chump blocking is an important technique, and knowing when to use it ca
 
 We haven't yet touched on the most important factor in the [Fleecemane Lion](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) vs. [Elvish Mystic](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) battle. This is that you're overwhelmingly likely to have the same opportunity later in the game. In other words, you can take 3 damage down to 17, tap your [Elvish Mystic](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) for mana for a couple of turns, and then once it's done its job, you can chump block the [Fleecemane Lion](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) on turn six. In fact, you'll probably have an opportunity to save yourself even more damage later by blocking a bigger creature, or by blocking the Lion once it's gone monstrous!
 
-![](http://media.wizards.com/2015/images/daily/cardart_FleecemaneLion.jpg)
+![](https://i.ormos.uk/32/5e/325e71c7fced50640793cb3f9f619461e967c36f43523081ab93257e479711ef.jpg)
 
 [Fleecemane Lion](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) | Art by [Slawomir Maniak](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Slawomir%20Maniak%22%5D)
 

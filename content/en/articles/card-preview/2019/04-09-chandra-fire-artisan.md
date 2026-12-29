@@ -84,7 +84,7 @@ VITA AYALA: When I work on other licensed work, even if there are other aspects 
 
 But, not always in the ways that might be expected (not always in a "This is in the game so it has to be worked in" sort of way)! Sometimes, it is about remembering particulars if I want to reference something, but sometimes it is remembering that the game is just that, and that what works in-game may not work in comics as a medium. So my editors and I solve the puzzle of how to represent things that exist in the game in ways that make sense in comics. It is a lot of fun!
 
-![alt text](https://media.wizards.com/2019/images/daily/1M7iPKhDIX.jpg)
+![alt text](https://i.ormos.uk/43/f2/43f2ab31af82719e93711cc2bfd5ca2a80c4b724fead6ab459f6ddcdd25e0800.jpg)
 
 Art from *Magic: The Gathering—Chandra #2* by Harvey Tolibao and Joana Lafuente
 
@@ -102,7 +102,7 @@ Pia, to me, was clearly going to be necessary. Their relationship is still a lit
 
 And it was actually Wizards that first brought up Ajani specifically! Early in development, I was told I could bring in a Planeswalker ally to have Chandra play off of. My first inclination was actually Liliana, but as we were talking, we came to the conclusion that we didn't need her ally to challenge/antagonize her into dealing with her issues. As much as I love Liliana (and I do), that would be more her style. But that's what the villain is for! We needed someone who could give Chandra the space and support to *heal*. You (Daniel) suggested going on the lighter side of the color wheel, and Ajani immediately made sense. He is a mentor to heroes, right, and literally his thing is support and life. Perfect fit!
 
-![alt text](https://media.wizards.com/2019/images/daily/CmW8lRoqZd.jpg)
+![alt text](https://i.ormos.uk/59/22/59222df1cc5fd057171acc29aab7152d2550339b4aa25d5433f98ca965be7e26.jpg)
 
 Art from *Magic: The Gathering—Chandra #2* by Harvey Tolibao and Joana Lafuente
 

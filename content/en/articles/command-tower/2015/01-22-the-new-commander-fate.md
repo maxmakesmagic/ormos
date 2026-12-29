@@ -78,7 +78,7 @@ incomplete_deck_download_links:
 ---
 Reforging fate has never felt so sweet for us Commander players. *Khans of Tarkir* granted us five new legendary creatures, a fair number that provided choices without overloading us with possibilities. We could play with new mechanics, try new themes with enemy wedge-colored decks, and celebrate our newfound fealty for one of the clans of Tarkir.
 
-![](http://media.wizards.com/2015/images/daily/CT20150122_KTKLegendsCardSpread.png)
+![](https://i.ormos.uk/9b/c9/9bc990fd30de6f0dcd2ca0524b885241d992879de8bd5b3b5ae36c8a9dc88158.png)
 
 *[Anafenza, the Foremost](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost); [Narset, Enlightened Master](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset%2C+Enlightened+Master); [Sidisi, Brood Tyrant](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant); [Surrak Dragonclaw](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak+Dragonclaw); [Zurgo Helmsmasher](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Helmsmasher)*
 

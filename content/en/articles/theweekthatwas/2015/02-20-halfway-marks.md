@@ -81,7 +81,7 @@ Froehlich is coming off a couple of VERY good weeks of *Magic*. And while he sit
 
 "I honestly can't believe that I didn't win the PT considering how hot I was running. It just felt like it was going to happen. That said, it was tremendous getting to live through that and I recommend it to everybody!" joked Pro Tour Fate Reforged Top 8 competitor Froehlich about the torrid stretch from San Jose to Washington, DC. Froehlich is someone confident in his own abilities but could not recall a similar streak in his long career—nor was it precipitated by a change in preparation.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ShiftingLoyalties.jpg)
+![](https://i.ormos.uk/8c/2f/8c2f1999c6a72e2bb5da74958b10602c4db96e85bfd3b2f64357b17d471ffab1.jpg)
 
 [Shifting Loyalties](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Loyalties) | Art by [James Ryman](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5BJames%5D+%5BRyman%5D)
 
@@ -95,7 +95,7 @@ Froehlich is currently in second place in the Player of the Year standings, behi
 
 "That title means so much, as getting to add your name to the list of Jons, Kais, and Bobs always does," said Froehlich who is a keen student of the game. "I'll be gunning for it as best I can. It's going to come down to the big stage, at the Pro Tours, down the stretch…and I wouldn't have it any other way. I'll be ready!"
 
-![](http://media.wizards.com/2015/images/daily/cardart_CachedDefenses.jpg)
+![](https://i.ormos.uk/dc/0b/dc0be4a6694463e20f58622179c02c6becca2d721d17c17c0df095b9e8ec7dfd.jpg)
 
 [Cached Defenses](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cached+Defenses) | Art by [Zack Stella](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5BZack%5D+%5BStella%5D)
 

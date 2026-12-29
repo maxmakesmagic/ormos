@@ -62,13 +62,13 @@ Some players dashed out of the arena so fast that I couldn't find out what play 
 
 "I thought, well I guess I lose anyway. I counted his graveyard and saw 15 burn spells. I needed the sixteenth to be [Jeskai Charm](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm), but all four of them were in his graveyard." He had resigned defeat, until he just won. "I guess he was only playing 15 burn spells." Must've been nice. Froehlich, who started 1-4 has battled back to earn a spot tomorrow.
 
-![](http://media.wizards.com/2014/events/ptktk/r8_PV_Kenji.jpg)
+![](https://i.ormos.uk/e5/a8/e5a848e1535c6f265e75115ae7ed308608215a334251b2bb19adfe0d1a4c285c.jpg)
 
 *Hall of Famers Paulo Vito Damo da Rosa and Kenji Tsumura*
 
 He was joined in the winner's circle by both Paulo Vitor Damo da Rosa and Josh Utter-Leyton. Both players had won their matches too. Kenji Tsumura is a tough opponent for anyone, even a Hall-of-Famer like PV, but he was able to convert with [Jeskai Ascendancy](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy). Tsumura was on a version of the Sidisi Whip deck which "just wasn't interactive enough," Damo da Rosa said. "In the second game I didn't have [Sylvan Caryatid](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) to go off and he killed me, but I still got him." Josh Utter-Leyton took down another Italian, Daniel Ingallinera, with the proving-increasingly-resilient Jeskai Aggro deck. Froehlich, Wrapter, and PV were all smiling as they walked off into the Hawaiian sunset.
 
-![](http://media.wizards.com/2014/events/ptktk/musser_sperling.jpg)
+![](https://i.ormos.uk/a9/91/a991bec6020dd561fd57f12a566501cf47623c30f5ebdd058540c32d5368b7f2.jpg)
 
 *Dan Musser and Matt Sperling*
 
@@ -78,7 +78,7 @@ But it's not all sunshine and roses for the Jeskai decks. Canadian Jon Stern too
 
 As do Martin Juza and Matej Zatlkaj, but by the skin of their teeth. In the last game, Zatlkaj's opponent, Jeremy Gagne, stuck [Liliana Vess](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) on an empty board, while Big Z was without a hand. Eager to end the game, Gagne used the Planewalker's minus ability to search up an [Elspeth, Sun's Champion](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). Big Z found a [Wingmate Roc](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) top-deck and promptly smashed face. "If he'd searched up an [End Hostilities](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities), then the Elspeth, I was dead." And when Juza was facing down two [Hornet Queen](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen)s (with the requisite infi-bees), "I thought about my outs and realized I had none." But regardless of his impending death, he drew for his last turn and saw his main-decked [Duneblast](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) staring him in the face. "I was like, 'Oh yeah.'" Understatement of the day. Juza swept the board and eventually overcame Zachary Prado. Both Juza and Zatlkaj will be back tomorrow.
 
-![](http://media.wizards.com/2014/events/ptktk/karsten_lyu.jpg)
+![](https://i.ormos.uk/6b/90/6b903e5107256b452b670d86a1f597aab1c173fe58f621b7676b332ab7b631ec.jpg)
 
 *Hall of Famer Frank Karsten and Lyu Li-Ciang*
 

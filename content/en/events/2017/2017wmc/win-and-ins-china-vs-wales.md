@@ -60,7 +60,7 @@ Here, playing for the Top 8, China was unlikely to do that, but with just five P
 
 China, on the other hand, is a country that has found sporadic success in the past—they were team World Champions in 2009—but were one of a handful of teams to have never advanced to Day Two of the World *Magic* Cup before this weekend. Captain Liu Yuchen and National Champion Lu Chao are both on the team for the second time, and after so many near-misses in the past, came to Nice, France ready to write a new chapter in the Chinese *Magic* history books alongside teammate Gao Tan.
 
-![](https://media.wizards.com/2017/events/2017wmc/winin_china_wales.jpg)  
+![](https://i.ormos.uk/3a/e6/3ae6a0c934d07958c0d6a1f87623860b981c535a0ecbe81fee7707b063f6f438.jpg)\
 *Neither China nor Wales expected to make it this far, and in the second to last round before the Top 8, both countries found themselves one win away from Sunday.*
 
 # The Games

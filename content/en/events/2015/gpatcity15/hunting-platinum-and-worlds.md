@@ -58,7 +58,7 @@ Since only a player's top six Grand Prix performances count toward their pro poi
 
 On top of that, reaching Platinum should put players right in the mix for a slot at the next *Magic* World Championship. No. 10 Shahar Shenhar has won the last two, and the top pros are on the hunt for a chance to unseat the reigning champion.
 
-![](http://media.wizards.com/2015/events/gpatc15/hayne.jpg)   
+![](https://i.ormos.uk/d6/48/d648e94a77aea841ae580201e0b912ce6d9b33b0266521619a78283b63570b8a.jpg) \
 *With 25 uncapped Grand Prix pro points, Alexander Hayne is determined to battle his way to the World Championship.*
 
 No. 24 Alexander Hayne is sitting at 37 pro points as of today, and is looking to add another Top 8 Grand Prix finish to nudge him closer to Platinum status. Coming off a victory at Grand Prix Krakow, is current sixth-best Grand Prix finish is good for a single pro point, so any improvement on that here—requiring 31 match points or more—would improve his odds heading into the end of the season.
@@ -69,7 +69,7 @@ In addition to edging Hayne toward Platinum, a series of strong Grand Prix finis
 
 He is currently tied for third in that race, alongside No. 17 Craig Wescoe, he said, so there's a reasonable chance that if he can get three points in Atlantic City—requiring a minimum of 12 wins—he should be in a good spot. In pursuit of that goal, he plans to hit “as many Grand Prix as I possibly can” in the final weeks of the season. On the agenda: a trip to Florence, Italy next week, followed by stops in Las Vegas, Minneapolis, Providence, Charlotte, and possibly Buenos Aires. “If I win one of those tournaments, I might not end up going to all of them,” but otherwise it will be a busy few weeks of traveling for the Pro Tour *Avacyn Restored* champion.
 
-![](http://media.wizards.com/2015/events/gpatc15/stark.jpg)  
+![](https://i.ormos.uk/aa/46/aa46f2f937f0927e2330b507440e7f25858a2287dccc59b35a2ab8e7822b1049.jpg)\
 *“I've been preparing and practicing so, so much the last few weeks” in order to unlock Platinum status, said Ben Stark.*
 
 No. 24-ranked Ben Stark, like Hayne, arrived in Atlantic City with 37 pro points in his pocket. He has his sights set on a Top 4 finish, which would earn him five additional pro points, meaning he would only need a single additional point to secure Platinum status with the three he'll earn for showing up at the next Pro Tour.
@@ -82,7 +82,7 @@ Stark plans to put that preparation into action at any Grand Prix within a reaso
 
 A slot at the World Championship, well, that would just be gravy, Stark said. It's unclear what the threshold will be to earn a spot, but players generally don't need much more than Platinum to qualify for the tournament, so a few strong finishes at the many Grand Prix he plans to attend should put him solidly in the running, he said.
 
-![](http://media.wizards.com/2015/events/gpatc15/utter-leyton.jpg)  
+![](https://i.ormos.uk/e9/c7/e9c7a356d0fec9abdd95321cd65ebd13b9f967eec4893eb2580ce7dc7b11a274.jpg)\
   *At 42 pro points, Josh Utter-Leyton is a single, solitary point from Platinum.*
 
 No. 15 Josh Utter-Leyton is so very close. With 42 pro points he needs only a slight improvement on his two worst Grand Prix finishes of the season—where he earned no pro points at all—in order to secure Platinum.

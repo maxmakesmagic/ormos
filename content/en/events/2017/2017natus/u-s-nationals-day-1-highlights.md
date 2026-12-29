@@ -69,13 +69,13 @@ The first and second place players from this weekend's competition will earn a p
 
 High-caliber players from across the country made their way to Richmond for U.S. Nationals, including some who competed for the title of World Champion just last weekend. Christian Calcano, Eric Froehlich, William Jensen, Seth Manfield, Brad Nelson, Gerry Thompson, and Owen Turtenwald, all fresh off their appearance on the World Championship stage, came to make a run at the title of U.S. National Champion.
 
-![](https://media.wizards.com/2017/events/2017natus/DSC_0048.jpg)
+![](https://i.ormos.uk/f9/c6/f9c6c830186ff8e43595c93635bf2241be9e0677380920a44d2f73b922b21df1.jpg)
 
 In Round 3, the feature match area hosted a particularly impressive suite of players: Seth Manfield, Brian Braun-Duin, and William Jensen, the 2015, 2016, and 2017 World Champions.
 
 This year's tournament is the first U.S. Nationals held since 2011. That means that the 2011 U.S. Nationals winner, Ali Aintrazi, has held the title for the past six years.
 
-![](https://media.wizards.com/2017/events/2017natus/DSC_0068.jpg)
+![](https://i.ormos.uk/dc/5b/dc5b4fada4a93c1306d3d46c5919cec825ede2072dc55fcbcee293336450fb4c.jpg)
 
 “I remember the biggest deck back then was Cawblade," Aintrazi said. “The Top 8 had six Cawblade decks, my Blue-Black Control deck, and one Pyromancer's Ascension deck. I had innovated the blue-black deck to beat the best deck in the format, which was Cawblade."
 
@@ -89,7 +89,7 @@ While Abzan Tokens made its way into the Top 8 on the other side of the world, i
 
 “The three most important cards are [Anointer Priest](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointer+Priest), [Anointed Procession](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Procession), and [Hidden Stockpile](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Stockpile)," said Brian Braun-Duin, who's playing Esper Tokens this weekend. “You can use [Hidden Stockpile](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Stockpile) plus [Anointed Procession](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Procession) to generate a lot of tokens every turn, and then [Anointer Priest](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointer+Priest) allows you to gain life off that token generation, which keeps you alive against a variety of decks."
 
-![](https://media.wizards.com/2017/events/2017natus/DSC_0020.jpg)
+![](https://i.ormos.uk/15/c0/15c069c8430f49f1757816c6acaaaee8343379c020316d2624da0db10e9dfb05.jpg)
 
 “I've been playing it for about a month, and I think it's finally waking up this week," said Ali Aintrazi, who's also on the deck. “It still hasn't put a good result up, so people are kind of prepared for it, but not really."
 
@@ -262,7 +262,7 @@ Today, Nelson drafted a base-green deck with a handful of blue cards and a singl
 
 The draft itself didn't go as well as Nelson hoped, but he was able to pivot into making the most of what he had during deck construction, based also on his read of what the other players in his pod had been drafting.
 
-![](https://media.wizards.com/2017/events/2017natus/DSC_0016.jpg)
+![](https://i.ormos.uk/7f/65/7f6535a725c8afa79456dbe98f0728434d81e090df7edcac519a1a72fe247c4b.jpg)
 
 “It's a weak deck, but I feel like there was enough waffling in the draft between colors that everyone seems a little off. When that happens, sometimes people pick early removal and then move away, so a lot of removal ends up on the benches."
 
@@ -286,15 +286,15 @@ At the end of Day 1, six competitors remained undefeated. Tomorrow, they'll lead
 
 Oliver Tomajko, from New York, has been playing Magic for about four years. Last year, he made the Top 8 of Grand Prix Portland playing Temur Emerge. Here in Richmond, Tomajko played Blue-Black Control in Standard. His favorite card in that deck is [Essence Scatter](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter), while his favorite card in his black-red aggro draft deck was Vance's Blasting Cannons.
 
-![](https://media.wizards.com/2017/events/2017natus/GP_Richmond17_Sager.jpg)
+![](https://i.ormos.uk/21/47/2147a669ffecf16489a1ae0e7a9428b19bc95b701d8659315c8fb0c334262e77.jpg)
 
 Jeremy Sager is from Madison, Wisconsin, and has been playing Magic since Journey into Nyx. He made the Top 16 of a handful of Grand Prix last year, and is off to a perfect start on Day 1 of U.S. Nationals. In Standard he played Sultai Energy. His favorite thing about the deck is drawing cards off of creatures like [Glint-Sleeve Siphoner](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Siphoner), a particular favorite, and [Rogue Refiner](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner). In draft, he put together a red-white deck. His all-star was a [Captivating Crew](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captivating+Crew), which in Round 6 got to repeatedly steal a [Blight Keeper](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Keeper) with a [Mark of the Vampire](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+the+Vampire) on it.
 
-![](https://media.wizards.com/2017/events/2017natus/GP_Richmond17_Hubbard.jpg)
+![](https://i.ormos.uk/a9/f1/a9f10cabcb22408ff2a6f7b460d39dd9174ef580e71a789fd83866d2e6361df4.jpg)
 
 Houston, Texas player Alan Hubbard has been playing Magic since 1996. He played Temur Energy in Standard because it has the most raw power-per-card. He drafted a Blue-Black Pirates deck for the last three rounds of the day, featuring a copy of the powerful flier and tempo card Dreamcaller's Siren.
 
-![](https://media.wizards.com/2017/events/2017natus/GP_Richmond17_Jimmy.jpg)
+![](https://i.ormos.uk/f3/24/f324f45184f90c4db03fa8464d8bc1a8d3161a84120d3caae54a6b903ff5db91.jpg)
 
 Jimmy Tessitore, from Herndon, Virginia, started playing Magic twelve years ago, and counts a handful of Grand Prix day twos as his Magic accomplishments. He played Mardu Vehicles in Standard because he loves [Heart of Kiran](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), and he carried his aggressive sensibilities into the draft, where he put together a red-white dinosaurs deck with two copies of [Sky Terror](https://web.archive.org/web/20171014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Terror).
 
@@ -304,6 +304,6 @@ I interrupted the interview. “Wait, you drafted [Revel in Riches](https://web.
 
 “Oh yeah," he replied.
 
-![](https://media.wizards.com/2017/events/2017natus/GP_Richmond17_Undefeated1.jpg)
+![](https://i.ormos.uk/3d/1e/3d1edaf8be93427c7ed03242fc1cfcfbc67d5bdfae16158aab818f141fced65a.jpg)
 
 Congratulations to the five Day 1 undefeated players of U.S. Nationals!

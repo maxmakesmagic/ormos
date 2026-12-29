@@ -56,7 +56,7 @@ Below are the profiles from each of the eight countries represented in the 2016 
 
 # Italy
 
-![](https://media.wizards.com/2017/events/2017wmc/t8_italy.jpg)
+![](https://i.ormos.uk/3f/20/3f206a51c319d04de773dc298dbfc8f2dead7f42f358414117ef7d28edcde7b6.jpg)
 
 **Name:** Adriano Moscato
 
@@ -102,7 +102,7 @@ Below are the profiles from each of the eight countries represented in the 2016 
 
 # China
 
-![](https://media.wizards.com/2017/events/2017wmc/t8_china.jpg)
+![](https://i.ormos.uk/80/c2/80c24229afd7c550d361cdfca5531d351b6bfdee6968996fb1ce9041cdefd94d.jpg)
 
 **Name:** Lu Chao
 
@@ -149,7 +149,7 @@ Below are the profiles from each of the eight countries represented in the 2016 
 
 # Poland
 
-![](https://media.wizards.com/2017/events/2017wmc/t8_austria.jpg)
+![](https://i.ormos.uk/d4/70/d4703f78d823d015229de700c0fb276dff898cb6b97ef854c3878ae98e392696.jpg)
 
 **Name:** Grzegorz Kowalski
 
@@ -196,7 +196,7 @@ Below are the profiles from each of the eight countries represented in the 2016 
 
 # Wales
 
-![](https://media.wizards.com/2017/events/2017wmc/t8_wales.jpg)
+![](https://i.ormos.uk/64/3a/643a9ea496a4c5ae1ef25b6d5531ec1ba9f39ceefc09c0b3a7f27784e9942b60.jpg)
 
 **Name:** Sam Rolph
 
@@ -244,7 +244,7 @@ When did you start playing *Magic*? *Lorwyn*.
 
 # Japan
 
-![](https://media.wizards.com/2017/events/2017wmc/t8_japan.jpg)
+![](https://i.ormos.uk/59/a6/59a65bb6bcc0482e9e4c5db591bb1a5161af00cb0225d3e4f58b7aa808be29af.jpg)
 
 **Name:** Yuuya Watanabe
 
@@ -292,7 +292,7 @@ When did you start playing *Magic*? *Lorwyn*.
 
 # Slovakia
 
-![](https://media.wizards.com/2017/events/2017wmc/t8_slovakia.jpg)
+![](https://i.ormos.uk/fc/00/fc00321fb300b872cce944a6ef807d2c6a52246bdaaddb0cc2dbd62699fbb2de.jpg)
 
 **Name:** Peter Snoha
 
@@ -338,7 +338,7 @@ When did you start playing *Magic*? *Lorwyn*.
 
 # Germany
 
-![](https://media.wizards.com/2017/events/2017wmc/t8_germany.jpg)
+![](https://i.ormos.uk/2c/bd/2cbdb8d6a27c6bfb8bf3d5700ef69da5e4c936b60e0330b0a56970e51839654e.jpg)
 
 **Name:** Philipp Krieger
 
@@ -384,7 +384,7 @@ When did you start playing *Magic*? *Lorwyn*.
 
 # Austria
 
-![](https://media.wizards.com/2017/events/2017wmc/t8_poland.jpg)
+![](https://i.ormos.uk/26/b1/26b1a6799db3ff7e0f880b3bc8c676c12183597775b0eea2d142478dca0a6202.jpg)
 
 **Name:** Oliver Polak-Rottmann
 

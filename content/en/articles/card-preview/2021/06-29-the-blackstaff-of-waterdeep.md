@@ -96,7 +96,7 @@ As far as play pattern is concerned, historically, cards like [Ensoul Artifact](
 
 Throughout The Blackstaff of Waterdeep's time in Future Future League, the long design process saw it go through many iterations of both text and numbers. Much like an animated walking statue does, it kept its primary form, but there was movement. And like I said, this was part of my very first deck, so some of those changes came as a result of my very own playtesting! The one that stands out most to me was getting the sorcery speed clause added to it. While it does drive down the power level being only sorcery speed, it offers a lot more fun gameplay not having to worry about on-board ambush blockers and doing combat math when the sizes of creatures grow after you block.
 
-![The Blackstaff of Waterdeep](https://media.wizards.com/2021/images/daily/c4rd4r7_MEu2YKBcFk.jpg)
+![The Blackstaff of Waterdeep](https://i.ormos.uk/d8/e1/d8e1363ef53cf82328bbc333d7a2ab59b16d0f265efa1713eb1a71261c8a44f2.jpg)
 
 The Blackstaff of Waterdeep | Art by: [Anna Steinbauer](https://web.archive.org/web/20210629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 

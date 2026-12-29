@@ -88,7 +88,7 @@ Kin Leong Chong (MYS) defeats Sung-Wook Nam (KOR) 2-0.
 
 **Match Two – Legacy – Cynic Kim (KOR) vs. Terry Soh (MYS)  
   
-![](http://media.wizards.com/2015/events/wc08/tr3_esper.jpg)**
+![](https://i.ormos.uk/35/9d/359d257c415af57e395c083cba41a3345e1516d67178f2601edbbc6f783aec75.jpg)**
 
 If I left that first feature match for more than a second, I invariably had to spend about five minutes sorting out how the bazillion tokens that were now on the table got there. This time, I didn’t have to worry about creatures in play, but every time I walked by, there seemed to be a fresh stack of cards in the graveyard. Keeping track of three matches is tough!
 

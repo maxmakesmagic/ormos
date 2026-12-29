@@ -64,7 +64,7 @@ Yet today, he showed that when he shows up, he can still play Magic with the bes
 
 Also undefeated is Fernando David Gonzalez, from Argentina, who finished the day at 7-0-1. He has three Grand Prix Top 8s, and most recently finished in the Top 8 of Grand Prix Los Angeles, another Modern event where he piloted Dredge. Despite that success, he chose Hardened Scales for the Mythic Championship this weekend, proving that he has Modern prowess no matter what the deck.
 
-![](http://media.wizards.com/2019/events/2019MC2/MC2_2019_London_DSCF7373.jpg)
+![](https://i.ormos.uk/38/d6/38d6655fcb6318a3b628d1ef95272001d370a4ee15130234bcb15472e4b3965b.jpg)
 
 # Enter War of the Spark
 
@@ -72,7 +72,7 @@ Mythic Championship II marks the debut of Magic's newest set, *War of the Spark*
 
 Players went all-out in crafting their decks with Planeswalkers, even if they only have a single ability. Yuuya Watanabe, for example, played three copies of [Davriel, Rogue Shadowmage](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Davriel%2C+Rogue+Shadowmage) in a 3-0 draft deck that was nothing short of a masterpiece.
 
-![](http://media.wizards.com/2019/events/2019MC2/Yuuya-Watanabe%27s-Decklist.jpg)
+![](https://i.ormos.uk/69/ab/69abd11a4fae595134b1b11a27b0682995debad83408fd79d564aa02783bff26.jpg)
 
 Planeswalkers weren't the only avenue to explore, as *War of the Spark* marks the return of Proliferate, a mechanic centered around counters of all kinds, from +1/+1 to loyalty. MPL member Ben Stark drafted a blue-green proliferate-centric deck on Day 1.
 
@@ -88,11 +88,11 @@ In *War of the Spark*, we've finally found Fblthp. Oliver Tiu, in fact, found Fb
 
 Modern favors one-drops, but in Limited they're a much less popular inclusion. But why put Planeswalkers in your deck when you can 3-0 with a big ... pack? herd? posse? ... of cats! Andrew Tenjum did just that, drafting five copies of [Charmed Stray](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charmed+Stray), the one-drop cat that likes as many friends as it can get.
 
-![](http://media.wizards.com/2019/events/2019MC2/Andrew-Tenjum%27s-Decklist.jpg)
+![](https://i.ormos.uk/e2/4b/e24b7652eae8e7020914de953c3c009b42dce61a74175b5aa547f7a73db13a2b.jpg)
 
 Still other players took the mana fixing in the set as an invitation to draft and cast every great card that came their way, like Kasper Nielsen. His four-color deck had a potent mix of removal, high-powered Planeswalkers, and a few very impressive creatures to boot, and took him to a 3-0 draft record.
 
-![](http://media.wizards.com/2019/events/2019MC2/Kasper-Nielsen%27s-Decklist.jpg)
+![](https://i.ormos.uk/e5/cd/e5cdeef23d8163c256d8505a95ce22a4f0a468a18f0d0ce250539b6b7f7a51e0.jpg)
 
 Day 2 of Mythic Championship II kicks off with another draft, where players will have even more opportunities to explore the powerful cards and synergies of *War of the Spark* Limited. Don't miss it!
 
@@ -118,4 +118,4 @@ One reason why he and several other players could afford to put a card tradition
 
 And that's it for Day 1 here at Mythic Championship II! Join us tomorrow at t[witch.tv/Magic](https://www.twitch.tv/magic) as players battle their way to the Top 8.
 
-![](http://media.wizards.com/2019/events/2019MC2/MC2_2019_London_DSCF7379.jpg)
+![](https://i.ormos.uk/c7/19/c71941e95d97399bf4213737742029dd429cd216b0b9ce21d8a85375ffd73cf3.jpg)

@@ -70,7 +70,7 @@ Pu developed a strong position early with [Raise the Alarm](https://web.archive.
 
 "You're way too nice," Tsai laughed.
 
-![](http://media.wizards.com/2014/events/gptai14/01_R8_Tsai.jpg)
+![](https://i.ormos.uk/9c/47/9c47eb580480b0b99da494d061f71cd6cb0f9c8562804b16842bb3f36ac744b3.jpg)
 
 *Deadguy Tony Tsai is looking for an answer.* 
 

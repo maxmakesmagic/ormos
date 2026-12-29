@@ -65,7 +65,7 @@ Kyle Boggemes is best-known as the finalist from Pro Tour San Diego 2010. Since 
 
 He was facing off against Sweden's Christian Ahlström. This was Ahlström's first Pro Tour, an invitation he earned with a Top 8 finish at Grand Prix Utrecht. Making Day Two on your first outing is achievement enough, but Ahlström has his eyes on the prize. He's piloting an Atarka Red deck reminiscent of Martin Dang's winning Pro Tour *Dragons of Tarkir* list.
 
-![](http://media.wizards.com/2015/events/ptori/r12_boggemes_ahlstrom.jpg)  
+![](https://i.ormos.uk/8c/c8/8cc897cd8a49ba133e87b4da597102896597b7918b8c5d9d8aacb9b414bd907d.jpg)\
 *While Christian Ahlström was representing an aggressive ol' faithful, Kyle Boggemes brought an interesting brew to the table.*
 
 **The Games**
@@ -76,14 +76,14 @@ Main-deck [Nyx-Fleece Ram](https://web.archive.org/web/20150801000000/http://gat
 
 Boggemes was down to just 4 life after the gains on his next turn. He solidified his board with a second Ram and a [Banishing Light](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) on [Monastery Swiftspear](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear). This tapped Boggemes out, and when Ahlström showed him that his last card was [Stoke the Flames](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames), his face betrayed that he couldn't believe it.
 
-![](http://media.wizards.com/2015/events/ptori/r12_boggemes.jpg)  
+![](https://i.ormos.uk/7f/24/7f2440989c745f10968bcf6f12daba101185173220a33b2d9400ec689ae9046c.jpg)\
 *Despite a start with the potential for some solid life-gain, Boggemes still lost out to the aggressive red deck in Game 1.*
 
 Ahlström's draw was a bit slower in the second game, with only an [Eidolon of the Great Revel](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) (immediately Silkwrapped) before his third turn. He brought out [Mana Confluence](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence) and summoned a replacement. Boggemes was ready with a second [Silkwrap](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap). He added [Herald of the Pantheon](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+the+Pantheon) to his board and passed.
 
 Ahlström poured out a sequence of [Foundry Street Denizen](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen) and [Hordeling Outburst](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) into [Stoke the Flames](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) on the Herald. Boggemes put up [Eidolon of Blossoms](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms) as a flimsy barricade and had no illusions about what was to follow. Ahlström sent in the whole team and dropped the signature [Atarka's Command](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command), trading off his Denizen for the Eidolon and knocking Boggemes down to 8.
 
-![](http://media.wizards.com/2015/events/ptori/r12_ahlstrom.jpg)  
+![](https://i.ormos.uk/e5/ce/e5ce5c37905a0526857d314adee803e3de203f0fd83e1df350358aedac3b71d0.jpg)\
 *Ahlström commands some killer attack steps in this match.*
 
 Boggemes took a moment. He knew things were precarious. He decided his best line was to lead off with [Kruphix's Insight](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruphix%27s+Insight), which added [Courser of Kruphix](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), [Nyx-Fleece Ram](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx-Fleece+Ram), and [Banishing Light](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) to his hand. He tapped the rest of his mana to bring out the Courser and mentally crossed his fingers.

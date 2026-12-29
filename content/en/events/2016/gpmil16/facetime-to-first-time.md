@@ -56,17 +56,17 @@ A cluster gathered around an obscure corner of the tournament hall at Grand Prix
 
 This was the Bilder Cluster.
 
-![](http://media.wizards.com/2016/events/gpmil16/Bilder-Cluster-The-Corner.jpg)
+![](https://i.ormos.uk/fc/68/fc6866fc2fc0a6ddedb378775f0c17d0a41127127eaaf0b610df17d9f50600f1.jpg)
 
 The two mothers who remained reclined with ease in their relaxing, portable furniture. The Bilder sisters live apart - Debbie Philadelphia, and Anne here in Madison – but reunited this weekend to form the epicenter of the cluster. The buzzing electrons around their nucleus were their children: Max (13), Harry (10), and Martijn (13), along with Madison friends Lachlan and the ringer of the crew, Kenton. "He's the alpha; he's in deep," the parents said.
 
-![](http://media.wizards.com/2016/events/gpmil16/The-Bilder-Clan.jpg)
+![](https://i.ormos.uk/ac/d2/acd2b7dbba7df73f5492161d8120d54c87a9e14e2842a8cf45bcef6160d3ea75.jpg)
 
 The family coordinated a weekend trip between school days for many of the boys' first Grand Prix tournament (though I'd be remiss not to say that this is Martijn's second). Unlike some of the unprepared, Anne and Debbie brought books, snacks, stitching materials and camp chairs; the whole set-up needed for a weekend in a convention hall.
 
 It was the perfect central command for the kids to buzz around between rounds, between draft pods, between whatever they wanted to do this weekend. In fact, on the second day, they had even gained another local parent, Lachlan's father Kelly. He pulled up a chair and joined the fun — another proton to the atom.
 
-![](http://media.wizards.com/2016/events/gpmil16/Anne-Stitching.jpg)
+![](https://i.ormos.uk/e6/1d/e61dde86da465052e863a5a8bc3864c10769821d6d0facd2618f0add306e709c.jpg)
 
 But just because this is the first Grand Prix for these teens doesn't mean they are new to the game. When I caught up with the boys, dominating an entire side event draft pod, they clued me in as to how they all wound up here.
 
@@ -76,7 +76,7 @@ It all started with Max back in 2013.
 
 Upon returning home he convinced his mother to get him an intro pack, and it was elementary from there.
 
-![](http://media.wizards.com/2016/events/gpmil16/The-Philly-Bilders-Debbie-Max-Harry.jpg)
+![](https://i.ormos.uk/6f/b2/6fb20fab06ea142f7c96ac9e3ca6039c0b95233bec6d27ba0cefbfbfc542c6f8.jpg)
 
 Max taught his brother Harry - who was seven at the time – to play, and on a family trip to Madison they taught their cousin Martijn. At a restaurant there it all coalesced; Max split the intro pack in two, and started gaming.
 
@@ -86,7 +86,7 @@ Despite 1,000 miles and a time zone between the trio, they kept in communication
 
 Each of the cousins continued to play at camps and at and their local stores — Max and Harry at Showcase Comics and Games in Bryn Mawr, and Martijn at Pegasus, On Board, and Mox Mania in Madison. Martijn even had both the Dungeons and Dragons club and the Sci-Fi club his at school for more *Magic*. But the family clique made sure to play together on both visits and over the internet.
 
-![](http://media.wizards.com/2016/events/gpmil16/The-Madison-Bilders-Martijn-and-Anne.jpg)
+![](https://i.ormos.uk/75/0f/750f09395effc31a1faf1ea38befaace17cb8514e443e3a89822732797d73784.jpg)
 
 And we're not talking about *Magic Online*.
 
@@ -100,7 +100,7 @@ The parents, in their enclave in the corner, love the ingenious use of technolog
 
 Between playing "online" and at FNMs and Preleases, the trio grew in both experience and network — with Martijn, friends like Seager, Kenton, and Lachlan at the local stores, who are all in attendance this weekend. Kenton is definitely the ringer, and was the one who pumped competition into their veins.
 
-![](http://media.wizards.com/2016/events/gpmil16/Harry-and-Kenton-Playing.jpg)
+![](https://i.ormos.uk/42/f2/42f2b10db9d22c1928224e95975e6c7b765391fcdec72c1750163be5811b4e2a.jpg)
 
 Now, after this inaugural Grand Prix — which they all, with resounded force, described as amazing — it's clear that they'll keep pushing forward. Onward and upward.
 
@@ -116,7 +116,7 @@ They were a dominating presence at the tables — such diminutive statures confi
 
 A few beats later, an unrelated "Ooohhh!" about another match right next door.
 
-![](http://media.wizards.com/2016/events/gpmil16/Kenton-Harry-and-Lachlin.jpg)
+![](https://i.ormos.uk/c2/0a/c20a96b154915a3bc32fa398e60f85258e45f28271654ccaa80d287f23b838b2.jpg)
 
 They constantly chatted — discussing their Sealed pools from the day before, their current draft decks, and how to change them in the future.
 
@@ -130,7 +130,7 @@ Seeing this gleeful group together took many players at the event back to when t
 
 "People aren't as pigeonholed by hobbies like that anymore," Anne added, qualifying, "though it's not true everywhere, yet."
 
-![](http://media.wizards.com/2016/events/gpmil16/Bilder-Cluster.jpg)
+![](https://i.ormos.uk/d2/b2/d2b2e4f70fdebe9ad8d96ea51be6074611683f1feea4be1a88c22c834caa12ab.jpg)
 
 But one place that was certainly true was the Bilder cluster, the bustling hive where all these players found refuge between the anxious rounds of the tournament. It's just us who feel that anxiety — not Max, Harry, Martijn, Lachlan and Kenton.
 

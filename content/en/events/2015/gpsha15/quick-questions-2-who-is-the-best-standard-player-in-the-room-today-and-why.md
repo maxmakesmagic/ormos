@@ -55,22 +55,22 @@ render_recovery: []
 ---
 # Who is the best Standard player in the room today, and why?
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQYuuyaTakahashi.jpg)  
+![](https://i.ormos.uk/ab/58/ab585e53f6d05a1db9a79e261d12a42b4e0cf62cb2c3b8e72277d950a2c582fc.jpg)\
 **Three-time Grand Prix Champion Yuuta Takahashi:** Me... (or anyone playing Abzan Aggro)... or Makihito Mihara!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQHuangHaoshan.jpg)  
+![](https://i.ormos.uk/ac/36/ac364158f501ca7e9cecf3681d723de876ffff7e5ec5a15a81bd33260620f2d1.jpg)\
 **5 Grand Prix Top 8s, Huang Hao-Shan:** Yuuya Watanabe. I don't really need to defend my answer very much.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQLeeShiTian.jpg)  
+![](https://i.ormos.uk/72/c3/72c305959a6843d381b64e08eca6d03b1e3d88de94e9cbc0995912a9b9ebc069.jpg)\
 **Four-Time Pro Tour Top 8 Competitor, Lee Shi Tian:** Kuo Tzu Ching. He has 11 Grand Prix Top 8s, mostly in Constructed Formats. I'm surprised he hasn't won a Grand Prix yet! (Just kidding! Hee hee!)
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQTeruyaKakumae.jpg)  
+![](https://i.ormos.uk/7b/4a/7b4acd69fd833431d627169613400dde0e37e2eef2f7f5f7d36c5ee33919f50a.jpg)\
 **Two-time Grand Prix Champion, Teruya Kakumae:** Nam Sung Wook. He is nsw1074 on *Magic Online* and is leading the MOL POY Standings!
 
 * * *

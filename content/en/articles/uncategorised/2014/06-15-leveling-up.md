@@ -68,7 +68,7 @@ I sat down with Daniel Kitachewsky who has been promoted to a level 4 judge this
 
 "If a judge made a mistake back in 2006, I would go up to him and tell him - sometimes even in front of the players - that he just messed up. It's much better to pause the game and tell the players that they need to wait for a second. Then you take the judge away, talk to him in private and after you worked out what went wrong, you're having him fix the game state so he doesn't lose face in front of the players. It's much better this way."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/daniel-kitachewsky.jpg)
+![](https://i.ormos.uk/04/cd/04cd130ddccd4afdabf03861b44aa4fa98b3c4ef4a29cec95d48057abfc105ee.jpg)
 
 *Daniel Kitachewsky has leveled up this weekend!*
 

@@ -80,7 +80,7 @@ Now, both pieces use art from previously released sets, but the full-bleed versi
 
 ![Fire favorites Sword of Fire and Ice](https://media.wizards.com/2020/2xm/en_a4fR3NnzQv.png)
 
-![Sword of Fire and Ice Art](https://media.wizards.com/2020/images/daily/MbtILQANOj.jpg)
+![Sword of Fire and Ice Art](https://i.ormos.uk/f1/01/f101d55fbe021e23dca999b2c976a7610746549c6bfc162c36f5669eadbadbc4.jpg)
 
 Sword of Fire and Ice | Art by: [Dan Dos Santos](https://web.archive.org/web/20200723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dan%20Dos%20Santos%22%5D)
 

@@ -117,21 +117,21 @@ You're all set! Now it's time to actually go and open up some of those cards!
 
 When you head into the Prerelease and sit down to play, you'll be handed this wonderful item! Check out the sweet deck box we have in store for *Core Set 2019*:
 
-![](https://media.wizards.com/2018/images/daily/5IAaTXutmy.png)
+![](https://i.ormos.uk/e3/84/e38482b939d825fb0d21a087c1d3afe610dfe9e3615680d58bee757c927bdbd2.png)
 
 That box is yours to keep! Store your Prerelease deck in it today, and then perhaps put another deck in there later. Oh, and that's not all!
 
 You'll also find this lovely spindown D20:
 
-![](https://media.wizards.com/2018/images/daily/944xcsr6bz.png)
+![](https://i.ormos.uk/3a/70/3a707d1ecf05792b1c84015758136e229c5f7c21d7d19454c42dd9f01643f5e0.png)
 
 You can expect an insert telling you a little about what's going on with *Core Set 2019*—and a little about building a Sealed deck, too:
 
-![](https://media.wizards.com/2018/images/daily/944xcsr6bz.jpg)
+![](https://i.ormos.uk/f8/15/f8155d2bdb74876fec33e38d01fcedfd66adab67030afd6ab3832fa0f9f913bf.jpg)
 
 But most important of everything inside your Prerelease pack are the six booster packs that will give you the cards you need to build your Sealed deck, plus your shiny bonus Prerelease card. (Which could be any rare or mythic rare in the set!)
 
-![](https://media.wizards.com/2018/images/daily/40OkZi8YiM.png)
+![](https://i.ormos.uk/2a/67/2a679f62c570480fe63d6a6e93a4751e95f0d3799b0d584b567c36b6685d6786.png)
 
 First things first: crack open those booster packs! Then, you'll have a stack of cards.
 
@@ -169,7 +169,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

@@ -111,7 +111,7 @@ I'm willing to take on the double red in the casting cost to throw this in at th
 
 Here's my ideal scenario: Open Mirrorwing Dragon pack 1, pick 1. Start prioritizing instants and sorceries that buff the rest of my team as well as any token creators. Think pump spells like [Rush of Adrenaline](https://web.archive.org/web/20160705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Adrenaline), [Strength of Arms](https://web.archive.org/web/20160705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Arms), or, if you're feeling extra spicy, [Uncaged Fury](https://web.archive.org/web/20160705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncaged+Fury). If your draft goes particularly well, you might even pick up Hanweir Garrison or [Devils' Playground](https://web.archive.org/web/20160705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devils%27+Playground) to make lots of creatures for your pump spells to target.
 
-![](http://media.wizards.com/2016/images/daily/sL0cLWLDYA_Christmas.png)
+![](https://i.ormos.uk/5f/77/5f7772a165609a699f4b070f6f1a97114215a869ce20596b0309f64ee2c54c7b.png)
 
 Here's the other, and perhaps even *more* amazing, thing about our flying friend. Not only does it copy *your* spells that target it, it copies *your opponent's* spells, too.
 
@@ -123,7 +123,7 @@ But wait.
 
 That's when the realization hits you. If you cast [Angelic Purge](https://web.archive.org/web/20160705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Purge) on the Mirrorwing, you'll be exiling your entire team as well. Let's take a look at this card's rules text again.
 
-![](http://media.wizards.com/2016/images/daily/mFO1h3Q7PM.png)
+![](https://i.ormos.uk/4b/4f/4b4f4ae28c2ed72ab6c34a8e181f20d15084d64a4b69af8a0aed2f18b49fa861.png)
 
 That's right! Mirrorwing Dragon has some amazing protection built right in. It threatens to destroy your opponent's entire team if they try to destroy it. It's basically the concept of mutually assured destruction that the Cold War was built around. (See, I didn't copy in *every* class.)
 

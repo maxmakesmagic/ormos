@@ -105,7 +105,7 @@ With everyone else out of contention, you add $7 to the growing stack of money i
 
 The [Evolutionary Leap](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolutionary+Leap) dilemma from earlier? It's not an issue in Auction Draft. If you're drafting with a bunch of competitive players, (in my experience, Spikes absolutely love this format) you'll probably be able to get most of the cards you want at a discount because the most flavorful cards in a given format aren't always the most powerful cards. That allows you to bid whatever it takes to get the key cards for your deck.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Glint.jpg)
+![](https://i.ormos.uk/64/42/644285af8d6e2248c7954087f5891bf863651eae269a7367127a0eaab6e48dac.jpg)
 
 [Glint](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint) | Art by [Igor Kieryluk](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 

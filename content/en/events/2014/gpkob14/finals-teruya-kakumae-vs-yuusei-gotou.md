@@ -62,7 +62,7 @@ Teruya Kakumae's first play of the finals was a [Vexing Devil](https://web.archi
 
 Gotou played a [Tarmogoyf](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), forcing Kaukumae to spend a [Rift Bolt](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) to remove it. Kakumae played an Eidolon of Great Revel and passed it back to Gotou.
 
-![](http://media.wizards.com/2014/events/gpkob14/FN_gotou.jpg)
+![](https://i.ormos.uk/be/ea/beea417cb7fee6754ef2526c1a519f6f5542479a38ba1fb920f2254e9606a4c0.jpg)
 
 *Yuusei Gotou*
 
@@ -84,7 +84,7 @@ Gotou quickly dropped Kakumae to 7 with his army. Though Kakumae was able to rem
 
 Kakumae started the third game of the finals with a [Vexing Devil](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Devil). Gotou took the opportunity to take four damage rather than let the 4/3 onto the battlefield. Kakumae was then able to land an [Eidolon of the Great Revel](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) on his second turn.
 
-![](http://media.wizards.com/2014/events/gpkob14/FN_kakumae_gotou.jpg)
+![](https://i.ormos.uk/de/36/de365cdfbc3e6808eacd16cdb0a1fc4d436202a175607e04f8ce8315b212bcce.jpg)
 
 When Gotou wanted to recreate his combo from the last game--[Sunbeam Spellbomb](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunbeam+Spellbomb) and [Ensoul Artifact](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact)--he was forced to fall to 12. When Kakumae played a [Vexing Devil](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Devil) on his third turn, Gotou thought for a while before falling to 8 to stop the Devil from entering the battlefield.
 

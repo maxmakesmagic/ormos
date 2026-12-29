@@ -60,7 +60,7 @@ Hexproof Auras aims to set up one creature—preferably one that can't be target
 
 The decks can be non-interactive, but both players really want to attack with their super-charged creatures. They need to get into the red zone. So often the big, untargetable, barely killable Bogle has to stay at home to block a 10/2 [Ornithopter](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter), and vice versa. It's a race, and it's math-y, and it can be tough.
 
-![](http://media.wizards.com/2015/events/2015wc/r5_manfield_wilson.jpg)  
+![](https://i.ormos.uk/f7/c2/f7c2aef4b50e2ce10fa0f94b053e8a3c0509093684bb3725cfb2b3296521c6d8.jpg)\
 *Both Seth Manfield and Jacob Wilson went with aggressive decks that are often described as linear.*
 
 There are still gaps and holes to exploit. [Etched Champion](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) and [Spellskite](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) are particularly troublesome creatures for most decks to face. But both players will have to test and prod to find those holes before swinging for the win, like a pack of velociraptors checking for weaknesses in their pen.
@@ -71,7 +71,7 @@ Both players started with strong first-turn plays. Wilson had a [Vault Skirge](h
 
 Manfield added [Kor Spiritdancer](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Spiritdancer), then put [Rancor](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) and [Glaring Aegis](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glaring+Aegis) on it to draw some cards and swung in for 8 damage. He passed the turn back up 18-11. But Wilson had his [Steel Overseer](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer), [Etched Champion](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion), and [Blinkmoth Nexus](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) joining the Skirge, and was an unblockable, growing assault. The Skirge also was gaining some precious life back as well.
 
-![](http://media.wizards.com/2015/events/2015wc/r5_wilson.jpg)  
+![](https://i.ormos.uk/77/0c/770c4cd24577dc3654a3b14f5d96e274a0b88fc87a6092e40d291420c397ff0e.jpg)\
 *Wilson unleashes his army of artifacts, hoping it's enough.*
 
 And so the two swung at each other, as the artifacts and the Spiritdancer continued growing, At thirteen power, and with Wilson at 13 life, the dancer came a rumblin', forcing the [Etched Champion](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) to soak up a few damage. It was clear Wilson was falling behind. That [Kor Spiritdancer](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Spiritdancer) just kept growing and growing at a faster-and-faster clip.
@@ -86,7 +86,7 @@ In the second game, though Wilson didn't have a super-aggressive start, he did h
 
 Manfield didn't kill the creature directly, but had a [Stony Silence](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) that would negate almost everything in Wilson's deck. Though Wilson countered the first copy with a [Spell Pierce](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce), the second one got through.
 
-![](http://media.wizards.com/2015/events/2015wc/r5_manfield.jpg)  
+![](https://i.ormos.uk/19/da/19da16a1adcdfc695dcbd5b8496ffd51baa71be7d4158bbae896f128cd529e49.jpg)\
 *Manfield brings the match to swift silence.*
 
 Wilson now had to completely change his game plan. He sat looking at the creatures on his board, searching for what he could do. He was even down to just one mana. "Judge, the [Stony Silence](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) stops this activated ability, right?" Wilson pointed to his [Darksteel Citadel](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel). Judge Toby Elliott nodded stoically.

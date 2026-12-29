@@ -56,7 +56,7 @@ Four of the very best players in the world have reached the Sunday playoffs for 
 
 The format for the Top 4 is Standard, and the playoffs will start right after the conclusion of the Pro Tour Team Series Championship. One semifinals will be played between Jensen's Temur Energy and Chew's Blue-Black Control; the other is between Utter-Leyton's Blue-Black Control and Dominguez's Ramunap Red. Then the remaining two players will play one final match to determine who will win the $100,000 first-place prize and the title of 2017 *Magic* World Champion.
 
-![](https://media.wizards.com/2017/events/2017WC/t4_jensen.jpg)  
+![](https://i.ormos.uk/ba/00/ba00c6570bf723037269e085203c967570f752fdb5358e1f0c57f1f98019f073.jpg)
   
 **William Jensen**
 
@@ -131,7 +131,7 @@ Javier Dominguez, the player with the most lifetime pro points from Spain, had c
 
 * * *
 
-![](https://media.wizards.com/2017/events/2017WC/t4_chew.jpg)  
+![](https://i.ormos.uk/dc/91/dc91b939f33c04975b38d5aaf6d21dde4d34b7abf71198240ab11c9fdccb36af.jpg)
   
 **Kelvin Chew**
 

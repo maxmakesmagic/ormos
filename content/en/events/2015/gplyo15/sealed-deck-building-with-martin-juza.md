@@ -61,7 +61,7 @@ render_recovery:
 ---
 This Gold-level pro already had a staggering 23 Grand Prix Top 8s to his name, but he was here in Lyon in the hope of adding the 24th to his resúmé. As one of the eleven players in the room with three byes, I sat down to observe his process for building a *Battle for Zendikar* Sealed Deck.
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_sdb_juza1.jpg)  
+![](https://i.ormos.uk/9f/df/9fdfab82c899b3717609d719cbf70627dc98dc79116058acb2f999be66441bae.jpg)\
 *Martin Jůza*
 
 To start, here is the complete pool that Jůza received. It's formatted as a single deck to allow you to load up the list on *Magic Online* and try to build it yourself; a more easily digestible color-by-color overview will be provided afterward.
@@ -518,7 +518,7 @@ Unsure what the best build was, he sleeved up both decks, drew opening hands, an
 
 "I think I had exactly enough Allies to make it work," Jůza told me after he finished registering his deck. "Although I'm not a huge fan of cards like [Expedition Envoy](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Envoy), the fact that it all worked together with my uncommon Allies was good enough for me. White/Blue Fliers looked nice at first, but lacked ways to win and would face problems closing out a game."
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_sdb_juza2.jpg)
+![](https://i.ormos.uk/11/f2/11f2f292b44a496d3f6cd87dfb90686388267126b05fde23ff571064b7b7dd36.jpg)
 
 "I think I will have a hard time winning games without them," Jůza said but that, if he drew a [Resolute Blademaster](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resolute+Blademaster), his deck would be very powerful. During the byes, I watched Jůza play several practice games where he managed to curve out perfectly with early creatures into [Ondu Champion](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ondu+Champion) and [Resolute Blademaster](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resolute+Blademaster), and he crushed his opponents with them.
 

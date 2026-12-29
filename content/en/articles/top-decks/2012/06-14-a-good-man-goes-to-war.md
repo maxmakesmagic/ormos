@@ -82,7 +82,7 @@ render_recovery:
 ---
 Special lands come in all different varieties. Sometimes they seem innocuous while pushing the envelope toward nuclear Armageddon superpowers ([Polluted Delta](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta)), and other times they play like [Rishadan Port](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port), [Wasteland](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), and [Strip Mine](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strip+Mine)—they aren't ambiguous at all on that whole "power level" thing; there is nothing vague about how they make **Magic**ians miserable. Can you believe when I was playing my first PTQ they let you run *four* [Strip Mine](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strip+Mine)s? And I didn't? *Don't know which is worse...*
 
-![](http://media.wizards.com/images/magic/daily/td/td199_moor.jpg)
+![](https://i.ormos.uk/fc/fb/fcfb3d75554406ddecb4439e07b02d2960950aea35a53648ca4094f24c99330d.jpg)
 
 [Moorland Haunt](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moorland+Haunt) | Art by [James Paick](https://web.archive.org/web/20120614000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22James+Paick%22%5D)
 
@@ -128,7 +128,7 @@ That, my dear readers, is the secret at the end of the lands-rainbow.
 
 Many players don't consciously understand what the limiting factor of deck design is. It's the number sixty; as in, you only want to play sixty cards in your deck. If they let you play smaller amounts of cards, we all would. We would have completely different rules for mana balance and cantrips; likely our cards would get a hair cheaper.
 
-![](http://media.wizards.com/images/magic/daily/td/td199_keo5omkeb8.jpg)
+![](https://i.ormos.uk/45/6d/456d9b42ef7385add109ff4f57234c6cb3b593376aff553ab4d5dba328eaa308.jpg)
 
 [Plains](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) | Art by [John Avon](https://web.archive.org/web/20120614000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22John+Avon%22%5D)
 
@@ -152,7 +152,7 @@ That's quite a bit of preamble to get to this point... but I was trying to *make
 
 Cathedral of War is in both **Duels of the Planeswalkers** 2013 and ***Magic** 2013*. So if you go back to [Max McCall's preview of Sublime Archangel](/en/articles/feature/2012/06-11-duels-of-the-planeswalkers-2013) earlier this week, something probably clicks for you... "It's not unusual for her to attack for the full 20."
 
-![](http://media.wizards.com/images/magic/daily/td/td199_zs60mzft9p.jpg)
+![](https://i.ormos.uk/51/89/5189b72a5a54aa73c965236ce80920be5a5546c8c1dcc0d0f8268c26c12ad3fe.jpg)
 
 Cathedral of War | Art by [Kekai Kotaki](https://web.archive.org/web/20120614000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Kekai+Kotaki%22%5D)
 
@@ -196,7 +196,7 @@ For that matter, there isn't anything stopping you from grabbing two Cathedrals 
 
 No reason a trigger or so down the line your Titan isn't attacking for 10+ itself.
 
-![](http://media.wizards.com/images/magic/daily/td/td199_geist.jpg)
+![](https://i.ormos.uk/87/06/87065eeafd78398773f40303ae6dacf14559d971f30068ec51a3cb571290d71e.jpg)
 
 [Geist of Saint Traft](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) | Art by [Igor Kieryluk](https://web.archive.org/web/20120614000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Igor+Kieryluk%22%5D)
 

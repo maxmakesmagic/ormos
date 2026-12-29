@@ -56,21 +56,21 @@ Quick Questions starts off with a look at awkward or retrospectively rough first
 
  **Looking back at all the *Magic 2015* drafts you've done, what's the worst card you've taken Pick 1, Pack 1?** 
 
-![](http://media.wizards.com/2014/events/ptm15/kuo_draft.jpg)
+![](https://i.ormos.uk/aa/95/aa95631f2a1052568e26fdd6f251d728b0acedd2d4f3b1130f410d6e6455cedf.jpg)
 
  ***Tzu-Ching Kuo, 6-2 on Day 1** - Some green card probably. I hate drafting green in this set. I'll do anything I can to avoid it.* 
 
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/jensen_draft.jpg)
+![](https://i.ormos.uk/a0/6e/a06e2e01c4896b43d6ad3cc096df33512d5c0e7435ccad4dbe587ea9007c66b2.jpg)
 
  ***William Jensen (20), 8-0 on Day 1** - I think I once took [Aeronaut Tinkerer](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeronaut+Tinkerer), which might be worse than [Bronze Sable](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable).* 
 
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/martell_draft.jpg)
+![](https://i.ormos.uk/5e/4d/5e4d6efffb180bb99669ea0da077366e33d652d5eeacef440e8aa025888fc86b.jpg)
 
  ***Tom Martell (7), 5-3 on Day 1** - [Oreskos Swiftclaw](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Swiftclaw). One-toughness guys are so bad in this format.* 
 
@@ -91,7 +91,7 @@ Quick Questions starts off with a look at awkward or retrospectively rough first
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/finkel_draft.jpg)
+![](https://i.ormos.uk/df/fb/dffbc119d425912c734b58a0ab0fdc56336ba05d1d017e8993aa483bbcb350cd.jpg)
 
  ***Jon Finkel, 6-2 on Day 1** - I've first-picked some pretty bad cards, a lot worse than [Welkin Tern](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welkin+Tern), I'll tell you that. Probably [Runeclaw Bear](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear).* 
 

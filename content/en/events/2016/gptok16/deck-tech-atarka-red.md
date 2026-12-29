@@ -61,7 +61,7 @@ render_recovery:
 ---
 The interesting thing about Standard is that it never really stays the same.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_DeckTechAtarkaRed1.jpg)
+![](https://i.ormos.uk/0a/92/0a928cf738abea68f959f2650e95d9edbadf946d13f48d2c8c0aa23e026034cb.jpg)
 
 During the period leading into Shadows over Innistrad, the perceived "best decks" to the general public were Mono White Humans and Bant Company. Since then, the little white men have dwindled in numbers, and Bant Company didn't quite live up to expectations despite having so many pilots at the Pro Tour.
 
@@ -71,7 +71,7 @@ The past three weeks have been a roller coaster ride, quite literally. With Stan
 
 This is exactly what Raymond Tan is betting on this weekend.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_DeckTechAtarkaRedRaymondTan1.jpg)  
+![](https://i.ormos.uk/0c/7b/0c7b458a9a0c5e129671938793a4808565ca713045d80fa51ff1fcf30741391c.jpg)\
 *Raymond Tan*
 
 The two-time Malaysia National Champion is a member of DE Cards, one of the premier teams in this country. His claim to fame and most memorable achievement would be winning Grand Prix Kitakyushu in 2013, which makes him one of the few non-Japanese players to have ever won a Grand Prix in Japan.
@@ -92,7 +92,7 @@ Most players would agree that the one-drops are the most crucial part of a Red a
 
 "It's just the usual stuff. A bunch of one-drops, Abbot of the [Keral Keep](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keral+Keep) and [Reckless Bushwhacker](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Bushwhacker). [Titan's Strength](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) will provide some burst damage and [Atarka's Command](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command) is still the best card in the deck. The deck isn't revolutionary, it's simply forgotten. And this weekend is the best opportunity to play it."
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_DeckTechAtarkaRedRaymondTan2.jpg)  
+![](https://i.ormos.uk/46/c6/46c6f17b948c8d35e20304a4fe66bffeb519816de09a8a686b8a96597558de4a.jpg)\
 *8-1 in Day 1, and still going strong!*
 
 What did Tan expect the metagame to be in Tokyo?

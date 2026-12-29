@@ -96,7 +96,7 @@ Let's do this.
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/ac/e8/ace8b498cf79b662248fa67df62b0b16253ba769363dd00468517aae6f8559ea.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card01b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/cd/c6/cdc6a891b2252d073db16b69965974b98d2e041d25279e33ad27a091f09b4601.jpg" alt="" width="257" height="74">
 </figure>
 
 We'll start with an appetizer. [Thirst for Knowledge](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) is hardly the least offensive of the cards in this article. Despite that, it saw heavy play through all of its lifetime in Standard and Extended, and was powerful enough in Vintage thanks to the Moxes that the DCI chose to restrict it when [Mana Drain](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain) decks were a dominating force. Let's see what R&D said about it before it was printed. One note: In this example and throughout the article, I've changed the initials of those involved to D1, D2, etc. to protect their identities. I still work with some of these people, after all…
@@ -121,7 +121,7 @@ Compared to the rest of the cards here, this one probably seemed just fine.
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/ab/54/ab54fa4aa7f5b53f9a04e668c65face0268e55e00c2309e9cbcc7b17934a9541.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card02b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/e1/d1/e1d1a13a630bfbb8c8a92f6b290ff55d968ec9c40835e789e1b244eaa4ad70ce.jpg" alt="" width="257" height="74">
 </figure>
 
 [Disciple of the Vault](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault) was one of two key cards that fuelled the artifact attack deck that dominated Standard soon after *Darksteel* released, which was popularly called "Affinity" even though the most powerful cards in the deck lacked that keyword. When you can play 45 artifacts in a 60-card deck and a bunch of ways to sacrifice artifacts at will, this card was frequently a one-mana double [Lava Axe](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe).
@@ -146,7 +146,7 @@ I am certain that the aesthetic benefit of mirroring [Leonin Elder](https://web.
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/f8/2d/f82d577e2360d3efbc52fca002154e2d9f9cb101eacdb4046a92d4977eae596c.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card03b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/60/a4/60a4c67e5db667119e2ccd6c946bc980377c7b88a41e6e76f4db77f617c0e794.jpg" alt="" width="257" height="74">
 </figure>
 
 We now have found our first card with the actual affinity ability. How much discussion was there about this creature, which is potentially a zero-mana 2/2?
@@ -157,7 +157,7 @@ Mission accomplished!
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/96/28/9628457d89e5a9bce6982b5ab32ef2a906fbfac53e3e8f1fe7e73a2b6ebb084d.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card04b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/52/b0/52b0fb39b87bfd9cb8d773600d7add782ac79db58fd2fe126bf8791beafce948.jpg" alt="" width="257" height="74">
 </figure>
 
 > D1 9/14 I think the fact that this guy \*could\* cost 0 mana is Johnnyriffic.  
@@ -174,7 +174,7 @@ Let's pause for a moment to appreciate how difficult affinity is to deal with as
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/66/f4/66f4a36aa2baadca7e015a47e9fc6af16a57475a04e830fcf60c28d1a3cb98c0.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card05b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/40/c9/40c9247f96234d0917ea937388ad1b0d0fb75dd58c55fa0079cc2ce425f706b5.jpg" alt="" width="257" height="74">
 </figure>
 
 [Goblin Charbelcher](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) looks like a cute and goofy card. In reality, it's a little bit of a monster, enabling Extended combination decks that won on turn two or three at [Pro Tour New Orleans](/en/articles/event-coverage/2003/11-02-live-coverage-of-2003-pro-tour-new-orleans) in 2003 by casting [Mana Severance](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Severance). You can also win on turn one or two in Legacy and Vintage by playing one or zero lands in your deck thanks to those formats' copious fast mana. There is exactly one comment on the card. Let's have a look:
@@ -185,7 +185,7 @@ I have more sympathy for this card than any other in this article, as it's hard 
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/0b/0e/0b0e4623e69f476cc2ad72ca801694fc0039330cbea56e4fe21b48a7fc13025f.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card06b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/6e/ec/6eec916bf9b9307763ecba2566396f5ad408e8369452f5a6bcc406af33a9d249.jpg" alt="" width="257" height="74">
 </figure>
 
 And now, we come to the artifact lands. These interact very powerfully with affinity cards, for which they serve as lands that make two mana. These also interact powerfully with cards like [Arcbound Ravager](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Atog](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog), and [Thirst for Knowledge](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) that require artifacts as food. Normally, the requirement that one play enough lands to cast one's spells would keep one from playing too many artifacts, but with artifact lands in the mix the sky was the limit. Ravager Affinity decks, for example, commonly played 45 artifacts. This made [Arcbound Ravager](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and [Disciple of the Vault](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault) much more powerful. The artifact lands eventually found themselves on the Standard banned list, a fate shared by few other cards.
@@ -204,7 +204,7 @@ Ah, that clears everything up.
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/cd/5a/cd5a47c962c40563f77631bf2b89b20487ed22d9744062a05e53999028f5ab42.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card07b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/a9/8e/a98eb10b307d084ee1c68f8b8f7707e041ef7ea478d326e5dd14a55c0f07e884.jpg" alt="" width="257" height="74">
 </figure>
 
 Here's the second most common answer to the "What card would you use a time machine to remove from **Magic**" question. This card is not my answer, but I think it's a reasonable one, as it's bad news for a format when a colorless card is this powerful. Regional Championships in 2004 were dominated by three different decks: Ravager Affinity with [Skullclamp](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), Goblins with [Skullclamp](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), and an Elf-based [Tooth and Nail](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck with [Skullclamp](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp). Fewer than one fifth of the people who qualified for Nationals that year at Regionals did so *without* a set of [Skullclamp](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)s in their main deck. [Skullclamp](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) soon found itself banned from Standard and Extended, and it was also decided that the card was too powerful for Legacy. Let's see what the developers had to say about it.
@@ -220,7 +220,7 @@ Here's the second most common answer to the "What card would you use a time mach
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/cc/9c/cc9cd05e93cec610a17c0be9c75ce484cf1a9f547e6c233fd0d9aa09ee90295a.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card08b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/b6/25/b62558fb72585b266ed7b468f10b4e052c3c0d2b2a664ca1cc3440ef75ecfe1b.jpg" alt="" width="257" height="74">
 </figure>
 
 > D1 2/10 Lowered CC to o1 and changed to "your" upkeep (think multiplayer)  
@@ -232,7 +232,7 @@ Here's a card that is deceptively powerful. Mana is one of **Magic**'s core reso
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/6e/5c/6e5c8555d90ed753cd4a0b1e7734bbefd399f1504379d182948ab0d3c0f1d9bd.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card09b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/58/fc/58fc441c9a00411e69b568a8005229fd59814f862ea4c9212c5d8edde96dec8d.jpg" alt="" width="257" height="74">
 </figure>
 
 And now, the winner. This is the most common answer we have to the time machine question. It's the star of the Ravager Affinity deck that ran roughshod across Standard for a year, hand in hand with so many other cards in this article. As you can see, the card was popular with developers, but this was before a significant change was made to the card. (Note that "chimera" was the playtest name for modular.)
@@ -250,7 +250,7 @@ This may be the single most costly Multiverse comment ever made.
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/bd/fc/bdfcad4ad40c4e5e060a1db5d3afc9e6f69677977b8385f26eeb24cdfc937148.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card10b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/bd/2d/bd2db25ed62fc861b7f546a147957be128b76d2af695356d0a2aa1818960060f.jpg" alt="" width="257" height="74">
 </figure>
 
 I mentioned [Trinisphere](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) last week as a card whose impact on Vintage we should have thought about. Winning the die roll and casting [Trinisphere](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) on turn one with [Mishra's Workshop](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) can really screw up a game of **Magic**. Someone on the receiving end of that can't cast their Moxes or anything until turn three, and by that point they are likely stuck underneath a [Tangle Wire](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire), sacrificing permanents to a [Smokestack](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack), or getting beaten down by a [Juggernaut](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut). That is not a recipe for good **Magic**. [Trinisphere](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) has done some noble anti-combo work in formats like Extended and Legacy, but I think that wasn't worth the cost to Vintage when we could have just made a different anti-combo card instead.
@@ -262,7 +262,7 @@ The first comment here makes me sad. The second comment here makes me happy. Unf
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/bc/05/bc056d6568f357724e53133cf317a858402e22d38dc067ea9bf5bcc9e41409eb.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card11b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/19/34/193480a727389d945bfc4d2427263a992b526f7560f7e32c800a46c7a4857ae1.jpg" alt="" width="257" height="74">
 </figure>
 
 [Skullclamp](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) was banned before the *Mirrodin* Block Constructed Pro Tour Qualifier season. Despite that, Affinity was still easily the best deck in the format, largely because of this card. No longer able to draw a million cards to find a [Disciple of the Vault](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), instead Affinity decks had to settle for giving creatures +11/+0 for three mana. Let's see what R&D had to say about that.
@@ -356,7 +356,7 @@ A full 38 of the 60 maindeck cards were mentioned in this article, which is abou
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/1b/95/1b95177dcc7bae8b0736852269afa7d5737eae26a9e6f8aba0ec85021055f64f.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card12b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/b1/1d/b11dbf4fc321c443adfccab96526177b142e835511ae46cf9093e9cee78cd425.jpg" alt="" width="257" height="74">
 </figure>
 
 Here's another card I consider regrettable, although not cataclysmically so. This card, when combined with [Strip Mine](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strip+Mine) or more commonly [Wasteland](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), has the ability to ruin perfectly good Eternal games. This happens with great regularity in Vintage and **Magic Online** Classic, in which one can use the aforementioned [Mishra's Workshop](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) to cast a [Crucible of Worlds](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) very quickly. Let's see what comments there are.
@@ -370,7 +370,7 @@ Hrm. I got to the end of *Mirrodin*, but I'll let you in on a secret: none of th
 
 <figure class="archive-card-image-tiles">
   <img src="https://i.ormos.uk/8e/7a/8e7afbf8eb7c4ee38f91506ada71f541153c5a9c7f20eb1835e541b5254a45bd.jpg" alt="" width="620" height="254">
-  <img src="https://media.wizards.com/images/magic/daily/ld/ld135_card13b.jpg" alt="" width="257" height="74">
+  <img src="https://i.ormos.uk/46/50/46505c006f1ab85e2a2643514338ffee37f0acd77766aa1a3272ec5ed961d471.jpg" alt="" width="257" height="74">
 </figure>
 
 > AF 10/24: A good tempting bad card.

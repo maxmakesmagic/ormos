@@ -65,7 +65,7 @@ render_recovery: []
 ---
 Welcome to the all-new, all-animal, and all-amazing plane of *Bloomburrow*! Magic's latest set is filled with cute treatments and styles that embody this release, so there's sure to be something for every player. Whether you're a Commander superfan, collector of alternate arts, or just a basic land lover, *Bloomburrow* (BLB) is sure to whisk you away to Valley. 
 
-![Bloomburrow key art featuring animalfolk heroes in a team in a fighting stance](https://media.wizards.com/2024/images/daily/28c0611a3f.jpg) 
+![Bloomburrow key art featuring animalfolk heroes in a team in a fighting stance](https://i.ormos.uk/c1/51/c1511b0a4b9949b1697e8434e88bca2db43b7ff98f798f3b640542218c9bf6b4.jpg)
 
 Art by: [Narendra Bintara Adi](https://web.archive.org/web/20240709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Narendra%20Bintara%20Adi%22]) 
 
@@ -107,16 +107,16 @@ Want to dive deeper? Read on.
 
 ## Bloomburrow Key Details 
 
-![Bloomburrow set logo](https://media.wizards.com/2024/images/daily/logo_blb_bgnay89j6rp8.png)
+![Bloomburrow set logo](https://i.ormos.uk/3a/c8/3ac881a9e11dd4e4b6f1ee0972a0bea0c489604affb45e09354cc8ed5ff3e72d.png)
 
-![Bloomburrow expansion symbol](https://media.wizards.com/2024/images/daily/logo_blb_800x800_ep20ur5ea3du.png)
+![Bloomburrow expansion symbol](https://i.ormos.uk/94/29/9429e8fd41ccb752d5c11ea93b0d42439a85a7fc324c35b67e583c16f1b4c2fa.png)
 
 BLB Expansion Symbol
 
-![Bloomburrow Commander expansion symbol](https://media.wizards.com/2024/images/daily/logo_blc_800x800_py5ppwirjoo5.png)  
+![Bloomburrow Commander expansion symbol](https://i.ormos.uk/5d/2d/5d2d2e925bfd5f562d8e103412316a256218443b8d84fa269a41465554556756.png)\
  BLC Expansion Symbol 
 
-![Special Guests expansion symbol](https://media.wizards.com/2023/images/daily/mfXfUbpcYYQ.png)  
+![Special Guests expansion symbol](https://i.ormos.uk/f6/50/f65068babc2abaf06607a95f0b4e082b0bd0eebd0fb2488e3973543297348899.png)\
  SPG Expansion Symbol 
 
 ***Bloomburrow*** **Set Code**: BLB
@@ -128,7 +128,7 @@ BLB Expansion Symbol
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240709000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/4grc4IiEu) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240709000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/4grc4IiEu)
 
 *Bloomburrow* is available to preorder at [your local game store](https://web.archive.org/web/20240709000000/https://locator.wizards.com/), through online retailers like [Amazon](https://gtly.to/4grc4IiEu), and elsewhere *Magic* products are sold.
 
@@ -238,11 +238,11 @@ There are 13 rare cards from the *Bloomburrow* main set that have been given the
 
 0357\_MTGBLB\_ExtRM: Kitnap 
 
-![Where Can I Find It?](https://media.wizards.com/2024/images/daily/en_ScWUP13_wf.jpg) 
+![Where Can I Find It?](https://i.ormos.uk/fd/4d/fd4dc50ddcc3bd286b564683849060730665df5c73c7c90c6f1e1ab71183040e.jpg)
 
 ## Play Boosters
 
-![Bloomburrow Play Booster display](https://media.wizards.com/2024/images/daily/en_7wv3qz1u0r38.png)
+![Bloomburrow Play Booster display](https://i.ormos.uk/30/bb/30bba90556432c8c2f77e253a631984cae1d6d8aa5c9e8620a5c8e3edd3f614f.png)
 
 *Bloomburrow* Play Booster Display
 
@@ -269,13 +269,13 @@ There are 13 rare cards from the *Bloomburrow* main set that have been given the
     *   54 Art cards (30%) 
     *   54 Signature art cards (5%) 
 
-![Play Booster Contents](https://media.wizards.com/2024/images/daily/en_ScWUP13_PB.jpg) 
+![Play Booster Contents](https://i.ormos.uk/f9/3d/f93dcc7d5d55414415a9403658415b73bb15b0fbc4c9b9fbc74162430c362772.jpg)
 
 \*Starting with *Bloomburrow*, de-archived cards, commonly known as *The List* cards, which feature the Planeswalker stamp in the bottom-left corner will no longer appear in Play Boosters. The cards found on The List in *Bloomburrow* are *Special Guests* cards.  
 
 ## Collector Boosters
 
-![Bloomburrow Collector Booster display](https://media.wizards.com/2024/images/daily/en_vl460708bzr4.png)
+![Bloomburrow Collector Booster display](https://i.ormos.uk/48/d1/48d19cbfa5df4a948fcbfc22d44217d7dd7b7609406013a039b5fb43b1d0cfc4.png)
 
 *Bloomburrow* Collector Booster Display
 
@@ -328,25 +328,25 @@ There are 13 rare cards from the *Bloomburrow* main set that have been given the
     *   21 Raised foil anime cards appear in 3.66% of boosters.
 *   1 Traditional foil double-sided token
 
-![Collector Booster Contents](https://media.wizards.com/2024/images/daily/en_ScWUP13_CB.jpg) 
+![Collector Booster Contents](https://i.ormos.uk/9d/a2/9da2499fcd3e678c3339ba380768d1fed6ad5a60a9cbd547433a88c8f17b9521.jpg)
 
 *Note: Probabilities may not sum to 100% due to rounding.*
 
 ## *Bloomburrow* Commander Decks
 
-![Animated Army (Red-Green)](https://media.wizards.com/2024/images/daily/en_1evbxdebdnag_01.png)
+![Animated Army (Red-Green)](https://i.ormos.uk/e4/8c/e48c792d113d0d57727d1524eb870f06ba565d36c3194679898c7bcb71cc2aeb.png)
 
 Animated Army (Red-Green) 
 
-![Family Matters (Blue-Red-White)](https://media.wizards.com/2024/images/daily/en_1evbxdebdnag_02.png)
+![Family Matters (Blue-Red-White)](https://i.ormos.uk/36/56/36567ace0c1af6181579d95b15d4e048ddb2a1db2e182d044fb7f702600a5b18.png)
 
 Family Matters (Blue-Red-White) 
 
-![Peace Offering (Green-White-Blue)](https://media.wizards.com/2024/images/daily/en_1evbxdebdnag_03.png)
+![Peace Offering (Green-White-Blue)](https://i.ormos.uk/2e/7a/2e7a2d04698e70c2762841325d18399683a22379bcf10e2e4b6174d724ee021d.png)
 
 Peace Offering (Green-White-Blue) 
 
-![Squirreled Away (Black-Green)](https://media.wizards.com/2024/images/daily/en_1evbxdebdnag_04.png)
+![Squirreled Away (Black-Green)](https://i.ormos.uk/57/e3/57e38104f2e60c9307c783219085c51758cf46a4d6e72f3b428d09a240dfddba.png)
 
 Squirreled Away (Black-Green) 
 
@@ -363,7 +363,7 @@ Each Commander deck also contains the following:  
 
 ## *Bloomburrow* Bundle
 
-![Bloomburrow Bundle](https://media.wizards.com/2024/images/daily/en_7b1isy2nd2gb.png)
+![Bloomburrow Bundle](https://i.ormos.uk/c7/42/c74259c1450668b50cfe0ae7c20717735989335e7aeaaf93932fb70237852c1b.png)
 
 *Bloomburrow* Bundle
 
@@ -379,7 +379,7 @@ Each *Bloomburrow* bundle contains the following:
 
 ## *Bloomburrow* Starter Kit
 
-![Bloomburrow Starter Kit](https://media.wizards.com/2024/images/daily/en_qhucd4p3mptp.png)
+![Bloomburrow Starter Kit](https://i.ormos.uk/54/7e/547e1504135804247d0e6a1f97fc9c1f8c1626a1e11bb4b78531f11a99a85385.png)
 
 *Bloomburrow* Starter Kit
 
@@ -389,7 +389,7 @@ Everything you need to play your first game of *Magic: The Gathering* is right h
 
 ## *Bloomburrow* Prerelease Pack
 
-![Bloomburrow Prerelease Pack](https://media.wizards.com/2024/images/daily/en_a1tsdwofxjtb.png)
+![Bloomburrow Prerelease Pack](https://i.ormos.uk/26/cb/26cb3d80f7c268816a891023a0d233df1c22d84fe590efe783e3e102a047c0aa.png)
 
 *Bloomburrow* Prerelease Pack
 

@@ -75,15 +75,15 @@ Hello and welcome to another edition of Latest Developments. Today I'm going to 
 
 The most basic kind of playtest card we have is perhaps the most obvious: blanks.
 
-![](http://media.wizards.com/2016/images/daily/LD20161202_Blank.png)
+![](https://i.ormos.uk/9c/09/9c0970f367cdf34cc76424911dbc7ebd52ce084b10cede4ffccd9e44120c762a.png)
 
 We use these mostly in early design when putting a lot of cards that will likely get thrown away into a database may not be worth the time. Usually these are used when testing new mechanics, or when you are Future Future League-ing and want to quickly throw a card in your deck. It's really simple—you just get out a pen and write on the card.
 
-![](http://media.wizards.com/2016/images/daily/LD20161202_Blank-written.png)
+![](https://i.ormos.uk/47/45/47451675ce2f8bad0b5bfa9940ecc5713e35c94ec7ecdf782242a8e11159e4d8.png)
 
 Once the cards are actually put into a database and printed, there is a more rigorous process for putting all of the needed information onto the card. I'll go into the details of what appears on the card in a second, but first let's see what they look like:
 
-![](http://media.wizards.com/2016/images/daily/LD20161202_Stickered.png)
+![](https://i.ormos.uk/f9/7b/f97bb3a46a8dced800924b6740c28f0e94026cf120898fb3b6f8d9f269860f30.png)
 
 **Card Number and Set**: This very important, because we have a lot of cards in motion at any given time and names are liable to change. Including the card number and set lets people quickly identify where the card is from if they are curious in terms of where it is in the process. The difference between a card in early design and late design is pretty substantial if you notice a problem with the card.
 

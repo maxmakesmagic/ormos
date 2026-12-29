@@ -77,7 +77,7 @@ With the six mana he cast [Primeval Titan](https://web.archive.org/web/201502220
 
 “Draw a card . . . and I will scoop.” That was game one.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r15speck.jpg)  
+![](https://i.ormos.uk/2e/b8/2eb8ef0664a7bacd44a6a88a9597c32c79c4f35d61952d1ebb71701513914309.jpg)\
 *Stephen Speck*
 
 Having learned about this deck in his last Top 8, Maynard had a strong sideboard strategy. Out went two [Snapcaster Mage](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), Mountain, four [Lightning Bolt](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s, [Grim Lavamancer](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) and [Electrolyze](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze). In came [Ancient Grudge](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge), two [Spreading Seas](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas), two [Blood Moon](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), [Dispel](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel), [Negate](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Spellskite](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite), [Vendilion Clique](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique).
@@ -94,7 +94,7 @@ Maynard recognized the opportunity and went for the [Splinter Twin](https://web.
 
 So instead of dying to “infinite faeries,” Speck committed seppuku with the Pact.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r15maynard.jpg)  
+![](https://i.ormos.uk/98/42/9842fcd8d9e4e12063efb12ceaa12d6e8f1214b7a21f5b8c7ea890d700faa0f9.jpg)\
 *Pascal Maynard*
 
 Pascal evened up the scores.
@@ -105,7 +105,7 @@ Speck hit the top of his library hard before his first card. When he did, he wen
 
 On Speck’s second turn, after a first-turn Amulet Bloom, he laid a [Simic Growth Chamber](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber) and cast [Summer Bloom](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom). Maynard knew better and had a [Spell Snare](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) ready. But Speck also knew better and countered it with [Pact of Negation](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation). The Bloom resolved, netting six mana, and Speck had a [Hive Mind](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) and a [Summoner's Pact](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact). The [Hive Mind](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) gave a copy of the Pact to Maynard, and on his upkeep he couldn’t pay the piper.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r15speck-2.jpg)  
+![](https://i.ormos.uk/85/6e/856e05d0c72f66212bec9399be705d15b43fcc9fa77c8b77cfaa437906a30a48.jpg)\
 *Speck relished a moment that might never happen again.*
 
 “Is this real life?!” Speck exclaimed. He was ecstatic. Even one of the game’s most experienced Amulet Bloom players had not seen a match like this in a long time. It was very clear Maynard hadn’t either.

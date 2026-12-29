@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Pascal Maynard dreamed of Pro Tour glory, poured every ounce of himself into the game last season, and, after a seemingly endless string of disappointing finishes, fell short of his goal. Having given it his best, Maynard hung up the wand and retreated back to playing locally. Grand Prix Ottawa was a close drive, so Maynard decided to make the trek with a few friends. After fifteen rounds of swiss, he found himself in his first Grand Prix Top 8 in over a year. The fever was back and Maynard booked a ticket to Grand Prix Omaha. Another fifteen rounds of swiss later and he found himself in his second Top 8 in as many tournaments. Now, here at Grand Prix Mexico City, Maynard is in great position to Top 8 his third Grand Prix in succession going into the last draft of the day. I sat down with Maynard to talk about overcoming failure, the thrill of victory, and the prospect of an incredible achievement.
 
-![](http://media.wizards.com/2015/events/gpmex15/GPMEXBacktoBacktoBack.jpg)  
+![](https://i.ormos.uk/90/c0/90c0649b6629e827d327f9ae80171419a97c74e9d618963e5067374bee426c2c.jpg)\
 *Pascal Maynard*
 
 **Jacob Van Lunen:** “When did you start playing Magic? How?”

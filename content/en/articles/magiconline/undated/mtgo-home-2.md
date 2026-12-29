@@ -63,7 +63,7 @@ Collect cards, build decks, and duel other players on your schedule. With the wi
 
  
 
-![](https://media.wizards.com/2020/images/magic/m21/mtgo/9nPwX7q1Lq.jpg)
+![](https://i.ormos.uk/04/b4/04b42601622517f9eefef53ee20fd6091127a3ae6a073967689da9083ee12981.jpg)
 
 Refine
 
@@ -114,7 +114,7 @@ See more archives
 
 Follow *Magic Online*:
 
-[![](https://media.wizards.com/2018/mtgo/images/MTGO-Twitter.png)](https://twitter.com/MagicOnline) [![](https://media.wizards.com/2018/mtgo/images/MTGO-Tumblr.png)](http://wizardsmtgo.tumblr.com/)
+[![](https://i.ormos.uk/cc/ef/ccef56e035e9e4f0792d0a9e293b331e48e2e885ee8ed0a9094606d5f8ece91d.png)](https://twitter.com/MagicOnline) [![](https://i.ormos.uk/9a/09/9a09faba2f1a44336522249c3a1dd8aa39cc07f783cf0eabcd54786e43668e28.png)](http://wizardsmtgo.tumblr.com/)
 
 GET STARTED FOR FREE
 
@@ -144,7 +144,7 @@ GET STARTED FOR FREE
 
     Get your game face on.
 
-[![](https://media.wizards.com/2019/images/magic/mtgo/MTGO_Download_Button_250x40_v1.png)](https://web.archive.org/web/20200803165002/http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe)
+[![](https://i.ormos.uk/71/50/7150d7c2900d222b63677974a314e8fc02736b3a5ab49ff0877eb87cbfba72ae.png)](https://web.archive.org/web/20200803165002/http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe)
 
 Jump into the world of Magic Online and get a taste of what Magic has to offer. Your basic account is free to download and includes over 1000 Standard-legal cards to jumpstart your collection.
 

@@ -65,7 +65,7 @@ It's been a truly historic weekend, revisiting Dominaria after twenty five years
 
 In 2017, Liu Yuchen became the second Chinese player, after Xu Ming, to make it to the top eight of a Pro Tour when he finished fifth at PT Aether Revolt. Also, he also has five Grand Prix top eight finishes and a China National Champion title. As one of the top players (if not the top player) in the mainland and the captain of Team MTG Sheep, we spoke to him about his favorite archetypes to draft in Dominaria. Are you ready for yet another lesson at the wizard school?
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_LiuYuchen.jpg)
+![](https://i.ormos.uk/60/b0/60b0d9813f41ab5f2d59523e6201ddce9971b2cfeead11d1881550c1638f8ec2.jpg)
 
 "Haha, it's so few. Other players have thirty or forty trophies. Anyway, my favorite archetype to draft is Blue-Red Wizards, followed by Green decks. All my eight trophies came from drafting these colors." Nonetheless, Liu was happy to share the overall strategy in assembling a killer product. What were the key cards to look out for if you're trying to draft blue, red, or green?
 
@@ -120,7 +120,7 @@ Lee first rose to stardom after winning Grand Prix Birmingham 2008 (by the way, 
 
 "Black-Red, White-Black, and White-Blue are my favorite color combinations to draft," Lee said.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_LeeShiTian.jpg)
+![](https://i.ormos.uk/75/e7/75e7ff8cd51d673a582d1d293cf8a3dc2a16d14c6e7fe49d38b2fb24da804806.jpg)
 
 *   [![Cast Down](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cast+Down)](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Down)
 *   [![Shivan Fire](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Fire)](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Fire)
@@ -199,19 +199,19 @@ Last year at [Grand Prix Beijing 2017](/en/articles/event-coverage/undated/grand
 
 However, this weekend, the tournament did not begin easy 14th-ranked Chew, who was the third highest ranked player in the room. Right after his three byes, he was paired against (5) Yuuya Watanabe, an indication of a rocky road ahead. He escaped from Watanabe's clutches, only to be paired against the other 5th-ranked player Shota Yasooka in Round 6. He wasn't so fortunate this time and Yasooka handed him his first (and only) loss of Day 1.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_KelvinChewYuuyaWatanabe.jpg)
+![](https://i.ormos.uk/57/f3/57f3867df303612f587b1a541b8964d17fdb95bbd8b33ecfa2d9c5b4daa44925.jpg)
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_ShotaYasookaKelvinChew.jpg)  
+![](https://i.ormos.uk/f6/ee/f6ee5e65c89dd0dd59edc45ba30ca1be646a2f59c64e89d814f4a7ebdb619cc1.jpg)\
 *Meeting both end-bosses in Day 1 did not make things easy for Chew.*
 
 As the tournament progressed, Chew trudged forward regardless of the resistance he faced, dispatching Liu Yuchen (China's current top player) in Round 9, Kato Kensuke (Grand Prix Kyoto 2018 Top 4 competitor) in Round 11, and former China National Champion Lu Chao in Round 12. Wow, will this day never end? The field was definitely not as soft as you thought and figurative landmines were everywhere - at least for Chew.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day2_KelvinChew.jpg)  
+![](https://i.ormos.uk/6e/54/6e540484980a67806afd34a9674589d8fea17477b30c3bcb9321e86589ba277d.jpg)\
 *Kelvin Chew earned two Pro Points this weekend for his efforts, going up to 37 Pro Points this season.*
 
 In Round 14, which was a win-and-in match, Chew was paired against Zhi Yimin from Shanghai. Coincidentally, Zhi also made the Top at at Grand Prix Beijing 2017. To make the twist of fate even crueler, both players were piloting White-Blue Historic / Flying decks and Zhi's product was vastly superior. Crushing Chew in two straight games, Zhi ended Chew's dream of defending his title. Regardless, Chew was still glad to pick up a couple of Pro Points as he went up to a total of 37 for the 2017 - 18 season.
 
-![](http://media.wizards.com/2018/events/gpbei18/Top8_6ZhiYimin.jpg)  
+![](https://i.ormos.uk/d5/92/d592a13cf5e8f94a3b68d6a11d9f60c85ede69bcd794426a86a33a5a9551a9d0.jpg)\
 *Zhi Yimin made back-to-back Top 8s at Grand Prix Beijing.*
 
 On a related topic, Zhi made back-to-back Top 8s in Beijing, solidifying himself as one of the top up-and-coming players of the local community. To crack the Top 8 in two consecutive tournaments in the same city was a feat of strength in itself.
@@ -228,7 +228,7 @@ After his Round 14 match ended, it became public information that both Yuuya Wat
 
 When the standings and pairings for Round 15 were posted, Matsumoto confirmed that Watanabe and Zhuang had indeed been paired against each other. At the moment, he decided to take the risky ID with Zhi Yimin (12-2, 36 points), who was guaranteed to make the Top 8. Matsumoto, however, was at the mercy of the fates.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day2_IDSlips.jpg)  
+![](https://i.ormos.uk/5e/c7/5ec70a9ea7e7ddf2f8de958461f461af006ff1e45306b379c901b197e061291f.jpg)\
 *After taking an ID, Matsumoto was the mercy of the fates.*
 
 "To be honest, my deck is very bad. In Round 13 and Round 14, I had no choice but to play and try my best to win, which I did. All the games were very, very close and I know my deck was not a 3-0 deck for sure. If I were to be paired against Zhi Yimin, the other 2-0 drafter in my pod, the chance of me losing the match was extremely high because the probability of Zhi having a better deck than me was also extremely high. He only needed an ID to lock the Top 8, so he would offer me an ID. If I turned away that offer, I felt that he was going to beat me in Round 15 for sure."
@@ -237,7 +237,7 @@ Rather than lose flat out, Matsumoto took the ID and began to pray. Pray, for wh
 
 "Watanabe is always in chase for Pro Points and he will never accept the ID. It makes no sense at all. Watanabe was playing that match for sure, regardless of who he was paired against. He cannot make the Top 8 anymore. But if he won Round 15, that gives him one additional Pro Point. Also, I heard that his deck is pretty insane."
 
-![](http://media.wizards.com/2018/events/gpbei18/Day2_YuuyaWatanabeYukimatsumoto.jpg)  
+![](https://i.ormos.uk/29/28/29280176ddf9b920d076def7377b7ad7fb9267ca8c9ca77843d5086c61d8511b.jpg)\
 *Yuki Matsumoto watched on nervously as Yuuya Watanabe was about to close the game (and match) with an active [Lyra Dawnbringer](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyra+Dawnbringer).*
 
 When all was said and done, Watanabe did indeed defeat Zhuang in two straight games. Watanabe-san showed me his deck as he wrapped things up and mentioned that it was "absolutely the best deck he ever drafted". Well, you be the judge of that.
@@ -343,12 +343,12 @@ As legendary characters new and old rise to prominence on Dominaria, so did Zhan
 
 The Top 8 comprised of five Japanese players and three Chinese players, so the task of keeping the title on local soil laid on the backs of Zhang Zhiyang, Zhi Yimin, and Mao Dun.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Top8_FinalDraft.jpg)  
+![](https://i.ormos.uk/05/fe/05fe35e5899a9804c0de2cedb4d275d98aa886d1ec52ab5def41490a0ba3b6b5.jpg)\
 *The final draft table comprised of five Japanese players and three Chinese players.*
 
 Unfortunately for China, Zhang and Zhi were paired against each other (guaranteeing the elimination of one Chinese player), while Mao also lost against Ryosuke Urase in the quarterfinals. However, Zhang never gave up and eventually steamrolled his way through the Top 8, dropping only a single game in the Top 8 to Ken Yukuhiro in the finals.
 
 "After five trips to Top 8s, I finally have a Grand Prix title," Zhang heaved a sigh of relief. It had been a long weekend of ups and downs for Zhang, but it was all worth it in the end when he took it all down and made his nation (and Team MTG Sheep) proud. Once again, hearty congratulations to Zhang Zhiyang for cementing a spot for himself in Magic's illustrious history.
 
-![](http://media.wizards.com/2018/events/gpbei18/Day2_ZhangZhiyangChampion.jpg)  
+![](https://i.ormos.uk/83/a2/83a2f56c028a66050f78df1c3c2c58f9d7c2a546a4120a79aadd640eba3ba8fc.jpg)\
 *Congratulations to Zhang Zhiyang, the Grand Prix Beijing 2018 Champion!*

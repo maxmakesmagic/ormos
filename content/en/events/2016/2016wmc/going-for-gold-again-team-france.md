@@ -54,17 +54,17 @@ render_recovery: []
 ---
 The World *Magic* Cup is the most prestigious of all team events on the Organized Play schedule, and France is one of four countries to have won the World *Magic* Cup during the event's four-year history. The French team this year is also one of three teams to feature a player who has won the World *Magic* Cup—and that player for France is none other than the legendary Raphaël Lévy, who is approaching 700 lifetime Pro Points. It wasn't that long ago, considering that the memorable victory took place in 2013, but Lévy admits that it has been too long. The Hall of Famer is always hungering for more action and can't stand to be away for even a moment.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC_GFG_France_WMC-20132.jpg)  
+![](https://i.ormos.uk/26/37/2637ffc46bde0123102968b26e738e50a97a4edbba537eac932987793a4a1005.jpg)\
 *[2013 World](/en/articles/event-coverage/undated/levy-du-soleil-en-france)* [Magic](/en/articles/event-coverage/undated/levy-du-soleil-en-france)*[Cup—Lévy du Soleil en France!](/en/articles/event-coverage/undated/levy-du-soleil-en-france)*
 
 "The Pro Point races for the past couple of years have been very tight," said Lévy. "For example, last season, Pierre Dagen scored the exact same number of Pro Points as me and he won the National Champion race because he had a better finish at the Pro Tour. It was *that* close. And this year at [Pro Tour *Eldritch Moon*](/en/articles/event-coverage/undated/pro-tour-eldritch-moon), I did well enough to jump past him. Two years away from the World *Magic* Cup is definitely a long absence and I am definitely happy to be back."
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161117-France-RaphaelLevy-3132.jpg)  
+![](https://i.ormos.uk/65/4e/654ed2043cbbdf43aed859496414f53733865a063fe4f56e7043e993a0c379da.jpg)\
 *Raphaël Lévy, 2016 France National Champion*
 
 Absence does make the heart grow fonder, especially for someone who loves *Magic* with every fiber of his heart and soul. It was also kind of a calling for Lévy to have secured the title of National Champion this year to return to Dutch soil as the team captain. Team France captured their title in Amsterdam in 2013, so it is an auspicious omen for the French that the 2016 World *Magic* Cup is taking place in Rotterdam this weekend.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161117-7042.JPG)  
+![](https://i.ormos.uk/ec/68/ec68940f3e00e77b8189fcaa748d6e3fef2651894bbb417f6dc947ac2298062c.jpg)\
 *Jérémy Dezani: 2014 France National Champion, Pro Tour* Theros *Champion, and one of this year's WMCQ winners.*
 
 Between Lévy and [Pro Tour *Theros*](/en/articles/event-coverage/undated/pro-tour-theros-2013-coverage) Champion Jérémy Dezani, France is led by a pair of household names and heavyweights—but Kevin Sauvageon and Guillaume Perbet are also pulling their weight. Sauvageon is a repeat World *Magic* Cup Qualifier winner, and gosh, it is really not easy to win one not to mention two of those in a community as large as France's. This is Sauvageon's second trip to the World *Magic* Cup, the first time being in 2014 alongside Dezani. Perbet is also a seasoned grinder and has participated in six Pro Tours and over 50 Grand Prix, meaning that he has had experience playing under the pressures of high-level premier events.
@@ -79,7 +79,7 @@ Lévy added, "Before this week, we had been practicing hard and we spent the las
 
 What about Team Limited? Did Team France have a lot of practice? Wait, didn't Lévy and Dezani make the Top 4 alongside Tomoharu Saito last week at [Grand Prix Rotterdam](/en/articles/event-coverage/undated/grand-prix-rotterdam-2016)? Oh yes, they did.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC_GFG_France_T4Rotterdam2.jpg)  
+![](https://i.ormos.uk/d4/90/d490b3405352f83b1ad150d27ce4ea68408e9585317eb43af3182e945afcaba0.jpg)\
 *"Team Happy" at Grand Prix Rotterdam 2016. From left to right: Tomoharu Saito, Raphaël Lévy, and Jérémy Dezani*
 
 "Well," Perbet said, "we did get some practice in last weekend, but of course we didn't do as well as Lévy and Dezani. We were playing on different teams but the point was to get ourselves familiarized with key archetypes and interactions. We did practice when we met up in our team house this week, and we feel very comfortable about our processes."
@@ -94,12 +94,12 @@ Indeed, your success is often determined by how much you can learn from your pas
 
 When posed a question of whom they'd most like to face should they reach the finals, Lévy wished to point out that they owe Hungary a rematch. "In the finals of 2013, it was down to the deciding turn and they were about the win the Jund mirror. We were so behind and we were most likely going to lose the next turn. However, Timothee Simonot topdecked the infamous [Rakdos's Return](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) to steal the title from under their noses. Now that France is one of four nations to have won the World *Magic* Cup, if the occasion arises again I'd like to play the finals against Hungary."
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC_GFG_France_2013WMCWinningMoment.gif)  
+![](https://i.ormos.uk/0d/65/0d65d2a153f44c6cb130732f54e568b4872907e117179a40844187ab9a75181f.gif)\
 *This is perhaps the fondest memory for the French from the 2013 World* Magic *Cup.*
 
 Dezani added that "It doesn't matter who we play in the finals, but it probably feels better to play against a good friend in the finals. Not only will it be a great match, it will also be a great story and bonding moment for life."
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161117-France-21342.jpg)  
+![](https://i.ormos.uk/a5/a3/a5a3c26b7aa866ad1ae316e7379e0e856a6273050242a7a4179aa65951dd26f2.jpg)\
 *Team France 2016 (from left to right: Jérémy Dezani, Raphaël Lévy, Kevin Sauvageon, and Guillaume Perbet)*
 
 If you want to achieve something you've never accomplished, you'll have to do something you've never done. Passion will move players beyond themselves, beyond their shortcomings and beyond their previous successes and failure. This weekend, the French team will attempt to take down the World *Magic* Cup to the best of their abilities. If they do, they'll cement themselves as the first repeat victor in the World *Magic* Cup, as well as one of the greatest nations in history to have ever played *Magic*.

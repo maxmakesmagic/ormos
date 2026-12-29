@@ -90,14 +90,14 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
-> ![](http://media.wizards.com/images/magic/daily/td/td153_twain.jpg)
+> ![](https://i.ormos.uk/5c/52/5c5228e0a91b820609cc5a474a71990b9ddea0c6734889e9bb43e78a652c7bb3.jpg)
 > 
 >   
 > *"The report of my death was an exaggeration."*  
 > *—Samuel Clemens, a.k.a. Mark Twain, 1897*
 > 
 >   
-> ![](http://media.wizards.com/images/magic/daily/td/td153_hawk.jpg)
+> ![](https://i.ormos.uk/4f/ee/4fee6cba0cd771a7eff6215246bcd1cd7620e8abd094b72418dd7b2fb5b7a64c.jpg)
 > 
 >   
 > *"Ditto, bro."*  
@@ -192,7 +192,7 @@ The most impressive of these was probably the 2011 France National Championship.
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td153_hawk2.jpg)  
+![](https://i.ormos.uk/6d/dd/6ddd257418b5e9c8abb1c400c6a3177cdc251f4ee38079dc67c84a76ec282a60.jpg)
 
 Primot's version is much more creature-oriented and offensive than previous builds. Where the "classic" Caw-Blade was just eight creatures ([Stoneforge Mystic](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Squadron Hawk](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk)) all playing well past their ostensible numbers, the France champ's build has tons and tons of heavy hitters.
 
@@ -210,7 +210,7 @@ Primot's version is much more creature-oriented and offensive than previous buil
 
 All together, the France Nationals Top 8 looked like this:
 
-![](http://media.wizards.com/images/magic/daily/td/td153_chart1.jpg)  
+![](https://i.ormos.uk/ae/44/ae4449d027943871f0fe47f92178c853b42a83d3ed0e2c346f4e7ec7472bc180.jpg)
 
 Meanwhile, back on **Magic**'s home court, Caw-Blade was posting more and more impressive finishes. At the StarCityGames.com Open Series event in Seattle last weekend, two consistent overachievers on that circuit met in the finals in a 74-card Caw-Blade mirror.
 
@@ -299,7 +299,7 @@ While still packing a core of four [Squadron Hawk](https://web.archive.org/web/2
 
 Their deck leaned 50% more on [Sword of Feast and Famine](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine), with three copies instead of the French champ's duo; their main creature just the classic "Caw."
 
-![](http://media.wizards.com/images/magic/daily/td/td153_timelyArt.jpg)  
+![](https://i.ormos.uk/db/72/db7233a46d23f42c830faa0a7bca0c262759d926e9db62f2e12b277011045fc5.jpg)
 
 What they did have main deck as a source of creatures—and a way to get back into games where they start out behind—is new ***Magic** 2012* workhorse [Timely Reinforcements](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements). It is relatively easy to turn a short-term disadvantage into a massive swing with this new card. Three mana for three creatures, and/or 6 life? [Timely Reinforcements](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements) could potentially undo a [Ball Lightning](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) and leave you with a profit!
 
@@ -309,11 +309,11 @@ What they did have main deck as a source of creatures—and a way to get back in
 
 That isn't to say there isn't quite a bit in common between the two looks at Caw-Blade. In addition to the core of [Squadron Hawk](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) and the retention of [Sword of Feast and Famine](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine), we see in both decks a respect for TwinBlade variants in main deck [Spellskite](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) and [Dismember](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) (it is just a question of how many copies of each). And regardless of how focused either deck is on attacking with [Sword of Feast and Famine](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) (or attacking with creatures at all), both have access to [Day of Judgment](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment).
 
-![](http://media.wizards.com/images/magic/daily/td/td153_chart2.jpg)  
+![](https://i.ormos.uk/08/95/089589501a14e8a7dfab3b1e714d7f8c3285f561117b3c76d004de49bb155976.jpg)
 
 Another style of deck to make big moves since the banning of [Jace, the Mind Sculptor](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and [Stoneforge Mystic](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)—previously considered the strongest blue and white cards in the format—is ironically the sometimes blue (but always white) Hawkward / [Tempered Steel](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) archetype.
 
-![](http://media.wizards.com/images/magic/daily/td/td153_steel.jpg)  
+![](https://i.ormos.uk/b6/3f/b63f489df9c9a0651b3fdbbc140da061ee029ebc0431a04d52f0881c254e2ac2.jpg)
 
 The most impressive [Tempered Steel](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) (Standard) finish so far is probably Ryuuichiro Ishida's from Japan Nationals:
 
@@ -585,7 +585,7 @@ Most of this article has been devoted to a particular stripe of decks and color 
 
 Before we proceed, this is what Australia's Top 8 looked like:
 
-![](http://media.wizards.com/images/magic/daily/td/td153_chart3.jpg)  
+![](https://i.ormos.uk/8a/66/8a6697cc81d58d7b437c6cf9c15201c21147a5a7ed49756d9a780a3b9d7856c5.jpg)
 
 <section class="archive-deck" data-deck id="aaron_nicolls_blue-red-green_splinter_twin">
 <h2>Aaron Nicoll's Blue-Red-Green Splinter Twin</h2>
@@ -663,7 +663,7 @@ Before we proceed, this is what Australia's Top 8 looked like:
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td153_pod.jpg)  
+![](https://i.ormos.uk/85/9a/859a0a8cf47345fc584b6367df9c984e68ce4370a4c7f78416aabfad29236421.jpg)
 
 This deck is just a super sick hybrid combining two of the most powerful things you can do in the format: an accelerated [Birthing Pod](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) chain and the [Deceiver Exarch](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) / [Splinter Twin](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) combination.
 

@@ -83,9 +83,9 @@ Players will receive their rewards for the June 2024 season at the start of the 
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_ruthless_lawbringer.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/4b/c2/4bc202b8c03cc58b50e73ba28a21ecb14974a7b9602e60b99339e297f161679a.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_slickshot_show-off.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/38/1c/381cf3e977d62cd821c7f4659ed4480de1bbc6bd43bcd3a0f7f6e46fd906ce08.webp)
 
 Card styles are cosmetic options only; they do not add any cards to a player's collection. There is no benefit to acquiring a card style more than once. If you achieve Gold Tier or higher in both Limited and Constructed, you will only receive one copy of the card style.
 
@@ -93,7 +93,7 @@ Card styles are cosmetic options only; they do not add any cards to a player's c
 
 Players who finish in the top 250 of Mythic Tier competitors will qualify to participate in the [Qualifier Weekend](https://magic.gg/mtg-arena?section=qualifier-weekend#mtg-arena). Matches that are finished prior to 12:00 p.m. PT (UTC-07:00) on the final day of the current season will count toward final season ranking for that month, which determines invitations to the next month's Qualifier Weekend.
 
-![MTG Arena season rank with token image in the top menu bar illustrated with an inset of Qualifier Weekend token](https://media.wizards.com/2024/images/daily/screenshot_inset_qualifier_weekend_2.webp)
+![MTG Arena season rank with token image in the top menu bar illustrated with an inset of Qualifier Weekend token](https://i.ormos.uk/21/f6/21f64ba049023cbde546efb0cdb37a698f3765e8b78dfa9b4bc43ee6918c6abd.webp)
 
 *Event tokens you earn appear as an icon in the top bar.*
 

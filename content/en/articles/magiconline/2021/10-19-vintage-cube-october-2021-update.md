@@ -74,7 +74,7 @@ Howdy, gamers!
 
 *Vintage Cube* updates? *Vintage Cube* updates.
 
-![MID set logo](https://media.wizards.com/2021/images/daily/EN_usydEys8Ds.png)
+![MID set logo](https://i.ormos.uk/a9/a0/a9a00f71ddc9a173ac03566de5a6fcd1508ffc556535f88db91d518ba73989dc.png)
 
 Just in time for the spooky season, *Innistrad: Midnight Hunt* is here, bringing with it a host of changes to *Vintage Cube*. [Last time](/en/articles/magiconline/2021/07-20-vintage-cube-july-2021-update), we saw *Modern Horizons* do some work shaking things up, and monocolor aggro decks got a bit of a power boost in various Naya colors.
 

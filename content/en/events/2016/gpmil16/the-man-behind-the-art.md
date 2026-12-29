@@ -58,7 +58,7 @@ But he's never been a part of the *Magic*.
 
 Until now.
 
- **![](http://media.wizards.com/2016/events/gpmil16/gpmil16_bradley1.jpg)**  
+ **![](https://i.ormos.uk/56/84/56847e2cd93936c9e5044a9c63eb30b131785f8532a98e9ac5c6a676a60bdc78.jpg)**\
 *Noah Bradley,* Magic *artist extraordinaire, at Grand Prix Milwaukee. Playing* Magic*.* 
 
 Bradley has been creating *Magic* for nearly six years. He's a fan favorite who has connected in a big way with players, who have enjoyed following the process of creating art that Bradley readily shares with the community. It's a connection that few other artists in the game have cultivated, and one that has made Bradley feel more like a member of the community than just someone who makes art for the community. 
@@ -81,4 +81,4 @@ There's one other you're probably wondering about, and yes, you're right. Bradle
 
 A full set of the universally praised *Battle for Zendikar* lands that carry his name – and the art of a man who is no longer just a *Magic* artist, but a *Magic* player for life. 
 
- **![](http://media.wizards.com/2016/events/gpmil16/gpmil16_bradley2.jpg)**
+ **![](https://i.ormos.uk/68/e9/68e98c870bee69f61b12d31b8f194d3bbc7810f55565541554a85c14c6dc54b2.jpg)**

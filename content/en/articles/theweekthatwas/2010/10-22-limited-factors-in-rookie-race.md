@@ -90,7 +90,7 @@ render_recovery:
   - Maelstrom Pulse
   occurrences: 11
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw113_cal1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Christian Calcano</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f4/74/f474240a8b13828eed4201f3cb634876db1d4b70c0d6d13fd4ff0a6b67224dca.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Christian Calcano</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 I have known Christian Calcano for the bulk of his **Magic** playing career going back to when he made the transition from the side of Neutral Ground where people were playing "those other card games" to the Friday Night Magic half of the room. It has been about six years since he started playing and despite making the Top 8 of his very first Pro Tour Qualifier (back in the *Champions* Rochester Draft Top 8 era), it was just this season in San Juan that he finally got to play on the Pro Tour.
 
@@ -120,7 +120,7 @@ The Top 8 from that PTQ included many of the best players from Neutral Ground at
 
 "That was my first taste of a PTQ and it was obviously a good one. I knew this was something I wanted to do and something I wanted to be good at," said Calcano, who has since played in over one hundred PTQs and twenty Grand Prix over six seasons. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw113_cal2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Christian Calcano, 3rd from the left.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/76/68/76682218a94fa749cf7da81230d1568932919c82df2d2e29ea45905996a500ee.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Christian Calcano, 3rd from the left.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 I was curious if he felt something click this season as he finally got to the Pro Tour, made the Top 32 of a Grand Prix, was competing for Top 8 deep into Day Two of Pro Tour–Amsterdam, and made the Top 8 of two straight Draft Challenges on the Sunday of Pro Tours. 
 
@@ -140,7 +140,7 @@ He would go 6-1 in the seven rounds of that event and split in the Top 4 of the 
 
 "I was back in New York and the Wednesday rating update came out," Calcano explained. "I saw that my rating had jumped to 2046 and I was only 30 points away from going back to the Pro Tour on rating. There was a Star City Open coming up that weekend in Philadelphia and I went to that thinking I needed to go 3-0 and drop."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw113_cal3.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christian Calcano</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bf/59/bf5944579a55f17b9a729607a56f085f2296456443d04e6ff932ecef51482528.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christian Calcano</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -170,7 +170,7 @@ He was playing for Top 16 contention in the last round but had bad tiebreakers s
 
 Next up for Calcano is another series of Grand Prix events to close out the year. He is definitely going to be attending Toronto, Nashville, and Bochum. Depending on how close he is in the Rookie of the Year race he could add Florence to that itinerary. As is usually the case, many of the players packed in around him in the Rookie standings picked up a lot of their points by doing well in their Nationals and will have the additional chance to pick up points during the Worlds Team Competition—not an option that Calcano has in front of him. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw113_cal4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christian Calcano</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/69/1a/691a638a065f56281948f51b98e57ae5401d48639748b04a7137148b7289dca4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christian Calcano</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -188,7 +188,7 @@ The 2011 Grand Prix Schedule can be found [here](/en/articles/feature/2010/10-22
 
 I caught up with Program Manager for **Magic** Organized Play Scott Larabee to discuss the schedule and what is different about it from years past. Even as we spoke there was still one open event on the schedule—a floating Legacy Grand Prix in Amsterdam—and I asked what the challenges were in coming up with a year of events. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw113_scott1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Scott Larabee</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c4/85/c4852fa27abf963dc7032a4442f82e9000fc629f4c69bd35563521635db27854.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Scott Larabee</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "The idea is to offer an interesting slate of international events that are balanced regionally," said Scott. "We are also trying to balance them over the year. Take the eight events in North America, we don't want them to all happen in the back of the year —we want to spread them out."
 

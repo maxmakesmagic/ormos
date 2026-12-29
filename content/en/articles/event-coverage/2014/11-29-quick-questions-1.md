@@ -48,11 +48,11 @@ render_recovery: []
 
 Standard is truly blossoming. As Brian Kibler said, "there's a new deck every week." And it's true. Though we're yet to know what that deck will be out of this tournament, I asked the players what card deserves more spotlight. What card should be played with more. This could give some insight as to what this Standard brewer's paradise has in store for us this weekend.
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Brandon%20Nelson.jpg)
+![](https://i.ormos.uk/6c/b0/6cb096b9eb528d6b9b5e3c25f7354872714257637c1f3e3e721a3f056d4a7c87.jpg)
 
 ***Grand Prix Salt Lake City winner, Brandon Nelson** – [Ashcloud Phoenix](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix). It's resilient to removal; it's great with cards with ferocious, like Crater's Claws and [Stubborn Denial](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial); it's good enough to be a four-of.* 
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Brian%20Kibler.jpg)
+![](https://i.ormos.uk/39/7d/397d9d19af47ea2b079c03150fb2d96de9d78080df3e3d5ba41fee315603134a.jpg)
 
 ***Pro Tour Hall of Fame member, Brian Kibler** – I just play with all the cards I want to play with.* 
 
@@ -62,11 +62,11 @@ Standard is truly blossoming. As Brian Kibler said, "there's a new deck every we
 
  
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Tom%20Ross.jpg)
+![](https://i.ormos.uk/4e/3e/4e3e81ccfd0320a98d500493ff21cc3f0a55460d7d629209bde2d81060893a75.jpg)
 
 ***Pro Tour Honolulu Top 8 finisher, Tom "The Boss" Ross** – [Prophetic Flamespeaker](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Flamespeaker). It really needs a card to precede it to be good. I feel the same way about [Eidolon of Countless Battles](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Countless+Battles). Maybe there are just too many [Lightning Strike](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)s going around; I'm not sure.* 
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Marcelino%20Freeman.jpg)
+![](https://i.ormos.uk/18/4f/184f0c45963f8f7c847d677d81f2674696ad6fc1131ad5a7703cb114715a9892.jpg)
 
 ***World *Magic* Cup Mexico Team Captain, Marcelino Freeman** – There's already a deck for it, but [Herald of Torment](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Torment). Last season, Mono-Black Aggro was a good deck, and it's not anymore. I think it can be better, depending on the meta. 3/3 flyers for three mana don't happen very often.* 
 
@@ -80,11 +80,11 @@ Standard is truly blossoming. As Brian Kibler said, "there's a new deck every we
 
  
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Paul%20Cheon.jpg)
+![](https://i.ormos.uk/d9/ee/d9eeb81d301b7f7fef56733be1f30a4df08354e09f9bb53cd7505d0b786150cf.jpg)
 
 ***Seven-time Grand Prix Top 8 finisher, Paul "Empty the" Cheon** – Garruk. Apex. Predator. It a field full of Abzan, it just trumps all the other planeswalkers.* 
 
-![](http://media.wizards.com/2014/events/gpsna14/QQ%20-%20Roberto%20Berni.jpg)
+![](https://i.ormos.uk/12/73/1273880547ce0805626cd9fd894f2923f844a94ce787cb441be6cac0408cff2a.jpg)
 
 ***Grand Prix Phoenix winner & Texas *Magic* Representative, Roberto Berni** – [Villainous Wealth](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villainous+Wealth). I played it at Grand Prix LA. I went 8-1 the first day, but it fell apart after that. It's super inconsistent and the mana's bad, but I thought at one point that was the most powerful card in the format.* 
 

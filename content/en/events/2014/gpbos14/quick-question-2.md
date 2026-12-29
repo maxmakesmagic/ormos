@@ -54,23 +54,23 @@ render_recovery: []
 ---
 **What deck are people going to play this weekend that they absolutely should not play?**
 
-![](http://media.wizards.com/2014/events/gpbos14/Craig_WescoeQQ.jpg)
+![](https://i.ormos.uk/5e/13/5e1316d055435c0db15a09d9326e38f8c05f8799e7515496a818a786d31ca502.jpg)
 
 ***Craig Wescoe, Pro Tour Dragon's Maze Champion**: Burn. Only because I don't want to play against it.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Jeremy_DezaniQQ.jpg)
+![](https://i.ormos.uk/73/91/73910d4602786fc45519d4f38b047faaf3706157f247c517c925b8ff993de006.jpg)
 
 ***Jeremy Dezani, #2 Ranked Player**: Mono-Blue Tron (Shampoo). In testing it didn't win a single game.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Stanislav_CifkaQQ.jpg)
+![](https://i.ormos.uk/84/aa/84aaff7afd8dacad27b05b05fcad2a707e9185f598469da224fb4260241ca18b.jpg)
 
 ***Stanislav Cifka, Pro Tour Return To Ravnica Champion**: I haven't played a game of Modern since the Pro Tour, but I think Splinter-Twin is overplayed.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Martin_JuzaQQ.jpg)
+![](https://i.ormos.uk/62/01/6201328928ac320a7f248b869b9d2f8785d6221ef33260874b77dbf5175a2ac1.jpg)
 
 ***Martin Juza, Two-Time Pro Tour Top 8'er**: Soul Sisters. I mean, you can play any deck if you're familiar with it and know your matchups and sideboarding, but mono-white life gain never wins.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Jacob_WilsonQQ.jpg)
+![](https://i.ormos.uk/70/0a/700a09eb1df95252856999a3e51cff833e1b4da4c8eaf2e44f3fa160d94bc1f3.jpg)
 
 ***Jacob Wilson, Pro Tour Born of the Gods Finalist**: Splinter Twin. Black-Green decks are going to be popular this weekend, and have a good matchup against it.* 
 

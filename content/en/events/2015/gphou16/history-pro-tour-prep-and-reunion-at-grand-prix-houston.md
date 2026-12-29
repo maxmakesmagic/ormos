@@ -72,7 +72,7 @@ Though many people think of Haibing Hu when they think of Texas *Magic* (also Gr
 
 At Pro Tour *Oath of the Gatewatch*, there were multiple players from the Lone Star State with varying levels of experience, representing their state. Catching up with Nathan Smith and Aryeh Wiznitzer, two PT OGW competitors, they waxed about both the good and the frustrating parts about Pro Tour prep and being a Texas magician.
 
-![](http://media.wizards.com/2016/events/gphou16/gphou16_reunion_wiznitzer-smith.jpg)  
+![](https://i.ormos.uk/70/e2/70e23dcf5dac5efd9ce6301a2fabcdcfd43c1acd2270da4796bc9cebcffa0401.jpg)\
 *Aryeh Wiznitzer and Nathan Smith*
 
 *Oath of the Gatewatch* in Atlanta was Wiznitzer's second Pro Tour, and he practiced with his usual “Austin/Houston Crew.” It includes many Grand Prix Top 8ers like Sam Friedman, Randall Gay, Ty Thomason, Will Lowry, and Orry Swift. He said that testing went quite well for him. “I went 5-1 in draft; I only lost to \[Pro Tour Hall of Famer Paulo Vitor Damo da Rosa\]. I couldn't feel too bad about that.”
@@ -87,7 +87,7 @@ Here in Houston, both these players can frequently be seen commiserating, chatti
 
 While Nathan and Aryeh are palling around with their testing friends, and Haibing Hu is playing alongside competitors he's known for almost two decades, Grand Prix Houston also led to a surprise reunion for two friends who were stationed together in Okinawa, where they also played *Magic* together.
 
-![](http://media.wizards.com/2016/events/gphou16/gphou16_reunion_brett-nelson.jpg)  
+![](https://i.ormos.uk/d0/d4/d0d4ca589817b76e49637595c9eec6e356c4aff89cdda8f674cd592c25807349.jpg)\
 *Brett Smith and Nelson Velez Santiago*
 
 Brett Smith and Nelson Velez Santiago last saw each other two and a half years ago, when Nelson left Okinawa. Neither player knew that the other had moved to Texas after their time in the military. Nelson was walking down a row of tables at GP Houston when he was surprised to see Brett there as well. “Wait,” he thought, “I know you! Wait, we used to play together!”

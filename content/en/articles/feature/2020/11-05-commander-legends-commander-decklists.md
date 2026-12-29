@@ -98,7 +98,7 @@ Alongside the draftable *Commander Legends* set, we're releasing two entry-level
 
 Without further ado:
 
-![Reap the Tides packaging](https://media.wizards.com/2020/images/daily/WIa4HeSNQb.png)
+![Reap the Tides packaging](https://i.ormos.uk/a5/dc/a5dc0b8b490dc6d902b0aadef5f15907d00e457f32f5bcbb3818443cc255fc38.png)
 
 <section class="archive-deck" data-deck id="reap_the_tides">
 <h2>Reap the Tides</h2>
@@ -220,7 +220,7 @@ Without further ado:
 </div>
 </section>
 
-![Arm for Battle packaging](https://media.wizards.com/2020/images/daily/d2DutfdMAc.png)
+![Arm for Battle packaging](https://i.ormos.uk/93/2a/932af0c0cadbb2319d4cb83f727559b540a574af0c88b170ded258725f6fcfb6.png)
 
 <section class="archive-deck" data-deck id="arm_for_battle">
 <h2>Arm for Battle</h2>

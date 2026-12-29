@@ -63,7 +63,7 @@ It's Draft 2 here at Grand Prix Vancouver and Hall of Famer and member of Team F
 
 What's even more impressive is that if Nakamura wins the event this weekend he will break the record for most Grand Prix wins held by a single player with eight wins. He has been tied for first with Japan's Yuuya Watanabe for a while now and he's hoping to break that record with a win in Vancouver today.
 
-![](http://media.wizards.com/2016/events/gpvan16/drafting_Shuhei-Draft-GPVan.jpg)
+![](https://i.ormos.uk/0a/3a/0a3a2974916c0f66212eb046d0f24048831f59a73fabd6c9078e12ceadc62f96.jpg)
 
 Nakamura began the draft with a first pick [Flayer Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Drone) over [Blinding Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Drone). He felt the pick was very close and he thought about it for a while. [Blinding Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Drone) would keep him a bit more open as he could go into blue-black or blue-red. He made a riskier pick of [Flayer Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Drone) which set him into red-black because this was his color preference.
 
@@ -73,7 +73,7 @@ At the end of Pack One Nakamura had the start of a solid aggro devoid deck but i
 
 The biggest surprise of all for Nakamura was Pack 2 Pick 9 when he was passed his third [Flayer Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Drone). Nakamura practically slammed it in his pile. “I was pretty happy of course,” Nakamura recalled.
 
-![](http://media.wizards.com/2016/events/gpvan16/drafting_Shuhei-Draft-2-GPVan.jpg)
+![](https://i.ormos.uk/18/c0/18c0f57082992bafabb1808e8f0c77da9c3bc8dbd0f6e1149912df3ff8b4bc8e.jpg)
 
 Nakamura met Pack 3 with another extremely difficult pick: [Ruinous Path](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) or [Grip of Desolation](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Desolation). Nakamura took the entire time to make the decision and finally added the [Ruinous Path](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) to his draft pile. When asked why he chose the Path he explained, “Generally I like the six-mana one, but the format is different, there's less awaken. I don't need to kill lands. Also I do not have process so I don't need to exile.”
 

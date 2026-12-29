@@ -87,7 +87,7 @@ I thought that this rule would prove fairly meaningless at first. After all, are
 
 It only took two games before I realized just how wrong I was. I found myself making previously unimaginable blocks in order to keep my life total high, prioritizing it over the survival of many of my best creatures. All alliances were temporary, and I found myself willing to go back on my word as long as it meant that I could stay ahead in the life total race. I made crazy plays, brokered terrible deals, and even kept some of my enemies alive in order to stay healthy, young, and at 20 life. In other words, I played the game like Liliana Vess would.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Demonic-Pact.jpg)
+![](https://i.ormos.uk/ca/cc/caccaf66eb0b58d3934ef3692bf118b4e9bf2c1aa05ff94ff12bb977f70fe603.jpg)
 
 [Demonic Pact](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact) | Art by [Aleksi Briclot](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi+Briclot%22%5D)
 

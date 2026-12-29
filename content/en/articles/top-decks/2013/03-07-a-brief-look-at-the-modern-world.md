@@ -217,7 +217,7 @@ With all of Top Decks's focus on various Standard events—Opens, Grand Prix, an
 
 Modern is a potentially huge and diverse format. Its breadth of sets gives it a wide variety of viable strategies, from mono-burn to mono-lifegain; it has control decks, other control decks, still other control decks... and beatdown decks. Modern presents combo decks with Deceiver Exarchs; combo decks with Deceiver Exarchs + Birthing Pod; and combo decks with no Deceiver Exarchs at all, like Eggs or Storm. 
 
-![](http://media.wizards.com/images/magic/daily/td/td237_deceiverexarch.jpg) 
+![](https://i.ormos.uk/9e/e5/9ee5024a149b59d3a44733d4329e87380535be88e27d034af43bcedbcbe7c021.jpg)
 
 Deceiver Exarch | Art by [Izzy](https://web.archive.org/web/20130307000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22izzy%22])
 
@@ -866,7 +866,7 @@ So... which Modern decks have caught your fancy?
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

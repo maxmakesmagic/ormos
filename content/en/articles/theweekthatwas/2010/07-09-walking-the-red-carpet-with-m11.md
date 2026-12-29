@@ -1196,7 +1196,7 @@ There are abundant life-gaining cards already kicking around in Standard that th
 
 I look forward to having a couple of these guys on the battlefield along with original Ajani and being able to boost the loyalty on my planeswalker AND put +1/+1 counters on my creatures by gaining 2 life. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw98_Ajani_Goldmane.jpg) 
+![](https://i.ormos.uk/20/45/2045fb4c26ddbe6ff05afb1e2e28115dadbed037e178bb86f19fee0045f7ce2c.jpg)
 
   
 
@@ -1301,7 +1301,7 @@ Squadron Hawk is a card that hearkens back to Howling Wolf—a card I used in Co
 
 I had the opportunity to [preview Conundrum Sphinx](http://www.top8magic.com/2010/06/riddle-me-this-conundrum-sphinx/) for Top8Magic.com and I was so happy at this upgrade over my M10 Mold Adder preview. Keep in mind that Conundrum Sphinx costs exactly the same amount and colors of mana as Thieving Magpie—and that was a card that has seen a fair amount of tournament success in its day. The only thing that seems to be standing in the way of the Sphinx is the fact that there is a logjam of great cards at four mana, such as Jace, the Mind Sculptor and Oracle of Mul Daya. It might be hard for this card to get play time enough to find out how good it really is. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw98_Conundrum_Sphinx.jpg) 
+![](https://i.ormos.uk/9a/f6/9af61b88864ec094920917dfae98e58af1fd45d8991947e1b636d845884a4d22.jpg)
 
   
 
@@ -1474,7 +1474,7 @@ One of the reasons I led off this column with the admittedly thin red carpet ana
 
 The event was quite a big deal as it all but shut down Times Square to accommodate the likes of Jerry Bruckheimer, Jon Turteltaub, Nicholas Cage, and the rest of the cast of the movie. I even got to walk down the red carpet after picking up my tickets and credentials—granted it was the backside of the red carpet and we got to admire the backs of a lot of celebrities giving interviews about what they were wearing, who they were seeing, and how they were coping with the oppressive New York City heat wave. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw98_showguests.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt Wang, Alex Shvartsman, and Justin Gary</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2e/97/2e972aa8a7296f08f299bb9ff59c34115dfd3d1664e615479e249bfe8905ff2d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt Wang, Alex Shvartsman, and Justin Gary</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -1482,7 +1482,7 @@ I went with Grand Prix–Boston winner Matt Wang and we were seated in the mezza
 
 It was not until halfway through the movie that I understood the connection and there was a key scene that introduces a supporting villain. He is a stage magician who has a sanctum filled with various posters, playbills, and mementos of his career. Prominently featured among them are two large promo stand-ups for **Magic: The Gathering**, featuring this Ertai-looking magician as a character in the game. I thought it was pretty cool, but not as cool as finding out that there were plenty of **Magic** fans in attendance, all of them reacted audibly to the prominent placement of their favorite game. 
 
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw98_apprentice.jpg)](https://web.archive.org/web/20101120003942/http://www.wizards.com/Magic/TCG/Resources.aspx?x=mtg/tcg/products/sorcerersapprentice) 
+[![](https://i.ormos.uk/f3/64/f364913fdc7558da000183f0a993412da3a59485e0b74d589286b942b9746d3b.jpg)](https://web.archive.org/web/20101120003942/http://www.wizards.com/Magic/TCG/Resources.aspx?x=mtg/tcg/products/sorcerersapprentice)
 
 No one was more audible than the boy behind me who could scarcely believe what he had just seen. After the movie he was still stunned and kept talking about it to his mother, who was much more interested in getting an up close look at Nic Cage. 
 

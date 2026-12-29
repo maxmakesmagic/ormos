@@ -69,7 +69,7 @@ De Jesus Freitas was forced to mulligan to five, but bounced back with [Noble Hi
 
 Roca was quickly under immense pressure, but was able to drop [Goblin Electromancer](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Electromancer) after making sure his opponent didn't have a way to kill it with [Gitaxian Probe](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe). After he untapped and paid two life to drop [Steam Vents](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) untapped, he reached for his dice and began to keep track of his storm count.
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_r11fm_roca.jpg)  
+![](https://i.ormos.uk/01/26/0126561b7d261af9dfaf091efaceb1ce582ca597c6115e32290e1b1f9c1b903b.jpg)\
 *Caua Roca reaches for his dice, a bad omen for his opponent.*
 
 Really?
@@ -90,7 +90,7 @@ De Jesus Freitas' deck was the epitome of fairness, which he demonstrated by lea
 
 Roca used the breathing room to resolve [Pyromancer Ascension](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) and [Goblin Electromancer](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Electromancer), but was rudely surprised when his opponent dropped [Worship](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship). To make matters worse, [Qasali Pridemage](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage) was added to the board as insurance against [Pyromancer Ascension](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension).
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_r11fm_de-jesus-freitas.jpg)  
+![](https://i.ormos.uk/34/25/3425983578df962e9522fd6a37f10155161f51ecbd86f93c1d5ff18e94c5051d.jpg)\
 *Marcos Paulo De Jesus Freitas hides behind his “Worship”.*
 
 Roca tried to stay in the game by adopting an alternative route, summoning 8 Goblin tokens with [Empty the Warrens](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens). A third [Voice of Resurgence](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) further ensured De Jesus Freitas' victory, for Roca could never find sufficient removal spells to kill all of them and their tokens to get out of the “Worship-lock”.

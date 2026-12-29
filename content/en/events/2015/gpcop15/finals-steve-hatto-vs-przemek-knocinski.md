@@ -68,7 +68,7 @@ Knocinski started with [Æther Vial](https://web.archive.org/web/20150621000000/
 
 In addition, Knocinski had managed to turn both of Hatto's [Valakut, the Molten Pinnacle](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) into Islands with two [Spreading Seas](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) by turn four. As Hatto's deck contained only two copies of the land, this meant that Hatto would have to free one of his Valakuts with [Cryptic Command](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) before he could combo off.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_finals_hatto.jpg)  
+![](https://i.ormos.uk/50/27/5027d36e1df165be8ff6e3913cbc284667077da85612709977af52900572cc40.jpg)\
 *Steve Hatto*
 
 But it never came to that. Knocinski had a fast draw boosted by [Master of the Pearl Trident](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Pearl+Trident), while Hatto stumbled on lands. Knocinski was even able to counter a [Cryptic Command](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) with [Cursecatcher](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher), and moved in for the kill.
@@ -85,7 +85,7 @@ Knocinski proceeded to add more Merfolk lords to his board. Once they turned int
 
 Steve Hatto 0 - Przemek Knocinski 2
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_finals_knocinski.jpg)  
+![](https://i.ormos.uk/2e/2f/2e2f3dd50be63e7e4563bc6a36ff2f3f4b7c2a8437d4f21dd867acf116253132.jpg)\
 *Przemek Knocinski*
 
 "I'm so proud to win a GP. It's a dream come true," Knocinski said after the match. "And I'm back on the Pro Tour, finally," he added enthusiastically.

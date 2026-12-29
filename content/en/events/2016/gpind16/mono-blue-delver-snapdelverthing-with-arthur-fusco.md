@@ -65,7 +65,7 @@ It's true. Fusco does know what he's doing. Hailing from Colorado, and having mo
 
 “I've continued to improve with the deck over the years. If you pick up this deck, expect to lose in the beginning. It's just part of the process.” Fusco said.
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Fusco-1.jpg)
+![](https://i.ormos.uk/bb/a2/bba2bfa5c8828111f8ed5acb4d8ebd4617f8fbf57597ca59ad30a8459e7f012c.jpg)
 
 Fusco started playing the deck soon after Ninja Bear Delver showed up online. “I saw it and thought, ‘Hey! I have all those cards!” Fusco played it to death, but after [Forked Bolt](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forked+Bolt) became a thing in Modern, he realized he'd have to adapt or die. “Forked Bolt is real bad when your deck is full of [Phantasmal Bear](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Bear)s.” This was just the first inkling of the constant metamorphosis the deck must undertake.
 
@@ -83,7 +83,7 @@ Another “free” spell that found its way into the deck—in multiple copies�
 
 “Commandeer showed up pretty fast, because there's a lot of Tron in my meta,” Fusco said. He talked about how there's no better feeling than taking that big mana Planeswalker right out of the stack and onto his own side of the battlefield.
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Fusco-2.jpg)
+![](https://i.ormos.uk/62/f3/62f328712394b4c12cfd35abe27f5486f5f97b8aacd8041c1a41ae5b508db7e1.jpg)
 
 And as a humorous corner case, even if you have too few cards in hand to steal Karn, Liberated, “You can pitch [Commandeer](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commandeer) to [Disrupting Shoal](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Shoal) to counter it,” Fusco said, they have the same converted mana cost. “I haven't done it this weekend, but I've certainly done it before.”
 
@@ -105,7 +105,7 @@ Though plays like these are possible and likely, the deck is difficult to play, 
 
 People talk about splashing other colors, and adapting for whatever metagame arises. But Fusco emphasized that the deck is meta-dependent at its core. “You can't play this if you're running into [Cavern of Souls](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) five out of six matches.”
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Fusco-cards.jpg)
+![](https://i.ormos.uk/df/45/df45177912d98529b219e5b74fe82931cbf03103b85713cefe48edadd0eabcbc.jpg)
 
 “I was 11-4 at Grand Prix Charlotte a few months ago. Literally all four losses were to that exact card.” [Cavern of Souls](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) is a bad time for a deck that relies on countering threats.
 

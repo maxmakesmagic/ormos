@@ -103,7 +103,7 @@ I am just getting home after two awesome weeks in Canada covering [Pro Tour *Gat
 
 One might assume I'd want a break from **Magic** after such a trip. The fact is, talking about **Magic** constantly—but not actually playing—charges the draft batteries for when I get home. 
 
-![](http://media.wizards.com/images/magic/daily/li/li237_mycabbages.jpg) 
+![](https://i.ormos.uk/61/14/61147f123b2118c86a994c102844f6877a6794083f6852a657cbaedf7510ab0a.jpg)
 
   
 
@@ -129,7 +129,7 @@ This makes sense, as there is a lot of information being tossed around a draft t
 
 We are at our local game store's [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6) The format is Draft. In our first pack, we have narrowed our choices to the following cards: 
 
-![](http://media.wizards.com/images/magic/daily/li/li237_definition.jpg) 
+![](https://i.ormos.uk/b9/a8/b9a86a487b1e34999fee556d06ff14bfc780265400c36a031947636d1a3a46a9.jpg)
 
  *Truefire Paladin, Wojek Halberdiers, Ordruun Veteran, and Drakewing Krasis* 
 
@@ -141,7 +141,7 @@ I think this is wrong. I would happily take the Truefire Paladin here, knowing t
 
 Here is a math equation we can use to help us see why this is the case:
 
-![](http://media.wizards.com/images/magic/daily/li/li237_equation.jpg) 
+![](https://i.ormos.uk/0f/cc/0fccd6923f81269d20edc529d0ce3fd5b87ccee05a26ccb709c4d5296fe0fcd3.jpg)
 
   
 
@@ -163,7 +163,7 @@ One major key to improving at Draft is to pay keen attention to the signals we r
 
 I have some guidelines and tips about how to read, and—more importantly—how to interpret this information.
 
-![](http://media.wizards.com/images/magic/daily/li/li237_totally_lost.jpg) 
+![](https://i.ormos.uk/35/ff/35ff2262d09760979cefe8434a74ae2d728cc68db9ec0da8116b32bd0e99bb9f.jpg)
 
   
 
@@ -195,7 +195,7 @@ It's important not to prioritize staying open over actual draft value, though. B
 
 You shouldn't warp your pick decision based on what cards you are sending along. You want to take the best card out of the pack, while getting a feel for what is going on to your right. Remember not to put too much emphasis on any one pick when reading for signals. Crazy things happen in a booster draft, and even though it may seem improbable that you are getting passed a great card, the explanation usually bears itself out rather logically.
 
-![](http://media.wizards.com/images/magic/daily/li/li237_pitfight.jpg) 
+![](https://i.ormos.uk/00/2c/002cb0ff78c1d2a0b3904b9b1f8ba42be8fdc73ff3e3dafaa0e2971772cbfa7b.jpg)
 
   
 
@@ -222,7 +222,7 @@ Stay flexible, stay alert, and read the signals. It's *almost* that easy.
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

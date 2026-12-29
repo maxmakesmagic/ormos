@@ -86,7 +86,7 @@ There was a pause before the game progressed. "Sure," was Sigrist's ultimate res
 
 When Thompson flipped [Delver of Secrets](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) on his next upkeep Sigrist pulled that trigger. Thompson tried [Young Pyromancer](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) instead, but Sigrist used [Force of Will](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) to keep the battlefield clear. A second [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) tugged Thompson back into things with his second [Young Pyromancer](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer), which fell to [Swords to Plowshares](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) from Sigrist. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_thompson.jpg)
+![](https://i.ormos.uk/66/66/6666913918e9e5c369209c3d7e9930d2d43ed5ff3982cd2d399d69982c5683ae.jpg)
 
 *Thompson had his hands filled by Treasure Cruise throughout the match.* 
 
@@ -132,7 +132,7 @@ But Thompson was still without creatures. It would take another turn before [Mon
 
 Until Sigrist rattled off [Supreme Verdict](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), at least. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_sigrist.jpg)
+![](https://i.ormos.uk/fe/65/fe65507c0cb686f93565a87b5e311450d474277664ae023c68a3cf20a89e1d39.jpg)
 
 *Michael Sigrist's Jeskai Miracles would need one to recover as Thompson cruised along.* 
 

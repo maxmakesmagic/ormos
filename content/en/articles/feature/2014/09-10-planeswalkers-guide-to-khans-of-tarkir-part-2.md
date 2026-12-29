@@ -71,7 +71,7 @@ render_recovery: []
 ---
 This is the second of two Planeswalker's Guides, which together are split into seven sections. [Part 1](https://web.archive.org/web/20140910000000/https://magic.wizards.com/node/259161) contains the introduction, Abzan, Jeskai, and Sultai. Part 2 concludes with [Mardu](#mardu), the [Temur](#temur), and [Tarkir's Planeswalker visitors](#planeswalkers).
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/m25r9r3whp_md.jpg)
+![](https://i.ormos.uk/4f/80/4f80d1131af0347525e9af9eefe3355cb7fbaf2d04cf43d47b50efee977fdf17.jpg)
 
 # 
 
@@ -81,7 +81,7 @@ This is the second of two Planeswalker's Guides, which together are split into s
 
 **Speed, brutality, and honor.** The Mardu emulate the speed of the dragon, and the wing is their symbol. The Mardu are a feared warrior culture. Ruled by a code of honor, they are constantly at war, conquering lands with fierce battlefield tactics, matchless archery, and brutal war magic. They are symbolized by the wing of the dragon, representing their swiftness on the attack, and they mobilize in great, thundering waves of human, orc, ogre, and goblin warriors. Their success in conquering territories may be unmatched, but they live for the hot moment of battle, not for the slow years of ruling the lands they overtake.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_13si1ewqvb.jpg)
+![](https://i.ormos.uk/99/69/996909db29a29547442d31e7c0572634f4c381745e78f99948e447416ea94558.jpg)
 
 Art by [Jason Chan](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Jason%20Chan%22%5D)
 
@@ -95,7 +95,7 @@ Art by [Jason Chan](https://web.archive.org/web/20140910000000/http://gatherer.w
 
 **War names.** After coming of age, each Mardu clan member is eligible to prove him- or herself in an act of brutal honor. This usually involves the killing of an enemy in battle. The clan member then earns a war name, a new surname that usually takes the form of a compound word (e.g. Qorin Skullcracker, Jaidar Sharptusk). A Mardu who has not yet earned a war name is a "soft heel," while one who has is worthy of the term "warrior."
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_cjzmf7divp.jpg)
+![](https://i.ormos.uk/43/de/43def7a38f676161ef25cc6e7992b4461fab701541f215d63dda25efe6f7a65e.jpg)
 
 Art by David Gaillet
 
@@ -117,7 +117,7 @@ The Mardu are a seminomadic culture with a large proportion of full-time warrior
 
 **Dakla, the Way of the Bow.** The Mardu have elevated archery into an art form, combining it with shamanic magic into a discipline called dakla. They use ritually blessed bows and specially enchanted arrows as foci for impressive magical effects. The Mardu don't have "archmages," per se. Instead, champion archers weave powerful spell magic into their art. Volleys of whistling arrows raining out of the sky are often the first sign of a Mardu attack, and many battlefield generals have met their demise by being targeted by Mardu heart-piercers.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_8emfnetq8i.jpg)
+![](https://i.ormos.uk/77/af/77afee3891d426c60d7b7995593fe7cad3346cb59614e14bb21b9547872a99e0.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Karl%20Kopinski%22%5D)
 
@@ -141,7 +141,7 @@ Art by [Karl Kopinski](https://web.archive.org/web/20140910000000/http://gathere
 
 **Zurgo Helmsmasher**. At the cliffs where an ancient lightning dragon died lies the Mardu stronghold Wingthrone, the heart of the clan's war effort. Zurgo Helmsmasher, a huge orc and the current Mardu khan, rules from atop a throne made from the dragon's skull. He commands the movement of Mardu raiding parties, relying on scouts and seers to deploy his troops, and striking where his clan's speed can exploit gaps in others' preparations.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_y11uj54lgh.jpg)
+![](https://i.ormos.uk/43/8d/438d791daa02dbae41ca3bf5c08bdc1727a606211b8251fe096f7ee1807af1c2.jpg)
 
 Art by [Aleksi Briclot](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Aleksi%20Briclot%22%5D)
 
@@ -157,7 +157,7 @@ Zurgo was present at the battle where Sarkhan Vol's Planeswalker spark ignited. 
 
 **Wingthrone, the Mardu fortress**. Where a great dragon died, smashed against a cliffside, the Mardu built the heart of their war effort. The Mardu khan sits atop the dragon's bony muzzle, literally a throne made from a dragon's skull, demonstrating their domination of the greatest predators Tarkir ever knew. It is a center for raiding news: scouts and seers come to Wingthrone to bring reports of clan movements, poorly defended weak points, and supply chains.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_pnox5qioaj.jpg)
+![](https://i.ormos.uk/23/8f/238fcee7f4cf62512489b4e4c95beb8c10a517bf79cbdd3eca34aa14c49f5b55.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daarken%22%5D)
 
@@ -173,7 +173,7 @@ Other than Wingthrone, the Mardu rarely hold any given stretch of territory for 
 
 **Goblins**. Mardu goblins are dangerous, tenacious fighters. They don't often ride mounts themselves, but they are able to cling to the backs of other mounted warriors, hopping from one rider to another. Goblins live among the humans and orcs of the clan, but are generally ignored, like dogs at a feast. Other than Ankleshank, few goblins have attained a warname in the Mardu's history.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_4znzb9rpcg.jpg)
+![](https://i.ormos.uk/7a/72/7a72bbac4de2f8adcea2df0bb65450013cb0c952065ce4df7102b6878e713da6.jpg)
 
 Art by [Zolton Boros](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Zoltan%20Boros%22%5D)
 
@@ -183,7 +183,7 @@ Art by [Zolton Boros](https://web.archive.org/web/20140910000000/http://gatherer
 
 **Falcons.** The Mardu train falcons as hunters—and as mounts. Enormous rocs perch directly on specially built extensions of Mardu saddles. Some Mardu warriors decorate their rocs' wings with banners that resemble dragons' wings, giving the birds a fearsome four-winged appearance.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/m25r9r3whp_tm.jpg)
+![](https://i.ormos.uk/d3/80/d3800107e12a18f7b4fb94558c4d46e90c340ebb80274981586e978d964e06d6.jpg)
 
 # 
 
@@ -193,7 +193,7 @@ Art by [Zolton Boros](https://web.archive.org/web/20140910000000/http://gatherer
 
 The Temur emulate the savagery of the dragon and revere strength and self-sufficiency, adopting the claw of the dragon as their clan symbol. Their khan carries the honorific "Dragonclaw." They have proved their toughness by carving out clan holdings in the inhospitable territory of the Qal Sisma mountains.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_79yul8t8nw.jpg)
+![](https://i.ormos.uk/98/5c/985c7a151608f1b26003cfab9a0a6cd56b7bac53748a363a83a74c3f12035dc4.jpg)
 
 Art by [Jaime Jones](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Jaime%20Jones%22%5D)
 
@@ -221,7 +221,7 @@ After a period of communing with the frozen memories, the shaman breaks open the
 
 **Awakening the bear**. Certain Temur warriors can enter a battle fury called "awakening the bear." It is thought they learned this from the ainok who share their territory. Their companions stay far from the "awakened bears," since while in this state, they cannot distinguish friend from foe.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_hxcd5gjlyz.jpg)
+![](https://i.ormos.uk/83/ee/83ee0c773328b8ec99f47ffee91587ec1dc1e479198b6edecf3455d3b3ae64c4.jpg)
 
 Art by [Svetlin Velinov](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -239,7 +239,7 @@ Wandering Temur carry everything they need with them. Their fur-lined coats, mit
 
 **Ainok cousins:** When the Temur entered the mountains, they encountered roaming packs of canine humanoids who called themselves ainok. After a few skirmishes, the two groups came to respect each other's combat ability, and an informal alliance was struck. Especially trusted ainok join a family of the clan. They are considered to be family members and enjoy all the rights (and assume all the responsibility) that role entails. Other ainok are only loosely associated with the Temur but can be called on as allies in battle.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_be0bfa7ow4.jpg)
+![](https://i.ormos.uk/46/d4/46d4087bc4b34425fed741cc1065c4d68dff44ce3b0b8f7b388122385a27ac41.jpg)
 
 Art by [Evan Shipard](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Evan%20Shipard%22%5D)
 
@@ -251,7 +251,7 @@ The ainok also have a tradition of ritual fighting, both as battle training and 
 
 Their eyes are never visible, symbolically reinforcing the idea that they whisper and listen to the ancestors and the elemental spirits, and see all times. They are by no means helpless; they move about unassisted and apparently are completely aware of their surroundings, although it's unknown to others whether this is magically assisted sight, augmented senses other than sight, or psychic sensitivity. The shamans do not explain themselves.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_2cx3yweg30.jpg)
+![](https://i.ormos.uk/16/1b/161b0e6fb9e10d0b29f943ae6674fa6ba7426c4cfc519e7310796e91fc851be2.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -285,7 +285,7 @@ Warriors hurl spears or fire bows as they descend. Others wield something like t
 
 Surrak rarely speaks to his people, but when he does, he is pragmatic and harsh. He has little patience for frivolity, and he regards anything not tied to the continued survival of his people as a waste of resources.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_47gyba80nb.jpg)
+![](https://i.ormos.uk/2a/6b/2a6b3a9387af9aaf2878a47f542440b245426b162c609320400a1af9584c6987.jpg)
 
 Art by [Jaime Jones](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Jaime%20Jones%22%5D)
 
@@ -317,7 +317,7 @@ The windfolk are reclusive, and their motives are not easy to discern. They some
 
 Goblins run in packs and are barely sentient, eating whatever they can get their claws on. They scavenge when they can but aren't above dragging down large prey (usually with significant losses) when the opportunity arises.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_y1e9n8llkj.jpg)
+![](https://i.ormos.uk/ab/93/ab933374b9d84d28a0f98a86972c3cf989299922d4ef22ca621b54d43d247aa7.jpg)
 
 Art by [Kev Walker](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Kev%20Walker%22%5D)
 
@@ -337,7 +337,7 @@ The locale gets its name from a spectacular battle in which the Temur devastated
 
 **Qal Sisma**: The mountains that the Temur inhabit are not monolithic in nature. This region is more like a very high plateau that has been heavily eroded by rivers here and crumpled up by seismic activity there. The result is a deeply wrinkled, scarred landscape—much like the people who live there—with isolated, jagged peaks. The basic rock structure is old granite with a variably thick layer of sedimentary rock deposited on it during a period of glacial melting that covered much of the plateau with a shallow sea. When the climate cooled again, the waters receded and seismic action accelerated the process of petrification. The range now has numerous caves in areas covered by limestone, as well as unusual shapes formed by tumbled rocks, which are sometimes exploited for shelter or as areas of shamanic worship and meditation.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/m25r9r3whp_pw.jpg)
+![](https://i.ormos.uk/a7/0d/a70d105ea381d78ab6040238436e3f24a16bd0cd8822324d78b6587979e96100.jpg)
 
 # 
 
@@ -347,7 +347,7 @@ The locale gets its name from a spectacular battle in which the Temur devastated
 
 The dragon-worshipping Planeswalker Sarkhan Vol is a native of Tarkir, where dragons had gone extinct long before his birth. Obsessed with their fury and predatory majesty, Sarkhan learned as much as he could about his world's ancient dragons, even going so far as to join a group of infamous shamans who venerated the apex predators. He had a talent for battle and gained status as a warrior in the Mardu clan, but he soon tired of the petty quarrels of the battlefield.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_jd5w4y8jud.jpg)
+![](https://i.ormos.uk/dc/25/dc25c7a707f0b6e5eba1cc45ce6e836a4fe66a582688965020edcef51d19bd28.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daarken%22%5D)
 
@@ -359,7 +359,7 @@ After one victory against a rival clan, Sarkhan had an experience that changed h
 
 Thereafter, Sarkhan traveled from plane to plane, looking for a dragon to whom he could dedicate his life. On Jund, a shard of the plane of Alara, he found a land ruled by tyrannical hellkites and other mighty dragons. There, he declared his fealty to the dragon Planeswalker Nicol Bolas. Disillusioned by his servitude to the villainous, conniving, woefully undragonlike Bolas, Sarkhan fell into madness. He has been led back to Tarkir by a voice in his mind, a voice he believes belongs to the spirit dragon Ugin. Sarkhan seeks a way to free his mind from madness and to liberate himself from Nicol Bolas, but he will soon learn that his world's entire history stands in his way.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_20vzn410h2.jpg)
+![](https://i.ormos.uk/de/af/deaf20a97ad88d18863aeaa7cfb4cea26707380c304d6e3b3f883d681884855d.jpg)
 
 Art by [Volkan Baga](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Volkan%20Baga%22%5D)
 
@@ -367,7 +367,7 @@ Art by [Volkan Baga](https://web.archive.org/web/20140910000000/http://gatherer.
 
 There is more at stake on Tarkir than the fate of Sarkhan and the clans. Elsewhere, the world-devouring entities known as the Eldrazi have arisen to feed on the planes of the Multiverse, and the key to stopping them may lie on Tarkir. The vampire Planeswalker Sorin Markov was one of three Planeswalkers who trapped the Eldrazi on the plane of Zendikar thousands of years before—the other two being the Lithomancer and Ugin, the spirit dragon. Now that the Eldrazi have awakened once more, Sorin is on a mission to reunite with these Planeswalkers.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_ef1zoy2u8l.jpg)
+![](https://i.ormos.uk/8f/f6/8ff692e22969706a81022d876fc176fb853345c46728eaadfa1998222a9c0000.jpg)
 
 Art by [Cynthia Sheppard](https://web.archive.org/web/20140910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Cynthia%20Sheppard%22%5D)
 
@@ -375,6 +375,6 @@ But the Lithomancer's whereabouts are unknown, and Sorin has not encountered Ugi
 
 Fate will not be kind to Sorin's quest. Although Ugin was native to Tarkir and a source of powerful magic on the plane, the dragon was killed long ago. It was none other than Nicol Bolas who defeated Ugin, leaving him to die in an icy chasm. With Ugin dead and the Lithomancer still missing, Sorin may not have a chance to trap the Eldrazi again.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/98ysdbvmd3_jeau2j4py9.jpg)
+![](https://i.ormos.uk/88/03/8803fe9d1e3cf95079253fc0641cc94bb64248b446a7ebe7d27a95380734caa0.jpg)
 
 Art by Viktor Titov

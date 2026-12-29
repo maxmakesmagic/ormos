@@ -80,7 +80,7 @@ render_recovery: []
 
 Early Access returns to the plane where *Magic: The Gathering* began!
 
-![Dominaria United Early Access event](https://media.wizards.com/2022/images/daily/dmu_early_access.jpg)
+![Dominaria United Early Access event](https://i.ormos.uk/6e/26/6e26e28d7ac58443d5e41e7ab1e4612f03623998d483a35f5d24ddbfe881599f.jpg)
 
 The *Dominaria United* Early Access event starts next Tuesday, August 30, at 10 a.m. PT and continues until Wednesday, August 31, at 10 a.m. PT. Join your favorite streamers and content creators in the first experience of *Dominaria United* in *MTG Arena* (and in the first attempts at cracking a new meta with the start of this year's rotation)!
 
@@ -96,7 +96,7 @@ $49.99/€49.99
 
 *   Liliana of the Veil card sleeve
 
-![Liliana of the Veil card sleeve](https://media.wizards.com/2022/images/daily/b6jnxpa58j2.png)
+![Liliana of the Veil card sleeve](https://i.ormos.uk/e4/9e/e49ea79d9815ae02485e94972538869826b8385648c518cfbc8b92f1e0fe25de.png)
 
 **Available at Release (September 1, 2022)**
 
@@ -116,11 +116,11 @@ $49.99/€49.99
 
 *   Jaya, Fiery Negotiator card sleeve
 
-![Jaya, Fiery Negotiator card sleeve](https://media.wizards.com/2022/images/daily/4p88ycchw3a.png)
+![Jaya, Fiery Negotiator card sleeve](https://i.ormos.uk/de/9f/de9f13358e09079cd03a57e71d69c7e6f2338afafb6cbe1aaa6d4af089131deb.png)
 
 *   Squee (Goblin) pet
 
-![Squee Goblin pet](https://media.wizards.com/2022/images/daily/8dn3ndwv8cr.png)
+![Squee Goblin pet](https://i.ormos.uk/c6/ec/c6ec3e550ff7497aafa351368bc9c6c2a73bc81db2a7e96dc58f63d03895e064.png)
 
 **Available at Release (September 1, 2022)**
 
@@ -142,7 +142,7 @@ In case you missed it, you can get a glimpse at what lies ahead in 2023 for *Mag
 
 # *Arena Cube*: Now until September 1
 
-![](https://media.wizards.com/2022/images/daily/9pge4rjxdph.jpg)
+![](https://i.ormos.uk/95/07/95072c8275a46dad256f04f916b34f45dd1993a04bb31fff7b03870ea4b0698f.jpg)
 
 The latest [*Arena Cube* is going on right now](/en/articles/feature/2021/12-08-mtg-arena-cube-draft-card-list) and continuing until September 1 at 8 a.m. PT (15:00 UTC). In this event, you open and pass around packs like a typical draft, only the card pool isn't a single *Magic* set but rather a selection of some of the best cards available in *MTG Arena*! Both Best-of-One and Best-of-Three matches are available. This is a Phantom event, so you don't get to keep the cards you draft, but you do keep the gold and Historic individual card rewards you can win!
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The Top 8 for Pro Tour *Journey into Nyx* has been decided. Read on to learn more about the players in this star-studded Top 8!
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/Top8.jpg)
+![](https://i.ormos.uk/49/11/491109ed83fb81ec99b1c07585e1776527ffbb679e52e281a2fb46cf12b865f0.jpg)
 
   
 ![](https://i.ormos.uk/26/6f/266f964f74493fceff47bf40b6f9aa04bb9bbd1e27dcd5424ca224332914ed0a.jpg)

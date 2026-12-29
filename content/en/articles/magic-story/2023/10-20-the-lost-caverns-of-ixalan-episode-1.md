@@ -73,7 +73,7 @@ Clumsy as always, he berated himself. At least no one was here to see it.
 
 Except, unfortunately, something was. He looked up and found himself dangerously close to an open mouth full of curved pointy teeth. They belonged to a two-legged creature covered in bright feathers, its sharp talons carving grooves in the ground. His heart sped up in fear and wonder. Mostly fear. This, presumably, was one of the infamous dinosaurs of Ixalan.
 
-![](https://media.wizards.com/2023/images/daily/6tnpak1okay0.png)
+![](https://i.ormos.uk/ca/1a/ca1aeb54326a3417239e0d4e2728c24cfe93905813ce80e09f00e76feb8b579d.png)
 
 Art by: [Néstor Ossandón Leal](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nestor+Ossandon+Leal%22%5d)
 
@@ -119,7 +119,7 @@ They reached the palace entrance, where Wayta consulted with a guard while Quint
 
 "This way," Wayta said, gesturing for him to precede her.
 
-![](https://media.wizards.com/2023/images/daily/747cjvhzjike.png)
+![](https://i.ormos.uk/0d/95/0d956fea4a852826adda95935ca0b6d2e4b864ae37ba85edc44fcb32cbe93ac0.png)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Magali%20Villeneuve%22])
 
@@ -370,7 +370,7 @@ A whisper of magic touched her fingers, and the space around each tablet glowed 
 
 Huatli gripped the edge of the door and pulled. It made a grinding noise where it dragged across the floor, stale air rushing through the gap. Beyond, a sloping tunnel awaited, cold and dry and dusty, broad enough to fit the smaller pack dinosaurs.
 
-![](https://media.wizards.com/2023/images/daily/hvi40rh045a3.png)
+![](https://i.ormos.uk/89/1c/891c246179e213566af966aed1278c7e865bca9b1830f17042ad3031ed0802bf.png)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Cristi%20Balanescu%22])
 
@@ -408,7 +408,7 @@ Saheeli waited in the room above, and Huatli sighed in pleasure as she buried he
 
 The name "Downtown" started as a joke and stuck. The mining camp was split between an outpost on the surface and the main village underground in a huge cavern. The actual mine was an ancient, dry cenote that delved deep into the earth, tunnels extending into the rock at various levels like spokes in a machine with hundreds of wheels. Wooden buildings were scattered around the lip of the vast hole, no particular rhyme or reason to their placement beyond the whims of their builders. Cranes and catwalks extended over the void, supporting pulley-operated elevators, while hydraulic lifts and switchback stairs hugged the walls. More pulleys hauled up buckets of ore that was piled into carts on tracks that crisscrossed the ground. Refineries handled chemical and magical conversions, other processing areas managed the manual cleaning, and silos were filled with product ready for delivery to the surface. Everything was usually lit by giant daylight lamps, magical and mundane, as well as personal torches and candles and lanterns.
 
-![](https://media.wizards.com/2023/images/daily/k1wfh9sfo4p7.png)
+![](https://i.ormos.uk/5b/4f/5b4fdc54e18b3c213d2e2b25a62d7453dfa5554ecff63385d1c34f5974687ba9.png)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Cristi%20Balanescu%22])
 
@@ -446,7 +446,7 @@ A hush fell over the gathering as Vito walked among them, radiating resolve and 
 
 "This lance," Vito began, holding up the weapon, "was wielded by Venerable Tarrian, in whose footsteps we follow. This is his journal." He held up the book. "It contains a record of his travels with Saint Elenda and his revelations, suppressed by the church and recently recovered by true believers."
 
-![](https://media.wizards.com/2023/images/daily/u1yb8txo51t1.png)
+![](https://i.ormos.uk/3d/a8/3da89b966b1cae9eae19d87747ad4091a53fdba21d50bfc57836b39323442373.png)
 
 Art by: [Nereida](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nereida%22])
 
@@ -508,7 +508,7 @@ With a single swipe, Vito cut the victim's throat. The altar blazed to life, its
 
 The door groaned open. A gust of stagnant air emerged from the tunnel beyond like the breath of some foul carrion eater, the flames in the room guttering wildly.
 
-![](https://media.wizards.com/2023/images/daily/13gi3pzpmrhr.png)
+![](https://i.ormos.uk/7f/8e/7f8ed5e5b82d85eaecd08734d22b3be73cceecc14a17202b1f967c9295d67891.png)
 
 Art by: [Raluca Marinescu](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Raluca%20Marinescu%22])
 

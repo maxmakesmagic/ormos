@@ -178,7 +178,7 @@ Season 3 winner
 
 ### Bing Luke / Prolepsis9
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_luke.jpg)
+![](https://i.ormos.uk/8c/d3/8cd3822575b450cb75060867d2604d7be615e4a3db8432a70e402e2a50d86736.jpg)
 
 Season 4 winner  
  Standard
@@ -461,7 +461,7 @@ Player of the Year
 
 ### Junya Iyanaga / SEVERUS
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_iyanaga.jpg)
+![](https://i.ormos.uk/11/c4/11c462624b5b2123fd55ddb8f8378855e61e61ddf47f2b01ca095bb6e5b4c4c9.jpg)
 
 Last-Chance Qualifier  
 *Magic* 2012 Sealed

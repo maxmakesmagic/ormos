@@ -58,7 +58,7 @@ It was also a match-up between essentially two different eras of *Magic*. Nassif
 
 Cifka is a more recent riser to the top of the circuit. His first breakthrough at a premier event came at Grand Prix San Jose in October 2012, where he made it to the Top 4 of the team event with friends Ivan Floch, and Lukas Jaklovsky. Just a week later he blew that finish out of the water when he defeated Yuuya Watanabe to win Pro Tour *Return to Ravnica*. Since then, he's added another Pro Tour Top 8 (Pro Tour *Journey into Nyx*) as well as a pair of Grand Prix Top 8 finishes.
 
-![](http://media.wizards.com/2014/events/ptktk/r11_cifka_nassif.jpg)
+![](https://i.ormos.uk/1c/9d/1c9d374242008f7168e377207a30df717d6674681fd69024d169c0377ece9882.jpg)
 
 *Between Gabriel Nassif's history of incredible finishes and Stanislav Cifka's current success, both players brought a wealth of Pro Tour success with them to the feature match table.*
 
@@ -70,7 +70,7 @@ Things started poorly for Nassif, as the hall of famer was forced to mulligan to
 
 On the other hand, he was able to find all three colors of mana for his Mardu deck on turn 2 when he played a [Bloodfell Caves](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfell+Caves) and a [Bloodsoaked Champion](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion) off of his [Scoured Barrens](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scoured+Barrens). Cifka too had all the colors he needed in his Temur deck, and he morphed a pair of creatures while trading damage with the Champion.
 
-![](http://media.wizards.com/2014/events/ptktk/r11_cifka.jpg)
+![](https://i.ormos.uk/f5/d6/f5d6f1b22df90fe822989bf115ec0dc7ade30a99d0b1040ec4ebfaf62a13c6d6.jpg)
 
 *Cifka is a master of calculating every moving part in an engine, whether it's his deck, or what's going on in his opponent's head.*
 
@@ -84,7 +84,7 @@ Again the [Monastery Flock](https://web.archive.org/web/20141012000000/http://ga
 
 The mounting damage prompted Cifka to keep his [Mystic of the Hidden Way](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) back on defense, a plan that didn't look so hot when Nassif found [Monastery Swiftspear](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) on top of his deck and then used [Ride Down](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ride+Down) to both clear out the Mystic and knock Cifka down to 3 life.
 
-![](http://media.wizards.com/2014/events/ptktk/r11_nassif.jpg)
+![](https://i.ormos.uk/ad/8c/ad8c11dba189b6c15b5bf2f9a9bb5e764fdfac32687bcb6093ccb92d92362e0a.jpg)
 
 *Nassif has long since turned in his yellow hat, but he remains a recognizable and famous fixture on the Pro Tour circuit.*
 

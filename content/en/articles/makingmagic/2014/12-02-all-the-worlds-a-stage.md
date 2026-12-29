@@ -78,7 +78,7 @@ render_recovery:
 ---
 Welcome to Worlds Week. This week is the 21st *Magic: The Gathering* World Championships, which is being held in Nice, France (you can [watch live here](https://web.archive.org/web/20141202000000/https://magic.wizards.com/node/314801)). Originally, I thought it might be fun to walk you through all the Worlds (as I have had the pleasure of attending all but one) but I realized [I did that back in 2009](/en/articles/makingmagic/2009/11-16-around-the-worlds-in-fifteens-years). Upon further inspection, I realized I have also written an entire article about the first [Worlds in 1994](/en/articles/makingmagic/2005/11-28-a-different-worlds) and the second [Worlds in 1995](/en/articles/makingmagic/2012/08-13-numbers-on-a-white-board). I even once wrote [an article filled with Worlds trivia](/en/articles/makingmagic/2013/07-29-where-in-the-worlds). For today, I thought it would be fun to focus on a different aspect of Worlds.
 
-![](http://media.wizards.com/2014/images/daily/graphic-MTG-WorldsWeek.png)
+![](https://i.ormos.uk/c6/33/c633f619f475052bb71c2943bea314cb81c1643ca3f091ce79ccfe726b196d2a.png)
 
 You see, for years I went to every Pro Tour. My job back in the day was to oversee the Feature Match area, choosing the matches and then judging them. On Sunday, though, I was the video producer in charge of overseeing the video component of the finals. I chose the commentators and interacted with the director to choose which match we showed when. For today, I'm going to start with the Worlds where I first served as video producer—1996. I will then tell a tale from each of the following three World Championships. This will give you a chance to see a different side of the *Magic: The Gathering* World Championship.
 
@@ -114,7 +114,7 @@ Other than a dead card due to a decklist error, Chanpheng had the advantage, dec
 
 For those unaware of the story of the 1996 Worlds finals, the key play was a double [Demonic Consultation](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Consultation) cast by Justice that went awry. Justice never recovered from it and went on to lose to Chanpheng. The Australian was awarded a trophy with [a one-of-a-kind card](/en/articles/arcana/2002/05-09-1996-world-champion-2) embedded in it (no really, we printed it on one sheet and then showed a video of us destroying every other copy of the card).
 
-![](http://media.wizards.com/2014/images/daily/1996worldchampioncard.jpg)
+![](https://i.ormos.uk/68/73/687310146102932039b328c80d628003b1c3d2489b8baabda3a3d7b8209c9a32.jpg)
 
 Meanwhile, in the team event, young up-and-comers Team Czech Republic almost had an upset, but the US Team managed to win for the second year in a row.
 
@@ -146,7 +146,7 @@ The 1998 World Championships was also held in Seattle, but instead of at the Wiz
 
 Just as with 1997, the 1998 Worlds was going to be broadcast on a show on ESPN2. As the video producer of the Pro Tour, that meant I was once again very busy. One of my responsibilities was selecting the commentators for the Top 8. After a lot of trial and error, I found what I felt was the perfect mix: Brian Weissman doing play-by-play and Chris Pikula doing color commentary. Brian Weissman is best known historically as the creator of "[The Deck](/en/articles/level-one/2014/02-17-the-deck)," the first *Magic* deck to gain renown and go public. I remember back when I lived in Los Angeles in my pre-Wizards days, traveling up to San Francisco for a tournament and bringing [Moat](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)s to trade. The reason was they went into The Deck, and it had just begun its climb to fame, starting with Weissman's hometown at the time. Weissman and I became friends and I was always fascinated by his take on the game.
 
-![](http://media.wizards.com/2014/images/daily/1998worlds_finkel_rubin_sfg4.jpg)
+![](https://i.ormos.uk/35/4e/354e3ec207d28c477008075bb0c314b183afc281156b17184602d2d9955a2152.jpg)
 
 *A peek at the ESPN2 coverage, back in the early days*
 
@@ -178,7 +178,7 @@ The final day did a good job of playing the narrative of the season. The United 
 
 The team finals was up first. Team United States consisted of team captain and US national champ Kyle Rose, with John Hunka, Zvi Mowshowitz, and Charles Kornblith. Team Germany consisted of team captain and German national champ Marco Blume, with Rosario Maij, David Brucker, and Patrick Mello. Both teams had numerous top pro players. Future Hall of Famer Zvi Mowshowitz was the best known of the Americans, while Patrick Mello was probably the best known of the Germans. Marco Blume would later become famous for teaming up with Kai Budde and Dirk Baberowski to make the team Phoenix Foundation, which would win two team Pro Tours, making Marco Blume one of a small handful of pro players to have won two or more Pro Tours.
 
-![](http://media.wizards.com/2014/images/daily/1999worlds_teamsets.jpg)
+![](https://i.ormos.uk/0c/1d/0c1d01f70612eb7178c545384e69060c2a1e88dea0dfc6636f044b1390654c60.jpg)
 
 The Germans looked better on paper, but the Americans had only lost the Worlds team event one time (back in 1997) since the team event had started. In the end, the Americans pulled it out. Sadly for Marco Blume, the most memorable play of the whole finals was Marco Blume playing his [Covetous Dragon](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covetous+Dragon) with no artifacts on the battlefield, forcing him to sacrifice it. (In his defense, by the time the deck could play [Covetous Dragon](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covetous+Dragon) there were always artifacts in play—well, almost always.) That one unfortunate play aside, the German team played well but not quite as well as the Americans.
 

@@ -87,7 +87,7 @@ So, we have updated our FNM at Home event to take place Tuesdays and Wednesdays,
 
 You can contact your favorite local game store for a Midweek *Magic* code, either online or (where safe) in person, that can be redeemed for extra in-game rewards. You'll be able to redeem up to one code every week, and each code redemption will reward you two in-game cosmetic items.
 
-![Midweek Magic reward pack](https://media.wizards.com/2020/images/daily/FNM_Bonus_Pack.png)
+![Midweek Magic reward pack](https://i.ormos.uk/c5/f1/c5f1d962ff1872d789cdbbb05e18fefdeca9f09a7ed53aadfa921ec7172db3c6.png)
 
 ## **How to Get a Reward Code from Your Store**
 

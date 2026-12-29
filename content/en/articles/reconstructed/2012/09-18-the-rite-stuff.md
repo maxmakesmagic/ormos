@@ -356,7 +356,7 @@ I would try out something like this:
 
   
 
-![](http://media.wizards.com/images/magic/daily/rc/rc213_qytvcyvlhs.jpg) 
+![](https://i.ormos.uk/d1/65/d165ed7c873b30441d58de51a337dfb37e713a8cfb0d081079b41b71892c79e8.jpg)
 
 Deathrite Shaman | Art by [Steve Argyle](https://web.archive.org/web/20120918000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22steve%20argyle%22])
 
@@ -476,7 +476,7 @@ If you're looking to burn people out come post-*Return to Ravnica* standard, giv
 
   
 
-![](http://media.wizards.com/images/magic/daily/rc/rc213_uagbovazew.jpg) 
+![](https://i.ormos.uk/ff/72/ff721731ceb498ee1399d0789468acf3b7c7a2644e66d9f8d982e9d62380aa63.jpg)
 
 Blood Crypt | Art by [Eytan Zana](https://web.archive.org/web/20120918000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%eytan%20zana%22])
 
@@ -595,7 +595,7 @@ If you're hoping to play Zombies after *Return to Ravnica* with Deathrite Shaman
 
 The new Shaman has plenty of roles. Where will it fit best: as an accelerator, life gainer, damage dealer, or in some deck as all of the above? Try it out in these three decks—and whatever you concoct—and see what you think!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc213_lnlduayvgc.jpg) 
+![](https://i.ormos.uk/e7/0b/e70b40338e35451cf17b82fe0c00b18efb50bb06dd4014392e44fda768d98a19.jpg)
 
 Desecration Demon | Art by [Jason Chan](https://web.archive.org/web/20120918000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jason%20chan%22])
 
@@ -898,7 +898,7 @@ Looking for some more exciting post-*Return to Ravnica* decklists? Check out the
 
   
 
-![](http://media.wizards.com/images/magic/daily/rc/rc213_kqmljykxzv.jpg) 
+![](https://i.ormos.uk/d1/47/d147dd1fafc19b2199f94c3047349f094beb67cf4993e65865a694d14675f7d4.jpg)
 
 Azorius Justiciar | Art by [Chris Rahn](https://web.archive.org/web/20120918000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chris%20rahn%22])
 
@@ -929,4 +929,4 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button01_Static.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20140215082226/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica)
+![](https://i.ormos.uk/56/5b/565bc9bc46fca2ea92e6c50945c8c14d461a945c8d310b1332b7b40274179a26.jpg) ![](https://i.ormos.uk/d3/23/d323e04a9b2c1d69ba757773f9bda1737749427dcd661f4effb67a4a8ab874fe.jpg) [![](https://i.ormos.uk/c2/60/c2603b59c01a561b49b1117a109849f9df4e3c6361c5cdad8a0e3381478461d3.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](https://i.ormos.uk/6c/90/6c90c95b62b001942db9a2d32d6acd7aec07f7463963ce2fd79a4936aa076a3f.jpg) ![](https://i.ormos.uk/a4/99/a4994bf040783e1fc1a65af5f97807881ffc7d4d4a2e1f7e196f9e4673c044b3.jpg) ![](https://i.ormos.uk/0f/83/0f83c69e8338c0ad4c32d0404589db6fb763d3cebaac8e6550ff0e533a6e3310.jpg) [![](https://i.ormos.uk/92/47/92470b7e6ad815498b271921374237e1ef80d960fb28ab3958fbe8099390c62e.jpg)](https://web.archive.org/web/20140215082226/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica)

@@ -81,7 +81,7 @@ You may recall from the article on Regisaur Alpha that the artist for this piece
 
 This is Jonathan's final piece:
 
-![Rampaging Ferocidon](https://media.wizards.com/2017/images/daily/c4rd4r7_ZDVPXepl3q.jpg)
+![Rampaging Ferocidon](https://i.ormos.uk/b6/20/b62093ebe2b044a719afcbc3cbbd57ae1343cad21531788e39d947fc71529e33.jpg)
 
 Rampaging Ferocidon | Art by Jonathan Kuo
 

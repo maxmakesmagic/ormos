@@ -69,7 +69,7 @@ There were a lot of lessons we learned over these two days—here are just a few
 
 On the first day, Pro Tour *Aether Revolt* Top 8 finisher (18) Eduardo Sajgalik went 9-0 playing the full *five* colors in Sealed. "Well, it was really just Mono-Green splashing for everything else," he said humbly. Either way, he had tons of fun that led to his great Day 1.
 
-![](http://media.wizards.com/2017/events/gpric17/gpric17_Eduardo-Sajgalik.jpg)
+![](https://i.ormos.uk/3c/09/3c09ba1d50dfce77abf08ea79ca6ae46cb674bee70f9b8787132d515c9c0b8b0.jpg)
 
 Remarkably, this style of build is actually commonplace in the format—with Pro Tour Hall of Famer Ben Stark saying that his average number of colors in Sealed has been around 3.5, maybe higher!
 
@@ -97,7 +97,7 @@ Dang won his quarterfinals match with his Red-Green deck that excelled in accele
 
 Two-color aggression works, and has JC Tao, for one, found out, super-multi-color Green doesn't so much. In direct contrast to the style of decks rewarded in Sealed, when Pro Tour *Oath of the Gatewatch* winner Tao did a Gift of Paradise–style ramp deck, it didn't go too well. "It can beat all the midrange decks, but Red-White is an auto-loss," Tao said dejected.
 
-![](http://media.wizards.com/2017/events/gpric17/gpric17_JC-Detail.jpg)
+![](https://i.ormos.uk/24/88/24887167a87b524f5b319c1e116f3b32a242b01b43a6389c275d68ded3914362.jpg)
 
 This weekend we learned how divergent the *Amonkhet* Draft and Sealed formats can be.
 
@@ -109,7 +109,7 @@ This weekend we learned how divergent the *Amonkhet* Draft and Sealed formats ca
 
 It's the 15-0 Curse. Every time (with one exception), every player who's won all fifteen rounds in the Swiss portion of the tournament loses in the Quarterfinals. And this weekend we learned that even Braun-Duin is no exception.
 
-![](http://media.wizards.com/2017/events/gpric17/gpric17_BBD-Thumbs-Down.jpg)
+![](https://i.ormos.uk/29/c8/29c866012070a1c626884618643e2213e214d8f24f99e47117455ba853c0503f.jpg)
 
 In the third game of the fateful match, with victory seemingly within his grasp, Dang had a [Spidery Grasp](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spidery+Grasp) of his own—along with every other out he needed.
 
@@ -119,7 +119,7 @@ It was an amazing game that was caught on camera, and worth returning to Twitch 
 
 The good part about the curse is that you have to first make the Top 8 to have it affect you, so Braun-Duin still had a great weekend, even if cards like [Blazing Volley](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Volley) from Dang helped kill his dream.
 
-![](http://media.wizards.com/2017/events/gpric17/gpric17_BBD-Thumbs-up.jpg)
+![](https://i.ormos.uk/f9/cb/f9cb0f6f873936644392c3e0c5092a332565620bbbe62ab6ded7b13d532cbec4.jpg)
 
 * * *
 
@@ -149,7 +149,7 @@ How nonchalant, you ask? Well, after 9-0ing yesterday (and shrugging his shoulde
 
 "I just draft what comes to me," he said.
 
-![](http://media.wizards.com/2017/events/gpric17/gpric17_Baraniecki.jpg)
+![](https://i.ormos.uk/79/63/79630466007d4cf71bbbc091bc0eb0c093fa2719ae25350b363821c7c3dd8b92.jpg)
 
 Although his friends made him admit that they *did* 4-0 a Two-Headed Giant in a Friday side event, so he was probably prepared enough, right? Riiiight.
 
@@ -244,7 +244,7 @@ I think Luke Greene on twitter summed it up well:
 
 Baraniecki played fantastically throughout the elimination rounds in his maiden voyage in *Amonkhet* draft, and was rewarded with the trophy, the sweet winner's interview, an invite and plane ticket to the Pro Tour in Kyoto, and $10,000!
 
-![](http://media.wizards.com/2017/events/gpric17/gpric17_trophy_photo_article.jpg)
+![](https://i.ormos.uk/d0/99/d09933706e635154f2f5d7991bcb0fda21a389dda18cc0eb56c2e8f9c17a4f65.jpg)
 
 The first Grand Prix weekend for *Amonkhet* has been both a raucous celebration and a valuable learning experience for next week's Pro Tour. It's only a few short days until Pro Tour *Amonkhet*. So take these lessons to your local game store and *Magic Online* and then join us all in Nashville!
 

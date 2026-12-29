@@ -113,7 +113,7 @@ At the start of the day, familiar names dotted the top of the GP standings, with
 
 The feature matches reflected the depth of talent and skill in the room at GP DC, as pairings like Cox/Scott-Vargas/Baeckstrom versus Damo Da Rosa/Froehlich/Stark and Rubin/Hayne/Sigrist versus Kassis/Soorani/Walker hit the feature match area.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_coxscottvargasbaeckstrom.jpg)
+![](https://i.ormos.uk/ab/f9/abf9da5b1273a4ce9df1363e7f9811f0eb8e690db2f87d3d92fe9a44214d221b.jpg)
 
 As the day progressed, players jockeyed for position, with other talented teams like Jůza/Nakamura/Burkhart, finalists of last years Grand Prix Cleveland, Saito/Lévy/Dezani, Cox/Scott-Vargas/Baeckstrom, and Turtenwald/Jensen/Duke holding place at the top of the standings.
 
@@ -123,7 +123,7 @@ In the end, however, only four teams could move on to the Team Draft. Those team
 
 Tenjum, Sochůrek, and Ingram were a surprise team amongst a Top 4 of consistent friends and teammates. Though they're all individually accomplished players, they didn't exactly plan on being a team in DC.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_tenjumsochurekingram.jpg)
+![](https://i.ormos.uk/08/bd/08bdfcafcd98cf3c1ae869c190936491035c591cb9c56771c00b3d3d1d3083aa.jpg)
 
 The team's origin story was in a handful of tweets bringing together the three players, since they were all without team heading into the tournament. Sochůrek walked into the hall on Saturday morning and started asking if people knew what Tenjum and Ingram looked like, since he didn't know. But that didn't keep them from the Top 4.
 
@@ -147,13 +147,13 @@ It was Peter Ingram, however, who closed out the finals for his team. It was his
 
 Congratulations to new friends and new Grand Prix Washington DC champions Andrew Tenjum, Petr Sochůrek, and Peter Ingram!
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_winner-trophy.jpg)
+![](https://i.ormos.uk/2c/86/2c867d41981d00fce5e30275ec58093d676b0e036e38cb4fda66d9a3c16c5894.jpg)
 
 # Building with Kassis/Soorani/Walker
 
 Eli Kassis, Shaheen Soorani, and Noah Walker placed ninth at GP Columbus one month ago, and today placed sixth at GP DC. Clearly, they're doing something right, even as the understandings of *Dominaria* Limited have shifted and changed in the month between the two events. 
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_kassis-soorani-walker.jpg)
+![](https://i.ormos.uk/d6/dd/d6dde20f4b217542ed6ba8719c6c67850562704526a4ecd58d3924dbb7c9dd18.jpg)
 
 "I think after the first Grand Prix we figured some stuff out," Soorani said. "We used to think white-black was a mandatory build deck. I think coming in, white-black was a preconceived archetype, and now, I don't think it is."
 
@@ -189,7 +189,7 @@ In Columbus, white-blue decks focusing on fliers backed up by key removal or tem
 
 You can read more about that event [here](/en/events/2018/gpdfw18/highlights-of-grand-prix-dallas-fort-worth-2018). 
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_wb.jpg)
+![](https://i.ormos.uk/ff/36/ff367958864a7acb14524e12008e420ba4703db5ca4dae487f5fa35540ba8726.jpg)
 
 At Grand Prix Dallas-Fort Worth, we saw a slew of White-Black decks go undefeated both in Sealed and Draft, capitalizing on those colors' suite of removal spells plus powerful rares and uncommons like [Serra Angel](https://web.archive.org/web/20180528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) and [Arvad the Cursed](https://web.archive.org/web/20180528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arvad+the+Cursed). Two of the five undefeated players on Day 1 played white-black (with the others more inclined to play three-color Sealed decks). Of the eight draft decks of the four undefeated drafters, five were white-black.
 
@@ -199,7 +199,7 @@ So, in the intervening weeks, how has the *Dominaria* Sealed format evolved?
 
 For one, almost every team had a blue-red deck of some kind, whether it focused on getting back instants and sorceries with [Ghitu Chronicler](https://web.archive.org/web/20180528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Chronicler), casting efficient 4/3 creatures for four mana, kicking [Fight with Fire](https://web.archive.org/web/20180528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+with+Fire), or taking advantage of wizard synergies.
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_br.jpg)
+![](https://i.ormos.uk/e4/0f/e40f97bc20b0fbb790b50ad46d6d5e08a2829e7fbd76793b8b3c699da3b2b702.jpg)
 
 One of the clear winners from the shifting takes on *Dominaria* is [Cold-Water Snapper](https://web.archive.org/web/20180528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cold-Water+Snapper). In the removal-heavy world of Team Sealed, this weekend the sizable turtle was a favorite pick for players looking to establish a dominant board presence in the late game. It also wears *Dominaria*'s many quality auras and equipments well. For some, that means getting fancy with [On Serra's Wings](https://web.archive.org/web/20180528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=On+Serra%27s+Wings), but other times, it's a simple [Arcane Flight](https://web.archive.org/web/20180528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Flight) that gets the job done. 
 

@@ -60,7 +60,7 @@ This match pit against one another two World Championship first-timers who had b
 
 "Better no losses to give!" Carvalho laughed.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-005.jpg)  
+![](https://i.ormos.uk/15/3c/153c854f50132591fdfa58f5c001b518b3662fcd09b5323ae7cbb0fec416f38c.jpg)\
 *Márcio Carvalho and Jiachen Tao enjoy back-and-forth* Bant*er.*
 
 Carvalho was coming off of an incredibly hot run in Limited, having gone 15-0 in the Draft rounds of [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad), Pro Tour *Eldritch Moon*, and now the 2016 World Championship. The big question would be whether the Draft Master would be able to hold his ground in Standard. He did spend the majority of his prep time on Constructed, ultimately settling on Bant Company as his deck of choice. Peculiar inclusions in his deck were two copies of [Elder Deep-Fiend](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) and three copies of [Gideon, Ally of Zendikar](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) in his sideboard.
@@ -75,7 +75,7 @@ Carvalho had the better start in Game 1, as he played [Sylvan Advocate](https://
 
 Nevertheless, Tao fought back with removal spells and a big [Tireless Tracker](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) over the course of the next few turns, turning it into a close game. There were plenty of trades and creatures generating card advantage as both players jockeyed for position.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-034.jpg)  
+![](https://i.ormos.uk/cd/eb/cdebf9aa1c6ce3e85a325e4da2cce7eb3ab756b02843d32b8f32a212401cc6d4.jpg)\
 *Jiachen Tao, seen here jockeying.*
 
 The deciding factor, however, was Carvalho's [Spell Queller](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller)s. By finding the right spots to play the instant-speed Spirits, Carvalho managed to exile [Nissa, Vastwood Seer](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer), [Transgress the Mind](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind), and [Liliana, the Last Hope](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope), while Tao had already spent all of his removal spells on other creatures. With three of his spells locked under Carvalho's fliers, Tao could only look on as they soared to victory in the air.
@@ -104,7 +104,7 @@ Eventually, Tao cast the 13/13 for eight mana and had some fun during the [Minds
 
 Having devastated Carvalho's board position, Emrakul attacked for the win on Tao's next turn.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-850.jpg)  
+![](https://i.ormos.uk/9b/4f/9b4ffa615196ec72f95957c8d75bbd847101ad87ed46c0c1a20d1d614e41236e.jpg)\
 *Márcio Carvalho does* not *like being [Mindslaver](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)ed.*
 
 Carvalho, on the play in Game 3, passed on his first three turns without making a single play. Tao smelled that something was up and declined to cast any of his three-drop creatures, unwilling to allow Carvalho to counter any of his spells with [Spell Queller](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller). Carvalho cast [Spell Queller](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) anyway, and it fell to [Grasp of Darkness](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness).

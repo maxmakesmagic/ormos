@@ -74,7 +74,7 @@ The full set of *Amonkhet* has been revealed, and that means it's time for a lov
 
 Here are my picks for best common with cycling from each color.
 
-![Djeru's Resolve, Shimmerscale Drake, Unburden, Pursue Glory, and Stinging Shot](http://media.wizards.com/2017/images/daily/PL20170425_Cycling.png)
+![Djeru's Resolve, Shimmerscale Drake, Unburden, Pursue Glory, and Stinging Shot](https://i.ormos.uk/59/4a/594ab47e0ee2cdac7748bb77739242bc5468a07d62610120b1dfc375e496ffcf.png)
 
 [Djeru's Resolve](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djeru%27s+Resolve), [Shimmerscale Drake](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimmerscale+Drake), [Unburden](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburden), [Pursue Glory](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pursue+Glory), and [Stinging Shot](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinging+Shot)
 

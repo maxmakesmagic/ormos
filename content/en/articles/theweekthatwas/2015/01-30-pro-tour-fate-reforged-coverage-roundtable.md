@@ -62,7 +62,7 @@ render_recovery: []
 ---
 As this article goes live, we are just a week away from the first Pro Tour of the calendar year (although it is the second of the 2014–15 Pro Tour season). Before each Pro Tour, I like to gather around a virtual table with some of the amazing people who bring you the wall-to-wall coverage of the pinnacle of competitive *Magic* five times a year. I asked them about new cards, the format, and—of course—who will emerge on top from the toughest tournament in the competitive *Magic* world. But first I asked them to talk a little about what they do during the better part of a week covering a Pro Tour.
 
-![](http://media.wizards.com/2014/images/daily/articles_roundtable_bdm.jpg)![](http://media.wizards.com/2014/images/daily/articles_roundtable_hagon.jpg) ![](http://media.wizards.com/2014/images/daily/articles_roundtable_willoughby.jpg)![](http://media.wizards.com/2015/images/daily/articles_roundtable_duke.jpg)![](http://media.wizards.com/images/magic/daily/twtw/2014/roundtable_styborski.jpg)![](http://media.wizards.com/2014/images/daily/articles_roundtable_buehler.jpg)![](http://media.wizards.com/images/magic/daily/twtw/2014/roundtable_sutcliffe.jpg)
+![](https://i.ormos.uk/dc/f6/dcf60a5a0a3f4848fd63b89e151e8a2f647f41f7ceb1bbc9e53ebd97f80bd08b.jpg)![](https://i.ormos.uk/8b/69/8b69d197540896b4e3f19922754cbea9805de0d201eb7bd829c698587a1a9a6f.jpg) ![](https://i.ormos.uk/a8/4d/a84d5fe959981c69b3b327aabee631f9fe8caab9d6cf4d5e7e5e034cd24576c2.jpg)![](https://i.ormos.uk/bb/38/bb38ac0ed41e09cca2509628bb8c66e79840ab70c377b8eeac1f38cc7534e7ad.jpg)![](https://i.ormos.uk/91/9a/919af4a015a992c70993e6494450f68f5c4157ca875eb435522fdae1dc10306a.jpg)![](https://i.ormos.uk/32/6d/326d642069c6279cb1c61e1c1ab30b1274e8211782284c4235d940cc5c22e0a9.jpg)![](https://i.ormos.uk/8b/3b/8b3b22ac443a91cc2e4c8f56f19f61e5584aec18157a5e5ba7a758a3e280818a.jpg)
 
 *BDM, Hagon, Willoughby, Duke, Styborski, Buehler, Sutcliffe*
 
@@ -100,7 +100,7 @@ As this article goes live, we are just a week away from the first Pro Tour of th
 
 **Styborski:** Watching Matt Costa drafting at the Super Sunday Series last weekend really drove home how mana availability has shifted. The first pack won't have two, three, or more nonbasic lands to choose from, incentivizing more conservative draft strategies and discouraging five-color decks. The downward mana pressure may not be huge, but it's there and needs to be considered throughout the first pack.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AgentoftheFates.jpg)
+![](https://i.ormos.uk/ca/da/cada7503c8becf8e98b141b836e09ef5f57a0f9f34de815301f44f38f2df6dec.jpg)
 
 [Agent of the Fates](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+the+Fates) | Art by [Matt Stewart](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Matt%20Stewart%22%5D)
 
@@ -186,7 +186,7 @@ As this article goes live, we are just a week away from the first Pro Tour of th
 
 **Duke:** I'd flip first to Shaun McLaren. Not only is he the [reigning champ from last year](/en/articles/event-coverage/undated/pro-tour-born-of-the-gods-coverage-events), but he also has the reputation for being a lone wolf and being willing to innovate his own decks. I think he'll be particularly skilled at evaluating the cascade of implications of the bans and ending up a level ahead of the competition.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FoundryChampion.jpg)
+![](https://i.ormos.uk/21/f0/21f0d8b40240ebcf7f1e03d8cdef4db1dd21c67ca8270c77b83abc19c45283a6.jpg)
 
 [Foundry Champion](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Champion) | Art by [Todd Lockwood](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Todd%20Lockwood%22%5D)
 
@@ -212,7 +212,7 @@ As this article goes live, we are just a week away from the first Pro Tour of th
 
 **Sutcliffe:** Eric Froehlich. Eric is at the top of his game, and has been for a while now. He's deadly consistent and brings one of the strongest technical games to the table. He isn't a specialist in any one form of *Magic*; he's just a master at all of them. We will know that you don't need Birthing Pod to play that archetype.
 
-![](http://media.wizards.com/2015/images/daily/cardart_iroasgodofvictory.jpg)
+![](https://i.ormos.uk/7e/e2/7ee28f76dbc08e033e0ca460296682ff6233b954eeb646dfd0d6d0217a0ff639.jpg)
 
 [Iroas, God of Victory](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iroas%2C+God+of+Victory) | Art by [Slawomir Maniak](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Slawomir%20Maniak%22%5D)
 

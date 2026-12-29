@@ -65,7 +65,7 @@ Both Pardee and Weitz immediately credited the inception to Todd Stevens who pla
 
 Weitz said it was really the convergence of two reasons that he found himself playing the deck this weekend. “First, historically, I do well when I’m playing the same deck as Sam Pardee.” He said that at both Grand Prix Toronto and San Diego, taking Pardee’s advice was a route to success. But that wasn’t the only thing.
 
-![](http://media.wizards.com/2016/events/gpla16/Weitz-and-Pardee,-though-on-different-teams,-are-in-this-together.jpg)
+![](https://i.ormos.uk/11/33/1133e0e969a8a38ebdb7d1e1984ea7f928fe83188bf8b29ad650497ca3490859.jpg)
 
 Secondly, “a few \[East-West Bowl\] members who are notorious for not liking *any* deck— \*cough\* Pascal Maynard \*cough\*—was loving the deck.” So because Weitz was on a trip to Japan leaving precious little time to test, he took those two data points, and decided they were good enough for you. Oh yeah, then in his first game he did that Thought-Knot thing.
 
@@ -73,13 +73,13 @@ Not to harp so much on this, but Seer is still in a great place in Modern. Becau
 
 With the banning of [Eye of Ugin](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin), these Eldrazi decks needed to supplement the fast mana ramp somehow, and in this deck, it’s done by [Noble Hierarch](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) and [Birds of Paradise](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). “The dream is turn-one Birds; turn two [Eldrazi Temple](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple), [Thought-Knot Seer](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer),” Pardee told me.
 
-![](http://media.wizards.com/2016/events/gpla16/Sam-Pardee.jpg)
+![](https://i.ormos.uk/d3/9c/d39c4777bc097cfc539dd8b751ebad2de80ef49a849dbf01348e4fae46794b0a.jpg)
 
 The trick is that the deck doesn’t over-rely on that interaction. Weitz explained that the deck “attacks holes in the midrange decks,” while still having a reasonable aggressive plan against the less interactive decks like Infect, Affinity, and etc.
 
 Plus, Weitz added, “You have Blue and White in your deck,” so the sideboard has access to cards like [Stony Silence](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence), [Path to Exile](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), [Negate](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), and [Stubborn Denial](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial).
 
-![](http://media.wizards.com/2016/events/gpla16/Ben-Weitz.jpg)
+![](https://i.ormos.uk/2e/30/2e309961fe684ecbd13b2dad903a4092e4b3d0f3509b0c24b72a7ff9cadf86aa.jpg)
 
 With the addition of [Eldrazi Displacer](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer), the deck has a way to also go long. “I played against \[a [Gifts Ungiven](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) deck\] and took three Wraths during his draw steps,” Pardee ecstatically relayed. Just by blinking out [Thought-Knot Seer](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) with the Displacer, you have some good ways to leverage additional mana.
 

@@ -83,7 +83,7 @@ I'm just doing it a little differently than with houses; I'm doing it with *Magi
 
 Welcome to Product Architecture.
 
-![Muzzio, Visionary Architect](https://media.wizards.com/2017/images/daily/cardart_CNS_Muzzio-Visionary-Architect.jpg)
+![Muzzio, Visionary Architect](https://i.ormos.uk/6b/95/6b9570f848c8bb28d10d89a07d9cbde39dca1da34aecba1335bfdc281f5b1ef9.jpg)
 
 [Muzzio, Visionary Architect](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muzzio%2C+Visionary+Architect) | Art by [Volkan Baga](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -111,7 +111,7 @@ These kinds of problems could be anything from "This set is missing something sp
 
 Indeed!
 
-![](https://media.wizards.com/2017/images/daily/56B6BNGnEE.png)
+![](https://i.ormos.uk/af/32/af323739463c77774c1d57230b25fabe327399e4042f7a7094621906be470e8c.png)
 
 A lot of it is proactive as well. For example, if we know a set like *Ixalan* is going to be tribal, it's up to us talk to other teams and relay that so they know. That way, marketing is designing elements around it that are about tribal rather than it being just about Pirates.
 
@@ -177,7 +177,7 @@ Well, let me tell you three stories that tie right back into our mission stateme
 
 Let's take a look at those sweet, sweet HASCON promos again.
 
-![](https://media.wizards.com/2017/images/daily/81xpkvdy6R.png)
+![](https://i.ormos.uk/d5/6a/d56aed8bec940632c094fb6ebdd2a662b7f2d92f1f3a014aea69fee2e847b0b4.png)
 
 This is a perfect example of something that didn't exist, and then was born out of nowhere.
 
@@ -197,7 +197,7 @@ After a brainstorming session and asking around to people in *Magic* R&D, Brand,
 
 But that's far from where the story ends.
 
-![The Nerf War](https://media.wizards.com/2017/images/daily/cardart_HSC_The-Nerf-War.jpg)
+![The Nerf War](https://i.ormos.uk/46/cc/46ccfc4cd52e3f6180595585fbc4c4a852a06f49ff904fb39c2507778ff5b18e.jpg)
 
 Nerf War | Art by [Victor Adame Minguez](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -219,7 +219,7 @@ We came out with our first *Commander* decks in 2011, and they were a smash hit.
 
 The first ones were based around color. So, we made the next ones about color. And the next ones. And the next ones. And the next ones . . .
 
-![](https://media.wizards.com/2017/images/daily/5BqYtDCIsH.png)
+![](https://i.ormos.uk/06/d8/06d8bfb1ef2a2cab4e851718ad6cff61fa6a4b85cbf0b1b325611dd74b39f50e.png)
 
 The *Commander* decks were totally good. Everything showed that they were a success, players liked them, and they helped bring tons of people into Commander.
 
@@ -239,7 +239,7 @@ This was delivered to me as the lead of *Commander 2017*. I could do whatever I 
 
 The result? A runaway hit.
 
-![](https://media.wizards.com/2017/images/daily/cb1RWpFqD5.png)
+![](https://i.ormos.uk/05/3f/053f06a50174de23df632dbed1fbbe0a58d0605f4afb6c541341a8d3666a4b19.png)
 
 Commander 2017 is our most popular *Commander* release *ever*. And while I am very proud of the design as the lead designer, it wouldn't have ever gotten here without the initial direction of four tribal decks. I would have never deviated from five color-focused decks if I hadn't been asked to.
 
@@ -259,7 +259,7 @@ During *Ixalan* design, the set was coming together nicely. The tribes were bein
 
 But the set was still missing something.
 
-![Treasure Map](https://media.wizards.com/2017/images/daily/cardart_XLN_Treasure-Map.jpg)
+![Treasure Map](https://i.ormos.uk/0b/fd/0bfda2f4fd2b9352c6960b69cc0b28d6f7648da85ad50b5664b66770bb07f4a5.jpg)
 
 [Treasure Map](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Map) | Art by [Cliff Childs](https://web.archive.org/web/20170927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 

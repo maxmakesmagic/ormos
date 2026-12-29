@@ -76,7 +76,7 @@ The critical match in the round was the one between Matt Nass and Christian Calc
 
 Nass made some inroads on Calcano's life total and he even managed to take out the [Soul of Zendikar](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Zendikar). Of course, that wasn't enough to actually stop it from taking over the game, and the final Beast token was enough to force Nass to concede the match and drop the trio out of Day 2 contention. 
 
-![](http://media.wizards.com/2014/events/gppor14/IMG_5124.JPG)
+![](https://i.ormos.uk/95/5b/955ba8fbf560867384630343d00f694a9d7bb7d94f64311f01686367df275143.jpg)
 
 *Two strong teams. Only one would advance to Sunday's competition.* 
 
@@ -88,7 +88,7 @@ Frank Skarren dispatched his opponent fairly quickly, leaving Manfield and Fenne
 
 As Fennell battled against Hutch Brock, Manfield navigated an extremely tricky third game against Joel Gilmer. Despite a [Spectra Ward](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward) attached to a [Jalira, Master Polymorphist](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jalira%2C+Master+Polymorphist), he was in trouble of dying to a [Nightfire Giant](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightfire+Giant). But a timely [Jace, the Living Guildpact](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Living+Guildpact) allowed him to delay the seemingly-inevitable. A follow-up [Peel from Reality](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality) to save his [Welkin Tern](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welkin+Tern) from a [Festergloom](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festergloom) gave him a window to attack for damage, and when the replayed [Nightfire Giant](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightfire+Giant) was one damage short of dealing lethal damage the Jalira crashed through to send the team into Day 2. 
 
-![](http://media.wizards.com/2014/events/gppor14/IMG_5125.JPG)
+![](https://i.ormos.uk/48/ce/48ce16d72b0d52559445e8f29577f9a9439e4642adff2442f309992aa3a9538d.jpg)
 
 *Seth Manfield worked his way out of a tricky situation to send his team into Day 2.* 
 

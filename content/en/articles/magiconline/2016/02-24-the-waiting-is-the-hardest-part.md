@@ -83,11 +83,11 @@ The primary goal of Leagues is to let players enjoy *Magic Online* on their own 
 
 Once the League is active, you'll be able to find the Sealed Deck League on the *Magic Online* Home screen in the Featured League section. As more Leagues are added, you can view all available Leagues by going to the Play Lobby, selecting Limited Tournaments, and then clicking the Leagues button.
 
-![](http://media.wizards.com/2016/images/daily/MD20160224_01.jpg)
+![](https://i.ormos.uk/62/10/6210bbcd5052cd014da314814301886888e46cf8d75f6abe4a165f87ec6e1c41.jpg)
 
 After joining the League, you'll be taken to the deck-building screen, where you'll see your card pool and be able to build your deck, much like you would in a Sealed Deck tournament or in the Collection scene. Unlike a normal Sealed Deck tournament, however, there's no timer—you can take as much time as you want during this process. If you want to explore your options, you'll even be able to make several decks to choose from and switch between them before a match or even during sideboarding. You'll also be able to edit your deck or build new ones between each match and the next—just make sure to click "Save Deck" when you're done.
 
-![](http://media.wizards.com/2016/images/daily/MD20160224_02.jpg)
+![](https://i.ormos.uk/c0/fd/c0fd49f13770dedaa3d00a13ecc9cb713a9ac8d50468da161fdf0cca3a0a6cc6.jpg)
 
 It's also worth pointing out that you won't be able to trade cards you're using in your Sealed Deck League until your course through the League ends or the League itself ends. You will have access to the cards via your Collection, however, and can use them to build Constructed decks which will be playable in both Open Play games and tournaments. After your League course ends, you'll be able to trade the cards from you League deck.
 
@@ -95,7 +95,7 @@ The process of finding a match is the same as a Constructed League. Clicking "Pl
 
 Please note that you'll need to make sure you've selected the correct deck before clicking "Play." If you are not sure which deck you have selected, it will either be the one highlighted in the Deck Editor (as seen in the screenshot above) or can be seen on the Edit Deck button next to the Play League Match button on the League Details screen.
 
-![](http://media.wizards.com/2016/images/daily/MD20160224_03.jpg)
+![](https://i.ormos.uk/e1/4f/e14f551ba9ecff10634b93220c9adba60c273a54559ea5525c4e941660719908.jpg)
 
 Once you finish your course through the League, you'll receive any prizes you've earned and can join the League again. As with all of our Leagues, the Sealed Deck League will include a closed period where no new players can join but current players can finish their courses. Once the League completes, all unplayed matches are lost, so make sure you get your games in before the League ends.
 
@@ -119,7 +119,7 @@ When designing the Sealed Deck League prize structure, we used the current Seale
 
 Another major consideration for the prize structure was adding Play Points. We want players to have the flexibility to use the Play Points portion of their prizes to either rejoin the Sealed Deck League or join a Booster Draft.
 
-![](http://media.wizards.com/2016/images/daily/MD20160224_sealed.png)
+![](https://i.ormos.uk/74/e8/74e888a563b7810aae980d827f912be403accbf7c5ccf113b8cfdc2f3a02f902.png)
 
 Here are the full event details of the first Sealed Deck League you can play in:
 

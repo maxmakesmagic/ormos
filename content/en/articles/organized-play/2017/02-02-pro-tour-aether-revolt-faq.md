@@ -78,7 +78,7 @@ Here's the general overview of Pro Tour *Aether Revolt*:
 *   The Top 8 players at the end of Day Two will advance to Sunday's playoff, featuring a modified single-elimination playoff, which you can see for yourself.
 
   
-![](http://media.wizards.com/2016/images/daily/NEWS20160802_Bracket.png)
+![](https://i.ormos.uk/4b/0a/4b0a736ea5e20d435c39b39337c6a636f3bf4e4cc4d917027c96757f96351ef0.png)
 
 *   In this modified bracket, the fifth through eighth seeds all start in the first stage of the quarterfinals. Third and fourth seed at the end of Day Two advance to the second stage of the quarterfinals. The top two seeds at the end of Day Two automatically advance to the semifinals. Do well after two days, and you guarantee yourself a minimum of $15,000, and you'll only be two matches away from winning the whole thing!
 *   All matches played on Sunday are best-three-out-of-five, with the first two games featuring pre-sideboard action.

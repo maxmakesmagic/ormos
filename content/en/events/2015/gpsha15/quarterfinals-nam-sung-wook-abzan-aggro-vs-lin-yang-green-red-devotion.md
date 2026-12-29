@@ -64,7 +64,7 @@ Lin followed things up with a [Courser of Kruphix](https://web.archive.org/web/2
 
 Lin calmly cast a [See the Unwritten](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+the+Unwritten) on the following turn and found a [Hornet Queen](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen). While Nam didn't have an answer, Lin kept the heavy hitters coming with a [Dragonlord Atarka](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka).
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QuarterfinalsLinYang.jpg)  
+![](https://i.ormos.uk/3a/61/3a61c1922f8d98026c8c18bc8ce09878ada414e63ee08ea2ae2ecc977d431b33.jpg)\
 *Lin Yang*
 
 From there it was only a matter of time before Lin took the first game of the quarterfinals.
@@ -87,7 +87,7 @@ Finally, Lin found an answer to the Archfiend--Polukranos--but it was too Late, 
 
 Play for the third game also began slowly; Nam found a third turn [Anafenza, the Foremost](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost). Similar to the first game, when Lin double blocked with his [Rattleclaw Mystic](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) and Courser of Cruphix, Nam two-for-oned him with his [Dromoka's Command](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command)
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QuarterfinalsNamSungWook.jpg)  
+![](https://i.ormos.uk/22/69/226962768d732b2b860596a573912db8f4e17b28135f552d547a05fba320a125.jpg)\
 *Nam Sung Wook*
 
 Nam kept the pressure up with a [Wingmate Roc](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) on his fifth turn and dropped Lin to 4 life. When [Thoughtseize](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) took away Lin's [Hornet Queen](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) and the top of his deck netted him a land, Lin extended his hand.

@@ -106,7 +106,7 @@ You're at 30. Your opponent casts [Shock](https://web.archive.org/web/2016111900
 
 While simplistic, this example illustrates one of the basic questions to consider when you have a counterspell in your hand: "What immediate impact would this have on the game?"
 
-![Hydroblast](http://media.wizards.com/2016/images/daily/cardart_EMA_Hydroblast.jpg)
+![Hydroblast](https://i.ormos.uk/92/34/9234d4d7f31224e7752859412aba3dc477676fc99a7ef4ad7e2f7bc9d2378544.jpg)
 
 [Hydroblast](https://web.archive.org/web/20161119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413597) | Art by [Lake Hurwitz](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 

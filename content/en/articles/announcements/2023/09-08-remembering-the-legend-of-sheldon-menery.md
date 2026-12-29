@@ -84,7 +84,7 @@ Rest well, Brother.
 
 My first experience with Sheldon Menery was when I was thirteen years old. He was on stage at US Nationals, alongside Richard Garfield, hosting a game of Massive *Magic* where you play with oversized cards. And even then, in that moment, I felt his immense presence. His stern judge face—that would turn into a wide smile at a moment's notice. How much he cared for and felt about this game. It was all there, in one person. Even my mom, who had no frame of reference, snapped this shot and put it right into a scrapbook. You could just ... tell.
 
-![](http://media.wizards.com/2023/images/daily/1280x879_Gavin-Sheldon-Garfield-US-Nationals-2003.jpg) 
+![](https://i.ormos.uk/00/d7/00d7b2f995d2bb80d47975477111a5add15b4bc3cb02b25b698bfdfab3390cd5.jpg)
 
 Sheldon Menery was a whole world of a man.
 

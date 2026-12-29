@@ -61,13 +61,13 @@ In the Finals of GP Santiago, relative newcomer John Chavarria faced off against
 
 Very far behind on card advantage, Melamed cast an [Incendiary Flow](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Flow) on the second Queller to recover both his cards. Chavarria responded with Avacyn [Archangel](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel), locking the game away.
 
-![](http://media.wizards.com/2016/events/gpsan16/FInals_Chavarria.jpg)
+![](https://i.ormos.uk/59/94/59940827ce49def33f66197708f8166ff575eb9a966c1cfcd28f1e656058a3ca.jpg)
 
 In Game 2 Melamed came out swinging with a Turn 2 [Stormchaser Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage), while Chavarria struggled to find a fourth land. Even though the [Stormchaser Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage) was met with a [Blessed Alliance](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Alliance), Melamed chose to play around Chavarria's suite of counterspells, simply playing draw-go in order to gain a large mana advantage. When Chavarria tapped out to cast a [Smuggler's Copter](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter), Melamed took the opportunity to resolve a Jace, Unraveller of Secrets with a single red mana up.
 
 Chavarria continued to miss land drops, so Melamed pressed his advantage. A second [Stormchaser Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage) began a new assault. Out of options, Chavarria attempted to block with a flashed-in [Spell Queller](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller), but it met with removal. Back in his own turn, Chavarria cast a [Reflector Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) to bounce the [Stormchaser Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage).
 
-![](http://media.wizards.com/2016/events/gpsan16/FInals_Melamed.jpg)
+![](https://i.ormos.uk/bd/f8/bdf82acf48549ae20139e36dfd462f07b578b5252707078dcee0cb3771c3270f.jpg)
 
 In Game 3 Melamed considered long and hard before he finally mulliganed to 6. Regardless, he was off to the races with a Turn 2 [Stormchaser Mage](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage). When Chavarria passed the turn with two untapped mana, Melamed declined to attack, to play around the [Blessed Alliance](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Alliance) he had seen Game 2, though he had no follow-up play.
 
@@ -81,12 +81,12 @@ Inspecting his hand, Melamed decided he needed to break the deadlock quickly. He
 
 Chavarria untapped, attacked with the Copter and [Selfless Spirit](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit), then passed the turn back. Melamed sat still, considering his options. Finally he decided to attack with his Wandering Fumerole. Chavarria flashed in [Archangel Avacyn](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) - Melamed attempted to [Galvanic Blast](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) the [Selfless Spirit](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit) - Chavarria Negated the Galvanic blast - and Melamed conceded.
 
-![](http://media.wizards.com/2016/events/gpsan16/f_handshake.jpg)
+![](https://i.ormos.uk/a6/66/a666cc45b373462cf620f41b3338576e204265e31d8fc6a7f74a2a0940486b26.jpg)
 
 Chavarria 2 - Melamed 1
 
 “This is awesome.” Chavarria said afterwards, “It's like when you have a dream and achieve it. It's was weird today - when I woke up I thought to myself, I need to put on good clothes for the pictures - and it turns out I was right!”
 
-![](http://media.wizards.com/2016/events/gpsan16/f_trophy.jpg)
+![](https://i.ormos.uk/0d/04/0d04cfb6ce32b415134cb61f2cc35a5c065e992f1458ed743be0a4e1a9f05206.jpg)
 
 Congratulations to John Chavarria, the Champion of GP Santiago 2016!

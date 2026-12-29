@@ -101,7 +101,7 @@ Check in weekly for the latest updates!
 
 Celebrate Black History and excellence during February and every month with us here on *Magic Online*! Read on to find out how you can score the entire *Secret Lair: Black Is Magic* drop by simply playing *Magic*!
 
-![Black Is Magic on MTGO](https://media.wizards.com/2022/images/daily/2nsd2Dweu_BIM.png)
+![Black Is Magic on MTGO](https://i.ormos.uk/24/9e/249edd2ed27a0aaae9e1de48753f4c51e9625dc67013e53e3de932ddedc8eb8b.png)
 
 For each week in February, we'll be keeping tabs on accounts that simply play *and finish* an entire game of *Magic* each week. Whether that's a round in the Pauper League, a match playing *Innistrad: Double Feature* or *Kamigawa: Neon Dynasty* draft, or just a Commander game with friends, you'll eventually be able to earn all these cards on March 1.
 

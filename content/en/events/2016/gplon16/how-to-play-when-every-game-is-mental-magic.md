@@ -56,7 +56,7 @@ So what's going on with this draft table then? What's with that empty space on t
 
 And what is a draft table doing here instead of out in the main hall?
 
-![](http://media.wizards.com/2016/events/gplon16/%5BWheatley%5D-Somebody-Missing.jpg)  
+![](https://i.ormos.uk/2d/56/2d56a59d9fac12eb275069e18981c43a282b58f720968df906cda863d6a0f22e.jpg)\
 *Somebody missing?* 
 
 The answer to these questions is Richard Wheatley.
@@ -113,32 +113,32 @@ So how did they make it work?
 
 The draft table was taken out of the main hall and setup in the area where we hide away the text coverage team (bright light is bad for us). The draft would then be run on its own clock independently of the main event. Wheatley did not sit at the table, instead standing in the corner a little way away. Saso would ferry Wheatley's cards over to Scanlan, Scanlan would whisper them to Wheatley, Wheatley would make his pick and then the remaining cards would be ferried back to the table for the next player to draft. Repeat until the draft was done.
 
-![](http://media.wizards.com/2016/events/gplon16/%5BWheatley%5D-The-Ferry.jpg)  
+![](https://i.ormos.uk/15/0c/150c7b80f984e4fb3f50de9fec1777f01ebdb4e7eafb9007bb1230a067529ab0.jpg)\
 *The ferry* 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gplon16/%5BWheatley%5D-Making-the-Pick.jpg)  
+![](https://i.ormos.uk/ee/2f/ee2f17694ad503898446bec2c9b1522ff4838f34e7110ae1507c85286e8c9402.jpg)\
 *Making the pick* 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gplon16/%5BWheatley%5D-The-Draft-in-Progress.jpg)  
+![](https://i.ormos.uk/01/76/0176a29120758acf3ec9598d1a5c7183b7728cd30bbbaf8ab64476c62a1418c8.jpg)\
 *The draft in progress* 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gplon16/%5BWheatley%5D-Creating-the-Mappings.jpg)  
+![](https://i.ormos.uk/91/d5/91d5c23bc89f0b60db1e196002e03833079df33297a7bbb9b595c9860e3caf85.jpg)\
 *Creating the mappings* 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gplon16/%5BWheatley%5D-CFB%27s-Jon-Saso-and-Mashi-Scanlan-with-Richard-Wheatley.jpg)  
+![](https://i.ormos.uk/96/55/96559bf38081510b4ee22cca80379b51a9a61fba687a9ff9639af114b6915ab0.jpg)\
 *CFB's Jon Saso and Mashi Scanlan with Richard Wheatley* 
 
 It worked beautifully. Ironically, their draft finished before the main room.
 
 Proving once again that *Magic* truly is a game for everyone.
 
-![](http://media.wizards.com/2016/events/gplon16/%5BWheatley%5D-Richard-Wheatley-vs-Jaron-Jassi.jpg)  
+![](https://i.ormos.uk/5e/61/5e61c2176ae31dec08cd5fb60258e075289fc63ca2d81336ba149d72e49a329e.jpg)\
 *Richard Wheatley vs. Jaron Jassi*

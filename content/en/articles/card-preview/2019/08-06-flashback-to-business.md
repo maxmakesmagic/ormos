@@ -74,7 +74,7 @@ Backdraft is certainly not the buffest or fastest Hellkite. [Thundermaw Hellkite
 
 Giving all your instants and sorceries in the graveyard flashback is enough to make [Snapcaster Mage](https://web.archive.org/web/20190806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) give the stink-eye to the Dragon . . . or it would if it weren't for that one little detail:
 
-![Whenever Backdraft Hellkite attacks](https://media.wizards.com/2019/images/daily/bsciMMUSaz.jpg)
+![Whenever Backdraft Hellkite attacks](https://i.ormos.uk/ca/89/ca890d2ddbeb5117abe0ce7a2012c69f5fc10b79fea42060c05806fd9548b518.jpg)
 
 Having to wait for an entire attack step is not quite "enters the battlefield" in terms of immediate gratification. In a multiplayer game, the chances of the Dragon living dwindle with each opponent's turn we experience.
 
@@ -101,15 +101,15 @@ I'm not sure, but random fact: as of this writing, there are 21 Hellkites in the
 
 I must admit, my favorite cards to preview are ones that unfold like little stories. We start with the beginning:
 
-![Exile the top three cards of your library.](https://media.wizards.com/2019/images/daily/qcmF8L8rsv.jpg)
+![Exile the top three cards of your library.](https://i.ormos.uk/36/3c/363cc1da9fe39df9b297758cbd18bf73cdecbbcb282d4f238f64b28ff24681d2.jpg)
 
 Okay, seen this story before, looking good.
 
-![Until the end of your next turn, you may play those cards.](https://media.wizards.com/2019/images/daily/II6tfuWrJa.jpg)
+![Until the end of your next turn, you may play those cards.](https://i.ormos.uk/d5/d5/d5d5e7ca4b07e755c357250ca35f23b60335ecaea81f6f4f02f4cab889e27df8.jpg)
 
 This is shaping up to be pretty good. I like this. Going to start brainstorming some ways to . . .
 
-![If this spell was cast from a graveyard, you may play cards this way without paying their mana costs. Flashback 7R](https://media.wizards.com/2019/images/daily/hbskGujnjN.jpg)
+![If this spell was cast from a graveyard, you may play cards this way without paying their mana costs. Flashback 7R](https://i.ormos.uk/f9/b8/f9b8f75a58b325e457ac44a1129fc119d9d690321e6b2b0b7d8daa86e54686fb.jpg)
 
 Wow. That's a plot twist, and a very good one.
 

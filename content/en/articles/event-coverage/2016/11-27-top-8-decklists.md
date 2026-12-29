@@ -53,7 +53,7 @@ render_recovery:
 ---
 After 15 rounds of intense competition, the field of 2503 is down to the final 8! And guess what? One of these players will be the Grand Prix Chiba 2016 Champion! Let's check out what deck types made the Top 8!
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_GroupPhoto.jpg)
+![](https://i.ormos.uk/b5/00/b500990898128bc8f59250e35990eae3bcc3cdcbe9a9b9b8a9b329a8b447d0aa.jpg)
 
 <section class="archive-deck" data-deck id="yuuya_watanabes_miracles">
 <h2>Yuuya Watanabe's Miracles</h2>

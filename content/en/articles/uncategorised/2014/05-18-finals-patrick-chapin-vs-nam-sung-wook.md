@@ -68,7 +68,7 @@ He's come close before. A second place at Worlds in 2007 when he broke the forma
 
 Standing in his way is a start that's shooting to the top about as quickly as possible. Nam Sung Wook has Top 8'd two Grand Prix this year, including a win in Melbourne. He's also the current leader in the **Magic Online** Player of the Year race. Add in his appearance in the finals this weekend, his membership on Team MTG Mind Card, and his status as the only South Korean player ever to make a Pro Tour Top 8, and it's clear we have a player whose stock is on the rise. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/f_chapin_nam.jpg)
+![](https://i.ormos.uk/97/f3/97f32d278c73d5255fe22a08183d1cfdd3e50a58a0927f922c0802507b8e21a1.jpg)
 
 *Hall of Famer Patrick Chapin and Nam Sung Wook may have been sporting the same colors for their Constructed decks, but the two went down different paths in how they built their deck. Would Chapin's midrange strategy earn him his World Championship slot, or would Nam look to the stars and lock up a win in South Korea's first Pro Tour top 8 with constellation effects?* 
 
@@ -110,7 +110,7 @@ But Nam was ready for that plan. He had both [Fleecemane Lion](https://web.archi
 
 Chapin's [Thoughtseize](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) revealed an interesting hand from Nam. Two [Thoughtseize](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and a [Silence the Believers](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers) rounded out Nam's hand of lands, and Chapin stole the [Silence](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence) to keep the match as grindy as possible. Nam, for his part, fired back one of his discard spells and stole a [Silence](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence) as well. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/f_nam1.jpg)
+![](https://i.ormos.uk/c4/8b/c48ba0a02577f9e6ea6d2fe5464af523d2e8eac87f780fe9825a96ddcdd70b01.jpg)
 
 *Nam's deck can bring things to a war of attrition, in which he is favored with his powerful constellation effects.* 
 
@@ -128,7 +128,7 @@ It also revealed a [Mana Confluence](https://web.archive.org/web/20140518000000/
 
 While Chapin struggled to find something to do – anything at all – Nam brought in a [Herald of Torment](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Torment) to start attacking. It got in one good hit before [Silence the Believers](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers) was able to retrieve [Hero's Downfall](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) and remove the [Herald of Torment](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Torment). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/f_chapin2.jpg)
+![](https://i.ormos.uk/12/ff/12ff2fb0327172296c86f955d23e2752f98ade96b782710d9134b3ce037b0bfd.jpg)
 
 *Chapin's determined to earn his World Championship invitation.* 
 
@@ -160,7 +160,7 @@ But on the outside Chapin looked calm and focused.
 
 Nam, on the other hand, looked frustrated with his opening hand. The reason was simple – he had no green mana to go with his [Sylvan Caryatid](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) with the title on the line. Two scrys failed to find a third land, and you could see the agony on Nam's face. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/f_nam2.jpg)
+![](https://i.ormos.uk/ce/65/ce658a37f4023dc723c0b9c48da7192d1ef13ae02b8d2d3915acd3c44ef82e88.jpg)
 
 *Struggling to keep up after a mana stumble, Nam feels his chances of Pro Tour fame slipping away.* 
 
@@ -178,7 +178,7 @@ Again, no land for Nam. 12 life. 8 life. 4 life.
 
 Dead.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/f_chapinhandshake.jpg)
+![](https://i.ormos.uk/e8/f0/e8f0c2bc389e637da3b941002cbd4228810cb5dab999a30135e517e2851d45c9.jpg)
 
  *And with that, Patrick Chapin was the Champion of Pro Tour *Journey into Nyx*!* 
 
@@ -190,6 +190,6 @@ And what did it mean to the Hall of Famer after all these years, all of those ho
 
 Gamers gotta game.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/chapin_winner.jpg)
+![](https://i.ormos.uk/46/e0/46e01fabf494188389a67a76e1a1c002bc70805c08e4dd63adb17148bb68d148.jpg)
 
  *Congratulations to Hall of Famer Patrick Chapin, Pro Tour *Journey into Nyx* Champion!*

@@ -421,7 +421,7 @@ Sapphire Charm is deceptively handy here: you can target yourself to untap a Dor
 
 While I admit running the cheats by lists two card in one slot, I also don't need to spend too much time diving into where these two are the bee's knees as two of my compatriots in **Magic** writing already did this, [Mike Flores](/en/articles/top-decks/2011/06-30-ten-mind-blowing-head-turning-bullets-on-chandra-the-firebrand) and [Tom LaPille](/en/articles/latestdevelopments/2011/07-01-a-walker-on-the-wild-side).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf151_cross.jpg) 
+![](https://i.ormos.uk/b7/05/b70541a6d020d48e091e71ca1873b969ba581f374c6a0a60a9dd75ea32afa5d0.jpg)
 
   
 
@@ -496,7 +496,7 @@ Garruk no longer has Overrun in his new form, so I added it in directly. Even be
 
 Raising the undead is usually hard work. While Rise from the Grave, Zombify, and a host of other, similar spells all require a creature card already in the graveyard (and only give you that creature back), Zombie Infestation is the easiest Zombie-getter ever: just discard two cards and you're in the necromancy business!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf151_zombie.jpg) 
+![](https://i.ormos.uk/2c/ce/2cceb29f7f8e1679fb44577b3ef22ec00982652cdf9cbd03a16e22f1fc42a147.jpg)
 
   
 
@@ -577,7 +577,7 @@ Perhaps most enticing of all in black is the bevy of tutors—Demonic Tutor, Dia
 
 Surprised? I'm not surprised that you would be! Skywinder Drake isn't a chart-topper in terms of power, majesty, or uniqueness. In fact, it's precisely because it *doesn't* have any of those three features that I love this "new" card.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf151_skywinder.jpg) 
+![](https://i.ormos.uk/6a/b9/6ab9afa8d405c63ba167a2e73e9db858cc68ff1eaa86fe60959472094300aaf4.jpg)
 
   
 

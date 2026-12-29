@@ -661,7 +661,7 @@ Part of the issue is that there aren't a whole lot of creatures in the deck *to*
 
 Valakut is a fine "over the top" deck. If it simply gets Primeval Titan, the entire deck is immediately online. Valakut, the Molten Pinnacle (or two, or maybe more) is all over the battlefield. An attack from the Titan is worth one-third of your life points to begin with, and can be immediately lethal with the right configuration of nonbasics and Mountains. 
 
-![](http://media.wizards.com/images/magic/daily/td/td119_molten.jpg) 
+![](https://i.ormos.uk/fd/aa/fdaafd3836975a085f81f741ea7e2c49b7b3b230d6a7fadb98f1f252bdbfbb6f.jpg)
 
   
 

@@ -56,22 +56,22 @@ render_recovery: []
 
 With a vast variety of archetypes players can face in this open metagame, sideboards take on added importance, offering the opportunity to twiddle and tweak decks to adjust to whatever opponents bring to the table. With that in mind, we asked several of the top players at Grand Prix Memphis what card had proven most crucial to the construction of their sideboards.
 
-![](http://media.wizards.com/2015/events/gpmem15/questions-sblack.jpg)  
+![](https://i.ormos.uk/02/65/026586a3340088dfafd2f7e8243bd5109f9f449171bbae2dc5ef29b09ff38f49.jpg)\
  For No. 10 Sam Black, that card was [Mastery of the Unseen](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen). In Black's deck, which is White-Red with, fittingly, a splash of black, the *Fate Reforged* enchantment provides a way to win attrition battles in grindy match-ups and against control decks.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmem15/questions-cuneo.jpg)  
+![](https://i.ormos.uk/55/f9/55f9ba09e1935e0531be39480430d93c862ccdd3543b9c02f45e582ea585a34d.jpg)\
  No. 20 Andrew Cuneo, fresh off a Top 25 finish at Pro Tour *Fate Reforged*, said his most crucial sideboard card was [Grindclock](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindclock). While his control deck has plenty of tools to fight off creature based attacks, the 2-mana artifact gives his a deck a slow, but inevitable, victory condition in the mirror match.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmem15/questions-owen.jpg)  
+![](https://i.ormos.uk/0a/7f/0a7f0c8ac40eab2fff41c27fb14a38663fc141919f9fa22f84dabf11b927a8c5.jpg)\
  No. 1 Owen Turtenwald, piloting Jeskai, named [Glare of Heresy](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy) as his most important sideboard card, citing the card's versatility in a wide range of match-ups. “It's really good against everything from Jeskai, to Abzan, to White-Blue Heroic,” he said.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmem15/questions-calcano.jpg)  
+![](https://i.ormos.uk/38/43/3843015b533d1009a9c6380358c652fa56f337b2dd0aded237f7f4857d5acb91.jpg)\
  Christian Calcano, who already has one Grand Prix Top 8 under his belt this year, said [Monastery Mentor](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) is the best card in the sideboard of his Jeskai Tokens deck. Since he isn't playing any actual creatures in his main deck—only token generators such as [Hordeling Outburst](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) and [Raise the Alarm](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm)—the Monk provides a crucial additional win condition in a number of match-ups, he said.
 
 * * *

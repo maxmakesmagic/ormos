@@ -64,7 +64,7 @@ render_recovery: []
 
 "I'm gonna go to my room and take a nap."
 
-![](http://media.wizards.com/2016/images/daily/ML20161007_Braun-Did-It.jpg)
+![](https://i.ormos.uk/b1/08/b10879570343a327e3547bf07186d82730ceabaefa5cc408811d929dba34749a.jpg)
 
 Brian Braun-Duin has been playing *Magic* ever since he was in college. And when I say "playing *Magic*," I don't mean occasionally going to Friday Night *Magic* or hitting up the odd Grand Prix. When BBD plays *Magic,* he *really* plays *Magic.*
 
@@ -86,7 +86,7 @@ Brian admits that, like many new players, he often blamed bad luck for his losse
 
 Soon enough, that advice would come.
 
-![Brian Braun-Duin](http://media.wizards.com/2016/images/daily/ML20161007_2010.jpg)
+![Brian Braun-Duin](https://i.ormos.uk/c6/1c/c61cc4833d5b355f5c320e3d27de25f999a4cbc6ce78cc43803fa2f22a2beff6.jpg)
 
 *Brian plays a Pro Tour Qualifier back in 2010.*
 
@@ -100,7 +100,7 @@ Brian lived near Roanoke, Virginia, home of StarCityGames.com (SCG), which offer
 
 And he did get better. In a big way.
 
-![Pro Tour Dublin 2013 and Grand Prix Sao Paulo 2016](http://media.wizards.com/2016/images/daily/ML20161007_Pro-Tours.png)
+![Pro Tour Dublin 2013 and Grand Prix Sao Paulo 2016](https://i.ormos.uk/04/1f/041fca8d1d03879b798b4bd435e119f9b490022a792b72b71c043ec11713ff72.png)
 
 *Brian plays Pro Tour* Theros *in Dublin in 2013 and Grand Prix São Paulo in 2016.*
 
@@ -120,7 +120,7 @@ By the time GP Sydney rolled around, Brian had played in an astounding 25 GPs an
 
 It was an enormous payoff for the enormous amount of work he'd put in.
 
-![2016 World Champion](http://media.wizards.com/2016/images/daily/ML20161007_Modern.jpg)
+![2016 World Champion](https://i.ormos.uk/67/da/67da39bbab06191cdaac6df07d9ffa7cc37fb3c2c5b00b59d75597ba7767dd7f.jpg)
 
 *To be crowned the 2016 World Champion, Brian needed to face down some of* Magic*'s greatest players.*
 
@@ -136,7 +136,7 @@ Then, the world stopped.
 
 The crowd erupted into massive cheers.
 
-![Brian and his friends celebrate.](http://media.wizards.com/2016/images/daily/ML20161007_Braun-Did-It_2.jpg)
+![Brian and his friends celebrate.](https://i.ormos.uk/c2/03/c20351868dcc878170e1b9e75128a8b1bf7ddce501164a23c80a69f2e66e7106.jpg)
 
 *Brian and his friends celebrated his triumphant win at the 2016* Magic *World Championship.*
 

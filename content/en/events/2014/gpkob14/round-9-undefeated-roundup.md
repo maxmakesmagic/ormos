@@ -56,7 +56,7 @@ Heading into the final round on day one of Grand Prix Kobe, I decided to take a 
 
 Yuusei Gotou vs. Park Jong-Sun
 
-![](http://media.wizards.com/2014/events/gpkob14/r9_park_gotou.jpg)
+![](https://i.ormos.uk/d4/59/d45981718c4b3d11a8470224dc9b8353a2e71dca9236dcf435779d850b96efcf.jpg)
 
 *L-R Park, Gotou* 
 
@@ -104,7 +104,7 @@ Knowing that Sugiyama might have countermagic of his own, Lai simply passed the 
 
 Yosuke Fujimoto vs. Hirosawa Yuta
 
-![](http://media.wizards.com/2014/events/gpkob14/r9_fujimotoVSyuta.jpg)
+![](https://i.ormos.uk/0a/2f/0a2f46a8ce21100a0310637b5c4f7db6a5257c137ef5330aaf352141d4d0434c.jpg)
 
 *L-R Fujimoto, Yuta* 
 
@@ -124,7 +124,7 @@ With Yuta tapped out, Fujimoto had an opportunity to resolve a [Cranial Plating]
 
 Tooru Takeshita vs. Kenta Masukado
 
-![](http://media.wizards.com/2014/events/gpkob14/r9_masukado_Takeshita.jpg)
+![](https://i.ormos.uk/30/ac/30aca7a343aa32f813089d4896e6b529068af22ea4b977502effef4726fb7852.jpg)
 
 *L-R Masukado, Takeshita* 
 

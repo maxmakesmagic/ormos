@@ -112,7 +112,7 @@ Five minutes to make his case. Five minutes to get his information. Five minutes
 
 "Toluz. You heard the news?"
 
-![](https://media.wizards.com/2022/images/daily/jIfYeEriPd.jpg)
+![](https://i.ormos.uk/ac/e2/ace21477d148f6cbf535824bce2fc499bec8de8993f46e8cdf46c0ba5e7b676c.jpg)
 
 Art by: [Donato Giancola](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Donato%20Giancola%22%5D)
 
@@ -198,7 +198,7 @@ Step one was to send the invitation. That he could do the night he got the order
 
 The next step was to find a collaborator. Great art like this required two artists, after all. First thing in the morning, he swung by Evelyn's place, kissed the ring, talked up her latest acquisitions—but she caught him out in five minutes.
 
-![](https://media.wizards.com/2022/images/daily/r6h99KW3uX.jpg)
+![](https://i.ormos.uk/89/56/895601769c053b14b12f8d241b1b2558bb5c2515560d1e19f9942cb213ce2aca.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Marta%20Nael%22%5D)
 
@@ -282,7 +282,7 @@ He allowed himself a moment to admire his work—the way the multicolored light 
 
 And not a moment too soon. Anhelo's watch read three. He had half an hour to make it across town.
 
-![](https://media.wizards.com/2022/images/daily/VeqmgAIV7s.jpg)
+![](https://i.ormos.uk/36/a5/36a5d79279cc966d2b62bfc49317721a4baa5458d07b158ef6155c731f5b3aa3.jpg)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aurore%20Folny%22%5D)
 
@@ -304,7 +304,7 @@ He stormed past his stooges at the gates and down the steps. Outside, a fleet of
 
 But the second Anhelo had that thought the locks clamped down on the doors. The hair on the back of his neck stood on end. Maybe it was the stress of the situation, but wasn't there something off here? The scent of cherries stuck to his tongue; he knew well enough the toughest industrial cleaners used cherry to hide the smell of solvent. And while the interior of the car was plush and new, it was *too* new. A cab wasn't outfitted like this.
 
-![](https://media.wizards.com/2022/images/daily/8MLYSRaCmo.jpg)
+![](https://i.ormos.uk/b6/1b/b61bc9d575c4009372273fcef8e5a4b9a6bb97503158eb77408b18bbcbebdfe3.jpg)
 
 Art by: [Dan Scott](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dan%20Scott%22%5D)
 
@@ -428,7 +428,7 @@ In that moment, it didn't matter how much he suffered to get here on time.
 
 Anhelo opened the door. There she was, his little girl, wearing her mother's wedding dress. They looked so much alike that it stopped him in his tracks, robbed him of his breath. Has he ever seen her happier than this? Surrounded by friends, radiant with joy, the air itself around her seeming to sparkle? The flowers held in her lap couldn't hope to match her. She bounded to her feet at the sight of him, leaving the flowers to her maid of honor. "Daddy! Daddy, you're here!"
 
-![](https://media.wizards.com/2022/images/daily/P5TZ7CDeOk.jpg)
+![](https://i.ormos.uk/e7/6d/e76d44d760e472cde4163eedf38197881029fff55d7a9e2278c7eb4f0ad58aa3.jpg)
 
 Art by: [Justine Cruz](https://web.archive.org/web/20220404000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Justine%20Cruz%22%5D)
 

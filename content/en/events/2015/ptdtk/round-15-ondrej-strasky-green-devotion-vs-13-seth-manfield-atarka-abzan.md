@@ -65,7 +65,7 @@ After the players had discussed the merits of an intentional draw and decided ag
 
 Manfield was running an innovative Abzan Control deck with a bit of red for two copies of [Dragonlord Atarka](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), while Strasky had brought a new take on Green Devotion with the full four of [Dragonlord Atarka](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) and [See the Unwritten](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+the+Unwritten). (All hail Atarka!)
 
-![](http://media.wizards.com/2015/events/ptdtk/r15_manfield_strasky.jpg)  
+![](https://i.ormos.uk/fe/c4/fec4e75f186a6fa6486b606ec8ef5094d9c3d6e8b8c6acf8ba0036f6a30f6506.jpg)\
 *One thing about this matchup was certain: Atarka was likely to make an appearance.*
 
 # The Games
@@ -76,7 +76,7 @@ In the first game, Strasky's opening was blisteringly fast, with a [Whisperwood 
 
 Strasky and his deck were undeterred, however. He first cast more mana creatures, including a face-down [Rattleclaw Mystic](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic), and with the help of that, he had [Surrak, the Hunt Caller](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak%2C+the+Hunt+Caller) *and* [Polukranos, World Eater](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) for turn five. Meanwhile, Manfield had only cast a pair of [Satyr Wayfinder](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder)s. One jumped in front of [Surrak, the Hunt Caller](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak%2C+the+Hunt+Caller), while the other prepared to do so the next turn. It never got to that, though, as turn six saw Strasky summon the almighty [Dragonlord Atarka](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). (All hail Atarka!)
 
-![](http://media.wizards.com/2015/events/ptdtk/r15_manfield.jpg)  
+![](https://i.ormos.uk/d1/bd/d1bd30fe096aeabf55409c2410938318e219195536bd06f47a8359f78c99b71f.jpg)\
 *Manfield looks for a way to fend off his Devotion opponent's massive green army.*
 
 "Go down to 4?" Strasky asked after declaring some massive attacks. Manfield just nodded, looking glum. He drew for the turn, and then packed up his cards.
@@ -85,7 +85,7 @@ In the second game, the first move was again Strasky's, but that move was a mull
 
 During a brief lull in Strasky's onslaught, Manfield summoned [Siege Rhino](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), but that was soon outdone and done in by [Dragonlord Atarka](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). (All hail Atarka!)
 
-![](http://media.wizards.com/2015/events/ptdtk/r15_strasky.jpg)  
+![](https://i.ormos.uk/94/89/94891866d529b89da00252346b10f48f29a43fea912384d2ec8f3ff9d2c515e0.jpg)\
 *Strasky is more than a little devoted to Atarka.*
 
 The theme of every threat being answered only to be replaced by a bigger continued: Manfield killed Atarka by pointing [Abzan Charm](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) at it, then Strasky cast [Nissa, Worldwaker](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker), and Manfield killed that as well with [Hero's Downfall](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). Unfortunately, now Manfield was out of answers, with nothing to handle the Forest Nissa had turned into a 4/4 creature with trample. Along with the odd [Elvish Mystic](https://web.archive.org/web/20150411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), the Forest was able to deliver the final points of damage as well as deliver Ondrej Strasky to the Sunday stage.

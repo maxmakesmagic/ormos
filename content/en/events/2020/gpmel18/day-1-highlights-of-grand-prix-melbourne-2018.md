@@ -67,7 +67,7 @@ To help better understand the political intricacies of choosing which Guild to r
 
 Chung began by laying out piles of his multicolour cards in a circle, and then placing his playable mono colour cards in between each multicolour pile so he could see at a glance which Guilds offered the deepest and strongest card pools.
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_Day1_JasonChung.jpg)  
+![](https://i.ormos.uk/ed/5c/ed5c59ddec205cb8682404baa9246c4b4ea5caec4b5599dae14f41f928c00b2a.jpg)\
 *Jason Chung lays out his cards in a circle.*
 
 "I think this is better than picking a Guild and trying to build that. You can end up spending too much time on one Guild without realising you should be building in another."
@@ -90,7 +90,7 @@ Long-standing pillar of Australian *Magic* Isaac Egan took 7 Point Highlander wi
 
 Holding a 7 Point Highlander side event at Australian Grand Prix events and National Championships is a time honoured tradition, which celebrated a milestone yesterday as they had their largest tournament yet with 98 players, beating the previous record of 72 players resoundingly!
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_Day1_7PTHighlander.jpg)  
+![](https://i.ormos.uk/a9/46/a9467e0826bc56b16c0bbc3236e3aa29e6661113d8b3b12b4d3a390dc25a392b.jpg)\
 *Members of the Australian 7 Point Highlander Committee – Andrew Vance, Sarven McLinton, Isaac Egan, and Luke Mulcahy were thrilled with the turnout for their tournament on Friday.*
 
 Another long-standing pillar of the Australian *Magic* community is The Ben Seck. Despite the fact he abandoned us years ago for the glamourous game design life in San Francisco and now in Barcelona, he still plans his trips back to visit family in Sydney to coincide with almost every Grand Prix.
@@ -99,7 +99,7 @@ Another long-standing pillar of the Australian *Magic* community is The Ben Seck
 
 Whatever you have to do to justify hanging out with us again, Ben, we'll take it! We all love having our TBS back on home turf.
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_Day1_BenSeck.jpg)  
+![](https://i.ormos.uk/af/68/af6835dcc96d9605a5483b5eee45968a353fca08d8d1eaad5bbaf969dcbbed16.jpg)\
 *The Ben Seck still calls Australia home.*
 
 # The Limited Metagame
@@ -108,7 +108,7 @@ During the Limited rounds held at the Pro Tour in Atlanta, Georgia last week, Bo
 
 But as Round 8 got underway, the other Guilds took their seats as Boros took the podium to rile up their followers with +1/+1 counters. With the cut to Day 2 happening at the end of Round 8, four of the five undefeated players were waving the Boros flag high and proud, with a total of 141 players advancing to play tomorrow.
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_Day1_8-0Players.jpg)  
+![](https://i.ormos.uk/cb/ae/cbae03a6b4ea8024043015e4be7ddf55fc7cae1ba3309064bfb3a344fa64873d.jpg)\
 *8-0 players: Shawn Khoo, Taiga Tsujikawa, Joe Deane, Justin Robb, and Calvin Liu.*
 
 Of the 8-0 players in Round 9, both Joe Deane and Grand Prix Brisbane 2013 champion Justin Robb, both fell to 8-1, but we have their decks here for you all the same. Robb was quick to shout out [Murmuring Mystic](https://web.archive.org/web/20181117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murmuring+Mystic) as the best card in his deck on Day 1.
@@ -234,7 +234,7 @@ Of the 8-0 players in Round 9, both Joe Deane and Grand Prix Brisbane 2013 champ
 
 Continuing their unrelenting climb, Shawn Khoo, Taiga Tsujikawa, and Calvin Liu finished the day undefeated at 9-0 under the Boros banner, and each cited [Aurelia, Exemplar of Justice](https://web.archive.org/web/20181117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurelia%2C+Exemplar+of+Justice) as the star of their decks. Which makes sense, right? Of course the leader of the Guild would be leading her faithful followers into battle.
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_Day1_UndefeatedPlayers.jpg)  
+![](https://i.ormos.uk/e2/91/e2919ff28a835b387d6c9c6ba2a6344eb81d2761ce0f587ac168877a789740d0.jpg)\
 *Shawn Khoo, Taiga Tsujikawa, and Calvin Liu finished the day undefeated at 9-0.*
 
 <section class="archive-deck" data-deck id="calvin_liu_-_grand_prix_melbourne_">

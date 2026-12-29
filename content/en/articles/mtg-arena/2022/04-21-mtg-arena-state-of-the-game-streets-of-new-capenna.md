@@ -126,23 +126,23 @@ We all know anything is possible if you're with the right the people, and it jus
 
 Success is more than just knowing the part, it's looking the part, and on a plane as sensational as New Capenna, you should expect a little extra flair with each of the five families' abilities. For example, when casting a Brokers card that grants a shield counter, you'll know which family you're dealing with.
 
-![](https://media.wizards.com/2022/images/daily/cxauf7nxcma.jpg)
+![](https://i.ormos.uk/56/81/5681266a77f23ada51478bcc99be1f9e2f158eaf29ba335b991b6742f82a247a.jpg)
 
 ### Hideaway
 
 An older mechanic but new to *MTG Arena*, hideaway will use the browser window like other abilities that have you look at or search for cards in your library. The card you pick will be exiled and appear "tucked" under the card that triggered the ability.
 
-![](https://media.wizards.com/2022/images/daily/tmjfe27dfwf.jpg)
+![](https://i.ormos.uk/ad/29/ad292114a23ca3ddc52b859d402214878fb04eb8da7f180c111eb0d323eac180.jpg)
 
 ### "Threshold" Counters
 
 No one on New Capenna does it alone, so it's smart to keep tabs on who has your back. We've added a new "threshold" badge to make it easier to keep track of cards that care about other cards. For example, if you're a sewer crocodile who wants to know if there are five or more mana values among cards in your graveyard, well . . . it's probably best to not keep the sewer crocodile waiting while you check, so we've made the information easy to parse.
 
-![](https://media.wizards.com/2022/images/daily/9uv77f9mweb.jpg)
+![](https://i.ormos.uk/ce/81/ce81679e41f1149b9978fac3366ae685fe0ff600db6043808bfa9ace829236f3.jpg)
 
 These badges will show the current value and the threshold value, have a dynamic border that fractionally lights up based on the current value, and will be completely lit up when the threshold is met or exceeded.
 
-![](https://media.wizards.com/2022/images/daily/3gp5u2dc2sb.jpg)
+![](https://i.ormos.uk/9a/07/9a0798ef513556104cb29566c8b2cf0d6be90f34d3e0a6d3ccfe9f761a3c0364.jpg)
 
 We'll be using this badge on older cards with other threshold-type mechanics, not just on sewer crocodiles and their like-minded friends. A few examples that come to mind include devotion or cards with a party count.
 
@@ -187,7 +187,7 @@ Speaking of . . . have we mentioned there will be a new format to play?
 *   It will begin with the same ban list as Pioneer, but we may need to manage it separately (more on that below).
 *   It will be available in *MTG Arena* for deck building with the game update available today, April 21.
 
-![](https://media.wizards.com/2022/images/daily/rh6anchk3e9.jpg)
+![](https://i.ormos.uk/b7/2b/b72be93d540e43a620ba065d37b84ccf0f764e6255fec6468f456723a2af8fce.jpg)
 
 ## Paving a Path to Pioneer
 
@@ -219,7 +219,7 @@ Whew, okay. We think that covers all the important parts, but if there is someth
 
 In case you missed it, earlier today we announced our plans to refresh competitive play on *MTG Arena* with both new events and revamped reward structures. While there are plenty of things in the announcement to be excited about, one of the biggest changes we wanted to highlight was the addition of the Qualifier Play-In events.
 
-![](https://media.wizards.com/2022/images/daily/tx96dp3nfch.jpg)
+![](https://i.ormos.uk/15/57/1557d8b7dac0e03144e9e0fd66b408571c40bae47c1eddca1207f949be6f45ba.jpg)
 
 For those of you who enjoy the challenge of the ladder climb, that option will still be available, and now we'll also have a way for players to demonstrate their skill and earn a spot in a Qualifier Weekend through a single-day open play event. Not everyone is able to dedicate the time it takes to reach and stay at the top of Mythic-ranked play, and we wanted to ensure those players still had a viable path to reach the highest level of *Magic* Premier Play.
 
@@ -275,7 +275,7 @@ Since implementing the ability to assign cosmetics per deck, we've improved the 
 
 Say goodbye to the boring days where you could only open packs in increments of one or ten. Starting with *Streets of New Capenna*, you'll be able to open any number between one and ten with the "Open All" option. No more waiting to open them one by one or waiting for that perfect ten.
 
-![](https://media.wizards.com/2022/images/daily/z39zn9axqxk.jpg)
+![](https://i.ormos.uk/f8/22/f8221fece0a29b6dd0ea684e0ceb72bafaaf82e2c4aa91f1c8f2bb48171657f8.jpg)
 
 ## Vault Progress
 

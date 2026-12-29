@@ -60,7 +60,7 @@ For Sajgalik, he had earned his second Pro Tour Top 8 in seventeen attempts, an 
 
 Both Sajgalik and Jůza bantered for a few minutes about their team's preparation for the Pro Tour as the first quarterfinals match got underway. The two Pro Tour veterans shared memories from the past decade, primarily tied to tournament experiences, before the topic moved to something far more important: The desire to get some more sleep. As the other quarterfinal match in progress—featuring Paulo Vitor Damo da Rosa and Jan Ksandr—the two got ready as the cameras began to circle around them.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_juza_sajgalik.jpg)  
+![](https://i.ormos.uk/54/a7/54a7605214f9dd2357d0b3d050b089a5505afb4db9ec42d273c80adb8cc465f7.jpg)\
 *Both Martin Jůza and Eduardo Sajgalik were no strangers to the Pro Tour, or the tournament's Sunday rounds for that matter.*
 
 "Our goal for the day is no Mardu mirrors in the finals," Jůza said.
@@ -73,7 +73,7 @@ Sajgalik's [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/https
 
 A Scrounger of Sajgalik's own crewed the [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), and an attack with his two creatures dropped Jůza quickly down to 10, who had few plays or options than to attack with his creatures. After deliberating, Jůza chose not to pump his [Longtusk Cub](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) with the two energy in his reserves, dropping Sajgalik to 13. Sajgalik revealed [Fatal Push](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) and [Unlicensed Disintegration](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration), clearing the path for a lethal swing.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_sajgalik.jpg)  
+![](https://i.ormos.uk/47/ad/47ad84c4d9318877d2fd6f29f8ba210af30370525ef922e5d817b887ac45c0e1.jpg)\
 *Sajgalik's deck packed some brutally efficient spells, including the powerful new [Fatal Push](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push).*
 
 "That was not a bad hand," Sajgalik admitted, as the two players moved to the second game.
@@ -84,7 +84,7 @@ After a brief two-minute intermission—or rather, how long Game 2 took on the o
 
 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) fueled an emblem, pumping his team and allowing a hefty attack that dropped Jůza to 4.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_juza.jpg)  
+![](https://i.ormos.uk/94/c7/94c70c11983578dcab344318a33f61f66be5ec94aac3ef20b3bae514caf31247.jpg)\
 *Jůza's unique deck sported many of the energy synergies found in the last two sets, and helped earn him his third Pro Tour Top 8.*
 
 On Jůza's next turn, [Voltaic Brawler](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Brawler) enabled a crewed [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) and an attack for 4. Jůza, clearly on the defensive, passed back with the [Greenbelt Rampager](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenbelt+Rampager) and [Longtusk Cub](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) untapped, along with an [Aether Hub](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Hub) at the ready. The board presented a number of options for Sajgalik to consider, with a variety of ways Jůza could possibly react. Playing it safe, Sajgalik only sent in his [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar), attacking as a 4/3 with the Gideon emblem and forcing Jůza's hand with the one lethal Dwarf. He elected to trade two energy and the [Longtusk Cub](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) in a block to dispose of the creature. Sajgalik, without much else in his hand, played [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) to scry, and passed with mana up to crack open some clues.

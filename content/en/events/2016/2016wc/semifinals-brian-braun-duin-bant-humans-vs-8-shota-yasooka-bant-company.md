@@ -103,7 +103,7 @@ Yasooka fought back with [Reflector Mage](https://web.archive.org/web/2016090400
 
 In Game 2, Yasooka had a much better start with a crucial [Declaration in Stone](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone) on [Thalia's Lieutenant](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant). By turn five, he was ahead on board and ahead in the damage race: Yasooka had a 4/3 [Tireless Tracker](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), [Sylvan Advocate](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), and a [Selfless Spirit](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit) on the battlefield, while Braun-Duin merely had [Knight of the White Orchid](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid) and a 2/3 [Thraben Inspector](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector). In other words, Yasooka had more power, more toughness, and more creatures on the battlefield, and the life totals were 12-10 in his favor.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-211.jpg)  
+![](https://i.ormos.uk/ee/0a/ee0aea88f9d426fdb0a10973dc06d14d84315ec4a32b6b3a21887af50e3bf974.jpg)\
 *Shota Yasooka hoped to stabilize in Game 2 and put Braun-Duin on the back foot.*
 
 But on the next turn, Braun-Duin turned the corner: [Reflector Mage](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) bounced the opposing [Sylvan Advocate](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) to clear a path, [Thalia's Lieutenant](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) made his creatures bigger, and an all-out attack put Yasooka down to 6 life. What a swing!
@@ -112,7 +112,7 @@ In the process, Braun-Duin had put Yasooka on the defensive, but it was mainly a
 
 For the third game, the players got to improve their configurations via their sideboards. Braun-Duin had access to another [Knight of the White Orchid](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid), [Nissa, Vastwood Seer](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer), and [Tragic Arrogance](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance). Yasooka could add [Archangel Avacyn](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn), [Selfless Spirit](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit), [Dromoka's Command](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command), and [Thalia, Heretic Cathar](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Heretic+Cathar).
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-241.jpg)  
+![](https://i.ormos.uk/2f/42/2f42f27c60d303a40abadd4abdbbae55cc831b040e1af7bc7f76c6a2c9ad928b.jpg)\
 *Up two games to none, Brian Braun-Duin hoped to secure his seat in the finals with a Game 3 victory.*
 
 Yasooka, on the play this game, had to start off with a mulligan in search of a keepable hand, and Braun-Duin had the first play of the game in the form of [Lambholt Pacifist](https://web.archive.org/web/20160904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Pacifist).
@@ -125,7 +125,7 @@ Yasooka was squarely on the back foot here, and he would need a good [Collected 
 
 Yasooka extended his hand in defeat, and Brian Braun-Duin earned his spot in the finals.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-280.jpg)  
+![](https://i.ormos.uk/48/87/488751ea3b3fc1e1f9840d21587f3f4034fcdbc9dec48f85c6b543e0e9353342.jpg)\
 *Shota Yasooka shakes Brian Braun-Duin's hand and congratulates him on making the finals.*
 
 **Brian Braun-Duin defeats Shota Yasooka 3–0 and advances to the finals!**

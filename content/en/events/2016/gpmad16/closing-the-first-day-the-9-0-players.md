@@ -61,7 +61,7 @@ render_recovery:
 ---
 1,456 players had entered the tournament in total, full of hopes for fame and fortune. But after nine rounds of Standard, only 441 reached the requisite record of 6-3 or better to qualify for the second day. Five of them stood tall at the end of Saturday with pristine records of 9-0.
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_9-0_vandonselaar.jpg)  
+![](https://i.ormos.uk/85/59/855937d2df910c480567155d4b9aa8a9b21de92e8525e801671b65e88da860dc.jpg)\
 *Philip van Donselaar* 
 
 The first one to cross the finish line undefeated was 22-year-old Philip van Donselaar from Veenendaal in the Netherlands. Playing since 2007, van Donselaar couldn't boast any notworthy finish so far.
@@ -147,7 +147,7 @@ Van Donselaar had chosen Red-Green Aetherworks Marvel, the deck with which he ha
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_9-0_delmoralleon.jpg)  
+![](https://i.ormos.uk/09/71/0971b82a20bb6e6e1d1abdab972f2fb6e54d3ccde1945ffe079f0eadd7926965.jpg)\
 *Antonio Del Moral León* 
 
 Joining the 9-0 club next was a familiar face: Antonio Del Moral León. The 22-year-old from Córdoba, Spain, was mostly known for his victory at Pro Tour *Fate Reforged*, but also had twice reached the Top 8 of a Grand Prix before. Neither was it his first time to be 9-0. Said Del Moral León, "I was 9-0 at Grand Prix Madrid in Modern, 9-0 at Grand Prix Madrid in Limited ... Madrid is good for me." 
@@ -232,7 +232,7 @@ When asked for the most interesting moment from his matches today, Del Moral Le�
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_9-0_henry.jpg)  
+![](https://i.ormos.uk/e1/4d/e14d0ff377df9ade4463ada65275f67a1627b96f27deae5faad59c5299bffbf7.jpg)\
 *Julien Henry* 
 
 Julien Henry, a 23-year-old student from Paris, France, was also no stranger to success at the Grand Prix level. Earlier this year, he had bested almost everyone at Grand Prix Manchester, except for Raphaël Lévy who eventually defeated Henry in the finals.
@@ -319,7 +319,7 @@ How did he plan to beat the increasingly popular [Aetherworks Marvel](https://we
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_9-0_gobern.jpg)  
+![](https://i.ormos.uk/2e/f4/2ef4972b84cce5a1e66573e1ca440ff31ea90b27ba0eaec00795a29d7e0a060f.jpg)\
 *Luis Gobern* 
 
 Luis Gobern, a 23-year-old student from Lisbon, Portugal, had been playing Magic for five years now. This was his first major success.
@@ -407,7 +407,7 @@ Luis Gobern, a 23-year-old student from Lisbon, Portugal, had been playing Magic
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_9-0_pruijt.jpg)  
+![](https://i.ormos.uk/84/c3/84c39ca1568401f7f650f4c6c0f04b067194ce9a39d2cc18622c44b408dcbec6.jpg)\
 *Daan Pruijt* 
 
 Finally, after fifty minutes were long over, on his fifth extra turn, Daan Pruijt, a 29-year-old software developer from Amsterdam, won his ninth round as well. About his deck he said, "It's basically a combination of several components. First I noticed that Zombies was good against White-Blue Flash. Then I saw Neal Oliver do something with [Ghirapur Orrery](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+Orrery) which seemed pretty good against Black-Green Delirium. [Noose Constrictor](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor) brought it all together."
@@ -479,5 +479,5 @@ Pruijt had previously reached the Top 8 at Grand Prix Strasbourg 2014 and had fi
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_9-0.jpg)  
+![](https://i.ormos.uk/fb/4d/fb4d80ea68ccd9ce10db4241ea7ccbf47dcbee84ff3de6ca95f45a90ec2e9f32.jpg)\
 *Congratulations to Philip van Donselaar, Daan Pruijt, Antonio Del Moral León, Luis Gobern, and (not pictured) Julien Henry!*

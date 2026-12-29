@@ -73,7 +73,7 @@ The set is going to be a blast to draft, but it's also a good way to get into Mo
 
 Modern is a dynamic format. It's a non-rotating format, but the combination of new sets, bannings, and unbannings as well as the discovery of new technology makes it change more often than you might think. As such, it's a good idea to check in often and see what the landscape looks like, with now being a particularly good time. The recent Grand Prix Vancouver revealed a breakout deck, and that alone is a compelling reason, especially alongside the effects of recent bannings. Let's get to it.
 
-![](http://media.wizards.com/2017/images/daily/TD20170307_GPVAN.png)
+![](https://i.ormos.uk/2c/50/2c50a80aa20e60e5d83fe9e896ea2ce9f0876a132174496fff3ad555d6e1ecd5.png)
 
 # Death's Shadow Aggro
 

@@ -65,7 +65,7 @@ On the other side of the table was a distinctly different feel from Sam's tradem
 
 This weekend's finish has been a whirlwind for Leong, a lifelong Mono-Red spellslinger who twelve years ago finished 9th at Pro Tour Los Angeles piloting the same style of deck. Though the mirror match can look like a coin flip, Black was confident that his sideboard was much better equipped, thinking Games 3 through 5 were in his favor. But never discount the swingy nature of [Hazoret the Fervent](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent). The capricious God was represented in both players' decks, and she can both slam her fist through a coffin, or rip wins from the jaws of defeat.
 
-![](http://media.wizards.com/2017/events/pthou/qf_black_leong.jpg)  
+![](https://i.ormos.uk/7c/cd/7ccdfe733778cb7e99c0ccac7291b58fd300d63b2701143e9d62d5bc68a82fed.jpg)\
 *Samuel Black and Felix Leong went at it in the third red versus red matchup of Sunday.*
 
 # The Games
@@ -78,7 +78,7 @@ This strong retaliation even put Black was behind in life 11-12 when the America
 
 Black took a long time considering his lines. With a [Collective Defiance](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Defiance) in his hand, options became exponentially larger. Black had been hoping to draw his fourth land and slam down [Hazoret the Fervent](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent). The indestructible God was key to getting in those last points of damage, but without the land to cast it, he had to hold Leong off. Eventually he swung with his two 1/1s and killed Leong's Crasher before passing his turn back at 10-10.
 
-![](http://media.wizards.com/2017/events/pthou/qf_black.jpg)  
+![](https://i.ormos.uk/96/6e/966e5aaa6ef14a5a8bb13f02f04a9e323df0f4ad51ad233ebab36196a6ddaab1.jpg)\
 *Black kept calm under the pressure of what he was playing for in his quarterfinal match.*
 
 And on Leong's next turn, he found an [Earthshaker Khenra](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra) to add to the board and took Black down 5. If Black didn't draw a land this turn, his route to victory would be tough.
@@ -97,7 +97,7 @@ Black's start was far from aggressive, but successfully kept Leong's board clean
 
 After more than pulling its weight, the Courier cashed in its cache and Black refreshed his hand—netting a [Glorybringer](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) which knocked Leong to single digits.
 
-![](http://media.wizards.com/2017/events/pthou/qf_leong.jpg)  
+![](https://i.ormos.uk/8c/03/8c035c2621a1f2e3a4272275f8ef8f47e47e8d3d6f4545f7e6477e218ebc903d.jpg)\
 *Wearing the kimono he got days earlier, Leong was right at home playing with red cards.*
 
 But Leong was hoping for a reversal of fortune with his [Collective Defiance](https://web.archive.org/web/20170730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Defiance). Fully escalated, it killed the dragon, pinged Black, and attempted to draw Leong out of his predicament. Though it seemed to work, Leong was sitting at 9 life. He would have to work quickly to top the Ramunap Ruins–fueled Desert Fest 2k17.

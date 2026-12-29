@@ -65,7 +65,7 @@ Everything is on the line as the big clock in the front of the room is reset to 
 
 This particular match featured one of the most consistent decks in the format, the incredibly redundant U/R Twin deck, piloted by the consensus best player in Canada, No. 14 Ranked Player Alexander Hayne. It also featured one of the most volatile decks in Modern, Hexproof Auras, piloted by Spaniard Saul Aguado. Both decks are capable of explosive wins, seemingly out of nowhere. Due to the nature of the Hexproof deck, which is designed to avoid having to interact with an opponent, this match-up often turns into a big goldfishing contest. In this case, the winner of the contest would secure themselves a spot in the Top 50, while the other would likely fall out of the Top 64. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r16_aguado_hayne.jpg)
+![](https://i.ormos.uk/6b/1c/6b1c987b7633202acd1d392355150567a0b6376ae95bcaac028ed310ee907d4f.jpg)
 
  *With anything capable of happening once the final standings are posted, both Saul Aguado and No. 14 Ranked Player Alexander Hayne had a lot of potential riding on this match. A win means more prize money at the end of the day and more Pro Points, but a loss could be devastating.* 
 
@@ -83,7 +83,7 @@ Aguado won the incredibly important die roll, winning the right to goldfish firs
 
 The second game didn't even look at the brake pedal. Once again, Aguado lead with the untouchable [Slippery Bogle](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) and a pair of enchantments to make it a monster, this time two [Rancor](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)s. This time, however, Hayne was prepared, playing and blowing an [Engineered Explosives](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) to kill it. Aguado rebuilt, this time loading up a [Gladecover Scout](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout). Hayne had played a [Spellskite](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) to absorb the auras, but chose to let Aguado go ahead and put them on the Scout. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r16_hayne.jpg)
+![](https://i.ormos.uk/69/f8/69f8a0ace1a3e5b4cfbcfa165e22d92292e64e430eea64c39a4720bd08a70fef.jpg)
 
 *Hayne attempts to battle his way out of a rough match-up.* 
 

@@ -77,7 +77,7 @@ The 2016 Super Sunday Series Championship takes place this weekend, and nearly 6
 
 After those seven rounds, the tournament will cut to a Top 8 showcasing another *Oath of the Gatewatch*-*Battle for Zendikar* Booster Draft. The winner will receive $6,000 and a trophy. Oh, and a photo with Mitzy, our lobby dragon.
 
-![](http://media.wizards.com/2016/images/daily/OP20160121_Salvatto.jpg)
+![](https://i.ormos.uk/d6/60/d6604e9052c31edad6d3a6fa4412fbd04fd6710c774571705843d828d5103e73.jpg)
 
 You'll be able to see highlight clips from the weekend on the [@Wizards\_Magic](http://www.twitter.com/wizards_magic) Twitter page. I'll be there doing text coverage, and you better believe I'll be bringing you any new Standard brews that show up.
 
@@ -101,23 +101,23 @@ For those in the Atlanta area: the Pro Tour is open to the public for viewing pu
 
 While we will not be running any side events at the Pro Tour, we will have viewing areas set up for those who want to watch the broadcast between rounds. Our merch booth also has a ton of new Pro Tour–exclusive items. Like these mana symbol baseball T-shirts!
 
-![](http://media.wizards.com/2016/images/daily/OP20160121_WUBRG.jpg)
+![](https://i.ormos.uk/37/f0/37f058c6a40c0ed3abfc393834dfa1adb79452b383d95940d25bb2b08bc9bed7.jpg)
 
 And these Planeswalker baseball caps!
 
-![](http://media.wizards.com/2016/images/daily/OP20160121_cap.jpg)
+![](https://i.ormos.uk/48/42/484253bd62294d5d1c4d66f55dff8af93c63abd2849fc86f3f033ce816f61fd8.jpg)
 
 A new T-shirt has also been created to commemorate the 2015-16 premier play season.
 
-![](http://media.wizards.com/2016/images/daily/OP20160121_PT.jpg)
+![](https://i.ormos.uk/42/9c/429c33134d867f2a39c063565f4a22fdac408f50a7bcf1cdcc4c3b579969459b.jpg)
 
 Oh, and there's also a sweet new T-shirt featuring Kiora.
 
-![](http://media.wizards.com/2016/images/daily/OP20160121_Kiora.jpg)
+![](https://i.ormos.uk/a7/9a/a79ab154e26e8a6a16a15ff57b3501e736f903d246dc632038e24166ecb398e6.jpg)
 
 And finally, when it comes to event exclusives, our playmat is always a popular pick, with this one featuring the Atlanta skyline and Nissa.
 
-![](http://media.wizards.com/2016/images/daily/OP20160121_Playmat.png)
+![](https://i.ormos.uk/bb/51/bb5151175396d74b4c13c5d8e29ba91017e36808e432f0d1d924e586ed23b6c7.png)
 
 These are all items that you can purchase exclusively at the Pro Tour.
 

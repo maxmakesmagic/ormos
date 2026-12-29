@@ -52,7 +52,7 @@ archive_source:
   sha256: 2b055939b9bdc5c7802c788cb4dcb00bc05941042836a42e31ae25bfa751f999
 render_recovery: []
 ---
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_Opening.jpg)
+![](https://i.ormos.uk/01/98/019820e315e706deb8ad20bdef5ec9fff2064ebfd177c06985a657f77091f24a.jpg)
 
 597 Japanese players traveled across their Land of the Rising Sun - even if they lived across the straits of Hokkaido or far-flung Fukuoka - to attend Japan Nationals. Converging at the heart of Shizuoka, just fifty miles away from iconic Mount Fuji, all of them had dreams and that was to either become a National Champion or earn a coveted spot on the Japan World *Magic* Cup team. Not only were they battling for a prize purse of one million yen (approx. $9,300), there was priceless eternal glory at stake.
 
@@ -62,7 +62,7 @@ What were the highlights of Day 1? Here's a glimpse of the day's action, condens
 
 Yuuya Watanabe and Shota Yasooka (coincidentally both 8th-ranked) as well as (22) Ken Yukuhiro were the only three Platinum pros in the room, which meant that they were the only players with two byes. Considering that Nationals was a 12-round event (instead of Grand Prix and Pro Tours which have 15 and 16 rounds respectively), that was a significant head start for them. As expected, all three of them pulled ahead with their advanced standing, finishing 6-1, 7-0, and 7-0 respectively.
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_Watanabe_Yuuya.jpg)  
+![](https://i.ormos.uk/9b/58/9b58a3a2b808e67c463e87bb784508a61cb638f07f2011e64ff7b0bc53df88bc.jpg)\
 *Yuuya Watanabe, the Japan Team Captain 2017*
 
 Although Watanabe and Yasooka both netted the exact same amount of Pro Points in the previous season, it was Watanabe who edged out Yasooka in the tiebreaker tussle. This meant that Watanabe was the top Pro Point earner of Japan and received the honor of leading the Japan National Team as the Team Captain at the World *Magic* Cup. Since Watanabe was already assured a seat, he was here to contest for the title of National Champion - and to hopefully pick up some Pro Points along the way.
@@ -75,12 +75,12 @@ Despite Yasooka's "crushing defeat", he was unfazed and started out strong in Da
 
 As for Yukuhiro, he showed up with the most interesting brew of all. What was his claim to fame this weekend? Winning both his Standard matches today with a concoction consisting [Claim // Fame](https://web.archive.org/web/20170909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claim+%2F%2F+Fame) and [Lone Rider](https://web.archive.org/web/20170909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lone+Rider)! Piloting a Mardu Aggro deck laden with oddities and peculiarities, it also had the ability to also transform into a midrange deck at will. I mean, check this out.
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_Yukuhiro_Ken.jpg)  
+![](https://i.ormos.uk/75/12/7512c0189f3942f399aa6c62eea58382772577fadd8b3ce412c3cbc48c0410db.jpg)\
 *Ken Yukuhiro's "Mardu Special"!*
 
 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider), [Cast Out](https://web.archive.org/web/20170909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Out), [Nahiri, the Harbinger](https://web.archive.org/web/20170909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger), and [Glorybringer](https://web.archive.org/web/20170909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer). There were all heavily-played Standard singles. But, for them to coexist in harmony within the same 75 was truly amazing and unprecedented. Not only did he drop jaws and raise eyebrows with his creativity, he displayed that there was still room for innovation in a format where there were upwards of ten to fifteen established archetypes. Well, you know what they say. Once a brewer, always a brewer. Yukuhiro continued to gain awesome points from all around the world.
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_Yukuhiro_Ken2.jpg)
+![](https://i.ormos.uk/95/c3/95c3e74be2a7cdb3329405800d92075ac274365136e6bbedd4f7a31765d3e990.jpg)
 
 As the field whittled away, the three superstars rose to the top. With any luck, they could all be playing in the Top 8 tomorrow *and* if the stars aligned, the trio could even be on the same World *Magic* Cup team, forming the scariest squad the world has ever seen.
 
@@ -135,12 +135,12 @@ In addition, Planeswalker Points are a direct reflection of a player's dedicatio
 
 Now, don't think I'm mumbling. I'm about to get to the point. Now that you have an idea of what Planeswalker Points are, you'll fathom that they were not exactly easy to earn. Shuhei Nakamura was the first player in the world to cross over 100,000 lifetime Planeswalker Points. 100,000. Even if you gained an average of 10 Planeswalker Points each match and won a hundred percent of your matches, you'd still need to play *and win* 10,000 matches to get there! Thereafter, the second, third, fourth, and fifth players were Raphael Levy, Tomoharu Saito, Martin Jůza, and Samuel Black, all whom have had tenured careers spanning over two decades.
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_UtsunomiyaPWP.jpg)  
+![](https://i.ormos.uk/ec/a3/eca3c9a3dba95cf9fe5abc766cc26490a720a532ee6b039c9e69ac69d3d7a6ec.jpg)\
 *Takumi Utsonomiya's Planeswalker Point total for the 2016 - 17 season.*
 
 Takumi Utsunomiya racked up a whopping 6,244 Planeswalker Points during the 2016 - 17 season alone. Since you only needed 500 Planeswalker Points to qualify for Japan Nationals, he earned more than enough to qualify 12 players (sadly, Planeswalker Points are not transferable). That's 5% more than his nearest competitor, a thousand more than eternal road warrior Tomoharu Saito, and 1,500 more than Shuhei Nakamura and Yuta Takahashi. That's saying a lot. Rather, that's saying that he played and won a lot! What did he have to say about his feat of strength?
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_Utsunomiya.jpg)  
+![](https://i.ormos.uk/84/65/84652df6ec112788e0d812107c6ba6e8f0dff1eaa74dcf057d936ebc829c7aaa.jpg)\
 *Takumi Utsunomiya shared his thoughts about his goals and dreams.*
 
 "It's not a special target which I set for myself. I didn't start off the season by wanting to earn the most PWPs in Japan. I love to play *Magic* and I attend tournaments just like a sports fan would attend sports events. It's the same, really. Haha!"
@@ -159,7 +159,7 @@ Perseverance is failing 19 times and succeeding the 20th. Nothing great was ever
 
 From among 597 players, only 5 achieved the perfect 7-0 record. With only five more rounds to go tomorrow, these players were in a great position to make the Top 8. If they do, a couple more wins would secure them a slot on the National Team, while a third win will clinch them the prestigious title of Japan National Champion. Before we release them back into the water - actually, we want to send them home for a well-deserved rest - let's take a moment to get to know them a little more!
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_undefeated_yukuhiro.jpg)
+![](https://i.ormos.uk/26/e8/26e805c62218bc4a132bade44c31454f9620e766d94af4ccdff640381f1778e3.jpg)
 
 **Name:** Ken Yukuhiro
 
@@ -189,7 +189,7 @@ I want to help Yuuya Watanabe and be part of his World *Magic* Cup team!
 
 * * *
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_undefeated_yasooka.jpg)
+![](https://i.ormos.uk/69/2e/692eb5143322e9c60d89fe34d53195374a2dca2b0814ad05236a01d5e6059190.jpg)
 
 **Name:** Shota Yasooka
 
@@ -219,7 +219,7 @@ I hope to score at least 2-1 at Booster Draft.
 
 * * *
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_undefeated_nakada.jpg)
+![](https://i.ormos.uk/45/70/4570726e5b50b50bef1cdbf6344dae725b260199b1f276c5a70d0b0112d710ef.jpg)
 
 **Name:** Ryo Nakada
 
@@ -249,7 +249,7 @@ I could win today because I was lucky, so I hope that my luck will continue tomo
 
 * * *
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_undefeated_hattori.jpg)
+![](https://i.ormos.uk/43/05/430586643a8c6afd7febb1c8c46c0aa978bdc7c459ea4a1aeef14a33284f60fd.jpg)
 
 **Name:** Hattori Takesi
 
@@ -279,7 +279,7 @@ I hope that I could play Booster Draft all the way, but that's not going to happ
 
 * * *
 
-![](https://media.wizards.com/2017/events/2017natjp/gpJPNats2017_Day1_Highlights_undefeated_miyawaki.jpg)
+![](https://i.ormos.uk/2a/1c/2a1cdeaea6318ab56eea8ccb671802df5588b37364c65b132ef488d0a7b50884.jpg)
 
 **Name:** Takeshi Miyawaki
 

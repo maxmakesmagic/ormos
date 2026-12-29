@@ -89,7 +89,7 @@ Then, one night, I got the call. Sheldon Menery had passed away.
 
 I was stunned. I had talked with him as recently as the night prior. And one thing was clear: we needed to finish the vision we had and bring this product to life in the best possible way. While it was going to take some more time because of our timelines, the entire team unified behind putting the final touches on what he started.
 
-![Ruhan of the Fomori as 'Sheldon, the Commander'](https://media.wizards.com/2024/images/daily/c4rd4r7_Ruhan%20of%20the%20Fomori_Livia%20Prima.jpg) 
+![Ruhan of the Fomori as 'Sheldon, the Commander'](https://i.ormos.uk/35/fe/35fe0275aec14665ce4a2f48daa8a6915513fdf10720f45948433713c195584d.jpg)
 
 Ruhan of the Fomori | Art by: [Livia Prima](https://web.archive.org/web/20240226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Livia]+[Prima]) 
 

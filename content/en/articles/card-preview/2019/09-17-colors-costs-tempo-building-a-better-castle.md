@@ -64,7 +64,7 @@ I want to talk about something crucial and simple but critically important to ev
 
 It doesn't get more basic than that, does it?
 
-![Basic ELD Lands](https://media.wizards.com/2019/images/daily/GfvrpBJ3oI.jpg)
+![Basic ELD Lands](https://i.ormos.uk/ba/6d/ba6dc3833b96b1e0eb31f4b51faa37c274da8380e864988fbf0ab26fc2599981.jpg)
 
 We use lands to cast our spells and summon our creatures, but which lands we use to do that, and what else those lands can be used for, is worth some further discussion.
 
@@ -138,7 +138,7 @@ More controlling decks can sacrifice some tempo, caring more about being consist
 
 # Color vs Costs vs Tempo
 
-![Triangle](https://media.wizards.com/2019/images/daily/XgIwXQemxj.jpg)
+![Triangle](https://i.ormos.uk/ba/99/ba99685f74206e0af55b3808feeed463883da92611f8ea8fffa078c17a4547cb.jpg)
 
 When you're selecting lands to put in your deck, you want to make sure you are getting:
 
@@ -170,7 +170,7 @@ Its cost for tempo is to have another Forest in play, which is easy to satisfy, 
 
 It provides you with green mana, but it also provides you with a decent bit of ramp. For 2GG plus tapping the Castle itself, you get GGGGGG—with a caveat:
 
-![Castle Garenbrig Zoomed](https://media.wizards.com/2019/images/daily/ZCc6lf7XZF.jpg)
+![Castle Garenbrig Zoomed](https://i.ormos.uk/a8/65/a865e3ae5c5f58ecbf6fc41e98c8c9cc7ca33ce14a2480d14b43f46ffabc48cc.jpg)
 
 You net G that can only be used for creatures and creature abilities? On the surface, not great, but if you get as green in your thinking as possible, you can see that even the constraints are not that bad.
 

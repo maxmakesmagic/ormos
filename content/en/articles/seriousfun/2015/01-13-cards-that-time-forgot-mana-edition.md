@@ -107,7 +107,7 @@ Not every card in the list is here because it will net you mana. This World Ench
 
 If you are running [Hall of Gemstone](https://web.archive.org/web/20150113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Gemstone), it's likely you're running a monocolored deck. There is little reason to try a two- or three-color deck when your lands will only produce one color on any turn. It is also likely you're running green, given the double-green in the mana cost. With [Hall of Gemstone](https://web.archive.org/web/20150113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Gemstone), it makes sense to run artifacts and creatures that will continue to get you green mana when it isn't your turn.
 
-![](http://media.wizards.com/2015/images/daily/cardart_HallofGemstone.jpg)
+![](https://i.ormos.uk/0c/77/0c773915b59241c621f3e794554a2ed4f61d2ac4e8ee25504d5daf6ea82197e0.jpg)
 
 [Hall of Gemstone](https://web.archive.org/web/20150113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Gemstone) | Art by [David A. Cherry](https://web.archive.org/web/20150113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David%20A.%20Cherry%22%5d)
 

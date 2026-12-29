@@ -61,12 +61,12 @@ archive_source:
   sha256: 96bb2383140bedcc0ef557ae7bfe46399f9b1a230bc0aae00df9cee1124e80cb
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/FEAT20170113_A.jpg)
+![](https://i.ormos.uk/fe/b4/feb48c6a4f5c038658e4631ddc16a3e95b13a4a2885816c61d287280b06fe720.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170113_B.jpg)
+![](https://i.ormos.uk/e2/9c/e29c8371d59e0a502d2d7ace39b9cf5846addb571c4e83e88f7fe71eb5db7c36.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170113_C.jpg)
+![](https://i.ormos.uk/9e/8a/9e8a3fbd265fa5a038b88fb3bf1fc3c7cf210954dbad6cc3d437d308de7a21bd.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170113_D.jpg)
+![](https://i.ormos.uk/1b/d2/1bd2f9f96d8f4b1e0e2caaf0ae3f9b1049a1fc71996bfbefe343ea980341d0d2.jpg)
 
-![](http://media.wizards.com/2017/images/daily/FEAT20170113_E.jpg)
+![](https://i.ormos.uk/67/b4/67b4377ed5b4afa889ef9b8330165397aadf4886e4bdfc0010d47e32de283a4c.jpg)

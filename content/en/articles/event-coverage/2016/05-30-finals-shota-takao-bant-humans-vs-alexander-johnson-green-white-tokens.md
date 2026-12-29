@@ -66,7 +66,7 @@ After fifteen rounds of Swiss and two elimination rounds, the final round of Gra
 
 Shota ran over both his quarterfinal and semifinal opponents in roughly fifteen minutes total with his hyper-aggressive Red-White Humans list, featuring double-digit one-drops and [Reckless Bushwhacker](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Bushwhacker). Hometown hero Alex was piloting a white creature deck as well, but a more midrange Green-White Tokens list.
 
-![](http://media.wizards.com/2016/events/gpmin16/f_gpminn_16-Johnson.jpg)  
+![](https://i.ormos.uk/2b/3d/2b3dd508268e2756e05741549a82b523dc78b454166795d90b69012a275839ef.jpg)\
 *Alex Johnson*
 
 Shota was the higher seed and elected to play first. Both players wished each other good luck and drew their opening hands. “I keep,” said Shota.
@@ -85,7 +85,7 @@ Alex played a second [Hangarback Walker](https://web.archive.org/web/20160530000
 
 Shota found a six-card hand he was happy with, and after a scry to the top the players were on to Game 2.
 
-![](http://media.wizards.com/2016/events/gpmin16/f_GPMinn16_takaoFinals.jpg)  
+![](https://i.ormos.uk/3b/76/3b763b6afc777582ef56dde0ad5c851a66822a73559e4e024d000205c01ddb96.jpg)\
 *Shota Takao*
 
 Shota began the game with a [Kytheon, Hero of Akros](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%2C+Hero+of+Akros) into a [Thraben Inspector](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) while Alex cast a [Declaration in Stone](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone) to remove the legendary creature. Thalia's Lieutenant pumped the Inspector in an attempt to get in some early beatdown, but Alex had a second Declaration to take care of it.
@@ -96,5 +96,5 @@ Alex's follow-up was a second [Sylvan Advocate](https://web.archive.org/web/2016
 
 Alex's board state was two copies of [Sylvan Advocate](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), one with a +1/+1 counter and another with two +1/+1 counters, while Shota had a board of nothing but lands. Shota had gotten into a position where he was forced to chump block with every creature he played. Eventually a sixth land came down for Alex, pumping the [Sylvan Advocate](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate)s, and after a few more attacks Alex had won the game.
 
-**![](http://media.wizards.com/2016/events/gpmin16/f_gpminn16_johnson2.jpg)  
+**![](https://i.ormos.uk/79/57/795747c92acf091a5bbb6af428381fd16abf055301b816d696e31dfc76943135.jpg)\
 *Alexander Johnson defeats Shota Takao 2-0 and is your Grand Prix Minneapolis 2016 Champion!***

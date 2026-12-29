@@ -93,7 +93,7 @@ As always, I try to answer as many questions as I can, but here's why I might no
 
 With that out of the way, let's get to the questions.
 
-![](http://media.wizards.com/2017/images/daily/MM20170724_svdnJoVBPJ.jpg)
+![](https://i.ormos.uk/9d/12/9d12a23d32d234cee7454f55b3e7f629f854c5e59baed89d3861012675840b59.jpg)
 
 How a card gets designed and how its gets perceived after the fact are two very different things. [Crested Sunmare](https://web.archive.org/web/20170724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Sunmare) is an excellent example. Perception is based on what aspect of the card pulls the most focus. [Crested Sunmare](https://web.archive.org/web/20170724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Sunmare) is the first ever Horse tribal card. Therefore, the assumption is that the Horse tribal was the element that the card was built around, but it wasn't. In fact, the card probably didn't even have the word "Horse" in its rules text until well into development (and possibly later than that).
 
@@ -109,7 +109,7 @@ I got a bunch of mail from players who felt like a Horse tribal card came out of
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/MM20170724_3oX3PAaExg.jpg)
+![](https://i.ormos.uk/0c/2e/0c2e34740892b308ebdfb49c122bab999d2f6e6b301dc0e9b6943d2aaed47e57.jpg)
 
 We talked about it because, usually when exploring design space, you tend to brainstorm about all aspects of the idea. In the end, we didn't find any designs we liked that pushed in that direction, so we didn't do it.
 
@@ -133,7 +133,7 @@ Short answer: there wasn't room, and it's not as perfect a fit as you might firs
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/MM20170724_oh4okwx2Vk.jpg)
+![](https://i.ormos.uk/b6/b9/b6b94256b84ec4962100058d23e486647bbed6857434f0d0775ce53fbc7cd39e.jpg)
 
 I actually have an alibi. I was doing design work on another set at the time.
 
@@ -141,7 +141,7 @@ The real question is why do we kill characters at all. Why can't everyone just l
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/MM20170724_3nj9AHqp6Z.jpg)
+![](https://i.ormos.uk/61/28/61286c7310b3368e0797a77af698d2de15906bd1fa2d2ff533b2172c92ea8bb2.jpg)
 
 You're conflating two different things. There's the color of the character and there's the colors of magic that character can wield. The first is tied to what philosophies drive that character. Nicol Bolas is a blue-black-red character because he has traits of each of those three colors. He seeks knowledge and very much is driven to better himself. He is selfish and ruthless, willing to do whatever he needs to get what he wants. And he's a bit impulsive, driven more by his emotional state than even he is willing to admit.
 
@@ -151,7 +151,7 @@ The reason most people conflate these two things is that in *Magic* we tend to m
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/MM20170724_x4RVz8myQY.jpg)
+![](https://i.ormos.uk/59/b9/59b9a8fd843b7abfe464b8054a902fcde90811683f870e0e94e24dbf9e8de2f0.jpg)
 
 That decision was more story-driven than anything else. In *Amonkhet*, we learn of the city of Naktamun and the desert that surrounds it. We show just enough of the desert to establish that it's a bad, dangerous place, and thus, it's a blessing that the city is surrounded by the Hekma, the protective barrier that keeps the desert out.
 
@@ -159,7 +159,7 @@ In *Hour of Devastation*, [The Locust God](https://web.archive.org/web/201707240
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/MM20170724_c4oxOqnOFK.jpg)
+![](https://i.ormos.uk/83/b8/83b8c6142a6dbbe8a1b6bd0fd8949f2cdfeef8564b0fc79605f541c159ef4b98.jpg)
 
 Both [Camel](https://web.archive.org/web/20170724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=971) and [Desert Nomads](https://web.archive.org/web/20170724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=960) are from *Magic*'s first expansion, *Arabian Nights*.
 
@@ -173,13 +173,13 @@ We did make sure to have Camels in the *Amonkhet* block as well as making Desert
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/MM20170724_M8cs7fGbab.jpg)
+![](https://i.ormos.uk/47/1b/471b5f7830258989231dc640db2f21db0ed220eb45905347b0dba950777aafdb.jpg)
 
 It also shuts down poison and energy and so many other things I love, but it's important for the game to have various answers to threats. One of the things this card is doing is something we've been thinking about for white, which is pushing more into white's proactive answers to threats. If white can anticipate the metagame, it can preemptively have the right answers. Plus, I love white's answers having answers, so that even once white shuts you down, there are things you can do to address it.
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/MM20170724_LkX54Yjs3K.jpg)
+![](https://i.ormos.uk/b5/26/b52619e7da512307b9509d0a88a9c83b531309427725dced6197e20235a03d10.jpg)
 
 There are five ally multicolor cards in *Hour of Devastation* at uncommon, they just don't have a gold frame. The role that is traditionally filled with gold cards is carried by the five uncommon ally color aftermath cards. Admittedly though, while these fit mechanically into the ally color archetypes, they're a little less directional than the gold enemy uncommons.
 

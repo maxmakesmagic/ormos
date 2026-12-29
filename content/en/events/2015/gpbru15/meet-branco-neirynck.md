@@ -58,7 +58,7 @@ A year ago, Branco Neirynck was relatively unknown to most of the Magic-playing 
 
 "I started playing Magic about eleven years ago with Mirrodin," Neirynck told me. "My brother played the game, and I fell in love with it too. I really enjoyed the time with the group of friends who played the game back then." Nowadays, neither his brother nor those friends play much anymore, but he and his brother still sometimes play an occasional game at family events. "But he's only willing to do that if I don't have countermagic in my deck, " Neirynck laughed.
 
-![](http://media.wizards.com/2015/events/gpbru15/gpbru15_neirynck.jpg)  
+![](https://i.ormos.uk/24/d5/24d5f4f2d6964e9200be59ed2a6ab0c4cb6231a11c8012e705d60f009e7f7606.jpg)\
 *Branco Neirynck*
 
 Neirynck, who is quick to crack a smile, got his first competitive success in 2009 with a win at the Belgian Nationals. "At that time, I was pretty bad at Magic, especially Limited, but my W/B Tokens in Standard was great. [Zealous Persecution](https://web.archive.org/web/20151114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Persecution) was so good against Faeries, and it is still my all-time favorite card. That card changed my life; it allowed me to travel abroad and to meet new friends." Interestingly, Neirynck registered Esper Tokens for the Grand Prix in Brussels, so it appeared that his love for this style of deck had endured.

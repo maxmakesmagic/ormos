@@ -70,11 +70,11 @@ Regional Pro Tour Qualifiers for the upcoming Pro Tour begin this weekend and ca
 
 All players competing in an RPTQ either this weekend or next will receive this event-exclusive deck box along with a promo [Snapcaster Mage](https://web.archive.org/web/20160218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage).
 
-![](http://media.wizards.com/2016/images/daily/OP20160114_Box.png)
+![](https://i.ormos.uk/a6/6b/a66bfb079b3c49161bf0cef9e6fad3cdf09130a2007b1c6648fc305dcffd0b2a.png)
 
 Each Top 16 finisher will earn one of these as well:
 
-![](http://media.wizards.com/2016/images/daily/OP20160114_RPTG-Playmat.png)
+![](https://i.ormos.uk/12/22/1222ef2e38add007d963ba56e9c88737ec33f2c65f96bda96dc8a046dea407d7.png)
 
 And finally:
 
@@ -93,7 +93,7 @@ Oh, and one more thing. We'll start posting RPTQ Top 8 Standard decklists in thi
 
 The Player of the Month has a new home in Organized Play, and we're kicking things off with some 2016 catch-up. January featured four Grand Prix Champions, along with a Super Sunday Series Champion.
 
-![](http://media.wizards.com/2016/images/daily/OP20160218_Duke-Fabriozio.png)
+![](https://i.ormos.uk/48/b6/48b6e22ec30d39a26c852524fda774f2e8a2963f002e1641561f6462d528efd9.png)
 
 *Reid Duke (left) and Fabrizio Anteri*
 

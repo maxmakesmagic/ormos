@@ -78,7 +78,7 @@ render_recovery:
 
 *Dragons of Tarkir* is about the abundance of Dragons: they won their tussle against the khans of yesteryear.
 
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/cardart_08TIcX8wwN.jpg)
+![](https://i.ormos.uk/4e/9f/4e9fd779b171219ff7c77cbff97d1263dbb0ebc34740e23199bc8c983576f036.jpg)
 
 Dragonlord Dromoka | Art by [Eric Deschamps](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric+Deschamps%22%5D)
 
@@ -94,27 +94,27 @@ Meet Dragonlord Dromoka.
 
 When I saw her again I noticed several things:
 
-![](http://media.wizards.com/2015/images/daily/en_HPvXbuVn4L.png)
+![](https://i.ormos.uk/92/a4/92a4b5de808adbda41c663f54d96b5f1509293cc5bef32e65262abeaa2aced71.png)
 
 Elder Dragons are back! The progenitor creature type of Commander has come again, and it makes sense: Dromoka has aged a millennium since the events of *Fate Reforged*. She's both literally and figuratively an Elder.
 
-![](http://media.wizards.com/2015/images/daily/en_7RMgzwKSz9.png)
+![](https://i.ormos.uk/d0/be/d0be8d7a0c1c4f04812bebdd0d23b54297441661ab28b869017bd11fdf9ad026.png)
 
 With a title like "Dragonlord" you know who's in charge. In addition to her aerial ability from before she's added lifelink, and as a 5/7 for just six mana it's an efficient package for beefing up life and battling against others' aerial forces. Many Dragons (and Demons and other flying fatties) across *Magic*'s history are 5/5 or 6/6, putting her impressive 7 toughness up as both a way to make profitable blocking harder on opponents and easier for us.
 
-![](http://media.wizards.com/2015/images/daily/en_dhk2iqzyJa.png)
+![](https://i.ormos.uk/c0/97/c09790741dd54e93e47a86f5976fd6d3ea1622ce0a8ac0b8db4de6ffe8a67976.png)
 
 One of my favorite lines of rules text appears on her as well. Spending six mana, on your commander no less, only to meet [Cancel](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) is a disappointing experience. Against some decks, namely those running mostly Islands, it can happen repeatedly and lead to absolutely frustrating efforts despite all the mana in the world.
 
 Dragonlord Dromoka bows to no opponent here, and with the mana available you'll always muster her support. And it doesn't stop there:
 
-![](http://media.wizards.com/2015/images/daily/en_D21wq3VUuw.png)
+![](https://i.ormos.uk/8f/fb/8ffb293186e6b01c186bceeceef75cb9633235aa0e993d22aa218b70b0dc863b.png)
 
 Once she's on the battlefield, Dromoka goes further to stop opponents' spells altogether on your turn. Unlike [Gaddock Teeg](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg) and [Rule of Law](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rule+of+Law), that limit everyone, or [Teferi, Mage of Zhalfir](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir), that locks everyone but its controller into their own turns, Dromoka only protects your turn. It's still a powerful tool that can set up game-breaking plays (Dragonlord Dromoka into a [Genesis Wave](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) is going to happen somewhere soon!), but the idea is that once she's in—and she'll land thanks to her own ability—your other creatures and spells will resolve too.
 
 She comes for you, and she won't be alone.
 
-![](http://media.wizards.com/2015/images/daily/en_TtA08iCz8H.png)
+![](https://i.ormos.uk/b6/92/b6925bfc9f10fb351c7afd941821f0980962912e07803042f5ba424c2842bed5.png)
 
 *"Dromoka's followers forsake blood ties so that they may join a greater family."* That piece of flavor text gives a little insight into what's going on in *Dragons of Tarkir* (The Dragons won. They rule!) and speaks to exactly what Commander is all about: taking disparate cards, mechanics, and ideas from across *Magic*'s sets to create a greater collection for a larger deck.
 

@@ -100,7 +100,7 @@ I have to admit that I was wrong. I thought [Grand Prix Las Vegas](/en/events/20
 
 As the magnitude of my wrongness continued to mount, I realized that I could not let this occasion pass without actually witnessing the historic event firsthand. I spent the week in California, working out of Sacramento, and decided that instead of flying home on Friday I would adjust my travel plans for a couple of days in Nevada. I preregistered as soon as I knew I was going and was assured a seat in the tournament. I was worried about finding a room and reached out to [Rich Hagon](https://web.archive.org/web/20140419235648/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Rich%20Hagon) and found out that his little playtest group had a room with an extra bed I could nab. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw253_vegas.jpg)  
+![](https://i.ormos.uk/96/2a/962a695e635a7d9b9947f025ced540c841f76cbb1b4966d8ef788bbfa17c7d8d.jpg)
 
 I wanted to get in early on Friday but that was nearly impossible. There was a lot going on in Vegas that weekend, with major poker events, American Ninja Warrior trials (Rich has a great story about this that I am sure he plans to tell on the next European Grand Prix coverage), and a huge electronic music festival. There would be no afternoon Grand Prix Trials for me, and I would be starting the largest card game tournament of all time with zero byes.
 
@@ -185,9 +185,9 @@ As for the ballot, that will be going out to the Selection Committee and Players
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/63/32/63329f40b4ec9bc443762265e8ab19a9a9a3f334663ee7949b9d47d704fc8085.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20140219062636/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130830003104/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2014) 
+![](https://i.ormos.uk/e2/67/e267cb4309b67523d26136c040a9c84772ddbc7efc2bcccaef163f5263a76ac5.jpg) [![](https://i.ormos.uk/af/74/af742e3e2559ac24cfd5c31a4919e2dd979d4529b9eedfba7ef28cdeac761d25.jpg)](https://web.archive.org/web/20140219062636/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) ![](https://i.ormos.uk/0e/60/0e600f68496088b48ff98cee8bbe8823927afca66d04f7614342c80d3a1781d4.jpg) ![](https://i.ormos.uk/bb/40/bb40de021b6748aabcd277f4ac997bb999e81525fe569cde1abceeef2ea11960.jpg) ![](https://i.ormos.uk/1c/ba/1cbab1691336e5bc3382524715316a5963c77b920940cc0475783b9c1c16afc3.jpg) [![](https://i.ormos.uk/08/f6/08f6e62c26c24d5bf4a78c0d7e8f7c8bdab40137bde5f836905ebc6d85345ecc.jpg)](https://web.archive.org/web/20130830003104/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2014)
 
   
   
@@ -196,7 +196,7 @@ As for the ballot, that will be going out to the Selection Committee and Players
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

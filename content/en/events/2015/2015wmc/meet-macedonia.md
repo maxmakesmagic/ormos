@@ -62,7 +62,7 @@ With a population of just above two million, Macedonia certainly was among the s
 
 I didn't need to ask whether the players had known each other before forming this team. Popov and Trajcevski had both been on the Macedonian team in 2013, but they'd been friends long before that. In fact, their connection even predated *Magic*. "The two of us have actually been in primary school together." They'd been part of a group of four friends who started playing *Magic* together.
 
-![](http://media.wizards.com/2015/events/2015wmc/macedonia_build.jpg)  
+![](https://i.ormos.uk/2d/33/2d336260ad0834561cc35b1bcc664c26b8e7297bd1f6b3f1e9db0a69bd3c43cb.jpg)\
 *Team Macedonia, tackling their Team Sealed build for Day Two*
 
 Their third for today's Team Sealed portion, Miki Milevski, joined the Macedonian *Magic* community somewhat later with the release of Odyssey. But it is a small community, in a geographically small country too, and of course all three plus Martin Nanik had known each other for a long time. This also helped with the testing in preparation for the event.

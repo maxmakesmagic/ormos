@@ -76,7 +76,7 @@ Where the flat tundra gave way to the western range of the Qal Sisma, hills rose
 
 Here, at the gateway to Ugin's grave, Grandmother halted their party with a raised hand rather than speech. The fissure dove deep to create a vast canyon cut through ice and rock. What lay at the base of the canyon was concealed by a huge cocoon of spiky rocks dusted with snow and decorated with crackling lines of ice that traced unfathomable runes woven into its surface.
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Crucible-of-the-Spirit-Dragon.jpg)
+![](https://i.ormos.uk/83/3c/833c06183bee85d6c1dfb3bbc488ecf6c07526e7e151806ff4b64297283cd340.jpg)
 
 [Crucible of the Spirit Dragon](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+the+Spirit+Dragon) | Art by: [Jung Park](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJung%5D+%5BPark%5D)
 
@@ -126,7 +126,7 @@ Fec quickly vanished from sight around the curve of the trail while the others h
 
 Grandmother touched her lips to command silence. She led the girls back the way they had come through the debris field, cut through here and there with stands of surviving trees. After about two hundred paces she showed them a nock cut into the trunk of an old juniper. Sliding sideways between the trees, they eased through the foliage and emerged onto a dried-up stream bed. They followed its descent for short ways, slipping and sliding on smooth stones. Grandmother halted beside a large rock half concealed by the thick branches of a medicinal plant called weeping berry. A mark had been carved into the rock: the "claw of Temur," now forbidden by Atarka. She brushed aside the hanging branches to reveal the narrow entrance to a tunnel.
 
-![](https://media.wizards.com/2018/images/daily/eL9ksmaAu9b.png)
+![](https://i.ormos.uk/c7/49/c749fd775abf5f71c2cb3952c38eecca86471b220fd065d2560199aaab9d2d4b.png)
 
 She tapped first Naiva's nose and then Baishya's, the old gesture she'd used to get their attention when they were toddlers. "This knowledge belongs to the whisperers, and to the elders. Never tell anyone else. Do you understand me?"
 
@@ -190,7 +190,7 @@ Grandmother took the antler and set it back among the others. "Fec will have rea
 
 They placed the stones on the ground and followed her into a wide tunnel, the only other outlet. The ceiling sloped down until they had to crawl. Fec's rumbling voice whispered around them, although his words were inaudible. After a pause, as if he was listening, he spoke again in apparent reply. Why was Grandmother spying instead of greeting her kinfolk in the normal manner?
 
-![](https://media.wizards.com/2018/images/daily/cardart_UGF_Formless-Nurturing_Crop.jpg)
+![](https://i.ormos.uk/6f/67/6f678c4d0e9ce1046e88869e13794237b3eeacd5827e3c39360a07ccc40f8a00.jpg)
 
 [Formless Nurturing](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394073) | Art by: [Cliff Childs](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BCliff%5D+%5BChilds%5D)
 
@@ -266,7 +266,7 @@ Baishya said, "It was hard to see her face but I thought she looked like Mevra."
 
 "Of course you aren't." Grandmother grasped a hand of each girl, holding tightly. "But until I figure out why Ugin has sent visions to us now, or if they are even Ugin's visions, you two must stay here."
 
-![](https://media.wizards.com/2018/images/daily/cardart_KTK_Ugins-Nexus.jpg)
+![](https://i.ormos.uk/a6/e1/a6e13417a1af4a767274e0fb9c25c0d558e8010217ed4b1c69b54c67b8bafbec.jpg)
 
 [Ugin's Nexus](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%27s+Nexus) | Art by: [Sam Burley](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 
@@ -338,7 +338,7 @@ A gleaming mist drifted before her eyes, obscuring her vision. Colors twisted li
 
 The air clotted in Naiva's lungs. She fell forward as her vision hazed. With her last conscious breath, she clasped her twin's hand, skin to skin. The magic of the hedrons opened a gate mind to mind. The Spirit Dragon's essence rose like a cliff of ice around her, glittering and impassable. She fell into the vision where Baishya had already plunged.
 
-![](https://media.wizards.com/2018/images/daily/cardart_UGF_Ugin-the-Spirit-Dragon.jpg)
+![](https://i.ormos.uk/d3/a7/d3a7906518c5f44224b4957aaf7bcae51172aa7e3d90253865eec7fe2066309b.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) | Art by: [Chris Rahn](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChris%5D+%5BRahn%5D)
 
@@ -374,7 +374,7 @@ Or at least, this is a story the humanoids often tell as they weave tales about 
 
 He seeks in his mind for the spark that opens the way between worlds. In a wash of invisible, rippling flame, he shifts through a blind, disorienting darkness and, after a moment of stomach-churning unpleasantness, finds himself again floating above the still waters and their mysterious aura of meditative peace.
 
-![](https://media.wizards.com/2018/images/daily/cardart_KTK_Island1.jpg)
+![](https://i.ormos.uk/a5/e9/a5e9476b5408eb931d340e145205be36c0ef6978e1a27dd295ba85e24c5dca22.jpg)
 
 [Island](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386565) | Art by: [Florian de Gesincourt](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BFlorian%5D+%5Bde%5D+%5BGesincourt%5D)
 
@@ -414,7 +414,7 @@ The water waits motionless, calm, and yet expectant, almost aware. Another globe
 
 He walks the planes, wonders and dangers unfolding as he crosses from plane to plane. Tumultuous Zendikar. Moon-haunted Innistrad. Sun-drenched Lorwyn. Sturdy Alara with its mana in perfect balance. Shandalar's verdant flow of magic. And so many more, some vast and saturated with mana, some attenuated shards leached of life and magic both.
 
-![](https://media.wizards.com/2018/images/daily/cardart_PCA_Jund.jpg)
+![](https://i.ormos.uk/60/e2/60e2548c2fdba8f41c39921ed7239c90132766ad4f5310fe826aad90dcb734c8.jpg)
 
 [Jund](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund) | Art by: [Aleksi Briclot](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BAleksi%5D+%5BBriclot%5D)
 
@@ -472,7 +472,7 @@ His words are so heartfelt. Yet he abandons his soldiers, leaving them to pick u
 
 He came to find Nicol, so he follows his twin. They fly across the plains and mountains of Jamuraa and thence across the ocean, passing over other islands and continents. Dominaria is beautiful, wrought with cascading waterfalls and splendid mountain ranges, lush pastures and flourishing forests that breathe life into the air, colorful reefs and sparkling sand-strewn islands. But amid the striking landscape nestles the residue of war: blighted fields, scorched villages, scattered bones. Even the land has been warped by dire magic wielded without thought for its consequences: rivers blocked until the waters flood hapless settlements, canyons gouged through peaceful plains, avalanches burying quiet valleys. Nicol surveys the landscape with a satisfied smile, seeming not to notice any of this horrifying destruction.
 
-![](https://media.wizards.com/2018/images/daily/cardart_M12_Tectonic-Rift.jpg)
+![](https://i.ormos.uk/08/a7/08a71ce63f054c1f22925a3e4889fc4c8f0be60411f416035bf9dce7094bdd1b.jpg)
 
 [Tectonic Rift](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Rift) | Art by: [John Avon](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJohn%5D+%5BAvon%5D)
 
@@ -526,7 +526,7 @@ Nicol blinks but says nothing.
 
 "I don't know why, or how, it happened. Only that I was on Dominaria, facing you, and then, suddenly, I was flung beyond this plane. It shocked me at the time. I was bewildered and confused. But I have since discovered there are many planes, many worlds. They are linked by a shadowy space, a web of darkness to which everything attaches. By moving in and out through the web, I can pass from one world to another. Such wonders I have seen! A hundred worlds I have visited. To rule Dominaria is all very well for a small-minded despot like that old chief who killed our injured sister and believed it made him divine and invincible. But he and his squalid heirs were nothing more than negligible tyrants compared to the eternity and infinity of—"
 
-![](https://media.wizards.com/2018/images/daily/cardart_FD_Crucible-of-Worlds.jpg)
+![](https://i.ormos.uk/f3/9c/f39c817a709c54b18a2c89f90c31cc2c05eb1f7e32baa1567ed159fc4d79ee58.jpg)
 
 [Crucible of Worlds](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=129480) | Art by: [Ron Spencer](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRon%5D+%5BSpencer%5D)
 
@@ -598,7 +598,7 @@ At last, Naiva could take her silence no longer and broke in. "But what does it 
 
 "To pass on a vision to you telling you to come to this grave?"
 
-![](https://media.wizards.com/2018/images/daily/cardart_KTK_tomb-of-the-Spirit-Dragon.jpg)
+![](https://i.ormos.uk/6c/6a/6c6afe74f10cfa3b871202b3a743625f4a728d9d8953adc32848120793af89ae.jpg)
 
 [Tomb of the Spirit Dragon](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+of+the+Spirit+Dragon) | Art by: [Sam Burley](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSam%5D+%5BBurley%5D)
 
@@ -682,7 +682,7 @@ The pregnant woman's laughter filled the canyon, echoing off its high walls unti
 
 A dragon unfolded out of the illusion, so magnificent a creature that the memory of Atarka's might seemed paltry in comparison. He was so big he blocked the sun, allowing its light to limn his form on either side so he shone. Rainbows refracted around him, spilling arcs of color across the sky as if in celebration of his arrival. In shock Naiva stared up at the curved horns familiar to her from the strange memories she'd shared inside the hedron. A gleaming, egg-shaped gem floated between the horns, turning slowly, mesmerizing.
 
-![](https://media.wizards.com/2018/images/daily/cardart_M13_Gem-of-Becoming.jpg)
+![](https://i.ormos.uk/1d/49/1d49b3ba377d4a4982d7ec140c125fc0c399e2410155638f6c5a856cb6d30f46.jpg)
 
 [Gem of Becoming](https://web.archive.org/web/20180801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gem+of+Becoming) | Art by: [Jack Wang](https://web.archive.org/web/20180801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJack%5D+%5BWang%5D)
 

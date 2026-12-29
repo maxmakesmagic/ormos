@@ -66,7 +66,7 @@ Christian Calcano is best known as a fixture on the North American Grand Prix ci
 
 Former Player of the Year Brad Nelson has a reputation as one of the winningest players in Standard Constructed. He's played with a variety of teams over the years, but most recently he ventured across the Atlantic to join up with Team EUreka. He's playing their Red-Green Goggles Ramp deck, which has made quite a stir.
 
-![](http://media.wizards.com/2016/events/ptsoi/r7_calcano_nelson.jpg)  
+![](https://i.ormos.uk/3e/0a/3e0afbc8cf243c9c7132a81b99aeac3aa23a0a65cd033bfc554ee35ab57115fc.jpg)\
 *Two famous American players, globetrotter Christian Calcano and former Player of the Year Brad Nelson, showed how they got as far as they did unscathed in Round 7.*
 
 # The Games
@@ -79,12 +79,12 @@ Nelson sent back his opening seven in the second game, but stayed on six. Both p
 
 Nelson blasted the Planeswalker-in-training with [Dragonlord Atarka](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). Calcano could only buy time with [Reflector Mage](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage). Nelson spent a turn on two [Nissa's Pilgrimage](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage)s and passed. Calcano passed it back. Again, Atarka made her appearance, burning the Mage. Calcano tapped the Dragonlord down with [Bounding Krasis](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis), but that fell to [Fiery Impulse](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse). He replaced it with yet another [Reflector Mage](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage).
 
-![](http://media.wizards.com/2016/events/ptsoi/r7_nelson.jpg)  
+![](https://i.ormos.uk/49/ca/49ca6a3bae679db2a6cb2d029cef5e2d717095edc8b6d2c453b32455c1d03060.jpg)\
 *Nelson's Red-Green Goggles Ramp deck is simply monstrous.*
 
 Nelson brought out [Pyromancer's Goggles](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles). Calcano hit for 2 and passed the turn back. Once again, [Dragonlord Atarka](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) hit play, but Calcano was ready with yet another Krasis and got in for t3 damage on his turn. For a moment, it looked like he might manage to tempo Nelson out. Nelson hit for 8 in the air, but another Krasis attack took him down to 8 life.
 
-![](http://media.wizards.com/2016/events/ptsoi/r7_calcano.jpg)  
+![](https://i.ormos.uk/91/02/9102d32e41db53c6cd2863ef86366ec48dba10fcb7455b07a8153815b26b13e8.jpg)\
 *Calcano sleeved up the deck with a target on its head—Bant Company—this weekend.*
 
 Unfortunately for Calcano, Nelson had found additional action to force things along. He brought out [World Breaker](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker). Calcano risked tapping out for [Collected Company](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), but it did not go well. Nelson surged out a [Fall of the Titans](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Titans) for 8, doubled through the [Pyromancer's Goggles](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles). Calcano nodded and extended the hand in defeat.

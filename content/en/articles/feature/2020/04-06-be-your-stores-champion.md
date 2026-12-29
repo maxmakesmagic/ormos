@@ -77,7 +77,7 @@ To that end, today we have announced that Wizards of the Coast will provide [an 
 
 We also want to share other ways you can be your store's champion.
 
-![](https://media.wizards.com/2020/images/daily/G2BcXAEUSb_v2.jpg)
+![](https://i.ormos.uk/e7/fd/e7fd3d13b1ef574252dc05c3781badb2723bad40756702102b0ec9585e0c2d5a.jpg)
 
 # Consider Preordering *Ikoria* Now
 

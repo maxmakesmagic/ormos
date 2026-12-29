@@ -71,7 +71,7 @@ In Game Two, Dezani and Duterte looked set up to race, Dezani landing the first 
 
 Duterte was able to recoup, however, with a [Liliana, the Last Hope](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope), that returned creature after creature from his graveyard to his hand. Dezani tried to answer, digging through his deck with [Brainstorm](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s and [Ponder](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)s, but came up with nothing but lands. Faced with a [Delver of Secrets](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), then a [True-Name Nemesis](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis), and then a [Deathrite Shaman](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) that he couldn’t find answers for, Dezani’s life total dwindled.
 
-*![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_winner.jpg)*
+*![](https://i.ormos.uk/20/de/20de5e2608f861ff40235d148e955083ef3f158904262af72740d662c2bad4c7.jpg)*
 
 *Duterte took the match 2-0, and the hall behind him erupted in cheers.*
 
@@ -79,29 +79,29 @@ Duterte was able to recoup, however, with a [Liliana, the Last Hope](https://web
 
 Saturday brought another Grand Prix day full of two main events’ worth of excitement, plus the usual Commander camaraderie and very magical mayhem. Once again, players had the opportunity to Brawl with bona fide wizards from Wizards of the Coast and sling spells against their favorite cosplayers and *Magic* personalities.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_planeswalkers.jpg)
+![](https://i.ormos.uk/2c/4a/2c4af153577365489bdcdb3bc95a31ca6af6f7b54ec9816e6db338534c43e8be.jpg)
 
 The Planeswalker Summit at noon brought together incredible cosplay from around the Grand Prix. GP visitors could meet their favorite Planeswalkers or, if they weren’t careful, get immortalized in stone by one ([@AiAmethyst](https://twitter.com/AiAmethyst)).
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_vraska.jpg)
+![](https://i.ormos.uk/73/fe/73fe778088ca6368debe3d2e823bae00be39a534d7496d9757c5e4c7e4887c8d.jpg)
 
 For April King (best known as [@CubeApril](https://twitter.com/CubeApril)), a new card in the upcoming trip to Dominaria meant an opportunity to cosplay one of the most important cards in *Magic*’s history.
 
 “When I was 14, Jaya Ballard's flavor text changed *Magic* from a fun card game into a game that I loved," April tweeted when Jaya Ballard’s new Planeswalker was previewed. “In my late 20s, her *Time Spiral* card brought me back to *Magic*. Without Jaya Ballard, I wouldn't be here today. Seeing her grow into a powerful old woman is a dream come true."
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_jayaclose.jpg)
+![](https://i.ormos.uk/7c/ba/7cbafd2d2e32a949fbe786d2e281b899e823278a2c7d1789a77eae94475f091d.jpg)
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_jayafull.jpg)
+![](https://i.ormos.uk/47/71/47714072084e68ca52a62924375617cb46d310dfb857dac2c50f1b789da30c7a.jpg)
 
 # A Legacy Innovation - Mono-White Soldiers
 
 It’s not every day that Legacy sees a new deck rising to the top of the standings, since many of the format’s most powerful cards and strategies have been around for years. This weekend, however, Chantelle Campbell wowed the Legacy crowd with Mono-White Soldiers that has been on the fringes of Legacy before, but never so firmly in the spotlight.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_chantalle_hand.jpg)
+![](https://i.ormos.uk/24/ab/24ab77642f0bb8ae511e3a504fb5ec75e4f8be288f8b7c11abba24457b83631f.jpg)
 
 In Round 10, Campbell beat her Eldrazi-wielding opponent in game two by casting an [Armageddon](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon), then killing him with a lonely [Recruiter of the Guard](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recruiter+of+the+Guard) over the course of six turns while her [Suppression Field](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Field) kept his Rachet Bombs in check.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_chantalle.jpg)
+![](https://i.ormos.uk/e9/d0/e9d0de0ddcca61b46fe4657ba22f880d7ba5f89a10bbc226724cef0eef344cab.jpg)
 
 In Round 11, Campbell’s Sneak and Show opponent put an Emrakul into play with a [Show and Tell](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell). On the next turn, they went to attach, and Campbell tapped all her lands before sacrificing them to the Annihilator trigger, then used the mana to flash in a [Selfless Squire](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Squire) and attack back for the win on her next turn.
 
@@ -176,7 +176,7 @@ There were lots of familiar faces, including Scarab Gods, [Winding Constrictor](
 
 One of those players was coverage’s own Maria Bartholdi, who started the tournament 5-0 with a take on her favorite Modern deck, Green-White Hexproof. While there aren’t many hexproof creatures running around in Standard right now, Sram sure can draw a lot of cards, and [Adanto Vanguard](https://web.archive.org/web/20180408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adanto+Vanguard) can prove pretty difficult to kill.
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_mariauras.jpg)
+![](https://i.ormos.uk/70/b7/70b7d615d1985032f0c788dd8ef6c83fb7632ca81c458d2b01af0cc22591af5e.jpg)
 
 *Bartholdi’s White-Blue Auras deck features cats getting curious and vampires showing a lot of solidarity.*
 

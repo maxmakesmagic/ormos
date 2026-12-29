@@ -210,7 +210,7 @@ I already talked about this card above, when discussing Narset, but this is a ca
 
 # February Player of the Month: Antonio Del Moral León
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150306_winner.jpg)
+![](https://i.ormos.uk/04/a0/04a0225b35d00e3741b96a17adad1564fae6695c3784b80838f18f5b1aeca104.jpg)
 
 *Pro Tour Fate Reforged Champion Antonio Del Moral León* 
 

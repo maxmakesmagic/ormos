@@ -96,7 +96,7 @@ But before I get to that, there's something I wasn't able to get to last week wi
 
 **Peter Lee**
 
-![Peter Lee](https://media.wizards.com/2019/images/daily/MM20190408_Lee.png)
+![Peter Lee](https://i.ormos.uk/a3/e1/a3e1766c9c3d75b95f2fa570ac15b335602954e17e36feda7e0aa06b9ad93805.png)
 
 Peter is an outstanding tabletop game designer. He got his start at Wizards of the Coast working on the *Dungeons & Dragons* miniatures line. He then went on to work on the roleplaying game. We were lucky to get him for a while working on *Magic*. This was his first time on a Vision Design team, but he was on the Set Design teams for *Dominaria* and *Ravnica Allegiance*. He's probably best known by *Magic* players as the lead designer of the *Explorers of Ixalan* board game. Peter was my "strong second" on this set, managing the card file. This set was a bit of baptism by fire for Peter, as he'd never done vision design before, but he was a natural and added a great deal to the set.
 
@@ -104,7 +104,7 @@ Peter is an outstanding tabletop game designer. He got his start at Wizards of t
 
 **James Wyatt**
 
-![James Wyatt](https://media.wizards.com/2019/images/daily/MM20190408_Wyatt.png)
+![James Wyatt](https://i.ormos.uk/87/11/87111687a3b941fca85d5a241f53e01920de10a9bf963493d74018aee6646b50.png)
 
 James was the creative liaison for *War of the Spark*. As I explained last week, this is what we're referring to as an "event set" in that the driving force behind the design was not realizing a world but rather bringing to life an event. Because of this, the story integration was at a level we'd never done before and it required a lot of work from James. I remember many meetings where we were trying to up the number of planeswalkers in the set and we were going, "James, who else could we have here? Could so and so be here?" James would always make his best guess then go and check with the rest of the Creative team. If you enjoy all the creative integration in *War of the Spark*, James was a big part of helping it all come together (as was Doug Beyer, who was the story architect of the Bolas arc).
 
@@ -112,7 +112,7 @@ James was the creative liaison for *War of the Spark*. As I explained last week,
 
 **Dave Humpherys**
 
-![Dave Humpherys](https://media.wizards.com/2019/images/daily/MM20190408_Humphreys.png)
+![Dave Humpherys](https://i.ormos.uk/08/75/08756e505a7e63d01692a48e1a1d92e1c2f6f82643cff70de6054397fff3a7a3.png)
 
 Dave was the set design lead for *War of the Spark,* and he always likes being on the Vision Design teams of the sets he leads. (This has become something we now ask of all our set design leads.) Dave likes to have a lot of input into the mechanics during vision design and then tends to keep them throughout set design. All the mechanics in *War of the Spark*, for example (proliferate, amass, and all the planeswalker variation) were created and/or added in vision design. As the set design lead, Dave's responsible for looking forward and making sure that all the components and tools we're creating in vision design will be able to be properly put together to make a fun, cohesive, and balanced set. I've worked a lot with Dave, and it's always a treat.
 
@@ -120,7 +120,7 @@ Dave was the set design lead for *War of the Spark,* and he always likes being o
 
 **Ken Nagle**
 
-![Ken Nagle](https://media.wizards.com/2019/images/daily/MM20190408_Nagle.png)
+![Ken Nagle](https://i.ormos.uk/01/49/014985b1c6d741d36aadc893834b508918cc55eff94d069780af39bc1b8bd344.png)
 
 Ken started the design as my "strong second," but he was needed on another project two months in and had to leave the team. Ken and I have worked together extensively over the years, and it's always a pleasure to have him on a design team. The first few months of *War of the Spark* design were pretty out there (more on this next week), and Ken was always along for the ride.
 
@@ -128,7 +128,7 @@ Ken started the design as my "strong second," but he was needed on another proje
 
 **Jackie Lee**
 
-![Jackie Lee](https://media.wizards.com/2019/images/daily/MM20190408_Lee2.png)
+![Jackie Lee](https://i.ormos.uk/23/8c/238c21954aed41eff6434190425eb2b1d80472f01c1491820382fbc4da2c89a3.png)
 
 Jackie swapped in for Ken when he had to leave the team. My favorite thing about working with Jackie is that she has strong opinions that usually stem from a very different vantage point from my other designers. She always brings up things I hadn't thought about and makes me answer questions that might have never been asked otherwise. Jackie, in particular, had a lot of strong opinions on planeswalkers that helped us in figuring out how to add so many to the set.
 
@@ -136,7 +136,7 @@ Jackie swapped in for Ken when he had to leave the team. My favorite thing about
 
 **Mark Rosewater (lead)**
 
-![Mark Rosewater](https://media.wizards.com/2019/images/daily/MM20190408_Rosewater.png)
+![Mark Rosewater](https://i.ormos.uk/99/53/9953a66f23a24e1370345f7290ca28e6c7ee5b72da68c1482993dbf8468069c2.png)
 
 This was my 27th design lead, but it was unlike any design team I'd led before. The distance from where we started to where we ended up might be the greatest distance of any set I've worked on. As for the bio stuff, it's me. You all know me. By now, many of you probably know more about my past than I remember. (My youngest daughter was once corrected about my height was by a fellow student who was a fan.)
 

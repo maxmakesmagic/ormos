@@ -153,7 +153,7 @@ The key card to this strategy is [Appeal // Authority](https://web.archive.org/w
 
 I think that the deck, as constructed, is very good for the metagame we saw at the Pro Tour. It has enough lifelinkers and raw power to beat Ramunap Red (if they don't have [Rampaging Ferocidon](https://web.archive.org/web/20171110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Ferocidon), it becomes very hard for them to win, and if they do, then you just have a normal game of *Magic*), and the creature swarm plus pump focus is excellent against Temur. In fact, I believe Eduardo beat five different Temur decks throughout the course of the tournament. If you expect the metagame in your area to be similar to the one seen at the PT, then I think this is a very good deck to try.
 
-![Merfolk Branchwalker](https://media.wizards.com/2017/images/daily/cardart_XLN_Merfolk-Branchwalker.jpg)
+![Merfolk Branchwalker](https://i.ormos.uk/a4/b3/a4b3654adf826734fd1d9e05189fe97927893492d11cd5acc96f070c76c35872.jpg)
 
 [Merfolk Branchwalker](https://web.archive.org/web/20171110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Branchwalker) | Art by [Kieran Yanner](https://web.archive.org/web/20171110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 

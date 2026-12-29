@@ -67,7 +67,7 @@ I remember seeing him around at Pro Tour Qualifiers and Grand Prix in the late 2
 
 We shared a hostel at Pro Tour Paris 2011. The format was Standard, *Zendikar* through *Mirrodin Besieged*. I showed up with a mopey Mono-Black Vampires deck. Korey showed up with a White-Blue [Squadron Hawk](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), [Stoneforge Mystic](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic), and [Jace, the Mind Sculptor](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) deck that he built independently of the big teams. Dubbed Caw-Blade, it became known as one of the strongest decks Standard has ever seen.
 
-![](http://media.wizards.com/2018/events/ptrix/mcduffie.jpg)  
+![](https://i.ormos.uk/c6/f5/c6f5bc997b6275f38f0cc2905592a60e430b7c700027e1def1a92c3e2e8e41bf.jpg)\
 *Group photo from Pro Tour Paris during Tom Ross and Korey McDuffie's trip to the city for the event.*
 
 I remember walking around France with Korey, both of us not knowing a lick of French other than "Parlez vous Anglais?" and hoping the locals would say yes. We visited The Louvre not really knowing the beauty we were looking at. I don't remember a single thing about the museum. I only remember how happy we all were to travel in good company. We didn't know how lucky we were to travel the world playing *Magic*.

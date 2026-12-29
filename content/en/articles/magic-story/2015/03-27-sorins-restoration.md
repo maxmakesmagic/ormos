@@ -94,7 +94,7 @@ Tarkir.
 
 Sorin winced at the sun's grotesque glare as if someone had stabbed him. A merciful shadow swept across him as a four-winged dragon sailed over the dry steppe, its outline rimmed in gold sunlight. But then the heat of the steppe closed in on him again. He pulled a hood up over his head. This world was nothing like his chilly Innistrad, but there was a task at hand. He needed to find someone—someone who was very possibly dead.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Plains251.jpg)
+![](https://i.ormos.uk/5d/ea/5dea76716bed54fc4c71096c8771eddc4f3f4f6d5b6ac5a9af2c70a402d301fd.jpg)
 
 [Plains](https://web.archive.org/web/20150327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394650) | Art by [Sam Burley](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Sam+Burley%22%5D)
 
@@ -108,7 +108,7 @@ Distant, snow-capped peaks stretched along the northern horizon. A single peak s
 
 The trek toward the spiraling rock led Sorin into cooler air. After a number of days, the land under his boots became ice and snow. An old animal trail led him deep into the mountain wilderness, and the shaggy dragons above breathed gouts of green-tinged fire rather than thunderbolts.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SavageVentmaw.jpg)
+![](https://i.ormos.uk/fd/97/fd975f9cef40e575b523686ef16cdb6e4ef33e4c79241b7174ca00d713636f64.jpg)
 
 [Savage Ventmaw](https://web.archive.org/web/20150327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Ventmaw) | Art by [Slawomir Maniak](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir+Maniak%22%5D)
 
@@ -122,7 +122,7 @@ A party of warriors encircled Sorin, wielding spears and sharpened bone-clubs. T
 
 The lead warrior spoke again. "Your head will decorate a spear tonight."
 
-![](http://media.wizards.com/2015/images/daily/cardart_AtarkaBeastbreaker.jpg)
+![](https://i.ormos.uk/d2/3d/d23dc40894892016e4c5a00b1e8fd9ac086a0f7e4d3a7a21fbc48b61c10ad346.jpg)
 
 [](https://web.archive.org/web/20150327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka+Beastbreaker)Atarka Beastbreaker | Art by [Johannes Voss](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Johannes%20Voss%22%5D)
 
@@ -150,7 +150,7 @@ Sorin and his enthralled guide trekked along the narrow trails and icy crags in 
 
 The thrall nodded. "Dragonlord of my clan."
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordAtarka.jpg)
+![](https://i.ormos.uk/bb/40/bb4059f5e6579b8a8df024e13887342c1e3fee3b88e4d71832e23c63a6f245b7.jpg)
 
 [](https://web.archive.org/web/20150327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka)Dragonlord Atarka | Art by [Karl Kopinski](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl%20Kopinski%22%5D)
 
@@ -172,7 +172,7 @@ Sorin looked down.
 
 Hedrons.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CrucibleoftheSpiritDragon.jpg)
+![](https://i.ormos.uk/66/56/66563d53779acbb10616c2736feb8eeb7a6ab282090ef7d9e06b2cabcd484829.jpg)
 
 [Crucible of the Spirit Dragon](https://web.archive.org/web/20150327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+the+Spirit+Dragon) | Art by [Jung Park](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jung+Park%22%5D)
 
@@ -198,7 +198,7 @@ Sorin unsheathed his sword and pointed it down at the dragon's resting-place. He
 
 Sorin thrust his sword into the air and shouted an ancient word of unmaking. The hedron shard crumbled to dust, and the cocoon began to crack. Stone surfaces broke and slid, and the structure fell in on itself.
 
-![](http://media.wizards.com/2015/images/daily/cardart_HavenoftheSpiritDragon.jpg)
+![](https://i.ormos.uk/26/c1/26c19e888beedb768d26f384c5e4b4d844887dee48f646e40e41a219a0cf1bba.jpg)
 
 [](https://web.archive.org/web/20150327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haven+of+the+Spirit+Dragon)Haven of the Spirit Dragon | Art by [Raymond Swanland](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Raymond%20Swanland%22%5D)
 
@@ -216,7 +216,7 @@ He turned his head toward Sorin. There was a strange twist to his neck—it was 
 
 Sorin didn't know what to make of the question. A battle between dragons had been part of the oracle's visions—perhaps it was the ancient Planeswalker Nicol Bolas that Ugin had faced. Not Nahiri, then. "Did he do this to you?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_UgintheSpiritDragonFRF.jpg)
+![](https://i.ormos.uk/14/25/1425467e80d95c5b3eff54afd2f6eec19b08952b3549d6eac03595901b16411f.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) | Art by [Chris Rahn](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D)
 
@@ -238,7 +238,7 @@ Sorin looked at the horizon. "Planeswalkers. And a series of childish errors at 
 
 Sorin had traveled to Zendikar to meet the young elf Planeswalker Nissa, a native of the world of Zendikar. He and Nissa had struggled over whether to free the Eldrazi. Nissa chose to release them, thinking it would spare her world—and it hadn't.
 
-![](http://media.wizards.com/2015/images/daily/D12_Load_Screen5.jpg)
+![](https://i.ormos.uk/42/ce/42ce81a67319e2e856af8da883089ee1121ce81fdc7d1f6180ccac39798ddcc4.jpg)
 
 "What would have led Planeswalkers to do this?" Ugin seemed to be asking himself more than Sorin.
 
@@ -252,7 +252,7 @@ Sorin saw Ugin's eyes wander to the ground, searching for his next thought. Sori
 
 Ugin's eyes swiveled back to Sorin. "Where is the hedron mage? Where is Nahiri?"
 
-![](http://media.wizards.com/2015/images/daily/cardart_NahiritheLithomancer.jpg)
+![](https://i.ormos.uk/de/85/de85a52302ff0cf1f1dd34fcfe1488f7adec3d737bf50c04874529dd59951d81.jpg)
 
 [Nahiri, the Lithomancer](https://web.archive.org/web/20150327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Lithomancer) | Art by [Eric Deschamps](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric+Deschamps%22%5D)
 
@@ -274,7 +274,7 @@ Ugin's neck pleats fanned in irritation. "Speak facts, you vague thing. She's de
 
 "Of course it's crucial," Ugin said. "Your blood magic is great, as is my knowledge of the dwellers of void. But none of our efforts can be made permanent without the lithomancer." Ugin curved his body, bringing his head down close to Sorin's, like a bird regarding a worm with its great eye. "Let me be clear. It must be the three of us. Whatever petty tiff you've had with her, or whatever matter it is you're hiding from me, resolve it. I do not wish to see your face without hers."
 
-![](http://media.wizards.com/2015/images/daily/cardart_SoulSummons.jpg)
+![](https://i.ormos.uk/b4/40/b440f577bfcdab53576a42743b1a6c936f37b797345e4069f07d600a8d0fd238.jpg)
 
 [Soul Summons](https://web.archive.org/web/20150327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Summons) | Art by [Johann Bodin](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Johann+Bodin%22%5D)
 

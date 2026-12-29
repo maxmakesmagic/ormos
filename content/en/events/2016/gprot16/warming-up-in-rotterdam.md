@@ -67,7 +67,7 @@ Having Grand Prix Rotterdam in the same city as the 2016 World Magic Cup is pret
     *   Maciej Janik — WMCQ#1 Winner
     *   Piotr Głogowski — WMCQ#2 Winner, 1 GP T8
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_WarmingUpPoland.JPG)
+![](https://i.ormos.uk/74/2c/742c254105091148fd154c1e803c884fd24e3292a3749dffea736cefeb9166d6.jpg)
 
 The Poland National Champion, Grzegorz Kowalski, very nearly made Platinum in the past season and has cashed every single Pro Tour since Pro Tour Oath of the Gatewatch. To further demonstrate that the Polish are great at putting up fascinating winning streaks, Maciej Janik is another of Poland's best. During the 2014 – 2015 season, put up not one, not two, but three consecutive X-5 finishes!
 
@@ -78,7 +78,7 @@ Just on the back of these three performances alone, that was more than enough to
     *   Geoffrey Martinelle — WMCQ#1 Winner
     *   Artur Queriroz — WMCQ#2 Winner
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_WarmingUpLuxembourg.JPG)
+![](https://i.ormos.uk/81/ca/81ca78f4c44225a73b70f52e5e8bd392838ca706b6e6d970b7bf046bd90c1833.jpg)
 
 Steve Hatto might be a familiar name to you if you've been paying close attention to Standard. Known for designing and popularizing White-Blue Flash, he is not only the current leader for Standard Master, but also Luxembourg's National Champion. He leads the first and second WMCQ winners, Geoffrey Martinelle and Artur Queriroz.
 
@@ -101,7 +101,7 @@ Currently sitting at 6-0, Hatto is naturally very proud of his team!
     *   Toru Takeshita — WMCQ#2 Winner, 1 GP T8
     *   Kenji Tsumura — WMCQ#3 Winner, 6 PT T8s, 13 GP T8s
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_WarmingUpJapan.JPG)
+![](https://i.ormos.uk/24/73/247363dd66990cc061e177cac3b51e9f3a2de50d059be414b5e03a22011dcf23.jpg)
 
 The most formidable team on this list, however, has to be the Japanese team.
 
@@ -118,7 +118,7 @@ As a matter of fact, that exact team arrived in Rotterdam regardless, even when 
     *   Yu Yin — WMCQ#2 Winner, 1 GPT8
     *   Li Ang — WMCQ#3 Winner
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_WarmingUpChina.jpg)
+![](https://i.ormos.uk/4f/8b/4f8b92b6899cd02861672650885d71d78b32a1efc9ba02599062b1f325e0639a.jpg)
 
 An interesting scenario occurred in China as well. Five-time Grand Prix Top 8 competitor Liu Yuchen won WMCQ#1 and then went on to secure National Champion. Hence, his slot was passed down to Ding Yi, who came in 2nd place at that WMCQ. Liu approached Ding and expressed interest in attending Grand Prix Rotterdam. However, due to work commitment, Ding had to say no.
 

@@ -88,7 +88,7 @@ Sidisi'd Pet was Ross's morph, netting him three life thanks to the Equipment bu
 
 In the second game, Zhao led the way again but off of a mulligan to five cards. While [Trail of Mystery](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trail+of+Mystery) promised to supply Zhao with the lands he wanted, Ross had the time to set up an [Abzan Falconer](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer) using its outlast ability, and a morph. While Ross's morph paired off in a trade with Zhao's, Ross followed up with [Ivorytusk Fortress](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivorytusk+Fortress).
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_zhao.jpg)
+![](https://i.ormos.uk/cf/57/cf576378cf2eec2f24739bbb200152b1d6aa167718ae44600b213b287ad6d6d3.jpg)
 
 *Starting with just five cards put Kevin Zhao at a distinct disadvantage in the second game.* 
 

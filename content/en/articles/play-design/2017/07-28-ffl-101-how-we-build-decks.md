@@ -81,7 +81,7 @@ The example we'll use today is [Hazoret's Undying Fury](https://web.archive.org/
 
 We ask this question first because we want to find the strongest thing to do with the card. There are lots of ways to build around cards, but finding the craziest, most powerful combos is the first thing to look for. Most of the time, the most powerful thing to do is also the least consistent, especially in Standard with a limited card pool. For example, [Brood Monitor](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Monitor), [Zulaport Cutthroat](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat), and [Eldrazi Displacer](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) is an infinite combo in Standard, but it's inconsistent, takes three cards to complete, and is easy to disrupt.
 
-![Hazoret's Undying Fury](http://media.wizards.com/2017/images/daily/cardart_HOU_Hazorets-Undying-Fury.jpg)
+![Hazoret's Undying Fury](https://i.ormos.uk/29/aa/29aae9e23ac1abb2275c6e5e3336e78e4010a5528bbcce5dea5a2bc7d357d4a5.jpg)
 
 [Hazoret's Undying Fury](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret%27s+Undying+Fury) | Art by [Victor Adame Minguez](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bVictor%5d+%5bAdame%5d+%5bMinguez%5d)
 
@@ -165,13 +165,13 @@ This pretty much sums up our thought process when building around a specific car
 
 In the Pit (our work and play space), we often have discussions about random things, and in a recent discussion we wondered when the most Pro Points per square foot had been gathered in a single location. This reminded Dan of an occasion when a lot of Pro Points were packed into one area. At Patrick Chapin's wedding in 2013, the invite list naturally included a significant number of Pro Tour attendees from throughout the years. They took a group picture, and the calculated Pro point total was 5,907!
 
-![](http://media.wizards.com/2017/images/daily/KuqMlaaqF4.jpg)
+![](https://i.ormos.uk/98/aa/98aa1e44bc965a1a48fc3950c553855adef82da77265d84225296a063bd2e376.jpg)
 
 This week, Play Design members Dan Burdick and Andrew Brown are in Kyoto, Japan, for Pro Tour *Hour of Devastation* and have been visiting many of the Pro Teams to learn about their experiences testing the new formats. One of the first stops was team Puzzle Quest. Everyone knows this legendary squad includes towering greats of *Magic*. Their stature in Pro Tour history happens to correlate with their size in real life: Jon Finkel, William Jensen, Jelger Wiegersma, Shahar Shenhar, and Reid Duke are all well over six-feet tall.
 
 However, their testing space wasn't quite as large as their accomplishments. Japanese architecture and design are amazing, but the apartments aren't exactly known for their spaciousness. The team used every inch of their playing space.
 
-![This season's Team Puzzle Quest](http://media.wizards.com/2017/images/daily/PD20170728_Puzzlequest.jpg)
+![This season's Team Puzzle Quest](https://i.ormos.uk/b6/f7/b6f75805411a2b12203e2c3be797fe4507fcfb26fa9f5cf14f8b03984fd7e2b6.jpg)
 
 *Team Puzzle Quest cramming for Pro Tour* Hour of Devastation.
 

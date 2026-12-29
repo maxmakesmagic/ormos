@@ -56,7 +56,7 @@ After fifteen rounds of Standard, only eight competitors could continue on. Meet
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmil18/sullivan.jpg)
+![](https://i.ormos.uk/ba/ee/baeeddfdde543d3cd39ae87d33f75aeff935bbb455697708d4d6a95066d5fd99.jpg)
 
 **Name:** Adrian Sullivan
 
@@ -118,7 +118,7 @@ FIRST PT INVITE
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmil18/hicks.jpg)
+![](https://i.ormos.uk/c6/d5/c6d58ec8c26634f0e3d473225a618572d7bcd4cf795e992b5742751bd410b243.jpg)
 
 **Name:** Jackson Hicks
 
@@ -148,7 +148,7 @@ Should put me at Silver level pro and get me back on the Pro Tour.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmil18/manfield.jpg)
+![](https://i.ormos.uk/44/99/44991a19786203bd435ebe64460b21b0911d8a61c027c4b59598dc82a8e41f89.jpg)
 
 **Name:** Seth Manfield
 
@@ -208,7 +208,7 @@ It's been a goal of mine for years. It means a lot to achieve.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmil18/tilk.jpg)
+![](https://i.ormos.uk/dd/b7/ddb757926bc1a39c86f035c01d9f32c30619d3220b82666be8a26f9562685be2.jpg)
 
 **Name:** Jake "FirstFNM" Tilk
 
@@ -268,7 +268,7 @@ It takes me Bronze, that gives me two byes at future GPs.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmil18/turtenwald.jpg)
+![](https://i.ormos.uk/11/cb/11cb177c5e0805ee07a5376a9ed4ca319afa99f1307d37298d8d99e299149fa2.jpg)
 
 **Name:** Owen Turtenwald
 

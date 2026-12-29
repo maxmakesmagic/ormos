@@ -145,4 +145,4 @@ With one big attack, Josh Utter-Leyton earned $25,000, Platinum status in the Pr
 
 Congratulations once again to Josh Utter-Leyton on a fantastic performance all weekend!
 
-![](http://media.wizards.com/2017/events/mtgochamp16/wrapter_winner.jpg)
+![](https://i.ormos.uk/06/aa/06aa5fb88bc6e7fb412fa21666deb31d38c448d8f07e4db9055576a5a0a68140.jpg)

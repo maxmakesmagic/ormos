@@ -76,7 +76,7 @@ render_recovery:
 ---
 Whether you're physically carrying a suitcase of decks or avidly cranking out drafts online, *Dragons of Tarkir* is finally here in all its incarnations.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FateForgotten.jpg)
+![](https://i.ormos.uk/74/9b/749bbbf4c8c75dd29c5031bb8641fa20ce114e9a031b0b9c7852f4b6e7647f70.jpg)
 
 [Fate Forgotten](https://web.archive.org/web/20150409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Forgotten) | Art by [Cliff Childs](https://web.archive.org/web/20150409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff%20Childs%22%5d)
 

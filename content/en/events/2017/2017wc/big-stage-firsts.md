@@ -56,7 +56,7 @@ A field of only 24 players and the largest prize pool yet offered at a *Magic* e
 
 Lucas Esper Berthoud, Christian Calcano, Kelvin Chew, Gerry Thompson, Javier Dominguez, Sebastian Pozzo, Donald Smith, and Ken Yukuhiro are all competing in their first World Championship this year. Their numbers include two Pro Tour champions, the season's Constructed Master, and five of the top Pro Point earners in 2016-17.
 
-![](http://media.wizards.com/2017/events/2017WC/smith_1sttime.jpg)  
+![](https://i.ormos.uk/29/b9/29b9ccda884bca3ff0a4a075f392994d26f6565d591ee3fa0954b76acb020775.jpg)\
 *Donald Smith* 
 
 Donald Smith played in his first Grand Prix just two years ago, at Grand Prix Las Vegas, where he placed 22nd. His first Pro Tour came a few months later, with *Battle for Zendikar* in Milwaukee, Wisconsin. 
@@ -73,7 +73,7 @@ Smith's expectations for the tournament are low, tempered by where he sees himse
 
 Whether it's at the Pro Tour or the World Championship, Smith said, "I just want to impress the people and have some good games."
 
-![](http://media.wizards.com/2017/events/2017WC/calcano_1sttime.jpg)  
+![](https://i.ormos.uk/e8/76/e876840db4cd8c757da1c8ee17dd556843b82314602a0b4d86c1d6387ed5db60.jpg)\
 *Christian Calcano* 
 
 Like Smith, Christian Calcano qualified for the World Championship via an at-large spot for top Pro Point earners. Though Calcano has been a long-time fixture on the Pro Tour and Grand Prix scene, where his hard work and dedication have made him a role model for many up-and-coming players, the scale of the World Championship isn't lost on him.
@@ -88,7 +88,7 @@ But for all its differences, Calcano can see in the World Championship a tournam
 
 "There was a little bit of nerves as I was coming here this morning, but I've played against all these guys," Calcano said. "We're all just playing *Magic*." 
 
-![](http://media.wizards.com/2017/events/2017WC/chew_1sttime.jpg)![](http://media.wizards.com/2017/events/2017WC/yukuhiro_1sttime.jpg)![](http://media.wizards.com/2017/events/2017WC/dominguez_1sttime.jpg)  
+![](https://i.ormos.uk/9d/10/9d104de0e0b9745766ab0e66b7df7b0459cc9e51b9f67d99714b4fc6c2e78710.jpg)![](https://i.ormos.uk/42/d2/42d2a1269644388087a5446795d9a24ddc3668521c3c828104319a719b43c55f.jpg)![](https://i.ormos.uk/78/9e/789ead94de99bd530dc85d514b23f46f24c171a7aac1656ce902c2da9e47c7eb.jpg)\
 *Kelvin Chew, Ken Yukuhiro, and Javier Dominguez* 
 
 Kelvin Chew, from Singapore, also had a year of firsts. He raised his first Grand Prix trophy in Beijing and, buoyed by that win and consistent Pro Tour finishes, hit Platinum for the first time as well.
@@ -101,7 +101,7 @@ Ken Yukuhiro of Japan and Javier Dominguez of Spain round out the list of new Wo
 
 Dominguez is a two-time Grand Prix champion, with two near-misses on Pro Tour Top 8s, coming in ninth at Pro Tours *Battle for Zendikar* and *Hour of Devastation*. Even though he's a full-time *Magic* pro, Dominguez feels like an underdog coming into the World Championship, and while he's working and hoping for the best, his goal is to finish the tournament with a winning record. 
 
-![](http://media.wizards.com/2017/events/2017WC/thompson_1sttime.jpg)![](http://media.wizards.com/2017/events/2017WC/berthoud_1sttime.jpg)  
+![](https://i.ormos.uk/d4/18/d41848d6aae66cfcefae9d7636abfbd0cca29cc7d0eac8d976dd76c77149d3ab.jpg)![](https://i.ormos.uk/38/75/387549f4a941ced8538aff338bcbbb61b38a541bd16e0f45969e8e58a411300c.jpg)\
 *Gerry Thompson and Lucas Esper Berthoud* 
 
 Gerry Thompson is another Pro Tour regular who counted himself happy to stay consistently qualified for *Magic*'s top tournaments. Then his victory in Nashville, at Pro Tour *Amonkhet*, catapulted him into both Platinum player status and a spot in the World Championship. It's a surprise, but he's thrilled to be here. 
@@ -118,7 +118,7 @@ While Berthoud's qualification came as a surprise, the World Championship has fa
 
 Though the World Championship has played a big role in pulling Berthoud into competitive *Magic*, he's also realistic about the time he's able to commit to practicing. With a job he enjoys, Berthoud spends more hours than full-time pro players balancing a full schedule. For this event, he struck a balance that involved getting up at four in the morning to squeeze in a few hours of practice and adapting his testing regimen to try out more decks. 
 
-![](http://media.wizards.com/2017/events/2017WC/pozzo_1sttime.jpg)  
+![](https://i.ormos.uk/21/36/2136043909e3b6b60005fbfa28d68f5098836faace90a222e1e16440f2f19cd7.jpg)\
 *Sebastian Pozzo* 
 
 The early tournaments of Argentinian player Sebastian Pozzo's return to competitive *Magic* in 2014 were marked by reasonable Constructed records marred by bad draft after bad draft, but with help from other prominent South American players and members of DEX Army, Pozzo honed his Limited game and began the season with the goal of playing in every single Pro Tour. 

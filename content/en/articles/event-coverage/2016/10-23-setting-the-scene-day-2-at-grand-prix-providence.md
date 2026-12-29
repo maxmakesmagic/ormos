@@ -62,12 +62,12 @@ It's now a known quantity in Standard, and we'll know by tonight if the deck can
 
 Four accomplished pros, all with their sights set on winning the tournament. Can all four make the Top 8, or will the wheels fall off for one or more?
 
-![](http://media.wizards.com/2016/events/gppro16/u_The_Group_%28minus_Cuneo%29.jpg)
+![](https://i.ormos.uk/f4/38/f438b5455df62e6093c38cdb5a4c007c4b63005207b9aff0747d1597540987a4.jpg)
 
 # Zachary Kiihne Chasing the Pro Tour
 
 Then there's Zach Kiihne. Standing amongst a group with decades of Pro Tour experience and titles to their names, the Concord native stood tall despite having exactly zero Pro Tour games to his name.
 
- **![](http://media.wizards.com/2016/events/gppro16/u_Zachary_Kiihne.jpg)** 
+ **![](https://i.ormos.uk/cc/08/cc0811e27685fb5acc3ec80a19cc123a30957830df1845c07d499e5c7c2ea323.jpg)**
 
 Not that he hasn't been close. Multiple tournaments have left Kiihne one game short of qualifying, and with a perfect start at Grand Prix Providence he has his best chance yet to lock up his first qualification.

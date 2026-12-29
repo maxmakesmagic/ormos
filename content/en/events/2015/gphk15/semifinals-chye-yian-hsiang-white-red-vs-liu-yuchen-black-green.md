@@ -68,7 +68,7 @@ Chye curved out perfectly with [Anointer of Champions](https://web.archive.org/w
 
 Liu spent his fourth turn to kill [Iroas's Champion](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iroas%27s+Champion) with [Wild Instincts](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Instincts), but took seven from the ensuing attack. Chye's next attack was lethal, with the help of [Enshrouding Mist](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enshrouding+Mist) for "exactsies".
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Semi_Chye.jpg)  
+![](https://i.ormos.uk/02/7d/027d2aa6cbabfe29334e90074695e495913d30afcbe74ac2f8f3ca2b09b7230e.jpg)\
 *Chye Yian Hsiang quickly takes the first game, and is just another win away from advancing to the finals.*
 
 **Chye Yian Hsiang 1 - Liu Yuchen 0**
@@ -81,7 +81,7 @@ Chye was forced to take a mulligan and Liu was able to quickly pressure Chye wit
 
 Despite having [Pia and Kiran Nalaar](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+and+Kiran+Nalaar), that was no match for an angry Rhino. Using a second copy of [Wild Instincts](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Instincts) to kill the Legendary creature, Liu was able to deal the killing blow with the help of [Titanic Growth](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth). That's 10 trampling damage in one fell swoop!
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Semi_Liu.jpg)  
+![](https://i.ormos.uk/d5/7c/d57cf011c7274d6ab7b08ba686978ac8fbb97efc55e77b40bfa01ad08eb4570a.jpg)\
 *Liu Yuchen ties things up with a 10/10 Rhino!*
 
 **Chye Yian Hsiang 1 -Liu Yuchen 1**

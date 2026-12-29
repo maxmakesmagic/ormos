@@ -71,7 +71,7 @@ Granted, they rarely stay that size for long. [Thalia's Lieutenant](https://web.
 
 Whoever you root for, it's hard to go wrong in this one. Prior to the match, Thompson said he'd always been a fan of Dominguez, and Dominguez recalled a time when Thompson was friendly toward him before he hit the big time. Basically, it was the friendliest pre-game conversation not involving Reid Duke I've ever heard.
 
-![](http://media.wizards.com/2018/events/ptrix/qf_dominguez_thompson.jpg)  
+![](https://i.ormos.uk/03/ea/03ea280341ed155c190a13825029190e4e3eb1688f5f9edf0e83b5e6959cc973.jpg)\
 *With Javier Dominguez and Gerry Thompson being well known as friendly faces on the Pro Tour, it was hard to pick one to cheer for. So uh…can we cheer for both of them?*
 
 With two players like this, let's face it. We all win.
@@ -98,7 +98,7 @@ So here we were, [Meddling Mage](https://web.archive.org/web/20180204000000/http
 
 [Fatal Push](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) eliminated a [Noble Hierarch](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), clearing the way for Thompson to land [Bedlam Reveler](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler) followed by a [Young Pyromancer](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer). The board was Thompson's for the moment.
 
-![](http://media.wizards.com/2018/events/ptrix/qf_dominguez.jpg)  
+![](https://i.ormos.uk/5f/a5/5fa58e7cc07240358327b367e6689efb5cf0eb5576bfb5d9521bfb462a55c6d0.jpg)\
 *Dominguez remains one of the most animated players on the Pro Tour, agonizing over every possible play and decision in his games.*
 
 "I never had a [Lightning Bolt](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)," Thompson whispered, like a man who had gotten away with something.
@@ -139,7 +139,7 @@ His draws did yield some pretty powerful tools for climbing that hill. [Thalia's
 
 Then it was Thompson's turn to hit back. [Thoughtseize](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) gained him two more tokens and stripped a [Meddling Mage](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage). [Liliana of the Veil](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) started attacking hands, and [Bedlam Reveler](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler) even got to attack.
 
-![](http://media.wizards.com/2018/events/ptrix/qf_thompson.jpg)  
+![](https://i.ormos.uk/7b/85/7b85a684966eff10b730d5ff21eb339da7d98ebcc286448c9397682d557afa47.jpg)\
 *Thompson often remained cool and composed and his matches, only to occasionally break said composure with the occasional smile or laughter.*
 
 The back-and-forth game went back again. Dominguez felt free to attack with three creatures, which Thompson simply chump-blocked with Elementals. Thompson replaced them the following turn with a [Kolaghan's Command](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command), then drew three more with a second [Bedlam Reveler](https://web.archive.org/web/20180204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler).

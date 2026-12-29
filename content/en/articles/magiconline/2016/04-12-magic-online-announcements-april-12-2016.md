@@ -95,7 +95,7 @@ Check in weekly for the latest updates!
 
 *Shadows over Innistrad* Prerelease Events begin Friday, April 15, at 10:00 a.m. PT (UTC-7). Get the full event details and learn all about recent *Magic Online* Prerelease changes [here](/en/articles/magiconline/2016/03-29-magic-online-prereleases-reimagined). Make sure to play during Prerelease Weekend if you want to add the [Avacyn, the Purifier](https://web.archive.org/web/20160412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+the+Purifier) avatar to your collection!
 
-![](http://media.wizards.com/2016/mtgo/avatar_avacyn_the_purifier_v2.png)
+![](https://i.ormos.uk/3e/e1/3ee1f339028a959faa01f24524b59c1632bada32fc7fa2b2d65a985fbcda80cb.png)
 
 [Top](#top)
 

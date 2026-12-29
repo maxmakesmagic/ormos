@@ -55,7 +55,7 @@ render_recovery: []
 The Top 8 is more than just a pile of cards. It's the players that piloted those decks and weathered the ebbs and flows of a two-day tournament. Here are the players who performed well enough this weekend to make the Top 8 of Grand Prix Washington D.C.
 
   
-**![](http://media.wizards.com/2017/events/gpdc17/t8_zhu.jpg)Name:** Yuxuan Zhu
+**![](https://i.ormos.uk/55/40/5540d63cd18cef4f7b161c21cdc69afb1f0373216e4d5f751218b698846f6837.jpg)Name:** Yuxuan Zhu
 
 **Age:** 18
 
@@ -76,7 +76,7 @@ The Top 8 is more than just a pile of cards. It's the players that piloted those
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpdc17/t8_mullen.jpg)Name:** Collins Mullen
+**![](https://i.ormos.uk/45/66/45667763d243e193a030a01b3f2ed128dd24a6c58f98eec3177e6efca2740a30.jpg)Name:** Collins Mullen
 
 **Age:** 22
 
@@ -97,7 +97,7 @@ The Top 8 is more than just a pile of cards. It's the players that piloted those
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpdc17/t8_yoo.jpg)Name:** Bradley Yoo
+**![](https://i.ormos.uk/59/f5/59f52e7e8f88ef726bd92c11872cbaf0d0161d59a6ebc4b3d0c57e1c0b8a0ad2.jpg)Name:** Bradley Yoo
 
 **Age:** 28
 
@@ -118,7 +118,7 @@ The Top 8 is more than just a pile of cards. It's the players that piloted those
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpdc17/t8_dimaggio.jpg)Name:** Robert DiMaggio
+**![](https://i.ormos.uk/4b/10/4b101a67de36754c81af2a23f97e89cd265760561de5ab3b3e048de24176eacf.jpg)Name:** Robert DiMaggio
 
 **Age:** 29
 
@@ -139,7 +139,7 @@ The Top 8 is more than just a pile of cards. It's the players that piloted those
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpdc17/t8_severa.jpg)Name:** Matt Severa
+**![](https://i.ormos.uk/7f/c6/7fc6e38a282fd6b15da0d7573484616d0f60b1ec795731102598040be2204365.jpg)Name:** Matt Severa
 
 **Age:** 38
 
@@ -160,7 +160,7 @@ The Top 8 is more than just a pile of cards. It's the players that piloted those
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpdc17/t8_zhang.jpg)Name:** Bolun Zhang
+**![](https://i.ormos.uk/1f/b1/1fb144eea0144d0292450f6148f99176452de6e3dd6e13274c3991af4e7dd140.jpg)Name:** Bolun Zhang
 
 **Age:** 23
 
@@ -181,7 +181,7 @@ The Top 8 is more than just a pile of cards. It's the players that piloted those
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpdc17/t8_baumeister.jpg)Name:** Corey Baumeister
+**![](https://i.ormos.uk/82/77/827754d05470a8227b8ded776f58e8a59a5daa869fc8d7185dce3d8694e498c7.jpg)Name:** Corey Baumeister
 
 **Age:** 26
 
@@ -202,7 +202,7 @@ The Top 8 is more than just a pile of cards. It's the players that piloted those
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpdc17/t8_neris.jpg)Name:** Jose Neris Hernandez
+**![](https://i.ormos.uk/a5/bc/a5bcdd5d13e473a2d4725cc883adbd462a531d7f40cef0ae027d44a32dbc9b2d.jpg)Name:** Jose Neris Hernandez
 
 **Age:** 27
 

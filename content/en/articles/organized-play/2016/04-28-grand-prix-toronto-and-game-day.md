@@ -84,11 +84,11 @@ The Top 8 players will receive a stunningly beautiful (as well as heartbreaking)
 
 And of course, the winner of Game Day will receive the coveted Game Day Champion's playmat, featuring the artwork from the set version of [Anguished Unmaking](https://web.archive.org/web/20160428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anguished+Unmaking).
 
-![](http://media.wizards.com/2016/images/daily/rLh3zbzajN_mat.png)
+![](https://i.ormos.uk/58/a4/58a4b3a38ff035a45f35d68e25a57b7e5efdf7bfbc3e78e1febe45d0e68a7dd4.png)
 
 Looking for some inspiration on what to bring to your Game Day? Check out the [Pro Tour *Shadows over Innistrad* coverage](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad) for over 100 Standard decklists that performed at 6-4 or better, along with these key strategies that propelled the top finishers of the Pro Tour to Sunday's Top 8:
 
-![](http://media.wizards.com/2016/images/daily/OP20160428_Goggles.png)
+![](https://i.ormos.uk/3e/ae/3eae0fe596af2b6284110f085dd431e7b6732f6d6a0662885e723298ee5f99f1.png)
 
 The Goggles were a popular choice at last weekend's Pro Tour. We saw two players reach the Top 8 with two different decks that utilized the Goggles to maximum efficiency (congratulations, by the way, to Brad Nelson and Luis Salvatto on those Top 8 finishes!).
 

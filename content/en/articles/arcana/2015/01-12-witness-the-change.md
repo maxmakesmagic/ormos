@@ -69,7 +69,7 @@ But this in-between time gives us at DailyMTG.com a chance to look at the bridge
 
 Two Golems, similar-looking builds, 1,280 years apart. But there's even more to it than that. Let's look at the full art as well as the art descriptions for both.
 
-![](http://media.wizards.com/2015/images/daily/cardart_WitnessoftheAges.jpg)
+![](https://i.ormos.uk/c3/0e/c30ea518706b69300facb904e5143b5369fd735a9b2bd8d1080721d14b561aa8.jpg)
 
 [Witness of the Ages](https://web.archive.org/web/20150112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witness+of+the+Ages) | Art by [Izzy](https://web.archive.org/web/20150112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Izzy%22%5d)
 
@@ -93,7 +93,7 @@ The flavor text shows its age as well, and it's some of my favorite from the set
 
 Now check out Pilgrim of the Fires:
 
-![](http://media.wizards.com/2015/images/daily/cardart_157184.jpg)
+![](https://i.ormos.uk/1d/29/1d298d73341b3521ed16d59b0fc6532da910ddaaedca5c69baeb95375614e1c0.jpg)
 
 Pilgrim of the Fires | Art by [Izzy](https://web.archive.org/web/20150112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Izzy%22%5d)
 

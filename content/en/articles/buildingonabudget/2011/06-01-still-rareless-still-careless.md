@@ -130,7 +130,7 @@ render_recovery:
 ---
 I've received a lot of email asking for a post–*New Phyrexia* version of "Rareless and Careless," a deck I had worked on a few months ago. A lot of newer players may be wary of entering the fray of Constructed **Magic** without access to powerful spells like Jace, the Mind Sculptor or Primeval Titan.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab145_arctrail.jpg) 
+![](https://i.ormos.uk/10/70/1070baeb4d91242c1021931776e534f5e685089394aa15afdbbbff2105276ad0.jpg)
 
   
 
@@ -248,7 +248,7 @@ It's also worth noting that the current lack of removal and Gideon in the format
 
 The new version of the deck is specifically designed to make you a better **Magic** player. Gitaxian Probe lets you know your role. Sometimes, you'll want to function as a control deck. You know your opponent is going to cast a Jace, the Mind Sculptor on a key turn with Spell Pierce backup so you don't cast your second creature, leaving you with enough mana to cast Mana Leak and pay for the Spell Pierce. You know your opponent has an aggressive draw so you manipulate him or her into giving you a few two-for-ones with your Arc Trails or Forked Bolts. It becomes clear that you can play a very aggressive game and use your burn to end the game very quickly. The information granted by Gitaxian Probe is huge here.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab145_probe.jpg) 
+![](https://i.ormos.uk/07/b1/07b116f8a65c347195fd6a07dcec2a954c6def0f9fe2416af2dbe79bbd4e4f8f.jpg)
 
   
 
@@ -272,10 +272,10 @@ We upgrade our Arc Trails to Spell Pierce and Deprive when playing against Splin
 
 Let's play some games!
 
-![](http://media.wizards.com/images/magic/daily/boab/boab145_header1.jpg) 
+![](https://i.ormos.uk/d7/9a/d79a4a44c52c6282c94da07bf2b5f8b5b04b3ed3f3a93b542a9f82e13677042a.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab145_pulse.jpg)
+ ![](https://i.ormos.uk/1c/f7/1cf7aeb373d0cd5dc341d5eef40983d578d26e29148eb1b65f27391f0d8dfe6d.jpg)
 
 I lost the roll and kept Terramorphic Expanse, 2 Island, Preordain, Arc Trail, Burst Lightning, and Neurok Commando. My opponent played a Blackcleave Cliffs, cast a Pulse Tracker, and passed the turn. I drew a Mountain, played my Terramorphic Expanse, and passed the turn. My opponent attacked with Pulse Tracker and I fell to 18, then he played his land and cast Kalastria Highborn. I popped my Terramorphic Expanse and found a Mountain on his end step. I drew a Lighting Bolt, played an Island, cast Arc Trail dispatching both Vampires, and passed the turn. My opponent played an Inquisition of Kozilek and took my Neurok Commando, then cast Vampire Lacerator and passed the turn. I drew a Kiln Fiend, cast it, and passed the turn. My opponent went to 19, cast a Lightning Bolt targeting the Kiln Fiend, and attacked. I cast Burst Lightning to dispatch the 2/2, and he passed the turn.
 
@@ -288,7 +288,7 @@ I drew Arc Trail, attacked with Neurok Commando, drew an Island, played it, and 
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab145_hexmage.jpg)
+ ![](https://i.ormos.uk/a4/b7/a4b7641387e4efe57e3bf0858455c178e3fb71a26f1882a546c96ca5b6f934c3.jpg)
 
 I kept 2 Mountain, Island, Neurok Commando, Arc Trail, Burst Lightning, Lightning Bolt. My opponent played a Vampire Lacerator and passed the turn. I drew a Staggershock, played my Mountain, and passed. I let my opponent take 1 from his Vampire Lacerator and then cast Burst Lightning to kill it. My opponent played a second land, cast Vampire Hexmage, and passed the turn. I drew a Gitaxian Probe, paid 2 life to cast it, and saw Swamp, Marsh Flats, Dark Tutelage, and Kalastria Highborn. I drew Mana Leak and decided to keep two mana open to counter the Dark Tutelage. My opponent attacked for 2 and attempted to cast Dark Tutelage, but I cast Mana Leak as planned. I drew an Island, played it, cast Neurok Commando, and passed the turn.
 
@@ -298,10 +298,10 @@ I knew my Arc Trail would achieve a very juicy two-for-one if I let my opponent 
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab145_header2.jpg) 
+![](https://i.ormos.uk/5d/14/5d144b9b3913966889f030e8289a1c44fb32f50b9819b59294000d54c8493339.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab145_batter.jpg)
+ ![](https://i.ormos.uk/4f/50/4f50b24059f9d5c46201cfba4641cc96cb3a7c1fae2ca97fda8051b323635579.jpg)
 
 I lost the roll and kept 2 Island, Preordain, Neurok Commando, Lightning Bolt, Staggershock, and Scroll Thief. My opponent cast an Inquisition of Kozilek off a Darkslick Shores and took my Lightning Bolt. I cast Preordain, didn't find a Mountain, put both cards on the bottom, and drew the Mountain I was looking for. My opponent cast a Stoneforge Mystic and searched his library for a Batterskull. I drew another Staggershock, played my land, and passed the turn. My opponent played a Creeping Tar Pit and passed the turn with a Plains and a Darkslick Shores up. I drew Forked Bolt, cast Neurok Commando, and passed the turn, and my opponent used Stoneforge Mystic's activated ability to drop the Batterskull down on my end step. He attacked with the Germ token for 5 damage and went to 24, then cast a Spellskite and passed the turn. I drew an Island, played it, and passed the turn. My opponent attacked me for 4 and went to 28, then passed the turn with five mana open. I cast Staggershock targeting my opponent's Stoneforge Mystic on his end step, and he redirected it to his Spellskite. On the rebound I again targeted the Stoneforge Mystic with my Staggershock, and it hit the Spellskite again. I drew a Mountain, played it, cast another Staggershock to finish off the Spellskite, cast a Lightning Bolt to deal with Stoneforge Mystic, and passed the turn. My opponent attacked for another 4 lifelinking damage, cast Jace, the Mind Sculptor, looked at my top card, left it there, and passed the turn. I drew an Island, played it, cast Scroll Thief, and passed the turn. I couldn't see a way out from under the Batterskull and I conceded after my opponent Brainstormed with Jace and cast a pair of Spellskites the next turn.
 
@@ -310,7 +310,7 @@ I lost the roll and kept 2 Island, Preordain, Neurok Commando, Lightning Bolt, S
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab145_skite.jpg)
+ ![](https://i.ormos.uk/be/4d/be4d3b720ad74754d1af720c004f5a2aaa507fb4f3f4324d3e29b43b672ee588.jpg)
 
 I mulliganed and kept Mountain, Island, Preordain, Crush, Lightning Bolt, and Scroll Thief. I played my Island, cast Preordain, kept an Island and a Mana Leak on top, drew the Island, and passed the turn. My opponent cast a Despise and took my Scroll Thief. I drew the Mana Leak, played my land, and passed the turn. My opponent played a Celestial Colonnade and passed the turn. I drew a Gitaxian Probe, cast it for 2 life, and saw a hand with 2 Stoneforge Mystic, Marsh Flats, Spell Pierce, Creeping Tar Pit, and Sword of War and Peace. I thought about scooping on the spot, but figured I'd play the game out. I drew a Staggershock off the Probe, then played my land and passed the turn.
 

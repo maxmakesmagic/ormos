@@ -79,7 +79,7 @@ As someone born and raised in Northern Canada, I can respect the Temur. The cons
 
 [Yasova Dragonclaw](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yasova+Dragonclaw) is someone I can get behind. Picture her with her shovel and government-issued polar bear, and she would make a great Canadian. I'm betting she'd be a lacrosse fan too.
 
-![](http://media.wizards.com/2015/images/daily/YasovaDragoneclaw_SnowShovel.jpg)
+![](https://i.ormos.uk/89/97/899719d61f370a5da4687f764fbd22d78888beb6abc0132560f4934daaeffba1.jpg)
 
 Besides being someone who can wear fur without PETA protesting, [Yasova Dragonclaw](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yasova+Dragonclaw), the card, offers up a lot of things to love.
 

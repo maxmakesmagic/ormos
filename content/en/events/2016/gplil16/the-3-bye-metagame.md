@@ -79,7 +79,7 @@ Michael Bonde
  Petr Sochůrek  
  Guillaume Wafo-Tapa
 
-![](http://media.wizards.com/2016/events/gplil16/gplille_3byemeta.jpg)
+![](https://i.ormos.uk/40/4d/404db2d3c9ffb0c589410f2d89986634b00b5254ff28c7fa6bb0caf04e81ef2b.jpg)
 
 With the Grand Prix being held in France it was no surprise the tournament was graced by a galaxy of French stars, old and new. In that list is a former Player of the Year (Dezani) and a quartet of French Hall of Famers (Lévy, Wafo-Tapa and the Ruel brothers). While Olivier no longer plays as regularly, he still managed to come within one match of winning the whole thing last year here in Lille when the format was Legacy. This year Antoine came along as well. He told me this was the first Grand Prix he’d played in five years.
 

@@ -259,7 +259,7 @@ That's right, if I draw cards with The Deck of Many Things in my game of *Magic*
 
 And with that, I wish you all the best playing The Deck of Many Things and drawing cards with it. Sometimes you give up a few things chasing a dream, but hey, you can always draw The Fates card, right?
 
-![The Deck of Many Things](https://media.wizards.com/2021/images/daily/c4rd4r7_2dFYfdEEfd.jpg)
+![The Deck of Many Things](https://i.ormos.uk/bd/76/bd76a725b07f3df5c1b82f2b5536a95b9d2cb5b5fbad5f23281672ca21f4e119.jpg)
 
 The Deck of Many Things | Art by: [Volkan Baga](https://web.archive.org/web/20210701000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Volkan%20Baga%22%5D)
 

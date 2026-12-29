@@ -63,7 +63,7 @@ render_recovery: []
 ---
 One player that caused quite a few neck injuries this weekend was Dora Šabec from Slovenia. She decided to show up in an [Elspeth, Sun's Champion](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) cosplay this weekend! Most of the players that saw her started to take a second or third look, which isn't all too surprising once you see the level of detail she applied to her costume. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/elspeth-playing.jpg)
+![](https://i.ormos.uk/1c/0d/1c0d8e7d3c030a11a1a18823ccb368add965dcb3145916e6c07693bd324862b7.jpg)
 
 *Dora Šabec playing as [Elspeth, Sun's Champion](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion)!* 
 
@@ -89,7 +89,7 @@ One player that caused quite a few neck injuries this weekend was Dora Šabec fr
 
 **Šabec:** "This is the first time I did a **Magic** cosplay, so that's new for me. I do enjoy it a lot though, mostly for its fantasy background. I'm starting to get more into the game as well, but I have only been playing it for two months." 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/elspeth-cosplay.jpg)
+![](https://i.ormos.uk/49/49/4949c7b71948e5b1d2714c94dcfc0b77cab164ab2dc1c56112cfa23ae82af8f2.jpg)
 
 *The stunning Elspeth costume that Dora Šabec created!* 
 

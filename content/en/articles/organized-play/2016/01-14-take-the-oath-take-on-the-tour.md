@@ -97,11 +97,11 @@ The Top 4 players from each Regional Pro Tour Qualifier with 128 or fewer player
 
 There are pluses for playing in a Regional Pro Tour Qualifier as well. All players who compete in a Regional Pro Tour Qualifier will receive a [Snapcaster Mage](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) promo card as well as an event-exclusive deck box featuring artwork from [Nissa, Voice of Zendikar](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar).
 
-![](http://media.wizards.com/2016/images/daily/OP20160114_Box.png)
+![](https://i.ormos.uk/a6/6b/a66bfb079b3c49161bf0cef9e6fad3cdf09130a2007b1c6648fc305dcffd0b2a.png)
 
 The Top 16 players at each event in this upcoming round of Regional Pro Tour Qualifiers will also receive an event-exclusive playmat featuring Nissa's new artwork.
 
-![](http://media.wizards.com/2016/images/daily/OP20160114_RPTG-Playmat.png)
+![](https://i.ormos.uk/12/22/1222ef2e38add007d963ba56e9c88737ec33f2c65f96bda96dc8a046dea407d7.png)
 
 Not able to make it to a Regional Pro Tour Qualifier in person? There's still an option for you! *Magic Online* will be featuring two Regional Pro Tour Qualifiers on February 20 (at 3 p.m. PT) and February 27 (at 5 a.m. PT). If you're qualified to play in an RPTQ and would like to use your qualification to compete in one of these online offerings instead, email us soon! Contact information and full details about this round's Regional Pro Tour Qualifiers can be found on our [event information page](https://web.archive.org/web/20160114000000/http://magic.wizards.com/en/protour/rptq2nd16).
 

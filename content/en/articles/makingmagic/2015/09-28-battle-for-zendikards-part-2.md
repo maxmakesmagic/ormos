@@ -146,7 +146,7 @@ Luckily, this worked out perfectly for mass creature kill, because you don't wan
 
 **[Cinder Glade](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinder+Glade) | [Canopy Vista](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Vista)**
 
-![](http://media.wizards.com/2015/images/daily/whatever-these-are-called-this-week.png)
+![](https://i.ormos.uk/cc/f7/ccf7f5640aa77f791e66db6a388d5b6f4039c2b0dce0fd1e55654279cd9434d2.png)
 
 There was much discussion about what the rare dual land cycle was going to be. Zendikar has always had a land focus, so we knew we wanted them to be impactful. The elephant in the room was the enemy fetch lands from original *Zendikar*. We had just reprinted the ally fetch lands in *Khans of Tarkir*, so there was some expectation of the enemy fetches coming back as well.
 
@@ -164,7 +164,7 @@ The solution came by reexamining the intended target. What do two- and three-col
 
 **[Retreat to Valakut](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Valakut) | [Retreat to Kazandu](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Kazandu)**
 
-![](http://media.wizards.com/2015/images/daily/Retreat-Cycle.png)
+![](https://i.ormos.uk/25/93/25935c0b94bb1793e39430b77fd7fdf2131453d2070d18cee8db1860129c7883.png)
 
 During the preview weeks, I talked about how, when we decided to bring back landfall, we were interested in finding some new twists. The Retreat cycle is a good example of us doing this.
 
@@ -210,7 +210,7 @@ I was excited to see [Rolling Thunder](https://web.archive.org/web/2015092800000
 
 **[Looming Spires](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Spires) | [Fertile Thicket](https://web.archive.org/web/20150928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Thicket)**
 
-**![](http://media.wizards.com/2015/images/daily/Common-Color-Utility.png)**
+**![](https://i.ormos.uk/89/d1/89d1edde0aa65da401238bfb839742cd0814b67c9bcd37f121853a79ff07122f.png)**
 
 The full-art basic lands and the fetch lands drew a lot of focus in *Zendikar*, but there were other land cycles. This cycle is a return to what we called the spell land cycle. Each was a land that produced a singular colored mana, entered the battlefield tapped, and then had an enters-the-battlefield effect. Not only did we do a cycle in *Zendikar*, but we also did one in *Worldwake*. I had liked how this cycle played in the original *Zendikar* block, so I decided we'd make a new one. The tricky part was to do so while staying clear of the previous two cycles.
 

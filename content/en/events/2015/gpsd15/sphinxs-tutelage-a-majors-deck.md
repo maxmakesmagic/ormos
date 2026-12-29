@@ -141,7 +141,7 @@ By that logic, No. 15-ranked Andrew Cuneo had it correct at Pro Tour *Magic Orig
 
 What does a deck that mills out opponents – forcing them to put cards from their library into their graveyard until there's nothing left to draw – have to do with Grand Prix San Diego? Undefeated Michael Majors brought a similar deck to battle this weekend.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15-majors-mill.jpg)  
+![](https://i.ormos.uk/b4/84/b4848dc90283e0bafa4aad9c512fafa414d07fce1a908897c422fba2cd7352e7.jpg)\
 *Michael Major's unlikely choice of deck led him to earn a coveted undefeated position at the end of Day 1 at Grand Prix San Diego.*
 
 The most obvious question was easy: Why?
@@ -152,7 +152,7 @@ The most obvious question was easy: Why?
 
 So what's it like playing the deck? “The first couple turns are casting cards like [Magmatic Insight](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magmatic+Insight) and [Tormenting Voice](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) if you don't have [Sphinx's Tutelage](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Tutelage),” Majors explained. “The unintuitive part of the deck is that you want to pass for the first few turns of the game if you have the Tutelage since you want to save those cards for when you have it in play. Since Green-White decks depend so much on [Den Protector](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and [Deathmist Raptor](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor), [Anger of the Gods](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) is really well-positioned against them right now. At the same time the fact they play [Dromoka's Command](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) is a problem.”
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15_majors-playing.jpg)  
+![](https://i.ormos.uk/47/2c/472ce8ea61ec72c8ce9fbaba93d67256dd489e58a4be2eaf42c3d81ec85ad32c.jpg)\
 *Majors was successful in his start-of-Day 2 feature match against No. 15-ranked Shahar Shenhar who played the Green-White Megamorph deck to Day 1 undefeated as well.*
 
 Majors was confident that No. 15-ranked Shahar Shenhar knew what was happening when they sat down to play in the opening feature match of Day 2. Facing off against a back-to-back World Champion, Major's knew that Shenhar would have a plan to battle. How did the best fight back? “Shenhar's goal was to both put an early amount of pressure on me and back that up with [Dromoka's Command](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command). In the post-board game he probably had more [Unravel the Æther](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unravel+the+%C3%86ther)s. Basically, he wanted to just constrict the game as much as possible and force me to play an unprotected [Sphinx's Tutelage](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Tutelage).”

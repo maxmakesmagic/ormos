@@ -60,7 +60,7 @@ The two players wasted no times in getting underway.
 
 Cecchetti stepped on the gas early with a first-turn [Elvish Mystic](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) and a second-turn [Sylvan Caryatid](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid). This let him power out a third-turn [Whisperwood Elemental](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental), which began its manifesting mayhem while Betesh was left with only a [Rakshasa Deathdealer](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer).
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmia15_sf_betesh.jpg)  
+![](https://i.ormos.uk/b4/54/b4544971b23c1e71e5c6d64223d73cd267de33247180da05a6b5f046fa7f66a9.jpg)\
 *Ralph Betesh*
 
 [Hero's Downfall](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) from Betesh cleared away the [Whisperwood Elemental](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental), while Cecchetti followed up with [Polukranos, World Eater](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater). Another [Hero's Downfall](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) cleared the Hydra, and the Deathdealer traded with Cecchetti's mainfest...
@@ -71,7 +71,7 @@ But [Banishing Light](https://web.archive.org/web/20150308000000/http://gatherer
 
 While [Valorous Stance](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) allowed Betesh to remove Cecchetti's first play of the second game—a [Courser of Kruphix](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix)—the Abzan Aggro player was also missing an essential component to allowing his deck to cast things like [Siege Rhino](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s: green mana.
 
-*![](http://media.wizards.com/2015/events/gpmia15/gpmia15_sf_cecchetti.jpg)  
+*![](https://i.ormos.uk/da/7c/da7c19756ce5e047cd6f9ef488ef6519ecd3cd46a6f619d0a23c5b495462dd87.jpg)\
  Daniel Cecchetti*
 
 Much like the last game, Cecchetti's high-impact creatures all demanded answers, and by turn five it came time to answer the following question:

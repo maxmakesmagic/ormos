@@ -77,7 +77,7 @@ render_recovery:
 ---
 This weekend, we'll have our first opportunity to play Modern Pro Tour Qualifiers. Modern is one of the most exciting PTQ seasons. Given the current state of the format, it seems as if we may see completely different archetypes enjoying success from week to week. Today, we'll be taking a look at the most successful Modern decks from the last week's **Magic Online** events.
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/pr_wk22_302_cardart_melirasylvokoutcast.jpg)
+![](https://i.ormos.uk/cc/3d/cc3d4d9df95efe6695520071284d9e3f9a56199b52f267b29a1fcbe2c59820ca.jpg)
 
 [Melira, Sylvok Outcast](https://web.archive.org/web/20140606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast) | Art by [Min Yum](https://web.archive.org/web/20140606000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22min%20yum%22%5D)
 

@@ -235,7 +235,7 @@ Because of its structural limitations (fairly expensive as well as useful essent
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td201_ukcylmds5u.jpg) 
+![](https://i.ormos.uk/22/7d/227d90346fd7af3c9e9ee77f4693132ceac9ccb04c2bffb5ffbd7d90ef33f75c.jpg)
 
 Mutilate | Art by [Tyler Jacobson](https://web.archive.org/web/20120628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Tyler%20Jacobson%22])
 
@@ -281,7 +281,7 @@ When Thrun first came out, it was all movie posters and flashing neon signs. "Ho
 
 How indeed?
 
-![](http://media.wizards.com/images/magic/daily/td/td201_terminus.jpg) 
+![](https://i.ormos.uk/fc/da/fcda319ef1e7c925b1b66e2b6d27c315e89768b3c908f995498138645ff0c89d.jpg)
 
 Terminus | Art by [James Paick](https://web.archive.org/web/20120628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22James%20Paick%22])
 
@@ -303,7 +303,7 @@ You can have, say, fourteen Swamps in play (remember, Rob played twenty-five) an
 
 So Mutilate can kill creatures that a Day of Judgment might not be able to, including the ones that aren't supposed to be able to die. You've got to have access to a lot of Swamps, but the tools (in particular powered by Liliana of the Dark Realms) are there.
 
-![](http://media.wizards.com/images/magic/daily/td/td201_lrox0a5zdl.jpg) 
+![](https://i.ormos.uk/6e/e1/6ee16dffa08371ab9c1b0505f3c4f1cc611ffdfaaf8fa790db1a0c3ad26a776f.jpg)
 
 Swamp | Art by [Jung Park](https://web.archive.org/web/20120628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jung%20Park%22])
 
@@ -319,7 +319,7 @@ But most of the time, I'm guessing you will still be able to kick Thrun down the
 
 Most of the decks in Standard are snowballs rolled together on the backs of basic synergies. Delver of Secrets and Snapcaster Mage are cheap creatures that get along well with a large number of cheap instants and sorceries; the details can go in all different directions. Runechanter's Pike *also* gets along well with lots of instants and sorceries! Well, Inkmoth Nexus goes well with Runechanter's Pike! Thought Scour is a cheap instant (good with Runechanter's Pike and Snapcaster Mage... also good with Moorland Haunt and sometimes Lingering Souls!).
 
-![](http://media.wizards.com/images/magic/daily/td/td201_tribute.jpg) 
+![](https://i.ormos.uk/77/5b/775bf0341c7ea69dde74efc5b5efac1dc07f1d6f14a8775576eb4975931cab13.jpg)
 
 Tribute to Hunger | Art by [Dave Kendall](https://web.archive.org/web/20120628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Dave%20Kendall%22])
 

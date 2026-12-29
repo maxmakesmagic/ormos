@@ -52,7 +52,7 @@ archive_source:
   sha256: f38d70dff860544e86a5f33f3cf2e7cb17318d828eda4934f530f8cffef79612
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/events/gphou16/gphou16_reunion_brett-nelson.jpg)
+![](https://i.ormos.uk/d0/d4/d0d4ca589817b76e49637595c9eec6e356c4aff89cdda8f674cd592c25807349.jpg)
 
 **5\. The Texas-Okinawa Connection**
 
@@ -68,7 +68,7 @@ The Grand Prix is about *Magic*, but it’s also about so much more.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/chris_rush.jpg)
+![](https://i.ormos.uk/01/1c/011cdd2ee2ea24c3e0753a0eb8787ed21eecabe9bbcf48884cdd71ff1caa4216.jpg)
 
 **4\. Taking a Moment to Remember Christopher Rush**
 
@@ -92,7 +92,7 @@ It was the water-cooler talk all weekend, and put two players, Mark Jacobson, an
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/moments_Mark-Jacobson.jpg)
+![](https://i.ormos.uk/56/83/5683b9f44eada543a010c47cb3cf8733a42a8d2620d0a9786e64ae6495f2c302.jpg)
 
 **2\. Team East West Bowl’s Mark Jacobson Killing His Idols**
 
@@ -106,7 +106,7 @@ Mark Jacobson went on to beat Eric Froehlich, and as a consequence, Froehlich mi
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/Cuneo-Owen-Faceoff.png)
+![](https://i.ormos.uk/b8/f3/b8f318c03ef6b1d7c0d2a9ae4b81eb628b36c7ef07e9097c721dc6ec24197cea.png)
 
 **1\. The Sequel to the Pantheon Showdown**
 

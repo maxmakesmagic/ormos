@@ -84,7 +84,7 @@ If you aren't already planning to do so, talk to [your local store](https://web.
 
 Meanwhile…
 
-![](http://media.wizards.com/2015/images/daily/Matchups_Week8.jpg)
+![](https://i.ormos.uk/9c/c0/9cc0b6688ae6eb444e0d889c5adda2265cf31aba0d28f698c9f31cf6cdc48709.jpg)
 
 The Vintage Super League is heading into its eighth week of round-robin play, and already some key moments have taken place. One of those involves two of last season's Top 4 competitors: Eric Froehlich and Luis Scott-Vargas. LSV's win against EFro in Week 7 has left both players with 6-1 records, which is good enough to clinch a spot in the post-season matches.
 
@@ -96,7 +96,7 @@ With Top 4 contention and eliminations on the line, these next two weeks are big
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 If you missed the premiere of Downtime, the interactive bundle of comedy-trivia-guesthost-interactive-British-rapping-singing-goodness hosted by Rich Hagon, then shame on you.
 

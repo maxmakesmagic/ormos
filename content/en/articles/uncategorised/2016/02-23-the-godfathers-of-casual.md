@@ -64,7 +64,7 @@ I have created a couple of *Magic* formats over the years. Granted, they were mo
 
 Out of necessity, I am sure most playgroups have come up with some set of house rules, imposed unique Constructed guidelines, or introduced some other new element to the game ([as Quinn wrote about last week](/en/articles/feature/2016/02-17-making-your-own-magic-format)). Occasionally those ideas take root in the imagination of those players and eventually pollinate other playgroups as well. Elder Dragon Highlander was one of those formats, and it was such a fertile idea that it eventually became [Commander](http://mtgcommander.net/rules.php) and now gets regular product releases exclusively for those players.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160223_EDH.png)
+![](https://i.ormos.uk/dc/8d/dc8dcc0097d286b6e1329da54778a00383cf749100d2b6bddedf900c20476703.png)
 
 # The Birth of Commander
 
@@ -80,7 +80,7 @@ The primordial version of the game was played by a group of gamers in Alaska who
 
 "We would play board games, video games, we would watch nerdcore movies. There would be two or three activities going on at all times. This is around 2001 or 2002 and right around the boom of the Euro board game. There was a lot of exploration to do—always a new game to play—and it was this little gamer heaven. Whenever *Magic* was played, it was multiplayer, and it was always some wacky format," Menery continued. One of those wacky games that caught his attention was the ongoing five-player battles between the legendary Dragons.
 
-![](http://media.wizards.com/2016/images/daily/cardart_FtV_Nicol-Bolas.jpg)
+![](https://i.ormos.uk/78/21/78214aa4875840cd073c2a081eaeb4153baeffeea6b1a9c65ba5570635afc9f1.jpg)
 
 [Nicol Bolas](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=178020) | Art by [D. Alexander Gregory](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22D.+Alexander+Gregory%22%5d)
 
@@ -106,7 +106,7 @@ The format took up more and more of Menery's time—almost as much as 20 hours i
 
 "The reward is what any creative person gets out of creation," he replied without hesitation. "Painters don't paint for the paycheck. They paint because it's inherent in their soul. To me, this was just another creative project. It's an outlet so that—and I hate it when artists say 'I'm expressing myself,' everyone expresses themselves all the time, not just artists—it's an outlet for that self-expression that artists commonly have. It's like cooking a meal for someone and having them enjoy it. There's a sense of pride—of internal satisfaction—that you don't often get."
 
-![](http://media.wizards.com/2016/images/daily/cardart_IA_Well-Laid-Plans.jpg)
+![](https://i.ormos.uk/27/7f/277f7e86f21957f51c37f48572320cac7d5ab6b2ad4c980892615faa0792c154.jpg)
 
 [Well-Laid Plans](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Well-Laid+Plans) | Art by [Kev Walker](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 
@@ -130,7 +130,7 @@ The deck he described was often the one they would use to promote the format—a
 
 "Whenever anyone mentions a card—be it a pointed card or a couple of cards that go together like [Life from the Loam](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) (and [Raven's Crime](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven%27s+Crime)) and various engine pieces—there is always a deck for it," explained Wheeler, who loves not only the puzzle of the format but the way it self-corrects. "We went through a time in the format—we call it Red Summer—where [Price of Progress](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Price+of+Progress) had points. It seems ridiculous because the answer was for everyone to stop being so greedy. No, you don't need that [Tainted Wood](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Wood) in your deck—you can just play Forest."
 
-![](http://media.wizards.com/2016/images/daily/cardart_EX_Price-of-Progress.jpg)
+![](https://i.ormos.uk/d0/27/d02705432269e46a21ea7eab9824ea42c3b497825f46f9cb022749151cdc6b88.jpg)
 
 [Price of Progress](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Price+of+Progress) | Art by [Richard Kane Ferguson](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Kane+Ferguson%22%5d)
 
@@ -146,7 +146,7 @@ Salahub recalled how the format evolved from the original Vintage Highlander for
 
 "The way I approached it was to have a referendum on every card once or twice a year. That was just the worst. I don't know why I did it," he laughed about the dark ages before there was a democratically elected council for the format. "Probably because I'm not a poli-sci student and had never managed a community before. Those are some hard lessons in how not to govern a group of gamers. I was like a benevolent dictator of the Highlander format for two years. It was too much to be thrown at my feet, and it wasn't as much fun as it is now. I am really happy with the state of the Highlander Council."
 
-![](http://media.wizards.com/2016/images/daily/cardart_CNS_Councils-Judgment.jpg)
+![](https://i.ormos.uk/d8/9d/d89deb03f20e26ad2bb36b0bcc27be83cb541a43ca94b05e48af087be56325d5.jpg)
 
 [Council's Judgment](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Council%27s+Judgment) | Art by [Kev Walker](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 

@@ -70,7 +70,7 @@ render_recovery:
 ---
 Hello! I am Lee Sharpe, the Digital Product Manager for *Magic Online* events, and it's my job to plan the timing, structure, entry, prizes, and other details related to *Magic Online* events. I started this job at the beginning of the year. I'm excited by the challenges of this role, and I work really hard to make data-driven decisions that improve the event experiences for all *Magic Online* players.
 
-[![](http://media.wizards.com/2015/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20151112000000/http://magic.wizards.com/node/823031)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20151112000000/http://magic.wizards.com/node/823031)
 
 In this article, I'm going to talk about the changes to *Magic Online* events made over the last year. We'll look at what went well over the past year, what that didn't go as well as we hoped and how we've reacted, and, finally, stuff we are continuing to examine into 2016.
 
@@ -88,7 +88,7 @@ When developing the new structure, however, we underestimated the impact on thos
 
 Since then, we've added eight-player queues for Pauper and Legacy, plus changed the Legacy and Vintage Daily Events to the same structure used for Standard and Modern, though with a lower minimum to help them fire. We're still analyzing these changes, and we'll make more adjustments as appropriate.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Iona-Shield-of-Emeria.jpg)
+![](https://i.ormos.uk/c7/c1/c7c12d38cf0e5052243cbcb9269e91f2961425521eea29029f6adc7514fb13ce.jpg)
 
 [Iona, Shield of Emeria](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria) | Art by [Jason Chan](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jason+Chan%22%5D)
 
@@ -112,7 +112,7 @@ We will have a survey coming out soon regarding what about Leagues is important 
 
 To give players the opportunity to change up their play from time to time, we offer "flashback" drafts, where players can draft a Limited format from *Magic*'s past. In the past, *Magic Online* has always timed the cube drafts and flashback drafts together so that cube drafts can have flashback boosters as part of their prize structure. We saw cube drafters increasingly prefer Play Point prizes that enabled them to enter the cube draft again over flashback booster prizes that forced them to either trade or split up their play between the cube drafts and the flashback drafts. We didn't want to force the two offerings to always compete with one another.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ISD_Liliana-of-the-Veil.jpg)
+![](https://i.ormos.uk/23/af/23af230f666582e93f94dd69d0ade78cb5dc425472d0f4ae22ef4d6def997ff7.jpg)
 
 [Liliana of the Veil](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) | Art by [Steve Argyle](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Steve+Argyle%22%5D)
 

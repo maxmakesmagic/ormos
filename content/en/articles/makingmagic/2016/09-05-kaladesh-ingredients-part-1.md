@@ -84,55 +84,55 @@ But before I dive into the story of how this set got made, I have to begin by in
 
 **Shawn Main (co-lead)**
 
-![](http://media.wizards.com/2016/images/daily/KLD_Design_Main.png)
+![](https://i.ormos.uk/c9/b5/c9b5bf721afd9d180fd9af7b0b5a28c679628d09ed3291c792354fb03d8e3b0a.png)
 
 Shawn led the design of *Magic: The Gathering—Conspiracy* and *Conspiracy: Take the Crown* as well as *Magic Origins*, but tackling a large non–core set expansion was a little bit bigger of a task than Shawn had ever taken on. Back when I did *Gatecrash*, timing forced me to leave the set early (as the lead designer) and pass the reins to Mark Gottlieb, who at the time had never led the design of a large set. The swap-the-reins-halfway style of design worked well then, so we decided to do it again with *Kaladesh*. Shawn and I co-led the set, with me taking lead of the design for the first half and Shawn for the second. Both of us were there for the whole design and we would consult with one another as we were deciding what changes to make to the file. Shawn was a wonderful partner and I couldn't be happier with the result of our work.
 
 **Doug Beyer**
 
-![](http://media.wizards.com/2016/images/daily/KLD_Design_Beyer.png)
+![](https://i.ormos.uk/2d/66/2d6616a48ad988ccefaa213df7d6419cdaa17714987d5407d13e6d369cae6f84.png)
 
 Doug was the creative team representative on the design team. He was in charge of making sure our design stayed true to both the world of Kaladesh and the story of the block. Doug is also a good card designer, so not only did he help keep the creative aspects intact, he also made a bunch of cool cards.
 
 **Mark Gottlieb**
 
-![](http://media.wizards.com/2016/images/daily/KLD_Design_Gottlieb.png)
+![](https://i.ormos.uk/4b/16/4b163f7705251b71beda919e26c7b07a68bfa7d244d8fe63777596f317238688.png)
 
 Mark didn't join until the halfway point. He was leading the design for *Aether Revolt* and we wanted him to be up to date on the first set before he started leading the design for the follow-up.
 
 **Ben Hayes**
 
-![](http://media.wizards.com/2016/images/daily/KLD_Design_Hayes.png)
+![](https://i.ormos.uk/50/54/50540c4ace9252cd6ac2d7d532bf778712ead9cffdca8162ac888d35deb2ecbc.png)
 
 Ben was our first development representative. His main job is making sure that we were keeping the power level in check so that our playtests were about finding out what was fun and not just what was broken. Ben had to leave partway through due to responsibilities on other projects.
 
 **Jonathon Loucks**
 
-![](http://media.wizards.com/2016/images/daily/KLD_Design_Loucks.png)
+![](https://i.ormos.uk/6a/8d/6a8d080605cdf99899fff9e0f49f1c61661ba75b9a3519d2b743128e92cfb7cb.png)
 
 Jonathan was one of the eight finalists from the second Great Designer Search. He ended up coming and working on the *Magic* R&D digital team. I knew Jonathan was a great designer, so I was happy when we were able to get him on the *Kaladesh* design team. Jonathan left the design team when he left Wizards to pursue other game design opportunities.
 
 **Drew Nolosco**
 
-![](http://media.wizards.com/2016/images/daily/KLD_Design_Nolosco.png)
+![](https://i.ormos.uk/f7/8f/f78f316433e2d9a4e1c58515ab6753bab96418647f9bd48c4ab34941ed06f0df.png)
 
 When Drew started on the *Kaladesh* design team, he was working on *Duel Masters*, a trading card game we make for the Japanese market. He eventually had to leave the team because he changed roles and started overseeing *Magic Duels*.
 
 **Adam Prosak**
 
-![](http://media.wizards.com/2016/images/daily/KLD_Design_Prosak.png)
+![](https://i.ormos.uk/de/85/de850c2b580bfa4781b1a92da5072d2a6d78c00bbe09629f8ca26b4f34dae835.png)
 
 When Ben left, Adam swapped in to be the new development representative. Like Ben, he helped us make sure the focus of our playtests was on the things we were trying to learn about and not mis-costed cards.
 
 **Scott Van Essen**
 
-![](http://media.wizards.com/2016/images/daily/KLD_Design_VanEssen.png)
+![](https://i.ormos.uk/eb/06/eb06fdca5bbd0d1098219651624871ac6fe8b72418eb8d07f797ccecad353e13.png)
 
 Scott was the third person on *Kaladesh* design to have participated in the second Great Designer Search (along with Shawn and Jonathon—Scott was a finalist in the first Great Designer Search as well, the only person to be a finalist on both). Scott also worked on *Duel Masters*, but I was eager to get him onto a *Magic* design team. Scott is a font of ideas and cool card designs, so I'm glad we were able to get him onto the team.
 
 **Mark Rosewater (co-lead)**
 
-![](http://media.wizards.com/2016/images/daily/KLD_Design_Rosewater.png)
+![](https://i.ormos.uk/d7/17/d717253d13264baeaef23ab0c5427382ebb19c2cc5a4606bfe5d51d33ffdd45d.png)
 
 I came. I saw. I co-led.
 
@@ -176,7 +176,7 @@ That is, until I turned in my design to then–Head Designer Bill Rose (who is n
 
 I knew energy was a good mechanic, so I kept a lookout for where we could use it. It actually got into the design of *Shards of Alara* for a little while (part of Esper if I remember correctly), but it wasn't a perfect fit, and it wanted to use more space than the set allowed, so once again the mechanic was pulled.
 
-![Art by Daarken](http://media.wizards.com/2016/images/daily/c4rd4r7_N8FKcA9v8P.jpg)
+![Art by Daarken](https://i.ormos.uk/87/9f/879f9ece2644af81f0d03073c2e7b79c260a3cd9f59679331d2a564f2aa133f1.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20160905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -204,7 +204,7 @@ The exploratory team then came to the exact same conclusions we had back during 
 
 We knew that energy would require an economy that development would have to put together, so we spent a bunch of time in design building the framework. For example, we made sure that energy expenditure lined up in power level. This means if you spend one energy on one card, it would roughly be the same power level of another card that also used one energy as a cost. We did this for each energy expenditure.
 
-![](http://media.wizards.com/2016/images/daily/Et3t3l14pB_energy.png)
+![](https://i.ormos.uk/2f/88/2f885b3cb242556b9322ef21a0f4ac666c2c267873098c282ba0838b219cab17.png)
 
 We also spent a bunch of time talking energy philosophy. For example, must every card that produces energy use energy? Must every card that uses energy produce energy? In the end, we decided that most of the time we wanted them to line up, but we would occasionally allow cards that produced energy without using it, as energy would be so prevalent in the set.
 

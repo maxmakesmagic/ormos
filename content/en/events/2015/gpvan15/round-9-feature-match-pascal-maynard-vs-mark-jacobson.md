@@ -68,7 +68,7 @@ Maynard was content to swing overhead and sit on his mana. Jacobson offered up a
 
 Jacobson 1 – Maynard 0
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r9jacobson.jpg)
+![](https://i.ormos.uk/0c/81/0c81e28f63bf6a46b9bdb426c19784a3eee9e9b59aff03c2eafd737489b53a52.jpg)
 
 An early [Grim Lavamancer](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) posed a problem for Jacobson, but he resolved a turn-two [Spellskite](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) to keep his other creatures safe. Maynard put him under the [Blood Moon](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) on his third turn, leaving him with just a single forest for non-red mana. Jacobson brought out a second [Spellskite](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite). Maynard passed his next turn, then summoned Deciever Exarch, trying to tap down Jacobson’s forest. Jacobson paid two life to redirect it to [Spellskite](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite). He needed that green mana for [Sylvan Scrying](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Scrying), which served up a second forest, and in turn, [Noble Hierarch](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch).
 
@@ -80,7 +80,7 @@ However, Jacobson was also getting feisty. He hit with one of his [Spellskite](h
 
 Maynard thought hard here, trying to suss out the race. He paid four life to [Dismember](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) the [Noble Hierarch](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch). Jacobson paid two life to redirect to [Spellskite](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite). [Grim Lavamancer](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) finished it off, and Maynard passed. Jacobson swung in with his Hierarch. Maynard had no fear and let it through. He fell to five. He returned fire with his Lavamancer, leaving Jacobson at a perilous two life. He just needed two more cards in his graveyard.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r9maynard.jpg)
+![](https://i.ormos.uk/c9/a4/c9a46e0bad5c44da69fcbc907d30131f64cdfb829447fa862d917183b205d74e.jpg)
 
 One was the Snapcaster, who dove in front of the attacking Hierarch on the following turn after Jacobson added a second [Wild Defiance](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Defiance). [Vines of Vastwood](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vines+of+Vastwood) saved it. Maynard drew, and passed. With a shake of his head he pushed his poor Lavamancer in the path of the incoming Hierarch. His deck mocked him by giving him another Snapcaster a turn too late. He gamely pushed it in front of the Hierarch, and again Jacobson was ready with Vines. Then another Snapcaster, and this time the two creatures traded.
 

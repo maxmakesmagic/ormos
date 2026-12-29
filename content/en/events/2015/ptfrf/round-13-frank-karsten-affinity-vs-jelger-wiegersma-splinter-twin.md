@@ -58,7 +58,7 @@ Frank Karsten has been an outspoken voice of the game for the last fifteen years
 
 His opponent, Jelger Wiegersma, already has a staggering four Pro Tour Top 8s and thirteen Grand Prix Top 8s. Wiegersma has long been considered one of the most consistently dangerous players on the Pro Tour and his ability to control a draft table is envied by even the most decorated professionals. It's no surprise that Wiegersma went undefeated in the draft portion of this weekend's event, but he's going to need to put up some more victories in Modern with his [Splinter Twin](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck to secure a Top 8 in Pro Tour *Fate Reforged*.
 
-![](http://media.wizards.com/2015/events/ptfrf/r13_karsten_wiegersma.jpg)  
+![](https://i.ormos.uk/db/f3/dbf3210238214a501396a373999136068395580dcb96b264dda253b7f28061d1.jpg)\
 *It was a battle between two Dutch Hall of Famers, both aiming to remain in contention for the Top 8.*
 
 Wiegersma made an announcement as he entered the feature match area. "This is for champion of the Netherlands!"
@@ -77,7 +77,7 @@ In between games, the players enjoyed their opportunity to converse in Dutch. We
 
 Karsten's start was less impressive this game and his lone [Signal Pest](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) met a [Lightning Bolt](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) from Wiegersma.
 
-![](http://media.wizards.com/2015/events/ptfrf/r13_karsten.jpg)  
+![](https://i.ormos.uk/9c/f9/9cf969538f4584b682381862a2b47bda303635607353ed5f7324411ceadf1b91.jpg)\
 *Karsten's artifacts could do some serious damage if left unchecked, but in sideboarded games, that could be tricky.*
 
 [Steel Overseer](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) was next, but [Ancient Grudge](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) quickly dealt with the potential powerhouse.
@@ -98,7 +98,7 @@ Wiegersma went for it and Karsten happily showed him the [Dismember](https://web
 
 The game devolved into an awkward race between a few copies of [Blinkmoth Nexus](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) and some [Deceiver Exarch](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch)s. Karsten looked to be ahead in the race, but Wiegersma was able to buy an extra turn with [Cryptic Command](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to throw the math off.
 
-![](http://media.wizards.com/2015/events/ptfrf/r13_wiegersma.jpg)  
+![](https://i.ormos.uk/a6/ae/a6aeda5358d46622f3415cd221f5f3fd8ab79f34cfab22cf7449c2db6a78cf1e.jpg)\
 *Wiegersma already went undefeated through Limited. Now, he needed his [Splinter Twin](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck to hold up through Modern.*
 
 Karsten was just one attack from victory when Wiegersma stuck a [Splinter Twin](https://web.archive.org/web/20150207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) and sent a few billion creatures into the red zone to force a third game.

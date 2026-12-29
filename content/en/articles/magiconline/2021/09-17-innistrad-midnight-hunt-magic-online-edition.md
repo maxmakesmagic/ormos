@@ -89,19 +89,19 @@ This is the first set of two in our incredibly spooky double Innistrad "block," 
 
 First up is day and night. Once a player casts a creature with daybound and nightbound, each player will get a reminder displaying which time of day it is, much like how monarch or ascend functions, and it will usually start off as day:
 
-![Daybound](https://media.wizards.com/2021/images/daily/J28duw83de.png)
+![Daybound](https://i.ormos.uk/ff/50/ff5011bc32465c2d2642c16aacae0247c029a6c134e70ec4d44736133f9c4bf7.png)
 
 *"I'm calling this Conclave Titan"*
 
 And, of course, once the action calms down, it will become night and permanents with daybound will transform to their back face:
 
-![Nightbound](https://media.wizards.com/2021/images/daily/J2jwuefsye.png)
+![Nightbound](https://i.ormos.uk/61/e7/61e7c549dda0ef2429c14cbdd7f2e5c425614b3acd601d7d9c84030ee9d9af68.png)
 
 *"He'll rip your arms out, Jim."*
 
 Next up, we have disturb. This isn't too terribly complicated: if you have a card with disturb in your graveyard and you have priority and are able to cast it, it will be highlighted, and you'll be able to cast the back face as the spirit it's always longed to be:
 
-![Beggars](https://media.wizards.com/2021/images/daily/J23shdfwye.png)
+![Beggars](https://i.ormos.uk/6b/79/6b79f42ab7f2897731a25115c4fde03163d1a65116a4949f2ac67c8e49eb834a.png)
 
 ***"****If wishes were horses, beggars would ride."*
 
@@ -134,11 +134,11 @@ In addition, we've brought one more card from *Commander (2021 Edition)*, [Laeli
 
 We've also included the sweet basic lands from *Unsanctioned* for you to . . . hunt down.
 
-![Unsanctioned Basics](https://media.wizards.com/2021/images/daily/Hh237sdhye.png)
+![Unsanctioned Basics](https://i.ormos.uk/ec/e8/ece8933d45237c434116d32bd36bf6d9a34794e1978b23fc2709fa6508d582fa.png)
 
 And, finally, we've brought *Secret Lair*'s *Showcase: Strixhaven* to Treasure Chests, so you might find yourself opening one of these proto-Mystical Archive Cards!
 
-![Showcase: Strixhaven](https://media.wizards.com/2021/images/daily/yTw83sdfeD.jpg)
+![Showcase: Strixhaven](https://i.ormos.uk/e1/a2/e1a241df44fce6d74244d3a376da4ed43333f621c86966338d66781e99da8f7e.jpg)
 
 # Werewolves of London
 
@@ -146,11 +146,11 @@ Now, let's check out the Avatars you'll be able to find in *Innistrad: Midnight 
 
 First up, we have Arlinn, Unleashed, which you can find in the Deck Builder's Essentials item or the New Account Starter Kit, both of which can be found in the *Magic Online* Store.
 
-![Arlinn Avatar](https://media.wizards.com/2021/images/daily/D323ysdges.png)
+![Arlinn Avatar](https://i.ormos.uk/8d/0d/8d0dd0115720bc741f393a47103ef295132566ee776acdf14973b7bd8fa75174.png)
 
 Next, we have the three prestige avatars. The prestige avatars for this set will be using the now-familiar system: you earn five points for each Competitive Trophy and one point for every Friendly Trophy. At the end of the *Innistrad: Midnight Hunt* season, if you can scrounge up at least five points, you'll receive the uncommon Saryth, the Viper's Fang Prestige Avatar. If you cobble together twenty or more points, you will receive the rare Liesa, Forgotten Archangel Prestige Avatar. And finally, if you have proven yourself the alpha of the pack by claiming 40 or more points, you will earn the mythic rare Tovolar, the Midnight Scourge Prestige Avatar! Violence can be death—or a way of life.
 
-![MID Prestige Avatars](https://media.wizards.com/2021/images/daily/syw7eshdsf.png)
+![MID Prestige Avatars](https://i.ormos.uk/86/38/86388cb5fc392922fac4df4a9304df83eeae634ed46e88519f509b17d939adf1.png)
 
 And finally, here are the avatars you can find in Treasure Chests. These are always tradeable, and while some are beautiful and some are goofy, others . . . have issues. Watch out for those.
 
@@ -167,7 +167,7 @@ The Treasure Chest avatars for *Innistrad: Midnight Hunt* are:
 *   Sigarda, Champion of Light
 *   Fleshtaker
 
-![MID Treasure Chest Avatars](https://media.wizards.com/2021/images/daily/weh2377dhs.png)
+![MID Treasure Chest Avatars](https://i.ormos.uk/71/da/71da63021811754a8a5ced2f973d768b58ba6dcb32e5039d564cb01f1e13a7d9.png)
 
 # Hungry like the Wolf
 

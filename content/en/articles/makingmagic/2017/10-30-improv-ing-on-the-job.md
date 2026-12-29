@@ -86,7 +86,7 @@ With that explained, I shall begin my story.
 
 As a kid, I was very into theater. In fourth grade, I was the Tin Man in the *Wizard of Oz* and from then on I acted in every play I could get into. I took acting classes at the Cleveland Play House. I started writing plays for a local children's playwriting contest that I won for three years straight. In high school, I was involved in every play the school put on (in some context, not always acting) and ended up winning the Thespian Award my senior year. So, when I went to college, I knew that I wanted to get involved with theater in some way.
 
-![Mark as the Tin Man in his fourth-grade production of The Wizard of Oz.](https://media.wizards.com/2017/images/daily/mm20171030_mark.jpg)
+![Mark as the Tin Man in his fourth-grade production of The Wizard of Oz.](https://i.ormos.uk/8e/10/8e10168e4feeecbc4cda50ce4f5ace737ce4a6118df487e8bf1d33952d180f3f.jpg)
 
 *Mark as the Tin Man in his fourth-grade production of* The Wizard of Oz*.*
 
@@ -114,7 +114,7 @@ I'll give a real-world example. Early in *Innistrad* design, I asked my team to 
 
 I took time and resources to explore Tom's idea because I wanted to test its merit, and to do that, the whole team had to take it seriously. We had to go down the path of double-face design in order to understand its potential. We did, and eventually realized that it was the best idea.
 
-![Delver of Secrets](https://media.wizards.com/2017/images/daily/cardart_ISD_Delver-of-Secret.jpg)
+![Delver of Secrets](https://i.ormos.uk/98/1d/981dff3ee168c73d0b7dce44119c392e288b73f424a524fb00fc9a14f9a010e9.jpg)
 
 [Delver of Secrets](https://web.archive.org/web/20171030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) | Art by [Nils Hamm](https://web.archive.org/web/20171030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Nils+Hamm%22%5d)
 
@@ -148,7 +148,7 @@ A similar thing happened in *Ixalan* design. Dinosaurs started as window dressin
 
 In both of these examples, there was a push in design to figure out the heart of the set and then make sure that each new addition built upon that heart, advancing it and making the set even more about the thing that was going to make players sit up and notice it.
 
-![Dinosaur Stampede](https://media.wizards.com/2017/images/daily/cardart_XLN_Dinosaur-Stampede.jpg)
+![Dinosaur Stampede](https://i.ormos.uk/fe/e9/fee9323fc376a4da2a750f9c5c8da8f2dfd65f991e6ce7e8e961f9542caa9233.jpg)
 
 [Dinosaur Stampede](https://web.archive.org/web/20171030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dinosaur+Stampede) | Art by [Bram Sels](https://web.archive.org/web/20171030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Bram+Sels%22%5d)
 

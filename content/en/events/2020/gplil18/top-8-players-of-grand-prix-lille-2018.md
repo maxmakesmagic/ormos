@@ -112,7 +112,7 @@ The whole sideboard is a kind of trash, maybe Sleep.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplil18/t8_larsen.jpg)
+![](https://i.ormos.uk/2d/95/2d953fe560e36dc68ecf4eb74a4496b391a26a311f5c5a6f75f05f8569eb0894.jpg)
 
 **Name:** Christoffer Larsen
 
@@ -140,7 +140,7 @@ I played ten (!) mirror matches, so more Dinosaurs and [Find // Finality](https:
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplil18/t8_trotte.jpg)
+![](https://i.ormos.uk/20/2e/202eef420b3de45f6cf05fb78e3e9359188634d6beea2c448bc7367e86001d4c.jpg)
 
 **Name:** Florian Trotte
 
@@ -196,7 +196,7 @@ Mono-Red Frenzy because I liked my matchup against Golgari and most tier one dec
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplil18/t8_moral.jpg)
+![](https://i.ormos.uk/36/ad/36ad18522290c32f557fce460c3e7b73abb882fc6b79e807443a75945968b9cd.jpg)
 
 **Name:** Carlos Moral
 
@@ -224,7 +224,7 @@ Jeskai. I barely had time to prepare, so I chose what I felt comfortable with.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplil18/t8_dominguez.jpg)
+![](https://i.ormos.uk/e7/43/e743e6fd6b94370b86a193a287a5ee6a4927a6a9ee6e56a38f70759cd174fd92.jpg)
 
 **Name:** Javier Dominguez
 
@@ -252,7 +252,7 @@ Golgari Midrange. Andrea Mengucci and Anthony Lee told me it was good. It's also
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplil18/t8_torrisco.jpg)
+![](https://i.ormos.uk/38/4c/384ca8be6a64a9c311294504ca4987db81258ae08aae018c5f7e2354f1cb7ca1.jpg)
 
 **Name:** Alvaro Torrisco Jimenez
 

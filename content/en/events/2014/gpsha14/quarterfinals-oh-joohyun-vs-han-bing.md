@@ -80,7 +80,7 @@ However, that was not to be.
 
 Han cast [Rush of Battle](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Battle) and attacked with his entire team, dropping Oh to just 1 life. On the next turn, he flipped up [Mystic of the Hidden Way](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) to charge in for the kill unimpeded to the roar of the crowd. 
 
-![](http://media.wizards.com/2014/events/gpsha14/QF-Oh.jpg)
+![](https://i.ormos.uk/96/9a/969a3ed2377f6c79e53a02313bc7d1457d26af6f0c265859a82648a2ae1d6b63.jpg)
 
  *Oh loses the Jeskai mirror match and will have to settle for "merely' a Top 8 appearance.* 
 

@@ -75,7 +75,7 @@ It's Gate Week here on DailyMTG.com! And that can only mean one thing for ReCons
 
 Of course, I wouldn't just choose to run the maze any *normal* way. Read on...
 
-![](http://media.wizards.com/images/magic/daily/rc/rc248_possibilitystorm.jpg)  
+![](https://i.ormos.uk/0a/b8/0ab8d4e63ac7e9ac521fa3e2d4a48f93f9ff70dcb8bdd1961aaed5107810ebdc.jpg)
 
 It's not just Gate Week—it's also a budget week here on ReConstructed! Fortunately, the two themes work pretty well together. The Gates are all budget-friendly, as are many of the cards that work with them. Even better, many of you likely already have a [Maze's End](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze%27s+End) promo from the Prerelease! If you're looking for other budget ideas, feel free to look at the end of the column for some other decklists and additional ideas. 
 
@@ -1076,13 +1076,13 @@ I'll be back next week with a look at Modern during *Modern Masters* preview wee
 Gavin  
 [@GavinVerhey](https://twitter.com/GavinVerhey)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_leftOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Button_Static.jpg)](https://web.archive.org/web/20130520000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_RightOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Bottom_Static.jpg)](https://web.archive.org/web/20130520000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
+![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg)![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg)[![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](https://web.archive.org/web/20130520000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg)[![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20130520000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
 ![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  

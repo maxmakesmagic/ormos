@@ -142,7 +142,7 @@ After Brad Nelson and Corey Baumeister became the first brothers in this history
 
 Ok, let's get to it already. Check out this Top 8:
 
-![](http://media.wizards.com/2017/events/gpden17/m-t8_group.jpg)
+![](https://i.ormos.uk/6d/36/6d36bd08ba59d30f92a047c693bf5e9e2b172add3f5a818e3a964a1c68561b9d.jpg)
 
 Though I could talk about John Rolf running back his Grand Prix Cleveland Top 4 with Team Fire Squad; or talk about how Sam Pardee just got his thirteenth Grand Prix Top 8; or about Zach Kiihne killing it for Team Cardhoarder.
 
@@ -180,7 +180,7 @@ From these three lists and players, the Top 8 brought out two moments that will 
 
 This weekend was especially important for Braun-Duin ("BBD"), as he's been running cold for the better part of a year, and had been getting frustrated with his play and his demeanor. Just like Brad wasn't going to play in Denver because he didn't have a deck, Brian wasn't going to play because the flights were expensive and he was down in the dumps.
 
-![](http://media.wizards.com/2017/events/gpden17/m-Brad-Finals2.jpg) ![](http://media.wizards.com/2017/events/gpden17/m-BBD-Finals2.jpg)
+![](https://i.ormos.uk/7e/36/7e36a9717b5077fbd0b9d1aa5cd234ce8624700642c6c976c8975e326c36e268.jpg) ![](https://i.ormos.uk/7f/ee/7fee34918a27a903f01905536bcd642e21ea8b9588fb25649f8d1b421b620f7f.jpg)
 
 Just like BBD got Brad here by getting him a list, Brad got BBD here by finding better travel options and picking him up and dusting him off. "I'm the reason he's here, and he's the reason I'm on this deck," Brad said.
 
@@ -188,7 +188,7 @@ They sat down in the finals, both in disbelief that they were the last two peopl
 
 Brad took down the match and hoisted the trophy, but it really didn't matter at that point. Brad and BBD both left smiling from ear to ear. These two have been dear friends for years, making for one of the happiest finals ever.
 
-![](http://media.wizards.com/2017/events/gpden17/m-trio.jpg)
+![](https://i.ormos.uk/e7/6a/e76a074b4fae67db5d1cf5583e0b6cef7663e32f13426131f4dfe566d275d67c.jpg)
 
 #### The Bash Brothers' Semifinals – Brad Nelson vs. Corey Baumeister
 
@@ -198,25 +198,25 @@ Here we are two years later, and for the first time, the ultimate Top Moment wil
 
 It was when Nelson faced off against his brother Corey Baumeister in the semifinals. This moment had been building for years.
 
-![](http://media.wizards.com/2017/events/gpden17/m-Corey-Bolas-Planeswalker.jpg)  
+![](https://i.ormos.uk/55/fa/55fa8ffe0fdd6b1672b1f39ae6a2dba0a0ac6c3c41e90e86eddb976ebbc5f278.jpg)\
 *Corey Baumeister, Planeswalker*
 
 Anyone who knows Brad has heard him gush for ages about his brother who's "much better at *Magic* than he is"—"his intuitive grasp being off the charts"—but he just doesn't play the game as much. When Corey Baumeister started concentrarting on the game, and began putting up results, people got just a glimpse of truth in what Nelson was saying.
 
 Then came Grand Prix Minneapolis two weeks ago, where they both Top 8'ed.
 
-![](http://media.wizards.com/2017/events/gpden17/m-gpMinn17_BradandCorey.jpg)  
+![](https://i.ormos.uk/60/e7/60e78ca4b6e5f14b7935e266c4998144af8c6d39f87509d35d1047c69a651d70.jpg)\
 *Corey Baumeister and Brad Nelson happy as clams*
 
 They were, for the first time in the eyes of the fans, starting to become part of the same unit—the same team. On the same level—what Nelson had been shouting from the rooftops for as long as any of us could remember.
 
-![](http://media.wizards.com/2017/events/gpden17/m-Brothers-walking.jpg)
+![](https://i.ormos.uk/06/e1/06e13f87e3cffce5b9b79a18bb98159e344c4c6a3fc0e7378975c8cedce8cda9.jpg)
 
 But they didn't get to play each other, and neither of them won—Baumeister lost in the Finals. Grand Prix Minneapolis just whet their and our appetites to see the brothers both succeed, then have nothing left to do but clash.
 
 That's what made Grand Prix Denver so special. Not only was it the first time siblings had both made it to the Top 8 of consecutive Grand Prix events, but in the semifinals, Corey and Brad actually got to face off.
 
-![](http://media.wizards.com/2017/events/gpden17/m-Corey-Close-up2.jpg) ![](http://media.wizards.com/2017/events/gpden17/m-Brad-Close-up2.jpg)  
+![](https://i.ormos.uk/e2/16/e21614ddd5acb773d8aef3a09c7f6381db4c5cc318fdb49f8c22585cc692317a.jpg) ![](https://i.ormos.uk/6e/b5/6eb538151d1e64b0b62509b2055c2680bc4c8b311193a1f6930afb2b443a8b6a.jpg)  
 
 Just like the Finals match, the actual games of *Magic* were unremarkable. But that didn't matter, we were transfixed. And the brothers were elated to a level they could barely comprehend.
 
@@ -224,7 +224,7 @@ Brad Nelson is rarely at a loss for words. But after this tournament, he walked 
 
 But the second his brother showed up and hugged the living hell out of him, his face lit up—and that was all the processing he needed.
 
-![](http://media.wizards.com/2017/events/gpden17/m-Brothers-hug.jpg)
+![](https://i.ormos.uk/74/f5/74f5b83edf9efd2c73bd2e32247be8223d662afc129ca099ac48fed955faaa1a.jpg)
 
 After he left the tournament hall, heading back to his hotel, Brad tweeted this:
 

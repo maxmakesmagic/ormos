@@ -84,7 +84,7 @@ And now it's me who's burning up, figuratively, at least. I'm the first of my co
 
 My fingers tremble as I open the box. I can hardly bear to look at what I think, I *hope*, lies inside. As the lid loosens, I make out a hint of red. My heart seizes up, and all the fur on my hide stands on end, and suddenly I'm just staring at it, biting my lip so I don't start bawling over Sergeant Skormak with big, fat tears that extinguish his flames. I rein in my emotions, puff my chest with pride, then take the red cord out of the box and drape it around my neck and under one arm. My first accolade. A copper token dangles from it with "Boros Wojek" printed around the rim. They've entrusted me to keep the peace in our lands, to combat injustice, and to seek out what is honorable and righteous.
 
-![](https://media.wizards.com/2018/images/daily/cardart_GRN_Boros-Locket.jpg)
+![](https://i.ormos.uk/e9/7b/e97b718293eccf949c3273869e98b36b74f73144198746681f6347b1a54fb6a2.jpg)
 
 [Boros Locket](https://web.archive.org/web/20181024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Locket) | Art by: [Aaron Miller](https://web.archive.org/web/20181024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aaron%20Miller%22%5D)
 
@@ -144,7 +144,7 @@ He grins at me, and then flicks his tongue out to moisten an eyeball. "You know 
 
 I nod. Fortunately, I'm just in town for the evening, and she won't be my problem any longer than that. I press on. It doesn't take long to locate the bunker, hidden beneath overgrown weeds and wild cindervine enchantments slowly turning the facade to rubble. The place looks nearly forgotten, except for the infestation of baby hydras, each no bigger than the span of my hand. A few of the heads spit at me. I step out of the way, but some of the frothy saliva hits my boot. The acid isn't strong enough to eat through it, but light tan splotches develop on the dark brown leather. Protocol dictates that I report the hydras immediately, but they're not going anywhere, and my informant might.
 
-![](https://media.wizards.com/2018/images/daily/cardart_GPT_Gruul-Turf.jpg)
+![](https://i.ormos.uk/d1/a6/d1a6ff4cc7f66c217ceda5a23dee3e4540804dd46940e8d79b26198fda75cb10.jpg)
 
 [Gruul Turf](https://web.archive.org/web/20181024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf) | Art by: [John Avon](https://web.archive.org/web/20181024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22John%20Avon%22%5D)
 
@@ -204,7 +204,7 @@ My eyes stick to the release form. Something jumps out at me, something bad. I t
 
 "Late night, Wojek?" Aresaan says, her hand on my shoulder. "You can always count on a minotaur to work twice as long and half as hard, am I right?"
 
-![](https://media.wizards.com/2018/images/daily/cardart_GRN_Light-of-the-Legion.jpg)
+![](https://i.ormos.uk/5b/cc/5bcce5642907d29f320fa02ce64be4e4ffa4a71ea3d5c8ba1db038ff81ea61eb.jpg)
 
 [Light of the Legion](https://web.archive.org/web/20181024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Light+of+the+Legion) | Art by: [Alex Konstad](https://web.archive.org/web/20181024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alex%20Konstad%22%5D)
 
@@ -270,7 +270,7 @@ I grumble. I don't want her with me, but I don't want to go in there alone eithe
 
 I've always felt tiny standing before Sunhome, with its blocky stone towers like massive fists punching into the sky, but now I feel even smaller. Flames of justice burn high in their pyres, shedding light upon deceit and threats to order and unity. They may brighten the streets, but no way they're strong enough to reach through the shadows dwelling in my heart. We're greeted by the Sunhome Guard, a battalion of them standing in front of the silver-rimmed gates. Many of the guards are giants—brawny and bare-chested, save for a few well-placed buckles. Any money saved on clothing the brutes had clearly gone toward paying for the enormous maces they brandished. I work hard to ignore my urgent need to flee. Then two of the guards approach me, and I'm too petrified to run, even if I wanted to.
 
-![](https://media.wizards.com/2018/images/daily/cardart_RAV_Sunhome-Fortress-of-the-Legion.jpg)
+![](https://i.ormos.uk/6a/c2/6ac2041992f38987d7ca6caa74c80e525fb58bd3bc33b0345c9ada8a3fab598d.jpg)
 
 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20181024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome%2C+Fortress+of+the+Legion) | Art by: [Martina Pilcerova](https://web.archive.org/web/20181024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Martina%20Pilcerova%22%5D)
 
@@ -296,7 +296,7 @@ Another guard, a minotaur wearing her weight in gold-trimmed armor, pats me down
 
 The minotaur holds the invitation up. "Looks like the normal symbol to me. Left-handed fist. Nine rays."
 
-![](https://media.wizards.com/2018/images/daily/cardart_GRN_Integrity.jpg)
+![](https://i.ormos.uk/80/c7/80c7d0340442d7e2340e1845a38da00992878b445e81b3ce55912096b425bb0f.jpg)
 
 [Integrity // Intervention](https://web.archive.org/web/20181024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Integrity+%2F%2F+Intervention) | Art by: [Ben Maier](https://web.archive.org/web/20181024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ben%20Maier%22%5D)
 
@@ -320,7 +320,7 @@ He scowls down at me. "Sergeant Skormak was lucky to survive. A dozen shamans wo
 
 Hmmm. Probably wouldn't work well on someone who wasn't truly alive in the first place, someone who should have flamed out years ago. That wouldn't stop the outpouring of compassion, though. They'd let him rest up, just to be sure he was okay, but he'd be back in the office. . .all that sympathy and no one would think twice about promoting him. He'd make his way into Sunhome, with a nice cushy job. But no way could he have done this himself. A flame-kin outside of the battlefield would draw too much attention. He needed someone who could walk around the city, unnoticed. Someone people were used to seeing on the streets.
 
-![Boros art](https://media.wizards.com/2018/images/daily/pBvTvm4ZPW.png)
+![Boros art](https://i.ormos.uk/5c/b0/5cb0c374059c484ff009a30164fd30a5e01eaeac4686eedbd3804d81647d66d3.png)
 
 Art by: [Wesley Burt](https://web.archive.org/web/20181024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -392,7 +392,7 @@ I tilt my head, aim my horns, and ram him with all my might. He flies back into 
 
 "I got you, Wojek," Aresaan says. She frees an emergency water elemental from the wall nearby, then aims it at Skormak. The elementals clash, steam fills the office, but soon both the fire on the desk and the fire upon Skormak's skin extinguish. He smolders like a pinched wick, then dissipates into a pile of wet ashes and charred armor.
 
-![](https://media.wizards.com/2018/images/daily/cardart_GRN_Invert.jpg)
+![](https://i.ormos.uk/81/39/8139b9bda3ece347f5766b38d4e5865a82250d2b1e5117a886656f59c8a1d8a4.jpg)
 
 [Invert // Invent](https://web.archive.org/web/20181024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invert+%2F%2F+Invent) | Art by: [Mathias Kollros](https://web.archive.org/web/20181024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mathias%20Kollros%22%5D)
 

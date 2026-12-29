@@ -55,7 +55,7 @@ As Asia's world city, Hong Kong has transformed into one of the most cosmopolita
 
 Let's take a look at some of the highlights of Day 1!
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day1_Opening2.jpg)
+![](https://i.ormos.uk/cf/5d/cf5dfb101b072a664d0c9e980f3b22a0135cc79a25fcc83dc331151defc03ea3.jpg)
 
 # Japanese Heavyweights Cancel Their Trips In The Face of Typhon Mangkhut
 
@@ -73,7 +73,7 @@ Tomoharu Saito also canceled his trip to Hong Kong, which was a supremely rare o
 
 With several heavyweights out of the way, it was a golden opportunity for the rest of the field to earn some precious Pro Tour invites, as well as to pick up some precious Pro Points!
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day1_Opening.jpg)
+![](https://i.ormos.uk/b1/85/b1850dc6351cf6abb487154804bb25bfdca60ee316e9963d1b979572744f6b74.jpg)
 
 # The Last Chance For Some Precious Points
 
@@ -87,7 +87,7 @@ We checked in with the top players in the room today to find out about their cur
 
 The above players had the luxury of taking a short break, and that was a luxurious spot to be in when were compared to these few other players.
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day1_HuangHaoShan.jpg)  
+![](https://i.ormos.uk/2d/96/2d96a4235b31af3ae18f650c6ff7ef1ed62919ef71f3e3442ee4f160d10ad0d2.jpg)\
 *Huang Hao-Shan is in danger!*
 
 Huang Hao-Shan found himself in the unfortunate position of fallingoff the train or the first time in five seasons. Sitting at 30 Pro Points, he needed at least second place finish if he wanted another year of professional *Magic*. Since he was guaranteed Silver for at least one Pro Tour, he could work on his total in the upcoming three months and hit Gold three or four months later to maintain another year.
@@ -96,14 +96,14 @@ Not only that, Huang was one Pro Point behind Grand Prix Indianapolis 2016 Champ
 
 Some other players chasing Gold level were also in attendance. To hit the required 35 Pro Points, Yoshihiko Ikawa needed X-4, Yuuki Ichikawa needed Top 8, while Ernest Lim and Yuki Matsumoto had to make the finals. Ikawa had mixed feelings about his chances, while Ichikawa decided to give him a morale boost by telling himself that the Top 8 was "real easy".
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day1_YoshihikoIkawa.jpg)  
+![](https://i.ormos.uk/ff/1e/ff1eb6985fd4ac3df72d41961a56113f9739882806381e84a2b896c01417a325.jpg)\
 *Yoshihiko Ikawa tries to stay positive in his quest to hit Gold level.*
 
 # The Third Member of Team Hong Kong
 
 Since we're in Hong Kong, I decided that I wanted to feature Team Hong Kong. Except that, nobody knew who the third member was.
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day1_AlexanderDadyko.jpg)  
+![](https://i.ormos.uk/d2/b1/d2b16804c4971245f36ecafaf1e5e31e4a931bc8f5ce3e16db55c0b279bebac2.jpg)\
 *Hong Kong National Champion 2018, Alexander Dadyko*
 
 To get the story started, I sought out the newly-minted National Champion of Hong Kong, Alexander Dadyko. Dadyko defeated Lee Shi Tian in the finals to earn his first title and was overjoyed to have Lee on his team. Lee, currently sat at 45 Pro Points, was also the current Pro Point earner of Hong Kong, meaning that he had earned himself a "duplicate" invite. Regardless of what happened this weekend, Dadyko and Lee were guaranteed to a spot at the World *Magic* Cup in Barcelona.
@@ -120,7 +120,7 @@ Meanwhile, Yam Wing Chun has 43 Pro Points, and he could earn a spot at the Worl
 
 Interestingly, Lee and Yam were not the only players from Hong Kong in the equation. Grand Prix Guangzhou 2016 finalist Wu Kon Fai came in third at Hong Kong Nationals. Since Lee came in second, Lee would have to pass down the invite if he remained the top Pro Point earner. However, if Yam overtook Lee as the top Pro Point earner, Lee would be forced to save the 2nd place invite from Nationals for himself and thus displacing Wu.
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day1_YamLeeWu.jpg)  
+![](https://i.ormos.uk/4d/f0/4df064d2b031795c6ff5b7742e85994887d7f9e598c5ccef95fdc37f63e0a678.jpg)\
 *(From left) Best of friends, Yam Wing Chun, Lee Shi Tian, and Wu Kon Fai.*
 
 Yam added, "basically, I cannot reach Platinum even if I won Grand Prix Hong Kong. Today's battle is actuall not between Lee and me, but it is between me and Wu. It's either him or me at the World *Magic* Cup."
@@ -129,7 +129,7 @@ This three-way tussle between three good friends was the focal point of the loca
 
 # Five 8-0 Players Atop The Competition
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day1_Round8.jpg)
+![](https://i.ormos.uk/c8/b6/c8b6ee83fb4d0480e4e28f98a15e065f724c41750067aa55f75fc29bf789fddc.jpg)
 
 After eight rounds of Modern action, the field of 809 was reduced to 170. Among those were five undefeated players, namely Shota Takao, Richie Robert Ong, Takumi Utsunomiya Takumi, Yuya Hosokawa, and Sui Xin.
 

@@ -87,7 +87,7 @@ Twenty-two flights of stairs behind him. One to go.
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_csysnAEdbJ.jpg)
+![](https://i.ormos.uk/9b/03/9b03bff2d1fdbca4c23a4f8099fbf5e02366504dcd291dae227da6c3bf99f064.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -231,7 +231,7 @@ He ran up the stairs this time, around the curve of the ring, all the way to its
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_TlxF0Eozkd.jpg)
+![](https://i.ormos.uk/f0/a0/f0a06da27fdee693aa87ef564c0657c972062b82611a47410d1b19c800bfef89.jpg)
 
 Art by [Jaime Jones](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -267,7 +267,7 @@ As he chewed, the guide ring—smaller and more sensitive than the primary—rea
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_C2dgxJL9kA.jpg)
+![](https://i.ormos.uk/a8/66/a866b97e89d792a86a82cf4f637e7b8edbe48224cec6d8f7d3c9653ed108bd1b.jpg)
 
 Art by [Jung Park](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -307,7 +307,7 @@ He scrambled to his feet and spun, but he was too late. Three of his schoolmates
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_iuDKcfi018.jpg)
+![](https://i.ormos.uk/f9/cc/f9cc1fc8ac0fb0823e995f0e7388d720586d9fbde955c619058882f3e5e043a0.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -527,7 +527,7 @@ Caden’s hand moved. Jace moved it. He didn’t know how or why or what Caden w
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_nkviaZbTp1.jpg)
+![](https://i.ormos.uk/5a/6a/5a6a3dc9ba83becbdb200ff177f2766cf2e370a0504932585c94da2ab6328340.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -743,7 +743,7 @@ He and his parents climbed the final set of steps to the observation deck, a sec
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_eYmk2V6W8c.jpg)
+![](https://i.ormos.uk/68/9b/689b428908050b5d23bff4116039d7f6630e810f2fa14edc2c6a38a0eeee01fa.jpg)
 
 Art by [Slawomir Maniak](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -989,7 +989,7 @@ There were long hours studying magical theory in the sphinx’s library; mental 
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_M3YpNbbNbt.jpg)
+![](https://i.ormos.uk/2d/13/2d136aa1cf9fd8eefec5592c917a69fb233693985e6610df95b8cd4ded49fb83.jpg)
 
  
 
@@ -1027,7 +1027,7 @@ Jace could not read Alhammarret’s mind, and, out of courtesy, Alhammarret did 
 
 By way of answer, Jace opened up a particular set of memories to Alhammarret’s scrutiny. Jace had learned from a high-ranking Separatist officer of Trovian designs for a surprise springtime offensive. They planned to cross the Rime Marshes before the thaw and drive for the Ampryn Core. It would be a brutal campaign for both sides, bringing the fighting to previously untouched civilian territories and potentially breaking the Ampryn stranglehold on the Core States. And Jace had learned of it without letting the Trovians know who he was or what he had gleaned from them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_swgqYY2U25.jpg)
+![](https://i.ormos.uk/92/3e/923eb99312d919afd5ca8d0d7daa0168a3c2693d0c9e4bb96695932463661bd8.jpg)
 
 Art by [Cynthia Sheppard](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
@@ -1107,7 +1107,7 @@ The sphinx’s thoughts were immense and powerful, a buffeting cyclone of mental
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_IooxilJ2nH.jpg)
+![](https://i.ormos.uk/00/cc/00cc9afc0ea08002b6729cff4d42b13373d6cc87d3e8e93c55028ea43cd42cb9.jpg)
 
 Art by [Ryan Barger](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Barger%22%5d)
 
@@ -1219,7 +1219,7 @@ He peered into a few more soldiers’ minds until he found his new quarry. A gen
 
 Under cover of darkness, while the lamps in the tent were still lit, Jace stepped over the sleeping forms of the two door guards.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AqG952jRlU.jpg)
+![](https://i.ormos.uk/3d/53/3d53dc4e64d95f9900204352e30945c31ac2df7a719913d981fa3dd37830c014.jpg)
 
 Art by [Cynthia Sheppard](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
@@ -1399,7 +1399,7 @@ Alhammarret stood up, and the full force of his mind hit Jace like a storm front
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_1uqbRIlQbo.jpg)
+![](https://i.ormos.uk/f7/aa/f7aa5db74e01738696e2804268c485c2b885c764ca2e8d3da17465d7a6064b42.jpg)
 
 Art by [Yan Li](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Yan%20Li%22%5D)
 
@@ -1455,7 +1455,7 @@ and
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_UgcHouETJM.jpg)
+![](https://i.ormos.uk/cd/38/cd385d847434e2c2b074248e2cbcec79a9ad2e9915bcf6286b5a16125e4c5d3e.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -1661,7 +1661,7 @@ He’d have to wait and see.
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_EizdEEZTUQ.png)
+![](https://i.ormos.uk/89/bb/89bbad48316552529f3e06632d56c9aab1459649f3adea23f009d4e20cebe207.png)
 
 Art by [Jaime Jones](https://web.archive.org/web/20150624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 

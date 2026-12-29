@@ -67,7 +67,7 @@ render_recovery: []
 
 ## *Murders at Karlov Manor* Mastery Pass
 
-![A corkboard with red pins holding pictures of suspects, and red yarn connecting them, with the text, The Murders at Karlov Manor Set Mastery has arrived! Complete quests to earn packs, companions, and more as you uncover all the mysteries of the Mastery Track!](https://media.wizards.com/2024/images/daily/mkm_mastery_trl88ste1ike_2.png) 
+![A corkboard with red pins holding pictures of suspects, and red yarn connecting them, with the text, The Murders at Karlov Manor Set Mastery has arrived! Complete quests to earn packs, companions, and more as you uncover all the mysteries of the Mastery Track!](https://i.ormos.uk/0f/c0/0fc09d0867583018a2dd808278801ae93de39c52cf56eb0efa0933a687e19740.png)
 
 ### Avatars
 

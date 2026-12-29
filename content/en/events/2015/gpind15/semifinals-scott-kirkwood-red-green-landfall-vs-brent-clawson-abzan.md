@@ -72,7 +72,7 @@ That aggressive potential was on full display in the first game, as Kirkwood cur
 
 He had found a card that could help in [Siege Rhino](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). Unfortunately, that would mean cracking a [Flooded Strand](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) to do so, and at just one life that wasn't a possibility. With that, the pair were on to the second game.
 
-**![](http://media.wizards.com/2015/events/gpind15/SF---Clawson.jpg)**
+**![](https://i.ormos.uk/dd/21/dd215e453fec9820d8dce675f0928f6326cee688f7c1df6f275fb064d71046dc.jpg)**
 
 In the second game it was Clawson who got to be aggressive, turning his [Warden of the First Tree](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) into a 3/3 and drawing first blood by attacking past a [Scythe Leopard](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Leopard). That plan changed quickly when [Monastery Swiftspear](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) plus the Leopard rumbled back for 4 damage. With that, both players began to build up their board, with Anafenza and [Siege Rhino](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) for Clawson and a pair of landfall creatures for Kirkwood, who was holding an ominous grip of three cards.
 
@@ -80,7 +80,7 @@ Wary to avoid the “combo kill,” Clawson kept his team back before casting [D
 
 Kirkwood debated long and hard over whether or not to keep his six-card hand in the decider. Finally, he decided to keep, and bottomed the top card of his deck before playing a Mountain and passing.
 
-**![](http://media.wizards.com/2015/events/gpind15/SF---Kirkwood.jpg)**
+**![](https://i.ormos.uk/3a/9c/3a9c7324e5ca36945ea2dd2183a5fc8b5900711bc867db0bc21b63bb9c166b9c.jpg)**
 
 The reason for his consternation quickly became clear, as he missed a second land drop and was forced to pass back without a play. While Clawson got on board first with a [Hangarback Walker](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker), he was also forced to pass after failing to field a third land.
 

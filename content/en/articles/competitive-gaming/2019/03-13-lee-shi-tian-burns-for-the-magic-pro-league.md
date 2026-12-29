@@ -66,7 +66,7 @@ Lee Shi Tian is a name that's burned into *Magic* history—almost literally. Wh
 
 "Then the MPL happened."
 
-![](https://media.wizards.com/2019/images/daily/CG20190313_LeeShiTian.jpg)
+![](https://i.ormos.uk/e7/56/e7567d4bfd5b7624687422a255d7e1518eed689bcd30e152140c8d6e18ef3967.jpg)
 
 The *Magic* Pro League kicked off 2019 as a cadre of *Magic*'s standout players. With a roster ranging from Hall of Fame members to the newest up-and-coming Champions, the MPL transformed the professional *Magic* scene.
 

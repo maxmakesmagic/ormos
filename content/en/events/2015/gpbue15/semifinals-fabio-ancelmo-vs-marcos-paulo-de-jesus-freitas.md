@@ -58,7 +58,7 @@ Marcos Paulo De Jesus Freitas, a systems analyst from Rio De Janeiro, upset the 
 
 In the first game, Paulo De Jesus Frietas started to ramp his mana with [Sylvan Caryatid](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and threatened to play some very big spells on the following turn when he played a morph that was, in all likelihood, a [Rattleclaw Mystic](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic).
 
-![](http://media.wizards.com/2015/events/gpbue15/sf_dejesus.jpg)  
+![](https://i.ormos.uk/e3/d2/e3d2e5c36c60ec940e3b631bd2b969bd6b07549e94bd0531481e2562857c1dfc.jpg)\
 *Marcos Paulo De Jesus Freitas*
 
 Ancelmo wasn’t playing anything to the board despite having a very large hand. Paulo De Jesus Frietas thought about his options and presumed he would need to drain his opponent of removal spells before he stuck his Dragonlord.
@@ -73,7 +73,7 @@ The second game featured [Soulfire Grand Master](https://web.archive.org/web/201
 
 Paulo De Jesus Freitas didn’t have any big threats, though, and once [Outpost Siege](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) stuck for Ancelmo, he looked to be in solid control of the game.
 
-![](http://media.wizards.com/2015/events/gpbue15/sf_ancelmo.jpg)  
+![](https://i.ormos.uk/07/cd/07cd952ed94830e9331f7b980532ae20278d573b40587c25efdec890c738aa01.jpg)\
 *Fabio Ancelmo*
 
 Ancelmo was drawing multiple cards a turn for the entirety of the game, but he soon found himself in a rough position when Paulo De Jesus Frietas cast [Dragonlord Atarka](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). Even though it was his birthday, Ancelmo couldn’t find a removal spell for the massive dragon. Ancelmo, did, however, have [Anger of the Gods](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) and [Soulfire Grand Master](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master) that were able to join forces to gain him a ton of life and put him well above 30.

@@ -61,7 +61,7 @@ render_recovery:
 ---
 It doesn't look quite like ramp—there's eight total ramp cards; it doesn't look quite like dragons—there's only five actual dragons (joined by [Draconic Roar](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draconic+Roar) and [Haven of the Spirit Dragon](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haven+of+the+Spirit+Dragon)s); it doesn't look quite like traditional green-based *Shadows over Innistrad* Standard decks (there's no [Tireless Tracker](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) to be found). It's Team East West Bowl Ben Friedman's 4 1/2-Color Dragons.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt_16_dragons_friedman_edit_1.jpg)  
+![](https://i.ormos.uk/33/89/3389ca6e153b1d7501224eeb36908c55aa6111f9543d32a5d54fdf6516d800ed.jpg)\
 *Ben Friedman*
 
 Well, it's not really *his*, and he's the first to point that out. “It's all Chris Fennell ... he just said, ‘Oh, this is a brew I've been working on,'” and Friedman bit hard.
@@ -76,7 +76,7 @@ Friedman's intent in playing the deck, and Fennell's with creating it was to thr
 
 The ability to play quality two-drops and continue a ramping curve into a giant top end goes a long way against a lot of decks. But Friedman admits freely that he hasn't mastered the deck yet, and knows it can use some tuning. When I asked about whether it was full four copies of [Explosive Vegetation](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation), he said, “Yeah,” shrugging, “Fennell said it was important.”
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt_16_dragons_freidman_edit_2.jpg)
+![](https://i.ormos.uk/fc/c5/fcc57e1accc8cad8ece7b75c563e0d2139d926990045cd78fe8305e4df220fc9.jpg)
 
 Even though he qualified the unfinished nature of the deck—“The numbers are *super* unturned”—he also defended many of the twos and threes found within. “That's really the way *Magic* is going nowadays. There are so many good threats; you don't always have to play four of all your things.”
 
@@ -90,7 +90,7 @@ And against Black-Green, he also has ways to make that match better post-board. 
 
 Ben Friedman's already having the time of his life piloting the deck. “Last round, I just beat Green-White Tokens, and he was like, ‘Nice Brew...'” Friedman imitated and exaggerated the sarcastic tone of his opponent. Then he just chuckled to himself about it.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt_16_dragons_friedman_edit_3.jpg)
+![](https://i.ormos.uk/12/22/1222f3d35c55c47c8ee033b5e905268ca126073d6640fd515397f990a18b97ff.jpg)
 
 4 1/2-Color Dragons is a strong, fun deck that explodes on the battlefield like few others in the format. And it's a great deck to take out for a spin and find some new avenues to explore. To help with some inspiration on potential changes, Friedman said that in previous versions, both [Shaman of Forgotten Ways](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Forgotten+Ways) and [Tireless Tracker](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) held prominent spots. Shaman in particular seems curry-level spice, and is searchable with [Woodland Bellower](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Bellower).
 

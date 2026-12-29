@@ -69,7 +69,7 @@ After all, why stop with just Platinum when you can also win the title of 2014-1
 
  
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_sigrist.jpg)  
+![](https://i.ormos.uk/ff/79/ff79e28d786c16edd836dd8fabcbd57bdd862af3a5c6796daa25c13f5b717cc3.jpg)\
 *2015 World Championship Competitor Mike Sigrist*
 
  
@@ -98,7 +98,7 @@ Sigrist had been a mainstay at events, but never had his big breakthrough. This 
 
  
 
-![](http://media.wizards.com/2015/events/ptori/sigirst_poy-2015.jpg)
+![](https://i.ormos.uk/e4/95/e49546a15ea949fe5a23e924a7613d6a5cfac93495ccec482b935c3beee23a20.jpg)
 
  
 

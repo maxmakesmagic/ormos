@@ -58,15 +58,15 @@ A quiet showdown of 65 teams kicked off a fast-paced Day 1 at Grand Prix Detroit
 
 The the three-way race still tight coming into Detroit, it was any player's run to make as top-ranked Seth Manfield, 2nd-ranked Reid Duke and 2nd-ranked Luis Salvatto each could take the turn they needed to pull ahead.
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-day-1-braun-duin-manfield-nelson.jpg)
+![](https://i.ormos.uk/bd/55/bd55cf5ccb9d8d16a9cd01fe5ebde046f2fc51cb11d67f27a03b4fd004a5b523.jpg)
 
 For Manfield, his team’s day ended on Day 1 after a rocky start and disappointing record to round out the day. With the World Championship around the corner, any plans to battle one more time at Grand Prix Stockholm would be made at the last minute—and eat into the precious prep time his team carved out.
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-day-1-turtenwald-jensen-duke.jpg)
+![](https://i.ormos.uk/52/c7/52c7e64b115be065fd50a938dd25166da5d32c5b52ae032a7e790b022f3a4d56.jpg)
 
 For Duke, his team struggled early in Day 2 picking up another loss and draw. Entering Round 12 at 7-2-2 was going to be a moonshot for Top 4, and battling the back half of the day for prizes was the only consolation. Whether he’d make a run at Stockholm next weekend was still a question to be answered.
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-day-1-salvatto-hayne-saporito.jpg)
+![](https://i.ormos.uk/07/3f/073f5eb98317799f2ddfdefc56d819760c53d1ffce82f2d7ae10a1ede62f03a6.jpg)
 
 For Salvatto, his team too hit the skids during Day 2. While their stayed in Top 4 contention the longest of the teams with a potential Player of the Year, in the end his team too fell short of the finish he was looking for. His last chance to secure the title would be the following weekend in Stockholm where he has already made arrangements to battle.
 
@@ -114,6 +114,6 @@ Like Perez, Lopez played the deck he knew best in the format. “I’ve been pla
 
 Courson too. “I came in second in like 14 PPTQs in four month. I stopped playing them because I just couldn’t win. Now I’m Bronze and going to the Pro Tour. It’s very surreal."
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-winners-trophy-social.jpg)
+![](https://i.ormos.uk/28/97/2897fdee0eecd3108feee574f59298c8cec35d0af437f21b991dd11c60db286b.jpg)
 
 Courson, Perez and Lopez rallied from two losses and earned the dream of players around the world: Become Grand Prix champions. Congratulations again to the newest winning team from downtown Detroit!

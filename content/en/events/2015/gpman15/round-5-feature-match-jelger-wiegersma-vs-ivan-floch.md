@@ -66,7 +66,7 @@ Wiegersma added [Fleecemane Lion](https://web.archive.org/web/20150103000000/htt
 
 "Now, how do I sideboard?", wondered Wiegersma as he reached for the sideboard.
 
-![](http://media.wizards.com/2014/events/gpman15/FM5-Jelger-Wiegersma.jpg)  
+![](https://i.ormos.uk/d9/76/d976d7e293126ab86f5af1723b833848318e4662777c1064252c216c700b4322.jpg)\
 *Double Anafenza and double [Rakshasa Deathdealer](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) does the trick.*
 
 **Jelger Wiegersma 1 - Ivan Floch 0**
@@ -83,7 +83,7 @@ When Floch untapped to drop [Siege Rhino](https://web.archive.org/web/2015010300
 
 When Wiegersma attacked with his lone rhino, Floch shoved his entire team in its way, losing only one of two [Courser of Kruphix](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix). [Wingmate Roc](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) was the reason of this seemingly senseless but legitimate attack. A second [Wingmate Roc](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) was not quite useful at racing [Whip of Erebos](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos). When Floch pointed [Glare of Heresy](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy) at one of the four birds, Wiegersma conceded soon after seeing a third Rhino on the top of Floch's deck. It would be impossible to kill Floch with just 9 damage on the board.
 
-![](http://media.wizards.com/2014/events/gpman15/FM5-Ivan-Floch.jpg)  
+![](https://i.ormos.uk/46/33/46334687f642e928d41d88bb5ca88a594bbcb71003d7f4b94300729381f2cb8f.jpg)\
 *Floch equalizes game with the help of [Whip of Erebos](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) and triple [Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).*
 
 **Jelger Wiegersma 1 - Ivan Floch 1**

@@ -96,7 +96,7 @@ Just a couple of days ago, Martin Juza rose to the top of the 1800+ player Grand
 
 What type of a deck did Martin Juza use to take down this humongous tournament? Infect, that's what!
 
-![](http://media.wizards.com/images/magic/daily/li/li115_hand.jpg)  
+![](https://i.ormos.uk/55/af/55af8418adee7e6fae753f16c59a8aecd20dfb174894f74001d21b0a85118e13.jpg)
 
 And what an infect deck it was!
 
@@ -154,7 +154,7 @@ And what an infect deck it was!
 
 Without any rares, Juza would still have had a fearsome deck. But when Juza picked up a second [Hand of the Praetors](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+the+Praetors) in pack three with his seventh pick in the third pack of the draft, it put his already very impressive infect deck over the top.
 
-![](http://media.wizards.com/images/magic/daily/li/li115_2Cards1.jpg)  
+![](https://i.ormos.uk/9d/4e/9d4e358c16db49a441be68fb3c1e5aa8e184c80ab8695b20fc3396784a43ded9.jpg)
 
 Three matches, six games, and sixty poison counters later, and Martin Juza was able to put his hands (of the praetors) together in celebration as he had just won another Grand Prix.
 
@@ -172,7 +172,7 @@ In isolation, infect creatures tend to be much better than regular creatures. Bu
 
 Sure, a couple of infect creatures, like a [Tangle Angler](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Angler) and a [Necropede](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropede), could be fine additions to any deck. But if you pick up about seven infect creatures and seven regular creatures you will often find yourself having a lot of trouble actually killing your opponents.
 
-![](http://media.wizards.com/images/magic/daily/li/li115_poison.jpg)  
+![](https://i.ormos.uk/2c/f2/2cf242d893e566512a9a9435092cabcfac49455f8c137cb2597cd8116d20ec12.jpg)
 
 I have seen and been involved in a number of games that saw a player win the game on 3 life and eight poison counters or even 1 life and nine poison counters. 
 
@@ -204,7 +204,7 @@ Whether you go with a more aggressive, or a more controlling infect deck, it's i
 
 This means that the two-mana infect creatures are actually a lot better than you might think they are (and are certainly a lot better than I initially thought they would be) in a dedicated infect deck.
 
-![](http://media.wizards.com/images/magic/daily/li/li115_stinger.jpg)  
+![](https://i.ormos.uk/15/2e/152edf6227c21900139dd36e588e76f6f37877ad8149c4c074cbac8b071a2e8a.jpg)
 
 The first time I saw [Plague Stinger](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger) at the Prerelease, I wasn't very impressed. Then someone played a [Plague Stinger](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger) against me on turn two and I realized just how much trouble I was already in.
 
@@ -232,7 +232,7 @@ The cheap infect creatures aren't the only ones that you need to worry about pic
 
 Normally I'm not that big of a fan of pick orders as there are so many exceptions to every rule. 
 
-![](http://media.wizards.com/images/magic/daily/li/li115_cyst.jpg)  
+![](https://i.ormos.uk/0e/62/0e62a0645242e5ef5bf3f71c01223369474430e329c4944be586052f6f269dd2.jpg)
 
 So while I have no problem comparing two cards of wildly different power levels like the extremely menacing [Cystbearer](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cystbearer) to the marginal, but still playable, [Sylvok Lifestaff](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Lifestaff) I wouldn't want to directly compare, say, [Instill Infection](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instill+Infection) to [Contagious Nim](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagious+Nim) even within the context of infect decks as they are close enough in value that I could easily see myself taking either one of them depending on the condition of my deck.
 
@@ -240,7 +240,7 @@ But for a deck like infect, where you are pretty much trying to do the same thin
 
 Fortunately for us, in an interview with Tim Willoughby at Grand Prix–Bochum, Pro Tour–Honolulu Champion, and infect afficianado Kazuya Mitamura [was nice enough](https://web.archive.org/web/20101102000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpboch10/day1#6) to share his pick order for infect creatures (leaving out [Putrefax](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefax) apparently by accident and [Vector Asp](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vector+Asp) on purpose).
 
-![](http://media.wizards.com/images/magic/daily/li/li115_km.jpg)
+![](https://i.ormos.uk/a1/5b/a15ba35f801d18efc2ebcabab1cfce2706c33c8546877637591252344cab2744.jpg)
 
 > [Skithiryx, the Blight Dragon](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skithiryx%2C+the+Blight+Dragon)  
 > [Hand of the Praetors](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+the+Praetors)  
@@ -258,13 +258,13 @@ Fortunately for us, in an interview with Tim Willoughby at Grand Prix–Bochum, 
 
 I was very surprised to see [Tangle Angler](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Angler) that high on Mitamura's list. While I always thought of it as a high pick in infect decks, before seeing Mitamura's list I would never have thought of taking it before [Cystbearer](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cystbearer) or [Plague Stinger](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger).
 
-![](http://media.wizards.com/images/magic/daily/li/li115_tangle.jpg)  
+![](https://i.ormos.uk/9b/00/9b00cad346833d949fa5343127c92296b350aa45310285a5c4d8605c961c4662.jpg)
 
 But, the more that I think about it, the more that I think that Mitamura might be right about the poisonous 1/5—[Tangle Angler](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Angler) can do more on its own than most of the cards in the set. It can singlehandedly pick away at your opponent's little creatures, or it can clear the path for the rest of your infectors to poison your helpless opponent to death.
 
 Throw a [Darksteel Axe](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Axe), on it and all of a sudden you get to put some serious hurt on even your opponent's largest creatures. Put an [Infiltration Lens](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infiltration+Lens) on it and you will draw a disgusting amount of cards while simultaneously eating away at your opponent's team.
 
-![](http://media.wizards.com/images/magic/daily/li/li115_tangleEquipped.jpg)  
+![](https://i.ormos.uk/e0/5a/e05a2208261de3d98dfd06187fedbe89e1726ed5b1129260f0f99bcb796f1561.jpg)
 
 While Mitamura's list is certainly useful (I know that it's improved the way that I think about drafting infect), don't feel like you need to take it as gospel. Maybe you have [Plague Stinger](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger) as your number one non-rare infect creature because you like to draft more aggressive infect decks, or maybe you have [Corpse Cur](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) a little bit higher than Mitamura does because you like your decks to be more controlling. If that's the case, and it's working for you, then feel free to keep doing what you're doing. So long as you understand why Mitamura would have his list like this you shouldn't feel bad about doing things a bit differently.
 

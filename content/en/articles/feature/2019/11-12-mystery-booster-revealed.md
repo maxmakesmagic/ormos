@@ -77,7 +77,7 @@ We've all played weird and fun Draft formats now and then. They can be wild, the
 
 Enter *Mystery Booster*.
 
-![Convention Edition](https://i.ormos.uk/a4/3c/a43ca5eac4d253f19bd66d02b64a6519432c81f739b92160df04fa7cd8603948.png)![Mystery Booster](https://media.wizards.com/2019/images/daily/1QYz4xM6L0.png)
+![Convention Edition](https://i.ormos.uk/a4/3c/a43ca5eac4d253f19bd66d02b64a6519432c81f739b92160df04fa7cd8603948.png)![Mystery Booster](https://i.ormos.uk/0a/fc/0afc6dd1a4c2d6d7a6db92e095f3bcbcb96f1d55ca14f255eb7f6c8bd070c996.png)
 
 *Mystery Booster* is a booster pack release inspired by those Chaos, Cube, and off-format drafts. It is, in effect, a chaos draft in a pack. With some twists.
 

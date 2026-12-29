@@ -80,7 +80,7 @@ We do a few different kinds of drafts. There are many different types of *Magic*
 
 In these drafts, play designers are not necessarily trying to win. Our goal is to try things out and make sure everything is working. For example, I might first-pick a weird build-around card and go all-in on it just to see if it works. If it doesn't work but the deck was fun, I would suggest adding more support for that strategy. I also might try out a color combination that was underperforming to get a sense of how it plays and what it needs to succeed. Winning is not important in these drafts; we are trying to learn as much about the set as we can so we can properly balance it and make sure it's fun to play.
 
-![Kindled Fury](http://media.wizards.com/2017/images/daily/cardart_HOU_Kindled-Fury.jpg)
+![Kindled Fury](https://i.ormos.uk/45/32/4532100e38725e294e39b8d628072bcc89df9b5959a25b9e5f443f7ab730ec11.jpg)
 
 [Kindled Fury](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindled+Fury) | Art by [Craig J Spearing](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Craig+J+Spearing%22%5d)
 
@@ -133,4 +133,4 @@ The stream was a total blast, as I got to battle various coworkers in *Hour of D
 
 So now that the first Wizards employee stream is in the books, what's next? More streams of course! We're working making this a more regular thing while trying to feature many different members of R&D. My personal plan is to continue tricking them into thinking I'm "working" by streaming, when in reality I'll mostly be goofing around. Looking forward to seeing you all in the next stream!
 
-![](http://media.wizards.com/2017/images/daily/PD20170825_Cheon.jpg)
+![](https://i.ormos.uk/6a/65/6a6507fc521ae80daee70c8fc63648907378337e8c9eae0bbd6260b1ce626a54.jpg)

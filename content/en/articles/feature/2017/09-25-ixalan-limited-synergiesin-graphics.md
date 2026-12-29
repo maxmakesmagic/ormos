@@ -61,10 +61,10 @@ archive_source:
   sha256: f53d4ed42fc4d6c9d6aaf2559c5d3aba7f4884ea67ec9a2e981e85f7c6d9c4e2
 render_recovery: []
 ---
-![](https://media.wizards.com/2017/images/daily/QqF7IPdwQr_DInosaurs.jpg)
+![](https://i.ormos.uk/06/4f/064fbad669ce4aaccc4b819b056d0a790d9eeffdeed3d5daf453a0697d69c7d6.jpg)
 
-![](https://media.wizards.com/2017/images/daily/oe6qumva3n_Merfolk.jpg)
+![](https://i.ormos.uk/89/b4/89b45d60afa80c00d7c946f1dd68024830bbd594f265f1f9f2fc8aa691654a7d.jpg)
 
-![](https://media.wizards.com/2017/images/daily/7OdB9succ8_Pirates.jpg)
+![](https://i.ormos.uk/53/fe/53fe852f0ec271821660b41c5ba685fcabe68ecc44d4fbb3a8d5a59eca4bbdb1.jpg)
 
-![](https://media.wizards.com/2017/images/daily/Il06Yy4oPv_Vampires.jpg)
+![](https://i.ormos.uk/5b/b8/5bb8ed97cd97072a421b002ea235ccc03afa954f1e20b1825889e4fe6b3055b1.jpg)

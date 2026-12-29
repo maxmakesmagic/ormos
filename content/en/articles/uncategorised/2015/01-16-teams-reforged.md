@@ -66,7 +66,7 @@ The shakeups for this Pro Tour are in no way limited to the new cards and any po
 
 I talked to Lee Shi Tian about the membership for Team MTGMint and how their team has changed between Pro Tours. The team will be heading to Washington, DC, with as many as ten players but two notable names from past events will not be there. Both Tzu Ching Kuo and Kelvin Chew found themselves without an invite for this event, which means extra work for Shi Tian.
 
-![](http://media.wizards.com/2015/images/daily/PlayerProfile_ShiTian.jpg)
+![](https://i.ormos.uk/61/ad/61ad4fd2ceed1fb6154e409fea7a2a5b1b6785cbdbf7119001c164e2339d8924.jpg)
 
 *Lee Shi Tian, Team MTGMint*
 
@@ -114,7 +114,7 @@ Another team that will find itself without a couple of core members is the trans
 
 "The problems we face are that we all have different people we'd like on the team, some are very close friends, and it's tough to say no to them. Todd (Anderson) and Brian (Braun-Duin) are Brad (Nelson)'s close friend and Valentin (Mackl) is Patrick (Dickmann)'s best friend. They meet the requirements to make the team and we needed "fresh" blood to replace the one who couldn't make it," explained Lévy about the new members on the team and what criteria is needed join Revolution. "The team is still young, and we have yet to write an official policy to determine exactly who can be in and can't. Basically, you need to be able to test with the team the week before and be qualified for the next Pro Tours so we can keep the team the same next time."
 
-![](http://media.wizards.com/2015/images/daily/PlayerProfile_Levy.jpg)
+![](https://i.ormos.uk/be/c6/bec65a7508e5bc8bc4f1e8d34169659d319070447d2f43387454d8d711b93803.jpg)
 
 *Raphaël Lévy, Team Revolution*
 
@@ -124,7 +124,7 @@ Perhaps the biggest shakeup in team rosters comes from two of the teams that hav
 
 "Tom and Sam are both valued contributors, along with Paul and Matt. It's a shame we had to lose them, but the time pressure of work and relationships has made it hard for them to attend the mandated practice periods before Pro Tours," explained Pro Tour Hall of Famer Jon Finkel about the roster turnover. He went on to say that Grand Prix San Jose was a contributing factor. "Also, playing in the weekend before GP is against the team bylaws, but obviously Team GPs are very attractive, especially for those living right by the site. We're losing multiple of the top 20 players in *Magic*, so obviously it's a huge loss."
 
-![](http://media.wizards.com/2015/images/daily/PlayerProfile_Finkel.jpg)
+![](https://i.ormos.uk/c8/f0/c8f0ea1c92bf2522a9ceb46334a98c9d00cf157ee25c0ca25c2e221174c1b092.jpg)
 
 *Jon Finkel, The Pantheon*
 
@@ -174,7 +174,7 @@ Finkel was joking about the LSV signing, but the other ChannelFireball team has 
 
 "We like the guys on Face to Face and think working together will be great for both sides, and at the very least is an interesting experiment," said ChannelFireball leader and Pro Tour Hall of Famer Luis Scott-Vargas. "It's a big team, but we are getting some good face-to-face testing in before the GP in California, and Modern is a format that rewards having lots of minds working on it. The majority of the team is meeting in California because Grand Prix San Jose is there and because Josh Utter-Leyton, Matt Nass, Sam Pardee, David Ochoa, and Tom Martell all live there, which makes testing more convenient. Unfortunately, that's balanced by the timing of the Pro Tour being such that a bunch of us can't make it out early for various reasons, so Eric Froehlich, Pat Cox, Guillaume Matignon, and Brandon Nelson are all meeting with the team either at the GP or on Monday in DC."
 
-![](http://media.wizards.com/2015/images/daily/PlayerProfile_Vargas.jpg)
+![](https://i.ormos.uk/20/6e/206e0434d0124144d7198a70a0028a02ee483933da618e18ba86fd531e562b43.jpg)
 
 *Luis Scott-Vargas, Team ChannelFireball*
 
@@ -228,7 +228,7 @@ Team Face to Face captain and Pro Tour Champion Alexander Hayne echoed LSV's com
 
 "I, personally, don't feel extra-confident in Modern, but our team definitely has some strong Modern specialists, with McClain, Pardee, and Wilson all really feeling at home in the format. I think that we will be well prepared, and last Modern Pro Tour was definitely a strong showing from our team. If we can do that well again, I would definitely view it as a success. So I would say I am fairly confident in the team as a whole doing well, even if I don't think Modern necessarily plays to my personal strengths," said Hayne.
 
-![](http://media.wizards.com/2015/images/daily/PlayerProfile_Hayne.jpg)
+![](https://i.ormos.uk/3f/04/3f04412d365102c3abfd5c3259c1a142648ebbf47ebbc002f9853e40d1c5e419.jpg)
 
 *Alexander Hayne, Team ChannelFireball*
 
@@ -266,7 +266,7 @@ With Tom Martell returning to his ChannelFireball Primes roots, that still leave
 
 "There are a mixture of motivations that led to our formation," said Pro Tour Hall of Famer Paul Rietzl of the new team. "Feeling that we might be more productive with a higher percentage of our testing online, inability or lack of wanting to commit multiple days or weeks away from work to spend in a testing house, the desire to mix things up, and strong mutual respect."
 
-![](http://media.wizards.com/2015/images/daily/PlayerProfile_Rietzl.jpg)
+![](https://i.ormos.uk/33/7e/337e3410a4ae6f837b0046efb97d98aa47e5078b42180cec538bb7f8c1cc7d6a.jpg)
 
 *Hall of Famer Paul Rietzl*
 

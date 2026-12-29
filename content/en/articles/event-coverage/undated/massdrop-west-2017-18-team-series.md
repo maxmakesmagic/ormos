@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/MassdropWest_Team.jpg)
+![](https://i.ormos.uk/b9/88/b988754409f8887d3ab33492a3b7153e99f4ba14770004928571f32efce59551.jpg)
 
 Massdrop West makes up the other half of the East-West team, again with some shuffling around and the debut of Shaun McLaren . . . uh, on a team!
 

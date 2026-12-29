@@ -68,7 +68,7 @@ Fortune and tiebreakers smiled on Tao, and he advanced to the Top 8 as the final
 
 Tao earned his revenge in that match, and was now on to the semifinals to face Nakamura's teammate and another Hall of Famer, Luis Scott-Vargas. The fan favorite was making his first Pro Tour Top 8 appearance since 2011, and despite his fears of a bad match-up with Tao's deck, had an opportunity to both avenge his teammate's loss and advance to the finals.
 
-![](http://media.wizards.com/2016/events/ptogw/sf_lsv_tao.jpg)  
+![](https://i.ormos.uk/f8/29/f829cbb8e9129855024169518f7b4f1b01cb255f3f2eb39b8b2cd23165abffd8.jpg)\
 *Jiachen Tao's incredible run has only continued through as he matches up against Hall of Famer Luis Scott-Vargas in the semifinals.*
 
 # The Decks
@@ -93,7 +93,7 @@ That offensive quickly stalled by Tao's [Drowner of Hope](https://web.archive.or
 
 Scott-Vargas may have been on the play for the second game, but it was Tao that made the first action, placing a lucky [Gemstone Caverns](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Caverns) into play before the game began. After that, it was all Scott-Vargas early, with [Eldrazi Mimic](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic) and then [Matter Reshaper](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper) teaming up with [Blinkmoth Nexus](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) to begin the assault. Tao slowed it down with a timely [Dismember](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) on the Nexus, and then found a land to cast [Thought-Knot Seer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) and remove Scott-Vargas's final non-land card in [Oblivion Sower](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower).
 
-![](http://media.wizards.com/2016/events/ptogw/sf_tao.jpg)  
+![](https://i.ormos.uk/9d/61/9d6129d76dae4290b87a466195d270e20315da543aaccf263a3974a0a895654f.jpg)\
 *Tao, like many of the Eldrazi decks in the tournament, is capable of some of the format's most explosive starts.*
 
 The game devolved into a board stall after that, with both players searching for a way to break the stall. All the while, Scott-Vargas's [Blinkmoth Nexus](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) was slowly poking away at Tao's life total, though it was far from a guaranteed path to victory given the slow clock.
@@ -106,7 +106,7 @@ While he was slowly whittling down Tao's life total, Scott-Vargas couldn't find 
 
 Scott-Vargas made the most of it, casting [Thought-Knot Seer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) off the top of his deck to remove the second Drowner. That eliminated any hopes Tao had of attacking soon, though he did work to build his board with [Vile Aggregate](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Aggregate) and a [Thought-Knot Seer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) of his own against the hellbent Scott-Vargas.
 
-![](http://media.wizards.com/2016/events/ptogw/sf_lsv.jpg)  
+![](https://i.ormos.uk/1a/ac/1aac72bab276f4aef781be325bb210a8f4a107862b8846e17936b551b2de0d8b.jpg)\
 *Scott-Vargas has reminded players and viewers at home why he is a member of the Pro Tour Hall of Fame.*
 
 The problem for Tao was that Scott-Vargas reached the critical threshold needed to activate [Eye of Ugin](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) first, and he soon began a stream of [Oblivion Sower](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower) and [Thought-Knot Seer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer). With the writing on the wall, Tao conceded the game.
@@ -119,7 +119,7 @@ Unfortunately for Scott-Vargas, luck was not on his side in games 4 and 5. Both 
 
 When Scott-Vargas tried to fight back from a mulligan to five in the final game, Tao had a second-turn [Thought-Knot Seer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) followed by a third-turn [Reality Smasher](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) followed by a fourth-turn [Eldrazi Obligator](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Obligator) to steal Scott-Vargas's 4/4 [Endless One](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One) and end the match in the blink of an eye.
 
-![](http://media.wizards.com/2016/events/ptogw/sf_taohandshake.jpg)  
+![](https://i.ormos.uk/d2/b8/d2b81f60b543eb1f4bfb720360e8d2e0d96204cad8a68317df193c787cb90b8c.jpg)\
 *With that, Scott-Vargas extended his hand to the first-time Top 8 competitor, and Tao found himself just one match away from the title of Pro Tour Oath of the Gatewatch.*
 
 **Jiachen Tao defeats Luis Scott-Vargas 3-2 and advances to the finals!**

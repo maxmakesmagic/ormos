@@ -71,7 +71,7 @@ Comparisons to other formats are slim. It has the deck-building time constraints
 
 It's a surprisingly interesting, diverse, and fun format. And has already won over some skeptics. Thirty-seven players signed up for the Full-Box Sealed on Friday, and a second one is firing today. The five top-finishing decks are *works of art*, and the main decks are later in the article.
 
-![](http://media.wizards.com/2016/events/gpalb16/Jeremiah-Jackson-and-his-spread-of-Red.jpg)
+![](https://i.ormos.uk/64/19/6419c85bbeb3f9f683bb58a0ffe1afc66a473dd25252b828f47bbb8d0bd4189e.jpg)
 
 I sat down with two players Ben Krantz and Jeremiah Jackson—who played Four-Color Madness Control and 14-Land Red, respectively—about this amazing format.
 
@@ -85,7 +85,7 @@ Jeremiah Jackson came at it from a little different tack. “I just wanted to do
 
 He's not a big netdeck fan: “I'm a brewer.” And for Jackson, this was a way to get the ultimate brewing out there. “It's my deck versus theirs; that's all.” But as they both said, because the decks *play* like Constructed decks, you get all the benefits of playing Constructed without having to follow an external metagame or worry about getting all the cards beforehand.
 
-![](http://media.wizards.com/2016/events/gpalb16/Ben-Krantz-and-his-big-finishers.jpg)
+![](https://i.ormos.uk/ea/7a/ea7ad15fd67ddf76d60f880dcc14ab4c874f1da845ed7ff53ce0ccaff6ca1511.jpg)
 
 Though they both understood the efficacy of time management, they had vastly different approaches to building, which illuminates the vast possibilities of the format. Krantz was focused on how to maximize a veritable karat of rares and uncommons, Jackson was hyper-focused on the synergies among the common cards. Which explains the divergences in their equally successful strategies.
 

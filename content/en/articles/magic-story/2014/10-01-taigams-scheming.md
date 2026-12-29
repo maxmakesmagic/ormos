@@ -84,7 +84,7 @@ The Marang River flowed through Sultai territory, deep into the jungle and aroun
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_treasurecruise.jpg)
+![](https://i.ormos.uk/fc/3b/fc3b7d8b396b5a5ced16f1aef268a251abe3d37dd870433fd2158bcb06cf2d99.jpg)
 
 Treasure Cruise | Art by [Cynthia Sheppard](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Cynthia%20Sheppard%22])
 
@@ -128,7 +128,7 @@ Taigam had always craved *more*. As a young man, he never knew what that meant. 
 
  
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cardart_taigamsscheming.jpg)
+![](https://i.ormos.uk/bc/63/bc63beae836bd5a951f3e6a588ddab4f2e7a0d5690168b0f7e429644222062a7.jpg)
 
 Taigam's Scheming | Art by [Svetlin Velinov](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Svetlin%20Velinov%22])
 
@@ -186,7 +186,7 @@ Outside, on the river, the sibsig stood in the water, tethered to Taigam's boat.
 
 As the guard sent by Taigam was exiting the ship to enact his task, half a dozen small daggers riddled his body and he fell over, dead, before he realized what had happened. The figures ran up the tethers, ready to perform their task.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cardart_leapingmaster.jpg)
+![](https://i.ormos.uk/e7/d2/e7d2534ae642042254a9b9392f034f20bbda8ddb99f96efb2a3ac74e1863fddc.jpg)
 
 Leaping Master | Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Anastasia%20Ovchinnikova%22])
 
@@ -208,7 +208,7 @@ Taigam moved to stand. He was able to dodge the first fist, but the second caugh
 
 Ebirri emerged from the shadows. One of the remaining monks threw daggers at Taigam, but the rakshasa growled in their direction and they fell to the ground as though hitting an invisible wall. Although Ebirri usually hunched over, the feline demon then stood tall, nearly hitting his head on the ceiling. Taigam pulled himself from the floor and saw a chance to free himself from the demon in the confusion. As the rakshasa willed dark magic, purple mist emanated from his eyes toward one of the monks. Taigam drew a dagger from his ankle and rushed toward the demon. Although the assassins were there to kill him, Taigam knew the greatest threat to his life had always been the rakshasa.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/cardart_rakashavizier.jpg)
+![](https://i.ormos.uk/a8/53/a85328fbf6425e9a030391c73b522bdbc0326dc8267c1fc111598ec5dc468bf3.jpg)
 
 Rakshasa Vizier | Art by [Nils Hamm](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Nils%20Hamm%22])
 

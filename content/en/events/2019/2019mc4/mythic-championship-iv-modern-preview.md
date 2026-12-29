@@ -63,7 +63,7 @@ Mythic Championship IV starts on Friday, July 26, in Barcelona, Spain. Friday an
 
 The goal of this article is to set the stage for fans who watched [Mythic Championship II in London](/en/events/2019/2019mc2/mythic-championship-ii-day-1-metagame-breakdown) but haven't kept up with the Modern metagame developments since then. After reading this article, you should be well equipped as a viewer going into the Mythic Championship IV broadcast.
 
-![](http://media.wizards.com/2019/events/2019MC4/MC2-Trophy-Shot-850x500.jpg)  
+![](https://i.ormos.uk/9c/be/9cbee1b8a82bfdbd7ac1773d13c033ee8ca6416387428830cc2e4ab383eb4037.jpg)\
 *Eli Loveman, champion of Mythic Championship II. He emerged victorious with Humans as his Modern deck.*
 
 At Mythic Championship II in London, where [the new mulligan rule](/en/articles/feature/2019/06-03-the-london-mulligan) was favorably tested, [the most popular decks](/en/events/2019/2019mc2/mythic-championship-ii-day-1-metagame-breakdown) were Tron, Izzet Phoenix, Humans, Blue-White Control, and [Dredge](https://web.archive.org/web/20190724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge), in that order. At Mythic Championship IV in Barcelona, these five decks will surely form a large part of the metagame again—but they will be using newly printed cards, and the rest of the metagame has changed considerably.
@@ -90,7 +90,7 @@ To provide an overview of successful Modern decklists in the two weeks since the
 
 I then used a point system to rank decks based on popularity and performance. Specifically, I gave each deck a number of points equal to its number of match wins minus its number of match losses. The resulting numbers don't translate directly to a deck's score-weighted metagame percentage because *Magic Online* leagues publish all 5-0 decks that are at least 20 cards different from each other. But they do adequately show how often decks appear in published data, weighted by performance.
 
-![](http://media.wizards.com/2019/events/2019MC4/MCIV_Metagame_Decks.jpg)
+![](https://i.ormos.uk/07/79/07791e07acd9d08e282604e48f65de11f7fbf07173056b030a3f227efab588cc.jpg)
 
 # Which Major Decks Got Better?
 

@@ -61,7 +61,7 @@ render_recovery:
 ---
 Today, 909 Dominarians gathered in Beijing for their shot at earning a champion title. Together with Grand Prix Dallas, these were the first individual Premier Events to feature *Dominaria* Sealed Deck. If you'd like to embrace the entirety of Dominaria's past and present, you might want to spend a few minutes with us to catch up on the most important moments of the day!
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_Paranoma.jpg)
+![](https://i.ormos.uk/ac/b7/acb7e5f77c945b043b7efa26974d4a6bbeb09b0a4e831cb14d43c993265e2fe1.jpg)
 
 # Blast from the Past
 
@@ -83,11 +83,11 @@ With a lot of iconic characters and cards returning to this highly-anticipated e
 
 With some help from the Japanese coverage team (Atsushi Ito, in particular), we check in with a handful of grizzled veterans who have played *Magic* for the majority of the game's 25-year history and have them share some memories about their favorite cards in *Dominaria*. Every card has its own story, and every story is worth sharing!
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_DominariaMap.jpg)
+![](https://i.ormos.uk/74/76/7476d12b0b16db8151d64c9dbf35308bd8e53cb1a5bb419451a163ae0fc8a290.jpg)
 
 Takuma Morifuji, who made the Top 8 at [Grand Prix Beijing 2017](/en/articles/event-coverage/undated/grand-prix-beijing-2017) last year, is a current Silver pro. His fondest reprint from *Dominaria* was [Juggernaut](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut), and for good reason.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1TakumaMorifuji.jpg)
+![](https://i.ormos.uk/35/27/3527f972a123a65a7aebdadbde126e3dae0cc5264f8f41377dbae784f2001068.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=443110)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443110)
 
@@ -95,7 +95,7 @@ Takuma Morifuji, who made the Top 8 at [Grand Prix Beijing 2017](/en/articles/ev
 
 "Back in those days, four mana for a 5/3 was considered to be oversized and had to be given drawbacks. Even cards like [Derelor](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Derelor) saw high-level tournament play. Today, [Juggernaut](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) feels very balanced in the current environment. I've glad to be able to play with [Juggernaut](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) again."
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_YutaTakahashi2.jpg)
+![](https://i.ormos.uk/70/56/7056eb8a16d3c3c7918cc61acd2a661493a3c99c849dd113b743de98c59c7bdf.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dread+Shade)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Shade)
 
@@ -103,7 +103,7 @@ Takuma Morifuji, who made the Top 8 at [Grand Prix Beijing 2017](/en/articles/ev
 
 As for three-time Grand Prix Champion Yuta Takahashi, [Dread Shade](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Shade) reminded him of [Nantuko Shade](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade), a card which dominated Odyssey Block Constructed and Standard from over a decade ago. "Both creatures pump up for one black mana, and it was mighty both in the early and late game. I like cards which provide me options and both shades do exactly just that!"
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1YoshihikoIkawa.jpg)
+![](https://i.ormos.uk/84/49/844946ffc13520d14d2ed0ea3ba56f8b13b4b9b779a0c9997401324eaac3fd5f.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=443031)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443031)
 
@@ -117,7 +117,7 @@ Silver pro Yoshihiko Ikawa placed 17th at Pro Tour *Ixalan* and named [Siege-Gan
 
 "[Bitterblossom](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), [Nantuko Husk](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), [Greater Gargadon](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) and [Fatal Frenzy](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Frenzy) were all great with [Siege-Gang Commander](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander), a key combo card. My friends and I attended a Grand Prix together with this special token deck over ten years ago. I'm delighted to see this Goblin return to *Dominaria*, and I hope to play with him again in Standard once more. Also, [Mahamoti Djinn](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn) is also a very iconic card, and I'm happy to see it return as [Zahid, Djinn of the Lamp](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zahid%2C+Djinn+of+the+Lamp). Blue decks used [Mahamoti Djinn](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn) as their finisher back in those days."
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1YuutaWatanabe2.jpg)
+![](https://i.ormos.uk/f4/e8/f4e82cad91978fb73b29f1f15003fbc3450bda5bf51f15beac20f719b3e248b1.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fight+with+Fire)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+with+Fire)
 
@@ -125,7 +125,7 @@ Silver pro Yoshihiko Ikawa placed 17th at Pro Tour *Ixalan* and named [Siege-Gan
 
 5th-ranked Yuuya Watanabe loves to [Fight with Fire](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+with+Fire) because it reminded him of [Urza's Rage](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage). "It was true love," Watanabe said. "Both these cards are very similar, and they are both extremely powerful."
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1ShotaYasooka.jpg)
+![](https://i.ormos.uk/11/e6/11e643dd0dcff7053e43a935b647f9a940dc2442a64b45aba8b179947ce0c491.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=History+of+Benalia)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=History+of+Benalia)
 
@@ -133,7 +133,7 @@ Silver pro Yoshihiko Ikawa placed 17th at Pro Tour *Ixalan* and named [Siege-Gan
 
 Then, 5th-ranked Shota Yasooka said that The [History of Benalia](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=History+of+Benalia) was his favorite card. Being the spike that he is, he did not appreciate the weak creatures from the past, "such as [Benalish Knight](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Knight)". Instead of getting a single 2/2 for the same cost, we end up with two creatures and a pump spell with this unique Saga!
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1TomoharuSaito.jpg)
+![](https://i.ormos.uk/1e/ae/1eaef35570c801c2782af721c8166214d6fac05174a5ea210f57146ff2fa72fe.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=443033)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443033)
 
@@ -153,7 +153,7 @@ The original [Tolaria](https://web.archive.org/web/20180505000000/https://gather
 
 Today, Pro Tour Hall of Famer (5) Yuuya Watanabe shared a few moments of his time, carefully reviewing the key artifacts we were most likely to encounter in *Dominaria* Sealed. Listen up, guys, "Master Wizard Watanabe's" class is about to begin!
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1YuutaWatanabe.jpg)
+![](https://i.ormos.uk/37/b5/37b52d615a29c9502d61f20dfc7e6985aab1baa81048286f63860fafd99638cf.jpg)
 
 There are a total of 29 artifacts in *Dominaria*. Since they are all colorless, you could play all of them in your Sealed Deck. However, that's not something you want to do. Each strategy had a different focus, and we need to be somewhat selective of the artifacts we wished to include.
 
@@ -193,7 +193,7 @@ There are three white Sagas, three blue Sagas, four black Sagas, two red Sagas, 
 
 Tay Jun Hao is a Singapore player with two Grand Prix Top 8s to his name and is a member of Team Grey Ogre Games. Not only has he locked up Silver for the season, but he's also qualified for Pro Tour *Dominaria* and Pro Tour *25th Anniversary*. He shared that his favorite Saga to have in Sealed Deck was [Phyrexian Scriptures](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Scriptures).
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_Tay%20Jun%20Hao3.jpg)
+![](https://i.ormos.uk/af/02/af02f0ebf4ba78f3521b91466b50e3f8db9d0bf4ca5fd62ba4a858b8a6c994dd.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Scriptures)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Scriptures)
 
@@ -207,7 +207,7 @@ He also cited [Time of Ice](https://web.archive.org/web/20180505000000/https://g
 
 Gold Pro and Grand Prix Taipei 2014 Champion Huang Hao-Shan echoed the sentiment that *Dominaria* Sealed deck was slow and having access to card advantage was important in long-drawn games.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_HuangHaoshan.jpg)
+![](https://i.ormos.uk/db/82/db828b8ccb5450e911db8b9789d5167382c12f85723d47669c7760c3a59d41c3.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Eldest+Reborn)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Eldest+Reborn)
 
@@ -219,7 +219,7 @@ For the same reason, he felt that [The Mirari Conjecture](https://web.archive.or
 
 Lastly, we checked in with three-time Grand Prix Champion Yuta Takahashi. Despite having [History of Benalia](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=History+of+Benalia) in his card pool, he decided not to play white to support it.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_YutaTakahashi3.jpg)
+![](https://i.ormos.uk/24/a3/24a3170971f1b5684b4ccb5d1e355345f5ae8fc70cf41ab7d96febf7574b301d.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Song+of+Freyalise)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Song+of+Freyalise)
 
@@ -235,7 +235,7 @@ When the dust had settled, a total of four 9-0 players were born from among 909 
 
 Wu Kon Fai from Hong Kong, who made the finals at Grand Prix Guangzhou 2016, was the first player to secure the pristine 9-0 record. He did so with a Black-Red deck laden with removal, ranging from [Vicious Offering](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Offering), [Shivan Fire](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Fire), [Fiery Intervention](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Intervention) and two [The Eldest Reborn](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Eldest+Reborn).
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_WuKonFai.jpg)
+![](https://i.ormos.uk/c0/d2/c0d277c14afb570ef1ae7614492911f1cc7a13b1a62bf7381169c394ad2d1e0b.jpg)
 
 "That Saga is ridiculous. It's just too good, and it's my MVP of the day. In particular, my deck is weak against Saproling decks, so I even main decked [Radiating Lightning](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiating+Lightning) to push the final damage. The most interesting choice is probably [Howling Golem](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Golem). I figured that if I don't mana screw, I will be able to stabilize and win in the late game."
 
@@ -299,7 +299,7 @@ Wu Kon Fai from Hong Kong, who made the finals at Grand Prix Guangzhou 2016, was
 
 Wang Hao Kang from Shenzhen was the second 9-0 player who made it through with a Black-Green deck splashing White for [Lyra Dawnbringer](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyra+Dawnbringer), using [Skittering Surveyor](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Surveyor), [Song of Freyalise](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Song+of+Freyalise), and [Llanowar Envoy](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Envoy). This was not his first time achieving the perfect run in Day 1, having done so at Grand Prix Prague last year.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpbei18_d1h_kang.jpg)
+![](https://i.ormos.uk/1a/58/1a58d924b79a55ff1a024ec82a10053b9ff2f38ef69521c32bf2b3e07b6fa346.jpg)
 
 "I've never played on the Pro Tour, and I was a game short on several occasions. I hope to earn my first qualification tomorrow. Together with some friends, I practiced on *Magic Online* and built about six Sealed Decks to get familiar with the format. They've all helped me a lot, and I thank them for their support!"
 
@@ -373,7 +373,7 @@ Wang Hao Kang from Shenzhen was the second 9-0 player who made it through with a
 
 The third 9-0 player was 18th-ranked Ken Yukuhiro, who rode a pair of [Skittering Surveyor](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Surveyor)s to success. His four-color deck included bombs such as [Zahid, Djinn of the Lamp](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zahid%2C+Djinn+of+the+Lamp), [Karn, Scion of Urza](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Scion+of+Urza), [Icy Manipulator](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator), and [In Bolas's Clutches](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Bolas%27s+Clutches), which he was happy to show off.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_KenYukuhiro.jpg)
+![](https://i.ormos.uk/31/d7/31d7b84dd1fd248f6d60743f83cc0d8478b46800954a289ac4ca528285cabe45.jpg)
 
 As soon as he clinched his match, the Japanese contingent rushed in to congratulate him with an assortment of well wishes, ranging from sincere pats on the back for a job well done to well-natured quips such as "why did you bring a Constructed deck to a Limited Grand Prix" as well as "so lucky, so lucky!" Judging from his monster of a decklist, everybody was correct to a certain extent!
 
@@ -449,7 +449,7 @@ As soon as he clinched his match, the Japanese contingent rushed in to congratul
 
 As for the final 9-0 player, Liu Tianyu from Changchun managed to eke out two wins against Pro Tour *Battle for Zendikar* finalist Ryoichi Tamada, sealing the deal just as time was about to run out. He started out with a Black-Green Saproling deck, but he attributed today's success to his transformational sideboard.
 
-![](http://media.wizards.com/2018/events/gpbei18/gpBeijijng2018_Day1_LiuTianyu.jpg)
+![](https://i.ormos.uk/eb/5e/eb5e468cbc699d2c7734fbb822329b44d720b1a47094e26d371732d4599d0dc9.jpg)
 
 "I had expected players to board in cards like [Radiating Lightning](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiating+Lightning) to deal with my tokens, so I boarded green out and sided in white instead. Players are also unlikely to bring in [Pierce the Sky](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pierce+the+Sky) against me, which makes my [On Serra's Wings](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=On+Serra%27s+Wings), [Aven Sentry](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Sentry), and two copies of [Pegasus Courser](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pegasus+Courser) more effective." Deftly maneuvering the sideboarded games, Liu was able to propel himself to victory.
 

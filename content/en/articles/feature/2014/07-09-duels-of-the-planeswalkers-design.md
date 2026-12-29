@@ -73,7 +73,7 @@ Improving on a New Classic
 
 I came to Wizards of the Coast about a year and a half ago, just as we were finishing up testing on *Magic 2014*—*Duels of the Planeswalkers* and as *Magic 2015—Duels of the Planeswalkers* was just getting underway. It's a great thing to be able to come in fresh to an existing successful franchise. A lot of the nuts and bolts of the system are already decided and polished, and rather than answer the blue-sky question of "What should we do?" you get to ask the much more productive question of "What can we do **better**?"
 
-**![](http://media.wizards.com/images/magic/daily/features/2014/news20140709_en_gameplay.jpg)**
+**![](https://i.ormos.uk/b5/c3/b5c3ff0a347ec5e50b0e59d8517f4fd5ee74feae50b220e8b7c4f7ef8037fcee.jpg)**
 
 For me, the answer was pretty clear. **Duels of the Planeswalkers** did a great job of teaching people to play **Magic*,* but I wanted to set my sights a little bit higher. My goal was to make a **Duels of the Planeswalkers** that could *make *Magic* players*—to give players all the tools they would need to play **Magic** in any capacity they chose after (or while) playing **Duels of the Planeswalkers*.* The game has always been a good teaching tool and a fun way to build your skills, but there was a big missing component. Naturally, I'm talking about deck building.
 
@@ -85,7 +85,7 @@ I've taught lots of people to play *Magic*, and I pretty much always start the s
 
 Deck building is at the heart of *Magic*. It's not just that there are countless possibilities for deck concepts and compositions, it's that when I build a deck, it's *mine*. And in that moment, *Magic* goes from being "a fun game" to being "*my* game." Capturing that feeling for *Magic 2015—Duels of the Planeswalkers* was my number one goal in design.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/news20140709_en_deckbuilder.jpg)
+![](https://i.ormos.uk/45/47/4547efa4228786e3cdd772b08aa3f753d69b37b59c07e8fb7946362b4d97c796.jpg)
 
 From there, the next challenge was tackling the core-gameplay loop. Any time you have highly open-ended systems in your games, it's valuable to put intelligent constraints on other aspects of play. For *Magic 2015—Duels of the Planeswalkers*, this meant making the most out of the existing campaign systems that we had available to us from previous iterations. We knew we wanted to award cards and boosters for winning games, but we also knew that part of the fun of the game is creating special challenge scenarios that are as much a puzzle as they are a game of *Magic*.
 
@@ -101,7 +101,7 @@ The easiest way to go about constructing a deck is just to ask the AI to take a 
 
 If you're willing to go one step more freeform, you can just start adding cards and then ask the deck builder for suggestions of cards that will complement the cards you've already chosen. And if you get stuck, or you're not sure which direction to go, there's a handy Autocomplete button that will finish your deck based on the cards you've already added. You can do this with as little as a single card already placed into your deck—if all you know is that you've got a Dragon and you want a deck with your Dragon in it, the AI will accommodate.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/news20140709_en_cardzoom.jpg) >
+![](https://i.ormos.uk/1f/32/1f326589578842fa646c08662a1760daab59fcba2f4ad8655e01204d33e38fad.jpg) >
 
 I've been pretty impressed with the quality of the decks we can build on the players' behalf. A top-notch deck builder will definitely have a serious advantage over an AI-constructed deck, but I've found that the autobuilt decks are more than capable of challenging the *Magic 2015—Duels of the Planeswalkers* campaign.
 
@@ -109,7 +109,7 @@ Hunting Big Game
 
 And speaking of the campaign, this year, we set a new bar for integration with the *Magic* storyline. You'll play as a Planeswalker, initially enlisted by Avacyn, to seek out and aid Garruk, who is faring pretty poorly under the curse of the Chain Veil. Your travels will take you across five planes—Innistrad, Theros, Ravnica, Shandalar and Zendikar—but as you close in on Garruk, the Multiverse's greatest hunter may pick up your trail as well! Some of the events in *Magic 2015—Duels of the Planeswalkers* are already impacting cards in *Magic*—you may have noticed that Ob Nixilis has a new look, for example—and the implications of your actions are potentially far-reaching.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/news20140709_en_campaign.jpg)
+![](https://i.ormos.uk/de/39/de391aacaa1d34b59b940bd6e67b8f0705ccd45f1655fc96aed05de705f0ac6a.jpg)
 
 Before I Go
 

@@ -56,7 +56,7 @@ Tzu Ching Kuo is one of the most accomplished players in the hall of over 2600, 
 
 Kuo has been having a rather silent season, however. Despite being qualified for Pro Tour *Battle for Zendikar* and Pro Tour *Oath of the Gatewatch*, he has relinquished his invite due to other agendas. What has the 11-time Grand Prix Top 8 competitor been up to?
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_02TzuChingKuo1.jpg)  
+![](https://i.ormos.uk/d7/cf/d7cf55666f8c479a6bf12e757db1548f81815417199568d1fc12f9a82a7394da.jpg)\
 *Tzu Ching Kuo*
 
 "Well, the truth is I've been busy with opening a store in Taipei. It has always been my dream to have my very own hobby store. In October, I was terribly busy with renovation works and business planning, so I had to regrettably give Pro Tour Milwaukee a miss."
@@ -65,12 +65,12 @@ His store in central Taipei opened its doors around Christmas, and has since gro
 
 "I'm very glad that I have my very own place, and it feels like the best place to play Magic because it feels like my own home. Anyone who wants to learn how to play Magic can just pop by, and I would be happy to share some tips on how to get started. Anyone who wants to improve can also come by, and I'm always happy to play a match or two, provided I have a little spare time. It is my dream to leave behind a legacy in the region, because I've been playing Magic for such a long time, and I want to contribute towards growing the community in this very special way."
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_02OGWPrerelease.jpg)  
+![](https://i.ormos.uk/7c/0c/7c0cecb9d57e143f65541310610805a68563979e07c7f7a1208fa5f84e6ee18e.jpg)\
 *Did you attend the* Oath of the Gatewatch *Prerelease?*
 
 "Now that the business is up and running, I find myself having a little more time to travel, and that's why I'm here at Grand Prix Nagoya! Lunar New Year is the most important holiday for the Chinese, and I would like to spend this fifteen-day long festive occasion with my family and friends. Because of that, I won't be going for Pro Tour *Oath of the Gatewatch*, which falls on the exact same day as Lunar New Year, but chances are I will be going for Pro Tour Shadows over Innistrad in Madrid. I cannot wait to revisit Innistrad!"
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_02TzuChingKuo2.jpg)  
+![](https://i.ormos.uk/df/a5/dfa510c68bff52f3c28f3a6f8d846fc71443a7b3a177d45dba9caeb830d95a80.jpg)\
 *Tzu Ching Kuo builds his Sealed Deck in Nagoya.*
 
 Enough chatter. What are his thoughts on the brand new Sealed Deck format? We're about to find out.
@@ -107,6 +107,6 @@ There were also plenty of Cohort cards in the mix, including [Ondu War Cleric](h
 
 [Unknown Shores](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unknown+Shores), double [Blighted Cataract](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Cataract)s, [Warden of Geometries](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+Geometries) and [Kozilek's Translator](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Translator) provided Kuo with ample sources to power [Havoc Sower](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havoc+Sower) and the mighty [Eldrazi Displacer](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer). [Submerged Boneyard](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Submerged+Boneyard) slightly reinforced the mana base that was otherwise weakened by playing with three colorless lands.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_02EldraziDisplacer.jpg)
+![](https://i.ormos.uk/3b/f7/3bf7fcbed342fda6a57d9950e2b111b7777b29994ebd4f5e53b7b98f71c9e213.jpg)
 
 Check back later as we find out how Kuo does, as he steps into the perilous world of Zendikar. He could very well be crushed by an Eldrazi. You never know...

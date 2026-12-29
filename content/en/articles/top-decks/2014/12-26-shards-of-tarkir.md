@@ -60,7 +60,7 @@ render_recovery:
 ---
 It takes a lot to change Modern, as any new set is competing with what is now eleven years of *Magic* cards. Some sets add as little as one card, and some don't even get quite that far. *Khans of Tarkir* may be poised to add more than that, although it has a somewhat [fetching](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+[%22Land%22]&text=+[search]+[your]+[library]&set=%7C[%22Khans%20of%20Tarkir%22]) advantage to begin with.
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_en_ktk_fetchlands.jpg)
+![](https://i.ormos.uk/54/b7/54b7d4cbaa5b0132300d622b1bba34a5977f7f68b3ae3dcbed643595ea6ad527.jpg)
 
 While I'm not surprised that we didn't get the fetch lands back while the Ravnica [shock lands](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+[%22Return+to+Ravnica+Block%22]&type=+[%22Land%22]&text=+[pay]+[2]) were in Standard, you may be wondering exactly how much it changes things to have [the full ten fetch lands](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+[%22Land%22]&text=+[search]+[your]+[library]&set=%7C[%22Khans%20of%20Tarkir%22]%7C[%22Zendikar%22]) available in Modern, given that the five from *Zendikar* were already present. I actually think it's pretty relevant, and could definitely lead to new decks as a result.
 

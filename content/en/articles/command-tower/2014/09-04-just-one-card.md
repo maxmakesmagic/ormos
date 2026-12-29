@@ -69,7 +69,7 @@ render_recovery:
 ---
 Although I play as much Commander as I can, I never feel that it's enough. While I'm always chasing that "good game high" that comes with a thrilling victory after twists and turns that would impress M. Night Shyamalan (when he was directing blockbusters), most games of Commander aren't a perfect copy of your vision.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/cardart_dimirdoppelganger.jpg)
+![](https://i.ormos.uk/b2/a5/b2a5d76a8e4315f0cc036efd05211b5bc98ca65fc01799512f71a088b77d8bc5.jpg)
 
 [Dimir Doppelganger](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Doppelganger) | Art by [Jim Murray](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jim+Murray%22%5D)
 

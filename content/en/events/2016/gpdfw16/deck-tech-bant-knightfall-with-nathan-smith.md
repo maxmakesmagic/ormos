@@ -162,4 +162,4 @@ Smith's deck boasts a strong Infect matchup, with a host of interactive creature
 
 And with his success so far, and a possible Top 8 berth, who could argue?
 
-![](http://media.wizards.com/2016/events/gpdfw16/GP-DFW16_smith.jpg)
+![](https://i.ormos.uk/ae/b2/aeb2ef6c326b854216a78a96e6cf3fca2456abab015a9e07da930c6bd95d6d34.jpg)

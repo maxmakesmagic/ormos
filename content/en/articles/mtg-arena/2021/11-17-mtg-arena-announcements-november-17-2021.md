@@ -128,7 +128,7 @@ Store packs are available now for *Innistrad: Crimson Vow*, plus these bundles:
 
 *   Three *Innistrad: Crimson Vow* stickers
 
-![Animated Sorin toasting with a glass of blood](https://media.wizards.com/2021/images/daily/7ZeE2V7uh6js.gif)![Olivia Voldaren throwing open her arms with blood petals behind her](https://media.wizards.com/2021/images/daily/Wm5MNXhea7Mv.gif)![Voldaren wedding invitation exploding into GG, for good game](https://media.wizards.com/2021/images/daily/FL424D4P6gbE.gif)
+![Animated Sorin toasting with a glass of blood](https://i.ormos.uk/9d/d6/9dd68e462a1b791ed854df3c02e9a310400703ac7cbd3333102bc400eb8fbfb6.gif)![Olivia Voldaren throwing open her arms with blood petals behind her](https://i.ormos.uk/55/c5/55c53370bbd85c141c2f3997393a599ba45d86b12bf6c66a43b63b1c5e6877bc.gif)![Voldaren wedding invitation exploding into GG, for good game](https://i.ormos.uk/eb/80/eb80330eeb8cb6fd29d7b78ab7c1806f4b88631145e5995e658aaefb9238422a.gif)
 
 ## Innistrad: Crimson Vow Borderless Dual Land Card Styles Bundle
 
@@ -136,7 +136,7 @@ Store packs are available now for *Innistrad: Crimson Vow*, plus these bundles:
 
 *   Five borderless dual land card styles
 
-![Five Innistrad: Crimson Vow dual lands borderless card styles](https://media.wizards.com/2021/images/daily/s6arcttru3wr.jpg)
+![Five Innistrad: Crimson Vow dual lands borderless card styles](https://i.ormos.uk/07/1f/071fa025fe4bcfe35e38c6be2b9d5b11aab7c7f980b5ab873b69c70621a20e42.jpg)
 
 # Event Schedule
 

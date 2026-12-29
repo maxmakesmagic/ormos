@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The 2014 World *Magic* Cup Qualifiers (WMCQs) are underway, as players from 72 countries vie for one of their country's coveted slots into the World *Magic* Cup.
 
-![](http://media.wizards.com/2014/events/wmcq_forarticle.jpg)
+![](https://i.ormos.uk/db/6a/db6ab9af1697067297a386abc6a240549e3e8bb1436635dc926c539e9ee07cb7.jpg)
 
 The format for the World *Magic* Cup Qualifiers is Standard Constructed. You can see Top 8 Standard decklists from some of the WMCQs below.
 

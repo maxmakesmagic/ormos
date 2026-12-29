@@ -91,7 +91,7 @@ Basically, Utter-Leyton was way, way ahead. Or at least it seemed that way.
 
 Utter-Leyton used Ashiok to cast a [Courser of Kruphix](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), which, in turn, was hit by a [Destructive Revelry](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Revelry). The two points of damage were redirected to a freshly cast [Kiora, the Crashing Wave](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave), ending any wave crashing she might have been looking to do. And when a [Magma Jet](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) finished off Ashiok, Utter-Leyton suddenly had nothing but his mana. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r16_wrapter.jpg)
+![](https://i.ormos.uk/7b/d5/7bd54390b0142239b2af6c6de935a8b682d762a216628b0871c3b8d1d8e617e7.jpg)
 
 *Utter-Leyton's planeswalkers went to work, but Larsson was not without options.* 
 
@@ -121,7 +121,7 @@ Despite admitting "I'm not killing him with damage," Utter-Leyton allowed Ashiok
 
 Larsson pumped his fist when Utter-Leyton conceded, letting the excitement of the moment show through, if just for one second.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r16_larsson.jpg)
+![](https://i.ormos.uk/44/6c/446cfb2132fd4c27cb479539c1cab2a7314c3acd038f026b20eb541b4f473457.jpg)
 
 *Despite bleak odds, Larsson fought back in the first game and put the pressure on his opponent.* 
 
@@ -163,7 +163,7 @@ Finding no answer, Larsson tried the only avenue he had left.
 
 "That's pretty good."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r16_handshake.jpg)
+![](https://i.ormos.uk/1e/0e/1e0e10224ba35a8d2de8cafd59476dc615d68701bad7f8fbf06ee7cf17b6e521.jpg)
 
 *With no way to win in extra turns, Larsson offered the handshake, congratulating Utter-Leyton on his Top 8 finish.* 
 

@@ -67,7 +67,7 @@ In the first game, both players led with rares of their own. Cheng presented [Go
 
 Cheng shot down an untapped token with [Forge Devil](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forge+Devil) and tried to retaliate with [Juggernaut](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut), but things started to go downhill after it got in for just a hit. 
 
-![](http://media.wizards.com/2014/events/gptai14/QF_Setya1.jpg)
+![](https://i.ormos.uk/2f/0d/2f0d12a36d4c5604c1bc2c7df90ba23b973d4844faf5b6a5727eea81fbfa4ee2.jpg)
 
   
 

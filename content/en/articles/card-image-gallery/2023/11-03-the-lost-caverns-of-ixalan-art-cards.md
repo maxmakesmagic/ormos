@@ -64,7 +64,7 @@ render_recovery: []
 
 Learn more about Set Boosters—and the other awesome things you can find inside them—from [Collecting *The Lost Caverns of Ixalan*](/en/articles/feature/2023/10-24-collecting-the-lost-caverns-of-ixalan) and check out the art cards themselves below (non-stamped versions have the same art but without the artist's signature or Planeswalker symbol).
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20231103000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/kzrtUOtFm) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20231103000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/kzrtUOtFm)
 
 ## ART CARDS
 

@@ -629,6 +629,6 @@ He then smashed another Tron deck in his semifinals against Julien Stihle, remin
 
 And in his finals against No. 20 Márcio Carvalho, he beautifully navigated tight damage races that were made even more complicated by the potential of [Eldrazi Obligator](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Obligator) and the presence of [Kessig Wolf](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf) run. The finals went to three games, but in the third his [Reality Smasher](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher)s showed up in droves. Over the course of three consecutive turns, he chained three [Reality Smasher](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher)s, made wise attacks in the face of [Liliana of the Veil](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil), and won the tournament with a deck that almost no one saw coming.
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_trophy.jpg)
+![](https://i.ormos.uk/95/e2/95e2fd092c65a2e8cafc7fcf10424fe09513fca135003941e10a988737992449.jpg)
 
 **Congratulations to Grzegorz Kowalski, your Grand Prix Lyon 2018 champion!**

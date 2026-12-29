@@ -168,7 +168,7 @@ Similar to improvise, there are payoffs and enablers in the revolt deck. The big
 
 Let's look at some payoffs first:
 
-![](http://media.wizards.com/2017/images/daily/PL20170124_GW.png)
+![](https://i.ormos.uk/9f/41/9f418d83e40ac8b8e2671aad8730a9b0760e8208637cc7c53276cf5d806d79d8.png)
 
 As you can see, there is some pretty nice stuff here. Sometimes, the difference between revolt and not revolt is very big, as is the case with [Deadeye Harpooner](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Harpooner). If you were to play this card without revolt, you would be sad. But with revolt it can be a big swing in your favor. [Renegade Rallier](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Rallier) is similar.
 

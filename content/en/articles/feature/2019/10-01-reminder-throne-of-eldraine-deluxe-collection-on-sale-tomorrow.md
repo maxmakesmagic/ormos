@@ -68,7 +68,7 @@ render_recovery:
 ---
 This is your friendly reminder that *Throne of Eldraine* Deluxe Collection goes on sale tomorrow (October 2) at 8 a.m. PT/11 a.m. ET/3 p.m. UTC only at [magicstore.wizards.com](https://web.archive.org/web/20191001000000/https://magicstore.wizards.com/). There is a limit of 1 per customer.
 
-![ELD Deluxe Collection](https://media.wizards.com/2019/images/daily/G6mnUHeKnD.png)
+![ELD Deluxe Collection](https://i.ormos.uk/e0/97/e097373c0c2d1648cd446c4b7f2ed8251d3e1be03a97cf0fbcc7234e9d26a12e.png)
 
 If you missed the announcement, here's what each $449.99 Deluxe Collection will contain, all packed in a premium, stylized box:
 

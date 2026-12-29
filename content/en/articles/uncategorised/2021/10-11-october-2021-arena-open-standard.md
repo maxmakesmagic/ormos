@@ -85,7 +85,7 @@ But before we get into the details:
 
 The Arena Open kicks off on Saturday, October 16, with Best-of-One and Best-of-Three matches in the Standard format. Everyone who participates will receive the Ominous Roost card sleeve!
 
-![Ominous Roost card sleeve in MTG Arena](https://media.wizards.com/2021/images/daily/ZSvDEeSLR7691.png)
+![Ominous Roost card sleeve in MTG Arena](https://i.ormos.uk/43/e1/43e13f09290cb640a98c6474efc2ecdc6fee60d667c19e9f8ee87ec05030f226.png)
 
 **Play Best-of-One matches**: Seven wins earn you a qualification token for entry to the Day 2 competition.
 

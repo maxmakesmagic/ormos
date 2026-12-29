@@ -62,7 +62,7 @@ In the first game, Tsang got off to a blisteringly fast start with [Valley Dashe
 
 Tsang only had Red mana, but it didn’t stop him from being the aggressor.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcle15_finals_tsang.jpg)  
+![](https://i.ormos.uk/f1/b2/f1b2204d70855a5cb7e6cbdf1969b561b30eea7c3ab89a77e39e40a57388d7de.jpg)\
 *Bill Tsang*
 
 Mondello had a removal spell for seemingly every threat Tsang could muster, but Tsang was playing threats at such an accelerated rate that Mondello’s life total continued to dwindle.
@@ -85,7 +85,7 @@ Tsang’s [Humble Defector](https://web.archive.org/web/20150315000000/http://ga
 
 Mondello had some [Humble Defector](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Defector) tricks of his own. He activated it, held priority, and used [Temur Charm](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Charm) to fight the [Humble Defector](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Defector) with Tsang’s [Bloodfire Expert](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert) before drawing two cards.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcle15_finals_mondello.jpg)  
+![](https://i.ormos.uk/fd/29/fd29e2bbcbe8010dd7def18604bc59f53daf59e98cdf9b19a9a256ce01e78124.jpg)\
 *Jacob Mondello*
 
 Mondello found the requisite flyer, [Mistfire Weaver](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistfire+Weaver), to end the game in a single attack after countless stressful turns where either player could win or lose with the draw of a single card.

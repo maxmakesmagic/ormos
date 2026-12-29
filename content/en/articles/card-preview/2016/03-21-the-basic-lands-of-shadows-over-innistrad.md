@@ -66,7 +66,7 @@ Basic lands don't require a whole lot of introduction for new sets, so I won't d
 
 Also, I'll give you one taste of the larger art from my favorite basic land in this set—Swamp #290 by Jung Park.
 
-![Swamp](http://media.wizards.com/2016/images/daily/c4rd4r7_-KujOY2mXoe.jpg)
+![Swamp](https://i.ormos.uk/27/22/27226acea55625336f1dffb521fc450bfcd6e689da7fc72f47fae4021b4df8a1.jpg)
 
 Swamp | Art by [Jung Park](https://web.archive.org/web/20160321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 

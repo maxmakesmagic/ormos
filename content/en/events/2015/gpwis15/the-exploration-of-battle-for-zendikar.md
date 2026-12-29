@@ -67,7 +67,7 @@ But it was no fluke. Don't worry, Cecchetti had four [Swarm Surge](https://web.a
 
 “This deck is very good at doing what it does, I'm just not sure what it's doing is any good,” Cecchetti laughed after the match. “I've built a lot of Sealed and Draft decks in this format, and none of them have looked like this.”
 
-**![](http://media.wizards.com/2015/events/gpwis15/GP_MADISON_15_CECCHETTI.jpg)**  
+**![](https://i.ormos.uk/82/6d/826d8c139e0b9ad53c5ea3bf9a7ce9a5970a99a015e91b02822d31a5010401d0.jpg)**\
 *Faced with a lack of traditional options, Daniel Cecchetti went off the beaten path with his four-[Swarm Surge](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+Surge) deck. And, heading into the final round of the day, he was well-rewarded for it.*
 
 Faced with mediocre options in other colors and no true bombs in his arsenal, Cecchetti tried a handful of different combinations while building his deck at Grand Prix Madison. And while some of them would likely have won him a few matches, he decided they weren't good enough to give him a great shot at advancing to play on Sunday. So rather than play with a familiar-but-underpowered deck, he tried something that hasn't been done before.

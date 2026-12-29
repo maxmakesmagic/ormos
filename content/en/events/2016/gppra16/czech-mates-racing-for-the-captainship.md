@@ -54,7 +54,7 @@ render_recovery: []
 ---
 With just a few Grand Prix events and the last Pro Tour of the season remaining, the 2015-2016 Pro Season was drawing to an end. The player with the most Pro Points from each country would be invited to the World Magic Cup and the top three European Pro Point earners would be invited to the World Championship, so really a lot was on the line. The race for the top spot was certainly close in several countries, but especially in the Czech Republic, host to this weekend's Grand Prix.
 
-![](http://media.wizards.com/2016/events/gppra16/gppra16_czech.jpg)  
+![](https://i.ormos.uk/35/f1/35f1ac82f148ef490cb3a53a49cc3116a92df7f97e0b497c1b3518e10c81161c.jpg)\
 *(16) Ondřej Stráský, (19) Lukas Blohon, and Petr Sochůrek*
 
 With a ninth place finish at Pro Tour Shadows of Innistad (19) Lukas Blohon secured the Platinum Level in the Pro Players Club, and put himself in first place in the race to become the Czech team captain at the World Magic Cup. With 50 Pro Points he was now a mere point ahead of (16) Ondřej Stráský at 49 and three points ahead of Petr Sochůrek, who sat at 47 after a ninth place finish at Grand Prix Manchester two weeks ago.

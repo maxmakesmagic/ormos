@@ -74,7 +74,7 @@ For those of you who were looking for my slant on manifest, I recommend checking
 
 With the "basics of manifest" article out of the way, I thought I'd look at how manifest will work with your play group. Since every group is different, I can't simply say that manifest is great in all casual groups. There needs to be something more. To determine how manifest will be received, we'll need to know the type of player in your group. I'm not talking about the Johnny, Timmy, Spike categories, or even the Melvin/Vorthos sliding scale. In this situation, we'll need a manifestly[\[1\]](#_ftn1 "") different set of criteria and categories. Welcome to the Four Faces of Manifest.
 
-![](http://media.wizards.com/2015/images/daily/cardart_soulsummons.jpg)
+![](https://i.ormos.uk/b4/40/b440f577bfcdab53576a42743b1a6c936f37b797345e4069f07d600a8d0fd238.jpg)
 
 [Soul Summons](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Summons) | Art by [Johann Bodin](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johann%20Bodin%22%5d)
 
@@ -92,7 +92,7 @@ Careful Chloe hates manifest cards. Chloe wants to know all the variables and ma
 
 *Careful Chloe's favorite manifest card*: [Dulcet Sirens](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dulcet+Sirens). A card that sends attackers elsewhere. While Chloe likes the card to protect her, the ability to use it as a hammer, forcing players to go after each other, is a wonderful thing that all characters will enjoy.
 
-![](http://media.wizards.com/2015/images/daily/cardart_dulcetsirens.jpg)
+![](https://i.ormos.uk/30/d7/30d712f593a561261ebdc1533e32b7219096a95a498dda308ba7540520392e5d.jpg)
 
 [Dulcet Sirens](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dulcet+Sirens) | Art by [Magali Villeneuve](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali%20Villeneuve%22%5d)
 
@@ -108,7 +108,7 @@ Careless Kim loves a manifested card. The unknown factor with manifested cards p
 
 *Careless Kim's favorite manifest card*: [Ghastly Conscription](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Conscription). Kim relies on opponents loading their graveyards with great creatures and getting to seven mana before the opponents find their own way to use their graveyard-bound creatures. The chance that you could empty the opponents' libraries then flip their cards against them is enough to make even my normally dormant Careless Kim drool just a little.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GhastlyConscription.jpg)
+![](https://i.ormos.uk/aa/54/aa54ce4b309341182e8d0bbf7fbee9411f707b3cdcbd01ac46197cc6a1ae41a8.jpg)
 
 [Ghastly Conscription](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Conscription) | Art by [YW Tang](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22YW%20Tang%22%5d)
 
@@ -124,7 +124,7 @@ Calculating Cassidy enjoys the extra layer of strategy manifest brings. Cassidy 
 
 *Calculating Cassidy's favorite manifest card*: [Jeskai Infiltrator](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Infiltrator). It requires some setup, but then it allows you all sorts of options and forces your opponents into apoplectic fits to determine what to do. I made a couple of suggestions in my preview article, but I'm confident the Calculating Cassidys out there will find even more interesting ways to abuse [Jeskai Infiltrator](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Infiltrator).
 
-![](http://media.wizards.com/2015/images/daily/cardart_JeskaiInfiltrator.jpg)
+![](https://i.ormos.uk/b2/7e/b27ef6d72ebc62dfdfa800fa0479db22666063d9a7a04d13a3f0f76f024a8c90.jpg)
 
 [Jeskai Infiltrator](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Infiltrator) | Art by [Cynthia Sheppard](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia%20Sheppard%22%5d)
 
@@ -140,7 +140,7 @@ Instinctual Ida tends to accept change slowly, so she may not jump to manifest r
 
 *Instinctual Ida's favorite manifest card*: [Whisperwood Elemental](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental). It offers up an obviously strong effect that is best used when you think it is the right time. As an Instinctual Ida, I'm looking forward to running it as a deterrent for others' mass-removal cards.
 
-![](http://media.wizards.com/2015/images/daily/cardart_WhisperwoodElemental.jpg)
+![](https://i.ormos.uk/4a/c1/4ac1b306efcac838e3fb8f7ca2392f5563df40d3df66b9e867895d977eba57f8.jpg)
 
 [Whisperwood Elemental](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) | Art by [Raymond Swanland](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond%20Swanland%22%5d)
 

@@ -91,7 +91,7 @@ render_recovery:
 ---
 Hey there, folks, and welcome back to the Lab! This time around, as promised, I will unveil the results of a little contest I ignited roughly a month ago. Click [here](/en/articles/from-the-lab/2010/09-02-sequel-sequence) to head back to the column where I laid down the rules and deck-building criteria. If you're all caught up, then let's get started! 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_3Cards1.jpg)  
+![](https://i.ormos.uk/3a/65/3a6566f07c2f79ae8c8150d575e25db5bb202712d7823cc946de25142a25905d.jpg)
 
 I decided to split up the decks by threes. What I mean by that is that each card ([Kazuul, Tyrant of the Cliffs](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazuul%2C+Tyrant+of+the+Cliffs), [Dragon Appeasement](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Appeasement), and [Wild Evocation](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Evocation)) will get their own section, which will have the top three decks for that card, as selected by me. Due to actual size, I couldn't include all the comments from all the decks. So I only included the comments from those that got first place. 
 
@@ -101,8 +101,8 @@ Wild Evocation
 
 We'll start with [Wild Evocation](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Evocation), which garnered the fewest submissions. The ***Magic** 2011* enchantment certainly is tricky to maneuver a deck around. Let's see how you all did.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_wild.jpg)  
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_3rd.jpg)  
+![](https://i.ormos.uk/45/57/4557ed40790554ecf0d2993512a9664d9c355f8ccb9874d63c9aa163b83f3994.jpg)\
+![](https://i.ormos.uk/d5/39/d539fa7c8ac37f6eb4b0638d53f700ee818221b743b2b890a69a7f2eb9f33a06.jpg)
 
 3rd place goes to Harry Readinger, who discovered a clever [Teferi, Mage of Zhalfir](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir) interaction and, for fun, is also playing [Braids, Conjurer Adept](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids%2C+Conjurer+Adept). His deck wants to frustrate the opponent with countermagic and Teferi then pop out fatties in the late game.
 
@@ -162,7 +162,7 @@ We'll start with [Wild Evocation](https://web.archive.org/web/20101028000000/htt
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_2nd.jpg)  
+![](https://i.ormos.uk/36/8b/368bce6456bdb8c3c5a9bde0cd3a9bf39caee7d0a94cd57a34b0b50038b394d9.jpg)
 
 2nd place goes to Zachary Segall for riffing on the plate of synergy that is [Wild Evocation](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Evocation) + [Paradox Haze](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze) + [Null Profusion](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Profusion). Packing mana acceleration and card draw out the wazoo, this deck tries to land its enchantments and wreak havoc.
 
@@ -231,7 +231,7 @@ We'll start with [Wild Evocation](https://web.archive.org/web/20101028000000/htt
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_1st.jpg)  
+![](https://i.ormos.uk/78/01/78010add686c1ebbe6c0c78e7285782766e98a9b6716f193f29530fd68c8c992.jpg)
 
 1st place goes to Joshua Abels, who built a (at-the-time) Standard legal black-red discard deck, which happens to be one of my favorite casual archetypes ever. Read on for his comments. Congrats Josh!
 
@@ -300,7 +300,7 @@ We'll start with [Wild Evocation](https://web.archive.org/web/20101028000000/htt
 
 "1st win condition: [Wild Evocation](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Evocation) on board and only [Emrakul](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul) or [Kozilek](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek) in hand. I utilize all the discard spells to dump my opponent's hand so when they get to use [Wild Evocation](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Evocation) first they get nothing. Once either of the Eldrazi are out it's over. Liliana helps me secure them at the top of my deck. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_peeking.jpg)  
+![](https://i.ormos.uk/f5/d0/f5d0b3c630b0d8e79fe53f0698af38823c2ace3e3e0a9baa93eac826280b3be7.jpg)
 
 2nd win condition: [Quest for the Nihil Stone](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+the+Nihil+Stone). When I play with this deck my opponents tend to dump their hand as quickly as possible since they know I'm targeting it. Nihil only requires two counters then it's over. Figure two of these on the board charged I'm doing 10 damage every UPKEEP! Of course this requires the right discard spells at the right times so ... I always go for the [Emrakul](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul) win using [Wild Evocation](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Evocation)."
 
@@ -308,8 +308,8 @@ Dragon Appeasement
 
 A card that sadly slipped right through the cracks of my Johnny artistic process, [Dragon Appeasement](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Appeasement) finally got an inbox-full of deck-building love. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_dragon.jpg)  
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_3rd.jpg)  
+![](https://i.ormos.uk/dd/29/dd29c575ee166f69698a4342a1898b77e81a9f4a0f901979be52f76ebd7c8437.jpg)\
+![](https://i.ormos.uk/d5/39/d539fa7c8ac37f6eb4b0638d53f700ee818221b743b2b890a69a7f2eb9f33a06.jpg)
 
 3rd place goes to Erica Socha for a fun little Goblin deck based around [Goblin Warrens](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warrens) (which is crazy when Appeasing Dragons!)
 
@@ -378,7 +378,7 @@ A card that sadly slipped right through the cracks of my Johnny artistic process
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_2nd.jpg)  
+![](https://i.ormos.uk/36/8b/368bce6456bdb8c3c5a9bde0cd3a9bf39caee7d0a94cd57a34b0b50038b394d9.jpg)
 
 2nd place goes to Ryan Dimaunahan for his combo driven deck idea. The most popular [Dragon Appeasement](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Appeasement) decks fell into two categories: Eldrazi Spawn (we'll get to that soon) and various combo decks that focused on going infinite. Ryan's uses [Wild Cantor](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Cantor) and [Enduring Renewal](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal) to amp up a huge [Conflagrate](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate), amidst a [Golden Wish](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Wish) toolbox and a dazzling array of nonbasic lands.
 
@@ -444,7 +444,7 @@ A card that sadly slipped right through the cracks of my Johnny artistic process
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_1st.jpg)  
+![](https://i.ormos.uk/78/01/78010add686c1ebbe6c0c78e7285782766e98a9b6716f193f29530fd68c8c992.jpg)
 
 1st place goes to Bryan Holtz for beating the giant pack of those readers who paired the Appeasement with the Eldrazi Spawn. I picked his deck because it simply brought the beats, boasting [Broodwarden](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodwarden) and [Butcher of Malakir](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+Malakir) in its ranks. [Sarkhan the Mad](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+the+Mad) also ensured that a Dragon could be created to appease.
 
@@ -506,7 +506,7 @@ A card that sadly slipped right through the cracks of my Johnny artistic process
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_skitteringExplosion.jpg)  
+![](https://i.ormos.uk/31/52/315242d795c72b71149d455972209443d8effc12074a1b8b09817a973850cfd0.jpg)
 
 "Once [Dragon Appeasement](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Appeasement) hits the board, you can cast away using your Eldrazi Spawn tokens for mana. With [Butcher of Malakir](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+Malakir) and [Dragon Appeasement](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Appeasement) out, each Eldrazi Spawn reads, 'Sacrifice: Add ![1 generic mana](/assets/mana/colorless1.svg) mana to your mana pool. Each opponent sacrifices a creature. Draw a card.' Things get pretty nuts, and [Skittering Invasion](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Invasion) suddenly becomes a bomb."
 
@@ -514,7 +514,7 @@ Kazuul, Tyrant of the Cliffs
 
 Kazuul was the most popular of the three cards that were available to build around. A large majority of the submitted decks were amusing red-white creations that focused on basically breaking the combat phase itself. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_kazuul.jpg)  
+![](https://i.ormos.uk/de/9a/de9acd96c0a6910d3b4c2cc740bdada3c00481ccb5b61a4eefa88415a4d9c91a.jpg)
 
 Honorable Mention: Brad Wojceshonek gets a mention for building a sprawling theme deck around one of my favorite films and trilogy-starters, *A Fistful of Dollars.* 
 
@@ -600,7 +600,7 @@ Honorable Mention: Brad Wojceshonek gets a mention for building a sprawling them
 
 His explanations:
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_fistful.jpg)
+![](https://i.ormos.uk/8a/2f/8a2fcb5d5dd3b8f3a7b4a424dd7afbfb97b51f927a13f75c7a8bb96c59ee2b9a.jpg)
 
 "**[Opportunist](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunist):** A stranger comes into town and begins to turn two gang leaders against each other in the interest of making a profit.
 
@@ -672,7 +672,7 @@ His explanations:
 
 **[Forbidden Orchard](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Orchard):** Location where the Rojos slaughter the soldiers and steal their guns and money."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_3rd.jpg)  
+![](https://i.ormos.uk/d5/39/d539fa7c8ac37f6eb4b0638d53f700ee818221b743b2b890a69a7f2eb9f33a06.jpg)
 
 Awesome! Okay, now to 3rd place, earned by Charles Laviolette. He used [Varchild's War-Riders](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varchild%27s+War-Riders) and [Forbidden Orchard](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Orchard) to give creatures to opponents. Then he forced them to attack with [Fumiko the Lowblood](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumiko+the+Lowblood). [Lull](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lull) is a safety net, while the perfect [Mogg Infestation](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Infestation) is both a creature wipe (for your opponent only) and a token-creator (also for your opponent only.)
 
@@ -726,7 +726,7 @@ Awesome! Okay, now to 3rd place, earned by Charles Laviolette. He used [Varchild
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_2nd.jpg)  
+![](https://i.ormos.uk/36/8b/368bce6456bdb8c3c5a9bde0cd3a9bf39caee7d0a94cd57a34b0b50038b394d9.jpg)
 
 2nd place goes to Fox Murdoch, who took a brutal red attitude to Kazuul, throwing in [Pandemonium](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium) and [Koth of the Hammer](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer) as secondary pieces. I can't not grin at that.
 
@@ -779,7 +779,7 @@ Awesome! Okay, now to 3rd place, earned by Charles Laviolette. He used [Varchild
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl114_1st.jpg)  
+![](https://i.ormos.uk/78/01/78010add686c1ebbe6c0c78e7285782766e98a9b6716f193f29530fd68c8c992.jpg)
 
 1st place goes to Jax Bateman for one of the funniest combos I've ever pulled off in a Standard environment. (Due to *Scars of Mirrodin*'s rotation it's not in Standard anymore, however.) 
 

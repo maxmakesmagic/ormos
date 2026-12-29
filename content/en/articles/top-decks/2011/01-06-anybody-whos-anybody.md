@@ -94,7 +94,7 @@ render_recovery:
 
 "Yeah," responds Pat. "It's way better than it is in Standard. Funny ... [Wurmcoil Engine](https://web.archive.org/web/20110106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) might be the best Titan in Extended."
 
-![](http://media.wizards.com/images/magic/daily/td/td124_wurmcoil.jpg)  
+![](https://i.ormos.uk/ec/b4/ecb427593d0a3f2612987c7eb3ea9e5c3fc80e2d3f05a305b78c97aced4dfcfa.jpg)
 
 I am two-thirds of the way through an 0-3 draft performance at Jonny Magic's. Patrick Chapin is in town (New York, that is, "the City") for New Year's celebrations ... and where else were we going to go? The pair of us were bumming around the corner of Finkel's apartment when the Man ("the Machine") himself, and his mom, happened by.
 
@@ -124,7 +124,7 @@ At the time, the first **Magic Online** Pro Tour Qualifier for this winter's Ext
 
 In this article we will go over not only the Top 8 deck looks at that top dawg, but a brief analysis of Pat's comment. What are some different looks at Four- (and Five-) Color Control? By its very nature, polychromatic control decks are about the most customizable decks in the format. They are—by their many, many colors—able to play essentially any cards, allowing them to obtain "good match-ups" in essentially any match-up ... but always at a cost. How have different players approached this puzzle so far?
 
-![](http://media.wizards.com/images/magic/daily/td/td124_chart1.jpg)  
+![](https://i.ormos.uk/1d/c7/1dc75586003fd7162aaf4ba80f0d02d766bbaf364bb7692da356d7220ac815fb.jpg)
 
 <section class="archive-deck" data-deck id="teamckgettheres_faeries">
 <h2>TeamCKgetthere's Faeries</h2>

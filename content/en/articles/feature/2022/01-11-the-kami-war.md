@@ -81,19 +81,19 @@ render_recovery: []
 ---
 It is now commonly accepted that kami and mortals once lived in harmony, but everything changed during the reign of Lord Konda.
 
-![Konda, Lord of Eiganjo](https://media.wizards.com/2022/images/daily/o237dhnwye.jpg)
+![Konda, Lord of Eiganjo](https://i.ormos.uk/b9/a7/b9a7469f359c5df8cadc2161c155d1350505c202d38f18e3a2bc7b48eab4b47a.jpg)
 
 [Konda, Lord of Eiganjo](https://web.archive.org/web/20220111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Konda%2C+Lord+of+Eiganjo) | Art by: [John Bolton](https://web.archive.org/web/20220111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22John%20Bolton%22%5D)
 
 Fueled by a reckless ambition for everlasting power, Konda, Lord of Eiganjo, stole an item from the spirit realm. That item turned out to be the "child" of Kamigawa's most powerful kami, O-Kagachi. With his prize, Lord Konda gained unnatural strength and immortality, and his kingdom thrived.
 
-![That Which Was Taken](https://media.wizards.com/2022/images/daily/Sbw27sdbwe.jpg)
+![That Which Was Taken](https://i.ormos.uk/66/c7/66c7b68b7a60d0df1836e07e894418bc22a9a9c9be4a9a0c2c8e3f504a770104.jpg)
 
 [That Which Was Taken](https://web.archive.org/web/20220111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=That+Which+Was+Taken) | Art by: [Adam Rex](https://web.archive.org/web/20220111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Rex%22%5D)
 
 However, Konda's blasphemous act was to have more devastating consequences than he could ever have imagined. The loss of part of his being set O-Kagachi off on a chaotic rampage that spread through the spirit realm, affecting all kami on the Plane. In their affliction, they manifested sporadically in the mortal realm, bringing pain and destruction wherever they appeared. Even some of the most revered and peaceful kami of this age turned on their patrons. Meanwhile Konda himself, driven by the fear of losing that which was taken, eventually descended into paranoia.
 
-![O-Kagachi, Vengeful Kami](https://media.wizards.com/2022/images/daily/23usd723we.jpg)
+![O-Kagachi, Vengeful Kami](https://i.ormos.uk/f2/3e/f23e35e6b4382327f8f20d9efe6bf96ff975c4b650f6faf87f845706d06cddc2.jpg)
 
 [O-Kagachi, Vengeful Kami](https://web.archive.org/web/20220111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=O-Kagachi%2C+Vengeful+Kami) | Art by: [Daarken](https://web.archive.org/web/20220111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -103,7 +103,7 @@ At the height of The Kami War, O-Kagachi himself entered into the mortal realm i
 
 The Kami War only ended when that which was taken was shattered and the trapped kami set free. The released kami and Lord Konda's daughter, Michiko, defeated O-Kagachi, halting his destructive rampage, and killed Lord Konda as punishment for his crimes.
 
-![The Kami War](https://media.wizards.com/2022/images/daily/Hn237sdnw1.jpg)
+![The Kami War](https://i.ormos.uk/e9/0f/e90f497f4fb698fa8c980ec3b5a8f57f6a27da6f0e86423f89ea47198c34f325.jpg)
 
 The Kami War | Art by: [Kieran Yanner](https://web.archive.org/web/20220111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 

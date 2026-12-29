@@ -91,7 +91,7 @@ Niels Noorlander
 
 Patrick Rossire
 
-![](http://media.wizards.com/2017/events/gppra17/Top-moments-5.jpg)  
+![](https://i.ormos.uk/3b/29/3b2964318e76e1773c7c9c2427cd63be663e302b5e7d54e9cfaffd689ac76fa1.jpg)\
 *Draft Pod #11 was dominated by Silver, Gold, and Platinum pros.*
 
 Many pros entered the fray with their full team; the one that they registered for the Pro Tour Team Series, a new program that would debut at Pro Tour *Aether Revolt*. More information and team rosters can [be found here](/en/articles/organized-play/2017/01-26-201617-pro-tour-team-series-rosters), and although good performances at Grand Prix events do not count for the Pro Tour Team Series, the results of this Grand Prix could still pinpoint some early favorites.
@@ -180,7 +180,7 @@ For revolt, a good example was Peter Vieren’s Abzan deck from the second draft
 
 For improvise, a great example was Top 8 competitor Ivan Floch's red-black deck from his second draft on Sunday.
 
-![](http://media.wizards.com/2017/events/gppra17/Top-moments-2.jpg)  
+![](https://i.ormos.uk/a5/8a/a58af24d08c599b77284779c84a4c16ac0ec41d1851bbb07f45728559416d674.jpg)\
 *Ivan Floch also drafted red-black in the Top 8, but didn't get the good improvise cards there, and he promptly lost in the quarterfinals.*
 
 <section class="archive-deck" data-deck id="ivan_flochs_red-black_improvise_deck__grand_prix_prague__draft_">
@@ -266,7 +266,7 @@ On the face of it, the green-white deck he drafted in the Top 8 was not the most
 
 When asked if he had any advice for Aether Revolt Limited, he offered two recommendations. First, "kill creatures as much as possible instead of adding more creatures to the field." According to him, preventing opponents from exploiting their pump spells or [Prey Upon](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon)s is particularly important in this format. Second, don't push synergies too much. "Synergies are important, sure, but if it's not working then you should realize that in the draft and not insist on building around them. I take what I get." These are wise words, and it worked out for him over the weekend.
 
-![](http://media.wizards.com/2017/events/gppra17/Top-moments-1.jpg)  
+![](https://i.ormos.uk/63/1b/631b016038d8920e8f4be95ff7b2a53656c110422b92a83d35bdf191ad428cf2.jpg)\
   
 
 **Congratulations again to Yusuf Kemal Vefa, your Grand Prix Prague 2017 champion!**

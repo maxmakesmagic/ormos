@@ -70,7 +70,7 @@ Naturally, Damo da Rosa had been a member of the Platinum club for a long time, 
 
 Because Ksandr had drawn into the Top 8 in Round 16 and because Damo da Rosa had squeezed into it as the sole player with a record of 12-4, the two of them found themselves in fifth and eighth place respectively after the Swiss rounds. In the new system of modified Top 8 playoffs, this meant they squared off in Stage 1 of the quarterfinals, with the winner facing another elimination match in Stage 2, only then playing to advance to the semifinals.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_ksandr_pv.jpg)  
+![](https://i.ormos.uk/91/68/9168b6222ca4c7730d0e123a7aaca41eaa6c63d6e3a98ad270504f93e93cbe5d.jpg)\
 *Pro Tour Hall of Famer Paulo Vitor Damo da Rosa squared off against the latest in a series of up-and-coming Czech pros Jan Ksandr in the first stage of the quarterfinals.*
 
 Damo da Rosa, clearly representing the establishment here, also came equipped with the most popular and most successful deck of the tournament. Several major teams had discovered that the time was right for Mardu Vehicles, powered by new additions [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) and [Spire of Industry](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+of+Industry), and the Top 8 featured six of them.
@@ -87,7 +87,7 @@ With no creatures on the battlefield, and none in hand, Damo da Rosa passed with
 
 The second game began with a blisteringly fast opening: [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar) on turn one, [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) on turn two, [Pia Nalaar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) on turn three. Ksandr meanwhile had taken a mulligan, failed to play a land on turn two, and conceded by turn three.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_pv.jpg)  
+![](https://i.ormos.uk/13/49/13497fccd7314282d9e7c50989c32733dd05136f5cd1decc9ee22748a9f8361f.jpg)\
 *Damo da Rosa elected to play the blistering fast Mardu Vehicles deck this weekend.*
 
 Ksandr took another mulligan for Game 3, then another, and subsequently failed to play anything but lands on his first three turns. Thankfully, Damo da Rosa didn't have a quick start to punish him.
@@ -120,7 +120,7 @@ Ksandr chuckled. "I'm 24."
 
 The players got the signal to start and went back to business. Damo da Rosa failed to play a land on his second turn, while Ksandr led with [Grim Flayer](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer), [Winding Constrictor](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor), and [Mindwrack Demon](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindwrack+Demon) on turns two through four. With a turn's delay, Damo da Rosa managed to cast [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) followed by [Cultivator's Caravan](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator%27s+Caravan). When the 6/6 Caravan blocked the 4/4 [Grim Flayer](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer), however, [Grasp of Darkness](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) reduced the Caravan to a measly 2/2, and the game was over moments later.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_ksandr.jpg)  
+![](https://i.ormos.uk/31/48/3148f1fdfa7b2f67e124882282e6217064540587e126a7123cc5f32778fb4347.jpg)\
 *Ksandr was a fresh face to the Pro Tour, and the third or three young Czech players to emerge in the spotlights in the last few years.*
 
 It all came down to the fifth game to decide who would advance to the second stage of the quarterfinals. Damo da Rosa came out fast again, with [Thraben Inspector](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector), [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), and [Pia Nalaar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar).

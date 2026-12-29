@@ -60,7 +60,7 @@ Calcano, for his part, had also made quite a season of it. He already had two Gr
 
 Hayne was quick to the board with a first turn [Lightning Berserker](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Berserker). “I considered dashing it, but I didn't want to be too hasty,” he said, as he passed the turn. Calcano laid an [Arashin Cleric](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric) for his second turn. Normally reserved for sideboards only, the 1/3 was just the ticket to hold off Hayne's offense.
 
-![](http://media.wizards.com/2015/events/gpatc15/finals_haynevcalcano.jpg)  
+![](https://i.ormos.uk/bc/31/bc31bd87993f9ed3dedf3cbc198cbe24b9392e1515d5c839c18e7df5ccbc7baa.jpg)\
 *Both players went wide with an army of low-power creatures in Game 1.*
 
 Both players opted for a strategy of going wide with small creatures. Calcano followed up his Cleric with a [Dromoka Warrior](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka+Warrior), [Typhoid Rats](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats) and [Sandcrafter Mage](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandcrafter+Mage), knocking his opponent to 16. He was sitting on two copies of [Silumgar Butcher](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar+Butcher), which could make valuable use of his many small bodies when and if Hayne presented a threat that needed killing.

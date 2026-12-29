@@ -62,7 +62,7 @@ Clawson's deck was a common choice throughout the room, but few had wielded Abza
 
 Perez's deck was set up to do just that. Playing Esper Tokens, he had preyed on Dark Jeskai decks all day and had vanquished Abzan once already in the Top 8 in a nailbiter of a semifinal match.
 
-**![](http://media.wizards.com/2015/events/gpind15/Finals---Clawson.jpg)**
+**![](https://i.ormos.uk/60/4e/604e8664daadd2daca5302c2be23d69c3412a829c7b2ac422ef4f278fab5ce39.jpg)**
 
 **The Games**
 
@@ -70,7 +70,7 @@ Game 1 started off slowly, with the first play of the match coming on a morphed 
 
 [Warden of the First Tree](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) got the pressure going early for Clawson, while Perez opted to load up his hand with [Painful Truths](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths) on the third turn. An unmorphed [Den Protector](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) was the play on Clawson's third turn along with a tapped land, setting the stage for Perez to unleash his grip full of cards.
 
-**![](http://media.wizards.com/2015/events/gpind15/Finals---Perez.jpg)**
+**![](https://i.ormos.uk/5b/af/5bafa3c7ca4fbabe9f8b5942e533cd85fda1d2efaacf3f2914ac3158a9541df9.jpg)**
 
 [Duress](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) revealed two more [Den Protector](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector)s along with [Dromoka's Command](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) and [Abzan Charm](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm), meaning the [Disdainful Stroke](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) Perez had hoped to hold up would be a dead card. He opted instead to remove the Warden with [Silkwrap](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap), though the Command brought it back on the next turn, along with another face-up [Den Protector](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector).
 

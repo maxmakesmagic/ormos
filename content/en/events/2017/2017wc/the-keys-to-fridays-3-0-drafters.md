@@ -144,7 +144,7 @@ I sat down with the trio to talk about their draft and to learn about their gene
 </div>
 </section>
 
-![](https://media.wizards.com/2017/events/2017WC/calcano_draft.jpg)  
+![](https://i.ormos.uk/fd/3e/fd3eca65de79f04eecaccc33036722c62e23647496d992da1db300692633bc06.jpg)\
 *Christian Calcano's low curve, [Swashbuckling](https://web.archive.org/web/20171006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swashbuckling)-heavy deck served him well.*
 
 Platinum Pro and globetrotter Christian Calcano, whose 2016-17 *Magic* season was a clear personal best, liked all the auras in *Ixalan* draft. He drafted a black-red deck with a very low curve and was able to defeat all of his opponents, including former World Champion Seth Manfield and his red-white Dinosaur deck in Round 3.
@@ -241,7 +241,7 @@ By prioritizing early drops, avoiding expensive cards, and focusing on the key c
 </div>
 </section>
 
-![](https://media.wizards.com/2017/events/2017WC/wrapter_draft.jpg)  
+![](https://i.ormos.uk/f2/cb/f2cbc9a5c04541d35a0fcfc3d048094c61b68869e76ef76e10dac430a49eab7c.jpg)\
 *Josh Utter-Leyton found himself with the cards needed for an absurdly powerful Merfolk deck.*
 
 Hall of Fame-elect Josh Utter-Leyton emphasized that it was important to find the open tribe in *Ixalan* draft and then doing whatever that tribe is trying to do. He ended up drafting Green-Blue Merfolk and ran the table, defeating Donald Smith in the fight for 3-0. Smith's was also blue-green, but it combined Merfolk and Pirate synergies and did not look as focused as Utter-Leyton's deck.
@@ -350,7 +350,7 @@ Utter-Leyton then took one more red card, but when he was passed [Vineshaper Mys
 </div>
 </section>
 
-![](https://media.wizards.com/2017/events/2017WC/jensen_draft.jpg)  
+![](https://i.ormos.uk/4c/53/4c5360028f8db9ca258b80285c33347424ebd1d2dd552074b081d7556bd34198.jpg)\
 *William Jensen stayed on target with his [Territorial Hammerskull](https://web.archive.org/web/20171006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Territorial+Hammerskull)s even despite fighting for colors with his neighbor to earn his pristine Day 1 Draft record.*
 
 Five-time Pro Tour Top 8 competitor William "Huey" Jensen was arguably the most experienced player in the field, given that his Pro Tour debut was back in 1998. His draft took place on the featured pod, and you can follow his entire draft in the [Draft Viewer](https://web.archive.org/web/20171006000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=10_6_2017_1&player=5&pack=1&pick=1&showpick=false&alwaysshowpick=false). It wasn't an easy draft, as Martin Müller to his right ultimately ended up in the same colors, but Jensen still made it work. In the final round of the draft, he even defeated Javier Dominguez's Blue-Black Pirates deck, supported by such rares as [Fell Flagship](https://web.archive.org/web/20171006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fell+Flagship) and [Fathom Fleet Captain](https://web.archive.org/web/20171006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Fleet+Captain), to move to 3-0. You can watch that match [here](https://www.twitch.tv/videos/180179823). As Jensen told me, "My first two games against Javier were great games of *Magic*. I felt like we could both almost just attack with all of our creatures or none of our creatures every turn, and we could've both tried to be offensive or defensive. It turned into a race, and I thought they were really good games."

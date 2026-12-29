@@ -81,12 +81,12 @@ Gold level pro Simon Nielsen kicked off. "One of the cool Emrakul plays I made w
 
 I witnessed that game as well in the EUreka house, and I can tell you one thing: [Sidisi's Faithful](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%27s+Faithful) was cut from the deck shortly after that game.
 
-![](http://media.wizards.com/2016/events/gprim16/Lukas-Blohon.jpg)  
+![](https://i.ormos.uk/17/46/17462780fd219b38b1672dc9ab63da7da74791d84277cdf69e864962264b81ff.jpg)\
 *(3) Lukas Blohon* 
 
 The next story comes from Pro Tour *Eldritch Moon* champion Lukas Blohon himself. "My opponent played Emrakul and was going to control my next turn, but I had [Archangel Avacyn](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn), [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet), and a Zombie token in play. So I sacrificed the Zombie token and on my upkeep, Avacyn flipped and was going to deal 3 damage to him. He was at 1 so he died \[during the [Mindslaver](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) turn\]! But actually he had a planeswalker—a [Nissa, Voice of Zendikar](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar)—so he could've redirected the damage to Nissa and survived, but luckily, he didn't think of that." 
 
-![](http://media.wizards.com/2016/events/gprim16/Martin-Dang.jpg)  
+![](https://i.ormos.uk/a4/28/a4280a7849a0b49d3e908782b324b1f707408563e8d34b67009badab652eb0dc.jpg)\
 *Martin Dang, eager to pick the worst possible target for his opponent's [Ruinous Path](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path).* 
 
 For the final set of stories, this time from a play made in Rimini, we'll turn to Pro Tour *Dragon's Maze* champion Martin Dang. "A couple rounds ago, I played this Mono White guy, and he had like five creatures down while I had nothing. But he also had a [Stitcher's Graft](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher%27s+Graft). So on my turn, I played—you guessed it—Emrakul, which is pretty good against [Stitcher's Graft](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher%27s+Graft). I was like at 2 life, but for 2 mana I could just bounce the equipment from creature to creature, killing them off. And the last creature just attacked into my Emrakul, which cleared the board for me to actually win that game." 

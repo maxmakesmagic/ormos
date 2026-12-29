@@ -61,7 +61,7 @@ archive_source:
   sha256: 829c2e2d8a75a166a6f249b675454eed68f4eb9ee32cc94d8440cc0446be2398
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/4yBx08HN2h.jpg)
+![](https://i.ormos.uk/24/3e/243e11c7d43d78dbd029933306105aa69c7b1db1e71948ddc3db376ab0694596.jpg)
 
 Wizards of the Coast is back for a seventh epic year of Extra Life!
 
@@ -75,7 +75,7 @@ Getting involved with Extra Life has never been easier! You can [give to our cau
 
 Plus, we've partnered with [MTG Pro Shop](http://extralifeshop.com/) to roll out *Magic* Extra Life swag. This year's gear is themed with our very own Niv-Mizzet mascot, and every penny of the proceeds goes to Extra Life. You can head there now to preorder shirts, playmats, pins, and stickers.
 
-![alt text](https://media.wizards.com/2018/images/daily/MYgjYBLcHL.png)
+![alt text](https://i.ormos.uk/ba/e7/bae78f68f0da4e7a452a48d0d83a77c3b0f02132177fd6fdbfe1dea4266bf730.png)
 
 Extra Life x *Magic* T-shirt, pin, sticker, and playmat available for preorder online.
 

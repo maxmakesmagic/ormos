@@ -98,7 +98,7 @@ But then you realize the scary part.
 
 You'll be sitting down, by yourself, with fourteen cards staring back at you, and you have to choose one.
 
-![Blessed Light](https://media.wizards.com/2018/images/daily/c4rd4r7_gfPQmO5O6Q.jpg)
+![Blessed Light](https://i.ormos.uk/8d/0b/8d0b429b651c17809a964198a5c62928c514fcef86070d30d0c3bb5438c5b4f2.jpg)
 
 [Blessed Light](https://web.archive.org/web/20180423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Light) | Art by [Anthony Palumbo](https://web.archive.org/web/20180423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anthony+Palumbo%22%5d)
 

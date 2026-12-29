@@ -94,7 +94,7 @@ The inquisitor scoffed: "Here's what I believe. Your squad was overrun by a band
 
 Brenalt smiled weakly. "You are half-right, Ma'am. I did make a deal, but not with a demon."
 
-[![](http://media.wizards.com/images/magic/daily/ur/ur257_banisherpriest.jpg)](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370624)
+[![](https://i.ormos.uk/f6/a0/f6a0ebf7c58a7660430080c1377c681bac3964f282cc2f5eca62691a39f4c3a7.jpg)](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370624)
 
   
  
@@ -117,7 +117,7 @@ Brenalt was not alone. He opened his eyes, and was surrounded by warmth and ligh
 
 The angel's smile widened, and she nodded once. Somewhere deep in his chest, Brenalt felt a welling of strength. A pact had been reached.
 
-[![](http://media.wizards.com/images/magic/daily/ur/ur257_angelicaccord.jpg)](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370612)
+[![](https://i.ormos.uk/45/4b/454b61821cba349f60ec7659dc6c5ab397a40a1516060d6b4406c85a0577ed0c.jpg)](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370612)
 
   
  
@@ -160,7 +160,7 @@ Brenalt had no command, no warriors to assist him. He had been leading a small b
 
 Down the valley below, he saw a gaunt man wrapped in silks, escorted by dozens of skeletal servants. Even at this distance, Brenalt could feel his power. The necromancer was real, after all. Brenalt wondered if he had come to the front lines now, just to see the last vestiges of humanity crushed. A final moment of gloating over the last pieces of his victory as they fell into place.
 
-[![](http://media.wizards.com/images/magic/daily/ur/ur257_xathridnecromancer.jpg)](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370619)
+[![](https://i.ormos.uk/51/3b/513b58c6e80dcd098449a659ce4b89100ef2dd5a795f4c1abd6b216d3f03fede.jpg)](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370619)
 
 Brenalt's despair turned to rage. He looked to the heavens and screamed.
 
@@ -174,4 +174,4 @@ He raised his staff toward the enemy, girding himself for one last charge.
 
 The wind changed.
 
-[![](http://media.wizards.com/images/magic/daily/ur/ur257_devoutinvocation.jpg)](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370726)
+[![](https://i.ormos.uk/06/30/0630be1754fe0c1ef298f999c4991f9fe4dbd7ef0ab7abcfadc4df060fb8de6c.jpg)](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370726)

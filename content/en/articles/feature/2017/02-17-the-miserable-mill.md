@@ -104,7 +104,7 @@ Rather, it is only incorrect a very large percentage of the time to do so.
 
 You should usually not be playing with [Tome Scour](https://web.archive.org/web/20170217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tome+Scour). And that is because milling, in and of itself, is not a productive thing to do.
 
-![](http://media.wizards.com/2017/images/daily/BB20160216_Tome-X.png)
+![](https://i.ormos.uk/c7/a8/c7a801484e6b98d192ac09c3f34ee21593c472ae89416dc424d1dfd369c8c80d.png)
 
 I am sure there are some surprised faces among readers. Many of you may love milling an inordinate amount, and, as mentioned in the warnings above, there is the dangerous possibility of having to change your decks after reading this article. No judgment will be passed on those who back out now.
 
@@ -122,7 +122,7 @@ In *Magic*, every action you take should generally meaningfully impact the hand 
 
 Playing a creature, I'm happy to report, grows your ability to attack and win the game. Making your opponent discard cards, I'm also happy to report, reduces their available options and helps you win the game. These options get sunny checkmarks and those ever-popular smiley faces you see used in text messages.
 
-![](http://media.wizards.com/2017/images/daily/BB20160216_Smile.png)
+![](https://i.ormos.uk/f8/0c/f80cc0b653eb838e1c0fa0fd6c2eadb897cdadfa147325a3a754d93db019e18f.png)
 
 Less happily, milling does not generally impact the game. If you play a [Tome Scour](https://web.archive.org/web/20170217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tome+Scour), you are casting a zero-for-one.
 
@@ -158,7 +158,7 @@ If milling was the same, I could sit here and happily report to you that milling
 
 However, that is not the case. And as such, it is my unfortunate job as an informant to report that milling does not have the same targeted effects.
 
-![Tormenting Voice](http://media.wizards.com/2017/images/daily/cardart_SOI_Tormenting-Voice.jpg)
+![Tormenting Voice](https://i.ormos.uk/54/0b/540bd004fd8bdd5756dd73373a1069750e4544190239acdc2aa42e42bd6e2e92.jpg)
 
 [Tormenting Voice](https://web.archive.org/web/20170217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) | Art by [Dan Scott](https://web.archive.org/web/20170217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 

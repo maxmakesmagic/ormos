@@ -72,7 +72,7 @@ It left Mondello to  explode with mana off an unopposed [Explosive Vegetation](
 
 Beldon didn't find anything to kill the Dragon in the end.
 
-![](http://media.wizards.com/2015/events/gpqc15/gpqc15_SemiFinal-Beldon.jpg)  
+![](https://i.ormos.uk/7c/6b/7c6b060492552057ee83852f86bb4b8ad5d39226627e20c21dc9b74747cb7896.jpg)\
 *Omar Beldon was coming for the finals, but Jake Mondello's monsters started off eating everything.*
 
 The second game featured Beldon leading off with Jace, Vyrn's Prodigy on the second turn. [Mantis Rider](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) and Jace's transformation quickly followed as Mondello just kept playing lands.
@@ -91,7 +91,7 @@ Jace transformed again, and [Mantis Rider](https://web.archive.org/web/201510250
 
 The judge paused and backed things up, which left Mondello to pass the turn into [Mantis Rider](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) and [Crackling Doom](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom). Beldon had evened the score.
 
-![](http://media.wizards.com/2015/events/gpqc15/gpqc15_SemiFinal-Mondello.jpg)  
+![](https://i.ormos.uk/fa/fc/fafc0b0087f830863ec5f52c268a90727924360ced2f25509d54b6762d0bf296.jpg)\
 *Jake Mondello needed to find a way over the flying doom Omar Beldon kept throwing his way.*
 
 [Shrine of the Forsaken Gods](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+the+Forsaken+Gods) into [Map the Wastes](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Map+the+Wastes) began Mondello's usual ramping path in the third game, but [Soulfire Grand Master](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master) and [Mantis Rider](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) put the pressure on for Beldon. [Explosive Vegetation](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation) pushed the land count higher after Mondello played [Sanctum of Ugin](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+of+Ugin). [Rending Volley](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rending+Volley) cleared away the [Mantis Rider](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), but Beldon kept up four mana to represent any number of counterspells.

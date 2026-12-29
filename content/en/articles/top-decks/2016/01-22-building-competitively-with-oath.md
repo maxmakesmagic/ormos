@@ -133,7 +133,7 @@ But seriously, though, when building your mana base, it basically acts as a sixt
 
 By building a mana base that can support C, you get access to all the might of the Eldrazi:
 
-![](http://media.wizards.com/2016/images/daily/TD20160122_Colorless.png)
+![](https://i.ormos.uk/fa/40/fa40869307acdc2d1430fd524d0414f514b75571eba8a6be833ac7160e4d2319.png)
 
 *Shown above, real, actual* Magic *cards. I swear, they let you play these.*
 
@@ -155,7 +155,7 @@ Part of how I arrived at this deck was by looking at ways to take advantage of t
 
 [Wasteland Strangler](https://web.archive.org/web/20160122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland+Strangler) is also a card you can hit off [Matter Reshaper](https://web.archive.org/web/20160122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper), and if you manage to flip Strangler on turn three after casting a turn-two Transgress or [Warping Wail](https://web.archive.org/web/20160122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warping+Wail), it seems hard to lose. Maybe that's slightly unrealistic, but if you can pull it off, it's certainly a smashing.
 
-![](http://media.wizards.com/2016/images/daily/TD20160122_Colorless-2.png)
+![](https://i.ormos.uk/56/62/56625be6debe3d4860ba532c4517224db9e3ce3d767aae9e4deaf4675f4d2e6c.png)
 
 Now, there are plenty of decks that can support colorless, because even though it is like a color, it fits very well in combination with any of the actual five colors. I started with black mainly because of [Wasteland Strangler](https://web.archive.org/web/20160122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland+Strangler) and [Transgress the Mind](https://web.archive.org/web/20160122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind). These two cards fit perfectly into this deck's game plan, and along with the other black cards, they pulled me in this direction.
 
@@ -163,7 +163,7 @@ You can certainly play the colorless package in combination with any color, as i
 
 Speaking of mana bases, there's some interesting stuff going on in this one.
 
-![](http://media.wizards.com/2016/images/daily/TD20160122_Colorless-3.png)
+![](https://i.ormos.uk/48/79/4879721b6c268347375375fb59569422433f63f0fa7ec9797b2fa716cfb5cdeb.png)
 
 [Crumbling Vestige](https://web.archive.org/web/20160122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Vestige) is a very interesting card. It doesn't really enter the battlefield tapped, but deciding when to play it can be tricky. If you need colorless, you want to play it as soon as possible, but if you don't have a black source yet, you want to hold it. Either way, it's a good way to get colored and colorless mana from the same land.
 
@@ -173,7 +173,7 @@ Pain lands are a necessary evil, but an untapped black source that taps for colo
 
 The colorless-plus-one-color mana bases look very good to me, and are another reason this type of deck seems awesome.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Zendikar-Resurgent.jpg)
+![](https://i.ormos.uk/3d/dc/3ddc17a46014fb421368a12c9edf5354803c22b37f0382ceb8e877879408de20.jpg)
 
 [Zendikar Resurgent](https://web.archive.org/web/20160122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Resurgent) | Art by [Chris Rallis](https://web.archive.org/web/20160122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 

@@ -56,7 +56,7 @@ After 10 rounds of Standard, there were just two players left with spotless reco
 
 Tumavitch, a Pennsylvanian playing in his first Constructed Grand Prix, said he had been playing various flavors of red and green aggressive strategies ever since the release of *Dragons of Tarkir*. After playing the deck to some success on the StarCityGames Open Series, his confidence in the archetype spiked after winning a Preliminary Pro Tour Qualifier and he hasn't looked back since, he said.
 
-![](http://media.wizards.com/2015/events/gppro15/gpprov15_tumavitch.jpg)  
+![](https://i.ormos.uk/c4/1b/c41b451527a3d0a0f132cb77a36e178724b4ae6b9d99878174143c7f7612fe42.jpg)\
 *Matt Tumavitch was undefeated with Red-Green Aggro through the first 10 rounds of his first-ever Constructed Grand Prix.*
 
 As the metagame has shifted he's tried to tweak individual card choices to adapt, and this weekend opted to cut the [Deathmist Raptor](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor)s he'd been experimenting with in favor of [Boon Satyr](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr). In the last week he'd been experiencing frequent defeat at the hands of Mardu-style strategies that were heavy on removal spells, and liked the Satyr's ability to mitigate those effects. It was a feature of the bestow creature that would prove relevant throughout his match with McClain.
@@ -84,7 +84,7 @@ In the match itself, Tumavitch was able to come roaring out of the gates in the 
 
 Another Charm and another Downfall took out both the Satyr and the Elf it rode in on, and with Tumavitch drawing land after land McClain was able to finally mount a counter-attack with a pair of [Deathmist Raptor](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor)s. But, on the last possible turn, a [Stormbreath Dragon](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) appeared from the top of Tumavtich's library, and with an attack and a monstrosity activation was able to eke out Game 1 for the Pennsylvanian.
 
-![](http://media.wizards.com/2015/events/gppro15/gpprov15_mcclain.jpg)  
+![](https://i.ormos.uk/31/57/315728605e662c13b2a152607d41644ecc70004190142d15fc0cdc0405d4a75d.jpg)\
 *McClain fell quickly behind to a hasty [Surrak, the Hunt Caller](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak%2C+the+Hunt+Caller) in Game 1.*
 
 McClain stuck to his plan of bringing in [Ultimate Price](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price)s and [End Hostilities](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) to try to control the board, while Tumavitch, on the draw, swapped out his Rabblemasters and Surraks for copies of [Ashcloud Phoenix](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix) and [Xenagos, the Reveler](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler)—threats that were able to leave some value behind if they happened to be taken down by one of McClain's many one-for-one removal spells.

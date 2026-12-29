@@ -54,7 +54,7 @@ Damo Da Rosa had the play for Game 1, but began the game on five cards. He cycle
 
 This is often the first turning point of these control deck mirrors. Damo Da Rosa needed to figure out which of his resources he could cycle away to keep pace with Nelson's mana development. This time, however, Damo Da Rosa drew land again on his next turn, while Nelson had to begin discarding to hand size on turn eight after missing land drops of his own.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/Nelson-Manfield-Braun-Duin.jpg)  
+![](https://i.ormos.uk/ab/02/ab022123de79b1eab46ac5e56f90f7e9e4e4102608f8bf74b1b6200ba388fbf4.jpg)\
 *Brad Nelson, Seth Manfield, and Brian Braun Duin*
 
 Damo Da Rosa then found a pair of [Hieroglyphic Illumination](https://web.archive.org/web/20180520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hieroglyphic+Illumination)s, which pulled him ahead in the card advantage war and provided him with both more cards to cycle and more lands to play.
@@ -85,7 +85,7 @@ Nelson's cunning sideboard strategy allowed him to take the second game. He mana
 
 Game three began much like game one, with both players making their land drops and Damo Da Rosa cycling unnecessary answers and lands looking to find the proper cards for the situation. Once again we made it to the mid game with both players having six lands in play, and Damo Da Rosa beginning to cast [Hieroglyphic Illumination](https://web.archive.org/web/20180520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hieroglyphic+Illumination)s, looking for more lands. Nelson on the other side had multiple copies of [Memorial to Genius](https://web.archive.org/web/20180520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memorial+to+Genius) in play, allowing him some extra fuel if the game became about extra resources.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/Froelich-Stark-Damo-Da-Rosa.jpg)  
+![](https://i.ormos.uk/89/19/8919bd7608a6f46528b974f4c616d66365fc13095075a0c7f3f89f8f91548ce0.jpg)\
 *Eric Froelich, Ben Stark, and Paulo Vitor Damo Da Rosa*
 
 Damo Da Rosa began the festivities with a [Search for Azcanta](https://web.archive.org/web/20180520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta), and Nelson, respecting the powerful enchantment, fired off a [Disallow](https://web.archive.org/web/20180520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disallow), which Damo Da Rosa answered with a [Negate](https://web.archive.org/web/20180520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate). Search for Azcata resolved. On Nelson's turn, he looked to Teferi as the answer to [Search for Azcanta](https://web.archive.org/web/20180520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta), and won the counterwar using his [Disallow](https://web.archive.org/web/20180520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disallow) on Damo Da Rosa's second copy of [Negate](https://web.archive.org/web/20180520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate).

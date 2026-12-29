@@ -272,7 +272,7 @@ render_recovery:
 ---
 First, let me take a deep, soothing breath. I have a tendency to be pretty intense about things, and I don't want to overwhelm you. So here goes: WELCOME TO COMMON WEEK!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_possibleImage.jpg) 
+![](https://i.ormos.uk/66/a5/66a5f895b4f03889daf7bc8c7d1976c7e221a157c834e56ed57525e62b897bb1.jpg)
 
   
 
@@ -288,7 +288,7 @@ Hold on; we're going into the world of Pauper **Magic**.
 
 Playing **Magic** with only commons—known affectionately as Pauper **Magic**—isn't a new concept. Like many of the ways to play today, it's one that has its roots in the ingenuity and exploration of players in **Magic**'s dark ages. What matters is that whatever the mode—on **Magic Online** or **Magic** on paper—creating and playing with commons is, actually, pretty common.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_manaMorph.jpg) 
+![](https://i.ormos.uk/52/c6/52c61ea207a5d2dbcf4406a6ca747a5fd4127965e6703445020ba7ca55d6e5b2.png)
 
   
 
@@ -310,7 +310,7 @@ The vague recognition that, yes, common legendary creatures were in there didn't
 
 What makes this so exciting is that prior to *Master's Edition III* there were no common legendary creatures (and for Pauper, as long as something has been printed at common once, it's fair game).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_banner1.jpg) 
+![](https://i.ormos.uk/dd/ac/ddac454e0dbdb6aaa2f30ef9c1c83bfbebb70e7137ed885303f7e5971279cac1.jpg)
 
   
 
@@ -455,7 +455,7 @@ There are, of course, things that can be useful if the games become protracted:
 
 My **Magic**-sense is tingling, telling me that there might be just too few lands here, but it's up to you how risky you want your mana to come (I live in the danger zone).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_banner2.jpg) 
+![](https://i.ormos.uk/e5/26/e526404304b12bdccb9227885dc9730e61aab4871699620b741dfccc1a6c3e37.jpg)
 
   
 
@@ -590,15 +590,15 @@ Black is no slouch either, supplementing red's all-out attacks with a combinatio
 
 And any excuse to put Assault Strobe next to Howl From Beyond just makes me giddy with excitement.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_banner3.jpg) 
+![](https://i.ormos.uk/a7/39/a739c5ef2050abe5dc09f97a18431466d6052fb6be6beb618be6aa564f68f569.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_banner4.jpg) 
+![](https://i.ormos.uk/f6/21/f621c21d85d53047e2773b50825a3bcf103c17c662405cdd5c60e57e49e3a266.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_banner5.jpg) 
+![](https://i.ormos.uk/f3/79/f379c3b3e95e984b6e31f7423a53cb4b2526f8a6c8e3adbcf113a74aaad51819.jpg)
 
   
 
@@ -624,7 +624,7 @@ What kind of deck will you build? Only you can figure that out for yourself, but
 
 **White and Blue:** 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_WU.jpg) 
+![](https://i.ormos.uk/28/9d/289d96b8c3193450f6d8b19a7e163cadfeb1cc7a366ddacce3081f867974ea8d.jpg)
 
   
 
@@ -632,7 +632,7 @@ What kind of deck will you build? Only you can figure that out for yourself, but
 
 **Blue and Black:** 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_UB.jpg) 
+![](https://i.ormos.uk/89/72/897280c2062fe7d9eb87743098410b973038d75d6c3b3c4826233a4d40934479.jpg)
 
   
 
@@ -640,7 +640,7 @@ What kind of deck will you build? Only you can figure that out for yourself, but
 
 **Black and Red:** 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_BR.jpg) 
+![](https://i.ormos.uk/00/20/0020abecee42289022899c68932f27186d1d1ec07101b96baebe5952bb3a6002.jpg)
 
   
 
@@ -648,7 +648,7 @@ What kind of deck will you build? Only you can figure that out for yourself, but
 
 **Red and Green:** 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_RG.jpg) 
+![](https://i.ormos.uk/65/17/65175addd75e36cc3d48273418b3993e87710fbc8bd7a777eeb1c69f20aaf239.jpg)
 
   
 
@@ -656,7 +656,7 @@ What kind of deck will you build? Only you can figure that out for yourself, but
 
 **Green and White:** 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf139_GW.jpg) 
+![](https://i.ormos.uk/ad/6e/ad6e8e02027da8cf63165ad95e774fb41e6a906fb23b7ca3d1c2f3ed38ce45a8.jpg)
 
   
 

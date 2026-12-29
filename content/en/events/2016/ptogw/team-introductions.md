@@ -60,7 +60,7 @@ One of the newest sensations in the world of *Magic* is the small Japanese team,
 
 About one week before Pro Tour *Magic Origins*, they approached team representative Ichikawa. He was excited to be on the team, and when I asked if there was more room in the digital, eSports community for *Magic*, Ichikawa said, "Yes. There is much more potential for *Magic* in the future, I would love to see it on TV!" \[In Japan, many eSports are broadcast on TV already.\]
 
-![](http://media.wizards.com/2016/events/ptogw/teamcygames.jpg)  
+![](https://i.ormos.uk/0a/3f/0a3fbac7532ccb2d9c17170cafef15085d62f74cfb1e10d37991b63bd0644d99.jpg)\
 *Team Cygames. Left to Right: Kentaro Yamamoto, Yuuki Ichikawa, Teruya Kakumae, (13) Yuuya Watanabe*
 
 Cygames offered the four players something different that they weren't used to. "Testing was very different," he said. "We had a 'boot camp.' They brought us to the Cygames offices for three days, put us all up in hotels, and we drafted constantly. Though we usually test at friends' houses like this, the packs are the ones we brought. Cygames providing the space *and* the product was a great help to us."
@@ -77,7 +77,7 @@ If you aren't familiar with The Pantheon, then this might be your first foray in
 
 William Jensen, (1) Owen Turtenwald, (8) Reid Duke, Jon Finkel, Kai Budde, Gabriel Nassif, Andrew Cuneo, Jelger Wiegersma, Ben Rubin, Brock Parker, Antonino De Rosa, and back-to-back World Champion (16) Shahar Shenhar make up the list. And so you don't have to do any googling, all but two members of The Pantheon are either Platinum Pros or Pro Tour Hall of Fame members. Or both. It's pretty crazy.
 
-![](http://media.wizards.com/2016/events/ptogw/pantheon.jpg)  
+![](https://i.ormos.uk/97/20/972092b88d5352b8637bf1ac274711f71d5b13c03e3ac2eccef4d9f0ca368bcb.jpg)\
 *The Pantheon. Left to Right: Antonino De Rosa, Kai Budde, (1) Owen Turtenwald, Jelger Wiegersma, (16) Shahar Shenhar, Andrew Cuneo, (8) Reid Duke, William Jensen, Ben Rubin, Jon Finkel, Gabriel Nassif*
 
 The team is famed for gathering the best players in the world, and with a two-week preparation period at a team house, they get done what needs getting done. Coverage guru and Pro Tour Historian Brian David-Marshall did a six-part video series inside the house, now showing throughout the weekend on the Pro Tour *Oath of the Gatewatch* [stream](http://www.twitch.tv/magic), which is as insightful as it is awesome.
@@ -98,7 +98,7 @@ There has been a lot of hullaballoo about Team EUreka recently, and with good re
 
 Matej Zatlkaj, Wenzel Krautmann, (HoF) Olle Råde, Pierre Dagen, (24) Martin Dang, Immanuel Gerschenson, Nikolaus Eigner, Anders Melin, Oliver Polak-Rottmann, (9) Fabrizio Anteri, (7) Martin Müller, Magnus Lantto, Aleksa Telarov, Simon Nielsen, and (20) Joel Larsson round out the team. And it can be a task to coordinate this many people in the same country, let alone across many borders.
 
-![](http://media.wizards.com/2016/events/ptogw/EUreka.jpg)  
+![](https://i.ormos.uk/d9/ac/d9aceca477a40242d9a26b2eeb018e8361963abe298c27bd6ab3b7c32804c345.jpg)\
 *EUreka. Left to Right, Top to Bottom: Simon Nielsen, Aleksa Telarov, (24) Martin Dang, (20) Joel Larsson, Pierre Dagen, Oliver Polak-Rottmann, (9) Fabrizio Anteri, Magnus Lantto, Olle Råde, Wenzel Krautmann, Anders Melin, Nikolaus Eigner, (7) Martin Müller, Immanuel Gerschenson, Matej Zatlkaj*
 
 "This is the biggest we will ever be," said Zatlkaj. And as self-acknowledged "jerk" of the team, said that they could use another jerk to make sure the whole group is on task. But the player list can't really be denied—multiple Pro Tour winners (in the last 12 months!), plenty of Gold-level pros, and a Pro Tour Hall of Fame member makes for a scary team indeed.
@@ -113,7 +113,7 @@ HotSauce has been around for a while, but made some splashes recently, at Pro To
 
 Many people on team HotSauce are even keel, reflective of their team captain, Adam Jansen. But don't let that demeanor fool you. Jansen just took down Grand Prix Vancouver and celebrated with little more than a smirk. "Yeah, it feels good," he said. He's not only HotSauce's team captain; as former Rookie of the Year Raymond Perez, Jr. said, he's also Team Father by taking on cooking, administrating, and task-mastering. Jansen knows how to set his team straight.
 
-![](http://media.wizards.com/2016/events/ptogw/hotsaucegames.jpg)  
+![](https://i.ormos.uk/4a/39/4a39db699f586c3dd03756deef9ed455eede26cf1835ae92c7c7796dbbb5ce59.jpg)\
 *HotSauce Games. Left to Right, Top to Bottom: Raymond Perez, Jr., Christian Calcano, Nathaniel Smith, Ben Moir, Gregory Orange, Thien Nguyen, Adam Jansen, Jake Mondello*
 
 The roster looks like this: Adam Jansen, Raymond Perez, Jr., Ben Moir, Dan Lanthier, Christian Calcano, Thien Nguyen, Oliver Tiu, Jake Mondello, Nathan Smith, and Greg Orange. They picked up some newer marquee members like Canadian specialist Dan Lanthier, and Christian Calcano to make sure the team is all steering together, and have some good experience on the team can add a lot.
@@ -134,7 +134,7 @@ The team list is: Alex Majlaton, Pascal Maynard, Ben Friedman, Jarvis Yu, Mark J
 
 Alex Majlaton said that the team was originally formed for Limited testing only. "We wanted as much Limited data and experience possible," Majlaton, or "AMaj" said. "Once it came together as an official team, we ended up doing some Constructed testing too." As the team was working so well, the testing expanded. "Most of it was done in our discreet groups, but we came together to test online and talk about match-ups." The more players I talked to, the more they discussed the strength of the unit.
 
-![](http://media.wizards.com/2016/events/ptogw/eastwestbowl.jpg)  
+![](https://i.ormos.uk/3a/2b/3a2b919faadf5f426d7d585a1303b3a4e51a1d8081c904b29b39fed79e093f72.jpg)\
 *East West Bowl. Left to Right, Top to Bottom: Paul Yeem, Ricky Chin, Jiachen Tao, Andrew Brown, Ben Weitz, Pascal Maynard, Alex Majlaton, Mark Jacobson, Benjamin Nikolich, Adam Boyd, Vidianto Wijaya, Scott Lipp, Eric Severson, Nicolas Beland, Jarvis Yu, Ben Friedman, Timothy Wu, Thomas Ashton*
 
 Even the usually teamless Pascal Maynard said it was way better than he expected working with a team would be. Maynard usually lone-wolfs it, but was drawn by the Limited information. "It worked for *exactly* what I wanted it for." And having Maynard around surely helped everyone else's Limited games too.

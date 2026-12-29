@@ -48,7 +48,7 @@ After fifteen rounds of play, the Standard field at Grand Prix Seattle has been 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_shain.jpg)
+![](https://i.ormos.uk/6a/98/6a986a0cb0508529846919583959ee7f0e5e23eed12135f1276652ef40c42713.jpg)
 
 **Name:** Andrew Shain
 
@@ -78,7 +78,7 @@ Honestly, I'm just glad I did better than 0-2 drop.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_dimaggio.jpg)
+![](https://i.ormos.uk/4b/64/4b6496d08d77a675550d362d628b81ab4646b8012ac91d02f031c3e11c4cf76b.jpg)
 
 **Name:** Matthew Dimaggio
 
@@ -108,7 +108,7 @@ A great story and motivation to keep getting better.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_frye.jpg)
+![](https://i.ormos.uk/4a/6b/4a6b7148aeb908f16da732b69edb95ca4b13d9d2099bf3aad0f5218cc85fa44c.jpg)
 
 **Name:** Jeremy Frye
 
@@ -140,7 +140,7 @@ It would mean I lock up Silver in Pro points. Basically it would mean I can keep
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_roberts.jpg)
+![](https://i.ormos.uk/93/83/9383474c05e300fc2ff28dc8fd23e0090c75149565191998d511e9f9a5e28346.jpg)
 
 **Name:** Grayson Roberts
 
@@ -172,7 +172,7 @@ It would prove to my friends that Magic is not a waste of time.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_thompson.jpg)
+![](https://i.ormos.uk/63/e5/63e5cc6d35285ceb7f632a1fec388e573e47ff40f59ea453b2a38927a6cb714c.jpg)
 
 **Name:** Gerry Thompson
 
@@ -202,7 +202,7 @@ Another sweet podcast episode
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_wong.jpg)
+![](https://i.ormos.uk/a5/27/a52762d03a5d4e7fd3b537cee166e87e676a8265d74cca763fd8535b322cee6f.jpg)
 
 **Name:** Charles Wong
 
@@ -236,7 +236,7 @@ I just maxed my Roth IRA for '17 and '18 so it would be nice to have some spare 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_yan.jpg)
+![](https://i.ormos.uk/65/0e/650e100697b3a758d1fc71e7ad843917d309781251943652b401ce42ec4eead1.jpg)
 
 **Name:** Gan Yan
 
@@ -268,7 +268,7 @@ A dream? haha
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-standard/gpsea18s_slater.jpg)
+![](https://i.ormos.uk/fa/1d/fa1dccd33b06db4f775cec559f0ed246c965a6d5991105093c88522f1489ed0e.jpg)
 
 **Name:** Slater Claudel
 

@@ -91,7 +91,7 @@ Tribal decks have the potential to be very powerful in Standard, where removal i
 
 In Standard, there has been one major constant in terms of strategy over the last few years: stay ahead on board! The days of wiping the battlefield clean and rebuilding our advantage are mostly over. Sure, there are still some decks that can have success with this type of strategy, but even those decks need to be playing finishers that can close out the game quickly and efficiently. How can Zombies, Vampires, and Werewolves establish the kind of pressure needed to snowball their way to victory?
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Diregraf_Colossus.jpg)
+![](https://i.ormos.uk/40/e9/40e98c873f8d657e1976254a5b3356dc77e24e1b3026394314de73d66ad12f9f.jpg)
 
 [Diregraf Colossus](https://web.archive.org/web/20160614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diregraf+Colossus) | Art by [Vincent Proce](https://web.archive.org/web/20160614000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Vincent+Proce%22%5d)
 

@@ -56,7 +56,7 @@ After fifteen rounds, with a total of 1,971 others eliminated, only eight player
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplon18/t8_freeman.jpg)
+![](https://i.ormos.uk/ad/38/ad3854f5498a08b2134935937f441e3f1f3c279470defc9d97106bb1eb8c6e44.jpg)
 
 **Name:** Marcelino Freeman
 
@@ -84,7 +84,7 @@ Green-blue, 2-0-1, two [Kitesail Corsair](https://web.archive.org/web/2018012800
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplon18/t8_rubin.jpg)
+![](https://i.ormos.uk/1f/6a/1f6ac9e38a753a5120f095fba2c88cce9436f7502a634d52bd18f7daaa1f0019.jpg)
 
 **Name:** Steve Rubin
 
@@ -112,7 +112,7 @@ Green-blue. [Hadana's Climb](https://web.archive.org/web/20180128000000/https://
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplon18/t8_manfield.jpg)
+![](https://i.ormos.uk/d3/83/d383a7aa49970d2c5bddf416e127cb2e3a55847a28913185186d2f7d747a95ed.jpg)
 
 **Name:** Seth Manfield
 
@@ -140,7 +140,7 @@ White-Black Vampires. [Forerunner of the Legion](https://web.archive.org/web/201
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplon18/t8_kreuz.jpg)
+![](https://i.ormos.uk/41/45/4145fbd82efa8daac94fbaba60f53cf1181241e21981cb803681cb1b79208eca.jpg)
 
 **Name:** Alexander Kreuz
 
@@ -168,7 +168,7 @@ White-blue. There was no best card again, 3-0.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplon18/t8_nelson.jpg)
+![](https://i.ormos.uk/70/ca/70cafae99a7ccd1907c18340c58316859adb2684d75ecc5d9e018ccb222387f7.jpg)
 
 **Name:** Brad Nelson
 
@@ -196,7 +196,7 @@ Two [Ravenous Chupacabra](https://web.archive.org/web/20180128000000/https://gat
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplon18/t8_hulten.jpg)
+![](https://i.ormos.uk/6d/92/6d92af65131c11d63981a2703ad3462b9b8fdfa7835240e1099bcfa9807fd24f.jpg)
 
 **Name:** Alexander Hulten
 
@@ -224,7 +224,7 @@ Zacama, Bant, 3-0.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplon18/t8_jacobson.jpg)
+![](https://i.ormos.uk/dd/a2/dda21eec9859eddfa934a5335656cf39cd16b5a4a279a386865f7cfb6314ee92.jpg)
 
 **Name:** Mark Jacobson
 
@@ -252,7 +252,7 @@ Zacama, Bant, 3-0.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplon18/t8_sajgalik.jpg)
+![](https://i.ormos.uk/83/04/8304a4132942a8a510d290f9fa80f71668419565ea6ebef6624ff1689f63d11c.jpg)
 
 **Name:** Eduardo Sajgalik
 

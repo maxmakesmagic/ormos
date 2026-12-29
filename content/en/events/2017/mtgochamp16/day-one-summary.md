@@ -74,7 +74,7 @@ Both players featured decks with some beefier green creatures, though they went 
 
 It served him well...at least until he went up against Ben Weitz in the third round. Weitz, who had a red-green deck that lacked any significant bomb rares but had a relatively solid curve and a whopping six removal spells alongside [Pacification Array](https://web.archive.org/web/20170303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacification+Array) to give him a lot of control of the battlefield.
 
-![](http://media.wizards.com/2017/events/mtgochamp16/benw-r3.jpg)  
+![](https://i.ormos.uk/1b/58/1b5869492c28e317fbe829b2280ad23014f371e2aedbd1f743e35d3b4aeebef7.jpg)\
 *Ben Weitz*
 
 "My draft was okay," Weitz said. "I think my deck was pretty average. I didn't have any bombs but I had good cards and a good curve. I also had big creatures which can end a game quickly."
@@ -115,7 +115,7 @@ In the seventh round, the both Carvalho and Urase were the last round of Day One
 
 The winner?
 
-![](http://media.wizards.com/2017/events/mtgochamp16/carvalho-r7.jpg)  
+![](https://i.ormos.uk/7b/94/7b94ddc4d9010dc8c392fe763b518ef5be45c3177d49d52709fc9b1b3f2e0d70.jpg)\
 *Márcio Carvalho*
 
 Carvalho ultimately triumphed in two games over Urase, putting him in the lead at the end of Day One at the *Magic Online* Championship in what has been one of the most dominating seasons by a single player in years. A deep run or a win from Carvalho, at this rate, would likely be just another achievement among a series of accomplishments in 2016-17.

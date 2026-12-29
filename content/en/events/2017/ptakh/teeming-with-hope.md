@@ -87,7 +87,7 @@ That's when you begin to realize the Team Series is much more than just an added
 
 "The Team Series really makes it feel like a team Grand Prix," Chung explained. "Obviously, you want your friends to do well, but it's different when it directly impacts you as well. I was watching my teammates last round and I've never been so invested in someone else's match. It really changes things."
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170512-0683.jpg)  
+![](https://i.ormos.uk/21/96/2196be0ecfd0a8d6b29db44c82b59fe78d5756742b8bb166713c0380b57d4bba.jpg)\
 *Lee Shi Tian (center, background) and teammates had a close eye on Eduardo Sajgalik's match.*
 
 Maybe adopting a team-first mentality was easier for the pair of teams than most. After all, the team of mainly Asia-Pacific natives has long been playing for something larger than themselves.
@@ -102,5 +102,5 @@ Maybe the group will continue their hot streak and emerge from Nashville still s
 
 After all, that's what teammates do.
 
-![](http://media.wizards.com/2017/events/teamlogos/mtg_mint_card.jpg)  
+![](https://i.ormos.uk/77/6f/776f225b2ab6f3bf3f133968777aff23d97d8545d6ce3743222e36274d18b6a5.jpg)\
 *Team MTG Mint Card*

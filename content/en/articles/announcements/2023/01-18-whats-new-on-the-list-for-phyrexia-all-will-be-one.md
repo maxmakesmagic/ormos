@@ -84,7 +84,7 @@ Here's what you can find among the Universes Within *Secret Lair X Street Fighte
 
 Note that cards that appear in *The List* are not made legal in Standard if they were not legal before; these cards retain their usual legality for play in *Magic* formats. *The List* in-*Magic* reprints for Universes Within cards use different names, and these have the interchangeable names indicator (the "=") you see in front of the set code and card number at the bottom of these cards.
 
-![Vikya, Scorching Stalwart card, magnifying the interchangeable names indicator that appears before the set code and card number](https://media.wizards.com/2023/images/daily/3URa7DM4sF0r_annotated2.png) 
+![Vikya, Scorching Stalwart card, magnifying the interchangeable names indicator that appears before the set code and card number](https://i.ormos.uk/54/3b/543beb324d977c72919530c912c8a3146de67afe1cc5a2c6137e04c9f583f4b3.png)
 
 ## Cards in *The List*
 

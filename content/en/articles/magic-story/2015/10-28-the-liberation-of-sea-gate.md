@@ -116,7 +116,7 @@ A huge, bony hand swept a nearby kor up from the ground and raised him high into
 
 Forward . . .
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Serpentine-Spike.jpg)
+![](https://i.ormos.uk/68/c8/68c82dca813086758fc587117b9ae1fbd29d1a7cd836c9aa898c395c84a0fb9b.jpg)
 
 [Serpentine Spike](https://web.archive.org/web/20151028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpentine+Spike) | Art by [Jaime Jones](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -146,7 +146,7 @@ Munda cast a glance over his shoulder at the army, at what had once been a coher
 
 Despite his misgivings, Munda moved in step with Gideon, back to back. The two of them had often ventured out from the camp to hunt Eldrazi, and they fought well together. But more and more Eldrazi pressed themselves into the gaps left by the constant motion of their whirling weapons.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_2Tc6AcNvEP.jpg)
+![](https://i.ormos.uk/75/3a/753a835897cda8f1de1bf728d82c650dacfd056733b2e151e99f0eb378765490.jpg)
 
 [Munda, Ambush Leader](https://web.archive.org/web/20151028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Munda%2C+Ambush+Leader) | Art by [Johannes Voss](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johannes+Voss%22%5d)
 
@@ -218,7 +218,7 @@ Gideon frowned at her. "Yes, I expect every soldier in this army to face battle 
 
 Gideon looked down at the army, at the contingents of merfolk and elves, with their harnessed sky eels and flying rays, at the vampires and goblins, at the kor kitesailers and hook-wielders, at the humans from every region of the world.
 
-![](http://media.wizards.com/2015/images/daily/storyart_BFZ_Group-shot.jpg)
+![](https://i.ormos.uk/67/08/67086eb24f44add4c47517ae1d6fad030f94a43af287cb4db20d5a6911d5076a.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -264,7 +264,7 @@ One of those scouts, in the afternoon on the first day, brought an alarming repo
 
 "Allies, then," Gideon said. "At least for now."
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_TOK_Octopus.jpg)
+![](https://i.ormos.uk/42/63/4263f8860b98a47956ba92ade0e943a289fedff07b3ce00cf40d2a260cffbde4.jpg)
 
 Octopus token | Art by [Craig J Spearing](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 
@@ -296,7 +296,7 @@ His soldiers were looking to him for orders, so he shoved his own bewilderment a
 
 "I am Kiora," the merfolk said.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_0qEtP7Uja1.jpg)
+![](https://i.ormos.uk/85/96/85964a8a6d04ca1cb8c2cefb099e13f34dc303a6ad6c995a8d45a2603ada9000.jpg)
 
 [Kiora, Master of the Depths](https://web.archive.org/web/20151028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+Master+of+the+Depths) | Art by [Jason Chan](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -324,7 +324,7 @@ Forward, ever forward—but so much more slowly. The Eldrazi were a rushing delu
 
 When another night fell, Drana's vampires filled the front ranks again and tried to maintain their position, but their numbers were too small to hold back the flood. The force of Kiora's aquatic assault seemed to ebb with the night tide as well. The vampires were forced back and back until they reached the camps behind them, and weary soldiers were awakened in the middle of the night to hold the Eldrazi off in the darkness.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Kalastria-Nightwatch.jpg)
+![](https://i.ormos.uk/5f/d9/5fd9f841e767ba2d9e6c5de618bc2b57951d3af433b0b3951e8fa92449c140d6.jpg)
 
 [Kalastria Nightwatch](https://web.archive.org/web/20151028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Nightwatch) | Art by [Jama Jurabaey](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jama+Jurabaev%22%5d)
 
@@ -352,7 +352,7 @@ A merfolk on a huge eel dipped down near him. "Zendikar!" she cried. "Zendikar h
 
 Gideon couldn't understand—until he saw the first elemental lumbering past. Its shape was like a giant beast, but its head looked like an ancient oak, with a gaping maw amid the roots, and its legs were massive tangles of wood and vines. Each step shook the stone, and it swept its head back and forth as it moved, throwing Eldrazi to the side.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Woodland_Wanderer.jpg)
+![](https://i.ormos.uk/c2/38/c2380e49d0bb71be9c67d04b333c96cea41aa7175447b708fecaffa3e7242c36.jpg)
 
 [Woodland Wanderer](https://web.archive.org/web/20151028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Wanderer) | Art by [Vincent Proce](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 
@@ -370,7 +370,7 @@ While he was working with the commanders to formulate the plan for the attack, h
 
 And the Zendikari had the upper hand. They were going to win!
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Outnumber.jpg)
+![](https://i.ormos.uk/a7/ba/a7bae4db3e6b4fc0cc5ce287adfdcc3ed36cbeb286ddf97bb961e83695b86814.jpg)
 
 [Outnumber](https://web.archive.org/web/20151028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outnumber) | Art by [Tyler Jacobson](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 

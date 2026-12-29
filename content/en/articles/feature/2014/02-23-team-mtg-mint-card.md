@@ -73,7 +73,7 @@ Since the earliest days of the Pro Tour, players have been teaming to pool their
 
 Asia has always been an area that is associated with lone guns like Shouta Yasooka or loose associations of players that test together, but have never banded together to form a concrete team. Over the last year, however, this association has begun to change. From the year that Tzu-Ching Kuo and the Chinese Taipei national team won the inaugural World **Magic** Cup, there has been a steady rise in the number of high-level finishes from Asian players from outside of Japan, and a big reason for this has been the formation of Team MTG Mint Card.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/mtgmintcard.jpg)
+![](https://i.ormos.uk/9d/a5/9da5b5d9e73e5dae4187f778181dc5ad1866d7881d94a59c9c2f709ff27d2843.jpg)
 
 *Lee Shi Tian, Tzu-Ching Kuo, and a host of other solid players from Asia including Japanese pro Ken Yukuhiro have teamed up to overcome odds that are stacked against a region that only has a few chances for getting local players qualified.*
 

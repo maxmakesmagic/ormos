@@ -1194,7 +1194,7 @@ DAY ONE   [1](https://web.archive.org/web/20160506052204/http://magic.wizards.
 
 DAY TWO    [10](https://web.archive.org/web/20160506052204/http://magic.wizards.com/node/261821) [11](https://web.archive.org/web/20160506052204/http://magic.wizards.com/node/261901) [12](https://web.archive.org/web/20160506052204/http://magic.wizards.com/node/261956) [13](https://web.archive.org/web/20160506052204/http://magic.wizards.com/node/261971) [14](https://web.archive.org/web/20160506052204/http://magic.wizards.com/node/262006) [15](https://web.archive.org/web/20160506052204/http://magic.wizards.com/node/262036) 
 
-[![](http://media.wizards.com/2014/events/gpsyd14/twitter.jpg)](https://twitter.com/search?q=%23gpsydney)
+[![](https://i.ormos.uk/8c/44/8c44f0f1fde274de603b6b0e456ba8bed6a0935dbd9c0470462413f81614856f.jpg)](https://twitter.com/search?q=%23gpsydney)
 
 ## FULL COVERAGE ARCHIVE
 

@@ -181,7 +181,7 @@ render_recovery:
 ---
 Welcome to the feature article on the Jace vs. Vraska Duel Deck! Jace vs. Vraska is the second Duel Deck I worked on after doing some polish work on Heroes vs. Monsters. Duel Decks are one of the products that I have always enjoyed from Wizards of the Coast, and one I am honored to be involved in. I probably played a hundred plus games of Jace vs. Chandra, and was excited about the opportunity to try to sculpt a fun and interesting matchup between two of our characters using cards from throughout the past.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/featddm_wk09_289_logo.jpg) 
+![](https://i.ormos.uk/50/d0/50d07bae75a15fc926c8ad87e8539be795d2aea72f4a3fcca9d6f4709ff1d6d6.jpg)
 
   
 
@@ -275,7 +275,7 @@ Once we decided on these two characters, I sent Chris Millar (who does the desig
 
 Vraska is the queen of the underworld, contracting assassins to kill off her enemies, which isn't to say that she doesn't have the stomach or abilities to do it—she just doesn't feel the need to take on every job personally. If Vraska does decide to take your life into her own hands, though, there is nowhere in the multiverse where you can run to escape her gaze.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/featddm_wk09_289_cardart_nightswhisper.jpg) 
+![](https://i.ormos.uk/11/de/11de44a94a1ab7e64cdf169e04c7488f7957a9d61b2f25c59c4418672fb27409.jpg)
 
 Night’s Whisper | Art by [John Severin Brassell](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22john%20severin%20brassell%22])
 
@@ -365,7 +365,7 @@ The deck has several ways to pay life—Putrid Leech and Night's Whisper (both o
 
 Jace has grown up significantly since we first saw him on *Lorwyn*. No longer enemies with Chandra Nalaar, he has learned the importance of working with other Planeswalkers for the greater good. Jace has taken on the great responsibility of being the Living *Guildpact* and the job of protecting Ravnica from threats both internal and external. 
 
-![](http://media.wizards.com/images/magic/daily/features/2014/featddm_wk09_289_cardart_jacesphantasm.jpg) 
+![](https://i.ormos.uk/e8/db/e8db97b7837c5bbf66f28e0d9a1e34cbfed11dbcb266e3aade63c2ba9b7a9182.jpg)
 
 Jace’s Phantasm | Art by [Johann Bodin](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22johann%20bodin%22])
 
@@ -411,14 +411,14 @@ Sam (@samstod)
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Details_Static.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140226043751/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Born%20of%20the%20Gods%22]) 
+[![](https://i.ormos.uk/ba/1e/ba1ee738a878628ea5e6e199ece97024b69053baae204a07e18949c77551a441.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](https://i.ormos.uk/03/24/0324ecda118b1364fa6035d049830efd07a6d4b2e54d65f3a1c65c57e8602af7.png)](https://web.archive.org/web/20140226043751/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) [![](https://i.ormos.uk/20/96/20965d6cf588e4a5fca465d7439dacbb36bca117650fb9c04f700cf3bba00b58.png)](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Born%20of%20the%20Gods%22])
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

@@ -324,7 +324,7 @@ I expect some of the [Mana Confluence](https://web.archive.org/web/2014082200000
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser%20of%20Kruphix)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser%20of%20Kruphix)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Supreme%20Verdict)](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme%20Verdict)
 

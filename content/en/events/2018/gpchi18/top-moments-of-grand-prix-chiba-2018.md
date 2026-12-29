@@ -61,7 +61,7 @@ render_recovery:
 ---
 This weekend we went to Chiba, to think about history, our country's, our game's, and our own. Join me as we celebrate the *Magic*'s 25th Anniversary birthday with a final flourish as we crown a brand new Grand Prix Champion.
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_Header.jpg)  
+![](https://i.ormos.uk/54/1b/541bed6a8e557f3e2dc63b112e8b1ed9507498839a4dbdc81c0f3ca18f1ca82f.jpg)\
 *25th Anniversary Celebrations Continue!*
 
 By now, you should already know that this is the fifth and final stop of five 25th Anniversary weekends, after circumnavigating the globe and making stops in Las Vegas, Singapore, São Paulo, and Barcelona. A picture speaks a thousand words, so let's take you around the tournament hall to let you soak in the atmosphere.
@@ -80,7 +80,7 @@ Spellslinging
 > 
 > — いろは＠GP千葉敗退 (@iroha\_magic) [July 20, 2018](https://twitter.com/iroha_magic/status/1020300048184176640)
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_Spellslinging.jpg)
+![](https://i.ormos.uk/2a/2c/2a2c7a72a02c311369fea6538a5c3249674c5f4017f8917e293fd5875d0981ef.jpg)
 
 Cosplay
 
@@ -96,7 +96,7 @@ Cosplay
 > 
 > — Eli Kaplan (@PhillyEliKaplan) [July 21, 2018](https://twitter.com/PhillyEliKaplan/status/1020603087227011072)
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_NissaCosplayShalai.jpg)
+![](https://i.ormos.uk/42/13/42134642335b052a06c6346bc8481c9ad1edaedc8e0d62aeaf67e20ceb33da1b.jpg)
 
 Chocolate
 
@@ -104,9 +104,9 @@ Chocolate
 > 
 > — マジック：ザ・ギャザリング (@mtgjp) [July 19, 2018](https://twitter.com/mtgjp/status/1019892134793523201)
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_Chocolate1.jpg)
+![](https://i.ormos.uk/04/19/04194040818aea2563679de22d872c038884efadff71a73794af12250624e998.jpg)
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_Chocolate2.jpg)
+![](https://i.ormos.uk/b2/c3/b2c3c00e15f089aa9be3799564bc52609103e73825c844caa44e7ddfe0535a29.jpg)
 
 # Happy Wife, Happy Life
 
@@ -120,7 +120,7 @@ As an avid gamer himself, Haku spent most of his teenage years playing video gam
 
 "Unlike buying a computer game or purchasing a board game, the money we spent into *Magic* wasn't a total sunk cost. In some cases, your collection could even appreciate in value over time. She quickly understood the game system, and she saw great potential in the game and started to spend more time on it. She's a smart girl, I told you!"
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_HakuMiuraSumikoMiura.jpg)  
+![](https://i.ormos.uk/3c/92/3c92e8b80e2b66005eca73cd4c22f213bc8d7bd9efd1a2ecadeb57ad5b74b9db.jpg)\
 *Sumiko Miura (left) and Haku Miura (right)*
 
 After learning about this fascinating aspect of *Magic*, she felt more comfortable about investing - not only her money but her time - in the game. A few years ago, around the time where Aether Revolt hit the shelves, they decided to step up and get more involved with the local community. Haku explained, "I started to watch streams and videos to learn more about the game. I chanced upon Tomohiko Ishikawa's stream. He is a local comedian, and he is also an advocate of *Magic*. He also provides live coverage on Japanese Grand Prix as a member of the coverage team. I found his videos very entertaining and interesting, and I got Sumiko to watch some of it with me too."
@@ -133,20 +133,20 @@ To this day, Haku attends Friday Night *Magic* and PPTQs on a weekly basis, whil
 
 "We have been married for almost four years now. Haku always tries to include me in all aspects of his life, and his choice of recreational activity is no different. I see that he loves the game very much and I've grown to love the game too. We have plans to attend more Grand Prix in future - such as the upcoming Grand Prix Nagoya - because we both also enjoy traveling and spending quality time together. Who knew that *Magic* could have us closer to each other than before?"
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_MTGCoreSet2019Banner.jpg)
+![](https://i.ormos.uk/cf/50/cf5015b04e8e9b862a9a3d559b562229256f2eb2809906bf085717584f73a57b.jpg)
 
 # Unlimited Edition Draft
 
 Going into Grand Prix Chiba, the *Unlimited Edition* Rochester Draft was among the most anticipated events. Eight qualifier tournaments granted eight players the once-in-a-lifetime opportunity to participate in this one-in-a-lifetime Rochester draft. Naturally, the enthusiastic crowd gathered around the drafting area, hoping to catch a glimpse of the action. Gloves were provided to all drafters, such that they could keep their precious cards in near-mint condition.
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ULDraft1.jpg)  
+![](https://i.ormos.uk/d0/76/d076692dc927a52aa9def94c9681c92a8f758134670a1a800e5c98cd32c4ec4a.jpg)\
 *Congratulations to all qualified players!*
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ULDraft2.jpg)
+![](https://i.ormos.uk/a7/6d/a76da3c40d2dfcd741e5120a0be46dc1bda8305d261631066d43f6a1cdb9559e.jpg)
 
 *Pro Tour Hall of Famer Shuhei Nakamura eagerly put on his pair of gloves, hoping that some good loot would emerge from the fresh* Unlimited Edition *boosters.*
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ULDraft3.jpg)  
+![](https://i.ormos.uk/01/ba/01baf83627f03c1a1ab97b6f05637135882845c0770387b9b39d8e36c0a921c6.jpg)\
 *Head judge Riccardo Tessitori gets ready to deal out the "God-Pharaoh's Gifts"!*
 
 As the draft kicked off, the audience and drafters were kept at the edges of their proverbial seats. Long story short, the twenty *Unlimited Edition* boosters did not disappoint, wowing the audience time after time. If you've never witnessed a [Black Lotus](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) emerge from a booster pack, here's a piece of history!
@@ -155,25 +155,25 @@ As the draft kicked off, the audience and drafters were kept at the edges of the
 > 
 > — ChannelFireball (@ChannelFireball) [July 22, 2018](https://twitter.com/ChannelFireball/status/1020918384198897664)
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ULDraft4.jpg)  
+![](https://i.ormos.uk/43/93/43936b506eb7c4edb3ed42444146074331e7eabe3ee4096b4bdbf986ebbfc5ee.jpg)\
 *The wide grin you'd expect to see when you open a [Black Lotus](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) from a booster pack!*
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ULDraft5.jpg)  
+![](https://i.ormos.uk/78/d8/78d80cbd1ac0341e30b3c38eec3704ef7b32465ad450b96534817435562dd4c3.jpg)\
 *Takuya Hamano wasted no time picking* Magic*'s one true iconic card, the famous [Black Lotus](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus). Also, three other pieces of Power 9 were opened.*
 
 > (Chapman) The Unlimited Edition Rochester Draft just concluded at [#gpchiba](https://twitter.com/hashtag/gpchiba). I'll sum it up. Black Lotus. Ancestral Recall. Timetwister. Mox Ruby. Chaos Orb. Tundra. Savannah. [#suchawesome](https://twitter.com/hashtag/suchawesome) [#muchwow](https://twitter.com/hashtag/muchwow) [pic.twitter.com/977L477ybp](https://t.co/977L477ybp)
 > 
 > — Magic Pro Tour (@magicprotour) [July 22, 2018](https://twitter.com/magicprotour/status/1020937123191373824)
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ULDraft6.jpg)  
+![](https://i.ormos.uk/83/39/83394f2a23b311fdd3bd580d23731d12d91651892d4aee5db2492b216eabee2e.jpg)\
 *Asao Ohno with [Ancestral Recall](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall), Nobuhiko Hayashi with [Mox Ruby](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Ruby), Takuya Hamano with [Black Lotus](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), and Shuhei Nakamura with [Timetwister](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timetwister)!*
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ULDraft7.jpg)  
+![](https://i.ormos.uk/87/95/879500d6f774cffc2204c0747c381a2af53a426a76f28ac8d8b520a0d8449f59.jpg)\
 *It was Takayuki Nagaoka who took down the whole event, winning an extremely rare Beta uncut sheet for his valiant efforts!*
 
 Knowing that his first opponent was playing Red, he splashed [Circle of Protection: Red](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Red) just to get an edge in the quarterfinals. Later, he would sideboard that enchantment out against any non-Red opponent. In the end, he defeated Yuuki Hirose in the finals by sweeping his opponent's board with [Pestilence](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence) (what a lovely combo with Jade Status) and then soaring through the skies with [Air Elemental](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)!
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ULDraft8.jpg)  
+![](https://i.ormos.uk/57/b0/57b0a69f6929af1825d5df74d9101f8233931dd868a3e3594e0fde9153a0eb1a.jpg)\
 *The final moments of the* Unlimited Edition *Rochester Draft. Takayuki Nagaoka dealt the lethal blow (haha, pun intended) with his trusty [Air Elemental](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)! Let's take a look at his winning decklist!*
 
 <section class="archive-deck" data-deck id="takayuki_nagaokas_blue-black_control">
@@ -244,14 +244,14 @@ Knowing that his first opponent was playing Red, he splashed [Circle of Protecti
 
 Something unfortunate happened at Grand Prix Beijing 2017 between to close friends who also happened to be teammates. Chen Yang and Zhi Yimin were paired against each other in Round 15 of that tournament. Both players had the same 12-2 record and believed that they would both make the Top 8 if they took an intentional draw. However, due to tiebreakers, Chen Yang ended up in a heartbreaking 9th place and could only cheer on his comrade on the sidelines.
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ChenZhi1.jpg)  
+![](https://i.ormos.uk/7a/ed/7aed741d3d2c55dcd06294ccc875e0d3fa4a2caf6a6557d6128db2f4c85ace23.jpg)\
 *Zhi Yimin's and Chen Yang's intentional draw at Beijing did not pan out to their expectations.*
 
 "That was a truly upsetting moment for me, not that it can be helped. Even if we decided to play it out, only one of us would have made the Top 8 anyway. We really wanted to make the Top 8 together, and attend the Pro Tour together. I was resigned to my fate, and I had to wait for the next opportunity," Chen shared.
 
 That next opportunity, was today.
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ChenZhi2.jpg)  
+![](https://i.ormos.uk/64/b3/64b3cfdc2b1962ccdfb70bec86acdc3febe1275a6bdc8786355b99303257ffd5.jpg)\
 *Chen Yang (left) and Zhi Yimin (right) made the Top 8 of Grand Prix Chiba 2018, together.*
 
 Coming back with a vengeance, both Chen and Zhi locked up their spots with a 13-1-1 record, good enough for seed two and seed four. As the only two players from Mainland China to make it through to the Top 8 against a sea of Japanese players, they were thrilled with this result.
@@ -264,10 +264,10 @@ This story is a testament to either; their consistency and mastery at the Premie
 
 2471 challengers arrived in Chiba, but at the end of eighteen rounds, only one stood tall. Guillem Salvador Arnal not only earned himself a Grand Prix title in his first Grand Prix Top 8, but he also became the first Spanish player ever to win a Japanese Grand Prix! To make things even more impressive, he did so by going 6-0 in the Top 8, sweeping things up with a perfect record!
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_FinalsGame.jpg)  
+![](https://i.ormos.uk/4b/4b/4b4b775fd63add76428de07e3b44fa57ddc33fef3ae54fc5dea4348a66d766dc.jpg)\
 *Salvador Arnal's final game against Keita Kawasaki.*
 
 Ousting out the competition with his Red-White deck, he had to get past Chen Yang in the quarterfinals and Ryohei Kobayashi in the semifinals, before defeating three-time Grand Prix Top 8 competitor in the finals to clinch the trophy. Once again, hearty congratulations to Guillem Salvador Arnal for winning Grand Prix Chiba 2018 and making all of Spain very proud indeed!
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_TrophyShotSmall.jpg)  
+![](https://i.ormos.uk/88/c5/88c5f299dac2d60486aa34794375f287716d589da87d42a9e1201cb7fe6f06ef.jpg)\
 *Presenting... Your Grand Prix Chiba 2018 Champion, Guillem Salvador Arnal.*

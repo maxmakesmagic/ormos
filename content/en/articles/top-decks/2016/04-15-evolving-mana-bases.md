@@ -69,11 +69,11 @@ render_recovery:
 ---
 A good mana base is key to every *Magic* deck (except Manaless Dredge, but let's not go there—'tis a silly place). The rotation of *Khans of Tarkir* has a huge impact on the landscape of Standard, as we no longer get to play four-color decks without trouble. Here's what has departed:
 
-![](http://media.wizards.com/2016/images/daily/TD20160415_Wedge-Lands.png)
+![](https://i.ormos.uk/9a/2d/9a2d8f6ddc17de6cf70754b009ff43682f279fb925bc5e9ed011b75e3dc53c26.png)
 
 The tri-lands were key for decks that were split evenly among three colors, but even they took a back seat to the real MVPs: fetch lands.
 
-![](http://media.wizards.com/2016/images/daily/PL20160301_sofetch.png)
+![](https://i.ormos.uk/1b/36/1b3669e1bdbdcd916247e9888e99860ed59110044483c454c378112ba6e8b0fb.png)
 
 Between fetch lands and battle lands, playing four colors was a breeze, and even decks that would normally be three colors ended up as four due to interactions like wanting a [Sunken Hollow](https://web.archive.org/web/20160415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunken+Hollow) in your Abzan deck so your [Flooded Strand](https://web.archive.org/web/20160415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) fetched all your colors.
 

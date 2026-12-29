@@ -140,7 +140,7 @@ A scream.
 
 Lathril's right hand went to the sword at her hip, and she drew, the sword arcing over the wolf's head in an elegant sweep. The wolf didn't react until she was ready, then they charged ahead, running together through grasping branches and trees until they reached a clearing. A blur at the center of other blurs was fending something off. Several somethings, it turned out, as Lathril and the wolf came closer.
 
-![Lathril, Blade of the Elves](https://media.wizards.com/2020/images/daily/c4rd4rt_Lathril-Blade-of-Elves.jpg)
+![Lathril, Blade of the Elves](https://i.ormos.uk/f8/8e/f88ecb76e1a62ea5237402e86fc70ae6f700a8ae994e40d79f795e7b1d764c97.jpg)
 
 Lathril, Blade of the Elves | Art by: [Caroline Gariba](https://web.archive.org/web/20210206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Caroline%20Gariba%22%5D)
 
@@ -242,7 +242,7 @@ Until she realized she was exactly where she was meant to be.
 
 Ahead of her, a giant wolf curled up in the middle of a glade, and the two wolves with whom she had escaped were bowing low to him. His eyes glowed with power.
 
-![Sarulf, Realm Eater](https://media.wizards.com/2020/images/daily/c4rd4rt_Sarulf-Realm-Eater.jpg)
+![Sarulf, Realm Eater](https://i.ormos.uk/3c/68/3c689426b13eba0b89958f94cc8c1cfbb24f99b9b3a24cf87bc2a4d0772f9574.jpg)
 
 Sarulf, Realm Eater | Art by: [Chris Rahn](https://web.archive.org/web/20210206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 

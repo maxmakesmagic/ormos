@@ -95,7 +95,7 @@ The first card that I took notice of that wasn't a mana dork or big creature off
 
 [Howling Mine](https://web.archive.org/web/20140408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine).
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/2vyzu5ggby_sf294_tgor.jpg)
+![](https://i.ormos.uk/67/ea/67ea2b86b91848c996a58468b796b28d98ea7ee02c802709f67d91d28d3463d3.jpg)
 
 [Howling Mine](https://web.archive.org/web/20140408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) | Art by [Mark Poole](https://web.archive.org/web/20140408000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mark+Poole%22%5D)
 
@@ -117,7 +117,7 @@ The first problem with [Howling Mine](https://web.archive.org/web/20140408000000
 
 The second issue was the symmetrical nature of the card. But isn't it even worse than that? When you play a duel, Dictate of Kruphix (everyone cheers!) is symmetrical. In multiplayer, it is even worse! For example, in a four-player game, your opponents are drawing three cards and you are drawing only one. Playing a Dictate of Kruphix (everyone cheers!) means your opponents are drawing six cards, and you are drawing two. The three to one ratio still exists, but you are giving up so many more cards that you begin to defy the odds if your opponents *don't* find what they need.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/pvyzu5ggby_sf294_kod.jpg)
+![](https://i.ormos.uk/0b/50/0b50259bb17e8bfe7d4912f6e7ec06b017dd3de984538c65b2693594d93bef2d.jpg)
 
 Dictate of Kruphix | Art by [Daarken](https://web.archive.org/web/20140408000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22daarken%22%5D)
 

@@ -78,7 +78,7 @@ After finishing at the top of the standings yesterday with a 6-1 record, he foll
 
 That's plenty of breathing room considering there were three more rounds to go. He went on to defeat (10) Owen Turtenwald, bumping his record up to a ridiculous 12-1, literally steamrolling through the entire field.
 
-![](http://media.wizards.com/2015/events/2015wc/sunday_sweat.jpg)  
+![](https://i.ormos.uk/47/61/47610f193c7de07a5e6b8d7eac3148bf8e51eb75d20dde47047f821c56e4a2f3.jpg)\
 *We're at the stage of the tournament where everyone hovering in the middle of the pack is checking the standings every round, as players try to stay above that critical four loss line.*
 
 Being supremely ahead of the field does have its perks.

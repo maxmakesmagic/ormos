@@ -141,7 +141,7 @@ For the rest of us, let's get started!
 
 **Clue #3.** Check out this partial image of the card. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf264_2_z515dxuca9.jpg) 
+![](https://i.ormos.uk/fd/a3/fda38a56d1b493de30c4fed49bdd128c97770e882ca25a47bfdc3016a5e6897b.jpg)
 
   
 
@@ -149,7 +149,7 @@ If you haven't figured out the card yet, then you don't know the [Trojan Horse t
 
 **Clue #4.** And just a little more. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf264_3_z516dxuca9.jpg) 
+![](https://i.ormos.uk/7f/17/7f17c673f78d29676b68ee87eb62274684a98d07dcb7cf467c69674f5ab41927.jpg)
 
   
 
@@ -157,7 +157,7 @@ So far, so good! We have a few more clues revealed. We know it is an 0/4 creatur
 
 **Clue #5.** This is your last clue. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf264_4_z516pxuca9.jpg) 
+![](https://i.ormos.uk/d6/da/d6da8f0f21723c5368c1b6502da9b324f77606fe9c3f2ce0d02fea8c956350d3.jpg)
 
   
 
@@ -179,7 +179,7 @@ The idea that it is a 0/4 Artifact Horse with defender is just perfect. It was c
 
 The card is pretty straightforward, but it does have a few twists. You pay the mana to put it onto the battlefield, then your opponent gains control of it. If you have multiple opponents, you pick the opponent. On that player's upkeep, all of his or her opponents (including you) get a 1/1 white Soldier creature token. On that player's next upkeep, all of you get another 1/1 token. The Horse opens up and everyone else gets a gift.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf264_5_z516pxucb9.jpg) 
+![](https://i.ormos.uk/a1/2e/a12e09f8e33a3ebe94ce2f829bdedc14a88a8f169f9f610ba65ecc70c71d80c6.jpg)
 
 Akroan Horse | Art by [Seb McKinnon](https://web.archive.org/web/20130910000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22seb%20mckinnon%22])
 
@@ -345,7 +345,7 @@ Or perhaps it is just another Trojan Horse...
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros) 
+[![](https://i.ormos.uk/18/f5/18f52ef2554fdb34287a19560a100b834233667bf3758320f81b0c4fe4803b12.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/dc/ea/dcea57a3302af9bc26084178e0203cc27eaa7475c09614b8e6aadff81e8dfccf.png)](https://web.archive.org/web/20140217221742/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
   
@@ -353,7 +353,7 @@ Or perhaps it is just another Trojan Horse...
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

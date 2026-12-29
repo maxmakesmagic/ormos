@@ -136,7 +136,7 @@ Her brother takes his place.
 
 A bugler sounds the horn.
 
-![](https://media.wizards.com/2023/images/daily/BKTKRhLvGE.jpg)
+![](https://i.ormos.uk/8e/d3/8ed370973f110247fe8efac27483451c1568b02555417e4d7949eb2a532ea668.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20230808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rahn%22])
 
@@ -172,7 +172,7 @@ To name what leaves her fingertips a bolt of lightning is to name a cauldron a t
 
 Only when the dust settles does she realize what she's done.
 
-![](https://media.wizards.com/2023/images/daily/nbCxbhwPft.jpg)
+![](https://i.ormos.uk/03/2c/032c722b128440f354e129ce0ff41ac113d49ff81714aab62dd66c1e249e2b1d.jpg)
 
 Art by: [Alexandr Leskinen](https://web.archive.org/web/20230808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alexandr%20Leskinen%22])
 
@@ -394,7 +394,7 @@ The moment Kellan has the thought, his hand is on the strange doorknob. Hex bark
 
 Kellan passes through the archway. A hero never hesitates. An unseen gust of wind throws him the rest of the way through and he lands on a cool, mossy floor. Only when he props himself up does he realize that the grass here is all silver; the twisting trees overhead bear jeweled fruit. In the distance he sees thatch-roof houses large as mountains, while all around him there are miniature castles populated by moving miniature knights. 
 
-![](https://media.wizards.com/2023/images/daily/uXViqPlzFk.jpg)
+![](https://i.ormos.uk/e0/ab/e0abdb8e1878f46c8f9942d6b092fc85adc8d5b07d249572d31056ec5fc48670.jpg)
 
 Art by: [Anna Steinbaurer](https://web.archive.org/web/20230808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anna%20Steinbauer%22])
 

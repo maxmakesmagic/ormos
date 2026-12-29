@@ -74,7 +74,7 @@ Ahh, my kind of team. I asked how they had prepared for the event.
 
 "We didn't have a lot of time to actually get together and practice," Takahashi explained, "so we did a lot of theorycrafting first. We knew *Amonkhet* sealed was different to draft and assumed team sealed would be different again. Then once we could finally get together and practice we had that as a basis to start with, and found our theories to be mostly true.
 
-![](http://media.wizards.com/2017/events/gpsyd17/GPSyd_D1_ChungPoorTakahashi.jpg)  
+![](https://i.ormos.uk/46/a2/46a21b9cfdc634369fa43668e1cfe80986b2cb8e106fb256ff674991cc43cfea.jpg)\
 *Three friends from New Zealand – William Poor, Zen Takahashi, and Jason Chung.* 
 
 Takahashi then explained that a lot of the rares in *Amonkhet* are build-around, but you almost never get enough support in sealed deck to make them truly shine. You face similar problems in draft because you still don't quite get enough support for the bomb rares, and the faster strategies built around good commons tend to be stronger. However, with Team Sealed, you're building three separate decks from 12 boosters, so you finally get enough support for the build-around rares that they help slow the format down to somewhere between draft and sealed deck.
@@ -97,7 +97,7 @@ But then came life. They both turned their attention to their schooling, with Un
 
 "It was a year ago," Isaac Egan recalled with a grin. "I think within 2-3 hours of them announcing there would be a Team GP, I had locked these guys in for my team." Getting into the spirit of the weekend, they were all wearing baseball caps emblazoned with "Makin' sum food" after an in-joke from one of their many board game evenings, which roughly translates to "someone who has no idea what's going on".
 
-![](http://media.wizards.com/2017/events/gpsyd17/GPSyd_D1_EganUnwinNeeman.jpg)  
+![](https://i.ormos.uk/a7/6c/a76c89d3b9d536b0265ecafa1a9f5a6b48c47f143255131b7a0c91b6949a4c9d.jpg)\
 *Don't mind Isaac Egan, Dan Unwin, and Jeremy Neeman, they're just makin' sum food.* 
 
 In some ways, the Melbourne *Magic* community grew around Isaac Egan, also a strong Australian *Magic* player in his own right with plenty of respectable finishes. It was Egan who encouraged both Neeman and Unwin to relocate from Canberra to Melbourne many years ago to join what soon became the power centre of Australian *Magic*. 
@@ -122,7 +122,7 @@ Hailing from Melbourne, Draftaholics Anonymous sprang into being from a discussi
 
 "We were talking about how annoying it was to try and figure out where and when *Magic* events were actually happening," Spriggs explained, "so Alex wrote a tool that gathered that information together, and it worked so well I registered a domain name and we put it up on a website. He also had this thing for Pack 1, Pick 1 which we put up there, too. Then when we were at GP Sydney last year, we got a photo with Brian David-Marshall and he tweeted about our site and it exploded from there." 
 
-![](http://media.wizards.com/2017/events/gpsyd17/GPSyd_D1_Draftaholics.jpg)  
+![](https://i.ormos.uk/4c/75/4c75d8f6a32396e025decf528105cbefb73891259e7e85562f9228fff77cd3ac.jpg)\
 *Richard Jeffrey, Richard Spriggs, and Alex Byatt can help you find your* Magic*.* 
 
 Not content to just have a successful tool for finding local events and a fun toy for draft picks, the Draftaholics expanded to making video content as well, bringing long-time friend Richard Jeffrey on board to help with the more technical aspects of the recording process. Now they also visit local stores interviewing players about their draft picks for a regular video series called "Defend your Picks".
@@ -137,7 +137,7 @@ We know the obvious ways of being a part of the *Magic* community, like playing 
 
 "It's called the Fuelist. You know, after the Duelist, but with 'Fuel' because of Gas?" Cole explained, pointing to his jacket.
 
-![](http://media.wizards.com/2017/events/gpsyd17/GPSyd_D1_Cole.jpg)  
+![](https://i.ormos.uk/cf/3f/cf3fdb9883f79d800af3cf7d5ecf0edba0a44401006e69e68b8f90704516cb97.jpg)\
 *Chifley Cole proudly brandishes a copy of his* Magic *Fanzine, with Maitland Cameron and Isaac Egan in tow.* 
 
 This might be a bit of a head-scratcher for many of you, so let me dig in a little here. The Duelist was a gaming magazine produced by Wizards of the Coast between 1993 and 1999 as an accompaniment to *Magic* itself before [magic.wizards.com](https://web.archive.org/web/20170624000000/http://magic.wizards.com/) became a part of our daily lives. Gas as in GASmtg, a Melbourne *Magic* website created by Sammy James Brent that often looks at the lighter side of *Magic*. 

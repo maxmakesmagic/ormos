@@ -121,7 +121,7 @@ I enjoy seeing the unexpected things you do with **Magic** cards we make, as our
 
 Fast forward to *Mirrodin Besieged*. We were nearly done with the set, and then creature types came back from Creative. There were a lot of Knights flying around. It made sense to me, as knights are some of the most badass individual warriors I can think of that live in fantasy settings, so I didn't think much of it.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld127_3Cards1.jpg)  
+![](https://i.ormos.uk/15/86/1586066e6b590eed120d0e9782ecb02a4d45e8d0536f47aa58c4847a68fd4607.jpg)
 
 Now let's fast-forward to these cards being previewed. The first thing everyone seemed to notice was that they were all Knights to go with [Knight Exemplar](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+Exemplar). A few days later, Director of **Magic** Ramp;D Aaron Forsythe built a Knight deck with all those cards, demanded to play me, and crushed me twice in ten minutes when I played one of my less competitive Standard decks. I'd say you all had a reasonable idea. It will be fun to see how good an idea it is in the coming months.
 
@@ -137,7 +137,7 @@ So far.
 
 There are some really nice new toys for infect decks in *Mirrodin Besieged*, including [Phyrexian Vatmother](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Vatmother) and [Phyrexian Crusader](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Crusader). Unlike *Scars of Mirrodin*'s black infect creatures, the aforementioned have some built-in resilience. [Phyrexian Vatmother](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Vatmother)'s 5 toughness is a lot. [Phyrexian Crusader](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Crusader)'s first strike and infect make it hard to kill in combat, and it has protection from two colors that are very well known for their spot removal. You might, of course, want to cast [Phyrexian Vatmother](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Vatmother) earlier than turn four. For that purpose, I suggest that you try [Plague Myr](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Myr).
 
-![](http://media.wizards.com/images/magic/daily/ld/ld127_3Cards2.jpg)  
+![](https://i.ormos.uk/00/08/00081c72718ff6b2515d54ec2725b493c1a7afff80820a40a2e6f02434c8bd74.jpg)
 
 Another significant addition to infect is [Inkmoth Nexus](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus). [Inkmoth Nexus](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) looks a lot like [Blinkmoth Nexus](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), and this is no accident. However, that resemblance isn't why we made the card. Infect is one of this block's mechanics. It doesn't make much sense for us to do a mechanic through a whole block, but not have that mechanic affect Constructed. Historically, one of the best ways to power up aggressive decks is to give them awesome lands that double as creatures. [Mishra's Factory](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Factory) began a long-standing tradition that passes through [Treetop Village](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), [Ghitu Encampment](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Encampment), and [Faerie Conclave](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave) all the way to [Raging Ravine](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine) and its associates. *Mirrodin Besieged* lead developer Erik Lauer decided that infect needed a creature land. Giving it more than 1 power would have been kind of silly, so we tried [Inkmoth Nexus](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) as printed to go for the nostalgia hit. The card worked out just about how we wanted it to in the Future Future League. Time will tell us how it goes in the real world.
 
@@ -151,17 +151,17 @@ There's a blue planeswalker out there on the loose, causing havoc and erasing mi
 
 We've got someone on the case.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld127_largeThrun.jpg)  
+![](https://i.ormos.uk/70/96/70962409d0802af6b522a832a630405aa1a75822c1b0395f6dfb63529cd7cfc7.jpg)
 
 Poison Opponents ... Tomorrow
 
 I like drafting. Like most active **Magic** players who like drafting, I have now drafted *Scars of Mirrodin* several times. Infect as a draft strategy has played out reasonably well in the real world, supporting somewhere between two and three drafters at any given table before the decks get too diluted to function well. The problem is that most times I try to be one of those decks—things never work for me. I don't quite get the creature density I need, and then my deck doesn't work that well. I've had plenty of success drafting other archetypes, but I cringe a little each time I move in on an early [Plague Stinger](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger). Many strong players I know who draft more than me don't seem to have any issues with infect, so this is almost certainly a personal problem, but that doesn't make it any less real for me.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld127_vat.jpg)  
+![](https://i.ormos.uk/5f/66/5f669baf885fee09e1e75d1afb18b40974a7709227aa3061bf8f2413c1535978.jpg)
 
 If you've had experiences like mine, I can offer you a one-time solution that is good for only this weekend. Go to the Prerelease, and choose Phyrexian. Your deck will have a ton of infect creatures—more than enough to fill out a deck. Bring plenty of poison counters, as you'll be giving them to your opponents like candy.
 
-![](http://media.wizards.com/images/magic/daily/li/li111_poison.jpg)  
+![](https://i.ormos.uk/9b/36/9b361e8366b0704571c1c4b9a7b7f82aefd85d97a9196f6446da490f317f7f99.jpg)
 
 Remember, this is a one-time-only deal that expires this Sunday afternoon. If you don't take advantage of it now, it'll be gone forever.
 

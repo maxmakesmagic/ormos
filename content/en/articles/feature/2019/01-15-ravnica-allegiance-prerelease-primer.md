@@ -146,23 +146,23 @@ As you may have picked up on so far, Ravnica is all about guilds.
 
 To refresh, on Ravnica, there are ten two-color factions called guilds. Each one has its own personality, mechanic, and style of play. In *Ravnica Allegiance*, we have five of them: the white-blue lawmakers of Azorius, the white-black crooked church of Orzhov, the black-red maniacal entertainers of Rakdos, the red-green wild and rowdy Gruul, and the blue-green biologists of Simic.
 
-![Azorius](https://media.wizards.com/2018/images/daily/V7JoRi64d6.jpg)
+![Azorius](https://i.ormos.uk/60/cb/60cb4c149b0d4f1f846a95805e8ad2a8461e9732aadd5f3ac99f2404a5cd9bc4.jpg)
 
 Azorius
 
-![Orzhov](https://media.wizards.com/2018/images/daily/DO1DbHn3QF.jpg)
+![Orzhov](https://i.ormos.uk/1a/0a/1a0ac0d15ffce7ad20654bb0c41c9d7607cd534ea3d93f406e2943e2e8054811.jpg)
 
 Orzhov
 
-![Rakdos](https://media.wizards.com/2018/images/daily/KOFtiKxqcr.jpg)
+![Rakdos](https://i.ormos.uk/3a/17/3a1751e5447ed0c21434adbd73e619caba418fc8957125e0c7c2ec1903c04e69.jpg)
 
 Rakdos
 
-![Gruul](https://media.wizards.com/2018/images/daily/sGrUTFkUzf.jpg)
+![Gruul](https://i.ormos.uk/f0/31/f03157ed68890708d35bb9f2f9c3f606030a507a9e82d97aa39289c00152a63d.jpg)
 
 Gruul
 
-![Simic](https://media.wizards.com/2018/images/daily/Mgta9P53YI.jpg)
+![Simic](https://i.ormos.uk/f8/90/f8901055cddd1d1607e9d27c23286baf6d316a94a88164bedce0a89f6b473914.jpg)
 
 Simic
 
@@ -172,7 +172,7 @@ And which guild you are is going to be really important. Because at the Prerelea
 
 When you sign up, you'll pick one of the five guilds. (While supplies last—so you will definitely want to preregister for your guild if you can!) Let's say you're like me and you like Azorius. You'll get a box which looks like this:
 
-![Box](https://media.wizards.com/2018/images/daily/2KAUCmEl2B.png)
+![Box](https://i.ormos.uk/72/32/723221d06bfc9db6521a2e975e4f6e77e34e4c850b624e7abe2518e5050a9d1e.png)
 
 Inside, you'll get five\* normal *Ravnica Allegiance* boosters *plus* a special "seeded" booster. This contains one of eight different rares or mythic rares as your Prerelease card, plus a ton of cards to give you a head start on building a two-color deck of that guild. There are some themes in the boosters built around the rares/mythic rares that you open (not to mention some mana fixing!) so this should really help your deck fire on all cylinders.
 
@@ -180,19 +180,19 @@ Inside, you'll get five\* normal *Ravnica Allegiance* boosters *plus* a special
 
 Now to continue with Azorius, let's take a look at the other goodies you get inside:
 
-![What's Inside?](https://media.wizards.com/2018/images/daily/Rz6X7YFA9V.png)
+![What's Inside?](https://i.ormos.uk/e7/9c/e79c333aefda82b08d78b2304e4915d8cdcfb015a40b9a08680915907c884ffa.png)
 
 Excellent! Plenty here to start you on your way to Azorius bureaucracy. Especially don't miss out on that *Magic: The Gathering Arena* code—it will give you a free draft on *MTG Arena*. (And if you haven't tried *MTG Arena* yet, definitely [check it out](https://web.archive.org/web/20190115000000/https://magic.wizards.com/en/mtgarena).)
 
 If the life of a lawmaker doesn't quite appeal to you (hmm, maybe we should make some laws against that), here's what the other four Prerelease packs look like too:
 
-![Prelease Pack 1](https://media.wizards.com/2018/images/daily/JAtz8nVrkp.png)
+![Prelease Pack 1](https://i.ormos.uk/df/1e/df1eced6a950a9a949f26a0de1e51aab8aca8dc8363f4def68f7ec75b576ce68.png)
 
-![Prelease Pack 2](https://media.wizards.com/2018/images/daily/kCcgChWNse.png)
+![Prelease Pack 2](https://i.ormos.uk/8e/27/8e27259797721a9b4d427c065587d6b0134c97ad30f97c060aabe93d2876d00f.png)
 
-![Prelease Pack 3](https://media.wizards.com/2018/images/daily/Sb1FpPboi3.png)
+![Prelease Pack 3](https://i.ormos.uk/bd/ee/bdeece46fb085752d6f61914334573e8da2f77db73ce1af7d3354a2d566ad910.png)
 
-![Prelease Pack 4](https://media.wizards.com/2018/images/daily/So27ia7U14.png)
+![Prelease Pack 4](https://i.ormos.uk/68/56/685621f0f459c77fce2692d84f12705152ff7c29f711036fedea6fa2b1d74184.png)
 
 That may help you choose which you'd like! They look great.
 
@@ -235,7 +235,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

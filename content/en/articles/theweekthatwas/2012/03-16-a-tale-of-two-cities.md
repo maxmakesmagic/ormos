@@ -166,7 +166,7 @@ It was the best of times, it was the... best of times. At least if you were [Gra
 
 While watching the quarterfinals of Grand Prix Lincoln, one of my favorite moments came when eventual winner Bronson Magnan defeated Samuel Karls in the first rung of the bracket. While there were still two rounds of play on the docket to determine the winner of the event, Magnan had just achieved something he had been thinking about since way back in the mid-90s. "Did I just qualify for the Pro Tour?" whispered an incredulous Magnan to nobody in particular.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw186_bron.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Grand Prix Champion Bronson Magnan</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/66/5766c9e74093bcbd3c8d65dd0b5fbf16dce7b15e6cb5a99a112a0db22517237f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Grand Prix Champion Bronson Magnan</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -180,7 +180,7 @@ He would also learn about competitive **Magic** from the thunder-lizard ancestor
 
 College took Magnan away from the game and he did not come back until a Prerelease for *10th Edition*, where he finished in 2nd place despite not knowing about major rules changes that were implemented with *6th Edition*. From there, he dived right into the PTQ scene and has been grinding away at getting himself to the Pro Tour ever since.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw186_ret.jpg) 
+![](https://i.ormos.uk/0a/fc/0afc87619ad58efbb4f15653e94311b2033a7a915ef77cd2aa051b99ff6b57d6.jpg)
 
 Return to Battle | Art by [Ding Songjian](https://web.archive.org/web/20120316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Ding+Songjian%22])
 
@@ -355,7 +355,7 @@ Magnan has been thinking about the Pro Tour since its inception. Now that he is 
 
 "I really want to use this opportunity to get on the train, and that means a Top 25 spot. As soon as the new set is spoiled out I am going to build fantasy Limited pools to try to figure out what the draft decks are going to look like. Play once with every rare to gauge the power level. Then start working on the three-set block and try to identify the best two or three decks in the format and design a deck that will crush those and also have a solid plan against the rest of the field. It will certainly be a lot of work to accomplish in a short amount of time."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw186_tom.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Grand Prix Indianapolis Champion Tom Martell</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ba/f0/baf05f33991c40dbe73b4249800ff6754da23785f6011c54451cb7865452242e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Grand Prix Indianapolis Champion Tom Martell</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -463,7 +463,7 @@ Tom has had more than his fair share of success playing white-blue aggro-control
 
 "The brokenness of Legacy is dramatically overstated," said Martell when asked about his deck choice. "There are certainly combo decks that are trying to do unfair things in the format—High Tide, Dredge, Hive Mind, Belcher—but they aren't threatening consistent, redundant turn-one or two kills. The format also has a lot of fair decks in it—Maverick, RUG Delver, Zoo, White-Blue Stoneforge—so there is clearly some balance between the two. We made some concessions to the unfair decks in our list with the three Force of Wills, the Clique, the discard package, etc., while trying to make sure we crushed the fair deck mirrors. Fair decks are generally going to be more consistent, offer more opportunity to outplay your opponents, more open ended decisions. I think that is both more fun and more powerful over a long tournament."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw186_vend.jpg) 
+![](https://i.ormos.uk/eb/f4/ebf4195aa5b72469661aac9a4fe10341ec3dae09beea247cc220d91e43c179f2.jpg)
 
 Vendilion Clique | Art by [Michael Sutfin](https://web.archive.org/web/20120316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Michael+Sutfin%22])
 

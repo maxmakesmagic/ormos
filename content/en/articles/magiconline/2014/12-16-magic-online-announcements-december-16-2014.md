@@ -99,7 +99,7 @@ The MOCS 2015 January Season runs from January 5, 2015, through January 28, 2015
 
 The January MOPR period runs from January 5, 2015, through January 28, 2015. Here are the promo cards:
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_january.png)
+![](https://i.ormos.uk/59/fc/59fc3036718fb60510d7271e70be28a94f430b486508bb03ac988ad946f4ed4a.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20141216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%27s+Follower">Kiora's Follower</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20141216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic">Rattleclaw Mystic</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 

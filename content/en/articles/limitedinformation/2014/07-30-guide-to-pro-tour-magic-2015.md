@@ -53,7 +53,7 @@ render_recovery: []
 ---
 Before we get into actual *Magic* this week, I wanted to say thank you to all of you who took the time to give me feedback on [the new draft video that we tried last week](/en/articles/feature/2014/07-24-drafting-with-limited-information). We are treading new territory with the video, but the reception was great and I'm hoping to be able to do more of them for you. I'm always on the lookout for new ways to help you improve at this game, and I hope to add this type of video to our arsenal.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li20140730_conflagrateful.jpg)
+![](https://i.ormos.uk/7b/7a/7b7a88d068c6016df230f184d4dcd5870acb19900c33d7b307da6af868b38296.jpg)
 
 Okay, business time.
 
@@ -85,7 +85,7 @@ Some formats are driven by synergy. This means that any one card in a deck isn't
 
 Other formats are driven by overtly powerful single cards. Hence, princes. The kind of format where if you get one or two copies of a big powerful card, you are going to be very difficult to beat. As an example, I remember *Magic 2011* had the full cycle of [Titans](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+[Titan]&set=+[%22Magic+2011%22]), and they were very difficult to deal with.
 
-![](http://media.wizards.com/2014/images/cycles/cardcycle_titans_m12.jpg)
+![](https://i.ormos.uk/4b/43/4b43884edc25f065e71aebaf19f91ad23f294a2b78561cc273957078ed20bf39.jpg)
 
 It's always possible to build a good, synergistic deck. The question is just whether the format is built to do that, or if it's more of a mishmash of cards where you are trying to simply maximize power level of those cards individually.
 
@@ -103,7 +103,7 @@ I have read [Scuttling Doom Engine](https://web.archive.org/web/20140730000000/h
 
 [Soul of New Phyrexia](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+New+Phyrexia) is a great colorless card as well, with a nice (if pricey) activated ability to boot. Just a super-solid body for the colorless mana. It also will not get passed.
 
-![](http://media.wizards.com/2014/images/cycles/cycle_colorsouls.jpg)
+![](https://i.ormos.uk/89/84/898430be10dcb1dac87b2cb9ac23b09d7c087a252437b4b085f9c4691ef3ade2.jpg)
 
 *[Soul of Theros](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros), [Soul of Ravnica](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Ravnica), [Soul of Innistrad](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Innistrad), [Soul of Shandalar](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar), and [Soul of Zendikar](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Zendikar)* 
 
@@ -121,7 +121,7 @@ There are other bombs to mention, but I want to cover some of the other big-hitt
 
 There are only two gold cards in the set, and they are both mythic rare. But there are cards that act as gold cards, and they are all attractive early picks. I'm referring of course to the cycle of cards previewed [in this very column](/en/articles/limitedinformation/2014/06-25-magic-2015-week-one-previews):
 
-![](http://media.wizards.com/2014/images/cycles/cycle_m15uncommons.jpg)
+![](https://i.ormos.uk/29/24/2924a8365b5e17fdd3b44bb0ba934c6eaba6304e31de934161498d5c696f55f6.jpg)
 
 These uncommons have proven as strong as I predicted them to be. [Kird Chieftain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Chieftain) and [Nightfire Giant](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightfire+Giant) have been particularly impressive, but the other three have pulled their weight as well. [Sunblade Elf](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblade+Elf) is the one I haven't been able to leverage yet, but I figure I'm simply a [Triplicate Spirits](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits) or two short of doing just that.
 

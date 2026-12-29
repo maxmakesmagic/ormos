@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Last season, Márcio Carvalho was the person who had the best Limited record at Pro Tours. This secured him a spot at this year's World Championship where he made it all the way to the finals. And he had just 3-0ed his first draft here at Grand Prix London, to stay in contention for what would be the twelfth GP Top 8 of his career. So he was kind of the obvious pick for a player whose second draft might be interesting to watch …
 
-![](http://media.wizards.com/2016/events/gplon16/gplon_drafting_carvalho1.jpg)
+![](https://i.ormos.uk/89/02/89024779ccb13d48a50d47e7f10bb95d0a099e2888bb6e9d9dbe56191d3ce958.jpg)
 
 His first pack had [Long-Finned Skywhale](https://web.archive.org/web/20161009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Finned+Skywhale) among lots of green, including [Peema Outrider](https://web.archive.org/web/20161009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peema+Outrider) and [Oviya Pashiri, Sage Lifecrafter](https://web.archive.org/web/20161009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oviya+Pashiri%2C+Sage+Lifecrafter). Carvalho had told me earlier that he considered blue to be the worst color in the format, so it was no surprise to see him pick up the rare.
 
@@ -78,4 +78,4 @@ When I joined Carvalho at his deck construction table and asked whether he was h
 
 He elaborated, "I got really lucky. The white and black cards just kept coming and coming, and I even opened two rares! [Aetherstorm Roc](https://web.archive.org/web/20161009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherstorm+Roc) is insane."
 
-![](http://media.wizards.com/2016/events/gplon16/gplon_drafting_carvalho2.jpg)
+![](https://i.ormos.uk/2a/49/2a4994d52e5bcc67de7d01b648f235e1c2ae70492246ff5d636f4d3c9c896d1d.jpg)

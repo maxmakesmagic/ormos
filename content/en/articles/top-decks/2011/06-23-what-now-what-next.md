@@ -96,7 +96,7 @@ This upcoming weekend will be something different; maybe something special. For 
 
 So what now?
 
-![](http://media.wizards.com/images/magic/daily/td/td148_jaceStone.jpg)  
+![](https://i.ormos.uk/47/07/4707aa9ea3ccb9a4feed1ffa164a227a2865d193f4f2d750595e6a75676ca85a.jpg)
 
 Now that the DCI has made it official, if you want to win this last weekend, my recommendation is to have [Stoneforge Mystic](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Jace, the Mind Sculptor](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) in your deck. And though the latest results have the first-place winners for the Philadelphia PTQ season (which includes a fair amount of pre-*New Phyrexia*) looking like this...
 
@@ -241,7 +241,7 @@ Likely we will see fewer copies of [Sword of Feast and Famine](https://web.archi
 
 All the Titans continued to see play during the Caw-Blade era, but not in their previous numbers. I think the most immediate effect of the [Stoneforge Mystic](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) banning—and the resulting reduction in [Sword of Feast and Famine](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) play—will be a jump in Titans popularity.
 
-![](http://media.wizards.com/images/magic/daily/td/td148_titans.jpg)  
+![](https://i.ormos.uk/68/89/688939508e93119f6492a3008ddbcea0560c3564c61decb63efea1f5fbb8bf23.jpg)
 
 An interesting possibility is that we see *different* Equipment play. [Stoneforge Mystic](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) didn't *make* Equipment. This isn't even the height of popularity that Equipment has seen in competitive formats! There was a time when [Umezawa's Jitte](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) was played as a four-of in greater than 50% of decks, and that dances between [Umezawa's Jitte](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) and [Manriki-Gusari](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manriki-Gusari) or even [Celestial Kirin](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Kirin) were common.
 
@@ -249,7 +249,7 @@ In Standard, [Troll Ascetic](https://web.archive.org/web/20110623000000/https://
 
 Remember when people thought [Thrun, the Last Troll](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) was going to be a "problem" in Standard? While I think that it is possible that people will still summon a [Squadron Hawk](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), [Squadron Hawk](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) is no longer going to be used primarily to attack or defend [Jace, the Mind Sculptor](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor). [Thrun, the Last Troll](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) may see its *first* heavy Standard play.
 
-![](http://media.wizards.com/images/magic/daily/td/td148_thrun.jpg)  
+![](https://i.ormos.uk/64/92/64928264089beb89c500faae8630814ed38b70a48791bf0585db14100869f4fb.jpg)
 
 Let's talk a moment about the effect of banning [Jace, the Mind Sculptor](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)...
 
@@ -271,7 +271,7 @@ I don't think that we've seen the end of the [Splinter Twin](https://web.archive
 
 [Spellskite](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) is going to be better than ever.
 
-![](http://media.wizards.com/images/magic/daily/td/td148_spellskite.jpg)  
+![](https://i.ormos.uk/e2/22/e22233d79a8d4702f148545f9e96190dbe52b487ba7e4f2e7a6265b00d4d264a.jpg)
 
 All of a sudden [Spellskite](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) is going to be effective against Twin! In addition, it is going to put up wins against all kinds of kids trying to take the place of Caw-Blade in the metagame. [Spellskite](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) is fantastic against [Teetering Peaks](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teetering+Peaks), laughs off [Staggershock](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staggershock), and *blocks*. And especially when we see decks with [Mutagenic Growth](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth) capable of taking PTQ wins in the era of Caw-Blade, the question of *what's next* has big implications for the little 0/4.
 
@@ -410,7 +410,7 @@ This is the kind of deck that I imagine Ramp;D imagined when ushering cards like
 
 Puls's deck does two things: It is a [Fauna Shaman](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) tutor deck, powering out [Vengevine](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)s and singletons; as well as a [Stoneforge Mystic](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) deck... same old Equipment attack (Swords, [Batterskull](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull)... and [Basilisk Collar](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar)). The [Fauna Shaman](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman)s let the Naya deck go [Basilisk Collar](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar) + [Inferno Titan](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) or [Basilisk Collar](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar) + [Cunning Sparkmage](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Sparkmage).
 
-![](http://media.wizards.com/images/magic/daily/td/td148_3Cards1.jpg)  
+![](https://i.ormos.uk/95/70/9570fa36c912643171fc6632be30fbaf716c69f5846dde9c8cf5a474e7ae12a3.jpg)
 
 Of course the Naya strategy is going to lose its [Stoneforge Mystic](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)s along with everyone else, but it's nice to see a [Fauna Shaman](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) / [Vengevine](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) attack deck (without [Jace, the Mind Sculptor](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) especially) in the lead position.
 

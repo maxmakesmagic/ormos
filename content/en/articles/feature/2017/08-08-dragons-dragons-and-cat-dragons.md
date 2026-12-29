@@ -94,7 +94,7 @@ I knew right away that I had an excellent design team. Who are they? Well, let m
 
 **Gavin Verhey** (Lead)
 
-![](http://media.wizards.com/2017/images/daily/CP20170809_Verhey.png)
+![](https://i.ormos.uk/0f/5a/0f5af473b342145266a600b8edfa2710bb04c2a3a28572dd51a452f84500d898.png)
 
 Fresh off leading the design of *Archenemy: Nicol Bolas*, I was given the opportunity to work on *Commander 2017*—and I was ecstatic! This was my first design lead for a set that had new *Magic* cards (*Archenemy: Nicol Bolas* only featured new schemes), and *Commander 2017* was a great set to work on. And to make as great of a set as possible (and to make sure I didn't go *too* off the deep end of making crazy cards), I had an incredible team working alongside me.
 
@@ -104,7 +104,7 @@ Fresh off leading the design of *Archenemy: Nicol Bolas*, I was given the opport
 
 **Mark Gottlieb**
 
-![](http://media.wizards.com/2017/images/daily/CP20170809_Gottlieb.png)
+![](https://i.ormos.uk/af/7e/af7e30429d4f55d672b1e1a4e12299a5e5277bd011c4f3cf974072fed1fc693f.png)
 
 One of the many Marks in *Magic* R&D, Gottlieb has been at the company for many, many years and has incredible design instincts. His strong roots as both a rules manager and as a designer give him a very good sense of what will and won't work. He was invaluable to the team to lend his expertise while I was leading.
 
@@ -116,7 +116,7 @@ You can see his amazing ability to tease out what will and won't work with his d
 
 **Ben Hayes**
 
-![](http://media.wizards.com/2017/images/daily/CP20170809_Hayes.png)
+![](https://i.ormos.uk/3b/73/3b733b62346e9b62c30c9fac1a5abfb3404dcd778eff187cd3b39bf607e9529f.png)
 
 Ben is someone who can balance the art and science that game design requires extraordinarily well. I've seen him come up with some pretty awesome top-down designs, while at the same time crunching spreadsheets to figure out how a set is doing. His experience working on previous *Commander* sets and leading *Commander (2016 Edition)* helped shape a lot of what we did with *Commander 2017*.
 
@@ -130,7 +130,7 @@ Ben was the designer of the deck we're going to be talking about today!
 
 **Jules Robins**
 
-![](http://media.wizards.com/2017/images/daily/CP20170809_Robbins.png)
+![](https://i.ormos.uk/19/6b/196bdffd3c24564389b12fbe975e939f5c0f47b1719e1c87a41a268337ef9552.png)
 
 Jules is one of the most reliable people in R&D. If I hand him a project, I know he'll always do it—and give ten percent more than I asked for. If I need to bounce a card idea off him, as I often do, he will take a break from whatever he's doing to help even when I can immediately tell he's in crunch mode. His work impressed me immediately, and I'm glad to have him around permanently in R&D.
 
@@ -146,7 +146,7 @@ Jules designed one of the decks you don't know about yet—but stay tuned this w
 
 **Kelly Digges** (Creative Liaison)
 
-![](http://media.wizards.com/2017/images/daily/CP20170809_Digges.png)
+![](https://i.ormos.uk/d3/b5/d3b536fce429067780fc9b81af9c2c7323b4adf146cc09c8416e686347ddb2e9.png)
 
 Kelly was not a full-time team member, so he didn't come to meetings and playtest. But what he did do, which was *incredibly* valuable, was come up with most of the flavor for the cards in the set. This means imagining new characters for us to show off; figuring out what some of the crazy cards I wanted to make actually were; and, one of my personal favorites, recommending which old characters we make cards for. (I was thrilled, for example, we were able to make [a new Mirri](/en/articles/card-image-gallery/2017/08-11-commander-2017-edition).)
 
@@ -272,7 +272,7 @@ Dragons
 
 (The exclamation point requires enough additional emphasis that it is truly its own word.)
 
-![Art by Jaime Jones](http://media.wizards.com/2017/images/daily/c4rd4r7_peWnqPQ8m6.jpg)
+![Art by Jaime Jones](https://i.ormos.uk/b4/e1/b4e1f7e14bdb486cdf7638fb7cec00a0a59e6a72a204a91985650fc9af2f0025.jpg)
 
 Art by [Jaime Jones](https://web.archive.org/web/20170808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 

@@ -74,7 +74,7 @@ The match drags on as control-vs-control matches do, eventually progressing to a
 
 His friends are behind him, applauding and waiting to embrace the winner. The photographer is on the prowl, hoping to catch that moment when the kid lets loose. Duke looks on quietly, silently approving of his newest teammate. If there were ever a time to show the emotion *Magic* players typically shy away from during the game, now is that time, and everyone knows it.
 
-![](https://media.wizards.com/2017/images/daily/OP20171023_01.jpg)
+![](https://i.ormos.uk/75/c3/75c3cfc5b99ff79ea99dcbe2cb0483a7042e62614491818557ce179195d330d7.jpg)
 
 And Tomajko? Well, he calmly thanks his opponent for the games, picks his cards up, and begins to de-sideboard. There's no exuberance, no cheering, no fist-pumping. A smile never cracks his face.
 
@@ -108,4 +108,4 @@ That whole iceman image isn't him at all.
 
 "I know I didn't show much while I was playing, but inside it was nerve-wracking," he reveals sheepishly. "I've been playing card games since I was ten, and naturally I'm just quiet. At school teachers think I'm not engaged because I look grumpy all the time, but really I'm not like \[that\]. I'm spontaneous and energetic!"
 
-![](https://media.wizards.com/2017/images/daily/OP20171023_02.jpg)
+![](https://i.ormos.uk/dc/58/dc581b25b948fb1616faeeb77098cbe6ac5b45c3e0070c14f92d0c0074906233.jpg)

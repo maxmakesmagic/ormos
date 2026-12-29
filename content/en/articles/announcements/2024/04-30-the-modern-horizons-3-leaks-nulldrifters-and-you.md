@@ -64,7 +64,7 @@ Much like with Oko on Thunder Junction, there has been a betrayal at our vault. 
 
 ***"I'm sorry, what leaks?"***
 
-![Oko, the Ringleader](https://media.wizards.com/2024/images/daily/en_lgtujmbvfk.png) 
+![Oko, the Ringleader](https://i.ormos.uk/30/2d/302d90c7ca5dff1fa54744637e150cc5daaa636f5cf8cb44aefa6ee1fd020218.png)
 
 Oko, the Ringleader | Art by: [Magali Villeneuve](https://web.archive.org/web/20240430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Magali]+[Villeneuve]) 
 

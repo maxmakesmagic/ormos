@@ -60,7 +60,7 @@ Hall of Famer Shuhei Nakamura is in for a whirlwind July. He's been holidaying i
 
 This round he faces Montreal's own Kar Yung Tom. KYT, as he's popularly known, is the man behind ManaDeprived.com and The Eh Team podcast. He's a fixture at Grand Prix in the northeast and will be competing at Pro Tour *Magic Origins* in Vancouver. "I had qualified for Brussels but deferred my invitation because of a wedding. I'm feeling pretty good about it, my game has been getting better over the past year." He's still looking for that first marquee finish, having come close with a couple of Grand Prix Top 16s.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal2015_r5.jpg)  
+![](https://i.ormos.uk/6d/a8/6da8749100773b65e7862dfc1d76b64140d10f37f8166baa5aa82087089052df.jpg)\
 *Kar Yung Tom and Shuhei Nakamura* 
 
 # The Games
@@ -71,7 +71,7 @@ Things got worse for him from there. Nakamura took out Alesha with [Roast](https
 
 KYT had no play on five mana and passed. Nakamura swung with his Aven and lost it to [Sandblast](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandblast). KYT hit for two in the air and looked to take over the game with [Thunderbreak Regent](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent). Nakamura's [Douse in Gloom](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douse+in+Gloom) killed the Skycaptain in response to keep it from growing the Regent, and then he seized the initiative with [Elite Scaleguard](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Scaleguard). The resulting attack gave KYT the choice of losing the Regent, his path to victory, or falling to a precarious two life. He chose the latter, drew his next card, and scooped.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal2015_r5kyt.jpg)  
+![](https://i.ormos.uk/ee/e9/eee9b51f14a4a9d88c3b25eaf95ca8b07f4a2afbc8fc7468106b6fe348830c4c.jpg)\
 *Kar Yung Tom* 
 
 **Nakamura 1 – KYT 0** 
@@ -80,7 +80,7 @@ KYT got a quick start to go with the play in game two. He spilled out a board of
 
 Nakamura dropped out a second Berserker and a [Mardu Scout](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Scout) but had to trade them both away while KYT kept growing his board with [Abzan Skycaptain](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Skycaptain) and then [Sandsteppe Outcast](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Outcast). Nakamura managed to get a pause for breath behind [Vulturous Aven](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Aven) and [Silumgar Butcher](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar+Butcher), but seemed like he was out of gas. [Sandblast](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandblast) cleared out the Aven, and with no answers for KYT's air force Nakamura decided to shuffle up for game three.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal2015_r5nakamura.jpg)  
+![](https://i.ormos.uk/da/70/da709205c5d5dc329fdce78da6761bb2c9830e0488dd7d5bb206ff8b253158c5.jpg)\
 *Shuhei Nakamura* 
 
 **Nakamura 1 – KYT 1** 

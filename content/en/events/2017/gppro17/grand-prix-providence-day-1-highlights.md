@@ -61,7 +61,7 @@ The first day of Grand Providence has come and gone, and with it the debut of *I
 
 And more than one player was feeling the spirit of the set.
 
-![](https://media.wizards.com/2017/events/gppro17/GP_PVD17_Pirate1.jpg)  
+![](https://i.ormos.uk/ef/56/ef5624f6c6cb25c6e3e865976dba0e4346f90e9acefb58eb08436d4a45d479fb.jpg)\
 *It's safe to say that Tony Houst and Chris Jarmak arrrrrrre enjoying our journey into Ixalan.* 
 
 Don't worry, there's more bad puns where that came from. Here are the highlights that stood out from Day 1 of Grand Prix Providence.
@@ -94,24 +94,24 @@ Judges are an integral part of every Grand Prix. The event can't run without the
 
 But sometimes, even judges are going to game. That's what the team of Nicolette Apraez, Matt Williams, and Jess Dunks chose to do this weekend at Grand Prix Providence – "It's a team event!" was all the justified needed – and they weren't the only judges to hang up the black this weekend.
 
-![](https://media.wizards.com/2017/events/gppro17/GP_PVD17_Judges1.jpg)  
+![](https://i.ormos.uk/2b/11/2b11e986295f437624114e3f98ef82083250f1b9239c496262b4786a3107ef4c.jpg)\
 *That's nine levels of judges all on one very judicious team.* 
 
 Also battling this weekend were Rob Mackenzie – the judge coordinator for USA north – along with Jacob Milicic.
 
-![](https://media.wizards.com/2017/events/gppro17/GP_PVD17_Judges2.jpg)
+![](https://i.ormos.uk/b5/b7/b5b7f3168f62f4818aae5b4ad12e5c8a7891a3414cdead83ed5bbdbe1f7421be.jpg)
 
 # One Team at the Top
 
 Round 9 featured two 8-0 teams battling for the right to remain undefeated. On one side sat the team of brothers David Pargh of Billy Pargh along with Connor Robinson. And on the other? A team featuring two Pro Tour winners and a former Player of the Year: No. 11 Steve Rubin, Alexander Hayne, and Mike Sigrist – or "dem boys," as the regular Team Grand Prix trio is known.
 
-![](https://media.wizards.com/2017/events/gppro17/GP_PVD17_DemBoys1.jpg)
+![](https://i.ormos.uk/e0/6d/e06deeb7efca029696030f5718f9893b6ffc3ef4c9dbd100a57c2494198e91b1.jpg)
 
 There was no question who was the favorite heading into the match, but it was Billy Pargh who drew first blood, knocking off Hayne to put the challengers in the lead. But Rubin battled right back, using a timely [Unfriendly Fire](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unfriendly+Fire) to provide the final points off damage to finish off Robinson.
 
 That sent it into the decider – a game three between David Pargh and Sigrist, the 2014-15 Player of the Year. The game they delivered was an epic affair to end Day 1 of Grand Prix Providence.
 
-![](https://media.wizards.com/2017/events/gppro17/GP_PVD17_Pargh1.jpg)  
+![](https://i.ormos.uk/f0/71/f07170d9972d157ac29f3c7bd20a47484b5ac7cc496ae7fcbbaf68005f3084c6.jpg)\
 *Billy Pargh, Connor Robinson, and David Pargh faced their toughest match of the day in their attempt to run the table.* 
 
 Pargh's green-blue deck full of value creatures and tricks squared off against Sigrist's aggressive White-Black Vampires deck, and the vamps began the beatdown early, as an array of tokens and combat tricks knocked Pargh all the way down to three life.
@@ -130,4 +130,4 @@ Not that it should be all that surprising. Billy Pargh has been putting nearly 4
 
 Strong finishes, but just missing their goal. But Saturday in Rhode Island it all came together, and the trio – who drove from Ithaca in an RV and are bunking up in it overnight as part of their *Magic* road trip – stand alone at the top of Grand Prix Providence. 
 
-![](https://media.wizards.com/2017/events/gppro17/d1_undefeated.jpg)
+![](https://i.ormos.uk/16/a1/16a1bfbe0fceef4dd30111f2beb0ba770192bf3f81442381fbca293aa72800ab.jpg)

@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Sourcery_Team.jpg)
+![](https://i.ormos.uk/00/ad/00ad7de107d4fc163d50b02940897af038972299fbe97ef98195a9306d00c451.jpg)
 
 Sourcery features one longtime competitor alongside newcomers and young talent. The team is headlined by 2017 US National Champion Oliver Tomajko.
 

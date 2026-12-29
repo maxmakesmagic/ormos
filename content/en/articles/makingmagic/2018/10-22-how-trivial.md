@@ -155,7 +155,7 @@ At the end of the summer of 1994, which card had more copies in existence than a
 
 How many cards come in an *Alliances* booster pack?
 
-![Alliances booster pack](https://media.wizards.com/2018/images/daily/qoWHs3BYaJ.png)
+![Alliances booster pack](https://i.ormos.uk/73/2b/732b936ca46355768d5591297d50f7d53aff4d00ab9c7ba0993e57c9343f30b5.png)
 
 1.  Eight cards
 2.  Ten cards
@@ -391,7 +391,7 @@ Once you've answered all 30 questions, click here to see the answers.
 
 **Answer to Question #1 – c. *RoboRally***
 
-![RoboRally box art](https://media.wizards.com/2018/images/daily/MO4VuFkKJx.png)
+![RoboRally box art](https://i.ormos.uk/d5/c2/d5c2b08fd15da78224937fccde2e1e68b4df0cfd56a279d145ab321527494c03.png)
 
 Peter Adkison, Wizards of the Coast's original CEO, really liked *RoboRally*, but the component pieces were too much for Wizards to produce at the time, as the company was then a small roleplaying game company. Peter had access to a printer and artists, so he told Richard he would be able to make a card game. He suggested it be something with a shorter playtime, so it could be played in between roleplaying sessions. Richard went away to see if he could assemble such a game and was inspired to create *Magic*. He later returned to visit Peter with his *Magic* prototype, which Peter adored so much that he signed on for Wizards to produce it.
 
@@ -435,7 +435,7 @@ Premium cards premiered in *Urza's Legacy*. Copyrights first started showing up 
 
 The Coalition was the banding together of all the natives of Dominaria who needed to halt the invasion of the Phyrexians. This is their symbol:
 
-![](https://media.wizards.com/2018/images/daily/cardart_A25-Coalition-Relic.jpg)
+![](https://i.ormos.uk/4c/fc/4cfc97167b5cd50369f6249bbd4ede7081108849be720adf789b395fe70ee1fe.jpg)
 
 [Coalition Relic](https://web.archive.org/web/20181022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic) | Art by:[Jason Felix](https://web.archive.org/web/20181022000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Felix%22%5D)
 
@@ -497,7 +497,7 @@ There were nine poison producing cards: [Pit Scorpion](https://web.archive.org/w
 
 The five images on the *Return to Ravnica* booster packs were [Korozda Guildmage](https://web.archive.org/web/20181022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=270364); [New Prahv Guildmage](https://web.archive.org/web/20181022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Prahv+Guildmage); [Niv-Mizzet, Dracogenius](https://web.archive.org/web/20181022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253626); [Rix Maadi Guildmage](https://web.archive.org/web/20181022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rix+Maadi+Guildmage); and [Vitu-Ghazi Guildmage](https://web.archive.org/web/20181022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitu-Ghazi+Guildmage).
 
-![Return to Ravnica booster images](https://media.wizards.com/2018/images/daily/S23RGFZS6b.png)
+![Return to Ravnica booster images](https://i.ormos.uk/92/19/9219e87f6eecc7eebe88576d827dbee794eed3ea5efbcb16bdc5cdacd7c58691.png)
 
 [Chorus of Might](https://web.archive.org/web/20181022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+Might) is Selesnya and looks similar, but it isn't [Vitu-Ghazi Guildmage](https://web.archive.org/web/20181022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitu-Ghazi+Guildmage).
 

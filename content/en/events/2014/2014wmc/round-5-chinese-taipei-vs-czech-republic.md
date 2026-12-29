@@ -78,7 +78,7 @@ C Seat: Nikola Vavra
 
 It's hard to go wrong with a Pro Tour Champion in the captain's seat, and it's his third time in command. Last year they reached the Top 4. Can they improve on it this time around? Between GP Champion Nikola Vavra and solid, if unseasoned, players Josef Vlach and Tomas Kuchta they have the makings of a deep Saturday run.
 
-![](http://media.wizards.com/2014/events/2014WMC/r5_czech_taipei.jpg)
+![](https://i.ormos.uk/01/dc/01dce67beb52c2e7537ecf5e43f6ff0660e851bfb1e25415f582b9ad692ae906.jpg)
 
  *Both Chinese Taipei and the Czech Republic have seen play on the World *Magic* Cup Sunday stage. However, while Chinese Taipei was looking for a second set of trophies, the Czech Republic was still chasing down their first victory.* 
 
@@ -92,7 +92,7 @@ Next door in the A Seat, Huang and Vlach were getting mired in the Green-Black C
 
 At the other end of the table, Vavra's Mono-Red was making short work of Lin's Temur Monsters. Just before Lin could steady the ship, Vavra took the first game in classic mono-red fasion: upkeep [Magma Jet](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) to the dome, finding [Titan's Strength](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) for an unblocked creature. 
 
-![](http://media.wizards.com/2014/events/2014WMC/r5_taipei.jpg)
+![](https://i.ormos.uk/55/51/5551ead68b8f4cf53757404907a6850a82eecf2428ba870e07050fec913e1fed.jpg)
 
  *Team Chinese Taipei works to remain ahead after a solid start to the weekend.* 
 
@@ -114,7 +114,7 @@ At one point in Game 1, Huang played a third [Eidolon of Blossoms](https://web.a
 
 Back in the middle seat, Kuo was in hell. Cifka had blunted his early aggression and resolved [Dig Through Time](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), so that now he had a healthy grip and a little life to work with. Unfortunately, there was still an outside chance that things could break Kuo's way, so he was forced to tough it out. 
 
-![](http://media.wizards.com/2014/events/2014WMC/r5_czech.jpg)
+![](https://i.ormos.uk/71/1e/711eda4024b4951420b0310965a526336b29486fd7582c83d233ad5d1d3fbbff.jpg)
 
   
 

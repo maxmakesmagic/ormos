@@ -111,7 +111,7 @@ However, his deck did not disappoint, and Gutierrez was able to advance with a 2
 
 Hall of Famer Paulo Vitor Damo da Rosa was looking for a third Grand Prix Top 8 to add to his season's big finishes. The Brazilian pro had a lot of work to do to reach platinum status for the year, or to catch up with current point leader Willy Edel for South America's spot in the World Championship.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/r9_pv.jpg)
+![](https://i.ormos.uk/a0/e6/a0e644f64184461befda4346336247e5753726a323e8d8b8f990824676beeed6.jpg)
 
 *Hall of Famer Paulo Vitor Damo da Rosa* 
 

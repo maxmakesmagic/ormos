@@ -86,7 +86,7 @@ Despite mulliganing into oblivion and getting absolutely drubbed in the first ga
 
 "If you want to call it that," Utter-Leyton responded with a grimace.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r14_duke_leyton.jpg)  
+![](https://i.ormos.uk/5e/91/5e91b50b5efa74c65c693250b6a96d5685ccfe230e0a7f4b2537ec7856c715f4.jpg)\
 *Reid Duke's Bant Control has a lot of powerful cards, but Josh Utter-Leyton's Boros Blitz deck blasted through Bant in this match.* 
 
  
@@ -97,7 +97,7 @@ The first "game" lasted under five minutes, and at least three minutes of that w
 
 Utter-Leyton completely agreed with the decision. Still, though the game was clearly a miserable experience for Duke, games similar to this are what Utter-Leyton's deck thrives on. Boros Blitz and the other ultra-aggressive decks in the format exist to capitalize on stumbles that opponents make, be it failing to draw a [Supreme Verdict](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) early enough, missing a land drop or two, or mulliganing to five, as in this case.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r14_leyton.jpg)  
+![](https://i.ormos.uk/8d/a4/8da44d9a8683502de80eaa885d99a9f00ae17e4c9d84f9ee4983ecd925c011b1.jpg)\
 *Utter-Leyton's deck is fast enough to punish any opponent who stumbles with their draw.* 
 
  

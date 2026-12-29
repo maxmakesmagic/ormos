@@ -64,7 +64,7 @@ Both players had a fast start with 2-drops and 3-drops: [Snapping Gnarlid](https
 
 The turning point was [Murk Strider](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murk+Strider). It allowed Bouillot to add a relevant threat to the board while taking out the biggest blocker on Lemoine's side, all in the same turn. Lemoine still had a bunch of sweet cards like [Prism Array](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prism+Array), [Roilmage's Trick](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roilmage%27s+Trick), and [Exert Influence](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exert+Influence) in his hand, which would have been great if the game went long, but he could only play one card per turn and found himself too far behind on tempo.
 
-![](http://media.wizards.com/2015/events/gplyo15/sf2_lemoine.jpg)  
+![](https://i.ormos.uk/29/a9/29a9695ad8afbd4d1c8a282c91df9525cacfca070e9da3dcd687513bd20f1bdf.jpg)\
 *Vincent Lemoine*
 
 In the subsequent turns, Bouillot kept matching Lemoine's plays one-for-one and rode his early board advantage to victory.
@@ -81,7 +81,7 @@ Damien Bouillot 1 - Vincent Lemoine 1
 
 Bouillot didn't have a fast start, as he only added two [Culling Drone](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Drone)s and a [Coralhelm Guide](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coralhelm+Guide) to his board over the course of the first five turns. Lemoine, in the meantime, had played [Blisterpod](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterpod), [Snapping Gnarlid](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Gnarlid), two [Call the Scions](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Scions), and [Oran-Rief Invoker](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Invoker).
 
-![](http://media.wizards.com/2015/events/gplyo15/sf2_bouillot.jpg)  
+![](https://i.ormos.uk/6d/57/6d57796016cf780ecd0ce331d98f563c54e8c356d2773fa2cd7a92286dba0655.jpg)\
 *Damien Bouillot*
 
 So it looked like we were in for an unusual game of *Battle for Zendikar* Limited in which the only creatures on the battlefield were 1/1s, 2/1s, or 2/2s, especially after Lemoine's plans of eventually playing [Eldrazi Devastator](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Devastator) were foiled by [Mire's Malice](https://web.archive.org/web/20151101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire%27s+Malice).

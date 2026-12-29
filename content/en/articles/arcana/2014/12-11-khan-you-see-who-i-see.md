@@ -67,7 +67,7 @@ So here's a bit of fun. Let's look at how many times (according to art descripti
 
 The khan of Abzan is in exactly one card. Hers:
 
-![](http://media.wizards.com/2014/images/daily/cardart_anafenzatheforemost.jpg)
+![](https://i.ormos.uk/e5/f8/e5f8df22c7bfa17db179b3dbbd46327a74ac202977d3d4ce60d8b7cd18a9efe9.jpg)
 
 [Anafenza, the Foremost](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) | Art by [James Ryman](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Ryman%22%5d)
 
@@ -77,7 +77,7 @@ There are several art descriptions that refer *to* her, but none others that req
 
 On the other hand, Narset appears in three cards. First, of course, is her own:
 
-![](http://media.wizards.com/2014/images/daily/cardart_narsetenlightenedmaster.jpg)
+![](https://i.ormos.uk/68/cf/68cf19f4f75761a93295bb4c1065331402027151ab660b33364e4536de3dcd39.jpg)
 
 [Narset, Enlightened Master](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset%2C+Enlightened+Master) | Art by [Magali Villeneuve](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 
@@ -95,7 +95,7 @@ Ouch.
 
 And just like Anafenza, Sidisi isn't one to photobomb. So she appears in her card and no others:
 
-![](http://media.wizards.com/2014/images/daily/cardart_sidisibroodtyrant.jpg)
+![](https://i.ormos.uk/ac/50/ac50cbccbe87e1d2023950172799e96c7ba0c3be3d47d7fdfb2c9590f6bec1c3.jpg)
 
 [Sidisi, Brood Tyrant](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) | Art by [Karl Kopinski](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Karl+Kopinski%22%5d)
 
@@ -109,7 +109,7 @@ Her HAT appears in another card. Ha!
 
 The Mardu khan appears on three cards. First, his own:
 
-![](http://media.wizards.com/2014/images/daily/cardart_zurgohelmsmasher_KTK.jpg)
+![](https://i.ormos.uk/8f/12/8f126629d906738292c2c1b364a31de64116c145aebacf3a6b29b680a252bc87.jpg)
 
 [Zurgo Helmsmasher](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Helmsmasher) | Art by [Aleksi Briclot](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Aleksi+Briclot%22%5d)
 
@@ -125,7 +125,7 @@ He's known to utterly end opponents…
 
 And finally, what of the Temur khan? Well, Surrak makes an appearance on two cards. First is his:
 
-![](http://media.wizards.com/2014/images/daily/cardart_surrakdragonclaw.jpg)
+![](https://i.ormos.uk/f1/77/f1770261ce8acf3cb166f95ffab501ada1da082d3dde58cb7b5b8a24c793bea6.jpg)
 
 [Surrak Dragonclaw](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak+Dragonclaw) | Art by [Jaime Jones](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jaime+Jones%22%5d)
 
@@ -133,6 +133,6 @@ But that's NOT the card he's most famous for. Nay, indeed, Surrak features prett
 
 Oop, I mean:
 
-![](http://media.wizards.com/2014/images/daily/cardart_savagepunch.jpg)
+![](https://i.ormos.uk/eb/7b/eb7b293c4f1744694cfbafe516a039ee05823fd98de85b019b31f310f42876f0.jpg)
 
 [Savage Punch](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) | Art by [Wesley Burt](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wesley+Burt%22%5d)

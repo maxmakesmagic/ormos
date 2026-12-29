@@ -66,7 +66,7 @@ So, without further ado...enjoy!
 
 Chasm Skulker
 
-![](http://media.wizards.com/2014/images/cardart/cardart_chasmskulker.jpg)
+![](https://i.ormos.uk/a9/52/a95210e77a0e4b67a2896ab404f508ed3a4e9071069446d9a4f5b4070a6af03f.jpg)
 
 [Chasm Skulker](https://web.archive.org/web/20140717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chasm+Skulker) | Art by [Jack Wang](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jack+Wang%22%5D)
 
@@ -79,7 +79,7 @@ Setting: SHANDALAR
 
 Cruel Sadist
 
-![](http://media.wizards.com/2014/images/cardart/cardart_cruelsadist.jpg)
+![](https://i.ormos.uk/14/d5/14d5bd2dc4d3a2c9c3fefbb8894962959702d067f472dd706ca57d959f3f6e6b.jpg)
 
 [Cruel Sadist](https://web.archive.org/web/20140717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Sadist) | Art by [Min Yum](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Min+Yum%22%5D)
 
@@ -93,7 +93,7 @@ Setting: SHANDALAR
 
 Goblin Kaboomist
 
-![](http://media.wizards.com/2014/images/cardart/cardart_goblinkaboomist.jpg)
+![](https://i.ormos.uk/09/76/097653f6b05b7b09ddea1d8712422728872a26f7ceb300e541ca6814bcefa373.jpg)
 
 [Goblin Kaboomist](https://web.archive.org/web/20140717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Kaboomist) | Art by [Kev Walker](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kev+Walker%22%5D)
 
@@ -105,7 +105,7 @@ Color: Red Creature
 
 Ob Nixilis, Unshackled
 
-![](http://media.wizards.com/2014/images/cardart/cardart_obnixilisunshackled.jpg)
+![](https://i.ormos.uk/d4/3c/d43c177e04c963c0234c935c5389d1a38f3ed4361ce5e205c47d212a64411afe.jpg)
 
 [Ob Nixilis, Unshackled](https://web.archive.org/web/20140717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+Unshackled) | Art by [Karl Kopinski](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl+Kopinski%22%5D)
 
@@ -118,7 +118,7 @@ Setting: ZENDIKAR
 
 Spirit Bonds
 
-![](http://media.wizards.com/2014/images/cardart/cardart_spiritbonds.jpg)
+![](https://i.ormos.uk/0d/4f/0d4f4475c5b5fee670c934c532d55f1822d150a8c92bf298b74f42d7f4e51dc9.jpg)
 
 [Spirit Bonds](https://web.archive.org/web/20140717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds) | Art by [Willian Murai](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)
 
@@ -132,7 +132,7 @@ Setting: SHANDALAR
 
 Yisan, the Wanderer Bard
 
-![](http://media.wizards.com/2014/images/cardart/cardart_yisanthewandererbard.jpg)
+![](https://i.ormos.uk/19/17/1917d446617eff7ccf9b3f8934f1e57661af90a967b497106b845e8c9babba25.jpg)
 
 [Yisan, the Wanderer Bard](https://web.archive.org/web/20140717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yisan%2C+the+Wanderer+Bard) | Art by [Chase Stone](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 

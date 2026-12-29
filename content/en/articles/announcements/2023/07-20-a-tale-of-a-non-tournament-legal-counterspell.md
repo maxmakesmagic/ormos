@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Psst. Hey. Hey, you. You over there. Wanna see something cool?
 
-![Handmade Counterspell](https://media.wizards.com/2023/images/daily/en_uix7wb27bDhE.png)
+![Handmade Counterspell](https://i.ormos.uk/03/6a/036a27ae5f76713fe33cef66fa0cb0e6f54093259feef92d7cf6728e4d205b82.jpg)
 
 Fun, right? It looks a little bit like one of those playtest cards from *Mystery Booster* or one of those special cards from Gavin Verhey's events at MagicCon, but it was created in a brand-new way. We call them playtest cards, because they look like what we use to, well, playtest cards before making the real thing.
 

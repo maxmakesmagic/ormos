@@ -84,7 +84,7 @@ Previous story: [Memories of Blood](/en/articles/magic-story/2015/09-16-memories
 
 It happened more at twilight than any other time. A long, dark shape would move. A branch would stretch or bend. Nissa would catch it out of the corner of her eye and she would be sure—for just that moment, just that heartbeat—that it was Ashaya, the elemental manifestation of Zendikar's soul, come back just as she knew it would.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_TOK_Ashaya-the-Awoken-World.jpg)
+![](https://i.ormos.uk/a2/0a/a20a293b1937d74c5514ab476f2a6f68a385c91577d89d23fa25248fc2f6a031.jpg)
 
 Ashaya, the Awoken World | Art by [Raymond Swanland](https://web.archive.org/web/20150923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -104,7 +104,7 @@ But neither Jace nor Gideon seemed to understand, nor did anyone else—though J
 
 Nissa didn't blame Gideon or Jace, or any of the others. They didn't see things as she did. When they looked at Zendikar, they saw trees, rocks, brambles, beasts, rivers, and mountains. But they saw each of these things as distinct and disconnected elements. They didn't perceive the underlying bond. They were blind to the powerful leylines that connected every living thing on the world like a network of arteries, pumping power and promise from one beating heart to the next. They were deaf to the voice of the world that whispered and shouted and laughed and sometimes even cried out in pain. They could not see how truly alive Zendikar was . . . or used to be.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Zendikars-Roil.jpg)
+![](https://i.ormos.uk/73/68/73687ff3b7f3b7e0668421152c9532926b4e9e96adcd5dacff3a05b358e4ff1a.jpg)
 
 [Zendikar's Roil](https://web.archive.org/web/20150923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar%27s+Roil) | Art by [Sam Burley](https://web.archive.org/web/20150923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -146,7 +146,7 @@ Instinctively, she jumped to her feet and drew her sword.
 
 "Run!" the goblin cried. It was barreling toward her, moving at a surprising speed considering one of its back legs appeared to be broken—or maybe even partially amputated, Nissa couldn't tell. "Run, now!"
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_aFLMl1j3nM.jpg)
+![](https://i.ormos.uk/40/b3/40b3bd80168ecaa43212dd11204c156883e3d30fb85782bc6bac3abec7791763.jpg)
 
 Chasm Guide | Art by [Johannes Voss](https://web.archive.org/web/20150923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johannes+Voss%22%5d)
 
@@ -176,7 +176,7 @@ The steel hit the bony plate of the first Eldrazi, and Nissa powered straight th
 
 A beat later she pivoted and carried her momentum with her through her sword and into the head of a second Eldrazi.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Sword-of-the-Animist.jpg)
+![](https://i.ormos.uk/7e/68/7e68d390fe1f1e2a3403eb8c35942d674934b382cd5765b02cb2cceed4ec21cb.jpg)
 
 [Sword of the Animist](https://web.archive.org/web/20150923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist) | Art by [Daniel Ljunggren](https://web.archive.org/web/20150923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 
@@ -194,7 +194,7 @@ One managed to latch onto her own leg. It scampered up, pulling on the fabric of
 
 She didn't have time to watch the monster drip down the trunk; there were dozens more.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_lO4EDTKWOX.jpg)
+![](https://i.ormos.uk/d4/8d/d48d664ba471770b3199b9d0d5f81dcd5ff0984a5df2963d98ab2195f7131326.jpg)
 
 Swarm Surge | Art by [Svetlin Velinov](https://web.archive.org/web/20150923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -264,7 +264,7 @@ A ranger. Nissa hadn't considered herself a ranger for what felt like a very lon
 
 "Gideon's lucky to have someone like you out patrolling," the kor said as he traced the goblin's path. "So is Pili. Don't think she would have handled that swarm with quite the same . . . finesse as you did." He smiled, his glowing hedron tattoos lighting his sharp features. "I'm Munda, one of Gideon's squad leaders. Usually you wouldn't find me chasing around stray goblins, but tonight I drew the short straw."
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_2Tc6AcNvEP.jpg)
+![](https://i.ormos.uk/75/3a/753a835897cda8f1de1bf728d82c650dacfd056733b2e151e99f0eb378765490.jpg)
 
 Munda, Ambush Leader | Art by [Johannes Voss](https://web.archive.org/web/20150923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johannes+Voss%22%5d)
 
@@ -360,7 +360,7 @@ There was a place. A safe place, a powerful place. A place that Zendikar could h
 
 Khalni Heart.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Khalni-Heart-Expedition.jpg)
+![](https://i.ormos.uk/a5/25/a5258748ae72b5815059f6504ea854e78dfaa48f8f76dae6dd9dac35afe70e40.jpg)
 
 [Khalni Heart Expedition](https://web.archive.org/web/20150923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition) | Art by [Jason Chan](https://web.archive.org/web/20150923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -386,7 +386,7 @@ The difference was that back then she had been running away because she was scar
 
 Trembling, Nissa let go of the Vastwood; she stopped fighting the tugging, and the tingling at her edges worked its way inward. When it reached her center, Nissa planeswalked away—back home, back to Bala Ged, to find Zendikar.
 
-![](http://media.wizards.com/2015/images/daily/cardart_NissasExpedition.jpg)
+![](https://i.ormos.uk/63/f2/63f26e17df123cfc8d85a48b5acb3153d90de719bef28dc356a4c611aeb37834.jpg)
 
 [Nissa's Expedition](https://web.archive.org/web/20150923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Expedition) | Art by [Dan Scott](https://web.archive.org/web/20150923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 

@@ -67,7 +67,7 @@ In fact, the fates of all of the would-be khans are quite different, and their a
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_AnafenzaKinTreeSpirit.jpg)
+![](https://i.ormos.uk/55/31/55312448680a6009eda789bc6d07182c39ab193608f538b899dec33f91bbb309.jpg)
 
 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit) | Art by [Ryan Yee](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan%20Yee%22%5d)
 
@@ -87,7 +87,7 @@ Focus: Anafenza
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_SidisiUndeadVizier.jpg)
+![](https://i.ormos.uk/39/6c/396ccf6bc6754babfe1834fa12a126d2eb630c71598e0c4e08c22579d9744754.jpg)
 
 [Sidisi, Undead Vizier](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Undead+Vizier) | Art by [Min Yum](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Min%20Yum%22%5d)
 
@@ -105,7 +105,7 @@ Focus: Sidisi
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_SurraktheHuntCaller.jpg)
+![](https://i.ormos.uk/f3/9c/f39c72d7f18cb38a0ed7392363b65e6aa8eca8917c3f50a859c71283df675fd6.jpg)
 
 [Surrak, the Hunt Caller](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak%2C+the+Hunt+Caller) | Art by [Wesley Burt](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley%20Burt%22%5d)
 
@@ -125,7 +125,7 @@ Focus: Surrak
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZurgoBellstriker.jpg)
+![](https://i.ormos.uk/fb/7d/fb7dc9ae20f07f0bb4fd2b1c0dd6483b3e58555c9afeeba86f782849afbaa4fa.jpg)
 
 [Zurgo Bellstriker](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Bellstriker) | Art by [Jason Rainville](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Rainville%22%5d)
 
@@ -145,7 +145,7 @@ Focus: Zurgo
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_NarsetTranscendent.jpg)
+![](https://i.ormos.uk/db/16/db16a70bb207d6033538ecc58758cd8a812ad7f489e13a91eb070df6256378a1.jpg)
 
 [Narset Transcendent](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset+Transcendent) | Art by [Magli Villeneuve](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Magali+Villeneuve%22%5D)
 

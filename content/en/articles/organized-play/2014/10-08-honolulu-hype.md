@@ -69,7 +69,7 @@ render_recovery:
 ---
 As you're reading this, I'll be on a plane, in the midst of my trip to Honolulu for Pro Tour *Khans of Tarkir*, which begins this Friday. Many of my coverage compatriots, a host of Hall of Fame members, and Pro Tour staff members are already there. Staffers are working hard to set up the grand stage for players to battle on, and Hall of Famers are out in force for the 2014 Hall of Fame induction ceremony.
 
-![](http://media.wizards.com/2014/images/daily/PT_MTGKTK_Black.jpg)
+![](https://i.ormos.uk/77/57/7757f232c63614295308c4140178808d2dc69b72bba069fe4bf24f04aa0600b7.jpg)
 
 The Hall of Fame ceremony will be a bit different than previous years. The festivities for the 2014 *Magic* Pro Tour Hall of Fame inductees—Makihito Mihara, Paul Rietzl, and Guillaume Wafo-Tapa—begins on Wednesday evening at a private banquet attended by the inductees, their guests, Hall of Fame members from previous years, and Wizards of the Coast staff.
 
@@ -102,7 +102,7 @@ Last weekend gave us a primer of what's to come in the Pro Tour's Limited rounds
 
 In Shanghai, Pro Tour veteran and coverage reporter Chapman Sim delivered the stories on his own, delivering a ridiculous number of articles, Quick Questions, and more, on each day of the Grand Prix main event. The Top 8 for this 1,192-player event featured four well-known veterans of the Chinese *Magic* community, including National Champion Han Bing and players Yu Yin, Xu Su, and Liu Yuchen.
 
-![](http://media.wizards.com/2014/images/daily/op20141008_yuyin.jpg)
+![](https://i.ormos.uk/d8/fc/d8fca372cb842fdc9ea1280e7ac4560c458c060e1fe472835351329dc41ea0f9.jpg)
 
 *Yu Yin*
 
@@ -127,7 +127,7 @@ Then there is Melissa DeTora. The [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13
 
 And while Lepore's story ended after the quarterfinals, DeTora's continued on with a powerful Temur deck featuring [Temur Ascendancy](https://web.archive.org/web/20141008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Ascendancy). However, her story came to an end against Eugene Hwang, whose brutally efficient Mardu deck ultimately let him take the trophy in a final match that came down to three games.
 
-![](http://media.wizards.com/2014/images/daily/op20141008_hwang.jpg)
+![](https://i.ormos.uk/a2/0d/a20d1bf9e5da6e20833e2886d6d48da74541e809b7bbecd1da58c82a922563dd.jpg)
 
 *Eugene Hwang*
 

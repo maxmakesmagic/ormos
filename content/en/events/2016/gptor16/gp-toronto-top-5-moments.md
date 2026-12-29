@@ -54,7 +54,7 @@ render_recovery: []
 ---
 ### **#5 - Josh Buitenhuis runs off a perfect 15-0**
 
-**![](http://media.wizards.com/2016/events/gptor16/GP_TOR_16_Josh.jpg)**  
+**![](https://i.ormos.uk/3a/c2/3ac23824e99766b1055c0f8b560650fe70649277124c72c404109b654442003c.jpg)**\
 *Josh Buitenhuis attended his first-ever Grand Prix and went a perfect 15-0 to advance to the Top 8.*
 
 There are always plenty of new players at any given Grand Prix, and all have dreams of making a run to the Top 8. Though some come close, few make that dream a reality.
@@ -69,7 +69,7 @@ None of those fifteen rounds were more exciting than the last. Facing down a dan
 
 ### **#4 - Jon Stern wins a nail-biter for Top 8**
 
-**![](http://media.wizards.com/2016/events/gptor16/Stern-semis.jpg)**  
+**![](https://i.ormos.uk/1c/29/1c29f1d5497f5c2dfcb3b70c9a29ae7c5f79b26b2c42947d17f82f95a9deaa5e.jpg)**\
 *Jon Stern earned his ticket back to the Pro Tour with a finals appearance this weekend.*
 
 Entering the weekend, Jon Stern faced a dilemma: plenty of Pro Points this year but no invitation to Pro Tour Sydney this summer. That meant he needed a big finish over the next month to send him to Australia.
@@ -82,7 +82,7 @@ He did one better, making it to the finals. But first he had to overcome a win-a
 
 ### **#3 - Doug Potter's busy weekend**
 
-![](http://media.wizards.com/2016/events/gptor16/Potter-semis.jpg)
+![](https://i.ormos.uk/02/e8/02e80ad8176a11c99d74b67c1ebe2a3cd9b625f4d1f121a572e408897fe74432.jpg)
 
 A local favorite, Doug Potter had plenty of fans watching him make a deep run into the Grand Prix. But as he faltered near the end of the event, he had one thing to cheer him up: he had qualified on Friday for the Super Sunday Series final.
 
@@ -106,7 +106,7 @@ And while green-white was the most-played color combination of the weekend, the 
 
 ### **#1 - Lombardi and the Traitor of Ghet**
 
-**![](http://media.wizards.com/2016/events/gptor16/Lombardi-semis.jpg)**  
+**![](https://i.ormos.uk/a5/42/a54278b46e5f19ff4a397abf8966024e793519e9ef4fe5c652f623639ab3b57f.jpg)**\
 *Lombardi's Esper Dragons made full use of Kalitas, Traitor of Ghet to take down the finals.​*
 
 For a control deck, job number one is to survive the early game, then wrest the initiative from the enemy so that its powerful cards can take over the endgame. Champion Robert Lombardi was handing out hard lessons to that effect all weekend. In the finals, he squared off against Jon Stern, Canada's pride, playing Green-White Tokens. It was time for one more lesson.

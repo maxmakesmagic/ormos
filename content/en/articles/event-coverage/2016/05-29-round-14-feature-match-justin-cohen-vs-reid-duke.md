@@ -66,7 +66,7 @@ Reid won the die roll and chose to play Both players were quiet during shuffling
 
 Justin began with an [Oath of Nissa](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) finding a [Deathcap Cultivator](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathcap+Cultivator) while Reid's first play was [Sylvan Advocate](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate). [Duress](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) from Reid revealed a hand of two land, [Shaman of Forgotten Ways](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Forgotten+Ways), [Nissa's Pilgrimage](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage), Ulamog, and [Nissa's Pilgrimage](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage) hit the bin.
 
-![](http://media.wizards.com/2016/events/gpmin16/gpmin16_r14fm_cohen.jpg)  
+![](https://i.ormos.uk/8a/cf/8acfd7bdf670c8e73d7afd3fc2c28cc3bef20050543baf488a0a7226628f9e12.jpg)\
 *Justin Cohen*
 
 Justin's played creature after creature which kept getting killed by Reid's removal spells while he continued to attack with [Sylvan Advocate](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate). Eventually there were six lands in play on Reid's side and Justin was on a pretty fast clock.
@@ -81,7 +81,7 @@ Finally Justin played a real threat, [Woodland Bellower](https://web.archive.org
 
 Justin summoned a [Dragonlord Atarka](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) which killed the transformed Nissa. Reid's follow up was [Tireless Tracker](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), not enough to deal with Justin's army but at least it helped him get some card flow going.
 
-![](http://media.wizards.com/2016/events/gpmin16/gpmin16_r14fm_duke.jpg)  
+![](https://i.ormos.uk/46/ff/46ffc740924c28b87ab63f24b51d53d8664201464e593c9885c61bf0ab50cec9.jpg)\
 *Reid Duke*
 
 Reid topdecked [Dark Petition](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Petition) which found him an [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger). He didn't yet have the mana to cast it which gave Justin a window to find a way to close out the game.

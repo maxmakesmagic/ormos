@@ -82,7 +82,7 @@ But I was skeptical that a more stripped down, "non-expert" set would provide en
 
 After getting my hands dirty, I realized my assumption was off. I wasn't getting bored, I was having a lot of fun, and the format felt plenty deep enough to keep my attention for the long term.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/ybd87bnd11_li_20140625_cardart1.jpg)
+![](https://i.ormos.uk/71/7b/717b8d1f0c9c007ffb9bf4e2892c8f84b3777d76d5ff4d02e75fc6e8b3930345.jpg)
 
 Art by [Clint Cearley](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Clint%20Cearley%22%5D)
 
@@ -106,7 +106,7 @@ Now let's talk preview cards.
 
 Remember these from *Magic 2013*?
 
-![](http://media.wizards.com/images/magic/daily/li/2014/ybd87bnd11_li_20140625_5cards.jpg)
+![](https://i.ormos.uk/2a/4c/2a4cf517e7f8b4b623c3956a6a75963042baddbd0af4db282696a095cc1f3a83.jpg)
 
 *[Prized Elephant](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Elephant), [Arctic Aven](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arctic+Aven), [Harbor Bandit](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbor+Bandit), [Crimson Muckwader](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Muckwader), [Flinthoof Boar](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flinthoof+Boar)* 
 
@@ -198,7 +198,7 @@ Sunblade Elf isn't finished with us yet, though. For ![4 generic mana](/assets/m
 
 If we compare the ability to Kird Chieftain's ability, for example, we can see that [the setup cost](https://web.archive.org/web/20140625000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/li/291) is much higher on Sunblade Elf's ability. The Chieftain can just target itself in a pinch, creating a massive 6/6 trampler that is *attacking as early as turn five*. Sunblade Elf? It can only make itself a 3/3, and that's on turn five (at the earliest).
 
-![](http://media.wizards.com/images/magic/daily/li/2014/ybd87bnd11_li_20140625_cardart2.jpg)
+![](https://i.ormos.uk/df/d2/dfd2cf5838afc01dec35d8739d3f8c46b98ababd4316906c8344843f89076377.jpg)
 
 Sunblade Elf | Art by [Lucas Graciano](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lucas%20Graciano%22%5D)
 

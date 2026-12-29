@@ -58,15 +58,15 @@ First: Yes. White is dominant. The incoming metagame breakdown will show just ho
 
 It's all third-ranked Steve Rubin's fault. He just happened to win Pro Tour Shadows over Innistrad with the best deck in the format. Corbin Hosler's metagame breakdown will going into finer detail soon. And we'll look to catch up with Rubin to talk about the evolution of the deck a bit later.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt16_sceneday2_rubin.jpg)
+![](https://i.ormos.uk/96/50/965060ae1eebaa1c34f2e3409660a5caabe44e869236e492ddf0ddc888f75868.jpg)
 
 Second, East West Bowl, as usual, has some strong players still near the top tables, including one undefeated. It's first-ranked Seth Manfield, to the surprise of no one. The man is unstoppable. He's won two Grand Prix in as many months, and he's going for his third here. Alongside him are two other players from the Eastern contingent of East West Bowl, each at one loss—Jarvis Yu and Ben Friedman. Yesterday we looked at Friedman's eminently wacky 4.5-Color Dragons deck. And given his record, when the list goes up during Round 15, it will be worth revisiting that article, for sure.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt16_sceneday2_friedman.jpg)
+![](https://i.ormos.uk/75/4c/754c1ae25ad02b4b4dd178b923074633089b6c58b847f978f4b965a123b3132e.jpg)
 
 Lastly, the race for Grand Prix Master is nowhere near decided. Tomoharu Saito picked up two points at Grand Prix Taipei (which has already finished), so he's technically in the lead—no longer tied with Brian Braun-Duin. And despite BBD going 7-0, he dropped the last two rounds and started the second day at 7-2. I caught him after Round 10, which he won, and he was feeling a bit better about things.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt16_sceneday2_bbd.jpg)
+![](https://i.ormos.uk/21/dc/21dcbd0a3cdfd4c52200afe6435b62f59f80d0d08c6ae8423eb6b7135681c0ea.jpg)
 
 Though people keep saying the race is about Braun-Duin and Saito, potentially in the lead right now is, again, Seth Manfield. Though he just dropped his first round to be 9-1, he's still the best-looking point-getter for Grand Prix Pittsburgh. However, because he's not attending Grand Prix São Paulo, even with a great Manfield finish here, Braun-Duin and Saito can still catch him next week.
 

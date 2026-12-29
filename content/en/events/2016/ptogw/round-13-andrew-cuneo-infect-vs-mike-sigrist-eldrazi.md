@@ -79,7 +79,7 @@ Both players kept their opening hands. Sigrist won the roll and got things start
 
 Next came [Spellskite](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) off another [Simian Spirit Guide](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide), but Sigrist was stuck on just a [Mutavault](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) for lands.
 
-![](http://media.wizards.com/2016/events/ptogw/r13_sigrist.jpg)  
+![](https://i.ormos.uk/78/8c/788c22a992012957e09fda2f8c779b6ddec7cd827c83c2ff5b030e57e5464f21.jpg)\
  Sigrist makes the most of a lack of mana.
 
 Cuneo was attacking with [Inkmoth Nexus](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), but he'd need to find some way to interact with [Spellskite](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) and [Chalice of the Void](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) if he wanted to present any sort of reasonable clock. [Eye of Ugin](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) came off the top of his deck, and [Matter Reshaper](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper) meant that Sigrist could start attacking.
@@ -90,7 +90,7 @@ Cuneo had a plan of his own. [Dismember](https://web.archive.org/web/20160206000
 
 Cuneo went for [Become Immense](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) and Sigrist tried to use [Dismember](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) to prevent getting killed in a single shot. Cuneo had [Vines of Vastwood](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vines+of+Vastwood) to protect the targeted [Viridian Corrupter](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Corrupter), though, and they were on to the next one.
 
-![](http://media.wizards.com/2016/events/ptogw/r13_cuneo.jpg)  
+![](https://i.ormos.uk/53/b9/53b9dea09ee5dd5e7ec746345aa62e5a8a4301a57c50330544bc29520e1d87b5.jpg)\
  Cuneo is no stranger to the feature match area.
 
 Both players kept their hands in the second game. Once again, Sigrist led things off with a Chalice for one. Cuneo looked to be struggling under the Chalice as he missed his second land drop.
@@ -111,7 +111,7 @@ The tides turned quickly as Sigrist played [Reality Smasher](https://web.archive
 
 Reality got even more smashed as Sigrist cast a second copy of [Reality Smasher](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) along with [Endless One](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One) for two. Cuneo revealed the lethal [Become Immense](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) that was stuck in his hand and extended his hand in defeat.
 
-![](http://media.wizards.com/2016/events/ptogw/r13_handshake.jpg)  
+![](https://i.ormos.uk/21/4b/214b32471d8b0aabbee6beb557dab8a6123d4d432982b1ed163ba37de04ed715.jpg)\
 *Unable to withstand dual Smashers, Cuneo extended the hand.*
 
 **Andrew Cuneo 1 – Mike Sigrist 2**

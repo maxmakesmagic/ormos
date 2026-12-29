@@ -99,7 +99,7 @@ One trio of cards that was never in the mix of what Utter-Leyton was building wa
 
 Looking over what green had to offer took Utter-Leyton in a different direction. "I take it back: I'm probably not going to be playing the Knuckleblade," he said. "There's just no reason to stretch to green when I already have these cards to play."
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_samp-sealed_Day1.jpg)
+![](https://i.ormos.uk/77/dc/77dc4f5408b5783af265e74bfc44717f9c1552d335c26c37878fcd557c8bef49.jpg)
 
 *Josh Utter-Leyton swerved away from some powerful cards to take advantage of better mana fixing for others.*
 

@@ -56,14 +56,14 @@ For the game’s elite, a successful Pro Tour year has one minimum requirement: 
 
 Coming into this weekend we had seven competitors within striking distance of locking up Platinum. Things shook out nicely by the end of round fourteen.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal2015_haynesigrist.jpg)  
+![](https://i.ormos.uk/86/4c/864c05c30f3a65a26ce37ae7860a44daf825c1f9a332e2a8005fe987e8ff03da.jpg)\
 *Team Face-To-Face Games, Literally*
 
 First up, an unhappy twosome of Christian Calcano and Pascal Maynard, both of whom missed Day 2. Things were doubly tough on Maynard, who had to watch from the sidelines as Alexander Hayne cruised to 8-1 on Day 1. The rivals were in a tie for the Grand Prix Warrior invitation to World Championships, the tiebreaker falling to Maynard. Hayne stumbled on Day 2 but managed to right the ship enough to guarantee himself a crucial one point, pulling ahead in the race. A win in round 15 would make it that much harder for Maynard to catch up at Dallas.
 
 Hayne was also in the hunt for Platinum, but with so many Grand Prix finishes this year he has reached his cap (as far as Pro Status goes), and needed at least a Top 8 to advance. He will need either a Top 8 at GP Dallas or at least a 10-6 finish at PT Magic Origins.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal2015_wiegersmaduke.jpg)  
+![](https://i.ormos.uk/1f/7b/1f7b1aec070b40bd0d3b96f8d42b1c838de84000bbcda10c56295a966367cd54.jpg)\
 *Wiegersma and Duke rest easy having locked up Platinum.*
 
 Hall of Famer Ben Stark was also capped, and sitting on 40 points. He was still in the hunt for the Top 8 that would lock up platinum as of round 14, but took a heartbreaking loss. Even with a 12-3 finish this weekend he will only gain two points towards Pro Status instead of the full three.

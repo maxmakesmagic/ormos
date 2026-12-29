@@ -87,7 +87,7 @@ Let's get started!
 
 10\. What was the name of the bully whom Jace threatened as he left to train with his Sphinx master?
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_JaceVrynsProdigy.jpg)
+![](https://i.ormos.uk/03/98/0398033daa0040297dbed48fb7be11f8170b0f8bce44714f538c65b6998d782d.jpg)
 
 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) | Art by [Jaime Jones](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Jaime%20Jones%22%5d)
 

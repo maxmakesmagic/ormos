@@ -71,25 +71,25 @@ render_recovery: []
 
 ## *The Lord of the Rings: Tales of Middle-earth™* Arrives Tomorrow on *MTG Arena*!
 
-![Sauron with the One Ring floating before him above his palm](https://media.wizards.com/2023/images/daily/bra2iyacrlho.jpg) 
+![Sauron with the One Ring floating before him above his palm](https://i.ormos.uk/84/d2/84d2143e48202f205bc2dfe1c2d29c5acc5cfbae45112f9b141f70aa9cb20596.jpg)
 
 Tomorrow, the world of Middle-earth comes to *MTG Arena* with the official digital release of *The Lord of the Rings: Tales of Middle-earth.* To prepare for this monumental launch, check out the [Card Image Gallery](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-card-image-gallery) and [read up on the mechanics](/en/articles/feature/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-mechanics) found in this set!
 
 ## Release Notes for *The Lord of the Rings: Tales of Middle-earth*
 
-![](https://media.wizards.com/2023/images/daily/giw4cre10che.jpg) 
+![](https://i.ormos.uk/9f/6b/9f6bd39871fcd24498fe623d0d3cf44dd28b37dc394d41ddd911aa025c870bb5.jpg)
 
 With the release of a new set comes new release notes. *The Lord of the Rings: Tales of Middle-earth* will be an exciting launch for many players, both old and new, so we want to make sure all your questions are answered. Read more in [*The Lord of the Rings: Tales of Middle-earth* Release Notes](/en/articles/mtg-arena/2023/06-19-mtg-arena-release-notes-the-lord-of-the-rings-tales-of-middle-earthtm).
 
 ## Get Ready for the Next Arena Open
 
-[![Arena Open logo with the Planeswalker symbol](https://media.wizards.com/2023/images/daily/thi87phikuka.jpg)](/en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12) 
+[![Arena Open logo with the Planeswalker symbol](https://i.ormos.uk/be/3b/be3b30d403cdd199622d616dd7679ea43f559de65c3e829ff79e9aa16efbba39.jpg)](/en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12)
 
 Celebrate the new set by competing in [the latest Arena Open](/en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12), a tournament where you can win up to $2,000 in addition to an invitation to the next Qualifier Weekend. The formats will include both Sealed and Draft matches of *The Lord of the Rings: Tales of Middle-earth.*
 
 In addition, all participants will receive the Dragon Horde sleeve:
 
-![Dragon Hoard sleeve entry reward in Arena Open](https://media.wizards.com/2023/images/daily/sleeve_dragon_hoard.png) 
+![Dragon Hoard sleeve entry reward in Arena Open](https://i.ormos.uk/9d/c3/9dc3760c67aa41be0863ee85f3d1181b02fb050ccb034bbb12adce5e0523ed55.png)
 
 ## EVENT SCHEDULE
 
@@ -154,7 +154,7 @@ The Arena Open Day One entry window begins at 6 a.m. PT and closes to new entrie
          There are two Player Draft events on Day Two.
     *   Entry reward: Dragon Hoard sleeve:
 
-        ![Dragon Hoard sleeve entry reward in Arena Open](https://media.wizards.com/2023/images/daily/sleeve_dragon_hoard.png)
+        ![Dragon Hoard sleeve entry reward in Arena Open](https://i.ormos.uk/9d/c3/9dc3760c67aa41be0863ee85f3d1181b02fb050ccb034bbb12adce5e0523ed55.png)
 
 ## June 2023 Ranked Season
 
@@ -167,11 +167,11 @@ The June 2023 Ranked Season begins May 31 at 12:05 p.m. PT and ends on June 30 a
 *   Diamond Reward: 4 *March of the Machine* packs + 1,000 gold + Council's Deliberation + Orcish Bowmasters card style
 *   Mythic Reward: 5 *March of the Machine* packs + 1,000 gold + Council's Deliberation + Orcish Bowmasters card style
 
-![Council's Deliberation card style](https://media.wizards.com/2023/images/daily/cardstyle_councils_deliberation.png) 
+![Council's Deliberation card style](https://i.ormos.uk/e0/15/e015b5f6645b8a043e1f2fe9a9a7e3a21e1946e7c03903a5ce67aadcec01f074.png)
 
  
 
-![Orcish Bowmasters card style](https://media.wizards.com/2023/images/daily/cardstyle_orcish_bowmasters.png) 
+![Orcish Bowmasters card style](https://i.ormos.uk/1a/f0/1af0042daaa7eb1a5cbec071a74f339ffaa03bc60c87f1b6ba1e7481570cc0c2.png)
 
 * * *
 

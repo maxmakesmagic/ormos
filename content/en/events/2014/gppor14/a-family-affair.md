@@ -68,7 +68,7 @@ Then they beat them.
 
 The road to the undefeated tables in Portland has been quite the journey for the Kaechs. Randy hadn't played *Magic* for 17 years. The last time he played in a tournament tiebreakers were calculated by hand, mana burn existed, the stack didn't, and [Craw Wurm](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm) was a powerhouse.
 
-![](http://media.wizards.com/2014/events/gppor14/IMG_5092.JPG)
+![](https://i.ormos.uk/72/cb/72cbac38af71030987e421ba614fe38b611d66fb4a42ec0f4718e2d55cf9eee9.jpg)
 
 *The Kaechs. Randy, 16-year-old Stone, and 13-year-old Richy.* 
 

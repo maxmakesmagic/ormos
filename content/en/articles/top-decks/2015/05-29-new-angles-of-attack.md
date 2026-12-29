@@ -342,15 +342,15 @@ This is the deck that goes deepest (which pleases the God of the Sea). I've talk
 
 There are a few different synergies at play here.
 
-![](http://media.wizards.com/2015/images/daily/TD20150559_MasterThassa%202.png)
+![](https://i.ormos.uk/74/42/74429fbd60a74709440de5a7c56f0a160b8622ae755447536119f9aae7f1fee5.png)
 
 [Master of Waves](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) and Thassa aren't a combination themselves, but they both reward you for doing the same thing, which is accumulating as many blue mana symbols as possible. [Shorecrasher Elemental](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shorecrasher+Elemental) is the biggest help here, but all the one-mana 1/1's also contribute, as do cards like [Military Intelligence](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Military+Intelligence) and [Bident of Thassa](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa). [Master of Waves](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) is one of the most powerful cards that isn't being played, and this deck gets to take advantage of that.
 
-![](http://media.wizards.com/2015/images/daily/TD20150559_MilitaryBident.png)
+![](https://i.ormos.uk/a1/e5/a1e5487b6557e61b85203868d275dc2548a9cd9a58f03a243ef30b6d4ab642c4.png)
 
 These cards do the same thing, which is reward you for attacking with the dorkiest creatures imaginable. Cheap creatures like [Ornithopter](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) and [Gudul Lurker](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gudul+Lurker) play perfectly with all the card-drawing enchantments, and once you have a steady stream of cards, you get to assemble all the combos. It's crucial to have lots of ways to use these trinket-y creatures, because multiple different aspects of the deck require them and you don't want to end up with a hand full of Lurkers, Sirens, and [Ornithopter](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter)s without a way to use them.
 
-![](http://media.wizards.com/2015/images/daily/TD20150559_EnsolOrnDark.png)
+![](https://i.ormos.uk/f6/b6/f6b618f979061d92800d7889c74e64bd93f2fc5a04da7b117919be31b37c3f2a.png)
 
 The last main theme going on is [Ensoul Artifact](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) + sweet artifacts. You already have all these [Ornithopter](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter)s floating around, so you might as well toss in some [Darksteel Citadel](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel)s and [Springleaf Drum](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)s and go off, right? Ensoul gives you a 5/5 hasty threat that sometimes is flying or indestructible, and even adds to devotion. This combo, like the rest, takes cards that don't do a ton on their own and makes them very powerful. Throw enough combos like this at the wall, and some have to stick (is the theory).
 

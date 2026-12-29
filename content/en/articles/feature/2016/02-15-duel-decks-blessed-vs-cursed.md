@@ -80,13 +80,13 @@ I decided to keep a land-light hand because it contained both of the Blessed dec
 
 In short order, we both had formidable board states built up, with my growing army of Human tokens (courtesy of [Gather the Townsfolk](https://web.archive.org/web/20160215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Townsfolk) and [Increasing Devotion](https://web.archive.org/web/20160215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Devotion)) glaring suspiciously at Gerritt's motley crew of monstrosities. Apparently this one brave and prolific farm family was responsible for supplying almost the entire militia for our beleaguered town.
 
-![](http://media.wizards.com/2016/images/daily/FEAT20160215_Humans.png)
+![](https://i.ormos.uk/bc/dd/bcddd216e49ab2f32021f6c1f5803342a455fd10b1e887a208796212dd284dd8.png)
 
 The flaw in this plan was exposed in spectacular fashion when Gerritt cast [Sever the Bloodline](https://web.archive.org/web/20160215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sever+the+Bloodline), exiling every last one of my brave septuplets—even the one that had been given counters by an [Elder Cathar](https://web.archive.org/web/20160215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Cathar)! The Zombies feasted on my undefended brains for a couple of turns before I could recover.
 
 I'd worked hard to rebuild my defenses, even recruiting some Angels and Spirits, when Gerritt dropped this terrifying creature:
 
-![](http://media.wizards.com/2016/images/daily/XDYPL1NpHW.png)
+![](https://i.ormos.uk/b9/e7/b9e7d2eaaf84b3f5470d971550c56a06d3b7edc27028bc6d8c41b1e5ac004c4b.png)
 
 It was a risky play, as his graveyard was empty at the time, and the brand-new delirium mechanic requires four different card types in the graveyard. But amazingly, the four cards Gerritt milled comprised a land, a creature, an instant, *and* a sorcery, giving him delirium and removing the downside from the Demon. Yikes!
 

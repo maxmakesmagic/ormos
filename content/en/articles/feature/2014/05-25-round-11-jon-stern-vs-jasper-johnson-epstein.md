@@ -67,7 +67,7 @@ Coming into the event Canadian Jon Stern has 32 Pro Points, being virtually lock
 
 The match-up turned out to be between two Green drafter. But where Jon Stern had White to complement his, Johnson-Epstein was on Green/Blue, featuring two copies of [Hero of Leina Tower](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Leina+Tower), plenty of other heroic creatures and cheap spells to trigger them like [Stratus Walk](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Walk), [Fate Foretold](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Foretold) and [Aspect of Hydra](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspect+of+Hydra). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r11_stern.jpg)
+![](https://i.ormos.uk/12/0e/120ebcb1f6cc2e825cf55a1ad793d9b4fbebc3dee45988ba79ddb0950d003e5b.jpg)
 
 *Jon Stern* 
 
@@ -83,7 +83,7 @@ Game one turned out to be a battle of rivaling Heroes. As Stern kept an awkward 
   
  Between games both players brought in a copy of Hunt the Hunted, Johnson-Epstein also opting to switch his [Ravenous Leucrocota](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Leucrocota) for a [Staunch-Hearted Warrior](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staunch-Hearted+Warrior), which could be nice with the green mirror breaker. Jon Stern also brought in [Nylea's Presence](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Presence) and the [Hour of Need](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Need) that he originally sidelined. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r11_epstein.jpg)
+![](https://i.ormos.uk/ab/ec/abec6c26115091b6c7b25261a36404c8a0304ffb9bfb4001150d24d20b134e6d.jpg)
 
 *Jasper Johnson-Epstein* 
 

@@ -88,7 +88,7 @@ render_recovery: []
 
 If you're just reading this and are currently not tuned in to the [*Magic* Twitch Channel](http://www.twitch.tv/Magic/)…
 
-![](http://media.wizards.com/2015/images/daily/Logo_ProTour_DTK.png)
+![](https://i.ormos.uk/7f/d7/7fd756ebb45daeb5ef040ef02deff45f3a7b68aa54f9f2513ced442beecad965.png)
 
 …then you're late! Day One of Pro Tour *Dragons of Tarkir* is in progress right now! Head on over there to watch coverage of Day One, and be sure to write down a reminder for Saturday and Sunday, because this is a three-day spectacle! Coverage for Saturday and Sunday will begin at 9 a.m. local time (CET)/12 a.m. PT/3 a.m. ET/7 a.m. GMT, so don't miss it!
 
@@ -96,7 +96,7 @@ You can also head over to the [coverage page](/en/articles/event-coverage/undate
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/vsl_playoff_s2_slide.jpg)
+![](https://i.ormos.uk/e1/8e/e18ee39fd27cda60e270f33ff7de70e39ca38480b1f68a8c528a50cfd72c2930.jpg)
 
 And after the Pro Tour, the playoff action for the [Vintage Super League](http://vintagesuperleague.com/) gets underway! This week will feature a showdown between the third seed in the Top 4, Eric Froehlich, and the fourth seed, Randy Buehler.
 
@@ -106,6 +106,6 @@ Tune in to the [*Magic* Twitch Channel](http://www.twitch.tv/magic) Tuesday, Apr
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 Pro Tour host Rich Hagon never slows down. Not even when he's got a Pro Tour to tend to! He'll be back on Wednesday, April 15, following the Pro Tour at 8 a.m. PT/11 a.m. ET/3 p.m. GMT as he is every week to host [Downtime](http://www.twitch.tv/mtgrich), the interactive *Magic* show with news, guests, games, and more!

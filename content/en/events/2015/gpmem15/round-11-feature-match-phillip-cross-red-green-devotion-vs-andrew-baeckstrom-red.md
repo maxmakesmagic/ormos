@@ -92,7 +92,7 @@ Polukranos crashed into a Satyr token and 4/4 Hydra, and Cross began building hi
 
 “I'd say the mirror comes down to Xenagos beatdown very often,” Baeckstrom said. Cross agreed as he flipped through his sideboard.
 
-![](http://media.wizards.com/2015/events/gpmem15/gpmemphis15-Day2Rd11Baeckstrom.jpg)  
+![](https://i.ormos.uk/80/1e/801e961b8fc620de5138a17a4d68bc6e8d4532ad739e89068e594155995d778d.jpg)\
 *Andrew Baeckstrom looked to put his world-class practice to work in Memphis.* 
 
 The second game was another run of [Voyaging Satyr](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr)s for both sides, though Baeckstrom broke out some removal for Cross's early mana ramping. Baeckstrom, going first, had the edge in production first, and used it for [Whisperwood Elemental](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental).
@@ -105,7 +105,7 @@ The third game was similar to the first two, with mana-makers arriving early on 
 
 Trading haymakers back and forth, Cross found a much larger [Genesis Hydra](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) to take a commanding lead on mana: Baeckstrom was still stuck on just two lands, though [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) kept him in it by giving him a second [Whisperwood Elemental](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental).
 
-![](http://media.wizards.com/2015/events/gpmem15/gpmemphis15-Day2Rd11Cross.jpg)  
+![](https://i.ormos.uk/36/ca/36ca277abf7216616c194761c6d0f0540c2536ce53c0017c58d546248dce2ff1.jpg)\
 *Phillip Cross was looking for the breakthrough his opponent Baeckstrom had in Louisville two years before.* 
 
 [Shaman of the Great Hunt](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Great+Hunt) was Cross's next move, followed by [Xenagos, the Reveler](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler). With nine creatures in play, Cross went off with Xenagos's first ability: [Polukranos, World Eater](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater), drawing cards, and making monstrous by putting *thirteen* +1/+1 counters on his legendary Hydra. 

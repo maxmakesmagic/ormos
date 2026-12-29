@@ -56,7 +56,7 @@ It's the first time Till Riffert and José Rodriguez Pozo have advanced to the T
 
 We should also mention that Rodriguez' nerves had seemingly gotten the better of him in the previous round; he went as far as apologizing to his opponent Andrew Devine when they both shuffled up after the match. None of that might be remembered in case Rodriguez Pozo puts on a great show now, so let's head straight into the first game between these players.
 
-![](http://media.wizards.com/2014/events/gpmad14/rodriguez-pozo-game-1.jpg)
+![](https://i.ormos.uk/3a/16/3a16f7dacb0153fec191ac1064574633c9d55de6c028363a2a99d7c7e698b05e.jpg)
 
 *Rodriguez Pozo appeared a little battle-scarred after two long days of intense competition!*
 
@@ -68,7 +68,7 @@ Austria's Immanuel Gerschenson was able to eliminate Kevin Grove in his quarter-
 
 Let's not forget Ricardo van den Bogaard who was playing one of the most unique decks we've seen this weekend. It was making heavy use of [Through the Breach](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) and [Summoning Trap](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap) to accelerate into [Primeval Titan](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) and Emrakul, the Aeons Thorn. He had to go up against his "neighbor" Steffen van de Veen and he also won in a convincing 2-0 fashion.
 
-![](http://media.wizards.com/2014/events/gpmad14/gerschenson-game-1.jpg)
+![](https://i.ormos.uk/36/41/36411df6e857f136e6fe14ec3ddd04c25a51c94b3df9508925f0ce365e0e4bc9.jpg)
 
 *Immanuel Gerschenson was wasting no time and coming out strong!*
 
@@ -76,7 +76,7 @@ Gerschenson found enough early aggression in a [Delver of Secrets](https://web.a
 
 # Games 2
 
-![](http://media.wizards.com/2014/events/gpmad14/game-2-riffert-rodriguez.jpg)
+![](https://i.ormos.uk/56/56/56563eceeaccab3c8b80d2421b04637be4a5ed6e4cb0e443a3fa2742c209e3f4.jpg)
 
 *Rodriguez Pozo had a promising start in the second game!*
 

@@ -175,7 +175,7 @@ Play three rounds in a Convention Event and earn up to nine booster packs plus a
 
 *NOTE: Each event has a cap of 56 players, and unused Mythic Event Tokens will be removed from accounts once All Access for that convention ends.*
 
-![Xanathar Avatar](https://media.wizards.com/2021/images/daily/Xanathar.JPG)![Demelich promo](https://media.wizards.com/2021/images/daily/Demelich%20promo.JPG)
+![Xanathar Avatar](https://i.ormos.uk/ab/5e/ab5eec87c13eb3f8c3708e0e57a926d38b085e166a92ad0b5fb795317133ea17.jpg)![Demelich promo](https://media.wizards.com/2021/images/daily/Demelich%20promo.JPG)
 
 If you win three matches in a single Convention Event, you will earn a Wizards Ticket good for entry into the **Convention Series Championship** on Saturday, January 1. Full prizes at posted at the Pastimes link—the winner of that event will receive four digital sets of every Modern-legal set on *Magic Online*! In addition, the Top 8 each walk away with at least one digital set of Modern, and booster prizes extend down to 64th place. *(You can earn multiple Wizards Tickets as prizes over the four conventions, but you will only get to enter the Championship once.)*
 

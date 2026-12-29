@@ -58,7 +58,7 @@ The player with the most points from only Grand Prix events wins the race and qu
 
 Three players in the running are here at Grand Prix Pittsburgh, along with Tomoharu Saito at Grand Prix Taipei. First-ranked Seth Manfield, sixteenth-ranked Reid Duke, and multiple-time Grand Prix winner Brian Braun-Duin are all vying for this coveted spot.
 
-![](http://media.wizards.com/2016/events/gppit16/pitt_%2816%29-Reid-Duke,-Brian-Braun-Duin,-%281%29-Seth-Manfield.jpg)
+![](https://i.ormos.uk/f9/25/f925f3b80d77c364c6af449a98807ec7f60d1ce0652d95a12e7d23781a069542.jpg)
 
 Each of them spoke with reverence to the honor. “I really like the slot. It's the way for people to qualify for Worlds who aren't Platinum.” Manfield said. “Grand Prix are the tournament series I play the most. To be able to say that you're the best player of the year at Grand Prix is a big honor.”
 
@@ -68,7 +68,7 @@ Manfield himself is actually behind the others, but for him, because he will be 
 
 Reid Duke is in a similar position. Though he has earned enough total Pro Points to have a strong shot at the World Championship anyway (through the “At-Large” qualifier), that hasn't changed what this title would mean to him.
 
-![](http://media.wizards.com/2016/events/gppit16/pitt_GP-Master---Reid.jpg)
+![](https://i.ormos.uk/91/ad/91adb27c5a33cd2e5c2211beeb35611c5f073cd3395852f3e6117b3ce73c106f.jpg)
 
 “It's rewarding. I've worked hard each year; I'm always trying to show up with the best deck, and to play my best,” Duke said. Being able to reward that resolve is what makes the Grand Prix title so special.  
   
@@ -84,7 +84,7 @@ For all of these stalwarts, the Grand Prix Master means something more than just
 
 “I'm not like Reid or Owen or Brad—in the Player of the Year race every year ... But one thing I do better than most Magic players in the world is work. I work hard at this game.” Braun-Duin has commit himself fully, and his determination has certainly been paying off.
 
-![](http://media.wizards.com/2016/events/gppit16/pitt_GP-Master---BBD.jpg)
+![](https://i.ormos.uk/6a/81/6a8132fefabffd360174af6070e7378b1d56279265d08a231b3b6c7c447c0245.jpg)
 
 “You know, all year I travel around the world for this. And a lot of times it's frustrating.” He continued, about the Grand Prix Master title, “It's great to know that all that would, you know, mean something.”
 
@@ -96,7 +96,7 @@ But this race has given him a big boost. He was unexpectedly vaulted near the to
 
 Earning an invite to the World Championship his way would be a testament that he can get to that next level. That maybe he is ready to compete with the best. He said he knows he'd be a huge underdog at the event, but quite frankly so is most everyone there.
 
-![](http://media.wizards.com/2016/events/gppit16/pitt_GP-Master---Seth.jpg)
+![](https://i.ormos.uk/6d/72/6d72b44324568e103669c9ccfd7675c2efb23611268bf641db4be1a78633f2c1.jpg)
 
 As we talked, Braun-Duin was grinning ever wider. I told him he looked excited.
 

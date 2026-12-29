@@ -91,7 +91,7 @@ But in *Mirrodin* Limited, and now in *Scars of Mirrodin* Limited*,* you get sub
 
 For example, Carapace Forger, from the *Scars of Mirrodin*[Visual Spoiler](https://web.archive.org/web/20100914000000/https://magic.wizards.com/en/articles/archive/limited-information/to%20http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler), is a card that really excites me. For two mana you get a 2/2 creature, which is not a bad deal at all. If I need to, I'm always willing to put a [Runeclaw Bear](https://web.archive.org/web/20100914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) or two into my deck to help fill out my curve. The only problem with [Runeclaw Bear](https://web.archive.org/web/20100914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) is that if you draw them later in the game, you are probably going to feel pretty underwhelmed as you stare at your generic 2/2.
 
-![](http://media.wizards.com/images/magic/daily/li/li108_twocards.jpg)  
+![](https://i.ormos.uk/b0/d0/b0d0cc6c10380950943f74386e54cdecc0cc40abfdebf3194a7be0b415e2bcd4.jpg)
 
 But Carapace Forger doesn't suffer from that problem. As long as you have three artifacts on your side of the board, your Elf Artificer will become a pretty fierce 4/4 creature.
 
@@ -101,7 +101,7 @@ Killing them Softly
 
 A lot of the *Scars of Mirrodin* cards that have been previewed so far definitely emphasize the set's artifact theme. But that doesn't mean that you can, or should, focus exclusively on artifacts when you are playing *Scars of Mirrodin* Limited. 
 
-![](http://media.wizards.com/images/magic/daily/li/li108_lsdaosudme2.jpg)  
+![](https://i.ormos.uk/12/eb/12ebc5b7124333eca7add74f50e61f5f5ccea01d78c53bef268bf28f161e6e8a.jpg)
 
 Even if you can put together an extremely powerful artifact-heavy metalcraft deck, you are going to want to pick up some tricks and removal spells so you have some room to maneuver, and the ability to deal with your opponent's most powerful cards.
 
@@ -155,7 +155,7 @@ The fact that Skinrender has two black mana in its casting cost means that it wi
 
 But how big of a deal will that actually be in the artifact-heavy world of *Scars of Mirrodin*?
 
-![](http://media.wizards.com/images/magic/daily/li/li108_dmtgjduia93k.jpg)  
+![](https://i.ormos.uk/9a/ea/9aeacf8a4ad27fa5077513c18b8ccd338c3d3535cf8ca3037be9d5c5de3a86c9.jpg)
 
 We need to see more of *Scars of Mirrodin* before I can safely say how much colors will matter. If the set is loaded with playable artifacts at common and uncommon, it might not matter too much which base colors you choose. In that case, you might be able to simply pick the color pair (or trio) that offers you the best bombs and go from there, switching colors in pack two with the greatest of ease.
 

@@ -142,7 +142,7 @@ When is a two-of not really a two-of? When it's a split!
 
 As I mentioned in Three's Company, a split is a deck building technique used to create diversity in your deck's options. If you're picking between two removal spells with a restriction, for example, you may want to play two of each.
 
-![](http://media.wizards.com/2016/images/daily/BB20161013_Split_2.png)
+![](https://i.ormos.uk/0d/ad/0dad37497f5ca56076553d2b9ea02ba6876ae2fe1f7bce99eb5c2d4e418d9d4a.png)
 
 Often, it's better to draw one of each than two of the same card. If they play an [Anafenza, the Foremost](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), you're going to prefer to have the [Smother](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother). If they play an [Archangel Avacyn](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn), you're going to prefer having the [Ultimate Price](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price). Having a greater variety—when appropriate for the metagame—helps you deal with the right threat at the right time.
 
@@ -164,7 +164,7 @@ One option is to set the Gearhulks aside, and just forgo them for this event. Bu
 
 It's a bit of a meta thing to do, but if your goal is to give yourself the best chance while reducing risk, the halfway point is always an option to consider—though far from automatically always the right one.
 
-![Torrential Gearhulk](http://media.wizards.com/2016/images/daily/cardart_KLD_Torrential-Gearhulk.jpg)
+![Torrential Gearhulk](https://i.ormos.uk/4c/a6/4ca6702ac83a5ac93a85bd9c5247d012741d0dba95169b5d80d59ad762d633b5.jpg)
 
 [Torrential Gearhulk](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) | Art by [Svetlin Velinov](https://web.archive.org/web/20161013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 

@@ -143,7 +143,7 @@ One final change with this release is that the new build will be coming out on T
 
 *Jumpstart: Historic Horizons* follows the same basic flow as prior *Jumpstart* events, where you select one packet from a choice of three, select a second from a choice of three, and combine them together to make a 40-card deck. But there are several tweaks we've been able to make since this is a digital-only take on *Jumpstart*.
 
-![J21 event screen](https://media.wizards.com/2021/images/daily/J21%20Event%20Screen_jf77dfh.jpg)
+![J21 event screen](https://i.ormos.uk/5f/b8/5fb877579bab848169de733d79cb5012859152d4a782caa9091a027bcb85c5ec.jpg)
 
 Overall, we wanted to ensure that players see more variety to keep the experience interesting and surprising. Multicolor packets have been added into the mix, so you can build more varied decks. Packet selection is more intelligent now, so when you are given your three options to pick from, you should get a good mix of colors with monocolor and two-color packets. We're also keeping track of all the packets you've selected to make sure that at least one you're offered is something you haven't selected in a past run.
 
@@ -217,7 +217,7 @@ We will continue to offer the Standard Brawl queue as normal, and it will stay a
 
 On that note, it's a good time to remind you [that rotation and Renewal are just around the corner](/en/articles/mtg-arena/2021/07-02-renewal-for-mtg-arenas-2021-standard-rotation), arriving in September with the release of *Innistrad: Midnight Hunt*. When that set is released, Standard will consist of the Standard sets released from *Zendikar Rising* forward.
 
-![rotation](https://media.wizards.com/2021/images/daily/DYebfwBDFE.jpg)
+![rotation](https://i.ormos.uk/ba/23/ba23f802ca76c54d8cd14e6011c661a89266faae072a8261209036aede6d3305.jpg)
 
 With this release, you'll see an in-game pop-up explaining a bit about rotation, as well as the Renewal egg in your profile. If you've logged in sometime before rotation, you'll have some fun Renewal surprises to enjoy when *Innistrad: Midnight Hunt* lands in September. We will also be adding notifications when buying packs or crafting cards from sets that will be rotating soon, in case you want to focus your collection on cards that will remain legal in the new Standard environment.
 

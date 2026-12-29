@@ -68,7 +68,7 @@ We've got some big news for *Magic* lovers on Twitch as well as one big reminder
 
 Our savviest of Twitch followers may have noticed a small modification to the schedule on our *Magic* Twitch Channel:
 
-![](http://media.wizards.com/2015/images/daily/magic2_twitch_red.jpg)
+![](https://i.ormos.uk/55/b7/55b7f09855d804fc0c453348da5ffa862c603d71b5f407b78b405ab01754762b.jpg)
 
 Frequent viewers of *Magic* on Twitch may recall occasional overlaps between Grand Prix taking place on the same weekend. Typically, this was handled by the first event to start being hosted on the official *Magic* Twitch channel, and then the other event would begin on [GGsLive](http://www.ggslive.com/), and then move over to the official *Magic* Twitch channel after the first event wrapped up for the day.
 

@@ -81,7 +81,7 @@ We already previewed the Disdainful Stroke for February, complete with sweet alt
 
 ![](http://media.wizards.com/2014/images/daily/0002_EN_FNM.jpg)
 
-![](http://media.wizards.com/2014/images/daily/cardart_disdainfulstroke_prm.jpg)
+![](https://i.ormos.uk/5f/3f/5f3f586fdb0d29d303b337e3d891f84dbf9f69a835e9da10ffb1a5cd852fa4c9.jpg)
 
 Disdainful Stroke Promo | Art by [Svetlin Velinov](https://web.archive.org/web/20141231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Svetlin%20Velinov%22%5d)
 
@@ -91,6 +91,6 @@ Which brings us to Hordeling Outburst, the March FNM promo card. This one even m
 
 ![](http://media.wizards.com/2014/images/daily/EN_9wl8exxaol.png)
 
-![](http://media.wizards.com/2014/images/daily/8yva236fns_cardart1.jpg)
+![](https://i.ormos.uk/2c/26/2c26d995ba6aa47f2853301c47505880924f5d0e98a0b5d03fa6810e20f40a18.jpg)
 
 Hordeling Outburst Promo | Art by [Zoltan Boros](https://web.archive.org/web/20141231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zoltan%20Boros%22%5d)

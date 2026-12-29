@@ -110,7 +110,7 @@ Lots of *Magic* will be on Twitch this weekend. Let's go down the list of things
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Copenhagen-Black%202.png)
+![](https://i.ormos.uk/9a/f5/9af5692bb3c2652b5b9ffa1765a7105b199d764096f8ecdea90c2ad2d111609c.png)
 
 First up is [Grand Prix Copenhagen](https://web.archive.org/web/20150619000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-copenhagen-2015), this weekend's source for Modern action. Copenhagen represents Europe's Modern Grand Prix for the month of June, following up last weekend's Grand Prix Charlotte. Following last weekend's seven different archetypes in the Top 8, and a win with Michael Malone's Elves deck, what Modern concoction will rise to the top this weekend?
 
@@ -118,7 +118,7 @@ Join Riley Knight, Simon Görtzen, Tim Willoughby, Rich Hagon, Steven Leeming, a
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Providence-Black%202.png)
+![](https://i.ormos.uk/9a/90/9a908b8c730ea91006ccfe6988e7d0dd901f15f6b526f1ddaff84a3fed1528ad.png)
 
 Also going on this weekend is [Grand Prix Providence](https://web.archive.org/web/20150619000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-providence-2015), a two-day Standard tournament that showcases the format for the first time in about a month at the Grand Prix level. What decks will emerge triumphant at the end of this weekend? And as players pick up those last-minute Professional Points for the 2014–15 Premier Play season, who will lock up their goals in the [Pro Tour Players Club](https://web.archive.org/web/20150619000000/http://magic.wizards.com/en/content/pro-players-club)?
 
@@ -126,7 +126,7 @@ Join Marshall Sutcliffe, Randy Buehler, Briand David-Marshall, Rashad Miller, Ri
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/VG20150619_SSLGraphic.jpg)
+![](https://i.ormos.uk/9c/a6/9ca6715a36fe83f7a87832c12d22ed3845d7196fe9a9f7bf0754de9c7be0ecfa.jpg)
 
 The eight weeks of Standard Super League season action have come to a close, and a cut to the Top 3 players has taken place! While Owen Turtenwald leads the standings as first seed, a major upset from Josh Utter-Leyton cemented him in third place, right behind second seed Tom Ross.
 
@@ -138,7 +138,7 @@ Join Randy Buehler and Luis Scott-Vargas for what is sure to be an epic set of *
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 The [StarCityGames.com Open Series](http://www.starcitygames.com/pages/scgop/open_series) makes a stop in [Indianapolis](http://www.starcitygames.com/events/200615_indianapolis_fact_sheet.html) this weekend, where players will be bringing their best Standard decks for the two-day tournament.
 
@@ -146,6 +146,6 @@ Join Patrick Sullivan and Cedric Phillips for two days of live coverage from Ind
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 And, as always, you can catch the hilarious and cheeky *Magic*-and-more antics of Pro Tour host Rich on Downtime, the show made to fill downtime, every Wednesday at 8 a.m. PT/11 a.m. ET/3 p.m. UTC on the[MTGRich Twitch channel](http://www.twitch.tv/mtgrich).

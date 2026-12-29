@@ -288,7 +288,7 @@ With four Glimmerposts, four Kessig Wolf Runs, four Inkmoth Nexuses, plus even m
 
 The other major super cool thing going on in this deck is unlucky out of the sideboard. *Thirteen* unlucky! Blasphemous Act, upon first glance, seems like it should be prohibitively expensive... Until you realize this is a card that is designed to mess up lots of creatures. An opponent playing White-Blue Humans or Green-White Tokens will often have tons of little guys on the battlefield (plus, your creatures help set up the discount). Generally, Blasphemous Act will often be comparable to Slagstorm or Day of Judgment in terms of cost; and, long story short, ka-pow. Thirteen damage is enough to take down almost every reasonable creature in the format.
 
-![](http://media.wizards.com/images/magic/daily/td/td168_blasphemousact.jpg) 
+![](https://i.ormos.uk/53/a9/53a967d8675aff8c65ef485fcfbc252eec40f7dcdeed89b273d5179e9201e8a6.jpg)
 
  Blasphemous Act | Art by [Daarken](https://web.archive.org/web/20111110000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daarken%22])
 

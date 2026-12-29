@@ -246,7 +246,7 @@ What creature type to choose? First I had to figure out which creature type real
 
 Constructs, more accurately. Lots of Constructs like to mess around with +1/+1 counters, the godly trinity being Pentavus, Triskelion, and their awkward child Triskelavus. Spincrusher happens to be an easily unblockable Construct and thus a nice bloodthirst enabler. Mindless Automaton loves the extra counters as well.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl154_3Cards1.jpg) 
+![](https://i.ormos.uk/7a/bf/7abfe94cb3fdbf695082a8e8aa7dd38577e04f24915d673ffd6ea762239b2781.jpg)
 
   
 
@@ -312,7 +312,7 @@ This deck itself is a pretty wonky collaboration between Vampires and Constructs
 
 Next, I thought I would take a look at actual *Guildpact* cards with bloodthirst, as the ***Magic** 2012* candidates for Johnny dry up quickly past Bloodlord of Vaasgoth.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl154_rabble.jpg) 
+![](https://i.ormos.uk/85/da/85daf6be8fd385a7e49d8afe3d8d50c5cbf17e281a8521744e66977c7929d657.jpg)
 
   
 
@@ -389,7 +389,7 @@ Whenever I hit bottom, I wind up staying there for an ugly span of days. Er, whe
 
 I love names, and they usually deliver a touch of randomness to my articles whenever I endeavor down this deckbuilding path. Who knew I would be building an updated Ogre and Demon deck today? Certainly not me.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl154_bloodthirsty.jpg) 
+![](https://i.ormos.uk/51/29/5129f8bfbdd4ebdf28d30b4ef2c9c8d99b58dccf5db048f26f02dce0bb5995aa.jpg)
 
   
 
@@ -466,7 +466,7 @@ Now to end the column on a friendlier note. After a hiatus of contests, I'm plea
 
 Pick two collector numbers. (The collector numbers can be found near the bottom of each **Magic** card, right before the slash (that isn't in the power/toughness box).) Build a deck using only those two collector numbers. For special notice, use only one collector number.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_number.jpg) 
+![](https://i.ormos.uk/4f/c6/4fc60ad34b94672bada583c7d9e949708fd9dad3ccf4542f5571d10893bd6c5d.jpg)
 
   
 
@@ -474,7 +474,7 @@ Pick two collector numbers. (The collector numbers can be found near the bottom 
 
 Pick a word, from three to five letters long. Build a deck about that word, using only cards beginning with one of the word's letters. (So, if my word is WATER, I can only use cards whose title begins with W, A, T, E, or R.) Basic lands CAN still be used. (So I could still use Islands.) All the letters in your must be represented in your deck, and the deck you build has to have something to do with the word you chose.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_water2.jpg) 
+![](https://i.ormos.uk/6b/8d/6b8d1c3e0ba5ce384bd42e945ec1c4ab1ee1d324cfafac0ef697e4db1b849aa1.jpg)
 
   
 

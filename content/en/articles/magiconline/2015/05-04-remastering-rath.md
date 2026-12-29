@@ -80,7 +80,7 @@ The goal for this expansion symbol was to combine the three *Tempest* block expa
 
 This image that I got from R&D’s art team might help you see it. And once you see it…
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img1.jpg)
+![](https://i.ormos.uk/cb/5e/cb5ee4d20436b7b00128fcf3a9cd1dfa7e2ff936948790b658039b1d8151e595.jpg)
 
 …you’ll never un-see it. Them. It. You know what I mean.
 
@@ -124,31 +124,31 @@ Previously on *Magic Online*, [Cataclysm](https://web.archive.org/web/2015050400
 
 So let’s walk through it. I’ll be using a testing tool called “Avatar of Congress,” which allows me to set up board states both to test interactions and interfaces as well as to create illustrative walkthroughs like this one.
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img2.png)
+![](https://i.ormos.uk/7c/b7/7cb79ac4e6ac1b9cccd2f695f3e186df3df055843e7bf536883b87bbac956e99.png)
 
 A reasonable board state for a test game.
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img3.png)
+![](https://i.ormos.uk/d4/a0/d4a076255efefdb2edbf73be3407fdc98e25e8e4c688441ba69372a93041a2f2.png)
 
 Note the prompt box text: “Choose from among permanents you control an artifact, a creature, an enchantment, and a land. *(Click Done to sacrifice the rest.)*” That Done button text informs you that the spell won’t be automatically resolving and gives you a hint at what’s coming. I know that I want to save my [Sundering Titan](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan) and [Mutavault](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), so I’ll click those.
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img4.png)
+![](https://i.ormos.uk/0e/54/0e54ccd9b569a4e56d4959e5b2324581e08122f6c812de0f7b9676d407719976.png)
 
 The red glow on the cards indicates that I’ve chosen them. And the Done button appears now, because this is a legal set of permanents to choose: the [Sundering Titan](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan) is my artifact, the [Mutavault](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) is my land, either can be chosen as the creature, and there’s no enchantment to choose.
 
 Still, there are permanents on the battlefield I can click. What if I click my [Dragon Bell Monk](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Bell+Monk)?
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img5.png)
+![](https://i.ormos.uk/4e/ff/4effcc75884f86a57964354d7f4d6519b184e3b961b8255514210bee43073cb7.png)
 
 The current choices are still highlighted in red, but the Swamps are now dimmed. After all, I can’t choose them now. If the [Dragon Bell Monk](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Bell+Monk) is chosen as my creature, then the [Mutavault](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) has to be my land, and the [Sundering Titan](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan) has to be my artifact. Clicking Done now will let [Cataclysm](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cataclysm) resolve, and I’ll sacrifice those Swamps. Except I’m not quite done yet.
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img6.png)
+![](https://i.ormos.uk/e1/c4/e1c429a31bf4d33ade454c2fbc8906ddba3dfc3e78f7d38e3d34250615a14607.png)
 
 I clicked on the [Dragon Bell Monk](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Bell+Monk). I really don’t care about it. I clicked on a Swamp, and now the other Swamps and the Monk are all dimmed. Here, the Swamp is my land, the [Mutavault](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) is my creature, and the [Titan](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=212631) is my artifact. 
 
 I click Done now, and the spell resolves.
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img7.png)
+![](https://i.ormos.uk/64/53/6453f662d2ebbd4de06e69e5ee85c728d036ed68e6739118f9f064f55810a0bd.png)
 
 Now I’ve sacrificed everything that wasn’t part of that selection process.
 
@@ -168,21 +168,21 @@ Casting this card used to be a misleading experience. You were asked to choose a
 
 Now, though, it’s clear. Let’s walk through this one too.
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img8.png)
+![](https://i.ormos.uk/e0/0f/e00ffe362f651c18b8c95a7be062d5a6aec8dfc57f5ed61c5c9e8a2d56422b7f.png)
 
 I’ve just cast [Bestial Menace](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bestial+Menace), so I have a few creature tokens on the battlefield to target. This is a complex process, so the prompt box gives me helpful instructions here in the reminder text: *(Click a creature or player to target it, then use the arrow buttons to choose how much damage will be dealt to each target.)*
 
 Great, so I’ll click each of the creatures once.
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img9.png)
+![](https://i.ormos.uk/f3/5b/f35b2c2b3859154f5fb588e789fdec2b92f2b2d2fb10cd06094911ae271d0d02.png)
 
 Next I’ll update the damage I’d like to deal, to be sure to kill them all.
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img10.png)
+![](https://i.ormos.uk/64/38/64387eb1214bd955828e045c66b30af96ce7cfccf7716b1990b9e9d575bf5f17.png)
 
 And let’s say that I changed my mind about killing the Wolf token. One click, and I see this.
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img11.png)
+![](https://i.ormos.uk/f5/8e/f58e9d3f5fcabe4d6343b61b2874eb13e9451df4879cf31abc231d9d6d8f5a06.png)
 
 And once I click OK, the spell resolves and only the Wolf is left on the battlefield.
 
@@ -200,7 +200,7 @@ I started playing with losing to this card in high school when I worked at my lo
 
 Far and away, the most common use for a player to activate a [Cursed Scroll](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) is to name a card in his or her hand to try to get that damage. So we’ve updated the way that [Cursed Scroll](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) works now, and I’ll let the reminder text speak for itself here:
 
-![](http://media.wizards.com/2015/mtgo/R&D_TPR_img12.png)
+![](https://i.ormos.uk/a0/ab/a0ab8efec3eb887708f68a46350efd1ec510b5029834af91fcd09a07c4812dbb.png)
 
 Now, you’ve always been able to start typing a card name to scroll right to it on lists like that. Anything that has you naming a card, creature type, etc. works like that. It’s one of those features, though, that we didn’t do a great job advertising. Now the prompt box reminds you of this when you’re naming cards, and hopefully it’ll be more clear to people that they can save some time.
 

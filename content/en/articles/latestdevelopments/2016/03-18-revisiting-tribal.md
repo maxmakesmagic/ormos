@@ -65,7 +65,7 @@ As we began work on *Shadows over Innistrad*, we knew that because the set was g
 
 To be sure, there were some tribal themes in *Innistrad*, but there was much more in *Dark Ascension*. I personally believe the Limited environment in particular was a little less fun when so much of the power was in the tribal cards in *Dark Ascension*, especially because of how similarly they played. While the tribes felt very different from one another in *Innistrad*, some of that was lost in the transition to *Dark Ascension*.
 
-![](http://media.wizards.com/2016/images/daily/cardart_DKA_Drogskol-Captain.jpg)
+![](https://i.ormos.uk/62/01/6201d523201618a1668b997682695be2e6b9159f8eadf21a4d976e1070075a38.jpg)
 
 [Drogskol Captain](https://web.archive.org/web/20160318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain) | Art by [Peter Mohrbacher](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter+Mohrbacher%22%5d)
 
@@ -75,7 +75,7 @@ Because the set only had 40 uncommons and there were four of these tribal lords,
 
 The main problem with these cards is they all encourage the same deck, which isn't ideal. You play out a lot of creatures of one tribe, cast the lord, then attack for a lot. I mean, it works. It was how our parents did it, and how our grandparents did it, but it wasn't as interesting as I think it could have been.
 
-![](http://media.wizards.com/2016/images/daily/LD20160318_Captains.png)
+![](https://i.ormos.uk/a6/dd/a6dd85a8d468f9314ba7e8cf4988847d9d8d680c4eb08cad9026ca4914310b94.png)
 
 *Our great-grandparents, meanwhile, paired [Lord of Atlantis](https://web.archive.org/web/20160318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) with [Merfolk of the Pearl Trident](https://web.archive.org/web/20160318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+of+the+Pearl+Trident) and nothing else. And they liked it.* 
 
@@ -87,7 +87,7 @@ When *Shadows over Innistrad* got to development, the big question was just what
 
 In the end, we wound up going for a level somewhat between *Innistrad* and *Dark Ascension*, where each tribe has two common tribal rewards that are not very strong, and some uncommon and rare tribal rewards with more power in them. The goal was to let people draft decks that are tribal, but to not make every deck in the allied color pairs into tribe-matters or nothing else. That means that you may end up with a black-red deck that is very focused on the creature type Vampire, and you make your picks around that, or you have one that is very focused on taking advantage of the madness mechanic, which happens to appear or go well with a number of Vampires. You can do both, or you can even do neither and just focus on a deck with lots of removal. Really, it's all up to you.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Unruly-Mob.jpg)
+![](https://i.ormos.uk/fd/b2/fdb2865a0a4d7135bf97b7085a1ce2685ace24b1fb648313e604605249b818a1.jpg)
 
 [Unruly Mob](https://web.archive.org/web/20160318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unruly+Mob) | Art by [Ryan Pancoast](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Pancoast%22%5d)
 

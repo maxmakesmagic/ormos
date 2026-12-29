@@ -63,7 +63,7 @@ Shaheen Soorani, as a long-time face at Pro Tour, Grand Prix, and beyond, is kno
 
 "Some relationships need work. Just because Esper doesn't have the mana doesn't mean we can't make it work."
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181110-048.jpg)  
+![](https://i.ormos.uk/83/7f/837f84e2e56b79440c27f888ab29215643e14a94e615e89d71e784eee144d09a.jpg)\
 *Shaheen Soorani*
 
 Esper is in an odd spot for *Guilds of Ravnica* Standard. Jeskai gets both [Sacred Foundry](https://web.archive.org/web/20181110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) and [Steam Vents](https://web.archive.org/web/20181110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) to set up a solid mana base, compared to Esper which just gets [Watery Grave](https://web.archive.org/web/20181110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave) until *Ravnica Allegiance* arrives next year. But Soorani says it's worth it now.

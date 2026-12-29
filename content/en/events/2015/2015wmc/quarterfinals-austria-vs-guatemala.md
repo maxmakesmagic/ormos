@@ -62,7 +62,7 @@ But Mackl was worried about the match between his teammate Sebastian Fiala-Ibitz
 
 Nikolaus Eigner said he didn't expect to win the first game with his Esper Dragons against Christopher Virula's Red-Green Landfall. "We tested the matchup and pre-board I only managed to win once, in somewhat of a freak accident," he said, adding, "At least we all get to play first, which should give us a huge advantage, something like 10 percent across the board."
 
-![](http://media.wizards.com/2015/events/2015wmc/2015WMC_qf_austria_guatemala.jpg)  
+![](https://i.ormos.uk/92/02/920230e9012cb8ea6b16ea0a6e40759484a5862b8d8e23c5ea79f63f1d0affc8.jpg)\
 *While Austria's team captain felt his matchup was in his favor, he had concerns that his teammates were mismatched with the decks they had. Would Guatemala's impressive run continue?*
 
 # Seat A: Valentin Mackl (Bant Megamorph) vs. Jose Andrés (Esper Control)
@@ -83,7 +83,7 @@ Unfortunately, Eigner never drew a third land. A turn three Jace which quickly t
 
 The second game went much better for Eigner. He survived the early game with the help of [Surge of Righteousness](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surge+of+Righteousness) and, eventually, with [Jace, Telepath Unbound](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) already in play, wiped the board with [Crux of Fate](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate). Virula used the opportunity to resolve [Outpost Siege](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege), but Eigner easily trumped this by casting [Dragonlord Ojutai](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai). [Foul-Tongue Invocation](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) and [Arashin Cleric](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric) followed, bringing Eigner back to healthy 11 life.
 
-![](http://media.wizards.com/2015/events/2015wmc/2015WMC_qf_eigner.jpg)  
+![](https://i.ormos.uk/2f/56/2f56d0c3ad1b9040b71c2d6c0b312f83c48f52f16970dee813bf125dbb5df9b9.jpg)\
 *Nikolaus Eigner navigates his way back into an even score against Christopher Virula.*
 
 "I won Game 2," he called over to teammate Sebastian Fiala-Ibitz who was himself down a game at this point. The actual win came a couple of turns later.
@@ -102,7 +102,7 @@ This was a brutal war of attrition, with various [Hangarback Walker](https://web
 
 After sideboarding, Fiala-Ibitz's chances increased noticeably. He took multiple heavy hitters like [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) and [Outpost Siege](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) out of Bojorquez's hand via [Transgress the Mind](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) and he drew some cards via [Painful Truths](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths). Bojorquez had more, first [Kolaghan, the Storm's Fury](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%2C+the+Storm%27s+Fury), and then [Ob Nixilis Reignited](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited). However, eventually Fiala-Ibitz was able to get rid of both and while all other creatures were dying, either one by one or in droves due to Bojorquez's [Radiant Flames](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Flames), Fiala-Ibitz's 4/4 [Hangarback Walker](https://web.archive.org/web/20151213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) stuck around.
 
-![](http://media.wizards.com/2015/events/2015wmc/2015WMC_qf_austriawin.jpg)  
+![](https://i.ormos.uk/9d/89/9d89120e8347369e0cbd624971464517f21b1025d0d94555abf30d6a736f3310.jpg)\
 *Before Sebastian Fiala-Ibitz and Wilfredo Bojorquez could complete their match, Austria had clinched the team victory as handshakes get offered between opponents.*
 
 After a long and hard-fought battle the Austrian was able to even the score. It ended up being irrelevant, as both of his teammates had won their own matches, and this one remained undecided at 1-1.

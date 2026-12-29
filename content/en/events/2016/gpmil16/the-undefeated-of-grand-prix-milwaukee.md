@@ -61,17 +61,17 @@ render_recovery:
 ---
 It may have started snowing outside, but things were heating up in the Wisconsin Center as players entered Round 9 of Grand Prix Milwaukee. The final round of the day, nine players entered undefeated. The winners would walk away with an unblemished record and in pole position for a run at the Top 8.
 
-**![](http://media.wizards.com/2016/events/gpmil16/d1ud_table1.jpg)**
+**![](https://i.ormos.uk/6c/39/6c39b3472686a5ef685986f6c5e21a49ed2a452f29ad2dfbb60699e84cc5370e.jpg)**
 
 Five intense matches later, we had the final five.
 
-**![](http://media.wizards.com/2016/events/gpmil16/d1ud_severa.jpg)**
+**![](https://i.ormos.uk/40/64/40645d6ac064b3dcb00bc4d8ad11ceb4791746938f3f32dfedae0c710b881546.jpg)**
 
 Matt Severa may not quite be a hometown hero, but Madison isn't that far from Milwaukee, really. With a record-tying three Grand Prix trophies in 2016, Severa is in great position after a 9-0 Day 1 to better the record he shares with Olivier Ruel.
 
 Severa squared off against another Madisonian in Edward Song, and in the battle of Wisconsin friends he ultimately kept the four-trophies dream alive with a quick victory.
 
-**![](http://media.wizards.com/2016/events/gpmil16/d1ud_angelo.jpg)**
+**![](https://i.ormos.uk/de/40/de40549b5b6bbed50686ab4e2948b7ad584514a45b8632836b9b6a89896b1a53.jpg)**
 
 Joe Angelo is no stranger to Grand Prix — he plays in a handful of events a year within driving distance — but he's never had a Grand Prix quite like this.
 
@@ -79,13 +79,13 @@ Initially skeptical of a deck that came up a few cards short, Angelo knew he cou
 
 “This is my best start to a Grand Prix by far,” explained Angelo, who is seeking a return to the Pro Tour after playing in one in 2005. “I've never Top 8'ed or anything, but I'm only four wins from punching my ticket back to the Pro Tour.
 
-**![](http://media.wizards.com/2016/events/gpmil16/d1ud_toshiya.jpg)**
+**![](https://i.ormos.uk/e7/bb/e7bb21b351f1e9c96a0628d4600652aec92ff0f77727a48042a4117736221fda.jpg)**
 
 It's been a long road to the ranks of the undefeated for Kanegawa, who came to Milwaukee by way of Los Angeles, which was just his first stop stateside. Home for Kanegawa is Japan, and his weeklong visit to the United States culminated in Grand Prix Milwaukee, which so far is providing the perfect ending to his trip.
 
 “Today was a good day,” the Japanese pro said simply after dispatching Xinyu Fei in a tight Game 3.
 
-**![](http://media.wizards.com/2016/events/gpmil16/d1ud_carter.jpg)**
+**![](https://i.ormos.uk/5a/f3/5af3d71aa2716e8946613b55d4a0611985a933a5e1ae6b270441020547f89706.jpg)**
 
 Hailing from the Chicago area, it was a short drive to Milwaukee for Steven Carter, who has made the most of the trip so far. Leaning on a deck with just [Key to the City](https://web.archive.org/web/20161210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Key+to+the+City) and [Cultivator of Blades](https://web.archive.org/web/20161210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator+of+Blades) as his rares, it was strong play and a good run that took him the land of the 9-0 after knocking off Tom Sitdamlong in the last round.
 
@@ -93,7 +93,7 @@ While he's had a few deep runs at Grind Prix, none have started off so promising
 
 “The best I've done before is 12-3, so hopefully I can do better than that,” he said shortly after finishing the day unbeaten.
 
-![](http://media.wizards.com/2016/events/gpmil16/d1ud_hill.jpg)
+![](https://i.ormos.uk/55/f9/55f99b4cacc0dd8bf4c1d99c703163854b1c009216dd3e089e7d4a05f7c3679c.jpg)
 
 Rounding out the five 9-0 players was Tyler Hill. Hill entered the final round paired up with Walter Egli, and the pair played a hard-fought match that left Hill atop the heap.
 

@@ -92,7 +92,7 @@ Just like that, he was facing five power of first-striking damage by turn three.
 
 Do the math, Xu went down to 19 on Turn 2, and was reduced to 14 on Turn 3. When he tried chumping with [Jeskai Windscout](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Windscout), Yu used [Awaken the Bear](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear) to trample over a significant chunk of damage.
 
-![](http://media.wizards.com/2014/events/gpsha14/Finals-Xu-Su.jpg)
+![](https://i.ormos.uk/41/c0/41c012eb0325308537dfacd385a2d4343516f4af246717830b577e890024cf9e.jpg)
 
 *Xu's chances of victory are bleak, but he remains sporting and jovial.* 
 

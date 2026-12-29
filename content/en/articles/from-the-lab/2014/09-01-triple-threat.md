@@ -250,7 +250,7 @@ We still need to add some Goblins to sacrifice. The [Goblin Grenade](https://web
 
 To give the decks a little test run, I'll be throwing them in the arena for a sparring match. It's one-one-one, horde vs. horde, and the howling won't stop until one of them falls in defeat. Place your bets and take a seat, because the fight is about to begin.
 
-![](http://media.wizards.com/images/magic/daily/ftl/2014/cardart_hkajshdla.jpg)
+![](https://i.ormos.uk/00/60/00602fd968b82fb7654ce2d1e2022c5645d5982facc4bc8abdbe6237b7c0a735.jpg)
 
 Art by [Slawomir Maniak](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir%20Maniak%22%5D)
 

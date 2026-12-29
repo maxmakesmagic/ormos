@@ -79,7 +79,7 @@ The match-up between the two combo decks is, according to both players, extremel
 
 "It's a chess match between me distracting him from his main combo and him disrupting mine," Fennell said, pointing to [Qasali Pridemage](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage) and [Scavenging Ooze](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) as the main factors in Game 1. "Or it can be I just draw the nuts and kill him on turn three. If it's not interactive, that means I won. I think I'm favored in Game 1 on the play, but since I'm on the draw, it's probably closer to 50-55 percent in my favor."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_fennell_wilson.jpg)
+![](https://i.ormos.uk/61/63/616393355404e30680502a7242aa0ff739cca699a69c663235e55263d482abee.jpg)
 
 *Both Chris Fennell and Jacob Wilson liked their chances in their Quarterfinal match, but only one of these players would be able to prove their perceptions correct.*
 
@@ -101,7 +101,7 @@ It was demarcated by casting cost for each creature and the idea was to be able 
 
 As the match was about to begin, both players closed their eyes and concentrated on the task ahead.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_fennell1.jpg)
+![](https://i.ormos.uk/e0/87/e0875ab60afc064fccf488a38ff4a5a6832fd00f94ada2270d6408801384e576.jpg)
 
 *Fennell went into this match prepared to be very detail-oriented, not wanting to make a single play that was against what the percentages said.*
 
@@ -143,7 +143,7 @@ Fennell, on the other hand, said he values his access to [Anger of the Gods](htt
 
 For the second game, [Gitaxian Probe](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) gave Fennell perfect information right from the start, revealing an incredible hand for Wilson, with two [Noble Hierarch](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), [Birthing Pod](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod), [Thoughtseize](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), and the appropriate lands. Wilson had one of the two disruption pieces he said he needed post board, and [Birthing Pod](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) to top it all off.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_fennell2.jpg)
+![](https://i.ormos.uk/0b/fc/0bfc48d031b5bac676e4f9edb98a465beecb84d0edb3f6dadf6fab194a3de5d6.jpg)
 
 *Armed with info after a first-turn [Gitaxian Probe](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), Fennell was ready to lead with his deck's key enchantment.* 
 
@@ -163,7 +163,7 @@ That was one piece of disruption.
 
 And that was two.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_wilson2.jpg)
+![](https://i.ormos.uk/82/8b/828b8a3d0180faf5d1a5a07f0000fdcdbf081a46800b3af142aa8a10bab71e91.jpg)
 
 *A timely [Abrupt Decay](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) off the top puts Wilson ahead in the second game.* 
 

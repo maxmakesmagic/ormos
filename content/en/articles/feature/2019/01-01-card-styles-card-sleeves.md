@@ -63,11 +63,11 @@ render_recovery: []
 ---
 **CARD STYLES**
 
-![Sulfur Falls](https://media.wizards.com/2019/images/daily/57unWuZHsw.gif)
+![Sulfur Falls](https://i.ormos.uk/05/67/0567afbb9cdc1b2f55f415f45d4be13e42031d185533aa813da3a45f3d3ebe53.gif)
 
 Card styles allow you to change how the front of your card looks. You can see which cards have card styles in-game through the deck builder, which has a filter option specifically for card styles. Selecting a card will provide more information on how the card style can be obtained: through bundles, seasonal rewards, play, or purchase through the deck builder. And take note of the single pip! Once the card style is acquired, it currently unlocks for*every*copy of that card illustration in your collection!
 
-![Card Style Sort](https://media.wizards.com/2019/images/daily/O5J57Rk0hu.jpg)
+![Card Style Sort](https://i.ormos.uk/d5/75/d575c1f0de50066bc4149b661a81f3cd6a6b611ddfaf93ddaa9910a0934626a9.jpg)
 
 **Additional Notes**:
 
@@ -80,7 +80,7 @@ Card styles allow you to change how the front of your card looks. You can see wh
 
 **CARD SLEEVES**
 
-![Card Sleeves](https://media.wizards.com/2019/images/daily/b7qj5clJHW.gif)
+![Card Sleeves](https://i.ormos.uk/4c/3b/4c3b4791b513e2b03734ddd9351df5384fcae80d0247600e54abe8c4d27db8a5.gif)
 
 On the "flip" side, card sleeves allow you to change the way the back of the card looks. Like card styles, you'll be able to select your card sleeve from the deck builder page by clicking on the deck box and then selecting which card back you'd like to use from the ones you have available.
 

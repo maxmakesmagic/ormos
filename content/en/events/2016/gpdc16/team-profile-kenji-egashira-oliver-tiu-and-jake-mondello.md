@@ -58,7 +58,7 @@ Though many of the teams here are thick as thieves, and have been playing togeth
 
 “We asked.” Tiu is a straight-forward guy.
 
-![](http://media.wizards.com/2016/events/gpdc16/Jake-Mondello,-Oliver-Tiu,-and-Kenji-Egashira-making-do-with-their-non-rares.jpg)
+![](https://i.ormos.uk/5d/12/5d12c7ce138c64a56784ff5e495bbf52fc29697ab986c43686b7e5055d37b2a6.jpg)
 
 Everyone laughed. Kenji shrugged. “Yup. And they asked first.” Coverage mainstay (and handsome dude) Marshall Sutcliffe actually asked Kenji later, but as he recounted, “Sorry Marsh, too slow.”
 
@@ -72,7 +72,7 @@ All joking aside, the pedigree is real with this team. Kenji Egashira made a nam
 
 And Tiu, a relatively new wunderkind, has a *Magic* career halted only by his school priorities. “I’m a Senior now, and after high school, I’m going to college in the fall.” You wouldn’t know by his finishes that *Magic* is a clear second (at least) in his life. Despite his school setbacks, he’s still making it work. “I’ve got the summer!” he said optomistically.
 
-![](http://media.wizards.com/2016/events/gpdc16/Oliver-Tiu,-Jake-Mondello,-and-Kenji-Egashira.jpg)
+![](https://i.ormos.uk/b1/b8/b1b88fd18bcb0c11efd33928d14e67da35d431241de550e8d9845a39c3c3411a.jpg)
 
 The team looked solid, but they didn’t know how they would work together until today’s pool showed up. But they had a solid plan. Kenji said, “You want to rely, wait, ‘give credit to’ your teammates. It *is* communal, but it *isn’t*.” The team noted that because neither Tiu or Mondello are big talkers, most of the discussion took place during that hurried building hour.
 
@@ -94,7 +94,7 @@ Kenji immediately added, “And Oliver looked at it too!” Tiu nodded his assen
 
 “Hey, I won that one,” Mondello finalized.
 
-![](http://media.wizards.com/2016/events/gpdc16/Oliver-Tiu-and-Kenji-Egashira,-totally-not-communicating-in-the-match.jpg)
+![](https://i.ormos.uk/09/39/093919a62cd00ccc828968ee5626c26aefb9596ca46b546cb1dcf4fdb899446b.jpg)
 
 The team had been doing well, not just in the standings, but working as a unit. And they had two points of advice for those starting their first Team Sealed Grand Prix.
 

@@ -91,7 +91,7 @@ Revolt can take several different forms. Sometimes it appears as a bonus on an i
 
 Revolt is a really cool mechanic, and it also calls back to many cards already in Standard:
 
-![](http://media.wizards.com/2016/images/daily/Rt9n8M2PNS.png)
+![](https://i.ormos.uk/0b/fd/0bfd8ac06c3f2be6b564028f6b84d651d90fee7d30ffc048c56f3e6b6844fdd3.png)
 
 Mileage may vary since you'll have to spend mana to trigger many of these effects.
 
@@ -111,7 +111,7 @@ So it's clear that Aethergeode Miner is part of the revolution...who else is in?
 
 ![](http://media.wizards.com/2016/c1lRLirbrl_AER/en_P03slLukzt.png)
 
-![](http://media.wizards.com/2016/images/daily/EjgSUX43D1.png)
+![](https://i.ormos.uk/2d/79/2d79fda3b5fee491ae39b8973cbf0c6b5eaff15a0ecf01b6fe43e0b645c90b1a.png)
 
 We don't have all the cards in *Aether Revolt* yet, but we know we've got the start of a shell. This deck takes a motley crew of one- and two-drop creatures with revolt and creatures that easily trigger that mechanic. Aethergeode Miner, [Selfless Spirit](https://web.archive.org/web/20170103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit), and [Aviary Mechanic](https://web.archive.org/web/20170103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aviary+Mechanic) are key ways to trigger revolt with small mana requirements.
 
@@ -119,7 +119,7 @@ We don't have all the cards in *Aether Revolt* yet, but we know we've got the st
 
 What I don't think we should ignore is the energy production capabilities of the Miner. What if you want to keep the energy for other purposes? The Miner has to attack to fuel itself, so it wants to live in an aggressive environment. There are many solid cards that produce energy early in the game to help the Miner out:
 
-![](http://media.wizards.com/2016/images/daily/eRLeVGuciF.png)
+![](https://i.ormos.uk/c3/d7/c3d7afecb22d949c5c86c3f2e75d1182e9f10f933ceced4cc8dded03dc9310ef.png)
 
 These cards have varying strengths and see varying amounts of Standard play, but each can feed or be fed by the Miner in the first few turns.
 
@@ -129,7 +129,7 @@ While I wonder whether this card might give white enough of an energy curve to m
 
 # Deck Concept: Naya Pummeler
 
-![](http://media.wizards.com/2016/images/daily/JDeWzrziBE.png)
+![](https://i.ormos.uk/92/3b/923b5ca23c000c7af3bc40dec0d0e3365795b43b2e82f4a3e6fa24f7b3e37908.png)
 
 This is a version of the red-green energy deck that adds white for some more removal and Aethergeode Miner. The Miner in this deck can produce or use energy, and becomes another hard-to-remove card in the deck to strain your opponent's removal. As a result, the deck doesn't have to depend so heavily on the Pummeler because it is overall harder to stop. The Naya energy deck might not even need the Pummeler and could use the energy generation to fuel something else.
 

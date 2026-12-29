@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The Ben Seck is the Elder statesman of Australian *Magic* and one of the first Australian Pro Tour players. Back when Australian *Magic* was still finding its legs, Ben Seck won GP Cape Town in 2001 and GP Melbourne in 2002, followed by a Top 8 at Pro Tour Yokohama in 2003.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_benseck_2.jpg)
+![](https://i.ormos.uk/e4/87/e48749c57ee98de39812492d7e3d2f55ea1a78f574c091d14447de22e99b8da0.jpg)
 
 Seck emigrated out of Australia to the US around eleven years ago. He now lives in San Francisco, working in the video game industry.
 
@@ -70,7 +70,7 @@ But just because Seck has been away, doesn't mean he's stopped playing.
 
 Seck hasn't played in a Pro Tour since Pro Tour Gatecrash in Montreal, which was the last Pro Tour Seck qualified for.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_benseck_1.jpg)
+![](https://i.ormos.uk/b4/3f/b43fe50358e870c99abf24c41e412edbbc40654adb918dd8a3bdbf3cc73eb0cb.jpg)
 
 Ben finished Day 1 of GP Sydney as one of four undefeated players, piloting a Sultai deck featuring [Ishkanah, Grafwidow](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow) with skill and resilience. Day 2, Seth Manfield was feeding his first draft deck. He ended up almost mono-white, including Subjugator angel, and double Choking Restraint, and splashing black for [Campaign of Vengeance](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Campaign+of+Vengeance) and [Triskaidekaphobia](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskaidekaphobia).
 

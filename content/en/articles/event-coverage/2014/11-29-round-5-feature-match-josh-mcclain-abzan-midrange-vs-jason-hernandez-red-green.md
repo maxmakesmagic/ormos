@@ -61,7 +61,7 @@ The two bantered about weather patterns, the cluster-hell that was Grand Prix Da
 
 McClain cast a turn-one [Thoughtseize](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to get a look at what he was up against. Playing the Abzan deck, the most consistently powerful deck around, McClain wanted to clear the way for his big ol' Rhinos and Rocs.
 
-![](http://media.wizards.com/2014/events/gpsna14/R5%20Feature%20-%20Hernandez.jpg)
+![](https://i.ormos.uk/1d/96/1d9642505fcef97b382e98b3be92928efea47b9a8461ef09feb19165f6e617b8.jpg)
 
 *Jason Hernandez*
 
@@ -77,7 +77,7 @@ McClain was a tad nonplussed, and cast an [Anafenza, the Foremost](https://web.a
 
 In the next game, Hernandez had a hand full of [Lightning Strike](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)s and [Ashcloud Phoenix](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix)s, with a [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) cherry on top. The only problem was no red mana. On turn three, he had two [Elvish Mystic](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic)s and an [Heir of the Wilds](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds), but the rest of his hand was uncastable.
 
-![](http://media.wizards.com/2014/events/gpsna14/R5%20Feature%20-%20McClain.jpg)
+![](https://i.ormos.uk/ed/93/ed93222798dbf68455abd92a0cf0fe1d689abe9768f9ad9f6978fc965c78209d.jpg)
 
 *Josh McClain*
 

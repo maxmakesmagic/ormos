@@ -78,7 +78,7 @@ It's been nearly a year since my last State of *Magic Online*, and since then, w
 
 While we've been busy, there is much more we want to do in the coming months. Let's go over some of them, starting with the release of *Ikoria: Lair of Behemoths*.
 
-![](https://media.wizards.com/2020/images/daily/Lead-the-Stampede_cardart.jpg)
+![](https://i.ormos.uk/2f/1f/2f1feeb42daa0433db6ffa62d61f389ce47030330cebe5300197757c6260fc7e.jpg)
 
 Lead the Stampede | Art by: [Lius Lasahido](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lius%20Lasahido%22%5D)
 
@@ -130,7 +130,7 @@ Fourth, Vintage is replacing Pauper as a Showcase Challenge format for Season 2.
 
 Finally, while we originally planned the seasonal model to allow us to run Showcases much closer to when players earned an invite, we want to make sure that players can attend our events as safely as possible. As we [hinted at several weeks ago](/en/articles/feature/2020/03-12-changes-to-magics-competitive-season-and-event-schedule), with the uncertainty around health and travel right now due to COVID-19, we've preemptively postponed both the 2019 MOCS Championship and the Season 1 Showcase until later in the year. While we're not ready to announce the new date yet, it is very likely this event will be in the fall.
 
-![](https://media.wizards.com/2020/images/daily/Selective-Adaptation_cardart.jpg)
+![](https://i.ormos.uk/ae/a1/aea1c1b49472582ae24bd8c529b22c839e060991355e2c7e5d7ac895f93988be.jpg)
 
 Selective Adaptation | Art by: [Tomasz Jedruszek](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tomasz%20Jedruszek%22%5D)
 
@@ -178,7 +178,7 @@ Beyond supporting as much of the tabletop experience as we can, our second goal 
 
 Finally, we want to provide more structured opportunities for Commander and multiplayer formats, such as Leagues. As Commander events at MagicFests and other tournaments or conventions become more popular, we're exploring how we can translate some of that experience to *Magic Online*. While we're not looking to have cutthroat Commander PTQs, we think there is some space to provide league-style play where players can battle for rewards in a multiplayer match. Our focus here is on fun, not competition, and we're looking to build a rewards structure that reinforces that ideal.
 
-![](https://media.wizards.com/2020/images/daily/Footfall-Crater_cardart.jpg)
+![](https://i.ormos.uk/39/25/3925e079ab7bf976781366c5019b547bcec6bb3ab018ec769fdbb447ddb45223.jpg)
 
 Footfall Crater | Art by: [Jenn Ravenna](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jenn%20Ravenna%22%5D)
 

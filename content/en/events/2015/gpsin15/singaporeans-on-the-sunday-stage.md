@@ -58,7 +58,7 @@ In the entire history of the game, Singapore has put four players into a Pro Tou
 
 # Albertus Law: Pro Tour Barcelona 2001
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D1_AlbertusLaw.jpg)  
+![](https://i.ormos.uk/17/0a/170a30039361d3555197034bab4c6f1655a5857f4805e5b5dc6c87035cf0a053.jpg)\
 *Albertus Law* 
 
 Albertus Law was the first local player to achieve a Pro Tour Top 8.
@@ -73,7 +73,7 @@ It's been fifteen years, but Law still keeps in touch with the game. He is not s
 
 # Leong Ding Yuan: World Championships 2005
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D1_LeongDingYuan.jpg)  
+![](https://i.ormos.uk/ca/44/ca4480c6a9cac3ae6eb54600c363a67ed0ee21a84b1424bdf3eb818da7563d38.jpg)\
 *Leong Ding Yuan* 
 
 Accompanying Law in the Top 8 of Grand Prix Singapore 2001 was Leong Ding Yuan. This was just one of three Grand Prix Top 8s that Leong would eventually accumulate, along with two championship trophies of his own in Kuala Lumpur 2002 and Kuala Lumpur 2010.
@@ -92,7 +92,7 @@ Just one week ago, he was all prepared to take Affinity to battle, but a rise in
 
 # Choo Yong Han: Pro Tour Hollywood 2009
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D1_ChooYongHan.jpg)  
+![](https://i.ormos.uk/77/3e/773eb26da8d858d26d1174627b5ac7964e4ac4c95641685458fbf476149c17dc.jpg)\
 *Choo Yong Han* 
 
 Fast-forward four years later and we witnessed the third Singaporean achieve the elusive feat. Choo has two Grand Prix Top 8s and a Nationals win prior to his stellar performance at Hollywood and he achieved it with the help of Makihito Mihara's White Blue Red deck featuring the infinite combo of [Reveillark](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark), [Body Double](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Body+Double) and [Greater Gargadon](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon).
@@ -105,7 +105,7 @@ He has determined that playing the fastest combo deck in the format was the best
 
 # Kelvin Chew: Pro Tour Return to Ravnica 2012
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D1_KelvinChew.jpg)  
+![](https://i.ormos.uk/b4/7a/b47a473a6ae550283561aeb5f5f1ed3722efe1427f949d87fdb530d76df2f587.jpg)\
 *Kelvin Chew* 
 
 Kelvin Chew was the most recent Singaporean to be featured on the Sunday stage. That event shares the same format as today, in what has since become a bit of a Team MTG Mint Card's speciality—Modern.

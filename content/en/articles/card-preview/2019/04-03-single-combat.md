@@ -80,7 +80,7 @@ She returned to Zendikar to find her worst fears realized: the Eldrazi titans ha
 
 Her first stop was Markov Manner, Sorin's ancestral home. Sorin himself was absent, but she left her mark; he would eventually return to find the manor itself reduced to rubble and the vampires he'd left there entombed creatively in bits of masonry.
 
-![](https://media.wizards.com/2019/images/daily/cardart_SOI_Merciless-Resolve.jpg)
+![](https://i.ormos.uk/fa/fe/fafee3af71c1ae3778be561cca3f89213ad3811d36781826c9962df43749ce0b.jpg)
 
 [Merciless Resolve](https://web.archive.org/web/20190403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Resolve) | Art by: [Chase Stone](https://web.archive.org/web/20190403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 

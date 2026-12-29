@@ -68,7 +68,7 @@ But what looked like another movement away from competitive *Magic* quickly put 
 
 He was quick to say that such success wasn't quite a fluke. He wasn't sitting at home puttering. "I really try to win every time I play…and I also live with Owen," he said. Living and being close friends with a two-time Player of the Year certainly has its benefits.
 
-![](http://media.wizards.com/2017/events/pthou/old_blood_jensen.jpg)  
+![](https://i.ormos.uk/70/2e/702e8b2374b128caa060abff07b0066768d9fca5755e2c5e93e884d1a70fec0f.jpg)\
 *For William Jensen, of which Magic has been a large part of his life, this season has presented him with a crossroad.*
 
 But though the clean shot at Platinum and the Grand Prix trophies are nice, Jensen had another goal in mind. "The bigger thing is if I go 10-6 \[this weekend\], I have a good shot at Worlds." He continued, "It's in my hometown of Boston this year. Maybe my parents would come. That would be great." Though Jensen left Boston at 19 (coincidentally Müller's current age), competing at his hometown World Championship has an attraction for Jensen that isn't likely to come by. Even for one of the best in the world, there's always places in *Magic* for more resonance and meaning.
@@ -91,7 +91,7 @@ Though he's achieved many of the top accolades the game has to offer, right now 
 
 "Now, obviously, I'm going to play every PT," he said.
 
-![](http://media.wizards.com/2017/events/pthou/old_blood_muller.jpg)  
+![](https://i.ormos.uk/9b/0a/9b0a9361817dc346e8b0ec42638db19152bde99002089ce749b316f1b1506768.jpg)\
 *For Martin Müller, finding what place Magic has in his life has been a challenging task, as a crossroads on how big of a role it plays has once again been presented to him.*
 
 Müller had taken a break from school last semester, but is ready to go back in two weeks—after a pretty great summer of *Magic*, to put it mildly. After a jarring transition in just over three months, Müller's ready to settle back into some semblance of a routine.

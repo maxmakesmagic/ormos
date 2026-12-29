@@ -98,9 +98,9 @@ As you fill out the form, to create the most actionable report, you should inclu
 *   **Opponent's User ID (the *Magic Online* account name you are reporting)** – We need to know who we are investigating.
 *   **Game ID (the Game ID or Match ID where the violation occurred)** – This will help us review the issue and provide access to additional information we can use to determine the correct action to take. The Game ID or Match ID can be found at the top of the Duel Scene.
 
-![](https://media.wizards.com/2018/images/daily/MD20180501_GameID.jpg)  
+![](https://i.ormos.uk/c2/33/c233c3a1c1796a3fa494325abd5ddf42c9ef348d2bc68179bcf5fa0beb0ed9b4.jpg)\
  If the game is over and you no longer have the game window up, you can go to Account > Game History and find most of the information necessary to create a report.  
-![](https://media.wizards.com/2018/images/daily/MD20180501_Replay.jpg)
+![](https://i.ormos.uk/cd/b3/cdb3f45f4dde4ca938e0ad32da07c3b53464b433dc4b27a5079e250e46983db1.jpg)
 
 If the conduct issue didn't happen in a game, please provide a brief description of where it did happen.
 
@@ -118,13 +118,13 @@ When you're in the client, you can block disruptive or toxic players. A blocked 
 
 To block a player, right click their name in chat (or from the chat participants menu) and select Block.
 
-![](https://media.wizards.com/2018/images/daily/MD20180501_Block.jpg)
+![](https://i.ormos.uk/ce/72/ce7206b1acee0a741f232ac1336b37581aa4a0870fba2f7ee3b93e1c965d8154.jpg)
 
-![](https://media.wizards.com/2018/images/daily/MD20180501_Block2.jpg)
+![](https://i.ormos.uk/a3/a8/a3a8f3bf8eec3c93abfe0e3d71b2319e2e521323fbfb3243dd9f38361473a3f1.jpg)
 
 Blocking a player also lets you select a reason the player was blocked from a range of choices. Our support team periodically reviews the players who've been blocked and then acts on players who are the most disruptive.
 
-![](https://media.wizards.com/2018/images/daily/MD20180501_Block-Reason.jpg)
+![](https://i.ormos.uk/60/70/6070cd0ce31e341f9a334aa08c21dec25d796781fae1417f5ba4e2c03df8be0a.jpg)
 
 While blocking a player is a great way to prevent yourself from interacting with toxic players, it is not a replacement for an online conduct report. Online conduct reports are direct and reviewed as they come in, while blocked players are reviewed periodically and may not result in immediate action. In addition, online conduct reports let you provide an array of evidence, whereas the blocking process is limited to a text field, so decisions made based on blocked-player reporting may not be as accurate.
 
@@ -132,7 +132,7 @@ While blocking a player is a great way to prevent yourself from interacting with
 
 Finally, you can report disruptive or toxic players to our Online Response Crew (called "ORCs"), who can be found in the Chat with Support room. In every case, the ORC will also ask you to report the conduct violation via the means above, so you'll want to do that as well. Reporting players will allow ORCs to take immediate action or escalate as appropriate, but should not be seen as a substitute for a full online report.
 
-![](https://media.wizards.com/2018/images/daily/MD20180501_Chat-Support.jpg)
+![](https://i.ormos.uk/61/77/6177314b2fcff50b1ca575610779de6b09d4f90bc55b7c37080efccb07188bfe.jpg)
 
 # How to Appeal a Conduct Action
 

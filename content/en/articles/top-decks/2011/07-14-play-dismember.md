@@ -468,7 +468,7 @@ Another is that Trinket Mage kind of does Stoneforge Mystic duty in this deck. W
 
 In a deck so brimming with artifacts, Dispatch is kind of a better Swords to Plowshares or Path to Exile (most of the time)... and yet, the deck runs Dismember in the sideboard.
 
-![](http://media.wizards.com/images/magic/daily/td/td151_dismember.jpg) 
+![](https://i.ormos.uk/02/29/02297bec715ec65aaa4cea18ff807bc1c504dea4fd82bf72a0a99c237ce252e3.jpg)
 
   
 
@@ -547,7 +547,7 @@ In Death's Shadow, Ewenstein played a card that could actually benefit from a lo
 
 Here is how the first couple of PTQs shook out:
 
-![](http://media.wizards.com/images/magic/daily/td/td151_chart1.jpg) 
+![](https://i.ormos.uk/da/9e/da9ef58c589fcc7038107e563ccf9f1f8674559261f942bc6d31d83d0d51fc92.jpg)
 
   
 
@@ -700,7 +700,7 @@ For example, you can get a Blightsteel Colossus and win in one attack. You can g
 
 One thing you might have noticed was missing from the PTQ Top 8s was Valakut, the Molten Pinnacle. That doesn't mean that the onetime boogeyman is absent in its entirety! Here are the results from the Poland National Championship:
 
-![](http://media.wizards.com/images/magic/daily/td/td151_chart2.jpg) 
+![](https://i.ormos.uk/fc/8a/fc8a21f28c1a76301ee1cda3fb00652488c5d33219ceefcb311b85f973e61a70.jpg)
 
   
 

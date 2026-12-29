@@ -90,7 +90,7 @@ render_recovery:
 ---
 Pop quiz! It's your turn three. You're Gaston—do you attack here?
 
-![](http://media.wizards.com/2016/images/daily/BB20160717_Board01.png)
+![](https://i.ormos.uk/93/59/93599aa583737d34d1f9a56a3fff5b768401c95ae9423f2886479684c9ffe0fa.png)
 
 Like most questions in *Magic*, your first instinct is probably to answer the above situation with "It depends." But as a default state, what would you do?
 
@@ -126,7 +126,7 @@ Now let's flip the script a little bit.
 
 Let's say you're Belle in the above situation. Gaston attacks with his [Glory Seeker](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker). You have a Plains and [Militant Inquisitor](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Militant+Inquisitor) in your hand. What do you do?
 
-![](http://media.wizards.com/2016/images/daily/BB20160717_Board02.png)
+![](https://i.ormos.uk/88/93/88932af6b510ee1d6f4c94b1e88adce9dbb4e6c0e2711b895baeaeb3b49d4223.png)
 
 You could trade off your creatures—but, if you just wait one turn, the Inquisitor virtually negates the 2/2 on Gaston's side of the board from attacking you. By keeping the Sable, you enable yourself to potentially attack back—or combine with the Inquisitor to take out something more threatening in the future. I would **not block** in this situation.
 
@@ -148,7 +148,7 @@ Let's say you're in Gaston's shoes. It turns out his deck is a fairly controllin
 
 What do you do?
 
-![](http://media.wizards.com/2016/images/daily/BB20160717_Board03.png)
+![](https://i.ormos.uk/52/ad/52adbd84197e135c757bdcf668d15b3fb8f07997594aecfb5e0ca7a2f02d2473.png)
 
 In this case, generally I **would** **not attack**.
 
@@ -190,7 +190,7 @@ An extremely simplified rule of thumb you can follow is this: you generally want
 
 Let's say that in this situation Gaston has a [Glass Golem](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glass+Golem), and Belle still has a [Bronze Sable](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable).
 
-![](http://media.wizards.com/2016/images/daily/BB20160717_Board04.png)
+![](https://i.ormos.uk/f1/17/f11712a9d86dab92de286dae41cedfae0426815da3ebd63de3526ae4e6220e6e.png)
 
 In this situation, **if you're Gaston you should absolutely avoid trading that [Glass Golem](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glass+Golem) for that [Bronze Sable](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable)—and if Belle has the opportunity to make that trade, she definitely should**.
 
@@ -204,7 +204,7 @@ Up until this point, we've mostly talked about vanilla creatures—creatures wit
 
 Let's take this scenario, for instance. (Assume there are currently no cards in graveyards.)
 
-![](http://media.wizards.com/2016/images/daily/BB20160717_Board05.png)
+![](https://i.ormos.uk/f2/df/f2dfceb723405dcf33621f31165a4d131a5eb1cf958983a1f6084bdecf88c503.png)
 
 These creatures could trade with each other if they tangle—but is it worth it? Will it even happen? Let's break it down.
 
@@ -234,7 +234,7 @@ This means that if you're Belle here, you get to ask yourself one of the [most i
 
 Consider this situation:
 
-![](http://media.wizards.com/2016/images/daily/BB20160717_Board06.png)
+![](https://i.ormos.uk/a5/45/a545a8b2060ef10e0b441906d31fa4d25227086afcc9df54731ae07fe2ac7669.png)
 
 Gaston slams [Mad Prophet](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Prophet) and attacks with it. If you're Belle, that tells you something: Gaston is okay trading his [Mad Prophet](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Prophet) for your [Dawnglare Invoker](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawnglare+Invoker). It's unlikely he would be attacking if that was a trade he didn't want to make. (It also probably tells you his hand is pretty good or he has very few ways to deal with that Invoker, since he's attacking rather than rummaging.)
 
@@ -248,7 +248,7 @@ Cards like [Giant Growth](https://web.archive.org/web/20160714000000/https://gat
 
 Take this board state.
 
-![](http://media.wizards.com/2016/images/daily/BB20160717_Board07.png)
+![](https://i.ormos.uk/ef/f3/eff3caf11a755ef7ef4176f8cd3d771b372382378d89112ed411f465d3b514ef.png)
 
 Here, Gaston has a [Mighty Leap](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Leap), and if Belle blocks he can use it to take down her creature. Bam! That all sounds awesome, right?
 
@@ -264,7 +264,7 @@ One thing I want to briefly touch on is perception of "strong" creatures versus 
 
 Consider this situation:
 
-![](http://media.wizards.com/2016/images/daily/BB20160717_Board08.png)
+![](https://i.ormos.uk/87/44/87443ed7893593de0706b5945a254c2d269c6106234ea85b9b41d44cbb30aed4.png)
 
 [Chimney Imp](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimney+Imp) is a bottom-of-the-barrel card, as a five-mana 1/2 flier with a relatively weak ability. [Vendilion Clique](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) is an extremely strong card that has seen play at all levels of the game.
 
@@ -286,7 +286,7 @@ It's important to take everything into account and run all the variables we've d
 
 So let's go back the original situation, from the beginning of the article. Back to just [Glory Seeker](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) versus [Bronze Sable](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable). What do you do?
 
-![](http://media.wizards.com/2016/images/daily/BB20160717_Board01.png)
+![](https://i.ormos.uk/93/59/93599aa583737d34d1f9a56a3fff5b768401c95ae9423f2886479684c9ffe0fa.png)
 
 Do you have your answer?
 

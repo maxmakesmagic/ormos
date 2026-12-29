@@ -82,7 +82,7 @@ Every. Decision. Matters.
 
 As you try to pick which of these forks to wander down at junctions featuring hundreds of branching pathways in this choose-your-own-adventure novel of a game, sometimes there are paths that connect in ways you didn't even think about. The left turn you made all the way back in deck building deeply affects what you're able to do in Round 4 of a tournament.
 
-![Fork in the Road](http://media.wizards.com/2017/images/daily/cardart_SOI_Fork-in-the-Road.jpg)
+![Fork in the Road](https://i.ormos.uk/b9/c0/b9c0fbd4af6af9778207accab1db908bf5e600335b743a9766e4a94cc443768a.jpg)
 
 [Fork in the Road](https://web.archive.org/web/20170113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork+in+the+Road) | Art by [Jung Park](https://web.archive.org/web/20170113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -102,7 +102,7 @@ It's fabulously efficient. You're going to want to play this in Limited, and you
 
 But here's the deal about this card. There's something to be super aware of. Let's look at that upper right hand corner.
 
-![](http://media.wizards.com/2017/images/daily/32NpWZ2BGL.png)
+![](https://i.ormos.uk/13/a5/13a50eea793c11b062e135a4df43e4b1df8bb9854cbb80c1a0aef8be9405eaa6.png)
 
 If you want to consistently play this card on turn two, that's going to take deck building understanding and commitment.
 

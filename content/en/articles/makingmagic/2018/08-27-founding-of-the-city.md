@@ -98,7 +98,7 @@ I bring all of this up because my transition to head designer came at a very roc
 
 Because so much was on the line, I decided that I wanted to lead design the first set of the new block. This would allow me to do something new that I felt *Magic* needed—block planning. Before *Ravnica*, here's how we made blocks: We'd design the first set. The second set then designed whatever it could in the space not covered by the first set. The third set then designed what it could for that not covered by the first two sets. Sometimes we'd hold back something for a later set (like enemy colored cards in *Apocalypse*), but that was the exception and not the rule. Under my new rein, I wanted us to think through the whole block at the very beginning, so that if we needed to save things for later we'd figure it out up front.
 
-![](https://media.wizards.com/2018/images/daily/cardart_RAV_Farseek.jpg)
+![](https://i.ormos.uk/b8/3a/b83a2eeda25aecf387e4f39067020823889bffc018b2cffb95813b4c1f53281b.jpg)
 
 [Farseek](https://web.archive.org/web/20180827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) | Art by: [Martina Pilcerova](https://web.archive.org/web/20180827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BMartina%5D+%5BPilcerova%5D)
 
@@ -190,7 +190,7 @@ I then went back to my Design team and explained that we were going to do the sa
 
 The guild system also solved my other problem. Ten two-color pairs *was* too much. By knocking the set down into ten component parts, we could solve the complexity issue by simply not putting every guild in every set. Each guild would get a chance to shine, but only in one set. The size of the sets pushed us toward a 4/3/3 breakdown. We explored other options, but 5/3/2 or 5/2/3 felt inelegant and made the set with only two guilds feel like less of a set. I knew we were onto something amazing, but I still had to convince the rest of R&D—and the rest of the company—to go along.
 
-![](https://media.wizards.com/2018/images/daily/cardart_GPT_Ghost-Council-of-Orzhova.jpg)
+![](https://i.ormos.uk/f4/76/f47631a98cebd6a45796a8b5e09080f4d7c66095c9651b6c864cbd95b0f0e298.jpg)
 
 [Ghost Council of Orzhova](https://web.archive.org/web/20180827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova) | Art by: [Greg Staples](https://web.archive.org/web/20180827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BGreg%5D+%5BStaples%5D)
 

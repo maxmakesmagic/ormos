@@ -72,7 +72,7 @@ How did the team get here? "Because we like Mardu a lot, and Frank likes his Abz
 
 Karsten's answer was a bit more specific and expected. "I made a list of twelve reasonable Standard decks and made an algorithm to find the best configurations," he explained. While his teammates joined me in some good-hearted laughter, the analytic weightlifting Karsten puts into his focus on *Magic* is daunting, and powerful. "We focused on the configurations with Mardu. It turned out that pairing it with Abzan and Temur was the best combination."
 
-![](http://media.wizards.com/2014/events/2014WMC/r4_netherlands_sweden.jpg)
+![](https://i.ormos.uk/32/50/325037ed2a29df8adc34f87028c1edcc5f230f993b1c041dc8ec27f7477b4334.jpg)
 
 *Both the Netherlands and Sweden brought powerhouse teams to this event, which each sporting a Hall of Famer.* 
 
@@ -104,7 +104,7 @@ In Seat C, Hendricks missed playing an early land in the first game but led out 
 
 Shortly following, Hendrick's [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) appeared to actually become a creature. All of the offense from Hendricks had flying. However, Larsson shifted the battlefield by unleashing the ultimate ability of the [Liliana Vess](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) he protected: [Goblin Rabblemaster](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster), [Seeker of the Way](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), and [Butcher of the Horde](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) were ripped from Hendrick's graveyard to Larsson's control.
 
-![](http://media.wizards.com/2014/events/2014WMC/r4_hendricks.jpg)
+![](https://i.ormos.uk/80/67/80673315ec9df38daf29cddf1aedfe07e2ffc8288efe9691ca8d454c4dccd612.jpg)
 
 *Thomas Hendricks battles alongside Hall of Famer Frank Karsten as part of Team Netherlands today.* 
 
@@ -122,7 +122,7 @@ Moving slower was the Råde-Been match. Råde presented [Brimaz, King of Oreskos
 
 Moving to the end of the line, the Larsson-Hendricks game had made it to the [Hornet Queen](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) stage for the Pro Tour finalist, clearing away [Butcher of the Horde](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) in blocking. [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) provided a better way to keep up attacking, but Larsson used [Utter End](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End) to release his Queen from being [Chained to the Rocks](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks). Starting last, they finished first with victory for Larsson.
 
-![](http://media.wizards.com/2014/events/2014WMC/r4_sweden.jpg)
+![](https://i.ormos.uk/31/37/3137003635ba71c0888da83f27a9a20807789944143554e17d4f73126d1868c0.jpg)
 
 *Team captain Joel Larsson is just one of many solid players in Sweden's line-up today.* 
 
@@ -130,7 +130,7 @@ Immediately after Larsson won, Karsten returned the favor for team Netherlands o
 
 Both teams converged for the Råde-Been match, where the Hall of Fame player was now casting a [Stratus Walk](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Walk) on his opponent's creature: [Stormbreath Dragon](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon). It was a clever way to draw a card without risking removal getting in the mix. Making Polukranos monstrous ate a flying Heros of Iroas, leaving just the second King of Oreskos with [Ordeal of Thassa](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa) for Råde. [Stormbreath Dragon](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) and an 8/8 Polukranos crashed in to drop Råde to 7 life, tying the players up.
 
-![](http://media.wizards.com/2014/events/2014WMC/r4_rade.jpg)
+![](https://i.ormos.uk/76/7e/767ec354ebc75f8df7b8efd0a959bf1041239cb474c78ee35024e70022e3e2d3.jpg)
 
 *Hall of Famer Olle Råde, playing in the final game of the final match between the two teams.* 
 

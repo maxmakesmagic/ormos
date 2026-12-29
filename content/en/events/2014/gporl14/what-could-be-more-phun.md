@@ -58,11 +58,11 @@ There's no doubt that the something old that's also something new is making a sp
 
 We set up an imaginary game of Khans Limited, and invited a trio of brave souls to navigate their way through our hodgepodge of hypotheticals. They are:
 
-![](http://media.wizards.com/2014/events/gporl14/Daniel_Cecchetti.JPG)
+![](https://i.ormos.uk/d5/c0/d5c0bc818480522b530f28dd036590a12d33f8361d02cf1c3ea43932dd23045b.jpg)
 
 *Daniel Cecchetti - USA. Team member, World *Magic* Cup, Amsterdam 2013.* 
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_edel.jpg)
+![](https://i.ormos.uk/72/3f/723f3de0735d35fd2c79ec2aba61e9e0ee6b55b68a2465832dd456881de8eaf7.jpg)
 
 *Willy Edel - Brazil. Four Pro Tour Top 8s, multiple Team appearances.* 
 

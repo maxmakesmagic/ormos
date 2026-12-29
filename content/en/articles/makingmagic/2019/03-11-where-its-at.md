@@ -93,19 +93,19 @@ Last week, I finally got to answer the "Who" questions, and today, I finish up t
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/52XQ8EkqlQ.jpg)
+![](https://i.ormos.uk/15/27/152729439fd843cc52e9e1e47b093b5e68b1a5055fc359b6cde5e8aa008979cd.jpg)
 
-![](https://media.wizards.com/2019/images/daily/2r4bCZ9ek7.jpg)
+![](https://i.ormos.uk/e7/ab/e7abebcd5cdcada60e89e83afc1627d82b2271faafd18d28701a152cea840e18.jpg)
 
-![](https://media.wizards.com/2019/images/daily/XwZDFXaA1m.jpg)
+![](https://i.ormos.uk/ca/ca/caca7fd72c478912ff69365be3183649b012fc427ac9245f45962f3bd58f0581.jpg)
 
-![](https://media.wizards.com/2019/images/daily/LVcL5ETpW9.jpg)
+![](https://i.ormos.uk/b6/36/b636df642c0f8bee49a39ea2756b0753645e2746965bd723bda2c31564040e40.jpg)
 
-![](https://media.wizards.com/2019/images/daily/olAX5aXLAF.jpg)
+![](https://i.ormos.uk/79/9d/799d2aff02fe42391b2001d060a4155f5a8d71b1457079443609e385566ffe1f.jpg)
 
-![](https://media.wizards.com/2019/images/daily/rlhMWAsQMT.jpg)
+![](https://i.ormos.uk/0f/89/0f899949828b1fddf43cbc14066c5e42453acc1c3134dc6c1e6f21c8fb2afd85.jpg)
 
-![](https://media.wizards.com/2019/images/daily/f8GjrKNMFk.jpg)
+![](https://i.ormos.uk/1b/95/1b95d432132254d9e72adcecdec173317048acddeb2a9f24d222a73467930f37.jpg)
 
 The answer to all of these questions is the same. Tibalt, Samut, Nissa, Nahiri, Ashiok, Narset, and Arlinn Kord will all be appearing on planeswalker cards in *War of the Spark*. In fact, watch this teaser if you haven't already:
 
@@ -115,19 +115,19 @@ What does this mean for the set? What changes will it require? How did we pull i
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/Uk7xU6I42u.jpg)
+![](https://i.ormos.uk/4e/f4/4ef4952a39a5c190d0736e18a4c6993e47e07e1606640c7e649c13806a50419a.jpg)
 
 Xenagos is dead. He died in *Journey into Nyx*, and sadly, he died in Nyx, meaning he isn't even in the Theros underworld (unlike a certain white-aligned knight). So, Xenagos isn't anywhere. He's gone, and thus, is one of a handful of Planeswalkers not in *War of the Spark*.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/zjRQS2E6DC.jpg)
+![](https://i.ormos.uk/aa/26/aa269a74a68ca3fcff7d624a9db5dec92964ab6c73312cc57aa52fbdc166dde5.jpg)
 
 While most of the known, living Planeswalkers are in *War of the Spark*, not all of them are, Garruk being one of the absent Planeswalkers. But fear not, Garruk fans, we have plans for Garruk. You'll be seeing him soon enough.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/UMf8lj65oe.jpg)
+![](https://i.ormos.uk/90/4f/904f9ba4826994e53a1eb01efeb08706e89e40a063879625dc4f4ca20d14a992.jpg)
 
 Occasionally on my blog, I have posts that I call "Inquiring Minds Want to Know" where I ask questions to get feedback. Here's the question I posted [back in January](http://markrosewater.tumblr.com/post/182478055268/inquiring-minds-want-to-know-planes-to-visit-in):
 
@@ -190,7 +190,7 @@ Now let's get to your question. Where are we returning that players want us to r
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/TCz6G6y6lP.jpg)
+![](https://i.ormos.uk/d4/7c/d47cb94c513dee007518e9916f042a54d13a8725f47c00bab43e8e95bfa92771.jpg)
 
 We've spent a lot of time over the years digging into the nuances of each color (you can read about much of it [here](/en/articles/makingmagic/2016/11-15-pie-fights)), but the essence of what the colors represent philosophically has been one of the most consistent elements of the game.
 
@@ -198,7 +198,7 @@ So, where are the philosophies trending? The same place they always have. The th
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/y0f80nZ86U.jpg)
+![](https://i.ormos.uk/3a/73/3a737195bc85c06a9d83c04e55568d4a918c66c96f227e71444c25bac08141ca.jpg)
 
 He's still totally lost. He did show up in a piece of art in *Guilds of Ravnica*. . .
 
@@ -212,19 +212,19 @@ He's still totally lost. He did show up in a piece of art in *Guilds of Ravnica*
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/h7a5os4Wss.jpg)
+![](https://i.ormos.uk/31/36/3136f14a150f30afd5decaf9e4c30a255b372ef504b17040a23fb5cf0f0a56b4.jpg)
 
 After *War of the Spark* is *Core Set 2020*. Then in October, we're going to be visiting a brand-new plane. I can't tell you anything about it yet as we're a little too far out from it, but I can say it's a set I've been trying to get us to do for over a decade, and I'm really excited about how it turned out.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/hfBUYVCCpQ.jpg)
+![](https://i.ormos.uk/0d/60/0d601b842e04e398a1de89be8def74f3cbf96e51a4d6f1e9f0d83023a8c73767.jpg)
 
 Commander planeswalkers, lore-centric or otherwise, are solely the domain of the *Commander* decks, and even then, aren't something we do every year. We have been trying to infuse our supplemental products and relevant Standard-legal ones (liked *Dominaria* and *Core Set 2019*) with more lore-centric cards. For example, [*Modern Horizons*](/en/articles/feature/2019/02-28-announcing-modern-horizons) is chockful of references to *Magic*'s past, both in creative and mechanics.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/tUZryc56VB.jpg)
+![](https://i.ormos.uk/c3/c7/c3c7ca534df466c45770ea28c3ed6ecfe7f6cebb9b64400bc84042a6bb6865c9.jpg)
 
 The secret is to look in different places for different sets. For example, whenever we do a top-down-inspired design, we do a lot of research into the original source material to find out all the cool things that we may not be aware of. I also like to look at pop culture to see how other people have handled the source in question.
 
@@ -234,7 +234,7 @@ One of the most important parts of any set I design is to start by coming up wit
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/zSgfoJ3N85.jpg)
+![](https://i.ormos.uk/0c/5e/0c5e6e064dfae4b73c759b9bf54769f58684e107e79c1165ad2ca8ce1af3db7d.jpg)
 
 We don't know. Here's the little we do know: Volrath visited an as-yet-unidentified plane and discovered slivers. A fellow shapeshifter, he was so fascinated by these mesomorphic, hive-minded creatures that he brought the Sliver Queen to Rath.
 
@@ -246,19 +246,19 @@ Will we ever visit the sliver home world? Hopefully, one day.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/B4aN1rdYIN.jpg)
+![](https://i.ormos.uk/d2/60/d26020d6e56195ca51a237d7e7a5b458a0ae66f41dff2c98f3a93aac8ea1ddaf.jpg)
 
 Every time I look back ten years, I'm always happy to see how much design technology has improved and expanded. There are always things that I know would have surprised the ten-years-younger me. So, when I look forward ten years, I hope for the same thing. I want *Magic* to continue to grow and evolve often in ways I might not be able predict right now.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/SwgSlKeWGo.jpg)
+![](https://i.ormos.uk/ee/41/ee41c962834333e7ddb7b559795c71921e4f4bbd8a87a174aa474eb2c28c4869.jpg)
 
 I do the majority of my card designs at work, either sitting at my desk or creating cards in meetings with my Design team. I do the majority of my "big picture" work—crafting how the set is coming together or creating mechanics or larger themes—when I'm busy doing other things, often out of the office. We'll talk through ideas in meetings, and then I let it percolate in the back of my head. Some of my best ideas have come about when I was busy doing other things. I created the entwine mechanic (from original *Mirrodin*), for example, in a dream.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/j6UtF33Vc6.jpg)
+![](https://i.ormos.uk/58/7d/587d9dea0a4237b07e928683d78d3632a5c0052380e0f7e07628a0cf2617ad38.jpg)
 
 The current answer is nowhere. When the Mending occurred (during *Time Spiral* block) it shut down all the existing planar portals. The only working portal we've seen since the Mending is the [Planar Bridge](https://web.archive.org/web/20190311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Bridge) invented by Rashmi on Kaladesh, and it was only capable of transporting inorganic material.
 
@@ -266,31 +266,31 @@ Where did it go before the Mending? No one knows for sure, but I've heard rumors
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/q96f7rGeaR.jpg)
+![](https://i.ormos.uk/5f/b7/5fb7a789284e9ea0dca646dc679049d6d652f6c3d979e7f4f1e6cea12b0e6fca.jpg)
 
 Like the slivers, it's not yet a known world. The one thing we do know is that they've showed up on various worlds, the original Phyrexia, Dominaria, Mirrodin, Elspeth's home world. Pre-Mending, they used planar portals, but now that those have shut down, their ability to move to new planes has been greatly halted. They managed to make it to Mirrodin through an unaware, infected Karn. Like the slivers, there's a decent chance we'll one day visit their home world, or possibly just another world they exist on.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/THDtUhIenv.jpg)
+![](https://i.ormos.uk/98/6d/986d3f695c0304a6167a1634c11cf7179314b6cafa682a99033a18f25ce41f34.jpg)
 
 The plane I'd be most excited to visit is Kaladesh. I think the plane is beautiful, and I'd be fascinated with the technology. Also, it's not overrunning with disasters that might endanger me. My runner-up is probably Ravnica.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/ZtR54QyT21.jpg)
+![](https://i.ormos.uk/16/3c/163cd78bfd365abaafa56f829558d6ff5a65b6c56d28971abfd0e54f48f3f26e.jpg)
 
 One of the issues with Ravnica is there are a lot of demands for legendary creature cards. So much so, that Ravnica is the plane with the second highest (behind Dominaria) amount of named, known characters without a card. Between returns to Ravnica and supplemental sets, we've been working to slowly catch up. I believe we'll eventually print a card for Feather, but you need to be patient. There are a lot of cardless Ravnican characters to get to.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/ilf34YsK1s.jpg)
+![](https://i.ormos.uk/59/13/59137d30d324ef8c5037b0c2a51152f253a6b63010cdfbb9c690210f9acfdcdf.jpg)
 
 I've been told he's off roaming the Rubblebelt after losing a fight with Domri for control of the Gruul. I'm pretty sure we'll see him again.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/zsqrQDAAE7.jpg)
+![](https://i.ormos.uk/e0/21/e021d00578acc88c3a7f6925ab05ffc1cb514f1f8d92bc488a44ff4c871337f4.jpg)
 
 Wow, that's a hard one. I've done a lot of traveling over the years. Okay, I'm going to pick one per continent.
 
@@ -306,7 +306,7 @@ This is the one continent I haven't been able to visit while working at Wizards.
 
 I believe Tokyo is the foreign city I've visited the most for *Magic* events. Every visit has been a pleasure. Trading card games are very popular in Japan, and they have the politest player base I've ever met. I haven't had a chance to visit Japan for a number of years, but last year I was able to send a few standees in my place.
 
-![Standee](https://media.wizards.com/2019/images/daily/MM20190311_Maro.jpg)
+![Standee](https://i.ormos.uk/59/37/593791b78053de163e8f7101d4701c1702d8d863c1b9d1f7928df47e6662ecc7.jpg)
 
 If you pushed the first button, I spoke in English, and if you pushed the second, I spoke in Japanese (with a lot of coaching from a translator). I've promised my wife one day I'll take her to Japan, so a return trip is just a matter of time.
 
@@ -330,7 +330,7 @@ One of the things I'll remember most from my *Magic* days was all the traveling 
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/50v4wS00Da.jpg)
+![](https://i.ormos.uk/f2/61/f2614e07cf65615e4ea3d23149c7e86c71c82b357d151c5fe2fe596747e478b9.jpg)
 
 Tabletop *Magic* (the term we use for "paper *Magic*") is at the very heart of the game. In this day and age of people staring at screens, the fact that *Magic* is a game you can play face to face with another individual is a key part of its identity. Yes, we have a lot of exciting plans for digital *Magic*, but that doesn't mean we have any plans of abandoning or even lessening tabletop *Magic*. In fact, we believe expanding further into the digital realm is going to grow our tabletop business as we get to expose more and more people to the excitement of *Magic*.
 

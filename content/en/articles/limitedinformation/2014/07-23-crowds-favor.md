@@ -82,7 +82,7 @@ The first important point to understand about convoke and Limited is that Limite
 
 In Limited, there will always be creatures around, and when it comes to convoke, that means there will always be willing participants to help you cast your convoke spell. (The new wording on the reminder text for convoke is just too good, by the way.)
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li20140723_convoke.jpg)
+![](https://i.ormos.uk/4d/0b/4d0b66c77a173e745fc419e43a321483e5560169440752064084546f2eebb7a0.jpg)
 
 But here's the best part: convoke lets you sequence your plays beautifully. Normally, you are faced with tough decisions like whether you should play your creature or leave your removal-spell mana up. With convoke you can get away with doing both! Just make sure you have enough creatures to help cast your convoke spell and you are all set. This is particularly important for convoke spells that are [instant speed](https://web.archive.org/web/20140723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+%5B%22Magic+2015+Core+Set%22%5D&text=+%5Bconvoke%5D&type=+%5BInstant%5D), as you can cast things on your opponent's turn even when you are tapped out on lands.
 

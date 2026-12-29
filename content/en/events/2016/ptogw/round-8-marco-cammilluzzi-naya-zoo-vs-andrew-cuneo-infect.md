@@ -69,7 +69,7 @@ Cuneo arrived with one of the Modern format's trickier decks: Infect. The green-
 
 Cammilluzzi's deck had plenty of those, especially because his [Lightning Bolt](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Lightning Helix](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) doubly served as reach to finish off opponents after his Naya Zoo deck had delivered the beatdown over several turns. Starting with [Wild Nacatl](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) and curving up to [Knight of the Reliquary](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary), in the right circumstances the deck could apply plenty of pressure while dominating the ground.
 
-![](http://media.wizards.com/2016/events/ptogw/r8_cammilluzzi_cuneo.jpg)  
+![](https://i.ormos.uk/ae/ba/aeba5042c99015943219badbcfb568bf1b4fc599af818c5c56f7275e7dd3021c.jpg)\
 *Marco Cammilluzzi and Andrew Cuneo were both playing fast decks, but both had slightly different approaches to their game plans.*
 
 # The Games
@@ -82,12 +82,12 @@ That was enough for Cuneo, who was finally out of both protection and attackers.
 
 [Gitaxian Probe](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) led off the second game for Cuneo, and it revealed a hand with only one land but [Birds of Paradise](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and a grip of removal spells for Cammilluzzi. With full knowledge of what he must play around, Cuneo followed with [Glistener Elf](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf) while Cammilluzzi just played the Bird and passed.
 
-![](http://media.wizards.com/2016/events/ptogw/r8_cuneo.jpg)  
+![](https://i.ormos.uk/33/90/339088dfa26287ff7ab2d765b56e085f2a6dd080d084bb95e1ee3e80df8dd85f.jpg)\
 *Cuneo's never one to let up, as his experience at the Pro Tour continues to carry him far.*
 
 A second Elf joined Cuneo's team, though both were felled by removal spells on the next turn. A third threat in [Blighted Agent](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) came next, and when Cammilluzzi untapped, he faced an interesting decision: With two removal spells in hand, he could burn one to take out the [Blighted Agent](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) but wouldn't draw anything from Cuneo's hand. If he waited, he could beat one protection spell from Cuneo and try to prevent the [Rancor](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) from ever returning.
 
-![](http://media.wizards.com/2016/events/ptogw/r8_cammilluzzi.jpg)  
+![](https://i.ormos.uk/c2/a4/c2a4af57a7feac5b5b8723b9ebd617aae47225bfa81f437e77f65fb1076ccf2a.jpg)\
 *Bolt that. Helix that. Path that. Attack you.*
 
 Cammilluzzi opted for the second option, throwing a [Lightning Helix](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) at the [Blighted Agent](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) when Cuneo tried to attach [Rancor](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor). When Cuneo responded with [Might of Old Krosa](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Old+Krosa) to protect the Agent, Cammilluzzi was ready with [Path to Exile](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile). But a second protection spell in [Spell Pierce](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) rendered the plan moot, and the now-huge [Blighted Agent](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) finished the game in one swing.

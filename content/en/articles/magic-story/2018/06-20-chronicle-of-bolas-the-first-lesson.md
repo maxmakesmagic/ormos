@@ -88,7 +88,7 @@ Her twin sister climbed up beside her, squinting against the rising sun. "It isn
 
 Yasova clambered up beside them, dropping to one knee beside the girls. The high plateau spread before them, so wide and bare it seemed the skin of the earth had no clothing to protect it. A straggly line of stunted trees marked the course of a stream that wound across the plateau. Otherwise, the stark landscape was nothing but stretches of grass, marshy hollows, puddles of icy water melting out of patches of snow, and knobs of bare rock like this one poking above the grass amid a tumble of boulders. The wind never let up, rippling through grass, tugging at loose strands of Naiva's hair.
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Rugged-Highlands.jpg)
+![](https://i.ormos.uk/6f/19/6f19c85999e4dcb545ff2dd30b48e25f73f7f70d3aeb6496238fd53fd5e8b2ee.jpg)
 
 [Rugged Highlands](https://web.archive.org/web/20180620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426631) | Art by: [Eytan Zana](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BEytan%5D+%5BZana%5D)
 
@@ -156,7 +156,7 @@ Some ways away from the watercourse, amid high grass, a knob of rock rose about 
 
 Naiva was eager to get going. She left her pack with the others and, carrying only her spear and knife, hurried into the tall grass. Although the grass was tall enough to hide her from view, it rustled as she moved through it, a nuisance she'd never had to deal with in the mountains where grass never grew this high.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Forest1.jpg)
+![](https://i.ormos.uk/0b/6e/0b6e875a24e576acb7d98582f3d1b8e4cbf459d698e56f2c35abae762c9895d7.jpg)
 
 [Forest](https://web.archive.org/web/20180620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443155) | Art by: [Titus Lunter](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTitus%5D+%5BLunter%5D)
 
@@ -202,7 +202,7 @@ Maybe their voices woke him, or maybe he was all along fighting his way back to 
 
 "How badly did I hit my head?" he whispered. "My vision shows me two. It is said the Temur whisperers have the power to create a double of themselves out of ice. Is one the magical revenant of the other?"
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Mirror-Mockery.jpg)
+![](https://i.ormos.uk/2d/a1/2da12d0df3be8160c45a36d713a197ffe646fb46c79ca6231cd9c45090e59695.jpg)
 
 [Mirror Mockery](https://web.archive.org/web/20180620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Mockery) | Art by: [Ryan Alexander Lee](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRyan%5D+%5BAlexander%5D+%5BLee%5D)
 
@@ -228,7 +228,7 @@ He took in several ragged breaths to build strength for more words. "Ojutai dest
 
 Grandmother's brow wrinkled. A glimmer woke in her eyes, a flash of excitement, a thrill of fear and hope. "The Spirit Dragon spoke to your shamans?"
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Haven-of-the-Spirit-Dragon.jpg)
+![](https://i.ormos.uk/76/86/768620cee9f1e12876d0e8c8c72aac44ab6bb70801109c10c4314a2f7619daaa.jpg)
 
 [Haven of the Spirit Dragon](https://web.archive.org/web/20180620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haven+of+the+Spirit+Dragon) | Art by: [Raymond Swanland](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRaymond%5D+%5BSwanland%5D)
 
@@ -310,7 +310,7 @@ Nicol stared at everything too, the sky so wide and the clouds like mist, and th
 
 In a valley high in the mountains spread a deep, dark lake. A long lean dragon with metallic sheen on his scales was stretched out on a flat outcropping of bare rock, forelegs hanging over the edge, his sleek head dangling over the water as if he'd fallen asleep. As we flew excitedly around him, seeking a place to land, something monstrously large turned in the waters of the lake, vanishing into murkier depths. From his perch on the outcropping, Chromium Rhuell looked up sharply and with the greatest displeasure.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_BEwwayTuZd.jpg)
+![](https://i.ormos.uk/af/92/af9222457415e27cf82c71ec1d7c074342e945494a354fe8a4185831f654261c.jpg)
 
 Art by: [Chase Stone](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChase%5D+%5BStone%5D)
 
@@ -358,7 +358,7 @@ I flew over, Nicol beside me. When we landed next to her, she turned raw red eye
 
 "Go hunt your own." She tore off a great slab of flesh, and with blood staining her muzzle and teeth, she gnashed and swallowed, then turned her head again to glare at us. "You're so small, the two of you. Little runts. Probably too small to hunt."
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_HKcN8DyjBo.jpg)
+![](https://i.ormos.uk/62/57/6257b6d305336dce3a1ef255ab3b8573170905b68a19be3ae818f21944c76c8f.jpg)
 
 Art by: [Svetlin Velinov](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSvetlin%5D+%5BVelinov%5D)
 
@@ -410,7 +410,7 @@ We cleaned ourselves off in a hot sandbank and napped in the afternoon sun. Afte
 
 By this time, we had explored into new territory. Several times we were chased by a big ugly dragon named Vaevictis Asmadi who, with his siblings, furiously guarded a territory they claimed for their own hunting grounds even though it had plenty of space and game enough for many hunters to cull. So, we explored farther afield, for to us, it seemed the land was vast and the ocean that girdled it an insurmountable barrier. We were so young and ignorant in those days.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_DtjMPaP5Ko.jpg)
+![](https://i.ormos.uk/4a/ff/4afffbbef57a793760c76b978f167f0bb35e35b25a31cc892977fda5c7bc9de6.jpg)
 
 Art by: [Steven Belledin](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSteven%5D+%5BBelledin%5D)
 
@@ -478,7 +478,7 @@ I was pleased to hear him be so reasonable. I thought I knew him down to his bon
 
 So, it was then that we accompanied Arcades back to the town. He made us known to the people there, and they greeted us with awe and respect, although, perhaps not quite as much awe and respect as they showed to Arcades, whom they called "Dragonlord."
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_DqeuhhOJIY.jpg)
+![](https://i.ormos.uk/ca/ae/caaec504b2078ab64dbbdda8481ae166c2b2500218681ffa69269d5633e14066.jpg)
 
 Art by: [Even Amundsen](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steve%20Prescott%22%5D)
 
@@ -522,7 +522,7 @@ His voice was breathless and lost. "But that dispute between us was all settled 
 
 The words fell hollowly, given the evidence.
 
-![](https://media.wizards.com/2018/images/daily/cardart_EMN_Murder.jpg)
+![](https://i.ormos.uk/06/d3/06d37fdb2b851746f89a954eb98e235734e089bc34033ad228844bc789268a2e.jpg)
 
 [Murder](https://web.archive.org/web/20180620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=414393) | Art by: [Tyler Jacobson](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTyler%5D+%5BJacobson%5D)
 
@@ -576,7 +576,7 @@ A loud rustling like the sound of rainfall swept over them, though the sky remai
 
 A shadow fell across them as a dragon's head and sinuous neck rose from behind the outcropping. It was a stunningly beautiful creature, scales a pale gray-white with a hint of blue. A dark blue crest rose from the center of its head between two long, elegant horns. Its gaze marked them, each one, and dismissed them, each one, with a gleam of intelligence nothing like the brute hunger of Atarka's antlered broodlings. Then it saw the young man still seated on the ground. The creature hissed, threads of a cold, misty haze leaking from its nostrils.
 
-![](https://media.wizards.com/2018/images/daily/cadrdart_DTK_Cunning-Breezedancer.jpg)
+![](https://i.ormos.uk/f5/58/f5589ab10441f544e776b6b93f9f179c751f58085851f6b53a8a71a08cae7c85.jpg)
 
 [Cunning Breezedancer](https://web.archive.org/web/20180620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Breezedancer) | Art by: [Todd Lockwood](https://web.archive.org/web/20180620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTodd%5D+%5BLockwood%5D)
 

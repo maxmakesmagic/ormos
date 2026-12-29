@@ -67,7 +67,7 @@ After the [Summer Bloom](https://web.archive.org/web/20160827000000/http://gathe
 > 
 > — Paul Cheon (@HAUMPH) [August 23, 2016](https://twitter.com/HAUMPH/status/767901260687167488)
 
-![](http://media.wizards.com/2016/events/gpind16/Nass-3.jpg)  
+![](https://i.ormos.uk/6d/a3/6da3e6fdf6ebcd0749318dd5a1184cedcaf7567d9e83cf61232cd5559179a87d.jpg)\
 *This is Matt Nass. Not pictured: shorts.*
 
 Matt Nass, a 24-year old game designer from Denver, stormed onto the scene with his Elves deck to win[Grand Prix Oakland 2010](/en/articles/event-coverage/undated/nass-steamrolls-oakland-in-dynamic-debut). Since then, he has become known as an aficionado of powerful combo decks. Most notably, he was responsible for brewing up the Four-Color Rally deck that dominated Standard last year.

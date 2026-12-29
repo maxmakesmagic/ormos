@@ -189,13 +189,13 @@ The new Standard is a tough cookie to crack. Geralf's Messenger decks of all var
 
 Things change quickly, though. The brewers of the world quickly caught on to the staleness of the format and suddenly there were herds of Thragtusks stampeding all over the Zombie decks. That's where we are now. Thragtusk has become the format-defining spell and players are being forced to build their decks accordingly. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr218_thragtusk.jpg) 
+![](https://i.ormos.uk/7b/3b/7b3b99f1346cca923764909ca211d14bb87c0cbf5a67f3a9ecd5de1be1043728.jpg)
 
 Thragtusk | Art by [Nils Hamm](https://web.archive.org/web/20121025000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22nils%20hamm%22])
 
 Here's a breakdown of the 4–0 decklists from October 19–21 by archetype:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr218_standard_chart.jpg)  
+![](https://i.ormos.uk/98/66/9866ac6e78433618851189960def47797d5cf2a5488d365bd14b8cbfe2d0b02c.jpg)
 
 Jund Midrange decks are the big winner this week. The new big dog on the block is similar to the dominant strategy from *Innistrad* Block Constructed. The deck aims to grind out opponents with efficient removal and transition into a deck that piles on bomby monsters in the mid- to late game. All of the lists are very different, but there are a few commonalities that should make the deck recognizable. Four Thragtusks is a must in a format where mono-red and aggressive Geralf's Messenger decks are enjoying some degree of success. 
 
@@ -735,8 +735,8 @@ Knowledge is power!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_Top_FIX.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_Button01_Static.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_RightOfButton01.jpg) 
+![](https://i.ormos.uk/fb/aa/fbaa0fb17202f1ba715deb01bf780c71647ef8daec3d55ff0e5918a895df62f7.jpg) ![](https://i.ormos.uk/6a/67/6a6775ce0e02718fc825fc9affdd2f296e369c2961d5967b5648c70f50736986.jpg) [![](https://i.ormos.uk/85/66/85666f457e51da5b73b9c8836a0f96f8fa16b0658495e0b4497c9852619674e1.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day) ![](https://i.ormos.uk/89/0c/890c6a6069f5e35905ec71694c50997e46626345175b7bc3cc5ccfa698de21a2.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_LeftOfButton02.jpg)
+![](https://i.ormos.uk/98/8e/988ef70bfaa576e28cf9ed86ab1dff7200c74131e5851d96a49e1255b5031658.jpg) ![](https://i.ormos.uk/f5/e1/f5e16eacf34d2b26fdc962c298e2912147cea8aa9f99082164a02692170f4ea7.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_Button02_Static.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day)
+[![](https://i.ormos.uk/f9/94/f9946e65fddf1b3b1fb89cd972a8ff6505772486bb9732b74717597d5c9971b5.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day)

@@ -69,7 +69,7 @@ A tense Top 8 announcement followed, and Dean—who had resigned himself to a fi
 
 Déjà vu, anyone?
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_dean_turtenwald.jpg)  
+![](https://i.ormos.uk/b1/24/b1241c60455794aaaec63b0006165ce8795b59286bf7dd674e1e11222c209dc7.jpg)\
 *Owen Turtenwald dispatched Paul Dean in Round 16 of the Pro Tour to give his teammate a shot at the Top 8. However, Dean squeaked in, and now he had a change to turn the tides.*
 
 # The Decks
@@ -82,14 +82,14 @@ Dean armed himself with Abzan, harnessing the power of [Siege Rhino](https://web
 
 Both players began the game on six cards, but while Turtenwald set up his mana with a pair of [Mystic Monastery](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Monastery), Dean got out of the gates quickly with a [Warden of the First Tree](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) and then a [Hangarback Walker](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker).
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_turtenwald.jpg)  
+![](https://i.ormos.uk/3b/ad/3badf66237b8fec41a32a9b4537f4bfc49eed309a27a4eaf6b817d59831e9965.jpg)\
 *Coming off a finals finish at the 2015 World Championship, Turtenwald has already begun his early lead towards a seat in next year's tournament.*
 
 Turtenwald finally got on the board in turn 3 with [Mantis Rider](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), and began to take 3 point chunks out of Dean's life total. After trading damage for several turns, Dean was forced to burn [Murderous Cut](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) on the Mantis, while Turtenwald responded by using [Crackling Doom](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) to remove a [Warden of the First Tree](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree). But with no second creature and a growing [Hangarback Walker](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) on Dean's side, the American found himself backed up against the wall.
 
 Unfortunately for Turtenwald, that wall crumbled when [Gideon, Ally of Zendikar](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) appeared, and one draw step later, they moved on to the second game.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_dean.jpg)  
+![](https://i.ormos.uk/a8/7f/a87fc95943795ffe9d2633e66ad1e62cb79affbc2ce71152ff2a9f7655c425b3.jpg)\
 *Dean was all smiles on being in the Top 8, and he's even got a shot at evening the record against his Round 16 opponent.*
 
 Turtenwald had a two-drop this time, deploying [Soulfire Grand Master](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master) to match up against another [Warden of the First Tree](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree). But while Dean had [Anafenza, the Foremost](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) to add to his board, Turtenwald was forced to play [Nomad Outpost](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Outpost) tapped, missing his third mana when it was most critical. A huge attack from Dean dropped Turtenwald to a scant 6 life in the lightning-fast span of two turns, and a follow-up [Wingmate Roc](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) meant Turtenwald had no chance to climb back in the game.

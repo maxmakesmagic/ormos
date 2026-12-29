@@ -86,7 +86,7 @@ After last weekend's pair of Standard tournaments, it's time to take a break fro
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_Omaha.png)
+![](https://i.ormos.uk/da/25/da2512c2976c361751bf7ef970d40deb1ecf236f34ed0024cd1c12d5f4314a8c.png)
 
 First up is [Grand Prix Omaha](https://web.archive.org/web/20150109000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-omaha-2015), North America's first Modern Grand Prix since the release of *Khans of Tarkir*. Europe has had two in the last few months, but this will be the first time we can see not only how the format has evolved from GP Madrid and Milan last year, but also what differs in deck preferences between Europe's and North America's *Magic* players.
 
@@ -96,7 +96,7 @@ Join hosts Marshall Sutcliffe, Hall of Famer Ben Stark, Brian David-Marshall, Ra
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Looking to dive into the world that goes even further back than Modern? Tune in to the StarCityGames.com [Open Series event in Philadelphia](http://www.starcitygames.com/events/100115_philadelphia_fact_sheet.html) this weekend to look into the world of [Brainstorm](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s and more! This Open Series event features fifteen rounds over two days featuring all kinds of [Brainstorm](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s, [Ponder](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)s, [Show and Tell](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)s, [Exploration](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration)s, [Lightning Bolt](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s, [Karakas](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karakas)es, [Mother of Runes](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes), [Dark Ritual](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual)s, [Tendrils of Agony](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony)s, [Lion's Eye Diamond](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond)s, and a whole lot more!
 

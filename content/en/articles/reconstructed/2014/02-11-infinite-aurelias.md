@@ -191,7 +191,7 @@ And here's the other piece! While normally I wouldn't want too many copies of a 
 
 I could see moving to three copies and making the Aurelia interaction something that's nice if you draw her, no harm done if you don't—a very real worry is that your opening hand will just have two or three Aurelias, which is a virtual mulligan—but I'd rather stick with four to help on the consistency. A full set of Aurelias it is!
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk06_286_sylvancaryatidvoyagingsatyrshurtaadruid.jpg)
+![](https://i.ormos.uk/ac/bd/acbd6e8f6e138ab2d4418aefdd64ee1d706c56ecc6379683c124a33cee18a168.jpg)
 
  
 

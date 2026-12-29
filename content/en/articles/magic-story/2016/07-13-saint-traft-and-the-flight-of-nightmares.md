@@ -114,7 +114,7 @@ Grete nodded, staring at the rough path ahead.
 
 She wondered what would they find—in the city, in the cathedral. Her heart quickened and her stomach lurched more violently as she thought of Thraben, her home for so many years. What if it had become like Hanweir, people and village fused into a single entity? What if there was nothing left to save? What if Avacyn really was...
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_6yxXEWxbLt.jpg)
+![](https://i.ormos.uk/93/1d/931d22e777d3849fb61501b9c3809a74fa229d64fac759d6dfc34b708bfd9a93.jpg)
 
 [Hanweir, the Writhing Township](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir%2C+the+Writhing+Township) | Art by [Vincent Proce](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 
@@ -150,7 +150,7 @@ She reached for the spear again, and this time her hand closed firmly around the
 
 Grete dismounted and approached the gryff—nervous at first, but as soon as she was close enough to touch it, Thalia saw the fear melt away. Gryffs were calming.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ZC2nNmarwk.jpg)
+![](https://i.ormos.uk/e4/58/e45834f05de3740f141ec538abd909955cd7c87f56c266333593e8bde2de9531.jpg)
 
 [Dawn Gryff](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Gryff) | Art by [Christine Choi](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 
@@ -198,7 +198,7 @@ At first, the horrors seemed more interested in making their own way toward Thra
 
 But then she strayed too close to a shambling thing the size of a large horse, and it wheeled on her. It had once been a horse, she guessed—no, a horse *and rider*, now fused together in a hideous mass of flesh. Something like six legs supported the thing, and interwoven cords of magenta flesh covered its sides, fusing what had once been rider and steed together. Jagged teeth jutted from various jaw-like structures beneath a ratty mane, and an orange glow beneath a three-cornered hat must once have been the face of the rider. A halberd was almost swallowed up in the tangle of tentacles.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_Vk8Ayo6l8l.jpg)
+![](https://i.ormos.uk/e0/37/e037e6dac23ea603bc5f6d637d3580929947e6de3dc092efecd6879941f9bcd9.jpg)
 
 [It That Rides as One](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=It+That+Rides+as+One) | Art by [Daarken](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -262,7 +262,7 @@ It was ludicrous, in a way, yet deathly serious. Thalia sat astride a gryff whos
 
 "We have common cause, human," the vampire called. "I'm Olivia Voldaren, lady of Lurenbraum and progenitor of the Voldaren line."
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Olivia-Mobilized-for-War.jpg)
+![](https://i.ormos.uk/af/d1/afd13a45f5520fb84a19f55b9cd49e4ea2698ea1365652906fe07c1df64fe3a8.jpg)
 
 [Olivia, Mobilized for War](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia%2C+Mobilized+for+War) | Art by [Eric Deschamps](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -304,7 +304,7 @@ Thalia rode for a time with her eyes closed, trusting her gryff to lead the way 
 
 *A painting inside caught her eye. It showed Traft, she knew now, or his geist, standing behind a red-haired woman who held a sword in her four-fingered left hand. His hand was on her shoulder.*
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Invocation-of-Saint-Traft.jpg)
+![](https://i.ormos.uk/87/89/8789dc26bcd0c9984fc9bc220478a96018d964b35aebbc5448dacb36488762e4.jpg)
 
 [Invocation of Saint Traft](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invocation+of+Saint+Traft) | Art by [Igor Kieryluk](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -326,7 +326,7 @@ The gryff shivered beneath her, and she opened her eyes, looking around for what
 
 But her soldiers were feeling the weight of it. She could see the wildness in their eyes, the desperation born of a growing conviction that the world's end was drawing near, that they were marching to an apocalyptic last battle.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_3OwlL4n9XG.jpg)
+![](https://i.ormos.uk/d0/71/d0713fd2245246f4ae137e387f134fa520bdbee7ffb88658589adace8e497740.jpg)
 
 [Fiend Binder](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Binder) | Art by [David Gaillet](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Gaillet%22%5d)
 
@@ -358,7 +358,7 @@ For some of them, she realized now, it was too late. She saw cathars writhing on
 
 It was Traft who called them, and they answered his summons. Up from the ground, swooping down from the roiling sky, soaring toward them from the High City, came hundreds of glowing white forms. Out from the mausoleums and the Blessed Grafs, no longer bound by sacred wards whose magic had failed with Avacyn's demise, the spirits of the dead came to the aid of the living. Some rode on spectral steeds, some carried ghostly spears and swords, some were aged and battle-hardened, and some were little children.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Drogskol-Cavalry.jpg)
+![](https://i.ormos.uk/68/7f/687f1af1e8ffab72ce74f47ffdb6e3ae8d959944bd46fcc13ad44ec50d757fe8.jpg)
 
 [Drogskol Cavalry](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Cavalry) | Art by [Igor Kieryluk](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -394,7 +394,7 @@ A great open plaza stretched out before Thraben Cathedral, a place where in happ
 
 Desperate citizens swung shovels and scythes, trying to hold back gangs of twisted cultists. Valiant cathars charged in a tight wedge to break the ranks of faceless monsters, only to find themselves engulfed on all sides. A small pack of werewolves, led by two white-furred beasts, tore into the ranks of their utterly corrupted kin. A hulking skaab stood over the corpse of a wretched scholar, defending its creator with its last shred of strength. Death—so much death.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_flyokEBlPt.jpg)
+![](https://i.ormos.uk/83/5f/835f67e98ad14a4fa23b9b2fd9eb6365d03a4ab5c9518eeb1fe13b7729e189ae.jpg)
 
 [Extricator of Sin](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extricator+of+Sin) | Art by [Craig J Spearing](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 
@@ -412,7 +412,7 @@ Faces turned upward toward her, and she saw terror in the eyes of her own soldie
 
 She turned the gryff and saw the source of the terror. Drifting in the air in front of the cathedral was a huge abomination formed of twisted flesh, writhing tentacles...and feathered wings.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ccFSvKQ43z.jpg)
+![](https://i.ormos.uk/f9/75/f9757ca3710ccb8c659f2a8737d594b32b146802f7c31313b5a764f5d7a183bc.jpg)
 
 [Brisela, Voice of Nightmares](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brisela%2C+Voice+of+Nightmares) | Art by [Clint Cearley](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
@@ -440,7 +440,7 @@ But before Thalia could lift a hand to defend herself, something bright interpos
 
 "Sigarda," she whispered. The archangel of the Host of Herons had never turned against humanity, even at the height of Avacyn's madness. Even now, she stood against her—*sisters*? That meant the fused angel-thing contained Bruna and Gisela, the archangels of the other two hosts. Despair settled into Thalia's gut like stone.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Sigarda-Herons-Grace.jpg)
+![](https://i.ormos.uk/b9/84/b9842b34052cc95b5f7ca2c5c5a8c0693a1f675995fc794479f833eb31909819.jpg)
 
 [Sigarda, Heron's Grace](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%2C+Heron%27s+Grace) | Art by [Chris Rahn](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -524,7 +524,7 @@ But there was no remnant of any natural life, let alone the beauty and majesty o
 
 As it approached, a tidal wave of corrupted monstrosities crested before it, smashing into the plaza and turning the tide once more toward annihilation.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_LGIipLUBO6.jpg)
+![](https://i.ormos.uk/37/13/3713eb5d2921c6e1c7f65535ce8a7426956f30640312214d3b8e4910e582cb92.jpg)
 
 [Thalia, Heretic Cathar](https://web.archive.org/web/20160713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Heretic+Cathar) | Art by [Magali Villeneuve](https://web.archive.org/web/20160713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 

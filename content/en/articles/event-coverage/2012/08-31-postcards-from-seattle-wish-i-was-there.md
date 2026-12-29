@@ -44,11 +44,11 @@ archive_source:
   sha256: 79f8ab59d9723e0019581d1d4103aeaf14c59cff5e3764f417bd105ebff0a856
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_mtg_pc.jpg)
+![](https://i.ormos.uk/d1/ed/d1ed430fbdfd70b8cb33e919e3f658ea3671daccc894962a91abaf761d254cef.jpg)
 
 For just the second time in the ten years I have been doing coverage of high-level *Magic* events, I am forced to the sidelines to watch from home. It is killing me to miss the *Magic* Players Championship, as it is the highest concentration of the best players in the game with this much money and prestige on the line. As I have been watching the event I have been reflecting on my interactions and memories of the participants. Normally, I would be working on a behind-the-scenes look at the event or bringing you an in-depth profile of [World *Magic* Cup](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup) winner Tzu Ching Kuo (my original plan for this week), but instead you get my cough syrup-inspired meandering down memory lane.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_2012_pc.jpg)
+![](https://i.ormos.uk/c0/c2/c0c23d690ec64a92aa9138de133b792db7ce5804b8e9929f744f68086a7a9e80.jpg)
 
 *Kuo, Watanabe, Juza, Yasooka, Finkel, Damo da Rosa, Ochoa, Duke, Estratti, Nakamura, Iyanga, Kibler, Utter-Leyton, Scott-Vargas, Turtenwald, Hayne*
 

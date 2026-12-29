@@ -165,7 +165,7 @@ render_recovery:
 ---
 Hello and welcome back to the Lab. This week I've got a mixed bag of sorts for you all. The most obvious party favor in the bag is exalted, the given theme to this week's website coverage. However, I have a lot more Omniscience decks in my inbox that I think deserve a mention, so the second half of today's column will be dedicated to those.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl205_thunder.jpg) 
+![](https://i.ormos.uk/d6/ed/d6edf2a729539bd35fadb998a83e164f8158f2e7c234077c38b95290751ce8ce.jpg)
 
 Thundermaw Hellkite | Art by [Svetlin Velinov](https://web.archive.org/web/20120723000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22svetlin%20velinov%22])
 
@@ -235,7 +235,7 @@ I love the idea of enabling a huge exalted Thundermaw Hellkite! Lots of disrupti
 
 Alright, onto Sublime Archangel. Leave it to a mythic rare to vastly expand the potential of exalted. I don't think I've ever read the phrase "each triggers separately" with such reverence. (Sorry, Cavalry Master.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl205_sublime.jpg) 
+![](https://i.ormos.uk/4e/25/4e2569e63c5b00d66e33bedef36ec08d861c0e85cbb6268430cea00e9903830d.jpg)
 
 Sublime Archangel | Art by [Cynthia Sheppard](https://web.archive.org/web/20120723000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22cynthia+sheppard%22])
 
@@ -309,7 +309,7 @@ Alright, onto the other Omniscience decks. Again, these are just fun decks that 
 
 Michael Jeffery sent in a list with an admirable plan: dome your opponent with multiple Searing Winds. With Eldrazi backup. He wrote: 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl205_omni.jpg) 
+![](https://i.ormos.uk/5b/a2/5ba22f294bd1526ba4b99f3981da395357c69c1c4457e27927b4a376befd8481.jpg)
 
 Omniscience | Art by [Jason Chan](https://web.archive.org/web/20120723000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jason+chan%22])
 

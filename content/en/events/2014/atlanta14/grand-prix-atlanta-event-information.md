@@ -114,7 +114,7 @@ The weekend concludes with one of the hottest events in **Magic**dom - the Super
 
 * * *
 
-![](http://media.wizards.com/images/magic/promotional/gpatlmatfinal.png) 
+![](https://i.ormos.uk/92/04/9204e8c2c205030f3dff31464e656a082410f06f8fe3d17ad917d1efce2f9444.jpg)
 
 *Remember your Grand Prix Atlanta experience with this amazing keepsake playmat brought to you by Pastimes and the amazing artist Sandara (from GP Houston and Louisville playmat fame). Get yours by registering as a VIP or playing in various amazing side events all weekend long at the Grand Prix! (Check out the side event schedule at [www.pastimes.net/gpatlanta](https://web.archive.org/web/20140602061546/http://www.wizards.com/Magic/TCG/www.pastimes.net/gpatlanta).) The playmat is also available with special promotions, so be sure to follow Pastimes at [www.facebook.com/pastimes](https://web.archive.org/web/20140602061546/http://www.wizards.com/Magic/TCG/www.facebook.com/pastimes) to keep posted on ways you can take home one of these great mats (even if you are not at the Grand Prix!)"* 
 

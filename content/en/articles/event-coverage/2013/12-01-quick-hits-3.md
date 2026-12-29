@@ -46,32 +46,32 @@ render_recovery: []
 ---
 **Do you have a favourite niche archetype in *Theros* draft?**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/smith_qh.jpg)
+![](https://i.ormos.uk/39/0b/390b880cc2831905c79cf7043e6641fd2198194187a12997993ead5865a30b5e.jpg)
 
 Robert Smith, GP Seattle 2012 Champ — *“Mono-red with 14 land and 3-4 [Dragon Mantle](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle)s. Play as many [Bronze Sable](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable)s and [Satyr Rambler](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Rambler)s as you have to.“* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/turtenwald_qh.jpg)
+![](https://i.ormos.uk/b2/b2/b2b2a8d6d865aca95a4a4292a20f3e25c59e227663c7e2626ffc94cca8b22ad5.jpg)
 
 Owen Turtenwald, Trophy Hunter — *“I don't have one, I just always force Blue-Black.”* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/samms_qh.jpg)
+![](https://i.ormos.uk/46/1b/461b4d698c32f9e955fb4fc24fd2831db24bddba5bf9c59f9a12e9c429991f1b.jpg)
 
 Phil Samms, Canadian Icon — *“Black-Blue Tempo. Just not hyper-aggressive.”* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/parke_qh.jpg)
+![](https://i.ormos.uk/b2/4b/b24b5856bd7e91b62f1cae53d56e8a6a475b7c53105f6070b375913da72aa1fe.jpg)
 
 Jamie Parke, Worlds 2008 Finalist — *“Black-Green. It has the most powerful cards, but you need to draft to survive the early game.”* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/jensen_qh.jpg)
+![](https://i.ormos.uk/a0/97/a09787cfd835991760683c197ff1933b99a172c4b836a8edb2d0c57412328f8d.jpg)
 
 William Jensen, Hall of Famer — *“Does blue-black count as "niche"? If not, then no.”* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/hayne_qh.jpg)
+![](https://i.ormos.uk/7c/26/7c26bf91286a24843f4de3c5e9c07087b55402a968aa11b129b10ddeaa3a7252.jpg)
 
 Alexander Hayne, Miracle Man — *“Blue-Red Scrye. [Flamespeaker Adept](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamespeaker+Adept) is so powerful. [Aqueous Form](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) is the card you really want, but you have access to a lot of Scry effects with [Omenspeaker](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker), [Titan's Strength](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength), [Rage of Purphoros](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+of+Purphoros) and so on.”*

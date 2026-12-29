@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/DaveandAdams_Team.jpg)
+![](https://i.ormos.uk/d9/3c/d93cb89ee53e6b45f37722813bde14a6703ed83a1edd18609cd2b9f137c568aa.jpg)
 
 Dave & Adam's is back with an almost completely new roster, with only Pro Tour *Kaladesh* Top 8 competitor Joey Manner returning to the team from last season.
 

@@ -71,7 +71,7 @@ For Müller, that meant [Chandra, Flamecaller](https://web.archive.org/web/20170
 
 Meanwhile, Watanabe was a little softer to Zombies in the main deck—even though he swept it in the quarters—but had access to [Glimmer of Genius](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) and [Torrential Gearhulk](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), providing a solid "backup" plan to just cheating out early an early [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger). It was a mirror match in terms of Marvel-Ulamog, but both decks could attack on a different axis very easily.
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170514-2267.jpg)  
+![](https://i.ormos.uk/0c/84/0c84f6fec01bad8e20fe1a39c004df077bb5449d11b57d07a7cb1155f9aa9777.jpg)\
 *Only one of these two players could move on to compete for the title of Pro Tour* Amonkhet *Champion.*\]
 
 # The Games
@@ -84,7 +84,7 @@ Watanabe fought back with a Marvel of his own, but Ulamog was hiding from him as
 
 And so Müller Marveled right back, with [Chandra, Flamecaller](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) resolving and allowing the Danish pro to discard his hand to draw a new one. The reason for the Marvel misses became clear when he discarded a pair of Ulamogs, to a small laugh from Watanabe. He passed the turn, and the dance continued. Call it a two-step, because in tandem with Müller, Watanabe found his best non-Ulamog card: [Torrential Gearhulk](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk). It recast [Glimmer of Genius](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius), and Watanabe did his best to set up for his next turn should Müller fail to find an Ulamog.
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170514-2314.jpg)  
+![](https://i.ormos.uk/9e/1a/9e1ae0066592aca0e933410d523ccab2cfe07b65888d7cc6e269ea9cd0d2b7ed.jpg)\
 *Yuuya Watanabe chuckles as two Ulamogs make their way from Müller's hand to the graveyard.*
 
 That's exactly what happened, as Müller made tokens with Chandra and then passed the turn back with just five energy available. Watanabe didn't have the same problem, as another [Glimmer of Genius](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) put him to six energy and enabled him to spin the wheel. This time it came up all Ulamog, and to exile went Müller's Chandra and [Aetherworks Marvel](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel).
@@ -97,7 +97,7 @@ It began with both players creating excess energy, with [Rogue Refiner](https://
 
 Ulamog was the reward, and one attack later it had exiled half of Müller's remaining library. With the game seemingly over, Müller drew for his turn with his back up against the wall. But this time it was his deck that cooperated, and his own [Aetherworks Marvel](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) arrived. Watanabe activated Marvel in response, though all it yielded was [Rogue Refiner](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner). That gave Müller the window to activate his, and the roar from his teammates in the crowd gave away the result—his own Ulamog off the top to exile Watanabe's Eldrazi and Marvel.
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170514-2308.jpg)  
+![](https://i.ormos.uk/c5/aa/c5aa11d9e822efb80d57100b8e5ce7841be89a131f61fb9c3011cbf449a9767c.jpg)\
 *Martin Müller sees the game swing back in his favor after his titan dispatches Watanabe's.*
 
 Just like that, the game had swung. And it would swing right back. Taking the hit in stride, Watanabe calmly tapped ten mana and hard-cast a second Ulamog, returning the favor to Müller and ending the game a turn later.

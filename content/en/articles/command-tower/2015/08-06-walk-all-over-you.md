@@ -76,7 +76,7 @@ render_recovery:
 ---
 Planeswalkers are a central part of the *Magic* experience now. It's been eight years since [Chandra Nalaar](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), [Jace Beleren](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren), [Liliana Vess](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess), [Ajani Goldmane](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane), and [Garruk Wildspeaker](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) first appeared. Now, each of them have multiple versions reflecting story and character development.
 
-![](http://media.wizards.com/2015/images/daily/CT20150806_art_PW.jpg)
+![](https://i.ormos.uk/82/5d/825d3ff03198002a93b345ae0e969a5d3c601ce04d868ced3736185aa4fa436c.jpg)
 
 Art by [Brad Rigney](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Brad+Rigney%22%5D)
 

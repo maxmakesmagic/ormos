@@ -54,14 +54,14 @@ render_recovery: []
 ---
 946 showed up at the inaugural Grand Prix Guangzhou with their trusty Modern decks, but only so many players can go undefeated. In our case, we've got three players at 9-0 and none at 8-0-1. This means our heroic trio are way ahead of the pack and have a significantly less arduous path to the Top 8 tomorrow!
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D1_Jia.jpg)  
+![](https://i.ormos.uk/79/19/79191d6ab98267f09e5dfe676faad09087a6d913338fa13fe483307ede9c8c17.jpg)\
 *Jia Hao trail-blazes his way to 9-0!* 
 
 The first player to emerge victorious in his match was local hero Jia Hao. Piloting Naya Burn (without [Wild Nacatl](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) just in case you were wondering), Jia was able to defeat fellow countryman Guo Xiaoyu with a flurry of burn spells he was on the receiving end of twenty copies of [Grapeshot](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot).
 
 [Goblin Guide](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), [Monastery Swiftspear](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and [Eidolon of the Great Revel](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) continue to remain very scary creatures, especially when summoned alongside assorted cards with Lightning, Lava and Bolt in their names. Clearly, Burn remains a potent strategy, especially if it is under the radar or underestimated.
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D1_Lim.jpg)  
+![](https://i.ormos.uk/9c/fb/9cfba891b49a962a883e0047bbcaf4bc9613fcf864254d29691cdc16b2758521.jpg)\
 *Lim Zhong Yi crushes with [Death's Shadow](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) Aggro.* 
 
 Over at the other table, Lim Zhong Yi from Singapore had also completed the home run!
@@ -70,7 +70,7 @@ Overpowering Masahiko Shimada in three nail-biting games, Lim was able to quickl
 
 Lim commented, "I think the matchup is about even. Without [Thoughtseize](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), it would be very difficult for me to win before he can combo off. He also has Fog to 'counter' my [Become Immense](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) and [Temur Battle Rage](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage). I really think it is all about drawing the hand disruption spells."
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D1_Tamada.jpg)  
+![](https://i.ormos.uk/77/bf/77bfae6dc939f307da14ec4e4108f11a1f66a8f529f4b52bbb20232a6ed9276e.jpg)\
 *Ryoichi Tamada has his eyes set on becoming a Grand Prix Champion and then the World Champion.* 
 
 Last but not least, the final battle remaining was between two Japanese players.
@@ -83,6 +83,6 @@ Tamada had two [Pyromancer Ascension](https://web.archive.org/web/20160827000000
 
 Then in Game 3, Noine thought he could shut Tamada out with [Leyline of Sanctity](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity) and [Rest in Peace](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace), but it was Tamada who had the last laugh. Following up a second turn [Thing in the Ice](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) with a turn three [Blood Moon](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), Tamada proceeded to awake an [Awoken Horror](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awoken+Horror) with [Gitaxian Probe](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), [Manamorphose](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose), [Manamorphose](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) and [Lightning Bolt](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)!
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D1_AwokenHorror.jpg)
+![](https://i.ormos.uk/dc/a1/dca121a4d63834e5c515b0af2873d7b46cd6bf9cab2b0af7a4f628d12c8f6254.jpg)
 
 What an epic ending to an epic day!

@@ -169,7 +169,7 @@ If you have been following the StarCityGames.com Open series this year, you are 
 
 The 21-year-old Brooklynite is a self-described **Magic** grinder, but several years ago Edgar was a successful Yu-Gi-Oh! player. You may recall [some hub-bub](/en/events/2009/usnat09/day-1-2009-us-national-championship#10) when **Magic** extended U.S. National invites to Yu-Gi-Oh! players who were qualified for that game's uncertain National Championship in 2009. Edgar was one of those players.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw137_pic1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Edgar Flores makes the Top 8 in the StarCityGames.com Open Series...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/63/83/638383d0350a6a9319851944aadb70ff1cae3859fca8dfb76e26951b712f7778.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Edgar Flores makes the Top 8 in the StarCityGames.com Open Series...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -254,7 +254,7 @@ He began to compete in tournaments and trying to qualify for the Pro Tour. Last 
 
 "I've been playing the deck since it won the Pro Tour," he said of the list that carried him to his first elimination bracket. "I feel like I know how to play the deck very well since I've been playing with it for a couple of months. Some games are very straightforward when you get really good draws. Other times you have to make decisions on what role you want to take in the match, either to be the aggressive deck or to be more of a control deck."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw137_pic2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...and again...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/11/0a/110a581dda4d7d580ae050fafb08befcab7cbcc1ddeff7dc6e0c79959696c7f3.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...and again...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -450,7 +450,7 @@ Edgar, who had somehow failed to make Top 8 at the StarCityGames.com Open in Los
 
 "It's really good in the mirror match and against any creature deck," he explained about the addition of Magnets. "I read Brad Nelson's last article and he talked about Into the Roil and how it was underplayed. I thought about it for a minute and realized that it's really good in the Caw-Blade deck, so I decided to play it. I cut some counters and a Day of Judgment to make room."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw137_pic3.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...and again...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/84/be/84bea893167e3fbd2be9eb3f84370737819000edf1a31de072ec75721362eebd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...and again...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -535,4 +535,4 @@ Some of the exciting aspects of Edgar's success have been traveling, making new 
 
 "It's fun to travel and hang out with friends. This past two months is the most I've traveled," said Edgar. "I've traveled and playtested a bit with Nick Spagnolo, Christian Calcano, and Lewis Laskin. I played a couple games with AJ Sacher this past weekend. It's been fun seeing the same people every weekend—most of whom are friends now."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw137_pic4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...and again!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/db/16/db16fb44836e432f3747322e10a056d80a355e194a6a209c82a4b3ece1aa09fe.jpg">&#10;        </div>&#10;        <div>&#10;          <i>...and again!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>

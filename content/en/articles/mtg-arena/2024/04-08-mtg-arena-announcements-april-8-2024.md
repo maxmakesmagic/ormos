@@ -79,7 +79,7 @@ render_recovery:
 
 ## Last Week for Outlaws of Thunder Junction Preorders
 
-![Outlaws of Thunder Junction logo](https://media.wizards.com/2024/images/daily/en_logo_otj_ub26hik88xxb.png) 
+![Outlaws of Thunder Junction logo](https://i.ormos.uk/d7/33/d733746eebef85f56721c5adb238cbcb8cc9e0aa2056c03b193e5874bc0c8843.png)
 
 *Outlaws of Thunder Junction* arrives next Tuesday, April 16, and that means you have just one week left to get in your preorders for the new set. We have three bundles that'll get you off to a good start with the new set's release:
 
@@ -87,7 +87,7 @@ render_recovery:
 
 $49.99 USD
 
-![Oko Outlaws of Thunder Junction preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_oko_lie_setiawan_uaufeq123s16.webp) 
+![Oko Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/66/ae/66aebfa6f945194f9ec520578598b4417f8da8ce4a3953c0673bd55dc0b21dd3.webp)
 
 ![Oko, the Ringleader card](https://media.wizards.com/2024/otj/en_0d3e58f0c4.png) 
 
@@ -108,7 +108,7 @@ $49.99 USD
 
 $24.99 USD
 
-![Vraska Outlaws of Thunder Junction preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_vraska_lie_setiawan_ezawa83a3xui.webp) 
+![Vraska Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/61/5e/615e76adf72180b206579eeb5cd4be01dced2434420f40a74ca1d6b454688950.webp)
 
 ![Vraska, the Silencer card](https://media.wizards.com/2024/otj/en_00b909c6b1.png) 
 
@@ -131,7 +131,7 @@ $24.99 USD
 
 $14.99 USD
 
-![Kellan Outlaws of Thunder Junction preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_kellan_lie_setiawan_lwztgsolav55.webp) 
+![Kellan Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/54/d6/54d67f824bcfbb67e4b872c28a306ae08358c46a4ac18696f955755e26f40c9b.webp)
 
 ![Kellan, the Kid card](https://media.wizards.com/2024/otj/en_6f263481ca.png) 
 
@@ -153,7 +153,7 @@ Take a look at [all the cards in the *Outlaws of Thunder Junction* Card Image Ga
 
 ## Streamer Event This Wednesday, April 10
 
-![A bare-chested Oko in his fedora looks out toward the audience beside the text: Outlaws of Thunder Junction Streamer Event, show up for a showdown, April 10 at 8 a.m. PT](https://media.wizards.com/2024/images/daily/streamer_otj_annie_1920x1080.webp) 
+![A bare-chested Oko in his fedora looks out toward the audience beside the text: Outlaws of Thunder Junction Streamer Event, show up for a showdown, April 10 at 8 a.m. PT](https://i.ormos.uk/d8/cd/d8cdc60ab58366c98550ac06fa4fb07565f3900f4df66abed53005cc33dbd12f.webp)
 
 Don't miss your first opportunity to see the new set in action during the *Outlaws of Thunder Junction* Streamer Event, happening this Wednesday, April 10, kicking off at 8 a.m. PT
 
@@ -186,7 +186,7 @@ Finally, we need to talk a bit about the card discussed the most since its relea
 
 ## Remix Draft: Artifacts Continues This Week
 
-[![Apples carved to look like skulls with the text, Artifacts across the Multiverse, Remix Draft, April 2–15](https://media.wizards.com/2024/images/daily/Remix%20Draft_1920x1080_Static_EN.webp)](https://web.archive.org/web/20240408000000/https://magic.wizards.com/news/mtg-arena/announcing-remix-draft-artifacts-on-mtg-arena) 
+[![Apples carved to look like skulls with the text, Artifacts across the Multiverse, Remix Draft, April 2–15](https://i.ormos.uk/6b/b5/6bb524793d2b185d766394d76f7e8b5ae0b66e9a82c4f1e1b4b5138dbc133915.webp)](https://web.archive.org/web/20240408000000/https://magic.wizards.com/news/mtg-arena/announcing-remix-draft-artifacts-on-mtg-arena)
 
 The latest Draft format event in *MTG Arena*, [Remix Draft: Artifacts](https://web.archive.org/web/20240408000000/https://magic.wizards.com/news/mtg-arena/announcing-remix-draft-artifacts-on-mtg-arena), continues for one more week. Play in Best-of-One and Best-of-Three matches with rewards of gems, Historic-legal packs, and Play-In points.
 
@@ -196,7 +196,7 @@ Try out this new format before it ends at 8 a.m. PT on April 16!
 
 ## April Qualifier Weekend Starts This Friday
 
-[![Three firey goblins with the text, Standard Best-of-Three Play-In April 12](https://media.wizards.com/2024/images/daily/PlayInBO3_1920x1080_Static_EN.webp)](https://magic.gg/events/qualifier-play-in) 
+[![Three firey goblins with the text, Standard Best-of-Three Play-In April 12](https://i.ormos.uk/31/e1/31e19f3068044940307a70ab1837d67ec20038e1a25ff9dbb2e5e9c3109958e0.webp)](https://magic.gg/events/qualifier-play-in)
 
 This weekend is your last opportunity to qualify for Arena Championship 6, and it's the last event before the [announced changes to Premier Play events](https://web.archive.org/web/20240408000000/https://magic.wizards.com/news/mtg-arena/mtg-arena-premier-play-in-2024)! 
 
@@ -210,49 +210,49 @@ So, tune up your Standard decks—this weekend may be the start of your path to 
 
 ## Midweek *Magic* Gladiator Spotlight This Week
 
-[![Heavily armored woman holding a long-finned mace aloft with her head surrounded by a chromatic glow is inside a cave with a rock-like worm creature surrounding her, with the text Midweek Magic Gladiator, April 9, 2 p.m. PT until April 11, 2 p.m. PT](https://media.wizards.com/2024/images/daily/event_mwm_gladiator_1920x1080.webp)](https://web.archive.org/web/20240408000000/https://magic.wizards.com/news/announcements/midweek-magic) 
+[![Heavily armored woman holding a long-finned mace aloft with her head surrounded by a chromatic glow is inside a cave with a rock-like worm creature surrounding her, with the text Midweek Magic Gladiator, April 9, 2 p.m. PT until April 11, 2 p.m. PT](https://i.ormos.uk/be/c4/bec48b5291f105abced0f2819b2cf2655292ade9ccbc3a4fd6c20e51190e4c27.webp)](https://web.archive.org/web/20240408000000/https://magic.wizards.com/news/announcements/midweek-magic)
 
 This Tuesday through Thursday, April 9–11, check out Midweek *Magic*'s Gladiator Community Spotlight event! Gladiator is a fun, fan-created format that continues to grow in popularity, and through Midweek *Magic* you can try out ten preconstructed 100-card singleton decks shared by the Gladiator Council.
 
 **Gladiator Preconstructed Decks**
 
-*   ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+*   ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
     Gruul Sneak Attack
 
-*   ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+*   ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
     Rakdos Reanimator Midrange
 
-*   ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+*   ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
     Azorius Control
 
-*   ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+*   ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
     Mardu Aristocrats
 
-*   ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+*   ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
     Jeskai Tempo
 
-*   ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+*   ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
     Sultai Channel Storm
 
-*   ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+*   ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
     Cow Tech
 
-*   ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+*   ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
     Dimir Pact-Oracle
 
-*   ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+*   ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
     Naya Bard Class
 
-*   ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+*   ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
     Mono-Green Elves
 
@@ -338,9 +338,9 @@ The April 2024 Ranked Season begins March 31 at 12:05 p.m. PT (UTC-08:00) and en
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 
-![Binding Negotiation card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_binding_negotiation_prbspc7wf0rz.webp) 
+![Binding Negotiation card style](https://i.ormos.uk/69/b3/69b37dbe114028619d7e2438726da86614800d21d70450993d56ed4a42189baf.webp)
 
-![Aven Interrupter card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_aven_interrupter_bdxrf2mgv6wu.webp) 
+![Aven Interrupter card style](https://i.ormos.uk/74/80/7480bea081bb4374fbdb6b5a7df9a5be7bd1d4eec9434404dca37f7d22c721cb.webp)
 
 * * *
 

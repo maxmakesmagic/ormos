@@ -72,7 +72,7 @@ render_recovery: []
 ---
 **Previous Story:** [Hour of Glory](/en/articles/magic-story/2017/06-21-hour-of-glory)
 
-![Hapatra, Vizier of Poisons](http://media.wizards.com/2017/images/daily/cardart_AKH_Hapatra-Vizier-of-Poisons.jpg)
+![Hapatra, Vizier of Poisons](https://i.ormos.uk/ff/44/ff4443e75956dd028e5f08d1d202de080f7bad9fbe94495f67e84697442aa6e0.jpg)
 
 [Hapatra, Vizier of Poisons](https://web.archive.org/web/20170628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hapatra%2C+Vizier+of+Poisons) | Art by [Tyler Jacobson](https://web.archive.org/web/20170628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -132,7 +132,7 @@ Her snake slipped off her finger and slithered into a crack in the temple wall.
 
 Hapatra looked back toward Kefnet and realized that the dark shape following him could only be one of the new gods.
 
-![Art by Lius Lasahido](http://media.wizards.com/2017/images/daily/c4rd4r7_UfUf1ubax4.jpg)
+![Art by Lius Lasahido](https://i.ormos.uk/96/00/9600d93a552edd4f8b19b2da09bff1e6b8a86056f610390b734f800acea56944.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20170628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -206,7 +206,7 @@ Hapatra swore.
 
 The city erupted into chaos.
 
-![Art by Jonas De Ro](http://media.wizards.com/2017/images/daily/c4rd4r7_lOaUXFWd9u.jpg)
+![Art by Jonas De Ro](https://i.ormos.uk/45/22/4522affe3730d397be741b1a7c8490d2deb3c3080b2726e16911416ba405164c.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20170628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -496,7 +496,7 @@ Other citizens, survivors one and all, came out of alleys and hiding places to s
 
 Hapatra gasped for air through her grief and saw Gideon standing still over Oketra.
 
-![Art by Greg Opalinski](http://media.wizards.com/2017/images/daily/c4rd4r7_5hm0XZ83Gu.jpg)
+![Art by Greg Opalinski](https://i.ormos.uk/51/69/5169e25a5617537fdd07844e8920c618275b37acfa5f411081e0f5873ad743b2.jpg)
 
 Art by [Greg Opalinski](https://web.archive.org/web/20170628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Opalinski%22%5d)
 

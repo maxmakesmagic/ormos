@@ -73,7 +73,7 @@ Captain Oliver Polak-Rottmann is certainly no slouch, and National Champion Elia
 
 You see what I'm setting up here, right? David vs. Goliath. Tortoise vs. the Hare. Mom and Pop vs. Superstore. That-one-guy-at-the-gym-who-dribbles-with-his-mouth-open-but-can-dunk-and-always-hits-3s vs. Michael Jordan. My pained similes vs. James Joyce's allegories.
 
-![](http://media.wizards.com/2017/events/2017wmc/qf_austria_japan.jpg)  
+![](https://i.ormos.uk/8f/ce/8fce6b1302aa09a46bb44b4a0ceee0aef15942c6262fa3e1902ddaa97d6e7f21.jpg)\
 *Japan was the last remaining super-team in the World *Magic* Cup, and while Austria had its work cut out for them, they have something that Japan doesn't: A proven track record at this tournament.* 
 
 # The Games
@@ -90,7 +90,7 @@ For the purposes of this story, let's ignore Seat B. Things happened there. They
 
 On the C seat, Polak-Rottmann was stymied at every turn, but how he was stymied was an incredible display of utilizing your Plan B. Polak-Rottmann started off quickly—as Ramunap Red does—and quickly pushed Harane to single digits while the Japanese pro drew some cards and discarded some cards. It looked like Harane could have won quickly with a turn four [Refurbish](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refurbish), but none were to be found. Instead, he had a [Cast Out](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Out) to keep [Hazoret the Fervent](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) off his back.
 
-![](http://media.wizards.com/2017/events/2017wmc/qf_austria.jpg)  
+![](https://i.ormos.uk/f3/ea/f3ea2574be26fe08c32f68a0bd8a5a9a9eb349d65e604ebd8332360f86a92a69.jpg)\
 *Austria looked to take down the Goliath country in the quarterfinals.*
 
 From that point on, it was all Harane. And that includes the second game. [Angel of Invention](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) was Harane's turn five play, followed by a flurry of card draw and a single [Sacred Cat](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Cat), while Polak-Rottmann simply ran out of gas. Finally, around turn eight, with the board mostly clear, Harane finally found his [Refurbish](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refurbish), returned a [God-Pharaoh's Gift](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift), and an [Angel of Invention](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) and locked the first game away firmly under the steely gaze of a 6/6 lifelinking Angel.
@@ -109,7 +109,7 @@ Finally, everyone gathered around Seat A to watch Yasooka—widely regarded as a
 
 Let's set the scenario. On turn four, Klocker was still at 20 life, had a [Whirler Virtuoso](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) and six energy, and was actually *attacking* Yasooka, who had a single creature ([Kari Zev, Skyship Raider](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider)) in play. That seems like every control deck's dream against Ramunap Red.
 
-![](http://media.wizards.com/2017/events/2017wmc/qf_japan.jpg)  
+![](https://i.ormos.uk/53/c1/53c18a60198365c2671be25e072c5b5325e771c8ed0d02bfc463fe6173eb6684.jpg)\
 *Both Yasooka and Harane on Team Japan carefully and skillfully navigated their matches.*
 
 But an [Abrade](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) on the Virtuoso followed by two [Earthshaker Khenra](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra) suddenly took a chunk out of Klocker's life. Another attack the following turn dropped Klocker even lower, even as he cleared Yasooka's board of creatures before an embalmed [Earthshaker Khenra](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra) jumped back into play.

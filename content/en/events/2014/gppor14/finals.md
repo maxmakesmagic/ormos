@@ -76,7 +76,7 @@ That was exactly what happened in Game 1, as Weitz was able to assemble an impre
 
 Game 2 played out much the same, only this time Jensen was able to populate his board before landing the [Soul of New Phyrexia](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+New+Phyrexia). That meant he was able to use [Inferno Fist](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Fist) to prevent a [Marked by Honor](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marked+by+Honor) from resolving, though Weitz was able to land [Avacyn, Guardian Angel](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Guardian+Angel). But not even Avacyn can prevent damage from the colorless Phyrexians, and when [Amphin Pathmage](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amphin+Pathmage) turned the Soul unblockable it was off to Game 3.
 
-![](http://media.wizards.com/2014/events/gppor14/f_weitz.jpg)
+![](https://i.ormos.uk/52/23/5223dc02595781c925e4fe44fbedca259bdf4b64e0f8b72f8fea80c02e9e0de1.jpg)
 
   
 

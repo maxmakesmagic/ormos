@@ -77,7 +77,7 @@ This time, the theme will be enchantments. With some of the greatest enchantment
 
 Out of the 63 Enchanting Tales cards, 20 of them will have anime borderless Booster Fun treatments illustrated by Japanese artists. Today, we are showing six anime borderless cards!
 
-![](https://media.wizards.com/2023/woe/9ef686ad82.jpg)
+![](https://i.ormos.uk/39/07/3907868e2325a9e4f2548659b6a7d3b76a2e62c488178ec2bcf7720cbae311bc.jpg)
 
 Art by: [Mai Okuma](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22%E5%A4%A7%E7%86%8A%E3%81%BE%E3%81%84/Mai%20Okuma%22])
 
@@ -85,7 +85,7 @@ Art by: [Mai Okuma](https://web.archive.org/web/20230728000000/https://gatherer.
 
 **Greater Auramancy**
 
-![](https://media.wizards.com/2023/woe/062b266a18.jpg)
+![](https://i.ormos.uk/0c/73/0c73410963b484582f3efa3aafb05e8f2e731176572077041738925fa03f47c6.jpg)
 
 Art by: [Daisuke Tatsuma](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Daisuke]+[Tatsuma])
 
@@ -93,7 +93,7 @@ Art by: [Daisuke Tatsuma](https://web.archive.org/web/20230728000000/https://gat
 
 **Smothering Tithe**
 
-![](https://media.wizards.com/2023/woe/d306f9401c.jpg)
+![](https://i.ormos.uk/eb/57/eb57c3027df495a36f072117af58c8932ae24960e69590b98d9b8a1397ffa20d.jpg)
 
 Art by: [Fuzichoco](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Fuzichoco])
 
@@ -101,7 +101,7 @@ Art by: [Fuzichoco](https://web.archive.org/web/20230728000000/https://gatherer.
 
 **Rhystic Study**
 
-![](https://media.wizards.com/2023/woe/02f5f3e494.jpg)
+![](https://i.ormos.uk/d4/d3/d4d348d0bf50aab1e072e47dffacd3b6ed8bf3b782df43e2d5dd4d41827d11e1.jpg)
 
 Art by: [Kuregure](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Kuregure])
 
@@ -109,7 +109,7 @@ Art by: [Kuregure](https://web.archive.org/web/20230728000000/https://gatherer.w
 
 **Necropotence**
 
-![](https://media.wizards.com/2023/woe/493e93b05c.jpg)
+![](https://i.ormos.uk/42/30/423003c0220ad3414a4ab35159f39850021b5f5724134e54dc2b7c5b0fb1495b.jpg)
 
 Art by: [Zizero](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22%E3%82%B8%E3%82%BC%E3%83%AD/zizero%22])
 
@@ -117,7 +117,7 @@ Art by: [Zizero](https://web.archive.org/web/20230728000000/https://gatherer.wiz
 
 **Aggravated Assault**
 
-![](https://media.wizards.com/2023/woe/37bd72050d.jpg)
+![](https://i.ormos.uk/60/b2/60b2167661195c62154d331ef623c9ddc4c2c321d82fe5bd49c413f581c49d86.jpg)
 
 Art by: [Kemonomichi](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Kemonomichi])
 

@@ -63,7 +63,7 @@ Formats like Standard are full of wax, wane, and farewells. New strategies emerg
 
 That isn't the case in Legacy where new cards enter but your favorites never truly leave.
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_dan_sml.jpg)  
+![](https://i.ormos.uk/69/d3/69d34b1dfdf19ed24e1917ff898d3d8a95ac5432fd56ac884005181dbcaab619.jpg)\
 *Dan Holland was finding success in his favorite deck for half a decade: [Pox](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pox).*
 
 Dan Holland, for example, was a longtime player with a longtime deck.
@@ -72,35 +72,35 @@ Dan Holland, for example, was a longtime player with a longtime deck.
 
 How did Loam [Pox](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pox) become the favorite of Holland's Legacy adventures? “It was a few years ago I saw Reid Duke play a Mono-Black [Pox](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pox) deck and made third place,” he explained. “I thought the deck was sweet and put it together. I found that with the advent of Miracles you end up in a top deck war and you couldn't beat them. So I added my own [Sensei's Divining Top](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), and some friends told me about a Loam [Pox](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pox) deck Ali Entrazi and others had played. I wanted to play a control deck so I kept the [Pox](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pox) shell and added four Emtombs, one [Life from the Loam](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam), a [Worm Harvest](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worm+Harvest), a [Darkblast](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) which is good against [Delver of Secrets](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) decks, and a [Raven's Crime](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven%27s+Crime) which is very good against the OmniShow decks: you can get their whole hand. With green, [Abrupt Decay](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) is a catch-all.”
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_dan-top_sml.jpg)  
+![](https://i.ormos.uk/25/e1/25e1ca104a5f4bf4316fcf6c561ff629ba856533c4071f3087e543c6b574093d.jpg)\
 *If you can't beat their [Sensei's Divining Top](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)s, join them Dan Holland decided.*
 
 So far it had been successful for him, with [Leyline of the Void](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) from the sideboard locking his feature match [Dredge](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) opponent out of how that deck needs to work.
 
 Another player tweaking a well-known deck in the format was Alex Stratton.
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_alex_sml.jpg)  
+![](https://i.ormos.uk/bf/5f/bf5fcea9d9b0f40c24842ab7e584486a5ac644bd7b4237afa8b94c1bae0f2924.jpg)\
 *Alex Stratton saw the potential of [Jace, Vryn's Prodigy](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) to improve the powerful Stoneblade deck.*
 
 After adding three copies of [Jace, Vryn's Prodigy](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) to the Jeskai Stoneblade deck, he quickly found they did more than he expected.
 
 “What you're trying to do is deny your opponents the opportunity to play their aggressive spells,” he explained. “You want to stabilize the board and go get your win condition with Stonefroge Mystic. Jace, Vyrn's Prodigy added to the plan with utility to flashback lots of stuff and then you can go ultimate with him against slower decks to mill them out. [Jace, Telepath Unbound](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound)'s plus loyalty ability can stop damage from something like [Thalia, Guardian of Thraben](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) with [Umezawa's Jitte](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) which worked out well in a previous match. Against Miracles with [Counterbalance](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance), because the ultimate emblem triggers when you cast a spell even if every spell you play is countered you can mill them out.”
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_alex-fight_sml.jpg)  
+![](https://i.ormos.uk/6d/93/6d9398c61d85c278254013a42e7f002efdefcd3ed691a526f39f1c6609952f76.jpg)\
 *Alex Stratton was unsuccessful in his feature match, and chalked it up to his own mistakes.*
 
 Stratton had a little help finding the Jace addition. “The decklist was given to me by Brian Gottlieb who made Top 25 of Pro Tour *Magic Origins*,” he said. “Brian lost his win-and-in to Top 8 against Mike Sigrist.”
 
 Another player with friends that had lost recently was Jeff Kramer, equipped with an interesting twist on tribal and prison strategies.
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_jeff_sml.jpg)  
+![](https://i.ormos.uk/d6/51/d65144cb24550681984c3941fc5f3665fb8e64b6fbb21e1d09766bbf56781155.jpg)\
 *Jeff Kramer wanted to lock opponents out with [Moggcatcher](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moggcatcher), and it was easier than you think with his Goblin Prison deck.*
 
 “I'm playing a deck with [Moggcatcher](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moggcatcher)s in it and a bunch of prison effects. It's been a blast all day!” Kramer said. Why did he play such an unorthodox deck? “I liked it against [Delver of Secrets](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) decks. [Blood Moon](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)s and [Trinisphere](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) on turn one isn't a bad thing. I don't want to see OmniShow and Death and Taxes – those are the only two decks I fear.”
 
 “My friends said I'd go 0-2 drop with it, and they're all out already,” he laughed. “A friend of mine found it on *Magic Online* and I fell in love with it. I've played it ever since. I want to go turn one [Blood Moon](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), [Trinisphere](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) or [Chalice of the Void](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) for one, followed by a [Goblin Rabblemaster](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). Then on turn three I play a [Moggcatcher](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moggcatcher) to go get [Goblin Settler](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Settler), then find a [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) on turn five to ensure they never get another land.”
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_jeff-look_sml.jpg)  
+![](https://i.ormos.uk/15/66/156647a6505cb5988073ea26cd645559484e94570e24dcceced486e1c3d5801f.jpg)\
 *Picking up a second loss didn't deter Jeff Kramer from continuing to run his opponents into prisons.*
 
 Picking up a second loss in Round 5 made a Top 8 appearance unlikely for Kramer's unique deck, but it's a principal example of Legacy's allure: You really can play anything you want.

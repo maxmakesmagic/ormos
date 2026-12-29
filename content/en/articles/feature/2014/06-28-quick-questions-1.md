@@ -67,14 +67,14 @@ What will you miss most about *Theros* Block Limited?
 
 ***Fabrizio Anteri:** – I'll really miss all the ways to play around combat tricks. There are so many tricks in this format that it takes a lot of skill to play around them. Which makes combat very skill intense.* 
 
-![](http://media.wizards.com/2014/events/gpmil14/QQAlkio.jpg)
+![](https://i.ormos.uk/0d/1c/0d1ce7ee75f45875c10ad7bb4d94e29cecd63dbc441e82b5083fa2b52a5eece7.jpg)
 
 ***Anssi Alkio:** – Scry. It's a good mechanic that really smooths out your draws. What I won't miss are the too agressive mechanics that are only good when you are ahead.* 
 
-![](http://media.wizards.com/2014/events/gpmil14/QQMackl.jpg)
+![](https://i.ormos.uk/9f/dc/9fdcec861e969723980da3118d1902a518f6956c7629e5211377d0d31868b320.jpg)
 
 ***Valentin Mackl:** – I'll really miss all the ways to play around combat tricks. There are so many tricks in this format that it takes a lot of skill to play around them. Which makes combat very skill intense.* 
 
-![](http://media.wizards.com/2014/events/gpmil14/QQDagen.jpg)
+![](https://i.ormos.uk/26/1a/261afa1bcc10923f045d40f3a7e99cf20c50a2f8f7d776aa21ceecb1cb0b577d.jpg)
 
 ***Pierre Dagen:** – Scry. It's a good mechanic that really smooths out your draws. What I won't miss are the too agressive mechanics that are only good when you are ahead.*

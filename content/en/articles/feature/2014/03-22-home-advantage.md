@@ -77,7 +77,7 @@ That's when Oliver Polak-Rottmann chimed in, who is currently tied in Pro Points
 
 Polak-Rottmann: "Honestly, we don't have a strong rivalry going on, but we would really like to attend the World **Magic** Cup together. David Reitbauer is currently on 9 points and he'll fly to Atlanta, so we can expect him to also end up on at least 12 points after the Pro Tour. So yeah, the race for the second and third place really is on this season."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/06-team-austria.JPG)
+![](https://i.ormos.uk/05/aa/05aaa6b339ade1f9068786a3be4bbe8a0da147be1e66ba064be4d3c9e0db2236.jpg)
 
 *Will Thomas Holzinger, Valentin Mackl and Oliver Polak-Rottmann represent Austria at the World **Magic** Cup?*
 

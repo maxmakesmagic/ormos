@@ -72,19 +72,19 @@ There’s that Cuneo we love so much!
 
 Shaheen Soorani, when reached for comment said a bunch of things, but really, to paraphrase, he said: “Format’s great. It’s going away though. Sad!" Thanks, Shaheen.
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Soorani-1.jpg)
+![](https://i.ormos.uk/8b/23/8b2340d296f019caba60a697dbb73589fb47171c39f8d20b698a0abda59fbf77.jpg)
 
 But what makes it so great?
 
 David Ochoa explained "*Hour of Devastation* has fewer two-drops \[than *Amonkhet*\], which really slowed Sealed down." He continued, ““I like Sealed where you cards can do cool stuff," and with blocking being a bit easier now, cool stuff abounds.
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Ochoa-coffee.jpg)
+![](https://i.ormos.uk/20/0d/200d4898bb05bb59b8311b8a1fbf37818216de84f63ca74de0a5492064626574.jpg)
 
 Ochoa took a sip from his third caffeinated beverage of the morning and qualified, “Blocking still isn’t easy, but it’s easier... and let’s just say I prefer *[Time Spiral](https://web.archive.org/web/20170826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral)* to *Zendikar*." Ochoa compared two formats famous for their speeds: *[Time Spiral](https://web.archive.org/web/20170826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral)* for it’s intricate, tricky, sometimes grinding gameplay; while *Zendikar* was blisteringly fast.
 
 Team Cardhoarder’s Zachary Kiihne said, “There are so many sweepers you can almost draft around them." He explained, “If you’re drafting Five-Color deck, you can draft as if you’re going to find one—even if it’s the worst one." That means a lot to the mental deck construction that goes on while sitting at the drafting table.
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Kiihne.jpg)
+![](https://i.ormos.uk/24/10/2410b3ff7e9e186a47c26bc3f7741d913a533cffc5353b8f2dec5c30afff83bd.jpg)
 
 Sigh. *Hour of Devastation*, you were a gift from the Gods—and not like the gifts they bestow on your after completing those Trials ... the good kind of gift.
 
@@ -115,7 +115,7 @@ After registering a deck he truly loved, he set out a simple mission: “Don’t
 *   *[![The Scarab God](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Scarab+God)](https://web.archive.org/web/20170826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God)*
 *   *[![God-Pharaoh's Gift](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=God-Pharaoh%27s+Gift)](https://web.archive.org/web/20170826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift)*
 
-*![](http://media.wizards.com/2017/events/gpind17/gpindy17_Jon-Stern-cards.jpg)*
+*![](https://i.ormos.uk/7c/73/7c739ced32b6add788b7ee9efbb7ed64d8657c48195cb936a11d856fc5046d25.jpg)*
 
 Either way, Stern was enjoying himself plenty. “I *love* Limited Grand Prix. I don’t have to keep refining a sideboard and retesting again and again. I get my drafts in, they play. I feels more like a vacation than anything," he chuckled.
 
@@ -123,7 +123,7 @@ Though he was more reserved about the format, he added, “The cycling lands mak
 
 He explained, “Sealed matches end in one of two ways: (1) They hit their bombs that you can’t answer, or (2) You flood out. The lands can help you find answers to their bombs when you need them, and can ensure you don’t flood out."
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Jon-Stern-Portrait.jpg)
+![](https://i.ormos.uk/a5/d7/a5d710c092abb5250ffe7ccae905b34ff8c7fcf039820e0c673744e54e593de6.jpg)
 
 But Stern did have some Stern-style glowing praise of the format: “Usually I get to the point \[in a Limited format\] where I say, ‘OK *this* is *really* annoying,' but I’ve never found anything like that here."
 
@@ -151,7 +151,7 @@ And though he was unsuccessful in stealing Jim Davis’s food,
 
 Today was a rousing good time. He even played in the feature match area against Reid Duke!
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Reid-Duke2.jpg)![](http://media.wizards.com/2017/events/gpind17/gpindy17_Melvin-Puppet2.jpg)
+![](https://i.ormos.uk/fb/be/fbbef7e8aa173d076e83163e4d4328053fb59df0e875e65cd1c92838184b4222.jpg)![](https://i.ormos.uk/fb/f2/fbf2279aacaeca2f2375004ebf72b7628b49d337a90b2f42dd24c1687653f320.jpg)
 
 Ok, that last part’s not true, but look at his tiny hat! And that’s just one of the many tiny hats Melvin wears on #TinyHatThursday on his Twitch stream: [twitch.tv/melvinthemuppet](https://t.co/ZfcJTavvCV "http://www.twitch.tv/melvinthemuppet"). Since Melvin’s birth at an FAO Schwartz “Build a Muppet” event, Melvin has been teaching himself the game, and provides tips, tricks, and felt twice each week for everyone to enjoy. He was a hoot here, that’s for sure.
 
@@ -161,7 +161,7 @@ Lastly, but not leastly, the players who fought through the gauntlet, and came o
 
 *Andrew Funkhouser*
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Andrew-Funkhouser.jpg)
+![](https://i.ormos.uk/2c/a3/2ca34d1877056cc6e5990efa3fa20c44f6af7c5272ee2491440f61e8015f8bb9.jpg)
 
 Tulsa Oklahoma’s Andrew Funkhouser was unscathed in the truest sense of the word. “I got no game losses, and I only went under 10 life twice." The high school math teacher was ecstatic after he built his pool, as he thought it was great. But with that greatness comes a cost. “I’ve never been more nervous the whole time at a tournament. I just kept thinking ‘Don’t screw this up.’”
 
@@ -171,7 +171,7 @@ He didn’t, and will be returning tomorrow at the top of the heap. Though only 
 
 *Aaron Lewis*
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Aaron-Lewis.jpg)
+![](https://i.ormos.uk/bf/ff/bfff04c0c4c3ef66a38f0758a3525ee1ed620dbfdc416eda98956beb118111ba.jpg)
 
 After going 8-0 Madison’s Aaron Lewis said to me, “I really hope this ends up like Vegas and not Orlando." In the first Las Vegas, Aaron took the trophy home after finishing undefeated the first day. But conversely in Orlando, after a great 8-0 start, he quickly plummeted out of the tournament losing six straight matches in heart-breaking style.
 
@@ -181,7 +181,7 @@ Aaron had taken some time off from the game after an unfortunate accident, and s
 
 *Andrew Cuneo*
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Andrew-Cuneo.jpg)
+![](https://i.ormos.uk/85/05/850589f75edabdcb3193c87419d1396a85fc299cbcbc3d288ccfc549301675e9.jpg)
 
 As the Team Puzzle Quest member had said earlier, he really likes this Limited format, and this weekend it’s showing. Though Cuneo is no stranger to the 9-0 photo sessions, he was eager to talk shop about what was so enjoyable about *Hour of Devastation*.
 
@@ -191,7 +191,7 @@ Cuneo’s thoughtfulness about those decisions paid dividends, giving him a leg 
 
 *Mark Ruby*
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Mark-Ruby.jpg)
+![](https://i.ormos.uk/1f/ac/1faca2124e7607f0d3821f386f20e9fb9df85db318e9c5bee84d41dc2c6af06c.jpg)
 
 Coming from Chicago, Ruby “just came with some friends” to have a good time. Though he’s been on the Pro Tour before, and would like to get there again, having a great weekend was first and foremost in his mind. But now on top of that, he’s likely having a mini-celebratory 9-0 dinner right now.
 
@@ -205,7 +205,7 @@ Only a few more rounds to go, Mark!
 
 *Scott Lipp*
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_Scott-Lipp.jpg)
+![](https://i.ormos.uk/9b/8d/9b8d31fc2d999c045bc2be49526d207622ce7bbfdaf3ef4335b21f88b07c4cba.jpg)
 
 This loudmouthed Kansas City native is always a pleasure to be around. His swaggering, low-key style stands sometimes in stark relief from the other players in the feature match. But don’t let the Massdrop Team member fool you, he took down Grand Prix Sydney like it was nothing, and gets down to business exactly when he needs to.
 
@@ -217,4 +217,4 @@ We’ll have to fact-check him on that later. But for right now, let’s allow h
 
 Those were your five Grand Prix Indianapolis 9-0s. And that was the day! Congrats to everyone, and we’ll see you tomorrow!
 
-![](http://media.wizards.com/2017/events/gpind17/gpindy17_9-0-Group.jpg)
+![](https://i.ormos.uk/d2/4d/d24d0159b55a21e985f4070b1804e1e4db8db863f05a6665d95e8d88a2d0eafd.jpg)

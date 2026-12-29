@@ -139,7 +139,7 @@ The Battle Plan
 
 Ah, yes. [Maze's End](https://web.archive.org/web/20140826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze%27s+End). And perhaps it's no surprise to you then that a plethora of [Fog](https://web.archive.org/web/20140826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog)s and their brethren follow close behind. (The Maze, appropriately enough, does usually tend to be the foggiest part of Ravnica.)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_mazesend.jpg)
+![](https://i.ormos.uk/77/70/7770ce492d04356dad9a5d306c113db4f9ff539c7f5eea253ad03e5d5dfdc726.jpg)
 
 [Maze's End](https://web.archive.org/web/20140826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze%27s+End) | Art by [Cliff Childs](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Cliff+Childs%22%5D)
 

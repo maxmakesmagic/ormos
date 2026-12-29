@@ -113,7 +113,7 @@ They don't make cards like this very often, anymore. The 4 damage it deals when 
 
 One thing, though: FTK was made in a time where optional enters-the-battlefield triggers weren't much of a thing, and its trigger is no exception. If you cast it with no other creatures on board, you just went from two-for-one to zero-for-one. Avoid that scenario if possible.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk23_303_ftk.jpg)
+![](https://i.ormos.uk/b5/73/b5736b92f56a0eb5b6df9f830b36bd31a433ea3feeb642a0f5ec4c2e93609146.jpg)
 
 [Flametongue Kavu](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) | Art by [Slawomir Maniak](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22slawomir%20maniak%22%5D)
 
@@ -133,7 +133,7 @@ Which means that [Su-Chi](https://web.archive.org/web/20140611000000/https://gat
 
 While not on the level of a [Flametongue Kavu](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu), you don't want to overlook [Su-Chi](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Su-Chi) when big creatures for an attractive price are what you need.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk23_303_cardart_suchi.jpg)
+![](https://i.ormos.uk/4c/de/4cdea8dae088091b74f2a83c9c0501112fe7c0e8ca9acf6882edcc56c28f5789.jpg)
 
 [Su-Chi](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Su-Chi) | Art by [Christopher Rush](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22christopher%20rush%22%5D)
 
@@ -161,7 +161,7 @@ Imagine a fairly normal curve-out for an aggressive red-white deck. You play som
 
 Not only are the tokens great because they make racing almost impossible, they also get to ignore any huge solitary blockers getting in the way. You can just simply take a turn or two to cash in your lands for creatures and attack with all of them once the legion has been assembled.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk23_303_cardart_goblintrenchesi.jpg)
+![](https://i.ormos.uk/88/47/88470e2ec2cc388ee8e7edd917ecd2d0a0b729514b7c6aa7afe0aeb7b4664970.jpg)
 
 [Goblin Trenches](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) | Art by [Wayne England](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22wayne%20england%22%5D)
 
@@ -203,7 +203,7 @@ Sometimes you use it to kill a small creature early in the game. Sometimes you k
 
 It may not be clever or flashy, but [Kaervek's Torch](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek%27s+Torch) will end many games of *Vintage Masters*. Don't overlook it, and remember that it's splashable as well.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk23_303_cardart_kaervekstorch.jpg)
+![](https://i.ormos.uk/99/62/9962b460e2c9492a5091885b2fa23e9ba4e0973e133a1ded84490ab1a51b7926.jpg)
 
 [Kaervek's Torch](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek%27s+Torch) | Art by [John Coulthart](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22john%20coulthart%22%5D)
 
@@ -221,7 +221,7 @@ Of course, you need a lot of cyclers in your deck to make it great. Multiple Rif
 
 At this time, I don't know for sure if there is a full-on [Lightning Rift](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) deck out there, but I aim to find out.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk23_303_cardart_lightningrift.jpg)
+![](https://i.ormos.uk/93/31/9331c64a9cc1bb122fb6f45892b06229247705ff4724b88553e2478edd1a72e7.jpg)
 
 [Lightning Rift](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) | Art by [Eric Peterson](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22eric%20peterson%22%5D)
 

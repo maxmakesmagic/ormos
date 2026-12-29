@@ -73,7 +73,7 @@ Sam Black was 5-0 when we sat down to talk. Black explained that though the deck
 
 For those who aren't ancient, like us crusty coverage folk, you might not know the name Dustin Stern. He is an extremely good player who doesn't play very much. He was known back in the day for late-night drafts with Mike Hron (who recently won two Grand Prix in as many efforts). Stern notched two Grand Prix Top 8s in a year, but left *Magic* in part because of the variance that he didn't *win* them. Stern and Black know each other fairly well.
 
-![](http://media.wizards.com/2016/events/gpny16/Sam-Black.jpg)
+![](https://i.ormos.uk/02/94/02944d0b5802cf7ae329fae33450442393a9c17fba50914f5b2d60afc3efe7ec.jpg)
 
 “When the new set came out, a little before the PT, \[Stern\] sent me a list.” It was a Sultai Control deck, as Black said, “with 4 [The Great Aurora](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora), 4 [Dark Petition](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Petition), [Demonic Pact](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact)s, 4 [Crush of Tentacles](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Tentacles), and the only way it could win was by attacking with \[an 8/8 Octopus token\].”
 

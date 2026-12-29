@@ -115,7 +115,7 @@ A slight and disheveled man, baseline human from the looks of him, stepped into 
 
 Florin blinked and looked around. "Ghosts and gods, I'm sorry. It's dreadful in here." He touched a mossy patch of wall, and the globes hanging from the ceiling brightened and whitened until the light they cast seemed almost like sunlight.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur235_breedingpool.jpg)  
+![](https://i.ormos.uk/a8/24/a8247d8f763076e75648f7d205846aeab33147fb1edea7c30cc088dec68e9f90.jpg)
 
 "A pleasure to meet you, Master Florin," she said.
 
@@ -135,7 +135,7 @@ He was an older man, perhaps the age her father would have been, with thinning h
 
 "Ahh," he said. "Dangerous ideas. Much simpler to toss a few animals together and see what comes out. Much safer. That gets you appointed, gets you publicity. Gets you research grants."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur235_shambleshark.jpg)  
+![](https://i.ormos.uk/f2/11/f21135b6c65203a9ae6754928e8faa8d87ff12863de9e86a4cb46a9ca806ebf8.jpg)
 
 He grinned.
 
@@ -159,7 +159,7 @@ Liana dipped a swab into the vial of ooze in front of her and carefully swabbed 
 
 It wasn't hard work, but it was a bit nerve-wracking. She hadn't asked Master Florin where he'd found so many injured rats, but she suspected it had something to do with the Izzet lab tech who stopped by every week or two.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur235_gutterskulk.jpg)  
+![](https://i.ormos.uk/62/ef/62ef9c9c5e7cb05bf2c9e753a5d2bedc771273ee2f8ffbeddce5ac66a2f8a6c8.jpg)
 
 "That's the last of this batch," she said, peeling off her gloves.
 
@@ -199,7 +199,7 @@ He took a deep breath, always a sign that he was about to launch off on a story.
 
 "She spent years building it, and when she finally got it running, she insisted on trying it out herself. It wasn't because of a sudden attack of ethics; Izzet test their devices on hapless goblins all the time. It was because the thoughts she was most interested in accelerating were her own, and she couldn't wait to get started.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur235_counterflux.jpg)  
+![](https://i.ormos.uk/7a/f1/7af115438b661d3ab71b1ba843bea4254f52e4fded0a63cae7fffb2fd7ab1657.jpg)
 
 "A few hours later, she was dead. Brain fried clear through. But in that time, she took notes, copious notes, on her accelerated thoughts. They found schematics for revolutionary power systems, treatises on experimental theory, and blueprints for devices whose purpose they're still trying to figure out. In one afternoon, she'd done lifetimes' worth of scholarly work.
 
@@ -229,7 +229,7 @@ Liana blushed. "Is it that obvious?"
 
 The Master just rolled his eyes again and shooed her out of the lab.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur235_verdanthaven.jpg)  
+![](https://i.ormos.uk/d9/c5/d9c54f6791b25af1b3474443331e31ad6145a6fb2636d2c0168056b9b15a0cae.jpg)
 
 The next day, Subject 23's ooze-graft had started to grow. Within a week, the rat was scampering around on four paws—three furry, one gelatinous. When Liana showed Master Florin, he smiled bigger and brighter than she'd ever seen.
 
@@ -269,7 +269,7 @@ Then the shape opened its eyes, and she understood. Master Florin was here, or h
 
 The ooze had taken his shape, just as it had taken the shape of the rats' missing limbs. It had recreated the dome of his head, gelatinous, hairless, and two translucent arms hefted his bulk above a tangled mass of ooze. Through the surface of the thing's skin she could see bones and a dissolving web of organs. But the face... the face was unmistakably his, and the eyes were as bright as ever.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur235_experimentone.jpg)  
+![](https://i.ormos.uk/b4/8b/b48b26a6ff77a9d08216b5dce3f3c160e8187832a75dcdb0b40856709a76cb49.jpg)
 
 "Hello, Liana," said the thing that had been Florin Ozbolt. Its voice still held a rasp.
 

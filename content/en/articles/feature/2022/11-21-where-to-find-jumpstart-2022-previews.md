@@ -63,7 +63,7 @@ render_recovery: []
 ---
 It's time for *Jumpstart 2022* previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
-![Jumpstart 2022 hero image](https://media.wizards.com/2022/images/daily/j22_hero.jpg) 
+![Jumpstart 2022 hero image](https://i.ormos.uk/cd/9a/cd9accafa4d5deb67e142ae04db19492330bddf27ecf8840552a7459f3213de7.jpg)
 
 This page will help you follow along with everything coming by giving you the outlets where upcoming *Jumpstart 2022* previews are planned on each day. The goal is to help you find what you're looking for every day and avoid engaging in previews if you choose.
 

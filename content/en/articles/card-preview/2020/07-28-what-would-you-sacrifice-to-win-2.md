@@ -58,7 +58,7 @@ render_recovery:
 ---
 There are countless strategies in *Magic*. Some decks rely on big creatures to overpower blockers. Some decks swarm the battlefield to defeat opponents before they even get started. Some decks sit back and react to everything opponents try before taking over the game. But there's one path to victory that doesn't look at racing ahead or overtop opponents and doesn't try to stymie what the opponent is doing and take over later. It asks you a straightforward question: what would you sacrifice to win?
 
-![](https://media.wizards.com/2020/images/daily/apOgdtqQ9S.jpg)
+![](https://i.ormos.uk/95/2d/952dcd1f84fcaf3fb6c63e968dbfe15afc917ab99cf6b073963fe34567ff6fb6.jpg)
 
 Bloodspore Thrinax | Art by: [Ralph Horsley](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Ralph%20Horsley%22])
 

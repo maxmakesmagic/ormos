@@ -95,7 +95,7 @@ Stern hesitated for attacking into the four open mana for a while, fearing a [Di
   
  Watanabe, who's slow opened failed to deliver any early drops cast his first (and last?) spell of the game in [Anthousa, Setessan Hero](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anthousa%2C+Setessan+Hero). But a hero alone can hardly win games. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r13_yuuya.jpg)
+![](https://i.ormos.uk/4a/f3/4af3b092a4dc9077a247ecfd455c83cc73cf38a007927d695b6b06724f4053e6.jpg)
 
   
 

@@ -99,7 +99,7 @@ For more information, check out the [*March of the Machine* Mechanics article](/
 
 Battles are a new-to-*Magic* card type. Battles can be cast during your main phase if the stack is empty (like creatures, sorceries, and other non-instant spells). Battles enter the battlefield horizontally on target opponent's side of the battlefield with a number of defense counters equal to its defense value.
 
-![Invasion of Ikoria with defense value highlighted](https://media.wizards.com/2023/images/daily/defense_qfVa4SraiwWA.png) 
+![Invasion of Ikoria with defense value highlighted](https://i.ormos.uk/96/9f/969f329d01ae2e372be21ecb4e8a8b9bf4b45270843ce3084655e311bb72a6a4.png)
 
 Like planeswalkers, battles in *March of the Machine* can be attacked and damaged. Battles all have the subtype Siege and can be attacked by every player except their protector. There are also some spells and abilities that may deal damage to battles.
 
@@ -123,7 +123,7 @@ As a refresher, TDFCs have only the characteristics of their front faces while n
 
 Another new mechanic to *Magic*, backup allows cards to . . . well, back up their teammates!
 
-![Boon-Bringer Valkyrie with backup and number 1 highlighted](https://media.wizards.com/2023/images/daily/boon-bringer_highlighted_2.png) 
+![Boon-Bringer Valkyrie with backup and number 1 highlighted](https://i.ormos.uk/92/b2/92b23c08fd35f07ab1644323e14b5ad584135ce028f3e818525598e4c60bc46a.png)
 
 Backup is always followed by a number. Whenever a creature with backup enters the battlefield, you put that number of +1/+1 counters on a target creature. In addition, if you chose another creature as the target, that creature also gets every ability of the original creature that is printed below **backup** until end of turn. Note: even if a creature gains the abilities of another through backup until end of turn, the original creature keeps those abilities.
 
@@ -139,7 +139,7 @@ An Incubator token is a new kind of predefined token, like Food and Treasure. In
 
 The instruction to incubate will include a number that indicates how many +1/+1 counters to put on the Incubator token, which don't do much . . . until it transforms.
 
-![Traumatic Revelation card with incubate 3 highlighted](https://media.wizards.com/2023/images/daily/incubate_highlighted.png) 
+![Traumatic Revelation card with incubate 3 highlighted](https://i.ormos.uk/fc/fa/fcfac89b89e8d1e76222b465a380f6ffffbbd263f15ffd1172b605c9c918cf91.png)
 
 ## *March of the Machine* Multiverse Legends on *MTG Arena*
 
@@ -161,7 +161,7 @@ These powerful legends are coming to save the Multiverse with availability in th
 
 ## *March of the Machine: The Aftermath*
 
-![March of the Machine: The Aftermath logo](https://media.wizards.com/2022/images/daily/en_uLtvmrglOj.png) 
+![March of the Machine: The Aftermath logo](https://i.ormos.uk/0f/5c/0f5c386b7fcacd30758ffa6fc639c3738b24968e7a972cd6cb2bf3415f9b6d88.png)
 
 We do want to mention a couple of notes for *March of the Machine: The Aftermath*. We will be bringing *The Aftermath* to *MTG Arena*! *The Aftermath* will be legal in all major formats (Standard, Alchemy, Explorer, and Historic). Just like Alchemy releases in *MTG Arena*, *The Aftermath* will be available in store packs and in a limited-time draft format. Expect any questions to be answered closer to release! 
 

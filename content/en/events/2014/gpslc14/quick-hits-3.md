@@ -63,7 +63,7 @@ As the final limited Grand Prix before the release of *Khans of Tarkir*, Grand P
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr%20Wayfinder)
 
-![](http://media.wizards.com/2014/events/gpslc14/Rietzl.jpg)
+![](https://i.ormos.uk/a9/81/a981f20fb2b07ce6a7ff9fcffd8094548ff4d92026b198d1c7dd8a1a0c3f1f38.jpg)
 
 "Probably [Satyr Wayfinder](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder). I like drafting the graveyard deck quite a bit, but I also don't like getting mana screwed." 
 
@@ -71,7 +71,7 @@ As the final limited Grand Prix before the release of *Khans of Tarkir*, Grand P
 
 ![](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)
 
-![](http://media.wizards.com/2014/events/gpslc14/Ochoa.jpg)
+![](https://i.ormos.uk/e4/d5/e4d5ad29ab2363127587bd218ce1a6a26042c3de4ac9a8b818af59c5f5077c61.jpg)
 
 "My favorite card would probably be [Mind Rot](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot). I like playing games that are just very long and grindy. It's often overlooked." 
 
@@ -79,7 +79,7 @@ As the final limited Grand Prix before the release of *Khans of Tarkir*, Grand P
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish%20Mystic)
 
-![](http://media.wizards.com/2014/events/gpslc14/Stern.jpg)
+![](https://i.ormos.uk/93/e6/93e6f536e1dfefb92ee1093ebb0f77dbbca20c4fdf98af9d226ebf2704e899ba.jpg)
 
 "Probably [Elvish Mystic](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic). Old habits die hard." 
 
@@ -87,7 +87,7 @@ As the final limited Grand Prix before the release of *Khans of Tarkir*, Grand P
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirit%20Bonds)
 
-![](http://media.wizards.com/2014/events/gpslc14/Wescoe.jpg)
+![](https://i.ormos.uk/9a/d7/9ad7562f149adc3b1f1c32ef6bacfb06a757eca3e3e5764d1e29fb8c8f42c715.jpg)
 
 "I think I like [Spirit Bonds](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds), because if I can play it on turn two, it makes basically all of my other creatures into Triplicate Spirits." 
 
@@ -103,7 +103,7 @@ As the final limited Grand Prix before the release of *Khans of Tarkir*, Grand P
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul%20of%20Theros)
 
-![](http://media.wizards.com/2014/events/gpslc14/Turtenwald.jpg)
+![](https://i.ormos.uk/22/bc/22bc82d07a74a5fb5c3e1c5df29e6541b85811fafa793c978df69f277d81daa0.jpg)
 
 "[Soul of Theros](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros). I have the most fun when I cast it." 
 

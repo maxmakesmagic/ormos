@@ -95,7 +95,7 @@ Instead of looking at individual colors, I think it's more logical to break this
 
 Guildgates
 
-![](http://media.wizards.com/images/magic/daily/li/li231_gates.jpg)
+![](https://i.ormos.uk/63/0f/630f3fb2dc5b7d1ff9c59fcf670238bc0a4641a6d72caf4be45b484b4273537c.jpg)
 
 [Orzhov Guildgate](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Guildgate), [Dimir Guildgate](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Guildgate),[Gruul Guildgate](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Gruul+Guildgate),[Boros Guildgate](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Boros+Guildgate),[Simic Guildgate](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Simic+Guildgate)
 
@@ -107,7 +107,7 @@ Guildgates also have other effects on the game. Some cards in *Gatecrash* care a
 
 Keyrunes
 
-![](http://media.wizards.com/images/magic/daily/li/li231_keyrunes.jpg)
+![](https://i.ormos.uk/9e/a1/9ea140c06a11031b2d9fe9c4d46d6357f1386af4a4904e75b1e67639a41a7980.jpg)
 
 [Orzhov Keyrune](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Keyrune), [Dimir Keyrune](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Keyrune), [Gruul Keyrune](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Keyrune), [Boros Keyrune](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Keyrune), [Simic Keyrune](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Keyrune)
 
@@ -224,7 +224,7 @@ Evolve is sweet, but there is even more going on in the lab. [Zameck Guildmage](
 
 [Drakewing Krasis](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drakewing+Krasis) is a great example of the power you can get when you mix colors in **Magic**. Fliers with 3 power have long been a staple in Limited, and trample is a nice bonus, if not especially powerful in this instance.
 
-![](http://media.wizards.com/images/magic/daily/li/li231_urbanevo.jpg)
+![](https://i.ormos.uk/8e/4d/8e4df66c02691e84279bbe08e8b866d3f7487215805c8c4e7422d8da90cef451.jpg)
 
 [Urban Evolution](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urban+Evolution) | Art by [Eytan Zana](https://web.archive.org/web/20130123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Eytan%20Zana%22%5D)
 
@@ -240,6 +240,6 @@ Maybe BDM [had it right](https://web.archive.org/web/20130123000000/https://magi
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg)
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130123000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130123000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg)[![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130123000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg)![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg)![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg)[![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130123000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

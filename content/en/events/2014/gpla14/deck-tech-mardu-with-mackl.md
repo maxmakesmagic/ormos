@@ -78,7 +78,7 @@ Nelson attributes part of that to the play-style of the deck—the anti-snowball
 
 And there's the big card combination that hasn't been mentioned yet. [Butcher of the Horde](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) and [Hordeling Outburst](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) is murder. Stone murder. "Sometimes, if you need it to, \[[Butcher of the Horde](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde)\] gets both haste and lifelink, and you still have a Goblin token left," Nelson said. The lifelink on the Butcher and the [Seeker of the Way](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) often means the difference in aggressive match-ups. Like the [Sorin, Solemn Visitor](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) in the Abzan matches, Mackl's life total can seem precariously low one minute, then skyrocket the next while dealing significant damage at the same time—like a [Mirror Universe](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Universe) or [Reverse the Sands](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverse+the+Sands).
 
-![](http://media.wizards.com/2014/events/gpla14/Mackl.jpg)
+![](https://i.ormos.uk/68/9d/689dffc8ca1393a093c4fb9941ce6205a44d650b03f5d7c663ceca57f2d8abb9.jpg)
 
  
 

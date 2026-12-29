@@ -82,7 +82,7 @@ Jimmy Hartman
 
 Going into this tournament, Reid Duke is the No. 5 player in the Top 25 Pro Rankings, with a number of high finishes to his name, including a second place at the 2013 *Magic* World Championship. Standing in his way this round is Jimmy Hartman whose path to the Pro Tour included winning a Pro Tour Qualifier early in the season. While the match-up here may have some parallel to the David vs. Goliath battle, both players had won the first round of the draft and were just as eager to continue that streak.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r2_duke_hartman.jpg)
+![](https://i.ormos.uk/ac/fc/acfc993c892a2acd4e4790206ecfc6e8fcde3690e81a152620756dd300c1fc16.jpg)
 
   
 *Pro Tour Qualifier winner Jimmy Hartman is kicking off his second round of the weekend against Reid Duke, No. 5 Player in the World and 2013 Magic World Championship finalist.* 
@@ -97,7 +97,7 @@ Duke was the first out of the gate in Game 1, with [Setessan Battle Priest](http
 
 In the second game, Duke had a much more aggressive start with [Tormented Hero](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Hero) and [Ordeal of Erebos](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Erebos). These two combined to quickly put Hartman at 16, then 12, while Hartman's [Crackling Triton](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Triton) couldn't do much to stop them. [Triad of Fates](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triad+of+Fates) followed and was about to seal Hartman's fate. In an attempt to possibly get back into the race, Hartman cast [Portent of Betrayal](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Portent+of+Betrayal) on [Tormented Hero](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Hero), attacked and triggered [Ordeal of Erebos](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Erebos): "Discard two cards?" Duke re-read the card and consulted a judge: "My understanding is that I still control the enchantment, right?" Hartman had misunderstood the interaction of the cards at first but was quick on the uptake: "So now I get to discard two cards? Oh man ..."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r2_hartman.jpg)
+![](https://i.ormos.uk/9b/82/9b8284f9ac2dff5f07cd5b91a545923c468e9d1bfc28c5c6be76f3d8bc3daafa.jpg)
 
   
 *Hartman walks into a dangerous trap when he takes control of Duke's enchanted creature for a turn.* 
@@ -108,7 +108,7 @@ Another attack and [Gray Merchant of Asphodel](https://web.archive.org/web/20131
 
 Hartman dominated early in the third game, but soon a close race developed. On one side there was Hartman's [Omenspeaker](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker), [Nimbus Naiad](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad), and [Purphoros's Emissary](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%27s+Emissary) with Acqueous Form, on the other side, Duke's [Observant Alseid](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid) had just received two copies of [Ordeal of Erebos](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Erebos). Then Hartman dropped [Bident of Thassa](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa). The game was going bad for Duke, but he managed to get back ahead in the race with [Gray Merchant of Asphodel](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) before turning his [Observant Alseid](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid) into a vigilant 6/6 and emptying Hartman's hand via the Ordeals.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r2_duke.jpg)
+![](https://i.ormos.uk/b2/fc/b2fc530288cf1316e2dde43ea6e8958aa5507387ead25ee819cff75f2c623e3a.jpg)
 
   
 *Duke attempts a blow-out third game. However...* 

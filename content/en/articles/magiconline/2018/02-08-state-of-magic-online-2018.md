@@ -91,7 +91,7 @@ For 2018, our plan is to continue building on 2017's successes. We'll continue l
 
 We'll continue refining formats and event structures to ensure that we're offering the right play experiences for players (you can find the event schedule for the first part of the year at the [bottom of this article](#2018-event-schedule)). We're exploring what new Limited play types we might be able to add, either as crazy Sealed Deck events (like the [Battle of the Planes](/en/articles/magiconline/2017/06-07-magic-onlines-fifteenth-anniversary) last year) or Draft events (did someone say Chaos Draft?). We want to explore more Cube Draft options, including adding more cubes to the rotation so Cube is available more often. We'll continue tweaking Flashbacks and Gauntlets to build on their success from last year and make sure we're offering the most exciting events possible.
 
-![Dire Fleet Daredevil](https://media.wizards.com/2018/images/daily/cardart_RIX_Dire-Fleet-Daredevil.jpg)
+![Dire Fleet Daredevil](https://i.ormos.uk/34/b7/34b733a8c62e6b0eec20d47a0e2e8e26bc3f7a34847aac0028097082ab138394.jpg)
 
 [Dire Fleet Daredevil](https://web.archive.org/web/20180208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Fleet+Daredevil) | Art by [Zoltan Boros](https://web.archive.org/web/20180208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zoltan+Boros%22%5d)
 

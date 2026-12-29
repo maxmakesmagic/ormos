@@ -74,7 +74,7 @@ Ten guilds. Ten color pairs. Characters and story of Ravnica spanning 13 *Magic*
 
 **Borderless Anime Massacre Girl**
 
-![Ral Zarek Draft Booster packaging art](https://media.wizards.com/2023/images/daily/en_p7we3lbr8puc.jpg)
+![Ral Zarek Draft Booster packaging art](https://i.ormos.uk/67/7a/677ae0e5fd418bbcdc4c862a9d29f1e542794835a01afa6a5b4e3bcb2fdb36dd.jpg)
 
 Longtime fans of Ravnica will find *Ravnica Remastered* filled with familiar faces and cards, while new players can enjoy collecting powerful reprints as they explore the history of the plane for the first time.
 
@@ -214,7 +214,7 @@ Retro frame card are available in both Draft Boosters (at least one in each boos
 
 If something with modern flair is to your tastes, Collector Boosters have you covered. Available only in *Ravnica Remastered* Collector Boosters, borderless anime cards show off returning favorites from Ravnica with unique, anime-inspired looks.
 
-![Fblthp, the Lost borderless anime artwork by クロサワテツ/Tetsu Kurosawa](https://media.wizards.com/2023/images/daily/8aswudrex4tr.jpg)
+![Fblthp, the Lost borderless anime artwork by クロサワテツ/Tetsu Kurosawa](https://i.ormos.uk/f5/54/f554cff3d59b4aa99951671c890aab3f5e89b11a80434db59ea1689b784e1a56.jpg)
 
 Fblthp, the Lost | Art by: [クロサワテツ/Tetsu Kurosawa](https://web.archive.org/web/20230922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[%22%e3%82%af%e3%83%ad%e3%82%b5%e3%83%af%e3%83%86%e3%83%84/TETSU%20KUROSAWA%22])
 
@@ -284,9 +284,9 @@ We'll share more about the cool collectability and draft fun of *Ravnica Remaste
 
 ## *Ravnica Remastered* Details
 
-![Ravnica Remastered Set Logo](https://media.wizards.com/2023/images/daily/en_stlthe2edrex.png)
+![Ravnica Remastered Set Logo](https://i.ormos.uk/fb/aa/fbaa1db16e8f1c444f336f763e018f4c73c87a5f89564b8bf98eea10bcd82dac.png)
 
-![Ravnica Remastered Set Symbol](https://media.wizards.com/2023/images/daily/druz5ne1tath.png)
+![Ravnica Remastered Set Symbol](https://i.ormos.uk/56/2f/562f543c5d5deddff4cf705505f5edc6bbd5df6790041231cc5c0c61421c2857.png)
 
 *Ravnica Remastered*
 
@@ -296,15 +296,15 @@ We'll share more about the cool collectability and draft fun of *Ravnica Remaste
 
 **Website**: [*Ravnica Remastered*](https://web.archive.org/web/20230922000000/https://magic.wizards.com/en/products/ravnica-remastered)
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230922000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/omY1ePWS8)
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230922000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/omY1ePWS8)
 
 *Ravnica Remastered* is available to preorder online at [Amazon](https://gtly.to/omY1ePWS8), at [your local game store](https://web.archive.org/web/20230922000000/https://locator.wizards.com/), and elsewhere *Magic* products are sold.
 
-![Ravnica Remastered Draft Booster Display](https://media.wizards.com/2023/images/daily/en_8roblcr9blsi.png)
+![Ravnica Remastered Draft Booster Display](https://i.ormos.uk/6c/ce/6cce5db0ec89cc3cfa0469b71ec929cc1588dfec1f0d4f56aba73eaf03e6186d.png)
 
 *Ravnica Remastered* Draft Booster Display
 
-![Ravnica Remastered Collector Booster Display](https://media.wizards.com/2023/images/daily/en_chacradr3pra.png)
+![Ravnica Remastered Collector Booster Display](https://i.ormos.uk/74/c0/74c0100f30960193ede6791f76e86abbfd817e0730c939078fe1c93939a8c8f0.png)
 
 *Ravnica Remastered* Collector Booster Display
 

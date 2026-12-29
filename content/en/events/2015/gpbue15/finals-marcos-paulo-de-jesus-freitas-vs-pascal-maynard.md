@@ -62,7 +62,7 @@ Maynard seemed unphased when Paulo De Jesus Freitas cast [Polukranos, World Eate
 
 Another [Deathmist Raptor](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) came down and Maynard meekly looked at a hand that included [End Hostilities](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) and a copy of [Den Protector](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) to go with the [Den Protector](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) he dropped in his graveyard with an early [Satyr Wayfinder](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder).
 
-![](http://media.wizards.com/2015/events/gpbue15/finals_maynard.jpg)  
+![](https://i.ormos.uk/8a/b6/8ab6a5bab297333528e507032d6cb827d4315e83abe6ded1e3d41ebfa3098fb5.jpg)\
 *Pascal Maynard*
 
 Then, seemingly out of nowhere, Paulo De Jesus Freitas exploded onto the table with [Xenagos, the Reveler](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) and [Dragonlord Atarka](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). Maynard would need to find a second white mana to survive even just one more turn.
@@ -109,7 +109,7 @@ Someone from the sidelines scoffed, “You’re not sorry. This might just be ea
 
 Paulo De Jesus Freitas laughed, “Don’t listen to them. You should definitely be sorry.”
 
-![](http://media.wizards.com/2015/events/gpbue15/finals_dejesus.jpg)  
+![](https://i.ormos.uk/dc/a4/dca485157d7e6c48a0abf64f65e8f2d241334daddb8031b61ae2009fc92e5d10.jpg)\
 *Marcos Paulo De Jesus Freitas*
 
 Paulo De Jesus Freitas found a gangbusters five card hand: [Elvish Mystic](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), [Sylvan Caryatid](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), [Nissa, Worldwaker](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker), and two forests represented a possible, even likely, turn three [Nissa, Worldwaker](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker). Unfortunately for the Brazilian, Maynard had [Thoughtseize](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) ready to nab the powerful planeswalker before it could stick to the table.

@@ -85,7 +85,7 @@ Standard had cards like [Thragtusk](https://web.archive.org/web/20130518000000/h
 
 "RIght now, Jace is the only really good way to get ahead," he continued. "If you manage to stick a Jace on turn four, activate it and grab a pair of cards, and your opponent is forced to cast their Jace to kill yours, you've gotten way ahead. It's also important that if you play him fairly early, there isn't anything really bad that can happen."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/zvi_block.jpg)  
+![](https://i.ormos.uk/ff/ba/ffba0dfde4f31effeacf7c9d9559126842972b7bd8d755f614c7659d1acc2fab.jpg)\
 *Hall of Famer Zvi Mowshowitz explains how the value of Jace at this event comes from Block Constructed not having as many ways for players to gain an edge. Jace is one of the few cards that puts you miles ahead if you're able to play it early and gain some cards off of its -2 effect.* 
 
  

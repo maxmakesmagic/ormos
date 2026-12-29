@@ -71,7 +71,7 @@ Welcome, students. Throughout your training, you've been instructed in technique
 
 You have to kill them all.
 
-![](http://media.wizards.com/2014/images/daily/cardart_duneblast.jpg)
+![](https://i.ormos.uk/33/3a/333afcb179d774f02b5996c665e1cf861c2d543abf09f26cecf095f2f67b579d.jpg)
 
 [Duneblast](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan%20Alexander%20Lee%22%5D)
 

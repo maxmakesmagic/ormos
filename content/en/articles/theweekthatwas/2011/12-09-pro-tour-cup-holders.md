@@ -123,7 +123,7 @@ My fellow Pro Tour Top 8 commentator Rich Hagon often asks up-and-coming players
 
 "Paris assured me that I had what it took to actually win one of these huge tournaments. I practiced a lot so I knew I could play well, but didn't see myself as being able to Top 8, let alone win, one of these professional tournaments before Paris," admitted Sharfman.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw172_david.jpg)  
+![](https://i.ormos.uk/6a/bb/6abbe81b801ce358cd8b25725adc89fdec9961bbc33f4d0a0cac349a6b852c57.jpg)
 
 Sharfman ended the season with 42 pro points—all but 7 of them coming from those two wins—and was very happy with his season (as well he should be). He was looking forward to a 2012 season with the security of being qualified for the whole year.
 

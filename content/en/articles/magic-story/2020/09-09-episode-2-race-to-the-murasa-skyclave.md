@@ -100,7 +100,7 @@ Nahiri smiled.
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/Nahiri-Heir_cardart.jpg)
+![](https://i.ormos.uk/b4/31/b431ea3c459f246062193ee5a824ff936cfec77be4a807f0384aacfdbe6a6f4b.jpg)
 
 Nahiri, Heir of the Ancients | Art by: [Anna Steinbauer](https://web.archive.org/web/20200909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 
@@ -232,7 +232,7 @@ Nahiri stood. She won, but for some reason, the victory didn't taste sweet. She 
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/Zareth-San_cardart.jpg)
+![](https://i.ormos.uk/96/57/9657ab53b27104df133a525ff72e1dcd41514c25fb09470a7884d12d3b7e113d.jpg)
 
 Zareth San, the Trickster | Art by: [Zack Stella](https://web.archive.org/web/20200909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -274,7 +274,7 @@ For now.
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/ZRN-Forest_cardart.jpg)
+![](https://i.ormos.uk/89/e2/89e282ed7b1ff39eb2a8fa632fc237db50da8432011623663e5cbbd25a203de7.jpg)
 
 Forest | Art by: [Sam Burley](https://web.archive.org/web/20200909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 
@@ -460,7 +460,7 @@ On it was the address for Scholar and Sea Inn. But scrawled on the bottom of the
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/Swarm-Shambler_cardart.jpg)
+![](https://i.ormos.uk/38/06/3806e6b7e062596eb5a4a3f0427fa55bfe21a7fd9378c33bbde0f18e2fd5355d.jpg)
 
 Swarm Shambler | Art by: [Nicholas Gregory](https://web.archive.org/web/20200909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Nicholas%20Gregory%22%5D)
 

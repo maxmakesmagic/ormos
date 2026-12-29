@@ -69,7 +69,7 @@ Also, after considering feedback from the community and further discussions foll
 
 Whether it is at *Friday Night Magic* or the Pro Tour in a feature match, the number of games of *Magic* that had no interaction due to unfortunate mulligans was larger than acceptable. *Magic* R&D has looked at ways to reduce the frequency of such non-interactive games.
 
-![](http://media.wizards.com/2015/images/daily/cardart_5gs67p8aqo.jpg)
+![](https://i.ormos.uk/ba/b7/bab73b64ffdd8da16ae891925e85c8e9ddd51cfc4df65e1bf14d75a7002b9fd7.jpg)
 
 [Jayemdae Tome](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jayemdae+Tome) | Art by [Donato Giancola](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Donato+Giancola%22%5D)
 
@@ -89,7 +89,7 @@ This rule will make its debut at Pro Tour *Magic Origins*, which takes place Jul
 
 In recent months, we have been following feedback from the community regarding the speed at which we address rules violations noticed in the video coverage. Starting with Pro Tour *Magic Origins*, we intend to take further steps to address these instances.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JudgesFamiliar.jpg)
+![](https://i.ormos.uk/8b/eb/8beb756535661a8154b543dddfad101a9959540429d5b4d05e1bd8f00820aa76.jpg)
 
 [Judge's Familiar](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) | Art by [Jack Wang](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jack+Wang%22%5D)
 

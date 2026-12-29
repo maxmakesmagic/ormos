@@ -112,7 +112,7 @@ Before we move on to *Innistrad*, though, I've got some more Multiverse comments
 
 We stopped just before red last time. Let's pick it up there.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld157_card01a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld157_card01b.jpg)
+![](https://i.ormos.uk/9e/a6/9ea66421f009ff275a9db230043afcf4d515b396634854d68a58f88c926b3a4c.jpg) ![](https://i.ormos.uk/85/01/85011d188eca03f60ca55ae9701f0a4d267ca0cac4680ee7e7d3d411b5e0b3b8.jpg)
 
 Lightning Elemental is not exciting, new, or format-defining in any way. However, it's an important card for introductory purposes because it is a simple creature with one keyword ability. We call those cards "French vanillas"; they aren't quite vanilla (with no abilities), but they're still pretty easy to understand for a new player. Core set French vanilla cards are especially useful because they get reminder text. We use them in products like the sample decks that we've been giving out at conventions like Gen Con and this weekend's PAX to keep people from needing to look at an insert to know what their cards do.
 
@@ -131,7 +131,7 @@ I find dancing less problematic when we do it with commons, as we need Limited t
 
 This is basically my opinion as well. I found Arc Runner to be an ultimately unsatisfying card, as the kind of deck that wants an Arc Runner is just really hard to draft. It's good at what it is trying to do, though, so you may still see it again someday.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld157_card02a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld157_card02b.jpg)
+![](https://i.ormos.uk/59/76/5976cac737d922b8a7b8087f711254141ff7321be75d74fba6bfd1918525f9da.jpg) ![](https://i.ormos.uk/43/10/4310707fa71921e392cd69370773ddf417ee880b8cf980a67c87498e239dec0a.jpg)
 
 The story of this card begins with killing another card, which forced me to come up with a new card. I have always enjoyed the creative concept behind Falter: I shake the ground, knock all your dudes over, and then run by them while they are getting up! Therefore, I put Falter into the set.
 
@@ -165,7 +165,7 @@ As it turned out, this card was pretty annoying when it was a common. As Kelly o
 
 And voila!
 
-![](http://media.wizards.com/images/magic/daily/ld/ld157_card03a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld157_card03b.jpg)
+![](https://i.ormos.uk/86/58/8658f69f04debdb54c2975fd7d6437fd4d906c3b28162501b66797cd6980eb27.jpg) ![](https://i.ormos.uk/35/26/352621fbf06d0e73ced79db7030c5bfd14d6532d02ff67fcf1e6983eec6e9a67.jpg)
 
 > DB 3/18/2010: Love. <3  
 >  AF 3/18: Also.
@@ -176,14 +176,14 @@ The combination of Thicket Basilisk and Lure captured the imagination of many **
 
 Thicket Basilisk works a lot better than Greater Basilisk for this trick, as it gets to kill all of the blocking creatures, whether there are two or two hundred. We like using keywords now, though, so Greater Basilisk and its deathtouch only get to take out three guys at most. Although this works less well than it used to, it still works well enough to make a new player feel clever, as Kelly found out soon after this.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld157_vs.jpg) 
+![](https://i.ormos.uk/13/75/1375612582a77ed10432d2105e143971b2eb4c5f497d278235f4a06c3c211ff9.jpg)
 
   
 
 > AF 7/19: The Children of Tomorrow will know no other world...  
 >  KD 7/23: True. I put this on Greater Basilisk and just demolished people, so I'm feeling better about this.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld157_card04a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld157_card04b.jpg)
+![](https://i.ormos.uk/1f/77/1f77f273e3a06ca872c9d74a33b3f25437b500cf7663ad9d166b29e428f85297.jpg) ![](https://i.ormos.uk/14/74/1474c873f6ed2b1155caa6a1def7d8c3690fe6a8a9f222213ec44df6ea039281.jpg)
 
 > DB 3/8/2010: I liked this for blocking Intimidate guys.  
 >  DB 4/1/2010: Someone keep a tally of how many times this picks up a Claymore. :/
@@ -214,7 +214,7 @@ After I did that, though, no one actually wanted to play the thing. I intended f
 
 **Magic** development can be a tough gig. Lots of players want their individual cards to be powerful, but the overall feel of the set is just as important. Sometimes, individual cards just have to be a little different, and sometimes worse, to get the experience we're trying to make.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld157_card05a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld157_card05b.jpg)
+![](https://i.ormos.uk/c7/b5/c7b5ea92bf095a8af5e8250219d973aab44d1aed02dc1fdc479f4fe113645307.jpg) ![](https://i.ormos.uk/1b/7c/1b7cc2e8cd3ac0afcc84fe0f2ef63960dd345c5a2f2191eaf903af5de6ea835b.jpg)
 
 > TML 5/6/2010: Used to be tap target creature. Now bonks them in the face for Bloodthirst.  
 >  AF 5/14: Yay!  
@@ -222,7 +222,7 @@ After I did that, though, no one actually wanted to play the thing. I intended f
 >  AF 7/19: We should make these actually better in Emperor. Or not.  
 >  KD 7/23: (You are the Emperor if you control artifacts named Emperor's Crown, Emperor's Scepter, and Emperor's Throne, or if you are sitting in the middle in an Emperor game.)
 
-![](http://media.wizards.com/images/magic/daily/ld/ld157_card06a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld157_card06b.jpg)
+![](https://i.ormos.uk/3d/b6/3db6ced0b862a4288a9880ae29ab9e3eb963dfd32b5177a081fac88c87bed8ae.jpg) ![](https://i.ormos.uk/0f/e6/0fe6c4209fdec24f38965d2ba7afeeb3a462f738daefb54b3bcb16e7a76975e9.jpg)
 
 One of the challenging things about game design is that you have to make games with other people in mind too, not just yourself. Getting inside other people's heads is challenging, and doing so can also lead you to do things that you wouldn't normally do.
 

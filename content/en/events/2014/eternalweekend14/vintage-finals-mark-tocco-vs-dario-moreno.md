@@ -60,7 +60,7 @@ Eternal specialist, Mark Tocco is the hometown hero. The Philadelphian has been 
 
 Tocco used [Black Lotus](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) and [Sol Ring](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) on the play to power out [Jace, the Mind Sculptor](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), but Moreno had [Force of Will](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). Moreno followed up with [Delver of Secrets](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) and used another [Force of Will](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) on Tocco's [Oath of Druids](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids). 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/FinalsTocco.JPG)
+![](https://i.ormos.uk/af/f3/aff36b12a54908ab6849f2223686b80266ee98ca7e41d7f4211dcc13e338f0ff.jpg)
 
   
 
@@ -74,7 +74,7 @@ Tocco's Legendary Demon was too much for Moreno to overcome and they were on to 
 
 Mark Tocco smiled at the onlooking crowd, "I'm calling it right now. I'm gonna lose to [Snapcaster Mage](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage). Also, Greg Fenton is a wonderful person that deserves happiness in all his life's endeavors." 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/FinalsMoreno.JPG)
+![](https://i.ormos.uk/24/90/2490267b3ff9985e54ad53b99dadd410cc56564ce0702fac4d17cd669e4d8088.jpg)
 
   
 
@@ -84,7 +84,7 @@ The second game of the match was a bit less interesting. Mark Tocco's first turn
 
 Just like that. Mark Tocco is your 2014 Vintage Championship Winner! 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/VintageTrophy.JPG)
+![](https://i.ormos.uk/14/d4/14d4d60af4c009b24240dc7702e72ebda599abddc2a935d8cabb91869f3717dd.jpg)
 
   
 

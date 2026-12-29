@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Florian Koch had made it to the Top 8 of a Grand Prix three times before. Two of those three events, including the one he won, Grand Prix Lyon in 2010, were Sealed events, so if that's any indication, it wasn't unrealistic to see Koch near the top of the field once again this weekend.
 
-![](http://media.wizards.com/2015/events/gpmad15/GPMAD15_sdb_koch1.jpg)  
+![](https://i.ormos.uk/58/71/5871f62ac8a63cb87bc8bd253b631aad635c3d3534e6fa6a6d5bab6753bf7cb6.jpg)\
 *Florian Koch*
 
 Once he had sat down in the feature match area to build his deck, Koch followed his usual approach of laying out all the cards by colors. As he later explained to me, it was very apparent that both Blue and Black were too weak to be considered. Black didn't look completely terrible, but it was missing powerful creatures. So he pondered over Green, White, and Red, and tried to pair them up in the best way possible.
@@ -73,7 +73,7 @@ Taking a closer look at his cards, he quickly fell in love with Green. It wasn't
 
 White had a few things going for it. He found flying creatures there that would allow him to win games that could otherwise turn into a stalemate. The legendary [Hixus, Prison Warden](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hixus%2C+Prison+Warden) further tempted Koch. He pointed out that Hixus would be especially great against less experienced opponents; however, most veterans would see the writing on the wall after you passed with 5 mana. So despite its flexibility and powerful effect, Koch opted against White, instead siding with Red.
 
-![](http://media.wizards.com/2015/events/gpmad15/GPMAD15_sdb_koch2.jpg)
+![](https://i.ormos.uk/50/56/5056170936a40c1e78dc6c0860731641e706f124883aeb18aff887a301d21df6.jpg)
 
 He explained his decision to me in the following way: "[Prickleboar](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prickleboar), [Seismic Elemental](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Elemental), [Acolyte of the Inferno](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acolyte+of+the+Inferno), and [Boggart Brute](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Brute) are all cards that can apply a lot of pressure. Furthermore, [Boggart Brute](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Brute) pairs up nicely with the Green pump spells."
 

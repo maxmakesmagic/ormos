@@ -67,7 +67,7 @@ On Saturday, there are nine rounds of Standard, with any player reaching at leas
 
 Any player who clinches a 13-2 or better record will earn an invitation and airfare to Pro Tour *Kaladesh* in Honolulu in addition to prize money and pro points, and prizes go down to $250 for the 64th-place finisher.
 
-![](http://media.wizards.com/2016/events/gprim16/rim_d1opening.jpg)
+![](https://i.ormos.uk/a9/e4/a9e448622e06d83429440afbf5654912ebdd246a6a305bf9580053f707377a21.jpg)
 
 Besides the main event, there are plenty of other things going on at the event hall. There are artists signing cards and painting live, there are shops with cards and accessories, and there loads of different side events. Although we'll be mainly focusing on the main event where Pro Points and cash prizes are up for grabs, Grand Prix weekends celebrate all aspects of the game.
 
@@ -186,7 +186,7 @@ Day 1 started with approximately 900 players, amongst which 14 Gold or Platinum 
 
 All of them live in Europe, except for one surprise guest from Japan: Hall of Famer Shota Yasooka.
 
-![](http://media.wizards.com/2016/events/gprim16/Shota-Yasooka.jpg)  
+![](https://i.ormos.uk/d4/82/d4823d5185a37f63019f566a25c5317bf557c85e3a305c44f7ad24da32c56bd2.jpg)\
 *Shota Yasooka*
 
 Yasooka took full advantage of the Grand Prix location by combining it with a sightseeing trip to nearby Venice and Firenze. Together with his friends Yuki Uchida and Naoaki Umesaki, pictured behind him, they are making the best of their visit to Italy. That said, it wouldn't be a surprise to see Yasooka add Grand Prix Top 8 number 20 to his resume.

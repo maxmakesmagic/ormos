@@ -1040,7 +1040,7 @@ DAY ONE   [1](https://web.archive.org/web/20150909054345/http://magic.wizards.
 
 DAY TWO    [10](https://web.archive.org/web/20150909054345/http://magic.wizards.com/node/258366) [11](https://web.archive.org/web/20150909054345/http://magic.wizards.com/node/258381) [12](https://web.archive.org/web/20150909054345/http://magic.wizards.com/node/258401) [13](https://web.archive.org/web/20150909054345/http://magic.wizards.com/node/258426) [14](https://web.archive.org/web/20150909054345/http://magic.wizards.com/node/258451) [15](https://web.archive.org/web/20150909054345/http://magic.wizards.com/node/258466) 
 
-[![](http://media.wizards.com/2014/events/gputr14/gputr14_twitter.png)](https://twitter.com/search?q=%23gputrecht)
+[![](https://i.ormos.uk/d6/f2/d6f2463add64c3499f03a7d1d7a2c039b665bbf495ed67b1a99b15f66d5a20f1.png)](https://twitter.com/search?q=%23gputrecht)
 
 ## FULL COVERAGE ARCHIVE
 

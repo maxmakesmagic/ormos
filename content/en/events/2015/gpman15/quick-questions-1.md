@@ -54,42 +54,42 @@ render_recovery: []
 ---
 # What is your favorite Fate Reforged previewed card?
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Christian-Calcano.jpg)  
+![](https://i.ormos.uk/82/aa/82aa1cf7bed98c5c61d1e4ea01f4d93a7421c2f2e4318b72257cfdfb6a709fba.jpg)\
 **Christian Calcano:** Temporal Tresspass. After the results of [Treasure Cruise](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) and [Dig Through Time](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), I can't see how it's not broken.  
   
 ![](http://media.wizards.com/2014/ujehvsbfrf153/en_p9bhq61qqe.png)
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Lee-Shi-Tian.jpg)  
+![](https://i.ormos.uk/42/5a/425a485538833167bf0a7a971bb620323e0791b2d1c89b6bd9a687ee3aa8a9cf.jpg)\
 **Lee Shi Tian:** The new [Young Pyromancer](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer), Monastery Mentor, looks crazy.  
   
 ![](http://media.wizards.com/2014/ujehvsbfrf153/en_lvwdxadj5j.png)
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Terry-Soh.jpg)  
+![](https://i.ormos.uk/af/f3/aff3bf01d6519914ad0cb2e98767d7520f71ddded672f75e3daf7052e963c1b7.jpg)\
 **Terry Soh:** I like Crux of Fate. It gives black mass removal options.  
   
 ![](http://media.wizards.com/2014/ujehvsbfrf153/en_ltmv1th2oo.png)
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Jelger.jpg)  
+![](https://i.ormos.uk/a8/60/a86069c2c81827f2ebb1e95f69c87fbb365bc9581057cbadb9868d610f1e9d6e.jpg)\
 **Jelger Wiegersma:** Ugin, The Spirit Dragon, a colourless Planeswalker!  
   
 ![](http://media.wizards.com/2014/ujehvsbfrf153/en_w54r4t295i.png)
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Martin-Juza.jpg)  
+![](https://i.ormos.uk/f9/58/f958199a914b7d90590ab976ca58396b055595c02495828917d8a14b51fde28d.jpg)\
 **Martin Jůza:** Soulfire Grand Master seems great, it's the 2-drop the Jeskai decks have been looking for. The ability to buyback spells seems strong.  
   
 ![](http://media.wizards.com/2014/ujehvsbfrf153/en_lw5yaa6hq8.png)
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Nam-Sung-Wook.jpg)  
+![](https://i.ormos.uk/c9/4c/c94ca8966ae082efa9be9311db9ad538926ac68fd06429270aef124bb4c61aac.jpg)\
 **Nam Sung Wook:** Monastary Siege - at three mana it looks like it could be an important card in Modern, maybe in the sideboard.  
   
 ![](http://media.wizards.com/2014/ujehvsbfrf153/en_uaeht1tvvh.png)

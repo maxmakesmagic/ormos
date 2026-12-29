@@ -65,7 +65,7 @@ Two such players, *Magic Online* champion Lars Dam and twentieth-ranked Josh Utt
 
 You can read more about Lars Dam and Josh Utter-Leyton on their player profiles, but, suffice to say, both players knew what was at stake in this round.
 
-![](http://media.wizards.com/2014/events/2014WC/r11_dam_utterleyton.jpg)
+![](https://i.ormos.uk/a7/c8/a7c81871b6a886b1f813b22581eb5852bc5521ce0108a161aeefb148710820d0.jpg)
 
 *While twentieth-ranked Josh Utter-Leyton hoped the Brood Tyrant would do enough for him, Lars Dam's control deck provided a plethora of answers.* 
 
@@ -85,7 +85,7 @@ Dam had counters for both of Utter-Leyton's first attempts at the Sultai legend.
 
 A [Doomwake Giant](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant) did manage to sneak onto the battlefield, but [Nyx-Fleece Ram](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx-Fleece+Ram) was conveniently bit enough to block it. That, awkwardly enough, forced Utter-Leyton to [Murderous Cut](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) the little lamb which, also in turn, led to Dam casting [End Hostilities](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities). 
 
-![](http://media.wizards.com/2014/events/2014WC/r11_utterleyton.jpg)
+![](https://i.ormos.uk/04/9b/049ba3fdffc160b381c34a0b78060d2a5592f371af81bfdb72b2310a00cb53cb.jpg)
 
 *Utter-Leyton takes opportunities to earn some rare value with his removal in the match-up.* 
 
@@ -97,7 +97,7 @@ In fact Dam seemed almost nonplussed by his ability to answer everything. A [Neg
 
 So it was interesting when Dam seemed to get a little bit concerned by the [Soul of Innistrad](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Innistrad) Utter-Leyton attempted to resolve. Even countered, the creature could provide a long-game advantage to the Sultai mage, effectively drawing three cards at a stage when Dam wanted him doing anything but. 
 
-![](http://media.wizards.com/2014/events/2014WC/r11_dam.jpg)
+![](https://i.ormos.uk/27/40/27406cca893cc5965594b592b2a463e460c03fc7d910b32a6e2e985901e7510a.jpg)
 
 *Dam looks at his opponent, attempting to gleam information from a practically unreadable opponent.* 
 

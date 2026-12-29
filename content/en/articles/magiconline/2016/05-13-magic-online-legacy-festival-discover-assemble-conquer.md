@@ -109,7 +109,7 @@ Looking for another way to qualify? Good news! There's a [Legacy Challenge](http
 
 What prizes are available in the Legacy Festival Championship? See the full prize structure below!
 
-![](http://media.wizards.com/2016/images/daily/cardart_EMA_Wastland.jpg)
+![](https://i.ormos.uk/cd/70/cd70d28998f3b344936ab6bf49b576464662827558ce17184c1ba11b3bb28ed6.jpg)
 
 [Wasteland](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) | Art by [Eytan Zana](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eytan+Zana%22%5d)
 

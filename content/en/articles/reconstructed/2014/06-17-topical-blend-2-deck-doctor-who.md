@@ -93,7 +93,7 @@ Episode 2, Series 6 of *Doctor Who* features one of my favorite television scene
 
 Here's the setup. The newly discovered villains of the time are The Silence, bulbous-headed aliens with a pretty potent trick: as soon as you look away from one, you forget that you ever saw it. As you might imagine, that makes dealing with a Silent fairly tricky.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk24_304_cardarttimewalk2.jpg)
+![](https://i.ormos.uk/71/31/7131898cc9a578f2d483008ef6c5ddecb397af13a5c6cf1fd106d17472f60b15.jpg)
 
 Our heroes aren't armed with much, but they do have two items at their disposal.
 
@@ -191,7 +191,7 @@ Ah, *Lorwyn* Block Constructed.
 
 It was a high-powered Block format, full of aggressive tribal decks, control decks that easily tapped into all five colors of mana, a blisteringly strong mono-red deck, but—most of all—Faeries.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk24_304_cardart_dreamthief.jpg)
+![](https://i.ormos.uk/cf/35/cf3506398d0c4fa773a1b143b2ce706c941d2d959490a7626e10c050a717755f.jpg)
 
 This format was where the notorious menace that is Faeries would get its not-so-humble beginnings.
 
@@ -205,7 +205,7 @@ But yet, Faeries had this weird effect. When you were in the actual match—when
 
 As soon as you looked away, you just...forgot.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk24_304_cardart_forget.jpg)
+![](https://i.ormos.uk/24/33/2433499cbd34140917eda4018bda0f8871acf5f6fe2cc18b97876fb794c57a01.jpg)
 
 It's an important lesson: if something is clearly incredibly strong in the format and you want to win, don't talk yourself into playing something else unless you really feel like that's legitimately a better choice, and for the right reasons.
 
@@ -235,7 +235,7 @@ Since the final results on the **Magic** side were so close and I already said e
 
 All right. Still with me? Perfect.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk24_304_cardartstitchintime.jpg)
+![](https://i.ormos.uk/3c/23/3c230a3b545df2465e25ddbc3522209aa5b854926994ac8fd04d5f4393549c48.jpg)
 
 Let's get into it. *Doctor Who* and my favorite decks of all time, eh? (For reference, I'm going to focus on the 2005 revival of *Doctor Who*, since that's what most people will know—so when I say things like "Series 1," yes, I know technically it's Series 27.)
 
@@ -321,7 +321,7 @@ For years after playing Blue-Green Madness, I had always been fascinated with gr
 
 Very few people at the tournament had decks like this one—and many teams who did boasted great results. (The other undefeated Standard player was Noah Swartz, with a similar mono-green version.) It was explosive and could tempo out control decks—our control matchup had something like a 90% win rate—and play a more controlling game against the fast ones. The only real bad matchups were Mono-Red and Boros, and as long as we didn't hit those we were good.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk24_304_cardart_timeseive.jpg)
+![](https://i.ormos.uk/08/08/0808493929824c25323968d90f066ef30d7f73e0b079199911670b98fb3dbf17.jpg)
 
 The night before the Pro Tour, I met up with Ben Hayes (now a **Magic** developer), who I barely even knew. He didn't have any deck he liked and wondered if I had a good one I could share.
 
@@ -437,7 +437,7 @@ It's sort of like a "book club." I mean, how many books have *actually* been rea
 
 Ahem. In any case, Write Away's version of wine was British television. And each week, I would come in and my fellow writers would be talking about the latest episode of *Doctor Who*.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk24_304_timewave.jpg)
+![](https://i.ormos.uk/9d/04/9d04dddbdd3480779a7d697f912cfc6ce965931af4ffffb51fd35c174ffe5dbd.jpg)
 
 Once I finally figured out the show wasn't actually a medical drama about owls, I immediately leapt to give it a try. A sci-fi show about time travel? How could I go wrong!?
 
@@ -522,7 +522,7 @@ When I got to the Pro Tour several days early, everybody was playtesting Elves. 
 
 And then, of course, the rest is history. I missed Day Two by one match with my Black-Green [Death Cloud](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) deck (in retrospect: ew, why did I play that!?) and Elves put up one of the most dominant tournament finishes of all time, sending six players into the Top 8.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk24_304_cardart_timereversal.jpg)
+![](https://i.ormos.uk/b7/34/b734fd4c0dd438ab3973802c173c069180bb60244f494e517dc777340fffac42.jpg)
 
 That definitely...could have gone better for me. But, as if to cosmically atone for my elf-eschewing ways, I started playing the deck shortly thereafter and quickly learned its ins and outs. Since then, I played Elves in PTQs, GPs, and other qualifier events, as well as being a huge proponent for the deck by writing articles about it and tuning it.
 
@@ -534,7 +534,7 @@ And that wraps up this week's article! It was a true pleasure combining two of m
 
 If you have any thoughts on this article, *Doctor Who*, or otherwise, please, feel free to let me know! Post in the forums, [tweet me](https://twitter.com/@GavinVerhey), or ask me a question [on Tumblr](http://gavinverhey.tumblr.com/), and I'll be sure to take a look.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk24_304_cardart_timewalk.jpg)
+![](https://i.ormos.uk/a1/32/a1320c191f8adda2768af445bc81887419a2e8b530d82effc60e434102c8c333.jpg)
 
 There's no deck-building challenge for two weeks from now, since it will be a preview week...
 
@@ -621,7 +621,7 @@ So, I was over there and my friend Katie had promised to indoctrinate (har har) 
 
 So she put on "Blink" that night, and my life forever changed.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/blink.gif)
+![](https://i.ormos.uk/28/58/2858d704534bcc2850df0b36ec4470c8eb53ea96454050552825a1459b3bea30.gif)
 
 If you've never seen a lick of *Doctor Who*, "Blink" is the episode to start with. First of all, it's just a generally incredible piece of television. And second, despite being from Series 3, it requires *absolutely* no prior knowledge of the show. The titular character barely even shows up. (Seriously, if you haven't seen it before, it's worth watching even if you have no interest in ever watching more of *Doctor Who*—go stream it on Netflix or something right now!) This makes it a great barometer: if you like this episode, you'll probably like the rest of the show.
 
@@ -725,7 +725,7 @@ It started off as an innocent Halloween costume. I loved the character of the Te
 
 And that's when everything changed.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk24_304_gavin.jpg)
+![](https://i.ormos.uk/40/f1/40f15161e084fed11e10203aa57ca3e43a8848e09706fdcb5e5d6422d9e5044b.jpg)
 
 I wasn't really sure what to expect, so I planned to only wear my outfit on the Saturday of the convention—and it was so much fun that I wore it again the next day.
 

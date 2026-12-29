@@ -81,7 +81,7 @@ A couple months ago, [Custodi Soulbinders](https://web.archive.org/web/201408060
 
 Here in August, most of us are thinking about other cards with ["Soul of"](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+%5BSoul%5D+%5Bof%5D&set=+%5B%22) cycle definitely gets attention.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_afvqwhtqoq_souls.jpg)
+![](https://i.ormos.uk/91/a6/91a6f533e18c72a5b1d001e94b4f04edf350fa56cdbfb7b1998b7a8745639fa0.jpg)
 
 The Souls of *Magic 2015* have been written about by esteemed Limited expert [Marshall Sutcliffe](/en/articles/limitedinformation/2014/08-06-predators-of-the-format), R&D insiders [Aaron Forsythe](/en/articles/feature/2014/06-23-magic-2015its-in-there) and [Gavin Verhey](/en/articles/reconstructed/2014/06-24-dark-souls), and Pro Tour Hall of Famers [Luis Scott-Vargas](/en/articles/feature/2014/07-04-the-heart-and-souls-of-standard) and [William Jensen](http://www.channelfireball.com/articles/first-impressions-of-magic-2015-limited/), among others.
 

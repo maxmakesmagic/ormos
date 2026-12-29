@@ -63,9 +63,9 @@ render_recovery: []
 ---
 ## *Magic: The Gathering® – Assassin's Creed®* Key Details
 
-![Magic: The Gathering® – Assassin's Creed® Set Logo](https://media.wizards.com/2024/images/daily/5ce18kawLpXI.png)
+![Magic: The Gathering® – Assassin's Creed® Set Logo](https://i.ormos.uk/4e/21/4e21bf5cbd44fd508063a07ec5ba8205999877c6966c1816d6768e9789987ab5.png)
 
-![Magic: The Gathering® – Assassin's Creed® Expansion Symbol](https://media.wizards.com/2024/images/daily/6vihZwSbIHZQ.png)
+![Magic: The Gathering® – Assassin's Creed® Expansion Symbol](https://i.ormos.uk/30/e6/30e6b55a494507bdc2b8b6bd39fb82ccde95fd86a7c3b0178cc17af1089b5b06.png)
 
 ACR Expansion Symbol
 
@@ -73,7 +73,7 @@ ACR Expansion Symbol
 
 **Website**: [*Magic: The Gathering® – Assassin's Creed*](https://web.archive.org/web/20240618000000/https://magic.wizards.com/products/assassins-creed)
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240618000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/ij6DQ-0Zb) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240618000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/ij6DQ-0Zb)
 
 *Magic: The Gathering® – Assassin's Creed®* is available to preorder at your [local game store](https://web.archive.org/web/20240618000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/ij6DQ-0Zb), and elsewhere *Magic* products are sold.
 
@@ -93,7 +93,7 @@ The *Magic: The Gathering – Assassin's Creed* (ACR) booster release contains 5
 
 ## *Magic: The Gathering – Assassin's Creed* Booster Fun!
 
-![Magic: The Gathering – Assassin's Creed Booster Fun Graphic](https://media.wizards.com/2024/images/daily/en_2nsud2zfnDSU.png)
+![Magic: The Gathering – Assassin's Creed Booster Fun Graphic](https://i.ormos.uk/09/4a/094a7a8d1a5b8dce9f4c477b859c53019dff9e7248aba2a49a4e12829564a111.png)
 
 ### Full-Art Basic Lands
 
@@ -123,7 +123,7 @@ There are also 10 borderless cards in the set—8 mythic rares and 2 rares. Thes
 
 ### Scene Cards
 
-![Rome Vista](https://media.wizards.com/2024/images/daily/lP82nDY2bdw3.png) 
+![Rome Vista](https://i.ormos.uk/fe/51/fe51516e3d4f6b8611b772c478fffa9ae65b4da499546977aab277827429874d.png)
 
 Rome Vista | Art by: [Alexander Gering](https://web.archive.org/web/20240618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Alexander]+[Gering]) 
 
@@ -155,7 +155,7 @@ Leonardo da Vinci (Italian Serialized) Cleopatra, Exiled Pharaoh (Greek Serializ
 
 ## The Debut of Beyond Boosters!
 
-![Magic: The Gathering® – Assassin's Creed® Beyond Booster Display](https://media.wizards.com/2024/images/daily/en_UWM8AGBmCPMW.png)
+![Magic: The Gathering® – Assassin's Creed® Beyond Booster Display](https://i.ormos.uk/f0/35/f03519d1476c54c6df3a1f27fb43e1565f641259d670763f159a3255722bab2b.png)
 
 *Magic: The Gathering® – Assassin's Creed®* Beyond Booster Display
 
@@ -163,7 +163,7 @@ Leonardo da Vinci (Italian Serialized) Cleopatra, Exiled Pharaoh (Greek Serializ
 
 Beyond Boosters tell a story through the booster-opening experience for each *Universes Beyond* property and contain up to 4 rares per booster!
 
-![Magic: The Gathering – Assassin's Creed Beyond Booster Graphic](https://media.wizards.com/2024/images/daily/en_p8NNrueD8wDj.png)
+![Magic: The Gathering – Assassin's Creed Beyond Booster Graphic](https://i.ormos.uk/3d/f9/3df971b60d06676f25913375ff4cab309b2203d26e08bb42bed6f14dd8b7671e.png)
 
 ### Beyond Booster Contents
 
@@ -199,11 +199,11 @@ Beyond Boosters tell a story through the booster-opening experience for each *Un
 
 ### Collector Booster Contents
 
-![Magic: The Gathering® – Assassin's Creed® Collector Booster Display](https://media.wizards.com/2024/images/daily/en_NUyRD7FYyXPU.png)
+![Magic: The Gathering® – Assassin's Creed® Collector Booster Display](https://i.ormos.uk/39/f7/39f7b40e9cb94b3435b9d6d9ddf6f4fe6e2c899685ca33a163a0b47373558e2f.png)
 
 Magic: The Gathering® – Assassin's Creed® Collector Booster Display
 
-![Magic: The Gathering – Assassin's Creed Collector Booster Graphic](https://media.wizards.com/2024/images/daily/en_LnnwjDYwbDs4.png)
+![Magic: The Gathering – Assassin's Creed Collector Booster Graphic](https://i.ormos.uk/69/ae/69ae6b6ab510e796f274db850399dad99aff7ab46c34cdd19d542d59dac114a4.png)
 
 *   3 Traditional foil uncommons
 *   1 Traditional foil showcase memory corridor uncommon
@@ -237,7 +237,7 @@ Magic: The Gathering® – Assassin's Creed® Collector Booster Display
 
 ### *Magic: The Gathering – Assassin's Creed* Bundle
 
-![Magic: The Gathering® – Assassin's Creed® Bundle](https://media.wizards.com/2024/images/daily/en_nQXo6fLBwyH7.png)
+![Magic: The Gathering® – Assassin's Creed® Bundle](https://i.ormos.uk/0e/7a/0e7ae50fc133243cf8e625cea75d7a96e92a4cbec2fb6db6c6ffda6c46444648.png)
 
 *Magic: The Gathering® – Assassin's Creed®* Bundle
 
@@ -253,7 +253,7 @@ Magic: The Gathering® – Assassin's Creed® Collector Booster Display
 
 ### *Magic: The Gathering – Assassin's Creed* Starter Kit
 
-![Magic: The Gathering® – Assassin's Creed® Starter Kit](https://media.wizards.com/2024/images/daily/en_b4aLhefG2yHA.png)
+![Magic: The Gathering® – Assassin's Creed® Starter Kit](https://i.ormos.uk/08/d6/08d64a60fcd4f0d160fc10c9e0e057f430754e5bbf08c05a7303d95a9cabc027.png)
 
 *Magic: The Gathering® – Assassin's Creed®* Starter Kit
 

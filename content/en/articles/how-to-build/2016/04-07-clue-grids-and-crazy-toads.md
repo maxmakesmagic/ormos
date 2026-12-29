@@ -95,7 +95,7 @@ Is it Jace?!
 
 No, no, no. You've put all of the pieces together. You know who it is. You kick open the door and find the clearest source of Innistrad villainy there is: [Ghirapur Æther Grid](https://web.archive.org/web/20160407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+%C3%86ther+Grid)!
 
-![](http://media.wizards.com/2016/images/daily/HB20160407_Grid.png)
+![](https://i.ormos.uk/28/4f/284fdf6d753ed55466bd36258795d6bbae6566da6c9fadc735fe58e0de97007e.png)
 
 Okay, so maybe that's not *quite* how the *Magic* creative team drew it up. But that's definitely what this deck aims to do!
 
@@ -250,7 +250,7 @@ It doesn't take much effort to assemble a truly crazy machine.
 
 There's plenty of fun to be had here!
 
-![](http://media.wizards.com/2016/images/daily/HB20160407_Temple.png)
+![](https://i.ormos.uk/1c/fd/1cfdd55d0a8699f6e60f3b705122be1f48d9d67538c30b1ed3e8cc7a0507688b.png)
 
 *Image courtesy of [Blake Rasmussen](/en/articles/how-to-build/2016/03-25-new-standard-synergies)* 
 

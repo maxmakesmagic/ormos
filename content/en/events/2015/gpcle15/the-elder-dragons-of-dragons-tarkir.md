@@ -56,7 +56,7 @@ The Dragons of Tarkir prerelease is less than a week away at this point. Everyon
 
 **Chris Fennell on Dragonlord Ojutai**
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandFennell.jpg)  
+![](https://i.ormos.uk/f4/5e/f45e4acf4a5f524653f7edfe2591ce9b8c14c61c165017f83be0329490fb0d04.jpg)\
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_0mrVWo9O4h.png)
 
 “Dragonlord Ojutai is my favorite of the Elder Dragon cycle. See, I’m always playing from behind and a gigantic hexproof creature is exactly what I need to be doing on turn five to stay in a game. In Limited, the card combos really nicely with things like [Refocus](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refocus) and I’m really excited about making that play a reality. In Standard, the only card that effectively deals with this in a positive way is Elspeth, Sun’s Champion. The card just seems incredibly good.”
@@ -64,7 +64,7 @@ The Dragons of Tarkir prerelease is less than a week away at this point. Everyon
   
 **Craig Wescoe on Dragonlord Dromoka**
 
-\[![](http://media.wizards.com/2015/events/gpcle15/ClevelandWescoe.jpg)  
+\[![](https://i.ormos.uk/64/9f/649f9cae630ce4d80d9f4d0784a3f7526a92c222e2710c4277680757f6d7b2c1.jpg)\
   ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_GpZCLoKBHh.png)
 
 “Dragonlord Dromoka is an uncounterable [Baneslayer Angel](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) that’s also a Grand Abolisher. The card is very difficult for any deck to attack into and it’s capable of winning races in most spots. I can’t wait to use this with Dromoka’s Command to fight things and gain a ton of life.”
@@ -72,7 +72,7 @@ The Dragons of Tarkir prerelease is less than a week away at this point. Everyon
   
 **Gabe Carleton-Barnes on Dragonlord Silumgar**
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandGCB.jpg)  
+![](https://i.ormos.uk/da/8e/da8ecb2a07eca577d402e2f20b3e5e5024242be9ae23d5930632cd00caf75e91.jpg)\
   ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_pwQd7C5LL8.png)
 
 “I always loved [Sower of Temptation](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation) and the prospect of stealing planeswalkers and activating them is pretty exciting. It’s always taking the opponent’s best card and it’s easy to protect it with discard and countermagic, especially if we’re able to untap. Blue/Black has traditionally been the best two-color combination in Magic and this card is the perfect finisher. The card is quite good on board too. Being a 3/5 is just about perfect for the current format; Dragonlord Silumgar has a small enough front end to live through Elspeth, Sun’s Champion and a big enough back end to live through Stoke the Flames. As a 3/5 Deathtouch, it beats Siege Rhino, Stormbreath Dragon, and blocks [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) if our opponent taps out for it.”
@@ -80,7 +80,7 @@ The Dragons of Tarkir prerelease is less than a week away at this point. Everyon
   
 **Sam Pardee on Dragonlord Kolaghan**
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandPardee.jpg)  
+![](https://i.ormos.uk/eb/6c/eb6c576d2d817678f5a90a930e4fa6b90fd644319ab094837421a725c200d44f.jpg)\
   ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_Jqu8AEoXVr.png)
 
 “Giving everything haste is probably about as good as protection from white. If we want to be playing with [Stormbreath Dragon](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) then we definitely want to be playing with this. This card may make Black/Red control strategies relevant in Standard. [Ultimate Price](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) is a very good removal spell and this dodges it completely while ending the game very fast. I’m just imagining games where we can cast turn three Kolaghan Monument, turn four Crux of Fate, and this on turn five, which seems like it could be pretty difficult to beat.”

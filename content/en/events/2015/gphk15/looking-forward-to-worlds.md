@@ -58,7 +58,7 @@ Two players in the tournament hall today are among the esteemed twenty four to b
 
 Conveniently, today's main event takes place in Lee's hometown and I refused to pass up on an opportunity to interview one of the frontrunners in last season's Player of the Year race.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Lee_Shi_Tian_HK2015.jpg)  
+![](https://i.ormos.uk/da/3d/da3d543a980b99dd2f2518dd3fecb9f46a37440943cddfeee1bc6ffe0b97629f.jpg)\
 *Lee Shi Tian takes the top APAC slot and will attend the World Championship for his shot to become a World Champion.*
 
 **Chapman:** Tell the audience about the Player of the Year race and refresh our memories a little.
@@ -69,14 +69,14 @@ Conveniently, today's main event takes place in Lee's hometown and I refused to 
 
 **Shi Tian:** Initially, I felt a little bummed when I learnt that Eric overtook me. I played in less Grand Prix than I should, but that was because hit Platinum really early and wanted to save my work leave and resources for the next season. However, it was a great season for me, and I should be content with how things ended.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Lee_Shi_Tian_2013.jpg)  
+![](https://i.ormos.uk/66/9d/669d2d6b924a753f3b5a779d3b81e9e6bf47d3bf294c8be544c4a8bf950e4fc9.jpg)\
 *Lee Shi Tian at the 2013 World Championship.*
 
 **Chapman:** This isn't your first time securing a spot at the prestigious World Championship. How does it feel to be a competitor of the most difficult tournament to qualify for?
 
 **Shi Tian:** Qualifying for the World Championship is never easy and I cherish every opportunity to be part of it. In the past two attempts, I finished at the bottom of the pack because every match is so difficult. I mean, I'm playing against the best players in the world! I certainly hope for an improvement this year and winning would be a dream come true for me.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Lee_Shi_Tian_Modern-Masters.png)  
+![](https://i.ormos.uk/0d/8a/0d8a38edc131235b623fff6534091ae2863cac68f62824dd64cc0864a09b6c6b.png)\
 *Lee looks forward to* Modern Masters 2015 *Draft, as well as Modern Constructed.*
 
 **Chapman:** World Championship will showcase a plethora of formats. How do you intend to prepare for it and which format excites you the most?
@@ -87,7 +87,7 @@ Conveniently, today's main event takes place in Lee's hometown and I refused to 
 
 **Shi Tian:** Everyone is great and it would be hard to single out one single person. However, judging by the track record of Shahar Shenhar, I will pay respect to the two-time World Champion and go with him. Winning the toughest tournament in the world twice in a row isn't something to sneeze at. They say lightning never strikes twice, but in Shahar's case, it did.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Shahar_Shenhar.jpg)  
+![](https://i.ormos.uk/a6/82/a6826b3e760474e7fd7d3d4ccf5fe6eff81245b8726e3b71adeef906ab8521ee.jpg)\
 *Two-time World Champion, Shahar Shenhar*
 
 **Chapman:** What are your goals for the upcoming season and do you have any last words for the viewers at home?
@@ -96,5 +96,5 @@ Conveniently, today's main event takes place in Lee's hometown and I refused to 
 
 Thanks to my family, friends and fans for always being so supportive. You have all been a great source of strength for me.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Lee_Shi_Tian_BlueMoon.jpg)  
+![](https://i.ormos.uk/27/bf/27bf219e0dcaf6b4261d7d5cacd18e7f48fa665152c5288ecbb2a6f7fde5cc07.jpg)\
 *Modern Master Lee Shi Tian playing in the Top 8 of yet another Modern Pro Tour.*

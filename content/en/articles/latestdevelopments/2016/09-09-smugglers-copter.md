@@ -83,7 +83,7 @@ This makes a lot of flavor sense (bigger Vehicles need more people to crew them)
 
 On the flip side, most of the Vehicles with this started out pretty weak. While the designers might have been happy playing a five-mana 6/6 vanilla Vehicle in their deck with crew 2, the developers felt like they needed something closer to an 8/8 with trample to bother playing the same card. That is just a huge swing between how cool the cards are and how powerful they were. Because of such high crew costs, it was very hard to run more than one or two in your deck. And a very likely outcome from trying to do the "cool thing" in *Kaladesh* Sealed was to lose with un-crewable Vehicles on the table.
 
-![Ovalchase Daredevil](http://media.wizards.com/2016/images/daily/cardart_KLD_Ovalchase_Daredevil.jpg)
+![Ovalchase Daredevil](https://i.ormos.uk/d0/ec/d0ec60dc44e565f140cfe1b9d70e820a1eba197aa02c8e2f892090018c79292b.jpg)
 
 Ovalchase Daredevil | Art by [Winona Nelson](https://web.archive.org/web/20160909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -107,7 +107,7 @@ What's cool about this card is that it is a very aggressively stated body—a tw
 
 The looting ability, while not as strong as drawing a card (obviously), gives you a lot of options. The first and most obvious is madness. Attacking with the Copter and pitching a [Fiery Temper](https://web.archive.org/web/20160909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) will take out just about any Planeswalker. Also useful is its ability to enable delirium in any color deck. Once [Gather the Pack](https://web.archive.org/web/20160909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Pack) and [Jace, Vryn's Prodigy](https://web.archive.org/web/20160909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) rotate out, Smuggler's Copter will still work in any deck to let you easily discard late-game cards, or just cards of the right types to quickly enable delirium.
 
-![Smuggler's Copter](http://media.wizards.com/2016/images/daily/c4rd4r7_wtD0arYa3X.jpg)
+![Smuggler's Copter](https://i.ormos.uk/f1/72/f17202f1306a69a5f16193045500935c5a57632ec19b1a89cc2bf42482e68cd7.jpg)
 
 Smuggler's Copter | Art by [Florian de Gesincourt](https://web.archive.org/web/20160909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian+de+Gesincourt%22%5d)
 
